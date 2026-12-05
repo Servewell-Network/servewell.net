@@ -183,3 +183,6 @@ public/-/
 public/test-r2/
 tmpSources/
 controlled.zip
+# Playwright test output
+test-results/.last-run.json
+test-results/**/
