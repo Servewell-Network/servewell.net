@@ -1,0 +1,97 @@
+import { describe, expect, it } from 'vitest';
+import { privateContactGroupsPage, privateContactTrashPage, privateContactsPage, privateIndexPage } from '../src/privateArea';
+
+function parseInlineScripts(html: string): string[] {
+	return [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(match => match[1]);
+}
+
+describe('Contacts private pages', () => {
+	it('renders notification dismissal and request controls only for non-Ambassadors', () => {
+		const nonAmbassador = privateIndexPage(false, false, false);
+		const namedUser = privateIndexPage(false, false, false, 'Taylor Reed');
+		const ambassador = privateIndexPage(true, true, true);
+		expect(nonAmbassador).toContain('id="request-ambassador"');
+		expect(nonAmbassador).toContain('<title>My | ServeWell.Net</title>');
+		expect(namedUser).toContain('<title>Taylor Reed | ServeWell.Net</title>');
+		expect(namedUser).toContain('<h1>Taylor Reed</h1>');
+		expect(nonAmbassador).not.toContain('No personal pages are available yet.');
+		expect(nonAmbassador).toContain('Only the Ambassador role has access to the Contacts feature.');
+		expect(nonAmbassador).toContain('Ask for the Ambassador role');
+		expect(nonAmbassador).toContain('id="account-notifications"');
+		expect(nonAmbassador).toContain('No notifications.');
+		expect(nonAmbassador).toContain('href="/my/contacts/preview/"');
+		expect(nonAmbassador).toContain('/api/my/ambassador-requests');
+		expect(ambassador).not.toContain('id="request-ambassador"');
+		const scripts = parseInlineScripts(nonAmbassador);
+		expect(scripts).toHaveLength(1);
+		for (const script of scripts) expect(() => new Function(script)).not.toThrow();
+	});
+
+	it('renders Contacts with the My link beneath the main heading and popover-based contact detail', () => {
+		const html = privateContactsPage(true);
+		expect(html).toContain('<h1>Contacts</h1><a href="/my/">My</a>');
+		expect(html).toContain('href="/api/my/contacts/export.csv"');
+		expect(html).toContain('popovertarget');
+		expect(html).toContain('className = \'contact-popover\'');
+		expect(html).toContain('color: var(--fg, #24292f)');
+		expect(html).toContain('min-height: 2.75rem');
+		expect(html).toContain('border-bottom: 1px solid #d5dce2');
+		expect(html).not.toContain('.private-notes { margin-top: .75rem; border-top:');
+		expect(html).not.toContain('.popover-notes { border-top:');
+		expect(html).toContain('Private notes');
+		expect(html).not.toContain('data-search-field="otherNotes"');
+		expect(html).toContain('data-search-field="popoverNotes"');
+		expect(html).toContain('Year');
+		expect(html).toContain('Month');
+		expect(html).toContain('Day');
+	});
+
+	it('renders the owner Contacts controls and syntactically valid client behavior', () => {
+		const html = privateContactsPage(true);
+		expect(html).toContain('id="contact-create-form"');
+		expect(html).toContain('data-search-field="popoverNotes" checked');
+		expect(html).not.toContain('data-search-field="otherNotes"');
+		expect(html).toContain('id="group-filter"');
+		expect(html).toContain('href="/my/contact-groups/"');
+		expect(html).toContain('data-can-delete-contacts="true"');
+		expect(html).toContain('id="contact-import-file"');
+		expect(html).toContain('id="contact-import-preview"');
+		expect(html).toContain('id="contact-import-confirm"');
+		expect(html).toContain('<script src="/js/servewell-app-shell.js"></script>');
+		expect(html).toContain("servewell-contacts-snapshot");
+		const scripts = parseInlineScripts(html);
+		expect(scripts).toHaveLength(1);
+		for (const script of scripts) expect(() => new Function(script)).not.toThrow();
+	});
+
+	it('escapes embedded note JSON so note text cannot terminate the script block', () => {
+		const html = privateContactsPage(true, { byTarget: { contactA: [{ id: 'note-a', body: '</script><img src=x>&', isPrivate: true, createdAt: 1, updatedAt: 1 }] } });
+		expect(html).toContain('\\u003c/script\\u003e\\u003cimg src=x\\u003e\\u0026');
+		expect(html).not.toContain('</script><img');
+	});
+
+	it('renders the group registry management controls only for editable owners', () => {
+		const editable = privateContactGroupsPage(true);
+		const readOnly = privateContactGroupsPage(false);
+		expect(editable).toContain('id="group-create-form"');
+		expect(editable).toContain("method: 'DELETE'");
+		expect(readOnly).not.toContain('id="group-create-form"');
+		for (const html of [editable, readOnly]) {
+			const scripts = parseInlineScripts(html);
+			expect(scripts).toHaveLength(1);
+			for (const script of scripts) expect(() => new Function(script)).not.toThrow();
+		}
+	});
+
+	it('renders restore controls only for current Ambassadors', () => {
+		const editable = privateContactTrashPage(true);
+		const readOnly = privateContactTrashPage(false);
+		expect(editable).toContain('data-can-restore="true"');
+		expect(readOnly).toContain('data-can-restore="false"');
+		for (const html of [editable, readOnly]) {
+			const scripts = parseInlineScripts(html);
+			expect(scripts).toHaveLength(1);
+			for (const script of scripts) expect(() => new Function(script)).not.toThrow();
+		}
+	});
+});

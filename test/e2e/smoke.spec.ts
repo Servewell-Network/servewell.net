@@ -86,6 +86,27 @@ test('auth modal opens from auth button', async ({ page }) => {
   await expect(page.locator('[data-auth-modal] [data-auth-email]')).toBeVisible();
 });
 
+test('signed-in menu status links to the My page', async ({ page }) => {
+  let authRequestIntercepted = false;
+  await page.route('**/api/auth/me**', (route) => {
+    authRequestIntercepted = true;
+    return route.fulfill({
+      status: 200,
+      contentType: 'application/json',
+      body: JSON.stringify({ authenticated: true, email: 'mvp@example.com', roles: [] })
+    });
+  });
+  await page.goto('/features');
+  await expect.poll(() => authRequestIntercepted).toBe(true);
+  await expect(page.locator('[data-auth-panel-status]')).toHaveText('Signed in as mvp@example.com');
+  await page.getByRole('button', { name: 'Open menu' }).first().click();
+
+  const signedInLink = page.locator('[data-auth-panel-status]');
+  await expect(signedInLink).toHaveAttribute('href', '/my/');
+  await signedInLink.click();
+  await expect(page).toHaveURL(/\/my\/$/);
+});
+
 test('responsive layouts keep key interactions usable', async ({ page }) => {
   await page.setViewportSize({ width: 375, height: 600 });
   await page.goto('/features');

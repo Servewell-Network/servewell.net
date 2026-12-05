@@ -4,6 +4,16 @@
  */
 
 import featureInventory from './shared/feature-inventory.json';
+import { privateContactGroupsPage, privateContactTrashPage, privateContactsPage, privateFieldsPage, privateIndexPage, privateSignInPage, publicContactTemplatePage } from './privateArea';
+import { initializeContactsList } from './contacts/initialize';
+import { createContact, createFriendContact, updateContact } from './contacts/create';
+import { createContactGroup, deleteContactGroup, renameContactGroup, replaceContactGroups } from './contacts/groups';
+import { replaceContactFriends } from './contacts/friends';
+import { commitContactImport, previewContactImport } from './contacts/import';
+import { createContactPopoverNote, deleteContactPopoverNote, readContactPopoverNotes, updateContactPopoverNote } from './contacts/notes';
+import { purgeExpiredContactTrash, readContactTrash, restoreContact, trashContact } from './contacts/trash';
+import { getFormTemplate } from './contacts/templates';
+import { readContactsSnapshot } from './contacts/snapshot';
 
 type AuthDbEnv = Env & {
 	AUTH_DB?: D1Database;
@@ -39,6 +49,14 @@ const TABLES_SQL = [
 		consumed_user_agent TEXT
 	)`,
 	`CREATE INDEX IF NOT EXISTS idx_auth_magic_links_email_created ON auth_magic_links(email, created_at)`,
+	`CREATE TABLE IF NOT EXISTS auth_magic_link_role_grants (
+		magic_link_id TEXT PRIMARY KEY,
+		role TEXT NOT NULL,
+		requested_by_user_id TEXT NOT NULL,
+		created_at INTEGER NOT NULL,
+		FOREIGN KEY (magic_link_id) REFERENCES auth_magic_links(id) ON DELETE CASCADE,
+		FOREIGN KEY (requested_by_user_id) REFERENCES auth_users(id)
+	)`,
 	`CREATE TABLE IF NOT EXISTS auth_sessions (
 		id TEXT PRIMARY KEY,
 		user_id TEXT NOT NULL,
@@ -61,6 +79,25 @@ const TABLES_SQL = [
 		FOREIGN KEY (user_id) REFERENCES auth_users(id)
 	)`,
 	`CREATE INDEX IF NOT EXISTS idx_auth_user_roles_role ON auth_user_roles(role)`,
+	`CREATE TABLE IF NOT EXISTS auth_notifications (
+		id TEXT PRIMARY KEY,
+		user_id TEXT NOT NULL,
+		notification_type TEXT NOT NULL,
+		message TEXT NOT NULL,
+		created_at INTEGER NOT NULL,
+		viewed_at INTEGER,
+		dismissed_at INTEGER,
+		FOREIGN KEY (user_id) REFERENCES auth_users(id)
+	)`,
+	`CREATE INDEX IF NOT EXISTS idx_auth_notifications_user_active ON auth_notifications(user_id, dismissed_at, viewed_at, created_at)`,
+	`CREATE TABLE IF NOT EXISTS ambassador_access_requests (
+		id TEXT PRIMARY KEY,
+		user_id TEXT NOT NULL,
+		created_at INTEGER NOT NULL,
+		status TEXT NOT NULL DEFAULT 'sent',
+		FOREIGN KEY (user_id) REFERENCES auth_users(id)
+	)`,
+	`CREATE INDEX IF NOT EXISTS idx_ambassador_access_requests_user_time ON ambassador_access_requests(user_id, created_at)`,
 	`CREATE TABLE IF NOT EXISTS dev_time_events (
 		id TEXT PRIMARY KEY,
 		user_id TEXT NOT NULL,
@@ -149,6 +186,109 @@ export default {
 	async fetch(request, env, ctx): Promise<Response> {
 		const url = new URL(request.url);
 		const method = request.method;
+		if (method === 'GET' && url.pathname === '/form-templates/contact/latest') {
+			return new Response(null, { status: 302, headers: { Location: '/form-templates/contact/v1', 'Cache-Control': 'public, no-cache' } });
+		}
+		if (method === 'GET' && url.pathname === '/form-templates/contact/v1') {
+			const template = getFormTemplate('contact', 1);
+			if (!template) return new Response('Not found', { status: 404 });
+			return new Response(publicContactTemplatePage(template.fields, template.version), { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'public, max-age=31536000, immutable' } });
+		}
+		if (url.pathname === '/my' || url.pathname.startsWith('/my/')) {
+			return handlePrivateArea(request, env as AuthDbEnv, url);
+		}
+		if (url.pathname === '/api/my' || url.pathname.startsWith('/api/my/')) {
+			const user = await requireAuthUser(request, env as AuthDbEnv);
+			if (user && url.pathname === '/api/my/notifications' && method === 'GET') {
+				return handleGetMyNotifications(request, env as AuthDbEnv, user);
+			}
+			const myNotificationMatch = /^\/api\/my\/notifications\/([^/]+)$/.exec(url.pathname);
+			if (user && myNotificationMatch && method === 'DELETE') {
+				return handleDismissMyNotification(request, env as AuthDbEnv, user, myNotificationMatch[1]);
+			}
+			if (user && url.pathname === '/api/my/ambassador-requests' && method === 'POST') {
+				return handleAmbassadorAccessRequest(request, env as AuthDbEnv, user, url);
+			}
+			if (user && env.AUTH_DB && url.pathname === '/api/my/contacts/revision' && method === 'GET') {
+				const revision = await env.AUTH_DB.prepare('SELECT id, list_revision AS listRevision FROM contact_lists WHERE owner_user_id = ?').bind(user.id).first();
+				return revision
+					? jsonResponse(revision, 200, { 'Cache-Control': 'private, no-store' })
+					: jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, { 'Cache-Control': 'private, no-store' });
+			}
+			if (user && env.AUTH_DB && url.pathname === '/api/my/contacts/notes' && method === 'GET') {
+				const notes = await readContactPopoverNotes(env.AUTH_DB, user.id);
+				return await userHasContactsList(env.AUTH_DB, user.id)
+					? jsonResponse(notes, 200, { 'Cache-Control': 'private, no-store' })
+					: jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, { 'Cache-Control': 'private, no-store' });
+			}
+			if (user && env.AUTH_DB && url.pathname === '/api/my/contacts/trash' && method === 'GET') {
+				const trash = await readContactTrash(env.AUTH_DB, user.id);
+				const roles = await getUserRoles(env.AUTH_DB, user.id);
+				return roles.includes('ambassador') || await userHasContactsList(env.AUTH_DB, user.id)
+					? jsonResponse(trash, 200, { 'Cache-Control': 'private, no-store' })
+					: jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, { 'Cache-Control': 'private, no-store' });
+			}
+			if (user && url.pathname === '/api/my/contacts/notes' && method === 'POST') {
+				return handleContactPopoverNoteCreate(request, env as AuthDbEnv, user);
+			}
+			const popoverNoteMatch = /^\/api\/my\/contacts\/notes\/([^/]+)$/.exec(url.pathname);
+			if (user && popoverNoteMatch && method === 'PUT') {
+				return handleContactPopoverNoteUpdate(request, env as AuthDbEnv, user, popoverNoteMatch[1]);
+			}
+			if (user && popoverNoteMatch && method === 'DELETE') {
+				return handleContactPopoverNoteDelete(request, env as AuthDbEnv, user, popoverNoteMatch[1]);
+			}
+			if (user && env.AUTH_DB && url.pathname === '/api/my/contacts' && method === 'GET') {
+				const snapshot = await readContactsSnapshot(env.AUTH_DB, user.id);
+				return snapshot
+					? jsonResponse(snapshot, 200, { 'Cache-Control': 'private, no-store' })
+					: jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, { 'Cache-Control': 'private, no-store' });
+			}
+			if (user && url.pathname === '/api/my/contacts/import' && method === 'POST') {
+				return handleContactImport(request, env as AuthDbEnv, user);
+			}
+			if (user && url.pathname === '/api/my/contacts/contact' && method === 'POST') {
+				return handleContactCreate(request, env as AuthDbEnv, user);
+			}
+			const friendCreateMatch = /^\/api\/my\/contacts\/contact\/([^/]+)\/friends$/.exec(url.pathname);
+			if (user && friendCreateMatch && method === 'POST') {
+				return handleFriendContactCreate(request, env as AuthDbEnv, user, friendCreateMatch[1]);
+			}
+			if (user && friendCreateMatch && method === 'PUT') {
+				return handleContactFriendsReplace(request, env as AuthDbEnv, user, friendCreateMatch[1]);
+			}
+			const contactGroupsMatch = /^\/api\/my\/contacts\/contact\/([^/]+)\/groups$/.exec(url.pathname);
+			if (user && contactGroupsMatch && method === 'PUT') {
+				return handleContactGroupsReplace(request, env as AuthDbEnv, user, contactGroupsMatch[1]);
+			}
+			if (user && url.pathname === '/api/my/contacts/groups' && method === 'POST') {
+				return handleContactGroupCreate(request, env as AuthDbEnv, user);
+			}
+			const contactGroupMatch = /^\/api\/my\/contacts\/groups\/([^/]+)$/.exec(url.pathname);
+			if (user && contactGroupMatch && method === 'PUT') {
+				return handleContactGroupRename(request, env as AuthDbEnv, user, contactGroupMatch[1]);
+			}
+			if (user && contactGroupMatch && method === 'DELETE') {
+				return handleContactGroupDelete(request, env as AuthDbEnv, user, contactGroupMatch[1]);
+			}
+			const contactMatch = /^\/api\/my\/contacts\/contact\/([^/]+)$/.exec(url.pathname);
+			if (user && contactMatch && method === 'PUT') {
+				return handleContactUpdate(request, env as AuthDbEnv, user, contactMatch[1]);
+			}
+			if (user && contactMatch && method === 'DELETE') {
+				return handleContactTrash(request, env as AuthDbEnv, user, contactMatch[1]);
+			}
+			const restoreContactMatch = /^\/api\/my\/contacts\/trash\/([^/]+)\/restore$/.exec(url.pathname);
+			if (user && restoreContactMatch && method === 'POST') {
+				return handleContactRestore(request, env as AuthDbEnv, user, restoreContactMatch[1]);
+			}
+			if (user && url.pathname === '/api/my/contacts' && method === 'POST') {
+				return handleContactsInitialization(request, env as AuthDbEnv, user);
+			}
+			return user
+				? jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, { 'Cache-Control': 'private, no-store' })
+				: jsonResponse({ error: { code: 'UNAUTHENTICATED', message: 'Sign-in required' } }, 401, { 'Cache-Control': 'private, no-store' });
+		}
 
 		if (url.pathname === '/api/auth/request-link' && method === 'POST') {
 			return handleRequestMagicLink(request, env as AuthDbEnv, url);
@@ -158,6 +298,9 @@ export default {
 		}
 		if (url.pathname === '/api/auth/consume' && method === 'POST') {
 			return handleConsumeMagicLink(request, env as AuthDbEnv, url);
+		}
+		if (url.pathname === '/api/moderation/ambassador-invitations' && method === 'POST') {
+			return handleAmbassadorInvitation(request, env as AuthDbEnv, url);
 		}
 		if (url.pathname === '/api/auth/logout' && method === 'POST') {
 			return handleLogout(request, env as AuthDbEnv);
@@ -233,12 +376,14 @@ export default {
 		const authEnv = env as AuthDbEnv;
 		await runNotificationSweep(authEnv);
 		await runChapterHealthCheck(authEnv);
+		if (authEnv.AUTH_DB) await purgeExpiredContactTrash(authEnv.AUTH_DB);
 	},
 } satisfies ExportedHandler<Env>;
 
 type AuthUser = {
 	id: string;
 	email: string;
+	displayName?: string | null;
 };
 
 type AuthSession = {
@@ -262,6 +407,10 @@ async function handleRequestMagicLink(request: Request, env: AuthDbEnv, url: URL
 
 	const body = await parseBody(request);
 	const rawEmail = typeof body.email === 'string' ? body.email : '';
+	const returnTo = body.returnTo === undefined ? null : validatePrivateReturnTo(body.returnTo);
+	if (body.returnTo !== undefined && returnTo === null) {
+		return jsonResponse({ error: 'Invalid return destination' }, 400);
+	}
 	const email = normalizeEmail(rawEmail);
 	if (!isValidEmail(email)) {
 		return jsonResponse({ error: 'Please provide a valid email address' }, 400);
@@ -293,7 +442,10 @@ async function handleRequestMagicLink(request: Request, env: AuthDbEnv, url: URL
 		.bind(tokenId, email, tokenHash, now, expiresAt, requestedIp, requestedUserAgent)
 		.run();
 
-	const magicLink = `${getAuthOrigin(url, env)}/auth/verify?token=${encodeURIComponent(token)}`;
+	const magicUrl = new URL('/auth/verify', getAuthOrigin(url, env));
+	magicUrl.searchParams.set('token', token);
+	if (returnTo !== null) magicUrl.searchParams.set('returnTo', returnTo);
+	const magicLink = magicUrl.toString();
 	const emailResult = await sendMagicLinkEmail(request, env, email, magicLink);
 
 	if (!emailResult.ok) {
@@ -312,9 +464,138 @@ async function handleRequestMagicLink(request: Request, env: AuthDbEnv, url: URL
 	return jsonResponse(responsePayload, 200);
 }
 
+async function handleAmbassadorInvitation(request: Request, env: AuthDbEnv, url: URL): Promise<Response> {
+	const db = env.AUTH_DB;
+	const headers = { 'Cache-Control': 'private, no-store' };
+	if (!db) return jsonResponse({ error: { code: 'UNAVAILABLE', message: 'Service unavailable' } }, 503, headers);
+	await ensureAuthTables(db);
+	const moderator = await requireModeratorAuth(request, env);
+	if (!moderator) {
+		const user = await requireAuthUser(request, env);
+		return jsonResponse({ error: { code: user ? 'FORBIDDEN' : 'UNAUTHENTICATED', message: user ? 'Moderator access required' : 'Sign-in required' } }, user ? 403 : 401, headers);
+	}
+	const origin = request.headers.get('Origin');
+	if (!origin || origin !== url.origin) return jsonResponse({ error: { code: 'FORBIDDEN', message: 'Request origin not allowed' } }, 403, headers);
+	if (request.headers.get('Content-Type')?.split(';', 1)[0].trim().toLowerCase() !== 'application/json') {
+		return jsonResponse({ error: { code: 'INVALID_REQUEST', message: 'Expected a JSON object' } }, 400, headers);
+	}
+	const body = await parseBody(request);
+	const email = normalizeEmail(typeof body.email === 'string' ? body.email : '');
+	if (!isValidEmail(email)) return jsonResponse({ error: { code: 'VALIDATION_FAILED', message: 'Enter a valid email address' }, fieldErrors: { email: 'Enter a valid email address' } }, 400, headers);
+	if (body.grantAmbassador !== undefined && typeof body.grantAmbassador !== 'boolean') {
+		return jsonResponse({ error: { code: 'INVALID_REQUEST', message: 'Ambassador selection must be true or false' } }, 400, headers);
+	}
+	const now = Date.now();
+	const recent = await db.prepare('SELECT COUNT(*) AS count FROM auth_magic_links WHERE email = ? AND created_at > ?')
+		.bind(email, now - 15 * 60 * 1000).first<{ count: number }>();
+	if (Number(recent?.count || 0) >= 5) return jsonResponse({ error: { code: 'RATE_LIMITED', message: 'Too many invitations; try again later' } }, 429, headers);
+	const token = randomToken(32);
+	const tokenHash = await sha256Base64Url(token);
+	const magicLinkId = crypto.randomUUID();
+	const expiresAt = now + MAGIC_LINK_TTL_MS;
+	await db.prepare(`INSERT INTO auth_magic_links (id, email, token_hash, created_at, expires_at, requested_ip, requested_user_agent)
+		VALUES (?, ?, ?, ?, ?, ?, ?)`)
+		.bind(magicLinkId, email, tokenHash, now, expiresAt, getClientIp(request), request.headers.get('user-agent') || null).run();
+	if (body.grantAmbassador === true) {
+		await db.prepare('INSERT INTO auth_magic_link_role_grants (magic_link_id, role, requested_by_user_id, created_at) VALUES (?, ?, ?, ?)')
+			.bind(magicLinkId, 'ambassador', moderator.user.id, now).run();
+	}
+	const magicUrl = new URL('/auth/verify', getAuthOrigin(url, env));
+	magicUrl.searchParams.set('token', token);
+	const emailResult = await sendMagicLinkEmail(request, env, email, magicUrl.toString(), {
+		subject: 'You are invited to ServeWell.Net',
+		intro: body.grantAmbassador === true
+			? 'A moderator invited you to ServeWell.Net and granted early access to the Contacts feature after you sign in.'
+			: 'A moderator invited you to sign in to ServeWell.Net.'
+	});
+	if (!emailResult.ok) {
+		await db.prepare('DELETE FROM auth_magic_links WHERE id = ?').bind(magicLinkId).run();
+		return jsonResponse({ error: { code: 'UNAVAILABLE', message: emailResult.error } }, 503, headers);
+	}
+	return jsonResponse({ success: true, message: 'Invitation sent.' , ...(emailResult.devLink ? { dev_magic_link: emailResult.devLink } : {}) }, 200, headers);
+}
+
+async function handleGetMyNotifications(request: Request, env: AuthDbEnv, user: AuthUser): Promise<Response> {
+	const db = env.AUTH_DB;
+	const headers = { 'Cache-Control': 'private, no-store' };
+	if (!db) return jsonResponse({ error: { code: 'UNAVAILABLE', message: 'Service unavailable' } }, 503, headers);
+	await ensureAuthTables(db);
+	const now = Date.now();
+	await db.prepare('UPDATE auth_notifications SET viewed_at = ? WHERE user_id = ? AND viewed_at IS NULL AND dismissed_at IS NULL')
+		.bind(now, user.id).run();
+	const notifications = await db.prepare(`SELECT id, notification_type AS type, message, created_at AS createdAt, viewed_at AS viewedAt
+		FROM auth_notifications WHERE user_id = ? AND dismissed_at IS NULL AND (viewed_at IS NULL OR viewed_at > ?)
+		ORDER BY created_at DESC, id`).bind(user.id, now - 24 * 60 * 60 * 1000)
+		.all<{ id: string; type: string; message: string; createdAt: number; viewedAt: number | null }>();
+	return jsonResponse({ notifications: notifications.results, count: notifications.results.length }, 200, headers);
+}
+
+async function handleDismissMyNotification(request: Request, env: AuthDbEnv, user: AuthUser, encodedNotificationId: string): Promise<Response> {
+	const headers = { 'Cache-Control': 'private, no-store' };
+	const origin = request.headers.get('Origin');
+	if (!origin || origin !== new URL(request.url).origin) return jsonResponse({ error: { code: 'FORBIDDEN', message: 'Request origin not allowed' } }, 403, headers);
+	if (!env.AUTH_DB) return jsonResponse({ error: { code: 'UNAVAILABLE', message: 'Service unavailable' } }, 503, headers);
+	await ensureAuthTables(env.AUTH_DB);
+	let notificationId: string;
+	try { notificationId = decodeURIComponent(encodedNotificationId); }
+	catch { return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers); }
+	const result = await env.AUTH_DB.prepare('UPDATE auth_notifications SET dismissed_at = ? WHERE id = ? AND user_id = ? AND dismissed_at IS NULL RETURNING id')
+		.bind(Date.now(), notificationId, user.id).first();
+	return result
+		? jsonResponse({ dismissed: true }, 200, headers)
+		: jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers);
+}
+
+async function handleAmbassadorAccessRequest(request: Request, env: AuthDbEnv, user: AuthUser, url: URL): Promise<Response> {
+	const db = env.AUTH_DB;
+	const headers = { 'Cache-Control': 'private, no-store' };
+	if (!db) return jsonResponse({ error: { code: 'UNAVAILABLE', message: 'Service unavailable' } }, 503, headers);
+	const origin = request.headers.get('Origin');
+	if (!origin || origin !== url.origin) return jsonResponse({ error: { code: 'FORBIDDEN', message: 'Request origin not allowed' } }, 403, headers);
+	const contentType = request.headers.get('Content-Type')?.split(';', 1)[0].trim().toLowerCase();
+	if (contentType !== 'application/json') return jsonResponse({ error: { code: 'INVALID_REQUEST', message: 'Expected a JSON object' } }, 400, headers);
+	await ensureAuthTables(db);
+	const roles = await getUserRoles(db, user.id);
+	if (roles.includes('ambassador')) return jsonResponse({ error: { code: 'ALREADY_GRANTED', message: 'Ambassador access is already active' } }, 409, headers);
+	const recent = await db.prepare('SELECT id FROM ambassador_access_requests WHERE user_id = ? AND created_at > ? ORDER BY created_at DESC LIMIT 1')
+		.bind(user.id, Date.now() - 24 * 60 * 60 * 1000).first();
+	if (recent) return jsonResponse({ error: { code: 'REQUEST_PENDING', message: 'A request was already sent recently' } }, 409, headers);
+	const configured = getConfiguredModeratorEmails(env);
+	const roleRows = await db.prepare(`SELECT DISTINCT users.email FROM auth_users AS users
+		JOIN auth_user_roles AS roles ON roles.user_id = users.id WHERE roles.role = 'moderator'`).all<{ email: string }>();
+	for (const row of roleRows.results) configured.add(normalizeEmail(row.email));
+	if (!configured.size) return jsonResponse({ error: { code: 'UNAVAILABLE', message: 'Moderator contacts are not configured' } }, 503, headers);
+	const apiKey = (env.RESEND_API_KEY || '').trim();
+	const fromEmail = (env.AUTH_FROM_EMAIL || '').trim();
+	const moderatorPage = new URL('/moderator-page', getAuthOrigin(url, env)).toString();
+	if (!apiKey || !fromEmail) {
+		const host = new URL(request.url).hostname;
+		if (host !== 'localhost' && host !== '127.0.0.1') return jsonResponse({ error: { code: 'UNAVAILABLE', message: 'Email provider is not configured yet' } }, 503, headers);
+		console.log(`[ambassador-request][dev] ${user.email} requested Contacts access: ${moderatorPage}`);
+	} else {
+		const response = await fetch('https://api.resend.com/emails', {
+			method: 'POST',
+			headers: { Authorization: `Bearer ${apiKey}`, 'Content-Type': 'application/json' },
+			body: JSON.stringify({
+				from: fromEmail,
+				to: [...configured],
+				subject: 'ServeWell.Net Contacts access request',
+				html: `<p>${escapeHtml(user.email)} requested Ambassador access to Contacts.</p><p><a href="${escapeHtml(moderatorPage)}">Review the request on Moderator Page</a></p>`
+			})
+		});
+		if (!response.ok) return jsonResponse({ error: { code: 'UNAVAILABLE', message: 'Could not notify moderators right now' } }, 503, headers);
+	}
+	await db.prepare('INSERT INTO ambassador_access_requests (id, user_id, created_at, status) VALUES (?, ?, ?, ?)')
+		.bind(crypto.randomUUID(), user.id, Date.now(), 'sent').run();
+	return jsonResponse({ success: true, message: 'Your request was sent to the moderators.' }, 200, headers);
+}
+
 async function handleVerifyPage(request: Request, env: AuthDbEnv, url: URL): Promise<Response> {
 	const token = url.searchParams.get('token') || '';
 	const safeToken = escapeHtml(token);
+	const rawReturnTo = url.searchParams.get('returnTo');
+	const returnTo = rawReturnTo === null ? null : validatePrivateReturnTo(rawReturnTo);
+	if (rawReturnTo !== null && returnTo === null) return new Response('Invalid return destination', { status: 400, headers: { 'Cache-Control': 'private, no-store' } });
 	const hasToken = token.length > 10;
 
 	const html = [
@@ -343,6 +624,7 @@ async function handleVerifyPage(request: Request, env: AuthDbEnv, url: URL): Pro
 			? [
 				'      <form method="post" action="/api/auth/consume">',
 				`        <input type="hidden" name="token" value="${safeToken}">`,
+				returnTo === null ? '' : `        <input type="hidden" name="returnTo" value="${escapeHtml(returnTo)}">`,
 				'        <button type="submit">Continue</button>',
 				'      </form>'
 			].join('\n')
@@ -354,7 +636,7 @@ async function handleVerifyPage(request: Request, env: AuthDbEnv, url: URL): Pro
 	].join('\n');
 
 	return new Response(html, {
-		headers: { 'Content-Type': 'text/html; charset=utf-8' }
+		headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'private, no-store', 'Referrer-Policy': 'no-referrer' }
 	});
 }
 
@@ -368,6 +650,8 @@ async function handleConsumeMagicLink(request: Request, env: AuthDbEnv, url: URL
 
 	const body = await parseBody(request);
 	const token = typeof body.token === 'string' ? body.token.trim() : '';
+	const returnTo = body.returnTo === undefined ? '/' : validatePrivateReturnTo(body.returnTo);
+	if (returnTo === null) return respondConsumeFailure(request, 'Invalid return destination', 400);
 	if (!token) {
 		return respondConsumeFailure(request, 'Missing sign-in token', 400);
 	}
@@ -388,10 +672,11 @@ async function handleConsumeMagicLink(request: Request, env: AuthDbEnv, url: URL
 		return respondConsumeFailure(request, 'That sign-in link is invalid or expired. Please request a new one.', 400);
 	}
 
-	await db
-		.prepare('UPDATE auth_magic_links SET used_at = ?, consumed_ip = ?, consumed_user_agent = ? WHERE id = ? AND used_at IS NULL')
+	const consumedLink = await db
+		.prepare('UPDATE auth_magic_links SET used_at = ?, consumed_ip = ?, consumed_user_agent = ? WHERE id = ? AND used_at IS NULL RETURNING id')
 		.bind(now, getClientIp(request), request.headers.get('user-agent') || null, tokenRow.id)
-		.run();
+		.first<{ id: string }>();
+	if (!consumedLink) return respondConsumeFailure(request, 'That sign-in link is invalid or expired. Please request a new one.', 400);
 
 	let user = await db
 		.prepare('SELECT id, email FROM auth_users WHERE email = ? LIMIT 1')
@@ -402,6 +687,21 @@ async function handleConsumeMagicLink(request: Request, env: AuthDbEnv, url: URL
 		const userId = crypto.randomUUID();
 		await db.prepare('INSERT INTO auth_users (id, email, created_at) VALUES (?, ?, ?)').bind(userId, tokenRow.email, now).run();
 		user = { id: userId, email: tokenRow.email };
+	}
+	const invitationGrant = await db.prepare('SELECT role FROM auth_magic_link_role_grants WHERE magic_link_id = ?')
+		.bind(tokenRow.id).first<{ role: string }>();
+	if (invitationGrant) {
+		const existingRole = await db.prepare('SELECT role FROM auth_user_roles WHERE user_id = ? AND role = ?')
+			.bind(user.id, invitationGrant.role).first();
+		if (!existingRole) {
+			await db.prepare('INSERT OR IGNORE INTO auth_user_roles (user_id, role, created_at) VALUES (?, ?, ?)')
+				.bind(user.id, invitationGrant.role, now).run();
+			if (invitationGrant.role === 'ambassador') {
+				await db.prepare(`INSERT INTO auth_notifications (id, user_id, notification_type, message, created_at)
+					VALUES (?, ?, 'ambassador-early-access', ?, ?)`)
+					.bind(crypto.randomUUID(), user.id, 'Congratulations on receiving early access to Contacts.', now).run();
+			}
+		}
 	}
 
 	const sessionToken = randomToken(32);
@@ -435,7 +735,7 @@ async function handleConsumeMagicLink(request: Request, env: AuthDbEnv, url: URL
 		return new Response(null, {
 			status: 302,
 			headers: {
-				Location: '/',
+				Location: returnTo,
 				'Set-Cookie': cookie
 			}
 		});
@@ -461,6 +761,522 @@ async function handleLogout(request: Request, env: AuthDbEnv): Promise<Response>
 	}
 
 	return jsonResponse({ success: true }, 200, { 'Set-Cookie': clearSessionCookie() });
+}
+
+async function handleContactsInitialization(request: Request, env: AuthDbEnv, user: AuthUser): Promise<Response> {
+	const headers = { 'Cache-Control': 'private, no-store' };
+	const origin = request.headers.get('Origin');
+	if (!origin || origin !== new URL(request.url).origin) {
+		return jsonResponse({ error: { code: 'FORBIDDEN', message: 'Request origin not allowed' } }, 403, headers);
+	}
+	if (!env.AUTH_DB) return jsonResponse({ error: { code: 'UNAVAILABLE', message: 'Service unavailable' } }, 503, headers);
+	const roles = await getUserRoles(env.AUTH_DB, user.id);
+	if (!roles.includes('ambassador')) {
+		return jsonResponse({ error: { code: 'FORBIDDEN', message: 'Ambassador access required' } }, 403, headers);
+	}
+	if (request.headers.get('Content-Type')?.split(';', 1)[0].trim().toLowerCase() !== 'application/json') {
+		return jsonResponse({ error: { code: 'INVALID_REQUEST', message: 'Expected a JSON object' } }, 400, headers);
+	}
+	const reader = request.body?.getReader();
+	const decoder = new TextDecoder('utf-8', { fatal: true });
+	let body = '';
+	let size = 0;
+	try {
+		if (reader) {
+			while (true) {
+				const chunk = await reader.read();
+				if (chunk.done) break;
+				size += chunk.value.byteLength;
+				if (size > 128 * 1024) {
+					void reader.cancel();
+					return jsonResponse({ error: { code: 'PAYLOAD_TOO_LARGE', message: 'Request body too large' } }, 413, headers);
+				}
+				body += decoder.decode(chunk.value, { stream: true });
+			}
+		}
+		body += decoder.decode();
+		const parsed: unknown = JSON.parse(body);
+		if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) throw new Error('Invalid body');
+	} catch {
+		return jsonResponse({ error: { code: 'INVALID_REQUEST', message: 'Expected a JSON object' } }, 400, headers);
+	}
+	const now = Date.now();
+	const windowStart = Math.floor(now / 60000) * 60000;
+	const budget = await env.AUTH_DB.prepare(`INSERT INTO contact_mutation_limits (owner_user_id, window_start, mutation_count)
+		VALUES (?, ?, 1)
+		ON CONFLICT(owner_user_id) DO UPDATE SET
+			window_start = excluded.window_start,
+			mutation_count = CASE WHEN contact_mutation_limits.window_start = excluded.window_start THEN contact_mutation_limits.mutation_count + 1 ELSE 1 END
+		WHERE contact_mutation_limits.window_start < excluded.window_start OR contact_mutation_limits.mutation_count < 60
+		RETURNING mutation_count`).bind(user.id, windowStart).first();
+	if (!budget) {
+		return jsonResponse({ error: { code: 'RATE_LIMITED', message: 'Too many requests' } }, 429, { ...headers, 'Retry-After': String(Math.ceil((windowStart + 60000 - now) / 1000)) });
+	}
+	const list = await initializeContactsList(env.AUTH_DB, user.id);
+	return jsonResponse(list, 200, headers);
+}
+
+async function handleContactCreate(request: Request, env: AuthDbEnv, user: AuthUser): Promise<Response> {
+	const headers = { 'Cache-Control': 'private, no-store' };
+	const prepared = await prepareContactMutation(request, env, user);
+	if ('response' in prepared) return prepared.response;
+	const { database, payload } = prepared;
+	if (!Number.isSafeInteger(payload.baseRevision) || !payload.fields || typeof payload.fields !== 'object' || Array.isArray(payload.fields)) {
+		return jsonResponse({ error: { code: 'INVALID_REQUEST', message: 'Expected a revision and field object' } }, 400, headers);
+	}
+	const result = await createContact(database, user.id, payload.fields as Record<string, unknown>, payload.baseRevision as number);
+	if (result.status === 'created' && result.id) {
+		const snapshot = await readContactsSnapshot(database, user.id);
+		const contact = snapshot?.contacts.find(item => item.id === result.id);
+		return contact
+			? jsonResponse({ ...contact, listRevision: result.listRevision }, 201, headers)
+			: jsonResponse({ error: { code: 'UNAVAILABLE', message: 'Contact could not be loaded' } }, 503, headers);
+	}
+	if (result.status === 'stale') return jsonResponse({ error: { code: 'STALE_REVISION', message: 'Contacts changed; refresh and try again' } }, 409, headers);
+	if (result.status === 'duplicate') {
+		return jsonResponse({ error: { code: 'VALIDATION_FAILED', message: 'Review the highlighted fields' }, fieldErrors: { 'contact.unique-name': 'A contact with this name already exists' } }, 400, headers);
+	}
+	if (result.status === 'invalid') {
+		return jsonResponse({ error: { code: 'VALIDATION_FAILED', message: 'Review the highlighted fields' }, fieldErrors: result.fieldErrors || {} }, 400, headers);
+	}
+	return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers);
+}
+
+async function handleFriendContactCreate(request: Request, env: AuthDbEnv, user: AuthUser, encodedTargetId: string): Promise<Response> {
+	const headers = { 'Cache-Control': 'private, no-store' };
+	const prepared = await prepareContactMutation(request, env, user);
+	if ('response' in prepared) return prepared.response;
+	const { database, payload } = prepared;
+	if (!Number.isSafeInteger(payload.baseRevision) || typeof payload.uniqueName !== 'string') {
+		return jsonResponse({ error: { code: 'INVALID_REQUEST', message: 'Expected a revision and unique name' } }, 400, headers);
+	}
+	let targetId: string;
+	try {
+		targetId = decodeURIComponent(encodedTargetId);
+	} catch {
+		return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers);
+	}
+	const result = await createFriendContact(database, user.id, targetId, payload.uniqueName, payload.baseRevision as number);
+	if (result.status === 'created' && result.id) {
+		const snapshot = await readContactsSnapshot(database, user.id);
+		const contact = snapshot?.contacts.find(item => item.id === result.id);
+		return contact
+			? jsonResponse({ ...contact, listRevision: result.listRevision }, 201, headers)
+			: jsonResponse({ error: { code: 'UNAVAILABLE', message: 'Contact could not be loaded' } }, 503, headers);
+	}
+	if (result.status === 'stale') return jsonResponse({ error: { code: 'STALE_REVISION', message: 'Contacts changed; refresh and try again' } }, 409, headers);
+	if (result.status === 'duplicate') {
+		return jsonResponse({ error: { code: 'VALIDATION_FAILED', message: 'Review the highlighted fields' }, fieldErrors: { 'contact.unique-name': 'A contact with this name already exists' } }, 400, headers);
+	}
+	if (result.status === 'invalid') {
+		return jsonResponse({ error: { code: 'VALIDATION_FAILED', message: 'Review the highlighted fields' }, fieldErrors: result.fieldErrors || { 'contact.unique-name': 'Invalid name' } }, 400, headers);
+	}
+	return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers);
+}
+
+async function handleContactUpdate(request: Request, env: AuthDbEnv, user: AuthUser, encodedContactId: string): Promise<Response> {
+	const headers = { 'Cache-Control': 'private, no-store' };
+	const prepared = await prepareContactMutation(request, env, user);
+	if ('response' in prepared) return prepared.response;
+	const { database, payload } = prepared;
+	if (!Number.isSafeInteger(payload.baseRevision) || !payload.fields || typeof payload.fields !== 'object' || Array.isArray(payload.fields)) {
+		return jsonResponse({ error: { code: 'INVALID_REQUEST', message: 'Expected a revision and field object' } }, 400, headers);
+	}
+	let contactId: string;
+	try {
+		contactId = decodeURIComponent(encodedContactId);
+	} catch {
+		return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers);
+	}
+	const result = await updateContact(database, user.id, contactId, payload.fields as Record<string, unknown>, payload.baseRevision as number);
+	if (result.status === 'updated') {
+		const snapshot = await readContactsSnapshot(database, user.id);
+		const contact = snapshot?.contacts.find(item => item.id === contactId);
+		return contact
+			? jsonResponse({ ...contact, listRevision: result.listRevision }, 200, headers)
+			: jsonResponse({ error: { code: 'UNAVAILABLE', message: 'Contact could not be loaded' } }, 503, headers);
+	}
+	if (result.status === 'stale') return jsonResponse({ error: { code: 'STALE_REVISION', message: 'Contacts changed; refresh and try again' } }, 409, headers);
+	if (result.status === 'duplicate') {
+		return jsonResponse({ error: { code: 'VALIDATION_FAILED', message: 'Review the highlighted fields' }, fieldErrors: { 'contact.unique-name': 'A contact with this name already exists' } }, 400, headers);
+	}
+	if (result.status === 'invalid') {
+		return jsonResponse({ error: { code: 'VALIDATION_FAILED', message: 'Review the highlighted fields' }, fieldErrors: result.fieldErrors || {} }, 400, headers);
+	}
+	return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers);
+}
+
+async function handleContactTrash(request: Request, env: AuthDbEnv, user: AuthUser, encodedContactId: string): Promise<Response> {
+	const headers = { 'Cache-Control': 'private, no-store' };
+	const prepared = await prepareContactMutation(request, env, user, undefined, false);
+	if ('response' in prepared) return prepared.response;
+	const { database, payload } = prepared;
+	if (!Number.isSafeInteger(payload.baseRevision)) return jsonResponse({ error: { code: 'INVALID_REQUEST', message: 'Expected a Contacts revision' } }, 400, headers);
+	let contactId: string;
+	try { contactId = decodeURIComponent(encodedContactId); }
+	catch { return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers); }
+	const result = await trashContact(database, user.id, contactId, payload.baseRevision as number);
+	if (result.status === 'trashed') return jsonResponse({ deleted: true, listRevision: result.listRevision }, 200, headers);
+	if (result.status === 'stale') return jsonResponse({ error: { code: 'STALE_REVISION', message: 'Contacts changed; refresh and try again' } }, 409, headers);
+	if (result.status === 'conflict') return jsonResponse({ error: { code: 'CONFLICT', message: 'Contact could not be moved to Trash' } }, 409, headers);
+	if (result.status === 'invalid') return jsonResponse({ error: { code: 'INVALID_REQUEST', message: 'Expected a Contacts revision' } }, 400, headers);
+	return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers);
+}
+
+async function handleContactRestore(request: Request, env: AuthDbEnv, user: AuthUser, encodedContactId: string): Promise<Response> {
+	const headers = { 'Cache-Control': 'private, no-store' };
+	const prepared = await prepareContactMutation(request, env, user);
+	if ('response' in prepared) return prepared.response;
+	const { database, payload } = prepared;
+	if (!Number.isSafeInteger(payload.baseRevision) || (payload.uniqueName !== undefined && typeof payload.uniqueName !== 'string')) {
+		return jsonResponse({ error: { code: 'INVALID_REQUEST', message: 'Expected a Contacts revision and optional new name' } }, 400, headers);
+	}
+	let contactId: string;
+	try { contactId = decodeURIComponent(encodedContactId); }
+	catch { return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers); }
+	const result = await restoreContact(database, user.id, contactId, payload.baseRevision as number, payload.uniqueName);
+	if (result.status === 'restored') return jsonResponse({ id: result.id, uniqueName: result.uniqueName, listRevision: result.listRevision }, 200, headers);
+	if (result.status === 'duplicate') return jsonResponse({ error: { code: 'NAME_IN_USE', message: 'Choose a new unique name before restoring this contact' } }, 409, headers);
+	if (result.status === 'stale') return jsonResponse({ error: { code: 'STALE_REVISION', message: 'Contacts changed; refresh and try again' } }, 409, headers);
+	if (result.status === 'invalid') return jsonResponse({ error: { code: 'VALIDATION_FAILED', message: 'Enter a valid unique name' } }, 400, headers);
+	return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers);
+}
+
+async function handleContactGroupsReplace(request: Request, env: AuthDbEnv, user: AuthUser, encodedContactId: string): Promise<Response> {
+	const headers = { 'Cache-Control': 'private, no-store' };
+	const prepared = await prepareContactMutation(request, env, user);
+	if ('response' in prepared) return prepared.response;
+	const { database, payload } = prepared;
+	if (!Number.isSafeInteger(payload.baseRevision) || !Array.isArray(payload.groupNames)) {
+		return jsonResponse({ error: { code: 'INVALID_REQUEST', message: 'Expected a revision and group name list' } }, 400, headers);
+	}
+	let contactId: string;
+	try {
+		contactId = decodeURIComponent(encodedContactId);
+	} catch {
+		return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers);
+	}
+	const result = await replaceContactGroups(database, user.id, contactId, payload.groupNames, payload.baseRevision as number);
+	if (result.status === 'updated') return jsonResponse({ listRevision: result.listRevision, groups: result.groups }, 200, headers);
+	if (result.status === 'stale') return jsonResponse({ error: { code: 'STALE_REVISION', message: 'Contacts changed; refresh and try again' } }, 409, headers);
+	if (result.status === 'invalid') {
+		return jsonResponse({ error: { code: 'VALIDATION_FAILED', message: 'Review the highlighted fields' }, fieldErrors: result.fieldErrors || {} }, 400, headers);
+	}
+	return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers);
+}
+
+async function handleContactFriendsReplace(request: Request, env: AuthDbEnv, user: AuthUser, encodedContactId: string): Promise<Response> {
+	const headers = { 'Cache-Control': 'private, no-store' };
+	const prepared = await prepareContactMutation(request, env, user);
+	if ('response' in prepared) return prepared.response;
+	const { database, payload } = prepared;
+	if (!Number.isSafeInteger(payload.baseRevision) || !Array.isArray(payload.friendIds)) {
+		return jsonResponse({ error: { code: 'INVALID_REQUEST', message: 'Expected a revision and Friend ID list' } }, 400, headers);
+	}
+	let contactId: string;
+	try { contactId = decodeURIComponent(encodedContactId); }
+	catch { return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers); }
+	const result = await replaceContactFriends(database, user.id, contactId, payload.friendIds, payload.baseRevision as number);
+	if (result.status === 'updated') return jsonResponse({ listRevision: result.listRevision }, 200, headers);
+	if (result.status === 'invalid') return jsonResponse({ error: { code: 'VALIDATION_FAILED', message: 'Review the Friend selection' }, fieldErrors: result.fieldErrors || {} }, 400, headers);
+	if (result.status === 'stale') return jsonResponse({ error: { code: 'STALE_REVISION', message: 'Contacts changed; refresh and try again' } }, 409, headers);
+	return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers);
+}
+
+async function handleContactImport(request: Request, env: AuthDbEnv, user: AuthUser): Promise<Response> {
+	const headers = { 'Cache-Control': 'private, no-store' };
+	const prepared = await prepareContactMutation(request, env, user, payload => payload.confirm === true);
+	if ('response' in prepared) return prepared.response;
+	const { database, payload } = prepared;
+	if (!Number.isSafeInteger(payload.baseRevision) || typeof payload.csv !== 'string' || typeof payload.confirm !== 'boolean') {
+		return jsonResponse({ error: { code: 'INVALID_REQUEST', message: 'Expected CSV text, a Contacts revision, and a confirmation flag' } }, 400, headers);
+	}
+	let result;
+	try {
+		result = payload.confirm
+			? await commitContactImport(database, user.id, payload.csv, payload.baseRevision as number)
+			: await previewContactImport(database, user.id, payload.csv, payload.baseRevision as number);
+	} catch {
+		return jsonResponse({ error: { code: 'CONFLICT', message: 'Import could not be committed; refresh and preview again' } }, 409, headers);
+	}
+	if (result.status === 'valid') return jsonResponse(result, 200, headers);
+	if (result.status === 'imported') return jsonResponse(result, 200, headers);
+	if (result.status === 'invalid') return jsonResponse(result, payload.confirm ? 400 : 200, headers);
+	if (result.status === 'stale') return jsonResponse(result, 409, headers);
+	if (result.status === 'not-found') return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers);
+	return jsonResponse({ error: { code: 'CONFLICT', message: 'Import could not be committed; refresh and preview again' } }, 409, headers);
+}
+
+async function handleContactPopoverNoteCreate(request: Request, env: AuthDbEnv, user: AuthUser): Promise<Response> {
+	const headers = { 'Cache-Control': 'private, no-store' };
+	const prepared = await prepareContactMutation(request, env, user);
+	if ('response' in prepared) return prepared.response;
+	const { database, payload } = prepared;
+	if (!Number.isSafeInteger(payload.baseRevision) || typeof payload.targetContactId !== 'string') {
+		return jsonResponse({ error: { code: 'INVALID_REQUEST', message: 'Expected a revision and contact ID' } }, 400, headers);
+	}
+	const result = await createContactPopoverNote(database, user.id, payload.targetContactId, { body: payload.body, isPrivate: payload.isPrivate }, payload.baseRevision as number);
+	if (result.status === 'created') {
+		const { status: _status, ...note } = result;
+		return jsonResponse(note, 201, headers);
+	}
+	if (result.status === 'invalid') return jsonResponse({ error: { code: 'VALIDATION_FAILED', message: 'Enter a nonempty note of 1,000 characters or fewer' } }, 400, headers);
+	if (result.status === 'stale') return jsonResponse({ error: { code: 'STALE_REVISION', message: 'Contacts changed; refresh and try again' } }, 409, headers);
+	return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers);
+}
+
+async function handleContactPopoverNoteUpdate(request: Request, env: AuthDbEnv, user: AuthUser, encodedNoteId: string): Promise<Response> {
+	const headers = { 'Cache-Control': 'private, no-store' };
+	const prepared = await prepareContactMutation(request, env, user);
+	if ('response' in prepared) return prepared.response;
+	const { database, payload } = prepared;
+	if (!Number.isSafeInteger(payload.baseRevision)) return jsonResponse({ error: { code: 'INVALID_REQUEST', message: 'Expected a Contacts revision' } }, 400, headers);
+	let noteId: string;
+	try { noteId = decodeURIComponent(encodedNoteId); }
+	catch { return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers); }
+	const result = await updateContactPopoverNote(database, user.id, noteId, { body: payload.body, isPrivate: payload.isPrivate }, payload.baseRevision as number);
+	if (result.status === 'updated') {
+		const { status: _status, ...note } = result;
+		return jsonResponse(note, 200, headers);
+	}
+	if (result.status === 'invalid') return jsonResponse({ error: { code: 'VALIDATION_FAILED', message: 'Enter a nonempty note of 1,000 characters or fewer' } }, 400, headers);
+	if (result.status === 'stale') return jsonResponse({ error: { code: 'STALE_REVISION', message: 'Contacts changed; refresh and try again' } }, 409, headers);
+	return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers);
+}
+
+async function handleContactPopoverNoteDelete(request: Request, env: AuthDbEnv, user: AuthUser, encodedNoteId: string): Promise<Response> {
+	const headers = { 'Cache-Control': 'private, no-store' };
+	const prepared = await prepareContactMutation(request, env, user, undefined, false);
+	if ('response' in prepared) return prepared.response;
+	const { database, payload } = prepared;
+	if (!Number.isSafeInteger(payload.baseRevision)) return jsonResponse({ error: { code: 'INVALID_REQUEST', message: 'Expected a Contacts revision' } }, 400, headers);
+	let noteId: string;
+	try { noteId = decodeURIComponent(encodedNoteId); }
+	catch { return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers); }
+	const result = await deleteContactPopoverNote(database, user.id, noteId, payload.baseRevision as number);
+	if (result.status === 'deleted') return jsonResponse({ deleted: true, listRevision: result.listRevision }, 200, headers);
+	if (result.status === 'stale') return jsonResponse({ error: { code: 'STALE_REVISION', message: 'Contacts changed; refresh and try again' } }, 409, headers);
+	return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers);
+}
+
+async function handleContactGroupCreate(request: Request, env: AuthDbEnv, user: AuthUser): Promise<Response> {
+	const headers = { 'Cache-Control': 'private, no-store' };
+	const prepared = await prepareContactMutation(request, env, user);
+	if ('response' in prepared) return prepared.response;
+	const { database, payload } = prepared;
+	if (!Number.isSafeInteger(payload.baseRevision) || typeof payload.groupName !== 'string') {
+		return jsonResponse({ error: { code: 'INVALID_REQUEST', message: 'Expected a revision and group name' } }, 400, headers);
+	}
+	const result = await createContactGroup(database, user.id, payload.groupName, payload.baseRevision as number);
+	if (result.status === 'created') return jsonResponse(result, 201, headers);
+	if (result.status === 'duplicate') return jsonResponse({ error: { code: 'VALIDATION_FAILED', message: 'A group with this name already exists' }, fieldErrors: { groupName: 'A group with this name already exists' } }, 400, headers);
+	if (result.status === 'invalid') return jsonResponse({ error: { code: 'VALIDATION_FAILED', message: 'Enter a valid group name' }, fieldErrors: { groupName: 'Enter a valid group name' } }, 400, headers);
+	if (result.status === 'stale') return jsonResponse({ error: { code: 'STALE_REVISION', message: 'Contacts changed; refresh and try again' } }, 409, headers);
+	return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers);
+}
+
+async function handleContactGroupRename(request: Request, env: AuthDbEnv, user: AuthUser, encodedGroupId: string): Promise<Response> {
+	const headers = { 'Cache-Control': 'private, no-store' };
+	const prepared = await prepareContactMutation(request, env, user);
+	if ('response' in prepared) return prepared.response;
+	const { database, payload } = prepared;
+	if (!Number.isSafeInteger(payload.baseRevision) || typeof payload.groupName !== 'string' ) {
+		return jsonResponse({ error: { code: 'INVALID_REQUEST', message: 'Expected a revision and group name' } }, 400, headers);
+	}
+	let groupId: string;
+	try { groupId = decodeURIComponent(encodedGroupId); }
+	catch { return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers); }
+	const result = await renameContactGroup(database, user.id, groupId, payload.groupName, payload.baseRevision as number);
+	if (result.status === 'renamed') return jsonResponse(result, 200, headers);
+	if (result.status === 'duplicate') return jsonResponse({ error: { code: 'VALIDATION_FAILED', message: 'A group with this name already exists' }, fieldErrors: { groupName: 'A group with this name already exists' } }, 400, headers);
+	if (result.status === 'invalid') return jsonResponse({ error: { code: 'VALIDATION_FAILED', message: 'Enter a valid group name' }, fieldErrors: { groupName: 'Enter a valid group name' } }, 400, headers);
+	if (result.status === 'stale') return jsonResponse({ error: { code: 'STALE_REVISION', message: 'Contacts changed; refresh and try again' } }, 409, headers);
+	return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers);
+}
+
+async function handleContactGroupDelete(request: Request, env: AuthDbEnv, user: AuthUser, encodedGroupId: string): Promise<Response> {
+	const headers = { 'Cache-Control': 'private, no-store' };
+	const prepared = await prepareContactMutation(request, env, user);
+	if ('response' in prepared) return prepared.response;
+	const { database, payload } = prepared;
+	if (!Number.isSafeInteger(payload.baseRevision)) return jsonResponse({ error: { code: 'INVALID_REQUEST', message: 'Expected a Contacts revision' } }, 400, headers);
+	let groupId: string;
+	try { groupId = decodeURIComponent(encodedGroupId); }
+	catch { return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers); }
+	const result = await deleteContactGroup(database, user.id, groupId, payload.baseRevision as number);
+	if (result.status === 'deleted') return jsonResponse({ deleted: true, listRevision: result.listRevision }, 200, headers);
+	if (result.status === 'stale') return jsonResponse({ error: { code: 'STALE_REVISION', message: 'Contacts changed; refresh and try again' } }, 409, headers);
+	if (result.status === 'invalid') return jsonResponse({ error: { code: 'INVALID_REQUEST', message: 'Expected a Contacts revision' } }, 400, headers);
+	return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers);
+}
+
+async function prepareContactMutation(request: Request, env: AuthDbEnv, user: AuthUser, shouldConsumeBudget: (payload: Record<string, unknown>) => boolean = () => true, requireAmbassador = true): Promise<{ database: D1Database; payload: Record<string, unknown> } | { response: Response }> {
+	const headers = { 'Cache-Control': 'private, no-store' };
+	const origin = request.headers.get('Origin');
+	if (!origin || origin !== new URL(request.url).origin) {
+		return { response: jsonResponse({ error: { code: 'FORBIDDEN', message: 'Request origin not allowed' } }, 403, headers) };
+	}
+	const database = env.AUTH_DB;
+	if (!database) return { response: jsonResponse({ error: { code: 'UNAVAILABLE', message: 'Service unavailable' } }, 503, headers) };
+	const roles = await getUserRoles(database, user.id);
+	if (requireAmbassador && !roles.includes('ambassador')) {
+		return { response: jsonResponse({ error: { code: 'FORBIDDEN', message: 'Ambassador access required' } }, 403, headers) };
+	}
+	if (request.headers.get('Content-Type')?.split(';', 1)[0].trim().toLowerCase() !== 'application/json') {
+		return { response: jsonResponse({ error: { code: 'INVALID_REQUEST', message: 'Expected a JSON object' } }, 400, headers) };
+	}
+	const reader = request.body?.getReader();
+	const decoder = new TextDecoder('utf-8', { fatal: true });
+	let body = '';
+	let size = 0;
+	try {
+		if (reader) {
+			while (true) {
+				const chunk = await reader.read();
+				if (chunk.done) break;
+				size += chunk.value.byteLength;
+				if (size > 128 * 1024) {
+					void reader.cancel();
+					return { response: jsonResponse({ error: { code: 'PAYLOAD_TOO_LARGE', message: 'Request body too large' } }, 413, headers) };
+				}
+				body += decoder.decode(chunk.value, { stream: true });
+			}
+		}
+		body += decoder.decode();
+	} catch {
+		return { response: jsonResponse({ error: { code: 'INVALID_REQUEST', message: 'Expected a JSON object' } }, 400, headers) };
+	}
+	let parsed: unknown;
+	try {
+		parsed = JSON.parse(body);
+	} catch {
+		return { response: jsonResponse({ error: { code: 'INVALID_REQUEST', message: 'Expected a JSON object' } }, 400, headers) };
+	}
+	if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {
+		return { response: jsonResponse({ error: { code: 'INVALID_REQUEST', message: 'Expected a JSON object' } }, 400, headers) };
+	}
+	const payload = parsed as Record<string, unknown>;
+	if (shouldConsumeBudget(payload)) {
+		const now = Date.now();
+		const windowStart = Math.floor(now / 60000) * 60000;
+		const budget = await database.prepare(`INSERT INTO contact_mutation_limits (owner_user_id, window_start, mutation_count)
+			VALUES (?, ?, 1)
+			ON CONFLICT(owner_user_id) DO UPDATE SET
+				window_start = excluded.window_start,
+				mutation_count = CASE WHEN contact_mutation_limits.window_start = excluded.window_start THEN contact_mutation_limits.mutation_count + 1 ELSE 1 END
+			WHERE contact_mutation_limits.window_start < excluded.window_start OR contact_mutation_limits.mutation_count < 60
+			RETURNING mutation_count`).bind(user.id, windowStart).first();
+		if (!budget) {
+			return { response: jsonResponse({ error: { code: 'RATE_LIMITED', message: 'Too many requests' } }, 429, { ...headers, 'Retry-After': String(Math.ceil((windowStart + 60000 - now) / 1000)) }) };
+		}
+	}
+	return { database, payload };
+}
+
+function validatePrivateReturnTo(value: unknown): string | null {
+	if (typeof value !== 'string' || value.length > 2048 || /[\u0000-\u0020\u007f\\]/.test(value)) return null;
+	if (!value.startsWith('/') || value.startsWith('//')) return null;
+	try {
+		const url = new URL(value, 'https://return.invalid');
+		const rawPath = value.split(/[?#]/, 1)[0];
+		const decodedPath = decodeURIComponent(rawPath);
+		if (url.origin !== 'https://return.invalid' || /[\u0000-\u0020\u007f\\]/.test(decodedPath)) return null;
+		if (decodedPath.split('/').some(segment => segment === '.' || segment === '..')) return null;
+		if (decodedPath !== '/my' && !decodedPath.startsWith('/my/')) return null;
+		if (/%2f|%5c/i.test(rawPath)) return null;
+		return `${url.pathname}${url.search}${url.hash}`;
+	} catch {
+		return null;
+	}
+}
+
+async function handlePrivateArea(request: Request, env: AuthDbEnv, url: URL): Promise<Response> {
+	const headers = { 'Cache-Control': 'private, no-store' };
+	if (request.method !== 'GET' && request.method !== 'HEAD') {
+		return new Response('Method not allowed', { status: 405, headers: { ...headers, Allow: 'GET, HEAD' } });
+	}
+	if (url.pathname === '/my') {
+		return new Response(null, { status: 302, headers: { ...headers, Location: '/my/' } });
+	}
+	const user = await requireAuthUser(request, env);
+	if (user) {
+		if (url.pathname === '/my/') {
+			const roles = env.AUTH_DB ? await getUserRoles(env.AUTH_DB, user.id) : [];
+			const hasList = await userHasContactsList(env.AUTH_DB, user.id);
+			return new Response(privateIndexPage(roles.includes('ambassador') || hasList, hasList, roles.includes('ambassador'), user.displayName || user.email), { headers: { ...headers, 'Content-Type': 'text/html; charset=utf-8' } });
+		}
+		if (url.pathname === '/my/contacts/preview/') {
+			const fixture = {
+				id: 'sample-contacts-list',
+				listRevision: 0,
+				templateVersion: 1,
+				schemaId: 'sample-contact-schema',
+				groups: [
+					{ id: 'sample-group-choir', groupName: 'Choir' },
+					{ id: 'sample-group-youth', groupName: 'Youth' }
+				],
+				contacts: [
+					{ id: '11111111-1111-4111-8111-111111111111', uniqueName: 'Alice Morgan', casualName: 'Al', birthdate: '1992-04-17', otherNotes: 'Coordinates the Thursday choir rehearsal.\nPrefers email in the afternoon.', revision: 0, groupIds: ['sample-group-choir'], friendIds: ['22222222-2222-4222-8222-222222222222'] },
+					{ id: '22222222-2222-4222-8222-222222222222', uniqueName: 'Jordan Lee', casualName: 'Jordy', birthdate: '1988-11-03', otherNotes: 'Volunteer coordinator.\nAvailable most weekends.', revision: 0, groupIds: ['sample-group-choir', 'sample-group-youth'], friendIds: ['11111111-1111-4111-8111-111111111111'] },
+					{ id: '33333333-3333-4333-8333-333333333333', uniqueName: 'Maya Patel', casualName: null, birthdate: null, otherNotes: 'New to the group; interested in youth mentoring.', revision: 0, groupIds: ['sample-group-youth'], friendIds: [] },
+					{ id: '44444444-4444-4444-8444-444444444444', uniqueName: 'Sam Rivera', casualName: 'Sam', birthdate: '1995-08-22', otherNotes: 'Can help with transportation. Sample reference: [Alice Morgan](#contact-11111111-1111-4111-8111-111111111111)', revision: 0, groupIds: [], friendIds: [] }
+				]
+			};
+			const notes = { byTarget: {
+				'11111111-1111-4111-8111-111111111111': [{ id: 'sample-popover-public', body: 'Great at helping new choir members feel welcome. More info: https://example.org/choir', isPrivate: false, createdAt: 1, updatedAt: 1 }],
+				'22222222-2222-4222-8222-222222222222': [{ id: 'sample-popover-private', body: 'Private sample note: follow up about the schedule next month.', isPrivate: true, createdAt: 2, updatedAt: 2 }]
+			} };
+			return new Response(privateContactsPage(false, notes, false, false, fixture), { headers: { ...headers, 'Content-Type': 'text/html; charset=utf-8' } });
+		}
+		if (url.pathname === '/my/contacts/' && env.AUTH_DB) {
+			const roles = await getUserRoles(env.AUTH_DB, user.id);
+			const hasList = await userHasContactsList(env.AUTH_DB, user.id);
+			if (roles.includes('ambassador') || hasList) {
+				const notes = hasList ? await readContactPopoverNotes(env.AUTH_DB, user.id) : { byTarget: {} };
+				return new Response(privateContactsPage(roles.includes('ambassador'), notes, hasList, hasList), { headers: { ...headers, 'Content-Type': 'text/html; charset=utf-8' } });
+			}
+		}
+		if (url.pathname === '/my/contacts/trash/' && env.AUTH_DB) {
+			const roles = await getUserRoles(env.AUTH_DB, user.id);
+			if (roles.includes('ambassador') || await userHasContactsList(env.AUTH_DB, user.id)) {
+				return new Response(privateContactTrashPage(roles.includes('ambassador')), { headers: { ...headers, 'Content-Type': 'text/html; charset=utf-8' } });
+			}
+		}
+		if (url.pathname === '/my/contact-groups/' && env.AUTH_DB) {
+			const roles = await getUserRoles(env.AUTH_DB, user.id);
+			const hasList = await userHasContactsList(env.AUTH_DB, user.id);
+			if (roles.includes('ambassador') || hasList) {
+				return new Response(privateContactGroupsPage(roles.includes('ambassador')), { headers: { ...headers, 'Content-Type': 'text/html; charset=utf-8' } });
+			}
+		}
+		if (url.pathname === '/my/contacts/_fields' && env.AUTH_DB) {
+			const schema = await env.AUTH_DB.prepare(`SELECT lists.contact_template_version AS version, schemas.definition_json AS definition
+				FROM contact_lists AS lists JOIN contact_local_schemas AS schemas
+				ON schemas.id = lists.contact_schema_id AND schemas.list_id = lists.id
+				WHERE lists.owner_user_id = ? AND lists.contact_template_id = 'contact'`).bind(user.id)
+				.first<{ version: number; definition: string }>();
+			if (schema) {
+				const definition: ReturnType<typeof import('./contacts/templates').getFormTemplate> = JSON.parse(schema.definition);
+				if (definition && definition.templateId === 'contact' && definition.version === schema.version) {
+					return new Response(privateFieldsPage(definition.fields, schema.version), { headers: { ...headers, 'Content-Type': 'text/html; charset=utf-8' } });
+				}
+			}
+			const roles = await getUserRoles(env.AUTH_DB, user.id);
+			const template = roles.includes('ambassador') ? getFormTemplate('contact', 1) : null;
+			if (template) return new Response(privateFieldsPage(template.fields, template.version), { headers: { ...headers, 'Content-Type': 'text/html; charset=utf-8' } });
+		}
+		return new Response('Not found', { status: 404, headers });
+	}
+	return new Response(privateSignInPage(), { headers: { ...headers, 'Content-Type': 'text/html; charset=utf-8' } });
+}
+
+async function userHasContactsList(database: D1Database | undefined, userId: string): Promise<boolean> {
+	if (!database) return false;
+	try {
+		return Boolean(await database.prepare('SELECT id FROM contact_lists WHERE owner_user_id = ?').bind(userId).first());
+	} catch {
+		return false;
+	}
 }
 
 async function handleAuthMe(request: Request, env: AuthDbEnv): Promise<Response> {
@@ -972,7 +1788,7 @@ async function handleSaveVerseCommentary(request: Request, env: AuthDbEnv): Prom
 		await db
 			.prepare(
 				`UPDATE verse_commentary_submissions
-				 SET god_and_plan = ?, examples_of_success = ?, memory_helps = ?, related_texts = ?, updated_at = ?, submitted_at = ?, moderation_notes = NULL, moderator_user_id = NULL, contributor_history_json = ?
+				 SET god_and_plan = ?, examples_of_success = ?, memory_helps = ?, related_texts = ?, updated_at = ?, submitted_at = ?, moderation_notes = NULL, moderator_user_id = ?, contributor_history_json = ?
 				 WHERE id = ?`
 			)
 			.bind(entry.godAndPlan, entry.examplesOfSuccess, entry.memoryHelps, entry.relatedTexts, now, now, serializeContributorHistory(history), existingPending.id)
@@ -1274,14 +2090,14 @@ async function requireAuthUser(request: Request, env: AuthDbEnv): Promise<AuthUs
 	const row = await db
 		.prepare(
 			`SELECT s.id, s.user_id, s.session_hash, s.created_at, s.last_seen_at, s.expires_at, s.absolute_expires_at, s.revoked_at,
-			        u.email
+			        u.email, u.known_name
 			 FROM auth_sessions s
 			 JOIN auth_users u ON u.id = s.user_id
 			 WHERE s.session_hash = ?
 			 LIMIT 1`
 		)
 		.bind(sessionHash)
-		.first<(AuthSession & { email: string })>();
+		.first<(AuthSession & { email: string; known_name: string | null })>();
 
 	if (!row) return null;
 	if (row.revoked_at) return null;
@@ -1292,7 +2108,7 @@ async function requireAuthUser(request: Request, env: AuthDbEnv): Promise<AuthUs
 		.bind(now, Math.min(now + SESSION_IDLE_MS, row.absolute_expires_at), row.id)
 		.run();
 
-	const user = { id: row.user_id, email: row.email };
+	const user = { id: row.user_id, email: row.email, displayName: row.known_name };
 	await ensureConfiguredDeveloperRole(db, env, user);
 	await ensureConfiguredModeratorRole(db, env, user);
 	return user;
@@ -1443,7 +2259,8 @@ async function sendMagicLinkEmail(
 	request: Request,
 	env: AuthDbEnv,
 	email: string,
-	magicLink: string
+	magicLink: string,
+	copy: { subject: string; intro: string } = { subject: 'Your ServeWell.Net sign-in link', intro: 'Sign in to ServeWell.Net:' }
 ): Promise<{ ok: true; devLink?: string } | { ok: false; error: string }> {
 	const apiKey = (env.RESEND_API_KEY || '').trim();
 	const fromEmail = (env.AUTH_FROM_EMAIL || '').trim();
@@ -1458,7 +2275,7 @@ async function sendMagicLinkEmail(
 	}
 
 	const html = [
-		'<p>Sign in to ServeWell.Net:</p>',
+		`<p>${escapeHtml(copy.intro)}</p>`,
 		`<p><a href="${escapeHtml(magicLink)}">${escapeHtml(magicLink)}</a></p>`,
 		'<p>This link expires in 15 minutes and can only be used once.</p>'
 	].join('');
@@ -1472,7 +2289,7 @@ async function sendMagicLinkEmail(
 		body: JSON.stringify({
 			from: fromEmail,
 			to: [email],
-			subject: 'Your ServeWell.Net sign-in link',
+			subject: copy.subject,
 			html
 		})
 	});

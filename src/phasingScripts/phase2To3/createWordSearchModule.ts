@@ -20,6 +20,7 @@ import {
   loadTradIndex,
   prefetchTradIndex,
 } from './wordSearchFetch';
+import { searchContactsSnapshot, type ContactsSearchField, type ContactsSearchNotes, type ContactsSearchSnapshot } from './contactsSearchLogic';
 
 // ---------------------------------------------------------------------------
 // Constants
@@ -31,6 +32,12 @@ const RESULTS_ID        = 'ws-search-results';
 const TOPBAR_BTN_ID     = 'ws-search-topbar-btn';
 const BOTTOMBAR_BTN_ID  = 'ws-search-bottombar-btn';
 const MAX_DISPLAYED     = 50;
+
+type SearchScope = 'this-page' | 'bible' | 'contacts';
+let activeScope: SearchScope = 'bible';
+let contactsSnapshot: ContactsSearchSnapshot | null = null;
+let contactsNotes: ContactsSearchNotes = {};
+let contactsLoadPromise: Promise<boolean> | null = null;
 
 // ---------------------------------------------------------------------------
 // Book-code → display name (mirrors wordPageEntry.ts)
@@ -253,6 +260,7 @@ const STYLES = `
   gap: 0;
 }
 #ws-search-popover:not(:popover-open) { display: none; }
+#ws-see-text-bar[hidden] { display: none; }
 
 #ws-search-input {
   width: 100%;
@@ -264,6 +272,25 @@ const STYLES = `
   color: var(--fg);
   box-sizing: border-box;
 }
+
+#ws-search-scopes, #ws-contacts-search-fields { display: flex; flex-wrap: wrap; gap: .45rem .8rem; border: 0; padding: .35rem 0; margin: 0; font-size: .82rem; color: var(--fg); }
+#ws-search-scopes label, #ws-contacts-search-fields label { display: inline-flex; align-items: center; gap: .25rem; color: var(--fg); }
+#ws-search-popover input, #ws-search-popover select, #ws-search-popover button { color: var(--fg); }
+#ws-search-popover input[type="radio"], #ws-search-popover input[type="checkbox"] { accent-color: #2563eb; }
+#ws-contacts-search-options { display: grid; gap: .35rem; padding: .2rem 0 .45rem; }
+#ws-contacts-search-options[hidden] { display: none; }
+#ws-contacts-group-filter { border-top: 1px solid var(--border); padding-top: .25rem; color: var(--fg); }
+#ws-contacts-group-filter summary { cursor: pointer; color: var(--fg); font-size: .84rem; }
+#ws-contacts-group-options { display: flex; flex-wrap: wrap; gap: .3rem .65rem; padding: .4rem 0 .1rem; }
+#ws-contacts-group-options label { display: inline-flex; align-items: center; gap: .25rem; color: var(--fg); font-size: .8rem; }
+#ws-contacts-group-empty { color: var(--muted); font-size: .78rem; }
+.ws-contact-result { display: grid; gap: .15rem; padding: .45rem .5rem; color: var(--fg); text-decoration: none; }
+.ws-contact-result:hover, .ws-contact-result:focus { background: var(--bg); }
+.ws-contact-result small { color: var(--muted); line-height: 1.35; }
+.ws-contact-highlight { outline: 2px solid #d56f13; outline-offset: 3px; }
+.ws-contact-cue { color: #d56f13; font-size: .9em; animation: ws-contact-cue 0.6s ease-in-out 3 alternate; }
+@keyframes ws-contact-cue { to { transform: translateX(4px); } }
+@media (prefers-reduced-motion: reduce) { .ws-contact-cue { animation: none; } }
 
 #ws-search-status {
   font-size: 0.8rem;
@@ -376,6 +403,7 @@ let injected = false;
 function injectOnce(): void {
   if (injected) return;
   injected = true;
+  activeScope = window.location.pathname.startsWith('/my/contacts/') ? 'contacts' : 'bible';
 
   if (!document.getElementById('ws-search-styles')) {
     const style = document.createElement('style');
@@ -389,10 +417,57 @@ function injectOnce(): void {
     popover.id = POPOVER_ID;
     popover.setAttribute('popover', '');
     popover.innerHTML = `
-<input id="${INPUT_ID}" type="search" placeholder="Search Bible words…" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="Search Bible words">
+<fieldset id="ws-search-scopes" aria-label="Search scope">
+  <label><input type="radio" name="ws-search-scope" value="this-page"> This page</label>
+  <label><input type="radio" name="ws-search-scope" value="bible"> Bible</label>
+  <label><input type="radio" name="ws-search-scope" value="contacts"> Contacts</label>
+</fieldset>
+<input id="${INPUT_ID}" type="search" placeholder="Search…" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="Search">
+<div id="ws-contacts-search-options" hidden>
+  <fieldset id="ws-contacts-search-fields" aria-label="Search in">
+    <label><input type="checkbox" data-contacts-search-field="uniqueName" checked> Unique Name</label>
+    <label><input type="checkbox" data-contacts-search-field="casualName" checked> Casual Name</label>
+    <label><input type="checkbox" data-contacts-search-field="birthdate" checked> Birthdate</label>
+    <label><input type="checkbox" data-contacts-search-field="friends" checked> Friends</label>
+    <label><input type="checkbox" data-contacts-search-field="groups" checked> Groups</label>
+    <label><input type="checkbox" data-contacts-search-field="otherNotes" checked> Other Notes</label>
+    <label><input type="checkbox" data-contacts-search-field="popoverNotes" checked> Popover notes</label>
+  </fieldset>
+  <details id="ws-contacts-group-filter">
+    <summary>Filter by group</summary>
+    <div id="ws-contacts-group-options"></div>
+    <span id="ws-contacts-group-empty" hidden>No groups yet.</span>
+  </details>
+</div>
 <div id="ws-search-status" aria-live="polite"></div><div id="ws-see-text-bar">Show: <label><input type="checkbox" id="ws-show-lit"> Literal</label> <label><input type="checkbox" id="ws-show-trad"> Traditional</label></div><ul id="${RESULTS_ID}" role="list" aria-label="Search results"></ul>`;
     document.body.appendChild(popover);
   }
+
+  const scopeRadios = Array.from(document.querySelectorAll<HTMLInputElement>('input[name="ws-search-scope"]'));
+  for (const radio of scopeRadios) radio.checked = radio.value === activeScope;
+  syncSearchScopeUi();
+  scopeRadios.forEach(radio => radio.addEventListener('change', () => {
+    if (!radio.checked) return;
+    activeScope = radio.value as SearchScope;
+    syncSearchScopeUi();
+    clearDisplay();
+    const query = (document.getElementById(INPUT_ID) as HTMLInputElement | null)?.value || '';
+    if (activeScope === 'contacts') {
+      void ensureContactsSnapshot().then(ready => { if (ready && query) void handleInput(query); });
+    } else if (query) void handleInput(query);
+  }));
+  document.querySelectorAll<HTMLInputElement>('[data-contacts-search-field]').forEach(input => input.addEventListener('change', () => {
+    if (activeScope === 'contacts') void handleInput((document.getElementById(INPUT_ID) as HTMLInputElement | null)?.value || '');
+  }));
+  window.addEventListener('servewell-contacts-snapshot', event => {
+    const detail = (event as CustomEvent).detail;
+    if (!detail?.snapshot || !Array.isArray(detail.snapshot.contacts)) return;
+    contactsSnapshot = detail.snapshot as ContactsSearchSnapshot;
+    contactsNotes = detail.notes?.byTarget || {};
+    contactsLoadPromise = Promise.resolve(true);
+    populateContactsGroupFilter();
+    if (activeScope === 'contacts') void handleInput((document.getElementById(INPUT_ID) as HTMLInputElement | null)?.value || '');
+  });
 
   // Wire popovertarget on both search buttons so browser handles open/close/dismiss.
   for (const id of [TOPBAR_BTN_ID, BOTTOMBAR_BTN_ID]) {
@@ -401,9 +476,14 @@ function injectOnce(): void {
 
   document.getElementById(POPOVER_ID)?.addEventListener('toggle', (e) => {
     if ((e as ToggleEvent).newState === 'open') {
+      activeScope = window.location.pathname.startsWith('/my/contacts/') ? 'contacts' : 'bible';
+      scopeRadios.forEach(radio => { radio.checked = radio.value === activeScope; });
+      syncSearchScopeUi();
       setTimeout(() => (document.getElementById(INPUT_ID) as HTMLInputElement | null)?.focus(), 30);
-      prefetchIndex();
-      prefetchTradIndex();
+      if (activeScope !== 'contacts') {
+        prefetchIndex();
+        prefetchTradIndex();
+      }
     } else {
       // Clear on close so it's fresh next open.
       const inp = document.getElementById(INPUT_ID) as HTMLInputElement | null;
@@ -448,6 +528,140 @@ function injectOnce(): void {
 function setStatus(msg: string): void {
   const el = document.getElementById('ws-search-status');
   if (el) el.textContent = msg;
+}
+
+function syncSearchScopeUi(): void {
+  const contactsOptions = document.getElementById('ws-contacts-search-options');
+  const showText = document.getElementById('ws-see-text-bar');
+  const input = document.getElementById(INPUT_ID) as HTMLInputElement | null;
+  if (contactsOptions) contactsOptions.hidden = activeScope !== 'contacts';
+  if (showText) showText.hidden = activeScope !== 'bible';
+  if (input) {
+    input.placeholder = activeScope === 'contacts' ? 'Search contacts…' : activeScope === 'this-page' ? 'Search this page…' : 'Search Bible words…';
+    input.setAttribute('aria-label', activeScope === 'contacts' ? 'Search contacts' : activeScope === 'this-page' ? 'Search this page' : 'Search Bible words');
+  }
+}
+
+function populateContactsGroupFilter(): void {
+  const options = document.getElementById('ws-contacts-group-options');
+  const empty = document.getElementById('ws-contacts-group-empty');
+  if (!options || !empty || !contactsSnapshot) return;
+  const selected = new Set(Array.from(options.querySelectorAll<HTMLInputElement>('input:checked'), input => input.value));
+  options.replaceChildren();
+  empty.hidden = contactsSnapshot.groups.length > 0;
+  for (const group of contactsSnapshot.groups) {
+    const label = document.createElement('label');
+    const checkbox = document.createElement('input');
+    checkbox.type = 'checkbox'; checkbox.value = group.id; checkbox.checked = selected.has(group.id);
+    checkbox.addEventListener('change', () => {
+      if (activeScope === 'contacts') void handleInput((document.getElementById(INPUT_ID) as HTMLInputElement | null)?.value || '');
+    });
+    label.appendChild(checkbox);
+    label.appendChild(document.createTextNode(group.groupName));
+    options.appendChild(label);
+  }
+}
+
+async function ensureContactsSnapshot(): Promise<boolean> {
+  if (contactsSnapshot) return true;
+  if (contactsLoadPromise) return contactsLoadPromise;
+  contactsLoadPromise = (async () => {
+    setStatus('Loading Contacts…');
+    try {
+      const response = await fetch('/api/my/contacts', { headers: { Accept: 'application/json' } });
+      if (response.status === 401) { setStatus('Sign in to search Contacts.'); return false; }
+      if (response.status === 404) { setStatus('Contacts search is not available for this account. Visit My pages to request access.'); return false; }
+      if (!response.ok) throw new Error('Could not load Contacts.');
+      contactsSnapshot = await response.json() as ContactsSearchSnapshot;
+      const notesResponse = await fetch('/api/my/contacts/notes', { headers: { Accept: 'application/json' } });
+      if (notesResponse.ok) contactsNotes = (await notesResponse.json() as { byTarget?: ContactsSearchNotes }).byTarget || {};
+      populateContactsGroupFilter();
+      setStatus('');
+      return true;
+    } catch {
+      contactsSnapshot = null;
+      contactsLoadPromise = null;
+      setStatus('Could not load Contacts.');
+      return false;
+    }
+  })();
+  return contactsLoadPromise;
+}
+
+async function handleContactsSearch(query: string, searchId: number): Promise<void> {
+  const list = document.getElementById(RESULTS_ID);
+  if (!(list instanceof HTMLUListElement)) return;
+  const ready = await ensureContactsSnapshot();
+  if (searchId !== activeSearchId) return;
+  if (!ready || !contactsSnapshot) { list.replaceChildren(); return; }
+  const fields = Array.from(document.querySelectorAll<HTMLInputElement>('[data-contacts-search-field]:checked'))
+    .map(input => input.dataset.contactsSearchField as ContactsSearchField);
+  const groupIds = Array.from(document.querySelectorAll<HTMLInputElement>('#ws-contacts-group-options input:checked'), input => input.value);
+  const terms = query.trim();
+  if (!terms && !groupIds.length) {
+    list.replaceChildren();
+    setStatus('Enter search terms or choose a group.');
+    return;
+  }
+  const results = searchContactsSnapshot(contactsSnapshot, contactsNotes, terms, fields, groupIds);
+  list.replaceChildren();
+  setStatus(results.length ? `${results.length} contact${results.length === 1 ? '' : 's'} found.` : 'No matching contacts.');
+  for (const result of results.slice(0, MAX_DISPLAYED)) {
+    const item = document.createElement('li');
+    const link = document.createElement('a');
+    link.className = 'ws-contact-result';
+    link.href = `/my/contacts/#contact-${encodeURIComponent(result.contactId)}`;
+    const title = document.createElement('strong');
+    title.textContent = result.uniqueName;
+    const detail = document.createElement('small');
+    detail.textContent = `${result.matchingFields.join(', ') || 'Group filter'}: ${result.excerpt}`;
+    link.appendChild(title);
+    link.appendChild(detail);
+    link.addEventListener('click', event => {
+      if (window.location.pathname !== '/my/contacts/') return;
+      const target = document.getElementById(`contact-${result.contactId}`);
+      if (!target) return;
+      event.preventDefault();
+      history.replaceState(null, '', `#contact-${encodeURIComponent(result.contactId)}`);
+      target.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
+      target.classList.add('ws-contact-highlight');
+      const trigger = target.querySelector('.contact-trigger');
+      if (trigger) {
+        const cue = document.createElement('span');
+        cue.className = 'ws-contact-cue';
+        cue.textContent = ' ☞';
+        cue.setAttribute('aria-hidden', 'true');
+        trigger.appendChild(cue);
+        setTimeout(() => cue.remove(), 1800);
+      }
+      setTimeout(() => target.classList.remove('ws-contact-highlight'), 1800);
+    });
+    item.appendChild(link);
+    list.appendChild(item);
+  }
+}
+
+function handleThisPageSearch(query: string): void {
+  const list = document.getElementById(RESULTS_ID);
+  if (!(list instanceof HTMLUListElement)) return;
+  const terms = query.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
+  const page = document.querySelector('.chapter-page') || document.querySelector('main') || document.body;
+  const text = page.textContent || '';
+  const normalized = text.toLocaleLowerCase();
+  list.replaceChildren();
+  if (!terms.length) { setStatus(''); return; }
+  if (!terms.every(term => normalized.includes(term))) { setStatus('No matches on this page.'); return; }
+  const firstTerm = terms[0];
+  const index = normalized.indexOf(firstTerm);
+  const excerpt = text.slice(Math.max(0, index - 60), Math.min(text.length, index + firstTerm.length + 100)).replace(/\s+/g, ' ').trim();
+  const item = document.createElement('li');
+  const result = document.createElement('a');
+  result.className = 'ws-contact-result';
+  result.href = window.location.pathname + window.location.search;
+  const title = document.createElement('strong'); title.textContent = document.title || 'This page';
+  const detail = document.createElement('small'); detail.textContent = excerpt;
+  result.appendChild(title); result.appendChild(detail); item.appendChild(result); list.appendChild(item);
+  setStatus('Match on this page.');
 }
 
 function clearDisplay(): void {
@@ -657,6 +871,16 @@ async function updateVerseText(): Promise<void> {
 async function handleInput(rawQuery: string): Promise<void> {
   const searchId = ++activeSearchId;
   const query = rawQuery.trim();
+  if (activeScope === 'contacts') {
+    currentVerseUrl = null;
+    await handleContactsSearch(query, searchId);
+    return;
+  }
+  if (activeScope === 'this-page') {
+    currentVerseUrl = null;
+    handleThisPageSearch(query);
+    return;
+  }
   if (!query) { clearDisplay(); return; }
   currentRawTerms = query.split(/\s+/).filter(Boolean).map(t => t.toLowerCase());
   // Normalize numeric raw terms to canonical comma-formatted form (e.g. '180000' → '180,000')

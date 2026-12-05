@@ -140,9 +140,17 @@ body.with-app-shell main.chapter-page {
 
 #app-shell-root .app-auth-menu-status,
 #app-shell-root .app-sidepanel-auth-status {
+  display: block;
   color: var(--fg);
   font-size: 0.82rem;
   line-height: 1.4;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+#app-shell-root .app-auth-menu-status:hover,
+#app-shell-root .app-sidepanel-auth-status:hover {
+  text-decoration: underline;
 }
 
 #app-shell-root .app-auth-menu-copy {
@@ -161,6 +169,12 @@ body.with-app-shell main.chapter-page {
   background: var(--panel);
   cursor: pointer;
 }
+
+#app-shell-root .app-account-link { display: inline-flex; align-items: center; gap: .35rem; text-decoration: none; }
+#app-shell-root .app-notification-badge { display: inline-flex; align-items: center; justify-content: center; min-width: 1.15rem; height: 1.15rem; padding: 0 .2rem; box-sizing: border-box; border-radius: 999px; background: #d3d6d8; color: #777e82; font-size: .7rem; line-height: 1; }
+#app-shell-root .app-notification-badge[data-active="true"] { background: #d56f13; color: #fff; }
+#app-shell-root .app-menu-notification-badge { position: absolute; top: -.25rem; right: -.25rem; min-width: 1.05rem; height: 1.05rem; padding: 0 .15rem; border-radius: 999px; background: #d56f13; color: #fff; font-size: .68rem; line-height: 1.05rem; text-align: center; }
+#app-shell-root [data-action="menu-open"] { position: relative; }
 
 #app-shell-root .app-auth-menu-toggle:hover {
   background: var(--bg);
@@ -654,17 +668,18 @@ body.app-panel-open #app-shell-root .app-overlay {
         `
 <div id="app-shell-root">
   <header class="app-topbar">
-    <button type="button" data-action="menu-open" aria-label="Open menu">\u2630</button>
+    <button type="button" data-action="menu-open" aria-label="Open menu">\u2630<span class="app-menu-notification-badge" data-menu-notification-badge hidden></span></button>
     <a class="app-topbar-home" href="/">ServeWell.Net</a>
     <a class="app-topbar-link" href="/features">Features</a>
     <a class="app-topbar-link" href="/whats-next">What's Next</a>
     <a class="app-topbar-link" href="/about">About</a>
-    <button type="button" id="ws-search-topbar-btn" class="app-auth-menu-toggle app-topbar-search" aria-label="Search words">Search</button>
+    <button type="button" id="ws-search-topbar-btn" class="app-auth-menu-toggle app-topbar-search" aria-label="Search">Search</button>
     <span class="app-spacer"></span>
     <div class="app-auth-cluster">
-      <button type="button" class="app-auth-menu-toggle" data-auth-menu-toggle aria-haspopup="true" aria-expanded="false">Account</button>
+      <a class="app-auth-menu-toggle app-account-link" href="/my/">Account <span class="app-notification-badge" data-account-notification-badge data-active="false">0</span></a>
+      <button type="button" class="app-auth-menu-toggle" data-auth-menu-toggle aria-label="Account menu" aria-haspopup="true" aria-expanded="false">\u2304</button>
       <div class="app-auth-menu" data-auth-menu hidden>
-        <div class="app-auth-menu-status" data-auth-menu-status>Not signed in</div>
+        <a class="app-auth-menu-status" data-auth-menu-status href="/my/">Not signed in</a>
         <div class="app-auth-menu-copy" data-auth-menu-copy>Magic-link sign-in unlocks account features like role-based tools and contribution workflows, not just voting.</div>
         <div class="app-auth-menu-actions">
           <button type="button" class="app-auth-button" data-auth-button>Sign in</button>
@@ -684,14 +699,14 @@ body.app-panel-open #app-shell-root .app-overlay {
       <a class="app-sidepanel-link" href="/recent-changes">Recent Changes</a>
       <a class="app-sidepanel-link" href="/whats-next">What's Next</a>
       <a class="app-sidepanel-link" href="/about">About</a>
-      <a class="app-sidepanel-link" href="/list-to-moderate" data-moderation-link hidden>List to Moderate (0)</a>
+      <a class="app-sidepanel-link" href="/moderator-page" data-moderation-link hidden>Moderator Page (0)</a>
       <button type="button" class="app-sidepanel-link" data-action="open-suggestion-form" style="text-align:left;cursor:pointer;width:100%;background:none;">Make a suggestion</button>
     </section>
 
     <section>
       <h3>Account</h3>
       <div class="app-sidepanel-auth">
-        <span class="app-sidepanel-auth-status" data-auth-panel-status>Not signed in</span>
+        <a class="app-sidepanel-auth-status" data-auth-panel-status href="/my/">Not signed in</a>
         <button type="button" class="app-sidepanel-auth-button" data-auth-button>Sign in</button>
       </div>
     </section>
@@ -713,7 +728,7 @@ body.app-panel-open #app-shell-root .app-overlay {
 
   <nav class="app-bottombar">
     <button type="button" data-action="menu-open">Menu</button>
-    <button type="button" id="ws-search-bottombar-btn" class="ws-search-btn" aria-label="Search words">Search</button>
+    <button type="button" id="ws-search-bottombar-btn" class="ws-search-btn" aria-label="Search">Search</button>
     <button type="button" data-action="scroll-top">Top</button>
   </nav>
 
@@ -865,6 +880,7 @@ body.app-panel-open #app-shell-root .app-overlay {
     let authState = { authenticated: false };
     let moderatorModeEnabled = false;
     let moderationQueueCount = 0;
+    let accountNotificationCount = 0;
     function dispatchAuthState() {
       window.dispatchEvent(new CustomEvent("servewell-auth-changed", {
         detail: { ...authState }
@@ -879,8 +895,34 @@ body.app-panel-open #app-shell-root .app-overlay {
       const visible = hasModeratorRole() && moderatorModeEnabled;
       link.hidden = !visible;
       if (visible) {
-        link.textContent = `List to Moderate (${moderationQueueCount})`;
+        link.textContent = `Moderator Page (${moderationQueueCount})`;
       }
+    }
+    function syncNotificationBadges() {
+      qsa("[data-account-notification-badge]").forEach((badge) => {
+        badge.textContent = String(accountNotificationCount);
+        badge.dataset.active = accountNotificationCount > 0 ? "true" : "false";
+      });
+      qsa("[data-menu-notification-badge]").forEach((badge) => {
+        badge.textContent = String(accountNotificationCount);
+        badge.hidden = accountNotificationCount <= 0;
+      });
+    }
+    async function refreshNotificationBadge() {
+      if (!authState.authenticated) {
+        accountNotificationCount = 0;
+        syncNotificationBadges();
+        return;
+      }
+      try {
+        const response = await fetch("/api/my/notifications", { headers: { Accept: "application/json" } });
+        if (!response.ok) throw new Error("Could not load notifications");
+        const data = await response.json();
+        accountNotificationCount = typeof data.count === "number" && Number.isFinite(data.count) ? Math.max(0, Math.floor(data.count)) : 0;
+      } catch {
+        accountNotificationCount = 0;
+      }
+      syncNotificationBadges();
     }
     async function refreshModerationQueueCount() {
       if (!hasModeratorRole() || !moderatorModeEnabled) {
@@ -917,6 +959,7 @@ body.app-panel-open #app-shell-root .app-overlay {
       });
       dispatchAuthState();
       syncModerationUi();
+      void refreshNotificationBadge();
     }
     async function refreshAuthState() {
       try {
@@ -1162,6 +1205,12 @@ body.app-panel-open #app-shell-root .app-overlay {
     });
     window.addEventListener("servewell-moderation-queue-changed", () => {
       void refreshModerationQueueCount();
+    });
+    window.addEventListener("servewell-notifications-changed", (event) => {
+      const count = Number(event.detail?.count);
+      if (!Number.isFinite(count)) return;
+      accountNotificationCount = Math.max(0, Math.floor(count));
+      syncNotificationBadges();
     });
     function appendDemoLine(text) {
       const output = qs("#demoOutput");
@@ -1494,8 +1543,8 @@ body.app-panel-open #app-shell-root .app-overlay {
   function qs3(selector) {
     return document.querySelector(selector);
   }
-  function escHtml(s) {
-    return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  function escHtml(s2) {
+    return s2.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   }
   var CSS = `
 #bible-nav-btns {
@@ -1773,8 +1822,8 @@ body.app-panel-open #app-shell-root .app-overlay {
       } catch {
       }
     }
-    function refsEqual(a, b) {
-      return a.book === b.book && a.chapter === b.chapter;
+    function refsEqual(a2, b) {
+      return a2.book === b.book && a2.chapter === b.chapter;
     }
     function isCurrentBookmarked() {
       const cur = getCurrentRef();
@@ -1848,7 +1897,7 @@ body.app-panel-open #app-shell-root .app-overlay {
       }
       const slots = [
         { ref: cur, isCurrent: true, bmIdx: -1 },
-        ...bookmarks.map((b, i) => ({ ref: b, isCurrent: false, bmIdx: i })).filter((s) => !refsEqual(s.ref, cur))
+        ...bookmarks.map((b, i) => ({ ref: b, isCurrent: false, bmIdx: i })).filter((s2) => !refsEqual(s2.ref, cur))
       ];
       const hasMultiple = slots.length > 1;
       container.innerHTML = slots.map(({ ref, isCurrent, bmIdx }) => {
@@ -1904,7 +1953,7 @@ body.app-panel-open #app-shell-root .app-overlay {
       }
       let booksHtml;
       if (alphabetical) {
-        const sorted = [...data.books].sort((a, b) => a.displayAbbr.localeCompare(b.displayAbbr));
+        const sorted = [...data.books].sort((a2, b) => a2.displayAbbr.localeCompare(b.displayAbbr));
         const btns = sorted.map((b) => `<button type="button" class="nav-book-btn" data-nav-pick-book="${escHtml(b.abbr)}">${escHtml(b.displayAbbr)}</button>`).join("");
         booksHtml = `<div class="nav-book-group">${btns}</div>`;
       } else {
@@ -1927,7 +1976,7 @@ body.app-panel-open #app-shell-root .app-overlay {
     function renderChaptersView(abbr) {
       const book = getBook(abbr);
       if (!book) return "";
-      const links = Array.from({ length: book.chapters }, (_, i) => i + 1).map((n) => `<a class="nav-ch-btn" href="${escHtml(chapterUrl(book.url, n))}">${n}</a>`).join("");
+      const links = Array.from({ length: book.chapters }, (_, i) => i + 1).map((n2) => `<a class="nav-ch-btn" href="${escHtml(chapterUrl(book.url, n2))}">${n2}</a>`).join("");
       return `<div class="nav-pop-inner">
 <div class="nav-pop-header"><button type="button" class="nav-back-btn" id="nav-back" aria-label="Back to book list">&#8249;</button><strong>${escHtml(book.name)}</strong></div>
 <div class="nav-ch-grid">${links}</div>
@@ -2212,11 +2261,11 @@ body.app-panel-open #app-shell-root .app-overlay {
   function qs4(selector) {
     return document.querySelector(selector);
   }
-  function escHtml2(s) {
-    return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  function escHtml2(s2) {
+    return s2.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   }
-  function escAttr(s) {
-    return escHtml2(s).replace(/'/g, "&#39;");
+  function escAttr(s2) {
+    return escHtml2(s2).replace(/'/g, "&#39;");
   }
   function rejectedDismissKey(commentaryId) {
     return `${COMMENTARY_REJECTED_DISMISS_KEY_PREFIX}${commentaryId}`;
@@ -3065,8 +3114,8 @@ body.app-panel-open #app-shell-root .app-overlay {
     }
     function getSessionBounds() {
       if (segments.length === 0) return null;
-      const starts = segments.map((s) => s.start);
-      const stops = segments.map((s) => s.stop).filter((value) => typeof value === "number");
+      const starts = segments.map((s2) => s2.start);
+      const stops = segments.map((s2) => s2.stop).filter((value) => typeof value === "number");
       if (starts.length === 0 || stops.length === 0) return null;
       return {
         startTime: Math.min(...starts),
@@ -3364,11 +3413,11 @@ body.app-panel-open #app-shell-root .app-overlay {
     // lime
   ];
   var STYLE_ID2 = "translit-module-style";
-  function decodePart(s) {
+  function decodePart(s2) {
     try {
-      return decodeURIComponent(s);
+      return decodeURIComponent(s2);
     } catch {
-      return s;
+      return s2;
     }
   }
   function parseDataM(raw) {
@@ -3573,9 +3622,9 @@ body.app-panel-open #app-shell-root .app-overlay {
       return false;
     }
   }
-  function rectsOverlap(a, b) {
-    const overlapWidth = Math.min(a.right, b.right) - Math.max(a.left, b.left);
-    const overlapHeight = Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top);
+  function rectsOverlap(a2, b) {
+    const overlapWidth = Math.min(a2.right, b.right) - Math.max(a2.left, b.left);
+    const overlapHeight = Math.min(a2.bottom, b.bottom) - Math.max(a2.top, b.top);
     return overlapWidth > 0 && overlapHeight > 0;
   }
   function hasVisualRangeOverlap(rangeRects, element) {
@@ -3664,7 +3713,7 @@ body.app-panel-open #app-shell-root .app-overlay {
         panesByKind.set(kind, pane);
       }
     }
-    return Array.from(panesByKind.entries()).sort(([, a], [, b]) => a.getBoundingClientRect().left - b.getBoundingClientRect().left).map(([kind, element]) => ({ kind, element }));
+    return Array.from(panesByKind.entries()).sort(([, a2], [, b]) => a2.getBoundingClientRect().left - b.getBoundingClientRect().left).map(([kind, element]) => ({ kind, element }));
   }
   function inferPaneFromPointerX(selectedPanes, pointerClientX) {
     if (selectedPanes.length === 0) return null;
@@ -4037,23 +4086,23 @@ ${bodyText}` : prefix : bodyText;
     const w = word.toLowerCase().trim();
     if (!w) return w;
     if (IRREGULARS[w]) return IRREGULARS[w];
-    const n = w.length;
-    if (n > 4 && w.endsWith("ies")) return w.slice(0, -3) + "y";
-    if (n > 5 && w.endsWith("ing")) {
+    const n2 = w.length;
+    if (n2 > 4 && w.endsWith("ies")) return w.slice(0, -3) + "y";
+    if (n2 > 5 && w.endsWith("ing")) {
       const stem = w.slice(0, -3);
       if (stem.length >= 3 && stem[stem.length - 1] === stem[stem.length - 2]) {
         return stem.slice(0, -1);
       }
       return stem + "e";
     }
-    if (n > 4 && w.endsWith("ed")) {
+    if (n2 > 4 && w.endsWith("ed")) {
       const stem = w.slice(0, -2);
       if (stem.length >= 3 && stem[stem.length - 1] === stem[stem.length - 2]) {
         return stem.slice(0, -1);
       }
       return stem + "e";
     }
-    if (n > 3 && w.endsWith("s") && !w.endsWith("ss")) return w.slice(0, -1);
+    if (n2 > 3 && w.endsWith("s") && !w.endsWith("ss")) return w.slice(0, -1);
     return w;
   }
   function resolveToken(token, idx) {
@@ -4094,8 +4143,8 @@ ${bodyText}` : prefix : bodyText;
   function canonicalNumericForm(token) {
     const stripped = token.replace(/,/g, "");
     if (!/^\d+$/.test(stripped)) return null;
-    const n = parseInt(stripped, 10);
-    if (!Number.isFinite(n) || n < 0) return null;
+    const n2 = parseInt(stripped, 10);
+    if (!Number.isFinite(n2) || n2 < 0) return null;
     return stripped.replace(/\B(?=(\d{3})+(?!\d))/g, ",");
   }
   var STOP_WORDS = /* @__PURE__ */ new Set([
@@ -4130,33 +4179,33 @@ ${bodyText}` : prefix : bodyText;
   var ONES = ["", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"];
   var TENS = ["", "", "twenty", "thirty", "forty", "fifty", "sixty", "seventy", "eighty", "ninety"];
   var TEENS = ["ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen"];
-  function convertTens(n) {
-    if (n < 10) return ONES[n];
-    if (n < 20) return TEENS[n - 10];
-    return [TENS[Math.floor(n / 10)], ONES[n % 10]].filter(Boolean).join(" ");
+  function convertTens(n2) {
+    if (n2 < 10) return ONES[n2];
+    if (n2 < 20) return TEENS[n2 - 10];
+    return [TENS[Math.floor(n2 / 10)], ONES[n2 % 10]].filter(Boolean).join(" ");
   }
-  function convertHundreds(n) {
-    if (n > 99) return [ONES[Math.floor(n / 100)], "hundred", convertTens(n % 100)].filter(Boolean).join(" ");
-    return convertTens(n);
+  function convertHundreds(n2) {
+    if (n2 > 99) return [ONES[Math.floor(n2 / 100)], "hundred", convertTens(n2 % 100)].filter(Boolean).join(" ");
+    return convertTens(n2);
   }
-  function convertThousands(n) {
-    if (n >= 1e3) return [convertHundreds(Math.floor(n / 1e3)), "thousand", convertHundreds(n % 1e3)].filter(Boolean).join(" ");
-    return convertHundreds(n);
+  function convertThousands(n2) {
+    if (n2 >= 1e3) return [convertHundreds(Math.floor(n2 / 1e3)), "thousand", convertHundreds(n2 % 1e3)].filter(Boolean).join(" ");
+    return convertHundreds(n2);
   }
-  function convertMillions(n) {
-    if (n >= 1e6) return [convertMillions(Math.floor(n / 1e6)), "million", convertThousands(n % 1e6)].filter(Boolean).join(" ");
-    return convertThousands(n);
+  function convertMillions(n2) {
+    if (n2 >= 1e6) return [convertMillions(Math.floor(n2 / 1e6)), "million", convertThousands(n2 % 1e6)].filter(Boolean).join(" ");
+    return convertThousands(n2);
   }
-  function numberToWords(n) {
-    if (n === 0) return "zero";
-    return convertMillions(n);
+  function numberToWords(n2) {
+    if (n2 === 0) return "zero";
+    return convertMillions(n2);
   }
   function expandNumericToken(token) {
     const stripped = token.replace(/,/g, "");
     if (!/^\d+$/.test(stripped)) return null;
-    const n = parseInt(stripped, 10);
-    if (!Number.isFinite(n) || n < 0) return null;
-    return numberToWords(n).split(" ").filter(Boolean);
+    const n2 = parseInt(stripped, 10);
+    if (!Number.isFinite(n2) || n2 < 0) return null;
+    return numberToWords(n2).split(" ").filter(Boolean);
   }
   function parseQueryTokens(query) {
     const result = [];
@@ -4172,7 +4221,7 @@ ${bodyText}` : prefix : bodyText;
     return result;
   }
   function sortByRarity(lemmas, idx) {
-    return [...lemmas].sort((a, b) => (idx[a] ?? 1) - (idx[b] ?? 1));
+    return [...lemmas].sort((a2, b) => (idx[a2] ?? 1) - (idx[b] ?? 1));
   }
 
   // src/phasingScripts/phase2To3/wordSearchFetch.ts
@@ -4205,7 +4254,7 @@ ${bodyText}` : prefix : bodyText;
       });
     }
     indexLoading = true;
-    return fetch(WORD_INDEX_URL).then((r) => r.ok ? r.json() : Promise.reject(new Error(`HTTP ${r.status}`))).then((d) => {
+    return fetch(WORD_INDEX_URL).then((r2) => r2.ok ? r2.json() : Promise.reject(new Error(`HTTP ${r2.status}`))).then((d) => {
       indexData = d;
       indexLoading = false;
       return d;
@@ -4244,7 +4293,7 @@ ${bodyText}` : prefix : bodyText;
       });
     }
     tradIndexLoading = true;
-    return fetch(TRAD_INDEX_URL).then((r) => r.ok ? r.json() : Promise.reject(new Error(`HTTP ${r.status}`))).then((d) => {
+    return fetch(TRAD_INDEX_URL).then((r2) => r2.ok ? r2.json() : Promise.reject(new Error(`HTTP ${r2.status}`))).then((d) => {
       tradIndexData = d;
       tradIndexLoading = false;
       return d;
@@ -4263,9 +4312,9 @@ ${bodyText}` : prefix : bodyText;
     const cached = fileCache.get(fileName);
     if (cached !== void 0) return cached;
     const url = `${WORDS_BASE_URL}/${encodeURIComponent(fileName)}`;
-    const p = fetch(url).then((r) => {
-      if (!r.ok) return Promise.resolve(null);
-      return r.text().then((html) => {
+    const p = fetch(url).then((r2) => {
+      if (!r2.ok) return Promise.resolve(null);
+      return r2.text().then((html) => {
         const m = html.match(/<pre id="ws-data">([\s\S]*?)<\/pre>/);
         if (!m) return null;
         const jsonText = m[1].replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;/g, "'");
@@ -4296,7 +4345,7 @@ ${bodyText}` : prefix : bodyText;
         fileName,
         totalInstances: _meta.totalInstances,
         hasOverflow: !!(overflow && Object.keys(overflow).length > 0),
-        crossRefFileNames: json.crossRefs?.map((c) => c.fileName) ?? [],
+        crossRefFileNames: json.crossRefs?.map((c2) => c2.fileName) ?? [],
         byVerse,
         litByVerse,
         tradByVerse
@@ -4309,7 +4358,7 @@ ${bodyText}` : prefix : bodyText;
     const names = getFileNamesForLemma(lemma, idx);
     const primaryResults = await Promise.all(names.map(fetchWordFile));
     const primaryNameSet = new Set(names);
-    const crossRefNames = (primaryResults[0]?.crossRefFileNames ?? []).filter((n) => !primaryNameSet.has(n));
+    const crossRefNames = (primaryResults[0]?.crossRefFileNames ?? []).filter((n2) => !primaryNameSet.has(n2));
     const crossRefResults = crossRefNames.length > 0 ? await Promise.all(crossRefNames.map(fetchWordFile)) : [];
     const verseSet = /* @__PURE__ */ new Set();
     const sampleByVerse = /* @__PURE__ */ new Map();
@@ -4317,34 +4366,116 @@ ${bodyText}` : prefix : bodyText;
     const tradByVerse = /* @__PURE__ */ new Map();
     let totalInstances = 0;
     let hasOverflow = false;
-    for (const r of primaryResults) {
-      if (!r) continue;
-      totalInstances += r.totalInstances;
-      if (r.hasOverflow) hasOverflow = true;
-      for (const [vr, rendering] of r.byVerse) {
+    for (const r2 of primaryResults) {
+      if (!r2) continue;
+      totalInstances += r2.totalInstances;
+      if (r2.hasOverflow) hasOverflow = true;
+      for (const [vr, rendering] of r2.byVerse) {
         verseSet.add(vr);
         if (!sampleByVerse.has(vr)) sampleByVerse.set(vr, rendering);
       }
-      for (const [vr, lit] of r.litByVerse) {
+      for (const [vr, lit] of r2.litByVerse) {
         if (!litByVerse.has(vr)) litByVerse.set(vr, lit);
       }
-      for (const [vr, trad] of r.tradByVerse) {
+      for (const [vr, trad] of r2.tradByVerse) {
         if (!tradByVerse.has(vr)) tradByVerse.set(vr, trad);
       }
     }
     const primaryVerseSet = new Set(verseSet);
-    for (const r of crossRefResults) {
-      if (!r) continue;
-      for (const [vr, rendering] of r.byVerse) {
+    for (const r2 of crossRefResults) {
+      if (!r2) continue;
+      for (const [vr, rendering] of r2.byVerse) {
         verseSet.add(vr);
         if (!sampleByVerse.has(vr)) sampleByVerse.set(vr, rendering);
-        const lit = r.litByVerse.get(vr);
+        const lit = r2.litByVerse.get(vr);
         if (lit && !litByVerse.has(vr)) litByVerse.set(vr, lit);
-        const trad = r.tradByVerse.get(vr);
+        const trad = r2.tradByVerse.get(vr);
         if (trad && !tradByVerse.has(vr)) tradByVerse.set(vr, trad);
       }
     }
     return { verseSet, primaryVerseSet, totalInstances, hasOverflow, sampleByVerse, litByVerse, tradByVerse };
+  }
+
+  // node_modules/unicode-case-folding/index.mjs
+  function e(e2) {
+    if (typeof e2 != `string`) throw TypeError(`Input must be a string`);
+  }
+  function n(e2) {
+    let t = e2.charCodeAt(0) - 48, n2 = [], r2 = 0;
+    for (let i = 1; i < e2.length; ) {
+      let a2 = 0, o = 1, s2;
+      do
+        s2 = e2.charCodeAt(i++) - 48, a2 += (s2 & 31) * o, o *= 32;
+      while (s2 & 32);
+      t & 2 && (a2 = a2 % 2 ? -(a2 + 1) / 2 : a2 / 2), t & 1 && (a2 = r2 += a2), n2.push(a2);
+    }
+    return n2;
+  }
+  function r(e2, t) {
+    let r2;
+    return { get(i) {
+      if (r2 === void 0) {
+        let i2 = t.split(`	`);
+        r2 = new Map(n(e2).map((e3, t2) => [e3, i2[t2]]));
+      }
+      return r2.get(i);
+    } };
+  }
+  var a = /* @__PURE__ */ r(`1Q21111111111111111111111111k2;111111111111111111111121111111Q12222222222222222222222222223222222221222222222222222222222221222212212113111212114121222123212112214812121222222223222222222112211222222222222222222222222222228121321112222g7[124972112211111111111111111112111111115B=11412222222222222131221311111111111111111111111111111111111111111111111111a12222222222222222:222222222222222222222222222122222232222222222222222222222222222222222222222222222231111111111111111111111111111111111111a1ih2111111111111111111111111111111111111126[I11111ST21111111117111111111111111111111111111111111111111111311Q:222222222222222222222222222222222222222222222222222222222222222222222222222111113222222222222222222222222222222222222222222222222:1111111911111;1111111911111119111113222322291111111A111111111111111111111111111111111111111111111113112111111241121111116131111171121111116112111111Z9417^1111111111111111DcI1111111111111111111111111ai111111111111111111111111111111111111111111111111a12113222111239112222222222222222222222222222222222222222222222222925^ZN2222222222222222222222D2222222222222X42222224222222222222222222222222222222;2212222523242222222222111121111222222221112212222222215CgK131111111111111111111111111111111111111111111111111111111111111111111111111111111QjC111111=1111ZP11111111111111111111111111VV1111111111111111111111111111111111111111Y411111111111111111111111111111111111m41111111111211111111111111211111121[g111111111111111111111111111111111111111111111111111n4111111111111111111111ki21111111111111111111111111111111Q\\E1111111111111111111111111111111Q2111111111111111111111111XTL8234G2224222222G[[2111111111111111111111111111111111`, `a	b	c	d	e	f	g	h	i	j	k	l	m	n	o	p	q	r	s	t	u	v	w	x	y	z	\u03BC	\xE0	\xE1	\xE2	\xE3	\xE4	\xE5	\xE6	\xE7	\xE8	\xE9	\xEA	\xEB	\xEC	\xED	\xEE	\xEF	\xF0	\xF1	\xF2	\xF3	\xF4	\xF5	\xF6	\xF8	\xF9	\xFA	\xFB	\xFC	\xFD	\xFE	ss	\u0101	\u0103	\u0105	\u0107	\u0109	\u010B	\u010D	\u010F	\u0111	\u0113	\u0115	\u0117	\u0119	\u011B	\u011D	\u011F	\u0121	\u0123	\u0125	\u0127	\u0129	\u012B	\u012D	\u012F	i\u0307	\u0133	\u0135	\u0137	\u013A	\u013C	\u013E	\u0140	\u0142	\u0144	\u0146	\u0148	\u02BCn	\u014B	\u014D	\u014F	\u0151	\u0153	\u0155	\u0157	\u0159	\u015B	\u015D	\u015F	\u0161	\u0163	\u0165	\u0167	\u0169	\u016B	\u016D	\u016F	\u0171	\u0173	\u0175	\u0177	\xFF	\u017A	\u017C	\u017E	s	\u0253	\u0183	\u0185	\u0254	\u0188	\u0256	\u0257	\u018C	\u01DD	\u0259	\u025B	\u0192	\u0260	\u0263	\u0269	\u0268	\u0199	\u026F	\u0272	\u0275	\u01A1	\u01A3	\u01A5	\u0280	\u01A8	\u0283	\u01AD	\u0288	\u01B0	\u028A	\u028B	\u01B4	\u01B6	\u0292	\u01B9	\u01BD	\u01C6	\u01C6	\u01C9	\u01C9	\u01CC	\u01CC	\u01CE	\u01D0	\u01D2	\u01D4	\u01D6	\u01D8	\u01DA	\u01DC	\u01DF	\u01E1	\u01E3	\u01E5	\u01E7	\u01E9	\u01EB	\u01ED	\u01EF	j\u030C	\u01F3	\u01F3	\u01F5	\u0195	\u01BF	\u01F9	\u01FB	\u01FD	\u01FF	\u0201	\u0203	\u0205	\u0207	\u0209	\u020B	\u020D	\u020F	\u0211	\u0213	\u0215	\u0217	\u0219	\u021B	\u021D	\u021F	\u019E	\u0223	\u0225	\u0227	\u0229	\u022B	\u022D	\u022F	\u0231	\u0233	\u2C65	\u023C	\u019A	\u2C66	\u0242	\u0180	\u0289	\u028C	\u0247	\u0249	\u024B	\u024D	\u024F	\u03B9	\u0371	\u0373	\u0377	\u03F3	\u03AC	\u03AD	\u03AE	\u03AF	\u03CC	\u03CD	\u03CE	\u03B9\u0308\u0301	\u03B1	\u03B2	\u03B3	\u03B4	\u03B5	\u03B6	\u03B7	\u03B8	\u03B9	\u03BA	\u03BB	\u03BC	\u03BD	\u03BE	\u03BF	\u03C0	\u03C1	\u03C3	\u03C4	\u03C5	\u03C6	\u03C7	\u03C8	\u03C9	\u03CA	\u03CB	\u03C5\u0308\u0301	\u03C3	\u03D7	\u03B2	\u03B8	\u03C6	\u03C0	\u03D9	\u03DB	\u03DD	\u03DF	\u03E1	\u03E3	\u03E5	\u03E7	\u03E9	\u03EB	\u03ED	\u03EF	\u03BA	\u03C1	\u03B8	\u03B5	\u03F8	\u03F2	\u03FB	\u037B	\u037C	\u037D	\u0450	\u0451	\u0452	\u0453	\u0454	\u0455	\u0456	\u0457	\u0458	\u0459	\u045A	\u045B	\u045C	\u045D	\u045E	\u045F	\u0430	\u0431	\u0432	\u0433	\u0434	\u0435	\u0436	\u0437	\u0438	\u0439	\u043A	\u043B	\u043C	\u043D	\u043E	\u043F	\u0440	\u0441	\u0442	\u0443	\u0444	\u0445	\u0446	\u0447	\u0448	\u0449	\u044A	\u044B	\u044C	\u044D	\u044E	\u044F	\u0461	\u0463	\u0465	\u0467	\u0469	\u046B	\u046D	\u046F	\u0471	\u0473	\u0475	\u0477	\u0479	\u047B	\u047D	\u047F	\u0481	\u048B	\u048D	\u048F	\u0491	\u0493	\u0495	\u0497	\u0499	\u049B	\u049D	\u049F	\u04A1	\u04A3	\u04A5	\u04A7	\u04A9	\u04AB	\u04AD	\u04AF	\u04B1	\u04B3	\u04B5	\u04B7	\u04B9	\u04BB	\u04BD	\u04BF	\u04CF	\u04C2	\u04C4	\u04C6	\u04C8	\u04CA	\u04CC	\u04CE	\u04D1	\u04D3	\u04D5	\u04D7	\u04D9	\u04DB	\u04DD	\u04DF	\u04E1	\u04E3	\u04E5	\u04E7	\u04E9	\u04EB	\u04ED	\u04EF	\u04F1	\u04F3	\u04F5	\u04F7	\u04F9	\u04FB	\u04FD	\u04FF	\u0501	\u0503	\u0505	\u0507	\u0509	\u050B	\u050D	\u050F	\u0511	\u0513	\u0515	\u0517	\u0519	\u051B	\u051D	\u051F	\u0521	\u0523	\u0525	\u0527	\u0529	\u052B	\u052D	\u052F	\u0561	\u0562	\u0563	\u0564	\u0565	\u0566	\u0567	\u0568	\u0569	\u056A	\u056B	\u056C	\u056D	\u056E	\u056F	\u0570	\u0571	\u0572	\u0573	\u0574	\u0575	\u0576	\u0577	\u0578	\u0579	\u057A	\u057B	\u057C	\u057D	\u057E	\u057F	\u0580	\u0581	\u0582	\u0583	\u0584	\u0585	\u0586	\u0565\u0582	\u2D00	\u2D01	\u2D02	\u2D03	\u2D04	\u2D05	\u2D06	\u2D07	\u2D08	\u2D09	\u2D0A	\u2D0B	\u2D0C	\u2D0D	\u2D0E	\u2D0F	\u2D10	\u2D11	\u2D12	\u2D13	\u2D14	\u2D15	\u2D16	\u2D17	\u2D18	\u2D19	\u2D1A	\u2D1B	\u2D1C	\u2D1D	\u2D1E	\u2D1F	\u2D20	\u2D21	\u2D22	\u2D23	\u2D24	\u2D25	\u2D27	\u2D2D	\u13F0	\u13F1	\u13F2	\u13F3	\u13F4	\u13F5	\u0432	\u0434	\u043E	\u0441	\u0442	\u0442	\u044A	\u0463	\uA64B	\u1C8A	\u10D0	\u10D1	\u10D2	\u10D3	\u10D4	\u10D5	\u10D6	\u10D7	\u10D8	\u10D9	\u10DA	\u10DB	\u10DC	\u10DD	\u10DE	\u10DF	\u10E0	\u10E1	\u10E2	\u10E3	\u10E4	\u10E5	\u10E6	\u10E7	\u10E8	\u10E9	\u10EA	\u10EB	\u10EC	\u10ED	\u10EE	\u10EF	\u10F0	\u10F1	\u10F2	\u10F3	\u10F4	\u10F5	\u10F6	\u10F7	\u10F8	\u10F9	\u10FA	\u10FD	\u10FE	\u10FF	\u1E01	\u1E03	\u1E05	\u1E07	\u1E09	\u1E0B	\u1E0D	\u1E0F	\u1E11	\u1E13	\u1E15	\u1E17	\u1E19	\u1E1B	\u1E1D	\u1E1F	\u1E21	\u1E23	\u1E25	\u1E27	\u1E29	\u1E2B	\u1E2D	\u1E2F	\u1E31	\u1E33	\u1E35	\u1E37	\u1E39	\u1E3B	\u1E3D	\u1E3F	\u1E41	\u1E43	\u1E45	\u1E47	\u1E49	\u1E4B	\u1E4D	\u1E4F	\u1E51	\u1E53	\u1E55	\u1E57	\u1E59	\u1E5B	\u1E5D	\u1E5F	\u1E61	\u1E63	\u1E65	\u1E67	\u1E69	\u1E6B	\u1E6D	\u1E6F	\u1E71	\u1E73	\u1E75	\u1E77	\u1E79	\u1E7B	\u1E7D	\u1E7F	\u1E81	\u1E83	\u1E85	\u1E87	\u1E89	\u1E8B	\u1E8D	\u1E8F	\u1E91	\u1E93	\u1E95	h\u0331	t\u0308	w\u030A	y\u030A	a\u02BE	\u1E61	ss	\u1EA1	\u1EA3	\u1EA5	\u1EA7	\u1EA9	\u1EAB	\u1EAD	\u1EAF	\u1EB1	\u1EB3	\u1EB5	\u1EB7	\u1EB9	\u1EBB	\u1EBD	\u1EBF	\u1EC1	\u1EC3	\u1EC5	\u1EC7	\u1EC9	\u1ECB	\u1ECD	\u1ECF	\u1ED1	\u1ED3	\u1ED5	\u1ED7	\u1ED9	\u1EDB	\u1EDD	\u1EDF	\u1EE1	\u1EE3	\u1EE5	\u1EE7	\u1EE9	\u1EEB	\u1EED	\u1EEF	\u1EF1	\u1EF3	\u1EF5	\u1EF7	\u1EF9	\u1EFB	\u1EFD	\u1EFF	\u1F00	\u1F01	\u1F02	\u1F03	\u1F04	\u1F05	\u1F06	\u1F07	\u1F10	\u1F11	\u1F12	\u1F13	\u1F14	\u1F15	\u1F20	\u1F21	\u1F22	\u1F23	\u1F24	\u1F25	\u1F26	\u1F27	\u1F30	\u1F31	\u1F32	\u1F33	\u1F34	\u1F35	\u1F36	\u1F37	\u1F40	\u1F41	\u1F42	\u1F43	\u1F44	\u1F45	\u03C5\u0313	\u03C5\u0313\u0300	\u03C5\u0313\u0301	\u03C5\u0313\u0342	\u1F51	\u1F53	\u1F55	\u1F57	\u1F60	\u1F61	\u1F62	\u1F63	\u1F64	\u1F65	\u1F66	\u1F67	\u1F00\u03B9	\u1F01\u03B9	\u1F02\u03B9	\u1F03\u03B9	\u1F04\u03B9	\u1F05\u03B9	\u1F06\u03B9	\u1F07\u03B9	\u1F00\u03B9	\u1F01\u03B9	\u1F02\u03B9	\u1F03\u03B9	\u1F04\u03B9	\u1F05\u03B9	\u1F06\u03B9	\u1F07\u03B9	\u1F20\u03B9	\u1F21\u03B9	\u1F22\u03B9	\u1F23\u03B9	\u1F24\u03B9	\u1F25\u03B9	\u1F26\u03B9	\u1F27\u03B9	\u1F20\u03B9	\u1F21\u03B9	\u1F22\u03B9	\u1F23\u03B9	\u1F24\u03B9	\u1F25\u03B9	\u1F26\u03B9	\u1F27\u03B9	\u1F60\u03B9	\u1F61\u03B9	\u1F62\u03B9	\u1F63\u03B9	\u1F64\u03B9	\u1F65\u03B9	\u1F66\u03B9	\u1F67\u03B9	\u1F60\u03B9	\u1F61\u03B9	\u1F62\u03B9	\u1F63\u03B9	\u1F64\u03B9	\u1F65\u03B9	\u1F66\u03B9	\u1F67\u03B9	\u1F70\u03B9	\u03B1\u03B9	\u03AC\u03B9	\u03B1\u0342	\u03B1\u0342\u03B9	\u1FB0	\u1FB1	\u1F70	\u1F71	\u03B1\u03B9	\u03B9	\u1F74\u03B9	\u03B7\u03B9	\u03AE\u03B9	\u03B7\u0342	\u03B7\u0342\u03B9	\u1F72	\u1F73	\u1F74	\u1F75	\u03B7\u03B9	\u03B9\u0308\u0300	\u03B9\u0308\u0301	\u03B9\u0342	\u03B9\u0308\u0342	\u1FD0	\u1FD1	\u1F76	\u1F77	\u03C5\u0308\u0300	\u03C5\u0308\u0301	\u03C1\u0313	\u03C5\u0342	\u03C5\u0308\u0342	\u1FE0	\u1FE1	\u1F7A	\u1F7B	\u1FE5	\u1F7C\u03B9	\u03C9\u03B9	\u03CE\u03B9	\u03C9\u0342	\u03C9\u0342\u03B9	\u1F78	\u1F79	\u1F7C	\u1F7D	\u03C9\u03B9	\u03C9	k	\xE5	\u214E	\u2170	\u2171	\u2172	\u2173	\u2174	\u2175	\u2176	\u2177	\u2178	\u2179	\u217A	\u217B	\u217C	\u217D	\u217E	\u217F	\u2184	\u24D0	\u24D1	\u24D2	\u24D3	\u24D4	\u24D5	\u24D6	\u24D7	\u24D8	\u24D9	\u24DA	\u24DB	\u24DC	\u24DD	\u24DE	\u24DF	\u24E0	\u24E1	\u24E2	\u24E3	\u24E4	\u24E5	\u24E6	\u24E7	\u24E8	\u24E9	\u2C30	\u2C31	\u2C32	\u2C33	\u2C34	\u2C35	\u2C36	\u2C37	\u2C38	\u2C39	\u2C3A	\u2C3B	\u2C3C	\u2C3D	\u2C3E	\u2C3F	\u2C40	\u2C41	\u2C42	\u2C43	\u2C44	\u2C45	\u2C46	\u2C47	\u2C48	\u2C49	\u2C4A	\u2C4B	\u2C4C	\u2C4D	\u2C4E	\u2C4F	\u2C50	\u2C51	\u2C52	\u2C53	\u2C54	\u2C55	\u2C56	\u2C57	\u2C58	\u2C59	\u2C5A	\u2C5B	\u2C5C	\u2C5D	\u2C5E	\u2C5F	\u2C61	\u026B	\u1D7D	\u027D	\u2C68	\u2C6A	\u2C6C	\u0251	\u0271	\u0250	\u0252	\u2C73	\u2C76	\u023F	\u0240	\u2C81	\u2C83	\u2C85	\u2C87	\u2C89	\u2C8B	\u2C8D	\u2C8F	\u2C91	\u2C93	\u2C95	\u2C97	\u2C99	\u2C9B	\u2C9D	\u2C9F	\u2CA1	\u2CA3	\u2CA5	\u2CA7	\u2CA9	\u2CAB	\u2CAD	\u2CAF	\u2CB1	\u2CB3	\u2CB5	\u2CB7	\u2CB9	\u2CBB	\u2CBD	\u2CBF	\u2CC1	\u2CC3	\u2CC5	\u2CC7	\u2CC9	\u2CCB	\u2CCD	\u2CCF	\u2CD1	\u2CD3	\u2CD5	\u2CD7	\u2CD9	\u2CDB	\u2CDD	\u2CDF	\u2CE1	\u2CE3	\u2CEC	\u2CEE	\u2CF3	\uA641	\uA643	\uA645	\uA647	\uA649	\uA64B	\uA64D	\uA64F	\uA651	\uA653	\uA655	\uA657	\uA659	\uA65B	\uA65D	\uA65F	\uA661	\uA663	\uA665	\uA667	\uA669	\uA66B	\uA66D	\uA681	\uA683	\uA685	\uA687	\uA689	\uA68B	\uA68D	\uA68F	\uA691	\uA693	\uA695	\uA697	\uA699	\uA69B	\uA723	\uA725	\uA727	\uA729	\uA72B	\uA72D	\uA72F	\uA733	\uA735	\uA737	\uA739	\uA73B	\uA73D	\uA73F	\uA741	\uA743	\uA745	\uA747	\uA749	\uA74B	\uA74D	\uA74F	\uA751	\uA753	\uA755	\uA757	\uA759	\uA75B	\uA75D	\uA75F	\uA761	\uA763	\uA765	\uA767	\uA769	\uA76B	\uA76D	\uA76F	\uA77A	\uA77C	\u1D79	\uA77F	\uA781	\uA783	\uA785	\uA787	\uA78C	\u0265	\uA791	\uA793	\uA797	\uA799	\uA79B	\uA79D	\uA79F	\uA7A1	\uA7A3	\uA7A5	\uA7A7	\uA7A9	\u0266	\u025C	\u0261	\u026C	\u026A	\u029E	\u0287	\u029D	\uAB53	\uA7B5	\uA7B7	\uA7B9	\uA7BB	\uA7BD	\uA7BF	\uA7C1	\uA7C3	\uA794	\u0282	\u1D8E	\uA7C8	\uA7CA	\u0264	\uA7CD	\uA7CF	\uA7D1	\uA7D3	\uA7D5	\uA7D7	\uA7D9	\uA7DB	\u019B	\u0277	\u027C	\uA7F6	\uAB4B	\uAB4C	\u13A0	\u13A1	\u13A2	\u13A3	\u13A4	\u13A5	\u13A6	\u13A7	\u13A8	\u13A9	\u13AA	\u13AB	\u13AC	\u13AD	\u13AE	\u13AF	\u13B0	\u13B1	\u13B2	\u13B3	\u13B4	\u13B5	\u13B6	\u13B7	\u13B8	\u13B9	\u13BA	\u13BB	\u13BC	\u13BD	\u13BE	\u13BF	\u13C0	\u13C1	\u13C2	\u13C3	\u13C4	\u13C5	\u13C6	\u13C7	\u13C8	\u13C9	\u13CA	\u13CB	\u13CC	\u13CD	\u13CE	\u13CF	\u13D0	\u13D1	\u13D2	\u13D3	\u13D4	\u13D5	\u13D6	\u13D7	\u13D8	\u13D9	\u13DA	\u13DB	\u13DC	\u13DD	\u13DE	\u13DF	\u13E0	\u13E1	\u13E2	\u13E3	\u13E4	\u13E5	\u13E6	\u13E7	\u13E8	\u13E9	\u13EA	\u13EB	\u13EC	\u13ED	\u13EE	\u13EF	ff	fi	fl	ffi	ffl	st	st	\u0574\u0576	\u0574\u0565	\u0574\u056B	\u057E\u0576	\u0574\u056D	\uFF41	\uFF42	\uFF43	\uFF44	\uFF45	\uFF46	\uFF47	\uFF48	\uFF49	\uFF4A	\uFF4B	\uFF4C	\uFF4D	\uFF4E	\uFF4F	\uFF50	\uFF51	\uFF52	\uFF53	\uFF54	\uFF55	\uFF56	\uFF57	\uFF58	\uFF59	\uFF5A	\u{10428}	\u{10429}	\u{1042A}	\u{1042B}	\u{1042C}	\u{1042D}	\u{1042E}	\u{1042F}	\u{10430}	\u{10431}	\u{10432}	\u{10433}	\u{10434}	\u{10435}	\u{10436}	\u{10437}	\u{10438}	\u{10439}	\u{1043A}	\u{1043B}	\u{1043C}	\u{1043D}	\u{1043E}	\u{1043F}	\u{10440}	\u{10441}	\u{10442}	\u{10443}	\u{10444}	\u{10445}	\u{10446}	\u{10447}	\u{10448}	\u{10449}	\u{1044A}	\u{1044B}	\u{1044C}	\u{1044D}	\u{1044E}	\u{1044F}	\u{104D8}	\u{104D9}	\u{104DA}	\u{104DB}	\u{104DC}	\u{104DD}	\u{104DE}	\u{104DF}	\u{104E0}	\u{104E1}	\u{104E2}	\u{104E3}	\u{104E4}	\u{104E5}	\u{104E6}	\u{104E7}	\u{104E8}	\u{104E9}	\u{104EA}	\u{104EB}	\u{104EC}	\u{104ED}	\u{104EE}	\u{104EF}	\u{104F0}	\u{104F1}	\u{104F2}	\u{104F3}	\u{104F4}	\u{104F5}	\u{104F6}	\u{104F7}	\u{104F8}	\u{104F9}	\u{104FA}	\u{104FB}	\u{10597}	\u{10598}	\u{10599}	\u{1059A}	\u{1059B}	\u{1059C}	\u{1059D}	\u{1059E}	\u{1059F}	\u{105A0}	\u{105A1}	\u{105A3}	\u{105A4}	\u{105A5}	\u{105A6}	\u{105A7}	\u{105A8}	\u{105A9}	\u{105AA}	\u{105AB}	\u{105AC}	\u{105AD}	\u{105AE}	\u{105AF}	\u{105B0}	\u{105B1}	\u{105B3}	\u{105B4}	\u{105B5}	\u{105B6}	\u{105B7}	\u{105B8}	\u{105B9}	\u{105BB}	\u{105BC}	\u{10CC0}	\u{10CC1}	\u{10CC2}	\u{10CC3}	\u{10CC4}	\u{10CC5}	\u{10CC6}	\u{10CC7}	\u{10CC8}	\u{10CC9}	\u{10CCA}	\u{10CCB}	\u{10CCC}	\u{10CCD}	\u{10CCE}	\u{10CCF}	\u{10CD0}	\u{10CD1}	\u{10CD2}	\u{10CD3}	\u{10CD4}	\u{10CD5}	\u{10CD6}	\u{10CD7}	\u{10CD8}	\u{10CD9}	\u{10CDA}	\u{10CDB}	\u{10CDC}	\u{10CDD}	\u{10CDE}	\u{10CDF}	\u{10CE0}	\u{10CE1}	\u{10CE2}	\u{10CE3}	\u{10CE4}	\u{10CE5}	\u{10CE6}	\u{10CE7}	\u{10CE8}	\u{10CE9}	\u{10CEA}	\u{10CEB}	\u{10CEC}	\u{10CED}	\u{10CEE}	\u{10CEF}	\u{10CF0}	\u{10CF1}	\u{10CF2}	\u{10D70}	\u{10D71}	\u{10D72}	\u{10D73}	\u{10D74}	\u{10D75}	\u{10D76}	\u{10D77}	\u{10D78}	\u{10D79}	\u{10D7A}	\u{10D7B}	\u{10D7C}	\u{10D7D}	\u{10D7E}	\u{10D7F}	\u{10D80}	\u{10D81}	\u{10D82}	\u{10D83}	\u{10D84}	\u{10D85}	\u{118C0}	\u{118C1}	\u{118C2}	\u{118C3}	\u{118C4}	\u{118C5}	\u{118C6}	\u{118C7}	\u{118C8}	\u{118C9}	\u{118CA}	\u{118CB}	\u{118CC}	\u{118CD}	\u{118CE}	\u{118CF}	\u{118D0}	\u{118D1}	\u{118D2}	\u{118D3}	\u{118D4}	\u{118D5}	\u{118D6}	\u{118D7}	\u{118D8}	\u{118D9}	\u{118DA}	\u{118DB}	\u{118DC}	\u{118DD}	\u{118DE}	\u{118DF}	\u{16E60}	\u{16E61}	\u{16E62}	\u{16E63}	\u{16E64}	\u{16E65}	\u{16E66}	\u{16E67}	\u{16E68}	\u{16E69}	\u{16E6A}	\u{16E6B}	\u{16E6C}	\u{16E6D}	\u{16E6E}	\u{16E6F}	\u{16E70}	\u{16E71}	\u{16E72}	\u{16E73}	\u{16E74}	\u{16E75}	\u{16E76}	\u{16E77}	\u{16E78}	\u{16E79}	\u{16E7A}	\u{16E7B}	\u{16E7C}	\u{16E7D}	\u{16E7E}	\u{16E7F}	\u{16EBB}	\u{16EBC}	\u{16EBD}	\u{16EBE}	\u{16EBF}	\u{16EC0}	\u{16EC1}	\u{16EC2}	\u{16EC3}	\u{16EC4}	\u{16EC5}	\u{16EC6}	\u{16EC7}	\u{16EC8}	\u{16EC9}	\u{16ECA}	\u{16ECB}	\u{16ECC}	\u{16ECD}	\u{16ECE}	\u{16ECF}	\u{16ED0}	\u{16ED1}	\u{16ED2}	\u{16ED3}	\u{1DF41}	\u{1DF49}	\u{1DF4B}	\u{1DF4E}	\u{1DF52}	\u{1DF69}	\u{1DF6B}	\u{1DF6D}	\u{1DF6F}	\u{1DF73}	\u{1DF75}	\u{1DF77}	\u{1DF79}	\u{1DF7B}	\u{1DF7D}	\u{1DF7F}	ss	\u{1E922}	\u{1E923}	\u{1E924}	\u{1E925}	\u{1E926}	\u{1E927}	\u{1E928}	\u{1E929}	\u{1E92A}	\u{1E92B}	\u{1E92C}	\u{1E92D}	\u{1E92E}	\u{1E92F}	\u{1E930}	\u{1E931}	\u{1E932}	\u{1E933}	\u{1E934}	\u{1E935}	\u{1E936}	\u{1E937}	\u{1E938}	\u{1E939}	\u{1E93A}	\u{1E93B}	\u{1E93C}	\u{1E93D}	\u{1E93E}	\u{1E93F}	\u{1E940}	\u{1E941}	\u{1E942}	\u{1E943}`);
+  var s = /\P{ASCII}/u;
+  function c(t) {
+    if (e(t), !s.test(t)) return t.toLowerCase();
+    let n2 = ``;
+    for (let e2 of t) n2 += a.get(e2.codePointAt(0)) ?? e2;
+    return n2;
+  }
+
+  // src/contacts/normalization.ts
+  function normalizeNameKey(value) {
+    return c(value.trim().normalize("NFC")).normalize("NFC");
+  }
+
+  // src/phasingScripts/phase2To3/contactsSearchLogic.ts
+  var FIELD_LABELS = {
+    uniqueName: "Unique Name",
+    casualName: "Casual Name",
+    birthdate: "Birthdate",
+    friends: "Friends",
+    groups: "Groups",
+    popoverNotes: "Popover notes"
+  };
+  function searchContactsSnapshot(snapshot, notes, query, selectedFields, selectedGroupIds = []) {
+    const terms = normalizeNameKey(query).split(/\s+/).filter(Boolean);
+    const selected = new Set(selectedFields);
+    const groupFilter = new Set(selectedGroupIds);
+    const groups = new Map(snapshot.groups.map((group) => [group.id, group.groupName]));
+    const contacts = new Map(snapshot.contacts.map((contact) => [contact.id, contact]));
+    const results = [];
+    for (const contact of snapshot.contacts) {
+      const contactGroupIds = contact.groupIds || [];
+      if (groupFilter.size && !contactGroupIds.some((id) => groupFilter.has(id))) continue;
+      if (!terms.length && !groupFilter.size) continue;
+      const values = {
+        uniqueName: [contact.uniqueName],
+        casualName: contact.casualName ? [contact.casualName] : [],
+        birthdate: contact.birthdate ? [contact.birthdate] : [],
+        friends: (contact.friendIds || []).map((id) => contacts.get(id)?.uniqueName || "").filter(Boolean),
+        groups: contactGroupIds.map((id) => groups.get(id) || "").filter(Boolean),
+        popoverNotes: [contact.otherNotes || "", ...(notes[contact.id] || []).map((note) => note.body)].filter(Boolean)
+      };
+      const searchable = [...selected].flatMap((field) => (values[field] || []).map((value) => ({ field, value, normalized: normalizeNameKey(value) })));
+      if (terms.length && !terms.every((term) => searchable.some((item) => item.normalized.includes(term)))) continue;
+      const matched = searchable.find((item) => terms.some((term) => item.normalized.includes(term))) || { value: contact.uniqueName, field: "uniqueName" };
+      if (!matched) continue;
+      const excerpt = matched.value.length > 120 ? matched.value.slice(0, 117) + "..." : matched.value;
+      results.push({
+        contactId: contact.id,
+        uniqueName: contact.uniqueName,
+        matchingFields: [...new Set(searchable.filter((item) => terms.some((term) => item.normalized.includes(term))).map((item) => FIELD_LABELS[item.field]))],
+        excerpt
+      });
+    }
+    return results.sort((left, right) => normalizeNameKey(left.uniqueName).localeCompare(normalizeNameKey(right.uniqueName)) || left.contactId.localeCompare(right.contactId));
   }
 
   // src/phasingScripts/phase2To3/createWordSearchModule.ts
@@ -4354,6 +4485,10 @@ ${bodyText}` : prefix : bodyText;
   var TOPBAR_BTN_ID = "ws-search-topbar-btn";
   var BOTTOMBAR_BTN_ID = "ws-search-bottombar-btn";
   var MAX_DISPLAYED = 50;
+  var activeScope = "bible";
+  var contactsSnapshot = null;
+  var contactsNotes = {};
+  var contactsLoadPromise = null;
   var BOOK_DISPLAY = {
     Gen: "Genesis",
     Exo: "Exodus",
@@ -4601,8 +4736,8 @@ ${bodyText}` : prefix : bodyText;
     return { url, display };
   }
   function sortCanonical(refs) {
-    return [...refs].sort((a, b) => {
-      const ma = a.match(/^([0-9]?[A-Za-z]+)(\d+):(\d+)/);
+    return [...refs].sort((a2, b) => {
+      const ma = a2.match(/^([0-9]?[A-Za-z]+)(\d+):(\d+)/);
       const mb = b.match(/^([0-9]?[A-Za-z]+)(\d+):(\d+)/);
       const ai = ma ? BOOK_ORDER[BOOK_ALIASES[ma[1]] ?? ma[1]] ?? 999 : 999;
       const bi = mb ? BOOK_ORDER[BOOK_ALIASES[mb[1]] ?? mb[1]] ?? 999 : 999;
@@ -4623,8 +4758,8 @@ ${bodyText}` : prefix : bodyText;
     if (!bookName) return null;
     return `https://servewell.net/-/${bookName.replace(/\s+/g, "-")}/${m[2]}#${m[3]}`;
   }
-  function esc(s) {
-    return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  function esc(s2) {
+    return s2.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   }
   var STYLES = `
 #ws-search-popover {
@@ -4658,6 +4793,7 @@ ${bodyText}` : prefix : bodyText;
   gap: 0;
 }
 #ws-search-popover:not(:popover-open) { display: none; }
+#ws-see-text-bar[hidden] { display: none; }
 
 #ws-search-input {
   width: 100%;
@@ -4669,6 +4805,25 @@ ${bodyText}` : prefix : bodyText;
   color: var(--fg);
   box-sizing: border-box;
 }
+
+#ws-search-scopes, #ws-contacts-search-fields { display: flex; flex-wrap: wrap; gap: .45rem .8rem; border: 0; padding: .35rem 0; margin: 0; font-size: .82rem; color: var(--fg); }
+#ws-search-scopes label, #ws-contacts-search-fields label { display: inline-flex; align-items: center; gap: .25rem; color: var(--fg); }
+#ws-search-popover input, #ws-search-popover select, #ws-search-popover button { color: var(--fg); }
+#ws-search-popover input[type="radio"], #ws-search-popover input[type="checkbox"] { accent-color: #2563eb; }
+#ws-contacts-search-options { display: grid; gap: .35rem; padding: .2rem 0 .45rem; }
+#ws-contacts-search-options[hidden] { display: none; }
+#ws-contacts-group-filter { border-top: 1px solid var(--border); padding-top: .25rem; color: var(--fg); }
+#ws-contacts-group-filter summary { cursor: pointer; color: var(--fg); font-size: .84rem; }
+#ws-contacts-group-options { display: flex; flex-wrap: wrap; gap: .3rem .65rem; padding: .4rem 0 .1rem; }
+#ws-contacts-group-options label { display: inline-flex; align-items: center; gap: .25rem; color: var(--fg); font-size: .8rem; }
+#ws-contacts-group-empty { color: var(--muted); font-size: .78rem; }
+.ws-contact-result { display: grid; gap: .15rem; padding: .45rem .5rem; color: var(--fg); text-decoration: none; }
+.ws-contact-result:hover, .ws-contact-result:focus { background: var(--bg); }
+.ws-contact-result small { color: var(--muted); line-height: 1.35; }
+.ws-contact-highlight { outline: 2px solid #d56f13; outline-offset: 3px; }
+.ws-contact-cue { color: #d56f13; font-size: .9em; animation: ws-contact-cue 0.6s ease-in-out 3 alternate; }
+@keyframes ws-contact-cue { to { transform: translateX(4px); } }
+@media (prefers-reduced-motion: reduce) { .ws-contact-cue { animation: none; } }
 
 #ws-search-status {
   font-size: 0.8rem;
@@ -4775,6 +4930,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
   function injectOnce() {
     if (injected) return;
     injected = true;
+    activeScope = window.location.pathname.startsWith("/my/contacts/") ? "contacts" : "bible";
     if (!document.getElementById("ws-search-styles")) {
       const style = document.createElement("style");
       style.id = "ws-search-styles";
@@ -4786,29 +4942,84 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
       popover.id = POPOVER_ID2;
       popover.setAttribute("popover", "");
       popover.innerHTML = `
-<input id="${INPUT_ID}" type="search" placeholder="Search Bible words\u2026" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="Search Bible words">
+<fieldset id="ws-search-scopes" aria-label="Search scope">
+  <label><input type="radio" name="ws-search-scope" value="this-page"> This page</label>
+  <label><input type="radio" name="ws-search-scope" value="bible"> Bible</label>
+  <label><input type="radio" name="ws-search-scope" value="contacts"> Contacts</label>
+</fieldset>
+<input id="${INPUT_ID}" type="search" placeholder="Search\u2026" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="Search">
+<div id="ws-contacts-search-options" hidden>
+  <fieldset id="ws-contacts-search-fields" aria-label="Search in">
+    <label><input type="checkbox" data-contacts-search-field="uniqueName" checked> Unique Name</label>
+    <label><input type="checkbox" data-contacts-search-field="casualName" checked> Casual Name</label>
+    <label><input type="checkbox" data-contacts-search-field="birthdate" checked> Birthdate</label>
+    <label><input type="checkbox" data-contacts-search-field="friends" checked> Friends</label>
+    <label><input type="checkbox" data-contacts-search-field="groups" checked> Groups</label>
+    <label><input type="checkbox" data-contacts-search-field="otherNotes" checked> Other Notes</label>
+    <label><input type="checkbox" data-contacts-search-field="popoverNotes" checked> Popover notes</label>
+  </fieldset>
+  <details id="ws-contacts-group-filter">
+    <summary>Filter by group</summary>
+    <div id="ws-contacts-group-options"></div>
+    <span id="ws-contacts-group-empty" hidden>No groups yet.</span>
+  </details>
+</div>
 <div id="ws-search-status" aria-live="polite"></div><div id="ws-see-text-bar">Show: <label><input type="checkbox" id="ws-show-lit"> Literal</label> <label><input type="checkbox" id="ws-show-trad"> Traditional</label></div><ul id="${RESULTS_ID}" role="list" aria-label="Search results"></ul>`;
       document.body.appendChild(popover);
     }
+    const scopeRadios = Array.from(document.querySelectorAll('input[name="ws-search-scope"]'));
+    for (const radio of scopeRadios) radio.checked = radio.value === activeScope;
+    syncSearchScopeUi();
+    scopeRadios.forEach((radio) => radio.addEventListener("change", () => {
+      if (!radio.checked) return;
+      activeScope = radio.value;
+      syncSearchScopeUi();
+      clearDisplay();
+      const query = document.getElementById(INPUT_ID)?.value || "";
+      if (activeScope === "contacts") {
+        void ensureContactsSnapshot().then((ready) => {
+          if (ready && query) void handleInput(query);
+        });
+      } else if (query) void handleInput(query);
+    }));
+    document.querySelectorAll("[data-contacts-search-field]").forEach((input) => input.addEventListener("change", () => {
+      if (activeScope === "contacts") void handleInput(document.getElementById(INPUT_ID)?.value || "");
+    }));
+    window.addEventListener("servewell-contacts-snapshot", (event) => {
+      const detail = event.detail;
+      if (!detail?.snapshot || !Array.isArray(detail.snapshot.contacts)) return;
+      contactsSnapshot = detail.snapshot;
+      contactsNotes = detail.notes?.byTarget || {};
+      contactsLoadPromise = Promise.resolve(true);
+      populateContactsGroupFilter();
+      if (activeScope === "contacts") void handleInput(document.getElementById(INPUT_ID)?.value || "");
+    });
     for (const id of [TOPBAR_BTN_ID, BOTTOMBAR_BTN_ID]) {
       document.getElementById(id)?.setAttribute("popovertarget", POPOVER_ID2);
     }
-    document.getElementById(POPOVER_ID2)?.addEventListener("toggle", (e) => {
-      if (e.newState === "open") {
+    document.getElementById(POPOVER_ID2)?.addEventListener("toggle", (e2) => {
+      if (e2.newState === "open") {
+        activeScope = window.location.pathname.startsWith("/my/contacts/") ? "contacts" : "bible";
+        scopeRadios.forEach((radio) => {
+          radio.checked = radio.value === activeScope;
+        });
+        syncSearchScopeUi();
         setTimeout(() => document.getElementById(INPUT_ID)?.focus(), 30);
-        prefetchIndex();
-        prefetchTradIndex();
+        if (activeScope !== "contacts") {
+          prefetchIndex();
+          prefetchTradIndex();
+        }
       } else {
         const inp = document.getElementById(INPUT_ID);
         if (inp) inp.value = "";
         clearDisplay();
       }
     });
-    document.getElementById(INPUT_ID)?.addEventListener("input", (e) => {
-      handleInput(e.target.value);
+    document.getElementById(INPUT_ID)?.addEventListener("input", (e2) => {
+      handleInput(e2.target.value);
     });
-    document.getElementById(RESULTS_ID)?.addEventListener("click", (e) => {
-      const btn = e.target.closest("[data-lemma]");
+    document.getElementById(RESULTS_ID)?.addEventListener("click", (e2) => {
+      const btn = e2.target.closest("[data-lemma]");
       if (!btn) return;
       const lemma = btn.getAttribute("data-lemma");
       if (!lemma) return;
@@ -4819,9 +5030,9 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
       if (inp) inp.value = searchValue;
       handleInput(searchValue);
     });
-    document.getElementById(INPUT_ID)?.addEventListener("keydown", (e) => {
-      if (e.key === "Enter" && currentVerseUrl) {
-        e.preventDefault();
+    document.getElementById(INPUT_ID)?.addEventListener("keydown", (e2) => {
+      if (e2.key === "Enter" && currentVerseUrl) {
+        e2.preventDefault();
         window.location.href = currentVerseUrl;
       }
     });
@@ -4834,6 +5045,156 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
   function setStatus(msg) {
     const el = document.getElementById("ws-search-status");
     if (el) el.textContent = msg;
+  }
+  function syncSearchScopeUi() {
+    const contactsOptions = document.getElementById("ws-contacts-search-options");
+    const showText = document.getElementById("ws-see-text-bar");
+    const input = document.getElementById(INPUT_ID);
+    if (contactsOptions) contactsOptions.hidden = activeScope !== "contacts";
+    if (showText) showText.hidden = activeScope !== "bible";
+    if (input) {
+      input.placeholder = activeScope === "contacts" ? "Search contacts\u2026" : activeScope === "this-page" ? "Search this page\u2026" : "Search Bible words\u2026";
+      input.setAttribute("aria-label", activeScope === "contacts" ? "Search contacts" : activeScope === "this-page" ? "Search this page" : "Search Bible words");
+    }
+  }
+  function populateContactsGroupFilter() {
+    const options = document.getElementById("ws-contacts-group-options");
+    const empty = document.getElementById("ws-contacts-group-empty");
+    if (!options || !empty || !contactsSnapshot) return;
+    const selected = new Set(Array.from(options.querySelectorAll("input:checked"), (input) => input.value));
+    options.replaceChildren();
+    empty.hidden = contactsSnapshot.groups.length > 0;
+    for (const group of contactsSnapshot.groups) {
+      const label = document.createElement("label");
+      const checkbox = document.createElement("input");
+      checkbox.type = "checkbox";
+      checkbox.value = group.id;
+      checkbox.checked = selected.has(group.id);
+      checkbox.addEventListener("change", () => {
+        if (activeScope === "contacts") void handleInput(document.getElementById(INPUT_ID)?.value || "");
+      });
+      label.appendChild(checkbox);
+      label.appendChild(document.createTextNode(group.groupName));
+      options.appendChild(label);
+    }
+  }
+  async function ensureContactsSnapshot() {
+    if (contactsSnapshot) return true;
+    if (contactsLoadPromise) return contactsLoadPromise;
+    contactsLoadPromise = (async () => {
+      setStatus("Loading Contacts\u2026");
+      try {
+        const response = await fetch("/api/my/contacts", { headers: { Accept: "application/json" } });
+        if (response.status === 401) {
+          setStatus("Sign in to search Contacts.");
+          return false;
+        }
+        if (response.status === 404) {
+          setStatus("Contacts search is not available for this account. Visit My pages to request access.");
+          return false;
+        }
+        if (!response.ok) throw new Error("Could not load Contacts.");
+        contactsSnapshot = await response.json();
+        const notesResponse = await fetch("/api/my/contacts/notes", { headers: { Accept: "application/json" } });
+        if (notesResponse.ok) contactsNotes = (await notesResponse.json()).byTarget || {};
+        populateContactsGroupFilter();
+        setStatus("");
+        return true;
+      } catch {
+        contactsSnapshot = null;
+        contactsLoadPromise = null;
+        setStatus("Could not load Contacts.");
+        return false;
+      }
+    })();
+    return contactsLoadPromise;
+  }
+  async function handleContactsSearch(query, searchId) {
+    const list = document.getElementById(RESULTS_ID);
+    if (!(list instanceof HTMLUListElement)) return;
+    const ready = await ensureContactsSnapshot();
+    if (searchId !== activeSearchId) return;
+    if (!ready || !contactsSnapshot) {
+      list.replaceChildren();
+      return;
+    }
+    const fields = Array.from(document.querySelectorAll("[data-contacts-search-field]:checked")).map((input) => input.dataset.contactsSearchField);
+    const groupIds = Array.from(document.querySelectorAll("#ws-contacts-group-options input:checked"), (input) => input.value);
+    const terms = query.trim();
+    if (!terms && !groupIds.length) {
+      list.replaceChildren();
+      setStatus("Enter search terms or choose a group.");
+      return;
+    }
+    const results = searchContactsSnapshot(contactsSnapshot, contactsNotes, terms, fields, groupIds);
+    list.replaceChildren();
+    setStatus(results.length ? `${results.length} contact${results.length === 1 ? "" : "s"} found.` : "No matching contacts.");
+    for (const result of results.slice(0, MAX_DISPLAYED)) {
+      const item = document.createElement("li");
+      const link = document.createElement("a");
+      link.className = "ws-contact-result";
+      link.href = `/my/contacts/#contact-${encodeURIComponent(result.contactId)}`;
+      const title = document.createElement("strong");
+      title.textContent = result.uniqueName;
+      const detail = document.createElement("small");
+      detail.textContent = `${result.matchingFields.join(", ") || "Group filter"}: ${result.excerpt}`;
+      link.appendChild(title);
+      link.appendChild(detail);
+      link.addEventListener("click", (event) => {
+        if (window.location.pathname !== "/my/contacts/") return;
+        const target = document.getElementById(`contact-${result.contactId}`);
+        if (!target) return;
+        event.preventDefault();
+        history.replaceState(null, "", `#contact-${encodeURIComponent(result.contactId)}`);
+        target.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "center" });
+        target.classList.add("ws-contact-highlight");
+        const trigger = target.querySelector(".contact-trigger");
+        if (trigger) {
+          const cue = document.createElement("span");
+          cue.className = "ws-contact-cue";
+          cue.textContent = " \u261E";
+          cue.setAttribute("aria-hidden", "true");
+          trigger.appendChild(cue);
+          setTimeout(() => cue.remove(), 1800);
+        }
+        setTimeout(() => target.classList.remove("ws-contact-highlight"), 1800);
+      });
+      item.appendChild(link);
+      list.appendChild(item);
+    }
+  }
+  function handleThisPageSearch(query) {
+    const list = document.getElementById(RESULTS_ID);
+    if (!(list instanceof HTMLUListElement)) return;
+    const terms = query.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
+    const page = document.querySelector(".chapter-page") || document.querySelector("main") || document.body;
+    const text = page.textContent || "";
+    const normalized = text.toLocaleLowerCase();
+    list.replaceChildren();
+    if (!terms.length) {
+      setStatus("");
+      return;
+    }
+    if (!terms.every((term) => normalized.includes(term))) {
+      setStatus("No matches on this page.");
+      return;
+    }
+    const firstTerm = terms[0];
+    const index = normalized.indexOf(firstTerm);
+    const excerpt = text.slice(Math.max(0, index - 60), Math.min(text.length, index + firstTerm.length + 100)).replace(/\s+/g, " ").trim();
+    const item = document.createElement("li");
+    const result = document.createElement("a");
+    result.className = "ws-contact-result";
+    result.href = window.location.pathname + window.location.search;
+    const title = document.createElement("strong");
+    title.textContent = document.title || "This page";
+    const detail = document.createElement("small");
+    detail.textContent = excerpt;
+    result.appendChild(title);
+    result.appendChild(detail);
+    item.appendChild(result);
+    list.appendChild(item);
+    setStatus("Match on this page.");
   }
   function clearDisplay() {
     const ul = document.getElementById(RESULTS_ID);
@@ -4853,9 +5214,9 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     if (q.length < 2 || /\d/.test(q)) return "";
     let code = BOOK_NAME_TO_CODE[q];
     if (!code) {
-      for (const [alias, c] of Object.entries(BOOK_NAME_TO_CODE)) {
+      for (const [alias, c2] of Object.entries(BOOK_NAME_TO_CODE)) {
         if (alias.startsWith(q)) {
-          code = c;
+          code = c2;
           break;
         }
       }
@@ -4921,8 +5282,8 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
   var currentVerseUrl = null;
   var currentRawTerms = [];
   var pendingTradResolutions = /* @__PURE__ */ new Map();
-  function escapeRegex(s) {
-    return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  function escapeRegex(s2) {
+    return s2.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   }
   function highlightRenderings(text, renderings) {
     let result = esc(text);
@@ -4983,6 +5344,16 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
   async function handleInput(rawQuery) {
     const searchId = ++activeSearchId;
     const query = rawQuery.trim();
+    if (activeScope === "contacts") {
+      currentVerseUrl = null;
+      await handleContactsSearch(query, searchId);
+      return;
+    }
+    if (activeScope === "this-page") {
+      currentVerseUrl = null;
+      handleThisPageSearch(query);
+      return;
+    }
     if (!query) {
       clearDisplay();
       return;
@@ -5021,30 +5392,30 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     const tradResolvedRawFiles = /* @__PURE__ */ new Map();
     const tradBypassedCandidates = /* @__PURE__ */ new Map();
     if (tradIdx) {
-      for (const r of resolutions) {
-        if (r.res.kind === "unresolved") {
-          const raw = tradIdx[r.token];
+      for (const r2 of resolutions) {
+        if (r2.res.kind === "unresolved") {
+          const raw = tradIdx[r2.token];
           if (!raw) continue;
           const target = raw in idx ? raw : raw.replace(/_\d+$/, "");
           if (target && target in idx) {
-            r.res = { kind: "resolved", lemma: target };
-            tradResolvedOriginals.set(target, r.token);
+            r2.res = { kind: "resolved", lemma: target };
+            tradResolvedOriginals.set(target, r2.token);
             tradResolvedRawFiles.set(target, raw);
           }
-        } else if (r.res.kind === "ambiguous" && pendingTradResolutions.has(r.token)) {
-          const forcedLemma = pendingTradResolutions.get(r.token);
-          pendingTradResolutions.delete(r.token);
-          tradBypassedCandidates.set(forcedLemma, r.res.candidates);
-          r.res = { kind: "resolved", lemma: forcedLemma };
-          tradResolvedOriginals.set(forcedLemma, r.token);
-          const rawForced = tradIdx[r.token];
+        } else if (r2.res.kind === "ambiguous" && pendingTradResolutions.has(r2.token)) {
+          const forcedLemma = pendingTradResolutions.get(r2.token);
+          pendingTradResolutions.delete(r2.token);
+          tradBypassedCandidates.set(forcedLemma, r2.res.candidates);
+          r2.res = { kind: "resolved", lemma: forcedLemma };
+          tradResolvedOriginals.set(forcedLemma, r2.token);
+          const rawForced = tradIdx[r2.token];
           if (rawForced) tradResolvedRawFiles.set(forcedLemma, rawForced);
         } else {
-          if (pendingTradResolutions.has(r.token)) pendingTradResolutions.delete(r.token);
+          if (pendingTradResolutions.has(r2.token)) pendingTradResolutions.delete(r2.token);
         }
       }
     }
-    const resolvedLemmas = resolutions.filter((r) => r.res.kind === "resolved").map((r) => r.res.lemma);
+    const resolvedLemmas = resolutions.filter((r2) => r2.res.kind === "resolved").map((r2) => r2.res.lemma);
     if (resolvedLemmas.length === 0) {
       let tradIdx2 = getTradIndexSync();
       if (!tradIdx2) tradIdx2 = await loadTradIndex();
@@ -5096,8 +5467,8 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     let anyOverflow = primaryResult.hasOverflow;
     currentLitByVerse = new Map(primaryResult.litByVerse);
     currentTradByVerse = new Map(primaryResult.tradByVerse);
-    for (const [vr, r] of primaryResult.sampleByVerse) {
-      currentAllRenderingsByVerse.set(vr, /* @__PURE__ */ new Set([r, ...sorted]));
+    for (const [vr, r2] of primaryResult.sampleByVerse) {
+      currentAllRenderingsByVerse.set(vr, /* @__PURE__ */ new Set([r2, ...sorted]));
     }
     let wordStudyHtml = "";
     if (sorted.length === 1) {
@@ -5112,24 +5483,24 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     const computeScoredPartials = () => {
       if (sorted.length <= 1) return [];
       const resolvedForPartials = new Set(
-        resolutions.filter((r) => r.res.kind === "resolved").map((r) => r.token.toLowerCase())
+        resolutions.filter((r2) => r2.res.kind === "resolved").map((r2) => r2.token.toLowerCase())
       );
       const tokenSetForPartials = new Set(tokens.map((t) => t.toLowerCase()));
       const tradPatterns = currentRawTerms.filter((t) => !tokenSetForPartials.has(t) || resolvedForPartials.has(t)).map((t) => new RegExp(`\\b${escapeRegex(t)}\\b`, "i"));
       const scored = [...unionSet].filter((vr) => !currentSet.has(vr)).map((vr) => {
         let trad = currentTradByVerse.get(vr) ?? "";
         if (!trad) {
-          for (const [, r] of collectedResults) {
-            trad = r.tradByVerse.get(vr) ?? "";
+          for (const [, r2] of collectedResults) {
+            trad = r2.tradByVerse.get(vr) ?? "";
             if (trad) break;
           }
         }
         return { vr, score: tradPatterns.filter((re) => re.test(trad)).length };
-      }).filter((s) => s.score > 0);
+      }).filter((s2) => s2.score > 0);
       scored.sort(
-        (a, b) => b.score - a.score || (sortCanonical([a.vr, b.vr])[0] === a.vr ? -1 : 1)
+        (a2, b) => b.score - a2.score || (sortCanonical([a2.vr, b.vr])[0] === a2.vr ? -1 : 1)
       );
-      return scored.slice(0, 20).map((s) => s.vr);
+      return scored.slice(0, 20).map((s2) => s2.vr);
     };
     if (isSingleWord && tradResolvedOriginals.has(primary)) {
       const tradOriginal = tradResolvedOriginals.get(primary);
@@ -5164,8 +5535,8 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
           for (const [vr, trad] of fileResult.tradByVerse) {
             if (!currentTradByVerse.has(vr)) currentTradByVerse.set(vr, trad);
           }
-          for (const [vr, r] of fileResult.byVerse) {
-            currentAllRenderingsByVerse.set(vr, /* @__PURE__ */ new Set([r]));
+          for (const [vr, r2] of fileResult.byVerse) {
+            currentAllRenderingsByVerse.set(vr, /* @__PURE__ */ new Set([r2]));
           }
           const fileVrs = sortCanonical([...fileResult.byVerse.keys()]);
           const otherVrs = sortCanonical([...currentSet].filter((vr) => !fileResult.byVerse.has(vr))).slice(0, 20);
@@ -5196,10 +5567,10 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
         currentSet = narrowed;
         for (const vr of result.primaryVerseSet) unionSet.add(vr);
         if (result.hasOverflow) anyOverflow = true;
-        for (const [vr, r] of result.sampleByVerse) {
-          const s = currentAllRenderingsByVerse.get(vr);
-          if (s) s.add(r);
-          else currentAllRenderingsByVerse.set(vr, /* @__PURE__ */ new Set([r]));
+        for (const [vr, r2] of result.sampleByVerse) {
+          const s2 = currentAllRenderingsByVerse.get(vr);
+          if (s2) s2.add(r2);
+          else currentAllRenderingsByVerse.set(vr, /* @__PURE__ */ new Set([r2]));
         }
         for (const [vr, lit] of result.litByVerse) {
           if (!currentLitByVerse.has(vr)) currentLitByVerse.set(vr, lit);
@@ -5213,7 +5584,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
       if (searchId !== activeSearchId) return;
       if (currentSet.size < 10) {
         const resolvedTokenSet = new Set(
-          resolutions.filter((r) => r.res.kind === "resolved").map((r) => r.token.toLowerCase())
+          resolutions.filter((r2) => r2.res.kind === "resolved").map((r2) => r2.token.toLowerCase())
         );
         const tokenSet = new Set(tokens.map((t) => t.toLowerCase()));
         const tradPatterns = currentRawTerms.filter((t) => !tokenSet.has(t) || resolvedTokenSet.has(t)).map((t) => new RegExp(`\\b${escapeRegex(t)}\\b`, "i"));
@@ -5251,11 +5622,11 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
         if (this.active) return;
         this.active = true;
         injectOnce();
-        const keydownHandler = (e) => {
-          if (e.key === "k" && (e.metaKey || e.ctrlKey) || e.key === "/") {
+        const keydownHandler = (e2) => {
+          if (e2.key === "k" && (e2.metaKey || e2.ctrlKey) || e2.key === "/") {
             const active = document.activeElement;
             if (active instanceof HTMLInputElement || active instanceof HTMLTextAreaElement) return;
-            e.preventDefault();
+            e2.preventDefault();
             document.getElementById(POPOVER_ID2)?.showPopover?.();
           }
         };
@@ -5445,3 +5816,8 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
   // src/phasingScripts/phase2To3/browserEntry.ts
   jsDomFramework();
 })();
+/*! Bundled license information:
+
+unicode-case-folding/index.mjs:
+  (*! unicode-case-folding | MIT License | Includes data © Unicode, Inc., Unicode License v3 (https://www.unicode.org/license.txt) *)
+*/

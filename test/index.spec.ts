@@ -1,6 +1,9 @@
 import { SELF, env } from 'cloudflare:test';
 import { describe, it, expect } from 'vitest';
 import { jsonRequest, workerFetch } from './helpers';
+import contactsMigration from '../migrations/0001_contacts_lists.sql?raw';
+import { initializeContactsList } from '../src/contacts/initialize';
+import { createNameOnlyContact } from '../src/contacts/create';
 
 async function signInTestUser(): Promise<{ email: string; cookie: string }> {
 	const email = `dev-${crypto.randomUUID()}@example.com`;
@@ -41,6 +44,667 @@ async function grantRole(cookie: string, role: string): Promise<string> {
 }
 
 describe('servewell worker', () => {
+	it('creates name-only contacts atomically without crossing owners or accepting stale revisions', async () => {
+		const owner = await signInTestUser();
+		const other = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		const otherId = await grantRole(other.cookie, 'ambassador');
+		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		const list = await initializeContactsList(env.AUTH_DB, ownerId);
+		const created = await createNameOnlyContact(env.AUTH_DB, ownerId, '  Stra\u00dfe  ', 0);
+		expect(created.status).toBe('created');
+		expect(created.listRevision).toBe(1);
+		expect(await createNameOnlyContact(env.AUTH_DB, ownerId, 'Another', 0)).toEqual({ status: 'stale' });
+		expect(await createNameOnlyContact(env.AUTH_DB, ownerId, 'STRASSE', 1)).toEqual({ status: 'duplicate' });
+		expect(await createNameOnlyContact(env.AUTH_DB, otherId, 'Intruder', 0)).toEqual({ status: 'not-found' });
+		expect(await createNameOnlyContact(env.AUTH_DB, ownerId, '  ', 1)).toEqual({ status: 'invalid' });
+		await env.AUTH_DB.prepare("CREATE TRIGGER reject_contact_revision BEFORE UPDATE ON contact_lists BEGIN SELECT RAISE(ABORT, 'test failure'); END").run();
+		await expect(createNameOnlyContact(env.AUTH_DB, ownerId, 'Rolled back', 1)).rejects.toThrow();
+		expect(await env.AUTH_DB.prepare('SELECT id FROM contacts WHERE unique_name = ?').bind('Rolled back').first()).toBeNull();
+		await env.AUTH_DB.prepare('DROP TRIGGER reject_contact_revision').run();
+		const contacts = await env.AUTH_DB.prepare('SELECT unique_name, normalized_unique_name FROM contacts WHERE list_id = ?').bind(list.id).all();
+		expect(contacts.results).toEqual([{ unique_name: '  Stra\u00dfe  ', normalized_unique_name: 'strasse' }]);
+		expect((await env.AUTH_DB.prepare('SELECT list_revision FROM contact_lists WHERE id = ?').bind(list.id).first<{ list_revision: number }>())?.list_revision).toBe(1);
+		const competing = await Promise.all([
+			createNameOnlyContact(env.AUTH_DB, ownerId, 'Carol', 1),
+			createNameOnlyContact(env.AUTH_DB, ownerId, 'Dave', 1)
+		]);
+		expect(competing.map(result => result.status).sort()).toEqual(['created', 'stale']);
+		expect((await env.AUTH_DB.prepare('SELECT list_revision FROM contact_lists WHERE id = ?').bind(list.id).first<{ list_revision: number }>())?.list_revision).toBe(2);
+		expect((await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contacts WHERE list_id = ?').bind(list.id).first<{ count: number }>())?.count).toBe(2);
+	});
+
+	it('publishes the immutable Contact template and resolves its latest alias', async () => {
+		const latest = await workerFetch('/form-templates/contact/latest');
+		expect(latest.status).toBe(302);
+		expect(latest.headers.get('location')).toBe('/form-templates/contact/v1');
+		const template = await workerFetch('/form-templates/contact/v1');
+		expect(template.status).toBe(200);
+		expect(template.headers.get('cache-control')).toContain('immutable');
+		const html = await template.text();
+		expect(html).toContain('Unique Name');
+		expect(html).toContain('Other Notes');
+		expect((await workerFetch('/form-templates/contact/v2')).status).toBe(404);
+	});
+
+	it('initializes one pinned Contacts list only for an authorized owner', async () => {
+		const owner = await signInTestUser();
+		const other = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		const otherId = await grantRole(other.cookie, 'ambassador');
+		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		const initialize = (cookie: string, origin?: string, ownerUserId?: string) => workerFetch('/api/my/contacts', {
+			method: 'POST', headers: { 'content-type': 'application/json', cookie, ...(origin ? { origin } : {}) }, body: JSON.stringify({ ownerUserId })
+		});
+		expect((await initialize(owner.cookie)).status).toBe(403);
+		expect((await initialize(owner.cookie, 'https://evil.example')).status).toBe(403);
+		const oversized = await workerFetch('/api/my/contacts', { method: 'POST', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' }, body: JSON.stringify({ value: 'x'.repeat(128 * 1024) }) });
+		expect(oversized.status).toBe(413);
+		const malformed = await workerFetch('/api/my/contacts', { method: 'POST', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' }, body: '{' });
+		expect(malformed.status).toBe(400);
+		const wrongType = await workerFetch('/api/my/contacts', { method: 'POST', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json-incorrect' }, body: '{}' });
+		expect(wrongType.status).toBe(400);
+		expect(await env.AUTH_DB.prepare('SELECT id FROM contact_lists WHERE owner_user_id = ?').bind(ownerId).first()).toBeNull();
+		await env.AUTH_DB.prepare("CREATE TRIGGER reject_group_schema BEFORE INSERT ON contact_local_schemas WHEN json_extract(NEW.definition_json, '$.templateId') = 'contact-group' BEGIN SELECT RAISE(ABORT, 'test failure'); END").run();
+		await expect(initializeContactsList(env.AUTH_DB, ownerId)).rejects.toThrow();
+		expect(await env.AUTH_DB.prepare('SELECT id FROM contact_lists WHERE owner_user_id = ?').bind(ownerId).first()).toBeNull();
+		expect((await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contact_local_schemas').first<{ count: number }>())?.count).toBe(0);
+		await env.AUTH_DB.prepare('DROP TRIGGER reject_group_schema').run();
+		await env.AUTH_DB.prepare('INSERT INTO contact_mutation_limits (owner_user_id, window_start, mutation_count) VALUES (?, ?, 60)').bind(ownerId, Math.floor(Date.now() / 60000) * 60000).run();
+		expect((await initialize(owner.cookie, 'http://localhost')).status).toBe(429);
+		expect(await env.AUTH_DB.prepare('SELECT id FROM contact_lists WHERE owner_user_id = ?').bind(ownerId).first()).toBeNull();
+		await env.AUTH_DB.prepare('DELETE FROM contact_mutation_limits WHERE owner_user_id = ?').bind(ownerId).run();
+		const responses = await Promise.all([initialize(owner.cookie, 'http://localhost', otherId), initialize(owner.cookie, 'http://localhost')]);
+		expect(responses.map(response => response.status)).toEqual([200, 200]);
+		const results = await Promise.all(responses.map(response => response.json())) as { id: string }[];
+		expect(results[0].id).toBeTruthy();
+		expect(results[0].id).toBe(results[1].id);
+		const list = await env.AUTH_DB.prepare('SELECT * FROM contact_lists WHERE owner_user_id = ?').bind(ownerId).first<{ id: string; contact_schema_id: string; group_schema_id: string; contact_template_version: number; group_template_version: number }>();
+		expect(list?.id).toBe(results[0].id);
+		expect(list?.contact_template_version).toBe(1);
+		expect(list?.group_template_version).toBe(1);
+		const schemas = await env.AUTH_DB.prepare('SELECT id, definition_json FROM contact_local_schemas WHERE list_id = ?').bind(list?.id).all<{ id: string; definition_json: string }>();
+		expect(schemas.results.map(schema => schema.id).sort()).toEqual([list?.contact_schema_id, list?.group_schema_id].sort());
+		expect(schemas.results.map(schema => JSON.parse(schema.definition_json).templateId).sort()).toEqual(['contact', 'contact-group']);
+		expect(await env.AUTH_DB.prepare('SELECT id FROM contact_lists WHERE owner_user_id = ?').bind(otherId).first()).toBeNull();
+		await env.AUTH_DB.batch([
+			env.AUTH_DB.prepare('INSERT INTO contacts (id, list_id, unique_name, normalized_unique_name, other_notes, created_at, updated_at) VALUES (?, ?, ?, ?, ?, 1, 1)').bind('contact-a', list!.id, 'Alice', 'alice', 'Personal note'),
+			env.AUTH_DB.prepare('INSERT INTO contacts (id, list_id, unique_name, normalized_unique_name, created_at, updated_at) VALUES (?, ?, ?, ?, 1, 1)').bind('contact-b', list!.id, 'Bob', 'bob'),
+			env.AUTH_DB.prepare('INSERT INTO contact_groups (id, list_id, group_name, normalized_group_name, created_at, updated_at) VALUES (?, ?, ?, ?, 1, 1)').bind('group-a', list!.id, 'Friends', 'friends'),
+			env.AUTH_DB.prepare('INSERT INTO contact_group_members (list_id, group_id, contact_id) VALUES (?, ?, ?)').bind(list!.id, 'group-a', 'contact-a'),
+			env.AUTH_DB.prepare('INSERT INTO contact_friends (list_id, contact_low_id, contact_high_id) VALUES (?, ?, ?)').bind(list!.id, 'contact-a', 'contact-b')
+		]);
+		const snapshot = await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } });
+		expect(snapshot.status).toBe(200);
+		expect(snapshot.headers.get('cache-control')).toContain('no-store');
+		expect(await snapshot.json()).toMatchObject({
+			id: list!.id, listRevision: 0,
+			contacts: [
+				{ id: 'contact-a', uniqueName: 'Alice', otherNotes: 'Personal note', groupIds: ['group-a'], friendIds: ['contact-b'] },
+				{ id: 'contact-b', uniqueName: 'Bob', groupIds: [], friendIds: ['contact-a'] }
+			],
+			groups: [{ id: 'group-a', groupName: 'Friends' }]
+		});
+		const otherSnapshot = await workerFetch(`/api/my/contacts?ownerUserId=${ownerId}&listId=${list!.id}`, { headers: { cookie: other.cookie } });
+		expect(otherSnapshot.status).toBe(404);
+		expect(await otherSnapshot.text()).not.toContain('Alice');
+		const revision = await workerFetch('/api/my/contacts/revision', { headers: { cookie: owner.cookie } });
+		expect(revision.status).toBe(200);
+		expect(revision.headers.get('cache-control')).toContain('no-store');
+		expect(await revision.json()).toEqual({ id: list!.id, listRevision: 0 });
+		expect((await workerFetch(`/api/my/contacts/revision?ownerUserId=${ownerId}`, { headers: { cookie: other.cookie } })).status).toBe(404);
+		const fields = await workerFetch('/my/contacts/_fields', { headers: { cookie: owner.cookie } });
+		expect(fields.status).toBe(200);
+		expect(fields.headers.get('cache-control')).toContain('no-store');
+		const fieldsHtml = await fields.text();
+		expect(fieldsHtml).toContain('Unique Name');
+		expect(fieldsHtml).toContain('Other Notes');
+		expect(fieldsHtml).toContain('/form-templates/contact/v1');
+		const otherFields = await workerFetch(`/my/contacts/_fields?ownerUserId=${ownerId}`, { headers: { cookie: other.cookie } });
+		expect(otherFields.status).toBe(200);
+		expect(await otherFields.text()).toContain('/form-templates/contact/v1');
+		await env.AUTH_DB.prepare("DELETE FROM auth_user_roles WHERE user_id = ? AND role = 'ambassador'").bind(ownerId).run();
+		expect((await workerFetch('/my/contacts/trash/', { headers: { cookie: owner.cookie } })).status).toBe(200);
+		expect((await workerFetch('/my/contacts/_fields', { headers: { cookie: owner.cookie } })).status).toBe(200);
+		expect((await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } })).status).toBe(200);
+		expect((await initialize(owner.cookie, 'http://localhost')).status).toBe(403);
+	});
+
+	it('creates an owner contact through the private API with revision and validation checks', async () => {
+		const owner = await signInTestUser();
+		const other = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		await grantRole(other.cookie, 'ambassador');
+		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		await initializeContactsList(env.AUTH_DB, ownerId);
+		const create = (cookie: string, fields: Record<string, unknown>, baseRevision = 0, origin = 'http://localhost') => workerFetch('/api/my/contacts/contact', {
+			method: 'POST',
+			headers: { cookie, origin, 'content-type': 'application/json' },
+			body: JSON.stringify({ baseRevision, fields })
+		});
+
+		const created = await create(owner.cookie, { 'contact.unique-name': 'Alice', 'contact.casual-name': 'Al', 'contact.other-notes': 'first line\nsecond line' });
+		expect(created.status).toBe(201);
+		expect(created.headers.get('cache-control')).toContain('no-store');
+		const contact = await created.json() as { id: string; uniqueName: string; casualName: string; otherNotes: string; revision: number; listRevision: number };
+		expect(contact).toMatchObject({ uniqueName: 'Alice', casualName: 'Al', otherNotes: 'first line\nsecond line', revision: 0, listRevision: 1 });
+		expect(contact.id).toBeTruthy();
+		expect((await create(owner.cookie, { 'contact.unique-name': 'Bob' }, 0)).status).toBe(409);
+		const duplicate = await create(owner.cookie, { 'contact.unique-name': 'alice' }, 1);
+		expect(duplicate.status).toBe(400);
+		expect(await duplicate.json()).toMatchObject({ error: { code: 'VALIDATION_FAILED' }, fieldErrors: { 'contact.unique-name': expect.any(String) } });
+		expect((await create(other.cookie, { 'contact.unique-name': 'Intruder' })).status).toBe(404);
+		expect((await create(owner.cookie, { 'contact.unique-name': 'Eve' }, 1, 'https://evil.example')).status).toBe(403);
+	});
+
+	it('creates and links a name-only Friend atomically and exposes the symmetric relationship', async () => {
+		const owner = await signInTestUser();
+		const other = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		await grantRole(other.cookie, 'ambassador');
+		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		await initializeContactsList(env.AUTH_DB, ownerId);
+		const targetResponse = await workerFetch('/api/my/contacts/contact', {
+			method: 'POST',
+			headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ baseRevision: 0, fields: { 'contact.unique-name': 'Alice' } })
+		});
+		const target = await targetResponse.json() as { id: string };
+		const createFriend = (cookie: string, name: string, baseRevision = 1) => workerFetch(`/api/my/contacts/contact/${target.id}/friends`, {
+			method: 'POST',
+			headers: { cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ baseRevision, uniqueName: name })
+		});
+
+		const created = await createFriend(owner.cookie, 'Bob');
+		expect(created.status).toBe(201);
+		expect(await created.json()).toMatchObject({ uniqueName: 'Bob', friendIds: [target.id], listRevision: 2 });
+		const snapshot = await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } });
+		expect(await snapshot.json()).toMatchObject({
+			contacts: [
+				{ id: target.id, uniqueName: 'Alice', friendIds: [expect.any(String)] },
+				{ uniqueName: 'Bob', friendIds: [target.id] }
+			]
+		});
+		expect((await createFriend(other.cookie, 'Mallory')).status).toBe(404);
+	});
+
+	it('replaces existing Friend links symmetrically and removes them from both contacts', async () => {
+		const owner = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		await initializeContactsList(env.AUTH_DB, ownerId);
+		const create = async (name: string, baseRevision: number) => {
+			const response = await workerFetch('/api/my/contacts/contact', {
+				method: 'POST', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+				body: JSON.stringify({ baseRevision, fields: { 'contact.unique-name': name } })
+			});
+			return await response.json() as { id: string };
+		};
+		const alice = await create('Alice', 0);
+		const bob = await create('Bob', 1);
+		const replace = (contactId: string, friendIds: string[], baseRevision: number) => workerFetch(`/api/my/contacts/contact/${contactId}/friends`, {
+			method: 'PUT', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ baseRevision, friendIds })
+		});
+
+		const linked = await replace(alice.id, [bob.id], 2);
+		expect(linked.status).toBe(200);
+		const afterLink = await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } });
+		expect(await afterLink.json()).toMatchObject({ contacts: [{ id: alice.id, friendIds: [bob.id] }, { id: bob.id, friendIds: [alice.id] }], listRevision: 3 });
+		const removed = await replace(bob.id, [], 3);
+		expect(removed.status).toBe(200);
+		const afterRemove = await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } });
+		expect(await afterRemove.json()).toMatchObject({ contacts: [{ id: alice.id, friendIds: [] }, { id: bob.id, friendIds: [] }], listRevision: 4 });
+		expect((await replace(alice.id, [alice.id], 4)).status).toBe(400);
+	});
+
+	it('updates only an owned contact using the current list revision', async () => {
+		const owner = await signInTestUser();
+		const other = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		await grantRole(other.cookie, 'ambassador');
+		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		await initializeContactsList(env.AUTH_DB, ownerId);
+		const createdResponse = await workerFetch('/api/my/contacts/contact', {
+			method: 'POST', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ baseRevision: 0, fields: { 'contact.unique-name': 'Alice' } })
+		});
+		const created = await createdResponse.json() as { id: string };
+		const update = (cookie: string, baseRevision: number, fields: Record<string, unknown>) => workerFetch(`/api/my/contacts/contact/${created.id}`, {
+			method: 'PUT',
+			headers: { cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ baseRevision, fields })
+		});
+
+		const updated = await update(owner.cookie, 1, { 'contact.unique-name': 'Alice Updated', 'contact.other-notes': 'updated notes' });
+		expect(updated.status).toBe(200);
+		expect(await updated.json()).toMatchObject({ uniqueName: 'Alice Updated', otherNotes: 'updated notes', revision: 1, listRevision: 2 });
+		expect((await update(owner.cookie, 1, { 'contact.unique-name': 'Stale' })).status).toBe(409);
+		expect((await update(other.cookie, 2, { 'contact.unique-name': 'Intruder' })).status).toBe(404);
+		const snapshot = await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } });
+		expect(await snapshot.json()).toMatchObject({ contacts: [{ id: created.id, uniqueName: 'Alice Updated' }], listRevision: 2 });
+		const secondResponse = await workerFetch('/api/my/contacts/contact', {
+			method: 'POST', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ baseRevision: 2, fields: { 'contact.unique-name': 'Bob' } })
+		});
+		expect(secondResponse.status).toBe(201);
+		const second = await secondResponse.json() as { id: string };
+		const duplicateUpdate = await update(owner.cookie, 3, { 'contact.unique-name': 'Bob' });
+		expect(duplicateUpdate.status).toBe(400);
+		const afterDuplicate = await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } });
+		const afterDuplicateData = await afterDuplicate.json() as { listRevision: number; contacts: { id: string; uniqueName: string }[] };
+		expect(afterDuplicateData.listRevision).toBe(3);
+		expect(afterDuplicateData.contacts.map(({ id, uniqueName }) => ({ id, uniqueName }))).toEqual([
+			{ id: created.id, uniqueName: 'Alice Updated' },
+			{ id: second.id, uniqueName: 'Bob' }
+		]);
+	});
+
+	it('creates and updates group memberships atomically from normalized group names', async () => {
+		const owner = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		await initializeContactsList(env.AUTH_DB, ownerId);
+		const createdResponse = await workerFetch('/api/my/contacts/contact', {
+			method: 'POST', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ baseRevision: 0, fields: { 'contact.unique-name': 'Alice' } })
+		});
+		const created = await createdResponse.json() as { id: string };
+		const assignGroups = (names: string[], baseRevision: number) => workerFetch(`/api/my/contacts/contact/${created.id}/groups`, {
+			method: 'PUT', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ baseRevision, groupNames: names })
+		});
+
+		const first = await assignGroups(['Choir', 'Youth'], 1);
+		expect(first.status).toBe(200);
+		expect(await first.json()).toMatchObject({ listRevision: 2, groups: expect.arrayContaining([expect.objectContaining({ groupName: 'Choir' }), expect.objectContaining({ groupName: 'Youth' })]) });
+		const duplicateSpelling = await assignGroups([' choir ', 'YOUTH'], 2);
+		expect(duplicateSpelling.status).toBe(200);
+		const snapshot = await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } });
+		const data = await snapshot.json() as { contacts: { groupIds: string[] }[]; groups: { id: string; groupName: string }[]; listRevision: number };
+		expect(data.listRevision).toBe(3);
+		expect(data.groups).toHaveLength(2);
+		expect(data.groups.map(group => group.groupName).sort()).toEqual(['Choir', 'Youth']);
+		expect(data.contacts[0].groupIds).toHaveLength(2);
+		expect((await assignGroups(['bad:name'], 3)).status).toBe(400);
+		expect((await assignGroups([], 2)).status).toBe(409);
+	});
+
+	it('creates, renames, and deletes groups through the owner registry', async () => {
+		const owner = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		await initializeContactsList(env.AUTH_DB, ownerId);
+		const createdContact = await workerFetch('/api/my/contacts/contact', {
+			method: 'POST', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ baseRevision: 0, fields: { 'contact.unique-name': 'Alice' } })
+		});
+		const contact = await createdContact.json() as { id: string };
+		const groupCreate = await workerFetch('/api/my/contacts/groups', {
+			method: 'POST', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ baseRevision: 1, groupName: 'Choir' })
+		});
+		expect(groupCreate.status).toBe(201);
+		const group = await groupCreate.json() as { id: string; groupName: string; listRevision: number };
+		expect(group).toMatchObject({ groupName: 'Choir', listRevision: 2 });
+		const assign = await workerFetch(`/api/my/contacts/contact/${contact.id}/groups`, {
+			method: 'PUT', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ baseRevision: 2, groupNames: ['Choir'] })
+		});
+		expect(assign.status).toBe(200);
+		const rename = await workerFetch(`/api/my/contacts/groups/${group.id}`, {
+			method: 'PUT', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ baseRevision: 3, groupName: 'Choir Members' })
+		});
+		expect(rename.status).toBe(200);
+		expect(await rename.json()).toMatchObject({ groupName: 'Choir Members', listRevision: 4 });
+		const afterRename = await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } });
+		expect(await afterRename.json()).toMatchObject({ groups: [{ id: group.id, groupName: 'Choir Members' }], contacts: [{ groupIds: [group.id] }] });
+		const deleted = await workerFetch(`/api/my/contacts/groups/${group.id}`, {
+			method: 'DELETE', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ baseRevision: 4 })
+		});
+		expect(deleted.status).toBe(200);
+		expect(await deleted.json()).toEqual({ deleted: true, listRevision: 5 });
+		const afterDelete = await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } });
+		expect(await afterDelete.json()).toMatchObject({ groups: [], contacts: [{ id: contact.id, groupIds: [] }] });
+	});
+
+	it('previews imports without writes and commits a valid contact/group batch atomically', async () => {
+		const owner = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		await initializeContactsList(env.AUTH_DB, ownerId);
+		const source = 'Unique Name,Casual Name,Birthdate,Groups,Other Notes\r\nAlice,Al,2000-02-29,Choir,first line\r\nBob,,,"Choir; Youth","note, with comma"';
+		const requestImport = (confirm: boolean, csv: string, baseRevision = 0) => workerFetch('/api/my/contacts/import', {
+			method: 'POST', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ baseRevision, csv, confirm })
+		});
+
+		const preview = await requestImport(false, source);
+		expect(preview.status).toBe(200);
+		expect(await preview.json()).toMatchObject({ status: 'valid', delimiter: ',', newGroups: ['Choir', 'Youth'], rows: [{ line: 2 }, { line: 3 }] });
+		expect((await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contacts').first<{ count: number }>())?.count).toBe(0);
+		expect((await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contact_groups').first<{ count: number }>())?.count).toBe(0);
+
+		const committed = await requestImport(true, source);
+		expect(committed.status).toBe(200);
+		expect(await committed.json()).toMatchObject({ status: 'imported', count: 2, listRevision: 1 });
+		const snapshot = await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } });
+		expect(await snapshot.json()).toMatchObject({
+			contacts: [
+				{ uniqueName: 'Alice', casualName: 'Al', birthdate: '2000-02-29', groupIds: [expect.any(String)], otherNotes: 'first line' },
+				{ uniqueName: 'Bob', groupIds: [expect.any(String), expect.any(String)], otherNotes: 'note, with comma' }
+			],
+			groups: [{ groupName: 'Choir' }, { groupName: 'Youth' }]
+		});
+
+		const invalid = await requestImport(false, 'Unique Name,Birthdate\nCarol,2025-02-29\nALICE,2001-01-01', 1);
+		expect(invalid.status).toBe(200);
+		expect(await invalid.json()).toMatchObject({ status: 'invalid', errors: expect.arrayContaining([expect.objectContaining({ line: 2, message: 'Invalid date' }), expect.objectContaining({ line: 3, message: 'Duplicate normalized unique name' })]) });
+		const rejectedCommit = await requestImport(true, 'Unique Name,Birthdate\nCarol,2025-02-29\nDave,2001-01-01', 1);
+		expect(rejectedCommit.status).toBe(400);
+		expect((await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contacts').first<{ count: number }>())?.count).toBe(2);
+	});
+
+	it('accepts stable contact references only within the owner list and updates the impact index atomically', async () => {
+		const owner = await signInTestUser();
+		const other = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		const otherId = await grantRole(other.cookie, 'ambassador');
+		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		await initializeContactsList(env.AUTH_DB, ownerId);
+		await initializeContactsList(env.AUTH_DB, otherId);
+		const create = (cookie: string, name: string, notes: string, baseRevision: number) => workerFetch('/api/my/contacts/contact', {
+			method: 'POST', headers: { cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ baseRevision, fields: { 'contact.unique-name': name, 'contact.other-notes': notes } })
+		});
+		const targetResponse = await create(owner.cookie, 'Target', '', 0);
+		const target = await targetResponse.json() as { id: string };
+		const foreignResponse = await create(other.cookie, 'Private Target', '', 0);
+		const foreign = await foreignResponse.json() as { id: string };
+		const token = (id: string) => `[fallback](#contact-${id})`;
+
+		const denied = await create(owner.cookie, 'Denied', token(foreign.id), 1);
+		expect(denied.status).toBe(400);
+		expect((await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } }).then(response => response.json()) as { contacts: unknown[]; listRevision: number }).contacts).toHaveLength(1);
+		const sourceResponse = await create(owner.cookie, 'Source', token(target.id), 1);
+		expect(sourceResponse.status).toBe(201);
+		const source = await sourceResponse.json() as { id: string };
+		const list = await env.AUTH_DB.prepare('SELECT id FROM contact_lists WHERE owner_user_id = ?').bind(ownerId).first<{ id: string }>();
+		expect(await env.AUTH_DB.prepare('SELECT list_id, from_contact_id, to_contact_id FROM contact_note_refs').all()).toMatchObject({ results: [{ list_id: list!.id, from_contact_id: source.id, to_contact_id: target.id }] });
+
+		const invalidUpdate = await workerFetch(`/api/my/contacts/contact/${source.id}`, {
+			method: 'PUT', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ baseRevision: 2, fields: { 'contact.unique-name': 'Source', 'contact.other-notes': token(foreign.id) } })
+		});
+		expect(invalidUpdate.status).toBe(400);
+		const clearNotes = await workerFetch(`/api/my/contacts/contact/${source.id}`, {
+			method: 'PUT', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ baseRevision: 2, fields: { 'contact.unique-name': 'Source', 'contact.other-notes': '' } })
+		});
+		expect(clearNotes.status).toBe(200);
+		expect((await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contact_note_refs WHERE from_contact_id = ?').bind(source.id).first<{ count: number }>())?.count).toBe(0);
+	});
+
+	it('creates, lists, updates, and deletes separate owner popover notes', async () => {
+		const owner = await signInTestUser();
+		const other = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		await grantRole(other.cookie, 'ambassador');
+		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		await initializeContactsList(env.AUTH_DB, ownerId);
+		const createdContact = await workerFetch('/api/my/contacts/contact', {
+			method: 'POST', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ baseRevision: 0, fields: { 'contact.unique-name': 'Alice' } })
+		});
+		const contact = await createdContact.json() as { id: string };
+		const createNote = (cookie: string, body: string, isPrivate: boolean, baseRevision = 1) => workerFetch('/api/my/contacts/notes', {
+			method: 'POST', headers: { cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ baseRevision, targetContactId: contact.id, body, isPrivate })
+		});
+
+		const added = await createNote(owner.cookie, 'First line\nSecond line', true);
+		expect(added.status).toBe(201);
+		expect(added.headers.get('cache-control')).toContain('no-store');
+		const note = await added.json() as { id: string; targetContactId: string; body: string; isPrivate: boolean; listRevision: number };
+		expect(note).toMatchObject({ targetContactId: contact.id, body: 'First line\nSecond line', isPrivate: true, listRevision: 2 });
+		const privatePage = await workerFetch('/my/contacts/', { headers: { cookie: owner.cookie } });
+		expect(privatePage.status).toBe(200);
+		expect(await privatePage.text()).toContain('"isPrivate":true');
+		const list = await workerFetch('/api/my/contacts/notes', { headers: { cookie: owner.cookie } });
+		expect(await list.json()).toMatchObject({ byTarget: { [contact.id]: [{ id: note.id, body: note.body, isPrivate: true }] } });
+		expect((await workerFetch('/api/my/contacts/notes', { headers: { cookie: other.cookie } })).status).toBe(404);
+		expect((await createNote(owner.cookie, 'x'.repeat(1001), false, 2)).status).toBe(400);
+		const update = await workerFetch(`/api/my/contacts/notes/${note.id}`, {
+			method: 'PUT', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ baseRevision: 2, body: 'Updated and visible', isPrivate: false })
+		});
+		expect(update.status).toBe(200);
+		expect(await update.json()).toMatchObject({ body: 'Updated and visible', isPrivate: false, listRevision: 3 });
+		await env.AUTH_DB.prepare("DELETE FROM auth_user_roles WHERE user_id = ? AND role = 'ambassador'").bind(ownerId).run();
+		const deleted = await workerFetch(`/api/my/contacts/notes/${note.id}`, {
+			method: 'DELETE', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ baseRevision: 3 })
+		});
+		expect(deleted.status).toBe(200);
+		expect(await deleted.json()).toEqual({ deleted: true, listRevision: 4 });
+	});
+
+	it('moves contacts to Trash, releases names, restores safely, and purges after one year', async () => {
+		const owner = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		await initializeContactsList(env.AUTH_DB, ownerId);
+		const create = (name: string, baseRevision: number) => workerFetch('/api/my/contacts/contact', {
+			method: 'POST', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ baseRevision, fields: { 'contact.unique-name': name, 'contact.other-notes': 'Retained personal notes' } })
+		});
+		const originalResponse = await create('Reusable Name', 0);
+		const original = await originalResponse.json() as { id: string };
+		const deleted = await workerFetch(`/api/my/contacts/contact/${original.id}`, {
+			method: 'DELETE', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ baseRevision: 1 })
+		});
+		expect(deleted.status).toBe(200);
+		expect(await deleted.json()).toMatchObject({ deleted: true, listRevision: 2 });
+		const snapshot = await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } });
+		expect((await snapshot.json() as { contacts: unknown[] }).contacts).toEqual([]);
+		const trash = await workerFetch('/api/my/contacts/trash', { headers: { cookie: owner.cookie } });
+		expect(await trash.json()).toMatchObject({ contacts: [{ id: original.id, uniqueName: 'Reusable Name', otherNotes: 'Retained personal notes' }] });
+		const replacementResponse = await create('Reusable Name', 2);
+		const replacement = await replacementResponse.json() as { id: string };
+		expect(replacement.id).not.toBe(original.id);
+		const collision = await workerFetch(`/api/my/contacts/trash/${original.id}/restore`, {
+			method: 'POST', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' }, body: JSON.stringify({ baseRevision: 3 })
+		});
+		expect(collision.status).toBe(409);
+		const restored = await workerFetch(`/api/my/contacts/trash/${original.id}/restore`, {
+			method: 'POST', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' }, body: JSON.stringify({ baseRevision: 3, uniqueName: 'Reusable Name Old' })
+		});
+		expect(restored.status).toBe(200);
+		expect(await restored.json()).toMatchObject({ id: original.id, uniqueName: 'Reusable Name Old', listRevision: 4 });
+		await env.AUTH_DB.prepare('UPDATE contacts SET deleted_at = ? WHERE id = ?').bind(Date.now() - 366 * 24 * 60 * 60 * 1000, replacement.id).run();
+		await env.AUTH_DB.prepare('INSERT INTO contact_trash (list_id, contact_id, deleted_at, group_ids_json, friend_ids_json) SELECT list_id, id, deleted_at, "[]", "[]" FROM contacts WHERE id = ?').bind(replacement.id).run();
+		await env.AUTH_DB.prepare('UPDATE contact_lists SET list_revision = 5 WHERE owner_user_id = ?').bind(ownerId).run();
+		const { purgeExpiredContactTrash } = await import('../src/contacts/trash');
+		await purgeExpiredContactTrash(env.AUTH_DB);
+		expect(await env.AUTH_DB.prepare('SELECT id FROM contacts WHERE id = ?').bind(replacement.id).first()).toBeNull();
+		expect(await env.AUTH_DB.prepare('SELECT contact_id FROM contact_retired_ids WHERE contact_id = ?').bind(replacement.id).first()).toEqual({ contact_id: replacement.id });
+	});
+
+	it('does not initialize Contacts for a signed-in non-Ambassador', async () => {
+		const user = await signInTestUser();
+		const response = await workerFetch('/api/my/contacts', { method: 'POST', headers: { cookie: user.cookie, origin: 'http://localhost', 'content-type': 'application/json' }, body: '{}' });
+		expect(response.status).toBe(403);
+	});
+
+	it('lets moderators invite Ambassadors by magic link and grants the role only after consumption', async () => {
+		const moderator = await signInTestUser();
+		const ordinaryUser = await signInTestUser();
+		const moderatorId = await grantRole(moderator.cookie, 'moderator');
+		const requestInvite = (cookie: string, origin: string | undefined, email: string, grantAmbassador = true) => workerFetch('/api/moderation/ambassador-invitations', {
+			method: 'POST',
+			headers: { cookie, ...(origin ? { origin } : {}), 'content-type': 'application/json' },
+			body: JSON.stringify({ email, grantAmbassador })
+		});
+
+		expect((await requestInvite(ordinaryUser.cookie, 'http://localhost', 'invitee@example.com')).status).toBe(403);
+		expect((await requestInvite(moderator.cookie, undefined, 'invitee@example.com')).status).toBe(403);
+		const invited = await requestInvite(moderator.cookie, 'http://localhost', 'invitee@example.com');
+		expect(invited.status).toBe(200);
+		expect(invited.headers.get('cache-control')).toContain('no-store');
+		const { dev_magic_link } = await invited.json() as { dev_magic_link: string };
+		expect(dev_magic_link).toContain('/auth/verify');
+		const userBeforeConsume = await env.AUTH_DB.prepare('SELECT id FROM auth_users WHERE email = ?').bind('invitee@example.com').first();
+		expect(userBeforeConsume).toBeNull();
+		const token = new URL(dev_magic_link).searchParams.get('token');
+		const consumed = await workerFetch('/api/auth/consume', jsonRequest({ token }));
+		expect(consumed.status).toBe(200);
+		const invitee = await workerFetch('/api/auth/me', { headers: { cookie: consumed.headers.get('set-cookie') || '' } });
+		expect(await invitee.json()).toMatchObject({ authenticated: true, roles: ['ambassador'] });
+		const inviteeCookie = consumed.headers.get('set-cookie') || '';
+		const notifications = await workerFetch('/api/my/notifications', { headers: { cookie: inviteeCookie } });
+		expect(notifications.status).toBe(200);
+		expect(notifications.headers.get('cache-control')).toContain('no-store');
+		const notificationData = await notifications.json() as { notifications: { id: string; message: string }[] };
+		expect(notificationData.notifications).toHaveLength(1);
+		expect(notificationData.notifications[0].message).toContain('early access to Contacts');
+		const dismissed = await workerFetch(`/api/my/notifications/${notificationData.notifications[0].id}`, {
+			method: 'DELETE', headers: { cookie: inviteeCookie, origin: 'http://localhost', 'content-type': 'application/json' }, body: '{}'
+		});
+		expect(dismissed.status).toBe(200);
+		expect(await (await workerFetch('/api/my/notifications', { headers: { cookie: inviteeCookie } })).json()).toEqual({ notifications: [], count: 0 });
+		expect(await env.AUTH_DB.prepare('SELECT id FROM auth_users WHERE id = ?').bind(moderatorId).first()).not.toBeNull();
+	});
+
+	it('lets a signed-in non-Ambassador request Contacts access once through the private API', async () => {
+		const applicant = await signInTestUser();
+		const requestAccess = (origin?: string) => workerFetch('/api/my/ambassador-requests', {
+			method: 'POST', headers: { cookie: applicant.cookie, ...(origin ? { origin } : {}), 'content-type': 'application/json' }, body: '{}' }
+		);
+		expect((await requestAccess()).status).toBe(403);
+		const first = await requestAccess('http://localhost');
+		expect(first.status).toBe(200);
+		expect(first.headers.get('cache-control')).toContain('no-store');
+		expect(await first.json()).toMatchObject({ success: true });
+		expect((await requestAccess('http://localhost')).status).toBe(409);
+		const me = await workerFetch('/api/auth/me', { headers: { cookie: applicant.cookie } });
+		expect((await me.json() as { roles: string[] }).roles).not.toContain('ambassador');
+	});
+
+	it('keeps private API requests non-cacheable and requires authentication', async () => {
+		const response = await workerFetch('/api/my/contacts');
+		expect(response.status).toBe(401);
+		expect(response.headers.get('content-type')).toContain('application/json');
+		expect(response.headers.get('cache-control')).toContain('no-store');
+		expect(await response.json()).toEqual({ error: { code: 'UNAUTHENTICATED', message: 'Sign-in required' } });
+	});
+
+	it('does not expose unimplemented private resources after authentication', async () => {
+		const { cookie } = await signInTestUser();
+		const index = await workerFetch('/my/', { headers: { cookie } });
+		expect(index.status).toBe(200);
+		expect(index.headers.get('cache-control')).toContain('no-store');
+		const indexHtml = await index.text();
+		expect(indexHtml).not.toContain('href="/my/contacts/"');
+		expect(indexHtml).toContain('id="request-ambassador"');
+		expect(indexHtml).toContain('id="account-notifications"');
+		const response = await workerFetch('/my/contacts/', { headers: { cookie } });
+		expect(response.status).toBe(404);
+		expect(response.headers.get('cache-control')).toContain('no-store');
+	});
+
+	it('serves the Contacts shell to an Ambassador and lists it on My pages', async () => {
+		const owner = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		const index = await workerFetch('/my/', { headers: { cookie: owner.cookie } });
+		expect(await index.text()).toContain('href="/my/contacts/"');
+		const page = await workerFetch('/my/contacts/', { headers: { cookie: owner.cookie } });
+		expect(page.status).toBe(200);
+		expect(page.headers.get('cache-control')).toContain('no-store');
+		const html = await page.text();
+		expect(html).toContain('<title>Contacts | ServeWell.Net</title>');
+		expect(html).toContain('id="contact-create-form"');
+		expect(html).toContain('href="/my/contact-groups/"');
+		expect(html).toContain('href="/my/contacts/trash/"');
+		expect(html).toContain('/api/my/contacts');
+		const groups = await workerFetch('/my/contact-groups/', { headers: { cookie: owner.cookie } });
+		expect(groups.status).toBe(200);
+		expect(await groups.text()).toContain('<title>Contact groups | ServeWell.Net</title>');
+		const trash = await workerFetch('/my/contacts/trash/', { headers: { cookie: owner.cookie } });
+		expect(trash.status).toBe(200);
+		expect(await trash.text()).toContain('<title>Contacts Trash | ServeWell.Net</title>');
+		const fields = await workerFetch('/my/contacts/_fields', { headers: { cookie: owner.cookie } });
+		expect(fields.status).toBe(200);
+		expect(await fields.text()).toContain('/form-templates/contact/v1');
+		expect(await env.AUTH_DB.prepare('SELECT id FROM contact_lists WHERE owner_user_id = ?').bind(ownerId).first()).toBeNull();
+	});
+
+	it('serves an authenticated synthetic Contacts preview without initializing or exposing real data', async () => {
+		const user = await signInTestUser();
+		const preview = await workerFetch('/my/contacts/preview/', { headers: { cookie: user.cookie } });
+		expect(preview.status).toBe(200);
+		expect(preview.headers.get('cache-control')).toContain('no-store');
+		const html = await preview.text();
+		expect(html).toContain('<title>Contacts sample | ServeWell.Net</title>');
+		expect(html).toContain('Sample data only. Editing, importing, and deletion are disabled.');
+		expect(html).toContain('Alice Morgan');
+		expect(html).toContain('Choir');
+		expect(html).toContain('contact-sample-snapshot');
+		expect(html).not.toContain('id="contact-create-form"');
+		expect(html).toContain('const sampleMode = true');
+		expect(html).toContain('if (sampleMode) {');
+	});
+
+	it('does not expose the group registry to signed-in users without Contacts access', async () => {
+		const { cookie } = await signInTestUser();
+		expect((await workerFetch('/my/contact-groups/', { headers: { cookie } })).status).toBe(404);
+	});
+
+	it('returns to an authorized private destination after magic-link sign-in', async () => {
+		const destination = '/my/contacts/?view=all#contact-example';
+		const requestLink = await workerFetch('/api/auth/request-link', jsonRequest({ email: `return-${crypto.randomUUID()}@example.com`, returnTo: destination }));
+		expect(requestLink.status).toBe(200);
+		const { dev_magic_link } = await requestLink.json() as { dev_magic_link: string };
+		const link = new URL(dev_magic_link);
+		expect(link.searchParams.get('returnTo')).toBe(destination);
+		const verify = await workerFetch(`${link.pathname}${link.search}`);
+		expect(verify.headers.get('cache-control')).toContain('no-store');
+		expect(verify.headers.get('referrer-policy')).toBe('no-referrer');
+		expect(await verify.text()).toContain('name="returnTo"');
+		const body = new URLSearchParams({ token: link.searchParams.get('token') || '', returnTo: destination });
+		const consume = await workerFetch('/api/auth/consume', { method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded' }, body: body.toString() });
+		expect(consume.status).toBe(302);
+		expect(consume.headers.get('location')).toBe(destination);
+		const result = await workerFetch('/my/contacts/', { headers: { cookie: consume.headers.get('set-cookie') || '' } });
+		expect(result.status).toBe(404);
+	});
+
+	it('rejects unsafe sign-in return destinations', async () => {
+		for (const returnTo of ['https://evil.example/', '//evil.example/', '/\\evil.example/', '/my/../other', '/my/%2e%2e/other']) {
+			const response = await workerFetch('/api/auth/request-link', jsonRequest({ email: 'return-test@example.com', returnTo }));
+			expect(response.status, returnTo).toBe(400);
+		}
+	});
+
+	it('rejects tampered return destinations without consuming the magic link', async () => {
+		const requestLink = await workerFetch('/api/auth/request-link', jsonRequest({ email: `tampered-${crypto.randomUUID()}@example.com` }));
+		const { dev_magic_link } = await requestLink.json() as { dev_magic_link: string };
+		const link = new URL(dev_magic_link);
+		const token = link.searchParams.get('token') || '';
+		const unsafe = '//evil.example/';
+		const verify = await workerFetch(`/auth/verify?token=${encodeURIComponent(token)}&returnTo=${encodeURIComponent(unsafe)}`);
+		expect(verify.status).toBe(400);
+		const body = new URLSearchParams({ token, returnTo: unsafe });
+		const consume = await workerFetch('/api/auth/consume', { method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded' }, body: body.toString() });
+		expect(consume.status).toBe(400);
+		const valid = await workerFetch('/api/auth/consume', jsonRequest({ token }));
+		expect(valid.status).toBe(200);
+	});
+
 	it('returns vote totals as JSON', async () => {
 		const response = await workerFetch('/api/votes');
 

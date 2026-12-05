@@ -117,9 +117,17 @@ body.with-app-shell main.chapter-page {
 
 #app-shell-root .app-auth-menu-status,
 #app-shell-root .app-sidepanel-auth-status {
+  display: block;
   color: var(--fg);
   font-size: 0.82rem;
   line-height: 1.4;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+#app-shell-root .app-auth-menu-status:hover,
+#app-shell-root .app-sidepanel-auth-status:hover {
+  text-decoration: underline;
 }
 
 #app-shell-root .app-auth-menu-copy {
@@ -138,6 +146,12 @@ body.with-app-shell main.chapter-page {
   background: var(--panel);
   cursor: pointer;
 }
+
+#app-shell-root .app-account-link { display: inline-flex; align-items: center; gap: .35rem; text-decoration: none; }
+#app-shell-root .app-notification-badge { display: inline-flex; align-items: center; justify-content: center; min-width: 1.15rem; height: 1.15rem; padding: 0 .2rem; box-sizing: border-box; border-radius: 999px; background: #d3d6d8; color: #777e82; font-size: .7rem; line-height: 1; }
+#app-shell-root .app-notification-badge[data-active="true"] { background: #d56f13; color: #fff; }
+#app-shell-root .app-menu-notification-badge { position: absolute; top: -.25rem; right: -.25rem; min-width: 1.05rem; height: 1.05rem; padding: 0 .15rem; border-radius: 999px; background: #d56f13; color: #fff; font-size: .68rem; line-height: 1.05rem; text-align: center; }
+#app-shell-root [data-action="menu-open"] { position: relative; }
 
 #app-shell-root .app-auth-menu-toggle:hover {
   background: var(--bg);
@@ -633,17 +647,18 @@ body.app-panel-open #app-shell-root .app-overlay {
       `
 <div id="app-shell-root">
   <header class="app-topbar">
-    <button type="button" data-action="menu-open" aria-label="Open menu">☰</button>
+    <button type="button" data-action="menu-open" aria-label="Open menu">☰<span class="app-menu-notification-badge" data-menu-notification-badge hidden></span></button>
     <a class="app-topbar-home" href="/">ServeWell.Net</a>
     <a class="app-topbar-link" href="/features">Features</a>
     <a class="app-topbar-link" href="/whats-next">What's Next</a>
     <a class="app-topbar-link" href="/about">About</a>
-    <button type="button" id="ws-search-topbar-btn" class="app-auth-menu-toggle app-topbar-search" aria-label="Search words">Search</button>
+    <button type="button" id="ws-search-topbar-btn" class="app-auth-menu-toggle app-topbar-search" aria-label="Search">Search</button>
     <span class="app-spacer"></span>
     <div class="app-auth-cluster">
-      <button type="button" class="app-auth-menu-toggle" data-auth-menu-toggle aria-haspopup="true" aria-expanded="false">Account</button>
+      <a class="app-auth-menu-toggle app-account-link" href="/my/">Account <span class="app-notification-badge" data-account-notification-badge data-active="false">0</span></a>
+      <button type="button" class="app-auth-menu-toggle" data-auth-menu-toggle aria-label="Account menu" aria-haspopup="true" aria-expanded="false">⌄</button>
       <div class="app-auth-menu" data-auth-menu hidden>
-        <div class="app-auth-menu-status" data-auth-menu-status>Not signed in</div>
+        <a class="app-auth-menu-status" data-auth-menu-status href="/my/">Not signed in</a>
         <div class="app-auth-menu-copy" data-auth-menu-copy>Magic-link sign-in unlocks account features like role-based tools and contribution workflows, not just voting.</div>
         <div class="app-auth-menu-actions">
           <button type="button" class="app-auth-button" data-auth-button>Sign in</button>
@@ -663,14 +678,14 @@ body.app-panel-open #app-shell-root .app-overlay {
       <a class="app-sidepanel-link" href="/recent-changes">Recent Changes</a>
       <a class="app-sidepanel-link" href="/whats-next">What's Next</a>
       <a class="app-sidepanel-link" href="/about">About</a>
-      <a class="app-sidepanel-link" href="/list-to-moderate" data-moderation-link hidden>List to Moderate (0)</a>
+      <a class="app-sidepanel-link" href="/moderator-page" data-moderation-link hidden>Moderator Page (0)</a>
       <button type="button" class="app-sidepanel-link" data-action="open-suggestion-form" style="text-align:left;cursor:pointer;width:100%;background:none;">Make a suggestion</button>
     </section>
 
     <section>
       <h3>Account</h3>
       <div class="app-sidepanel-auth">
-        <span class="app-sidepanel-auth-status" data-auth-panel-status>Not signed in</span>
+        <a class="app-sidepanel-auth-status" data-auth-panel-status href="/my/">Not signed in</a>
         <button type="button" class="app-sidepanel-auth-button" data-auth-button>Sign in</button>
       </div>
     </section>
@@ -692,7 +707,7 @@ body.app-panel-open #app-shell-root .app-overlay {
 
   <nav class="app-bottombar">
     <button type="button" data-action="menu-open">Menu</button>
-    <button type="button" id="ws-search-bottombar-btn" class="ws-search-btn" aria-label="Search words">Search</button>
+    <button type="button" id="ws-search-bottombar-btn" class="ws-search-btn" aria-label="Search">Search</button>
     <button type="button" data-action="scroll-top">Top</button>
   </nav>
 
@@ -866,6 +881,7 @@ body.app-panel-open #app-shell-root .app-overlay {
   let authState: AuthState = { authenticated: false };
   let moderatorModeEnabled = false;
   let moderationQueueCount = 0;
+  let accountNotificationCount = 0;
 
   function dispatchAuthState() {
     window.dispatchEvent(new CustomEvent('servewell-auth-changed', {
@@ -884,8 +900,36 @@ body.app-panel-open #app-shell-root .app-overlay {
     const visible = hasModeratorRole() && moderatorModeEnabled;
     link.hidden = !visible;
     if (visible) {
-      link.textContent = `List to Moderate (${moderationQueueCount})`;
+      link.textContent = `Moderator Page (${moderationQueueCount})`;
     }
+  }
+
+  function syncNotificationBadges() {
+    qsa<HTMLElement>('[data-account-notification-badge]').forEach((badge) => {
+      badge.textContent = String(accountNotificationCount);
+      badge.dataset.active = accountNotificationCount > 0 ? 'true' : 'false';
+    });
+    qsa<HTMLElement>('[data-menu-notification-badge]').forEach((badge) => {
+      badge.textContent = String(accountNotificationCount);
+      badge.hidden = accountNotificationCount <= 0;
+    });
+  }
+
+  async function refreshNotificationBadge() {
+    if (!authState.authenticated) {
+      accountNotificationCount = 0;
+      syncNotificationBadges();
+      return;
+    }
+    try {
+      const response = await fetch('/api/my/notifications', { headers: { Accept: 'application/json' } });
+      if (!response.ok) throw new Error('Could not load notifications');
+      const data = await response.json() as { count?: unknown };
+      accountNotificationCount = typeof data.count === 'number' && Number.isFinite(data.count)
+        ? Math.max(0, Math.floor(data.count))
+        : 0;
+    } catch { accountNotificationCount = 0; }
+    syncNotificationBadges();
   }
 
   async function refreshModerationQueueCount() {
@@ -937,6 +981,7 @@ body.app-panel-open #app-shell-root .app-overlay {
 
     dispatchAuthState();
     syncModerationUi();
+    void refreshNotificationBadge();
   }
 
   async function refreshAuthState() {
@@ -1217,6 +1262,13 @@ body.app-panel-open #app-shell-root .app-overlay {
 
   window.addEventListener('servewell-moderation-queue-changed', () => {
     void refreshModerationQueueCount();
+  });
+
+  window.addEventListener('servewell-notifications-changed', (event) => {
+    const count = Number((event as CustomEvent).detail?.count);
+    if (!Number.isFinite(count)) return;
+    accountNotificationCount = Math.max(0, Math.floor(count));
+    syncNotificationBadges();
   });
 
   function appendDemoLine(text: string) {
