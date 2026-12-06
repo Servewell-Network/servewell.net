@@ -6,26 +6,39 @@ identified during the local review on 2026-12-04.
 
 ## Verified locally
 
-- Worker and inventory suites: 153 tests passed, including isolated migration and
+- Owner CSV export includes active and trashed contacts, saved Trash group and
+  Friend relationships, and private popover notes. Export remains available
+  after Ambassador access is removed; signed-out and ownerless requests are
+  denied. Review spreadsheet formula-injection and round-trip behavior before
+  treating CSV as a complete backup.
+- Owner-scoped reservations support acquire, heartbeat, expiry and release.
+  Contact-field and group-membership saves check the lease and contact revision
+  atomically; simultaneous saves and rejected group changes are covered locally.
+  Friend changes, group registry changes, and Trash/restore reject changes to
+  reserved affected contacts and advance their revisions. A browser test covers
+  duplicate tabs, an inactivity warning and draft recovery. A local Worker test
+  covers linking, trashing and restoring a contact with 100 Friends.
+- The complete browser suite passed all 15 tests locally, including the three
+  phrase-search tests previously blocked by unavailable verse data.
+- Worker and inventory suites: 164 tests passed, including isolated migration and
   private-routing regression tests.
 - Phasing spot checks: 19 tests passed. Typecheck and app-shell build passed.
 - The signed-in menu item navigates to `/my/`; its browser regression passes.
-- The complete browser suite passed 11 of 14 tests. Three Bible phrase-search
-  tests failed because verse data was unavailable to the browser. The external
-  word-data host did not return an `Access-Control-Allow-Origin` header for the
-  local test origin. Verify the cause and rerun successfully under appropriate
-  conditions before release.
 
 ## Before release
 
-- Implement and verify the specified owner export and former-Ambassador
+- Review CSV export safety and completeness, and verify all former-Ambassador
   read/export/delete behavior; document account deletion, backup expiry and
   exceptional privacy erasure policies.
-- Implement and test the owner-only reservation and duplicate-tab behavior in the
-  MVP contract, including lease expiry, stale saves and reconnect behavior.
+- Review reservation and revision handling against the complete contract and
+  verify it under production-like D1 limits. Verify reconnect, activity renewal,
+  expiry, draft preservation and same-user messaging across tabs and devices;
+  implement committed-update push or its specified fallback. Friend changes use
+  list revisions and reject active leases rather than acquiring a contact lease.
 - Add the synthetic Contacts fixture to the pre-deploy slideshow, including wide
   and narrow populated, editor, popover/reference, and empty or validation states.
-  Review both viewport sizes before approving deployment.
+  The existing authenticated preview is read-only and does not provide these
+  editor states. Review both viewport sizes before approving deployment.
 - Measure representative snapshot transfer/rendering, note-block parse time and
   D1 rows read/written; verify indexes for the specified access patterns.
 - Test the migration on an isolated database copy, export a pre-migration backup,

@@ -37,7 +37,7 @@ export async function readContactsExport(database: D1Database, ownerId: string):
 		.first<{ id: string }>();
 	if (!list) return null;
 
-	const [contacts, groups, memberships, friendships, notes] = await Promise.all([
+	const [contacts, groups, memberships, friendships, notes, trash] = await Promise.all([
 		database.prepare(`SELECT id, unique_name AS uniqueName, casual_name AS casualName, birthdate,
 			other_notes AS otherNotes, deleted_at AS deletedAt
 			FROM contacts WHERE list_id = ? ORDER BY deleted_at DESC, normalized_unique_name, id`)
@@ -49,7 +49,9 @@ export async function readContactsExport(database: D1Database, ownerId: string):
 		database.prepare('SELECT contact_low_id AS lowId, contact_high_id AS highId FROM contact_friends WHERE list_id = ?').bind(list.id)
 			.all<{ lowId: string; highId: string }>(),
 		database.prepare('SELECT target_contact_id AS contactId, body, is_private AS isPrivate FROM contact_popover_notes WHERE list_id = ? ORDER BY target_contact_id, created_at, id').bind(list.id)
-			.all<{ contactId: string; body: string; isPrivate: number }>()
+			.all<{ contactId: string; body: string; isPrivate: number }>(),
+		database.prepare('SELECT contact_id AS contactId, group_ids_json AS groupIdsJson, friend_ids_json AS friendIdsJson FROM contact_trash WHERE list_id = ?').bind(list.id)
+			.all<{ contactId: string; groupIdsJson: string; friendIdsJson: string }>()
 	]);
 
 	const groupNames = new Map((groups.results as { id: string; groupName: string }[]).map(group => [group.id, group.groupName]));
@@ -64,6 +66,10 @@ export async function readContactsExport(database: D1Database, ownerId: string):
 	for (const friendship of friendships.results as { lowId: string; highId: string }[]) {
 		friendIdsByContact.set(friendship.lowId, [...(friendIdsByContact.get(friendship.lowId) || []), friendship.highId]);
 		friendIdsByContact.set(friendship.highId, [...(friendIdsByContact.get(friendship.highId) || []), friendship.lowId]);
+	}
+	for (const entry of trash.results) {
+		groupIdsByContact.set(entry.contactId, JSON.parse(entry.groupIdsJson) as string[]);
+		friendIdsByContact.set(entry.contactId, JSON.parse(entry.friendIdsJson) as string[]);
 	}
 	const notesByContact = new Map<string, string[]>();
 	for (const note of notes.results as { contactId: string; body: string; isPrivate: number }[]) {

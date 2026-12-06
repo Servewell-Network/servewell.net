@@ -1,9 +1,10 @@
 import { SELF, env } from 'cloudflare:test';
-import { describe, it, expect } from 'vitest';
+import { describe, it, expect, vi } from 'vitest';
 import { jsonRequest, workerFetch } from './helpers';
 import contactsMigration from '../migrations/0001_contacts_lists.sql?raw';
 import { initializeContactsList } from '../src/contacts/initialize';
 import { createNameOnlyContact } from '../src/contacts/create';
+import { renameContactGroup } from '../src/contacts/groups';
 
 async function signInTestUser(): Promise<{ email: string; cookie: string }> {
 	const email = `dev-${crypto.randomUUID()}@example.com`;
@@ -259,7 +260,106 @@ describe('servewell worker', () => {
 		expect((await replace(alice.id, [alice.id], 4)).status).toBe(400);
 	});
 
-	it('updates only an owned contact using the current list revision', async () => {
+	it('protects both contacts when a Friend link is edited', async () => {
+		const owner = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		await initializeContactsList(env.AUTH_DB, ownerId);
+		const alice = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Alice', 0);
+		const bob = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Bob', 1);
+		if (!alice.id || !bob.id) throw new Error('Could not create fixture');
+		const reservation = await workerFetch(`/api/my/contacts/contact/${bob.id}/reservation`, {
+			method: 'POST', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ tabId: 'friend-tab' })
+		});
+		const lease = await reservation.json() as { leaseId: string };
+		const createFriend = () => workerFetch(`/api/my/contacts/contact/${bob.id}/friends`, {
+			method: 'POST', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ baseRevision: 2, uniqueName: 'New Friend' })
+		});
+		expect((await createFriend()).status).toBe(409);
+		const link = () => workerFetch(`/api/my/contacts/contact/${alice.id}/friends`, {
+			method: 'PUT', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ baseRevision: 2, friendIds: [bob.id] })
+		});
+		expect((await link()).status).toBe(409);
+		const before = await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } });
+		expect(await before.json()).toMatchObject({ listRevision: 2, contacts: [{ revision: 0, friendIds: [] }, { revision: 0, friendIds: [] }] });
+		await workerFetch(`/api/my/contacts/contact/${bob.id}/reservation`, {
+			method: 'DELETE', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ tabId: 'friend-tab', leaseId: lease.leaseId })
+		});
+		expect((await link()).status).toBe(200);
+		const after = await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } });
+		expect(await after.json()).toMatchObject({ listRevision: 3, contacts: [{ revision: 1, friendIds: [bob.id] }, { revision: 1, friendIds: [alice.id] }] });
+		const secondReservation = await workerFetch(`/api/my/contacts/contact/${bob.id}/reservation`, {
+			method: 'POST', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ tabId: 'friend-tab' })
+		});
+		const secondLease = await secondReservation.json() as { leaseId: string };
+		const trash = () => workerFetch(`/api/my/contacts/contact/${alice.id}`, {
+			method: 'DELETE', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ baseRevision: 3 })
+		});
+		expect((await trash()).status).toBe(409);
+		await workerFetch(`/api/my/contacts/contact/${bob.id}/reservation`, {
+			method: 'DELETE', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ tabId: 'friend-tab', leaseId: secondLease.leaseId })
+		});
+		expect((await trash()).status).toBe(200);
+		const afterTrash = await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } });
+		expect(await afterTrash.json()).toMatchObject({ listRevision: 4, contacts: [{ id: bob.id, revision: 2, friendIds: [] }] });
+		const thirdReservation = await workerFetch(`/api/my/contacts/contact/${bob.id}/reservation`, {
+			method: 'POST', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ tabId: 'friend-tab' })
+		});
+		const thirdLease = await thirdReservation.json() as { leaseId: string };
+		const restore = () => workerFetch(`/api/my/contacts/trash/${alice.id}/restore`, {
+			method: 'POST', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ baseRevision: 4 })
+		});
+		expect((await restore()).status).toBe(409);
+		await workerFetch(`/api/my/contacts/contact/${bob.id}/reservation`, {
+			method: 'DELETE', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ tabId: 'friend-tab', leaseId: thirdLease.leaseId })
+		});
+		expect((await restore()).status).toBe(200);
+		const afterRestore = await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } });
+		expect(await afterRestore.json()).toMatchObject({ listRevision: 5, contacts: [{ id: alice.id, friendIds: [bob.id] }, { id: bob.id, revision: 3, friendIds: [alice.id] }] });
+	});
+
+	it('handles the 100-Friend limit through link, Trash, and restore', async () => {
+		const owner = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		await initializeContactsList(env.AUTH_DB, ownerId);
+		const target = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Target', 0);
+		if (!target.id) throw new Error('Could not create fixture');
+		const list = await env.AUTH_DB.prepare('SELECT id FROM contact_lists WHERE owner_user_id = ?').bind(ownerId).first<{ id: string }>();
+		if (!list) throw new Error('Could not find Contacts list');
+		const friendIds = Array.from({ length: 100 }, (_, index) => `friend-${String(index).padStart(3, '0')}`);
+		await env.AUTH_DB.batch(friendIds.map(id => env.AUTH_DB.prepare(`INSERT INTO contacts
+			(id, list_id, unique_name, normalized_unique_name, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?)`)
+			.bind(id, list.id, id, id, 1, 1)));
+		const headers = { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' };
+		const linked = await workerFetch(`/api/my/contacts/contact/${target.id}/friends`, {
+			method: 'PUT', headers, body: JSON.stringify({ baseRevision: 1, friendIds })
+		});
+		expect(linked.status).toBe(200);
+		const trashed = await workerFetch(`/api/my/contacts/contact/${target.id}`, {
+			method: 'DELETE', headers, body: JSON.stringify({ baseRevision: 2 })
+		});
+		expect(trashed.status).toBe(200);
+		const restored = await workerFetch(`/api/my/contacts/trash/${target.id}/restore`, {
+			method: 'POST', headers, body: JSON.stringify({ baseRevision: 3 })
+		});
+		expect(restored.status).toBe(200);
+		const snapshot = await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } });
+		const data = await snapshot.json() as { contacts: { id: string; friendIds: string[] }[] };
+		expect(data.contacts.find(contact => contact.id === target.id)?.friendIds).toHaveLength(100);
+	});
+
+	it('updates only an owned contact using the current contact revision', async () => {
 		const owner = await signInTestUser();
 		const other = await signInTestUser();
 		const ownerId = await grantRole(owner.cookie, 'ambassador');
@@ -271,17 +371,22 @@ describe('servewell worker', () => {
 			body: JSON.stringify({ baseRevision: 0, fields: { 'contact.unique-name': 'Alice' } })
 		});
 		const created = await createdResponse.json() as { id: string };
+		const reserve = () => workerFetch(`/api/my/contacts/contact/${created.id}/reservation`, {
+			method: 'POST', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ tabId: 'test-tab' })
+		}).then(response => response.json()) as Promise<{ leaseId: string }>;
+		let lease = await reserve();
 		const update = (cookie: string, baseRevision: number, fields: Record<string, unknown>) => workerFetch(`/api/my/contacts/contact/${created.id}`, {
 			method: 'PUT',
 			headers: { cookie, origin: 'http://localhost', 'content-type': 'application/json' },
-			body: JSON.stringify({ baseRevision, fields })
+			body: JSON.stringify({ baseRevision, fields, leaseId: lease.leaseId, tabId: 'test-tab' })
 		});
 
-		const updated = await update(owner.cookie, 1, { 'contact.unique-name': 'Alice Updated', 'contact.other-notes': 'updated notes' });
+		const updated = await update(owner.cookie, 0, { 'contact.unique-name': 'Alice Updated', 'contact.other-notes': 'updated notes' });
 		expect(updated.status).toBe(200);
 		expect(await updated.json()).toMatchObject({ uniqueName: 'Alice Updated', otherNotes: 'updated notes', revision: 1, listRevision: 2 });
-		expect((await update(owner.cookie, 1, { 'contact.unique-name': 'Stale' })).status).toBe(409);
-		expect((await update(other.cookie, 2, { 'contact.unique-name': 'Intruder' })).status).toBe(404);
+		expect((await update(owner.cookie, 0, { 'contact.unique-name': 'Stale' })).status).toBe(409);
+		expect((await update(other.cookie, 1, { 'contact.unique-name': 'Intruder' })).status).toBe(404);
 		const snapshot = await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } });
 		expect(await snapshot.json()).toMatchObject({ contacts: [{ id: created.id, uniqueName: 'Alice Updated' }], listRevision: 2 });
 		const secondResponse = await workerFetch('/api/my/contacts/contact', {
@@ -290,7 +395,8 @@ describe('servewell worker', () => {
 		});
 		expect(secondResponse.status).toBe(201);
 		const second = await secondResponse.json() as { id: string };
-		const duplicateUpdate = await update(owner.cookie, 3, { 'contact.unique-name': 'Bob' });
+		lease = await reserve();
+		const duplicateUpdate = await update(owner.cookie, 1, { 'contact.unique-name': 'Bob' });
 		expect(duplicateUpdate.status).toBe(400);
 		const afterDuplicate = await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } });
 		const afterDuplicateData = await afterDuplicate.json() as { listRevision: number; contacts: { id: string; uniqueName: string }[] };
@@ -299,6 +405,124 @@ describe('servewell worker', () => {
 			{ id: created.id, uniqueName: 'Alice Updated' },
 			{ id: second.id, uniqueName: 'Bob' }
 		]);
+	});
+
+	it('requires a current owner-tab lease and contact revision when saving a contact', async () => {
+		const owner = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		await initializeContactsList(env.AUTH_DB, ownerId);
+		const alice = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Alice', 0);
+		if (alice.status !== 'created' || !alice.id) throw new Error('Could not create fixture');
+		const reserve = await workerFetch(`/api/my/contacts/contact/${alice.id}/reservation`, {
+			method: 'POST', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ tabId: 'owner-tab' })
+		});
+		const lease = await reserve.json() as { leaseId: string; revision: number };
+		expect(lease.revision).toBe(0);
+		const save = (leaseId: string, tabId: string, baseRevision: number, name: string) => workerFetch(`/api/my/contacts/contact/${alice.id}`, {
+			method: 'PUT', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ baseRevision, leaseId, tabId, fields: { 'contact.unique-name': name } })
+		});
+		expect((await save('', 'owner-tab', 0, 'Missing lease')).status).toBe(409);
+		expect((await save(lease.leaseId, 'wrong-tab', 0, 'Wrong tab')).status).toBe(409);
+		const bob = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Bob', 1);
+		expect(bob.status).toBe('created');
+		const updated = await save(lease.leaseId, 'owner-tab', 0, 'Alice Updated');
+		expect(updated.status).toBe(200);
+		expect(await updated.json()).toMatchObject({ uniqueName: 'Alice Updated', revision: 1, listRevision: 3 });
+		expect((await save(lease.leaseId, 'owner-tab', 0, 'Stale')).status).toBe(409);
+		const renewed = await workerFetch(`/api/my/contacts/contact/${alice.id}/reservation`, {
+			method: 'POST', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ tabId: 'owner-tab' })
+		});
+		const nextLease = await renewed.json() as { leaseId: string; revision: number };
+		expect(nextLease.revision).toBe(1);
+		await env.AUTH_DB.prepare('UPDATE contact_reservations SET lease_until = ? WHERE lease_id = ?').bind(Date.now() - 1, nextLease.leaseId).run();
+		expect((await save(nextLease.leaseId, 'owner-tab', 1, 'Expired')).status).toBe(409);
+		const snapshot = await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } });
+		expect(await snapshot.json()).toMatchObject({ listRevision: 3, contacts: [{ id: alice.id, uniqueName: 'Alice Updated' }, { id: bob.id, uniqueName: 'Bob' }] });
+	});
+
+	it('commits only one of two simultaneous saves using the same lease', async () => {
+		const owner = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		await initializeContactsList(env.AUTH_DB, ownerId);
+		const contact = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Alice', 0);
+		if (!contact.id) throw new Error('Could not create fixture');
+		const reservation = await workerFetch(`/api/my/contacts/contact/${contact.id}/reservation`, {
+			method: 'POST', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ tabId: 'race-tab' })
+		});
+		const lease = await reservation.json() as { leaseId: string };
+		const save = (name: string) => workerFetch(`/api/my/contacts/contact/${contact.id}`, {
+			method: 'PUT', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ baseRevision: 0, leaseId: lease.leaseId, tabId: 'race-tab', fields: { 'contact.unique-name': name } })
+		});
+		const responses = await Promise.all([save('First'), save('Second')]);
+		expect(responses.map(response => response.status).sort()).toEqual([200, 409]);
+		const snapshot = await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } });
+		const data = await snapshot.json() as { listRevision: number; contacts: { uniqueName: string; revision: number }[] };
+		expect(data.listRevision).toBe(2);
+		expect(data.contacts[0].revision).toBe(1);
+		expect(['First', 'Second']).toContain(data.contacts[0].uniqueName);
+	});
+
+	it('requires a current contact lease for group membership changes', async () => {
+		const owner = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		await initializeContactsList(env.AUTH_DB, ownerId);
+		const contact = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Alice', 0);
+		if (!contact.id) throw new Error('Could not create fixture');
+		const reserve = await workerFetch(`/api/my/contacts/contact/${contact.id}/reservation`, {
+			method: 'POST', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ tabId: 'group-tab' })
+		});
+		const lease = await reserve.json() as { leaseId: string };
+		const save = (leaseId: string, tabId: string, baseRevision: number) => workerFetch(`/api/my/contacts/contact/${contact.id}/groups`, {
+			method: 'PUT', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ baseRevision, leaseId, tabId, groupNames: ['Choir'] })
+		});
+		expect((await save('', 'group-tab', 0)).status).toBe(409);
+		expect((await save(lease.leaseId, 'other-tab', 0)).status).toBe(409);
+		const beforeSave = await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } });
+		expect(await beforeSave.json()).toMatchObject({ listRevision: 1, groups: [], contacts: [{ id: contact.id, revision: 0, groupIds: [] }] });
+		expect((await save(lease.leaseId, 'group-tab', 0)).status).toBe(200);
+		expect((await save(lease.leaseId, 'group-tab', 0)).status).toBe(409);
+		const snapshot = await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } });
+		expect(await snapshot.json()).toMatchObject({ listRevision: 2, contacts: [{ id: contact.id, revision: 1 }] });
+	});
+
+	it('commits only one of concurrent field and group changes using the same lease', async () => {
+		const owner = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		await initializeContactsList(env.AUTH_DB, ownerId);
+		const contact = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Alice', 0);
+		if (!contact.id) throw new Error('Could not create fixture');
+		const reservation = await workerFetch(`/api/my/contacts/contact/${contact.id}/reservation`, {
+			method: 'POST', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ tabId: 'mixed-race' })
+		});
+		const lease = await reservation.json() as { leaseId: string };
+		const headers = { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' };
+		const responses = await Promise.all([
+			workerFetch(`/api/my/contacts/contact/${contact.id}`, {
+				method: 'PUT', headers, body: JSON.stringify({ baseRevision: 0, leaseId: lease.leaseId, tabId: 'mixed-race', fields: { 'contact.unique-name': 'Changed' } })
+			}),
+			workerFetch(`/api/my/contacts/contact/${contact.id}/groups`, {
+				method: 'PUT', headers, body: JSON.stringify({ baseRevision: 0, leaseId: lease.leaseId, tabId: 'mixed-race', groupNames: ['Choir'] })
+			})
+		]);
+		expect(responses.map(response => response.status).sort()).toEqual([200, 409]);
+		const snapshot = await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } });
+		const data = await snapshot.json() as { listRevision: number; contacts: { uniqueName: string; revision: number; groupIds: string[] }[]; groups: unknown[] };
+		expect(data.listRevision).toBe(2);
+		expect(data.contacts[0].revision).toBe(1);
+		if (data.contacts[0].uniqueName === 'Changed') expect(data.groups).toHaveLength(0);
+		else expect(data.contacts[0].groupIds).toHaveLength(1);
 	});
 
 	it('creates and updates group memberships atomically from normalized group names', async () => {
@@ -311,15 +535,22 @@ describe('servewell worker', () => {
 			body: JSON.stringify({ baseRevision: 0, fields: { 'contact.unique-name': 'Alice' } })
 		});
 		const created = await createdResponse.json() as { id: string };
-		const assignGroups = (names: string[], baseRevision: number) => workerFetch(`/api/my/contacts/contact/${created.id}/groups`, {
-			method: 'PUT', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
-			body: JSON.stringify({ baseRevision, groupNames: names })
-		});
+		const assignGroups = async (names: string[], baseRevision: number) => {
+			const reserved = await workerFetch(`/api/my/contacts/contact/${created.id}/reservation`, {
+				method: 'POST', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+				body: JSON.stringify({ tabId: 'group-test' })
+			});
+			const lease = await reserved.json() as { leaseId: string };
+			return workerFetch(`/api/my/contacts/contact/${created.id}/groups`, {
+				method: 'PUT', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+				body: JSON.stringify({ baseRevision, groupNames: names, leaseId: lease.leaseId, tabId: 'group-test' })
+			});
+		};
 
-		const first = await assignGroups(['Choir', 'Youth'], 1);
+		const first = await assignGroups(['Choir', 'Youth'], 0);
 		expect(first.status).toBe(200);
 		expect(await first.json()).toMatchObject({ listRevision: 2, groups: expect.arrayContaining([expect.objectContaining({ groupName: 'Choir' }), expect.objectContaining({ groupName: 'Youth' })]) });
-		const duplicateSpelling = await assignGroups([' choir ', 'YOUTH'], 2);
+		const duplicateSpelling = await assignGroups([' choir ', 'YOUTH'], 1);
 		expect(duplicateSpelling.status).toBe(200);
 		const snapshot = await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } });
 		const data = await snapshot.json() as { contacts: { groupIds: string[] }[]; groups: { id: string; groupName: string }[]; listRevision: number };
@@ -327,8 +558,68 @@ describe('servewell worker', () => {
 		expect(data.groups).toHaveLength(2);
 		expect(data.groups.map(group => group.groupName).sort()).toEqual(['Choir', 'Youth']);
 		expect(data.contacts[0].groupIds).toHaveLength(2);
-		expect((await assignGroups(['bad:name'], 3)).status).toBe(400);
-		expect((await assignGroups([], 2)).status).toBe(409);
+		expect((await assignGroups(['bad:name'], 2)).status).toBe(400);
+		expect((await assignGroups([], 1)).status).toBe(409);
+	});
+
+	it('protects reserved members when renaming or deleting a group', async () => {
+		const owner = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		await initializeContactsList(env.AUTH_DB, ownerId);
+		const contact = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Alice', 0);
+		if (!contact.id) throw new Error('Could not create fixture');
+		const reserve = () => workerFetch(`/api/my/contacts/contact/${contact.id}/reservation`, {
+			method: 'POST', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ tabId: 'registry-tab' })
+		});
+		const initialLease = await (await reserve()).json() as { leaseId: string };
+		const assigned = await workerFetch(`/api/my/contacts/contact/${contact.id}/groups`, {
+			method: 'PUT', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ baseRevision: 0, leaseId: initialLease.leaseId, tabId: 'registry-tab', groupNames: ['Choir'] })
+		});
+		const group = (await assigned.json() as { groups: { id: string }[] }).groups[0];
+		const activeLease = await (await reserve()).json() as { leaseId: string };
+		const change = (method: 'PUT' | 'DELETE', baseRevision: number) => workerFetch(`/api/my/contacts/groups/${group.id}`, {
+			method, headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ baseRevision, ...(method === 'PUT' ? { groupName: 'Chorus' } : {}) })
+		});
+		expect((await change('PUT', 2)).status).toBe(409);
+		expect((await change('DELETE', 2)).status).toBe(409);
+		const before = await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } });
+		expect(await before.json()).toMatchObject({ listRevision: 2, groups: [{ groupName: 'Choir' }], contacts: [{ revision: 1, groupIds: [group.id] }] });
+		await workerFetch(`/api/my/contacts/contact/${contact.id}/reservation`, {
+			method: 'DELETE', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ tabId: 'registry-tab', leaseId: activeLease.leaseId })
+		});
+		expect((await change('PUT', 2)).status).toBe(200);
+		const renamed = await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } });
+		expect(await renamed.json()).toMatchObject({ listRevision: 3, groups: [{ groupName: 'Chorus' }], contacts: [{ revision: 2 }] });
+		expect((await change('DELETE', 3)).status).toBe(200);
+		const deleted = await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } });
+		expect(await deleted.json()).toMatchObject({ listRevision: 4, groups: [], contacts: [{ revision: 3, groupIds: [] }] });
+	});
+
+	it('does not advance revisions when a duplicate group rename shares a timestamp', async () => {
+		const owner = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		await initializeContactsList(env.AUTH_DB, ownerId);
+		const contact = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Alice', 0);
+		if (!contact.id) throw new Error('Could not create fixture');
+		const list = await env.AUTH_DB.prepare('SELECT id FROM contact_lists WHERE owner_user_id = ?').bind(ownerId).first<{ id: string }>();
+		if (!list) throw new Error('Could not find Contacts list');
+		for (const [id, name] of [['group-a', 'Choir'], ['group-b', 'Chorus']]) {
+			await env.AUTH_DB.prepare('INSERT INTO contact_groups (id, list_id, group_name, normalized_group_name, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?)')
+				.bind(id, list.id, name, name.toLowerCase(), 123456, 123456).run();
+		}
+		await env.AUTH_DB.prepare('INSERT INTO contact_group_members (list_id, group_id, contact_id) VALUES (?, ?, ?)').bind(list.id, 'group-a', contact.id).run();
+		const clock = vi.spyOn(Date, 'now').mockReturnValue(123456);
+		try {
+			expect(await renameContactGroup(env.AUTH_DB, ownerId, 'group-a', 'Chorus', 1)).toMatchObject({ status: 'duplicate' });
+		} finally { clock.mockRestore(); }
+		const snapshot = await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } });
+		expect(await snapshot.json()).toMatchObject({ listRevision: 1, contacts: [{ id: contact.id, revision: 0 }] });
 	});
 
 	it('creates, renames, and deletes groups through the owner registry', async () => {
@@ -341,6 +632,11 @@ describe('servewell worker', () => {
 			body: JSON.stringify({ baseRevision: 0, fields: { 'contact.unique-name': 'Alice' } })
 		});
 		const contact = await createdContact.json() as { id: string };
+		const reservation = await workerFetch(`/api/my/contacts/contact/${contact.id}/reservation`, {
+			method: 'POST', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ tabId: 'group-registry-test' })
+		});
+		const groupLease = await reservation.json() as { leaseId: string };
 		const groupCreate = await workerFetch('/api/my/contacts/groups', {
 			method: 'POST', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
 			body: JSON.stringify({ baseRevision: 1, groupName: 'Choir' })
@@ -350,7 +646,7 @@ describe('servewell worker', () => {
 		expect(group).toMatchObject({ groupName: 'Choir', listRevision: 2 });
 		const assign = await workerFetch(`/api/my/contacts/contact/${contact.id}/groups`, {
 			method: 'PUT', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
-			body: JSON.stringify({ baseRevision: 2, groupNames: ['Choir'] })
+			body: JSON.stringify({ baseRevision: 0, groupNames: ['Choir'], leaseId: groupLease.leaseId, tabId: 'group-registry-test' })
 		});
 		expect(assign.status).toBe(200);
 		const rename = await workerFetch(`/api/my/contacts/groups/${group.id}`, {
@@ -434,15 +730,20 @@ describe('servewell worker', () => {
 		const source = await sourceResponse.json() as { id: string };
 		const list = await env.AUTH_DB.prepare('SELECT id FROM contact_lists WHERE owner_user_id = ?').bind(ownerId).first<{ id: string }>();
 		expect(await env.AUTH_DB.prepare('SELECT list_id, from_contact_id, to_contact_id FROM contact_note_refs').all()).toMatchObject({ results: [{ list_id: list!.id, from_contact_id: source.id, to_contact_id: target.id }] });
+		const reservation = await workerFetch(`/api/my/contacts/contact/${source.id}/reservation`, {
+			method: 'POST', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ tabId: 'reference-test' })
+		});
+		const lease = await reservation.json() as { leaseId: string };
 
 		const invalidUpdate = await workerFetch(`/api/my/contacts/contact/${source.id}`, {
 			method: 'PUT', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
-			body: JSON.stringify({ baseRevision: 2, fields: { 'contact.unique-name': 'Source', 'contact.other-notes': token(foreign.id) } })
+			body: JSON.stringify({ baseRevision: 0, leaseId: lease.leaseId, tabId: 'reference-test', fields: { 'contact.unique-name': 'Source', 'contact.other-notes': token(foreign.id) } })
 		});
 		expect(invalidUpdate.status).toBe(400);
 		const clearNotes = await workerFetch(`/api/my/contacts/contact/${source.id}`, {
 			method: 'PUT', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
-			body: JSON.stringify({ baseRevision: 2, fields: { 'contact.unique-name': 'Source', 'contact.other-notes': '' } })
+			body: JSON.stringify({ baseRevision: 0, leaseId: lease.leaseId, tabId: 'reference-test', fields: { 'contact.unique-name': 'Source', 'contact.other-notes': '' } })
 		});
 		expect(clearNotes.status).toBe(200);
 		expect((await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contact_note_refs WHERE from_contact_id = ?').bind(source.id).first<{ count: number }>())?.count).toBe(0);
@@ -490,6 +791,34 @@ describe('servewell worker', () => {
 		});
 		expect(deleted.status).toBe(200);
 		expect(await deleted.json()).toEqual({ deleted: true, listRevision: 4 });
+	});
+
+	it('does not move a contact to Trash while another tab holds its lease', async () => {
+		const owner = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		await initializeContactsList(env.AUTH_DB, ownerId);
+		const contact = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Alice', 0);
+		if (!contact.id) throw new Error('Could not create fixture');
+		const reserved = await workerFetch(`/api/my/contacts/contact/${contact.id}/reservation`, {
+			method: 'POST', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ tabId: 'editor-tab' })
+		});
+		const lease = await reserved.json() as { leaseId: string };
+		const remove = () => workerFetch(`/api/my/contacts/contact/${contact.id}`, {
+			method: 'DELETE', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ baseRevision: 1 })
+		});
+		const blocked = await remove();
+		expect(blocked.status).toBe(409);
+		expect(await blocked.json()).toMatchObject({ error: { code: 'RESERVED_SAME_USER' } });
+		const snapshot = await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } });
+		expect(await snapshot.json()).toMatchObject({ listRevision: 1, contacts: [{ id: contact.id, uniqueName: 'Alice' }] });
+		await workerFetch(`/api/my/contacts/contact/${contact.id}/reservation`, {
+			method: 'DELETE', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ tabId: 'editor-tab', leaseId: lease.leaseId })
+		});
+		expect((await remove()).status).toBe(200);
 	});
 
 	it('moves contacts to Trash, releases names, restores safely, and purges after one year', async () => {
@@ -1294,5 +1623,100 @@ describe('servewell worker', () => {
 		await expect(getResponse.json()).resolves.toMatchObject({
 			notifySuggestions: false
 		});
+	});
+
+	it('exports active and trashed owner Contacts as private CSV', async () => {
+		const owner = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		await initializeContactsList(env.AUTH_DB, ownerId);
+		const active = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Alice, "A"', 0);
+		if (active.status !== 'created') throw new Error('Could not create reservation fixture');
+		const trashed = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Former', 1);
+		if (trashed.status !== 'created') throw new Error('Could not create Trash fixture');
+		const list = await env.AUTH_DB.prepare('SELECT id FROM contact_lists WHERE owner_user_id = ?').bind(ownerId).first<{ id: string }>();
+		if (!list) throw new Error('Could not find Contacts list');
+		await env.AUTH_DB.prepare('INSERT INTO contact_groups (id, list_id, group_name, normalized_group_name, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?)')
+			.bind('export-group', list.id, 'Export Group', 'export group', 1, 1).run();
+		await env.AUTH_DB.prepare('INSERT INTO contact_group_members (list_id, group_id, contact_id) VALUES (?, ?, ?)')
+			.bind(list.id, 'export-group', trashed.id).run();
+		const [lowId, highId] = [active.id, trashed.id].sort();
+		await env.AUTH_DB.prepare('INSERT INTO contact_friends (list_id, contact_low_id, contact_high_id) VALUES (?, ?, ?)')
+			.bind(list.id, lowId, highId).run();
+		await env.AUTH_DB.prepare("UPDATE contacts SET other_notes = 'private\r\nline', casual_name = 'Al', birthdate = '2000-02-29' WHERE id = ?").bind(active.id).run();
+		await env.AUTH_DB.prepare("INSERT INTO contact_popover_notes (id, list_id, target_contact_id, author_user_id, body, is_private, created_at, updated_at) SELECT 'export-private-note', id, ?, owner_user_id, 'Only owner sees this', 1, 1, 1 FROM contact_lists WHERE owner_user_id = ?").bind(active.id, ownerId).run();
+		const deleted = await workerFetch(`/api/my/contacts/contact/${trashed.id}`, {
+			method: 'DELETE', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ baseRevision: 2 })
+		});
+		expect(deleted.status).toBe(200);
+
+		const exported = await workerFetch('/api/my/contacts/export.csv', { headers: { cookie: owner.cookie } });
+		expect(exported.status).toBe(200);
+		expect(exported.headers.get('cache-control')).toContain('no-store');
+		expect(exported.headers.get('content-type')).toContain('text/csv');
+		expect(exported.headers.get('content-disposition')).toContain('attachment');
+		const csv = await exported.text();
+		expect(csv).toContain('Unique Name,Casual Name,Birthdate,Groups,Other Notes,Status,Friends,Popover Notes');
+		expect(csv).toContain('Alice, ""A""');
+		expect(csv).toContain('Only owner sees this');
+		expect(csv).toContain('Former');
+		expect(csv).toContain('Trashed');
+		expect(csv).toContain('Former,,,Export Group,,Trashed,"Alice, ""A"""');
+
+		expect((await workerFetch('/api/my/contacts/export.csv')).status).toBe(401);
+		const ownerless = await signInTestUser();
+		expect((await workerFetch('/api/my/contacts/export.csv', { headers: { cookie: ownerless.cookie } })).status).toBe(404);
+		await env.AUTH_DB.prepare("DELETE FROM auth_user_roles WHERE user_id = ? AND role = 'ambassador'").bind(ownerId).run();
+		const formerExport = await workerFetch('/api/my/contacts/export.csv', { headers: { cookie: owner.cookie } });
+		expect(formerExport.status).toBe(200);
+		expect(await formerExport.text()).toBe(csv);
+	});
+
+	it('enforces owner-scoped five-minute contact reservations', async () => {
+		const owner = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		const other = await signInTestUser();
+		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		await initializeContactsList(env.AUTH_DB, ownerId);
+		const created = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Reserved Contact', 0);
+		if (created.status !== 'created') throw new Error('Could not create reservation fixture');
+
+		const acquire = (cookie: string, tabId: string) => workerFetch(`/api/my/contacts/contact/${created.id}/reservation`, {
+			method: 'POST', headers: { cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ tabId })
+		});
+		const first = await acquire(owner.cookie, 'tab-a');
+		expect(first.status).toBe(200);
+		const lease = await first.json() as { leaseId: string; leaseUntil: number };
+		expect(lease.leaseId).toBeTruthy();
+		expect(lease.leaseUntil).toBeGreaterThan(Date.now());
+
+		const sameOwnerSecondTab = await acquire(owner.cookie, 'tab-b');
+		expect(sameOwnerSecondTab.status).toBe(409);
+		expect(await sameOwnerSecondTab.json()).toMatchObject({ error: { code: 'RESERVED_SAME_USER' } });
+
+		const heartbeat = await workerFetch(`/api/my/contacts/contact/${created.id}/reservation`, {
+			method: 'PUT', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ leaseId: lease.leaseId, tabId: 'tab-a' })
+		});
+		expect(heartbeat.status).toBe(200);
+
+		await env.AUTH_DB.prepare('UPDATE contact_reservations SET lease_until = ? WHERE tab_id = ?').bind(Date.now() - 1, 'tab-a').run();
+		const expired = await workerFetch(`/api/my/contacts/contact/${created.id}/reservation`, {
+			method: 'PUT', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ leaseId: lease.leaseId, tabId: 'tab-a' })
+		});
+		expect(expired.status).toBe(409);
+		expect(await expired.json()).toMatchObject({ error: { code: 'LEASE_EXPIRED' } });
+
+		const released = await workerFetch(`/api/my/contacts/contact/${created.id}/reservation`, {
+			method: 'DELETE', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ leaseId: lease.leaseId, tabId: 'tab-a' })
+		});
+		expect(released.status).toBe(200);
+		expect((await acquire(other.cookie, 'tab-c')).status).toBe(404);
+		const contenders = await Promise.all([acquire(owner.cookie, 'tab-b'), acquire(owner.cookie, 'tab-c')]);
+		expect(contenders.map(response => response.status).sort()).toEqual([200, 409]);
 	});
 });

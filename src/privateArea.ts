@@ -176,6 +176,8 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
   const empty = document.getElementById('contacts-empty');
   const search = document.getElementById('contacts-search');
   const sampleMode = ${isSample ? 'true' : 'false'};
+  const tabId = crypto.randomUUID();
+  let activeEditor = null;
   let snapshot = null;
   let popoverNotes = Object.create(null);
   const text = value => value == null ? '' : String(value);
@@ -452,6 +454,7 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
     await loadSnapshot();
   }
   function render() {
+    if (activeEditor) return;
     const terms = search.value.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
     const selectedFields = Array.from(document.querySelectorAll('[data-search-field]:checked')).map(input => input.dataset.searchField);
     const groupFilter = document.getElementById('group-filter').value;
@@ -568,18 +571,34 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
         groupForm.append(groupLabel, groupButton);
         groupForm.addEventListener('submit', async event => {
           event.preventDefault();
+          if (activeEditor) { setStatus('Finish editing the open contact first.'); return; }
           groupButton.disabled = true;
           const names = groupInput.value.split(',').map(name => name.trim()).filter(Boolean);
+          const reservationUrl = '/api/my/contacts/contact/' + encodeURIComponent(contact.id) + '/reservation';
+          let groupLease = null;
           try {
+            const reserved = await fetch(reservationUrl, {
+              method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ tabId })
+            });
+            const reservation = await reserved.json();
+            if (!reserved.ok) throw new Error(reservation.error?.message || 'Could not reserve this contact.');
+            groupLease = reservation.leaseId;
+            if (reservation.revision !== contact.revision) throw new Error('This contact changed. Reload before saving groups.');
             const response = await fetch('/api/my/contacts/contact/' + encodeURIComponent(contact.id) + '/groups', {
               method: 'PUT', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-              body: JSON.stringify({ baseRevision: snapshot.listRevision, groupNames: names })
+              body: JSON.stringify({ baseRevision: contact.revision, leaseId: groupLease, tabId, groupNames: names })
             });
             const result = await response.json();
             if (!response.ok) throw new Error(result.error?.message || 'Could not save groups.');
+            groupLease = null;
             await loadSnapshot();
           } catch (error) { setStatus(error.message || 'Could not save groups.'); }
-          finally { groupButton.disabled = false; }
+          finally {
+            if (groupLease) {
+              try { await fetch(reservationUrl, { method: 'DELETE', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ tabId, leaseId: groupLease }) }); } catch {}
+            }
+            groupButton.disabled = false;
+          }
         });
         body.append(groupForm);
         const editButton = document.createElement('button');
@@ -625,13 +644,124 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
         const saveButton = document.createElement('button');
         saveButton.type = 'submit';
         saveButton.textContent = 'Save changes';
-        editForm.append(saveButton);
-        editButton.addEventListener('click', () => {
-          editForm.hidden = !editForm.hidden;
-          if (!editForm.hidden) editFields.uniqueName.focus();
+        const cancelButton = document.createElement('button');
+        cancelButton.type = 'button';
+        cancelButton.textContent = 'Cancel';
+        const keepButton = document.createElement('button');
+        keepButton.type = 'button';
+        keepButton.textContent = 'Keep editing';
+        keepButton.hidden = true;
+        const leaseMessage = document.createElement('p');
+        leaseMessage.setAttribute('role', 'status');
+        editForm.append(saveButton, cancelButton, keepButton, leaseMessage);
+        const reservationUrl = '/api/my/contacts/contact/' + encodeURIComponent(contact.id) + '/reservation';
+        let lease = null;
+        let lastActivity = 0;
+        let lastHeartbeat = 0;
+        let renewing = false;
+        async function reservationRequest(method, leaseId, keepalive = false) {
+          return fetch(reservationUrl, {
+            method, keepalive, headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            body: JSON.stringify({ tabId, ...(leaseId ? { leaseId } : {}) })
+          });
+        }
+        function lostLease(message) {
+          lease = null;
+          saveButton.disabled = true;
+          keepButton.hidden = false;
+          keepButton.textContent = 'Reacquire reservation';
+          leaseMessage.textContent = message || 'Reservation lost. Your draft is still here.';
+        }
+        async function acquireLease() {
+          const response = await reservationRequest('POST');
+          const result = await response.json();
+          if (!response.ok) throw new Error(result.error?.message || 'Could not reserve this contact.');
+          if (result.revision !== contact.revision) {
+            await reservationRequest('DELETE', result.leaseId);
+            throw new Error('This contact changed. Copy your draft and reload to review the current version.');
+          }
+          lease = result;
+          lastActivity = lastHeartbeat = Date.now();
+          saveButton.disabled = false;
+          keepButton.hidden = true;
+          leaseMessage.textContent = '';
+        }
+        async function renewLease() {
+          if (!lease || renewing) return;
+          renewing = true;
+          const renewingLeaseId = lease.leaseId;
+          try {
+            const response = await reservationRequest('PUT', renewingLeaseId);
+            if (!lease || lease.leaseId !== renewingLeaseId) return;
+            if (!response.ok) throw new Error('Reservation lost. Your draft is still here.');
+            const result = await response.json();
+            if (!lease || lease.leaseId !== renewingLeaseId) return;
+            if (result.revision !== contact.revision) throw new Error('This contact changed. Copy your draft and reload to review the current version.');
+            lease = result;
+            lastHeartbeat = Date.now();
+            keepButton.hidden = true;
+            leaseMessage.textContent = '';
+          } catch (error) { if (lease?.leaseId === renewingLeaseId) lostLease(error.message); }
+          finally { renewing = false; }
+        }
+        async function closeEditor() {
+          const previous = lease;
+          lease = null;
+          activeEditor = null;
+          editForm.hidden = true;
+          editButton.disabled = false;
+          if (previous) {
+            try { await reservationRequest('DELETE', previous.leaseId, true); } catch {}
+          }
+          render();
+        }
+        editButton.addEventListener('click', async () => {
+          if (activeEditor) { setStatus('Finish editing the open contact first.'); return; }
+          editButton.disabled = true;
+          try {
+            await acquireLease();
+            editForm.hidden = false;
+            activeEditor = {
+              renew: renewLease,
+              tick: () => {
+                if (!lease) return;
+                const now = Date.now();
+                const expiresAt = Math.min(lease.leaseUntil, lastActivity + 300000);
+                if (now >= expiresAt) {
+                  const expiredLease = lease.leaseId;
+                  lostLease('Reservation expired. Your draft is still here.');
+                  void reservationRequest('DELETE', expiredLease, true).catch(() => {});
+                  return;
+                }
+                if (now - lastActivity >= 240000) {
+                  keepButton.hidden = false;
+                  keepButton.textContent = 'Keep editing';
+                  leaseMessage.textContent = 'Reservation expires in ' + Math.max(0, Math.ceil((expiresAt - now) / 1000)) + ' seconds.';
+                } else if (lastActivity > lastHeartbeat && now - lastHeartbeat >= 120000) void renewLease();
+              },
+              release: () => { if (lease) void reservationRequest('DELETE', lease.leaseId, true); }
+            };
+            editFields.uniqueName.focus();
+          } catch (error) {
+            setStatus(error.message || 'Could not reserve this contact.');
+            editButton.disabled = false;
+          }
+        });
+        cancelButton.addEventListener('click', () => { void closeEditor(); });
+        keepButton.addEventListener('click', async () => {
+          lastActivity = Date.now();
+          if (lease) await renewLease();
+          else {
+            try { await acquireLease(); } catch (error) { lostLease(error.message); }
+          }
+        });
+        editForm.addEventListener('input', () => {
+          lastActivity = Date.now();
+          if (lease) void renewLease();
         });
         editForm.addEventListener('submit', async event => {
           event.preventDefault();
+          if (!lease) return;
           saveButton.disabled = true;
           const fields = {
             'contact.unique-name': editFields.uniqueName.value,
@@ -642,14 +772,19 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
           try {
             const response = await fetch('/api/my/contacts/contact/' + encodeURIComponent(contact.id), {
               method: 'PUT', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-              body: JSON.stringify({ baseRevision: snapshot.listRevision, fields })
+              body: JSON.stringify({ baseRevision: contact.revision, leaseId: lease.leaseId, tabId, fields })
             });
             const result = await response.json();
-            if (!response.ok) throw new Error(result.error?.message || 'Could not save contact (' + response.status + ').');
+            if (!response.ok) {
+              if (result.error?.code === 'LEASE_EXPIRED') lostLease('Reservation lost. Your draft is still here.');
+              throw new Error(result.error?.message || 'Could not save contact (' + response.status + ').');
+            }
+            lease = null;
+            activeEditor = null;
             await loadSnapshot();
             setStatus('Contact updated.');
           } catch (error) { setStatus(error.message || 'Could not save contact.'); }
-          finally { saveButton.disabled = false; }
+          finally { saveButton.disabled = !lease; }
         });
         body.append(editButton, editForm);
         const form = document.createElement('form');
@@ -673,7 +808,10 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
               method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
               body: JSON.stringify({ baseRevision: snapshot.listRevision, uniqueName: input.value })
             });
-            if (!response.ok) throw new Error(response.status === 409 ? 'Contacts changed. Reload and try again.' : 'Could not add Friend (' + response.status + ').');
+            if (!response.ok) {
+              const result = await response.json();
+              throw new Error(result.error?.message || 'Could not add Friend (' + response.status + ').');
+            }
             await loadSnapshot();
           } catch (error) { setStatus(error.message || 'Could not add Friend.'); }
           finally { button.disabled = false; }
@@ -690,9 +828,12 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
           try {
             const response = await fetch('/api/my/contacts/contact/' + encodeURIComponent(contact.id), {
               method: 'DELETE', headers: { 'Content-Type': 'application/json' },
-              body: JSON.stringify({ baseRevision: snapshot.listRevision })
+                    body: JSON.stringify({ baseRevision: snapshot.listRevision })
             });
-            if (!response.ok) throw new Error(response.status === 409 ? 'Contacts changed. Reload and try again.' : 'Could not move contact to Trash.');
+                  if (!response.ok) {
+                    const result = await response.json();
+                    throw new Error(result.error?.message || 'Could not move contact to Trash.');
+                  }
             await loadSnapshot();
           } catch (error) { setStatus(error.message || 'Could not move contact to Trash.'); }
           finally { deleteButton.disabled = false; }
@@ -714,6 +855,11 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
     }
   }
   search.addEventListener('input', render);
+  setInterval(() => activeEditor?.tick(), 1000);
+  window.addEventListener('focus', () => { if (activeEditor) void activeEditor.renew(); });
+  window.addEventListener('online', () => { if (activeEditor) void activeEditor.renew(); });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && activeEditor) void activeEditor.renew(); });
+  window.addEventListener('pagehide', () => activeEditor?.release());
   document.querySelectorAll('[data-search-field]').forEach(input => input.addEventListener('change', render));
   document.getElementById('group-filter').addEventListener('change', render);
   const createForm = document.getElementById('contact-create-form');

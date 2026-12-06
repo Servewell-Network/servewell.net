@@ -14,6 +14,8 @@ import { createContactPopoverNote, deleteContactPopoverNote, readContactPopoverN
 import { purgeExpiredContactTrash, readContactTrash, restoreContact, trashContact } from './contacts/trash';
 import { getFormTemplate } from './contacts/templates';
 import { readContactsSnapshot } from './contacts/snapshot';
+import { readContactsExport } from './contacts/export';
+import { acquireContactReservation, heartbeatContactReservation, releaseContactReservation } from './contacts/reservations';
 
 type AuthDbEnv = Env & {
 	AUTH_DB?: D1Database;
@@ -244,11 +246,27 @@ export default {
 					? jsonResponse(snapshot, 200, { 'Cache-Control': 'private, no-store' })
 					: jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, { 'Cache-Control': 'private, no-store' });
 			}
+			if (user && url.pathname === '/api/my/contacts/export.csv' && method === 'GET') {
+				const exported = await readContactsExport(env.AUTH_DB, user.id);
+				if (!exported) return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, { 'Cache-Control': 'private, no-store' });
+				return new Response(exported.csv, {
+					status: 200,
+					headers: {
+						'Cache-Control': 'private, no-store',
+						'Content-Type': 'text/csv; charset=utf-8',
+						'Content-Disposition': 'attachment; filename="contacts.csv"'
+					}
+				});
+			}
 			if (user && url.pathname === '/api/my/contacts/import' && method === 'POST') {
 				return handleContactImport(request, env as AuthDbEnv, user);
 			}
 			if (user && url.pathname === '/api/my/contacts/contact' && method === 'POST') {
 				return handleContactCreate(request, env as AuthDbEnv, user);
+			}
+			const reservationMatch = /^\/api\/my\/contacts\/contact\/([^/]+)\/reservation$/.exec(url.pathname);
+			if (user && reservationMatch && ['POST', 'PUT', 'DELETE'].includes(method)) {
+				return handleContactReservation(request, env as AuthDbEnv, user, reservationMatch[1]);
 			}
 			const friendCreateMatch = /^\/api\/my\/contacts\/contact\/([^/]+)\/friends$/.exec(url.pathname);
 			if (user && friendCreateMatch && method === 'POST') {
@@ -865,12 +883,43 @@ async function handleFriendContactCreate(request: Request, env: AuthDbEnv, user:
 			: jsonResponse({ error: { code: 'UNAVAILABLE', message: 'Contact could not be loaded' } }, 503, headers);
 	}
 	if (result.status === 'stale') return jsonResponse({ error: { code: 'STALE_REVISION', message: 'Contacts changed; refresh and try again' } }, 409, headers);
+	if (result.status === 'reserved') return jsonResponse({ error: { code: 'RESERVED_SAME_USER', message: 'Contact is being edited in another tab' } }, 409, headers);
 	if (result.status === 'duplicate') {
 		return jsonResponse({ error: { code: 'VALIDATION_FAILED', message: 'Review the highlighted fields' }, fieldErrors: { 'contact.unique-name': 'A contact with this name already exists' } }, 400, headers);
 	}
 	if (result.status === 'invalid') {
 		return jsonResponse({ error: { code: 'VALIDATION_FAILED', message: 'Review the highlighted fields' }, fieldErrors: result.fieldErrors || { 'contact.unique-name': 'Invalid name' } }, 400, headers);
 	}
+	return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers);
+}
+
+async function handleContactReservation(request: Request, env: AuthDbEnv, user: AuthUser, encodedContactId: string): Promise<Response> {
+	const headers = { 'Cache-Control': 'private, no-store' };
+	const prepared = await prepareContactMutation(request, env, user, () => false, false);
+	if ('response' in prepared) return prepared.response;
+	const { database, payload } = prepared;
+	if (typeof payload.tabId !== 'string' || (request.method !== 'POST' && typeof payload.leaseId !== 'string')) {
+		return jsonResponse({ error: { code: 'INVALID_REQUEST', message: 'Expected a tab ID and lease ID' } }, 400, headers);
+	}
+	let contactId: string;
+	try { contactId = decodeURIComponent(encodedContactId); }
+	catch { return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers); }
+	const owned = await database.prepare(`SELECT 1 FROM contacts JOIN contact_lists ON contact_lists.id = contacts.list_id
+		WHERE contact_lists.owner_user_id = ? AND contacts.id = ? AND contacts.deleted_at IS NULL`).bind(user.id, contactId).first();
+	if (!owned) return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers);
+	if (!(await getUserRoles(database, user.id)).includes('ambassador')) {
+		return jsonResponse({ error: { code: 'FORBIDDEN', message: 'Ambassador access required' } }, 403, headers);
+	}
+	const result = request.method === 'POST'
+		? await acquireContactReservation(database, user.id, contactId, payload.tabId)
+		: request.method === 'PUT'
+			? await heartbeatContactReservation(database, user.id, contactId, payload.leaseId as string, payload.tabId)
+			: await releaseContactReservation(database, user.id, contactId, payload.leaseId as string, payload.tabId);
+	if (result.status === 'acquired' || result.status === 'released') return jsonResponse(result, 200, headers);
+	if (result.status === 'same-user') return jsonResponse({ error: { code: 'RESERVED_SAME_USER', message: 'Contact is being edited in another tab' }, leaseUntil: result.leaseUntil }, 409, headers);
+	if (result.status === 'foreign') return jsonResponse({ error: { code: 'RESERVED', message: 'Contact is being edited' }, leaseUntil: result.leaseUntil }, 409, headers);
+	if (result.status === 'expired') return jsonResponse({ error: { code: 'LEASE_EXPIRED', message: 'Reservation expired' } }, 409, headers);
+	if (result.status === 'invalid') return jsonResponse({ error: { code: 'INVALID_REQUEST', message: 'Invalid reservation' } }, 400, headers);
 	return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers);
 }
 
@@ -888,7 +937,8 @@ async function handleContactUpdate(request: Request, env: AuthDbEnv, user: AuthU
 	} catch {
 		return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers);
 	}
-	const result = await updateContact(database, user.id, contactId, payload.fields as Record<string, unknown>, payload.baseRevision as number);
+	const result = await updateContact(database, user.id, contactId, payload.fields as Record<string, unknown>, payload.baseRevision as number,
+		typeof payload.leaseId === 'string' ? payload.leaseId : '', typeof payload.tabId === 'string' ? payload.tabId : '');
 	if (result.status === 'updated') {
 		const snapshot = await readContactsSnapshot(database, user.id);
 		const contact = snapshot?.contacts.find(item => item.id === contactId);
@@ -897,6 +947,7 @@ async function handleContactUpdate(request: Request, env: AuthDbEnv, user: AuthU
 			: jsonResponse({ error: { code: 'UNAVAILABLE', message: 'Contact could not be loaded' } }, 503, headers);
 	}
 	if (result.status === 'stale') return jsonResponse({ error: { code: 'STALE_REVISION', message: 'Contacts changed; refresh and try again' } }, 409, headers);
+	if (result.status === 'lease-expired') return jsonResponse({ error: { code: 'LEASE_EXPIRED', message: 'Reservation expired or is no longer valid' } }, 409, headers);
 	if (result.status === 'duplicate') {
 		return jsonResponse({ error: { code: 'VALIDATION_FAILED', message: 'Review the highlighted fields' }, fieldErrors: { 'contact.unique-name': 'A contact with this name already exists' } }, 400, headers);
 	}
@@ -918,6 +969,7 @@ async function handleContactTrash(request: Request, env: AuthDbEnv, user: AuthUs
 	const result = await trashContact(database, user.id, contactId, payload.baseRevision as number);
 	if (result.status === 'trashed') return jsonResponse({ deleted: true, listRevision: result.listRevision }, 200, headers);
 	if (result.status === 'stale') return jsonResponse({ error: { code: 'STALE_REVISION', message: 'Contacts changed; refresh and try again' } }, 409, headers);
+	if (result.status === 'reserved') return jsonResponse({ error: { code: 'RESERVED_SAME_USER', message: 'This contact or a related contact is being edited in another tab' } }, 409, headers);
 	if (result.status === 'conflict') return jsonResponse({ error: { code: 'CONFLICT', message: 'Contact could not be moved to Trash' } }, 409, headers);
 	if (result.status === 'invalid') return jsonResponse({ error: { code: 'INVALID_REQUEST', message: 'Expected a Contacts revision' } }, 400, headers);
 	return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers);
@@ -936,6 +988,7 @@ async function handleContactRestore(request: Request, env: AuthDbEnv, user: Auth
 	catch { return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers); }
 	const result = await restoreContact(database, user.id, contactId, payload.baseRevision as number, payload.uniqueName);
 	if (result.status === 'restored') return jsonResponse({ id: result.id, uniqueName: result.uniqueName, listRevision: result.listRevision }, 200, headers);
+	if (result.status === 'reserved') return jsonResponse({ error: { code: 'RESERVED_SAME_USER', message: 'A related contact is being edited in another tab' } }, 409, headers);
 	if (result.status === 'duplicate') return jsonResponse({ error: { code: 'NAME_IN_USE', message: 'Choose a new unique name before restoring this contact' } }, 409, headers);
 	if (result.status === 'stale') return jsonResponse({ error: { code: 'STALE_REVISION', message: 'Contacts changed; refresh and try again' } }, 409, headers);
 	if (result.status === 'invalid') return jsonResponse({ error: { code: 'VALIDATION_FAILED', message: 'Enter a valid unique name' } }, 400, headers);
@@ -956,9 +1009,11 @@ async function handleContactGroupsReplace(request: Request, env: AuthDbEnv, user
 	} catch {
 		return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers);
 	}
-	const result = await replaceContactGroups(database, user.id, contactId, payload.groupNames, payload.baseRevision as number);
+	const result = await replaceContactGroups(database, user.id, contactId, payload.groupNames, payload.baseRevision as number,
+		typeof payload.leaseId === 'string' ? payload.leaseId : '', typeof payload.tabId === 'string' ? payload.tabId : '');
 	if (result.status === 'updated') return jsonResponse({ listRevision: result.listRevision, groups: result.groups }, 200, headers);
 	if (result.status === 'stale') return jsonResponse({ error: { code: 'STALE_REVISION', message: 'Contacts changed; refresh and try again' } }, 409, headers);
+	if (result.status === 'lease-expired') return jsonResponse({ error: { code: 'LEASE_EXPIRED', message: 'Reservation expired or is no longer valid' } }, 409, headers);
 	if (result.status === 'invalid') {
 		return jsonResponse({ error: { code: 'VALIDATION_FAILED', message: 'Review the highlighted fields' }, fieldErrors: result.fieldErrors || {} }, 400, headers);
 	}
@@ -978,6 +1033,7 @@ async function handleContactFriendsReplace(request: Request, env: AuthDbEnv, use
 	catch { return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers); }
 	const result = await replaceContactFriends(database, user.id, contactId, payload.friendIds, payload.baseRevision as number);
 	if (result.status === 'updated') return jsonResponse({ listRevision: result.listRevision }, 200, headers);
+	if (result.status === 'reserved') return jsonResponse({ error: { code: 'RESERVED_SAME_USER', message: 'A related contact is being edited in another tab' } }, 409, headers);
 	if (result.status === 'invalid') return jsonResponse({ error: { code: 'VALIDATION_FAILED', message: 'Review the Friend selection' }, fieldErrors: result.fieldErrors || {} }, 400, headers);
 	if (result.status === 'stale') return jsonResponse({ error: { code: 'STALE_REVISION', message: 'Contacts changed; refresh and try again' } }, 409, headers);
 	return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers);
@@ -1088,6 +1144,7 @@ async function handleContactGroupRename(request: Request, env: AuthDbEnv, user: 
 	catch { return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers); }
 	const result = await renameContactGroup(database, user.id, groupId, payload.groupName, payload.baseRevision as number);
 	if (result.status === 'renamed') return jsonResponse(result, 200, headers);
+	if (result.status === 'reserved') return jsonResponse({ error: { code: 'RESERVED_SAME_USER', message: 'A contact in this group is being edited in another tab' } }, 409, headers);
 	if (result.status === 'duplicate') return jsonResponse({ error: { code: 'VALIDATION_FAILED', message: 'A group with this name already exists' }, fieldErrors: { groupName: 'A group with this name already exists' } }, 400, headers);
 	if (result.status === 'invalid') return jsonResponse({ error: { code: 'VALIDATION_FAILED', message: 'Enter a valid group name' }, fieldErrors: { groupName: 'Enter a valid group name' } }, 400, headers);
 	if (result.status === 'stale') return jsonResponse({ error: { code: 'STALE_REVISION', message: 'Contacts changed; refresh and try again' } }, 409, headers);
@@ -1105,6 +1162,7 @@ async function handleContactGroupDelete(request: Request, env: AuthDbEnv, user: 
 	catch { return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers); }
 	const result = await deleteContactGroup(database, user.id, groupId, payload.baseRevision as number);
 	if (result.status === 'deleted') return jsonResponse({ deleted: true, listRevision: result.listRevision }, 200, headers);
+	if (result.status === 'reserved') return jsonResponse({ error: { code: 'RESERVED_SAME_USER', message: 'A contact in this group is being edited in another tab' } }, 409, headers);
 	if (result.status === 'stale') return jsonResponse({ error: { code: 'STALE_REVISION', message: 'Contacts changed; refresh and try again' } }, 409, headers);
 	if (result.status === 'invalid') return jsonResponse({ error: { code: 'INVALID_REQUEST', message: 'Expected a Contacts revision' } }, 400, headers);
 	return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers);
