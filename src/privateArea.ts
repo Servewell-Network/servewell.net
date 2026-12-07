@@ -122,6 +122,7 @@ main { max-width: 70rem; }
 .reference-suggestions[hidden] { display: none; }
 .reference-suggestions button { border: 0; border-radius: 0; text-align: left; }
 .friend-form { display: flex; align-items: end; gap: .5rem; flex-wrap: wrap; }
+.friend-form[hidden] { display: none; }
 .friend-form label { max-width: 22rem; flex: 1 1 14rem; }
 .create-panel { border-top: 2px solid #344d60; margin-top: 2rem; padding-top: 1rem; }
 .create-panel form { max-width: 42rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }

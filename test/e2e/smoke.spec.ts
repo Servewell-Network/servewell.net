@@ -78,6 +78,7 @@ test('synthetic Contacts editor never writes to the Contacts API', async ({ page
   await page.route('**/api/my/contacts**', route => { apiRequests.push(route.request().url()); return route.abort(); });
   await page.goto('/my/contacts/preview/?state=editor');
   await page.getByRole('button', { name: 'Alice', exact: true }).click();
+  await expect(page.getByRole('button', { name: 'Save changes', includeHidden: true })).toBeHidden();
   await page.getByRole('button', { name: 'Edit contact' }).click();
   await page.locator('#contact-sample-alice input[name="uniqueName"][type="text"]').fill('Synthetic change');
   await page.getByRole('button', { name: 'Save changes' }).click();
@@ -115,6 +116,7 @@ test('visual preview opens synthetic reference and editor states at both widths'
     await expect(page.locator('#slideTitle')).toContainText('Contacts editor sample - ' + width);
     await page.getByRole('button', { name: 'Next' }).click();
     await expect(page.locator('#slideDetail')).toContainText('complete');
+    await expect(page.frameLocator('#previewFrame').locator('#contact-popover-11111111-1111-4111-8111-111111111111').getByRole('button', { name: 'Save changes', includeHidden: true })).toBeHidden();
     await page.getByRole('button', { name: 'Next' }).click();
     await expect(page.locator('#slideDetail')).toContainText('complete');
     await expect(page.frameLocator('#previewFrame').getByRole('button', { name: 'Save changes' })).toBeVisible();
