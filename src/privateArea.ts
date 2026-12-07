@@ -80,8 +80,9 @@ function safeJsonForHtml(value: unknown): string {
   return JSON.stringify(value).replace(/[<>&\u2028\u2029]/g, character => ({ '<': '\\u003c', '>': '\\u003e', '&': '\\u0026', '\u2028': '\\u2028', '\u2029': '\\u2029' })[character] || character);
 }
 
-export function privateContactsPage(canEdit: boolean, notes: EmbeddedPopoverNotes = { byTarget: {} }, canDeleteNotes = canEdit, canDeleteContacts = canEdit, sampleSnapshot?: ContactsSnapshotFixture): string {
+export function privateContactsPage(canEdit: boolean, notes: EmbeddedPopoverNotes = { byTarget: {} }, canDeleteNotes = canEdit, canDeleteContacts = canEdit, sampleSnapshot?: ContactsSnapshotFixture, sampleEditor = false): string {
   const isSample = Boolean(sampleSnapshot);
+  sampleEditor = isSample && sampleEditor;
   return `<!doctype html><html lang="en"><head>${privateHead}<title>${isSample ? 'Contacts sample' : 'Contacts'} | ServeWell.Net</title>
 <style>
 main { max-width: 70rem; }
@@ -136,7 +137,7 @@ main { max-width: 70rem; }
 @media (max-width: 40rem) { .create-panel form { grid-template-columns: 1fr; } .create-panel label:last-of-type, .full-row { grid-column: auto; } }
 </style></head><body><main data-can-edit="${canEdit ? 'true' : 'false'}" data-can-delete-notes="${canDeleteNotes ? 'true' : 'false'}" data-can-delete-contacts="${canDeleteContacts ? 'true' : 'false'}">
 <header class="page-head"><h1>Contacts</h1><a href="/my/">My</a>${isSample ? '' : '<nav><a href="/my/contact-groups/">Groups</a> · <a href="/my/contacts/trash/">Trash</a> · <a href="/api/my/contacts/export.csv" download>Export CSV</a> · <a href="/my/contacts/_fields">Contact fields</a></nav>'}</header>
-${isSample ? '<p class="sample-banner">Sample data only. Editing, importing, and deletion are disabled.</p>' : ''}
+${isSample ? `<p class="sample-banner">${sampleEditor ? 'Sample edits are not saved.' : 'Sample data only. Editing, importing, and deletion are disabled.'}</p>` : ''}
 <p id="contacts-status" class="status" role="status" aria-live="polite">Loading contacts…</p>
 <div class="toolbar"><input id="contacts-search" type="search" placeholder="Filter contacts" aria-label="Filter contacts" autocomplete="off"><select id="group-filter" aria-label="Filter by group"><option value="">All groups</option></select></div>
 <details class="advanced-filtering"><summary>Advanced filtering</summary><fieldset class="search-fields"><legend>Search in</legend>
@@ -176,6 +177,8 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
   const empty = document.getElementById('contacts-empty');
   const search = document.getElementById('contacts-search');
   const sampleMode = ${isSample ? 'true' : 'false'};
+  const sampleEditor = ${sampleEditor ? 'true' : 'false'};
+  const fetch = (...args) => sampleMode ? Promise.reject(new Error('Sample data cannot be saved.')) : window.fetch(...args);
   const tabId = crypto.randomUUID();
   let activeEditor = null;
   let snapshot = null;
@@ -522,7 +525,8 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
         body.append(friends);
       }
       if (groupNames.length) body.append(makeText('p', 'Groups: ' + groupNames.join(', ')));
-      if (canEdit) {
+      if (canEdit || sampleEditor) {
+        if (canEdit) {
         const friendSelectForm = document.createElement('form');
         friendSelectForm.className = 'friend-form';
         const friendSelectLabel = document.createElement('label');
@@ -601,6 +605,7 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
           }
         });
         body.append(groupForm);
+        }
         const editButton = document.createElement('button');
         editButton.type = 'button';
         editButton.textContent = 'Edit contact';
@@ -660,6 +665,7 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
         let lastHeartbeat = 0;
         let renewing = false;
         async function reservationRequest(method, leaseId, keepalive = false) {
+          if (sampleEditor) return new Response(JSON.stringify({ leaseId: 'sample-lease', revision: contact.revision, leaseUntil: Date.now() + 300000 }), { status: 200 });
           return fetch(reservationUrl, {
             method, keepalive, headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
             body: JSON.stringify({ tabId, ...(leaseId ? { leaseId } : {}) })
@@ -762,6 +768,7 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
         editForm.addEventListener('submit', async event => {
           event.preventDefault();
           if (!lease) return;
+          if (sampleEditor) { setStatus('Sample edits are not saved.'); return; }
           saveButton.disabled = true;
           const fields = {
             'contact.unique-name': editFields.uniqueName.value,
@@ -787,6 +794,7 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
           finally { saveButton.disabled = !lease; }
         });
         body.append(editButton, editForm);
+        if (canEdit) {
         const form = document.createElement('form');
         form.className = 'friend-form';
         const label = document.createElement('label');
@@ -817,6 +825,7 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
           finally { button.disabled = false; }
         });
         body.append(form);
+        }
       }
       if (canDeleteContacts) {
         const deleteButton = document.createElement('button');

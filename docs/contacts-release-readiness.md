@@ -23,12 +23,13 @@ identified during the local review on 2026-12-04.
   reserved affected contacts and advance their revisions. A browser test covers
   duplicate tabs, an inactivity warning and draft recovery. A local Worker test
   covers linking, trashing and restoring a contact with 100 Friends.
-- The complete browser suite passed all 16 tests locally, including the three
+- The complete browser suite passed all 18 tests locally, including the three
   phrase-search tests previously blocked by unavailable verse data.
-- The pre-deploy slideshow includes wide and narrow read-only populated, popover,
-  and empty Contacts sample slides. It reports an error when the authenticated
-  sample is not available. The editor state is not yet included.
-- Worker and inventory suites: 164 tests passed, including isolated migration and
+- The pre-deploy slideshow includes wide and narrow synthetic populated, popover,
+  reference, editor, and empty Contacts slides. It reports an error when the
+  authenticated sample is unavailable. The synthetic editor does not save or
+  send requests to Contacts APIs; browser coverage verifies this isolation.
+- Worker and inventory suites: 165 tests passed, including isolated migration and
   private-routing regression tests.
 - Phasing spot checks: 19 tests passed. Typecheck and app-shell build passed.
 - The signed-in menu item navigates to `/my/`; its browser regression passes.
@@ -64,10 +65,8 @@ identified during the local review on 2026-12-04.
   expiry, draft preservation and same-user messaging across tabs and devices;
   implement committed-update push or its specified fallback. Friend changes use
   list revisions and reject active leases rather than acquiring a contact lease.
-- Add a synthetic editor state to the pre-deploy slideshow, and include a
-  reference in the popover review. The existing
-  authenticated preview is read-only and does not provide editor states.
-  Review all states at both viewport sizes before approving deployment.
+- Manually review the synthetic Contacts slideshow states at both viewport sizes
+  before approving deployment.
 - Measure representative snapshot transfer/rendering, note-block parse time and
   D1 rows read/written; verify indexes for the specified access patterns.
 - Measure and record the recovery duration in a non-production rehearsal. Before production migration,

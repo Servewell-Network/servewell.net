@@ -993,6 +993,12 @@ describe('servewell worker', () => {
 		expect(emptyHtml).toContain('"groups":[]');
 		expect(emptyHtml).not.toContain('Alice Morgan');
 		expect(emptyHtml).not.toContain('id="contact-create-form"');
+		const editor = await workerFetch('/my/contacts/preview/?state=editor', { headers: { cookie: user.cookie } });
+		expect(editor.status).toBe(200);
+		const editorHtml = await editor.text();
+		expect(editorHtml).toContain('const sampleEditor = true');
+		expect(editorHtml).toContain('Sample edits are not saved');
+		expect(editorHtml).not.toContain('id="contact-create-form"');
 	});
 
 	it('does not expose the group registry to signed-in users without Contacts access', async () => {

@@ -281,7 +281,17 @@
 				{ type: 'page', title: 'Contacts sample - Narrow', path: '/my/contacts/preview/', width: 375, height: 700, requiredSelector: '#contact-sample-snapshot', reload: true },
 				{ type: 'action', title: 'Contacts sample: Open contact - Narrow', selector: '.contact-trigger', event: 'click' },
 				{ type: 'page', title: 'Contacts empty sample - Wide', path: '/my/contacts/preview/?state=empty', width: 1220, height: 700, requiredSelector: '#contact-sample-snapshot' },
-				{ type: 'page', title: 'Contacts empty sample - Narrow', path: '/my/contacts/preview/?state=empty', width: 375, height: 700, requiredSelector: '#contact-sample-snapshot' }
+				{ type: 'page', title: 'Contacts empty sample - Narrow', path: '/my/contacts/preview/?state=empty', width: 375, height: 700, requiredSelector: '#contact-sample-snapshot' },
+				{ type: 'page', title: 'Contacts reference sample - Wide', path: '/my/contacts/preview/', width: 1220, height: 700, requiredSelector: '#contact-sample-snapshot' },
+				{ type: 'action', title: 'Contacts reference: Open Sam - Wide', selector: '.contact-trigger', containsText: 'Sam Rivera', event: 'click' },
+				{ type: 'page', title: 'Contacts reference sample - Narrow', path: '/my/contacts/preview/', width: 375, height: 700, requiredSelector: '#contact-sample-snapshot', reload: true },
+				{ type: 'action', title: 'Contacts reference: Open Sam - Narrow', selector: '.contact-trigger', containsText: 'Sam Rivera', event: 'click' },
+				{ type: 'page', title: 'Contacts editor sample - Wide', path: '/my/contacts/preview/?state=editor', width: 1220, height: 700, requiredSelector: '#contact-sample-snapshot' },
+				{ type: 'action', title: 'Contacts editor: Open contact - Wide', selector: '.contact-trigger', event: 'click' },
+				{ type: 'action', title: 'Contacts editor: Edit contact - Wide', selector: '.contact-body button', containsText: 'Edit contact', event: 'click' },
+				{ type: 'page', title: 'Contacts editor sample - Narrow', path: '/my/contacts/preview/?state=editor', width: 375, height: 700, requiredSelector: '#contact-sample-snapshot', reload: true },
+				{ type: 'action', title: 'Contacts editor: Open contact - Narrow', selector: '.contact-trigger', event: 'click' },
+				{ type: 'action', title: 'Contacts editor: Edit contact - Narrow', selector: '.contact-body button', containsText: 'Edit contact', event: 'click' }
 			];
 
 			const slides = [];

@@ -44,7 +44,7 @@ test('visual preview checks authentication for both Contacts sample slides', asy
   });
   await page.goto('/visual-test-preview.html');
   await expect(page.getByRole('button', { name: 'Next' })).toBeEnabled();
-  await page.evaluate(() => { eval('index = slides.length - 6; render(true)'); });
+  await page.evaluate(() => { eval("index = slides.findIndex(slide => slide.title === 'Contacts sample - Wide'); render(true)"); });
   await expect(page.locator('#slideTitle')).toContainText('Contacts sample - Wide');
   await expect(page.locator('#slideDetail')).toContainText('failed: Contacts sample unavailable');
   signedIn = true;
@@ -66,6 +66,61 @@ test('visual preview checks authentication for both Contacts sample slides', asy
   await page.getByRole('button', { name: 'Next' }).click();
   await expect(page.locator('#slideTitle')).toContainText('Contacts empty sample - Narrow');
   await expect(page.frameLocator('#previewFrame').locator('#contacts-empty')).toBeVisible();
+});
+
+test('synthetic Contacts editor never writes to the Contacts API', async ({ page }) => {
+  const sample = privateContactsPage(false, { byTarget: {} }, false, false, {
+    id: 'sample', listRevision: 0, templateVersion: 1, schemaId: 'sample-schema',
+    contacts: [{ id: 'sample-alice', uniqueName: 'Alice', revision: 0, groupIds: [], friendIds: [] }], groups: []
+  }, true);
+  const apiRequests: string[] = [];
+  await page.route('**/my/contacts/preview/**', route => route.fulfill({ contentType: 'text/html', body: sample }));
+  await page.route('**/api/my/contacts**', route => { apiRequests.push(route.request().url()); return route.abort(); });
+  await page.goto('/my/contacts/preview/?state=editor');
+  await page.getByRole('button', { name: 'Alice', exact: true }).click();
+  await page.getByRole('button', { name: 'Edit contact' }).click();
+  await page.locator('#contact-sample-alice input[name="uniqueName"][type="text"]').fill('Synthetic change');
+  await page.getByRole('button', { name: 'Save changes' }).click();
+  await expect(page.locator('#contacts-status')).toHaveText('Sample edits are not saved.');
+  await expect(page.locator('#contact-sample-alice input[name="uniqueName"][type="text"]')).toHaveValue('Synthetic change');
+  await page.getByRole('button', { name: 'Cancel' }).click();
+  expect(apiRequests).toEqual([]);
+});
+
+test('visual preview opens synthetic reference and editor states at both widths', async ({ page }) => {
+  const fixture = {
+    id: 'sample', listRevision: 0, templateVersion: 1, schemaId: 'sample-schema',
+    contacts: [
+      { id: '11111111-1111-4111-8111-111111111111', uniqueName: 'Alice', revision: 0, groupIds: [], friendIds: [] },
+      { id: '44444444-4444-4444-8444-444444444444', uniqueName: 'Sam Rivera', revision: 0, groupIds: [], friendIds: [], otherNotes: '[Alice](#contact-11111111-1111-4111-8111-111111111111)' }
+    ], groups: []
+  };
+  const apiRequests: string[] = [];
+  await page.route('**/api/my/contacts**', route => { apiRequests.push(route.request().url()); return route.abort(); });
+  await page.route('**/my/contacts/preview/**', route => {
+    const editor = new URL(route.request().url()).searchParams.get('state') === 'editor';
+    return route.fulfill({ contentType: 'text/html', body: privateContactsPage(false, { byTarget: {} }, false, false, fixture, editor) });
+  });
+  await page.goto('/visual-test-preview.html');
+  await expect(page.getByRole('button', { name: 'Next' })).toBeEnabled();
+  await page.evaluate(() => { eval("index = slides.findIndex(slide => slide.title === 'Contacts reference sample - Wide'); render(true)"); });
+  for (const width of ['Wide', 'Narrow']) {
+    await expect(page.locator('#slideTitle')).toContainText('Contacts reference sample - ' + width);
+    await page.getByRole('button', { name: 'Next' }).click();
+    await expect(page.locator('#slideDetail')).toContainText('complete');
+    await expect(page.frameLocator('#previewFrame').locator('#contact-popover-44444444-4444-4444-8444-444444444444').getByRole('button', { name: '@Alice' })).toBeVisible();
+    await page.getByRole('button', { name: 'Next' }).click();
+  }
+  for (const width of ['Wide', 'Narrow']) {
+    await expect(page.locator('#slideTitle')).toContainText('Contacts editor sample - ' + width);
+    await page.getByRole('button', { name: 'Next' }).click();
+    await expect(page.locator('#slideDetail')).toContainText('complete');
+    await page.getByRole('button', { name: 'Next' }).click();
+    await expect(page.locator('#slideDetail')).toContainText('complete');
+    await expect(page.frameLocator('#previewFrame').getByRole('button', { name: 'Save changes' })).toBeVisible();
+    if (width === 'Wide') await page.getByRole('button', { name: 'Next' }).click();
+  }
+  expect(apiRequests).toEqual([]);
 });
 
 test('task popover opens from feature name click', async ({ page }) => {

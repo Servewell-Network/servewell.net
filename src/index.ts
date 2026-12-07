@@ -1287,7 +1287,7 @@ async function handlePrivateArea(request: Request, env: AuthDbEnv, url: URL): Pr
 			if (url.searchParams.get('state') === 'empty') {
 				return new Response(privateContactsPage(false, { byTarget: {} }, false, false, { ...fixture, contacts: [], groups: [] }), { headers: { ...headers, 'Content-Type': 'text/html; charset=utf-8' } });
 			}
-			return new Response(privateContactsPage(false, notes, false, false, fixture), { headers: { ...headers, 'Content-Type': 'text/html; charset=utf-8' } });
+			return new Response(privateContactsPage(false, notes, false, false, fixture, url.searchParams.get('state') === 'editor'), { headers: { ...headers, 'Content-Type': 'text/html; charset=utf-8' } });
 		}
 		if (url.pathname === '/my/contacts/' && env.AUTH_DB) {
 			const roles = await getUserRoles(env.AUTH_DB, user.id);
