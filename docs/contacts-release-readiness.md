@@ -32,6 +32,17 @@ identified during the local review on 2026-12-04.
   private-routing regression tests.
 - Phasing spot checks: 19 tests passed. Typecheck and app-shell build passed.
 - The signed-in menu item navigates to `/my/`; its browser regression passes.
+- On 2026-12-07 UTC, an isolated remote D1 database named
+  `servewell-auth-rehearsal` was initialized with a synthetic user and an
+  `auth_users` table matching the production table definition. The Contacts
+  migration applied all 18 statements; a synthetic list and contact were inserted
+  and `PRAGMA foreign_key_check` returned no violations. A pre-migration SQL
+  export was saved to `/tmp/servewell-auth-rehearsal-synthetic-20261207.sql`.
+  D1 Time Travel then restored the rehearsal database to its pre-migration
+  bookmark: the synthetic user remained and the Contacts tables were absent.
+  This used only the relevant auth table, not a full production-schema copy;
+  the elapsed command time included the confirmation wait, so actual restore
+  duration was not measured. The temporary export is not a production backup.
 
 ## Before release
 
@@ -49,9 +60,11 @@ identified during the local review on 2026-12-04.
   Review all states at both viewport sizes before approving deployment.
 - Measure representative snapshot transfer/rendering, note-block parse time and
   D1 rows read/written; verify indexes for the specified access patterns.
-- Test the migration on an isolated database copy, export a pre-migration backup,
-  rehearse restore in a non-production environment, and record the recovery steps
-  and elapsed time. The existing migration tests do not replace this rehearsal.
+- Test the migration against an isolated copy of the complete production schema,
+  and measure and record the recovery duration. Before production migration,
+  separately export and secure a production backup and capture its Time Travel
+  bookmark. Do not copy production personal data into the rehearsal database
+  without an approved handling plan.
 - Rerun the complete browser suite and full pre-deploy checks after fixes. Review
   the changes and commit them only when authorized.
 
@@ -63,3 +76,15 @@ R2 after its prompts; `--yes` automatically approves those actions. Do not use
 automatic approval while release gates remain open. After the gates are complete,
 coordinate the production migration and deployment, then check private routing,
 authorization, Contacts workflows, public chapter pages and D1 usage.
+
+## Rehearsal Recovery
+
+The synthetic rehearsal used `npx wrangler d1 time-travel info
+servewell-auth-rehearsal --json` to record a bookmark before migration, then
+`npx wrangler d1 time-travel restore servewell-auth-rehearsal --bookmark
+<pre-migration-bookmark>` and confirmed the target database at the prompt.
+After restoration, a read-only query verified the synthetic user and absence of
+Contacts tables. Time Travel restores the entire target database and cancels
+in-flight operations; always verify the database name and ID before confirming.
+Bookmarks have limited retention, and a production rollback requires a fresh
+production bookmark and separately secured backup, not the rehearsal bookmark.
