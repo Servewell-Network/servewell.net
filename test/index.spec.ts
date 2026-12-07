@@ -986,6 +986,13 @@ describe('servewell worker', () => {
 		expect(html).not.toContain('id="contact-create-form"');
 		expect(html).toContain('const sampleMode = true');
 		expect(html).toContain('if (sampleMode) {');
+		const empty = await workerFetch('/my/contacts/preview/?state=empty', { headers: { cookie: user.cookie } });
+		expect(empty.status).toBe(200);
+		const emptyHtml = await empty.text();
+		expect(emptyHtml).toContain('"contacts":[]');
+		expect(emptyHtml).toContain('"groups":[]');
+		expect(emptyHtml).not.toContain('Alice Morgan');
+		expect(emptyHtml).not.toContain('id="contact-create-form"');
 	});
 
 	it('does not expose the group registry to signed-in users without Contacts access', async () => {

@@ -10,7 +10,8 @@ type ExportRow = {
 };
 
 export function escapeCsvField(value: unknown): string {
-	const text = value == null ? '' : String(value);
+	let text = value == null ? '' : String(value);
+	if (/^[\t\r\n]|^\s*[=+\-@\uFF1D\uFF0B\uFF0D\uFF20]/u.test(text)) text = `'${text}`;
 	return /[",\r\n]/.test(text) ? `"${text.replace(/"/g, '""')}"` : text;
 }
 

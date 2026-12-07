@@ -1284,6 +1284,9 @@ async function handlePrivateArea(request: Request, env: AuthDbEnv, url: URL): Pr
 				'11111111-1111-4111-8111-111111111111': [{ id: 'sample-popover-public', body: 'Great at helping new choir members feel welcome. More info: https://example.org/choir', isPrivate: false, createdAt: 1, updatedAt: 1 }],
 				'22222222-2222-4222-8222-222222222222': [{ id: 'sample-popover-private', body: 'Private sample note: follow up about the schedule next month.', isPrivate: true, createdAt: 2, updatedAt: 2 }]
 			} };
+			if (url.searchParams.get('state') === 'empty') {
+				return new Response(privateContactsPage(false, { byTarget: {} }, false, false, { ...fixture, contacts: [], groups: [] }), { headers: { ...headers, 'Content-Type': 'text/html; charset=utf-8' } });
+			}
 			return new Response(privateContactsPage(false, notes, false, false, fixture), { headers: { ...headers, 'Content-Type': 'text/html; charset=utf-8' } });
 		}
 		if (url.pathname === '/my/contacts/' && env.AUTH_DB) {

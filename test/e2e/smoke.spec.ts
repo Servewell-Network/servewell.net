@@ -1,4 +1,5 @@
 import { expect, test } from '@playwright/test';
+import { privateContactsPage } from '../../src/privateArea';
 
 test('features page loads and contains table rows', async ({ page }) => {
   await page.goto('/features');
@@ -26,6 +27,45 @@ test('visual preview page advances slides', async ({ page }) => {
   await expect(page.locator('#slideCounter')).toContainText('Slide 1');
   await page.getByRole('button', { name: 'Next' }).click();
   await expect(page.locator('#slideCounter')).toContainText('Slide 2');
+});
+
+test('visual preview checks authentication for both Contacts sample slides', async ({ page }) => {
+  let signedIn = false;
+  const sample = privateContactsPage(false, { byTarget: {} }, false, false, {
+    id: 'sample', listRevision: 0, templateVersion: 1, schemaId: 'sample-schema',
+    contacts: [{ id: 'sample-alice', uniqueName: 'Alice', revision: 0, groupIds: [], friendIds: [] }], groups: []
+  });
+  const emptySample = privateContactsPage(false, { byTarget: {} }, false, false, {
+    id: 'sample', listRevision: 0, templateVersion: 1, schemaId: 'sample-schema', contacts: [], groups: []
+  });
+  await page.route('**/my/contacts/preview/**', async route => {
+    const empty = new URL(route.request().url()).searchParams.get('state') === 'empty';
+    await route.fulfill({ contentType: 'text/html', body: signedIn ? (empty ? emptySample : sample) : '<!doctype html><h1>Sign in</h1>' });
+  });
+  await page.goto('/visual-test-preview.html');
+  await expect(page.getByRole('button', { name: 'Next' })).toBeEnabled();
+  await page.evaluate(() => { eval('index = slides.length - 6; render(true)'); });
+  await expect(page.locator('#slideTitle')).toContainText('Contacts sample - Wide');
+  await expect(page.locator('#slideDetail')).toContainText('failed: Contacts sample unavailable');
+  signedIn = true;
+  await page.getByRole('button', { name: 'Reload Frame' }).click();
+  await expect(page.locator('#slideDetail')).not.toContainText('failed');
+  await page.getByRole('button', { name: 'Next' }).click();
+  await expect(page.locator('#slideDetail')).toContainText('complete');
+  await expect(page.frameLocator('#previewFrame').locator('#contact-popover-sample-alice')).toBeVisible();
+  await page.getByRole('button', { name: 'Next' }).click();
+  await expect(page.locator('#slideTitle')).toContainText('Contacts sample - Narrow');
+  await expect(page.locator('#previewFrame')).toHaveAttribute('width', '375');
+  await expect(page.locator('#slideDetail')).not.toContainText('failed');
+  await page.getByRole('button', { name: 'Next' }).click();
+  await expect(page.locator('#slideDetail')).toContainText('complete');
+  await expect(page.frameLocator('#previewFrame').locator('#contact-popover-sample-alice')).toBeVisible();
+  await page.getByRole('button', { name: 'Next' }).click();
+  await expect(page.locator('#slideTitle')).toContainText('Contacts empty sample - Wide');
+  await expect(page.frameLocator('#previewFrame').locator('#contacts-empty')).toBeVisible();
+  await page.getByRole('button', { name: 'Next' }).click();
+  await expect(page.locator('#slideTitle')).toContainText('Contacts empty sample - Narrow');
+  await expect(page.frameLocator('#previewFrame').locator('#contacts-empty')).toBeVisible();
 });
 
 test('task popover opens from feature name click', async ({ page }) => {
