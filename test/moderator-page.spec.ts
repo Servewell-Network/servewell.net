@@ -26,4 +26,14 @@ describe('Moderator Page', () => {
   it('keeps the legacy route as a redirect to the renamed Moderator Page', () => {
     expect(readFileSync('public/_redirects', 'utf8')).toContain('/list-to-moderate /moderator-page 301');
   });
+
+  it('uses the canonical route in navigation, notifications, and the preview', () => {
+    for (const file of ['public/moderate-verse-commentary.html', 'public/moderation-processed.html', 'public/js/moderation-item.js', 'src/index.ts', 'public/visual-test-preview.html']) {
+      const source = readFileSync(file, 'utf8');
+      expect(source, file).not.toContain('/list-to-moderate');
+      expect(source, file).toContain('/moderator-page');
+    }
+    const preview = readFileSync('public/visual-test-preview.html', 'utf8');
+    expect(preview).toContain('Suggestion: Moderator Page (Suggestions section)');
+  });
 });

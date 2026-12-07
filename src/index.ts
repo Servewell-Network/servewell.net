@@ -2778,7 +2778,7 @@ async function runNotificationSweep(env: AuthDbEnv): Promise<void> {
 			`<p><strong>${escapeHtml(row.suggestion_title)}</strong></p>`,
 			`<p>Category: ${escapeHtml(categories)}</p>`,
 			`<p>${escapeHtml(row.suggestion_description)}</p>`,
-			`<p><a href="https://servewell.net/list-to-moderate">Review suggestions</a></p>`,
+			`<p><a href="https://servewell.net/moderator-page">Review suggestions</a></p>`,
 			`<p>To manage your notification preferences: <a href="https://servewell.net/notification-settings">notification settings</a></p>`
 		].join('');
 

@@ -123,6 +123,56 @@ test('visual preview opens synthetic reference and editor states at both widths'
   expect(apiRequests).toEqual([]);
 });
 
+test('moderator queue and processed link follow the active color theme', async ({ page }) => {
+  await page.route('**/api/auth/me', route => route.fulfill({ json: { authenticated: true, roles: ['moderator'] } }));
+  await page.route('**/api/moderation/suggestions/queue', route => route.fulfill({ json: { items: [{ id: 'sample', title: 'Sample suggestion', description: 'Sample', createdAt: 1 }] } }));
+  await page.route('**/api/moderation/verse-commentary/queue', route => route.fulfill({ json: { items: [] } }));
+  for (const darkMode of [false, true]) {
+    await page.goto('/list-to-moderate');
+    await expect(page).toHaveURL(/\/moderator-page\/?$/);
+    await page.evaluate(dark => { document.documentElement.dataset.theme = dark ? 'dark' : 'light'; }, darkMode);
+    await expect(page.locator('.queue-card')).toBeVisible();
+    await expect(page.locator('#ambassador-invitation-form')).toBeVisible();
+    await expect(page.locator('#invitation-status')).toBeHidden();
+    const colors = await page.evaluate(() => {
+      const link = document.querySelector('a[href="/moderation-processed"]')!;
+      const status = document.querySelector('#suggestions-status')!;
+      const card = document.querySelector('.queue-card')!;
+      const input = document.querySelector('#ambassador-invitation-form input[type="email"]')!;
+      const sample = document.createElement('span');
+      sample.style.color = 'var(--fg)';
+      sample.style.backgroundColor = 'var(--bar)';
+      document.body.append(sample);
+      const foreground = getComputedStyle(sample).color;
+      const bar = getComputedStyle(sample).backgroundColor;
+      sample.style.backgroundColor = 'var(--panel)';
+      const panel = getComputedStyle(sample).backgroundColor;
+      sample.remove();
+      return {
+        link: getComputedStyle(link).color,
+        foreground,
+        background: getComputedStyle(status).backgroundColor,
+        bar,
+        card: getComputedStyle(card).backgroundColor,
+        cardText: getComputedStyle(card.querySelector('.queue-link')!).color,
+        input: getComputedStyle(input).backgroundColor,
+        inputText: getComputedStyle(input).color,
+        panel
+      };
+    });
+    expect(colors.link).toBe(colors.foreground);
+    expect(colors.background).toBe(colors.bar);
+    expect(colors.card).toBe(colors.panel);
+    expect(colors.cardText).toBe(colors.foreground);
+    expect(colors.input).toBe(colors.panel);
+    expect(colors.inputText).toBe(colors.foreground);
+    await page.locator('#suggestions-status').evaluate(element => { element.textContent = ''; });
+    await expect(page.locator('#suggestions-status')).toBeHidden();
+    await page.locator('#suggestions-status').evaluate(element => { element.textContent = 'Queue status'; });
+    await expect(page.locator('#suggestions-status')).toBeVisible();
+  }
+});
+
 test('task popover opens from feature name click', async ({ page }) => {
   await page.goto('/features');
   const firstTask = page.locator('.task-name').first();

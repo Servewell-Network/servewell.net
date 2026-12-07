@@ -122,7 +122,7 @@
         throw new Error(data.error || 'Could not publish moderation item');
       }
       window.dispatchEvent(new CustomEvent('servewell-moderation-queue-changed'));
-      window.location.href = '/list-to-moderate';
+      window.location.href = '/moderator-page';
     } catch (error) {
       setStatus(error instanceof Error ? error.message : 'Could not publish moderation item');
     } finally {
@@ -151,7 +151,7 @@
       const data = await response.json();
       if (!response.ok) throw new Error(data.error || 'Could not reject moderation item');
       window.dispatchEvent(new CustomEvent('servewell-moderation-queue-changed'));
-      window.location.href = '/list-to-moderate';
+      window.location.href = '/moderator-page';
     } catch (error) {
       setStatus(error instanceof Error ? error.message : 'Could not reject moderation item');
     } finally {
