@@ -87,3 +87,45 @@ test('preserves a draft across duplicate tabs and lease loss', async ({ context,
   await page.getByRole('button', { name: 'Save groups' }).click();
   await expect.poll(() => groupsPayload).toMatchObject({ baseRevision: 1, leaseId: expect.any(String), tabId: expect.any(String), groupNames: ['Choir'] });
 });
+
+test('edits partially known birthdates without changing unknown components', async ({ page }) => {
+  const contact = { id: 'alice', uniqueName: 'Alice', casualName: '', birthdate: '1800-??-??', otherNotes: '', revision: 0, groupIds: [], friendIds: [] };
+  const payloads: Record<string, unknown>[] = [];
+  await page.route('**/my/contacts/', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(true) }));
+  await page.route('**/api/my/contacts**', async route => {
+    const request = route.request();
+    const url = new URL(request.url());
+    if (url.pathname === '/api/my/contacts' && request.method() === 'GET') {
+      await route.fulfill({ json: { id: 'list', listRevision: 1, contacts: [contact], groups: [] } });
+    } else if (url.pathname.endsWith('/reservation')) {
+      await route.fulfill({ json: { leaseId: 'lease', revision: 0, leaseUntil: Date.now() + 300000 } });
+    } else if (request.method() === 'POST' && url.pathname.endsWith('/contact')) {
+      payloads.push(request.postDataJSON() as Record<string, unknown>);
+      await route.fulfill({ status: 201, json: { id: 'created' } });
+    } else if (request.method() === 'PUT' && url.pathname.endsWith('/contact/alice')) {
+      payloads.push(request.postDataJSON() as Record<string, unknown>);
+      await route.fulfill({ json: contact });
+    } else {
+      await route.fulfill({ status: 404, json: {} });
+    }
+  });
+  await page.goto('/my/contacts/');
+  const createForm = page.locator('#contact-create-form');
+  await expect(createForm.getByLabel('Year')).toHaveValue('');
+  await expect(createForm.getByLabel('Month').locator('option:checked')).toHaveText('Unknown');
+  await createForm.getByLabel('Unique Name').fill('Bob');
+  await createForm.getByLabel('Year').selectOption('1990');
+  await createForm.getByRole('button', { name: 'Add contact' }).click();
+  await expect.poll(() => payloads[0]).toMatchObject({ fields: { 'contact.birthdate': '1990-??-??' } });
+  await page.getByRole('button', { name: 'Alice', exact: true }).click();
+  await expect(page.getByText('Birthdate: 1800')).toBeVisible();
+  await page.getByRole('button', { name: 'Edit contact' }).click();
+  const editor = page.locator('#contact-alice form').filter({ has: page.getByRole('button', { name: 'Save changes' }) });
+  await expect(editor.getByLabel('Year')).toHaveValue('1800');
+  await expect(editor.getByLabel('Month')).toHaveValue('');
+  await editor.getByLabel('Year').selectOption('');
+  await editor.getByLabel('Month').selectOption('02');
+  await editor.getByLabel('Day').selectOption('29');
+  await editor.getByRole('button', { name: 'Save changes' }).click();
+  await expect.poll(() => payloads[1]).toMatchObject({ fields: { 'contact.birthdate': '????-02-29' } });
+});

@@ -39,7 +39,7 @@ The initial catalog can describe the following candidates. A catalog entry must 
 | `Text Line` | Single-line plain text; reject embedded line breaks. |
 | `Text Multiline` | Plain text allowing line breaks, preserved on save and display. |
 | `Unique Text` | Single-line text unique within the owning data set for that field, using the agreed trim/NFC/case-fold comparison policy. Uniqueness does not itself imply that a field is required. |
-| `Date > YYYY-MM-DD` | A calendar date with the indicated representation; validate real dates, not just their text shape. |
+| `Date > YYYY-MM-DD` | A calendar date whose unknown components use question marks, such as `1990-??-??` or `????-04-??`; validate known components. |
 | `Decimal Number` | A decimal value; precision and permitted bounds need an explicit contract. |
 | `Y/N` | A boolean value; whether an unset value is allowed is a separate field constraint. |
 | `Link` | A URL/reference; only permitted schemes may become clickable links. |
@@ -112,7 +112,7 @@ The following JSON is a review proposal for the v1 serialization contract, not a
 		{ "fieldId": "contact.unique-name", "label": "Unique Name", "order": 10, "required": true, "type": { "kind": "uniqueText", "normalization": "unicode-nfc-casefold-v1" } },
 		{ "fieldId": "contact.casual-name", "label": "Casual Name", "order": 20, "required": false, "type": { "kind": "textLine" } },
 		{ "fieldId": "contact.friends", "label": "Friends", "order": 30, "required": false, "type": { "kind": "list", "items": { "kind": "formField", "dataSet": "owner.contacts", "fieldId": "contact.unique-name" } } },
-		{ "fieldId": "contact.birthdate", "label": "Birthdate", "order": 40, "required": false, "type": { "kind": "date", "format": "YYYY-MM-DD" } },
+		{ "fieldId": "contact.birthdate", "label": "Birthdate", "order": 40, "required": false, "type": { "kind": "date", "format": "YYYY-MM-DD", "unknownComponent": "?" } },
 		{ "fieldId": "contact.groups", "label": "Groups", "order": 50, "required": false, "type": { "kind": "list", "items": { "kind": "formField", "dataSet": "owner.contact-groups", "fieldId": "contact-group.name" } } },
 		{ "fieldId": "contact.other-notes", "label": "Other Notes", "order": 60, "required": false, "type": { "kind": "textMultiline" } }
 	]
@@ -143,7 +143,7 @@ Field IDs use a dotted namespace and kebab-case names (for example, `contact.uni
 | `contact.unique-name` | `contacts.unique_name` and its normalized comparison key; enforce uniqueness within the owner list. |
 | `contact.casual-name` | `contacts.casual_name`; validate as optional single-line text. |
 | `contact.friends` | Read/write `contact_friends` through the symmetric-pair operation; validate that both contact IDs belong to the owner's list and reject self-links. |
-| `contact.birthdate` | `contacts.birthdate`; validate a real calendar date in `YYYY-MM-DD` form or accept absence. |
+| `contact.birthdate` | `contacts.birthdate`; validate a calendar date in `YYYY-MM-DD` form, with unknown components as `????` or `??`, or accept absence. |
 | `contact.groups` | Read/write `contact_group_members` through group membership operations; validate group IDs against the owner's list. Resolve names for display and autocomplete from `contact_groups`. |
 | `contact.other-notes` | `contacts.other_notes` plus the Other Notes reference validation/index operation; preserve multiline text and enforce its length limit. |
 | `contact-group.name` | `contact_groups.group_name` and its normalized comparison key; enforce uniqueness within the owner's list. |

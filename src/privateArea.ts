@@ -322,8 +322,10 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
   function addBirthdateSelectors(parent, initialValue, namePrefix = '') {
     const [initialYear = '', initialMonth = '', initialDay = ''] = (initialValue || '').split('-');
     const fields = {};
+    const years = Array.from({ length: 130 }, (_, index) => String(new Date().getFullYear() - index));
+    if (/^[0-9]{4}$/.test(initialYear) && !years.includes(initialYear)) years.push(initialYear);
     const choices = [
-      ['Year', 'year', Array.from({ length: 130 }, (_, index) => String(new Date().getFullYear() - index))],
+      ['Year', 'year', years],
       ['Month', 'month', ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'].map((_, index) => String(index + 1).padStart(2, '0'))],
       ['Day', 'day', Array.from({ length: 31 }, (_, index) => String(index + 1).padStart(2, '0'))]
     ];
@@ -331,7 +333,7 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
     for (const [labelText, name, values] of choices) {
       const label = document.createElement('label'); label.append(document.createTextNode(labelText));
       const select = document.createElement('select'); select.name = namePrefix + name; select.setAttribute('aria-label', labelText);
-      select.append(new Option(labelText, ''));
+      select.append(new Option('Unknown', ''));
       for (const value of values) {
         const option = new Option(name === 'month' ? new Date(2000, Number(value) - 1, 1).toLocaleString(undefined, { month: 'long' }) : value, value);
         option.selected = value === ({ year: initialYear, month: initialMonth, day: initialDay })[name];
@@ -345,8 +347,15 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
   function readBirthdate(fields) {
     const values = [fields.year.value, fields.month.value, fields.day.value];
     if (values.every(value => !value)) return '';
-    if (values.some(value => !value)) return null;
-    return values.join('-');
+    return [values[0] || '????', values[1] || '??', values[2] || '??'].join('-');
+  }
+  function formatBirthdate(value) {
+    const [year, month, day] = value.split('-');
+    const parts = [];
+    if (month !== '??') parts.push(new Date(2000, Number(month) - 1, 1).toLocaleString(undefined, { month: 'long' }));
+    if (day !== '??') parts.push(String(Number(day)));
+    if (year !== '????') parts.push(year);
+    return parts.join(' ');
   }
   function renderPopoverNotes(parent, contact) {
     const notes = popoverNotes[contact.id] || [];
@@ -853,9 +862,7 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
       footer.className = 'contact-secondary-fields';
       if (contact.casualName) footer.append(makeText('p', 'Casual Name: ' + contact.casualName));
       if (contact.birthdate) {
-        const [year, month, day] = contact.birthdate.split('-');
-        const monthName = new Date(Number(year), Number(month) - 1, 1).toLocaleString(undefined, { month: 'long' });
-        footer.append(makeText('p', 'Birthdate: ' + monthName + ' ' + Number(day) + ', ' + year));
+        footer.append(makeText('p', 'Birthdate: ' + formatBirthdate(contact.birthdate)));
       }
       if (footer.children.length) body.append(footer);
       popover.append(body);
@@ -882,7 +889,6 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
     message.textContent = '';
     const formData = new FormData(createForm);
     const birthdate = readBirthdate(createBirthdateFields);
-    if (birthdate === null) { message.textContent = 'Choose year, month, and day for Birthdate, or leave all three blank.'; submit.disabled = false; return; }
     const fields = { 'contact.unique-name': formData.get('uniqueName') };
     for (const [name, fieldId] of [['casualName', 'contact.casual-name'], ['otherNotes', 'contact.other-notes']]) {
       const value = formData.get(name);
@@ -1166,7 +1172,7 @@ ${canEdit ? `<form id="group-create-form"><label>New group <input name="groupNam
 </script></body></html>`;
 }
 
-type FieldType = { kind: string; format?: string; items?: FieldType };
+type FieldType = { kind: string; format?: string; unknownComponent?: string; items?: FieldType };
 type SchemaField = { fieldId: string; label: string; required: boolean; type: FieldType };
 
 function escapeText(value: string): string {
@@ -1178,7 +1184,7 @@ function describeType(type: FieldType): string {
     case 'uniqueText': return 'Unique Text';
     case 'textLine': return 'Text Line';
     case 'textMultiline': return 'Text Multiline';
-    case 'date': return `Date > ${type.format || ''}`;
+    case 'date': return `Date > ${type.format || ''}${type.unknownComponent === '?' ? ' (unknown components: ?)' : ''}`;
     case 'formField': return 'Form Field';
     case 'list': return type.items ? `List > ${describeType(type.items)}` : 'List';
     default: return type.kind;

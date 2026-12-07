@@ -85,6 +85,7 @@ describe('servewell worker', () => {
 		const html = await template.text();
 		expect(html).toContain('Unique Name');
 		expect(html).toContain('Other Notes');
+		expect(html).toContain('unknown components: ?');
 		expect((await workerFetch('/form-templates/contact/v2')).status).toBe(404);
 	});
 
@@ -196,6 +197,29 @@ describe('servewell worker', () => {
 		expect(await duplicate.json()).toMatchObject({ error: { code: 'VALIDATION_FAILED' }, fieldErrors: { 'contact.unique-name': expect.any(String) } });
 		expect((await create(other.cookie, { 'contact.unique-name': 'Intruder' })).status).toBe(404);
 		expect((await create(owner.cookie, { 'contact.unique-name': 'Eve' }, 1, 'https://evil.example')).status).toBe(403);
+	});
+
+	it('preserves partially known birthdates through create, edit, import, and export', async () => {
+		const owner = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		await initializeContactsList(env.AUTH_DB, ownerId);
+		const headers = { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' };
+		const created = await workerFetch('/api/my/contacts/contact', { method: 'POST', headers, body: JSON.stringify({ baseRevision: 0, fields: { 'contact.unique-name': 'Alice', 'contact.birthdate': '1990-??-??' } }) });
+		expect(created.status).toBe(201);
+		const contact = await created.json() as { id: string; birthdate: string };
+		expect(contact.birthdate).toBe('1990-??-??');
+		const reservation = await workerFetch(`/api/my/contacts/contact/${contact.id}/reservation`, { method: 'POST', headers, body: JSON.stringify({ tabId: 'date-test' }) });
+		const lease = await reservation.json() as { leaseId: string };
+		const updated = await workerFetch(`/api/my/contacts/contact/${contact.id}`, { method: 'PUT', headers, body: JSON.stringify({ baseRevision: 0, leaseId: lease.leaseId, tabId: 'date-test', fields: { 'contact.unique-name': 'Alice', 'contact.birthdate': '????-02-29' } }) });
+		expect(updated.status).toBe(200);
+		expect(await updated.json()).toMatchObject({ birthdate: '????-02-29' });
+		const imported = await workerFetch('/api/my/contacts/import', { method: 'POST', headers, body: JSON.stringify({ baseRevision: 2, csv: 'Unique Name,Birthdate\nBob,????-04-??', confirm: true }) });
+		expect(imported.status).toBe(200);
+		const snapshot = await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } });
+		expect(await snapshot.json()).toMatchObject({ contacts: [{ uniqueName: 'Alice', birthdate: '????-02-29' }, { uniqueName: 'Bob', birthdate: '????-04-??' }] });
+		const exported = await workerFetch('/api/my/contacts/export.csv', { headers: { cookie: owner.cookie } });
+		expect(await exported.text()).toContain('????-04-??');
 	});
 
 	it('creates and links a name-only Friend atomically and exposes the symmetric relationship', async () => {

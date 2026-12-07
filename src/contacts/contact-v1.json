@@ -6,7 +6,7 @@
     { "fieldId": "contact.unique-name", "label": "Unique Name", "order": 10, "required": true, "type": { "kind": "uniqueText", "normalization": "unicode-nfc-casefold-v1" } },
     { "fieldId": "contact.casual-name", "label": "Casual Name", "order": 20, "required": false, "type": { "kind": "textLine" } },
     { "fieldId": "contact.friends", "label": "Friends", "order": 30, "required": false, "type": { "kind": "list", "items": { "kind": "formField", "dataSet": "owner.contacts", "fieldId": "contact.unique-name" } } },
-    { "fieldId": "contact.birthdate", "label": "Birthdate", "order": 40, "required": false, "type": { "kind": "date", "format": "YYYY-MM-DD" } },
+    { "fieldId": "contact.birthdate", "label": "Birthdate", "order": 40, "required": false, "type": { "kind": "date", "format": "YYYY-MM-DD", "unknownComponent": "?" } },
     { "fieldId": "contact.groups", "label": "Groups", "order": 50, "required": false, "type": { "kind": "list", "items": { "kind": "formField", "dataSet": "owner.contact-groups", "fieldId": "contact-group.name" } } },
     { "fieldId": "contact.other-notes", "label": "Other Notes", "order": 60, "required": false, "type": { "kind": "textMultiline" } }
   ]

@@ -29,6 +29,25 @@ describe('Contact field validation', () => {
     expect(result.values).toEqual(values);
   });
 
+  it('accepts known date components without inventing unknown ones', () => {
+    for (const date of ['1990-??-??', '????-04-??', '????-02-29', '2024-??-31', '????-??-15', '2024-02-??']) {
+      const result = validateContactFields(template, { 'contact.unique-name': 'Name', 'contact.birthdate': date });
+      expect(result.fieldErrors, date).toEqual({});
+      expect(result.values['contact.birthdate']).toBe(date);
+    }
+    for (const date of ['????-??-??', '????-02-30', '2023-02-29', '0000-??-??', '????-13-??', '????-??-32', '2024-02-?']) {
+      expect(validateContactFields(template, { 'contact.unique-name': 'Name', 'contact.birthdate': date }).fieldErrors, date).toHaveProperty('contact.birthdate');
+    }
+  });
+
+  it('accepts the earlier pre-release v1 schema for existing local test lists', () => {
+    const legacy = structuredClone(template);
+    const dateField = legacy.fields.find(field => field.fieldId === 'contact.birthdate');
+    if (!dateField) throw new Error('Missing Birthdate field');
+    delete (dateField.type as { unknownComponent?: string }).unknownComponent;
+    expect(validateContactFields(legacy, { 'contact.unique-name': 'Name', 'contact.birthdate': '1990-??-??' }).fieldErrors).toEqual({});
+  });
+
   it('enforces code-point limits and relationship list shapes', () => {
     const result = validateContactFields(template, {
       'contact.unique-name': '\u{1f600}'.repeat(201),

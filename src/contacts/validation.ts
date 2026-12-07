@@ -5,20 +5,26 @@ type ContactTemplate = NonNullable<ReturnType<typeof getFormTemplate>>;
 type FieldValue = string | string[] | null;
 
 function isCalendarDate(value: string): boolean {
-	const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(value);
+	const match = /^(\d{4}|\?{4})-(\d{2}|\?{2})-(\d{2}|\?{2})$/.exec(value);
 	if (!match) return false;
-	const year = Number(match[1]);
-	const month = Number(match[2]);
-	const day = Number(match[3]);
-	if (year < 1 || month < 1 || month > 12 || day < 1) return false;
-	const leap = year % 4 === 0 && (year % 100 !== 0 || year % 400 === 0);
+	const year = match[1] === '????' ? null : Number(match[1]);
+	const month = match[2] === '??' ? null : Number(match[2]);
+	const day = match[3] === '??' ? null : Number(match[3]);
+	if (year === null && month === null && day === null) return false;
+	if ((year !== null && year < 1) || (month !== null && (month < 1 || month > 12)) || (day !== null && (day < 1 || day > 31))) return false;
+	if (month === null || day === null) return true;
+	const leap = year === null || (year % 4 === 0 && (year % 100 !== 0 || year % 400 === 0));
 	const days = [31, leap ? 29 : 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
 	return day <= days[month - 1];
 }
 
 export function validateContactFields(template: ContactTemplate, input: Record<string, unknown>) {
 	const canonical = getFormTemplate('contact', 1);
-	if (!canonical || JSON.stringify(template) !== JSON.stringify(canonical)) throw new Error('Unsupported Contact schema');
+	if (!canonical) throw new Error('Unsupported Contact schema');
+	const legacy = structuredClone(canonical);
+	const legacyDate = legacy.fields.find(field => field.fieldId === 'contact.birthdate');
+	if (legacyDate) delete (legacyDate.type as { unknownComponent?: string }).unknownComponent;
+	if (JSON.stringify(template) !== JSON.stringify(canonical) && JSON.stringify(template) !== JSON.stringify(legacy)) throw new Error('Unsupported Contact schema');
 	const fieldErrors: Record<string, string> = Object.create(null);
 	const values: Record<string, FieldValue> = {};
 	const knownFields = new Set(template.fields.map(field => field.fieldId));
