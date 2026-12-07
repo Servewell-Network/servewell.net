@@ -515,7 +515,13 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
       popover.append(close, makeText('h2', contact.uniqueName));
       const body = document.createElement('div');
       body.className = 'contact-body';
-      if (contact.otherNotes) appendContactNote(body, contact.otherNotes, contacts);
+      const readOnlyFields = [];
+      if (contact.otherNotes) {
+        const notesDisplay = document.createElement('div');
+        appendContactNote(notesDisplay, contact.otherNotes, contacts);
+        readOnlyFields.push(notesDisplay);
+        body.append(notesDisplay);
+      }
       renderPopoverNotes(body, contact);
       const groupNames = contact.groupIds.map(id => groups.get(id)).filter(Boolean);
       if (contact.friendIds.length) {
@@ -531,9 +537,14 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
           friendButton.addEventListener('click', () => openContactPopover(friendId));
           friends.append(friendButton);
         });
+        readOnlyFields.push(friends);
         body.append(friends);
       }
-      if (groupNames.length) body.append(makeText('p', 'Groups: ' + groupNames.join(', ')));
+      if (groupNames.length) {
+        const groupsDisplay = makeText('p', 'Groups: ' + groupNames.join(', '));
+        readOnlyFields.push(groupsDisplay);
+        body.append(groupsDisplay);
+      }
       if (canEdit || sampleEditor) {
         if (canEdit) {
         const friendSelectForm = document.createElement('form');
@@ -735,6 +746,8 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
           editButton.disabled = true;
           try {
             await acquireLease();
+            for (const field of readOnlyFields) field.hidden = true;
+            editButton.hidden = true;
             editForm.hidden = false;
             activeEditor = {
               renew: renewLease,
@@ -860,6 +873,7 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
       }
       const footer = document.createElement('div');
       footer.className = 'contact-secondary-fields';
+      readOnlyFields.push(footer);
       if (contact.casualName) footer.append(makeText('p', 'Casual Name: ' + contact.casualName));
       if (contact.birthdate) {
         footer.append(makeText('p', 'Birthdate: ' + formatBirthdate(contact.birthdate)));

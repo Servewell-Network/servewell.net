@@ -88,6 +88,42 @@ test('preserves a draft across duplicate tabs and lease loss', async ({ context,
   await expect.poll(() => groupsPayload).toMatchObject({ baseRevision: 1, leaseId: expect.any(String), tabId: expect.any(String), groupNames: ['Choir'] });
 });
 
+test('shows editable fields instead of duplicate read-only values while editing', async ({ page }) => {
+  const contact = { id: 'alice', uniqueName: 'Alice', casualName: 'Al', birthdate: '1990-04-15', otherNotes: 'Contact details', revision: 0, groupIds: ['choir'], friendIds: ['bob'] };
+  const friend = { id: 'bob', uniqueName: 'Bob', casualName: '', birthdate: null, otherNotes: '', revision: 0, groupIds: [], friendIds: ['alice'] };
+  const notes = { byTarget: { alice: [{ id: 'note', body: 'Separate popover note', isPrivate: false, createdAt: 1, updatedAt: 1 }] } };
+  await page.route('**/my/contacts/', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(true, notes) }));
+  await page.route('**/api/my/contacts**', async route => {
+    const request = route.request();
+    if (new URL(request.url()).pathname === '/api/my/contacts') {
+      await route.fulfill({ json: { id: 'list', listRevision: 1, contacts: [contact, friend], groups: [{ id: 'choir', groupName: 'Choir' }] } });
+    } else if (request.url().endsWith('/reservation')) {
+      await route.fulfill({ json: { leaseId: 'lease', revision: 0, leaseUntil: Date.now() + 300000 } });
+    } else {
+      await route.fulfill({ status: 404, json: {} });
+    }
+  });
+  await page.goto('/my/contacts/');
+  await page.getByRole('button', { name: 'Alice', exact: true }).click();
+  const popover = page.locator('#contact-popover-alice');
+  await expect(popover.getByText('Contact details')).toBeVisible();
+  await expect(popover.getByText('Casual Name: Al')).toBeVisible();
+  await expect(popover.getByText('Birthdate: April 15 1990')).toBeVisible();
+  await expect(popover.getByText('Groups: Choir')).toBeVisible();
+  await popover.getByRole('button', { name: 'Edit contact' }).click();
+  await expect(popover.getByLabel('Unique Name')).toHaveValue('Alice');
+  await expect(popover.getByText('Contact details', { exact: true })).toBeHidden();
+  await expect(popover.getByText('Casual Name: Al')).toBeHidden();
+  await expect(popover.getByText('Birthdate: April 15 1990')).toBeHidden();
+  await expect(popover.getByText('Groups: Choir')).toBeHidden();
+  await expect(popover.getByText('Separate popover note')).toBeVisible();
+  await popover.getByRole('button', { name: 'Cancel' }).click();
+  await page.getByRole('button', { name: 'Alice', exact: true }).click();
+  await expect(popover.getByText('Contact details')).toBeVisible();
+  await expect(popover.getByText('Casual Name: Al')).toBeVisible();
+  await expect(popover.getByRole('button', { name: 'Edit contact' })).toBeVisible();
+});
+
 test('edits partially known birthdates without changing unknown components', async ({ page }) => {
   const contact = { id: 'alice', uniqueName: 'Alice', casualName: '', birthdate: '1800-??-??', otherNotes: '', revision: 0, groupIds: [], friendIds: [] };
   const payloads: Record<string, unknown>[] = [];
