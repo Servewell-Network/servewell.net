@@ -43,6 +43,16 @@ identified during the local review on 2026-12-04.
   This used only the relevant auth table, not a full production-schema copy;
   the elapsed command time included the confirmation wait, so actual restore
   duration was not measured. The temporary export is not a production backup.
+- A second rehearsal imported the production schema only, with no production
+  records, into that database. Before migration, all ten application table
+  names and nine named index names matched production; the synthetic user was
+  retained. A fresh synthetic pre-migration SQL export and Time Travel bookmark
+  were captured. The Contacts migration applied all 18 statements; the expected
+  tables and user were present and `PRAGMA foreign_key_check` was clear. After
+  restoring to the new bookmark, the original application table and index names
+  and synthetic user were present, Contacts tables were absent, and the foreign
+  key check was clear. Restore duration was not reliably measured. This checks
+  schema compatibility and synthetic data, not a copy of production records.
 
 ## Before release
 
@@ -60,8 +70,7 @@ identified during the local review on 2026-12-04.
   Review all states at both viewport sizes before approving deployment.
 - Measure representative snapshot transfer/rendering, note-block parse time and
   D1 rows read/written; verify indexes for the specified access patterns.
-- Test the migration against an isolated copy of the complete production schema,
-  and measure and record the recovery duration. Before production migration,
+- Measure and record the recovery duration in a non-production rehearsal. Before production migration,
   separately export and secure a production backup and capture its Time Travel
   bookmark. Do not copy production personal data into the rehearsal database
   without an approved handling plan.
