@@ -2,20 +2,43 @@
 
 Status: not ready for production deployment. The Contacts MVP release requirements
 are in [contacts-mvp.md](contacts-mvp.md); this checklist records the remaining work
-identified during the local review on 2026-12-04.
+identified during the local review on 2026-12-04, with unified-notes behavior
+updated from the current implementation. Historical test results below are not
+evidence that the latest changes have been rerun.
 
 ## Verified locally
 
+- The existing-contact editor displays legacy Other Notes and individual notes
+  together as separate textareas with `Private` checkboxes, removal, and `Add
+  new note`. Saving sends changes to the author's notes with the
+  contact fields under the per-contact lease and revision. A nonempty legacy
+  value starts as a non-private row and is cleared from the legacy field on a
+  successful save; its submitted row becomes an individual note unless removed.
+  The create/API and CSV import paths can still write legacy Other Notes. No
+  database migration for this conversion has been deployed.
+- Individual notes allow up to 20,000 Unicode code points each, subject to the
+  complete request's byte limit. Reference tokens are validated and indexed
+  across legacy Other Notes and individual notes. Private notes appear together
+  under one initially collapsed `Private notes` disclosure and remain searchable
+  by their author. Sharing is not implemented: before it ships, enforce and test
+  author-only access to private notes even for authorized contact viewers.
+- Standalone note APIs remain available; their writes use the list revision,
+  reject an active contact lease, and advance the contact revision. They are
+  distinct from the unified editor's lease-protected contact save.
 - Owner CSV export includes active and trashed contacts, saved Trash group and
   Friend relationships, and private popover notes. Export remains available
   after Ambassador access is removed; signed-out and ownerless requests are
   denied. Formula-like cells are prefixed with an apostrophe to reduce spreadsheet
   formula injection; this changes the exported text and is not guaranteed to be
   safe in every spreadsheet application.
-- CSV export is not a restore format: the importer rejects the Status, Friends,
-  and Popover Notes columns and cannot restore Trash, relationships, note privacy,
-  or stable IDs. Do not treat it as a lossless backup or strip apostrophes from
-  imported values automatically. Database recovery remains a separate gate.
+- CSV export retains separate `Other Notes` and `Popover Notes` columns. It joins
+  individual note bodies with newlines without privacy flags or unambiguous note
+  boundaries, so lazy conversion can change which column contains the text. It
+  is not a restore format: the importer rejects the Status, Friends, and Popover
+  Notes columns and cannot restore Trash, relationships, note privacy, note
+  boundaries, or stable IDs. Do not treat it as a lossless backup or strip
+  apostrophes from imported values automatically. Database recovery remains a
+  separate gate.
 - Owner-scoped reservations support acquire, heartbeat, expiry and release.
   Contact-field and group-membership saves check the lease and contact revision
   atomically; simultaneous saves and rejected group changes are covered locally.
@@ -57,6 +80,11 @@ identified during the local review on 2026-12-04.
 
 ## Before release
 
+- Rerun focused unified-notes tests for full replacement, legacy conversion,
+  Unicode code-point limits, references across notes, lease/revision conflicts,
+  private disclosure/search, authorization, and CSV limitations. Verify the
+  full-request byte limit with multiple large notes. Do not deploy sharing until
+  private notes are enforced author-only for all shared access paths.
 - Verify CSV handling in supported spreadsheet applications and all former-Ambassador
   read/export/delete behavior; document account deletion, backup expiry and
   exceptional privacy erasure policies.

@@ -4489,6 +4489,21 @@ ${bodyText}` : prefix : bodyText;
   var contactsSnapshot = null;
   var contactsNotes = {};
   var contactsLoadPromise = null;
+  var contactsGeneration = 0;
+  var contactsAuthenticated = null;
+  var contactsAuthKey = null;
+  function normalizeContactsNotes(value) {
+    if (!value || typeof value !== "object" || Array.isArray(value)) return {};
+    const record = value;
+    const wrapped = record.byTarget;
+    const targets = wrapped && typeof wrapped === "object" && !Array.isArray(wrapped) ? wrapped : record;
+    const notes = /* @__PURE__ */ Object.create(null);
+    for (const [target, entries] of Object.entries(targets)) {
+      if (!Array.isArray(entries)) continue;
+      notes[target] = entries.filter((entry) => entry && typeof entry.body === "string");
+    }
+    return notes;
+  }
   var BOOK_DISPLAY = {
     Gen: "Genesis",
     Exo: "Exodus",
@@ -4987,12 +5002,34 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     }));
     window.addEventListener("servewell-contacts-snapshot", (event) => {
       const detail = event.detail;
-      if (!detail?.snapshot || !Array.isArray(detail.snapshot.contacts)) return;
+      if (contactsAuthenticated === false && !document.getElementById("contact-sample-snapshot")) return;
+      if (!detail?.snapshot || !Array.isArray(detail.snapshot.contacts) || !Array.isArray(detail.snapshot.groups)) return;
+      contactsGeneration++;
       contactsSnapshot = detail.snapshot;
-      contactsNotes = detail.notes?.byTarget || {};
+      contactsNotes = normalizeContactsNotes(detail.notes);
       contactsLoadPromise = Promise.resolve(true);
       populateContactsGroupFilter();
       if (activeScope === "contacts") void handleInput(document.getElementById(INPUT_ID)?.value || "");
+    });
+    window.addEventListener("servewell-auth-changed", (event) => {
+      const detail = event.detail;
+      const authenticated = Boolean(detail?.authenticated);
+      const authKey = JSON.stringify([authenticated, detail?.userId || detail?.email || "", Array.isArray(detail?.roles) ? [...detail.roles].sort() : []]);
+      const initial = contactsAuthenticated === null;
+      if (!initial && authKey === contactsAuthKey) return;
+      contactsAuthenticated = authenticated;
+      contactsAuthKey = authKey;
+      if (initial && (authenticated || document.getElementById("contact-sample-snapshot"))) return;
+      contactsGeneration++;
+      contactsSnapshot = null;
+      contactsNotes = {};
+      contactsLoadPromise = null;
+      document.getElementById("ws-contacts-group-options")?.replaceChildren();
+      if (activeScope === "contacts") {
+        activeSearchId++;
+        clearDisplay();
+        if (!authenticated) setStatus("Sign in to search Contacts.");
+      }
     });
     for (const id of [TOPBAR_BTN_ID, BOTTOMBAR_BTN_ID]) {
       document.getElementById(id)?.setAttribute("popovertarget", POPOVER_ID2);
@@ -5081,30 +5118,48 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
   async function ensureContactsSnapshot() {
     if (contactsSnapshot) return true;
     if (contactsLoadPromise) return contactsLoadPromise;
+    if (contactsAuthenticated === false && !document.getElementById("contact-sample-snapshot")) {
+      setStatus("Sign in to search Contacts.");
+      return false;
+    }
+    const generation = contactsGeneration;
     contactsLoadPromise = (async () => {
       setStatus("Loading Contacts\u2026");
       try {
         const response = await fetch("/api/my/contacts", { headers: { Accept: "application/json" } });
+        if (generation !== contactsGeneration) return false;
         if (response.status === 401) {
           setStatus("Sign in to search Contacts.");
           return false;
         }
-        if (response.status === 404) {
+        if (response.status === 403 || response.status === 404) {
           setStatus("Contacts search is not available for this account. Visit My pages to request access.");
           return false;
         }
         if (!response.ok) throw new Error("Could not load Contacts.");
-        contactsSnapshot = await response.json();
+        const snapshot = await response.json();
+        if (generation !== contactsGeneration) return false;
         const notesResponse = await fetch("/api/my/contacts/notes", { headers: { Accept: "application/json" } });
-        if (notesResponse.ok) contactsNotes = (await notesResponse.json()).byTarget || {};
+        if (generation !== contactsGeneration) return false;
+        if (notesResponse.status === 401 || notesResponse.status === 403) {
+          setStatus(notesResponse.status === 401 ? "Sign in to search Contacts." : "Contacts search is not available for this account. Visit My pages to request access.");
+          return false;
+        }
+        const notes = notesResponse.ok ? normalizeContactsNotes(await notesResponse.json()) : {};
+        if (generation !== contactsGeneration) return false;
+        contactsSnapshot = snapshot;
+        contactsNotes = notes;
         populateContactsGroupFilter();
         setStatus("");
         return true;
       } catch {
+        if (generation !== contactsGeneration) return false;
         contactsSnapshot = null;
-        contactsLoadPromise = null;
+        contactsNotes = {};
         setStatus("Could not load Contacts.");
         return false;
+      } finally {
+        if (generation === contactsGeneration) contactsLoadPromise = null;
       }
     })();
     return contactsLoadPromise;

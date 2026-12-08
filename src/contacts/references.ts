@@ -41,16 +41,27 @@ export function parseContactReferenceIds(text: string): string[] {
 	return [...found];
 }
 
+export async function ownedContactReferenceIds(database: D1Database, ownerId: string, listId: string, ids: string[]): Promise<string[]> {
+	const owned = new Set<string>();
+	for (let offset = 0; offset < ids.length; offset += 48) {
+		const chunk = ids.slice(offset, offset + 48);
+		const placeholders = chunk.map(() => '?').join(',');
+		const result = await database.prepare(`SELECT contacts.id AS id FROM contacts
+			JOIN contact_lists AS lists ON lists.id = contacts.list_id
+			WHERE lists.owner_user_id = ? AND lists.id = ? AND contacts.id IN (${placeholders})
+			AND (contacts.deleted_at IS NULL OR EXISTS (SELECT 1 FROM contact_trash WHERE contact_trash.list_id = contacts.list_id AND contact_trash.contact_id = contacts.id))
+			UNION SELECT retired.contact_id AS id FROM contact_retired_ids AS retired
+			JOIN contact_lists AS lists ON lists.id = retired.list_id
+			WHERE lists.owner_user_id = ? AND lists.id = ? AND retired.contact_id IN (${placeholders})`)
+			.bind(ownerId, listId, ...chunk, ownerId, listId, ...chunk).all<{ id: string }>();
+		for (const row of result.results) owned.add(row.id);
+	}
+	return ids.filter(id => owned.has(id));
+}
+
 export async function validateOwnedContactReferenceIds(database: D1Database, ownerId: string, listId: string, notes: string): Promise<string[] | null> {
 	const ids = parseContactReferenceIds(notes);
 	if (ids.length > 100) return null;
-	if (!ids.length) return [];
-	const placeholders = ids.map(() => '?').join(',');
-	const result = await database.prepare(`SELECT
-		(SELECT COUNT(DISTINCT contacts.id) FROM contacts WHERE contacts.list_id = lists.id AND contacts.deleted_at IS NULL AND contacts.id IN (${placeholders})) +
-		(SELECT COUNT(DISTINCT contacts.id) FROM contacts JOIN contact_trash ON contact_trash.list_id = contacts.list_id AND contact_trash.contact_id = contacts.id WHERE contacts.list_id = lists.id AND contacts.id IN (${placeholders})) +
-		(SELECT COUNT(DISTINCT contact_retired_ids.contact_id) FROM contact_retired_ids WHERE contact_retired_ids.list_id = lists.id AND contact_retired_ids.contact_id IN (${placeholders})) AS count
-		FROM contact_lists AS lists WHERE lists.owner_user_id = ? AND lists.id = ?`)
-		.bind(...ids, ...ids, ...ids, ownerId, listId).first<{ count: number }>();
-	return result?.count === ids.length ? ids : null;
+	const owned = await ownedContactReferenceIds(database, ownerId, listId, ids);
+	return owned.length === ids.length ? ids : null;
 }

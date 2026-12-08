@@ -10,7 +10,7 @@ import { createContact, createFriendContact, updateContact } from './contacts/cr
 import { createContactGroup, deleteContactGroup, renameContactGroup, replaceContactGroups } from './contacts/groups';
 import { replaceContactFriends } from './contacts/friends';
 import { commitContactImport, previewContactImport } from './contacts/import';
-import { createContactPopoverNote, deleteContactPopoverNote, readContactPopoverNotes, updateContactPopoverNote } from './contacts/notes';
+import { backfillContactNoteReferences, createContactPopoverNote, deleteContactPopoverNote, readContactPopoverNotes, updateContactPopoverNote } from './contacts/notes';
 import { purgeExpiredContactTrash, readContactTrash, restoreContact, trashContact } from './contacts/trash';
 import { getFormTemplate } from './contacts/templates';
 import { readContactsSnapshot } from './contacts/snapshot';
@@ -232,6 +232,9 @@ export default {
 			}
 			if (user && url.pathname === '/api/my/contacts/notes' && method === 'POST') {
 				return handleContactPopoverNoteCreate(request, env as AuthDbEnv, user);
+			}
+			if (user && url.pathname === '/api/my/contacts/note-references/backfill' && method === 'POST') {
+				return handleContactNoteReferencesBackfill(request, env as AuthDbEnv, user);
 			}
 			const popoverNoteMatch = /^\/api\/my\/contacts\/notes\/([^/]+)$/.exec(url.pathname);
 			if (user && popoverNoteMatch && method === 'PUT') {
@@ -842,6 +845,9 @@ async function handleContactCreate(request: Request, env: AuthDbEnv, user: AuthU
 	if (!Number.isSafeInteger(payload.baseRevision) || !payload.fields || typeof payload.fields !== 'object' || Array.isArray(payload.fields)) {
 		return jsonResponse({ error: { code: 'INVALID_REQUEST', message: 'Expected a revision and field object' } }, 400, headers);
 	}
+	if (Object.hasOwn(payload, 'notes') && Object.hasOwn(payload, 'noteChanges')) {
+		return jsonResponse({ error: { code: 'VALIDATION_FAILED', message: 'Provide notes or noteChanges, not both' } }, 400, headers);
+	}
 	const result = await createContact(database, user.id, payload.fields as Record<string, unknown>, payload.baseRevision as number);
 	if (result.status === 'created' && result.id) {
 		const snapshot = await readContactsSnapshot(database, user.id);
@@ -925,7 +931,7 @@ async function handleContactReservation(request: Request, env: AuthDbEnv, user: 
 
 async function handleContactUpdate(request: Request, env: AuthDbEnv, user: AuthUser, encodedContactId: string): Promise<Response> {
 	const headers = { 'Cache-Control': 'private, no-store' };
-	const prepared = await prepareContactMutation(request, env, user);
+	const prepared = await prepareContactMutation(request, env, user, undefined, true, 4 * 1024 * 1024);
 	if ('response' in prepared) return prepared.response;
 	const { database, payload } = prepared;
 	if (!Number.isSafeInteger(payload.baseRevision) || !payload.fields || typeof payload.fields !== 'object' || Array.isArray(payload.fields)) {
@@ -938,12 +944,12 @@ async function handleContactUpdate(request: Request, env: AuthDbEnv, user: AuthU
 		return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers);
 	}
 	const result = await updateContact(database, user.id, contactId, payload.fields as Record<string, unknown>, payload.baseRevision as number,
-		typeof payload.leaseId === 'string' ? payload.leaseId : '', typeof payload.tabId === 'string' ? payload.tabId : '');
+		typeof payload.leaseId === 'string' ? payload.leaseId : '', typeof payload.tabId === 'string' ? payload.tabId : '', payload.notes, payload.noteChanges);
 	if (result.status === 'updated') {
 		const snapshot = await readContactsSnapshot(database, user.id);
 		const contact = snapshot?.contacts.find(item => item.id === contactId);
 		return contact
-			? jsonResponse({ ...contact, listRevision: result.listRevision }, 200, headers)
+			? jsonResponse({ ...contact, listRevision: result.listRevision, ...(result.notes ? { notes: result.notes } : {}) }, 200, headers)
 			: jsonResponse({ error: { code: 'UNAVAILABLE', message: 'Contact could not be loaded' } }, 503, headers);
 	}
 	if (result.status === 'stale') return jsonResponse({ error: { code: 'STALE_REVISION', message: 'Contacts changed; refresh and try again' } }, 409, headers);
@@ -1063,9 +1069,24 @@ async function handleContactImport(request: Request, env: AuthDbEnv, user: AuthU
 	return jsonResponse({ error: { code: 'CONFLICT', message: 'Import could not be committed; refresh and preview again' } }, 409, headers);
 }
 
+async function handleContactNoteReferencesBackfill(request: Request, env: AuthDbEnv, user: AuthUser): Promise<Response> {
+	const headers = { 'Cache-Control': 'private, no-store' };
+	const prepared = await prepareContactMutation(request, env, user, undefined, false);
+	if ('response' in prepared) return prepared.response;
+	const { database, payload } = prepared;
+	if (!Number.isSafeInteger(payload.baseRevision) || typeof payload.contactId !== 'string') {
+		return jsonResponse({ error: { code: 'INVALID_REQUEST', message: 'Expected a revision and contact ID' } }, 400, headers);
+	}
+	const result = await backfillContactNoteReferences(database, user.id, payload.contactId, payload.baseRevision as number);
+	if (result.status === 'repaired') return jsonResponse({ repaired: true }, 200, headers);
+	if (result.status === 'invalid') return jsonResponse({ error: { code: 'INVALID_REQUEST', message: 'Expected a nonnegative revision' } }, 400, headers);
+	if (result.status === 'stale') return jsonResponse({ error: { code: 'STALE_REVISION', message: 'Contacts changed; refresh and try again' } }, 409, headers);
+	return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers);
+}
+
 async function handleContactPopoverNoteCreate(request: Request, env: AuthDbEnv, user: AuthUser): Promise<Response> {
 	const headers = { 'Cache-Control': 'private, no-store' };
-	const prepared = await prepareContactMutation(request, env, user);
+	const prepared = await prepareContactMutation(request, env, user, undefined, true, 4 * 1024 * 1024);
 	if ('response' in prepared) return prepared.response;
 	const { database, payload } = prepared;
 	if (!Number.isSafeInteger(payload.baseRevision) || typeof payload.targetContactId !== 'string') {
@@ -1076,14 +1097,15 @@ async function handleContactPopoverNoteCreate(request: Request, env: AuthDbEnv, 
 		const { status: _status, ...note } = result;
 		return jsonResponse(note, 201, headers);
 	}
-	if (result.status === 'invalid') return jsonResponse({ error: { code: 'VALIDATION_FAILED', message: 'Enter a nonempty note of 1,000 characters or fewer' } }, 400, headers);
+	if (result.status === 'invalid') return jsonResponse({ error: { code: 'VALIDATION_FAILED', message: 'Enter a valid nonempty note of 20,000 characters or fewer' } }, 400, headers);
+	if (result.status === 'reserved') return jsonResponse({ error: { code: 'RESERVED_SAME_USER', message: 'Contact is being edited in another tab' } }, 409, headers);
 	if (result.status === 'stale') return jsonResponse({ error: { code: 'STALE_REVISION', message: 'Contacts changed; refresh and try again' } }, 409, headers);
 	return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers);
 }
 
 async function handleContactPopoverNoteUpdate(request: Request, env: AuthDbEnv, user: AuthUser, encodedNoteId: string): Promise<Response> {
 	const headers = { 'Cache-Control': 'private, no-store' };
-	const prepared = await prepareContactMutation(request, env, user);
+	const prepared = await prepareContactMutation(request, env, user, undefined, true, 4 * 1024 * 1024);
 	if ('response' in prepared) return prepared.response;
 	const { database, payload } = prepared;
 	if (!Number.isSafeInteger(payload.baseRevision)) return jsonResponse({ error: { code: 'INVALID_REQUEST', message: 'Expected a Contacts revision' } }, 400, headers);
@@ -1095,7 +1117,8 @@ async function handleContactPopoverNoteUpdate(request: Request, env: AuthDbEnv, 
 		const { status: _status, ...note } = result;
 		return jsonResponse(note, 200, headers);
 	}
-	if (result.status === 'invalid') return jsonResponse({ error: { code: 'VALIDATION_FAILED', message: 'Enter a nonempty note of 1,000 characters or fewer' } }, 400, headers);
+	if (result.status === 'invalid') return jsonResponse({ error: { code: 'VALIDATION_FAILED', message: 'Enter a valid nonempty note of 20,000 characters or fewer' } }, 400, headers);
+	if (result.status === 'reserved') return jsonResponse({ error: { code: 'RESERVED_SAME_USER', message: 'Contact is being edited in another tab' } }, 409, headers);
 	if (result.status === 'stale') return jsonResponse({ error: { code: 'STALE_REVISION', message: 'Contacts changed; refresh and try again' } }, 409, headers);
 	return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers);
 }
@@ -1111,6 +1134,7 @@ async function handleContactPopoverNoteDelete(request: Request, env: AuthDbEnv, 
 	catch { return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers); }
 	const result = await deleteContactPopoverNote(database, user.id, noteId, payload.baseRevision as number);
 	if (result.status === 'deleted') return jsonResponse({ deleted: true, listRevision: result.listRevision }, 200, headers);
+	if (result.status === 'reserved') return jsonResponse({ error: { code: 'RESERVED_SAME_USER', message: 'Contact is being edited in another tab' } }, 409, headers);
 	if (result.status === 'stale') return jsonResponse({ error: { code: 'STALE_REVISION', message: 'Contacts changed; refresh and try again' } }, 409, headers);
 	return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers);
 }
@@ -1168,7 +1192,7 @@ async function handleContactGroupDelete(request: Request, env: AuthDbEnv, user: 
 	return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers);
 }
 
-async function prepareContactMutation(request: Request, env: AuthDbEnv, user: AuthUser, shouldConsumeBudget: (payload: Record<string, unknown>) => boolean = () => true, requireAmbassador = true): Promise<{ database: D1Database; payload: Record<string, unknown> } | { response: Response }> {
+async function prepareContactMutation(request: Request, env: AuthDbEnv, user: AuthUser, shouldConsumeBudget: (payload: Record<string, unknown>) => boolean = () => true, requireAmbassador = true, maxBodyBytes = 128 * 1024): Promise<{ database: D1Database; payload: Record<string, unknown> } | { response: Response }> {
 	const headers = { 'Cache-Control': 'private, no-store' };
 	const origin = request.headers.get('Origin');
 	if (!origin || origin !== new URL(request.url).origin) {
@@ -1193,7 +1217,7 @@ async function prepareContactMutation(request: Request, env: AuthDbEnv, user: Au
 				const chunk = await reader.read();
 				if (chunk.done) break;
 				size += chunk.value.byteLength;
-				if (size > 128 * 1024) {
+				if (size > maxBodyBytes) {
 					void reader.cancel();
 					return { response: jsonResponse({ error: { code: 'PAYLOAD_TOO_LARGE', message: 'Request body too large' } }, 413, headers) };
 				}

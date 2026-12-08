@@ -29,6 +29,21 @@ test('visual preview page advances slides', async ({ page }) => {
   await expect(page.locator('#slideCounter')).toContainText('Slide 2');
 });
 
+test('visual preview recovers navigation when a frame does not finish loading', async ({ page }) => {
+  await page.route('**/test-r2/aaron', async route => {
+    await new Promise(resolve => setTimeout(resolve, 15000));
+    await route.abort();
+  });
+  await page.goto('/visual-test-preview.html');
+  await expect(page.getByRole('button', { name: 'Next' })).toBeEnabled();
+  await page.evaluate(() => { eval("index = slides.findIndex(slide => slide.title === 'Word Study: aaron (Hebrew proper noun, merged slots)'); render(true)"); });
+  await expect(page.locator('#slideDetail')).toContainText('failed:', { timeout: 12000 });
+  await expect(page.getByRole('button', { name: 'Next' })).toBeEnabled();
+  await expect(page.getByRole('button', { name: 'Previous' })).toBeEnabled();
+  await page.getByRole('button', { name: 'Next' }).click();
+  await expect(page.locator('#slideTitle')).toContainText('Word Study: love');
+});
+
 test('visual preview checks authentication for both Contacts sample slides', async ({ page }) => {
   let signedIn = false;
   const sample = privateContactsPage(false, { byTarget: {} }, false, false, {
@@ -69,9 +84,11 @@ test('visual preview checks authentication for both Contacts sample slides', asy
 });
 
 test('synthetic Contacts editor never writes to the Contacts API', async ({ page }) => {
-  const sample = privateContactsPage(false, { byTarget: {} }, false, false, {
+  const sampleNote = 'Great at helping new choir members feel welcome. More info: https://example.org/choir';
+  const legacy = 'Coordinates the Thursday choir rehearsal.\nPrefers email in the afternoon.';
+  const sample = privateContactsPage(false, { byTarget: { 'sample-alice': [{ id: 'sample-popover-public', body: sampleNote, isPrivate: false, createdAt: 1, updatedAt: 1 }] } }, false, false, {
     id: 'sample', listRevision: 0, templateVersion: 1, schemaId: 'sample-schema',
-    contacts: [{ id: 'sample-alice', uniqueName: 'Alice', revision: 0, groupIds: [], friendIds: [] }], groups: []
+    contacts: [{ id: 'sample-alice', uniqueName: 'Alice', otherNotes: legacy, revision: 0, groupIds: [], friendIds: [] }], groups: []
   }, true);
   const apiRequests: string[] = [];
   await page.route('**/my/contacts/preview/**', route => route.fulfill({ contentType: 'text/html', body: sample }));
@@ -80,12 +97,56 @@ test('synthetic Contacts editor never writes to the Contacts API', async ({ page
   await page.getByRole('button', { name: 'Alice', exact: true }).click();
   await expect(page.getByRole('button', { name: 'Save changes', includeHidden: true })).toBeHidden();
   await page.getByRole('button', { name: 'Edit contact' }).click();
+  const notes = page.locator('#contact-popover-sample-alice').getByRole('textbox', { name: 'Note', exact: true });
+  await expect(notes).toHaveCount(2);
+  await expect(notes.nth(0)).toHaveValue(legacy);
+  await expect(notes.nth(1)).toHaveValue(sampleNote);
+  await notes.nth(1).fill('Synthetic note draft');
   await page.locator('#contact-sample-alice input[name="uniqueName"][type="text"]').fill('Synthetic change');
   await page.getByRole('button', { name: 'Save changes' }).click();
   await expect(page.locator('#contacts-status')).toHaveText('Sample edits are not saved.');
   await expect(page.locator('#contact-sample-alice input[name="uniqueName"][type="text"]')).toHaveValue('Synthetic change');
   await page.getByRole('button', { name: 'Cancel' }).click();
+  await page.getByRole('button', { name: 'Alice', exact: true }).click();
+  await expect(page.getByText(sampleNote)).toBeVisible();
   expect(apiRequests).toEqual([]);
+});
+
+test('contact note references handle escaped fallback brackets and preserve safe text', async ({ page }) => {
+  const aliceId = '11111111-1111-4111-8111-111111111111';
+  const missingId = '22222222-2222-4222-8222-222222222222';
+  const note = [
+    `[Ann \\[A\\]](#contact-${aliceId})`,
+    `[Missing \\[A\\]](#contact-${missingId})`,
+    `\\[Escaped](#contact-${aliceId})`,
+    `\\\\[Even](#contact-${aliceId})`,
+    `[Escaped closing\\](#contact-${aliceId})`,
+    `[Multiline\nlabel](#contact-${aliceId})`,
+    'https://example.org/guide. javascript:alert(1) <img src=x>'
+  ].join(' | ');
+  const fixture = {
+    id: 'sample', listRevision: 0, templateVersion: 1, schemaId: 'sample-schema',
+    contacts: [
+      { id: aliceId, uniqueName: 'Current Alice', revision: 0, groupIds: [], friendIds: [] },
+      { id: 'owner', uniqueName: 'Owner', otherNotes: note, revision: 0, groupIds: [], friendIds: [] }
+    ], groups: []
+  };
+  await page.route('**/my/contacts/preview/**', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(false, { byTarget: {} }, false, false, fixture) }));
+  await page.goto('/my/contacts/preview/');
+  await page.getByRole('button', { name: 'Owner', exact: true }).click();
+  const popover = page.locator('#contact-popover-owner');
+  const rendered = popover.locator('.contact-body > div').first();
+  await expect(rendered.getByRole('button', { name: '@Current Alice' })).toHaveCount(2);
+  await expect(rendered.getByRole('button', { name: '@Unavailable contact' })).toBeDisabled();
+  await expect(rendered).toContainText(`\\[Escaped](#contact-${aliceId})`);
+  await expect(rendered).toContainText('\\\\@Current Alice');
+  await expect(rendered).toContainText(`[Escaped closing\\](#contact-${aliceId})`);
+  await expect(rendered).toContainText(`[Multiline\nlabel](#contact-${aliceId})`);
+  await expect(rendered.getByRole('link', { name: 'https://example.org/guide' })).toHaveAttribute('rel', 'noopener noreferrer');
+  await expect(rendered.locator('a')).toHaveCount(1);
+  await expect(rendered.locator('img')).toHaveCount(0);
+  await rendered.getByRole('button', { name: '@Current Alice' }).first().click();
+  await expect(page.locator(`#contact-popover-${aliceId}`)).toBeVisible();
 });
 
 test('visual preview opens synthetic reference and editor states at both widths', async ({ page }) => {

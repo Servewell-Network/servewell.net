@@ -124,6 +124,22 @@ main { max-width: 70rem; }
 .friend-form { display: flex; align-items: end; gap: .5rem; flex-wrap: wrap; }
 .friend-form[hidden] { display: none; }
 .friend-form label { max-width: 22rem; flex: 1 1 14rem; }
+form.contact-edit-form:not([hidden]) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: none; gap: .75rem; align-items: start; }
+.contact-edit-form label { max-width: none; min-width: 0; }
+.contact-edit-form .birthdate-field { grid-column: 1 / -1; width: fit-content; max-width: 100%; min-width: 0; box-sizing: border-box; }
+.contact-edit-form .birthdate-selects { display: flex; flex-wrap: wrap; gap: .5rem; }
+.contact-edit-form .birthdate-selects label { flex: 0 1 auto; }
+.contact-edit-form select { font: inherit; max-width: 100%; }
+.contact-edit-form .notes-editor-label { grid-column: 1 / -1; width: 100%; }
+.contact-edit-form .note-rows { grid-column: 1 / -1; min-width: 0; }
+.contact-edit-form .note-row { margin-bottom: .75rem; }
+.contact-edit-form .note-row label { display: block; }
+.contact-edit-form .note-row input[type="checkbox"] { width: auto; }
+.contact-edit-form .contact-note-editor { box-sizing: border-box; width: 100%; min-height: 7rem; font: inherit; padding: .5rem; border: 1px solid var(--border, #687785); border-radius: .25rem; resize: vertical; }
+.contact-edit-form .reference-suggestions { max-width: 100%; }
+.contact-edit-form .editor-actions { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: .5rem; }
+.contact-edit-form > [role="status"] { grid-column: 1 / -1; }
+@media (max-width: 30rem) { form.contact-edit-form:not([hidden]) { grid-template-columns: minmax(0, 1fr); } }
 .create-panel { border-top: 2px solid #344d60; margin-top: 2rem; padding-top: 1rem; }
 .create-panel form { max-width: 42rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .create-panel label:last-of-type { grid-column: 1 / -1; }
@@ -182,6 +198,7 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
   const fetch = (...args) => sampleMode ? Promise.reject(new Error('Sample data cannot be saved.')) : window.fetch(...args);
   const tabId = crypto.randomUUID();
   let activeEditor = null;
+  let renderPending = false;
   let snapshot = null;
   let popoverNotes = Object.create(null);
   const text = value => value == null ? '' : String(value);
@@ -269,21 +286,34 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
   function appendContactNote(parent, value, contacts) {
     const paragraph = document.createElement('p');
     let offset = 0;
+    let searchOffset = 0;
     const marker = '](#contact-';
     while (true) {
-      const markerIndex = value.indexOf(marker, offset);
+      const markerIndex = value.indexOf(marker, searchOffset);
       if (markerIndex < 0) break;
-      const labelStart = value.lastIndexOf('[', markerIndex);
-      const idStart = markerIndex + marker.length;
-      const id = value.slice(idStart, idStart + 36);
-      let slashCount = 0;
-      for (let cursor = labelStart - 1; cursor >= 0 && value[cursor] === String.fromCharCode(92); cursor -= 1) slashCount += 1;
-      const isEscapedLabel = slashCount % 2 === 1;
-      if (labelStart < offset || isEscapedLabel || !/^[0-9a-f-]{36}$/i.test(id) || value[idStart + 36] !== ')') {
-        offset = markerIndex + marker.length;
+      let markerSlashes = 0;
+      for (let cursor = markerIndex - 1; cursor >= 0 && value[cursor] === String.fromCharCode(92); cursor -= 1) markerSlashes += 1;
+      if (markerSlashes % 2 === 1) {
+        searchOffset = markerIndex + marker.length;
         continue;
       }
-      paragraph.append(document.createTextNode(value.slice(offset, labelStart)));
+      let labelStart = -1;
+      for (let cursor = markerIndex - 1; cursor >= offset; cursor -= 1) {
+        if (value.charCodeAt(cursor) === 10 || value.charCodeAt(cursor) === 13) break;
+        if (value[cursor] !== '[' && value[cursor] !== ']') continue;
+        let slashCount = 0;
+        for (let preceding = cursor - 1; preceding >= 0 && value[preceding] === String.fromCharCode(92); preceding -= 1) slashCount += 1;
+        if (slashCount % 2 === 1) continue;
+        if (value[cursor] === '[') labelStart = cursor;
+        break;
+      }
+      const idStart = markerIndex + marker.length;
+      const id = value.slice(idStart, idStart + 36);
+      if (labelStart < offset || !/^[0-9a-f-]{36}$/i.test(id) || value[idStart + 36] !== ')') {
+        searchOffset = markerIndex + marker.length;
+        continue;
+      }
+      appendSafeNoteText(paragraph, value.slice(offset, labelStart));
       const target = contacts.get(id);
       const link = document.createElement('button');
       link.type = 'button';
@@ -292,8 +322,9 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
       if (target) link.addEventListener('click', () => openContactPopover(id));
       paragraph.append(link);
       offset = idStart + 37;
+      searchOffset = offset;
     }
-    paragraph.append(document.createTextNode(value.slice(offset)));
+    appendSafeNoteText(paragraph, value.slice(offset));
     parent.append(paragraph);
   }
   function appendSafeNoteText(parent, value) {
@@ -358,7 +389,7 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
     if (year !== '????') parts.push(year);
     return parts.join(' ');
   }
-  function renderPopoverNotes(parent, contact) {
+  function renderPopoverNotes(parent, contact, contacts) {
     const notes = popoverNotes[contact.id] || [];
     const section = document.createElement('section');
     section.className = 'popover-notes';
@@ -376,7 +407,7 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
         content.replaceChildren();
         const firstLine = note.body.split(String.fromCharCode(10), 1)[0];
         const shown = long && !expanded ? (Array.from(firstLine).slice(0, 100).join('') + '…') : note.body;
-        appendSafeNoteText(content, shown);
+        appendContactNote(content, shown, contacts);
       };
       drawBody();
       item.append(content);
@@ -387,35 +418,7 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
         expand.addEventListener('click', () => { expanded = !expanded; drawBody(); expand.textContent = expanded ? 'Collapse' : 'Expand'; });
         item.append(expand);
       }
-      if (canEdit || canDeleteNotes) {
-        if (canEdit) {
-        const edit = document.createElement('button');
-        edit.type = 'button'; edit.textContent = 'Edit note';
-        edit.addEventListener('click', () => {
-          const form = document.createElement('form');
-          const textarea = document.createElement('textarea'); textarea.maxLength = 1000; textarea.value = note.body;
-          const privateLabel = document.createElement('label');
-          const privateInput = document.createElement('input'); privateInput.type = 'checkbox'; privateInput.checked = note.isPrivate;
-          privateLabel.append(privateInput, document.createTextNode(' Private'));
-          const save = document.createElement('button'); save.type = 'submit'; save.textContent = 'Save note';
-          form.append(textarea, privateLabel, save);
-          form.addEventListener('submit', async event => {
-            event.preventDefault(); save.disabled = true;
-            try {
-              const response = await fetch('/api/my/contacts/notes/' + encodeURIComponent(note.id), {
-                method: 'PUT', headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ baseRevision: snapshot.listRevision, body: textarea.value, isPrivate: privateInput.checked })
-              });
-              if (!response.ok) throw new Error('Could not update note.');
-              await refreshPopoverNotes();
-            } catch (error) { setStatus(error.message || 'Could not update note.'); }
-            finally { save.disabled = false; }
-          });
-          item.append(form);
-        });
-        item.append(edit);
-        }
-        if (canDeleteNotes) {
+      if (!canEdit && canDeleteNotes) {
         const remove = document.createElement('button');
         remove.type = 'button'; remove.textContent = 'Delete note';
         remove.addEventListener('click', async () => {
@@ -431,31 +434,8 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
           finally { remove.disabled = false; }
         });
         item.append(remove);
-        }
       }
       (note.isPrivate ? privateSection : section).append(item);
-    }
-    if (canEdit) {
-      const form = document.createElement('form');
-      const textarea = document.createElement('textarea'); textarea.maxLength = 1000; textarea.required = true; textarea.setAttribute('aria-label', 'Add a popover note');
-      const privateLabel = document.createElement('label');
-      const privateInput = document.createElement('input'); privateInput.type = 'checkbox';
-      privateLabel.append(privateInput, document.createTextNode(' Private'));
-      const save = document.createElement('button'); save.type = 'submit'; save.textContent = 'Add note';
-      form.append(textarea, privateLabel, save);
-      form.addEventListener('submit', async event => {
-        event.preventDefault(); save.disabled = true;
-        try {
-          const response = await fetch('/api/my/contacts/notes', {
-            method: 'POST', headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ baseRevision: snapshot.listRevision, targetContactId: contact.id, body: textarea.value, isPrivate: privateInput.checked })
-          });
-          if (!response.ok) throw new Error('Could not add note.');
-          await refreshPopoverNotes();
-        } catch (error) { setStatus(error.message || 'Could not add note.'); }
-        finally { save.disabled = false; }
-      });
-      section.append(form);
     }
     if (privateSection.children.length > 1) section.append(privateSection);
     if (section.children.length) parent.append(section);
@@ -467,7 +447,8 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
     await loadSnapshot();
   }
   function render() {
-    if (activeEditor) return;
+    if (activeEditor) { renderPending = true; return; }
+    renderPending = false;
     const terms = search.value.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
     const selectedFields = Array.from(document.querySelectorAll('[data-search-field]:checked')).map(input => input.dataset.searchField);
     const groupFilter = document.getElementById('group-filter').value;
@@ -523,7 +504,10 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
         readOnlyFields.push(notesDisplay);
         body.append(notesDisplay);
       }
-      renderPopoverNotes(body, contact);
+      const popoverNotesDisplay = document.createElement('div');
+      renderPopoverNotes(popoverNotesDisplay, contact, contacts);
+      readOnlyFields.push(popoverNotesDisplay);
+      body.append(popoverNotesDisplay);
       const groupNames = contact.groupIds.map(id => groups.get(id)).filter(Boolean);
       if (contact.friendIds.length) {
         const friends = document.createElement('p');
@@ -632,7 +616,7 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
         editButton.textContent = 'Edit contact';
         const editForm = document.createElement('form');
         editForm.hidden = true;
-        editForm.className = 'friend-form';
+        editForm.className = 'friend-form contact-edit-form';
         const editFields = {};
         for (const [labelText, name, value, type] of [
           ['Unique Name', 'uniqueName', contact.uniqueName, 'text'],
@@ -656,17 +640,40 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
         birthdateContainer.append(birthdateLegend);
         editFields.birthdate = addBirthdateSelectors(birthdateContainer, contact.birthdate || '');
         editForm.append(birthdateContainer);
-        const notesLabel = document.createElement('label');
-        const notesInput = document.createElement('textarea');
-        notesInput.name = 'otherNotes';
-        notesInput.className = 'contact-note-editor';
-        notesInput.setAttribute('aria-label', 'Popover notes');
-        notesInput.maxLength = 20000;
-        notesInput.value = contact.otherNotes || '';
-        setupReferenceEditor(notesInput);
-        editFields.otherNotes = notesInput;
-        notesLabel.append(notesInput);
-        editForm.append(notesLabel);
+        const noteRows = document.createElement('div');
+        noteRows.className = 'note-rows';
+        editForm.append(noteRows);
+        let originalNotes = new Map();
+        function addNoteRow(note, existing = false) {
+          const row = document.createElement('div');
+          row.className = 'note-row';
+          const label = document.createElement('label');
+          label.append(document.createTextNode('Note'));
+          const textarea = document.createElement('textarea');
+          textarea.name = 'note';
+          textarea.className = 'contact-note-editor';
+          textarea.value = note.body;
+          label.append(textarea);
+          const privateLabel = document.createElement('label');
+          const privateInput = document.createElement('input');
+          privateInput.type = 'checkbox';
+          privateInput.checked = note.isPrivate;
+          privateLabel.append(privateInput, document.createTextNode(' Private'));
+          const remove = document.createElement('button');
+          remove.type = 'button';
+          remove.textContent = 'Remove note';
+          remove.addEventListener('click', () => row.remove());
+          row.append(label, privateLabel, remove);
+          noteRows.append(row);
+          setupReferenceEditor(textarea);
+          row.getNote = () => ({ ...(note.id ? { id: note.id } : {}), body: textarea.value, isPrivate: privateInput.checked });
+          row.isExistingNote = existing;
+        }
+        const addNote = document.createElement('button');
+        addNote.type = 'button';
+        addNote.textContent = 'Add new note';
+        addNote.addEventListener('click', () => addNoteRow({ body: '', isPrivate: false }));
+        noteRows.after(addNote);
         const saveButton = document.createElement('button');
         saveButton.type = 'submit';
         saveButton.textContent = 'Save changes';
@@ -679,7 +686,10 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
         keepButton.hidden = true;
         const leaseMessage = document.createElement('p');
         leaseMessage.setAttribute('role', 'status');
-        editForm.append(saveButton, cancelButton, keepButton, leaseMessage);
+        const editorActions = document.createElement('div');
+        editorActions.className = 'editor-actions';
+        editorActions.append(saveButton, cancelButton, keepButton);
+        editForm.append(editorActions, leaseMessage);
         const reservationUrl = '/api/my/contacts/contact/' + encodeURIComponent(contact.id) + '/reservation';
         let lease = null;
         let lastActivity = 0;
@@ -704,7 +714,7 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
           const result = await response.json();
           if (!response.ok) throw new Error(result.error?.message || 'Could not reserve this contact.');
           if (result.revision !== contact.revision) {
-            await reservationRequest('DELETE', result.leaseId);
+            try { await reservationRequest('DELETE', result.leaseId); } catch {}
             throw new Error('This contact changed. Copy your draft and reload to review the current version.');
           }
           lease = result;
@@ -745,36 +755,75 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
         editButton.addEventListener('click', async () => {
           if (activeEditor) { setStatus('Finish editing the open contact first.'); return; }
           editButton.disabled = true;
+          let opening = true;
+          let cancelled = false;
+          const openingAbort = new AbortController();
+          activeEditor = {
+            renew: renewLease,
+            tick: () => {
+              if (!lease) return;
+              const now = Date.now();
+              const expiresAt = Math.min(lease.leaseUntil, lastActivity + 300000);
+              if (now >= expiresAt) {
+                const expiredLease = lease.leaseId;
+                lostLease('Reservation expired. Your draft is still here.');
+                void reservationRequest('DELETE', expiredLease, true).catch(() => {});
+                return;
+              }
+              if (now - lastActivity >= 240000) {
+                keepButton.hidden = false;
+                keepButton.textContent = 'Keep editing';
+                leaseMessage.textContent = 'Reservation expires in ' + Math.max(0, Math.ceil((expiresAt - now) / 1000)) + ' seconds.';
+              } else if (lastActivity > lastHeartbeat && now - lastHeartbeat >= 120000) void renewLease();
+            },
+            release: () => {
+              if (opening) {
+                cancelled = true;
+                openingAbort.abort();
+              }
+              if (lease) {
+                const previous = lease;
+                if (opening) lease = null;
+                void reservationRequest('DELETE', previous.leaseId, true).catch(() => {});
+              }
+            }
+          };
           try {
             await acquireLease();
+            if (cancelled) throw new Error('Editor opening cancelled.');
+            if (!sampleEditor) {
+              const response = await fetch('/api/my/contacts/notes', { signal: openingAbort.signal });
+              if (!response.ok) throw new Error('Could not refresh notes.');
+              const notes = await response.json();
+              if (cancelled) throw new Error('Editor opening cancelled.');
+              if (!notes || !notes.byTarget || typeof notes.byTarget !== 'object' || Array.isArray(notes.byTarget)) throw new Error('Could not refresh notes.');
+              const currentNotes = Object.prototype.hasOwnProperty.call(notes.byTarget, contact.id) ? notes.byTarget[contact.id] : [];
+              if (!Array.isArray(currentNotes) || currentNotes.some(note => !note || typeof note.id !== 'string' || !note.id || typeof note.body !== 'string' || typeof note.isPrivate !== 'boolean')) throw new Error('Could not refresh notes.');
+              popoverNotes[contact.id] = currentNotes;
+            }
+            noteRows.replaceChildren();
+            originalNotes = new Map((popoverNotes[contact.id] || []).map(note => [note.id, note]));
+            if (contact.otherNotes) addNoteRow({ body: contact.otherNotes, isPrivate: false }, true);
+            for (const note of popoverNotes[contact.id] || []) addNoteRow(note, true);
             for (const field of readOnlyFields) field.hidden = true;
             editButton.hidden = true;
             editForm.hidden = false;
-            activeEditor = {
-              renew: renewLease,
-              tick: () => {
-                if (!lease) return;
-                const now = Date.now();
-                const expiresAt = Math.min(lease.leaseUntil, lastActivity + 300000);
-                if (now >= expiresAt) {
-                  const expiredLease = lease.leaseId;
-                  lostLease('Reservation expired. Your draft is still here.');
-                  void reservationRequest('DELETE', expiredLease, true).catch(() => {});
-                  return;
-                }
-                if (now - lastActivity >= 240000) {
-                  keepButton.hidden = false;
-                  keepButton.textContent = 'Keep editing';
-                  leaseMessage.textContent = 'Reservation expires in ' + Math.max(0, Math.ceil((expiresAt - now) / 1000)) + ' seconds.';
-                } else if (lastActivity > lastHeartbeat && now - lastHeartbeat >= 120000) void renewLease();
-              },
-              release: () => { if (lease) void reservationRequest('DELETE', lease.leaseId, true); }
-            };
+            opening = false;
             editFields.uniqueName.focus();
           } catch (error) {
-            setStatus(error.message || 'Could not reserve this contact.');
+            const previous = lease;
+            lease = null;
+            if (previous) {
+              try { await reservationRequest('DELETE', previous.leaseId, true); } catch {}
+            }
+            activeEditor = null;
+            if (!cancelled) setStatus(error.message || 'Could not reserve this contact.');
             editButton.disabled = false;
+            if (renderPending) render();
           }
+        });
+        close.addEventListener('click', () => {
+          if (editButton.disabled && editForm.hidden && activeEditor) activeEditor.release();
         });
         cancelButton.addEventListener('click', () => { void closeEditor(); });
         keepButton.addEventListener('click', async () => {
@@ -797,21 +846,33 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
             'contact.unique-name': editFields.uniqueName.value,
             'contact.casual-name': editFields.casualName.value,
             'contact.birthdate': readBirthdate(editFields.birthdate),
-            'contact.other-notes': editFields.otherNotes.value
+            'contact.other-notes': ''
+          };
+          const rows = Array.from(noteRows.children, row => ({ note: row.getNote(), existing: row.isExistingNote }));
+          const remainingIds = new Set(rows.map(row => row.note.id).filter(Boolean));
+          const noteChanges = {
+            upsert: rows.filter(row => {
+              const original = originalNotes.get(row.note.id);
+              return original ? row.note.body !== original.body || row.note.isPrivate !== original.isPrivate : row.existing || row.note.body !== '';
+            }).map(row => row.note),
+            deleteIds: Array.from(originalNotes.keys()).filter(id => !remainingIds.has(id))
           };
           try {
             const response = await fetch('/api/my/contacts/contact/' + encodeURIComponent(contact.id), {
               method: 'PUT', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-              body: JSON.stringify({ baseRevision: contact.revision, leaseId: lease.leaseId, tabId, fields })
+              body: JSON.stringify({ baseRevision: contact.revision, leaseId: lease.leaseId, tabId, fields, noteChanges })
             });
+            if (response.status === 413) throw new Error('Changes exceed the 4 MiB request limit. Save fewer note changes at a time; your draft is still here.');
             const result = await response.json();
             if (!response.ok) {
               if (result.error?.code === 'LEASE_EXPIRED') lostLease('Reservation lost. Your draft is still here.');
-              throw new Error(result.error?.message || 'Could not save contact (' + response.status + ').');
+              const fieldErrors = Object.values(result.fieldErrors || {}).filter(value => typeof value === 'string');
+              throw new Error(fieldErrors.join(' ') || result.error?.message || 'Could not save contact (' + response.status + ').');
             }
             lease = null;
             activeEditor = null;
-            await loadSnapshot();
+            try { await refreshPopoverNotes(); }
+            catch { throw new Error('Contact saved, but contacts could not be refreshed. Reload the page.'); }
             setStatus('Contact updated.');
           } catch (error) { setStatus(error.message || 'Could not save contact.'); }
           finally { saveButton.disabled = !lease; }

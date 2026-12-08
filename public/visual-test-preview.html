@@ -365,8 +365,14 @@
 				const currentUrl = new URL(frame.src, window.location.origin);
 				const currentPath = `${currentUrl.pathname}${currentUrl.search}${currentUrl.hash}`;
 				if (!forceReload && currentPath === path) return Promise.resolve();
-				return new Promise((resolve) => {
+				return new Promise((resolve, reject) => {
+					const timer = setTimeout(() => {
+						frame.removeEventListener('load', onLoad);
+						frame.src = 'about:blank';
+						reject(new Error('Page took too long to load; continue or reload this slide'));
+					}, 8000);
 					const onLoad = () => {
+						clearTimeout(timer);
 						frame.removeEventListener('load', onLoad);
 						resolve();
 					};
