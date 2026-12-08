@@ -29,6 +29,35 @@ test('visual preview page advances slides', async ({ page }) => {
   await expect(page.locator('#slideCounter')).toContainText('Slide 2');
 });
 
+test('prepared preview slides retain their content and return keyboard navigation', async ({ page }) => {
+  await page.route('**/-/Genesis/1', route => route.fulfill({ contentType: 'text/html', body: '<button id="ws-search-topbar-btn" onclick="document.querySelector(\'#ws-search-input\').focus()">Search</button><input id="ws-search-input">' }));
+  await page.route('**/features', route => route.fulfill({ contentType: 'text/html', body: '<button id="suggestButton" onclick="document.querySelector(\'#suggestion\').hidden=false;document.querySelector(\'#suggestion input\').focus()">Suggest</button><div id="suggestion" hidden><input></div>' }));
+  const sample = privateContactsPage(false, { byTarget: {} }, false, false, {
+    id: 'sample', listRevision: 0, templateVersion: 1, schemaId: 'sample-schema',
+    contacts: [{ id: 'alice', uniqueName: 'Alice', revision: 0, groupIds: [], friendIds: [] }], groups: []
+  }, true);
+  await page.route('**/my/contacts/preview/**', route => route.fulfill({ contentType: 'text/html', body: sample }));
+  await page.goto('/visual-test-preview.html');
+  await expect(page.getByRole('button', { name: 'Next' })).toBeEnabled();
+  await page.evaluate(() => { eval("index = slides.findIndex(slide => slide.title === 'Search Popover: Chapter page - Narrow'); render(true)"); });
+  await expect(page.frameLocator('#previewFrame').locator('#ws-search-input')).toHaveValue('love');
+  await expect(page.getByRole('button', { name: 'Next' })).toBeFocused();
+  await page.keyboard.press('Space');
+  await expect(page.locator('#slideTitle')).toContainText('Word Study: aaron');
+  await expect(page.getByRole('button', { name: 'Next' })).toBeEnabled();
+  await page.evaluate(() => { eval("index = slides.findIndex(slide => slide.title === 'Suggestion: Features page with Make a suggestion button'); render(true)"); });
+  await expect(page.frameLocator('#previewFrame').locator('#suggestion')).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Next' })).toBeFocused();
+  await page.keyboard.press('Space');
+  await expect(page.locator('#slideTitle')).toContainText('Suggestion: Notification Settings page');
+  await expect(page.getByRole('button', { name: 'Next' })).toBeEnabled();
+  await page.evaluate(() => { eval("index = slides.findIndex(slide => slide.title === 'Contacts editor sample - Narrow'); render(true)"); });
+  await expect(page.frameLocator('#previewFrame').getByRole('button', { name: 'Save changes' })).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Previous' })).toBeFocused();
+  await page.keyboard.press('ArrowLeft');
+  await expect(page.locator('#slideTitle')).toContainText('Contacts reference: Open Sam - Wide');
+});
+
 test('visual preview recovers navigation when a frame does not finish loading', async ({ page }) => {
   await page.route('**/test-r2/aaron', async route => {
     await new Promise(resolve => setTimeout(resolve, 15000));
@@ -41,7 +70,7 @@ test('visual preview recovers navigation when a frame does not finish loading', 
   await expect(page.getByRole('button', { name: 'Next' })).toBeEnabled();
   await expect(page.getByRole('button', { name: 'Previous' })).toBeEnabled();
   await page.getByRole('button', { name: 'Next' }).click();
-  await expect(page.locator('#slideTitle')).toContainText('Word Study: love');
+  await expect(page.locator('#slideTitle')).toContainText('Word Study: aaron - Narrow');
 });
 
 test('visual preview checks authentication for both Contacts sample slides', async ({ page }) => {
@@ -77,9 +106,6 @@ test('visual preview checks authentication for both Contacts sample slides', asy
   await expect(page.frameLocator('#previewFrame').locator('#contact-popover-sample-alice')).toBeVisible();
   await page.getByRole('button', { name: 'Next' }).click();
   await expect(page.locator('#slideTitle')).toContainText('Contacts empty sample - Wide');
-  await expect(page.frameLocator('#previewFrame').locator('#contacts-empty')).toBeVisible();
-  await page.getByRole('button', { name: 'Next' }).click();
-  await expect(page.locator('#slideTitle')).toContainText('Contacts empty sample - Narrow');
   await expect(page.frameLocator('#previewFrame').locator('#contacts-empty')).toBeVisible();
 });
 
@@ -149,7 +175,7 @@ test('contact note references handle escaped fallback brackets and preserve safe
   await expect(page.locator(`#contact-popover-${aliceId}`)).toBeVisible();
 });
 
-test('visual preview opens synthetic reference and editor states at both widths', async ({ page }) => {
+test('visual preview opens synthetic reference and narrow editor states', async ({ page }) => {
   const fixture = {
     id: 'sample', listRevision: 0, templateVersion: 1, schemaId: 'sample-schema',
     contacts: [
@@ -165,24 +191,13 @@ test('visual preview opens synthetic reference and editor states at both widths'
   });
   await page.goto('/visual-test-preview.html');
   await expect(page.getByRole('button', { name: 'Next' })).toBeEnabled();
-  await page.evaluate(() => { eval("index = slides.findIndex(slide => slide.title === 'Contacts reference sample - Wide'); render(true)"); });
-  for (const width of ['Wide', 'Narrow']) {
-    await expect(page.locator('#slideTitle')).toContainText('Contacts reference sample - ' + width);
-    await page.getByRole('button', { name: 'Next' }).click();
-    await expect(page.locator('#slideDetail')).toContainText('complete');
-    await expect(page.frameLocator('#previewFrame').locator('#contact-popover-44444444-4444-4444-8444-444444444444').getByRole('button', { name: '@Alice' })).toBeVisible();
-    await page.getByRole('button', { name: 'Next' }).click();
-  }
-  for (const width of ['Wide', 'Narrow']) {
-    await expect(page.locator('#slideTitle')).toContainText('Contacts editor sample - ' + width);
-    await page.getByRole('button', { name: 'Next' }).click();
-    await expect(page.locator('#slideDetail')).toContainText('complete');
-    await expect(page.frameLocator('#previewFrame').locator('#contact-popover-11111111-1111-4111-8111-111111111111').getByRole('button', { name: 'Save changes', includeHidden: true })).toBeHidden();
-    await page.getByRole('button', { name: 'Next' }).click();
-    await expect(page.locator('#slideDetail')).toContainText('complete');
-    await expect(page.frameLocator('#previewFrame').getByRole('button', { name: 'Save changes' })).toBeVisible();
-    if (width === 'Wide') await page.getByRole('button', { name: 'Next' }).click();
-  }
+  await page.evaluate(() => { eval("index = slides.findIndex(slide => slide.title === 'Contacts reference: Open Sam - Wide'); render(true)"); });
+  await expect(page.frameLocator('#previewFrame').locator('#contact-popover-44444444-4444-4444-8444-444444444444').getByRole('button', { name: '@Alice' })).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Next' })).toBeEnabled();
+  await page.getByRole('button', { name: 'Next' }).click();
+  await expect(page.locator('#slideTitle')).toContainText('Contacts editor sample - Narrow');
+  await expect(page.frameLocator('#previewFrame').getByRole('button', { name: 'Save changes' })).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Next' })).toBeDisabled();
   expect(apiRequests).toEqual([]);
 });
 
