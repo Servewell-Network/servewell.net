@@ -27,10 +27,13 @@ describe('Contacts private pages', () => {
 		for (const script of scripts) expect(() => new Function(script)).not.toThrow();
 	});
 
-	it('renders Contacts with the My link beneath the main heading and popover-based contact detail', () => {
+	it('renders Contacts with the Account link beneath the main heading and popover-based contact detail', () => {
 		const html = privateContactsPage(true);
-		expect(html).toContain('<h1>Contacts</h1><a href="/my/">My</a>');
+		expect(html).toContain('<h1>Contacts</h1><a href="/my/">Account</a>');
 		expect(html).toContain('href="/api/my/contacts/export.csv"');
+		expect(html).toContain('href="#contact-importer"');
+		expect(html).toContain('Import&nbsp;CSV');
+		expect(html).not.toContain('No contacts yet.');
 		expect(html).toContain('popovertarget');
 		expect(html).toContain('className = \'contact-popover\'');
 		expect(html).toContain('color: var(--fg, #24292f)');
@@ -44,6 +47,11 @@ describe('Contacts private pages', () => {
 		expect(html).toContain('Year');
 		expect(html).toContain('Month');
 		expect(html).toContain('Day');
+		expect(html).toContain('Could not load Contacts (error code ');
+		expect(html).toContain('id="contact-importer"');
+		expect(html).toContain('scroll-margin-top: 5rem');
+		expect(html).toContain('Unique Name\tCasual Name\tBirthdate\tGroups\tOther Notes');
+		expect(html).toContain('Copy template');
 	});
 
 	it('renders the owner Contacts controls and syntactically valid client behavior', () => {
@@ -77,6 +85,9 @@ describe('Contacts private pages', () => {
 		expect(editable).toContain("method: 'DELETE'");
 		expect(readOnly).not.toContain('id="group-create-form"');
 		for (const html of [editable, readOnly]) {
+			expect(html).toContain('id="group-list"');
+			expect(html).not.toContain('id="trash-list"');
+			expect(html).toContain("signal: AbortSignal.timeout(8000)");
 			const scripts = parseInlineScripts(html);
 			expect(scripts).toHaveLength(1);
 			for (const script of scripts) expect(() => new Function(script)).not.toThrow();
@@ -89,6 +100,11 @@ describe('Contacts private pages', () => {
 		expect(editable).toContain('data-can-restore="true"');
 		expect(readOnly).toContain('data-can-restore="false"');
 		for (const html of [editable, readOnly]) {
+			expect(html).toContain('id="trash-list"');
+			expect(html).toContain("fetch('/api/my/contacts/trash')");
+			expect(html).toContain("'/restore'");
+			expect(html).not.toContain('id="group-list"');
+			expect(html.match(/signal: AbortSignal\.timeout\(8000\)/g)).toHaveLength(2);
 			const scripts = parseInlineScripts(html);
 			expect(scripts).toHaveLength(1);
 			for (const script of scripts) expect(() => new Function(script)).not.toThrow();

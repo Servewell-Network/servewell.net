@@ -1,20 +1,24 @@
 const privateHead = `<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
-body { margin: 0; font-family: sans-serif; font-size: 1.125rem; line-height: 1.5; color: #24292f; background: #fff; }
+body { margin: 0; font-family: sans-serif; font-size: 1.125rem; line-height: 1.5; color: var(--fg, #24292f); background: var(--bg, #fff); }
 main { max-width: 42rem; margin: 2.25rem auto; padding: 0 1.25rem; }
 h1 { font-size: 1.75rem; line-height: 1.2; }
-a { color: #0b57d0; text-underline-offset: .12em; }
-button, input { font: inherit; }
-button { cursor: pointer; border: 1px solid #53677d; border-radius: .25rem; padding: .5rem .85rem; background: #fff; color: #1c344d; }
+a { color: var(--link, #1d4ed8); text-underline-offset: .12em; }
+button, input, textarea, select { font: inherit; }
+button { cursor: pointer; border: 1px solid var(--border, #53677d); border-radius: .25rem; padding: .5rem .85rem; background: var(--panel, #fff); color: var(--fg, #1c344d); }
 button:focus-visible, input:focus-visible, a:focus-visible { outline: 3px solid #0b57d0; outline-offset: 2px; }
 form:not([hidden]) { display: grid; gap: .75rem; margin-top: 1.25rem; max-width: 24rem; }
 label { display: grid; gap: .25rem; }
-input { min-width: 0; padding: .5rem; border: 1px solid #687785; border-radius: .25rem; }
+input, textarea, select { min-width: 0; padding: .5rem; border: 1px solid var(--border, #687785); border-radius: .25rem; background: var(--panel, #fff); color: var(--fg, #24292f); }
+:root[data-theme="dark"] select { color-scheme: dark; }
 form button { justify-self: start; }
+.import-template-row { display: flex; align-items: end; gap: .5rem; max-width: 48rem; margin: .5rem 0 .75rem; }
+.import-template-row input { flex: 1 1 auto; min-width: 0; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+.import-template-row button { flex: 0 0 auto; }
 </style>`;
 
-export function privateIndexPage(showContacts: boolean, showTrash = false, isAmbassador = showContacts, displayName = 'My'): string {
-  const links = [showContacts ? '<li><a href="/my/contacts/">Contacts</a></li>' : '', showTrash ? '<li><a href="/my/contacts/trash/">Contacts Trash</a></li>' : '', showTrash ? '<li><a href="/api/my/contacts/export.csv" download>Export Contacts CSV</a></li>' : '', '<li><a href="/my/contacts/preview/">Preview sample Contacts</a></li>'].join('');
+export function privateIndexPage(showContacts: boolean, showTrash = false, isAmbassador = showContacts, displayName = 'My', ownerId = ''): string {
+  const links = [showContacts ? '<li><a href="/my/contacts/">Contacts</a></li>' : '', showTrash ? '<li><a href="/my/contacts/trash/">Contacts Trash</a></li>' : '', showTrash ? '<li><a id="contacts-export" href="/api/my/contacts/export.csv" download>Export Contacts CSV</a></li>' : '', '<li><a href="/my/contacts/preview/">Preview sample Contacts</a></li>'].join('');
   const safeDisplayName = escapeText(displayName.split('|')[0].trim() || 'My');
   return `<!doctype html><html lang="en"><head>${privateHead}<title>${safeDisplayName} | ServeWell.Net</title>
 <style>
@@ -24,6 +28,7 @@ export function privateIndexPage(showContacts: boolean, showTrash = false, isAmb
 #account-notifications:empty { display: none; }
 </style></head><body><main><h1>${safeDisplayName}</h1>
 ${links ? `<ul>${links}</ul>` : ''}
+${showTrash ? '<p id="export-status" role="status" aria-live="polite"></p>' : ''}
 ${isAmbassador ? '' : '<section><h2>Contacts access</h2><p>Only the Ambassador role has access to the Contacts feature.</p><button type="button" id="request-ambassador">Ask for the Ambassador role</button><p id="request-status" role="status" aria-live="polite"></p></section>'}
 <section><h2>Notifications</h2><div id="account-notifications" aria-live="polite"></div><p id="notifications-empty">No notifications.</p></section>
 <p><a href="/">Home</a></p></main>
@@ -70,7 +75,14 @@ ${isAmbassador ? '' : '<section><h2>Contacts access</h2><p>Only the Ambassador r
     finally { requestButton.disabled = false; }
   });
 })();
-</script></body></html>`;
+</script>${showTrash ? `<script>
+(() => {
+  const root = document.querySelector('main');
+  const status = document.getElementById('export-status');
+  ${contactPageGuardScript(ownerId, false)}
+  ${contactsExportScript(true)}
+})();
+</script>` : ''}</body></html>`;
 }
 
 type EmbeddedPopoverNotes = { byTarget: Record<string, { id: string; body: string; isPrivate: boolean; createdAt: number; updatedAt: number }[]> };
@@ -80,7 +92,125 @@ function safeJsonForHtml(value: unknown): string {
   return JSON.stringify(value).replace(/[<>&\u2028\u2029]/g, character => ({ '<': '\\u003c', '>': '\\u003e', '&': '\\u0026', '\u2028': '\\u2028', '\u2029': '\\u2029' })[character] || character);
 }
 
-export function privateContactsPage(canEdit: boolean, notes: EmbeddedPopoverNotes = { byTarget: {} }, canDeleteNotes = canEdit, canDeleteContacts = canEdit, sampleSnapshot?: ContactsSnapshotFixture, sampleEditor = false): string {
+function identityShieldScript(): string {
+  return `
+  let identityVersion = 0;
+  let privateContent = null;
+  let openPrivatePopover = null;
+  const shieldStatus = document.createElement('p');
+  shieldStatus.id = status.id;
+  shieldStatus.setAttribute('role', 'status');
+  shieldStatus.setAttribute('aria-live', 'polite');
+  const retryIdentity = document.createElement('button');
+  retryIdentity.type = 'button';
+  retryIdentity.textContent = 'Retry account verification';
+  retryIdentity.addEventListener('click', () => void checkAccount());
+  function quarantine(message, confirmed = false) {
+    identityVersion += 1;
+    if (!quarantined) {
+      quarantined = true;
+      openPrivatePopover = root.querySelector(':popover-open');
+      if (openPrivatePopover) openPrivatePopover.hidePopover();
+      privateContent = document.createDocumentFragment();
+      while (root.firstChild) privateContent.append(root.firstChild);
+      root.append(shieldStatus, retryIdentity);
+      onShield();
+    }
+    if (confirmed) onIdentityChanged();
+    shieldStatus.textContent = message || 'Account verification is unavailable. Your private information is hidden for privacy; unsaved changes remain in this tab.';
+  }
+  async function checkAccount() {
+    if (!expectedOwner) return;
+    quarantine('Checking your account. Your private information is hidden for privacy; unsaved changes remain in this tab.');
+    const version = identityVersion;
+    try {
+      const response = await window.fetch('/api/auth/me', { cache: 'no-store', signal: AbortSignal.timeout(8000), headers: { Accept: 'application/json' } });
+      const auth = response.ok ? await response.json() : null;
+      if (version !== identityVersion) return;
+      if (response.status === 401 || response.status === 403 || (response.ok && auth?.authenticated === false)) {
+        onIdentityChanged();
+        shieldStatus.textContent = 'You are signed out. Your information is hidden for privacy. Sign in to the original account and retry to recover unsaved changes in this tab.';
+      } else if (response.ok && auth?.authenticated === true && typeof auth.userId === 'string') {
+        if (auth.userId !== expectedOwner) {
+          onIdentityChanged();
+          shieldStatus.textContent = 'A different account is signed in. Your private information is hidden for privacy. Sign in to the original account and retry to recover unsaved changes in this tab.';
+        } else {
+          if (boundListId) {
+            const access = await window.fetch('/api/my/contacts/revision', { cache: 'no-store', signal: AbortSignal.timeout(8000), headers: { Accept: 'application/json', 'X-Contacts-Owner': expectedOwner, 'X-Contacts-List': boundListId } });
+            const revision = access.ok ? await access.json() : null;
+            if (version !== identityVersion) return;
+            if ([401, 403, 404, 409].includes(access.status) || (access.ok && revision?.id !== boundListId)) {
+              onIdentityChanged();
+              shieldStatus.textContent = 'Contacts access has changed. Your information is hidden for privacy; unsaved changes remain in this tab. Restore access and retry.';
+              return;
+            }
+            if (!access.ok) throw new Error('Contacts access unavailable');
+          }
+          root.replaceChildren(privateContent);
+          privateContent = null;
+          quarantined = false;
+          if (openPrivatePopover?.isConnected) openPrivatePopover.showPopover();
+          openPrivatePopover = null;
+          onRestore(auth);
+          return true;
+        }
+      } else throw new Error('Identity unavailable');
+    } catch {
+      if (version === identityVersion) shieldStatus.textContent = 'Account verification is unavailable. Your private information is hidden for privacy; unsaved changes remain in this tab. Retry when connected.';
+    }
+  }
+  window.addEventListener('servewell-auth-changed', event => {
+    if (!expectedOwner || event.detail?.source === 'contacts-shield') return;
+    if (event.detail?.status === 'pending' || event.detail?.status === 'unavailable') quarantine();
+    else if (event.detail?.authenticated === false || (event.detail?.authenticated === true && event.detail.userId !== expectedOwner)) {
+      quarantine('Your session or account has changed. Your private information is hidden for privacy. Sign in to the original account and retry to recover unsaved changes in this tab.', true);
+    }
+    else if (quarantined && event.detail?.authenticated === true && event.detail.userId === expectedOwner) void checkAccount();
+  });
+  window.addEventListener('focus', checkAccount);
+  window.addEventListener('online', checkAccount);
+  window.addEventListener('pagehide', () => { if (expectedOwner) quarantine(); });
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) { if (expectedOwner) quarantine(); }
+    else void checkAccount();
+  });
+  `;
+}
+
+function contactsExportScript(loadList = false): string {
+  return `
+  document.getElementById('contacts-export')?.addEventListener('click', async event => {
+    event.preventDefault();
+    const link = event.currentTarget;
+    if (link.dataset.pending) return;
+    link.dataset.pending = 'true';
+    const exportStatus = document.getElementById('export-status');
+    exportStatus.textContent = 'Preparing export...';
+    try {
+      ${loadList ? `if (!boundListId) {
+        const revision = await fetch('/api/my/contacts/revision', { cache: 'no-store' });
+        if (!revision.ok) throw new Error('Could not find Contacts for export.');
+        bindList((await revision.json()).id);
+      }` : ''}
+      if (!expectedOwner || !boundListId) throw new Error('Contacts are not ready to export.');
+      const response = await fetch('/api/my/contacts/export.csv', { cache: 'no-store' });
+      if (!response.ok || !response.headers.get('Content-Type')?.toLowerCase().startsWith('text/csv')) throw new Error('Could not export Contacts (' + response.status + ').');
+      const blob = await response.blob();
+      if (quarantined) return;
+      if (!await checkAccount() || quarantined) return;
+      const objectUrl = URL.createObjectURL(blob);
+      const download = document.createElement('a');
+      download.href = objectUrl; download.download = 'contacts.csv';
+      download.click();
+      setTimeout(() => URL.revokeObjectURL(objectUrl), 0);
+      exportStatus.textContent = '';
+    } catch (error) {
+      if (!quarantined) exportStatus.textContent = error.message || 'Could not export Contacts.';
+    } finally { delete link.dataset.pending; }
+  });`;
+}
+
+export function privateContactsPage(canEdit: boolean, notes: EmbeddedPopoverNotes = { byTarget: {} }, canDeleteNotes = canEdit, canDeleteContacts = canEdit, sampleSnapshot?: ContactsSnapshotFixture, sampleEditor = false, ownerId = ''): string {
   const isSample = Boolean(sampleSnapshot);
   sampleEditor = isSample && sampleEditor;
   return `<!doctype html><html lang="en"><head>${privateHead}<title>${isSample ? 'Contacts sample' : 'Contacts'} | ServeWell.Net</title>
@@ -118,7 +248,7 @@ main { max-width: 70rem; }
 .popover-note textarea { display: block; width: min(100%, 34rem); min-height: 5rem; font: inherit; padding: .5rem; }
 .private-notes { margin-top: .35rem; padding-top: .15rem; }
 .private-notes summary { cursor: pointer; font-weight: 600; }
-.reference-suggestions { display: grid; max-width: 24rem; max-height: 12rem; overflow: auto; border: 1px solid #687785; background: #fff; }
+.reference-suggestions { display: grid; max-width: 24rem; max-height: 12rem; overflow: auto; border: 1px solid var(--border, #687785); background: var(--panel, #fff); }
 .reference-suggestions[hidden] { display: none; }
 .reference-suggestions button { border: 0; border-radius: 0; text-align: left; }
 .friend-form { display: flex; align-items: end; gap: .5rem; flex-wrap: wrap; }
@@ -144,7 +274,7 @@ form.contact-edit-form:not([hidden]) { display: grid; grid-template-columns: rep
 .create-panel form { max-width: 42rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .create-panel label:last-of-type { grid-column: 1 / -1; }
 .create-panel textarea { min-height: 7rem; font: inherit; padding: .5rem; border: 1px solid #687785; border-radius: .25rem; }
-.importer { border-top: 1px solid #d5dce2; margin-top: 2rem; padding-top: 1rem; }
+.importer { border-top: 1px solid #d5dce2; margin-top: 2rem; padding-top: 1rem; scroll-margin-top: 5rem; }
 .importer label { display: block; max-width: 48rem; margin: .75rem 0; }
 .importer textarea { display: block; width: 100%; min-height: 10rem; box-sizing: border-box; margin-top: .25rem; font: inherit; padding: .5rem; border: 1px solid #687785; border-radius: .25rem; }
 .import-results { margin: .75rem 0; }
@@ -153,7 +283,7 @@ form.contact-edit-form:not([hidden]) { display: grid; grid-template-columns: rep
 .status { min-height: 1.5em; }
 @media (max-width: 40rem) { .create-panel form { grid-template-columns: 1fr; } .create-panel label:last-of-type, .full-row { grid-column: auto; } }
 </style></head><body><main data-can-edit="${canEdit ? 'true' : 'false'}" data-can-delete-notes="${canDeleteNotes ? 'true' : 'false'}" data-can-delete-contacts="${canDeleteContacts ? 'true' : 'false'}">
-<header class="page-head"><h1>Contacts</h1><a href="/my/">My</a>${isSample ? '' : '<nav><a href="/my/contact-groups/">Groups</a> · <a href="/my/contacts/trash/">Trash</a> · <a href="/api/my/contacts/export.csv" download>Export CSV</a> · <a href="/my/contacts/_fields">Contact fields</a></nav>'}</header>
+<header class="page-head"><h1>Contacts</h1><a href="/my/">Account</a>${isSample ? '' : '<nav><a href="/my/contact-groups/">Groups</a> · <a href="/my/contacts/trash/">Trash</a> · <a id="contacts-export" href="/api/my/contacts/export.csv" download>Export&nbsp;CSV</a> · <a href="#contact-importer">Import&nbsp;CSV</a> · <a href="/my/contacts/_fields">Contact&nbsp;fields</a></nav><p id="export-status" role="status" aria-live="polite"></p>'}</header>
 ${isSample ? `<p class="sample-banner">${sampleEditor ? 'Sample edits are not saved.' : 'Sample data only. Editing, importing, and deletion are disabled.'}</p>` : ''}
 <p id="contacts-status" class="status" role="status" aria-live="polite">Loading contacts…</p>
 <div class="toolbar"><input id="contacts-search" type="search" placeholder="Filter contacts" aria-label="Filter contacts" autocomplete="off"><select id="group-filter" aria-label="Filter by group"><option value="">All groups</option></select></div>
@@ -165,7 +295,7 @@ ${isSample ? `<p class="sample-banner">${sampleEditor ? 'Sample edits are not sa
 <label><input type="checkbox" data-search-field="groups" checked> Groups</label>
 <label><input type="checkbox" data-search-field="popoverNotes" checked> Popover notes</label>
 </fieldset></details>
-<p id="contacts-empty" hidden>No contacts yet.</p><section id="contact-list" class="contact-list" aria-label="Contacts"></section>
+<p id="contacts-empty" hidden></p><section id="contact-list" class="contact-list" aria-label="Contacts"></section>
 <script type="application/json" id="contact-popover-notes">${safeJsonForHtml(notes)}</script>
 ${sampleSnapshot ? `<script type="application/json" id="contact-sample-snapshot">${safeJsonForHtml(sampleSnapshot)}</script>` : ''}
 ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact-create-form">
@@ -174,12 +304,15 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
 <fieldset class="birthdate-field"><legend>Birthdate</legend><div id="create-birthdate-selects"></div></fieldset>
 <label class="notes-editor-label"><textarea class="contact-note-editor" name="otherNotes" maxlength="20000" aria-label="Popover notes"></textarea></label>
 <div class="full-row"><button type="submit">Add contact</button><span id="contact-form-message" role="status" aria-live="polite"></span></div>
-</form><section class="importer"><h2>Import contacts</h2>
+</form><section class="importer" id="contact-importer"><h2>Import contacts</h2>
 <label>CSV or TSV file <input id="contact-import-file" type="file" accept=".csv,.tsv,text/csv,text/tab-separated-values"></label>
 <label>Paste CSV or TSV <textarea id="contact-import-source" spellcheck="false"></textarea></label>
-<button id="contact-import-preview" type="button">Preview import</button>
+<button id="contact-import-preview" type="button">Preload import</button>
 <div id="contact-import-results" class="import-results" role="status" aria-live="polite"></div>
 <button id="contact-import-confirm" type="button" hidden>Import contacts</button>
+<p><strong>Copy this header into Excel or Google Sheets:</strong></p>
+<div class="import-template-row"><input id="contact-import-template" type="text" readonly value="Unique Name\tCasual Name\tBirthdate\tGroups\tOther Notes" aria-label="Copyable TSV import headers"><button id="contact-import-copy-template" type="button">Copy template</button></div>
+<p>One row per contact. Only Unique Name is required. Birthdate uses <code>YYYY-MM-DD</code>, with <code>????</code> and <code>??</code> for unknowns. Groups are separated by semicolons with optional spaces.</p>
 </section></section>` : ''}
 </main>
 <script src="/js/servewell-app-shell.js"></script>
@@ -195,15 +328,130 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
   const search = document.getElementById('contacts-search');
   const sampleMode = ${isSample ? 'true' : 'false'};
   const sampleEditor = ${sampleEditor ? 'true' : 'false'};
-  const fetch = (...args) => sampleMode ? Promise.reject(new Error('Sample data cannot be saved.')) : window.fetch(...args);
+  const expectedOwner = ${safeJsonForHtml(ownerId)};
+  let boundListId = null;
+  let stateVersion = 0;
+  let pendingWrites = 0;
+  let pendingLoads = 0;
+  let quarantined = false;
+  let refreshDeferred = false;
+  const onShield = () => {
+    stateVersion += 1;
+    activeEditor?.cancelOpening();
+    if (document.querySelector('input[name="ws-search-scope"][value="contacts"]:checked')) {
+      const sharedSearch = document.getElementById('ws-search-input');
+      if (sharedSearch) sharedSearch.value = '';
+    }
+    window.dispatchEvent(new CustomEvent('servewell-auth-changed', { detail: { authenticated: false, status: 'unavailable', source: 'contacts-shield' } }));
+  };
+  const onRestore = auth => {
+    window.dispatchEvent(new CustomEvent('servewell-auth-changed', { detail: { authenticated: true, userId: expectedOwner, roles: Array.isArray(auth.roles) ? auth.roles : [], source: 'contacts-shield' } }));
+    if (snapshot) window.dispatchEvent(new CustomEvent('servewell-contacts-snapshot', { detail: { snapshot, notes: popoverNotes, ownerId: expectedOwner } }));
+    if (activeEditor) void activeEditor.renew();
+    if (snapshot) void revalidate();
+    else void loadSnapshot().catch(error => setStatus(error.message || 'Could not load Contacts.'));
+  };
+  const onIdentityChanged = () => activeEditor?.release();
+  ${isSample ? 'let identityVersion = 0; const quarantine = () => {};' : identityShieldScript()}
+  const fetch = async (...args) => {
+    if (sampleMode) throw new Error('Sample data cannot be saved.');
+    const releasing = args[1]?.method === 'DELETE' && String(args[0]).endsWith('/reservation');
+    if (quarantined && !releasing) throw new Error('Contacts are unavailable. Reload after signing in.');
+    const headers = new Headers(args[1]?.headers);
+    if (expectedOwner) headers.set('X-Contacts-Owner', expectedOwner);
+    if (boundListId) headers.set('X-Contacts-List', boundListId);
+    args[1] = { ...args[1], headers };
+    const writing = args[1]?.method && args[1].method !== 'GET';
+    const requestVersion = identityVersion;
+    if (writing) { pendingWrites += 1; stateVersion += 1; }
+    try {
+      const response = await window.fetch(...args);
+      if (releasing) return response;
+      if (requestVersion !== identityVersion) {
+        if (response.ok && args[1]?.method === 'POST' && String(args[0]).endsWith('/reservation')) return response;
+        throw new Error('Contacts verification changed.');
+      }
+      const identityError = (response.status === 409 || response.status === 404) && (await response.clone().json().catch(() => null))?.error?.code === 'IDENTITY_CHANGED';
+      if (requestVersion !== identityVersion) throw new Error('Contacts verification changed.');
+      if (identityError) quarantine('The signed-in account has changed. Your information is hidden for privacy; sign in to the original account and retry.', true);
+      if (response.status === 401 || response.status === 403) quarantine('Your session or access has changed. Your information is hidden for privacy; sign in to the original account and retry.', true);
+      if (response.status === 404 && snapshot && !writing && ['/api/my/contacts', '/api/my/contacts/revision', '/api/my/contacts/notes'].includes(args[0])) {
+        quarantine('Contacts are not available for the signed-in account. Your information is hidden for privacy.', true);
+      }
+      if (quarantined && !(args[1]?.method === 'POST' && String(args[0]).endsWith('/reservation'))) throw new Error('Contacts are unavailable. Reload after signing in.');
+      if (!(args[1]?.method === 'POST' && String(args[0]).endsWith('/reservation'))) {
+        for (const method of ['json', 'blob']) {
+          const read = response[method].bind(response);
+          response[method] = async () => {
+            const body = await read();
+            if (requestVersion !== identityVersion) throw new Error('Contacts verification changed.');
+            return body;
+          };
+        }
+      }
+      return response;
+    }
+    finally { if (writing) { pendingWrites -= 1; stateVersion += 1; retryDeferred(); } }
+  };
   const tabId = crypto.randomUUID();
   let activeEditor = null;
   let renderPending = false;
   let snapshot = null;
+  let loadSequence = 0;
   let popoverNotes = Object.create(null);
+  if (!sampleMode) document.getElementById('contact-popover-notes')?.remove();
+  const formDefaults = new WeakMap();
+  const formValue = form => JSON.stringify(Array.from(form.elements, control => {
+    if (control.type === 'select-multiple') return Array.from(control.selectedOptions, option => option.value);
+    if (control.type === 'checkbox' || control.type === 'radio') return control.checked;
+    if (control.type === 'file') return Array.from(control.files, file => [file.name, file.size, file.lastModified]);
+    return control.value;
+  }));
+  const rememberForm = form => formDefaults.set(form, formValue(form));
+  const hasDraft = () => Array.from(document.querySelectorAll('form')).some(form => formDefaults.has(form) && formDefaults.get(form) !== formValue(form))
+    || Boolean(document.getElementById('contact-import-source')?.value || document.getElementById('contact-import-file')?.files.length);
+  document.addEventListener('input', () => { stateVersion += 1; queueMicrotask(retryDeferred); }, true);
+  document.addEventListener('change', () => { stateVersion += 1; queueMicrotask(retryDeferred); }, true);
   const text = value => value == null ? '' : String(value);
-  const setStatus = value => { status.textContent = value; };
+  const setStatus = value => { if (!quarantined) status.textContent = value; };
+  ${isSample ? '' : contactsExportScript()}
+  function retryDeferred() {
+    if (refreshDeferred && !quarantined && !activeEditor && !pendingWrites && !pendingLoads && !hasDraft()) {
+      refreshDeferred = false;
+      void revalidate();
+    }
+  }
+  async function readContacts(url) {
+    const response = await fetch(url, { headers: { Accept: 'application/json' }, cache: 'no-store' });
+    if (!response.ok) throw new Error('Could not refresh Contacts (' + response.status + ').');
+    return response.json();
+  }
+  function checkIdentity(revision, expected) {
+    if (expected && revision.id !== expected.id) {
+      quarantine('The signed-in account has changed. Your information is hidden for privacy.', true);
+      throw new Error('Contacts account changed.');
+    }
+    if (!revision.id || !Number.isSafeInteger(revision.listRevision)) throw new Error('Could not verify Contacts revision.');
+  }
+  async function coherentSnapshot(expected) {
+    for (let attempt = 0; attempt < 3; attempt += 1) {
+      const revision = await readContacts('/api/my/contacts/revision');
+      checkIdentity(revision, expected);
+      const [nextSnapshot, notes] = await Promise.all([readContacts('/api/my/contacts'), readContacts('/api/my/contacts/notes')]);
+      checkIdentity(nextSnapshot, revision);
+      const confirmed = await readContacts('/api/my/contacts/revision');
+      checkIdentity(confirmed, revision);
+      if (revision.listRevision === nextSnapshot.listRevision && revision.listRevision === confirmed.listRevision &&
+          Array.isArray(nextSnapshot.contacts) && Array.isArray(nextSnapshot.groups) && notes && notes.byTarget &&
+          typeof notes.byTarget === 'object' && !Array.isArray(notes.byTarget)) return { nextSnapshot, notes: notes.byTarget };
+    }
+    throw new Error('Contacts changed while loading. Try again.');
+  }
   async function loadSnapshot() {
+    const sequence = ++loadSequence;
+    pendingLoads += 1;
+    stateVersion += 1;
+    try {
     if (sampleMode) {
       const fixture = JSON.parse(document.getElementById('contact-sample-snapshot').textContent || '{}');
       snapshot = fixture;
@@ -211,7 +459,7 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
       popoverNotes = JSON.parse(embeddedNotes.textContent || '{"byTarget":{}}').byTarget || Object.create(null);
       render();
       setStatus('Sample data only · ' + snapshot.contacts.length + ' contacts');
-      window.dispatchEvent(new CustomEvent('servewell-contacts-snapshot', { detail: { snapshot, notes: popoverNotes } }));
+      window.dispatchEvent(new CustomEvent('servewell-contacts-snapshot', { detail: { snapshot, notes: popoverNotes, sample: true } }));
       return;
     }
     let response = await fetch('/api/my/contacts', { headers: { Accept: 'application/json' } });
@@ -220,11 +468,50 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
       if (!initialized.ok) throw new Error('Could not initialize Contacts (' + initialized.status + ').');
       response = await fetch('/api/my/contacts', { headers: { Accept: 'application/json' } });
     }
-    if (!response.ok) throw new Error(response.status === 404 ? 'Contacts are not available for this account.' : 'Could not load Contacts (' + response.status + ').');
-    snapshot = await response.json();
+    if (!response.ok) throw new Error(response.status === 404 ? 'Contacts are not available for this account.' : 'Could not load Contacts (error code ' + response.status + ').');
+    const initialSnapshot = await response.json();
+    checkIdentity(initialSnapshot, snapshot);
+    boundListId = initialSnapshot.id;
+    const loaded = await coherentSnapshot(initialSnapshot);
+    if (quarantined || sequence !== loadSequence) return;
+    snapshot = loaded.nextSnapshot;
+    popoverNotes = loaded.notes;
     render();
     setStatus(snapshot.contacts.length + (snapshot.contacts.length === 1 ? ' contact' : ' contacts'));
-    window.dispatchEvent(new CustomEvent('servewell-contacts-snapshot', { detail: { snapshot, notes: popoverNotes } }));
+    window.dispatchEvent(new CustomEvent('servewell-contacts-snapshot', { detail: { snapshot, notes: popoverNotes, ownerId: expectedOwner } }));
+    } finally { pendingLoads -= 1; stateVersion += 1; retryDeferred(); }
+  }
+  let revalidating = false;
+  let revalidateAgain = false;
+  async function revalidate() {
+    if (sampleMode || quarantined || !snapshot) return;
+    if (revalidating) { revalidateAgain = true; return; }
+    revalidating = true;
+    const version = stateVersion;
+    const currentSnapshot = snapshot;
+    const safe = () => stateVersion === version && snapshot === currentSnapshot && !activeEditor && !pendingWrites && !pendingLoads && !hasDraft();
+    try {
+      const revision = await readContacts('/api/my/contacts/revision');
+      checkIdentity(revision, currentSnapshot);
+      if (!safe()) { refreshDeferred = true; return; }
+      if (revision.listRevision === currentSnapshot.listRevision) return;
+      const loaded = await coherentSnapshot(currentSnapshot);
+      if (!safe()) { refreshDeferred = true; return; }
+      snapshot = loaded.nextSnapshot;
+      popoverNotes = loaded.notes;
+      stateVersion += 1;
+      render(true);
+      setStatus(snapshot.contacts.length + (snapshot.contacts.length === 1 ? ' contact' : ' contacts'));
+      window.dispatchEvent(new CustomEvent('servewell-contacts-snapshot', { detail: { snapshot, notes: popoverNotes, ownerId: expectedOwner } }));
+    } catch (error) {
+      if (safe()) setStatus(error.message || 'Could not refresh Contacts.');
+      else if (!quarantined && snapshot === currentSnapshot) refreshDeferred = true;
+    }
+    finally {
+      revalidating = false;
+      if (revalidateAgain) { revalidateAgain = false; void revalidate(); }
+      else retryDeferred();
+    }
   }
   function makeText(tag, value) {
     const node = document.createElement(tag);
@@ -441,14 +728,18 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
     if (section.children.length) parent.append(section);
   }
   async function refreshPopoverNotes() {
-    const response = await fetch('/api/my/contacts/notes');
-    if (!response.ok) throw new Error('Could not refresh notes.');
-    popoverNotes = (await response.json()).byTarget || Object.create(null);
     await loadSnapshot();
   }
-  function render() {
+  function render(preserveView = false) {
+    if (quarantined || !snapshot) return;
     if (activeEditor) { renderPending = true; return; }
     renderPending = false;
+    const openPopover = preserveView === true ? list.querySelector('.contact-popover:popover-open') : null;
+    const openId = openPopover?.id;
+    const focused = document.activeElement;
+    const focusedIndex = openPopover && openPopover.contains(focused) ? Array.from(openPopover.querySelectorAll('button, input, select, textarea, a, summary')).indexOf(focused) : -1;
+    const focusedTriggerId = preserveView === true && focused?.classList.contains('contact-trigger') ? focused.parentElement?.id : null;
+    const privateOpen = Boolean(openPopover?.querySelector('.private-notes[open]'));
     const terms = search.value.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
     const selectedFields = Array.from(document.querySelectorAll('[data-search-field]:checked')).map(input => input.dataset.searchField);
     const groupFilter = document.getElementById('group-filter').value;
@@ -488,6 +779,10 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
       popover.id = 'contact-popover-' + contact.id;
       popover.className = 'contact-popover';
       popover.setAttribute('popover', 'auto');
+      popover.addEventListener('beforetoggle', event => {
+        stateVersion += 1;
+        if (event.newState !== 'open' || popover.dataset.initialized) return;
+        popover.dataset.initialized = 'true';
       const close = document.createElement('button');
       close.type = 'button';
       close.className = 'contact-popover-close';
@@ -751,6 +1046,7 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
             try { await reservationRequest('DELETE', previous.leaseId, true); } catch {}
           }
           render();
+          retryDeferred();
         }
         editButton.addEventListener('click', async () => {
           if (activeEditor) { setStatus('Finish editing the open contact first.'); return; }
@@ -760,6 +1056,7 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
           const openingAbort = new AbortController();
           activeEditor = {
             renew: renewLease,
+            cancelOpening: () => { if (opening) { cancelled = true; openingAbort.abort(); } },
             tick: () => {
               if (!lease) return;
               const now = Date.now();
@@ -783,7 +1080,7 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
               }
               if (lease) {
                 const previous = lease;
-                if (opening) lease = null;
+                lostLease('Reservation released. Your draft is still here; reacquire the reservation to save.');
                 void reservationRequest('DELETE', previous.leaseId, true).catch(() => {});
               }
             }
@@ -820,6 +1117,7 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
             if (!cancelled) setStatus(error.message || 'Could not reserve this contact.');
             editButton.disabled = false;
             if (renderPending) render();
+            retryDeferred();
           }
         });
         close.addEventListener('click', () => {
@@ -879,6 +1177,7 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
         });
         body.append(editButton, editForm);
         if (canEdit) {
+
         const form = document.createElement('form');
         form.className = 'friend-form';
         const label = document.createElement('label');
@@ -942,21 +1241,34 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
       }
       if (footer.children.length) body.append(footer);
       popover.append(body);
+      popover.querySelectorAll('form').forEach(rememberForm);
+      });
       article.append(popover);
       list.append(article);
     }
+    if (openId) {
+      const restored = document.getElementById(openId);
+      if (restored) {
+        restored.showPopover();
+        if (privateOpen) { const details = restored.querySelector('.private-notes'); if (details) details.open = true; }
+        if (focusedIndex >= 0) restored.querySelectorAll('button, input, select, textarea, a, summary')[focusedIndex]?.focus();
+      }
+    } else if (focusedTriggerId) document.getElementById(focusedTriggerId)?.querySelector('.contact-trigger')?.focus();
   }
   search.addEventListener('input', render);
-  setInterval(() => activeEditor?.tick(), 1000);
-  window.addEventListener('focus', () => { if (activeEditor) void activeEditor.renew(); });
-  window.addEventListener('online', () => { if (activeEditor) void activeEditor.renew(); });
-  document.addEventListener('visibilitychange', () => { if (!document.hidden && activeEditor) void activeEditor.renew(); });
+  setInterval(() => { if (!quarantined) activeEditor?.tick(); }, 1000);
+  if (!expectedOwner) {
+    const resume = () => { if (activeEditor) void activeEditor.renew(); void revalidate(); };
+    window.addEventListener('focus', resume);
+    window.addEventListener('online', resume);
+  }
   window.addEventListener('pagehide', () => activeEditor?.release());
   document.querySelectorAll('[data-search-field]').forEach(input => input.addEventListener('change', render));
   document.getElementById('group-filter').addEventListener('change', render);
   const createForm = document.getElementById('contact-create-form');
   if (createForm) setupReferenceEditor(createForm.elements.otherNotes);
   const createBirthdateFields = createForm ? addBirthdateSelectors(document.getElementById('create-birthdate-selects'), '', 'birthdate-') : null;
+  if (createForm) rememberForm(createForm);
   if (createForm) createForm.addEventListener('submit', async event => {
     event.preventDefault();
     const submit = createForm.querySelector('button[type="submit"]');
@@ -1058,22 +1370,76 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
       confirmButton.hidden = true;
     } finally { confirmButton.disabled = false; }
   });
-  window.addEventListener('load', () => {
+  const importTemplate = document.getElementById('contact-import-template');
+  const copyTemplate = document.getElementById('contact-import-copy-template');
+  if (copyTemplate && importTemplate) copyTemplate.addEventListener('click', async () => {
     try {
-      const embedded = document.getElementById('contact-popover-notes');
-      popoverNotes = JSON.parse(embedded.textContent || '{"byTarget":{}}').byTarget || Object.create(null);
-      if (snapshot) {
-        render();
-        window.dispatchEvent(new CustomEvent('servewell-contacts-snapshot', { detail: { snapshot, notes: popoverNotes } }));
-      }
-    } catch { setStatus('Could not read contact notes.'); }
-  }, { once: true });
+      await navigator.clipboard.writeText(importTemplate.value);
+      copyTemplate.textContent = 'Copied';
+      setTimeout(() => { copyTemplate.textContent = 'Copy template'; }, 1500);
+    } catch {
+      importTemplate.select();
+      document.execCommand('copy');
+      copyTemplate.textContent = 'Copied';
+      setTimeout(() => { copyTemplate.textContent = 'Copy template'; }, 1500);
+    }
+  });
   loadSnapshot().catch(error => setStatus(error.message || 'Could not load Contacts.'));
 })();
 </script></body></html>`;
 }
 
-export function privateContactTrashPage(canRestore: boolean): string {
+function contactPageGuardScript(ownerId: string, hasInitialLoad = true): string {
+  return `
+  const expectedOwner = ${safeJsonForHtml(ownerId)};
+  let boundListId = null;
+  let quarantined = false;
+  let initialLoadComplete = false;
+  let initialLoadVersion = null;
+  const onShield = () => {};
+  const onRestore = () => {
+    if (${hasInitialLoad} && !initialLoadComplete && initialLoadVersion !== identityVersion) startInitialLoad();
+  };
+  const onIdentityChanged = () => {};
+  ${identityShieldScript()}
+  function startInitialLoad() {
+    const version = initialLoadVersion = identityVersion;
+    load().then(() => { initialLoadComplete = true; }).catch(error => {
+      if (!quarantined && version === identityVersion) status.textContent = error.message || 'Could not load Contacts.';
+    });
+  }
+  function assertAvailable() { if (quarantined) throw new Error('Contacts are unavailable. Reload after signing in.'); }
+  function bindList(id) {
+    assertAvailable();
+    if (!id || (boundListId && boundListId !== id)) { quarantine(); assertAvailable(); }
+    boundListId = id;
+  }
+  const fetch = async (url, options = {}) => {
+    assertAvailable();
+    const requestVersion = identityVersion;
+    const headers = new Headers(options.headers);
+    if (expectedOwner) headers.set('X-Contacts-Owner', expectedOwner);
+    if (boundListId) headers.set('X-Contacts-List', boundListId);
+    const response = await window.fetch(url, { ...options, headers });
+    if (requestVersion !== identityVersion) throw new Error('Contacts verification changed.');
+    const identityError = (response.status === 409 || response.status === 404) && (await response.clone().json().catch(() => null))?.error?.code === 'IDENTITY_CHANGED';
+    if (requestVersion !== identityVersion) throw new Error('Contacts verification changed.');
+    if (response.status === 401 || response.status === 403 || identityError) quarantine(undefined, true);
+    assertAvailable();
+    for (const method of ['json', 'blob']) {
+      const read = response[method].bind(response);
+      response[method] = async () => {
+        const body = await read();
+        if (requestVersion !== identityVersion) throw new Error('Contacts verification changed.');
+        return body;
+      };
+    }
+    return response;
+  };
+`;
+}
+
+export function privateContactTrashPage(canRestore: boolean, ownerId = ''): string {
   return `<!doctype html><html lang="en"><head>${privateHead}<title>Contacts Trash | ServeWell.Net</title>
 <style>
 main { max-width: 70rem; }
@@ -1085,17 +1451,30 @@ main { max-width: 70rem; }
 .restore-controls label { flex: 1 1 18rem; }
 .status { min-height: 1.5em; }
 </style></head><body><main data-can-restore="${canRestore ? 'true' : 'false'}">
-<header class="page-head"><p><a href="/my/contacts/">Contacts</a> · <a href="/api/my/contacts/export.csv" download>Export CSV</a> · <a href="/my/">My</a></p><h1>Contacts Trash</h1></header>
+<header class="page-head"><p><a href="/my/contacts/">Contacts</a> · <a id="contacts-export" href="/api/my/contacts/export.csv" download>Export&nbsp;CSV</a> · <a href="/my/">Account</a></p><h1>Contacts Trash</h1><p id="export-status" role="status" aria-live="polite"></p></header>
 <p id="trash-status" class="status" role="status" aria-live="polite">Loading Trash…</p>
 <p id="trash-empty" hidden>Trash is empty.</p><section id="trash-list"></section>
-</main><script>
+</main><script src="/js/servewell-app-shell.js"></script><script>
 (() => {
   const root = document.querySelector('main');
   const canRestore = root.dataset.canRestore === 'true';
   const list = document.getElementById('trash-list');
   const status = document.getElementById('trash-status');
   const empty = document.getElementById('trash-empty');
+  ${contactPageGuardScript(ownerId)}
+  ${contactsExportScript()}
   async function load() {
+    if (!boundListId) {
+      const revision = await fetch('/api/my/contacts/revision');
+      if (revision.status === 404) {
+        list.replaceChildren();
+        empty.hidden = false;
+        status.textContent = '0 contacts in Trash';
+        return;
+      }
+      if (!revision.ok) throw new Error('Could not load Trash (' + revision.status + ').');
+      bindList((await revision.json()).id);
+    }
     const response = await fetch('/api/my/contacts/trash');
     if (!response.ok) throw new Error('Could not load Trash (' + response.status + ').');
     const data = await response.json();
@@ -1131,7 +1510,7 @@ main { max-width: 70rem; }
             const result = await response.json();
             if (!response.ok) throw new Error(result.error?.message || 'Could not restore contact.');
             await load();
-          } catch (error) { status.textContent = error.message || 'Could not restore contact.'; }
+          } catch (error) { if (!quarantined) status.textContent = error.message || 'Could not restore contact.'; }
           finally { button.disabled = false; }
         });
         article.append(controls);
@@ -1139,12 +1518,12 @@ main { max-width: 70rem; }
       list.append(article);
     }
   }
-  load().catch(error => { status.textContent = error.message || 'Could not load Trash.'; });
+  startInitialLoad();
 })();
 </script></body></html>`;
 }
 
-export function privateContactGroupsPage(canEdit: boolean): string {
+export function privateContactGroupsPage(canEdit: boolean, ownerId = ''): string {
   return `<!doctype html><html lang="en"><head>${privateHead}<title>Contact groups | ServeWell.Net</title>
 <style>
 main { max-width: 58rem; }
@@ -1155,21 +1534,23 @@ main { max-width: 58rem; }
 .group-row form input { width: 100%; box-sizing: border-box; }
 .status { min-height: 1.5em; }
 </style></head><body><main data-can-edit="${canEdit ? 'true' : 'false'}">
-<header class="page-head"><p><a href="/my/contacts/">Contacts</a> · <a href="/my/">My</a></p><h1>Contact groups</h1></header>
+<header class="page-head"><p><a href="/my/contacts/">Contacts</a> · <a href="/my/">Account</a></p><h1>Contact groups</h1></header>
 <p id="group-status" class="status" role="status" aria-live="polite">Loading groups…</p>
 ${canEdit ? `<form id="group-create-form"><label>New group <input name="groupName" maxlength="200" required></label> <button type="submit">Create group</button></form>` : ''}
 <section id="group-list" aria-label="Contact groups"></section>
-</main><script>
+</main><script src="/js/servewell-app-shell.js"></script><script>
 (() => {
   const root = document.querySelector('main');
   const canEdit = root.dataset.canEdit === 'true';
   const list = document.getElementById('group-list');
   const status = document.getElementById('group-status');
+  ${contactPageGuardScript(ownerId)}
   let snapshot;
   async function load() {
     const response = await fetch('/api/my/contacts');
     if (!response.ok) throw new Error('Could not load groups (' + response.status + ').');
     snapshot = await response.json();
+    bindList(snapshot.id);
     render();
     status.textContent = snapshot.groups.length + (snapshot.groups.length === 1 ? ' group' : ' groups');
   }
@@ -1203,7 +1584,7 @@ ${canEdit ? `<form id="group-create-form"><label>New group <input name="groupNam
             const result = await response.json();
             if (!response.ok) throw new Error(result.error?.message || 'Could not rename group.');
             await load();
-          } catch (error) { status.textContent = error.message || 'Could not rename group.'; }
+          } catch (error) { if (!quarantined) status.textContent = error.message || 'Could not rename group.'; }
           finally { save.disabled = false; }
         });
         const remove = document.createElement('button');
@@ -1219,7 +1600,7 @@ ${canEdit ? `<form id="group-create-form"><label>New group <input name="groupNam
             const result = await response.json();
             if (!response.ok) throw new Error(result.error?.message || 'Could not delete group.');
             await load();
-          } catch (error) { status.textContent = error.message || 'Could not delete group.'; }
+          } catch (error) { if (!quarantined) status.textContent = error.message || 'Could not delete group.'; }
           finally { remove.disabled = false; }
         });
         row.append(save, remove);
@@ -1240,10 +1621,10 @@ ${canEdit ? `<form id="group-create-form"><label>New group <input name="groupNam
       const result = await response.json();
       if (!response.ok) throw new Error(result.error?.message || 'Could not create group.');
       createForm.reset(); await load();
-    } catch (error) { status.textContent = error.message || 'Could not create group.'; }
+    } catch (error) { if (!quarantined) status.textContent = error.message || 'Could not create group.'; }
     finally { button.disabled = false; }
   });
-  load().catch(error => { status.textContent = error.message || 'Could not load groups.'; });
+  startInitialLoad();
 })();
 </script></body></html>`;
 }
@@ -1269,7 +1650,7 @@ function describeType(type: FieldType): string {
 
 export function privateFieldsPage(fields: SchemaField[], version: number): string {
   const rows = fields.map(field => `<tr><th scope="row">${escapeText(field.label)}</th><td>${escapeText(describeType(field.type))}</td><td>${field.required ? 'Required' : 'Optional'}</td></tr>`).join('');
-  return `<!doctype html><html lang="en"><head>${privateHead}<title>Contact fields | ServeWell.Net</title></head><body><main><h1>Contact fields</h1><p>Origin: <a href="/form-templates/contact/v${version}">Contact v${version}</a></p><table><thead><tr><th>Field</th><th>Type</th><th>Requirement</th></tr></thead><tbody>${rows}</tbody></table><p><a href="/my/">My</a></p></main></body></html>`;
+  return `<!doctype html><html lang="en"><head>${privateHead}<title>Contact fields | ServeWell.Net</title></head><body><main><h1>Contact fields</h1><p>Origin: <a href="/form-templates/contact/v${version}">Contact v${version}</a></p><table><thead><tr><th>Field</th><th>Type</th><th>Requirement</th></tr></thead><tbody>${rows}</tbody></table><p><a href="/my/">Account</a></p></main></body></html>`;
 }
 
 export function publicContactTemplatePage(fields: SchemaField[], version: number): string {

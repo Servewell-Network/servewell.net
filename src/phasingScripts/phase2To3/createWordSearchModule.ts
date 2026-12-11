@@ -41,6 +41,8 @@ let contactsLoadPromise: Promise<boolean> | null = null;
 let contactsGeneration = 0;
 let contactsAuthenticated: boolean | null = null;
 let contactsAuthKey: string | null = null;
+let contactsOwner: string | null = null;
+let contactsPageSearchQuarantined = false;
 
 function normalizeContactsNotes(value: unknown): ContactsSearchNotes {
   if (!value || typeof value !== 'object' || Array.isArray(value)) return {};
@@ -54,6 +56,23 @@ function normalizeContactsNotes(value: unknown): ContactsSearchNotes {
     notes[target] = entries.filter(entry => entry && typeof entry.body === 'string');
   }
   return notes;
+}
+
+function rejectContactsAuthorization(status: number, owner: string): boolean {
+  if (![401, 403, 404, 409].includes(status) || contactsOwner !== owner) return false;
+  contactsGeneration++;
+  contactsOwner = null;
+  contactsAuthKey = null;
+  contactsSnapshot = null;
+  contactsNotes = {};
+  contactsLoadPromise = null;
+  document.getElementById('ws-contacts-group-options')?.replaceChildren();
+  if (activeScope === 'contacts') {
+    activeSearchId++;
+    clearDisplay();
+    setStatus(status === 401 ? 'Sign in to search Contacts.' : status === 409 ? 'Confirming account…' : 'Contacts search is not available for this account. Visit My pages to request access.');
+  }
+  return true;
 }
 
 // ---------------------------------------------------------------------------
@@ -465,12 +484,16 @@ function injectOnce(): void {
   syncSearchScopeUi();
   scopeRadios.forEach(radio => radio.addEventListener('change', () => {
     if (!radio.checked) return;
+    activeSearchId++;
     activeScope = radio.value as SearchScope;
     syncSearchScopeUi();
     clearDisplay();
     const query = (document.getElementById(INPUT_ID) as HTMLInputElement | null)?.value || '';
     if (activeScope === 'contacts') {
-      void ensureContactsSnapshot().then(ready => { if (ready && query) void handleInput(query); });
+      const searchId = activeSearchId;
+      void ensureContactsSnapshot().then(ready => {
+        if (ready && query && searchId === activeSearchId && activeScope === 'contacts') void handleInput(query);
+      });
     } else if (query) void handleInput(query);
   }));
   document.querySelectorAll<HTMLInputElement>('[data-contacts-search-field]').forEach(input => input.addEventListener('change', () => {
@@ -478,7 +501,8 @@ function injectOnce(): void {
   }));
   window.addEventListener('servewell-contacts-snapshot', event => {
     const detail = (event as CustomEvent).detail;
-    if (contactsAuthenticated === false && !document.getElementById('contact-sample-snapshot')) return;
+    const sample = detail?.sample === true && document.getElementById('contact-sample-snapshot');
+    if (!sample && (!contactsOwner || detail?.ownerId !== contactsOwner)) return;
     if (!detail?.snapshot || !Array.isArray(detail.snapshot.contacts) || !Array.isArray(detail.snapshot.groups)) return;
     contactsGeneration++;
     contactsSnapshot = detail.snapshot as ContactsSearchSnapshot;
@@ -490,12 +514,24 @@ function injectOnce(): void {
   window.addEventListener('servewell-auth-changed', event => {
     const detail = (event as CustomEvent).detail;
     const authenticated = Boolean(detail?.authenticated);
-    const authKey = JSON.stringify([authenticated, detail?.userId || detail?.email || '', Array.isArray(detail?.roles) ? [...detail.roles].sort() : []]);
+    const owner = authenticated && typeof detail?.userId === 'string' && detail.userId ? detail.userId : null;
+    if (window.location.pathname === '/my/contacts/' && !document.getElementById('contact-sample-snapshot')) {
+      if (detail?.source === 'contacts-shield' && authenticated && owner) {
+        contactsPageSearchQuarantined = false;
+      } else if (detail?.status === 'pending' || detail?.status === 'unavailable' || !owner || (contactsOwner && owner !== contactsOwner)) {
+        contactsPageSearchQuarantined = true;
+        if (activeScope === 'this-page') {
+          activeSearchId++;
+          clearDisplay();
+        }
+      }
+    }
+    const authKey = JSON.stringify([authenticated, owner, Array.isArray(detail?.roles) ? [...detail.roles].sort() : []]);
     const initial = contactsAuthenticated === null;
     if (!initial && authKey === contactsAuthKey) return;
     contactsAuthenticated = authenticated;
     contactsAuthKey = authKey;
-    if (initial && (authenticated || document.getElementById('contact-sample-snapshot'))) return;
+    contactsOwner = owner;
     contactsGeneration++;
     contactsSnapshot = null;
     contactsNotes = {};
@@ -504,7 +540,9 @@ function injectOnce(): void {
     if (activeScope === 'contacts') {
       activeSearchId++;
       clearDisplay();
-      if (!authenticated) setStatus('Sign in to search Contacts.');
+      const query = (document.getElementById(INPUT_ID) as HTMLInputElement | null)?.value || '';
+      if (query || document.getElementById('contact-sample-snapshot')) void handleInput(query);
+      else if (!owner) setStatus(authenticated ? 'Confirming account…' : 'Sign in to search Contacts.');
     }
   });
   // Wire popovertarget on both search buttons so browser handles open/close/dismiss.
@@ -524,6 +562,7 @@ function injectOnce(): void {
       }
     } else {
       // Clear on close so it's fresh next open.
+      activeSearchId++;
       const inp = document.getElementById(INPUT_ID) as HTMLInputElement | null;
       if (inp) inp.value = '';
       clearDisplay();
@@ -603,27 +642,38 @@ function populateContactsGroupFilter(): void {
 async function ensureContactsSnapshot(): Promise<boolean> {
   if (contactsSnapshot) return true;
   if (contactsLoadPromise) return contactsLoadPromise;
-  if (contactsAuthenticated === false && !document.getElementById('contact-sample-snapshot')) {
-    setStatus('Sign in to search Contacts.');
+  const sample = document.getElementById('contact-sample-snapshot');
+  if (sample) {
+    try {
+      const snapshot = JSON.parse(sample.textContent || '{}') as ContactsSearchSnapshot;
+      if (!Array.isArray(snapshot.contacts) || !Array.isArray(snapshot.groups)) throw new Error('Invalid sample.');
+      contactsSnapshot = snapshot;
+      contactsNotes = normalizeContactsNotes(JSON.parse(document.getElementById('contact-popover-notes')?.textContent || '{}'));
+      populateContactsGroupFilter();
+      return true;
+    } catch {
+      setStatus('Could not load Contacts.');
+      return false;
+    }
+  }
+  if (!contactsOwner) {
+    setStatus(contactsAuthenticated === false ? 'Sign in to search Contacts.' : 'Confirming account…');
     return false;
   }
+  const owner = contactsOwner;
   const generation = contactsGeneration;
   contactsLoadPromise = (async () => {
     setStatus('Loading Contacts…');
     try {
-      const response = await fetch('/api/my/contacts', { headers: { Accept: 'application/json' } });
+      const response = await fetch('/api/my/contacts', { headers: { Accept: 'application/json', 'X-Contacts-Owner': owner }, cache: 'no-store' });
+      if (rejectContactsAuthorization(response.status, owner)) return false;
       if (generation !== contactsGeneration) return false;
-      if (response.status === 401) { setStatus('Sign in to search Contacts.'); return false; }
-      if (response.status === 403 || response.status === 404) { setStatus('Contacts search is not available for this account. Visit My pages to request access.'); return false; }
       if (!response.ok) throw new Error('Could not load Contacts.');
       const snapshot = await response.json() as ContactsSearchSnapshot;
       if (generation !== contactsGeneration) return false;
-      const notesResponse = await fetch('/api/my/contacts/notes', { headers: { Accept: 'application/json' } });
+      const notesResponse = await fetch('/api/my/contacts/notes', { headers: { Accept: 'application/json', 'X-Contacts-Owner': owner }, cache: 'no-store' });
+      if (rejectContactsAuthorization(notesResponse.status, owner)) return false;
       if (generation !== contactsGeneration) return false;
-      if (notesResponse.status === 401 || notesResponse.status === 403) {
-        setStatus(notesResponse.status === 401 ? 'Sign in to search Contacts.' : 'Contacts search is not available for this account. Visit My pages to request access.');
-        return false;
-      }
       const notes = notesResponse.ok ? normalizeContactsNotes(await notesResponse.json()) : {};
       if (generation !== contactsGeneration) return false;
       contactsSnapshot = snapshot;
@@ -700,6 +750,11 @@ async function handleContactsSearch(query: string, searchId: number): Promise<vo
 function handleThisPageSearch(query: string): void {
   const list = document.getElementById(RESULTS_ID);
   if (!(list instanceof HTMLUListElement)) return;
+  if (contactsPageSearchQuarantined && window.location.pathname === '/my/contacts/') {
+    list.replaceChildren();
+    setStatus('Contacts are hidden until account verification completes.');
+    return;
+  }
   const terms = query.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
   const page = document.querySelector('.chapter-page') || document.querySelector('main') || document.body;
   const text = page.textContent || '';

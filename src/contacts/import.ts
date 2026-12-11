@@ -194,22 +194,34 @@ export async function commitContactImport(database: D1Database, ownerId: string,
 	const rows = preview.rows || [];
 	const now = Date.now();
 	const statements: D1PreparedStatement[] = [];
-	for (const groupName of preview.newGroups || []) {
-		statements.push(database.prepare(`INSERT INTO contact_groups (id, list_id, group_name, normalized_group_name, created_at, updated_at)
-			VALUES (?, ?, ?, ?, ?, ?) ON CONFLICT(list_id, normalized_group_name) DO NOTHING`)
-			.bind(crypto.randomUUID(), list.id, groupName, normalizeNameKey(groupName), now, now));
-	}
 	const contactRows = rows.map(row => {
 		const values = row.values;
 		const uniqueName = values['contact.unique-name'] as string;
-		const contactId = crypto.randomUUID();
-		statements.push(database.prepare(`INSERT INTO contacts (id, list_id, unique_name, normalized_unique_name, casual_name, birthdate, other_notes, created_at, updated_at)
-			SELECT ?, ?, ?, ?, ?, ?, ?, ?, ? WHERE EXISTS (SELECT 1 FROM contact_lists WHERE id = ? AND owner_user_id = ? AND list_revision = ?)
-			ON CONFLICT(list_id, normalized_unique_name) WHERE deleted_at IS NULL DO NOTHING`)
-			.bind(contactId, list.id, uniqueName, normalizeNameKey(uniqueName), values['contact.casual-name'] || null, values['contact.birthdate'] || null,
-				values['contact.other-notes'] || null, now, now, list.id, ownerId, baseRevision));
-		return { id: contactId, groupNames: row.groupNames };
+		return {
+			id: crypto.randomUUID(), uniqueName, normalizedName: normalizeNameKey(uniqueName),
+			casualName: values['contact.casual-name'] || null, birthdate: values['contact.birthdate'] || null,
+			otherNotes: values['contact.other-notes'] || null, groupNames: row.groupNames
+		};
 	});
+	const contactsJson = JSON.stringify(contactRows);
+	const contactIdsJson = JSON.stringify(contactRows.map(contact => contact.id));
+	statements.push(database.prepare(`INSERT INTO contacts (id, list_id, unique_name, normalized_unique_name, casual_name, birthdate, other_notes, created_at, updated_at)
+		SELECT json_extract(import.value, '$.id'), ?, json_extract(import.value, '$.uniqueName'), json_extract(import.value, '$.normalizedName'),
+			json_extract(import.value, '$.casualName'), json_extract(import.value, '$.birthdate'), json_extract(import.value, '$.otherNotes'), ?, ?
+		FROM json_each(?) AS import
+		WHERE EXISTS (SELECT 1 FROM contact_lists WHERE id = ? AND owner_user_id = ? AND list_revision = ?)
+		AND NOT EXISTS (SELECT 1 FROM json_each(?) AS incoming CROSS JOIN contacts AS existing
+			WHERE existing.list_id = ? AND existing.deleted_at IS NULL
+			AND existing.normalized_unique_name = json_extract(incoming.value, '$.normalizedName'))`)
+		.bind(list.id, now, now, contactsJson, list.id, ownerId, baseRevision, contactsJson, list.id));
+	for (const groupName of preview.newGroups || []) {
+		statements.push(database.prepare(`INSERT INTO contact_groups (id, list_id, group_name, normalized_group_name, created_at, updated_at)
+			SELECT ?, ?, ?, ?, ?, ? WHERE EXISTS (SELECT 1 FROM contact_lists WHERE id = ? AND owner_user_id = ? AND list_revision = ?)
+			AND (SELECT COUNT(*) FROM contacts WHERE list_id = ? AND deleted_at IS NULL AND id IN (SELECT value FROM json_each(?))) = ?
+			ON CONFLICT(list_id, normalized_group_name) DO NOTHING`)
+			.bind(crypto.randomUUID(), list.id, groupName, normalizeNameKey(groupName), now, now,
+				list.id, ownerId, baseRevision, list.id, contactIdsJson, contactRows.length));
+	}
 	for (let index = 0; index < rows.length; index += 1) {
 		const notes = typeof rows[index].values['contact.other-notes'] === 'string' ? rows[index].values['contact.other-notes'] as string : '';
 		for (const targetId of parseContactReferenceIds(notes)) {
@@ -228,9 +240,9 @@ export async function commitContactImport(database: D1Database, ownerId: string,
 	}
 	statements.push(database.prepare(`UPDATE contact_lists SET list_revision = list_revision + 1, updated_at = ?
 		WHERE id = ? AND owner_user_id = ? AND list_revision = ?
-		AND (SELECT COUNT(*) FROM contacts WHERE list_id = ? AND deleted_at IS NULL AND id IN (${contactRows.map(() => '?').join(',')})) = ?
+		AND (SELECT COUNT(*) FROM contacts WHERE list_id = ? AND deleted_at IS NULL AND id IN (SELECT value FROM json_each(?))) = ?
 		RETURNING list_revision AS listRevision`)
-		.bind(now, list.id, ownerId, baseRevision, list.id, ...contactRows.map(contact => contact.id), contactRows.length));
+		.bind(now, list.id, ownerId, baseRevision, list.id, contactIdsJson, contactRows.length));
 	const results = await database.batch(statements);
 	const updated = results[results.length - 1].results[0] as { listRevision: number } | undefined;
 	if (!updated) return { status: 'stale' as const };

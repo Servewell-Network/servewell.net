@@ -1,693 +1,1118 @@
 import { expect, test } from '@playwright/test';
-import { privateContactsPage } from '../../src/privateArea';
+import { privateContactsPage, privateContactGroupsPage, privateContactTrashPage, privateIndexPage } from '../../src/privateArea';
 
-test('keeps the editor attached when filtering while notes are loading', async ({ page }) => {
-  const contact = { id: 'alice', uniqueName: 'Alice', casualName: '', birthdate: null, otherNotes: '', revision: 0, groupIds: [], friendIds: [] };
-  let releaseNotes!: () => void;
-  let notesRequested!: () => void;
-  const notesGate = new Promise<void>(resolve => { releaseNotes = resolve; });
-  const notesStarted = new Promise<void>(resolve => { notesRequested = resolve; });
-  const requests: string[] = [];
-  await page.route('**/my/contacts/', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(true) }));
+for (const stalledCheck of ['auth', 'revision'] as const) {
+  test(`times out a stalled ${stalledCheck} check and restores the group draft on retry`, async ({ page }) => {
+    await page.route('**/js/servewell-app-shell.js', route => route.fulfill({ contentType: 'application/javascript', body: '' }));
+    let stalled = false;
+    let release!: () => void;
+    const gate = new Promise<void>(resolve => { release = resolve; });
+    await page.addInitScript(() => {
+      const timeout = AbortSignal.timeout.bind(AbortSignal);
+      AbortSignal.timeout = () => timeout(100);
+    });
+    await page.route('**/my/contact-groups/', route => route.fulfill({ contentType: 'text/html', body: privateContactGroupsPage(true, 'owner-a') }));
+    await page.route('**/api/auth/me', async route => {
+      if (stalled && stalledCheck === 'auth') await gate;
+      await route.fulfill({ json: { authenticated: true, userId: 'owner-a' } }).catch(() => {});
+    });
+    await page.route('**/api/my/contacts**', async route => {
+      if (new URL(route.request().url()).pathname.endsWith('/revision')) {
+        if (stalled && stalledCheck === 'revision') await gate;
+        await route.fulfill({ json: { id: 'list-a', listRevision: 1 } }).catch(() => {});
+      } else await route.fulfill({ json: { id: 'list-a', listRevision: 1, contacts: [], groups: [{ id: 'g', groupName: 'Private group' }] } });
+    });
+    await page.goto('/my/contact-groups/');
+    const draft = page.locator('#group-create-form input');
+    await expect(page.locator('.group-row input')).toHaveValue('Private group');
+    await draft.fill('Sensitive draft');
+    stalled = true;
+    await page.evaluate(() => window.dispatchEvent(new Event('focus')));
+    await expect(page.locator('main')).toContainText('unavailable');
+    await expect(page.locator('main')).not.toContainText('Private group');
+    stalled = false;
+    await page.getByRole('button', { name: /retry account/i }).click();
+    await expect(draft).toHaveValue('Sensitive draft');
+    release();
+  });
+}
+
+test('shows empty Trash when the owner has no Contacts list', async ({ page }) => {
+  await page.route('**/js/servewell-app-shell.js', route => route.fulfill({ contentType: 'application/javascript', body: '' }));
+  await page.route('**/my/contacts/trash/', route => route.fulfill({ contentType: 'text/html', body: privateContactTrashPage(true, 'owner-a') }));
+  await page.route('**/api/my/contacts/revision', route => route.fulfill({ status: 404, json: { error: { code: 'NOT_FOUND' } } }));
+  await page.goto('/my/contacts/trash/');
+  await expect(page.locator('#trash-empty')).toBeVisible();
+  await expect(page.locator('#trash-status')).toHaveText('0 contacts in Trash');
+});
+
+test('creates, renames, and deletes groups with the bound identity', async ({ page }) => {
+  await page.route('**/js/servewell-app-shell.js', route => route.fulfill({ contentType: 'application/javascript', body: '' }));
+  let groups: { id: string; groupName: string }[] = [];
+  const methods: string[] = [];
+  await page.route('**/my/contact-groups/', route => route.fulfill({ contentType: 'text/html', body: privateContactGroupsPage(true, 'owner-a') }));
+  await page.route('**/api/my/contacts**', async route => {
+    const request = route.request();
+    expect(request.headers()['x-contacts-owner']).toBe('owner-a');
+    if (request.method() === 'GET') {
+      await route.fulfill({ json: { id: 'list-a', listRevision: 1, contacts: [], groups } });
+      return;
+    }
+    expect(request.headers()['x-contacts-list']).toBe('list-a');
+    methods.push(request.method());
+    if (request.method() === 'POST') groups = [{ id: 'g', groupName: request.postDataJSON().groupName }];
+    if (request.method() === 'PUT') groups = [{ id: 'g', groupName: request.postDataJSON().groupName }];
+    if (request.method() === 'DELETE') groups = [];
+    await route.fulfill({ json: {} });
+  });
+  await page.goto('/my/contact-groups/');
+  await expect(page.locator('#group-status')).toHaveText('0 groups');
+  await page.locator('#group-create-form input').fill('Friends');
+  await page.getByRole('button', { name: 'Create group' }).click();
+  const name = page.locator('.group-row input');
+  await expect(name).toHaveValue('Friends');
+  await name.fill('Family');
+  await page.getByRole('button', { name: 'Rename' }).click();
+  await expect(name).toHaveValue('Family');
+  page.once('dialog', dialog => dialog.accept());
+  await page.getByRole('button', { name: 'Delete', exact: true }).click();
+  await expect(page.locator('#group-status')).toHaveText('0 groups');
+  expect(methods).toEqual(['POST', 'PUT', 'DELETE']);
+});
+
+test('restores a trashed contact with the bound identity', async ({ page }) => {
+  await page.route('**/js/servewell-app-shell.js', route => route.fulfill({ contentType: 'application/javascript', body: '' }));
+  let restored = false;
+  await page.route('**/my/contacts/trash/', route => route.fulfill({ contentType: 'text/html', body: privateContactTrashPage(true, 'owner-a') }));
   await page.route('**/api/my/contacts**', async route => {
     const request = route.request();
     const path = new URL(request.url()).pathname;
-    requests.push(`${request.method()} ${path}`);
-    if (path === '/api/my/contacts') {
-      await route.fulfill({ json: { id: 'list', listRevision: 1, contacts: [contact], groups: [] } });
-    } else if (path === '/api/my/contacts/notes') {
-      notesRequested();
-      await notesGate;
-      await route.fulfill({ json: { byTarget: { alice: [{ id: 'note', body: 'Fresh note', isPrivate: false }] } } });
-    } else if (path.endsWith('/reservation')) {
-      await route.fulfill({ json: { leaseId: 'lease', revision: 0, leaseUntil: Date.now() + 300000 } });
-    } else {
-      await route.fulfill({ status: 404, json: {} });
+    expect(request.headers()['x-contacts-owner']).toBe('owner-a');
+    if (path.endsWith('/revision')) await route.fulfill({ json: { id: 'list-a', listRevision: 1 } });
+    else {
+      expect(request.headers()['x-contacts-list']).toBe('list-a');
+      if (request.method() === 'POST') {
+        expect(path).toBe('/api/my/contacts/trash/a/restore');
+        expect(request.postDataJSON()).toEqual({ baseRevision: 1, uniqueName: 'Restored Alice' });
+        restored = true;
+        await route.fulfill({ json: {} });
+      } else await route.fulfill({ json: { listRevision: 1, contacts: restored ? [] : [{ id: 'a', uniqueName: 'Alice', deletedAt: Date.now() }] } });
     }
   });
-  await page.goto('/my/contacts/');
-  await page.getByRole('button', { name: 'Alice', exact: true }).click();
-  await page.getByRole('button', { name: 'Edit contact' }).click();
-  await notesStarted;
-  await page.getByLabel('Filter contacts').fill('Bob');
-  releaseNotes();
-  const popover = page.locator('#contact-popover-alice');
-  await expect(popover.getByLabel('Unique Name')).toHaveValue('Alice');
-  await expect(popover.getByRole('textbox', { name: 'Note' })).toHaveValue('Fresh note');
-  await popover.getByLabel('Unique Name').fill('Alice draft');
-  await popover.getByRole('button', { name: 'Cancel' }).click();
-  await expect(page.getByRole('button', { name: 'Alice', exact: true })).toHaveCount(0);
-  await expect.poll(() => requests).toContain('DELETE /api/my/contacts/contact/alice/reservation');
+  await page.goto('/my/contacts/trash/');
+  await page.locator('.restore-controls input').fill('Restored Alice');
+  await page.getByRole('button', { name: 'Restore', exact: true }).click();
+  await expect(page.locator('#trash-empty')).toBeVisible();
+  expect(restored).toBe(true);
 });
 
-for (const outcome of ['cancel', 'failure'] as const) {
-  test(`clears a pending editor after ${outcome} while filtering`, async ({ page }) => {
-    const contact = { id: 'alice', uniqueName: 'Alice', casualName: '', birthdate: null, otherNotes: '', revision: 0, groupIds: [], friendIds: [] };
-    let releaseNotes!: () => void;
-    let notesRequested!: () => void;
-    const notesGate = new Promise<void>(resolve => { releaseNotes = resolve; });
-    const notesStarted = new Promise<void>(resolve => { notesRequested = resolve; });
-    let notesRequests = 0;
-    let releases = 0;
-    await page.route('**/my/contacts/', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(true) }));
+for (const view of ['groups', 'trash'] as const) {
+  test(`${view} uses the shared dark theme`, async ({ page }) => {
+    const path = view === 'groups' ? '/my/contact-groups/' : '/my/contacts/trash/';
+    await page.route('**' + path, route => route.fulfill({ contentType: 'text/html', body: view === 'groups' ? privateContactGroupsPage(true, 'owner-a') : privateContactTrashPage(true, 'owner-a') }));
+    await page.route('**/api/auth/me', route => route.fulfill({ json: { authenticated: true, userId: 'owner-a', roles: [] } }));
+    await page.route('**/api/my/contacts**', route => route.fulfill({ json: { id: 'list-a', listRevision: 1, contacts: [], groups: [] } }));
+    await page.goto(path);
+    await expect(page.locator('.app-bottombar')).toBeAttached();
+    await page.evaluate(() => { document.documentElement.dataset.theme = 'dark'; });
+    await expect(page.locator('body')).toHaveCSS('background-color', 'rgb(17, 19, 23)');
+    await expect(page.locator('main a').first()).toHaveCSS('color', 'rgb(138, 180, 255)');
+  });
+}
+
+test('shields and restores a draft after temporary identity verification failure', async ({ page }) => {
+  let release!: () => void;
+  let requested!: () => void;
+  const gate = new Promise<void>(resolve => { release = resolve; });
+  const started = new Promise<void>(resolve => { requested = resolve; });
+  let unavailable = true;
+  let writes = 0;
+  await page.route('**/js/servewell-app-shell.js', route => route.fulfill({ contentType: 'application/javascript', body: '' }));
+  await page.route('**/my/contacts/', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(true, undefined, true, true, undefined, false, 'owner-a') }));
+  await page.route('**/api/auth/me', async route => {
+    if (unavailable) { requested(); await gate; await route.fulfill({ status: 503, json: {} }); }
+    else await route.fulfill({ json: { authenticated: true, userId: 'owner-a' } });
+  });
+  await page.route('**/api/my/contacts**', async route => {
+    const request = route.request();
+    if (request.method() !== 'GET') writes++;
+    const path = new URL(request.url()).pathname;
+    if (path.endsWith('/revision')) await route.fulfill({ json: { id: 'list-a', listRevision: 1 } });
+    else if (path.endsWith('/notes')) await route.fulfill({ json: { byTarget: {} } });
+    else await route.fulfill({ json: { id: 'list-a', listRevision: 1, contacts: [], groups: [] } });
+  });
+  await page.goto('/my/contacts/');
+  await expect(page.locator('#contacts-status')).toContainText('0 contacts');
+  const draft = page.locator('#contact-create-form input[name="uniqueName"]');
+  await draft.fill('Sensitive draft');
+  await page.evaluate(() => window.dispatchEvent(new Event('focus')));
+  await started;
+  await expect(draft).toBeHidden();
+  release();
+  await expect(page.getByRole('button', { name: /retry/i })).toBeVisible();
+  expect(writes).toBe(0);
+  unavailable = false;
+  await page.getByRole('button', { name: /retry/i }).click();
+  await expect(draft).toBeVisible();
+  await expect(draft).toHaveValue('Sensitive draft');
+});
+
+for (const changedAccount of [null, 'owner-b'] as const) {
+  test(`recovers an editor draft after ${changedAccount ? 'an account switch' : 'signout'}`, async ({ page }) => {
+    let account: string | null = 'owner-a';
+    let writes = 0;
+    await page.route('**/js/servewell-app-shell.js', route => route.fulfill({ contentType: 'application/javascript', body: '' }));
+    await page.route('**/my/contacts/', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(true, undefined, true, true, undefined, false, 'owner-a') }));
+    await page.route('**/api/auth/me', route => route.fulfill({ json: account ? { authenticated: true, userId: account } : { authenticated: false } }));
     await page.route('**/api/my/contacts**', async route => {
       const request = route.request();
       const path = new URL(request.url()).pathname;
-      if (path === '/api/my/contacts') {
-        await route.fulfill({ json: { id: 'list', listRevision: 1, contacts: [contact], groups: [] } });
-      } else if (path === '/api/my/contacts/notes') {
-        notesRequests += 1;
-        if (notesRequests === 1) {
-          notesRequested();
-          await notesGate;
-          await route.fulfill({ status: 503, json: {} }).catch(() => {});
-        } else {
-          await route.fulfill({ json: { byTarget: {} } });
-        }
-      } else if (path.endsWith('/reservation')) {
-        if (request.method() === 'DELETE') releases += 1;
-        await route.fulfill({ json: { leaseId: 'lease', revision: 0, leaseUntil: Date.now() + 300000 } });
-      } else {
-        await route.fulfill({ status: 404, json: {} });
+      if (request.method() !== 'GET' && !path.endsWith('/reservation')) writes++;
+      if (path.endsWith('/reservation')) await route.fulfill({ json: { leaseId: 'lease-a', revision: 0, leaseUntil: Date.now() + 300000 } });
+      else if (path.endsWith('/revision')) await route.fulfill({ json: { id: 'list-a', listRevision: 1 } });
+      else if (path.endsWith('/notes')) await route.fulfill({ json: { byTarget: {} } });
+      else await route.fulfill({ json: { id: 'list-a', listRevision: 1, contacts: [{ id: 'alice', uniqueName: 'Private Alice', revision: 0, groupIds: [], friendIds: [] }], groups: [] } });
+    });
+    await page.goto('/my/contacts/');
+    await page.getByRole('button', { name: 'Private Alice', exact: true }).click();
+    await page.getByRole('button', { name: 'Edit contact' }).click();
+    await page.locator('.contact-edit-form').getByLabel('Unique Name').fill('Sensitive draft');
+    account = changedAccount;
+    await page.evaluate(detail => window.dispatchEvent(new CustomEvent('servewell-auth-changed', { detail })), account ? { authenticated: true, userId: account } : { authenticated: false });
+    await expect(page.locator('main')).not.toContainText('Private Alice');
+    await expect(page.locator('.contact-edit-form')).toHaveCount(0);
+    await page.getByRole('button', { name: /retry account/i }).click();
+    await expect(page.locator('main')).toContainText(account ? 'different account' : 'signed out');
+    expect(writes).toBe(0);
+    account = 'owner-a';
+    await page.getByRole('button', { name: /retry account/i }).click();
+    await expect(page.locator('.contact-edit-form').getByLabel('Unique Name')).toHaveValue('Sensitive draft');
+    await expect(page.getByRole('button', { name: 'Reacquire reservation' })).toBeVisible();
+  });
+}
+
+for (const view of ['groups', 'trash'] as const) {
+  test(`shields ${view} while offline and restores its draft for the same owner`, async ({ page }) => {
+    await page.route('**/js/servewell-app-shell.js', route => route.fulfill({ contentType: 'application/javascript', body: '' }));
+    let offline = true;
+    let writes = 0;
+    const path = view === 'groups' ? '/my/contact-groups/' : '/my/contacts/trash/';
+    await page.route('**' + path, route => route.fulfill({ contentType: 'text/html', body: view === 'groups' ? privateContactGroupsPage(true, 'owner-a') : privateContactTrashPage(true, 'owner-a') }));
+    await page.route('**/api/auth/me', route => offline ? route.abort('internetdisconnected') : route.fulfill({ json: { authenticated: true, userId: 'owner-a' } }));
+    await page.route('**/api/my/contacts**', async route => {
+      const request = route.request();
+      if (request.method() !== 'GET') writes++;
+      const apiPath = new URL(request.url()).pathname;
+      if (apiPath.endsWith('/revision')) await route.fulfill({ json: { id: 'list-a', listRevision: 1 } });
+      else if (view === 'groups') await route.fulfill({ json: { id: 'list-a', listRevision: 1, contacts: [], groups: [{ id: 'g', groupName: 'Private group' }] } });
+      else await route.fulfill({ json: { listRevision: 1, contacts: [{ id: 'a', uniqueName: 'Private contact', deletedAt: Date.now() }] } });
+    });
+    await page.goto(path);
+    const input = view === 'groups' ? page.locator('#group-create-form input') : page.locator('.restore-controls input');
+    await input.fill('Sensitive draft');
+    await input.evaluate(element => { (window as any).detachedForm = element.closest('form'); });
+    await page.evaluate(() => window.dispatchEvent(new Event('focus')));
+    await expect(page.locator('main')).toContainText('unavailable');
+    await expect(input).toHaveCount(0);
+    await expect(page.locator('main')).not.toContainText(view === 'groups' ? 'Private group' : 'Private contact');
+    await page.evaluate(() => (window as any).detachedForm.dispatchEvent(new Event('submit', { bubbles: true, cancelable: true })));
+    expect(writes).toBe(0);
+    offline = false;
+    await page.getByRole('button', { name: /retry account/i }).click();
+    await expect(input).toHaveValue('Sensitive draft');
+  });
+}
+
+test('ignores a stale same-owner verification after a newer account change', async ({ page }) => {
+  let release!: () => void;
+  let requested!: () => void;
+  const gate = new Promise<void>(resolve => { release = resolve; });
+  const started = new Promise<void>(resolve => { requested = resolve; });
+  await page.route('**/js/servewell-app-shell.js', route => route.fulfill({ contentType: 'application/javascript', body: '' }));
+  await page.route('**/my/contacts/', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(true, undefined, true, true, undefined, false, 'owner-a') }));
+  await page.route('**/api/auth/me', async route => { requested(); await gate; await route.fulfill({ json: { authenticated: true, userId: 'owner-a' } }); });
+  await page.route('**/api/my/contacts**', async route => {
+    const path = new URL(route.request().url()).pathname;
+    if (path.endsWith('/revision')) await route.fulfill({ json: { id: 'list-a', listRevision: 1 } });
+    else if (path.endsWith('/notes')) await route.fulfill({ json: { byTarget: {} } });
+    else await route.fulfill({ json: { id: 'list-a', listRevision: 1, contacts: [], groups: [] } });
+  });
+  await page.goto('/my/contacts/');
+  await expect(page.locator('#contacts-status')).toContainText('0 contacts');
+  await page.locator('#contact-create-form input[name="uniqueName"]').fill('Sensitive draft');
+  await page.evaluate(() => window.dispatchEvent(new Event('focus')));
+  await started;
+  await page.evaluate(() => window.dispatchEvent(new CustomEvent('servewell-auth-changed', { detail: { authenticated: true, userId: 'owner-b' } })));
+  release();
+  await expect(page.locator('main')).toContainText('account has changed');
+  await expect(page.locator('#contact-create-form')).toHaveCount(0);
+});
+
+test('keeps the original draft hidden until list access is restored', async ({ page }) => {
+  let allowed = true;
+  await page.route('**/js/servewell-app-shell.js', route => route.fulfill({ contentType: 'application/javascript', body: '' }));
+  await page.route('**/my/contacts/', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(true, undefined, true, true, undefined, false, 'owner-a') }));
+  await page.route('**/api/auth/me', route => route.fulfill({ json: { authenticated: true, userId: 'owner-a' } }));
+  await page.route('**/api/my/contacts**', async route => {
+    const path = new URL(route.request().url()).pathname;
+    if (path.endsWith('/revision')) {
+      expect(route.request().headers()['x-contacts-owner']).toBe('owner-a');
+      await route.fulfill(allowed ? { json: { id: 'list-a', listRevision: 1 } } : { status: 403, json: {} });
+    } else if (path.endsWith('/notes')) await route.fulfill({ json: { byTarget: {} } });
+    else await route.fulfill({ json: { id: 'list-a', listRevision: 1, contacts: [], groups: [] } });
+  });
+  await page.goto('/my/contacts/');
+  await expect(page.locator('#contacts-status')).toContainText('0 contacts');
+  await page.locator('#contact-create-form input[name="uniqueName"]').fill('Sensitive draft');
+  allowed = false;
+  await page.evaluate(() => window.dispatchEvent(new Event('focus')));
+  await expect(page.locator('main')).toContainText('Contacts access has changed');
+  await expect(page.locator('#contact-create-form')).toHaveCount(0);
+  await page.getByRole('button', { name: /retry account/i }).click();
+  await expect(page.locator('main')).toContainText('Contacts access has changed');
+  allowed = true;
+  await page.getByRole('button', { name: /retry account/i }).click();
+  await expect(page.locator('#contact-create-form input[name="uniqueName"]')).toHaveValue('Sensitive draft');
+});
+
+test('the real shell reports transient auth failure without losing a Contacts draft', async ({ page }) => {
+  let unavailable = false;
+  await page.addInitScript(() => {
+    (window as any).authEvents = [];
+    window.addEventListener('servewell-auth-changed', event => (window as any).authEvents.push((event as CustomEvent).detail));
+  });
+  await page.route('**/my/contacts/', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(true, undefined, true, true, undefined, false, 'owner-a') }));
+  await page.route('**/api/auth/me', route => unavailable ? route.fulfill({ status: 503, json: {} }) : route.fulfill({ json: { authenticated: true, userId: 'owner-a', roles: ['ambassador'] } }));
+  await page.route('**/api/my/contacts**', async route => {
+    const path = new URL(route.request().url()).pathname;
+    if (path.endsWith('/revision')) await route.fulfill({ json: { id: 'list-a', listRevision: 1 } });
+    else if (path.endsWith('/notes')) await route.fulfill({ json: { byTarget: {} } });
+    else await route.fulfill({ json: { id: 'list-a', listRevision: 1, contacts: [], groups: [] } });
+  });
+  await page.goto('/my/contacts/');
+  await expect(page.locator('#contacts-status')).toContainText('0 contacts');
+  await expect.poll(() => page.evaluate(() => (window as any).authEvents.some((event: any) => event.status === 'confirmed' && event.userId === 'owner-a'))).toBe(true);
+  await page.locator('#contact-create-form input[name="uniqueName"]').fill('Sensitive draft');
+  unavailable = true;
+  await page.evaluate(() => window.dispatchEvent(new Event('focus')));
+  await expect.poll(() => page.evaluate(() => (window as any).authEvents.some((event: any) => event.status === 'unavailable' && event.source !== 'contacts-shield'))).toBe(true);
+  await expect(page.locator('#contact-create-form')).toHaveCount(0);
+  unavailable = false;
+  await page.getByRole('button', { name: /retry account/i }).click();
+  await expect(page.locator('#contact-create-form input[name="uniqueName"]')).toHaveValue('Sensitive draft');
+});
+
+test('the real shell ignores an older auth response after a newer account confirmation', async ({ page }) => {
+  let release!: () => void;
+  let requested!: () => void;
+  const gate = new Promise<void>(resolve => { release = resolve; });
+  const started = new Promise<void>(resolve => { requested = resolve; });
+  let delayNext = false;
+  await page.addInitScript(() => {
+    (window as any).authEvents = [];
+    window.addEventListener('servewell-auth-changed', event => (window as any).authEvents.push((event as CustomEvent).detail));
+  });
+  await page.route('**/shell-auth-test', route => route.fulfill({ contentType: 'text/html', body: '<!doctype html><html><body><script src="/js/servewell-app-shell.js"></script></body></html>' }));
+  await page.route('**/api/auth/me', async route => {
+    const delayed = delayNext;
+    delayNext = false;
+    if (delayed) { requested(); await gate; }
+    await route.fulfill({ json: { authenticated: true, userId: delayed ? 'owner-a' : 'owner-b', roles: [] } });
+  });
+  await page.goto('/shell-auth-test');
+  await expect.poll(() => page.evaluate(() => (window as any).authEvents.some((event: any) => event.status === 'confirmed'))).toBe(true);
+  const confirmedBefore = await page.evaluate(() => (window as any).authEvents.filter((event: any) => event.status === 'confirmed').length);
+  delayNext = true;
+  await page.evaluate(() => window.dispatchEvent(new Event('focus')));
+  await started;
+  await page.evaluate(() => window.dispatchEvent(new Event('focus')));
+  await expect.poll(() => page.evaluate(() => (window as any).authEvents.filter((event: any) => event.status === 'confirmed').length)).toBe(confirmedBefore + 1);
+  const oldResponse = page.waitForResponse(response => response.url().endsWith('/api/auth/me') && response.request().method() === 'GET');
+  release();
+  await oldResponse;
+  await page.evaluate(() => new Promise(resolve => setTimeout(resolve, 0)));
+  const confirmed = await page.evaluate(() => (window as any).authEvents.filter((event: any) => event.status === 'confirmed'));
+  expect(confirmed).toHaveLength(confirmedBefore + 1);
+  expect(confirmed.at(-1).userId).toBe('owner-b');
+});
+
+for (const view of ['my', 'contacts', 'trash'] as const) {
+  for (const outcome of ['success', 'failure', 'switched-request', 'switched-response', 'switched-auth', 'expired-auth'] as const) {
+    test(`exports from ${view} with ${outcome}`, async ({ page }) => {
+      const path = view === 'my' ? '/my/' : view === 'contacts' ? '/my/contacts/' : '/my/contacts/trash/';
+      let unblock!: () => void;
+      let requested!: () => void;
+      const gate = new Promise<void>(resolve => { unblock = resolve; });
+      const started = new Promise<void>(resolve => { requested = resolve; });
+      let account = 'owner-a';
+      let exportHeaders: Record<string, string> | undefined;
+      await page.addInitScript(() => {
+        const original = URL.createObjectURL;
+        (window as Window & { exportBlobs?: number }).exportBlobs = 0;
+        URL.createObjectURL = blob => {
+          (window as Window & { exportBlobs: number }).exportBlobs++;
+          return original.call(URL, blob);
+        };
+      });
+      await page.route('**/js/servewell-app-shell.js', route => route.fulfill({ contentType: 'application/javascript', body: '' }));
+      await page.route('**/api/auth/me', route => outcome === 'expired-auth' ? route.fulfill({ status: 401, json: {} }) : route.fulfill({ json: { authenticated: true, userId: account } }));
+      await page.route('**/api/my/notifications', route => route.fulfill({ json: { notifications: [] } }));
+      await page.route('**' + path, route => route.fulfill({ contentType: 'text/html', body: view === 'my' ? privateIndexPage(true, true, false, 'Owner', 'owner-a') : view === 'contacts' ? privateContactsPage(false, undefined, true, true, undefined, false, 'owner-a') : privateContactTrashPage(false, 'owner-a') }));
+      await page.route('**/api/my/contacts**', async route => {
+        const request = route.request();
+        const apiPath = new URL(request.url()).pathname;
+        if (apiPath.endsWith('/export.csv')) {
+          exportHeaders = request.headers();
+          requested();
+          if (outcome === 'switched-response' || outcome === 'switched-auth') await gate;
+          if (outcome === 'switched-request') await route.fulfill({ status: 409, json: { error: { code: 'IDENTITY_CHANGED' } } });
+          else if (outcome === 'failure') await route.fulfill({ status: 503, json: { error: { message: 'Unavailable' } } });
+          else await route.fulfill({ contentType: 'text/csv', body: 'Unique Name\nPrivate Alice\n' });
+        } else if (apiPath.endsWith('/revision')) await route.fulfill({ json: { id: 'list-a', listRevision: 1 } });
+        else if (apiPath.endsWith('/notes')) await route.fulfill({ json: { byTarget: {} } });
+        else if (apiPath.endsWith('/trash')) await route.fulfill({ json: { contacts: [], listRevision: 1 } });
+        else await route.fulfill({ json: { id: 'list-a', listRevision: 1, contacts: [], groups: [] } });
+      });
+      await page.goto(path);
+      if (view === 'contacts') await expect(page.locator('#contacts-status')).toContainText('0 contacts');
+      if (view === 'trash') await expect(page.locator('#trash-status')).toContainText('0 contacts');
+      const downloadPromise = outcome === 'success' ? page.waitForEvent('download') : null;
+      await page.locator('#contacts-export').click();
+      await started;
+      expect(exportHeaders).toMatchObject({ 'x-contacts-owner': 'owner-a', 'x-contacts-list': 'list-a' });
+      if (outcome === 'switched-response') {
+        await page.evaluate(() => window.dispatchEvent(new CustomEvent('servewell-auth-changed', { detail: { authenticated: true, userId: 'owner-b' } })));
+        unblock();
+      } else if (outcome === 'switched-auth') {
+        account = 'owner-b';
+        unblock();
       }
+      if (downloadPromise) {
+        const download = await downloadPromise;
+        expect(download.suggestedFilename()).toBe('contacts.csv');
+        const stream = await download.createReadStream();
+        let contents = '';
+        for await (const chunk of stream!) contents += chunk.toString();
+        expect(contents).toContain('Private Alice');
+        await expect(page.locator('#export-status')).toBeEmpty();
+      } else if (outcome === 'failure') {
+        await expect(page.locator('#export-status')).toContainText('Could not export Contacts');
+      } else {
+        await expect(page.locator('main')).toContainText('privacy');
+      }
+      if (!downloadPromise) expect(await page.evaluate(() => (window as Window & { exportBlobs: number }).exportBlobs)).toBe(0);
+    });
+  }
+}
+
+test('discards an initial response after the account changes while loading', async ({ page }) => {
+  let unblock!: () => void;
+  let requested!: () => void;
+  const gate = new Promise<void>(resolve => { unblock = resolve; });
+  const started = new Promise<void>(resolve => { requested = resolve; });
+  await page.route('**/js/servewell-app-shell.js', route => route.fulfill({ contentType: 'application/javascript', body: '' }));
+  await page.route('**/my/contacts/', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(true, undefined, true, true, undefined, false, 'owner-a') }));
+  await page.route('**/api/my/contacts**', async route => {
+    expect(route.request().headers()['x-contacts-owner']).toBe('owner-a');
+    requested();
+    await gate;
+    await route.fulfill({ json: { id: 'list-a', listRevision: 1, contacts: [{ id: 'alice', uniqueName: 'Private Alice', revision: 0, groupIds: [], friendIds: [] }], groups: [] } });
+  });
+  await page.goto('/my/contacts/');
+  await started;
+  await page.evaluate(() => window.dispatchEvent(new CustomEvent('servewell-auth-changed', { detail: { authenticated: true, userId: 'owner-b' } })));
+  unblock();
+  await expect(page.locator('#contacts-status')).toContainText('privacy');
+  await expect(page.locator('main')).not.toContainText('Private Alice');
+  await expect(page.locator('main input, main textarea')).toHaveCount(0);
+});
+
+test('checks the account on focus while initial loading is pending', async ({ page }) => {
+  let unblock!: () => void;
+  let requested!: () => void;
+  const gate = new Promise<void>(resolve => { unblock = resolve; });
+  const started = new Promise<void>(resolve => { requested = resolve; });
+  await page.route('**/js/servewell-app-shell.js', route => route.fulfill({ contentType: 'application/javascript', body: '' }));
+  await page.route('**/api/auth/me', route => route.fulfill({ json: { authenticated: true, userId: 'owner-b' } }));
+  await page.route('**/my/contacts/', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(true, undefined, true, true, undefined, false, 'owner-a') }));
+  await page.route('**/api/my/contacts**', async route => {
+    requested();
+    await gate;
+    await route.fulfill({ json: { id: 'list-a', listRevision: 1, contacts: [{ id: 'alice', uniqueName: 'Private Alice', revision: 0, groupIds: [], friendIds: [] }], groups: [] } });
+  });
+  await page.goto('/my/contacts/');
+  await started;
+  await page.evaluate(() => window.dispatchEvent(new Event('focus')));
+  await expect(page.locator('#contacts-status')).toContainText('privacy');
+  unblock();
+  await expect(page.locator('main')).not.toContainText('Private Alice');
+});
+
+test('quarantines a draft when the server rejects an account-switched write', async ({ page }) => {
+  let writeHeaders: Record<string, string> | undefined;
+  await page.route('**/js/servewell-app-shell.js', route => route.fulfill({ contentType: 'application/javascript', body: '' }));
+  await page.route('**/my/contacts/', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(true, undefined, true, true, undefined, false, 'owner-a') }));
+  await page.route('**/api/my/contacts**', async route => {
+    const request = route.request();
+    const path = new URL(request.url()).pathname;
+    if (path.endsWith('/contact') && request.method() === 'POST') {
+      writeHeaders = request.headers();
+      await route.fulfill({ status: 409, json: { error: { code: 'IDENTITY_CHANGED' } } });
+    } else if (path.endsWith('/revision')) await route.fulfill({ json: { id: 'list-a', listRevision: 1 } });
+    else if (path.endsWith('/notes')) await route.fulfill({ json: { byTarget: {} } });
+    else await route.fulfill({ json: { id: 'list-a', listRevision: 1, contacts: [], groups: [] } });
+  });
+  await page.goto('/my/contacts/');
+  await expect(page.locator('#contacts-status')).toContainText('0 contacts');
+  await page.locator('#contact-create-form input[name="uniqueName"]').fill('Sensitive draft');
+  await page.getByRole('button', { name: 'Add contact', exact: true }).click();
+  await expect(page.locator('#contacts-status')).toContainText('privacy');
+  await expect(page.locator('main input, main textarea')).toHaveCount(0);
+  expect(writeHeaders).toMatchObject({ 'x-contacts-owner': 'owner-a', 'x-contacts-list': 'list-a' });
+});
+
+test('initializes a new list with the page owner identity', async ({ page }) => {
+  let initialized = false;
+  await page.route('**/js/servewell-app-shell.js', route => route.fulfill({ contentType: 'application/javascript', body: '' }));
+  await page.route('**/my/contacts/', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(true, undefined, true, true, undefined, false, 'owner-a') }));
+  await page.route('**/api/my/contacts**', async route => {
+    const request = route.request();
+    const path = new URL(request.url()).pathname;
+    expect(request.headers()['x-contacts-owner']).toBe('owner-a');
+    if (path === '/api/my/contacts' && request.method() === 'POST') { initialized = true; await route.fulfill({ json: { id: 'list-a', listRevision: 0 } }); }
+    else if (!initialized) await route.fulfill({ status: 404, json: {} });
+    else if (path.endsWith('/revision')) await route.fulfill({ json: { id: 'list-a', listRevision: 0 } });
+    else if (path.endsWith('/notes')) await route.fulfill({ json: { byTarget: {} } });
+    else await route.fulfill({ json: { id: 'list-a', listRevision: 0, contacts: [], groups: [] } });
+  });
+  await page.goto('/my/contacts/');
+  await expect(page.locator('#contacts-status')).toContainText('0 contacts');
+  await page.locator('#contact-create-form input[name="uniqueName"]').fill('Sensitive draft');
+  initialized = false;
+  await page.evaluate(() => window.dispatchEvent(new Event('focus')));
+  await expect(page.locator('main')).toContainText('Contacts access has changed');
+  await expect(page.locator('#contact-create-form')).toHaveCount(0);
+  await page.getByRole('button', { name: /retry account/i }).click();
+  await expect(page.locator('main')).toContainText('Contacts access has changed');
+  initialized = true;
+  await page.getByRole('button', { name: /retry account/i }).click();
+  await expect(page.locator('#contact-create-form input[name="uniqueName"]')).toHaveValue('Sensitive draft');
+});
+
+for (const view of ['groups', 'trash'] as const) {
+  for (const releaseBeforeRestore of [true, false]) {
+    test(`retries interrupted initial ${view} read when the stale response settles ${releaseBeforeRestore ? 'before' : 'after'} identity restore`, async ({ page }) => {
+      await page.route('**/js/servewell-app-shell.js', route => route.fulfill({ contentType: 'application/javascript', body: '' }));
+      let release!: () => void;
+      let requested!: () => void;
+      const gate = new Promise<void>(resolve => { release = resolve; });
+      const started = new Promise<void>(resolve => { requested = resolve; });
+      let account = 'owner-b';
+      let reads = 0;
+      let firstRequest: import('@playwright/test').Request;
+      const path = view === 'groups' ? '/my/contact-groups/' : '/my/contacts/trash/';
+      await page.route('**' + path, route => route.fulfill({ contentType: 'text/html', body: view === 'groups' ? privateContactGroupsPage(true, 'owner-a') : privateContactTrashPage(true, 'owner-a') }));
+      await page.route('**/api/auth/me', route => route.fulfill({ json: { authenticated: true, userId: account } }));
+      await page.route('**/api/my/contacts**', async route => {
+        const request = route.request();
+        expect(request.headers()['x-contacts-owner']).toBe('owner-a');
+        if (new URL(request.url()).pathname.endsWith('/revision')) {
+          await route.fulfill({ json: { id: 'list-a', listRevision: 1 } });
+          return;
+        }
+        const read = ++reads;
+        if (read === 1) { firstRequest = request; requested(); await gate; }
+        const name = read === 1 ? 'Stale private item' : 'Current private item';
+        await route.fulfill({ json: view === 'groups'
+          ? { id: 'list-a', listRevision: 1, contacts: [], groups: [{ id: 'g', groupName: name }] }
+          : { listRevision: 1, contacts: [{ id: 'a', uniqueName: name, deletedAt: Date.now() }] } });
+      });
+      await page.goto(path);
+      await started;
+      if (view === 'groups') await page.locator('#group-create-form input').fill('Create draft');
+      await page.evaluate(() => window.dispatchEvent(new Event('focus')));
+      await expect(page.locator('main')).toContainText('different account');
+      const staleResponse = page.waitForResponse(response => response.request() === firstRequest);
+      if (releaseBeforeRestore) { release(); await staleResponse; }
+      expect(reads).toBe(1);
+      account = 'owner-a';
+      await page.getByRole('button', { name: /retry account/i }).click();
+      const input = view === 'groups' ? page.locator('.group-row input') : page.locator('.restore-controls input');
+      await expect(input).toHaveValue('Current private item');
+      if (view === 'groups') await expect(page.locator('#group-create-form input')).toHaveValue('Create draft');
+      await input.fill('Sensitive draft');
+      if (!releaseBeforeRestore) { release(); await staleResponse; }
+      await page.evaluate(() => window.dispatchEvent(new Event('focus')));
+      await expect(input).toHaveValue('Sensitive draft');
+      await expect(page.locator('main')).not.toContainText('Stale private item');
+      expect(reads).toBe(2);
+    });
+  }
+}
+
+for (const view of ['groups', 'trash'] as const) {
+  test(`quarantines ${view} on auth change during a delayed read`, async ({ page }) => {
+    await page.route('**/js/servewell-app-shell.js', route => route.fulfill({ contentType: 'application/javascript', body: '' }));
+    let unblock!: () => void;
+    let requested!: () => void;
+    const gate = new Promise<void>(resolve => { unblock = resolve; });
+    const started = new Promise<void>(resolve => { requested = resolve; });
+    const path = view === 'groups' ? '/my/contact-groups/' : '/my/contacts/trash/';
+    await page.route('**' + path, route => route.fulfill({ contentType: 'text/html', body: view === 'groups' ? privateContactGroupsPage(true, 'owner-a') : privateContactTrashPage(true, 'owner-a') }));
+    await page.route('**/api/my/contacts**', async route => {
+      expect(route.request().headers()['x-contacts-owner']).toBe('owner-a');
+      if (new URL(route.request().url()).pathname.endsWith('/revision')) await route.fulfill({ json: { id: 'list-a', listRevision: 1 } });
+      else {
+        requested(); await gate;
+        await route.fulfill({ json: view === 'groups' ? { id: 'list-a', listRevision: 1, contacts: [], groups: [{ id: 'g', groupName: 'Private group' }] } : { listRevision: 1, contacts: [{ id: 'a', uniqueName: 'Private contact', deletedAt: Date.now() }] } });
+      }
+    });
+    await page.goto(path);
+    await started;
+    await page.evaluate(() => window.dispatchEvent(new CustomEvent('servewell-auth-changed', { detail: { authenticated: false } })));
+    unblock();
+    await expect(page.locator('main')).toContainText('privacy');
+    await expect(page.locator('main')).not.toContainText('Private group');
+    await expect(page.locator('main')).not.toContainText('Private contact');
+  });
+}
+
+for (const auth of [{ authenticated: false }, { authenticated: true, userId: 'owner-b' }]) {
+  test(`quarantines the editor and releases its lease on ${auth.authenticated ? 'account switch' : 'signout'}`, async ({ page }) => {
+    const contact = { id: 'alice', uniqueName: 'Alice', revision: 0, groupIds: [], friendIds: [] };
+    const releases: { owner: string | undefined; list: string | undefined; body: unknown }[] = [];
+    await page.route('**/js/servewell-app-shell.js', route => route.fulfill({ contentType: 'application/javascript', body: '' }));
+    await page.route('**/my/contacts/', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(true, undefined, true, true, undefined, false, 'owner-a') }));
+    await page.route('**/api/my/contacts**', async route => {
+      const request = route.request();
+      const path = new URL(request.url()).pathname;
+      if (path.endsWith('/reservation') && request.method() === 'DELETE') {
+        releases.push({ owner: request.headers()['x-contacts-owner'], list: request.headers()['x-contacts-list'], body: request.postDataJSON() });
+        await route.fulfill({ json: {} });
+      } else if (path.endsWith('/reservation')) await route.fulfill({ json: { leaseId: 'lease-a', revision: 0, leaseUntil: Date.now() + 300000 } });
+      else if (path.endsWith('/revision')) await route.fulfill({ json: { id: 'list-a', listRevision: 1 } });
+      else if (path.endsWith('/notes')) await route.fulfill({ json: { byTarget: {} } });
+      else await route.fulfill({ json: { id: 'list-a', listRevision: 1, contacts: [contact], groups: [] } });
     });
     await page.goto('/my/contacts/');
     await page.getByRole('button', { name: 'Alice', exact: true }).click();
     await page.getByRole('button', { name: 'Edit contact' }).click();
-    await notesStarted;
-    await page.getByLabel('Filter contacts').fill('Bob');
-    if (outcome === 'cancel') {
-      await page.locator('#contact-popover-alice').getByRole('button', { name: 'Close', exact: true }).click();
-    }
-    releaseNotes();
-    await expect.poll(() => releases).toBe(1);
-    await expect(page.getByRole('button', { name: 'Alice', exact: true })).toHaveCount(0);
-    if (outcome === 'failure') await expect(page.locator('#contacts-status')).toContainText('Could not refresh notes.');
-    await page.getByLabel('Filter contacts').fill('');
-    await page.getByRole('button', { name: 'Alice', exact: true }).click();
-    await page.getByRole('button', { name: 'Edit contact' }).click();
-    await expect(page.locator('#contact-popover-alice').getByLabel('Unique Name')).toHaveValue('Alice');
-    await page.locator('#contact-popover-alice').getByRole('button', { name: 'Cancel' }).click();
+    await page.locator('.contact-edit-form').getByLabel('Unique Name').fill('Sensitive draft');
+    await page.evaluate(detail => window.dispatchEvent(new CustomEvent('servewell-auth-changed', { detail })), auth);
+    await expect(page.locator('#contacts-status')).toContainText('privacy');
+    await expect(page.locator('main input, main textarea')).toHaveCount(0);
+    await expect.poll(() => releases.length).toBe(1);
+    expect(releases[0]).toMatchObject({ owner: 'owner-a', list: 'list-a', body: { leaseId: 'lease-a' } });
   });
 }
 
-test('releases a reservation acquired after the pending editor is closed', async ({ page }) => {
-  const contact = { id: 'alice', uniqueName: 'Alice', casualName: '', birthdate: null, otherNotes: '', revision: 0, groupIds: [], friendIds: [] };
-  let releaseReservation!: () => void;
-  let reservationRequested!: () => void;
-  const reservationGate = new Promise<void>(resolve => { releaseReservation = resolve; });
-  const reservationStarted = new Promise<void>(resolve => { reservationRequested = resolve; });
-  const requests: string[] = [];
-  await page.route('**/my/contacts/', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(true) }));
+test('releases a reservation acquired after quarantine while the editor is opening', async ({ page }) => {
+  let unblock!: () => void;
+  let requested!: () => void;
+  const gate = new Promise<void>(resolve => { unblock = resolve; });
+  const started = new Promise<void>(resolve => { requested = resolve; });
+  let released = false;
+  await page.route('**/js/servewell-app-shell.js', route => route.fulfill({ contentType: 'application/javascript', body: '' }));
+  await page.route('**/my/contacts/', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(true, undefined, true, true, undefined, false, 'owner-a') }));
   await page.route('**/api/my/contacts**', async route => {
     const request = route.request();
     const path = new URL(request.url()).pathname;
-    requests.push(`${request.method()} ${path}`);
-    if (path === '/api/my/contacts') {
-      await route.fulfill({ json: { id: 'list', listRevision: 1, contacts: [contact], groups: [] } });
-    } else if (path.endsWith('/reservation')) {
-      if (request.method() === 'POST') {
-        reservationRequested();
-        await reservationGate;
-      }
-      await route.fulfill({ json: { leaseId: 'lease', revision: 0, leaseUntil: Date.now() + 300000 } });
-    } else {
-      await route.fulfill({ status: 404, json: {} });
-    }
+    if (path.endsWith('/reservation') && request.method() === 'POST') { requested(); await gate; await route.fulfill({ json: { leaseId: 'late-lease', revision: 0, leaseUntil: Date.now() + 300000 } }); }
+    else if (path.endsWith('/reservation') && request.method() === 'DELETE') { released = request.headers()['x-contacts-list'] === 'list-a' && request.postDataJSON().leaseId === 'late-lease'; await route.fulfill({ json: {} }); }
+    else if (path.endsWith('/revision')) await route.fulfill({ json: { id: 'list-a', listRevision: 1 } });
+    else if (path.endsWith('/notes')) await route.fulfill({ json: { byTarget: {} } });
+    else await route.fulfill({ json: { id: 'list-a', listRevision: 1, contacts: [{ id: 'alice', uniqueName: 'Alice', revision: 0, groupIds: [], friendIds: [] }], groups: [] } });
   });
   await page.goto('/my/contacts/');
   await page.getByRole('button', { name: 'Alice', exact: true }).click();
   await page.getByRole('button', { name: 'Edit contact' }).click();
-  await reservationStarted;
-  await page.getByLabel('Filter contacts').fill('Bob');
-  await page.locator('#contact-popover-alice').getByRole('button', { name: 'Close', exact: true }).click();
-  releaseReservation();
-  await expect.poll(() => requests).toContain('DELETE /api/my/contacts/contact/alice/reservation');
-  await expect(page.getByRole('button', { name: 'Alice', exact: true })).toHaveCount(0);
-  expect(requests).not.toContain('GET /api/my/contacts/notes');
+  await started;
+  await page.evaluate(() => window.dispatchEvent(new CustomEvent('servewell-auth-changed', { detail: { authenticated: false } })));
+  unblock();
+  await expect.poll(() => released).toBe(true);
+  await expect(page.locator('main')).not.toContainText('Alice');
 });
 
-test('loads current notes after reserving and preserves note drafts on reacquisition', async ({ page }) => {
-  const contact = { id: 'alice', uniqueName: 'Alice', casualName: '', birthdate: null, otherNotes: 'Legacy note', revision: 3, groupIds: [], friendIds: [] };
-  const staleNote = { id: 'old', body: 'Old note', isPrivate: false, createdAt: 1, updatedAt: 1 };
-  const freshNote = { id: 'new', body: 'New private note', isPrivate: true, createdAt: 2, updatedAt: 2 };
-  const requests: string[] = [];
-  let loseLease = false;
-  let payload: { noteChanges: { upsert: { id?: string; body: string; isPrivate: boolean }[]; deleteIds: string[] } } | null = null;
-  await page.route('**/my/contacts/', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(true, { byTarget: { alice: [staleNote] } }) }));
-  await page.route('**/api/my/contacts**', async route => {
-    const request = route.request();
-    const path = new URL(request.url()).pathname;
-    requests.push(`${request.method()} ${path}`);
-    if (path === '/api/my/contacts') {
-      await route.fulfill({ json: { id: 'list', listRevision: 4, contacts: [contact], groups: [] } });
-    } else if (path === '/api/my/contacts/notes') {
-      await route.fulfill({ json: { byTarget: { alice: [staleNote, freshNote] } } });
-    } else if (path.endsWith('/reservation')) {
-      if (request.method() === 'PUT' && loseLease) {
-        await route.fulfill({ status: 409, json: { error: { code: 'LEASE_EXPIRED' } } });
-      } else {
-        await route.fulfill({ json: { leaseId: 'lease', revision: 3, leaseUntil: Date.now() + 300000 } });
+for (const outcome of ['account', 'unauthorized', 'forbidden', 'missing'] as const) {
+  for (const draft of ['create', 'editor'] as const) {
+    test(`quarantines ${draft} drafts on ${outcome}`, async ({ page }) => {
+      const contact = { id: 'alice', uniqueName: 'Alice', casualName: '', birthdate: null, otherNotes: 'Private detail', revision: 0, groupIds: [], friendIds: [] };
+      let switched = false;
+      await page.route('**/my/contacts/', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(true) }));
+      await page.route('**/api/my/contacts**', async route => {
+        const path = new URL(route.request().url()).pathname;
+        if (path.endsWith('/revision')) {
+          if (switched && outcome !== 'account') await route.fulfill({ status: outcome === 'unauthorized' ? 401 : outcome === 'forbidden' ? 403 : 404, json: {} });
+          else await route.fulfill({ json: { id: switched ? 'other-list' : 'list', listRevision: 1 } });
+        } else if (path === '/api/my/contacts') await route.fulfill({ json: { id: 'list', listRevision: 1, contacts: [contact], groups: [] } });
+        else if (path.endsWith('/notes')) await route.fulfill({ json: { byTarget: { alice: [{ id: 'note', body: 'Private note', isPrivate: true }] } } });
+        else if (path.endsWith('/reservation')) await route.fulfill({ json: { leaseId: 'lease', revision: 0, leaseUntil: Date.now() + 300000 } });
+        else await route.fulfill({ status: 404, json: {} });
+      });
+      await page.goto('/my/contacts/');
+      await page.getByRole('button', { name: 'Alice', exact: true }).click();
+      if (draft === 'editor') {
+        await page.getByRole('button', { name: 'Edit contact' }).click();
+        await page.locator('.contact-edit-form').getByLabel('Unique Name').fill('Sensitive draft');
+      } else await page.locator('#contact-create-form input[name="uniqueName"]').fill('Sensitive draft');
+      if (draft === 'create' && outcome === 'account') {
+        await page.evaluate(() => {
+          window.dispatchEvent(new CustomEvent('servewell-auth-changed', { detail: { authenticated: true, userId: 'owner' } }));
+          const scope = document.querySelector<HTMLInputElement>('input[name="ws-search-scope"][value="contacts"]')!;
+          scope.checked = true;
+          scope.dispatchEvent(new Event('change', { bubbles: true }));
+          const input = document.querySelector<HTMLInputElement>('#ws-search-input')!;
+          input.value = 'Private';
+          input.dispatchEvent(new Event('input', { bubbles: true }));
+        });
+        await expect(page.locator('#ws-search-results')).toContainText('Alice');
       }
-    } else if (path.endsWith('/contact/alice') && request.method() === 'PUT') {
-      payload = request.postDataJSON();
-      await route.fulfill({ json: contact });
-    } else {
-      await route.fulfill({ status: 404, json: {} });
-    }
-  });
-  await page.goto('/my/contacts/');
-  await page.getByRole('button', { name: 'Alice', exact: true }).click();
-  const popover = page.locator('#contact-popover-alice');
-  await popover.getByRole('button', { name: 'Edit contact' }).click();
-  const rows = popover.locator('.note-row');
-  await expect(rows).toHaveCount(3);
-  expect(requests.indexOf('POST /api/my/contacts/contact/alice/reservation')).toBeLessThan(requests.indexOf('GET /api/my/contacts/notes'));
-  await expect(rows.nth(2).getByRole('textbox')).toHaveValue('New private note');
-  await expect(rows.nth(2).getByRole('checkbox', { name: 'Private' })).toBeChecked();
-  await popover.getByRole('button', { name: 'Cancel' }).click();
-  await page.getByRole('button', { name: 'Alice', exact: true }).click();
-  await expect(popover.locator('details.private-notes')).toHaveCount(1);
-  await expect(popover.getByText('New private note')).toBeHidden();
-  await popover.locator('details.private-notes summary').click();
-  await expect(popover.getByText('New private note')).toBeVisible();
-  await popover.getByRole('button', { name: 'Edit contact' }).click();
-  await expect(rows).toHaveCount(3);
-  await rows.nth(1).getByRole('textbox').fill('Edited draft');
-  loseLease = true;
-  await page.evaluate(() => window.dispatchEvent(new Event('online')));
-  await expect(popover.getByRole('button', { name: 'Reacquire reservation' })).toBeVisible();
-  loseLease = false;
-  await popover.getByRole('button', { name: 'Reacquire reservation' }).click();
-  await expect(popover.getByRole('button', { name: 'Save changes' })).toBeEnabled();
-  await expect(rows.nth(1).getByRole('textbox')).toHaveValue('Edited draft');
-  expect(requests.filter(request => request === 'GET /api/my/contacts/notes')).toHaveLength(2);
-  await popover.getByRole('button', { name: 'Save changes' }).click();
-  await expect(page.locator('#contacts-status')).toContainText('Contact updated.');
-  expect(payload).toMatchObject({ noteChanges: { upsert: [
-    { body: 'Legacy note', isPrivate: false },
-    { id: 'old', body: 'Edited draft', isPrivate: false }
-  ], deleteIds: [] } });
-});
-
-for (const failure of ['http error', 'malformed response', 'revision mismatch']) {
-test(`releases the reservation when opening fails with ${failure}`, async ({ page }) => {
-  const contact = { id: 'alice', uniqueName: 'Alice', casualName: '', birthdate: null, otherNotes: '', revision: 0, groupIds: [], friendIds: [] };
-  const requests: string[] = [];
-  let release: { tabId: string; leaseId: string } | null = null;
-  await page.route('**/my/contacts/', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(true) }));
-  await page.route('**/api/my/contacts**', async route => {
-    const request = route.request();
-    const path = new URL(request.url()).pathname;
-    requests.push(`${request.method()} ${path}`);
-    if (path === '/api/my/contacts') {
-      await route.fulfill({ json: { id: 'list', listRevision: 1, contacts: [contact], groups: [] } });
-    } else if (path === '/api/my/contacts/notes') {
-      await route.fulfill({ status: failure === 'http error' ? 503 : 200, json: {} });
-    } else if (path.endsWith('/reservation')) {
-      if (request.method() === 'DELETE') release = request.postDataJSON();
-      await route.fulfill({ json: { leaseId: 'lease', revision: failure === 'revision mismatch' ? 1 : 0, leaseUntil: Date.now() + 300000 } });
-    } else {
-      await route.fulfill({ status: 404, json: {} });
-    }
-  });
-  await page.goto('/my/contacts/');
-  await page.getByRole('button', { name: 'Alice', exact: true }).click();
-  const popover = page.locator('#contact-popover-alice');
-  await popover.getByRole('button', { name: 'Edit contact' }).click();
-  await expect(page.locator('#contacts-status')).toContainText(failure === 'revision mismatch' ? 'This contact changed.' : 'Could not refresh notes.');
-  await expect(popover.locator('form.contact-edit-form')).toBeHidden();
-  await expect(popover.getByRole('button', { name: 'Edit contact' })).toBeEnabled();
-  expect(requests).toContain('DELETE /api/my/contacts/contact/alice/reservation');
-  expect(release).toMatchObject({ leaseId: 'lease', tabId: expect.any(String) });
-  if (failure === 'revision mismatch') expect(requests).not.toContain('GET /api/my/contacts/notes');
-});
-}
-
-test('preserves a draft across duplicate tabs and lease loss', async ({ context, page }) => {
-  await page.clock.install();
-  const contact = { id: 'alice', uniqueName: 'Alice', casualName: '', birthdate: null, otherNotes: '', revision: 0, groupIds: [], friendIds: [] };
-  let reservation: { leaseId: string; tabId: string; revision: number; leaseUntil: number } | null = null;
-  let expireHeartbeat = false;
-  let savedPayload: Record<string, unknown> | null = null;
-  let groupsPayload: Record<string, unknown> | null = null;
-  await context.route('**/my/contacts/', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(true) }));
-  await context.route('**/api/my/contacts**', async route => {
-    const request = route.request();
-    const url = new URL(request.url());
-    if (url.pathname === '/api/my/contacts' && request.method() === 'GET') {
-      await route.fulfill({ json: { id: 'list', listRevision: contact.revision + 1, contacts: [contact], groups: [] } });
-      return;
-    }
-    if (url.pathname === '/api/my/contacts/notes' && request.method() === 'GET') {
-      await route.fulfill({ json: { byTarget: {} } });
-      return;
-    }
-    if (url.pathname.endsWith('/reservation')) {
-      const payload = request.postDataJSON() as { tabId: string; leaseId?: string };
-      if (request.method() === 'POST') {
-        if (reservation && reservation.tabId !== payload.tabId) {
-          await route.fulfill({ status: 409, json: { error: { code: 'RESERVED_SAME_USER', message: 'Contact is being edited in another tab' } } });
-          return;
-        }
-        reservation = { leaseId: 'lease-' + Math.random(), tabId: payload.tabId, revision: contact.revision, leaseUntil: Date.now() + 300000 };
-        await route.fulfill({ json: reservation });
-        return;
+      switched = true;
+      await page.evaluate(() => window.dispatchEvent(new Event('focus')));
+      await expect(page.locator('#contacts-status')).toContainText('privacy');
+      await expect(page.locator('main')).not.toContainText('Alice');
+      await expect(page.locator('main')).not.toContainText('Private');
+      await expect(page.locator('main input, main textarea, #contact-popover-notes')).toHaveCount(0);
+      if (draft === 'create' && outcome === 'account') {
+        await expect(page.locator('#ws-search-input')).toHaveValue('');
+        await expect(page.locator('#ws-search-results')).not.toContainText('Alice');
       }
-      if (request.method() === 'PUT') {
-        if (expireHeartbeat || !reservation || reservation.leaseId !== payload.leaseId) {
-          reservation = null;
-          await route.fulfill({ status: 409, json: { error: { code: 'LEASE_EXPIRED' } } });
-          return;
-        }
-        await route.fulfill({ json: reservation });
-        return;
-      }
-      reservation = null;
-      await route.fulfill({ json: { status: 'released' } });
-      return;
-    }
-    if (url.pathname.endsWith('/contact/alice') && request.method() === 'PUT') {
-      savedPayload = request.postDataJSON() as Record<string, unknown>;
-      contact.uniqueName = (savedPayload.fields as Record<string, string>)['contact.unique-name'];
-      contact.revision += 1;
-      reservation = null;
-      await route.fulfill({ json: contact });
-      return;
-    }
-    if (url.pathname.endsWith('/contact/alice/groups') && request.method() === 'PUT') {
-      groupsPayload = request.postDataJSON() as Record<string, unknown>;
-      contact.revision += 1;
-      reservation = null;
-      await route.fulfill({ json: { groups: [], listRevision: contact.revision + 1 } });
-      return;
-    }
-    await route.fulfill({ status: 404, json: {} });
-  });
-
-  await page.goto('/my/contacts/');
-  await page.getByRole('button', { name: 'Alice', exact: true }).click();
-  await page.getByRole('button', { name: 'Edit contact' }).click();
-  await page.locator('#contact-alice input[name="uniqueName"][type="text"]').fill('Alice draft');
-  await page.clock.fastForward(241000);
-  await expect(page.getByText(/Reservation expires in (5[0-9]|60) seconds/)).toBeVisible();
-
-  const other = await context.newPage();
-  await other.goto('/my/contacts/');
-  await other.getByRole('button', { name: 'Alice', exact: true }).click();
-  await other.getByRole('button', { name: 'Edit contact' }).click();
-  await expect(other.locator('#contacts-status')).toContainText('being edited in another tab');
-
-  expireHeartbeat = true;
-  await page.evaluate(() => window.dispatchEvent(new Event('online')));
-  await expect(page.getByText('Reservation lost. Your draft is still here.')).toBeVisible();
-  await expect(page.locator('#contact-alice input[name="uniqueName"][type="text"]')).toHaveValue('Alice draft');
-  await expect(page.getByRole('button', { name: 'Save changes' })).toBeDisabled();
-  expireHeartbeat = false;
-  await page.getByRole('button', { name: 'Reacquire reservation' }).click();
-  await expect(page.getByRole('button', { name: 'Save changes' })).toBeEnabled();
-  await page.getByRole('button', { name: 'Save changes' }).click();
-  await expect(page.locator('#contacts-status')).toContainText('Contact updated.');
-  expect(savedPayload).toMatchObject({ baseRevision: 0, leaseId: expect.any(String), tabId: expect.any(String), fields: { 'contact.unique-name': 'Alice draft' } });
-  await page.getByRole('button', { name: 'Alice draft', exact: true }).click();
-  await page.getByLabel('Groups (comma-separated)').fill('Choir');
-  await page.getByRole('button', { name: 'Save groups' }).click();
-  await expect.poll(() => groupsPayload).toMatchObject({ baseRevision: 1, leaseId: expect.any(String), tabId: expect.any(String), groupNames: ['Choir'] });
-});
-
-test('shows editable fields instead of duplicate read-only values while editing', async ({ page }) => {
-  const contact = { id: 'alice', uniqueName: 'Alice', casualName: 'Al', birthdate: '1990-04-15', otherNotes: 'Contact details', revision: 0, groupIds: ['choir'], friendIds: ['bob'] };
-  const friend = { id: 'bob', uniqueName: 'Bob', casualName: '', birthdate: null, otherNotes: '', revision: 0, groupIds: [], friendIds: ['alice'] };
-  const notes = { byTarget: { alice: [{ id: 'note', body: 'Separate popover note', isPrivate: false, createdAt: 1, updatedAt: 1 }] } };
-  await page.route('**/my/contacts/', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(true, notes) }));
-  await page.route('**/api/my/contacts**', async route => {
-    const request = route.request();
-    if (new URL(request.url()).pathname === '/api/my/contacts') {
-      await route.fulfill({ json: { id: 'list', listRevision: 1, contacts: [contact, friend], groups: [{ id: 'choir', groupName: 'Choir' }] } });
-    } else if (new URL(request.url()).pathname === '/api/my/contacts/notes') {
-      await route.fulfill({ json: notes });
-    } else if (request.url().endsWith('/reservation')) {
-      await route.fulfill({ json: { leaseId: 'lease', revision: 0, leaseUntil: Date.now() + 300000 } });
-    } else {
-      await route.fulfill({ status: 404, json: {} });
-    }
-  });
-  await page.goto('/my/contacts/');
-  await page.getByRole('button', { name: 'Alice', exact: true }).click();
-  const popover = page.locator('#contact-popover-alice');
-  await expect(popover.getByText('Contact details')).toBeVisible();
-  await expect(popover.getByText('Separate popover note')).toBeVisible();
-  await expect(popover.getByText('Casual Name: Al')).toBeVisible();
-  await expect(popover.getByText('Birthdate: April 15 1990')).toBeVisible();
-  await expect(popover.getByText('Groups: Choir')).toBeVisible();
-  await popover.getByRole('button', { name: 'Edit contact' }).click();
-  await expect(popover.getByLabel('Unique Name')).toHaveValue('Alice');
-  await expect(popover.getByText('Contact details', { exact: true })).toBeHidden();
-  await expect(popover.getByText('Casual Name: Al')).toBeHidden();
-  await expect(popover.getByText('Birthdate: April 15 1990')).toBeHidden();
-  await expect(popover.getByText('Groups: Choir')).toBeHidden();
-  await expect(popover.getByText('Separate popover note')).toBeHidden();
-  const editor = popover.locator('form.contact-edit-form');
-  const notesFields = editor.getByRole('textbox', { name: 'Note' });
-  await expect(notesFields).toHaveCount(2);
-  await expect(notesFields.nth(0)).toHaveValue('Contact details');
-  await expect(notesFields.nth(1)).toHaveValue('Separate popover note');
-  const layout = await editor.evaluate(form => {
-    const textarea = form.querySelector('textarea[name="note"]')!;
-    const date = form.querySelector('fieldset')!;
-    const referenceInput = form.querySelector('input[name="uniqueName"]')!;
-    const formWidth = form.getBoundingClientRect().width;
-    return {
-      formWidth,
-      notesWidth: textarea.getBoundingClientRect().width,
-      dateWidth: date.getBoundingClientRect().width,
-      notesFont: getComputedStyle(textarea).fontFamily,
-      inputFont: getComputedStyle(referenceInput).fontFamily,
-      notesFontSize: getComputedStyle(textarea).fontSize,
-      inputFontSize: getComputedStyle(referenceInput).fontSize
-    };
-  });
-  expect(layout.notesWidth).toBeGreaterThan(layout.formWidth - 3);
-  expect(layout.dateWidth).toBeLessThanOrEqual(layout.formWidth);
-  expect(layout.notesFont).toBe(layout.inputFont);
-  expect(layout.notesFontSize).toBe(layout.inputFontSize);
-  await popover.getByRole('button', { name: 'Cancel' }).click();
-  await page.getByRole('button', { name: 'Alice', exact: true }).click();
-  await expect(popover.getByText('Contact details')).toBeVisible();
-  await expect(popover.getByText('Separate popover note')).toBeVisible();
-  await expect(popover.getByText('Casual Name: Al')).toBeVisible();
-  await expect(popover.getByRole('button', { name: 'Edit contact' })).toBeVisible();
-});
-
-for (const viewport of [{ width: 375, height: 700 }, { width: 1220, height: 700 }]) {
-  test(`contact editor fits the popover at ${viewport.width}px`, async ({ page }) => {
-    await page.setViewportSize(viewport);
-    const apiRequests: string[] = [];
-    page.on('request', request => { if (new URL(request.url()).pathname.startsWith('/api/my/contacts')) apiRequests.push(request.url()); });
-    const sample = privateContactsPage(false, { byTarget: { alice: [{ id: 'note', body: 'Separate note', isPrivate: false, createdAt: 1, updatedAt: 1 }] } }, false, false, {
-      id: 'sample', listRevision: 0, templateVersion: 1, schemaId: 'sample-schema',
-      contacts: [{ id: 'alice', uniqueName: 'Alice', casualName: 'Al', birthdate: '1992-04-17', otherNotes: 'Contact details', revision: 0, groupIds: [], friendIds: [] }], groups: []
-    }, true);
-    await page.route('**/my/contacts/preview/**', route => route.fulfill({ contentType: 'text/html', body: sample }));
-    await page.goto('/my/contacts/preview/?state=editor');
-    await page.getByRole('button', { name: 'Alice', exact: true }).click();
-    const popover = page.locator('#contact-popover-alice');
-    await popover.getByRole('button', { name: 'Edit contact' }).click();
-    const editor = popover.locator('form.contact-edit-form');
-    await expect(popover.getByText('Separate note')).toBeHidden();
-    const noteFields = editor.getByRole('textbox', { name: 'Note', exact: true });
-    await expect(noteFields).toHaveCount(2);
-    await expect(noteFields.nth(0)).toHaveValue('Contact details');
-    await expect(noteFields.nth(1)).toHaveValue('Separate note');
-    const dimensions = await editor.evaluate(form => {
-      const bounds = form.getBoundingClientRect();
-      const date = form.querySelector('fieldset')!.getBoundingClientRect();
-      const notes = form.querySelector('textarea[name="note"]')!.getBoundingClientRect();
-      const popoverElement = form.closest('.contact-popover')!;
-      return { formWidth: bounds.width, dateWidth: date.width, notesWidth: notes.width, scrollWidth: popoverElement.scrollWidth, clientWidth: popoverElement.clientWidth };
     });
-    expect(dimensions.notesWidth).toBeGreaterThan(dimensions.formWidth - 3);
-    expect(dimensions.dateWidth).toBeLessThanOrEqual(dimensions.formWidth);
-    if (viewport.width > 600) expect(dimensions.dateWidth).toBeLessThan(dimensions.formWidth * 0.9);
-    expect(dimensions.scrollWidth).toBeLessThanOrEqual(dimensions.clientWidth + 1);
-    await noteFields.nth(1).fill('Sample draft');
-    await editor.getByRole('button', { name: 'Save changes' }).click();
-    await expect(page.locator('#contacts-status')).toContainText('Sample edits are not saved.');
-    await editor.getByRole('button', { name: 'Cancel' }).click();
-    await page.getByRole('button', { name: 'Alice', exact: true }).click();
-    await expect(popover.getByText('Separate note')).toBeVisible();
-    expect(apiRequests).toEqual([]);
-  });
+  }
 }
 
-test('replaces notes atomically, preserves drafts on failure, and converts legacy references', async ({ page }) => {
-  const bobId = '22222222-2222-4222-8222-222222222222';
-  const legacy = `Visit https://example.org/guide. [Bob](#contact-${bobId}) <img src=x>`;
-  const contact = { id: 'alice', uniqueName: 'Alice', casualName: '', birthdate: null, otherNotes: legacy, revision: 0, groupIds: [], friendIds: [] };
-  const bob = { id: bobId, uniqueName: 'Bob', casualName: '', birthdate: null, otherNotes: '', revision: 0, groupIds: [], friendIds: [] };
-  let notes = [
-    { id: 'public', body: 'Public note', isPrivate: false, createdAt: 1, updatedAt: 1 },
-    { id: 'private-one', body: 'Private one', isPrivate: true, createdAt: 2, updatedAt: 2 },
-    { id: 'private-two', body: 'Private two', isPrivate: true, createdAt: 3, updatedAt: 3 }
-  ];
-  const requests: string[] = [];
-  const payloads: { fields: Record<string, string>; noteChanges: { upsert: { id?: string; body: string; isPrivate: boolean }[]; deleteIds: string[] } }[] = [];
-  await page.route('**/my/contacts/', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(true, { byTarget: { alice: notes } }) }));
+test('does not apply an old refresh after the account changes during a delayed notes read', async ({ page }) => {
+  const contact = { id: 'alice', uniqueName: 'Alice', casualName: '', birthdate: null, otherNotes: '', revision: 0, groupIds: [], friendIds: [] };
+  let revision = 1;
+  let switched = false;
+  let noteReads = 0;
+  let unblock!: () => void;
+  let requested!: () => void;
+  const gate = new Promise<void>(resolve => { unblock = resolve; });
+  const started = new Promise<void>(resolve => { requested = resolve; });
+  await page.route('**/my/contacts/', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(true) }));
   await page.route('**/api/my/contacts**', async route => {
-    const request = route.request();
-    const path = new URL(request.url()).pathname;
-    requests.push(`${request.method()} ${path}`);
-    if (path === '/api/my/contacts' && request.method() === 'GET') {
-      await route.fulfill({ json: { id: 'list', listRevision: contact.revision + 1, contacts: [contact, bob], groups: [] } });
-    } else if (path === '/api/my/contacts/notes' && request.method() === 'GET') {
-      await route.fulfill({ json: { byTarget: { alice: notes } } });
-    } else if (path.endsWith('/reservation')) {
-      await route.fulfill({ json: { leaseId: 'lease', revision: contact.revision, leaseUntil: Date.now() + 300000 } });
-    } else if (path.endsWith('/contact/alice') && request.method() === 'PUT') {
-      const payload = request.postDataJSON() as typeof payloads[number];
-      payloads.push(payload);
-      if (payload.noteChanges.upsert.some(note => note.body === '')) {
-        await route.fulfill({ status: 400, json: { error: { code: 'VALIDATION_FAILED', message: 'Review the highlighted fields' }, fieldErrors: { notes: 'Note body is required.' } } });
-        return;
-      }
-      contact.otherNotes = payload.fields['contact.other-notes'];
-      contact.revision += 1;
-      notes = notes.filter(note => !payload.noteChanges.deleteIds.includes(note.id));
-      for (const [index, note] of payload.noteChanges.upsert.entries()) {
-        const existing = notes.find(item => item.id === note.id);
-        if (existing) Object.assign(existing, note);
-        else notes.push({ ...note, id: `new-${index}`, createdAt: index, updatedAt: index });
-      }
-      await route.fulfill({ json: contact });
-    } else {
-      await route.fulfill({ status: 404, json: {} });
-    }
+    const path = new URL(route.request().url()).pathname;
+    if (path.endsWith('/revision')) await route.fulfill({ json: { id: switched ? 'other-list' : 'list', listRevision: revision } });
+    else if (path === '/api/my/contacts') await route.fulfill({ json: { id: 'list', listRevision: revision, contacts: [{ ...contact, uniqueName: revision === 1 ? 'Alice' : 'Stale Alice' }], groups: [] } });
+    else if (path.endsWith('/notes')) {
+      if (++noteReads === 2) { requested(); await gate; }
+      await route.fulfill({ json: { byTarget: { alice: [{ id: 'note', body: 'Private note', isPrivate: false }] } } });
+    } else await route.fulfill({ status: 404, json: {} });
   });
   await page.goto('/my/contacts/');
-  await page.getByRole('button', { name: 'Alice', exact: true }).click();
-  const popover = page.locator('#contact-popover-alice');
-  const disclosure = popover.locator('details.private-notes');
-  await expect(disclosure).toHaveCount(1);
-  await expect(disclosure).not.toHaveAttribute('open', '');
-  await expect(disclosure.locator('article')).toHaveCount(2);
-  await expect(popover.getByText('Private one')).toBeHidden();
-  await disclosure.locator('summary').click();
-  await expect(popover.getByText('Private one')).toBeVisible();
-  await expect(popover.getByText('Private two')).toBeVisible();
-  await expect(popover.getByRole('button', { name: 'Edit note' })).toHaveCount(0);
-  await expect(popover.getByRole('button', { name: 'Add note', exact: true })).toHaveCount(0);
-  await expect(popover.getByRole('link', { name: 'https://example.org/guide' })).toHaveAttribute('rel', 'noopener noreferrer');
-  await expect(popover.locator('img')).toHaveCount(0);
-  await popover.getByRole('button', { name: '@Bob' }).click();
-  await expect(page.locator(`#contact-popover-${bobId}`)).toBeVisible();
-  await page.locator(`#contact-popover-${bobId}`).getByRole('button', { name: 'Close' }).click();
-  await page.getByRole('button', { name: 'Alice', exact: true }).click();
-  await popover.getByRole('button', { name: 'Edit contact' }).click();
-  let editor = popover.locator('form.contact-edit-form');
-  let rows = editor.locator('.note-row');
-  await expect(rows).toHaveCount(4);
-  await expect(rows.nth(0).getByRole('textbox')).toHaveValue(legacy);
-  await expect(rows.nth(0).getByRole('checkbox', { name: 'Private' })).not.toBeChecked();
-  await expect(rows.nth(2).getByRole('checkbox', { name: 'Private' })).toBeChecked();
-  await rows.nth(0).getByRole('textbox').fill('Cancelled draft');
-  await rows.nth(2).getByRole('button', { name: 'Remove note' }).click();
-  await editor.getByRole('button', { name: 'Cancel' }).click();
-  await page.getByRole('button', { name: 'Alice', exact: true }).click();
-  await popover.getByRole('button', { name: 'Edit contact' }).click();
-  editor = popover.locator('form.contact-edit-form');
-  rows = editor.locator('.note-row');
-  await expect(rows).toHaveCount(4);
-  await expect(rows.nth(0).getByRole('textbox')).toHaveValue(legacy);
-  await rows.nth(1).getByRole('textbox').fill('');
-  await rows.nth(2).getByRole('textbox').fill('Edited private');
-  await rows.nth(2).getByRole('checkbox', { name: 'Private' }).uncheck();
-  await rows.nth(3).getByRole('button', { name: 'Remove note' }).click();
-  await editor.getByRole('button', { name: 'Add new note' }).click();
-  await rows.nth(3).getByRole('textbox').fill('@Contacts.Bob');
-  await rows.nth(3).getByRole('option', { name: 'Bob' }).click();
-  await expect(rows.nth(3).getByRole('textbox')).toHaveValue(`[Bob](#contact-${bobId})`);
-  await rows.nth(3).getByRole('checkbox', { name: 'Private' }).check();
-  await editor.getByRole('button', { name: 'Add new note' }).click();
-  await editor.getByRole('button', { name: 'Save changes' }).click();
-  await expect(page.locator('#contacts-status')).toContainText('Note body is required.');
-  await expect(rows).toHaveCount(5);
-  await expect(rows.nth(2).getByRole('textbox')).toHaveValue('Edited private');
-  expect(payloads[0].noteChanges.upsert).toContainEqual({ id: 'public', body: '', isPrivate: false });
-  expect(payloads[0].noteChanges.upsert).toHaveLength(4);
-  await rows.nth(1).getByRole('button', { name: 'Remove note' }).click();
-  await editor.getByRole('button', { name: 'Save changes' }).click();
-  await expect(page.locator('#contacts-status')).toContainText('Contact updated.');
-  expect(payloads[1]).toMatchObject({ fields: { 'contact.other-notes': '' }, noteChanges: { upsert: [
-    { body: legacy, isPrivate: false },
-    { id: 'private-one', body: 'Edited private', isPrivate: false },
-    { body: `[Bob](#contact-${bobId})`, isPrivate: true }
-  ], deleteIds: ['public', 'private-two'] } });
-  const saveIndex = requests.lastIndexOf('PUT /api/my/contacts/contact/alice');
-  expect(requests.slice(saveIndex + 1, saveIndex + 3)).toEqual(['GET /api/my/contacts/notes', 'GET /api/my/contacts']);
-  await page.getByRole('button', { name: 'Alice', exact: true }).click();
-  await expect(popover.getByRole('link', { name: 'https://example.org/guide' })).toHaveAttribute('href', 'https://example.org/guide');
-  await expect(popover.locator('img')).toHaveCount(0);
-  await popover.getByRole('button', { name: '@Bob', exact: true }).click();
-  await expect(page.locator(`#contact-popover-${bobId}`)).toBeVisible();
-  await page.locator(`#contact-popover-${bobId}`).getByRole('button', { name: 'Close' }).click();
-  await page.getByRole('button', { name: 'Alice', exact: true }).click();
-  await popover.getByRole('button', { name: 'Edit contact' }).click();
-  editor = popover.locator('form.contact-edit-form');
-  rows = editor.locator('.note-row');
-  await expect(editor).toBeVisible();
-  await expect(rows).toHaveCount(3);
-  while (await rows.count()) await rows.first().getByRole('button', { name: 'Remove note' }).click();
-  await editor.getByRole('button', { name: 'Save changes' }).click();
-  await expect(page.locator('#contacts-status')).toContainText('Contact updated.');
-  expect(payloads[2].noteChanges).toEqual({ upsert: [], deleteIds: expect.arrayContaining(['new-0', 'private-one', 'new-2']) });
+  await expect(page.getByRole('button', { name: 'Alice', exact: true })).toBeVisible();
+  revision = 2;
+  await page.evaluate(() => window.dispatchEvent(new Event('online')));
+  await started;
+  switched = true;
+  await page.evaluate(() => { window.dispatchEvent(new Event('focus')); window.dispatchEvent(new Event('online')); });
+  unblock();
+  await expect(page.locator('#contacts-status')).toContainText('privacy');
+  await expect(page.locator('main')).not.toContainText('Alice');
 });
 
-test('sends small note changes for large collections and preserves drafts after 413', async ({ page }) => {
-  test.setTimeout(60000);
-  const contact = { id: 'alice', uniqueName: 'Alice', casualName: '', birthdate: null, otherNotes: '', revision: 0, groupIds: [], friendIds: [] };
-  const largeBody = '😀'.repeat(20000);
-  let notes = Array.from({ length: 54 }, (_, index) => ({ id: `note-${index}`, body: largeBody, isPrivate: index % 2 === 0, createdAt: index, updatedAt: index }));
-  const payloads: { fields: Record<string, string>; noteChanges: { upsert: { id?: string; body: string; isPrivate: boolean }[]; deleteIds: string[] } }[] = [];
-  await page.route('**/my/contacts/', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(true, { byTarget: { alice: notes } }) }));
+test('quarantines when the list disappears while opening the editor', async ({ page }) => {
+  const contact = { id: 'alice', uniqueName: 'Alice', casualName: '', birthdate: null, otherNotes: 'Private detail', revision: 0, groupIds: [], friendIds: [] };
+  let noteReads = 0;
+  await page.route('**/my/contacts/', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(true) }));
   await page.route('**/api/my/contacts**', async route => {
-    const request = route.request();
-    const path = new URL(request.url()).pathname;
-    if (path === '/api/my/contacts' && request.method() === 'GET') await route.fulfill({ json: { id: 'list', listRevision: contact.revision, contacts: [contact], groups: [] } });
-    else if (path === '/api/my/contacts/notes') await route.fulfill({ json: { byTarget: { alice: notes } } });
-    else if (path.endsWith('/reservation')) await route.fulfill({ json: { leaseId: 'lease', revision: contact.revision, leaseUntil: Date.now() + 300000 } });
-    else if (path.endsWith('/contact/alice') && request.method() === 'PUT') {
-      const payload = request.postDataJSON() as typeof payloads[number];
-      payloads.push(payload);
-      if (Buffer.byteLength(request.postData() || '', 'utf8') > 4 * 1024 * 1024) {
-        await route.fulfill({ status: 413, body: 'too large' });
-        return;
-      }
-      notes = notes.filter(note => !payload.noteChanges.deleteIds.includes(note.id));
-      for (const note of payload.noteChanges.upsert) {
-        const existing = notes.find(item => item.id === note.id);
-        if (existing) Object.assign(existing, note);
-        else notes.push({ ...note, id: 'added', createdAt: 100, updatedAt: 100 });
-      }
-      contact.uniqueName = payload.fields['contact.unique-name'];
-      contact.revision++;
-      await route.fulfill({ json: contact });
-    } else await route.fulfill({ status: 404 });
-  });
-  await page.goto('/my/contacts/');
-  await page.getByRole('button', { name: 'Alice', exact: true }).click();
-  const popover = page.locator('#contact-popover-alice');
-  await popover.getByRole('button', { name: 'Edit contact' }).click();
-  let editor = popover.locator('form.contact-edit-form');
-  let rows = editor.locator('.note-row');
-  await expect(rows).toHaveCount(54);
-  await rows.nth(1).getByRole('textbox').fill('Edited');
-  await rows.nth(2).getByRole('button', { name: 'Remove note' }).click();
-  await editor.getByRole('button', { name: 'Add new note' }).click();
-  await rows.last().getByRole('textbox').fill('Added');
-  await editor.getByRole('button', { name: 'Save changes' }).click();
-  await expect(page.locator('#contacts-status')).toContainText('Contact updated.');
-  expect(payloads[0].noteChanges).toEqual({ upsert: [{ id: 'note-1', body: 'Edited', isPrivate: false }, { body: 'Added', isPrivate: false }], deleteIds: ['note-2'] });
-  expect(notes.find(note => note.id === 'note-0')).toMatchObject({ body: largeBody, isPrivate: true });
-  await page.getByRole('button', { name: 'Alice', exact: true }).click();
-  await popover.getByRole('button', { name: 'Edit contact' }).click();
-  editor = popover.locator('form.contact-edit-form');
-  rows = editor.locator('.note-row');
-  await expect(rows).toHaveCount(54);
-  await editor.locator('textarea[name="note"]').evaluateAll((textareas, body) => {
-    for (const textarea of textareas) (textarea as HTMLTextAreaElement).value = body;
-  }, '🚀'.repeat(20000));
-  await editor.getByRole('button', { name: 'Save changes' }).click();
-  await expect(page.locator('#contacts-status')).toContainText('4 MiB request limit');
-  await expect(editor).toBeVisible();
-  await expect(rows.first().getByRole('textbox')).toHaveValue('🚀'.repeat(20000));
-  await expect(editor.getByRole('button', { name: 'Save changes' })).toBeEnabled();
-  expect(payloads[1].noteChanges.upsert).toHaveLength(54);
-  expect(contact.revision).toBe(1);
-});
-
-test('retains note deletion for a former ambassador', async ({ page }) => {
-  const contact = { id: 'alice', uniqueName: 'Alice', casualName: '', birthdate: null, otherNotes: '', revision: 0, groupIds: [], friendIds: [] };
-  const notes = { byTarget: { alice: [{ id: 'note', body: 'Private note', isPrivate: true, createdAt: 1, updatedAt: 1 }] } };
-  let deleted = false;
-  await page.route('**/my/contacts/', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(false, notes, true, true) }));
-  await page.route('**/api/my/contacts**', async route => {
-    const request = route.request();
-    const path = new URL(request.url()).pathname;
-    if (path === '/api/my/contacts') await route.fulfill({ json: { id: 'list', listRevision: 1, contacts: [contact], groups: [] } });
-    else if (path === '/api/my/contacts/notes/note' && request.method() === 'DELETE') { deleted = true; await route.fulfill({ json: {} }); }
-    else if (path === '/api/my/contacts/notes') await route.fulfill({ json: { byTarget: {} } });
+    const path = new URL(route.request().url()).pathname;
+    if (path.endsWith('/revision')) await route.fulfill({ json: { id: 'list', listRevision: 1 } });
+    else if (path === '/api/my/contacts') await route.fulfill({ json: { id: 'list', listRevision: 1, contacts: [contact], groups: [] } });
+    else if (path.endsWith('/notes')) await route.fulfill(++noteReads === 1 ? { json: { byTarget: {} } } : { status: 404, json: {} });
+    else if (path.endsWith('/reservation')) await route.fulfill({ json: { leaseId: 'lease', revision: 0, leaseUntil: Date.now() + 300000 } });
     else await route.fulfill({ status: 404, json: {} });
   });
   await page.goto('/my/contacts/');
   await page.getByRole('button', { name: 'Alice', exact: true }).click();
-  await page.locator('details.private-notes summary').click();
-  await page.getByRole('button', { name: 'Delete note' }).click();
-  await expect.poll(() => deleted).toBe(true);
-  await page.getByRole('button', { name: 'Alice', exact: true }).click();
-  await expect(page.locator('details.private-notes')).toHaveCount(0);
+  await page.getByRole('button', { name: 'Edit contact' }).click();
+  await expect(page.locator('#contacts-status')).toContainText('privacy');
+  await expect(page.locator('main')).not.toContainText('Alice');
+  await expect(page.locator('main')).not.toContainText('Private detail');
 });
 
-test('reports a saved contact separately from a failed note refresh', async ({ page }) => {
+test('refreshes after a draft clears and keeps a read-only popover open with an unavailable reference', async ({ page }) => {
+  const missing = '22222222-2222-4222-8222-222222222222';
+  const contact = { id: 'alice', uniqueName: 'Alice', casualName: '', birthdate: null, otherNotes: `See [missing](#contact-${missing})`, revision: 0, groupIds: [], friendIds: [] };
+  let revision = 1;
+  await page.route('**/my/contacts/', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(true) }));
+  await page.route('**/api/my/contacts**', async route => {
+    const path = new URL(route.request().url()).pathname;
+    if (path.endsWith('/revision')) await route.fulfill({ json: { id: 'list', listRevision: revision } });
+    else if (path === '/api/my/contacts') await route.fulfill({ json: { id: 'list', listRevision: revision, contacts: [contact], groups: [] } });
+    else if (path.endsWith('/notes')) await route.fulfill({ json: { byTarget: { alice: [{ id: 'note', body: 'Private note', isPrivate: true }] } } });
+    else await route.fulfill({ status: 404, json: {} });
+  });
+  await page.goto('/my/contacts/');
+  await page.getByRole('button', { name: 'Alice', exact: true }).click();
+  await expect(page.getByRole('button', { name: '@Unavailable contact' })).toBeDisabled();
+  const draft = page.locator('#contact-create-form input[name="uniqueName"]');
+  await draft.fill('Draft');
+  revision = 2;
+  const checked = page.waitForResponse(response => response.url().endsWith('/revision'));
+  await page.evaluate(() => window.dispatchEvent(new Event('online')));
+  await checked;
+  await expect(page.getByText('Old note')).toBeVisible();
+  await draft.fill('');
+  await expect(page.getByText('New note 2', { exact: true })).toBeVisible();
+  await expect(page.locator('#contact-popover-alice')).toBeVisible();
+  const close = page.locator('#contact-popover-alice').getByRole('button', { name: 'Close', exact: true });
+  await close.focus();
+  revision = 3;
+  await page.evaluate(() => window.dispatchEvent(new Event('online')));
+  await expect(page.getByText('New note 3', { exact: true })).toBeVisible();
+  await expect(close).toBeFocused();
+});
+
+test('retries a failed in-flight check after a draft is cleared', async ({ page }) => {
   const contact = { id: 'alice', uniqueName: 'Alice', casualName: '', birthdate: null, otherNotes: '', revision: 0, groupIds: [], friendIds: [] };
-  let noteReads = 0;
+  let revision = 1;
+  let delayRevision = false;
+  let unblock!: () => void;
+  let requested!: () => void;
+  const gate = new Promise<void>(resolve => { unblock = resolve; });
+  const started = new Promise<void>(resolve => { requested = resolve; });
+  await page.route('**/my/contacts/', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(true) }));
+  await page.route('**/api/my/contacts**', async route => {
+    const path = new URL(route.request().url()).pathname;
+    if (path.endsWith('/revision')) {
+      if (delayRevision) { delayRevision = false; requested(); await gate; await route.fulfill({ status: 503, json: {} }); }
+      else await route.fulfill({ json: { id: 'list', listRevision: revision } });
+    } else if (path === '/api/my/contacts') await route.fulfill({ json: { id: 'list', listRevision: revision, contacts: [{ ...contact, uniqueName: revision === 1 ? 'Alice' : 'Alicia' }], groups: [] } });
+    else if (path.endsWith('/notes')) await route.fulfill({ json: { byTarget: {} } });
+    else await route.fulfill({ status: 404, json: {} });
+  });
+  await page.goto('/my/contacts/');
+  await expect(page.getByRole('button', { name: 'Alice', exact: true })).toBeVisible();
+  revision = 2;
+  delayRevision = true;
+  await page.evaluate(() => window.dispatchEvent(new Event('focus')));
+  await started;
+  const draft = page.locator('#contact-create-form input[name="uniqueName"]');
+  await draft.fill('Draft');
+  const failed = page.waitForResponse(response => response.url().endsWith('/revision') && response.status() === 503);
+  unblock();
+  await failed;
+  await draft.fill('');
+  await expect(page.getByRole('button', { name: 'Alicia', exact: true })).toBeVisible();
+});
+
+test('initial load confirms the snapshot and current notes at the same revision', async ({ page }) => {
+  const contact = { id: 'alice', uniqueName: 'Alice', casualName: '', birthdate: null, otherNotes: '', revision: 0, groupIds: [], friendIds: [] };
+  let revision = 1;
+  await page.route('**/my/contacts/', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(true, { byTarget: { alice: [{ id: 'old', body: 'Stale embedded note', isPrivate: false, createdAt: 0, updatedAt: 0 }] } }) }));
+  await page.route('**/api/my/contacts**', async route => {
+    const path = new URL(route.request().url()).pathname;
+    if (path.endsWith('/revision')) await route.fulfill({ json: { id: 'list', listRevision: revision } });
+    else if (path === '/api/my/contacts') await route.fulfill({ json: { id: 'list', listRevision: revision, contacts: [contact], groups: [] } });
+    else if (path.endsWith('/notes')) { revision = 2; await route.fulfill({ json: { byTarget: { alice: [{ id: 'new', body: 'Current note', isPrivate: false }] } } }); }
+    else await route.fulfill({ status: 404, json: {} });
+  });
+  await page.goto('/my/contacts/');
+  await expect(page.getByRole('button', { name: 'Alice', exact: true })).toBeVisible();
+  await page.getByRole('button', { name: 'Alice', exact: true }).click();
+  await expect(page.getByText('Current note')).toBeVisible();
+  await expect(page.getByText('Stale embedded note')).toHaveCount(0);
+});
+
+test('revalidates ordinary contacts and refreshes changed snapshots with notes', async ({ page }) => {
+  const contact = { id: 'alice', uniqueName: 'Alice', casualName: '', birthdate: null, otherNotes: '', revision: 0, groupIds: [], friendIds: [] };
+  let revision = 1;
+  const requests: string[] = [];
+  await page.route('**/my/contacts/', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(true) }));
+  await page.route('**/api/my/contacts**', async route => {
+    const path = new URL(route.request().url()).pathname;
+    requests.push(path);
+    if (path === '/api/my/contacts/revision') await route.fulfill({ json: { id: 'list', listRevision: revision } });
+    else if (path === '/api/my/contacts') await route.fulfill({ json: { id: 'list', listRevision: revision, contacts: [{ ...contact, uniqueName: revision === 1 ? 'Alice' : 'Alicia' }], groups: [] } });
+    else if (path === '/api/my/contacts/notes') await route.fulfill({ json: { byTarget: { alice: [{ id: 'note', body: 'Fresh note', isPrivate: false }] } } });
+    else await route.fulfill({ status: 404, json: {} });
+  });
+  await page.goto('/my/contacts/');
+  await expect(page.getByRole('button', { name: 'Alice', exact: true })).toBeVisible();
+  const initialRevisions = requests.filter(path => path.endsWith('/revision')).length;
+  const initialSnapshots = requests.filter(path => path === '/api/my/contacts').length;
+  await page.evaluate(() => window.dispatchEvent(new Event('focus')));
+  await expect.poll(() => requests.filter(path => path.endsWith('/revision')).length).toBe(initialRevisions + 1);
+  expect(requests.filter(path => path === '/api/my/contacts').length).toBe(initialSnapshots);
+  revision = 2;
+  await page.evaluate(() => window.dispatchEvent(new Event('online')));
+  await expect(page.getByRole('button', { name: 'Alicia', exact: true })).toBeVisible();
+  await page.getByRole('button', { name: 'Alicia', exact: true }).click();
+  await expect(page.getByText('Fresh note')).toBeVisible();
+  expect(requests.filter(path => path.endsWith('/revision')).length).toBe(initialRevisions + 4);
+});
+
+for (const draft of ['create', 'friend', 'group', 'add', 'import'] as const) {
+  test(`skips ordinary revalidation while the ${draft} form is dirty`, async ({ page }) => {
+    const contacts = ['Alice', 'Bob'].map(name => ({ id: name.toLowerCase(), uniqueName: name, casualName: '', birthdate: null, otherNotes: '', revision: 0, groupIds: [], friendIds: [] }));
+    let revisionRequests = 0;
+    await page.route('**/my/contacts/', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(true) }));
+    await page.route('**/api/my/contacts**', async route => {
+      const path = new URL(route.request().url()).pathname;
+      if (path.endsWith('/revision')) { revisionRequests += 1; await route.fulfill({ json: { id: 'list', listRevision: 1 } }); }
+      else if (path === '/api/my/contacts') await route.fulfill({ json: { id: 'list', listRevision: 1, contacts, groups: [] } });
+      else if (path.endsWith('/notes')) await route.fulfill({ json: { byTarget: {} } });
+      else await route.fulfill({ status: 404, json: {} });
+    });
+    await page.goto('/my/contacts/');
+    await expect(page.getByRole('button', { name: 'Alice', exact: true })).toBeVisible();
+    const popover = page.locator('#contact-popover-alice');
+    if (draft !== 'create' && draft !== 'import') await page.getByRole('button', { name: 'Alice', exact: true }).click();
+    const field = draft === 'create' ? page.locator('#contact-create-form input[name="uniqueName"]')
+      : draft === 'friend' ? popover.locator('select[name="friendIds"]')
+      : draft === 'group' ? popover.locator('input[name="groupNames"]')
+      : draft === 'add' ? popover.getByLabel('Add a name-only Friend')
+      : page.locator('#contact-import-source');
+    if (draft === 'friend') await field.selectOption('bob');
+    else await field.fill('Unsaved draft');
+    const before = revisionRequests;
+    await page.evaluate(() => { window.dispatchEvent(new Event('focus')); window.dispatchEvent(new Event('online')); document.dispatchEvent(new Event('visibilitychange')); });
+    await expect.poll(() => revisionRequests).toBeGreaterThan(before);
+    if (draft === 'friend') await expect(field).toHaveValues(['bob']);
+    else await expect(field).toHaveValue('Unsaved draft');
+    if (draft === 'friend') await field.selectOption([]);
+    else await field.fill('');
+    await expect.poll(() => revisionRequests).toBeGreaterThan(before + 1);
+  });
+}
+
+test('preserves active editors instead of revalidating the ordinary view', async ({ page }) => {
+  const contact = { id: 'alice', uniqueName: 'Alice', casualName: '', birthdate: null, otherNotes: '', revision: 0, groupIds: [], friendIds: [] };
+  let revisionRequests = 0;
+  let renewals = 0;
+  await page.route('**/my/contacts/', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(true) }));
+  await page.route('**/api/my/contacts**', async route => {
+    const path = new URL(route.request().url()).pathname;
+    if (path.endsWith('/revision')) { revisionRequests += 1; await route.fulfill({ json: { id: 'list', listRevision: 1 } }); }
+    else if (path === '/api/my/contacts') await route.fulfill({ json: { id: 'list', listRevision: 1, contacts: [contact], groups: [] } });
+    else if (path.endsWith('/notes')) await route.fulfill({ json: { byTarget: {} } });
+    else if (path.endsWith('/reservation')) {
+      if (route.request().method() === 'PUT') renewals += 1;
+      await route.fulfill({ json: { leaseId: 'lease', revision: 0, leaseUntil: Date.now() + 300000 } });
+    } else await route.fulfill({ status: 404, json: {} });
+  });
+  await page.goto('/my/contacts/');
+  await page.getByRole('button', { name: 'Alice', exact: true }).click();
+  await page.getByRole('button', { name: 'Edit contact' }).click();
+  const editor = page.locator('.contact-edit-form');
+  await editor.getByLabel('Unique Name').fill('Editor draft');
+  await expect.poll(() => renewals).toBeGreaterThan(0);
+  const before = renewals;
+  const revisionsBefore = revisionRequests;
+  await page.evaluate(() => window.dispatchEvent(new Event('focus')));
+  await expect.poll(() => renewals).toBeGreaterThan(before);
+  await expect.poll(() => revisionRequests).toBeGreaterThan(revisionsBefore);
+  await expect(editor.getByLabel('Unique Name')).toHaveValue('Editor draft');
+});
+
+test('discards an in-flight refresh when a draft appears and coalesces resume events', async ({ page }) => {
+  const contact = { id: 'alice', uniqueName: 'Alice', casualName: '', birthdate: null, otherNotes: '', revision: 0, groupIds: [], friendIds: [] };
+  let revisionRequests = 0;
+  let snapshotRequests = 0;
+  let releaseSnapshot!: () => void;
+  const snapshotGate = new Promise<void>(resolve => { releaseSnapshot = resolve; });
+  await page.route('**/my/contacts/', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(true) }));
+  await page.route('**/api/my/contacts**', async route => {
+    const path = new URL(route.request().url()).pathname;
+    if (path.endsWith('/revision')) { revisionRequests += 1; await route.fulfill({ json: { id: 'list', listRevision: revision } }); }
+    else if (path === '/api/my/contacts') {
+      snapshotRequests += 1;
+      if (snapshotRequests === 3) await snapshotGate;
+      await route.fulfill({ json: { id: 'list', listRevision: revision, contacts: [{ ...contact, uniqueName: revision === 1 ? 'Alice' : 'Alicia' }], groups: [] } });
+    } else if (path.endsWith('/notes')) await route.fulfill({ json: { byTarget: {} } });
+    else await route.fulfill({ status: 404, json: {} });
+  });
+  await page.goto('/my/contacts/');
+  await expect(page.getByRole('button', { name: 'Alice', exact: true })).toBeVisible();
+  revision = 2;
+  await page.evaluate(() => window.dispatchEvent(new Event('focus')));
+  await expect.poll(() => snapshotRequests).toBe(3);
+  await page.evaluate(() => { window.dispatchEvent(new Event('online')); document.dispatchEvent(new Event('visibilitychange')); });
+  const draft = page.locator('#contact-create-form input[name="uniqueName"]');
+  await draft.fill('Draft while loading');
+  const delayedResponse = page.waitForResponse(response => new URL(response.url()).pathname === '/api/my/contacts');
+  releaseSnapshot();
+  await delayedResponse;
+  await page.evaluate(() => new Promise(resolve => setTimeout(resolve, 0)));
+  await expect(draft).toHaveValue('Draft while loading');
+  await expect(page.getByRole('button', { name: 'Alice', exact: true })).toBeVisible();
+  await draft.fill('');
+  await expect(page.getByRole('button', { name: 'Alicia', exact: true })).toBeVisible();
+  expect(revisionRequests).toBeLessThanOrEqual(9);
+});
+
+test('rejects mismatched revisions and authorization failures without applying partial data', async ({ page }) => {
+  const contact = { id: 'alice', uniqueName: 'Alice', casualName: '', birthdate: null, otherNotes: '', revision: 0, groupIds: [], friendIds: [] };
+  let mode: 'initial' | 'mismatch' | 'unauthorized-notes' = 'initial';
+  let mismatchRevisions = 0;
+  await page.route('**/my/contacts/', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(true) }));
+  await page.route('**/api/my/contacts**', async route => {
+    const path = new URL(route.request().url()).pathname;
+    if (path.endsWith('/revision')) {
+      const current = mode === 'initial' ? 1 : mode === 'mismatch' && ++mismatchRevisions > 1 && mismatchRevisions % 2 === 1 ? 3 : 2;
+      await route.fulfill({ json: { id: 'list', listRevision: current } });
+    } else if (path === '/api/my/contacts') await route.fulfill({ json: { id: 'list', listRevision: mode === 'initial' ? 1 : 2, contacts: [{ ...contact, uniqueName: mode === 'initial' ? 'Alice' : 'Alicia' }], groups: [] } });
+    else if (path.endsWith('/notes')) {
+      if (mode === 'unauthorized-notes') await route.fulfill({ status: 401, json: {} });
+      else await route.fulfill({ json: { byTarget: { alice: [{ id: 'note', body: mode === 'initial' ? 'Old note' : 'New note', isPrivate: false }] } } });
+    }
+    else await route.fulfill({ status: 404, json: {} });
+  });
+  await page.goto('/my/contacts/');
+  await expect(page.getByRole('button', { name: 'Alice', exact: true })).toBeVisible();
+  mode = 'mismatch';
+  await page.evaluate(() => window.dispatchEvent(new Event('online')));
+  await expect(page.locator('#contacts-status')).toContainText('changed while loading');
+  expect(mismatchRevisions).toBe(7);
+  await page.getByRole('button', { name: 'Alice', exact: true }).click();
+  await expect(page.getByText('Old note', { exact: true })).toBeVisible();
+  mode = 'unauthorized-notes';
+  await page.evaluate(() => window.dispatchEvent(new Event('online')));
+  await expect(page.locator('#contacts-status')).toContainText('privacy');
+  await expect(page.getByText('Old note', { exact: true })).toHaveCount(0);
+  await expect(page.getByRole('button', { name: 'Alice', exact: true })).toHaveCount(0);
+});
+
+test('constructs large contact popovers only when opened', async ({ page }) => {
+  const firstId = '11111111-1111-4111-8111-111111111111';
+  const secondId = '22222222-2222-4222-8222-222222222222';
+  const contacts = Array.from({ length: 1000 }, (_, index) => ({
+    id: index === 0 ? firstId : index === 1 ? secondId : `contact-${index}`,
+    uniqueName: `Contact ${String(index).padStart(4, '0')}`,
+    casualName: '', birthdate: index === 0 ? '1990-04-15' : null,
+    otherNotes: index === 0 ? `Find [second](#contact-${secondId})` : '',
+    revision: 0, groupIds: index === 0 ? ['group'] : [], friendIds: index === 0 ? [secondId] : []
+  }));
+  const snapshot = { id: 'list', listRevision: 7, contacts, groups: [{ id: 'group', groupName: 'Choir' }] };
+  let friendsPayload: unknown;
   await page.route('**/my/contacts/', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(true) }));
   await page.route('**/api/my/contacts**', async route => {
     const request = route.request();
     const path = new URL(request.url()).pathname;
-    if (path === '/api/my/contacts') await route.fulfill({ json: { id: 'list', listRevision: 1, contacts: [contact], groups: [] } });
-    else if (path === '/api/my/contacts/notes' && ++noteReads === 1) await route.fulfill({ json: { byTarget: {} } });
+    if (path.endsWith('/revision')) await route.fulfill({ json: { id: 'list', listRevision: snapshot.listRevision } });
+    else if (path === '/api/my/contacts') await route.fulfill({ json: snapshot });
+    else if (path === '/api/my/contacts/notes') await route.fulfill({ json: { byTarget: {} } });
     else if (path.endsWith('/reservation')) await route.fulfill({ json: { leaseId: 'lease', revision: 0, leaseUntil: Date.now() + 300000 } });
-    else if (path.endsWith('/contact/alice') && request.method() === 'PUT') await route.fulfill({ json: contact });
-    else await route.fulfill({ status: 503, json: {} });
+    else if (path.endsWith('/friends') && request.method() === 'PUT') {
+      friendsPayload = request.postDataJSON();
+      await route.fulfill({ json: {} });
+    } else await route.fulfill({ status: 404, json: {} });
   });
   await page.goto('/my/contacts/');
-  await page.getByRole('button', { name: 'Alice', exact: true }).click();
-  await page.getByRole('button', { name: 'Edit contact' }).click();
-  await page.getByRole('button', { name: 'Save changes' }).click();
-  await expect(page.locator('#contacts-status')).toContainText('Contact saved, but contacts could not be refreshed. Reload the page.');
-  await expect(page.getByRole('button', { name: 'Save changes' })).toBeDisabled();
+  await expect(page.locator('.contact')).toHaveCount(1000);
+  const counts = () => page.evaluate(() => ({
+    elements: document.querySelectorAll('#contact-list *').length,
+    friendOptions: document.querySelectorAll('#contact-list select[name="friendIds"] option').length,
+    dateOptions: document.querySelectorAll('#contact-list .birthdate-selects option').length,
+    editors: document.querySelectorAll('#contact-list .contact-edit-form').length
+  }));
+  const initial = await counts();
+  expect(initial).toEqual({ elements: 3000, friendOptions: 0, dateOptions: 0, editors: 0 });
+  const first = page.locator(`#contact-popover-${firstId}`);
+  await page.getByRole('button', { name: 'Contact 0000', exact: true }).click();
+  await expect(first.getByText('Birthdate: April 15 1990')).toBeVisible();
+  await expect(first.getByText('Groups: Choir')).toBeVisible();
+  const opened = await counts();
+  expect(opened.friendOptions).toBe(999);
+  expect(opened.dateOptions).toBe(176);
+  expect(opened.editors).toBe(1);
+  console.log('1000-contact DOM counts:', JSON.stringify({ initial, opened }));
+  await first.locator('select[name="friendIds"]').selectOption([secondId, contacts[2].id]);
+  await first.getByRole('button', { name: 'Save Friends' }).click();
+  await expect.poll(() => friendsPayload).toEqual({ baseRevision: 7, friendIds: [secondId, contacts[2].id] });
+  await expect(page.locator('.contact')).toHaveCount(1000);
+  await page.getByLabel('Filter contacts').fill('Find');
+  await expect(page.locator('.contact')).toHaveCount(1);
+  await page.getByRole('button', { name: 'Contact 0000', exact: true }).click();
+  await first.getByRole('button', { name: '@Contact 0001' }).click();
+  const second = page.locator(`#contact-popover-${secondId}`);
+  await expect(second.getByRole('heading', { name: 'Contact 0001' })).toBeVisible();
+  await expect(page.getByLabel('Filter contacts')).toHaveValue('');
+  await second.getByRole('button', { name: 'Close', exact: true }).click();
+  await page.getByRole('button', { name: 'Contact 0000', exact: true }).click();
+  await first.getByRole('button', { name: 'Contact 0001', exact: true }).click();
+  await expect(second.getByRole('heading', { name: 'Contact 0001' })).toBeVisible();
+  expect((await counts()).friendOptions).toBe(1998);
+  await second.getByRole('button', { name: 'Edit contact' }).click();
+  await second.getByLabel('Unique Name').fill('Draft at scale');
+  await page.getByLabel('Filter contacts').fill('no match');
+  await expect(second.getByLabel('Unique Name')).toHaveValue('Draft at scale');
+  await second.getByRole('button', { name: 'Cancel' }).click();
+  await expect(page.locator('.contact')).toHaveCount(0);
 });
 
-test('edits partially known birthdates without changing unknown components', async ({ page }) => {
-  const contact = { id: 'alice', uniqueName: 'Alice', casualName: '', birthdate: '1800-??-??', otherNotes: '', revision: 0, groupIds: [], friendIds: [] };
-  const payloads: Record<string, unknown>[] = [];
-  await page.route('**/my/contacts/', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(true) }));
-  await page.route('**/api/my/contacts**', async route => {
-    const request = route.request();
-    const url = new URL(request.url());
-    if (url.pathname === '/api/my/contacts' && request.method() === 'GET') {
-      await route.fulfill({ json: { id: 'list', listRevision: 1, contacts: [contact], groups: [] } });
-    } else if (url.pathname === '/api/my/contacts/notes' && request.method() === 'GET') {
-      await route.fulfill({ json: { byTarget: {} } });
-    } else if (url.pathname.endsWith('/reservation')) {
-      await route.fulfill({ json: { leaseId: 'lease', revision: 0, leaseUntil: Date.now() + 300000 } });
-    } else if (request.method() === 'POST' && url.pathname.endsWith('/contact')) {
-      payloads.push(request.postDataJSON() as Record<string, unknown>);
-      await route.fulfill({ status: 201, json: { id: 'created' } });
-    } else if (request.method() === 'PUT' && url.pathname.endsWith('/contact/alice')) {
-      payloads.push(request.postDataJSON() as Record<string, unknown>);
-      await route.fulfill({ json: contact });
-    } else {
-      await route.fulfill({ status: 404, json: {} });
-    }
-  });
-  await page.goto('/my/contacts/');
-  const createForm = page.locator('#contact-create-form');
-  await expect(createForm.getByLabel('Year')).toHaveValue('');
-  await expect(createForm.getByLabel('Month').locator('option:checked')).toHaveText('Unknown');
-  await createForm.getByLabel('Unique Name').fill('Bob');
-  await createForm.getByLabel('Year').selectOption('1990');
-  await createForm.getByRole('button', { name: 'Add contact' }).click();
-  await expect.poll(() => payloads[0]).toMatchObject({ fields: { 'contact.birthdate': '1990-??-??' } });
-  await page.getByRole('button', { name: 'Alice', exact: true }).click();
-  await expect(page.getByText('Birthdate: 1800')).toBeVisible();
+test('lazily opens a large synthetic editor preview without API calls', async ({ page }) => {
+  const contacts = Array.from({ length: 120 }, (_, index) => ({
+    id: `sample-${index}`, uniqueName: `Sample ${index}`, casualName: '', birthdate: null,
+    otherNotes: '', revision: 0, groupIds: [], friendIds: []
+  }));
+  const snapshot = { id: 'sample', listRevision: 0, templateVersion: 1, schemaId: 'sample-schema', contacts: [], groups: [] };
+  const requests: string[] = [];
+  page.on('request', request => { if (new URL(request.url()).pathname.startsWith('/api/my/contacts')) requests.push(request.url()); });
+  await page.route('**/my/contacts/preview/**', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(false, { byTarget: {} }, false, false, snapshot, true) }));
+  await page.goto('/my/contacts/preview/');
+  await expect(page.locator('.contact')).toHaveCount(120);
+  await expect(page.locator('.contact-edit-form')).toHaveCount(0);
+  await page.getByRole('button', { name: 'Sample 0', exact: true }).click();
+  await expect(page.locator('.contact-edit-form')).toHaveCount(1);
   await page.getByRole('button', { name: 'Edit contact' }).click();
-  const editor = page.locator('#contact-alice form').filter({ has: page.getByRole('button', { name: 'Save changes' }) });
-  await expect(editor.getByLabel('Year')).toHaveValue('1800');
-  await expect(editor.getByLabel('Month')).toHaveValue('');
-  await editor.getByLabel('Year').selectOption('');
-  await editor.getByLabel('Month').selectOption('02');
-  await editor.getByLabel('Day').selectOption('29');
-  await editor.getByRole('button', { name: 'Save changes' }).click();
-  await expect.poll(() => payloads[1]).toMatchObject({ fields: { 'contact.birthdate': '????-02-29' } });
+  const editor = page.locator('.contact-edit-form');
+  await expect(page.locator('.contact-edit-form')).toBeVisible();
+  await expect(editor.getByLabel('Unique Name')).toHaveValue('Sample 0');
+  await expect(editor.getByLabel('Casual Name')).toHaveValue('Sample 0');
+  await expect(editor.getByLabel('Birthdate')).toHaveValue('');
+  await expect(editor.getByLabel('Groups')).toHaveValue('');
+  await expect(editor.getByLabel('Other Notes')).toHaveValue('');
+});
+
+test('imports expose a copyable tab-separated header template', async ({ page, context }) => {
+  const base = process.env.PLAYWRIGHT_BASE_URL || 'http://localhost:8791';
+  await context.grantPermissions(['clipboard-read', 'clipboard-write'], { origin: base });
+  const sample = privateContactsPage(true, { byTarget: {} }, true, true, undefined, false, 'owner-a');
+  await page.route('**/api/auth/me', route => route.fulfill({ json: { authenticated: true, userId: 'owner-a', email: 'owner@example.com', roles: [] } }));
+  await page.route('**/api/my/contacts/revision', route => route.fulfill({ json: { id: 'list-a', listRevision: 1 } }));
+  await page.route('**/api/my/contacts/notes', route => route.fulfill({ json: { byTarget: {} } }));
+  await page.route('**/api/my/contacts', route => route.fulfill({ json: { id: 'list-a', listRevision: 1, templateVersion: 1, schemaId: 'sample-schema', contacts: [], groups: [] } }));
+  await page.route('**/my/contacts/**', route => route.fulfill({ contentType: 'text/html', body: sample }));
+  await page.goto('/my/contacts/');
+  const template = page.locator('#contact-import-template');
+  await expect(template).toHaveValue('Unique Name\tCasual Name\tBirthdate\tGroups\tOther Notes');
+  await page.getByRole('button', { name: 'Copy template' }).click();
+  await expect(page.getByRole('button', { name: 'Copied' })).toBeVisible();
+  await expect.poll(() => page.evaluate(() => navigator.clipboard.readText())).toBe('Unique Name\tCasual Name\tBirthdate\tGroups\tOther Notes');
+});
+
+test('private Contacts links and surfaces follow dark mode', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.route('**/api/auth/me', route => route.fulfill({ json: { authenticated: true, userId: 'owner-a', email: 'owner@example.com', roles: [] } }));
+  await page.route('**/api/my/contacts/revision', route => route.fulfill({ json: { id: 'list-a', listRevision: 1 } }));
+  await page.route('**/api/my/contacts/notes', route => route.fulfill({ json: { byTarget: {} } }));
+  await page.route('**/api/my/contacts', route => route.fulfill({ json: { id: 'list-a', listRevision: 1, templateVersion: 1, schemaId: 'sample-schema', contacts: [], groups: [] } }));
+  await page.route('**/my/contacts/**', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(true, { byTarget: {} }, true, true, undefined, false, 'owner-a') }));
+  await page.goto('/my/contacts/');
+  await page.evaluate(() => { document.documentElement.dataset.theme = 'dark'; });
+  const colors = await page.evaluate(() => {
+    const link = document.querySelector('main a[href="/my/"]') || document.querySelector('main a');
+    const body = getComputedStyle(document.body);
+    const linkStyle = link ? getComputedStyle(link) : null;
+    return { background: body.backgroundColor, color: body.color, link: linkStyle?.color };
+  });
+  expect(colors.background).not.toBe('rgb(255, 255, 255)');
+  expect(colors.link).toBe('rgb(138, 180, 255)');
+  for (const selector of ['main button', 'main input[type="text"]', 'main textarea', 'main select', '.app-bottombar button']) {
+    const control = page.locator(selector).first();
+    const style = await control.evaluate(element => ({ background: getComputedStyle(element).backgroundColor, color: getComputedStyle(element).color }));
+    expect(style.background, selector).toBe('rgb(23, 26, 32)');
+    expect(style.color, selector).toBe('rgb(241, 243, 245)');
+  }
+  await expect(page.locator('.app-bottombar button').first()).toBeVisible();
+  await expect(page.locator('main select').first()).toHaveCSS('color-scheme', 'dark');
+  await page.evaluate(() => { document.documentElement.dataset.theme = 'light'; });
+  for (const selector of ['main button', 'main input[type="text"]', 'main textarea', 'main select', '.app-bottombar button']) {
+    const style = await page.locator(selector).first().evaluate(element => ({ background: getComputedStyle(element).backgroundColor, color: getComputedStyle(element).color }));
+    expect(style.background, selector).toBe('rgb(255, 255, 255)');
+    expect(style.color, selector).toBe('rgb(23, 23, 23)');
+  }
 });

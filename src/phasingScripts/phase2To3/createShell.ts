@@ -33,6 +33,7 @@ export function createShell(): ShellApi {
   --bar: #f4f4f5;
   --border: #d9d9de;
   --panel: #ffffff;
+  --link: #1d4ed8;
 }
 
 :root[data-theme="dark"] {
@@ -42,6 +43,7 @@ export function createShell(): ShellApi {
   --bar: #1a1d23;
   --border: #2c323c;
   --panel: #171a20;
+  --link: #8ab4ff;
 }
 
 html, body {
@@ -148,9 +150,9 @@ body.with-app-shell main.chapter-page {
 }
 
 #app-shell-root .app-account-link { display: inline-flex; align-items: center; gap: .35rem; text-decoration: none; }
-#app-shell-root .app-notification-badge { display: inline-flex; align-items: center; justify-content: center; min-width: 1.15rem; height: 1.15rem; padding: 0 .2rem; box-sizing: border-box; border-radius: 999px; background: #d3d6d8; color: #777e82; font-size: .7rem; line-height: 1; }
+#app-shell-root .app-notification-badge { display: inline-flex; align-items: center; justify-content: center; width: 1.15rem; height: 1.15rem; padding: 0; box-sizing: border-box; border-radius: 50%; background: #d3d6d8; color: #777e82; font-size: .7rem; line-height: 1; }
 #app-shell-root .app-notification-badge[data-active="true"] { background: #d56f13; color: #fff; }
-#app-shell-root .app-menu-notification-badge { position: absolute; top: -.25rem; right: -.25rem; min-width: 1.05rem; height: 1.05rem; padding: 0 .15rem; border-radius: 999px; background: #d56f13; color: #fff; font-size: .68rem; line-height: 1.05rem; text-align: center; }
+#app-shell-root .app-menu-notification-badge { position: absolute; top: -.25rem; right: -.25rem; width: 1.05rem; height: 1.05rem; min-width: 0; padding: 0; border-radius: 50%; background: #d56f13; color: #fff; font-size: .68rem; line-height: 1.05rem; text-align: center; }
 #app-shell-root [data-action="menu-open"] { position: relative; }
 
 #app-shell-root .app-auth-menu-toggle:hover {
@@ -431,6 +433,8 @@ body.app-panel-open #app-shell-root .app-overlay {
   gap: 0.55rem;
 }
 
+#app-shell-root .app-sidepanel-auth-status-row { display: flex; align-items: center; gap: .35rem; min-width: 0; }
+
 #app-shell-root .app-bottombar {
   position: fixed;
   left: 0;
@@ -443,6 +447,13 @@ body.app-panel-open #app-shell-root .app-overlay {
   background: var(--bar);
   border-top: 1px solid var(--border);
   z-index: 50;
+}
+
+#app-shell-root .app-bottombar button {
+  background: var(--panel);
+  color: var(--fg);
+  border: 1px solid var(--border);
+  border-radius: 0.35rem;
 }
 
 .is-inactive {
@@ -685,7 +696,10 @@ body.app-panel-open #app-shell-root .app-overlay {
     <section>
       <h3>Account</h3>
       <div class="app-sidepanel-auth">
-        <a class="app-sidepanel-auth-status" data-auth-panel-status href="/my/">Not signed in</a>
+        <a class="app-sidepanel-auth-status-row app-sidepanel-auth-status" data-auth-panel-status href="/my/">
+          <span data-auth-panel-status-text>Not signed in</span>
+          <span class="app-notification-badge" data-account-notification-badge data-active="false">0</span>
+        </a>
         <button type="button" class="app-sidepanel-auth-button" data-auth-button>Sign in</button>
       </div>
     </section>
@@ -879,18 +893,20 @@ body.app-panel-open #app-shell-root .app-overlay {
   };
 
   let authState: AuthState = { authenticated: false };
+  let authStatus: 'confirmed' | 'pending' | 'unavailable' = 'pending';
+  let authRevision = 0;
   let moderatorModeEnabled = false;
   let moderationQueueCount = 0;
   let accountNotificationCount = 0;
 
   function dispatchAuthState() {
     window.dispatchEvent(new CustomEvent('servewell-auth-changed', {
-      detail: { ...authState }
+      detail: authStatus === 'confirmed' ? { ...authState, status: authStatus } : { authenticated: false, status: authStatus }
     }));
   }
 
   function hasModeratorRole(): boolean {
-    return Boolean(authState.authenticated && authState.roles?.includes('moderator'));
+    return Boolean(authStatus === 'confirmed' && authState.authenticated && authState.roles?.includes('moderator'));
   }
 
   function syncModerationUi() {
@@ -916,19 +932,21 @@ body.app-panel-open #app-shell-root .app-overlay {
   }
 
   async function refreshNotificationBadge() {
-    if (!authState.authenticated) {
+    if (authStatus !== 'confirmed' || !authState.authenticated) {
       accountNotificationCount = 0;
       syncNotificationBadges();
       return;
     }
+    const revision = authRevision;
     try {
       const response = await fetch('/api/my/notifications', { headers: { Accept: 'application/json' } });
       if (!response.ok) throw new Error('Could not load notifications');
       const data = await response.json() as { count?: unknown };
+      if (revision !== authRevision || authStatus !== 'confirmed') return;
       accountNotificationCount = typeof data.count === 'number' && Number.isFinite(data.count)
         ? Math.max(0, Math.floor(data.count))
         : 0;
-    } catch { accountNotificationCount = 0; }
+    } catch { if (revision !== authRevision || authStatus !== 'confirmed') return; accountNotificationCount = 0; }
     syncNotificationBadges();
   }
 
@@ -939,16 +957,19 @@ body.app-panel-open #app-shell-root .app-overlay {
       return;
     }
 
+    const revision = authRevision;
     try {
       const response = await fetch('/api/moderation/verse-commentary/queue', {
         headers: { Accept: 'application/json' }
       });
       if (!response.ok) throw new Error('Could not load moderation queue');
       const data = await response.json() as { count?: unknown };
+      if (revision !== authRevision || authStatus !== 'confirmed') return;
       moderationQueueCount = typeof data.count === 'number' && Number.isFinite(data.count)
         ? Math.max(0, Math.floor(data.count))
         : 0;
     } catch {
+      if (revision !== authRevision || authStatus !== 'confirmed') return;
       moderationQueueCount = 0;
     }
 
@@ -956,7 +977,8 @@ body.app-panel-open #app-shell-root .app-overlay {
   }
 
   function syncAuthUi() {
-    const statusText = authState.authenticated && authState.email
+    const authenticated = authStatus === 'confirmed' && authState.authenticated;
+    const statusText = authStatus === 'pending' ? 'Checking account...' : authStatus === 'unavailable' ? 'Account verification unavailable' : authenticated && authState.email
       ? `Signed in as ${authState.email}`
       : 'Not signed in';
 
@@ -965,18 +987,21 @@ body.app-panel-open #app-shell-root .app-overlay {
     });
 
     qsa<HTMLElement>('[data-auth-menu-copy]').forEach((el) => {
-      el.textContent = authState.authenticated
+      el.textContent = authenticated
         ? 'You are signed in and can use account features, including role-based tools and contribution workflows.'
         : 'Magic-link sign-in unlocks account features like role-based tools and contribution workflows, not just voting.';
     });
 
     qsa<HTMLElement>('[data-auth-panel-status]').forEach((el) => {
-      el.textContent = statusText;
+      const text = el.querySelector('[data-auth-panel-status-text]');
+      if (text) text.textContent = statusText;
+      else el.textContent = statusText;
     });
 
     qsa<HTMLButtonElement>('[data-auth-button]').forEach((button) => {
-      button.textContent = authState.authenticated ? 'Sign out' : 'Sign in';
-      button.setAttribute('aria-label', authState.authenticated ? 'Sign out' : 'Sign in');
+      button.textContent = authenticated ? 'Sign out' : 'Sign in';
+      button.setAttribute('aria-label', authenticated ? 'Sign out' : 'Sign in');
+      button.disabled = authStatus === 'pending';
     });
 
     dispatchAuthState();
@@ -985,22 +1010,36 @@ body.app-panel-open #app-shell-root .app-overlay {
   }
 
   async function refreshAuthState() {
+    const revision = ++authRevision;
+    authStatus = 'pending';
+    syncAuthUi();
     try {
       const response = await fetch('/api/auth/me', {
-        headers: { Accept: 'application/json' }
+        headers: { Accept: 'application/json' }, cache: 'no-store'
       });
+      if (response.status === 401 || response.status === 403) {
+        if (revision !== authRevision) return;
+        authState = { authenticated: false, roles: [] };
+        authStatus = 'confirmed';
+      } else {
       if (!response.ok) throw new Error('Could not load auth state');
 
-      const data = await response.json() as { authenticated?: boolean; email?: string };
+      const data = await response.json() as { authenticated?: boolean; email?: string; userId?: string; roles?: unknown };
+      if (revision !== authRevision) return;
+      if (typeof data.authenticated !== 'boolean' || (data.authenticated && (typeof data.userId !== 'string' || !data.userId))) throw new Error('Invalid auth state');
       authState = {
-        authenticated: Boolean(data.authenticated),
-        userId: typeof (data as any).userId === 'string' ? (data as any).userId : undefined,
+        authenticated: data.authenticated,
+        userId: data.userId,
         email: data.email,
-        roles: Array.isArray((data as any).roles) ? (data as any).roles.filter((role: unknown) => typeof role === 'string') : []
+        roles: Array.isArray(data.roles) ? data.roles.filter((role: unknown): role is string => typeof role === 'string') : []
       };
+      authStatus = 'confirmed';
+      }
     } catch (error) {
+      if (revision !== authRevision) return;
       console.warn('Could not refresh auth state', error);
       authState = { authenticated: false, roles: [] };
+      authStatus = 'unavailable';
     }
 
     syncAuthUi();
@@ -1045,7 +1084,9 @@ body.app-panel-open #app-shell-root .app-overlay {
     if (!response.ok) {
       throw new Error('Could not sign out');
     }
+    authRevision += 1;
     authState = { authenticated: false };
+    authStatus = 'confirmed';
     syncAuthUi();
     closeAuthMenu();
   }

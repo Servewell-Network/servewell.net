@@ -56,6 +56,7 @@
   --bar: #f4f4f5;
   --border: #d9d9de;
   --panel: #ffffff;
+  --link: #1d4ed8;
 }
 
 :root[data-theme="dark"] {
@@ -65,6 +66,7 @@
   --bar: #1a1d23;
   --border: #2c323c;
   --panel: #171a20;
+  --link: #8ab4ff;
 }
 
 html, body {
@@ -171,9 +173,9 @@ body.with-app-shell main.chapter-page {
 }
 
 #app-shell-root .app-account-link { display: inline-flex; align-items: center; gap: .35rem; text-decoration: none; }
-#app-shell-root .app-notification-badge { display: inline-flex; align-items: center; justify-content: center; min-width: 1.15rem; height: 1.15rem; padding: 0 .2rem; box-sizing: border-box; border-radius: 999px; background: #d3d6d8; color: #777e82; font-size: .7rem; line-height: 1; }
+#app-shell-root .app-notification-badge { display: inline-flex; align-items: center; justify-content: center; width: 1.15rem; height: 1.15rem; padding: 0; box-sizing: border-box; border-radius: 50%; background: #d3d6d8; color: #777e82; font-size: .7rem; line-height: 1; }
 #app-shell-root .app-notification-badge[data-active="true"] { background: #d56f13; color: #fff; }
-#app-shell-root .app-menu-notification-badge { position: absolute; top: -.25rem; right: -.25rem; min-width: 1.05rem; height: 1.05rem; padding: 0 .15rem; border-radius: 999px; background: #d56f13; color: #fff; font-size: .68rem; line-height: 1.05rem; text-align: center; }
+#app-shell-root .app-menu-notification-badge { position: absolute; top: -.25rem; right: -.25rem; width: 1.05rem; height: 1.05rem; min-width: 0; padding: 0; border-radius: 50%; background: #d56f13; color: #fff; font-size: .68rem; line-height: 1.05rem; text-align: center; }
 #app-shell-root [data-action="menu-open"] { position: relative; }
 
 #app-shell-root .app-auth-menu-toggle:hover {
@@ -454,6 +456,8 @@ body.app-panel-open #app-shell-root .app-overlay {
   gap: 0.55rem;
 }
 
+#app-shell-root .app-sidepanel-auth-status-row { display: flex; align-items: center; gap: .35rem; min-width: 0; }
+
 #app-shell-root .app-bottombar {
   position: fixed;
   left: 0;
@@ -466,6 +470,13 @@ body.app-panel-open #app-shell-root .app-overlay {
   background: var(--bar);
   border-top: 1px solid var(--border);
   z-index: 50;
+}
+
+#app-shell-root .app-bottombar button {
+  background: var(--panel);
+  color: var(--fg);
+  border: 1px solid var(--border);
+  border-radius: 0.35rem;
 }
 
 .is-inactive {
@@ -706,7 +717,10 @@ body.app-panel-open #app-shell-root .app-overlay {
     <section>
       <h3>Account</h3>
       <div class="app-sidepanel-auth">
-        <a class="app-sidepanel-auth-status" data-auth-panel-status href="/my/">Not signed in</a>
+        <a class="app-sidepanel-auth-status-row app-sidepanel-auth-status" data-auth-panel-status href="/my/">
+          <span data-auth-panel-status-text>Not signed in</span>
+          <span class="app-notification-badge" data-account-notification-badge data-active="false">0</span>
+        </a>
         <button type="button" class="app-sidepanel-auth-button" data-auth-button>Sign in</button>
       </div>
     </section>
@@ -878,16 +892,18 @@ body.app-panel-open #app-shell-root .app-overlay {
       });
     }
     let authState = { authenticated: false };
+    let authStatus = "pending";
+    let authRevision = 0;
     let moderatorModeEnabled = false;
     let moderationQueueCount = 0;
     let accountNotificationCount = 0;
     function dispatchAuthState() {
       window.dispatchEvent(new CustomEvent("servewell-auth-changed", {
-        detail: { ...authState }
+        detail: authStatus === "confirmed" ? { ...authState, status: authStatus } : { authenticated: false, status: authStatus }
       }));
     }
     function hasModeratorRole() {
-      return Boolean(authState.authenticated && authState.roles?.includes("moderator"));
+      return Boolean(authStatus === "confirmed" && authState.authenticated && authState.roles?.includes("moderator"));
     }
     function syncModerationUi() {
       const link = qs("[data-moderation-link]");
@@ -909,17 +925,20 @@ body.app-panel-open #app-shell-root .app-overlay {
       });
     }
     async function refreshNotificationBadge() {
-      if (!authState.authenticated) {
+      if (authStatus !== "confirmed" || !authState.authenticated) {
         accountNotificationCount = 0;
         syncNotificationBadges();
         return;
       }
+      const revision = authRevision;
       try {
         const response = await fetch("/api/my/notifications", { headers: { Accept: "application/json" } });
         if (!response.ok) throw new Error("Could not load notifications");
         const data = await response.json();
+        if (revision !== authRevision || authStatus !== "confirmed") return;
         accountNotificationCount = typeof data.count === "number" && Number.isFinite(data.count) ? Math.max(0, Math.floor(data.count)) : 0;
       } catch {
+        if (revision !== authRevision || authStatus !== "confirmed") return;
         accountNotificationCount = 0;
       }
       syncNotificationBadges();
@@ -930,53 +949,75 @@ body.app-panel-open #app-shell-root .app-overlay {
         syncModerationUi();
         return;
       }
+      const revision = authRevision;
       try {
         const response = await fetch("/api/moderation/verse-commentary/queue", {
           headers: { Accept: "application/json" }
         });
         if (!response.ok) throw new Error("Could not load moderation queue");
         const data = await response.json();
+        if (revision !== authRevision || authStatus !== "confirmed") return;
         moderationQueueCount = typeof data.count === "number" && Number.isFinite(data.count) ? Math.max(0, Math.floor(data.count)) : 0;
       } catch {
+        if (revision !== authRevision || authStatus !== "confirmed") return;
         moderationQueueCount = 0;
       }
       syncModerationUi();
     }
     function syncAuthUi() {
-      const statusText = authState.authenticated && authState.email ? `Signed in as ${authState.email}` : "Not signed in";
+      const authenticated = authStatus === "confirmed" && authState.authenticated;
+      const statusText = authStatus === "pending" ? "Checking account..." : authStatus === "unavailable" ? "Account verification unavailable" : authenticated && authState.email ? `Signed in as ${authState.email}` : "Not signed in";
       qsa("[data-auth-menu-status]").forEach((el) => {
         el.textContent = statusText;
       });
       qsa("[data-auth-menu-copy]").forEach((el) => {
-        el.textContent = authState.authenticated ? "You are signed in and can use account features, including role-based tools and contribution workflows." : "Magic-link sign-in unlocks account features like role-based tools and contribution workflows, not just voting.";
+        el.textContent = authenticated ? "You are signed in and can use account features, including role-based tools and contribution workflows." : "Magic-link sign-in unlocks account features like role-based tools and contribution workflows, not just voting.";
       });
       qsa("[data-auth-panel-status]").forEach((el) => {
-        el.textContent = statusText;
+        const text = el.querySelector("[data-auth-panel-status-text]");
+        if (text) text.textContent = statusText;
+        else el.textContent = statusText;
       });
       qsa("[data-auth-button]").forEach((button) => {
-        button.textContent = authState.authenticated ? "Sign out" : "Sign in";
-        button.setAttribute("aria-label", authState.authenticated ? "Sign out" : "Sign in");
+        button.textContent = authenticated ? "Sign out" : "Sign in";
+        button.setAttribute("aria-label", authenticated ? "Sign out" : "Sign in");
+        button.disabled = authStatus === "pending";
       });
       dispatchAuthState();
       syncModerationUi();
       void refreshNotificationBadge();
     }
     async function refreshAuthState() {
+      const revision = ++authRevision;
+      authStatus = "pending";
+      syncAuthUi();
       try {
         const response = await fetch("/api/auth/me", {
-          headers: { Accept: "application/json" }
+          headers: { Accept: "application/json" },
+          cache: "no-store"
         });
-        if (!response.ok) throw new Error("Could not load auth state");
-        const data = await response.json();
-        authState = {
-          authenticated: Boolean(data.authenticated),
-          userId: typeof data.userId === "string" ? data.userId : void 0,
-          email: data.email,
-          roles: Array.isArray(data.roles) ? data.roles.filter((role) => typeof role === "string") : []
-        };
+        if (response.status === 401 || response.status === 403) {
+          if (revision !== authRevision) return;
+          authState = { authenticated: false, roles: [] };
+          authStatus = "confirmed";
+        } else {
+          if (!response.ok) throw new Error("Could not load auth state");
+          const data = await response.json();
+          if (revision !== authRevision) return;
+          if (typeof data.authenticated !== "boolean" || data.authenticated && (typeof data.userId !== "string" || !data.userId)) throw new Error("Invalid auth state");
+          authState = {
+            authenticated: data.authenticated,
+            userId: data.userId,
+            email: data.email,
+            roles: Array.isArray(data.roles) ? data.roles.filter((role) => typeof role === "string") : []
+          };
+          authStatus = "confirmed";
+        }
       } catch (error) {
+        if (revision !== authRevision) return;
         console.warn("Could not refresh auth state", error);
         authState = { authenticated: false, roles: [] };
+        authStatus = "unavailable";
       }
       syncAuthUi();
       void refreshModerationQueueCount();
@@ -1013,7 +1054,9 @@ body.app-panel-open #app-shell-root .app-overlay {
       if (!response.ok) {
         throw new Error("Could not sign out");
       }
+      authRevision += 1;
       authState = { authenticated: false };
+      authStatus = "confirmed";
       syncAuthUi();
       closeAuthMenu();
     }
@@ -4492,6 +4535,8 @@ ${bodyText}` : prefix : bodyText;
   var contactsGeneration = 0;
   var contactsAuthenticated = null;
   var contactsAuthKey = null;
+  var contactsOwner = null;
+  var contactsPageSearchQuarantined = false;
   function normalizeContactsNotes(value) {
     if (!value || typeof value !== "object" || Array.isArray(value)) return {};
     const record = value;
@@ -4503,6 +4548,22 @@ ${bodyText}` : prefix : bodyText;
       notes[target] = entries.filter((entry) => entry && typeof entry.body === "string");
     }
     return notes;
+  }
+  function rejectContactsAuthorization(status, owner) {
+    if (![401, 403, 404, 409].includes(status) || contactsOwner !== owner) return false;
+    contactsGeneration++;
+    contactsOwner = null;
+    contactsAuthKey = null;
+    contactsSnapshot = null;
+    contactsNotes = {};
+    contactsLoadPromise = null;
+    document.getElementById("ws-contacts-group-options")?.replaceChildren();
+    if (activeScope === "contacts") {
+      activeSearchId++;
+      clearDisplay();
+      setStatus(status === 401 ? "Sign in to search Contacts." : status === 409 ? "Confirming account\u2026" : "Contacts search is not available for this account. Visit My pages to request access.");
+    }
+    return true;
   }
   var BOOK_DISPLAY = {
     Gen: "Genesis",
@@ -4987,13 +5048,15 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     syncSearchScopeUi();
     scopeRadios.forEach((radio) => radio.addEventListener("change", () => {
       if (!radio.checked) return;
+      activeSearchId++;
       activeScope = radio.value;
       syncSearchScopeUi();
       clearDisplay();
       const query = document.getElementById(INPUT_ID)?.value || "";
       if (activeScope === "contacts") {
+        const searchId = activeSearchId;
         void ensureContactsSnapshot().then((ready) => {
-          if (ready && query) void handleInput(query);
+          if (ready && query && searchId === activeSearchId && activeScope === "contacts") void handleInput(query);
         });
       } else if (query) void handleInput(query);
     }));
@@ -5002,7 +5065,8 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     }));
     window.addEventListener("servewell-contacts-snapshot", (event) => {
       const detail = event.detail;
-      if (contactsAuthenticated === false && !document.getElementById("contact-sample-snapshot")) return;
+      const sample = detail?.sample === true && document.getElementById("contact-sample-snapshot");
+      if (!sample && (!contactsOwner || detail?.ownerId !== contactsOwner)) return;
       if (!detail?.snapshot || !Array.isArray(detail.snapshot.contacts) || !Array.isArray(detail.snapshot.groups)) return;
       contactsGeneration++;
       contactsSnapshot = detail.snapshot;
@@ -5014,12 +5078,24 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     window.addEventListener("servewell-auth-changed", (event) => {
       const detail = event.detail;
       const authenticated = Boolean(detail?.authenticated);
-      const authKey = JSON.stringify([authenticated, detail?.userId || detail?.email || "", Array.isArray(detail?.roles) ? [...detail.roles].sort() : []]);
+      const owner = authenticated && typeof detail?.userId === "string" && detail.userId ? detail.userId : null;
+      if (window.location.pathname === "/my/contacts/" && !document.getElementById("contact-sample-snapshot")) {
+        if (detail?.source === "contacts-shield" && authenticated && owner) {
+          contactsPageSearchQuarantined = false;
+        } else if (detail?.status === "pending" || detail?.status === "unavailable" || !owner || contactsOwner && owner !== contactsOwner) {
+          contactsPageSearchQuarantined = true;
+          if (activeScope === "this-page") {
+            activeSearchId++;
+            clearDisplay();
+          }
+        }
+      }
+      const authKey = JSON.stringify([authenticated, owner, Array.isArray(detail?.roles) ? [...detail.roles].sort() : []]);
       const initial = contactsAuthenticated === null;
       if (!initial && authKey === contactsAuthKey) return;
       contactsAuthenticated = authenticated;
       contactsAuthKey = authKey;
-      if (initial && (authenticated || document.getElementById("contact-sample-snapshot"))) return;
+      contactsOwner = owner;
       contactsGeneration++;
       contactsSnapshot = null;
       contactsNotes = {};
@@ -5028,7 +5104,9 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
       if (activeScope === "contacts") {
         activeSearchId++;
         clearDisplay();
-        if (!authenticated) setStatus("Sign in to search Contacts.");
+        const query = document.getElementById(INPUT_ID)?.value || "";
+        if (query || document.getElementById("contact-sample-snapshot")) void handleInput(query);
+        else if (!owner) setStatus(authenticated ? "Confirming account\u2026" : "Sign in to search Contacts.");
       }
     });
     for (const id of [TOPBAR_BTN_ID, BOTTOMBAR_BTN_ID]) {
@@ -5047,6 +5125,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
           prefetchTradIndex();
         }
       } else {
+        activeSearchId++;
         const inp = document.getElementById(INPUT_ID);
         if (inp) inp.value = "";
         clearDisplay();
@@ -5118,33 +5197,38 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
   async function ensureContactsSnapshot() {
     if (contactsSnapshot) return true;
     if (contactsLoadPromise) return contactsLoadPromise;
-    if (contactsAuthenticated === false && !document.getElementById("contact-sample-snapshot")) {
-      setStatus("Sign in to search Contacts.");
+    const sample = document.getElementById("contact-sample-snapshot");
+    if (sample) {
+      try {
+        const snapshot = JSON.parse(sample.textContent || "{}");
+        if (!Array.isArray(snapshot.contacts) || !Array.isArray(snapshot.groups)) throw new Error("Invalid sample.");
+        contactsSnapshot = snapshot;
+        contactsNotes = normalizeContactsNotes(JSON.parse(document.getElementById("contact-popover-notes")?.textContent || "{}"));
+        populateContactsGroupFilter();
+        return true;
+      } catch {
+        setStatus("Could not load Contacts.");
+        return false;
+      }
+    }
+    if (!contactsOwner) {
+      setStatus(contactsAuthenticated === false ? "Sign in to search Contacts." : "Confirming account\u2026");
       return false;
     }
+    const owner = contactsOwner;
     const generation = contactsGeneration;
     contactsLoadPromise = (async () => {
       setStatus("Loading Contacts\u2026");
       try {
-        const response = await fetch("/api/my/contacts", { headers: { Accept: "application/json" } });
+        const response = await fetch("/api/my/contacts", { headers: { Accept: "application/json", "X-Contacts-Owner": owner }, cache: "no-store" });
+        if (rejectContactsAuthorization(response.status, owner)) return false;
         if (generation !== contactsGeneration) return false;
-        if (response.status === 401) {
-          setStatus("Sign in to search Contacts.");
-          return false;
-        }
-        if (response.status === 403 || response.status === 404) {
-          setStatus("Contacts search is not available for this account. Visit My pages to request access.");
-          return false;
-        }
         if (!response.ok) throw new Error("Could not load Contacts.");
         const snapshot = await response.json();
         if (generation !== contactsGeneration) return false;
-        const notesResponse = await fetch("/api/my/contacts/notes", { headers: { Accept: "application/json" } });
+        const notesResponse = await fetch("/api/my/contacts/notes", { headers: { Accept: "application/json", "X-Contacts-Owner": owner }, cache: "no-store" });
+        if (rejectContactsAuthorization(notesResponse.status, owner)) return false;
         if (generation !== contactsGeneration) return false;
-        if (notesResponse.status === 401 || notesResponse.status === 403) {
-          setStatus(notesResponse.status === 401 ? "Sign in to search Contacts." : "Contacts search is not available for this account. Visit My pages to request access.");
-          return false;
-        }
         const notes = notesResponse.ok ? normalizeContactsNotes(await notesResponse.json()) : {};
         if (generation !== contactsGeneration) return false;
         contactsSnapshot = snapshot;
@@ -5221,6 +5305,11 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
   function handleThisPageSearch(query) {
     const list = document.getElementById(RESULTS_ID);
     if (!(list instanceof HTMLUListElement)) return;
+    if (contactsPageSearchQuarantined && window.location.pathname === "/my/contacts/") {
+      list.replaceChildren();
+      setStatus("Contacts are hidden until account verification completes.");
+      return;
+    }
     const terms = query.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
     const page = document.querySelector(".chapter-page") || document.querySelector("main") || document.body;
     const text = page.textContent || "";

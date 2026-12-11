@@ -202,7 +202,7 @@ test('visual preview opens synthetic reference and narrow editor states', async 
 });
 
 test('moderator queue and processed link follow the active color theme', async ({ page }) => {
-  await page.route('**/api/auth/me', route => route.fulfill({ json: { authenticated: true, roles: ['moderator'] } }));
+  await page.route('**/api/auth/me', route => route.fulfill({ json: { authenticated: true, userId: 'moderator', roles: ['moderator'] } }));
   await page.route('**/api/moderation/suggestions/queue', route => route.fulfill({ json: { items: [{ id: 'sample', title: 'Sample suggestion', description: 'Sample', createdAt: 1 }] } }));
   await page.route('**/api/moderation/verse-commentary/queue', route => route.fulfill({ json: { items: [] } }));
   for (const darkMode of [false, true]) {
@@ -316,7 +316,7 @@ test('signed-in menu status links to the My page', async ({ page }) => {
     return route.fulfill({
       status: 200,
       contentType: 'application/json',
-      body: JSON.stringify({ authenticated: true, email: 'mvp@example.com', roles: [] })
+      body: JSON.stringify({ authenticated: true, userId: 'mvp', email: 'mvp@example.com', roles: [] })
     });
   });
   await page.goto('/features');
@@ -344,4 +344,16 @@ test('responsive layouts keep key interactions usable', async ({ page }) => {
   await expect(page.locator('.task-name').first()).toBeVisible();
   await page.locator('.task-name').first().click();
   await expect(page.locator('#popoverPanel')).toBeVisible();
+});
+
+test('side-panel Account line shows the same notification badge', async ({ page }) => {
+  await page.route('**/api/auth/me', route => route.fulfill({ json: { authenticated: true, userId: 'sample-owner', email: 'owner@example.com', roles: [] } }));
+  await page.route('**/api/my/notifications', route => route.fulfill({ json: { count: 1, notifications: [] } }));
+  await page.goto('/');
+  await page.getByRole('button', { name: 'Open menu' }).click();
+  await expect(page.locator('[data-menu-notification-badge]')).toContainText('1');
+  await expect(page.locator('.app-sidepanel-auth-status-row [data-account-notification-badge]')).toContainText('1');
+  await expect(page.locator('.app-sidepanel-auth-status-row [data-account-notification-badge]')).toHaveAttribute('data-active', 'true');
+  await expect(page.locator('a.app-sidepanel-auth-status-row')).toHaveAttribute('href', '/my/');
+  await expect(page.locator('a.app-sidepanel-auth-status-row [data-auth-panel-status-text]')).toContainText('Signed in');
 });

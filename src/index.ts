@@ -201,6 +201,25 @@ export default {
 		}
 		if (url.pathname === '/api/my' || url.pathname.startsWith('/api/my/')) {
 			const user = await requireAuthUser(request, env as AuthDbEnv);
+			if (user && (url.pathname === '/api/my/contacts' || url.pathname.startsWith('/api/my/contacts/'))) {
+				const writing = !['GET', 'HEAD', 'OPTIONS'].includes(method);
+				const initializing = url.pathname === '/api/my/contacts' && method === 'POST';
+				const exporting = url.pathname === '/api/my/contacts/export.csv' && method === 'GET';
+				const expectedOwner = request.headers.get('X-Contacts-Owner');
+				const expectedList = request.headers.get('X-Contacts-List');
+				const headers = { 'Cache-Control': 'private, no-store' };
+				if ((writing || exporting) && (!expectedOwner || (!initializing && !expectedList))) {
+					return jsonResponse({ error: { code: 'IDENTITY_REQUIRED', message: 'Contacts identity required' } }, 428, headers);
+				}
+				if (expectedOwner && expectedOwner !== user.id) {
+					return jsonResponse({ error: { code: 'IDENTITY_CHANGED', message: 'Contacts account changed' } }, 409, headers);
+				}
+				if (expectedList) {
+					if (!env.AUTH_DB) return jsonResponse({ error: { code: 'UNAVAILABLE', message: 'Service unavailable' } }, 503, headers);
+					const list = await env.AUTH_DB.prepare('SELECT id FROM contact_lists WHERE owner_user_id = ?').bind(user.id).first<{ id: string }>();
+					if (!list || list.id !== expectedList) return jsonResponse({ error: { code: 'IDENTITY_CHANGED', message: 'Contacts list changed' } }, list ? 409 : 404, headers);
+				}
+			}
 			if (user && url.pathname === '/api/my/notifications' && method === 'GET') {
 				return handleGetMyNotifications(request, env as AuthDbEnv, user);
 			}
@@ -913,7 +932,7 @@ async function handleContactReservation(request: Request, env: AuthDbEnv, user: 
 	const owned = await database.prepare(`SELECT 1 FROM contacts JOIN contact_lists ON contact_lists.id = contacts.list_id
 		WHERE contact_lists.owner_user_id = ? AND contacts.id = ? AND contacts.deleted_at IS NULL`).bind(user.id, contactId).first();
 	if (!owned) return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers);
-	if (!(await getUserRoles(database, user.id)).includes('ambassador')) {
+	if (request.method !== 'DELETE' && !(await getUserRoles(database, user.id)).includes('ambassador')) {
 		return jsonResponse({ error: { code: 'FORBIDDEN', message: 'Ambassador access required' } }, 403, headers);
 	}
 	const result = request.method === 'POST'
@@ -1285,7 +1304,7 @@ async function handlePrivateArea(request: Request, env: AuthDbEnv, url: URL): Pr
 		if (url.pathname === '/my/') {
 			const roles = env.AUTH_DB ? await getUserRoles(env.AUTH_DB, user.id) : [];
 			const hasList = await userHasContactsList(env.AUTH_DB, user.id);
-			return new Response(privateIndexPage(roles.includes('ambassador') || hasList, hasList, roles.includes('ambassador'), user.displayName || user.email), { headers: { ...headers, 'Content-Type': 'text/html; charset=utf-8' } });
+			return new Response(privateIndexPage(roles.includes('ambassador') || hasList, hasList, roles.includes('ambassador'), user.displayName || user.email, user.id), { headers: { ...headers, 'Content-Type': 'text/html; charset=utf-8' } });
 		}
 		if (url.pathname === '/my/contacts/preview/') {
 			const fixture = {
@@ -1318,20 +1337,20 @@ async function handlePrivateArea(request: Request, env: AuthDbEnv, url: URL): Pr
 			const hasList = await userHasContactsList(env.AUTH_DB, user.id);
 			if (roles.includes('ambassador') || hasList) {
 				const notes = hasList ? await readContactPopoverNotes(env.AUTH_DB, user.id) : { byTarget: {} };
-				return new Response(privateContactsPage(roles.includes('ambassador'), notes, hasList, hasList), { headers: { ...headers, 'Content-Type': 'text/html; charset=utf-8' } });
+				return new Response(privateContactsPage(roles.includes('ambassador'), notes, hasList, hasList, undefined, false, user.id), { headers: { ...headers, 'Content-Type': 'text/html; charset=utf-8' } });
 			}
 		}
 		if (url.pathname === '/my/contacts/trash/' && env.AUTH_DB) {
 			const roles = await getUserRoles(env.AUTH_DB, user.id);
 			if (roles.includes('ambassador') || await userHasContactsList(env.AUTH_DB, user.id)) {
-				return new Response(privateContactTrashPage(roles.includes('ambassador')), { headers: { ...headers, 'Content-Type': 'text/html; charset=utf-8' } });
+				return new Response(privateContactTrashPage(roles.includes('ambassador'), user.id), { headers: { ...headers, 'Content-Type': 'text/html; charset=utf-8' } });
 			}
 		}
 		if (url.pathname === '/my/contact-groups/' && env.AUTH_DB) {
 			const roles = await getUserRoles(env.AUTH_DB, user.id);
 			const hasList = await userHasContactsList(env.AUTH_DB, user.id);
 			if (roles.includes('ambassador') || hasList) {
-				return new Response(privateContactGroupsPage(roles.includes('ambassador')), { headers: { ...headers, 'Content-Type': 'text/html; charset=utf-8' } });
+				return new Response(privateContactGroupsPage(roles.includes('ambassador'), user.id), { headers: { ...headers, 'Content-Type': 'text/html; charset=utf-8' } });
 			}
 		}
 		if (url.pathname === '/my/contacts/_fields' && env.AUTH_DB) {

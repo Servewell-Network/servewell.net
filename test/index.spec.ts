@@ -1,6 +1,6 @@
 import { SELF, env } from 'cloudflare:test';
 import { describe, it, expect, vi } from 'vitest';
-import { jsonRequest, workerFetch } from './helpers';
+import { jsonRequest, workerFetch as rawWorkerFetch } from './helpers';
 import contactsMigration from '../migrations/0001_contacts_lists.sql?raw';
 import { initializeContactsList } from '../src/contacts/initialize';
 import { createNameOnlyContact, updateContact } from '../src/contacts/create';
@@ -8,6 +8,22 @@ import { renameContactGroup } from '../src/contacts/groups';
 import { backfillContactNoteReferences, createContactPopoverNote, deleteContactPopoverNote, updateContactPopoverNote } from '../src/contacts/notes';
 import { acquireContactReservation } from '../src/contacts/reservations';
 import { purgeExpiredContactTrash } from '../src/contacts/trash';
+
+async function workerFetch(path: string, init?: RequestInit): Promise<Response> {
+	const headers = new Headers(init?.headers);
+	if (path.startsWith('/api/my/contacts') && init?.method && !['GET', 'HEAD'].includes(init.method) && headers.has('cookie') && !headers.has('x-contacts-owner')) {
+		const auth = await rawWorkerFetch('/api/auth/me', { headers: { cookie: headers.get('cookie')! } });
+		const account = await auth.json() as { userId?: string };
+		if (account.userId) {
+			headers.set('x-contacts-owner', account.userId);
+			if (!(path === '/api/my/contacts' && init.method === 'POST')) {
+				const list = await env.AUTH_DB.prepare('SELECT id FROM contact_lists WHERE owner_user_id = ?').bind(account.userId).first<{ id: string }>();
+				headers.set('x-contacts-list', list?.id || 'missing-list');
+			}
+		}
+	}
+	return rawWorkerFetch(path, { ...init, headers });
+}
 
 async function signInTestUser(): Promise<{ email: string; cookie: string }> {
 	const email = `dev-${crypto.randomUUID()}@example.com`;
@@ -48,6 +64,80 @@ async function grantRole(cookie: string, role: string): Promise<string> {
 }
 
 describe('servewell worker', () => {
+	it('requires matching owner and list identities for CSV export', async () => {
+		const owner = await signInTestUser();
+		const other = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		const otherId = await grantRole(other.cookie, 'ambassador');
+		await env.AUTH_DB.batch((contactsMigration as string).split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		const ownerList = await initializeContactsList(env.AUTH_DB, ownerId);
+		const otherList = await initializeContactsList(env.AUTH_DB, otherId);
+		await createNameOnlyContact(env.AUTH_DB, otherId, 'Other private contact', 0);
+		const exportCsv = (headers: Record<string, string>) => rawWorkerFetch('/api/my/contacts/export.csv', { headers });
+		for (const headers of [{ cookie: other.cookie }, { cookie: other.cookie, 'x-contacts-owner': otherId }, { cookie: other.cookie, 'x-contacts-list': otherList.id }]) {
+			const response = await exportCsv(headers);
+			expect(response.status).toBe(428);
+			expect(await response.text()).not.toContain('Other private contact');
+		}
+		for (const headers of [
+			{ cookie: other.cookie, 'x-contacts-owner': ownerId, 'x-contacts-list': ownerList.id },
+			{ cookie: other.cookie, 'x-contacts-owner': otherId, 'x-contacts-list': ownerList.id }
+		]) {
+			const response = await exportCsv(headers);
+			expect(response.status).toBe(409);
+			expect(await response.text()).not.toContain('Other private contact');
+		}
+		const response = await exportCsv({ cookie: other.cookie, 'x-contacts-owner': otherId, 'x-contacts-list': otherList.id });
+		expect(response.status).toBe(200);
+		expect(await response.text()).toContain('Other private contact');
+	});
+
+	it('rejects contact mutations when the expected owner or list differs from the session', async () => {
+		const owner = await signInTestUser();
+		const other = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		const otherId = await grantRole(other.cookie, 'ambassador');
+		await env.AUTH_DB.batch((contactsMigration as string).split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		const ownerList = await initializeContactsList(env.AUTH_DB, ownerId);
+		const otherList = await initializeContactsList(env.AUTH_DB, otherId);
+		const create = (cookie: string, expectedOwner: string, expectedList: string) => workerFetch('/api/my/contacts/contact', {
+			method: 'POST', headers: { cookie, origin: 'http://localhost', 'content-type': 'application/json', 'x-contacts-owner': expectedOwner, 'x-contacts-list': expectedList },
+			body: JSON.stringify({ baseRevision: 0, fields: { 'contact.unique-name': 'Sensitive draft' } })
+		});
+		expect(ownerList.listRevision).toBe(otherList.listRevision);
+		expect((await create(other.cookie, ownerId, ownerList.id)).status).toBe(409);
+		expect((await create(other.cookie, otherId, ownerList.id)).status).toBe(409);
+		for (const [method, path] of [
+			['POST', '/api/my/contacts/import'], ['POST', '/api/my/contacts/groups'],
+			['PUT', '/api/my/contacts/groups/group'], ['DELETE', '/api/my/contacts/groups/group'],
+			['PUT', '/api/my/contacts/contact/contact'], ['DELETE', '/api/my/contacts/contact/contact'],
+			['POST', '/api/my/contacts/contact/contact/friends'], ['PUT', '/api/my/contacts/contact/contact/friends'],
+			['PUT', '/api/my/contacts/contact/contact/groups'], ['POST', '/api/my/contacts/contact/contact/reservation'],
+			['PUT', '/api/my/contacts/contact/contact/reservation'], ['DELETE', '/api/my/contacts/contact/contact/reservation'],
+			['POST', '/api/my/contacts/notes'], ['PUT', '/api/my/contacts/notes/note'], ['DELETE', '/api/my/contacts/notes/note'],
+			['POST', '/api/my/contacts/note-references/backfill'], ['POST', '/api/my/contacts/trash/contact/restore']
+		]) {
+			const response = await workerFetch(path, { method, headers: { cookie: other.cookie, origin: 'http://localhost', 'content-type': 'application/json', 'x-contacts-owner': otherId, 'x-contacts-list': ownerList.id }, body: '{}' });
+			expect(response.status, `${method} ${path}`).toBe(409);
+		}
+		expect((await workerFetch('/api/my/contacts/notes', { headers: { cookie: other.cookie, 'x-contacts-owner': ownerId } })).status).toBe(409);
+		expect((await rawWorkerFetch('/api/my/contacts/contact', { method: 'POST', headers: { cookie: other.cookie, origin: 'http://localhost', 'content-type': 'application/json' }, body: '{}' })).status).toBe(428);
+		expect((await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contacts WHERE list_id = ?').bind(otherList.id).first<{ count: number }>())?.count).toBe(0);
+		expect((await create(other.cookie, otherId, otherList.id)).status).toBe(201);
+	});
+
+	it('binds initial list creation to the page owner', async () => {
+		const owner = await signInTestUser();
+		const other = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		const otherId = await grantRole(other.cookie, 'ambassador');
+		await env.AUTH_DB.batch((contactsMigration as string).split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		const initialize = (cookie: string, expectedOwner: string) => workerFetch('/api/my/contacts', { method: 'POST', headers: { cookie, origin: 'http://localhost', 'content-type': 'application/json', 'x-contacts-owner': expectedOwner }, body: '{}' });
+		expect((await initialize(other.cookie, ownerId)).status).toBe(409);
+		expect(await env.AUTH_DB.prepare('SELECT id FROM contact_lists WHERE owner_user_id = ?').bind(otherId).first()).toBeNull();
+		expect((await initialize(owner.cookie, ownerId)).status).toBe(200);
+	});
+
 	it('creates name-only contacts atomically without crossing owners or accepting stale revisions', async () => {
 		const owner = await signInTestUser();
 		const other = await signInTestUser();
@@ -206,7 +296,7 @@ describe('servewell worker', () => {
 		const owner = await signInTestUser();
 		const ownerId = await grantRole(owner.cookie, 'ambassador');
 		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
-		await initializeContactsList(env.AUTH_DB, ownerId);
+		const list = await initializeContactsList(env.AUTH_DB, ownerId);
 		const headers = { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' };
 		const created = await workerFetch('/api/my/contacts/contact', { method: 'POST', headers, body: JSON.stringify({ baseRevision: 0, fields: { 'contact.unique-name': 'Alice', 'contact.birthdate': '1990-??-??' } }) });
 		expect(created.status).toBe(201);
@@ -221,7 +311,7 @@ describe('servewell worker', () => {
 		expect(imported.status).toBe(200);
 		const snapshot = await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } });
 		expect(await snapshot.json()).toMatchObject({ contacts: [{ uniqueName: 'Alice', birthdate: '????-02-29' }, { uniqueName: 'Bob', birthdate: '????-04-??' }] });
-		const exported = await workerFetch('/api/my/contacts/export.csv', { headers: { cookie: owner.cookie } });
+		const exported = await workerFetch('/api/my/contacts/export.csv', { headers: { cookie: owner.cookie, 'x-contacts-owner': ownerId, 'x-contacts-list': list.id } });
 		expect(await exported.text()).toContain('????-04-??');
 	});
 
@@ -694,6 +784,42 @@ describe('servewell worker', () => {
 		expect(await afterDelete.json()).toMatchObject({ groups: [], contacts: [{ id: contact.id, groupIds: [] }] });
 	});
 
+	it('imports 215 synthetic contacts with multiple groups through the ordinary API', async () => {
+		const owner = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		await env.AUTH_DB.batch((contactsMigration as string).split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		const list = await initializeContactsList(env.AUTH_DB, ownerId);
+		await env.AUTH_DB.prepare(`INSERT INTO contact_groups (id, list_id, group_name, normalized_group_name, created_at, updated_at)
+			VALUES (?, ?, ?, ?, ?, ?)`).bind('synthetic-existing-group', list.id, 'Group A', 'group a', 1, 1).run();
+		const source = [
+			'Unique Name,Casual Name,Birthdate,Groups,Other Notes',
+			...Array.from({ length: 215 }, (_, index) => `Synthetic ${index},Name ${index},2000-01-01,Group A; Group ${index % 2 ? 'B' : 'C'},Synthetic note ${index}`)
+		].join('\n');
+		const requestImport = (confirm: boolean) => workerFetch('/api/my/contacts/import', {
+			method: 'POST', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ baseRevision: 0, csv: source, confirm })
+		});
+		const preview = await requestImport(false);
+		expect(preview.status).toBe(200);
+		const previewResult = await preview.json() as { status: string; rows: { line: number }[]; newGroups: string[] };
+		expect(previewResult.status).toBe('valid');
+		expect(previewResult.rows).toHaveLength(215);
+		expect(previewResult.rows[214].line).toBe(216);
+		expect(previewResult.newGroups).toEqual(['Group C', 'Group B']);
+		expect(await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contacts WHERE list_id = ?').bind(list.id).first()).toEqual({ count: 0 });
+		expect(await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contact_groups WHERE list_id = ?').bind(list.id).first()).toEqual({ count: 1 });
+		const committed = await requestImport(true);
+		expect(committed.status).toBe(200);
+		expect(await committed.json()).toEqual({ status: 'imported', count: 215, listRevision: 1 });
+		expect(await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contacts WHERE list_id = ?').bind(list.id).first()).toEqual({ count: 215 });
+		expect(await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contact_groups WHERE list_id = ?').bind(list.id).first()).toEqual({ count: 3 });
+		expect(await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contact_group_members WHERE list_id = ?').bind(list.id).first()).toEqual({ count: 430 });
+		const memberships = await env.AUTH_DB.prepare(`SELECT groups.group_name AS groupName, COUNT(*) AS count
+			FROM contact_group_members AS members JOIN contact_groups AS groups ON groups.id = members.group_id
+			WHERE members.list_id = ? GROUP BY groups.group_name ORDER BY groups.group_name`).bind(list.id).all();
+		expect(memberships.results).toEqual([{ groupName: 'Group A', count: 215 }, { groupName: 'Group B', count: 107 }, { groupName: 'Group C', count: 108 }]);
+	});
+
 	it('previews imports without writes and commits a valid contact/group batch atomically', async () => {
 		const owner = await signInTestUser();
 		const ownerId = await grantRole(owner.cookie, 'ambassador');
@@ -831,7 +957,7 @@ describe('servewell worker', () => {
 		expect(result.notes[1].createdAt).toBe(result.notes[1].updatedAt);
 		expect(result.notes.map(note => note.id)).not.toContain(second.id);
 		expect((await env.AUTH_DB.prepare('SELECT to_contact_id FROM contact_note_refs WHERE list_id = ? AND from_contact_id = ?').bind(list.id, source.id).all()).results).toEqual([{ to_contact_id: target.id }]);
-		const csv = await workerFetch('/api/my/contacts/export.csv', { headers: { cookie: owner.cookie } });
+		const csv = await workerFetch('/api/my/contacts/export.csv', { headers: { cookie: owner.cookie, 'x-contacts-owner': ownerId, 'x-contacts-list': list.id } });
 		expect(await csv.text()).toContain(reference(target.id));
 		const next = await reserve();
 		expect((await save([{ id: second.id, body: 'stale', isPrivate: false }], next.revision, next.leaseId)).status).toBe(400);
@@ -2217,7 +2343,7 @@ describe('servewell worker', () => {
 		});
 		expect(deleted.status).toBe(200);
 
-		const exported = await workerFetch('/api/my/contacts/export.csv', { headers: { cookie: owner.cookie } });
+		const exported = await workerFetch('/api/my/contacts/export.csv', { headers: { cookie: owner.cookie, 'x-contacts-owner': ownerId, 'x-contacts-list': list.id } });
 		expect(exported.status).toBe(200);
 		expect(exported.headers.get('cache-control')).toContain('no-store');
 		expect(exported.headers.get('content-type')).toContain('text/csv');
@@ -2232,11 +2358,59 @@ describe('servewell worker', () => {
 
 		expect((await workerFetch('/api/my/contacts/export.csv')).status).toBe(401);
 		const ownerless = await signInTestUser();
-		expect((await workerFetch('/api/my/contacts/export.csv', { headers: { cookie: ownerless.cookie } })).status).toBe(404);
+		const ownerlessAuth = await workerFetch('/api/auth/me', { headers: { cookie: ownerless.cookie } });
+		const ownerlessId = (await ownerlessAuth.json() as { userId: string }).userId;
+		expect((await workerFetch('/api/my/contacts/export.csv', { headers: { cookie: ownerless.cookie, 'x-contacts-owner': ownerlessId, 'x-contacts-list': 'missing-list' } })).status).toBe(404);
 		await env.AUTH_DB.prepare("DELETE FROM auth_user_roles WHERE user_id = ? AND role = 'ambassador'").bind(ownerId).run();
-		const formerExport = await workerFetch('/api/my/contacts/export.csv', { headers: { cookie: owner.cookie } });
+		const formerExport = await workerFetch('/api/my/contacts/export.csv', { headers: { cookie: owner.cookie, 'x-contacts-owner': ownerId, 'x-contacts-list': list.id } });
 		expect(formerExport.status).toBe(200);
 		expect(await formerExport.text()).toBe(csv);
+	});
+
+	it('allows former ambassadors to release their own reservation and delete contacts', async () => {
+		const owner = await signInTestUser();
+		const other = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		await grantRole(other.cookie, 'ambassador');
+		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		const list = await initializeContactsList(env.AUTH_DB, ownerId);
+		const reservedContact = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Reserved Contact', 0);
+		const otherContact = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Other Contact', 1);
+		if (reservedContact.status !== 'created' || otherContact.status !== 'created') throw new Error('Could not create reservation fixtures');
+		const reservationUrl = `/api/my/contacts/contact/${reservedContact.id}/reservation`;
+		const headers = { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' };
+		const reserved = await workerFetch(reservationUrl, { method: 'POST', headers, body: JSON.stringify({ tabId: 'owner-tab' }) });
+		expect(reserved.status).toBe(200);
+		const lease = await reserved.json() as { leaseId: string; leaseUntil: number };
+		await env.AUTH_DB.prepare("DELETE FROM auth_user_roles WHERE user_id = ? AND role = 'ambassador'").bind(ownerId).run();
+
+		const reservation = (method: string, cookie: string, tabId: string, leaseId: string, origin?: string) => workerFetch(reservationUrl, {
+			method, headers: { cookie, ...(origin ? { origin } : {}), 'content-type': 'application/json' }, body: JSON.stringify({ tabId, leaseId })
+		});
+		const remove = (contactId: string, baseRevision: number) => workerFetch(`/api/my/contacts/contact/${contactId}`, {
+			method: 'DELETE', headers, body: JSON.stringify({ baseRevision })
+		});
+		expect((await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } })).status).toBe(200);
+		const exported = await workerFetch('/api/my/contacts/export.csv', { headers: { cookie: owner.cookie, 'x-contacts-owner': ownerId, 'x-contacts-list': list.id } });
+		expect(exported.status).toBe(200);
+		expect(await exported.text()).toContain('Reserved Contact');
+		expect((await reservation('POST', owner.cookie, 'owner-tab', lease.leaseId, 'http://localhost')).status).toBe(403);
+		expect((await reservation('PUT', owner.cookie, 'owner-tab', lease.leaseId, 'http://localhost')).status).toBe(403);
+		expect((await remove(reservedContact.id, 2)).status).toBe(409);
+		expect((await reservation('DELETE', owner.cookie, 'owner-tab', lease.leaseId)).status).toBe(403);
+		expect((await reservation('DELETE', owner.cookie, 'owner-tab', lease.leaseId, 'https://evil.example')).status).toBe(403);
+		expect((await reservation('DELETE', other.cookie, 'owner-tab', lease.leaseId, 'http://localhost')).status).toBe(404);
+		expect((await reservation('DELETE', owner.cookie, 'wrong-tab', lease.leaseId, 'http://localhost')).status).toBe(404);
+		expect((await reservation('DELETE', owner.cookie, 'owner-tab', 'wrong-lease', 'http://localhost')).status).toBe(404);
+		expect((await remove(reservedContact.id, 2)).status).toBe(409);
+		expect(lease.leaseUntil).toBeGreaterThan(Date.now());
+		const released = await reservation('DELETE', owner.cookie, 'owner-tab', lease.leaseId, 'http://localhost');
+		expect(released.status).toBe(200);
+		expect(await released.json()).toEqual({ status: 'released' });
+		expect((await remove(reservedContact.id, 2)).status).toBe(200);
+		expect((await remove(otherContact.id, 3)).status).toBe(200);
+		const trash = await workerFetch('/api/my/contacts/trash', { headers: { cookie: owner.cookie } });
+		expect(await trash.json()).toMatchObject({ contacts: expect.arrayContaining([expect.objectContaining({ id: reservedContact.id }), expect.objectContaining({ id: otherContact.id })]) });
 	});
 
 	it('enforces owner-scoped five-minute contact reservations', async () => {

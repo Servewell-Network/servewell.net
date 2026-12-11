@@ -5,6 +5,8 @@ type FriendshipRow = { lowId: string; highId: string };
 type ListRow = { id: string; listRevision: number; templateVersion: number; schemaId: string };
 
 export async function readContactsSnapshot(database: D1Database, ownerId: string) {
+	const migrated = await database.prepare("SELECT 1 AS migrated FROM sqlite_schema WHERE type = 'table' AND name = 'contact_lists'").first<{ migrated: number }>();
+	if (!migrated) return null;
 	const results = await database.batch([
 		database.prepare('SELECT id, list_revision AS listRevision, contact_template_version AS templateVersion, contact_schema_id AS schemaId FROM contact_lists WHERE owner_user_id = ?').bind(ownerId),
 		database.prepare(`SELECT contacts.id, contacts.unique_name AS uniqueName, contacts.casual_name AS casualName,

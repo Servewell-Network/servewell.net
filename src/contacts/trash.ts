@@ -16,11 +16,12 @@ export async function readContactTrash(database: D1Database, ownerId: string) {
 	const contactIds = rows.results.map(row => row.id);
 	const notesByContact = new Map<string, { id: string; body: string; isPrivate: boolean; createdAt: number }[]>();
 	if (contactIds.length) {
-		const placeholders = contactIds.map(() => '?').join(',');
 		const notes = await database.prepare(`SELECT notes.id, notes.target_contact_id AS targetContactId, notes.body,
 			notes.is_private AS isPrivate, notes.created_at AS createdAt FROM contact_popover_notes AS notes
-			WHERE notes.target_contact_id IN (${placeholders}) ORDER BY notes.target_contact_id, notes.created_at, notes.id`)
-			.bind(...contactIds).all<{ id: string; targetContactId: string; body: string; isPrivate: number; createdAt: number }>();
+			WHERE notes.list_id = ? AND notes.target_contact_id IN (SELECT value FROM json_each(?))
+			AND EXISTS (SELECT 1 FROM contact_lists WHERE id = notes.list_id AND owner_user_id = ?)
+			ORDER BY notes.target_contact_id, notes.created_at, notes.id`)
+			.bind(list.id, JSON.stringify(contactIds), ownerId).all<{ id: string; targetContactId: string; body: string; isPrivate: number; createdAt: number }>();
 		for (const note of notes.results) (notesByContact.get(note.targetContactId) || (notesByContact.set(note.targetContactId, []).get(note.targetContactId)!)).push({
 			id: note.id, body: note.body, isPrivate: Boolean(note.isPrivate), createdAt: note.createdAt
 		});
