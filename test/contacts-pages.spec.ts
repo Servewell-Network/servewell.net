@@ -32,10 +32,13 @@ describe('Contacts private pages', () => {
 		expect(html).toContain('<h1>Contacts</h1><a href="/my/">Account</a>');
 		expect(html).toContain('href="/api/my/contacts/export.csv"');
 		expect(html).toContain('href="#contact-importer"');
-		expect(html).toContain('Import&nbsp;CSV');
+		expect(html).toContain('href="#contact-importer">Import</a>');
+		expect(html).toContain('Format info below.');
+		expect(privateContactsPage(false)).not.toContain('href="#contact-importer"');
 		expect(html).not.toContain('No contacts yet.');
 		expect(html).toContain('popovertarget');
 		expect(html).toContain('className = \'contact-popover\'');
+		expect(html).toContain('Filter available contacts');
 		expect(html).toContain('color: var(--fg, #24292f)');
 		expect(html).toContain('min-height: 2.75rem');
 		expect(html).toContain('border-bottom: 1px solid #d5dce2');

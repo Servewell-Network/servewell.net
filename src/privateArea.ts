@@ -97,6 +97,7 @@ function identityShieldScript(): string {
   let identityVersion = 0;
   let privateContent = null;
   let openPrivatePopover = null;
+  const safeNavigation = root.querySelector('[data-identity-safe-navigation]');
   const shieldStatus = document.createElement('p');
   shieldStatus.id = status.id;
   shieldStatus.setAttribute('role', 'status');
@@ -112,7 +113,9 @@ function identityShieldScript(): string {
       openPrivatePopover = root.querySelector(':popover-open');
       if (openPrivatePopover) openPrivatePopover.hidePopover();
       privateContent = document.createDocumentFragment();
-      while (root.firstChild) privateContent.append(root.firstChild);
+      for (const child of Array.from(root.childNodes)) {
+        if (child !== safeNavigation) privateContent.append(child);
+      }
       root.append(shieldStatus, retryIdentity);
       onShield();
     }
@@ -146,7 +149,11 @@ function identityShieldScript(): string {
             }
             if (!access.ok) throw new Error('Contacts access unavailable');
           }
-          root.replaceChildren(privateContent);
+          if (safeNavigation) {
+            shieldStatus.remove();
+            retryIdentity.remove();
+            root.append(privateContent);
+          } else root.replaceChildren(privateContent);
           privateContent = null;
           quarantined = false;
           if (openPrivatePopover?.isConnected) openPrivatePopover.showPopover();
@@ -233,7 +240,7 @@ main { max-width: 70rem; }
 .contact { position: relative; padding: .15rem 0; }
 .contact-trigger { display: block; width: 100%; min-height: 2.75rem; border: 0; border-radius: .25rem; padding: .55rem .65rem; background: transparent; color: var(--fg, #24292f); font: inherit; font-weight: 650; text-align: left; }
 .contact-trigger:hover { text-decoration: underline; background: var(--bar, #f4f4f5); }
-.contact-popover { width: min(34rem, calc(100vw - 2rem)); max-height: min(75vh, 42rem); overflow: auto; padding: 1rem; border: 1px solid var(--border, #aeb8c2); border-radius: .35rem; background: var(--panel, #fff); color: var(--fg, #24292f); box-shadow: 0 8px 28px rgba(0,0,0,.24); color-scheme: light dark; }
+.contact-popover { box-sizing: border-box; width: min(34rem, calc(100vw - 2rem)); max-height: min(75vh, 42rem); overflow: auto; padding: 1rem; border: 1px solid var(--border, #aeb8c2); border-radius: .35rem; background: var(--panel, #fff); color: var(--fg, #24292f); box-shadow: 0 8px 28px rgba(0,0,0,.24); color-scheme: light dark; }
 .contact-popover button, .contact-popover input, .contact-popover textarea, .contact-popover select { color: inherit; background-color: var(--bg, #fff); border-color: var(--border, #aeb8c2); }
 .contact-popover .contact-reference-button { display: inline; min-height: 0; width: auto; border: 0; padding: 0; background: transparent; color: inherit; text-decoration: underline; }
 .contact-popover::backdrop { background: rgba(0,0,0,.35); }
@@ -254,12 +261,19 @@ main { max-width: 70rem; }
 .friend-form { display: flex; align-items: end; gap: .5rem; flex-wrap: wrap; }
 .friend-form[hidden] { display: none; }
 .friend-form label { max-width: 22rem; flex: 1 1 14rem; }
+.friend-picker { box-sizing: border-box; width: 100%; max-width: 100%; }
+.friend-picker .friend-filter-label { max-width: none; }
+.friend-options { max-height: 12rem; overflow-y: auto; margin: .5rem 0; border: 1px solid var(--border, #687785); }
+.friend-options label { display: flex; align-items: center; gap: .5rem; max-width: none; padding: .35rem .5rem; overflow-wrap: anywhere; }
+.friend-options label[hidden] { display: none; }
+.friend-options input { flex: 0 0 auto; }
 form.contact-edit-form:not([hidden]) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: none; gap: .75rem; align-items: start; }
 .contact-edit-form label { max-width: none; min-width: 0; }
 .contact-edit-form .birthdate-field { grid-column: 1 / -1; width: fit-content; max-width: 100%; min-width: 0; box-sizing: border-box; }
 .contact-edit-form .birthdate-selects { display: flex; flex-wrap: wrap; gap: .5rem; }
 .contact-edit-form .birthdate-selects label { flex: 0 1 auto; }
 .contact-edit-form select { font: inherit; max-width: 100%; }
+.contact-edit-form .friend-picker { grid-column: 1 / -1; min-width: 0; }
 .contact-edit-form .notes-editor-label { grid-column: 1 / -1; width: 100%; }
 .contact-edit-form .note-rows { grid-column: 1 / -1; min-width: 0; }
 .contact-edit-form .note-row { margin-bottom: .75rem; }
@@ -276,6 +290,7 @@ form.contact-edit-form:not([hidden]) { display: grid; grid-template-columns: rep
 .create-panel textarea { min-height: 7rem; font: inherit; padding: .5rem; border: 1px solid #687785; border-radius: .25rem; }
 .importer { border-top: 1px solid #d5dce2; margin-top: 2rem; padding-top: 1rem; scroll-margin-top: 5rem; }
 .importer label { display: block; max-width: 48rem; margin: .75rem 0; }
+.importer input[type="file"] { box-sizing: border-box; max-width: 100%; }
 .importer textarea { display: block; width: 100%; min-height: 10rem; box-sizing: border-box; margin-top: .25rem; font: inherit; padding: .5rem; border: 1px solid #687785; border-radius: .25rem; }
 .import-results { margin: .75rem 0; }
 .import-results p { margin: .35rem 0; }
@@ -283,7 +298,7 @@ form.contact-edit-form:not([hidden]) { display: grid; grid-template-columns: rep
 .status { min-height: 1.5em; }
 @media (max-width: 40rem) { .create-panel form { grid-template-columns: 1fr; } .create-panel label:last-of-type, .full-row { grid-column: auto; } }
 </style></head><body><main data-can-edit="${canEdit ? 'true' : 'false'}" data-can-delete-notes="${canDeleteNotes ? 'true' : 'false'}" data-can-delete-contacts="${canDeleteContacts ? 'true' : 'false'}">
-<header class="page-head"><h1>Contacts</h1><a href="/my/">Account</a>${isSample ? '' : '<nav><a href="/my/contact-groups/">Groups</a> · <a href="/my/contacts/trash/">Trash</a> · <a id="contacts-export" href="/api/my/contacts/export.csv" download>Export&nbsp;CSV</a> · <a href="#contact-importer">Import&nbsp;CSV</a> · <a href="/my/contacts/_fields">Contact&nbsp;fields</a></nav><p id="export-status" role="status" aria-live="polite"></p>'}</header>
+<header class="page-head"><h1>Contacts</h1><a href="/my/">Account</a>${isSample ? '' : `<nav><a href="/my/contact-groups/">Groups</a> · <a href="/my/contacts/trash/">Trash</a> · <a id="contacts-export" href="/api/my/contacts/export.csv" download>Export&nbsp;CSV</a>${canEdit ? ' · <a href="#contact-importer">Import</a>' : ''} · <a href="/my/contacts/_fields">Contact&nbsp;fields</a></nav><p id="export-status" role="status" aria-live="polite"></p>`}</header>
 ${isSample ? `<p class="sample-banner">${sampleEditor ? 'Sample edits are not saved.' : 'Sample data only. Editing, importing, and deletion are disabled.'}</p>` : ''}
 <p id="contacts-status" class="status" role="status" aria-live="polite">Loading contacts…</p>
 <div class="toolbar"><input id="contacts-search" type="search" placeholder="Filter contacts" aria-label="Filter contacts" autocomplete="off"><select id="group-filter" aria-label="Filter by group"><option value="">All groups</option></select></div>
@@ -304,7 +319,7 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
 <fieldset class="birthdate-field"><legend>Birthdate</legend><div id="create-birthdate-selects"></div></fieldset>
 <label class="notes-editor-label"><textarea class="contact-note-editor" name="otherNotes" maxlength="20000" aria-label="Popover notes"></textarea></label>
 <div class="full-row"><button type="submit">Add contact</button><span id="contact-form-message" role="status" aria-live="polite"></span></div>
-</form><section class="importer" id="contact-importer"><h2>Import contacts</h2>
+</form><section class="importer" id="contact-importer"><h2>Import contacts</h2><p>Format info below.</p>
 <label>CSV or TSV file <input id="contact-import-file" type="file" accept=".csv,.tsv,text/csv,text/tab-separated-values"></label>
 <label>Paste CSV or TSV <textarea id="contact-import-source" spellcheck="false"></textarea></label>
 <button id="contact-import-preview" type="button">Preload import</button>
@@ -335,8 +350,13 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
   let pendingLoads = 0;
   let quarantined = false;
   let refreshDeferred = false;
+  let trashPending = false;
+  let trashBlocked = false;
+  let trashDialog = null;
+  const identityWaiters = new Set();
   const onShield = () => {
     stateVersion += 1;
+    trashDialog?.close();
     activeEditor?.cancelOpening();
     if (document.querySelector('input[name="ws-search-scope"][value="contacts"]:checked')) {
       const sharedSearch = document.getElementById('ws-search-input');
@@ -346,6 +366,8 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
   };
   const onRestore = auth => {
     window.dispatchEvent(new CustomEvent('servewell-auth-changed', { detail: { authenticated: true, userId: expectedOwner, roles: Array.isArray(auth.roles) ? auth.roles : [], source: 'contacts-shield' } }));
+    for (const resolve of identityWaiters) resolve();
+    identityWaiters.clear();
     if (snapshot) window.dispatchEvent(new CustomEvent('servewell-contacts-snapshot', { detail: { snapshot, notes: popoverNotes, ownerId: expectedOwner } }));
     if (activeEditor) void activeEditor.renew();
     if (snapshot) void revalidate();
@@ -356,7 +378,8 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
   const fetch = async (...args) => {
     if (sampleMode) throw new Error('Sample data cannot be saved.');
     const releasing = args[1]?.method === 'DELETE' && String(args[0]).endsWith('/reservation');
-    if (quarantined && !releasing) throw new Error('Contacts are unavailable. Reload after signing in.');
+    const shieldedRenewal = document.hidden && expectedOwner && boundListId && args[1]?.method === 'PUT' && String(args[0]).endsWith('/reservation');
+    if (quarantined && !releasing && !shieldedRenewal) throw new Error('Contacts are unavailable. Reload after signing in.');
     const headers = new Headers(args[1]?.headers);
     if (expectedOwner) headers.set('X-Contacts-Owner', expectedOwner);
     if (boundListId) headers.set('X-Contacts-List', boundListId);
@@ -367,6 +390,7 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
     try {
       const response = await window.fetch(...args);
       if (releasing) return response;
+      if (response.ok && args[1]?.method === 'DELETE' && String(args[0]).startsWith('/api/my/contacts/contact/')) return response;
       if (requestVersion !== identityVersion) {
         if (response.ok && args[1]?.method === 'POST' && String(args[0]).endsWith('/reservation')) return response;
         throw new Error('Contacts verification changed.');
@@ -374,11 +398,11 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
       const identityError = (response.status === 409 || response.status === 404) && (await response.clone().json().catch(() => null))?.error?.code === 'IDENTITY_CHANGED';
       if (requestVersion !== identityVersion) throw new Error('Contacts verification changed.');
       if (identityError) quarantine('The signed-in account has changed. Your information is hidden for privacy; sign in to the original account and retry.', true);
-      if (response.status === 401 || response.status === 403) quarantine('Your session or access has changed. Your information is hidden for privacy; sign in to the original account and retry.', true);
+      if (response.status === 401 || (response.status === 403 && !writing)) quarantine('Your session or access has changed. Your information is hidden for privacy; sign in to the original account and retry.', true);
       if (response.status === 404 && snapshot && !writing && ['/api/my/contacts', '/api/my/contacts/revision', '/api/my/contacts/notes'].includes(args[0])) {
         quarantine('Contacts are not available for the signed-in account. Your information is hidden for privacy.', true);
       }
-      if (quarantined && !(args[1]?.method === 'POST' && String(args[0]).endsWith('/reservation'))) throw new Error('Contacts are unavailable. Reload after signing in.');
+      if (quarantined && !shieldedRenewal && !(args[1]?.method === 'POST' && String(args[0]).endsWith('/reservation'))) throw new Error('Contacts are unavailable. Reload after signing in.');
       if (!(args[1]?.method === 'POST' && String(args[0]).endsWith('/reservation'))) {
         for (const method of ['json', 'blob']) {
           const read = response[method].bind(response);
@@ -393,7 +417,8 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
     }
     finally { if (writing) { pendingWrites -= 1; stateVersion += 1; retryDeferred(); } }
   };
-  const tabId = crypto.randomUUID();
+  const pendingReservationAcquisitions = new Map();
+  const pendingReservationReleases = new Map();
   let activeEditor = null;
   let renderPending = false;
   let snapshot = null;
@@ -401,7 +426,7 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
   let popoverNotes = Object.create(null);
   if (!sampleMode) document.getElementById('contact-popover-notes')?.remove();
   const formDefaults = new WeakMap();
-  const formValue = form => JSON.stringify(Array.from(form.elements, control => {
+  const formValue = form => JSON.stringify(Array.from(form.elements).filter(control => !control.hasAttribute('data-draft-ignore')).map(control => {
     if (control.type === 'select-multiple') return Array.from(control.selectedOptions, option => option.value);
     if (control.type === 'checkbox' || control.type === 'radio') return control.checked;
     if (control.type === 'file') return Array.from(control.files, file => [file.name, file.size, file.lastModified]);
@@ -414,17 +439,32 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
   document.addEventListener('change', () => { stateVersion += 1; queueMicrotask(retryDeferred); }, true);
   const text = value => value == null ? '' : String(value);
   const setStatus = value => { if (!quarantined) status.textContent = value; };
+  window.addEventListener('beforeunload', event => {
+    if (activeEditor?.hasDraft()) { event.preventDefault(); event.returnValue = ''; }
+  });
   ${isSample ? '' : contactsExportScript()}
   function retryDeferred() {
-    if (refreshDeferred && !quarantined && !activeEditor && !pendingWrites && !pendingLoads && !hasDraft()) {
+    if (refreshDeferred && !quarantined && !trashDialog && !trashPending && !trashBlocked && !activeEditor && !pendingWrites && !pendingLoads && !hasDraft()) {
       refreshDeferred = false;
       void revalidate();
     }
   }
+  async function bounded(operation) {
+    const controller = new AbortController();
+    let timeout;
+    try {
+      return await Promise.race([
+        operation(controller.signal),
+        new Promise((resolve, reject) => { timeout = setTimeout(() => { controller.abort(); reject(new Error('Contacts request timed out.')); }, 15000); })
+      ]);
+    } finally { clearTimeout(timeout); }
+  }
   async function readContacts(url) {
-    const response = await fetch(url, { headers: { Accept: 'application/json' }, cache: 'no-store' });
-    if (!response.ok) throw new Error('Could not refresh Contacts (' + response.status + ').');
-    return response.json();
+    return bounded(async signal => {
+      const response = await fetch(url, { headers: { Accept: 'application/json' }, cache: 'no-store', signal });
+      if (!response.ok) throw new Error('Could not refresh Contacts (' + response.status + ').');
+      return response.json();
+    });
   }
   function checkIdentity(revision, expected) {
     if (expected && revision.id !== expected.id) {
@@ -446,6 +486,30 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
           typeof notes.byTarget === 'object' && !Array.isArray(notes.byTarget)) return { nextSnapshot, notes: notes.byTarget };
     }
     throw new Error('Contacts changed while loading. Try again.');
+  }
+  async function waitForIdentity(signal) {
+    while (quarantined) await new Promise((resolve, reject) => {
+      const done = () => { identityWaiters.delete(done); signal?.removeEventListener('abort', abort); resolve(); };
+      const abort = () => { identityWaiters.delete(done); reject(new Error('Contacts request timed out.')); };
+      if (signal?.aborted) return abort();
+      identityWaiters.add(done);
+      signal?.addEventListener('abort', abort, { once: true });
+    });
+  }
+  async function reconcileTrash(originalSnapshot) {
+    return bounded(async signal => {
+      while (!signal.aborted) {
+        await waitForIdentity(signal);
+        const version = identityVersion;
+        try {
+          const loaded = await coherentSnapshot(originalSnapshot);
+          if (!signal.aborted && !quarantined && version === identityVersion) return loaded;
+        } catch (error) {
+          if (!quarantined && version === identityVersion) throw error;
+        }
+      }
+      throw new Error('Contacts request timed out.');
+    });
   }
   async function loadSnapshot() {
     const sequence = ++loadSequence;
@@ -484,12 +548,12 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
   let revalidating = false;
   let revalidateAgain = false;
   async function revalidate() {
-    if (sampleMode || quarantined || !snapshot) return;
+    if (sampleMode || quarantined || trashBlocked || !snapshot) return;
     if (revalidating) { revalidateAgain = true; return; }
     revalidating = true;
     const version = stateVersion;
     const currentSnapshot = snapshot;
-    const safe = () => stateVersion === version && snapshot === currentSnapshot && !activeEditor && !pendingWrites && !pendingLoads && !hasDraft();
+    const safe = () => stateVersion === version && snapshot === currentSnapshot && !trashDialog && !trashPending && !trashBlocked && !activeEditor && !pendingWrites && !pendingLoads && !hasDraft();
     try {
       const revision = await readContacts('/api/my/contacts/revision');
       checkIdentity(revision, currentSnapshot);
@@ -517,6 +581,79 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
     const node = document.createElement(tag);
     node.textContent = text(value);
     return node;
+  }
+  function confirmTrash(popover, message) {
+    return new Promise(resolve => {
+      const dialog = document.createElement('dialog');
+      dialog.setAttribute('aria-label', 'Move contact to Trash');
+      trashDialog = dialog;
+      stateVersion += 1;
+      const cancel = makeText('button', 'Cancel');
+      const confirmButton = makeText('button', 'Move to Trash');
+      cancel.type = confirmButton.type = 'button';
+      dialog.append(makeText('p', message), cancel, confirmButton);
+      popover.append(dialog);
+      let confirmed = false;
+      cancel.addEventListener('click', () => dialog.close());
+      confirmButton.addEventListener('click', () => { confirmed = true; dialog.close(); });
+      dialog.addEventListener('close', () => { if (trashDialog === dialog) trashDialog = null; dialog.remove(); resolve(confirmed); if (!confirmed) retryDeferred(); }, { once: true });
+      dialog.showModal();
+      cancel.focus();
+    });
+  }
+  async function moveToTrash(contact, baseRevision, beforeDelete) {
+    const originalSnapshot = snapshot;
+    const version = identityVersion;
+    let response;
+    function uncertainOutcome() {
+      const error = new Error('Could not confirm whether the contact was moved to Trash. Copy any draft, then reload and review the contact before trying again.');
+      error.uncertain = true;
+      throw error;
+    }
+    if (beforeDelete) await beforeDelete();
+    if (quarantined || version !== identityVersion) {
+      throw new Error('Account verification interrupted Trash before the contact was moved. Review and try again.');
+    }
+    try {
+      response = await bounded(async signal => {
+        const result = await fetch('/api/my/contacts/contact/' + encodeURIComponent(contact.id), {
+          method: 'DELETE', signal, headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ baseRevision, expectedContactRevision: contact.revision })
+        });
+        if (!result.ok && result.status < 500 && result.status !== 408) await result.clone().json().catch(() => null);
+        return result;
+      });
+    } catch { return uncertainOutcome(); }
+    if (response.status >= 500 || response.status === 408) return uncertainOutcome();
+    if (!response.ok) {
+      let result;
+      try { result = await response.json(); }
+      catch { return uncertainOutcome(); }
+      if (result.error?.code === 'STALE_REVISION') {
+        const revision = await readContacts('/api/my/contacts/revision');
+        checkIdentity(revision, originalSnapshot);
+        const error = new Error('Contacts changed. Review the contact and try moving it to Trash again.');
+        error.listRevision = revision.listRevision;
+        throw error;
+      }
+      throw new Error(result.error?.message || 'Could not move contact to Trash.');
+    }
+    let loaded;
+    try { loaded = await reconcileTrash(originalSnapshot); }
+    catch { return uncertainOutcome(); }
+    if (loaded.nextSnapshot.listRevision <= baseRevision || loaded.nextSnapshot.contacts.some(item => item.id === contact.id)) {
+      const error = new Error('The Trash result could not be verified. Copy any draft, then reload and review the contact before trying again.');
+      error.uncertain = true;
+      throw error;
+    }
+    return { loaded };
+  }
+  function finishTrash(result) {
+    snapshot = result.loaded.nextSnapshot;
+    popoverNotes = result.loaded.notes;
+    render();
+    setStatus(snapshot.contacts.length + (snapshot.contacts.length === 1 ? ' contact' : ' contacts'));
+    window.dispatchEvent(new CustomEvent('servewell-contacts-snapshot', { detail: { snapshot, notes: popoverNotes, ownerId: expectedOwner } }));
   }
   function serializeReference(label, id) {
     return '[' + Array.from(label, character => character === '[' || character === ']' || character === String.fromCharCode(92) ? String.fromCharCode(92) + character : character).join('') + '](#contact-' + id + ')';
@@ -560,7 +697,8 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
       if (event.key === 'Escape') picker.hidden = true;
     });
   }
-  function openContactPopover(contactId) {
+  function openContactPopover(contactId, toggle = false) {
+    if (activeEditor) { setStatus('Save or cancel your contact changes before leaving the editor.'); return; }
     let target = document.getElementById('contact-popover-' + contactId);
     if (!target) {
       search.value = '';
@@ -568,8 +706,28 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
       render();
       target = document.getElementById('contact-popover-' + contactId);
     }
-    if (target && typeof target.showPopover === 'function') target.showPopover();
+    if (!target || typeof target.showPopover !== 'function') return;
+    const open = list.querySelector('.contact-popover:popover-open');
+    if (open === target) { if (toggle) target.hidePopover(); return; }
+    if (open) open.hidePopover();
+    target.showPopover();
   }
+  document.addEventListener('click', event => {
+    if (quarantined || activeEditor || document.querySelector('dialog:modal')) return;
+    const open = list.querySelector('.contact-popover:popover-open');
+    if (open && !event.target.closest('.contact-popover, .contact-trigger')) open.hidePopover();
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape' || event.defaultPrevented || quarantined || activeEditor || document.querySelector('dialog:modal')) return;
+    const open = list.querySelector('.contact-popover:popover-open');
+    if (open) {
+      event.preventDefault();
+      const restoreFocus = open.contains(document.activeElement);
+      const trigger = open.parentElement?.querySelector('.contact-trigger');
+      open.hidePopover();
+      if (restoreFocus && !list.querySelector('.contact-popover:popover-open')) trigger?.focus();
+    }
+  });
   function appendContactNote(parent, value, contacts) {
     const paragraph = document.createElement('p');
     let offset = 0;
@@ -732,7 +890,7 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
   }
   function render(preserveView = false) {
     if (quarantined || !snapshot) return;
-    if (activeEditor) { renderPending = true; return; }
+    if (activeEditor || trashDialog || trashPending || trashBlocked) { renderPending = true; return; }
     renderPending = false;
     const openPopover = preserveView === true ? list.querySelector('.contact-popover:popover-open') : null;
     const openId = openPopover?.id;
@@ -774,21 +932,27 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
       trigger.className = 'contact-trigger';
       trigger.type = 'button';
       trigger.setAttribute('popovertarget', 'contact-popover-' + contact.id);
+      trigger.addEventListener('click', event => { event.preventDefault(); openContactPopover(contact.id, true); });
       article.append(trigger);
       const popover = document.createElement('div');
       popover.id = 'contact-popover-' + contact.id;
       popover.className = 'contact-popover';
-      popover.setAttribute('popover', 'auto');
+      popover.setAttribute('popover', 'manual');
       popover.addEventListener('beforetoggle', event => {
         stateVersion += 1;
+        if (event.newState === 'open' && activeEditor && !popover.contains(activeEditor.form)) {
+          event.preventDefault();
+          setStatus('Save or cancel your contact changes before leaving the editor.');
+          return;
+        }
         if (event.newState !== 'open' || popover.dataset.initialized) return;
         popover.dataset.initialized = 'true';
       const close = document.createElement('button');
       close.type = 'button';
       close.className = 'contact-popover-close';
       close.textContent = 'Close';
-      close.setAttribute('popovertarget', popover.id);
-      close.setAttribute('popovertargetaction', 'hide');
+      let closeAction = () => popover.hidePopover();
+      close.addEventListener('click', () => closeAction());
       popover.append(close, makeText('h2', contact.uniqueName));
       const body = document.createElement('div');
       body.className = 'contact-body';
@@ -804,6 +968,7 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
       readOnlyFields.push(popoverNotesDisplay);
       body.append(popoverNotesDisplay);
       const groupNames = contact.groupIds.map(id => groups.get(id)).filter(Boolean);
+      let groupsDisplay = null;
       if (contact.friendIds.length) {
         const friends = document.createElement('p');
         friends.append(document.createTextNode('Friends: '));
@@ -821,91 +986,81 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
         body.append(friends);
       }
       if (groupNames.length) {
-        const groupsDisplay = makeText('p', 'Groups: ' + groupNames.join(', '));
+        groupsDisplay = makeText('p', 'Groups: ' + groupNames.join(', '));
         readOnlyFields.push(groupsDisplay);
         body.append(groupsDisplay);
       }
+      let editorControls = null;
       if (canEdit || sampleEditor) {
-        if (canEdit) {
-        const friendSelectForm = document.createElement('form');
-        friendSelectForm.className = 'friend-form';
+        const friendPicker = document.createElement('fieldset');
+        friendPicker.className = 'friend-picker';
+        friendPicker.append(makeText('legend', 'Friends'));
         const friendSelectLabel = document.createElement('label');
-        friendSelectLabel.append(document.createTextNode('Friends '));
-        const friendSelect = document.createElement('select');
-        friendSelect.name = 'friendIds';
-        friendSelect.multiple = true;
-        friendSelect.size = Math.min(5, Math.max(2, snapshot.contacts.length - 1));
+        friendSelectLabel.className = 'friend-filter-label';
+        friendSelectLabel.append(document.createTextNode('Filter available contacts'));
+        const friendFilter = document.createElement('input');
+        friendFilter.type = 'search';
+        friendFilter.setAttribute('data-draft-ignore', '');
+        friendSelectLabel.append(friendFilter);
+        const friendOptions = document.createElement('div');
+        friendOptions.className = 'friend-options';
         for (const candidate of snapshot.contacts) {
           if (candidate.id === contact.id) continue;
-          const option = new Option(candidate.uniqueName, candidate.id);
-          option.selected = contact.friendIds.includes(candidate.id);
-          friendSelect.append(option);
+          const option = document.createElement('label');
+          const checkbox = document.createElement('input');
+          checkbox.type = 'checkbox';
+          checkbox.name = 'friendIds';
+          checkbox.value = candidate.id;
+          checkbox.checked = contact.friendIds.includes(candidate.id);
+          option.dataset.search = (candidate.uniqueName + ' ' + (candidate.casualName || '')).toLocaleLowerCase();
+          option.append(checkbox, document.createTextNode(candidate.uniqueName));
+          friendOptions.append(option);
         }
-        friendSelectLabel.append(friendSelect);
-        const friendSave = document.createElement('button');
-        friendSave.type = 'submit';
-        friendSave.textContent = 'Save Friends';
-        friendSelectForm.append(friendSelectLabel, friendSave);
-        friendSelectForm.addEventListener('submit', async event => {
-          event.preventDefault();
-          friendSave.disabled = true;
-          try {
-            const response = await fetch('/api/my/contacts/contact/' + encodeURIComponent(contact.id) + '/friends', {
-              method: 'PUT', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-              body: JSON.stringify({ baseRevision: snapshot.listRevision, friendIds: Array.from(friendSelect.selectedOptions, option => option.value) })
-            });
-            const result = await response.json();
-            if (!response.ok) throw new Error(result.error?.message || 'Could not save Friends.');
-            await loadSnapshot();
-          } catch (error) { setStatus(error.message || 'Could not save Friends.'); }
-          finally { friendSave.disabled = false; }
+        friendFilter.addEventListener('input', () => {
+          const query = friendFilter.value.trim().toLocaleLowerCase();
+          for (const option of friendOptions.children) option.hidden = !option.dataset.search.includes(query);
         });
-        body.append(friendSelectForm);
-        const groupForm = document.createElement('form');
-        groupForm.className = 'friend-form';
-        const groupLabel = document.createElement('label');
-        groupLabel.append(document.createTextNode('Groups (comma-separated) '));
-        const groupInput = document.createElement('input');
-        groupInput.name = 'groupNames';
-        groupInput.value = groupNames.join(', ');
-        groupLabel.append(groupInput);
-        const groupButton = document.createElement('button');
-        groupButton.type = 'submit';
-        groupButton.textContent = 'Save groups';
-        groupForm.append(groupLabel, groupButton);
-        groupForm.addEventListener('submit', async event => {
-          event.preventDefault();
-          if (activeEditor) { setStatus('Finish editing the open contact first.'); return; }
-          groupButton.disabled = true;
-          const names = groupInput.value.split(',').map(name => name.trim()).filter(Boolean);
-          const reservationUrl = '/api/my/contacts/contact/' + encodeURIComponent(contact.id) + '/reservation';
-          let groupLease = null;
-          try {
-            const reserved = await fetch(reservationUrl, {
-              method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ tabId })
-            });
-            const reservation = await reserved.json();
-            if (!reserved.ok) throw new Error(reservation.error?.message || 'Could not reserve this contact.');
-            groupLease = reservation.leaseId;
-            if (reservation.revision !== contact.revision) throw new Error('This contact changed. Reload before saving groups.');
-            const response = await fetch('/api/my/contacts/contact/' + encodeURIComponent(contact.id) + '/groups', {
-              method: 'PUT', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-              body: JSON.stringify({ baseRevision: contact.revision, leaseId: groupLease, tabId, groupNames: names })
-            });
-            const result = await response.json();
-            if (!response.ok) throw new Error(result.error?.message || 'Could not save groups.');
-            groupLease = null;
-            await loadSnapshot();
-          } catch (error) { setStatus(error.message || 'Could not save groups.'); }
-          finally {
-            if (groupLease) {
-              try { await fetch(reservationUrl, { method: 'DELETE', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ tabId, leaseId: groupLease }) }); } catch {}
-            }
-            groupButton.disabled = false;
-          }
-        });
-        body.append(groupForm);
+        friendFilter.addEventListener('keydown', event => { if (event.key === 'Enter') event.preventDefault(); });
+        friendOptions.addEventListener('keydown', event => { if (event.key === 'Enter') event.preventDefault(); });
+        friendPicker.append(friendSelectLabel, friendOptions);
+        const groupPicker = document.createElement('fieldset');
+        groupPicker.className = 'friend-picker';
+        groupPicker.append(makeText('legend', 'Groups'));
+        const groupOptions = document.createElement('div');
+        groupOptions.className = 'friend-options';
+        for (const group of snapshot.groups) {
+          const option = document.createElement('label');
+          const checkbox = document.createElement('input');
+          checkbox.type = 'checkbox'; checkbox.name = 'groupIds'; checkbox.value = group.id;
+          checkbox.checked = contact.groupIds.includes(group.id);
+          option.append(checkbox, document.createTextNode(group.groupName));
+          groupOptions.append(option);
         }
+        groupPicker.append(groupOptions);
+        const friendNameLabel = document.createElement('label');
+        friendNameLabel.append(document.createTextNode('Add a name-only friend'));
+        const friendName = document.createElement('input');
+        friendName.maxLength = 200;
+        friendNameLabel.append(friendName);
+        const addFriend = document.createElement('button');
+        addFriend.type = 'button'; addFriend.textContent = 'Add friend';
+        const stagedFriends = document.createElement('div');
+        addFriend.addEventListener('click', () => {
+          const name = friendName.value.trim();
+          if (!name) return;
+          const row = document.createElement('div');
+          const value = document.createElement('input');
+          value.type = 'hidden'; value.name = 'newFriendNames'; value.value = name;
+          const remove = document.createElement('button');
+          remove.type = 'button'; remove.textContent = 'Remove';
+          remove.setAttribute('aria-label', 'Remove ' + name);
+          remove.addEventListener('click', () => row.remove());
+          row.append(value, document.createTextNode(name + ' '), remove);
+          stagedFriends.append(row);
+          friendName.value = '';
+        });
+        friendName.addEventListener('keydown', event => { if (event.key === 'Enter' && !event.isComposing) { event.preventDefault(); addFriend.click(); } });
+        friendPicker.append(friendNameLabel, addFriend, stagedFriends);
         const editButton = document.createElement('button');
         editButton.type = 'button';
         editButton.textContent = 'Edit contact';
@@ -935,6 +1090,7 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
         birthdateContainer.append(birthdateLegend);
         editFields.birthdate = addBirthdateSelectors(birthdateContainer, contact.birthdate || '');
         editForm.append(birthdateContainer);
+        editForm.append(groupPicker, friendPicker);
         const noteRows = document.createElement('div');
         noteRows.className = 'note-rows';
         editForm.append(noteRows);
@@ -984,68 +1140,161 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
         const editorActions = document.createElement('div');
         editorActions.className = 'editor-actions';
         editorActions.append(saveButton, cancelButton, keepButton);
-        editForm.append(editorActions, leaseMessage);
+        editForm.append(leaseMessage, editorActions);
         const reservationUrl = '/api/my/contacts/contact/' + encodeURIComponent(contact.id) + '/reservation';
         let lease = null;
-        let lastActivity = 0;
         let lastHeartbeat = 0;
         let renewing = false;
-        async function reservationRequest(method, leaseId, keepalive = false) {
-          if (sampleEditor) return new Response(JSON.stringify({ leaseId: 'sample-lease', revision: contact.revision, leaseUntil: Date.now() + 300000 }), { status: 200 });
-          return fetch(reservationUrl, {
-            method, keepalive, headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-            body: JSON.stringify({ tabId, ...(leaseId ? { leaseId } : {}) })
-          });
+        let uncertainLease = false;
+        let acquiring = false;
+        let saving = false;
+        let saveUncertain = false;
+        let deleteButton = null;
+        let leaseGeneration = 0;
+        async function reservationRequest(method, leaseId, keepalive = false, reservationTabId) {
+          if (sampleEditor) return new Response(JSON.stringify({ leaseId: 'sample-lease', revision: contact.revision, leaseUntil: 300000, serverNow: 0 }), { status: 200 });
+          const controller = new AbortController();
+          let timeout;
+          const request = Promise.race([
+            (async () => {
+              const response = await fetch(reservationUrl, {
+                method, keepalive, signal: controller.signal, headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+                body: JSON.stringify({ tabId: reservationTabId, ...(leaseId ? { leaseId } : {}) })
+              });
+              if (method !== 'DELETE') await response.clone().json();
+              return response;
+            })(),
+            new Promise((resolve, reject) => { timeout = setTimeout(() => { controller.abort(); reject(new Error('Reservation request timed out. Your draft is still here.')); }, 15000); })
+          ]).finally(() => clearTimeout(timeout));
+          if (method === 'DELETE') {
+            let releases = pendingReservationReleases.get(contact.id);
+            if (!releases) pendingReservationReleases.set(contact.id, releases = new Set());
+            const settled = request.then(() => {}, () => {});
+            releases.add(settled);
+            void settled.then(() => {
+              releases.delete(settled);
+              if (!releases.size) pendingReservationReleases.delete(contact.id);
+            });
+          }
+          return request;
+        }
+        function timedLease(result, started, reservationTabId) {
+          const remaining = result.leaseUntil - result.serverNow;
+          if (typeof result.leaseId !== 'string' || !result.leaseId || !Number.isSafeInteger(result.revision) ||
+              !Number.isFinite(result.serverNow) || !Number.isFinite(result.leaseUntil) || remaining <= 0 || remaining > 300000 ||
+              performance.now() >= started + remaining) throw new Error('Reservation timing unavailable. Your draft is still here.');
+          return { ...result, tabId: reservationTabId, deadline: started + remaining };
+        }
+        function updateLeaseControls() {
+          const valid = lease && !uncertainLease && !acquiring && !saving && !saveUncertain && !trashBlocked && performance.now() < lease.deadline;
+          saveButton.disabled = !valid;
+          if (deleteButton) deleteButton.disabled = !valid || trashBlocked;
         }
         function lostLease(message) {
           lease = null;
-          saveButton.disabled = true;
+          uncertainLease = false;
+          updateLeaseControls();
+          if (saveUncertain) return;
           keepButton.hidden = false;
           keepButton.textContent = 'Reacquire reservation';
-          leaseMessage.textContent = message || 'Reservation lost. Your draft is still here.';
+          leaseMessage.textContent = (message || 'Reservation unavailable. Your draft is still here.') + ' Reacquire the reservation to continue editing.';
         }
-        async function acquireLease() {
-          const response = await reservationRequest('POST');
+        async function acquireLease(signal) {
+          const generation = ++leaseGeneration;
+          const editor = activeEditor;
+          const identity = identityVersion;
+          acquiring = true;
+          updateLeaseControls();
+          let finishAcquisition;
+          try {
+          while (pendingReservationAcquisitions.has(contact.id) || pendingReservationReleases.has(contact.id)) {
+            if (signal?.aborted) return false;
+            let abort;
+            const cancelled = new Promise(resolve => { abort = resolve; signal?.addEventListener('abort', abort, { once: true }); });
+            await Promise.race([Promise.all([pendingReservationAcquisitions.get(contact.id), ...(pendingReservationReleases.get(contact.id) || [])]), cancelled]);
+            signal?.removeEventListener('abort', abort);
+            if (signal?.aborted || generation !== leaseGeneration || editor !== activeEditor || identity !== identityVersion || quarantined) return false;
+          }
+          if (signal?.aborted || generation !== leaseGeneration || editor !== activeEditor || identity !== identityVersion || quarantined) return false;
+          const pending = new Promise(resolve => { finishAcquisition = resolve; });
+          pendingReservationAcquisitions.set(contact.id, pending);
+          const reservationTabId = crypto.randomUUID();
+          const started = performance.now();
+          const response = await reservationRequest('POST', undefined, false, reservationTabId);
           const result = await response.json();
-          if (!response.ok) throw new Error(result.error?.message || 'Could not reserve this contact.');
+          if (!response.ok) throw new Error(result.error?.code === 'RESERVED_SAME_USER' ? 'Contact is being edited in another tab. Your draft is still here.' : 'Reservation unavailable. Your draft is still here.');
+          if (generation !== leaseGeneration || editor !== activeEditor || identity !== identityVersion || quarantined) {
+            try { await reservationRequest('DELETE', result.leaseId, true, reservationTabId); } catch {}
+            return false;
+          }
           if (result.revision !== contact.revision) {
-            try { await reservationRequest('DELETE', result.leaseId); } catch {}
+            try { await reservationRequest('DELETE', result.leaseId, false, reservationTabId); } catch {}
             throw new Error('This contact changed. Copy your draft and reload to review the current version.');
           }
-          lease = result;
-          lastActivity = lastHeartbeat = Date.now();
-          saveButton.disabled = false;
+          try { lease = timedLease(result, started, reservationTabId); }
+          catch (error) {
+            if (typeof result.leaseId === 'string') void reservationRequest('DELETE', result.leaseId, true, reservationTabId).catch(() => {});
+            throw error;
+          }
+          uncertainLease = false;
+          lastHeartbeat = performance.now();
           keepButton.hidden = true;
-          leaseMessage.textContent = '';
+          leaseMessage.textContent = editForm.hidden ? '' : 'Editing enabled.';
+          return true;
+          } finally {
+            if (finishAcquisition) {
+              pendingReservationAcquisitions.delete(contact.id);
+              finishAcquisition();
+            }
+            if (generation === leaseGeneration) { acquiring = false; updateLeaseControls(); }
+          }
         }
         async function renewLease() {
-          if (!lease || renewing) return;
+          if (!lease || renewing || acquiring || saving || saveUncertain || trashBlocked || (quarantined && !document.hidden) || trashPending) return;
+          if (performance.now() >= lease.deadline) { activeEditor?.tick(); return; }
           renewing = true;
-          const renewingLeaseId = lease.leaseId;
+          const renewingLease = lease;
+          const renewingLeaseId = renewingLease.leaseId;
           try {
-            const response = await reservationRequest('PUT', renewingLeaseId);
-            if (!lease || lease.leaseId !== renewingLeaseId) return;
-            if (!response.ok) throw new Error('Reservation lost. Your draft is still here.');
+            const started = performance.now();
+            const response = await reservationRequest('PUT', renewingLeaseId, false, renewingLease.tabId);
+            if (lease !== renewingLease || saveUncertain) return;
+            if (response.status === 409 || response.status === 404) { lostLease('Reservation unavailable. Your draft is still here.'); return; }
+            if (!response.ok) throw new Error('Reservation renewal failed.');
             const result = await response.json();
-            if (!lease || lease.leaseId !== renewingLeaseId) return;
-            if (result.revision !== contact.revision) throw new Error('This contact changed. Copy your draft and reload to review the current version.');
-            lease = result;
-            lastHeartbeat = Date.now();
+            if (lease !== renewingLease || saveUncertain) return;
+            if (result.revision !== contact.revision) { lostLease('This contact changed. Copy your draft and reload to review the current version.'); return; }
+            if (result.leaseId !== renewingLeaseId) throw new Error('Invalid reservation.');
+            lease = timedLease(result, started, renewingLease.tabId);
+            uncertainLease = false;
+            lastHeartbeat = performance.now();
             keepButton.hidden = true;
-            leaseMessage.textContent = '';
-          } catch (error) { if (lease?.leaseId === renewingLeaseId) lostLease(error.message); }
+            updateLeaseControls();
+            leaseMessage.textContent = 'Editing enabled.';
+          } catch {
+            if (lease === renewingLease && !saveUncertain) {
+              uncertainLease = true;
+              lastHeartbeat = performance.now();
+              updateLeaseControls();
+              keepButton.hidden = false;
+              keepButton.textContent = 'Retry reservation';
+              activeEditor?.tick();
+            }
+          }
           finally { renewing = false; }
         }
         async function closeEditor() {
+          leaseGeneration += 1;
+          acquiring = false;
           const previous = lease;
           lease = null;
           activeEditor = null;
           editForm.hidden = true;
           editButton.disabled = false;
-          if (previous) {
-            try { await reservationRequest('DELETE', previous.leaseId, true); } catch {}
-          }
           render();
+          if (previous) {
+            try { await reservationRequest('DELETE', previous.leaseId, true, previous.tabId); } catch {}
+          }
           retryDeferred();
         }
         editButton.addEventListener('click', async () => {
@@ -1055,25 +1304,35 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
           let cancelled = false;
           const openingAbort = new AbortController();
           activeEditor = {
+            form: editForm,
+            hasDraft: () => !editForm.hidden && formDefaults.get(editForm) !== formValue(editForm),
             renew: renewLease,
-            cancelOpening: () => { if (opening) { cancelled = true; openingAbort.abort(); } },
+            cancelOpening: () => { leaseGeneration += 1; acquiring = false; if (opening) { cancelled = true; openingAbort.abort(); } },
             tick: () => {
-              if (!lease) return;
-              const now = Date.now();
-              const expiresAt = Math.min(lease.leaseUntil, lastActivity + 300000);
+              if (!lease || acquiring || saving || saveUncertain || trashPending) return;
+              const now = performance.now();
+              const expiresAt = lease.deadline;
               if (now >= expiresAt) {
-                const expiredLease = lease.leaseId;
+                if (quarantined || document.hidden) { updateLeaseControls(); return; }
                 lostLease('Reservation expired. Your draft is still here.');
-                void reservationRequest('DELETE', expiredLease, true).catch(() => {});
+                if (!quarantined && !document.hidden) {
+                  const editor = activeEditor;
+                  const generation = leaseGeneration + 1;
+                  keepButton.disabled = true;
+                  void acquireLease().catch(error => {
+                    if (editor === activeEditor && generation === leaseGeneration && !quarantined) lostLease(error.message || 'Reservation unavailable. Your draft is still here.');
+                  }).finally(() => { keepButton.disabled = false; });
+                }
                 return;
               }
-              if (now - lastActivity >= 240000) {
-                keepButton.hidden = false;
-                keepButton.textContent = 'Keep editing';
-                leaseMessage.textContent = 'Reservation expires in ' + Math.max(0, Math.ceil((expiresAt - now) / 1000)) + ' seconds.';
-              } else if (lastActivity > lastHeartbeat && now - lastHeartbeat >= 120000) void renewLease();
+              if (uncertainLease || expiresAt - now <= 60000) {
+                leaseMessage.textContent = (uncertainLease ? 'Reservation could not be renewed. Retry the reservation. ' : '') + 'Reservation expires in ' + Math.max(0, Math.ceil((expiresAt - now) / 1000)) + ' seconds. Your draft is still here.';
+              }
+              if (now - lastHeartbeat >= 120000) void renewLease();
             },
             release: () => {
+              leaseGeneration += 1;
+              acquiring = false;
               if (opening) {
                 cancelled = true;
                 openingAbort.abort();
@@ -1081,12 +1340,13 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
               if (lease) {
                 const previous = lease;
                 lostLease('Reservation released. Your draft is still here; reacquire the reservation to save.');
-                void reservationRequest('DELETE', previous.leaseId, true).catch(() => {});
+                void reservationRequest('DELETE', previous.leaseId, true, previous.tabId).catch(() => {});
               }
             }
           };
+          const openingEditor = activeEditor;
           try {
-            await acquireLease();
+            if (!await acquireLease(openingAbort.signal)) throw new Error('Editor opening cancelled.');
             if (cancelled) throw new Error('Editor opening cancelled.');
             if (!sampleEditor) {
               const response = await fetch('/api/my/contacts/notes', { signal: openingAbort.signal });
@@ -1102,6 +1362,7 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
             originalNotes = new Map((popoverNotes[contact.id] || []).map(note => [note.id, note]));
             if (contact.otherNotes) addNoteRow({ body: contact.otherNotes, isPrivate: false }, true);
             for (const note of popoverNotes[contact.id] || []) addNoteRow(note, true);
+            rememberForm(editForm);
             for (const field of readOnlyFields) field.hidden = true;
             editButton.hidden = true;
             editForm.hidden = false;
@@ -1111,33 +1372,46 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
             const previous = lease;
             lease = null;
             if (previous) {
-              try { await reservationRequest('DELETE', previous.leaseId, true); } catch {}
+              try { await reservationRequest('DELETE', previous.leaseId, true, previous.tabId); } catch {}
             }
-            activeEditor = null;
+            if (activeEditor === openingEditor) activeEditor = null;
             if (!cancelled) setStatus(error.message || 'Could not reserve this contact.');
             editButton.disabled = false;
             if (renderPending) render();
             retryDeferred();
           }
         });
-        close.addEventListener('click', () => {
-          if (editButton.disabled && editForm.hidden && activeEditor) activeEditor.release();
-        });
-        cancelButton.addEventListener('click', () => { void closeEditor(); });
+        function cancelEditor(closePopover = false) {
+          if (activeEditor?.hasDraft() && !confirm('Discard unsaved contact changes?')) return;
+          activeEditor?.cancelOpening();
+          if (closePopover) popover.hidePopover();
+          void closeEditor();
+        }
+        closeAction = () => { if (activeEditor && popover.contains(activeEditor.form)) cancelEditor(true); else popover.hidePopover(); };
+        cancelButton.addEventListener('click', () => cancelEditor());
         keepButton.addEventListener('click', async () => {
-          lastActivity = Date.now();
+          if (saveUncertain) return;
           if (lease) await renewLease();
           else {
-            try { await acquireLease(); } catch (error) { lostLease(error.message); }
+            keepButton.disabled = true;
+            const editor = activeEditor;
+            const generation = leaseGeneration + 1;
+            try { await acquireLease(); }
+            catch (error) { if (editor === activeEditor && generation === leaseGeneration && !quarantined) lostLease(error.message); }
+            finally { keepButton.disabled = false; }
           }
         });
-        editForm.addEventListener('input', () => {
-          lastActivity = Date.now();
-          if (lease) void renewLease();
+        editForm.addEventListener('keydown', event => {
+          if (event.key === 'Enter' && event.target instanceof HTMLInputElement) event.preventDefault();
         });
         editForm.addEventListener('submit', async event => {
           event.preventDefault();
-          if (!lease) return;
+          if (saving || saveUncertain || quarantined || !lease || uncertainLease || acquiring || performance.now() >= lease.deadline) { activeEditor?.tick(); return; }
+          if (friendName.value.trim()) {
+            leaseMessage.textContent = 'Add or clear the name-only friend before saving.';
+            friendName.focus();
+            return;
+          }
           if (sampleEditor) { setStatus('Sample edits are not saved.'); return; }
           saveButton.disabled = true;
           const fields = {
@@ -1155,82 +1429,130 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
             }).map(row => row.note),
             deleteIds: Array.from(originalNotes.keys()).filter(id => !remainingIds.has(id))
           };
+          const friendIds = Array.from(friendOptions.querySelectorAll('input[name="friendIds"]:checked'), input => input.value);
+          friendIds.push(...contact.friendIds.filter(id => !contacts.has(id) || id === contact.id));
+          const friendsChanged = friendIds.length !== contact.friendIds.length || friendIds.some(id => !contact.friendIds.includes(id));
+          const newFriendNames = Array.from(stagedFriends.querySelectorAll('input[name="newFriendNames"]'), input => input.value);
+          const groupIds = Array.from(groupOptions.querySelectorAll('input[name="groupIds"]:checked'), input => input.value);
+          groupIds.push(...contact.groupIds.filter(id => !groups.has(id)));
+          const groupsChanged = groupIds.length !== contact.groupIds.length || groupIds.some(id => !contact.groupIds.includes(id));
+          editForm.inert = true;
+          close.disabled = true;
+          saving = true;
+          let saved = false;
+          let rejected = false;
+          const saveIdentity = identityVersion;
           try {
-            const response = await fetch('/api/my/contacts/contact/' + encodeURIComponent(contact.id), {
-              method: 'PUT', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-              body: JSON.stringify({ baseRevision: contact.revision, leaseId: lease.leaseId, tabId, fields, noteChanges })
+            const response = await bounded(async signal => {
+              const result = await fetch('/api/my/contacts/contact/' + encodeURIComponent(contact.id), {
+                method: 'PUT', signal, headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+                body: JSON.stringify({ baseRevision: contact.revision, leaseId: lease.leaseId, tabId: lease.tabId, fields, noteChanges, ...(groupsChanged ? { groupIds } : {}), ...(friendsChanged || newFriendNames.length ? { friendIds } : {}), ...(newFriendNames.length ? { newFriendNames } : {}) })
+              });
+              await result.clone().json().catch(() => null);
+              return result;
             });
-            if (response.status === 413) throw new Error('Changes exceed the 4 MiB request limit. Save fewer note changes at a time; your draft is still here.');
-            const result = await response.json();
-            if (!response.ok) {
+            if (response.status >= 400 && response.status < 500 && response.status !== 408) {
+              const result = await response.json().catch(() => ({}));
+              if (quarantined || saveIdentity !== identityVersion) throw new Error('Contacts verification changed.');
+              rejected = true;
               if (result.error?.code === 'LEASE_EXPIRED') lostLease('Reservation lost. Your draft is still here.');
               const fieldErrors = Object.values(result.fieldErrors || {}).filter(value => typeof value === 'string');
+              if (response.status === 413) throw new Error('Changes exceed the 4 MiB request limit. Save fewer note changes at a time; your draft is still here.');
               throw new Error(fieldErrors.join(' ') || result.error?.message || 'Could not save contact (' + response.status + ').');
             }
+            if (!response.ok) throw new Error('Save outcome unavailable.');
+            await response.json();
             lease = null;
+            try { await bounded(() => refreshPopoverNotes()); }
+            catch (error) { loadSequence += 1; throw error; }
+            if (quarantined || saveIdentity !== identityVersion) throw new Error('Contacts verification changed.');
+            saved = true;
             activeEditor = null;
-            try { await refreshPopoverNotes(); }
-            catch { throw new Error('Contact saved, but contacts could not be refreshed. Reload the page.'); }
+            render();
             setStatus('Contact updated.');
-          } catch (error) { setStatus(error.message || 'Could not save contact.'); }
-          finally { saveButton.disabled = !lease; }
-        });
-        body.append(editButton, editForm);
-        if (canEdit) {
-
-        const form = document.createElement('form');
-        form.className = 'friend-form';
-        const label = document.createElement('label');
-        label.append(document.createTextNode('Add a name-only Friend '));
-        const input = document.createElement('input');
-        input.name = 'uniqueName';
-        input.maxLength = 200;
-        input.required = true;
-        label.append(input);
-        const button = document.createElement('button');
-        button.type = 'submit';
-        button.textContent = 'Add Friend';
-        form.append(label, button);
-        form.addEventListener('submit', async event => {
-          event.preventDefault();
-          button.disabled = true;
-          try {
-            const response = await fetch('/api/my/contacts/contact/' + encodeURIComponent(contact.id) + '/friends', {
-              method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-              body: JSON.stringify({ baseRevision: snapshot.listRevision, uniqueName: input.value })
-            });
-            if (!response.ok) {
-              const result = await response.json();
-              throw new Error(result.error?.message || 'Could not add Friend (' + response.status + ').');
+          } catch (error) {
+            if (rejected) setStatus(error.message || 'Could not save contact.');
+            else {
+              saveUncertain = true;
+              keepButton.hidden = true;
+              cancelButton.disabled = true;
+              leaseMessage.textContent = 'Your changes may have been saved. Copy your draft, then reload and compare it with the current contact before making changes. Another tab may also have updated this contact.';
             }
-            await loadSnapshot();
-          } catch (error) { setStatus(error.message || 'Could not add Friend.'); }
-          finally { button.disabled = false; }
+          }
+          finally {
+            saving = false;
+            if (!saved) { editForm.inert = false; if (!saveUncertain) close.disabled = false; activeEditor?.tick(); }
+            updateLeaseControls();
+          }
         });
-        body.append(form);
-        }
-      }
-      if (canDeleteContacts) {
-        const deleteButton = document.createElement('button');
+        if (canDeleteContacts) {
+        deleteButton = document.createElement('button');
         deleteButton.type = 'button';
         deleteButton.textContent = 'Move to Trash';
+        let trashBaseRevision = snapshot.listRevision;
         deleteButton.addEventListener('click', async () => {
-          if (!confirm('Move this contact to Trash? It can be restored for one year.')) return;
-          deleteButton.disabled = true;
+          if (saving || saveUncertain || quarantined || !lease || uncertainLease || acquiring || performance.now() >= lease.deadline) { activeEditor?.tick(); return; }
+          if (trashPending || trashDialog || trashBlocked) return;
+          const confirmationVersion = identityVersion;
+          const message = activeEditor?.hasDraft()
+            ? 'Discard unsaved changes and move this contact to Trash? It can be restored for one year.'
+            : 'Move this contact to Trash? It can be restored for one year.';
+          if (!await confirmTrash(popover, message)) return;
+          if (quarantined || confirmationVersion !== identityVersion) {
+            await waitForIdentity();
+            leaseMessage.textContent = 'Account verification interrupted Trash. Review and try again. Your draft is still here.';
+            return;
+          }
+          if (trashPending || trashBlocked || !lease || uncertainLease || acquiring || performance.now() >= lease.deadline) { activeEditor?.tick(); return; }
+          trashPending = true;
+          stateVersion += 1;
+          editForm.inert = true;
+          close.disabled = true;
+          const previous = lease;
+          lease = null;
+          let deleted = false;
           try {
-            const response = await fetch('/api/my/contacts/contact/' + encodeURIComponent(contact.id), {
-              method: 'DELETE', headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({ baseRevision: snapshot.listRevision })
-            });
-                  if (!response.ok) {
-                    const result = await response.json();
-                    throw new Error(result.error?.message || 'Could not move contact to Trash.');
-                  }
-            await loadSnapshot();
-          } catch (error) { setStatus(error.message || 'Could not move contact to Trash.'); }
-          finally { deleteButton.disabled = false; }
+            const result = await moveToTrash(contact, trashBaseRevision, previous && (async () => {
+              const released = await reservationRequest('DELETE', previous.leaseId, false, previous.tabId);
+              if (!released.ok) throw new Error('Could not release the reservation.');
+            }));
+            deleted = true;
+            activeEditor = null;
+            trashPending = false;
+            finishTrash(result);
+          } catch (error) {
+            if (error.listRevision != null) trashBaseRevision = error.listRevision;
+            if (error.uncertain) {
+              trashBlocked = true;
+              saveUncertain = true;
+              keepButton.hidden = true;
+              cancelButton.disabled = true;
+              leaseMessage.textContent = error.message + ' Your draft is still here.';
+              updateLeaseControls();
+              return;
+            }
+            if (activeEditor && popover.contains(activeEditor.form)) {
+              try {
+                if (quarantined) throw new Error('Reacquire the reservation after account verification.');
+                if (!await acquireLease()) throw new Error('Reservation could not be restored.');
+                leaseMessage.textContent = (error.message || 'Could not move contact to Trash.') + ' Your draft is still here.';
+              } catch (reacquireError) {
+                const original = error.message || 'Could not move contact to Trash.';
+                const recovery = reacquireError.message && reacquireError.message !== original ? ' ' + reacquireError.message : '';
+                lostLease(original + ' Your draft is still here.' + recovery);
+              }
+              setStatus('');
+            }
+          } finally {
+            trashPending = false;
+            stateVersion += 1;
+            if (!deleted) { editForm.inert = false; if (!saveUncertain) close.disabled = false; }
+            retryDeferred();
+          }
         });
-        body.append(deleteButton);
+        editorActions.append(deleteButton);
+        }
+        editorControls = [editButton, editForm];
       }
       const footer = document.createElement('div');
       footer.className = 'contact-secondary-fields';
@@ -1240,6 +1562,44 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
         footer.append(makeText('p', 'Birthdate: ' + formatBirthdate(contact.birthdate)));
       }
       if (footer.children.length) body.append(footer);
+      if (editorControls) body.append(...editorControls);
+      if (canDeleteContacts && !canEdit && !sampleEditor) {
+        const deleteButton = document.createElement('button');
+        deleteButton.type = 'button';
+        deleteButton.textContent = 'Move to Trash';
+        let trashBaseRevision = snapshot.listRevision;
+        deleteButton.addEventListener('click', async () => {
+          if (trashPending || trashDialog || trashBlocked) return;
+          const confirmationVersion = identityVersion;
+          if (!await confirmTrash(popover, 'Move this contact to Trash? It can be restored for one year.')) return;
+          if (quarantined || confirmationVersion !== identityVersion) {
+            await waitForIdentity();
+            setStatus('Account verification interrupted Trash. Review and try again.');
+            return;
+          }
+          if (trashPending || trashBlocked) return;
+          trashPending = true;
+          stateVersion += 1;
+          deleteButton.disabled = true;
+          let deleted = false;
+          try {
+            const result = await moveToTrash(contact, trashBaseRevision);
+            deleted = true;
+            trashPending = false;
+            finishTrash(result);
+          } catch (error) {
+            if (error.listRevision != null) trashBaseRevision = error.listRevision;
+            if (error.uncertain) trashBlocked = true;
+            status.textContent = error.message || 'Could not move contact to Trash.';
+            if (!error.uncertain) deleteButton.disabled = false;
+          } finally {
+            trashPending = false;
+            stateVersion += 1;
+            retryDeferred();
+          }
+        });
+        body.append(deleteButton);
+      }
       popover.append(body);
       popover.querySelectorAll('form').forEach(rememberForm);
       });
@@ -1256,11 +1616,12 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
     } else if (focusedTriggerId) document.getElementById(focusedTriggerId)?.querySelector('.contact-trigger')?.focus();
   }
   search.addEventListener('input', render);
-  setInterval(() => { if (!quarantined) activeEditor?.tick(); }, 1000);
+  setInterval(() => { activeEditor?.tick(); }, 1000);
   if (!expectedOwner) {
     const resume = () => { if (activeEditor) void activeEditor.renew(); void revalidate(); };
     window.addEventListener('focus', resume);
     window.addEventListener('online', resume);
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) resume(); });
   }
   window.addEventListener('pagehide', () => activeEditor?.release());
   document.querySelectorAll('[data-search-field]').forEach(input => input.addEventListener('change', render));
@@ -1399,6 +1760,7 @@ function contactPageGuardScript(ownerId: string, hasInitialLoad = true): string 
   const onShield = () => {};
   const onRestore = () => {
     if (${hasInitialLoad} && !initialLoadComplete && initialLoadVersion !== identityVersion) startInitialLoad();
+    if (typeof resumeAfterVerification === 'function') resumeAfterVerification();
   };
   const onIdentityChanged = () => {};
   ${identityShieldScript()}
@@ -1451,9 +1813,9 @@ main { max-width: 70rem; }
 .restore-controls label { flex: 1 1 18rem; }
 .status { min-height: 1.5em; }
 </style></head><body><main data-can-restore="${canRestore ? 'true' : 'false'}">
-<header class="page-head"><p><a href="/my/contacts/">Contacts</a> · <a id="contacts-export" href="/api/my/contacts/export.csv" download>Export&nbsp;CSV</a> · <a href="/my/">Account</a></p><h1>Contacts Trash</h1><p id="export-status" role="status" aria-live="polite"></p></header>
+<header class="page-head" data-identity-safe-navigation><p><a href="/my/contacts/">Contacts</a> · <a id="contacts-export" href="/api/my/contacts/export.csv" download>Export&nbsp;CSV</a> · <a href="/my/">Account</a></p><h1>Contacts Trash</h1><p id="export-status" role="status" aria-live="polite"></p></header>
 <p id="trash-status" class="status" role="status" aria-live="polite">Loading Trash…</p>
-<p id="trash-empty" hidden>Trash is empty.</p><section id="trash-list"></section>
+<p id="trash-empty" hidden></p><section id="trash-list"></section>
 </main><script src="/js/servewell-app-shell.js"></script><script>
 (() => {
   const root = document.querySelector('main');
@@ -1463,6 +1825,23 @@ main { max-width: 70rem; }
   const empty = document.getElementById('trash-empty');
   ${contactPageGuardScript(ownerId)}
   ${contactsExportScript()}
+  let restorePending = false;
+  let restoreNeedsRefresh = false;
+  let restoreContactId = null;
+  function resumeAfterVerification() {
+    if (!restoreNeedsRefresh || restorePending || quarantined) return;
+    restoreNeedsRefresh = false;
+    load().then(data => {
+      if (data.contacts.some(contact => contact.id === restoreContactId)) {
+        status.textContent += ' Restore was interrupted; try again.';
+      } else {
+        status.textContent += ' The contact is no longer in Trash.';
+      }
+    }).catch(() => {
+      restoreNeedsRefresh = true;
+      if (!quarantined) status.textContent = 'Could not refresh Trash. Reload to check whether the contact was restored.';
+    });
+  }
   async function load() {
     if (!boundListId) {
       const revision = await fetch('/api/my/contacts/revision');
@@ -1470,7 +1849,7 @@ main { max-width: 70rem; }
         list.replaceChildren();
         empty.hidden = false;
         status.textContent = '0 contacts in Trash';
-        return;
+        return { contacts: [] };
       }
       if (!revision.ok) throw new Error('Could not load Trash (' + revision.status + ').');
       bindList((await revision.json()).id);
@@ -1501,22 +1880,38 @@ main { max-width: 70rem; }
         const button = document.createElement('button'); button.type = 'submit'; button.textContent = 'Restore';
         controls.append(label, button);
         controls.addEventListener('submit', async event => {
-          event.preventDefault(); button.disabled = true;
+          event.preventDefault();
+          if (quarantined) return;
+          button.disabled = true;
+          restorePending = true;
+          restoreContactId = contact.id;
+          let restored = false;
           try {
             const response = await fetch('/api/my/contacts/trash/' + encodeURIComponent(contact.id) + '/restore', {
-              method: 'POST', headers: { 'Content-Type': 'application/json' },
+              method: 'POST', signal: AbortSignal.timeout(15000), headers: { 'Content-Type': 'application/json' },
               body: JSON.stringify({ baseRevision: data.listRevision, uniqueName: input.value })
             });
+            if (response.status >= 500) throw new Error('Restore outcome is unknown.');
             const result = await response.json();
             if (!response.ok) throw new Error(result.error?.message || 'Could not restore contact.');
+            restored = true;
             await load();
-          } catch (error) { if (!quarantined) status.textContent = error.message || 'Could not restore contact.'; }
-          finally { button.disabled = false; }
+          } catch (error) {
+            if (restored || quarantined || error.message === 'Contacts verification changed.' || error.message === 'Restore outcome is unknown.' || error instanceof TypeError || error instanceof SyntaxError || error.name === 'TimeoutError') {
+              restoreNeedsRefresh = true;
+            } else status.textContent = error.message || 'Could not restore contact.';
+          }
+          finally {
+            restorePending = false;
+            button.disabled = false;
+            resumeAfterVerification();
+          }
         });
         article.append(controls);
       }
       list.append(article);
     }
+    return data;
   }
   startInitialLoad();
 })();

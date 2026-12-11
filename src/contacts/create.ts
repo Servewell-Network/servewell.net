@@ -2,6 +2,7 @@ import { getFormTemplate } from './templates';
 import { validateContactFields } from './validation';
 import { validateOwnedContactReferenceIds } from './references';
 import { collectNoteReferenceIds, validateNote } from './notes';
+import { friendLimitCheck } from './friends';
 
 type CreateResult = {
 	status: 'created' | 'stale' | 'duplicate' | 'not-found' | 'invalid' | 'reserved';
@@ -95,9 +96,10 @@ export async function createFriendContact(database: D1Database, ownerId: string,
 			JOIN contact_local_schemas AS schemas ON schemas.id = lists.contact_schema_id AND schemas.list_id = lists.id
 			WHERE lists.id = ? AND lists.owner_user_id = ? AND lists.list_revision = ? AND schemas.definition_json = ?
 			AND EXISTS (SELECT 1 FROM contacts AS target WHERE target.id = ? AND target.list_id = lists.id AND target.deleted_at IS NULL)
+			AND (SELECT COUNT(*) FROM contact_friends WHERE list_id = lists.id AND (contact_low_id = ? OR contact_high_id = ?)) < 100
 			AND ${noActiveLease}
 			ON CONFLICT(list_id, normalized_unique_name) WHERE deleted_at IS NULL DO NOTHING RETURNING id`)
-			.bind(contactId, name, validated.normalizedUniqueName, now, now, row.listId, ownerId, baseRevision, row.definition, targetContactId, row.listId, targetContactId, now),
+			.bind(contactId, name, validated.normalizedUniqueName, now, now, row.listId, ownerId, baseRevision, row.definition, targetContactId, targetContactId, targetContactId, row.listId, targetContactId, now),
 		database.prepare(`INSERT INTO contact_friends (list_id, contact_low_id, contact_high_id)
 			SELECT lists.id, ?, ? FROM contact_lists AS lists
 			WHERE lists.id = ? AND lists.owner_user_id = ? AND lists.list_revision = ?
@@ -127,12 +129,27 @@ export async function createFriendContact(database: D1Database, ownerId: string,
 	if (current.listRevision !== baseRevision) return { status: 'stale' };
 	const active = await database.prepare(`SELECT 1 WHERE NOT (${noActiveLease})`).bind(row.listId, targetContactId, Date.now()).first();
 	if (active) return { status: 'reserved' };
+	const count = await database.prepare('SELECT COUNT(*) AS count FROM contact_friends WHERE list_id = ? AND (contact_low_id = ? OR contact_high_id = ?)')
+		.bind(row.listId, targetContactId, targetContactId).first<{ count: number }>();
+	if ((count?.count ?? 0) >= 100) return { status: 'invalid', fieldErrors: { 'contact.friends': 'A contact cannot have more than 100 friends' } };
 	return { status: 'duplicate' };
 }
 
-export async function updateContact(database: D1Database, ownerId: string, contactId: string, fields: Record<string, unknown>, baseRevision: number, leaseId: string, tabId: string, notesInput?: unknown, noteChangesInput?: unknown): Promise<CreateResult | { status: 'lease-expired' } | { status: 'updated'; id: string; listRevision: number; revision: number; notes?: { id: string; body: string; isPrivate: boolean; createdAt: number; updatedAt: number }[] }> {
+export async function updateContact(database: D1Database, ownerId: string, contactId: string, fields: Record<string, unknown>, baseRevision: number, leaseId: string, tabId: string, notesInput?: unknown, noteChangesInput?: unknown, friendIdsInput?: unknown, groupIdsInput?: unknown, newFriendNamesInput?: unknown): Promise<CreateResult | { status: 'lease-expired' } | { status: 'updated'; id: string; listRevision: number; revision: number; notes?: { id: string; body: string; isPrivate: boolean; createdAt: number; updatedAt: number }[] }> {
 	if (!Number.isSafeInteger(baseRevision) || baseRevision < 0) return { status: 'invalid' };
 	if (notesInput !== undefined && noteChangesInput !== undefined) return { status: 'invalid', fieldErrors: { notes: 'Provide notes or noteChanges, not both' } };
+	if (friendIdsInput !== undefined && (!Array.isArray(friendIdsInput) ||
+		!friendIdsInput.every(id => typeof id === 'string' && id.length > 0) || new Set(friendIdsInput).size !== friendIdsInput.length || friendIdsInput.includes(contactId))) {
+		return { status: 'invalid', fieldErrors: { 'contact.friends': 'Choose distinct contacts other than this contact' } };
+	}
+	if (groupIdsInput !== undefined && (!Array.isArray(groupIdsInput) || groupIdsInput.length > 200 ||
+		!groupIdsInput.every(id => typeof id === 'string' && id.length > 0) || new Set(groupIdsInput).size !== groupIdsInput.length)) {
+		return { status: 'invalid', fieldErrors: { 'contact.groups': 'Choose up to 200 distinct groups' } };
+	}
+	if (newFriendNamesInput !== undefined && (!Array.isArray(newFriendNamesInput) || newFriendNamesInput.length > 100 ||
+		!newFriendNamesInput.every(name => typeof name === 'string'))) {
+		return { status: 'invalid', fieldErrors: { 'contact.friends': 'Expected up to 100 friend names' } };
+	}
 	const row = await database.prepare(`SELECT lists.id AS listId, lists.list_revision AS listRevision, target.revision AS contactRevision, target.other_notes AS otherNotes, schemas.definition_json AS definition
 		FROM contact_lists AS lists
 		JOIN contact_local_schemas AS schemas ON schemas.id = lists.contact_schema_id AND schemas.list_id = lists.id
@@ -153,6 +170,31 @@ export async function updateContact(database: D1Database, ownerId: string, conta
 	if (Object.keys(fieldErrors).length || !validated.normalizedUniqueName || typeof uniqueName !== 'string') {
 		return { status: 'invalid', fieldErrors };
 	}
+	const newFriends: { id: string; name: string; normalizedName: string }[] = [];
+	const newNames = new Set<string>();
+	for (const name of (newFriendNamesInput ?? []) as string[]) {
+		const friend = validateContactFields(template, { 'contact.unique-name': name });
+		if (Object.keys(friend.fieldErrors).length || !friend.normalizedUniqueName ||
+			friend.normalizedUniqueName === validated.normalizedUniqueName || newNames.has(friend.normalizedUniqueName)) {
+			return { status: 'invalid', fieldErrors: { 'contact.friends': 'Friend names must be valid and distinct' } };
+		}
+		newNames.add(friend.normalizedUniqueName);
+		newFriends.push({ id: crypto.randomUUID(), name, normalizedName: friend.normalizedUniqueName });
+	}
+	let selectedFriends = friendIdsInput as string[] | undefined;
+	if (selectedFriends === undefined && newFriends.length) {
+		const existingFriends = await database.prepare(`SELECT CASE WHEN contact_low_id = ? THEN contact_high_id ELSE contact_low_id END AS id
+			FROM contact_friends WHERE list_id = ? AND (contact_low_id = ? OR contact_high_id = ?)`)
+			.bind(contactId, row.listId, contactId, contactId).all<{ id: string }>();
+		selectedFriends = existingFriends.results.map(friend => friend.id);
+	}
+	if (newFriends.length && (selectedFriends?.length ?? 0) + newFriends.length > 100) {
+		return { status: 'invalid', fieldErrors: { 'contact.friends': 'A contact cannot have more than 100 friends' } };
+	}
+	const selectedFriendsJson = selectedFriends === undefined ? undefined : JSON.stringify(selectedFriends);
+	const friendsJson = selectedFriends === undefined ? undefined : JSON.stringify([...selectedFriends, ...newFriends.map(friend => friend.id)]);
+	const groupsJson = groupIdsInput === undefined ? undefined : JSON.stringify(groupIdsInput);
+	const newFriendsJson = JSON.stringify(newFriends);
 	const casualName = validated.values['contact.casual-name'];
 	const birthdate = validated.values['contact.birthdate'];
 	const otherNotes = Object.hasOwn(fields, 'contact.other-notes') ? validated.values['contact.other-notes'] : row.otherNotes;
@@ -214,12 +256,28 @@ export async function updateContact(database: D1Database, ownerId: string, conta
 	]);
 	if (!referenceIds) return { status: 'invalid', fieldErrors: { notes: 'One or more contact references are unavailable', 'contact.other-notes': 'One or more contact references are unavailable' } };
 	const writeLeaseId = crypto.randomUUID();
+	const friendsValid = `(SELECT COUNT(*) FROM contacts WHERE list_id = ? AND deleted_at IS NULL AND id IN (SELECT value FROM json_each(?))) = ?`;
+	const friendsUnreserved = `NOT EXISTS (SELECT 1 FROM contact_reservations AS reservation WHERE reservation.list_id = ? AND reservation.lease_until > (julianday('now') - 2440587.5) * 86400000
+		AND reservation.contact_id <> ? AND ((reservation.contact_id IN (SELECT value FROM json_each(?))) <> EXISTS
+			(SELECT 1 FROM contact_friends WHERE list_id = ? AND ((contact_low_id = ? AND contact_high_id = reservation.contact_id)
+			 OR (contact_high_id = ? AND contact_low_id = reservation.contact_id)))))`;
+	const friendsValidValues = selectedFriendsJson === undefined ? [] : [row.listId, selectedFriendsJson, selectedFriends!.length];
+	const friendsUnreservedValues = friendsJson === undefined ? [] : [row.listId, contactId, friendsJson, row.listId, contactId, contactId];
+	const friendsLimit = selectedFriendsJson === undefined ? undefined : friendLimitCheck(row.listId, contactId, selectedFriendsJson);
+	const groupsValid = `(SELECT COUNT(*) FROM contact_groups WHERE list_id = ? AND id IN (SELECT value FROM json_each(?))) = ?`;
+	const groupsValidValues = groupsJson === undefined ? [] : [row.listId, groupsJson, (groupIdsInput as string[]).length];
+	const namesAvailable = `NOT EXISTS (SELECT 1 FROM json_each(?) AS incoming JOIN contacts AS existing
+		ON existing.list_id = ? AND existing.deleted_at IS NULL AND existing.id <> ?
+		AND existing.normalized_unique_name = json_extract(incoming.value, '$.normalizedName'))`;
+	const namesAvailableValues = [newFriendsJson, row.listId, contactId];
 	const statements: D1PreparedStatement[] = [
 		database.prepare(`UPDATE contact_reservations SET lease_id = ?
 			WHERE list_id = ? AND contact_id = ? AND user_id = ? AND lease_id = ? AND tab_id = ?
 			AND lease_until > (julianday('now') - 2440587.5) * 86400000
-			AND EXISTS (SELECT 1 FROM contacts WHERE id = ? AND list_id = ? AND revision = ? AND deleted_at IS NULL)`)
-			.bind(writeLeaseId, row.listId, contactId, ownerId, leaseId, tabId, contactId, row.listId, baseRevision),
+			AND EXISTS (SELECT 1 FROM contacts WHERE id = ? AND list_id = ? AND revision = ? AND deleted_at IS NULL)
+			${friendsLimit === undefined ? '' : `AND ${friendsValid} AND ${friendsUnreserved} AND ${friendsLimit.sql}`}
+			${groupsJson === undefined ? '' : `AND ${groupsValid}`} AND ${namesAvailable}`)
+			.bind(writeLeaseId, row.listId, contactId, ownerId, leaseId, tabId, contactId, row.listId, baseRevision, ...friendsValidValues, ...friendsUnreservedValues, ...(friendsLimit?.values ?? []), ...groupsValidValues, ...namesAvailableValues),
 		database.prepare(`UPDATE contacts SET unique_name = ?, normalized_unique_name = ?, casual_name = ?, birthdate = ?, other_notes = ?, revision = revision + 1, updated_at = ?
 			WHERE id = ? AND list_id = ? AND revision = ? AND deleted_at IS NULL
 			AND EXISTS (SELECT 1 FROM contact_lists WHERE id = contacts.list_id AND owner_user_id = ?)
@@ -235,6 +293,38 @@ export async function updateContact(database: D1Database, ownerId: string, conta
 			AND EXISTS (SELECT 1 FROM contact_reservations WHERE list_id = ? AND contact_id = ? AND lease_id = ?)`)
 			.bind(row.listId, contactId, contactId, row.listId, row.contactRevision + 1, row.listId, contactId, writeLeaseId)
 	];
+	if (friendsJson !== undefined) {
+		const guard = `EXISTS (SELECT 1 FROM contacts WHERE id = ? AND list_id = ? AND revision = ?) AND EXISTS
+			(SELECT 1 FROM contact_reservations WHERE list_id = ? AND contact_id = ? AND lease_id = ?)`;
+		const guardValues = [contactId, row.listId, row.contactRevision + 1, row.listId, contactId, writeLeaseId];
+		const existingFriends = `SELECT CASE WHEN contact_low_id = ? THEN contact_high_id ELSE contact_low_id END FROM contact_friends
+			WHERE list_id = ? AND (contact_low_id = ? OR contact_high_id = ?)`;
+		const existingValues = [contactId, row.listId, contactId, contactId];
+		statements.push(database.prepare(`UPDATE contacts SET revision = revision + 1, updated_at = ? WHERE list_id = ? AND deleted_at IS NULL
+			AND ((id IN (SELECT value FROM json_each(?)) AND id NOT IN (${existingFriends}))
+			OR (id IN (${existingFriends}) AND id NOT IN (SELECT value FROM json_each(?))))
+			AND ${guard}`).bind(now, row.listId, friendsJson, ...existingValues, ...existingValues, friendsJson, ...guardValues));
+		statements.push(database.prepare(`DELETE FROM contact_friends WHERE list_id = ? AND (contact_low_id = ? OR contact_high_id = ?)
+			AND (CASE WHEN contact_low_id = ? THEN contact_high_id ELSE contact_low_id END) NOT IN (SELECT value FROM json_each(?)) AND ${guard}`)
+			.bind(row.listId, contactId, contactId, contactId, friendsJson, ...guardValues));
+		if (newFriends.length) statements.push(database.prepare(`INSERT INTO contacts (id, list_id, unique_name, normalized_unique_name, created_at, updated_at)
+			SELECT json_extract(value, '$.id'), ?, json_extract(value, '$.name'), json_extract(value, '$.normalizedName'), ?, ?
+			FROM json_each(?) WHERE ${guard}`)
+			.bind(row.listId, now, now, newFriendsJson, ...guardValues));
+		statements.push(database.prepare(`INSERT INTO contact_friends (list_id, contact_low_id, contact_high_id)
+			SELECT ?, MIN(?, value), MAX(?, value) FROM json_each(?) WHERE ${guard}
+			ON CONFLICT(contact_low_id, contact_high_id) DO NOTHING`)
+			.bind(row.listId, contactId, contactId, friendsJson, ...guardValues));
+	}
+	if (groupsJson !== undefined) {
+		const guard = `EXISTS (SELECT 1 FROM contacts WHERE id = ? AND list_id = ? AND revision = ?) AND EXISTS
+			(SELECT 1 FROM contact_reservations WHERE list_id = ? AND contact_id = ? AND lease_id = ?)`;
+		const guardValues = [contactId, row.listId, row.contactRevision + 1, row.listId, contactId, writeLeaseId];
+		statements.push(database.prepare(`DELETE FROM contact_group_members WHERE list_id = ? AND contact_id = ? AND ${guard}`)
+			.bind(row.listId, contactId, ...guardValues));
+		statements.push(database.prepare(`INSERT INTO contact_group_members (list_id, group_id, contact_id)
+			SELECT ?, value, ? FROM json_each(?) WHERE ${guard}`).bind(row.listId, contactId, groupsJson, ...guardValues));
+	}
 	if (notes) {
 		const guard = `EXISTS (SELECT 1 FROM contacts WHERE id = ? AND list_id = ? AND revision = ?) AND EXISTS
 			(SELECT 1 FROM contact_reservations WHERE list_id = ? AND contact_id = ? AND lease_id = ?)`;
@@ -286,6 +376,15 @@ export async function updateContact(database: D1Database, ownerId: string, conta
 		database.prepare('UPDATE contact_reservations SET lease_id = ? WHERE list_id = ? AND contact_id = ? AND lease_id = ?')
 			.bind(leaseId, row.listId, contactId, writeLeaseId)
 	);
+	if (friendsLimit !== undefined) statements.push(database.prepare(`SELECT ${friendsValid} AS valid, ${friendsUnreserved} AS unreserved, ${friendsLimit.sql} AS withinLimit,
+		EXISTS (SELECT 1 FROM contact_reservations WHERE list_id = ? AND contact_id = ? AND user_id = ? AND lease_id = ? AND tab_id = ?
+			AND lease_until > (julianday('now') - 2440587.5) * 86400000) AS leaseValid`)
+		.bind(...friendsValidValues, ...friendsUnreservedValues, ...friendsLimit.values, row.listId, contactId, ownerId, leaseId, tabId));
+	const extraCheckIndex = statements.length;
+	statements.push(database.prepare(`SELECT ${groupsJson === undefined ? '1' : groupsValid} AS groupsValid, ${namesAvailable} AS namesAvailable,
+		EXISTS (SELECT 1 FROM contact_reservations WHERE list_id = ? AND contact_id = ? AND user_id = ? AND lease_id = ? AND tab_id = ?
+			AND lease_until > (julianday('now') - 2440587.5) * 86400000) AS leaseValid`)
+		.bind(...groupsValidValues, ...namesAvailableValues, row.listId, contactId, ownerId, leaseId, tabId));
 	const results = await database.batch(statements);
 	const updated = results[1].results[0] as { revision: number } | undefined;
 	const list = results[revisionIndex].results[0] as { listRevision: number } | undefined;
@@ -296,5 +395,14 @@ export async function updateContact(database: D1Database, ownerId: string, conta
 	if (!currentContact) return { status: 'not-found' };
 	if (currentContact.revision !== baseRevision) return { status: 'stale' };
 	if (results[revisionIndex + 3].results[0]) return { status: 'duplicate' };
+	const extraCheck = results[extraCheckIndex].results[0] as { groupsValid: number; namesAvailable: number; leaseValid: number };
+	if (extraCheck.leaseValid && !extraCheck.groupsValid) return { status: 'invalid', fieldErrors: { 'contact.groups': 'One or more selected groups are unavailable' } };
+	if (extraCheck.leaseValid && !extraCheck.namesAvailable) return { status: 'invalid', fieldErrors: { 'contact.friends': 'A contact with this name already exists' } };
+	if (friendsJson !== undefined) {
+		const check = results[revisionIndex + 6].results[0] as { valid: number; unreserved: number; withinLimit: number; leaseValid: number };
+		if (check.leaseValid && !check.valid) return { status: 'invalid', fieldErrors: { 'contact.friends': 'One or more selected contacts are unavailable' } };
+		if (check.leaseValid && !check.unreserved) return { status: 'reserved' };
+		if (check.leaseValid && !check.withinLimit) return { status: 'invalid', fieldErrors: { 'contact.friends': 'A contact cannot have more than 100 friends' } };
+	}
 	return { status: 'lease-expired' };
 }

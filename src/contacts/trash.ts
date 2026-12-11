@@ -39,8 +39,8 @@ export async function readContactTrash(database: D1Database, ownerId: string) {
 	})) };
 }
 
-export async function trashContact(database: D1Database, ownerId: string, contactId: string, baseRevision: number) {
-	if (!Number.isSafeInteger(baseRevision) || baseRevision < 0) return { status: 'invalid' as const };
+export async function trashContact(database: D1Database, ownerId: string, contactId: string, baseRevision: number, expectedContactRevision?: number) {
+	if (!Number.isSafeInteger(baseRevision) || baseRevision < 0 || (expectedContactRevision !== undefined && (!Number.isSafeInteger(expectedContactRevision) || expectedContactRevision < 0))) return { status: 'invalid' as const };
 	const target = await database.prepare(`SELECT lists.id AS listId, lists.list_revision AS listRevision
 		FROM contact_lists AS lists JOIN contacts ON contacts.list_id = lists.id
 		WHERE lists.owner_user_id = ? AND contacts.id = ? AND contacts.deleted_at IS NULL`).bind(ownerId, contactId)
@@ -60,10 +60,10 @@ export async function trashContact(database: D1Database, ownerId: string, contac
 	const results = await database.batch([
 		database.prepare(`INSERT INTO contact_trash (list_id, contact_id, deleted_at, group_ids_json, friend_ids_json)
 			SELECT ?, ?, ?, ?, ? WHERE EXISTS (SELECT 1 FROM contact_lists WHERE id = ? AND owner_user_id = ? AND list_revision = ?)
-			AND EXISTS (SELECT 1 FROM contacts WHERE id = ? AND list_id = ? AND deleted_at IS NULL)
+			AND EXISTS (SELECT 1 FROM contacts WHERE id = ? AND list_id = ? AND deleted_at IS NULL AND (? IS NULL OR revision = ?))
 			AND ${noActiveLease}
 			ON CONFLICT(list_id, contact_id) DO NOTHING RETURNING contact_id`)
-			.bind(target.listId, contactId, now, JSON.stringify(groups.results.map(row => row.id)), JSON.stringify(friends.results.map(row => row.id)), target.listId, ownerId, baseRevision, contactId, target.listId, target.listId, affectedJson, now),
+			.bind(target.listId, contactId, now, JSON.stringify(groups.results.map(row => row.id)), JSON.stringify(friends.results.map(row => row.id)), target.listId, ownerId, baseRevision, contactId, target.listId, expectedContactRevision ?? null, expectedContactRevision ?? null, target.listId, affectedJson, now),
 		database.prepare(`UPDATE contacts SET revision = revision + 1, updated_at = ? WHERE list_id = ? AND id IN (SELECT value FROM json_each(?))
 			AND id <> ? AND deleted_at IS NULL
 			AND EXISTS (SELECT 1 FROM contact_lists WHERE id = ? AND owner_user_id = ? AND list_revision = ?)
@@ -71,17 +71,19 @@ export async function trashContact(database: D1Database, ownerId: string, contac
 			AND ${noActiveLease}`)
 			.bind(now, target.listId, affectedJson, contactId, target.listId, ownerId, baseRevision, target.listId, contactId, now, target.listId, affectedJson, now),
 		database.prepare(`DELETE FROM contact_group_members WHERE list_id = ? AND contact_id = ?
-			AND EXISTS (SELECT 1 FROM contact_lists WHERE id = ? AND owner_user_id = ? AND list_revision = ?) AND ${noActiveLease}`)
-			.bind(target.listId, contactId, target.listId, ownerId, baseRevision, target.listId, affectedJson, now),
+			AND EXISTS (SELECT 1 FROM contact_lists WHERE id = ? AND owner_user_id = ? AND list_revision = ?)
+			AND EXISTS (SELECT 1 FROM contact_trash WHERE list_id = ? AND contact_id = ? AND deleted_at = ?) AND ${noActiveLease}`)
+			.bind(target.listId, contactId, target.listId, ownerId, baseRevision, target.listId, contactId, now, target.listId, affectedJson, now),
 		database.prepare(`DELETE FROM contact_friends WHERE list_id = ? AND (contact_low_id = ? OR contact_high_id = ?)
-			AND EXISTS (SELECT 1 FROM contact_lists WHERE id = ? AND owner_user_id = ? AND list_revision = ?) AND ${noActiveLease}`)
-			.bind(target.listId, contactId, contactId, target.listId, ownerId, baseRevision, target.listId, affectedJson, now),
+			AND EXISTS (SELECT 1 FROM contact_lists WHERE id = ? AND owner_user_id = ? AND list_revision = ?)
+			AND EXISTS (SELECT 1 FROM contact_trash WHERE list_id = ? AND contact_id = ? AND deleted_at = ?) AND ${noActiveLease}`)
+			.bind(target.listId, contactId, contactId, target.listId, ownerId, baseRevision, target.listId, contactId, now, target.listId, affectedJson, now),
 		database.prepare(`UPDATE contacts SET deleted_at = ?, revision = revision + 1, updated_at = ?
 			WHERE id = ? AND list_id = ? AND deleted_at IS NULL
 			AND EXISTS (SELECT 1 FROM contact_lists WHERE id = contacts.list_id AND owner_user_id = ? AND list_revision = ?)
-			AND EXISTS (SELECT 1 FROM contact_trash WHERE list_id = contacts.list_id AND contact_id = contacts.id)
+			AND EXISTS (SELECT 1 FROM contact_trash WHERE list_id = contacts.list_id AND contact_id = contacts.id AND deleted_at = ?)
 			AND ${noActiveLease}
-			RETURNING id`).bind(now, now, contactId, target.listId, ownerId, baseRevision, target.listId, affectedJson, now),
+			RETURNING id`).bind(now, now, contactId, target.listId, ownerId, baseRevision, now, target.listId, affectedJson, now),
 		database.prepare(`UPDATE contact_lists SET list_revision = list_revision + 1, updated_at = ?
 			WHERE id = ? AND owner_user_id = ? AND list_revision = ?
 			AND EXISTS (SELECT 1 FROM contacts WHERE id = ? AND list_id = contact_lists.id AND deleted_at = ?)
@@ -94,6 +96,10 @@ export async function trashContact(database: D1Database, ownerId: string, contac
 	if (trashed && revision) return { status: 'trashed' as const, deleted: true as const, listRevision: revision.listRevision };
 	const current = results[6].results[0] as { listRevision: number } | undefined;
 	if (current && current.listRevision === baseRevision) {
+		if (expectedContactRevision !== undefined) {
+			const unchanged = await database.prepare('SELECT 1 FROM contacts WHERE list_id = ? AND id = ? AND deleted_at IS NULL AND revision = ?').bind(target.listId, contactId, expectedContactRevision).first();
+			if (!unchanged) return { status: 'stale' as const };
+		}
 		const active = await database.prepare(`SELECT 1 WHERE NOT (${noActiveLease})`).bind(target.listId, affectedJson, Date.now()).first();
 		if (active) return { status: 'reserved' as const };
 	}
@@ -130,12 +136,34 @@ export async function restoreContact(database: D1Database, ownerId: string, cont
 	const affectedIds = [...new Set([contactId, ...friendIds])];
 	const affectedJson = JSON.stringify(affectedIds);
 	const noActiveLease = 'NOT EXISTS (SELECT 1 FROM contact_reservations WHERE list_id = ? AND contact_id IN (SELECT value FROM json_each(?)) AND lease_until > ?)';
+	const friendsJson = JSON.stringify([...new Set(friendIds.filter(id => id !== contactId))]);
+	const withinFriendLimit = `
+		(SELECT COUNT(*) FROM contact_friends WHERE list_id = ? AND (contact_low_id = ? OR contact_high_id = ?)) +
+		(SELECT COUNT(DISTINCT friends.id) FROM contacts AS friends JOIN json_each(?) AS incoming ON incoming.value = friends.id
+		 WHERE friends.list_id = ? AND friends.deleted_at IS NULL
+		 AND NOT EXISTS (SELECT 1 FROM contact_friends WHERE list_id = friends.list_id AND
+			((contact_low_id = ? AND contact_high_id = friends.id) OR (contact_high_id = ? AND contact_low_id = friends.id)))) <= 100
+		AND NOT EXISTS (SELECT 1 FROM contacts AS friends JOIN json_each(?) AS incoming ON incoming.value = friends.id
+		 WHERE friends.list_id = ? AND friends.deleted_at IS NULL
+		 AND NOT EXISTS (SELECT 1 FROM contact_friends WHERE list_id = friends.list_id AND
+			((contact_low_id = ? AND contact_high_id = friends.id) OR (contact_high_id = ? AND contact_low_id = friends.id)))
+		 AND (SELECT COUNT(*) FROM contact_friends WHERE list_id = friends.list_id AND
+			(contact_low_id = friends.id OR contact_high_id = friends.id)) >= 100)`;
+	const friendLimitValues = [row.listId, contactId, contactId, friendsJson, row.listId, contactId, contactId, friendsJson, row.listId, contactId, contactId];
 	const statements: D1PreparedStatement[] = [database.prepare(`UPDATE contacts SET unique_name = ?, normalized_unique_name = ?, deleted_at = NULL, revision = revision + 1, updated_at = ?
 		WHERE id = ? AND list_id = ? AND deleted_at IS NOT NULL
 		AND EXISTS (SELECT 1 FROM contact_lists WHERE id = contacts.list_id AND owner_user_id = ? AND list_revision = ?)
 		AND NOT EXISTS (SELECT 1 FROM contacts AS other WHERE other.list_id = contacts.list_id AND other.normalized_unique_name = ? AND other.deleted_at IS NULL)
+		AND ${withinFriendLimit}
 		AND ${noActiveLease}
-		RETURNING id`).bind(uniqueName, normalizedName, now, contactId, row.listId, ownerId, baseRevision, normalizedName, row.listId, affectedJson, now)];
+		RETURNING id`).bind(uniqueName, normalizedName, now, contactId, row.listId, ownerId, baseRevision, normalizedName, ...friendLimitValues, row.listId, affectedJson, now)];
+	statements.push(database.prepare(`UPDATE contact_trash SET friend_ids_json = json_insert(friend_ids_json, '$[#]', ?)
+		WHERE list_id = ? AND contact_id IN (SELECT value FROM json_each(?))
+		AND NOT EXISTS (SELECT 1 FROM json_each(contact_trash.friend_ids_json) WHERE value = ?)
+		AND EXISTS (SELECT 1 FROM contacts WHERE id = ? AND list_id = ? AND deleted_at IS NULL AND updated_at = ?)
+		AND EXISTS (SELECT 1 FROM contact_lists WHERE id = ? AND owner_user_id = ? AND list_revision = ?)
+		AND ${noActiveLease}`)
+		.bind(contactId, row.listId, friendsJson, contactId, contactId, row.listId, now, row.listId, ownerId, baseRevision, row.listId, affectedJson, now));
 	for (const groupId of groupIds) statements.push(database.prepare(`INSERT INTO contact_group_members (list_id, group_id, contact_id)
 		SELECT ?, ?, ? WHERE EXISTS (SELECT 1 FROM contacts WHERE id = ? AND list_id = ? AND deleted_at IS NULL)
 		AND EXISTS (SELECT 1 FROM contact_groups WHERE id = ? AND list_id = ?)
@@ -176,6 +204,8 @@ export async function restoreContact(database: D1Database, ownerId: string, cont
 	if (current && current.listRevision === baseRevision) {
 		const active = await database.prepare(`SELECT 1 WHERE NOT (${noActiveLease})`).bind(row.listId, affectedJson, Date.now()).first();
 		if (active) return { status: 'reserved' as const };
+		const withinLimit = await database.prepare(`SELECT ${withinFriendLimit} AS valid`).bind(...friendLimitValues).first<{ valid: number }>();
+		if (!withinLimit?.valid) return { status: 'invalid' as const, fieldErrors: { 'contact.friends': 'A contact cannot have more than 100 friends' } };
 	}
 	return current ? { status: current.listRevision === baseRevision ? 'conflict' as const : 'stale' as const } : { status: 'not-found' as const };
 }

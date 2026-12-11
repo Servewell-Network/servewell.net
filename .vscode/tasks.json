@@ -1,0 +1,19 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Temporary contacts reservation validation",
+			"type": "shell",
+			"command": "/usr/bin/env PATH=\"$HOME/.nvm/versions/node/v22.17.0/bin:/usr/bin:/bin:/usr/sbin:/sbin\" PLAYWRIGHT_PORT=18864 node node_modules/@playwright/test/cli.js test test/e2e/contacts-reservations.spec.ts -g 'keeps the editor inert when refresh fails|releases a reservation acquired after reacquisition|pending contact save|recovers an editor draft|quarantines the editor and releases|releases a reservation acquired after quarantine|Trash preserves drafts' --project=chromium --workers=1",
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Temporary contacts source validation",
+			"type": "shell",
+			"command": "/usr/bin/env PATH=\"$HOME/.nvm/versions/node/v22.17.0/bin:/usr/bin:/bin:/usr/sbin:/sbin\" node node_modules/vitest/vitest.mjs --run --config vitest.node.config.mts test/contacts-pages.spec.ts && /usr/bin/env PATH=\"$HOME/.nvm/versions/node/v22.17.0/bin:/usr/bin:/bin:/usr/sbin:/sbin\" node node_modules/typescript/bin/tsc --noEmit && /usr/bin/git diff --check",
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}

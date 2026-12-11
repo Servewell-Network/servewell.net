@@ -3,11 +3,12 @@ import { describe, it, expect, vi } from 'vitest';
 import { jsonRequest, workerFetch as rawWorkerFetch } from './helpers';
 import contactsMigration from '../migrations/0001_contacts_lists.sql?raw';
 import { initializeContactsList } from '../src/contacts/initialize';
-import { createNameOnlyContact, updateContact } from '../src/contacts/create';
+import { createFriendContact, createNameOnlyContact, updateContact } from '../src/contacts/create';
+import { replaceContactFriends } from '../src/contacts/friends';
 import { renameContactGroup } from '../src/contacts/groups';
 import { backfillContactNoteReferences, createContactPopoverNote, deleteContactPopoverNote, updateContactPopoverNote } from '../src/contacts/notes';
 import { acquireContactReservation } from '../src/contacts/reservations';
-import { purgeExpiredContactTrash } from '../src/contacts/trash';
+import { purgeExpiredContactTrash, trashContact } from '../src/contacts/trash';
 
 async function workerFetch(path: string, init?: RequestInit): Promise<Response> {
 	const headers = new Headers(init?.headers);
@@ -370,11 +371,506 @@ describe('servewell worker', () => {
 		expect(linked.status).toBe(200);
 		const afterLink = await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } });
 		expect(await afterLink.json()).toMatchObject({ contacts: [{ id: alice.id, friendIds: [bob.id] }, { id: bob.id, friendIds: [alice.id] }], listRevision: 3 });
-		const removed = await replace(bob.id, [], 3);
+		const reservation = await acquireContactReservation(env.AUTH_DB, ownerId, bob.id, 'related');
+		if (reservation.status !== 'acquired') throw new Error('Missing lease');
+		expect((await replace(alice.id, [bob.id], 3)).status).toBe(200);
+		expect((await replace(alice.id, [], 4)).status).toBe(409);
+		expect(await env.AUTH_DB.prepare('SELECT revision FROM contacts WHERE id = ?').bind(bob.id).first()).toEqual({ revision: 1 });
+		await env.AUTH_DB.prepare('DELETE FROM contact_reservations WHERE contact_id = ? AND lease_id = ?').bind(bob.id, reservation.leaseId).run();
+		const removed = await replace(bob.id, [], 4);
 		expect(removed.status).toBe(200);
 		const afterRemove = await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } });
-		expect(await afterRemove.json()).toMatchObject({ contacts: [{ id: alice.id, friendIds: [] }, { id: bob.id, friendIds: [] }], listRevision: 4 });
-		expect((await replace(alice.id, [alice.id], 4)).status).toBe(400);
+		expect(await afterRemove.json()).toMatchObject({ contacts: [{ id: alice.id, friendIds: [] }, { id: bob.id, friendIds: [] }], listRevision: 5 });
+		expect((await replace(alice.id, [alice.id], 5)).status).toBe(400);
+	});
+
+	it('saves contact fields, note changes, and friends together', async () => {
+		const owner = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		await initializeContactsList(env.AUTH_DB, ownerId);
+		const alice = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Alice', 0);
+		const bob = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Bob', 1);
+		if (!alice.id || !bob.id) throw new Error('Missing fixture');
+		const headers = { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' };
+		const lease = await (await workerFetch(`/api/my/contacts/contact/${alice.id}/reservation`, {
+			method: 'POST', headers, body: JSON.stringify({ tabId: 'mixed' })
+		})).json() as { leaseId: string; revision: number };
+		const response = await workerFetch(`/api/my/contacts/contact/${alice.id}`, { method: 'PUT', headers, body: JSON.stringify({
+			baseRevision: lease.revision, leaseId: lease.leaseId, tabId: 'mixed', fields: { 'contact.unique-name': 'Alice updated' },
+			friendIds: [bob.id], noteChanges: { upsert: [{ body: 'hello', isPrivate: true }], deleteIds: [] }
+		}) });
+		expect(response.status).toBe(200);
+		expect(await response.json()).toMatchObject({ uniqueName: 'Alice updated', revision: 1, listRevision: 3, friendIds: [bob.id] });
+		const snapshot = await (await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } })).json();
+		expect(snapshot).toMatchObject({ listRevision: 3, contacts: [{ id: alice.id, revision: 1, friendIds: [bob.id] }, { id: bob.id, revision: 1, friendIds: [alice.id] }] });
+		expect((await env.AUTH_DB.prepare('SELECT body FROM contact_popover_notes WHERE target_contact_id = ?').bind(alice.id).first<{ body: string }>())?.body).toBe('hello');
+		expect(await env.AUTH_DB.prepare('SELECT lease_id FROM contact_reservations WHERE contact_id = ?').bind(alice.id).first()).toBeNull();
+	});
+
+	it('saves staged groups and new friends with the rest of a contact edit', async () => {
+		const owner = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		const list = await initializeContactsList(env.AUTH_DB, ownerId);
+		const alice = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Alice', 0);
+		const bob = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Bob', 1);
+		if (!alice.id || !bob.id) throw new Error('Missing fixture');
+		await env.AUTH_DB.prepare('INSERT INTO contact_groups (id, list_id, group_name, normalized_group_name, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?)')
+			.bind('group-one', list.id, 'Choir', 'choir', 1, 1).run();
+		const headers = { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' };
+		const lease = await (await workerFetch(`/api/my/contacts/contact/${alice.id}/reservation`, {
+			method: 'POST', headers, body: JSON.stringify({ tabId: 'mixed' })
+		})).json() as { leaseId: string; revision: number };
+		const response = await workerFetch(`/api/my/contacts/contact/${alice.id}`, { method: 'PUT', headers, body: JSON.stringify({
+			baseRevision: lease.revision, leaseId: lease.leaseId, tabId: 'mixed', fields: { 'contact.unique-name': 'Alice updated' },
+			friendIds: [bob.id], groupIds: ['group-one'], newFriendNames: ['Carol'], noteChanges: { upsert: [{ body: 'hello', isPrivate: true }], deleteIds: [] }
+		}) });
+		expect(response.status).toBe(200);
+		const result = await response.json() as { groupIds: string[]; friendIds: string[]; listRevision: number };
+		expect(result).toMatchObject({ groupIds: ['group-one'], listRevision: 3 });
+		expect(result.friendIds).toHaveLength(2);
+		const snapshot = await (await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } })).json() as { contacts: { id: string; uniqueName: string; friendIds: string[] }[] };
+		const carol = snapshot.contacts.find(contact => contact.uniqueName === 'Carol');
+		expect(carol?.friendIds).toEqual([alice.id]);
+		expect(result.friendIds).toContain(carol?.id);
+	});
+
+	it('rejects invalid staged relationships without writing any part of the edit', async () => {
+		const owner = await signInTestUser();
+		const other = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		const otherId = await grantRole(other.cookie, 'ambassador');
+		await env.AUTH_DB.batch((contactsMigration as string).split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		const list = await initializeContactsList(env.AUTH_DB, ownerId);
+		const foreignList = await initializeContactsList(env.AUTH_DB, otherId);
+		const alice = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Alice', 0);
+		const bob = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Bob', 1);
+		if (!alice.id || !bob.id) throw new Error('Missing fixture');
+		await env.AUTH_DB.batch([list.id, foreignList.id].map((id, index) => env.AUTH_DB.prepare('INSERT INTO contact_groups (id, list_id, group_name, normalized_group_name, created_at, updated_at) VALUES (?, ?, ?, ?, 1, 1)')
+			.bind(`group-${index}`, id, `Group ${index}`, `group ${index}`)));
+		await env.AUTH_DB.prepare('INSERT INTO contact_group_members (list_id, group_id, contact_id) VALUES (?, ?, ?)').bind(list.id, 'group-0', alice.id).run();
+		const headers = { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' };
+		const lease = await (await workerFetch(`/api/my/contacts/contact/${alice.id}/reservation`, { method: 'POST', headers, body: JSON.stringify({ tabId: 'staged' }) })).json() as { leaseId: string; revision: number };
+		const save = (extra: Record<string, unknown>, revision = lease.revision) => workerFetch(`/api/my/contacts/contact/${alice.id}`, { method: 'PUT', headers, body: JSON.stringify({
+			baseRevision: revision, leaseId: lease.leaseId, tabId: 'staged', fields: { 'contact.unique-name': 'Changed' },
+			friendIds: [bob.id], groupIds: ['group-0'], newFriendNames: ['Carol'], noteChanges: { upsert: [{ body: 'draft', isPrivate: true }], deleteIds: [] }, ...extra
+		}) });
+		for (const groupIds of [null, ['missing'], ['group-1'], ['group-0', 'group-0'], Array.from({ length: 201 }, (_, index) => `g${index}`)]) {
+			expect((await save({ groupIds })).status).toBe(400);
+		}
+		for (const newFriendNames of [null, [''], ['Bob'], [' CAROL ', 'carol'], ['Changed'], ['line\nbreak'], [42], Array(101).fill('X')]) {
+			expect((await save({ newFriendNames })).status).toBe(400);
+		}
+		expect((await save({}, lease.revision + 1)).status).toBe(409);
+		await env.AUTH_DB.prepare('UPDATE contact_reservations SET lease_until = ? WHERE lease_id = ?').bind(Date.now() - 1, lease.leaseId).run();
+		const expired = await save({});
+		expect(expired.status).toBe(409);
+		expect(await expired.json()).toMatchObject({ error: { code: 'LEASE_EXPIRED' } });
+		expect(await env.AUTH_DB.prepare('SELECT unique_name, revision FROM contacts WHERE id = ?').bind(alice.id).first()).toEqual({ unique_name: 'Alice', revision: 0 });
+		expect(await env.AUTH_DB.prepare('SELECT list_revision FROM contact_lists WHERE id = ?').bind(list.id).first()).toEqual({ list_revision: 2 });
+		expect(await env.AUTH_DB.prepare('SELECT group_id FROM contact_group_members WHERE contact_id = ?').bind(alice.id).all()).toMatchObject({ results: [{ group_id: 'group-0' }] });
+		expect(await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contact_friends WHERE list_id = ?').bind(list.id).first()).toEqual({ count: 0 });
+		expect(await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contact_popover_notes WHERE list_id = ?').bind(list.id).first()).toEqual({ count: 0 });
+		expect(await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contacts WHERE list_id = ?').bind(list.id).first()).toEqual({ count: 2 });
+	});
+
+	it('guards staged relationship races and rolls back interrupted batches', async () => {
+		const owner = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		await env.AUTH_DB.batch((contactsMigration as string).split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		const list = await initializeContactsList(env.AUTH_DB, ownerId);
+		const alice = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Alice', 0);
+		if (!alice.id) throw new Error('Missing fixture');
+		await env.AUTH_DB.prepare('INSERT INTO contact_groups (id, list_id, group_name, normalized_group_name, created_at, updated_at) VALUES (?, ?, ?, ?, 1, 1)').bind('choir', list.id, 'Choir', 'choir').run();
+		const lease = await acquireContactReservation(env.AUTH_DB, ownerId, alice.id, 'editor');
+		if (lease.status !== 'acquired') throw new Error('Missing lease');
+		const save = (database: D1Database) => updateContact(database, ownerId, alice.id!, { 'contact.unique-name': 'Changed' }, lease.revision, lease.leaseId, 'editor',
+			undefined, { upsert: [{ body: 'draft', isPrivate: true }], deleteIds: [] }, [], ['choir'], ['Carol']);
+		const race = (action: (database: D1Database) => Promise<unknown>) => new Proxy(env.AUTH_DB, { get(target, property) {
+			if (property === 'batch') return async (statements: D1PreparedStatement[]) => { await action(target); return target.batch(statements); };
+			const value = Reflect.get(target, property, target);
+			return typeof value === 'function' ? value.bind(target) : value;
+		} });
+		expect(await save(race(database => database.prepare('INSERT INTO contacts (id, list_id, unique_name, normalized_unique_name, created_at, updated_at) VALUES (?, ?, ?, ?, 1, 1)')
+			.bind('racer', list.id, 'CAROL', 'carol').run()))).toMatchObject({ status: 'invalid', fieldErrors: { 'contact.friends': expect.any(String) } });
+		await env.AUTH_DB.prepare('DELETE FROM contacts WHERE id = ?').bind('racer').run();
+		expect(await save(race(database => database.prepare('DELETE FROM contact_groups WHERE id = ?').bind('choir').run())))
+			.toMatchObject({ status: 'invalid', fieldErrors: { 'contact.groups': expect.any(String) } });
+		await env.AUTH_DB.prepare('INSERT INTO contact_groups (id, list_id, group_name, normalized_group_name, created_at, updated_at) VALUES (?, ?, ?, ?, 1, 1)').bind('choir', list.id, 'Choir', 'choir').run();
+		await env.AUTH_DB.prepare("CREATE TRIGGER reject_staged_save BEFORE INSERT ON contact_popover_notes BEGIN SELECT RAISE(ABORT, 'test failure'); END").run();
+		await expect(save(env.AUTH_DB)).rejects.toThrow();
+		await env.AUTH_DB.prepare('DROP TRIGGER reject_staged_save').run();
+		expect(await save(race(database => database.prepare('UPDATE contact_reservations SET lease_until = ? WHERE lease_id = ?').bind(Date.now() - 1, lease.leaseId).run())))
+			.toEqual({ status: 'lease-expired' });
+		expect(await env.AUTH_DB.prepare('SELECT unique_name, revision FROM contacts WHERE id = ?').bind(alice.id).first()).toEqual({ unique_name: 'Alice', revision: 0 });
+		expect(await env.AUTH_DB.prepare('SELECT list_revision FROM contact_lists WHERE id = ?').bind(list.id).first()).toEqual({ list_revision: 1 });
+		expect(await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contacts WHERE list_id = ?').bind(list.id).first()).toEqual({ count: 1 });
+		expect(await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contact_group_members WHERE list_id = ?').bind(list.id).first()).toEqual({ count: 0 });
+		expect(await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contact_friends WHERE list_id = ?').bind(list.id).first()).toEqual({ count: 0 });
+	});
+
+	it('serializes competing staged friend names across contact edits', async () => {
+		const owner = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		await env.AUTH_DB.batch((contactsMigration as string).split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		const list = await initializeContactsList(env.AUTH_DB, ownerId);
+		const alice = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Alice', 0);
+		const bob = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Bob', 1);
+		if (!alice.id || !bob.id) throw new Error('Missing fixture');
+		const aliceLease = await acquireContactReservation(env.AUTH_DB, ownerId, alice.id, 'alice');
+		const bobLease = await acquireContactReservation(env.AUTH_DB, ownerId, bob.id, 'bob');
+		if (aliceLease.status !== 'acquired' || bobLease.status !== 'acquired') throw new Error('Missing lease');
+		const results = await Promise.all([
+			updateContact(env.AUTH_DB, ownerId, alice.id, { 'contact.unique-name': 'Alice' }, aliceLease.revision, aliceLease.leaseId, 'alice', undefined, undefined, [], undefined, ['Carol']),
+			updateContact(env.AUTH_DB, ownerId, bob.id, { 'contact.unique-name': 'Bob' }, bobLease.revision, bobLease.leaseId, 'bob', undefined, undefined, [], undefined, [' CAROL '])
+		]);
+		expect(results.map(result => result.status).sort()).toEqual(['invalid', 'updated']);
+		expect(await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contacts WHERE list_id = ? AND normalized_unique_name = ?').bind(list.id, 'carol').first()).toEqual({ count: 1 });
+		expect(await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contact_friends WHERE list_id = ?').bind(list.id).first()).toEqual({ count: 1 });
+		expect(await env.AUTH_DB.prepare('SELECT list_revision FROM contact_lists WHERE id = ?').bind(list.id).first()).toEqual({ list_revision: 3 });
+	});
+
+	it('enforces both staged friend limits and preserves omitted relationships', async () => {
+		const owner = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		await env.AUTH_DB.batch((contactsMigration as string).split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		const list = await initializeContactsList(env.AUTH_DB, ownerId);
+		const alice = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Alice', 0);
+		const bob = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Bob', 1);
+		if (!alice.id || !bob.id) throw new Error('Missing fixture');
+		const aliceId = alice.id;
+		const bobId = bob.id;
+		const ids = Array.from({ length: 100 }, (_, index) => `cap-${index}`);
+		await env.AUTH_DB.batch(ids.map(id => env.AUTH_DB.prepare('INSERT INTO contacts (id, list_id, unique_name, normalized_unique_name, created_at, updated_at) VALUES (?, ?, ?, ?, 1, 1)').bind(id, list.id, id, id)));
+		await env.AUTH_DB.batch(ids.map(id => env.AUTH_DB.prepare('INSERT INTO contact_friends (list_id, contact_low_id, contact_high_id) VALUES (?, MIN(?, ?), MAX(?, ?))').bind(list.id, bobId, id, bobId, id)));
+		await env.AUTH_DB.prepare('INSERT INTO contact_groups (id, list_id, group_name, normalized_group_name, created_at, updated_at) VALUES (?, ?, ?, ?, 1, 1)').bind('choir', list.id, 'Choir', 'choir').run();
+		await env.AUTH_DB.prepare('INSERT INTO contact_group_members (list_id, group_id, contact_id) VALUES (?, ?, ?)').bind(list.id, 'choir', aliceId).run();
+		const lease = await acquireContactReservation(env.AUTH_DB, ownerId, aliceId, 'editor');
+		if (lease.status !== 'acquired') throw new Error('Missing lease');
+		const save = (friends: string[] | undefined, names: string[]) => updateContact(env.AUTH_DB, ownerId, aliceId, { 'contact.unique-name': 'Alice' }, lease.revision,
+			lease.leaseId, 'editor', undefined, undefined, friends, undefined, names);
+		expect(await save([bobId], ['Carol'])).toMatchObject({ status: 'invalid', fieldErrors: { 'contact.friends': expect.any(String) } });
+		expect(await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contacts WHERE list_id = ?').bind(list.id).first()).toEqual({ count: 102 });
+		await env.AUTH_DB.prepare('DELETE FROM contact_friends WHERE list_id = ? AND (contact_low_id = ? OR contact_high_id = ?)').bind(list.id, ids[0], ids[0]).run();
+		expect((await save([bobId], ['Carol'])).status).toBe('updated');
+		const second = await acquireContactReservation(env.AUTH_DB, ownerId, aliceId, 'editor');
+		if (second.status !== 'acquired') throw new Error('Missing second lease');
+		const names = Array.from({ length: 98 }, (_, index) => `New friend ${index}`);
+		expect((await updateContact(env.AUTH_DB, ownerId, aliceId, { 'contact.unique-name': 'Alice' }, second.revision, second.leaseId, 'editor', undefined, undefined, undefined, undefined, names)).status).toBe('updated');
+		const third = await acquireContactReservation(env.AUTH_DB, ownerId, aliceId, 'editor');
+		if (third.status !== 'acquired') throw new Error('Missing third lease');
+		expect((await updateContact(env.AUTH_DB, ownerId, aliceId, { 'contact.unique-name': 'Alice' }, third.revision, third.leaseId, 'editor', undefined, undefined, undefined, undefined, ['Extra'])).status).toBe('invalid');
+		expect(await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contact_friends WHERE list_id = ? AND (contact_low_id = ? OR contact_high_id = ?)').bind(list.id, aliceId, aliceId).first()).toEqual({ count: 100 });
+		expect(await env.AUTH_DB.prepare('SELECT group_id FROM contact_group_members WHERE contact_id = ?').bind(aliceId).first()).toEqual({ group_id: 'choir' });
+		expect((await updateContact(env.AUTH_DB, ownerId, aliceId, { 'contact.unique-name': 'Alice' }, third.revision, third.leaseId, 'editor', undefined, undefined, [], [], [])).status).toBe('updated');
+		expect(await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contact_group_members WHERE contact_id = ?').bind(aliceId).first()).toEqual({ count: 0 });
+		expect(await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contact_friends WHERE list_id = ? AND (contact_low_id = ? OR contact_high_id = ?)').bind(list.id, aliceId, aliceId).first()).toEqual({ count: 0 });
+	});
+
+	it('rejects invalid unified friend saves and releases the reservation on cancellation', async () => {
+		const owner = await signInTestUser();
+		const other = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		const otherId = await grantRole(other.cookie, 'ambassador');
+		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		const list = await initializeContactsList(env.AUTH_DB, ownerId);
+		await initializeContactsList(env.AUTH_DB, otherId);
+		const alice = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Alice', 0);
+		const bob = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Bob', 1);
+		const foreign = await createNameOnlyContact(env.AUTH_DB, otherId, 'Foreign', 0);
+		if (!alice.id || !bob.id || !foreign.id) throw new Error('Missing fixture');
+		const headers = { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' };
+		const reserve = async (id: string, tabId: string) => (await workerFetch(`/api/my/contacts/contact/${id}/reservation`, {
+			method: 'POST', headers, body: JSON.stringify({ tabId })
+		})).json() as Promise<{ leaseId: string; revision: number }>;
+		const lease = await reserve(alice.id, 'editor');
+		const save = (friendIds: unknown, revision = lease.revision, leaseId = lease.leaseId) => workerFetch(`/api/my/contacts/contact/${alice.id}`, {
+			method: 'PUT', headers, body: JSON.stringify({ baseRevision: revision, leaseId, tabId: 'editor', fields: { 'contact.unique-name': 'Changed' },
+				friendIds, noteChanges: { upsert: [{ body: 'new', isPrivate: true }], deleteIds: [] } })
+		});
+		for (const invalid of [null, {}, [alice.id], [bob.id, bob.id], [foreign.id], ['missing'], Array(101).fill(bob.id), [42]]) {
+			expect((await save(invalid)).status).toBe(400);
+		}
+		expect((await workerFetch(`/api/my/contacts/contact/${alice.id}`, { method: 'PUT', headers, body: JSON.stringify({
+			baseRevision: lease.revision, leaseId: lease.leaseId, tabId: 'editor', fields: { 'contact.unique-name': 'Changed' },
+			friendIds: [bob.id], noteChanges: { upsert: [{ body: '', isPrivate: true }], deleteIds: [] }
+		}) })).status).toBe(400);
+		expect((await save([bob.id], lease.revision + 1)).status).toBe(409);
+		expect((await save([bob.id], lease.revision, 'wrong')).status).toBe(409);
+		const relatedLease = await reserve(bob.id, 'related');
+		const blocked = await save([bob.id]);
+		expect(blocked.status).toBe(409);
+		expect(await blocked.json()).toMatchObject({ error: { code: 'RESERVED_SAME_USER' } });
+		expect(await env.AUTH_DB.prepare('SELECT unique_name, revision FROM contacts WHERE id = ?').bind(alice.id).first()).toEqual({ unique_name: 'Alice', revision: 0 });
+		expect(await env.AUTH_DB.prepare('SELECT list_revision FROM contact_lists WHERE id = ?').bind(list.id).first()).toEqual({ list_revision: 2 });
+		expect(await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contact_friends WHERE list_id = ?').bind(list.id).first()).toEqual({ count: 0 });
+		expect(await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contact_popover_notes WHERE list_id = ?').bind(list.id).first()).toEqual({ count: 0 });
+		expect(await env.AUTH_DB.prepare('SELECT lease_id FROM contact_reservations WHERE contact_id = ?').bind(alice.id).first()).toEqual({ lease_id: lease.leaseId });
+		expect((await workerFetch(`/api/my/contacts/contact/${alice.id}/reservation`, { method: 'DELETE', headers,
+			body: JSON.stringify({ tabId: 'editor', leaseId: lease.leaseId }) })).status).toBe(200);
+		expect((await workerFetch(`/api/my/contacts/contact/${bob.id}/reservation`, { method: 'DELETE', headers,
+			body: JSON.stringify({ tabId: 'related', leaseId: relatedLease.leaseId }) })).status).toBe(200);
+		expect(await env.AUTH_DB.prepare('SELECT list_revision FROM contact_lists WHERE id = ?').bind(list.id).first()).toEqual({ list_revision: 2 });
+	});
+
+	it('preserves omitted friends and only revises contacts whose friendships change', async () => {
+		const owner = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		await initializeContactsList(env.AUTH_DB, ownerId);
+		const alice = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Alice', 0);
+		const bob = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Bob', 1);
+		const carol = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Carol', 2);
+		if (!alice.id || !bob.id || !carol.id) throw new Error('Missing fixture');
+		const headers = { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' };
+		const reserve = async (id: string, tabId: string) => (await workerFetch(`/api/my/contacts/contact/${id}/reservation`, {
+			method: 'POST', headers, body: JSON.stringify({ tabId })
+		})).json() as Promise<{ leaseId: string; revision: number }>;
+		const save = async (friends: Record<string, unknown>) => {
+			const lease = await reserve(alice.id!, 'editor');
+			return workerFetch(`/api/my/contacts/contact/${alice.id}`, { method: 'PUT', headers, body: JSON.stringify({
+				baseRevision: lease.revision, leaseId: lease.leaseId, tabId: 'editor', fields: { 'contact.unique-name': 'Alice' }, ...friends
+			}) });
+		};
+		expect((await save({ friendIds: [bob.id] })).status).toBe(200);
+		expect((await save({ friendIds: [bob.id] })).status).toBe(200);
+		expect(await env.AUTH_DB.prepare('SELECT revision FROM contacts WHERE id = ?').bind(bob.id).first()).toEqual({ revision: 1 });
+		const related = await reserve(bob.id, 'related');
+		expect((await save({})).status).toBe(200);
+		const blockedLease = await reserve(alice.id, 'editor');
+		const unchangedBlocked = await workerFetch(`/api/my/contacts/contact/${alice.id}`, { method: 'PUT', headers, body: JSON.stringify({
+			baseRevision: blockedLease.revision, leaseId: blockedLease.leaseId, tabId: 'editor', fields: { 'contact.unique-name': 'Alice' }, friendIds: [bob.id]
+		}) });
+		expect(unchangedBlocked.status).toBe(200);
+		expect((await save({ friendIds: [bob.id, carol.id] })).status).toBe(200);
+		const changedLease = await reserve(alice.id, 'editor');
+		const blocked = await workerFetch(`/api/my/contacts/contact/${alice.id}`, { method: 'PUT', headers, body: JSON.stringify({
+			baseRevision: changedLease.revision, leaseId: changedLease.leaseId, tabId: 'editor', fields: { 'contact.unique-name': 'Alice' }, friendIds: [carol.id]
+		}) });
+		expect(blocked.status).toBe(409);
+		await workerFetch(`/api/my/contacts/contact/${bob.id}/reservation`, { method: 'DELETE', headers, body: JSON.stringify({ tabId: 'related', leaseId: related.leaseId }) });
+		const changed = await workerFetch(`/api/my/contacts/contact/${alice.id}`, { method: 'PUT', headers, body: JSON.stringify({
+			baseRevision: changedLease.revision, leaseId: changedLease.leaseId, tabId: 'editor', fields: { 'contact.unique-name': 'Alice' }, friendIds: [carol.id]
+		}) });
+		expect(changed.status).toBe(200);
+		const snapshot = await (await workerFetch('/api/my/contacts', { headers: { cookie: owner.cookie } })).json();
+		expect(snapshot).toMatchObject({ listRevision: 9, contacts: [
+			{ id: alice.id, revision: 6, friendIds: [carol.id] }, { id: bob.id, revision: 2, friendIds: [] }, { id: carol.id, revision: 1, friendIds: [alice.id] }
+		] });
+	});
+
+	it('guards unified friends against races and rolls back failed batches', async () => {
+		const owner = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		const list = await initializeContactsList(env.AUTH_DB, ownerId);
+		const alice = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Alice', 0);
+		const bob = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Bob', 1);
+		if (!alice.id || !bob.id) throw new Error('Missing fixture');
+		const lease = await acquireContactReservation(env.AUTH_DB, ownerId, alice.id, 'editor');
+		if (lease.status !== 'acquired') throw new Error('Missing lease');
+		const save = (database: D1Database) => updateContact(database, ownerId, alice.id!, { 'contact.unique-name': 'Changed' }, lease.revision,
+			lease.leaseId, 'editor', undefined, { upsert: [{ body: 'new', isPrivate: true }], deleteIds: [] }, [bob.id]);
+		const database = new Proxy(env.AUTH_DB, { get(target, property) {
+			if (property === 'batch') return async (statements: D1PreparedStatement[]) => {
+				expect((await acquireContactReservation(target, ownerId, bob.id!, 'related')).status).toBe('acquired');
+				return target.batch(statements);
+			};
+			const value = Reflect.get(target, property, target);
+			return typeof value === 'function' ? value.bind(target) : value;
+		} });
+		expect(await save(database)).toEqual({ status: 'reserved' });
+		await env.AUTH_DB.prepare('DELETE FROM contact_reservations WHERE list_id = ? AND contact_id = ?').bind(list.id, bob.id).run();
+		const unavailable = new Proxy(env.AUTH_DB, { get(target, property) {
+			if (property === 'batch') return async (statements: D1PreparedStatement[]) => {
+				await target.prepare('UPDATE contacts SET deleted_at = ? WHERE id = ?').bind(Date.now(), bob.id).run();
+				return target.batch(statements);
+			};
+			const value = Reflect.get(target, property, target);
+			return typeof value === 'function' ? value.bind(target) : value;
+		} });
+		expect(await save(unavailable)).toMatchObject({ status: 'invalid', fieldErrors: { 'contact.friends': expect.any(String) } });
+		await env.AUTH_DB.prepare('UPDATE contacts SET deleted_at = NULL WHERE id = ?').bind(bob.id).run();
+		await env.AUTH_DB.prepare("CREATE TRIGGER reject_friend_save BEFORE INSERT ON contact_popover_notes BEGIN SELECT RAISE(ABORT, 'test failure'); END").run();
+		await expect(save(env.AUTH_DB)).rejects.toThrow();
+		await env.AUTH_DB.prepare('DROP TRIGGER reject_friend_save').run();
+		expect(await env.AUTH_DB.prepare('SELECT unique_name, revision FROM contacts WHERE id = ?').bind(alice.id).first()).toEqual({ unique_name: 'Alice', revision: 0 });
+		expect(await env.AUTH_DB.prepare('SELECT revision FROM contacts WHERE id = ?').bind(bob.id).first()).toEqual({ revision: 0 });
+		expect(await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contact_friends WHERE list_id = ?').bind(list.id).first()).toEqual({ count: 0 });
+		expect(await env.AUTH_DB.prepare('SELECT list_revision FROM contact_lists WHERE id = ?').bind(list.id).first()).toEqual({ list_revision: 2 });
+		expect(await env.AUTH_DB.prepare('SELECT lease_id FROM contact_reservations WHERE contact_id = ?').bind(alice.id).first()).toEqual({ lease_id: lease.leaseId });
+		expect((await save(env.AUTH_DB)).status).toBe('updated');
+	});
+
+	it('commits only one of concurrent unified friend saves and rejects a revision changed before the batch', async () => {
+		const owner = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		await env.AUTH_DB.batch((contactsMigration as string).split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		const list = await initializeContactsList(env.AUTH_DB, ownerId);
+		const alice = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Alice', 0);
+		const bob = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Bob', 1);
+		if (!alice.id || !bob.id) throw new Error('Missing fixture');
+		const lease = await acquireContactReservation(env.AUTH_DB, ownerId, alice.id, 'editor');
+		if (lease.status !== 'acquired') throw new Error('Missing lease');
+		const save = (database: D1Database, name: string) => updateContact(database, ownerId, alice.id!, { 'contact.unique-name': name }, lease.revision,
+			lease.leaseId, 'editor', undefined, { upsert: [{ body: name, isPrivate: true }], deleteIds: [] }, [bob.id]);
+		const results = await Promise.all([save(env.AUTH_DB, 'First'), save(env.AUTH_DB, 'Second')]);
+		expect(results.map(result => result.status).sort()).toEqual(['stale', 'updated']);
+		expect(await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contact_popover_notes WHERE list_id = ?').bind(list.id).first()).toEqual({ count: 1 });
+		expect(await env.AUTH_DB.prepare('SELECT list_revision FROM contact_lists WHERE id = ?').bind(list.id).first()).toEqual({ list_revision: 3 });
+		const next = await acquireContactReservation(env.AUTH_DB, ownerId, alice.id, 'next');
+		if (next.status !== 'acquired') throw new Error('Missing next lease');
+		const database = new Proxy(env.AUTH_DB, { get(target, property) {
+			if (property === 'batch') return async (statements: D1PreparedStatement[]) => {
+				await target.prepare('UPDATE contacts SET revision = revision + 1 WHERE id = ?').bind(alice.id).run();
+				return target.batch(statements);
+			};
+			const value = Reflect.get(target, property, target);
+			return typeof value === 'function' ? value.bind(target) : value;
+		} });
+		expect(await updateContact(database, ownerId, alice.id, { 'contact.unique-name': 'Stale' }, next.revision, next.leaseId, 'next',
+			undefined, { upsert: [{ body: 'stale', isPrivate: true }], deleteIds: [] }, [])).toEqual({ status: 'stale' });
+		expect(await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contact_friends WHERE list_id = ?').bind(list.id).first()).toEqual({ count: 1 });
+		expect(await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contact_popover_notes WHERE list_id = ?').bind(list.id).first()).toEqual({ count: 1 });
+		expect(await env.AUTH_DB.prepare('SELECT list_revision FROM contact_lists WHERE id = ?').bind(list.id).first()).toEqual({ list_revision: 3 });
+		expect(await env.AUTH_DB.prepare('SELECT lease_id FROM contact_reservations WHERE contact_id = ?').bind(alice.id).first()).toEqual({ lease_id: next.leaseId });
+	});
+
+	it('saves the maximum number of unified friends without exceeding D1 parameter limits', async () => {
+		const owner = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		const list = await initializeContactsList(env.AUTH_DB, ownerId);
+		const alice = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Alice', 0);
+		if (!alice.id) throw new Error('Missing fixture');
+		const friendIds = Array.from({ length: 100 }, (_, index) => `unified-${index}`);
+		await env.AUTH_DB.batch(friendIds.map(id => env.AUTH_DB.prepare('INSERT INTO contacts (id, list_id, unique_name, normalized_unique_name, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?)')
+			.bind(id, list.id, id, id, 1, 1)));
+		const lease = await acquireContactReservation(env.AUTH_DB, ownerId, alice.id, 'editor');
+		if (lease.status !== 'acquired') throw new Error('Missing lease');
+		expect((await updateContact(env.AUTH_DB, ownerId, alice.id, { 'contact.unique-name': 'Alice' }, lease.revision, lease.leaseId, 'editor', undefined, undefined, friendIds)).status).toBe('updated');
+		expect(await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contact_friends WHERE list_id = ?').bind(list.id).first()).toEqual({ count: 100 });
+		expect(await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contacts WHERE list_id = ? AND revision = 1').bind(list.id).first()).toEqual({ count: 101 });
+	});
+
+	it('reduces oversized legacy friend sets without allowing new over-limit friendships', async () => {
+		const owner = await signInTestUser();
+		const other = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		const otherId = await grantRole(other.cookie, 'ambassador');
+		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		const list = await initializeContactsList(env.AUTH_DB, ownerId);
+		await initializeContactsList(env.AUTH_DB, otherId);
+		const target = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Target', 0);
+		const outsider = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Outsider', 1);
+		if (!target.id || !outsider.id) throw new Error('Missing fixture');
+		const friends = Array.from({ length: 105 }, (_, index) => `legacy-${index}`);
+		const friendsJson = JSON.stringify(friends);
+		await env.AUTH_DB.batch([
+			env.AUTH_DB.prepare(`INSERT INTO contacts (id, list_id, unique_name, normalized_unique_name, created_at, updated_at)
+				SELECT value, ?, value, value, 1, 1 FROM json_each(?)`).bind(list.id, friendsJson),
+			env.AUTH_DB.prepare(`INSERT INTO contact_friends (list_id, contact_low_id, contact_high_id)
+				SELECT ?, MIN(?, value), MAX(?, value) FROM json_each(?)`).bind(list.id, target.id, target.id, friendsJson)
+		]);
+		const headers = { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' };
+		const reserve = async () => {
+			const lease = await acquireContactReservation(env.AUTH_DB, ownerId, target.id!, 'legacy');
+			if (lease.status !== 'acquired') throw new Error('Missing lease');
+			return lease;
+		};
+		const save = (lease: Awaited<ReturnType<typeof reserve>>, friendIds: string[], cookie = owner.cookie) => workerFetch(`/api/my/contacts/contact/${target.id}`, {
+			method: 'PUT', headers: { ...headers, cookie }, body: JSON.stringify({ baseRevision: lease.revision, leaseId: lease.leaseId,
+				tabId: 'legacy', fields: { 'contact.unique-name': 'Target' }, friendIds })
+		});
+		let lease = await reserve();
+		expect((await save(lease, friends, other.cookie)).status).toBe(404);
+		expect((await save(lease, friends)).status).toBe(200);
+		lease = await reserve();
+		expect((await save(lease, friends.slice(0, 104))).status).toBe(200);
+		lease = await reserve();
+		expect((await save(lease, [...friends.slice(0, 103), outsider.id])).status).toBe(400);
+		expect((await save(lease, friends.slice(0, 103))).status).toBe(200);
+		const replace = (contactId: string, friendIds: string[], baseRevision: number) => workerFetch(`/api/my/contacts/contact/${contactId}/friends`, {
+			method: 'PUT', headers, body: JSON.stringify({ baseRevision, friendIds })
+		});
+		expect((await replace(target.id, friends.slice(0, 102), 5)).status).toBe(200);
+		expect((await replace(outsider.id, [target.id], 6)).status).toBe(400);
+		expect((await workerFetch(`/api/my/contacts/contact/${target.id}/friends`, { method: 'POST', headers,
+			body: JSON.stringify({ baseRevision: 6, uniqueName: 'Rejected' }) })).status).toBe(400);
+		expect(await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contact_friends WHERE list_id = ?').bind(list.id).first()).toEqual({ count: 102 });
+		expect(await env.AUTH_DB.prepare('SELECT list_revision FROM contact_lists WHERE id = ?').bind(list.id).first()).toEqual({ list_revision: 6 });
+		expect(await env.AUTH_DB.prepare("SELECT id FROM contacts WHERE unique_name = 'Rejected' AND list_id = ?").bind(list.id).first()).toBeNull();
+	});
+
+	it('serializes competing friend additions at the cap and rolls back name-only friend failures', async () => {
+		const owner = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		const list = await initializeContactsList(env.AUTH_DB, ownerId);
+		const target = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Target', 0);
+		const first = await createNameOnlyContact(env.AUTH_DB, ownerId, 'First', 1);
+		const second = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Second', 2);
+		if (!target.id || !first.id || !second.id) throw new Error('Missing fixture');
+		const friendsJson = JSON.stringify(Array.from({ length: 99 }, (_, index) => `cap-${index}`));
+		await env.AUTH_DB.batch([
+			env.AUTH_DB.prepare(`INSERT INTO contacts (id, list_id, unique_name, normalized_unique_name, created_at, updated_at)
+				SELECT value, ?, value, value, 1, 1 FROM json_each(?)`).bind(list.id, friendsJson),
+			env.AUTH_DB.prepare(`INSERT INTO contact_friends (list_id, contact_low_id, contact_high_id)
+				SELECT ?, MIN(?, value), MAX(?, value) FROM json_each(?)`).bind(list.id, target.id, target.id, friendsJson)
+		]);
+		const firstLease = await acquireContactReservation(env.AUTH_DB, ownerId, first.id, 'first');
+		const secondLease = await acquireContactReservation(env.AUTH_DB, ownerId, second.id, 'second');
+		if (firstLease.status !== 'acquired' || secondLease.status !== 'acquired') throw new Error('Missing lease');
+		const results = await Promise.all([
+			updateContact(env.AUTH_DB, ownerId, first.id, { 'contact.unique-name': 'First' }, firstLease.revision, firstLease.leaseId, 'first', undefined, undefined, [target.id]),
+			updateContact(env.AUTH_DB, ownerId, second.id, { 'contact.unique-name': 'Second' }, secondLease.revision, secondLease.leaseId, 'second', undefined, undefined, [target.id])
+		]);
+		expect(results.map(result => result.status).sort()).toEqual(['invalid', 'updated']);
+		expect(await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contact_friends WHERE list_id = ? AND (contact_low_id = ? OR contact_high_id = ?)')
+			.bind(list.id, target.id, target.id).first()).toEqual({ count: 100 });
+		expect(await env.AUTH_DB.prepare('SELECT list_revision FROM contact_lists WHERE id = ?').bind(list.id).first()).toEqual({ list_revision: 4 });
+		expect((await createFriendContact(env.AUTH_DB, ownerId, target.id, 'Over limit', 4)).status).toBe('invalid');
+		expect(await env.AUTH_DB.prepare("SELECT id FROM contacts WHERE list_id = ? AND unique_name = 'Over limit'").bind(list.id).first()).toBeNull();
+		await env.AUTH_DB.prepare("CREATE TRIGGER reject_created_friend BEFORE INSERT ON contact_friends BEGIN SELECT RAISE(ABORT, 'test failure'); END").run();
+		await expect(createFriendContact(env.AUTH_DB, ownerId, 'cap-0', 'Rolled back', 4)).rejects.toThrow();
+		await env.AUTH_DB.prepare('DROP TRIGGER reject_created_friend').run();
+		expect(await env.AUTH_DB.prepare("SELECT id FROM contacts WHERE list_id = ? AND unique_name = 'Rolled back'").bind(list.id).first()).toBeNull();
+		expect(await env.AUTH_DB.prepare('SELECT list_revision FROM contact_lists WHERE id = ?').bind(list.id).first()).toEqual({ list_revision: 4 });
+	});
+
+	it('guards replacement friend limits against concurrent changes and rolls back failed replacements', async () => {
+		const owner = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		const list = await initializeContactsList(env.AUTH_DB, ownerId);
+		const target = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Target', 0);
+		const source = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Source', 1);
+		if (!target.id || !source.id) throw new Error('Missing fixture');
+		const friendsJson = JSON.stringify(Array.from({ length: 99 }, (_, index) => `race-${index}`));
+		await env.AUTH_DB.batch([
+			env.AUTH_DB.prepare(`INSERT INTO contacts (id, list_id, unique_name, normalized_unique_name, created_at, updated_at)
+				SELECT value, ?, value, value, 1, 1 FROM json_each(?)`).bind(list.id, friendsJson),
+			env.AUTH_DB.prepare(`INSERT INTO contact_friends (list_id, contact_low_id, contact_high_id)
+				SELECT ?, MIN(?, value), MAX(?, value) FROM json_each(?)`).bind(list.id, target.id, target.id, friendsJson)
+		]);
+		const racingDatabase = new Proxy(env.AUTH_DB, { get(database, property) {
+			if (property === 'batch') return async (statements: D1PreparedStatement[]) => {
+				expect((await createFriendContact(database, ownerId, target.id!, 'Racer', 2)).status).toBe('created');
+				return database.batch(statements);
+			};
+			const value = Reflect.get(database, property, database);
+			return typeof value === 'function' ? value.bind(database) : value;
+		} });
+		expect((await replaceContactFriends(racingDatabase, ownerId, source.id, [target.id], 2)).status).toBe('stale');
+		expect(await env.AUTH_DB.prepare('SELECT revision FROM contacts WHERE id = ?').bind(source.id).first()).toEqual({ revision: 0 });
+		expect(await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contact_friends WHERE list_id = ? AND (contact_low_id = ? OR contact_high_id = ?)')
+			.bind(list.id, target.id, target.id).first()).toEqual({ count: 100 });
+		await env.AUTH_DB.prepare("CREATE TRIGGER reject_replacement BEFORE INSERT ON contact_friends BEGIN SELECT RAISE(ABORT, 'test failure'); END").run();
+		await expect(replaceContactFriends(env.AUTH_DB, ownerId, source.id, ['race-0'], 3)).rejects.toThrow();
+		await env.AUTH_DB.prepare('DROP TRIGGER reject_replacement').run();
+		expect(await env.AUTH_DB.prepare('SELECT revision FROM contacts WHERE id = ?').bind(source.id).first()).toEqual({ revision: 0 });
+		expect(await env.AUTH_DB.prepare('SELECT list_revision FROM contact_lists WHERE id = ?').bind(list.id).first()).toEqual({ list_revision: 3 });
 	});
 
 	it('protects both contacts when a Friend link is edited', async () => {
@@ -1500,6 +1996,80 @@ describe('servewell worker', () => {
 		expect((await remove()).status).toBe(200);
 	});
 
+	it('guards Trash against a changed target even with the current list revision', async () => {
+		const owner = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		const list = await initializeContactsList(env.AUTH_DB, ownerId);
+		const contact = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Alice', 0);
+		if (!contact.id) throw new Error('Could not create fixture');
+		const headers = { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' };
+		const lease = await acquireContactReservation(env.AUTH_DB, ownerId, contact.id, 'old-tab');
+		if (lease.status !== 'acquired') throw new Error('Could not reserve contact');
+		await env.AUTH_DB.prepare('UPDATE contact_reservations SET lease_until = ? WHERE lease_id = ?').bind(Date.now() - 1, lease.leaseId).run();
+		await env.AUTH_DB.batch([
+			env.AUTH_DB.prepare('UPDATE contacts SET unique_name = ?, revision = revision + 1 WHERE id = ?').bind('Changed Alice', contact.id),
+			env.AUTH_DB.prepare('UPDATE contact_lists SET list_revision = list_revision + 1 WHERE id = ?').bind(list.id)
+		]);
+		const remove = (expectedContactRevision: unknown) => workerFetch(`/api/my/contacts/contact/${contact.id}`, {
+			method: 'DELETE', headers, body: JSON.stringify({ baseRevision: 2, expectedContactRevision })
+		});
+		const stale = await remove(lease.revision);
+		expect(stale.status).toBe(409);
+		expect(await stale.json()).toMatchObject({ error: { code: 'STALE_REVISION' } });
+		expect((await remove(null)).status).toBe(400);
+		expect(await env.AUTH_DB.prepare('SELECT unique_name, deleted_at FROM contacts WHERE id = ?').bind(contact.id).first()).toEqual({ unique_name: 'Changed Alice', deleted_at: null });
+		expect(await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contact_trash WHERE list_id = ?').bind(list.id).first()).toEqual({ count: 0 });
+	});
+
+	it('allows a guarded Trash retry after an unrelated list change only for the owner', async () => {
+		const owner = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		const other = await signInTestUser();
+		const otherId = await grantRole(other.cookie, 'ambassador');
+		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		await initializeContactsList(env.AUTH_DB, ownerId);
+		await initializeContactsList(env.AUTH_DB, otherId);
+		const alice = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Alice', 0);
+		await createNameOnlyContact(env.AUTH_DB, ownerId, 'Unrelated', 1);
+		if (!alice.id) throw new Error('Could not create fixture');
+		const remove = (cookie: string, baseRevision: number) => workerFetch(`/api/my/contacts/contact/${alice.id}`, {
+			method: 'DELETE', headers: { cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ baseRevision, expectedContactRevision: 0 })
+		});
+		expect((await remove(owner.cookie, 1)).status).toBe(409);
+		expect((await remove(other.cookie, 2)).status).toBe(404);
+		expect((await remove(owner.cookie, 2)).status).toBe(200);
+	});
+
+	it('guards the atomic Trash batch if the target changes after its lookup', async () => {
+		const owner = await signInTestUser();
+		const ownerId = await grantRole(owner.cookie, 'ambassador');
+		await env.AUTH_DB.batch(contactsMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+		const list = await initializeContactsList(env.AUTH_DB, ownerId);
+		const alice = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Alice', 0);
+		const bob = await createNameOnlyContact(env.AUTH_DB, ownerId, 'Bob', 1);
+		if (!alice.id || !bob.id) throw new Error('Could not create fixtures');
+		await env.AUTH_DB.batch([
+			env.AUTH_DB.prepare('INSERT INTO contact_groups (id, list_id, group_name, normalized_group_name, created_at, updated_at) VALUES (?, ?, ?, ?, 1, 1)').bind('race-group', list.id, 'Group', 'group'),
+			env.AUTH_DB.prepare('INSERT INTO contact_group_members (list_id, group_id, contact_id) VALUES (?, ?, ?)').bind(list.id, 'race-group', alice.id),
+			env.AUTH_DB.prepare('INSERT INTO contact_friends (list_id, contact_low_id, contact_high_id) VALUES (?, MIN(?, ?), MAX(?, ?))').bind(list.id, alice.id, bob.id, alice.id, bob.id)
+		]);
+		const database = new Proxy(env.AUTH_DB, { get(target, property) {
+			if (property === 'batch') return async (statements: D1PreparedStatement[]) => {
+				await target.prepare('UPDATE contacts SET revision = revision + 1 WHERE id = ?').bind(alice.id).run();
+				return target.batch(statements);
+			};
+			const value = Reflect.get(target, property, target);
+			return typeof value === 'function' ? value.bind(target) : value;
+		} });
+		expect(await trashContact(database, ownerId, alice.id, 2, 0)).toEqual({ status: 'stale' });
+		expect(await env.AUTH_DB.prepare('SELECT deleted_at, revision FROM contacts WHERE id = ?').bind(alice.id).first()).toEqual({ deleted_at: null, revision: 1 });
+		expect(await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contact_group_members WHERE contact_id = ?').bind(alice.id).first()).toEqual({ count: 1 });
+		expect(await env.AUTH_DB.prepare('SELECT COUNT(*) AS count FROM contact_friends WHERE list_id = ?').bind(list.id).first()).toEqual({ count: 1 });
+		expect(await env.AUTH_DB.prepare('SELECT list_revision FROM contact_lists WHERE id = ?').bind(list.id).first()).toEqual({ list_revision: 2 });
+	});
+
 	it('moves contacts to Trash, releases names, restores safely, and purges after one year', async () => {
 		const owner = await signInTestUser();
 		const ownerId = await grantRole(owner.cookie, 'ambassador');
@@ -2428,9 +2998,15 @@ describe('servewell worker', () => {
 		});
 		const first = await acquire(owner.cookie, 'tab-a');
 		expect(first.status).toBe(200);
-		const lease = await first.json() as { leaseId: string; leaseUntil: number };
+		const lease = await first.json() as { leaseId: string; leaseUntil: number; serverNow: number };
 		expect(lease.leaseId).toBeTruthy();
 		expect(lease.leaseUntil).toBeGreaterThan(Date.now());
+		expect(lease.leaseUntil - lease.serverNow).toBe(300000);
+		const legacyRetry = await acquire(owner.cookie, 'tab-a');
+		const retried = await legacyRetry.json() as typeof lease;
+		expect(retried.leaseId).toBe(lease.leaseId);
+		expect(retried.leaseUntil).toBe(lease.leaseUntil);
+		expect(retried.serverNow).toBeGreaterThanOrEqual(lease.serverNow);
 
 		const sameOwnerSecondTab = await acquire(owner.cookie, 'tab-b');
 		expect(sameOwnerSecondTab.status).toBe(409);
@@ -2441,6 +3017,7 @@ describe('servewell worker', () => {
 			body: JSON.stringify({ leaseId: lease.leaseId, tabId: 'tab-a' })
 		});
 		expect(heartbeat.status).toBe(200);
+		expect(await heartbeat.json()).toMatchObject({ leaseId: lease.leaseId, leaseUntil: expect.any(Number), serverNow: expect.any(Number) });
 
 		await env.AUTH_DB.prepare('UPDATE contact_reservations SET lease_until = ? WHERE tab_id = ?').bind(Date.now() - 1, 'tab-a').run();
 		const expired = await workerFetch(`/api/my/contacts/contact/${created.id}/reservation`, {
@@ -2458,5 +3035,17 @@ describe('servewell worker', () => {
 		expect((await acquire(other.cookie, 'tab-c')).status).toBe(404);
 		const contenders = await Promise.all([acquire(owner.cookie, 'tab-b'), acquire(owner.cookie, 'tab-c')]);
 		expect(contenders.map(response => response.status).sort()).toEqual([200, 409]);
+		const winnerIndex = contenders.findIndex(response => response.status === 200);
+		const winner = await contenders[winnerIndex].json() as { leaseId: string };
+		const staleRelease = await workerFetch(`/api/my/contacts/contact/${created.id}/reservation`, {
+			method: 'DELETE', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ leaseId: lease.leaseId, tabId: 'tab-a' })
+		});
+		expect(staleRelease.status).toBe(404);
+		const winnerHeartbeat = await workerFetch(`/api/my/contacts/contact/${created.id}/reservation`, {
+			method: 'PUT', headers: { cookie: owner.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ leaseId: winner.leaseId, tabId: winnerIndex === 0 ? 'tab-b' : 'tab-c' })
+		});
+		expect(winnerHeartbeat.status).toBe(200);
 	});
 });
