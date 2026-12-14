@@ -1,7 +1,6 @@
-# AGENTS.md
+# Contributing
 
 This file is the canonical project guidance for architecture, modularity, and safe change patterns.
-It is intended for both human contributors and AI coding agents.
 
 ## Core Principles
 

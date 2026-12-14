@@ -15,8 +15,8 @@ running wrangler deploy when there are no other changes to deploy
 
 wrangler/cloudflare may be respecting my .gitignore somehow
 moving .assetsignore to the root may cause it to have more priority
-    this was from Gemini
-    Claude says wrong, it should stay in public
+    (one suggestion)
+    Counterpoint: it should stay in public
 making .assetsignore truly empty may cause it to have more priority
     update: tried this; same deploy output; no more 404s
 
@@ -30,9 +30,9 @@ Yep it happened again Apr 18, and I'm not sure why.
     I deployed with pre-deploy for shell app css change, 
     did not deploy to r2 though it wants it due to shell app css change
     checked and the early results were good (Matthew 5 took a few moments, but eventually it showed up)
-    Claude says there were other deploys in there (though I don't recall)
+    Possibly there were other deploys in there (though I don't recall)
     Later, I got 404s. 
-    Claude wants to try ensuring that public/.assetsignore always has a '\n'
+    Idea: ensure that public/.assetsignore always has a '\n'
         so it doesn't get treated as non-existent
     I want to try a monitoring process to alert as soon as it happens.
 
@@ -51,7 +51,7 @@ cloudflare could be caching the rule to not serve the chapter pages it has,
     causing the logs to say 'Read 1284' and '1210 already uploaded' but then not serve those files
 the cache can perhaps be cleared in the cloudflare dashboard or 
     by arbitrarily introducing a throw-away file into public/-/
-    Claude: in the Cloudflare dashboard you can purge cache for servewell.net/-/* 
+    Tip: in the Cloudflare dashboard you can purge cache for servewell.net/-/* 
     by going to Caching → Cache Rules → Purge Cache.
     Update: I did something like this, but it didn't solve it.
 
@@ -301,7 +301,7 @@ And I entered servewell.net
 
 It said purge successfully received, should be effective within 5 seconds
 
-Claude said:
+Note on purging everything:
 clears all cached responses for servewell.net. If any edge nodes had cached 404 responses from a previous bad deploy, they're gone now.
 
 Restart the monitor and watch from here. The key test is the ~1-hour mark:
@@ -310,7 +310,7 @@ Restart the monitor and watch from here. The key test is the ~1-hour mark:
 404s return after ~1 hour → confirms the asset blob TTL theory, and the timestamp-stamp fix in pre-deploy.mjs is the right next step
 
 
-Okay so I let Claude add timestamps to pre-deploy.mjs
+Okay so I added timestamps to pre-deploy.mjs
 
 
 Ready to deploy now? (y/n): y
@@ -456,7 +456,7 @@ Apr 26 around 8:05pm did full pre-deploy including recreating and uploading chap
 By morning Apr 27 it was down again.
 For more details on Apr 27 and Apr 28, see much farther down.
 
-What I said to cloudflare AI:
+What I asked Cloudflare support:
 I have been having tons of 404 issues with my assets. 
 For example...
 Apr 25 I deployed my assets (e.g., https://servewell.net/-/Job/1) and it stayed up much of the day (lasted 6-8 hrs) and then started 404

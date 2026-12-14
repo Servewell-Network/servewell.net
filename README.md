@@ -10,7 +10,7 @@ Most product details now live on the website itself:
 
 ## Project Guidance
 
-- For architecture/modularity principles and coding guardrails, see [AGENTS.md](AGENTS.md).
+- For architecture/modularity principles and coding guardrails, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Local Development
 
