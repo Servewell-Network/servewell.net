@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.1.20](https://github.com/Servewell-Network/servewell.net/compare/v0.1.19...v0.1.20) (2026-12-14)
+
+
+### Features
+
+* add contact export and reservation-backed editing ([d1fdcc5](https://github.com/Servewell-Network/servewell.net/commit/d1fdcc5c5c83328f2bbb82e47967c4c732576148))
+* implement private Contacts MVP ([d1e3e2a](https://github.com/Servewell-Network/servewell.net/commit/d1e3e2abf0bfa41a6b0d7a6ce3d97a8def27dc7f))
+
 ## [0.1.19](https://github.com/Servewell-Network/servewell.net/compare/v0.1.18...v0.1.19) (2026-11-15)
 
 
