@@ -18,11 +18,13 @@ form button { justify-self: start; }
 </style>`;
 
 export function privateIndexPage(showContacts: boolean, showTrash = false, isAmbassador = showContacts, displayName = 'My', ownerId = ''): string {
-  const links = [showContacts ? '<li><a href="/my/contacts/">Contacts</a></li>' : '', showTrash ? '<li><a href="/my/contacts/trash/">Contacts Trash</a></li>' : '', showTrash ? '<li><a id="contacts-export" href="/api/my/contacts/export.csv" download>Export Contacts CSV</a></li>' : '', '<li><a href="/my/contacts/preview/">Preview sample Contacts</a></li>'].join('');
+  const links = [showContacts ? '<li><a href="/my/contacts/">Contacts</a></li>' : '', showTrash ? '<li><a href="/my/contacts/trash/">Contacts Trash</a></li>' : '', showTrash ? '<li><a id="contacts-export" href="/api/my/contacts/export.csv" download>Export Contacts CSV</a></li>' : ''].join('');
   const safeDisplayName = escapeText(displayName.split('|')[0].trim() || 'My');
   return `<!doctype html><html lang="en"><head>${privateHead}<title>${safeDisplayName} | ServeWell.Net</title>
 <style>
-.notice { border-left: 4px solid #d98419; padding: .7rem .9rem; margin: .75rem 0; background: #fff8eb; }
+.notice { border-left: 4px solid #d98419; padding: .7rem .9rem; margin: .75rem 0; background: #fff8eb; color: #24292f; }
+:root[data-theme="dark"] .notice { background: #3a2a12; color: #f3e7d3; }
+:root[data-theme="dark"] .notice button { background: transparent; color: inherit; border-color: #a07a45; }
 .notice-head { display: flex; justify-content: space-between; gap: .75rem; align-items: start; }
 .notice button { padding: .1rem .45rem; }
 #account-notifications:empty { display: none; }
@@ -124,33 +126,39 @@ function identityShieldScript(): string {
     if (confirmed) onIdentityChanged();
     shieldStatus.textContent = message || 'Account verification is unavailable. Your private information is hidden for privacy; unsaved changes remain in this tab.';
   }
-  async function checkAccount() {
+  // This page was server-rendered for the verified owner, so the shell's page-load check ('initial') need not hide it.
+  let skippedInitialPending = false;
+  function deny(message, confirmed) {
+    if (quarantined) {
+      if (confirmed) onIdentityChanged();
+      shieldStatus.textContent = message;
+    } else quarantine(message, confirmed);
+  }
+  async function checkAccount(silent = false) {
     if (!expectedOwner) return;
-    quarantine('Checking your account. Your private information is hidden for privacy; unsaved changes remain in this tab.');
+    if (!silent || quarantined) quarantine('Checking your account. Your private information is hidden for privacy; unsaved changes remain in this tab.');
     const version = identityVersion;
     try {
       const response = await window.fetch('/api/auth/me', { cache: 'no-store', signal: AbortSignal.timeout(8000), headers: { Accept: 'application/json' } });
       const auth = response.ok ? await response.json() : null;
       if (version !== identityVersion) return;
       if (response.status === 401 || response.status === 403 || (response.ok && auth?.authenticated === false)) {
-        onIdentityChanged();
-        shieldStatus.textContent = 'You are signed out. Your information is hidden for privacy. Sign in to the original account and retry to recover unsaved changes in this tab.';
+        deny('You are signed out. Your information is hidden for privacy. Sign in to the original account and retry to recover unsaved changes in this tab.', true);
       } else if (response.ok && auth?.authenticated === true && typeof auth.userId === 'string') {
         if (auth.userId !== expectedOwner) {
-          onIdentityChanged();
-          shieldStatus.textContent = 'A different account is signed in. Your private information is hidden for privacy. Sign in to the original account and retry to recover unsaved changes in this tab.';
+          deny('A different account is signed in. Your private information is hidden for privacy. Sign in to the original account and retry to recover unsaved changes in this tab.', true);
         } else {
           if (boundListId) {
             const access = await window.fetch('/api/my/contacts/revision', { cache: 'no-store', signal: AbortSignal.timeout(8000), headers: { Accept: 'application/json', 'X-Contacts-Owner': expectedOwner, 'X-Contacts-List': boundListId } });
             const revision = access.ok ? await access.json() : null;
             if (version !== identityVersion) return;
             if ([401, 403, 404, 409].includes(access.status) || (access.ok && revision?.id !== boundListId)) {
-              onIdentityChanged();
-              shieldStatus.textContent = 'Contacts access has changed. Your information is hidden for privacy; unsaved changes remain in this tab. Restore access and retry.';
+              deny('Contacts access has changed. Your information is hidden for privacy; unsaved changes remain in this tab. Restore access and retry.', true);
               return;
             }
             if (!access.ok) throw new Error('Contacts access unavailable');
           }
+          if (!quarantined) return true;
           if (safeNavigation) {
             shieldStatus.remove();
             retryIdentity.remove();
@@ -165,19 +173,26 @@ function identityShieldScript(): string {
         }
       } else throw new Error('Identity unavailable');
     } catch {
-      if (version === identityVersion) shieldStatus.textContent = 'Account verification is unavailable. Your private information is hidden for privacy; unsaved changes remain in this tab. Retry when connected.';
+      if (version === identityVersion) deny('Account verification is unavailable. Your private information is hidden for privacy; unsaved changes remain in this tab. Retry when connected.', false);
     }
   }
   window.addEventListener('servewell-auth-changed', event => {
     if (!expectedOwner || event.detail?.source === 'contacts-shield') return;
+    if (event.detail?.status === 'pending' && event.detail.initial === true && !quarantined) { skippedInitialPending = true; return; }
+    const announce = skippedInitialPending;
+    skippedInitialPending = false;
     if (event.detail?.status === 'pending' || event.detail?.status === 'unavailable') quarantine();
     else if (event.detail?.authenticated === false || (event.detail?.authenticated === true && event.detail.userId !== expectedOwner)) {
       quarantine('Your session or account has changed. Your private information is hidden for privacy. Sign in to the original account and retry to recover unsaved changes in this tab.', true);
     }
     else if (quarantined && event.detail?.authenticated === true && event.detail.userId === expectedOwner) void checkAccount();
+    else if (announce && !quarantined && event.detail?.authenticated === true && event.detail.userId === expectedOwner) {
+      window.dispatchEvent(new CustomEvent('servewell-auth-changed', { detail: { authenticated: true, userId: expectedOwner, roles: Array.isArray(event.detail.roles) ? event.detail.roles : [], source: 'contacts-shield' } }));
+      if (typeof onVerified === 'function') onVerified();
+    }
   });
-  window.addEventListener('focus', checkAccount);
-  window.addEventListener('online', checkAccount);
+  window.addEventListener('focus', () => void checkAccount());
+  window.addEventListener('online', () => void checkAccount());
   window.addEventListener('pagehide', () => { if (expectedOwner) quarantine(); });
   document.addEventListener('visibilitychange', () => {
     if (document.hidden) { if (expectedOwner) quarantine(); }
@@ -203,10 +218,10 @@ function contactsExportScript(loadList = false): string {
       }` : ''}
       if (!expectedOwner || !boundListId) throw new Error('Contacts are not ready to export.');
       const response = await fetch('/api/my/contacts/export.csv', { cache: 'no-store' });
-      if (!response.ok || !response.headers.get('Content-Type')?.toLowerCase().startsWith('text/csv')) throw new Error('Could not export Contacts (' + response.status + ').');
+      if (!response.ok || !response.headers.get('Content-Type')?.toLowerCase().startsWith('text/csv')) throw new Error('Could not export Contacts (error code ' + response.status + ').');
       const blob = await response.blob();
       if (quarantined) return;
-      if (!await checkAccount() || quarantined) return;
+      if (!await checkAccount(true) || quarantined) return;
       const objectUrl = URL.createObjectURL(blob);
       const download = document.createElement('a');
       download.href = objectUrl; download.download = 'contacts.csv';
@@ -376,6 +391,7 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
     else void loadSnapshot().catch(error => setStatus(error.message || 'Could not load Contacts.'));
   };
   const onIdentityChanged = () => activeEditor?.release();
+  const onVerified = () => { if (snapshot) window.dispatchEvent(new CustomEvent('servewell-contacts-snapshot', { detail: { snapshot, notes: popoverNotes, ownerId: expectedOwner } })); };
   ${isSample ? 'let identityVersion = 0; const quarantine = () => {};' : identityShieldScript()}
   const fetch = async (...args) => {
     if (sampleMode) throw new Error('Sample data cannot be saved.');
@@ -467,7 +483,7 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
   async function readContacts(url) {
     return bounded(async signal => {
       const response = await fetch(url, { headers: { Accept: 'application/json' }, cache: 'no-store', signal });
-      if (!response.ok) throw new Error('Could not refresh Contacts (' + response.status + ').');
+      if (!response.ok) throw new Error('Could not refresh Contacts (error code ' + response.status + ').');
       return response.json();
     });
   }
@@ -534,7 +550,7 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
     let response = await fetch('/api/my/contacts', { headers: { Accept: 'application/json' } });
     if (response.status === 404 && canEdit) {
       const initialized = await fetch('/api/my/contacts', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: '{}' });
-      if (!initialized.ok) throw new Error('Could not initialize Contacts (' + initialized.status + ').');
+      if (!initialized.ok) throw new Error('Could not initialize Contacts (error code ' + initialized.status + ').');
       response = await fetch('/api/my/contacts', { headers: { Accept: 'application/json' } });
     }
     if (!response.ok) throw new Error(response.status === 404 ? 'Contacts are not available for this account.' : 'Could not load Contacts (error code ' + response.status + ').');
@@ -1465,7 +1481,7 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
               if (result.error?.code === 'LEASE_EXPIRED') lostLease('Reservation lost. Your draft is still here.');
               const fieldErrors = Object.values(result.fieldErrors || {}).filter(value => typeof value === 'string');
               if (response.status === 413) throw new Error('Changes exceed the 4 MiB request limit. Save fewer note changes at a time; your draft is still here.');
-              throw new Error(fieldErrors.join(' ') || result.error?.message || 'Could not save contact (' + response.status + ').');
+              throw new Error(fieldErrors.join(' ') || result.error?.message || 'Could not save contact (error code ' + response.status + ').');
             }
             if (!response.ok) throw new Error('Save outcome unavailable.');
             await response.json();
@@ -1651,6 +1667,7 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
       if (value) fields[fieldId] = value;
     }
     if (birthdate) fields['contact.birthdate'] = birthdate;
+    if (!snapshot) { message.textContent = 'Contacts have not finished loading. Reload the page and try again.'; submit.disabled = false; return; }
     try {
       const response = await fetch('/api/my/contacts/contact', {
         method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
@@ -1687,6 +1704,7 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
     validPreview = false;
     importResults.replaceChildren();
     try {
+      if (!snapshot) throw new Error('Contacts have not finished loading. Reload the page and try again.');
       const response = await fetch('/api/my/contacts/import', {
         method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({ baseRevision: snapshot.listRevision, csv: importSource.value, confirm: false })
@@ -1718,6 +1736,7 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
     if (!validPreview) return;
     confirmButton.disabled = true;
     try {
+      if (!snapshot) throw new Error('Contacts have not finished loading. Reload the page and try again.');
       const response = await fetch('/api/my/contacts/import', {
         method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({ baseRevision: snapshot.listRevision, csv: importSource.value, confirm: true })
@@ -1858,11 +1877,11 @@ main { max-width: 70rem; }
         status.textContent = '0 contacts in Trash';
         return { contacts: [] };
       }
-      if (!revision.ok) throw new Error('Could not load Trash (' + revision.status + ').');
+      if (!revision.ok) throw new Error('Could not load Trash (error code ' + revision.status + ').');
       bindList((await revision.json()).id);
     }
     const response = await fetch('/api/my/contacts/trash');
-    if (!response.ok) throw new Error('Could not load Trash (' + response.status + ').');
+    if (!response.ok) throw new Error('Could not load Trash (error code ' + response.status + ').');
     const data = await response.json();
     list.replaceChildren();
     empty.hidden = data.contacts.length !== 0;
@@ -1944,7 +1963,7 @@ ${canEdit ? `<form id="group-create-form" style="display: contents">
   let snapshot;
   async function load() {
     const response = await fetch('/api/my/contacts');
-    if (!response.ok) throw new Error('Could not load groups (' + response.status + ').');
+    if (!response.ok) throw new Error('Could not load groups (error code ' + response.status + ').');
     snapshot = await response.json();
     bindList(snapshot.id);
     render();

@@ -19,8 +19,19 @@ describe('Moderator Page', () => {
     const scripts = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(match => match[1]);
     expect(scripts).toHaveLength(1);
     expect(() => new Function(scripts[0])).not.toThrow();
-    expect(scripts[0]).toContain("section.hidden = !data.authenticated");
+    expect(html).toMatch(/<section id="invitation-section" hidden>/);
+    expect(html).toMatch(/<section id="ambassador-requests-section" hidden>/);
+    expect(scripts[0]).toContain('section.hidden = !isModerator');
+    expect(scripts[0]).toContain('requestsSection.hidden = !isModerator');
     expect(scripts[0]).toContain("data.roles.includes('moderator')");
+  });
+
+  it('lists pending Ambassador access requests with grant and decline actions', () => {
+    expect(html).toContain('<h2>Ambassador access requests</h2>');
+    expect(html).toContain("'/api/moderation/ambassador-requests'");
+    expect(html).toContain("['grant', 'Grant Ambassador access']");
+    expect(html).toContain("['decline', 'Decline']");
+    expect(html).not.toContain('innerHTML');
   });
 
   it('keeps the legacy route as a redirect to the renamed Moderator Page', () => {

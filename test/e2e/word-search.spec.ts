@@ -76,6 +76,32 @@ for (const authChange of [
   await expect(page.locator('#ws-search-results')).toContainText('Confidential orchid');
 });
 
+test('a freshly loaded Contacts page stays visible during the shell\'s initial account check', async ({ page }) => {
+  const bundle = await build({ entryPoints: ['src/phasingScripts/phase2To3/browserEntry.ts'], bundle: true, platform: 'browser', format: 'iife', target: 'es2020', write: false });
+  const snapshot = { id: 'list-a', listRevision: 1, contacts: [{ id: 'alice', uniqueName: 'Alice', revision: 0, groupIds: [], friendIds: [] }], groups: [] };
+  let releaseAuth!: () => void;
+  const authGate = new Promise<void>(resolve => { releaseAuth = resolve; });
+  await page.route('**/js/servewell-app-shell.js', route => route.fulfill({ contentType: 'text/javascript', body: bundle.outputFiles[0].text }));
+  await page.route('**/my/contacts/', route => route.fulfill({ contentType: 'text/html', body: privateContactsPage(true, undefined, true, true, undefined, false, 'owner-a') }));
+  await page.route('**/api/auth/me', async route => { await authGate; await route.fulfill({ json: { authenticated: true, userId: 'owner-a', roles: ['ambassador'] } }); });
+  await page.route('**/api/my/contacts**', route => {
+    const path = new URL(route.request().url()).pathname;
+    if (path.endsWith('/revision')) return route.fulfill({ json: { id: 'list-a', listRevision: 1 } });
+    if (path.endsWith('/notes')) return route.fulfill({ json: { byTarget: { alice: [{ id: 'note', body: 'Confidential orchid medical details', isPrivate: true, createdAt: 1, updatedAt: 1 }] } } });
+    return route.fulfill({ json: snapshot });
+  });
+  await page.goto('/my/contacts/');
+  await expect(page.getByRole('button', { name: 'Alice', exact: true })).toBeVisible();
+  await expect(page.locator('main')).not.toContainText('Checking your account');
+  releaseAuth();
+  await expect(page.locator('[data-auth-button]').first()).toHaveAttribute('aria-label', 'Sign out');
+  await expect(page.locator('main')).not.toContainText('hidden for privacy');
+  await page.getByRole('button', { name: 'Alice', exact: true }).click();
+  await openAndSearch(page, 'orchid');
+  await page.locator('input[name="ws-search-scope"][value="this-page"]').check();
+  await expect(page.locator('#ws-search-results')).toContainText('Confidential orchid');
+});
+
 test('this-page search on a non-Contacts page survives auth changes', async ({ page }) => {
   const bundle = await build({ entryPoints: ['src/phasingScripts/phase2To3/browserEntry.ts'], bundle: true, platform: 'browser', format: 'iife', target: 'es2020', write: false });
   await page.route('**/js/servewell-app-shell.js', route => route.fulfill({ contentType: 'text/javascript', body: bundle.outputFiles[0].text }));

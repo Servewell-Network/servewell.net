@@ -894,12 +894,13 @@ body.app-panel-open #app-shell-root .app-overlay {
     let authState = { authenticated: false };
     let authStatus = "pending";
     let authRevision = 0;
+    let authCheckInitial = false;
     let moderatorModeEnabled = false;
     let moderationQueueCount = 0;
     let accountNotificationCount = 0;
     function dispatchAuthState() {
       window.dispatchEvent(new CustomEvent("servewell-auth-changed", {
-        detail: authStatus === "confirmed" ? { ...authState, status: authStatus } : { authenticated: false, status: authStatus }
+        detail: authStatus === "confirmed" ? { ...authState, status: authStatus } : { authenticated: false, status: authStatus, ...authStatus === "pending" && authCheckInitial ? { initial: true } : {} }
       }));
     }
     function hasModeratorRole() {
@@ -987,8 +988,9 @@ body.app-panel-open #app-shell-root .app-overlay {
       syncModerationUi();
       void refreshNotificationBadge();
     }
-    async function refreshAuthState() {
+    async function refreshAuthState(initial = false) {
       const revision = ++authRevision;
+      authCheckInitial = initial;
       authStatus = "pending";
       syncAuthUi();
       try {
@@ -1223,12 +1225,12 @@ body.app-panel-open #app-shell-root .app-overlay {
     window.addEventListener("servewell-open-suggestion-form", () => {
       openSuggestionForm();
     });
-    void refreshAuthState();
+    void refreshAuthState(true);
     window.addEventListener("focus", () => {
       void refreshAuthState();
     });
-    window.addEventListener("pageshow", () => {
-      void refreshAuthState();
+    window.addEventListener("pageshow", (event) => {
+      void refreshAuthState(!event.persisted);
     });
     document.addEventListener("visibilitychange", () => {
       if (document.visibilityState === "visible") {

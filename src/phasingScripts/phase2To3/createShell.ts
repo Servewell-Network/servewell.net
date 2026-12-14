@@ -895,13 +895,17 @@ body.app-panel-open #app-shell-root .app-overlay {
   let authState: AuthState = { authenticated: false };
   let authStatus: 'confirmed' | 'pending' | 'unavailable' = 'pending';
   let authRevision = 0;
+  // True while the page-load auth check runs; the server already authorized private pages it rendered.
+  let authCheckInitial = false;
   let moderatorModeEnabled = false;
   let moderationQueueCount = 0;
   let accountNotificationCount = 0;
 
   function dispatchAuthState() {
     window.dispatchEvent(new CustomEvent('servewell-auth-changed', {
-      detail: authStatus === 'confirmed' ? { ...authState, status: authStatus } : { authenticated: false, status: authStatus }
+      detail: authStatus === 'confirmed'
+        ? { ...authState, status: authStatus }
+        : { authenticated: false, status: authStatus, ...(authStatus === 'pending' && authCheckInitial ? { initial: true } : {}) }
     }));
   }
 
@@ -1009,8 +1013,9 @@ body.app-panel-open #app-shell-root .app-overlay {
     void refreshNotificationBadge();
   }
 
-  async function refreshAuthState() {
+  async function refreshAuthState(initial = false) {
     const revision = ++authRevision;
+    authCheckInitial = initial;
     authStatus = 'pending';
     syncAuthUi();
     try {
@@ -1272,14 +1277,14 @@ body.app-panel-open #app-shell-root .app-overlay {
     openSuggestionForm();
   });
 
-  void refreshAuthState();
+  void refreshAuthState(true);
 
   window.addEventListener('focus', () => {
     void refreshAuthState();
   });
 
-  window.addEventListener('pageshow', () => {
-    void refreshAuthState();
+  window.addEventListener('pageshow', (event) => {
+    void refreshAuthState(!event.persisted);
   });
 
   document.addEventListener('visibilitychange', () => {

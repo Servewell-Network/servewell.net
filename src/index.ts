@@ -342,6 +342,13 @@ export default {
 		if (url.pathname === '/api/moderation/ambassador-invitations' && method === 'POST') {
 			return handleAmbassadorInvitation(request, env as AuthDbEnv, url);
 		}
+		if (url.pathname === '/api/moderation/ambassador-requests' && method === 'GET') {
+			return handleListAmbassadorRequests(request, env as AuthDbEnv);
+		}
+		const ambassadorRequestMatch = /^\/api\/moderation\/ambassador-requests\/([^/]+)$/.exec(url.pathname);
+		if (ambassadorRequestMatch && method === 'POST') {
+			return handleDecideAmbassadorRequest(request, env as AuthDbEnv, url, ambassadorRequestMatch[1]);
+		}
 		if (url.pathname === '/api/auth/logout' && method === 'POST') {
 			return handleLogout(request, env as AuthDbEnv);
 		}
@@ -536,7 +543,8 @@ async function handleAmbassadorInvitation(request: Request, env: AuthDbEnv, url:
 	await db.prepare(`INSERT INTO auth_magic_links (id, email, token_hash, created_at, expires_at, requested_ip, requested_user_agent)
 		VALUES (?, ?, ?, ?, ?, ?, ?)`)
 		.bind(magicLinkId, email, tokenHash, now, expiresAt, getClientIp(request), request.headers.get('user-agent') || null).run();
-	if (body.grantAmbassador === true) {
+	const existingUser = await db.prepare('SELECT id FROM auth_users WHERE email = ? LIMIT 1').bind(email).first<{ id: string }>();
+	if (body.grantAmbassador === true && !existingUser) {
 		await db.prepare('INSERT INTO auth_magic_link_role_grants (magic_link_id, role, requested_by_user_id, created_at) VALUES (?, ?, ?, ?)')
 			.bind(magicLinkId, 'ambassador', moderator.user.id, now).run();
 	}
@@ -545,14 +553,79 @@ async function handleAmbassadorInvitation(request: Request, env: AuthDbEnv, url:
 	const emailResult = await sendMagicLinkEmail(request, env, email, magicUrl.toString(), {
 		subject: 'You are invited to ServeWell.Net',
 		intro: body.grantAmbassador === true
-			? 'A moderator invited you to ServeWell.Net and granted early access to the Contacts feature after you sign in.'
+			? (existingUser
+				? 'A moderator granted your ServeWell.Net account early access to the Contacts feature. If you are already signed in, open your Account page; otherwise use this link to sign in.'
+				: 'A moderator invited you to ServeWell.Net and granted early access to the Contacts feature after you sign in.')
 			: 'A moderator invited you to sign in to ServeWell.Net.'
 	});
 	if (!emailResult.ok) {
 		await db.prepare('DELETE FROM auth_magic_links WHERE id = ?').bind(magicLinkId).run();
 		return jsonResponse({ error: { code: 'UNAVAILABLE', message: emailResult.error } }, 503, headers);
 	}
+	if (body.grantAmbassador === true && existingUser) {
+		await grantUserRole(db, existingUser.id, 'ambassador', now);
+		await db.prepare(`UPDATE ambassador_access_requests SET status = 'granted' WHERE user_id = ? AND status = 'sent'`).bind(existingUser.id).run();
+	}
 	return jsonResponse({ success: true, message: 'Invitation sent.' , ...(emailResult.devLink ? { dev_magic_link: emailResult.devLink } : {}) }, 200, headers);
+}
+
+async function grantUserRole(db: D1Database, userId: string, role: string, now: number): Promise<boolean> {
+	const inserted = await db.prepare('INSERT OR IGNORE INTO auth_user_roles (user_id, role, created_at) VALUES (?, ?, ?) RETURNING role')
+		.bind(userId, role, now).first();
+	if (inserted && role === 'ambassador') {
+		await db.prepare(`INSERT INTO auth_notifications (id, user_id, notification_type, message, created_at)
+			VALUES (?, ?, 'ambassador-early-access', ?, ?)`)
+			.bind(crypto.randomUUID(), userId, 'Congratulations on receiving early access to Contacts.', now).run();
+	}
+	return Boolean(inserted);
+}
+
+async function handleListAmbassadorRequests(request: Request, env: AuthDbEnv): Promise<Response> {
+	const headers = { 'Cache-Control': 'private, no-store' };
+	if (!env.AUTH_DB) return jsonResponse({ error: { code: 'UNAVAILABLE', message: 'Service unavailable' } }, 503, headers);
+	const moderator = await requireModeratorAuth(request, env);
+	if (!moderator) {
+		const user = await requireAuthUser(request, env);
+		return jsonResponse({ error: { code: user ? 'FORBIDDEN' : 'UNAUTHENTICATED', message: user ? 'Moderator access required' : 'Sign-in required' } }, user ? 403 : 401, headers);
+	}
+	const rows = await env.AUTH_DB.prepare(`SELECT requests.id, users.email, requests.created_at AS createdAt
+		FROM ambassador_access_requests AS requests JOIN auth_users AS users ON users.id = requests.user_id
+		WHERE requests.status = 'sent'
+			AND NOT EXISTS (SELECT 1 FROM auth_user_roles AS roles WHERE roles.user_id = requests.user_id AND roles.role = 'ambassador')
+		ORDER BY requests.created_at ASC, requests.id`).all<{ id: string; email: string; createdAt: number }>();
+	return jsonResponse({ requests: rows.results, count: rows.results.length }, 200, headers);
+}
+
+async function handleDecideAmbassadorRequest(request: Request, env: AuthDbEnv, url: URL, encodedRequestId: string): Promise<Response> {
+	const headers = { 'Cache-Control': 'private, no-store' };
+	const db = env.AUTH_DB;
+	if (!db) return jsonResponse({ error: { code: 'UNAVAILABLE', message: 'Service unavailable' } }, 503, headers);
+	const moderator = await requireModeratorAuth(request, env);
+	if (!moderator) {
+		const user = await requireAuthUser(request, env);
+		return jsonResponse({ error: { code: user ? 'FORBIDDEN' : 'UNAUTHENTICATED', message: user ? 'Moderator access required' : 'Sign-in required' } }, user ? 403 : 401, headers);
+	}
+	const origin = request.headers.get('Origin');
+	if (!origin || origin !== url.origin) return jsonResponse({ error: { code: 'FORBIDDEN', message: 'Request origin not allowed' } }, 403, headers);
+	if (request.headers.get('Content-Type')?.split(';', 1)[0].trim().toLowerCase() !== 'application/json') {
+		return jsonResponse({ error: { code: 'INVALID_REQUEST', message: 'Expected a JSON object' } }, 400, headers);
+	}
+	const body = await parseBody(request);
+	if (body.action !== 'grant' && body.action !== 'decline') {
+		return jsonResponse({ error: { code: 'INVALID_REQUEST', message: 'Action must be grant or decline' } }, 400, headers);
+	}
+	let requestId: string;
+	try { requestId = decodeURIComponent(encodedRequestId); }
+	catch { return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, headers); }
+	const status = body.action === 'grant' ? 'granted' : 'declined';
+	const decided = await db.prepare(`UPDATE ambassador_access_requests SET status = ? WHERE id = ? AND status = 'sent' RETURNING user_id AS userId`)
+		.bind(status, requestId).first<{ userId: string }>();
+	if (!decided) return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Request not found or already handled' } }, 404, headers);
+	if (body.action === 'grant') {
+		await grantUserRole(db, decided.userId, 'ambassador', Date.now());
+		await db.prepare(`UPDATE ambassador_access_requests SET status = 'granted' WHERE user_id = ? AND status = 'sent'`).bind(decided.userId).run();
+	}
+	return jsonResponse({ success: true, status }, 200, headers);
 }
 
 async function handleGetMyNotifications(request: Request, env: AuthDbEnv, user: AuthUser): Promise<Response> {
@@ -730,19 +803,7 @@ async function handleConsumeMagicLink(request: Request, env: AuthDbEnv, url: URL
 	}
 	const invitationGrant = await db.prepare('SELECT role FROM auth_magic_link_role_grants WHERE magic_link_id = ?')
 		.bind(tokenRow.id).first<{ role: string }>();
-	if (invitationGrant) {
-		const existingRole = await db.prepare('SELECT role FROM auth_user_roles WHERE user_id = ? AND role = ?')
-			.bind(user.id, invitationGrant.role).first();
-		if (!existingRole) {
-			await db.prepare('INSERT OR IGNORE INTO auth_user_roles (user_id, role, created_at) VALUES (?, ?, ?)')
-				.bind(user.id, invitationGrant.role, now).run();
-			if (invitationGrant.role === 'ambassador') {
-				await db.prepare(`INSERT INTO auth_notifications (id, user_id, notification_type, message, created_at)
-					VALUES (?, ?, 'ambassador-early-access', ?, ?)`)
-					.bind(crypto.randomUUID(), user.id, 'Congratulations on receiving early access to Contacts.', now).run();
-			}
-		}
-	}
+	if (invitationGrant) await grantUserRole(db, user.id, invitationGrant.role, now);
 
 	const sessionToken = randomToken(32);
 	const sessionHash = await sha256Base64Url(sessionToken);

@@ -19,12 +19,25 @@ describe('Contacts private pages', () => {
 		expect(nonAmbassador).toContain('Ask for the Ambassador role');
 		expect(nonAmbassador).toContain('id="account-notifications"');
 		expect(nonAmbassador).toContain('No notifications.');
-		expect(nonAmbassador).toContain('href="/my/contacts/preview/"');
+		expect(nonAmbassador).not.toContain('/my/contacts/preview/');
+		expect(ambassador).not.toContain('/my/contacts/preview/');
+		expect(nonAmbassador).toContain(':root[data-theme="dark"] .notice {');
 		expect(nonAmbassador).toContain('/api/my/ambassador-requests');
 		expect(ambassador).not.toContain('id="request-ambassador"');
 		const scripts = parseInlineScripts(nonAmbassador);
 		expect(scripts).toHaveLength(1);
 		for (const script of scripts) expect(() => new Function(script)).not.toThrow();
+	});
+
+	it('reports status codes as error codes, guards actions before load, and skips the initial auth pending shield', () => {
+		const html = privateContactsPage(true, { byTarget: {} }, true, true, undefined, false, 'owner-1');
+		expect(html).toContain("'Could not initialize Contacts (error code ' + initialized.status + ').'");
+		expect(html).not.toMatch(/\(' \+ \w+\.status \+ '\)/);
+		expect(html).toContain("if (!snapshot) throw new Error('Contacts have not finished loading. Reload the page and try again.');");
+		expect(html).toContain("if (event.detail?.status === 'pending' && event.detail.initial === true && !quarantined) { skippedInitialPending = true; return; }");
+		expect(html).toContain("window.addEventListener('focus', () => void checkAccount());");
+		expect(html).toContain("if (typeof onVerified === 'function') onVerified();");
+		for (const script of parseInlineScripts(html)) expect(() => new Function(script)).not.toThrow();
 	});
 
 	it('renders Contacts with the Account link beneath the main heading and popover-based contact detail', () => {

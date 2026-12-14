@@ -2172,6 +2172,63 @@ describe('servewell worker', () => {
 		expect((await me.json() as { roles: string[] }).roles).not.toContain('ambassador');
 	});
 
+	it('shows pending Ambassador requests to moderators and lets them grant or decline', async () => {
+		const moderator = await signInTestUser();
+		await grantRole(moderator.cookie, 'moderator');
+		const applicant = await signInTestUser();
+		const other = await signInTestUser();
+		for (const person of [applicant, other]) {
+			const sent = await workerFetch('/api/my/ambassador-requests', {
+				method: 'POST', headers: { cookie: person.cookie, origin: 'http://localhost', 'content-type': 'application/json' }, body: '{}'
+			});
+			expect(sent.status).toBe(200);
+		}
+		expect((await workerFetch('/api/moderation/ambassador-requests', { headers: { cookie: applicant.cookie } })).status).toBe(403);
+		const listed = await workerFetch('/api/moderation/ambassador-requests', { headers: { cookie: moderator.cookie } });
+		expect(listed.status).toBe(200);
+		expect(listed.headers.get('cache-control')).toContain('no-store');
+		const { requests } = await listed.json() as { requests: { id: string; email: string; createdAt: number }[] };
+		const applicantRequest = requests.find(item => item.email === applicant.email);
+		const otherRequest = requests.find(item => item.email === other.email);
+		expect(applicantRequest).toBeTruthy();
+		expect(otherRequest).toBeTruthy();
+		const decide = (cookie: string, id: string, action: string, origin: string | null = 'http://localhost') => workerFetch(`/api/moderation/ambassador-requests/${id}`, {
+			method: 'POST', headers: { cookie, ...(origin ? { origin } : {}), 'content-type': 'application/json' }, body: JSON.stringify({ action })
+		});
+		expect((await decide(applicant.cookie, applicantRequest!.id, 'grant')).status).toBe(403);
+		expect((await decide(moderator.cookie, applicantRequest!.id, 'grant', null)).status).toBe(403);
+		expect((await decide(moderator.cookie, applicantRequest!.id, 'promote')).status).toBe(400);
+		expect((await decide(moderator.cookie, 'missing-request', 'grant')).status).toBe(404);
+		const granted = await decide(moderator.cookie, applicantRequest!.id, 'grant');
+		expect(granted.status).toBe(200);
+		const me = await workerFetch('/api/auth/me', { headers: { cookie: applicant.cookie } });
+		expect((await me.json() as { roles: string[] }).roles).toContain('ambassador');
+		const notifications = await (await workerFetch('/api/my/notifications', { headers: { cookie: applicant.cookie } })).json() as { notifications: { message: string }[] };
+		expect(notifications.notifications.map(item => item.message).join(' ')).toContain('early access to Contacts');
+		expect((await decide(moderator.cookie, applicantRequest!.id, 'grant')).status).toBe(404);
+		expect((await decide(moderator.cookie, otherRequest!.id, 'decline')).status).toBe(200);
+		const otherMe = await workerFetch('/api/auth/me', { headers: { cookie: other.cookie } });
+		expect((await otherMe.json() as { roles: string[] }).roles).not.toContain('ambassador');
+		const after = await (await workerFetch('/api/moderation/ambassador-requests', { headers: { cookie: moderator.cookie } })).json() as { requests: { email: string }[] };
+		expect(after.requests.map(item => item.email)).not.toContain(applicant.email);
+		expect(after.requests.map(item => item.email)).not.toContain(other.email);
+	});
+
+	it('grants Ambassador access immediately when a moderator invites an existing registrant', async () => {
+		const moderator = await signInTestUser();
+		await grantRole(moderator.cookie, 'moderator');
+		const existing = await signInTestUser();
+		const invited = await workerFetch('/api/moderation/ambassador-invitations', {
+			method: 'POST', headers: { cookie: moderator.cookie, origin: 'http://localhost', 'content-type': 'application/json' },
+			body: JSON.stringify({ email: existing.email, grantAmbassador: true })
+		});
+		expect(invited.status).toBe(200);
+		const me = await workerFetch('/api/auth/me', { headers: { cookie: existing.cookie } });
+		expect((await me.json() as { roles: string[] }).roles).toContain('ambassador');
+		const notifications = await (await workerFetch('/api/my/notifications', { headers: { cookie: existing.cookie } })).json() as { notifications: unknown[] };
+		expect(notifications.notifications).toHaveLength(1);
+	});
+
 	it('keeps private API requests non-cacheable and requires authentication', async () => {
 		const response = await workerFetch('/api/my/contacts');
 		expect(response.status).toBe(401);

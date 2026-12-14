@@ -1771,7 +1771,7 @@ for (const status of [400, 408] as const) {
     await editor.getByRole('button', { name: 'Save changes' }).click();
     await expect(editor.getByLabel('Unique Name')).toHaveValue('Draft Alice');
     if (status === 400) {
-      await expect(page.locator('#contacts-status')).toContainText('Could not save contact (400)');
+      await expect(page.locator('#contacts-status')).toContainText('Could not save contact (error code 400)');
       await expect(editor.getByRole('button', { name: 'Save changes' })).toBeEnabled();
       await expect(popover.getByRole('button', { name: 'Move to Trash' })).toBeEnabled();
     } else {
