@@ -1,0 +1,479 @@
+verse	id	kind	text	strongs	morpheme	resolved	candidates
+Jos12:1	Jos12:1.t1	Heading	The Kings Defeated East of the Jordan				
+Jos12:1	Jos12:1.t2	Paragraph Start					
+Jos12:1	Jos12:1.t3	word	Now	H428	Jos12:1.1		
+Jos12:1	Jos12:1.t4	word	these	H428	Jos12:1.2		
+Jos12:1	Jos12:1.t5	word	[are]	H428	None		
+Jos12:1	Jos12:1.t6	word	the	H4428			Jos12:1.5+Jos12:1.20+Jos12:1.24+Jos12:1.36
+Jos12:1	Jos12:1.t7	word	kings	H4428	Jos12:1.4		
+Jos12:1	Jos12:1.t8	word	of	H776	Jos12:1.6		
+Jos12:1	Jos12:1.t9	word	the	H776	Jos12:1.5		
+Jos12:1	Jos12:1.t10	word	land	H776	Jos12:1.6		
+Jos12:1	Jos12:1.t11	word	whom	H1121	Jos12:1.9		
+Jos12:1	Jos12:1.t12	word	the	H1121			Jos12:1.5+Jos12:1.20+Jos12:1.24+Jos12:1.36
+Jos12:1	Jos12:1.t13	word	Israelites	H1121	Jos12:1.9		
+Jos12:1	Jos12:1.t14	word	struck	H5221	Jos12:1.8		
+Jos12:1	Jos12:1.t15	word	down	H5221	Jos12:1.8		
+Jos12:1	Jos12:1.t16	word	and	H834	Jos12:1.7		
+Jos12:1	Jos12:1.t17	word	whose	H834	Jos12:1.7		
+Jos12:1	Jos12:1.t18	word	lands	H776	Jos12:1.16		
+Jos12:1	Jos12:1.t19	word	they	H3423	Jos12:1.13		
+Jos12:1	Jos12:1.t20	word	took	H3423	Jos12:1.13		
+Jos12:1	Jos12:1.t21	word	beyond	H5676	Jos12:1.19		
+Jos12:1	Jos12:1.t22	word	the	H3383	Jos12:1.20		
+Jos12:1	Jos12:1.t23	word	Jordan	H3383	Jos12:1.21		
+Jos12:1	Jos12:1.t24	word	to	H4217	Jos12:1.22		
+Jos12:1	Jos12:1.t25	word	the	H4217			Jos12:1.5+Jos12:1.20+Jos12:1.24+Jos12:1.36
+Jos12:1	Jos12:1.t26	word	east,	H4217	Jos12:1.22		
+Jos12:1	Jos12:1.t27	word	from	H769	Jos12:1.28		
+Jos12:1	Jos12:1.t28	word	the	H769			Jos12:1.5+Jos12:1.20+Jos12:1.24+Jos12:1.36
+Jos12:1	Jos12:1.t29	word	Arnon	H769	Jos12:1.28		
+Jos12:1	Jos12:1.t30	word	Valley	H5158	Jos12:1.27		
+Jos12:1	Jos12:1.t31	word	to	H5704	Jos12:1.29		
+Jos12:1	Jos12:1.t32	word	Mount	H2022	Jos12:1.31		
+Jos12:1	Jos12:1.t33	word	Hermon,	H2768	Jos12:1.32		
+Jos12:1	Jos12:1.t34	word	including	H3605	Jos12:1.34		
+Jos12:1	Jos12:1.t35	word	all	H3605	Jos12:1.34		
+Jos12:1	Jos12:1.t36	word	the	H6160	Jos12:1.36		
+Jos12:1	Jos12:1.t37	word	Arabah	H6160	Jos12:1.37		
+Jos12:1	Jos12:1.t38	word	eastward:	H4217	Jos12:1.38		
+Jos12:2	Jos12:2.t1	Paragraph Start					
+Jos12:2	Jos12:2.t2	word	Sihon	H5511	Jos12:2.1		
+Jos12:2	Jos12:2.t3	word	king	H4428	Jos12:2.2		
+Jos12:2	Jos12:2.t4	word	of	H567	Jos12:2.4		
+Jos12:2	Jos12:2.t5	word	the	H567	Jos12:2.3		
+Jos12:2	Jos12:2.t6	word	Amorites,	H567	Jos12:2.4		
+Jos12:2	Jos12:2.t7	word	who	H3427	Jos12:2.5		
+Jos12:2	Jos12:2.t8	word	lived	H3427	Jos12:2.6		
+Jos12:2	Jos12:2.t9	word	in	H2809	Jos12:2.7		
+Jos12:2	Jos12:2.t10	word	Heshbon.	H2809	Jos12:2.8		
+Jos12:2	Jos12:2.t11	word	He	H4910	Jos12:2.9		
+Jos12:2	Jos12:2.t12	word	ruled	H4910	Jos12:2.9		
+Jos12:2	Jos12:2.t13	word	from	H6177	Jos12:2.10		
+Jos12:2	Jos12:2.t14	word	Aroer	H6177	Jos12:2.11		
+Jos12:2	Jos12:2.t15	word	on	H5921	Jos12:2.13		
+Jos12:2	Jos12:2.t16	word	the	H8193			Jos12:2.3+Jos12:2.5+Jos12:2.21+Jos12:2.25+Jos12:2.30
+Jos12:2	Jos12:2.t17	word	rim	H8193	Jos12:2.15		
+Jos12:2	Jos12:2.t18	word	of	H769	Jos12:2.18		
+Jos12:2	Jos12:2.t19	word	the	H769			Jos12:2.3+Jos12:2.5+Jos12:2.21+Jos12:2.25+Jos12:2.30
+Jos12:2	Jos12:2.t20	word	Arnon	H769	Jos12:2.18		
+Jos12:2	Jos12:2.t21	word	Valley,	H5158	Jos12:2.17		
+Jos12:2	Jos12:2.t22	word	along	H8432	Jos12:2.20		
+Jos12:2	Jos12:2.t23	word	the	H8432			Jos12:2.3+Jos12:2.5+Jos12:2.21+Jos12:2.25+Jos12:2.30
+Jos12:2	Jos12:2.t24	word	middle	H8432	Jos12:2.20		
+Jos12:2	Jos12:2.t25	word	of	H5158	Jos12:2.22		
+Jos12:2	Jos12:2.t26	word	the	H5158	Jos12:2.21		
+Jos12:2	Jos12:2.t27	word	valley,	H5158	Jos12:2.22		
+Jos12:2	Jos12:2.t28	word	up	H5704	Jos12:2.28		
+Jos12:2	Jos12:2.t29	word	to	H5704	Jos12:2.28		
+Jos12:2	Jos12:2.t30	word	the	H2999			Jos12:2.3+Jos12:2.5+Jos12:2.21+Jos12:2.25+Jos12:2.30
+Jos12:2	Jos12:2.t31	word	Jabbok	H2999	Jos12:2.29		
+Jos12:2	Jos12:2.t32	word	River	H5158	Jos12:2.31		
+Jos12:2	Jos12:2.t33	word	(the	H1366			Jos12:2.3+Jos12:2.5+Jos12:2.21+Jos12:2.25+Jos12:2.30
+Jos12:2	Jos12:2.t34	word	border	H1366	Jos12:2.32		
+Jos12:2	Jos12:2.t35	word	of	H1121	Jos12:2.33		
+Jos12:2	Jos12:2.t36	word	the	H1121			Jos12:2.3+Jos12:2.5+Jos12:2.21+Jos12:2.25+Jos12:2.30
+Jos12:2	Jos12:2.t37	word	Ammonites),	H5983	Jos12:2.34		
+Jos12:2	Jos12:2.t38	word	that	H2677	Jos12:2.24		
+Jos12:2	Jos12:2.t39	word	is,	H2677	Jos12:2.24		
+Jos12:2	Jos12:2.t40	word	half	H2677	Jos12:2.24		
+Jos12:2	Jos12:2.t41	word	of	H1568	Jos12:2.26		
+Jos12:2	Jos12:2.t42	word	Gilead,	H1568	Jos12:2.26		
+Jos12:3	Jos12:3.t1	word	as	H6160	Jos12:3.3		
+Jos12:3	Jos12:3.t2	word	well	H6160	Jos12:3.3		
+Jos12:3	Jos12:3.t3	word	as	H6160	Jos12:3.3		
+Jos12:3	Jos12:3.t4	word	the	H6160	Jos12:3.2		
+Jos12:3	Jos12:3.t5	word	Arabah	H6160	Jos12:3.3		
+Jos12:3	Jos12:3.t6	word	east	H4217	Jos12:3.8		
+Jos12:3	Jos12:3.t7	word	of	H3220	Jos12:3.6		
+Jos12:3	Jos12:3.t8	word	the	H3220			Jos12:3.2+Jos12:3.13+Jos12:3.17+Jos12:3.23+Jos12:3.30
+Jos12:3	Jos12:3.t9	word	Sea	H3220	Jos12:3.6		
+Jos12:3	Jos12:3.t10	word	of	H3672	Jos12:3.7		
+Jos12:3	Jos12:3.t11	word	Chinnereth	H3672	Jos12:3.7		
+Jos12:3	Jos12:3.t12	Footnotes	That is, the Sea of Galilee				
+Jos12:3	Jos12:3.t13	word	to	H5704	Jos12:3.4		
+Jos12:3	Jos12:3.t14	word	the	H3220			Jos12:3.2+Jos12:3.13+Jos12:3.17+Jos12:3.23+Jos12:3.30
+Jos12:3	Jos12:3.t15	word	Sea	H3220	Jos12:3.12		
+Jos12:3	Jos12:3.t16	word	of	H6160	Jos12:3.14		
+Jos12:3	Jos12:3.t17	word	the	H6160	Jos12:3.13		
+Jos12:3	Jos12:3.t18	word	Arabah	H6160	Jos12:3.14		
+Jos12:3	Jos12:3.t19	word	(the	H3220			Jos12:3.2+Jos12:3.13+Jos12:3.17+Jos12:3.23+Jos12:3.30
+Jos12:3	Jos12:3.t20	word	Salt	H3220	Jos12:3.15		
+Jos12:3	Jos12:3.t21	word	Sea	H3220	Jos12:3.15		
+Jos12:3	Jos12:3.t22	Footnotes	That is, the Dead Sea				
+Jos12:3	Jos12:3.t23	End Text	),				
+Jos12:3	Jos12:3.t24	word	eastward	H4217	Jos12:3.19		
+Jos12:3	Jos12:3.t25	word	through	H1870	Jos12:3.21		
+Jos12:3	Jos12:3.t26	word	Beth-jeshimoth,	H1020	Jos12:3.24		
+Jos12:3	Jos12:3.t27	word	and	H8486	Jos12:3.25		
+Jos12:3	Jos12:3.t28	word	southward	H8486	Jos12:3.27		
+Jos12:3	Jos12:3.t29	word	below	H8478	Jos12:3.28		
+Jos12:3	Jos12:3.t30	word	the	H794			Jos12:3.2+Jos12:3.13+Jos12:3.17+Jos12:3.23+Jos12:3.30
+Jos12:3	Jos12:3.t31	word	slopes	H794	Jos12:3.29		
+Jos12:3	Jos12:3.t32	word	of	H6449	Jos12:3.31		
+Jos12:3	Jos12:3.t33	word	Pisgah.	H6449	Jos12:3.31		
+Jos12:4	Jos12:4.t1	Paragraph Start					
+Jos12:4	Jos12:4.t2	word	And	H1366	Jos12:4.1		
+Jos12:4	Jos12:4.t3	word	Og	H5747	Jos12:4.3		
+Jos12:4	Jos12:4.t4	word	king	H4428	Jos12:4.4		
+Jos12:4	Jos12:4.t5	word	of	H1316	Jos12:4.6		
+Jos12:4	Jos12:4.t6	word	Bashan,	H1316	Jos12:4.6		
+Jos12:4	Jos12:4.t7	Footnotes	LXX; Hebrew <i>And the territory of Og king of Bashan</i>				
+Jos12:4	Jos12:4.t8	word	one	H3499	Jos12:4.8		
+Jos12:4	Jos12:4.t9	word	of	H3499	Jos12:4.8		
+Jos12:4	Jos12:4.t10	word	the	H3499			Jos12:4.5+Jos12:4.9+Jos12:4.11
+Jos12:4	Jos12:4.t11	word	remnant	H3499	Jos12:4.8		
+Jos12:4	Jos12:4.t12	word	of	H7497	Jos12:4.10		
+Jos12:4	Jos12:4.t13	word	the	H7497	Jos12:4.9		
+Jos12:4	Jos12:4.t14	word	Rephaim,	H7497	Jos12:4.10		
+Jos12:4	Jos12:4.t15	word	who	H3427	Jos12:4.11		
+Jos12:4	Jos12:4.t16	word	lived	H3427	Jos12:4.12		
+Jos12:4	Jos12:4.t17	word	in	H6252	Jos12:4.13		
+Jos12:4	Jos12:4.t18	word	Ashtaroth	H6252	Jos12:4.14		
+Jos12:4	Jos12:4.t19	word	and	H154	Jos12:4.15		
+Jos12:4	Jos12:4.t20	word	Edrei.	H154	Jos12:4.17		
+Jos12:5	Jos12:5.t1	word	He	H4910	Jos12:5.2		
+Jos12:5	Jos12:5.t2	word	ruled	H4910	Jos12:5.2		
+Jos12:5	Jos12:5.t3	word	over	H2022	Jos12:5.3		
+Jos12:5	Jos12:5.t4	word	Mount	H2022	Jos12:5.4		
+Jos12:5	Jos12:5.t5	word	Hermon,	H2768	Jos12:5.5		
+Jos12:5	Jos12:5.t6	word	Salecah,	H5548	Jos12:5.8		
+Jos12:5	Jos12:5.t7	word	all	H3605	Jos12:5.11		
+Jos12:5	Jos12:5.t8	word	of	H1316	Jos12:5.14		
+Jos12:5	Jos12:5.t9	word	Bashan	H1316	Jos12:5.14		
+Jos12:5	Jos12:5.t10	word	up	H5704	Jos12:5.15		
+Jos12:5	Jos12:5.t11	word	to	H5704	Jos12:5.15		
+Jos12:5	Jos12:5.t12	word	the	H1366			Jos12:5.13+Jos12:5.18+Jos12:5.21+Jos12:5.25
+Jos12:5	Jos12:5.t13	word	border	H1366	Jos12:5.17		
+Jos12:5	Jos12:5.t14	word	of	H1651	Jos12:5.19		
+Jos12:5	Jos12:5.t15	word	the	H1651	Jos12:5.18		
+Jos12:5	Jos12:5.t16	word	Geshurites	H1651	Jos12:5.19		
+Jos12:5	Jos12:5.t17	word	and	H4602	Jos12:5.20		
+Jos12:5	Jos12:5.t18	word	Maacathites,	H4602	Jos12:5.22		
+Jos12:5	Jos12:5.t19	word	and	H2677	Jos12:5.23		
+Jos12:5	Jos12:5.t20	word	half	H2677	Jos12:5.24		
+Jos12:5	Jos12:5.t21	word	of	H1568	Jos12:5.26		
+Jos12:5	Jos12:5.t22	word	Gilead	H1568	Jos12:5.26		
+Jos12:5	Jos12:5.t23	word	to	H1366	Jos12:5.27		
+Jos12:5	Jos12:5.t24	word	the	H1366			Jos12:5.13+Jos12:5.18+Jos12:5.21+Jos12:5.25
+Jos12:5	Jos12:5.t25	word	border	H1366	Jos12:5.27		
+Jos12:5	Jos12:5.t26	word	of	H5511	Jos12:5.28		
+Jos12:5	Jos12:5.t27	word	Sihon	H5511	Jos12:5.28		
+Jos12:5	Jos12:5.t28	word	king	H4428	Jos12:5.29		
+Jos12:5	Jos12:5.t29	word	of	H2809	Jos12:5.31		
+Jos12:5	Jos12:5.t30	word	Heshbon.	H2809	Jos12:5.31		
+Jos12:6	Jos12:6.t1	Paragraph Start					
+Jos12:6	Jos12:6.t2	word	Moses,	H4872	Jos12:6.1		
+Jos12:6	Jos12:6.t3	word	the	H5650			Jos12:6.27
+Jos12:6	Jos12:6.t4	word	servant	H5650	Jos12:6.2		
+Jos12:6	Jos12:6.t5	word	of	H3068	Jos12:6.4		
+Jos12:6	Jos12:6.t6	word	the	H3068			Jos12:6.27
+Jos12:6	Jos12:6.t7	word	LORD,	H3068	Jos12:6.4		
+Jos12:6	Jos12:6.t8	word	and	H1121	Jos12:6.5		
+Jos12:6	Jos12:6.t9	word	the	H1121			Jos12:6.27
+Jos12:6	Jos12:6.t10	word	Israelites	H1121	Jos12:6.6		
+Jos12:6	Jos12:6.t11	word	had	H5221	Jos12:6.8		
+Jos12:6	Jos12:6.t12	word	struck	H5221	Jos12:6.8		
+Jos12:6	Jos12:6.t13	word	them	H5221	Jos12:6.9		
+Jos12:6	Jos12:6.t14	word	down	H5221	Jos12:6.8		
+Jos12:6	Jos12:6.t15	word	[and]	H4872	None		
+Jos12:6	Jos12:6.t16	word	given	H5414	Jos12:6.11		
+Jos12:6	Jos12:6.t17	word	their	H3425	Jos12:6.17		
+Jos12:6	Jos12:6.t18	word	land	H3425	Jos12:6.17		
+Jos12:6	Jos12:6.t19	word	as	H3425	Jos12:6.17		
+Jos12:6	Jos12:6.t20	word	an	H3425			Jos12:6.27
+Jos12:6	Jos12:6.t21	word	inheritance	H3425	Jos12:6.17		
+Jos12:6	Jos12:6.t22	word	to	H7206	Jos12:6.18		
+Jos12:6	Jos12:6.t23	word	the	H7206			Jos12:6.27
+Jos12:6	Jos12:6.t24	word	Reubenites,	H7206	Jos12:6.19		
+Jos12:6	Jos12:6.t25	word	the	H1425			Jos12:6.27
+Jos12:6	Jos12:6.t26	word	Gadites,	H1425	Jos12:6.22		
+Jos12:6	Jos12:6.t27	word	and	H2677	Jos12:6.23		
+Jos12:6	Jos12:6.t28	word	the	H2677			Jos12:6.27
+Jos12:6	Jos12:6.t29	word	half-tribe	H2677	Jos12:6.25		
+Jos12:6	Jos12:6.t30	word	of	H4519	Jos12:6.28		
+Jos12:6	Jos12:6.t31	word	Manasseh.	H4519	Jos12:6.28		
+Jos12:7	Jos12:7.t1	Heading	The Kings Defeated West of the Jordan				
+Jos12:7	Jos12:7.t2	Paragraph Start					
+Jos12:7	Jos12:7.t3	word	And	H428	Jos12:7.1		
+Jos12:7	Jos12:7.t4	word	these	H428	Jos12:7.2		
+Jos12:7	Jos12:7.t5	word	[are]	H428	None		
+Jos12:7	Jos12:7.t6	word	the	H4428			Jos12:7.4+Jos12:7.14+Jos12:7.23+Jos12:7.28+Jos12:7.30+Jos12:7.32
+Jos12:7	Jos12:7.t7	word	kings	H4428	Jos12:7.3		
+Jos12:7	Jos12:7.t8	word	of	H776	Jos12:7.5		
+Jos12:7	Jos12:7.t9	word	the	H776	Jos12:7.4		
+Jos12:7	Jos12:7.t10	word	land	H776	Jos12:7.5		
+Jos12:7	Jos12:7.t11	word	that	H834	Jos12:7.6		
+Jos12:7	Jos12:7.t12	word	Joshua	H3091	Jos12:7.8		
+Jos12:7	Jos12:7.t13	word	and	H1121	Jos12:7.9		
+Jos12:7	Jos12:7.t14	word	the	H1121			Jos12:7.4+Jos12:7.14+Jos12:7.23+Jos12:7.28+Jos12:7.30+Jos12:7.32
+Jos12:7	Jos12:7.t15	word	Israelites	H1121	Jos12:7.10		
+Jos12:7	Jos12:7.t16	word	conquered	H5221	Jos12:7.7		
+Jos12:7	Jos12:7.t17	word	beyond	H5676	Jos12:7.13		
+Jos12:7	Jos12:7.t18	word	the	H3383	Jos12:7.14		
+Jos12:7	Jos12:7.t19	word	Jordan	H3383	Jos12:7.15		
+Jos12:7	Jos12:7.t20	word	to	H3220	Jos12:7.16		
+Jos12:7	Jos12:7.t21	word	the	H3220			Jos12:7.4+Jos12:7.14+Jos12:7.23+Jos12:7.28+Jos12:7.30+Jos12:7.32
+Jos12:7	Jos12:7.t22	word	west,	H3220	Jos12:7.16		
+Jos12:7	Jos12:7.t23	word	from	H1171	Jos12:7.20		
+Jos12:7	Jos12:7.t24	word	Baal-gad	H1171	Jos12:7.20		
+Jos12:7	Jos12:7.t25	word	in	H1237	Jos12:7.21		
+Jos12:7	Jos12:7.t26	word	the	H1237			Jos12:7.4+Jos12:7.14+Jos12:7.23+Jos12:7.28+Jos12:7.30+Jos12:7.32
+Jos12:7	Jos12:7.t27	word	Valley	H1237	Jos12:7.22		
+Jos12:7	Jos12:7.t28	word	of	H3844	Jos12:7.24		
+Jos12:7	Jos12:7.t29	word	Lebanon	H3844	Jos12:7.24		
+Jos12:7	Jos12:7.t30	word	to	H5704	Jos12:7.26		
+Jos12:7	Jos12:7.t31	word	Mount	H2022	Jos12:7.29		
+Jos12:7	Jos12:7.t32	word	Halak,	H2510	Jos12:7.31		
+Jos12:7	Jos12:7.t33	word	which	H5927	Jos12:7.32		
+Jos12:7	Jos12:7.t34	word	rises	H5927	Jos12:7.33		
+Jos12:7	Jos12:7.t35	word	toward	H8165	Jos12:7.34		
+Jos12:7	Jos12:7.t36	word	Seir	H8165	Jos12:7.34		
+Jos12:7	Jos12:7.t37	word	(according	H4256	Jos12:7.44		
+Jos12:7	Jos12:7.t38	word	to	H4256	Jos12:7.45		
+Jos12:7	Jos12:7.t39	word	the	H4256			Jos12:7.4+Jos12:7.14+Jos12:7.23+Jos12:7.28+Jos12:7.30+Jos12:7.32
+Jos12:7	Jos12:7.t40	word	allotments	H4256	Jos12:7.45		
+Jos12:7	Jos12:7.t41	word	to	H7626	Jos12:7.40		
+Jos12:7	Jos12:7.t42	word	the	H7626			Jos12:7.4+Jos12:7.14+Jos12:7.23+Jos12:7.28+Jos12:7.30+Jos12:7.32
+Jos12:7	Jos12:7.t43	word	tribes	H7626	Jos12:7.41		
+Jos12:7	Jos12:7.t44	word	of	H3478	Jos12:7.42		
+Jos12:7	Jos12:7.t45	word	Israel,	H3478	Jos12:7.42		
+Jos12:7	Jos12:7.t46	word	Joshua	H3091	Jos12:7.39		
+Jos12:7	Jos12:7.t47	word	gave	H5414	Jos12:7.37		
+Jos12:7	Jos12:7.t48	word	[them]	H5414	None		
+Jos12:7	Jos12:7.t49	word	as	H3425	Jos12:7.43		
+Jos12:7	Jos12:7.t50	word	an	H3425			Jos12:7.4+Jos12:7.14+Jos12:7.23+Jos12:7.28+Jos12:7.30+Jos12:7.32
+Jos12:7	Jos12:7.t51	word	inheritance	H3425	Jos12:7.43		
+Jos12:8	Jos12:8.t1	word	the	H2022			Jos12:8.18+Jos12:8.20+Jos12:8.23+Jos12:8.25+Jos12:8.27+Jos12:8.30
+Jos12:8	Jos12:8.t2	word	hill	H2022	Jos12:8.2		
+Jos12:8	Jos12:8.t3	word	country,	H2022	Jos12:8.2		
+Jos12:8	Jos12:8.t4	word	the	H8219			Jos12:8.18+Jos12:8.20+Jos12:8.23+Jos12:8.25+Jos12:8.27+Jos12:8.30
+Jos12:8	Jos12:8.t5	word	foothills,	H8219	Jos12:8.5		
+Jos12:8	Jos12:8.t6	Footnotes	Hebrew <i>Shephelah</i> or <i>lowlands</i>; that is, the western foothills of Judea				
+Jos12:8	Jos12:8.t7	word	the	H6160			Jos12:8.18+Jos12:8.20+Jos12:8.23+Jos12:8.25+Jos12:8.27+Jos12:8.30
+Jos12:8	Jos12:8.t8	word	Arabah,	H6160	Jos12:8.8		
+Jos12:8	Jos12:8.t9	word	the	H794			Jos12:8.18+Jos12:8.20+Jos12:8.23+Jos12:8.25+Jos12:8.27+Jos12:8.30
+Jos12:8	Jos12:8.t10	word	slopes,	H794	Jos12:8.11		
+Jos12:8	Jos12:8.t11	word	the	H4057			Jos12:8.18+Jos12:8.20+Jos12:8.23+Jos12:8.25+Jos12:8.27+Jos12:8.30
+Jos12:8	Jos12:8.t12	word	wilderness,	H4057	Jos12:8.14		
+Jos12:8	Jos12:8.t13	word	and	H5045	Jos12:8.15		
+Jos12:8	Jos12:8.t14	word	the	H5045			Jos12:8.18+Jos12:8.20+Jos12:8.23+Jos12:8.25+Jos12:8.27+Jos12:8.30
+Jos12:8	Jos12:8.t15	word	Negev—	H5045	Jos12:8.17		
+Jos12:8	Jos12:8.t16	word	[the	H2850	None		
+Jos12:8	Jos12:8.t17	word	lands	H2850	Jos12:8.19		
+Jos12:8	Jos12:8.t18	word	of]	H2850	None		
+Jos12:8	Jos12:8.t19	word	the	H2850	Jos12:8.18		
+Jos12:8	Jos12:8.t20	word	Hittites,	H2850	Jos12:8.19		
+Jos12:8	Jos12:8.t21	word	Amorites,	H567	Jos12:8.21		
+Jos12:8	Jos12:8.t22	word	Canaanites,	H3669	Jos12:8.24		
+Jos12:8	Jos12:8.t23	word	Perizzites,	H6522	Jos12:8.26		
+Jos12:8	Jos12:8.t24	word	Hivites,	H2340	Jos12:8.28		
+Jos12:8	Jos12:8.t25	word	and	H2983	Jos12:8.29		
+Jos12:8	Jos12:8.t26	word	Jebusites):	H2983	Jos12:8.31		
+Jos12:9	Jos12:9.t1	Paragraph Start					
+Jos12:9	Jos12:9.t2	word	the	H4428			Jos12:9.5
+Jos12:9	Jos12:9.t3	word	king	H4428	Jos12:9.1		
+Jos12:9	Jos12:9.t4	word	of	H3405	Jos12:9.2		
+Jos12:9	Jos12:9.t5	word	Jericho,	H3405	Jos12:9.2		
+Jos12:9	Jos12:9.t6	word	one;	H259	Jos12:9.3		
+Jos12:9	Jos12:9.t7	Paragraph Start					
+Jos12:9	Jos12:9.t8	word	the	H4428			Jos12:9.5
+Jos12:9	Jos12:9.t9	word	king	H4428	Jos12:9.4		
+Jos12:9	Jos12:9.t10	word	of	H5857	Jos12:9.6		
+Jos12:9	Jos12:9.t11	word	Ai,	H5857	Jos12:9.6		
+Jos12:9	Jos12:9.t12	word	which	H834	Jos12:9.7		
+Jos12:9	Jos12:9.t13	word	[is]	H834	None		
+Jos12:9	Jos12:9.t14	word	near	H6654	Jos12:9.10		
+Jos12:9	Jos12:9.t15	word	Bethel,	H1008	Jos12:9.13		
+Jos12:9	Jos12:9.t16	word	one;	H259	Jos12:9.14		
+Jos12:10	Jos12:10.t1	Paragraph Start					
+Jos12:10	Jos12:10.t2	word	the	H4428	None		
+Jos12:10	Jos12:10.t3	word	king	H4428	Jos12:10.1		
+Jos12:10	Jos12:10.t4	word	of	H3389	Jos12:10.2		
+Jos12:10	Jos12:10.t5	word	Jerusalem,	H3389	Jos12:10.2		
+Jos12:10	Jos12:10.t6	word	one;	H259	Jos12:10.3		
+Jos12:10	Jos12:10.t7	Paragraph Start					
+Jos12:10	Jos12:10.t8	word	the	H4428	None		
+Jos12:10	Jos12:10.t9	word	king	H4428	Jos12:10.4		
+Jos12:10	Jos12:10.t10	word	of	H2275	Jos12:10.5		
+Jos12:10	Jos12:10.t11	word	Hebron,	H2275	Jos12:10.5		
+Jos12:10	Jos12:10.t12	word	one;	H259	Jos12:10.6		
+Jos12:11	Jos12:11.t1	Paragraph Start					
+Jos12:11	Jos12:11.t2	word	the	H4428	None		
+Jos12:11	Jos12:11.t3	word	king	H4428	Jos12:11.1		
+Jos12:11	Jos12:11.t4	word	of	H3412	Jos12:11.2		
+Jos12:11	Jos12:11.t5	word	Jarmuth,	H3412	Jos12:11.2		
+Jos12:11	Jos12:11.t6	word	one;	H259	Jos12:11.3		
+Jos12:11	Jos12:11.t7	Paragraph Start					
+Jos12:11	Jos12:11.t8	word	the	H4428	None		
+Jos12:11	Jos12:11.t9	word	king	H4428	Jos12:11.4		
+Jos12:11	Jos12:11.t10	word	of	H3923	Jos12:11.5		
+Jos12:11	Jos12:11.t11	word	Lachish,	H3923	Jos12:11.5		
+Jos12:11	Jos12:11.t12	word	one;	H259	Jos12:11.6		
+Jos12:12	Jos12:12.t1	Paragraph Start					
+Jos12:12	Jos12:12.t2	word	the	H4428	None		
+Jos12:12	Jos12:12.t3	word	king	H4428	Jos12:12.1		
+Jos12:12	Jos12:12.t4	word	of	H5700	Jos12:12.2		
+Jos12:12	Jos12:12.t5	word	Eglon,	H5700	Jos12:12.2		
+Jos12:12	Jos12:12.t6	word	one;	H259	Jos12:12.3		
+Jos12:12	Jos12:12.t7	Paragraph Start					
+Jos12:12	Jos12:12.t8	word	the	H4428	None		
+Jos12:12	Jos12:12.t9	word	king	H4428	Jos12:12.4		
+Jos12:12	Jos12:12.t10	word	of	H1507	Jos12:12.5		
+Jos12:12	Jos12:12.t11	word	Gezer,	H1507	Jos12:12.5		
+Jos12:12	Jos12:12.t12	word	one;	H259	Jos12:12.6		
+Jos12:13	Jos12:13.t1	Paragraph Start					
+Jos12:13	Jos12:13.t2	word	the	H4428	None		
+Jos12:13	Jos12:13.t3	word	king	H4428	Jos12:13.1		
+Jos12:13	Jos12:13.t4	word	of	H1688	Jos12:13.2		
+Jos12:13	Jos12:13.t5	word	Debir,	H1688	Jos12:13.2		
+Jos12:13	Jos12:13.t6	word	one;	H259	Jos12:13.3		
+Jos12:13	Jos12:13.t7	Paragraph Start					
+Jos12:13	Jos12:13.t8	word	the	H4428	None		
+Jos12:13	Jos12:13.t9	word	king	H4428	Jos12:13.4		
+Jos12:13	Jos12:13.t10	word	of	H1445	Jos12:13.5		
+Jos12:13	Jos12:13.t11	word	Geder,	H1445	Jos12:13.5		
+Jos12:13	Jos12:13.t12	word	one;	H259	Jos12:13.6		
+Jos12:14	Jos12:14.t1	Paragraph Start					
+Jos12:14	Jos12:14.t2	word	the	H4428	None		
+Jos12:14	Jos12:14.t3	word	king	H4428	Jos12:14.1		
+Jos12:14	Jos12:14.t4	word	of	H2767	Jos12:14.2		
+Jos12:14	Jos12:14.t5	word	Hormah,	H2767	Jos12:14.2		
+Jos12:14	Jos12:14.t6	word	one;	H259	Jos12:14.3		
+Jos12:14	Jos12:14.t7	Paragraph Start					
+Jos12:14	Jos12:14.t8	word	the	H4428	None		
+Jos12:14	Jos12:14.t9	word	king	H4428	Jos12:14.4		
+Jos12:14	Jos12:14.t10	word	of	H6166	Jos12:14.5		
+Jos12:14	Jos12:14.t11	word	Arad,	H6166	Jos12:14.5		
+Jos12:14	Jos12:14.t12	word	one;	H259	Jos12:14.6		
+Jos12:15	Jos12:15.t1	Paragraph Start					
+Jos12:15	Jos12:15.t2	word	the	H4428	None		
+Jos12:15	Jos12:15.t3	word	king	H4428	Jos12:15.1		
+Jos12:15	Jos12:15.t4	word	of	H3841	Jos12:15.2		
+Jos12:15	Jos12:15.t5	word	Libnah,	H3841	Jos12:15.2		
+Jos12:15	Jos12:15.t6	word	one;	H259	Jos12:15.3		
+Jos12:15	Jos12:15.t7	Paragraph Start					
+Jos12:15	Jos12:15.t8	word	the	H4428	None		
+Jos12:15	Jos12:15.t9	word	king	H4428	Jos12:15.4		
+Jos12:15	Jos12:15.t10	word	of	H5725	Jos12:15.5		
+Jos12:15	Jos12:15.t11	word	Adullam,	H5725	Jos12:15.5		
+Jos12:15	Jos12:15.t12	word	one;	H259	Jos12:15.6		
+Jos12:16	Jos12:16.t1	Paragraph Start					
+Jos12:16	Jos12:16.t2	word	the	H4428	None		
+Jos12:16	Jos12:16.t3	word	king	H4428	Jos12:16.1		
+Jos12:16	Jos12:16.t4	word	of	H4719	Jos12:16.2		
+Jos12:16	Jos12:16.t5	word	Makkedah,	H4719	Jos12:16.2		
+Jos12:16	Jos12:16.t6	word	one;	H259	Jos12:16.3		
+Jos12:16	Jos12:16.t7	Paragraph Start					
+Jos12:16	Jos12:16.t8	word	the	H4428	None		
+Jos12:16	Jos12:16.t9	word	king	H4428	Jos12:16.4		
+Jos12:16	Jos12:16.t10	word	of	H1008	Jos12:16.7		
+Jos12:16	Jos12:16.t11	word	Bethel,	H1008	Jos12:16.7		
+Jos12:16	Jos12:16.t12	word	one;	H259	Jos12:16.8		
+Jos12:17	Jos12:17.t1	Paragraph Start					
+Jos12:17	Jos12:17.t2	word	the	H4428	None		
+Jos12:17	Jos12:17.t3	word	king	H4428	Jos12:17.1		
+Jos12:17	Jos12:17.t4	word	of	H8599	Jos12:17.2		
+Jos12:17	Jos12:17.t5	word	Tappuah,	H8599	Jos12:17.2		
+Jos12:17	Jos12:17.t6	word	one;	H259	Jos12:17.3		
+Jos12:17	Jos12:17.t7	Paragraph Start					
+Jos12:17	Jos12:17.t8	word	the	H4428	None		
+Jos12:17	Jos12:17.t9	word	king	H4428	Jos12:17.4		
+Jos12:17	Jos12:17.t10	word	of	H2660	Jos12:17.5		
+Jos12:17	Jos12:17.t11	word	Hepher,	H2660	Jos12:17.5		
+Jos12:17	Jos12:17.t12	word	one;	H259	Jos12:17.6		
+Jos12:18	Jos12:18.t1	Paragraph Start					
+Jos12:18	Jos12:18.t2	word	the	H4428	None		
+Jos12:18	Jos12:18.t3	word	king	H4428	Jos12:18.1		
+Jos12:18	Jos12:18.t4	word	of	H663	Jos12:18.2		
+Jos12:18	Jos12:18.t5	word	Aphek,	H663	Jos12:18.2		
+Jos12:18	Jos12:18.t6	word	one;	H259	Jos12:18.3		
+Jos12:18	Jos12:18.t7	Paragraph Start					
+Jos12:18	Jos12:18.t8	word	the	H4428	None		
+Jos12:18	Jos12:18.t9	word	king	H4428	Jos12:18.4		
+Jos12:18	Jos12:18.t10	word	of	H8289	Jos12:18.5		
+Jos12:18	Jos12:18.t11	word	Lasharon,	H8289	Jos12:18.6		
+Jos12:18	Jos12:18.t12	word	one;	H259	Jos12:18.7		
+Jos12:19	Jos12:19.t1	Paragraph Start					
+Jos12:19	Jos12:19.t2	word	the	H4428	None		
+Jos12:19	Jos12:19.t3	word	king	H4428	Jos12:19.1		
+Jos12:19	Jos12:19.t4	word	of	H4068	Jos12:19.2		
+Jos12:19	Jos12:19.t5	word	Madon,	H4068	Jos12:19.2		
+Jos12:19	Jos12:19.t6	word	one;	H259	Jos12:19.3		
+Jos12:19	Jos12:19.t7	Paragraph Start					
+Jos12:19	Jos12:19.t8	word	the	H4428	None		
+Jos12:19	Jos12:19.t9	word	king	H4428	Jos12:19.4		
+Jos12:19	Jos12:19.t10	word	of	H2674	Jos12:19.5		
+Jos12:19	Jos12:19.t11	word	Hazor,	H2674	Jos12:19.5		
+Jos12:19	Jos12:19.t12	word	one;	H259	Jos12:19.6		
+Jos12:20	Jos12:20.t1	Paragraph Start					
+Jos12:20	Jos12:20.t2	word	the	H4428	None		
+Jos12:20	Jos12:20.t3	word	king	H4428	Jos12:20.1		
+Jos12:20	Jos12:20.t4	word	of	H8112	Jos12:20.3		
+Jos12:20	Jos12:20.t5	word	Shimron-meron,	H8112	Jos12:20.3		
+Jos12:20	Jos12:20.t6	word	one;	H259	Jos12:20.4		
+Jos12:20	Jos12:20.t7	Paragraph Start					
+Jos12:20	Jos12:20.t8	word	the	H4428	None		
+Jos12:20	Jos12:20.t9	word	king	H4428	Jos12:20.5		
+Jos12:20	Jos12:20.t10	word	of	H407	Jos12:20.6		
+Jos12:20	Jos12:20.t11	word	Achshaph,	H407	Jos12:20.6		
+Jos12:20	Jos12:20.t12	word	one;	H259	Jos12:20.7		
+Jos12:21	Jos12:21.t1	Paragraph Start					
+Jos12:21	Jos12:21.t2	word	the	H4428	None		
+Jos12:21	Jos12:21.t3	word	king	H4428	Jos12:21.1		
+Jos12:21	Jos12:21.t4	word	of	H8590	Jos12:21.2		
+Jos12:21	Jos12:21.t5	word	Taanach,	H8590	Jos12:21.2		
+Jos12:21	Jos12:21.t6	word	one;	H259	Jos12:21.3		
+Jos12:21	Jos12:21.t7	Paragraph Start					
+Jos12:21	Jos12:21.t8	word	the	H4428	None		
+Jos12:21	Jos12:21.t9	word	king	H4428	Jos12:21.4		
+Jos12:21	Jos12:21.t10	word	of	H4023	Jos12:21.5		
+Jos12:21	Jos12:21.t11	word	Megiddo,	H4023	Jos12:21.5		
+Jos12:21	Jos12:21.t12	word	one;	H259	Jos12:21.6		
+Jos12:22	Jos12:22.t1	Paragraph Start					
+Jos12:22	Jos12:22.t2	word	the	H4428	None		
+Jos12:22	Jos12:22.t3	word	king	H4428	Jos12:22.1		
+Jos12:22	Jos12:22.t4	word	of	H6943	Jos12:22.2		
+Jos12:22	Jos12:22.t5	word	Kedesh,	H6943	Jos12:22.2		
+Jos12:22	Jos12:22.t6	word	one;	H259	Jos12:22.3		
+Jos12:22	Jos12:22.t7	Paragraph Start					
+Jos12:22	Jos12:22.t8	word	the	H4428	None		
+Jos12:22	Jos12:22.t9	word	king	H4428	Jos12:22.4		
+Jos12:22	Jos12:22.t10	word	of	H3362	Jos12:22.6		
+Jos12:22	Jos12:22.t11	word	Jokneam	H3362	Jos12:22.6		
+Jos12:22	Jos12:22.t12	word	in	H3760	Jos12:22.7		
+Jos12:22	Jos12:22.t13	word	Carmel,	H3760	Jos12:22.8		
+Jos12:22	Jos12:22.t14	word	one;	H259	Jos12:22.9		
+Jos12:23	Jos12:23.t1	Paragraph Start					
+Jos12:23	Jos12:23.t2	word	the	H4428	None		
+Jos12:23	Jos12:23.t3	word	king	H4428	Jos12:23.1		
+Jos12:23	Jos12:23.t4	word	of	H1756	Jos12:23.2		
+Jos12:23	Jos12:23.t5	word	Dor	H1756	Jos12:23.2		
+Jos12:23	Jos12:23.t6	word	in	H1756	Jos12:23.5		
+Jos12:23	Jos12:23.t7	word	Naphath-dor,	H1756	Jos12:23.5		
+Jos12:23	Jos12:23.t8	Footnotes	Or <i>in the heights of Dor</i>; <i>Naphath-dor</i> is a variant of <i>Naphoth-dor</i>; see Joshua 11:2.				
+Jos12:23	Jos12:23.t9	word	one;	H259	Jos12:23.6		
+Jos12:23	Jos12:23.t10	Paragraph Start					
+Jos12:23	Jos12:23.t11	word	the	H4428	None		
+Jos12:23	Jos12:23.t12	word	king	H4428	Jos12:23.7		
+Jos12:23	Jos12:23.t13	word	of	H1471	Jos12:23.9		
+Jos12:23	Jos12:23.t14	word	Goiim	H1471	Jos12:23.9		
+Jos12:23	Jos12:23.t15	word	in	H1537	Jos12:23.10		
+Jos12:23	Jos12:23.t16	word	Gilgal,	H1537	Jos12:23.11		
+Jos12:23	Jos12:23.t17	Footnotes	Hebrew; LXX <i>Goyim in Galilee</i>				
+Jos12:23	Jos12:23.t18	word	one;	H259	Jos12:23.12		
+Jos12:24	Jos12:24.t1	Paragraph Start					
+Jos12:24	Jos12:24.t2	word	[and]	H4428	None		
+Jos12:24	Jos12:24.t3	word	the	H4428	None		
+Jos12:24	Jos12:24.t4	word	king	H4428	Jos12:24.1		
+Jos12:24	Jos12:24.t5	word	of	H8656	Jos12:24.2		
+Jos12:24	Jos12:24.t6	word	Tirzah,	H8656	Jos12:24.2		
+Jos12:24	Jos12:24.t7	word	one.	H259	Jos12:24.3		
+Jos12:24	Jos12:24.t8	Paragraph Start					
+Jos12:24	Jos12:24.t9	word	[So	H7970	None		
+Jos12:24	Jos12:24.t10	word	there	H7970	Jos12:24.7		
+Jos12:24	Jos12:24.t11	word	were]	H7970	None		
+Jos12:24	Jos12:24.t12	word	thirty-one	H7970	Jos12:24.7		
+Jos12:24	Jos12:24.t13	word	kings	H4428	Jos12:24.6		
+Jos12:24	Jos12:24.t14	word	in	H3605	Jos12:24.4		
+Jos12:24	Jos12:24.t15	word	all.	H3605	Jos12:24.4		

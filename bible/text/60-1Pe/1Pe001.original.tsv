@@ -1,0 +1,417 @@
+verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	punctuation	language	source	root_gloss	root_translit	root_script	substitution	sense	meaning_variants
+1Pe1:1	1	1Pe1:1.01		Πέτρος	Petros	PETER	G4074G	1	N-NSM-P		Greek	Virtually all manuscripts						
+1Pe1:1	1	1Pe1:1.02		ἀπόστολος	apostolos	AN APOSTLE	G0652	2	N-NSM		Greek	Virtually all manuscripts						
+1Pe1:1	1	1Pe1:1.03		Ἰησοῦ	Iēsou	OF JESUS	G2424G	3	N-GSM-P		Greek	Virtually all manuscripts						
+1Pe1:1	1	1Pe1:1.04		Χριστοῦ	Christou	CHRIST	G5547	4	N-GSM-T		Greek	Virtually all manuscripts						
+1Pe1:1	1	1Pe1:1.05		ἐκλεκτοῖς	eklektois	TO [THE] ELECT	G1588	5	A-DPM		Greek	Virtually all manuscripts						
+1Pe1:1	1	1Pe1:1.06		παρεπιδήμοις	parepidēmois	SOJOURNERS	G3927	6	A-DPM		Greek	Virtually all manuscripts						
+1Pe1:1	1	1Pe1:1.07		διασπορᾶς	diasporas	OF [THE] DISPERSION	G1290	7	N-GSF		Greek	Virtually all manuscripts						
+1Pe1:1	1	1Pe1:1.08		Πόντου,	Pontou	OF PONTUS,	G4195	8	N-GSM-L		Greek	Virtually all manuscripts						
+1Pe1:1	1	1Pe1:1.09		Γαλατίας,	Galatias	GALATIA,	G1053	9	N-GSF-L		Greek	Virtually all manuscripts						
+1Pe1:1	1	1Pe1:1.10		Καππαδοκίας,	Kappadokias	CAPPADOCIA,	G2587	10	N-GSF-L		Greek	Virtually all manuscripts						
+1Pe1:1	1	1Pe1:1.11		Ἀσίας,	Asias	ASIA,	G0773	11	N-GSF-L		Greek	Virtually all manuscripts						
+1Pe1:1	1	1Pe1:1.12		καὶ	kai	AND	G2532	12	CONJ		Greek	Virtually all manuscripts						
+1Pe1:1	1	1Pe1:1.13		Βιθυνίας,	Bithunias	BITHYNIA,	G0978	13	N-GSF-L		Greek	Virtually all manuscripts						
+1Pe1:2	2	1Pe1:2.01		κατὰ	kata	ACCORDING TO	G2596	1	PREP		Greek	Virtually all manuscripts						
+1Pe1:2	2	1Pe1:2.02		πρόγνωσιν	prognōsin	[THE] FOREKNOWLEDGE	G4268	2	N-ASF		Greek	Virtually all manuscripts						
+1Pe1:2	2	1Pe1:2.03		θεοῦ	theou	OF GOD	G2316	3	N-GSM-T		Greek	Virtually all manuscripts						
+1Pe1:2	2	1Pe1:2.04		πατρὸς	patros	[THE] FATHER	G3962	4	N-GSM-T		Greek	Virtually all manuscripts						
+1Pe1:2	2	1Pe1:2.05		ἐν	en	BY	G1722	5	PREP		Greek	Virtually all manuscripts						
+1Pe1:2	2	1Pe1:2.06		ἁγιασμῷ	hagiasmō	[THE] SANCTIFICATION	G0038	6	N-DSM		Greek	Virtually all manuscripts						
+1Pe1:2	2	1Pe1:2.07		πνεύματος	pneumatos	OF [THE] SPIRIT	G4151G	7	N-GSN		Greek	Virtually all manuscripts						
+1Pe1:2	2	1Pe1:2.08		εἰς	eis	UNTO	G1519	8	PREP		Greek	Virtually all manuscripts						
+1Pe1:2	2	1Pe1:2.09		ὑπακοὴν	hupakoēn	[THE] OBEDIENCE	G5218	9	N-ASF		Greek	Virtually all manuscripts						
+1Pe1:2	2	1Pe1:2.10		καὶ	kai	AND	G2532	10	CONJ		Greek	Virtually all manuscripts						
+1Pe1:2	2	1Pe1:2.11		ῥαντισμὸν	rhantismon	SPRINKLING	G4473	11	N-ASM		Greek	Virtually all manuscripts						
+1Pe1:2	2	1Pe1:2.12		αἵματος	aimatos	OF [THE] BLOOD	G0129G	12	N-GSN		Greek	Virtually all manuscripts						
+1Pe1:2	2	1Pe1:2.13		Ἰησοῦ	Iēsou	OF JESUS	G2424G	13	N-GSM-P		Greek	Virtually all manuscripts						
+1Pe1:2	2	1Pe1:2.14		Χριστοῦ·	Christou	CHRIST:	G5547	14	N-GSM-T		Greek	Virtually all manuscripts						
+1Pe1:2	2	1Pe1:2.15		χάρις	charis	GRACE	G5485	15	N-NSF		Greek	Virtually all manuscripts						
+1Pe1:2	2	1Pe1:2.16		ὑμῖν	humin	TO YOU	G4771	16	P-2DP		Greek	Virtually all manuscripts						
+1Pe1:2	2	1Pe1:2.17		καὶ	kai	AND	G2532	17	CONJ		Greek	Virtually all manuscripts						
+1Pe1:2	2	1Pe1:2.18		εἰρήνη	eirēnē	PEACE	G1515	18	N-NSF		Greek	Virtually all manuscripts						
+1Pe1:2	2	1Pe1:2.19		πληθυνθείη.¶	plēthuntheiē	WOULD BE MULTIPLIED.	G4129	19	V-APO-3S		Greek	Virtually all manuscripts						
+1Pe1:3	3	1Pe1:3.01		Εὐλογητὸς	Eulogētos	BLESSED [BE]	G2128	1	A-NSM		Greek	Virtually all manuscripts						
+1Pe1:3	3	1Pe1:3.02		ὁ	ho	THE	G3588	2	T-NSM		Greek	Virtually all manuscripts						
+1Pe1:3	3	1Pe1:3.03		θεὸς	theos	GOD	G2316	3	N-NSM-T		Greek	Virtually all manuscripts						
+1Pe1:3	3	1Pe1:3.04		καὶ	kai	AND	G2532	4	CONJ		Greek	Virtually all manuscripts						
+1Pe1:3	3	1Pe1:3.05		πατὴρ	patēr	FATHER	G3962	5	N-NSM-T		Greek	Virtually all manuscripts						
+1Pe1:3	3	1Pe1:3.06		τοῦ	tou	OF THE	G3588	6	T-GSM		Greek	Virtually all manuscripts						
+1Pe1:3	3	1Pe1:3.07		κυρίου	kuriou	LORD	G2962G	7	N-GSM-T		Greek	Virtually all manuscripts						
+1Pe1:3	3	1Pe1:3.08		ἡμῶν	hēmōn	OF US	G3165	8	P-1GP		Greek	Virtually all manuscripts						
+1Pe1:3	3	1Pe1:3.09		Ἰησοῦ	Iēsou	JESUS	G2424G	9	N-GSM-P		Greek	Virtually all manuscripts						
+1Pe1:3	3	1Pe1:3.10		Χριστοῦ,	Christou	CHRIST,	G5547	10	N-GSM-T		Greek	Virtually all manuscripts						
+1Pe1:3	3	1Pe1:3.11		ὁ	ho	THE [ONE]	G3588	11	T-NSM		Greek	Virtually all manuscripts						
+1Pe1:3	3	1Pe1:3.12		κατὰ	kata	ACCORDING TO	G2596	12	PREP		Greek	Virtually all manuscripts						
+1Pe1:3	3	1Pe1:3.13		τὸ	to	THE	G3588	13	T-ASN		Greek	Virtually all manuscripts						
+1Pe1:3	3	1Pe1:3.14		πολὺ	polu	GREAT	G4183	14	A-ASN		Greek	Virtually all manuscripts						
+1Pe1:3	3	1Pe1:3.15		αὐτοῦ	autou	OF HIM	G0846	15	P-GSM		Greek	Virtually all manuscripts						
+1Pe1:3	3	1Pe1:3.16		ἔλεος	eleos	MERCY	G1656	16	N-ASN		Greek	Virtually all manuscripts						
+1Pe1:3	3	1Pe1:3.17		ἀναγεννήσας	anagennēsas	HAVING BEGOTTEN AGAIN	G0313	17	V-AAP-NSM		Greek	Virtually all manuscripts						
+1Pe1:3	3	1Pe1:3.18		ἡμᾶς	hēmas	US	G3165	18	P-1AP		Greek	Virtually all manuscripts						
+1Pe1:3	3	1Pe1:3.19		εἰς	eis	TO	G1519	19	PREP		Greek	Virtually all manuscripts						
+1Pe1:3	3	1Pe1:3.20		ἐλπίδα	elpida	A HOPE	G1680	20	N-ASF		Greek	Virtually all manuscripts						
+1Pe1:3	3	1Pe1:3.21		ζῶσαν	zōsan	LIVING	G2198	21	V-PAP-ASF		Greek	Virtually all manuscripts						
+1Pe1:3	3	1Pe1:3.22		δι᾽	di᾽	THROUGH	G1223	22	PREP		Greek	Virtually all manuscripts						
+1Pe1:3	3	1Pe1:3.23		ἀναστάσεως	anastaseōs	[THE] RESURRECTION	G0386	23	N-GSF		Greek	Virtually all manuscripts						
+1Pe1:3	3	1Pe1:3.24		Ἰησοῦ	Iēsou	OF JESUS	G2424G	24	N-GSM-P		Greek	Virtually all manuscripts						
+1Pe1:3	3	1Pe1:3.25		Χριστοῦ	Christou	CHRIST	G5547	25	N-GSM-T		Greek	Virtually all manuscripts						
+1Pe1:3	3	1Pe1:3.26		ἐκ	ek	OUT FROM	G1537	26	PREP		Greek	Virtually all manuscripts						
+1Pe1:3	3	1Pe1:3.27		νεκρῶν,	nekrōn	[THE] DEAD,	G3498	27	A-GPM		Greek	Virtually all manuscripts						
+1Pe1:4	4	1Pe1:4.01		εἰς	eis	TO	G1519	1	PREP		Greek	Virtually all manuscripts						
+1Pe1:4	4	1Pe1:4.02		κληρονομίαν	klēronomian	AN INHERITANCE	G2817	2	N-ASF		Greek	Virtually all manuscripts						
+1Pe1:4	4	1Pe1:4.03		ἄφθαρτον	aphtharton	IMPERISHABLE	G0862	3	A-ASF		Greek	Virtually all manuscripts						
+1Pe1:4	4	1Pe1:4.04		καὶ	kai	AND	G2532	4	CONJ		Greek	Virtually all manuscripts						
+1Pe1:4	4	1Pe1:4.05		ἀμίαντον	amianton	UNDEFILED	G0283	5	A-ASF		Greek	Virtually all manuscripts						
+1Pe1:4	4	1Pe1:4.06		καὶ	kai	AND	G2532	6	CONJ		Greek	Virtually all manuscripts						
+1Pe1:4	4	1Pe1:4.07		ἀμάραντον	amaranton	UNFADING	G0263	7	A-ASF		Greek	Virtually all manuscripts						
+1Pe1:4	4	1Pe1:4.08		τετηρημένην	tetērēmenēn	RESERVED	G5083I	8	V-RPP-ASF		Greek	Virtually all manuscripts						
+1Pe1:4	4	1Pe1:4.09		ἐν	en	IN	G1722	9	PREP		Greek	Virtually all manuscripts						
+1Pe1:4	4	1Pe1:4.10		οὐρανοῖς	ouranois	[THE] HEAVENS	G3772	10	N-DPM		Greek	Virtually all manuscripts						
+1Pe1:4	4	1Pe1:4.11		εἰς	eis	FOR	G1519	11	PREP		Greek	Virtually all manuscripts						
+1Pe1:4	4	1Pe1:4.12		ὑμᾶς	humas	YOU	G4771	12	P-2AP		Greek	Early and common manuscripts, not outlier						
+1Pe1:5	5	1Pe1:5.01		τοὺς	tous	WHO	G3588	1	T-APM		Greek	Virtually all manuscripts						
+1Pe1:5	5	1Pe1:5.02		ἐν	en	BY	G1722	2	PREP		Greek	Virtually all manuscripts						
+1Pe1:5	5	1Pe1:5.03		δυνάμει	dunamei	[THE] POWER	G1411	3	N-DSF		Greek	Virtually all manuscripts						
+1Pe1:5	5	1Pe1:5.04		θεοῦ	theou	OF GOD	G2316	4	N-GSM-T		Greek	Virtually all manuscripts						
+1Pe1:5	5	1Pe1:5.05		φρουρουμένους	phrouroumenous	[ARE] BEING GUARDED	G5432	5	V-PPP-APM		Greek	Virtually all manuscripts						
+1Pe1:5	5	1Pe1:5.06		διὰ	dia	THROUGH	G1223	6	PREP		Greek	Virtually all manuscripts						
+1Pe1:5	5	1Pe1:5.07		πίστεως	pisteōs	FAITH	G4102G	7	N-GSF		Greek	Virtually all manuscripts						
+1Pe1:5	5	1Pe1:5.08		εἰς	eis	FOR	G1519	8	PREP		Greek	Virtually all manuscripts						
+1Pe1:5	5	1Pe1:5.09		σωτηρίαν	sōtērian	[THE] SALVATION	G4991	9	N-ASF		Greek	Virtually all manuscripts						
+1Pe1:5	5	1Pe1:5.10		ἑτοίμην	hetoimēn	READY	G2092	10	A-ASF		Greek	Virtually all manuscripts						
+1Pe1:5	5	1Pe1:5.11		ἀποκαλυφθῆναι	apokaluphthēnai	TO BE REVEALED	G0601	11	V-APN		Greek	Virtually all manuscripts						
+1Pe1:5	5	1Pe1:5.12		ἐν	en	IN	G1722	12	PREP		Greek	Virtually all manuscripts						
+1Pe1:5	5	1Pe1:5.13		καιρῷ	kairō	[THE] TIME	G2540	13	N-DSM		Greek	Virtually all manuscripts						
+1Pe1:5	5	1Pe1:5.14		ἐσχάτῳ·	eschatō	LAST;	G2078	14	A-DSM		Greek	Virtually all manuscripts						
+1Pe1:6	6	1Pe1:6.01		ἐν	en	IN	G1722	1	PREP		Greek	Virtually all manuscripts						
+1Pe1:6	6	1Pe1:6.02		ᾧ	hō	WHICH	G3739	2	R-DSM		Greek	Virtually all manuscripts						
+1Pe1:6	6	1Pe1:6.03		ἀγαλλιᾶσθε	agalliasthe	YOU GREATLY REJOICE	G0021	3	V-PNI-2P		Greek	Virtually all manuscripts						
+1Pe1:6	6	1Pe1:6.04		ὀλίγον	oligon	FOR A LITTLE WHILE	G3641	4	A-ASN		Greek	Virtually all manuscripts						
+1Pe1:6	6	1Pe1:6.05		ἄρτι,	arti	AT PRESENT,	G0737	5	ADV		Greek	Virtually all manuscripts						
+1Pe1:6	6	1Pe1:6.06		εἰ	ei	IF	G1487G	6	COND		Greek	Virtually all manuscripts						
+1Pe1:6	6	1Pe1:6.07		δέον	deon	BEING NECESSARY	G1163	7	V-PAP-NSN		Greek	Virtually all manuscripts						
+1Pe1:6	6	1Pe1:6.08		ἐστίν,	estin	IT IS,	G1510	8	V-PAI-3S		Greek	Virtually all manuscripts						
+1Pe1:6	6	1Pe1:6.09		λυπηθέντες	lupēthentes	HAVING BEEN PUT TO GRIEF	G3076	9	V-APP-NPM		Greek	Early and common manuscripts, not outlier						
+1Pe1:6	6	1Pe1:6.10		ἐν	en	BY	G1722	10	PREP		Greek	Virtually all manuscripts						
+1Pe1:6	6	1Pe1:6.11		ποικίλοις	poikilois	VARIOUS	G4164	11	A-DPM		Greek	Virtually all manuscripts						
+1Pe1:6	6	1Pe1:6.12		πειρασμοῖς	peirasmois	TRIALS	G3986H	12	N-DPM		Greek	Virtually all manuscripts						
+1Pe1:7	7	1Pe1:7.01		ἵνα	ina	SO THAT	G2443	1	CONJ		Greek	Virtually all manuscripts						
+1Pe1:7	7	1Pe1:7.02		τὸ	to	THE	G3588	2	T-NSN		Greek	Virtually all manuscripts						
+1Pe1:7	7	1Pe1:7.03		δοκίμιον	dokimion	PROVEN GENUINENESS	G1383	3	N-NSN		Greek	Virtually all manuscripts						
+1Pe1:7	7	1Pe1:7.04		ὑμῶν	humōn	OF YOUR	G4771	4	P-2GP		Greek	Virtually all manuscripts						
+1Pe1:7	7	1Pe1:7.05		τῆς	tēs	<THE>	G3588	5	T-GSF		Greek	Virtually all manuscripts						
+1Pe1:7	7	1Pe1:7.06		πίστεως	pisteōs	FAITH	G4102G	6	N-GSF		Greek	Virtually all manuscripts						
+1Pe1:7	7	1Pe1:7.07		πολυτιμότερον	polutimoteron	MORE PRECIOUS	G4186	7	A-NSN-C		Greek	Early manuscripts, not common or outlier						
+1Pe1:7	7	1Pe1:7.08		χρυσίου	chrusiou	THAN GOLD	G5553	8	N-GSN		Greek	Virtually all manuscripts						
+1Pe1:7	7	1Pe1:7.09		τοῦ	tou	WHICH	G3588	9	T-GSN		Greek	Virtually all manuscripts						
+1Pe1:7	7	1Pe1:7.10		ἀπολλυμένου	apollumenou	IS PERISHING	G0622	10	V-PMP-GSN		Greek	Virtually all manuscripts						
+1Pe1:7	7	1Pe1:7.11		διὰ	dia	THROUGH	G1223	11	PREP		Greek	Virtually all manuscripts						
+1Pe1:7	7	1Pe1:7.12		πυρὸς	puros	FIRE	G4442	12	N-GSN		Greek	Virtually all manuscripts						
+1Pe1:7	7	1Pe1:7.13		δὲ	de	THOUGH	G1161	13	CONJ		Greek	Virtually all manuscripts						
+1Pe1:7	7	1Pe1:7.14		δοκιμαζομένου	dokimazomenou	BEING REFINED	G1381	14	V-PPP-GSN		Greek	Virtually all manuscripts						
+1Pe1:7	7	1Pe1:7.15		εὑρεθῇ	heurethē	IT MAY BE DISCOVERED	G2147	15	V-APS-3S		Greek	Virtually all manuscripts						
+1Pe1:7	7	1Pe1:7.16		εἰς	eis	TOWARDS	G1519	16	PREP		Greek	Virtually all manuscripts						
+1Pe1:7	7	1Pe1:7.17		ἔπαινον	epainon	PRAISE	G1868	17	N-ASM		Greek	Virtually all manuscripts						
+1Pe1:7	7	1Pe1:7.18		καὶ	kai	AND	G2532	18	CONJ		Greek	Virtually all manuscripts						
+1Pe1:7	7	1Pe1:7.19		εἰς	eis	TOWARDS	G1519	19	PREP		Greek	Outlier manuscripts only (minor variation)						
+1Pe1:7	7	1Pe1:7.20		δόξαν	doxan	GLORY	G1391	20	N-ASF		Greek	Virtually all manuscripts						
+1Pe1:7	7	1Pe1:7.21		καὶ	kai	AND	G2532	21	CONJ		Greek	Virtually all manuscripts						
+1Pe1:7	7	1Pe1:7.22		τιμὴν	timēn	HONOR	G5092	22	N-ASF		Greek	Virtually all manuscripts						
+1Pe1:7	7	1Pe1:7.23		ἐν	en	IN	G1722	23	PREP		Greek	Virtually all manuscripts						
+1Pe1:7	7	1Pe1:7.24		ἀποκαλύψει	apokalupsei	[THE] REVELATION	G0602	24	N-DSF		Greek	Virtually all manuscripts						
+1Pe1:7	7	1Pe1:7.25		Ἰησοῦ	Iēsou	OF JESUS	G2424G	25	N-GSM-P		Greek	Virtually all manuscripts						
+1Pe1:7	7	1Pe1:7.26		Χριστοῦ·	Christou	CHRIST;	G5547	26	N-GSM-T		Greek	Virtually all manuscripts						
+1Pe1:8	8	1Pe1:8.01		ὃν	hon	WHOM	G3739	1	R-ASM		Greek	Virtually all manuscripts						
+1Pe1:8	8	1Pe1:8.02		οὐκ	ouk	NOT	G3756	2	PRT-N		Greek	Virtually all manuscripts						
+1Pe1:8	8	1Pe1:8.03		ἰδόντες	idontes	HAVING SEEN	G1492H	3	V-2AAP-NPM		Greek	Early manuscripts, not common or outlier						
+1Pe1:8	8	1Pe1:8.04		ἀγαπᾶτε,	agapate	YOU LOVE,	G0025	4	V-PAI-2P		Greek	Virtually all manuscripts						
+1Pe1:8	8	1Pe1:8.05		εἰς	eis	ON	G1519	5	PREP		Greek	Virtually all manuscripts						
+1Pe1:8	8	1Pe1:8.06		ὃν	hon	WHOM	G3739	6	R-ASM		Greek	Virtually all manuscripts						
+1Pe1:8	8	1Pe1:8.07		ἄρτι	arti	NOW [THOUGH]	G0737	7	ADV		Greek	Virtually all manuscripts						
+1Pe1:8	8	1Pe1:8.08		μὴ	mē	NOT	G3361	8	PRT-N		Greek	Virtually all manuscripts						
+1Pe1:8	8	1Pe1:8.09		ὁρῶντες	horōntes	SEEING	G3708	9	V-PAP-NPM		Greek	Virtually all manuscripts						
+1Pe1:8	8	1Pe1:8.10		πιστεύοντες	pisteuontes	BELIEVING	G4100	10	V-PAP-NPM		Greek	Virtually all manuscripts						
+1Pe1:8	8	1Pe1:8.11		δὲ	de	NOW	G1161	11	CONJ		Greek	Virtually all manuscripts						
+1Pe1:8	8	1Pe1:8.12		ἀγαλλιᾶσθε	agalliasthe	YOU YOURSELF REJOICE	G0021	12	V-PNI-2P		Greek	Early and common manuscripts, not outlier						
+1Pe1:8	8	1Pe1:8.13		χαρᾷ	chara	WITH JOY	G5479	13	N-DSF		Greek	Virtually all manuscripts						
+1Pe1:8	8	1Pe1:8.14		ἀνεκλαλήτῳ	aneklalētō	INEXPRESSIBLE	G0412	14	A-DSF		Greek	Virtually all manuscripts						
+1Pe1:8	8	1Pe1:8.15		καὶ	kai	AND	G2532	15	CONJ		Greek	Virtually all manuscripts						
+1Pe1:8	8	1Pe1:8.16		δεδοξασμένῃ,	dedoxasmenē	GLORY-FILLED,	G1392	16	V-RPP-DSF		Greek	Virtually all manuscripts						
+1Pe1:9	9	1Pe1:9.01		κομιζόμενοι	komizomenoi	RECEIVING	G2865	1	V-PMP-NPM		Greek	Virtually all manuscripts						
+1Pe1:9	9	1Pe1:9.02		τὸ	to	THE	G3588	2	T-ASN		Greek	Virtually all manuscripts						
+1Pe1:9	9	1Pe1:9.03		τέλος	telos	OUTCOME	G5056	3	N-ASN		Greek	Virtually all manuscripts						
+1Pe1:9	9	1Pe1:9.04		τῆς	tēs	OF THE	G3588	4	T-GSF		Greek	Virtually all manuscripts						
+1Pe1:9	9	1Pe1:9.05		πίστεως	pisteōs	FAITH	G4102G	5	N-GSF		Greek	Virtually all manuscripts						
+1Pe1:9	9	1Pe1:9.06		ὑμῶν,	humōn	OF YOU,	G4771	6	P-2GP		Greek	Virtually all manuscripts						
+1Pe1:9	9	1Pe1:9.07		σωτηρίαν	sōtērian	[THE] SALVATION	G4991	7	N-ASF		Greek	Virtually all manuscripts						
+1Pe1:9	9	1Pe1:9.08		ψυχῶν·	psuchōn	OF [YOUR] SOULS;	G5590G	8	N-GPF		Greek	Virtually all manuscripts						
+1Pe1:10	10	1Pe1:10.01		περὶ	peri	CONCERNING	G4012	1	PREP		Greek	Virtually all manuscripts						
+1Pe1:10	10	1Pe1:10.02		ἧς	hēs	THIS	G3739	2	R-GSF		Greek	Virtually all manuscripts						
+1Pe1:10	10	1Pe1:10.03		σωτηρίας	sōtērias	SALVATION	G4991	3	N-GSF		Greek	Virtually all manuscripts						
+1Pe1:10	10	1Pe1:10.04		ἐξεζήτησαν	exezētēsan	SOUGHT OUT	G1567	4	V-AAI-3P		Greek	Virtually all manuscripts						
+1Pe1:10	10	1Pe1:10.05		καὶ	kai	AND	G2532	5	CONJ		Greek	Virtually all manuscripts						
+1Pe1:10	10	1Pe1:10.06		ἐξηραύνησαν	exēraunēsan	SEARCHED OUT DILIGENTLY	G1830	6	V-AAI-3P		Greek	Virtually all manuscripts						
+1Pe1:10	10	1Pe1:10.07		προφῆται	prophētai	[THE] PROPHETS	G4396	7	N-NPM		Greek	Virtually all manuscripts						
+1Pe1:10	10	1Pe1:10.08		οἱ	hoi	<THE>	G3588	8	T-NPM		Greek	Virtually all manuscripts						
+1Pe1:10	10	1Pe1:10.09		περὶ	peri	OF	G4012	9	PREP		Greek	Virtually all manuscripts						
+1Pe1:10	10	1Pe1:10.10		τῆς	tēs	THE	G3588	10	T-GSF		Greek	Virtually all manuscripts						
+1Pe1:10	10	1Pe1:10.11		εἰς	eis	TOWARD	G1519	11	PREP		Greek	Virtually all manuscripts						
+1Pe1:10	10	1Pe1:10.12		ὑμᾶς	humas	YOU	G4771	12	P-2AP		Greek	Virtually all manuscripts						
+1Pe1:10	10	1Pe1:10.13		χάριτος	charitos	GRACE	G5485	13	N-GSF		Greek	Virtually all manuscripts						
+1Pe1:10	10	1Pe1:10.14		προφητεύσαντες,	prophēteusantes	HAVING PROPHESIED,	G4395	14	V-AAP-NPM		Greek	Virtually all manuscripts						
+1Pe1:11	11	1Pe1:11.01		ἐραυνῶντες	eraunōntes	INQUIRING	G2045	1	V-PAP-NPM		Greek	Virtually all manuscripts						
+1Pe1:11	11	1Pe1:11.02		εἰς	eis	INTO	G1519	2	PREP		Greek	Virtually all manuscripts						
+1Pe1:11	11	1Pe1:11.03		τίνα	tina	WHAT	G5101	3	I-ASM		Greek	Virtually all manuscripts						
+1Pe1:11	11	1Pe1:11.04		ἢ	ē	OR	G2228	4	CONJ		Greek	Virtually all manuscripts						
+1Pe1:11	11	1Pe1:11.05		ποῖον	poion	WHAT MANNER OF	G4169	5	I-ASM		Greek	Virtually all manuscripts						
+1Pe1:11	11	1Pe1:11.06		καιρὸν	kairon	TIME	G2540	6	N-ASM		Greek	Virtually all manuscripts						
+1Pe1:11	11	1Pe1:11.07		ἐδήλου	edēlou	WAS SIGNIFYING	G1213	7	V-IAI-3S		Greek	Virtually all manuscripts						
+1Pe1:11	11	1Pe1:11.08		τὸ	to	THE	G3588	8	T-NSN		Greek	Virtually all manuscripts						
+1Pe1:11	11	1Pe1:11.09		ἐν	en	IN	G1722	9	PREP		Greek	Virtually all manuscripts						
+1Pe1:11	11	1Pe1:11.10		αὐτοῖς	autois	THEM	G0846	10	P-DPM		Greek	Virtually all manuscripts						
+1Pe1:11	11	1Pe1:11.11		πνεῦμα	pneuma	SPIRIT	G4151G	11	N-NSN		Greek	Virtually all manuscripts						
+1Pe1:11	11	1Pe1:11.12		Χριστοῦ	Christou	OF CHRIST	G5547	12	N-GSM-T		Greek	Virtually all manuscripts						
+1Pe1:11	11	1Pe1:11.13		προμαρτυρόμενον	promarturomenon	TESTIFYING BEFOREHAND	G4303	13	V-PNP-NSN		Greek	Virtually all manuscripts						
+1Pe1:11	11	1Pe1:11.14		τὰ	ta	<THE>	G3588	14	T-APN		Greek	Virtually all manuscripts						
+1Pe1:11	11	1Pe1:11.15		εἰς	eis	UNTO	G1519	15	PREP		Greek	Virtually all manuscripts						
+1Pe1:11	11	1Pe1:11.16		Χριστὸν	Christon	CHRIST'S	G5547	16	N-ASM-T		Greek	Virtually all manuscripts						
+1Pe1:11	11	1Pe1:11.17		παθήματα	pathēmata	SUFFERINGS	G3804	17	N-APN		Greek	Virtually all manuscripts						
+1Pe1:11	11	1Pe1:11.18		καὶ	kai	AND	G2532	18	CONJ		Greek	Virtually all manuscripts						
+1Pe1:11	11	1Pe1:11.19		τὰς	tas	THE	G3588	19	T-APF		Greek	Virtually all manuscripts						
+1Pe1:11	11	1Pe1:11.20		μετὰ	meta	AFTER	G3326	20	PREP		Greek	Virtually all manuscripts						
+1Pe1:11	11	1Pe1:11.21		ταῦτα	tauta	THESE	G3778	21	D-APN		Greek	Virtually all manuscripts						
+1Pe1:11	11	1Pe1:11.22		δόξας·	doxas	GLORIES;	G1391	22	N-APF		Greek	Virtually all manuscripts						
+1Pe1:12	12	1Pe1:12.01		οἷς	hois	TO WHOM	G3739	1	R-DPM		Greek	Virtually all manuscripts						
+1Pe1:12	12	1Pe1:12.02		ἀπεκαλύφθη	apekaluphthē	IT WAS REVEALED	G0601	2	V-API-3S		Greek	Virtually all manuscripts						
+1Pe1:12	12	1Pe1:12.03		ὅτι	hoti	THAT	G3754G	3	CONJ		Greek	Virtually all manuscripts						
+1Pe1:12	12	1Pe1:12.04		οὐχ	ouch	NOT	G3756	4	PRT-N		Greek	Virtually all manuscripts						
+1Pe1:12	12	1Pe1:12.05		ἑαυτοῖς	he'autois	THEMSELVES	G1438	5	F-3DPM		Greek	Virtually all manuscripts						
+1Pe1:12	12	1Pe1:12.06		ὑμῖν	humin	YOU	G4771	6	P-2DP		Greek	Early manuscripts, not common or outlier						
+1Pe1:12	12	1Pe1:12.07		δὲ	de	HOWEVER	G1161	7	CONJ		Greek	Virtually all manuscripts						
+1Pe1:12	12	1Pe1:12.08		διηκόνουν	diēkonoun	THEY WERE SERVING	G1247	8	V-IAI-3P		Greek	Virtually all manuscripts						
+1Pe1:12	12	1Pe1:12.09		αὐτά,	auta	IN THOSE THINGS	G0846	9	P-APN		Greek	Virtually all manuscripts						
+1Pe1:12	12	1Pe1:12.10		ἃ	ha	WHICH	G3739	10	R-NPN		Greek	Virtually all manuscripts						
+1Pe1:12	12	1Pe1:12.11		νῦν	nun	NOW	G3568	11	ADV		Greek	Virtually all manuscripts						
+1Pe1:12	12	1Pe1:12.12		ἀνηγγέλη	anēngelē	HAVE BEEN PROCLAIMED	G0312	12	V-2API-3S		Greek	Virtually all manuscripts						
+1Pe1:12	12	1Pe1:12.13		ὑμῖν	humin	TO YOU	G4771	13	P-2DP		Greek	Virtually all manuscripts						
+1Pe1:12	12	1Pe1:12.14		διὰ	dia	THROUGH	G1223	14	PREP		Greek	Virtually all manuscripts						
+1Pe1:12	12	1Pe1:12.15		τῶν	tōn	THOSE	G3588	15	T-GPM		Greek	Virtually all manuscripts						
+1Pe1:12	12	1Pe1:12.16		εὐαγγελισαμένων	euangelisamenōn	HAVING EVANGELISED	G2097	16	V-AMP-GPM		Greek	Virtually all manuscripts						
+1Pe1:12	12	1Pe1:12.17		ὑμᾶς	humas	YOU	G4771	17	P-2AP		Greek	Virtually all manuscripts						
+1Pe1:12	12	1Pe1:12.18		ἐν	en	BY	G1722	18	PREP		Greek	Virtually all manuscripts						
+1Pe1:12	12	1Pe1:12.19		πνεύματι	pneumati	[THE] SPIRIT	G4151G	19	N-DSN		Greek	Virtually all manuscripts						
+1Pe1:12	12	1Pe1:12.20		ἁγίῳ	hagiō	HOLY	G0040G	20	A-DSN		Greek	Virtually all manuscripts						
+1Pe1:12	12	1Pe1:12.21		ἀποσταλέντι	apostalenti	HAVING BEEN SENT	G0649	21	V-2APP-DSN		Greek	Virtually all manuscripts						
+1Pe1:12	12	1Pe1:12.22		ἀπ᾽	ap᾽	FROM	G0575	22	PREP		Greek	Virtually all manuscripts						
+1Pe1:12	12	1Pe1:12.23		οὐρανοῦ,	ouranou	HEAVEN,	G3772	23	N-GSM		Greek	Virtually all manuscripts						
+1Pe1:12	12	1Pe1:12.24		εἰς	eis	INTO	G1519	24	PREP		Greek	Virtually all manuscripts						
+1Pe1:12	12	1Pe1:12.25		ἃ	ha	WHICH	G3739	25	R-APN		Greek	Virtually all manuscripts						
+1Pe1:12	12	1Pe1:12.26		ἐπιθυμοῦσιν	epithumousin	DESIRE	G1937	26	V-PAI-3P		Greek	Virtually all manuscripts						
+1Pe1:12	12	1Pe1:12.27		ἄγγελοι	angeloi	ANGELS	G0032G	27	N-NPM		Greek	Virtually all manuscripts						
+1Pe1:12	12	1Pe1:12.28		παρακύψαι.¶	parakupsai	TO LOOK.	G3879	28	V-AAN		Greek	Virtually all manuscripts						
+1Pe1:13	13	1Pe1:13.01		Διὸ	Dio	THEREFORE	G1352	1	CONJ		Greek	Virtually all manuscripts						
+1Pe1:13	13	1Pe1:13.02		ἀναζωσάμενοι	anazōsamenoi	HAVING GIRDED UP	G0328	2	V-AMP-NPM		Greek	Virtually all manuscripts						
+1Pe1:13	13	1Pe1:13.03		τὰς	tas	THE	G3588	3	T-APF		Greek	Virtually all manuscripts						
+1Pe1:13	13	1Pe1:13.04		ὀσφύας	osphuas	LOINS	G3751	4	N-APF		Greek	Virtually all manuscripts						
+1Pe1:13	13	1Pe1:13.05		τῆς	tēs	OF THE	G3588	5	T-GSF		Greek	Virtually all manuscripts						
+1Pe1:13	13	1Pe1:13.06		διανοίας	dianoias	MIND	G1271	6	N-GSF		Greek	Virtually all manuscripts						
+1Pe1:13	13	1Pe1:13.07		ὑμῶν,	humōn	OF YOU,	G4771	7	P-2GP		Greek	Virtually all manuscripts						
+1Pe1:13	13	1Pe1:13.08		νήφοντες,	nēphontes	BEING SOBER-MINDED,	G3525	8	V-PAP-NPM		Greek	Virtually all manuscripts						
+1Pe1:13	13	1Pe1:13.09		τελείως	teleiōs	FULLY	G5049	9	ADV		Greek	Virtually all manuscripts						
+1Pe1:13	13	1Pe1:13.10		ἐλπίσατε	elpisate	DO SET [YOUR] HOPE	G1679	10	V-AAM-2P		Greek	Virtually all manuscripts						
+1Pe1:13	13	1Pe1:13.11		ἐπὶ	epi	UPON	G1909	11	PREP		Greek	Virtually all manuscripts						
+1Pe1:13	13	1Pe1:13.12		τὴν	tēn	WHICH	G3588	12	T-ASF		Greek	Virtually all manuscripts						
+1Pe1:13	13	1Pe1:13.13		φερομένην	pheromenēn	IS BEING BROUGHT	G5342	13	V-PPP-ASF		Greek	Virtually all manuscripts						
+1Pe1:13	13	1Pe1:13.14		ὑμῖν	humin	TO YOU	G4771	14	P-2DP		Greek	Virtually all manuscripts						
+1Pe1:13	13	1Pe1:13.15		χάριν	charin	GRACE	G5485	15	N-ASF		Greek	Virtually all manuscripts						
+1Pe1:13	13	1Pe1:13.16		ἐν	en	IN	G1722	16	PREP		Greek	Virtually all manuscripts						
+1Pe1:13	13	1Pe1:13.17		ἀποκαλύψει	apokalupsei	[THE] REVELATION	G0602	17	N-DSF		Greek	Virtually all manuscripts						
+1Pe1:13	13	1Pe1:13.18		Ἰησοῦ	Iēsou	OF JESUS	G2424G	18	N-GSM-P		Greek	Virtually all manuscripts						
+1Pe1:13	13	1Pe1:13.19		Χριστοῦ.	Christou	CHRIST.	G5547	19	N-GSM-T		Greek	Virtually all manuscripts						
+1Pe1:14	14	1Pe1:14.01		ὡς	hōs	AS	G5613	1	PRT		Greek	Virtually all manuscripts						
+1Pe1:14	14	1Pe1:14.02		τέκνα	tekna	CHILDREN	G5043	2	N-NPN		Greek	Virtually all manuscripts						
+1Pe1:14	14	1Pe1:14.03		ὑπακοῆς	hupakoēs	OF OBEDIENCE	G5218	3	N-GSF		Greek	Virtually all manuscripts						
+1Pe1:14	14	1Pe1:14.04		μὴ	mē	NOT	G3361	4	PRT-N		Greek	Virtually all manuscripts						
+1Pe1:14	14	1Pe1:14.05		συσχηματιζόμενοι	suschēmatizomenoi	FASHIONING YOURSELVES	G4964	5	V-PEP-NPM		Greek	Virtually all manuscripts						
+1Pe1:14	14	1Pe1:14.06		ταῖς	tais	TO THE	G3588	6	T-DPF		Greek	Virtually all manuscripts						
+1Pe1:14	14	1Pe1:14.07		πρότερον	proteron	FORMER	G4386	7	ADV-C		Greek	Virtually all manuscripts						
+1Pe1:14	14	1Pe1:14.08		ἐν	en	IN	G1722	8	PREP		Greek	Virtually all manuscripts						
+1Pe1:14	14	1Pe1:14.09		τῇ	tē	THE	G3588	9	T-DSF		Greek	Virtually all manuscripts						
+1Pe1:14	14	1Pe1:14.10		ἀγνοίᾳ	agnoia	IGNORANCE	G0052	10	N-DSF		Greek	Virtually all manuscripts						
+1Pe1:14	14	1Pe1:14.11		ὑμῶν	humōn	OF YOU	G4771	11	P-2GP		Greek	Virtually all manuscripts						
+1Pe1:14	14	1Pe1:14.12		ἐπιθυμίαις,	epithumiais	DESIRES,	G1939	12	N-DPF		Greek	Virtually all manuscripts						
+1Pe1:15	15	1Pe1:15.01		ἀλλὰ	alla	BUT	G0235	1	CONJ		Greek	Virtually all manuscripts						
+1Pe1:15	15	1Pe1:15.02		κατὰ	kata	AS	G2596	2	PREP		Greek	Virtually all manuscripts						
+1Pe1:15	15	1Pe1:15.03		τὸν	ton	THE [ONE]	G3588	3	T-ASM		Greek	Virtually all manuscripts						
+1Pe1:15	15	1Pe1:15.04		καλέσαντα	kalesanta	HAVING CALLED	G2564G	4	V-AAP-ASM		Greek	Virtually all manuscripts						
+1Pe1:15	15	1Pe1:15.05		ὑμᾶς	humas	YOU	G4771	5	P-2AP		Greek	Virtually all manuscripts						
+1Pe1:15	15	1Pe1:15.06		ἅγιον	hagion	[IS] HOLY	G0040G	6	A-ASM		Greek	Virtually all manuscripts						
+1Pe1:15	15	1Pe1:15.07		καὶ	kai	ALSO	G2532	7	CONJ		Greek	Virtually all manuscripts						
+1Pe1:15	15	1Pe1:15.08		αὐτοὶ	autoi	YOURSELVES	G0846	8	P-NPM		Greek	Virtually all manuscripts						
+1Pe1:15	15	1Pe1:15.09		ἅγιοι	hagioi	HOLY	G0040G	9	A-NPM		Greek	Virtually all manuscripts						
+1Pe1:15	15	1Pe1:15.10		ἐν	en	IN	G1722	10	PREP		Greek	Virtually all manuscripts						
+1Pe1:15	15	1Pe1:15.11		πάσῃ	pasē	ALL	G3956	11	A-DSF		Greek	Virtually all manuscripts						
+1Pe1:15	15	1Pe1:15.12		ἀναστροφῇ	anastrophē	[YOUR] CONDUCT	G0391	12	N-DSF		Greek	Virtually all manuscripts						
+1Pe1:15	15	1Pe1:15.13		γενήθητε,	genēthēte	DO BE,	G1096	13	V-AOM-2P		Greek	Virtually all manuscripts						
+1Pe1:16	16	1Pe1:16.01		διότι	dioti	BECAUSE	G1360	1	CONJ		Greek	Virtually all manuscripts						
+1Pe1:16	16	1Pe1:16.02		γέγραπται·	gegraptai	IT HAS BEEN WRITTEN:	G1125	2	V-RPI-3S		Greek	Virtually all manuscripts						
+1Pe1:16	16	1Pe1:16.03		ὅτι	hoti	THAT	G3754G	3	CONJ		Greek	Early and outlier manuscripts, not common						
+1Pe1:16	16	1Pe1:16.04		ἅγιοι	hagioi	HOLY	G0040G	4	A-NPM		Greek	Virtually all manuscripts						
+1Pe1:16	16	1Pe1:16.05		ἔσεσθε,	esesthe	YOU WILL BE,	G1510	5	V-FDI-2P		Greek	Early manuscripts, not common or outlier						
+1Pe1:16	16	1Pe1:16.06		ὅτι	hoti	BECAUSE	G3754H	6	CONJ		Greek	Virtually all manuscripts						
+1Pe1:16	16	1Pe1:16.07		ἐγὼ	egō	I MYSELF	G1473	7	P-1NS		Greek	Virtually all manuscripts						
+1Pe1:16	16	1Pe1:16.08		ἅγιος	hagios	HOLY	G0040G	8	A-NSM		Greek	Virtually all manuscripts						
+1Pe1:16	16	1Pe1:16.09		εἰμι.	eimi	AM.	G1510	9	V-PAI-1S		Greek	Early and common manuscripts, not outlier						
+1Pe1:17	17	1Pe1:17.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+1Pe1:17	17	1Pe1:17.02		εἰ	ei	IF	G1487G	2	COND		Greek	Virtually all manuscripts						
+1Pe1:17	17	1Pe1:17.03		πατέρα	patera	[AS] FATHER	G3962	3	N-ASM-T		Greek	Virtually all manuscripts						
+1Pe1:17	17	1Pe1:17.04		ἐπικαλεῖσθε	epikaleisthe	YOU CALL ON	G1941	4	V-PMI-2P		Greek	Virtually all manuscripts						
+1Pe1:17	17	1Pe1:17.05		τὸν	ton	THE [ONE]	G3588	5	T-ASM		Greek	Virtually all manuscripts						
+1Pe1:17	17	1Pe1:17.06		ἀπροσωπολήμπτως	aprosōpolēmptōs	IMPARTIALLY	G0678	6	ADV		Greek	Virtually all manuscripts						
+1Pe1:17	17	1Pe1:17.07		κρίνοντα	krinonta	JUDGING	G2919	7	V-PAP-ASM		Greek	Virtually all manuscripts						
+1Pe1:17	17	1Pe1:17.08		κατὰ	kata	ACCORDING TO	G2596	8	PREP		Greek	Virtually all manuscripts						
+1Pe1:17	17	1Pe1:17.09		τὸ	to	THE	G3588	9	T-ASN		Greek	Virtually all manuscripts						
+1Pe1:17	17	1Pe1:17.10		ἑκάστου	hekastou	OF EACH	G1538	10	A-GSM		Greek	Virtually all manuscripts						
+1Pe1:17	17	1Pe1:17.11		ἔργον,	ergon	WORK,	G2041	11	N-ASN		Greek	Virtually all manuscripts						
+1Pe1:17	17	1Pe1:17.12		ἐν	en	IN	G1722	12	PREP		Greek	Virtually all manuscripts						
+1Pe1:17	17	1Pe1:17.13		φόβῳ	phobō	FEAR	G5401	13	N-DSM		Greek	Virtually all manuscripts						
+1Pe1:17	17	1Pe1:17.14		τὸν	ton	DURING THE	G3588	14	T-ASM		Greek	Virtually all manuscripts						
+1Pe1:17	17	1Pe1:17.15		τῆς	tēs	OF THE	G3588	15	T-GSF		Greek	Virtually all manuscripts						
+1Pe1:17	17	1Pe1:17.16		παροικίας	paroikias	SOJOURN	G3940	16	N-GSF		Greek	Virtually all manuscripts						
+1Pe1:17	17	1Pe1:17.17		ὑμῶν	humōn	OF YOU	G4771	17	P-2GP		Greek	Virtually all manuscripts						
+1Pe1:17	17	1Pe1:17.18		χρόνον	chronon	TIME	G5550	18	N-ASM		Greek	Virtually all manuscripts						
+1Pe1:17	17	1Pe1:17.19		ἀναστράφητε·	anastraphēte	DO CONDUCT YOURSELVES;	G0390	19	V-2APM-2P		Greek	Virtually all manuscripts						
+1Pe1:18	18	1Pe1:18.01		εἰδότες	eidotes	KNOWING	G6063	1	V-RAP-NPM		Greek	Virtually all manuscripts						
+1Pe1:18	18	1Pe1:18.02		ὅτι	hoti	THAT	G3754G	2	CONJ		Greek	Virtually all manuscripts						
+1Pe1:18	18	1Pe1:18.03		οὐ	ou	NOT	G3756	3	PRT-N		Greek	Virtually all manuscripts						
+1Pe1:18	18	1Pe1:18.04		φθαρτοῖς,	phthartois	BY PERISHABLE THINGS —	G5349	4	A-DPN		Greek	Virtually all manuscripts						
+1Pe1:18	18	1Pe1:18.05		ἀργυρίῳ	arguriō	BY SILVER	G0694	5	N-DSN		Greek	Virtually all manuscripts						
+1Pe1:18	18	1Pe1:18.06		ἢ	ē	OR	G2228	6	CONJ		Greek	Virtually all manuscripts						
+1Pe1:18	18	1Pe1:18.07		χρυσίῳ,	chrusiō	BY GOLD —	G5553	7	N-DSN		Greek	Virtually all manuscripts						
+1Pe1:18	18	1Pe1:18.08		ἐλυτρώθητε	elutrōthēte	YOU WERE REDEEMED	G3084	8	V-API-2P		Greek	Virtually all manuscripts						
+1Pe1:18	18	1Pe1:18.09		ἐκ	ek	FROM	G1537	9	PREP		Greek	Virtually all manuscripts						
+1Pe1:18	18	1Pe1:18.10		τῆς	tēs	THE	G3588	10	T-GSF		Greek	Virtually all manuscripts						
+1Pe1:18	18	1Pe1:18.11		ματαίας	mataias	FUTILE	G3152	11	A-GSF		Greek	Virtually all manuscripts						
+1Pe1:18	18	1Pe1:18.12		ὑμῶν	humōn	OF YOU	G4771	12	P-2GP		Greek	Virtually all manuscripts						
+1Pe1:18	18	1Pe1:18.13		ἀναστροφῆς	anastrophēs	MANNER OF LIFE	G0391	13	N-GSF		Greek	Virtually all manuscripts						
+1Pe1:18	18	1Pe1:18.14		πατροπαραδότου,	patroparadotou	HANDED DOWN FROM [YOUR] FATHERS,	G3970	14	A-GSF		Greek	Virtually all manuscripts						
+1Pe1:19	19	1Pe1:19.01		ἀλλὰ	alla	BUT	G0235	1	CONJ		Greek	Virtually all manuscripts						
+1Pe1:19	19	1Pe1:19.02		τιμίῳ	timiō	BY [THE] PRECIOUS	G5093	2	A-DSN		Greek	Virtually all manuscripts						
+1Pe1:19	19	1Pe1:19.03		αἵματι	aimati	BLOOD	G0129G	3	N-DSN		Greek	Virtually all manuscripts						
+1Pe1:19	19	1Pe1:19.04		ὡς	hōs	AS	G5613	4	PRT		Greek	Virtually all manuscripts						
+1Pe1:19	19	1Pe1:19.05		ἀμνοῦ	amnou	OF A LAMB	G0286	5	N-GSM		Greek	Virtually all manuscripts						
+1Pe1:19	19	1Pe1:19.06		ἀμώμου	amōmou	WITHOUT BLEMISH	G0299	6	A-GSM		Greek	Virtually all manuscripts						
+1Pe1:19	19	1Pe1:19.07		καὶ	kai	AND	G2532	7	CONJ		Greek	Virtually all manuscripts						
+1Pe1:19	19	1Pe1:19.08		ἀσπίλου	aspilou	WITHOUT SPOT	G0784	8	A-GSM		Greek	Virtually all manuscripts						
+1Pe1:19	19	1Pe1:19.09		Χριστοῦ,	Christou	OF CHRIST,	G5547	9	N-GSM-T		Greek	Virtually all manuscripts						
+1Pe1:20	20	1Pe1:20.01		προεγνωσμένου	proegnōsmenou	FOREKNOWN	G4267	1	V-RPP-GSM		Greek	Virtually all manuscripts						
+1Pe1:20	20	1Pe1:20.02		μὲν	men	INDEED	G3303	2	PRT		Greek	Virtually all manuscripts						
+1Pe1:20	20	1Pe1:20.03		πρὸ	pro	BEFORE	G4253	3	PREP		Greek	Virtually all manuscripts						
+1Pe1:20	20	1Pe1:20.04		καταβολῆς	katabolēs	[THE] FOUNDATION	G2602	4	N-GSF		Greek	Virtually all manuscripts						
+1Pe1:20	20	1Pe1:20.05		κόσμου,	kosmou	[THE] WORLD,	G2889	5	N-GSM		Greek	Virtually all manuscripts						
+1Pe1:20	20	1Pe1:20.06		φανερωθέντος	phanerōthentos	HAVING BEEN REVEALED	G5319	6	V-APP-GSM		Greek	Virtually all manuscripts						
+1Pe1:20	20	1Pe1:20.07		δὲ	de	HOWEVER	G1161	7	CONJ		Greek	Virtually all manuscripts						
+1Pe1:20	20	1Pe1:20.08		ἐπ᾽	ep᾽	IN	G1909	8	PREP		Greek	Virtually all manuscripts						
+1Pe1:20	20	1Pe1:20.09		ἐσχάτου	eschatou	[THIS] LAST	G2078	9	A-GSM		Greek	Early manuscripts, not common or outlier						
+1Pe1:20	20	1Pe1:20.10		τῶν	tōn	OF THE	G3588	10	T-GPM		Greek	Virtually all manuscripts						
+1Pe1:20	20	1Pe1:20.11		χρόνων	chronōn	TIMES	G5550	11	N-GPM		Greek	Virtually all manuscripts						
+1Pe1:20	20	1Pe1:20.12		δι᾽	di᾽	FOR THE SAKE OF	G1223	12	PREP		Greek	Virtually all manuscripts						
+1Pe1:20	20	1Pe1:20.13		ὑμᾶς	humas	YOU	G4771	13	P-2AP		Greek	Virtually all manuscripts						
+1Pe1:21	21	1Pe1:21.01		τοὺς	tous	WHO	G3588	1	T-APM		Greek	Virtually all manuscripts						
+1Pe1:21	21	1Pe1:21.02		δι᾽	di᾽	THROUGH	G1223	2	PREP		Greek	Virtually all manuscripts						
+1Pe1:21	21	1Pe1:21.03		αὐτοῦ	autou	HIM	G0846	3	P-GSM		Greek	Virtually all manuscripts						
+1Pe1:21	21	1Pe1:21.04		πιστοὺς	pistous	BELIEVING	G4103	4	A-APM		Greek	Early manuscripts, not common or outlier						
+1Pe1:21	21	1Pe1:21.05		εἰς	eis	IN	G1519	5	PREP		Greek	Virtually all manuscripts						
+1Pe1:21	21	1Pe1:21.06		θεόν,	theon	GOD,	G2316	6	N-ASM-T		Greek	Virtually all manuscripts						
+1Pe1:21	21	1Pe1:21.07		τὸν	ton	THE [ONE]	G3588	7	T-ASM		Greek	Virtually all manuscripts						
+1Pe1:21	21	1Pe1:21.08		ἐγείραντα	egeiranta	HAVING RAISED UP	G1453	8	V-AAP-ASM		Greek	Virtually all manuscripts						
+1Pe1:21	21	1Pe1:21.09		αὐτὸν	auton	HIM	G0846	9	P-ASM		Greek	Virtually all manuscripts						
+1Pe1:21	21	1Pe1:21.10		ἐκ	ek	OUT FROM	G1537	10	PREP		Greek	Virtually all manuscripts						
+1Pe1:21	21	1Pe1:21.11		νεκρῶν	nekrōn	[THE] DEAD	G3498	11	A-GPM		Greek	Virtually all manuscripts						
+1Pe1:21	21	1Pe1:21.12		καὶ	kai	AND	G2532	12	CONJ		Greek	Virtually all manuscripts						
+1Pe1:21	21	1Pe1:21.13		δόξαν	doxan	GLORY	G1391	13	N-ASF		Greek	Virtually all manuscripts						
+1Pe1:21	21	1Pe1:21.14		αὐτῷ	autō	HIM	G0846	14	P-DSM		Greek	Virtually all manuscripts						
+1Pe1:21	21	1Pe1:21.15		δόντα,	donta	HAVING GIVEN,	G1325	15	V-2AAP-ASM		Greek	Virtually all manuscripts						
+1Pe1:21	21	1Pe1:21.16		ὥστε	hōste	SO AS FOR	G5620	16	CONJ		Greek	Virtually all manuscripts						
+1Pe1:21	21	1Pe1:21.17		τὴν	tēn	THE	G3588	17	T-ASF		Greek	Virtually all manuscripts						
+1Pe1:21	21	1Pe1:21.18		πίστιν	pistin	FAITH	G4102G	18	N-ASF		Greek	Virtually all manuscripts						
+1Pe1:21	21	1Pe1:21.19		ὑμῶν	humōn	OF YOU	G4771	19	P-2GP		Greek	Virtually all manuscripts						
+1Pe1:21	21	1Pe1:21.20		καὶ	kai	AND	G2532	20	CONJ		Greek	Virtually all manuscripts						
+1Pe1:21	21	1Pe1:21.21		ἐλπίδα	elpida	HOPE	G1680	21	N-ASF		Greek	Virtually all manuscripts						
+1Pe1:21	21	1Pe1:21.22		εἶναι	einai	TO BE	G1511	22	V-PAN		Greek	Virtually all manuscripts						
+1Pe1:21	21	1Pe1:21.23		εἰς	eis	IN	G1519	23	PREP		Greek	Virtually all manuscripts						
+1Pe1:21	21	1Pe1:21.24		θεόν.¶	theon	GOD.	G2316	24	N-ASM-T		Greek	Virtually all manuscripts						
+1Pe1:22	22	1Pe1:22.01		Τὰς	Tas	THE	G3588	1	T-APF		Greek	Virtually all manuscripts						
+1Pe1:22	22	1Pe1:22.02		ψυχὰς	psuchas	SOULS	G5590G	2	N-APF		Greek	Virtually all manuscripts						
+1Pe1:22	22	1Pe1:22.03		ὑμῶν	humōn	OF YOU	G4771	3	P-2GP		Greek	Virtually all manuscripts						
+1Pe1:22	22	1Pe1:22.04		ἡγνικότες	hēgnikotes	HAVING PURIFIED	G0048	4	V-RAP-NPM		Greek	Virtually all manuscripts						
+1Pe1:22	22	1Pe1:22.05		ἐν	en	BY	G1722	5	PREP		Greek	Virtually all manuscripts						
+1Pe1:22	22	1Pe1:22.06		τῇ	tē	<THE>	G3588	6	T-DSF		Greek	Virtually all manuscripts						
+1Pe1:22	22	1Pe1:22.07		ὑπακοῇ	hupakoē	OBEDIENCE	G5218	7	N-DSF		Greek	Virtually all manuscripts						
+1Pe1:22	22	1Pe1:22.08		τῆς	tēs	TO THE	G3588	8	T-GSF		Greek	Virtually all manuscripts						
+1Pe1:22	22	1Pe1:22.09		ἀληθείας	alētheias	TRUTH	G0225	9	N-GSF		Greek	Virtually all manuscripts						
+1Pe1:22	22	1Pe1:22.10		διὰ	dia	THROUGH	G1223	10	PREP		Greek	Common manuscripts, not early or outlier						
+1Pe1:22	22	1Pe1:22.11		πνεύματος	pneumatos	SPIRIT	G4151G	11	N-GSN		Greek	Common manuscripts, not early or outlier						
+1Pe1:22	22	1Pe1:22.12		εἰς	eis	UNTO	G1519	12	PREP		Greek	Virtually all manuscripts						
+1Pe1:22	22	1Pe1:22.13		φιλαδελφίαν	philadelphian	BROTHERLY LOVE	G5360	13	N-ASF		Greek	Virtually all manuscripts						
+1Pe1:22	22	1Pe1:22.14		ἀνυπόκριτον	anupokriton	SINCERE	G0505	14	A-ASF		Greek	Virtually all manuscripts						
+1Pe1:22	22	1Pe1:22.15		ἐκ	ek	OUT OF	G1537	15	PREP		Greek	Virtually all manuscripts						
+1Pe1:22	22	1Pe1:22.16		καθαρᾶς	katharas	PURITY	G2513	16	A-GSF		Greek	Virtually all manuscripts						
+1Pe1:22	22	1Pe1:22.17		καρδίας	kardias	OF HEART	G2588	17	N-GSF		Greek	Virtually all manuscripts						
+1Pe1:22	22	1Pe1:22.18		ἀλλήλους	allēlous	ONE ANOTHER	G0240	18	C-APM		Greek	Virtually all manuscripts						
+1Pe1:22	22	1Pe1:22.19		ἀγαπήσατε	agapēsate	DO LOVE	G0025	19	V-AAM-2P		Greek	Virtually all manuscripts						
+1Pe1:22	22	1Pe1:22.20		ἐκτενῶς·	ektenōs	FERVENTLY;	G1619	20	ADV		Greek	Virtually all manuscripts						
+1Pe1:23	23	1Pe1:23.01		ἀναγεγεννημένοι	anagegennēmenoi	BORN AGAIN	G0313	1	V-RPP-NPM		Greek	Virtually all manuscripts						
+1Pe1:23	23	1Pe1:23.02		οὐκ	ouk	NOT	G3756	2	PRT-N		Greek	Virtually all manuscripts						
+1Pe1:23	23	1Pe1:23.03		ἐκ	ek	OF	G1537	3	PREP		Greek	Virtually all manuscripts						
+1Pe1:23	23	1Pe1:23.04		σπορᾶς	sporas	SEED	G4701	4	N-GSF		Greek	Virtually all manuscripts						
+1Pe1:23	23	1Pe1:23.05		φθαρτῆς	phthartēs	PERISHABLE	G5349	5	A-GSF		Greek	Virtually all manuscripts						
+1Pe1:23	23	1Pe1:23.06		ἀλλ᾽	all᾽	BUT	G0235	6	CONJ		Greek	Virtually all manuscripts						
+1Pe1:23	23	1Pe1:23.07		ἀφθάρτου	aphthartou	OF IMPERISHABLE	G0862	7	A-GSF		Greek	Virtually all manuscripts						
+1Pe1:23	23	1Pe1:23.08		διὰ	dia	THROUGH	G1223	8	PREP		Greek	Virtually all manuscripts						
+1Pe1:23	23	1Pe1:23.09		λόγου	logou	[THE] WORD	G3056	9	N-GSM		Greek	Virtually all manuscripts						
+1Pe1:23	23	1Pe1:23.10		ζῶντος	zōntos	LIVING	G2198	10	V-PAP-GSM		Greek	Virtually all manuscripts						
+1Pe1:23	23	1Pe1:23.11		θεοῦ	theou	OF GOD	G2316	11	N-GSM-T		Greek	Virtually all manuscripts						
+1Pe1:23	23	1Pe1:23.12		καὶ	kai	AND	G2532	12	CONJ		Greek	Virtually all manuscripts						
+1Pe1:23	23	1Pe1:23.13		μένοντος	menontos	ABIDING	G3306	13	V-PAP-GSM		Greek	Virtually all manuscripts						
+1Pe1:23	23	1Pe1:23.14		εἰς	eis	INTO	G1519	14	PREP		Greek	Common manuscripts, not early or outlier						
+1Pe1:23	23	1Pe1:23.15		τὸν	ton	THE	G3588	15	T-ASM		Greek	Common manuscripts, not early or outlier						
+1Pe1:23	23	1Pe1:23.16		αἰῶνα·	aiōna	AGE;	G0165H	16	N-ASM		Greek	Common manuscripts, not early or outlier						
+1Pe1:24	24	1Pe1:24.01		διότι	dioti	BECAUSE	G1360	1	CONJ		Greek	Virtually all manuscripts						
+1Pe1:24	24	1Pe1:24.02		πᾶσα	pasa	ALL	G3956	2	A-NSF		Greek	Virtually all manuscripts						
+1Pe1:24	24	1Pe1:24.03		σὰρξ	sarx	FLESH [IS]	G4561	3	N-NSF		Greek	Virtually all manuscripts						
+1Pe1:24	24	1Pe1:24.04		ὡς	hōs	LIKE	G5613	4	PRT		Greek	Virtually all manuscripts						
+1Pe1:24	24	1Pe1:24.05		χόρτος,	chortos	GRASS,	G5528	5	N-NSM		Greek	Virtually all manuscripts						
+1Pe1:24	24	1Pe1:24.06		καὶ	kai	AND	G2532	6	CONJ		Greek	Virtually all manuscripts						
+1Pe1:24	24	1Pe1:24.07		πᾶσα	pasa	ALL	G3956	7	A-NSF		Greek	Virtually all manuscripts						
+1Pe1:24	24	1Pe1:24.08		δόξα	doxa	[THE] GLORY	G1391	8	N-NSF		Greek	Virtually all manuscripts						
+1Pe1:24	24	1Pe1:24.09		αὐτῆς	autēs	OF IT	G0846	9	P-GSF		Greek	Early manuscripts, not common or outlier						
+1Pe1:24	24	1Pe1:24.10		ὡς	hōs	LIKE	G5613	10	PRT		Greek	Virtually all manuscripts						
+1Pe1:24	24	1Pe1:24.11		ἄνθος	anthos	[THE] FLOWER	G0438	11	N-NSN		Greek	Virtually all manuscripts						
+1Pe1:24	24	1Pe1:24.12		χόρτου·	chortou	OF GRASS;	G5528	12	N-GSM		Greek	Virtually all manuscripts						
+1Pe1:24	24	1Pe1:24.13		ἐξηράνθη	exēranthē	WITHERS	G3583	13	V-API-3S		Greek	Virtually all manuscripts						
+1Pe1:24	24	1Pe1:24.14		ὁ	ho	THE	G3588	14	T-NSM		Greek	Virtually all manuscripts						
+1Pe1:24	24	1Pe1:24.15		χόρτος,	chortos	GRASS,	G5528	15	N-NSM		Greek	Virtually all manuscripts						
+1Pe1:24	24	1Pe1:24.16		καὶ	kai	AND	G2532	16	CONJ		Greek	Virtually all manuscripts						
+1Pe1:24	24	1Pe1:24.17		τὸ	to	THE	G3588	17	T-NSN		Greek	Virtually all manuscripts						
+1Pe1:24	24	1Pe1:24.18		ἄνθος	anthos	FLOWER	G0438	18	N-NSN		Greek	Virtually all manuscripts						
+1Pe1:24	24	1Pe1:24.19		αὐτοῦ	autou	OF HIM	G0846	19	P-GSM		Greek	Common manuscripts, not early or outlier						
+1Pe1:24	24	1Pe1:24.20		ἐξέπεσεν·	exepesen	FALLS AWAY;	G1601	20	V-2AAI-3S		Greek	Virtually all manuscripts						
+1Pe1:25	25	1Pe1:25.01		τὸ	to	<THE>	G3588	1	T-NSN			Virtually all manuscripts						
+1Pe1:25	25	1Pe1:25.02		δὲ	de	BUT	G1161	2	CONJ			Virtually all manuscripts						
+1Pe1:25	25	1Pe1:25.03		ῥῆμα	rhēma	THE DECLARATION	G4487	3	N-NSN			Virtually all manuscripts						
+1Pe1:25	25	1Pe1:25.04		κυρίου	kuriou	OF [THE] LORD	G2962G	4	N-GSM-T			Virtually all manuscripts						
+1Pe1:25	25	1Pe1:25.05		μένει	menei	ABIDES	G3306	5	V-PAI-3S			Virtually all manuscripts						
+1Pe1:25	25	1Pe1:25.06		εἰς	eis	TO	G1519	6	PREP			Virtually all manuscripts						
+1Pe1:25	25	1Pe1:25.07		τὸν	ton	THE	G3588	7	T-ASM			Virtually all manuscripts						
+1Pe1:25	25	1Pe1:25.08		αἰῶνα.	aiōna	AGE.	G0165H	8	N-ASM			Virtually all manuscripts						
+1Pe1:25	25	1Pe1:25.09		τοῦτο	touto	THIS	G3778	9	D-NSN			Virtually all manuscripts						
+1Pe1:25	25	1Pe1:25.10		δέ	de	NOW	G1161	10	CONJ			Virtually all manuscripts						
+1Pe1:25	25	1Pe1:25.11		ἐστιν	estin	IS	G1510	11	V-PAI-3S			Virtually all manuscripts						
+1Pe1:25	25	1Pe1:25.12		τὸ	to	THE	G3588	12	T-NSN			Virtually all manuscripts						
+1Pe1:25	25	1Pe1:25.13		ῥῆμα	rhēma	DECLARATION	G4487	13	N-NSN			Virtually all manuscripts						
+1Pe1:25	25	1Pe1:25.14		τὸ	to	WHICH	G3588	14	T-NSN			Virtually all manuscripts						
+1Pe1:25	25	1Pe1:25.15		εὐαγγελισθὲν	euangelisthen	HAVING BEEN EVANGELISED	G2097	15	V-APP-NSN			Virtually all manuscripts						
+1Pe1:25	25	1Pe1:25.16		εἰς	eis	TO	G1519	16	PREP			Virtually all manuscripts						
+1Pe1:25	25	1Pe1:25.17		ὑμᾶς.¶	humas	YOU.	G4771	17	P-2AP			Virtually all manuscripts						

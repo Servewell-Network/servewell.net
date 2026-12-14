@@ -1,0 +1,741 @@
+verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	punctuation	language	source	root_gloss	root_translit	root_script	substitution	sense	meaning_variants
+Mrk1:1	1	Mrk1:1.01		Ἀρχὴ	Archē	[THE] BEGINNING	G0746	1	N-NSF		Greek	Virtually all manuscripts						
+Mrk1:1	1	Mrk1:1.02		τοῦ	tou	OF THE	G3588	2	T-GSN		Greek	Virtually all manuscripts						
+Mrk1:1	1	Mrk1:1.03		εὐαγγελίου	euangeliou	GOSPEL	G2098	3	N-GSN		Greek	Virtually all manuscripts						
+Mrk1:1	1	Mrk1:1.04		Ἰησοῦ	Iēsou	OF JESUS	G2424G	4	N-GSM-P		Greek	Virtually all manuscripts						
+Mrk1:1	1	Mrk1:1.05		Χριστοῦ	Christou	CHRIST	G5547	5	N-GSM-T		Greek	Virtually all manuscripts						
+Mrk1:1	1	Mrk1:1.06		υἱοῦ	huiou	SON	G5207	6	N-GSM		Greek	Virtually all manuscripts						
+Mrk1:1	1	Mrk1:1.07		τοῦ	tou	<THE>	G3588	7	T-GSM		Greek	Common and outlier manuscripts, not early						
+Mrk1:1	1	Mrk1:1.08		θεοῦ·	theou	OF GOD;	G2316	8	N-GSM-T		Greek	Virtually all manuscripts						
+Mrk1:2	2	Mrk1:2.01		καθὼς	kathōs	EVEN AS	G2531	1	CONJ		Greek	Early manuscripts, not common or outlier						
+Mrk1:2	2	Mrk1:2.02		γέγραπται	gegraptai	IT HAS BEEN WRITTEN	G1125	2	V-RPI-3S		Greek	Virtually all manuscripts						
+Mrk1:2	2	Mrk1:2.03		ἐν	en	IN	G1722	3	PREP		Greek	Virtually all manuscripts						
+Mrk1:2	2	Mrk1:2.04		τῷ	tō	<THE>	G3588	4	T-DSM		Greek	Early and outlier manuscripts, not common						
+Mrk1:2	2	Mrk1:2.05		Ἠσαΐᾳ	Ēsaia	ISAIAH	G2268	5	N-DSM-P		Greek	Early and outlier manuscripts, not common						
+Mrk1:2	2	Mrk1:2.06		τῷ	tō	IN THE	G3588	6	T-DSM		Greek	Early manuscripts, not common or outlier						
+Mrk1:2	2	Mrk1:2.07		προφήτῃ·	prophētē	PROPHET:	G4396	7	N-DSM		Greek	Early manuscripts, not common or outlier						
+Mrk1:2	2	Mrk1:2.08		ἰδοὺ	idou	BEHOLD	G2400	8	INJ		Greek	Virtually all manuscripts						
+Mrk1:2	2	Mrk1:2.09		ἐγὼ	egō	I MYSELF	G1473	9	P-1NS		Greek	Common and outlier manuscripts, not early						
+Mrk1:2	2	Mrk1:2.10		ἀποστέλλω	apostellō	SEND	G0649	10	V-PAI-1S		Greek	Virtually all manuscripts						
+Mrk1:2	2	Mrk1:2.11		τὸν	ton	THE	G3588	11	T-ASM		Greek	Virtually all manuscripts						
+Mrk1:2	2	Mrk1:2.12		ἄγγελόν	angelon	MESSENGER	G0032H	12	N-ASM		Greek	Virtually all manuscripts						
+Mrk1:2	2	Mrk1:2.13		μου	mou	OF MINE	G3165	13	P-1GS		Greek	Virtually all manuscripts						
+Mrk1:2	2	Mrk1:2.14		πρὸ	pro	BEFORE	G4253	14	PREP		Greek	Virtually all manuscripts						
+Mrk1:2	2	Mrk1:2.15		προσώπου	prosōpou	FACE	G4383	15	N-GSN		Greek	Virtually all manuscripts						
+Mrk1:2	2	Mrk1:2.16		σου,	sou	OF YOU,	G4771	16	P-2GS		Greek	Virtually all manuscripts						
+Mrk1:2	2	Mrk1:2.17		ὃς	hos	WHO	G3739	17	R-NSM		Greek	Virtually all manuscripts						
+Mrk1:2	2	Mrk1:2.18		κατασκευάσει	kataskeuasei	WILL PREPARE	G2680	18	V-FAI-3S		Greek	Virtually all manuscripts						
+Mrk1:2	2	Mrk1:2.19		τὴν	tēn	THE	G3588	19	T-ASF		Greek	Virtually all manuscripts						
+Mrk1:2	2	Mrk1:2.20		ὁδόν	hodon	WAY	G3598	20	N-ASF		Greek	Virtually all manuscripts						
+Mrk1:2	2	Mrk1:2.21		σου	sou	OF YOU	G4771	21	P-2GS		Greek	Virtually all manuscripts						
+Mrk1:2	2	Mrk1:2.22		ἔμπροσθέν	emprosthen	BEFORE	G1715	22	PREP		Greek	Common manuscripts, not early or outlier						
+Mrk1:2	2	Mrk1:2.23		σου.	sou	OF YOU.	G4771	23	P-2GS		Greek	Common manuscripts, not early or outlier						
+Mrk1:3	3	Mrk1:3.01		φωνὴ	phōnē	[THE] VOICE	G5456G	1	N-NSF		Greek	Virtually all manuscripts						
+Mrk1:3	3	Mrk1:3.02		βοῶντος	boōntos	OF ONE CRYING	G0994	2	V-PAP-GSM		Greek	Virtually all manuscripts						
+Mrk1:3	3	Mrk1:3.03		ἐν	en	IN	G1722	3	PREP		Greek	Virtually all manuscripts						
+Mrk1:3	3	Mrk1:3.04		τῇ	tē	THE	G3588	4	T-DSF		Greek	Virtually all manuscripts						
+Mrk1:3	3	Mrk1:3.05		ἐρήμῳ	erēmō	WILDERNESS	G2048	5	A-DSF		Greek	Virtually all manuscripts						
+Mrk1:3	3	Mrk1:3.06		ἑτοιμάσατε	hetoimasate	DO PREPARE	G2090	6	V-AAM-2P		Greek	Virtually all manuscripts						
+Mrk1:3	3	Mrk1:3.07		τὴν	tēn	THE	G3588	7	T-ASF		Greek	Virtually all manuscripts						
+Mrk1:3	3	Mrk1:3.08		ὁδὸν	hodon	WAY	G3598	8	N-ASF		Greek	Virtually all manuscripts						
+Mrk1:3	3	Mrk1:3.09		κυρίου,	kuriou	OF [THE] LORD,	G2962G	9	N-GSM-T		Greek	Virtually all manuscripts						
+Mrk1:3	3	Mrk1:3.10		εὐθείας	eutheias	STRAIGHT	G2117	10	A-APF		Greek	Virtually all manuscripts						
+Mrk1:3	3	Mrk1:3.11		ποιεῖτε	poieite	DO MAKE	G4160G	11	V-PAM-2P		Greek	Virtually all manuscripts				\-		
+Mrk1:3	3	Mrk1:3.12		τὰς	tas	THE	G3588	12	T-APF		Greek	Virtually all manuscripts						
+Mrk1:3	3	Mrk1:3.13		τρίβους	tribous	PATHS	G5147	13	N-APF		Greek	Virtually all manuscripts						
+Mrk1:3	3	Mrk1:3.14		αὐτοῦ.¶	autou	OF HIM.	G0846	14	P-GSM		Greek	Virtually all manuscripts						
+Mrk1:4	4	Mrk1:4.01		Ἐγένετο	Egeneto	CAME	G1096	1	V-2ADI-3S		Greek	Virtually all manuscripts						
+Mrk1:4	4	Mrk1:4.02		Ἰωάννης	Iōannēs	JOHN	G2491G	2	N-NSM-P		Greek	Virtually all manuscripts						
+Mrk1:4	4	Mrk1:4.03		ὁ	ho	WHO	G3588	3	T-NSM		Greek	Early and outlier manuscripts, not common						
+Mrk1:4	4	Mrk1:4.04		βαπτίζων	baptizōn	IS BAPTIZING	G0907	4	V-PAP-NSM		Greek	Virtually all manuscripts						
+Mrk1:4	4	Mrk1:4.05		ἐν	en	IN	G1722	5	PREP		Greek	Virtually all manuscripts						
+Mrk1:4	4	Mrk1:4.06		τῇ	tē	THE	G3588	6	T-DSF		Greek	Virtually all manuscripts						
+Mrk1:4	4	Mrk1:4.07		ἐρήμῳ	erēmō	WILDERNESS	G2048	7	A-DSF		Greek	Virtually all manuscripts						
+Mrk1:4	4	Mrk1:4.08		καὶ	kai	AND	G2532	8	CONJ		Greek	Virtually all manuscripts						
+Mrk1:4	4	Mrk1:4.09		κηρύσσων	kērussōn	PROCLAIMING	G2784	9	V-PAP-NSM		Greek	Virtually all manuscripts						
+Mrk1:4	4	Mrk1:4.10		βάπτισμα	baptisma	[A] BAPTISM	G0908	10	N-ASN		Greek	Virtually all manuscripts						
+Mrk1:4	4	Mrk1:4.11		μετανοίας	metanoias	OF REPENTANCE	G3341	11	N-GSF		Greek	Virtually all manuscripts						
+Mrk1:4	4	Mrk1:4.12		εἰς	eis	FOR	G1519	12	PREP		Greek	Virtually all manuscripts						
+Mrk1:4	4	Mrk1:4.13		ἄφεσιν	aphesin	FORGIVENESS	G0859	13	N-ASF		Greek	Virtually all manuscripts						
+Mrk1:4	4	Mrk1:4.14		ἁμαρτιῶν.	hamartiōn	OF SINS.	G0266	14	N-GPF		Greek	Virtually all manuscripts						
+Mrk1:5	5	Mrk1:5.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mrk1:5	5	Mrk1:5.02		ἐξεπορεύετο	exeporeueto	WERE GOING OUT	G1607	2	V-INI-3S		Greek	Virtually all manuscripts						
+Mrk1:5	5	Mrk1:5.03		πρὸς	pros	TO	G4314	3	PREP		Greek	Virtually all manuscripts						
+Mrk1:5	5	Mrk1:5.04		αὐτὸν	auton	HIM	G0846	4	P-ASM		Greek	Virtually all manuscripts						
+Mrk1:5	5	Mrk1:5.05		πᾶσα	pasa	ALL	G3956	5	A-NSF		Greek	Virtually all manuscripts						
+Mrk1:5	5	Mrk1:5.06		ἡ	hē	THE	G3588	6	T-NSF		Greek	Virtually all manuscripts						
+Mrk1:5	5	Mrk1:5.07		Ἰουδαία	Ioudaia	OF JUDEA	G2449	7	N-NSF-L		Greek	Virtually all manuscripts						
+Mrk1:5	5	Mrk1:5.08		χώρα	chōra	REGION	G5561	8	N-NSF		Greek	Virtually all manuscripts						
+Mrk1:5	5	Mrk1:5.09		καὶ	kai	AND	G2532	9	CONJ		Greek	Virtually all manuscripts						
+Mrk1:5	5	Mrk1:5.10		οἱ	hoi	<THE>	G3588	10	T-NPM		Greek	Virtually all manuscripts						
+Mrk1:5	5	Mrk1:5.11		Ἱεροσολυμῖται	Hi'erosolumitai	OF JERUSALEM	G2415	11	N-NPM-L		Greek	Virtually all manuscripts						
+Mrk1:5	5	Mrk1:5.12		πάντες,	pantes	ALL	G3956	12	A-NPM		Greek	Virtually all manuscripts						
+Mrk1:5	5	Mrk1:5.13		καὶ	kai	AND	G2532	13	CONJ		Greek	Virtually all manuscripts						
+Mrk1:5	5	Mrk1:5.14		ἐβαπτίζοντο	ebaptizonto	WERE BEING BAPTIZED	G0907	14	V-IPI-3P		Greek	Virtually all manuscripts						
+Mrk1:5	5	Mrk1:5.15		ὑπ᾽	hup᾽	BY	G5259G	15	PREP		Greek	Virtually all manuscripts						
+Mrk1:5	5	Mrk1:5.16		αὐτοῦ	autou	HIM	G0846	16	P-GSM		Greek	Virtually all manuscripts						
+Mrk1:5	5	Mrk1:5.17		ἐν	en	IN	G1722	17	PREP		Greek	Virtually all manuscripts						
+Mrk1:5	5	Mrk1:5.18		τῷ	tō	THE	G3588	18	T-DSM		Greek	Virtually all manuscripts						
+Mrk1:5	5	Mrk1:5.19		Ἰορδάνῃ	Iordanē	JORDAN	G2446	19	N-DSM-L		Greek	Virtually all manuscripts						
+Mrk1:5	5	Mrk1:5.20		ποταμῷ	potamō	RIVER	G4215	20	N-DSM		Greek	Virtually all manuscripts						
+Mrk1:5	5	Mrk1:5.21		ἐξομολογούμενοι	exomologoumenoi	CONFESSING	G1843	21	V-PMP-NPM		Greek	Virtually all manuscripts						
+Mrk1:5	5	Mrk1:5.22		τὰς	tas	THE	G3588	22	T-APF		Greek	Virtually all manuscripts						
+Mrk1:5	5	Mrk1:5.23		ἁμαρτίας	hamartias	SINS	G0266	23	N-APF		Greek	Virtually all manuscripts						
+Mrk1:5	5	Mrk1:5.24		αὐτῶν.	autōn	OF THEM.	G0846	24	P-GPM		Greek	Virtually all manuscripts						
+Mrk1:6	6	Mrk1:6.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Early and outlier manuscripts, not common						
+Mrk1:6	6	Mrk1:6.02		ἦν	ēn	WAS	G1510	2	V-IAI-3S		Greek	Virtually all manuscripts						
+Mrk1:6	6	Mrk1:6.03		δὲ	de	NOW	G1161	3	CONJ		Greek	Common manuscripts, not early or outlier						
+Mrk1:6	6	Mrk1:6.04		ὁ	ho	<THE>	G3588	4	T-NSM		Greek	Virtually all manuscripts						
+Mrk1:6	6	Mrk1:6.05		Ἰωάννης	Iōannēs	JOHN	G2491G	5	N-NSM-P		Greek	Virtually all manuscripts						
+Mrk1:6	6	Mrk1:6.06		ἐνδεδυμένος	endedumenos	HAVING CLOTHED HIMSELF IN	G1746	6	V-RMP-NSM		Greek	Virtually all manuscripts						
+Mrk1:6	6	Mrk1:6.07		τρίχας	trichas	HAIR	G2359	7	N-APF		Greek	Virtually all manuscripts						
+Mrk1:6	6	Mrk1:6.08		καμήλου	kamēlou	OF A CAMEL	G2574	8	N-GSF		Greek	Virtually all manuscripts						
+Mrk1:6	6	Mrk1:6.09		καὶ	kai	AND	G2532	9	CONJ		Greek	Virtually all manuscripts						
+Mrk1:6	6	Mrk1:6.10		ζώνην	zōnēn	A BELT	G2223	10	N-ASF		Greek	Virtually all manuscripts						
+Mrk1:6	6	Mrk1:6.11		δερματίνην	dermatinēn	OF LEATHER	G1193	11	A-ASF		Greek	Virtually all manuscripts						
+Mrk1:6	6	Mrk1:6.12		περὶ	peri	AROUND	G4012	12	PREP		Greek	Virtually all manuscripts						
+Mrk1:6	6	Mrk1:6.13		τὴν	tēn	THE	G3588	13	T-ASF		Greek	Virtually all manuscripts						
+Mrk1:6	6	Mrk1:6.14		ὀσφὺν	osphun	WAIST	G3751	14	N-ASF		Greek	Virtually all manuscripts						
+Mrk1:6	6	Mrk1:6.15		αὐτοῦ	autou	OF HIM	G0846	15	P-GSM		Greek	Virtually all manuscripts						
+Mrk1:6	6	Mrk1:6.16		καὶ	kai	AND	G2532	16	CONJ		Greek	Virtually all manuscripts						
+Mrk1:6	6	Mrk1:6.17		ἐσθίων	esthiōn	HE IS EATING	G2068	17	V-PAP-NSM		Greek	Virtually all manuscripts						
+Mrk1:6	6	Mrk1:6.18		ἀκρίδας	akridas	LOCUSTS	G0200	18	N-APF		Greek	Virtually all manuscripts						
+Mrk1:6	6	Mrk1:6.19		καὶ	kai	AND	G2532	19	CONJ		Greek	Virtually all manuscripts						
+Mrk1:6	6	Mrk1:6.20		μέλι	meli	HONEY	G3192	20	N-ASN		Greek	Virtually all manuscripts						
+Mrk1:6	6	Mrk1:6.21		ἄγριον.	agrion	WILD.	G0066	21	A-ASN		Greek	Virtually all manuscripts						
+Mrk1:7	7	Mrk1:7.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mrk1:7	7	Mrk1:7.02		ἐκήρυσσεν	ekērussen	HE WAS PREACHING	G2784	2	V-IAI-3S		Greek	Virtually all manuscripts						
+Mrk1:7	7	Mrk1:7.03		λέγων·	legōn	SAYING;	G3004G	3	V-PAP-NSM		Greek	Virtually all manuscripts						
+Mrk1:7	7	Mrk1:7.04		ἔρχεται	erchetai	HE COMES	G2064	4	V-PNI-3S		Greek	Virtually all manuscripts						
+Mrk1:7	7	Mrk1:7.05		ὁ	ho	WHO	G3588	5	T-NSM		Greek	Virtually all manuscripts						
+Mrk1:7	7	Mrk1:7.06		ἰσχυρότερός	ischuroteros	[IS] MIGHTIER	G2478	6	A-NSM-C		Greek	Virtually all manuscripts						
+Mrk1:7	7	Mrk1:7.07		μου	mou	THAN I	G3165	7	P-1GS		Greek	Virtually all manuscripts						
+Mrk1:7	7	Mrk1:7.08		ὀπίσω	opisō	AFTER	G3694	8	PREP		Greek	Virtually all manuscripts						
+Mrk1:7	7	Mrk1:7.09		μου,	mou	ME,	G3165	9	P-1GS		Greek	Virtually all manuscripts						
+Mrk1:7	7	Mrk1:7.10		οὗ	hou	OF WHOM	G3739	10	R-GSM		Greek	Virtually all manuscripts						
+Mrk1:7	7	Mrk1:7.11		οὐκ	ouk	NOT	G3756	11	PRT-N		Greek	Virtually all manuscripts						
+Mrk1:7	7	Mrk1:7.12		εἰμὶ	eimi	I AM	G1510	12	V-PAI-1S		Greek	Virtually all manuscripts						
+Mrk1:7	7	Mrk1:7.13		ἱκανὸς	hikanos	SUFFICIENT	G2425	13	A-NSM		Greek	Virtually all manuscripts						
+Mrk1:7	7	Mrk1:7.14		κύψας	kupsas	HAVING STOOPED DOWN	G2955	14	V-AAP-NSM		Greek	Virtually all manuscripts						
+Mrk1:7	7	Mrk1:7.15		λῦσαι	lusai	TO UNTIE	G3089	15	V-AAN		Greek	Virtually all manuscripts						
+Mrk1:7	7	Mrk1:7.16		τὸν	ton	THE	G3588	16	T-ASM		Greek	Virtually all manuscripts						
+Mrk1:7	7	Mrk1:7.17		ἱμάντα	himanta	STRAP	G2438	17	N-ASM		Greek	Virtually all manuscripts						
+Mrk1:7	7	Mrk1:7.18		τῶν	tōn	OF THE	G3588	18	T-GPN		Greek	Virtually all manuscripts						
+Mrk1:7	7	Mrk1:7.19		ὑποδημάτων	hupodēmatōn	SANDALS	G5266	19	N-GPN		Greek	Virtually all manuscripts						
+Mrk1:7	7	Mrk1:7.20		αὐτοῦ.	autou	OF HIM.	G0846	20	P-GSM		Greek	Virtually all manuscripts						
+Mrk1:8	8	Mrk1:8.01		ἐγὼ	egō	I MYSELF	G1473	1	P-1NS		Greek	Virtually all manuscripts						
+Mrk1:8	8	Mrk1:8.02		μὲν	men	INDEED	G3303	2	PRT		Greek	Common manuscripts, not early or outlier						
+Mrk1:8	8	Mrk1:8.03		ἐβάπτισα	ebaptisa	BAPTIZED	G0907	3	V-AAI-1S		Greek	Virtually all manuscripts						
+Mrk1:8	8	Mrk1:8.04		ὑμᾶς	humas	YOU	G4771	4	P-2AP		Greek	Virtually all manuscripts						
+Mrk1:8	8	Mrk1:8.05		ἐν	en	IN	G1722	5	PREP		Greek	Common and outlier manuscripts, not early						
+Mrk1:8	8	Mrk1:8.06		ὕδατι,	hudati	WATER,	G5204	6	N-DSN		Greek	Virtually all manuscripts						
+Mrk1:8	8	Mrk1:8.07		αὐτὸς	autos	HE HIMSELF	G0846	7	P-NSM		Greek	Virtually all manuscripts						
+Mrk1:8	8	Mrk1:8.08		δὲ	de	HOWEVER	G1161	8	CONJ		Greek	Virtually all manuscripts						
+Mrk1:8	8	Mrk1:8.09		βαπτίσει	baptisei	WILL BAPTIZE	G0907	9	V-FAI-3S		Greek	Virtually all manuscripts						
+Mrk1:8	8	Mrk1:8.10		ὑμᾶς	humas	YOU	G4771	10	P-2AP		Greek	Virtually all manuscripts						
+Mrk1:8	8	Mrk1:8.11		ἐν	en	WITH	G1722	11	PREP		Greek	Virtually all manuscripts						
+Mrk1:8	8	Mrk1:8.12		πνεύματι	pneumati	[THE] SPIRIT	G4151G	12	N-DSN		Greek	Virtually all manuscripts						
+Mrk1:8	8	Mrk1:8.13		ἁγίῳ.¶	hagiō	HOLY.	G0040G	13	A-DSN		Greek	Virtually all manuscripts						
+Mrk1:9	9	Mrk1:9.01		Καὶ	Kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mrk1:9	9	Mrk1:9.02		ἐγένετο	egeneto	IT CAME TO PASS	G1096	2	V-2ADI-3S		Greek	Virtually all manuscripts						
+Mrk1:9	9	Mrk1:9.03		ἐν	en	IN	G1722	3	PREP		Greek	Virtually all manuscripts						
+Mrk1:9	9	Mrk1:9.04		ἐκείναις	ekeinais	THOSE	G1565	4	D-DPF		Greek	Virtually all manuscripts						
+Mrk1:9	9	Mrk1:9.05		ταῖς	tais	<THE>	G3588	5	T-DPF		Greek	Virtually all manuscripts						
+Mrk1:9	9	Mrk1:9.06		ἡμέραις	hēmerais	DAYS	G2250	6	N-DPF		Greek	Virtually all manuscripts						
+Mrk1:9	9	Mrk1:9.07		ἦλθεν	ēlthen	[THAT] CAME	G2064	7	V-2AAI-3S		Greek	Virtually all manuscripts						
+Mrk1:9	9	Mrk1:9.08		Ἰησοῦς	Iēsous	JESUS	G2424G	8	N-NSM-P		Greek	Virtually all manuscripts						
+Mrk1:9	9	Mrk1:9.09		ἀπὸ	apo	FROM	G0575	9	PREP		Greek	Virtually all manuscripts						
+Mrk1:9	9	Mrk1:9.10		Ναζαρὲτ	Nazaret	NAZARETH	G3478	10	N-GSF-L		Greek	Virtually all manuscripts						
+Mrk1:9	9	Mrk1:9.11		τῆς	tēs	<THE>	G3588	11	T-GSF		Greek	Virtually all manuscripts						
+Mrk1:9	9	Mrk1:9.12		Γαλιλαίας	Galilaias	OF GALILEE	G1056G	12	N-GSF-L		Greek	Virtually all manuscripts						
+Mrk1:9	9	Mrk1:9.13		καὶ	kai	AND	G2532	13	CONJ		Greek	Virtually all manuscripts						
+Mrk1:9	9	Mrk1:9.14		ἐβαπτίσθη	ebaptisthē	WAS BAPTIZED	G0907	14	V-API-3S		Greek	Virtually all manuscripts						
+Mrk1:9	9	Mrk1:9.15		εἰς	eis	IN	G1519	15	PREP		Greek	Virtually all manuscripts						
+Mrk1:9	9	Mrk1:9.16		τὸν	ton	THE	G3588	16	T-ASM		Greek	Virtually all manuscripts						
+Mrk1:9	9	Mrk1:9.17		Ἰορδάνην	Iordanēn	JORDAN	G2446	17	N-ASM-L		Greek	Virtually all manuscripts						
+Mrk1:9	9	Mrk1:9.18		ὑπὸ	hupo	BY	G5259G	18	PREP		Greek	Virtually all manuscripts						
+Mrk1:9	9	Mrk1:9.19		Ἰωάννου.	Iōannou	JOHN.	G2491G	19	N-GSM-P		Greek	Virtually all manuscripts						
+Mrk1:10	10	Mrk1:10.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mrk1:10	10	Mrk1:10.02		εὐθὺς	euthus	IMMEDIATELY	G2112	2	ADV		Greek	Virtually all manuscripts						
+Mrk1:10	10	Mrk1:10.03		ἀναβαίνων	anabainōn	GOING UP	G0305	3	V-PAP-NSM		Greek	Virtually all manuscripts						
+Mrk1:10	10	Mrk1:10.04		ἐκ	ek	FROM	G1537	4	PREP		Greek	Early manuscripts, not common or outlier						
+Mrk1:10	10	Mrk1:10.05		τοῦ	tou	THE	G3588	5	T-GSN		Greek	Virtually all manuscripts						
+Mrk1:10	10	Mrk1:10.06		ὕδατος	hudatos	WATER	G5204	6	N-GSN		Greek	Virtually all manuscripts						
+Mrk1:10	10	Mrk1:10.07		εἶδεν	eiden	HE SAW	G1492H	7	V-2AAI-3S		Greek	Virtually all manuscripts						
+Mrk1:10	10	Mrk1:10.08		σχιζομένους	schizomenous	TEARING OPEN	G4977	8	V-PPP-APM		Greek	Virtually all manuscripts						
+Mrk1:10	10	Mrk1:10.09		τοὺς	tous	THE	G3588	9	T-APM		Greek	Virtually all manuscripts						
+Mrk1:10	10	Mrk1:10.10		οὐρανοὺς	ouranous	HEAVENS	G3772	10	N-APM		Greek	Virtually all manuscripts						
+Mrk1:10	10	Mrk1:10.11		καὶ	kai	AND	G2532	11	CONJ		Greek	Virtually all manuscripts						
+Mrk1:10	10	Mrk1:10.12		τὸ	to	THE	G3588	12	T-ASN		Greek	Virtually all manuscripts						
+Mrk1:10	10	Mrk1:10.13		πνεῦμα	pneuma	SPIRIT	G4151G	13	N-ASN		Greek	Virtually all manuscripts						
+Mrk1:10	10	Mrk1:10.14		ὡς	hōs	AS	G5613	14	PRT		Greek	Early manuscripts, not common or outlier						
+Mrk1:10	10	Mrk1:10.15		περιστερὰν	peristeran	A DOVE	G4058	15	N-ASF		Greek	Virtually all manuscripts						
+Mrk1:10	10	Mrk1:10.16		καταβαῖνον	katabainon	DESCENDING	G2597	16	V-PAP-ASN		Greek	Virtually all manuscripts						
+Mrk1:10	10	Mrk1:10.17		εἰς	eis	UPON	G1519	17	PREP		Greek	Early manuscripts, not common or outlier						
+Mrk1:10	10	Mrk1:10.18		αὐτόν·	auton	HIM;	G0846	18	P-ASM		Greek	Virtually all manuscripts						
+Mrk1:11	11	Mrk1:11.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mrk1:11	11	Mrk1:11.02		φωνὴ	phōnē	A VOICE	G5456G	2	N-NSF		Greek	Virtually all manuscripts						
+Mrk1:11	11	Mrk1:11.03		ἐγένετο	egeneto	CAME	G1096	3	V-2ADI-3S		Greek	Virtually all manuscripts						
+Mrk1:11	11	Mrk1:11.04		ἐκ	ek	OUT OF	G1537	4	PREP		Greek	Virtually all manuscripts						
+Mrk1:11	11	Mrk1:11.05		τῶν	tōn	THE	G3588	5	T-GPM		Greek	Virtually all manuscripts						
+Mrk1:11	11	Mrk1:11.06		οὐρανῶν·	ouranōn	HEAVENS:	G3772	6	N-GPM		Greek	Virtually all manuscripts						
+Mrk1:11	11	Mrk1:11.07		σὺ	su	YOU YOURSELF	G4771	7	P-2NS		Greek	Virtually all manuscripts						
+Mrk1:11	11	Mrk1:11.08		εἶ	ei	ARE	G1510	8	V-PAI-2S		Greek	Virtually all manuscripts						
+Mrk1:11	11	Mrk1:11.09		ὁ	ho	THE	G3588	9	T-NSM		Greek	Virtually all manuscripts						
+Mrk1:11	11	Mrk1:11.10		υἱός	huios	SON	G5207	10	N-NSM		Greek	Virtually all manuscripts						
+Mrk1:11	11	Mrk1:11.11		μου	mou	OF MINE	G3165	11	P-1GS		Greek	Virtually all manuscripts						
+Mrk1:11	11	Mrk1:11.12		ὁ	ho	THE	G3588	12	T-NSM		Greek	Virtually all manuscripts						
+Mrk1:11	11	Mrk1:11.13		ἀγαπητός,	agapētos	BELOVED,	G0027	13	A-NSM		Greek	Virtually all manuscripts						
+Mrk1:11	11	Mrk1:11.14		ἐν	en	IN	G1722	14	PREP		Greek	Virtually all manuscripts						
+Mrk1:11	11	Mrk1:11.15		σοὶ	soi	YOU	G4771	15	P-2DS		Greek	Early manuscripts, not common or outlier						
+Mrk1:11	11	Mrk1:11.16		εὐδόκησα.¶	eudokēsa	I AM WELL PLEASED.	G2106	16	V-AAI-1S		Greek	Virtually all manuscripts						
+Mrk1:12	12	Mrk1:12.01		Καὶ	Kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mrk1:12	12	Mrk1:12.02		εὐθὺς	euthus	IMMEDIATELY	G2112	2	ADV		Greek	Virtually all manuscripts						
+Mrk1:12	12	Mrk1:12.03		τὸ	to	THE	G3588	3	T-NSN		Greek	Virtually all manuscripts						
+Mrk1:12	12	Mrk1:12.04		πνεῦμα	pneuma	SPIRIT	G4151G	4	N-NSN		Greek	Virtually all manuscripts						
+Mrk1:12	12	Mrk1:12.05		αὐτὸν	auton	HIM	G0846	5	P-ASM		Greek	Virtually all manuscripts						
+Mrk1:12	12	Mrk1:12.06		ἐκβάλλει	ekballei	DRIVES OUT	G1544	6	V-PAI-3S		Greek	Virtually all manuscripts						
+Mrk1:12	12	Mrk1:12.07		εἰς	eis	INTO	G1519	7	PREP		Greek	Virtually all manuscripts						
+Mrk1:12	12	Mrk1:12.08		τὴν	tēn	THE	G3588	8	T-ASF		Greek	Virtually all manuscripts						
+Mrk1:12	12	Mrk1:12.09		ἔρημον.	erēmon	WILDERNESS.	G2048	9	A-ASF		Greek	Virtually all manuscripts						
+Mrk1:13	13	Mrk1:13.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mrk1:13	13	Mrk1:13.02		ἦν	ēn	HE WAS	G1510	2	V-IAI-3S		Greek	Virtually all manuscripts						
+Mrk1:13	13	Mrk1:13.03		ἐκεῖ	ekei	THERE	G1563	3	ADV		Greek	Common manuscripts, not early or outlier						
+Mrk1:13	13	Mrk1:13.04		ἐν	en	IN	G1722	4	PREP		Greek	Virtually all manuscripts						
+Mrk1:13	13	Mrk1:13.05		τῇ	tē	THE	G3588	5	T-DSF		Greek	Virtually all manuscripts						
+Mrk1:13	13	Mrk1:13.06		ἐρήμῳ	erēmō	WILDERNESS	G2048	6	A-DSF		Greek	Virtually all manuscripts						
+Mrk1:13	13	Mrk1:13.07		τεσσεράκοντα	tesserakonta	FORTY	G5062	7	A-NUI		Greek	Virtually all manuscripts						
+Mrk1:13	13	Mrk1:13.08		ἡμέρας	hēmeras	DAYS	G2250	8	N-APF		Greek	Virtually all manuscripts						
+Mrk1:13	13	Mrk1:13.09		πειραζόμενος	peirazomenos	BEING TEMPTED	G3985G	9	V-PPP-NSM		Greek	Virtually all manuscripts						
+Mrk1:13	13	Mrk1:13.10		ὑπὸ	hupo	BY	G5259G	10	PREP		Greek	Virtually all manuscripts						
+Mrk1:13	13	Mrk1:13.11		τοῦ	tou	<THE>	G3588	11	T-GSM		Greek	Virtually all manuscripts						
+Mrk1:13	13	Mrk1:13.12		σατανᾶ	satana	SATAN	G4567	12	N-GSM-T		Greek	Virtually all manuscripts						
+Mrk1:13	13	Mrk1:13.13		καὶ	kai	AND	G2532	13	CONJ		Greek	Virtually all manuscripts						
+Mrk1:13	13	Mrk1:13.14		ἦν	ēn	HE WAS	G1510	14	V-IAI-3S		Greek	Virtually all manuscripts						
+Mrk1:13	13	Mrk1:13.15		μετὰ	meta	WITH	G3326	15	PREP		Greek	Virtually all manuscripts						
+Mrk1:13	13	Mrk1:13.16		τῶν	tōn	THE	G3588	16	T-GPN		Greek	Virtually all manuscripts						
+Mrk1:13	13	Mrk1:13.17		θηρίων·	thēriōn	WILD ANIMALS;	G2342	17	N-GPN		Greek	Virtually all manuscripts						
+Mrk1:13	13	Mrk1:13.18		καὶ	kai	AND	G2532	18	CONJ		Greek	Virtually all manuscripts						
+Mrk1:13	13	Mrk1:13.19		οἱ	hoi	THE	G3588	19	T-NPM		Greek	Virtually all manuscripts						
+Mrk1:13	13	Mrk1:13.20		ἄγγελοι	angeloi	ANGELS	G0032G	20	N-NPM		Greek	Virtually all manuscripts						
+Mrk1:13	13	Mrk1:13.21		διηκόνουν	diēkonoun	WERE MINISTERING	G1247	21	V-IAI-3P		Greek	Virtually all manuscripts						
+Mrk1:13	13	Mrk1:13.22		αὐτῷ.¶	autō	TO HIM.	G0846	22	P-DSM		Greek	Virtually all manuscripts						
+Mrk1:14	14	Mrk1:14.01		Καὶ	Kai	AND	G2532	1	CONJ		Greek	Outlier manuscripts only (minor variation)						
+Mrk1:14	14	Mrk1:14.02		μετὰ	meta	AFTER	G3326	2	PREP		Greek	Virtually all manuscripts						
+Mrk1:14	14	Mrk1:14.03		δὲ	de	AND	G1161	3	CONJ		Greek	Virtually all manuscripts						
+Mrk1:14	14	Mrk1:14.04		τὸ	to	THE	G3588	4	T-ASN		Greek	Virtually all manuscripts						
+Mrk1:14	14	Mrk1:14.05		παραδοθῆναι	paradothēnai	DELIVERING UP	G3860	5	V-APN		Greek	Virtually all manuscripts						
+Mrk1:14	14	Mrk1:14.06		τὸν	ton	<THE>	G3588	6	T-ASM		Greek	Virtually all manuscripts						
+Mrk1:14	14	Mrk1:14.07		Ἰωάννην	Iōannēn	OF JOHN	G2491G	7	N-ASM-P		Greek	Virtually all manuscripts						
+Mrk1:14	14	Mrk1:14.08		ἦλθεν	ēlthen	CAME	G2064	8	V-2AAI-3S		Greek	Virtually all manuscripts						
+Mrk1:14	14	Mrk1:14.09		ὁ	ho	<THE>	G3588	9	T-NSM		Greek	Virtually all manuscripts						
+Mrk1:14	14	Mrk1:14.10		Ἰησοῦς	Iēsous	JESUS	G2424G	10	N-NSM-P		Greek	Virtually all manuscripts						
+Mrk1:14	14	Mrk1:14.11		εἰς	eis	INTO	G1519	11	PREP		Greek	Virtually all manuscripts						
+Mrk1:14	14	Mrk1:14.12		τὴν	tēn	<THE>	G3588	12	T-ASF		Greek	Virtually all manuscripts						
+Mrk1:14	14	Mrk1:14.13		Γαλιλαίαν	Galilaian	GALILEE	G1056G	13	N-ASF-L		Greek	Virtually all manuscripts						
+Mrk1:14	14	Mrk1:14.14		κηρύσσων	kērussōn	PROCLAIMING	G2784	14	V-PAP-NSM		Greek	Virtually all manuscripts						
+Mrk1:14	14	Mrk1:14.15		τὸ	to	THE	G3588	15	T-ASN		Greek	Virtually all manuscripts						
+Mrk1:14	14	Mrk1:14.16		εὐαγγέλιον	euangelion	GOSPEL	G2098	16	N-ASN		Greek	Virtually all manuscripts						
+Mrk1:14	14	Mrk1:14.17		τῆς	tēs	<THE>	G3588	17	T-GSF		Greek	Common manuscripts, not early or outlier						
+Mrk1:14	14	Mrk1:14.18		βασιλείας	basileias	KINGDOM	G0932	18	N-GSF		Greek	Common manuscripts, not early or outlier						
+Mrk1:14	14	Mrk1:14.19		τοῦ	tou	<THE>	G3588	19	T-GSM		Greek	Virtually all manuscripts						
+Mrk1:14	14	Mrk1:14.20		θεοῦ	theou	OF GOD	G2316	20	N-GSM-T		Greek	Virtually all manuscripts						
+Mrk1:15	15	Mrk1:15.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mrk1:15	15	Mrk1:15.02		λέγων	legōn	SAYING	G3004G	2	V-PAP-NSM		Greek	Virtually all manuscripts						
+Mrk1:15	15	Mrk1:15.03		ὅτι	hoti	THAT	G3754G	3	CONJ		Greek	Virtually all manuscripts						
+Mrk1:15	15	Mrk1:15.04		πεπλήρωται	peplērōtai	HAS BEEN FULFILLED	G4137	4	V-RPI-3S		Greek	Virtually all manuscripts						
+Mrk1:15	15	Mrk1:15.05		ὁ	ho	THE	G3588	5	T-NSM		Greek	Virtually all manuscripts						
+Mrk1:15	15	Mrk1:15.06		καιρὸς	kairos	TIME	G2540	6	N-NSM		Greek	Virtually all manuscripts						
+Mrk1:15	15	Mrk1:15.07		καὶ	kai	AND	G2532	7	CONJ		Greek	Virtually all manuscripts						
+Mrk1:15	15	Mrk1:15.08		ἤγγικεν	ēngiken	HAS DRAWN NEAR	G1448	8	V-RAI-3S		Greek	Virtually all manuscripts						
+Mrk1:15	15	Mrk1:15.09		ἡ	hē	THE	G3588	9	T-NSF		Greek	Virtually all manuscripts						
+Mrk1:15	15	Mrk1:15.10		βασιλεία	basileia	KINGDOM	G0932	10	N-NSF		Greek	Virtually all manuscripts						
+Mrk1:15	15	Mrk1:15.11		τοῦ	tou	<THE>	G3588	11	T-GSM		Greek	Virtually all manuscripts						
+Mrk1:15	15	Mrk1:15.12		θεοῦ·	theou	OF GOD;	G2316	12	N-GSM-T		Greek	Virtually all manuscripts						
+Mrk1:15	15	Mrk1:15.13		μετανοεῖτε	metanoeite	DO REPENT	G3340	13	V-PAM-2P		Greek	Virtually all manuscripts						
+Mrk1:15	15	Mrk1:15.14		καὶ	kai	AND	G2532	14	CONJ		Greek	Virtually all manuscripts						
+Mrk1:15	15	Mrk1:15.15		πιστεύετε	pisteuete	DO BELIEVE	G4100	15	V-PAM-2P		Greek	Virtually all manuscripts						
+Mrk1:15	15	Mrk1:15.16		ἐν	en	IN	G1722	16	PREP		Greek	Virtually all manuscripts						
+Mrk1:15	15	Mrk1:15.17		τῷ	tō	THE	G3588	17	T-DSN		Greek	Virtually all manuscripts						
+Mrk1:15	15	Mrk1:15.18		εὐαγγελίῳ.¶	euangeliō	GOSPEL.	G2098	18	N-DSN		Greek	Virtually all manuscripts						
+Mrk1:16	16	Mrk1:16.01		Καὶ	Kai	AND	G2532	1	CONJ		Greek	Early and outlier manuscripts, not common						
+Mrk1:16	16	Mrk1:16.02		παράγων	paragōn	PASSING	G3855	2	V-PAP-NSM		Greek	Early manuscripts, not common or outlier						
+Mrk1:16	16	Mrk1:16.03		δὲ	de	NOW	G1161	3	CONJ		Greek	Common manuscripts, not early or outlier						
+Mrk1:16	16	Mrk1:16.04		παρὰ	para	BY	G3844	4	PREP		Greek	Virtually all manuscripts						
+Mrk1:16	16	Mrk1:16.05		τὴν	tēn	THE	G3588	5	T-ASF		Greek	Virtually all manuscripts						
+Mrk1:16	16	Mrk1:16.06		θάλασσαν	thalassan	SEA	G2281	6	N-ASF		Greek	Virtually all manuscripts						
+Mrk1:16	16	Mrk1:16.07		τῆς	tēs	<THE>	G3588	7	T-GSF		Greek	Virtually all manuscripts						
+Mrk1:16	16	Mrk1:16.08		Γαλιλαίας	Galilaias	OF GALILEE	G1056H	8	N-GSF-L		Greek	Virtually all manuscripts						
+Mrk1:16	16	Mrk1:16.09		εἶδεν	eiden	HE SAW	G1492H	9	V-2AAI-3S		Greek	Virtually all manuscripts						
+Mrk1:16	16	Mrk1:16.10		Σίμωνα	Simōna	SIMON	G4613O	10	N-ASM-P		Greek	Virtually all manuscripts						
+Mrk1:16	16	Mrk1:16.11		καὶ	kai	AND	G2532	11	CONJ		Greek	Virtually all manuscripts						
+Mrk1:16	16	Mrk1:16.12		Ἀνδρέαν	Andrean	ANDREW	G0406	12	N-ASM-P		Greek	Virtually all manuscripts						
+Mrk1:16	16	Mrk1:16.13		τὸν	ton	THE	G3588	13	T-ASM		Greek	Virtually all manuscripts						
+Mrk1:16	16	Mrk1:16.14		ἀδελφὸν	adelphon	BROTHER	G0080	14	N-ASM		Greek	Virtually all manuscripts						
+Mrk1:16	16	Mrk1:16.15		αὐτοῦ	autou	OF HIM	G0846	15	P-GSM		Greek	Common manuscripts, not early or outlier						
+Mrk1:16	16	Mrk1:16.16		τοῦ	tou	<THE>	G3588	16	T-GSM		Greek	Outlier manuscripts only (minor variation)						
+Mrk1:16	16	Mrk1:16.17		Σίμωνος	Simōnos	OF SIMON	G4613O	17	N-GSM-P		Greek	Early and outlier manuscripts, not common						
+Mrk1:16	16	Mrk1:16.18		ἀμφιβάλλοντας	amphiballontas	NET-CASTING	G6006	18	V-PAP-APM		Greek	Early manuscripts, not common or outlier						
+Mrk1:16	16	Mrk1:16.19		ἀμφίβληστρον	amphiblēstron	A NET	G0293	19	N-ASN		Greek	Common manuscripts, not early or outlier						
+Mrk1:16	16	Mrk1:16.20		ἐν	en	INTO	G1722	20	PREP		Greek	Virtually all manuscripts						
+Mrk1:16	16	Mrk1:16.21		τῇ	tē	THE	G3588	21	T-DSF		Greek	Virtually all manuscripts						
+Mrk1:16	16	Mrk1:16.22		θαλάσσῃ·	thalassē	SEA;	G2281	22	N-DSF		Greek	Virtually all manuscripts						
+Mrk1:16	16	Mrk1:16.23		ἦσαν	ēsan	THEY WERE	G1510	23	V-IAI-3P		Greek	Virtually all manuscripts						
+Mrk1:16	16	Mrk1:16.24		γὰρ	gar	FOR	G1063	24	CONJ		Greek	Virtually all manuscripts						
+Mrk1:16	16	Mrk1:16.25		ἁλιεῖς.	halieis	FISHERMEN.	G0231	25	N-NPM		Greek	Virtually all manuscripts						
+Mrk1:17	17	Mrk1:17.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mrk1:17	17	Mrk1:17.02		εἶπεν	eipen	SAID	G2036	2	V-2AAI-3S		Greek	Virtually all manuscripts						
+Mrk1:17	17	Mrk1:17.03		αὐτοῖς	autois	TO THEM	G0846	3	P-DPM		Greek	Virtually all manuscripts						
+Mrk1:17	17	Mrk1:17.04		ὁ	ho	<THE>	G3588	4	T-NSM		Greek	Virtually all manuscripts						
+Mrk1:17	17	Mrk1:17.05		Ἰησοῦς·	Iēsous	JESUS;	G2424G	5	N-NSM-P		Greek	Virtually all manuscripts						
+Mrk1:17	17	Mrk1:17.06		δεῦτε	deute	COME	G1205	6	INJ		Greek	Virtually all manuscripts						
+Mrk1:17	17	Mrk1:17.07		ὀπίσω	opisō	AFTER	G3694	7	PREP		Greek	Virtually all manuscripts						
+Mrk1:17	17	Mrk1:17.08		μου,	mou	ME,	G3165	8	P-1GS		Greek	Virtually all manuscripts						
+Mrk1:17	17	Mrk1:17.09		καὶ	kai	AND	G2532	9	CONJ		Greek	Virtually all manuscripts						
+Mrk1:17	17	Mrk1:17.10		ποιήσω	poiēsō	I WILL MAKE	G4160G	10	V-FAI-1S		Greek	Virtually all manuscripts				\-		
+Mrk1:17	17	Mrk1:17.11		ὑμᾶς	humas	YOU	G4771	11	P-2AP		Greek	Virtually all manuscripts						
+Mrk1:17	17	Mrk1:17.12		γενέσθαι	genesthai	TO BECOME	G1096	12	V-2ADN		Greek	Virtually all manuscripts						
+Mrk1:17	17	Mrk1:17.13		ἁλιεῖς	halieis	FISHERS	G0231	13	N-APM		Greek	Virtually all manuscripts						
+Mrk1:17	17	Mrk1:17.14		ἀνθρώπων.	anthrōpōn	OF MEN.	G0444	14	N-GPM		Greek	Virtually all manuscripts						
+Mrk1:18	18	Mrk1:18.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mrk1:18	18	Mrk1:18.02		εὐθὺς	euthus	IMMEDIATELY	G2112	2	ADV		Greek	Virtually all manuscripts						
+Mrk1:18	18	Mrk1:18.03		ἀφέντες	aphentes	HAVING LEFT	G0863G	3	V-2AAP-NPM		Greek	Virtually all manuscripts						
+Mrk1:18	18	Mrk1:18.04		τὰ	ta	THE	G3588	4	T-APN		Greek	Virtually all manuscripts						
+Mrk1:18	18	Mrk1:18.05		δίκτυα	diktua	NETS	G1350	5	N-APN		Greek	Virtually all manuscripts						
+Mrk1:18	18	Mrk1:18.06		αὐτῶν	autōn	OF THEM	G0846	6	P-GPM		Greek	Common manuscripts, not early or outlier						
+Mrk1:18	18	Mrk1:18.07		ἠκολούθησαν	ēkolouthēsan	THEY FOLLOWED	G0190	7	V-AAI-3P		Greek	Virtually all manuscripts						
+Mrk1:18	18	Mrk1:18.08		αὐτῷ.¶	autō	HIM.	G0846	8	P-DSM		Greek	Virtually all manuscripts						
+Mrk1:19	19	Mrk1:19.01		Καὶ	Kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mrk1:19	19	Mrk1:19.02		προβὰς	probas	HAVING GONE ON	G4260	2	V-2AAP-NSM		Greek	Virtually all manuscripts						
+Mrk1:19	19	Mrk1:19.03		ἐκεῖθεν	ekeithen	FROM THERE	G1564	3	ADV		Greek	Common manuscripts, not early or outlier						
+Mrk1:19	19	Mrk1:19.04		ὀλίγον	oligon	A LITTLE	G3641	4	A-ASN		Greek	Virtually all manuscripts						
+Mrk1:19	19	Mrk1:19.05		εἶδεν	eiden	HE SAW	G1492H	5	V-2AAI-3S		Greek	Virtually all manuscripts						
+Mrk1:19	19	Mrk1:19.06		Ἰάκωβον	Iakōbon	JAMES	G2385G	6	N-ASM-P		Greek	Virtually all manuscripts						
+Mrk1:19	19	Mrk1:19.07		τὸν	ton	THE [SON]	G3588	7	T-ASM		Greek	Virtually all manuscripts						
+Mrk1:19	19	Mrk1:19.08		τοῦ	tou	<THE>	G3588	8	T-GSM		Greek	Virtually all manuscripts						
+Mrk1:19	19	Mrk1:19.09		Ζεβεδαίου	Zebedaiou	OF ZEBEDEE	G2199G	9	N-GSM-P		Greek	Virtually all manuscripts						
+Mrk1:19	19	Mrk1:19.10		καὶ	kai	AND	G2532	10	CONJ		Greek	Virtually all manuscripts						
+Mrk1:19	19	Mrk1:19.11		Ἰωάννην	Iōannēn	JOHN	G2491H	11	N-ASM-P		Greek	Virtually all manuscripts						
+Mrk1:19	19	Mrk1:19.12		τὸν	ton	THE	G3588	12	T-ASM		Greek	Virtually all manuscripts						
+Mrk1:19	19	Mrk1:19.13		ἀδελφὸν	adelphon	BROTHER	G0080	13	N-ASM		Greek	Virtually all manuscripts						
+Mrk1:19	19	Mrk1:19.14		αὐτοῦ,	autou	OF HIM,	G0846	14	P-GSM		Greek	Virtually all manuscripts						
+Mrk1:19	19	Mrk1:19.15		καὶ	kai	AND	G2532	15	CONJ		Greek	Virtually all manuscripts						
+Mrk1:19	19	Mrk1:19.16		αὐτοὺς	autous	THEY	G0846	16	P-APM		Greek	Virtually all manuscripts						
+Mrk1:19	19	Mrk1:19.17		ἐν	en	[WERE] IN	G1722	17	PREP		Greek	Virtually all manuscripts						
+Mrk1:19	19	Mrk1:19.18		τῷ	tō	THE	G3588	18	T-DSN		Greek	Virtually all manuscripts						
+Mrk1:19	19	Mrk1:19.19		πλοίῳ	ploiō	BOAT	G4143	19	N-DSN		Greek	Virtually all manuscripts						
+Mrk1:19	19	Mrk1:19.20		καταρτίζοντας	katartizontas	ADJUSTING	G2675	20	V-PAP-APM		Greek	Virtually all manuscripts						
+Mrk1:19	19	Mrk1:19.21		τὰ	ta	THE	G3588	21	T-APN		Greek	Virtually all manuscripts						
+Mrk1:19	19	Mrk1:19.22		δίκτυα,	diktua	NETS,	G1350	22	N-APN		Greek	Virtually all manuscripts						
+Mrk1:20	20	Mrk1:20.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mrk1:20	20	Mrk1:20.02		εὐθὺς	euthus	IMMEDIATELY	G2112	2	ADV		Greek	Virtually all manuscripts						
+Mrk1:20	20	Mrk1:20.03		ἐκάλεσεν	ekalesen	HE CALLED	G2564G	3	V-AAI-3S		Greek	Virtually all manuscripts						
+Mrk1:20	20	Mrk1:20.04		αὐτούς.	autous	THEM.	G0846	4	P-APM		Greek	Virtually all manuscripts						
+Mrk1:20	20	Mrk1:20.05		καὶ	kai	AND	G2532	5	CONJ		Greek	Virtually all manuscripts						
+Mrk1:20	20	Mrk1:20.06		ἀφέντες	aphentes	HAVING LEFT	G0863G	6	V-2AAP-NPM		Greek	Virtually all manuscripts						
+Mrk1:20	20	Mrk1:20.07		τὸν	ton	THE	G3588	7	T-ASM		Greek	Virtually all manuscripts						
+Mrk1:20	20	Mrk1:20.08		πατέρα	patera	FATHER	G3962	8	N-ASM		Greek	Virtually all manuscripts						
+Mrk1:20	20	Mrk1:20.09		αὐτῶν	autōn	OF THEM	G0846	9	P-GPM		Greek	Virtually all manuscripts						
+Mrk1:20	20	Mrk1:20.10		Ζεβεδαῖον	Zebedaion	ZEBEDEE	G2199G	10	N-ASM-P		Greek	Virtually all manuscripts						
+Mrk1:20	20	Mrk1:20.11		ἐν	en	IN	G1722	11	PREP		Greek	Virtually all manuscripts						
+Mrk1:20	20	Mrk1:20.12		τῷ	tō	THE	G3588	12	T-DSN		Greek	Virtually all manuscripts						
+Mrk1:20	20	Mrk1:20.13		πλοίῳ	ploiō	BOAT	G4143	13	N-DSN		Greek	Virtually all manuscripts						
+Mrk1:20	20	Mrk1:20.14		μετὰ	meta	WITH	G3326	14	PREP		Greek	Virtually all manuscripts						
+Mrk1:20	20	Mrk1:20.15		τῶν	tōn	THE	G3588	15	T-GPM		Greek	Virtually all manuscripts						
+Mrk1:20	20	Mrk1:20.16		μισθωτῶν	misthōtōn	HIRED SERVANTS	G3411	16	N-GPM		Greek	Virtually all manuscripts						
+Mrk1:20	20	Mrk1:20.17		ἀπῆλθον	apēlthon	THEY WENT AWAY	G0565	17	V-2AAI-3P		Greek	Virtually all manuscripts						
+Mrk1:20	20	Mrk1:20.18		ὀπίσω	opisō	AFTER	G3694	18	PREP		Greek	Virtually all manuscripts						
+Mrk1:20	20	Mrk1:20.19		αὐτοῦ.¶	autou	HIM.	G0846	19	P-GSM		Greek	Virtually all manuscripts						
+Mrk1:21	21	Mrk1:21.01		Καὶ	Kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mrk1:21	21	Mrk1:21.02		εἰσπορεύονται	eisporeuontai	THEY GO	G1531	2	V-PNI-3P		Greek	Virtually all manuscripts						
+Mrk1:21	21	Mrk1:21.03		εἰς	eis	INTO	G1519	3	PREP		Greek	Virtually all manuscripts						
+Mrk1:21	21	Mrk1:21.04		Καφαρναούμ.	Kapharnaoum	CAPERNAUM.	G2584	4	N-ASF-L		Greek	Virtually all manuscripts						
+Mrk1:21	21	Mrk1:21.05		καὶ	kai	AND	G2532	5	CONJ		Greek	Virtually all manuscripts						
+Mrk1:21	21	Mrk1:21.06		εὐθὺς	euthus	IMMEDIATELY	G2112	6	ADV		Greek	Virtually all manuscripts						
+Mrk1:21	21	Mrk1:21.07		τοῖς	tois	ON THE	G3588	7	T-DPN		Greek	Virtually all manuscripts						
+Mrk1:21	21	Mrk1:21.08		σάββασιν	sabbasin	SABBATHS	G4521	8	N-DPN		Greek	Virtually all manuscripts						
+Mrk1:21	21	Mrk1:21.09		εἰσελθὼν	eiselthōn	HAVING ENTERED	G1525	9	V-2AAP-NSM		Greek	Virtually all manuscripts						
+Mrk1:21	21	Mrk1:21.10		εἰς	eis	INTO	G1519	10	PREP		Greek	Virtually all manuscripts						
+Mrk1:21	21	Mrk1:21.11		τὴν	tēn	THE	G3588	11	T-ASF		Greek	Virtually all manuscripts						
+Mrk1:21	21	Mrk1:21.12		συναγωγὴν	sunagōgēn	SYNAGOGUE	G4864	12	N-ASF		Greek	Virtually all manuscripts						
+Mrk1:21	21	Mrk1:21.13		ἐδίδασκεν.	edidasken	HE WAS TEACHING.	G1321	13	V-IAI-3S		Greek	Virtually all manuscripts						
+Mrk1:22	22	Mrk1:22.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mrk1:22	22	Mrk1:22.02		ἐξεπλήσσοντο	exeplēssonto	THEY WERE ASTONISHED	G1605	2	V-IPI-3P		Greek	Virtually all manuscripts						
+Mrk1:22	22	Mrk1:22.03		ἐπὶ	epi	AT	G1909	3	PREP		Greek	Virtually all manuscripts						
+Mrk1:22	22	Mrk1:22.04		τῇ	tē	THE	G3588	4	T-DSF		Greek	Virtually all manuscripts						
+Mrk1:22	22	Mrk1:22.05		διδαχῇ	didachē	TEACHING	G1322	5	N-DSF		Greek	Virtually all manuscripts						
+Mrk1:22	22	Mrk1:22.06		αὐτοῦ·	autou	OF HIM;	G0846	6	P-GSM		Greek	Virtually all manuscripts						
+Mrk1:22	22	Mrk1:22.07		ἦν	ēn	HE WAS	G1510	7	V-IAI-3S		Greek	Virtually all manuscripts						
+Mrk1:22	22	Mrk1:22.08		γὰρ	gar	FOR	G1063	8	CONJ		Greek	Virtually all manuscripts						
+Mrk1:22	22	Mrk1:22.09		διδάσκων	didaskōn	TEACHING	G1321	9	V-PAP-NSM		Greek	Virtually all manuscripts						
+Mrk1:22	22	Mrk1:22.10		αὐτοὺς	autous	THEM	G0846	10	P-APM		Greek	Virtually all manuscripts						
+Mrk1:22	22	Mrk1:22.11		ὡς	hōs	AS	G5613	11	PRT		Greek	Virtually all manuscripts						
+Mrk1:22	22	Mrk1:22.12		ἐξουσίαν	exousian	AUTHORITY	G1849	12	N-ASF		Greek	Virtually all manuscripts						
+Mrk1:22	22	Mrk1:22.13		ἔχων	echōn	HAVING	G2192	13	V-PAP-NSM		Greek	Virtually all manuscripts						
+Mrk1:22	22	Mrk1:22.14		καὶ	kai	AND	G2532	14	CONJ		Greek	Virtually all manuscripts						
+Mrk1:22	22	Mrk1:22.15		οὐχ	ouch	NOT	G3756	15	PRT-N		Greek	Virtually all manuscripts						
+Mrk1:22	22	Mrk1:22.16		ὡς	hōs	AS	G5613	16	PRT		Greek	Virtually all manuscripts						
+Mrk1:22	22	Mrk1:22.17		οἱ	hoi	THE	G3588	17	T-NPM		Greek	Virtually all manuscripts						
+Mrk1:22	22	Mrk1:22.18		γραμματεῖς.¶	grammateis	SCRIBES.	G1122	18	N-NPM		Greek	Virtually all manuscripts						
+Mrk1:23	23	Mrk1:23.01		Καὶ	Kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mrk1:23	23	Mrk1:23.02		εὐθὺς	euthus	IMMEDIATELY	G2112	2	ADV		Greek	Early and outlier manuscripts, not common						
+Mrk1:23	23	Mrk1:23.03		ἦν	ēn	THERE WAS	G1510	3	V-IAI-3S		Greek	Virtually all manuscripts						
+Mrk1:23	23	Mrk1:23.04		ἐν	en	IN	G1722	4	PREP		Greek	Virtually all manuscripts						
+Mrk1:23	23	Mrk1:23.05		τῇ	tē	THE	G3588	5	T-DSF		Greek	Virtually all manuscripts						
+Mrk1:23	23	Mrk1:23.06		συναγωγῇ	sunagōgē	SYNAGOGUE	G4864	6	N-DSF		Greek	Virtually all manuscripts						
+Mrk1:23	23	Mrk1:23.07		αὐτῶν	autōn	OF THEM	G0846	7	P-GPM		Greek	Virtually all manuscripts						
+Mrk1:23	23	Mrk1:23.08		ἄνθρωπος	anthrōpos	A MAN	G0444	8	N-NSM		Greek	Virtually all manuscripts						
+Mrk1:23	23	Mrk1:23.09		ἐν	en	WITH	G1722	9	PREP		Greek	Virtually all manuscripts						
+Mrk1:23	23	Mrk1:23.10		πνεύματι	pneumati	A SPIRIT	G4151G	10	N-DSN		Greek	Virtually all manuscripts						
+Mrk1:23	23	Mrk1:23.11		ἀκαθάρτῳ	akathartō	UNCLEAN	G0169	11	A-DSN		Greek	Virtually all manuscripts						
+Mrk1:23	23	Mrk1:23.12		καὶ	kai	AND	G2532	12	CONJ		Greek	Virtually all manuscripts						
+Mrk1:23	23	Mrk1:23.13		ἀνέκραξεν	anekraxen	HE CRIED OUT	G0349	13	V-AAI-3S		Greek	Virtually all manuscripts						
+Mrk1:24	24	Mrk1:24.01		λέγων·	legōn	SAYING;	G3004G	1	V-PAP-NSM		Greek	Virtually all manuscripts						
+Mrk1:24	24	Mrk1:24.02		ἔα	ea	HA	G1436	2	INJ		Greek	Common manuscripts, not early or outlier						
+Mrk1:24	24	Mrk1:24.03		τί	ti	WHAT	G5101	3	I-NSN		Greek	Virtually all manuscripts						
+Mrk1:24	24	Mrk1:24.04		ἡμῖν	hēmin	TO US	G3165	4	P-1DP		Greek	Virtually all manuscripts						
+Mrk1:24	24	Mrk1:24.05		καὶ	kai	AND	G2532	5	CONJ		Greek	Virtually all manuscripts						
+Mrk1:24	24	Mrk1:24.06		σοί,	soi	TO YOU,	G4771	6	P-2DS		Greek	Virtually all manuscripts						
+Mrk1:24	24	Mrk1:24.07		Ἰησοῦ	Iēsou	JESUS	G2424G	7	N-VSM-P		Greek	Virtually all manuscripts						
+Mrk1:24	24	Mrk1:24.08		Ναζαρηνέ;	Nazarēne	OF NAZARETH?	G3479	8	A-VSM-LG		Greek	Virtually all manuscripts						
+Mrk1:24	24	Mrk1:24.09		ἦλθες	ēlthes	DID YOU COME	G2064	9	V-2AAI-2S		Greek	Virtually all manuscripts						
+Mrk1:24	24	Mrk1:24.10		ἀπολέσαι	apolesai	TO DESTROY	G0622	10	V-AAN		Greek	Virtually all manuscripts						
+Mrk1:24	24	Mrk1:24.11		ἡμᾶς;	hēmas	US?	G3165	11	P-1AP		Greek	Virtually all manuscripts						
+Mrk1:24	24	Mrk1:24.12		οἶδά	oida	I KNOW	G6063	12	V-RAI-1S		Greek	Virtually all manuscripts						
+Mrk1:24	24	Mrk1:24.13		σε	se	YOU	G4771	13	P-2AS		Greek	Virtually all manuscripts						
+Mrk1:24	24	Mrk1:24.14		τίς	tis	WHO	G5101	14	I-NSM		Greek	Virtually all manuscripts						
+Mrk1:24	24	Mrk1:24.15		εἶ,	ei	ARE,	G1510	15	V-PAI-2S		Greek	Virtually all manuscripts						
+Mrk1:24	24	Mrk1:24.16		ὁ	ho	THE	G3588	16	T-NSM		Greek	Virtually all manuscripts						
+Mrk1:24	24	Mrk1:24.17		ἅγιος	hagios	HOLY [ONE]	G0040G	17	A-NSM		Greek	Virtually all manuscripts						
+Mrk1:24	24	Mrk1:24.18		τοῦ	tou	<THE>	G3588	18	T-GSM		Greek	Virtually all manuscripts						
+Mrk1:24	24	Mrk1:24.19		θεοῦ.	theou	OF GOD!	G2316	19	N-GSM-T		Greek	Virtually all manuscripts						
+Mrk1:25	25	Mrk1:25.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mrk1:25	25	Mrk1:25.02		ἐπετίμησεν	epetimēsen	REBUKED	G2008	2	V-AAI-3S		Greek	Virtually all manuscripts						
+Mrk1:25	25	Mrk1:25.03		αὐτῷ	autō	HIM	G0846	3	P-DSM		Greek	Virtually all manuscripts						
+Mrk1:25	25	Mrk1:25.04		ὁ	ho	<THE>	G3588	4	T-NSM		Greek	Virtually all manuscripts						
+Mrk1:25	25	Mrk1:25.05		Ἰησοῦς	Iēsous	JESUS	G2424G	5	N-NSM-P		Greek	Virtually all manuscripts						
+Mrk1:25	25	Mrk1:25.06		λέγων·	legōn	SAYING:	G3004G	6	V-PAP-NSM		Greek	Virtually all manuscripts						
+Mrk1:25	25	Mrk1:25.07		φιμώθητι	phimōthēti	DO BE SILENT	G5392	7	V-APM-2S		Greek	Virtually all manuscripts						
+Mrk1:25	25	Mrk1:25.08		καὶ	kai	AND	G2532	8	CONJ		Greek	Virtually all manuscripts						
+Mrk1:25	25	Mrk1:25.09		ἔξελθε	exelthe	DO COME FORTH	G1831	9	V-2AAM-2S		Greek	Virtually all manuscripts						
+Mrk1:25	25	Mrk1:25.10		ἐξ	ex	OUT OF	G1537	10	PREP		Greek	Virtually all manuscripts						
+Mrk1:25	25	Mrk1:25.11		αὐτοῦ.	autou	HIM!	G0846	11	P-GSM		Greek	Virtually all manuscripts						
+Mrk1:26	26	Mrk1:26.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mrk1:26	26	Mrk1:26.02		σπαράξαν	sparaxan	HAVING THROWN INTO CONVULSIONS	G4682	2	V-AAP-NSN		Greek	Virtually all manuscripts						
+Mrk1:26	26	Mrk1:26.03		αὐτὸν	auton	HIM	G0846	3	P-ASM		Greek	Virtually all manuscripts						
+Mrk1:26	26	Mrk1:26.04		τὸ	to	THE	G3588	4	T-NSN		Greek	Virtually all manuscripts						
+Mrk1:26	26	Mrk1:26.05		πνεῦμα	pneuma	SPIRIT	G4151G	5	N-NSN		Greek	Virtually all manuscripts						
+Mrk1:26	26	Mrk1:26.06		τὸ	to	<THE>	G3588	6	T-NSN		Greek	Virtually all manuscripts						
+Mrk1:26	26	Mrk1:26.07		ἀκάθαρτον	akatharton	UNCLEAN	G0169	7	A-NSN		Greek	Virtually all manuscripts						
+Mrk1:26	26	Mrk1:26.08		καὶ	kai	AND	G2532	8	CONJ		Greek	Virtually all manuscripts						
+Mrk1:26	26	Mrk1:26.09		φωνῆσαν	phōnēsan	HAVING SHOUTED	G5455	9	V-AAP-NSN		Greek	Early manuscripts, not common or outlier						
+Mrk1:26	26	Mrk1:26.10		φωνῇ	phōnē	IN A VOICE	G5456G	10	N-DSF		Greek	Virtually all manuscripts						
+Mrk1:26	26	Mrk1:26.11		μεγάλῃ	megalē	LOUD	G3173	11	A-DSF		Greek	Virtually all manuscripts						
+Mrk1:26	26	Mrk1:26.12		ἐξῆλθεν	exēlthen	IT CAME FORTH	G1831	12	V-2AAI-3S		Greek	Virtually all manuscripts						
+Mrk1:26	26	Mrk1:26.13		ἐξ	ex	OUT OF	G1537	13	PREP		Greek	Virtually all manuscripts						
+Mrk1:26	26	Mrk1:26.14		αὐτοῦ.	autou	HIM.	G0846	14	P-GSM		Greek	Virtually all manuscripts						
+Mrk1:27	27	Mrk1:27.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mrk1:27	27	Mrk1:27.02		ἐθαμβήθησαν	ethambēthēsan	WERE ASTONISHED	G2284	2	V-API-3P		Greek	Virtually all manuscripts						
+Mrk1:27	27	Mrk1:27.03		ἅπαντες	hapantes	ALL	G0537	3	A-NPM		Greek	Early manuscripts, not common or outlier						
+Mrk1:27	27	Mrk1:27.04		ὥστε	hōste	SO AS	G5620	4	CONJ		Greek	Virtually all manuscripts						
+Mrk1:27	27	Mrk1:27.05		συζητεῖν	suzētein	TO QUESTION	G4802	5	V-PAN		Greek	Virtually all manuscripts						
+Mrk1:27	27	Mrk1:27.06		πρὸς	pros	AMONG	G4314	6	PREP		Greek	Virtually all manuscripts						
+Mrk1:27	27	Mrk1:27.07		ἑαυτοὺς	he'autous	THEMSELVES	G1438	7	F-3APM		Greek	Early manuscripts, not common or outlier						
+Mrk1:27	27	Mrk1:27.08		λέγοντας·	legontas	SAYING;	G3004G	8	V-PAP-APM		Greek	Virtually all manuscripts						
+Mrk1:27	27	Mrk1:27.09		τί	ti	WHAT	G5101	9	I-NSN		Greek	Virtually all manuscripts						
+Mrk1:27	27	Mrk1:27.10		ἐστιν	estin	IS	G1510	10	V-PAI-3S		Greek	Virtually all manuscripts						
+Mrk1:27	27	Mrk1:27.11		τοῦτο;	touto	THIS?	G3778	11	D-NSN		Greek	Virtually all manuscripts						
+Mrk1:27	27	Mrk1:27.12		τίς	tis	WHAT	G5101	12	I-NSF		Greek	Common manuscripts, not early or outlier						
+Mrk1:27	27	Mrk1:27.13		ἡ	hē	<THE>	G3588	13	T-NSF		Greek	Common manuscripts, not early or outlier						
+Mrk1:27	27	Mrk1:27.14		διδαχὴ	didachē	TEACHING	G1322	14	N-NSF		Greek	Virtually all manuscripts						
+Mrk1:27	27	Mrk1:27.15		ἡ	hē	<THE>	G3588	15	T-NSF		Greek	Common manuscripts, not early or outlier						
+Mrk1:27	27	Mrk1:27.16		καινὴ	kainē	NEW	G2537	16	A-NSF		Greek	Virtually all manuscripts						
+Mrk1:27	27	Mrk1:27.17		αὕτη	hautē	THIS	G3778	17	D-NSF		Greek	Common manuscripts, not early or outlier						
+Mrk1:27	27	Mrk1:27.18		ὅτι	hoti	THAT	G3754G	18	CONJ		Greek	Common manuscripts, not early or outlier						
+Mrk1:27	27	Mrk1:27.19		κατ᾽	kat᾽	WITH	G2596	19	PREP		Greek	Virtually all manuscripts						
+Mrk1:27	27	Mrk1:27.20		ἐξουσίαν·	exousian	AUTHORITY;	G1849	20	N-ASF		Greek	Virtually all manuscripts						
+Mrk1:27	27	Mrk1:27.21		καὶ	kai	EVEN	G2532	21	CONJ		Greek	Virtually all manuscripts						
+Mrk1:27	27	Mrk1:27.22		τοῖς	tois	TO THE	G3588	22	T-DPN		Greek	Virtually all manuscripts						
+Mrk1:27	27	Mrk1:27.23		πνεύμασιν	pneumasin	SPIRITS	G4151G	23	N-DPN		Greek	Virtually all manuscripts						
+Mrk1:27	27	Mrk1:27.24		τοῖς	tois	<THE>	G3588	24	T-DPN		Greek	Virtually all manuscripts						
+Mrk1:27	27	Mrk1:27.25		ἀκαθάρτοις	akathartois	UNCLEAN	G0169	25	A-DPN		Greek	Virtually all manuscripts						
+Mrk1:27	27	Mrk1:27.26		ἐπιτάσσει,	epitassei	HE COMMANDS,	G2004	26	V-PAI-3S		Greek	Virtually all manuscripts						
+Mrk1:27	27	Mrk1:27.27		καὶ	kai	AND	G2532	27	CONJ		Greek	Virtually all manuscripts						
+Mrk1:27	27	Mrk1:27.28		ὑπακούουσιν	hupakouousin	THEY OBEY	G5219	28	V-PAI-3P		Greek	Virtually all manuscripts						
+Mrk1:27	27	Mrk1:27.29		αὐτῷ.¶	autō	HIM!	G0846	29	P-DSM		Greek	Virtually all manuscripts						
+Mrk1:28	28	Mrk1:28.01		Καὶ	Kai	AND	G2532	1	CONJ		Greek	Early and outlier manuscripts, not common						
+Mrk1:28	28	Mrk1:28.02		ἐξῆλθεν	exēlthen	WENT OUT	G1831	2	V-2AAI-3S		Greek	Virtually all manuscripts						
+Mrk1:28	28	Mrk1:28.03		δὲ	de	NOW	G1161	3	CONJ		Greek	Common manuscripts, not early or outlier						
+Mrk1:28	28	Mrk1:28.04		ἡ	hē	THE	G3588	4	T-NSF		Greek	Virtually all manuscripts						
+Mrk1:28	28	Mrk1:28.05		ἀκοὴ	akoē	NEWS	G0189	5	N-NSF		Greek	Virtually all manuscripts						
+Mrk1:28	28	Mrk1:28.06		αὐτοῦ	autou	OF HIM	G0846	6	P-GSM		Greek	Virtually all manuscripts						
+Mrk1:28	28	Mrk1:28.07		εὐθὺς	euthus	IMMEDIATELY	G2112	7	ADV		Greek	Virtually all manuscripts						
+Mrk1:28	28	Mrk1:28.08		πανταχοῦ	pantachou	EVERYWHERE	G3837	8	ADV		Greek	Early and outlier manuscripts, not common						
+Mrk1:28	28	Mrk1:28.09		εἰς	eis	INTO	G1519	9	PREP		Greek	Virtually all manuscripts						
+Mrk1:28	28	Mrk1:28.10		ὅλην	holēn	ALL	G3650	10	A-ASF		Greek	Virtually all manuscripts						
+Mrk1:28	28	Mrk1:28.11		τὴν	tēn	THE	G3588	11	T-ASF		Greek	Virtually all manuscripts						
+Mrk1:28	28	Mrk1:28.12		περίχωρον	perichōron	SURROUNDING REGION	G4066	12	N-ASF		Greek	Virtually all manuscripts						
+Mrk1:28	28	Mrk1:28.13		τῆς	tēs	<THE>	G3588	13	T-GSF		Greek	Virtually all manuscripts						
+Mrk1:28	28	Mrk1:28.14		Γαλιλαίας.¶	Galilaias	OF GALILEE.	G1056G	14	N-GSF-L		Greek	Virtually all manuscripts						
+Mrk1:29	29	Mrk1:29.01		Καὶ	Kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mrk1:29	29	Mrk1:29.02		εὐθὺς	euthus	IMMEDIATELY	G2112	2	ADV		Greek	Virtually all manuscripts						
+Mrk1:29	29	Mrk1:29.03		ἐκ	ek	OUT OF	G1537	3	PREP		Greek	Virtually all manuscripts						
+Mrk1:29	29	Mrk1:29.04		τῆς	tēs	THE	G3588	4	T-GSF		Greek	Virtually all manuscripts						
+Mrk1:29	29	Mrk1:29.05		συναγωγῆς	sunagōgēs	SYNAGOGUE	G4864	5	N-GSF		Greek	Virtually all manuscripts						
+Mrk1:29	29	Mrk1:29.06		ἐξελθόντες	exelthontes	THEY GOING OUT	G1831	6	V-2AAP-NPM		Greek	Early and common manuscripts, not outlier						
+Mrk1:29	29	Mrk1:29.07		ἦλθον	ēlthon	THEY CAME	G2064	7	V-2AAI-3P		Greek	Early and common manuscripts, not outlier						
+Mrk1:29	29	Mrk1:29.08		εἰς	eis	INTO	G1519	8	PREP		Greek	Virtually all manuscripts						
+Mrk1:29	29	Mrk1:29.09		τὴν	tēn	THE	G3588	9	T-ASF		Greek	Virtually all manuscripts						
+Mrk1:29	29	Mrk1:29.10		οἰκίαν	oikian	HOUSE	G3614G	10	N-ASF		Greek	Virtually all manuscripts						
+Mrk1:29	29	Mrk1:29.11		Σίμωνος	Simōnos	OF SIMON	G4613O	11	N-GSM-P		Greek	Virtually all manuscripts						
+Mrk1:29	29	Mrk1:29.12		καὶ	kai	AND	G2532	12	CONJ		Greek	Virtually all manuscripts						
+Mrk1:29	29	Mrk1:29.13		Ἀνδρέου	Andreou	ANDREW	G0406	13	N-GSM-P		Greek	Virtually all manuscripts						
+Mrk1:29	29	Mrk1:29.14		μετὰ	meta	WITH	G3326	14	PREP		Greek	Virtually all manuscripts						
+Mrk1:29	29	Mrk1:29.15		Ἰακώβου	Iakōbou	JAMES	G2385G	15	N-GSM-P		Greek	Virtually all manuscripts						
+Mrk1:29	29	Mrk1:29.16		καὶ	kai	AND	G2532	16	CONJ		Greek	Virtually all manuscripts						
+Mrk1:29	29	Mrk1:29.17		Ἰωάννου.	Iōannou	JOHN.	G2491H	17	N-GSM-P		Greek	Virtually all manuscripts						
+Mrk1:30	30	Mrk1:30.01		ἡ	hē	<THE>	G3588	1	T-NSF		Greek	Virtually all manuscripts						
+Mrk1:30	30	Mrk1:30.02		δὲ	de	AND	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mrk1:30	30	Mrk1:30.03		πενθερὰ	penthera	THE MOTHER-IN-LAW	G3994	3	N-NSF		Greek	Virtually all manuscripts						
+Mrk1:30	30	Mrk1:30.04		Σίμωνος	Simōnos	OF SIMON	G4613O	4	N-GSM-P		Greek	Virtually all manuscripts						
+Mrk1:30	30	Mrk1:30.05		κατέκειτο	katekeito	WAS LAYING SICK	G2621	5	V-INI-3S		Greek	Virtually all manuscripts						
+Mrk1:30	30	Mrk1:30.06		πυρέσσουσα,	puressousa	FEVERING,	G4445	6	V-PAP-NSF		Greek	Virtually all manuscripts						
+Mrk1:30	30	Mrk1:30.07		καὶ	kai	AND	G2532	7	CONJ		Greek	Virtually all manuscripts						
+Mrk1:30	30	Mrk1:30.08		εὐθὺς	euthus	IMMEDIATELY	G2112	8	ADV		Greek	Virtually all manuscripts						
+Mrk1:30	30	Mrk1:30.09		λέγουσιν	legousin	THEY SPEAK	G3004G	9	V-PAI-3P		Greek	Virtually all manuscripts						
+Mrk1:30	30	Mrk1:30.10		αὐτῷ	autō	TO HIM	G0846	10	P-DSM		Greek	Virtually all manuscripts						
+Mrk1:30	30	Mrk1:30.11		περὶ	peri	ABOUT	G4012	11	PREP		Greek	Virtually all manuscripts						
+Mrk1:30	30	Mrk1:30.12		αὐτῆς.	autēs	HER.	G0846	12	P-GSF		Greek	Virtually all manuscripts						
+Mrk1:31	31	Mrk1:31.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mrk1:31	31	Mrk1:31.02		προσελθὼν	proselthōn	HAVING COME TO [HER]	G4334	2	V-2AAP-NSM		Greek	Virtually all manuscripts						
+Mrk1:31	31	Mrk1:31.03		ἤγειρεν	ēgeiren	HE RAISED UP	G1453	3	V-AAI-3S		Greek	Virtually all manuscripts						
+Mrk1:31	31	Mrk1:31.04		αὐτὴν	autēn	HER	G0846	4	P-ASF		Greek	Virtually all manuscripts						
+Mrk1:31	31	Mrk1:31.05		κρατήσας	kratēsas	HAVING TAKEN HOLD	G2902	5	V-AAP-NSM		Greek	Virtually all manuscripts						
+Mrk1:31	31	Mrk1:31.06		τῆς	tēs	OF THE	G3588	6	T-GSF		Greek	Virtually all manuscripts						
+Mrk1:31	31	Mrk1:31.07		χειρός	cheiros	HAND	G5495	7	N-GSF		Greek	Virtually all manuscripts						
+Mrk1:31	31	Mrk1:31.08		αὐτῆς·	autēs	OF HER;	G0846	8	P-GSF		Greek	Common and outlier manuscripts, not early						
+Mrk1:31	31	Mrk1:31.09		καὶ	kai	AND	G2532	9	CONJ		Greek	Virtually all manuscripts						
+Mrk1:31	31	Mrk1:31.10		ἀφῆκεν	aphēken	LEFT	G0863G	10	V-AAI-3S		Greek	Virtually all manuscripts						
+Mrk1:31	31	Mrk1:31.11		αὐτὴν	autēn	HER	G0846	11	P-ASF		Greek	Virtually all manuscripts						
+Mrk1:31	31	Mrk1:31.12		ὁ	ho	THE	G3588	12	T-NSM		Greek	Virtually all manuscripts						
+Mrk1:31	31	Mrk1:31.13		πυρετός	puretos	FEVER	G4446	13	N-NSM		Greek	Virtually all manuscripts						
+Mrk1:31	31	Mrk1:31.14		εὐθέως,	eutheōs	IMMEDIATELY	G2112	14	ADV		Greek	Common manuscripts, not early or outlier						
+Mrk1:31	31	Mrk1:31.15		καὶ	kai	AND	G2532	15	CONJ		Greek	Virtually all manuscripts						
+Mrk1:31	31	Mrk1:31.16		διηκόνει	diēkonei	SHE WAS MINISTERING	G1247	16	V-IAI-3S		Greek	Virtually all manuscripts						
+Mrk1:31	31	Mrk1:31.17		αὐτοῖς.¶	autois	TO THEM.	G0846	17	P-DPM		Greek	Virtually all manuscripts						
+Mrk1:32	32	Mrk1:32.01		Ὀψίας	Opsias	WHEN EVENING	G3798	1	A-GSF		Greek	Virtually all manuscripts						
+Mrk1:32	32	Mrk1:32.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mrk1:32	32	Mrk1:32.03		γενομένης,	genomenēs	HAVING COME,	G1096	3	V-2ADP-GSF		Greek	Virtually all manuscripts						
+Mrk1:32	32	Mrk1:32.04		ὅτε	hote	WHEN	G3753	4	PREP		Greek	Virtually all manuscripts						
+Mrk1:32	32	Mrk1:32.05		ἔδυ	edu	WENT DOWN	G1416	5	V-2AAI-3S		Greek	Early manuscripts, not common or outlier						
+Mrk1:32	32	Mrk1:32.06		ὁ	ho	THE	G3588	6	T-NSM		Greek	Virtually all manuscripts						
+Mrk1:32	32	Mrk1:32.07		ἥλιος,	hēlios	SUN,	G2246	7	N-NSM		Greek	Virtually all manuscripts						
+Mrk1:32	32	Mrk1:32.08		ἔφερον	epheron	THEY WERE BRINGING	G5342	8	V-IAI-3P		Greek	Virtually all manuscripts						
+Mrk1:32	32	Mrk1:32.09		πρὸς	pros	TO	G4314	9	PREP		Greek	Virtually all manuscripts						
+Mrk1:32	32	Mrk1:32.10		αὐτὸν	auton	HIM	G0846	10	P-ASM		Greek	Virtually all manuscripts						
+Mrk1:32	32	Mrk1:32.11		πάντας	pantas	ALL	G3956	11	A-APM		Greek	Virtually all manuscripts						
+Mrk1:32	32	Mrk1:32.12		τοὺς	tous	THOSE	G3588	12	T-APM		Greek	Virtually all manuscripts						
+Mrk1:32	32	Mrk1:32.13		κακῶς	kakōs	SICK	G2560	13	ADV		Greek	Virtually all manuscripts						
+Mrk1:32	32	Mrk1:32.14		ἔχοντας	echontas	BEING	G2192	14	V-PAP-APM		Greek	Virtually all manuscripts						
+Mrk1:32	32	Mrk1:32.15		καὶ	kai	AND	G2532	15	CONJ		Greek	Virtually all manuscripts						
+Mrk1:32	32	Mrk1:32.16		τοὺς	tous	THOSE	G3588	16	T-APM		Greek	Virtually all manuscripts						
+Mrk1:32	32	Mrk1:32.17		δαιμονιζομένους·	daimonizomenous	BEING DEMONISED;	G1139	17	V-PNP-APM		Greek	Virtually all manuscripts						
+Mrk1:33	33	Mrk1:33.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mrk1:33	33	Mrk1:33.02		ἦν	ēn	WAS	G1510	2	V-IAI-3S		Greek	Virtually all manuscripts						
+Mrk1:33	33	Mrk1:33.03		ὅλη	holē	ALL	G3650	3	A-NSF		Greek	Virtually all manuscripts						
+Mrk1:33	33	Mrk1:33.04		ἡ	hē	THE	G3588	4	T-NSF		Greek	Virtually all manuscripts						
+Mrk1:33	33	Mrk1:33.05		πόλις	polis	CITY	G4172	5	N-NSF		Greek	Virtually all manuscripts						
+Mrk1:33	33	Mrk1:33.06		ἐπισυνηγμένη	episunēgmenē	GATHERED	G1996	6	V-RPP-NSF		Greek	Virtually all manuscripts						
+Mrk1:33	33	Mrk1:33.07		πρὸς	pros	AT	G4314	7	PREP		Greek	Virtually all manuscripts						
+Mrk1:33	33	Mrk1:33.08		τὴν	tēn	THE	G3588	8	T-ASF		Greek	Virtually all manuscripts						
+Mrk1:33	33	Mrk1:33.09		θύραν.	thuran	DOOR.	G2374	9	N-ASF		Greek	Virtually all manuscripts						
+Mrk1:34	34	Mrk1:34.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mrk1:34	34	Mrk1:34.02		ἐθεράπευσεν	etherapeusen	HE HEALED	G2323	2	V-AAI-3S		Greek	Virtually all manuscripts						
+Mrk1:34	34	Mrk1:34.03		πολλοὺς	pollous	MANY	G4183	3	A-APM		Greek	Virtually all manuscripts						
+Mrk1:34	34	Mrk1:34.04		κακῶς	kakōs	SICK	G2560	4	ADV		Greek	Virtually all manuscripts						
+Mrk1:34	34	Mrk1:34.05		ἔχοντας	echontas	BEING	G2192	5	V-PAP-APM		Greek	Virtually all manuscripts						
+Mrk1:34	34	Mrk1:34.06		ποικίλαις	poikilais	OF VARIOUS	G4164	6	A-DPF		Greek	Virtually all manuscripts						
+Mrk1:34	34	Mrk1:34.07		νόσοις	nosois	DISEASES	G3554	7	N-DPF		Greek	Virtually all manuscripts						
+Mrk1:34	34	Mrk1:34.08		καὶ	kai	AND	G2532	8	CONJ		Greek	Virtually all manuscripts						
+Mrk1:34	34	Mrk1:34.09		δαιμόνια	daimonia	DEMONS	G1140	9	N-APN		Greek	Virtually all manuscripts						
+Mrk1:34	34	Mrk1:34.10		πολλὰ	polla	MANY	G4183	10	A-APN		Greek	Virtually all manuscripts						
+Mrk1:34	34	Mrk1:34.11		ἐξέβαλεν	exebalen	HE CAST OUT	G1544	11	V-2AAI-3S		Greek	Virtually all manuscripts						
+Mrk1:34	34	Mrk1:34.12		καὶ	kai	AND	G2532	12	CONJ		Greek	Virtually all manuscripts						
+Mrk1:34	34	Mrk1:34.13		οὐκ	ouk	NOT	G3756	13	PRT-N		Greek	Virtually all manuscripts						
+Mrk1:34	34	Mrk1:34.14		ἤφιεν	ēphien	HE WAS ALLOWING	G0863I	14	V-IAI-3S		Greek	Virtually all manuscripts						
+Mrk1:34	34	Mrk1:34.15		λαλεῖν	lalein	TO SPEAK	G2980	15	V-PAN		Greek	Virtually all manuscripts						
+Mrk1:34	34	Mrk1:34.16		τὰ	ta	THE	G3588	16	T-APN		Greek	Virtually all manuscripts						
+Mrk1:34	34	Mrk1:34.17		δαιμόνια	daimonia	DEMONS	G1140	17	N-APN		Greek	Virtually all manuscripts						
+Mrk1:34	34	Mrk1:34.18		ὅτι	hoti	BECAUSE	G3754H	18	CONJ		Greek	Virtually all manuscripts						
+Mrk1:34	34	Mrk1:34.19		ᾔδεισαν	ēdeisan	THEY KNEW	G1492I	19	V-2LAI-3P		Greek	Virtually all manuscripts						
+Mrk1:34	34	Mrk1:34.20		αὐτόν	auton	HIM	G0846	20	P-ASM		Greek	Virtually all manuscripts						
+Mrk1:34	34	Mrk1:34.21		Χριστὸν	Christon	CHRIST	G5547	21	N-ASM-T		Greek	Outlier manuscripts only						
+Mrk1:34	34	Mrk1:34.22		εἶναι.¶	einai	TO BE.	G1511	22	V-PAN		Greek	Outlier manuscripts only						
+Mrk1:35	35	Mrk1:35.01		Καὶ	Kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mrk1:35	35	Mrk1:35.02		πρωῒ	prōi	VERY EARLY	G4404	2	ADV		Greek	Virtually all manuscripts						
+Mrk1:35	35	Mrk1:35.03		ἔννυχα	ennucha	IN NIGHT	G1773	3	ADV		Greek	Virtually all manuscripts						
+Mrk1:35	35	Mrk1:35.04		λίαν	lian	STILL MUCH	G3029	4	ADV		Greek	Virtually all manuscripts						
+Mrk1:35	35	Mrk1:35.05		ἀναστὰς	anastas	HAVING RISEN UP	G0450	5	V-2AAP-NSM		Greek	Virtually all manuscripts						
+Mrk1:35	35	Mrk1:35.06		ἐξῆλθεν	exēlthen	HE WENT OUT	G1831	6	V-2AAI-3S		Greek	Virtually all manuscripts						
+Mrk1:35	35	Mrk1:35.07		καὶ	kai	AND	G2532	7	CONJ		Greek	Virtually all manuscripts						
+Mrk1:35	35	Mrk1:35.08		ἀπῆλθεν	apēlthen	HE DEPARTED	G0565	8	V-2AAI-3S		Greek	Virtually all manuscripts						
+Mrk1:35	35	Mrk1:35.09		εἰς	eis	INTO	G1519	9	PREP		Greek	Virtually all manuscripts						
+Mrk1:35	35	Mrk1:35.10		ἔρημον	erēmon	SOLITARY	G2048	10	A-ASM		Greek	Virtually all manuscripts						
+Mrk1:35	35	Mrk1:35.11		τόπον	topon	A PLACE	G5117	11	N-ASM		Greek	Virtually all manuscripts						
+Mrk1:35	35	Mrk1:35.12		κἀκεῖ	kakei	AND THERE	G2532	12	CONJ + G1563		Greek	Virtually all manuscripts	and there		κἀκεῖ			
+Mrk1:35	35	Mrk1:35.13		προσηύχετο.	prosēucheto	HE WAS PRAYING.	G4336	13	V-INI-3S		Greek	Virtually all manuscripts						
+Mrk1:36	36	Mrk1:36.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mrk1:36	36	Mrk1:36.02		κατεδίωξεν	katediōxen	HE WENT AFTER	G2614	2	V-AAI-3S		Greek	Early manuscripts, not common or outlier						
+Mrk1:36	36	Mrk1:36.03		αὐτὸν	auton	HIM	G0846	3	P-ASM		Greek	Virtually all manuscripts						
+Mrk1:36	36	Mrk1:36.04		ὁ	ho	<THE>	G3588	4	T-NSM		Greek	Common and outlier manuscripts, not early						
+Mrk1:36	36	Mrk1:36.05		Σίμων	Simōn	SIMON	G4613O	5	N-NSM-P		Greek	Virtually all manuscripts						
+Mrk1:36	36	Mrk1:36.06		καὶ	kai	AND	G2532	6	CONJ		Greek	Virtually all manuscripts						
+Mrk1:36	36	Mrk1:36.07		οἱ	hoi	THOSE	G3588	7	T-NPM		Greek	Virtually all manuscripts						
+Mrk1:36	36	Mrk1:36.08		μετ᾽	met᾽	WITH	G3326	8	PREP		Greek	Virtually all manuscripts						
+Mrk1:36	36	Mrk1:36.09		αὐτοῦ·	autou	HIM;	G0846	9	P-GSM		Greek	Virtually all manuscripts						
+Mrk1:37	37	Mrk1:37.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mrk1:37	37	Mrk1:37.02		εὗρον	heuron	HAVING FOUND	G2147	2	V-2AAI-3P		Greek	Early manuscripts, not common or outlier						
+Mrk1:37	37	Mrk1:37.03		αὐτὸν	auton	HIM	G0846	3	P-ASM		Greek	Virtually all manuscripts						
+Mrk1:37	37	Mrk1:37.04		καὶ	kai	ALSO	G2532	4	CONJ		Greek	Early and outlier manuscripts, not common						
+Mrk1:37	37	Mrk1:37.05		λέγουσιν	legousin	THEY SAY	G3004G	5	V-PAI-3P		Greek	Virtually all manuscripts						
+Mrk1:37	37	Mrk1:37.06		αὐτῷ	autō	TO HIM	G0846	6	P-DSM		Greek	Virtually all manuscripts						
+Mrk1:37	37	Mrk1:37.07		ὅτι	hoti	THAT	G3754G	7	CONJ		Greek	Virtually all manuscripts						
+Mrk1:37	37	Mrk1:37.08		πάντες	pantes	EVERYONE	G3956	8	A-NPM		Greek	Virtually all manuscripts						
+Mrk1:37	37	Mrk1:37.09		ζητοῦσίν	zētousin	SEEKS	G2212	9	V-PAI-3P		Greek	Virtually all manuscripts						
+Mrk1:37	37	Mrk1:37.10		σε.¶	se	YOU.	G4771	10	P-2AS		Greek	Virtually all manuscripts						
+Mrk1:38	38	Mrk1:38.01		Καὶ	Kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mrk1:38	38	Mrk1:38.02		λέγει	legei	HE SAYS	G3004G	2	V-PAI-3S		Greek	Virtually all manuscripts						
+Mrk1:38	38	Mrk1:38.03		αὐτοῖς·	autois	TO THEM;	G0846	3	P-DPM		Greek	Virtually all manuscripts						
+Mrk1:38	38	Mrk1:38.04		ἄγωμεν	agōmen	LET US GO	G0071	4	V-PAS-1P		Greek	Virtually all manuscripts						
+Mrk1:38	38	Mrk1:38.05		ἀλλαχοῦ	allachou	ANOTHER WAY	G0237	5	ADV		Greek	Early and outlier manuscripts, not common						
+Mrk1:38	38	Mrk1:38.06		εἰς	eis	INTO	G1519	6	PREP		Greek	Virtually all manuscripts						
+Mrk1:38	38	Mrk1:38.07		τὰς	tas	THOSE [PLACES] WHICH	G3588	7	T-APF		Greek	Virtually all manuscripts						
+Mrk1:38	38	Mrk1:38.08		ἐχομένας	echomenas	ARE HAVING	G2192	8	V-PMP-APF		Greek	Virtually all manuscripts						
+Mrk1:38	38	Mrk1:38.09		κωμοπόλεις	kōmopoleis	VILLAGES	G2969	9	N-APF		Greek	Virtually all manuscripts						
+Mrk1:38	38	Mrk1:38.10		ἵνα	ina	SO THAT	G2443	10	CONJ		Greek	Virtually all manuscripts						
+Mrk1:38	38	Mrk1:38.11		καὶ	kai	ALSO	G2532	11	CONJ		Greek	Virtually all manuscripts						
+Mrk1:38	38	Mrk1:38.12		ἐκεῖ	ekei	THERE	G1563	12	ADV		Greek	Virtually all manuscripts						
+Mrk1:38	38	Mrk1:38.13		κηρύξω·	kēruxō	I MAY PREACH;	G2784	13	V-AAS-1S		Greek	Virtually all manuscripts						
+Mrk1:38	38	Mrk1:38.14		εἰς	eis	FOR	G1519	14	PREP		Greek	Virtually all manuscripts						
+Mrk1:38	38	Mrk1:38.15		τοῦτο	touto	THIS	G3778	15	D-ASN		Greek	Virtually all manuscripts						
+Mrk1:38	38	Mrk1:38.16		γὰρ	gar	THEREFORE	G1063	16	CONJ		Greek	Virtually all manuscripts						
+Mrk1:38	38	Mrk1:38.17		ἐξῆλθον.¶	exēlthon	I HAVE COME FORTH.	G1831	17	V-2AAI-1S		Greek	Early manuscripts, not common or outlier						
+Mrk1:39	39	Mrk1:39.01		Καὶ	Kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mrk1:39	39	Mrk1:39.02		ἦλθεν	ēlthen	HE WAS GOING	G2064	2	V-2AAI-3S		Greek	Early manuscripts, not common or outlier						
+Mrk1:39	39	Mrk1:39.03		κηρύσσων	kērussōn	PREACHING	G2784	3	V-PAP-NSM		Greek	Virtually all manuscripts						
+Mrk1:39	39	Mrk1:39.04		εἰς	eis	IN	G1519	4	PREP		Greek	Early manuscripts, not common or outlier						
+Mrk1:39	39	Mrk1:39.05		τὰς	tas	THE	G3588	5	T-APF		Greek	Early manuscripts, not common or outlier						
+Mrk1:39	39	Mrk1:39.06		συναγωγὰς	sunagōgas	SYNAGOGUES	G4864	6	N-APF		Greek	Early manuscripts, not common or outlier						
+Mrk1:39	39	Mrk1:39.07		αὐτῶν	autōn	OF THEM	G0846	7	P-GPM		Greek	Virtually all manuscripts						
+Mrk1:39	39	Mrk1:39.08		εἰς	eis	IN	G1519	8	PREP		Greek	Virtually all manuscripts						
+Mrk1:39	39	Mrk1:39.09		ὅλην	holēn	ALL	G3650	9	A-ASF		Greek	Virtually all manuscripts						
+Mrk1:39	39	Mrk1:39.10		τὴν	tēn	<THE>	G3588	10	T-ASF		Greek	Virtually all manuscripts						
+Mrk1:39	39	Mrk1:39.11		Γαλιλαίαν	Galilaian	GALILEE	G1056G	11	N-ASF-L		Greek	Virtually all manuscripts						
+Mrk1:39	39	Mrk1:39.12		καὶ	kai	AND	G2532	12	CONJ		Greek	Virtually all manuscripts						
+Mrk1:39	39	Mrk1:39.13		τὰ	ta	<THE>	G3588	13	T-APN		Greek	Virtually all manuscripts						
+Mrk1:39	39	Mrk1:39.14		δαιμόνια	daimonia	DEMONS	G1140	14	N-APN		Greek	Virtually all manuscripts						
+Mrk1:39	39	Mrk1:39.15		ἐκβάλλων.¶	ekballōn	CASTING OUT.	G1544	15	V-PAP-NSM		Greek	Virtually all manuscripts						
+Mrk1:40	40	Mrk1:40.01		Καὶ	Kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mrk1:40	40	Mrk1:40.02		ἔρχεται	erchetai	COMES	G2064	2	V-PNI-3S		Greek	Virtually all manuscripts						
+Mrk1:40	40	Mrk1:40.03		πρὸς	pros	TO	G4314	3	PREP		Greek	Virtually all manuscripts						
+Mrk1:40	40	Mrk1:40.04		αὐτὸν	auton	HIM	G0846	4	P-ASM		Greek	Virtually all manuscripts						
+Mrk1:40	40	Mrk1:40.05		λεπρὸς	lepros	A LEPER	G3015	5	A-NSM		Greek	Virtually all manuscripts						
+Mrk1:40	40	Mrk1:40.06		παρακαλῶν	parakalōn	IMPLORING	G3870	6	V-PAP-NSM		Greek	Virtually all manuscripts						
+Mrk1:40	40	Mrk1:40.07		αὐτὸν	auton	HIM	G0846	7	P-ASM		Greek	Virtually all manuscripts						
+Mrk1:40	40	Mrk1:40.08		καὶ	kai	AND	G2532	8	CONJ		Greek	Virtually all manuscripts						
+Mrk1:40	40	Mrk1:40.09		γονυπετῶν	gonupetōn	KNEELING DOWN	G1120	9	V-PAP-NSM		Greek	Virtually all manuscripts						
+Mrk1:40	40	Mrk1:40.10		αὐτὸν	auton	TO HIM	G0846	10	P-ASM		Greek	Common and outlier manuscripts, not early						
+Mrk1:40	40	Mrk1:40.11		καὶ	kai	AND	G2532	11	CONJ		Greek	Virtually all manuscripts						
+Mrk1:40	40	Mrk1:40.12		λέγων	legōn	SAYING	G3004G	12	V-PAP-NSM		Greek	Virtually all manuscripts						
+Mrk1:40	40	Mrk1:40.13		αὐτῷ	autō	TO HIM	G0846	13	P-DSM		Greek	Virtually all manuscripts						
+Mrk1:40	40	Mrk1:40.14		ὅτι	hoti	THAT	G3754G	14	CONJ		Greek	Virtually all manuscripts						
+Mrk1:40	40	Mrk1:40.15		ἐὰν	ean	IF	G1437	15	COND		Greek	Virtually all manuscripts						
+Mrk1:40	40	Mrk1:40.16		θέλῃς	thelēs	YOU MAY BE WILLING	G2309	16	V-PAS-2S		Greek	Virtually all manuscripts						
+Mrk1:40	40	Mrk1:40.17		δύνασαί	dunasai	YOU ARE ABLE	G1410	17	V-PNI-2S		Greek	Virtually all manuscripts						
+Mrk1:40	40	Mrk1:40.18		με	me	ME	G3165	18	P-1AS		Greek	Virtually all manuscripts						
+Mrk1:40	40	Mrk1:40.19		καθαρίσαι.	katharisai	TO CLEANSE.	G2511	19	V-AAN		Greek	Virtually all manuscripts						
+Mrk1:41	41	Mrk1:41.01		ὁ	ho	<THE>	G3588	1	T-NSM		Greek	Common manuscripts, not early or outlier						
+Mrk1:41	41	Mrk1:41.02		καὶ	kai	AND	G2532	2	CONJ		Greek	Early manuscripts, not common or outlier						
+Mrk1:41	41	Mrk1:41.03		Ἰησοῦς	Iēsous	JESUS	G2424G	3	N-NSM-P		Greek	Common manuscripts, not early or outlier						
+Mrk1:41	41	Mrk1:41.04		σπλαγχνισθεὶς	splagchnistheis	HAVING COMPASSION	G4697	4	V-AOP-NSM		Greek	Early and common manuscripts, not outlier						
+Mrk1:41	41	Mrk1:41.05		ἐκτείνας	ekteinas	HAVING STRETCHED OUT	G1614	5	V-AAP-NSM		Greek	Virtually all manuscripts						
+Mrk1:41	41	Mrk1:41.06		τὴν	tēn	THE	G3588	6	T-ASF		Greek	Virtually all manuscripts						
+Mrk1:41	41	Mrk1:41.07		χεῖρα	cheira	HAND	G5495	7	N-ASF		Greek	Virtually all manuscripts						
+Mrk1:41	41	Mrk1:41.08		αὐτοῦ	autou	OF HIM	G0846	8	P-GSM		Greek	Virtually all manuscripts						
+Mrk1:41	41	Mrk1:41.09		ἥψατο	hēpsato	HE TOUCHED HIM	G0681	9	V-ADI-3S		Greek	Virtually all manuscripts						
+Mrk1:41	41	Mrk1:41.10		καὶ	kai	AND	G2532	10	CONJ		Greek	Virtually all manuscripts						
+Mrk1:41	41	Mrk1:41.11		λέγει	legei	SAYS	G3004G	11	V-PAI-3S		Greek	Virtually all manuscripts						
+Mrk1:41	41	Mrk1:41.12		αὐτῷ·	autō	TO HIM;	G0846	12	P-DSM		Greek	Virtually all manuscripts						
+Mrk1:41	41	Mrk1:41.13		θέλω,	thelō	I AM WILLING,	G2309	13	V-PAI-1S		Greek	Virtually all manuscripts						
+Mrk1:41	41	Mrk1:41.14		καθαρίσθητι.	katharisthēti	DO BE CLEANSED.	G2511	14	V-APM-2S		Greek	Virtually all manuscripts						
+Mrk1:42	42	Mrk1:42.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mrk1:42	42	Mrk1:42.02		εἰπόντος	eipontos	WHEN WAS SPEAKING	G2036	2	V-2AAP-GSM		Greek	Common manuscripts, not early or outlier						
+Mrk1:42	42	Mrk1:42.03		αὐτοῦ	autou	HE	G0846	3	P-GSM		Greek	Common manuscripts, not early or outlier						
+Mrk1:42	42	Mrk1:42.04		εὐθὺς	euthus	IMMEDIATELY	G2112	4	ADV		Greek	Virtually all manuscripts						
+Mrk1:42	42	Mrk1:42.05		ἀπῆλθεν	apēlthen	DEPARTED	G0565	5	V-2AAI-3S		Greek	Virtually all manuscripts						
+Mrk1:42	42	Mrk1:42.06		ἀπ᾽	ap᾽	FROM	G0575	6	PREP		Greek	Virtually all manuscripts						
+Mrk1:42	42	Mrk1:42.07		αὐτοῦ	autou	HIM	G0846	7	P-GSM		Greek	Virtually all manuscripts						
+Mrk1:42	42	Mrk1:42.08		ἡ	hē	THE	G3588	8	T-NSF		Greek	Virtually all manuscripts						
+Mrk1:42	42	Mrk1:42.09		λέπρα,	lepra	LEPROSY,	G3014	9	N-NSF		Greek	Virtually all manuscripts						
+Mrk1:42	42	Mrk1:42.10		καὶ	kai	AND	G2532	10	CONJ		Greek	Virtually all manuscripts						
+Mrk1:42	42	Mrk1:42.11		ἐκαθαρίσθη.	ekatharisthē	HE WAS CLEANSED.	G2511	11	V-API-3S		Greek	Virtually all manuscripts						
+Mrk1:43	43	Mrk1:43.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mrk1:43	43	Mrk1:43.02		ἐμβριμησάμενος	embrimēsamenos	HAVING STERNLY WARNED	G1690	2	V-ADP-NSM		Greek	Virtually all manuscripts						
+Mrk1:43	43	Mrk1:43.03		αὐτῷ	autō	HIM	G0846	3	P-DSM		Greek	Virtually all manuscripts						
+Mrk1:43	43	Mrk1:43.04		εὐθὺς	euthus	IMMEDIATELY	G2112	4	ADV		Greek	Virtually all manuscripts						
+Mrk1:43	43	Mrk1:43.05		ἐξέβαλεν	exebalen	HE SENT AWAY	G1544	5	V-2AAI-3S		Greek	Virtually all manuscripts						
+Mrk1:43	43	Mrk1:43.06		αὐτὸν	auton	HIM	G0846	6	P-ASM		Greek	Virtually all manuscripts						
+Mrk1:44	44	Mrk1:44.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mrk1:44	44	Mrk1:44.02		λέγει	legei	HE SAYS	G3004G	2	V-PAI-3S		Greek	Virtually all manuscripts						
+Mrk1:44	44	Mrk1:44.03		αὐτῷ·	autō	TO HIM;	G0846	3	P-DSM		Greek	Virtually all manuscripts						
+Mrk1:44	44	Mrk1:44.04		ὅρα,	hora	DO SEE [THAT]	G3708	4	V-PAM-2S		Greek	Virtually all manuscripts						
+Mrk1:44	44	Mrk1:44.05		μηδενὶ	mēdeni	NOTHING	G3367	5	A-DSM		Greek	Virtually all manuscripts						
+Mrk1:44	44	Mrk1:44.06		μηδὲν	mēden	TO NONE	G3367	6	A-ASN-N		Greek	Virtually all manuscripts						
+Mrk1:44	44	Mrk1:44.07		εἴπῃς·	eipēs	MAY YOU SPEAK;	G2036	7	V-2AAS-2S		Greek	Virtually all manuscripts						
+Mrk1:44	44	Mrk1:44.08		ἀλλ᾽	all᾽	BUT	G0235	8	CONJ		Greek	Virtually all manuscripts						
+Mrk1:44	44	Mrk1:44.09		ὕπαγε,	hupage	DO GO,	G5217	9	V-PAM-2S		Greek	Virtually all manuscripts						
+Mrk1:44	44	Mrk1:44.10		σεαυτὸν	seauton	YOURSELF	G4771	10	F-2ASM		Greek	Virtually all manuscripts	yourself		σεαυτοῦ			
+Mrk1:44	44	Mrk1:44.11		δεῖξον	deixon	DO SHOW	G1166	11	V-AAM-2S		Greek	Virtually all manuscripts						
+Mrk1:44	44	Mrk1:44.12		τῷ	tō	TO THE	G3588	12	T-DSM		Greek	Virtually all manuscripts						
+Mrk1:44	44	Mrk1:44.13		ἱερεῖ	hi'erei	PRIEST	G2409	13	N-DSM		Greek	Virtually all manuscripts						
+Mrk1:44	44	Mrk1:44.14		καὶ	kai	AND	G2532	14	CONJ		Greek	Virtually all manuscripts						
+Mrk1:44	44	Mrk1:44.15		προσένεγκε	prosenegke	DO OFFER	G4374	15	V-2AAM-2S		Greek	Virtually all manuscripts						
+Mrk1:44	44	Mrk1:44.16		περὶ	peri	FOR	G4012	16	PREP		Greek	Virtually all manuscripts						
+Mrk1:44	44	Mrk1:44.17		τοῦ	tou	THE	G3588	17	T-GSM		Greek	Virtually all manuscripts						
+Mrk1:44	44	Mrk1:44.18		καθαρισμοῦ	katharismou	CLEANSING	G2512	18	N-GSM		Greek	Virtually all manuscripts						
+Mrk1:44	44	Mrk1:44.19		σου	sou	OF YOU	G4771	19	P-2GS		Greek	Virtually all manuscripts						
+Mrk1:44	44	Mrk1:44.20		ἃ	ha	WHAT	G3739	20	R-APN		Greek	Virtually all manuscripts						
+Mrk1:44	44	Mrk1:44.21		προσέταξεν	prosetaxen	COMMANDED	G4367	21	V-AAI-3S		Greek	Virtually all manuscripts						
+Mrk1:44	44	Mrk1:44.22		Μωϋσῆς	Mōusēs	MOSES	G3475	22	N-NSM-P		Greek	Virtually all manuscripts						
+Mrk1:44	44	Mrk1:44.23		εἰς	eis	FOR	G1519	23	PREP		Greek	Virtually all manuscripts						
+Mrk1:44	44	Mrk1:44.24		μαρτύριον	marturion	A TESTIMONY	G3142	24	N-ASN		Greek	Virtually all manuscripts						
+Mrk1:44	44	Mrk1:44.25		αὐτοῖς.	autois	TO THEM.	G0846	25	P-DPM		Greek	Virtually all manuscripts						
+Mrk1:45	45	Mrk1:45.01		ὁ	ho	<THE>	G3588	1	T-NSM			Virtually all manuscripts						
+Mrk1:45	45	Mrk1:45.02		δὲ	de	AND	G1161	2	CONJ			Virtually all manuscripts						
+Mrk1:45	45	Mrk1:45.03		ἐξελθὼν	exelthōn	HAVING GONE OUT	G1831	3	V-2AAP-NSM			Virtually all manuscripts						
+Mrk1:45	45	Mrk1:45.04		ἤρξατο	ērxato	HE BEGAN	G0757	4	V-ADI-3S			Virtually all manuscripts						
+Mrk1:45	45	Mrk1:45.05		κηρύσσειν	kērussein	TO PROCLAIM	G2784	5	V-PAN			Virtually all manuscripts						
+Mrk1:45	45	Mrk1:45.06		πολλὰ	polla	MUCH	G4183	6	A-APN			Virtually all manuscripts						
+Mrk1:45	45	Mrk1:45.07		καὶ	kai	AND	G2532	7	CONJ			Virtually all manuscripts						
+Mrk1:45	45	Mrk1:45.08		διαφημίζειν	diaphēmizein	TO SPREAD ABROAD	G1310	8	V-PAN			Virtually all manuscripts						
+Mrk1:45	45	Mrk1:45.09		τὸν	ton	THE	G3588	9	T-ASM			Virtually all manuscripts						
+Mrk1:45	45	Mrk1:45.10		λόγον	logon	MATTER	G3056	10	N-ASM			Virtually all manuscripts						
+Mrk1:45	45	Mrk1:45.11		ὥστε	hōste	SO THAT	G5620	11	CONJ			Virtually all manuscripts						
+Mrk1:45	45	Mrk1:45.12		μηκέτι	mēketi	NO LONGER	G3371	12	ADV-N			Virtually all manuscripts						
+Mrk1:45	45	Mrk1:45.13		αὐτὸν	auton	HE	G0846	13	P-ASM			Virtually all manuscripts						
+Mrk1:45	45	Mrk1:45.14		δύνασθαι	dunasthai	TO BE ABLE	G1410	14	V-PNN			Virtually all manuscripts						
+Mrk1:45	45	Mrk1:45.15		φανερῶς	phanerōs	OPENLY	G5320	15	ADV			Virtually all manuscripts						
+Mrk1:45	45	Mrk1:45.16		εἰς	eis	INTO [THE]	G1519	16	PREP			Virtually all manuscripts						
+Mrk1:45	45	Mrk1:45.17		πόλιν	polin	CITY	G4172	17	N-ASF			Virtually all manuscripts						
+Mrk1:45	45	Mrk1:45.18		εἰσελθεῖν,	eiselthein	TO ENTER,	G1525	18	V-2AAN			Virtually all manuscripts						
+Mrk1:45	45	Mrk1:45.19		ἀλλ᾽	all᾽	BUT	G0235	19	CONJ			Virtually all manuscripts						
+Mrk1:45	45	Mrk1:45.20		ἔξω	exō	OUT	G1854	20	PREP			Virtually all manuscripts						
+Mrk1:45	45	Mrk1:45.21		ἐπ᾽	ep᾽	IN	G1909	21	PREP			Early manuscripts, not common or outlier						
+Mrk1:45	45	Mrk1:45.22		ἐρήμοις	erēmois	SOLITARY	G2048	22	A-DPM			Virtually all manuscripts						
+Mrk1:45	45	Mrk1:45.23		τόποις	topois	PLACES	G5117	23	N-DPM			Virtually all manuscripts						
+Mrk1:45	45	Mrk1:45.24		ἦν.	ēn	HE WAS.	G1510	24	V-IAI-3S			Virtually all manuscripts						
+Mrk1:45	45	Mrk1:45.25		καὶ	kai	AND	G2532	25	CONJ			Virtually all manuscripts						
+Mrk1:45	45	Mrk1:45.26		ἤρχοντο	ērchonto	THEY WERE COMING	G2064	26	V-INI-3P			Virtually all manuscripts						
+Mrk1:45	45	Mrk1:45.27		πρὸς	pros	TO	G4314	27	PREP			Virtually all manuscripts						
+Mrk1:45	45	Mrk1:45.28		αὐτὸν	auton	HIM	G0846	28	P-ASM			Virtually all manuscripts						
+Mrk1:45	45	Mrk1:45.29		πάντοθεν.¶	pantothen	FROM EVERY SIDE.	G3840	29	ADV			Early manuscripts, not common or outlier						

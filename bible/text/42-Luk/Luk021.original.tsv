@@ -1,0 +1,599 @@
+verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	punctuation	language	source	root_gloss	root_translit	root_script	substitution	sense	meaning_variants
+Luk21:1	1	Luk21:1.01		Ἀναβλέψας	Anablepsas	HAVING LOOKED UP	G0308	1	V-AAP-NSM		Greek	Virtually all manuscripts						
+Luk21:1	1	Luk21:1.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk21:1	1	Luk21:1.03		εἶδεν	eiden	HE SAW	G1492H	3	V-2AAI-3S		Greek	Virtually all manuscripts						
+Luk21:1	1	Luk21:1.04		τοὺς	tous	THE ONES	G3588	4	T-APM		Greek	Virtually all manuscripts						
+Luk21:1	1	Luk21:1.05		βάλλοντας	ballontas	CASTING	G0906H	5	V-PAP-APM		Greek	Virtually all manuscripts						
+Luk21:1	1	Luk21:1.06		εἰς	eis	INTO	G1519	6	PREP		Greek	Virtually all manuscripts						
+Luk21:1	1	Luk21:1.07		τὸ	to	THE	G3588	7	T-ASN		Greek	Virtually all manuscripts						
+Luk21:1	1	Luk21:1.08		γαζοφυλάκιον	gazophulakion	TREASURY	G1049	8	N-ASN		Greek	Virtually all manuscripts						
+Luk21:1	1	Luk21:1.09		τὰ	ta	THE	G3588	9	T-APN		Greek	Virtually all manuscripts						
+Luk21:1	1	Luk21:1.10		δῶρα	dōra	GIFTS	G1435	10	N-APN		Greek	Virtually all manuscripts						
+Luk21:1	1	Luk21:1.11		αὐτῶν	autōn	OF THEM	G0846	11	P-GPM		Greek	Virtually all manuscripts						
+Luk21:1	1	Luk21:1.12		πλουσίους.	plousious	RICH.	G4145	12	A-APM		Greek	Virtually all manuscripts						
+Luk21:2	2	Luk21:2.01		εἶδεν	eiden	HE SAW	G1492H	1	V-2AAI-3S		Greek	Virtually all manuscripts						
+Luk21:2	2	Luk21:2.02		δέ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk21:2	2	Luk21:2.03		καὶ	kai	AND	G2532	3	CONJ		Greek	Common manuscripts, not early or outlier						
+Luk21:2	2	Luk21:2.04		τινα	tina	A CERTAIN	G5100	4	X-ASF		Greek	Virtually all manuscripts						
+Luk21:2	2	Luk21:2.05		χήραν	chēran	WIDOW	G5503	5	N-ASF		Greek	Virtually all manuscripts						
+Luk21:2	2	Luk21:2.06		πενιχρὰν	penichran	POOR	G3998	6	A-ASF		Greek	Virtually all manuscripts						
+Luk21:2	2	Luk21:2.07		βάλλουσαν	ballousan	CASTING	G0906H	7	V-PAP-ASF		Greek	Virtually all manuscripts						
+Luk21:2	2	Luk21:2.08		ἐκεῖ	ekei	IN	G1563	8	ADV		Greek	Virtually all manuscripts						
+Luk21:2	2	Luk21:2.09		λεπτὰ	lepta	LEPTA	G3016	9	N-APN		Greek	Virtually all manuscripts						
+Luk21:2	2	Luk21:2.10		δύο.¶	duo	TWO.	G1417	10	A-NUI		Greek	Virtually all manuscripts						
+Luk21:3	3	Luk21:3.01		Καὶ	Kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Luk21:3	3	Luk21:3.02		εἶπεν·	eipen	HE SAID;	G2036	2	V-2AAI-3S		Greek	Virtually all manuscripts						
+Luk21:3	3	Luk21:3.03		ἀληθῶς	alēthōs	TRULY	G0230	3	ADV		Greek	Virtually all manuscripts						
+Luk21:3	3	Luk21:3.04		λέγω	legō	I SAY	G3004G	4	V-PAI-1S		Greek	Virtually all manuscripts						
+Luk21:3	3	Luk21:3.05		ὑμῖν	humin	TO YOU	G4771	5	P-2DP		Greek	Virtually all manuscripts						
+Luk21:3	3	Luk21:3.06		ὅτι	hoti	THAT	G3754G	6	CONJ		Greek	Virtually all manuscripts						
+Luk21:3	3	Luk21:3.07		ἡ	hē	<THE>	G3588	7	T-NSF		Greek	Virtually all manuscripts						
+Luk21:3	3	Luk21:3.08		χήρα	chēra	WIDOW	G5503	8	N-NSF		Greek	Virtually all manuscripts						
+Luk21:3	3	Luk21:3.09		αὕτη	hautē	THIS	G3778	9	D-NSF		Greek	Virtually all manuscripts						
+Luk21:3	3	Luk21:3.10		ἡ	hē	<THE>	G3588	10	T-NSF		Greek	Virtually all manuscripts						
+Luk21:3	3	Luk21:3.11		πτωχὴ	ptōchē	POOR	G4434	11	N-NSF		Greek	Virtually all manuscripts						
+Luk21:3	3	Luk21:3.12		πλεῖον	pleion	MORE	G4119	12	A-ASN-C		Greek	Virtually all manuscripts						
+Luk21:3	3	Luk21:3.13		πάντων	pantōn	THAN ALL	G3956	13	A-GPM		Greek	Virtually all manuscripts						
+Luk21:3	3	Luk21:3.14		ἔβαλεν·	ebalen	HAS CAST IN;	G0906H	14	V-2AAI-3S		Greek	Virtually all manuscripts						
+Luk21:4	4	Luk21:4.01		πάντες	pantes	ALL	G3956	1	A-NPM		Greek	Early manuscripts, not common or outlier						
+Luk21:4	4	Luk21:4.02		γὰρ	gar	FOR	G1063	2	CONJ		Greek	Virtually all manuscripts						
+Luk21:4	4	Luk21:4.03		οὗτοι	houtoi	THESE	G3778	3	D-NPM		Greek	Virtually all manuscripts						
+Luk21:4	4	Luk21:4.04		ἐκ	ek	OUT OF	G1537	4	PREP		Greek	Virtually all manuscripts						
+Luk21:4	4	Luk21:4.05		τοῦ	tou	THAT WHICH	G3588	5	T-GSN		Greek	Virtually all manuscripts						
+Luk21:4	4	Luk21:4.06		περισσεύοντος	perisseuontos	WAS ABOUNDING	G4052	6	V-PAP-GSN		Greek	Virtually all manuscripts						
+Luk21:4	4	Luk21:4.07		αὐτοῖς	autois	TO THEM	G0846	7	P-DPM		Greek	Virtually all manuscripts						
+Luk21:4	4	Luk21:4.08		ἔβαλον	ebalon	THEY CAST	G0906H	8	V-2AAI-3P		Greek	Virtually all manuscripts						
+Luk21:4	4	Luk21:4.09		εἰς	eis	IN	G1519	9	PREP		Greek	Virtually all manuscripts						
+Luk21:4	4	Luk21:4.10		τὰ	ta	THE	G3588	10	T-APN		Greek	Virtually all manuscripts						
+Luk21:4	4	Luk21:4.11		δῶρα	dōra	GIFTS	G1435	11	N-APN		Greek	Virtually all manuscripts						
+Luk21:4	4	Luk21:4.12		τοῦ	tou	<THE>	G3588	12	T-GSM		Greek	Common and outlier manuscripts, not early						
+Luk21:4	4	Luk21:4.13		θεοῦ,	theou	OF GOD	G2316	13	N-GSM-T		Greek	Common and outlier manuscripts, not early						
+Luk21:4	4	Luk21:4.14		αὕτη	hautē	SHE	G3778	14	D-NSF		Greek	Virtually all manuscripts						
+Luk21:4	4	Luk21:4.15		δὲ	de	HOWEVER	G1161	15	CONJ		Greek	Virtually all manuscripts						
+Luk21:4	4	Luk21:4.16		ἐκ	ek	OUT OF	G1537	16	PREP		Greek	Virtually all manuscripts						
+Luk21:4	4	Luk21:4.17		τοῦ	tou	THE	G3588	17	T-GSN		Greek	Virtually all manuscripts						
+Luk21:4	4	Luk21:4.18		ὑστερήματος	husterēmatos	POVERTY	G5303	18	N-GSN		Greek	Virtually all manuscripts						
+Luk21:4	4	Luk21:4.19		αὐτῆς	autēs	OF HER	G0846	19	P-GSF		Greek	Virtually all manuscripts						
+Luk21:4	4	Luk21:4.20		πάντα	panta	ALL	G3956	20	A-ASM		Greek	Early manuscripts, not common or outlier						
+Luk21:4	4	Luk21:4.21		τὸν	ton	THE	G3588	21	T-ASM		Greek	Virtually all manuscripts						
+Luk21:4	4	Luk21:4.22		βίον	bion	LIVELIHOOD	G0979	22	N-ASM		Greek	Virtually all manuscripts						
+Luk21:4	4	Luk21:4.23		ὃν	hon	THAT	G3739	23	R-ASM		Greek	Virtually all manuscripts						
+Luk21:4	4	Luk21:4.24		εἶχεν	eichen	SHE HAD	G2192	24	V-IAI-3S		Greek	Virtually all manuscripts						
+Luk21:4	4	Luk21:4.25		ἔβαλεν.¶	ebalen	DID CAST.	G0906H	25	V-2AAI-3S		Greek	Virtually all manuscripts						
+Luk21:5	5	Luk21:5.01		Καί	Kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Luk21:5	5	Luk21:5.02		τινων	tinōn	AS SOME	G5100	2	X-GPM		Greek	Virtually all manuscripts						
+Luk21:5	5	Luk21:5.03		λεγόντων	legontōn	WERE SPEAKING	G3004G	3	V-PAP-GPM		Greek	Virtually all manuscripts						
+Luk21:5	5	Luk21:5.04		περὶ	peri	ABOUT	G4012	4	PREP		Greek	Virtually all manuscripts						
+Luk21:5	5	Luk21:5.05		τοῦ	tou	THE	G3588	5	T-GSN		Greek	Virtually all manuscripts						
+Luk21:5	5	Luk21:5.06		ἱεροῦ	hi'erou	TEMPLE	G2411	6	N-GSN		Greek	Virtually all manuscripts						
+Luk21:5	5	Luk21:5.07		ὅτι	hoti	THAT	G3754G	7	CONJ		Greek	Virtually all manuscripts						
+Luk21:5	5	Luk21:5.08		λίθοις	lithois	WITH STONES	G3037	8	N-DPM		Greek	Virtually all manuscripts						
+Luk21:5	5	Luk21:5.09		καλοῖς	kalois	GOODLY	G2570G	9	A-DPM		Greek	Virtually all manuscripts						
+Luk21:5	5	Luk21:5.10		καὶ	kai	AND	G2532	10	CONJ		Greek	Virtually all manuscripts						
+Luk21:5	5	Luk21:5.11		ἀναθήμασιν	anathēmasin	WITH CONSECRATED GIFTS	G0334	11	N-DPN		Greek	Virtually all manuscripts						
+Luk21:5	5	Luk21:5.12		κεκόσμηται	kekosmētai	IT HAS BEEN ADORNED	G2885	12	V-RPI-3S		Greek	Virtually all manuscripts						
+Luk21:5	5	Luk21:5.13		εἶπεν·	eipen	HE SAID;	G2036	13	V-2AAI-3S		Greek	Virtually all manuscripts						
+Luk21:6	6	Luk21:6.01		ταῦτα	tauta	[AS TO] THESE THINGS	G3778	1	D-APN		Greek	Virtually all manuscripts						
+Luk21:6	6	Luk21:6.02		ἃ	ha	WHICH	G3739	2	R-APN		Greek	Virtually all manuscripts						
+Luk21:6	6	Luk21:6.03		θεωρεῖτε,	theōreite	YOU ARE BEHOLDING,	G2334	3	V-PAI-2P		Greek	Virtually all manuscripts						
+Luk21:6	6	Luk21:6.04		ἐλεύσονται	eleusontai	WILL COME	G2064	4	V-FDI-3P		Greek	Virtually all manuscripts						
+Luk21:6	6	Luk21:6.05		ἡμέραι	hēmerai	[THE] DAYS	G2250	5	N-NPF		Greek	Virtually all manuscripts						
+Luk21:6	6	Luk21:6.06		ἐν	en	IN	G1722	6	PREP		Greek	Virtually all manuscripts						
+Luk21:6	6	Luk21:6.07		αἷς	hais	WHICH	G3739	7	R-DPF		Greek	Virtually all manuscripts						
+Luk21:6	6	Luk21:6.08		οὐκ	ouk	NOT	G3756	8	PRT-N		Greek	Virtually all manuscripts						
+Luk21:6	6	Luk21:6.09		ἀφεθήσεται	aphethēsetai	WILL BE LEFT	G0863G	9	V-FPI-3S		Greek	Virtually all manuscripts						
+Luk21:6	6	Luk21:6.10		λίθος	lithos	STONE	G3037	10	N-NSM		Greek	Virtually all manuscripts						
+Luk21:6	6	Luk21:6.11		ἐπὶ	epi	UPON	G1909	11	PREP		Greek	Virtually all manuscripts						
+Luk21:6	6	Luk21:6.12		λίθῳ	lithō	STONE	G3037	12	N-DSM		Greek	Virtually all manuscripts						
+Luk21:6	6	Luk21:6.13		ὧδε	hōde	HERE	G5602	13	ADV		Greek	Outlier manuscripts only						
+Luk21:6	6	Luk21:6.14		ὃς	hos	WHICH	G3739	14	R-NSM		Greek	Virtually all manuscripts						
+Luk21:6	6	Luk21:6.15		οὐ	ou	NOT	G3756	15	PRT-N		Greek	Virtually all manuscripts						
+Luk21:6	6	Luk21:6.16		καταλυθήσεται.¶	kataluthēsetai	WILL BE THROWN DOWN.	G2647	16	V-FPI-3S		Greek	Virtually all manuscripts						
+Luk21:7	7	Luk21:7.01		Ἐπηρώτησαν	Epērōtēsan	THEY ASKED	G1905	1	V-AAI-3P		Greek	Virtually all manuscripts						
+Luk21:7	7	Luk21:7.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk21:7	7	Luk21:7.03		αὐτὸν	auton	HIM	G0846	3	P-ASM		Greek	Virtually all manuscripts						
+Luk21:7	7	Luk21:7.04		λέγοντες·	legontes	SAYING;	G3004G	4	V-PAP-NPM		Greek	Virtually all manuscripts						
+Luk21:7	7	Luk21:7.05		διδάσκαλε,	didaskale	TEACHER,	G1320	5	N-VSM-T		Greek	Virtually all manuscripts						
+Luk21:7	7	Luk21:7.06		πότε	pote	WHEN	G4219	6	PRT-I		Greek	Virtually all manuscripts						
+Luk21:7	7	Luk21:7.07		οὖν	oun	THEN	G3767	7	CONJ		Greek	Virtually all manuscripts						
+Luk21:7	7	Luk21:7.08		ταῦτα	tauta	THESE THINGS	G3778	8	D-NPN		Greek	Virtually all manuscripts						
+Luk21:7	7	Luk21:7.09		ἔσται	estai	WILL BE	G1510	9	V-FDI-3S		Greek	Virtually all manuscripts						
+Luk21:7	7	Luk21:7.10		καὶ	kai	AND	G2532	10	CONJ		Greek	Virtually all manuscripts						
+Luk21:7	7	Luk21:7.11		τί	ti	WHAT [WILL BE]	G5101	11	I-NSN		Greek	Virtually all manuscripts						
+Luk21:7	7	Luk21:7.12		τὸ	to	THE	G3588	12	T-NSN		Greek	Virtually all manuscripts						
+Luk21:7	7	Luk21:7.13		σημεῖον	sēmeion	SIGN	G4592	13	N-NSN		Greek	Virtually all manuscripts						
+Luk21:7	7	Luk21:7.14		ὅταν	hotan	WHEN	G3752	14	CONJ		Greek	Virtually all manuscripts						
+Luk21:7	7	Luk21:7.15		μέλλῃ	mellē	MAY SOON BE	G3195	15	V-PAS-3S		Greek	Virtually all manuscripts						
+Luk21:7	7	Luk21:7.16		ταῦτα	tauta	THESE THINGS	G3778	16	D-NPN		Greek	Virtually all manuscripts						
+Luk21:7	7	Luk21:7.17		γίνεσθαι;¶	ginesthai	TO TAKE PLACE?	G1096	17	V-PNN		Greek	Virtually all manuscripts						
+Luk21:8	8	Luk21:8.01		Ὁ	Ho	<THE>	G3588	1	T-NSM		Greek	Virtually all manuscripts						
+Luk21:8	8	Luk21:8.02		δὲ	de	AND	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk21:8	8	Luk21:8.03		εἶπεν·	eipen	HE SAID;	G2036	3	V-2AAI-3S		Greek	Virtually all manuscripts						
+Luk21:8	8	Luk21:8.04		βλέπετε	blepete	DO TAKE HEED	G0991	4	V-PAM-2P		Greek	Virtually all manuscripts						
+Luk21:8	8	Luk21:8.05		μὴ	mē	LEST	G3361	5	PRT-N		Greek	Virtually all manuscripts						
+Luk21:8	8	Luk21:8.06		πλανηθῆτε·	planēthēte	YOU MAY BE LED ASTRAY;	G4105	6	V-APS-2P		Greek	Virtually all manuscripts						
+Luk21:8	8	Luk21:8.07		πολλοὶ	polloi	MANY	G4183	7	A-NPM		Greek	Virtually all manuscripts						
+Luk21:8	8	Luk21:8.08		γὰρ	gar	FOR	G1063	8	CONJ		Greek	Virtually all manuscripts						
+Luk21:8	8	Luk21:8.09		ἐλεύσονται	eleusontai	WILL COME	G2064	9	V-FDI-3P		Greek	Virtually all manuscripts						
+Luk21:8	8	Luk21:8.10		ἐπὶ	epi	IN	G1909	10	PREP		Greek	Virtually all manuscripts						
+Luk21:8	8	Luk21:8.11		τῷ	tō	THE	G3588	11	T-DSN		Greek	Virtually all manuscripts						
+Luk21:8	8	Luk21:8.12		ὀνόματί	onomati	NAME	G3686	12	N-DSN		Greek	Virtually all manuscripts						
+Luk21:8	8	Luk21:8.13		μου	mou	OF ME	G3165	13	P-1GS		Greek	Virtually all manuscripts						
+Luk21:8	8	Luk21:8.14		λέγοντες	legontes	SAYING	G3004G	14	V-PAP-NPM		Greek	Virtually all manuscripts						
+Luk21:8	8	Luk21:8.15		ὃτι·	hoti	THAT:	G3754G	15	CONJ		Greek	Common and outlier manuscripts, not early						
+Luk21:8	8	Luk21:8.16		ἐγώ	egō	I MYSELF	G1473	16	P-1NS		Greek	Virtually all manuscripts						
+Luk21:8	8	Luk21:8.17		εἰμι,	eimi	AM [HE],	G1510	17	V-PAI-1S		Greek	Virtually all manuscripts						
+Luk21:8	8	Luk21:8.18		καὶ	kai	AND	G2532	18	CONJ		Greek	Virtually all manuscripts						
+Luk21:8	8	Luk21:8.19		ὁ	ho	THE	G3588	19	T-NSM		Greek	Virtually all manuscripts						
+Luk21:8	8	Luk21:8.20		καιρὸς	kairos	TIME	G2540	20	N-NSM		Greek	Virtually all manuscripts						
+Luk21:8	8	Luk21:8.21		ἤγγικεν.	ēngiken	HAS DRAWN NEAR.	G1448	21	V-RAI-3S		Greek	Virtually all manuscripts						
+Luk21:8	8	Luk21:8.22		μὴ	mē	NOT	G3361	22	PRT-N		Greek	Virtually all manuscripts						
+Luk21:8	8	Luk21:8.23		οὖν	oun	THEREFORE	G3767	23	CONJ		Greek	Common manuscripts, not early or outlier						
+Luk21:8	8	Luk21:8.24		πορευθῆτε	poreuthēte	MAY GO	G4198	24	V-AOS-2P		Greek	Virtually all manuscripts						
+Luk21:8	8	Luk21:8.25		ὀπίσω	opisō	AFTER	G3694	25	PREP		Greek	Virtually all manuscripts						
+Luk21:8	8	Luk21:8.26		αὐτῶν.	autōn	THEM.	G0846	26	P-GPM		Greek	Virtually all manuscripts						
+Luk21:9	9	Luk21:9.01		ὅταν	hotan	WHEN	G3752	1	CONJ		Greek	Virtually all manuscripts						
+Luk21:9	9	Luk21:9.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk21:9	9	Luk21:9.03		ἀκούσητε	akousēte	YOU MAY HEAR OF	G0191	3	V-AAS-2P		Greek	Virtually all manuscripts						
+Luk21:9	9	Luk21:9.04		πολέμους	polemous	WARS	G4171	4	N-APM		Greek	Virtually all manuscripts						
+Luk21:9	9	Luk21:9.05		καὶ	kai	AND	G2532	5	CONJ		Greek	Virtually all manuscripts						
+Luk21:9	9	Luk21:9.06		ἀκαταστασίας,	akatastasias	COMMOTIONS,	G0181	6	N-APF		Greek	Virtually all manuscripts						
+Luk21:9	9	Luk21:9.07		μὴ	mē	NOT	G3361	7	PRT-N		Greek	Virtually all manuscripts						
+Luk21:9	9	Luk21:9.08		πτοηθῆτε·	ptoēthēte	MAY BE TERRIFIED;	G4422	8	V-APS-2P		Greek	Virtually all manuscripts						
+Luk21:9	9	Luk21:9.09		δεῖ	dei	IT BEHOOVES	G1163	9	V-PAI-3S		Greek	Virtually all manuscripts						
+Luk21:9	9	Luk21:9.10		γὰρ	gar	FOR	G1063	10	CONJ		Greek	Virtually all manuscripts						
+Luk21:9	9	Luk21:9.11		ταῦτα	tauta	THESE THINGS	G3778	11	D-APN		Greek	Virtually all manuscripts						
+Luk21:9	9	Luk21:9.12		γενέσθαι	genesthai	TO TAKE PLACE	G1096	12	V-2ADN		Greek	Virtually all manuscripts						
+Luk21:9	9	Luk21:9.13		πρῶτον	prōton	FIRST	G4413G	13	A-ASN		Greek	Virtually all manuscripts						
+Luk21:9	9	Luk21:9.14		ἀλλ᾽	all᾽	BUT	G0235	14	CONJ		Greek	Virtually all manuscripts						
+Luk21:9	9	Luk21:9.15		οὐκ	ouk	NOT	G3756	15	PRT-N		Greek	Virtually all manuscripts						
+Luk21:9	9	Luk21:9.16		εὐθέως	eutheōs	IMMEDIATELY [IS]	G2112	16	ADV		Greek	Virtually all manuscripts						
+Luk21:9	9	Luk21:9.17		τὸ	to	THE	G3588	17	T-NSN		Greek	Virtually all manuscripts						
+Luk21:9	9	Luk21:9.18		τέλος.	telos	END.	G5056	18	N-NSN		Greek	Virtually all manuscripts						
+Luk21:10	10	Luk21:10.01		τότε	tote	THEN	G5119	1	ADV		Greek	Virtually all manuscripts						
+Luk21:10	10	Luk21:10.02		ἔλεγεν	elegen	HE WAS SAYING	G3004G	2	V-IAI-3S		Greek	Virtually all manuscripts						
+Luk21:10	10	Luk21:10.03		αὐτοῖς·	autois	TO THEM;	G0846	3	P-DPM		Greek	Virtually all manuscripts						
+Luk21:10	10	Luk21:10.04		ἐγερθήσεται	egerthēsetai	WILL RISE UP	G1453	4	V-FPI-3S		Greek	Virtually all manuscripts						
+Luk21:10	10	Luk21:10.05		ἔθνος	ethnos	NATION	G1484	5	N-NSN		Greek	Virtually all manuscripts						
+Luk21:10	10	Luk21:10.06		ἐπ᾽	ep᾽	AGAINST	G1909	6	PREP		Greek	Virtually all manuscripts						
+Luk21:10	10	Luk21:10.07		ἔθνος	ethnos	NATION	G1484	7	N-ASN		Greek	Virtually all manuscripts						
+Luk21:10	10	Luk21:10.08		καὶ	kai	AND	G2532	8	CONJ		Greek	Virtually all manuscripts						
+Luk21:10	10	Luk21:10.09		βασιλεία	basileia	KINGDOM	G0932	9	N-NSF		Greek	Virtually all manuscripts						
+Luk21:10	10	Luk21:10.10		ἐπὶ	epi	AGAINST	G1909	10	PREP		Greek	Virtually all manuscripts						
+Luk21:10	10	Luk21:10.11		βασιλείαν,	basileian	KINGDOM,	G0932	11	N-ASF		Greek	Virtually all manuscripts						
+Luk21:11	11	Luk21:11.01		σεισμοί	seismoi	EARTHQUAKES	G4578	1	N-NPM		Greek	Virtually all manuscripts						
+Luk21:11	11	Luk21:11.02		τε	te	BOTH	G5037	2	CONJ		Greek	Virtually all manuscripts						
+Luk21:11	11	Luk21:11.03		μεγάλοι	megaloi	GREAT	G3173	3	A-NPM		Greek	Virtually all manuscripts						
+Luk21:11	11	Luk21:11.04		καὶ	kai	AND	G2532	4	CONJ		Greek	Virtually all manuscripts						
+Luk21:11	11	Luk21:11.05		κατὰ	kata	IN DIFFERENT	G2596	5	PREP		Greek	Virtually all manuscripts						
+Luk21:11	11	Luk21:11.06		τόπους	topous	PLACES	G5117	6	N-APM		Greek	Virtually all manuscripts						
+Luk21:11	11	Luk21:11.07		λιμοὶ	limoi	FAMINES	G3042	7	N-NPM		Greek	Virtually all manuscripts						
+Luk21:11	11	Luk21:11.08		καὶ	kai	AND	G2532	8	CONJ		Greek	Virtually all manuscripts						
+Luk21:11	11	Luk21:11.09		λοιμοὶ	loimoi	PESTILENCES	G3061	9	N-NPM		Greek	Virtually all manuscripts						
+Luk21:11	11	Luk21:11.10		ἔσονται,	esontai	THERE WILL BE,	G1510	10	V-FDI-3P		Greek	Virtually all manuscripts						
+Luk21:11	11	Luk21:11.11		φόβητρά	phobētra	FEARFUL SIGHTS	G5400	11	N-NPN		Greek	Virtually all manuscripts						
+Luk21:11	11	Luk21:11.12		τε	te	ALSO	G5037	12	CONJ		Greek	Virtually all manuscripts						
+Luk21:11	11	Luk21:11.13		καὶ	kai	AND	G2532	13	CONJ		Greek	Virtually all manuscripts						
+Luk21:11	11	Luk21:11.14		ἀπ᾽	ap᾽	FROM	G0575	14	PREP		Greek	Virtually all manuscripts						
+Luk21:11	11	Luk21:11.15		οὐρανοῦ	ouranou	HEAVEN	G3772	15	N-GSM		Greek	Virtually all manuscripts						
+Luk21:11	11	Luk21:11.16		σημεῖα	sēmeia	SIGNS	G4592	16	N-NPN		Greek	Virtually all manuscripts						
+Luk21:11	11	Luk21:11.17		μεγάλα	megala	GREAT	G3173	17	A-NPN		Greek	Virtually all manuscripts						
+Luk21:11	11	Luk21:11.18		ἔσται.¶	estai	WILL THERE BE.	G1510	18	V-FDI-3S		Greek	Virtually all manuscripts						
+Luk21:12	12	Luk21:12.01		Πρὸ	Pro	BEFORE	G4253	1	PREP		Greek	Virtually all manuscripts						
+Luk21:12	12	Luk21:12.02		δὲ	de	HOWEVER	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk21:12	12	Luk21:12.03		τούτων	toutōn	THESE THINGS	G3778	3	D-GPN		Greek	Virtually all manuscripts						
+Luk21:12	12	Luk21:12.04		πάντων	pantōn	ALL	G3956	4	A-GPN		Greek	Early manuscripts, not common or outlier						
+Luk21:12	12	Luk21:12.05		ἐπιβαλοῦσιν	epibalousin	THEY WILL LAY	G1911	5	V-FAI-3P		Greek	Virtually all manuscripts						
+Luk21:12	12	Luk21:12.06		ἐφ᾽	eph᾽	UPON	G1909	6	PREP		Greek	Virtually all manuscripts						
+Luk21:12	12	Luk21:12.07		ὑμᾶς	humas	YOU	G4771	7	P-2AP		Greek	Virtually all manuscripts						
+Luk21:12	12	Luk21:12.08		τὰς	tas	THE	G3588	8	T-APF		Greek	Virtually all manuscripts						
+Luk21:12	12	Luk21:12.09		χεῖρας	cheiras	HANDS	G5495	9	N-APF		Greek	Virtually all manuscripts						
+Luk21:12	12	Luk21:12.10		αὐτῶν	autōn	OF THEM	G0846	10	P-GPM		Greek	Virtually all manuscripts						
+Luk21:12	12	Luk21:12.11		καὶ	kai	AND	G2532	11	CONJ		Greek	Virtually all manuscripts						
+Luk21:12	12	Luk21:12.12		διώξουσιν	diōxousin	WILL PERSECUTE [YOU]	G1377	12	V-FAI-3P		Greek	Virtually all manuscripts						
+Luk21:12	12	Luk21:12.13		παραδιδόντες	paradidontes	DELIVERING [YOU]	G3860	13	V-PAP-NPM		Greek	Virtually all manuscripts						
+Luk21:12	12	Luk21:12.14		εἰς	eis	TO	G1519	14	PREP		Greek	Virtually all manuscripts						
+Luk21:12	12	Luk21:12.15		τὰς	tas	THE	G3588	15	T-APF		Greek	Early and outlier manuscripts, not common						
+Luk21:12	12	Luk21:12.16		συναγωγὰς	sunagōgas	SYNAGOGUES	G4864	16	N-APF		Greek	Virtually all manuscripts						
+Luk21:12	12	Luk21:12.17		καὶ	kai	AND	G2532	17	CONJ		Greek	Virtually all manuscripts						
+Luk21:12	12	Luk21:12.18		φυλακάς,	phulakas	PRISONS,	G5438G	18	N-APF		Greek	Virtually all manuscripts						
+Luk21:12	12	Luk21:12.19		ἀπαγομένους	apagomenous	LEADING [YOU]	G0520	19	V-PPP-APM		Greek	Early manuscripts, not common or outlier						
+Luk21:12	12	Luk21:12.20		ἐπὶ	epi	BEFORE	G1909	20	PREP		Greek	Virtually all manuscripts						
+Luk21:12	12	Luk21:12.21		βασιλεῖς	basileis	KINGS	G0935	21	N-APM		Greek	Virtually all manuscripts						
+Luk21:12	12	Luk21:12.22		καὶ	kai	AND	G2532	22	CONJ		Greek	Virtually all manuscripts						
+Luk21:12	12	Luk21:12.23		ἡγεμόνας	hēgemonas	GOVERNORS	G2232	23	N-APM		Greek	Virtually all manuscripts						
+Luk21:12	12	Luk21:12.24		ἕνεκεν	heneken	ON ACCOUNT OF	G1752	24	PREP		Greek	Virtually all manuscripts						
+Luk21:12	12	Luk21:12.25		τοῦ	tou	THE	G3588	25	T-GSN		Greek	Virtually all manuscripts						
+Luk21:12	12	Luk21:12.26		ὀνόματός	onomatos	NAME	G3686	26	N-GSN		Greek	Virtually all manuscripts						
+Luk21:12	12	Luk21:12.27		μου.	mou	OF ME.	G3165	27	P-1GS		Greek	Virtually all manuscripts						
+Luk21:13	13	Luk21:13.01		ἀποβήσεται	apobēsetai	IT WILL RESULT	G0576	1	V-FDI-3S		Greek	Virtually all manuscripts						
+Luk21:13	13	Luk21:13.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Common and outlier manuscripts, not early						
+Luk21:13	13	Luk21:13.03		ὑμῖν	humin	TO YOU	G4771	3	P-2DP		Greek	Virtually all manuscripts						
+Luk21:13	13	Luk21:13.04		εἰς	eis	FOR	G1519	4	PREP		Greek	Virtually all manuscripts						
+Luk21:13	13	Luk21:13.05		μαρτύριον.	marturion	A TESTIMONY.	G3142	5	N-ASN		Greek	Virtually all manuscripts						
+Luk21:14	14	Luk21:14.01		θέτε	thete	DO IMPLANT	G5087	1	V-2AAM-2P		Greek	Early manuscripts, not common or outlier						
+Luk21:14	14	Luk21:14.02		οὖν	oun	THEREFORE	G3767	2	CONJ		Greek	Virtually all manuscripts						
+Luk21:14	14	Luk21:14.03		ἐν	en	IN	G1722	3	PREP		Greek	Early manuscripts, not common or outlier						
+Luk21:14	14	Luk21:14.04		ταῖς	tais	THE	G3588	4	T-DPF		Greek	Early manuscripts, not common or outlier						
+Luk21:14	14	Luk21:14.05		καρδίαις	kardiais	HEARTS	G2588	5	N-DPF		Greek	Early manuscripts, not common or outlier						
+Luk21:14	14	Luk21:14.06		ὑμῶν	humōn	OF YOU	G4771	6	P-2GP		Greek	Virtually all manuscripts						
+Luk21:14	14	Luk21:14.07		μὴ	mē	NOT	G3361	7	PRT-N		Greek	Virtually all manuscripts						
+Luk21:14	14	Luk21:14.08		προμελετᾶν	promeletan	TO PREMEDITATE	G4304	8	V-PAN		Greek	Virtually all manuscripts						
+Luk21:14	14	Luk21:14.09		ἀπολογηθῆναι·	apologēthēnai	TO PRESENT A DEFENSE;	G0626	9	V-AON		Greek	Virtually all manuscripts						
+Luk21:15	15	Luk21:15.01		ἐγὼ	egō	I MYSELF	G1473	1	P-1NS		Greek	Virtually all manuscripts						
+Luk21:15	15	Luk21:15.02		γὰρ	gar	FOR	G1063	2	CONJ		Greek	Virtually all manuscripts						
+Luk21:15	15	Luk21:15.03		δώσω	dōsō	WILL GIVE	G1325	3	V-FAI-1S		Greek	Virtually all manuscripts						
+Luk21:15	15	Luk21:15.04		ὑμῖν	humin	YOU	G4771	4	P-2DP		Greek	Virtually all manuscripts						
+Luk21:15	15	Luk21:15.05		στόμα	stoma	A MOUTH	G4750	5	N-ASN		Greek	Virtually all manuscripts						
+Luk21:15	15	Luk21:15.06		καὶ	kai	AND	G2532	6	CONJ		Greek	Virtually all manuscripts						
+Luk21:15	15	Luk21:15.07		σοφίαν	sophian	WISDOM	G4678	7	N-ASF		Greek	Virtually all manuscripts						
+Luk21:15	15	Luk21:15.08		ᾗ	hē	WHICH	G3739	8	R-DSF		Greek	Virtually all manuscripts						
+Luk21:15	15	Luk21:15.09		οὐ	ou	NOT	G3756	9	PRT-N		Greek	Virtually all manuscripts						
+Luk21:15	15	Luk21:15.10		δυνήσονται	dunēsontai	WILL BE ABLE	G1410	10	V-FDI-3P		Greek	Virtually all manuscripts						
+Luk21:15	15	Luk21:15.11		ἀντιστῆναι	antistēnai	TO RESIST	G0436	11	V-2AAN		Greek	Virtually all manuscripts						
+Luk21:15	15	Luk21:15.12		ἢ	ē	NOR	G2228	12	CONJ		Greek	Early manuscripts, not common or outlier						
+Luk21:15	15	Luk21:15.13		ἀντειπεῖν	anteipein	TO REPLY TO	G0471	13	V-2AAN		Greek	Virtually all manuscripts						
+Luk21:15	15	Luk21:15.14		ἅπαντες	hapantes	ALL	G0537	14	A-NPM		Greek	Early manuscripts, not common or outlier						
+Luk21:15	15	Luk21:15.15		οἱ	hoi	THOSE	G3588	15	T-NPM		Greek	Virtually all manuscripts						
+Luk21:15	15	Luk21:15.16		ἀντικείμενοι	antikeimenoi	OPPOSING	G0480	16	V-PNP-NPM		Greek	Virtually all manuscripts						
+Luk21:15	15	Luk21:15.17		ὑμῖν.¶	humin	YOU.	G4771	17	P-2DP		Greek	Virtually all manuscripts						
+Luk21:16	16	Luk21:16.01		παραδοθήσεσθε	paradothēsesthe	YOU WILL BE BETRAYED	G3860	1	V-FPI-2P		Greek	Virtually all manuscripts						
+Luk21:16	16	Luk21:16.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk21:16	16	Luk21:16.03		καὶ	kai	EVEN	G2532	3	CONJ		Greek	Virtually all manuscripts						
+Luk21:16	16	Luk21:16.04		ὑπὸ	hupo	BY	G5259G	4	PREP		Greek	Virtually all manuscripts						
+Luk21:16	16	Luk21:16.05		γονέων	goneōn	PARENTS	G1118	5	N-GPM		Greek	Virtually all manuscripts						
+Luk21:16	16	Luk21:16.06		καὶ	kai	AND	G2532	6	CONJ		Greek	Virtually all manuscripts						
+Luk21:16	16	Luk21:16.07		ἀδελφῶν	adelphōn	BROTHERS	G0080	7	N-GPM		Greek	Virtually all manuscripts						
+Luk21:16	16	Luk21:16.08		καὶ	kai	AND	G2532	8	CONJ		Greek	Virtually all manuscripts						
+Luk21:16	16	Luk21:16.09		συγγενῶν	sungenōn	RELATIVES	G4773	9	A-GPM		Greek	Virtually all manuscripts						
+Luk21:16	16	Luk21:16.10		καὶ	kai	AND	G2532	10	CONJ		Greek	Virtually all manuscripts						
+Luk21:16	16	Luk21:16.11		φίλων,	philōn	FRIENDS	G5384	11	A-GPM		Greek	Virtually all manuscripts						
+Luk21:16	16	Luk21:16.12		καὶ	kai	AND	G2532	12	CONJ		Greek	Virtually all manuscripts						
+Luk21:16	16	Luk21:16.13		θανατώσουσιν	thanatōsousin	THEY WILL PUT TO DEATH	G2289	13	V-FAI-3P		Greek	Virtually all manuscripts						
+Luk21:16	16	Luk21:16.14		ἐξ	ex	[SOME] FROM AMONG	G1537	14	PREP		Greek	Virtually all manuscripts						
+Luk21:16	16	Luk21:16.15		ὑμῶν.	humōn	YOU.	G4771	15	P-2GP		Greek	Virtually all manuscripts						
+Luk21:17	17	Luk21:17.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Luk21:17	17	Luk21:17.02		ἔσεσθε	esesthe	YOU WILL BE	G1510	2	V-FDI-2P		Greek	Virtually all manuscripts						
+Luk21:17	17	Luk21:17.03		μισούμενοι	misoumenoi	HATED	G3404	3	V-PPP-NPM		Greek	Virtually all manuscripts						
+Luk21:17	17	Luk21:17.04		ὑπὸ	hupo	BY	G5259G	4	PREP		Greek	Virtually all manuscripts						
+Luk21:17	17	Luk21:17.05		πάντων	pantōn	ALL	G3956	5	A-GPM		Greek	Virtually all manuscripts						
+Luk21:17	17	Luk21:17.06		διὰ	dia	BECAUSE OF	G1223	6	PREP		Greek	Virtually all manuscripts						
+Luk21:17	17	Luk21:17.07		τὸ	to	THE	G3588	7	T-ASN		Greek	Virtually all manuscripts						
+Luk21:17	17	Luk21:17.08		ὄνομά	onoma	NAME	G3686	8	N-ASN		Greek	Virtually all manuscripts						
+Luk21:17	17	Luk21:17.09		μου.	mou	OF ME.	G3165	9	P-1GS		Greek	Virtually all manuscripts						
+Luk21:18	18	Luk21:18.01		καὶ	kai	BUT	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Luk21:18	18	Luk21:18.02		θρὶξ	thrix	A HAIR	G2359	2	N-NSF		Greek	Virtually all manuscripts						
+Luk21:18	18	Luk21:18.03		ἐκ	ek	OF	G1537	3	PREP		Greek	Virtually all manuscripts						
+Luk21:18	18	Luk21:18.04		τῆς	tēs	THE	G3588	4	T-GSF		Greek	Virtually all manuscripts						
+Luk21:18	18	Luk21:18.05		κεφαλῆς	kephalēs	HEAD	G2776	5	N-GSF		Greek	Virtually all manuscripts						
+Luk21:18	18	Luk21:18.06		ὑμῶν	humōn	OF YOU	G4771	6	P-2GP		Greek	Virtually all manuscripts						
+Luk21:18	18	Luk21:18.07		οὐ	ou	CERTAINLY	G3756	7	PRT-N		Greek	Virtually all manuscripts						
+Luk21:18	18	Luk21:18.08		μὴ	mē	NOT	G3361	8	PRT-N		Greek	Virtually all manuscripts						
+Luk21:18	18	Luk21:18.09		ἀπόληται.	apolētai	MAY PERISH.	G0622	9	V-2AMS-3S		Greek	Virtually all manuscripts						
+Luk21:19	19	Luk21:19.01		ἐν	en	BY	G1722	1	PREP		Greek	Virtually all manuscripts						
+Luk21:19	19	Luk21:19.02		τῇ	tē	THE	G3588	2	T-DSF		Greek	Virtually all manuscripts						
+Luk21:19	19	Luk21:19.03		ὑπομονῇ	hupomonē	PATIENT ENDURANCE	G5281	3	N-DSF		Greek	Virtually all manuscripts						
+Luk21:19	19	Luk21:19.04		ὑμῶν	humōn	OF YOU [ALL]	G4771	4	P-2GP		Greek	Virtually all manuscripts						
+Luk21:19	19	Luk21:19.05		κτήσασθε	ktēsasthe	DO YOU GAIN YOURSELVES	G2932	5	V-ADM-2P		Greek	Early and common manuscripts, not outlier						
+Luk21:19	19	Luk21:19.06		τὰς	tas	THE	G3588	6	T-APF		Greek	Virtually all manuscripts						
+Luk21:19	19	Luk21:19.07		ψυχὰς	psuchas	SOULS	G5590H	7	N-APF		Greek	Virtually all manuscripts						
+Luk21:19	19	Luk21:19.08		ὑμῶν.¶	humōn	OF YOU [ALL].	G4771	8	P-2GP		Greek	Virtually all manuscripts						
+Luk21:20	20	Luk21:20.01		Ὅταν	Hotan	WHEN	G3752	1	CONJ		Greek	Virtually all manuscripts						
+Luk21:20	20	Luk21:20.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk21:20	20	Luk21:20.03		ἴδητε	idēte	YOU MAY SEE	G1492H	3	V-2AAS-2P		Greek	Virtually all manuscripts						
+Luk21:20	20	Luk21:20.04		κυκλουμένην	kukloumenēn	BEING ENCIRCLED	G2944	4	V-PPP-ASF		Greek	Virtually all manuscripts						
+Luk21:20	20	Luk21:20.05		ὑπὸ	hupo	BY	G5259G	5	PREP		Greek	Virtually all manuscripts						
+Luk21:20	20	Luk21:20.06		στρατοπέδων	stratopedōn	ENCAMPMENTS	G4760	6	N-GPN		Greek	Virtually all manuscripts						
+Luk21:20	20	Luk21:20.07		τὴν	tēn	<THE>	G3588	7	T-ASF		Greek	Common manuscripts, not early or outlier						
+Luk21:20	20	Luk21:20.08		Ἰερουσαλήμ,	Ierousalēm	JERUSALEM,	G2419	8	N-ASF-L		Greek	Virtually all manuscripts						
+Luk21:20	20	Luk21:20.09		τότε	tote	THEN	G5119	9	ADV		Greek	Virtually all manuscripts						
+Luk21:20	20	Luk21:20.10		γνῶτε	gnōte	DO KNOW	G1097	10	V-2AAM-2P		Greek	Virtually all manuscripts						
+Luk21:20	20	Luk21:20.11		ὅτι	hoti	THAT	G3754G	11	CONJ		Greek	Virtually all manuscripts						
+Luk21:20	20	Luk21:20.12		ἤγγικεν	ēngiken	HAS DRAWN NEAR	G1448	12	V-RAI-3S		Greek	Virtually all manuscripts						
+Luk21:20	20	Luk21:20.13		ἡ	hē	THE	G3588	13	T-NSF		Greek	Virtually all manuscripts						
+Luk21:20	20	Luk21:20.14		ἐρήμωσις	erēmōsis	DESOLATION	G2050	14	N-NSF		Greek	Virtually all manuscripts						
+Luk21:20	20	Luk21:20.15		αὐτῆς.	autēs	OF HER.	G0846	15	P-GSF		Greek	Virtually all manuscripts						
+Luk21:21	21	Luk21:21.01		τότε	tote	THEN	G5119	1	ADV		Greek	Virtually all manuscripts						
+Luk21:21	21	Luk21:21.02		οἱ	hoi	THOSE	G3588	2	T-NPM		Greek	Virtually all manuscripts						
+Luk21:21	21	Luk21:21.03		ἐν	en	IN	G1722	3	PREP		Greek	Virtually all manuscripts						
+Luk21:21	21	Luk21:21.04		τῇ	tē	<THE>	G3588	4	T-DSF		Greek	Virtually all manuscripts						
+Luk21:21	21	Luk21:21.05		Ἰουδαίᾳ	Ioudaia	JUDEA	G2449	5	N-DSF-L		Greek	Virtually all manuscripts						
+Luk21:21	21	Luk21:21.06		φευγέτωσαν	pheugetōsan	THEY SHOULD FLEE	G5343	6	V-PAM-3P		Greek	Virtually all manuscripts						
+Luk21:21	21	Luk21:21.07		εἰς	eis	TO	G1519	7	PREP		Greek	Virtually all manuscripts						
+Luk21:21	21	Luk21:21.08		τὰ	ta	THE	G3588	8	T-APN		Greek	Virtually all manuscripts						
+Luk21:21	21	Luk21:21.09		ὄρη,	orē	MOUNTAINS,	G3735	9	N-APN		Greek	Virtually all manuscripts						
+Luk21:21	21	Luk21:21.10		καὶ	kai	AND	G2532	10	CONJ		Greek	Virtually all manuscripts						
+Luk21:21	21	Luk21:21.11		οἱ	hoi	THOSE	G3588	11	T-NPM		Greek	Virtually all manuscripts						
+Luk21:21	21	Luk21:21.12		ἐν	en	IN	G1722	12	PREP		Greek	Virtually all manuscripts						
+Luk21:21	21	Luk21:21.13		μέσῳ	mesō	MIDST	G3319	13	A-DSN		Greek	Virtually all manuscripts						
+Luk21:21	21	Luk21:21.14		αὐτῆς	autēs	OF HER	G0846	14	P-GSF		Greek	Virtually all manuscripts						
+Luk21:21	21	Luk21:21.15		ἐκχωρείτωσαν,	ekchōreitōsan	THEY SHOULD DEPART OUT,	G1633	15	V-PAM-3P		Greek	Virtually all manuscripts						
+Luk21:21	21	Luk21:21.16		καὶ	kai	AND	G2532	16	CONJ		Greek	Virtually all manuscripts						
+Luk21:21	21	Luk21:21.17		οἱ	hoi	THOSE	G3588	17	T-NPM		Greek	Virtually all manuscripts						
+Luk21:21	21	Luk21:21.18		ἐν	en	IN	G1722	18	PREP		Greek	Virtually all manuscripts						
+Luk21:21	21	Luk21:21.19		ταῖς	tais	THE	G3588	19	T-DPF		Greek	Virtually all manuscripts						
+Luk21:21	21	Luk21:21.20		χώραις	chōrais	COUNTRIES	G5561	20	N-DPF		Greek	Virtually all manuscripts						
+Luk21:21	21	Luk21:21.21		μὴ	mē	NOT	G3361	21	PRT-N		Greek	Virtually all manuscripts						
+Luk21:21	21	Luk21:21.22		εἰσερχέσθωσαν	eiserchesthōsan	THEY SHOULD ENTER	G1525	22	V-PNM-3P		Greek	Virtually all manuscripts						
+Luk21:21	21	Luk21:21.23		εἰς	eis	INTO	G1519	23	PREP		Greek	Virtually all manuscripts						
+Luk21:21	21	Luk21:21.24		αὐτήν.	autēn	HER.	G0846	24	P-ASF		Greek	Virtually all manuscripts						
+Luk21:22	22	Luk21:22.01		ὅτι	hoti	FOR	G3754H	1	CONJ		Greek	Virtually all manuscripts						
+Luk21:22	22	Luk21:22.02		ἡμέραι	hēmerai	[THE] DAYS	G2250	2	N-NPF		Greek	Virtually all manuscripts						
+Luk21:22	22	Luk21:22.03		ἐκδικήσεως	ekdikēseōs	OF AVENGING	G1557	3	N-GSF		Greek	Virtually all manuscripts						
+Luk21:22	22	Luk21:22.04		αὗταί	hautai	THESE	G3778	4	D-NPF		Greek	Virtually all manuscripts						
+Luk21:22	22	Luk21:22.05		εἰσιν	eisin	ARE	G1510	5	V-PAI-3P		Greek	Virtually all manuscripts						
+Luk21:22	22	Luk21:22.06		τοῦ	tou	<THE>	G3588	6	T-GSN		Greek	Virtually all manuscripts						
+Luk21:22	22	Luk21:22.07		πλησθῆναι	plēsthēnai	TO FILL	G4130	7	V-APN		Greek	Early manuscripts, not common or outlier						
+Luk21:22	22	Luk21:22.08		πάντα	panta	ALL THINGS	G3956	8	A-APN		Greek	Virtually all manuscripts						
+Luk21:22	22	Luk21:22.09		τὰ	ta	WHICH	G3588	9	T-APN		Greek	Virtually all manuscripts						
+Luk21:22	22	Luk21:22.10		γεγραμμένα.¶	gegrammena	WRITTEN.	G1125	10	V-RPP-APN		Greek	Virtually all manuscripts						
+Luk21:23	23	Luk21:23.01		Οὐαὶ	Ouai	BUT WOE	G3759	1	INJ		Greek	Virtually all manuscripts						
+Luk21:23	23	Luk21:23.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Common manuscripts, not early or outlier						
+Luk21:23	23	Luk21:23.03		ταῖς	tais	TO THOSE	G3588	3	T-DPF		Greek	Virtually all manuscripts						
+Luk21:23	23	Luk21:23.04		ἐν	en	IN	G1722	4	PREP		Greek	Virtually all manuscripts						
+Luk21:23	23	Luk21:23.05		γαστρὶ	gastri	WOMB [PREGNANCY]	G1064	5	N-DSF		Greek	Virtually all manuscripts						
+Luk21:23	23	Luk21:23.06		ἐχούσαις	echousais	HAVING	G2192	6	V-PAP-DPF		Greek	Virtually all manuscripts						
+Luk21:23	23	Luk21:23.07		καὶ	kai	AND	G2532	7	CONJ		Greek	Virtually all manuscripts						
+Luk21:23	23	Luk21:23.08		ταῖς	tais	TO THE [ONES]	G3588	8	T-DPF		Greek	Virtually all manuscripts						
+Luk21:23	23	Luk21:23.09		θηλαζούσαις	thēlazousais	NURSING	G2337	9	V-PAP-DPF		Greek	Virtually all manuscripts						
+Luk21:23	23	Luk21:23.10		ἐν	en	IN	G1722	10	PREP		Greek	Virtually all manuscripts						
+Luk21:23	23	Luk21:23.11		ἐκείναις	ekeinais	THOSE	G1565	11	D-DPF		Greek	Virtually all manuscripts						
+Luk21:23	23	Luk21:23.12		ταῖς	tais	THE	G3588	12	T-DPF		Greek	Virtually all manuscripts						
+Luk21:23	23	Luk21:23.13		ἡμέραις·	hēmerais	DAYS;	G2250	13	N-DPF		Greek	Virtually all manuscripts						
+Luk21:23	23	Luk21:23.14		ἔσται	estai	THERE WILL BE	G1510	14	V-FDI-3S		Greek	Virtually all manuscripts						
+Luk21:23	23	Luk21:23.15		γὰρ	gar	FOR	G1063	15	CONJ		Greek	Virtually all manuscripts						
+Luk21:23	23	Luk21:23.16		ἀνάγκη	anagkē	DISTRESS	G0318	16	N-NSF		Greek	Virtually all manuscripts						
+Luk21:23	23	Luk21:23.17		μεγάλη	megalē	GREAT	G3173	17	A-NSF		Greek	Virtually all manuscripts						
+Luk21:23	23	Luk21:23.18		ἐπὶ	epi	UPON	G1909	18	PREP		Greek	Virtually all manuscripts						
+Luk21:23	23	Luk21:23.19		τῆς	tēs	THE	G3588	19	T-GSF		Greek	Virtually all manuscripts						
+Luk21:23	23	Luk21:23.20		γῆς	gēs	LAND	G1093G	20	N-GSF		Greek	Virtually all manuscripts						
+Luk21:23	23	Luk21:23.21		καὶ	kai	AND	G2532	21	CONJ		Greek	Virtually all manuscripts						
+Luk21:23	23	Luk21:23.22		ὀργὴ	orgē	WRATH	G3709	22	N-NSF		Greek	Virtually all manuscripts						
+Luk21:23	23	Luk21:23.23		ἐν	en	IN	G1722	23	PREP		Greek	Common manuscripts, not early or outlier						
+Luk21:23	23	Luk21:23.24		τῷ	tō	TO THE	G3588	24	T-DSM		Greek	Virtually all manuscripts						
+Luk21:23	23	Luk21:23.25		λαῷ	laō	PEOPLE	G2992	25	N-DSM		Greek	Virtually all manuscripts						
+Luk21:23	23	Luk21:23.26		τούτῳ,	toutō	THIS,	G3778	26	D-DSM		Greek	Virtually all manuscripts						
+Luk21:24	24	Luk21:24.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Luk21:24	24	Luk21:24.02		πεσοῦνται	pesountai	THEY WILL FALL	G4098	2	V-FNI-3P		Greek	Virtually all manuscripts						
+Luk21:24	24	Luk21:24.03		στόματι	stomati	BY [THE] EDGE	G4750	3	N-DSN		Greek	Virtually all manuscripts						
+Luk21:24	24	Luk21:24.04		μαχαίρης	machairēs	OF [THE] SWORD	G3162	4	N-GSF		Greek	Virtually all manuscripts						
+Luk21:24	24	Luk21:24.05		καὶ	kai	AND	G2532	5	CONJ		Greek	Virtually all manuscripts						
+Luk21:24	24	Luk21:24.06		αἰχμαλωτισθήσονται	aichmalōtisthēsontai	WILL BE LED CAPTIVE	G0163	6	V-FPI-3P		Greek	Virtually all manuscripts						
+Luk21:24	24	Luk21:24.07		εἰς	eis	INTO	G1519	7	PREP		Greek	Virtually all manuscripts						
+Luk21:24	24	Luk21:24.08		τὰ	ta	THE	G3588	8	T-APN		Greek	Virtually all manuscripts						
+Luk21:24	24	Luk21:24.09		ἔθνη	ethnē	NATIONS	G1484	9	N-APN		Greek	Virtually all manuscripts						
+Luk21:24	24	Luk21:24.10		πάντα,	panta	ALL	G3956	10	A-APN		Greek	Virtually all manuscripts						
+Luk21:24	24	Luk21:24.11		καὶ	kai	AND	G2532	11	CONJ		Greek	Virtually all manuscripts						
+Luk21:24	24	Luk21:24.12		Ἰερουσαλὴμ	Ierousalēm	JERUSALEM	G2419	12	N-NSF-L		Greek	Virtually all manuscripts						
+Luk21:24	24	Luk21:24.13		ἔσται	estai	WILL BE	G1510	13	V-FDI-3S		Greek	Virtually all manuscripts						
+Luk21:24	24	Luk21:24.14		πατουμένη	patoumenē	TRODDEN DOWN	G3961	14	V-PPP-NSF		Greek	Virtually all manuscripts						
+Luk21:24	24	Luk21:24.15		ὑπὸ	hupo	BY	G5259G	15	PREP		Greek	Virtually all manuscripts						
+Luk21:24	24	Luk21:24.16		ἐθνῶν	ethnōn	[THE] GENTILES	G1484	16	N-GPN		Greek	Virtually all manuscripts						
+Luk21:24	24	Luk21:24.17		ἄχρι	achri	UNTIL	G0891	17	PREP		Greek	Virtually all manuscripts						
+Luk21:24	24	Luk21:24.18		οὗ	hou	THAT	G3739	18	R-GSM		Greek	Early and outlier manuscripts, not common						
+Luk21:24	24	Luk21:24.19		πληρωθῶσιν	plērōthōsin	MAY BE FULFILLED	G4137	19	V-APS-3P		Greek	Virtually all manuscripts						
+Luk21:24	24	Luk21:24.20		καὶ	kai	AND	G2532	20	CONJ		Greek	Outlier manuscripts only						
+Luk21:24	24	Luk21:24.21		ἔσονται	esontai	WILL BE	G1510	21	V-FDI-3P		Greek	Outlier manuscripts only						
+Luk21:24	24	Luk21:24.22		καιροὶ	kairoi	[THE] TIMES	G2540	22	N-NPM		Greek	Virtually all manuscripts						
+Luk21:24	24	Luk21:24.23		ἐθνῶν.	ethnōn	OF [THE] GENTILES.	G1484	23	N-GPN		Greek	Virtually all manuscripts						
+Luk21:25	25	Luk21:25.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Luk21:25	25	Luk21:25.02		ἔσονται	esontai	THERE WILL BE	G1510	2	V-FDI-3P		Greek	Early manuscripts, not common or outlier						
+Luk21:25	25	Luk21:25.03		σημεῖα	sēmeia	SIGNS	G4592	3	N-NPN		Greek	Virtually all manuscripts						
+Luk21:25	25	Luk21:25.04		ἐν	en	IN	G1722	4	PREP		Greek	Virtually all manuscripts						
+Luk21:25	25	Luk21:25.05		ἡλίῳ	hēliō	SUN	G2246	5	N-DSM		Greek	Virtually all manuscripts						
+Luk21:25	25	Luk21:25.06		καὶ	kai	AND	G2532	6	CONJ		Greek	Virtually all manuscripts						
+Luk21:25	25	Luk21:25.07		σελήνῃ	selēnē	MOON	G4582	7	N-DSF		Greek	Virtually all manuscripts						
+Luk21:25	25	Luk21:25.08		καὶ	kai	AND	G2532	8	CONJ		Greek	Virtually all manuscripts						
+Luk21:25	25	Luk21:25.09		ἄστροις,	astrois	STARS,	G0798	9	N-DPN		Greek	Virtually all manuscripts						
+Luk21:25	25	Luk21:25.10		καὶ	kai	AND	G2532	10	CONJ		Greek	Virtually all manuscripts						
+Luk21:25	25	Luk21:25.11		ἐπὶ	epi	UPON	G1909	11	PREP		Greek	Virtually all manuscripts						
+Luk21:25	25	Luk21:25.12		τῆς	tēs	THE	G3588	12	T-GSF		Greek	Virtually all manuscripts						
+Luk21:25	25	Luk21:25.13		γῆς	gēs	EARTH	G1093G	13	N-GSF		Greek	Virtually all manuscripts						
+Luk21:25	25	Luk21:25.14		συνοχὴ	sunochē	DISTRESS	G4928	14	N-NSF		Greek	Virtually all manuscripts						
+Luk21:25	25	Luk21:25.15		ἐθνῶν	ethnōn	OF NATIONS	G1484	15	N-GPN		Greek	Virtually all manuscripts						
+Luk21:25	25	Luk21:25.16		ἐν	en	WITH	G1722	16	PREP		Greek	Virtually all manuscripts						
+Luk21:25	25	Luk21:25.17		ἀπορίᾳ	aporia	PERPLEXITY	G0640	17	N-DSF		Greek	Virtually all manuscripts						
+Luk21:25	25	Luk21:25.18		ἤχους	ēchous	[THE] SOUND	G2279	18	N-GSN		Greek	Early manuscripts, not common or outlier						
+Luk21:25	25	Luk21:25.19		θαλάσσης	thalassēs	OF [THE] SEA	G2281	19	N-GSF		Greek	Virtually all manuscripts						
+Luk21:25	25	Luk21:25.20		καὶ	kai	AND	G2532	20	CONJ		Greek	Virtually all manuscripts						
+Luk21:25	25	Luk21:25.21		σάλου	salou	ROLLING SURGE	G4535	21	N-GSM		Greek	Virtually all manuscripts						
+Luk21:26	26	Luk21:26.01		ἀποψυχόντων	apopsuchontōn	WHEN ARE FAINTING	G0674	1	V-PAP-GPM		Greek	Virtually all manuscripts						
+Luk21:26	26	Luk21:26.02		ἀνθρώπων	anthrōpōn	MEN	G0444	2	N-GPM		Greek	Virtually all manuscripts						
+Luk21:26	26	Luk21:26.03		ἀπὸ	apo	FROM	G0575	3	PREP		Greek	Virtually all manuscripts						
+Luk21:26	26	Luk21:26.04		φόβου	phobou	FEAR	G5401	4	N-GSM		Greek	Virtually all manuscripts						
+Luk21:26	26	Luk21:26.05		καὶ	kai	AND	G2532	5	CONJ		Greek	Virtually all manuscripts						
+Luk21:26	26	Luk21:26.06		προσδοκίας	prosdokias	EXPECTATION	G4329	6	N-GSF		Greek	Virtually all manuscripts						
+Luk21:26	26	Luk21:26.07		τῶν	tōn	OF THAT WHICH	G3588	7	T-GPM		Greek	Virtually all manuscripts						
+Luk21:26	26	Luk21:26.08		ἐπερχομένων	eperchomenōn	IS COMING	G1904	8	V-PNP-GPM		Greek	Virtually all manuscripts						
+Luk21:26	26	Luk21:26.09		τῇ	tē	ON THE	G3588	9	T-DSF		Greek	Virtually all manuscripts						
+Luk21:26	26	Luk21:26.10		οἰκουμένῃ·	oikoumenē	EARTH;	G3625	10	N-DSF		Greek	Virtually all manuscripts						
+Luk21:26	26	Luk21:26.11		αἱ	hai	<THE>	G3588	11	T-NPF		Greek	Virtually all manuscripts						
+Luk21:26	26	Luk21:26.12		γὰρ	gar	FOR	G1063	12	CONJ		Greek	Virtually all manuscripts						
+Luk21:26	26	Luk21:26.13		δυνάμεις	dunameis	THE POWERS	G1411	13	N-NPF		Greek	Virtually all manuscripts						
+Luk21:26	26	Luk21:26.14		τῶν	tōn	OF THE	G3588	14	T-GPM		Greek	Virtually all manuscripts						
+Luk21:26	26	Luk21:26.15		οὐρανῶν	ouranōn	HEAVENS	G3772	15	N-GPM		Greek	Virtually all manuscripts						
+Luk21:26	26	Luk21:26.16		σαλευθήσονται.	saleuthēsontai	WILL BE SHAKEN.	G4531	16	V-FPI-3P		Greek	Virtually all manuscripts						
+Luk21:27	27	Luk21:27.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Luk21:27	27	Luk21:27.02		τότε	tote	THEN	G5119	2	ADV		Greek	Virtually all manuscripts						
+Luk21:27	27	Luk21:27.03		ὄψονται	opsontai	WILL THEY BEHOLD	G3700G	3	V-FDI-3P		Greek	Virtually all manuscripts						
+Luk21:27	27	Luk21:27.04		τὸν	ton	THE	G3588	4	T-ASM		Greek	Virtually all manuscripts						
+Luk21:27	27	Luk21:27.05		υἱὸν	huion	SON	G5207	5	N-ASM-T		Greek	Virtually all manuscripts						
+Luk21:27	27	Luk21:27.06		τοῦ	tou	<THE>	G3588	6	T-GSM		Greek	Virtually all manuscripts						
+Luk21:27	27	Luk21:27.07		ἀνθρώπου	anthrōpou	OF MAN	G0444	7	N-GSM-T		Greek	Virtually all manuscripts						
+Luk21:27	27	Luk21:27.08		ἐρχόμενον	erchomenon	COMING	G2064	8	V-PNP-ASM		Greek	Virtually all manuscripts						
+Luk21:27	27	Luk21:27.09		ἐν	en	IN	G1722	9	PREP		Greek	Virtually all manuscripts						
+Luk21:27	27	Luk21:27.10		νεφέλῃ	nephelē	A CLOUD	G3507	10	N-DSF		Greek	Virtually all manuscripts						
+Luk21:27	27	Luk21:27.11		μετὰ	meta	WITH	G3326	11	PREP		Greek	Virtually all manuscripts						
+Luk21:27	27	Luk21:27.12		δυνάμεως	dunameōs	POWER	G1411	12	N-GSF		Greek	Virtually all manuscripts						
+Luk21:27	27	Luk21:27.13		καὶ	kai	AND	G2532	13	CONJ		Greek	Virtually all manuscripts						
+Luk21:27	27	Luk21:27.14		δόξης	doxēs	GLORY	G1391	14	N-GSF		Greek	Virtually all manuscripts						
+Luk21:27	27	Luk21:27.15		πολλῆς.¶	pollēs	GREAT.	G4183	15	A-GSF		Greek	Virtually all manuscripts						
+Luk21:28	28	Luk21:28.01		Ἀρχομένων	Archomenōn	BEGINNING	G0757	1	V-PMP-GPN		Greek	Virtually all manuscripts						
+Luk21:28	28	Luk21:28.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk21:28	28	Luk21:28.03		τούτων	toutōn	OF THESE THINGS	G3778	3	D-GPN		Greek	Virtually all manuscripts						
+Luk21:28	28	Luk21:28.04		γίνεσθαι	ginesthai	TO COME TO PASS	G1096	4	V-PNN		Greek	Virtually all manuscripts						
+Luk21:28	28	Luk21:28.05		ἀνακύψατε	anakupsate	DO LOOK UP	G0352	5	V-AAM-2P		Greek	Virtually all manuscripts						
+Luk21:28	28	Luk21:28.06		καὶ	kai	AND	G2532	6	CONJ		Greek	Virtually all manuscripts						
+Luk21:28	28	Luk21:28.07		ἐπάρατε	eparate	DO LIFT UP	G1869	7	V-AAM-2P		Greek	Virtually all manuscripts						
+Luk21:28	28	Luk21:28.08		τὰς	tas	THE	G3588	8	T-APF		Greek	Virtually all manuscripts						
+Luk21:28	28	Luk21:28.09		κεφαλὰς	kephalas	HEADS	G2776	9	N-APF		Greek	Virtually all manuscripts						
+Luk21:28	28	Luk21:28.10		ὑμῶν	humōn	OF YOU	G4771	10	P-2GP		Greek	Virtually all manuscripts						
+Luk21:28	28	Luk21:28.11		διότι	dioti	BECAUSE	G1360	11	CONJ		Greek	Virtually all manuscripts						
+Luk21:28	28	Luk21:28.12		ἐγγίζει	engizei	DRAWS NEAR	G1448	12	V-PAI-3S		Greek	Virtually all manuscripts						
+Luk21:28	28	Luk21:28.13		ἡ	hē	THE	G3588	13	T-NSF		Greek	Virtually all manuscripts						
+Luk21:28	28	Luk21:28.14		ἀπολύτρωσις	apolutrōsis	REDEMPTION	G0629	14	N-NSF		Greek	Virtually all manuscripts						
+Luk21:28	28	Luk21:28.15		ὑμῶν.¶	humōn	OF YOU.	G4771	15	P-2GP		Greek	Virtually all manuscripts						
+Luk21:29	29	Luk21:29.01		Καὶ	Kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Luk21:29	29	Luk21:29.02		εἶπεν	eipen	HE SPOKE	G2036	2	V-2AAI-3S		Greek	Virtually all manuscripts						
+Luk21:29	29	Luk21:29.03		παραβολὴν	parabolēn	A PARABLE	G3850	3	N-ASF		Greek	Virtually all manuscripts						
+Luk21:29	29	Luk21:29.04		αὐτοῖς·	autois	TO THEM:	G0846	4	P-DPM		Greek	Virtually all manuscripts						
+Luk21:29	29	Luk21:29.05		ἴδετε	idete	BEHOLD	G1492H	5	V-2AAM-2P		Greek	Virtually all manuscripts						
+Luk21:29	29	Luk21:29.06		τὴν	tēn	THE	G3588	6	T-ASF		Greek	Virtually all manuscripts						
+Luk21:29	29	Luk21:29.07		συκῆν	sukēn	FIG TREE	G4808	7	N-ASF		Greek	Virtually all manuscripts						
+Luk21:29	29	Luk21:29.08		καὶ	kai	AND	G2532	8	CONJ		Greek	Virtually all manuscripts						
+Luk21:29	29	Luk21:29.09		πάντα	panta	ALL	G3956	9	A-APN		Greek	Virtually all manuscripts						
+Luk21:29	29	Luk21:29.10		τὰ	ta	THE	G3588	10	T-APN		Greek	Virtually all manuscripts						
+Luk21:29	29	Luk21:29.11		δένδρα.	dendra	TREES.	G1186	11	N-APN		Greek	Virtually all manuscripts						
+Luk21:30	30	Luk21:30.01		ὅταν	hotan	WHEN	G3752	1	CONJ		Greek	Virtually all manuscripts						
+Luk21:30	30	Luk21:30.02		προβάλωσιν	probalōsin	THEY MAY SPROUT	G4261	2	V-2AAS-3P		Greek	Virtually all manuscripts						
+Luk21:30	30	Luk21:30.03		ἤδη,	ēdē	ALREADY,	G2235	3	ADV		Greek	Virtually all manuscripts						
+Luk21:30	30	Luk21:30.04		βλέποντες	blepontes	LOOKING [ON THEM]	G0991	4	V-PAP-NPM		Greek	Virtually all manuscripts						
+Luk21:30	30	Luk21:30.05		ἀφ᾽	aph᾽	FOR	G0575	5	PREP		Greek	Virtually all manuscripts						
+Luk21:30	30	Luk21:30.06		ἑαυτῶν	he'autōn	YOURSELVES	G1438	6	F-2GPM		Greek	Virtually all manuscripts						
+Luk21:30	30	Luk21:30.07		γινώσκετε	ginōskete	YOU KNOW	G1097	7	V-PAI-2P		Greek	Virtually all manuscripts						
+Luk21:30	30	Luk21:30.08		ὅτι	hoti	THAT	G3754G	8	CONJ		Greek	Virtually all manuscripts						
+Luk21:30	30	Luk21:30.09		ἤδη	ēdē	ALREADY	G2235	9	ADV		Greek	Virtually all manuscripts						
+Luk21:30	30	Luk21:30.10		ἐγγὺς	engus	NEAR	G1451	10	PREP		Greek	Virtually all manuscripts						
+Luk21:30	30	Luk21:30.11		τὸ	to	THE	G3588	11	T-NSN		Greek	Virtually all manuscripts						
+Luk21:30	30	Luk21:30.12		θέρος	theros	SUMMER	G2330	12	N-NSN		Greek	Virtually all manuscripts						
+Luk21:30	30	Luk21:30.13		ἐστίν.	estin	IS.	G1510	13	V-PAI-3S		Greek	Virtually all manuscripts						
+Luk21:31	31	Luk21:31.01		οὕτως	houtōs	SO	G3779	1	ADV		Greek	Virtually all manuscripts						
+Luk21:31	31	Luk21:31.02		καὶ	kai	ALSO	G2532	2	CONJ		Greek	Virtually all manuscripts						
+Luk21:31	31	Luk21:31.03		ὑμεῖς	humeis	YOU YOURSELVES	G4771	3	P-2NP		Greek	Virtually all manuscripts						
+Luk21:31	31	Luk21:31.04		ὅταν	hotan	WHEN	G3752	4	CONJ		Greek	Virtually all manuscripts						
+Luk21:31	31	Luk21:31.05		ἴδητε	idēte	YOU MAY SEE	G1492H	5	V-2AAS-2P		Greek	Virtually all manuscripts						
+Luk21:31	31	Luk21:31.06		ταῦτα	tauta	THESE THINGS	G3778	6	D-APN		Greek	Virtually all manuscripts						
+Luk21:31	31	Luk21:31.07		γινόμενα,	ginomena	COMING TO PASS,	G1096	7	V-PNP-APN		Greek	Virtually all manuscripts						
+Luk21:31	31	Luk21:31.08		γινώσκετε	ginōskete	DO KNOW	G1097	8	V-PAM-2P		Greek	Virtually all manuscripts						
+Luk21:31	31	Luk21:31.09		ὅτι	hoti	THAT	G3754G	9	CONJ		Greek	Virtually all manuscripts						
+Luk21:31	31	Luk21:31.10		ἐγγύς	engus	NEAR	G1451	10	PREP		Greek	Virtually all manuscripts						
+Luk21:31	31	Luk21:31.11		ἐστιν	estin	IS	G1510	11	V-PAI-3S		Greek	Virtually all manuscripts						
+Luk21:31	31	Luk21:31.12		ἡ	hē	THE	G3588	12	T-NSF		Greek	Virtually all manuscripts						
+Luk21:31	31	Luk21:31.13		βασιλεία	basileia	KINGDOM	G0932	13	N-NSF		Greek	Virtually all manuscripts						
+Luk21:31	31	Luk21:31.14		τοῦ	tou	<THE>	G3588	14	T-GSM		Greek	Virtually all manuscripts						
+Luk21:31	31	Luk21:31.15		θεοῦ.¶	theou	OF GOD.	G2316	15	N-GSM-T		Greek	Virtually all manuscripts						
+Luk21:32	32	Luk21:32.01		Ἀμὴν	Amēn	AMEN	G0281	1	INJ-HEB		Greek	Virtually all manuscripts						
+Luk21:32	32	Luk21:32.02		λέγω	legō	I SAY	G3004G	2	V-PAI-1S		Greek	Virtually all manuscripts						
+Luk21:32	32	Luk21:32.03		ὑμῖν	humin	TO YOU	G4771	3	P-2DP		Greek	Virtually all manuscripts						
+Luk21:32	32	Luk21:32.04		ὅτι	hoti	THAT	G3754G	4	CONJ		Greek	Virtually all manuscripts						
+Luk21:32	32	Luk21:32.05		οὐ	ou	CERTAINLY	G3756	5	PRT-N		Greek	Virtually all manuscripts						
+Luk21:32	32	Luk21:32.06		μὴ	mē	NOT	G3361	6	PRT-N		Greek	Virtually all manuscripts						
+Luk21:32	32	Luk21:32.07		παρέλθῃ	parelthē	MAY HAVE PASSED AWAY	G3928	7	V-2AAS-3S		Greek	Virtually all manuscripts						
+Luk21:32	32	Luk21:32.08		ἡ	hē	<THE>	G3588	8	T-NSF		Greek	Virtually all manuscripts						
+Luk21:32	32	Luk21:32.09		γενεὰ	genea	GENERATION	G1074	9	N-NSF		Greek	Virtually all manuscripts						
+Luk21:32	32	Luk21:32.10		αὕτη	hautē	THIS	G3778	10	D-NSF		Greek	Virtually all manuscripts						
+Luk21:32	32	Luk21:32.11		ἕως	he'ōs	UNTIL	G2193	11	PREP		Greek	Virtually all manuscripts						
+Luk21:32	32	Luk21:32.12		ἂν	an	WHEN	G0302	12	PRT		Greek	Virtually all manuscripts						
+Luk21:32	32	Luk21:32.13		πάντα	panta	ALL [THESE THINGS]	G3956	13	A-NPN		Greek	Virtually all manuscripts						
+Luk21:32	32	Luk21:32.14		γένηται.	genētai	MAY HAPPEN.	G1096	14	V-2ADS-3S		Greek	Virtually all manuscripts						
+Luk21:33	33	Luk21:33.01		ὁ	ho	THE	G3588	1	T-NSM		Greek	Virtually all manuscripts						
+Luk21:33	33	Luk21:33.02		οὐρανὸς	ouranos	HEAVEN	G3772	2	N-NSM		Greek	Virtually all manuscripts						
+Luk21:33	33	Luk21:33.03		καὶ	kai	AND	G2532	3	CONJ		Greek	Virtually all manuscripts						
+Luk21:33	33	Luk21:33.04		ἡ	hē	THE	G3588	4	T-NSF		Greek	Virtually all manuscripts						
+Luk21:33	33	Luk21:33.05		γῆ	gē	EARTH	G1093G	5	N-NSF		Greek	Virtually all manuscripts						
+Luk21:33	33	Luk21:33.06		παρελεύσονται,	pareleusontai	WILL PASS AWAY,	G3928	6	V-FDI-3P		Greek	Early and common manuscripts, not outlier						
+Luk21:33	33	Luk21:33.07		οἱ	hoi	<THE>	G3588	7	T-NPM		Greek	Virtually all manuscripts						
+Luk21:33	33	Luk21:33.08		δὲ	de	BUT	G1161	8	CONJ		Greek	Virtually all manuscripts						
+Luk21:33	33	Luk21:33.09		λόγοι	logoi	THE WORDS	G3056	9	N-NPM		Greek	Virtually all manuscripts						
+Luk21:33	33	Luk21:33.10		μου	mou	OF MINE	G3165	10	P-1GS		Greek	Virtually all manuscripts						
+Luk21:33	33	Luk21:33.11		οὐ	ou	CERTAINLY	G3756	11	PRT-N		Greek	Virtually all manuscripts						
+Luk21:33	33	Luk21:33.12		μὴ	mē	NOT	G3361	12	PRT-N		Greek	Virtually all manuscripts						
+Luk21:33	33	Luk21:33.13		παρελεύσονται.	pareleusontai	WILL PASS AWAY.	G3928	13	V-FDI-3P		Greek	Early manuscripts, not common or outlier						
+Luk21:34	34	Luk21:34.01		Προσέχετε	Prosechete	DO TAKE HEED	G4337	1	V-PAM-2P		Greek	Virtually all manuscripts						
+Luk21:34	34	Luk21:34.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk21:34	34	Luk21:34.03		ἑαυτοῖς	he'autois	TO YOURSELVES	G1438	3	F-2DPM		Greek	Virtually all manuscripts						
+Luk21:34	34	Luk21:34.04		μήποτε	mēpote	OTHERWISE	G3361	4	PRT-N + G4218		Greek	Virtually all manuscripts	lest + πότε		μήποτε			
+Luk21:34	34	Luk21:34.05		βαρηθῶσιν	barēthōsin	MAY BE BURDENED	G0916	5	V-APS-3P		Greek	Early manuscripts, not common or outlier						
+Luk21:34	34	Luk21:34.06		ὑμῶν	humōn	OF YOU	G4771	6	P-2GP		Greek	Virtually all manuscripts						
+Luk21:34	34	Luk21:34.07		αἱ	hai	THE	G3588	7	T-NPF		Greek	Virtually all manuscripts						
+Luk21:34	34	Luk21:34.08		καρδίαι	kardiai	HEARTS	G2588	8	N-NPF		Greek	Virtually all manuscripts						
+Luk21:34	34	Luk21:34.09		ἐν	en	WITH	G1722	9	PREP		Greek	Virtually all manuscripts						
+Luk21:34	34	Luk21:34.10		κραιπάλῃ	kraipalē	DISSIPATION	G2897	10	N-DSF		Greek	Virtually all manuscripts						
+Luk21:34	34	Luk21:34.11		καὶ	kai	AND	G2532	11	CONJ		Greek	Virtually all manuscripts						
+Luk21:34	34	Luk21:34.12		μέθῃ	methē	DRUNKENNESS	G3178	12	N-DSF		Greek	Virtually all manuscripts						
+Luk21:34	34	Luk21:34.13		καὶ	kai	AND	G2532	13	CONJ		Greek	Virtually all manuscripts						
+Luk21:34	34	Luk21:34.14		μερίμναις	merimnais	CARES	G3308	14	N-DPF		Greek	Virtually all manuscripts						
+Luk21:34	34	Luk21:34.15		βιωτικαῖς,	biōtikais	OF LIFE —	G0982	15	A-DPF		Greek	Virtually all manuscripts						
+Luk21:34	34	Luk21:34.16		καὶ	kai	AND	G2532	16	CONJ		Greek	Virtually all manuscripts						
+Luk21:34	34	Luk21:34.17		ἐπιστῇ	epistē	MAY COME	G2186	17	V-2AAS-3S		Greek	Virtually all manuscripts						
+Luk21:34	34	Luk21:34.18		ἐφ᾽	eph᾽	UPON	G1909	18	PREP		Greek	Virtually all manuscripts						
+Luk21:34	34	Luk21:34.19		ὑμᾶς	humas	YOU	G4771	19	P-2AP		Greek	Virtually all manuscripts						
+Luk21:34	34	Luk21:34.20		αἰφνίδιος	aiphnidios	SUDDENLY	G0160	20	A-NSF		Greek	Virtually all manuscripts						
+Luk21:34	34	Luk21:34.21		ἡ	hē	<THE>	G3588	21	T-NSF		Greek	Virtually all manuscripts						
+Luk21:34	34	Luk21:34.22		ἡμέρα	hēmera	DAY	G2250	22	N-NSF		Greek	Virtually all manuscripts						
+Luk21:34	34	Luk21:34.23		ἐκείνη	ekeinē	THAT [VERY]	G1565	23	D-NSF		Greek	Virtually all manuscripts						
+Luk21:35	35	Luk21:35.01		ὡς	hōs	AS	G5613	1	PRT		Greek	Virtually all manuscripts						
+Luk21:35	35	Luk21:35.02		παγίς·	pagis	A SNARE;	G3803	2	N-NSF		Greek	Virtually all manuscripts						
+Luk21:35	35	Luk21:35.03		ἐπεισελεύσεται	epeiseleusetai	IT WILL ENTER	G6036	3	V-FMI-3S		Greek	Early manuscripts, not common or outlier						
+Luk21:35	35	Luk21:35.04		γὰρ	gar	FOR	G1063	4	CONJ		Greek	Virtually all manuscripts						
+Luk21:35	35	Luk21:35.05		ἐπὶ	epi	UPON	G1909	5	PREP		Greek	Virtually all manuscripts						
+Luk21:35	35	Luk21:35.06		πάντας	pantas	ALL	G3956	6	A-APM		Greek	Virtually all manuscripts						
+Luk21:35	35	Luk21:35.07		τοὺς	tous	THOSE	G3588	7	T-APM		Greek	Virtually all manuscripts						
+Luk21:35	35	Luk21:35.08		καθημένους	kathēmenous	SITTING	G2521	8	V-PNP-APM		Greek	Virtually all manuscripts						
+Luk21:35	35	Luk21:35.09		ἐπὶ	epi	UPON	G1909	9	PREP		Greek	Virtually all manuscripts						
+Luk21:35	35	Luk21:35.10		πρόσωπον	prosōpon	[THE] FACE	G4383	10	N-ASN		Greek	Virtually all manuscripts						
+Luk21:35	35	Luk21:35.11		πάσης	pasēs	OF ALL	G3956	11	A-GSF		Greek	Virtually all manuscripts						
+Luk21:35	35	Luk21:35.12		τῆς	tēs	THE	G3588	12	T-GSF		Greek	Virtually all manuscripts						
+Luk21:35	35	Luk21:35.13		γῆς.¶	gēs	EARTH.	G1093G	13	N-GSF		Greek	Virtually all manuscripts						
+Luk21:36	36	Luk21:36.01		ἀγρυπνεῖτε	agrupneite	DO WATCH	G0069	1	V-PAM-2P		Greek	Virtually all manuscripts						
+Luk21:36	36	Luk21:36.02		δὲ	de	ALSO	G1161	2	CONJ		Greek	Early manuscripts, not common or outlier						
+Luk21:36	36	Luk21:36.03		ἐν	en	AT	G1722	3	PREP		Greek	Virtually all manuscripts						
+Luk21:36	36	Luk21:36.04		παντὶ	panti	EVERY	G3956	4	A-DSM		Greek	Virtually all manuscripts						
+Luk21:36	36	Luk21:36.05		καιρῷ	kairō	SEASON	G2540	5	N-DSM		Greek	Virtually all manuscripts						
+Luk21:36	36	Luk21:36.06		δεόμενοι	deomenoi	PRAYING	G1189	6	V-PNP-NPM		Greek	Virtually all manuscripts						
+Luk21:36	36	Luk21:36.07		ἵνα	ina	THAT	G2443	7	CONJ		Greek	Virtually all manuscripts						
+Luk21:36	36	Luk21:36.08		κατισχύσητε	katischusēte	YOU MAY HAVE STRENGTH	G2729	8	V-AAS-2P		Greek	Early manuscripts, not common or outlier						
+Luk21:36	36	Luk21:36.09		ἐκφυγεῖν	ekphugein	TO ESCAPE	G1628	9	V-2AAN		Greek	Virtually all manuscripts						
+Luk21:36	36	Luk21:36.10		ταῦτα	tauta	THESE THINGS	G3778	10	D-APN		Greek	Virtually all manuscripts						
+Luk21:36	36	Luk21:36.11		πάντα	panta	ALL	G3956	11	A-APN		Greek	Virtually all manuscripts						
+Luk21:36	36	Luk21:36.12		τὰ	ta	THAT	G3588	12	T-APN		Greek	Virtually all manuscripts						
+Luk21:36	36	Luk21:36.13		μέλλοντα	mellonta	ARE SOON	G3195	13	V-PAP-APN		Greek	Virtually all manuscripts						
+Luk21:36	36	Luk21:36.14		γίνεσθαι	ginesthai	TO COME TO PASS	G1096	14	V-PNN		Greek	Virtually all manuscripts						
+Luk21:36	36	Luk21:36.15		καὶ	kai	AND	G2532	15	CONJ		Greek	Virtually all manuscripts						
+Luk21:36	36	Luk21:36.16		σταθῆναι	stathēnai	TO STAND	G2476	16	V-APN		Greek	Virtually all manuscripts						
+Luk21:36	36	Luk21:36.17		ἔμπροσθεν	emprosthen	BEFORE	G1715	17	PREP		Greek	Virtually all manuscripts						
+Luk21:36	36	Luk21:36.18		τοῦ	tou	THE	G3588	18	T-GSM		Greek	Virtually all manuscripts						
+Luk21:36	36	Luk21:36.19		υἱοῦ	huiou	SON	G5207	19	N-GSM-T		Greek	Virtually all manuscripts						
+Luk21:36	36	Luk21:36.20		τοῦ	tou	<THE>	G3588	20	T-GSM		Greek	Virtually all manuscripts						
+Luk21:36	36	Luk21:36.21		ἀνθρώπου.¶	anthrōpou	OF MAN.	G0444	21	N-GSM-T		Greek	Virtually all manuscripts						
+Luk21:37	37	Luk21:37.01		Ἦν	Ēn	HE WAS	G1510	1	V-IAI-3S		Greek	Virtually all manuscripts						
+Luk21:37	37	Luk21:37.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk21:37	37	Luk21:37.03		τὰς	tas	DURING THE	G3588	3	T-APF		Greek	Virtually all manuscripts						
+Luk21:37	37	Luk21:37.04		ἡμέρας	hēmeras	DAY	G2250	4	N-APF		Greek	Virtually all manuscripts						
+Luk21:37	37	Luk21:37.05		ἐν	en	IN	G1722	5	PREP		Greek	Virtually all manuscripts						
+Luk21:37	37	Luk21:37.06		τῷ	tō	THE	G3588	6	T-DSN		Greek	Virtually all manuscripts						
+Luk21:37	37	Luk21:37.07		ἱερῷ	hi'erō	TEMPLE	G2411	7	N-DSN		Greek	Virtually all manuscripts						
+Luk21:37	37	Luk21:37.08		διδάσκων.	didaskōn	TEACHING.	G1321	8	V-PAP-NSM		Greek	Virtually all manuscripts						
+Luk21:37	37	Luk21:37.09		τὰς	tas	<THE>	G3588	9	T-APF		Greek	Virtually all manuscripts						
+Luk21:37	37	Luk21:37.10		δὲ	de	AND	G1161	10	CONJ		Greek	Virtually all manuscripts						
+Luk21:37	37	Luk21:37.11		νύκτας	nuktas	THE EVENING	G3571	11	N-APF		Greek	Virtually all manuscripts						
+Luk21:37	37	Luk21:37.12		ἐξερχόμενος	exerchomenos	GOING OUT	G1831	12	V-PNP-NSM		Greek	Virtually all manuscripts						
+Luk21:37	37	Luk21:37.13		ηὐλίζετο	ēulizeto	HE WAS LODGING	G0835	13	V-INI-3S		Greek	Virtually all manuscripts						
+Luk21:37	37	Luk21:37.14		εἰς	eis	ON	G1519	14	PREP		Greek	Virtually all manuscripts						
+Luk21:37	37	Luk21:37.15		τὸ	to	THE	G3588	15	T-ASN		Greek	Virtually all manuscripts						
+Luk21:37	37	Luk21:37.16		ὄρος	oros	MOUNT	G3735	16	N-ASN		Greek	Virtually all manuscripts						
+Luk21:37	37	Luk21:37.17		τὸ	to	WHICH	G3588	17	T-ASN		Greek	Virtually all manuscripts						
+Luk21:37	37	Luk21:37.18		καλούμενον	kaloumenon	IS BEING CALLED	G2564G	18	V-PPP-ASN		Greek	Virtually all manuscripts						
+Luk21:37	37	Luk21:37.19		Ἐλαιῶν.	Elaiōn	OLIVET.	G1638	19	N-GPF-L		Greek	Virtually all manuscripts						
+Luk21:38	38	Luk21:38.01		καὶ	kai	AND	G2532	1	CONJ			Virtually all manuscripts						
+Luk21:38	38	Luk21:38.02		πᾶς	pas	ALL	G3956	2	A-NSM			Virtually all manuscripts						
+Luk21:38	38	Luk21:38.03		ὁ	ho	THE	G3588	3	T-NSM			Virtually all manuscripts						
+Luk21:38	38	Luk21:38.04		λαὸς	laos	GROUP OF PEOPLE	G2992	4	N-NSM			Virtually all manuscripts						
+Luk21:38	38	Luk21:38.05		ὤρθριζεν	ōrthrizen	WAS COMING EARLY	G3719	5	V-IAI-3S			Virtually all manuscripts						
+Luk21:38	38	Luk21:38.06		πρὸς	pros	TO	G4314	6	PREP			Virtually all manuscripts						
+Luk21:38	38	Luk21:38.07		αὐτὸν	auton	HIM	G0846	7	P-ASM			Virtually all manuscripts						
+Luk21:38	38	Luk21:38.08		ἐν	en	IN	G1722	8	PREP			Virtually all manuscripts						
+Luk21:38	38	Luk21:38.09		τῷ	tō	THE	G3588	9	T-DSN			Virtually all manuscripts						
+Luk21:38	38	Luk21:38.10		ἱερῷ	hi'erō	TEMPLE	G2411	10	N-DSN			Virtually all manuscripts						
+Luk21:38	38	Luk21:38.11		ἀκούειν	akouein	TO HEAR	G0191	11	V-PAN			Virtually all manuscripts						
+Luk21:38	38	Luk21:38.12		αὐτοῦ.¶	autou	HIM.	G0846	12	P-GSM			Virtually all manuscripts						

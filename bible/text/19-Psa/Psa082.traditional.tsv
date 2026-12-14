@@ -1,0 +1,139 @@
+verse	id	kind	text	strongs	morpheme	resolved	candidates
+Psa82:0	Psa82:0.t1	Heading	God Presides in the Divine Assembly				
+Psa82:0	Psa82:0.t2	Paragraph Start					
+Psa82:0	Psa82:0.t3	word	A	H4210	None		
+Psa82:0	Psa82:0.t4	word	Psalm	H4210	Psa82:0.1		
+Psa82:0	Psa82:0.t5	word	of	H623	Psa82:0.2		
+Psa82:0	Psa82:0.t6	word	Asaph.	H623	Psa82:0.3		
+Psa82:1	Psa82:1.t1	Paragraph Start					
+Psa82:1	Psa82:1.t2	word	God	H430	Psa82:1.1		
+Psa82:1	Psa82:1.t3	word	presides	H5324	Psa82:1.2		
+Psa82:1	Psa82:1.t4	word	in	H410	Psa82:1.6		
+Psa82:1	Psa82:1.t5	word	the	H410	None		
+Psa82:1	Psa82:1.t6	word	divine	H410	Psa82:1.6		
+Psa82:1	Psa82:1.t7	word	assembly;	H5712	Psa82:1.4		
+Psa82:1	Psa82:1.t8	Paragraph Start					
+Psa82:1	Psa82:1.t9	word	He	H8199	Psa82:1.10		
+Psa82:1	Psa82:1.t10	word	renders	H8199	Psa82:1.10		
+Psa82:1	Psa82:1.t11	word	judgment	H8199	Psa82:1.10		
+Psa82:1	Psa82:1.t12	word	among	H7130	Psa82:1.8		
+Psa82:1	Psa82:1.t13	word	the	H430	None		
+Psa82:1	Psa82:1.t14	word	gods:	H430	Psa82:1.9		
+Psa82:2	Psa82:2.t1	Paragraph Start					
+Psa82:2	Psa82:2.t2	word	“How	H5704	Psa82:2.1		
+Psa82:2	Psa82:2.t3	word	long	H5704	Psa82:2.1		
+Psa82:2	Psa82:2.t4	word	will	H8199	Psa82:2.4		
+Psa82:2	Psa82:2.t5	word	you	H8199	Psa82:2.4		
+Psa82:2	Psa82:2.t6	word	judge	H8199	Psa82:2.4		
+Psa82:2	Psa82:2.t7	word	unjustly	H5766	Psa82:2.6		
+Psa82:2	Psa82:2.t8	Footnotes	Or <i>How long will you defend the unjust</i>				
+Psa82:2	Psa82:2.t9	Paragraph Start					
+Psa82:2	Psa82:2.t10	word	and	H6440	Psa82:2.7		
+Psa82:2	Psa82:2.t11	word	show	H6440	Psa82:2.8		
+Psa82:2	Psa82:2.t12	word	partiality	H6440	Psa82:2.8		
+Psa82:2	Psa82:2.t13	word	to	H7563	Psa82:2.9		
+Psa82:2	Psa82:2.t14	word	the	H7563	None		
+Psa82:2	Psa82:2.t15	word	wicked?	H7563	Psa82:2.9		
+Psa82:2	Psa82:2.t16	Paragraph Start					
+Psa82:2	Psa82:2.t17	word	Selah	H5542	Psa82:2.12		
+Psa82:3	Psa82:3.t1	Paragraph Start					
+Psa82:3	Psa82:3.t2	word	Defend	H8199	Psa82:3.1		
+Psa82:3	Psa82:3.t3	word	the	H8199	None		
+Psa82:3	Psa82:3.t4	word	cause	H8199	Psa82:3.1		
+Psa82:3	Psa82:3.t5	word	of	H1800	Psa82:3.3		
+Psa82:3	Psa82:3.t6	word	the	H1800	None		
+Psa82:3	Psa82:3.t7	word	weak	H1800	Psa82:3.3		
+Psa82:3	Psa82:3.t8	word	and	H3490	Psa82:3.4		
+Psa82:3	Psa82:3.t9	word	fatherless;	H3490	Psa82:3.5		
+Psa82:3	Psa82:3.t10	Paragraph Start					
+Psa82:3	Psa82:3.t11	word	uphold	H6663	Psa82:3.9		
+Psa82:3	Psa82:3.t12	word	the	H6663	None		
+Psa82:3	Psa82:3.t13	word	rights	H6663	Psa82:3.9		
+Psa82:3	Psa82:3.t14	word	of	H6041	Psa82:3.6		
+Psa82:3	Psa82:3.t15	word	the	H6041	None		
+Psa82:3	Psa82:3.t16	word	afflicted	H6041	Psa82:3.6		
+Psa82:3	Psa82:3.t17	word	and	H7326	Psa82:3.7		
+Psa82:3	Psa82:3.t18	word	oppressed.	H7326	Psa82:3.8		
+Psa82:4	Psa82:4.t1	Paragraph Start					
+Psa82:4	Psa82:4.t2	word	Rescue	H6403	Psa82:4.1		
+Psa82:4	Psa82:4.t3	word	the	H1800	None		
+Psa82:4	Psa82:4.t4	word	weak	H1800	Psa82:4.3		
+Psa82:4	Psa82:4.t5	word	and	H34	Psa82:4.4		
+Psa82:4	Psa82:4.t6	word	needy;	H34	Psa82:4.5		
+Psa82:4	Psa82:4.t7	Paragraph Start					
+Psa82:4	Psa82:4.t8	word	save	H5337	Psa82:4.9		
+Psa82:4	Psa82:4.t9	word	them	H5337	Psa82:4.9		
+Psa82:4	Psa82:4.t10	word	from	H3027	Psa82:4.6		
+Psa82:4	Psa82:4.t11	word	the	H3027	None		
+Psa82:4	Psa82:4.t12	word	hand	H3027	Psa82:4.7		
+Psa82:4	Psa82:4.t13	word	of	H7563	Psa82:4.8		
+Psa82:4	Psa82:4.t14	word	the	H7563	None		
+Psa82:4	Psa82:4.t15	word	wicked.	H7563	Psa82:4.8		
+Psa82:5	Psa82:5.t1	Paragraph Start					
+Psa82:5	Psa82:5.t2	word	They	H3808	Psa82:5.1		
+Psa82:5	Psa82:5.t3	word	do	H3808	Psa82:5.1		
+Psa82:5	Psa82:5.t4	word	not	H3808	Psa82:5.1		
+Psa82:5	Psa82:5.t5	word	know	H3045	Psa82:5.2		
+Psa82:5	Psa82:5.t6	word	or	H995	Psa82:5.4		
+Psa82:5	Psa82:5.t7	word	understand;	H995	Psa82:5.6		
+Psa82:5	Psa82:5.t8	Paragraph Start					
+Psa82:5	Psa82:5.t9	word	they	H1980	Psa82:5.9		
+Psa82:5	Psa82:5.t10	word	wander	H1980	Psa82:5.9		
+Psa82:5	Psa82:5.t11	word	in	H2825	Psa82:5.7		
+Psa82:5	Psa82:5.t12	word	the	H2825	None		
+Psa82:5	Psa82:5.t13	word	darkness;	H2825	Psa82:5.8		
+Psa82:5	Psa82:5.t14	Paragraph Start					
+Psa82:5	Psa82:5.t15	word	all	H3605	Psa82:5.11		
+Psa82:5	Psa82:5.t16	word	the	H4144	None		
+Psa82:5	Psa82:5.t17	word	foundations	H4144	Psa82:5.13		
+Psa82:5	Psa82:5.t18	word	of	H776	Psa82:5.14		
+Psa82:5	Psa82:5.t19	word	the	H776	None		
+Psa82:5	Psa82:5.t20	word	earth	H776	Psa82:5.14		
+Psa82:5	Psa82:5.t21	word	are	H4131	Psa82:5.10		
+Psa82:5	Psa82:5.t22	word	shaken.	H4131	Psa82:5.10		
+Psa82:6	Psa82:6.t1	Paragraph Start					
+Psa82:6	Psa82:6.t2	word	I	H589	Psa82:6.1		
+Psa82:6	Psa82:6.t3	word	have	H559	Psa82:6.3		
+Psa82:6	Psa82:6.t4	word	said,	H559	Psa82:6.3		
+Psa82:6	Psa82:6.t5	word	‘You	H859	Psa82:6.5		
+Psa82:6	Psa82:6.t6	word	are	H430	Psa82:6.4		
+Psa82:6	Psa82:6.t7	word	gods;	H430	Psa82:6.4		
+Psa82:6	Psa82:6.t8	Paragraph Start					
+Psa82:6	Psa82:6.t9	word	you	H3605	Psa82:6.10		
+Psa82:6	Psa82:6.t10	word	are	H3605	Psa82:6.9		
+Psa82:6	Psa82:6.t11	word	all	H3605	Psa82:6.9		
+Psa82:6	Psa82:6.t12	word	sons	H1121	Psa82:6.7		
+Psa82:6	Psa82:6.t13	word	of	H5945	Psa82:6.8		
+Psa82:6	Psa82:6.t14	word	the	H5945	None		
+Psa82:6	Psa82:6.t15	word	Most	H5945	Psa82:6.8		
+Psa82:6	Psa82:6.t16	word	High.’	H5945	Psa82:6.8		
+Psa82:6	Psa82:6.t17	Footnotes	Cited in John 10:34				
+Psa82:7	Psa82:7.t1	Paragraph Start					
+Psa82:7	Psa82:7.t2	word	But	H403	Psa82:7.1		
+Psa82:7	Psa82:7.t3	word	like	H120	Psa82:7.2		
+Psa82:7	Psa82:7.t4	word	mortals	H120	Psa82:7.3		
+Psa82:7	Psa82:7.t5	word	you	H4191	Psa82:7.4		
+Psa82:7	Psa82:7.t6	word	will	H4191	Psa82:7.4		
+Psa82:7	Psa82:7.t7	word	die,	H4191	Psa82:7.4		
+Psa82:7	Psa82:7.t8	Paragraph Start					
+Psa82:7	Psa82:7.t9	word	and	H259	Psa82:7.6		
+Psa82:7	Psa82:7.t10	word	like	H259	Psa82:7.7		
+Psa82:7	Psa82:7.t11	word	rulers	H8269	Psa82:7.10		
+Psa82:7	Psa82:7.t12	word	you	H5307	Psa82:7.11		
+Psa82:7	Psa82:7.t13	word	will	H5307	Psa82:7.11		
+Psa82:7	Psa82:7.t14	word	fall.”	H5307	Psa82:7.11		
+Psa82:8	Psa82:8.t1	Paragraph Start					
+Psa82:8	Psa82:8.t2	word	Arise,	H6965	Psa82:8.1		
+Psa82:8	Psa82:8.t3	word	O	H430	Psa82:8.3		
+Psa82:8	Psa82:8.t4	word	God,	H430	Psa82:8.3		
+Psa82:8	Psa82:8.t5	word	judge	H8199	Psa82:8.4		
+Psa82:8	Psa82:8.t6	word	the	H776	Psa82:8.6		
+Psa82:8	Psa82:8.t7	word	earth,	H776	Psa82:8.7		
+Psa82:8	Psa82:8.t8	Paragraph Start					
+Psa82:8	Psa82:8.t9	word	for	H3588	Psa82:8.8		
+Psa82:8	Psa82:8.t10	word	all	H3605	Psa82:8.13		
+Psa82:8	Psa82:8.t11	word	the	H1471	Psa82:8.15		
+Psa82:8	Psa82:8.t12	word	nations	H1471	Psa82:8.16		
+Psa82:8	Psa82:8.t13	word	are	H859	Psa82:8.10		
+Psa82:8	Psa82:8.t14	word	Your	H859	Psa82:8.10		
+Psa82:8	Psa82:8.t15	word	inheritance.	H5157	Psa82:8.11		

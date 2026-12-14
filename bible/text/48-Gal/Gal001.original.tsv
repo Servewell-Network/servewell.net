@@ -1,0 +1,366 @@
+verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	punctuation	language	source	root_gloss	root_translit	root_script	substitution	sense	meaning_variants
+Gal1:1	1	Gal1:1.01		Παῦλος	Paulos	PAUL	G3972G	1	N-NSM-P		Greek	Virtually all manuscripts						
+Gal1:1	1	Gal1:1.02		ἀπόστολος	apostolos	AN APOSTLE	G0652	2	N-NSM		Greek	Virtually all manuscripts						
+Gal1:1	1	Gal1:1.03		οὐκ	ouk	NOT	G3756	3	PRT-N		Greek	Virtually all manuscripts						
+Gal1:1	1	Gal1:1.04		ἀπ᾽	ap᾽	FROM	G0575	4	PREP		Greek	Virtually all manuscripts						
+Gal1:1	1	Gal1:1.05		ἀνθρώπων	anthrōpōn	MEN	G0444	5	N-GPM		Greek	Virtually all manuscripts						
+Gal1:1	1	Gal1:1.06		οὐδὲ	oude	NOR	G3761	6	CONJ-N		Greek	Virtually all manuscripts						
+Gal1:1	1	Gal1:1.07		δι᾽	di᾽	THROUGH	G1223	7	PREP		Greek	Virtually all manuscripts						
+Gal1:1	1	Gal1:1.08		ἀνθρώπου	anthrōpou	MAN	G0444	8	N-GSM		Greek	Virtually all manuscripts						
+Gal1:1	1	Gal1:1.09		ἀλλὰ	alla	BUT	G0235	9	CONJ		Greek	Virtually all manuscripts						
+Gal1:1	1	Gal1:1.10		διὰ	dia	THROUGH	G1223	10	PREP		Greek	Virtually all manuscripts						
+Gal1:1	1	Gal1:1.11		Ἰησοῦ	Iēsou	JESUS	G2424G	11	N-GSM-P		Greek	Virtually all manuscripts						
+Gal1:1	1	Gal1:1.12		Χριστοῦ	Christou	CHRIST	G5547	12	N-GSM-T		Greek	Virtually all manuscripts						
+Gal1:1	1	Gal1:1.13		καὶ	kai	AND	G2532	13	CONJ		Greek	Virtually all manuscripts						
+Gal1:1	1	Gal1:1.14		θεοῦ	theou	GOD	G2316	14	N-GSM-T		Greek	Virtually all manuscripts						
+Gal1:1	1	Gal1:1.15		πατρὸς	patros	[THE] FATHER	G3962	15	N-GSM-T		Greek	Virtually all manuscripts						
+Gal1:1	1	Gal1:1.16		τοῦ	tou	THE [ONE WHO]	G3588	16	T-GSM		Greek	Virtually all manuscripts						
+Gal1:1	1	Gal1:1.17		ἐγείραντος	egeirantos	HAVING RAISED	G1453	17	V-AAP-GSM		Greek	Virtually all manuscripts						
+Gal1:1	1	Gal1:1.18		αὐτὸν	auton	HIM	G0846	18	P-ASM		Greek	Virtually all manuscripts						
+Gal1:1	1	Gal1:1.19		ἐκ	ek	OUT FROM	G1537	19	PREP		Greek	Virtually all manuscripts						
+Gal1:1	1	Gal1:1.20		νεκρῶν	nekrōn	[THE] DEAD —	G3498	20	A-GPM		Greek	Virtually all manuscripts						
+Gal1:2	2	Gal1:2.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Gal1:2	2	Gal1:2.02		οἱ	hoi	THE	G3588	2	T-NPM		Greek	Virtually all manuscripts						
+Gal1:2	2	Gal1:2.03		σὺν	sun	WITH	G4862	3	PREP		Greek	Virtually all manuscripts						
+Gal1:2	2	Gal1:2.04		ἐμοὶ	emoi	ME MYSELF	G1473	4	P-1DS		Greek	Virtually all manuscripts						
+Gal1:2	2	Gal1:2.05		πάντες	pantes	ALL	G3956	5	A-NPM		Greek	Virtually all manuscripts						
+Gal1:2	2	Gal1:2.06		ἀδελφοὶ	adelphoi	BROTHERS	G0080	6	N-NPM		Greek	Virtually all manuscripts						
+Gal1:2	2	Gal1:2.07		ταῖς	tais	TO THE	G3588	7	T-DPF		Greek	Virtually all manuscripts						
+Gal1:2	2	Gal1:2.08		ἐκκλησίαις	ekklēsiais	CHURCHES	G1577	8	N-DPF		Greek	Virtually all manuscripts						
+Gal1:2	2	Gal1:2.09		τῆς	tēs	<THE>	G3588	9	T-GSF		Greek	Virtually all manuscripts						
+Gal1:2	2	Gal1:2.10		Γαλατίας·	Galatias	OF GALATIA:	G1053	10	N-GSF-L		Greek	Virtually all manuscripts						
+Gal1:3	3	Gal1:3.01		χάρις	charis	GRACE	G5485	1	N-NSF		Greek	Virtually all manuscripts						
+Gal1:3	3	Gal1:3.02		ὑμῖν	humin	TO YOU	G4771	2	P-2DP		Greek	Virtually all manuscripts						
+Gal1:3	3	Gal1:3.03		καὶ	kai	AND	G2532	3	CONJ		Greek	Virtually all manuscripts						
+Gal1:3	3	Gal1:3.04		εἰρήνη	eirēnē	PEACE	G1515	4	N-NSF		Greek	Virtually all manuscripts						
+Gal1:3	3	Gal1:3.05		ἀπὸ	apo	FROM	G0575	5	PREP		Greek	Virtually all manuscripts						
+Gal1:3	3	Gal1:3.06		θεοῦ	theou	GOD	G2316	6	N-GSM-T		Greek	Virtually all manuscripts						
+Gal1:3	3	Gal1:3.07		πατρὸς	patros	FATHER	G3962	7	N-GSM-T		Greek	Virtually all manuscripts						
+Gal1:3	3	Gal1:3.08		ἡμῶν	hēmōn	OF US	G3165	8	P-1GP		Greek	Virtually all manuscripts						
+Gal1:3	3	Gal1:3.09		καὶ	kai	AND	G2532	9	CONJ		Greek	Virtually all manuscripts						
+Gal1:3	3	Gal1:3.10		κυρίου	kuriou	OF [THE] LORD	G2962G	10	N-GSM-T		Greek	Virtually all manuscripts						
+Gal1:3	3	Gal1:3.11		Ἰησοῦ	Iēsou	JESUS	G2424G	11	N-GSM-P		Greek	Virtually all manuscripts						
+Gal1:3	3	Gal1:3.12		Χριστοῦ,	Christou	CHRIST,	G5547	12	N-GSM-T		Greek	Virtually all manuscripts						
+Gal1:4	4	Gal1:4.01		τοῦ	tou	THE [ONE WHO]	G3588	1	T-GSM		Greek	Virtually all manuscripts						
+Gal1:4	4	Gal1:4.02		δόντος	dontos	HAVING GIVEN	G1325	2	V-2AAP-GSM		Greek	Virtually all manuscripts						
+Gal1:4	4	Gal1:4.03		ἑαυτὸν	he'auton	HIMSELF	G1438	3	F-3ASM		Greek	Virtually all manuscripts						
+Gal1:4	4	Gal1:4.04		ὑπὲρ	huper	FOR	G5228	4	PREP		Greek	Early and common manuscripts, not outlier						
+Gal1:4	4	Gal1:4.05		τῶν	tōn	THE	G3588	5	T-GPF		Greek	Virtually all manuscripts						
+Gal1:4	4	Gal1:4.06		ἁμαρτιῶν	hamartiōn	SINS	G0266	6	N-GPF		Greek	Virtually all manuscripts						
+Gal1:4	4	Gal1:4.07		ἡμῶν,	hēmōn	OF US,	G3165	7	P-1GP		Greek	Virtually all manuscripts						
+Gal1:4	4	Gal1:4.08		ὅπως	hopōs	SO THAT	G3704	8	CONJ		Greek	Virtually all manuscripts						
+Gal1:4	4	Gal1:4.09		ἐξέληται	exelētai	HE MAY DELIVER	G1807	9	V-2AMS-3S		Greek	Virtually all manuscripts						
+Gal1:4	4	Gal1:4.10		ἡμᾶς	hēmas	US	G3165	10	P-1AP		Greek	Virtually all manuscripts						
+Gal1:4	4	Gal1:4.11		ἐκ	ek	OUT OF	G1537	11	PREP		Greek	Virtually all manuscripts						
+Gal1:4	4	Gal1:4.12		τοῦ	tou	THE	G3588	12	T-GSM		Greek	Virtually all manuscripts						
+Gal1:4	4	Gal1:4.13		αἰῶνος	aiōnos	AGE	G0165G	13	N-GSM		Greek	Virtually all manuscripts						
+Gal1:4	4	Gal1:4.14		τοῦ	tou	OF WHICH	G3588	14	T-GSM		Greek	Virtually all manuscripts						
+Gal1:4	4	Gal1:4.15		ἐνεστῶτος	enestōtos	HAVING COME PRESENTLY	G1764	15	V-RAP-GSM		Greek	Virtually all manuscripts						
+Gal1:4	4	Gal1:4.16		πονηροῦ	ponērou	EVIL	G4190	16	A-GSM		Greek	Virtually all manuscripts						
+Gal1:4	4	Gal1:4.17		κατὰ	kata	ACCORDING TO	G2596	17	PREP		Greek	Virtually all manuscripts						
+Gal1:4	4	Gal1:4.18		τὸ	to	THE	G3588	18	T-ASN		Greek	Virtually all manuscripts						
+Gal1:4	4	Gal1:4.19		θέλημα	thelēma	WILL	G2307	19	N-ASN		Greek	Virtually all manuscripts						
+Gal1:4	4	Gal1:4.20		τοῦ	tou	OF THE	G3588	20	T-GSM		Greek	Virtually all manuscripts						
+Gal1:4	4	Gal1:4.21		θεοῦ	theou	GOD	G2316	21	N-GSM-T		Greek	Virtually all manuscripts						
+Gal1:4	4	Gal1:4.22		καὶ	kai	AND	G2532	22	CONJ		Greek	Virtually all manuscripts						
+Gal1:4	4	Gal1:4.23		πατρὸς	patros	FATHER	G3962	23	N-GSM-T		Greek	Virtually all manuscripts						
+Gal1:4	4	Gal1:4.24		ἡμῶν,	hēmōn	OF US,	G3165	24	P-1GP		Greek	Virtually all manuscripts						
+Gal1:5	5	Gal1:5.01		ᾧ	hō	TO WHOM [BE]	G3739	1	R-DSM		Greek	Virtually all manuscripts						
+Gal1:5	5	Gal1:5.02		ἡ	hē	THE	G3588	2	T-NSF		Greek	Virtually all manuscripts						
+Gal1:5	5	Gal1:5.03		δόξα	doxa	GLORY	G1391	3	N-NSF		Greek	Virtually all manuscripts						
+Gal1:5	5	Gal1:5.04		εἰς	eis	TO	G1519	4	PREP		Greek	Virtually all manuscripts						
+Gal1:5	5	Gal1:5.05		τοὺς	tous	THE	G3588	5	T-APM		Greek	Virtually all manuscripts						
+Gal1:5	5	Gal1:5.06		αἰῶνας	aiōnas	AGES	G0165H	6	N-APM		Greek	Virtually all manuscripts						
+Gal1:5	5	Gal1:5.07		τῶν	tōn	OF THE	G3588	7	T-GPM		Greek	Virtually all manuscripts						
+Gal1:5	5	Gal1:5.08		αἰώνων,	aiōnōn	AGES,	G0165H	8	N-GPM		Greek	Virtually all manuscripts						
+Gal1:5	5	Gal1:5.09		ἀμήν.¶	amēn	AMEN.	G0281	9	INJ-HEB		Greek	Virtually all manuscripts						
+Gal1:6	6	Gal1:6.01		Θαυμάζω	Thaumazō	I AM ASTONISHED	G2296	1	V-PAI-1S		Greek	Virtually all manuscripts						
+Gal1:6	6	Gal1:6.02		ὅτι	hoti	THAT	G3754G	2	CONJ		Greek	Virtually all manuscripts						
+Gal1:6	6	Gal1:6.03		οὕτως	houtōs	SO	G3779	3	ADV		Greek	Virtually all manuscripts						
+Gal1:6	6	Gal1:6.04		ταχέως	tacheōs	SOON	G5030	4	ADV		Greek	Virtually all manuscripts						
+Gal1:6	6	Gal1:6.05		μετατίθεσθε	metatithesthe	YOU ARE DESERTING	G3346	5	V-PEI-2P		Greek	Virtually all manuscripts						
+Gal1:6	6	Gal1:6.06		ἀπὸ	apo	FROM	G0575	6	PREP		Greek	Virtually all manuscripts						
+Gal1:6	6	Gal1:6.07		τοῦ	tou	THE [ONE WHO]	G3588	7	T-GSM		Greek	Virtually all manuscripts						
+Gal1:6	6	Gal1:6.08		καλέσαντος	kalesantos	HAVING CALLED	G2564G	8	V-AAP-GSM		Greek	Virtually all manuscripts						
+Gal1:6	6	Gal1:6.09		ὑμᾶς	humas	YOU	G4771	9	P-2AP		Greek	Virtually all manuscripts						
+Gal1:6	6	Gal1:6.10		ἐν	en	IN	G1722	10	PREP		Greek	Virtually all manuscripts						
+Gal1:6	6	Gal1:6.11		χάριτι	chariti	[THE] GRACE	G5485	11	N-DSF		Greek	Virtually all manuscripts						
+Gal1:6	6	Gal1:6.12		Χριστοῦ	Christou	OF CHRIST	G5547	12	N-GSM-T		Greek	Virtually all manuscripts						
+Gal1:6	6	Gal1:6.13		εἰς	eis	TO	G1519	13	PREP		Greek	Virtually all manuscripts						
+Gal1:6	6	Gal1:6.14		ἕτερον	heteron	A DIFFERENT	G2087	14	A-ASN		Greek	Virtually all manuscripts						
+Gal1:6	6	Gal1:6.15		εὐαγγέλιον	euangelion	GOSPEL	G2098	15	N-ASN		Greek	Virtually all manuscripts						
+Gal1:7	7	Gal1:7.01		ὃ	ho	WHICH	G3739	1	R-NSN		Greek	Virtually all manuscripts						
+Gal1:7	7	Gal1:7.02		οὐκ	ouk	NOT	G3756	2	PRT-N		Greek	Virtually all manuscripts						
+Gal1:7	7	Gal1:7.03		ἔστιν	estin	IS	G1510	3	V-PAI-3S		Greek	Virtually all manuscripts						
+Gal1:7	7	Gal1:7.04		ἄλλο,	allo	ANOTHER,	G0243	4	A-NSN		Greek	Virtually all manuscripts						
+Gal1:7	7	Gal1:7.05		εἰ	ei	ONLY	G1487H	5	COND		Greek	Virtually all manuscripts						
+Gal1:7	7	Gal1:7.06		μή	mē	EXCEPT	G3361	6	PRT-N		Greek	Virtually all manuscripts						
+Gal1:7	7	Gal1:7.07		τινές	tines	SOME	G5100	7	X-NPM		Greek	Virtually all manuscripts						
+Gal1:7	7	Gal1:7.08		εἰσιν	eisin	THERE ARE	G1510	8	V-PAI-3P		Greek	Virtually all manuscripts						
+Gal1:7	7	Gal1:7.09		οἱ	hoi	WHO	G3588	9	T-NPM		Greek	Virtually all manuscripts						
+Gal1:7	7	Gal1:7.10		ταράσσοντες	tarassontes	ARE TROUBLING	G5015	10	V-PAP-NPM		Greek	Virtually all manuscripts						
+Gal1:7	7	Gal1:7.11		ὑμᾶς	humas	YOU	G4771	11	P-2AP		Greek	Virtually all manuscripts						
+Gal1:7	7	Gal1:7.12		καὶ	kai	AND	G2532	12	CONJ		Greek	Virtually all manuscripts						
+Gal1:7	7	Gal1:7.13		θέλοντες	thelontes	ARE DESIRING	G2309	13	V-PAP-NPM		Greek	Virtually all manuscripts						
+Gal1:7	7	Gal1:7.14		μεταστρέψαι	metastrepsai	TO PERVERT	G3344	14	V-AAN		Greek	Virtually all manuscripts						
+Gal1:7	7	Gal1:7.15		τὸ	to	THE	G3588	15	T-ASN		Greek	Virtually all manuscripts						
+Gal1:7	7	Gal1:7.16		εὐαγγέλιον	euangelion	GOSPEL	G2098	16	N-ASN		Greek	Virtually all manuscripts						
+Gal1:7	7	Gal1:7.17		τοῦ	tou	<THE>	G3588	17	T-GSM		Greek	Virtually all manuscripts						
+Gal1:7	7	Gal1:7.18		Χριστοῦ.	Christou	OF CHRIST.	G5547	18	N-GSM-T		Greek	Virtually all manuscripts						
+Gal1:8	8	Gal1:8.01		ἀλλὰ	alla	BUT	G0235	1	CONJ		Greek	Virtually all manuscripts						
+Gal1:8	8	Gal1:8.02		καὶ	kai	EVEN	G2532	2	CONJ		Greek	Virtually all manuscripts						
+Gal1:8	8	Gal1:8.03		ἐὰν	ean	IF	G1437	3	COND		Greek	Virtually all manuscripts						
+Gal1:8	8	Gal1:8.04		ἡμεῖς	hēmeis	WE OURSELVES	G3165	4	P-1NP		Greek	Virtually all manuscripts						
+Gal1:8	8	Gal1:8.05		ἢ	ē	OR	G2228	5	CONJ		Greek	Virtually all manuscripts						
+Gal1:8	8	Gal1:8.06		ἄγγελος	angelos	AN ANGEL	G0032G	6	N-NSM		Greek	Virtually all manuscripts						
+Gal1:8	8	Gal1:8.07		ἐξ	ex	OUT OF	G1537	7	PREP		Greek	Virtually all manuscripts						
+Gal1:8	8	Gal1:8.08		οὐρανοῦ	ouranou	HEAVEN	G3772	8	N-GSM		Greek	Virtually all manuscripts						
+Gal1:8	8	Gal1:8.09		εὐαγγελίζηται	euangelizētai	SHALL EVANGELISE	G2097	9	V-PMS-3S		Greek	Early and common manuscripts, not outlier						
+Gal1:8	8	Gal1:8.10		ὑμῖν	humin	TO YOU	G4771	10	P-2DP		Greek	Virtually all manuscripts						
+Gal1:8	8	Gal1:8.11		παρ᾽	par᾽	CONTRARY TO	G3844	11	PREP		Greek	Virtually all manuscripts						
+Gal1:8	8	Gal1:8.12		ὃ	ho	WHAT	G3739	12	R-ASN		Greek	Virtually all manuscripts						
+Gal1:8	8	Gal1:8.13		εὐηγγελισάμεθα	euēngelisametha	WE EVANGELISED	G2097	13	V-AMI-1P		Greek	Virtually all manuscripts						
+Gal1:8	8	Gal1:8.14		ὑμῖν,	humin	TO YOU,	G4771	14	P-2DP		Greek	Virtually all manuscripts						
+Gal1:8	8	Gal1:8.15		ἀνάθεμα	anathema	ACCURSED	G0331	15	N-NSN		Greek	Virtually all manuscripts						
+Gal1:8	8	Gal1:8.16		ἔστω.	estō	HE SHOULD BE.	G1510	16	V-PAM-3S		Greek	Virtually all manuscripts						
+Gal1:9	9	Gal1:9.01		ὡς	hōs	AS	G5613	1	PRT		Greek	Virtually all manuscripts						
+Gal1:9	9	Gal1:9.02		προειρήκαμεν,	proeirēkamen	WE HAVE SAID BEFORE,	G4280	2	V-RAI-1P		Greek	Virtually all manuscripts						
+Gal1:9	9	Gal1:9.03		καὶ	kai	EVEN	G2532	3	CONJ		Greek	Virtually all manuscripts						
+Gal1:9	9	Gal1:9.04		ἄρτι	arti	NOW	G0737	4	ADV		Greek	Virtually all manuscripts						
+Gal1:9	9	Gal1:9.05		πάλιν	palin	AGAIN	G3825	5	ADV		Greek	Virtually all manuscripts						
+Gal1:9	9	Gal1:9.06		λέγω,	legō	I SAY,	G3004G	6	V-PAI-1S		Greek	Virtually all manuscripts						
+Gal1:9	9	Gal1:9.07		εἴ	ei	IF	G1487G	7	COND		Greek	Virtually all manuscripts						
+Gal1:9	9	Gal1:9.08		τις	tis	ANYONE	G5100	8	X-NSM		Greek	Virtually all manuscripts						
+Gal1:9	9	Gal1:9.09		ὑμᾶς	humas	[TO] YOU	G4771	9	P-2AP		Greek	Virtually all manuscripts						
+Gal1:9	9	Gal1:9.10		εὐαγγελίζεται	euangelizetai	IS EVANGELISING	G2097	10	V-PEI-3S		Greek	Virtually all manuscripts						
+Gal1:9	9	Gal1:9.11		παρ᾽	par᾽	CONTRARY TO	G3844	11	PREP		Greek	Virtually all manuscripts						
+Gal1:9	9	Gal1:9.12		ὃ	ho	WHAT	G3739	12	R-ASN		Greek	Virtually all manuscripts						
+Gal1:9	9	Gal1:9.13		παρελάβετε,	parelabete	YOU RECEIVED,	G3880	13	V-2AAI-2P		Greek	Virtually all manuscripts						
+Gal1:9	9	Gal1:9.14		ἀνάθεμα	anathema	ACCURSED	G0331	14	N-NSN		Greek	Virtually all manuscripts						
+Gal1:9	9	Gal1:9.15		ἔστω.	estō	HE SHOULD BE.	G1510	15	V-PAM-3S		Greek	Virtually all manuscripts						
+Gal1:10	10	Gal1:10.01		ἄρτι	arti	PRESENTLY	G0737	1	ADV		Greek	Virtually all manuscripts						
+Gal1:10	10	Gal1:10.02		γὰρ	gar	FOR	G1063	2	CONJ		Greek	Virtually all manuscripts						
+Gal1:10	10	Gal1:10.03		ἀνθρώπους	anthrōpous	OF MEN	G0444	3	N-APM		Greek	Virtually all manuscripts						
+Gal1:10	10	Gal1:10.04		πείθω	peithō	DO I SEEK APPROVAL	G3982	4	V-PAI-1S		Greek	Virtually all manuscripts						
+Gal1:10	10	Gal1:10.05		ἢ	ē	OR	G2228	5	CONJ		Greek	Virtually all manuscripts						
+Gal1:10	10	Gal1:10.06		τὸν	ton	<THE>	G3588	6	T-ASM		Greek	Virtually all manuscripts						
+Gal1:10	10	Gal1:10.07		θεόν;	theon	GOD?	G2316	7	N-ASM-T		Greek	Virtually all manuscripts						
+Gal1:10	10	Gal1:10.08		ἢ	ē	OR	G2228	8	CONJ		Greek	Virtually all manuscripts						
+Gal1:10	10	Gal1:10.09		ζητῶ	zētō	DO I SEEK	G2212	9	V-PAI-1S		Greek	Virtually all manuscripts						
+Gal1:10	10	Gal1:10.10		ἀνθρώποις	anthrōpois	MEN	G0444	10	N-DPM		Greek	Virtually all manuscripts						
+Gal1:10	10	Gal1:10.11		ἀρέσκειν;	areskein	TO PLEASE?	G0700	11	V-PAN		Greek	Virtually all manuscripts						
+Gal1:10	10	Gal1:10.12		εἰ	ei	IF	G1487G	12	COND		Greek	Virtually all manuscripts						
+Gal1:10	10	Gal1:10.13		γὰρ	gar	FOR	G1063	13	CONJ		Greek	Common manuscripts, not early or outlier						
+Gal1:10	10	Gal1:10.14		ἔτι	eti	YET	G2089	14	ADV		Greek	Virtually all manuscripts						
+Gal1:10	10	Gal1:10.15		ἀνθρώποις	anthrōpois	MEN	G0444	15	N-DPM		Greek	Virtually all manuscripts						
+Gal1:10	10	Gal1:10.16		ἤρεσκον,	ēreskon	I WERE PLEASING,	G0700	16	V-IAI-1S		Greek	Virtually all manuscripts						
+Gal1:10	10	Gal1:10.17		Χριστοῦ	Christou	OF CHRIST	G5547	17	N-GSM-T		Greek	Virtually all manuscripts						
+Gal1:10	10	Gal1:10.18		δοῦλος	doulos	A SERVANT	G1401	18	N-NSM		Greek	Virtually all manuscripts						
+Gal1:10	10	Gal1:10.19		οὐκ	ouk	NOT	G3756	19	PRT-N		Greek	Virtually all manuscripts						
+Gal1:10	10	Gal1:10.20		ἂν	an	THEN WOULD	G0302	20	PRT		Greek	Virtually all manuscripts						
+Gal1:10	10	Gal1:10.21		ἤμην.¶	ēmēn	I WAS BEING.	G1510	21	V-IMI-1S		Greek	Virtually all manuscripts						
+Gal1:11	11	Gal1:11.01		Γνωρίζω	Gnōrizō	I MAKE KNOWN	G1107	1	V-PAI-1S		Greek	Virtually all manuscripts						
+Gal1:11	11	Gal1:11.02		γὰρ	gar	FOR	G1063	2	CONJ		Greek	Early manuscripts, not common or outlier						
+Gal1:11	11	Gal1:11.03		ὑμῖν,	humin	TO YOU,	G4771	3	P-2DP		Greek	Virtually all manuscripts						
+Gal1:11	11	Gal1:11.04		ἀδελφοί,	adelphoi	BROTHERS,	G0080	4	N-VPM		Greek	Virtually all manuscripts						
+Gal1:11	11	Gal1:11.05		τὸ	to	THE	G3588	5	T-ASN		Greek	Virtually all manuscripts						
+Gal1:11	11	Gal1:11.06		εὐαγγέλιον	euangelion	GOSPEL	G2098	6	N-ASN		Greek	Virtually all manuscripts						
+Gal1:11	11	Gal1:11.07		τὸ	to	WHICH	G3588	7	T-ASN		Greek	Virtually all manuscripts						
+Gal1:11	11	Gal1:11.08		εὐαγγελισθὲν	euangelisthen	HAVING BEEN EVANGELISED	G2097	8	V-APP-ASN		Greek	Virtually all manuscripts						
+Gal1:11	11	Gal1:11.09		ὑπ᾽	hup᾽	BY	G5259G	9	PREP		Greek	Virtually all manuscripts						
+Gal1:11	11	Gal1:11.10		ἐμοῦ	emou	ME	G1473	10	S-1SGSN		Greek	Virtually all manuscripts						
+Gal1:11	11	Gal1:11.11		ὅτι	hoti	THAT	G3754G	11	CONJ		Greek	Virtually all manuscripts						
+Gal1:11	11	Gal1:11.12		οὐκ	ouk	NOT	G3756	12	PRT-N		Greek	Virtually all manuscripts						
+Gal1:11	11	Gal1:11.13		ἔστιν	estin	IT IS	G1510	13	V-PAI-3S		Greek	Virtually all manuscripts						
+Gal1:11	11	Gal1:11.14		κατὰ	kata	ACCORDING TO	G2596	14	PREP		Greek	Virtually all manuscripts						
+Gal1:11	11	Gal1:11.15		ἄνθρωπον·	anthrōpon	MAN;	G0444	15	N-ASM		Greek	Virtually all manuscripts						
+Gal1:12	12	Gal1:12.01		οὐδὲ	oude	NEITHER	G3761	1	CONJ-N		Greek	Virtually all manuscripts						
+Gal1:12	12	Gal1:12.02		γὰρ	gar	FOR	G1063	2	CONJ		Greek	Virtually all manuscripts						
+Gal1:12	12	Gal1:12.03		ἐγὼ	egō	I MYSELF	G1473	3	P-1NS		Greek	Virtually all manuscripts						
+Gal1:12	12	Gal1:12.04		παρὰ	para	FROM	G3844	4	PREP		Greek	Virtually all manuscripts						
+Gal1:12	12	Gal1:12.05		ἀνθρώπου	anthrōpou	MAN	G0444	5	N-GSM		Greek	Virtually all manuscripts						
+Gal1:12	12	Gal1:12.06		παρέλαβον	parelabon	RECEIVED	G3880	6	V-2AAI-1S		Greek	Virtually all manuscripts						
+Gal1:12	12	Gal1:12.07		αὐτὸ	auto	IT	G0846	7	P-ASN		Greek	Virtually all manuscripts						
+Gal1:12	12	Gal1:12.08		οὔτε	oute	NOR	G3777	8	CONJ-N		Greek	Early and common manuscripts, not outlier						
+Gal1:12	12	Gal1:12.09		ἐδιδάχθην	edidachthēn	WAS I TAUGHT [IT]	G1321	9	V-API-1S		Greek	Virtually all manuscripts						
+Gal1:12	12	Gal1:12.10		ἀλλὰ	alla	BUT	G0235	10	CONJ		Greek	Virtually all manuscripts						
+Gal1:12	12	Gal1:12.11		δι᾽	di᾽	THROUGH	G1223	11	PREP		Greek	Virtually all manuscripts						
+Gal1:12	12	Gal1:12.12		ἀποκαλύψεως	apokalupseōs	A REVELATION	G0602	12	N-GSF		Greek	Virtually all manuscripts						
+Gal1:12	12	Gal1:12.13		Ἰησοῦ	Iēsou	OF JESUS	G2424G	13	N-GSM-P		Greek	Virtually all manuscripts						
+Gal1:12	12	Gal1:12.14		Χριστοῦ.	Christou	CHRIST.	G5547	14	N-GSM-T		Greek	Virtually all manuscripts						
+Gal1:13	13	Gal1:13.01		ἠκούσατε	ēkousate	YOU HAVE HEARD OF	G0191	1	V-AAI-2P		Greek	Virtually all manuscripts						
+Gal1:13	13	Gal1:13.02		γὰρ	gar	FOR	G1063	2	CONJ		Greek	Virtually all manuscripts						
+Gal1:13	13	Gal1:13.03		τὴν	tēn	<THE>	G3588	3	T-ASF		Greek	Virtually all manuscripts						
+Gal1:13	13	Gal1:13.04		ἐμὴν	emēn	MY	G1473	4	S-1SASF		Greek	Virtually all manuscripts	my		ἐμός			
+Gal1:13	13	Gal1:13.05		ἀναστροφήν	anastrophēn	WAY OF LIFE	G0391	5	N-ASF		Greek	Virtually all manuscripts						
+Gal1:13	13	Gal1:13.06		ποτε	pote	FORMER	G4218	6	PRT		Greek	Virtually all manuscripts						
+Gal1:13	13	Gal1:13.07		ἐν	en	IN	G1722	7	PREP		Greek	Virtually all manuscripts						
+Gal1:13	13	Gal1:13.08		τῷ	tō	<THE>	G3588	8	T-DSM		Greek	Virtually all manuscripts						
+Gal1:13	13	Gal1:13.09		Ἰουδαϊσμῷ	Ioudaismō	JUDAISM	G2454	9	N-DSM-T		Greek	Virtually all manuscripts						
+Gal1:13	13	Gal1:13.10		ὅτι	hoti	THAT	G3754G	10	CONJ		Greek	Virtually all manuscripts						
+Gal1:13	13	Gal1:13.11		καθ᾽	kath᾽	BEYOND	G2596	11	PREP		Greek	Virtually all manuscripts						
+Gal1:13	13	Gal1:13.12		ὑπερβολὴν	huperbolēn	EXCEEDING MEASURE	G5236	12	N-ASF		Greek	Virtually all manuscripts						
+Gal1:13	13	Gal1:13.13		ἐδίωκον	ediōkon	I WAS PERSECUTING	G1377	13	V-IAI-1S		Greek	Virtually all manuscripts						
+Gal1:13	13	Gal1:13.14		τὴν	tēn	THE	G3588	14	T-ASF		Greek	Virtually all manuscripts						
+Gal1:13	13	Gal1:13.15		ἐκκλησίαν	ekklēsian	CHURCH	G1577	15	N-ASF		Greek	Virtually all manuscripts						
+Gal1:13	13	Gal1:13.16		τοῦ	tou	<THE>	G3588	16	T-GSM		Greek	Virtually all manuscripts						
+Gal1:13	13	Gal1:13.17		θεοῦ	theou	OF GOD	G2316	17	N-GSM-T		Greek	Virtually all manuscripts						
+Gal1:13	13	Gal1:13.18		καὶ	kai	AND	G2532	18	CONJ		Greek	Virtually all manuscripts						
+Gal1:13	13	Gal1:13.19		ἐπόρθουν	eporthoun	WAS DESTROYING	G4199	19	V-IAI-1S		Greek	Virtually all manuscripts						
+Gal1:13	13	Gal1:13.20		αὐτήν·	autēn	IT;	G0846	20	P-ASF		Greek	Virtually all manuscripts						
+Gal1:14	14	Gal1:14.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Gal1:14	14	Gal1:14.02		προέκοπτον	proekopton	I WAS ADVANCING	G4298	2	V-IAI-1S		Greek	Virtually all manuscripts						
+Gal1:14	14	Gal1:14.03		ἐν	en	IN	G1722	3	PREP		Greek	Virtually all manuscripts						
+Gal1:14	14	Gal1:14.04		τῷ	tō	<THE>	G3588	4	T-DSM		Greek	Virtually all manuscripts						
+Gal1:14	14	Gal1:14.05		Ἰουδαϊσμῷ	Ioudaismō	JUDAISM	G2454	5	N-DSM-T		Greek	Virtually all manuscripts						
+Gal1:14	14	Gal1:14.06		ὑπὲρ	huper	BEYOND	G5228	6	PREP		Greek	Virtually all manuscripts						
+Gal1:14	14	Gal1:14.07		πολλοὺς	pollous	MANY	G4183	7	A-APM		Greek	Virtually all manuscripts						
+Gal1:14	14	Gal1:14.08		συνηλικιώτας	sunēlikiōtas	CONTEMPORARIES	G4915	8	N-APM		Greek	Virtually all manuscripts						
+Gal1:14	14	Gal1:14.09		ἐν	en	IN	G1722	9	PREP		Greek	Virtually all manuscripts						
+Gal1:14	14	Gal1:14.10		τῷ	tō	THE	G3588	10	T-DSN		Greek	Virtually all manuscripts						
+Gal1:14	14	Gal1:14.11		γένει	genei	COUNTRYMEN	G1085G	11	N-DSN		Greek	Virtually all manuscripts						
+Gal1:14	14	Gal1:14.12		μου	mou	OF MINE	G3165	12	P-1GS		Greek	Virtually all manuscripts						
+Gal1:14	14	Gal1:14.13		περισσοτέρως	perissoterōs	MORE ABUNDANTLY	G4056	13	ADV-C		Greek	Virtually all manuscripts						
+Gal1:14	14	Gal1:14.14		ζηλωτὴς	zēlōtēs	ZEALOUS	G2207	14	N-NSM-T		Greek	Virtually all manuscripts						
+Gal1:14	14	Gal1:14.15		ὑπάρχων	huparchōn	BEING	G5225	15	V-PAP-NSM		Greek	Virtually all manuscripts						
+Gal1:14	14	Gal1:14.16		τῶν	tōn	OF THE	G3588	16	T-GPF		Greek	Virtually all manuscripts						
+Gal1:14	14	Gal1:14.17		πατρικῶν	patrikōn	FATHERS	G3967	17	A-GPF		Greek	Virtually all manuscripts						
+Gal1:14	14	Gal1:14.18		μου	mou	OF MINE	G3165	18	P-1GS		Greek	Virtually all manuscripts						
+Gal1:14	14	Gal1:14.19		παραδόσεων.	paradoseōn	TRADITIONS.	G3862	19	N-GPF		Greek	Virtually all manuscripts						
+Gal1:15	15	Gal1:15.01		ὅτε	hote	WHEN	G3753	1	CONJ		Greek	Virtually all manuscripts						
+Gal1:15	15	Gal1:15.02		δὲ	de	HOWEVER	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Gal1:15	15	Gal1:15.03		εὐδόκησεν	eudokēsen	WAS PLEASED	G2106	3	V-AAI-3S		Greek	Virtually all manuscripts						
+Gal1:15	15	Gal1:15.04		ὁ	ho	<THE>	G3588	4	T-NSM		Greek	Virtually all manuscripts						
+Gal1:15	15	Gal1:15.05		θεὸς	theos	GOD	G2316	5	N-NSM-T		Greek	Virtually all manuscripts						
+Gal1:15	15	Gal1:15.06		ὁ	ho	THE [ONE]	G3588	6	T-NSM		Greek	Virtually all manuscripts						
+Gal1:15	15	Gal1:15.07		ἀφορίσας	aphorisas	HAVING SELECTED	G0873	7	V-AAP-NSM		Greek	Virtually all manuscripts						
+Gal1:15	15	Gal1:15.08		με	me	ME	G3165	8	P-1AS		Greek	Virtually all manuscripts						
+Gal1:15	15	Gal1:15.09		ἐκ	ek	FROM	G1537	9	PREP		Greek	Virtually all manuscripts						
+Gal1:15	15	Gal1:15.10		κοιλίας	koilias	[THE] WOMB	G2836	10	N-GSF		Greek	Virtually all manuscripts						
+Gal1:15	15	Gal1:15.11		μητρός	mētros	OF MOTHER	G3384	11	N-GSF		Greek	Virtually all manuscripts						
+Gal1:15	15	Gal1:15.12		μου	mou	OF MINE	G3165	12	P-1GS		Greek	Virtually all manuscripts						
+Gal1:15	15	Gal1:15.13		καὶ	kai	AND	G2532	13	CONJ		Greek	Virtually all manuscripts						
+Gal1:15	15	Gal1:15.14		καλέσας	kalesas	HAVING CALLED [ME]	G2564G	14	V-AAP-NSM		Greek	Virtually all manuscripts						
+Gal1:15	15	Gal1:15.15		διὰ	dia	THROUGH	G1223	15	PREP		Greek	Virtually all manuscripts						
+Gal1:15	15	Gal1:15.16		τῆς	tēs	THE	G3588	16	T-GSF		Greek	Virtually all manuscripts						
+Gal1:15	15	Gal1:15.17		χάριτος	charitos	GRACE	G5485	17	N-GSF		Greek	Virtually all manuscripts						
+Gal1:15	15	Gal1:15.18		αὐτοῦ	autou	OF HIM	G0846	18	P-GSM		Greek	Virtually all manuscripts						
+Gal1:16	16	Gal1:16.01		ἀποκαλύψαι	apokalupsai	TO REVEAL	G0601	1	V-AAN		Greek	Virtually all manuscripts						
+Gal1:16	16	Gal1:16.02		τὸν	ton	THE	G3588	2	T-ASM		Greek	Virtually all manuscripts						
+Gal1:16	16	Gal1:16.03		υἱὸν	huion	SON	G5207	3	N-ASM		Greek	Virtually all manuscripts						
+Gal1:16	16	Gal1:16.04		αὐτοῦ	autou	OF HIM	G0846	4	P-GSM		Greek	Virtually all manuscripts						
+Gal1:16	16	Gal1:16.05		ἐν	en	IN	G1722	5	PREP		Greek	Virtually all manuscripts						
+Gal1:16	16	Gal1:16.06		ἐμοί,	emoi	ME MYSELF,	G1473	6	P-1DS		Greek	Virtually all manuscripts						
+Gal1:16	16	Gal1:16.07		ἵνα	ina	THAT	G2443	7	CONJ		Greek	Virtually all manuscripts						
+Gal1:16	16	Gal1:16.08		εὐαγγελίζωμαι	euangelizōmai	I MAY EVANGELISE	G2097	8	V-PMS-1S		Greek	Virtually all manuscripts						
+Gal1:16	16	Gal1:16.09		αὐτὸν	auton	HIM	G0846	9	P-ASM		Greek	Virtually all manuscripts						
+Gal1:16	16	Gal1:16.10		ἐν	en	AMONG	G1722	10	PREP		Greek	Virtually all manuscripts						
+Gal1:16	16	Gal1:16.11		τοῖς	tois	THE	G3588	11	T-DPN		Greek	Virtually all manuscripts						
+Gal1:16	16	Gal1:16.12		ἔθνεσιν,	ethnesin	GENTILES,	G1484	12	N-DPN		Greek	Virtually all manuscripts						
+Gal1:16	16	Gal1:16.13		εὐθέως	eutheōs	IMMEDIATELY	G2112	13	ADV		Greek	Virtually all manuscripts						
+Gal1:16	16	Gal1:16.14		οὐ	ou	NOT	G3756	14	PRT-N		Greek	Virtually all manuscripts						
+Gal1:16	16	Gal1:16.15		προσανεθέμην	prosanethemēn	I CONSULTED	G4323	15	V-2AMI-1S		Greek	Virtually all manuscripts						
+Gal1:16	16	Gal1:16.16		σαρκὶ	sarki	WITH FLESH	G4561	16	N-DSF		Greek	Virtually all manuscripts						
+Gal1:16	16	Gal1:16.17		καὶ	kai	AND	G2532	17	CONJ		Greek	Virtually all manuscripts						
+Gal1:16	16	Gal1:16.18		αἵματι,	aimati	WITH BLOOD,	G0129G	18	N-DSN		Greek	Virtually all manuscripts						
+Gal1:17	17	Gal1:17.01		οὐδὲ	oude	NOR	G3761	1	CONJ-N		Greek	Virtually all manuscripts						
+Gal1:17	17	Gal1:17.02		ἀνῆλθον	anēlthon	DID I GO UP	G0424	2	V-2AAI-1S		Greek	Virtually all manuscripts						
+Gal1:17	17	Gal1:17.03		εἰς	eis	TO	G1519	3	PREP		Greek	Virtually all manuscripts						
+Gal1:17	17	Gal1:17.04		Ἱεροσόλυμα	Hi'erosoluma	JERUSALEM	G2414	4	N-APN-L		Greek	Virtually all manuscripts						
+Gal1:17	17	Gal1:17.05		πρὸς	pros	TO	G4314	5	PREP		Greek	Virtually all manuscripts						
+Gal1:17	17	Gal1:17.06		τοὺς	tous	THE	G3588	6	T-APM		Greek	Virtually all manuscripts						
+Gal1:17	17	Gal1:17.07		πρὸ	pro	BEFORE	G4253	7	PREP		Greek	Virtually all manuscripts						
+Gal1:17	17	Gal1:17.08		ἐμοῦ	emou	ME	G1473	8	S-1SGSN		Greek	Virtually all manuscripts						
+Gal1:17	17	Gal1:17.09		ἀποστόλους,	apostolous	APOSTLES,	G0652	9	N-APM		Greek	Virtually all manuscripts						
+Gal1:17	17	Gal1:17.10		ἀλλ᾽	all᾽	BUT	G0235	10	CONJ		Greek	Virtually all manuscripts						
+Gal1:17	17	Gal1:17.11		ἀπῆλθον	apēlthon	I WENT AWAY	G0565	11	V-2AAI-1S		Greek	Virtually all manuscripts						
+Gal1:17	17	Gal1:17.12		εἰς	eis	INTO	G1519	12	PREP		Greek	Virtually all manuscripts						
+Gal1:17	17	Gal1:17.13		Ἀραβίαν	Arabian	ARABIA	G0688	13	N-ASF-L		Greek	Virtually all manuscripts						
+Gal1:17	17	Gal1:17.14		καὶ	kai	AND	G2532	14	CONJ		Greek	Virtually all manuscripts						
+Gal1:17	17	Gal1:17.15		πάλιν	palin	AGAIN	G3825	15	ADV		Greek	Virtually all manuscripts						
+Gal1:17	17	Gal1:17.16		ὑπέστρεψα	hupestrepsa	RETURNED	G5290	16	V-AAI-1S		Greek	Virtually all manuscripts						
+Gal1:17	17	Gal1:17.17		εἰς	eis	TO	G1519	17	PREP		Greek	Virtually all manuscripts						
+Gal1:17	17	Gal1:17.18		Δαμασκόν.	Damaskon	DAMASCUS.	G1154	18	N-ASF-L		Greek	Virtually all manuscripts						
+Gal1:18	18	Gal1:18.01		ἔπειτα	epeita	THEN	G1899	1	ADV		Greek	Virtually all manuscripts						
+Gal1:18	18	Gal1:18.02		μετὰ	meta	AFTER	G3326	2	PREP		Greek	Virtually all manuscripts						
+Gal1:18	18	Gal1:18.03		ἔτη	etē	YEARS	G2094	3	N-APN		Greek	Virtually all manuscripts						
+Gal1:18	18	Gal1:18.04		τρία	tria	THREE	G5140	4	A-APN		Greek	Virtually all manuscripts						
+Gal1:18	18	Gal1:18.05		ἀνῆλθον	anēlthon	I WENT UP	G0424	5	V-2AAI-1S		Greek	Virtually all manuscripts						
+Gal1:18	18	Gal1:18.06		εἰς	eis	TO	G1519	6	PREP		Greek	Virtually all manuscripts						
+Gal1:18	18	Gal1:18.07		Ἱεροσόλυμα	Hi'erosoluma	JERUSALEM	G2414	7	N-APN-L		Greek	Virtually all manuscripts						
+Gal1:18	18	Gal1:18.08		ἱστορῆσαι	historēsai	TO MAKE ACQUAINTANCE WITH	G2477	8	V-AAN		Greek	Virtually all manuscripts						
+Gal1:18	18	Gal1:18.09		Κηφᾶν	Kēphan	CEPHAS	G2786	9	N-ASM-P		Greek	Early manuscripts, not common or outlier						
+Gal1:18	18	Gal1:18.10		καὶ	kai	AND	G2532	10	CONJ		Greek	Virtually all manuscripts						
+Gal1:18	18	Gal1:18.11		ἐπέμεινα	epemeina	I REMAINED	G1961	11	V-AAI-1S		Greek	Virtually all manuscripts						
+Gal1:18	18	Gal1:18.12		πρὸς	pros	WITH	G4314	12	PREP		Greek	Virtually all manuscripts						
+Gal1:18	18	Gal1:18.13		αὐτὸν	auton	HIM	G0846	13	P-ASM		Greek	Virtually all manuscripts						
+Gal1:18	18	Gal1:18.14		ἡμέρας	hēmeras	DAYS	G2250	14	N-APF		Greek	Virtually all manuscripts						
+Gal1:18	18	Gal1:18.15		δεκαπέντε·	dekapente	FIFTEEN;	G1178	15	A-NUI		Greek	Virtually all manuscripts						
+Gal1:19	19	Gal1:19.01		ἕτερον	heteron	OTHER	G2087	1	A-ASM		Greek	Virtually all manuscripts						
+Gal1:19	19	Gal1:19.02		δὲ	de	HOWEVER	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Gal1:19	19	Gal1:19.03		τῶν	tōn	OF THE	G3588	3	T-GPM		Greek	Virtually all manuscripts						
+Gal1:19	19	Gal1:19.04		ἀποστόλων	apostolōn	APOSTLES	G0652	4	N-GPM		Greek	Virtually all manuscripts						
+Gal1:19	19	Gal1:19.05		οὐκ	ouk	NONE	G3756	5	PRT-N		Greek	Virtually all manuscripts						
+Gal1:19	19	Gal1:19.06		εἶδον,	eidon	I SAW,	G1492H	6	V-2AAI-1S		Greek	Virtually all manuscripts						
+Gal1:19	19	Gal1:19.07		εἰ	ei	ONLY	G1487H	7	COND		Greek	Virtually all manuscripts						
+Gal1:19	19	Gal1:19.08		μὴ	mē	EXCEPT	G3361	8	PRT-N		Greek	Virtually all manuscripts						
+Gal1:19	19	Gal1:19.09		Ἰάκωβον	Iakōbon	JAMES	G2385I	9	N-ASM-P		Greek	Virtually all manuscripts						
+Gal1:19	19	Gal1:19.10		τὸν	ton	THE	G3588	10	T-ASM		Greek	Virtually all manuscripts						
+Gal1:19	19	Gal1:19.11		ἀδελφὸν	adelphon	BROTHER	G0080	11	N-ASM		Greek	Virtually all manuscripts						
+Gal1:19	19	Gal1:19.12		τοῦ	tou	OF THE	G3588	12	T-GSM		Greek	Virtually all manuscripts						
+Gal1:19	19	Gal1:19.13		κυρίου.	kuriou	LORD.	G2962G	13	N-GSM-T		Greek	Virtually all manuscripts						
+Gal1:20	20	Gal1:20.01		ἃ	ha	IN WHAT	G3739	1	R-APN		Greek	Virtually all manuscripts						
+Gal1:20	20	Gal1:20.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Gal1:20	20	Gal1:20.03		γράφω	graphō	I WRITE	G1125	3	V-PAI-1S		Greek	Virtually all manuscripts						
+Gal1:20	20	Gal1:20.04		ὑμῖν,	humin	TO YOU,	G4771	4	P-2DP		Greek	Virtually all manuscripts						
+Gal1:20	20	Gal1:20.05		ἰδοὺ	idou	BEHOLD	G2400	5	INJ		Greek	Virtually all manuscripts						
+Gal1:20	20	Gal1:20.06		ἐνώπιον	enōpion	BEFORE	G1799	6	PREP		Greek	Virtually all manuscripts						
+Gal1:20	20	Gal1:20.07		τοῦ	tou	<THE>	G3588	7	T-GSM		Greek	Virtually all manuscripts						
+Gal1:20	20	Gal1:20.08		θεοῦ	theou	GOD	G2316	8	N-GSM-T		Greek	Virtually all manuscripts						
+Gal1:20	20	Gal1:20.09		ὅτι	hoti	THAT	G3754G	9	CONJ		Greek	Virtually all manuscripts						
+Gal1:20	20	Gal1:20.10		οὐ	ou	NOT	G3756	10	PRT-N		Greek	Virtually all manuscripts						
+Gal1:20	20	Gal1:20.11		ψεύδομαι.	pseudomai	I LIE.	G5574	11	V-PNI-1S		Greek	Virtually all manuscripts						
+Gal1:21	21	Gal1:21.01		ἔπειτα	epeita	THEN	G1899	1	ADV		Greek	Virtually all manuscripts						
+Gal1:21	21	Gal1:21.02		ἦλθον	ēlthon	I WENT	G2064	2	V-2AAI-1S		Greek	Virtually all manuscripts						
+Gal1:21	21	Gal1:21.03		εἰς	eis	INTO	G1519	3	PREP		Greek	Virtually all manuscripts						
+Gal1:21	21	Gal1:21.04		τὰ	ta	THE	G3588	4	T-APN		Greek	Virtually all manuscripts						
+Gal1:21	21	Gal1:21.05		κλίματα	klimata	REGIONS	G2824	5	N-APN		Greek	Virtually all manuscripts						
+Gal1:21	21	Gal1:21.06		τῆς	tēs	<THE>	G3588	6	T-GSF		Greek	Virtually all manuscripts						
+Gal1:21	21	Gal1:21.07		Συρίας	Surias	OF SYRIA	G4947	7	N-GSF-L		Greek	Virtually all manuscripts						
+Gal1:21	21	Gal1:21.08		καὶ	kai	AND	G2532	8	CONJ		Greek	Virtually all manuscripts						
+Gal1:21	21	Gal1:21.09		τῆς	tēs	<THE>	G3588	9	T-GSF		Greek	Virtually all manuscripts						
+Gal1:21	21	Gal1:21.10		Κιλικίας·	Kilikias	CILICIA;	G2791	10	N-GSF-L		Greek	Virtually all manuscripts						
+Gal1:22	22	Gal1:22.01		ἤμην	ēmēn	I WAS	G1510	1	V-IMI-1S		Greek	Virtually all manuscripts						
+Gal1:22	22	Gal1:22.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Gal1:22	22	Gal1:22.03		ἀγνοούμενος	agnooumenos	UNKNOWN	G0050	3	V-PPP-NSM		Greek	Virtually all manuscripts						
+Gal1:22	22	Gal1:22.04		τῷ	tō	<THE>	G3588	4	T-DSN		Greek	Virtually all manuscripts						
+Gal1:22	22	Gal1:22.05		προσώπῳ	prosōpō	BY FACE	G4383	5	N-DSN		Greek	Virtually all manuscripts						
+Gal1:22	22	Gal1:22.06		ταῖς	tais	TO THE	G3588	6	T-DPF		Greek	Virtually all manuscripts						
+Gal1:22	22	Gal1:22.07		ἐκκλησίαις	ekklēsiais	CHURCHES	G1577	7	N-DPF		Greek	Virtually all manuscripts						
+Gal1:22	22	Gal1:22.08		τῆς	tēs	<THE>	G3588	8	T-GSF		Greek	Virtually all manuscripts						
+Gal1:22	22	Gal1:22.09		Ἰουδαίας	Ioudaias	OF JUDEA	G2449	9	N-GSF-L		Greek	Virtually all manuscripts						
+Gal1:22	22	Gal1:22.10		ταῖς	tais	THAT [ARE]	G3588	10	T-DPF		Greek	Virtually all manuscripts						
+Gal1:22	22	Gal1:22.11		ἐν	en	IN	G1722	11	PREP		Greek	Virtually all manuscripts						
+Gal1:22	22	Gal1:22.12		Χριστῷ,	Christō	CHRIST,	G5547	12	N-DSM-T		Greek	Virtually all manuscripts						
+Gal1:23	23	Gal1:23.01		μόνον	monon	ONLY	G3441	1	A-ASN		Greek	Virtually all manuscripts						
+Gal1:23	23	Gal1:23.02		δὲ	de	HOWEVER	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Gal1:23	23	Gal1:23.03		ἀκούοντες	akouontes	HEARING	G0191	3	V-PAP-NPM		Greek	Virtually all manuscripts						
+Gal1:23	23	Gal1:23.04		ἦσαν	ēsan	THEY WERE	G1510	4	V-IAI-3P		Greek	Virtually all manuscripts						
+Gal1:23	23	Gal1:23.05		ὅτι	hoti	THAT	G3754G	5	CONJ		Greek	Virtually all manuscripts						
+Gal1:23	23	Gal1:23.06		ὁ	ho	THE [ONE]	G3588	6	T-NSM		Greek	Virtually all manuscripts						
+Gal1:23	23	Gal1:23.07		διώκων	diōkōn	PERSECUTING	G1377	7	V-PAP-NSM		Greek	Virtually all manuscripts						
+Gal1:23	23	Gal1:23.08		ἡμᾶς	hēmas	US	G3165	8	P-1AP		Greek	Virtually all manuscripts						
+Gal1:23	23	Gal1:23.09		ποτε	pote	FORMERLY	G4218	9	PRT		Greek	Virtually all manuscripts						
+Gal1:23	23	Gal1:23.10		νῦν	nun	NOW	G3568	10	ADV		Greek	Virtually all manuscripts						
+Gal1:23	23	Gal1:23.11		εὐαγγελίζεται	euangelizetai	IS EVANGELISING	G2097	11	V-PEI-3S		Greek	Virtually all manuscripts						
+Gal1:23	23	Gal1:23.12		τὴν	tēn	THE	G3588	12	T-ASF		Greek	Virtually all manuscripts						
+Gal1:23	23	Gal1:23.13		πίστιν	pistin	FAITH	G4102G	13	N-ASF		Greek	Virtually all manuscripts						
+Gal1:23	23	Gal1:23.14		ἥν	hēn	WHICH	G3739	14	R-ASF		Greek	Virtually all manuscripts						
+Gal1:23	23	Gal1:23.15		ποτε	pote	ONCE	G4218	15	PRT		Greek	Virtually all manuscripts						
+Gal1:23	23	Gal1:23.16		ἐπόρθει·	eporthei	HE WAS DESTROYING;	G4199	16	V-IAI-3S		Greek	Virtually all manuscripts						
+Gal1:24	24	Gal1:24.01		καὶ	kai	AND	G2532	1	CONJ			Virtually all manuscripts						
+Gal1:24	24	Gal1:24.02		ἐδόξαζον	edoxazon	THEY WERE GLORIFYING	G1392	2	V-IAI-3P			Virtually all manuscripts						
+Gal1:24	24	Gal1:24.03		ἐν	en	IN	G1722	3	PREP			Virtually all manuscripts						
+Gal1:24	24	Gal1:24.04		ἐμοὶ	emoi	ME MYSELF	G1473	4	P-1DS			Virtually all manuscripts						
+Gal1:24	24	Gal1:24.05		τὸν	ton	<THE>	G3588	5	T-ASM			Virtually all manuscripts						
+Gal1:24	24	Gal1:24.06		θεόν.¶	theon	GOD.	G2316	6	N-ASM-T			Virtually all manuscripts						

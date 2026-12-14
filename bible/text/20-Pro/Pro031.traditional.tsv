@@ -1,0 +1,527 @@
+verse	id	kind	text	strongs	morpheme	resolved	candidates
+Pro31:1	Pro31:1.t1	Heading	The Sayings for King Lemuel				
+Pro31:1	Pro31:1.t2	Paragraph Start					
+Pro31:1	Pro31:1.t3	word	[These	H1697	None		
+Pro31:1	Pro31:1.t4	word	are]	H1697	None		
+Pro31:1	Pro31:1.t5	word	the	H1697	None		
+Pro31:1	Pro31:1.t6	word	words	H1697	Pro31:1.1		
+Pro31:1	Pro31:1.t7	word	of	H4428	Pro31:1.3		
+Pro31:1	Pro31:1.t8	word	King	H4428	Pro31:1.3		
+Pro31:1	Pro31:1.t9	word	Lemuel—	H3927	Pro31:1.2		
+Pro31:1	Pro31:1.t10	word	the	H4853	None		
+Pro31:1	Pro31:1.t11	word	burden	H4853	Pro31:1.4		
+Pro31:1	Pro31:1.t12	word	that	H834	Pro31:1.5		
+Pro31:1	Pro31:1.t13	word	his	H517	Pro31:1.10		
+Pro31:1	Pro31:1.t14	word	mother	H517	Pro31:1.9		
+Pro31:1	Pro31:1.t15	word	taught	H3256	Pro31:1.7		
+Pro31:1	Pro31:1.t16	word	him:	H3256	Pro31:1.8		
+Pro31:2	Pro31:2.t1	Paragraph Start					
+Pro31:2	Pro31:2.t2	word	What	H4100	Pro31:2.1		
+Pro31:2	Pro31:2.t3	word	[shall	H4100	None		
+Pro31:2	Pro31:2.t4	word	I	H4100	Pro31:2.1		
+Pro31:2	Pro31:2.t5	word	say],	H4100	None		
+Pro31:2	Pro31:2.t6	Footnotes	Or <i>What</i> or <i>What are you doing</i>				
+Pro31:2	Pro31:2.t7	word	O	H1248	Pro31:2.3		
+Pro31:2	Pro31:2.t8	word	my	H1248	Pro31:2.4		
+Pro31:2	Pro31:2.t9	word	son?	H1248	Pro31:2.3		
+Pro31:2	Pro31:2.t10	Paragraph Start					
+Pro31:2	Pro31:2.t11	word	What,	H4100	Pro31:2.6		
+Pro31:2	Pro31:2.t12	word	O	H1248	Pro31:2.8		
+Pro31:2	Pro31:2.t13	word	son	H1248	Pro31:2.8		
+Pro31:2	Pro31:2.t14	word	of	H990	Pro31:2.10		
+Pro31:2	Pro31:2.t15	word	my	H990	Pro31:2.11		
+Pro31:2	Pro31:2.t16	word	womb?	H990	Pro31:2.10		
+Pro31:2	Pro31:2.t17	Paragraph Start					
+Pro31:2	Pro31:2.t18	word	What,	H4100	Pro31:2.13		
+Pro31:2	Pro31:2.t19	word	O	H1248	Pro31:2.14		
+Pro31:2	Pro31:2.t20	word	son	H1248	Pro31:2.14		
+Pro31:2	Pro31:2.t21	word	of	H5088	Pro31:2.16		
+Pro31:2	Pro31:2.t22	word	my	H5088	Pro31:2.17		
+Pro31:2	Pro31:2.t23	word	vows?	H5088	Pro31:2.16		
+Pro31:3	Pro31:3.t1	Paragraph Start					
+Pro31:3	Pro31:3.t2	word	Do	H408	Pro31:3.1		
+Pro31:3	Pro31:3.t3	word	not	H408	Pro31:3.1		
+Pro31:3	Pro31:3.t4	word	spend	H5414	Pro31:3.3		
+Pro31:3	Pro31:3.t5	word	your	H2428	Pro31:3.7		
+Pro31:3	Pro31:3.t6	word	strength	H2428	Pro31:3.6		
+Pro31:3	Pro31:3.t7	word	on	H802	Pro31:3.4		
+Pro31:3	Pro31:3.t8	word	women	H802	Pro31:3.5		
+Pro31:3	Pro31:3.t9	Paragraph Start					
+Pro31:3	Pro31:3.t10	word	or	H1870	Pro31:3.8		
+Pro31:3	Pro31:3.t11	word	your	H1870	Pro31:3.10		
+Pro31:3	Pro31:3.t12	word	vigor	H1870	Pro31:3.9		
+Pro31:3	Pro31:3.t13	word	on	H4229	Pro31:3.11		
+Pro31:3	Pro31:3.t14	word	those	H4229	Pro31:3.12		
+Pro31:3	Pro31:3.t15	word	who	H4229	Pro31:3.12		
+Pro31:3	Pro31:3.t16	word	ruin	H4229	Pro31:3.12		
+Pro31:3	Pro31:3.t17	word	kings.	H4428	Pro31:3.13		
+Pro31:4	Pro31:4.t1	Paragraph Start					
+Pro31:4	Pro31:4.t2	word	It	H408	Pro31:4.1		
+Pro31:4	Pro31:4.t3	word	is	H408	Pro31:4.1		
+Pro31:4	Pro31:4.t4	word	not	H408	Pro31:4.1		
+Pro31:4	Pro31:4.t5	word	for	H4428	Pro31:4.2		
+Pro31:4	Pro31:4.t6	word	kings,	H4428	Pro31:4.3		
+Pro31:4	Pro31:4.t7	word	O	H3927	Pro31:4.5		
+Pro31:4	Pro31:4.t8	word	Lemuel,	H3927	Pro31:4.5		
+Pro31:4	Pro31:4.t9	Paragraph Start					
+Pro31:4	Pro31:4.t10	word	it	H408	Pro31:4.6		
+Pro31:4	Pro31:4.t11	word	is	H408	Pro31:4.6		
+Pro31:4	Pro31:4.t12	word	not	H408	Pro31:4.6		
+Pro31:4	Pro31:4.t13	word	for	H4428	Pro31:4.7		
+Pro31:4	Pro31:4.t14	word	kings	H4428	Pro31:4.8		
+Pro31:4	Pro31:4.t15	word	to	H8354	Pro31:4.9		
+Pro31:4	Pro31:4.t16	word	drink	H8354	Pro31:4.9		
+Pro31:4	Pro31:4.t17	word	wine,	H3196	Pro31:4.11		
+Pro31:4	Pro31:4.t18	Paragraph Start					
+Pro31:4	Pro31:4.t19	word	or	H7336	Pro31:4.12		
+Pro31:4	Pro31:4.t20	word	for	H7336	Pro31:4.13		
+Pro31:4	Pro31:4.t21	word	rulers	H7336	Pro31:4.14		
+Pro31:4	Pro31:4.t22	word	[to	H176	None		
+Pro31:4	Pro31:4.t23	word	crave]	H176	None		
+Pro31:4	Pro31:4.t24	word	strong	H7941	Pro31:4.16		
+Pro31:4	Pro31:4.t25	word	drink,	H7941	Pro31:4.16		
+Pro31:5	Pro31:5.t1	Paragraph Start					
+Pro31:5	Pro31:5.t2	word	lest	H6435	Pro31:5.1		
+Pro31:5	Pro31:5.t3	word	they	H8354	Pro31:5.3		
+Pro31:5	Pro31:5.t4	word	drink	H8354	Pro31:5.3		
+Pro31:5	Pro31:5.t5	word	and	H7911	Pro31:5.4		
+Pro31:5	Pro31:5.t6	word	forget	H7911	Pro31:5.5		
+Pro31:5	Pro31:5.t7	word	what	H2710	Pro31:5.6		
+Pro31:5	Pro31:5.t8	word	is	H2710	Pro31:5.6		
+Pro31:5	Pro31:5.t9	word	decreed,	H2710	Pro31:5.6		
+Pro31:5	Pro31:5.t10	Paragraph Start					
+Pro31:5	Pro31:5.t11	word	depriving	H8138	Pro31:5.8		
+Pro31:5	Pro31:5.t12	word	all	H3605	Pro31:5.10		
+Pro31:5	Pro31:5.t13	word	the	H1121	None		
+Pro31:5	Pro31:5.t14	word	oppressed	H1121	Pro31:5.12		
+Pro31:5	Pro31:5.t15	word	of	H1779	Pro31:5.9		
+Pro31:5	Pro31:5.t16	word	justice.	H1779	Pro31:5.9		
+Pro31:6	Pro31:6.t1	Paragraph Start					
+Pro31:6	Pro31:6.t2	word	Give	H5414	Pro31:6.1		
+Pro31:6	Pro31:6.t3	word	strong	H7941	Pro31:6.3		
+Pro31:6	Pro31:6.t4	word	drink	H7941	Pro31:6.3		
+Pro31:6	Pro31:6.t5	word	to	H6	Pro31:6.4		
+Pro31:6	Pro31:6.t6	word	one	H6	Pro31:6.5		
+Pro31:6	Pro31:6.t7	word	who	H6	Pro31:6.5		
+Pro31:6	Pro31:6.t8	word	is	H6	Pro31:6.5		
+Pro31:6	Pro31:6.t9	word	perishing,	H6	Pro31:6.5		
+Pro31:6	Pro31:6.t10	Paragraph Start					
+Pro31:6	Pro31:6.t11	word	and	H3196	Pro31:6.6		
+Pro31:6	Pro31:6.t12	word	wine	H3196	Pro31:6.7		
+Pro31:6	Pro31:6.t13	word	to	H4751	Pro31:6.8		
+Pro31:6	Pro31:6.t14	word	the	H4751	None		
+Pro31:6	Pro31:6.t15	word	bitter	H4751	Pro31:6.9		
+Pro31:6	Pro31:6.t16	word	in	H5315	Pro31:6.10		
+Pro31:6	Pro31:6.t17	word	soul.	H5315	Pro31:6.10		
+Pro31:7	Pro31:7.t1	Paragraph Start					
+Pro31:7	Pro31:7.t2	word	Let	H8354	Pro31:7.1		
+Pro31:7	Pro31:7.t3	word	him	H8354	Pro31:7.1		
+Pro31:7	Pro31:7.t4	word	drink	H8354	Pro31:7.1		
+Pro31:7	Pro31:7.t5	word	and	H7911	Pro31:7.2		
+Pro31:7	Pro31:7.t6	word	forget	H7911	Pro31:7.3		
+Pro31:7	Pro31:7.t7	word	his	H7389	Pro31:7.5		
+Pro31:7	Pro31:7.t8	word	poverty,	H7389	Pro31:7.4		
+Pro31:7	Pro31:7.t9	Paragraph Start					
+Pro31:7	Pro31:7.t10	word	and	H2142	Pro31:7.10		
+Pro31:7	Pro31:7.t11	word	remember	H2142	Pro31:7.10		
+Pro31:7	Pro31:7.t12	word	his	H5999	Pro31:7.8		
+Pro31:7	Pro31:7.t13	word	misery	H5999	Pro31:7.7		
+Pro31:7	Pro31:7.t14	word	no	H3808	Pro31:7.9		
+Pro31:7	Pro31:7.t15	word	more.	H5750	Pro31:7.12		
+Pro31:8	Pro31:8.t1	Paragraph Start					
+Pro31:8	Pro31:8.t2	word	Open	H6605	Pro31:8.1		
+Pro31:8	Pro31:8.t3	word	your	H6310	Pro31:8.4		
+Pro31:8	Pro31:8.t4	word	mouth	H6310	Pro31:8.3		
+Pro31:8	Pro31:8.t5	word	for	H483	Pro31:8.5		
+Pro31:8	Pro31:8.t6	word	those	H483	Pro31:8.6		
+Pro31:8	Pro31:8.t7	word	with	H483	Pro31:8.6		
+Pro31:8	Pro31:8.t8	word	no	H483	Pro31:8.6		
+Pro31:8	Pro31:8.t9	word	voice,	H483	Pro31:8.6		
+Pro31:8	Pro31:8.t10	Paragraph Start					
+Pro31:8	Pro31:8.t11	word	for	H413	Pro31:8.7		
+Pro31:8	Pro31:8.t12	word	the	H1779	None		
+Pro31:8	Pro31:8.t13	word	cause	H1779	Pro31:8.9		
+Pro31:8	Pro31:8.t14	word	of	H3605	Pro31:8.10		
+Pro31:8	Pro31:8.t15	word	all	H3605	Pro31:8.10		
+Pro31:8	Pro31:8.t16	word	the	H1121	None		
+Pro31:8	Pro31:8.t17	word	dispossessed.	H1121	Pro31:8.12		
+Pro31:9	Pro31:9.t1	Paragraph Start					
+Pro31:9	Pro31:9.t2	word	Open	H6605	Pro31:9.1		
+Pro31:9	Pro31:9.t3	word	your	H6310	Pro31:9.4		
+Pro31:9	Pro31:9.t4	word	mouth,	H6310	Pro31:9.3		
+Pro31:9	Pro31:9.t5	word	judge	H8199	Pro31:9.5		
+Pro31:9	Pro31:9.t6	word	righteously,	H6664	Pro31:9.7		
+Pro31:9	Pro31:9.t7	Paragraph Start					
+Pro31:9	Pro31:9.t8	word	and	H1777	Pro31:9.8		
+Pro31:9	Pro31:9.t9	word	defend	H1777	Pro31:9.9		
+Pro31:9	Pro31:9.t10	word	the	H1777	None		
+Pro31:9	Pro31:9.t11	word	cause	H1777	Pro31:9.9		
+Pro31:9	Pro31:9.t12	word	of	H6041	Pro31:9.10		
+Pro31:9	Pro31:9.t13	word	the	H6041	None		
+Pro31:9	Pro31:9.t14	word	poor	H6041	Pro31:9.10		
+Pro31:9	Pro31:9.t15	word	and	H34	Pro31:9.11		
+Pro31:9	Pro31:9.t16	word	needy.	H34	Pro31:9.12		
+Pro31:10	Pro31:10.t1	Heading	The Virtues of a Noble Woman				
+Pro31:10	Pro31:10.t2	Paragraph Start					
+Pro31:10	Pro31:10.t3	word	A	H802	None		
+Pro31:10	Pro31:10.t4	word	wife	H802	Pro31:10.1		
+Pro31:10	Pro31:10.t5	Footnotes	Verses 10–31 are an acrostic poem, each verse beginning with the successive letters of the Hebrew alphabet.				
+Pro31:10	Pro31:10.t6	word	of	H2428	Pro31:10.3		
+Pro31:10	Pro31:10.t7	word	noble	H2428	Pro31:10.3		
+Pro31:10	Pro31:10.t8	word	character,	H2428	Pro31:10.3		
+Pro31:10	Pro31:10.t9	word	who	H4310	Pro31:10.4		
+Pro31:10	Pro31:10.t10	word	can	H4672	Pro31:10.5		
+Pro31:10	Pro31:10.t11	word	find?	H4672	Pro31:10.5		
+Pro31:10	Pro31:10.t12	Paragraph Start					
+Pro31:10	Pro31:10.t13	word	She	H7350	Pro31:10.7		
+Pro31:10	Pro31:10.t14	word	is	H7350	Pro31:10.7		
+Pro31:10	Pro31:10.t15	word	far	H7350	Pro31:10.7		
+Pro31:10	Pro31:10.t16	word	more	H4377	Pro31:10.10		
+Pro31:10	Pro31:10.t17	word	precious	H4377	Pro31:10.10		
+Pro31:10	Pro31:10.t18	word	than	H6443	Pro31:10.8		
+Pro31:10	Pro31:10.t19	word	rubies.	H6443	Pro31:10.9		
+Pro31:11	Pro31:11.t1	Paragraph Start					
+Pro31:11	Pro31:11.t2	word	The	H3820	None		
+Pro31:11	Pro31:11.t3	word	heart	H3820	Pro31:11.4		
+Pro31:11	Pro31:11.t4	word	of	H1167	Pro31:11.2		
+Pro31:11	Pro31:11.t5	word	her	H1167	Pro31:11.3		
+Pro31:11	Pro31:11.t6	word	husband	H1167	Pro31:11.5		
+Pro31:11	Pro31:11.t7	word	trusts	H982	Pro31:11.1		
+Pro31:11	Pro31:11.t8	word	in		Pro31:11.2		
+Pro31:11	Pro31:11.t9	word	her,		Pro31:11.3		
+Pro31:11	Pro31:11.t10	Paragraph Start					
+Pro31:11	Pro31:11.t11	word	and	H2637	Pro31:11.7		
+Pro31:11	Pro31:11.t12	word	he	H2637	Pro31:11.10		
+Pro31:11	Pro31:11.t13	word	lacks	H2637	Pro31:11.10		
+Pro31:11	Pro31:11.t14	word	nothing	H3808	Pro31:11.9		
+Pro31:11	Pro31:11.t15	word	of	H7998	Pro31:11.4		
+Pro31:11	Pro31:11.t16	word	value.	H7998	Pro31:11.8		
+Pro31:12	Pro31:12.t1	Paragraph Start					
+Pro31:12	Pro31:12.t2	word	She	H1580	Pro31:12.1		
+Pro31:12	Pro31:12.t3	word	brings	H1580	Pro31:12.1		
+Pro31:12	Pro31:12.t4	word	him	H1580	Pro31:12.2		
+Pro31:12	Pro31:12.t5	word	good	H2896	Pro31:12.3		
+Pro31:12	Pro31:12.t6	word	and	H3808	Pro31:12.4		
+Pro31:12	Pro31:12.t7	word	not	H3808	Pro31:12.5		
+Pro31:12	Pro31:12.t8	word	harm	H7451	Pro31:12.7		
+Pro31:12	Pro31:12.t9	Paragraph Start					
+Pro31:12	Pro31:12.t10	word	all	H3605	Pro31:12.8		
+Pro31:12	Pro31:12.t11	word	the	H3117	None		
+Pro31:12	Pro31:12.t12	word	days	H3117	Pro31:12.9		
+Pro31:12	Pro31:12.t13	word	of	H2416	Pro31:12.10		
+Pro31:12	Pro31:12.t14	word	her	H2416	Pro31:12.11		
+Pro31:12	Pro31:12.t15	word	life.	H2416	Pro31:12.10		
+Pro31:13	Pro31:13.t1	Paragraph Start					
+Pro31:13	Pro31:13.t2	word	She	H1875	Pro31:13.1		
+Pro31:13	Pro31:13.t3	word	selects	H1875	Pro31:13.1		
+Pro31:13	Pro31:13.t4	word	wool	H6785	Pro31:13.2		
+Pro31:13	Pro31:13.t5	word	and	H6593	Pro31:13.3		
+Pro31:13	Pro31:13.t6	word	flax	H6593	Pro31:13.4		
+Pro31:13	Pro31:13.t7	Paragraph Start					
+Pro31:13	Pro31:13.t8	word	and	H6213	Pro31:13.5		
+Pro31:13	Pro31:13.t9	word	works	H6213	Pro31:13.6		
+Pro31:13	Pro31:13.t10	word	with	H2656	Pro31:13.7		
+Pro31:13	Pro31:13.t11	word	eager	H2656	Pro31:13.8		
+Pro31:13	Pro31:13.t12	word	hands.	H3709	Pro31:13.9		
+Pro31:14	Pro31:14.t1	Paragraph Start					
+Pro31:14	Pro31:14.t2	word	She	H1961	Pro31:14.1		
+Pro31:14	Pro31:14.t3	word	is	H1961	Pro31:14.1		
+Pro31:14	Pro31:14.t4	word	like	H5503	Pro31:14.4		
+Pro31:14	Pro31:14.t5	word	the	H5503	None		
+Pro31:14	Pro31:14.t6	word	merchant	H5503	Pro31:14.4		
+Pro31:14	Pro31:14.t7	word	ships,	H591	Pro31:14.3		
+Pro31:14	Pro31:14.t8	Paragraph Start					
+Pro31:14	Pro31:14.t9	word	bringing	H935	Pro31:14.7		
+Pro31:14	Pro31:14.t10	word	her	H3899	Pro31:14.9		
+Pro31:14	Pro31:14.t11	word	food	H3899	Pro31:14.8		
+Pro31:14	Pro31:14.t12	word	from	H4801	Pro31:14.5		
+Pro31:14	Pro31:14.t13	word	afar.	H4801	Pro31:14.6		
+Pro31:15	Pro31:15.t1	Paragraph Start					
+Pro31:15	Pro31:15.t2	word	She	H6965	Pro31:15.2		
+Pro31:15	Pro31:15.t3	word	rises	H6965	Pro31:15.2		
+Pro31:15	Pro31:15.t4	word	while	H5750	Pro31:15.5		
+Pro31:15	Pro31:15.t5	word	it	H5750	Pro31:15.5		
+Pro31:15	Pro31:15.t6	word	is	H5750	Pro31:15.5		
+Pro31:15	Pro31:15.t7	word	still	H5750	Pro31:15.5		
+Pro31:15	Pro31:15.t8	word	night	H3915	Pro31:15.6		
+Pro31:15	Pro31:15.t9	Paragraph Start					
+Pro31:15	Pro31:15.t10	word	to	H5414	Pro31:15.8		
+Pro31:15	Pro31:15.t11	word	provide	H5414	Pro31:15.8		
+Pro31:15	Pro31:15.t12	word	food	H2964	Pro31:15.9		
+Pro31:15	Pro31:15.t13	word	for	H1004	Pro31:15.10		
+Pro31:15	Pro31:15.t14	word	her	H1004	Pro31:15.12		
+Pro31:15	Pro31:15.t15	word	household	H1004	Pro31:15.11		
+Pro31:15	Pro31:15.t16	Paragraph Start					
+Pro31:15	Pro31:15.t17	word	and	H2706	Pro31:15.13		
+Pro31:15	Pro31:15.t18	word	portions	H2706	Pro31:15.14		
+Pro31:15	Pro31:15.t19	word	for	H5291	Pro31:15.13		
+Pro31:15	Pro31:15.t20	word	her	H5291	Pro31:15.17		
+Pro31:15	Pro31:15.t21	word	maidservants.	H5291	Pro31:15.16		
+Pro31:16	Pro31:16.t1	Paragraph Start					
+Pro31:16	Pro31:16.t2	word	She	H2161	Pro31:16.1		
+Pro31:16	Pro31:16.t3	word	appraises	H2161	Pro31:16.1		
+Pro31:16	Pro31:16.t4	word	a	H7704	None		
+Pro31:16	Pro31:16.t5	word	field	H7704	Pro31:16.2		
+Pro31:16	Pro31:16.t6	word	and	H3947	Pro31:16.3		
+Pro31:16	Pro31:16.t7	word	buys	H3947	Pro31:16.4		
+Pro31:16	Pro31:16.t8	word	it;	H3947	Pro31:16.5		
+Pro31:16	Pro31:16.t9	Paragraph Start					
+Pro31:16	Pro31:16.t10	word	from	H6529	Pro31:16.6		
+Pro31:16	Pro31:16.t11	word	her	H6529	Pro31:16.7		
+Pro31:16	Pro31:16.t12	word	earnings	H6529	Pro31:16.7		
+Pro31:16	Pro31:16.t13	word	she	H5193	Pro31:16.10		
+Pro31:16	Pro31:16.t14	word	plants	H5193	Pro31:16.10		
+Pro31:16	Pro31:16.t15	word	a	H3754	None		
+Pro31:16	Pro31:16.t16	word	vineyard.	H3754	Pro31:16.11		
+Pro31:17	Pro31:17.t1	Paragraph Start					
+Pro31:17	Pro31:17.t2	word	She	H2296	Pro31:17.1		
+Pro31:17	Pro31:17.t3	word	girds	H2296	Pro31:17.1		
+Pro31:17	Pro31:17.t4	word	herself	H2296	Pro31:17.1		
+Pro31:17	Pro31:17.t5	Footnotes	Hebrew <i>She girds her loins</i>				
+Pro31:17	Pro31:17.t6	word	with	H5797	Pro31:17.2		
+Pro31:17	Pro31:17.t7	word	strength	H5797	Pro31:17.3		
+Pro31:17	Pro31:17.t8	Paragraph Start					
+Pro31:17	Pro31:17.t9	word	and	H2220	Pro31:17.6		
+Pro31:17	Pro31:17.t10	word	shows	H2220	Pro31:17.8		
+Pro31:17	Pro31:17.t11	word	that	H2220	Pro31:17.8		
+Pro31:17	Pro31:17.t12	word	her	H2220	Pro31:17.9		
+Pro31:17	Pro31:17.t13	word	arms	H2220	Pro31:17.8		
+Pro31:17	Pro31:17.t14	word	are	H553	Pro31:17.7		
+Pro31:17	Pro31:17.t15	word	strong.	H553	Pro31:17.7		
+Pro31:18	Pro31:18.t1	Paragraph Start					
+Pro31:18	Pro31:18.t2	word	She	H2938	Pro31:18.1		
+Pro31:18	Pro31:18.t3	word	sees	H2938	Pro31:18.1		
+Pro31:18	Pro31:18.t4	word	that	H3588	Pro31:18.2		
+Pro31:18	Pro31:18.t5	word	her	H5504	Pro31:18.6		
+Pro31:18	Pro31:18.t6	word	gain	H5504	Pro31:18.5		
+Pro31:18	Pro31:18.t7	word	[is]	H2896	None		
+Pro31:18	Pro31:18.t8	word	good,	H2896	Pro31:18.4		
+Pro31:18	Pro31:18.t9	Paragraph Start					
+Pro31:18	Pro31:18.t10	word	and	H5216	Pro31:18.12		
+Pro31:18	Pro31:18.t11	word	her	H5216	Pro31:18.12		
+Pro31:18	Pro31:18.t12	word	lamp	H5216	Pro31:18.12		
+Pro31:18	Pro31:18.t13	word	is	H3808	Pro31:18.7		
+Pro31:18	Pro31:18.t14	word	not	H3808	Pro31:18.7		
+Pro31:18	Pro31:18.t15	word	extinguished	H3518	Pro31:18.9		
+Pro31:18	Pro31:18.t16	word	at	H3915	Pro31:18.11		
+Pro31:18	Pro31:18.t17	word	night.	H3915	Pro31:18.11		
+Pro31:19	Pro31:19.t1	Paragraph Start					
+Pro31:19	Pro31:19.t2	word	She	H7971	Pro31:19.3		
+Pro31:19	Pro31:19.t3	word	stretches	H7971	Pro31:19.3		
+Pro31:19	Pro31:19.t4	word	out	H3027	Pro31:19.1		
+Pro31:19	Pro31:19.t5	word	her	H3027	Pro31:19.1		
+Pro31:19	Pro31:19.t6	word	hands	H3027	Pro31:19.1		
+Pro31:19	Pro31:19.t7	word	to	H3601	Pro31:19.5		
+Pro31:19	Pro31:19.t8	word	the	H3601	None		
+Pro31:19	Pro31:19.t9	word	distaff	H3601	Pro31:19.5		
+Pro31:19	Pro31:19.t10	Paragraph Start					
+Pro31:19	Pro31:19.t11	word	and	H8551	Pro31:19.6		
+Pro31:19	Pro31:19.t12	word	grasps	H8551	Pro31:19.9		
+Pro31:19	Pro31:19.t13	word	the	H6418	None		
+Pro31:19	Pro31:19.t14	word	spindle	H6418	Pro31:19.10		
+Pro31:19	Pro31:19.t15	word	with	H3709	Pro31:19.4		
+Pro31:19	Pro31:19.t16	word	her	H3709	Pro31:19.8		
+Pro31:19	Pro31:19.t17	word	fingers.	H3709	Pro31:19.7		
+Pro31:20	Pro31:20.t1	Paragraph Start					
+Pro31:20	Pro31:20.t2	word	She	H6566	Pro31:20.3		
+Pro31:20	Pro31:20.t3	word	opens	H6566	Pro31:20.3		
+Pro31:20	Pro31:20.t4	word	her	H3709	Pro31:20.1		
+Pro31:20	Pro31:20.t5	word	arms	H3709	Pro31:20.1		
+Pro31:20	Pro31:20.t6	word	to	H6041	Pro31:20.4		
+Pro31:20	Pro31:20.t7	word	the	H6041	None		
+Pro31:20	Pro31:20.t8	word	poor	H6041	Pro31:20.5		
+Pro31:20	Pro31:20.t9	Paragraph Start					
+Pro31:20	Pro31:20.t10	word	and	H7971	Pro31:20.6		
+Pro31:20	Pro31:20.t11	word	reaches	H7971	Pro31:20.9		
+Pro31:20	Pro31:20.t12	word	out	H7971	Pro31:20.9		
+Pro31:20	Pro31:20.t13	word	her	H3027	Pro31:20.8		
+Pro31:20	Pro31:20.t14	word	hands	H3027	Pro31:20.7		
+Pro31:20	Pro31:20.t15	word	to	H34	Pro31:20.10		
+Pro31:20	Pro31:20.t16	word	the	H34	None		
+Pro31:20	Pro31:20.t17	word	needy.	H34	Pro31:20.11		
+Pro31:21	Pro31:21.t1	Paragraph Start					
+Pro31:21	Pro31:21.t2	word	When	H7950	Pro31:21.8		
+Pro31:21	Pro31:21.t3	word	it	H7950	Pro31:21.8		
+Pro31:21	Pro31:21.t4	word	snows,	H7950	Pro31:21.8		
+Pro31:21	Pro31:21.t5	word	she	H3808	Pro31:21.1		
+Pro31:21	Pro31:21.t6	word	has	H3808	Pro31:21.1		
+Pro31:21	Pro31:21.t7	word	no	H3808	Pro31:21.1		
+Pro31:21	Pro31:21.t8	word	fear	H3372	Pro31:21.3		
+Pro31:21	Pro31:21.t9	word	for	H1004	Pro31:21.5		
+Pro31:21	Pro31:21.t10	word	her	H1004	Pro31:21.5		
+Pro31:21	Pro31:21.t11	word	household,	H1004	Pro31:21.12		
+Pro31:21	Pro31:21.t12	Paragraph Start					
+Pro31:21	Pro31:21.t13	word	for	H3588	Pro31:21.9		
+Pro31:21	Pro31:21.t14	word	[they	H3605	None		
+Pro31:21	Pro31:21.t15	word	are]	H3605	None		
+Pro31:21	Pro31:21.t16	word	all	H3605	Pro31:21.10		
+Pro31:21	Pro31:21.t17	word	clothed	H3847	Pro31:21.14		
+Pro31:21	Pro31:21.t18	word	in	H8144	Pro31:21.15		
+Pro31:21	Pro31:21.t19	word	scarlet.	H8144	Pro31:21.15		
+Pro31:21	Pro31:21.t20	Footnotes	Or <i>doubly clothed</i>				
+Pro31:22	Pro31:22.t1	Paragraph Start					
+Pro31:22	Pro31:22.t2	word	She	H6213	Pro31:22.2		
+Pro31:22	Pro31:22.t3	word	makes	H6213	Pro31:22.2		
+Pro31:22	Pro31:22.t4	word	coverings	H4765	Pro31:22.1		
+Pro31:22	Pro31:22.t5	word	for	H4765	Pro31:22.1		
+Pro31:22	Pro31:22.t6	word	her	H4765	Pro31:22.1		
+Pro31:22	Pro31:22.t7	word	bed;	H4765	Pro31:22.1		
+Pro31:22	Pro31:22.t8	Paragraph Start					
+Pro31:22	Pro31:22.t9	word	her	H3830	Pro31:22.10		
+Pro31:22	Pro31:22.t10	word	clothing	H3830	Pro31:22.9		
+Pro31:22	Pro31:22.t11	word	is	H8336	Pro31:22.6		
+Pro31:22	Pro31:22.t12	word	fine	H8336	Pro31:22.6		
+Pro31:22	Pro31:22.t13	word	linen	H8336	Pro31:22.6		
+Pro31:22	Pro31:22.t14	word	and	H713	Pro31:22.7		
+Pro31:22	Pro31:22.t15	word	purple.	H713	Pro31:22.8		
+Pro31:23	Pro31:23.t1	Paragraph Start					
+Pro31:23	Pro31:23.t2	word	Her	H1167	Pro31:23.5		
+Pro31:23	Pro31:23.t3	word	husband	H1167	Pro31:23.4		
+Pro31:23	Pro31:23.t4	word	is	H3045	Pro31:23.1		
+Pro31:23	Pro31:23.t5	word	known	H3045	Pro31:23.1		
+Pro31:23	Pro31:23.t6	word	at	H8179	Pro31:23.3		
+Pro31:23	Pro31:23.t7	word	the	H8179	None		
+Pro31:23	Pro31:23.t8	word	city	H8179	Pro31:23.3		
+Pro31:23	Pro31:23.t9	word	gates,	H8179	Pro31:23.3		
+Pro31:23	Pro31:23.t10	Paragraph Start					
+Pro31:23	Pro31:23.t11	word	where	H3427	Pro31:23.7		
+Pro31:23	Pro31:23.t12	word	he	H3427	Pro31:23.7		
+Pro31:23	Pro31:23.t13	word	sits	H3427	Pro31:23.7		
+Pro31:23	Pro31:23.t14	word	among	H5973	Pro31:23.9		
+Pro31:23	Pro31:23.t15	word	the	H2205	None		
+Pro31:23	Pro31:23.t16	word	elders	H2205	Pro31:23.11		
+Pro31:23	Pro31:23.t17	word	of	H776	Pro31:23.9		
+Pro31:23	Pro31:23.t18	word	the	H776	None		
+Pro31:23	Pro31:23.t19	word	land.	H776	Pro31:23.13		
+Pro31:24	Pro31:24.t1	Paragraph Start					
+Pro31:24	Pro31:24.t2	word	She	H6213	Pro31:24.2		
+Pro31:24	Pro31:24.t3	word	makes	H6213	Pro31:24.2		
+Pro31:24	Pro31:24.t4	word	linen	H5466	Pro31:24.1		
+Pro31:24	Pro31:24.t5	word	garments	H5466	Pro31:24.1		
+Pro31:24	Pro31:24.t6	word	and	H4376	Pro31:24.3		
+Pro31:24	Pro31:24.t7	word	sells	H4376	Pro31:24.4		
+Pro31:24	Pro31:24.t8	word	[them];	H4376	None		
+Pro31:24	Pro31:24.t9	Paragraph Start					
+Pro31:24	Pro31:24.t10	word	she	H5414	Pro31:24.7		
+Pro31:24	Pro31:24.t11	word	delivers	H5414	Pro31:24.7		
+Pro31:24	Pro31:24.t12	word	sashes	H2290	Pro31:24.6		
+Pro31:24	Pro31:24.t13	word	to	H3669	Pro31:24.8		
+Pro31:24	Pro31:24.t14	word	the	H3669	None		
+Pro31:24	Pro31:24.t15	word	merchants.	H3669	Pro31:24.9		
+Pro31:25	Pro31:25.t1	Paragraph Start					
+Pro31:25	Pro31:25.t2	word	Strength	H5797	Pro31:25.1		
+Pro31:25	Pro31:25.t3	word	and	H1926	Pro31:25.3		
+Pro31:25	Pro31:25.t4	word	honor	H1926	Pro31:25.4		
+Pro31:25	Pro31:25.t5	word	are	H3830	Pro31:25.5		
+Pro31:25	Pro31:25.t6	word	her	H3830	Pro31:25.6		
+Pro31:25	Pro31:25.t7	word	clothing,	H3830	Pro31:25.5		
+Pro31:25	Pro31:25.t8	Paragraph Start					
+Pro31:25	Pro31:25.t9	word	and	H7832	Pro31:25.7		
+Pro31:25	Pro31:25.t10	word	she	H7832	Pro31:25.8		
+Pro31:25	Pro31:25.t11	word	can	H7832	Pro31:25.8		
+Pro31:25	Pro31:25.t12	word	laugh	H7832	Pro31:25.8		
+Pro31:25	Pro31:25.t13	word	at	H3117	Pro31:25.9		
+Pro31:25	Pro31:25.t14	word	the	H3117	None		
+Pro31:25	Pro31:25.t15	word	days	H3117	Pro31:25.10		
+Pro31:25	Pro31:25.t16	word	to	H314	Pro31:25.11		
+Pro31:25	Pro31:25.t17	word	come.	H314	Pro31:25.11		
+Pro31:26	Pro31:26.t1	Paragraph Start					
+Pro31:26	Pro31:26.t2	word	She	H6605	Pro31:26.3		
+Pro31:26	Pro31:26.t3	word	opens	H6605	Pro31:26.3		
+Pro31:26	Pro31:26.t4	word	her	H6310	Pro31:26.1		
+Pro31:26	Pro31:26.t5	word	mouth	H6310	Pro31:26.1		
+Pro31:26	Pro31:26.t6	word	with	H2451	Pro31:26.4		
+Pro31:26	Pro31:26.t7	word	wisdom,	H2451	Pro31:26.5		
+Pro31:26	Pro31:26.t8	Paragraph Start					
+Pro31:26	Pro31:26.t9	word	and	H2617	Pro31:26.6		
+Pro31:26	Pro31:26.t10	word	faithful	H2617	Pro31:26.9		
+Pro31:26	Pro31:26.t11	word	instruction	H8451	Pro31:26.7		
+Pro31:26	Pro31:26.t12	word	is	H5921	Pro31:26.10		
+Pro31:26	Pro31:26.t13	word	on	H5921	Pro31:26.10		
+Pro31:26	Pro31:26.t14	word	her	H3956	Pro31:26.13		
+Pro31:26	Pro31:26.t15	word	tongue.	H3956	Pro31:26.12		
+Pro31:27	Pro31:27.t1	Paragraph Start					
+Pro31:27	Pro31:27.t2	word	She	H6822	Pro31:27.1		
+Pro31:27	Pro31:27.t3	word	watches	H6822	Pro31:27.1		
+Pro31:27	Pro31:27.t4	word	over	H6822	Pro31:27.1		
+Pro31:27	Pro31:27.t5	word	the	H1979	None		
+Pro31:27	Pro31:27.t6	word	affairs	H1979	Pro31:27.2		
+Pro31:27	Pro31:27.t7	word	of	H1004	Pro31:27.3		
+Pro31:27	Pro31:27.t8	word	her	H1004	Pro31:27.4		
+Pro31:27	Pro31:27.t9	word	household	H1004	Pro31:27.3		
+Pro31:27	Pro31:27.t10	Paragraph Start					
+Pro31:27	Pro31:27.t11	word	and	H3808	Pro31:27.8		
+Pro31:27	Pro31:27.t12	word	does	H3808	Pro31:27.8		
+Pro31:27	Pro31:27.t13	word	not	H3808	Pro31:27.8		
+Pro31:27	Pro31:27.t14	word	eat	H398	Pro31:27.9		
+Pro31:27	Pro31:27.t15	word	the	H3899	None		
+Pro31:27	Pro31:27.t16	word	bread	H3899	Pro31:27.6		
+Pro31:27	Pro31:27.t17	word	of	H6104	Pro31:27.7		
+Pro31:27	Pro31:27.t18	word	idleness.	H6104	Pro31:27.7		
+Pro31:28	Pro31:28.t1	Paragraph Start					
+Pro31:28	Pro31:28.t2	word	Her	H1121	Pro31:28.3		
+Pro31:28	Pro31:28.t3	word	children	H1121	Pro31:28.2		
+Pro31:28	Pro31:28.t4	word	rise	H6965	Pro31:28.1		
+Pro31:28	Pro31:28.t5	word	up	H6965	Pro31:28.1		
+Pro31:28	Pro31:28.t6	word	and	H833	Pro31:28.4		
+Pro31:28	Pro31:28.t7	word	call	H833	Pro31:28.5		
+Pro31:28	Pro31:28.t8	word	her	H833	Pro31:28.3		
+Pro31:28	Pro31:28.t9	word	blessed;	H833	Pro31:28.5		
+Pro31:28	Pro31:28.t10	Paragraph Start					
+Pro31:28	Pro31:28.t11	word	her	H1167	Pro31:28.6		
+Pro31:28	Pro31:28.t12	word	husband	H1167	Pro31:28.7		
+Pro31:28	Pro31:28.t13	word	praises	H1984	Pro31:28.10		
+Pro31:28	Pro31:28.t14	word	her	H1984	Pro31:28.8		
+Pro31:28	Pro31:28.t15	word	as	H1984	Pro31:28.10		
+Pro31:28	Pro31:28.t16	word	well:	H1984	Pro31:28.10		
+Pro31:29	Pro31:29.t1	Paragraph Start					
+Pro31:29	Pro31:29.t2	word	“Many	H7227	Pro31:29.1		
+Pro31:29	Pro31:29.t3	word	daughters	H1323	Pro31:29.2		
+Pro31:29	Pro31:29.t4	word	have	H6213	Pro31:29.3		
+Pro31:29	Pro31:29.t5	word	done	H6213	Pro31:29.3		
+Pro31:29	Pro31:29.t6	word	noble	H2428	Pro31:29.4		
+Pro31:29	Pro31:29.t7	word	things,	H2428	Pro31:29.4		
+Pro31:29	Pro31:29.t8	Paragraph Start					
+Pro31:29	Pro31:29.t9	word	but	H859	Pro31:29.5		
+Pro31:29	Pro31:29.t10	word	you	H859	Pro31:29.6		
+Pro31:29	Pro31:29.t11	word	surpass	H5927	Pro31:29.7		
+Pro31:29	Pro31:29.t12	word	them	H5921	Pro31:29.8		
+Pro31:29	Pro31:29.t13	word	all!”	H3605	Pro31:29.10		
+Pro31:30	Pro31:30.t1	Paragraph Start					
+Pro31:30	Pro31:30.t2	word	Charm	H2580	Pro31:30.3		
+Pro31:30	Pro31:30.t3	word	is	H8267	Pro31:30.1		
+Pro31:30	Pro31:30.t4	word	deceptive	H8267	Pro31:30.1		
+Pro31:30	Pro31:30.t5	word	and	H3308	Pro31:30.4		
+Pro31:30	Pro31:30.t6	word	beauty	H3308	Pro31:30.7		
+Pro31:30	Pro31:30.t7	word	is	H1892	Pro31:30.5		
+Pro31:30	Pro31:30.t8	word	fleeting,	H1892	Pro31:30.5		
+Pro31:30	Pro31:30.t9	Paragraph Start					
+Pro31:30	Pro31:30.t10	word	but	H802	Pro31:30.4		
+Pro31:30	Pro31:30.t11	word	a	H802			Pro31:30.2+Pro31:30.6
+Pro31:30	Pro31:30.t12	word	woman	H802	Pro31:30.8		
+Pro31:30	Pro31:30.t13	word	who	H3373	Pro31:30.9		
+Pro31:30	Pro31:30.t14	word	fears	H3373	Pro31:30.9		
+Pro31:30	Pro31:30.t15	word	the	H3068			Pro31:30.2+Pro31:30.6
+Pro31:30	Pro31:30.t16	word	LORD	H3068	Pro31:30.11		
+Pro31:30	Pro31:30.t17	word	is	H1984	Pro31:30.5		
+Pro31:30	Pro31:30.t18	word	to	H1984	Pro31:30.13		
+Pro31:30	Pro31:30.t19	word	be	H1984	Pro31:30.13		
+Pro31:30	Pro31:30.t20	word	praised.	H1984	Pro31:30.13		
+Pro31:31	Pro31:31.t1	Paragraph Start					
+Pro31:31	Pro31:31.t2	word	Give	H5414	Pro31:31.1		
+Pro31:31	Pro31:31.t3	word	her		Pro31:31.4		
+Pro31:31	Pro31:31.t4	word	the	H6529	None		
+Pro31:31	Pro31:31.t5	word	fruit	H6529	Pro31:31.6		
+Pro31:31	Pro31:31.t6	word	of	H3027	Pro31:31.7		
+Pro31:31	Pro31:31.t7	word	her	H3027	Pro31:31.8		
+Pro31:31	Pro31:31.t8	word	hands,	H3027	Pro31:31.7		
+Pro31:31	Pro31:31.t9	Paragraph Start					
+Pro31:31	Pro31:31.t10	word	and	H4639	Pro31:31.14		
+Pro31:31	Pro31:31.t11	word	let	H4639	Pro31:31.14		
+Pro31:31	Pro31:31.t12	word	her	H4639	Pro31:31.15		
+Pro31:31	Pro31:31.t13	word	works	H4639	Pro31:31.14		
+Pro31:31	Pro31:31.t14	word	praise	H1984	Pro31:31.10		
+Pro31:31	Pro31:31.t15	word	her	H1984	Pro31:31.11		
+Pro31:31	Pro31:31.t16	word	at	H8179	Pro31:31.12		
+Pro31:31	Pro31:31.t17	word	the	H8179	None		
+Pro31:31	Pro31:31.t18	word	gates.	H8179	Pro31:31.13		

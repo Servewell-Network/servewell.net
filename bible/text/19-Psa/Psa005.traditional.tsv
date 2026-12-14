@@ -1,0 +1,277 @@
+verse	id	kind	text	strongs	morpheme	resolved	candidates
+Psa5:0	Psa5:0.t1	Heading	Give Ear to My Words				
+Psa5:0	Psa5:0.t2	Paragraph Start					
+Psa5:0	Psa5:0.t3	word	For	H5329	Psa5:0.1		
+Psa5:0	Psa5:0.t4	word	the	H5329			Psa5:0.5
+Psa5:0	Psa5:0.t5	word	choirmaster,	H5329	Psa5:0.2		
+Psa5:0	Psa5:0.t6	word	to	H413	Psa5:0.3		
+Psa5:0	Psa5:0.t7	word	be	H413	Psa5:0.3		
+Psa5:0	Psa5:0.t8	word	accompanied	H413	Psa5:0.3		
+Psa5:0	Psa5:0.t9	word	by	H413	Psa5:0.3		
+Psa5:0	Psa5:0.t10	word	flutes.	H5155	Psa5:0.6		
+Psa5:0	Psa5:0.t11	word	A	H4210			Psa5:0.5
+Psa5:0	Psa5:0.t12	word	Psalm	H4210	Psa5:0.7		
+Psa5:0	Psa5:0.t13	word	of	H1732	Psa5:0.8		
+Psa5:0	Psa5:0.t14	word	David.	H1732	Psa5:0.9		
+Psa5:1	Psa5:1.t1	Paragraph Start					
+Psa5:1	Psa5:1.t2	word	Give	H238	Psa5:1.3		
+Psa5:1	Psa5:1.t3	word	ear	H238	Psa5:1.3		
+Psa5:1	Psa5:1.t4	word	to	H561	Psa5:1.1		
+Psa5:1	Psa5:1.t5	word	my	H561	Psa5:1.1		
+Psa5:1	Psa5:1.t6	word	words,	H561	Psa5:1.1		
+Psa5:1	Psa5:1.t7	word	O	H3068	Psa5:1.6		
+Psa5:1	Psa5:1.t8	word	LORD;	H3068	Psa5:1.6		
+Psa5:1	Psa5:1.t9	Paragraph Start					
+Psa5:1	Psa5:1.t10	word	consider	H995	Psa5:1.7		
+Psa5:1	Psa5:1.t11	word	my	H1901	Psa5:1.9		
+Psa5:1	Psa5:1.t12	word	groaning.	H1901	Psa5:1.9		
+Psa5:2	Psa5:2.t1	Paragraph Start					
+Psa5:2	Psa5:2.t2	word	Attend	H7181	Psa5:2.1		
+Psa5:2	Psa5:2.t3	word	to	H7181	Psa5:2.1		
+Psa5:2	Psa5:2.t4	word	the	H6963	None		
+Psa5:2	Psa5:2.t5	word	sound	H6963	Psa5:2.5		
+Psa5:2	Psa5:2.t6	word	of	H7773	Psa5:2.6		
+Psa5:2	Psa5:2.t7	word	my	H7773	Psa5:2.7		
+Psa5:2	Psa5:2.t8	word	cry,	H7773	Psa5:2.6		
+Psa5:2	Psa5:2.t9	Paragraph Start					
+Psa5:2	Psa5:2.t10	word	my	H4428	Psa5:2.9		
+Psa5:2	Psa5:2.t11	word	King	H4428	Psa5:2.8		
+Psa5:2	Psa5:2.t12	word	and	H430	Psa5:2.10		
+Psa5:2	Psa5:2.t13	word	my	H430	Psa5:2.12		
+Psa5:2	Psa5:2.t14	word	God,	H430	Psa5:2.11		
+Psa5:2	Psa5:2.t15	Paragraph Start					
+Psa5:2	Psa5:2.t16	word	for	H3588	Psa5:2.13		
+Psa5:2	Psa5:2.t17	word	to	H413	Psa5:2.15		
+Psa5:2	Psa5:2.t18	word	You	H413	Psa5:2.16		
+Psa5:2	Psa5:2.t19	word	I	H6419	Psa5:2.17		
+Psa5:2	Psa5:2.t20	word	pray.	H6419	Psa5:2.17		
+Psa5:3	Psa5:3.t1	Paragraph Start					
+Psa5:3	Psa5:3.t2	word	In	H1242	Psa5:3.2		
+Psa5:3	Psa5:3.t3	word	the	H1242	None		
+Psa5:3	Psa5:3.t4	word	morning,	H1242	Psa5:3.2		
+Psa5:3	Psa5:3.t5	word	O	H3068	Psa5:3.1		
+Psa5:3	Psa5:3.t6	word	LORD,	H3068	Psa5:3.1		
+Psa5:3	Psa5:3.t7	word	You	H8085	Psa5:3.10		
+Psa5:3	Psa5:3.t8	word	hear	H8085	Psa5:3.3		
+Psa5:3	Psa5:3.t9	word	my	H6963	Psa5:3.5		
+Psa5:3	Psa5:3.t10	word	voice;	H6963	Psa5:3.4		
+Psa5:3	Psa5:3.t11	Paragraph Start					
+Psa5:3	Psa5:3.t12	word	at	H1242	Psa5:3.6		
+Psa5:3	Psa5:3.t13	word	daybreak	H1242	Psa5:3.6		
+Psa5:3	Psa5:3.t14	word	I	H6186	Psa5:3.7		
+Psa5:3	Psa5:3.t15	word	lay	H6186	Psa5:3.7		
+Psa5:3	Psa5:3.t16	word	[my	H6186	None		
+Psa5:3	Psa5:3.t17	word	plea]	H6186	None		
+Psa5:3	Psa5:3.t18	word	before		Psa5:3.7		
+Psa5:3	Psa5:3.t19	word	You		Psa5:3.7		
+Psa5:3	Psa5:3.t20	Paragraph Start					
+Psa5:3	Psa5:3.t21	word	and	H6822	Psa5:3.12		
+Psa5:3	Psa5:3.t22	word	wait	H6822	Psa5:3.12		
+Psa5:3	Psa5:3.t23	word	in	H6822	Psa5:3.9		
+Psa5:3	Psa5:3.t24	word	expectation.	H6822	Psa5:3.12		
+Psa5:4	Psa5:4.t1	Paragraph Start					
+Psa5:4	Psa5:4.t2	word	For	H3588	Psa5:4.1		
+Psa5:4	Psa5:4.t3	word	You	H859	Psa5:4.9		
+Psa5:4	Psa5:4.t4	word	are	H3808	Psa5:4.3		
+Psa5:4	Psa5:4.t5	word	not	H3808	Psa5:4.3		
+Psa5:4	Psa5:4.t6	word	a	H410	None		
+Psa5:4	Psa5:4.t7	word	God	H410	Psa5:4.4		
+Psa5:4	Psa5:4.t8	word	who	H2655	Psa5:4.6		
+Psa5:4	Psa5:4.t9	word	delights	H2655	Psa5:4.6		
+Psa5:4	Psa5:4.t10	word	in	H7562	Psa5:4.7		
+Psa5:4	Psa5:4.t11	word	wickedness;	H7562	Psa5:4.7		
+Psa5:4	Psa5:4.t12	Paragraph Start					
+Psa5:4	Psa5:4.t13	word	no	H3808	Psa5:4.10		
+Psa5:4	Psa5:4.t14	word	evil	H7451	Psa5:4.13		
+Psa5:4	Psa5:4.t15	word	can	H1481	Psa5:4.11		
+Psa5:4	Psa5:4.t16	word	dwell	H1481	Psa5:4.11		
+Psa5:4	Psa5:4.t17	word	with	H1481	Psa5:4.11		
+Psa5:4	Psa5:4.t18	word	You.	H1481	Psa5:4.12		
+Psa5:5	Psa5:5.t1	Paragraph Start					
+Psa5:5	Psa5:5.t2	word	The	H1984	None		
+Psa5:5	Psa5:5.t3	word	boastful	H1984	Psa5:5.4		
+Psa5:5	Psa5:5.t4	word	cannot	H3808	Psa5:5.1		
+Psa5:5	Psa5:5.t5	word	stand	H3320	Psa5:5.3		
+Psa5:5	Psa5:5.t6	word	in	H5869	Psa5:5.7		
+Psa5:5	Psa5:5.t7	word	Your	H5869	Psa5:5.7		
+Psa5:5	Psa5:5.t8	word	presence;	H5869	Psa5:5.7		
+Psa5:5	Psa5:5.t9	Paragraph Start					
+Psa5:5	Psa5:5.t10	word	You	H8130	Psa5:5.9		
+Psa5:5	Psa5:5.t11	word	hate	H8130	Psa5:5.9		
+Psa5:5	Psa5:5.t12	word	all	H3605	Psa5:5.10		
+Psa5:5	Psa5:5.t13	word	workers	H6466	Psa5:5.12		
+Psa5:5	Psa5:5.t14	word	of	H205	Psa5:5.13		
+Psa5:5	Psa5:5.t15	word	iniquity.	H205	Psa5:5.13		
+Psa5:6	Psa5:6.t1	Paragraph Start					
+Psa5:6	Psa5:6.t2	word	You	H6	Psa5:6.1		
+Psa5:6	Psa5:6.t3	word	destroy	H6	Psa5:6.1		
+Psa5:6	Psa5:6.t4	word	those	H1696	Psa5:6.2		
+Psa5:6	Psa5:6.t5	word	who	H1696	Psa5:6.2		
+Psa5:6	Psa5:6.t6	word	tell	H1696	Psa5:6.2		
+Psa5:6	Psa5:6.t7	word	lies;	H3577	Psa5:6.3		
+Psa5:6	Psa5:6.t8	Paragraph Start					
+Psa5:6	Psa5:6.t9	word	the	H3068	None		
+Psa5:6	Psa5:6.t10	word	LORD	H3068	Psa5:6.11		
+Psa5:6	Psa5:6.t11	word	abhors	H8581	Psa5:6.9		
+Psa5:6	Psa5:6.t12	word	the	H376	None		
+Psa5:6	Psa5:6.t13	word	man	H376	Psa5:6.4		
+Psa5:6	Psa5:6.t14	word	of	H1818	Psa5:6.6		
+Psa5:6	Psa5:6.t15	word	bloodshed	H1818	Psa5:6.6		
+Psa5:6	Psa5:6.t16	word	and	H4820	Psa5:6.7		
+Psa5:6	Psa5:6.t17	word	deceit.	H4820	Psa5:6.8		
+Psa5:7	Psa5:7.t1	Paragraph Start					
+Psa5:7	Psa5:7.t2	word	But	H589	Psa5:7.1		
+Psa5:7	Psa5:7.t3	word	I	H589	Psa5:7.2		
+Psa5:7	Psa5:7.t4	word	will	H935	Psa5:7.7		
+Psa5:7	Psa5:7.t5	word	enter	H935	Psa5:7.7		
+Psa5:7	Psa5:7.t6	word	Your	H1004	Psa5:7.9		
+Psa5:7	Psa5:7.t7	word	house	H1004	Psa5:7.8		
+Psa5:7	Psa5:7.t8	Paragraph Start					
+Psa5:7	Psa5:7.t9	word	by	H7230	Psa5:7.3		
+Psa5:7	Psa5:7.t10	word	the	H7230	None		
+Psa5:7	Psa5:7.t11	word	abundance	H7230	Psa5:7.4		
+Psa5:7	Psa5:7.t12	word	of	H2617	Psa5:7.5		
+Psa5:7	Psa5:7.t13	word	Your	H2617	Psa5:7.6		
+Psa5:7	Psa5:7.t14	word	loving	H2617	Psa5:7.5		
+Psa5:7	Psa5:7.t15	word	devotion;	H2617	Psa5:7.5		
+Psa5:7	Psa5:7.t16	Footnotes	Forms of the Hebrew <i>chesed</i> are translated here and in most cases throughout the Scriptures as <i>loving devotion</i>; the range of meaning includes <i>love</i>, <i>goodness</i>, <i>kindness</i>, <i>faithfulness</i>, and <i>mercy</i>, as well as <i>loyalty to a covenant</i>.				
+Psa5:7	Psa5:7.t17	Paragraph Start					
+Psa5:7	Psa5:7.t18	word	in	H3374	Psa5:7.17		
+Psa5:7	Psa5:7.t19	word	reverence	H3374	Psa5:7.18		
+Psa5:7	Psa5:7.t20	word	I	H7812	Psa5:7.10		
+Psa5:7	Psa5:7.t21	word	will	H7812	Psa5:7.10		
+Psa5:7	Psa5:7.t22	word	bow	H7812	Psa5:7.10		
+Psa5:7	Psa5:7.t23	word	down	H7812	Psa5:7.10		
+Psa5:7	Psa5:7.t24	Paragraph Start					
+Psa5:7	Psa5:7.t25	word	toward	H413	Psa5:7.11		
+Psa5:7	Psa5:7.t26	word	Your	H6944	Psa5:7.16		
+Psa5:7	Psa5:7.t27	word	holy	H6944	Psa5:7.15		
+Psa5:7	Psa5:7.t28	word	temple.	H1964	Psa5:7.13		
+Psa5:8	Psa5:8.t1	Paragraph Start					
+Psa5:8	Psa5:8.t2	word	Lead	H5148	Psa5:8.3		
+Psa5:8	Psa5:8.t3	word	me,	H5148	Psa5:8.3		
+Psa5:8	Psa5:8.t4	word	O	H3068	Psa5:8.1		
+Psa5:8	Psa5:8.t5	word	LORD,	H3068	Psa5:8.1		
+Psa5:8	Psa5:8.t6	word	in	H6666	Psa5:8.5		
+Psa5:8	Psa5:8.t7	word	Your	H6666	Psa5:8.7		
+Psa5:8	Psa5:8.t8	word	righteousness	H6666	Psa5:8.6		
+Psa5:8	Psa5:8.t9	Paragraph Start					
+Psa5:8	Psa5:8.t10	word	because	H4616	Psa5:8.8		
+Psa5:8	Psa5:8.t11	word	of	H4616	Psa5:8.5		
+Psa5:8	Psa5:8.t12	word	my	H8324	Psa5:8.10		
+Psa5:8	Psa5:8.t13	word	enemies;	H8324	Psa5:8.9		
+Psa5:8	Psa5:8.t14	Paragraph Start					
+Psa5:8	Psa5:8.t15	word	make	H3474	Psa5:8.11		
+Psa5:8	Psa5:8.t16	word	straight	H3474	Psa5:8.11		
+Psa5:8	Psa5:8.t17	word	Your	H1870	Psa5:8.15		
+Psa5:8	Psa5:8.t18	word	way	H1870	Psa5:8.15		
+Psa5:8	Psa5:8.t19	word	before	H6440	Psa5:8.13		
+Psa5:8	Psa5:8.t20	word	me.	H6440	Psa5:8.13		
+Psa5:9	Psa5:9.t1	Paragraph Start					
+Psa5:9	Psa5:9.t2	word	For	H3588	Psa5:9.1		
+Psa5:9	Psa5:9.t3	word	not	H369	Psa5:9.2		
+Psa5:9	Psa5:9.t4	word	a	H369	None		
+Psa5:9	Psa5:9.t5	word	word	H369	Psa5:9.2		
+Psa5:9	Psa5:9.t6	word	they	H6310	Psa5:9.4		
+Psa5:9	Psa5:9.t7	word	speak	H6310	Psa5:9.4		
+Psa5:9	Psa5:9.t8	word	can	H3559	Psa5:9.6		
+Psa5:9	Psa5:9.t9	word	be	H3559	Psa5:9.6		
+Psa5:9	Psa5:9.t10	word	trusted;	H3559	Psa5:9.6		
+Psa5:9	Psa5:9.t11	Paragraph Start					
+Psa5:9	Psa5:9.t12	word	destruction	H1942	Psa5:9.9		
+Psa5:9	Psa5:9.t13	word	[lies]	H7130	None		
+Psa5:9	Psa5:9.t14	word	within	H7130	Psa5:9.7		
+Psa5:9	Psa5:9.t15	word	them.	H7130	Psa5:9.7		
+Psa5:9	Psa5:9.t16	Paragraph Start					
+Psa5:9	Psa5:9.t17	word	Their	H1627	Psa5:9.14		
+Psa5:9	Psa5:9.t18	word	throats	H1627	Psa5:9.13		
+Psa5:9	Psa5:9.t19	word	are	H6605	Psa5:9.12		
+Psa5:9	Psa5:9.t20	word	open	H6605	Psa5:9.12		
+Psa5:9	Psa5:9.t21	word	graves;	H6913	Psa5:9.10		
+Psa5:9	Psa5:9.t22	Paragraph Start					
+Psa5:9	Psa5:9.t23	word	their	H3956	Psa5:9.16		
+Psa5:9	Psa5:9.t24	word	tongues	H3956	Psa5:9.15		
+Psa5:9	Psa5:9.t25	word	practice	H2505	Psa5:9.17		
+Psa5:9	Psa5:9.t26	word	deceit.	H2505	Psa5:9.17		
+Psa5:9	Psa5:9.t27	Footnotes	Or <i>flattery</i>; cited in Romans 3:13				
+Psa5:10	Psa5:10.t1	Paragraph Start					
+Psa5:10	Psa5:10.t2	word	Declare	H816	Psa5:10.1		
+Psa5:10	Psa5:10.t3	word	them	H816	Psa5:10.2		
+Psa5:10	Psa5:10.t4	word	guilty,	H816	Psa5:10.1		
+Psa5:10	Psa5:10.t5	word	O	H430	Psa5:10.4		
+Psa5:10	Psa5:10.t6	word	God;	H430	Psa5:10.4		
+Psa5:10	Psa5:10.t7	Paragraph Start					
+Psa5:10	Psa5:10.t8	word	let	H5307	Psa5:10.5		
+Psa5:10	Psa5:10.t9	word	them	H5307	Psa5:10.5		
+Psa5:10	Psa5:10.t10	word	fall	H5307	Psa5:10.5		
+Psa5:10	Psa5:10.t11	word	by	H4156	Psa5:10.6		
+Psa5:10	Psa5:10.t12	word	their	H4156	Psa5:10.8		
+Psa5:10	Psa5:10.t13	word	own	H4156	Psa5:10.7		
+Psa5:10	Psa5:10.t14	word	devices.	H4156	Psa5:10.7		
+Psa5:10	Psa5:10.t15	Paragraph Start					
+Psa5:10	Psa5:10.t16	word	Drive	H5080	Psa5:10.13		
+Psa5:10	Psa5:10.t17	word	them	H5080	Psa5:10.14		
+Psa5:10	Psa5:10.t18	word	out	H5080	Psa5:10.13		
+Psa5:10	Psa5:10.t19	word	for	H7230	Psa5:10.9		
+Psa5:10	Psa5:10.t20	word	their	H7230	Psa5:10.10		
+Psa5:10	Psa5:10.t21	word	many	H7230	Psa5:10.10		
+Psa5:10	Psa5:10.t22	word	transgressions,	H6588	Psa5:10.11		
+Psa5:10	Psa5:10.t23	Paragraph Start					
+Psa5:10	Psa5:10.t24	word	for	H3588	Psa5:10.15		
+Psa5:10	Psa5:10.t25	word	they	H4784	Psa5:10.17		
+Psa5:10	Psa5:10.t26	word	have	H4784	Psa5:10.17		
+Psa5:10	Psa5:10.t27	word	rebelled	H4784	Psa5:10.17		
+Psa5:10	Psa5:10.t28	word	against		Psa5:10.18		
+Psa5:10	Psa5:10.t29	word	You.		Psa5:10.19		
+Psa5:11	Psa5:11.t1	Paragraph Start					
+Psa5:11	Psa5:11.t2	word	But	H3605	Psa5:11.1		
+Psa5:11	Psa5:11.t3	word	let	H3605	Psa5:11.2		
+Psa5:11	Psa5:11.t4	word	all	H3605	Psa5:11.3		
+Psa5:11	Psa5:11.t5	word	who	H2620	Psa5:11.5		
+Psa5:11	Psa5:11.t6	word	take	H2620	Psa5:11.5		
+Psa5:11	Psa5:11.t7	word	refuge	H2620	Psa5:11.5		
+Psa5:11	Psa5:11.t8	word	in		Psa5:11.5		
+Psa5:11	Psa5:11.t9	word	You		Psa5:11.5		
+Psa5:11	Psa5:11.t10	word	rejoice;	H8055	Psa5:11.2		
+Psa5:11	Psa5:11.t11	Paragraph Start					
+Psa5:11	Psa5:11.t12	word	let	H7442	Psa5:11.2		
+Psa5:11	Psa5:11.t13	word	them	H7442	Psa5:11.14		
+Psa5:11	Psa5:11.t14	word	ever	H7442	Psa5:11.9		
+Psa5:11	Psa5:11.t15	word	shout	H7442	Psa5:11.10		
+Psa5:11	Psa5:11.t16	word	for	H7442	Psa5:11.8		
+Psa5:11	Psa5:11.t17	word	joy.	H7442	Psa5:11.10		
+Psa5:11	Psa5:11.t18	Paragraph Start					
+Psa5:11	Psa5:11.t19	word	May	H5526	Psa5:11.12		
+Psa5:11	Psa5:11.t20	word	You	H5526	Psa5:11.12		
+Psa5:11	Psa5:11.t21	word	shelter	H5526	Psa5:11.12		
+Psa5:11	Psa5:11.t22	word	them,	H5921	Psa5:11.14		
+Psa5:11	Psa5:11.t23	Paragraph Start					
+Psa5:11	Psa5:11.t24	word	that	H157	Psa5:11.15		
+Psa5:11	Psa5:11.t25	word	those	H157	Psa5:11.19		
+Psa5:11	Psa5:11.t26	word	who	H157	Psa5:11.19		
+Psa5:11	Psa5:11.t27	word	love	H157	Psa5:11.19		
+Psa5:11	Psa5:11.t28	word	Your	H8034	Psa5:11.21		
+Psa5:11	Psa5:11.t29	word	name	H8034	Psa5:11.20		
+Psa5:11	Psa5:11.t30	word	may	H5970	Psa5:11.12		
+Psa5:11	Psa5:11.t31	word	rejoice	H5970	Psa5:11.2		
+Psa5:11	Psa5:11.t32	word	in		Psa5:11.17		
+Psa5:11	Psa5:11.t33	word	You.		Psa5:11.18		
+Psa5:12	Psa5:12.t1	Paragraph Start					
+Psa5:12	Psa5:12.t2	word	For	H3588	Psa5:12.1		
+Psa5:12	Psa5:12.t3	word	surely	H3588	Psa5:12.1		
+Psa5:12	Psa5:12.t4	word	You,	H859	Psa5:12.3		
+Psa5:12	Psa5:12.t5	word	O	H3068	Psa5:12.6		
+Psa5:12	Psa5:12.t6	word	LORD,	H3068	Psa5:12.6		
+Psa5:12	Psa5:12.t7	word	bless	H1288	Psa5:12.4		
+Psa5:12	Psa5:12.t8	word	the	H6662	None		
+Psa5:12	Psa5:12.t9	word	righteous;	H6662	Psa5:12.5		
+Psa5:12	Psa5:12.t10	Paragraph Start					
+Psa5:12	Psa5:12.t11	word	You	H5849	Psa5:12.10		
+Psa5:12	Psa5:12.t12	word	surround	H5849	Psa5:12.10		
+Psa5:12	Psa5:12.t13	word	them	H5849	Psa5:12.10		
+Psa5:12	Psa5:12.t14	word	with	H6793	Psa5:12.7		
+Psa5:12	Psa5:12.t15	word	the	H6793	None		
+Psa5:12	Psa5:12.t16	word	shield	H6793	Psa5:12.8		
+Psa5:12	Psa5:12.t17	word	of	H7522	Psa5:12.9		
+Psa5:12	Psa5:12.t18	word	Your	H7522	Psa5:12.9		
+Psa5:12	Psa5:12.t19	word	favor.	H7522	Psa5:12.9		

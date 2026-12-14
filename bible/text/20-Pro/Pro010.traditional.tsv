@@ -1,0 +1,568 @@
+verse	id	kind	text	strongs	morpheme	resolved	candidates
+Pro10:1	Pro10:1.t1	Heading	Solomon’s Proverbs: The Wise Son				
+Pro10:1	Pro10:1.t2	Paragraph Start					
+Pro10:1	Pro10:1.t3	word	The	H4912	None		
+Pro10:1	Pro10:1.t4	word	proverbs	H4912	Pro10:1.1		
+Pro10:1	Pro10:1.t5	word	of	H8010	Pro10:1.2		
+Pro10:1	Pro10:1.t6	word	Solomon:	H8010	Pro10:1.2		
+Pro10:1	Pro10:1.t7	Paragraph Start					
+Pro10:1	Pro10:1.t8	word	A	H2450	None		
+Pro10:1	Pro10:1.t9	word	wise	H2450	Pro10:1.5		
+Pro10:1	Pro10:1.t10	word	son	H1121	Pro10:1.10		
+Pro10:1	Pro10:1.t11	word	brings	H8055	Pro10:1.6		
+Pro10:1	Pro10:1.t12	word	joy	H8055	Pro10:1.6		
+Pro10:1	Pro10:1.t13	word	to	H1	Pro10:1.8		
+Pro10:1	Pro10:1.t14	word	his	H1	Pro10:1.8		
+Pro10:1	Pro10:1.t15	word	father,	H1	Pro10:1.8		
+Pro10:1	Pro10:1.t16	Paragraph Start					
+Pro10:1	Pro10:1.t17	word	but	H3684	Pro10:1.11		
+Pro10:1	Pro10:1.t18	word	a	H3684	None		
+Pro10:1	Pro10:1.t19	word	foolish	H3684	Pro10:1.11		
+Pro10:1	Pro10:1.t20	word	son	H1121	Pro10:1.10		
+Pro10:1	Pro10:1.t21	word	grief	H8424	Pro10:1.12		
+Pro10:1	Pro10:1.t22	word	to	H517	Pro10:1.13		
+Pro10:1	Pro10:1.t23	word	his	H517	Pro10:1.13		
+Pro10:1	Pro10:1.t24	word	mother.	H517	Pro10:1.13		
+Pro10:2	Pro10:2.t1	Paragraph Start					
+Pro10:2	Pro10:2.t2	word	Ill-gotten	H7562	Pro10:2.5		
+Pro10:2	Pro10:2.t3	word	treasures	H214	Pro10:2.4		
+Pro10:2	Pro10:2.t4	word	profit	H3276	Pro10:2.3		
+Pro10:2	Pro10:2.t5	word	nothing,	H3808	Pro10:2.1		
+Pro10:2	Pro10:2.t6	Paragraph Start					
+Pro10:2	Pro10:2.t7	word	but	H6666	Pro10:2.7		
+Pro10:2	Pro10:2.t8	word	righteousness	H6666	Pro10:2.7		
+Pro10:2	Pro10:2.t9	word	brings	H5337	Pro10:2.8		
+Pro10:2	Pro10:2.t10	word	deliverance	H5337	Pro10:2.8		
+Pro10:2	Pro10:2.t11	word	from	H4194	Pro10:2.9		
+Pro10:2	Pro10:2.t12	word	death.	H4194	Pro10:2.10		
+Pro10:3	Pro10:3.t1	Paragraph Start					
+Pro10:3	Pro10:3.t2	word	The	H3068	None		
+Pro10:3	Pro10:3.t3	word	LORD	H3068	Pro10:3.4		
+Pro10:3	Pro10:3.t4	word	does	H3808	Pro10:3.1		
+Pro10:3	Pro10:3.t5	word	not	H3808	Pro10:3.1		
+Pro10:3	Pro10:3.t6	word	let	H6662	Pro10:3.6		
+Pro10:3	Pro10:3.t7	word	the	H6662	None		
+Pro10:3	Pro10:3.t8	word	righteous	H6662	Pro10:3.6		
+Pro10:3	Pro10:3.t9	word	go	H7456	Pro10:3.3		
+Pro10:3	Pro10:3.t10	word	hungry,	H7456	Pro10:3.3		
+Pro10:3	Pro10:3.t11	Paragraph Start					
+Pro10:3	Pro10:3.t12	word	but	H1920	Pro10:3.7		
+Pro10:3	Pro10:3.t13	word	He	H1920	Pro10:3.10		
+Pro10:3	Pro10:3.t14	word	denies	H1920	Pro10:3.10		
+Pro10:3	Pro10:3.t15	word	the	H1942	None		
+Pro10:3	Pro10:3.t16	word	craving	H1942	Pro10:3.8		
+Pro10:3	Pro10:3.t17	word	of	H7563	Pro10:3.5		
+Pro10:3	Pro10:3.t18	word	the	H7563	None		
+Pro10:3	Pro10:3.t19	word	wicked.	H7563	Pro10:3.9		
+Pro10:4	Pro10:4.t1	Paragraph Start					
+Pro10:4	Pro10:4.t2	word	Idle	H7423	Pro10:4.5		
+Pro10:4	Pro10:4.t3	word	hands	H3709	Pro10:4.3		
+Pro10:4	Pro10:4.t4	word	make	H6213	Pro10:4.2		
+Pro10:4	Pro10:4.t5	word	one	H7326	Pro10:4.1		
+Pro10:4	Pro10:4.t6	word	poor,	H7326	Pro10:4.1		
+Pro10:4	Pro10:4.t7	Paragraph Start					
+Pro10:4	Pro10:4.t8	word	but	H2742	Pro10:4.8		
+Pro10:4	Pro10:4.t9	word	diligent	H2742	Pro10:4.8		
+Pro10:4	Pro10:4.t10	word	hands	H3027	Pro10:4.7		
+Pro10:4	Pro10:4.t11	word	bring	H6238	Pro10:4.9		
+Pro10:4	Pro10:4.t12	word	wealth.	H6238	Pro10:4.9		
+Pro10:5	Pro10:5.t1	Paragraph Start					
+Pro10:5	Pro10:5.t2	word	He	H103	Pro10:5.1		
+Pro10:5	Pro10:5.t3	word	who	H103	Pro10:5.1		
+Pro10:5	Pro10:5.t4	word	gathers	H103	Pro10:5.1		
+Pro10:5	Pro10:5.t5	word	in	H7019	Pro10:5.2		
+Pro10:5	Pro10:5.t6	word	summer	H7019	Pro10:5.3		
+Pro10:5	Pro10:5.t7	word	[is]	H7919	None		
+Pro10:5	Pro10:5.t8	word	a	H7919	None		
+Pro10:5	Pro10:5.t9	word	wise	H7919	Pro10:5.5		
+Pro10:5	Pro10:5.t10	word	son,	H1121	Pro10:5.4		
+Pro10:5	Pro10:5.t11	Paragraph Start					
+Pro10:5	Pro10:5.t12	word	[but]	H7290	None		
+Pro10:5	Pro10:5.t13	word	he	H7290	Pro10:5.6		
+Pro10:5	Pro10:5.t14	word	who	H7290	Pro10:5.6		
+Pro10:5	Pro10:5.t15	word	sleeps	H7290	Pro10:5.6		
+Pro10:5	Pro10:5.t16	word	during	H7105	Pro10:5.7		
+Pro10:5	Pro10:5.t17	word	harvest	H7105	Pro10:5.8		
+Pro10:5	Pro10:5.t18	word	is	H954	Pro10:5.10		
+Pro10:5	Pro10:5.t19	word	a	H954	None		
+Pro10:5	Pro10:5.t20	word	disgraceful	H954	Pro10:5.10		
+Pro10:5	Pro10:5.t21	word	son.	H1121	Pro10:5.9		
+Pro10:6	Pro10:6.t1	Paragraph Start					
+Pro10:6	Pro10:6.t2	word	Blessings	H1293	Pro10:6.1		
+Pro10:6	Pro10:6.t3	word	are	H7218	Pro10:6.3		
+Pro10:6	Pro10:6.t4	word	on	H7218	Pro10:6.3		
+Pro10:6	Pro10:6.t5	word	the	H7218	None		
+Pro10:6	Pro10:6.t6	word	head	H7218	Pro10:6.3		
+Pro10:6	Pro10:6.t7	word	of	H6662	Pro10:6.4		
+Pro10:6	Pro10:6.t8	word	the	H6662	None		
+Pro10:6	Pro10:6.t9	word	righteous,	H6662	Pro10:6.4		
+Pro10:6	Pro10:6.t10	Paragraph Start					
+Pro10:6	Pro10:6.t11	word	but	H6310	Pro10:6.5		
+Pro10:6	Pro10:6.t12	word	the	H6310	None		
+Pro10:6	Pro10:6.t13	word	mouth	H6310	Pro10:6.6		
+Pro10:6	Pro10:6.t14	word	of	H7563	Pro10:6.7		
+Pro10:6	Pro10:6.t15	word	the	H7563	None		
+Pro10:6	Pro10:6.t16	word	wicked	H7563	Pro10:6.7		
+Pro10:6	Pro10:6.t17	word	conceals	H3680	Pro10:6.8		
+Pro10:6	Pro10:6.t18	word	violence.	H2555	Pro10:6.9		
+Pro10:6	Pro10:6.t19	Footnotes	Or <i>but violence covers the mouth of the wicked</i>; also in verse 11				
+Pro10:7	Pro10:7.t1	Paragraph Start					
+Pro10:7	Pro10:7.t2	word	The	H2143	None		
+Pro10:7	Pro10:7.t3	word	memory	H2143	Pro10:7.1		
+Pro10:7	Pro10:7.t4	word	of	H6662	Pro10:7.2		
+Pro10:7	Pro10:7.t5	word	the	H6662	None		
+Pro10:7	Pro10:7.t6	word	righteous	H6662	Pro10:7.2		
+Pro10:7	Pro10:7.t7	word	is	H1293	Pro10:7.4		
+Pro10:7	Pro10:7.t8	word	a	H1293	None		
+Pro10:7	Pro10:7.t9	word	blessing,	H1293	Pro10:7.4		
+Pro10:7	Pro10:7.t10	Paragraph Start					
+Pro10:7	Pro10:7.t11	word	but	H8034	Pro10:7.5		
+Pro10:7	Pro10:7.t12	word	the	H8034	None		
+Pro10:7	Pro10:7.t13	word	name	H8034	Pro10:7.6		
+Pro10:7	Pro10:7.t14	word	of	H7563	Pro10:7.7		
+Pro10:7	Pro10:7.t15	word	the	H7563	None		
+Pro10:7	Pro10:7.t16	word	wicked	H7563	Pro10:7.7		
+Pro10:7	Pro10:7.t17	word	will	H7537	Pro10:7.8		
+Pro10:7	Pro10:7.t18	word	rot.	H7537	Pro10:7.8		
+Pro10:8	Pro10:8.t1	Paragraph Start					
+Pro10:8	Pro10:8.t2	word	A	H2450	None		
+Pro10:8	Pro10:8.t3	word	wise	H2450	Pro10:8.1		
+Pro10:8	Pro10:8.t4	word	heart	H3820	Pro10:8.3		
+Pro10:8	Pro10:8.t5	word	will	H3947	Pro10:8.4		
+Pro10:8	Pro10:8.t6	word	receive	H3947	Pro10:8.4		
+Pro10:8	Pro10:8.t7	word	commandments,	H4687	Pro10:8.5		
+Pro10:8	Pro10:8.t8	Paragraph Start					
+Pro10:8	Pro10:8.t9	word	but	H191	Pro10:8.6		
+Pro10:8	Pro10:8.t10	word	foolish	H191	Pro10:8.7		
+Pro10:8	Pro10:8.t11	word	lips	H8193	Pro10:8.8		
+Pro10:8	Pro10:8.t12	word	will	H3832	Pro10:8.9		
+Pro10:8	Pro10:8.t13	word	come	H3832	Pro10:8.9		
+Pro10:8	Pro10:8.t14	word	to	H3832	Pro10:8.9		
+Pro10:8	Pro10:8.t15	word	ruin.	H3832	Pro10:8.9		
+Pro10:9	Pro10:9.t1	Paragraph Start					
+Pro10:9	Pro10:9.t2	word	He	H1980	Pro10:9.1		
+Pro10:9	Pro10:9.t3	word	who	H1980	Pro10:9.1		
+Pro10:9	Pro10:9.t4	word	walks	H1980	Pro10:9.1		
+Pro10:9	Pro10:9.t5	word	in	H8537	Pro10:9.2		
+Pro10:9	Pro10:9.t6	word	integrity	H8537	Pro10:9.3		
+Pro10:9	Pro10:9.t7	word	walks	H1980	Pro10:9.4		
+Pro10:9	Pro10:9.t8	word	securely,	H983	Pro10:9.5		
+Pro10:9	Pro10:9.t9	Paragraph Start					
+Pro10:9	Pro10:9.t10	word	but	H6140	Pro10:9.6		
+Pro10:9	Pro10:9.t11	word	he	H6140	Pro10:9.7		
+Pro10:9	Pro10:9.t12	word	who	H6140	Pro10:9.7		
+Pro10:9	Pro10:9.t13	word	perverts	H6140	Pro10:9.7		
+Pro10:9	Pro10:9.t14	word	his	H1870	Pro10:9.9		
+Pro10:9	Pro10:9.t15	word	ways	H1870	Pro10:9.8		
+Pro10:9	Pro10:9.t16	word	will	H3045	Pro10:9.10		
+Pro10:9	Pro10:9.t17	word	be	H3045	Pro10:9.10		
+Pro10:9	Pro10:9.t18	word	found	H3045	Pro10:9.10		
+Pro10:9	Pro10:9.t19	word	out.	H3045	Pro10:9.10		
+Pro10:10	Pro10:10.t1	Paragraph Start					
+Pro10:10	Pro10:10.t2	word	He	H7169	Pro10:10.1		
+Pro10:10	Pro10:10.t3	word	who	H7169	Pro10:10.1		
+Pro10:10	Pro10:10.t4	word	winks	H7169	Pro10:10.1		
+Pro10:10	Pro10:10.t5	word	the	H5869	None		
+Pro10:10	Pro10:10.t6	word	eye	H5869	Pro10:10.2		
+Pro10:10	Pro10:10.t7	word	causes	H5414	Pro10:10.3		
+Pro10:10	Pro10:10.t8	word	grief,	H6094	Pro10:10.4		
+Pro10:10	Pro10:10.t9	Paragraph Start					
+Pro10:10	Pro10:10.t10	word	and	H191	Pro10:10.5		
+Pro10:10	Pro10:10.t11	word	foolish	H191	Pro10:10.6		
+Pro10:10	Pro10:10.t12	word	lips	H8193	Pro10:10.7		
+Pro10:10	Pro10:10.t13	word	will	H3832	Pro10:10.8		
+Pro10:10	Pro10:10.t14	word	come	H3832	Pro10:10.8		
+Pro10:10	Pro10:10.t15	word	to	H3832	Pro10:10.8		
+Pro10:10	Pro10:10.t16	word	ruin.	H3832	Pro10:10.8		
+Pro10:10	Pro10:10.t17	Footnotes	Or <i>babbling fools will fall</i>				
+Pro10:11	Pro10:11.t1	Paragraph Start					
+Pro10:11	Pro10:11.t2	word	The	H6310	None		
+Pro10:11	Pro10:11.t3	word	mouth	H6310	Pro10:11.3		
+Pro10:11	Pro10:11.t4	word	of	H6662	Pro10:11.6		
+Pro10:11	Pro10:11.t5	word	the	H6662	None		
+Pro10:11	Pro10:11.t6	word	righteous	H6662	Pro10:11.4		
+Pro10:11	Pro10:11.t7	word	is	H4726	Pro10:11.1		
+Pro10:11	Pro10:11.t8	word	a	H4726	None		
+Pro10:11	Pro10:11.t9	word	fountain	H4726	Pro10:11.1		
+Pro10:11	Pro10:11.t10	word	of	H2416	Pro10:11.2		
+Pro10:11	Pro10:11.t11	word	life,	H2416	Pro10:11.2		
+Pro10:11	Pro10:11.t12	Paragraph Start					
+Pro10:11	Pro10:11.t13	word	but	H6310	Pro10:11.3		
+Pro10:11	Pro10:11.t14	word	the	H6310	None		
+Pro10:11	Pro10:11.t15	word	mouth	H6310	Pro10:11.3		
+Pro10:11	Pro10:11.t16	word	of	H7563	Pro10:11.6		
+Pro10:11	Pro10:11.t17	word	the	H7563	None		
+Pro10:11	Pro10:11.t18	word	wicked	H7563	Pro10:11.7		
+Pro10:11	Pro10:11.t19	word	conceals	H3680	Pro10:11.8		
+Pro10:11	Pro10:11.t20	word	violence.	H2555	Pro10:11.9		
+Pro10:12	Pro10:12.t1	Paragraph Start					
+Pro10:12	Pro10:12.t2	word	Hatred	H8135	Pro10:12.1		
+Pro10:12	Pro10:12.t3	word	stirs	H5782	Pro10:12.2		
+Pro10:12	Pro10:12.t4	word	up	H5782	Pro10:12.2		
+Pro10:12	Pro10:12.t5	word	dissension,	H4090	Pro10:12.3		
+Pro10:12	Pro10:12.t6	Paragraph Start					
+Pro10:12	Pro10:12.t7	word	but	H160	Pro10:12.10		
+Pro10:12	Pro10:12.t8	word	love	H160	Pro10:12.10		
+Pro10:12	Pro10:12.t9	word	covers	H3680	Pro10:12.9		
+Pro10:12	Pro10:12.t10	word	all	H3605	Pro10:12.6		
+Pro10:12	Pro10:12.t11	word	transgressions.	H6588	Pro10:12.8		
+Pro10:12	Pro10:12.t12	Footnotes	See 1 Peter 4:8				
+Pro10:13	Pro10:13.t1	Paragraph Start					
+Pro10:13	Pro10:13.t2	word	Wisdom	H2451	Pro10:13.5		
+Pro10:13	Pro10:13.t3	word	is	H4672	Pro10:13.4		
+Pro10:13	Pro10:13.t4	word	found	H4672	Pro10:13.4		
+Pro10:13	Pro10:13.t5	word	on	H8193	Pro10:13.2		
+Pro10:13	Pro10:13.t6	word	the	H8193	None		
+Pro10:13	Pro10:13.t7	word	lips	H8193	Pro10:13.2		
+Pro10:13	Pro10:13.t8	word	of	H995	Pro10:13.3		
+Pro10:13	Pro10:13.t9	word	the	H995	None		
+Pro10:13	Pro10:13.t10	word	discerning,	H995	Pro10:13.3		
+Pro10:13	Pro10:13.t11	Paragraph Start					
+Pro10:13	Pro10:13.t12	word	but	H7626	Pro10:13.7		
+Pro10:13	Pro10:13.t13	word	a	H7626	None		
+Pro10:13	Pro10:13.t14	word	rod	H7626	Pro10:13.7		
+Pro10:13	Pro10:13.t15	word	is	H1460	Pro10:13.4		
+Pro10:13	Pro10:13.t16	word	for	H1460	Pro10:13.8		
+Pro10:13	Pro10:13.t17	word	the	H1460	None		
+Pro10:13	Pro10:13.t18	word	back	H1460	Pro10:13.9		
+Pro10:13	Pro10:13.t19	word	of	H2638	Pro10:13.10		
+Pro10:13	Pro10:13.t20	word	him	H2638	Pro10:13.10		
+Pro10:13	Pro10:13.t21	word	who	H2638	Pro10:13.10		
+Pro10:13	Pro10:13.t22	word	lacks	H2638	Pro10:13.10		
+Pro10:13	Pro10:13.t23	word	judgment.	H3820	Pro10:13.12		
+Pro10:14	Pro10:14.t1	Paragraph Start					
+Pro10:14	Pro10:14.t2	word	The	H2450	None		
+Pro10:14	Pro10:14.t3	word	wise	H2450	Pro10:14.1		
+Pro10:14	Pro10:14.t4	word	store	H6845	Pro10:14.2		
+Pro10:14	Pro10:14.t5	word	up	H6845	Pro10:14.2		
+Pro10:14	Pro10:14.t6	word	knowledge,	H1847	Pro10:14.4		
+Pro10:14	Pro10:14.t7	Paragraph Start					
+Pro10:14	Pro10:14.t8	word	but	H6310	Pro10:14.5		
+Pro10:14	Pro10:14.t9	word	the	H6310	None		
+Pro10:14	Pro10:14.t10	word	mouth	H6310	Pro10:14.6		
+Pro10:14	Pro10:14.t11	word	of	H191	Pro10:14.8		
+Pro10:14	Pro10:14.t12	word	the	H191	None		
+Pro10:14	Pro10:14.t13	word	fool	H191	Pro10:14.8		
+Pro10:14	Pro10:14.t14	word	invites	H7138	Pro10:14.10		
+Pro10:14	Pro10:14.t15	word	destruction.	H4288	Pro10:14.9		
+Pro10:15	Pro10:15.t1	Paragraph Start					
+Pro10:15	Pro10:15.t2	word	The	H1952	None		
+Pro10:15	Pro10:15.t3	word	wealth	H1952	Pro10:15.1		
+Pro10:15	Pro10:15.t4	word	of	H6223	Pro10:15.2		
+Pro10:15	Pro10:15.t5	word	the	H6223	None		
+Pro10:15	Pro10:15.t6	word	rich	H6223	Pro10:15.2		
+Pro10:15	Pro10:15.t7	word	man	H6223	Pro10:15.2		
+Pro10:15	Pro10:15.t8	word	is	H5797	Pro10:15.4		
+Pro10:15	Pro10:15.t9	word	his	H5797	Pro10:15.5		
+Pro10:15	Pro10:15.t10	word	fortified	H5797	Pro10:15.4		
+Pro10:15	Pro10:15.t11	word	city,	H7151	Pro10:15.3		
+Pro10:15	Pro10:15.t12	Paragraph Start					
+Pro10:15	Pro10:15.t13	word	but	H7389	Pro10:15.8		
+Pro10:15	Pro10:15.t14	word	poverty	H7389	Pro10:15.8		
+Pro10:15	Pro10:15.t15	word	is	H4288	Pro10:15.6		
+Pro10:15	Pro10:15.t16	word	the	H4288	None		
+Pro10:15	Pro10:15.t17	word	ruin	H4288	Pro10:15.6		
+Pro10:15	Pro10:15.t18	word	of	H1800	Pro10:15.7		
+Pro10:15	Pro10:15.t19	word	the	H1800	None		
+Pro10:15	Pro10:15.t20	word	poor.	H1800	Pro10:15.7		
+Pro10:16	Pro10:16.t1	Paragraph Start					
+Pro10:16	Pro10:16.t2	word	The	H6468	None		
+Pro10:16	Pro10:16.t3	word	labor	H6468	Pro10:16.1		
+Pro10:16	Pro10:16.t4	word	of	H6662	Pro10:16.2		
+Pro10:16	Pro10:16.t5	word	the	H6662	None		
+Pro10:16	Pro10:16.t6	word	righteous	H6662	Pro10:16.2		
+Pro10:16	Pro10:16.t7	word	leads	H2416	Pro10:16.4		
+Pro10:16	Pro10:16.t8	word	to	H2416	Pro10:16.4		
+Pro10:16	Pro10:16.t9	word	life,	H2416	Pro10:16.4		
+Pro10:16	Pro10:16.t10	Paragraph Start					
+Pro10:16	Pro10:16.t11	word	[but]	H8393	None		
+Pro10:16	Pro10:16.t12	word	the	H8393	None		
+Pro10:16	Pro10:16.t13	word	gain	H8393	Pro10:16.5		
+Pro10:16	Pro10:16.t14	word	of	H7563	Pro10:16.6		
+Pro10:16	Pro10:16.t15	word	the	H7563	None		
+Pro10:16	Pro10:16.t16	word	wicked	H7563	Pro10:16.6		
+Pro10:16	Pro10:16.t17	word	[brings]	H2403	None		
+Pro10:16	Pro10:16.t18	word	punishment.	H2403	Pro10:16.8		
+Pro10:17	Pro10:17.t1	Paragraph Start					
+Pro10:17	Pro10:17.t2	word	Whoever	H8104	Pro10:17.4		
+Pro10:17	Pro10:17.t3	word	heeds	H8104	Pro10:17.4		
+Pro10:17	Pro10:17.t4	word	instruction	H4148	Pro10:17.5		
+Pro10:17	Pro10:17.t5	word	is	H734	Pro10:17.1		
+Pro10:17	Pro10:17.t6	word	on	H734	Pro10:17.1		
+Pro10:17	Pro10:17.t7	word	the	H734	None		
+Pro10:17	Pro10:17.t8	word	path	H734	Pro10:17.1		
+Pro10:17	Pro10:17.t9	word	to	H2416	Pro10:17.3		
+Pro10:17	Pro10:17.t10	word	life,	H2416	Pro10:17.3		
+Pro10:17	Pro10:17.t11	Paragraph Start					
+Pro10:17	Pro10:17.t12	word	but	H5800	Pro10:17.7		
+Pro10:17	Pro10:17.t13	word	he	H5800	Pro10:17.7		
+Pro10:17	Pro10:17.t14	word	who	H5800	Pro10:17.4		
+Pro10:17	Pro10:17.t15	word	ignores	H5800	Pro10:17.7		
+Pro10:17	Pro10:17.t16	word	reproof	H8433	Pro10:17.8		
+Pro10:17	Pro10:17.t17	word	goes	H8582	Pro10:17.9		
+Pro10:17	Pro10:17.t18	word	astray.	H8582	Pro10:17.9		
+Pro10:18	Pro10:18.t1	Paragraph Start					
+Pro10:18	Pro10:18.t2	word	The	H3680	None		
+Pro10:18	Pro10:18.t3	word	one	H3680	Pro10:18.1		
+Pro10:18	Pro10:18.t4	word	who	H3680	Pro10:18.1		
+Pro10:18	Pro10:18.t5	word	conceals	H3680	Pro10:18.1		
+Pro10:18	Pro10:18.t6	word	hatred	H8135	Pro10:18.2		
+Pro10:18	Pro10:18.t7	word	has	H8267	Pro10:18.5		
+Pro10:18	Pro10:18.t8	word	lying	H8267	Pro10:18.5		
+Pro10:18	Pro10:18.t9	word	lips,	H8193	Pro10:18.3		
+Pro10:18	Pro10:18.t10	Paragraph Start					
+Pro10:18	Pro10:18.t11	word	and	H3318	Pro10:18.6		
+Pro10:18	Pro10:18.t12	word	whoever	H3318	Pro10:18.7		
+Pro10:18	Pro10:18.t13	word	spreads	H3318	Pro10:18.7		
+Pro10:18	Pro10:18.t14	word	slander	H1681	Pro10:18.8		
+Pro10:18	Pro10:18.t15	word	is	H3684	Pro10:18.10		
+Pro10:18	Pro10:18.t16	word	a	H3684	None		
+Pro10:18	Pro10:18.t17	word	fool.	H3684	Pro10:18.10		
+Pro10:19	Pro10:19.t1	Paragraph Start					
+Pro10:19	Pro10:19.t2	word	When	H1697	Pro10:19.3		
+Pro10:19	Pro10:19.t3	word	words	H1697	Pro10:19.3		
+Pro10:19	Pro10:19.t4	word	are	H7230	Pro10:19.2		
+Pro10:19	Pro10:19.t5	word	many,	H7230	Pro10:19.2		
+Pro10:19	Pro10:19.t6	word	sin	H6588	Pro10:19.7		
+Pro10:19	Pro10:19.t7	word	is	H3808	Pro10:19.12		
+Pro10:19	Pro10:19.t8	word	unavoidable,	H3808	Pro10:19.4		
+Pro10:19	Pro10:19.t9	Paragraph Start					
+Pro10:19	Pro10:19.t10	word	but	H2820	Pro10:19.9		
+Pro10:19	Pro10:19.t11	word	he	H2820	Pro10:19.9		
+Pro10:19	Pro10:19.t12	word	who	H2820	Pro10:19.9		
+Pro10:19	Pro10:19.t13	word	restrains	H2820	Pro10:19.9		
+Pro10:19	Pro10:19.t14	word	his	H8193	Pro10:19.11		
+Pro10:19	Pro10:19.t15	word	lips	H8193	Pro10:19.10		
+Pro10:19	Pro10:19.t16	word	is	H7919	Pro10:19.12		
+Pro10:19	Pro10:19.t17	word	wise.	H7919	Pro10:19.12		
+Pro10:20	Pro10:20.t1	Paragraph Start					
+Pro10:20	Pro10:20.t2	word	The	H3956	None		
+Pro10:20	Pro10:20.t3	word	tongue	H3956	Pro10:20.3		
+Pro10:20	Pro10:20.t4	word	of	H6662	Pro10:20.3		
+Pro10:20	Pro10:20.t5	word	the	H6662	None		
+Pro10:20	Pro10:20.t6	word	righteous	H6662	Pro10:20.4		
+Pro10:20	Pro10:20.t7	word	[is]	H977	None		
+Pro10:20	Pro10:20.t8	word	choice	H977	Pro10:20.2		
+Pro10:20	Pro10:20.t9	word	silver,	H3701	Pro10:20.1		
+Pro10:20	Pro10:20.t10	Paragraph Start					
+Pro10:20	Pro10:20.t11	word	[but]	H3820	None		
+Pro10:20	Pro10:20.t12	word	the	H3820	None		
+Pro10:20	Pro10:20.t13	word	heart	H3820	Pro10:20.5		
+Pro10:20	Pro10:20.t14	word	of	H7563	Pro10:20.3		
+Pro10:20	Pro10:20.t15	word	the	H7563	None		
+Pro10:20	Pro10:20.t16	word	wicked	H7563	Pro10:20.6		
+Pro10:20	Pro10:20.t17	word	[has]	H4592	None		
+Pro10:20	Pro10:20.t18	word	little	H4592	Pro10:20.8		
+Pro10:20	Pro10:20.t19	word	worth.	H4592	Pro10:20.8		
+Pro10:21	Pro10:21.t1	Paragraph Start					
+Pro10:21	Pro10:21.t2	word	The	H8193	None		
+Pro10:21	Pro10:21.t3	word	lips	H8193	Pro10:21.1		
+Pro10:21	Pro10:21.t4	word	of	H6662	Pro10:21.2		
+Pro10:21	Pro10:21.t5	word	the	H6662	None		
+Pro10:21	Pro10:21.t6	word	righteous	H6662	Pro10:21.2		
+Pro10:21	Pro10:21.t7	word	feed	H7462	Pro10:21.3		
+Pro10:21	Pro10:21.t8	word	many,	H7227	Pro10:21.4		
+Pro10:21	Pro10:21.t9	Paragraph Start					
+Pro10:21	Pro10:21.t10	word	but	H191	Pro10:21.5		
+Pro10:21	Pro10:21.t11	word	fools	H191	Pro10:21.6		
+Pro10:21	Pro10:21.t12	word	die	H4191	Pro10:21.11		
+Pro10:21	Pro10:21.t13	word	for	H2638	Pro10:21.5		
+Pro10:21	Pro10:21.t14	word	lack	H2638	Pro10:21.8		
+Pro10:21	Pro10:21.t15	word	of	H3820	Pro10:21.10		
+Pro10:21	Pro10:21.t16	word	judgment.	H3820	Pro10:21.10		
+Pro10:22	Pro10:22.t1	Paragraph Start					
+Pro10:22	Pro10:22.t2	word	The	H1293	None		
+Pro10:22	Pro10:22.t3	word	blessing	H1293	Pro10:22.1		
+Pro10:22	Pro10:22.t4	word	of	H3068	Pro10:22.2		
+Pro10:22	Pro10:22.t5	word	the	H3068	None		
+Pro10:22	Pro10:22.t6	word	LORD	H3068	Pro10:22.2		
+Pro10:22	Pro10:22.t7	word	enriches,	H6238	Pro10:22.4		
+Pro10:22	Pro10:22.t8	Paragraph Start					
+Pro10:22	Pro10:22.t9	word	and	H3254	Pro10:22.8		
+Pro10:22	Pro10:22.t10	word	He	H3254	Pro10:22.8		
+Pro10:22	Pro10:22.t11	word	adds	H3254	Pro10:22.8		
+Pro10:22	Pro10:22.t12	word	no	H3808	Pro10:22.6		
+Pro10:22	Pro10:22.t13	word	sorrow	H6089	Pro10:22.9		
+Pro10:22	Pro10:22.t14	word	to	H5973	Pro10:22.10		
+Pro10:22	Pro10:22.t15	word	it.	H5973	Pro10:22.11		
+Pro10:23	Pro10:23.t1	Paragraph Start					
+Pro10:23	Pro10:23.t2	word	The	H3684	None		
+Pro10:23	Pro10:23.t3	word	fool	H3684	Pro10:23.4		
+Pro10:23	Pro10:23.t4	word	delights	H7814	Pro10:23.2		
+Pro10:23	Pro10:23.t5	word	in	H2154	Pro10:23.6		
+Pro10:23	Pro10:23.t6	word	shameful	H2154	Pro10:23.6		
+Pro10:23	Pro10:23.t7	word	conduct,	H6213	Pro10:23.5		
+Pro10:23	Pro10:23.t8	Paragraph Start					
+Pro10:23	Pro10:23.t9	word	but	H376	Pro10:23.7		
+Pro10:23	Pro10:23.t10	word	a	H376	None		
+Pro10:23	Pro10:23.t11	word	man	H376	Pro10:23.10		
+Pro10:23	Pro10:23.t12	word	of	H8394	Pro10:23.10		
+Pro10:23	Pro10:23.t13	word	understanding	H8394	Pro10:23.11		
+Pro10:23	Pro10:23.t14	word	has	H2451	Pro10:23.8		
+Pro10:23	Pro10:23.t15	word	wisdom.	H2451	Pro10:23.8		
+Pro10:24	Pro10:24.t1	Paragraph Start					
+Pro10:24	Pro10:24.t2	word	What	H7563	Pro10:24.2		
+Pro10:24	Pro10:24.t3	word	the	H7563	None		
+Pro10:24	Pro10:24.t4	word	wicked	H7563	Pro10:24.2		
+Pro10:24	Pro10:24.t5	word	[man]	H7563	None		
+Pro10:24	Pro10:24.t6	word	dreads	H4034	Pro10:24.1		
+Pro10:24	Pro10:24.t7	word	will	H935	Pro10:24.4		
+Pro10:24	Pro10:24.t8	word	overtake	H935	Pro10:24.4		
+Pro10:24	Pro10:24.t9	word	him,	H935	Pro10:24.4		
+Pro10:24	Pro10:24.t10	Paragraph Start					
+Pro10:24	Pro10:24.t11	word	but	H8378	Pro10:24.7		
+Pro10:24	Pro10:24.t12	word	the	H8378	None		
+Pro10:24	Pro10:24.t13	word	desire	H8378	Pro10:24.7		
+Pro10:24	Pro10:24.t14	word	of	H6662	Pro10:24.7		
+Pro10:24	Pro10:24.t15	word	the	H6662	None		
+Pro10:24	Pro10:24.t16	word	righteous	H6662	Pro10:24.8		
+Pro10:24	Pro10:24.t17	word	will	H5414	Pro10:24.9		
+Pro10:24	Pro10:24.t18	word	be	H5414	Pro10:24.9		
+Pro10:24	Pro10:24.t19	word	granted.	H5414	Pro10:24.9		
+Pro10:25	Pro10:25.t1	Paragraph Start					
+Pro10:25	Pro10:25.t2	word	When	H5492	Pro10:25.1		
+Pro10:25	Pro10:25.t3	word	the	H5492	None		
+Pro10:25	Pro10:25.t4	word	whirlwind	H5492	Pro10:25.3		
+Pro10:25	Pro10:25.t5	word	passes,	H5674	Pro10:25.2		
+Pro10:25	Pro10:25.t6	word	the	H7563	None		
+Pro10:25	Pro10:25.t7	word	wicked	H7563	Pro10:25.6		
+Pro10:25	Pro10:25.t8	word	are	H369	Pro10:25.5		
+Pro10:25	Pro10:25.t9	word	no	H369	Pro10:25.5		
+Pro10:25	Pro10:25.t10	word	more,	H369	Pro10:25.5		
+Pro10:25	Pro10:25.t11	Paragraph Start					
+Pro10:25	Pro10:25.t12	word	but	H6662	Pro10:25.4		
+Pro10:25	Pro10:25.t13	word	the	H6662	None		
+Pro10:25	Pro10:25.t14	word	righteous	H6662	Pro10:25.8		
+Pro10:25	Pro10:25.t15	word	are	H3247	Pro10:25.9		
+Pro10:25	Pro10:25.t16	word	secure	H3247	Pro10:25.9		
+Pro10:25	Pro10:25.t17	word	forever.	H5769	Pro10:25.10		
+Pro10:26	Pro10:26.t1	Paragraph Start					
+Pro10:26	Pro10:26.t2	word	Like	H2558	Pro10:26.1		
+Pro10:26	Pro10:26.t3	word	vinegar	H2558	Pro10:26.2		
+Pro10:26	Pro10:26.t4	word	to	H8127	Pro10:26.4		
+Pro10:26	Pro10:26.t5	word	the	H8127			Pro10:26.12
+Pro10:26	Pro10:26.t6	word	teeth	H8127	Pro10:26.5		
+Pro10:26	Pro10:26.t7	word	and	H6227	Pro10:26.6		
+Pro10:26	Pro10:26.t8	word	smoke	H6227	Pro10:26.8		
+Pro10:26	Pro10:26.t9	word	to	H5869	Pro10:26.9		
+Pro10:26	Pro10:26.t10	word	the	H5869			Pro10:26.12
+Pro10:26	Pro10:26.t11	word	eyes,	H5869	Pro10:26.10		
+Pro10:26	Pro10:26.t12	Paragraph Start					
+Pro10:26	Pro10:26.t13	word	so	H3651	Pro10:26.11		
+Pro10:26	Pro10:26.t14	word	[is]	H6102	None		
+Pro10:26	Pro10:26.t15	word	the	H6102	Pro10:26.12		
+Pro10:26	Pro10:26.t16	word	slacker	H6102	Pro10:26.13		
+Pro10:26	Pro10:26.t17	word	to	H7971	Pro10:26.14		
+Pro10:26	Pro10:26.t18	word	those	H7971	Pro10:26.15		
+Pro10:26	Pro10:26.t19	word	who	H7971	Pro10:26.15		
+Pro10:26	Pro10:26.t20	word	send	H7971	Pro10:26.15		
+Pro10:26	Pro10:26.t21	word	him.	H7971	Pro10:26.16		
+Pro10:27	Pro10:27.t1	Paragraph Start					
+Pro10:27	Pro10:27.t2	word	The	H3374	None		
+Pro10:27	Pro10:27.t3	word	fear	H3374	Pro10:27.1		
+Pro10:27	Pro10:27.t4	word	of	H3068	Pro10:27.2		
+Pro10:27	Pro10:27.t5	word	the	H3068	None		
+Pro10:27	Pro10:27.t6	word	LORD	H3068	Pro10:27.2		
+Pro10:27	Pro10:27.t7	word	prolongs	H3254	Pro10:27.3		
+Pro10:27	Pro10:27.t8	word	life,	H3117	Pro10:27.4		
+Pro10:27	Pro10:27.t9	Paragraph Start					
+Pro10:27	Pro10:27.t10	word	but	H8141	Pro10:27.5		
+Pro10:27	Pro10:27.t11	word	the	H8141	None		
+Pro10:27	Pro10:27.t12	word	years	H8141	Pro10:27.6		
+Pro10:27	Pro10:27.t13	word	of	H7563	Pro10:27.7		
+Pro10:27	Pro10:27.t14	word	the	H7563	None		
+Pro10:27	Pro10:27.t15	word	wicked	H7563	Pro10:27.7		
+Pro10:27	Pro10:27.t16	word	will	H7114	Pro10:27.8		
+Pro10:27	Pro10:27.t17	word	be	H7114	Pro10:27.8		
+Pro10:27	Pro10:27.t18	word	cut	H7114	Pro10:27.8		
+Pro10:27	Pro10:27.t19	word	short.	H7114	Pro10:27.8		
+Pro10:28	Pro10:28.t1	Paragraph Start					
+Pro10:28	Pro10:28.t2	word	The	H8431	None		
+Pro10:28	Pro10:28.t3	word	hope	H8431	Pro10:28.1		
+Pro10:28	Pro10:28.t4	word	of	H6662	Pro10:28.2		
+Pro10:28	Pro10:28.t5	word	the	H6662	None		
+Pro10:28	Pro10:28.t6	word	righteous	H6662	Pro10:28.2		
+Pro10:28	Pro10:28.t7	word	is	H8057	Pro10:28.3		
+Pro10:28	Pro10:28.t8	word	joy,	H8057	Pro10:28.3		
+Pro10:28	Pro10:28.t9	Paragraph Start					
+Pro10:28	Pro10:28.t10	word	but	H8615	Pro10:28.4		
+Pro10:28	Pro10:28.t11	word	the	H8615	None		
+Pro10:28	Pro10:28.t12	word	expectations	H8615	Pro10:28.5		
+Pro10:28	Pro10:28.t13	word	of	H7563	Pro10:28.6		
+Pro10:28	Pro10:28.t14	word	the	H7563	None		
+Pro10:28	Pro10:28.t15	word	wicked	H7563	Pro10:28.6		
+Pro10:28	Pro10:28.t16	word	will	H6	Pro10:28.7		
+Pro10:28	Pro10:28.t17	word	perish.	H6	Pro10:28.7		
+Pro10:29	Pro10:29.t1	Paragraph Start					
+Pro10:29	Pro10:29.t2	word	The	H1870	None		
+Pro10:29	Pro10:29.t3	word	way	H1870	Pro10:29.4		
+Pro10:29	Pro10:29.t4	word	of	H3068	Pro10:29.2		
+Pro10:29	Pro10:29.t5	word	the	H3068	None		
+Pro10:29	Pro10:29.t6	word	LORD	H3068	Pro10:29.5		
+Pro10:29	Pro10:29.t7	word	is	H4581	Pro10:29.1		
+Pro10:29	Pro10:29.t8	word	a	H4581	None		
+Pro10:29	Pro10:29.t9	word	refuge	H4581	Pro10:29.1		
+Pro10:29	Pro10:29.t10	word	to	H8537	Pro10:29.3		
+Pro10:29	Pro10:29.t11	word	the	H8537	None		
+Pro10:29	Pro10:29.t12	word	upright,	H8537	Pro10:29.3		
+Pro10:29	Pro10:29.t13	Paragraph Start					
+Pro10:29	Pro10:29.t14	word	but	H4288	Pro10:29.7		
+Pro10:29	Pro10:29.t15	word	destruction	H4288	Pro10:29.7		
+Pro10:29	Pro10:29.t16	word	[awaits]	H6466	None		
+Pro10:29	Pro10:29.t17	word	those	H6466	Pro10:29.9		
+Pro10:29	Pro10:29.t18	word	who	H6466	Pro10:29.9		
+Pro10:29	Pro10:29.t19	word	do	H6466	Pro10:29.9		
+Pro10:29	Pro10:29.t20	word	evil.	H205	Pro10:29.10		
+Pro10:30	Pro10:30.t1	Paragraph Start					
+Pro10:30	Pro10:30.t2	word	The	H6662	None		
+Pro10:30	Pro10:30.t3	word	righteous	H6662	Pro10:30.1		
+Pro10:30	Pro10:30.t4	word	will	H5769	Pro10:30.3		
+Pro10:30	Pro10:30.t5	word	never	H5769	Pro10:30.3		
+Pro10:30	Pro10:30.t6	word	be	H4131	Pro10:30.6		
+Pro10:30	Pro10:30.t7	word	shaken,	H4131	Pro10:30.6		
+Pro10:30	Pro10:30.t8	Paragraph Start					
+Pro10:30	Pro10:30.t9	word	but	H7563	Pro10:30.7		
+Pro10:30	Pro10:30.t10	word	the	H7563	None		
+Pro10:30	Pro10:30.t11	word	wicked	H7563	Pro10:30.8		
+Pro10:30	Pro10:30.t12	word	will	H3808	Pro10:30.9		
+Pro10:30	Pro10:30.t13	word	not	H3808	Pro10:30.9		
+Pro10:30	Pro10:30.t14	word	inhabit	H7931	Pro10:30.10		
+Pro10:30	Pro10:30.t15	word	the	H776	None		
+Pro10:30	Pro10:30.t16	word	land.	H776	Pro10:30.12		
+Pro10:31	Pro10:31.t1	Paragraph Start					
+Pro10:31	Pro10:31.t2	word	The	H6310	None		
+Pro10:31	Pro10:31.t3	word	mouth	H6310	Pro10:31.1		
+Pro10:31	Pro10:31.t4	word	of	H6662	Pro10:31.3		
+Pro10:31	Pro10:31.t5	word	the	H6662	None		
+Pro10:31	Pro10:31.t6	word	righteous	H6662	Pro10:31.3		
+Pro10:31	Pro10:31.t7	word	brings	H5107	Pro10:31.4		
+Pro10:31	Pro10:31.t8	word	forth	H5107	Pro10:31.4		
+Pro10:31	Pro10:31.t9	word	wisdom,	H2451	Pro10:31.5		
+Pro10:31	Pro10:31.t10	Paragraph Start					
+Pro10:31	Pro10:31.t11	word	but	H8419	Pro10:31.6		
+Pro10:31	Pro10:31.t12	word	a	H8419	None		
+Pro10:31	Pro10:31.t13	word	perverse	H8419	Pro10:31.8		
+Pro10:31	Pro10:31.t14	word	tongue	H3956	Pro10:31.7		
+Pro10:31	Pro10:31.t15	word	will	H3772	Pro10:31.9		
+Pro10:31	Pro10:31.t16	word	be	H3772	Pro10:31.9		
+Pro10:31	Pro10:31.t17	word	cut	H3772	Pro10:31.9		
+Pro10:31	Pro10:31.t18	word	out.	H3772	Pro10:31.9		
+Pro10:32	Pro10:32.t1	Paragraph Start					
+Pro10:32	Pro10:32.t2	word	The	H8193	None		
+Pro10:32	Pro10:32.t3	word	lips	H8193	Pro10:32.1		
+Pro10:32	Pro10:32.t4	word	of	H6662	Pro10:32.2		
+Pro10:32	Pro10:32.t5	word	the	H6662	None		
+Pro10:32	Pro10:32.t6	word	righteous	H6662	Pro10:32.2		
+Pro10:32	Pro10:32.t7	word	know	H3045	Pro10:32.3		
+Pro10:32	Pro10:32.t8	word	what	H7522	Pro10:32.5		
+Pro10:32	Pro10:32.t9	word	is	H7522	Pro10:32.5		
+Pro10:32	Pro10:32.t10	word	fitting,	H7522	Pro10:32.5		
+Pro10:32	Pro10:32.t11	Paragraph Start					
+Pro10:32	Pro10:32.t12	word	but	H6310	Pro10:32.6		
+Pro10:32	Pro10:32.t13	word	the	H6310	None		
+Pro10:32	Pro10:32.t14	word	mouth	H6310	Pro10:32.7		
+Pro10:32	Pro10:32.t15	word	of	H7563	Pro10:32.8		
+Pro10:32	Pro10:32.t16	word	the	H7563	None		
+Pro10:32	Pro10:32.t17	word	wicked	H7563	Pro10:32.8		
+Pro10:32	Pro10:32.t18	word	is	H8419	Pro10:32.9		
+Pro10:32	Pro10:32.t19	word	perverse.	H8419	Pro10:32.9		

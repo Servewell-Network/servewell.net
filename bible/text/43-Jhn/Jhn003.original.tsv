@@ -1,0 +1,677 @@
+verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	punctuation	language	source	root_gloss	root_translit	root_script	substitution	sense	meaning_variants
+Jhn3:1	1	Jhn3:1.01		Ἦν	Ēn	THERE WAS	G1510	1	V-IAI-3S		Greek	Virtually all manuscripts						
+Jhn3:1	1	Jhn3:1.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Jhn3:1	1	Jhn3:1.03		ἄνθρωπος	anthrōpos	A MAN	G0444	3	N-NSM		Greek	Virtually all manuscripts						
+Jhn3:1	1	Jhn3:1.04		ἐκ	ek	OF	G1537	4	PREP		Greek	Virtually all manuscripts						
+Jhn3:1	1	Jhn3:1.05		τῶν	tōn	THE	G3588	5	T-GPM		Greek	Virtually all manuscripts						
+Jhn3:1	1	Jhn3:1.06		Φαρισαίων,	Pharisaiōn	PHARISEES,	G5330	6	N-GPM-T		Greek	Virtually all manuscripts						
+Jhn3:1	1	Jhn3:1.07		Νικόδημος	Nikodēmos	NICODEMUS	G3530	7	N-NSM-P		Greek	Virtually all manuscripts						
+Jhn3:1	1	Jhn3:1.08		ὄνομα	onoma	NAME	G3686	8	N-NSN		Greek	Virtually all manuscripts						
+Jhn3:1	1	Jhn3:1.09		αὐτῷ,	autō	TO HIM,	G0846	9	P-DSM		Greek	Virtually all manuscripts						
+Jhn3:1	1	Jhn3:1.10		ἄρχων	archōn	A RULER	G0758	10	N-NSM		Greek	Virtually all manuscripts						
+Jhn3:1	1	Jhn3:1.11		τῶν	tōn	OF THE	G3588	11	T-GPM		Greek	Virtually all manuscripts						
+Jhn3:1	1	Jhn3:1.12		Ἰουδαίων.	Ioudaiōn	JEWS.	G2453	12	N-GPM-PG		Greek	Virtually all manuscripts						
+Jhn3:2	2	Jhn3:2.01		οὗτος	houtos	HE	G3778	1	D-NSM		Greek	Virtually all manuscripts						
+Jhn3:2	2	Jhn3:2.02		ἦλθεν	ēlthen	CAME	G2064	2	V-2AAI-3S		Greek	Virtually all manuscripts						
+Jhn3:2	2	Jhn3:2.03		πρὸς	pros	TO	G4314	3	PREP		Greek	Virtually all manuscripts						
+Jhn3:2	2	Jhn3:2.04		τὸν	ton	<THE>	G3588	4	T-ASM		Greek	Common manuscripts, not early or outlier						
+Jhn3:2	2	Jhn3:2.05		αὐτὸν	auton	HIM	G0846	5	P-ASM		Greek	Early manuscripts, not common or outlier						
+Jhn3:2	2	Jhn3:2.06		νυκτὸς	nuktos	BY NIGHT	G3571	6	N-GSF		Greek	Virtually all manuscripts						
+Jhn3:2	2	Jhn3:2.07		καὶ	kai	AND	G2532	7	CONJ		Greek	Virtually all manuscripts						
+Jhn3:2	2	Jhn3:2.08		εἶπεν	eipen	SAID	G2036	8	V-2AAI-3S		Greek	Virtually all manuscripts						
+Jhn3:2	2	Jhn3:2.09		αὐτῷ·	autō	TO HIM;	G0846	9	P-DSM		Greek	Virtually all manuscripts						
+Jhn3:2	2	Jhn3:2.10		ῥαββί,	rhabbi	RABBI,	G4461	10	N-VSM-T		Greek	Virtually all manuscripts						
+Jhn3:2	2	Jhn3:2.11		οἴδαμεν	oidamen	WE KNOW	G6063	11	V-RAI-1P		Greek	Virtually all manuscripts						
+Jhn3:2	2	Jhn3:2.12		ὅτι	hoti	THAT	G3754G	12	CONJ		Greek	Virtually all manuscripts						
+Jhn3:2	2	Jhn3:2.13		ἀπὸ	apo	FROM	G0575	13	PREP		Greek	Virtually all manuscripts						
+Jhn3:2	2	Jhn3:2.14		θεοῦ	theou	GOD	G2316	14	N-GSM-T		Greek	Virtually all manuscripts						
+Jhn3:2	2	Jhn3:2.15		ἐλήλυθας	elēluthas	YOU HAVE COME	G2064	15	V-2RAI-2S		Greek	Virtually all manuscripts						
+Jhn3:2	2	Jhn3:2.16		διδάσκαλος·	didaskalos	A TEACHER;	G1320	16	N-NSM		Greek	Virtually all manuscripts						
+Jhn3:2	2	Jhn3:2.17		οὐδεὶς	oudeis	NO [ONE]	G3762	17	A-NSM		Greek	Virtually all manuscripts						
+Jhn3:2	2	Jhn3:2.18		γὰρ	gar	FOR	G1063	18	CONJ		Greek	Virtually all manuscripts						
+Jhn3:2	2	Jhn3:2.19		δύναται	dunatai	IS ABLE	G1410	19	V-PNI-3S		Greek	Virtually all manuscripts						
+Jhn3:2	2	Jhn3:2.20		ταῦτα	tauta	THESE	G3778	20	D-APN		Greek	Virtually all manuscripts						
+Jhn3:2	2	Jhn3:2.21		τὰ	ta	<THE>	G3588	21	T-APN		Greek	Virtually all manuscripts						
+Jhn3:2	2	Jhn3:2.22		σημεῖα	sēmeia	SIGNS	G4592	22	N-APN		Greek	Virtually all manuscripts						
+Jhn3:2	2	Jhn3:2.23		ποιεῖν	poiein	TO DO	G4160G	23	V-PAN		Greek	Virtually all manuscripts						
+Jhn3:2	2	Jhn3:2.24		ἃ	ha	THAT	G3739	24	R-APN		Greek	Virtually all manuscripts						
+Jhn3:2	2	Jhn3:2.25		σὺ	su	YOU YOURSELF	G4771	25	P-2NS		Greek	Virtually all manuscripts						
+Jhn3:2	2	Jhn3:2.26		ποιεῖς,	poieis	DO,	G4160G	26	V-PAI-2S		Greek	Virtually all manuscripts						
+Jhn3:2	2	Jhn3:2.27		ἐὰν	ean	ONLY	G1437	27	COND		Greek	Virtually all manuscripts						
+Jhn3:2	2	Jhn3:2.28		μὴ	mē	UNLESS	G3361	28	PRT-N		Greek	Virtually all manuscripts						
+Jhn3:2	2	Jhn3:2.29		ᾖ	ē	SHALL BE	G1510	29	V-PAS-3S		Greek	Virtually all manuscripts						
+Jhn3:2	2	Jhn3:2.30		ὁ	ho	<THE>	G3588	30	T-NSM		Greek	Virtually all manuscripts						
+Jhn3:2	2	Jhn3:2.31		θεὸς	theos	GOD	G2316	31	N-NSM-T		Greek	Virtually all manuscripts						
+Jhn3:2	2	Jhn3:2.32		μετ᾽	met᾽	WITH	G3326	32	PREP		Greek	Virtually all manuscripts						
+Jhn3:2	2	Jhn3:2.33		αὐτοῦ.¶	autou	HIM.	G0846	33	P-GSM		Greek	Virtually all manuscripts						
+Jhn3:3	3	Jhn3:3.01		Ἀπεκρίθη	Apekrithē	ANSWERED	G0611	1	V-ADI-3S		Greek	Virtually all manuscripts						
+Jhn3:3	3	Jhn3:3.02		ὁ	ho	<THE>	G3588	2	T-NSM		Greek	Common manuscripts, not early or outlier						
+Jhn3:3	3	Jhn3:3.03		Ἰησοῦς	Iēsous	JESUS	G2424G	3	N-NSM-P		Greek	Virtually all manuscripts						
+Jhn3:3	3	Jhn3:3.04		καὶ	kai	AND	G2532	4	CONJ		Greek	Virtually all manuscripts						
+Jhn3:3	3	Jhn3:3.05		εἶπεν	eipen	SAID	G2036	5	V-2AAI-3S		Greek	Virtually all manuscripts						
+Jhn3:3	3	Jhn3:3.06		αὐτῷ·	autō	TO HIM;	G0846	6	P-DSM		Greek	Virtually all manuscripts						
+Jhn3:3	3	Jhn3:3.07		ἀμὴν	amēn	AMEN	G0281	7	INJ-HEB		Greek	Virtually all manuscripts						
+Jhn3:3	3	Jhn3:3.08		ἀμὴν	amēn	AMEN	G0281	8	INJ-HEB		Greek	Virtually all manuscripts						
+Jhn3:3	3	Jhn3:3.09		λέγω	legō	I SAY	G3004G	9	V-PAI-1S		Greek	Virtually all manuscripts						
+Jhn3:3	3	Jhn3:3.10		σοι·	soi	TO YOU;	G4771	10	P-2DS		Greek	Virtually all manuscripts						
+Jhn3:3	3	Jhn3:3.11		ἐὰν	ean	ONLY	G1437	11	COND		Greek	Virtually all manuscripts						
+Jhn3:3	3	Jhn3:3.12		μή	mē	UNLESS	G3361	12	PRT-N		Greek	Virtually all manuscripts						
+Jhn3:3	3	Jhn3:3.13		τις	tis	SOMEONE	G5100	13	X-NSM		Greek	Virtually all manuscripts						
+Jhn3:3	3	Jhn3:3.14		γεννηθῇ	gennēthē	SHALL BE BORN	G1080	14	V-APS-3S		Greek	Virtually all manuscripts						
+Jhn3:3	3	Jhn3:3.15		ἄνωθεν,	anōthen	FROM ABOVE,	G0509	15	ADV		Greek	Virtually all manuscripts						
+Jhn3:3	3	Jhn3:3.16		οὐ	ou	NOT	G3756	16	PRT-N		Greek	Virtually all manuscripts						
+Jhn3:3	3	Jhn3:3.17		δύναται	dunatai	HE IS ABLE	G1410	17	V-PNI-3S		Greek	Virtually all manuscripts						
+Jhn3:3	3	Jhn3:3.18		ἰδεῖν	idein	TO SEE	G1492H	18	V-2AAN		Greek	Virtually all manuscripts						
+Jhn3:3	3	Jhn3:3.19		τὴν	tēn	THE	G3588	19	T-ASF		Greek	Virtually all manuscripts						
+Jhn3:3	3	Jhn3:3.20		βασιλείαν	basileian	KINGDOM	G0932	20	N-ASF		Greek	Virtually all manuscripts						
+Jhn3:3	3	Jhn3:3.21		τοῦ	tou	<THE>	G3588	21	T-GSM		Greek	Virtually all manuscripts						
+Jhn3:3	3	Jhn3:3.22		θεοῦ.¶	theou	OF GOD.	G2316	22	N-GSM-T		Greek	Virtually all manuscripts						
+Jhn3:4	4	Jhn3:4.01		Λέγει	Legei	SAYS	G3004G	1	V-PAI-3S		Greek	Virtually all manuscripts						
+Jhn3:4	4	Jhn3:4.02		πρὸς	pros	TO	G4314	2	PREP		Greek	Virtually all manuscripts						
+Jhn3:4	4	Jhn3:4.03		αὐτὸν	auton	HIM	G0846	3	P-ASM		Greek	Virtually all manuscripts						
+Jhn3:4	4	Jhn3:4.04		ὁ	ho	<THE>	G3588	4	T-NSM		Greek	Virtually all manuscripts						
+Jhn3:4	4	Jhn3:4.05		Νικόδημος·	Nikodēmos	NICODEMUS;	G3530	5	N-NSM-P		Greek	Virtually all manuscripts						
+Jhn3:4	4	Jhn3:4.06		πῶς	pōs	HOW	G4459	6	PRT-I		Greek	Virtually all manuscripts						
+Jhn3:4	4	Jhn3:4.07		δύναται	dunatai	IS ABLE	G1410	7	V-PNI-3S		Greek	Virtually all manuscripts						
+Jhn3:4	4	Jhn3:4.08		ἄνθρωπος	anthrōpos	A MAN	G0444	8	N-NSM		Greek	Virtually all manuscripts						
+Jhn3:4	4	Jhn3:4.09		γεννηθῆναι	gennēthēnai	TO BE BORN	G1080	9	V-APN		Greek	Virtually all manuscripts						
+Jhn3:4	4	Jhn3:4.10		γέρων	gerōn	OLD	G1088	10	N-NSM		Greek	Virtually all manuscripts						
+Jhn3:4	4	Jhn3:4.11		ὤν;	ōn	BEING?	G1510	11	V-PAP-NSM		Greek	Virtually all manuscripts						
+Jhn3:4	4	Jhn3:4.12		μὴ	mē	NOT	G3361	12	PRT-N		Greek	Virtually all manuscripts						
+Jhn3:4	4	Jhn3:4.13		δύναται	dunatai	IS HE ABLE	G1410	13	V-PNI-3S		Greek	Virtually all manuscripts						
+Jhn3:4	4	Jhn3:4.14		εἰς	eis	INTO	G1519	14	PREP		Greek	Virtually all manuscripts						
+Jhn3:4	4	Jhn3:4.15		τὴν	tēn	THE	G3588	15	T-ASF		Greek	Virtually all manuscripts						
+Jhn3:4	4	Jhn3:4.16		κοιλίαν	koilian	WOMB	G2836	16	N-ASF		Greek	Virtually all manuscripts						
+Jhn3:4	4	Jhn3:4.17		τῆς	tēs	OF THE	G3588	17	T-GSF		Greek	Virtually all manuscripts						
+Jhn3:4	4	Jhn3:4.18		μητρὸς	mētros	MOTHER	G3384	18	N-GSF		Greek	Virtually all manuscripts						
+Jhn3:4	4	Jhn3:4.19		αὐτοῦ	autou	OF HIM	G0846	19	P-GSM		Greek	Virtually all manuscripts						
+Jhn3:4	4	Jhn3:4.20		δεύτερον	deuteron	A SECOND TIME	G1208	20	A-ASN		Greek	Virtually all manuscripts						
+Jhn3:4	4	Jhn3:4.21		εἰσελθεῖν	eiselthein	TO ENTER	G1525	21	V-2AAN		Greek	Virtually all manuscripts						
+Jhn3:4	4	Jhn3:4.22		καὶ	kai	AND	G2532	22	CONJ		Greek	Virtually all manuscripts						
+Jhn3:4	4	Jhn3:4.23		γεννηθῆναι;¶	gennēthēnai	TO BE BORN?	G1080	23	V-APN		Greek	Virtually all manuscripts						
+Jhn3:5	5	Jhn3:5.01		Ἀπεκρίθη	Apekrithē	ANSWERED	G0611	1	V-ADI-3S		Greek	Virtually all manuscripts						
+Jhn3:5	5	Jhn3:5.02		ὁ	ho	<THE>	G3588	2	T-NSM		Greek	Common and outlier manuscripts, not early						
+Jhn3:5	5	Jhn3:5.03		Ἰησοῦς·	Iēsous	JESUS;	G2424G	3	N-NSM-P		Greek	Virtually all manuscripts						
+Jhn3:5	5	Jhn3:5.04		ἀμὴν	amēn	AMEN	G0281	4	INJ-HEB		Greek	Virtually all manuscripts						
+Jhn3:5	5	Jhn3:5.05		ἀμὴν	amēn	AMEN	G0281	5	INJ-HEB		Greek	Virtually all manuscripts						
+Jhn3:5	5	Jhn3:5.06		λέγω	legō	I SAY	G3004G	6	V-PAI-1S		Greek	Virtually all manuscripts						
+Jhn3:5	5	Jhn3:5.07		σοι,	soi	TO YOU,	G4771	7	P-2DS		Greek	Virtually all manuscripts						
+Jhn3:5	5	Jhn3:5.08		ἐὰν	ean	ONLY	G1437	8	COND		Greek	Virtually all manuscripts						
+Jhn3:5	5	Jhn3:5.09		μή	mē	UNLESS	G3361	9	PRT-N		Greek	Virtually all manuscripts						
+Jhn3:5	5	Jhn3:5.10		τις	tis	SOMEONE	G5100	10	X-NSM		Greek	Virtually all manuscripts						
+Jhn3:5	5	Jhn3:5.11		γεννηθῇ	gennēthē	SHALL BE BORN	G1080	11	V-APS-3S		Greek	Virtually all manuscripts						
+Jhn3:5	5	Jhn3:5.12		ἐξ	ex	OF	G1537	12	PREP		Greek	Virtually all manuscripts						
+Jhn3:5	5	Jhn3:5.13		ὕδατος	hudatos	WATER	G5204	13	N-GSN		Greek	Virtually all manuscripts						
+Jhn3:5	5	Jhn3:5.14		καὶ	kai	AND	G2532	14	CONJ		Greek	Virtually all manuscripts						
+Jhn3:5	5	Jhn3:5.15		πνεύματος,	pneumatos	OF [THE] SPIRIT,	G4151G	15	N-GSN		Greek	Virtually all manuscripts						
+Jhn3:5	5	Jhn3:5.16		οὐ	ou	NOT	G3756	16	PRT-N		Greek	Virtually all manuscripts						
+Jhn3:5	5	Jhn3:5.17		δύναται	dunatai	HE IS ABLE	G1410	17	V-PNI-3S		Greek	Virtually all manuscripts						
+Jhn3:5	5	Jhn3:5.18		εἰσελθεῖν	eiselthein	TO ENTER	G1525	18	V-2AAN		Greek	Virtually all manuscripts						
+Jhn3:5	5	Jhn3:5.19		εἰς	eis	INTO	G1519	19	PREP		Greek	Virtually all manuscripts						
+Jhn3:5	5	Jhn3:5.20		τὴν	tēn	THE	G3588	20	T-ASF		Greek	Virtually all manuscripts						
+Jhn3:5	5	Jhn3:5.21		βασιλείαν	basileian	KINGDOM	G0932	21	N-ASF		Greek	Virtually all manuscripts						
+Jhn3:5	5	Jhn3:5.22		τοῦ	tou	<THE>	G3588	22	T-GSM		Greek	Virtually all manuscripts						
+Jhn3:5	5	Jhn3:5.23		θεοῦ.¶	theou	OF GOD.	G2316	23	N-GSM-T		Greek	Virtually all manuscripts						
+Jhn3:6	6	Jhn3:6.01		Τὸ	To	THAT	G3588	1	T-NSN		Greek	Virtually all manuscripts						
+Jhn3:6	6	Jhn3:6.02		γεγεννημένον	gegennēmenon	BORN	G1080	2	V-RPP-NSN		Greek	Virtually all manuscripts						
+Jhn3:6	6	Jhn3:6.03		ἐκ	ek	OF	G1537	3	PREP		Greek	Virtually all manuscripts						
+Jhn3:6	6	Jhn3:6.04		τῆς	tēs	THE	G3588	4	T-GSF		Greek	Virtually all manuscripts						
+Jhn3:6	6	Jhn3:6.05		σαρκὸς	sarkos	FLESH	G4561	5	N-GSF		Greek	Virtually all manuscripts						
+Jhn3:6	6	Jhn3:6.06		σάρξ	sarx	FLESH	G4561	6	N-NSF		Greek	Virtually all manuscripts						
+Jhn3:6	6	Jhn3:6.07		ἐστιν,	estin	IS,	G1510	7	V-PAI-3S		Greek	Virtually all manuscripts						
+Jhn3:6	6	Jhn3:6.08		καὶ	kai	AND	G2532	8	CONJ		Greek	Virtually all manuscripts						
+Jhn3:6	6	Jhn3:6.09		τὸ	to	THAT	G3588	9	T-NSN		Greek	Virtually all manuscripts						
+Jhn3:6	6	Jhn3:6.10		γεγεννημένον	gegennēmenon	BORN	G1080	10	V-RPP-NSN		Greek	Virtually all manuscripts						
+Jhn3:6	6	Jhn3:6.11		ἐκ	ek	OF	G1537	11	PREP		Greek	Virtually all manuscripts						
+Jhn3:6	6	Jhn3:6.12		τοῦ	tou	THE	G3588	12	T-GSN		Greek	Virtually all manuscripts						
+Jhn3:6	6	Jhn3:6.13		πνεύματος	pneumatos	SPIRIT	G4151G	13	N-GSN		Greek	Virtually all manuscripts						
+Jhn3:6	6	Jhn3:6.14		πνεῦμά	pneuma	SPIRIT	G4151G	14	N-NSN		Greek	Virtually all manuscripts						
+Jhn3:6	6	Jhn3:6.15		ἐστιν.	estin	IS.	G1510	15	V-PAI-3S		Greek	Virtually all manuscripts						
+Jhn3:7	7	Jhn3:7.01		μὴ	mē	NOT	G3361	1	PRT-N		Greek	Virtually all manuscripts						
+Jhn3:7	7	Jhn3:7.02		θαυμάσῃς	thaumasēs	MAY DO WONDER	G2296	2	V-AAS-2S		Greek	Virtually all manuscripts						
+Jhn3:7	7	Jhn3:7.03		ὅτι	hoti	THAT	G3754G	3	CONJ		Greek	Virtually all manuscripts						
+Jhn3:7	7	Jhn3:7.04		εἶπόν	eipon	I SAID	G2036	4	V-2AAI-1S		Greek	Virtually all manuscripts						
+Jhn3:7	7	Jhn3:7.05		σοι·	soi	TO YOU;	G4771	5	P-2DS		Greek	Virtually all manuscripts						
+Jhn3:7	7	Jhn3:7.06		δεῖ	dei	IT IS NECESSARY FOR	G1163	6	V-PAI-3S		Greek	Virtually all manuscripts						
+Jhn3:7	7	Jhn3:7.07		ὑμᾶς	humas	YOU [ALL]	G4771	7	P-2AP		Greek	Virtually all manuscripts						
+Jhn3:7	7	Jhn3:7.08		γεννηθῆναι	gennēthēnai	TO BE BORN	G1080	8	V-APN		Greek	Virtually all manuscripts						
+Jhn3:7	7	Jhn3:7.09		ἄνωθεν.	anōthen	FROM ABOVE.	G0509	9	ADV		Greek	Virtually all manuscripts						
+Jhn3:8	8	Jhn3:8.01		τὸ	to	THE	G3588	1	T-NSN		Greek	Virtually all manuscripts						
+Jhn3:8	8	Jhn3:8.02		πνεῦμα	pneuma	WIND	G4151H	2	N-NSN		Greek	Virtually all manuscripts						
+Jhn3:8	8	Jhn3:8.03		ὅπου	hopou	WHERE	G3699	3	CONJ		Greek	Virtually all manuscripts						
+Jhn3:8	8	Jhn3:8.04		θέλει	thelei	IT WISHES	G2309	4	V-PAI-3S		Greek	Virtually all manuscripts						
+Jhn3:8	8	Jhn3:8.05		πνεῖ,	pnei	BLOWS,	G4154	5	V-PAI-3S		Greek	Virtually all manuscripts						
+Jhn3:8	8	Jhn3:8.06		καὶ	kai	AND	G2532	6	CONJ		Greek	Virtually all manuscripts						
+Jhn3:8	8	Jhn3:8.07		τὴν	tēn	THE	G3588	7	T-ASF		Greek	Virtually all manuscripts						
+Jhn3:8	8	Jhn3:8.08		φωνὴν	phōnēn	SOUND	G5456H	8	N-ASF		Greek	Virtually all manuscripts						
+Jhn3:8	8	Jhn3:8.09		αὐτοῦ	autou	OF IT	G0846	9	P-GSN		Greek	Virtually all manuscripts						
+Jhn3:8	8	Jhn3:8.10		ἀκούεις	akoueis	YOU HEAR	G0191	10	V-PAI-2S		Greek	Virtually all manuscripts						
+Jhn3:8	8	Jhn3:8.11		ἀλλ᾽	all᾽	BUT	G0235	11	CONJ		Greek	Virtually all manuscripts						
+Jhn3:8	8	Jhn3:8.12		οὐκ	ouk	NOT	G3756	12	PRT-N		Greek	Virtually all manuscripts						
+Jhn3:8	8	Jhn3:8.13		οἶδας	oidas	YOU KNOW	G6063	13	V-RAI-2S		Greek	Virtually all manuscripts						
+Jhn3:8	8	Jhn3:8.14		πόθεν	pothen	FROM WHERE	G4159	14	ADV		Greek	Virtually all manuscripts						
+Jhn3:8	8	Jhn3:8.15		ἔρχεται	erchetai	IT COMES	G2064	15	V-PNI-3S		Greek	Virtually all manuscripts						
+Jhn3:8	8	Jhn3:8.16		καὶ	kai	AND	G2532	16	CONJ		Greek	Virtually all manuscripts						
+Jhn3:8	8	Jhn3:8.17		ποῦ	pou	WHERE	G4226	17	ADV-I		Greek	Virtually all manuscripts						
+Jhn3:8	8	Jhn3:8.18		ὑπάγει·	hupagei	IT GOES;	G5217	18	V-PAI-3S		Greek	Virtually all manuscripts						
+Jhn3:8	8	Jhn3:8.19		οὕτως	houtōs	THUS	G3779	19	ADV		Greek	Virtually all manuscripts						
+Jhn3:8	8	Jhn3:8.20		ἐστὶν	estin	IS	G1510	20	V-PAI-3S		Greek	Virtually all manuscripts						
+Jhn3:8	8	Jhn3:8.21		πᾶς	pas	EVERYONE	G3956	21	A-NSM		Greek	Virtually all manuscripts						
+Jhn3:8	8	Jhn3:8.22		ὁ	ho	WHO	G3588	22	T-NSM		Greek	Virtually all manuscripts						
+Jhn3:8	8	Jhn3:8.23		γεγεννημένος	gegennēmenos	BORN	G1080	23	V-RPP-NSM		Greek	Virtually all manuscripts						
+Jhn3:8	8	Jhn3:8.24		ἐκ	ek	OF	G1537	24	PREP		Greek	Virtually all manuscripts						
+Jhn3:8	8	Jhn3:8.25		τοῦ	tou	THE	G3588	25	T-GSN		Greek	Virtually all manuscripts						
+Jhn3:8	8	Jhn3:8.26		πνεύματος.¶	pneumatos	SPIRIT.	G4151H	26	N-GSN		Greek	Virtually all manuscripts						
+Jhn3:9	9	Jhn3:9.01		Ἀπεκρίθη	Apekrithē	ANSWERED	G0611	1	V-ADI-3S		Greek	Virtually all manuscripts						
+Jhn3:9	9	Jhn3:9.02		Νικόδημος	Nikodēmos	NICODEMUS	G3530	2	N-NSM-P		Greek	Virtually all manuscripts						
+Jhn3:9	9	Jhn3:9.03		καὶ	kai	AND	G2532	3	CONJ		Greek	Virtually all manuscripts						
+Jhn3:9	9	Jhn3:9.04		εἶπεν	eipen	SAID	G2036	4	V-2AAI-3S		Greek	Virtually all manuscripts						
+Jhn3:9	9	Jhn3:9.05		αὐτῷ·	autō	TO HIM;	G0846	5	P-DSM		Greek	Virtually all manuscripts						
+Jhn3:9	9	Jhn3:9.06		πῶς	pōs	HOW	G4459	6	PRT-I		Greek	Virtually all manuscripts						
+Jhn3:9	9	Jhn3:9.07		δύναται	dunatai	ARE ABLE	G1410	7	V-PNI-3S		Greek	Virtually all manuscripts						
+Jhn3:9	9	Jhn3:9.08		ταῦτα	tauta	THESE THINGS	G3778	8	D-NPN		Greek	Virtually all manuscripts						
+Jhn3:9	9	Jhn3:9.09		γενέσθαι;¶	genesthai	TO BE?	G1096	9	V-2ADN		Greek	Virtually all manuscripts						
+Jhn3:10	10	Jhn3:10.01		Ἀπεκρίθη	Apekrithē	ANSWERED	G0611	1	V-ADI-3S		Greek	Virtually all manuscripts						
+Jhn3:10	10	Jhn3:10.02		ὁ	ho	<THE>	G3588	2	T-NSM		Greek	Common manuscripts, not early or outlier						
+Jhn3:10	10	Jhn3:10.03		Ἰησοῦς	Iēsous	JESUS	G2424G	3	N-NSM-P		Greek	Virtually all manuscripts						
+Jhn3:10	10	Jhn3:10.04		καὶ	kai	AND	G2532	4	CONJ		Greek	Virtually all manuscripts						
+Jhn3:10	10	Jhn3:10.05		εἶπεν	eipen	SAID	G2036	5	V-2AAI-3S		Greek	Virtually all manuscripts						
+Jhn3:10	10	Jhn3:10.06		αὐτῷ·	autō	TO HIM;	G0846	6	P-DSM		Greek	Virtually all manuscripts						
+Jhn3:10	10	Jhn3:10.07		σὺ	su	YOU YOURSELF	G4771	7	P-2NS		Greek	Virtually all manuscripts						
+Jhn3:10	10	Jhn3:10.08		εἶ	ei	ARE	G1510	8	V-PAI-2S		Greek	Virtually all manuscripts						
+Jhn3:10	10	Jhn3:10.09		ὁ	ho	THE	G3588	9	T-NSM		Greek	Virtually all manuscripts						
+Jhn3:10	10	Jhn3:10.10		διδάσκαλος	didaskalos	TEACHER	G1320	10	N-NSM		Greek	Virtually all manuscripts						
+Jhn3:10	10	Jhn3:10.11		τοῦ	tou	<THE>	G3588	11	T-GSM		Greek	Virtually all manuscripts						
+Jhn3:10	10	Jhn3:10.12		Ἰσραὴλ	Israēl	OF ISRAEL	G2474	12	N-GSM-L		Greek	Virtually all manuscripts						
+Jhn3:10	10	Jhn3:10.13		καὶ	kai	AND	G2532	13	CONJ		Greek	Virtually all manuscripts						
+Jhn3:10	10	Jhn3:10.14		ταῦτα	tauta	THESE THINGS	G3778	14	D-APN		Greek	Virtually all manuscripts						
+Jhn3:10	10	Jhn3:10.15		οὐ	ou	NOT	G3756	15	PRT-N		Greek	Virtually all manuscripts						
+Jhn3:10	10	Jhn3:10.16		γινώσκεις;	ginōskeis	KNOW?	G1097	16	V-PAI-2S		Greek	Virtually all manuscripts						
+Jhn3:11	11	Jhn3:11.01		ἀμὴν	amēn	AMEN	G0281	1	INJ-HEB		Greek	Virtually all manuscripts						
+Jhn3:11	11	Jhn3:11.02		ἀμὴν	amēn	AMEN	G0281	2	INJ-HEB		Greek	Virtually all manuscripts						
+Jhn3:11	11	Jhn3:11.03		λέγω	legō	I SAY	G3004G	3	V-PAI-1S		Greek	Virtually all manuscripts						
+Jhn3:11	11	Jhn3:11.04		σοι	soi	TO YOU	G4771	4	P-2DS		Greek	Virtually all manuscripts						
+Jhn3:11	11	Jhn3:11.05		ὅτι	hoti	THAT	G3754G	5	CONJ		Greek	Virtually all manuscripts						
+Jhn3:11	11	Jhn3:11.06		ὃ	ho	WHAT	G3739	6	R-ASN		Greek	Virtually all manuscripts						
+Jhn3:11	11	Jhn3:11.07		οἴδαμεν	oidamen	WE KNOW	G6063	7	V-RAI-1P		Greek	Virtually all manuscripts						
+Jhn3:11	11	Jhn3:11.08		λαλοῦμεν	laloumen	WE SPEAK	G2980	8	V-PAI-1P		Greek	Virtually all manuscripts						
+Jhn3:11	11	Jhn3:11.09		καὶ	kai	AND	G2532	9	CONJ		Greek	Virtually all manuscripts						
+Jhn3:11	11	Jhn3:11.10		ὃ	ho	WHAT	G3739	10	R-ASN		Greek	Virtually all manuscripts						
+Jhn3:11	11	Jhn3:11.11		ἑωράκαμεν	he'ōrakamen	WE HAVE SEEN	G3708	11	V-RAI-1P		Greek	Virtually all manuscripts						
+Jhn3:11	11	Jhn3:11.12		μαρτυροῦμεν,	marturoumen	WE BEAR WITNESS TO,	G3140	12	V-PAI-1P		Greek	Virtually all manuscripts						
+Jhn3:11	11	Jhn3:11.13		καὶ	kai	AND	G2532	13	CONJ		Greek	Virtually all manuscripts						
+Jhn3:11	11	Jhn3:11.14		τὴν	tēn	THE	G3588	14	T-ASF		Greek	Virtually all manuscripts						
+Jhn3:11	11	Jhn3:11.15		μαρτυρίαν	marturian	WITNESS	G3141	15	N-ASF		Greek	Virtually all manuscripts						
+Jhn3:11	11	Jhn3:11.16		ἡμῶν	hēmōn	OF US	G3165	16	P-1GP		Greek	Virtually all manuscripts						
+Jhn3:11	11	Jhn3:11.17		οὐ	ou	NOT	G3756	17	PRT-N		Greek	Virtually all manuscripts						
+Jhn3:11	11	Jhn3:11.18		λαμβάνετε.	lambanete	YOU PEOPLE RECEIVE.	G2983	18	V-PAI-2P		Greek	Virtually all manuscripts						
+Jhn3:12	12	Jhn3:12.01		εἰ	ei	IF	G1487G	1	COND		Greek	Virtually all manuscripts						
+Jhn3:12	12	Jhn3:12.02		τὰ	ta	THE [THINGS]	G3588	2	T-APN		Greek	Virtually all manuscripts						
+Jhn3:12	12	Jhn3:12.03		ἐπίγεια	epigeia	EARTHLY	G1919	3	A-APN		Greek	Virtually all manuscripts						
+Jhn3:12	12	Jhn3:12.04		εἶπον	eipon	I HAVE TOLD	G2036	4	V-2AAI-1S		Greek	Virtually all manuscripts						
+Jhn3:12	12	Jhn3:12.05		ὑμῖν	humin	YOU	G4771	5	P-2DP		Greek	Virtually all manuscripts						
+Jhn3:12	12	Jhn3:12.06		καὶ	kai	AND	G2532	6	CONJ		Greek	Virtually all manuscripts						
+Jhn3:12	12	Jhn3:12.07		οὐ	ou	NOT	G3756	7	PRT-N		Greek	Virtually all manuscripts						
+Jhn3:12	12	Jhn3:12.08		πιστεύετε,	pisteuete	YOU BELIEVE,	G4100	8	V-PAI-2P		Greek	Virtually all manuscripts						
+Jhn3:12	12	Jhn3:12.09		πῶς	pōs	HOW	G4459	9	PRT-I		Greek	Virtually all manuscripts						
+Jhn3:12	12	Jhn3:12.10		ἐὰν	ean	IF	G1437	10	COND		Greek	Virtually all manuscripts						
+Jhn3:12	12	Jhn3:12.11		εἴπω	eipō	I MAY TELL	G2036	11	V-2AAS-1S		Greek	Virtually all manuscripts						
+Jhn3:12	12	Jhn3:12.12		ὑμῖν	humin	TO YOU	G4771	12	P-2DP		Greek	Virtually all manuscripts						
+Jhn3:12	12	Jhn3:12.13		τὰ	ta	THE [THINGS]	G3588	13	T-APN		Greek	Virtually all manuscripts						
+Jhn3:12	12	Jhn3:12.14		ἐπουράνια	epourania	HEAVENLY	G2032	14	A-APN		Greek	Virtually all manuscripts						
+Jhn3:12	12	Jhn3:12.15		πιστεύσετε;	pisteusete	WILL YOU BELIEVE?	G4100	15	V-FAI-2P		Greek	Virtually all manuscripts						
+Jhn3:13	13	Jhn3:13.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Jhn3:13	13	Jhn3:13.02		οὐδεὶς	oudeis	NO [ONE]	G3762	2	A-NSM		Greek	Virtually all manuscripts						
+Jhn3:13	13	Jhn3:13.03		ἀναβέβηκεν	anabebēken	HAS GONE UP	G0305	3	V-RAI-3S		Greek	Virtually all manuscripts						
+Jhn3:13	13	Jhn3:13.04		εἰς	eis	INTO	G1519	4	PREP		Greek	Virtually all manuscripts						
+Jhn3:13	13	Jhn3:13.05		τὸν	ton	<THE>	G3588	5	T-ASM		Greek	Virtually all manuscripts						
+Jhn3:13	13	Jhn3:13.06		οὐρανὸν	ouranon	HEAVEN	G3772	6	N-ASM		Greek	Virtually all manuscripts						
+Jhn3:13	13	Jhn3:13.07		εἰ	ei	ONLY	G1487H	7	COND		Greek	Virtually all manuscripts						
+Jhn3:13	13	Jhn3:13.08		μὴ	mē	EXCEPT	G3361	8	PRT-N		Greek	Virtually all manuscripts						
+Jhn3:13	13	Jhn3:13.09		ὁ	ho	THE [ONE]	G3588	9	T-NSM		Greek	Virtually all manuscripts						
+Jhn3:13	13	Jhn3:13.10		ἐκ	ek	OUT OF	G1537	10	PREP		Greek	Virtually all manuscripts						
+Jhn3:13	13	Jhn3:13.11		τοῦ	tou	<THE>	G3588	11	T-GSM		Greek	Virtually all manuscripts						
+Jhn3:13	13	Jhn3:13.12		οὐρανοῦ	ouranou	HEAVEN	G3772	12	N-GSM		Greek	Virtually all manuscripts						
+Jhn3:13	13	Jhn3:13.13		καταβάς,	katabas	HAVING COME DOWN,	G2597	13	V-2AAP-NSM		Greek	Virtually all manuscripts						
+Jhn3:13	13	Jhn3:13.14		ὁ	ho	THE	G3588	14	T-NSM		Greek	Virtually all manuscripts						
+Jhn3:13	13	Jhn3:13.15		υἱὸς	huios	SON	G5207	15	N-NSM-T		Greek	Virtually all manuscripts						
+Jhn3:13	13	Jhn3:13.16		τοῦ	tou	<THE>	G3588	16	T-GSM		Greek	Virtually all manuscripts						
+Jhn3:13	13	Jhn3:13.17		ἀνθρώπου	anthrōpou	OF MAN	G0444	17	N-GSM-T		Greek	Virtually all manuscripts						
+Jhn3:13	13	Jhn3:13.18		ὁ	ho	WHO	G3588	18	T-NSM		Greek	Common and outlier manuscripts, not early						
+Jhn3:13	13	Jhn3:13.19		ὢν	ōn	IS BEING	G1510	19	V-PAP-NSM		Greek	Common and outlier manuscripts, not early						
+Jhn3:13	13	Jhn3:13.20		ἐν	en	IN	G1722	20	PREP		Greek	Common and outlier manuscripts, not early						
+Jhn3:13	13	Jhn3:13.21		τῷ	tō	<THE>	G3588	21	T-DSM		Greek	Common and outlier manuscripts, not early						
+Jhn3:13	13	Jhn3:13.22		οὐρανῷ.	ouranō	HEAVEN.	G3772	22	N-DSM		Greek	Common and outlier manuscripts, not early						
+Jhn3:14	14	Jhn3:14.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Jhn3:14	14	Jhn3:14.02		καθὼς	kathōs	EVEN AS	G2531	2	CONJ		Greek	Virtually all manuscripts						
+Jhn3:14	14	Jhn3:14.03		Μωϋσῆς	Mōusēs	MOSES	G3475	3	N-NSM-P		Greek	Virtually all manuscripts						
+Jhn3:14	14	Jhn3:14.04		ὕψωσεν	hupsōsen	LIFTED UP	G5312	4	V-AAI-3S		Greek	Virtually all manuscripts						
+Jhn3:14	14	Jhn3:14.05		τὸν	ton	THE	G3588	5	T-ASM		Greek	Virtually all manuscripts						
+Jhn3:14	14	Jhn3:14.06		ὄφιν	ophin	SERPENT	G3789	6	N-ASM		Greek	Virtually all manuscripts						
+Jhn3:14	14	Jhn3:14.07		ἐν	en	IN	G1722	7	PREP		Greek	Virtually all manuscripts						
+Jhn3:14	14	Jhn3:14.08		τῇ	tē	THE	G3588	8	T-DSF		Greek	Virtually all manuscripts						
+Jhn3:14	14	Jhn3:14.09		ἐρήμῳ,	erēmō	WILDERNESS,	G2048	9	A-DSF		Greek	Virtually all manuscripts						
+Jhn3:14	14	Jhn3:14.10		οὕτως	houtōs	THUS	G3779	10	ADV		Greek	Virtually all manuscripts						
+Jhn3:14	14	Jhn3:14.11		ὑψωθῆναι	hupsōthēnai	TO BE LIFTED UP	G5312	11	V-APN		Greek	Virtually all manuscripts						
+Jhn3:14	14	Jhn3:14.12		δεῖ	dei	IT BEHOOVES	G1163	12	V-PAI-3S		Greek	Virtually all manuscripts						
+Jhn3:14	14	Jhn3:14.13		τὸν	ton	THE	G3588	13	T-ASM		Greek	Virtually all manuscripts						
+Jhn3:14	14	Jhn3:14.14		υἱὸν	huion	SON	G5207	14	N-ASM-T		Greek	Virtually all manuscripts						
+Jhn3:14	14	Jhn3:14.15		τοῦ	tou	<THE>	G3588	15	T-GSM		Greek	Virtually all manuscripts						
+Jhn3:14	14	Jhn3:14.16		ἀνθρώπου,	anthrōpou	OF MAN,	G0444	16	N-GSM-T		Greek	Virtually all manuscripts						
+Jhn3:15	15	Jhn3:15.01		ἵνα	ina	SO THAT	G2443	1	CONJ		Greek	Virtually all manuscripts						
+Jhn3:15	15	Jhn3:15.02		πᾶς	pas	EVERYONE	G3956	2	A-NSM		Greek	Virtually all manuscripts						
+Jhn3:15	15	Jhn3:15.03		ὁ	ho	WHO	G3588	3	T-NSM		Greek	Virtually all manuscripts						
+Jhn3:15	15	Jhn3:15.04		πιστεύων	pisteuōn	IS BELIEVING	G4100	4	V-PAP-NSM		Greek	Virtually all manuscripts						
+Jhn3:15	15	Jhn3:15.05		ἐν	en	IN	G1722	5	PREP		Greek	Early manuscripts, not common or outlier						
+Jhn3:15	15	Jhn3:15.06		αὐτῷ	autō	HIM	G0846	6	P-DSM		Greek	Early manuscripts, not common or outlier						
+Jhn3:15	15	Jhn3:15.07		μὴ	mē	NOT	G3361	7	PRT-N		Greek	Common manuscripts, not early or outlier						
+Jhn3:15	15	Jhn3:15.08		ἀπόληται	apolētai	MAY PERISH	G0622	8	V-2AMS-3S		Greek	Common manuscripts, not early or outlier						
+Jhn3:15	15	Jhn3:15.09		ἀλλ᾽	all᾽	BUT	G0235	9	CONJ		Greek	Common manuscripts, not early or outlier						
+Jhn3:15	15	Jhn3:15.10		ἔχῃ	echē	MAY HAVE	G2192	10	V-PAS-3S		Greek	Virtually all manuscripts						
+Jhn3:15	15	Jhn3:15.11		ζωὴν	zōēn	LIFE	G2222	11	N-ASF		Greek	Virtually all manuscripts						
+Jhn3:15	15	Jhn3:15.12		αἰώνιον.	aiōnion	ETERNAL.	G0166	12	A-ASF		Greek	Virtually all manuscripts						
+Jhn3:16	16	Jhn3:16.01		οὕτως	houtōs	THUS	G3779	1	ADV		Greek	Virtually all manuscripts						
+Jhn3:16	16	Jhn3:16.02		γὰρ	gar	FOR	G1063	2	CONJ		Greek	Virtually all manuscripts						
+Jhn3:16	16	Jhn3:16.03		ἠγάπησεν	ēgapēsen	LOVED	G0025	3	V-AAI-3S		Greek	Virtually all manuscripts						
+Jhn3:16	16	Jhn3:16.04		ὁ	ho	<THE>	G3588	4	T-NSM		Greek	Virtually all manuscripts						
+Jhn3:16	16	Jhn3:16.05		θεὸς	theos	GOD	G2316	5	N-NSM-T		Greek	Virtually all manuscripts						
+Jhn3:16	16	Jhn3:16.06		τὸν	ton	THE	G3588	6	T-ASM		Greek	Virtually all manuscripts						
+Jhn3:16	16	Jhn3:16.07		κόσμον,	kosmon	WORLD,	G2889	7	N-ASM		Greek	Virtually all manuscripts						
+Jhn3:16	16	Jhn3:16.08		ὥστε	hōste	THAT	G5620	8	CONJ		Greek	Virtually all manuscripts						
+Jhn3:16	16	Jhn3:16.09		τὸν	ton	THE	G3588	9	T-ASM		Greek	Virtually all manuscripts						
+Jhn3:16	16	Jhn3:16.10		υἱὸν	huion	SON	G5207	10	N-ASM		Greek	Virtually all manuscripts						
+Jhn3:16	16	Jhn3:16.11		αὐτοῦ	autou	OF HIM	G0846	11	P-GSM		Greek	Common and outlier manuscripts, not early						
+Jhn3:16	16	Jhn3:16.12		τὸν	ton	THE	G3588	12	T-ASM		Greek	Virtually all manuscripts						
+Jhn3:16	16	Jhn3:16.13		μονογενῆ	monogenē	ONLY BEGOTTEN	G3439	13	A-ASM		Greek	Virtually all manuscripts						
+Jhn3:16	16	Jhn3:16.14		ἔδωκεν,	edōken	HE GAVE,	G1325	14	V-AAI-3S		Greek	Virtually all manuscripts						
+Jhn3:16	16	Jhn3:16.15		ἵνα	ina	SO THAT	G2443	15	CONJ		Greek	Virtually all manuscripts						
+Jhn3:16	16	Jhn3:16.16		πᾶς	pas	EVERYONE	G3956	16	A-NSM		Greek	Virtually all manuscripts						
+Jhn3:16	16	Jhn3:16.17		ὁ	ho	WHO	G3588	17	T-NSM		Greek	Virtually all manuscripts						
+Jhn3:16	16	Jhn3:16.18		πιστεύων	pisteuōn	IS BELIEVING	G4100	18	V-PAP-NSM		Greek	Virtually all manuscripts						
+Jhn3:16	16	Jhn3:16.19		εἰς	eis	IN	G1519	19	PREP		Greek	Virtually all manuscripts						
+Jhn3:16	16	Jhn3:16.20		αὐτὸν	auton	HIM	G0846	20	P-ASM		Greek	Virtually all manuscripts						
+Jhn3:16	16	Jhn3:16.21		μὴ	mē	NOT	G3361	21	PRT-N		Greek	Virtually all manuscripts						
+Jhn3:16	16	Jhn3:16.22		ἀπόληται	apolētai	MAY PERISH	G0622	22	V-2AMS-3S		Greek	Virtually all manuscripts						
+Jhn3:16	16	Jhn3:16.23		ἀλλ᾽	all᾽	BUT	G0235	23	CONJ		Greek	Virtually all manuscripts						
+Jhn3:16	16	Jhn3:16.24		ἔχῃ	echē	MAY HAVE	G2192	24	V-PAS-3S		Greek	Virtually all manuscripts						
+Jhn3:16	16	Jhn3:16.25		ζωὴν	zōēn	LIFE	G2222	25	N-ASF		Greek	Virtually all manuscripts						
+Jhn3:16	16	Jhn3:16.26		αἰώνιον.	aiōnion	ETERNAL.	G0166	26	A-ASF		Greek	Virtually all manuscripts						
+Jhn3:17	17	Jhn3:17.01		οὐ	ou	NOT	G3756	1	PRT-N		Greek	Virtually all manuscripts						
+Jhn3:17	17	Jhn3:17.02		γὰρ	gar	FOR	G1063	2	CONJ		Greek	Virtually all manuscripts						
+Jhn3:17	17	Jhn3:17.03		ἀπέστειλεν	apesteilen	SENT	G0649	3	V-AAI-3S		Greek	Virtually all manuscripts						
+Jhn3:17	17	Jhn3:17.04		ὁ	ho	<THE>	G3588	4	T-NSM		Greek	Virtually all manuscripts						
+Jhn3:17	17	Jhn3:17.05		θεὸς	theos	GOD	G2316	5	N-NSM-T		Greek	Virtually all manuscripts						
+Jhn3:17	17	Jhn3:17.06		τὸν	ton	THE	G3588	6	T-ASM		Greek	Virtually all manuscripts						
+Jhn3:17	17	Jhn3:17.07		υἱὸν	huion	SON	G5207	7	N-ASM		Greek	Virtually all manuscripts						
+Jhn3:17	17	Jhn3:17.08		αὐτοῦ	autou	OF HIM	G0846	8	P-GSM		Greek	Common and outlier manuscripts, not early						
+Jhn3:17	17	Jhn3:17.09		εἰς	eis	INTO	G1519	9	PREP		Greek	Virtually all manuscripts						
+Jhn3:17	17	Jhn3:17.10		τὸν	ton	THE	G3588	10	T-ASM		Greek	Virtually all manuscripts						
+Jhn3:17	17	Jhn3:17.11		κόσμον	kosmon	WORLD	G2889	11	N-ASM		Greek	Virtually all manuscripts						
+Jhn3:17	17	Jhn3:17.12		ἵνα	ina	THAT	G2443	12	CONJ		Greek	Virtually all manuscripts						
+Jhn3:17	17	Jhn3:17.13		κρίνῃ	krinē	HE MAY JUDGE	G2919	13	V-PAS-3S		Greek	Virtually all manuscripts						
+Jhn3:17	17	Jhn3:17.14		τὸν	ton	THE	G3588	14	T-ASM		Greek	Virtually all manuscripts						
+Jhn3:17	17	Jhn3:17.15		κόσμον,	kosmon	WORLD,	G2889	15	N-ASM		Greek	Virtually all manuscripts						
+Jhn3:17	17	Jhn3:17.16		ἀλλ᾽	all᾽	BUT	G0235	16	CONJ		Greek	Virtually all manuscripts						
+Jhn3:17	17	Jhn3:17.17		ἵνα	ina	THAT	G2443	17	CONJ		Greek	Virtually all manuscripts						
+Jhn3:17	17	Jhn3:17.18		σωθῇ	sōthē	MAY BE SAVED	G4982	18	V-APS-3S		Greek	Virtually all manuscripts						
+Jhn3:17	17	Jhn3:17.19		ὁ	ho	THE	G3588	19	T-NSM		Greek	Virtually all manuscripts						
+Jhn3:17	17	Jhn3:17.20		κόσμος	kosmos	WORLD	G2889	20	N-NSM		Greek	Virtually all manuscripts						
+Jhn3:17	17	Jhn3:17.21		δι᾽	di᾽	THROUGH	G1223	21	PREP		Greek	Virtually all manuscripts						
+Jhn3:17	17	Jhn3:17.22		αὐτοῦ.	autou	HIM.	G0846	22	P-GSM		Greek	Virtually all manuscripts						
+Jhn3:18	18	Jhn3:18.01		ὁ	ho	THE [ONE]	G3588	1	T-NSM		Greek	Virtually all manuscripts						
+Jhn3:18	18	Jhn3:18.02		πιστεύων	pisteuōn	BELIEVING	G4100	2	V-PAP-NSM		Greek	Virtually all manuscripts						
+Jhn3:18	18	Jhn3:18.03		εἰς	eis	ON	G1519	3	PREP		Greek	Virtually all manuscripts						
+Jhn3:18	18	Jhn3:18.04		αὐτὸν	auton	HIM	G0846	4	P-ASM		Greek	Virtually all manuscripts						
+Jhn3:18	18	Jhn3:18.05		οὐ	ou	NOT	G3756	5	PRT-N		Greek	Virtually all manuscripts						
+Jhn3:18	18	Jhn3:18.06		κρίνεται·	krinetai	IS JUDGED;	G2919	6	V-PPI-3S		Greek	Virtually all manuscripts						
+Jhn3:18	18	Jhn3:18.07		ὁ	ho	THE [ONE]	G3588	7	T-NSM		Greek	Virtually all manuscripts						
+Jhn3:18	18	Jhn3:18.08		δὲ	de	BUT	G1161	8	CONJ		Greek	Virtually all manuscripts						
+Jhn3:18	18	Jhn3:18.09		μὴ	mē	NOT	G3361	9	PRT-N		Greek	Virtually all manuscripts						
+Jhn3:18	18	Jhn3:18.10		πιστεύων	pisteuōn	BELIEVING	G4100	10	V-PAP-NSM		Greek	Virtually all manuscripts						
+Jhn3:18	18	Jhn3:18.11		ἤδη	ēdē	ALREADY	G2235	11	ADV		Greek	Virtually all manuscripts						
+Jhn3:18	18	Jhn3:18.12		κέκριται	kekritai	HAS BEEN JUDGED	G2919	12	V-RPI-3S		Greek	Virtually all manuscripts						
+Jhn3:18	18	Jhn3:18.13		ὅτι	hoti	BECAUSE	G3754H	13	CONJ		Greek	Virtually all manuscripts						
+Jhn3:18	18	Jhn3:18.14		μὴ	mē	NOT	G3361	14	PRT-N		Greek	Virtually all manuscripts						
+Jhn3:18	18	Jhn3:18.15		πεπίστευκεν	pepisteuken	HE HAS BELIEVED	G4100	15	V-RAI-3S		Greek	Virtually all manuscripts						
+Jhn3:18	18	Jhn3:18.16		εἰς	eis	IN	G1519	16	PREP		Greek	Virtually all manuscripts						
+Jhn3:18	18	Jhn3:18.17		τὸ	to	THE	G3588	17	T-ASN		Greek	Virtually all manuscripts						
+Jhn3:18	18	Jhn3:18.18		ὄνομα	onoma	NAME	G3686	18	N-ASN		Greek	Virtually all manuscripts						
+Jhn3:18	18	Jhn3:18.19		τοῦ	tou	OF THE	G3588	19	T-GSM		Greek	Virtually all manuscripts						
+Jhn3:18	18	Jhn3:18.20		μονογενοῦς	monogenous	ONLY BEGOTTEN	G3439	20	A-GSM		Greek	Virtually all manuscripts						
+Jhn3:18	18	Jhn3:18.21		υἱοῦ	huiou	SON	G5207	21	N-GSM		Greek	Virtually all manuscripts						
+Jhn3:18	18	Jhn3:18.22		τοῦ	tou	<THE>	G3588	22	T-GSM		Greek	Virtually all manuscripts						
+Jhn3:18	18	Jhn3:18.23		θεοῦ.	theou	OF GOD.	G2316	23	N-GSM-T		Greek	Virtually all manuscripts						
+Jhn3:19	19	Jhn3:19.01		αὕτη	hautē	THIS	G3778	1	D-NSF		Greek	Virtually all manuscripts						
+Jhn3:19	19	Jhn3:19.02		δέ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Jhn3:19	19	Jhn3:19.03		ἐστιν	estin	IS	G1510	3	V-PAI-3S		Greek	Virtually all manuscripts						
+Jhn3:19	19	Jhn3:19.04		ἡ	hē	THE	G3588	4	T-NSF		Greek	Virtually all manuscripts						
+Jhn3:19	19	Jhn3:19.05		κρίσις	krisis	JUDGEMENT	G2920	5	N-NSF		Greek	Virtually all manuscripts						
+Jhn3:19	19	Jhn3:19.06		ὅτι	hoti	THAT	G3754G	6	CONJ		Greek	Virtually all manuscripts						
+Jhn3:19	19	Jhn3:19.07		τὸ	to	THE	G3588	7	T-NSN		Greek	Virtually all manuscripts						
+Jhn3:19	19	Jhn3:19.08		φῶς	phōs	LIGHT	G5457	8	N-NSN		Greek	Virtually all manuscripts						
+Jhn3:19	19	Jhn3:19.09		ἐλήλυθεν	elēluthen	HAS COME	G2064	9	V-2RAI-3S		Greek	Virtually all manuscripts						
+Jhn3:19	19	Jhn3:19.10		εἰς	eis	INTO	G1519	10	PREP		Greek	Virtually all manuscripts						
+Jhn3:19	19	Jhn3:19.11		τὸν	ton	THE	G3588	11	T-ASM		Greek	Virtually all manuscripts						
+Jhn3:19	19	Jhn3:19.12		κόσμον,	kosmon	WORLD,	G2889	12	N-ASM		Greek	Virtually all manuscripts						
+Jhn3:19	19	Jhn3:19.13		καὶ	kai	AND	G2532	13	CONJ		Greek	Virtually all manuscripts						
+Jhn3:19	19	Jhn3:19.14		ἠγάπησαν	ēgapēsan	LOVED	G0025	14	V-AAI-3P		Greek	Virtually all manuscripts						
+Jhn3:19	19	Jhn3:19.15		οἱ	hoi	<THE>	G3588	15	T-NPM		Greek	Virtually all manuscripts						
+Jhn3:19	19	Jhn3:19.16		ἄνθρωποι	anthrōpoi	MEN	G0444	16	N-NPM		Greek	Virtually all manuscripts						
+Jhn3:19	19	Jhn3:19.17		μᾶλλον	mallon	RATHER	G3123H	17	ADV		Greek	Virtually all manuscripts						
+Jhn3:19	19	Jhn3:19.18		τὸ	to	THE	G3588	18	T-ASN		Greek	Virtually all manuscripts						
+Jhn3:19	19	Jhn3:19.19		σκότος	skotos	DARKNESS	G4655	19	N-ASN		Greek	Virtually all manuscripts						
+Jhn3:19	19	Jhn3:19.20		ἢ	ē	THAN	G2228	20	CONJ		Greek	Virtually all manuscripts						
+Jhn3:19	19	Jhn3:19.21		τὸ	to	THE	G3588	21	T-ASN		Greek	Virtually all manuscripts						
+Jhn3:19	19	Jhn3:19.22		φῶς·	phōs	LIGHT;	G5457	22	N-ASN		Greek	Virtually all manuscripts						
+Jhn3:19	19	Jhn3:19.23		ἦν	ēn	WERE	G1510	23	V-IAI-3S		Greek	Virtually all manuscripts						
+Jhn3:19	19	Jhn3:19.24		γὰρ	gar	FOR	G1063	24	CONJ		Greek	Virtually all manuscripts						
+Jhn3:19	19	Jhn3:19.25		αὐτῶν	autōn	OF THEM	G0846	25	P-GPM		Greek	Virtually all manuscripts						
+Jhn3:19	19	Jhn3:19.26		πονηρὰ	ponēra	EVIL	G4190	26	A-NPN		Greek	Virtually all manuscripts						
+Jhn3:19	19	Jhn3:19.27		τὰ	ta	THE	G3588	27	T-NPN		Greek	Virtually all manuscripts						
+Jhn3:19	19	Jhn3:19.28		ἔργα.	erga	DEEDS.	G2041	28	N-NPN		Greek	Virtually all manuscripts						
+Jhn3:20	20	Jhn3:20.01		πᾶς	pas	EVERYONE	G3956	1	A-NSM		Greek	Virtually all manuscripts						
+Jhn3:20	20	Jhn3:20.02		γὰρ	gar	FOR	G1063	2	CONJ		Greek	Virtually all manuscripts						
+Jhn3:20	20	Jhn3:20.03		ὁ	ho	<THE>	G3588	3	T-NSM		Greek	Virtually all manuscripts						
+Jhn3:20	20	Jhn3:20.04		φαῦλα	phaula	EVIL	G5337	4	A-APN		Greek	Virtually all manuscripts						
+Jhn3:20	20	Jhn3:20.05		πράσσων	prassōn	PRACTICING	G4238	5	V-PAP-NSM		Greek	Virtually all manuscripts						
+Jhn3:20	20	Jhn3:20.06		μισεῖ	misei	HATES	G3404	6	V-PAI-3S		Greek	Virtually all manuscripts						
+Jhn3:20	20	Jhn3:20.07		τὸ	to	THE	G3588	7	T-ASN		Greek	Virtually all manuscripts						
+Jhn3:20	20	Jhn3:20.08		φῶς	phōs	LIGHT	G5457	8	N-ASN		Greek	Virtually all manuscripts						
+Jhn3:20	20	Jhn3:20.09		καὶ	kai	AND	G2532	9	CONJ		Greek	Virtually all manuscripts						
+Jhn3:20	20	Jhn3:20.10		οὐκ	ouk	NOT	G3756	10	PRT-N		Greek	Virtually all manuscripts						
+Jhn3:20	20	Jhn3:20.11		ἔρχεται	erchetai	COMES	G2064	11	V-PNI-3S		Greek	Virtually all manuscripts						
+Jhn3:20	20	Jhn3:20.12		πρὸς	pros	TO	G4314	12	PREP		Greek	Virtually all manuscripts						
+Jhn3:20	20	Jhn3:20.13		τὸ	to	THE	G3588	13	T-ASN		Greek	Virtually all manuscripts						
+Jhn3:20	20	Jhn3:20.14		φῶς	phōs	LIGHT	G5457	14	N-ASN		Greek	Virtually all manuscripts						
+Jhn3:20	20	Jhn3:20.15		ἵνα	ina	SO THAT	G2443	15	CONJ		Greek	Virtually all manuscripts						
+Jhn3:20	20	Jhn3:20.16		μὴ	mē	NOT	G3361	16	PRT-N		Greek	Virtually all manuscripts						
+Jhn3:20	20	Jhn3:20.17		ἐλεγχθῇ	elegchthē	MAY BE EXPOSED	G1651	17	V-APS-3S		Greek	Virtually all manuscripts						
+Jhn3:20	20	Jhn3:20.18		τὰ	ta	THE	G3588	18	T-NPN		Greek	Virtually all manuscripts						
+Jhn3:20	20	Jhn3:20.19		ἔργα	erga	WORKS	G2041	19	N-NPN		Greek	Virtually all manuscripts						
+Jhn3:20	20	Jhn3:20.20		αὐτοῦ·	autou	OF HIM;	G0846	20	P-GSM		Greek	Virtually all manuscripts						
+Jhn3:21	21	Jhn3:21.01		ὁ	ho	THE [ONE]	G3588	1	T-NSM		Greek	Virtually all manuscripts						
+Jhn3:21	21	Jhn3:21.02		δὲ	de	HOWEVER	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Jhn3:21	21	Jhn3:21.03		ποιῶν	poiōn	PRACTICING	G4160G	3	V-PAP-NSM		Greek	Virtually all manuscripts						
+Jhn3:21	21	Jhn3:21.04		τὴν	tēn	THE	G3588	4	T-ASF		Greek	Virtually all manuscripts						
+Jhn3:21	21	Jhn3:21.05		ἀλήθειαν	alētheian	TRUTH	G0225	5	N-ASF		Greek	Virtually all manuscripts						
+Jhn3:21	21	Jhn3:21.06		ἔρχεται	erchetai	COMES	G2064	6	V-PNI-3S		Greek	Virtually all manuscripts						
+Jhn3:21	21	Jhn3:21.07		πρὸς	pros	TO	G4314	7	PREP		Greek	Virtually all manuscripts						
+Jhn3:21	21	Jhn3:21.08		τὸ	to	THE	G3588	8	T-ASN		Greek	Virtually all manuscripts						
+Jhn3:21	21	Jhn3:21.09		φῶς	phōs	LIGHT	G5457	9	N-ASN		Greek	Virtually all manuscripts						
+Jhn3:21	21	Jhn3:21.10		ἵνα	ina	THAT	G2443	10	CONJ		Greek	Virtually all manuscripts						
+Jhn3:21	21	Jhn3:21.11		φανερωθῇ	phanerōthē	MAY BE MANIFEST	G5319	11	V-APS-3S		Greek	Virtually all manuscripts						
+Jhn3:21	21	Jhn3:21.12		αὐτοῦ	autou	HIS	G0846	12	P-GSM		Greek	Virtually all manuscripts						
+Jhn3:21	21	Jhn3:21.13		τὰ	ta	<THE>	G3588	13	T-NPN		Greek	Virtually all manuscripts						
+Jhn3:21	21	Jhn3:21.14		ἔργα	erga	WORKS	G2041	14	N-NPN		Greek	Virtually all manuscripts						
+Jhn3:21	21	Jhn3:21.15		ὅτι	hoti	THAT	G3754G	15	CONJ		Greek	Virtually all manuscripts						
+Jhn3:21	21	Jhn3:21.16		ἐν	en	IN	G1722	16	PREP		Greek	Virtually all manuscripts						
+Jhn3:21	21	Jhn3:21.17		θεῷ	theō	GOD	G2316	17	N-DSM-T		Greek	Virtually all manuscripts						
+Jhn3:21	21	Jhn3:21.18		ἐστιν	estin	HAVE BEEN	G1510	18	V-PAI-3S		Greek	Virtually all manuscripts						
+Jhn3:21	21	Jhn3:21.19		εἰργασμένα.¶	eirgasmena	DONE.	G2038	19	V-RPP-NPN		Greek	Virtually all manuscripts						
+Jhn3:22	22	Jhn3:22.01		Μετὰ	Meta	AFTER	G3326	1	PREP		Greek	Virtually all manuscripts						
+Jhn3:22	22	Jhn3:22.02		ταῦτα	tauta	THESE THINGS	G3778	2	D-APN		Greek	Virtually all manuscripts						
+Jhn3:22	22	Jhn3:22.03		ἦλθεν	ēlthen	CAME	G2064	3	V-2AAI-3S		Greek	Virtually all manuscripts						
+Jhn3:22	22	Jhn3:22.04		ὁ	ho	<THE>	G3588	4	T-NSM		Greek	Virtually all manuscripts						
+Jhn3:22	22	Jhn3:22.05		Ἰησοῦς	Iēsous	JESUS	G2424G	5	N-NSM-P		Greek	Virtually all manuscripts						
+Jhn3:22	22	Jhn3:22.06		καὶ	kai	AND	G2532	6	CONJ		Greek	Virtually all manuscripts						
+Jhn3:22	22	Jhn3:22.07		οἱ	hoi	THE	G3588	7	T-NPM		Greek	Virtually all manuscripts						
+Jhn3:22	22	Jhn3:22.08		μαθηταὶ	mathētai	DISCIPLES	G3101	8	N-NPM		Greek	Virtually all manuscripts						
+Jhn3:22	22	Jhn3:22.09		αὐτοῦ	autou	OF HIM	G0846	9	P-GSM		Greek	Virtually all manuscripts						
+Jhn3:22	22	Jhn3:22.10		εἰς	eis	INTO	G1519	10	PREP		Greek	Virtually all manuscripts						
+Jhn3:22	22	Jhn3:22.11		τὴν	tēn	THE	G3588	11	T-ASF		Greek	Virtually all manuscripts						
+Jhn3:22	22	Jhn3:22.12		Ἰουδαίαν	Ioudaian	JUDEAN	G2453	12	A-ASF-PG		Greek	Virtually all manuscripts				Judea@Ezr.9.9		
+Jhn3:22	22	Jhn3:22.13		γῆν,	gēn	LAND,	G1093H	13	N-ASF		Greek	Virtually all manuscripts						
+Jhn3:22	22	Jhn3:22.14		καὶ	kai	AND	G2532	14	CONJ		Greek	Virtually all manuscripts						
+Jhn3:22	22	Jhn3:22.15		ἐκεῖ	ekei	THERE	G1563	15	ADV		Greek	Virtually all manuscripts						
+Jhn3:22	22	Jhn3:22.16		διέτριβεν	dietriben	HE WAS STAYING	G1304	16	V-IAI-3S		Greek	Virtually all manuscripts						
+Jhn3:22	22	Jhn3:22.17		μετ᾽	met᾽	WITH	G3326	17	PREP		Greek	Virtually all manuscripts						
+Jhn3:22	22	Jhn3:22.18		αὐτῶν	autōn	THEM	G0846	18	P-GPM		Greek	Virtually all manuscripts						
+Jhn3:22	22	Jhn3:22.19		καὶ	kai	AND	G2532	19	CONJ		Greek	Virtually all manuscripts						
+Jhn3:22	22	Jhn3:22.20		ἐβάπτιζεν.	ebaptizen	WAS BAPTIZING.	G0907	20	V-IAI-3S		Greek	Virtually all manuscripts						
+Jhn3:23	23	Jhn3:23.01		ἦν	ēn	WAS	G1510	1	V-IAI-3S		Greek	Virtually all manuscripts						
+Jhn3:23	23	Jhn3:23.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Jhn3:23	23	Jhn3:23.03		καὶ	kai	ALSO	G2532	3	CONJ		Greek	Virtually all manuscripts						
+Jhn3:23	23	Jhn3:23.04		ὁ	ho	<THE>	G3588	4	T-NSM		Greek	Early and outlier manuscripts, not common						
+Jhn3:23	23	Jhn3:23.05		Ἰωάννης	Iōannēs	JOHN	G2491G	5	N-NSM-P		Greek	Virtually all manuscripts						
+Jhn3:23	23	Jhn3:23.06		βαπτίζων	baptizōn	BAPTIZING	G0907	6	V-PAP-NSM		Greek	Virtually all manuscripts						
+Jhn3:23	23	Jhn3:23.07		ἐν	en	IN	G1722	7	PREP		Greek	Virtually all manuscripts						
+Jhn3:23	23	Jhn3:23.08		Αἰνὼν	Ainōn	AENON	G0137	8	N-DSF-L		Greek	Virtually all manuscripts						
+Jhn3:23	23	Jhn3:23.09		ἐγγὺς	engus	NEAR	G1451	9	PREP		Greek	Virtually all manuscripts						
+Jhn3:23	23	Jhn3:23.10		τοῦ	tou	<THE>	G3588	10	T-GSN		Greek	Virtually all manuscripts						
+Jhn3:23	23	Jhn3:23.11		Σαλείμ,	Saleim	SALIM,	G4530	11	N-GSN-L		Greek	Virtually all manuscripts						
+Jhn3:23	23	Jhn3:23.12		ὅτι	hoti	BECAUSE	G3754H	12	CONJ		Greek	Virtually all manuscripts						
+Jhn3:23	23	Jhn3:23.13		ὕδατα	hudata	WATERS	G5204	13	N-NPN		Greek	Virtually all manuscripts						
+Jhn3:23	23	Jhn3:23.14		πολλὰ	polla	MANY	G4183	14	A-NPN		Greek	Virtually all manuscripts						
+Jhn3:23	23	Jhn3:23.15		ἦν	ēn	WERE	G1510	15	V-IAI-3S		Greek	Virtually all manuscripts						
+Jhn3:23	23	Jhn3:23.16		ἐκεῖ.	ekei	THERE.	G1563	16	ADV		Greek	Virtually all manuscripts						
+Jhn3:23	23	Jhn3:23.17		καὶ	kai	AND	G2532	17	CONJ		Greek	Virtually all manuscripts						
+Jhn3:23	23	Jhn3:23.18		παρεγίνοντο	pareginonto	THEY WERE COMING	G3854	18	V-IDI-3P		Greek	Virtually all manuscripts						
+Jhn3:23	23	Jhn3:23.19		καὶ	kai	AND	G2532	19	CONJ		Greek	Virtually all manuscripts						
+Jhn3:23	23	Jhn3:23.20		ἐβαπτίζοντο·	ebaptizonto	WERE BEING BAPTIZED;	G0907	20	V-IPI-3P		Greek	Virtually all manuscripts						
+Jhn3:24	24	Jhn3:24.01		οὔπω	oupō	NOT YET	G3768	1	ADV-N		Greek	Virtually all manuscripts						
+Jhn3:24	24	Jhn3:24.02		γὰρ	gar	FOR	G1063	2	CONJ		Greek	Virtually all manuscripts						
+Jhn3:24	24	Jhn3:24.03		ἦν	ēn	WERE	G1510	3	V-IAI-3S		Greek	Virtually all manuscripts						
+Jhn3:24	24	Jhn3:24.04		βεβλημένος	beblēmenos	CAST	G0906H	4	V-RPP-NSM		Greek	Virtually all manuscripts						
+Jhn3:24	24	Jhn3:24.05		εἰς	eis	INTO	G1519	5	PREP		Greek	Virtually all manuscripts						
+Jhn3:24	24	Jhn3:24.06		τὴν	tēn	THE	G3588	6	T-ASF		Greek	Virtually all manuscripts						
+Jhn3:24	24	Jhn3:24.07		φυλακὴν	phulakēn	PRISON	G5438G	7	N-ASF		Greek	Virtually all manuscripts						
+Jhn3:24	24	Jhn3:24.08		ὁ	ho	<THE>	G3588	8	T-NSM		Greek	Virtually all manuscripts						
+Jhn3:24	24	Jhn3:24.09		Ἰωάννης.	Iōannēs	JOHN.	G2491G	9	N-NSM-P		Greek	Virtually all manuscripts						
+Jhn3:25	25	Jhn3:25.01		ἐγένετο	egeneto	AROSE	G1096	1	V-2ADI-3S		Greek	Virtually all manuscripts						
+Jhn3:25	25	Jhn3:25.02		οὖν	oun	THEN	G3767	2	CONJ		Greek	Virtually all manuscripts						
+Jhn3:25	25	Jhn3:25.03		ζήτησις	zētēsis	A DEBATE	G2214	3	N-NSF		Greek	Virtually all manuscripts						
+Jhn3:25	25	Jhn3:25.04		ἐκ	ek	AMONG	G1537	4	PREP		Greek	Virtually all manuscripts						
+Jhn3:25	25	Jhn3:25.05		τῶν	tōn	THE	G3588	5	T-GPM		Greek	Virtually all manuscripts						
+Jhn3:25	25	Jhn3:25.06		μαθητῶν	mathētōn	DISCIPLES	G3101	6	N-GPM		Greek	Virtually all manuscripts						
+Jhn3:25	25	Jhn3:25.07		Ἰωάννου	Iōannou	OF JOHN	G2491G	7	N-GSM-P		Greek	Virtually all manuscripts						
+Jhn3:25	25	Jhn3:25.08		μετὰ	meta	WITH	G3326	8	PREP		Greek	Virtually all manuscripts						
+Jhn3:25	25	Jhn3:25.09		Ἰουδαίου	Ioudaiou	[A CERTAIN] JEW	G2453	9	N-GSM-PG		Greek	Early manuscripts, not common or outlier						
+Jhn3:25	25	Jhn3:25.10		περὶ	peri	ABOUT	G4012	10	PREP		Greek	Virtually all manuscripts						
+Jhn3:25	25	Jhn3:25.11		καθαρισμοῦ.	katharismou	PURIFICATION.	G2512	11	N-GSM		Greek	Virtually all manuscripts						
+Jhn3:26	26	Jhn3:26.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Jhn3:26	26	Jhn3:26.02		ἦλθον	ēlthon	THEY CAME	G2064	2	V-2AAI-3P		Greek	Virtually all manuscripts						
+Jhn3:26	26	Jhn3:26.03		πρὸς	pros	TO	G4314	3	PREP		Greek	Virtually all manuscripts						
+Jhn3:26	26	Jhn3:26.04		τὸν	ton	<THE>	G3588	4	T-ASM		Greek	Virtually all manuscripts						
+Jhn3:26	26	Jhn3:26.05		Ἰωάννην	Iōannēn	JOHN	G2491G	5	N-ASM-P		Greek	Virtually all manuscripts						
+Jhn3:26	26	Jhn3:26.06		καὶ	kai	AND	G2532	6	CONJ		Greek	Virtually all manuscripts						
+Jhn3:26	26	Jhn3:26.07		εἶπαν	eipan	SAID	G2036	7	V-2AAI-3P		Greek	Virtually all manuscripts						
+Jhn3:26	26	Jhn3:26.08		αὐτῷ·	autō	TO HIM;	G0846	8	P-DSM		Greek	Virtually all manuscripts						
+Jhn3:26	26	Jhn3:26.09		ῥαββί,	rhabbi	RABBI,	G4461	9	N-VSM-T		Greek	Virtually all manuscripts						
+Jhn3:26	26	Jhn3:26.10		ὃς	hos	HE WHO	G3739	10	R-NSM		Greek	Virtually all manuscripts						
+Jhn3:26	26	Jhn3:26.11		ἦν	ēn	WAS	G1510	11	V-IAI-3S		Greek	Virtually all manuscripts						
+Jhn3:26	26	Jhn3:26.12		μετὰ	meta	WITH	G3326	12	PREP		Greek	Virtually all manuscripts						
+Jhn3:26	26	Jhn3:26.13		σοῦ	sou	YOU	G4771	13	P-2GS		Greek	Virtually all manuscripts						
+Jhn3:26	26	Jhn3:26.14		πέραν	peran	BEYOND	G4008	14	PREP		Greek	Virtually all manuscripts						
+Jhn3:26	26	Jhn3:26.15		τοῦ	tou	THE	G3588	15	T-GSM		Greek	Virtually all manuscripts						
+Jhn3:26	26	Jhn3:26.16		Ἰορδάνου,	Iordanou	JORDAN,	G2446	16	N-GSM-L		Greek	Virtually all manuscripts						
+Jhn3:26	26	Jhn3:26.17		ᾧ	hō	TO WHOM	G3739	17	R-DSM		Greek	Virtually all manuscripts						
+Jhn3:26	26	Jhn3:26.18		σὺ	su	YOU YOURSELF	G4771	18	P-2NS		Greek	Virtually all manuscripts						
+Jhn3:26	26	Jhn3:26.19		μεμαρτύρηκας,	memarturēkas	HAVE BORNE WITNESS,	G3140	19	V-RAI-2S		Greek	Virtually all manuscripts						
+Jhn3:26	26	Jhn3:26.20		ἴδε	ide	BEHOLD	G2396	20	INJ		Greek	Virtually all manuscripts						
+Jhn3:26	26	Jhn3:26.21		οὗτος	houtos	HE	G3778	21	D-NSM		Greek	Virtually all manuscripts						
+Jhn3:26	26	Jhn3:26.22		βαπτίζει,	baptizei	BAPTIZES,	G0907	22	V-PAI-3S		Greek	Virtually all manuscripts						
+Jhn3:26	26	Jhn3:26.23		καὶ	kai	AND	G2532	23	CONJ		Greek	Virtually all manuscripts						
+Jhn3:26	26	Jhn3:26.24		πάντες	pantes	ALL	G3956	24	A-NPM		Greek	Virtually all manuscripts						
+Jhn3:26	26	Jhn3:26.25		ἔρχονται	erchontai	ARE COMING	G2064	25	V-PNI-3P		Greek	Virtually all manuscripts						
+Jhn3:26	26	Jhn3:26.26		πρὸς	pros	TO	G4314	26	PREP		Greek	Virtually all manuscripts						
+Jhn3:26	26	Jhn3:26.27		αὐτόν.	auton	HIM.	G0846	27	P-ASM		Greek	Virtually all manuscripts						
+Jhn3:27	27	Jhn3:27.01		ἀπεκρίθη	apekrithē	ANSWERED	G0611	1	V-ADI-3S		Greek	Virtually all manuscripts						
+Jhn3:27	27	Jhn3:27.02		Ἰωάννης	Iōannēs	JOHN	G2491G	2	N-NSM-P		Greek	Virtually all manuscripts						
+Jhn3:27	27	Jhn3:27.03		καὶ	kai	AND	G2532	3	CONJ		Greek	Virtually all manuscripts						
+Jhn3:27	27	Jhn3:27.04		εἶπεν·	eipen	SAID;	G2036	4	V-2AAI-3S		Greek	Virtually all manuscripts						
+Jhn3:27	27	Jhn3:27.05		οὐ	ou	NOTHING	G3756	5	PRT-N		Greek	Virtually all manuscripts						
+Jhn3:27	27	Jhn3:27.06		δύναται	dunatai	IS ABLE	G1410	6	V-PNI-3S		Greek	Virtually all manuscripts						
+Jhn3:27	27	Jhn3:27.07		ἄνθρωπος	anthrōpos	A MAN	G0444	7	N-NSM		Greek	Virtually all manuscripts						
+Jhn3:27	27	Jhn3:27.08		λαμβάνειν	lambanein	TO RECEIVE	G2983	8	V-PAN		Greek	Virtually all manuscripts						
+Jhn3:27	27	Jhn3:27.09		οὐδὲ	oude	AND NOT	G3761	9	CONJ-N		Greek	Early manuscripts, not common or outlier						
+Jhn3:27	27	Jhn3:27.10		ἓν	hen	ONE	G1520	10	A-ASN		Greek	Early and outlier manuscripts, not common						
+Jhn3:27	27	Jhn3:27.11		ἐὰν	ean	ONLY	G1437	11	COND		Greek	Virtually all manuscripts						
+Jhn3:27	27	Jhn3:27.12		μὴ	mē	UNLESS	G3361	12	PRT-N		Greek	Virtually all manuscripts						
+Jhn3:27	27	Jhn3:27.13		ᾖ	ē	IT SHALL BE	G1510	13	V-PAS-3S		Greek	Virtually all manuscripts						
+Jhn3:27	27	Jhn3:27.14		δεδομένον	dedomenon	GIVEN	G1325	14	V-RPP-NSN		Greek	Virtually all manuscripts						
+Jhn3:27	27	Jhn3:27.15		αὐτῷ	autō	TO HIM	G0846	15	P-DSM		Greek	Virtually all manuscripts						
+Jhn3:27	27	Jhn3:27.16		ἐκ	ek	FROM	G1537	16	PREP		Greek	Virtually all manuscripts						
+Jhn3:27	27	Jhn3:27.17		τοῦ	tou	<THE>	G3588	17	T-GSM		Greek	Virtually all manuscripts						
+Jhn3:27	27	Jhn3:27.18		οὐρανοῦ.	ouranou	HEAVEN.	G3772	18	N-GSM		Greek	Virtually all manuscripts						
+Jhn3:28	28	Jhn3:28.01		αὐτοὶ	autoi	YOURSELVES	G0846	1	P-NPM		Greek	Virtually all manuscripts						
+Jhn3:28	28	Jhn3:28.02		ὑμεῖς	humeis	YOU YOURSELVES	G4771	2	P-2NP		Greek	Virtually all manuscripts						
+Jhn3:28	28	Jhn3:28.03		μοι	moi	TO ME	G3165	3	P-1DS		Greek	Virtually all manuscripts						
+Jhn3:28	28	Jhn3:28.04		μαρτυρεῖτε	martureite	BEAR WITNESS	G3140	4	V-PAI-2P		Greek	Virtually all manuscripts						
+Jhn3:28	28	Jhn3:28.05		ὅτι	hoti	THAT	G3754G	5	CONJ		Greek	Virtually all manuscripts						
+Jhn3:28	28	Jhn3:28.06		εἶπον	eipon	I SAID	G2036	6	V-2AAI-1S		Greek	Virtually all manuscripts						
+Jhn3:28	28	Jhn3:28.07		ὅτι·	hoti	THAT:	G3754G	7	CONJ		Greek	Early manuscripts, not common or outlier						
+Jhn3:28	28	Jhn3:28.08		ἐγώ	egō	I MYSELF	G1473	8	P-1NS		Greek	Outlier manuscripts only (minor variation)						
+Jhn3:28	28	Jhn3:28.09		οὐκ	ouk	NOT	G3756	9	PRT-N		Greek	Virtually all manuscripts						
+Jhn3:28	28	Jhn3:28.10		εἰμὶ	eimi	AM	G1510	10	V-PAI-1S		Greek	Virtually all manuscripts						
+Jhn3:28	28	Jhn3:28.11		ἐγὼ	egō	I MYSELF	G1473	11	P-1NS		Greek	Virtually all manuscripts						
+Jhn3:28	28	Jhn3:28.12		ὁ	ho	THE	G3588	12	T-NSM		Greek	Virtually all manuscripts						
+Jhn3:28	28	Jhn3:28.13		χριστός,	christos	CHRIST,	G5547	13	N-NSM-T		Greek	Virtually all manuscripts						
+Jhn3:28	28	Jhn3:28.14		ἀλλ᾽	all᾽	BUT	G0235	14	CONJ		Greek	Virtually all manuscripts						
+Jhn3:28	28	Jhn3:28.15		ὅτι	hoti	FOR	G3754H	15	CONJ		Greek	Virtually all manuscripts						
+Jhn3:28	28	Jhn3:28.16		ἀπεσταλμένος	apestalmenos	SENT	G0649	16	V-RPP-NSM		Greek	Virtually all manuscripts						
+Jhn3:28	28	Jhn3:28.17		εἰμὶ	eimi	I AM	G1510	17	V-PAI-1S		Greek	Virtually all manuscripts						
+Jhn3:28	28	Jhn3:28.18		ἔμπροσθεν	emprosthen	BEFORE	G1715	18	PREP		Greek	Virtually all manuscripts						
+Jhn3:28	28	Jhn3:28.19		ἐκείνου.¶	ekeinou	HIM.	G1565	19	D-GSM		Greek	Virtually all manuscripts						
+Jhn3:29	29	Jhn3:29.01		Ὁ	Ho	THE [ONE]	G3588	1	T-NSM		Greek	Virtually all manuscripts						
+Jhn3:29	29	Jhn3:29.02		ἔχων	echōn	HAVING	G2192	2	V-PAP-NSM		Greek	Virtually all manuscripts						
+Jhn3:29	29	Jhn3:29.03		τὴν	tēn	THE	G3588	3	T-ASF		Greek	Virtually all manuscripts						
+Jhn3:29	29	Jhn3:29.04		νύμφην	numphēn	BRIDE	G3565	4	N-ASF		Greek	Virtually all manuscripts						
+Jhn3:29	29	Jhn3:29.05		νυμφίος	numphios	[THE] BRIDEGROOM	G3566	5	N-NSM		Greek	Virtually all manuscripts						
+Jhn3:29	29	Jhn3:29.06		ἐστίν.	estin	IS.	G1510	6	V-PAI-3S		Greek	Virtually all manuscripts						
+Jhn3:29	29	Jhn3:29.07		ὁ	ho	THE	G3588	7	T-NSM		Greek	Virtually all manuscripts						
+Jhn3:29	29	Jhn3:29.08		δὲ	de	NOW	G1161	8	CONJ		Greek	Virtually all manuscripts						
+Jhn3:29	29	Jhn3:29.09		φίλος	philos	FRIEND	G5384	9	A-NSM		Greek	Virtually all manuscripts						
+Jhn3:29	29	Jhn3:29.10		τοῦ	tou	OF THE	G3588	10	T-GSM		Greek	Virtually all manuscripts						
+Jhn3:29	29	Jhn3:29.11		νυμφίου,	numphiou	BRIDEGROOM,	G3566	11	N-GSM		Greek	Virtually all manuscripts						
+Jhn3:29	29	Jhn3:29.12		ὁ	ho	THE [ONE]	G3588	12	T-NSM		Greek	Virtually all manuscripts						
+Jhn3:29	29	Jhn3:29.13		ἑστηκὼς	hestēkōs	HAVING STOOD	G2476	13	V-RAP-NSM		Greek	Virtually all manuscripts						
+Jhn3:29	29	Jhn3:29.14		καὶ	kai	AND	G2532	14	CONJ		Greek	Virtually all manuscripts						
+Jhn3:29	29	Jhn3:29.15		ἀκούων	akouōn	LISTENING	G0191	15	V-PAP-NSM		Greek	Virtually all manuscripts						
+Jhn3:29	29	Jhn3:29.16		αὐτοῦ,	autou	FOR HIM,	G0846	16	P-GSM		Greek	Virtually all manuscripts						
+Jhn3:29	29	Jhn3:29.17		χαρᾷ	chara	WITH JOY	G5479	17	N-DSF		Greek	Virtually all manuscripts						
+Jhn3:29	29	Jhn3:29.18		χαίρει	chairei	REJOICES	G5463	18	V-PAI-3S		Greek	Virtually all manuscripts						
+Jhn3:29	29	Jhn3:29.19		διὰ	dia	BECAUSE OF	G1223	19	PREP		Greek	Virtually all manuscripts						
+Jhn3:29	29	Jhn3:29.20		τὴν	tēn	THE	G3588	20	T-ASF		Greek	Virtually all manuscripts						
+Jhn3:29	29	Jhn3:29.21		φωνὴν	phōnēn	VOICE	G5456G	21	N-ASF		Greek	Virtually all manuscripts						
+Jhn3:29	29	Jhn3:29.22		τοῦ	tou	OF THE	G3588	22	T-GSM		Greek	Virtually all manuscripts						
+Jhn3:29	29	Jhn3:29.23		νυμφίου.	numphiou	BRIDEGROOM.	G3566	23	N-GSM		Greek	Virtually all manuscripts						
+Jhn3:29	29	Jhn3:29.24		αὕτη	hautē	THIS	G3778	24	D-NSF		Greek	Virtually all manuscripts						
+Jhn3:29	29	Jhn3:29.25		οὖν	oun	THEREFORE	G3767	25	CONJ		Greek	Virtually all manuscripts						
+Jhn3:29	29	Jhn3:29.26		ἡ	hē	THE	G3588	26	T-NSF		Greek	Virtually all manuscripts						
+Jhn3:29	29	Jhn3:29.27		χαρὰ	chara	JOY	G5479	27	N-NSF		Greek	Virtually all manuscripts						
+Jhn3:29	29	Jhn3:29.28		ἡ	hē	<THE>	G3588	28	T-NSF		Greek	Virtually all manuscripts						
+Jhn3:29	29	Jhn3:29.29		ἐμὴ	emē	OF MINE	G1473	29	S-1SNSF		Greek	Virtually all manuscripts	my		ἐμός			
+Jhn3:29	29	Jhn3:29.30		πεπλήρωται.	peplērōtai	HAS BEEN FULFILLED.	G4137	30	V-RPI-3S		Greek	Virtually all manuscripts						
+Jhn3:30	30	Jhn3:30.01		ἐκεῖνον	ekeinon	HIM	G1565	1	D-ASM		Greek	Virtually all manuscripts						
+Jhn3:30	30	Jhn3:30.02		δεῖ	dei	IT BEHOOVES	G1163	2	V-PAI-3S		Greek	Virtually all manuscripts						
+Jhn3:30	30	Jhn3:30.03		αὐξάνειν,	auxanein	TO INCREASE,	G0837	3	V-PAN		Greek	Virtually all manuscripts						
+Jhn3:30	30	Jhn3:30.04		ἐμὲ	eme	ME MYSELF	G1473	4	P-1AS		Greek	Virtually all manuscripts						
+Jhn3:30	30	Jhn3:30.05		δὲ	de	HOWEVER	G1161	5	CONJ		Greek	Virtually all manuscripts						
+Jhn3:30	30	Jhn3:30.06		ἐλαττοῦσθαι.	elattousthai	TO DECREASE.	G1642	6	V-PEN		Greek	Virtually all manuscripts						
+Jhn3:31	31	Jhn3:31.01		ὁ	ho	THE [ONE]	G3588	1	T-NSM		Greek	Virtually all manuscripts						
+Jhn3:31	31	Jhn3:31.02		ἄνωθεν	anōthen	FROM ABOVE	G0509	2	ADV		Greek	Virtually all manuscripts						
+Jhn3:31	31	Jhn3:31.03		ἐρχόμενος	erchomenos	COMING	G2064	3	V-PNP-NSM		Greek	Virtually all manuscripts						
+Jhn3:31	31	Jhn3:31.04		ἐπάνω	epanō	ABOVE	G1883	4	PREP		Greek	Virtually all manuscripts						
+Jhn3:31	31	Jhn3:31.05		πάντων	pantōn	ALL	G3956	5	A-GPN		Greek	Virtually all manuscripts						
+Jhn3:31	31	Jhn3:31.06		ἐστίν.	estin	IS.	G1510	6	V-PAI-3S		Greek	Virtually all manuscripts						
+Jhn3:31	31	Jhn3:31.07		ὁ	ho	THE [ONE]	G3588	7	T-NSM		Greek	Virtually all manuscripts						
+Jhn3:31	31	Jhn3:31.08		ὢν	ōn	BEING	G1510	8	V-PAP-NSM		Greek	Virtually all manuscripts						
+Jhn3:31	31	Jhn3:31.09		ἐκ	ek	FROM	G1537	9	PREP		Greek	Virtually all manuscripts						
+Jhn3:31	31	Jhn3:31.10		τῆς	tēs	THE	G3588	10	T-GSF		Greek	Virtually all manuscripts						
+Jhn3:31	31	Jhn3:31.11		γῆς	gēs	EARTH	G1093G	11	N-GSF		Greek	Virtually all manuscripts						
+Jhn3:31	31	Jhn3:31.12		ἐκ	ek	FROM	G1537	12	PREP		Greek	Virtually all manuscripts						
+Jhn3:31	31	Jhn3:31.13		τῆς	tēs	THE	G3588	13	T-GSF		Greek	Virtually all manuscripts						
+Jhn3:31	31	Jhn3:31.14		γῆς	gēs	EARTH	G1093G	14	N-GSF		Greek	Virtually all manuscripts						
+Jhn3:31	31	Jhn3:31.15		ἐστιν	estin	IS	G1510	15	V-PAI-3S		Greek	Virtually all manuscripts						
+Jhn3:31	31	Jhn3:31.16		καὶ	kai	AND	G2532	16	CONJ		Greek	Virtually all manuscripts						
+Jhn3:31	31	Jhn3:31.17		ἐκ	ek	FROM	G1537	17	PREP		Greek	Virtually all manuscripts						
+Jhn3:31	31	Jhn3:31.18		τῆς	tēs	THE	G3588	18	T-GSF		Greek	Virtually all manuscripts						
+Jhn3:31	31	Jhn3:31.19		γῆς	gēs	EARTH	G1093G	19	N-GSF		Greek	Virtually all manuscripts						
+Jhn3:31	31	Jhn3:31.20		λαλεῖ.	lalei	SPEAKS.	G2980	20	V-PAI-3S		Greek	Virtually all manuscripts						
+Jhn3:31	31	Jhn3:31.21		ὁ	ho	THE [ONE]	G3588	21	T-NSM		Greek	Virtually all manuscripts						
+Jhn3:31	31	Jhn3:31.22		ἐκ	ek	FROM	G1537	22	PREP		Greek	Virtually all manuscripts						
+Jhn3:31	31	Jhn3:31.23		τοῦ	tou	<THE>	G3588	23	T-GSM		Greek	Virtually all manuscripts						
+Jhn3:31	31	Jhn3:31.24		οὐρανοῦ	ouranou	HEAVEN	G3772	24	N-GSM		Greek	Virtually all manuscripts						
+Jhn3:31	31	Jhn3:31.25		ἐρχόμενος	erchomenos	COMING	G2064	25	V-PNP-NSM		Greek	Virtually all manuscripts						
+Jhn3:31	31	Jhn3:31.26		ἐπάνω	epanō	ABOVE	G1883	26	PREP		Greek	Virtually all manuscripts						
+Jhn3:31	31	Jhn3:31.27		πάντων	pantōn	ALL	G3956	27	A-GPN		Greek	Virtually all manuscripts						
+Jhn3:31	31	Jhn3:31.28		ἐστίν·	estin	IS;	G1510	28	V-PAI-3S		Greek	Virtually all manuscripts						
+Jhn3:32	32	Jhn3:32.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Common manuscripts, not early or outlier						
+Jhn3:32	32	Jhn3:32.02		ὃ	ho	WHAT	G3739	2	R-ASN		Greek	Virtually all manuscripts						
+Jhn3:32	32	Jhn3:32.03		ἑώρακεν	he'ōraken	HE HAS SEEN	G3708	3	V-RAI-3S		Greek	Virtually all manuscripts						
+Jhn3:32	32	Jhn3:32.04		καὶ	kai	AND	G2532	4	CONJ		Greek	Virtually all manuscripts						
+Jhn3:32	32	Jhn3:32.05		ἤκουσεν,	ēkousen	HEARD,	G0191	5	V-AAI-3S		Greek	Virtually all manuscripts						
+Jhn3:32	32	Jhn3:32.06		τοῦτο	touto	THIS	G3778	6	D-ASN		Greek	Virtually all manuscripts						
+Jhn3:32	32	Jhn3:32.07		μαρτυρεῖ,	marturei	HE TESTIFIES,	G3140	7	V-PAI-3S		Greek	Virtually all manuscripts						
+Jhn3:32	32	Jhn3:32.08		καὶ	kai	AND	G2532	8	CONJ		Greek	Virtually all manuscripts						
+Jhn3:32	32	Jhn3:32.09		τὴν	tēn	THE	G3588	9	T-ASF		Greek	Virtually all manuscripts						
+Jhn3:32	32	Jhn3:32.10		μαρτυρίαν	marturian	TESTIMONY	G3141	10	N-ASF		Greek	Virtually all manuscripts						
+Jhn3:32	32	Jhn3:32.11		αὐτοῦ	autou	OF HIM	G0846	11	P-GSM		Greek	Virtually all manuscripts						
+Jhn3:32	32	Jhn3:32.12		οὐδεὶς	oudeis	NO [ONE]	G3762	12	A-NSM		Greek	Virtually all manuscripts						
+Jhn3:32	32	Jhn3:32.13		λαμβάνει.	lambanei	RECEIVES.	G2983	13	V-PAI-3S		Greek	Virtually all manuscripts						
+Jhn3:33	33	Jhn3:33.01		ὁ	ho	THE [ONE]	G3588	1	T-NSM		Greek	Virtually all manuscripts						
+Jhn3:33	33	Jhn3:33.02		λαβὼν	labōn	HAVING RECEIVED	G2983	2	V-2AAP-NSM		Greek	Virtually all manuscripts						
+Jhn3:33	33	Jhn3:33.03		αὐτοῦ	autou	HIS	G0846	3	P-GSM		Greek	Virtually all manuscripts						
+Jhn3:33	33	Jhn3:33.04		τὴν	tēn	<THE>	G3588	4	T-ASF		Greek	Virtually all manuscripts						
+Jhn3:33	33	Jhn3:33.05		μαρτυρίαν	marturian	TESTIMONY	G3141	5	N-ASF		Greek	Virtually all manuscripts						
+Jhn3:33	33	Jhn3:33.06		ἐσφράγισεν	esphragisen	HAS SET HIS SEAL	G4972	6	V-AAI-3S		Greek	Virtually all manuscripts						
+Jhn3:33	33	Jhn3:33.07		ὅτι	hoti	THAT	G3754G	7	CONJ		Greek	Virtually all manuscripts						
+Jhn3:33	33	Jhn3:33.08		ὁ	ho	<THE>	G3588	8	T-NSM		Greek	Virtually all manuscripts						
+Jhn3:33	33	Jhn3:33.09		θεὸς	theos	GOD	G2316	9	N-NSM-T		Greek	Virtually all manuscripts						
+Jhn3:33	33	Jhn3:33.10		ἀληθής	alēthēs	TRUE	G0227	10	A-NSM		Greek	Virtually all manuscripts						
+Jhn3:33	33	Jhn3:33.11		ἐστιν.	estin	IS.	G1510	11	V-PAI-3S		Greek	Virtually all manuscripts						
+Jhn3:34	34	Jhn3:34.01		ὃν	hon	HE WHOM	G3739	1	R-ASM		Greek	Virtually all manuscripts						
+Jhn3:34	34	Jhn3:34.02		γὰρ	gar	FOR	G1063	2	CONJ		Greek	Virtually all manuscripts						
+Jhn3:34	34	Jhn3:34.03		ἀπέστειλεν	apesteilen	SENT	G0649	3	V-AAI-3S		Greek	Virtually all manuscripts						
+Jhn3:34	34	Jhn3:34.04		ὁ	ho	<THE>	G3588	4	T-NSM		Greek	Virtually all manuscripts						
+Jhn3:34	34	Jhn3:34.05		θεός,	theos	GOD,	G2316	5	N-NSM-T		Greek	Virtually all manuscripts						
+Jhn3:34	34	Jhn3:34.06		τὰ	ta	THE	G3588	6	T-APN		Greek	Virtually all manuscripts						
+Jhn3:34	34	Jhn3:34.07		ῥήματα	rhēmata	DECLARATIONS	G4487	7	N-APN		Greek	Virtually all manuscripts						
+Jhn3:34	34	Jhn3:34.08		τοῦ	tou	<THE>	G3588	8	T-GSM		Greek	Virtually all manuscripts						
+Jhn3:34	34	Jhn3:34.09		θεοῦ	theou	OF GOD	G2316	9	N-GSM-T		Greek	Virtually all manuscripts						
+Jhn3:34	34	Jhn3:34.10		λαλεῖ·	lalei	SPEAKS;	G2980	10	V-PAI-3S		Greek	Virtually all manuscripts						
+Jhn3:34	34	Jhn3:34.11		οὐ	ou	NOT	G3756	11	PRT-N		Greek	Virtually all manuscripts						
+Jhn3:34	34	Jhn3:34.12		γὰρ	gar	FOR	G1063	12	CONJ		Greek	Virtually all manuscripts						
+Jhn3:34	34	Jhn3:34.13		ἐκ	ek	BY	G1537	13	PREP		Greek	Virtually all manuscripts						
+Jhn3:34	34	Jhn3:34.14		μέτρου	metrou	MEASURE	G3358	14	N-GSN		Greek	Virtually all manuscripts						
+Jhn3:34	34	Jhn3:34.15		δίδωσιν	didōsin	HE GIVES	G1325	15	V-PAI-3S		Greek	Virtually all manuscripts						
+Jhn3:34	34	Jhn3:34.16		ὁ	ho	<THE>	G3588	16	T-NSM		Greek	Common and outlier manuscripts, not early						
+Jhn3:34	34	Jhn3:34.17		θεὸς	theos	GOD	G2316	17	N-NSM-T		Greek	Common and outlier manuscripts, not early						
+Jhn3:34	34	Jhn3:34.18		τὸ	to	THE	G3588	18	T-ASN		Greek	Virtually all manuscripts						
+Jhn3:34	34	Jhn3:34.19		πνεῦμα.	pneuma	SPIRIT.	G4151G	19	N-ASN		Greek	Virtually all manuscripts						
+Jhn3:35	35	Jhn3:35.01		ὁ	ho	THE	G3588	1	T-NSM		Greek	Virtually all manuscripts						
+Jhn3:35	35	Jhn3:35.02		πατὴρ	patēr	FATHER	G3962	2	N-NSM-T		Greek	Virtually all manuscripts						
+Jhn3:35	35	Jhn3:35.03		ἀγαπᾷ	agapa	LOVES	G0025	3	V-PAI-3S		Greek	Virtually all manuscripts						
+Jhn3:35	35	Jhn3:35.04		τὸν	ton	THE	G3588	4	T-ASM		Greek	Virtually all manuscripts						
+Jhn3:35	35	Jhn3:35.05		υἱὸν	huion	SON	G5207	5	N-ASM		Greek	Virtually all manuscripts						
+Jhn3:35	35	Jhn3:35.06		καὶ	kai	AND	G2532	6	CONJ		Greek	Virtually all manuscripts						
+Jhn3:35	35	Jhn3:35.07		πάντα	panta	ALL THINGS	G3956	7	A-APN		Greek	Virtually all manuscripts						
+Jhn3:35	35	Jhn3:35.08		δέδωκεν	dedōken	HAS GIVEN	G1325	8	V-RAI-3S		Greek	Virtually all manuscripts						
+Jhn3:35	35	Jhn3:35.09		ἐν	en	INTO	G1722	9	PREP		Greek	Virtually all manuscripts						
+Jhn3:35	35	Jhn3:35.10		τῇ	tē	THE	G3588	10	T-DSF		Greek	Virtually all manuscripts						
+Jhn3:35	35	Jhn3:35.11		χειρὶ	cheiri	HAND	G5495	11	N-DSF		Greek	Virtually all manuscripts						
+Jhn3:35	35	Jhn3:35.12		αὐτοῦ.	autou	OF HIM.	G0846	12	P-GSM		Greek	Virtually all manuscripts						
+Jhn3:36	36	Jhn3:36.01		ὁ	ho	THE [ONE]	G3588	1	T-NSM			Virtually all manuscripts						
+Jhn3:36	36	Jhn3:36.02		πιστεύων	pisteuōn	BELIEVING	G4100	2	V-PAP-NSM			Virtually all manuscripts						
+Jhn3:36	36	Jhn3:36.03		εἰς	eis	IN	G1519	3	PREP			Virtually all manuscripts						
+Jhn3:36	36	Jhn3:36.04		τὸν	ton	THE	G3588	4	T-ASM			Virtually all manuscripts						
+Jhn3:36	36	Jhn3:36.05		υἱὸν	huion	SON	G5207	5	N-ASM			Virtually all manuscripts						
+Jhn3:36	36	Jhn3:36.06		ἔχει	echei	HAS	G2192	6	V-PAI-3S			Virtually all manuscripts						
+Jhn3:36	36	Jhn3:36.07		ζωὴν	zōēn	LIFE	G2222	7	N-ASF			Virtually all manuscripts						
+Jhn3:36	36	Jhn3:36.08		αἰώνιον·	aiōnion	ETERNAL;	G0166	8	A-ASF			Virtually all manuscripts						
+Jhn3:36	36	Jhn3:36.09		ὁ	ho	THE [ONE]	G3588	9	T-NSM			Virtually all manuscripts						
+Jhn3:36	36	Jhn3:36.10		δὲ	de	HOWEVER	G1161	10	CONJ			Virtually all manuscripts						
+Jhn3:36	36	Jhn3:36.11		ἀπειθῶν	apeithōn	NOT OBEYING	G0544	11	V-PAP-NSM			Virtually all manuscripts						
+Jhn3:36	36	Jhn3:36.12		τῷ	tō	THE	G3588	12	T-DSM			Virtually all manuscripts						
+Jhn3:36	36	Jhn3:36.13		υἱῷ	huiō	SON	G5207	13	N-DSM			Virtually all manuscripts						
+Jhn3:36	36	Jhn3:36.14		οὐκ	ouk	NOT	G3756	14	PRT-N			Virtually all manuscripts						
+Jhn3:36	36	Jhn3:36.15		ὄψεται	opsetai	WILL BEHOLD	G3700G	15	V-FDI-3S			Virtually all manuscripts						
+Jhn3:36	36	Jhn3:36.16		ζωήν,	zōēn	LIFE,	G2222	16	N-ASF			Virtually all manuscripts						
+Jhn3:36	36	Jhn3:36.17		ἀλλ᾽	all᾽	BUT	G0235	17	CONJ			Virtually all manuscripts						
+Jhn3:36	36	Jhn3:36.18		ἡ	hē	THE	G3588	18	T-NSF			Virtually all manuscripts						
+Jhn3:36	36	Jhn3:36.19		ὀργὴ	orgē	WRATH	G3709	19	N-NSF			Virtually all manuscripts						
+Jhn3:36	36	Jhn3:36.20		τοῦ	tou	<THE>	G3588	20	T-GSM			Virtually all manuscripts						
+Jhn3:36	36	Jhn3:36.21		θεοῦ	theou	OF GOD	G2316	21	N-GSM-T			Virtually all manuscripts						
+Jhn3:36	36	Jhn3:36.22		μένει	menei	ABIDES	G3306	22	V-PAI-3S			Virtually all manuscripts						
+Jhn3:36	36	Jhn3:36.23		ἐπ᾽	ep᾽	ON	G1909	23	PREP			Virtually all manuscripts						
+Jhn3:36	36	Jhn3:36.24		αὐτόν.¶	auton	HIM.	G0846	24	P-ASM			Virtually all manuscripts						

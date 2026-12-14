@@ -1,0 +1,514 @@
+verse	id	kind	text	strongs	morpheme	resolved	candidates
+Psa102:0	Psa102:0.t1	Heading	The Prayer of the Afflicted				
+Psa102:0	Psa102:0.t2	Paragraph Start					
+Psa102:0	Psa102:0.t3	word	A	H8605	None		
+Psa102:0	Psa102:0.t4	word	prayer	H8605	Psa102:0.1		
+Psa102:0	Psa102:0.t5	word	of	H6041	Psa102:0.2		
+Psa102:0	Psa102:0.t6	word	one	H6041	Psa102:0.3		
+Psa102:0	Psa102:0.t7	word	who	H6041	Psa102:0.3		
+Psa102:0	Psa102:0.t8	word	is	H6041	Psa102:0.3		
+Psa102:0	Psa102:0.t9	word	afflicted,	H6041	Psa102:0.3		
+Psa102:0	Psa102:0.t10	word	when	H3588	Psa102:0.4		
+Psa102:0	Psa102:0.t11	word	he	H5848	Psa102:0.6		
+Psa102:0	Psa102:0.t12	word	grows	H5848	Psa102:0.6		
+Psa102:0	Psa102:0.t13	word	faint	H5848	Psa102:0.6		
+Psa102:0	Psa102:0.t14	word	and	H8210	Psa102:0.11		
+Psa102:0	Psa102:0.t15	word	pours	H8210	Psa102:0.11		
+Psa102:0	Psa102:0.t16	word	out	H8210	Psa102:0.11		
+Psa102:0	Psa102:0.t17	word	his	H7879	Psa102:0.13		
+Psa102:0	Psa102:0.t18	word	lament	H7879	Psa102:0.12		
+Psa102:0	Psa102:0.t19	word	before	H6440	Psa102:0.9		
+Psa102:0	Psa102:0.t20	word	the	H3068	None		
+Psa102:0	Psa102:0.t21	word	LORD.	H3068	Psa102:0.10		
+Psa102:1	Psa102:1.t1	Paragraph Start					
+Psa102:1	Psa102:1.t2	word	Hear	H8085	Psa102:1.2		
+Psa102:1	Psa102:1.t3	word	my	H8605	Psa102:1.4		
+Psa102:1	Psa102:1.t4	word	prayer,	H8605	Psa102:1.4		
+Psa102:1	Psa102:1.t5	word	O	H3068	Psa102:1.1		
+Psa102:1	Psa102:1.t6	word	LORD;	H3068	Psa102:1.1		
+Psa102:1	Psa102:1.t7	Paragraph Start					
+Psa102:1	Psa102:1.t8	word	let	H7775	Psa102:1.7		
+Psa102:1	Psa102:1.t9	word	my	H7775	Psa102:1.7		
+Psa102:1	Psa102:1.t10	word	cry	H7775	Psa102:1.7		
+Psa102:1	Psa102:1.t11	word	for	H7775	Psa102:1.7		
+Psa102:1	Psa102:1.t12	word	help	H7775	Psa102:1.7		
+Psa102:1	Psa102:1.t13	word	come	H935	Psa102:1.11		
+Psa102:1	Psa102:1.t14	word	before	H413	Psa102:1.9		
+Psa102:1	Psa102:1.t15	word	You.	H413	Psa102:1.9		
+Psa102:2	Psa102:2.t1	Paragraph Start					
+Psa102:2	Psa102:2.t2	word	Do	H408	Psa102:2.1		
+Psa102:2	Psa102:2.t3	word	not	H408	Psa102:2.1		
+Psa102:2	Psa102:2.t4	word	hide	H5641	Psa102:2.3		
+Psa102:2	Psa102:2.t5	word	Your	H6440	Psa102:2.5		
+Psa102:2	Psa102:2.t6	word	face	H6440	Psa102:2.4		
+Psa102:2	Psa102:2.t7	word	from	H4480	Psa102:2.7		
+Psa102:2	Psa102:2.t8	word	me	H4480	Psa102:2.8		
+Psa102:2	Psa102:2.t9	Paragraph Start					
+Psa102:2	Psa102:2.t10	word	in	H3117	Psa102:2.9		
+Psa102:2	Psa102:2.t11	word	my	H3117	Psa102:2.10		
+Psa102:2	Psa102:2.t12	word	day	H3117	Psa102:2.10		
+Psa102:2	Psa102:2.t13	word	of	H6887	Psa102:2.11		
+Psa102:2	Psa102:2.t14	word	distress	H6887	Psa102:2.11		
+Psa102:2	Psa102:2.t15	Paragraph Start					
+Psa102:2	Psa102:2.t16	word	Incline	H5186	Psa102:2.14		
+Psa102:2	Psa102:2.t17	word	Your	H241	Psa102:2.19		
+Psa102:2	Psa102:2.t18	word	ear	H241	Psa102:2.18		
+Psa102:2	Psa102:2.t19	word	to	H413	Psa102:2.16		
+Psa102:2	Psa102:2.t20	word	me;	H413	Psa102:2.17		
+Psa102:2	Psa102:2.t21	Paragraph Start					
+Psa102:2	Psa102:2.t22	word	answer	H6030	Psa102:2.24		
+Psa102:2	Psa102:2.t23	word	me	H6030	Psa102:2.25		
+Psa102:2	Psa102:2.t24	word	quickly	H4118	Psa102:2.23		
+Psa102:2	Psa102:2.t25	word	when	H3117	Psa102:2.21		
+Psa102:2	Psa102:2.t26	word	I	H7121	Psa102:2.22		
+Psa102:2	Psa102:2.t27	word	call.	H7121	Psa102:2.22		
+Psa102:3	Psa102:3.t1	Paragraph Start					
+Psa102:3	Psa102:3.t2	word	For	H3588	Psa102:3.1		
+Psa102:3	Psa102:3.t3	word	my	H3117	Psa102:3.7		
+Psa102:3	Psa102:3.t4	word	days	H3117	Psa102:3.6		
+Psa102:3	Psa102:3.t5	word	vanish	H3615	Psa102:3.3		
+Psa102:3	Psa102:3.t6	word	like	H6227	Psa102:3.4		
+Psa102:3	Psa102:3.t7	word	smoke,	H6227	Psa102:3.5		
+Psa102:3	Psa102:3.t8	Paragraph Start					
+Psa102:3	Psa102:3.t9	word	and	H6106	Psa102:3.8		
+Psa102:3	Psa102:3.t10	word	my	H6106	Psa102:3.10		
+Psa102:3	Psa102:3.t11	word	bones	H6106	Psa102:3.9		
+Psa102:3	Psa102:3.t12	word	burn	H2787	Psa102:3.14		
+Psa102:3	Psa102:3.t13	word	like	H3644	Psa102:3.11		
+Psa102:3	Psa102:3.t14	word	glowing	H3644	Psa102:3.11		
+Psa102:3	Psa102:3.t15	word	embers.	H3644	Psa102:3.11		
+Psa102:4	Psa102:4.t1	Paragraph Start					
+Psa102:4	Psa102:4.t2	word	My	H3820	Psa102:4.8		
+Psa102:4	Psa102:4.t3	word	heart	H3820	Psa102:4.7		
+Psa102:4	Psa102:4.t4	word	is	H5221	Psa102:4.1		
+Psa102:4	Psa102:4.t5	word	afflicted,	H5221	Psa102:4.1		
+Psa102:4	Psa102:4.t6	word	and	H3001	Psa102:4.6		
+Psa102:4	Psa102:4.t7	word	withered	H3001	Psa102:4.6		
+Psa102:4	Psa102:4.t8	word	like	H6212	Psa102:4.4		
+Psa102:4	Psa102:4.t9	word	grass;	H6212	Psa102:4.4		
+Psa102:4	Psa102:4.t10	Paragraph Start					
+Psa102:4	Psa102:4.t11	word	I	H3588	Psa102:4.11		
+Psa102:4	Psa102:4.t12	word	even	H3588	Psa102:4.9		
+Psa102:4	Psa102:4.t13	word	forget	H7911	Psa102:4.11		
+Psa102:4	Psa102:4.t14	word	to	H398	Psa102:4.13		
+Psa102:4	Psa102:4.t15	word	eat	H398	Psa102:4.13		
+Psa102:4	Psa102:4.t16	word	my	H3899	Psa102:4.15		
+Psa102:4	Psa102:4.t17	word	bread.	H3899	Psa102:4.14		
+Psa102:5	Psa102:5.t1	Paragraph Start					
+Psa102:5	Psa102:5.t2	word	Through	H6963	Psa102:5.1		
+Psa102:5	Psa102:5.t3	word	my	H6963	Psa102:5.2		
+Psa102:5	Psa102:5.t4	word	loud	H6963	Psa102:5.2		
+Psa102:5	Psa102:5.t5	word	groaning	H585	Psa102:5.3		
+Psa102:5	Psa102:5.t6	Paragraph Start					
+Psa102:5	Psa102:5.t7	word	my	H1320	Psa102:5.10		
+Psa102:5	Psa102:5.t8	word	skin	H1320	Psa102:5.9		
+Psa102:5	Psa102:5.t9	word	hangs	H1692	Psa102:5.5		
+Psa102:5	Psa102:5.t10	word	on	H1692	Psa102:5.5		
+Psa102:5	Psa102:5.t11	word	my	H6106	Psa102:5.7		
+Psa102:5	Psa102:5.t12	word	bones.	H6106	Psa102:5.6		
+Psa102:6	Psa102:6.t1	Paragraph Start					
+Psa102:6	Psa102:6.t2	word	I	H1961	Psa102:6.1		
+Psa102:6	Psa102:6.t3	word	am	H1961	Psa102:6.1		
+Psa102:6	Psa102:6.t4	word	like	H1819	Psa102:6.1		
+Psa102:6	Psa102:6.t5	word	a	H4057	None		
+Psa102:6	Psa102:6.t6	word	desert	H4057	Psa102:6.4		
+Psa102:6	Psa102:6.t7	word	owl,	H6893	Psa102:6.3		
+Psa102:6	Psa102:6.t8	Paragraph Start					
+Psa102:6	Psa102:6.t9	word	like	H3563	Psa102:6.6		
+Psa102:6	Psa102:6.t10	word	an	H3563	None		
+Psa102:6	Psa102:6.t11	word	owl	H3563	Psa102:6.3		
+Psa102:6	Psa102:6.t12	word	among	H2723	Psa102:6.8		
+Psa102:6	Psa102:6.t13	word	the	H2723	None		
+Psa102:6	Psa102:6.t14	word	ruins.	H2723	Psa102:6.8		
+Psa102:7	Psa102:7.t1	Paragraph Start					
+Psa102:7	Psa102:7.t2	word	I	H8245	Psa102:7.1		
+Psa102:7	Psa102:7.t3	word	lie	H8245	Psa102:7.1		
+Psa102:7	Psa102:7.t4	word	awake;	H8245	Psa102:7.1		
+Psa102:7	Psa102:7.t5	Paragraph Start					
+Psa102:7	Psa102:7.t6	word	I	H1961	Psa102:7.3		
+Psa102:7	Psa102:7.t7	word	am	H1961	Psa102:7.3		
+Psa102:7	Psa102:7.t8	word	like	H909	Psa102:7.6		
+Psa102:7	Psa102:7.t9	word	a	H909	None		
+Psa102:7	Psa102:7.t10	word	lone	H909	Psa102:7.6		
+Psa102:7	Psa102:7.t11	word	bird	H6833	Psa102:7.5		
+Psa102:7	Psa102:7.t12	word	on	H5921	Psa102:7.7		
+Psa102:7	Psa102:7.t13	word	a	H1406	None		
+Psa102:7	Psa102:7.t14	word	housetop.	H1406	Psa102:7.9		
+Psa102:8	Psa102:8.t1	Paragraph Start					
+Psa102:8	Psa102:8.t2	word	All	H3605	Psa102:8.1		
+Psa102:8	Psa102:8.t3	word	day	H3117	Psa102:8.4		
+Psa102:8	Psa102:8.t4	word	long	H3117	Psa102:8.4		
+Psa102:8	Psa102:8.t5	word	my	H341	Psa102:8.8		
+Psa102:8	Psa102:8.t6	word	enemies	H341	Psa102:8.7		
+Psa102:8	Psa102:8.t7	word	taunt	H2778	Psa102:8.5		
+Psa102:8	Psa102:8.t8	word	me;	H2778	Psa102:8.6		
+Psa102:8	Psa102:8.t9	Paragraph Start					
+Psa102:8	Psa102:8.t10	word	they	H1984	Psa102:8.9		
+Psa102:8	Psa102:8.t11	word	ridicule	H1984	Psa102:8.9		
+Psa102:8	Psa102:8.t12	word	me		Psa102:8.12		
+Psa102:8	Psa102:8.t13	word	and	H7650	Psa102:8.13		
+Psa102:8	Psa102:8.t14	word	curse	H7650	Psa102:8.13		
+Psa102:8	Psa102:8.t15	word	me.	H7650	Psa102:8.13		
+Psa102:9	Psa102:9.t1	Paragraph Start					
+Psa102:9	Psa102:9.t2	word	For	H3588	Psa102:9.1		
+Psa102:9	Psa102:9.t3	word	I	H398	Psa102:9.6		
+Psa102:9	Psa102:9.t4	word	have	H398	Psa102:9.6		
+Psa102:9	Psa102:9.t5	word	eaten	H398	Psa102:9.6		
+Psa102:9	Psa102:9.t6	word	ashes	H665	Psa102:9.3		
+Psa102:9	Psa102:9.t7	word	like	H3899	Psa102:9.4		
+Psa102:9	Psa102:9.t8	word	bread	H3899	Psa102:9.5		
+Psa102:9	Psa102:9.t9	Paragraph Start					
+Psa102:9	Psa102:9.t10	word	and	H4537	Psa102:9.12		
+Psa102:9	Psa102:9.t11	word	mixed	H4537	Psa102:9.12		
+Psa102:9	Psa102:9.t12	word	my	H8249	Psa102:9.9		
+Psa102:9	Psa102:9.t13	word	drink	H8249	Psa102:9.8		
+Psa102:9	Psa102:9.t14	word	with	H1065	Psa102:9.10		
+Psa102:9	Psa102:9.t15	word	tears	H1065	Psa102:9.11		
+Psa102:10	Psa102:10.t1	Paragraph Start					
+Psa102:10	Psa102:10.t2	word	because	H6440	Psa102:10.2		
+Psa102:10	Psa102:10.t3	word	of	H6440	Psa102:10.2		
+Psa102:10	Psa102:10.t4	word	Your	H2195	Psa102:10.5		
+Psa102:10	Psa102:10.t5	word	indignation	H2195	Psa102:10.4		
+Psa102:10	Psa102:10.t6	word	and	H7110	Psa102:10.6		
+Psa102:10	Psa102:10.t7	word	wrath,	H7110	Psa102:10.7		
+Psa102:10	Psa102:10.t8	Paragraph Start					
+Psa102:10	Psa102:10.t9	word	for	H3588	Psa102:10.9		
+Psa102:10	Psa102:10.t10	word	You	H5375	Psa102:10.10		
+Psa102:10	Psa102:10.t11	word	have	H5375	Psa102:10.10		
+Psa102:10	Psa102:10.t12	word	picked	H5375	Psa102:10.10		
+Psa102:10	Psa102:10.t13	word	me	H5375	Psa102:10.11		
+Psa102:10	Psa102:10.t14	word	up	H5375	Psa102:10.10		
+Psa102:10	Psa102:10.t15	word	and	H7993	Psa102:10.12		
+Psa102:10	Psa102:10.t16	word	cast	H7993	Psa102:10.13		
+Psa102:10	Psa102:10.t17	word	me	H7993	Psa102:10.14		
+Psa102:10	Psa102:10.t18	word	aside.	H7993	Psa102:10.13		
+Psa102:11	Psa102:11.t1	Paragraph Start					
+Psa102:11	Psa102:11.t2	word	My	H3117	Psa102:11.2		
+Psa102:11	Psa102:11.t3	word	days	H3117	Psa102:11.1		
+Psa102:11	Psa102:11.t4	word	are	H5186	Psa102:11.5		
+Psa102:11	Psa102:11.t5	word	like	H5186	Psa102:11.5		
+Psa102:11	Psa102:11.t6	word	lengthening	H5186	Psa102:11.5		
+Psa102:11	Psa102:11.t7	word	shadows,	H6738	Psa102:11.4		
+Psa102:11	Psa102:11.t8	Paragraph Start					
+Psa102:11	Psa102:11.t9	word	and	H589	Psa102:11.6		
+Psa102:11	Psa102:11.t10	word	I	H589	Psa102:11.7		
+Psa102:11	Psa102:11.t11	word	wither	H3001	Psa102:11.10		
+Psa102:11	Psa102:11.t12	word	away	H3001	Psa102:11.10		
+Psa102:11	Psa102:11.t13	word	like	H6212	Psa102:11.8		
+Psa102:11	Psa102:11.t14	word	grass.	H6212	Psa102:11.9		
+Psa102:12	Psa102:12.t1	Paragraph Start					
+Psa102:12	Psa102:12.t2	word	But	H859	Psa102:12.1		
+Psa102:12	Psa102:12.t3	word	You,	H859	Psa102:12.2		
+Psa102:12	Psa102:12.t4	word	O	H3068	Psa102:12.3		
+Psa102:12	Psa102:12.t5	word	LORD,	H3068	Psa102:12.3		
+Psa102:12	Psa102:12.t6	word	sit	H3427	Psa102:12.6		
+Psa102:12	Psa102:12.t7	word	enthroned	H3427	Psa102:12.6		
+Psa102:12	Psa102:12.t8	word	forever;	H5769	Psa102:12.5		
+Psa102:12	Psa102:12.t9	Paragraph Start					
+Psa102:12	Psa102:12.t10	word	Your	H2143	Psa102:12.8		
+Psa102:12	Psa102:12.t11	word	renown	H2143	Psa102:12.8		
+Psa102:12	Psa102:12.t12	word	endures	H2143	Psa102:12.8		
+Psa102:12	Psa102:12.t13	word	to	H1755	Psa102:12.10		
+Psa102:12	Psa102:12.t14	word	all	H1755	Psa102:12.11		
+Psa102:12	Psa102:12.t15	word	generations.	H1755	Psa102:12.11		
+Psa102:13	Psa102:13.t1	Paragraph Start					
+Psa102:13	Psa102:13.t2	word	You	H859	Psa102:13.1		
+Psa102:13	Psa102:13.t3	word	will	H6965	Psa102:13.2		
+Psa102:13	Psa102:13.t4	word	rise	H6965	Psa102:13.2		
+Psa102:13	Psa102:13.t5	word	up	H6965	Psa102:13.2		
+Psa102:13	Psa102:13.t6	word	and	H7355	Psa102:13.3		
+Psa102:13	Psa102:13.t7	word	have	H7355	Psa102:13.3		
+Psa102:13	Psa102:13.t8	word	compassion	H7355	Psa102:13.3		
+Psa102:13	Psa102:13.t9	word	on	H6726	Psa102:13.4		
+Psa102:13	Psa102:13.t10	word	Zion,	H6726	Psa102:13.4		
+Psa102:13	Psa102:13.t11	Paragraph Start					
+Psa102:13	Psa102:13.t12	word	for	H3588	Psa102:13.5		
+Psa102:13	Psa102:13.t13	word	it	H6256	Psa102:13.7		
+Psa102:13	Psa102:13.t14	word	is	H6256	Psa102:13.7		
+Psa102:13	Psa102:13.t15	word	time	H6256	Psa102:13.7		
+Psa102:13	Psa102:13.t16	word	to	H2603	Psa102:13.8		
+Psa102:13	Psa102:13.t17	word	show	H2603	Psa102:13.9		
+Psa102:13	Psa102:13.t18	word	her	H2603	Psa102:13.9		
+Psa102:13	Psa102:13.t19	word	favor	H2603	Psa102:13.9		
+Psa102:13	Psa102:13.t20	Paragraph Start					
+Psa102:13	Psa102:13.t21	word	the	H4150	None		
+Psa102:13	Psa102:13.t22	word	appointed	H4150	Psa102:13.14		
+Psa102:13	Psa102:13.t23	word	time	H4150	Psa102:13.14		
+Psa102:13	Psa102:13.t24	word	has	H935	Psa102:13.13		
+Psa102:13	Psa102:13.t25	word	come.	H935	Psa102:13.13		
+Psa102:14	Psa102:14.t1	Paragraph Start					
+Psa102:14	Psa102:14.t2	word	For	H3588	Psa102:14.1		
+Psa102:14	Psa102:14.t3	word	Your	H5650	Psa102:14.5		
+Psa102:14	Psa102:14.t4	word	servants	H5650	Psa102:14.4		
+Psa102:14	Psa102:14.t5	word	delight	H7521	Psa102:14.3		
+Psa102:14	Psa102:14.t6	word	in	H853	Psa102:14.3		
+Psa102:14	Psa102:14.t7	word	her	H853	Psa102:14.7		
+Psa102:14	Psa102:14.t8	word	stones	H68	Psa102:14.8		
+Psa102:14	Psa102:14.t9	Paragraph Start					
+Psa102:14	Psa102:14.t10	word	and	H853	Psa102:14.10		
+Psa102:14	Psa102:14.t11	word	take	H2603	Psa102:14.15		
+Psa102:14	Psa102:14.t12	word	pity	H2603	Psa102:14.15		
+Psa102:14	Psa102:14.t13	word	on	H6083	Psa102:14.13		
+Psa102:14	Psa102:14.t14	word	her	H6083	Psa102:14.13		
+Psa102:14	Psa102:14.t15	word	dust.	H6083	Psa102:14.13		
+Psa102:15	Psa102:15.t1	Paragraph Start					
+Psa102:15	Psa102:15.t2	word	So	H1471	Psa102:15.1		
+Psa102:15	Psa102:15.t3	word	the	H1471			Psa102:15.12
+Psa102:15	Psa102:15.t4	word	nations	H1471	Psa102:15.3		
+Psa102:15	Psa102:15.t5	word	will	H3372	Psa102:15.2		
+Psa102:15	Psa102:15.t6	word	fear	H3372	Psa102:15.2		
+Psa102:15	Psa102:15.t7	word	the	H8034			Psa102:15.12
+Psa102:15	Psa102:15.t8	word	name	H8034	Psa102:15.6		
+Psa102:15	Psa102:15.t9	word	of	H3068	Psa102:15.6		
+Psa102:15	Psa102:15.t10	word	the	H3068			Psa102:15.12
+Psa102:15	Psa102:15.t11	word	LORD,	H3068	Psa102:15.7		
+Psa102:15	Psa102:15.t12	Paragraph Start					
+Psa102:15	Psa102:15.t13	word	and	H3605	Psa102:15.8		
+Psa102:15	Psa102:15.t14	word	all	H3605	Psa102:15.9		
+Psa102:15	Psa102:15.t15	word	the	H4428			Psa102:15.12
+Psa102:15	Psa102:15.t16	word	kings	H4428	Psa102:15.11		
+Psa102:15	Psa102:15.t17	word	of	H776	Psa102:15.11		
+Psa102:15	Psa102:15.t18	word	the	H776	Psa102:15.12		
+Psa102:15	Psa102:15.t19	word	earth	H776	Psa102:15.13		
+Psa102:15	Psa102:15.t20	word	[will	H3519	None		
+Psa102:15	Psa102:15.t21	word	fear]	H3519	None		
+Psa102:15	Psa102:15.t22	word	Your	H3519	Psa102:15.17		
+Psa102:15	Psa102:15.t23	word	glory.	H3519	Psa102:15.16		
+Psa102:16	Psa102:16.t1	Paragraph Start					
+Psa102:16	Psa102:16.t2	word	For	H3588	Psa102:16.1		
+Psa102:16	Psa102:16.t3	word	the	H3068	None		
+Psa102:16	Psa102:16.t4	word	LORD	H3068	Psa102:16.4		
+Psa102:16	Psa102:16.t5	word	will	H1129	Psa102:16.3		
+Psa102:16	Psa102:16.t6	word	rebuild	H1129	Psa102:16.3		
+Psa102:16	Psa102:16.t7	word	Zion;	H6726	Psa102:16.5		
+Psa102:16	Psa102:16.t8	Paragraph Start					
+Psa102:16	Psa102:16.t9	word	He	H7200	Psa102:16.6		
+Psa102:16	Psa102:16.t10	word	has	H7200	Psa102:16.6		
+Psa102:16	Psa102:16.t11	word	appeared	H7200	Psa102:16.6		
+Psa102:16	Psa102:16.t12	word	in	H3519	Psa102:16.7		
+Psa102:16	Psa102:16.t13	word	His	H3519	Psa102:16.9		
+Psa102:16	Psa102:16.t14	word	glory.	H3519	Psa102:16.8		
+Psa102:17	Psa102:17.t1	Paragraph Start					
+Psa102:17	Psa102:17.t2	word	He	H6437	Psa102:17.1		
+Psa102:17	Psa102:17.t3	word	will	H6437	Psa102:17.1		
+Psa102:17	Psa102:17.t4	word	turn	H6437	Psa102:17.1		
+Psa102:17	Psa102:17.t5	word	toward	H413	Psa102:17.2		
+Psa102:17	Psa102:17.t6	word	the	H8605			Psa102:17.5
+Psa102:17	Psa102:17.t7	word	prayer	H8605	Psa102:17.4		
+Psa102:17	Psa102:17.t8	word	of	H6199	Psa102:17.6		
+Psa102:17	Psa102:17.t9	word	the	H6199	Psa102:17.5		
+Psa102:17	Psa102:17.t10	word	destitute;	H6199	Psa102:17.6		
+Psa102:17	Psa102:17.t11	Paragraph Start					
+Psa102:17	Psa102:17.t12	word	He	H3808	Psa102:17.8		
+Psa102:17	Psa102:17.t13	word	will	H3808	Psa102:17.8		
+Psa102:17	Psa102:17.t14	word	not	H3808	Psa102:17.8		
+Psa102:17	Psa102:17.t15	word	despise	H959	Psa102:17.10		
+Psa102:17	Psa102:17.t16	word	their	H8605	Psa102:17.14		
+Psa102:17	Psa102:17.t17	word	prayer.	H8605	Psa102:17.13		
+Psa102:18	Psa102:18.t1	Paragraph Start					
+Psa102:18	Psa102:18.t2	word	Let	H2063	Psa102:18.1		
+Psa102:18	Psa102:18.t3	word	this	H2063	Psa102:18.2		
+Psa102:18	Psa102:18.t4	word	be	H3789	Psa102:18.1		
+Psa102:18	Psa102:18.t5	word	written	H3789	Psa102:18.1		
+Psa102:18	Psa102:18.t6	word	for	H1755	Psa102:18.3		
+Psa102:18	Psa102:18.t7	word	the	H1755	None		
+Psa102:18	Psa102:18.t8	word	generation	H1755	Psa102:18.4		
+Psa102:18	Psa102:18.t9	word	to	H314	Psa102:18.3		
+Psa102:18	Psa102:18.t10	word	come,	H314	Psa102:18.5		
+Psa102:18	Psa102:18.t11	Paragraph Start					
+Psa102:18	Psa102:18.t12	word	so	H5971	Psa102:18.7		
+Psa102:18	Psa102:18.t13	word	that	H5971	Psa102:18.7		
+Psa102:18	Psa102:18.t14	word	a	H5971	None		
+Psa102:18	Psa102:18.t15	word	people	H5971	Psa102:18.7		
+Psa102:18	Psa102:18.t16	word	not	H1254	Psa102:18.8		
+Psa102:18	Psa102:18.t17	word	yet	H1254	Psa102:18.6		
+Psa102:18	Psa102:18.t18	word	created	H1254	Psa102:18.8		
+Psa102:18	Psa102:18.t19	word	may	H1984	Psa102:18.9		
+Psa102:18	Psa102:18.t20	word	praise	H1984	Psa102:18.9		
+Psa102:18	Psa102:18.t21	word	the	H3050	None		
+Psa102:18	Psa102:18.t22	word	LORD.	H3050	Psa102:18.11		
+Psa102:19	Psa102:19.t1	Paragraph Start					
+Psa102:19	Psa102:19.t2	word	For	H3588	Psa102:19.1		
+Psa102:19	Psa102:19.t3	word	He	H8259	Psa102:19.3		
+Psa102:19	Psa102:19.t4	word	looked	H8259	Psa102:19.3		
+Psa102:19	Psa102:19.t5	word	down	H8259	Psa102:19.3		
+Psa102:19	Psa102:19.t6	word	from	H4791	Psa102:19.4		
+Psa102:19	Psa102:19.t7	word	the	H4791	None		
+Psa102:19	Psa102:19.t8	word	heights	H4791	Psa102:19.5		
+Psa102:19	Psa102:19.t9	word	of	H6944	Psa102:19.6		
+Psa102:19	Psa102:19.t10	word	His	H6944	Psa102:19.7		
+Psa102:19	Psa102:19.t11	word	sanctuary;	H6944	Psa102:19.6		
+Psa102:19	Psa102:19.t12	Paragraph Start					
+Psa102:19	Psa102:19.t13	word	the	H3068	None		
+Psa102:19	Psa102:19.t14	word	LORD	H3068	Psa102:19.8		
+Psa102:19	Psa102:19.t15	word	gazed	H5027	Psa102:19.15		
+Psa102:19	Psa102:19.t16	word	out	H5027	Psa102:19.15		
+Psa102:19	Psa102:19.t17	word	from	H8064	Psa102:19.9		
+Psa102:19	Psa102:19.t18	word	heaven	H8064	Psa102:19.10		
+Psa102:19	Psa102:19.t19	word	to	H413	Psa102:19.12		
+Psa102:19	Psa102:19.t20	word	earth	H776	Psa102:19.14		
+Psa102:20	Psa102:20.t1	Paragraph Start					
+Psa102:20	Psa102:20.t2	word	to	H8085	Psa102:20.1		
+Psa102:20	Psa102:20.t3	word	hear	H8085	Psa102:20.2		
+Psa102:20	Psa102:20.t4	word	a	H615	None		
+Psa102:20	Psa102:20.t5	word	prisoner’s	H615	Psa102:20.4		
+Psa102:20	Psa102:20.t6	word	groaning,	H603	Psa102:20.3		
+Psa102:20	Psa102:20.t7	Paragraph Start					
+Psa102:20	Psa102:20.t8	word	to	H6605	Psa102:20.5		
+Psa102:20	Psa102:20.t9	word	release	H6605	Psa102:20.6		
+Psa102:20	Psa102:20.t10	word	those	H1121	Psa102:20.7		
+Psa102:20	Psa102:20.t11	word	condemned	H1121	Psa102:20.7		
+Psa102:20	Psa102:20.t12	word	to	H8546	Psa102:20.8		
+Psa102:20	Psa102:20.t13	word	death,	H8546	Psa102:20.8		
+Psa102:21	Psa102:21.t1	Paragraph Start					
+Psa102:21	Psa102:21.t2	word	that	H5608	Psa102:21.2		
+Psa102:21	Psa102:21.t3	word	they	H5608	Psa102:21.2		
+Psa102:21	Psa102:21.t4	word	may	H5608	Psa102:21.2		
+Psa102:21	Psa102:21.t5	word	proclaim	H5608	Psa102:21.2		
+Psa102:21	Psa102:21.t6	word	the	H8034	None		
+Psa102:21	Psa102:21.t7	word	name	H8034	Psa102:21.5		
+Psa102:21	Psa102:21.t8	word	of	H3068	Psa102:21.6		
+Psa102:21	Psa102:21.t9	word	the	H3068	None		
+Psa102:21	Psa102:21.t10	word	LORD	H3068	Psa102:21.6		
+Psa102:21	Psa102:21.t11	word	in	H6726	Psa102:21.3		
+Psa102:21	Psa102:21.t12	word	Zion	H6726	Psa102:21.4		
+Psa102:21	Psa102:21.t13	Paragraph Start					
+Psa102:21	Psa102:21.t14	word	and	H8416	Psa102:21.7		
+Psa102:21	Psa102:21.t15	word	praise	H8416	Psa102:21.8		
+Psa102:21	Psa102:21.t16	word	Him	H8416	Psa102:21.8		
+Psa102:21	Psa102:21.t17	word	in	H3389	Psa102:21.10		
+Psa102:21	Psa102:21.t18	word	Jerusalem,	H3389	Psa102:21.11		
+Psa102:22	Psa102:22.t1	Paragraph Start					
+Psa102:22	Psa102:22.t2	word	when	H5971	Psa102:22.1		
+Psa102:22	Psa102:22.t3	word	peoples	H5971	Psa102:22.3		
+Psa102:22	Psa102:22.t4	word	and	H4467	Psa102:22.5		
+Psa102:22	Psa102:22.t5	word	kingdoms	H4467	Psa102:22.6		
+Psa102:22	Psa102:22.t6	word	assemble	H6908	Psa102:22.2		
+Psa102:22	Psa102:22.t7	Paragraph Start					
+Psa102:22	Psa102:22.t8	word	to	H5647	Psa102:22.7		
+Psa102:22	Psa102:22.t9	word	serve	H5647	Psa102:22.8		
+Psa102:22	Psa102:22.t10	word	the	H3068	None		
+Psa102:22	Psa102:22.t11	word	LORD.	H3068	Psa102:22.11		
+Psa102:23	Psa102:23.t1	Paragraph Start					
+Psa102:23	Psa102:23.t2	word	He	H6031	Psa102:23.1		
+Psa102:23	Psa102:23.t3	word	has	H6031	Psa102:23.1		
+Psa102:23	Psa102:23.t4	word	broken	H6031	Psa102:23.1		
+Psa102:23	Psa102:23.t5	word	my	H3581	Psa102:23.5		
+Psa102:23	Psa102:23.t6	word	strength	H3581	Psa102:23.4		
+Psa102:23	Psa102:23.t7	word	on	H1870	Psa102:23.2		
+Psa102:23	Psa102:23.t8	word	the	H1870	None		
+Psa102:23	Psa102:23.t9	word	way;	H1870	Psa102:23.3		
+Psa102:23	Psa102:23.t10	Paragraph Start					
+Psa102:23	Psa102:23.t11	word	He	H7114	Psa102:23.6		
+Psa102:23	Psa102:23.t12	word	has	H7114	Psa102:23.6		
+Psa102:23	Psa102:23.t13	word	cut	H7114	Psa102:23.6		
+Psa102:23	Psa102:23.t14	word	short	H7114	Psa102:23.6		
+Psa102:23	Psa102:23.t15	word	my	H3117	Psa102:23.7		
+Psa102:23	Psa102:23.t16	word	days.	H3117	Psa102:23.7		
+Psa102:24	Psa102:24.t1	Paragraph Start					
+Psa102:24	Psa102:24.t2	word	I	H559	Psa102:24.1		
+Psa102:24	Psa102:24.t3	word	say:	H559	Psa102:24.1		
+Psa102:24	Psa102:24.t4	word	“O	H410	Psa102:24.2		
+Psa102:24	Psa102:24.t5	word	my	H410	Psa102:24.3		
+Psa102:24	Psa102:24.t6	word	God,	H410	Psa102:24.2		
+Psa102:24	Psa102:24.t7	word	do	H408	Psa102:24.4		
+Psa102:24	Psa102:24.t8	word	not	H408	Psa102:24.4		
+Psa102:24	Psa102:24.t9	word	take	H5927	Psa102:24.6		
+Psa102:24	Psa102:24.t10	word	me	H5927	Psa102:24.7		
+Psa102:24	Psa102:24.t11	word	in	H2677	Psa102:24.8		
+Psa102:24	Psa102:24.t12	word	the	H2677	None		
+Psa102:24	Psa102:24.t13	word	midst	H2677	Psa102:24.9		
+Psa102:24	Psa102:24.t14	word	of	H3117	Psa102:24.10		
+Psa102:24	Psa102:24.t15	word	my	H3117	Psa102:24.11		
+Psa102:24	Psa102:24.t16	word	days!	H3117	Psa102:24.10		
+Psa102:24	Psa102:24.t17	Paragraph Start					
+Psa102:24	Psa102:24.t18	word	Your	H8141	Psa102:24.16		
+Psa102:24	Psa102:24.t19	word	years	H8141	Psa102:24.15		
+Psa102:24	Psa102:24.t20	word	[go	H1755	None		
+Psa102:24	Psa102:24.t21	word	on]	H1755	None		
+Psa102:24	Psa102:24.t22	word	through	H1755	Psa102:24.13		
+Psa102:24	Psa102:24.t23	word	all	H1755	Psa102:24.13		
+Psa102:24	Psa102:24.t24	word	generations.	H1755	Psa102:24.13		
+Psa102:25	Psa102:25.t1	Paragraph Start					
+Psa102:25	Psa102:25.t2	word	In	H6440	Psa102:25.1		
+Psa102:25	Psa102:25.t3	word	the	H6440			Psa102:25.3
+Psa102:25	Psa102:25.t4	word	beginning	H6440	Psa102:25.2		
+Psa102:25	Psa102:25.t5	word	You	H3245	Psa102:25.5		
+Psa102:25	Psa102:25.t6	word	laid	H3245	Psa102:25.5		
+Psa102:25	Psa102:25.t7	word	the	H3245			Psa102:25.3
+Psa102:25	Psa102:25.t8	word	foundations	H3245	Psa102:25.5		
+Psa102:25	Psa102:25.t9	word	of	H776	Psa102:25.4		
+Psa102:25	Psa102:25.t10	word	the	H776	Psa102:25.3		
+Psa102:25	Psa102:25.t11	word	earth,	H776	Psa102:25.4		
+Psa102:25	Psa102:25.t12	Paragraph Start					
+Psa102:25	Psa102:25.t13	word	and	H8064	Psa102:25.10		
+Psa102:25	Psa102:25.t14	word	the	H8064			Psa102:25.3
+Psa102:25	Psa102:25.t15	word	heavens	H8064	Psa102:25.10		
+Psa102:25	Psa102:25.t16	word	are	H4639	Psa102:25.7		
+Psa102:25	Psa102:25.t17	word	the	H4639			Psa102:25.3
+Psa102:25	Psa102:25.t18	word	work	H4639	Psa102:25.7		
+Psa102:25	Psa102:25.t19	word	of	H3027	Psa102:25.8		
+Psa102:25	Psa102:25.t20	word	Your	H3027	Psa102:25.9		
+Psa102:25	Psa102:25.t21	word	hands.	H3027	Psa102:25.8		
+Psa102:26	Psa102:26.t1	Paragraph Start					
+Psa102:26	Psa102:26.t2	word	They	H1992	Psa102:26.1		
+Psa102:26	Psa102:26.t3	word	will	H6	Psa102:26.3		
+Psa102:26	Psa102:26.t4	word	perish,	H6	Psa102:26.3		
+Psa102:26	Psa102:26.t5	word	but	H859	Psa102:26.4		
+Psa102:26	Psa102:26.t6	word	You	H859	Psa102:26.5		
+Psa102:26	Psa102:26.t7	word	remain;	H5975	Psa102:26.6		
+Psa102:26	Psa102:26.t8	Paragraph Start					
+Psa102:26	Psa102:26.t9	word	they	H3605	Psa102:26.8		
+Psa102:26	Psa102:26.t10	word	will	H3605	Psa102:26.8		
+Psa102:26	Psa102:26.t11	word	all	H3605	Psa102:26.8		
+Psa102:26	Psa102:26.t12	word	wear	H1086	Psa102:26.12		
+Psa102:26	Psa102:26.t13	word	out	H1086	Psa102:26.12		
+Psa102:26	Psa102:26.t14	word	like	H899	Psa102:26.10		
+Psa102:26	Psa102:26.t15	word	a	H899	None		
+Psa102:26	Psa102:26.t16	word	garment.	H899	Psa102:26.11		
+Psa102:26	Psa102:26.t17	Paragraph Start					
+Psa102:26	Psa102:26.t18	word	Like	H3830	Psa102:26.13		
+Psa102:26	Psa102:26.t19	word	clothing	H3830	Psa102:26.14		
+Psa102:26	Psa102:26.t20	word	You	H2498	Psa102:26.15		
+Psa102:26	Psa102:26.t21	word	will	H2498	Psa102:26.15		
+Psa102:26	Psa102:26.t22	word	change	H2498	Psa102:26.15		
+Psa102:26	Psa102:26.t23	word	them,	H2498	Psa102:26.16		
+Psa102:26	Psa102:26.t24	Paragraph Start					
+Psa102:26	Psa102:26.t25	word	and	H2498	Psa102:26.17		
+Psa102:26	Psa102:26.t26	word	they	H2498	Psa102:26.18		
+Psa102:26	Psa102:26.t27	word	will	H2498	Psa102:26.18		
+Psa102:26	Psa102:26.t28	word	be	H2498	Psa102:26.18		
+Psa102:26	Psa102:26.t29	word	passed	H2498	Psa102:26.18		
+Psa102:26	Psa102:26.t30	word	on.	H2498	Psa102:26.18		
+Psa102:27	Psa102:27.t1	Paragraph Start					
+Psa102:27	Psa102:27.t2	word	But	H859	Psa102:27.1		
+Psa102:27	Psa102:27.t3	word	You	H859	Psa102:27.2		
+Psa102:27	Psa102:27.t4	word	remain	H1931	Psa102:27.4		
+Psa102:27	Psa102:27.t5	word	the	H1931	None		
+Psa102:27	Psa102:27.t6	word	same,	H1931	Psa102:27.4		
+Psa102:27	Psa102:27.t7	Paragraph Start					
+Psa102:27	Psa102:27.t8	word	and	H8141	Psa102:27.5		
+Psa102:27	Psa102:27.t9	word	Your	H8141	Psa102:27.7		
+Psa102:27	Psa102:27.t10	word	years	H8141	Psa102:27.6		
+Psa102:27	Psa102:27.t11	word	will	H3808	Psa102:27.8		
+Psa102:27	Psa102:27.t12	word	never	H3808	Psa102:27.8		
+Psa102:27	Psa102:27.t13	word	end.	H8552	Psa102:27.9		
+Psa102:27	Psa102:27.t14	Footnotes	Cited in Hebrews 1:10–12				
+Psa102:28	Psa102:28.t1	Paragraph Start					
+Psa102:28	Psa102:28.t2	word	The	H1121	None		
+Psa102:28	Psa102:28.t3	word	children	H1121	Psa102:28.1		
+Psa102:28	Psa102:28.t4	word	of	H5650	Psa102:28.3		
+Psa102:28	Psa102:28.t5	word	Your	H5650	Psa102:28.4		
+Psa102:28	Psa102:28.t6	word	servants	H5650	Psa102:28.3		
+Psa102:28	Psa102:28.t7	word	will	H7931	Psa102:28.5		
+Psa102:28	Psa102:28.t8	word	dwell	H7931	Psa102:28.5		
+Psa102:28	Psa102:28.t9	word	securely,	H7931	Psa102:28.5		
+Psa102:28	Psa102:28.t10	Paragraph Start					
+Psa102:28	Psa102:28.t11	word	and	H2233	Psa102:28.6		
+Psa102:28	Psa102:28.t12	word	their	H2233	Psa102:28.8		
+Psa102:28	Psa102:28.t13	word	descendants	H2233	Psa102:28.7		
+Psa102:28	Psa102:28.t14	word	will	H3559	Psa102:28.12		
+Psa102:28	Psa102:28.t15	word	be	H3559	Psa102:28.12		
+Psa102:28	Psa102:28.t16	word	established	H3559	Psa102:28.12		
+Psa102:28	Psa102:28.t17	word	before	H6440	Psa102:28.10		
+Psa102:28	Psa102:28.t18	word	You.”	H6440	Psa102:28.11		

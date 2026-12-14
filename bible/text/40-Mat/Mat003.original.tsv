@@ -1,0 +1,339 @@
+verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	punctuation	language	source	root_gloss	root_translit	root_script	substitution	sense	meaning_variants
+Mat3:1	1	Mat3:1.01		Ἐν	En	IN	G1722	1	PREP		Greek	Virtually all manuscripts						
+Mat3:1	1	Mat3:1.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat3:1	1	Mat3:1.03		ταῖς	tais	THE	G3588	3	T-DPF		Greek	Virtually all manuscripts						
+Mat3:1	1	Mat3:1.04		ἡμέραις	hēmerais	DAYS	G2250	4	N-DPF		Greek	Virtually all manuscripts						
+Mat3:1	1	Mat3:1.05		ἐκείναις	ekeinais	THOSE	G1565	5	D-DPF		Greek	Virtually all manuscripts						
+Mat3:1	1	Mat3:1.06		παραγίνεται	paraginetai	COMES	G3854	6	V-PNI-3S		Greek	Virtually all manuscripts						
+Mat3:1	1	Mat3:1.07		Ἰωάννης	Iōannēs	JOHN	G2491G	7	N-NSM-P		Greek	Virtually all manuscripts						
+Mat3:1	1	Mat3:1.08		ὁ	ho	THE	G3588	8	T-NSM		Greek	Virtually all manuscripts						
+Mat3:1	1	Mat3:1.09		βαπτιστὴς	baptistēs	BAPTIST	G0910	9	N-NSM		Greek	Virtually all manuscripts						
+Mat3:1	1	Mat3:1.10		κηρύσσων	kērussōn	PREACHING	G2784	10	V-PAP-NSM		Greek	Virtually all manuscripts						
+Mat3:1	1	Mat3:1.11		ἐν	en	IN	G1722	11	PREP		Greek	Virtually all manuscripts						
+Mat3:1	1	Mat3:1.12		τῇ	tē	THE	G3588	12	T-DSF		Greek	Virtually all manuscripts						
+Mat3:1	1	Mat3:1.13		ἐρήμῳ	erēmō	WILDERNESS	G2048	13	A-DSF		Greek	Virtually all manuscripts						
+Mat3:1	1	Mat3:1.14		τῆς	tēs	<THE>	G3588	14	T-GSF		Greek	Virtually all manuscripts						
+Mat3:1	1	Mat3:1.15		Ἰουδαίας	Ioudaias	OF JUDEA	G2449	15	N-GSF-L		Greek	Virtually all manuscripts						
+Mat3:2	2	Mat3:2.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mat3:2	2	Mat3:2.02		λέγων·	legōn	SAYING;	G3004G	2	V-PAP-NSM		Greek	Virtually all manuscripts						
+Mat3:2	2	Mat3:2.03		μετανοεῖτε·	metanoeite	DO REPENT;	G3340	3	V-PAM-2P		Greek	Virtually all manuscripts						
+Mat3:2	2	Mat3:2.04		ἤγγικεν	ēngiken	HAS DRAWN NEAR	G1448	4	V-RAI-3S		Greek	Virtually all manuscripts						
+Mat3:2	2	Mat3:2.05		γὰρ	gar	FOR	G1063	5	CONJ		Greek	Virtually all manuscripts						
+Mat3:2	2	Mat3:2.06		ἡ	hē	THE	G3588	6	T-NSF		Greek	Virtually all manuscripts						
+Mat3:2	2	Mat3:2.07		βασιλεία	basileia	KINGDOM	G0932	7	N-NSF		Greek	Virtually all manuscripts						
+Mat3:2	2	Mat3:2.08		τῶν	tōn	OF THE	G3588	8	T-GPM		Greek	Virtually all manuscripts						
+Mat3:2	2	Mat3:2.09		οὐρανῶν.	ouranōn	HEAVENS.	G3772	9	N-GPM		Greek	Virtually all manuscripts						
+Mat3:3	3	Mat3:3.01		οὗτος	houtos	THIS	G3778	1	D-NSM		Greek	Virtually all manuscripts						
+Mat3:3	3	Mat3:3.02		γάρ	gar	FOR	G1063	2	CONJ		Greek	Virtually all manuscripts						
+Mat3:3	3	Mat3:3.03		ἐστιν	estin	IS	G1510	3	V-PAI-3S		Greek	Virtually all manuscripts						
+Mat3:3	3	Mat3:3.04		ὁ	ho	THE [ONE]	G3588	4	T-NSM		Greek	Virtually all manuscripts						
+Mat3:3	3	Mat3:3.05		ῥηθεὶς	rhētheis	HAVING BEEN SPOKEN OF	G2046	5	V-APP-NSM		Greek	Virtually all manuscripts						
+Mat3:3	3	Mat3:3.06		διὰ	dia	THROUGH	G1223	6	PREP		Greek	Early manuscripts, not common or outlier						
+Mat3:3	3	Mat3:3.07		Ἠσαΐου	Ēsaiou	ISAIAH	G2268	7	N-GSM-P		Greek	Virtually all manuscripts						
+Mat3:3	3	Mat3:3.08		τοῦ	tou	THE	G3588	8	T-GSM		Greek	Virtually all manuscripts						
+Mat3:3	3	Mat3:3.09		προφήτου	prophētou	PROPHET	G4396	9	N-GSM		Greek	Virtually all manuscripts						
+Mat3:3	3	Mat3:3.10		λέγοντος·	legontos	SAYING;	G3004G	10	V-PAP-GSM		Greek	Virtually all manuscripts						
+Mat3:3	3	Mat3:3.11		φωνὴ	phōnē	[THE] VOICE	G5456G	11	N-NSF		Greek	Virtually all manuscripts						
+Mat3:3	3	Mat3:3.12		βοῶντος	boōntos	OF ONE CRYING	G0994	12	V-PAP-GSM		Greek	Virtually all manuscripts						
+Mat3:3	3	Mat3:3.13		ἐν	en	IN	G1722	13	PREP		Greek	Virtually all manuscripts						
+Mat3:3	3	Mat3:3.14		τῇ	tē	THE	G3588	14	T-DSF		Greek	Virtually all manuscripts						
+Mat3:3	3	Mat3:3.15		ἐρήμῳ	erēmō	WILDERNESS	G2048	15	A-DSF		Greek	Virtually all manuscripts						
+Mat3:3	3	Mat3:3.16		ἑτοιμάσατε	hetoimasate	DO PREPARE	G2090	16	V-AAM-2P		Greek	Virtually all manuscripts						
+Mat3:3	3	Mat3:3.17		τὴν	tēn	THE	G3588	17	T-ASF		Greek	Virtually all manuscripts						
+Mat3:3	3	Mat3:3.18		ὁδὸν	hodon	WAY	G3598	18	N-ASF		Greek	Virtually all manuscripts						
+Mat3:3	3	Mat3:3.19		κυρίου,	kuriou	OF [THE] LORD,	G2962G	19	N-GSM-T		Greek	Virtually all manuscripts						
+Mat3:3	3	Mat3:3.20		εὐθείας	eutheias	STRAIGHT	G2117	20	A-APF		Greek	Virtually all manuscripts						
+Mat3:3	3	Mat3:3.21		ποιεῖτε	poieite	DO MAKE	G4160G	21	V-PAM-2P		Greek	Virtually all manuscripts				\-		
+Mat3:3	3	Mat3:3.22		τὰς	tas	THE	G3588	22	T-APF		Greek	Virtually all manuscripts						
+Mat3:3	3	Mat3:3.23		τρίβους	tribous	PATHS	G5147	23	N-APF		Greek	Virtually all manuscripts						
+Mat3:3	3	Mat3:3.24		αὐτοῦ.¶	autou	OF HIM.	G0846	24	P-GSM		Greek	Virtually all manuscripts						
+Mat3:4	4	Mat3:4.01		Αὐτὸς	Autos	HIMSELF	G0846	1	P-NSM		Greek	Virtually all manuscripts						
+Mat3:4	4	Mat3:4.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat3:4	4	Mat3:4.03		ὁ	ho	<THE>	G3588	3	T-NSM		Greek	Virtually all manuscripts						
+Mat3:4	4	Mat3:4.04		Ἰωάννης	Iōannēs	JOHN	G2491G	4	N-NSM-P		Greek	Virtually all manuscripts						
+Mat3:4	4	Mat3:4.05		εἶχεν	eichen	WAS HAVING	G2192	5	V-IAI-3S		Greek	Virtually all manuscripts						
+Mat3:4	4	Mat3:4.06		τὸ	to	THE	G3588	6	T-ASN		Greek	Virtually all manuscripts						
+Mat3:4	4	Mat3:4.07		ἔνδυμα	enduma	GARMENT	G1742	7	N-ASN		Greek	Virtually all manuscripts						
+Mat3:4	4	Mat3:4.08		αὐτοῦ	autou	OF HIM	G0846	8	P-GSM		Greek	Virtually all manuscripts						
+Mat3:4	4	Mat3:4.09		ἀπὸ	apo	OF	G0575	9	PREP		Greek	Virtually all manuscripts						
+Mat3:4	4	Mat3:4.10		τριχῶν	trichōn	HAIR	G2359	10	N-GPF		Greek	Virtually all manuscripts						
+Mat3:4	4	Mat3:4.11		καμήλου	kamēlou	OF A CAMEL	G2574	11	N-GSF		Greek	Virtually all manuscripts						
+Mat3:4	4	Mat3:4.12		καὶ	kai	AND	G2532	12	CONJ		Greek	Virtually all manuscripts						
+Mat3:4	4	Mat3:4.13		ζώνην	zōnēn	A BELT	G2223	13	N-ASF		Greek	Virtually all manuscripts						
+Mat3:4	4	Mat3:4.14		δερματίνην	dermatinēn	OF LEATHER	G1193	14	A-ASF		Greek	Virtually all manuscripts						
+Mat3:4	4	Mat3:4.15		περὶ	peri	AROUND	G4012	15	PREP		Greek	Virtually all manuscripts						
+Mat3:4	4	Mat3:4.16		τὴν	tēn	THE	G3588	16	T-ASF		Greek	Virtually all manuscripts						
+Mat3:4	4	Mat3:4.17		ὀσφὺν	osphun	WAIST	G3751	17	N-ASF		Greek	Virtually all manuscripts						
+Mat3:4	4	Mat3:4.18		αὐτοῦ·	autou	OF HIM;	G0846	18	P-GSM		Greek	Virtually all manuscripts						
+Mat3:4	4	Mat3:4.19		ἡ	hē	<THE>	G3588	19	T-NSF		Greek	Virtually all manuscripts						
+Mat3:4	4	Mat3:4.20		δὲ	de	AND	G1161	20	CONJ		Greek	Virtually all manuscripts						
+Mat3:4	4	Mat3:4.21		τροφὴ	trophē	[THE] FOOD	G5160	21	N-NSF		Greek	Virtually all manuscripts						
+Mat3:4	4	Mat3:4.22		ἦν	ēn	WAS	G1510	22	V-IAI-3S		Greek	Virtually all manuscripts						
+Mat3:4	4	Mat3:4.23		αὐτοῦ	autou	OF HIM	G0846	23	P-GSM		Greek	Virtually all manuscripts						
+Mat3:4	4	Mat3:4.24		ἀκρίδες	akrides	LOCUSTS	G0200	24	N-NPF		Greek	Virtually all manuscripts						
+Mat3:4	4	Mat3:4.25		καὶ	kai	AND	G2532	25	CONJ		Greek	Virtually all manuscripts						
+Mat3:4	4	Mat3:4.26		μέλι	meli	HONEY	G3192	26	N-NSN		Greek	Virtually all manuscripts						
+Mat3:4	4	Mat3:4.27		ἄγριον.¶	agrion	WILD.	G0066	27	A-NSN		Greek	Virtually all manuscripts						
+Mat3:5	5	Mat3:5.01		Τότε	Tote	AT THAT TIME	G5119	1	ADV		Greek	Virtually all manuscripts						
+Mat3:5	5	Mat3:5.02		ἐξεπορεύετο	exeporeueto	WERE GOING OUT	G1607	2	V-INI-3S		Greek	Virtually all manuscripts						
+Mat3:5	5	Mat3:5.03		πρὸς	pros	TO	G4314	3	PREP		Greek	Virtually all manuscripts						
+Mat3:5	5	Mat3:5.04		αὐτὸν	auton	HIM	G0846	4	P-ASM		Greek	Virtually all manuscripts						
+Mat3:5	5	Mat3:5.05		Ἱεροσόλυμα	Hi'erosoluma	JERUSALEM	G2414	5	N-NPN-L		Greek	Virtually all manuscripts						
+Mat3:5	5	Mat3:5.06		καὶ	kai	AND	G2532	6	CONJ		Greek	Virtually all manuscripts						
+Mat3:5	5	Mat3:5.07		πᾶσα	pasa	ALL	G3956	7	A-NSF		Greek	Virtually all manuscripts						
+Mat3:5	5	Mat3:5.08		ἡ	hē	<THE>	G3588	8	T-NSF		Greek	Virtually all manuscripts						
+Mat3:5	5	Mat3:5.09		Ἰουδαία	Ioudaia	JUDEA	G2449	9	N-NSF-L		Greek	Virtually all manuscripts						
+Mat3:5	5	Mat3:5.10		καὶ	kai	AND	G2532	10	CONJ		Greek	Virtually all manuscripts						
+Mat3:5	5	Mat3:5.11		πᾶσα	pasa	ALL	G3956	11	A-NSF		Greek	Virtually all manuscripts						
+Mat3:5	5	Mat3:5.12		ἡ	hē	THE	G3588	12	T-NSF		Greek	Virtually all manuscripts						
+Mat3:5	5	Mat3:5.13		περίχωρος	perichōros	REGION AROUND	G4066	13	N-NSF		Greek	Virtually all manuscripts						
+Mat3:5	5	Mat3:5.14		τοῦ	tou	THE	G3588	14	T-GSM		Greek	Virtually all manuscripts						
+Mat3:5	5	Mat3:5.15		Ἰορδάνου,	Iordanou	JORDAN,	G2446	15	N-GSM-L		Greek	Virtually all manuscripts						
+Mat3:6	6	Mat3:6.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mat3:6	6	Mat3:6.02		ἐβαπτίζοντο	ebaptizonto	WERE BEING BAPTIZED	G0907	2	V-IPI-3P		Greek	Virtually all manuscripts						
+Mat3:6	6	Mat3:6.03		ἐν	en	IN	G1722	3	PREP		Greek	Virtually all manuscripts						
+Mat3:6	6	Mat3:6.04		τῷ	tō	THE	G3588	4	T-DSM		Greek	Virtually all manuscripts						
+Mat3:6	6	Mat3:6.05		Ἰορδάνῃ	Iordanē	JORDAN	G2446	5	N-DSM-L		Greek	Virtually all manuscripts						
+Mat3:6	6	Mat3:6.06		ποταμῷ	potamō	RIVER	G4215	6	N-DSM		Greek	Early and outlier manuscripts, not common						
+Mat3:6	6	Mat3:6.07		ὑπ᾽	hup᾽	BY	G5259G	7	PREP		Greek	Virtually all manuscripts						
+Mat3:6	6	Mat3:6.08		αὐτοῦ	autou	HIM	G0846	8	P-GSM		Greek	Virtually all manuscripts						
+Mat3:6	6	Mat3:6.09		ἐξομολογούμενοι	exomologoumenoi	CONFESSING	G1843	9	V-PMP-NPM		Greek	Virtually all manuscripts						
+Mat3:6	6	Mat3:6.10		τὰς	tas	THE	G3588	10	T-APF		Greek	Virtually all manuscripts						
+Mat3:6	6	Mat3:6.11		ἁμαρτίας	hamartias	SINS	G0266	11	N-APF		Greek	Virtually all manuscripts						
+Mat3:6	6	Mat3:6.12		αὐτῶν.¶	autōn	OF THEM.	G0846	12	P-GPM		Greek	Virtually all manuscripts						
+Mat3:7	7	Mat3:7.01		Ἰδὼν	Idōn	HAVING SEEN	G1492H	1	V-2AAP-NSM		Greek	Virtually all manuscripts						
+Mat3:7	7	Mat3:7.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat3:7	7	Mat3:7.03		πολλοὺς	pollous	MANY	G4183	3	A-APM		Greek	Virtually all manuscripts						
+Mat3:7	7	Mat3:7.04		τῶν	tōn	OF THE	G3588	4	T-GPM		Greek	Virtually all manuscripts						
+Mat3:7	7	Mat3:7.05		Φαρισαίων	Pharisaiōn	PHARISEES	G5330	5	N-GPM-T		Greek	Virtually all manuscripts						
+Mat3:7	7	Mat3:7.06		καὶ	kai	AND	G2532	6	CONJ		Greek	Virtually all manuscripts						
+Mat3:7	7	Mat3:7.07		Σαδδουκαίων	Saddoukaiōn	SADDUCEES	G4523	7	N-GPM-T		Greek	Virtually all manuscripts						
+Mat3:7	7	Mat3:7.08		ἐρχομένους	erchomenous	COMING	G2064	8	V-PNP-APM		Greek	Virtually all manuscripts						
+Mat3:7	7	Mat3:7.09		ἐπὶ	epi	TO	G1909	9	PREP		Greek	Virtually all manuscripts						
+Mat3:7	7	Mat3:7.10		τὸ	to	THE	G3588	10	T-ASN		Greek	Virtually all manuscripts						
+Mat3:7	7	Mat3:7.11		βάπτισμα	baptisma	BAPTISM	G0908	11	N-ASN		Greek	Virtually all manuscripts						
+Mat3:7	7	Mat3:7.12		αὐτοῦ	autou	OF HIM	G0846	12	P-GSM		Greek	Virtually all manuscripts						
+Mat3:7	7	Mat3:7.13		εἶπεν	eipen	HE SAID	G2036	13	V-2AAI-3S		Greek	Virtually all manuscripts						
+Mat3:7	7	Mat3:7.14		αὐτοῖς·	autois	TO THEM;	G0846	14	P-DPM		Greek	Virtually all manuscripts						
+Mat3:7	7	Mat3:7.15		γεννήματα	gennēmata	BROOD	G1081G	15	N-VPN		Greek	Virtually all manuscripts						
+Mat3:7	7	Mat3:7.16		ἐχιδνῶν,	echidnōn	OF VIPERS,	G2191	16	N-GPF		Greek	Virtually all manuscripts						
+Mat3:7	7	Mat3:7.17		τίς	tis	WHO	G5101	17	I-NSM		Greek	Virtually all manuscripts						
+Mat3:7	7	Mat3:7.18		ὑπέδειξεν	hupedeixen	FOREWARNED	G5263	18	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat3:7	7	Mat3:7.19		ὑμῖν	humin	YOU	G4771	19	P-2DP		Greek	Virtually all manuscripts						
+Mat3:7	7	Mat3:7.20		φυγεῖν	phugein	TO FLEE	G5343	20	V-2AAN		Greek	Virtually all manuscripts						
+Mat3:7	7	Mat3:7.21		ἀπὸ	apo	FROM	G0575	21	PREP		Greek	Virtually all manuscripts						
+Mat3:7	7	Mat3:7.22		τῆς	tēs	THE	G3588	22	T-GSF		Greek	Virtually all manuscripts						
+Mat3:7	7	Mat3:7.23		μελλούσης	mellousēs	COMING	G3195	23	V-PAP-GSF		Greek	Virtually all manuscripts						
+Mat3:7	7	Mat3:7.24		ὀργῆς;	orgēs	WRATH?	G3709	24	N-GSF		Greek	Virtually all manuscripts						
+Mat3:8	8	Mat3:8.01		ποιήσατε	poiēsate	DO PRODUCE	G4160G	1	V-AAM-2P		Greek	Virtually all manuscripts				\-		
+Mat3:8	8	Mat3:8.02		οὖν	oun	THEREFORE	G3767	2	CONJ		Greek	Virtually all manuscripts						
+Mat3:8	8	Mat3:8.03		καρπὸν	karpon	FRUIT	G2590	3	N-ASM		Greek	Early manuscripts, not common or outlier						
+Mat3:8	8	Mat3:8.04		ἄξιον	axion	WORTHY	G0514	4	A-ASM		Greek	Early manuscripts, not common or outlier						
+Mat3:8	8	Mat3:8.05		τῆς	tēs	<THE>	G3588	5	T-GSF		Greek	Virtually all manuscripts						
+Mat3:8	8	Mat3:8.06		μετανοίας.	metanoias	OF REPENTANCE.	G3341	6	N-GSF		Greek	Virtually all manuscripts						
+Mat3:9	9	Mat3:9.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mat3:9	9	Mat3:9.02		μὴ	mē	NOT	G3361	2	PRT-N		Greek	Virtually all manuscripts						
+Mat3:9	9	Mat3:9.03		δόξητε	doxēte	MAY YOU PRESUME	G1380	3	V-AAS-2P		Greek	Virtually all manuscripts						
+Mat3:9	9	Mat3:9.04		λέγειν	legein	TO SAY	G3004G	4	V-PAN		Greek	Virtually all manuscripts						
+Mat3:9	9	Mat3:9.05		ἐν	en	WITHIN	G1722	5	PREP		Greek	Virtually all manuscripts						
+Mat3:9	9	Mat3:9.06		ἑαυτοῖς·	he'autois	YOURSELVES;	G1438	6	F-2DPM		Greek	Virtually all manuscripts						
+Mat3:9	9	Mat3:9.07		πατέρα	patera	[AS] FATHER	G3962	7	N-ASM		Greek	Virtually all manuscripts						
+Mat3:9	9	Mat3:9.08		ἔχομεν	echomen	WE HAVE	G2192	8	V-PAI-1P		Greek	Virtually all manuscripts						
+Mat3:9	9	Mat3:9.09		τὸν	ton	<THE>	G3588	9	T-ASM		Greek	Virtually all manuscripts						
+Mat3:9	9	Mat3:9.10		Ἀβραάμ·	Abraam	ABRAHAM;	G0011	10	N-ASM-P		Greek	Virtually all manuscripts						
+Mat3:9	9	Mat3:9.11		λέγω	legō	I SAY	G3004G	11	V-PAI-1S		Greek	Virtually all manuscripts						
+Mat3:9	9	Mat3:9.12		γὰρ	gar	FOR	G1063	12	CONJ		Greek	Virtually all manuscripts						
+Mat3:9	9	Mat3:9.13		ὑμῖν	humin	TO YOU	G4771	13	P-2DP		Greek	Virtually all manuscripts						
+Mat3:9	9	Mat3:9.14		ὅτι	hoti	THAT	G3754G	14	CONJ		Greek	Virtually all manuscripts						
+Mat3:9	9	Mat3:9.15		δύναται	dunatai	ABLE IS	G1410	15	V-PNI-3S		Greek	Virtually all manuscripts						
+Mat3:9	9	Mat3:9.16		ὁ	ho	<THE>	G3588	16	T-NSM		Greek	Virtually all manuscripts						
+Mat3:9	9	Mat3:9.17		θεὸς	theos	GOD	G2316	17	N-NSM-T		Greek	Virtually all manuscripts						
+Mat3:9	9	Mat3:9.18		ἐκ	ek	OUT OF	G1537	18	PREP		Greek	Virtually all manuscripts						
+Mat3:9	9	Mat3:9.19		τῶν	tōn	<THE>	G3588	19	T-GPM		Greek	Virtually all manuscripts						
+Mat3:9	9	Mat3:9.20		λίθων	lithōn	STONES	G3037	20	N-GPM		Greek	Virtually all manuscripts						
+Mat3:9	9	Mat3:9.21		τούτων	toutōn	THESE	G3778	21	D-GPM		Greek	Virtually all manuscripts						
+Mat3:9	9	Mat3:9.22		ἐγεῖραι	egeirai	TO RAISE UP	G1453	22	V-AAN		Greek	Virtually all manuscripts						
+Mat3:9	9	Mat3:9.23		τέκνα	tekna	CHILDREN	G5043	23	N-APN		Greek	Virtually all manuscripts						
+Mat3:9	9	Mat3:9.24		τῷ	tō	<THE>	G3588	24	T-DSM		Greek	Virtually all manuscripts						
+Mat3:9	9	Mat3:9.25		Ἀβραάμ.¶	Abraam	TO ABRAHAM.	G0011	25	N-DSM-P		Greek	Virtually all manuscripts						
+Mat3:10	10	Mat3:10.01		Ἤδη	Ēdē	ALREADY	G2235	1	ADV		Greek	Virtually all manuscripts						
+Mat3:10	10	Mat3:10.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat3:10	10	Mat3:10.03		καὶ	kai	AND	G2532	3	CONJ		Greek	Common manuscripts, not early or outlier						
+Mat3:10	10	Mat3:10.04		ἡ	hē	THE	G3588	4	T-NSF		Greek	Virtually all manuscripts						
+Mat3:10	10	Mat3:10.05		ἀξίνη	axinē	AX	G0513	5	N-NSF		Greek	Virtually all manuscripts						
+Mat3:10	10	Mat3:10.06		πρὸς	pros	TO	G4314	6	PREP		Greek	Virtually all manuscripts						
+Mat3:10	10	Mat3:10.07		τὴν	tēn	THE	G3588	7	T-ASF		Greek	Virtually all manuscripts						
+Mat3:10	10	Mat3:10.08		ῥίζαν	rhizan	ROOT	G4491	8	N-ASF		Greek	Virtually all manuscripts						
+Mat3:10	10	Mat3:10.09		τῶν	tōn	OF THE	G3588	9	T-GPN		Greek	Virtually all manuscripts						
+Mat3:10	10	Mat3:10.10		δένδρων	dendrōn	TREES	G1186	10	N-GPN		Greek	Virtually all manuscripts						
+Mat3:10	10	Mat3:10.11		κεῖται.	keitai	IS APPLIED.	G2749	11	V-PNI-3S		Greek	Virtually all manuscripts						
+Mat3:10	10	Mat3:10.12		πᾶν	pan	EVERY	G3956	12	A-NSN		Greek	Virtually all manuscripts						
+Mat3:10	10	Mat3:10.13		οὖν	oun	THEREFORE	G3767	13	CONJ		Greek	Virtually all manuscripts						
+Mat3:10	10	Mat3:10.14		δένδρον	dendron	TREE	G1186	14	N-NSN		Greek	Virtually all manuscripts						
+Mat3:10	10	Mat3:10.15		μὴ	mē	NOT	G3361	15	PRT-N		Greek	Virtually all manuscripts						
+Mat3:10	10	Mat3:10.16		ποιοῦν	poioun	PRODUCING	G4160G	16	V-PAP-NSN		Greek	Virtually all manuscripts				\-		
+Mat3:10	10	Mat3:10.17		καρπὸν	karpon	FRUIT	G2590	17	N-ASM		Greek	Virtually all manuscripts						
+Mat3:10	10	Mat3:10.18		καλὸν	kalon	GOOD	G2570G	18	A-ASM		Greek	Virtually all manuscripts						
+Mat3:10	10	Mat3:10.19		ἐκκόπτεται	ekkoptetai	IS CUT DOWN	G1581	19	V-PPI-3S		Greek	Virtually all manuscripts						
+Mat3:10	10	Mat3:10.20		καὶ	kai	AND	G2532	20	CONJ		Greek	Virtually all manuscripts						
+Mat3:10	10	Mat3:10.21		εἰς	eis	INTO	G1519	21	PREP		Greek	Virtually all manuscripts						
+Mat3:10	10	Mat3:10.22		πῦρ	pur	[THE] FIRE	G4442	22	N-ASN		Greek	Virtually all manuscripts						
+Mat3:10	10	Mat3:10.23		βάλλεται.	balletai	IS THROWN.	G0906G	23	V-PPI-3S		Greek	Virtually all manuscripts						
+Mat3:11	11	Mat3:11.01		ἐγὼ	egō	I MYSELF	G1473	1	P-1NS		Greek	Virtually all manuscripts						
+Mat3:11	11	Mat3:11.02		μὲν	men	INDEED	G3303	2	PRT		Greek	Virtually all manuscripts						
+Mat3:11	11	Mat3:11.03		ὑμᾶς	humas	YOU	G4771	3	P-2AP		Greek	Virtually all manuscripts						
+Mat3:11	11	Mat3:11.04		βαπτίζω	baptizō	BAPTIZE	G0907	4	V-PAI-1S		Greek	Virtually all manuscripts						
+Mat3:11	11	Mat3:11.05		ἐν	en	WITH	G1722	5	PREP		Greek	Virtually all manuscripts						
+Mat3:11	11	Mat3:11.06		ὕδατι	hudati	WATER	G5204	6	N-DSN		Greek	Virtually all manuscripts						
+Mat3:11	11	Mat3:11.07		εἰς	eis	TO	G1519	7	PREP		Greek	Virtually all manuscripts						
+Mat3:11	11	Mat3:11.08		μετάνοιαν,	metanoian	REPENTANCE,	G3341	8	N-ASF		Greek	Virtually all manuscripts						
+Mat3:11	11	Mat3:11.09		ὁ	ho	<THE>	G3588	9	T-NSM		Greek	Virtually all manuscripts						
+Mat3:11	11	Mat3:11.10		δὲ	de	HOWEVER	G1161	10	CONJ		Greek	Virtually all manuscripts						
+Mat3:11	11	Mat3:11.11		ὀπίσω	opisō	AFTER	G3694	11	PREP		Greek	Virtually all manuscripts						
+Mat3:11	11	Mat3:11.12		μου	mou	ME	G3165	12	P-1GS		Greek	Virtually all manuscripts						
+Mat3:11	11	Mat3:11.13		ἐρχόμενος	erchomenos	IS COMING	G2064	13	V-PNP-NSM		Greek	Virtually all manuscripts						
+Mat3:11	11	Mat3:11.14		ἰσχυρότερός	ischuroteros	MIGHTIER	G2478	14	A-NSM-C		Greek	Virtually all manuscripts						
+Mat3:11	11	Mat3:11.15		μού	mou	THAN I	G3165	15	P-1GS		Greek	Virtually all manuscripts						
+Mat3:11	11	Mat3:11.16		ἐστὶν	estin	HE IS	G1510	16	V-PAI-3S		Greek	Virtually all manuscripts						
+Mat3:11	11	Mat3:11.17		οὗ	hou	OF WHOM	G3739	17	R-GSM		Greek	Virtually all manuscripts						
+Mat3:11	11	Mat3:11.18		οὐκ	ouk	NOT	G3756	18	PRT-N		Greek	Virtually all manuscripts						
+Mat3:11	11	Mat3:11.19		εἰμὶ	eimi	I AM	G1510	19	V-PAI-1S		Greek	Virtually all manuscripts						
+Mat3:11	11	Mat3:11.20		ἱκανὸς	hikanos	FIT	G2425	20	A-NSM		Greek	Virtually all manuscripts						
+Mat3:11	11	Mat3:11.21		τὰ	ta	THE	G3588	21	T-APN		Greek	Virtually all manuscripts						
+Mat3:11	11	Mat3:11.22		ὑποδήματα	hupodēmata	SANDALS	G5266	22	N-APN		Greek	Virtually all manuscripts						
+Mat3:11	11	Mat3:11.23		βαστάσαι·	bastasai	TO CARRY;	G0941	23	V-AAN		Greek	Virtually all manuscripts						
+Mat3:11	11	Mat3:11.24		αὐτὸς	autos	HE HIMSELF	G0846	24	P-NSM		Greek	Virtually all manuscripts						
+Mat3:11	11	Mat3:11.25		ὑμᾶς	humas	YOU	G4771	25	P-2AP		Greek	Virtually all manuscripts						
+Mat3:11	11	Mat3:11.26		βαπτίσει	baptisei	WILL BAPTIZE	G0907	26	V-FAI-3S		Greek	Virtually all manuscripts						
+Mat3:11	11	Mat3:11.27		ἐν	en	WITH	G1722	27	PREP		Greek	Virtually all manuscripts						
+Mat3:11	11	Mat3:11.28		πνεύματι	pneumati	[THE] SPIRIT	G4151G	28	N-DSN		Greek	Virtually all manuscripts						
+Mat3:11	11	Mat3:11.29		ἁγίῳ	hagiō	HOLY	G0040G	29	A-DSN		Greek	Virtually all manuscripts						
+Mat3:11	11	Mat3:11.30		καὶ	kai	AND	G2532	30	CONJ		Greek	Virtually all manuscripts						
+Mat3:11	11	Mat3:11.31		πυρί·	puri	WITH FIRE;	G4442	31	N-DSN		Greek	Virtually all manuscripts						
+Mat3:12	12	Mat3:12.01		οὗ	hou	WHOSE	G3739	1	R-GSM		Greek	Virtually all manuscripts						
+Mat3:12	12	Mat3:12.02		τὸ	to	<THE>	G3588	2	T-NSN		Greek	Virtually all manuscripts						
+Mat3:12	12	Mat3:12.03		πτύον	ptuon	WINNOWING FORK [IS]	G4425	3	N-NSN		Greek	Virtually all manuscripts						
+Mat3:12	12	Mat3:12.04		ἐν	en	IN	G1722	4	PREP		Greek	Virtually all manuscripts						
+Mat3:12	12	Mat3:12.05		τῇ	tē	THE	G3588	5	T-DSF		Greek	Virtually all manuscripts						
+Mat3:12	12	Mat3:12.06		χειρὶ	cheiri	HAND	G5495	6	N-DSF		Greek	Virtually all manuscripts						
+Mat3:12	12	Mat3:12.07		αὐτοῦ,	autou	OF HIM,	G0846	7	P-GSM		Greek	Virtually all manuscripts						
+Mat3:12	12	Mat3:12.08		καὶ	kai	AND	G2532	8	CONJ		Greek	Virtually all manuscripts						
+Mat3:12	12	Mat3:12.09		διακαθαριεῖ	diakathariei	HE WILL CLEAR	G1245	9	V-FAI-3S		Greek	Virtually all manuscripts						
+Mat3:12	12	Mat3:12.10		τὴν	tēn	THE	G3588	10	T-ASF		Greek	Virtually all manuscripts						
+Mat3:12	12	Mat3:12.11		ἅλωνα	halōna	THRESHING FLOOR	G0257	11	N-ASF		Greek	Virtually all manuscripts						
+Mat3:12	12	Mat3:12.12		αὐτοῦ	autou	OF HIM	G0846	12	P-GSM		Greek	Virtually all manuscripts						
+Mat3:12	12	Mat3:12.13		καὶ	kai	AND	G2532	13	CONJ		Greek	Virtually all manuscripts						
+Mat3:12	12	Mat3:12.14		συνάξει	sunaxei	WILL GATHER	G4863	14	V-FAI-3S		Greek	Virtually all manuscripts						
+Mat3:12	12	Mat3:12.15		τὸν	ton	THE	G3588	15	T-ASM		Greek	Virtually all manuscripts						
+Mat3:12	12	Mat3:12.16		σῖτον	siton	WHEAT	G4621	16	N-ASM		Greek	Virtually all manuscripts						
+Mat3:12	12	Mat3:12.17		αὐτοῦ	autou	OF HIM	G0846	17	P-GSM		Greek	Virtually all manuscripts						
+Mat3:12	12	Mat3:12.18		εἰς	eis	INTO	G1519	18	PREP		Greek	Virtually all manuscripts						
+Mat3:12	12	Mat3:12.19		τὴν	tēn	THE	G3588	19	T-ASF		Greek	Virtually all manuscripts						
+Mat3:12	12	Mat3:12.20		ἀποθήκην	apothēkēn	BARN	G0596	20	N-ASF		Greek	Virtually all manuscripts						
+Mat3:12	12	Mat3:12.21		αὐτοῦ,	autou	OF HIM	G0846	21	P-GSM		Greek	Outlier manuscripts only (minor variation)						
+Mat3:12	12	Mat3:12.22		τὸ	to	THE	G3588	22	T-ASN		Greek	Virtually all manuscripts						
+Mat3:12	12	Mat3:12.23		δὲ	de	BUT	G1161	23	CONJ		Greek	Virtually all manuscripts						
+Mat3:12	12	Mat3:12.24		ἄχυρον	achuron	CHAFF	G0892	24	N-ASN		Greek	Virtually all manuscripts						
+Mat3:12	12	Mat3:12.25		κατακαύσει	katakausei	HE WILL BURN UP	G2618	25	V-FAI-3S		Greek	Virtually all manuscripts						
+Mat3:12	12	Mat3:12.26		πυρὶ	puri	WITH FIRE	G4442	26	N-DSN		Greek	Virtually all manuscripts						
+Mat3:12	12	Mat3:12.27		ἀσβέστῳ.¶	asbestō	UNQUENCHABLE.	G0762	27	A-DSN		Greek	Virtually all manuscripts						
+Mat3:13	13	Mat3:13.01		Τότε	Tote	THEN	G5119	1	ADV		Greek	Virtually all manuscripts						
+Mat3:13	13	Mat3:13.02		παραγίνεται	paraginetai	COMES	G3854	2	V-PNI-3S		Greek	Virtually all manuscripts						
+Mat3:13	13	Mat3:13.03		ὁ	ho	<THE>	G3588	3	T-NSM		Greek	Virtually all manuscripts						
+Mat3:13	13	Mat3:13.04		Ἰησοῦς	Iēsous	JESUS	G2424G	4	N-NSM-P		Greek	Virtually all manuscripts						
+Mat3:13	13	Mat3:13.05		ἀπὸ	apo	FROM	G0575	5	PREP		Greek	Virtually all manuscripts						
+Mat3:13	13	Mat3:13.06		τῆς	tēs	<THE>	G3588	6	T-GSF		Greek	Virtually all manuscripts						
+Mat3:13	13	Mat3:13.07		Γαλιλαίας	Galilaias	GALILEE	G1056G	7	N-GSF-L		Greek	Virtually all manuscripts						
+Mat3:13	13	Mat3:13.08		ἐπὶ	epi	TO	G1909	8	PREP		Greek	Virtually all manuscripts						
+Mat3:13	13	Mat3:13.09		τὸν	ton	THE	G3588	9	T-ASM		Greek	Virtually all manuscripts						
+Mat3:13	13	Mat3:13.10		Ἰορδάνην	Iordanēn	JORDAN	G2446	10	N-ASM-L		Greek	Virtually all manuscripts						
+Mat3:13	13	Mat3:13.11		πρὸς	pros	UNTO	G4314	11	PREP		Greek	Virtually all manuscripts						
+Mat3:13	13	Mat3:13.12		τὸν	ton	<THE>	G3588	12	T-ASM		Greek	Virtually all manuscripts						
+Mat3:13	13	Mat3:13.13		Ἰωάννην	Iōannēn	JOHN	G2491G	13	N-ASM-P		Greek	Virtually all manuscripts						
+Mat3:13	13	Mat3:13.14		τοῦ	tou	<THE>	G3588	14	T-GSN		Greek	Virtually all manuscripts						
+Mat3:13	13	Mat3:13.15		βαπτισθῆναι	baptisthēnai	TO BE BAPTIZED	G0907	15	V-APN		Greek	Virtually all manuscripts						
+Mat3:13	13	Mat3:13.16		ὑπ᾽	hup᾽	BY	G5259G	16	PREP		Greek	Virtually all manuscripts						
+Mat3:13	13	Mat3:13.17		αὐτοῦ.	autou	HIM.	G0846	17	P-GSM		Greek	Virtually all manuscripts						
+Mat3:14	14	Mat3:14.01		ὁ	ho	<THE>	G3588	1	T-NSM		Greek	Virtually all manuscripts						
+Mat3:14	14	Mat3:14.02		δὲ	de	BUT	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat3:14	14	Mat3:14.03		Ἰωάννης	Iōannēs	JOHN	G2491G	3	N-NSM-P		Greek	Virtually all manuscripts						
+Mat3:14	14	Mat3:14.04		διεκώλυεν	diekōluen	WAS HINDERING	G1254	4	V-IAI-3S		Greek	Virtually all manuscripts						
+Mat3:14	14	Mat3:14.05		αὐτὸν	auton	HIM	G0846	5	P-ASM		Greek	Virtually all manuscripts						
+Mat3:14	14	Mat3:14.06		λέγων·	legōn	SAYING;	G3004G	6	V-PAP-NSM		Greek	Virtually all manuscripts						
+Mat3:14	14	Mat3:14.07		ἐγὼ	egō	I MYSELF	G1473	7	P-1NS		Greek	Virtually all manuscripts						
+Mat3:14	14	Mat3:14.08		χρείαν	chreian	NEED	G5532	8	N-ASF		Greek	Virtually all manuscripts						
+Mat3:14	14	Mat3:14.09		ἔχω	echō	HAVE	G2192	9	V-PAI-1S		Greek	Virtually all manuscripts						
+Mat3:14	14	Mat3:14.10		ὑπὸ	hupo	BY	G5259G	10	PREP		Greek	Virtually all manuscripts						
+Mat3:14	14	Mat3:14.11		σοῦ	sou	YOU	G4771	11	P-2GS		Greek	Virtually all manuscripts						
+Mat3:14	14	Mat3:14.12		βαπτισθῆναι,	baptisthēnai	TO BE BAPTIZED,	G0907	12	V-APN		Greek	Virtually all manuscripts						
+Mat3:14	14	Mat3:14.13		καὶ	kai	AND	G2532	13	CONJ		Greek	Virtually all manuscripts						
+Mat3:14	14	Mat3:14.14		σὺ	su	YOU YOURSELF	G4771	14	P-2NS		Greek	Virtually all manuscripts						
+Mat3:14	14	Mat3:14.15		ἔρχῃ	erchē	COME	G2064	15	V-PNI-2S		Greek	Virtually all manuscripts						
+Mat3:14	14	Mat3:14.16		πρός	pros	TO	G4314	16	PREP		Greek	Virtually all manuscripts						
+Mat3:14	14	Mat3:14.17		με;	me	ME?	G3165	17	P-1AS		Greek	Virtually all manuscripts						
+Mat3:15	15	Mat3:15.01		ἀποκριθεὶς	apokritheis	ANSWERING	G0611	1	V-AOP-NSM		Greek	Virtually all manuscripts						
+Mat3:15	15	Mat3:15.02		δὲ	de	HOWEVER	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat3:15	15	Mat3:15.03		ὁ	ho	<THE>	G3588	3	T-NSM		Greek	Virtually all manuscripts						
+Mat3:15	15	Mat3:15.04		Ἰησοῦς	Iēsous	JESUS	G2424G	4	N-NSM-P		Greek	Virtually all manuscripts						
+Mat3:15	15	Mat3:15.05		εἶπεν	eipen	SAID	G2036	5	V-2AAI-3S		Greek	Virtually all manuscripts						
+Mat3:15	15	Mat3:15.06		πρὸς	pros	UNTO	G4314	6	PREP		Greek	Virtually all manuscripts						
+Mat3:15	15	Mat3:15.07		αὐτόν·	auton	HIM;	G0846	7	P-ASM		Greek	Early and common manuscripts, not outlier						
+Mat3:15	15	Mat3:15.08		ἄφες	aphes	DO PERMIT [IT]	G0863I	8	V-2AAM-2S		Greek	Virtually all manuscripts						
+Mat3:15	15	Mat3:15.09		ἄρτι·	arti	NOW;	G0737	9	ADV		Greek	Virtually all manuscripts						
+Mat3:15	15	Mat3:15.10		οὕτως	houtōs	THUS	G3779	10	ADV		Greek	Virtually all manuscripts						
+Mat3:15	15	Mat3:15.11		γὰρ	gar	FOR	G1063	11	CONJ		Greek	Virtually all manuscripts						
+Mat3:15	15	Mat3:15.12		πρέπον	prepon	FITTING	G4241	12	V-PAP-NSN		Greek	Virtually all manuscripts						
+Mat3:15	15	Mat3:15.13		ἐστὶν	estin	IT IS	G1510	13	V-PAI-3S		Greek	Virtually all manuscripts						
+Mat3:15	15	Mat3:15.14		ἡμῖν	hēmin	TO US	G3165	14	P-1DP		Greek	Virtually all manuscripts						
+Mat3:15	15	Mat3:15.15		πληρῶσαι	plērōsai	TO FULFILL	G4137	15	V-AAN		Greek	Virtually all manuscripts						
+Mat3:15	15	Mat3:15.16		πᾶσαν	pasan	ALL	G3956	16	A-ASF		Greek	Virtually all manuscripts						
+Mat3:15	15	Mat3:15.17		δικαιοσύνην.	dikaiosunēn	RIGHTEOUSNESS.	G1343	17	N-ASF		Greek	Virtually all manuscripts						
+Mat3:15	15	Mat3:15.18		τότε	tote	THEN	G5119	18	ADV		Greek	Virtually all manuscripts						
+Mat3:15	15	Mat3:15.19		ἀφίησιν	aphiēsin	HE PERMITS	G0863I	19	V-PAI-3S		Greek	Virtually all manuscripts						
+Mat3:15	15	Mat3:15.20		αὐτόν.¶	auton	HIM.	G0846	20	P-ASM		Greek	Virtually all manuscripts						
+Mat3:16	16	Mat3:16.01		Καὶ	Kai	AND	G2532	1	CONJ		Greek	Common manuscripts, not early or outlier						
+Mat3:16	16	Mat3:16.02		Βαπτισθεὶς	Baptistheis	HAVING BEEN BAPTIZED	G0907	2	V-APP-NSM		Greek	Virtually all manuscripts						
+Mat3:16	16	Mat3:16.03		δὲ	de	NOW	G1161	3	CONJ		Greek	Early and outlier manuscripts, not common						
+Mat3:16	16	Mat3:16.04		ὁ	ho	<THE>	G3588	4	T-NSM		Greek	Virtually all manuscripts						
+Mat3:16	16	Mat3:16.05		Ἰησοῦς	Iēsous	JESUS	G2424G	5	N-NSM-P		Greek	Virtually all manuscripts						
+Mat3:16	16	Mat3:16.06		εὐθὺς	euthus	IMMEDIATELY	G2112	6	ADV		Greek	Virtually all manuscripts						
+Mat3:16	16	Mat3:16.07		ἀνέβη	anebē	WENT UP	G0305	7	V-2AAI-3S		Greek	Virtually all manuscripts						
+Mat3:16	16	Mat3:16.08		ἀπὸ	apo	FROM	G0575	8	PREP		Greek	Virtually all manuscripts						
+Mat3:16	16	Mat3:16.09		τοῦ	tou	THE	G3588	9	T-GSN		Greek	Virtually all manuscripts						
+Mat3:16	16	Mat3:16.10		ὕδατος.	hudatos	WATER.	G5204	10	N-GSN		Greek	Virtually all manuscripts						
+Mat3:16	16	Mat3:16.11		καὶ	kai	AND	G2532	11	CONJ		Greek	Virtually all manuscripts						
+Mat3:16	16	Mat3:16.12		ἰδοὺ	idou	BEHOLD	G2400	12	INJ		Greek	Virtually all manuscripts						
+Mat3:16	16	Mat3:16.13		ἠνεῴχθησαν	ēneōchthēsan	WERE OPENED	G0455	13	V-API-3P		Greek	Virtually all manuscripts						
+Mat3:16	16	Mat3:16.14		αὐτῷ	autō	TO HIM	G0846	14	P-DSM		Greek	Virtually all manuscripts						
+Mat3:16	16	Mat3:16.15		οἱ	hoi	THE	G3588	15	T-NPM		Greek	Virtually all manuscripts						
+Mat3:16	16	Mat3:16.16		οὐρανοί,	ouranoi	HEAVENS,	G3772	16	N-NPM		Greek	Virtually all manuscripts						
+Mat3:16	16	Mat3:16.17		καὶ	kai	AND	G2532	17	CONJ		Greek	Virtually all manuscripts						
+Mat3:16	16	Mat3:16.18		εἶδεν	eiden	HE SAW	G1492H	18	V-2AAI-3S		Greek	Virtually all manuscripts						
+Mat3:16	16	Mat3:16.19		τὸ	to	THE	G3588	19	T-ASN		Greek	Virtually all manuscripts						
+Mat3:16	16	Mat3:16.20		πνεῦμα	pneuma	SPIRIT	G4151G	20	N-ASN		Greek	Virtually all manuscripts						
+Mat3:16	16	Mat3:16.21		τοῦ	tou	<THE>	G3588	21	T-GSM		Greek	Virtually all manuscripts						
+Mat3:16	16	Mat3:16.22		θεοῦ	theou	OF GOD	G2316	22	N-GSM-T		Greek	Virtually all manuscripts						
+Mat3:16	16	Mat3:16.23		καταβαῖνον	katabainon	DESCENDING	G2597	23	V-PAP-ASN		Greek	Virtually all manuscripts						
+Mat3:16	16	Mat3:16.24		ὡσεὶ	hōsei	AS	G5616	24	PREP		Greek	Virtually all manuscripts						
+Mat3:16	16	Mat3:16.25		περιστερὰν	peristeran	A DOVE	G4058	25	N-ASF		Greek	Virtually all manuscripts						
+Mat3:16	16	Mat3:16.26		καὶ	kai	AND	G2532	26	CONJ		Greek	Virtually all manuscripts						
+Mat3:16	16	Mat3:16.27		ἐρχόμενον	erchomenon	ALIGHTING	G2064	27	V-PNP-ASN		Greek	Virtually all manuscripts						
+Mat3:16	16	Mat3:16.28		ἐπ᾽	ep᾽	UPON	G1909	28	PREP		Greek	Virtually all manuscripts						
+Mat3:16	16	Mat3:16.29		αὐτόν.	auton	HIM.	G0846	29	P-ASM		Greek	Virtually all manuscripts						
+Mat3:17	17	Mat3:17.01		καὶ	kai	AND	G2532	1	CONJ			Virtually all manuscripts						
+Mat3:17	17	Mat3:17.02		ἰδοὺ	idou	BEHOLD	G2400	2	INJ			Virtually all manuscripts						
+Mat3:17	17	Mat3:17.03		φωνὴ	phōnē	A VOICE	G5456G	3	N-NSF			Virtually all manuscripts						
+Mat3:17	17	Mat3:17.04		ἐκ	ek	OUT	G1537	4	PREP			Virtually all manuscripts						
+Mat3:17	17	Mat3:17.05		τῶν	tōn	OF THE	G3588	5	T-GPM			Virtually all manuscripts						
+Mat3:17	17	Mat3:17.06		οὐρανῶν	ouranōn	HEAVENS	G3772	6	N-GPM			Virtually all manuscripts						
+Mat3:17	17	Mat3:17.07		λέγουσα·	legousa	SAYING;	G3004G	7	V-PAP-NSF			Virtually all manuscripts						
+Mat3:17	17	Mat3:17.08		οὗτός	houtos	THIS	G3778	8	D-NSM			Virtually all manuscripts						
+Mat3:17	17	Mat3:17.09		ἐστιν	estin	IS	G1510	9	V-PAI-3S			Virtually all manuscripts						
+Mat3:17	17	Mat3:17.10		ὁ	ho	THE	G3588	10	T-NSM			Virtually all manuscripts						
+Mat3:17	17	Mat3:17.11		υἱός	huios	SON	G5207	11	N-NSM			Virtually all manuscripts						
+Mat3:17	17	Mat3:17.12		μου	mou	OF MINE	G3165	12	P-1GS			Virtually all manuscripts						
+Mat3:17	17	Mat3:17.13		ὁ	ho	THE	G3588	13	T-NSM			Virtually all manuscripts						
+Mat3:17	17	Mat3:17.14		ἀγαπητὸς	agapētos	BELOVED	G0027	14	A-NSM			Virtually all manuscripts						
+Mat3:17	17	Mat3:17.15		ἐν	en	IN	G1722	15	PREP			Virtually all manuscripts						
+Mat3:17	17	Mat3:17.16		ᾧ	hō	WHOM	G3739	16	R-DSM			Virtually all manuscripts						
+Mat3:17	17	Mat3:17.17		εὐδόκησα.¶	eudokēsa	I WAS WELL PLEASED.	G2106	17	V-AAI-1S			Virtually all manuscripts						

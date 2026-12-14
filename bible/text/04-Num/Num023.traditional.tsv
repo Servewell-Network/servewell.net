@@ -1,0 +1,754 @@
+verse	id	kind	text	strongs	morpheme	resolved	candidates
+Num23:1	Num23:1.t1	Heading	Balaam’s First Oracle				
+Num23:1	Num23:1.t2	Paragraph Start					
+Num23:1	Num23:1.t3	word	Then	H1109	Num23:1.1		
+Num23:1	Num23:1.t4	word	Balaam	H1109	Num23:1.3		
+Num23:1	Num23:1.t5	word	said	H559	Num23:1.2		
+Num23:1	Num23:1.t6	word	to	H413	Num23:1.4		
+Num23:1	Num23:1.t7	word	Balak,	H1111	Num23:1.6		
+Num23:1	Num23:1.t8	word	“Build	H1129	Num23:1.7		
+Num23:1	Num23:1.t9	word	for		Num23:1.7		
+Num23:1	Num23:1.t10	word	me		Num23:1.7		
+Num23:1	Num23:1.t11	word	seven	H7651	Num23:1.13		
+Num23:1	Num23:1.t12	word	altars	H4196	Num23:1.14		
+Num23:1	Num23:1.t13	word	here,	H2088	Num23:1.12		
+Num23:1	Num23:1.t14	word	and	H3559	Num23:1.15		
+Num23:1	Num23:1.t15	word	prepare	H3559	Num23:1.16		
+Num23:1	Num23:1.t16	word	for		Num23:1.15		
+Num23:1	Num23:1.t17	word	me		Num23:1.18		
+Num23:1	Num23:1.t18	word	seven	H7651	Num23:1.13		
+Num23:1	Num23:1.t19	word	bulls	H6499	Num23:1.22		
+Num23:1	Num23:1.t20	word	and	H7651	Num23:1.23		
+Num23:1	Num23:1.t21	word	seven	H7651	Num23:1.13		
+Num23:1	Num23:1.t22	word	rams.”	H352	Num23:1.25		
+Num23:2	Num23:2.t1	Paragraph Start					
+Num23:2	Num23:2.t2	word	So	H1111	Num23:2.1		
+Num23:2	Num23:2.t3	word	Balak	H1111	Num23:2.3		
+Num23:2	Num23:2.t4	word	did	H6213	Num23:2.2		
+Num23:2	Num23:2.t5	word	as	H834	Num23:2.5		
+Num23:2	Num23:2.t6	word	Balaam	H1109	Num23:2.7		
+Num23:2	Num23:2.t7	word	had	H1696	Num23:2.6		
+Num23:2	Num23:2.t8	word	instructed,	H1696	Num23:2.6		
+Num23:2	Num23:2.t9	word	and	H1111	Num23:2.8		
+Num23:2	Num23:2.t10	word	Balak	H1111	Num23:2.3		
+Num23:2	Num23:2.t11	word	and	H1109	Num23:2.8		
+Num23:2	Num23:2.t12	word	Balaam	H1109	Num23:2.7		
+Num23:2	Num23:2.t13	word	offered	H5927	Num23:2.9		
+Num23:2	Num23:2.t14	word	a	H6499	None		
+Num23:2	Num23:2.t15	word	bull	H6499	Num23:2.13		
+Num23:2	Num23:2.t16	word	and	H352	Num23:2.11		
+Num23:2	Num23:2.t17	word	a	H352	None		
+Num23:2	Num23:2.t18	word	ram	H352	Num23:2.15		
+Num23:2	Num23:2.t19	word	on	H4196	Num23:2.16		
+Num23:2	Num23:2.t20	word	each	H4196	Num23:2.17		
+Num23:2	Num23:2.t21	word	altar.	H4196	Num23:2.17		
+Num23:3	Num23:3.t1	Paragraph Start					
+Num23:3	Num23:3.t2	word	“Stay	H3320	Num23:3.6		
+Num23:3	Num23:3.t3	word	here	H5921	Num23:3.7		
+Num23:3	Num23:3.t4	word	by	H5921	Num23:3.7		
+Num23:3	Num23:3.t5	word	your	H5930	Num23:3.10		
+Num23:3	Num23:3.t6	word	burnt	H5930	Num23:3.9		
+Num23:3	Num23:3.t7	word	offering	H5930	Num23:3.9		
+Num23:3	Num23:3.t8	word	while	H1980	Num23:3.12		
+Num23:3	Num23:3.t9	word	I	H1980	Num23:3.12		
+Num23:3	Num23:3.t10	word	am	H1980	Num23:3.12		
+Num23:3	Num23:3.t11	word	gone,”	H1980	Num23:3.12		
+Num23:3	Num23:3.t12	word	Balaam	H1109	Num23:3.3		
+Num23:3	Num23:3.t13	word	said	H559	Num23:3.2		
+Num23:3	Num23:3.t14	word	to	H1111	Num23:3.5		
+Num23:3	Num23:3.t15	word	Balak.	H1111	Num23:3.5		
+Num23:3	Num23:3.t16	word	“Perhaps	H194	Num23:3.13		
+Num23:3	Num23:3.t17	word	the	H3068	None		
+Num23:3	Num23:3.t18	word	LORD	H3068	Num23:3.15		
+Num23:3	Num23:3.t19	word	will	H7122	Num23:3.14		
+Num23:3	Num23:3.t20	word	meet	H7122	Num23:3.17		
+Num23:3	Num23:3.t21	word	with	H7122	Num23:3.17		
+Num23:3	Num23:3.t22	word	me.	H7122	Num23:3.17		
+Num23:3	Num23:3.t23	word	And	H4100	Num23:3.1		
+Num23:3	Num23:3.t24	word	whatever	H4100	Num23:3.21		
+Num23:3	Num23:3.t25	word	He	H7200	Num23:3.23		
+Num23:3	Num23:3.t26	word	reveals	H7200	Num23:3.23		
+Num23:3	Num23:3.t27	word	to	H7200	Num23:3.16		
+Num23:3	Num23:3.t28	word	me,	H7200	Num23:3.18		
+Num23:3	Num23:3.t29	word	I	H5046	Num23:3.26		
+Num23:3	Num23:3.t30	word	will	H5046	Num23:3.26		
+Num23:3	Num23:3.t31	word	tell	H5046	Num23:3.26		
+Num23:3	Num23:3.t32	word	you.”		Num23:3.21		
+Num23:3	Num23:3.t33	Paragraph Start					
+Num23:3	Num23:3.t34	word	So	H1980	Num23:3.11		
+Num23:3	Num23:3.t35	word	[Balaam]	H1980	None		
+Num23:3	Num23:3.t36	word	went	H1980	Num23:3.30		
+Num23:3	Num23:3.t37	word	off	H1980	Num23:3.30		
+Num23:3	Num23:3.t38	word	to	H8205	Num23:3.27		
+Num23:3	Num23:3.t39	word	a	H8205	None		
+Num23:3	Num23:3.t40	word	barren	H8205	Num23:3.31		
+Num23:3	Num23:3.t41	word	height,	H8205	Num23:3.31		
+Num23:4	Num23:4.t1	word	and	H430	Num23:4.1		
+Num23:4	Num23:4.t2	word	God	H430	Num23:4.3		
+Num23:4	Num23:4.t3	word	met	H7136	Num23:4.2		
+Num23:4	Num23:4.t4	word	with	H413	Num23:4.9		
+Num23:4	Num23:4.t5	word	him.	H1109	Num23:4.10		
+Num23:4	Num23:4.t6	word	“I	H6186	Num23:4.16		
+Num23:4	Num23:4.t7	word	have	H6186	Num23:4.16		
+Num23:4	Num23:4.t8	word	set	H6186	Num23:4.16		
+Num23:4	Num23:4.t9	word	up	H6186	Num23:4.16		
+Num23:4	Num23:4.t10	word	seven	H7651	Num23:4.13		
+Num23:4	Num23:4.t11	word	altars,”	H4196	Num23:4.15		
+Num23:4	Num23:4.t12	word	Balaam	H559	Num23:4.6		
+Num23:4	Num23:4.t13	word	said	H559	Num23:4.8		
+Num23:4	Num23:4.t14	word	“and	H4196	Num23:4.20		
+Num23:4	Num23:4.t15	word	on	H4196	Num23:4.22		
+Num23:4	Num23:4.t16	word	each	H4196	Num23:4.23		
+Num23:4	Num23:4.t17	word	altar	H4196	Num23:4.23		
+Num23:4	Num23:4.t18	word	I	H5927	Num23:4.16		
+Num23:4	Num23:4.t19	word	have	H5927	Num23:4.16		
+Num23:4	Num23:4.t20	word	offered	H5927	Num23:4.18		
+Num23:4	Num23:4.t21	word	a	H6499			Num23:4.14
+Num23:4	Num23:4.t22	word	bull	H6499	Num23:4.19		
+Num23:4	Num23:4.t23	word	and	H352	Num23:4.17		
+Num23:4	Num23:4.t24	word	a	H352			Num23:4.14
+Num23:4	Num23:4.t25	word	ram.”	H352	Num23:4.21		
+Num23:5	Num23:5.t1	Paragraph Start					
+Num23:5	Num23:5.t2	word	Then	H3068	Num23:5.1		
+Num23:5	Num23:5.t3	word	the	H3068	None		
+Num23:5	Num23:5.t4	word	LORD	H3068	Num23:5.3		
+Num23:5	Num23:5.t5	word	put	H7760	Num23:5.2		
+Num23:5	Num23:5.t6	word	a	H1697	None		
+Num23:5	Num23:5.t7	word	message	H1697	Num23:5.4		
+Num23:5	Num23:5.t8	word	in	H1109	Num23:5.5		
+Num23:5	Num23:5.t9	word	Balaam’s	H1109	Num23:5.7		
+Num23:5	Num23:5.t10	word	mouth,	H6310	Num23:5.6		
+Num23:5	Num23:5.t11	word	saying,	H559	Num23:5.9		
+Num23:5	Num23:5.t12	word	“Return	H7725	Num23:5.10		
+Num23:5	Num23:5.t13	word	to	H413	Num23:5.11		
+Num23:5	Num23:5.t14	word	Balak	H1111	Num23:5.13		
+Num23:5	Num23:5.t15	word	and	H3541	Num23:5.14		
+Num23:5	Num23:5.t16	word	give	H1696	Num23:5.16		
+Num23:5	Num23:5.t17	word	him	H1696	Num23:5.16		
+Num23:5	Num23:5.t18	word	this	H1696	Num23:5.16		
+Num23:5	Num23:5.t19	word	message.”	H1696	Num23:5.16		
+Num23:6	Num23:6.t1	Paragraph Start					
+Num23:6	Num23:6.t2	word	So	H7725	Num23:6.1		
+Num23:6	Num23:6.t3	word	he	H7725	Num23:6.2		
+Num23:6	Num23:6.t4	word	returned	H7725	Num23:6.2		
+Num23:6	Num23:6.t5	word	to	H413	Num23:6.3		
+Num23:6	Num23:6.t6	word	Balak,	H413	Num23:6.3		
+Num23:6	Num23:6.t7	word	who	H1931	Num23:6.12		
+Num23:6	Num23:6.t8	word	was	H5324	Num23:6.7		
+Num23:6	Num23:6.t9	word	standing	H5324	Num23:6.7		
+Num23:6	Num23:6.t10	word	there	H2009	Num23:6.6		
+Num23:6	Num23:6.t11	word	beside	H5921	Num23:6.8		
+Num23:6	Num23:6.t12	word	his	H5930	Num23:6.11		
+Num23:6	Num23:6.t13	word	burnt	H5930	Num23:6.10		
+Num23:6	Num23:6.t14	word	offering,	H5930	Num23:6.10		
+Num23:6	Num23:6.t15	word	with	H3605	Num23:6.14		
+Num23:6	Num23:6.t16	word	all	H3605	Num23:6.14		
+Num23:6	Num23:6.t17	word	the	H8269	None		
+Num23:6	Num23:6.t18	word	princes	H8269	Num23:6.16		
+Num23:6	Num23:6.t19	word	of	H4124	Num23:6.17		
+Num23:6	Num23:6.t20	word	Moab.	H4124	Num23:6.17		
+Num23:7	Num23:7.t1	Paragraph Start					
+Num23:7	Num23:7.t2	word	And	H5375	Num23:7.1		
+Num23:7	Num23:7.t3	word	Balaam	H5375	Num23:7.2		
+Num23:7	Num23:7.t4	word	lifted	H5375	Num23:7.2		
+Num23:7	Num23:7.t5	word	up	H5375	Num23:7.2		
+Num23:7	Num23:7.t6	word	an	H4912	None		
+Num23:7	Num23:7.t7	word	oracle,	H4912	Num23:7.3		
+Num23:7	Num23:7.t8	word	saying:	H559	Num23:7.6		
+Num23:7	Num23:7.t9	Paragraph Start					
+Num23:7	Num23:7.t10	word	“Balak	H1111	Num23:7.12		
+Num23:7	Num23:7.t11	word	brought	H5148	Num23:7.10		
+Num23:7	Num23:7.t12	word	me	H5148	Num23:7.11		
+Num23:7	Num23:7.t13	word	from	H4480	Num23:7.7		
+Num23:7	Num23:7.t14	word	Aram,	H758	Num23:7.9		
+Num23:7	Num23:7.t15	Paragraph Start					
+Num23:7	Num23:7.t16	word	the	H4428	None		
+Num23:7	Num23:7.t17	word	king	H4428	Num23:7.13		
+Num23:7	Num23:7.t18	word	of	H4124	Num23:7.15		
+Num23:7	Num23:7.t19	word	Moab	H4124	Num23:7.15		
+Num23:7	Num23:7.t20	word	from	H2042	Num23:7.16		
+Num23:7	Num23:7.t21	word	the	H2042	None		
+Num23:7	Num23:7.t22	word	mountains	H2042	Num23:7.17		
+Num23:7	Num23:7.t23	word	of	H6924	Num23:7.19		
+Num23:7	Num23:7.t24	word	the	H6924	None		
+Num23:7	Num23:7.t25	word	east.	H6924	Num23:7.19		
+Num23:7	Num23:7.t26	Paragraph Start					
+Num23:7	Num23:7.t27	word	‘Come,’	H1980	Num23:7.20		
+Num23:7	Num23:7.t28	word	he	H1980	Num23:7.20		
+Num23:7	Num23:7.t29	word	said,	H1980	Num23:7.20		
+Num23:7	Num23:7.t30	word	‘put	H779	Num23:7.22		
+Num23:7	Num23:7.t31	word	a	H779	None		
+Num23:7	Num23:7.t32	word	curse	H779	Num23:7.22		
+Num23:7	Num23:7.t33	word	on	H3290	Num23:7.27		
+Num23:7	Num23:7.t34	word	Jacob	H3290	Num23:7.27		
+Num23:7	Num23:7.t35	word	for		Num23:7.25		
+Num23:7	Num23:7.t36	word	me;		Num23:7.26		
+Num23:7	Num23:7.t37	Paragraph Start					
+Num23:7	Num23:7.t38	word	come	H1980	Num23:7.29		
+Num23:7	Num23:7.t39	word	[and]	H2194	None		
+Num23:7	Num23:7.t40	word	denounce	H2194	Num23:7.31		
+Num23:7	Num23:7.t41	word	Israel!’	H3478	Num23:7.33		
+Num23:8	Num23:8.t1	Paragraph Start					
+Num23:8	Num23:8.t2	word	How	H4100	Num23:8.1		
+Num23:8	Num23:8.t3	word	can	H6895	Num23:8.4		
+Num23:8	Num23:8.t4	word	I	H6895	Num23:8.4		
+Num23:8	Num23:8.t5	word	curse	H6895	Num23:8.4		
+Num23:8	Num23:8.t6	word	[those	H6895	None		
+Num23:8	Num23:8.t7	word	whom]	H6895	None		
+Num23:8	Num23:8.t8	word	God	H410	Num23:8.6		
+Num23:8	Num23:8.t9	word	has	H3808	Num23:8.3		
+Num23:8	Num23:8.t10	word	not	H3808	Num23:8.3		
+Num23:8	Num23:8.t11	word	cursed?	H6895	Num23:8.2		
+Num23:8	Num23:8.t12	Paragraph Start					
+Num23:8	Num23:8.t13	word	How	H4100	Num23:8.8		
+Num23:8	Num23:8.t14	word	can	H2194	Num23:8.9		
+Num23:8	Num23:8.t15	word	I	H2194	Num23:8.9		
+Num23:8	Num23:8.t16	word	denounce	H2194	Num23:8.9		
+Num23:8	Num23:8.t17	word	[those	H2194	None		
+Num23:8	Num23:8.t18	word	whom]	H2194	None		
+Num23:8	Num23:8.t19	word	the	H3068	None		
+Num23:8	Num23:8.t20	word	LORD	H3068	Num23:8.12		
+Num23:8	Num23:8.t21	word	has	H3808	Num23:8.10		
+Num23:8	Num23:8.t22	word	not	H3808	Num23:8.10		
+Num23:8	Num23:8.t23	word	denounced?	H2194	Num23:8.11		
+Num23:9	Num23:9.t1	Paragraph Start					
+Num23:9	Num23:9.t2	word	For	H3588	Num23:9.1		
+Num23:9	Num23:9.t3	word	I	H7200	Num23:9.6		
+Num23:9	Num23:9.t4	word	see	H7200	Num23:9.6		
+Num23:9	Num23:9.t5	word	them	H7200	Num23:9.6		
+Num23:9	Num23:9.t6	word	from	H7218	Num23:9.3		
+Num23:9	Num23:9.t7	word	atop	H7218	Num23:9.4		
+Num23:9	Num23:9.t8	word	the	H6697	None		
+Num23:9	Num23:9.t9	word	rocky	H6697	Num23:9.5		
+Num23:9	Num23:9.t10	word	cliffs,	H6697	Num23:9.5		
+Num23:9	Num23:9.t11	Paragraph Start					
+Num23:9	Num23:9.t12	word	and	H7789	Num23:9.11		
+Num23:9	Num23:9.t13	word	I	H7789	Num23:9.11		
+Num23:9	Num23:9.t14	word	watch	H7789	Num23:9.11		
+Num23:9	Num23:9.t15	word	them	H7789	Num23:9.11		
+Num23:9	Num23:9.t16	word	from	H1389	Num23:9.9		
+Num23:9	Num23:9.t17	word	the	H1389	None		
+Num23:9	Num23:9.t18	word	hills.	H1389	Num23:9.10		
+Num23:9	Num23:9.t19	Paragraph Start					
+Num23:9	Num23:9.t20	word	Behold,	H2005	Num23:9.13		
+Num23:9	Num23:9.t21	word	a	H5971	None		
+Num23:9	Num23:9.t22	word	people	H5971	Num23:9.15		
+Num23:9	Num23:9.t23	word	dwelling	H7931	Num23:9.18		
+Num23:9	Num23:9.t24	word	apart,	H910	Num23:9.17		
+Num23:9	Num23:9.t25	Paragraph Start					
+Num23:9	Num23:9.t26	word	not	H3808	Num23:9.22		
+Num23:9	Num23:9.t27	word	reckoning	H2803	Num23:9.23		
+Num23:9	Num23:9.t28	word	themselves	H2803	Num23:9.23		
+Num23:9	Num23:9.t29	word	among	H1471	Num23:9.20		
+Num23:9	Num23:9.t30	word	the	H1471	None		
+Num23:9	Num23:9.t31	word	nations.	H1471	Num23:9.21		
+Num23:10	Num23:10.t1	Paragraph Start					
+Num23:10	Num23:10.t2	word	Who	H4310	Num23:10.1		
+Num23:10	Num23:10.t3	word	can	H4487	Num23:10.2		
+Num23:10	Num23:10.t4	word	count	H4487	Num23:10.2		
+Num23:10	Num23:10.t5	word	the	H6083	None		
+Num23:10	Num23:10.t6	word	dust	H6083	Num23:10.3		
+Num23:10	Num23:10.t7	word	of	H3290	Num23:10.4		
+Num23:10	Num23:10.t8	word	Jacob	H3290	Num23:10.4		
+Num23:10	Num23:10.t9	Paragraph Start					
+Num23:10	Num23:10.t10	word	or	H4557	Num23:10.5		
+Num23:10	Num23:10.t11	word	number	H4557	Num23:10.6		
+Num23:10	Num23:10.t12	word	[even]	H7255	None		
+Num23:10	Num23:10.t13	word	a	H7255	None		
+Num23:10	Num23:10.t14	word	fourth	H7255	Num23:10.9		
+Num23:10	Num23:10.t15	word	of	H3478	Num23:10.10		
+Num23:10	Num23:10.t16	word	Israel?	H3478	Num23:10.10		
+Num23:10	Num23:10.t17	Paragraph Start					
+Num23:10	Num23:10.t18	word	Let	H5315	Num23:10.12		
+Num23:10	Num23:10.t19	word	me	H5315	Num23:10.12		
+Num23:10	Num23:10.t20	word	die	H4191	Num23:10.11		
+Num23:10	Num23:10.t21	word	the	H4194	None		
+Num23:10	Num23:10.t22	word	death	H4194	Num23:10.14		
+Num23:10	Num23:10.t23	word	of	H3477	Num23:10.15		
+Num23:10	Num23:10.t24	word	the	H3477	None		
+Num23:10	Num23:10.t25	word	righteous;	H3477	Num23:10.15		
+Num23:10	Num23:10.t26	Paragraph Start					
+Num23:10	Num23:10.t27	word	let	H319	Num23:10.18		
+Num23:10	Num23:10.t28	word	my	H319	Num23:10.19		
+Num23:10	Num23:10.t29	word	end	H319	Num23:10.18		
+Num23:10	Num23:10.t30	word	be	H1961	Num23:10.17		
+Num23:10	Num23:10.t31	word	like	H3644	Num23:10.20		
+Num23:10	Num23:10.t32	word	theirs!”	H3644	Num23:10.20		
+Num23:11	Num23:11.t1	Paragraph Start					
+Num23:11	Num23:11.t2	word	Then	H1111	Num23:11.1		
+Num23:11	Num23:11.t3	word	Balak	H1111	Num23:11.3		
+Num23:11	Num23:11.t4	word	said	H559	Num23:11.2		
+Num23:11	Num23:11.t5	word	to	H413	Num23:11.4		
+Num23:11	Num23:11.t6	word	Balaam,	H1109	Num23:11.6		
+Num23:11	Num23:11.t7	word	“What	H4100	Num23:11.7		
+Num23:11	Num23:11.t8	word	have	H6213	Num23:11.8		
+Num23:11	Num23:11.t9	word	you	H6213	Num23:11.8		
+Num23:11	Num23:11.t10	word	done	H6213	Num23:11.8		
+Num23:11	Num23:11.t11	word	to		Num23:11.8		
+Num23:11	Num23:11.t12	word	me?		Num23:11.8		
+Num23:11	Num23:11.t13	word	I	H3947	Num23:11.15		
+Num23:11	Num23:11.t14	word	brought	H3947	Num23:11.15		
+Num23:11	Num23:11.t15	word	you	H3947	Num23:11.15		
+Num23:11	Num23:11.t16	word	[here]	H3947	None		
+Num23:11	Num23:11.t17	word	to	H6895	Num23:11.9		
+Num23:11	Num23:11.t18	word	curse	H6895	Num23:11.12		
+Num23:11	Num23:11.t19	word	my	H341	Num23:11.14		
+Num23:11	Num23:11.t20	word	enemies,	H341	Num23:11.13		
+Num23:11	Num23:11.t21	word	and	H2009	Num23:11.17		
+Num23:11	Num23:11.t22	word	behold,	H2009	Num23:11.18		
+Num23:11	Num23:11.t23	word	you	H1288	Num23:11.16		
+Num23:11	Num23:11.t24	word	have	H1288	Num23:11.19		
+Num23:11	Num23:11.t25	word	only	H1288	Num23:11.19		
+Num23:11	Num23:11.t26	word	blessed	H1288	Num23:11.19		
+Num23:11	Num23:11.t27	word	them	H1288	Num23:11.19		
+Num23:12	Num23:12.t1	Paragraph Start					
+Num23:12	Num23:12.t2	word	But	H6030	Num23:12.1		
+Num23:12	Num23:12.t3	word	[Balaam]	H6030	None		
+Num23:12	Num23:12.t4	word	replied,	H6030	Num23:12.2		
+Num23:12	Num23:12.t5	word	“Should	H3808	Num23:12.6		
+Num23:12	Num23:12.t6	word	I	H3808	Num23:12.6		
+Num23:12	Num23:12.t7	word	not	H3808	Num23:12.6		
+Num23:12	Num23:12.t8	word	speak	H1696	Num23:12.18		
+Num23:12	Num23:12.t9	word	exactly	H834	Num23:12.8		
+Num23:12	Num23:12.t10	word	what	H834	Num23:12.8		
+Num23:12	Num23:12.t11	word	the	H3068	None		
+Num23:12	Num23:12.t12	word	LORD	H3068	Num23:12.10		
+Num23:12	Num23:12.t13	word	puts	H7760	Num23:12.9		
+Num23:12	Num23:12.t14	word	in	H6310	Num23:12.11		
+Num23:12	Num23:12.t15	word	my	H6310	Num23:12.13		
+Num23:12	Num23:12.t16	word	mouth	H6310	Num23:12.12		
+Num23:13	Num23:13.t1	Heading	Balaam’s Second Oracle				
+Num23:13	Num23:13.t2	Paragraph Start					
+Num23:13	Num23:13.t3	word	Then	H1111	Num23:13.1		
+Num23:13	Num23:13.t4	word	Balak	H1111	Num23:13.5		
+Num23:13	Num23:13.t5	word	said	H559	Num23:13.2		
+Num23:13	Num23:13.t6	word	to	H413	Num23:13.3		
+Num23:13	Num23:13.t7	word	him,	H413	Num23:13.3		
+Num23:13	Num23:13.t8	word	“Please	H1980	Num23:13.6		
+Num23:13	Num23:13.t9	word	come	H1980	Num23:13.6		
+Num23:13	Num23:13.t10	word	with	H854	Num23:13.11		
+Num23:13	Num23:13.t11	word	me	H854	Num23:13.10		
+Num23:13	Num23:13.t12	word	to	H413	Num23:13.3		
+Num23:13	Num23:13.t13	word	another	H312	Num23:13.14		
+Num23:13	Num23:13.t14	word	place	H4725	Num23:13.13		
+Num23:13	Num23:13.t15	word	where	H834	Num23:13.15		
+Num23:13	Num23:13.t16	word	you	H7200	Num23:13.16		
+Num23:13	Num23:13.t17	word	can	H7200	Num23:13.16		
+Num23:13	Num23:13.t18	word	see	H7200	Num23:13.16		
+Num23:13	Num23:13.t19	word	them.	H7200	Num23:13.16		
+Num23:13	Num23:13.t20	word	You	H657	Num23:13.16		
+Num23:13	Num23:13.t21	word	will	H657	Num23:13.16		
+Num23:13	Num23:13.t22	word	only	H657	Num23:13.20		
+Num23:13	Num23:13.t23	word	see	H7200	Num23:13.23		
+Num23:13	Num23:13.t24	word	the	H7097	None		
+Num23:13	Num23:13.t25	word	outskirts	H7097	Num23:13.21		
+Num23:13	Num23:13.t26	word	of	H7097	Num23:13.21		
+Num23:13	Num23:13.t27	word	their	H7097	Num23:13.21		
+Num23:13	Num23:13.t28	word	camp—	H7097	Num23:13.21		
+Num23:13	Num23:13.t29	word	not	H3808	Num23:13.27		
+Num23:13	Num23:13.t30	word	all	H3605	Num23:13.25		
+Num23:13	Num23:13.t31	word	of	H3605	Num23:13.25		
+Num23:13	Num23:13.t32	word	them.	H3605	Num23:13.25		
+Num23:13	Num23:13.t33	word	And	H8033	Num23:13.19		
+Num23:13	Num23:13.t34	word	from	H8033	Num23:13.19		
+Num23:13	Num23:13.t35	word	there,	H8033	Num23:13.36		
+Num23:13	Num23:13.t36	word	curse	H6895	Num23:13.30		
+Num23:13	Num23:13.t37	word	them	H6895	Num23:13.30		
+Num23:13	Num23:13.t38	word	for		Num23:13.35		
+Num23:13	Num23:13.t39	word	me.”		Num23:13.34		
+Num23:14	Num23:14.t1	Paragraph Start					
+Num23:14	Num23:14.t2	word	So	H3947	Num23:14.1		
+Num23:14	Num23:14.t3	word	Balak	H3947	Num23:14.2		
+Num23:14	Num23:14.t4	word	took	H3947	Num23:14.2		
+Num23:14	Num23:14.t5	word	him	H3947	Num23:14.3		
+Num23:14	Num23:14.t6	word	to	H7704	Num23:14.4		
+Num23:14	Num23:14.t7	word	the	H7704			Num23:14.9
+Num23:14	Num23:14.t8	word	field	H7704	Num23:14.4		
+Num23:14	Num23:14.t9	word	of	H6839	Num23:14.5		
+Num23:14	Num23:14.t10	word	Zophim,	H6839	Num23:14.5		
+Num23:14	Num23:14.t11	word	to	H413	Num23:14.6		
+Num23:14	Num23:14.t12	word	the	H413			Num23:14.9
+Num23:14	Num23:14.t13	word	top	H7218	Num23:14.8		
+Num23:14	Num23:14.t14	word	of	H6449	Num23:14.10		
+Num23:14	Num23:14.t15	word	Pisgah,	H6449	Num23:14.10		
+Num23:14	Num23:14.t16	word	where	H1129	Num23:14.12		
+Num23:14	Num23:14.t17	word	he	H1129	Num23:14.12		
+Num23:14	Num23:14.t18	word	built	H1129	Num23:14.12		
+Num23:14	Num23:14.t19	word	seven	H7651	Num23:14.13		
+Num23:14	Num23:14.t20	word	altars	H4196	Num23:14.14		
+Num23:14	Num23:14.t21	word	and	H5927	Num23:14.15		
+Num23:14	Num23:14.t22	word	offered	H5927	Num23:14.16		
+Num23:14	Num23:14.t23	word	a	H6499			Num23:14.9
+Num23:14	Num23:14.t24	word	bull	H6499	Num23:14.17		
+Num23:14	Num23:14.t25	word	and	H352	Num23:14.18		
+Num23:14	Num23:14.t26	word	a	H352			Num23:14.9
+Num23:14	Num23:14.t27	word	ram	H352	Num23:14.19		
+Num23:14	Num23:14.t28	word	on	H4196	Num23:14.20		
+Num23:14	Num23:14.t29	word	each	H4196	Num23:14.21		
+Num23:14	Num23:14.t30	word	altar.	H4196	Num23:14.21		
+Num23:15	Num23:15.t1	Paragraph Start					
+Num23:15	Num23:15.t2	word	Balaam	H559	Num23:15.2		
+Num23:15	Num23:15.t3	word	said	H559	Num23:15.2		
+Num23:15	Num23:15.t4	word	to	H413	Num23:15.3		
+Num23:15	Num23:15.t5	word	Balak,	H1111	Num23:15.5		
+Num23:15	Num23:15.t6	word	“Stay	H3320	Num23:15.6		
+Num23:15	Num23:15.t7	word	here	H3541	Num23:15.7		
+Num23:15	Num23:15.t8	word	beside	H5921	Num23:15.8		
+Num23:15	Num23:15.t9	word	your	H5930	Num23:15.11		
+Num23:15	Num23:15.t10	word	burnt	H5930	Num23:15.10		
+Num23:15	Num23:15.t11	word	offering	H5930	Num23:15.10		
+Num23:15	Num23:15.t12	word	while	H595	Num23:15.13		
+Num23:15	Num23:15.t13	word	I	H595	Num23:15.13		
+Num23:15	Num23:15.t14	word	meet	H7136	Num23:15.14		
+Num23:15	Num23:15.t15	word	[the	H7136	None		
+Num23:15	Num23:15.t16	word	LORD]	H7136	None		
+Num23:15	Num23:15.t17	word	over	H3541	Num23:15.15		
+Num23:15	Num23:15.t18	word	there.”	H3541	Num23:15.15		
+Num23:16	Num23:16.t1	Paragraph Start					
+Num23:16	Num23:16.t2	word	And	H3068	Num23:16.1		
+Num23:16	Num23:16.t3	word	the	H3068	None		
+Num23:16	Num23:16.t4	word	LORD	H3068	Num23:16.3		
+Num23:16	Num23:16.t5	word	met	H7136	Num23:16.2		
+Num23:16	Num23:16.t6	word	with	H413	Num23:16.4		
+Num23:16	Num23:16.t7	word	Balaam	H1109	Num23:16.6		
+Num23:16	Num23:16.t8	word	and	H7760	Num23:16.7		
+Num23:16	Num23:16.t9	word	put	H7760	Num23:16.8		
+Num23:16	Num23:16.t10	word	a	H1697	None		
+Num23:16	Num23:16.t11	word	message	H1697	Num23:16.9		
+Num23:16	Num23:16.t12	word	in	H6310	Num23:16.10		
+Num23:16	Num23:16.t13	word	his	H6310	Num23:16.12		
+Num23:16	Num23:16.t14	word	mouth,	H6310	Num23:16.11		
+Num23:16	Num23:16.t15	word	saying,	H559	Num23:16.14		
+Num23:16	Num23:16.t16	word	“Return	H7725	Num23:16.15		
+Num23:16	Num23:16.t17	word	to	H413	Num23:16.16		
+Num23:16	Num23:16.t18	word	Balak	H1111	Num23:16.18		
+Num23:16	Num23:16.t19	word	and	H1696	Num23:16.19		
+Num23:16	Num23:16.t20	word	speak	H1696	Num23:16.21		
+Num23:16	Num23:16.t21	word	what	H3541	Num23:16.20		
+Num23:16	Num23:16.t22	word	I	H3541	Num23:16.20		
+Num23:16	Num23:16.t23	word	tell	H3541	Num23:16.20		
+Num23:16	Num23:16.t24	word	you.”	H3541	Num23:16.20		
+Num23:17	Num23:17.t1	Paragraph Start					
+Num23:17	Num23:17.t2	word	So	H935	Num23:17.1		
+Num23:17	Num23:17.t3	word	he	H935	Num23:17.2		
+Num23:17	Num23:17.t4	word	returned	H935	Num23:17.2		
+Num23:17	Num23:17.t5	word	to	H413	Num23:17.3		
+Num23:17	Num23:17.t6	word	Balak,	H413	Num23:17.3		
+Num23:17	Num23:17.t7	word	who	H5324	Num23:17.8		
+Num23:17	Num23:17.t8	word	was	H5324	Num23:17.8		
+Num23:17	Num23:17.t9	word	standing	H5324	Num23:17.8		
+Num23:17	Num23:17.t10	word	there	H2009	Num23:17.6		
+Num23:17	Num23:17.t11	word	by	H5921	Num23:17.9		
+Num23:17	Num23:17.t12	word	his	H5930	Num23:17.12		
+Num23:17	Num23:17.t13	word	burnt	H5930	Num23:17.11		
+Num23:17	Num23:17.t14	word	offering	H5930	Num23:17.11		
+Num23:17	Num23:17.t15	word	with	H854	Num23:17.16		
+Num23:17	Num23:17.t16	word	the	H8269	None		
+Num23:17	Num23:17.t17	word	princes	H8269	Num23:17.14		
+Num23:17	Num23:17.t18	word	of	H4124	Num23:17.15		
+Num23:17	Num23:17.t19	word	Moab.	H4124	Num23:17.15		
+Num23:17	Num23:17.t20	Paragraph Start					
+Num23:17	Num23:17.t21	word	“What	H4100	Num23:17.23		
+Num23:17	Num23:17.t22	word	did	H3068	Num23:17.26		
+Num23:17	Num23:17.t23	word	the	H3068	None		
+Num23:17	Num23:17.t24	word	LORD	H3068	Num23:17.26		
+Num23:17	Num23:17.t25	word	say?”	H1696	Num23:17.25		
+Num23:17	Num23:17.t26	word	Balak	H1111	Num23:17.22		
+Num23:17	Num23:17.t27	word	asked	H559	Num23:17.19		
+Num23:18	Num23:18.t1	Paragraph Start					
+Num23:18	Num23:18.t2	word	Then	H5375	Num23:18.1		
+Num23:18	Num23:18.t3	word	Balaam	H5375	Num23:18.2		
+Num23:18	Num23:18.t4	word	lifted	H5375	Num23:18.2		
+Num23:18	Num23:18.t5	word	up	H5375	Num23:18.2		
+Num23:18	Num23:18.t6	word	an	H4912	None		
+Num23:18	Num23:18.t7	word	oracle,	H4912	Num23:18.3		
+Num23:18	Num23:18.t8	word	saying:	H559	Num23:18.6		
+Num23:18	Num23:18.t9	Paragraph Start					
+Num23:18	Num23:18.t10	word	“Arise,	H6965	Num23:18.7		
+Num23:18	Num23:18.t11	word	O	H1111	Num23:18.8		
+Num23:18	Num23:18.t12	word	Balak,	H1111	Num23:18.8		
+Num23:18	Num23:18.t13	word	and	H8085	Num23:18.9		
+Num23:18	Num23:18.t14	word	listen;	H8085	Num23:18.10		
+Num23:18	Num23:18.t15	Paragraph Start					
+Num23:18	Num23:18.t16	word	give	H238	Num23:18.11		
+Num23:18	Num23:18.t17	word	ear	H5704	Num23:18.13		
+Num23:18	Num23:18.t18	word	to	H5704	Num23:18.13		
+Num23:18	Num23:18.t19	word	me,	H5704	Num23:18.14		
+Num23:18	Num23:18.t20	word	O	H1121	Num23:18.15		
+Num23:18	Num23:18.t21	word	son	H1121	Num23:18.15		
+Num23:18	Num23:18.t22	word	of	H6834	Num23:18.17		
+Num23:18	Num23:18.t23	word	Zippor.	H6834	Num23:18.17		
+Num23:19	Num23:19.t1	Paragraph Start					
+Num23:19	Num23:19.t2	word	God	H410	Num23:19.3		
+Num23:19	Num23:19.t3	word	is	H3808	Num23:19.1		
+Num23:19	Num23:19.t4	word	not	H3808	Num23:19.16		
+Num23:19	Num23:19.t5	word	a	H376	None		
+Num23:19	Num23:19.t6	word	man,	H376	Num23:19.2		
+Num23:19	Num23:19.t7	word	that	H3576	Num23:19.5		
+Num23:19	Num23:19.t8	word	He	H3576	Num23:19.5		
+Num23:19	Num23:19.t9	word	should	H3576	Num23:19.5		
+Num23:19	Num23:19.t10	word	lie,	H3576	Num23:19.5		
+Num23:19	Num23:19.t11	Paragraph Start					
+Num23:19	Num23:19.t12	word	or	H1121	Num23:19.7		
+Num23:19	Num23:19.t13	word	a	H1121	None		
+Num23:19	Num23:19.t14	word	son	H1121	Num23:19.7		
+Num23:19	Num23:19.t15	word	of	H120	Num23:19.7		
+Num23:19	Num23:19.t16	word	man,	H120	Num23:19.9		
+Num23:19	Num23:19.t17	word	that	H5162	Num23:19.11		
+Num23:19	Num23:19.t18	word	He	H5162	Num23:19.11		
+Num23:19	Num23:19.t19	word	should	H5162	Num23:19.11		
+Num23:19	Num23:19.t20	word	change	H5162	Num23:19.11		
+Num23:19	Num23:19.t21	word	His	H5162	Num23:19.11		
+Num23:19	Num23:19.t22	word	mind.	H5162	Num23:19.11		
+Num23:19	Num23:19.t23	Paragraph Start					
+Num23:19	Num23:19.t24	word	Does	H1931	Num23:19.13		
+Num23:19	Num23:19.t25	word	He	H1931	Num23:19.13		
+Num23:19	Num23:19.t26	word	speak	H559	Num23:19.14		
+Num23:19	Num23:19.t27	word	and	H3808	Num23:19.10		
+Num23:19	Num23:19.t28	word	not	H3808	Num23:19.16		
+Num23:19	Num23:19.t29	word	act?	H6213	Num23:19.17		
+Num23:19	Num23:19.t30	Paragraph Start					
+Num23:19	Num23:19.t31	word	Does	H1696	Num23:19.19		
+Num23:19	Num23:19.t32	word	He	H1696	Num23:19.19		
+Num23:19	Num23:19.t33	word	promise	H1696	Num23:19.19		
+Num23:19	Num23:19.t34	word	and	H3808	Num23:19.15		
+Num23:19	Num23:19.t35	word	not	H3808	Num23:19.16		
+Num23:19	Num23:19.t36	word	fulfill?	H6965	Num23:19.22		
+Num23:20	Num23:20.t1	Paragraph Start					
+Num23:20	Num23:20.t2	word	I	H2009	Num23:20.1		
+Num23:20	Num23:20.t3	word	have	H2009	Num23:20.1		
+Num23:20	Num23:20.t4	word	indeed	H2009	Num23:20.1		
+Num23:20	Num23:20.t5	word	received	H3947	Num23:20.3		
+Num23:20	Num23:20.t6	word	a	H1288	None		
+Num23:20	Num23:20.t7	word	command	H1288	Num23:20.2		
+Num23:20	Num23:20.t8	word	to	H1288	Num23:20.2		
+Num23:20	Num23:20.t9	word	bless;	H1288	Num23:20.2		
+Num23:20	Num23:20.t10	Paragraph Start					
+Num23:20	Num23:20.t11	word	He	H1288	Num23:20.5		
+Num23:20	Num23:20.t12	word	has	H1288	Num23:20.5		
+Num23:20	Num23:20.t13	word	blessed,	H1288	Num23:20.5		
+Num23:20	Num23:20.t14	word	and	H3808	Num23:20.6		
+Num23:20	Num23:20.t15	word	I	H3808	Num23:20.7		
+Num23:20	Num23:20.t16	word	cannot	H3808	Num23:20.7		
+Num23:20	Num23:20.t17	word	change	H7725	Num23:20.8		
+Num23:20	Num23:20.t18	word	it.	H7725	Num23:20.9		
+Num23:21	Num23:21.t1	Paragraph Start					
+Num23:21	Num23:21.t2	word	He	H5027	Num23:21.3		
+Num23:21	Num23:21.t3	word	considers	H5027	Num23:21.3		
+Num23:21	Num23:21.t4	word	no	H3808	Num23:21.1		
+Num23:21	Num23:21.t5	word	disaster	H205	Num23:21.4		
+Num23:21	Num23:21.t6	word	for	H3290	Num23:21.6		
+Num23:21	Num23:21.t7	word	Jacob;	H3290	Num23:21.6		
+Num23:21	Num23:21.t8	Paragraph Start					
+Num23:21	Num23:21.t9	word	He	H7200	Num23:21.10		
+Num23:21	Num23:21.t10	word	sees	H7200	Num23:21.10		
+Num23:21	Num23:21.t11	word	no	H3808	Num23:21.8		
+Num23:21	Num23:21.t12	word	trouble	H5999	Num23:21.11		
+Num23:21	Num23:21.t13	word	for	H3478	Num23:21.13		
+Num23:21	Num23:21.t14	word	Israel.	H3478	Num23:21.13		
+Num23:21	Num23:21.t15	Paragraph Start					
+Num23:21	Num23:21.t16	word	The	H3068	None		
+Num23:21	Num23:21.t17	word	LORD	H3068	Num23:21.14		
+Num23:21	Num23:21.t18	word	their	H430	Num23:21.15		
+Num23:21	Num23:21.t19	word	God	H430	Num23:21.15		
+Num23:21	Num23:21.t20	word	is	H5973	Num23:21.17		
+Num23:21	Num23:21.t21	word	with	H5973	Num23:21.17		
+Num23:21	Num23:21.t22	word	them,	H5973	Num23:21.17		
+Num23:21	Num23:21.t23	Paragraph Start					
+Num23:21	Num23:21.t24	word	and	H8643	Num23:21.19		
+Num23:21	Num23:21.t25	word	the	H8643	None		
+Num23:21	Num23:21.t26	word	shout	H8643	Num23:21.20		
+Num23:21	Num23:21.t27	word	of	H4428	Num23:21.20		
+Num23:21	Num23:21.t28	word	the	H4428	None		
+Num23:21	Num23:21.t29	word	King	H4428	Num23:21.21		
+Num23:21	Num23:21.t30	word	is		Num23:21.21		
+Num23:21	Num23:21.t31	word	among		Num23:21.21		
+Num23:21	Num23:21.t32	word	them.		Num23:21.21		
+Num23:22	Num23:22.t1	Paragraph Start					
+Num23:22	Num23:22.t2	word	God	H410	Num23:22.1		
+Num23:22	Num23:22.t3	word	brought	H3318	Num23:22.2		
+Num23:22	Num23:22.t4	word	them	H3318	Num23:22.3		
+Num23:22	Num23:22.t5	word	out	H3318	Num23:22.2		
+Num23:22	Num23:22.t6	word	of	H4714	Num23:22.4		
+Num23:22	Num23:22.t7	word	Egypt	H4714	Num23:22.5		
+Num23:22	Num23:22.t8	Paragraph Start					
+Num23:22	Num23:22.t9	word	with	H8443	Num23:22.6		
+Num23:22	Num23:22.t10	word	strength	H8443	Num23:22.7		
+Num23:22	Num23:22.t11	word	like	H7214	Num23:22.8		
+Num23:22	Num23:22.t12	word	a	H7214	None		
+Num23:22	Num23:22.t13	word	wild	H7214	Num23:22.8		
+Num23:22	Num23:22.t14	word	ox	H7214	Num23:22.8		
+Num23:23	Num23:23.t1	Paragraph Start					
+Num23:23	Num23:23.t2	word	For	H3588	Num23:23.1		
+Num23:23	Num23:23.t3	word	there	H3808	Num23:23.2		
+Num23:23	Num23:23.t4	word	is	H3808	Num23:23.2		
+Num23:23	Num23:23.t5	word	no	H3808	Num23:23.2		
+Num23:23	Num23:23.t6	word	spell	H5173	Num23:23.4		
+Num23:23	Num23:23.t7	word	against	H3290	Num23:23.5		
+Num23:23	Num23:23.t8	word	Jacob	H3290	Num23:23.6		
+Num23:23	Num23:23.t9	Paragraph Start					
+Num23:23	Num23:23.t10	word	and	H3808	Num23:23.7		
+Num23:23	Num23:23.t11	word	no	H3808	Num23:23.8		
+Num23:23	Num23:23.t12	word	divination	H7081	Num23:23.10		
+Num23:23	Num23:23.t13	word	against	H3478	Num23:23.11		
+Num23:23	Num23:23.t14	word	Israel.	H3478	Num23:23.12		
+Num23:23	Num23:23.t15	Paragraph Start					
+Num23:23	Num23:23.t16	word	It	H6256	Num23:23.14		
+Num23:23	Num23:23.t17	word	will	H6256	Num23:23.14		
+Num23:23	Num23:23.t18	word	now	H6256	Num23:23.14		
+Num23:23	Num23:23.t19	word	be	H559	Num23:23.15		
+Num23:23	Num23:23.t20	word	said	H559	Num23:23.15		
+Num23:23	Num23:23.t21	word	of	H3290	Num23:23.16		
+Num23:23	Num23:23.t22	word	Jacob	H3290	Num23:23.17		
+Num23:23	Num23:23.t23	word	and	H3478	Num23:23.18		
+Num23:23	Num23:23.t24	word	Israel,	H3478	Num23:23.20		
+Num23:23	Num23:23.t25	Paragraph Start					
+Num23:23	Num23:23.t26	word	‘What	H4100	Num23:23.21		
+Num23:23	Num23:23.t27	word	great	H410	Num23:23.24		
+Num23:23	Num23:23.t28	word	things	H410	Num23:23.24		
+Num23:23	Num23:23.t29	word	God	H410	Num23:23.24		
+Num23:23	Num23:23.t30	word	has	H6466	Num23:23.23		
+Num23:23	Num23:23.t31	word	done!’	H6466	Num23:23.23		
+Num23:24	Num23:24.t1	Paragraph Start					
+Num23:24	Num23:24.t2	word	Behold,	H2005	Num23:24.1		
+Num23:24	Num23:24.t3	word	the	H5971	None		
+Num23:24	Num23:24.t4	word	people	H5971	Num23:24.3		
+Num23:24	Num23:24.t5	word	rise	H6965	Num23:24.6		
+Num23:24	Num23:24.t6	word	like	H3833	Num23:24.4		
+Num23:24	Num23:24.t7	word	a	H3833	None		
+Num23:24	Num23:24.t8	word	lioness;	H3833	Num23:24.5		
+Num23:24	Num23:24.t9	Paragraph Start					
+Num23:24	Num23:24.t10	word	they	H5375	Num23:24.10		
+Num23:24	Num23:24.t11	word	rouse	H5375	Num23:24.10		
+Num23:24	Num23:24.t12	word	themselves	H5375	Num23:24.10		
+Num23:24	Num23:24.t13	word	like	H738	Num23:24.8		
+Num23:24	Num23:24.t14	word	a	H738	None		
+Num23:24	Num23:24.t15	word	lion,	H738	Num23:24.9		
+Num23:24	Num23:24.t16	Paragraph Start					
+Num23:24	Num23:24.t17	word	not	H3808	Num23:24.11		
+Num23:24	Num23:24.t18	word	resting	H7901	Num23:24.12		
+Num23:24	Num23:24.t19	word	until	H5704	Num23:24.13		
+Num23:24	Num23:24.t20	word	they	H398	Num23:24.15		
+Num23:24	Num23:24.t21	word	devour	H398	Num23:24.15		
+Num23:24	Num23:24.t22	word	their	H2964	Num23:24.16		
+Num23:24	Num23:24.t23	word	prey	H2964	Num23:24.16		
+Num23:24	Num23:24.t24	Paragraph Start					
+Num23:24	Num23:24.t25	word	and	H8354	Num23:24.21		
+Num23:24	Num23:24.t26	word	drink	H8354	Num23:24.21		
+Num23:24	Num23:24.t27	word	the	H1818	None		
+Num23:24	Num23:24.t28	word	blood	H1818	Num23:24.18		
+Num23:24	Num23:24.t29	word	of	H2491	Num23:24.20		
+Num23:24	Num23:24.t30	word	the	H2491	None		
+Num23:24	Num23:24.t31	word	slain.”	H2491	Num23:24.20		
+Num23:25	Num23:25.t1	Paragraph Start					
+Num23:25	Num23:25.t2	word	Now	H1111	Num23:25.1		
+Num23:25	Num23:25.t3	word	Balak	H1111	Num23:25.3		
+Num23:25	Num23:25.t4	word	said	H559	Num23:25.2		
+Num23:25	Num23:25.t5	word	to	H413	Num23:25.4		
+Num23:25	Num23:25.t6	word	Balaam,	H1109	Num23:25.6		
+Num23:25	Num23:25.t7	word	“Then	H1571	Num23:25.7		
+Num23:25	Num23:25.t8	word	neither	H3808	Num23:25.7		
+Num23:25	Num23:25.t9	word	curse	H6895	Num23:25.9		
+Num23:25	Num23:25.t10	word	them	H6895	Num23:25.9		
+Num23:25	Num23:25.t11	word	at	H6895	Num23:25.9		
+Num23:25	Num23:25.t12	word	all	H6895	Num23:25.9		
+Num23:25	Num23:25.t13	word	nor	H3808	Num23:25.13		
+Num23:25	Num23:25.t14	word	bless	H1288	Num23:25.15		
+Num23:25	Num23:25.t15	word	them	H1288	Num23:25.15		
+Num23:25	Num23:25.t16	word	at	H1288	Num23:25.15		
+Num23:25	Num23:25.t17	word	all!”	H1288	Num23:25.15		
+Num23:26	Num23:26.t1	Paragraph Start					
+Num23:26	Num23:26.t2	word	But	H1109	Num23:26.1		
+Num23:26	Num23:26.t3	word	Balaam	H1109	Num23:26.3		
+Num23:26	Num23:26.t4	word	replied	H6030	Num23:26.2		
+Num23:26	Num23:26.t5	word	“Did	H3808	Num23:26.11		
+Num23:26	Num23:26.t6	word	I	H3808	Num23:26.23		
+Num23:26	Num23:26.t7	word	not	H3808	Num23:26.10		
+Num23:26	Num23:26.t8	word	tell	H1696	Num23:26.19		
+Num23:26	Num23:26.t9	word	you	H1696	Num23:26.19		
+Num23:26	Num23:26.t10	word	that	H1696	Num23:26.19		
+Num23:26	Num23:26.t11	word	whatever	H3605	Num23:26.16		
+Num23:26	Num23:26.t12	word	the	H3068	None		
+Num23:26	Num23:26.t13	word	LORD	H3068	Num23:26.20		
+Num23:26	Num23:26.t14	word	says,	H1696	Num23:26.11		
+Num23:26	Num23:26.t15	word	I	H6213	Num23:26.23		
+Num23:26	Num23:26.t16	word	must	H6213	Num23:26.23		
+Num23:26	Num23:26.t17	word	do?”	H6213	Num23:26.23		
+Num23:27	Num23:27.t1	Paragraph Start					
+Num23:27	Num23:27.t2	word	“Please	H4994	Num23:27.10		
+Num23:27	Num23:27.t3	word	come,”	H1980	Num23:27.7		
+Num23:27	Num23:27.t4	word	said	H559	Num23:27.2		
+Num23:27	Num23:27.t5	word	Balak	H1111	Num23:27.3		
+Num23:27	Num23:27.t6	word	“I	H3947	Num23:27.11		
+Num23:27	Num23:27.t7	word	will	H3947	Num23:27.11		
+Num23:27	Num23:27.t8	word	take	H3947	Num23:27.11		
+Num23:27	Num23:27.t9	word	you	H413	Num23:27.4		
+Num23:27	Num23:27.t10	word	to	H413	Num23:27.4		
+Num23:27	Num23:27.t11	word	another	H312	Num23:27.16		
+Num23:27	Num23:27.t12	word	place.	H4725	Num23:27.15		
+Num23:27	Num23:27.t13	word	Perhaps	H194	Num23:27.17		
+Num23:27	Num23:27.t14	word	it	H3474	Num23:27.25		
+Num23:27	Num23:27.t15	word	will	H3474	Num23:27.24		
+Num23:27	Num23:27.t16	word	please	H3474	Num23:27.10		
+Num23:27	Num23:27.t17	word	God	H430	Num23:27.22		
+Num23:27	Num23:27.t18	word	that	H6895	Num23:27.24		
+Num23:27	Num23:27.t19	word	you	H6895	Num23:27.24		
+Num23:27	Num23:27.t20	word	curse	H6895	Num23:27.24		
+Num23:27	Num23:27.t21	word	them	H6895	Num23:27.24		
+Num23:27	Num23:27.t22	word	for		Num23:27.17		
+Num23:27	Num23:27.t23	word	me		Num23:27.17		
+Num23:27	Num23:27.t24	word	from	H8033	Num23:27.28		
+Num23:27	Num23:27.t25	word	there.”	H8033	Num23:27.29		
+Num23:28	Num23:28.t1	Paragraph Start					
+Num23:28	Num23:28.t2	word	And	H1111	Num23:28.1		
+Num23:28	Num23:28.t3	word	Balak	H1111	Num23:28.3		
+Num23:28	Num23:28.t4	word	took	H3947	Num23:28.2		
+Num23:28	Num23:28.t5	word	Balaam	H1109	Num23:28.6		
+Num23:28	Num23:28.t6	word	to	H7218	Num23:28.7		
+Num23:28	Num23:28.t7	word	the	H7218			Num23:28.8+Num23:28.10+Num23:28.15
+Num23:28	Num23:28.t8	word	top	H7218	Num23:28.7		
+Num23:28	Num23:28.t9	word	of	H6465	Num23:28.7		
+Num23:28	Num23:28.t10	word	Peor,	H6465	Num23:28.9		
+Num23:28	Num23:28.t11	word	which	H8259	Num23:28.10		
+Num23:28	Num23:28.t12	word	overlooks	H8259	Num23:28.12		
+Num23:28	Num23:28.t13	word	the	H3452	Num23:28.15		
+Num23:28	Num23:28.t14	word	wasteland.	H3452	Num23:28.16		
+Num23:28	Num23:28.t15	Footnotes	Or <i>Jeshimon</i>				
+Num23:29	Num23:29.t1	Paragraph Start					
+Num23:29	Num23:29.t2	word	Then	H1109	Num23:29.1		
+Num23:29	Num23:29.t3	word	Balaam	H1109	Num23:29.3		
+Num23:29	Num23:29.t4	word	said	H559	Num23:29.2		
+Num23:29	Num23:29.t5	word	“Build	H1129	Num23:29.7		
+Num23:29	Num23:29.t6	word	for		Num23:29.7		
+Num23:29	Num23:29.t7	word	me		Num23:29.7		
+Num23:29	Num23:29.t8	word	seven	H7651	Num23:29.13		
+Num23:29	Num23:29.t9	word	altars	H4196	Num23:29.14		
+Num23:29	Num23:29.t10	word	here,	H2088	Num23:29.12		
+Num23:29	Num23:29.t11	word	and	H3559	Num23:29.15		
+Num23:29	Num23:29.t12	word	prepare	H3559	Num23:29.16		
+Num23:29	Num23:29.t13	word	for		Num23:29.15		
+Num23:29	Num23:29.t14	word	me		Num23:29.18		
+Num23:29	Num23:29.t15	word	seven	H7651	Num23:29.13		
+Num23:29	Num23:29.t16	word	bulls	H6499	Num23:29.22		
+Num23:29	Num23:29.t17	word	and	H7651	Num23:29.23		
+Num23:29	Num23:29.t18	word	seven	H7651	Num23:29.13		
+Num23:29	Num23:29.t19	word	rams.”	H352	Num23:29.25		
+Num23:30	Num23:30.t1	Paragraph Start					
+Num23:30	Num23:30.t2	word	So	H1111	Num23:30.1		
+Num23:30	Num23:30.t3	word	Balak	H1111	Num23:30.3		
+Num23:30	Num23:30.t4	word	did	H6213	Num23:30.2		
+Num23:30	Num23:30.t5	word	as	H834	Num23:30.5		
+Num23:30	Num23:30.t6	word	Balaam	H1109	Num23:30.7		
+Num23:30	Num23:30.t7	word	had	H559	Num23:30.6		
+Num23:30	Num23:30.t8	word	instructed,	H559	Num23:30.6		
+Num23:30	Num23:30.t9	word	and	H5927	Num23:30.8		
+Num23:30	Num23:30.t10	word	he	H5927	Num23:30.9		
+Num23:30	Num23:30.t11	word	offered	H5927	Num23:30.9		
+Num23:30	Num23:30.t12	word	a	H6499	None		
+Num23:30	Num23:30.t13	word	bull	H6499	Num23:30.10		
+Num23:30	Num23:30.t14	word	and	H352	Num23:30.8		
+Num23:30	Num23:30.t15	word	a	H352	None		
+Num23:30	Num23:30.t16	word	ram	H352	Num23:30.12		
+Num23:30	Num23:30.t17	word	on	H4196	Num23:30.13		
+Num23:30	Num23:30.t18	word	each	H4196	Num23:30.14		
+Num23:30	Num23:30.t19	word	altar.	H4196	Num23:30.14		

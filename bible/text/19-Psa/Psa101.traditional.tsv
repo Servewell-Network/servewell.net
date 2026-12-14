@@ -1,0 +1,205 @@
+verse	id	kind	text	strongs	morpheme	resolved	candidates
+Psa101:0	Psa101:0.t1	Heading	I Will Set No Worthless Thing before My Eyes				
+Psa101:0	Psa101:0.t2	Paragraph Start					
+Psa101:0	Psa101:0.t3	word	A	H4210	None		
+Psa101:0	Psa101:0.t4	word	Psalm	H4210	Psa101:0.3		
+Psa101:0	Psa101:0.t5	word	of	H1732	Psa101:0.2		
+Psa101:0	Psa101:0.t6	word	David.	H1732	Psa101:0.2		
+Psa101:1	Psa101:1.t1	Paragraph Start					
+Psa101:1	Psa101:1.t2	word	I	H7891	Psa101:1.5		
+Psa101:1	Psa101:1.t3	word	will	H7891	Psa101:1.5		
+Psa101:1	Psa101:1.t4	word	sing	H7891	Psa101:1.5		
+Psa101:1	Psa101:1.t5	word	of	H2617	Psa101:1.1		
+Psa101:1	Psa101:1.t6	word	[Your]	H2617	None		
+Psa101:1	Psa101:1.t7	word	loving	H2617	Psa101:1.1		
+Psa101:1	Psa101:1.t8	word	devotion	H2617	Psa101:1.1		
+Psa101:1	Psa101:1.t9	word	and	H4941	Psa101:1.3		
+Psa101:1	Psa101:1.t10	word	justice;	H4941	Psa101:1.4		
+Psa101:1	Psa101:1.t11	Paragraph Start					
+Psa101:1	Psa101:1.t12	word	to		Psa101:1.5		
+Psa101:1	Psa101:1.t13	word	You,		Psa101:1.5		
+Psa101:1	Psa101:1.t14	word	O	H3068	Psa101:1.8		
+Psa101:1	Psa101:1.t15	word	LORD,	H3068	Psa101:1.8		
+Psa101:1	Psa101:1.t16	word	I	H2167	Psa101:1.9		
+Psa101:1	Psa101:1.t17	word	will	H2167	Psa101:1.9		
+Psa101:1	Psa101:1.t18	word	sing	H2167	Psa101:1.9		
+Psa101:1	Psa101:1.t19	word	praises.	H2167	Psa101:1.9		
+Psa101:2	Psa101:2.t1	Paragraph Start					
+Psa101:2	Psa101:2.t2	word	I	H7919	Psa101:2.1		
+Psa101:2	Psa101:2.t3	word	will	H7919	Psa101:2.1		
+Psa101:2	Psa101:2.t4	word	ponder	H7919	Psa101:2.1		
+Psa101:2	Psa101:2.t5	word	the	H1870	None		
+Psa101:2	Psa101:2.t6	word	way	H1870	Psa101:2.4		
+Psa101:2	Psa101:2.t7	word	that	H8549	Psa101:2.5		
+Psa101:2	Psa101:2.t8	word	is	H8549	Psa101:2.5		
+Psa101:2	Psa101:2.t9	word	blameless—	H8549	Psa101:2.5		
+Psa101:2	Psa101:2.t10	Paragraph Start					
+Psa101:2	Psa101:2.t11	word	when	H4970	Psa101:2.6		
+Psa101:2	Psa101:2.t12	word	will	H935	Psa101:2.7		
+Psa101:2	Psa101:2.t13	word	You	H935	Psa101:2.7		
+Psa101:2	Psa101:2.t14	word	come	H935	Psa101:2.7		
+Psa101:2	Psa101:2.t15	word	to	H413	Psa101:2.8		
+Psa101:2	Psa101:2.t16	word	me?	H413	Psa101:2.9		
+Psa101:2	Psa101:2.t17	Paragraph Start					
+Psa101:2	Psa101:2.t18	word	I	H1980	Psa101:2.10		
+Psa101:2	Psa101:2.t19	word	will	H1980	Psa101:2.10		
+Psa101:2	Psa101:2.t20	word	walk	H1980	Psa101:2.10		
+Psa101:2	Psa101:2.t21	word	in	H7130	Psa101:2.16		
+Psa101:2	Psa101:2.t22	word	my	H1004	Psa101:2.19		
+Psa101:2	Psa101:2.t23	word	house	H1004	Psa101:2.18		
+Psa101:2	Psa101:2.t24	Paragraph Start					
+Psa101:2	Psa101:2.t25	word	with	H8537	Psa101:2.11		
+Psa101:2	Psa101:2.t26	word	integrity	H8537	Psa101:2.12		
+Psa101:2	Psa101:2.t27	word	of	H3824	Psa101:2.14		
+Psa101:2	Psa101:2.t28	word	heart.	H3824	Psa101:2.14		
+Psa101:3	Psa101:3.t1	Paragraph Start					
+Psa101:3	Psa101:3.t2	word	I	H3808	Psa101:3.1		
+Psa101:3	Psa101:3.t3	word	will	H3808	Psa101:3.1		
+Psa101:3	Psa101:3.t4	word	set	H7896	Psa101:3.3		
+Psa101:3	Psa101:3.t5	word	no	H1697	Psa101:3.9		
+Psa101:3	Psa101:3.t6	word	worthless	H1100	Psa101:3.11		
+Psa101:3	Psa101:3.t7	word	thing	H1100	Psa101:3.11		
+Psa101:3	Psa101:3.t8	Paragraph Start					
+Psa101:3	Psa101:3.t9	word	before	H5048	Psa101:3.6		
+Psa101:3	Psa101:3.t10	word	my	H5869	Psa101:3.8		
+Psa101:3	Psa101:3.t11	word	eyes.	H5869	Psa101:3.7		
+Psa101:3	Psa101:3.t12	Paragraph Start					
+Psa101:3	Psa101:3.t13	word	I	H8130	Psa101:3.15		
+Psa101:3	Psa101:3.t14	word	hate	H8130	Psa101:3.15		
+Psa101:3	Psa101:3.t15	word	the	H6213	None		
+Psa101:3	Psa101:3.t16	word	work	H6213	Psa101:3.12		
+Psa101:3	Psa101:3.t17	word	of	H7846	Psa101:3.14		
+Psa101:3	Psa101:3.t18	word	those	H7846	Psa101:3.14		
+Psa101:3	Psa101:3.t19	word	who	H7846	Psa101:3.14		
+Psa101:3	Psa101:3.t20	word	fall	H7846	Psa101:3.14		
+Psa101:3	Psa101:3.t21	word	away;	H7846	Psa101:3.14		
+Psa101:3	Psa101:3.t22	Paragraph Start					
+Psa101:3	Psa101:3.t23	word	it	H3808	Psa101:3.16		
+Psa101:3	Psa101:3.t24	word	shall	H3808	Psa101:3.16		
+Psa101:3	Psa101:3.t25	word	not	H3808	Psa101:3.16		
+Psa101:3	Psa101:3.t26	word	cling	H1692	Psa101:3.17		
+Psa101:3	Psa101:3.t27	word	to		Psa101:3.18		
+Psa101:3	Psa101:3.t28	word	me.		Psa101:3.19		
+Psa101:4	Psa101:4.t1	Paragraph Start					
+Psa101:4	Psa101:4.t2	word	A	H6141	None		
+Psa101:4	Psa101:4.t3	word	perverse	H6141	Psa101:4.2		
+Psa101:4	Psa101:4.t4	word	heart	H3824	Psa101:4.1		
+Psa101:4	Psa101:4.t5	word	shall	H5493	Psa101:4.3		
+Psa101:4	Psa101:4.t6	word	depart	H5493	Psa101:4.3		
+Psa101:4	Psa101:4.t7	word	from	H4480	Psa101:4.4		
+Psa101:4	Psa101:4.t8	word	me;	H4480	Psa101:4.4		
+Psa101:4	Psa101:4.t9	Paragraph Start					
+Psa101:4	Psa101:4.t10	word	I	H3045	Psa101:4.8		
+Psa101:4	Psa101:4.t11	word	will	H3045	Psa101:4.8		
+Psa101:4	Psa101:4.t12	word	know	H3045	Psa101:4.8		
+Psa101:4	Psa101:4.t13	word	nothing	H3808	Psa101:4.7		
+Psa101:4	Psa101:4.t14	word	of	H3808	Psa101:4.7		
+Psa101:4	Psa101:4.t15	word	evil.	H7451	Psa101:4.6		
+Psa101:5	Psa101:5.t1	Paragraph Start					
+Psa101:5	Psa101:5.t2	word	Whoever	H3960	Psa101:5.1		
+Psa101:5	Psa101:5.t3	word	slanders	H3960	Psa101:5.1		
+Psa101:5	Psa101:5.t4	word	his	H7453	Psa101:5.6		
+Psa101:5	Psa101:5.t5	word	neighbor	H7453	Psa101:5.5		
+Psa101:5	Psa101:5.t6	word	in	H5643	Psa101:5.2		
+Psa101:5	Psa101:5.t7	word	secret,	H5643	Psa101:5.3		
+Psa101:5	Psa101:5.t8	Paragraph Start					
+Psa101:5	Psa101:5.t9	word	I	H6789	Psa101:5.19		
+Psa101:5	Psa101:5.t10	word	will	H6789	Psa101:5.19		
+Psa101:5	Psa101:5.t11	word	put	H6789	Psa101:5.9		
+Psa101:5	Psa101:5.t12	word	to	H6789	Psa101:5.9		
+Psa101:5	Psa101:5.t13	word	silence;	H6789	Psa101:5.9		
+Psa101:5	Psa101:5.t14	Paragraph Start					
+Psa101:5	Psa101:5.t15	word	the	H1364	None		
+Psa101:5	Psa101:5.t16	word	one	H1364	Psa101:5.1		
+Psa101:5	Psa101:5.t17	word	with	H1364	Psa101:5.10		
+Psa101:5	Psa101:5.t18	word	haughty	H1364	Psa101:5.10		
+Psa101:5	Psa101:5.t19	word	eyes	H5869	Psa101:5.12		
+Psa101:5	Psa101:5.t20	word	and	H7342	Psa101:5.13		
+Psa101:5	Psa101:5.t21	word	a	H7342	None		
+Psa101:5	Psa101:5.t22	word	proud	H7342	Psa101:5.14		
+Psa101:5	Psa101:5.t23	word	heart,	H3824	Psa101:5.15		
+Psa101:5	Psa101:5.t24	Paragraph Start					
+Psa101:5	Psa101:5.t25	word	I	H3808	Psa101:5.18		
+Psa101:5	Psa101:5.t26	word	will	H3808	Psa101:5.18		
+Psa101:5	Psa101:5.t27	word	not	H3808	Psa101:5.18		
+Psa101:5	Psa101:5.t28	word	endure.	H3201	Psa101:5.19		
+Psa101:6	Psa101:6.t1	Paragraph Start					
+Psa101:6	Psa101:6.t2	word	My	H5869	Psa101:6.2		
+Psa101:6	Psa101:6.t3	word	eyes	H5869	Psa101:6.1		
+Psa101:6	Psa101:6.t4	word	[favor]	H5869	None		
+Psa101:6	Psa101:6.t5	word	the	H539	None		
+Psa101:6	Psa101:6.t6	word	faithful	H539	Psa101:6.5		
+Psa101:6	Psa101:6.t7	word	of	H776	Psa101:6.7		
+Psa101:6	Psa101:6.t8	word	the	H776	None		
+Psa101:6	Psa101:6.t9	word	land,	H776	Psa101:6.7		
+Psa101:6	Psa101:6.t10	Paragraph Start					
+Psa101:6	Psa101:6.t11	word	that	H3427	Psa101:6.9		
+Psa101:6	Psa101:6.t12	word	they	H3427	Psa101:6.9		
+Psa101:6	Psa101:6.t13	word	may	H3427	Psa101:6.9		
+Psa101:6	Psa101:6.t14	word	dwell	H3427	Psa101:6.9		
+Psa101:6	Psa101:6.t15	word	with	H5978	Psa101:6.10		
+Psa101:6	Psa101:6.t16	word	me;	H5978	Psa101:6.11		
+Psa101:6	Psa101:6.t17	Paragraph Start					
+Psa101:6	Psa101:6.t18	word	he	H1980	Psa101:6.12		
+Psa101:6	Psa101:6.t19	word	who	H1980	Psa101:6.12		
+Psa101:6	Psa101:6.t20	word	walks	H1980	Psa101:6.12		
+Psa101:6	Psa101:6.t21	word	in	H1870	Psa101:6.13		
+Psa101:6	Psa101:6.t22	word	the	H1870	None		
+Psa101:6	Psa101:6.t23	word	way	H1870	Psa101:6.14		
+Psa101:6	Psa101:6.t24	word	of	H8549	Psa101:6.15		
+Psa101:6	Psa101:6.t25	word	integrity	H8549	Psa101:6.15		
+Psa101:6	Psa101:6.t26	Paragraph Start					
+Psa101:6	Psa101:6.t27	word	shall	H8334	Psa101:6.17		
+Psa101:6	Psa101:6.t28	word	minister	H8334	Psa101:6.17		
+Psa101:6	Psa101:6.t29	word	to	H8334	Psa101:6.17		
+Psa101:6	Psa101:6.t30	word	me.	H8334	Psa101:6.18		
+Psa101:7	Psa101:7.t1	Paragraph Start					
+Psa101:7	Psa101:7.t2	word	No	H3808	Psa101:7.1		
+Psa101:7	Psa101:7.t3	word	one	H6213	Psa101:7.9		
+Psa101:7	Psa101:7.t4	word	who	H6213	Psa101:7.9		
+Psa101:7	Psa101:7.t5	word	practices	H6213	Psa101:7.9		
+Psa101:7	Psa101:7.t6	word	deceit	H7423	Psa101:7.10		
+Psa101:7	Psa101:7.t7	Paragraph Start					
+Psa101:7	Psa101:7.t8	word	shall	H3427	Psa101:7.3		
+Psa101:7	Psa101:7.t9	word	dwell	H3427	Psa101:7.3		
+Psa101:7	Psa101:7.t10	word	in	H7130	Psa101:7.5		
+Psa101:7	Psa101:7.t11	word	my	H1004	Psa101:7.8		
+Psa101:7	Psa101:7.t12	word	house;	H1004	Psa101:7.7		
+Psa101:7	Psa101:7.t13	Paragraph Start					
+Psa101:7	Psa101:7.t14	word	no	H3808	Psa101:7.13		
+Psa101:7	Psa101:7.t15	word	one	H1696	Psa101:7.11		
+Psa101:7	Psa101:7.t16	word	who	H1696	Psa101:7.11		
+Psa101:7	Psa101:7.t17	word	tells	H1696	Psa101:7.11		
+Psa101:7	Psa101:7.t18	word	lies	H8267	Psa101:7.12		
+Psa101:7	Psa101:7.t19	Paragraph Start					
+Psa101:7	Psa101:7.t20	word	shall	H3559	Psa101:7.15		
+Psa101:7	Psa101:7.t21	word	stand	H3559	Psa101:7.15		
+Psa101:7	Psa101:7.t22	word	in	H5869	Psa101:7.18		
+Psa101:7	Psa101:7.t23	word	my	H5869	Psa101:7.19		
+Psa101:7	Psa101:7.t24	word	presence.	H5869	Psa101:7.18		
+Psa101:8	Psa101:8.t1	Paragraph Start					
+Psa101:8	Psa101:8.t2	word	Every	H1242	Psa101:8.2		
+Psa101:8	Psa101:8.t3	word	morning	H1242	Psa101:8.2		
+Psa101:8	Psa101:8.t4	word	I	H6789	Psa101:8.3		
+Psa101:8	Psa101:8.t5	word	will	H6789	Psa101:8.3		
+Psa101:8	Psa101:8.t6	word	remove	H6789	Psa101:8.3		
+Psa101:8	Psa101:8.t7	word	all	H3605	Psa101:8.4		
+Psa101:8	Psa101:8.t8	word	the	H7563	None		
+Psa101:8	Psa101:8.t9	word	wicked	H7563	Psa101:8.6		
+Psa101:8	Psa101:8.t10	word	of	H776	Psa101:8.8		
+Psa101:8	Psa101:8.t11	word	the	H776	None		
+Psa101:8	Psa101:8.t12	word	land,	H776	Psa101:8.8		
+Psa101:8	Psa101:8.t13	Paragraph Start					
+Psa101:8	Psa101:8.t14	word	that	H3772	Psa101:8.10		
+Psa101:8	Psa101:8.t15	word	I	H3772	Psa101:8.10		
+Psa101:8	Psa101:8.t16	word	may	H3772	Psa101:8.10		
+Psa101:8	Psa101:8.t17	word	cut	H3772	Psa101:8.10		
+Psa101:8	Psa101:8.t18	word	off	H3772	Psa101:8.10		
+Psa101:8	Psa101:8.t19	word	every	H3605	Psa101:8.15		
+Psa101:8	Psa101:8.t20	word	evildoer	H6466	Psa101:8.17		
+Psa101:8	Psa101:8.t21	word	from	H5892	Psa101:8.11		
+Psa101:8	Psa101:8.t22	word	the	H5892	None		
+Psa101:8	Psa101:8.t23	word	city	H5892	Psa101:8.12		
+Psa101:8	Psa101:8.t24	word	of	H3068	Psa101:8.14		
+Psa101:8	Psa101:8.t25	word	the	H3068	None		
+Psa101:8	Psa101:8.t26	word	LORD.	H3068	Psa101:8.14		

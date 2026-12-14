@@ -1,0 +1,445 @@
+verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	punctuation	language	source	root_gloss	root_translit	root_script	substitution	sense	meaning_variants
+Mat1:1	1	Mat1:1.01		Βίβλος	Biblos	[THE] BOOK	G0976	1	N-NSF		Greek	Virtually all manuscripts						
+Mat1:1	1	Mat1:1.02		γενέσεως	geneseōs	OF [THE] GENEALOGY	G1078	2	N-GSF		Greek	Virtually all manuscripts						
+Mat1:1	1	Mat1:1.03		Ἰησοῦ	Iēsou	OF JESUS	G2424G	3	N-GSM-P		Greek	Virtually all manuscripts						
+Mat1:1	1	Mat1:1.04		Χριστοῦ	Christou	CHRIST	G5547	4	N-GSM-T		Greek	Virtually all manuscripts						
+Mat1:1	1	Mat1:1.05		υἱοῦ	huiou	SON	G5207	5	N-GSM		Greek	Virtually all manuscripts						
+Mat1:1	1	Mat1:1.06		Δαυὶδ	Dauid	OF DAVID	G1138	6	N-GSM-P		Greek	Virtually all manuscripts						
+Mat1:1	1	Mat1:1.07		υἱοῦ	huiou	SON	G5207	7	N-GSM		Greek	Virtually all manuscripts						
+Mat1:1	1	Mat1:1.08		Ἀβραάμ.	Abraam	OF ABRAHAM.	G0011	8	N-GSM-P		Greek	Virtually all manuscripts						
+Mat1:2	2	Mat1:2.01		Ἀβραὰμ	Abraam	ABRAHAM	G0011	1	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:2	2	Mat1:2.02		ἐγέννησεν	egennēsen	BEGAT	G1080	2	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:2	2	Mat1:2.03		τὸν	ton	<THE>	G3588	3	T-ASM		Greek	Virtually all manuscripts						
+Mat1:2	2	Mat1:2.04		Ἰσαάκ·	Isaak	ISAAC;	G2464	4	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:2	2	Mat1:2.05		Ἰσαὰκ	Isaak	ISAAC	G2464	5	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:2	2	Mat1:2.06		δὲ	de	THEN	G1161	6	CONJ		Greek	Virtually all manuscripts						
+Mat1:2	2	Mat1:2.07		ἐγέννησεν	egennēsen	BEGAT	G1080	7	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:2	2	Mat1:2.08		τὸν	ton	<THE>	G3588	8	T-ASM		Greek	Virtually all manuscripts						
+Mat1:2	2	Mat1:2.09		Ἰακώβ·	Iakōb	JACOB;	G2384H	9	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:2	2	Mat1:2.10		Ἰακὼβ	Iakōb	JACOB	G2384H	10	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:2	2	Mat1:2.11		δὲ	de	THEN	G1161	11	CONJ		Greek	Virtually all manuscripts						
+Mat1:2	2	Mat1:2.12		ἐγέννησεν	egennēsen	BEGAT	G1080	12	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:2	2	Mat1:2.13		τὸν	ton	<THE>	G3588	13	T-ASM		Greek	Virtually all manuscripts						
+Mat1:2	2	Mat1:2.14		Ἰούδαν	Ioudan	JUDAH	G2455N	14	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:2	2	Mat1:2.15		καὶ	kai	AND	G2532	15	CONJ		Greek	Virtually all manuscripts						
+Mat1:2	2	Mat1:2.16		τοὺς	tous	THE	G3588	16	T-APM		Greek	Virtually all manuscripts						
+Mat1:2	2	Mat1:2.17		ἀδελφοὺς	adelphous	BROTHERS	G0080	17	N-APM		Greek	Virtually all manuscripts						
+Mat1:2	2	Mat1:2.18		αὐτοῦ·	autou	OF HIM;	G0846	18	P-GSM		Greek	Virtually all manuscripts						
+Mat1:3	3	Mat1:3.01		Ἰούδας	Ioudas	JUDAH	G2455N	1	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:3	3	Mat1:3.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat1:3	3	Mat1:3.03		ἐγέννησεν	egennēsen	BEGAT	G1080	3	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:3	3	Mat1:3.04		τὸν	ton	<THE>	G3588	4	T-ASM		Greek	Virtually all manuscripts						
+Mat1:3	3	Mat1:3.05		Φάρες	Phares	PEREZ	G5329	5	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:3	3	Mat1:3.06		καὶ	kai	AND	G2532	6	CONJ		Greek	Virtually all manuscripts						
+Mat1:3	3	Mat1:3.07		τὸν	ton	<THE>	G3588	7	T-ASM		Greek	Virtually all manuscripts						
+Mat1:3	3	Mat1:3.08		Ζάρα	Zara	ZERAH	G2196	8	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:3	3	Mat1:3.09		ἐκ	ek	OUT OF	G1537	9	PREP		Greek	Virtually all manuscripts						
+Mat1:3	3	Mat1:3.10		τῆς	tēs	<THE>	G3588	10	T-GSF		Greek	Virtually all manuscripts						
+Mat1:3	3	Mat1:3.11		Θαμάρ·	Thamar	TAMAR;	G2283	11	N-GSF-P		Greek	Virtually all manuscripts						
+Mat1:3	3	Mat1:3.12		Φάρες	Phares	PEREZ	G5329	12	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:3	3	Mat1:3.13		δὲ	de	THEN	G1161	13	CONJ		Greek	Virtually all manuscripts						
+Mat1:3	3	Mat1:3.14		ἐγέννησεν	egennēsen	BEGAT	G1080	14	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:3	3	Mat1:3.15		τὸν	ton	<THE>	G3588	15	T-ASM		Greek	Virtually all manuscripts						
+Mat1:3	3	Mat1:3.16		Ἑσρώμ·	Hesrōm	HEZRON;	G2074	16	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:3	3	Mat1:3.17		Ἑσρὼμ	Hesrōm	HEZRON	G2074	17	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:3	3	Mat1:3.18		δὲ	de	THEN	G1161	18	CONJ		Greek	Virtually all manuscripts						
+Mat1:3	3	Mat1:3.19		ἐγέννησεν	egennēsen	BEGAT	G1080	19	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:3	3	Mat1:3.20		τὸν	ton	<THE>	G3588	20	T-ASM		Greek	Virtually all manuscripts						
+Mat1:3	3	Mat1:3.21		Ἀράμ·	Aram	RAM;	G0689	21	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:4	4	Mat1:4.01		Ἀρὰμ	Aram	RAM	G0689	1	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:4	4	Mat1:4.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat1:4	4	Mat1:4.03		ἐγέννησεν	egennēsen	BEGAT	G1080	3	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:4	4	Mat1:4.04		τὸν	ton	<THE>	G3588	4	T-ASM		Greek	Virtually all manuscripts						
+Mat1:4	4	Mat1:4.05		Ἀμιναδάβ·	Aminadab	AMMINADAB;	G0284	5	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:4	4	Mat1:4.06		Ἀμιναδὰβ	Aminadab	AMMINADAB	G0284	6	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:4	4	Mat1:4.07		δὲ	de	THEN	G1161	7	CONJ		Greek	Virtually all manuscripts						
+Mat1:4	4	Mat1:4.08		ἐγέννησεν	egennēsen	BEGAT	G1080	8	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:4	4	Mat1:4.09		τὸν	ton	<THE>	G3588	9	T-ASM		Greek	Virtually all manuscripts						
+Mat1:4	4	Mat1:4.10		Ναασσών·	Naassōn	NAHSHON;	G3476	10	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:4	4	Mat1:4.11		Ναασσὼν	Naassōn	NAHSHON	G3476	11	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:4	4	Mat1:4.12		δὲ	de	THEN	G1161	12	CONJ		Greek	Virtually all manuscripts						
+Mat1:4	4	Mat1:4.13		ἐγέννησεν	egennēsen	BEGAT	G1080	13	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:4	4	Mat1:4.14		τὸν	ton	<THE>	G3588	14	T-ASM		Greek	Virtually all manuscripts						
+Mat1:4	4	Mat1:4.15		Σαλμών·	Salmōn	SALMON;	G4533	15	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:5	5	Mat1:5.01		Σαλμὼν	Salmōn	SALMON	G4533	1	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:5	5	Mat1:5.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat1:5	5	Mat1:5.03		ἐγέννησεν	egennēsen	BEGAT	G1080	3	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:5	5	Mat1:5.04		τὸν	ton	<THE>	G3588	4	T-ASM		Greek	Virtually all manuscripts						
+Mat1:5	5	Mat1:5.05		Βόες	Boes	BOAZ	G1003	5	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:5	5	Mat1:5.06		ἐκ	ek	OUT OF	G1537	6	PREP		Greek	Virtually all manuscripts						
+Mat1:5	5	Mat1:5.07		τῆς	tēs	<THE>	G3588	7	T-GSF		Greek	Virtually all manuscripts						
+Mat1:5	5	Mat1:5.08		Ῥαχάβ·	Rhachab	RAHAB;	G4477	8	N-GSF-P		Greek	Virtually all manuscripts						
+Mat1:5	5	Mat1:5.09		Βόες	Boes	BOAZ	G1003	9	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:5	5	Mat1:5.10		δὲ	de	THEN	G1161	10	CONJ		Greek	Virtually all manuscripts						
+Mat1:5	5	Mat1:5.11		ἐγέννησεν	egennēsen	BEGAT	G1080	11	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:5	5	Mat1:5.12		τὸν	ton	<THE>	G3588	12	T-ASM		Greek	Virtually all manuscripts						
+Mat1:5	5	Mat1:5.13		Ἰωβὴδ	Iōbēd	OBED	G5601	13	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:5	5	Mat1:5.14		ἐκ	ek	OUT OF	G1537	14	PREP		Greek	Virtually all manuscripts						
+Mat1:5	5	Mat1:5.15		τῆς	tēs	<THE>	G3588	15	T-GSF		Greek	Virtually all manuscripts						
+Mat1:5	5	Mat1:5.16		Ῥούθ·	Rhouth	RUTH;	G4503	16	N-GSF-P		Greek	Virtually all manuscripts						
+Mat1:5	5	Mat1:5.17		Ἰωβὴδ	Iōbēd	OBED	G5601	17	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:5	5	Mat1:5.18		δὲ	de	THEN	G1161	18	CONJ		Greek	Virtually all manuscripts						
+Mat1:5	5	Mat1:5.19		ἐγέννησεν	egennēsen	BEGAT	G1080	19	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:5	5	Mat1:5.20		τὸν	ton	<THE>	G3588	20	T-ASM		Greek	Virtually all manuscripts						
+Mat1:5	5	Mat1:5.21		Ἰεσσαί·	Iessai	JESSE;	G2421	21	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:6	6	Mat1:6.01		Ἰεσσαὶ	Iessai	JESSE	G2421	1	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:6	6	Mat1:6.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat1:6	6	Mat1:6.03		ἐγέννησεν	egennēsen	BEGAT	G1080	3	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:6	6	Mat1:6.04		τὸν	ton	<THE>	G3588	4	T-ASM		Greek	Virtually all manuscripts						
+Mat1:6	6	Mat1:6.05		Δαυὶδ	Dauid	DAVID	G1138	5	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:6	6	Mat1:6.06		τὸν	ton	THE	G3588	6	T-ASM		Greek	Virtually all manuscripts						
+Mat1:6	6	Mat1:6.07		βασιλέα·	basilea	KING;	G0935	7	N-ASM		Greek	Virtually all manuscripts						
+Mat1:6	6	Mat1:6.08		Δαυὶδ	Dauid	DAVID	G1138	8	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:6	6	Mat1:6.09		δὲ	de	THEN	G1161	9	CONJ		Greek	Virtually all manuscripts						
+Mat1:6	6	Mat1:6.10		ὁ	ho	THE	G3588	10	T-NSM		Greek	Common manuscripts, not early or outlier						
+Mat1:6	6	Mat1:6.11		βασιλεὺς	basileus	KING	G0935	11	N-NSM		Greek	Common manuscripts, not early or outlier						
+Mat1:6	6	Mat1:6.12		ἐγέννησεν	egennēsen	BEGAT	G1080	12	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:6	6	Mat1:6.13		τὸν	ton	<THE>	G3588	13	T-ASM		Greek	Virtually all manuscripts						
+Mat1:6	6	Mat1:6.14		Σολομῶνα	Solomōna	SOLOMON	G4672G	14	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:6	6	Mat1:6.15		ἐκ	ek	OUT OF	G1537	15	PREP		Greek	Virtually all manuscripts						
+Mat1:6	6	Mat1:6.16		τῆς	tēs	THE [WIFE]	G3588	16	T-GSF		Greek	Virtually all manuscripts						
+Mat1:6	6	Mat1:6.17		τοῦ	tou	<THE>	G3588	17	T-GSM		Greek	Virtually all manuscripts						
+Mat1:6	6	Mat1:6.18		Οὐρίου·	Ouriou	OF URIAH;	G3774	18	N-GSM-P		Greek	Virtually all manuscripts						
+Mat1:7	7	Mat1:7.01		Σολομὼν	Solomōn	SOLOMON	G4672G	1	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:7	7	Mat1:7.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat1:7	7	Mat1:7.03		ἐγέννησεν	egennēsen	BEGAT	G1080	3	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:7	7	Mat1:7.04		τὸν	ton	<THE>	G3588	4	T-ASM		Greek	Virtually all manuscripts						
+Mat1:7	7	Mat1:7.05		Ῥοβοάμ·	Rhoboam	REHOBOAM;	G4497	5	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:7	7	Mat1:7.06		Ῥοβοὰμ	Rhoboam	REHOBOAM	G4497	6	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:7	7	Mat1:7.07		δὲ	de	THEN	G1161	7	CONJ		Greek	Virtually all manuscripts						
+Mat1:7	7	Mat1:7.08		ἐγέννησεν	egennēsen	BEGAT	G1080	8	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:7	7	Mat1:7.09		τὸν	ton	<THE>	G3588	9	T-ASM		Greek	Virtually all manuscripts						
+Mat1:7	7	Mat1:7.10		Ἀβιά·	Abia	ABIJAH;	G0007G	10	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:7	7	Mat1:7.11		Ἀβιὰ	Abia	ABIJAH	G0007G	11	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:7	7	Mat1:7.12		δὲ	de	THEN	G1161	12	CONJ		Greek	Virtually all manuscripts						
+Mat1:7	7	Mat1:7.13		ἐγέννησεν	egennēsen	BEGAT	G1080	13	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:7	7	Mat1:7.14		τὸν	ton	<THE>	G3588	14	T-ASM		Greek	Virtually all manuscripts						
+Mat1:7	7	Mat1:7.15		Ἀσάφ·	Asaph	ASAPH;	G0760	15	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:8	8	Mat1:8.01		Ἀσὰφ	Asaph	ASAPH	G0760	1	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:8	8	Mat1:8.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat1:8	8	Mat1:8.03		ἐγέννησεν	egennēsen	BEGAT	G1080	3	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:8	8	Mat1:8.04		τὸν	ton	<THE>	G3588	4	T-ASM		Greek	Virtually all manuscripts						
+Mat1:8	8	Mat1:8.05		Ἰωσαφάτ·	Iōsaphat	JEHOSHAPHAT;	G2498	5	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:8	8	Mat1:8.06		Ἰωσαφὰτ	Iōsaphat	JEHOSHAPHAT	G2498	6	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:8	8	Mat1:8.07		δὲ	de	THEN	G1161	7	CONJ		Greek	Virtually all manuscripts						
+Mat1:8	8	Mat1:8.08		ἐγέννησεν	egennēsen	BEGAT	G1080	8	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:8	8	Mat1:8.09		τὸν	ton	<THE>	G3588	9	T-ASM		Greek	Virtually all manuscripts						
+Mat1:8	8	Mat1:8.10		Ἰωράμ·	Iōram	JORAM;	G2496	10	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:8	8	Mat1:8.11		Ἰωρὰμ	Iōram	JORAM	G2496	11	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:8	8	Mat1:8.12		δὲ	de	THEN	G1161	12	CONJ		Greek	Virtually all manuscripts						
+Mat1:8	8	Mat1:8.13		ἐγέννησεν	egennēsen	BEGAT	G1080	13	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:8	8	Mat1:8.14		τὸν	ton	<THE>	G3588	14	T-ASM		Greek	Virtually all manuscripts						
+Mat1:8	8	Mat1:8.15		Ὀζίαν·	Ozian	UZZIAH;	G3604	15	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:9	9	Mat1:9.01		Ὀζίας	Ozias	UZZIAH	G3604	1	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:9	9	Mat1:9.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat1:9	9	Mat1:9.03		ἐγέννησεν	egennēsen	BEGAT	G1080	3	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:9	9	Mat1:9.04		τὸν	ton	<THE>	G3588	4	T-ASM		Greek	Virtually all manuscripts						
+Mat1:9	9	Mat1:9.05		Ἰωαθάμ·	Iōatham	JOTHAM;	G2488	5	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:9	9	Mat1:9.06		Ἰωαθὰμ	Iōatham	JOTHAM	G2488	6	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:9	9	Mat1:9.07		δὲ	de	THEN	G1161	7	CONJ		Greek	Virtually all manuscripts						
+Mat1:9	9	Mat1:9.08		ἐγέννησεν	egennēsen	BEGAT	G1080	8	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:9	9	Mat1:9.09		τὸν	ton	<THE>	G3588	9	T-ASM		Greek	Virtually all manuscripts						
+Mat1:9	9	Mat1:9.10		Ἀχάζ·	Achaz	AHAZ;	G0881	10	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:9	9	Mat1:9.11		Ἀχὰζ	Achaz	AHAZ	G0881	11	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:9	9	Mat1:9.12		δὲ	de	THEN	G1161	12	CONJ		Greek	Virtually all manuscripts						
+Mat1:9	9	Mat1:9.13		ἐγέννησεν	egennēsen	BEGAT	G1080	13	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:9	9	Mat1:9.14		τὸν	ton	<THE>	G3588	14	T-ASM		Greek	Virtually all manuscripts						
+Mat1:9	9	Mat1:9.15		Ἑζεκίαν·	Hezekian	HEZEKIAH;	G1478	15	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:10	10	Mat1:10.01		Ἑζεκίας	Hezekias	HEZEKIAH	G1478	1	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:10	10	Mat1:10.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat1:10	10	Mat1:10.03		ἐγέννησεν	egennēsen	BEGAT	G1080	3	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:10	10	Mat1:10.04		τὸν	ton	<THE>	G3588	4	T-ASM		Greek	Virtually all manuscripts						
+Mat1:10	10	Mat1:10.05		Μανασσῆ·	Manassē	MANASSEH;	G3128H	5	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:10	10	Mat1:10.06		Μανασσῆς	Manassēs	MANASSEH	G3128H	6	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:10	10	Mat1:10.07		δὲ	de	THEN	G1161	7	CONJ		Greek	Virtually all manuscripts						
+Mat1:10	10	Mat1:10.08		ἐγέννησεν	egennēsen	BEGAT	G1080	8	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:10	10	Mat1:10.09		τὸν	ton	<THE>	G3588	9	T-ASM		Greek	Virtually all manuscripts						
+Mat1:10	10	Mat1:10.10		Ἀμώς·	Amōs	AMOS;	G0301H	10	N-ASM-P		Greek	Early manuscripts, not common or outlier						
+Mat1:10	10	Mat1:10.11		Ἀμὼς	Amōs	AMOS	G0301H	11	N-NSM-P		Greek	Early manuscripts, not common or outlier						
+Mat1:10	10	Mat1:10.12		δὲ	de	THEN	G1161	12	CONJ		Greek	Virtually all manuscripts						
+Mat1:10	10	Mat1:10.13		ἐγέννησεν	egennēsen	BEGAT	G1080	13	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:10	10	Mat1:10.14		τὸν	ton	<THE>	G3588	14	T-ASM		Greek	Virtually all manuscripts						
+Mat1:10	10	Mat1:10.15		Ἰωσίαν·	Iōsian	JOSIAH;	G2502	15	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:11	11	Mat1:11.01		Ἰωσίας	Iōsias	JOSIAH	G2502	1	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:11	11	Mat1:11.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat1:11	11	Mat1:11.03		ἐγέννησεν	egennēsen	BEGAT	G1080	3	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:11	11	Mat1:11.04		τὸν	ton	<THE>	G3588	4	T-ASM		Greek	Virtually all manuscripts						
+Mat1:11	11	Mat1:11.05		Ἰεχονίαν	Iechonian	JECONIAH	G2423	5	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:11	11	Mat1:11.06		καὶ	kai	AND	G2532	6	CONJ		Greek	Virtually all manuscripts						
+Mat1:11	11	Mat1:11.07		τοὺς	tous	THE	G3588	7	T-APM		Greek	Virtually all manuscripts						
+Mat1:11	11	Mat1:11.08		ἀδελφοὺς	adelphous	BROTHERS	G0080	8	N-APM		Greek	Virtually all manuscripts						
+Mat1:11	11	Mat1:11.09		αὐτοῦ	autou	OF HIM	G0846	9	P-GSM		Greek	Virtually all manuscripts						
+Mat1:11	11	Mat1:11.10		ἐπὶ	epi	AT [THE TIME]	G1909	10	PREP		Greek	Virtually all manuscripts						
+Mat1:11	11	Mat1:11.11		τῆς	tēs	OF THE	G3588	11	T-GSF		Greek	Virtually all manuscripts						
+Mat1:11	11	Mat1:11.12		μετοικεσίας	metoikesias	CARRYING AWAY	G3350	12	N-GSF		Greek	Virtually all manuscripts						
+Mat1:11	11	Mat1:11.13		Βαβυλῶνος.¶	Babulōnos	TO BABYLON.	G0897	13	N-GSF-L		Greek	Virtually all manuscripts						
+Mat1:12	12	Mat1:12.01		Μετὰ	Meta	AFTER	G3326	1	PREP		Greek	Virtually all manuscripts						
+Mat1:12	12	Mat1:12.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat1:12	12	Mat1:12.03		τὴν	tēn	THE	G3588	3	T-ASF		Greek	Virtually all manuscripts						
+Mat1:12	12	Mat1:12.04		μετοικεσίαν	metoikesian	CARRYING AWAY	G3350	4	N-ASF		Greek	Virtually all manuscripts						
+Mat1:12	12	Mat1:12.05		Βαβυλῶνος	Babulōnos	TO BABYLON	G0897	5	N-GSF-L		Greek	Virtually all manuscripts						
+Mat1:12	12	Mat1:12.06		Ἰεχονίας	Iechonias	JECONIAH	G2423	6	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:12	12	Mat1:12.07		ἐγέννησεν	egennēsen	BEGAT	G1080	7	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:12	12	Mat1:12.08		τὸν	ton	<THE>	G3588	8	T-ASM		Greek	Virtually all manuscripts						
+Mat1:12	12	Mat1:12.09		Σαλαθιήλ·	Salathiēl	SHEALTIEL;	G4528H	9	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:12	12	Mat1:12.10		Σαλαθιὴλ	Salathiēl	SHEALTIEL	G4528H	10	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:12	12	Mat1:12.11		δὲ	de	THEN	G1161	11	CONJ		Greek	Virtually all manuscripts						
+Mat1:12	12	Mat1:12.12		ἐγέννησεν	egennēsen	BEGAT	G1080	12	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:12	12	Mat1:12.13		τὸν	ton	<THE>	G3588	13	T-ASM		Greek	Virtually all manuscripts						
+Mat1:12	12	Mat1:12.14		Ζοροβαβέλ·	Zorobabel	ZERUBBABEL;	G2216H	14	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:13	13	Mat1:13.01		Ζοροβαβὲλ	Zorobabel	ZERUBBABEL	G2216H	1	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:13	13	Mat1:13.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat1:13	13	Mat1:13.03		ἐγέννησεν	egennēsen	BEGAT	G1080	3	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:13	13	Mat1:13.04		τὸν	ton	<THE>	G3588	4	T-ASM		Greek	Virtually all manuscripts						
+Mat1:13	13	Mat1:13.05		Ἀβιούδ·	Abioud	ABIUD;	G0010	5	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:13	13	Mat1:13.06		Ἀβιοὺδ	Abioud	ABIUD	G0010	6	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:13	13	Mat1:13.07		δὲ	de	THEN	G1161	7	CONJ		Greek	Virtually all manuscripts						
+Mat1:13	13	Mat1:13.08		ἐγέννησεν	egennēsen	BEGAT	G1080	8	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:13	13	Mat1:13.09		τὸν	ton	<THE>	G3588	9	T-ASM		Greek	Virtually all manuscripts						
+Mat1:13	13	Mat1:13.10		Ἐλιακίμ·	Eliakim	ELIAKIM;	G1662G	10	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:13	13	Mat1:13.11		Ἐλιακὶμ	Eliakim	ELIAKIM	G1662G	11	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:13	13	Mat1:13.12		δὲ	de	THEN	G1161	12	CONJ		Greek	Virtually all manuscripts						
+Mat1:13	13	Mat1:13.13		ἐγέννησεν	egennēsen	BEGAT	G1080	13	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:13	13	Mat1:13.14		τὸν	ton	<THE>	G3588	14	T-ASM		Greek	Virtually all manuscripts						
+Mat1:13	13	Mat1:13.15		Ἀζώρ·	Azōr	AZOR;	G0107	15	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:14	14	Mat1:14.01		Ἀζὼρ	Azōr	AZOR	G0107	1	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:14	14	Mat1:14.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat1:14	14	Mat1:14.03		ἐγέννησεν	egennēsen	BEGAT	G1080	3	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:14	14	Mat1:14.04		τὸν	ton	<THE>	G3588	4	T-ASM		Greek	Virtually all manuscripts						
+Mat1:14	14	Mat1:14.05		Σαδώκ·	Sadōk	ZADOK;	G4524	5	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:14	14	Mat1:14.06		Σαδὼκ	Sadōk	ZADOK	G4524	6	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:14	14	Mat1:14.07		δὲ	de	THEN	G1161	7	CONJ		Greek	Virtually all manuscripts						
+Mat1:14	14	Mat1:14.08		ἐγέννησεν	egennēsen	BEGAT	G1080	8	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:14	14	Mat1:14.09		τὸν	ton	<THE>	G3588	9	T-ASM		Greek	Virtually all manuscripts						
+Mat1:14	14	Mat1:14.10		Ἀχίμ·	Achim	ACHIM;	G0885	10	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:14	14	Mat1:14.11		Ἀχὶμ	Achim	ACHIM	G0885	11	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:14	14	Mat1:14.12		δὲ	de	THEN	G1161	12	CONJ		Greek	Virtually all manuscripts						
+Mat1:14	14	Mat1:14.13		ἐγέννησεν	egennēsen	BEGAT	G1080	13	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:14	14	Mat1:14.14		τὸν	ton	<THE>	G3588	14	T-ASM		Greek	Virtually all manuscripts						
+Mat1:14	14	Mat1:14.15		Ἐλιούδ·	Elioud	ELIUD;	G1664	15	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:15	15	Mat1:15.01		Ἐλιοὺδ	Elioud	ELIUD	G1664	1	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:15	15	Mat1:15.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat1:15	15	Mat1:15.03		ἐγέννησεν	egennēsen	BEGAT	G1080	3	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:15	15	Mat1:15.04		τὸν	ton	<THE>	G3588	4	T-ASM		Greek	Virtually all manuscripts						
+Mat1:15	15	Mat1:15.05		Ἐλεάζαρ·	Eleazar	ELEAZAR;	G1648	5	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:15	15	Mat1:15.06		Ἐλεάζαρ	Eleazar	ELEAZAR	G1648	6	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:15	15	Mat1:15.07		δὲ	de	THEN	G1161	7	CONJ		Greek	Virtually all manuscripts						
+Mat1:15	15	Mat1:15.08		ἐγέννησεν	egennēsen	BEGAT	G1080	8	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:15	15	Mat1:15.09		τὸν	ton	<THE>	G3588	9	T-ASM		Greek	Virtually all manuscripts						
+Mat1:15	15	Mat1:15.10		Ματθάν·	Matthan	MATTHAN;	G3157	10	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:15	15	Mat1:15.11		Ματθὰν	Matthan	MATTHAN	G3157	11	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:15	15	Mat1:15.12		δὲ	de	THEN	G1161	12	CONJ		Greek	Virtually all manuscripts						
+Mat1:15	15	Mat1:15.13		ἐγέννησεν	egennēsen	BEGAT	G1080	13	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:15	15	Mat1:15.14		τὸν	ton	<THE>	G3588	14	T-ASM		Greek	Virtually all manuscripts						
+Mat1:15	15	Mat1:15.15		Ἰακώβ·	Iakōb	JACOB;	G2384G	15	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:16	16	Mat1:16.01		Ἰακὼβ	Iakōb	JACOB	G2384G	1	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:16	16	Mat1:16.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat1:16	16	Mat1:16.03		ἐγέννησεν	egennēsen	BEGAT	G1080	3	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:16	16	Mat1:16.04		τὸν	ton	<THE>	G3588	4	T-ASM		Greek	Virtually all manuscripts						
+Mat1:16	16	Mat1:16.05		Ἰωσὴφ	Iōsēph	JOSEPH	G2501G	5	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:16	16	Mat1:16.06		τὸν	ton	THE	G3588	6	T-ASM		Greek	Virtually all manuscripts						
+Mat1:16	16	Mat1:16.07		ἄνδρα	andra	HUSBAND	G0435H	7	N-ASM		Greek	Virtually all manuscripts						
+Mat1:16	16	Mat1:16.08		Μαρίας	Marias	OF MARY	G3137G	8	N-GSF-P		Greek	Virtually all manuscripts				Mary@Mat.1.16		
+Mat1:16	16	Mat1:16.09		ἐξ	ex	OUT OF	G1537	9	PREP		Greek	Virtually all manuscripts						
+Mat1:16	16	Mat1:16.10		ἧς	hēs	WHOM	G3739	10	R-GSF		Greek	Virtually all manuscripts						
+Mat1:16	16	Mat1:16.11		ἐγεννήθη	egennēthē	WAS BORN	G1080	11	V-API-3S		Greek	Virtually all manuscripts						
+Mat1:16	16	Mat1:16.12		Ἰησοῦς	Iēsous	JESUS	G2424G	12	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:16	16	Mat1:16.13		ὁ	ho	WHO	G3588	13	T-NSM		Greek	Virtually all manuscripts						
+Mat1:16	16	Mat1:16.14		λεγόμενος	legomenos	IS BEING NAMED	G3004H	14	V-PPP-NSM		Greek	Virtually all manuscripts						
+Mat1:16	16	Mat1:16.15		Χριστός.¶	Christos	CHRIST.	G5547	15	N-NSM-T		Greek	Virtually all manuscripts						
+Mat1:17	17	Mat1:17.01		Πᾶσαι	Pasai	ALL	G3956	1	A-NPF		Greek	Virtually all manuscripts						
+Mat1:17	17	Mat1:17.02		οὖν	oun	THEREFORE	G3767	2	CONJ		Greek	Virtually all manuscripts						
+Mat1:17	17	Mat1:17.03		αἱ	hai	THE	G3588	3	T-NPF		Greek	Virtually all manuscripts						
+Mat1:17	17	Mat1:17.04		γενεαὶ	geneai	GENERATIONS	G1074	4	N-NPF		Greek	Virtually all manuscripts						
+Mat1:17	17	Mat1:17.05		ἀπὸ	apo	FROM	G0575	5	PREP		Greek	Virtually all manuscripts						
+Mat1:17	17	Mat1:17.06		Ἀβραὰμ	Abraam	ABRAHAM	G0011	6	N-GSM-P		Greek	Virtually all manuscripts						
+Mat1:17	17	Mat1:17.07		ἕως	he'ōs	TO	G2193	7	PREP		Greek	Virtually all manuscripts						
+Mat1:17	17	Mat1:17.08		Δαυὶδ	Dauid	DAVID [WERE]	G1138	8	N-GSM-P		Greek	Virtually all manuscripts						
+Mat1:17	17	Mat1:17.09		γενεαὶ	geneai	GENERATIONS	G1074	9	N-NPF		Greek	Virtually all manuscripts						
+Mat1:17	17	Mat1:17.10		δεκατέσσαρες	dekatessares	FOURTEEN	G1180	10	A-NPF		Greek	Virtually all manuscripts						
+Mat1:17	17	Mat1:17.11		καὶ	kai	AND	G2532	11	CONJ		Greek	Virtually all manuscripts						
+Mat1:17	17	Mat1:17.12		ἀπὸ	apo	FROM	G0575	12	PREP		Greek	Virtually all manuscripts						
+Mat1:17	17	Mat1:17.13		Δαυὶδ	Dauid	DAVID	G1138	13	N-GSM-P		Greek	Virtually all manuscripts						
+Mat1:17	17	Mat1:17.14		ἕως	he'ōs	UNTIL	G2193	14	PREP		Greek	Virtually all manuscripts						
+Mat1:17	17	Mat1:17.15		τῆς	tēs	THE	G3588	15	T-GSF		Greek	Virtually all manuscripts						
+Mat1:17	17	Mat1:17.16		μετοικεσίας	metoikesias	CARRYING AWAY	G3350	16	N-GSF		Greek	Virtually all manuscripts						
+Mat1:17	17	Mat1:17.17		Βαβυλῶνος	Babulōnos	TO BABYLON	G0897	17	N-GSF-L		Greek	Virtually all manuscripts						
+Mat1:17	17	Mat1:17.18		γενεαὶ	geneai	GENERATIONS	G1074	18	N-NPF		Greek	Virtually all manuscripts						
+Mat1:17	17	Mat1:17.19		δεκατέσσαρες	dekatessares	FOURTEEN	G1180	19	A-NPF		Greek	Virtually all manuscripts						
+Mat1:17	17	Mat1:17.20		καὶ	kai	AND	G2532	20	CONJ		Greek	Virtually all manuscripts						
+Mat1:17	17	Mat1:17.21		ἀπὸ	apo	FROM	G0575	21	PREP		Greek	Virtually all manuscripts						
+Mat1:17	17	Mat1:17.22		τῆς	tēs	THE	G3588	22	T-GSF		Greek	Virtually all manuscripts						
+Mat1:17	17	Mat1:17.23		μετοικεσίας	metoikesias	CARRYING AWAY	G3350	23	N-GSF		Greek	Virtually all manuscripts						
+Mat1:17	17	Mat1:17.24		Βαβυλῶνος	Babulōnos	TO BABYLON	G0897	24	N-GSF-L		Greek	Virtually all manuscripts						
+Mat1:17	17	Mat1:17.25		ἕως	he'ōs	UNTIL	G2193	25	PREP		Greek	Virtually all manuscripts						
+Mat1:17	17	Mat1:17.26		τοῦ	tou	THE	G3588	26	T-GSM		Greek	Virtually all manuscripts						
+Mat1:17	17	Mat1:17.27		Χριστοῦ	Christou	CHRIST	G5547	27	N-GSM-T		Greek	Virtually all manuscripts						
+Mat1:17	17	Mat1:17.28		γενεαὶ	geneai	GENERATIONS	G1074	28	N-NPF		Greek	Virtually all manuscripts						
+Mat1:17	17	Mat1:17.29		δεκατέσσαρες.¶	dekatessares	FOURTEEN.	G1180	29	A-NPF		Greek	Virtually all manuscripts						
+Mat1:18	18	Mat1:18.01		Τοῦ	Tou	<THE>	G3588	1	T-GSM		Greek	Virtually all manuscripts						
+Mat1:18	18	Mat1:18.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat1:18	18	Mat1:18.03		Ἰησοῦ	Iēsou	OF JESUS	G2424G	3	N-GSM-P		Greek	Virtually all manuscripts						
+Mat1:18	18	Mat1:18.04		Χριστοῦ	Christou	CHRIST	G5547	4	N-GSM-T		Greek	Virtually all manuscripts						
+Mat1:18	18	Mat1:18.05		ἡ	hē	THE	G3588	5	T-NSF		Greek	Virtually all manuscripts						
+Mat1:18	18	Mat1:18.06		γένεσις	genesis	ORIGIN	G1078	6	N-NSF		Greek	Early manuscripts, not common or outlier						
+Mat1:18	18	Mat1:18.07		οὕτως	houtōs	THUS	G3779	7	ADV		Greek	Virtually all manuscripts						
+Mat1:18	18	Mat1:18.08		ἦν·	ēn	WAS HAPPENING:	G1510	8	V-IAI-3S		Greek	Virtually all manuscripts						
+Mat1:18	18	Mat1:18.09		μνηστευθείσης	mnēsteutheisēs	AT THE PLEDGING	G3423	9	V-APP-GSF		Greek	Virtually all manuscripts						
+Mat1:18	18	Mat1:18.10		γὰρ	gar	FOR	G1063	10	CONJ		Greek	Common manuscripts, not early or outlier						
+Mat1:18	18	Mat1:18.11		τῆς	tēs	OF THE	G3588	11	T-GSF		Greek	Virtually all manuscripts						
+Mat1:18	18	Mat1:18.12		μητρὸς	mētros	MOTHER	G3384	12	N-GSF		Greek	Virtually all manuscripts						
+Mat1:18	18	Mat1:18.13		αὐτοῦ	autou	OF HIM	G0846	13	P-GSM		Greek	Virtually all manuscripts						
+Mat1:18	18	Mat1:18.14		Μαρίας	Marias	MARY	G3137G	14	N-GSF-P		Greek	Virtually all manuscripts				Mary@Mat.1.16		
+Mat1:18	18	Mat1:18.15		τῷ	tō	<THE>	G3588	15	T-DSM		Greek	Virtually all manuscripts						
+Mat1:18	18	Mat1:18.16		Ἰωσήφ,	Iōsēph	TO JOSEPH,	G2501G	16	N-DSM-P		Greek	Virtually all manuscripts						
+Mat1:18	18	Mat1:18.17		πρὶν	prin	BEFORE	G4250	17	ADV		Greek	Virtually all manuscripts						
+Mat1:18	18	Mat1:18.18		ἢ	ē	THAN	G2228	18	CONJ		Greek	Virtually all manuscripts						
+Mat1:18	18	Mat1:18.19		συνελθεῖν	sunelthein	TO COME TOGETHER	G4905	19	V-2AAN		Greek	Virtually all manuscripts						
+Mat1:18	18	Mat1:18.20		αὐτοὺς	autous	BY THEM	G0846	20	P-APM		Greek	Virtually all manuscripts						
+Mat1:18	18	Mat1:18.21		εὑρέθη	heurethē	SHE WAS FOUND	G2147	21	V-API-3S		Greek	Virtually all manuscripts						
+Mat1:18	18	Mat1:18.22		ἐν	en	IN	G1722	22	PREP		Greek	Virtually all manuscripts						
+Mat1:18	18	Mat1:18.23		γαστρὶ	gastri	WOMB [PREGNANCY]	G1064	23	N-DSF		Greek	Virtually all manuscripts						
+Mat1:18	18	Mat1:18.24		ἔχουσα	echousa	HAVING	G2192	24	V-PAP-NSF		Greek	Virtually all manuscripts						
+Mat1:18	18	Mat1:18.25		ἐκ	ek	OUT OF	G1537	25	PREP		Greek	Virtually all manuscripts						
+Mat1:18	18	Mat1:18.26		πνεύματος	pneumatos	[THE] SPIRIT	G4151G	26	N-GSN		Greek	Virtually all manuscripts						
+Mat1:18	18	Mat1:18.27		ἁγίου.	hagiou	HOLY.	G0040G	27	A-GSN		Greek	Virtually all manuscripts						
+Mat1:19	19	Mat1:19.01		Ἰωσὴφ	Iōsēph	JOSEPH	G2501G	1	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:19	19	Mat1:19.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat1:19	19	Mat1:19.03		ὁ	ho	THE	G3588	3	T-NSM		Greek	Virtually all manuscripts						
+Mat1:19	19	Mat1:19.04		ἀνὴρ	anēr	HUSBAND	G0435H	4	N-NSM		Greek	Virtually all manuscripts						
+Mat1:19	19	Mat1:19.05		αὐτῆς,	autēs	OF HER,	G0846	5	P-GSF		Greek	Virtually all manuscripts						
+Mat1:19	19	Mat1:19.06		δίκαιος	dikaios	RIGHTEOUS	G1342	6	A-NSM		Greek	Virtually all manuscripts						
+Mat1:19	19	Mat1:19.07		ὢν	ōn	BEING	G1510	7	V-PAP-NSM		Greek	Virtually all manuscripts						
+Mat1:19	19	Mat1:19.08		καὶ	kai	AND	G2532	8	CONJ		Greek	Virtually all manuscripts						
+Mat1:19	19	Mat1:19.09		μὴ	mē	NOT	G3361	9	PRT-N		Greek	Virtually all manuscripts						
+Mat1:19	19	Mat1:19.10		θέλων	thelōn	WILLING	G2309	10	V-PAP-NSM		Greek	Virtually all manuscripts						
+Mat1:19	19	Mat1:19.11		αὐτὴν	autēn	HER	G0846	11	P-ASF		Greek	Virtually all manuscripts						
+Mat1:19	19	Mat1:19.12		δειγματίσαι,	deigmatisai	TO DISGRACE,	G1165	12	V-AAN		Greek	Early manuscripts, not common or outlier						
+Mat1:19	19	Mat1:19.13		ἐβουλήθη	eboulēthē	HE PURPOSED	G1014	13	V-AOI-3S		Greek	Virtually all manuscripts						
+Mat1:19	19	Mat1:19.14		λάθρᾳ	lathra	SECRETLY	G2977	14	ADV		Greek	Virtually all manuscripts						
+Mat1:19	19	Mat1:19.15		ἀπολῦσαι	apolusai	TO SEND AWAY	G0630H	15	V-AAN		Greek	Virtually all manuscripts						
+Mat1:19	19	Mat1:19.16		αὐτήν.¶	autēn	HER.	G0846	16	P-ASF		Greek	Virtually all manuscripts						
+Mat1:20	20	Mat1:20.01		Ταῦτα	Tauta	THESE THINGS	G3778	1	D-APN		Greek	Virtually all manuscripts						
+Mat1:20	20	Mat1:20.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat1:20	20	Mat1:20.03		αὐτοῦ	autou	WHEN HE	G0846	3	P-GSM		Greek	Virtually all manuscripts						
+Mat1:20	20	Mat1:20.04		ἐνθυμηθέντος	enthumēthentos	WAS PONDERING	G1760	4	V-AOP-GSM		Greek	Virtually all manuscripts						
+Mat1:20	20	Mat1:20.05		ἰδοὺ	idou	BEHOLD	G2400	5	INJ		Greek	Virtually all manuscripts						
+Mat1:20	20	Mat1:20.06		ἄγγελος	angelos	AN ANGEL	G0032G	6	N-NSM		Greek	Virtually all manuscripts						
+Mat1:20	20	Mat1:20.07		κυρίου	kuriou	OF [THE] LORD	G2962G	7	N-GSM-T		Greek	Virtually all manuscripts						
+Mat1:20	20	Mat1:20.08		κατ᾽	kat᾽	IN	G2596	8	PREP		Greek	Virtually all manuscripts						
+Mat1:20	20	Mat1:20.09		ὄναρ	onar	A DREAM	G3677	9	N-ASN		Greek	Virtually all manuscripts						
+Mat1:20	20	Mat1:20.10		ἐφάνη	ephanē	APPEARED	G5316	10	V-2API-3S		Greek	Virtually all manuscripts						
+Mat1:20	20	Mat1:20.11		αὐτῷ	autō	TO HIM	G0846	11	P-DSM		Greek	Virtually all manuscripts						
+Mat1:20	20	Mat1:20.12		λέγων·	legōn	SAYING;	G3004G	12	V-PAP-NSM		Greek	Virtually all manuscripts						
+Mat1:20	20	Mat1:20.13		Ἰωσὴφ	Iōsēph	JOSEPH	G2501G	13	N-VSM-P		Greek	Virtually all manuscripts						
+Mat1:20	20	Mat1:20.14		υἱὸς	huios	SON	G5207	14	N-NSM		Greek	Virtually all manuscripts						
+Mat1:20	20	Mat1:20.15		Δαυίδ,	Dauid	OF DAVID,	G1138	15	N-GSM-P		Greek	Virtually all manuscripts						
+Mat1:20	20	Mat1:20.16		μὴ	mē	NOT	G3361	16	PRT-N		Greek	Virtually all manuscripts						
+Mat1:20	20	Mat1:20.17		φοβηθῇς	phobēthēs	MAY YOU FEAR	G5399	17	V-AOS-2S		Greek	Virtually all manuscripts						
+Mat1:20	20	Mat1:20.18		παραλαβεῖν	paralabein	TO RECEIVE	G3880	18	V-2AAN		Greek	Virtually all manuscripts						
+Mat1:20	20	Mat1:20.19		Μαρίαν	Marian	MARY	G3137G	19	N-ASF-P		Greek	Virtually all manuscripts				Mary@Mat.1.16		
+Mat1:20	20	Mat1:20.20		τὴν	tēn	[AS] THE	G3588	20	T-ASF		Greek	Virtually all manuscripts						
+Mat1:20	20	Mat1:20.21		γυναῖκά	gunaika	WIFE	G1135H	21	N-ASF		Greek	Virtually all manuscripts						
+Mat1:20	20	Mat1:20.22		σου·	sou	OF YOU;	G4771	22	P-2GS		Greek	Virtually all manuscripts						
+Mat1:20	20	Mat1:20.23		τὸ	to	THAT	G3588	23	T-NSN		Greek	Virtually all manuscripts						
+Mat1:20	20	Mat1:20.24		γὰρ	gar	FOR	G1063	24	CONJ		Greek	Virtually all manuscripts						
+Mat1:20	20	Mat1:20.25		ἐν	en	IN	G1722	25	PREP		Greek	Virtually all manuscripts						
+Mat1:20	20	Mat1:20.26		αὐτῇ	autē	HER	G0846	26	P-DSF		Greek	Virtually all manuscripts						
+Mat1:20	20	Mat1:20.27		γεννηθὲν	gennēthen	HAVING BEEN CONCEIVED	G1080	27	V-APP-NSN		Greek	Virtually all manuscripts						
+Mat1:20	20	Mat1:20.28		ἐκ	ek	FROM	G1537	28	PREP		Greek	Virtually all manuscripts						
+Mat1:20	20	Mat1:20.29		πνεύματός	pneumatos	[THE] SPIRIT	G4151G	29	N-GSN		Greek	Virtually all manuscripts						
+Mat1:20	20	Mat1:20.30		ἐστιν	estin	[WHICH] IS	G1510	30	V-PAI-3S		Greek	Virtually all manuscripts						
+Mat1:20	20	Mat1:20.31		ἁγίου.	hagiou	HOLY.	G0040G	31	A-GSN		Greek	Virtually all manuscripts						
+Mat1:21	21	Mat1:21.01		τέξεται	texetai	SHE WILL BEAR	G5088	1	V-FDI-3S		Greek	Virtually all manuscripts						
+Mat1:21	21	Mat1:21.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat1:21	21	Mat1:21.03		υἱόν,	huion	A SON,	G5207	3	N-ASM		Greek	Virtually all manuscripts						
+Mat1:21	21	Mat1:21.04		καὶ	kai	AND	G2532	4	CONJ		Greek	Virtually all manuscripts						
+Mat1:21	21	Mat1:21.05		καλέσεις	kaleseis	YOU WILL CALL	G2564G	5	V-FAI-2S		Greek	Virtually all manuscripts						
+Mat1:21	21	Mat1:21.06		τὸ	to	THE	G3588	6	T-ASN		Greek	Virtually all manuscripts						
+Mat1:21	21	Mat1:21.07		ὄνομα	onoma	NAME	G3686	7	N-ASN		Greek	Virtually all manuscripts						
+Mat1:21	21	Mat1:21.08		αὐτοῦ	autou	OF HIM	G0846	8	P-GSM		Greek	Virtually all manuscripts						
+Mat1:21	21	Mat1:21.09		Ἰησοῦν·	Iēsoun	JESUS;	G2424G	9	N-ASM-P		Greek	Virtually all manuscripts						
+Mat1:21	21	Mat1:21.10		αὐτὸς	autos	HE HIMSELF	G0846	10	P-NSM		Greek	Virtually all manuscripts						
+Mat1:21	21	Mat1:21.11		γὰρ	gar	FOR	G1063	11	CONJ		Greek	Virtually all manuscripts						
+Mat1:21	21	Mat1:21.12		σώσει	sōsei	WILL SAVE	G4982	12	V-FAI-3S		Greek	Virtually all manuscripts						
+Mat1:21	21	Mat1:21.13		τὸν	ton	THE	G3588	13	T-ASM		Greek	Virtually all manuscripts						
+Mat1:21	21	Mat1:21.14		λαὸν	laon	PEOPLE	G2992	14	N-ASM		Greek	Virtually all manuscripts						
+Mat1:21	21	Mat1:21.15		αὐτοῦ	autou	OF HIM	G0846	15	P-GSM		Greek	Virtually all manuscripts						
+Mat1:21	21	Mat1:21.16		ἀπὸ	apo	FROM	G0575	16	PREP		Greek	Virtually all manuscripts						
+Mat1:21	21	Mat1:21.17		τῶν	tōn	THE	G3588	17	T-GPF		Greek	Virtually all manuscripts						
+Mat1:21	21	Mat1:21.18		ἁμαρτιῶν	hamartiōn	SINS	G0266	18	N-GPF		Greek	Virtually all manuscripts						
+Mat1:21	21	Mat1:21.19		αὐτῶν.¶	autōn	OF THEM.	G0846	19	P-GPM		Greek	Virtually all manuscripts						
+Mat1:22	22	Mat1:22.01		Τοῦτο	Touto	THIS	G3778	1	D-NSN		Greek	Virtually all manuscripts						
+Mat1:22	22	Mat1:22.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat1:22	22	Mat1:22.03		ὅλον	holon	ALL	G3650	3	A-NSN		Greek	Virtually all manuscripts						
+Mat1:22	22	Mat1:22.04		γέγονεν	gegonen	HAS COME TO PASS	G1096	4	V-2RAI-3S		Greek	Virtually all manuscripts						
+Mat1:22	22	Mat1:22.05		ἵνα	ina	THAT	G2443	5	CONJ		Greek	Virtually all manuscripts						
+Mat1:22	22	Mat1:22.06		πληρωθῇ	plērōthē	MAY BE FULFILLED	G4137	6	V-APS-3S		Greek	Virtually all manuscripts						
+Mat1:22	22	Mat1:22.07		τὸ	to	THAT [WHICH]	G3588	7	T-NSN		Greek	Virtually all manuscripts						
+Mat1:22	22	Mat1:22.08		ῥηθὲν	rhēthen	HAVING BEEN SPOKEN	G2046	8	V-APP-NSN		Greek	Virtually all manuscripts						
+Mat1:22	22	Mat1:22.09		ὑπὸ	hupo	BY	G5259G	9	PREP		Greek	Virtually all manuscripts						
+Mat1:22	22	Mat1:22.10		τοῦ	tou	THE	G3588	10	T-GSM		Greek	Common manuscripts, not early or outlier						
+Mat1:22	22	Mat1:22.11		κυρίου	kuriou	LORD	G2962G	11	N-GSM-T		Greek	Virtually all manuscripts						
+Mat1:22	22	Mat1:22.12		διὰ	dia	THROUGH	G1223	12	PREP		Greek	Virtually all manuscripts						
+Mat1:22	22	Mat1:22.13		τοῦ	tou	THE	G3588	13	T-GSM		Greek	Virtually all manuscripts						
+Mat1:22	22	Mat1:22.14		προφήτου	prophētou	PROPHET	G4396	14	N-GSM		Greek	Virtually all manuscripts						
+Mat1:22	22	Mat1:22.15		λέγοντος·	legontos	SAYING;	G3004G	15	V-PAP-GSM		Greek	Virtually all manuscripts						
+Mat1:23	23	Mat1:23.01		ἰδοὺ	idou	BEHOLD	G2400	1	INJ		Greek	Virtually all manuscripts						
+Mat1:23	23	Mat1:23.02		ἡ	hē	THE	G3588	2	T-NSF		Greek	Virtually all manuscripts						
+Mat1:23	23	Mat1:23.03		παρθένος	parthenos	VIRGIN	G3933	3	N-NSF		Greek	Virtually all manuscripts						
+Mat1:23	23	Mat1:23.04		ἐν	en	IN	G1722	4	PREP		Greek	Virtually all manuscripts						
+Mat1:23	23	Mat1:23.05		γαστρὶ	gastri	WOMB [PREGNANCY]	G1064	5	N-DSF		Greek	Virtually all manuscripts						
+Mat1:23	23	Mat1:23.06		ἕξει	hexei	WILL HAVE	G2192	6	V-FAI-3S		Greek	Virtually all manuscripts						
+Mat1:23	23	Mat1:23.07		καὶ	kai	AND	G2532	7	CONJ		Greek	Virtually all manuscripts						
+Mat1:23	23	Mat1:23.08		τέξεται	texetai	SHE WILL BEAR	G5088	8	V-FDI-3S		Greek	Virtually all manuscripts						
+Mat1:23	23	Mat1:23.09		υἱόν,	huion	A SON,	G5207	9	N-ASM		Greek	Virtually all manuscripts						
+Mat1:23	23	Mat1:23.10		καὶ	kai	AND	G2532	10	CONJ		Greek	Virtually all manuscripts						
+Mat1:23	23	Mat1:23.11		καλέσουσιν	kalesousin	THEY WILL CALL	G2564G	11	V-FAI-3P		Greek	Virtually all manuscripts						
+Mat1:23	23	Mat1:23.12		τὸ	to	THE	G3588	12	T-ASN		Greek	Virtually all manuscripts						
+Mat1:23	23	Mat1:23.13		ὄνομα	onoma	NAME	G3686	13	N-ASN		Greek	Virtually all manuscripts						
+Mat1:23	23	Mat1:23.14		αὐτοῦ	autou	OF HIM	G0846	14	P-GSM		Greek	Virtually all manuscripts						
+Mat1:23	23	Mat1:23.15		Ἐμμανουήλ,	Emmanouēl	IMMANUEL,	G1694	15	N-ASM-T		Greek	Virtually all manuscripts						
+Mat1:23	23	Mat1:23.16		ὅ	ho	WHICH	G3739	16	R-NSN		Greek	Virtually all manuscripts						
+Mat1:23	23	Mat1:23.17		ἐστιν	estin	IS	G1510	17	V-PAI-3S		Greek	Virtually all manuscripts						
+Mat1:23	23	Mat1:23.18		μεθερμηνευόμενον·	methermēneuomenon	BEING TRANSLATED;	G3177	18	V-PPP-NSN		Greek	Virtually all manuscripts						
+Mat1:23	23	Mat1:23.19		μεθ᾽	meth᾽	WITH	G3326	19	PREP		Greek	Virtually all manuscripts						
+Mat1:23	23	Mat1:23.20		ἡμῶν	hēmōn	US	G3165	20	P-1GP		Greek	Virtually all manuscripts						
+Mat1:23	23	Mat1:23.21		ὁ	ho	<THE>	G3588	21	T-NSM		Greek	Virtually all manuscripts						
+Mat1:23	23	Mat1:23.22		θεός.¶	theos	GOD.	G2316	22	N-NSM-T		Greek	Virtually all manuscripts						
+Mat1:24	24	Mat1:24.01		Ἐγερθεὶς	Egertheis	HAVING BEEN AWOKEN	G1453	1	V-APP-NSM		Greek	Early manuscripts, not common or outlier						
+Mat1:24	24	Mat1:24.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat1:24	24	Mat1:24.03		ὁ	ho	<THE>	G3588	3	T-NSM		Greek	Virtually all manuscripts						
+Mat1:24	24	Mat1:24.04		Ἰωσὴφ	Iōsēph	JOSEPH	G2501G	4	N-NSM-P		Greek	Virtually all manuscripts						
+Mat1:24	24	Mat1:24.05		ἀπὸ	apo	FROM	G0575	5	PREP		Greek	Virtually all manuscripts						
+Mat1:24	24	Mat1:24.06		τοῦ	tou	THE	G3588	6	T-GSM		Greek	Virtually all manuscripts						
+Mat1:24	24	Mat1:24.07		ὕπνου	hupnou	SLEEP	G5258	7	N-GSM		Greek	Virtually all manuscripts						
+Mat1:24	24	Mat1:24.08		ἐποίησεν	epoiēsen	HE DID	G4160G	8	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:24	24	Mat1:24.09		ὡς	hōs	AS	G5613	9	PRT		Greek	Virtually all manuscripts						
+Mat1:24	24	Mat1:24.10		προσέταξεν	prosetaxen	HE COMMANDED	G4367	10	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat1:24	24	Mat1:24.11		αὐτῷ	autō	HIM	G0846	11	P-DSM		Greek	Virtually all manuscripts						
+Mat1:24	24	Mat1:24.12		ὁ	ho	THE	G3588	12	T-NSM		Greek	Virtually all manuscripts						
+Mat1:24	24	Mat1:24.13		ἄγγελος	angelos	ANGEL	G0032G	13	N-NSM		Greek	Virtually all manuscripts						
+Mat1:24	24	Mat1:24.14		κυρίου·	kuriou	OF [THE] LORD;	G2962G	14	N-GSM-T		Greek	Virtually all manuscripts						
+Mat1:24	24	Mat1:24.15		καὶ	kai	AND	G2532	15	CONJ		Greek	Virtually all manuscripts						
+Mat1:24	24	Mat1:24.16		παρέλαβεν	parelaben	RECEIVED	G3880	16	V-2AAI-3S		Greek	Virtually all manuscripts						
+Mat1:24	24	Mat1:24.17		τὴν	tēn	THE	G3588	17	T-ASF		Greek	Virtually all manuscripts						
+Mat1:24	24	Mat1:24.18		γυναῖκα	gunaika	WIFE	G1135H	18	N-ASF		Greek	Virtually all manuscripts						
+Mat1:24	24	Mat1:24.19		αὐτοῦ	autou	OF HIM	G0846	19	P-GSM		Greek	Virtually all manuscripts						
+Mat1:25	25	Mat1:25.01		καὶ	kai	AND	G2532	1	CONJ			Virtually all manuscripts						
+Mat1:25	25	Mat1:25.02		οὐκ	ouk	NOT	G3756	2	PRT-N			Virtually all manuscripts						
+Mat1:25	25	Mat1:25.03		ἐγίνωσκεν	eginōsken	HE WAS KNOWING	G1097	3	V-IAI-3S			Virtually all manuscripts						
+Mat1:25	25	Mat1:25.04		αὐτὴν	autēn	HER	G0846	4	P-ASF			Virtually all manuscripts						
+Mat1:25	25	Mat1:25.05		ἕως	he'ōs	UNTIL	G2193	5	PREP			Virtually all manuscripts						
+Mat1:25	25	Mat1:25.06		οὗ	hou	THAT	G3739	6	R-GSM			Virtually all manuscripts						
+Mat1:25	25	Mat1:25.07		ἔτεκεν	eteken	SHE HAD BROUGHT FORTH	G5088	7	V-2AAI-3S			Virtually all manuscripts						
+Mat1:25	25	Mat1:25.08		τὸν	ton	THE	G3588	8	T-ASM			Common manuscripts, not early or outlier						
+Mat1:25	25	Mat1:25.09		υἱόν	huion	A SON	G5207	9	N-ASM			Virtually all manuscripts						
+Mat1:25	25	Mat1:25.10		αὐτῆς	autēs	OF HER	G0846	10	P-GSF			Common manuscripts, not early or outlier						
+Mat1:25	25	Mat1:25.11		τὸν	ton	<THE>	G3588	11	T-ASM			Common manuscripts, not early or outlier						
+Mat1:25	25	Mat1:25.12		πρωτότοκον,	prōtotokon	FIRSTBORN,	G4416	12	A-ASM-S			Common manuscripts, not early or outlier						
+Mat1:25	25	Mat1:25.13		καὶ	kai	AND	G2532	13	CONJ			Virtually all manuscripts						
+Mat1:25	25	Mat1:25.14		ἐκάλεσεν	ekalesen	(S)HE CALLED	G2564G	14	V-AAI-3S			Virtually all manuscripts						
+Mat1:25	25	Mat1:25.15		τὸ	to	THE	G3588	15	T-ASN			Virtually all manuscripts						
+Mat1:25	25	Mat1:25.16		ὄνομα	onoma	NAME	G3686	16	N-ASN			Virtually all manuscripts						
+Mat1:25	25	Mat1:25.17		αὐτοῦ	autou	OF HIM	G0846	17	P-GSM			Virtually all manuscripts						
+Mat1:25	25	Mat1:25.18		Ἰησοῦν.¶	Iēsoun	JESUS.	G2424G	18	N-ASM-P			Virtually all manuscripts						

@@ -1,0 +1,460 @@
+verse	id	kind	text	strongs	morpheme	resolved	candidates
+Job3:1	Job3:1.t1	Heading	Job Laments His Birth				
+Job3:1	Job3:1.t2	Paragraph Start					
+Job3:1	Job3:1.t3	word	After	H310	Job3:1.1		
+Job3:1	Job3:1.t4	word	this,	H3651	Job3:1.3		
+Job3:1	Job3:1.t5	word	Job	H347	Job3:1.5		
+Job3:1	Job3:1.t6	word	opened	H6605	Job3:1.4		
+Job3:1	Job3:1.t7	word	his	H6310	Job3:1.9		
+Job3:1	Job3:1.t8	word	mouth	H6310	Job3:1.8		
+Job3:1	Job3:1.t9	word	and	H7043	Job3:1.10		
+Job3:1	Job3:1.t10	word	cursed	H7043	Job3:1.11		
+Job3:1	Job3:1.t11	word	the	H3117	None		
+Job3:1	Job3:1.t12	word	day	H3117	Job3:1.14		
+Job3:1	Job3:1.t13	word	of	H3117	Job3:1.14		
+Job3:1	Job3:1.t14	word	his	H3117	Job3:1.15		
+Job3:1	Job3:1.t15	word	[birth].	H3117	None		
+Job3:2	Job3:2.t1	word	And	H6030	Job3:2.1		
+Job3:2	Job3:2.t2	word	[this	H6030	None		
+Job3:2	Job3:2.t3	word	is	H6030	Job3:2.2		
+Job3:2	Job3:2.t4	word	what]	H6030	None		
+Job3:2	Job3:2.t5	word	[he]	H347	None		
+Job3:2	Job3:2.t6	word	said:	H559	Job3:2.5		
+Job3:3	Job3:3.t1	Paragraph Start					
+Job3:3	Job3:3.t2	word	“May	H3117	Job3:3.2		
+Job3:3	Job3:3.t3	word	the	H3117			Job3:3.7
+Job3:3	Job3:3.t4	word	day	H3117	Job3:3.2		
+Job3:3	Job3:3.t5	word	of	H3205	Job3:3.3		
+Job3:3	Job3:3.t6	word	my	H3205	Job3:3.3		
+Job3:3	Job3:3.t7	word	birth	H3205	Job3:3.3		
+Job3:3	Job3:3.t8	word	perish,	H6	Job3:3.1		
+Job3:3	Job3:3.t9	Paragraph Start					
+Job3:3	Job3:3.t10	word	and	H3915	Job3:3.6		
+Job3:3	Job3:3.t11	word	the	H3915	Job3:3.7		
+Job3:3	Job3:3.t12	word	night	H3915	Job3:3.8		
+Job3:3	Job3:3.t13	word	it	H559	Job3:3.5		
+Job3:3	Job3:3.t14	word	was	H559	Job3:3.3		
+Job3:3	Job3:3.t15	word	said,	H559	Job3:3.9		
+Job3:3	Job3:3.t16	Paragraph Start					
+Job3:3	Job3:3.t17	word	‘A	H1397			Job3:3.7
+Job3:3	Job3:3.t18	word	boy	H1397	Job3:3.11		
+Job3:3	Job3:3.t19	word	is	H2029	Job3:3.10		
+Job3:3	Job3:3.t20	word	conceived.’	H2029	Job3:3.10		
+Job3:4	Job3:4.t1	Paragraph Start					
+Job3:4	Job3:4.t2	word	If	H1931	Job3:4.4		
+Job3:4	Job3:4.t3	word	only	H1931	Job3:4.4		
+Job3:4	Job3:4.t4	word	that	H1931	Job3:4.4		
+Job3:4	Job3:4.t5	word	day	H3117	Job3:4.2		
+Job3:4	Job3:4.t6	word	had	H1961	Job3:4.5		
+Job3:4	Job3:4.t7	word	turned	H1961	Job3:4.5		
+Job3:4	Job3:4.t8	word	to	H2822	Job3:4.6		
+Job3:4	Job3:4.t9	word	darkness!	H2822	Job3:4.6		
+Job3:4	Job3:4.t10	Paragraph Start					
+Job3:4	Job3:4.t11	word	May	H433	Job3:4.7		
+Job3:4	Job3:4.t12	word	God	H433	Job3:4.11		
+Job3:4	Job3:4.t13	word	above	H4605	Job3:4.13		
+Job3:4	Job3:4.t14	word	disregard	H1875	Job3:4.9		
+Job3:4	Job3:4.t15	word	it;	H1875	Job3:4.9		
+Job3:4	Job3:4.t16	Paragraph Start					
+Job3:4	Job3:4.t17	word	[may	H5105	None		
+Job3:4	Job3:4.t18	word	no]	H5105	None		
+Job3:4	Job3:4.t19	word	light	H5105	Job3:4.20		
+Job3:4	Job3:4.t20	word	shine	H3313	Job3:4.17		
+Job3:4	Job3:4.t21	word	upon	H5921	Job3:4.18		
+Job3:4	Job3:4.t22	word	it.	H5921	Job3:4.17		
+Job3:5	Job3:5.t1	Paragraph Start					
+Job3:5	Job3:5.t2	word	May	H2822	Job3:5.3		
+Job3:5	Job3:5.t3	word	darkness	H2822	Job3:5.3		
+Job3:5	Job3:5.t4	word	and	H6757	Job3:5.4		
+Job3:5	Job3:5.t5	word	gloom	H6757	Job3:5.5		
+Job3:5	Job3:5.t6	word	reclaim	H1350	Job3:5.1		
+Job3:5	Job3:5.t7	word	it,	H1350	Job3:5.1		
+Job3:5	Job3:5.t8	Paragraph Start					
+Job3:5	Job3:5.t9	word	and	H6053	Job3:5.4		
+Job3:5	Job3:5.t10	word	a	H6053	None		
+Job3:5	Job3:5.t11	word	cloud	H6053	Job3:5.10		
+Job3:5	Job3:5.t12	word	settle	H7931	Job3:5.6		
+Job3:5	Job3:5.t13	word	over	H5921	Job3:5.8		
+Job3:5	Job3:5.t14	word	it;	H5921	Job3:5.6		
+Job3:5	Job3:5.t15	Paragraph Start					
+Job3:5	Job3:5.t16	word	may	H3650	Job3:5.13		
+Job3:5	Job3:5.t17	word	the	H3650	None		
+Job3:5	Job3:5.t18	word	blackness	H3650	Job3:5.13		
+Job3:5	Job3:5.t19	word	of	H3117	Job3:5.13		
+Job3:5	Job3:5.t20	word	the	H3117	None		
+Job3:5	Job3:5.t21	word	day	H3117	Job3:5.14		
+Job3:5	Job3:5.t22	word	overwhelm	H1204	Job3:5.8		
+Job3:5	Job3:5.t23	word	it.	H1204	Job3:5.12		
+Job3:6	Job3:6.t1	Paragraph Start					
+Job3:6	Job3:6.t2	word	If	H652	Job3:6.7		
+Job3:6	Job3:6.t3	word	only	H652	Job3:6.7		
+Job3:6	Job3:6.t4	word	darkness	H652	Job3:6.7		
+Job3:6	Job3:6.t5	word	had	H1931	Job3:6.4		
+Job3:6	Job3:6.t6	word	taken	H1931	Job3:6.4		
+Job3:6	Job3:6.t7	word	that	H3915	Job3:6.2		
+Job3:6	Job3:6.t8	word	night	H3915	Job3:6.2		
+Job3:6	Job3:6.t9	word	away!	H3947	Job3:6.5		
+Job3:6	Job3:6.t10	Paragraph Start					
+Job3:6	Job3:6.t11	word	May	H408	Job3:6.8		
+Job3:6	Job3:6.t12	word	it	H408	Job3:6.8		
+Job3:6	Job3:6.t13	word	not	H408	Job3:6.8		
+Job3:6	Job3:6.t14	word	appear	H2302	Job3:6.10		
+Job3:6	Job3:6.t15	word	among	H3117	Job3:6.11		
+Job3:6	Job3:6.t16	word	the	H3117			Job3:6.1+Job3:6.3
+Job3:6	Job3:6.t17	word	days	H3117	Job3:6.12		
+Job3:6	Job3:6.t18	word	of	H8141	Job3:6.15		
+Job3:6	Job3:6.t19	word	the	H8141			Job3:6.1+Job3:6.3
+Job3:6	Job3:6.t20	word	year;	H8141	Job3:6.13		
+Job3:6	Job3:6.t21	Paragraph Start					
+Job3:6	Job3:6.t22	word	may	H408	Job3:6.17		
+Job3:6	Job3:6.t23	word	it	H408	Job3:6.17		
+Job3:6	Job3:6.t24	word	never	H408	Job3:6.17		
+Job3:6	Job3:6.t25	word	be	H935	Job3:6.19		
+Job3:6	Job3:6.t26	word	entered	H935	Job3:6.19		
+Job3:6	Job3:6.t27	word	in	H4557	Job3:6.14		
+Job3:6	Job3:6.t28	word	any	H4557	Job3:6.15		
+Job3:6	Job3:6.t29	word	of	H3391	Job3:6.12		
+Job3:6	Job3:6.t30	word	the	H3391			Job3:6.1+Job3:6.3
+Job3:6	Job3:6.t31	word	months.	H3391	Job3:6.16		
+Job3:7	Job3:7.t1	Paragraph Start					
+Job3:7	Job3:7.t2	word	Behold,	H2009	Job3:7.1		
+Job3:7	Job3:7.t3	word	may	H1931	Job3:7.5		
+Job3:7	Job3:7.t4	word	that	H1931	Job3:7.5		
+Job3:7	Job3:7.t5	word	night	H3915	Job3:7.3		
+Job3:7	Job3:7.t6	word	be	H1961	Job3:7.6		
+Job3:7	Job3:7.t7	word	barren;	H1565	Job3:7.7		
+Job3:7	Job3:7.t8	Paragraph Start					
+Job3:7	Job3:7.t9	word	may	H408	Job3:7.8		
+Job3:7	Job3:7.t10	word	no	H408	Job3:7.8		
+Job3:7	Job3:7.t11	word	joyful	H7445	Job3:7.11		
+Job3:7	Job3:7.t12	word	voice	H7445	Job3:7.11		
+Job3:7	Job3:7.t13	word	come	H935	Job3:7.10		
+Job3:7	Job3:7.t14	word	into		Job3:7.12		
+Job3:7	Job3:7.t15	word	it.		Job3:7.13		
+Job3:8	Job3:8.t1	Paragraph Start					
+Job3:8	Job3:8.t2	word	May	H779	Job3:8.3		
+Job3:8	Job3:8.t3	word	it	H779	Job3:8.2		
+Job3:8	Job3:8.t4	word	be	H779	Job3:8.3		
+Job3:8	Job3:8.t5	word	cursed	H779	Job3:8.3		
+Job3:8	Job3:8.t6	word	by	H6895	Job3:8.1		
+Job3:8	Job3:8.t7	word	those	H6895	Job3:8.1		
+Job3:8	Job3:8.t8	word	who	H6895	Job3:8.1		
+Job3:8	Job3:8.t9	word	curse	H6895	Job3:8.1		
+Job3:8	Job3:8.t10	word	the	H3117			Job3:8.6
+Job3:8	Job3:8.t11	word	day	H3117	Job3:8.5		
+Job3:8	Job3:8.t12	Footnotes	Or <i>curse the sea</i>				
+Job3:8	Job3:8.t13	End Text	 — 				
+Job3:8	Job3:8.t14	Paragraph Start					
+Job3:8	Job3:8.t15	word	those	H6264	Job3:8.7		
+Job3:8	Job3:8.t16	word	prepared	H6264	Job3:8.7		
+Job3:8	Job3:8.t17	word	to	H5782	Job3:8.8		
+Job3:8	Job3:8.t18	word	rouse	H5782	Job3:8.8		
+Job3:8	Job3:8.t19	word	Leviathan.	H3882	Job3:8.9		
+Job3:9	Job3:9.t1	Paragraph Start					
+Job3:9	Job3:9.t2	word	May	H5399	Job3:9.12		
+Job3:9	Job3:9.t3	word	its	H5399	Job3:9.4		
+Job3:9	Job3:9.t4	word	morning	H5399	Job3:9.3		
+Job3:9	Job3:9.t5	word	stars	H3556	Job3:9.2		
+Job3:9	Job3:9.t6	word	grow	H2821	Job3:9.1		
+Job3:9	Job3:9.t7	word	dark;	H2821	Job3:9.1		
+Job3:9	Job3:9.t8	Paragraph Start					
+Job3:9	Job3:9.t9	word	may	H6960	Job3:9.12		
+Job3:9	Job3:9.t10	word	it	H6960	Job3:9.14		
+Job3:9	Job3:9.t11	word	wait	H6960	Job3:9.5		
+Job3:9	Job3:9.t12	word	in	H369	Job3:9.10		
+Job3:9	Job3:9.t13	word	vain	H369	Job3:9.10		
+Job3:9	Job3:9.t14	word	for	H216	Job3:9.7		
+Job3:9	Job3:9.t15	word	daylight;	H216	Job3:9.8		
+Job3:9	Job3:9.t16	Paragraph Start					
+Job3:9	Job3:9.t17	word	may	H408	Job3:9.12		
+Job3:9	Job3:9.t18	word	it	H408	Job3:9.12		
+Job3:9	Job3:9.t19	word	not	H408	Job3:9.12		
+Job3:9	Job3:9.t20	word	see	H7200	Job3:9.14		
+Job3:9	Job3:9.t21	word	the	H6079	None		
+Job3:9	Job3:9.t22	word	breaking	H6079	Job3:9.16		
+Job3:9	Job3:9.t23	word	of	H7837	Job3:9.16		
+Job3:9	Job3:9.t24	word	dawn.	H7837	Job3:9.18		
+Job3:10	Job3:10.t1	Paragraph Start					
+Job3:10	Job3:10.t2	word	For	H3588	Job3:10.1		
+Job3:10	Job3:10.t3	word	that	H3808	Job3:10.2		
+Job3:10	Job3:10.t4	word	night	H3808	Job3:10.2		
+Job3:10	Job3:10.t5	word	did	H3808	Job3:10.2		
+Job3:10	Job3:10.t6	word	not	H3808	Job3:10.2		
+Job3:10	Job3:10.t7	word	shut	H5462	Job3:10.3		
+Job3:10	Job3:10.t8	word	the	H1817	None		
+Job3:10	Job3:10.t9	word	doors	H1817	Job3:10.4		
+Job3:10	Job3:10.t10	word	of	H990	Job3:10.5		
+Job3:10	Job3:10.t11	word	the	H990	None		
+Job3:10	Job3:10.t12	word	womb	H990	Job3:10.5		
+Job3:10	Job3:10.t13	Paragraph Start					
+Job3:10	Job3:10.t14	word	to	H5641	Job3:10.8		
+Job3:10	Job3:10.t15	word	hide	H5641	Job3:10.8		
+Job3:10	Job3:10.t16	word	the	H5999	None		
+Job3:10	Job3:10.t17	word	sorrow	H5999	Job3:10.9		
+Job3:10	Job3:10.t18	word	from	H5869	Job3:10.10		
+Job3:10	Job3:10.t19	word	my	H5869	Job3:10.12		
+Job3:10	Job3:10.t20	word	eyes.	H5869	Job3:10.11		
+Job3:11	Job3:11.t1	Paragraph Start					
+Job3:11	Job3:11.t2	word	Why	H4100	Job3:11.2		
+Job3:11	Job3:11.t3	word	did	H4191	Job3:11.6		
+Job3:11	Job3:11.t4	word	I	H4191	Job3:11.6		
+Job3:11	Job3:11.t5	word	not	H4191	Job3:11.6		
+Job3:11	Job3:11.t6	word	perish	H4191	Job3:11.6		
+Job3:11	Job3:11.t7	word	at	H7358	Job3:11.4		
+Job3:11	Job3:11.t8	word	birth;	H7358	Job3:11.5		
+Job3:11	Job3:11.t9	Paragraph Start					
+Job3:11	Job3:11.t10	word	why	H1478	Job3:11.11		
+Job3:11	Job3:11.t11	word	did	H1478	Job3:11.11		
+Job3:11	Job3:11.t12	word	I	H1478	Job3:11.11		
+Job3:11	Job3:11.t13	word	not	H1478	Job3:11.11		
+Job3:11	Job3:11.t14	word	die	H1478	Job3:11.11		
+Job3:11	Job3:11.t15	word	as	H3318	Job3:11.9		
+Job3:11	Job3:11.t16	word	I	H3318	Job3:11.9		
+Job3:11	Job3:11.t17	word	came	H3318	Job3:11.9		
+Job3:11	Job3:11.t18	word	from	H990	Job3:11.7		
+Job3:11	Job3:11.t19	word	the	H990	None		
+Job3:11	Job3:11.t20	word	womb?	H990	Job3:11.8		
+Job3:12	Job3:12.t1	Paragraph Start					
+Job3:12	Job3:12.t2	word	Why	H4069	Job3:12.1		
+Job3:12	Job3:12.t3	word	were	H1290	Job3:12.4		
+Job3:12	Job3:12.t4	word	there	H1290	Job3:12.4		
+Job3:12	Job3:12.t5	word	knees	H1290	Job3:12.4		
+Job3:12	Job3:12.t6	word	to	H6923	Job3:12.2		
+Job3:12	Job3:12.t7	word	receive	H6923	Job3:12.2		
+Job3:12	Job3:12.t8	word	me,	H6923	Job3:12.3		
+Job3:12	Job3:12.t9	Paragraph Start					
+Job3:12	Job3:12.t10	word	[and]	H4100	None		
+Job3:12	Job3:12.t11	word	breasts	H7699	Job3:12.8		
+Job3:12	Job3:12.t12	word	that	H3588	Job3:12.9		
+Job3:12	Job3:12.t13	word	I	H3243	Job3:12.10		
+Job3:12	Job3:12.t14	word	should	H3243	Job3:12.10		
+Job3:12	Job3:12.t15	word	be	H3243	Job3:12.10		
+Job3:12	Job3:12.t16	word	nursed?	H3243	Job3:12.10		
+Job3:13	Job3:13.t1	Paragraph Start					
+Job3:13	Job3:13.t2	word	For	H3588	Job3:13.1		
+Job3:13	Job3:13.t3	word	now	H6258	Job3:13.3		
+Job3:13	Job3:13.t4	word	I	H7901	Job3:13.4		
+Job3:13	Job3:13.t5	word	would	H7901	Job3:13.4		
+Job3:13	Job3:13.t6	word	be	H7901	Job3:13.4		
+Job3:13	Job3:13.t7	word	lying	H7901	Job3:13.4		
+Job3:13	Job3:13.t8	word	down	H7901	Job3:13.4		
+Job3:13	Job3:13.t9	word	in	H8252	Job3:13.6		
+Job3:13	Job3:13.t10	word	peace;	H8252	Job3:13.6		
+Job3:13	Job3:13.t11	Paragraph Start					
+Job3:13	Job3:13.t12	word	I	H3462	Job3:13.7		
+Job3:13	Job3:13.t13	word	would	H3462	Job3:13.7		
+Job3:13	Job3:13.t14	word	be	H3462	Job3:13.7		
+Job3:13	Job3:13.t15	word	asleep	H3462	Job3:13.7		
+Job3:13	Job3:13.t16	word	and	H227	Job3:13.8		
+Job3:13	Job3:13.t17	word	at	H5117	Job3:13.10		
+Job3:13	Job3:13.t18	word	rest	H5117	Job3:13.10		
+Job3:14	Job3:14.t1	Paragraph Start					
+Job3:14	Job3:14.t2	word	with	H5973	Job3:14.1		
+Job3:14	Job3:14.t3	word	kings	H4428	Job3:14.3		
+Job3:14	Job3:14.t4	word	and	H3289	Job3:14.4		
+Job3:14	Job3:14.t5	word	counselors	H3289	Job3:14.5		
+Job3:14	Job3:14.t6	word	of	H776	Job3:14.6		
+Job3:14	Job3:14.t7	word	the	H776			Job3:14.7
+Job3:14	Job3:14.t8	word	earth,	H776	Job3:14.6		
+Job3:14	Job3:14.t9	Paragraph Start					
+Job3:14	Job3:14.t10	word	who	H1129	Job3:14.8		
+Job3:14	Job3:14.t11	word	built	H1129	Job3:14.8		
+Job3:14	Job3:14.t12	word	for		Job3:14.10		
+Job3:14	Job3:14.t13	word	themselves		Job3:14.11		
+Job3:14	Job3:14.t14	word	cities	H2723	Job3:14.9		
+Job3:14	Job3:14.t15	word	now	H2723	Job3:14.9		
+Job3:14	Job3:14.t16	word	in	H2723	Job3:14.9		
+Job3:14	Job3:14.t17	word	ruins,	H2723	Job3:14.9		
+Job3:15	Job3:15.t1	Paragraph Start					
+Job3:15	Job3:15.t2	word	or	H176	Job3:15.1		
+Job3:15	Job3:15.t3	word	with	H5973	Job3:15.2		
+Job3:15	Job3:15.t4	word	princes	H8269	Job3:15.4		
+Job3:15	Job3:15.t5	word	who	H2091	Job3:15.5		
+Job3:15	Job3:15.t6	word	had	H2091	Job3:15.5		
+Job3:15	Job3:15.t7	word	gold,	H2091	Job3:15.5		
+Job3:15	Job3:15.t8	Paragraph Start					
+Job3:15	Job3:15.t9	word	who	H4390	Job3:15.9		
+Job3:15	Job3:15.t10	word	filled	H4390	Job3:15.9		
+Job3:15	Job3:15.t11	word	their	H1004	Job3:15.11		
+Job3:15	Job3:15.t12	word	houses	H1004	Job3:15.10		
+Job3:15	Job3:15.t13	word	with	H3701	Job3:15.12		
+Job3:15	Job3:15.t14	word	silver.	H3701	Job3:15.12		
+Job3:16	Job3:16.t1	Paragraph Start					
+Job3:16	Job3:16.t2	word	Or	H176	Job3:16.1		
+Job3:16	Job3:16.t3	word	why	H1961	Job3:16.6		
+Job3:16	Job3:16.t4	word	was	H1961	Job3:16.6		
+Job3:16	Job3:16.t5	word	I	H3808	Job3:16.5		
+Job3:16	Job3:16.t6	word	not	H3808	Job3:16.5		
+Job3:16	Job3:16.t7	word	hidden	H2934	Job3:16.4		
+Job3:16	Job3:16.t8	word	like	H5309	Job3:16.2		
+Job3:16	Job3:16.t9	word	a	H5309	None		
+Job3:16	Job3:16.t10	word	stillborn	H5309	Job3:16.3		
+Job3:16	Job3:16.t11	word	child,	H5309	Job3:16.3		
+Job3:16	Job3:16.t12	Paragraph Start					
+Job3:16	Job3:16.t13	word	like	H5768	Job3:16.7		
+Job3:16	Job3:16.t14	word	an	H5768	None		
+Job3:16	Job3:16.t15	word	infant	H5768	Job3:16.8		
+Job3:16	Job3:16.t16	word	who	H3808	Job3:16.9		
+Job3:16	Job3:16.t17	word	never	H3808	Job3:16.9		
+Job3:16	Job3:16.t18	word	sees	H7200	Job3:16.11		
+Job3:16	Job3:16.t19	word	daylight?	H216	Job3:16.12		
+Job3:17	Job3:17.t1	Paragraph Start					
+Job3:17	Job3:17.t2	word	There	H8033	Job3:17.1		
+Job3:17	Job3:17.t3	word	the	H7563	None		
+Job3:17	Job3:17.t4	word	wicked	H7563	Job3:17.2		
+Job3:17	Job3:17.t5	word	cease	H2308	Job3:17.3		
+Job3:17	Job3:17.t6	word	from	H7267	Job3:17.4		
+Job3:17	Job3:17.t7	word	raging,	H7267	Job3:17.4		
+Job3:17	Job3:17.t8	Paragraph Start					
+Job3:17	Job3:17.t9	word	and	H8033	Job3:17.5		
+Job3:17	Job3:17.t10	word	there	H8033	Job3:17.6		
+Job3:17	Job3:17.t11	word	the	H3019	None		
+Job3:17	Job3:17.t12	word	weary	H3019	Job3:17.8		
+Job3:17	Job3:17.t13	word	find	H5117	Job3:17.7		
+Job3:17	Job3:17.t14	word	rest.	H5117	Job3:17.7		
+Job3:18	Job3:18.t1	Paragraph Start					
+Job3:18	Job3:18.t2	word	The	H615	None		
+Job3:18	Job3:18.t3	word	captives	H615	Job3:18.2		
+Job3:18	Job3:18.t4	word	enjoy	H3162	Job3:18.1		
+Job3:18	Job3:18.t5	word	their	H7599	Job3:18.3		
+Job3:18	Job3:18.t6	word	ease;	H7599	Job3:18.3		
+Job3:18	Job3:18.t7	Paragraph Start					
+Job3:18	Job3:18.t8	word	they	H3808	Job3:18.3		
+Job3:18	Job3:18.t9	word	do	H3808	Job3:18.4		
+Job3:18	Job3:18.t10	word	not	H3808	Job3:18.4		
+Job3:18	Job3:18.t11	word	hear	H8085	Job3:18.5		
+Job3:18	Job3:18.t12	word	the	H6963	None		
+Job3:18	Job3:18.t13	word	voice	H6963	Job3:18.6		
+Job3:18	Job3:18.t14	word	of	H5065	Job3:18.6		
+Job3:18	Job3:18.t15	word	the	H5065	None		
+Job3:18	Job3:18.t16	word	oppressor.	H5065	Job3:18.7		
+Job3:19	Job3:19.t1	Paragraph Start					
+Job3:19	Job3:19.t2	word	Both	H6996	Job3:19.1		
+Job3:19	Job3:19.t3	word	small	H6996	Job3:19.1		
+Job3:19	Job3:19.t4	word	and	H1419	Job3:19.2		
+Job3:19	Job3:19.t5	word	great	H1419	Job3:19.3		
+Job3:19	Job3:19.t6	word	are	H8033	Job3:19.4		
+Job3:19	Job3:19.t7	word	there,	H8033	Job3:19.4		
+Job3:19	Job3:19.t8	Paragraph Start					
+Job3:19	Job3:19.t9	word	and	H5650	Job3:19.6		
+Job3:19	Job3:19.t10	word	the	H5650	None		
+Job3:19	Job3:19.t11	word	slave	H5650	Job3:19.7		
+Job3:19	Job3:19.t12	word	is	H2670	Job3:19.8		
+Job3:19	Job3:19.t13	word	freed	H2670	Job3:19.8		
+Job3:19	Job3:19.t14	word	from	H113	Job3:19.9		
+Job3:19	Job3:19.t15	word	his	H113	Job3:19.11		
+Job3:19	Job3:19.t16	word	master.	H113	Job3:19.10		
+Job3:20	Job3:20.t1	Paragraph Start					
+Job3:20	Job3:20.t2	word	Why	H4100	Job3:20.2		
+Job3:20	Job3:20.t3	word	is	H216	Job3:20.6		
+Job3:20	Job3:20.t4	word	light	H216	Job3:20.6		
+Job3:20	Job3:20.t5	word	given	H5414	Job3:20.3		
+Job3:20	Job3:20.t6	word	to	H6001	Job3:20.4		
+Job3:20	Job3:20.t7	word	the	H6001	None		
+Job3:20	Job3:20.t8	word	miserable,	H6001	Job3:20.5		
+Job3:20	Job3:20.t9	Paragraph Start					
+Job3:20	Job3:20.t10	word	and	H2416	Job3:20.7		
+Job3:20	Job3:20.t11	word	life	H2416	Job3:20.8		
+Job3:20	Job3:20.t12	word	to	H4751	Job3:20.9		
+Job3:20	Job3:20.t13	word	the	H4751	None		
+Job3:20	Job3:20.t14	word	bitter	H4751	Job3:20.10		
+Job3:20	Job3:20.t15	word	of	H5315	Job3:20.11		
+Job3:20	Job3:20.t16	word	soul,	H5315	Job3:20.11		
+Job3:21	Job3:21.t1	Paragraph Start					
+Job3:21	Job3:21.t2	word	who	H2442	Job3:21.2		
+Job3:21	Job3:21.t3	word	long	H2442	Job3:21.2		
+Job3:21	Job3:21.t4	word	for	H4194	Job3:21.3		
+Job3:21	Job3:21.t5	word	death	H4194	Job3:21.4		
+Job3:21	Job3:21.t6	word	that	H369	Job3:21.6		
+Job3:21	Job3:21.t7	word	does	H369	Job3:21.6		
+Job3:21	Job3:21.t8	word	not	H369	Job3:21.6		
+Job3:21	Job3:21.t9	word	come,	H369	Job3:21.6		
+Job3:21	Job3:21.t10	Paragraph Start					
+Job3:21	Job3:21.t11	word	and	H2658	Job3:21.8		
+Job3:21	Job3:21.t12	word	search	H2658	Job3:21.9		
+Job3:21	Job3:21.t13	word	for	H2658	Job3:21.9		
+Job3:21	Job3:21.t14	word	it	H2658	Job3:21.10		
+Job3:21	Job3:21.t15	word	like	H4301	Job3:21.11		
+Job3:21	Job3:21.t16	word	hidden	H4301	Job3:21.12		
+Job3:21	Job3:21.t17	word	treasure,	H4301	Job3:21.12		
+Job3:22	Job3:22.t1	Paragraph Start					
+Job3:22	Job3:22.t2	word	who	H8056	Job3:22.2		
+Job3:22	Job3:22.t3	word	rejoice	H8056	Job3:22.2		
+Job3:22	Job3:22.t4	word	and	H1524	Job3:22.5		
+Job3:22	Job3:22.t5	word	greatly	H1524	Job3:22.5		
+Job3:22	Job3:22.t6	word	exult	H7797	Job3:22.6		
+Job3:22	Job3:22.t7	Paragraph Start					
+Job3:22	Job3:22.t8	word	when	H3588	Job3:22.7		
+Job3:22	Job3:22.t9	word	they	H4672	Job3:22.8		
+Job3:22	Job3:22.t10	word	reach	H4672	Job3:22.8		
+Job3:22	Job3:22.t11	word	the	H6913			Job3:22.1
+Job3:22	Job3:22.t12	word	grave?	H6913	Job3:22.10		
+Job3:23	Job3:23.t1	Paragraph Start					
+Job3:23	Job3:23.t2	word	Why	H1397	Job3:23.2		
+Job3:23	Job3:23.t3	word	is	H1397	Job3:23.2		
+Job3:23	Job3:23.t4	word	life	H1397	Job3:23.2		
+Job3:23	Job3:23.t5	word	given	H1397	Job3:23.2		
+Job3:23	Job3:23.t6	word	to	H1397	Job3:23.1		
+Job3:23	Job3:23.t7	word	a	H1397	None		
+Job3:23	Job3:23.t8	word	man	H1397	Job3:23.2		
+Job3:23	Job3:23.t9	word	whose	H834	Job3:23.3		
+Job3:23	Job3:23.t10	word	way	H1870	Job3:23.5		
+Job3:23	Job3:23.t11	word	is	H5641	Job3:23.7		
+Job3:23	Job3:23.t12	word	hidden,	H5641	Job3:23.7		
+Job3:23	Job3:23.t13	Paragraph Start					
+Job3:23	Job3:23.t14	word	whom	H433	Job3:23.10		
+Job3:23	Job3:23.t15	word	God	H433	Job3:23.10		
+Job3:23	Job3:23.t16	word	has	H5526	Job3:23.9		
+Job3:23	Job3:23.t17	word	hedged	H5526	Job3:23.9		
+Job3:23	Job3:23.t18	word	in?	H5526	Job3:23.9		
+Job3:24	Job3:24.t1	Paragraph Start					
+Job3:24	Job3:24.t2	word	I	H585	Job3:24.7		
+Job3:24	Job3:24.t3	word	sigh	H585	Job3:24.7		
+Job3:24	Job3:24.t4	word	when	H3588	Job3:24.1		
+Job3:24	Job3:24.t5	word	food	H3899	Job3:24.5		
+Job3:24	Job3:24.t6	word	is	H935	Job3:24.9		
+Job3:24	Job3:24.t7	word	put	H935	Job3:24.9		
+Job3:24	Job3:24.t8	word	before	H6440	Job3:24.4		
+Job3:24	Job3:24.t9	word	me,	H6440	Job3:24.4		
+Job3:24	Job3:24.t10	Paragraph Start					
+Job3:24	Job3:24.t11	word	and	H7581	Job3:24.10		
+Job3:24	Job3:24.t12	word	my	H7581	Job3:24.15		
+Job3:24	Job3:24.t13	word	groans	H7581	Job3:24.14		
+Job3:24	Job3:24.t14	word	pour	H5413	Job3:24.11		
+Job3:24	Job3:24.t15	word	out	H5413	Job3:24.11		
+Job3:24	Job3:24.t16	word	like	H4325	Job3:24.12		
+Job3:24	Job3:24.t17	word	water.	H4325	Job3:24.13		
+Job3:25	Job3:25.t1	Paragraph Start					
+Job3:25	Job3:25.t2	word	For	H3588	Job3:25.1		
+Job3:25	Job3:25.t3	word	the	H6343	None		
+Job3:25	Job3:25.t4	word	thing	H6343	Job3:25.2		
+Job3:25	Job3:25.t5	word	I	H6342	Job3:25.3		
+Job3:25	Job3:25.t6	word	feared	H6342	Job3:25.3		
+Job3:25	Job3:25.t7	word	has	H857	Job3:25.5		
+Job3:25	Job3:25.t8	word	overtaken	H857	Job3:25.5		
+Job3:25	Job3:25.t9	word	me,	H857	Job3:25.6		
+Job3:25	Job3:25.t10	Paragraph Start					
+Job3:25	Job3:25.t11	word	and	H834	Job3:25.7		
+Job3:25	Job3:25.t12	word	what	H834	Job3:25.8		
+Job3:25	Job3:25.t13	word	I	H3025	Job3:25.9		
+Job3:25	Job3:25.t14	word	dreaded	H3025	Job3:25.9		
+Job3:25	Job3:25.t15	word	has	H935	Job3:25.10		
+Job3:25	Job3:25.t16	word	befallen	H935	Job3:25.10		
+Job3:25	Job3:25.t17	word	me.		Job3:25.12		
+Job3:26	Job3:26.t1	Paragraph Start					
+Job3:26	Job3:26.t2	word	I	H3808	Job3:26.1		
+Job3:26	Job3:26.t3	word	am	H3808	Job3:26.1		
+Job3:26	Job3:26.t4	word	not	H3808	Job3:26.1		
+Job3:26	Job3:26.t5	word	at	H7951	Job3:26.2		
+Job3:26	Job3:26.t6	word	ease	H7951	Job3:26.2		
+Job3:26	Job3:26.t7	word	or	H8252	Job3:26.4		
+Job3:26	Job3:26.t8	word	quiet;	H8252	Job3:26.6		
+Job3:26	Job3:26.t9	Paragraph Start					
+Job3:26	Job3:26.t10	word	I	H3808	Job3:26.5		
+Job3:26	Job3:26.t11	word	have	H3808	Job3:26.5		
+Job3:26	Job3:26.t12	word	no	H3808	Job3:26.5		
+Job3:26	Job3:26.t13	word	rest,	H5117	Job3:26.10		
+Job3:26	Job3:26.t14	word	for	H7267	Job3:26.11		
+Job3:26	Job3:26.t15	word	trouble	H7267	Job3:26.13		
+Job3:26	Job3:26.t16	word	has	H935	Job3:26.12		
+Job3:26	Job3:26.t17	word	come.”	H935	Job3:26.12		

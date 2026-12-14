@@ -27,6 +27,7 @@
 		"prepare": "husky",
 		"pre-deploy": "node scripts/pre-deploy.mjs",
 		"phasing": "tsx src/phasingScripts/phasing.ts",
+		"p1-canonical": "tsx src/phasingScripts/phase1FromCanonical.ts",
 		"p1a-2": "tsx src/phasingScripts/phase1aTo2.ts",
 		"p1b-2": "tsx src/phasingScripts/phase1bTo2.ts",
 		"p1b-review": "tsx src/phasingScripts/generateAlignmentDoubleCheck.ts",

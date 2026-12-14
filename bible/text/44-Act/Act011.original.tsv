@@ -1,0 +1,544 @@
+verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	punctuation	language	source	root_gloss	root_translit	root_script	substitution	sense	meaning_variants
+Act11:1	1	Act11:1.01		Ἤκουσαν	Ēkousan	HEARD	G0191	1	V-AAI-3P		Greek	Virtually all manuscripts						
+Act11:1	1	Act11:1.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Act11:1	1	Act11:1.03		οἱ	hoi	THE	G3588	3	T-NPM		Greek	Virtually all manuscripts						
+Act11:1	1	Act11:1.04		ἀπόστολοι	apostoloi	APOSTLES	G0652	4	N-NPM		Greek	Virtually all manuscripts						
+Act11:1	1	Act11:1.05		καὶ	kai	AND	G2532	5	CONJ		Greek	Virtually all manuscripts						
+Act11:1	1	Act11:1.06		οἱ	hoi	THE	G3588	6	T-NPM		Greek	Virtually all manuscripts						
+Act11:1	1	Act11:1.07		ἀδελφοὶ	adelphoi	BROTHERS	G0080	7	N-NPM		Greek	Virtually all manuscripts						
+Act11:1	1	Act11:1.08		οἱ	hoi	THOSE	G3588	8	T-NPM		Greek	Virtually all manuscripts						
+Act11:1	1	Act11:1.09		ὄντες	ontes	BEING	G1510	9	V-PAP-NPM		Greek	Virtually all manuscripts						
+Act11:1	1	Act11:1.10		κατὰ	kata	IN	G2596	10	PREP		Greek	Virtually all manuscripts						
+Act11:1	1	Act11:1.11		τὴν	tēn	<THE>	G3588	11	T-ASF		Greek	Virtually all manuscripts						
+Act11:1	1	Act11:1.12		Ἰουδαίαν	Ioudaian	JUDEA	G2449	12	N-ASF-L		Greek	Virtually all manuscripts						
+Act11:1	1	Act11:1.13		ὅτι	hoti	THAT	G3754G	13	CONJ		Greek	Virtually all manuscripts						
+Act11:1	1	Act11:1.14		καὶ	kai	ALSO	G2532	14	CONJ		Greek	Virtually all manuscripts						
+Act11:1	1	Act11:1.15		τὰ	ta	THE	G3588	15	T-NPN		Greek	Virtually all manuscripts						
+Act11:1	1	Act11:1.16		ἔθνη	ethnē	GENTILES	G1484	16	N-NPN		Greek	Virtually all manuscripts						
+Act11:1	1	Act11:1.17		ἐδέξαντο	edexanto	RECEIVED	G1209	17	V-ADI-3P		Greek	Virtually all manuscripts						
+Act11:1	1	Act11:1.18		τὸν	ton	THE	G3588	18	T-ASM		Greek	Virtually all manuscripts						
+Act11:1	1	Act11:1.19		λόγον	logon	WORD	G3056	19	N-ASM		Greek	Virtually all manuscripts						
+Act11:1	1	Act11:1.20		τοῦ	tou	<THE>	G3588	20	T-GSM		Greek	Virtually all manuscripts						
+Act11:1	1	Act11:1.21		θεοῦ.¶	theou	OF GOD.	G2316	21	N-GSM-T		Greek	Virtually all manuscripts						
+Act11:2	2	Act11:2.01		Καὶ	Kai	AND	G2532	1	CONJ		Greek	Common manuscripts, not early or outlier						
+Act11:2	2	Act11:2.02		Ὅτε	Hote	WHEN	G3753	2	CONJ		Greek	Virtually all manuscripts						
+Act11:2	2	Act11:2.03		δὲ	de	ALSO	G1161	3	CONJ		Greek	Early and outlier manuscripts, not common						
+Act11:2	2	Act11:2.04		ἀνέβη	anebē	WENT UP	G0305	4	V-2AAI-3S		Greek	Virtually all manuscripts						
+Act11:2	2	Act11:2.05		Πέτρος	Petros	PETER	G4074G	5	N-NSM-P		Greek	Virtually all manuscripts						
+Act11:2	2	Act11:2.06		εἰς	eis	TO	G1519	6	PREP		Greek	Virtually all manuscripts						
+Act11:2	2	Act11:2.07		Ἰερουσαλήμ,	Ierousalēm	JERUSALEM,	G2419	7	N-ASF-L		Greek	Early manuscripts, not common or outlier						
+Act11:2	2	Act11:2.08		διεκρίνοντο	diekrinonto	WERE CONTENDING	G1252	8	V-IMI-3P		Greek	Virtually all manuscripts						
+Act11:2	2	Act11:2.09		πρὸς	pros	WITH	G4314	9	PREP		Greek	Virtually all manuscripts						
+Act11:2	2	Act11:2.10		αὐτὸν	auton	HIM	G0846	10	P-ASM		Greek	Virtually all manuscripts						
+Act11:2	2	Act11:2.11		οἱ	hoi	THOSE	G3588	11	T-NPM		Greek	Virtually all manuscripts						
+Act11:2	2	Act11:2.12		ἐκ	ek	OF	G1537	12	PREP		Greek	Virtually all manuscripts						
+Act11:2	2	Act11:2.13		περιτομῆς	peritomēs	[THE] CIRCUMCISION	G4061	13	N-GSF		Greek	Virtually all manuscripts						
+Act11:3	3	Act11:3.01		λέγοντες	legontes	SAYING	G3004G	1	V-PAP-NPM		Greek	Virtually all manuscripts						
+Act11:3	3	Act11:3.02		ὅτι	hoti	THAT	G3754G	2	CONJ		Greek	Virtually all manuscripts						
+Act11:3	3	Act11:3.03		εἰσῆλθες	eisēlthes	YOU ENTERED	G1525	3	V-2AAI-2S		Greek	Early and common manuscripts, not outlier						
+Act11:3	3	Act11:3.04		πρὸς	pros	TO	G4314	4	PREP		Greek	Virtually all manuscripts						
+Act11:3	3	Act11:3.05		ἄνδρας	andras	MEN	G0435G	5	N-APM		Greek	Virtually all manuscripts						
+Act11:3	3	Act11:3.06		ἀκροβυστίαν	akrobustian	UNCIRCUMCISION	G0203	6	N-ASF		Greek	Virtually all manuscripts						
+Act11:3	3	Act11:3.07		ἔχοντας	echontas	HAVING	G2192	7	V-PAP-APM		Greek	Virtually all manuscripts						
+Act11:3	3	Act11:3.08		καὶ	kai	AND	G2532	8	CONJ		Greek	Virtually all manuscripts						
+Act11:3	3	Act11:3.09		συνέφαγες	sunephages	YOU ATE WITH	G4906	9	V-2AAI-2S		Greek	Early and common manuscripts, not outlier						
+Act11:3	3	Act11:3.10		αὐτοῖς.	autois	THEM.	G0846	10	P-DPM		Greek	Virtually all manuscripts						
+Act11:4	4	Act11:4.01		ἀρξάμενος	arxamenos	HAVING BEGUN	G0757	1	V-AMP-NSM		Greek	Virtually all manuscripts						
+Act11:4	4	Act11:4.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Act11:4	4	Act11:4.03		ὁ	ho	<THE>	G3588	3	T-NSM		Greek	Common manuscripts, not early or outlier						
+Act11:4	4	Act11:4.04		Πέτρος	Petros	PETER	G4074G	4	N-NSM-P		Greek	Virtually all manuscripts						
+Act11:4	4	Act11:4.05		ἐξετίθετο	exetitheto	HE WAS EXPLAINING [IT]	G1620	5	V-IMI-3S		Greek	Virtually all manuscripts						
+Act11:4	4	Act11:4.06		αὐτοῖς	autois	TO THEM	G0846	6	P-DPM		Greek	Virtually all manuscripts						
+Act11:4	4	Act11:4.07		καθεξῆς	kathexēs	IN ORDER	G2517	7	ADV		Greek	Virtually all manuscripts						
+Act11:4	4	Act11:4.08		λέγων·	legōn	SAYING;	G3004G	8	V-PAP-NSM		Greek	Virtually all manuscripts						
+Act11:5	5	Act11:5.01		ἐγὼ	egō	I MYSELF	G1473	1	P-1NS		Greek	Virtually all manuscripts						
+Act11:5	5	Act11:5.02		ἤμην	ēmēn	WAS	G1510	2	V-IMI-1S		Greek	Virtually all manuscripts						
+Act11:5	5	Act11:5.03		ἐν	en	IN	G1722	3	PREP		Greek	Virtually all manuscripts						
+Act11:5	5	Act11:5.04		πόλει	polei	[THE] CITY	G4172	4	N-DSF		Greek	Virtually all manuscripts						
+Act11:5	5	Act11:5.05		Ἰόππῃ	Ioppē	OF JOPPA	G2445	5	N-DSF-L		Greek	Virtually all manuscripts						
+Act11:5	5	Act11:5.06		προσευχόμενος	proseuchomenos	PRAYING	G4336	6	V-PNP-NSM		Greek	Virtually all manuscripts						
+Act11:5	5	Act11:5.07		καὶ	kai	AND	G2532	7	CONJ		Greek	Virtually all manuscripts						
+Act11:5	5	Act11:5.08		εἶδον	eidon	I SAW	G1492H	8	V-2AAI-1S		Greek	Virtually all manuscripts						
+Act11:5	5	Act11:5.09		ἐν	en	IN	G1722	9	PREP		Greek	Virtually all manuscripts						
+Act11:5	5	Act11:5.10		ἐκστάσει	ekstasei	A TRANCE	G1611	10	N-DSF		Greek	Virtually all manuscripts						
+Act11:5	5	Act11:5.11		ὅραμα	horama	A VISION	G3705	11	N-ASN		Greek	Virtually all manuscripts						
+Act11:5	5	Act11:5.12		καταβαῖνον	katabainon	DESCENDING	G2597	12	V-PAP-ASN		Greek	Virtually all manuscripts						
+Act11:5	5	Act11:5.13		σκεῦός	skeuos	A VESSEL	G4632	13	N-ASN		Greek	Virtually all manuscripts						
+Act11:5	5	Act11:5.14		τι	ti	CERTAIN	G5100	14	X-ASN		Greek	Virtually all manuscripts						
+Act11:5	5	Act11:5.15		ὡς	hōs	LIKE	G5613	15	PRT		Greek	Virtually all manuscripts						
+Act11:5	5	Act11:5.16		ὀθόνην	othonēn	A SHEET	G3607	16	N-ASF		Greek	Virtually all manuscripts						
+Act11:5	5	Act11:5.17		μεγάλην	megalēn	GREAT	G3173	17	A-ASF		Greek	Virtually all manuscripts						
+Act11:5	5	Act11:5.18		τέσσαρσιν	tessarsin	BY FOUR	G5064	18	A-DPF		Greek	Virtually all manuscripts						
+Act11:5	5	Act11:5.19		ἀρχαῖς	archais	CORNERS	G0746	19	N-DPF		Greek	Virtually all manuscripts						
+Act11:5	5	Act11:5.20		καθιεμένην	kathiemenēn	BEING LET DOWN	G2524	20	V-PPP-ASF		Greek	Virtually all manuscripts						
+Act11:5	5	Act11:5.21		ἐκ	ek	OUT OF	G1537	21	PREP		Greek	Virtually all manuscripts						
+Act11:5	5	Act11:5.22		τοῦ	tou	<THE>	G3588	22	T-GSM		Greek	Virtually all manuscripts						
+Act11:5	5	Act11:5.23		οὐρανοῦ,	ouranou	HEAVEN,	G3772	23	N-GSM		Greek	Virtually all manuscripts						
+Act11:5	5	Act11:5.24		καὶ	kai	AND	G2532	24	CONJ		Greek	Virtually all manuscripts						
+Act11:5	5	Act11:5.25		ἦλθεν	ēlthen	IT CAME DOWN	G2064	25	V-2AAI-3S		Greek	Virtually all manuscripts						
+Act11:5	5	Act11:5.26		ἄχρι	achri	AS FAR AS	G0891	26	PREP		Greek	Virtually all manuscripts						
+Act11:5	5	Act11:5.27		ἐμοῦ·	emou	ME;	G1473	27	S-1SGSN		Greek	Virtually all manuscripts						
+Act11:6	6	Act11:6.01		εἰς	eis	ON	G1519	1	PREP		Greek	Virtually all manuscripts						
+Act11:6	6	Act11:6.02		ἣν	hēn	IT	G3739	2	R-ASF		Greek	Virtually all manuscripts						
+Act11:6	6	Act11:6.03		ἀτενίσας	atenisas	HAVING LOOKED INTENTLY	G0816	3	V-AAP-NSM		Greek	Virtually all manuscripts						
+Act11:6	6	Act11:6.04		κατενόουν	katenooun	I WAS OBSERVING [IT]	G2657	4	V-IAI-1S		Greek	Virtually all manuscripts						
+Act11:6	6	Act11:6.05		καὶ	kai	AND	G2532	5	CONJ		Greek	Virtually all manuscripts						
+Act11:6	6	Act11:6.06		εἶδον	eidon	I SAW	G1492H	6	V-2AAI-1S		Greek	Virtually all manuscripts						
+Act11:6	6	Act11:6.07		τὰ	ta	THE	G3588	7	T-APN		Greek	Virtually all manuscripts						
+Act11:6	6	Act11:6.08		τετράποδα	tetrapoda	QUADRUPEDS	G5074	8	A-APN		Greek	Virtually all manuscripts						
+Act11:6	6	Act11:6.09		τῆς	tēs	OF THE	G3588	9	T-GSF		Greek	Virtually all manuscripts						
+Act11:6	6	Act11:6.10		γῆς	gēs	EARTH	G1093H	10	N-GSF		Greek	Virtually all manuscripts						
+Act11:6	6	Act11:6.11		καὶ	kai	AND	G2532	11	CONJ		Greek	Virtually all manuscripts						
+Act11:6	6	Act11:6.12		τὰ	ta	THE	G3588	12	T-APN		Greek	Virtually all manuscripts						
+Act11:6	6	Act11:6.13		θηρία	thēria	WILD BEASTS	G2342	13	N-APN		Greek	Virtually all manuscripts						
+Act11:6	6	Act11:6.14		καὶ	kai	AND	G2532	14	CONJ		Greek	Virtually all manuscripts						
+Act11:6	6	Act11:6.15		τὰ	ta	THE	G3588	15	T-APN		Greek	Virtually all manuscripts						
+Act11:6	6	Act11:6.16		ἑρπετὰ	herpeta	CREEPING THINGS	G2062	16	N-APN		Greek	Virtually all manuscripts						
+Act11:6	6	Act11:6.17		καὶ	kai	AND	G2532	17	CONJ		Greek	Virtually all manuscripts						
+Act11:6	6	Act11:6.18		τὰ	ta	THE	G3588	18	T-APN		Greek	Virtually all manuscripts						
+Act11:6	6	Act11:6.19		πετεινὰ	peteina	BIRDS	G4071	19	N-APN		Greek	Virtually all manuscripts						
+Act11:6	6	Act11:6.20		τοῦ	tou	OF THE	G3588	20	T-GSM		Greek	Virtually all manuscripts						
+Act11:6	6	Act11:6.21		οὐρανοῦ.	ouranou	AIR.	G3772	21	N-GSM		Greek	Virtually all manuscripts						
+Act11:7	7	Act11:7.01		ἤκουσα	ēkousa	I HEARD	G0191	1	V-AAI-1S		Greek	Virtually all manuscripts						
+Act11:7	7	Act11:7.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Act11:7	7	Act11:7.03		καὶ	kai	ALSO	G2532	3	CONJ		Greek	Early and outlier manuscripts, not common						
+Act11:7	7	Act11:7.04		φωνῆς	phōnēs	A VOICE	G5456G	4	N-GSF		Greek	Virtually all manuscripts						
+Act11:7	7	Act11:7.05		λεγούσης	legousēs	SAYING	G3004G	5	V-PAP-GSF		Greek	Virtually all manuscripts						
+Act11:7	7	Act11:7.06		μοι·	moi	TO ME;	G3165	6	P-1DS		Greek	Virtually all manuscripts						
+Act11:7	7	Act11:7.07		ἀναστὰς	anastas	HAVING RISEN UP	G0450	7	V-2AAP-NSM		Greek	Virtually all manuscripts						
+Act11:7	7	Act11:7.08		Πέτρε,	Petre	PETER,	G4074G	8	N-VSM-P		Greek	Virtually all manuscripts						
+Act11:7	7	Act11:7.09		θῦσον	thuson	DO KILL	G2380	9	V-AAM-2S		Greek	Virtually all manuscripts						
+Act11:7	7	Act11:7.10		καὶ	kai	AND	G2532	10	CONJ		Greek	Virtually all manuscripts						
+Act11:7	7	Act11:7.11		φάγε.	phage	DO EAT.	G5315	11	V-AAM-2S		Greek	Virtually all manuscripts						
+Act11:8	8	Act11:8.01		εἶπον	eipon	I SAID	G2036	1	V-2AAI-1S		Greek	Virtually all manuscripts						
+Act11:8	8	Act11:8.02		δέ·	de	HOWEVER;	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Act11:8	8	Act11:8.03		μηδαμῶς,	mēdamōs	IN NO WAY,	G3365	3	PRT-N		Greek	Virtually all manuscripts						
+Act11:8	8	Act11:8.04		κύριε·	kurie	LORD;	G2962G	4	N-VSM-T		Greek	Virtually all manuscripts						
+Act11:8	8	Act11:8.05		ὅτι	hoti	FOR	G3754H	5	CONJ		Greek	Virtually all manuscripts						
+Act11:8	8	Act11:8.06		πᾶν	pan	EVERY	G3956	6	A-NSN		Greek	Common manuscripts, not early or outlier						
+Act11:8	8	Act11:8.07		κοινὸν	koinon	COMMON	G2839G	7	A-NSN		Greek	Virtually all manuscripts						
+Act11:8	8	Act11:8.08		ἢ	ē	OR	G2228	8	CONJ		Greek	Virtually all manuscripts						
+Act11:8	8	Act11:8.09		ἀκάθαρτον	akatharton	UNCLEAN	G0169	9	A-NSN		Greek	Virtually all manuscripts						
+Act11:8	8	Act11:8.10		οὐδέποτε	oudepote	NOTHING EVER	G3763	10	ADV-N		Greek	Virtually all manuscripts						
+Act11:8	8	Act11:8.11		εἰσῆλθεν	eisēlthen	HAS ENTERED	G1525	11	V-2AAI-3S		Greek	Virtually all manuscripts						
+Act11:8	8	Act11:8.12		εἰς	eis	INTO	G1519	12	PREP		Greek	Virtually all manuscripts						
+Act11:8	8	Act11:8.13		τὸ	to	THE	G3588	13	T-ASN		Greek	Virtually all manuscripts						
+Act11:8	8	Act11:8.14		στόμα	stoma	MOUTH	G4750	14	N-ASN		Greek	Virtually all manuscripts						
+Act11:8	8	Act11:8.15		μου.	mou	OF MINE.	G3165	15	P-1GS		Greek	Virtually all manuscripts						
+Act11:9	9	Act11:9.01		ἀπεκρίθη	apekrithē	ANSWERED	G0611	1	V-ADI-3S		Greek	Virtually all manuscripts						
+Act11:9	9	Act11:9.02		δὲ	de	HOWEVER	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Act11:9	9	Act11:9.03		μοι	moi	TO ME	G3165	3	P-1DS		Greek	Common manuscripts, not early or outlier						
+Act11:9	9	Act11:9.04		φωνὴ	phōnē	[THE] VOICE	G5456G	4	N-NSF		Greek	Virtually all manuscripts						
+Act11:9	9	Act11:9.05		ἐκ	ek	FOR	G1537	5	PREP		Greek	Virtually all manuscripts						
+Act11:9	9	Act11:9.06		δευτέρου	deuterou	A SECOND [TIME]	G1208	6	A-GSN		Greek	Virtually all manuscripts						
+Act11:9	9	Act11:9.07		ἐκ	ek	OUT OF	G1537	7	PREP		Greek	Virtually all manuscripts						
+Act11:9	9	Act11:9.08		τοῦ	tou	<THE>	G3588	8	T-GSM		Greek	Virtually all manuscripts						
+Act11:9	9	Act11:9.09		οὐρανοῦ·	ouranou	HEAVEN;	G3772	9	N-GSM		Greek	Virtually all manuscripts						
+Act11:9	9	Act11:9.10		ἃ	ha	WHAT	G3739	10	R-APN		Greek	Virtually all manuscripts						
+Act11:9	9	Act11:9.11		ὁ	ho	<THE>	G3588	11	T-NSM		Greek	Virtually all manuscripts						
+Act11:9	9	Act11:9.12		θεὸς	theos	GOD	G2316	12	N-NSM-T		Greek	Virtually all manuscripts						
+Act11:9	9	Act11:9.13		ἐκαθάρισεν,	ekatharisen	HAS CLEANSED,	G2511	13	V-AAI-3S		Greek	Virtually all manuscripts						
+Act11:9	9	Act11:9.14		σὺ	su	YOU YOURSELF	G4771	14	P-2NS		Greek	Virtually all manuscripts						
+Act11:9	9	Act11:9.15		μὴ	mē	NOT	G3361	15	PRT-N		Greek	Virtually all manuscripts						
+Act11:9	9	Act11:9.16		κοίνου.	koinou	DO CALL UNHOLY.	G2840	16	V-PAM-2S		Greek	Virtually all manuscripts						
+Act11:10	10	Act11:10.01		τοῦτο	touto	THIS	G3778	1	D-NSN		Greek	Virtually all manuscripts						
+Act11:10	10	Act11:10.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Act11:10	10	Act11:10.03		ἐγένετο	egeneto	HAPPENED	G1096	3	V-2ADI-3S		Greek	Virtually all manuscripts						
+Act11:10	10	Act11:10.04		ἐπὶ	epi	ON	G1909	4	PREP		Greek	Virtually all manuscripts						
+Act11:10	10	Act11:10.05		τρίς,	tris	THREE TIMES,	G5151	5	ADV		Greek	Virtually all manuscripts						
+Act11:10	10	Act11:10.06		καὶ	kai	AND	G2532	6	CONJ		Greek	Virtually all manuscripts						
+Act11:10	10	Act11:10.07		ἀνεσπάσθη	anespasthē	WAS DRAWN UP	G0385	7	V-API-3S		Greek	Virtually all manuscripts						
+Act11:10	10	Act11:10.08		πάλιν	palin	AGAIN	G3825	8	ADV		Greek	Virtually all manuscripts						
+Act11:10	10	Act11:10.09		ἅπαντα	hapanta	ALL	G0537	9	A-NPN		Greek	Virtually all manuscripts						
+Act11:10	10	Act11:10.10		εἰς	eis	INTO	G1519	10	PREP		Greek	Virtually all manuscripts						
+Act11:10	10	Act11:10.11		τὸν	ton	<THE>	G3588	11	T-ASM		Greek	Virtually all manuscripts						
+Act11:10	10	Act11:10.12		οὐρανόν.	ouranon	HEAVEN.	G3772	12	N-ASM		Greek	Virtually all manuscripts						
+Act11:11	11	Act11:11.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Act11:11	11	Act11:11.02		ἰδοὺ	idou	BEHOLD	G2400	2	INJ		Greek	Virtually all manuscripts						
+Act11:11	11	Act11:11.03		ἐξαυτῆς	exautēs	IMMEDIATELY	G1824	3	ADV		Greek	Virtually all manuscripts						
+Act11:11	11	Act11:11.04		τρεῖς	treis	THREE	G5140	4	A-NPM		Greek	Virtually all manuscripts						
+Act11:11	11	Act11:11.05		ἄνδρες	andres	MEN	G0435G	5	N-NPM		Greek	Virtually all manuscripts						
+Act11:11	11	Act11:11.06		ἐπέστησαν	epestēsan	STOOD	G2186	6	V-2AAI-3P		Greek	Virtually all manuscripts						
+Act11:11	11	Act11:11.07		ἐπὶ	epi	AT	G1909	7	PREP		Greek	Virtually all manuscripts						
+Act11:11	11	Act11:11.08		τὴν	tēn	THE	G3588	8	T-ASF		Greek	Virtually all manuscripts						
+Act11:11	11	Act11:11.09		οἰκίαν	oikian	HOUSE	G3614G	9	N-ASF		Greek	Virtually all manuscripts						
+Act11:11	11	Act11:11.10		ἐν	en	IN	G1722	10	PREP		Greek	Virtually all manuscripts						
+Act11:11	11	Act11:11.11		ᾗ	hē	WHICH	G3739	11	R-DSF		Greek	Virtually all manuscripts						
+Act11:11	11	Act11:11.12		ἦμεν	ēmen	I WAS	G1510	12	V-IAI-1P		Greek	Early manuscripts, not common or outlier						
+Act11:11	11	Act11:11.13		ἀπεσταλμένοι	apestalmenoi	SENT	G0649	13	V-RPP-NPM		Greek	Virtually all manuscripts						
+Act11:11	11	Act11:11.14		ἀπὸ	apo	FROM	G0575	14	PREP		Greek	Virtually all manuscripts						
+Act11:11	11	Act11:11.15		Καισαρείας	Kaisareias	CAESAREA	G2542H	15	N-GSF-L		Greek	Virtually all manuscripts						
+Act11:11	11	Act11:11.16		πρός	pros	TO	G4314	16	PREP		Greek	Virtually all manuscripts						
+Act11:11	11	Act11:11.17		με.	me	ME.	G3165	17	P-1AS		Greek	Virtually all manuscripts						
+Act11:12	12	Act11:12.01		εἶπεν	eipen	TOLD	G2036	1	V-2AAI-3S		Greek	Virtually all manuscripts						
+Act11:12	12	Act11:12.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Act11:12	12	Act11:12.03		τὸ	to	THE	G3588	3	T-NSN		Greek	Virtually all manuscripts						
+Act11:12	12	Act11:12.04		πνεῦμά	pneuma	SPIRIT	G4151G	4	N-NSN		Greek	Virtually all manuscripts						
+Act11:12	12	Act11:12.05		μοι	moi	TO ME	G3165	5	P-1DS		Greek	Virtually all manuscripts						
+Act11:12	12	Act11:12.06		συνελθεῖν	sunelthein	TO GO WITH	G4905	6	V-2AAN		Greek	Virtually all manuscripts						
+Act11:12	12	Act11:12.07		αὐτοῖς	autois	THEM	G0846	7	P-DPM		Greek	Virtually all manuscripts						
+Act11:12	12	Act11:12.08		μηδὲν	mēden	NOT	G3367	8	A-ASN-N		Greek	Virtually all manuscripts						
+Act11:12	12	Act11:12.09		διακρίναντα.	diakrinanta	HAVING DISCRIMINATED.	G1252	9	V-AAP-ASM		Greek	Early manuscripts, not common or outlier						
+Act11:12	12	Act11:12.10		ἦλθον	ēlthon	WENT	G2064	10	V-2AAI-3P		Greek	Virtually all manuscripts						
+Act11:12	12	Act11:12.11		δὲ	de	NOW	G1161	11	CONJ		Greek	Virtually all manuscripts						
+Act11:12	12	Act11:12.12		σὺν	sun	WITH	G4862	12	PREP		Greek	Virtually all manuscripts						
+Act11:12	12	Act11:12.13		ἐμοὶ	emoi	ME MYSELF	G1473	13	P-1DS		Greek	Virtually all manuscripts						
+Act11:12	12	Act11:12.14		καὶ	kai	ALSO	G2532	14	CONJ		Greek	Virtually all manuscripts						
+Act11:12	12	Act11:12.15		οἱ	hoi	<THE>	G3588	15	T-NPM		Greek	Virtually all manuscripts						
+Act11:12	12	Act11:12.16		ἓξ	hex	SIX	G1803	16	A-NUI		Greek	Virtually all manuscripts						
+Act11:12	12	Act11:12.17		ἀδελφοὶ	adelphoi	BROTHERS	G0080	17	N-NPM		Greek	Virtually all manuscripts						
+Act11:12	12	Act11:12.18		οὗτοι,	houtoi	THESE,	G3778	18	D-NPM		Greek	Virtually all manuscripts						
+Act11:12	12	Act11:12.19		καὶ	kai	AND	G2532	19	CONJ		Greek	Virtually all manuscripts						
+Act11:12	12	Act11:12.20		εἰσήλθομεν	eisēlthomen	WE ENTERED	G1525	20	V-2AAI-1P		Greek	Virtually all manuscripts						
+Act11:12	12	Act11:12.21		εἰς	eis	INTO	G1519	21	PREP		Greek	Virtually all manuscripts						
+Act11:12	12	Act11:12.22		τὸν	ton	THE	G3588	22	T-ASM		Greek	Virtually all manuscripts						
+Act11:12	12	Act11:12.23		οἶκον	oikon	HOUSE	G3624G	23	N-ASM		Greek	Virtually all manuscripts						
+Act11:12	12	Act11:12.24		τοῦ	tou	OF THE	G3588	24	T-GSM		Greek	Virtually all manuscripts						
+Act11:12	12	Act11:12.25		ἀνδρός.	andros	MAN.	G0435G	25	N-GSM		Greek	Virtually all manuscripts						
+Act11:13	13	Act11:13.01		ἀπήγγειλεν	apēngeilen	HE RELATED	G0518	1	V-AAI-3S		Greek	Virtually all manuscripts						
+Act11:13	13	Act11:13.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Early manuscripts, not common or outlier						
+Act11:13	13	Act11:13.03		ἡμῖν	hēmin	TO US	G3165	3	P-1DP		Greek	Virtually all manuscripts						
+Act11:13	13	Act11:13.04		πῶς	pōs	HOW	G4459	4	PRT-I		Greek	Virtually all manuscripts						
+Act11:13	13	Act11:13.05		εἶδεν	eiden	HE HAD SEEN	G1492H	5	V-2AAI-3S		Greek	Virtually all manuscripts						
+Act11:13	13	Act11:13.06		τὸν	ton	THE	G3588	6	T-ASM		Greek	Virtually all manuscripts						
+Act11:13	13	Act11:13.07		ἄγγελον	angelon	ANGEL	G0032G	7	N-ASM		Greek	Virtually all manuscripts						
+Act11:13	13	Act11:13.08		ἐν	en	IN	G1722	8	PREP		Greek	Virtually all manuscripts						
+Act11:13	13	Act11:13.09		τῷ	tō	THE	G3588	9	T-DSM		Greek	Virtually all manuscripts						
+Act11:13	13	Act11:13.10		οἴκῳ	oikō	HOUSE	G3624G	10	N-DSM		Greek	Virtually all manuscripts						
+Act11:13	13	Act11:13.11		αὐτοῦ	autou	OF HIM	G0846	11	P-GSM		Greek	Virtually all manuscripts						
+Act11:13	13	Act11:13.12		σταθέντα	stathenta	HAVING STOOD	G2476	12	V-APP-ASM		Greek	Virtually all manuscripts						
+Act11:13	13	Act11:13.13		καὶ	kai	AND	G2532	13	CONJ		Greek	Virtually all manuscripts						
+Act11:13	13	Act11:13.14		εἰπόντα	eiponta	HAVING SAID	G2036	14	V-2AAP-ASM		Greek	Virtually all manuscripts						
+Act11:13	13	Act11:13.15		αὐτῷ·	autō	TO HIM:	G0846	15	P-DSM		Greek	Common manuscripts, not early or outlier						
+Act11:13	13	Act11:13.16		ἀπόστειλον	aposteilon	DO SEND FORTH	G0649	16	V-AAM-2S		Greek	Virtually all manuscripts						
+Act11:13	13	Act11:13.17		εἰς	eis	TO	G1519	17	PREP		Greek	Virtually all manuscripts						
+Act11:13	13	Act11:13.18		Ἰόππην	Ioppēn	JOPPA	G2445	18	N-ASF-L		Greek	Virtually all manuscripts						
+Act11:13	13	Act11:13.19		ἄνδρας	andras	MEN	G0435G	19	N-APM		Greek	Common manuscripts, not early or outlier						
+Act11:13	13	Act11:13.20		καὶ	kai	AND	G2532	20	CONJ		Greek	Virtually all manuscripts						
+Act11:13	13	Act11:13.21		μετάπεμψαι	metapempsai	DO YOURSELF SEND FOR	G3343	21	V-AMM-2S		Greek	Virtually all manuscripts						
+Act11:13	13	Act11:13.22		Σίμωνα	Simōna	SIMON	G4613O	22	N-ASM-P		Greek	Virtually all manuscripts						
+Act11:13	13	Act11:13.23		τὸν	ton	WHO	G3588	23	T-ASM		Greek	Virtually all manuscripts						
+Act11:13	13	Act11:13.24		ἐπικαλούμενον	epikaloumenon	IS CALLED	G1941	24	V-PEP-ASM		Greek	Virtually all manuscripts						
+Act11:13	13	Act11:13.25		Πέτρον,	Petron	PETER,	G4074G	25	N-ASM-P		Greek	Virtually all manuscripts						
+Act11:14	14	Act11:14.01		ὃς	hos	WHO	G3739	1	R-NSM		Greek	Virtually all manuscripts						
+Act11:14	14	Act11:14.02		λαλήσει	lalēsei	WILL SPEAK	G2980	2	V-FAI-3S		Greek	Virtually all manuscripts						
+Act11:14	14	Act11:14.03		ῥήματα	rhēmata	DECLARATIONS	G4487	3	N-APN		Greek	Virtually all manuscripts						
+Act11:14	14	Act11:14.04		πρὸς	pros	TO	G4314	4	PREP		Greek	Virtually all manuscripts						
+Act11:14	14	Act11:14.05		σὲ	se	YOU	G4771	5	P-2AS		Greek	Virtually all manuscripts						
+Act11:14	14	Act11:14.06		ἐν	en	IN	G1722	6	PREP		Greek	Virtually all manuscripts						
+Act11:14	14	Act11:14.07		οἷς	hois	WHICH	G3739	7	R-DPN		Greek	Virtually all manuscripts						
+Act11:14	14	Act11:14.08		σωθήσῃ	sōthēsē	WILL BE SAVED	G4982	8	V-FPI-2S		Greek	Virtually all manuscripts						
+Act11:14	14	Act11:14.09		σὺ	su	YOU YOURSELF	G4771	9	P-2NS		Greek	Virtually all manuscripts						
+Act11:14	14	Act11:14.10		καὶ	kai	AND	G2532	10	CONJ		Greek	Virtually all manuscripts						
+Act11:14	14	Act11:14.11		πᾶς	pas	ALL	G3956	11	A-NSM		Greek	Virtually all manuscripts						
+Act11:14	14	Act11:14.12		ὁ	ho	THE	G3588	12	T-NSM		Greek	Virtually all manuscripts						
+Act11:14	14	Act11:14.13		οἶκός	oikos	HOUSEHOLD	G3624H	13	N-NSM		Greek	Virtually all manuscripts						
+Act11:14	14	Act11:14.14		σου.	sou	OF YOU.	G4771	14	P-2GS		Greek	Virtually all manuscripts						
+Act11:15	15	Act11:15.01		ἐν	en	IN	G1722	1	PREP		Greek	Virtually all manuscripts						
+Act11:15	15	Act11:15.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Act11:15	15	Act11:15.03		τῷ	tō	<THE>	G3588	3	T-DSN		Greek	Virtually all manuscripts						
+Act11:15	15	Act11:15.04		ἄρξασθαί	arxasthai	BEGINNING	G0757	4	V-AMN		Greek	Virtually all manuscripts						
+Act11:15	15	Act11:15.05		με	me	ME	G3165	5	P-1AS		Greek	Virtually all manuscripts						
+Act11:15	15	Act11:15.06		λαλεῖν	lalein	TO SPEAK	G2980	6	V-PAN		Greek	Virtually all manuscripts						
+Act11:15	15	Act11:15.07		ἐπέπεσεν	epepesen	FELL	G1968	7	V-2AAI-3S		Greek	Virtually all manuscripts						
+Act11:15	15	Act11:15.08		τὸ	to	THE	G3588	8	T-NSN		Greek	Virtually all manuscripts						
+Act11:15	15	Act11:15.09		πνεῦμα	pneuma	SPIRIT	G4151G	9	N-NSN		Greek	Virtually all manuscripts						
+Act11:15	15	Act11:15.10		τὸ	to	<THE>	G3588	10	T-NSN		Greek	Virtually all manuscripts						
+Act11:15	15	Act11:15.11		ἅγιον	hagion	HOLY	G0040G	11	A-NSN		Greek	Virtually all manuscripts						
+Act11:15	15	Act11:15.12		ἐπ᾽	ep᾽	UPON	G1909	12	PREP		Greek	Virtually all manuscripts						
+Act11:15	15	Act11:15.13		αὐτούς,	autous	THEM,	G0846	13	P-APM		Greek	Virtually all manuscripts						
+Act11:15	15	Act11:15.14		ὥσπερ	hōsper	EVEN AS	G5618	14	CONJ		Greek	Virtually all manuscripts						
+Act11:15	15	Act11:15.15		καὶ	kai	ALSO	G2532	15	CONJ		Greek	Virtually all manuscripts						
+Act11:15	15	Act11:15.16		ἐφ᾽	eph᾽	UPON	G1909	16	PREP		Greek	Virtually all manuscripts						
+Act11:15	15	Act11:15.17		ἡμᾶς	hēmas	US	G3165	17	P-1AP		Greek	Virtually all manuscripts						
+Act11:15	15	Act11:15.18		ἐν	en	IN [THE]	G1722	18	PREP		Greek	Virtually all manuscripts						
+Act11:15	15	Act11:15.19		ἀρχῇ.	archē	BEGINNING.	G0746	19	N-DSF		Greek	Virtually all manuscripts						
+Act11:16	16	Act11:16.01		ἐμνήσθην	emnēsthēn	I REMEMBERED	G3403	1	V-API-1S		Greek	Virtually all manuscripts						
+Act11:16	16	Act11:16.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Act11:16	16	Act11:16.03		τοῦ	tou	THE	G3588	3	T-GSN		Greek	Virtually all manuscripts						
+Act11:16	16	Act11:16.04		ῥήματος	rhēmatos	DECLARATION	G4487	4	N-GSN		Greek	Virtually all manuscripts						
+Act11:16	16	Act11:16.05		τοῦ	tou	OF THE	G3588	5	T-GSM		Greek	Early and outlier manuscripts, not common						
+Act11:16	16	Act11:16.06		κυρίου,	kuriou	LORD,	G2962G	6	N-GSM-T		Greek	Virtually all manuscripts						
+Act11:16	16	Act11:16.07		ὡς	hōs	HOW	G5613	7	PRT		Greek	Virtually all manuscripts						
+Act11:16	16	Act11:16.08		ἔλεγεν·	elegen	HE WAS SAYING:	G3004G	8	V-IAI-3S		Greek	Virtually all manuscripts						
+Act11:16	16	Act11:16.09		Ἰωάννης	Iōannēs	JOHN	G2491G	9	N-NSM-P		Greek	Virtually all manuscripts						
+Act11:16	16	Act11:16.10		μὲν	men	INDEED	G3303	10	PRT		Greek	Virtually all manuscripts						
+Act11:16	16	Act11:16.11		ἐβάπτισεν	ebaptisen	BAPTIZED	G0907	11	V-AAI-3S		Greek	Virtually all manuscripts						
+Act11:16	16	Act11:16.12		ὕδατι,	hudati	WITH WATER,	G5204	12	N-DSN		Greek	Virtually all manuscripts						
+Act11:16	16	Act11:16.13		ὑμεῖς	humeis	YOU YOURSELVES	G4771	13	P-2NP		Greek	Virtually all manuscripts						
+Act11:16	16	Act11:16.14		δὲ	de	HOWEVER	G1161	14	CONJ		Greek	Virtually all manuscripts						
+Act11:16	16	Act11:16.15		βαπτισθήσεσθε	baptisthēsesthe	WILL BE BAPTIZED	G0907	15	V-FPI-2P		Greek	Virtually all manuscripts						
+Act11:16	16	Act11:16.16		ἐν	en	WITH [THE]	G1722	16	PREP		Greek	Virtually all manuscripts						
+Act11:16	16	Act11:16.17		πνεύματι	pneumati	SPIRIT	G4151G	17	N-DSN		Greek	Virtually all manuscripts						
+Act11:16	16	Act11:16.18		ἁγίῳ.	hagiō	HOLY.	G0040G	18	A-DSN		Greek	Virtually all manuscripts						
+Act11:17	17	Act11:17.01		εἰ	ei	IF	G1487G	1	COND		Greek	Virtually all manuscripts						
+Act11:17	17	Act11:17.02		οὖν	oun	THEN	G3767	2	CONJ		Greek	Virtually all manuscripts						
+Act11:17	17	Act11:17.03		τὴν	tēn	THE	G3588	3	T-ASF		Greek	Virtually all manuscripts						
+Act11:17	17	Act11:17.04		ἴσην	isēn	SAME	G2470	4	A-ASF		Greek	Virtually all manuscripts						
+Act11:17	17	Act11:17.05		δωρεὰν	dōrean	GIFT	G1431	5	N-ASF		Greek	Virtually all manuscripts						
+Act11:17	17	Act11:17.06		ἔδωκεν	edōken	HAS GIVEN	G1325	6	V-AAI-3S		Greek	Virtually all manuscripts						
+Act11:17	17	Act11:17.07		αὐτοῖς	autois	TO THEM	G0846	7	P-DPM		Greek	Virtually all manuscripts						
+Act11:17	17	Act11:17.08		ὁ	ho	<THE>	G3588	8	T-NSM		Greek	Virtually all manuscripts						
+Act11:17	17	Act11:17.09		θεὸς	theos	GOD	G2316	9	N-NSM-T		Greek	Virtually all manuscripts						
+Act11:17	17	Act11:17.10		ὡς	hōs	AS	G5613	10	PRT		Greek	Virtually all manuscripts						
+Act11:17	17	Act11:17.11		καὶ	kai	ALSO	G2532	11	CONJ		Greek	Virtually all manuscripts						
+Act11:17	17	Act11:17.12		ἡμῖν,	hēmin	TO US	G3165	12	P-1DP		Greek	Virtually all manuscripts						
+Act11:17	17	Act11:17.13		πιστεύσασιν	pisteusasin	HAVING BELIEVED	G4100	13	V-AAP-DPM		Greek	Virtually all manuscripts						
+Act11:17	17	Act11:17.14		ἐπὶ	epi	ON	G1909	14	PREP		Greek	Virtually all manuscripts						
+Act11:17	17	Act11:17.15		τὸν	ton	THE	G3588	15	T-ASM		Greek	Virtually all manuscripts						
+Act11:17	17	Act11:17.16		κύριον	kurion	LORD	G2962G	16	N-ASM-T		Greek	Virtually all manuscripts						
+Act11:17	17	Act11:17.17		Ἰησοῦν	Iēsoun	JESUS	G2424G	17	N-ASM-P		Greek	Virtually all manuscripts						
+Act11:17	17	Act11:17.18		Χριστόν,	Christon	CHRIST,	G5547	18	N-ASM-T		Greek	Virtually all manuscripts						
+Act11:17	17	Act11:17.19		ἐγὼ	egō	I MYSELF	G1473	19	P-1NS		Greek	Virtually all manuscripts						
+Act11:17	17	Act11:17.20		δὲ	de	NOW	G1161	20	CONJ		Greek	Common manuscripts, not early or outlier						
+Act11:17	17	Act11:17.21		τίς	tis	HOW	G5101	21	I-NSM		Greek	Virtually all manuscripts						
+Act11:17	17	Act11:17.22		ἤμην	ēmēn	WAS	G1510	22	V-IMI-1S		Greek	Virtually all manuscripts						
+Act11:17	17	Act11:17.23		δυνατὸς	dunatos	ABLE	G1415	23	A-NSM		Greek	Virtually all manuscripts						
+Act11:17	17	Act11:17.24		κωλῦσαι	kōlusai	TO FORBID	G2967	24	V-AAN		Greek	Virtually all manuscripts						
+Act11:17	17	Act11:17.25		τὸν	ton	<THE>	G3588	25	T-ASM		Greek	Virtually all manuscripts						
+Act11:17	17	Act11:17.26		θεόν;¶	theon	GOD?	G2316	26	N-ASM-T		Greek	Virtually all manuscripts						
+Act11:18	18	Act11:18.01		Ἀκούσαντες	Akousantes	HAVING HEARD	G0191	1	V-AAP-NPM		Greek	Virtually all manuscripts						
+Act11:18	18	Act11:18.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Act11:18	18	Act11:18.03		ταῦτα	tauta	THESE THINGS	G3778	3	D-APN		Greek	Virtually all manuscripts						
+Act11:18	18	Act11:18.04		ἡσύχασαν	hēsuchasan	THEY WERE SILENT	G2270	4	V-AAI-3P		Greek	Virtually all manuscripts						
+Act11:18	18	Act11:18.05		καὶ	kai	AND	G2532	5	CONJ		Greek	Virtually all manuscripts						
+Act11:18	18	Act11:18.06		ἐδόξασαν	edoxasan	GLORIFIED	G1392	6	V-AAI-3P		Greek	Early manuscripts, not common or outlier						
+Act11:18	18	Act11:18.07		τὸν	ton	<THE>	G3588	7	T-ASM		Greek	Virtually all manuscripts						
+Act11:18	18	Act11:18.08		θεὸν	theon	GOD	G2316	8	N-ASM-T		Greek	Virtually all manuscripts						
+Act11:18	18	Act11:18.09		λέγοντες·	legontes	SAYING;	G3004G	9	V-PAP-NPM		Greek	Virtually all manuscripts						
+Act11:18	18	Act11:18.10		ἄρα	ara	THEN INDEED	G0686	10	CONJ		Greek	Virtually all manuscripts						
+Act11:18	18	Act11:18.11		γε	ge	INDEED	G1065	11	PRT		Greek	Common manuscripts, not early or outlier						
+Act11:18	18	Act11:18.12		καὶ	kai	ALSO	G2532	12	CONJ		Greek	Virtually all manuscripts						
+Act11:18	18	Act11:18.13		τοῖς	tois	TO THE	G3588	13	T-DPN		Greek	Virtually all manuscripts						
+Act11:18	18	Act11:18.14		ἔθνεσιν	ethnesin	GENTILES	G1484	14	N-DPN		Greek	Virtually all manuscripts						
+Act11:18	18	Act11:18.15		ὁ	ho	<THE>	G3588	15	T-NSM		Greek	Virtually all manuscripts						
+Act11:18	18	Act11:18.16		θεὸς	theos	GOD	G2316	16	N-NSM-T		Greek	Virtually all manuscripts						
+Act11:18	18	Act11:18.17		τὴν	tēn	<THE>	G3588	17	T-ASF		Greek	Virtually all manuscripts						
+Act11:18	18	Act11:18.18		μετάνοιαν	metanoian	REPENTANCE	G3341	18	N-ASF		Greek	Virtually all manuscripts						
+Act11:18	18	Act11:18.19		εἰς	eis	UNTO	G1519	19	PREP		Greek	Virtually all manuscripts						
+Act11:18	18	Act11:18.20		ζωὴν	zōēn	LIFE	G2222	20	N-ASF		Greek	Virtually all manuscripts						
+Act11:18	18	Act11:18.21		ἔδωκεν.¶	edōken	HAS GIVEN.	G1325	21	V-AAI-3S		Greek	Virtually all manuscripts						
+Act11:19	19	Act11:19.01		Οἱ	Hoi	THOSE	G3588	1	T-NPM		Greek	Virtually all manuscripts						
+Act11:19	19	Act11:19.02		μὲν	men	INDEED	G3303	2	PRT		Greek	Virtually all manuscripts						
+Act11:19	19	Act11:19.03		οὖν	oun	THEREFORE	G3767	3	CONJ		Greek	Virtually all manuscripts						
+Act11:19	19	Act11:19.04		διασπαρέντες	diasparentes	HAVING BEEN SCATTERED	G1289	4	V-2APP-NPM		Greek	Virtually all manuscripts						
+Act11:19	19	Act11:19.05		ἀπὸ	apo	BY	G0575	5	PREP		Greek	Virtually all manuscripts						
+Act11:19	19	Act11:19.06		τῆς	tēs	THE	G3588	6	T-GSF		Greek	Virtually all manuscripts						
+Act11:19	19	Act11:19.07		θλίψεως	thlipseōs	TRIBULATION	G2347	7	N-GSF		Greek	Virtually all manuscripts						
+Act11:19	19	Act11:19.08		τῆς	tēs	<THE>	G3588	8	T-GSF		Greek	Virtually all manuscripts						
+Act11:19	19	Act11:19.09		γενομένης	genomenēs	HAVING TAKEN PLACE	G1096	9	V-2ADP-GSF		Greek	Virtually all manuscripts						
+Act11:19	19	Act11:19.10		ἐπὶ	epi	OVER	G1909	10	PREP		Greek	Virtually all manuscripts						
+Act11:19	19	Act11:19.11		Στεφάνῳ	Stephanō	STEPHEN	G4736	11	N-DSM-P		Greek	Virtually all manuscripts						
+Act11:19	19	Act11:19.12		διῆλθον	diēlthon	PASSED THROUGH	G1330	12	V-2AAI-3P		Greek	Virtually all manuscripts						
+Act11:19	19	Act11:19.13		ἕως	he'ōs	UNTIL	G2193	13	PREP		Greek	Virtually all manuscripts						
+Act11:19	19	Act11:19.14		Φοινίκης	Phoinikēs	PHOENICIA	G5403	14	N-GSF-L		Greek	Virtually all manuscripts						
+Act11:19	19	Act11:19.15		καὶ	kai	AND	G2532	15	CONJ		Greek	Virtually all manuscripts						
+Act11:19	19	Act11:19.16		Κύπρου	Kuprou	CYPRUS	G2954	16	N-GSF-L		Greek	Virtually all manuscripts						
+Act11:19	19	Act11:19.17		καὶ	kai	AND	G2532	17	CONJ		Greek	Virtually all manuscripts						
+Act11:19	19	Act11:19.18		Ἀντιοχείας	Antiocheias	ANTIOCH	G0490G	18	N-GSF-L		Greek	Virtually all manuscripts						
+Act11:19	19	Act11:19.19		μηδενὶ	mēdeni	TO NO ONE	G3367	19	A-DSM		Greek	Virtually all manuscripts						
+Act11:19	19	Act11:19.20		λαλοῦντες	lalountes	SPEAKING	G2980	20	V-PAP-NPM		Greek	Virtually all manuscripts						
+Act11:19	19	Act11:19.21		τὸν	ton	THE	G3588	21	T-ASM		Greek	Virtually all manuscripts						
+Act11:19	19	Act11:19.22		λόγον	logon	WORD	G3056	22	N-ASM		Greek	Virtually all manuscripts						
+Act11:19	19	Act11:19.23		εἰ	ei	ONLY	G1487H	23	COND		Greek	Virtually all manuscripts						
+Act11:19	19	Act11:19.24		μὴ	mē	EXCEPT	G3361	24	PRT-N		Greek	Virtually all manuscripts						
+Act11:19	19	Act11:19.25		μόνον	monon	SOLELY	G3441	25	A-ASN		Greek	Virtually all manuscripts						
+Act11:19	19	Act11:19.26		Ἰουδαίοις.¶	Ioudaiois	TO JEWS.	G2453	26	N-DPM-PG		Greek	Virtually all manuscripts						
+Act11:20	20	Act11:20.01		Ἦσαν	Ēsan	WERE	G1510	1	V-IAI-3P		Greek	Virtually all manuscripts						
+Act11:20	20	Act11:20.02		δέ	de	HOWEVER	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Act11:20	20	Act11:20.03		τινες	tines	SOME	G5100	3	X-NPM		Greek	Virtually all manuscripts						
+Act11:20	20	Act11:20.04		ἐξ	ex	OF	G1537	4	PREP		Greek	Virtually all manuscripts						
+Act11:20	20	Act11:20.05		αὐτῶν	autōn	THEM	G0846	5	P-GPM		Greek	Virtually all manuscripts						
+Act11:20	20	Act11:20.06		ἄνδρες	andres	MEN	G0435G	6	N-NPM		Greek	Virtually all manuscripts						
+Act11:20	20	Act11:20.07		Κύπριοι	Kuprioi	OF CYPRUS	G2953	7	N-NPM-LG		Greek	Virtually all manuscripts						
+Act11:20	20	Act11:20.08		καὶ	kai	AND	G2532	8	CONJ		Greek	Virtually all manuscripts						
+Act11:20	20	Act11:20.09		Κυρηναῖοι,	Kurēnaioi	OF CYRENE,	G2956	9	N-NPM-LG		Greek	Virtually all manuscripts						
+Act11:20	20	Act11:20.10		οἵτινες	oitines	WHO	G3748	10	R-NPM		Greek	Virtually all manuscripts						
+Act11:20	20	Act11:20.11		ἐλθόντες	elthontes	HAVING COME	G2064	11	V-2AAP-NPM		Greek	Early manuscripts, not common or outlier						
+Act11:20	20	Act11:20.12		εἰς	eis	INTO	G1519	12	PREP		Greek	Virtually all manuscripts						
+Act11:20	20	Act11:20.13		Ἀντιόχειαν	Antiocheian	ANTIOCH	G0490G	13	N-ASF-L		Greek	Virtually all manuscripts						
+Act11:20	20	Act11:20.14		ἐλάλουν	elaloun	WERE SPEAKING	G2980	14	V-IAI-3P		Greek	Virtually all manuscripts						
+Act11:20	20	Act11:20.15		καὶ	kai	ALSO	G2532	15	CONJ		Greek	Early and outlier manuscripts, not common						
+Act11:20	20	Act11:20.16		πρὸς	pros	TO	G4314	16	PREP		Greek	Virtually all manuscripts						
+Act11:20	20	Act11:20.17		τοὺς	tous	THE	G3588	17	T-APM		Greek	Virtually all manuscripts						
+Act11:20	20	Act11:20.18		Ἑλληνιστὰς	Hellēnistas	HELLENISTS	G1675	18	N-APM-LG		Greek	Early and common manuscripts, not outlier						
+Act11:20	20	Act11:20.19		εὐαγγελιζόμενοι	euangelizomenoi	EVANGELISING [ABOUT]	G2097	19	V-PMP-NPM		Greek	Virtually all manuscripts						
+Act11:20	20	Act11:20.20		τὸν	ton	THE	G3588	20	T-ASM		Greek	Virtually all manuscripts						
+Act11:20	20	Act11:20.21		κύριον	kurion	LORD	G2962G	21	N-ASM-T		Greek	Virtually all manuscripts						
+Act11:20	20	Act11:20.22		Ἰησοῦν.	Iēsoun	JESUS.	G2424G	22	N-ASM-P		Greek	Virtually all manuscripts						
+Act11:21	21	Act11:21.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Act11:21	21	Act11:21.02		ἦν	ēn	WAS	G1510	2	V-IAI-3S		Greek	Virtually all manuscripts						
+Act11:21	21	Act11:21.03		χεὶρ	cheir	[THE] HAND	G5495	3	N-NSF		Greek	Virtually all manuscripts						
+Act11:21	21	Act11:21.04		κυρίου	kuriou	OF [THE] LORD	G2962G	4	N-GSM-T		Greek	Virtually all manuscripts						
+Act11:21	21	Act11:21.05		μετ᾽	met᾽	WITH	G3326	5	PREP		Greek	Virtually all manuscripts						
+Act11:21	21	Act11:21.06		αὐτῶν,	autōn	THEM,	G0846	6	P-GPM		Greek	Virtually all manuscripts						
+Act11:21	21	Act11:21.07		πολύς	polus	[A] GREAT	G4183	7	A-NSM		Greek	Virtually all manuscripts						
+Act11:21	21	Act11:21.08		τε	te	THEN	G5037	8	CONJ		Greek	Virtually all manuscripts						
+Act11:21	21	Act11:21.09		ἀριθμὸς	arithmos	NUMBER	G0706	9	N-NSM		Greek	Virtually all manuscripts						
+Act11:21	21	Act11:21.10		ὁ	ho	WHICH	G3588	10	T-NSM		Greek	Early and outlier manuscripts, not common						
+Act11:21	21	Act11:21.11		πιστεύσας	pisteusas	HAVING BELIEVED	G4100	11	V-AAP-NSM		Greek	Virtually all manuscripts						
+Act11:21	21	Act11:21.12		ἐπέστρεψεν	epestrepsen	TURNED	G1994	12	V-2AAI-3S		Greek	Virtually all manuscripts						
+Act11:21	21	Act11:21.13		ἐπὶ	epi	TO	G1909	13	PREP		Greek	Virtually all manuscripts						
+Act11:21	21	Act11:21.14		τὸν	ton	THE	G3588	14	T-ASM		Greek	Virtually all manuscripts						
+Act11:21	21	Act11:21.15		κύριον·	kurion	LORD;	G2962G	15	N-ASM-T		Greek	Virtually all manuscripts						
+Act11:22	22	Act11:22.01		ἠκούσθη	ēkousthē	WAS HEARD	G0191	1	V-API-3S		Greek	Virtually all manuscripts						
+Act11:22	22	Act11:22.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Act11:22	22	Act11:22.03		ὁ	ho	THE	G3588	3	T-NSM		Greek	Virtually all manuscripts						
+Act11:22	22	Act11:22.04		λόγος	logos	REPORT	G3056	4	N-NSM		Greek	Virtually all manuscripts						
+Act11:22	22	Act11:22.05		εἰς	eis	IN	G1519	5	PREP		Greek	Virtually all manuscripts						
+Act11:22	22	Act11:22.06		τὰ	ta	THE	G3588	6	T-APN		Greek	Virtually all manuscripts						
+Act11:22	22	Act11:22.07		ὦτα	ōta	EARS	G3775	7	N-APN		Greek	Virtually all manuscripts						
+Act11:22	22	Act11:22.08		τῆς	tēs	OF THE	G3588	8	T-GSF		Greek	Virtually all manuscripts						
+Act11:22	22	Act11:22.09		ἐκκλησίας	ekklēsias	CHURCH	G1577	9	N-GSF		Greek	Virtually all manuscripts						
+Act11:22	22	Act11:22.10		τῆς	tēs	WHICH	G3588	10	T-GSF		Greek	Virtually all manuscripts						
+Act11:22	22	Act11:22.11		οὔσης	ousēs	IS BEING	G1510	11	V-PAP-GSF		Greek	Early and outlier manuscripts, not common						
+Act11:22	22	Act11:22.12		ἐν	en	IN	G1722	12	PREP		Greek	Virtually all manuscripts						
+Act11:22	22	Act11:22.13		Ἰερουσαλὴμ	Ierousalēm	JERUSALEM	G2419	13	N-DSF-L		Greek	Early manuscripts, not common or outlier						
+Act11:22	22	Act11:22.14		περὶ	peri	CONCERNING	G4012	14	PREP		Greek	Virtually all manuscripts						
+Act11:22	22	Act11:22.15		αὐτῶν	autōn	THEM	G0846	15	P-GPM		Greek	Virtually all manuscripts						
+Act11:22	22	Act11:22.16		καὶ	kai	AND	G2532	16	CONJ		Greek	Virtually all manuscripts						
+Act11:22	22	Act11:22.17		ἐξαπέστειλαν	exapesteilan	THEY SENT FORTH	G1821	17	V-2AAI-3P		Greek	Virtually all manuscripts						
+Act11:22	22	Act11:22.18		Βαρναβᾶν	Barnaban	BARNABAS	G0921G	18	N-ASM-P		Greek	Virtually all manuscripts						
+Act11:22	22	Act11:22.19		διελθεῖν	dielthein	TO GO	G1330	19	V-2AAN		Greek	Early and common manuscripts, not outlier						
+Act11:22	22	Act11:22.20		ἕως	he'ōs	AS FAR AS	G2193	20	PREP		Greek	Virtually all manuscripts						
+Act11:22	22	Act11:22.21		Ἀντιοχείας·	Antiocheias	ANTIOCH;	G0490G	21	N-GSF-L		Greek	Virtually all manuscripts						
+Act11:23	23	Act11:23.01		ὃς	hos	WHO	G3739	1	R-NSM		Greek	Virtually all manuscripts						
+Act11:23	23	Act11:23.02		παραγενόμενος	paragenomenos	HAVING COME	G3854	2	V-2ADP-NSM		Greek	Virtually all manuscripts						
+Act11:23	23	Act11:23.03		καὶ	kai	AND	G2532	3	CONJ		Greek	Virtually all manuscripts						
+Act11:23	23	Act11:23.04		ἰδὼν	idōn	HAVING SEEN	G1492H	4	V-2AAP-NSM		Greek	Virtually all manuscripts						
+Act11:23	23	Act11:23.05		τὴν	tēn	THE	G3588	5	T-ASF		Greek	Virtually all manuscripts						
+Act11:23	23	Act11:23.06		χάριν	charin	GRACE	G5485	6	N-ASF		Greek	Virtually all manuscripts						
+Act11:23	23	Act11:23.07		τὴν	tēn	WHICH [IS]	G3588	7	T-ASF		Greek	Early and outlier manuscripts, not common						
+Act11:23	23	Act11:23.08		τοῦ	tou	<THE>	G3588	8	T-GSM		Greek	Virtually all manuscripts						
+Act11:23	23	Act11:23.09		θεοῦ	theou	OF GOD	G2316	9	N-GSM-T		Greek	Virtually all manuscripts						
+Act11:23	23	Act11:23.10		ἐχάρη	echarē	HE REJOICED	G5463	10	V-2AOI-3S		Greek	Virtually all manuscripts						
+Act11:23	23	Act11:23.11		καὶ	kai	AND	G2532	11	CONJ		Greek	Virtually all manuscripts						
+Act11:23	23	Act11:23.12		παρεκάλει	parekalei	HE WAS EXHORTING	G3870	12	V-IAI-3S		Greek	Virtually all manuscripts						
+Act11:23	23	Act11:23.13		πάντας	pantas	ALL	G3956	13	A-APM		Greek	Virtually all manuscripts						
+Act11:23	23	Act11:23.14		τῇ	tē	<THE>	G3588	14	T-DSF		Greek	Virtually all manuscripts						
+Act11:23	23	Act11:23.15		προθέσει	prothesei	WITH RESOLUTE PURPOSE	G4286	15	N-DSF		Greek	Virtually all manuscripts						
+Act11:23	23	Act11:23.16		τῆς	tēs	<THE>	G3588	16	T-GSF		Greek	Virtually all manuscripts						
+Act11:23	23	Act11:23.17		καρδίας	kardias	OF HEART	G2588	17	N-GSF		Greek	Virtually all manuscripts						
+Act11:23	23	Act11:23.18		προσμένειν	prosmenein	TO ABIDE	G4357	18	V-PAN		Greek	Virtually all manuscripts						
+Act11:23	23	Act11:23.19		ἐν	en	IN	G1722	19	PREP		Greek	Outlier manuscripts only (minor variation)						
+Act11:23	23	Act11:23.20		τῷ	tō	THE	G3588	20	T-DSM		Greek	Virtually all manuscripts						
+Act11:23	23	Act11:23.21		κυρίῳ·	kuriō	LORD;	G2962G	21	N-DSM-T		Greek	Virtually all manuscripts						
+Act11:24	24	Act11:24.01		ὅτι	hoti	FOR	G3754H	1	CONJ		Greek	Virtually all manuscripts						
+Act11:24	24	Act11:24.02		ἦν	ēn	HE WAS	G1510	2	V-IAI-3S		Greek	Virtually all manuscripts						
+Act11:24	24	Act11:24.03		ἀνὴρ	anēr	A MAN	G0435G	3	N-NSM		Greek	Virtually all manuscripts						
+Act11:24	24	Act11:24.04		ἀγαθὸς	agathos	GOOD	G0018	4	A-NSM		Greek	Virtually all manuscripts						
+Act11:24	24	Act11:24.05		καὶ	kai	AND	G2532	5	CONJ		Greek	Virtually all manuscripts						
+Act11:24	24	Act11:24.06		πλήρης	plērēs	FULL	G4134	6	A-NSM		Greek	Virtually all manuscripts						
+Act11:24	24	Act11:24.07		πνεύματος	pneumatos	OF [THE] SPIRIT	G4151G	7	N-GSN		Greek	Virtually all manuscripts						
+Act11:24	24	Act11:24.08		ἁγίου	hagiou	HOLY	G0040G	8	A-GSN		Greek	Virtually all manuscripts						
+Act11:24	24	Act11:24.09		καὶ	kai	AND	G2532	9	CONJ		Greek	Virtually all manuscripts						
+Act11:24	24	Act11:24.10		πίστεως.	pisteōs	OF FAITH.	G4102G	10	N-GSF		Greek	Virtually all manuscripts						
+Act11:24	24	Act11:24.11		καὶ	kai	AND	G2532	11	CONJ		Greek	Virtually all manuscripts						
+Act11:24	24	Act11:24.12		προσετέθη	prosetethē	WAS ADDED	G4369	12	V-API-3S		Greek	Virtually all manuscripts						
+Act11:24	24	Act11:24.13		ὄχλος	ochlos	A CROWD	G3793	13	N-NSM		Greek	Virtually all manuscripts						
+Act11:24	24	Act11:24.14		ἱκανὸς	hikanos	LARGE	G2425	14	A-NSM		Greek	Virtually all manuscripts						
+Act11:24	24	Act11:24.15		τῷ	tō	TO THE	G3588	15	T-DSM		Greek	Virtually all manuscripts						
+Act11:24	24	Act11:24.16		κυρίῳ.	kuriō	LORD.	G2962G	16	N-DSM-T		Greek	Virtually all manuscripts						
+Act11:25	25	Act11:25.01		ἐξῆλθεν	exēlthen	HE WENT FORTH	G1831	1	V-2AAI-3S		Greek	Virtually all manuscripts						
+Act11:25	25	Act11:25.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Act11:25	25	Act11:25.03		εἰς	eis	TO	G1519	3	PREP		Greek	Virtually all manuscripts						
+Act11:25	25	Act11:25.04		Ταρσὸν	Tarson	TARSUS	G5019	4	N-ASF-L		Greek	Virtually all manuscripts						
+Act11:25	25	Act11:25.05		ὁ	ho	<THE>	G3588	5	T-NSM		Greek	Common manuscripts, not early or outlier						
+Act11:25	25	Act11:25.06		Βαρνάβας	Barnabas	BARNABAS	G0921G	6	N-NSM-P		Greek	Common manuscripts, not early or outlier						
+Act11:25	25	Act11:25.07		ἀναζητῆσαι	anazētēsai	TO SEEK	G0327	7	V-AAN		Greek	Virtually all manuscripts						
+Act11:25	25	Act11:25.08		Σαῦλον,	Saulon	SAUL,	G4569G	8	N-ASM-P		Greek	Virtually all manuscripts						
+Act11:26	26	Act11:26.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Act11:26	26	Act11:26.02		εὑρὼν	heurōn	HAVING FOUND	G2147	2	V-2AAP-NSM		Greek	Virtually all manuscripts						
+Act11:26	26	Act11:26.03		αὐτὸν	auton	HIM	G0846	3	P-ASM		Greek	Common manuscripts, not early or outlier						
+Act11:26	26	Act11:26.04		ἤγαγεν	ēgagen	HE BROUGHT	G0071	4	V-2AAI-3S		Greek	Virtually all manuscripts						
+Act11:26	26	Act11:26.05		αὐτὸν	auton	HIM	G0846	5	P-ASM		Greek	Common manuscripts, not early or outlier						
+Act11:26	26	Act11:26.06		εἰς	eis	TO	G1519	6	PREP		Greek	Virtually all manuscripts						
+Act11:26	26	Act11:26.07		Ἀντιόχειαν.	Antiocheian	ANTIOCH.	G0490G	7	N-ASF-L		Greek	Virtually all manuscripts						
+Act11:26	26	Act11:26.08		ἐγένετο	egeneto	IT CAME TO PASS [THAT]	G1096	8	V-2ADI-3S		Greek	Virtually all manuscripts						
+Act11:26	26	Act11:26.09		δὲ	de	NOW	G1161	9	CONJ		Greek	Virtually all manuscripts						
+Act11:26	26	Act11:26.10		αὐτοῖς	autois	THEY	G0846	10	P-DPM		Greek	Early manuscripts, not common or outlier						
+Act11:26	26	Act11:26.11		καὶ	kai	ALSO	G2532	11	CONJ		Greek	Virtually all manuscripts						
+Act11:26	26	Act11:26.12		ἐνιαυτὸν	eniauton	A YEAR	G1763	12	N-ASM		Greek	Virtually all manuscripts						
+Act11:26	26	Act11:26.13		ὅλον	holon	WHOLE	G3650	13	A-ASM		Greek	Virtually all manuscripts						
+Act11:26	26	Act11:26.14		συναχθῆναι	sunachthēnai	GATHERING TOGETHER	G4863	14	V-APN		Greek	Virtually all manuscripts						
+Act11:26	26	Act11:26.15		ἐν	en	IN	G1722	15	PREP		Greek	Virtually all manuscripts						
+Act11:26	26	Act11:26.16		τῇ	tē	THE	G3588	16	T-DSF		Greek	Virtually all manuscripts						
+Act11:26	26	Act11:26.17		ἐκκλησίᾳ	ekklēsia	CHURCH	G1577	17	N-DSF		Greek	Virtually all manuscripts						
+Act11:26	26	Act11:26.18		καὶ	kai	AND	G2532	18	CONJ		Greek	Virtually all manuscripts						
+Act11:26	26	Act11:26.19		διδάξαι	didaxai	TEACHING	G1321	19	V-AAN		Greek	Virtually all manuscripts						
+Act11:26	26	Act11:26.20		ὄχλον	ochlon	A CROWD	G3793	20	N-ASM		Greek	Virtually all manuscripts						
+Act11:26	26	Act11:26.21		ἱκανόν,	hikanon	LARGE,	G2425	21	A-ASM		Greek	Virtually all manuscripts						
+Act11:26	26	Act11:26.22		χρηματίσαι	chrēmatisai	WERE CALLING	G5537	22	V-AAN		Greek	Virtually all manuscripts						
+Act11:26	26	Act11:26.23		τε	te	THEN	G5037	23	CONJ		Greek	Virtually all manuscripts						
+Act11:26	26	Act11:26.24		πρώτως	prōtōs	FIRST	G6078	24	ADV		Greek	Early manuscripts, not common or outlier						
+Act11:26	26	Act11:26.25		ἐν	en	IN	G1722	25	PREP		Greek	Virtually all manuscripts						
+Act11:26	26	Act11:26.26		Ἀντιοχείᾳ	Antiocheia	ANTIOCH	G0490G	26	N-DSF-L		Greek	Virtually all manuscripts						
+Act11:26	26	Act11:26.27		τοὺς	tous	THE	G3588	27	T-APM		Greek	Virtually all manuscripts						
+Act11:26	26	Act11:26.28		μαθητὰς	mathētas	DISCIPLES	G3101	28	N-APM		Greek	Virtually all manuscripts						
+Act11:26	26	Act11:26.29		Χριστιανούς.¶	Christianous	CHRISTIANS.	G5546	29	N-APM-T		Greek	Virtually all manuscripts						
+Act11:27	27	Act11:27.01		Ἐν	En	IN	G1722	1	PREP		Greek	Virtually all manuscripts						
+Act11:27	27	Act11:27.02		ταύταις	tautais	THESE	G3778	2	D-DPF		Greek	Virtually all manuscripts						
+Act11:27	27	Act11:27.03		δὲ	de	NOW	G1161	3	CONJ		Greek	Virtually all manuscripts						
+Act11:27	27	Act11:27.04		ταῖς	tais	<THE>	G3588	4	T-DPF		Greek	Virtually all manuscripts						
+Act11:27	27	Act11:27.05		ἡμέραις	hēmerais	DAYS	G2250	5	N-DPF		Greek	Virtually all manuscripts						
+Act11:27	27	Act11:27.06		κατῆλθον	katēlthon	CAME DOWN	G2718	6	V-2AAI-3P		Greek	Virtually all manuscripts						
+Act11:27	27	Act11:27.07		ἀπὸ	apo	FROM	G0575	7	PREP		Greek	Virtually all manuscripts						
+Act11:27	27	Act11:27.08		Ἱεροσολύμων	Hi'erosolumōn	JERUSALEM	G2414	8	N-GPN-L		Greek	Virtually all manuscripts						
+Act11:27	27	Act11:27.09		προφῆται	prophētai	PROPHETS	G4396	9	N-NPM		Greek	Virtually all manuscripts						
+Act11:27	27	Act11:27.10		εἰς	eis	TO	G1519	10	PREP		Greek	Virtually all manuscripts						
+Act11:27	27	Act11:27.11		Ἀντιόχειαν·	Antiocheian	ANTIOCH;	G0490G	11	N-ASF-L		Greek	Virtually all manuscripts						
+Act11:28	28	Act11:28.01		ἀναστὰς	anastas	HAVING RISEN UP	G0450	1	V-2AAP-NSM		Greek	Virtually all manuscripts						
+Act11:28	28	Act11:28.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Act11:28	28	Act11:28.03		εἷς	heis	ONE	G1520	3	A-NSM		Greek	Virtually all manuscripts						
+Act11:28	28	Act11:28.04		ἐξ	ex	OF	G1537	4	PREP		Greek	Virtually all manuscripts						
+Act11:28	28	Act11:28.05		αὐτῶν	autōn	THEM	G0846	5	P-GPM		Greek	Virtually all manuscripts						
+Act11:28	28	Act11:28.06		ὀνόματι	onomati	NAMED	G3686	6	N-DSN		Greek	Virtually all manuscripts						
+Act11:28	28	Act11:28.07		Ἅγαβος	Hagabos	AGABUS	G0013	7	N-NSM-P		Greek	Virtually all manuscripts						
+Act11:28	28	Act11:28.08		ἐσήμανεν	esēmanen	HE SIGNIFIED	G4591	8	V-AAI-3S		Greek	Virtually all manuscripts						
+Act11:28	28	Act11:28.09		διὰ	dia	THROUGH	G1223	9	PREP		Greek	Virtually all manuscripts						
+Act11:28	28	Act11:28.10		τοῦ	tou	THE	G3588	10	T-GSN		Greek	Virtually all manuscripts						
+Act11:28	28	Act11:28.11		πνεύματος	pneumatos	SPIRIT [THAT]	G4151G	11	N-GSN		Greek	Virtually all manuscripts						
+Act11:28	28	Act11:28.12		λιμὸν	limon	A FAMINE	G3042	12	N-ASF		Greek	Virtually all manuscripts						
+Act11:28	28	Act11:28.13		μεγάλην	megalēn	GREAT	G3173	13	A-ASF		Greek	Early manuscripts, not common or outlier						
+Act11:28	28	Act11:28.14		μέλλειν	mellein	TO ENSUE	G3195	14	V-PAN		Greek	Virtually all manuscripts						
+Act11:28	28	Act11:28.15		ἔσεσθαι	esesthai	BEING	G1510	15	V-FDN		Greek	Virtually all manuscripts						
+Act11:28	28	Act11:28.16		ἐφ᾽	eph᾽	OVER	G1909	16	PREP		Greek	Virtually all manuscripts						
+Act11:28	28	Act11:28.17		ὅλην	holēn	ALL	G3650	17	A-ASF		Greek	Virtually all manuscripts						
+Act11:28	28	Act11:28.18		τὴν	tēn	THE	G3588	18	T-ASF		Greek	Virtually all manuscripts						
+Act11:28	28	Act11:28.19		οἰκουμένην,	oikoumenēn	WORLD —	G3625	19	N-ASF		Greek	Virtually all manuscripts						
+Act11:28	28	Act11:28.20		ἥτις	hētis	WHICH	G3748	20	R-NSF		Greek	Early manuscripts, not common or outlier						
+Act11:28	28	Act11:28.21		καὶ	kai	ALSO	G2532	21	CONJ		Greek	Common manuscripts, not early or outlier						
+Act11:28	28	Act11:28.22		ἐγένετο	egeneto	WAS	G1096	22	V-2ADI-3S		Greek	Virtually all manuscripts						
+Act11:28	28	Act11:28.23		ἐπὶ	epi	IN [THE TIME OF]	G1909	23	PREP		Greek	Virtually all manuscripts						
+Act11:28	28	Act11:28.24		Κλαυδίου	Klaudiou	CLAUDIUS	G2804G	24	N-GSM-P		Greek	Virtually all manuscripts						
+Act11:28	28	Act11:28.25		Καίσαρος.	Kaisaros	OF CAESAR.	G2541H	25	N-GSM-T		Greek	Common manuscripts, not early or outlier						
+Act11:29	29	Act11:29.01		τῶν	tōn	<THE>	G3588	1	T-GPM		Greek	Virtually all manuscripts						
+Act11:29	29	Act11:29.02		δὲ	de	AND	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Act11:29	29	Act11:29.03		μαθητῶν	mathētōn	THE DISCIPLES	G3101	3	N-GPM		Greek	Virtually all manuscripts						
+Act11:29	29	Act11:29.04		καθὼς	kathōs	EVEN AS	G2531	4	CONJ		Greek	Virtually all manuscripts						
+Act11:29	29	Act11:29.05		εὐπορεῖτό	euporeito	WAS PROSPERED	G2141	5	V-IMI-3S		Greek	Virtually all manuscripts						
+Act11:29	29	Act11:29.06		τις,	tis	ANYONE,	G5100	6	X-NSM		Greek	Virtually all manuscripts						
+Act11:29	29	Act11:29.07		ὥρισαν	hōrisan	DETERMINED	G3724	7	V-AAI-3P		Greek	Virtually all manuscripts						
+Act11:29	29	Act11:29.08		ἕκαστος	hekastos	EACH	G1538	8	A-NSM		Greek	Virtually all manuscripts						
+Act11:29	29	Act11:29.09		αὐτῶν	autōn	OF THEM	G0846	9	P-GPM		Greek	Virtually all manuscripts						
+Act11:29	29	Act11:29.10		εἰς	eis	FOR	G1519	10	PREP		Greek	Virtually all manuscripts						
+Act11:29	29	Act11:29.11		διακονίαν	diakonian	MINISTRY	G1248	11	N-ASF		Greek	Virtually all manuscripts						
+Act11:29	29	Act11:29.12		πέμψαι	pempsai	TO SEND	G3992	12	V-AAN		Greek	Virtually all manuscripts						
+Act11:29	29	Act11:29.13		τοῖς	tois	TO THE	G3588	13	T-DPM		Greek	Virtually all manuscripts						
+Act11:29	29	Act11:29.14		κατοικοῦσιν	katoikousin	DWELLING	G2730	14	V-PAP-DPM		Greek	Virtually all manuscripts						
+Act11:29	29	Act11:29.15		ἐν	en	IN	G1722	15	PREP		Greek	Virtually all manuscripts						
+Act11:29	29	Act11:29.16		τῇ	tē	<THE>	G3588	16	T-DSF		Greek	Virtually all manuscripts						
+Act11:29	29	Act11:29.17		Ἰουδαίᾳ	Ioudaia	JUDEA	G2449	17	N-DSF-L		Greek	Virtually all manuscripts						
+Act11:29	29	Act11:29.18		ἀδελφοῖς·	adelphois	BROTHERS;	G0080	18	N-DPM		Greek	Virtually all manuscripts						
+Act11:30	30	Act11:30.01		ὃ	ho	WHICH	G3739	1	R-ASN			Virtually all manuscripts						
+Act11:30	30	Act11:30.02		καὶ	kai	ALSO	G2532	2	CONJ			Virtually all manuscripts						
+Act11:30	30	Act11:30.03		ἐποίησαν	epoiēsan	THEY DID	G4160G	3	V-AAI-3P			Virtually all manuscripts						
+Act11:30	30	Act11:30.04		ἀποστείλαντες	aposteilantes	HAVING SENT [IT]	G0649	4	V-AAP-NPM			Virtually all manuscripts						
+Act11:30	30	Act11:30.05		πρὸς	pros	TO	G4314	5	PREP			Virtually all manuscripts						
+Act11:30	30	Act11:30.06		τοὺς	tous	THE	G3588	6	T-APM			Virtually all manuscripts						
+Act11:30	30	Act11:30.07		πρεσβυτέρους	presbuterous	ELDERS	G4245G	7	N-APM			Virtually all manuscripts						
+Act11:30	30	Act11:30.08		διὰ	dia	THROUGH	G1223	8	PREP			Virtually all manuscripts						
+Act11:30	30	Act11:30.09		χειρὸς	cheiros	[THE] HAND	G5495	9	N-GSF			Virtually all manuscripts						
+Act11:30	30	Act11:30.10		Βαρναβᾶ	Barnaba	OF BARNABAS	G0921G	10	N-GSM-P			Virtually all manuscripts						
+Act11:30	30	Act11:30.11		καὶ	kai	AND	G2532	11	CONJ			Virtually all manuscripts						
+Act11:30	30	Act11:30.12		Σαύλου.¶	Saulou	SAUL.	G4569G	12	N-GSM-P			Virtually all manuscripts						

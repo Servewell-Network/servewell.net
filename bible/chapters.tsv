@@ -1,0 +1,1190 @@
+path	book	book_abbreviation	padded_book	padded_chapter	chapter_id	chapter	preceding_verses	following_verses
+01-Gen/Gen001	Genesis	Gen	01-Gen	Gen001	Gen1	1	1	1
+01-Gen/Gen002	Genesis	Gen	01-Gen	Gen002	Gen2	2	1	1
+01-Gen/Gen003	Genesis	Gen	01-Gen	Gen003	Gen3	3	1	1
+01-Gen/Gen004	Genesis	Gen	01-Gen	Gen004	Gen4	4	1	1
+01-Gen/Gen005	Genesis	Gen	01-Gen	Gen005	Gen5	5	1	1
+01-Gen/Gen006	Genesis	Gen	01-Gen	Gen006	Gen6	6	1	1
+01-Gen/Gen007	Genesis	Gen	01-Gen	Gen007	Gen7	7	1	1
+01-Gen/Gen008	Genesis	Gen	01-Gen	Gen008	Gen8	8	1	1
+01-Gen/Gen009	Genesis	Gen	01-Gen	Gen009	Gen9	9	1	1
+01-Gen/Gen010	Genesis	Gen	01-Gen	Gen010	Gen10	10	1	1
+01-Gen/Gen011	Genesis	Gen	01-Gen	Gen011	Gen11	11	1	1
+01-Gen/Gen012	Genesis	Gen	01-Gen	Gen012	Gen12	12	1	1
+01-Gen/Gen013	Genesis	Gen	01-Gen	Gen013	Gen13	13	1	1
+01-Gen/Gen014	Genesis	Gen	01-Gen	Gen014	Gen14	14	1	1
+01-Gen/Gen015	Genesis	Gen	01-Gen	Gen015	Gen15	15	1	1
+01-Gen/Gen016	Genesis	Gen	01-Gen	Gen016	Gen16	16	1	1
+01-Gen/Gen017	Genesis	Gen	01-Gen	Gen017	Gen17	17	1	1
+01-Gen/Gen018	Genesis	Gen	01-Gen	Gen018	Gen18	18	1	1
+01-Gen/Gen019	Genesis	Gen	01-Gen	Gen019	Gen19	19	1	1
+01-Gen/Gen020	Genesis	Gen	01-Gen	Gen020	Gen20	20	1	1
+01-Gen/Gen021	Genesis	Gen	01-Gen	Gen021	Gen21	21	1	1
+01-Gen/Gen022	Genesis	Gen	01-Gen	Gen022	Gen22	22	1	1
+01-Gen/Gen023	Genesis	Gen	01-Gen	Gen023	Gen23	23	1	1
+01-Gen/Gen024	Genesis	Gen	01-Gen	Gen024	Gen24	24	1	1
+01-Gen/Gen025	Genesis	Gen	01-Gen	Gen025	Gen25	25	1	1
+01-Gen/Gen026	Genesis	Gen	01-Gen	Gen026	Gen26	26	1	1
+01-Gen/Gen027	Genesis	Gen	01-Gen	Gen027	Gen27	27	1	1
+01-Gen/Gen028	Genesis	Gen	01-Gen	Gen028	Gen28	28	1	1
+01-Gen/Gen029	Genesis	Gen	01-Gen	Gen029	Gen29	29	1	1
+01-Gen/Gen030	Genesis	Gen	01-Gen	Gen030	Gen30	30	1	1
+01-Gen/Gen031	Genesis	Gen	01-Gen	Gen031	Gen31	31	1	1
+01-Gen/Gen032	Genesis	Gen	01-Gen	Gen032	Gen32	32	1	1
+01-Gen/Gen033	Genesis	Gen	01-Gen	Gen033	Gen33	33	1	1
+01-Gen/Gen034	Genesis	Gen	01-Gen	Gen034	Gen34	34	1	1
+01-Gen/Gen035	Genesis	Gen	01-Gen	Gen035	Gen35	35	1	1
+01-Gen/Gen036	Genesis	Gen	01-Gen	Gen036	Gen36	36	1	1
+01-Gen/Gen037	Genesis	Gen	01-Gen	Gen037	Gen37	37	1	1
+01-Gen/Gen038	Genesis	Gen	01-Gen	Gen038	Gen38	38	1	1
+01-Gen/Gen039	Genesis	Gen	01-Gen	Gen039	Gen39	39	1	1
+01-Gen/Gen040	Genesis	Gen	01-Gen	Gen040	Gen40	40	1	1
+01-Gen/Gen041	Genesis	Gen	01-Gen	Gen041	Gen41	41	1	1
+01-Gen/Gen042	Genesis	Gen	01-Gen	Gen042	Gen42	42	1	1
+01-Gen/Gen043	Genesis	Gen	01-Gen	Gen043	Gen43	43	1	1
+01-Gen/Gen044	Genesis	Gen	01-Gen	Gen044	Gen44	44	1	1
+01-Gen/Gen045	Genesis	Gen	01-Gen	Gen045	Gen45	45	1	1
+01-Gen/Gen046	Genesis	Gen	01-Gen	Gen046	Gen46	46	1	1
+01-Gen/Gen047	Genesis	Gen	01-Gen	Gen047	Gen47	47	1	1
+01-Gen/Gen048	Genesis	Gen	01-Gen	Gen048	Gen48	48	1	1
+01-Gen/Gen049	Genesis	Gen	01-Gen	Gen049	Gen49	49	1	1
+01-Gen/Gen050	Genesis	Gen	01-Gen	Gen050	Gen50	50	1	1
+02-Exo/Exo001	Exodus	Exo	02-Exo	Exo001	Exo1	1	1	1
+02-Exo/Exo002	Exodus	Exo	02-Exo	Exo002	Exo2	2	1	1
+02-Exo/Exo003	Exodus	Exo	02-Exo	Exo003	Exo3	3	1	1
+02-Exo/Exo004	Exodus	Exo	02-Exo	Exo004	Exo4	4	1	1
+02-Exo/Exo005	Exodus	Exo	02-Exo	Exo005	Exo5	5	1	1
+02-Exo/Exo006	Exodus	Exo	02-Exo	Exo006	Exo6	6	1	1
+02-Exo/Exo007	Exodus	Exo	02-Exo	Exo007	Exo7	7	1	1
+02-Exo/Exo008	Exodus	Exo	02-Exo	Exo008	Exo8	8	1	1
+02-Exo/Exo009	Exodus	Exo	02-Exo	Exo009	Exo9	9	1	1
+02-Exo/Exo010	Exodus	Exo	02-Exo	Exo010	Exo10	10	1	1
+02-Exo/Exo011	Exodus	Exo	02-Exo	Exo011	Exo11	11	1	1
+02-Exo/Exo012	Exodus	Exo	02-Exo	Exo012	Exo12	12	1	1
+02-Exo/Exo013	Exodus	Exo	02-Exo	Exo013	Exo13	13	1	1
+02-Exo/Exo014	Exodus	Exo	02-Exo	Exo014	Exo14	14	1	1
+02-Exo/Exo015	Exodus	Exo	02-Exo	Exo015	Exo15	15	1	1
+02-Exo/Exo016	Exodus	Exo	02-Exo	Exo016	Exo16	16	1	1
+02-Exo/Exo017	Exodus	Exo	02-Exo	Exo017	Exo17	17	1	1
+02-Exo/Exo018	Exodus	Exo	02-Exo	Exo018	Exo18	18	1	1
+02-Exo/Exo019	Exodus	Exo	02-Exo	Exo019	Exo19	19	1	1
+02-Exo/Exo020	Exodus	Exo	02-Exo	Exo020	Exo20	20	1	1
+02-Exo/Exo021	Exodus	Exo	02-Exo	Exo021	Exo21	21	1	1
+02-Exo/Exo022	Exodus	Exo	02-Exo	Exo022	Exo22	22	1	1
+02-Exo/Exo023	Exodus	Exo	02-Exo	Exo023	Exo23	23	1	1
+02-Exo/Exo024	Exodus	Exo	02-Exo	Exo024	Exo24	24	1	1
+02-Exo/Exo025	Exodus	Exo	02-Exo	Exo025	Exo25	25	1	1
+02-Exo/Exo026	Exodus	Exo	02-Exo	Exo026	Exo26	26	1	1
+02-Exo/Exo027	Exodus	Exo	02-Exo	Exo027	Exo27	27	1	1
+02-Exo/Exo028	Exodus	Exo	02-Exo	Exo028	Exo28	28	1	1
+02-Exo/Exo029	Exodus	Exo	02-Exo	Exo029	Exo29	29	1	1
+02-Exo/Exo030	Exodus	Exo	02-Exo	Exo030	Exo30	30	1	1
+02-Exo/Exo031	Exodus	Exo	02-Exo	Exo031	Exo31	31	1	1
+02-Exo/Exo032	Exodus	Exo	02-Exo	Exo032	Exo32	32	1	1
+02-Exo/Exo033	Exodus	Exo	02-Exo	Exo033	Exo33	33	1	1
+02-Exo/Exo034	Exodus	Exo	02-Exo	Exo034	Exo34	34	1	1
+02-Exo/Exo035	Exodus	Exo	02-Exo	Exo035	Exo35	35	1	1
+02-Exo/Exo036	Exodus	Exo	02-Exo	Exo036	Exo36	36	1	1
+02-Exo/Exo037	Exodus	Exo	02-Exo	Exo037	Exo37	37	1	1
+02-Exo/Exo038	Exodus	Exo	02-Exo	Exo038	Exo38	38	1	1
+02-Exo/Exo039	Exodus	Exo	02-Exo	Exo039	Exo39	39	1	1
+02-Exo/Exo040	Exodus	Exo	02-Exo	Exo040	Exo40	40	1	1
+03-Lev/Lev001	Leviticus	Lev	03-Lev	Lev001	Lev1	1	1	1
+03-Lev/Lev002	Leviticus	Lev	03-Lev	Lev002	Lev2	2	1	1
+03-Lev/Lev003	Leviticus	Lev	03-Lev	Lev003	Lev3	3	1	1
+03-Lev/Lev004	Leviticus	Lev	03-Lev	Lev004	Lev4	4	1	1
+03-Lev/Lev005	Leviticus	Lev	03-Lev	Lev005	Lev5	5	1	1
+03-Lev/Lev006	Leviticus	Lev	03-Lev	Lev006	Lev6	6	1	1
+03-Lev/Lev007	Leviticus	Lev	03-Lev	Lev007	Lev7	7	1	1
+03-Lev/Lev008	Leviticus	Lev	03-Lev	Lev008	Lev8	8	1	1
+03-Lev/Lev009	Leviticus	Lev	03-Lev	Lev009	Lev9	9	1	1
+03-Lev/Lev010	Leviticus	Lev	03-Lev	Lev010	Lev10	10	1	1
+03-Lev/Lev011	Leviticus	Lev	03-Lev	Lev011	Lev11	11	1	1
+03-Lev/Lev012	Leviticus	Lev	03-Lev	Lev012	Lev12	12	1	1
+03-Lev/Lev013	Leviticus	Lev	03-Lev	Lev013	Lev13	13	1	1
+03-Lev/Lev014	Leviticus	Lev	03-Lev	Lev014	Lev14	14	1	1
+03-Lev/Lev015	Leviticus	Lev	03-Lev	Lev015	Lev15	15	1	1
+03-Lev/Lev016	Leviticus	Lev	03-Lev	Lev016	Lev16	16	1	1
+03-Lev/Lev017	Leviticus	Lev	03-Lev	Lev017	Lev17	17	1	1
+03-Lev/Lev018	Leviticus	Lev	03-Lev	Lev018	Lev18	18	1	1
+03-Lev/Lev019	Leviticus	Lev	03-Lev	Lev019	Lev19	19	1	1
+03-Lev/Lev020	Leviticus	Lev	03-Lev	Lev020	Lev20	20	1	1
+03-Lev/Lev021	Leviticus	Lev	03-Lev	Lev021	Lev21	21	1	1
+03-Lev/Lev022	Leviticus	Lev	03-Lev	Lev022	Lev22	22	1	1
+03-Lev/Lev023	Leviticus	Lev	03-Lev	Lev023	Lev23	23	1	1
+03-Lev/Lev024	Leviticus	Lev	03-Lev	Lev024	Lev24	24	1	1
+03-Lev/Lev025	Leviticus	Lev	03-Lev	Lev025	Lev25	25	1	1
+03-Lev/Lev026	Leviticus	Lev	03-Lev	Lev026	Lev26	26	1	1
+03-Lev/Lev027	Leviticus	Lev	03-Lev	Lev027	Lev27	27	1	1
+04-Num/Num001	Numbers	Num	04-Num	Num001	Num1	1	1	1
+04-Num/Num002	Numbers	Num	04-Num	Num002	Num2	2	1	1
+04-Num/Num003	Numbers	Num	04-Num	Num003	Num3	3	1	1
+04-Num/Num004	Numbers	Num	04-Num	Num004	Num4	4	1	1
+04-Num/Num005	Numbers	Num	04-Num	Num005	Num5	5	1	1
+04-Num/Num006	Numbers	Num	04-Num	Num006	Num6	6	1	1
+04-Num/Num007	Numbers	Num	04-Num	Num007	Num7	7	1	1
+04-Num/Num008	Numbers	Num	04-Num	Num008	Num8	8	1	1
+04-Num/Num009	Numbers	Num	04-Num	Num009	Num9	9	1	1
+04-Num/Num010	Numbers	Num	04-Num	Num010	Num10	10	1	1
+04-Num/Num011	Numbers	Num	04-Num	Num011	Num11	11	1	1
+04-Num/Num012	Numbers	Num	04-Num	Num012	Num12	12	1	1
+04-Num/Num013	Numbers	Num	04-Num	Num013	Num13	13	1	1
+04-Num/Num014	Numbers	Num	04-Num	Num014	Num14	14	1	1
+04-Num/Num015	Numbers	Num	04-Num	Num015	Num15	15	1	1
+04-Num/Num016	Numbers	Num	04-Num	Num016	Num16	16	1	1
+04-Num/Num017	Numbers	Num	04-Num	Num017	Num17	17	1	1
+04-Num/Num018	Numbers	Num	04-Num	Num018	Num18	18	1	1
+04-Num/Num019	Numbers	Num	04-Num	Num019	Num19	19	1	1
+04-Num/Num020	Numbers	Num	04-Num	Num020	Num20	20	1	1
+04-Num/Num021	Numbers	Num	04-Num	Num021	Num21	21	1	1
+04-Num/Num022	Numbers	Num	04-Num	Num022	Num22	22	1	1
+04-Num/Num023	Numbers	Num	04-Num	Num023	Num23	23	1	1
+04-Num/Num024	Numbers	Num	04-Num	Num024	Num24	24	1	1
+04-Num/Num025	Numbers	Num	04-Num	Num025	Num25	25	1	1
+04-Num/Num026	Numbers	Num	04-Num	Num026	Num26	26	1	1
+04-Num/Num027	Numbers	Num	04-Num	Num027	Num27	27	1	1
+04-Num/Num028	Numbers	Num	04-Num	Num028	Num28	28	1	1
+04-Num/Num029	Numbers	Num	04-Num	Num029	Num29	29	1	1
+04-Num/Num030	Numbers	Num	04-Num	Num030	Num30	30	1	1
+04-Num/Num031	Numbers	Num	04-Num	Num031	Num31	31	1	1
+04-Num/Num032	Numbers	Num	04-Num	Num032	Num32	32	1	1
+04-Num/Num033	Numbers	Num	04-Num	Num033	Num33	33	1	1
+04-Num/Num034	Numbers	Num	04-Num	Num034	Num34	34	1	1
+04-Num/Num035	Numbers	Num	04-Num	Num035	Num35	35	1	1
+04-Num/Num036	Numbers	Num	04-Num	Num036	Num36	36	1	1
+05-Deu/Deu001	Deuteronomy	Deu	05-Deu	Deu001	Deu1	1	1	1
+05-Deu/Deu002	Deuteronomy	Deu	05-Deu	Deu002	Deu2	2	1	1
+05-Deu/Deu003	Deuteronomy	Deu	05-Deu	Deu003	Deu3	3	1	1
+05-Deu/Deu004	Deuteronomy	Deu	05-Deu	Deu004	Deu4	4	1	1
+05-Deu/Deu005	Deuteronomy	Deu	05-Deu	Deu005	Deu5	5	1	1
+05-Deu/Deu006	Deuteronomy	Deu	05-Deu	Deu006	Deu6	6	1	1
+05-Deu/Deu007	Deuteronomy	Deu	05-Deu	Deu007	Deu7	7	1	1
+05-Deu/Deu008	Deuteronomy	Deu	05-Deu	Deu008	Deu8	8	1	1
+05-Deu/Deu009	Deuteronomy	Deu	05-Deu	Deu009	Deu9	9	1	1
+05-Deu/Deu010	Deuteronomy	Deu	05-Deu	Deu010	Deu10	10	1	1
+05-Deu/Deu011	Deuteronomy	Deu	05-Deu	Deu011	Deu11	11	1	1
+05-Deu/Deu012	Deuteronomy	Deu	05-Deu	Deu012	Deu12	12	1	1
+05-Deu/Deu013	Deuteronomy	Deu	05-Deu	Deu013	Deu13	13	1	1
+05-Deu/Deu014	Deuteronomy	Deu	05-Deu	Deu014	Deu14	14	1	1
+05-Deu/Deu015	Deuteronomy	Deu	05-Deu	Deu015	Deu15	15	1	1
+05-Deu/Deu016	Deuteronomy	Deu	05-Deu	Deu016	Deu16	16	1	1
+05-Deu/Deu017	Deuteronomy	Deu	05-Deu	Deu017	Deu17	17	1	1
+05-Deu/Deu018	Deuteronomy	Deu	05-Deu	Deu018	Deu18	18	1	1
+05-Deu/Deu019	Deuteronomy	Deu	05-Deu	Deu019	Deu19	19	1	1
+05-Deu/Deu020	Deuteronomy	Deu	05-Deu	Deu020	Deu20	20	1	1
+05-Deu/Deu021	Deuteronomy	Deu	05-Deu	Deu021	Deu21	21	1	1
+05-Deu/Deu022	Deuteronomy	Deu	05-Deu	Deu022	Deu22	22	1	1
+05-Deu/Deu023	Deuteronomy	Deu	05-Deu	Deu023	Deu23	23	1	1
+05-Deu/Deu024	Deuteronomy	Deu	05-Deu	Deu024	Deu24	24	1	1
+05-Deu/Deu025	Deuteronomy	Deu	05-Deu	Deu025	Deu25	25	1	1
+05-Deu/Deu026	Deuteronomy	Deu	05-Deu	Deu026	Deu26	26	1	1
+05-Deu/Deu027	Deuteronomy	Deu	05-Deu	Deu027	Deu27	27	1	1
+05-Deu/Deu028	Deuteronomy	Deu	05-Deu	Deu028	Deu28	28	1	1
+05-Deu/Deu029	Deuteronomy	Deu	05-Deu	Deu029	Deu29	29	1	1
+05-Deu/Deu030	Deuteronomy	Deu	05-Deu	Deu030	Deu30	30	1	1
+05-Deu/Deu031	Deuteronomy	Deu	05-Deu	Deu031	Deu31	31	1	1
+05-Deu/Deu032	Deuteronomy	Deu	05-Deu	Deu032	Deu32	32	1	1
+05-Deu/Deu033	Deuteronomy	Deu	05-Deu	Deu033	Deu33	33	1	1
+05-Deu/Deu034	Deuteronomy	Deu	05-Deu	Deu034	Deu34	34	1	1
+06-Jos/Jos001	Joshua	Jos	06-Jos	Jos001	Jos1	1	1	1
+06-Jos/Jos002	Joshua	Jos	06-Jos	Jos002	Jos2	2	1	1
+06-Jos/Jos003	Joshua	Jos	06-Jos	Jos003	Jos3	3	1	1
+06-Jos/Jos004	Joshua	Jos	06-Jos	Jos004	Jos4	4	1	1
+06-Jos/Jos005	Joshua	Jos	06-Jos	Jos005	Jos5	5	1	1
+06-Jos/Jos006	Joshua	Jos	06-Jos	Jos006	Jos6	6	1	1
+06-Jos/Jos007	Joshua	Jos	06-Jos	Jos007	Jos7	7	1	1
+06-Jos/Jos008	Joshua	Jos	06-Jos	Jos008	Jos8	8	1	1
+06-Jos/Jos009	Joshua	Jos	06-Jos	Jos009	Jos9	9	1	1
+06-Jos/Jos010	Joshua	Jos	06-Jos	Jos010	Jos10	10	1	1
+06-Jos/Jos011	Joshua	Jos	06-Jos	Jos011	Jos11	11	1	1
+06-Jos/Jos012	Joshua	Jos	06-Jos	Jos012	Jos12	12	1	1
+06-Jos/Jos013	Joshua	Jos	06-Jos	Jos013	Jos13	13	1	1
+06-Jos/Jos014	Joshua	Jos	06-Jos	Jos014	Jos14	14	1	1
+06-Jos/Jos015	Joshua	Jos	06-Jos	Jos015	Jos15	15	1	1
+06-Jos/Jos016	Joshua	Jos	06-Jos	Jos016	Jos16	16	1	1
+06-Jos/Jos017	Joshua	Jos	06-Jos	Jos017	Jos17	17	1	1
+06-Jos/Jos018	Joshua	Jos	06-Jos	Jos018	Jos18	18	1	1
+06-Jos/Jos019	Joshua	Jos	06-Jos	Jos019	Jos19	19	1	1
+06-Jos/Jos020	Joshua	Jos	06-Jos	Jos020	Jos20	20	1	1
+06-Jos/Jos021	Joshua	Jos	06-Jos	Jos021	Jos21	21	1	1
+06-Jos/Jos022	Joshua	Jos	06-Jos	Jos022	Jos22	22	1	1
+06-Jos/Jos023	Joshua	Jos	06-Jos	Jos023	Jos23	23	1	1
+06-Jos/Jos024	Joshua	Jos	06-Jos	Jos024	Jos24	24	1	1
+07-Jdg/Jdg001	Judges	Jdg	07-Jdg	Jdg001	Jdg1	1	1	1
+07-Jdg/Jdg002	Judges	Jdg	07-Jdg	Jdg002	Jdg2	2	1	1
+07-Jdg/Jdg003	Judges	Jdg	07-Jdg	Jdg003	Jdg3	3	1	1
+07-Jdg/Jdg004	Judges	Jdg	07-Jdg	Jdg004	Jdg4	4	1	1
+07-Jdg/Jdg005	Judges	Jdg	07-Jdg	Jdg005	Jdg5	5	1	1
+07-Jdg/Jdg006	Judges	Jdg	07-Jdg	Jdg006	Jdg6	6	1	1
+07-Jdg/Jdg007	Judges	Jdg	07-Jdg	Jdg007	Jdg7	7	1	1
+07-Jdg/Jdg008	Judges	Jdg	07-Jdg	Jdg008	Jdg8	8	1	1
+07-Jdg/Jdg009	Judges	Jdg	07-Jdg	Jdg009	Jdg9	9	1	1
+07-Jdg/Jdg010	Judges	Jdg	07-Jdg	Jdg010	Jdg10	10	1	1
+07-Jdg/Jdg011	Judges	Jdg	07-Jdg	Jdg011	Jdg11	11	1	1
+07-Jdg/Jdg012	Judges	Jdg	07-Jdg	Jdg012	Jdg12	12	1	1
+07-Jdg/Jdg013	Judges	Jdg	07-Jdg	Jdg013	Jdg13	13	1	1
+07-Jdg/Jdg014	Judges	Jdg	07-Jdg	Jdg014	Jdg14	14	1	1
+07-Jdg/Jdg015	Judges	Jdg	07-Jdg	Jdg015	Jdg15	15	1	1
+07-Jdg/Jdg016	Judges	Jdg	07-Jdg	Jdg016	Jdg16	16	1	1
+07-Jdg/Jdg017	Judges	Jdg	07-Jdg	Jdg017	Jdg17	17	1	1
+07-Jdg/Jdg018	Judges	Jdg	07-Jdg	Jdg018	Jdg18	18	1	1
+07-Jdg/Jdg019	Judges	Jdg	07-Jdg	Jdg019	Jdg19	19	1	1
+07-Jdg/Jdg020	Judges	Jdg	07-Jdg	Jdg020	Jdg20	20	1	1
+07-Jdg/Jdg021	Judges	Jdg	07-Jdg	Jdg021	Jdg21	21	1	1
+08-Rut/Rut001	Ruth	Rut	08-Rut	Rut001	Rut1	1	1	1
+08-Rut/Rut002	Ruth	Rut	08-Rut	Rut002	Rut2	2	1	1
+08-Rut/Rut003	Ruth	Rut	08-Rut	Rut003	Rut3	3	1	1
+08-Rut/Rut004	Ruth	Rut	08-Rut	Rut004	Rut4	4	1	1
+09-1Sa/1Sa001	1 Samuel	1Sa	09-1Sa	1Sa001	1Sa1	1	1	1
+09-1Sa/1Sa002	1 Samuel	1Sa	09-1Sa	1Sa002	1Sa2	2	1	1
+09-1Sa/1Sa003	1 Samuel	1Sa	09-1Sa	1Sa003	1Sa3	3	1	1
+09-1Sa/1Sa004	1 Samuel	1Sa	09-1Sa	1Sa004	1Sa4	4	1	1
+09-1Sa/1Sa005	1 Samuel	1Sa	09-1Sa	1Sa005	1Sa5	5	1	1
+09-1Sa/1Sa006	1 Samuel	1Sa	09-1Sa	1Sa006	1Sa6	6	1	1
+09-1Sa/1Sa007	1 Samuel	1Sa	09-1Sa	1Sa007	1Sa7	7	1	1
+09-1Sa/1Sa008	1 Samuel	1Sa	09-1Sa	1Sa008	1Sa8	8	1	1
+09-1Sa/1Sa009	1 Samuel	1Sa	09-1Sa	1Sa009	1Sa9	9	1	1
+09-1Sa/1Sa010	1 Samuel	1Sa	09-1Sa	1Sa010	1Sa10	10	1	1
+09-1Sa/1Sa011	1 Samuel	1Sa	09-1Sa	1Sa011	1Sa11	11	1	1
+09-1Sa/1Sa012	1 Samuel	1Sa	09-1Sa	1Sa012	1Sa12	12	1	1
+09-1Sa/1Sa013	1 Samuel	1Sa	09-1Sa	1Sa013	1Sa13	13	1	1
+09-1Sa/1Sa014	1 Samuel	1Sa	09-1Sa	1Sa014	1Sa14	14	1	1
+09-1Sa/1Sa015	1 Samuel	1Sa	09-1Sa	1Sa015	1Sa15	15	1	1
+09-1Sa/1Sa016	1 Samuel	1Sa	09-1Sa	1Sa016	1Sa16	16	1	1
+09-1Sa/1Sa017	1 Samuel	1Sa	09-1Sa	1Sa017	1Sa17	17	1	1
+09-1Sa/1Sa018	1 Samuel	1Sa	09-1Sa	1Sa018	1Sa18	18	1	1
+09-1Sa/1Sa019	1 Samuel	1Sa	09-1Sa	1Sa019	1Sa19	19	1	1
+09-1Sa/1Sa020	1 Samuel	1Sa	09-1Sa	1Sa020	1Sa20	20	1	1
+09-1Sa/1Sa021	1 Samuel	1Sa	09-1Sa	1Sa021	1Sa21	21	1	1
+09-1Sa/1Sa022	1 Samuel	1Sa	09-1Sa	1Sa022	1Sa22	22	1	1
+09-1Sa/1Sa023	1 Samuel	1Sa	09-1Sa	1Sa023	1Sa23	23	1	1
+09-1Sa/1Sa024	1 Samuel	1Sa	09-1Sa	1Sa024	1Sa24	24	1	1
+09-1Sa/1Sa025	1 Samuel	1Sa	09-1Sa	1Sa025	1Sa25	25	1	1
+09-1Sa/1Sa026	1 Samuel	1Sa	09-1Sa	1Sa026	1Sa26	26	1	1
+09-1Sa/1Sa027	1 Samuel	1Sa	09-1Sa	1Sa027	1Sa27	27	1	1
+09-1Sa/1Sa028	1 Samuel	1Sa	09-1Sa	1Sa028	1Sa28	28	1	1
+09-1Sa/1Sa029	1 Samuel	1Sa	09-1Sa	1Sa029	1Sa29	29	1	1
+09-1Sa/1Sa030	1 Samuel	1Sa	09-1Sa	1Sa030	1Sa30	30	1	1
+09-1Sa/1Sa031	1 Samuel	1Sa	09-1Sa	1Sa031	1Sa31	31	1	1
+10-2Sa/2Sa001	2 Samuel	2Sa	10-2Sa	2Sa001	2Sa1	1	1	1
+10-2Sa/2Sa002	2 Samuel	2Sa	10-2Sa	2Sa002	2Sa2	2	1	1
+10-2Sa/2Sa003	2 Samuel	2Sa	10-2Sa	2Sa003	2Sa3	3	1	1
+10-2Sa/2Sa004	2 Samuel	2Sa	10-2Sa	2Sa004	2Sa4	4	1	1
+10-2Sa/2Sa005	2 Samuel	2Sa	10-2Sa	2Sa005	2Sa5	5	1	1
+10-2Sa/2Sa006	2 Samuel	2Sa	10-2Sa	2Sa006	2Sa6	6	1	1
+10-2Sa/2Sa007	2 Samuel	2Sa	10-2Sa	2Sa007	2Sa7	7	1	1
+10-2Sa/2Sa008	2 Samuel	2Sa	10-2Sa	2Sa008	2Sa8	8	1	1
+10-2Sa/2Sa009	2 Samuel	2Sa	10-2Sa	2Sa009	2Sa9	9	1	1
+10-2Sa/2Sa010	2 Samuel	2Sa	10-2Sa	2Sa010	2Sa10	10	1	1
+10-2Sa/2Sa011	2 Samuel	2Sa	10-2Sa	2Sa011	2Sa11	11	1	1
+10-2Sa/2Sa012	2 Samuel	2Sa	10-2Sa	2Sa012	2Sa12	12	1	1
+10-2Sa/2Sa013	2 Samuel	2Sa	10-2Sa	2Sa013	2Sa13	13	1	1
+10-2Sa/2Sa014	2 Samuel	2Sa	10-2Sa	2Sa014	2Sa14	14	1	1
+10-2Sa/2Sa015	2 Samuel	2Sa	10-2Sa	2Sa015	2Sa15	15	1	1
+10-2Sa/2Sa016	2 Samuel	2Sa	10-2Sa	2Sa016	2Sa16	16	1	1
+10-2Sa/2Sa017	2 Samuel	2Sa	10-2Sa	2Sa017	2Sa17	17	1	1
+10-2Sa/2Sa018	2 Samuel	2Sa	10-2Sa	2Sa018	2Sa18	18	1	1
+10-2Sa/2Sa019	2 Samuel	2Sa	10-2Sa	2Sa019	2Sa19	19	1	1
+10-2Sa/2Sa020	2 Samuel	2Sa	10-2Sa	2Sa020	2Sa20	20	1	1
+10-2Sa/2Sa021	2 Samuel	2Sa	10-2Sa	2Sa021	2Sa21	21	1	1
+10-2Sa/2Sa022	2 Samuel	2Sa	10-2Sa	2Sa022	2Sa22	22	1	1
+10-2Sa/2Sa023	2 Samuel	2Sa	10-2Sa	2Sa023	2Sa23	23	1	1
+10-2Sa/2Sa024	2 Samuel	2Sa	10-2Sa	2Sa024	2Sa24	24	1	1
+11-1Ki/1Ki001	1 Kings	1Ki	11-1Ki	1Ki001	1Ki1	1	1	1
+11-1Ki/1Ki002	1 Kings	1Ki	11-1Ki	1Ki002	1Ki2	2	1	1
+11-1Ki/1Ki003	1 Kings	1Ki	11-1Ki	1Ki003	1Ki3	3	1	1
+11-1Ki/1Ki004	1 Kings	1Ki	11-1Ki	1Ki004	1Ki4	4	1	1
+11-1Ki/1Ki005	1 Kings	1Ki	11-1Ki	1Ki005	1Ki5	5	1	1
+11-1Ki/1Ki006	1 Kings	1Ki	11-1Ki	1Ki006	1Ki6	6	1	1
+11-1Ki/1Ki007	1 Kings	1Ki	11-1Ki	1Ki007	1Ki7	7	1	1
+11-1Ki/1Ki008	1 Kings	1Ki	11-1Ki	1Ki008	1Ki8	8	1	1
+11-1Ki/1Ki009	1 Kings	1Ki	11-1Ki	1Ki009	1Ki9	9	1	1
+11-1Ki/1Ki010	1 Kings	1Ki	11-1Ki	1Ki010	1Ki10	10	1	1
+11-1Ki/1Ki011	1 Kings	1Ki	11-1Ki	1Ki011	1Ki11	11	1	1
+11-1Ki/1Ki012	1 Kings	1Ki	11-1Ki	1Ki012	1Ki12	12	1	1
+11-1Ki/1Ki013	1 Kings	1Ki	11-1Ki	1Ki013	1Ki13	13	1	1
+11-1Ki/1Ki014	1 Kings	1Ki	11-1Ki	1Ki014	1Ki14	14	1	1
+11-1Ki/1Ki015	1 Kings	1Ki	11-1Ki	1Ki015	1Ki15	15	1	1
+11-1Ki/1Ki016	1 Kings	1Ki	11-1Ki	1Ki016	1Ki16	16	1	1
+11-1Ki/1Ki017	1 Kings	1Ki	11-1Ki	1Ki017	1Ki17	17	1	1
+11-1Ki/1Ki018	1 Kings	1Ki	11-1Ki	1Ki018	1Ki18	18	1	1
+11-1Ki/1Ki019	1 Kings	1Ki	11-1Ki	1Ki019	1Ki19	19	1	1
+11-1Ki/1Ki020	1 Kings	1Ki	11-1Ki	1Ki020	1Ki20	20	1	1
+11-1Ki/1Ki021	1 Kings	1Ki	11-1Ki	1Ki021	1Ki21	21	1	1
+11-1Ki/1Ki022	1 Kings	1Ki	11-1Ki	1Ki022	1Ki22	22	1	1
+12-2Ki/2Ki001	2 Kings	2Ki	12-2Ki	2Ki001	2Ki1	1	1	1
+12-2Ki/2Ki002	2 Kings	2Ki	12-2Ki	2Ki002	2Ki2	2	1	1
+12-2Ki/2Ki003	2 Kings	2Ki	12-2Ki	2Ki003	2Ki3	3	1	1
+12-2Ki/2Ki004	2 Kings	2Ki	12-2Ki	2Ki004	2Ki4	4	1	1
+12-2Ki/2Ki005	2 Kings	2Ki	12-2Ki	2Ki005	2Ki5	5	1	1
+12-2Ki/2Ki006	2 Kings	2Ki	12-2Ki	2Ki006	2Ki6	6	1	1
+12-2Ki/2Ki007	2 Kings	2Ki	12-2Ki	2Ki007	2Ki7	7	1	1
+12-2Ki/2Ki008	2 Kings	2Ki	12-2Ki	2Ki008	2Ki8	8	1	1
+12-2Ki/2Ki009	2 Kings	2Ki	12-2Ki	2Ki009	2Ki9	9	1	1
+12-2Ki/2Ki010	2 Kings	2Ki	12-2Ki	2Ki010	2Ki10	10	1	1
+12-2Ki/2Ki011	2 Kings	2Ki	12-2Ki	2Ki011	2Ki11	11	1	1
+12-2Ki/2Ki012	2 Kings	2Ki	12-2Ki	2Ki012	2Ki12	12	1	1
+12-2Ki/2Ki013	2 Kings	2Ki	12-2Ki	2Ki013	2Ki13	13	1	1
+12-2Ki/2Ki014	2 Kings	2Ki	12-2Ki	2Ki014	2Ki14	14	1	1
+12-2Ki/2Ki015	2 Kings	2Ki	12-2Ki	2Ki015	2Ki15	15	1	1
+12-2Ki/2Ki016	2 Kings	2Ki	12-2Ki	2Ki016	2Ki16	16	1	1
+12-2Ki/2Ki017	2 Kings	2Ki	12-2Ki	2Ki017	2Ki17	17	1	1
+12-2Ki/2Ki018	2 Kings	2Ki	12-2Ki	2Ki018	2Ki18	18	1	1
+12-2Ki/2Ki019	2 Kings	2Ki	12-2Ki	2Ki019	2Ki19	19	1	1
+12-2Ki/2Ki020	2 Kings	2Ki	12-2Ki	2Ki020	2Ki20	20	1	1
+12-2Ki/2Ki021	2 Kings	2Ki	12-2Ki	2Ki021	2Ki21	21	1	1
+12-2Ki/2Ki022	2 Kings	2Ki	12-2Ki	2Ki022	2Ki22	22	1	1
+12-2Ki/2Ki023	2 Kings	2Ki	12-2Ki	2Ki023	2Ki23	23	1	1
+12-2Ki/2Ki024	2 Kings	2Ki	12-2Ki	2Ki024	2Ki24	24	1	1
+12-2Ki/2Ki025	2 Kings	2Ki	12-2Ki	2Ki025	2Ki25	25	1	1
+13-1Ch/1Ch001	1 Chronicles	1Ch	13-1Ch	1Ch001	1Ch1	1	1	1
+13-1Ch/1Ch002	1 Chronicles	1Ch	13-1Ch	1Ch002	1Ch2	2	1	1
+13-1Ch/1Ch003	1 Chronicles	1Ch	13-1Ch	1Ch003	1Ch3	3	1	1
+13-1Ch/1Ch004	1 Chronicles	1Ch	13-1Ch	1Ch004	1Ch4	4	1	1
+13-1Ch/1Ch005	1 Chronicles	1Ch	13-1Ch	1Ch005	1Ch5	5	1	1
+13-1Ch/1Ch006	1 Chronicles	1Ch	13-1Ch	1Ch006	1Ch6	6	1	1
+13-1Ch/1Ch007	1 Chronicles	1Ch	13-1Ch	1Ch007	1Ch7	7	1	1
+13-1Ch/1Ch008	1 Chronicles	1Ch	13-1Ch	1Ch008	1Ch8	8	1	1
+13-1Ch/1Ch009	1 Chronicles	1Ch	13-1Ch	1Ch009	1Ch9	9	1	1
+13-1Ch/1Ch010	1 Chronicles	1Ch	13-1Ch	1Ch010	1Ch10	10	1	1
+13-1Ch/1Ch011	1 Chronicles	1Ch	13-1Ch	1Ch011	1Ch11	11	1	1
+13-1Ch/1Ch012	1 Chronicles	1Ch	13-1Ch	1Ch012	1Ch12	12	1	1
+13-1Ch/1Ch013	1 Chronicles	1Ch	13-1Ch	1Ch013	1Ch13	13	1	1
+13-1Ch/1Ch014	1 Chronicles	1Ch	13-1Ch	1Ch014	1Ch14	14	1	1
+13-1Ch/1Ch015	1 Chronicles	1Ch	13-1Ch	1Ch015	1Ch15	15	1	1
+13-1Ch/1Ch016	1 Chronicles	1Ch	13-1Ch	1Ch016	1Ch16	16	1	1
+13-1Ch/1Ch017	1 Chronicles	1Ch	13-1Ch	1Ch017	1Ch17	17	1	1
+13-1Ch/1Ch018	1 Chronicles	1Ch	13-1Ch	1Ch018	1Ch18	18	1	1
+13-1Ch/1Ch019	1 Chronicles	1Ch	13-1Ch	1Ch019	1Ch19	19	1	1
+13-1Ch/1Ch020	1 Chronicles	1Ch	13-1Ch	1Ch020	1Ch20	20	1	1
+13-1Ch/1Ch021	1 Chronicles	1Ch	13-1Ch	1Ch021	1Ch21	21	1	1
+13-1Ch/1Ch022	1 Chronicles	1Ch	13-1Ch	1Ch022	1Ch22	22	1	1
+13-1Ch/1Ch023	1 Chronicles	1Ch	13-1Ch	1Ch023	1Ch23	23	1	1
+13-1Ch/1Ch024	1 Chronicles	1Ch	13-1Ch	1Ch024	1Ch24	24	1	1
+13-1Ch/1Ch025	1 Chronicles	1Ch	13-1Ch	1Ch025	1Ch25	25	1	1
+13-1Ch/1Ch026	1 Chronicles	1Ch	13-1Ch	1Ch026	1Ch26	26	1	1
+13-1Ch/1Ch027	1 Chronicles	1Ch	13-1Ch	1Ch027	1Ch27	27	1	1
+13-1Ch/1Ch028	1 Chronicles	1Ch	13-1Ch	1Ch028	1Ch28	28	1	1
+13-1Ch/1Ch029	1 Chronicles	1Ch	13-1Ch	1Ch029	1Ch29	29	1	1
+14-2Ch/2Ch001	2 Chronicles	2Ch	14-2Ch	2Ch001	2Ch1	1	1	1
+14-2Ch/2Ch002	2 Chronicles	2Ch	14-2Ch	2Ch002	2Ch2	2	1	1
+14-2Ch/2Ch003	2 Chronicles	2Ch	14-2Ch	2Ch003	2Ch3	3	1	1
+14-2Ch/2Ch004	2 Chronicles	2Ch	14-2Ch	2Ch004	2Ch4	4	1	1
+14-2Ch/2Ch005	2 Chronicles	2Ch	14-2Ch	2Ch005	2Ch5	5	1	1
+14-2Ch/2Ch006	2 Chronicles	2Ch	14-2Ch	2Ch006	2Ch6	6	1	1
+14-2Ch/2Ch007	2 Chronicles	2Ch	14-2Ch	2Ch007	2Ch7	7	1	1
+14-2Ch/2Ch008	2 Chronicles	2Ch	14-2Ch	2Ch008	2Ch8	8	1	1
+14-2Ch/2Ch009	2 Chronicles	2Ch	14-2Ch	2Ch009	2Ch9	9	1	1
+14-2Ch/2Ch010	2 Chronicles	2Ch	14-2Ch	2Ch010	2Ch10	10	1	1
+14-2Ch/2Ch011	2 Chronicles	2Ch	14-2Ch	2Ch011	2Ch11	11	1	1
+14-2Ch/2Ch012	2 Chronicles	2Ch	14-2Ch	2Ch012	2Ch12	12	1	1
+14-2Ch/2Ch013	2 Chronicles	2Ch	14-2Ch	2Ch013	2Ch13	13	1	1
+14-2Ch/2Ch014	2 Chronicles	2Ch	14-2Ch	2Ch014	2Ch14	14	1	1
+14-2Ch/2Ch015	2 Chronicles	2Ch	14-2Ch	2Ch015	2Ch15	15	1	1
+14-2Ch/2Ch016	2 Chronicles	2Ch	14-2Ch	2Ch016	2Ch16	16	1	1
+14-2Ch/2Ch017	2 Chronicles	2Ch	14-2Ch	2Ch017	2Ch17	17	1	1
+14-2Ch/2Ch018	2 Chronicles	2Ch	14-2Ch	2Ch018	2Ch18	18	1	1
+14-2Ch/2Ch019	2 Chronicles	2Ch	14-2Ch	2Ch019	2Ch19	19	1	1
+14-2Ch/2Ch020	2 Chronicles	2Ch	14-2Ch	2Ch020	2Ch20	20	1	1
+14-2Ch/2Ch021	2 Chronicles	2Ch	14-2Ch	2Ch021	2Ch21	21	1	1
+14-2Ch/2Ch022	2 Chronicles	2Ch	14-2Ch	2Ch022	2Ch22	22	1	1
+14-2Ch/2Ch023	2 Chronicles	2Ch	14-2Ch	2Ch023	2Ch23	23	1	1
+14-2Ch/2Ch024	2 Chronicles	2Ch	14-2Ch	2Ch024	2Ch24	24	1	1
+14-2Ch/2Ch025	2 Chronicles	2Ch	14-2Ch	2Ch025	2Ch25	25	1	1
+14-2Ch/2Ch026	2 Chronicles	2Ch	14-2Ch	2Ch026	2Ch26	26	1	1
+14-2Ch/2Ch027	2 Chronicles	2Ch	14-2Ch	2Ch027	2Ch27	27	1	1
+14-2Ch/2Ch028	2 Chronicles	2Ch	14-2Ch	2Ch028	2Ch28	28	1	1
+14-2Ch/2Ch029	2 Chronicles	2Ch	14-2Ch	2Ch029	2Ch29	29	1	1
+14-2Ch/2Ch030	2 Chronicles	2Ch	14-2Ch	2Ch030	2Ch30	30	1	1
+14-2Ch/2Ch031	2 Chronicles	2Ch	14-2Ch	2Ch031	2Ch31	31	1	1
+14-2Ch/2Ch032	2 Chronicles	2Ch	14-2Ch	2Ch032	2Ch32	32	1	1
+14-2Ch/2Ch033	2 Chronicles	2Ch	14-2Ch	2Ch033	2Ch33	33	1	1
+14-2Ch/2Ch034	2 Chronicles	2Ch	14-2Ch	2Ch034	2Ch34	34	1	1
+14-2Ch/2Ch035	2 Chronicles	2Ch	14-2Ch	2Ch035	2Ch35	35	1	1
+14-2Ch/2Ch036	2 Chronicles	2Ch	14-2Ch	2Ch036	2Ch36	36	1	1
+15-Ezr/Ezr001	Ezra	Ezr	15-Ezr	Ezr001	Ezr1	1	1	1
+15-Ezr/Ezr002	Ezra	Ezr	15-Ezr	Ezr002	Ezr2	2	1	1
+15-Ezr/Ezr003	Ezra	Ezr	15-Ezr	Ezr003	Ezr3	3	1	1
+15-Ezr/Ezr004	Ezra	Ezr	15-Ezr	Ezr004	Ezr4	4	1	1
+15-Ezr/Ezr005	Ezra	Ezr	15-Ezr	Ezr005	Ezr5	5	1	1
+15-Ezr/Ezr006	Ezra	Ezr	15-Ezr	Ezr006	Ezr6	6	1	1
+15-Ezr/Ezr007	Ezra	Ezr	15-Ezr	Ezr007	Ezr7	7	1	1
+15-Ezr/Ezr008	Ezra	Ezr	15-Ezr	Ezr008	Ezr8	8	1	1
+15-Ezr/Ezr009	Ezra	Ezr	15-Ezr	Ezr009	Ezr9	9	1	1
+15-Ezr/Ezr010	Ezra	Ezr	15-Ezr	Ezr010	Ezr10	10	1	1
+16-Neh/Neh001	Nehemiah	Neh	16-Neh	Neh001	Neh1	1	1	1
+16-Neh/Neh002	Nehemiah	Neh	16-Neh	Neh002	Neh2	2	1	1
+16-Neh/Neh003	Nehemiah	Neh	16-Neh	Neh003	Neh3	3	1	1
+16-Neh/Neh004	Nehemiah	Neh	16-Neh	Neh004	Neh4	4	1	1
+16-Neh/Neh005	Nehemiah	Neh	16-Neh	Neh005	Neh5	5	1	1
+16-Neh/Neh006	Nehemiah	Neh	16-Neh	Neh006	Neh6	6	1	1
+16-Neh/Neh007	Nehemiah	Neh	16-Neh	Neh007	Neh7	7	1	1
+16-Neh/Neh008	Nehemiah	Neh	16-Neh	Neh008	Neh8	8	1	1
+16-Neh/Neh009	Nehemiah	Neh	16-Neh	Neh009	Neh9	9	1	1
+16-Neh/Neh010	Nehemiah	Neh	16-Neh	Neh010	Neh10	10	1	1
+16-Neh/Neh011	Nehemiah	Neh	16-Neh	Neh011	Neh11	11	1	1
+16-Neh/Neh012	Nehemiah	Neh	16-Neh	Neh012	Neh12	12	1	1
+16-Neh/Neh013	Nehemiah	Neh	16-Neh	Neh013	Neh13	13	1	1
+17-Est/Est001	Esther	Est	17-Est	Est001	Est1	1	1	1
+17-Est/Est002	Esther	Est	17-Est	Est002	Est2	2	1	1
+17-Est/Est003	Esther	Est	17-Est	Est003	Est3	3	1	1
+17-Est/Est004	Esther	Est	17-Est	Est004	Est4	4	1	1
+17-Est/Est005	Esther	Est	17-Est	Est005	Est5	5	1	1
+17-Est/Est006	Esther	Est	17-Est	Est006	Est6	6	1	1
+17-Est/Est007	Esther	Est	17-Est	Est007	Est7	7	1	1
+17-Est/Est008	Esther	Est	17-Est	Est008	Est8	8	1	1
+17-Est/Est009	Esther	Est	17-Est	Est009	Est9	9	1	1
+17-Est/Est010	Esther	Est	17-Est	Est010	Est10	10	1	1
+18-Job/Job001	Job	Job	18-Job	Job001	Job1	1	1	1
+18-Job/Job002	Job	Job	18-Job	Job002	Job2	2	1	1
+18-Job/Job003	Job	Job	18-Job	Job003	Job3	3	1	1
+18-Job/Job004	Job	Job	18-Job	Job004	Job4	4	1	1
+18-Job/Job005	Job	Job	18-Job	Job005	Job5	5	1	1
+18-Job/Job006	Job	Job	18-Job	Job006	Job6	6	1	1
+18-Job/Job007	Job	Job	18-Job	Job007	Job7	7	1	1
+18-Job/Job008	Job	Job	18-Job	Job008	Job8	8	1	1
+18-Job/Job009	Job	Job	18-Job	Job009	Job9	9	1	1
+18-Job/Job010	Job	Job	18-Job	Job010	Job10	10	1	1
+18-Job/Job011	Job	Job	18-Job	Job011	Job11	11	1	1
+18-Job/Job012	Job	Job	18-Job	Job012	Job12	12	1	1
+18-Job/Job013	Job	Job	18-Job	Job013	Job13	13	1	1
+18-Job/Job014	Job	Job	18-Job	Job014	Job14	14	1	1
+18-Job/Job015	Job	Job	18-Job	Job015	Job15	15	1	1
+18-Job/Job016	Job	Job	18-Job	Job016	Job16	16	1	1
+18-Job/Job017	Job	Job	18-Job	Job017	Job17	17	1	1
+18-Job/Job018	Job	Job	18-Job	Job018	Job18	18	1	1
+18-Job/Job019	Job	Job	18-Job	Job019	Job19	19	1	1
+18-Job/Job020	Job	Job	18-Job	Job020	Job20	20	1	1
+18-Job/Job021	Job	Job	18-Job	Job021	Job21	21	1	1
+18-Job/Job022	Job	Job	18-Job	Job022	Job22	22	1	1
+18-Job/Job023	Job	Job	18-Job	Job023	Job23	23	1	1
+18-Job/Job024	Job	Job	18-Job	Job024	Job24	24	1	1
+18-Job/Job025	Job	Job	18-Job	Job025	Job25	25	1	1
+18-Job/Job026	Job	Job	18-Job	Job026	Job26	26	1	1
+18-Job/Job027	Job	Job	18-Job	Job027	Job27	27	1	1
+18-Job/Job028	Job	Job	18-Job	Job028	Job28	28	1	1
+18-Job/Job029	Job	Job	18-Job	Job029	Job29	29	1	1
+18-Job/Job030	Job	Job	18-Job	Job030	Job30	30	1	1
+18-Job/Job031	Job	Job	18-Job	Job031	Job31	31	1	1
+18-Job/Job032	Job	Job	18-Job	Job032	Job32	32	1	1
+18-Job/Job033	Job	Job	18-Job	Job033	Job33	33	1	1
+18-Job/Job034	Job	Job	18-Job	Job034	Job34	34	1	1
+18-Job/Job035	Job	Job	18-Job	Job035	Job35	35	1	1
+18-Job/Job036	Job	Job	18-Job	Job036	Job36	36	1	1
+18-Job/Job037	Job	Job	18-Job	Job037	Job37	37	1	1
+18-Job/Job038	Job	Job	18-Job	Job038	Job38	38	1	1
+18-Job/Job039	Job	Job	18-Job	Job039	Job39	39	1	1
+18-Job/Job040	Job	Job	18-Job	Job040	Job40	40	1	1
+18-Job/Job041	Job	Job	18-Job	Job041	Job41	41	1	1
+18-Job/Job042	Job	Job	18-Job	Job042	Job42	42	1	1
+19-Psa/Psa001	Psalms	Psa	19-Psa	Psa001	Psa1	1	1	1
+19-Psa/Psa002	Psalms	Psa	19-Psa	Psa002	Psa2	2	1	1
+19-Psa/Psa003	Psalms	Psa	19-Psa	Psa003	Psa3	3	1	1
+19-Psa/Psa004	Psalms	Psa	19-Psa	Psa004	Psa4	4	1	1
+19-Psa/Psa005	Psalms	Psa	19-Psa	Psa005	Psa5	5	1	1
+19-Psa/Psa006	Psalms	Psa	19-Psa	Psa006	Psa6	6	1	1
+19-Psa/Psa007	Psalms	Psa	19-Psa	Psa007	Psa7	7	1	1
+19-Psa/Psa008	Psalms	Psa	19-Psa	Psa008	Psa8	8	1	1
+19-Psa/Psa009	Psalms	Psa	19-Psa	Psa009	Psa9	9	1	1
+19-Psa/Psa010	Psalms	Psa	19-Psa	Psa010	Psa10	10	1	1
+19-Psa/Psa011	Psalms	Psa	19-Psa	Psa011	Psa11	11	1	1
+19-Psa/Psa012	Psalms	Psa	19-Psa	Psa012	Psa12	12	1	1
+19-Psa/Psa013	Psalms	Psa	19-Psa	Psa013	Psa13	13	1	1
+19-Psa/Psa014	Psalms	Psa	19-Psa	Psa014	Psa14	14	1	1
+19-Psa/Psa015	Psalms	Psa	19-Psa	Psa015	Psa15	15	1	1
+19-Psa/Psa016	Psalms	Psa	19-Psa	Psa016	Psa16	16	1	1
+19-Psa/Psa017	Psalms	Psa	19-Psa	Psa017	Psa17	17	1	1
+19-Psa/Psa018	Psalms	Psa	19-Psa	Psa018	Psa18	18	1	1
+19-Psa/Psa019	Psalms	Psa	19-Psa	Psa019	Psa19	19	1	1
+19-Psa/Psa020	Psalms	Psa	19-Psa	Psa020	Psa20	20	1	1
+19-Psa/Psa021	Psalms	Psa	19-Psa	Psa021	Psa21	21	1	1
+19-Psa/Psa022	Psalms	Psa	19-Psa	Psa022	Psa22	22	1	1
+19-Psa/Psa023	Psalms	Psa	19-Psa	Psa023	Psa23	23	1	1
+19-Psa/Psa024	Psalms	Psa	19-Psa	Psa024	Psa24	24	1	1
+19-Psa/Psa025	Psalms	Psa	19-Psa	Psa025	Psa25	25	1	1
+19-Psa/Psa026	Psalms	Psa	19-Psa	Psa026	Psa26	26	1	1
+19-Psa/Psa027	Psalms	Psa	19-Psa	Psa027	Psa27	27	1	1
+19-Psa/Psa028	Psalms	Psa	19-Psa	Psa028	Psa28	28	1	1
+19-Psa/Psa029	Psalms	Psa	19-Psa	Psa029	Psa29	29	1	1
+19-Psa/Psa030	Psalms	Psa	19-Psa	Psa030	Psa30	30	1	1
+19-Psa/Psa031	Psalms	Psa	19-Psa	Psa031	Psa31	31	1	1
+19-Psa/Psa032	Psalms	Psa	19-Psa	Psa032	Psa32	32	1	1
+19-Psa/Psa033	Psalms	Psa	19-Psa	Psa033	Psa33	33	1	1
+19-Psa/Psa034	Psalms	Psa	19-Psa	Psa034	Psa34	34	1	1
+19-Psa/Psa035	Psalms	Psa	19-Psa	Psa035	Psa35	35	1	1
+19-Psa/Psa036	Psalms	Psa	19-Psa	Psa036	Psa36	36	1	1
+19-Psa/Psa037	Psalms	Psa	19-Psa	Psa037	Psa37	37	1	1
+19-Psa/Psa038	Psalms	Psa	19-Psa	Psa038	Psa38	38	1	1
+19-Psa/Psa039	Psalms	Psa	19-Psa	Psa039	Psa39	39	1	1
+19-Psa/Psa040	Psalms	Psa	19-Psa	Psa040	Psa40	40	1	1
+19-Psa/Psa041	Psalms	Psa	19-Psa	Psa041	Psa41	41	1	1
+19-Psa/Psa042	Psalms	Psa	19-Psa	Psa042	Psa42	42	1	1
+19-Psa/Psa043	Psalms	Psa	19-Psa	Psa043	Psa43	43	1	1
+19-Psa/Psa044	Psalms	Psa	19-Psa	Psa044	Psa44	44	1	1
+19-Psa/Psa045	Psalms	Psa	19-Psa	Psa045	Psa45	45	1	1
+19-Psa/Psa046	Psalms	Psa	19-Psa	Psa046	Psa46	46	1	1
+19-Psa/Psa047	Psalms	Psa	19-Psa	Psa047	Psa47	47	1	1
+19-Psa/Psa048	Psalms	Psa	19-Psa	Psa048	Psa48	48	1	1
+19-Psa/Psa049	Psalms	Psa	19-Psa	Psa049	Psa49	49	1	1
+19-Psa/Psa050	Psalms	Psa	19-Psa	Psa050	Psa50	50	1	1
+19-Psa/Psa051	Psalms	Psa	19-Psa	Psa051	Psa51	51	1	1
+19-Psa/Psa052	Psalms	Psa	19-Psa	Psa052	Psa52	52	1	1
+19-Psa/Psa053	Psalms	Psa	19-Psa	Psa053	Psa53	53	1	1
+19-Psa/Psa054	Psalms	Psa	19-Psa	Psa054	Psa54	54	1	1
+19-Psa/Psa055	Psalms	Psa	19-Psa	Psa055	Psa55	55	1	1
+19-Psa/Psa056	Psalms	Psa	19-Psa	Psa056	Psa56	56	1	1
+19-Psa/Psa057	Psalms	Psa	19-Psa	Psa057	Psa57	57	1	1
+19-Psa/Psa058	Psalms	Psa	19-Psa	Psa058	Psa58	58	1	1
+19-Psa/Psa059	Psalms	Psa	19-Psa	Psa059	Psa59	59	1	1
+19-Psa/Psa060	Psalms	Psa	19-Psa	Psa060	Psa60	60	1	1
+19-Psa/Psa061	Psalms	Psa	19-Psa	Psa061	Psa61	61	1	1
+19-Psa/Psa062	Psalms	Psa	19-Psa	Psa062	Psa62	62	1	1
+19-Psa/Psa063	Psalms	Psa	19-Psa	Psa063	Psa63	63	1	1
+19-Psa/Psa064	Psalms	Psa	19-Psa	Psa064	Psa64	64	1	1
+19-Psa/Psa065	Psalms	Psa	19-Psa	Psa065	Psa65	65	1	1
+19-Psa/Psa066	Psalms	Psa	19-Psa	Psa066	Psa66	66	1	1
+19-Psa/Psa067	Psalms	Psa	19-Psa	Psa067	Psa67	67	1	1
+19-Psa/Psa068	Psalms	Psa	19-Psa	Psa068	Psa68	68	1	1
+19-Psa/Psa069	Psalms	Psa	19-Psa	Psa069	Psa69	69	1	1
+19-Psa/Psa070	Psalms	Psa	19-Psa	Psa070	Psa70	70	1	1
+19-Psa/Psa071	Psalms	Psa	19-Psa	Psa071	Psa71	71	1	1
+19-Psa/Psa072	Psalms	Psa	19-Psa	Psa072	Psa72	72	1	1
+19-Psa/Psa073	Psalms	Psa	19-Psa	Psa073	Psa73	73	1	1
+19-Psa/Psa074	Psalms	Psa	19-Psa	Psa074	Psa74	74	1	1
+19-Psa/Psa075	Psalms	Psa	19-Psa	Psa075	Psa75	75	1	1
+19-Psa/Psa076	Psalms	Psa	19-Psa	Psa076	Psa76	76	1	1
+19-Psa/Psa077	Psalms	Psa	19-Psa	Psa077	Psa77	77	1	1
+19-Psa/Psa078	Psalms	Psa	19-Psa	Psa078	Psa78	78	1	1
+19-Psa/Psa079	Psalms	Psa	19-Psa	Psa079	Psa79	79	1	1
+19-Psa/Psa080	Psalms	Psa	19-Psa	Psa080	Psa80	80	1	1
+19-Psa/Psa081	Psalms	Psa	19-Psa	Psa081	Psa81	81	1	1
+19-Psa/Psa082	Psalms	Psa	19-Psa	Psa082	Psa82	82	1	1
+19-Psa/Psa083	Psalms	Psa	19-Psa	Psa083	Psa83	83	1	1
+19-Psa/Psa084	Psalms	Psa	19-Psa	Psa084	Psa84	84	1	1
+19-Psa/Psa085	Psalms	Psa	19-Psa	Psa085	Psa85	85	1	1
+19-Psa/Psa086	Psalms	Psa	19-Psa	Psa086	Psa86	86	1	1
+19-Psa/Psa087	Psalms	Psa	19-Psa	Psa087	Psa87	87	1	1
+19-Psa/Psa088	Psalms	Psa	19-Psa	Psa088	Psa88	88	1	1
+19-Psa/Psa089	Psalms	Psa	19-Psa	Psa089	Psa89	89	1	1
+19-Psa/Psa090	Psalms	Psa	19-Psa	Psa090	Psa90	90	1	1
+19-Psa/Psa091	Psalms	Psa	19-Psa	Psa091	Psa91	91	1	1
+19-Psa/Psa092	Psalms	Psa	19-Psa	Psa092	Psa92	92	1	1
+19-Psa/Psa093	Psalms	Psa	19-Psa	Psa093	Psa93	93	1	1
+19-Psa/Psa094	Psalms	Psa	19-Psa	Psa094	Psa94	94	1	1
+19-Psa/Psa095	Psalms	Psa	19-Psa	Psa095	Psa95	95	1	1
+19-Psa/Psa096	Psalms	Psa	19-Psa	Psa096	Psa96	96	1	1
+19-Psa/Psa097	Psalms	Psa	19-Psa	Psa097	Psa97	97	1	1
+19-Psa/Psa098	Psalms	Psa	19-Psa	Psa098	Psa98	98	1	1
+19-Psa/Psa099	Psalms	Psa	19-Psa	Psa099	Psa99	99	1	1
+19-Psa/Psa100	Psalms	Psa	19-Psa	Psa100	Psa100	100	1	1
+19-Psa/Psa101	Psalms	Psa	19-Psa	Psa101	Psa101	101	1	1
+19-Psa/Psa102	Psalms	Psa	19-Psa	Psa102	Psa102	102	1	1
+19-Psa/Psa103	Psalms	Psa	19-Psa	Psa103	Psa103	103	1	1
+19-Psa/Psa104	Psalms	Psa	19-Psa	Psa104	Psa104	104	1	1
+19-Psa/Psa105	Psalms	Psa	19-Psa	Psa105	Psa105	105	1	1
+19-Psa/Psa106	Psalms	Psa	19-Psa	Psa106	Psa106	106	1	1
+19-Psa/Psa107	Psalms	Psa	19-Psa	Psa107	Psa107	107	1	1
+19-Psa/Psa108	Psalms	Psa	19-Psa	Psa108	Psa108	108	1	1
+19-Psa/Psa109	Psalms	Psa	19-Psa	Psa109	Psa109	109	1	1
+19-Psa/Psa110	Psalms	Psa	19-Psa	Psa110	Psa110	110	1	1
+19-Psa/Psa111	Psalms	Psa	19-Psa	Psa111	Psa111	111	1	1
+19-Psa/Psa112	Psalms	Psa	19-Psa	Psa112	Psa112	112	1	1
+19-Psa/Psa113	Psalms	Psa	19-Psa	Psa113	Psa113	113	1	1
+19-Psa/Psa114	Psalms	Psa	19-Psa	Psa114	Psa114	114	1	1
+19-Psa/Psa115	Psalms	Psa	19-Psa	Psa115	Psa115	115	1	1
+19-Psa/Psa116	Psalms	Psa	19-Psa	Psa116	Psa116	116	1	1
+19-Psa/Psa117	Psalms	Psa	19-Psa	Psa117	Psa117	117	1	1
+19-Psa/Psa118	Psalms	Psa	19-Psa	Psa118	Psa118	118	1	1
+19-Psa/Psa119	Psalms	Psa	19-Psa	Psa119	Psa119	119	1	1
+19-Psa/Psa120	Psalms	Psa	19-Psa	Psa120	Psa120	120	1	1
+19-Psa/Psa121	Psalms	Psa	19-Psa	Psa121	Psa121	121	1	1
+19-Psa/Psa122	Psalms	Psa	19-Psa	Psa122	Psa122	122	1	1
+19-Psa/Psa123	Psalms	Psa	19-Psa	Psa123	Psa123	123	1	1
+19-Psa/Psa124	Psalms	Psa	19-Psa	Psa124	Psa124	124	1	1
+19-Psa/Psa125	Psalms	Psa	19-Psa	Psa125	Psa125	125	1	1
+19-Psa/Psa126	Psalms	Psa	19-Psa	Psa126	Psa126	126	1	1
+19-Psa/Psa127	Psalms	Psa	19-Psa	Psa127	Psa127	127	1	1
+19-Psa/Psa128	Psalms	Psa	19-Psa	Psa128	Psa128	128	1	1
+19-Psa/Psa129	Psalms	Psa	19-Psa	Psa129	Psa129	129	1	1
+19-Psa/Psa130	Psalms	Psa	19-Psa	Psa130	Psa130	130	1	1
+19-Psa/Psa131	Psalms	Psa	19-Psa	Psa131	Psa131	131	1	1
+19-Psa/Psa132	Psalms	Psa	19-Psa	Psa132	Psa132	132	1	1
+19-Psa/Psa133	Psalms	Psa	19-Psa	Psa133	Psa133	133	1	1
+19-Psa/Psa134	Psalms	Psa	19-Psa	Psa134	Psa134	134	1	1
+19-Psa/Psa135	Psalms	Psa	19-Psa	Psa135	Psa135	135	1	1
+19-Psa/Psa136	Psalms	Psa	19-Psa	Psa136	Psa136	136	1	1
+19-Psa/Psa137	Psalms	Psa	19-Psa	Psa137	Psa137	137	1	1
+19-Psa/Psa138	Psalms	Psa	19-Psa	Psa138	Psa138	138	1	1
+19-Psa/Psa139	Psalms	Psa	19-Psa	Psa139	Psa139	139	1	1
+19-Psa/Psa140	Psalms	Psa	19-Psa	Psa140	Psa140	140	1	1
+19-Psa/Psa141	Psalms	Psa	19-Psa	Psa141	Psa141	141	1	1
+19-Psa/Psa142	Psalms	Psa	19-Psa	Psa142	Psa142	142	1	1
+19-Psa/Psa143	Psalms	Psa	19-Psa	Psa143	Psa143	143	1	1
+19-Psa/Psa144	Psalms	Psa	19-Psa	Psa144	Psa144	144	1	1
+19-Psa/Psa145	Psalms	Psa	19-Psa	Psa145	Psa145	145	1	1
+19-Psa/Psa146	Psalms	Psa	19-Psa	Psa146	Psa146	146	1	1
+19-Psa/Psa147	Psalms	Psa	19-Psa	Psa147	Psa147	147	1	1
+19-Psa/Psa148	Psalms	Psa	19-Psa	Psa148	Psa148	148	1	1
+19-Psa/Psa149	Psalms	Psa	19-Psa	Psa149	Psa149	149	1	1
+19-Psa/Psa150	Psalms	Psa	19-Psa	Psa150	Psa150	150	1	1
+20-Pro/Pro001	Proverbs	Pro	20-Pro	Pro001	Pro1	1	1	1
+20-Pro/Pro002	Proverbs	Pro	20-Pro	Pro002	Pro2	2	1	1
+20-Pro/Pro003	Proverbs	Pro	20-Pro	Pro003	Pro3	3	1	1
+20-Pro/Pro004	Proverbs	Pro	20-Pro	Pro004	Pro4	4	1	1
+20-Pro/Pro005	Proverbs	Pro	20-Pro	Pro005	Pro5	5	1	1
+20-Pro/Pro006	Proverbs	Pro	20-Pro	Pro006	Pro6	6	1	1
+20-Pro/Pro007	Proverbs	Pro	20-Pro	Pro007	Pro7	7	1	1
+20-Pro/Pro008	Proverbs	Pro	20-Pro	Pro008	Pro8	8	1	1
+20-Pro/Pro009	Proverbs	Pro	20-Pro	Pro009	Pro9	9	1	1
+20-Pro/Pro010	Proverbs	Pro	20-Pro	Pro010	Pro10	10	1	1
+20-Pro/Pro011	Proverbs	Pro	20-Pro	Pro011	Pro11	11	1	1
+20-Pro/Pro012	Proverbs	Pro	20-Pro	Pro012	Pro12	12	1	1
+20-Pro/Pro013	Proverbs	Pro	20-Pro	Pro013	Pro13	13	1	1
+20-Pro/Pro014	Proverbs	Pro	20-Pro	Pro014	Pro14	14	1	1
+20-Pro/Pro015	Proverbs	Pro	20-Pro	Pro015	Pro15	15	1	1
+20-Pro/Pro016	Proverbs	Pro	20-Pro	Pro016	Pro16	16	1	1
+20-Pro/Pro017	Proverbs	Pro	20-Pro	Pro017	Pro17	17	1	1
+20-Pro/Pro018	Proverbs	Pro	20-Pro	Pro018	Pro18	18	1	1
+20-Pro/Pro019	Proverbs	Pro	20-Pro	Pro019	Pro19	19	1	1
+20-Pro/Pro020	Proverbs	Pro	20-Pro	Pro020	Pro20	20	1	1
+20-Pro/Pro021	Proverbs	Pro	20-Pro	Pro021	Pro21	21	1	1
+20-Pro/Pro022	Proverbs	Pro	20-Pro	Pro022	Pro22	22	1	1
+20-Pro/Pro023	Proverbs	Pro	20-Pro	Pro023	Pro23	23	1	1
+20-Pro/Pro024	Proverbs	Pro	20-Pro	Pro024	Pro24	24	1	1
+20-Pro/Pro025	Proverbs	Pro	20-Pro	Pro025	Pro25	25	1	1
+20-Pro/Pro026	Proverbs	Pro	20-Pro	Pro026	Pro26	26	1	1
+20-Pro/Pro027	Proverbs	Pro	20-Pro	Pro027	Pro27	27	1	1
+20-Pro/Pro028	Proverbs	Pro	20-Pro	Pro028	Pro28	28	1	1
+20-Pro/Pro029	Proverbs	Pro	20-Pro	Pro029	Pro29	29	1	1
+20-Pro/Pro030	Proverbs	Pro	20-Pro	Pro030	Pro30	30	1	1
+20-Pro/Pro031	Proverbs	Pro	20-Pro	Pro031	Pro31	31	1	1
+21-Ecc/Ecc001	Ecclesiastes	Ecc	21-Ecc	Ecc001	Ecc1	1	1	1
+21-Ecc/Ecc002	Ecclesiastes	Ecc	21-Ecc	Ecc002	Ecc2	2	1	1
+21-Ecc/Ecc003	Ecclesiastes	Ecc	21-Ecc	Ecc003	Ecc3	3	1	1
+21-Ecc/Ecc004	Ecclesiastes	Ecc	21-Ecc	Ecc004	Ecc4	4	1	1
+21-Ecc/Ecc005	Ecclesiastes	Ecc	21-Ecc	Ecc005	Ecc5	5	1	1
+21-Ecc/Ecc006	Ecclesiastes	Ecc	21-Ecc	Ecc006	Ecc6	6	1	1
+21-Ecc/Ecc007	Ecclesiastes	Ecc	21-Ecc	Ecc007	Ecc7	7	1	1
+21-Ecc/Ecc008	Ecclesiastes	Ecc	21-Ecc	Ecc008	Ecc8	8	1	1
+21-Ecc/Ecc009	Ecclesiastes	Ecc	21-Ecc	Ecc009	Ecc9	9	1	1
+21-Ecc/Ecc010	Ecclesiastes	Ecc	21-Ecc	Ecc010	Ecc10	10	1	1
+21-Ecc/Ecc011	Ecclesiastes	Ecc	21-Ecc	Ecc011	Ecc11	11	1	1
+21-Ecc/Ecc012	Ecclesiastes	Ecc	21-Ecc	Ecc012	Ecc12	12	1	1
+22-Sng/Sng001	Song of Songs	Sng	22-Sng	Sng001	Sng1	1	1	1
+22-Sng/Sng002	Song of Songs	Sng	22-Sng	Sng002	Sng2	2	1	1
+22-Sng/Sng003	Song of Songs	Sng	22-Sng	Sng003	Sng3	3	1	1
+22-Sng/Sng004	Song of Songs	Sng	22-Sng	Sng004	Sng4	4	1	1
+22-Sng/Sng005	Song of Songs	Sng	22-Sng	Sng005	Sng5	5	1	1
+22-Sng/Sng006	Song of Songs	Sng	22-Sng	Sng006	Sng6	6	1	1
+22-Sng/Sng007	Song of Songs	Sng	22-Sng	Sng007	Sng7	7	1	1
+22-Sng/Sng008	Song of Songs	Sng	22-Sng	Sng008	Sng8	8	1	1
+23-Isa/Isa001	Isaiah	Isa	23-Isa	Isa001	Isa1	1	1	1
+23-Isa/Isa002	Isaiah	Isa	23-Isa	Isa002	Isa2	2	1	1
+23-Isa/Isa003	Isaiah	Isa	23-Isa	Isa003	Isa3	3	1	1
+23-Isa/Isa004	Isaiah	Isa	23-Isa	Isa004	Isa4	4	1	1
+23-Isa/Isa005	Isaiah	Isa	23-Isa	Isa005	Isa5	5	1	1
+23-Isa/Isa006	Isaiah	Isa	23-Isa	Isa006	Isa6	6	1	1
+23-Isa/Isa007	Isaiah	Isa	23-Isa	Isa007	Isa7	7	1	1
+23-Isa/Isa008	Isaiah	Isa	23-Isa	Isa008	Isa8	8	1	1
+23-Isa/Isa009	Isaiah	Isa	23-Isa	Isa009	Isa9	9	1	1
+23-Isa/Isa010	Isaiah	Isa	23-Isa	Isa010	Isa10	10	1	1
+23-Isa/Isa011	Isaiah	Isa	23-Isa	Isa011	Isa11	11	1	1
+23-Isa/Isa012	Isaiah	Isa	23-Isa	Isa012	Isa12	12	1	1
+23-Isa/Isa013	Isaiah	Isa	23-Isa	Isa013	Isa13	13	1	1
+23-Isa/Isa014	Isaiah	Isa	23-Isa	Isa014	Isa14	14	1	1
+23-Isa/Isa015	Isaiah	Isa	23-Isa	Isa015	Isa15	15	1	1
+23-Isa/Isa016	Isaiah	Isa	23-Isa	Isa016	Isa16	16	1	1
+23-Isa/Isa017	Isaiah	Isa	23-Isa	Isa017	Isa17	17	1	1
+23-Isa/Isa018	Isaiah	Isa	23-Isa	Isa018	Isa18	18	1	1
+23-Isa/Isa019	Isaiah	Isa	23-Isa	Isa019	Isa19	19	1	1
+23-Isa/Isa020	Isaiah	Isa	23-Isa	Isa020	Isa20	20	1	1
+23-Isa/Isa021	Isaiah	Isa	23-Isa	Isa021	Isa21	21	1	1
+23-Isa/Isa022	Isaiah	Isa	23-Isa	Isa022	Isa22	22	1	1
+23-Isa/Isa023	Isaiah	Isa	23-Isa	Isa023	Isa23	23	1	1
+23-Isa/Isa024	Isaiah	Isa	23-Isa	Isa024	Isa24	24	1	1
+23-Isa/Isa025	Isaiah	Isa	23-Isa	Isa025	Isa25	25	1	1
+23-Isa/Isa026	Isaiah	Isa	23-Isa	Isa026	Isa26	26	1	1
+23-Isa/Isa027	Isaiah	Isa	23-Isa	Isa027	Isa27	27	1	1
+23-Isa/Isa028	Isaiah	Isa	23-Isa	Isa028	Isa28	28	1	1
+23-Isa/Isa029	Isaiah	Isa	23-Isa	Isa029	Isa29	29	1	1
+23-Isa/Isa030	Isaiah	Isa	23-Isa	Isa030	Isa30	30	1	1
+23-Isa/Isa031	Isaiah	Isa	23-Isa	Isa031	Isa31	31	1	1
+23-Isa/Isa032	Isaiah	Isa	23-Isa	Isa032	Isa32	32	1	1
+23-Isa/Isa033	Isaiah	Isa	23-Isa	Isa033	Isa33	33	1	1
+23-Isa/Isa034	Isaiah	Isa	23-Isa	Isa034	Isa34	34	1	1
+23-Isa/Isa035	Isaiah	Isa	23-Isa	Isa035	Isa35	35	1	1
+23-Isa/Isa036	Isaiah	Isa	23-Isa	Isa036	Isa36	36	1	1
+23-Isa/Isa037	Isaiah	Isa	23-Isa	Isa037	Isa37	37	1	1
+23-Isa/Isa038	Isaiah	Isa	23-Isa	Isa038	Isa38	38	1	1
+23-Isa/Isa039	Isaiah	Isa	23-Isa	Isa039	Isa39	39	1	1
+23-Isa/Isa040	Isaiah	Isa	23-Isa	Isa040	Isa40	40	1	1
+23-Isa/Isa041	Isaiah	Isa	23-Isa	Isa041	Isa41	41	1	1
+23-Isa/Isa042	Isaiah	Isa	23-Isa	Isa042	Isa42	42	1	1
+23-Isa/Isa043	Isaiah	Isa	23-Isa	Isa043	Isa43	43	1	1
+23-Isa/Isa044	Isaiah	Isa	23-Isa	Isa044	Isa44	44	1	1
+23-Isa/Isa045	Isaiah	Isa	23-Isa	Isa045	Isa45	45	1	1
+23-Isa/Isa046	Isaiah	Isa	23-Isa	Isa046	Isa46	46	1	1
+23-Isa/Isa047	Isaiah	Isa	23-Isa	Isa047	Isa47	47	1	1
+23-Isa/Isa048	Isaiah	Isa	23-Isa	Isa048	Isa48	48	1	1
+23-Isa/Isa049	Isaiah	Isa	23-Isa	Isa049	Isa49	49	1	1
+23-Isa/Isa050	Isaiah	Isa	23-Isa	Isa050	Isa50	50	1	1
+23-Isa/Isa051	Isaiah	Isa	23-Isa	Isa051	Isa51	51	1	1
+23-Isa/Isa052	Isaiah	Isa	23-Isa	Isa052	Isa52	52	1	1
+23-Isa/Isa053	Isaiah	Isa	23-Isa	Isa053	Isa53	53	1	1
+23-Isa/Isa054	Isaiah	Isa	23-Isa	Isa054	Isa54	54	1	1
+23-Isa/Isa055	Isaiah	Isa	23-Isa	Isa055	Isa55	55	1	1
+23-Isa/Isa056	Isaiah	Isa	23-Isa	Isa056	Isa56	56	1	1
+23-Isa/Isa057	Isaiah	Isa	23-Isa	Isa057	Isa57	57	1	1
+23-Isa/Isa058	Isaiah	Isa	23-Isa	Isa058	Isa58	58	1	1
+23-Isa/Isa059	Isaiah	Isa	23-Isa	Isa059	Isa59	59	1	1
+23-Isa/Isa060	Isaiah	Isa	23-Isa	Isa060	Isa60	60	1	1
+23-Isa/Isa061	Isaiah	Isa	23-Isa	Isa061	Isa61	61	1	1
+23-Isa/Isa062	Isaiah	Isa	23-Isa	Isa062	Isa62	62	1	1
+23-Isa/Isa063	Isaiah	Isa	23-Isa	Isa063	Isa63	63	1	1
+23-Isa/Isa064	Isaiah	Isa	23-Isa	Isa064	Isa64	64	1	1
+23-Isa/Isa065	Isaiah	Isa	23-Isa	Isa065	Isa65	65	1	1
+23-Isa/Isa066	Isaiah	Isa	23-Isa	Isa066	Isa66	66	1	1
+24-Jer/Jer001	Jeremiah	Jer	24-Jer	Jer001	Jer1	1	1	1
+24-Jer/Jer002	Jeremiah	Jer	24-Jer	Jer002	Jer2	2	1	1
+24-Jer/Jer003	Jeremiah	Jer	24-Jer	Jer003	Jer3	3	1	1
+24-Jer/Jer004	Jeremiah	Jer	24-Jer	Jer004	Jer4	4	1	1
+24-Jer/Jer005	Jeremiah	Jer	24-Jer	Jer005	Jer5	5	1	1
+24-Jer/Jer006	Jeremiah	Jer	24-Jer	Jer006	Jer6	6	1	1
+24-Jer/Jer007	Jeremiah	Jer	24-Jer	Jer007	Jer7	7	1	1
+24-Jer/Jer008	Jeremiah	Jer	24-Jer	Jer008	Jer8	8	1	1
+24-Jer/Jer009	Jeremiah	Jer	24-Jer	Jer009	Jer9	9	1	1
+24-Jer/Jer010	Jeremiah	Jer	24-Jer	Jer010	Jer10	10	1	1
+24-Jer/Jer011	Jeremiah	Jer	24-Jer	Jer011	Jer11	11	1	1
+24-Jer/Jer012	Jeremiah	Jer	24-Jer	Jer012	Jer12	12	1	1
+24-Jer/Jer013	Jeremiah	Jer	24-Jer	Jer013	Jer13	13	1	1
+24-Jer/Jer014	Jeremiah	Jer	24-Jer	Jer014	Jer14	14	1	1
+24-Jer/Jer015	Jeremiah	Jer	24-Jer	Jer015	Jer15	15	1	1
+24-Jer/Jer016	Jeremiah	Jer	24-Jer	Jer016	Jer16	16	1	1
+24-Jer/Jer017	Jeremiah	Jer	24-Jer	Jer017	Jer17	17	1	1
+24-Jer/Jer018	Jeremiah	Jer	24-Jer	Jer018	Jer18	18	1	1
+24-Jer/Jer019	Jeremiah	Jer	24-Jer	Jer019	Jer19	19	1	1
+24-Jer/Jer020	Jeremiah	Jer	24-Jer	Jer020	Jer20	20	1	1
+24-Jer/Jer021	Jeremiah	Jer	24-Jer	Jer021	Jer21	21	1	1
+24-Jer/Jer022	Jeremiah	Jer	24-Jer	Jer022	Jer22	22	1	1
+24-Jer/Jer023	Jeremiah	Jer	24-Jer	Jer023	Jer23	23	1	1
+24-Jer/Jer024	Jeremiah	Jer	24-Jer	Jer024	Jer24	24	1	1
+24-Jer/Jer025	Jeremiah	Jer	24-Jer	Jer025	Jer25	25	1	1
+24-Jer/Jer026	Jeremiah	Jer	24-Jer	Jer026	Jer26	26	1	1
+24-Jer/Jer027	Jeremiah	Jer	24-Jer	Jer027	Jer27	27	1	1
+24-Jer/Jer028	Jeremiah	Jer	24-Jer	Jer028	Jer28	28	1	1
+24-Jer/Jer029	Jeremiah	Jer	24-Jer	Jer029	Jer29	29	1	1
+24-Jer/Jer030	Jeremiah	Jer	24-Jer	Jer030	Jer30	30	1	1
+24-Jer/Jer031	Jeremiah	Jer	24-Jer	Jer031	Jer31	31	1	1
+24-Jer/Jer032	Jeremiah	Jer	24-Jer	Jer032	Jer32	32	1	1
+24-Jer/Jer033	Jeremiah	Jer	24-Jer	Jer033	Jer33	33	1	1
+24-Jer/Jer034	Jeremiah	Jer	24-Jer	Jer034	Jer34	34	1	1
+24-Jer/Jer035	Jeremiah	Jer	24-Jer	Jer035	Jer35	35	1	1
+24-Jer/Jer036	Jeremiah	Jer	24-Jer	Jer036	Jer36	36	1	1
+24-Jer/Jer037	Jeremiah	Jer	24-Jer	Jer037	Jer37	37	1	1
+24-Jer/Jer038	Jeremiah	Jer	24-Jer	Jer038	Jer38	38	1	1
+24-Jer/Jer039	Jeremiah	Jer	24-Jer	Jer039	Jer39	39	1	1
+24-Jer/Jer040	Jeremiah	Jer	24-Jer	Jer040	Jer40	40	1	1
+24-Jer/Jer041	Jeremiah	Jer	24-Jer	Jer041	Jer41	41	1	1
+24-Jer/Jer042	Jeremiah	Jer	24-Jer	Jer042	Jer42	42	1	1
+24-Jer/Jer043	Jeremiah	Jer	24-Jer	Jer043	Jer43	43	1	1
+24-Jer/Jer044	Jeremiah	Jer	24-Jer	Jer044	Jer44	44	1	1
+24-Jer/Jer045	Jeremiah	Jer	24-Jer	Jer045	Jer45	45	1	1
+24-Jer/Jer046	Jeremiah	Jer	24-Jer	Jer046	Jer46	46	1	1
+24-Jer/Jer047	Jeremiah	Jer	24-Jer	Jer047	Jer47	47	1	1
+24-Jer/Jer048	Jeremiah	Jer	24-Jer	Jer048	Jer48	48	1	1
+24-Jer/Jer049	Jeremiah	Jer	24-Jer	Jer049	Jer49	49	1	1
+24-Jer/Jer050	Jeremiah	Jer	24-Jer	Jer050	Jer50	50	1	1
+24-Jer/Jer051	Jeremiah	Jer	24-Jer	Jer051	Jer51	51	1	1
+24-Jer/Jer052	Jeremiah	Jer	24-Jer	Jer052	Jer52	52	1	1
+25-Lam/Lam001	Lamentations	Lam	25-Lam	Lam001	Lam1	1	1	1
+25-Lam/Lam002	Lamentations	Lam	25-Lam	Lam002	Lam2	2	1	1
+25-Lam/Lam003	Lamentations	Lam	25-Lam	Lam003	Lam3	3	1	1
+25-Lam/Lam004	Lamentations	Lam	25-Lam	Lam004	Lam4	4	1	1
+25-Lam/Lam005	Lamentations	Lam	25-Lam	Lam005	Lam5	5	1	1
+26-Ezk/Ezk001	Ezekiel	Ezk	26-Ezk	Ezk001	Ezk1	1	1	1
+26-Ezk/Ezk002	Ezekiel	Ezk	26-Ezk	Ezk002	Ezk2	2	1	1
+26-Ezk/Ezk003	Ezekiel	Ezk	26-Ezk	Ezk003	Ezk3	3	1	1
+26-Ezk/Ezk004	Ezekiel	Ezk	26-Ezk	Ezk004	Ezk4	4	1	1
+26-Ezk/Ezk005	Ezekiel	Ezk	26-Ezk	Ezk005	Ezk5	5	1	1
+26-Ezk/Ezk006	Ezekiel	Ezk	26-Ezk	Ezk006	Ezk6	6	1	1
+26-Ezk/Ezk007	Ezekiel	Ezk	26-Ezk	Ezk007	Ezk7	7	1	1
+26-Ezk/Ezk008	Ezekiel	Ezk	26-Ezk	Ezk008	Ezk8	8	1	1
+26-Ezk/Ezk009	Ezekiel	Ezk	26-Ezk	Ezk009	Ezk9	9	1	1
+26-Ezk/Ezk010	Ezekiel	Ezk	26-Ezk	Ezk010	Ezk10	10	1	1
+26-Ezk/Ezk011	Ezekiel	Ezk	26-Ezk	Ezk011	Ezk11	11	1	1
+26-Ezk/Ezk012	Ezekiel	Ezk	26-Ezk	Ezk012	Ezk12	12	1	1
+26-Ezk/Ezk013	Ezekiel	Ezk	26-Ezk	Ezk013	Ezk13	13	1	1
+26-Ezk/Ezk014	Ezekiel	Ezk	26-Ezk	Ezk014	Ezk14	14	1	1
+26-Ezk/Ezk015	Ezekiel	Ezk	26-Ezk	Ezk015	Ezk15	15	1	1
+26-Ezk/Ezk016	Ezekiel	Ezk	26-Ezk	Ezk016	Ezk16	16	1	1
+26-Ezk/Ezk017	Ezekiel	Ezk	26-Ezk	Ezk017	Ezk17	17	1	1
+26-Ezk/Ezk018	Ezekiel	Ezk	26-Ezk	Ezk018	Ezk18	18	1	1
+26-Ezk/Ezk019	Ezekiel	Ezk	26-Ezk	Ezk019	Ezk19	19	1	1
+26-Ezk/Ezk020	Ezekiel	Ezk	26-Ezk	Ezk020	Ezk20	20	1	1
+26-Ezk/Ezk021	Ezekiel	Ezk	26-Ezk	Ezk021	Ezk21	21	1	1
+26-Ezk/Ezk022	Ezekiel	Ezk	26-Ezk	Ezk022	Ezk22	22	1	1
+26-Ezk/Ezk023	Ezekiel	Ezk	26-Ezk	Ezk023	Ezk23	23	1	1
+26-Ezk/Ezk024	Ezekiel	Ezk	26-Ezk	Ezk024	Ezk24	24	1	1
+26-Ezk/Ezk025	Ezekiel	Ezk	26-Ezk	Ezk025	Ezk25	25	1	1
+26-Ezk/Ezk026	Ezekiel	Ezk	26-Ezk	Ezk026	Ezk26	26	1	1
+26-Ezk/Ezk027	Ezekiel	Ezk	26-Ezk	Ezk027	Ezk27	27	1	1
+26-Ezk/Ezk028	Ezekiel	Ezk	26-Ezk	Ezk028	Ezk28	28	1	1
+26-Ezk/Ezk029	Ezekiel	Ezk	26-Ezk	Ezk029	Ezk29	29	1	1
+26-Ezk/Ezk030	Ezekiel	Ezk	26-Ezk	Ezk030	Ezk30	30	1	1
+26-Ezk/Ezk031	Ezekiel	Ezk	26-Ezk	Ezk031	Ezk31	31	1	1
+26-Ezk/Ezk032	Ezekiel	Ezk	26-Ezk	Ezk032	Ezk32	32	1	1
+26-Ezk/Ezk033	Ezekiel	Ezk	26-Ezk	Ezk033	Ezk33	33	1	1
+26-Ezk/Ezk034	Ezekiel	Ezk	26-Ezk	Ezk034	Ezk34	34	1	1
+26-Ezk/Ezk035	Ezekiel	Ezk	26-Ezk	Ezk035	Ezk35	35	1	1
+26-Ezk/Ezk036	Ezekiel	Ezk	26-Ezk	Ezk036	Ezk36	36	1	1
+26-Ezk/Ezk037	Ezekiel	Ezk	26-Ezk	Ezk037	Ezk37	37	1	1
+26-Ezk/Ezk038	Ezekiel	Ezk	26-Ezk	Ezk038	Ezk38	38	1	1
+26-Ezk/Ezk039	Ezekiel	Ezk	26-Ezk	Ezk039	Ezk39	39	1	1
+26-Ezk/Ezk040	Ezekiel	Ezk	26-Ezk	Ezk040	Ezk40	40	1	1
+26-Ezk/Ezk041	Ezekiel	Ezk	26-Ezk	Ezk041	Ezk41	41	1	1
+26-Ezk/Ezk042	Ezekiel	Ezk	26-Ezk	Ezk042	Ezk42	42	1	1
+26-Ezk/Ezk043	Ezekiel	Ezk	26-Ezk	Ezk043	Ezk43	43	1	1
+26-Ezk/Ezk044	Ezekiel	Ezk	26-Ezk	Ezk044	Ezk44	44	1	1
+26-Ezk/Ezk045	Ezekiel	Ezk	26-Ezk	Ezk045	Ezk45	45	1	1
+26-Ezk/Ezk046	Ezekiel	Ezk	26-Ezk	Ezk046	Ezk46	46	1	1
+26-Ezk/Ezk047	Ezekiel	Ezk	26-Ezk	Ezk047	Ezk47	47	1	1
+26-Ezk/Ezk048	Ezekiel	Ezk	26-Ezk	Ezk048	Ezk48	48	1	1
+27-Dan/Dan001	Daniel	Dan	27-Dan	Dan001	Dan1	1	1	1
+27-Dan/Dan002	Daniel	Dan	27-Dan	Dan002	Dan2	2	1	1
+27-Dan/Dan003	Daniel	Dan	27-Dan	Dan003	Dan3	3	1	1
+27-Dan/Dan004	Daniel	Dan	27-Dan	Dan004	Dan4	4	1	1
+27-Dan/Dan005	Daniel	Dan	27-Dan	Dan005	Dan5	5	1	1
+27-Dan/Dan006	Daniel	Dan	27-Dan	Dan006	Dan6	6	1	1
+27-Dan/Dan007	Daniel	Dan	27-Dan	Dan007	Dan7	7	1	1
+27-Dan/Dan008	Daniel	Dan	27-Dan	Dan008	Dan8	8	1	1
+27-Dan/Dan009	Daniel	Dan	27-Dan	Dan009	Dan9	9	1	1
+27-Dan/Dan010	Daniel	Dan	27-Dan	Dan010	Dan10	10	1	1
+27-Dan/Dan011	Daniel	Dan	27-Dan	Dan011	Dan11	11	1	1
+27-Dan/Dan012	Daniel	Dan	27-Dan	Dan012	Dan12	12	1	1
+28-Hos/Hos001	Hosea	Hos	28-Hos	Hos001	Hos1	1	1	1
+28-Hos/Hos002	Hosea	Hos	28-Hos	Hos002	Hos2	2	1	1
+28-Hos/Hos003	Hosea	Hos	28-Hos	Hos003	Hos3	3	1	1
+28-Hos/Hos004	Hosea	Hos	28-Hos	Hos004	Hos4	4	1	1
+28-Hos/Hos005	Hosea	Hos	28-Hos	Hos005	Hos5	5	1	1
+28-Hos/Hos006	Hosea	Hos	28-Hos	Hos006	Hos6	6	1	1
+28-Hos/Hos007	Hosea	Hos	28-Hos	Hos007	Hos7	7	1	1
+28-Hos/Hos008	Hosea	Hos	28-Hos	Hos008	Hos8	8	1	1
+28-Hos/Hos009	Hosea	Hos	28-Hos	Hos009	Hos9	9	1	1
+28-Hos/Hos010	Hosea	Hos	28-Hos	Hos010	Hos10	10	1	1
+28-Hos/Hos011	Hosea	Hos	28-Hos	Hos011	Hos11	11	1	1
+28-Hos/Hos012	Hosea	Hos	28-Hos	Hos012	Hos12	12	1	1
+28-Hos/Hos013	Hosea	Hos	28-Hos	Hos013	Hos13	13	1	1
+28-Hos/Hos014	Hosea	Hos	28-Hos	Hos014	Hos14	14	1	1
+29-Jol/Jol001	Joel	Jol	29-Jol	Jol001	Jol1	1	1	1
+29-Jol/Jol002	Joel	Jol	29-Jol	Jol002	Jol2	2	1	1
+29-Jol/Jol003	Joel	Jol	29-Jol	Jol003	Jol3	3	1	1
+30-Amo/Amo001	Amos	Amo	30-Amo	Amo001	Amo1	1	1	1
+30-Amo/Amo002	Amos	Amo	30-Amo	Amo002	Amo2	2	1	1
+30-Amo/Amo003	Amos	Amo	30-Amo	Amo003	Amo3	3	1	1
+30-Amo/Amo004	Amos	Amo	30-Amo	Amo004	Amo4	4	1	1
+30-Amo/Amo005	Amos	Amo	30-Amo	Amo005	Amo5	5	1	1
+30-Amo/Amo006	Amos	Amo	30-Amo	Amo006	Amo6	6	1	1
+30-Amo/Amo007	Amos	Amo	30-Amo	Amo007	Amo7	7	1	1
+30-Amo/Amo008	Amos	Amo	30-Amo	Amo008	Amo8	8	1	1
+30-Amo/Amo009	Amos	Amo	30-Amo	Amo009	Amo9	9	1	1
+31-Oba/Oba001	Obadiah	Oba	31-Oba	Oba001	Oba1	1	1	1
+32-Jon/Jon001	Jonah	Jon	32-Jon	Jon001	Jon1	1	1	1
+32-Jon/Jon002	Jonah	Jon	32-Jon	Jon002	Jon2	2	1	1
+32-Jon/Jon003	Jonah	Jon	32-Jon	Jon003	Jon3	3	1	1
+32-Jon/Jon004	Jonah	Jon	32-Jon	Jon004	Jon4	4	1	1
+33-Mic/Mic001	Micah	Mic	33-Mic	Mic001	Mic1	1	1	1
+33-Mic/Mic002	Micah	Mic	33-Mic	Mic002	Mic2	2	1	1
+33-Mic/Mic003	Micah	Mic	33-Mic	Mic003	Mic3	3	1	1
+33-Mic/Mic004	Micah	Mic	33-Mic	Mic004	Mic4	4	1	1
+33-Mic/Mic005	Micah	Mic	33-Mic	Mic005	Mic5	5	1	1
+33-Mic/Mic006	Micah	Mic	33-Mic	Mic006	Mic6	6	1	1
+33-Mic/Mic007	Micah	Mic	33-Mic	Mic007	Mic7	7	1	1
+34-Nam/Nam001	Nahum	Nam	34-Nam	Nam001	Nam1	1	1	1
+34-Nam/Nam002	Nahum	Nam	34-Nam	Nam002	Nam2	2	1	1
+34-Nam/Nam003	Nahum	Nam	34-Nam	Nam003	Nam3	3	1	1
+35-Hab/Hab001	Habakkuk	Hab	35-Hab	Hab001	Hab1	1	1	1
+35-Hab/Hab002	Habakkuk	Hab	35-Hab	Hab002	Hab2	2	1	1
+35-Hab/Hab003	Habakkuk	Hab	35-Hab	Hab003	Hab3	3	1	1
+36-Zep/Zep001	Zephaniah	Zep	36-Zep	Zep001	Zep1	1	1	1
+36-Zep/Zep002	Zephaniah	Zep	36-Zep	Zep002	Zep2	2	1	1
+36-Zep/Zep003	Zephaniah	Zep	36-Zep	Zep003	Zep3	3	1	1
+37-Hag/Hag001	Haggai	Hag	37-Hag	Hag001	Hag1	1	1	1
+37-Hag/Hag002	Haggai	Hag	37-Hag	Hag002	Hag2	2	1	1
+38-Zec/Zec001	Zechariah	Zec	38-Zec	Zec001	Zec1	1	1	1
+38-Zec/Zec002	Zechariah	Zec	38-Zec	Zec002	Zec2	2	1	1
+38-Zec/Zec003	Zechariah	Zec	38-Zec	Zec003	Zec3	3	1	1
+38-Zec/Zec004	Zechariah	Zec	38-Zec	Zec004	Zec4	4	1	1
+38-Zec/Zec005	Zechariah	Zec	38-Zec	Zec005	Zec5	5	1	1
+38-Zec/Zec006	Zechariah	Zec	38-Zec	Zec006	Zec6	6	1	1
+38-Zec/Zec007	Zechariah	Zec	38-Zec	Zec007	Zec7	7	1	1
+38-Zec/Zec008	Zechariah	Zec	38-Zec	Zec008	Zec8	8	1	1
+38-Zec/Zec009	Zechariah	Zec	38-Zec	Zec009	Zec9	9	1	1
+38-Zec/Zec010	Zechariah	Zec	38-Zec	Zec010	Zec10	10	1	1
+38-Zec/Zec011	Zechariah	Zec	38-Zec	Zec011	Zec11	11	1	1
+38-Zec/Zec012	Zechariah	Zec	38-Zec	Zec012	Zec12	12	1	1
+38-Zec/Zec013	Zechariah	Zec	38-Zec	Zec013	Zec13	13	1	1
+38-Zec/Zec014	Zechariah	Zec	38-Zec	Zec014	Zec14	14	1	1
+39-Mal/Mal001	Malachi	Mal	39-Mal	Mal001	Mal1	1	1	1
+39-Mal/Mal002	Malachi	Mal	39-Mal	Mal002	Mal2	2	1	1
+39-Mal/Mal003	Malachi	Mal	39-Mal	Mal003	Mal3	3	1	1
+39-Mal/Mal004	Malachi	Mal	39-Mal	Mal004	Mal4	4	1	1
+40-Mat/Mat001	Matthew	Mat	40-Mat	Mat001	Mat1	1	1	1
+40-Mat/Mat002	Matthew	Mat	40-Mat	Mat002	Mat2	2	1	1
+40-Mat/Mat003	Matthew	Mat	40-Mat	Mat003	Mat3	3	1	1
+40-Mat/Mat004	Matthew	Mat	40-Mat	Mat004	Mat4	4	1	1
+40-Mat/Mat005	Matthew	Mat	40-Mat	Mat005	Mat5	5	1	1
+40-Mat/Mat006	Matthew	Mat	40-Mat	Mat006	Mat6	6	1	1
+40-Mat/Mat007	Matthew	Mat	40-Mat	Mat007	Mat7	7	1	1
+40-Mat/Mat008	Matthew	Mat	40-Mat	Mat008	Mat8	8	1	1
+40-Mat/Mat009	Matthew	Mat	40-Mat	Mat009	Mat9	9	1	1
+40-Mat/Mat010	Matthew	Mat	40-Mat	Mat010	Mat10	10	1	1
+40-Mat/Mat011	Matthew	Mat	40-Mat	Mat011	Mat11	11	1	1
+40-Mat/Mat012	Matthew	Mat	40-Mat	Mat012	Mat12	12	1	1
+40-Mat/Mat013	Matthew	Mat	40-Mat	Mat013	Mat13	13	1	1
+40-Mat/Mat014	Matthew	Mat	40-Mat	Mat014	Mat14	14	1	1
+40-Mat/Mat015	Matthew	Mat	40-Mat	Mat015	Mat15	15	1	1
+40-Mat/Mat016	Matthew	Mat	40-Mat	Mat016	Mat16	16	1	1
+40-Mat/Mat017	Matthew	Mat	40-Mat	Mat017	Mat17	17	1	1
+40-Mat/Mat018	Matthew	Mat	40-Mat	Mat018	Mat18	18	1	1
+40-Mat/Mat019	Matthew	Mat	40-Mat	Mat019	Mat19	19	1	1
+40-Mat/Mat020	Matthew	Mat	40-Mat	Mat020	Mat20	20	1	1
+40-Mat/Mat021	Matthew	Mat	40-Mat	Mat021	Mat21	21	1	1
+40-Mat/Mat022	Matthew	Mat	40-Mat	Mat022	Mat22	22	1	1
+40-Mat/Mat023	Matthew	Mat	40-Mat	Mat023	Mat23	23	1	1
+40-Mat/Mat024	Matthew	Mat	40-Mat	Mat024	Mat24	24	1	1
+40-Mat/Mat025	Matthew	Mat	40-Mat	Mat025	Mat25	25	1	1
+40-Mat/Mat026	Matthew	Mat	40-Mat	Mat026	Mat26	26	1	1
+40-Mat/Mat027	Matthew	Mat	40-Mat	Mat027	Mat27	27	1	1
+40-Mat/Mat028	Matthew	Mat	40-Mat	Mat028	Mat28	28	1	1
+41-Mrk/Mrk001	Mark	Mrk	41-Mrk	Mrk001	Mrk1	1	1	1
+41-Mrk/Mrk002	Mark	Mrk	41-Mrk	Mrk002	Mrk2	2	1	1
+41-Mrk/Mrk003	Mark	Mrk	41-Mrk	Mrk003	Mrk3	3	1	1
+41-Mrk/Mrk004	Mark	Mrk	41-Mrk	Mrk004	Mrk4	4	1	1
+41-Mrk/Mrk005	Mark	Mrk	41-Mrk	Mrk005	Mrk5	5	1	1
+41-Mrk/Mrk006	Mark	Mrk	41-Mrk	Mrk006	Mrk6	6	1	1
+41-Mrk/Mrk007	Mark	Mrk	41-Mrk	Mrk007	Mrk7	7	1	1
+41-Mrk/Mrk008	Mark	Mrk	41-Mrk	Mrk008	Mrk8	8	1	1
+41-Mrk/Mrk009	Mark	Mrk	41-Mrk	Mrk009	Mrk9	9	1	1
+41-Mrk/Mrk010	Mark	Mrk	41-Mrk	Mrk010	Mrk10	10	1	1
+41-Mrk/Mrk011	Mark	Mrk	41-Mrk	Mrk011	Mrk11	11	1	1
+41-Mrk/Mrk012	Mark	Mrk	41-Mrk	Mrk012	Mrk12	12	1	1
+41-Mrk/Mrk013	Mark	Mrk	41-Mrk	Mrk013	Mrk13	13	1	1
+41-Mrk/Mrk014	Mark	Mrk	41-Mrk	Mrk014	Mrk14	14	1	1
+41-Mrk/Mrk015	Mark	Mrk	41-Mrk	Mrk015	Mrk15	15	1	1
+41-Mrk/Mrk016	Mark	Mrk	41-Mrk	Mrk016	Mrk16	16	1	1
+42-Luk/Luk001	Luke	Luk	42-Luk	Luk001	Luk1	1	1	1
+42-Luk/Luk002	Luke	Luk	42-Luk	Luk002	Luk2	2	1	1
+42-Luk/Luk003	Luke	Luk	42-Luk	Luk003	Luk3	3	1	1
+42-Luk/Luk004	Luke	Luk	42-Luk	Luk004	Luk4	4	1	1
+42-Luk/Luk005	Luke	Luk	42-Luk	Luk005	Luk5	5	1	1
+42-Luk/Luk006	Luke	Luk	42-Luk	Luk006	Luk6	6	1	1
+42-Luk/Luk007	Luke	Luk	42-Luk	Luk007	Luk7	7	1	1
+42-Luk/Luk008	Luke	Luk	42-Luk	Luk008	Luk8	8	1	1
+42-Luk/Luk009	Luke	Luk	42-Luk	Luk009	Luk9	9	1	1
+42-Luk/Luk010	Luke	Luk	42-Luk	Luk010	Luk10	10	1	1
+42-Luk/Luk011	Luke	Luk	42-Luk	Luk011	Luk11	11	1	1
+42-Luk/Luk012	Luke	Luk	42-Luk	Luk012	Luk12	12	1	1
+42-Luk/Luk013	Luke	Luk	42-Luk	Luk013	Luk13	13	1	1
+42-Luk/Luk014	Luke	Luk	42-Luk	Luk014	Luk14	14	1	1
+42-Luk/Luk015	Luke	Luk	42-Luk	Luk015	Luk15	15	1	1
+42-Luk/Luk016	Luke	Luk	42-Luk	Luk016	Luk16	16	1	1
+42-Luk/Luk017	Luke	Luk	42-Luk	Luk017	Luk17	17	1	1
+42-Luk/Luk018	Luke	Luk	42-Luk	Luk018	Luk18	18	1	1
+42-Luk/Luk019	Luke	Luk	42-Luk	Luk019	Luk19	19	1	1
+42-Luk/Luk020	Luke	Luk	42-Luk	Luk020	Luk20	20	1	1
+42-Luk/Luk021	Luke	Luk	42-Luk	Luk021	Luk21	21	1	1
+42-Luk/Luk022	Luke	Luk	42-Luk	Luk022	Luk22	22	1	1
+42-Luk/Luk023	Luke	Luk	42-Luk	Luk023	Luk23	23	1	1
+42-Luk/Luk024	Luke	Luk	42-Luk	Luk024	Luk24	24	1	1
+43-Jhn/Jhn001	John	Jhn	43-Jhn	Jhn001	Jhn1	1	1	1
+43-Jhn/Jhn002	John	Jhn	43-Jhn	Jhn002	Jhn2	2	1	1
+43-Jhn/Jhn003	John	Jhn	43-Jhn	Jhn003	Jhn3	3	1	1
+43-Jhn/Jhn004	John	Jhn	43-Jhn	Jhn004	Jhn4	4	1	1
+43-Jhn/Jhn005	John	Jhn	43-Jhn	Jhn005	Jhn5	5	1	1
+43-Jhn/Jhn006	John	Jhn	43-Jhn	Jhn006	Jhn6	6	1	1
+43-Jhn/Jhn007	John	Jhn	43-Jhn	Jhn007	Jhn7	7	1	1
+43-Jhn/Jhn008	John	Jhn	43-Jhn	Jhn008	Jhn8	8	1	1
+43-Jhn/Jhn009	John	Jhn	43-Jhn	Jhn009	Jhn9	9	1	1
+43-Jhn/Jhn010	John	Jhn	43-Jhn	Jhn010	Jhn10	10	1	1
+43-Jhn/Jhn011	John	Jhn	43-Jhn	Jhn011	Jhn11	11	1	1
+43-Jhn/Jhn012	John	Jhn	43-Jhn	Jhn012	Jhn12	12	1	1
+43-Jhn/Jhn013	John	Jhn	43-Jhn	Jhn013	Jhn13	13	1	1
+43-Jhn/Jhn014	John	Jhn	43-Jhn	Jhn014	Jhn14	14	1	1
+43-Jhn/Jhn015	John	Jhn	43-Jhn	Jhn015	Jhn15	15	1	1
+43-Jhn/Jhn016	John	Jhn	43-Jhn	Jhn016	Jhn16	16	1	1
+43-Jhn/Jhn017	John	Jhn	43-Jhn	Jhn017	Jhn17	17	1	1
+43-Jhn/Jhn018	John	Jhn	43-Jhn	Jhn018	Jhn18	18	1	1
+43-Jhn/Jhn019	John	Jhn	43-Jhn	Jhn019	Jhn19	19	1	1
+43-Jhn/Jhn020	John	Jhn	43-Jhn	Jhn020	Jhn20	20	1	1
+43-Jhn/Jhn021	John	Jhn	43-Jhn	Jhn021	Jhn21	21	1	1
+44-Act/Act001	Acts	Act	44-Act	Act001	Act1	1	1	1
+44-Act/Act002	Acts	Act	44-Act	Act002	Act2	2	1	1
+44-Act/Act003	Acts	Act	44-Act	Act003	Act3	3	1	1
+44-Act/Act004	Acts	Act	44-Act	Act004	Act4	4	1	1
+44-Act/Act005	Acts	Act	44-Act	Act005	Act5	5	1	1
+44-Act/Act006	Acts	Act	44-Act	Act006	Act6	6	1	1
+44-Act/Act007	Acts	Act	44-Act	Act007	Act7	7	1	1
+44-Act/Act008	Acts	Act	44-Act	Act008	Act8	8	1	1
+44-Act/Act009	Acts	Act	44-Act	Act009	Act9	9	1	1
+44-Act/Act010	Acts	Act	44-Act	Act010	Act10	10	1	1
+44-Act/Act011	Acts	Act	44-Act	Act011	Act11	11	1	1
+44-Act/Act012	Acts	Act	44-Act	Act012	Act12	12	1	1
+44-Act/Act013	Acts	Act	44-Act	Act013	Act13	13	1	1
+44-Act/Act014	Acts	Act	44-Act	Act014	Act14	14	1	1
+44-Act/Act015	Acts	Act	44-Act	Act015	Act15	15	1	1
+44-Act/Act016	Acts	Act	44-Act	Act016	Act16	16	1	1
+44-Act/Act017	Acts	Act	44-Act	Act017	Act17	17	1	1
+44-Act/Act018	Acts	Act	44-Act	Act018	Act18	18	1	1
+44-Act/Act019	Acts	Act	44-Act	Act019	Act19	19	1	1
+44-Act/Act020	Acts	Act	44-Act	Act020	Act20	20	1	1
+44-Act/Act021	Acts	Act	44-Act	Act021	Act21	21	1	1
+44-Act/Act022	Acts	Act	44-Act	Act022	Act22	22	1	1
+44-Act/Act023	Acts	Act	44-Act	Act023	Act23	23	1	1
+44-Act/Act024	Acts	Act	44-Act	Act024	Act24	24	1	1
+44-Act/Act025	Acts	Act	44-Act	Act025	Act25	25	1	1
+44-Act/Act026	Acts	Act	44-Act	Act026	Act26	26	1	1
+44-Act/Act027	Acts	Act	44-Act	Act027	Act27	27	1	1
+44-Act/Act028	Acts	Act	44-Act	Act028	Act28	28	1	1
+45-Rom/Rom001	Romans	Rom	45-Rom	Rom001	Rom1	1	1	1
+45-Rom/Rom002	Romans	Rom	45-Rom	Rom002	Rom2	2	1	1
+45-Rom/Rom003	Romans	Rom	45-Rom	Rom003	Rom3	3	1	1
+45-Rom/Rom004	Romans	Rom	45-Rom	Rom004	Rom4	4	1	1
+45-Rom/Rom005	Romans	Rom	45-Rom	Rom005	Rom5	5	1	1
+45-Rom/Rom006	Romans	Rom	45-Rom	Rom006	Rom6	6	1	1
+45-Rom/Rom007	Romans	Rom	45-Rom	Rom007	Rom7	7	1	1
+45-Rom/Rom008	Romans	Rom	45-Rom	Rom008	Rom8	8	1	1
+45-Rom/Rom009	Romans	Rom	45-Rom	Rom009	Rom9	9	1	1
+45-Rom/Rom010	Romans	Rom	45-Rom	Rom010	Rom10	10	1	1
+45-Rom/Rom011	Romans	Rom	45-Rom	Rom011	Rom11	11	1	1
+45-Rom/Rom012	Romans	Rom	45-Rom	Rom012	Rom12	12	1	1
+45-Rom/Rom013	Romans	Rom	45-Rom	Rom013	Rom13	13	1	1
+45-Rom/Rom014	Romans	Rom	45-Rom	Rom014	Rom14	14	1	1
+45-Rom/Rom015	Romans	Rom	45-Rom	Rom015	Rom15	15	1	1
+45-Rom/Rom016	Romans	Rom	45-Rom	Rom016	Rom16	16	1	1
+46-1Co/1Co001	1 Corinthians	1Co	46-1Co	1Co001	1Co1	1	1	1
+46-1Co/1Co002	1 Corinthians	1Co	46-1Co	1Co002	1Co2	2	1	1
+46-1Co/1Co003	1 Corinthians	1Co	46-1Co	1Co003	1Co3	3	1	1
+46-1Co/1Co004	1 Corinthians	1Co	46-1Co	1Co004	1Co4	4	1	1
+46-1Co/1Co005	1 Corinthians	1Co	46-1Co	1Co005	1Co5	5	1	1
+46-1Co/1Co006	1 Corinthians	1Co	46-1Co	1Co006	1Co6	6	1	1
+46-1Co/1Co007	1 Corinthians	1Co	46-1Co	1Co007	1Co7	7	1	1
+46-1Co/1Co008	1 Corinthians	1Co	46-1Co	1Co008	1Co8	8	1	1
+46-1Co/1Co009	1 Corinthians	1Co	46-1Co	1Co009	1Co9	9	1	1
+46-1Co/1Co010	1 Corinthians	1Co	46-1Co	1Co010	1Co10	10	1	1
+46-1Co/1Co011	1 Corinthians	1Co	46-1Co	1Co011	1Co11	11	1	1
+46-1Co/1Co012	1 Corinthians	1Co	46-1Co	1Co012	1Co12	12	1	1
+46-1Co/1Co013	1 Corinthians	1Co	46-1Co	1Co013	1Co13	13	1	1
+46-1Co/1Co014	1 Corinthians	1Co	46-1Co	1Co014	1Co14	14	1	1
+46-1Co/1Co015	1 Corinthians	1Co	46-1Co	1Co015	1Co15	15	1	1
+46-1Co/1Co016	1 Corinthians	1Co	46-1Co	1Co016	1Co16	16	1	1
+47-2Co/2Co001	2 Corinthians	2Co	47-2Co	2Co001	2Co1	1	1	1
+47-2Co/2Co002	2 Corinthians	2Co	47-2Co	2Co002	2Co2	2	1	1
+47-2Co/2Co003	2 Corinthians	2Co	47-2Co	2Co003	2Co3	3	1	1
+47-2Co/2Co004	2 Corinthians	2Co	47-2Co	2Co004	2Co4	4	1	1
+47-2Co/2Co005	2 Corinthians	2Co	47-2Co	2Co005	2Co5	5	1	1
+47-2Co/2Co006	2 Corinthians	2Co	47-2Co	2Co006	2Co6	6	1	1
+47-2Co/2Co007	2 Corinthians	2Co	47-2Co	2Co007	2Co7	7	1	1
+47-2Co/2Co008	2 Corinthians	2Co	47-2Co	2Co008	2Co8	8	1	1
+47-2Co/2Co009	2 Corinthians	2Co	47-2Co	2Co009	2Co9	9	1	1
+47-2Co/2Co010	2 Corinthians	2Co	47-2Co	2Co010	2Co10	10	1	1
+47-2Co/2Co011	2 Corinthians	2Co	47-2Co	2Co011	2Co11	11	1	1
+47-2Co/2Co012	2 Corinthians	2Co	47-2Co	2Co012	2Co12	12	1	1
+47-2Co/2Co013	2 Corinthians	2Co	47-2Co	2Co013	2Co13	13	1	1
+48-Gal/Gal001	Galatians	Gal	48-Gal	Gal001	Gal1	1	1	1
+48-Gal/Gal002	Galatians	Gal	48-Gal	Gal002	Gal2	2	1	1
+48-Gal/Gal003	Galatians	Gal	48-Gal	Gal003	Gal3	3	1	1
+48-Gal/Gal004	Galatians	Gal	48-Gal	Gal004	Gal4	4	1	1
+48-Gal/Gal005	Galatians	Gal	48-Gal	Gal005	Gal5	5	1	1
+48-Gal/Gal006	Galatians	Gal	48-Gal	Gal006	Gal6	6	1	1
+49-Eph/Eph001	Ephesians	Eph	49-Eph	Eph001	Eph1	1	1	1
+49-Eph/Eph002	Ephesians	Eph	49-Eph	Eph002	Eph2	2	1	1
+49-Eph/Eph003	Ephesians	Eph	49-Eph	Eph003	Eph3	3	1	1
+49-Eph/Eph004	Ephesians	Eph	49-Eph	Eph004	Eph4	4	1	1
+49-Eph/Eph005	Ephesians	Eph	49-Eph	Eph005	Eph5	5	1	1
+49-Eph/Eph006	Ephesians	Eph	49-Eph	Eph006	Eph6	6	1	1
+50-Php/Php001	Philippians	Php	50-Php	Php001	Php1	1	1	1
+50-Php/Php002	Philippians	Php	50-Php	Php002	Php2	2	1	1
+50-Php/Php003	Philippians	Php	50-Php	Php003	Php3	3	1	1
+50-Php/Php004	Philippians	Php	50-Php	Php004	Php4	4	1	1
+51-Col/Col001	Colossians	Col	51-Col	Col001	Col1	1	1	1
+51-Col/Col002	Colossians	Col	51-Col	Col002	Col2	2	1	1
+51-Col/Col003	Colossians	Col	51-Col	Col003	Col3	3	1	1
+51-Col/Col004	Colossians	Col	51-Col	Col004	Col4	4	1	1
+52-1Th/1Th001	1 Thessalonians	1Th	52-1Th	1Th001	1Th1	1	1	1
+52-1Th/1Th002	1 Thessalonians	1Th	52-1Th	1Th002	1Th2	2	1	1
+52-1Th/1Th003	1 Thessalonians	1Th	52-1Th	1Th003	1Th3	3	1	1
+52-1Th/1Th004	1 Thessalonians	1Th	52-1Th	1Th004	1Th4	4	1	1
+52-1Th/1Th005	1 Thessalonians	1Th	52-1Th	1Th005	1Th5	5	1	1
+53-2Th/2Th001	2 Thessalonians	2Th	53-2Th	2Th001	2Th1	1	1	1
+53-2Th/2Th002	2 Thessalonians	2Th	53-2Th	2Th002	2Th2	2	1	1
+53-2Th/2Th003	2 Thessalonians	2Th	53-2Th	2Th003	2Th3	3	1	1
+54-1Ti/1Ti001	1 Timothy	1Ti	54-1Ti	1Ti001	1Ti1	1	1	1
+54-1Ti/1Ti002	1 Timothy	1Ti	54-1Ti	1Ti002	1Ti2	2	1	1
+54-1Ti/1Ti003	1 Timothy	1Ti	54-1Ti	1Ti003	1Ti3	3	1	1
+54-1Ti/1Ti004	1 Timothy	1Ti	54-1Ti	1Ti004	1Ti4	4	1	1
+54-1Ti/1Ti005	1 Timothy	1Ti	54-1Ti	1Ti005	1Ti5	5	1	1
+54-1Ti/1Ti006	1 Timothy	1Ti	54-1Ti	1Ti006	1Ti6	6	1	1
+55-2Ti/2Ti001	2 Timothy	2Ti	55-2Ti	2Ti001	2Ti1	1	1	1
+55-2Ti/2Ti002	2 Timothy	2Ti	55-2Ti	2Ti002	2Ti2	2	1	1
+55-2Ti/2Ti003	2 Timothy	2Ti	55-2Ti	2Ti003	2Ti3	3	1	1
+55-2Ti/2Ti004	2 Timothy	2Ti	55-2Ti	2Ti004	2Ti4	4	1	1
+56-Tit/Tit001	Titus	Tit	56-Tit	Tit001	Tit1	1	1	1
+56-Tit/Tit002	Titus	Tit	56-Tit	Tit002	Tit2	2	1	1
+56-Tit/Tit003	Titus	Tit	56-Tit	Tit003	Tit3	3	1	1
+57-Phm/Phm001	Philemon	Phm	57-Phm	Phm001	Phm1	1	1	1
+58-Heb/Heb001	Hebrews	Heb	58-Heb	Heb001	Heb1	1	1	1
+58-Heb/Heb002	Hebrews	Heb	58-Heb	Heb002	Heb2	2	1	1
+58-Heb/Heb003	Hebrews	Heb	58-Heb	Heb003	Heb3	3	1	1
+58-Heb/Heb004	Hebrews	Heb	58-Heb	Heb004	Heb4	4	1	1
+58-Heb/Heb005	Hebrews	Heb	58-Heb	Heb005	Heb5	5	1	1
+58-Heb/Heb006	Hebrews	Heb	58-Heb	Heb006	Heb6	6	1	1
+58-Heb/Heb007	Hebrews	Heb	58-Heb	Heb007	Heb7	7	1	1
+58-Heb/Heb008	Hebrews	Heb	58-Heb	Heb008	Heb8	8	1	1
+58-Heb/Heb009	Hebrews	Heb	58-Heb	Heb009	Heb9	9	1	1
+58-Heb/Heb010	Hebrews	Heb	58-Heb	Heb010	Heb10	10	1	1
+58-Heb/Heb011	Hebrews	Heb	58-Heb	Heb011	Heb11	11	1	1
+58-Heb/Heb012	Hebrews	Heb	58-Heb	Heb012	Heb12	12	1	1
+58-Heb/Heb013	Hebrews	Heb	58-Heb	Heb013	Heb13	13	1	1
+59-Jas/Jas001	James	Jas	59-Jas	Jas001	Jas1	1	1	1
+59-Jas/Jas002	James	Jas	59-Jas	Jas002	Jas2	2	1	1
+59-Jas/Jas003	James	Jas	59-Jas	Jas003	Jas3	3	1	1
+59-Jas/Jas004	James	Jas	59-Jas	Jas004	Jas4	4	1	1
+59-Jas/Jas005	James	Jas	59-Jas	Jas005	Jas5	5	1	1
+60-1Pe/1Pe001	1 Peter	1Pe	60-1Pe	1Pe001	1Pe1	1	1	1
+60-1Pe/1Pe002	1 Peter	1Pe	60-1Pe	1Pe002	1Pe2	2	1	1
+60-1Pe/1Pe003	1 Peter	1Pe	60-1Pe	1Pe003	1Pe3	3	1	1
+60-1Pe/1Pe004	1 Peter	1Pe	60-1Pe	1Pe004	1Pe4	4	1	1
+60-1Pe/1Pe005	1 Peter	1Pe	60-1Pe	1Pe005	1Pe5	5	1	1
+61-2Pe/2Pe001	2 Peter	2Pe	61-2Pe	2Pe001	2Pe1	1	1	1
+61-2Pe/2Pe002	2 Peter	2Pe	61-2Pe	2Pe002	2Pe2	2	1	1
+61-2Pe/2Pe003	2 Peter	2Pe	61-2Pe	2Pe003	2Pe3	3	1	1
+62-1Jn/1Jn001	1 John	1Jn	62-1Jn	1Jn001	1Jn1	1	1	1
+62-1Jn/1Jn002	1 John	1Jn	62-1Jn	1Jn002	1Jn2	2	1	1
+62-1Jn/1Jn003	1 John	1Jn	62-1Jn	1Jn003	1Jn3	3	1	1
+62-1Jn/1Jn004	1 John	1Jn	62-1Jn	1Jn004	1Jn4	4	1	1
+62-1Jn/1Jn005	1 John	1Jn	62-1Jn	1Jn005	1Jn5	5	1	1
+63-2Jn/2Jn001	2 John	2Jn	63-2Jn	2Jn001	2Jn1	1	1	1
+64-3Jn/3Jn001	3 John	3Jn	64-3Jn	3Jn001	3Jn1	1	1	1
+65-Jud/Jud001	Jude	Jud	65-Jud	Jud001	Jud1	1	1	1
+66-Rev/Rev001	Revelation	Rev	66-Rev	Rev001	Rev1	1	1	1
+66-Rev/Rev002	Revelation	Rev	66-Rev	Rev002	Rev2	2	1	1
+66-Rev/Rev003	Revelation	Rev	66-Rev	Rev003	Rev3	3	1	1
+66-Rev/Rev004	Revelation	Rev	66-Rev	Rev004	Rev4	4	1	1
+66-Rev/Rev005	Revelation	Rev	66-Rev	Rev005	Rev5	5	1	1
+66-Rev/Rev006	Revelation	Rev	66-Rev	Rev006	Rev6	6	1	1
+66-Rev/Rev007	Revelation	Rev	66-Rev	Rev007	Rev7	7	1	1
+66-Rev/Rev008	Revelation	Rev	66-Rev	Rev008	Rev8	8	1	1
+66-Rev/Rev009	Revelation	Rev	66-Rev	Rev009	Rev9	9	1	1
+66-Rev/Rev010	Revelation	Rev	66-Rev	Rev010	Rev10	10	1	1
+66-Rev/Rev011	Revelation	Rev	66-Rev	Rev011	Rev11	11	1	1
+66-Rev/Rev012	Revelation	Rev	66-Rev	Rev012	Rev12	12	1	1
+66-Rev/Rev013	Revelation	Rev	66-Rev	Rev013	Rev13	13	1	1
+66-Rev/Rev014	Revelation	Rev	66-Rev	Rev014	Rev14	14	1	1
+66-Rev/Rev015	Revelation	Rev	66-Rev	Rev015	Rev15	15	1	1
+66-Rev/Rev016	Revelation	Rev	66-Rev	Rev016	Rev16	16	1	1
+66-Rev/Rev017	Revelation	Rev	66-Rev	Rev017	Rev17	17	1	1
+66-Rev/Rev018	Revelation	Rev	66-Rev	Rev018	Rev18	18	1	1
+66-Rev/Rev019	Revelation	Rev	66-Rev	Rev019	Rev19	19	1	1
+66-Rev/Rev020	Revelation	Rev	66-Rev	Rev020	Rev20	20	1	1
+66-Rev/Rev021	Revelation	Rev	66-Rev	Rev021	Rev21	21	1	1
+66-Rev/Rev022	Revelation	Rev	66-Rev	Rev022	Rev22	22	1	1

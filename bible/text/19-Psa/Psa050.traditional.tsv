@@ -1,0 +1,434 @@
+verse	id	kind	text	strongs	morpheme	resolved	candidates
+Psa50:0	Psa50:0.t1	Heading	The Mighty One Calls				
+Psa50:0	Psa50:0.t2	Paragraph Start					
+Psa50:0	Psa50:0.t3	word	A	H4210	None		
+Psa50:0	Psa50:0.t4	word	Psalm	H4210	Psa50:0.1		
+Psa50:0	Psa50:0.t5	word	of	H623	Psa50:0.2		
+Psa50:0	Psa50:0.t6	word	Asaph.	H623	Psa50:0.3		
+Psa50:1	Psa50:1.t1	Paragraph Start					
+Psa50:1	Psa50:1.t2	word	The	H410	None		
+Psa50:1	Psa50:1.t3	word	Mighty	H410	Psa50:1.1		
+Psa50:1	Psa50:1.t4	word	One,	H410	Psa50:1.1		
+Psa50:1	Psa50:1.t5	word	God	H430	Psa50:1.3		
+Psa50:1	Psa50:1.t6	word	the	H3068	None		
+Psa50:1	Psa50:1.t7	word	LORD,	H3068	Psa50:1.4		
+Psa50:1	Psa50:1.t8	Paragraph Start					
+Psa50:1	Psa50:1.t9	word	speaks	H1696	Psa50:1.5		
+Psa50:1	Psa50:1.t10	word	and	H7121	Psa50:1.6		
+Psa50:1	Psa50:1.t11	word	summons	H7121	Psa50:1.7		
+Psa50:1	Psa50:1.t12	word	the	H776	None		
+Psa50:1	Psa50:1.t13	word	earth	H776	Psa50:1.9		
+Psa50:1	Psa50:1.t14	Paragraph Start					
+Psa50:1	Psa50:1.t15	word	from	H4217	Psa50:1.10		
+Psa50:1	Psa50:1.t16	word	where	H4217	Psa50:1.11		
+Psa50:1	Psa50:1.t17	word	the	H4217	None		
+Psa50:1	Psa50:1.t18	word	sun	H4217	Psa50:1.11		
+Psa50:1	Psa50:1.t19	word	rises	H4217	Psa50:1.11		
+Psa50:1	Psa50:1.t20	word	to	H5704	Psa50:1.14		
+Psa50:1	Psa50:1.t21	word	where	H3996	Psa50:1.16		
+Psa50:1	Psa50:1.t22	word	it	H3996	Psa50:1.16		
+Psa50:1	Psa50:1.t23	word	sets.	H3996	Psa50:1.16		
+Psa50:2	Psa50:2.t1	Paragraph Start					
+Psa50:2	Psa50:2.t2	word	From	H6726	Psa50:2.1		
+Psa50:2	Psa50:2.t3	word	Zion,	H6726	Psa50:2.2		
+Psa50:2	Psa50:2.t4	word	perfect	H4359	Psa50:2.3		
+Psa50:2	Psa50:2.t5	word	in	H3308	Psa50:2.5		
+Psa50:2	Psa50:2.t6	word	beauty,	H3308	Psa50:2.5		
+Psa50:2	Psa50:2.t7	Paragraph Start					
+Psa50:2	Psa50:2.t8	word	God	H430	Psa50:2.6		
+Psa50:2	Psa50:2.t9	word	shines	H3313	Psa50:2.7		
+Psa50:2	Psa50:2.t10	word	forth.	H3313	Psa50:2.7		
+Psa50:3	Psa50:3.t1	Paragraph Start					
+Psa50:3	Psa50:3.t2	word	Our	H430	Psa50:3.3		
+Psa50:3	Psa50:3.t3	word	God	H430	Psa50:3.2		
+Psa50:3	Psa50:3.t4	word	approaches	H935	Psa50:3.1		
+Psa50:3	Psa50:3.t5	word	and	H408	Psa50:3.4		
+Psa50:3	Psa50:3.t6	word	will	H408	Psa50:3.5		
+Psa50:3	Psa50:3.t7	word	not	H408	Psa50:3.5		
+Psa50:3	Psa50:3.t8	word	be	H2790	Psa50:3.7		
+Psa50:3	Psa50:3.t9	word	silent!	H2790	Psa50:3.7		
+Psa50:3	Psa50:3.t10	Paragraph Start					
+Psa50:3	Psa50:3.t11	word	Consuming	H398	Psa50:3.13		
+Psa50:3	Psa50:3.t12	word	fire	H784	Psa50:3.8		
+Psa50:3	Psa50:3.t13	word	precedes	H6440	Psa50:3.11		
+Psa50:3	Psa50:3.t14	word	Him,	H6440	Psa50:3.11		
+Psa50:3	Psa50:3.t15	Paragraph Start					
+Psa50:3	Psa50:3.t16	word	and	H8175	Psa50:3.14		
+Psa50:3	Psa50:3.t17	word	a	H8175	None		
+Psa50:3	Psa50:3.t18	word	tempest	H8175	Psa50:3.17		
+Psa50:3	Psa50:3.t19	word	rages	H5439	Psa50:3.15		
+Psa50:3	Psa50:3.t20	word	around	H5439	Psa50:3.15		
+Psa50:3	Psa50:3.t21	word	Him.	H5439	Psa50:3.15		
+Psa50:4	Psa50:4.t1	Paragraph Start					
+Psa50:4	Psa50:4.t2	word	He	H7121	Psa50:4.1		
+Psa50:4	Psa50:4.t3	word	summons	H7121	Psa50:4.1		
+Psa50:4	Psa50:4.t4	word	the	H8064	Psa50:4.4		
+Psa50:4	Psa50:4.t5	word	heavens	H8064	Psa50:4.5		
+Psa50:4	Psa50:4.t6	word	above,	H5920	Psa50:4.7		
+Psa50:4	Psa50:4.t7	Paragraph Start					
+Psa50:4	Psa50:4.t8	word	and	H776	Psa50:4.12		
+Psa50:4	Psa50:4.t9	word	the	H776	Psa50:4.11		
+Psa50:4	Psa50:4.t10	word	earth,	H776	Psa50:4.12		
+Psa50:4	Psa50:4.t11	word	that	H1777	Psa50:4.14		
+Psa50:4	Psa50:4.t12	word	He	H1777	Psa50:4.14		
+Psa50:4	Psa50:4.t13	word	may	H1777	Psa50:4.14		
+Psa50:4	Psa50:4.t14	word	judge	H1777	Psa50:4.14		
+Psa50:4	Psa50:4.t15	word	His	H5971	Psa50:4.16		
+Psa50:4	Psa50:4.t16	word	people:	H5971	Psa50:4.15		
+Psa50:5	Psa50:5.t1	Paragraph Start					
+Psa50:5	Psa50:5.t2	word	“Gather	H622	Psa50:5.1		
+Psa50:5	Psa50:5.t3	word	to		Psa50:5.3		
+Psa50:5	Psa50:5.t4	word	Me		Psa50:5.4		
+Psa50:5	Psa50:5.t5	word	My	H2623	Psa50:5.6		
+Psa50:5	Psa50:5.t6	word	saints,	H2623	Psa50:5.5		
+Psa50:5	Psa50:5.t7	Paragraph Start					
+Psa50:5	Psa50:5.t8	word	who	H3772	Psa50:5.7		
+Psa50:5	Psa50:5.t9	word	made	H3772	Psa50:5.7		
+Psa50:5	Psa50:5.t10	word	a	H1285	None		
+Psa50:5	Psa50:5.t11	word	covenant	H1285	Psa50:5.8		
+Psa50:5	Psa50:5.t12	word	with	H5921	Psa50:5.10		
+Psa50:5	Psa50:5.t13	word	Me	H5921	Psa50:5.10		
+Psa50:5	Psa50:5.t14	word	by	H2077	Psa50:5.12		
+Psa50:5	Psa50:5.t15	word	sacrifice.”	H2077	Psa50:5.12		
+Psa50:6	Psa50:6.t1	Paragraph Start					
+Psa50:6	Psa50:6.t2	word	And	H8064	Psa50:6.1		
+Psa50:6	Psa50:6.t3	word	the	H8064	None		
+Psa50:6	Psa50:6.t4	word	heavens	H8064	Psa50:6.3		
+Psa50:6	Psa50:6.t5	word	proclaim	H5046	Psa50:6.2		
+Psa50:6	Psa50:6.t6	word	His	H6664	Psa50:6.5		
+Psa50:6	Psa50:6.t7	word	righteousness,	H6664	Psa50:6.4		
+Psa50:6	Psa50:6.t8	Paragraph Start					
+Psa50:6	Psa50:6.t9	word	for	H3588	Psa50:6.6		
+Psa50:6	Psa50:6.t10	word	God	H430	Psa50:6.8		
+Psa50:6	Psa50:6.t11	word	Himself	H1931	Psa50:6.11		
+Psa50:6	Psa50:6.t12	word	is	H8199	Psa50:6.10		
+Psa50:6	Psa50:6.t13	word	Judge.	H8199	Psa50:6.10		
+Psa50:6	Psa50:6.t14	Footnotes	Or <i>He is a God of justice</i>				
+Psa50:6	Psa50:6.t15	Paragraph Start					
+Psa50:6	Psa50:6.t16	word	Selah	H5542	Psa50:6.12		
+Psa50:7	Psa50:7.t1	Paragraph Start					
+Psa50:7	Psa50:7.t2	word	“Hear,	H8085	Psa50:7.1		
+Psa50:7	Psa50:7.t3	word	O	H5971	Psa50:7.3		
+Psa50:7	Psa50:7.t4	word	My	H5971	Psa50:7.4		
+Psa50:7	Psa50:7.t5	word	people,	H5971	Psa50:7.3		
+Psa50:7	Psa50:7.t6	word	and	H1696	Psa50:7.6		
+Psa50:7	Psa50:7.t7	word	I	H1696	Psa50:7.7		
+Psa50:7	Psa50:7.t8	word	will	H1696	Psa50:7.7		
+Psa50:7	Psa50:7.t9	word	speak,	H1696	Psa50:7.7		
+Psa50:7	Psa50:7.t10	Paragraph Start					
+Psa50:7	Psa50:7.t11	word	O	H3478	Psa50:7.8		
+Psa50:7	Psa50:7.t12	word	Israel,	H3478	Psa50:7.8		
+Psa50:7	Psa50:7.t13	word	and	H5749	Psa50:7.9		
+Psa50:7	Psa50:7.t14	word	I	H5749	Psa50:7.10		
+Psa50:7	Psa50:7.t15	word	will	H5749	Psa50:7.10		
+Psa50:7	Psa50:7.t16	word	testify	H5749	Psa50:7.10		
+Psa50:7	Psa50:7.t17	word	against		Psa50:7.11		
+Psa50:7	Psa50:7.t18	word	you:		Psa50:7.12		
+Psa50:7	Psa50:7.t19	Paragraph Start					
+Psa50:7	Psa50:7.t20	word	I	H595	Psa50:7.16		
+Psa50:7	Psa50:7.t21	word	am	H430	Psa50:7.13		
+Psa50:7	Psa50:7.t22	word	God,	H430	Psa50:7.13		
+Psa50:7	Psa50:7.t23	word	your	H430	Psa50:7.15		
+Psa50:7	Psa50:7.t24	word	God.	H430	Psa50:7.14		
+Psa50:8	Psa50:8.t1	Paragraph Start					
+Psa50:8	Psa50:8.t2	word	I	H3808	Psa50:8.1		
+Psa50:8	Psa50:8.t3	word	do	H3808	Psa50:8.1		
+Psa50:8	Psa50:8.t4	word	not	H3808	Psa50:8.1		
+Psa50:8	Psa50:8.t5	word	rebuke	H3198	Psa50:8.6		
+Psa50:8	Psa50:8.t6	word	you	H5921	Psa50:8.2		
+Psa50:8	Psa50:8.t7	word	for	H5921	Psa50:8.2		
+Psa50:8	Psa50:8.t8	word	your	H2077	Psa50:8.5		
+Psa50:8	Psa50:8.t9	word	sacrifices,	H2077	Psa50:8.4		
+Psa50:8	Psa50:8.t10	Paragraph Start					
+Psa50:8	Psa50:8.t11	word	and	H5930	Psa50:8.8		
+Psa50:8	Psa50:8.t12	word	your	H5930	Psa50:8.10		
+Psa50:8	Psa50:8.t13	word	burnt	H5930	Psa50:8.9		
+Psa50:8	Psa50:8.t14	word	offerings	H5930	Psa50:8.9		
+Psa50:8	Psa50:8.t15	word	are	H8548	Psa50:8.14		
+Psa50:8	Psa50:8.t16	word	ever	H8548	Psa50:8.14		
+Psa50:8	Psa50:8.t17	word	before	H5048	Psa50:8.12		
+Psa50:8	Psa50:8.t18	word	Me.	H5048	Psa50:8.13		
+Psa50:9	Psa50:9.t1	Paragraph Start					
+Psa50:9	Psa50:9.t2	word	I	H3808	Psa50:9.1		
+Psa50:9	Psa50:9.t3	word	have	H3808	Psa50:9.1		
+Psa50:9	Psa50:9.t4	word	no	H3808	Psa50:9.1		
+Psa50:9	Psa50:9.t5	word	need	H3947	Psa50:9.3		
+Psa50:9	Psa50:9.t6	word	for	H6499	Psa50:9.7		
+Psa50:9	Psa50:9.t7	word	a	H6499	None		
+Psa50:9	Psa50:9.t8	word	bull	H6499	Psa50:9.7		
+Psa50:9	Psa50:9.t9	word	from	H1004	Psa50:9.4		
+Psa50:9	Psa50:9.t10	word	your	H1004	Psa50:9.6		
+Psa50:9	Psa50:9.t11	word	stall	H1004	Psa50:9.5		
+Psa50:9	Psa50:9.t12	Paragraph Start					
+Psa50:9	Psa50:9.t13	word	or	H6260	Psa50:9.11		
+Psa50:9	Psa50:9.t14	word	goats	H6260	Psa50:9.11		
+Psa50:9	Psa50:9.t15	word	from	H4356	Psa50:9.8		
+Psa50:9	Psa50:9.t16	word	your	H4356	Psa50:9.10		
+Psa50:9	Psa50:9.t17	word	pens,	H4356	Psa50:9.9		
+Psa50:10	Psa50:10.t1	Paragraph Start					
+Psa50:10	Psa50:10.t2	word	for	H3588	Psa50:10.1		
+Psa50:10	Psa50:10.t3	word	every	H3605	Psa50:10.5		
+Psa50:10	Psa50:10.t4	word	beast	H2416	Psa50:10.7		
+Psa50:10	Psa50:10.t5	word	of	H3293	Psa50:10.9		
+Psa50:10	Psa50:10.t6	word	the	H3293	None		
+Psa50:10	Psa50:10.t7	word	forest	H3293	Psa50:10.9		
+Psa50:10	Psa50:10.t8	word	is		Psa50:10.3		
+Psa50:10	Psa50:10.t9	word	Mine—		Psa50:10.4		
+Psa50:10	Psa50:10.t10	Paragraph Start					
+Psa50:10	Psa50:10.t11	word	the	H929	None		
+Psa50:10	Psa50:10.t12	word	cattle	H929	Psa50:10.10		
+Psa50:10	Psa50:10.t13	word	on	H505	Psa50:10.14		
+Psa50:10	Psa50:10.t14	word	a	H505	None		
+Psa50:10	Psa50:10.t15	word	thousand	H505	Psa50:10.14		
+Psa50:10	Psa50:10.t16	word	hills.	H2042	Psa50:10.12		
+Psa50:11	Psa50:11.t1	Paragraph Start					
+Psa50:11	Psa50:11.t2	word	I	H3045	Psa50:11.1		
+Psa50:11	Psa50:11.t3	word	know	H3045	Psa50:11.1		
+Psa50:11	Psa50:11.t4	word	every	H3605	Psa50:11.2		
+Psa50:11	Psa50:11.t5	word	bird	H5775	Psa50:11.4		
+Psa50:11	Psa50:11.t6	word	in	H2022	Psa50:11.5		
+Psa50:11	Psa50:11.t7	word	the	H2022	None		
+Psa50:11	Psa50:11.t8	word	mountains,	H2022	Psa50:11.5		
+Psa50:11	Psa50:11.t9	Paragraph Start					
+Psa50:11	Psa50:11.t10	word	and	H2123	Psa50:11.6		
+Psa50:11	Psa50:11.t11	word	the	H2123	None		
+Psa50:11	Psa50:11.t12	word	creatures	H2123	Psa50:11.7		
+Psa50:11	Psa50:11.t13	word	of	H7704	Psa50:11.8		
+Psa50:11	Psa50:11.t14	word	the	H7704	None		
+Psa50:11	Psa50:11.t15	word	field	H7704	Psa50:11.8		
+Psa50:11	Psa50:11.t16	word	[are]	H5978	None		
+Psa50:11	Psa50:11.t17	word	Mine.	H5978	Psa50:11.9		
+Psa50:12	Psa50:12.t1	Paragraph Start					
+Psa50:12	Psa50:12.t2	word	If	H518	Psa50:12.1		
+Psa50:12	Psa50:12.t3	word	I	H7456	Psa50:12.3		
+Psa50:12	Psa50:12.t4	word	were	H7456	Psa50:12.3		
+Psa50:12	Psa50:12.t5	word	hungry,	H7456	Psa50:12.3		
+Psa50:12	Psa50:12.t6	word	I	H3808	Psa50:12.4		
+Psa50:12	Psa50:12.t7	word	would	H3808	Psa50:12.4		
+Psa50:12	Psa50:12.t8	word	not	H3808	Psa50:12.4		
+Psa50:12	Psa50:12.t9	word	tell	H559	Psa50:12.6		
+Psa50:12	Psa50:12.t10	word	you,		Psa50:12.8		
+Psa50:12	Psa50:12.t11	Paragraph Start					
+Psa50:12	Psa50:12.t12	word	for	H3588	Psa50:12.9		
+Psa50:12	Psa50:12.t13	word	the	H8398	None		
+Psa50:12	Psa50:12.t14	word	world	H8398	Psa50:12.13		
+Psa50:12	Psa50:12.t15	word	is		Psa50:12.11		
+Psa50:12	Psa50:12.t16	word	Mine,		Psa50:12.12		
+Psa50:12	Psa50:12.t17	word	and	H4393	Psa50:12.14		
+Psa50:12	Psa50:12.t18	word	the	H4393	None		
+Psa50:12	Psa50:12.t19	word	fullness	H4393	Psa50:12.15		
+Psa50:12	Psa50:12.t20	word	thereof.	H4393	Psa50:12.15		
+Psa50:13	Psa50:13.t1	Paragraph Start					
+Psa50:13	Psa50:13.t2	word	Do	H398	Psa50:13.2		
+Psa50:13	Psa50:13.t3	word	I	H398	Psa50:13.2		
+Psa50:13	Psa50:13.t4	word	eat	H398	Psa50:13.2		
+Psa50:13	Psa50:13.t5	word	the	H1320	None		
+Psa50:13	Psa50:13.t6	word	flesh	H1320	Psa50:13.3		
+Psa50:13	Psa50:13.t7	word	of	H47	Psa50:13.4		
+Psa50:13	Psa50:13.t8	word	bulls,	H47	Psa50:13.4		
+Psa50:13	Psa50:13.t9	Paragraph Start					
+Psa50:13	Psa50:13.t10	word	or	H8354	Psa50:13.8		
+Psa50:13	Psa50:13.t11	word	drink	H8354	Psa50:13.8		
+Psa50:13	Psa50:13.t12	word	the	H1818	None		
+Psa50:13	Psa50:13.t13	word	blood	H1818	Psa50:13.6		
+Psa50:13	Psa50:13.t14	word	of	H6260	Psa50:13.7		
+Psa50:13	Psa50:13.t15	word	goats?	H6260	Psa50:13.7		
+Psa50:14	Psa50:14.t1	Paragraph Start					
+Psa50:14	Psa50:14.t2	word	Sacrifice	H2076	Psa50:14.1		
+Psa50:14	Psa50:14.t3	word	a	H8426	None		
+Psa50:14	Psa50:14.t4	word	thank	H8426	Psa50:14.4		
+Psa50:14	Psa50:14.t5	word	offering	H8426	Psa50:14.4		
+Psa50:14	Psa50:14.t6	word	to	H430	Psa50:14.2		
+Psa50:14	Psa50:14.t7	word	God,	H430	Psa50:14.3		
+Psa50:14	Psa50:14.t8	Paragraph Start					
+Psa50:14	Psa50:14.t9	word	and	H7999	Psa50:14.5		
+Psa50:14	Psa50:14.t10	word	fulfill	H7999	Psa50:14.6		
+Psa50:14	Psa50:14.t11	word	your	H5088	Psa50:14.10		
+Psa50:14	Psa50:14.t12	word	vows	H5088	Psa50:14.9		
+Psa50:14	Psa50:14.t13	word	to	H5945	Psa50:14.7		
+Psa50:14	Psa50:14.t14	word	the	H5945	None		
+Psa50:14	Psa50:14.t15	word	Most	H5945	Psa50:14.8		
+Psa50:14	Psa50:14.t16	word	High.	H5945	Psa50:14.8		
+Psa50:15	Psa50:15.t1	Paragraph Start					
+Psa50:15	Psa50:15.t2	word	Call	H7121	Psa50:15.2		
+Psa50:15	Psa50:15.t3	word	upon	H7121	Psa50:15.2		
+Psa50:15	Psa50:15.t4	word	Me	H7121	Psa50:15.3		
+Psa50:15	Psa50:15.t5	word	in	H3117	Psa50:15.4		
+Psa50:15	Psa50:15.t6	word	the	H3117	None		
+Psa50:15	Psa50:15.t7	word	day	H3117	Psa50:15.5		
+Psa50:15	Psa50:15.t8	word	of	H6869	Psa50:15.6		
+Psa50:15	Psa50:15.t9	word	trouble;	H6869	Psa50:15.6		
+Psa50:15	Psa50:15.t10	Paragraph Start					
+Psa50:15	Psa50:15.t11	word	I	H2502	Psa50:15.7		
+Psa50:15	Psa50:15.t12	word	will	H2502	Psa50:15.7		
+Psa50:15	Psa50:15.t13	word	deliver	H2502	Psa50:15.7		
+Psa50:15	Psa50:15.t14	word	you,	H2502	Psa50:15.8		
+Psa50:15	Psa50:15.t15	word	and	H3513	Psa50:15.9		
+Psa50:15	Psa50:15.t16	word	you	H3513	Psa50:15.10		
+Psa50:15	Psa50:15.t17	word	will	H3513	Psa50:15.10		
+Psa50:15	Psa50:15.t18	word	honor	H3513	Psa50:15.10		
+Psa50:15	Psa50:15.t19	word	Me.”	H3513	Psa50:15.11		
+Psa50:16	Psa50:16.t1	Paragraph Start					
+Psa50:16	Psa50:16.t2	word	To	H7563	Psa50:16.2		
+Psa50:16	Psa50:16.t3	word	the	H7563	None		
+Psa50:16	Psa50:16.t4	word	wicked,	H7563	Psa50:16.3		
+Psa50:16	Psa50:16.t5	word	however,	H7563	Psa50:16.3		
+Psa50:16	Psa50:16.t6	word	God	H430	Psa50:16.6		
+Psa50:16	Psa50:16.t7	word	says,	H559	Psa50:16.5		
+Psa50:16	Psa50:16.t8	Paragraph Start					
+Psa50:16	Psa50:16.t9	word	“What	H4100	Psa50:16.7		
+Psa50:16	Psa50:16.t10	word	right	H4100	Psa50:16.7		
+Psa50:16	Psa50:16.t11	word	have		Psa50:16.16		
+Psa50:16	Psa50:16.t12	word	you		Psa50:16.10		
+Psa50:16	Psa50:16.t13	word	to	H5608	Psa50:16.11		
+Psa50:16	Psa50:16.t14	word	recite	H5608	Psa50:16.12		
+Psa50:16	Psa50:16.t15	word	My	H2706	Psa50:16.14		
+Psa50:16	Psa50:16.t16	word	statutes	H2706	Psa50:16.13		
+Psa50:16	Psa50:16.t17	Paragraph Start					
+Psa50:16	Psa50:16.t18	word	and	H5375	Psa50:16.15		
+Psa50:16	Psa50:16.t19	word	to	H5375	Psa50:16.16		
+Psa50:16	Psa50:16.t20	word	bear	H5375	Psa50:16.16		
+Psa50:16	Psa50:16.t21	word	My	H1285	Psa50:16.18		
+Psa50:16	Psa50:16.t22	word	covenant	H1285	Psa50:16.17		
+Psa50:16	Psa50:16.t23	word	on	H5921	Psa50:16.19		
+Psa50:16	Psa50:16.t24	word	your	H6310	Psa50:16.22		
+Psa50:16	Psa50:16.t25	word	lips?	H6310	Psa50:16.21		
+Psa50:17	Psa50:17.t1	Paragraph Start					
+Psa50:17	Psa50:17.t2	word	For	H859	Psa50:17.1		
+Psa50:17	Psa50:17.t3	word	you	H859	Psa50:17.2		
+Psa50:17	Psa50:17.t4	word	hate	H8130	Psa50:17.3		
+Psa50:17	Psa50:17.t5	word	My	H4148	Psa50:17.4		
+Psa50:17	Psa50:17.t6	word	instruction	H4148	Psa50:17.4		
+Psa50:17	Psa50:17.t7	Paragraph Start					
+Psa50:17	Psa50:17.t8	word	and	H7993	Psa50:17.5		
+Psa50:17	Psa50:17.t9	word	cast	H7993	Psa50:17.6		
+Psa50:17	Psa50:17.t10	word	My	H1697	Psa50:17.8		
+Psa50:17	Psa50:17.t11	word	words	H1697	Psa50:17.7		
+Psa50:17	Psa50:17.t12	word	behind	H310	Psa50:17.9		
+Psa50:17	Psa50:17.t13	word	you.	H310	Psa50:17.10		
+Psa50:18	Psa50:18.t1	Paragraph Start					
+Psa50:18	Psa50:18.t2	word	When	H518	Psa50:18.1		
+Psa50:18	Psa50:18.t3	word	you	H7200	Psa50:18.3		
+Psa50:18	Psa50:18.t4	word	see	H7200	Psa50:18.3		
+Psa50:18	Psa50:18.t5	word	a	H1590	None		
+Psa50:18	Psa50:18.t6	word	thief,	H1590	Psa50:18.4		
+Psa50:18	Psa50:18.t7	word	you	H7521	Psa50:18.6		
+Psa50:18	Psa50:18.t8	word	befriend	H7521	Psa50:18.6		
+Psa50:18	Psa50:18.t9	word	him,	H5973	Psa50:18.8		
+Psa50:18	Psa50:18.t10	Paragraph Start					
+Psa50:18	Psa50:18.t11	word	and	H2506	Psa50:18.12		
+Psa50:18	Psa50:18.t12	word	throw	H2506	Psa50:18.12		
+Psa50:18	Psa50:18.t13	word	in	H2506	Psa50:18.12		
+Psa50:18	Psa50:18.t14	word	your	H2506	Psa50:18.13		
+Psa50:18	Psa50:18.t15	word	lot	H2506	Psa50:18.12		
+Psa50:18	Psa50:18.t16	word	with	H5973	Psa50:18.10		
+Psa50:18	Psa50:18.t17	word	adulterers.	H5003	Psa50:18.11		
+Psa50:19	Psa50:19.t1	Paragraph Start					
+Psa50:19	Psa50:19.t2	word	You	H7971	Psa50:19.3		
+Psa50:19	Psa50:19.t3	word	unleash	H7971	Psa50:19.3		
+Psa50:19	Psa50:19.t4	word	your	H6310	Psa50:19.1		
+Psa50:19	Psa50:19.t5	word	mouth	H6310	Psa50:19.1		
+Psa50:19	Psa50:19.t6	word	for	H7451	Psa50:19.5		
+Psa50:19	Psa50:19.t7	word	evil	H7451	Psa50:19.5		
+Psa50:19	Psa50:19.t8	Paragraph Start					
+Psa50:19	Psa50:19.t9	word	and	H6775	Psa50:19.6		
+Psa50:19	Psa50:19.t10	word	harness	H6775	Psa50:19.9		
+Psa50:19	Psa50:19.t11	word	your	H3956	Psa50:19.8		
+Psa50:19	Psa50:19.t12	word	tongue	H3956	Psa50:19.7		
+Psa50:19	Psa50:19.t13	word	to	H4820	Psa50:19.10		
+Psa50:19	Psa50:19.t14	word	deceit.	H4820	Psa50:19.10		
+Psa50:20	Psa50:20.t1	Paragraph Start					
+Psa50:20	Psa50:20.t2	word	You	H3427	Psa50:20.1		
+Psa50:20	Psa50:20.t3	word	sit	H3427	Psa50:20.1		
+Psa50:20	Psa50:20.t4	word	and	H1696	Psa50:20.5		
+Psa50:20	Psa50:20.t5	word	malign	H1696	Psa50:20.5		
+Psa50:20	Psa50:20.t6	word	your	H251	Psa50:20.4		
+Psa50:20	Psa50:20.t7	word	brother;	H251	Psa50:20.3		
+Psa50:20	Psa50:20.t8	Paragraph Start					
+Psa50:20	Psa50:20.t9	word	you	H5414	Psa50:20.11		
+Psa50:20	Psa50:20.t10	word	slander	H1848	Psa50:20.13		
+Psa50:20	Psa50:20.t11	word	your	H517	Psa50:20.10		
+Psa50:20	Psa50:20.t12	word	own	H517	Psa50:20.9		
+Psa50:20	Psa50:20.t13	word	mother’s	H517	Psa50:20.9		
+Psa50:20	Psa50:20.t14	word	son.	H1121	Psa50:20.7		
+Psa50:21	Psa50:21.t1	Paragraph Start					
+Psa50:21	Psa50:21.t2	word	You	H6213	Psa50:21.2		
+Psa50:21	Psa50:21.t3	word	have	H6213	Psa50:21.2		
+Psa50:21	Psa50:21.t4	word	done	H6213	Psa50:21.2		
+Psa50:21	Psa50:21.t5	word	these	H428	Psa50:21.1		
+Psa50:21	Psa50:21.t6	word	things,	H428	Psa50:21.1		
+Psa50:21	Psa50:21.t7	word	and	H2790	Psa50:21.4		
+Psa50:21	Psa50:21.t8	word	I	H2790	Psa50:21.5		
+Psa50:21	Psa50:21.t9	word	kept	H2790	Psa50:21.5		
+Psa50:21	Psa50:21.t10	word	silent;	H2790	Psa50:21.5		
+Psa50:21	Psa50:21.t11	Paragraph Start					
+Psa50:21	Psa50:21.t12	word	you	H1819	Psa50:21.6		
+Psa50:21	Psa50:21.t13	word	thought	H1819	Psa50:21.6		
+Psa50:21	Psa50:21.t14	word	I	H1961	Psa50:21.5		
+Psa50:21	Psa50:21.t15	word	was	H1961	Psa50:21.7		
+Psa50:21	Psa50:21.t16	Footnotes	Or <i>you thought the ‘I AM’ was</i>				
+Psa50:21	Psa50:21.t17	word	just	H3644	Psa50:21.10		
+Psa50:21	Psa50:21.t18	word	like	H3644	Psa50:21.10		
+Psa50:21	Psa50:21.t19	word	you.	H3644	Psa50:21.10		
+Psa50:21	Psa50:21.t20	Paragraph Start					
+Psa50:21	Psa50:21.t21	word	But	H3198	Psa50:21.12		
+Psa50:21	Psa50:21.t22	word	now	H3198	Psa50:21.12		
+Psa50:21	Psa50:21.t23	word	I	H3198	Psa50:21.12		
+Psa50:21	Psa50:21.t24	word	rebuke	H3198	Psa50:21.12		
+Psa50:21	Psa50:21.t25	word	you	H3198	Psa50:21.11		
+Psa50:21	Psa50:21.t26	Paragraph Start					
+Psa50:21	Psa50:21.t27	word	and	H6186	Psa50:21.14		
+Psa50:21	Psa50:21.t28	word	accuse	H6186	Psa50:21.15		
+Psa50:21	Psa50:21.t29	word	you	H6186	Psa50:21.13		
+Psa50:21	Psa50:21.t30	word	to	H5869	Psa50:21.16		
+Psa50:21	Psa50:21.t31	word	your	H5869	Psa50:21.18		
+Psa50:21	Psa50:21.t32	word	face.	H5869	Psa50:21.17		
+Psa50:21	Psa50:21.t33	Footnotes	Literally <i>and I set it in order before your eyes</i>				
+Psa50:22	Psa50:22.t1	Paragraph Start					
+Psa50:22	Psa50:22.t2	word	Now	H4994	Psa50:22.3		
+Psa50:22	Psa50:22.t3	word	consider	H995	Psa50:22.1		
+Psa50:22	Psa50:22.t4	word	this,	H2063	Psa50:22.4		
+Psa50:22	Psa50:22.t5	word	you	H7911	Psa50:22.5		
+Psa50:22	Psa50:22.t6	word	who	H7911	Psa50:22.5		
+Psa50:22	Psa50:22.t7	word	forget	H7911	Psa50:22.5		
+Psa50:22	Psa50:22.t8	word	God,	H433	Psa50:22.6		
+Psa50:22	Psa50:22.t9	Paragraph Start					
+Psa50:22	Psa50:22.t10	word	lest	H6435	Psa50:22.7		
+Psa50:22	Psa50:22.t11	word	I	H2963	Psa50:22.9		
+Psa50:22	Psa50:22.t12	word	tear	H2963	Psa50:22.9		
+Psa50:22	Psa50:22.t13	word	you	H2963	Psa50:22.9		
+Psa50:22	Psa50:22.t14	word	to	H2963	Psa50:22.9		
+Psa50:22	Psa50:22.t15	word	pieces,	H2963	Psa50:22.9		
+Psa50:22	Psa50:22.t16	Paragraph Start					
+Psa50:22	Psa50:22.t17	word	with	H369	Psa50:22.11		
+Psa50:22	Psa50:22.t18	word	no	H369	Psa50:22.11		
+Psa50:22	Psa50:22.t19	word	one	H369	Psa50:22.11		
+Psa50:22	Psa50:22.t20	word	to	H5337	Psa50:22.9		
+Psa50:22	Psa50:22.t21	word	rescue	H5337	Psa50:22.12		
+Psa50:22	Psa50:22.t22	word	you:	H5337	Psa50:22.12		
+Psa50:23	Psa50:23.t1	Paragraph Start					
+Psa50:23	Psa50:23.t2	word	He	H2076	Psa50:23.1		
+Psa50:23	Psa50:23.t3	word	who	H2076	Psa50:23.1		
+Psa50:23	Psa50:23.t4	word	sacrifices	H2076	Psa50:23.1		
+Psa50:23	Psa50:23.t5	word	a	H8426	None		
+Psa50:23	Psa50:23.t6	word	thank	H8426	Psa50:23.2		
+Psa50:23	Psa50:23.t7	word	offering	H8426	Psa50:23.2		
+Psa50:23	Psa50:23.t8	word	honors	H3513	Psa50:23.3		
+Psa50:23	Psa50:23.t9	word	Me,	H3513	Psa50:23.4		
+Psa50:23	Psa50:23.t10	Paragraph Start					
+Psa50:23	Psa50:23.t11	word	and	H7760	Psa50:23.5		
+Psa50:23	Psa50:23.t12	word	to	H7760	Psa50:23.6		
+Psa50:23	Psa50:23.t13	word	him	H7760	Psa50:23.6		
+Psa50:23	Psa50:23.t14	word	who	H7760	Psa50:23.6		
+Psa50:23	Psa50:23.t15	word	rightly	H7760	Psa50:23.6		
+Psa50:23	Psa50:23.t16	word	orders	H7760	Psa50:23.6		
+Psa50:23	Psa50:23.t17	word	[his]	H1870	None		
+Psa50:23	Psa50:23.t18	word	way,	H1870	Psa50:23.7		
+Psa50:23	Psa50:23.t19	Paragraph Start					
+Psa50:23	Psa50:23.t20	word	I	H7200	Psa50:23.8		
+Psa50:23	Psa50:23.t21	word	will	H7200	Psa50:23.8		
+Psa50:23	Psa50:23.t22	word	show	H7200	Psa50:23.8		
+Psa50:23	Psa50:23.t23	word	the	H3468	None		
+Psa50:23	Psa50:23.t24	word	salvation	H3468	Psa50:23.11		
+Psa50:23	Psa50:23.t25	word	of	H430	Psa50:23.12		
+Psa50:23	Psa50:23.t26	word	God.”	H430	Psa50:23.12		

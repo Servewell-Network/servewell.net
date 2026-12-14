@@ -1,0 +1,413 @@
+verse	id	kind	text	strongs	morpheme	resolved	candidates
+Job12:1	Job12:1.t1	Heading	Job Presents His Case				
+Job12:1	Job12:1.t2	Paragraph Start					
+Job12:1	Job12:1.t3	word	Then	H347	Job12:1.1		
+Job12:1	Job12:1.t4	word	Job	H347	Job12:1.3		
+Job12:1	Job12:1.t5	word	answered:	H6030	Job12:1.2		
+Job12:2	Job12:2.t1	Paragraph Start					
+Job12:2	Job12:2.t2	word	“Truly	H551	Job12:2.1		
+Job12:2	Job12:2.t3	word	then	H3588	Job12:2.2		
+Job12:2	Job12:2.t4	word	you	H859	Job12:2.3		
+Job12:2	Job12:2.t5	word	are	H5971	Job12:2.5		
+Job12:2	Job12:2.t6	word	the	H5971	None		
+Job12:2	Job12:2.t7	word	people	H5971	Job12:2.5		
+Job12:2	Job12:2.t8	Paragraph Start					
+Job12:2	Job12:2.t9	word	with	H5973	Job12:2.7		
+Job12:2	Job12:2.t10	word	[whom]	H5973	None		
+Job12:2	Job12:2.t11	word	wisdom	H2451	Job12:2.10		
+Job12:2	Job12:2.t12	word	[itself]	H2451	None		
+Job12:2	Job12:2.t13	word	will	H4191	Job12:2.9		
+Job12:2	Job12:2.t14	word	die!	H4191	Job12:2.9		
+Job12:3	Job12:3.t1	Paragraph Start					
+Job12:3	Job12:3.t2	word	But	H1571	Job12:3.1		
+Job12:3	Job12:3.t3	word	I	H1571	Job12:3.1		
+Job12:3	Job12:3.t4	word	also	H1571	Job12:3.1		
+Job12:3	Job12:3.t5	word	have		None		
+Job12:3	Job12:3.t6	word	a	H3824	None		
+Job12:3	Job12:3.t7	word	mind;	H3824	Job12:3.5		
+Job12:3	Job12:3.t8	Paragraph Start					
+Job12:3	Job12:3.t9	word	I	H595	Job12:3.12		
+Job12:3	Job12:3.t10	word	am	H3808	Job12:3.9		
+Job12:3	Job12:3.t11	word	not	H3808	Job12:3.9		
+Job12:3	Job12:3.t12	word	inferior	H5307	Job12:3.11		
+Job12:3	Job12:3.t13	word	to		Job12:3.13		
+Job12:3	Job12:3.t14	word	you.		Job12:3.14		
+Job12:3	Job12:3.t15	Paragraph Start					
+Job12:3	Job12:3.t16	word	Who	H4310	Job12:3.18		
+Job12:3	Job12:3.t17	word	does	H369	Job12:3.20		
+Job12:3	Job12:3.t18	word	not	H369	Job12:3.20		
+Job12:3	Job12:3.t19	word	[know]	H369	None		
+Job12:3	Job12:3.t20	word	such	H3644	Job12:3.21		
+Job12:3	Job12:3.t21	word	things	H3644	Job12:3.21		
+Job12:3	Job12:3.t22	word	as	H428	Job12:3.23		
+Job12:3	Job12:3.t23	word	these?	H428	Job12:3.23		
+Job12:4	Job12:4.t1	Paragraph Start					
+Job12:4	Job12:4.t2	word	I	H1961	Job12:4.6		
+Job12:4	Job12:4.t3	word	am	H1961	Job12:4.6		
+Job12:4	Job12:4.t4	word	a	H7814	None		
+Job12:4	Job12:4.t5	word	laughingstock	H7814	Job12:4.1		
+Job12:4	Job12:4.t6	word	to	H7453	Job12:4.3		
+Job12:4	Job12:4.t7	word	my	H7453	Job12:4.3		
+Job12:4	Job12:4.t8	word	friends,	H7453	Job12:4.3		
+Job12:4	Job12:4.t9	Paragraph Start					
+Job12:4	Job12:4.t10	word	though	H7121	Job12:4.7		
+Job12:4	Job12:4.t11	word	I	H7121	Job12:4.7		
+Job12:4	Job12:4.t12	word	called	H7121	Job12:4.7		
+Job12:4	Job12:4.t13	word	on	H433	Job12:4.9		
+Job12:4	Job12:4.t14	word	God,	H433	Job12:4.9		
+Job12:4	Job12:4.t15	word	and	H6030	Job12:4.10		
+Job12:4	Job12:4.t16	word	He	H6030	Job12:4.11		
+Job12:4	Job12:4.t17	word	answered.	H6030	Job12:4.11		
+Job12:4	Job12:4.t18	Paragraph Start					
+Job12:4	Job12:4.t19	word	The	H6662	None		
+Job12:4	Job12:4.t20	word	righteous	H6662	Job12:4.14		
+Job12:4	Job12:4.t21	word	and	H8549	Job12:4.10		
+Job12:4	Job12:4.t22	word	upright	H8549	Job12:4.15		
+Job12:4	Job12:4.t23	word	man	H8549	Job12:4.15		
+Job12:4	Job12:4.t24	word	is	H7814	Job12:4.13		
+Job12:4	Job12:4.t25	word	a	H7814	None		
+Job12:4	Job12:4.t26	word	laughingstock.	H7814	Job12:4.13		
+Job12:5	Job12:5.t1	Paragraph Start					
+Job12:5	Job12:5.t2	word	The	H7600	None		
+Job12:5	Job12:5.t3	word	one	H7600	Job12:5.6		
+Job12:5	Job12:5.t4	word	at	H7600	Job12:5.1		
+Job12:5	Job12:5.t5	word	ease	H7600	Job12:5.6		
+Job12:5	Job12:5.t6	word	scorns	H937	Job12:5.3		
+Job12:5	Job12:5.t7	word	misfortune	H6365	Job12:5.2		
+Job12:5	Job12:5.t8	Paragraph Start					
+Job12:5	Job12:5.t9	word	as	H6248	Job12:5.5		
+Job12:5	Job12:5.t10	word	the	H6248	None		
+Job12:5	Job12:5.t11	word	fate	H6248	Job12:5.5		
+Job12:5	Job12:5.t12	word	of	H7272	Job12:5.5		
+Job12:5	Job12:5.t13	word	those	H7272	Job12:5.9		
+Job12:5	Job12:5.t14	word	whose	H7272	Job12:5.10		
+Job12:5	Job12:5.t15	word	feet	H7272	Job12:5.10		
+Job12:5	Job12:5.t16	word	are	H4571	Job12:5.9		
+Job12:5	Job12:5.t17	word	slipping.	H4571	Job12:5.9		
+Job12:6	Job12:6.t1	Paragraph Start					
+Job12:6	Job12:6.t2	word	The	H168	None		
+Job12:6	Job12:6.t3	word	tents	H168	Job12:6.2		
+Job12:6	Job12:6.t4	word	of	H7703	Job12:6.4		
+Job12:6	Job12:6.t5	word	robbers	H7703	Job12:6.5		
+Job12:6	Job12:6.t6	word	are	H7951	Job12:6.1		
+Job12:6	Job12:6.t7	word	safe,	H7951	Job12:6.1		
+Job12:6	Job12:6.t8	Paragraph Start					
+Job12:6	Job12:6.t9	word	and	H7264	Job12:6.6		
+Job12:6	Job12:6.t10	word	those	H7264	Job12:6.12		
+Job12:6	Job12:6.t11	word	who	H7264	Job12:6.9		
+Job12:6	Job12:6.t12	word	provoke	H7264	Job12:6.9		
+Job12:6	Job12:6.t13	word	God	H410	Job12:6.10		
+Job12:6	Job12:6.t14	word	are	H987	Job12:6.1		
+Job12:6	Job12:6.t15	word	secure—	H987	Job12:6.7		
+Job12:6	Job12:6.t16	Paragraph Start					
+Job12:6	Job12:6.t17	word	those	H935	Job12:6.12		
+Job12:6	Job12:6.t18	word	who	H935	Job12:6.13		
+Job12:6	Job12:6.t19	word	carry	H935	Job12:6.13		
+Job12:6	Job12:6.t20	word	their	H433	Job12:6.14		
+Job12:6	Job12:6.t21	word	god	H433	Job12:6.14		
+Job12:6	Job12:6.t22	word	in	H3027	Job12:6.15		
+Job12:6	Job12:6.t23	word	their	H3027	Job12:6.16		
+Job12:6	Job12:6.t24	word	hands.	H3027	Job12:6.16		
+Job12:6	Job12:6.t25	Footnotes	Or <i>though God keeps them in His power</i>				
+Job12:7	Job12:7.t1	Paragraph Start					
+Job12:7	Job12:7.t2	word	But	H199	Job12:7.2		
+Job12:7	Job12:7.t3	word	ask	H7592	Job12:7.3		
+Job12:7	Job12:7.t4	word	the	H929			Job12:7.12
+Job12:7	Job12:7.t5	word	animals,	H929	Job12:7.6		
+Job12:7	Job12:7.t6	word	and	H3384	Job12:7.7		
+Job12:7	Job12:7.t7	word	they	H3384	Job12:7.8		
+Job12:7	Job12:7.t8	word	will	H3384	Job12:7.8		
+Job12:7	Job12:7.t9	word	instruct	H3384	Job12:7.8		
+Job12:7	Job12:7.t10	word	you;	H3384	Job12:7.9		
+Job12:7	Job12:7.t11	Paragraph Start					
+Job12:7	Job12:7.t12	word	ask	H5775	Job12:7.11		
+Job12:7	Job12:7.t13	word	the	H5775			Job12:7.12
+Job12:7	Job12:7.t14	word	birds	H5775	Job12:7.11		
+Job12:7	Job12:7.t15	word	of	H8064	Job12:7.13		
+Job12:7	Job12:7.t16	word	the	H8064	Job12:7.12		
+Job12:7	Job12:7.t17	word	air,	H8064	Job12:7.13		
+Job12:7	Job12:7.t18	word	and	H5046	Job12:7.14		
+Job12:7	Job12:7.t19	word	they	H5046	Job12:7.15		
+Job12:7	Job12:7.t20	word	will	H5046	Job12:7.15		
+Job12:7	Job12:7.t21	word	tell	H5046	Job12:7.15		
+Job12:7	Job12:7.t22	word	you.		Job12:7.18		
+Job12:8	Job12:8.t1	Paragraph Start					
+Job12:8	Job12:8.t2	word	Or	H176	Job12:8.1		
+Job12:8	Job12:8.t3	word	speak	H7878	Job12:8.2		
+Job12:8	Job12:8.t4	word	to	H776	Job12:8.3		
+Job12:8	Job12:8.t5	word	the	H776			Job12:8.13
+Job12:8	Job12:8.t6	word	earth,	H776	Job12:8.4		
+Job12:8	Job12:8.t7	word	and	H3384	Job12:8.5		
+Job12:8	Job12:8.t8	word	it	H3384	Job12:8.6		
+Job12:8	Job12:8.t9	word	will	H3384	Job12:8.6		
+Job12:8	Job12:8.t10	word	teach	H3384	Job12:8.6		
+Job12:8	Job12:8.t11	word	you;	H3384	Job12:8.7		
+Job12:8	Job12:8.t12	Paragraph Start					
+Job12:8	Job12:8.t13	word	let	H1709	Job12:8.12		
+Job12:8	Job12:8.t14	word	the	H1709			Job12:8.13
+Job12:8	Job12:8.t15	word	fish	H1709	Job12:8.12		
+Job12:8	Job12:8.t16	word	of	H3220	Job12:8.14		
+Job12:8	Job12:8.t17	word	the	H3220	Job12:8.13		
+Job12:8	Job12:8.t18	word	sea	H3220	Job12:8.14		
+Job12:8	Job12:8.t19	word	inform	H5608	Job12:8.9		
+Job12:8	Job12:8.t20	word	you.		Job12:8.11		
+Job12:9	Job12:9.t1	Paragraph Start					
+Job12:9	Job12:9.t2	word	Which	H4310	Job12:9.1		
+Job12:9	Job12:9.t3	word	of	H3605	Job12:9.5		
+Job12:9	Job12:9.t4	word	all	H3605	Job12:9.6		
+Job12:9	Job12:9.t5	word	these	H428	Job12:9.8		
+Job12:9	Job12:9.t6	word	does	H3808	Job12:9.2		
+Job12:9	Job12:9.t7	word	not	H3808	Job12:9.2		
+Job12:9	Job12:9.t8	word	know	H3045	Job12:9.4		
+Job12:9	Job12:9.t9	Paragraph Start					
+Job12:9	Job12:9.t10	word	that	H3588	Job12:9.9		
+Job12:9	Job12:9.t11	word	the	H3027	None		
+Job12:9	Job12:9.t12	word	hand	H3027	Job12:9.10		
+Job12:9	Job12:9.t13	word	of	H3068	Job12:9.12		
+Job12:9	Job12:9.t14	word	the	H3068	None		
+Job12:9	Job12:9.t15	word	LORD	H3068	Job12:9.12		
+Job12:9	Job12:9.t16	word	has	H6213	Job12:9.13		
+Job12:9	Job12:9.t17	word	done	H6213	Job12:9.13		
+Job12:9	Job12:9.t18	word	this?	H2063	Job12:9.14		
+Job12:10	Job12:10.t1	Paragraph Start					
+Job12:10	Job12:10.t2	word	The	H5315	None		
+Job12:10	Job12:10.t3	word	life	H5315	Job12:10.5		
+Job12:10	Job12:10.t4	word	of	H3605	Job12:10.6		
+Job12:10	Job12:10.t5	word	every	H3605	Job12:10.6		
+Job12:10	Job12:10.t6	word	living	H2416	Job12:10.8		
+Job12:10	Job12:10.t7	word	thing	H2416	Job12:10.8		
+Job12:10	Job12:10.t8	word	is	H3027	Job12:10.3		
+Job12:10	Job12:10.t9	word	in	H3027	Job12:10.3		
+Job12:10	Job12:10.t10	word	His	H3027	Job12:10.4		
+Job12:10	Job12:10.t11	word	hand,	H3027	Job12:10.3		
+Job12:10	Job12:10.t12	Paragraph Start					
+Job12:10	Job12:10.t13	word	as	H7307	Job12:10.10		
+Job12:10	Job12:10.t14	word	well	H7307	Job12:10.10		
+Job12:10	Job12:10.t15	word	as	H7307	Job12:10.10		
+Job12:10	Job12:10.t16	word	the	H7307	None		
+Job12:10	Job12:10.t17	word	breath	H7307	Job12:10.10		
+Job12:10	Job12:10.t18	word	of	H3605	Job12:10.11		
+Job12:10	Job12:10.t19	word	all	H3605	Job12:10.11		
+Job12:10	Job12:10.t20	word	mankind.	H1320	Job12:10.13		
+Job12:11	Job12:11.t1	Paragraph Start					
+Job12:11	Job12:11.t2	word	Does	H3808	Job12:11.2		
+Job12:11	Job12:11.t3	word	not	H3808	Job12:11.2		
+Job12:11	Job12:11.t4	word	the	H241	None		
+Job12:11	Job12:11.t5	word	ear	H241	Job12:11.4		
+Job12:11	Job12:11.t6	word	test	H974	Job12:11.6		
+Job12:11	Job12:11.t7	word	words	H4405	Job12:11.5		
+Job12:11	Job12:11.t8	Paragraph Start					
+Job12:11	Job12:11.t9	word	as	H2441	Job12:11.8		
+Job12:11	Job12:11.t10	word	the	H2441	None		
+Job12:11	Job12:11.t11	word	tongue	H2441	Job12:11.8		
+Job12:11	Job12:11.t12	word	tastes	H2938	Job12:11.10		
+Job12:11	Job12:11.t13	word	its		Job12:11.13		
+Job12:11	Job12:11.t14	word	food?	H400	Job12:11.9		
+Job12:12	Job12:12.t1	Paragraph Start					
+Job12:12	Job12:12.t2	word	Wisdom	H2451	Job12:12.3		
+Job12:12	Job12:12.t3	word	is	H3453	Job12:12.2		
+Job12:12	Job12:12.t4	word	found	H3453	Job12:12.2		
+Job12:12	Job12:12.t5	word	with	H3453	Job12:12.2		
+Job12:12	Job12:12.t6	word	the	H3453	None		
+Job12:12	Job12:12.t7	word	elderly,	H3453	Job12:12.2		
+Job12:12	Job12:12.t8	Paragraph Start					
+Job12:12	Job12:12.t9	word	and	H8394	Job12:12.4		
+Job12:12	Job12:12.t10	word	understanding	H8394	Job12:12.7		
+Job12:12	Job12:12.t11	word	comes	H753	Job12:12.5		
+Job12:12	Job12:12.t12	word	with	H753	Job12:12.5		
+Job12:12	Job12:12.t13	word	long	H753	Job12:12.5		
+Job12:12	Job12:12.t14	word	life.	H3117	Job12:12.6		
+Job12:13	Job12:13.t1	Paragraph Start					
+Job12:13	Job12:13.t2	word	Wisdom	H2451	Job12:13.3		
+Job12:13	Job12:13.t3	word	and	H1369	Job12:13.4		
+Job12:13	Job12:13.t4	word	strength	H1369	Job12:13.5		
+Job12:13	Job12:13.t5	word	belong	H5973	Job12:13.1		
+Job12:13	Job12:13.t6	word	to	H5973	Job12:13.1		
+Job12:13	Job12:13.t7	word	God;	H5973	Job12:13.1		
+Job12:13	Job12:13.t8	Paragraph Start					
+Job12:13	Job12:13.t9	word	counsel	H6098	Job12:13.8		
+Job12:13	Job12:13.t10	word	and	H8394	Job12:13.9		
+Job12:13	Job12:13.t11	word	understanding	H8394	Job12:13.10		
+Job12:13	Job12:13.t12	word	are	H8394	Job12:13.10		
+Job12:13	Job12:13.t13	word	His.	H8394	Job12:13.10		
+Job12:14	Job12:14.t1	Paragraph Start					
+Job12:14	Job12:14.t2	word	What	H2005	Job12:14.1		
+Job12:14	Job12:14.t3	word	He	H2040	Job12:14.2		
+Job12:14	Job12:14.t4	word	tears	H2040	Job12:14.2		
+Job12:14	Job12:14.t5	word	down	H2040	Job12:14.2		
+Job12:14	Job12:14.t6	word	cannot	H3808	Job12:14.4		
+Job12:14	Job12:14.t7	word	be	H1129	Job12:14.5		
+Job12:14	Job12:14.t8	word	rebuilt;	H1129	Job12:14.5		
+Job12:14	Job12:14.t9	Paragraph Start					
+Job12:14	Job12:14.t10	word	the	H376	None		
+Job12:14	Job12:14.t11	word	man	H376	Job12:14.9		
+Job12:14	Job12:14.t12	word	He	H5462	Job12:14.6		
+Job12:14	Job12:14.t13	word	imprisons	H5462	Job12:14.6		
+Job12:14	Job12:14.t14	word	cannot	H3808	Job12:14.11		
+Job12:14	Job12:14.t15	word	be	H6605	Job12:14.12		
+Job12:14	Job12:14.t16	word	released.	H6605	Job12:14.12		
+Job12:15	Job12:15.t1	Paragraph Start					
+Job12:15	Job12:15.t2	word	If	H2005	Job12:15.1		
+Job12:15	Job12:15.t3	word	He	H6113	Job12:15.2		
+Job12:15	Job12:15.t4	word	holds	H6113	Job12:15.2		
+Job12:15	Job12:15.t5	word	back	H6113	Job12:15.2		
+Job12:15	Job12:15.t6	word	the	H4325	None		
+Job12:15	Job12:15.t7	word	waters,	H4325	Job12:15.4		
+Job12:15	Job12:15.t8	word	they	H3001	Job12:15.6		
+Job12:15	Job12:15.t9	word	dry	H3001	Job12:15.6		
+Job12:15	Job12:15.t10	word	up,	H3001	Job12:15.6		
+Job12:15	Job12:15.t11	Paragraph Start					
+Job12:15	Job12:15.t12	word	and	H7971	Job12:15.7		
+Job12:15	Job12:15.t13	word	if	H7971	Job12:15.8		
+Job12:15	Job12:15.t14	word	He	H7971	Job12:15.8		
+Job12:15	Job12:15.t15	word	releases	H7971	Job12:15.8		
+Job12:15	Job12:15.t16	word	them,	H7971	Job12:15.9		
+Job12:15	Job12:15.t17	word	they	H2015	Job12:15.11		
+Job12:15	Job12:15.t18	word	overwhelm	H2015	Job12:15.11		
+Job12:15	Job12:15.t19	word	the	H776	None		
+Job12:15	Job12:15.t20	word	land.	H776	Job12:15.12		
+Job12:16	Job12:16.t1	Paragraph Start					
+Job12:16	Job12:16.t2	word	True	H8454	Job12:16.5		
+Job12:16	Job12:16.t3	word	wisdom	H8454	Job12:16.5		
+Job12:16	Job12:16.t4	word	and	H5797	Job12:16.3		
+Job12:16	Job12:16.t5	word	power	H5797	Job12:16.3		
+Job12:16	Job12:16.t6	word	belong	H5973	Job12:16.1		
+Job12:16	Job12:16.t7	word	to	H5973	Job12:16.1		
+Job12:16	Job12:16.t8	word	Him.	H5973	Job12:16.1		
+Job12:16	Job12:16.t9	Paragraph Start					
+Job12:16	Job12:16.t10	word	The	H7683	None		
+Job12:16	Job12:16.t11	word	deceived	H7683	Job12:16.8		
+Job12:16	Job12:16.t12	word	and	H7686	Job12:16.4		
+Job12:16	Job12:16.t13	word	the	H7686	None		
+Job12:16	Job12:16.t14	word	deceiver	H7686	Job12:16.10		
+Job12:16	Job12:16.t15	word	[are	H7686	None		
+Job12:16	Job12:16.t16	word	His].	H7686	None		
+Job12:17	Job12:17.t1	Paragraph Start					
+Job12:17	Job12:17.t2	word	He	H3289	Job12:17.1		
+Job12:17	Job12:17.t3	word	leads	H3289	Job12:17.2		
+Job12:17	Job12:17.t4	word	counselors	H3289	Job12:17.2		
+Job12:17	Job12:17.t5	word	away	H1980	Job12:17.1		
+Job12:17	Job12:17.t6	word	barefoot	H7758	Job12:17.3		
+Job12:17	Job12:17.t7	Paragraph Start					
+Job12:17	Job12:17.t8	word	and	H1984	Job12:17.4		
+Job12:17	Job12:17.t9	word	makes	H1984	Job12:17.6		
+Job12:17	Job12:17.t10	word	fools	H1984	Job12:17.6		
+Job12:17	Job12:17.t11	word	of	H8199	Job12:17.5		
+Job12:17	Job12:17.t12	word	judges.	H8199	Job12:17.5		
+Job12:18	Job12:18.t1	Paragraph Start					
+Job12:18	Job12:18.t2	word	He	H6605	Job12:18.3		
+Job12:18	Job12:18.t3	word	loosens	H6605	Job12:18.3		
+Job12:18	Job12:18.t4	word	the	H4148	None		
+Job12:18	Job12:18.t5	word	bonds	H4148	Job12:18.1		
+Job12:18	Job12:18.t6	word	placed	H4428	Job12:18.2		
+Job12:18	Job12:18.t7	word	by	H4428	Job12:18.2		
+Job12:18	Job12:18.t8	word	kings	H4428	Job12:18.2		
+Job12:18	Job12:18.t9	Paragraph Start					
+Job12:18	Job12:18.t10	word	and	H631	Job12:18.4		
+Job12:18	Job12:18.t11	word	fastens	H631	Job12:18.5		
+Job12:18	Job12:18.t12	word	a	H232	None		
+Job12:18	Job12:18.t13	word	belt	H232	Job12:18.6		
+Job12:18	Job12:18.t14	word	around	H4975	Job12:18.8		
+Job12:18	Job12:18.t15	word	their	H4975	Job12:18.8		
+Job12:18	Job12:18.t16	word	waists.	H4975	Job12:18.8		
+Job12:19	Job12:19.t1	Paragraph Start					
+Job12:19	Job12:19.t2	word	He	H3548	Job12:19.1		
+Job12:19	Job12:19.t3	word	leads	H3548	Job12:19.2		
+Job12:19	Job12:19.t4	word	priests	H3548	Job12:19.2		
+Job12:19	Job12:19.t5	word	away	H1980	Job12:19.1		
+Job12:19	Job12:19.t6	word	barefoot	H7758	Job12:19.3		
+Job12:19	Job12:19.t7	Paragraph Start					
+Job12:19	Job12:19.t8	word	and	H5557	Job12:19.4		
+Job12:19	Job12:19.t9	word	overthrows	H5557	Job12:19.6		
+Job12:19	Job12:19.t10	word	the	H386	None		
+Job12:19	Job12:19.t11	word	established.	H386	Job12:19.5		
+Job12:20	Job12:20.t1	Paragraph Start					
+Job12:20	Job12:20.t2	word	He	H5493	Job12:20.1		
+Job12:20	Job12:20.t3	word	deprives	H5493	Job12:20.1		
+Job12:20	Job12:20.t4	word	the	H539	None		
+Job12:20	Job12:20.t5	word	trusted	H539	Job12:20.4		
+Job12:20	Job12:20.t6	word	of	H8193	Job12:20.2		
+Job12:20	Job12:20.t7	word	speech	H8193	Job12:20.2		
+Job12:20	Job12:20.t8	Paragraph Start					
+Job12:20	Job12:20.t9	word	and	H3947	Job12:20.8		
+Job12:20	Job12:20.t10	word	takes	H3947	Job12:20.8		
+Job12:20	Job12:20.t11	word	away	H3947	Job12:20.8		
+Job12:20	Job12:20.t12	word	the	H2940	None		
+Job12:20	Job12:20.t13	word	discernment	H2940	Job12:20.6		
+Job12:20	Job12:20.t14	word	of	H2205	Job12:20.7		
+Job12:20	Job12:20.t15	word	elders.	H2205	Job12:20.7		
+Job12:21	Job12:21.t1	Paragraph Start					
+Job12:21	Job12:21.t2	word	He	H8210	Job12:21.1		
+Job12:21	Job12:21.t3	word	pours	H8210	Job12:21.1		
+Job12:21	Job12:21.t4	word	out	H8210	Job12:21.1		
+Job12:21	Job12:21.t5	word	contempt	H937	Job12:21.2		
+Job12:21	Job12:21.t6	word	on	H5921	Job12:21.3		
+Job12:21	Job12:21.t7	word	nobles	H5081	Job12:21.5		
+Job12:21	Job12:21.t8	Paragraph Start					
+Job12:21	Job12:21.t9	word	and	H4206	Job12:21.6		
+Job12:21	Job12:21.t10	word	disarms	H4206	Job12:21.7		
+Job12:21	Job12:21.t11	word	the	H650	None		
+Job12:21	Job12:21.t12	word	mighty.	H650	Job12:21.8		
+Job12:22	Job12:22.t1	Paragraph Start					
+Job12:22	Job12:22.t2	word	He	H1540	Job12:22.1		
+Job12:22	Job12:22.t3	word	reveals	H1540	Job12:22.1		
+Job12:22	Job12:22.t4	word	the	H6013	None		
+Job12:22	Job12:22.t5	word	deep	H6013	Job12:22.2		
+Job12:22	Job12:22.t6	word	things	H6013	Job12:22.2		
+Job12:22	Job12:22.t7	word	of	H4480	Job12:22.3		
+Job12:22	Job12:22.t8	word	darkness	H2822	Job12:22.5		
+Job12:22	Job12:22.t9	Paragraph Start					
+Job12:22	Job12:22.t10	word	and	H3318	Job12:22.6		
+Job12:22	Job12:22.t11	word	brings	H3318	Job12:22.7		
+Job12:22	Job12:22.t12	word	deep	H6757	Job12:22.10		
+Job12:22	Job12:22.t13	word	shadows	H6757	Job12:22.10		
+Job12:22	Job12:22.t14	word	into	H216	Job12:22.8		
+Job12:22	Job12:22.t15	word	light.	H216	Job12:22.9		
+Job12:23	Job12:23.t1	Paragraph Start					
+Job12:23	Job12:23.t2	word	He	H1471	Job12:23.1		
+Job12:23	Job12:23.t3	word	makes	H1471	Job12:23.3		
+Job12:23	Job12:23.t4	word	nations	H1471	Job12:23.3		
+Job12:23	Job12:23.t5	word	great	H7679	Job12:23.1		
+Job12:23	Job12:23.t6	word	and	H6	Job12:23.4		
+Job12:23	Job12:23.t7	word	destroys	H6	Job12:23.5		
+Job12:23	Job12:23.t8	word	them;	H6	Job12:23.5		
+Job12:23	Job12:23.t9	Paragraph Start					
+Job12:23	Job12:23.t10	word	He	H7849	Job12:23.5		
+Job12:23	Job12:23.t11	word	enlarges	H7849	Job12:23.7		
+Job12:23	Job12:23.t12	word	nations,	H1471	Job12:23.3		
+Job12:23	Job12:23.t13	word	then	H5148	Job12:23.11		
+Job12:23	Job12:23.t14	word	disperses	H5148	Job12:23.11		
+Job12:23	Job12:23.t15	word	them.	H5148	Job12:23.11		
+Job12:24	Job12:24.t1	Paragraph Start					
+Job12:24	Job12:24.t2	word	He	H5493	Job12:24.1		
+Job12:24	Job12:24.t3	word	deprives	H5493	Job12:24.1		
+Job12:24	Job12:24.t4	word	the	H776	Job12:24.6		
+Job12:24	Job12:24.t5	word	earth’s	H776	Job12:24.7		
+Job12:24	Job12:24.t6	word	leaders	H7218	Job12:24.3		
+Job12:24	Job12:24.t7	word	of	H3820	Job12:24.2		
+Job12:24	Job12:24.t8	word	reason	H3820	Job12:24.2		
+Job12:24	Job12:24.t9	Paragraph Start					
+Job12:24	Job12:24.t10	word	and	H8582	Job12:24.8		
+Job12:24	Job12:24.t11	word	makes	H8582	Job12:24.9		
+Job12:24	Job12:24.t12	word	them	H8582	Job12:24.10		
+Job12:24	Job12:24.t13	word	wander	H8582	Job12:24.9		
+Job12:24	Job12:24.t14	word	in	H3808	Job12:24.13		
+Job12:24	Job12:24.t15	word	a	H3808			Job12:24.6
+Job12:24	Job12:24.t16	word	trackless	H3808	Job12:24.13		
+Job12:24	Job12:24.t17	word	wasteland.	H8414	Job12:24.12		
+Job12:25	Job12:25.t1	Paragraph Start					
+Job12:25	Job12:25.t2	word	They	H4959	Job12:25.1		
+Job12:25	Job12:25.t3	word	grope	H4959	Job12:25.1		
+Job12:25	Job12:25.t4	word	in	H2822	Job12:25.3		
+Job12:25	Job12:25.t5	word	the	H2822	None		
+Job12:25	Job12:25.t6	word	darkness	H2822	Job12:25.3		
+Job12:25	Job12:25.t7	word	without	H3808	Job12:25.5		
+Job12:25	Job12:25.t8	word	light;	H216	Job12:25.7		
+Job12:25	Job12:25.t9	Paragraph Start					
+Job12:25	Job12:25.t10	word	He	H8582	Job12:25.9		
+Job12:25	Job12:25.t11	word	makes	H8582	Job12:25.9		
+Job12:25	Job12:25.t12	word	them	H8582	Job12:25.10		
+Job12:25	Job12:25.t13	word	stagger	H8582	Job12:25.9		
+Job12:25	Job12:25.t14	word	like	H7910	Job12:25.11		
+Job12:25	Job12:25.t15	word	drunkards.	H7910	Job12:25.12		
+Job12:25	Job12:25.t16	End Text	[’’]				

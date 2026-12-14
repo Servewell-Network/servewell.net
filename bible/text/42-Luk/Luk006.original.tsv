@@ -1,0 +1,976 @@
+verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	punctuation	language	source	root_gloss	root_translit	root_script	substitution	sense	meaning_variants
+Luk6:1	1	Luk6:1.01		Ἐγένετο	Egeneto	IT CAME TO PASS	G1096	1	V-2ADI-3S		Greek	Virtually all manuscripts						
+Luk6:1	1	Luk6:1.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk6:1	1	Luk6:1.03		ἐν	en	ON	G1722	3	PREP		Greek	Virtually all manuscripts						
+Luk6:1	1	Luk6:1.04		σαββάτῳ	sabbatō	A SABBATH	G4521	4	N-DSN		Greek	Virtually all manuscripts						
+Luk6:1	1	Luk6:1.05		δευτεροπρώτῳ	deuteroprōtō	SECOND [AFTER THE] FIRST	G1207	5	A-DSN		Greek	Common manuscripts, not early or outlier						
+Luk6:1	1	Luk6:1.06		διαπορεύεσθαι	diaporeuesthai	[IS] PASSING ALONG	G1279	6	V-PNN		Greek	Virtually all manuscripts						
+Luk6:1	1	Luk6:1.07		αὐτὸν	auton	HE	G0846	7	P-ASM		Greek	Virtually all manuscripts						
+Luk6:1	1	Luk6:1.08		διὰ	dia	THROUGH	G1223	8	PREP		Greek	Virtually all manuscripts						
+Luk6:1	1	Luk6:1.09		τῶν	tōn	<THE>	G3588	9	T-GPN		Greek	Common manuscripts, not early or outlier						
+Luk6:1	1	Luk6:1.10		σπορίμων,	sporimōn	GRAINFIELDS,	G4702	10	A-GPN		Greek	Virtually all manuscripts						
+Luk6:1	1	Luk6:1.11		καὶ	kai	AND	G2532	11	CONJ		Greek	Virtually all manuscripts						
+Luk6:1	1	Luk6:1.12		ἔτιλλον	etillon	WERE PLUCKING	G5089	12	V-IAI-3P		Greek	Virtually all manuscripts						
+Luk6:1	1	Luk6:1.13		οἱ	hoi	THE	G3588	13	T-NPM		Greek	Virtually all manuscripts						
+Luk6:1	1	Luk6:1.14		μαθηταὶ	mathētai	DISCIPLES	G3101	14	N-NPM		Greek	Virtually all manuscripts						
+Luk6:1	1	Luk6:1.15		αὐτοῦ	autou	OF HIM	G0846	15	P-GSM		Greek	Virtually all manuscripts						
+Luk6:1	1	Luk6:1.16		καὶ	kai	AND	G2532	16	CONJ		Greek	Virtually all manuscripts						
+Luk6:1	1	Luk6:1.17		ἤσθιον	ēsthion	WERE EATING	G2068	17	V-IAI-3P		Greek	Virtually all manuscripts						
+Luk6:1	1	Luk6:1.18		τοὺς	tous	THE	G3588	18	T-APM		Greek	Virtually all manuscripts						
+Luk6:1	1	Luk6:1.19		στάχυας	stachuas	HEADS OF GRAIN	G4719	19	N-APM		Greek	Virtually all manuscripts						
+Luk6:1	1	Luk6:1.20		ψώχοντες	psōchontes	RUBBING [THEM]	G5597	20	V-PAP-NPM		Greek	Virtually all manuscripts						
+Luk6:1	1	Luk6:1.21		ταῖς	tais	IN THE	G3588	21	T-DPF		Greek	Virtually all manuscripts						
+Luk6:1	1	Luk6:1.22		χερσίν.	chersin	HANDS.	G5495	22	N-DPF		Greek	Virtually all manuscripts						
+Luk6:2	2	Luk6:2.01		τινὲς	tines	SOME	G5100	1	X-NPM		Greek	Virtually all manuscripts						
+Luk6:2	2	Luk6:2.02		δὲ	de	HOWEVER	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk6:2	2	Luk6:2.03		τῶν	tōn	OF THE	G3588	3	T-GPM		Greek	Virtually all manuscripts						
+Luk6:2	2	Luk6:2.04		Φαρισαίων	Pharisaiōn	PHARISEES	G5330	4	N-GPM-T		Greek	Virtually all manuscripts						
+Luk6:2	2	Luk6:2.05		εἶπαν	eipan	SAID	G2036	5	V-2AAI-3P		Greek	Virtually all manuscripts						
+Luk6:2	2	Luk6:2.06		αὐτοῖς·	autois	TO THEM:	G0846	6	P-DPM		Greek	Common manuscripts, not early or outlier						
+Luk6:2	2	Luk6:2.07		τί	ti	WHY	G5101	7	I-ASN		Greek	Virtually all manuscripts						
+Luk6:2	2	Luk6:2.08		ποιεῖτε	poieite	DO YOU	G4160G	8	V-PAI-2P		Greek	Virtually all manuscripts						
+Luk6:2	2	Luk6:2.09		ὃ	ho	THAT WHICH	G3739	9	R-NSN		Greek	Virtually all manuscripts						
+Luk6:2	2	Luk6:2.10		οὐκ	ouk	NOT	G3756	10	PRT-N		Greek	Virtually all manuscripts						
+Luk6:2	2	Luk6:2.11		ἔξεστιν	exestin	IT IS LAWFUL	G1832	11	V-PAI-3S		Greek	Virtually all manuscripts						
+Luk6:2	2	Luk6:2.12		ποιεῖν	poiein	TO DO	G4160G	12	V-PAN		Greek	Common manuscripts, not early or outlier						
+Luk6:2	2	Luk6:2.13		ἐν	en	IN	G1722	13	PREP		Greek	Common manuscripts, not early or outlier						
+Luk6:2	2	Luk6:2.14		τοῖς	tois	[ON] THE	G3588	14	T-DPN		Greek	Virtually all manuscripts						
+Luk6:2	2	Luk6:2.15		σάββασιν;	sabbasin	SABBATHS?	G4521	15	N-DPN		Greek	Virtually all manuscripts						
+Luk6:3	3	Luk6:3.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Luk6:3	3	Luk6:3.02		ἀποκριθεὶς	apokritheis	ANSWERING	G0611	2	V-AOP-NSM		Greek	Virtually all manuscripts						
+Luk6:3	3	Luk6:3.03		πρὸς	pros	TO	G4314	3	PREP		Greek	Virtually all manuscripts						
+Luk6:3	3	Luk6:3.04		αὐτοὺς	autous	THEM	G0846	4	P-APM		Greek	Virtually all manuscripts						
+Luk6:3	3	Luk6:3.05		εἶπεν	eipen	SAID	G2036	5	V-2AAI-3S		Greek	Virtually all manuscripts						
+Luk6:3	3	Luk6:3.06		ὁ	ho	<THE>	G3588	6	T-NSM		Greek	Virtually all manuscripts						
+Luk6:3	3	Luk6:3.07		Ἰησοῦς·	Iēsous	JESUS;	G2424G	7	N-NSM-P		Greek	Virtually all manuscripts						
+Luk6:3	3	Luk6:3.08		οὐδὲ	oude	SURELY	G3761	8	CONJ-N		Greek	Virtually all manuscripts						
+Luk6:3	3	Luk6:3.09		τοῦτο	touto	THIS	G3778	9	D-ASN		Greek	Virtually all manuscripts						
+Luk6:3	3	Luk6:3.10		ἀνέγνωτε	anegnōte	HAVE YOU READ	G0314	10	V-2AAI-2P		Greek	Virtually all manuscripts						
+Luk6:3	3	Luk6:3.11		ὃ	ho	WHAT	G3739	11	R-ASN		Greek	Virtually all manuscripts						
+Luk6:3	3	Luk6:3.12		ἐποίησεν	epoiēsen	DID	G4160G	12	V-AAI-3S		Greek	Virtually all manuscripts						
+Luk6:3	3	Luk6:3.13		Δαυίδ,	Dauid	DAVID,	G1138	13	N-NSM-P		Greek	Virtually all manuscripts						
+Luk6:3	3	Luk6:3.14		ὅτε	hote	WHEN	G3753	14	CONJ		Greek	Early manuscripts, not common or outlier						
+Luk6:3	3	Luk6:3.15		ἐπείνασεν	epeinasen	WAS HUNGRY	G3983	15	V-AAI-3S		Greek	Virtually all manuscripts						
+Luk6:3	3	Luk6:3.16		αὐτὸς	autos	HE HIMSELF	G0846	16	P-NSM		Greek	Virtually all manuscripts						
+Luk6:3	3	Luk6:3.17		καὶ	kai	AND	G2532	17	CONJ		Greek	Virtually all manuscripts						
+Luk6:3	3	Luk6:3.18		οἱ	hoi	THOSE WHO	G3588	18	T-NPM		Greek	Virtually all manuscripts						
+Luk6:3	3	Luk6:3.19		μετ᾽	met᾽	WITH	G3326	19	PREP		Greek	Virtually all manuscripts						
+Luk6:3	3	Luk6:3.20		αὐτοῦ	autou	HIM	G0846	20	P-GSM		Greek	Virtually all manuscripts						
+Luk6:3	3	Luk6:3.21		ὄντες;	ontes	BEING?	G1510	21	V-PAP-NPM		Greek	Virtually all manuscripts						
+Luk6:4	4	Luk6:4.01		ὡς	hōs	HOW	G5613	1	PRT		Greek	Virtually all manuscripts						
+Luk6:4	4	Luk6:4.02		εἰσῆλθεν	eisēlthen	HE ENTERED	G1525	2	V-2AAI-3S		Greek	Virtually all manuscripts						
+Luk6:4	4	Luk6:4.03		εἰς	eis	INTO	G1519	3	PREP		Greek	Virtually all manuscripts						
+Luk6:4	4	Luk6:4.04		τὸν	ton	THE	G3588	4	T-ASM		Greek	Virtually all manuscripts						
+Luk6:4	4	Luk6:4.05		οἶκον	oikon	HOUSE	G3624G	5	N-ASM		Greek	Virtually all manuscripts						
+Luk6:4	4	Luk6:4.06		τοῦ	tou	<THE>	G3588	6	T-GSM		Greek	Virtually all manuscripts						
+Luk6:4	4	Luk6:4.07		θεοῦ,	theou	OF GOD,	G2316	7	N-GSM-T		Greek	Virtually all manuscripts						
+Luk6:4	4	Luk6:4.08		καὶ	kai	AND	G2532	8	CONJ		Greek	Virtually all manuscripts						
+Luk6:4	4	Luk6:4.09		τοὺς	tous	THE	G3588	9	T-APM		Greek	Virtually all manuscripts						
+Luk6:4	4	Luk6:4.10		ἄρτους	artous	LOAVES	G0740	10	N-APM		Greek	Virtually all manuscripts						
+Luk6:4	4	Luk6:4.11		τῆς	tēs	OF THE	G3588	11	T-GSF		Greek	Virtually all manuscripts						
+Luk6:4	4	Luk6:4.12		προθέσεως	protheseōs	PRESENTATION	G4286	12	N-GSF		Greek	Virtually all manuscripts						
+Luk6:4	4	Luk6:4.13		λαβὼν	labōn	HAVING TAKEN	G2983	13	V-2AAP-NSM		Greek	Early manuscripts, not common or outlier						
+Luk6:4	4	Luk6:4.14		καὶ	kai	AND	G2532	14	CONJ		Greek	Common manuscripts, not early or outlier						
+Luk6:4	4	Luk6:4.15		ἔφαγεν	ephagen	ATE	G5315	15	V-AAI-3S		Greek	Virtually all manuscripts						
+Luk6:4	4	Luk6:4.16		καὶ	kai	AND	G2532	16	CONJ		Greek	Virtually all manuscripts						
+Luk6:4	4	Luk6:4.17		ἔδωκεν	edōken	GAVE	G1325	17	V-AAI-3S		Greek	Virtually all manuscripts						
+Luk6:4	4	Luk6:4.18		καὶ	kai	AND	G2532	18	CONJ		Greek	Common manuscripts, not early or outlier						
+Luk6:4	4	Luk6:4.19		τοῖς	tois	TO THOSE	G3588	19	T-DPM		Greek	Virtually all manuscripts						
+Luk6:4	4	Luk6:4.20		μετ᾽	met᾽	WITH	G3326	20	PREP		Greek	Virtually all manuscripts						
+Luk6:4	4	Luk6:4.21		αὐτοῦ	autou	HIM	G0846	21	P-GSM		Greek	Virtually all manuscripts						
+Luk6:4	4	Luk6:4.22		οὓς	hous	WHICH	G3739	22	R-APM		Greek	Virtually all manuscripts						
+Luk6:4	4	Luk6:4.23		οὐκ	ouk	NOT	G3756	23	PRT-N		Greek	Virtually all manuscripts						
+Luk6:4	4	Luk6:4.24		ἔξεστιν	exestin	IT IS LAWFUL	G1832	24	V-PAI-3S		Greek	Virtually all manuscripts						
+Luk6:4	4	Luk6:4.25		φαγεῖν	phagein	TO EAT	G5315	25	V-AAN		Greek	Virtually all manuscripts						
+Luk6:4	4	Luk6:4.26		εἰ	ei	ONLY	G1487H	26	COND		Greek	Virtually all manuscripts						
+Luk6:4	4	Luk6:4.27		μὴ	mē	EXCEPT	G3361	27	PRT-N		Greek	Virtually all manuscripts						
+Luk6:4	4	Luk6:4.28		μόνους	monous	SOLELY	G3441	28	A-APM		Greek	Virtually all manuscripts						
+Luk6:4	4	Luk6:4.29		τοὺς	tous	TO THE	G3588	29	T-APM		Greek	Virtually all manuscripts						
+Luk6:4	4	Luk6:4.30		ἱερεῖς;	hi'ereis	PRIESTS?	G2409	30	N-APM		Greek	Virtually all manuscripts						
+Luk6:5	5	Luk6:5.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Luk6:5	5	Luk6:5.02		ἔλεγεν	elegen	HE WAS SAYING	G3004G	2	V-IAI-3S		Greek	Virtually all manuscripts						
+Luk6:5	5	Luk6:5.03		αὐτοῖς	autois	TO THEM	G0846	3	P-DPM		Greek	Virtually all manuscripts						
+Luk6:5	5	Luk6:5.04		ὅτι·	hoti	THAT:	G3754G	4	CONJ		Greek	Common and outlier manuscripts, not early						
+Luk6:5	5	Luk6:5.05		κύριός	kurios	LORD	G2962G	5	N-NSM-T		Greek	Virtually all manuscripts						
+Luk6:5	5	Luk6:5.06		ἐστιν	estin	IS	G1510	6	V-PAI-3S		Greek	Virtually all manuscripts						
+Luk6:5	5	Luk6:5.07		καὶ	kai	ALSO	G2532	7	CONJ		Greek	Common manuscripts, not early or outlier						
+Luk6:5	5	Luk6:5.08		τοῦ	tou	OF THE	G3588	8	T-GSN		Greek	Virtually all manuscripts						
+Luk6:5	5	Luk6:5.09		σαββάτου	sabbatou	SABBATH	G4521	9	N-GSN		Greek	Virtually all manuscripts						
+Luk6:5	5	Luk6:5.10		ὁ	ho	THE	G3588	10	T-NSM		Greek	Virtually all manuscripts						
+Luk6:5	5	Luk6:5.11		υἱὸς	huios	SON	G5207	11	N-NSM-T		Greek	Virtually all manuscripts						
+Luk6:5	5	Luk6:5.12		τοῦ	tou	<THE>	G3588	12	T-GSM		Greek	Virtually all manuscripts						
+Luk6:5	5	Luk6:5.13		ἀνθρώπου.¶	anthrōpou	OF MAN.	G0444	13	N-GSM-T		Greek	Virtually all manuscripts						
+Luk6:6	6	Luk6:6.01		Ἐγένετο	Egeneto	IT CAME TO PASS	G1096	1	V-2ADI-3S		Greek	Virtually all manuscripts						
+Luk6:6	6	Luk6:6.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk6:6	6	Luk6:6.03		καὶ	kai	AND	G2532	3	CONJ		Greek	Common manuscripts, not early or outlier						
+Luk6:6	6	Luk6:6.04		ἐν	en	ON	G1722	4	PREP		Greek	Virtually all manuscripts						
+Luk6:6	6	Luk6:6.05		ἑτέρῳ	heterō	ANOTHER	G2087	5	A-DSN		Greek	Virtually all manuscripts						
+Luk6:6	6	Luk6:6.06		σαββάτῳ	sabbatō	SABBATH	G4521	6	N-DSN		Greek	Virtually all manuscripts						
+Luk6:6	6	Luk6:6.07		εἰσελθεῖν	eiselthein	ENTERING	G1525	7	V-2AAN		Greek	Virtually all manuscripts						
+Luk6:6	6	Luk6:6.08		αὐτὸν	auton	HE	G0846	8	P-ASM		Greek	Virtually all manuscripts						
+Luk6:6	6	Luk6:6.09		εἰς	eis	INTO	G1519	9	PREP		Greek	Virtually all manuscripts						
+Luk6:6	6	Luk6:6.10		τὴν	tēn	THE	G3588	10	T-ASF		Greek	Virtually all manuscripts						
+Luk6:6	6	Luk6:6.11		συναγωγὴν	sunagōgēn	SYNAGOGUE	G4864	11	N-ASF		Greek	Virtually all manuscripts						
+Luk6:6	6	Luk6:6.12		καὶ	kai	AND	G2532	12	CONJ		Greek	Virtually all manuscripts						
+Luk6:6	6	Luk6:6.13		διδάσκειν·	didaskein	TEACHING;	G1321	13	V-PAN		Greek	Virtually all manuscripts						
+Luk6:6	6	Luk6:6.14		καὶ	kai	AND	G2532	14	CONJ		Greek	Virtually all manuscripts						
+Luk6:6	6	Luk6:6.15		ἦν	ēn	THERE WAS	G1510	15	V-IAI-3S		Greek	Virtually all manuscripts						
+Luk6:6	6	Luk6:6.16		ἄνθρωπος	anthrōpos	A MAN	G0444	16	N-NSM		Greek	Virtually all manuscripts						
+Luk6:6	6	Luk6:6.17		ἐκεῖ,	ekei	THERE	G1563	17	ADV		Greek	Virtually all manuscripts						
+Luk6:6	6	Luk6:6.18		καὶ	kai	AND	G2532	18	CONJ		Greek	Virtually all manuscripts						
+Luk6:6	6	Luk6:6.19		ἡ	hē	THE	G3588	19	T-NSF		Greek	Virtually all manuscripts						
+Luk6:6	6	Luk6:6.20		χεὶρ	cheir	HAND	G5495	20	N-NSF		Greek	Virtually all manuscripts						
+Luk6:6	6	Luk6:6.21		αὐτοῦ	autou	OF HIM	G0846	21	P-GSM		Greek	Virtually all manuscripts						
+Luk6:6	6	Luk6:6.22		ἡ	hē	THE	G3588	22	T-NSF		Greek	Virtually all manuscripts						
+Luk6:6	6	Luk6:6.23		δεξιὰ	dexia	RIGHT	G1188	23	A-NSF		Greek	Virtually all manuscripts						
+Luk6:6	6	Luk6:6.24		ἦν	ēn	WAS	G1510	24	V-IAI-3S		Greek	Virtually all manuscripts						
+Luk6:6	6	Luk6:6.25		ξηρά.	xēra	WITHERED.	G3584	25	A-NSF		Greek	Virtually all manuscripts						
+Luk6:7	7	Luk6:7.01		παρετηροῦντο	paretērounto	WERE CLOSELY WATCHING	G3906	1	V-IMI-3P		Greek	Early manuscripts, not common or outlier						
+Luk6:7	7	Luk6:7.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk6:7	7	Luk6:7.03		αὐτὸν	auton	HIM	G0846	3	P-ASM		Greek	Virtually all manuscripts						
+Luk6:7	7	Luk6:7.04		οἱ	hoi	THE	G3588	4	T-NPM		Greek	Virtually all manuscripts						
+Luk6:7	7	Luk6:7.05		γραμματεῖς	grammateis	SCRIBES	G1122	5	N-NPM		Greek	Virtually all manuscripts						
+Luk6:7	7	Luk6:7.06		καὶ	kai	AND	G2532	6	CONJ		Greek	Virtually all manuscripts						
+Luk6:7	7	Luk6:7.07		οἱ	hoi	THE	G3588	7	T-NPM		Greek	Virtually all manuscripts						
+Luk6:7	7	Luk6:7.08		Φαρισαῖοι	Pharisaioi	PHARISEES	G5330	8	N-NPM-T		Greek	Virtually all manuscripts						
+Luk6:7	7	Luk6:7.09		εἰ	ei	WHETHER	G1487G	9	COND		Greek	Virtually all manuscripts						
+Luk6:7	7	Luk6:7.10		ἐν	en	ON	G1722	10	PREP		Greek	Virtually all manuscripts						
+Luk6:7	7	Luk6:7.11		τῷ	tō	THE	G3588	11	T-DSN		Greek	Virtually all manuscripts						
+Luk6:7	7	Luk6:7.12		σαββάτῳ	sabbatō	SABBATH	G4521	12	N-DSN		Greek	Virtually all manuscripts						
+Luk6:7	7	Luk6:7.13		θεραπεύει	therapeuei	HE HEALS	G2323	13	V-PAI-3S		Greek	Early manuscripts, not common or outlier						
+Luk6:7	7	Luk6:7.14		ἵνα	ina	THAT	G2443	14	CONJ		Greek	Virtually all manuscripts						
+Luk6:7	7	Luk6:7.15		εὕρωσιν	heurōsin	THEY MAY FIND [REASON]	G2147	15	V-2AAS-3P		Greek	Virtually all manuscripts						
+Luk6:7	7	Luk6:7.16		κατηγορεῖν	katēgorein	TO ACCUSE	G2723	16	V-PAN		Greek	Early manuscripts, not common or outlier						
+Luk6:7	7	Luk6:7.17		αὐτοῦ.	autou	HIM.	G0846	17	P-GSM		Greek	Virtually all manuscripts						
+Luk6:8	8	Luk6:8.01		αὐτὸς	autos	HE HIMSELF	G0846	1	P-NSM		Greek	Virtually all manuscripts						
+Luk6:8	8	Luk6:8.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk6:8	8	Luk6:8.03		ᾔδει	ēdei	KNEW	G1492I	3	V-2LAI-3S		Greek	Virtually all manuscripts						
+Luk6:8	8	Luk6:8.04		τοὺς	tous	THE	G3588	4	T-APM		Greek	Virtually all manuscripts						
+Luk6:8	8	Luk6:8.05		διαλογισμοὺς	dialogismous	THOUGHTS	G1261	5	N-APM		Greek	Virtually all manuscripts						
+Luk6:8	8	Luk6:8.06		αὐτῶν.	autōn	OF THEM.	G0846	6	P-GPM		Greek	Virtually all manuscripts						
+Luk6:8	8	Luk6:8.07		καὶ	kai	AND	G2532	7	CONJ		Greek	Common manuscripts, not early or outlier						
+Luk6:8	8	Luk6:8.08		εἶπεν	eipen	HE SAID	G2036	8	V-2AAI-3S		Greek	Virtually all manuscripts						
+Luk6:8	8	Luk6:8.09		δὲ	de	NOW	G1161	9	CONJ		Greek	Early and outlier manuscripts, not common						
+Luk6:8	8	Luk6:8.10		τῷ	tō	TO THE	G3588	10	T-DSM		Greek	Virtually all manuscripts						
+Luk6:8	8	Luk6:8.11		ἀνδρὶ	andri	MAN	G0435G	11	N-DSM		Greek	Early manuscripts, not common or outlier						
+Luk6:8	8	Luk6:8.12		τῷ	tō	THE	G3588	12	T-DSM		Greek	Virtually all manuscripts						
+Luk6:8	8	Luk6:8.13		ξηρὰν	xēran	WITHERED	G3584	13	A-ASF		Greek	Virtually all manuscripts						
+Luk6:8	8	Luk6:8.14		ἔχοντι	echonti	HAVING	G2192	14	V-PAP-DSM		Greek	Virtually all manuscripts						
+Luk6:8	8	Luk6:8.15		τὴν	tēn	THE	G3588	15	T-ASF		Greek	Virtually all manuscripts						
+Luk6:8	8	Luk6:8.16		χεῖρα·	cheira	HAND;	G5495	16	N-ASF		Greek	Virtually all manuscripts						
+Luk6:8	8	Luk6:8.17		ἔγειρε	egeire	DO ARISE	G1453	17	V-PAM-2S		Greek	Early manuscripts, not common or outlier						
+Luk6:8	8	Luk6:8.18		καὶ	kai	AND	G2532	18	CONJ		Greek	Virtually all manuscripts						
+Luk6:8	8	Luk6:8.19		στῆθι	stēthi	DO STAND	G2476	19	V-2AAM-2S		Greek	Virtually all manuscripts						
+Luk6:8	8	Luk6:8.20		εἰς	eis	IN	G1519	20	PREP		Greek	Virtually all manuscripts						
+Luk6:8	8	Luk6:8.21		τὸ	to	THE	G3588	21	T-ASN		Greek	Virtually all manuscripts						
+Luk6:8	8	Luk6:8.22		μέσον.	meson	MIDST.	G3319	22	A-ASN		Greek	Virtually all manuscripts						
+Luk6:8	8	Luk6:8.23		ὁ	ho	<THE>	G3588	23	T-NSM		Greek	Common manuscripts, not early or outlier						
+Luk6:8	8	Luk6:8.24		καὶ	kai	AND	G2532	24	CONJ		Greek	Early manuscripts, not common or outlier						
+Luk6:8	8	Luk6:8.25		ἀναστὰς	anastas	HAVING RISEN UP	G0450	25	V-2AAP-NSM		Greek	Virtually all manuscripts						
+Luk6:8	8	Luk6:8.26		ἔστη.	estē	HE STOOD.	G2476	26	V-2AAI-3S		Greek	Virtually all manuscripts						
+Luk6:9	9	Luk6:9.01		εἶπεν	eipen	SAID	G2036	1	V-2AAI-3S		Greek	Virtually all manuscripts						
+Luk6:9	9	Luk6:9.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Early manuscripts, not common or outlier						
+Luk6:9	9	Luk6:9.03		ὁ	ho	<THE>	G3588	3	T-NSM		Greek	Virtually all manuscripts						
+Luk6:9	9	Luk6:9.04		Ἰησοῦς	Iēsous	JESUS	G2424G	4	N-NSM-P		Greek	Virtually all manuscripts						
+Luk6:9	9	Luk6:9.05		πρὸς	pros	TO	G4314	5	PREP		Greek	Virtually all manuscripts						
+Luk6:9	9	Luk6:9.06		αὐτούς·	autous	THEM;	G0846	6	P-APM		Greek	Virtually all manuscripts						
+Luk6:9	9	Luk6:9.07		ἐπερωτῶ	eperōtō	I ASK	G1905	7	V-PAI-1S		Greek	Early manuscripts, not common or outlier						
+Luk6:9	9	Luk6:9.08		ὑμᾶς	humas	YOU	G4771	8	P-2AP		Greek	Virtually all manuscripts						
+Luk6:9	9	Luk6:9.09		εἰ	ei	IF	G1487G	9	COND		Greek	Early manuscripts, not common or outlier						
+Luk6:9	9	Luk6:9.10		ἔξεστιν	exestin	IT IS LAWFUL	G1832	10	V-PAI-3S		Greek	Virtually all manuscripts						
+Luk6:9	9	Luk6:9.11		τῷ	tō	ON THE	G3588	11	T-DSN		Greek	Early manuscripts, not common or outlier						
+Luk6:9	9	Luk6:9.12		σαββάτῳ	sabbatō	SABBATH	G4521	12	N-DSN		Greek	Early manuscripts, not common or outlier						
+Luk6:9	9	Luk6:9.13		ἀγαθοποιῆσαι	agathopoiēsai	TO DO GOOD	G0015	13	V-AAN		Greek	Virtually all manuscripts						
+Luk6:9	9	Luk6:9.14		ἢ	ē	OR	G2228	14	CONJ		Greek	Virtually all manuscripts						
+Luk6:9	9	Luk6:9.15		κακοποιῆσαι;	kakopoiēsai	TO DO EVIL?	G2554	15	V-AAN		Greek	Virtually all manuscripts						
+Luk6:9	9	Luk6:9.16		ψυχὴν	psuchēn	LIFE	G5590H	16	N-ASF		Greek	Virtually all manuscripts						
+Luk6:9	9	Luk6:9.17		σῶσαι	sōsai	TO SAVE	G4982	17	V-AAN		Greek	Virtually all manuscripts						
+Luk6:9	9	Luk6:9.18		ἢ	ē	OR	G2228	18	CONJ		Greek	Virtually all manuscripts						
+Luk6:9	9	Luk6:9.19		ἀπολέσαι;	apolesai	TO DESTROY?	G0622	19	V-AAN		Greek	Early and common manuscripts, not outlier						
+Luk6:10	10	Luk6:10.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Luk6:10	10	Luk6:10.02		περιβλεψάμενος	periblepsamenos	HAVING LOOKED AROUND	G4017	2	V-AMP-NSM		Greek	Virtually all manuscripts						
+Luk6:10	10	Luk6:10.03		πάντας	pantas	ALL	G3956	3	A-APM		Greek	Virtually all manuscripts						
+Luk6:10	10	Luk6:10.04		αὐτοὺς	autous	ON THEM	G0846	4	P-APM		Greek	Virtually all manuscripts						
+Luk6:10	10	Luk6:10.05		εἶπεν	eipen	HE SAID	G2036	5	V-2AAI-3S		Greek	Virtually all manuscripts						
+Luk6:10	10	Luk6:10.06		αὐτῷ·	autō	TO HIM;	G0846	6	P-DSM		Greek	Early manuscripts, not common or outlier						
+Luk6:10	10	Luk6:10.07		ἔκτεινον	ekteinon	DO STRETCH OUT	G1614	7	V-AAM-2S		Greek	Virtually all manuscripts						
+Luk6:10	10	Luk6:10.08		τὴν	tēn	THE	G3588	8	T-ASF		Greek	Virtually all manuscripts						
+Luk6:10	10	Luk6:10.09		χεῖρά	cheira	HAND	G5495	9	N-ASF		Greek	Virtually all manuscripts						
+Luk6:10	10	Luk6:10.10		σου.	sou	OF YOU.	G4771	10	P-2GS		Greek	Virtually all manuscripts						
+Luk6:10	10	Luk6:10.11		ὁ	ho	<THE>	G3588	11	T-NSM		Greek	Virtually all manuscripts						
+Luk6:10	10	Luk6:10.12		δὲ	de	AND	G1161	12	CONJ		Greek	Virtually all manuscripts						
+Luk6:10	10	Luk6:10.13		ἐποίησεν	epoiēsen	HE DID	G4160G	13	V-AAI-3S		Greek	Virtually all manuscripts						
+Luk6:10	10	Luk6:10.14		οὕτως·	houtōs	THUS;	G3779	14	ADV		Greek	Common manuscripts, not early or outlier						
+Luk6:10	10	Luk6:10.15		καὶ	kai	AND	G2532	15	CONJ		Greek	Virtually all manuscripts						
+Luk6:10	10	Luk6:10.16		ἀπεκατεστάθη	apekatestathē	WAS RESTORED	G0600	16	V-API-3S		Greek	Virtually all manuscripts						
+Luk6:10	10	Luk6:10.17		ἡ	hē	THE	G3588	17	T-NSF		Greek	Virtually all manuscripts						
+Luk6:10	10	Luk6:10.18		χεὶρ	cheir	HAND	G5495	18	N-NSF		Greek	Virtually all manuscripts						
+Luk6:10	10	Luk6:10.19		αὐτοῦ	autou	OF HIM	G0846	19	P-GSM		Greek	Virtually all manuscripts						
+Luk6:10	10	Luk6:10.20		ὑγιὴς	hugiēs	SOUND	G5199	20	A-NSF		Greek	Common manuscripts, not early or outlier						
+Luk6:10	10	Luk6:10.21		ὡς	hōs	AS	G5613	21	PRT		Greek	Common and outlier manuscripts, not early						
+Luk6:10	10	Luk6:10.22		ἡ	hē	<THE>	G3588	22	T-NSF		Greek	Common and outlier manuscripts, not early						
+Luk6:10	10	Luk6:10.23		ἄλλη.	allē	ANOTHER.	G0243	23	A-NSF		Greek	Common and outlier manuscripts, not early						
+Luk6:11	11	Luk6:11.01		αὐτοὶ	autoi	THEY THEMSELVES	G0846	1	P-NPM		Greek	Virtually all manuscripts						
+Luk6:11	11	Luk6:11.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk6:11	11	Luk6:11.03		ἐπλήσθησαν	eplēsthēsan	WERE FILLED	G4130	3	V-API-3P		Greek	Virtually all manuscripts						
+Luk6:11	11	Luk6:11.04		ἀνοίας	anoias	WITH RAGE	G0454	4	N-GSF		Greek	Virtually all manuscripts						
+Luk6:11	11	Luk6:11.05		καὶ	kai	AND	G2532	5	CONJ		Greek	Virtually all manuscripts						
+Luk6:11	11	Luk6:11.06		διελάλουν	dielaloun	WERE DISCUSSING	G1255	6	V-IAI-3P		Greek	Virtually all manuscripts						
+Luk6:11	11	Luk6:11.07		πρὸς	pros	WITH	G4314	7	PREP		Greek	Virtually all manuscripts						
+Luk6:11	11	Luk6:11.08		ἀλλήλους	allēlous	ONE ANOTHER	G0240	8	C-APM		Greek	Virtually all manuscripts						
+Luk6:11	11	Luk6:11.09		τί	ti	WHAT	G5101	9	I-ASN		Greek	Virtually all manuscripts						
+Luk6:11	11	Luk6:11.10		ἂν	an	MAYBE	G0302	10	PRT		Greek	Virtually all manuscripts						
+Luk6:11	11	Luk6:11.11		ποιήσαιεν	poiēsaien	THEY WOULD DO	G4160G	11	V-AAO-3P		Greek	Virtually all manuscripts						
+Luk6:11	11	Luk6:11.12		τῷ	tō	<THE>	G3588	12	T-DSM		Greek	Virtually all manuscripts						
+Luk6:11	11	Luk6:11.13		Ἰησοῦ.¶	Iēsou	TO JESUS.	G2424G	13	N-DSM-P		Greek	Virtually all manuscripts						
+Luk6:12	12	Luk6:12.01		Ἐγένετο	Egeneto	IT CAME TO PASS	G1096	1	V-2ADI-3S		Greek	Virtually all manuscripts						
+Luk6:12	12	Luk6:12.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk6:12	12	Luk6:12.03		ἐν	en	IN	G1722	3	PREP		Greek	Virtually all manuscripts						
+Luk6:12	12	Luk6:12.04		ταῖς	tais	THE	G3588	4	T-DPF		Greek	Virtually all manuscripts						
+Luk6:12	12	Luk6:12.05		ἡμέραις	hēmerais	DAYS	G2250	5	N-DPF		Greek	Virtually all manuscripts						
+Luk6:12	12	Luk6:12.06		ταύταις	tautais	THOSE	G3778	6	D-DPF		Greek	Virtually all manuscripts						
+Luk6:12	12	Luk6:12.07		ἐξελθεῖν	exelthein	TO GO OUT	G1831	7	V-2AAN		Greek	Early manuscripts, not common or outlier						
+Luk6:12	12	Luk6:12.08		αὐτὸν	auton	HE	G0846	8	P-ASM		Greek	Early and outlier manuscripts, not common						
+Luk6:12	12	Luk6:12.09		εἰς	eis	TO	G1519	9	PREP		Greek	Virtually all manuscripts						
+Luk6:12	12	Luk6:12.10		τὸ	to	THE	G3588	10	T-ASN		Greek	Virtually all manuscripts						
+Luk6:12	12	Luk6:12.11		ὄρος	oros	MOUNTAIN	G3735	11	N-ASN		Greek	Virtually all manuscripts						
+Luk6:12	12	Luk6:12.12		προσεύξασθαι·	proseuxasthai	TO PRAY;	G4336	12	V-ADN		Greek	Virtually all manuscripts						
+Luk6:12	12	Luk6:12.13		καὶ	kai	AND	G2532	13	CONJ		Greek	Virtually all manuscripts						
+Luk6:12	12	Luk6:12.14		ἦν	ēn	HE WAS	G1510	14	V-IAI-3S		Greek	Virtually all manuscripts						
+Luk6:12	12	Luk6:12.15		διανυκτερεύων	dianuktereuōn	SPENDING THE NIGHT	G1273	15	V-PAP-NSM		Greek	Virtually all manuscripts						
+Luk6:12	12	Luk6:12.16		ἐν	en	IN	G1722	16	PREP		Greek	Virtually all manuscripts						
+Luk6:12	12	Luk6:12.17		τῇ	tē	<THE>	G3588	17	T-DSF		Greek	Virtually all manuscripts						
+Luk6:12	12	Luk6:12.18		προσευχῇ	proseuchē	PRAYER	G4335	18	N-DSF		Greek	Virtually all manuscripts						
+Luk6:12	12	Luk6:12.19		τοῦ	tou	<THE>	G3588	19	T-GSM		Greek	Virtually all manuscripts						
+Luk6:12	12	Luk6:12.20		θεοῦ.	theou	TO GOD.	G2316	20	N-GSM-T		Greek	Virtually all manuscripts						
+Luk6:13	13	Luk6:13.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Luk6:13	13	Luk6:13.02		ὅτε	hote	WHEN	G3753	2	CONJ		Greek	Virtually all manuscripts						
+Luk6:13	13	Luk6:13.03		ἐγένετο	egeneto	IT BECAME	G1096	3	V-2ADI-3S		Greek	Virtually all manuscripts						
+Luk6:13	13	Luk6:13.04		ἡμέρα,	hēmera	DAY,	G2250	4	N-NSF		Greek	Virtually all manuscripts						
+Luk6:13	13	Luk6:13.05		προσεφώνησεν	prosephōnēsen	HE CALLED TO [HIM]	G4377	5	V-AAI-3S		Greek	Virtually all manuscripts						
+Luk6:13	13	Luk6:13.06		τοὺς	tous	THE	G3588	6	T-APM		Greek	Virtually all manuscripts						
+Luk6:13	13	Luk6:13.07		μαθητὰς	mathētas	DISCIPLES	G3101	7	N-APM		Greek	Virtually all manuscripts						
+Luk6:13	13	Luk6:13.08		αὐτοῦ,	autou	OF HIM,	G0846	8	P-GSM		Greek	Virtually all manuscripts						
+Luk6:13	13	Luk6:13.09		καὶ	kai	ALSO	G2532	9	CONJ		Greek	Virtually all manuscripts						
+Luk6:13	13	Luk6:13.10		ἐκλεξάμενος	eklexamenos	HAVING CHOSEN OUT	G1586	10	V-AMP-NSM		Greek	Virtually all manuscripts						
+Luk6:13	13	Luk6:13.11		ἀπ᾽	ap᾽	FROM	G0575	11	PREP		Greek	Virtually all manuscripts						
+Luk6:13	13	Luk6:13.12		αὐτῶν	autōn	THEM	G0846	12	P-GPM		Greek	Virtually all manuscripts						
+Luk6:13	13	Luk6:13.13		δώδεκα	dōdeka	TWELVE	G1427	13	A-NUI		Greek	Virtually all manuscripts						
+Luk6:13	13	Luk6:13.14		οὓς	hous	WHOM	G3739	14	R-APM		Greek	Virtually all manuscripts						
+Luk6:13	13	Luk6:13.15		καὶ	kai	ALSO	G2532	15	CONJ		Greek	Virtually all manuscripts						
+Luk6:13	13	Luk6:13.16		ἀποστόλους	apostolous	APOSTLES	G0652	16	N-APM		Greek	Virtually all manuscripts						
+Luk6:13	13	Luk6:13.17		ὠνόμασεν·	ōnomasen	HE NAMED:	G3687	17	V-AAI-3S		Greek	Virtually all manuscripts						
+Luk6:14	14	Luk6:14.01		Σίμωνα	Simōna	SIMON	G4613O	1	N-ASM-P		Greek	Virtually all manuscripts						
+Luk6:14	14	Luk6:14.02		ὃν	hon	WHOM	G3739	2	R-ASM		Greek	Virtually all manuscripts						
+Luk6:14	14	Luk6:14.03		καὶ	kai	ALSO	G2532	3	CONJ		Greek	Virtually all manuscripts						
+Luk6:14	14	Luk6:14.04		ὠνόμασεν	ōnomasen	HE NAMED	G3687	4	V-AAI-3S		Greek	Virtually all manuscripts						
+Luk6:14	14	Luk6:14.05		Πέτρον	Petron	PETER	G4074G	5	N-ASM-P		Greek	Virtually all manuscripts						
+Luk6:14	14	Luk6:14.06		καὶ	kai	AND	G2532	6	CONJ		Greek	Virtually all manuscripts						
+Luk6:14	14	Luk6:14.07		Ἀνδρέαν	Andrean	ANDREW	G0406	7	N-ASM-P		Greek	Virtually all manuscripts						
+Luk6:14	14	Luk6:14.08		τὸν	ton	THE	G3588	8	T-ASM		Greek	Virtually all manuscripts						
+Luk6:14	14	Luk6:14.09		ἀδελφὸν	adelphon	BROTHER	G0080	9	N-ASM		Greek	Virtually all manuscripts						
+Luk6:14	14	Luk6:14.10		αὐτοῦ	autou	OF HIM	G0846	10	P-GSM		Greek	Virtually all manuscripts						
+Luk6:14	14	Luk6:14.11		καὶ	kai	AND	G2532	11	CONJ		Greek	Early and outlier manuscripts, not common						
+Luk6:14	14	Luk6:14.12		Ἰάκωβον	Iakōbon	JAMES	G2385G	12	N-ASM-P		Greek	Virtually all manuscripts						
+Luk6:14	14	Luk6:14.13		καὶ	kai	AND	G2532	13	CONJ		Greek	Virtually all manuscripts						
+Luk6:14	14	Luk6:14.14		Ἰωάννην	Iōannēn	JOHN	G2491H	14	N-ASM-P		Greek	Virtually all manuscripts						
+Luk6:14	14	Luk6:14.15		καὶ	kai	AND	G2532	15	CONJ		Greek	Early and outlier manuscripts, not common						
+Luk6:14	14	Luk6:14.16		Φίλιππον	Philippon	PHILIP	G5376G	16	N-ASM-P		Greek	Virtually all manuscripts						
+Luk6:14	14	Luk6:14.17		καὶ	kai	AND	G2532	17	CONJ		Greek	Virtually all manuscripts						
+Luk6:14	14	Luk6:14.18		Βαρθολομαῖον	Bartholomaion	BARTHOLOMEW	G0918	18	N-ASM-P		Greek	Virtually all manuscripts						
+Luk6:15	15	Luk6:15.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Early and outlier manuscripts, not common						
+Luk6:15	15	Luk6:15.02		Μαθθαῖον	Maththaion	MATTHEW	G3156	2	N-ASM-P		Greek	Virtually all manuscripts						
+Luk6:15	15	Luk6:15.03		καὶ	kai	AND	G2532	3	CONJ		Greek	Virtually all manuscripts						
+Luk6:15	15	Luk6:15.04		Θωμᾶν	Thōman	THOMAS	G2381	4	N-ASM-P		Greek	Virtually all manuscripts						
+Luk6:15	15	Luk6:15.05		καὶ	kai	AND	G2532	5	CONJ		Greek	Early and outlier manuscripts, not common						
+Luk6:15	15	Luk6:15.06		Ἰάκωβον	Iakōbon	JAMES	G2385H	6	N-ASM-P		Greek	Virtually all manuscripts						
+Luk6:15	15	Luk6:15.07		τὸν	ton	<THE [SON]>	G3588	7	T-ASM		Greek	Common manuscripts, not early or outlier						
+Luk6:15	15	Luk6:15.08		τοῦ	tou	<THE>	G3588	8	T-GSM		Greek	Common manuscripts, not early or outlier						
+Luk6:15	15	Luk6:15.09		Ἁλφαίου	Halphaiou	OF ALPHAEUS	G0256	9	N-GSM-P		Greek	Virtually all manuscripts						
+Luk6:15	15	Luk6:15.10		καὶ	kai	AND	G2532	10	CONJ		Greek	Virtually all manuscripts						
+Luk6:15	15	Luk6:15.11		Σίμωνα	Simōna	SIMON	G4613G	11	N-ASM-P		Greek	Virtually all manuscripts						
+Luk6:15	15	Luk6:15.12		τὸν	ton	THE [ONE]	G3588	12	T-ASM		Greek	Virtually all manuscripts						
+Luk6:15	15	Luk6:15.13		καλούμενον	kaloumenon	BEING CALLED	G2564G	13	V-PPP-ASM		Greek	Virtually all manuscripts						
+Luk6:15	15	Luk6:15.14		ζηλωτὴν	zēlōtēn	ZEALOT	G2208	14	N-ASM-T		Greek	Virtually all manuscripts						
+Luk6:16	16	Luk6:16.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Early and outlier manuscripts, not common						
+Luk6:16	16	Luk6:16.02		Ἰούδαν	Ioudan	JUDAS [SON]	G2455G	2	N-ASM-P		Greek	Virtually all manuscripts						
+Luk6:16	16	Luk6:16.03		Ἰακώβου	Iakōbou	OF JAMES	G2385J	3	N-GSM-P		Greek	Virtually all manuscripts						
+Luk6:16	16	Luk6:16.04		καὶ	kai	AND	G2532	4	CONJ		Greek	Virtually all manuscripts						
+Luk6:16	16	Luk6:16.05		Ἰούδαν	Ioudan	JUDAS	G2455H	5	N-ASM-P		Greek	Virtually all manuscripts						
+Luk6:16	16	Luk6:16.06		Ἰσκαριὼθ	Iskariōth	ISCARIOT	G2469	6	N-ASM-P		Greek	Virtually all manuscripts						
+Luk6:16	16	Luk6:16.07		ὃς	hos	WHO	G3739	7	R-NSM		Greek	Virtually all manuscripts						
+Luk6:16	16	Luk6:16.08		καὶ	kai	ALSO	G2532	8	CONJ		Greek	Common and outlier manuscripts, not early						
+Luk6:16	16	Luk6:16.09		ἐγένετο	egeneto	BECAME	G1096	9	V-2ADI-3S		Greek	Virtually all manuscripts						
+Luk6:16	16	Luk6:16.10		προδότης.	prodotēs	[THE] BETRAYER.	G4273	10	N-NSM		Greek	Virtually all manuscripts						
+Luk6:17	17	Luk6:17.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Luk6:17	17	Luk6:17.02		καταβὰς	katabas	HAVING DESCENDED	G2597	2	V-2AAP-NSM		Greek	Virtually all manuscripts						
+Luk6:17	17	Luk6:17.03		μετ᾽	met᾽	WITH	G3326	3	PREP		Greek	Virtually all manuscripts						
+Luk6:17	17	Luk6:17.04		αὐτῶν	autōn	THEM	G0846	4	P-GPM		Greek	Virtually all manuscripts						
+Luk6:17	17	Luk6:17.05		ἔστη	estē	HE STOOD	G2476	5	V-2AAI-3S		Greek	Virtually all manuscripts						
+Luk6:17	17	Luk6:17.06		ἐπὶ	epi	ON	G1909	6	PREP		Greek	Virtually all manuscripts						
+Luk6:17	17	Luk6:17.07		τόπου	topou	A PLACE	G5117	7	N-GSM		Greek	Virtually all manuscripts						
+Luk6:17	17	Luk6:17.08		πεδινοῦ.	pedinou	LEVEL.	G3977	8	A-GSM		Greek	Virtually all manuscripts						
+Luk6:17	17	Luk6:17.09		καὶ	kai	AND	G2532	9	CONJ		Greek	Virtually all manuscripts						
+Luk6:17	17	Luk6:17.10		ὄχλος	ochlos	A CROWD	G3793	10	N-NSM		Greek	Virtually all manuscripts						
+Luk6:17	17	Luk6:17.11		πολὺς	polus	LARGE	G4183	11	A-NSM		Greek	Early and outlier manuscripts, not common						
+Luk6:17	17	Luk6:17.12		μαθητῶν	mathētōn	OF DISCIPLES	G3101	12	N-GPM		Greek	Virtually all manuscripts						
+Luk6:17	17	Luk6:17.13		αὐτοῦ	autou	OF HIM	G0846	13	P-GSM		Greek	Virtually all manuscripts						
+Luk6:17	17	Luk6:17.14		καὶ	kai	AND	G2532	14	CONJ		Greek	Virtually all manuscripts						
+Luk6:17	17	Luk6:17.15		πλῆθος	plēthos	A MULTITUDE	G4128	15	N-NSN		Greek	Virtually all manuscripts						
+Luk6:17	17	Luk6:17.16		πολὺ	polu	GREAT	G4183	16	A-NSN		Greek	Virtually all manuscripts						
+Luk6:17	17	Luk6:17.17		τοῦ	tou	OF THE	G3588	17	T-GSM		Greek	Virtually all manuscripts						
+Luk6:17	17	Luk6:17.18		λαοῦ	laou	PEOPLE	G2992	18	N-GSM		Greek	Virtually all manuscripts						
+Luk6:17	17	Luk6:17.19		ἀπὸ	apo	FROM	G0575	19	PREP		Greek	Virtually all manuscripts						
+Luk6:17	17	Luk6:17.20		πάσης	pasēs	ALL	G3956	20	A-GSF		Greek	Virtually all manuscripts						
+Luk6:17	17	Luk6:17.21		τῆς	tēs	<THE>	G3588	21	T-GSF		Greek	Virtually all manuscripts						
+Luk6:17	17	Luk6:17.22		Ἰουδαίας	Ioudaias	JUDEA	G2449	22	N-GSF-L		Greek	Virtually all manuscripts						
+Luk6:17	17	Luk6:17.23		καὶ	kai	AND	G2532	23	CONJ		Greek	Virtually all manuscripts						
+Luk6:17	17	Luk6:17.24		Ἰερουσαλὴμ	Ierousalēm	JERUSALEM	G2419	24	N-GSF-L		Greek	Virtually all manuscripts						
+Luk6:17	17	Luk6:17.25		καὶ	kai	AND	G2532	25	CONJ		Greek	Virtually all manuscripts						
+Luk6:17	17	Luk6:17.26		τῆς	tēs	THE	G3588	26	T-GSF		Greek	Virtually all manuscripts						
+Luk6:17	17	Luk6:17.27		παραλίου	paraliou	SEA COAST	G3882	27	N-GSF		Greek	Virtually all manuscripts						
+Luk6:17	17	Luk6:17.28		Τύρου	Turou	OF TYRE	G5184	28	N-GSF-L		Greek	Virtually all manuscripts						
+Luk6:17	17	Luk6:17.29		καὶ	kai	AND	G2532	29	CONJ		Greek	Virtually all manuscripts						
+Luk6:17	17	Luk6:17.30		Σιδῶνος	Sidōnos	SIDON	G4605	30	N-GSF-L		Greek	Virtually all manuscripts						
+Luk6:18	18	Luk6:18.01		οἳ	hoi	WHO	G3739	1	R-NPM		Greek	Virtually all manuscripts						
+Luk6:18	18	Luk6:18.02		ἦλθον	ēlthon	CAME	G2064	2	V-2AAI-3P		Greek	Virtually all manuscripts						
+Luk6:18	18	Luk6:18.03		ἀκοῦσαι	akousai	TO HEAR	G0191	3	V-AAN		Greek	Virtually all manuscripts						
+Luk6:18	18	Luk6:18.04		αὐτοῦ	autou	HIM	G0846	4	P-GSM		Greek	Virtually all manuscripts						
+Luk6:18	18	Luk6:18.05		καὶ	kai	AND	G2532	5	CONJ		Greek	Virtually all manuscripts						
+Luk6:18	18	Luk6:18.06		ἰαθῆναι	iathēnai	TO BE HEALED	G2390	6	V-APN		Greek	Virtually all manuscripts						
+Luk6:18	18	Luk6:18.07		ἀπὸ	apo	OF	G0575	7	PREP		Greek	Virtually all manuscripts						
+Luk6:18	18	Luk6:18.08		τῶν	tōn	THE	G3588	8	T-GPF		Greek	Virtually all manuscripts						
+Luk6:18	18	Luk6:18.09		νόσων	nosōn	DISEASES	G3554	9	N-GPF		Greek	Virtually all manuscripts						
+Luk6:18	18	Luk6:18.10		αὐτῶν.	autōn	OF THEM.	G0846	10	P-GPM		Greek	Virtually all manuscripts						
+Luk6:18	18	Luk6:18.11		καὶ	kai	[18] AND	G2532	11	CONJ		Greek	Virtually all manuscripts						
+Luk6:18	18	Luk6:18.12		οἱ	hoi	THOSE	G3588	12	T-NPM		Greek	Virtually all manuscripts						
+Luk6:18	18	Luk6:18.13		ἐνοχλούμενοι	enochloumenoi	BEING TROUBLED	G1776	13	V-PPP-NPM		Greek	Early manuscripts, not common or outlier						
+Luk6:18	18	Luk6:18.14		ἀπὸ	apo	WITH	G0575	14	PREP		Greek	Early manuscripts, not common or outlier						
+Luk6:18	18	Luk6:18.15		πνευμάτων	pneumatōn	SPIRITS	G4151G	15	N-GPN		Greek	Virtually all manuscripts						
+Luk6:18	18	Luk6:18.16		ἀκαθάρτων	akathartōn	UNCLEAN	G0169	16	A-GPN		Greek	Virtually all manuscripts						
+Luk6:18	18	Luk6:18.17		καὶ	kai	AND	G2532	17	CONJ		Greek	Common manuscripts, not early or outlier						
+Luk6:18	18	Luk6:18.18		ἐθεραπεύοντο.	etherapeuonto	WERE HEALED.	G2323	18	V-IPI-3P		Greek	Virtually all manuscripts						
+Luk6:19	19	Luk6:19.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Luk6:19	19	Luk6:19.02		πᾶς	pas	ALL	G3956	2	A-NSM		Greek	Virtually all manuscripts						
+Luk6:19	19	Luk6:19.03		ὁ	ho	THE	G3588	3	T-NSM		Greek	Virtually all manuscripts						
+Luk6:19	19	Luk6:19.04		ὄχλος	ochlos	MULTITUDE	G3793	4	N-NSM		Greek	Virtually all manuscripts						
+Luk6:19	19	Luk6:19.05		ἐζήτουν	ezētoun	WERE SEEKING	G2212	5	V-IAI-3P		Greek	Early manuscripts, not common or outlier						
+Luk6:19	19	Luk6:19.06		ἅπτεσθαι	haptesthai	TO TOUCH	G0681	6	V-PMN		Greek	Virtually all manuscripts						
+Luk6:19	19	Luk6:19.07		αὐτοῦ,	autou	HIM,	G0846	7	P-GSM		Greek	Virtually all manuscripts						
+Luk6:19	19	Luk6:19.08		ὅτι	hoti	BECAUSE	G3754H	8	CONJ		Greek	Virtually all manuscripts						
+Luk6:19	19	Luk6:19.09		δύναμις	dunamis	POWER	G1411	9	N-NSF		Greek	Virtually all manuscripts						
+Luk6:19	19	Luk6:19.10		παρ᾽	par᾽	FROM	G3844	10	PREP		Greek	Virtually all manuscripts						
+Luk6:19	19	Luk6:19.11		αὐτοῦ	autou	HIM	G0846	11	P-GSM		Greek	Virtually all manuscripts						
+Luk6:19	19	Luk6:19.12		ἐξήρχετο,	exērcheto	WAS GOING OUT	G1831	12	V-INI-3S		Greek	Virtually all manuscripts						
+Luk6:19	19	Luk6:19.13		καὶ	kai	AND	G2532	13	CONJ		Greek	Virtually all manuscripts						
+Luk6:19	19	Luk6:19.14		ἰᾶτο	iato	WAS HEALING	G2390	14	V-INI-3S		Greek	Virtually all manuscripts						
+Luk6:19	19	Luk6:19.15		πάντας.¶	pantas	ALL.	G3956	15	A-APM		Greek	Virtually all manuscripts						
+Luk6:20	20	Luk6:20.01		Καὶ	Kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Luk6:20	20	Luk6:20.02		αὐτὸς	autos	HE HIMSELF	G0846	2	P-NSM		Greek	Virtually all manuscripts						
+Luk6:20	20	Luk6:20.03		ἐπάρας	eparas	HAVING LIFTED UP	G1869	3	V-AAP-NSM		Greek	Virtually all manuscripts						
+Luk6:20	20	Luk6:20.04		τοὺς	tous	THE	G3588	4	T-APM		Greek	Virtually all manuscripts						
+Luk6:20	20	Luk6:20.05		ὀφθαλμοὺς	ophthalmous	GAZE	G3788	5	N-APM		Greek	Virtually all manuscripts						
+Luk6:20	20	Luk6:20.06		αὐτοῦ	autou	OF HIM	G0846	6	P-GSM		Greek	Virtually all manuscripts						
+Luk6:20	20	Luk6:20.07		εἰς	eis	UPON	G1519	7	PREP		Greek	Virtually all manuscripts						
+Luk6:20	20	Luk6:20.08		τοὺς	tous	THE	G3588	8	T-APM		Greek	Virtually all manuscripts						
+Luk6:20	20	Luk6:20.09		μαθητὰς	mathētas	DISCIPLES	G3101	9	N-APM		Greek	Virtually all manuscripts						
+Luk6:20	20	Luk6:20.10		αὐτοῦ	autou	OF HIM	G0846	10	P-GSM		Greek	Virtually all manuscripts						
+Luk6:20	20	Luk6:20.11		ἔλεγεν·	elegen	WAS SAYING:	G3004G	11	V-IAI-3S		Greek	Virtually all manuscripts						
+Luk6:20	20	Luk6:20.12		μακάριοι	makarioi	BLESSED [ARE]	G3107	12	A-NPM		Greek	Virtually all manuscripts						
+Luk6:20	20	Luk6:20.13		οἱ	hoi	THE	G3588	13	T-NPM		Greek	Virtually all manuscripts						
+Luk6:20	20	Luk6:20.14		πτωχοί,	ptōchoi	POOR,	G4434	14	N-NPM		Greek	Virtually all manuscripts						
+Luk6:20	20	Luk6:20.15		ὅτι	hoti	FOR	G3754H	15	CONJ		Greek	Virtually all manuscripts						
+Luk6:20	20	Luk6:20.16		ὑμετέρα	humetera	YOURS	G4771	16	A-NSF		Greek	Virtually all manuscripts	your		ὑμέτερος			
+Luk6:20	20	Luk6:20.17		ἐστὶν	estin	IS	G1510	17	V-PAI-3S		Greek	Virtually all manuscripts						
+Luk6:20	20	Luk6:20.18		ἡ	hē	THE	G3588	18	T-NSF		Greek	Virtually all manuscripts						
+Luk6:20	20	Luk6:20.19		βασιλεία	basileia	KINGDOM	G0932	19	N-NSF		Greek	Virtually all manuscripts						
+Luk6:20	20	Luk6:20.20		τοῦ	tou	<THE>	G3588	20	T-GSM		Greek	Virtually all manuscripts						
+Luk6:20	20	Luk6:20.21		θεοῦ.¶	theou	OF GOD.	G2316	21	N-GSM-T		Greek	Virtually all manuscripts						
+Luk6:21	21	Luk6:21.01		Μακάριοι	Makarioi	BLESSED [ARE]	G3107	1	A-NPM		Greek	Virtually all manuscripts						
+Luk6:21	21	Luk6:21.02		οἱ	hoi	THOSE	G3588	2	T-NPM		Greek	Virtually all manuscripts						
+Luk6:21	21	Luk6:21.03		πεινῶντες	peinōntes	HUNGERING	G3983	3	V-PAP-NPM		Greek	Virtually all manuscripts						
+Luk6:21	21	Luk6:21.04		νῦν,	nun	NOW,	G3568	4	ADV		Greek	Virtually all manuscripts						
+Luk6:21	21	Luk6:21.05		ὅτι	hoti	FOR	G3754H	5	CONJ		Greek	Virtually all manuscripts						
+Luk6:21	21	Luk6:21.06		χορτασθήσεσθε.¶	chortasthēsesthe	YOU WILL BE FILLED.	G5526	6	V-FPI-2P		Greek	Virtually all manuscripts						
+Luk6:21	21	Luk6:21.07		Μακάριοι	Makarioi	BLESSED [ARE]	G3107	7	A-NPM		Greek	Virtually all manuscripts						
+Luk6:21	21	Luk6:21.08		οἱ	hoi	THOSE	G3588	8	T-NPM		Greek	Virtually all manuscripts						
+Luk6:21	21	Luk6:21.09		κλαίοντες	klaiontes	WEEPING	G2799	9	V-PAP-NPM		Greek	Virtually all manuscripts						
+Luk6:21	21	Luk6:21.10		νῦν,	nun	NOW,	G3568	10	ADV		Greek	Virtually all manuscripts						
+Luk6:21	21	Luk6:21.11		ὅτι	hoti	FOR	G3754H	11	CONJ		Greek	Virtually all manuscripts						
+Luk6:21	21	Luk6:21.12		γελάσετε.¶	gelasete	YOU WILL LAUGH.	G1070	12	V-FAI-2P		Greek	Virtually all manuscripts						
+Luk6:22	22	Luk6:22.01		Μακάριοί	Makarioi	BLESSED	G3107	1	A-NPM		Greek	Virtually all manuscripts						
+Luk6:22	22	Luk6:22.02		ἐστε,	este	ARE YOU	G1510	2	V-PAI-2P		Greek	Virtually all manuscripts						
+Luk6:22	22	Luk6:22.03		ὅταν	hotan	WHEN	G3752	3	CONJ		Greek	Virtually all manuscripts						
+Luk6:22	22	Luk6:22.04		μισήσωσιν	misēsōsin	MAY HATE	G3404	4	V-AAS-3P		Greek	Virtually all manuscripts						
+Luk6:22	22	Luk6:22.05		ὑμᾶς	humas	YOU	G4771	5	P-2AP		Greek	Virtually all manuscripts						
+Luk6:22	22	Luk6:22.06		οἱ	hoi	<THE>	G3588	6	T-NPM		Greek	Virtually all manuscripts						
+Luk6:22	22	Luk6:22.07		ἄνθρωποι	anthrōpoi	MEN	G0444	7	N-NPM		Greek	Virtually all manuscripts						
+Luk6:22	22	Luk6:22.08		καὶ	kai	AND	G2532	8	CONJ		Greek	Virtually all manuscripts						
+Luk6:22	22	Luk6:22.09		ὅταν	hotan	WHEN	G3752	9	CONJ		Greek	Virtually all manuscripts						
+Luk6:22	22	Luk6:22.10		ἀφορίσωσιν	aphorisōsin	THEY MAY EXCLUDE	G0873	10	V-AAS-3P		Greek	Virtually all manuscripts						
+Luk6:22	22	Luk6:22.11		ὑμᾶς	humas	YOU	G4771	11	P-2AP		Greek	Virtually all manuscripts						
+Luk6:22	22	Luk6:22.12		καὶ	kai	AND	G2532	12	CONJ		Greek	Virtually all manuscripts						
+Luk6:22	22	Luk6:22.13		ὀνειδίσωσιν	oneidisōsin	THEY MAY INSULT [YOU]	G3679	13	V-AAS-3P		Greek	Virtually all manuscripts						
+Luk6:22	22	Luk6:22.14		καὶ	kai	AND	G2532	14	CONJ		Greek	Virtually all manuscripts						
+Luk6:22	22	Luk6:22.15		ἐκβάλωσιν	ekbalōsin	THEY MAY CAST OUT	G1544	15	V-2AAS-3P		Greek	Virtually all manuscripts						
+Luk6:22	22	Luk6:22.16		τὸ	to	THE	G3588	16	T-ASN		Greek	Virtually all manuscripts						
+Luk6:22	22	Luk6:22.17		ὄνομα	onoma	NAME	G3686	17	N-ASN		Greek	Virtually all manuscripts						
+Luk6:22	22	Luk6:22.18		ὑμῶν	humōn	OF YOU	G4771	18	P-2GP		Greek	Virtually all manuscripts						
+Luk6:22	22	Luk6:22.19		ὡς	hōs	AS	G5613	19	PRT		Greek	Virtually all manuscripts						
+Luk6:22	22	Luk6:22.20		πονηρὸν	ponēron	EVIL	G4190	20	A-ASN		Greek	Virtually all manuscripts						
+Luk6:22	22	Luk6:22.21		ἕνεκα	heneka	ON ACCOUNT OF	G1752	21	PREP		Greek	Virtually all manuscripts						
+Luk6:22	22	Luk6:22.22		τοῦ	tou	THE	G3588	22	T-GSM		Greek	Virtually all manuscripts						
+Luk6:22	22	Luk6:22.23		υἱοῦ	huiou	SON	G5207	23	N-GSM-T		Greek	Virtually all manuscripts						
+Luk6:22	22	Luk6:22.24		τοῦ	tou	<THE>	G3588	24	T-GSM		Greek	Virtually all manuscripts						
+Luk6:22	22	Luk6:22.25		ἀνθρώπου.	anthrōpou	OF MAN.	G0444	25	N-GSM-T		Greek	Virtually all manuscripts						
+Luk6:23	23	Luk6:23.01		χάρητε	charēte	DO REJOICE	G5463	1	V-2AOM-2P		Greek	Early manuscripts, not common or outlier						
+Luk6:23	23	Luk6:23.02		ἐν	en	IN	G1722	2	PREP		Greek	Virtually all manuscripts						
+Luk6:23	23	Luk6:23.03		ἐκείνῃ	ekeinē	THAT [VERY]	G1565	3	D-DSF		Greek	Virtually all manuscripts						
+Luk6:23	23	Luk6:23.04		τῇ	tē	<THE>	G3588	4	T-DSF		Greek	Virtually all manuscripts						
+Luk6:23	23	Luk6:23.05		ἡμέρᾳ	hēmera	DAY	G2250	5	N-DSF		Greek	Virtually all manuscripts						
+Luk6:23	23	Luk6:23.06		καὶ	kai	AND	G2532	6	CONJ		Greek	Virtually all manuscripts						
+Luk6:23	23	Luk6:23.07		σκιρτήσατε·	skirtēsate	DO LEAP FOR JOY;	G4640	7	V-AAM-2P		Greek	Virtually all manuscripts						
+Luk6:23	23	Luk6:23.08		ἰδοὺ	idou	BEHOLD	G2400	8	INJ		Greek	Virtually all manuscripts						
+Luk6:23	23	Luk6:23.09		γὰρ	gar	FOR	G1063	9	CONJ		Greek	Virtually all manuscripts						
+Luk6:23	23	Luk6:23.10		ὁ	ho	THE	G3588	10	T-NSM		Greek	Virtually all manuscripts						
+Luk6:23	23	Luk6:23.11		μισθὸς	misthos	REWARD	G3408	11	N-NSM		Greek	Virtually all manuscripts						
+Luk6:23	23	Luk6:23.12		ὑμῶν	humōn	OF YOU	G4771	12	P-2GP		Greek	Virtually all manuscripts						
+Luk6:23	23	Luk6:23.13		πολὺς	polus	[IS] GREAT	G4183	13	A-NSM		Greek	Virtually all manuscripts						
+Luk6:23	23	Luk6:23.14		ἐν	en	IN	G1722	14	PREP		Greek	Virtually all manuscripts						
+Luk6:23	23	Luk6:23.15		τῷ	tō	<THE>	G3588	15	T-DSM		Greek	Virtually all manuscripts						
+Luk6:23	23	Luk6:23.16		οὐρανῷ.	ouranō	HEAVEN.	G3772	16	N-DSM		Greek	Virtually all manuscripts						
+Luk6:23	23	Luk6:23.17		κατὰ	kata	ACCORDING TO	G2596	17	PREP		Greek	Virtually all manuscripts						
+Luk6:23	23	Luk6:23.18		τὰ	ta	THE [THINGS]	G3588	18	T-APN		Greek	Early manuscripts, not common or outlier						
+Luk6:23	23	Luk6:23.19		αὐτὰ	auta	OF THEM	G0846	19	P-APN		Greek	Early manuscripts, not common or outlier						
+Luk6:23	23	Luk6:23.20		γὰρ	gar	FOR	G1063	20	CONJ		Greek	Virtually all manuscripts						
+Luk6:23	23	Luk6:23.21		ἐποίουν	epoioun	WERE TREATING	G4160G	21	V-IAI-3P		Greek	Virtually all manuscripts						
+Luk6:23	23	Luk6:23.22		τοῖς	tois	THE	G3588	22	T-DPM		Greek	Virtually all manuscripts						
+Luk6:23	23	Luk6:23.23		προφήταις	prophētais	PROPHETS	G4396	23	N-DPM		Greek	Virtually all manuscripts						
+Luk6:23	23	Luk6:23.24		οἱ	hoi	THE	G3588	24	T-NPM		Greek	Virtually all manuscripts						
+Luk6:23	23	Luk6:23.25		πατέρες	pateres	FATHERS	G3962	25	N-NPM		Greek	Virtually all manuscripts						
+Luk6:23	23	Luk6:23.26		αὐτῶν.¶	autōn	OF THEM.	G0846	26	P-GPM		Greek	Virtually all manuscripts						
+Luk6:24	24	Luk6:24.01		Πλὴν	Plēn	BUT	G4133	1	CONJ		Greek	Virtually all manuscripts						
+Luk6:24	24	Luk6:24.02		οὐαὶ	ouai	WOE	G3759	2	INJ		Greek	Virtually all manuscripts						
+Luk6:24	24	Luk6:24.03		ὑμῖν	humin	TO YOU	G4771	3	P-2DP		Greek	Virtually all manuscripts						
+Luk6:24	24	Luk6:24.04		τοῖς	tois	WHO ARE	G3588	4	T-DPM		Greek	Virtually all manuscripts						
+Luk6:24	24	Luk6:24.05		πλουσίοις,	plousiois	RICH,	G4145	5	A-DPM		Greek	Virtually all manuscripts						
+Luk6:24	24	Luk6:24.06		ὅτι	hoti	FOR	G3754H	6	CONJ		Greek	Virtually all manuscripts						
+Luk6:24	24	Luk6:24.07		ἀπέχετε	apechete	YOU ARE RECEIVING	G0568	7	V-PAI-2P		Greek	Virtually all manuscripts						
+Luk6:24	24	Luk6:24.08		τὴν	tēn	THE	G3588	8	T-ASF		Greek	Virtually all manuscripts						
+Luk6:24	24	Luk6:24.09		παράκλησιν	paraklēsin	COMFORT	G3874	9	N-ASF		Greek	Virtually all manuscripts						
+Luk6:24	24	Luk6:24.10		ὑμῶν.¶	humōn	OF YOU.	G4771	10	P-2GP		Greek	Virtually all manuscripts						
+Luk6:25	25	Luk6:25.01		Οὐαὶ	Ouai	WOE	G3759	1	INJ		Greek	Virtually all manuscripts						
+Luk6:25	25	Luk6:25.02		ὑμῖν	humin	TO YOU	G4771	2	P-2DP		Greek	Virtually all manuscripts						
+Luk6:25	25	Luk6:25.03		οἱ	hoi	WHO [ARE]	G3588	3	T-VPM		Greek	Virtually all manuscripts						
+Luk6:25	25	Luk6:25.04		ἐμπεπλησμένοι	empeplēsmenoi	FILLED	G1705	4	V-RPP-VPM		Greek	Virtually all manuscripts						
+Luk6:25	25	Luk6:25.05		νῦν,	nun	NOW,	G3568	5	ADV		Greek	Early and outlier manuscripts, not common						
+Luk6:25	25	Luk6:25.06		ὅτι	hoti	FOR	G3754H	6	CONJ		Greek	Virtually all manuscripts						
+Luk6:25	25	Luk6:25.07		πεινάσετε.¶	peinasete	YOU WILL HUNGER.	G3983	7	V-FAI-2P		Greek	Virtually all manuscripts						
+Luk6:25	25	Luk6:25.08		Οὐαὶ	Ouai	WOE TO	G3759	8	INJ		Greek	Virtually all manuscripts						
+Luk6:25	25	Luk6:25.09		ὑμῖν	humin	TO YOU	G4771	9	P-2DP		Greek	Common manuscripts, not early or outlier						
+Luk6:25	25	Luk6:25.10		οἱ	hoi	WHO [ARE]	G3588	10	T-VPM		Greek	Virtually all manuscripts						
+Luk6:25	25	Luk6:25.11		γελῶντες	gelōntes	LAUGHING	G1070	11	V-PAP-VPM		Greek	Virtually all manuscripts						
+Luk6:25	25	Luk6:25.12		νῦν,	nun	NOW,	G3568	12	ADV		Greek	Virtually all manuscripts						
+Luk6:25	25	Luk6:25.13		ὅτι	hoti	FOR	G3754H	13	CONJ		Greek	Virtually all manuscripts						
+Luk6:25	25	Luk6:25.14		πενθήσετε	penthēsete	YOU WILL MOURN	G3996	14	V-FAI-2P		Greek	Virtually all manuscripts						
+Luk6:25	25	Luk6:25.15		καὶ	kai	AND	G2532	15	CONJ		Greek	Virtually all manuscripts						
+Luk6:25	25	Luk6:25.16		κλαύσετε.¶	klausete	WILL WEEP.	G2799	16	V-FAI-2P		Greek	Virtually all manuscripts						
+Luk6:26	26	Luk6:26.01		Οὐαὶ	Ouai	WOE TO YOU	G3759	1	INJ		Greek	Virtually all manuscripts						
+Luk6:26	26	Luk6:26.02		ὑμῖν	humin	TO YOU	G4771	2	P-2DP		Greek	Common manuscripts, not early or outlier						
+Luk6:26	26	Luk6:26.03		ὅταν	hotan	WHEN	G3752	3	CONJ		Greek	Virtually all manuscripts						
+Luk6:26	26	Luk6:26.04		ὑμᾶς	humas	OF YOU	G4771	4	P-2AP		Greek	Virtually all manuscripts						
+Luk6:26	26	Luk6:26.05		καλῶς	kalōs	WELL	G2573	5	ADV		Greek	Virtually all manuscripts						
+Luk6:26	26	Luk6:26.06		εἴπωσιν	eipōsin	SPEAK	G2036	6	V-2AAS-3P		Greek	Virtually all manuscripts						
+Luk6:26	26	Luk6:26.07		πάντες	pantes	ALL	G3956	7	A-NPM		Greek	Virtually all manuscripts						
+Luk6:26	26	Luk6:26.08		οἱ	hoi	<THE>	G3588	8	T-NPM		Greek	Virtually all manuscripts						
+Luk6:26	26	Luk6:26.09		ἄνθρωποι·	anthrōpoi	MEN;	G0444	9	N-NPM		Greek	Virtually all manuscripts						
+Luk6:26	26	Luk6:26.10		κατὰ	kata	ACCORDING TO	G2596	10	PREP		Greek	Virtually all manuscripts						
+Luk6:26	26	Luk6:26.11		τὰ	ta	THE [THINGS]	G3588	11	T-APN		Greek	Early manuscripts, not common or outlier						
+Luk6:26	26	Luk6:26.12		αὐτὰ	auta	OF THEM	G0846	12	P-APN		Greek	Early manuscripts, not common or outlier						
+Luk6:26	26	Luk6:26.13		γὰρ	gar	FOR	G1063	13	CONJ		Greek	Virtually all manuscripts						
+Luk6:26	26	Luk6:26.14		ἐποίουν	epoioun	WERE TREATING	G4160G	14	V-IAI-3P		Greek	Virtually all manuscripts						
+Luk6:26	26	Luk6:26.15		τοῖς	tois	THE	G3588	15	T-DPM		Greek	Virtually all manuscripts						
+Luk6:26	26	Luk6:26.16		ψευδοπροφήταις	pseudoprophētais	FALSE PROPHETS	G5578	16	N-DPM		Greek	Virtually all manuscripts						
+Luk6:26	26	Luk6:26.17		οἱ	hoi	THE	G3588	17	T-NPM		Greek	Virtually all manuscripts						
+Luk6:26	26	Luk6:26.18		πατέρες	pateres	FATHERS	G3962	18	N-NPM		Greek	Virtually all manuscripts						
+Luk6:26	26	Luk6:26.19		αὐτῶν.	autōn	OF THEM.	G0846	19	P-GPM		Greek	Virtually all manuscripts						
+Luk6:27	27	Luk6:27.01		ἀλλ᾽	all᾽	BUT	G0235	1	CONJ		Greek	Virtually all manuscripts						
+Luk6:27	27	Luk6:27.02		ὑμῖν	humin	TO YOU	G4771	2	P-2DP		Greek	Virtually all manuscripts						
+Luk6:27	27	Luk6:27.03		λέγω	legō	I SAY	G3004G	3	V-PAI-1S		Greek	Virtually all manuscripts						
+Luk6:27	27	Luk6:27.04		τοῖς	tois	TO THOSE	G3588	4	T-DPM		Greek	Virtually all manuscripts						
+Luk6:27	27	Luk6:27.05		ἀκούουσιν·	akouousin	HEARING:	G0191	5	V-PAP-DPM		Greek	Virtually all manuscripts						
+Luk6:27	27	Luk6:27.06		ἀγαπᾶτε	agapate	DO LOVE	G0025	6	V-PAM-2P		Greek	Virtually all manuscripts						
+Luk6:27	27	Luk6:27.07		τοὺς	tous	THE	G3588	7	T-APM		Greek	Virtually all manuscripts						
+Luk6:27	27	Luk6:27.08		ἐχθροὺς	echthrous	ENEMIES	G2190	8	N-APM		Greek	Virtually all manuscripts						
+Luk6:27	27	Luk6:27.09		ὑμῶν,	humōn	OF YOU,	G4771	9	P-2GP		Greek	Virtually all manuscripts						
+Luk6:27	27	Luk6:27.10		καλῶς	kalōs	GOOD	G2573	10	ADV		Greek	Virtually all manuscripts						
+Luk6:27	27	Luk6:27.11		ποιεῖτε	poieite	DO PERFORM	G4160G	11	V-PAM-2P		Greek	Virtually all manuscripts						
+Luk6:27	27	Luk6:27.12		τοῖς	tois	TO THOSE	G3588	12	T-DPM		Greek	Virtually all manuscripts						
+Luk6:27	27	Luk6:27.13		μισοῦσιν	misousin	HATING	G3404	13	V-PAP-DPM		Greek	Virtually all manuscripts						
+Luk6:27	27	Luk6:27.14		ὑμᾶς,	humas	YOU,	G4771	14	P-2AP		Greek	Virtually all manuscripts						
+Luk6:28	28	Luk6:28.01		εὐλογεῖτε	eulogeite	DO BLESS	G2127	1	V-PAM-2P		Greek	Virtually all manuscripts						
+Luk6:28	28	Luk6:28.02		τοὺς	tous	THOSE	G3588	2	T-APM		Greek	Virtually all manuscripts						
+Luk6:28	28	Luk6:28.03		καταρωμένους	katarōmenous	CURSING	G2672	3	V-PNP-APM		Greek	Virtually all manuscripts						
+Luk6:28	28	Luk6:28.04		ὑμᾶς,	humas	YOU,	G4771	4	P-2AP		Greek	Early manuscripts, not common or outlier						
+Luk6:28	28	Luk6:28.05		καὶ	kai	AND	G2532	5	CONJ		Greek	Common manuscripts, not early or outlier						
+Luk6:28	28	Luk6:28.06		προσεύχεσθε	proseuchesthe	DO PRAY	G4336	6	V-PNM-2P		Greek	Virtually all manuscripts						
+Luk6:28	28	Luk6:28.07		περὶ	peri	FOR	G4012	7	PREP		Greek	Early manuscripts, not common or outlier						
+Luk6:28	28	Luk6:28.08		τῶν	tōn	THOSE	G3588	8	T-GPM		Greek	Virtually all manuscripts						
+Luk6:28	28	Luk6:28.09		ἐπηρεαζόντων	epēreazontōn	MISTREATING	G1908	9	V-PAP-GPM		Greek	Virtually all manuscripts						
+Luk6:28	28	Luk6:28.10		ὑμᾶς.	humas	YOU.	G4771	10	P-2AP		Greek	Virtually all manuscripts						
+Luk6:29	29	Luk6:29.01		τῷ	tō	TO THE [ONE]	G3588	1	T-DSM		Greek	Virtually all manuscripts						
+Luk6:29	29	Luk6:29.02		τύπτοντί	tuptonti	STRIKING	G5180	2	V-PAP-DSM		Greek	Virtually all manuscripts						
+Luk6:29	29	Luk6:29.03		σε	se	YOU	G4771	3	P-2AS		Greek	Virtually all manuscripts						
+Luk6:29	29	Luk6:29.04		ἐπὶ	epi	ON	G1909	4	PREP		Greek	Virtually all manuscripts						
+Luk6:29	29	Luk6:29.05		τὴν	tēn	THE	G3588	5	T-ASF		Greek	Virtually all manuscripts						
+Luk6:29	29	Luk6:29.06		σιαγόνα,	siagona	CHEEK,	G4600	6	N-ASF		Greek	Virtually all manuscripts						
+Luk6:29	29	Luk6:29.07		πάρεχε	pareche	DO OFFER	G3930	7	V-PAM-2S		Greek	Virtually all manuscripts						
+Luk6:29	29	Luk6:29.08		καὶ	kai	ALSO	G2532	8	CONJ		Greek	Virtually all manuscripts						
+Luk6:29	29	Luk6:29.09		τὴν	tēn	THE	G3588	9	T-ASF		Greek	Virtually all manuscripts						
+Luk6:29	29	Luk6:29.10		ἄλλην·	allēn	OTHER;	G0243	10	A-ASF		Greek	Virtually all manuscripts						
+Luk6:29	29	Luk6:29.11		καὶ	kai	AND	G2532	11	CONJ		Greek	Virtually all manuscripts						
+Luk6:29	29	Luk6:29.12		ἀπὸ	apo	FROM	G0575	12	PREP		Greek	Virtually all manuscripts						
+Luk6:29	29	Luk6:29.13		τοῦ	tou	THE [ONE]	G3588	13	T-GSM		Greek	Virtually all manuscripts						
+Luk6:29	29	Luk6:29.14		αἴροντός	airontos	TAKING AWAY	G0142	14	V-PAP-GSM		Greek	Virtually all manuscripts						
+Luk6:29	29	Luk6:29.15		σου	sou	YOUR	G4771	15	P-2GS		Greek	Virtually all manuscripts						
+Luk6:29	29	Luk6:29.16		τὸ	to	<THE>	G3588	16	T-ASN		Greek	Virtually all manuscripts						
+Luk6:29	29	Luk6:29.17		ἱμάτιον	himation	CLOAK	G2440	17	N-ASN		Greek	Virtually all manuscripts						
+Luk6:29	29	Luk6:29.18		καὶ	kai	ALSO	G2532	18	CONJ		Greek	Virtually all manuscripts						
+Luk6:29	29	Luk6:29.19		τὸν	ton	THE	G3588	19	T-ASM		Greek	Virtually all manuscripts						
+Luk6:29	29	Luk6:29.20		χιτῶνα	chitōna	TUNIC	G5509	20	N-ASM		Greek	Virtually all manuscripts						
+Luk6:29	29	Luk6:29.21		μὴ	mē	NOT	G3361	21	PRT-N		Greek	Virtually all manuscripts						
+Luk6:29	29	Luk6:29.22		κωλύσῃς.¶	kōlusēs	MAY DO WITHHOLD.	G2967	22	V-AAS-2S		Greek	Virtually all manuscripts						
+Luk6:30	30	Luk6:30.01		Παντὶ	Panti	TO EVERYONE	G3956	1	A-DSM		Greek	Virtually all manuscripts						
+Luk6:30	30	Luk6:30.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Common and outlier manuscripts, not early						
+Luk6:30	30	Luk6:30.03		τῷ	tō	WHO	G3588	3	T-DSM		Greek	Common and outlier manuscripts, not early						
+Luk6:30	30	Luk6:30.04		αἰτοῦντί	aitounti	IS ASKING	G0154	4	V-PAP-DSM		Greek	Virtually all manuscripts						
+Luk6:30	30	Luk6:30.05		σε	se	YOU	G4771	5	P-2AS		Greek	Virtually all manuscripts						
+Luk6:30	30	Luk6:30.06		δίδου·	didou	DO GIVE;	G1325	6	V-PAM-2S		Greek	Virtually all manuscripts						
+Luk6:30	30	Luk6:30.07		καὶ	kai	AND	G2532	7	CONJ		Greek	Virtually all manuscripts						
+Luk6:30	30	Luk6:30.08		ἀπὸ	apo	FROM	G0575	8	PREP		Greek	Virtually all manuscripts						
+Luk6:30	30	Luk6:30.09		τοῦ	tou	THE [ONE]	G3588	9	T-GSM		Greek	Virtually all manuscripts						
+Luk6:30	30	Luk6:30.10		αἴροντος	airontos	TAKING AWAY	G0142	10	V-PAP-GSM		Greek	Virtually all manuscripts						
+Luk6:30	30	Luk6:30.11		τὰ	ta	WHAT [IS]	G3588	11	T-APN		Greek	Virtually all manuscripts						
+Luk6:30	30	Luk6:30.12		σὰ	sa	YOURS	G4771	12	S-2SAPN		Greek	Virtually all manuscripts	your		σός			
+Luk6:30	30	Luk6:30.13		μὴ	mē	NOT	G3361	13	PRT-N		Greek	Virtually all manuscripts						
+Luk6:30	30	Luk6:30.14		ἀπαίτει.	apaitei	DO ASK [IT] BACK.	G0523	14	V-PAM-2S		Greek	Virtually all manuscripts						
+Luk6:31	31	Luk6:31.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Luk6:31	31	Luk6:31.02		καθὼς	kathōs	EVEN AS	G2531	2	CONJ		Greek	Virtually all manuscripts						
+Luk6:31	31	Luk6:31.03		θέλετε	thelete	YOU DESIRE	G2309	3	V-PAI-2P		Greek	Virtually all manuscripts						
+Luk6:31	31	Luk6:31.04		ἵνα	ina	THAT	G2443	4	CONJ		Greek	Virtually all manuscripts						
+Luk6:31	31	Luk6:31.05		ποιῶσιν	poiōsin	THEY MAY PERFORM	G4160G	5	V-PAS-3P		Greek	Virtually all manuscripts						
+Luk6:31	31	Luk6:31.06		ὑμῖν	humin	TO YOU	G4771	6	P-2DP		Greek	Virtually all manuscripts						
+Luk6:31	31	Luk6:31.07		οἱ	hoi	<THE>	G3588	7	T-NPM		Greek	Virtually all manuscripts						
+Luk6:31	31	Luk6:31.08		ἄνθρωποι,	anthrōpoi	MEN,	G0444	8	N-NPM		Greek	Virtually all manuscripts						
+Luk6:31	31	Luk6:31.09		καὶ	kai	AND	G2532	9	CONJ		Greek	Common and outlier manuscripts, not early						
+Luk6:31	31	Luk6:31.10		ὑμεῖς	humeis	YOU YOURSELVES	G4771	10	P-2NP		Greek	Common and outlier manuscripts, not early						
+Luk6:31	31	Luk6:31.11		ποιεῖτε	poieite	DO PERFORM	G4160G	11	V-PAM-2P		Greek	Virtually all manuscripts						
+Luk6:31	31	Luk6:31.12		αὐτοῖς	autois	TO THEM	G0846	12	P-DPM		Greek	Virtually all manuscripts						
+Luk6:31	31	Luk6:31.13		ὁμοίως.	homoiōs	LIKEWISE.	G3668	13	ADV		Greek	Virtually all manuscripts						
+Luk6:32	32	Luk6:32.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Luk6:32	32	Luk6:32.02		εἰ	ei	IF	G1487G	2	COND		Greek	Virtually all manuscripts						
+Luk6:32	32	Luk6:32.03		ἀγαπᾶτε	agapate	YOU LOVE	G0025	3	V-PAI-2P		Greek	Virtually all manuscripts						
+Luk6:32	32	Luk6:32.04		τοὺς	tous	THOSE	G3588	4	T-APM		Greek	Virtually all manuscripts						
+Luk6:32	32	Luk6:32.05		ἀγαπῶντας	agapōntas	LOVING	G0025	5	V-PAP-APM		Greek	Virtually all manuscripts						
+Luk6:32	32	Luk6:32.06		ὑμᾶς,	humas	YOU,	G4771	6	P-2AP		Greek	Virtually all manuscripts						
+Luk6:32	32	Luk6:32.07		ποία	poia	WHAT	G4169	7	I-NSF		Greek	Virtually all manuscripts						
+Luk6:32	32	Luk6:32.08		ὑμῖν	humin	TO YOU	G4771	8	P-2DP		Greek	Virtually all manuscripts						
+Luk6:32	32	Luk6:32.09		χάρις	charis	CREDIT	G5485	9	N-NSF		Greek	Virtually all manuscripts						
+Luk6:32	32	Luk6:32.10		ἐστίν;	estin	IS IT?	G1510	10	V-PAI-3S		Greek	Virtually all manuscripts						
+Luk6:32	32	Luk6:32.11		καὶ	kai	EVEN	G2532	11	CONJ		Greek	Virtually all manuscripts						
+Luk6:32	32	Luk6:32.12		γὰρ	gar	FOR	G1063	12	CONJ		Greek	Virtually all manuscripts						
+Luk6:32	32	Luk6:32.13		οἱ	hoi	<THE>	G3588	13	T-NPM		Greek	Virtually all manuscripts						
+Luk6:32	32	Luk6:32.14		ἁμαρτωλοὶ	hamartōloi	SINNERS	G0268	14	A-NPM		Greek	Virtually all manuscripts						
+Luk6:32	32	Luk6:32.15		τοὺς	tous	THOSE	G3588	15	T-APM		Greek	Virtually all manuscripts						
+Luk6:32	32	Luk6:32.16		ἀγαπῶντας	agapōntas	LOVING	G0025	16	V-PAP-APM		Greek	Virtually all manuscripts						
+Luk6:32	32	Luk6:32.17		αὐτοὺς	autous	THEM	G0846	17	P-APM		Greek	Virtually all manuscripts						
+Luk6:32	32	Luk6:32.18		ἀγαπῶσιν.	agapōsin	LOVE.	G0025	18	V-PAI-3P		Greek	Virtually all manuscripts						
+Luk6:33	33	Luk6:33.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Luk6:33	33	Luk6:33.02		γὰρ	gar	FOR	G1063	2	CONJ		Greek	Early and outlier manuscripts, not common						
+Luk6:33	33	Luk6:33.03		ἐὰν	ean	IF	G1437	3	COND		Greek	Virtually all manuscripts						
+Luk6:33	33	Luk6:33.04		ἀγαθοποιῆτε	agathopoiēte	YOU SHALL DO GOOD	G0015	4	V-PAS-2P		Greek	Virtually all manuscripts						
+Luk6:33	33	Luk6:33.05		τοὺς	tous	TO THOSE	G3588	5	T-APM		Greek	Virtually all manuscripts						
+Luk6:33	33	Luk6:33.06		ἀγαθοποιοῦντας	agathopoiountas	DOING GOOD TO	G0015	6	V-PAP-APM		Greek	Virtually all manuscripts						
+Luk6:33	33	Luk6:33.07		ὑμᾶς,	humas	YOU,	G4771	7	P-2AP		Greek	Virtually all manuscripts						
+Luk6:33	33	Luk6:33.08		ποία	poia	WHAT	G4169	8	I-NSF		Greek	Virtually all manuscripts						
+Luk6:33	33	Luk6:33.09		ὑμῖν	humin	TO YOU	G4771	9	P-2DP		Greek	Virtually all manuscripts						
+Luk6:33	33	Luk6:33.10		χάρις	charis	CREDIT	G5485	10	N-NSF		Greek	Virtually all manuscripts						
+Luk6:33	33	Luk6:33.11		ἐστίν;	estin	IS IT?	G1510	11	V-PAI-3S		Greek	Virtually all manuscripts						
+Luk6:33	33	Luk6:33.12		καὶ	kai	FOR EVEN	G2532	12	CONJ		Greek	Virtually all manuscripts						
+Luk6:33	33	Luk6:33.13		γὰρ	gar	FOR	G1063	13	CONJ		Greek	Common and outlier manuscripts, not early						
+Luk6:33	33	Luk6:33.14		οἱ	hoi	<THE>	G3588	14	T-NPM		Greek	Virtually all manuscripts						
+Luk6:33	33	Luk6:33.15		ἁμαρτωλοὶ	hamartōloi	SINNERS	G0268	15	A-NPM		Greek	Virtually all manuscripts						
+Luk6:33	33	Luk6:33.16		τὸ	to	THE	G3588	16	T-ASN		Greek	Virtually all manuscripts						
+Luk6:33	33	Luk6:33.17		αὐτὸ	auto	SAME	G0846	17	P-ASN		Greek	Virtually all manuscripts						
+Luk6:33	33	Luk6:33.18		ποιοῦσιν.	poiousin	PERFORM.	G4160G	18	V-PAI-3P		Greek	Virtually all manuscripts						
+Luk6:34	34	Luk6:34.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Luk6:34	34	Luk6:34.02		ἐὰν	ean	IF	G1437	2	COND		Greek	Virtually all manuscripts						
+Luk6:34	34	Luk6:34.03		δανίσητε	danisēte	YOU SHALL LEND [TO THOSE]	G1155	3	V-AAS-2P		Greek	Early manuscripts, not common or outlier						
+Luk6:34	34	Luk6:34.04		παρ᾽	par᾽	FROM	G3844	4	PREP		Greek	Virtually all manuscripts						
+Luk6:34	34	Luk6:34.05		ὧν	hōn	WHOM	G3739	5	R-GPM		Greek	Virtually all manuscripts						
+Luk6:34	34	Luk6:34.06		ἐλπίζετε	elpizete	YOU EXPECT	G1679	6	V-PAI-2P		Greek	Virtually all manuscripts						
+Luk6:34	34	Luk6:34.07		λαβεῖν,	labein	TO RECEIVE ,	G2983	7	V-2AAN		Greek	Early manuscripts, not common or outlier						
+Luk6:34	34	Luk6:34.08		ποία	poia	WHAT	G4169	8	I-NSF		Greek	Virtually all manuscripts						
+Luk6:34	34	Luk6:34.09		ὑμῖν	humin	TO YOU	G4771	9	P-2DP		Greek	Virtually all manuscripts						
+Luk6:34	34	Luk6:34.10		χάρις	charis	CREDIT	G5485	10	N-NSF		Greek	Virtually all manuscripts						
+Luk6:34	34	Luk6:34.11		ἐστίν;	estin	IS IT?	G1510	11	V-PAI-3S		Greek	Virtually all manuscripts						
+Luk6:34	34	Luk6:34.12		καὶ	kai	EVEN	G2532	12	CONJ		Greek	Virtually all manuscripts						
+Luk6:34	34	Luk6:34.13		γὰρ	gar	FOR	G1063	13	CONJ		Greek	Common and outlier manuscripts, not early						
+Luk6:34	34	Luk6:34.14		οἱ	hoi	<THE>	G3588	14	T-NPM		Greek	Common manuscripts, not early or outlier						
+Luk6:34	34	Luk6:34.15		ἁμαρτωλοὶ	hamartōloi	SINNERS	G0268	15	A-NPM		Greek	Virtually all manuscripts						
+Luk6:34	34	Luk6:34.16		ἁμαρτωλοῖς	hamartōlois	TO SINNERS	G0268	16	A-DPM		Greek	Virtually all manuscripts						
+Luk6:34	34	Luk6:34.17		δανίζουσιν	danizousin	LEND	G1155	17	V-PAI-3P		Greek	Virtually all manuscripts						
+Luk6:34	34	Luk6:34.18		ἵνα	ina	THAT	G2443	18	CONJ		Greek	Virtually all manuscripts						
+Luk6:34	34	Luk6:34.19		ἀπολάβωσιν	apolabōsin	THEY MAY RECEIVE	G0618	19	V-2AAS-3P		Greek	Virtually all manuscripts						
+Luk6:34	34	Luk6:34.20		τὰ	ta	THE	G3588	20	T-APN		Greek	Virtually all manuscripts						
+Luk6:34	34	Luk6:34.21		ἴσα.	isa	SAME AMOUNT.	G2470	21	A-APN		Greek	Virtually all manuscripts						
+Luk6:35	35	Luk6:35.01		πλὴν	plēn	BUT	G4133	1	CONJ		Greek	Virtually all manuscripts						
+Luk6:35	35	Luk6:35.02		ἀγαπᾶτε	agapate	DO LOVE	G0025	2	V-PAM-2P		Greek	Virtually all manuscripts						
+Luk6:35	35	Luk6:35.03		τοὺς	tous	THE	G3588	3	T-APM		Greek	Virtually all manuscripts						
+Luk6:35	35	Luk6:35.04		ἐχθροὺς	echthrous	ENEMIES	G2190	4	N-APM		Greek	Virtually all manuscripts						
+Luk6:35	35	Luk6:35.05		ὑμῶν	humōn	OF YOU	G4771	5	P-2GP		Greek	Virtually all manuscripts						
+Luk6:35	35	Luk6:35.06		καὶ	kai	AND	G2532	6	CONJ		Greek	Virtually all manuscripts						
+Luk6:35	35	Luk6:35.07		ἀγαθοποιεῖτε	agathopoieite	DO GOOD	G0015	7	V-PAM-2P		Greek	Virtually all manuscripts						
+Luk6:35	35	Luk6:35.08		καὶ	kai	AND	G2532	8	CONJ		Greek	Virtually all manuscripts						
+Luk6:35	35	Luk6:35.09		δανίζετε	danizete	DO LEND	G1155	9	V-PAM-2P		Greek	Virtually all manuscripts						
+Luk6:35	35	Luk6:35.10		μηδὲν	mēden	NOTHING	G3367	10	A-ASN-N		Greek	Virtually all manuscripts						
+Luk6:35	35	Luk6:35.11		ἀπελπίζοντες·	apelpizontes	EXPECTING IN RETURN;	G0560	11	V-PAP-NPM		Greek	Virtually all manuscripts						
+Luk6:35	35	Luk6:35.12		καὶ	kai	AND	G2532	12	CONJ		Greek	Virtually all manuscripts						
+Luk6:35	35	Luk6:35.13		ἔσται	estai	WILL BE	G1510	13	V-FDI-3S		Greek	Virtually all manuscripts						
+Luk6:35	35	Luk6:35.14		ὁ	ho	THE	G3588	14	T-NSM		Greek	Virtually all manuscripts						
+Luk6:35	35	Luk6:35.15		μισθὸς	misthos	REWARD	G3408	15	N-NSM		Greek	Virtually all manuscripts						
+Luk6:35	35	Luk6:35.16		ὑμῶν	humōn	OF YOU	G4771	16	P-2GP		Greek	Virtually all manuscripts						
+Luk6:35	35	Luk6:35.17		πολύς,	polus	GREAT,	G4183	17	A-NSM		Greek	Virtually all manuscripts						
+Luk6:35	35	Luk6:35.18		καὶ	kai	AND	G2532	18	CONJ		Greek	Virtually all manuscripts						
+Luk6:35	35	Luk6:35.19		ἔσεσθε	esesthe	YOU WILL BE	G1510	19	V-FDI-2P		Greek	Virtually all manuscripts						
+Luk6:35	35	Luk6:35.20		υἱοὶ	huioi	SONS	G5207	20	N-NPM		Greek	Virtually all manuscripts						
+Luk6:35	35	Luk6:35.21		τοῦ	tou	OF THE	G3588	21	T-GSM		Greek	Common manuscripts, not early or outlier						
+Luk6:35	35	Luk6:35.22		ὑψίστου,	hupsistou	MOST HIGH,	G5310	22	A-GSM-S		Greek	Virtually all manuscripts						
+Luk6:35	35	Luk6:35.23		ὅτι	hoti	FOR	G3754H	23	CONJ		Greek	Virtually all manuscripts						
+Luk6:35	35	Luk6:35.24		αὐτὸς	autos	HE HIMSELF	G0846	24	P-NSM		Greek	Virtually all manuscripts						
+Luk6:35	35	Luk6:35.25		χρηστός	chrēstos	KIND	G5543	25	A-NSM		Greek	Virtually all manuscripts						
+Luk6:35	35	Luk6:35.26		ἐστιν	estin	IS	G1510	26	V-PAI-3S		Greek	Virtually all manuscripts						
+Luk6:35	35	Luk6:35.27		ἐπὶ	epi	TO	G1909	27	PREP		Greek	Virtually all manuscripts						
+Luk6:35	35	Luk6:35.28		τοὺς	tous	THE	G3588	28	T-APM		Greek	Virtually all manuscripts						
+Luk6:35	35	Luk6:35.29		ἀχαρίστους	acharistous	UNGRATEFUL	G0884	29	A-APM		Greek	Virtually all manuscripts						
+Luk6:35	35	Luk6:35.30		καὶ	kai	AND	G2532	30	CONJ		Greek	Virtually all manuscripts						
+Luk6:35	35	Luk6:35.31		πονηρούς.¶	ponērous	EVIL.	G4190	31	A-APM		Greek	Virtually all manuscripts						
+Luk6:36	36	Luk6:36.01		Γίνεσθε	Ginesthe	DO BE YOU	G1096	1	V-PNM-2P		Greek	Virtually all manuscripts						
+Luk6:36	36	Luk6:36.02		οὖν	oun	THEREFORE	G3767	2	CONJ		Greek	Common manuscripts, not early or outlier						
+Luk6:36	36	Luk6:36.03		οἰκτίρμονες	oiktirmones	MERCIFUL	G3629	3	A-NPM		Greek	Virtually all manuscripts						
+Luk6:36	36	Luk6:36.04		καθὼς	kathōs	EVEN AS	G2531	4	CONJ		Greek	Virtually all manuscripts						
+Luk6:36	36	Luk6:36.05		καὶ	kai	ALSO	G2532	5	CONJ		Greek	Virtually all manuscripts						
+Luk6:36	36	Luk6:36.06		ὁ	ho	THE	G3588	6	T-NSM		Greek	Virtually all manuscripts						
+Luk6:36	36	Luk6:36.07		πατὴρ	patēr	FATHER	G3962	7	N-NSM-T		Greek	Virtually all manuscripts						
+Luk6:36	36	Luk6:36.08		ὑμῶν	humōn	OF YOU	G4771	8	P-2GP		Greek	Virtually all manuscripts						
+Luk6:36	36	Luk6:36.09		οἰκτίρμων	oiktirmōn	MERCIFUL	G3629	9	A-NSM		Greek	Virtually all manuscripts						
+Luk6:36	36	Luk6:36.10		ἐστίν.	estin	IS.	G1510	10	V-PAI-3S		Greek	Virtually all manuscripts						
+Luk6:37	37	Luk6:37.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Luk6:37	37	Luk6:37.02		μὴ	mē	NOT	G3361	2	PRT-N		Greek	Virtually all manuscripts						
+Luk6:37	37	Luk6:37.03		κρίνετε,	krinete	DO JUDGE,	G2919	3	V-PAM-2P		Greek	Virtually all manuscripts						
+Luk6:37	37	Luk6:37.04		καὶ	kai	THAT	G2532	4	CONJ		Greek	Virtually all manuscripts						
+Luk6:37	37	Luk6:37.05		οὐ	ou	CERTAINLY	G3756	5	PRT-N		Greek	Virtually all manuscripts						
+Luk6:37	37	Luk6:37.06		μὴ	mē	NOT	G3361	6	PRT-N		Greek	Virtually all manuscripts						
+Luk6:37	37	Luk6:37.07		κριθῆτε.	krithēte	YOU MAY BE JUDGED.	G2919	7	V-APS-2P		Greek	Virtually all manuscripts						
+Luk6:37	37	Luk6:37.08		καὶ	kai	AND	G2532	8	CONJ		Greek	Early and outlier manuscripts, not common						
+Luk6:37	37	Luk6:37.09		μὴ	mē	NOT	G3361	9	PRT-N		Greek	Virtually all manuscripts						
+Luk6:37	37	Luk6:37.10		καταδικάζετε,	katadikazete	DO CONDEMN,	G2613	10	V-PAM-2P		Greek	Virtually all manuscripts						
+Luk6:37	37	Luk6:37.11		καὶ	kai	THAT	G2532	11	CONJ		Greek	Virtually all manuscripts						
+Luk6:37	37	Luk6:37.12		οὐ	ou	CERTAINLY	G3756	12	PRT-N		Greek	Virtually all manuscripts						
+Luk6:37	37	Luk6:37.13		μὴ	mē	NOT	G3361	13	PRT-N		Greek	Virtually all manuscripts						
+Luk6:37	37	Luk6:37.14		καταδικασθῆτε.	katadikasthēte	YOU MAY BE CONDEMNED.	G2613	14	V-APS-2P		Greek	Virtually all manuscripts						
+Luk6:37	37	Luk6:37.15		ἀπολύετε,	apoluete	DO FORGIVE,	G0630G	15	V-PAM-2P		Greek	Virtually all manuscripts						
+Luk6:37	37	Luk6:37.16		καὶ	kai	AND	G2532	16	CONJ		Greek	Virtually all manuscripts						
+Luk6:37	37	Luk6:37.17		ἀπολυθήσεσθε.	apoluthēsesthe	YOU WILL BE FORGIVEN.	G0630G	17	V-FPI-2P		Greek	Virtually all manuscripts						
+Luk6:38	38	Luk6:38.01		δίδοτε,	didote	DO GIVE,	G1325	1	V-PAM-2P		Greek	Virtually all manuscripts						
+Luk6:38	38	Luk6:38.02		καὶ	kai	AND	G2532	2	CONJ		Greek	Virtually all manuscripts						
+Luk6:38	38	Luk6:38.03		δοθήσεται	dothēsetai	IT WILL BE GIVEN	G1325	3	V-FPI-3S		Greek	Virtually all manuscripts						
+Luk6:38	38	Luk6:38.04		ὑμῖν.	humin	TO YOU.	G4771	4	P-2DP		Greek	Virtually all manuscripts						
+Luk6:38	38	Luk6:38.05		μέτρον	metron	MEASURE	G3358	5	N-ASN		Greek	Virtually all manuscripts						
+Luk6:38	38	Luk6:38.06		καλὸν	kalon	GOOD	G2570G	6	A-ASN		Greek	Virtually all manuscripts						
+Luk6:38	38	Luk6:38.07		πεπιεσμένον	pepiesmenon	PRESSED DOWN	G4085	7	V-RPP-ASN		Greek	Virtually all manuscripts						
+Luk6:38	38	Luk6:38.08		καὶ	kai	AND	G2532	8	CONJ		Greek	Common manuscripts, not early or outlier						
+Luk6:38	38	Luk6:38.09		σεσαλευμένον	sesaleumenon	SHAKEN TOGETHER	G4531	9	V-RPP-ASN		Greek	Virtually all manuscripts						
+Luk6:38	38	Luk6:38.10		καὶ	kai	AND	G2532	10	CONJ		Greek	Common manuscripts, not early or outlier						
+Luk6:38	38	Luk6:38.11		ὑπερεκχυννόμενον	huperekchunnomenon	RUNNING OVER	G5240	11	V-PPP-ASN		Greek	Virtually all manuscripts						
+Luk6:38	38	Luk6:38.12		δώσουσιν	dōsousin	WILL THEY PUT	G1325	12	V-FAI-3P		Greek	Virtually all manuscripts						
+Luk6:38	38	Luk6:38.13		εἰς	eis	INTO	G1519	13	PREP		Greek	Virtually all manuscripts						
+Luk6:38	38	Luk6:38.14		τὸν	ton	THE	G3588	14	T-ASM		Greek	Virtually all manuscripts						
+Luk6:38	38	Luk6:38.15		κόλπον	kolpon	LAP	G2859	15	N-ASM		Greek	Virtually all manuscripts						
+Luk6:38	38	Luk6:38.16		ὑμῶν·	humōn	OF YOU;	G4771	16	P-2GP		Greek	Virtually all manuscripts						
+Luk6:38	38	Luk6:38.17		ᾧ	hō	WITH WHICH	G3739	17	R-DSN		Greek	Virtually all manuscripts						
+Luk6:38	38	Luk6:38.18		Τῷ	Tō	<THE>	G3588	18	T-DSN		Greek	Common manuscripts, not early or outlier						
+Luk6:38	38	Luk6:38.19		γὰρ	gar	FOR	G1063	19	CONJ		Greek	Virtually all manuscripts						
+Luk6:38	38	Luk6:38.20		αὐτῷ	autō	IT	G0846	20	P-DSN		Greek	Common manuscripts, not early or outlier						
+Luk6:38	38	Luk6:38.21		μέτρῳ	metrō	MEASURE	G3358	21	N-DSN		Greek	Virtually all manuscripts						
+Luk6:38	38	Luk6:38.22		μετρεῖτε,	metreite	YOU MEASURE,	G3354	22	V-PAI-2P		Greek	Virtually all manuscripts						
+Luk6:38	38	Luk6:38.23		ἀντιμετρηθήσεται	antimetrēthēsetai	IT WILL BE RE-MEASURED	G0488	23	V-FPI-3S		Greek	Virtually all manuscripts						
+Luk6:38	38	Luk6:38.24		ὑμῖν.	humin	TO YOU.	G4771	24	P-2DP		Greek	Virtually all manuscripts						
+Luk6:39	39	Luk6:39.01		εἶπεν	eipen	HE SPOKE	G2036	1	V-2AAI-3S		Greek	Virtually all manuscripts						
+Luk6:39	39	Luk6:39.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk6:39	39	Luk6:39.03		καὶ	kai	ALSO	G2532	3	CONJ		Greek	Early and outlier manuscripts, not common						
+Luk6:39	39	Luk6:39.04		παραβολὴν	parabolēn	A PARABLE	G3850	4	N-ASF		Greek	Virtually all manuscripts						
+Luk6:39	39	Luk6:39.05		αὐτοῖς·	autois	TO THEM;	G0846	5	P-DPM		Greek	Virtually all manuscripts						
+Luk6:39	39	Luk6:39.06		μήτι	mēti	SURELY NOT EVER	G3385	6	PRT-N		Greek	Virtually all manuscripts						
+Luk6:39	39	Luk6:39.07		δύναται	dunatai	IS ABLE	G1410	7	V-PNI-3S		Greek	Virtually all manuscripts						
+Luk6:39	39	Luk6:39.08		τυφλὸς	tuphlos	A BLIND [MAN]	G5185	8	A-NSM		Greek	Virtually all manuscripts						
+Luk6:39	39	Luk6:39.09		τυφλὸν	tuphlon	A BLIND [MAN]	G5185	9	A-ASM		Greek	Virtually all manuscripts						
+Luk6:39	39	Luk6:39.10		ὁδηγεῖν;	hodēgein	TO LEAD?	G3594	10	V-PAN		Greek	Virtually all manuscripts						
+Luk6:39	39	Luk6:39.11		οὐχὶ	ouchi	SURELY	G3780	11	PRT-N		Greek	Virtually all manuscripts						
+Luk6:39	39	Luk6:39.12		ἀμφότεροι	amphoteroi	BOTH	G0297	12	A-NPM		Greek	Virtually all manuscripts						
+Luk6:39	39	Luk6:39.13		εἰς	eis	INTO	G1519	13	PREP		Greek	Virtually all manuscripts						
+Luk6:39	39	Luk6:39.14		βόθυνον	bothunon	A PIT	G0999	14	N-ASM		Greek	Virtually all manuscripts						
+Luk6:39	39	Luk6:39.15		ἐμπεσοῦνται;¶	empesountai	WILL FALL IN?	G1706	15	V-FNI-3P		Greek	Early manuscripts, not common or outlier						
+Luk6:40	40	Luk6:40.01		Οὐκ	Ouk	NOT	G3756	1	PRT-N		Greek	Virtually all manuscripts						
+Luk6:40	40	Luk6:40.02		ἔστιν	estin	IS	G1510	2	V-PAI-3S		Greek	Virtually all manuscripts						
+Luk6:40	40	Luk6:40.03		μαθητὴς	mathētēs	A DISCIPLE	G3101	3	N-NSM		Greek	Virtually all manuscripts						
+Luk6:40	40	Luk6:40.04		ὑπὲρ	huper	ABOVE	G5228	4	PREP		Greek	Virtually all manuscripts						
+Luk6:40	40	Luk6:40.05		τὸν	ton	THE	G3588	5	T-ASM		Greek	Virtually all manuscripts						
+Luk6:40	40	Luk6:40.06		διδάσκαλον	didaskalon	TEACHER	G1320	6	N-ASM		Greek	Virtually all manuscripts						
+Luk6:40	40	Luk6:40.07		αὐτοῦ.	autou	OF HIM.	G0846	7	P-GSM		Greek	Common manuscripts, not early or outlier						
+Luk6:40	40	Luk6:40.08		κατηρτισμένος	katērtismenos	FULLY TRAINED	G2675	8	V-RPP-NSM		Greek	Virtually all manuscripts						
+Luk6:40	40	Luk6:40.09		δὲ	de	HOWEVER	G1161	9	CONJ		Greek	Virtually all manuscripts						
+Luk6:40	40	Luk6:40.10		πᾶς	pas	EVERYONE	G3956	10	A-NSM		Greek	Virtually all manuscripts						
+Luk6:40	40	Luk6:40.11		ἔσται	estai	WILL BE	G1510	11	V-FDI-3S		Greek	Virtually all manuscripts						
+Luk6:40	40	Luk6:40.12		ὡς	hōs	LIKE	G5613	12	PRT		Greek	Virtually all manuscripts						
+Luk6:40	40	Luk6:40.13		ὁ	ho	THE	G3588	13	T-NSM		Greek	Virtually all manuscripts						
+Luk6:40	40	Luk6:40.14		διδάσκαλος	didaskalos	TEACHER	G1320	14	N-NSM		Greek	Virtually all manuscripts						
+Luk6:40	40	Luk6:40.15		αὐτοῦ.¶	autou	OF HIM.	G0846	15	P-GSM		Greek	Virtually all manuscripts						
+Luk6:41	41	Luk6:41.01		Τί	Ti	WHY	G5101	1	I-ASN		Greek	Virtually all manuscripts						
+Luk6:41	41	Luk6:41.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk6:41	41	Luk6:41.03		βλέπεις	blepeis	LOOK YOU AT	G0991	3	V-PAI-2S		Greek	Virtually all manuscripts						
+Luk6:41	41	Luk6:41.04		τὸ	to	THE	G3588	4	T-ASN		Greek	Virtually all manuscripts						
+Luk6:41	41	Luk6:41.05		κάρφος	karphos	SPLINTER	G2595	5	N-ASN		Greek	Virtually all manuscripts						
+Luk6:41	41	Luk6:41.06		τὸ	to	THAT [IS]	G3588	6	T-ASN		Greek	Virtually all manuscripts						
+Luk6:41	41	Luk6:41.07		ἐν	en	IN	G1722	7	PREP		Greek	Virtually all manuscripts						
+Luk6:41	41	Luk6:41.08		τῷ	tō	THE	G3588	8	T-DSM		Greek	Virtually all manuscripts						
+Luk6:41	41	Luk6:41.09		ὀφθαλμῷ	ophthalmō	EYE	G3788	9	N-DSM		Greek	Virtually all manuscripts						
+Luk6:41	41	Luk6:41.10		τοῦ	tou	OF THE	G3588	10	T-GSM		Greek	Virtually all manuscripts						
+Luk6:41	41	Luk6:41.11		ἀδελφοῦ	adelphou	BROTHER	G0080	11	N-GSM		Greek	Virtually all manuscripts						
+Luk6:41	41	Luk6:41.12		σου,	sou	OF YOU,	G4771	12	P-2GS		Greek	Virtually all manuscripts						
+Luk6:41	41	Luk6:41.13		τὴν	tēn	<THE>	G3588	13	T-ASF		Greek	Virtually all manuscripts						
+Luk6:41	41	Luk6:41.14		δὲ	de	AND	G1161	14	CONJ		Greek	Virtually all manuscripts						
+Luk6:41	41	Luk6:41.15		δοκὸν	dokon	THE BEAM	G1385	15	N-ASF		Greek	Virtually all manuscripts						
+Luk6:41	41	Luk6:41.16		τὴν	tēn	THAT [IS]	G3588	16	T-ASF		Greek	Virtually all manuscripts						
+Luk6:41	41	Luk6:41.17		ἐν	en	IN	G1722	17	PREP		Greek	Virtually all manuscripts						
+Luk6:41	41	Luk6:41.18		τῷ	tō	THE	G3588	18	T-DSM		Greek	Virtually all manuscripts						
+Luk6:41	41	Luk6:41.19		ἰδίῳ	idiō	OWN	G2398	19	A-DSM		Greek	Virtually all manuscripts						
+Luk6:41	41	Luk6:41.20		ὀφθαλμῷ	ophthalmō	EYE	G3788	20	N-DSM		Greek	Virtually all manuscripts						
+Luk6:41	41	Luk6:41.21		οὐ	ou	NOT	G3756	21	PRT-N		Greek	Virtually all manuscripts						
+Luk6:41	41	Luk6:41.22		κατανοεῖς;	katanoeis	NOTICE?	G2657	22	V-PAI-2S		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.01		ἢ	ē	OR	G2228	1	CONJ		Greek	Common and outlier manuscripts, not early						
+Luk6:42	42	Luk6:42.02		πῶς	pōs	HOW	G4459	2	PRT-I		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.03		δύνασαι	dunasai	ARE YOU ABLE	G1410	3	V-PNI-2S		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.04		λέγειν	legein	TO SAY	G3004G	4	V-PAN		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.05		τῷ	tō	TO THE	G3588	5	T-DSM		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.06		ἀδελφῷ	adelphō	BROTHER	G0080	6	N-DSM		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.07		σου·	sou	OF YOU;	G4771	7	P-2GS		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.08		ἀδελφέ,	adelphe	BROTHER,	G0080	8	N-VSM		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.09		ἄφες	aphes	DO ALLOW [ME]	G0863I	9	V-2AAM-2S		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.10		ἐκβάλω	ekbalō	I MAY CAST OUT	G1544	10	V-2AAS-1S		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.11		τὸ	to	THE	G3588	11	T-ASN		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.12		κάρφος	karphos	SPLINTER	G2595	12	N-ASN		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.13		τὸ	to	THAT [IS]	G3588	13	T-ASN		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.14		ἐν	en	IN	G1722	14	PREP		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.15		τῷ	tō	THE	G3588	15	T-DSM		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.16		ὀφθαλμῷ	ophthalmō	EYE	G3788	16	N-DSM		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.17		σου,	sou	OF YOU,	G4771	17	P-2GS		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.18		αὐτὸς	autos	YOURSELF	G0846	18	P-NSM		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.19		τὴν	tēn	THE	G3588	19	T-ASF		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.20		ἐν	en	IN	G1722	20	PREP		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.21		τῷ	tō	THE	G3588	21	T-DSM		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.22		ὀφθαλμῷ	ophthalmō	EYE	G3788	22	N-DSM		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.23		σου	sou	OF YOU	G4771	23	P-2GS		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.24		δοκὸν	dokon	BEAM	G1385	24	N-ASF		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.25		οὐ	ou	NOT	G3756	25	PRT-N		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.26		βλέπων;	blepōn	SEEING?	G0991	26	V-PAP-NSM		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.27		ὑποκριτά,	hupokrita	HYPOCRITE,	G5273	27	N-VSM		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.28		ἔκβαλε	ekbale	DO CAST OUT	G1544	28	V-2AAM-2S		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.29		πρῶτον	prōton	FIRST	G4413G	29	A-ASN		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.30		τὴν	tēn	THE	G3588	30	T-ASF		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.31		δοκὸν	dokon	BEAM	G1385	31	N-ASF		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.32		ἐκ	ek	FROM	G1537	32	PREP		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.33		τοῦ	tou	THE	G3588	33	T-GSM		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.34		ὀφθαλμοῦ	ophthalmou	EYE	G3788	34	N-GSM		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.35		σου,	sou	OF YOU,	G4771	35	P-2GS		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.36		καὶ	kai	AND	G2532	36	CONJ		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.37		τότε	tote	THEN	G5119	37	ADV		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.38		διαβλέψεις	diablepseis	YOU WILL SEE CLEARLY	G1227	38	V-FAI-2S		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.39		τὸ	to	THE	G3588	39	T-ASN		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.40		κάρφος	karphos	SPLINTER	G2595	40	N-ASN		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.41		τὸ	to	<THE>	G3588	41	T-ASN		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.42		ἐν	en	IN	G1722	42	PREP		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.43		τῷ	tō	THE	G3588	43	T-DSM		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.44		ὀφθαλμῷ	ophthalmō	EYE	G3788	44	N-DSM		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.45		τοῦ	tou	OF THE	G3588	45	T-GSM		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.46		ἀδελφοῦ	adelphou	BROTHER	G0080	46	N-GSM		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.47		σου	sou	OF YOU	G4771	47	P-2GS		Greek	Virtually all manuscripts						
+Luk6:42	42	Luk6:42.48		ἐκβαλεῖν.	ekbalein	TO CAST OUT.	G1544	48	V-2AAN		Greek	Virtually all manuscripts						
+Luk6:43	43	Luk6:43.01		οὐ	ou	NO	G3756	1	PRT-N		Greek	Virtually all manuscripts						
+Luk6:43	43	Luk6:43.02		γάρ	gar	FOR	G1063	2	CONJ		Greek	Virtually all manuscripts						
+Luk6:43	43	Luk6:43.03		ἐστιν	estin	THERE IS	G1510	3	V-PAI-3S		Greek	Virtually all manuscripts						
+Luk6:43	43	Luk6:43.04		δένδρον	dendron	TREE	G1186	4	N-NSN		Greek	Virtually all manuscripts						
+Luk6:43	43	Luk6:43.05		καλὸν	kalon	GOOD	G2570G	5	A-NSN		Greek	Virtually all manuscripts						
+Luk6:43	43	Luk6:43.06		ποιοῦν	poioun	PRODUCING	G4160G	6	V-PAP-NSN		Greek	Virtually all manuscripts				\-		
+Luk6:43	43	Luk6:43.07		καρπὸν	karpon	FRUIT	G2590	7	N-ASM		Greek	Virtually all manuscripts						
+Luk6:43	43	Luk6:43.08		σαπρόν·	sapron	BAD;	G4550	8	A-ASM		Greek	Virtually all manuscripts						
+Luk6:43	43	Luk6:43.09		οὐδὲ	oude	NOR	G3761	9	CONJ-N		Greek	Virtually all manuscripts						
+Luk6:43	43	Luk6:43.10		πάλιν	palin	AGAIN [IS THERE]	G3825	10	ADV		Greek	Early and outlier manuscripts, not common						
+Luk6:43	43	Luk6:43.11		δένδρον	dendron	A TREE	G1186	11	N-NSN		Greek	Virtually all manuscripts						
+Luk6:43	43	Luk6:43.12		σαπρὸν	sapron	BAD	G4550	12	A-NSN		Greek	Virtually all manuscripts						
+Luk6:43	43	Luk6:43.13		ποιοῦν	poioun	PRODUCING	G4160G	13	V-PAP-NSN		Greek	Virtually all manuscripts				\-		
+Luk6:43	43	Luk6:43.14		καρπὸν	karpon	FRUIT	G2590	14	N-ASM		Greek	Virtually all manuscripts						
+Luk6:43	43	Luk6:43.15		καλόν·	kalon	GOOD;	G2570G	15	A-ASM		Greek	Virtually all manuscripts						
+Luk6:44	44	Luk6:44.01		ἕκαστον	hekaston	EACH	G1538	1	A-NSN		Greek	Virtually all manuscripts						
+Luk6:44	44	Luk6:44.02		γὰρ	gar	FOR	G1063	2	CONJ		Greek	Virtually all manuscripts						
+Luk6:44	44	Luk6:44.03		δένδρον	dendron	TREE	G1186	3	N-NSN		Greek	Virtually all manuscripts						
+Luk6:44	44	Luk6:44.04		ἐκ	ek	BY	G1537	4	PREP		Greek	Virtually all manuscripts						
+Luk6:44	44	Luk6:44.05		τοῦ	tou	THE	G3588	5	T-GSM		Greek	Virtually all manuscripts						
+Luk6:44	44	Luk6:44.06		ἰδίου	idiou	OWN	G2398	6	A-GSM		Greek	Virtually all manuscripts						
+Luk6:44	44	Luk6:44.07		καρποῦ	karpou	FRUIT	G2590	7	N-GSM		Greek	Virtually all manuscripts						
+Luk6:44	44	Luk6:44.08		γινώσκεται.	ginōsketai	IS KNOWN.	G1097	8	V-PPI-3S		Greek	Virtually all manuscripts						
+Luk6:44	44	Luk6:44.09		οὐ	ou	NOT	G3756	9	PRT-N		Greek	Virtually all manuscripts						
+Luk6:44	44	Luk6:44.10		γὰρ	gar	FOR	G1063	10	CONJ		Greek	Virtually all manuscripts						
+Luk6:44	44	Luk6:44.11		ἐξ	ex	FROM	G1537	11	PREP		Greek	Virtually all manuscripts						
+Luk6:44	44	Luk6:44.12		ἀκανθῶν	akanthōn	THORNS	G0173	12	N-GPF		Greek	Virtually all manuscripts						
+Luk6:44	44	Luk6:44.13		συλλέγουσιν	sullegousin	DO THEY GATHER	G4816	13	V-PAI-3P		Greek	Virtually all manuscripts						
+Luk6:44	44	Luk6:44.14		σῦκα	suka	FIGS	G4810	14	N-APN		Greek	Virtually all manuscripts						
+Luk6:44	44	Luk6:44.15		οὐδὲ	oude	NOR	G3761	15	CONJ-N		Greek	Virtually all manuscripts						
+Luk6:44	44	Luk6:44.16		ἐκ	ek	FROM	G1537	16	PREP		Greek	Virtually all manuscripts						
+Luk6:44	44	Luk6:44.17		βάτου	batou	A BRAMBLE BUSH	G0942	17	N-GSF		Greek	Virtually all manuscripts						
+Luk6:44	44	Luk6:44.18		σταφυλὴν	staphulēn	GRAPES	G4718	18	N-ASF		Greek	Virtually all manuscripts						
+Luk6:44	44	Luk6:44.19		τρυγῶσιν.¶	trugōsin	GATHER THEY.	G5166	19	V-PAI-3P		Greek	Virtually all manuscripts						
+Luk6:45	45	Luk6:45.01		Ὁ	Ho	THE	G3588	1	T-NSM		Greek	Virtually all manuscripts						
+Luk6:45	45	Luk6:45.02		ἀγαθὸς	agathos	GOOD	G0018	2	A-NSM		Greek	Virtually all manuscripts						
+Luk6:45	45	Luk6:45.03		ἄνθρωπος	anthrōpos	MAN	G0444	3	N-NSM		Greek	Virtually all manuscripts						
+Luk6:45	45	Luk6:45.04		ἐκ	ek	OUT OF	G1537	4	PREP		Greek	Virtually all manuscripts						
+Luk6:45	45	Luk6:45.05		τοῦ	tou	THE	G3588	5	T-GSM		Greek	Virtually all manuscripts						
+Luk6:45	45	Luk6:45.06		ἀγαθοῦ	agathou	GOOD	G0018	6	A-GSM		Greek	Virtually all manuscripts						
+Luk6:45	45	Luk6:45.07		θησαυροῦ	thēsaurou	TREASURE	G2344	7	N-GSM		Greek	Virtually all manuscripts						
+Luk6:45	45	Luk6:45.08		τῆς	tēs	OF THE	G3588	8	T-GSF		Greek	Virtually all manuscripts						
+Luk6:45	45	Luk6:45.09		καρδίας	kardias	[HIS] HEART	G2588	9	N-GSF		Greek	Virtually all manuscripts						
+Luk6:45	45	Luk6:45.10		αὐτοῦ	autou	OF HIM	G0846	10	P-GSM		Greek	Common and outlier manuscripts, not early						
+Luk6:45	45	Luk6:45.11		προφέρει	propherei	BRINGS FORTH	G4393	11	V-PAI-3S		Greek	Virtually all manuscripts						
+Luk6:45	45	Luk6:45.12		τὸ	to	THAT WHICH [IS]	G3588	12	T-ASN		Greek	Virtually all manuscripts						
+Luk6:45	45	Luk6:45.13		ἀγαθόν,	agathon	GOOD,	G0018	13	A-ASN		Greek	Virtually all manuscripts						
+Luk6:45	45	Luk6:45.14		καὶ	kai	AND	G2532	14	CONJ		Greek	Virtually all manuscripts						
+Luk6:45	45	Luk6:45.15		ὁ	ho	THE	G3588	15	T-NSM		Greek	Virtually all manuscripts						
+Luk6:45	45	Luk6:45.16		πονηρὸς	ponēros	EVIL	G4190	16	A-NSM		Greek	Virtually all manuscripts						
+Luk6:45	45	Luk6:45.17		ἄνθρωπος	anthrōpos	MAN	G0444	17	N-NSM		Greek	Common manuscripts, not early or outlier						
+Luk6:45	45	Luk6:45.18		ἐκ	ek	OUT OF	G1537	18	PREP		Greek	Virtually all manuscripts						
+Luk6:45	45	Luk6:45.19		τοῦ	tou	THE	G3588	19	T-GSM		Greek	Virtually all manuscripts						
+Luk6:45	45	Luk6:45.20		πονηροῦ	ponērou	EVIL	G4190	20	A-GSM		Greek	Virtually all manuscripts						
+Luk6:45	45	Luk6:45.21		θησαυροῦ	thēsaurou	TREASURE	G2344	21	N-GSM		Greek	Common manuscripts, not early or outlier						
+Luk6:45	45	Luk6:45.22		τῆς	tēs	THE	G3588	22	T-GSF		Greek	Common manuscripts, not early or outlier						
+Luk6:45	45	Luk6:45.23		καρδίας	kardias	HEART	G2588	23	N-GSF		Greek	Common manuscripts, not early or outlier						
+Luk6:45	45	Luk6:45.24		αὑτοῦ	hautou	HIS OWN	G1438	24	F-3GSM		Greek	Common manuscripts, not early or outlier						
+Luk6:45	45	Luk6:45.25		προφέρει	propherei	BRINGS FORTH	G4393	25	V-PAI-3S		Greek	Virtually all manuscripts						
+Luk6:45	45	Luk6:45.26		τὸ	to	THAT WHICH [IS]	G3588	26	T-ASN		Greek	Virtually all manuscripts						
+Luk6:45	45	Luk6:45.27		πονηρόν·	ponēron	EVIL;	G4190	27	A-ASN		Greek	Virtually all manuscripts						
+Luk6:45	45	Luk6:45.28		ἐκ	ek	OUT OF	G1537	28	PREP		Greek	Virtually all manuscripts						
+Luk6:45	45	Luk6:45.29		γὰρ	gar	FOR	G1063	29	CONJ		Greek	Virtually all manuscripts						
+Luk6:45	45	Luk6:45.30		τοῦ	tou	OF THE	G3588	30	T-GSN		Greek	Common manuscripts, not early or outlier						
+Luk6:45	45	Luk6:45.31		περισσεύματος	perisseumatos	OVERFLOW	G4051	31	N-GSN		Greek	Virtually all manuscripts						
+Luk6:45	45	Luk6:45.32		τῆς	tēs	<THE>	G3588	32	T-GSF		Greek	Common manuscripts, not early or outlier						
+Luk6:45	45	Luk6:45.33		καρδίας	kardias	OF HIS HEART	G2588	33	N-GSF		Greek	Virtually all manuscripts						
+Luk6:45	45	Luk6:45.34		λαλεῖ	lalei	SPEAKS	G2980	34	V-PAI-3S		Greek	Virtually all manuscripts						
+Luk6:45	45	Luk6:45.35		τὸ	to	THE	G3588	35	T-NSN		Greek	Virtually all manuscripts						
+Luk6:45	45	Luk6:45.36		στόμα	stoma	MOUTH	G4750	36	N-NSN		Greek	Virtually all manuscripts						
+Luk6:45	45	Luk6:45.37		αὐτοῦ.	autou	OF HIM.	G0846	37	P-GSM		Greek	Virtually all manuscripts						
+Luk6:46	46	Luk6:46.01		τί	ti	WHY	G5101	1	I-ASN		Greek	Virtually all manuscripts						
+Luk6:46	46	Luk6:46.02		δέ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk6:46	46	Luk6:46.03		με	me	ME	G3165	3	P-1AS		Greek	Virtually all manuscripts						
+Luk6:46	46	Luk6:46.04		καλεῖτε·	kaleite	DO YOU CALL:	G2564G	4	V-PAI-2P		Greek	Virtually all manuscripts						
+Luk6:46	46	Luk6:46.05		κύριε	kurie	LORD	G2962G	5	N-VSM-T		Greek	Virtually all manuscripts						
+Luk6:46	46	Luk6:46.06		κύριε,	kurie	LORD,	G2962G	6	N-VSM-T		Greek	Virtually all manuscripts						
+Luk6:46	46	Luk6:46.07		καὶ	kai	AND	G2532	7	CONJ		Greek	Virtually all manuscripts						
+Luk6:46	46	Luk6:46.08		οὐ	ou	NOT	G3756	8	PRT-N		Greek	Virtually all manuscripts						
+Luk6:46	46	Luk6:46.09		ποιεῖτε	poieite	DO	G4160G	9	V-PAI-2P		Greek	Virtually all manuscripts						
+Luk6:46	46	Luk6:46.10		ἃ	ha	WHAT	G3739	10	R-APN		Greek	Virtually all manuscripts						
+Luk6:46	46	Luk6:46.11		λέγω;¶	legō	I SAY?	G3004G	11	V-PAI-1S		Greek	Virtually all manuscripts						
+Luk6:47	47	Luk6:47.01		Πᾶς	Pas	EVERYONE	G3956	1	A-NSM		Greek	Virtually all manuscripts						
+Luk6:47	47	Luk6:47.02		ὁ	ho	WHO	G3588	2	T-NSM		Greek	Virtually all manuscripts						
+Luk6:47	47	Luk6:47.03		ἐρχόμενος	erchomenos	IS COMING	G2064	3	V-PNP-NSM		Greek	Virtually all manuscripts						
+Luk6:47	47	Luk6:47.04		πρός	pros	TO	G4314	4	PREP		Greek	Virtually all manuscripts						
+Luk6:47	47	Luk6:47.05		με	me	ME	G3165	5	P-1AS		Greek	Virtually all manuscripts						
+Luk6:47	47	Luk6:47.06		καὶ	kai	AND	G2532	6	CONJ		Greek	Virtually all manuscripts						
+Luk6:47	47	Luk6:47.07		ἀκούων	akouōn	HEARING	G0191	7	V-PAP-NSM		Greek	Virtually all manuscripts						
+Luk6:47	47	Luk6:47.08		μου	mou	OF MINE	G3165	8	P-1GS		Greek	Virtually all manuscripts						
+Luk6:47	47	Luk6:47.09		τῶν	tōn	THE	G3588	9	T-GPM		Greek	Virtually all manuscripts						
+Luk6:47	47	Luk6:47.10		λόγων	logōn	WORDS	G3056	10	N-GPM		Greek	Virtually all manuscripts						
+Luk6:47	47	Luk6:47.11		καὶ	kai	AND	G2532	11	CONJ		Greek	Virtually all manuscripts						
+Luk6:47	47	Luk6:47.12		ποιῶν	poiōn	DOING	G4160G	12	V-PAP-NSM		Greek	Virtually all manuscripts						
+Luk6:47	47	Luk6:47.13		αὐτούς,	autous	THEM,	G0846	13	P-APM		Greek	Virtually all manuscripts						
+Luk6:47	47	Luk6:47.14		ὑποδείξω	hupodeixō	I WILL SHOW	G5263	14	V-FAI-1S		Greek	Virtually all manuscripts						
+Luk6:47	47	Luk6:47.15		ὑμῖν	humin	YOU	G4771	15	P-2DP		Greek	Virtually all manuscripts						
+Luk6:47	47	Luk6:47.16		τίνι	tini	TO WHOM	G5101	16	I-DSM		Greek	Virtually all manuscripts						
+Luk6:47	47	Luk6:47.17		ἐστὶν	estin	HE IS	G1510	17	V-PAI-3S		Greek	Virtually all manuscripts						
+Luk6:47	47	Luk6:47.18		ὅμοιος.	homoios	LIKE.	G3664	18	A-NSM		Greek	Virtually all manuscripts						
+Luk6:48	48	Luk6:48.01		ὅμοιός	homoios	LIKE	G3664	1	A-NSM		Greek	Virtually all manuscripts						
+Luk6:48	48	Luk6:48.02		ἐστιν	estin	HE IS	G1510	2	V-PAI-3S		Greek	Virtually all manuscripts						
+Luk6:48	48	Luk6:48.03		ἀνθρώπῳ	anthrōpō	TO A MAN	G0444	3	N-DSM		Greek	Virtually all manuscripts						
+Luk6:48	48	Luk6:48.04		οἰκοδομοῦντι	oikodomounti	BUILDING	G3618	4	V-PAP-DSM		Greek	Virtually all manuscripts						
+Luk6:48	48	Luk6:48.05		οἰκίαν	oikian	A HOUSE	G3614G	5	N-ASF		Greek	Virtually all manuscripts						
+Luk6:48	48	Luk6:48.06		ὃς	hos	WHO	G3739	6	R-NSM		Greek	Virtually all manuscripts						
+Luk6:48	48	Luk6:48.07		ἔσκαψεν	eskapsen	DUG	G4626	7	V-AAI-3S		Greek	Virtually all manuscripts						
+Luk6:48	48	Luk6:48.08		καὶ	kai	AND	G2532	8	CONJ		Greek	Virtually all manuscripts						
+Luk6:48	48	Luk6:48.09		ἐβάθυνεν	ebathunen	HE DEEPENED	G0900	9	V-AAI-3S		Greek	Virtually all manuscripts						
+Luk6:48	48	Luk6:48.10		καὶ	kai	AND	G2532	10	CONJ		Greek	Virtually all manuscripts						
+Luk6:48	48	Luk6:48.11		ἔθηκεν	ethēken	HE LAID	G5087	11	V-AAI-3S		Greek	Virtually all manuscripts						
+Luk6:48	48	Luk6:48.12		θεμέλιον	themelion	A FOUNDATION	G2310	12	N-ASM		Greek	Virtually all manuscripts						
+Luk6:48	48	Luk6:48.13		ἐπὶ	epi	ON	G1909	13	PREP		Greek	Virtually all manuscripts						
+Luk6:48	48	Luk6:48.14		τὴν	tēn	THE	G3588	14	T-ASF		Greek	Virtually all manuscripts						
+Luk6:48	48	Luk6:48.15		πέτραν.	petran	ROCK.	G4073	15	N-ASF		Greek	Virtually all manuscripts						
+Luk6:48	48	Luk6:48.16		πλημμύρης	plēmmurēs	WHEN A FLOOD	G4132	16	N-GSF		Greek	Virtually all manuscripts						
+Luk6:48	48	Luk6:48.17		δὲ	de	THEN	G1161	17	CONJ		Greek	Virtually all manuscripts						
+Luk6:48	48	Luk6:48.18		γενομένης	genomenēs	HAVING COME	G1096	18	V-2ADP-GSF		Greek	Virtually all manuscripts						
+Luk6:48	48	Luk6:48.19		προσέρηξεν	proserēxen	BURST UPON	G4366	19	V-AAI-3S		Greek	Virtually all manuscripts						
+Luk6:48	48	Luk6:48.20		ὁ	ho	THE	G3588	20	T-NSM		Greek	Virtually all manuscripts						
+Luk6:48	48	Luk6:48.21		ποταμὸς	potamos	STREAM	G4215	21	N-NSM		Greek	Virtually all manuscripts						
+Luk6:48	48	Luk6:48.22		τῇ	tē	THE	G3588	22	T-DSF		Greek	Virtually all manuscripts						
+Luk6:48	48	Luk6:48.23		οἰκίᾳ	oikia	HOUSE	G3614G	23	N-DSF		Greek	Virtually all manuscripts						
+Luk6:48	48	Luk6:48.24		ἐκείνῃ,	ekeinē	THAT,	G1565	24	D-DSF		Greek	Virtually all manuscripts						
+Luk6:48	48	Luk6:48.25		καὶ	kai	AND	G2532	25	CONJ		Greek	Virtually all manuscripts						
+Luk6:48	48	Luk6:48.26		οὐκ	ouk	NOT	G3756	26	PRT-N		Greek	Virtually all manuscripts						
+Luk6:48	48	Luk6:48.27		ἴσχυσεν	ischusen	WAS ABLE	G2480	27	V-AAI-3S		Greek	Virtually all manuscripts						
+Luk6:48	48	Luk6:48.28		σαλεῦσαι	saleusai	TO SHAKE	G4531	28	V-AAN		Greek	Virtually all manuscripts						
+Luk6:48	48	Luk6:48.29		αὐτὴν	autēn	IT	G0846	29	P-ASF		Greek	Virtually all manuscripts						
+Luk6:48	48	Luk6:48.30		διὰ	dia	BECAUSE	G1223	30	PREP		Greek	Early manuscripts, not common or outlier						
+Luk6:48	48	Luk6:48.31		τὸ	to	<THE>	G3588	31	T-ASN		Greek	Early and outlier manuscripts, not common						
+Luk6:48	48	Luk6:48.32		καλῶς	kalōs	WELL	G2573	32	ADV		Greek	Early and outlier manuscripts, not common						
+Luk6:48	48	Luk6:48.33		οἰκοδομῆσθαι	oikodomēsthai	TO HAVE BEEN BUILT	G3618	33	V-RPN		Greek	Early manuscripts, not common or outlier						
+Luk6:48	48	Luk6:48.34		αὐτήν	autēn	IT	G0846	34	P-ASF		Greek	Early and outlier manuscripts, not common						
+Luk6:48	48	Luk6:48.35		ἐπὶ	epi	UPON	G1909	35	PREP		Greek	Common manuscripts, not early or outlier						
+Luk6:48	48	Luk6:48.36		τὴν	tēn	THE	G3588	36	T-ASF		Greek	Common manuscripts, not early or outlier						
+Luk6:48	48	Luk6:48.37		πέτραν.¶	petran	ROCK.	G4073	37	N-ASF		Greek	Common manuscripts, not early or outlier						
+Luk6:49	49	Luk6:49.01		Ὁ	Ho	THE [ONE]	G3588	1	T-NSM			Virtually all manuscripts						
+Luk6:49	49	Luk6:49.02		δὲ	de	HOWEVER	G1161	2	CONJ			Virtually all manuscripts						
+Luk6:49	49	Luk6:49.03		ἀκούσας	akousas	HAVING HEARD	G0191	3	V-AAP-NSM			Virtually all manuscripts						
+Luk6:49	49	Luk6:49.04		καὶ	kai	AND	G2532	4	CONJ			Virtually all manuscripts						
+Luk6:49	49	Luk6:49.05		μὴ	mē	NOT	G3361	5	PRT-N			Virtually all manuscripts						
+Luk6:49	49	Luk6:49.06		ποιήσας	poiēsas	HAVING DONE	G4160G	6	V-AAP-NSM			Virtually all manuscripts						
+Luk6:49	49	Luk6:49.07		ὅμοιός	homoios	LIKE	G3664	7	A-NSM			Virtually all manuscripts						
+Luk6:49	49	Luk6:49.08		ἐστιν	estin	IT IS	G1510	8	V-PAI-3S			Virtually all manuscripts						
+Luk6:49	49	Luk6:49.09		ἀνθρώπῳ	anthrōpō	TO A MAN	G0444	9	N-DSM			Virtually all manuscripts						
+Luk6:49	49	Luk6:49.10		οἰκοδομήσαντι	oikodomēsanti	HAVING BUILT	G3618	10	V-AAP-DSM			Virtually all manuscripts						
+Luk6:49	49	Luk6:49.11		οἰκίαν	oikian	A HOUSE	G3614G	11	N-ASF			Virtually all manuscripts						
+Luk6:49	49	Luk6:49.12		ἐπὶ	epi	ON	G1909	12	PREP			Virtually all manuscripts						
+Luk6:49	49	Luk6:49.13		τὴν	tēn	THE	G3588	13	T-ASF			Virtually all manuscripts						
+Luk6:49	49	Luk6:49.14		γῆν	gēn	GROUND	G1093I	14	N-ASF			Virtually all manuscripts						
+Luk6:49	49	Luk6:49.15		χωρὶς	chōris	WITHOUT	G5565	15	PREP			Virtually all manuscripts						
+Luk6:49	49	Luk6:49.16		θεμελίου	themeliou	A FOUNDATION	G2310	16	N-GSM			Virtually all manuscripts						
+Luk6:49	49	Luk6:49.17		ᾗ	hē	ON WHICH	G3739	17	R-DSF			Virtually all manuscripts						
+Luk6:49	49	Luk6:49.18		προσέρηξεν	proserēxen	BURST	G4366	18	V-AAI-3S			Virtually all manuscripts						
+Luk6:49	49	Luk6:49.19		ὁ	ho	THE	G3588	19	T-NSM			Virtually all manuscripts						
+Luk6:49	49	Luk6:49.20		ποταμός,	potamos	STREAM,	G4215	20	N-NSM			Virtually all manuscripts						
+Luk6:49	49	Luk6:49.21		καὶ	kai	AND	G2532	21	CONJ			Virtually all manuscripts						
+Luk6:49	49	Luk6:49.22		εὐθὺς	euthus	IMMEDIATELY	G2112	22	ADV			Virtually all manuscripts						
+Luk6:49	49	Luk6:49.23		συνέπεσεν,	sunepesen	IT FELL,	G6081	23	V-2AAI-3S			Early manuscripts, not common or outlier						
+Luk6:49	49	Luk6:49.24		καὶ	kai	AND	G2532	24	CONJ			Virtually all manuscripts						
+Luk6:49	49	Luk6:49.25		ἐγένετο	egeneto	WAS	G1096	25	V-2ADI-3S			Virtually all manuscripts						
+Luk6:49	49	Luk6:49.26		τὸ	to	THE	G3588	26	T-NSN			Virtually all manuscripts						
+Luk6:49	49	Luk6:49.27		ῥῆγμα	rhēgma	RUIN	G4485	27	N-NSN			Virtually all manuscripts						
+Luk6:49	49	Luk6:49.28		τῆς	tēs	OF THE	G3588	28	T-GSF			Virtually all manuscripts						
+Luk6:49	49	Luk6:49.29		οἰκίας	oikias	HOUSE	G3614G	29	N-GSF			Virtually all manuscripts						
+Luk6:49	49	Luk6:49.30		ἐκείνης	ekeinēs	THAT	G1565	30	D-GSF			Virtually all manuscripts						
+Luk6:49	49	Luk6:49.31		μέγα.¶	mega	GREAT [ONE].	G3173	31	A-NSN			Virtually all manuscripts						

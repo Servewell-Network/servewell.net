@@ -1,0 +1,549 @@
+verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	punctuation	language	source	root_gloss	root_translit	root_script	substitution	sense	meaning_variants
+Rom1:1	1	Rom1:1.01		Παῦλος	Paulos	PAUL	G3972G	1	N-NSM-P		Greek	Virtually all manuscripts						
+Rom1:1	1	Rom1:1.02		δοῦλος	doulos	A SERVANT	G1401	2	N-NSM		Greek	Virtually all manuscripts						
+Rom1:1	1	Rom1:1.03		Χριστοῦ	Christou	OF CHRIST	G5547	3	N-GSM-T		Greek	Virtually all manuscripts						
+Rom1:1	1	Rom1:1.04		Ἰησοῦ,	Iēsou	JESUS	G2424G	4	N-GSM-P		Greek	Virtually all manuscripts						
+Rom1:1	1	Rom1:1.05		κλητὸς	klētos	A CALLED	G2822	5	A-NSM		Greek	Virtually all manuscripts						
+Rom1:1	1	Rom1:1.06		ἀπόστολος	apostolos	APOSTLE	G0652	6	N-NSM		Greek	Virtually all manuscripts						
+Rom1:1	1	Rom1:1.07		ἀφωρισμένος	aphōrismenos	SET APART	G0873	7	V-RPP-NSM		Greek	Virtually all manuscripts						
+Rom1:1	1	Rom1:1.08		εἰς	eis	FOR	G1519	8	PREP		Greek	Virtually all manuscripts						
+Rom1:1	1	Rom1:1.09		εὐαγγέλιον	euangelion	[THE] GOSPEL	G2098	9	N-ASN		Greek	Virtually all manuscripts						
+Rom1:1	1	Rom1:1.10		θεοῦ,	theou	OF GOD,	G2316	10	N-GSM-T		Greek	Virtually all manuscripts						
+Rom1:2	2	Rom1:2.01		ὃ	ho	WHICH	G3739	1	R-ASN		Greek	Virtually all manuscripts						
+Rom1:2	2	Rom1:2.02		προεπηγγείλατο	proepēngeilato	HE PROMISED BEFOREHAND	G4279	2	V-ADI-3S		Greek	Virtually all manuscripts						
+Rom1:2	2	Rom1:2.03		διὰ	dia	THROUGH	G1223	3	PREP		Greek	Virtually all manuscripts						
+Rom1:2	2	Rom1:2.04		τῶν	tōn	THE	G3588	4	T-GPM		Greek	Virtually all manuscripts						
+Rom1:2	2	Rom1:2.05		προφητῶν	prophētōn	PROPHETS	G4396	5	N-GPM		Greek	Virtually all manuscripts						
+Rom1:2	2	Rom1:2.06		αὐτοῦ	autou	OF HIM	G0846	6	P-GSM		Greek	Virtually all manuscripts						
+Rom1:2	2	Rom1:2.07		ἐν	en	IN	G1722	7	PREP		Greek	Virtually all manuscripts						
+Rom1:2	2	Rom1:2.08		γραφαῖς	graphais	[THE] SCRIPTURES	G1124	8	N-DPF		Greek	Virtually all manuscripts						
+Rom1:2	2	Rom1:2.09		ἁγίαις	hagiais	HOLY	G0040G	9	A-DPF		Greek	Virtually all manuscripts						
+Rom1:3	3	Rom1:3.01		περὶ	peri	CONCERNING	G4012	1	PREP		Greek	Virtually all manuscripts						
+Rom1:3	3	Rom1:3.02		τοῦ	tou	THE	G3588	2	T-GSM		Greek	Virtually all manuscripts						
+Rom1:3	3	Rom1:3.03		υἱοῦ	huiou	SON	G5207	3	N-GSM		Greek	Virtually all manuscripts						
+Rom1:3	3	Rom1:3.04		αὐτοῦ,	autou	OF HIM,	G0846	4	P-GSM		Greek	Virtually all manuscripts						
+Rom1:3	3	Rom1:3.05		τοῦ	tou	WHO	G3588	5	T-GSM		Greek	Virtually all manuscripts						
+Rom1:3	3	Rom1:3.06		γενομένου	genomenou	HAVING COME	G1096	6	V-2ADP-GSM		Greek	Virtually all manuscripts						
+Rom1:3	3	Rom1:3.07		ἐκ	ek	OF [THE]	G1537	7	PREP		Greek	Virtually all manuscripts						
+Rom1:3	3	Rom1:3.08		σπέρματος	spermatos	SEED	G4690G	8	N-GSN		Greek	Virtually all manuscripts						
+Rom1:3	3	Rom1:3.09		Δαυὶδ	Dauid	OF DAVID	G1138	9	N-GSM-P		Greek	Virtually all manuscripts						
+Rom1:3	3	Rom1:3.10		κατὰ	kata	ACCORDING TO	G2596	10	PREP		Greek	Virtually all manuscripts						
+Rom1:3	3	Rom1:3.11		σάρκα,	sarka	FLESH,	G4561	11	N-ASF		Greek	Virtually all manuscripts						
+Rom1:4	4	Rom1:4.01		τοῦ	tou	WHO	G3588	1	T-GSM		Greek	Virtually all manuscripts						
+Rom1:4	4	Rom1:4.02		ὁρισθέντος	horisthentos	HAVING BEEN DECLARED	G3724	2	V-APP-GSM		Greek	Virtually all manuscripts						
+Rom1:4	4	Rom1:4.03		υἱοῦ	huiou	SON	G5207	3	N-GSM		Greek	Virtually all manuscripts						
+Rom1:4	4	Rom1:4.04		θεοῦ	theou	OF GOD	G2316	4	N-GSM-T		Greek	Virtually all manuscripts						
+Rom1:4	4	Rom1:4.05		ἐν	en	IN	G1722	5	PREP		Greek	Virtually all manuscripts						
+Rom1:4	4	Rom1:4.06		δυνάμει	dunamei	POWER	G1411	6	N-DSF		Greek	Virtually all manuscripts						
+Rom1:4	4	Rom1:4.07		κατὰ	kata	ACCORDING TO [THE]	G2596	7	PREP		Greek	Virtually all manuscripts						
+Rom1:4	4	Rom1:4.08		πνεῦμα	pneuma	SPIRIT	G4151G	8	N-ASN		Greek	Virtually all manuscripts						
+Rom1:4	4	Rom1:4.09		ἁγιωσύνης	hagiōsunēs	OF HOLINESS	G0042	9	N-GSF		Greek	Virtually all manuscripts						
+Rom1:4	4	Rom1:4.10		ἐξ	ex	BY	G1537	10	PREP		Greek	Virtually all manuscripts						
+Rom1:4	4	Rom1:4.11		ἀναστάσεως	anastaseōs	RESURRECTION	G0386	11	N-GSF		Greek	Virtually all manuscripts						
+Rom1:4	4	Rom1:4.12		νεκρῶν,	nekrōn	[FROM THE] DEAD,	G3498	12	A-GPM		Greek	Virtually all manuscripts						
+Rom1:4	4	Rom1:4.13		Ἰησοῦ	Iēsou	JESUS	G2424G	13	N-GSM-P		Greek	Virtually all manuscripts						
+Rom1:4	4	Rom1:4.14		Χριστοῦ	Christou	CHRIST	G5547	14	N-GSM-T		Greek	Virtually all manuscripts						
+Rom1:4	4	Rom1:4.15		τοῦ	tou	THE	G3588	15	T-GSM		Greek	Virtually all manuscripts						
+Rom1:4	4	Rom1:4.16		κυρίου	kuriou	LORD	G2962G	16	N-GSM-T		Greek	Virtually all manuscripts						
+Rom1:4	4	Rom1:4.17		ἡμῶν,	hēmōn	OF US,	G3165	17	P-1GP		Greek	Virtually all manuscripts						
+Rom1:5	5	Rom1:5.01		δι᾽	di᾽	THROUGH	G1223	1	PREP		Greek	Virtually all manuscripts						
+Rom1:5	5	Rom1:5.02		οὗ	hou	WHOM	G3739	2	R-GSM		Greek	Virtually all manuscripts						
+Rom1:5	5	Rom1:5.03		ἐλάβομεν	elabomen	WE HAVE RECEIVED	G2983	3	V-2AAI-1P		Greek	Virtually all manuscripts						
+Rom1:5	5	Rom1:5.04		χάριν	charin	GRACE	G5485	4	N-ASF		Greek	Virtually all manuscripts						
+Rom1:5	5	Rom1:5.05		καὶ	kai	AND	G2532	5	CONJ		Greek	Virtually all manuscripts						
+Rom1:5	5	Rom1:5.06		ἀποστολὴν	apostolēn	APOSTLESHIP	G0651	6	N-ASF		Greek	Virtually all manuscripts						
+Rom1:5	5	Rom1:5.07		εἰς	eis	UNTO	G1519	7	PREP		Greek	Virtually all manuscripts						
+Rom1:5	5	Rom1:5.08		ὑπακοὴν	hupakoēn	OBEDIENCE	G5218	8	N-ASF		Greek	Virtually all manuscripts						
+Rom1:5	5	Rom1:5.09		πίστεως	pisteōs	OF FAITH	G4102G	9	N-GSF		Greek	Virtually all manuscripts						
+Rom1:5	5	Rom1:5.10		ἐν	en	AMONG	G1722	10	PREP		Greek	Virtually all manuscripts						
+Rom1:5	5	Rom1:5.11		πᾶσιν	pasin	ALL	G3956	11	A-DPN		Greek	Virtually all manuscripts						
+Rom1:5	5	Rom1:5.12		τοῖς	tois	THE	G3588	12	T-DPN		Greek	Virtually all manuscripts						
+Rom1:5	5	Rom1:5.13		ἔθνεσιν	ethnesin	GENTILES	G1484	13	N-DPN		Greek	Virtually all manuscripts						
+Rom1:5	5	Rom1:5.14		ὑπὲρ	huper	ON BEHALF OF	G5228	14	PREP		Greek	Virtually all manuscripts						
+Rom1:5	5	Rom1:5.15		τοῦ	tou	THE	G3588	15	T-GSN		Greek	Virtually all manuscripts						
+Rom1:5	5	Rom1:5.16		ὀνόματος	onomatos	NAME	G3686	16	N-GSN		Greek	Virtually all manuscripts						
+Rom1:5	5	Rom1:5.17		αὐτοῦ,	autou	OF HIM,	G0846	17	P-GSM		Greek	Virtually all manuscripts						
+Rom1:6	6	Rom1:6.01		ἐν	en	AMONG	G1722	1	PREP		Greek	Virtually all manuscripts						
+Rom1:6	6	Rom1:6.02		οἷς	hois	WHOM	G3739	2	R-DPN		Greek	Virtually all manuscripts						
+Rom1:6	6	Rom1:6.03		ἐστε	este	ARE	G1510	3	V-PAI-2P		Greek	Virtually all manuscripts						
+Rom1:6	6	Rom1:6.04		καὶ	kai	ALSO	G2532	4	CONJ		Greek	Virtually all manuscripts						
+Rom1:6	6	Rom1:6.05		ὑμεῖς,	humeis	YOU YOURSELVES	G4771	5	P-2NP		Greek	Virtually all manuscripts						
+Rom1:6	6	Rom1:6.06		κλητοὶ	klētoi	CALLED	G2822	6	A-NPM		Greek	Virtually all manuscripts						
+Rom1:6	6	Rom1:6.07		Ἰησοῦ	Iēsou	OF JESUS	G2424G	7	N-GSM-P		Greek	Virtually all manuscripts						
+Rom1:6	6	Rom1:6.08		Χριστοῦ·	Christou	CHRIST;	G5547	8	N-GSM-T		Greek	Virtually all manuscripts						
+Rom1:7	7	Rom1:7.01		πᾶσιν	pasin	TO ALL	G3956	1	A-DPM		Greek	Virtually all manuscripts						
+Rom1:7	7	Rom1:7.02		τοῖς	tois	THOSE	G3588	2	T-DPM		Greek	Virtually all manuscripts						
+Rom1:7	7	Rom1:7.03		οὖσιν	ousin	BEING	G1510	3	V-PAP-DPM		Greek	Virtually all manuscripts						
+Rom1:7	7	Rom1:7.04		ἐν	en	IN	G1722	4	PREP		Greek	Virtually all manuscripts						
+Rom1:7	7	Rom1:7.05		Ῥώμῃ	Rhōmē	ROME	G4516	5	N-DSF-L		Greek	Virtually all manuscripts						
+Rom1:7	7	Rom1:7.06		ἀγαπητοῖς	agapētois	BELOVED	G0027	6	A-DPM		Greek	Virtually all manuscripts						
+Rom1:7	7	Rom1:7.07		θεοῦ	theou	OF GOD	G2316	7	N-GSM-T		Greek	Virtually all manuscripts						
+Rom1:7	7	Rom1:7.08		κλητοῖς	klētois	TO [THOSE] CALLED	G2822	8	A-DPM		Greek	Virtually all manuscripts						
+Rom1:7	7	Rom1:7.09		ἁγίοις·	hagiois	SAINTS:	G0040H	9	A-DPM		Greek	Virtually all manuscripts						
+Rom1:7	7	Rom1:7.10		χάρις	charis	GRACE	G5485	10	N-NSF		Greek	Virtually all manuscripts						
+Rom1:7	7	Rom1:7.11		ὑμῖν	humin	TO YOU	G4771	11	P-2DP		Greek	Virtually all manuscripts						
+Rom1:7	7	Rom1:7.12		καὶ	kai	AND	G2532	12	CONJ		Greek	Virtually all manuscripts						
+Rom1:7	7	Rom1:7.13		εἰρήνη	eirēnē	PEACE	G1515	13	N-NSF		Greek	Virtually all manuscripts						
+Rom1:7	7	Rom1:7.14		ἀπὸ	apo	FROM	G0575	14	PREP		Greek	Virtually all manuscripts						
+Rom1:7	7	Rom1:7.15		θεοῦ	theou	GOD	G2316	15	N-GSM-T		Greek	Virtually all manuscripts						
+Rom1:7	7	Rom1:7.16		πατρὸς	patros	[THE] FATHER	G3962	16	N-GSM-T		Greek	Virtually all manuscripts						
+Rom1:7	7	Rom1:7.17		ἡμῶν	hēmōn	OF US	G3165	17	P-1GP		Greek	Virtually all manuscripts						
+Rom1:7	7	Rom1:7.18		καὶ	kai	AND	G2532	18	CONJ		Greek	Virtually all manuscripts						
+Rom1:7	7	Rom1:7.19		κυρίου	kuriou	[THE] LORD	G2962G	19	N-GSM-T		Greek	Virtually all manuscripts						
+Rom1:7	7	Rom1:7.20		Ἰησοῦ	Iēsou	JESUS	G2424G	20	N-GSM-P		Greek	Virtually all manuscripts						
+Rom1:7	7	Rom1:7.21		Χριστοῦ.¶	Christou	CHRIST.	G5547	21	N-GSM-T		Greek	Virtually all manuscripts						
+Rom1:8	8	Rom1:8.01		Πρῶτον	Prōton	FIRST	G4413G	1	A-ASN		Greek	Virtually all manuscripts						
+Rom1:8	8	Rom1:8.02		μὲν	men	INDEED	G3303	2	PRT		Greek	Virtually all manuscripts						
+Rom1:8	8	Rom1:8.03		εὐχαριστῶ	eucharistō	I THANK	G2168	3	V-PAI-1S		Greek	Virtually all manuscripts						
+Rom1:8	8	Rom1:8.04		τῷ	tō	THE	G3588	4	T-DSM		Greek	Virtually all manuscripts						
+Rom1:8	8	Rom1:8.05		θεῷ	theō	GOD	G2316	5	N-DSM-T		Greek	Virtually all manuscripts						
+Rom1:8	8	Rom1:8.06		μου	mou	OF MINE	G3165	6	P-1GS		Greek	Virtually all manuscripts						
+Rom1:8	8	Rom1:8.07		διὰ	dia	THROUGH	G1223	7	PREP		Greek	Virtually all manuscripts						
+Rom1:8	8	Rom1:8.08		Ἰησοῦ	Iēsou	JESUS	G2424G	8	N-GSM-P		Greek	Virtually all manuscripts						
+Rom1:8	8	Rom1:8.09		Χριστοῦ	Christou	CHRIST	G5547	9	N-GSM-T		Greek	Virtually all manuscripts						
+Rom1:8	8	Rom1:8.10		περὶ	peri	FOR	G4012	10	PREP		Greek	Early manuscripts, not common or outlier						
+Rom1:8	8	Rom1:8.11		πάντων	pantōn	ALL	G3956	11	A-GPM		Greek	Virtually all manuscripts						
+Rom1:8	8	Rom1:8.12		ὑμῶν	humōn	OF YOU	G4771	12	P-2GP		Greek	Virtually all manuscripts						
+Rom1:8	8	Rom1:8.13		ὅτι	hoti	BECAUSE	G3754H	13	CONJ		Greek	Virtually all manuscripts						
+Rom1:8	8	Rom1:8.14		ἡ	hē	THE	G3588	14	T-NSF		Greek	Virtually all manuscripts						
+Rom1:8	8	Rom1:8.15		πίστις	pistis	FAITH	G4102G	15	N-NSF		Greek	Virtually all manuscripts						
+Rom1:8	8	Rom1:8.16		ὑμῶν	humōn	OF YOU	G4771	16	P-2GP		Greek	Virtually all manuscripts						
+Rom1:8	8	Rom1:8.17		καταγγέλλεται	katangelletai	IS BEING PROCLAIMED	G2605	17	V-PPI-3S		Greek	Virtually all manuscripts						
+Rom1:8	8	Rom1:8.18		ἐν	en	IN	G1722	18	PREP		Greek	Virtually all manuscripts						
+Rom1:8	8	Rom1:8.19		ὅλῳ	holō	ALL	G3650	19	A-DSM		Greek	Virtually all manuscripts						
+Rom1:8	8	Rom1:8.20		τῷ	tō	THE	G3588	20	T-DSM		Greek	Virtually all manuscripts						
+Rom1:8	8	Rom1:8.21		κόσμῳ·	kosmō	WORLD;	G2889	21	N-DSM		Greek	Virtually all manuscripts						
+Rom1:9	9	Rom1:9.01		μάρτυς	martus	WITNESS	G3144	1	N-NSM		Greek	Virtually all manuscripts						
+Rom1:9	9	Rom1:9.02		γάρ	gar	FOR	G1063	2	CONJ		Greek	Virtually all manuscripts						
+Rom1:9	9	Rom1:9.03		μού	mou	ME	G3165	3	P-1GS		Greek	Virtually all manuscripts						
+Rom1:9	9	Rom1:9.04		ἐστιν	estin	IS	G1510	4	V-PAI-3S		Greek	Virtually all manuscripts						
+Rom1:9	9	Rom1:9.05		ὁ	ho	<THE>	G3588	5	T-NSM		Greek	Virtually all manuscripts						
+Rom1:9	9	Rom1:9.06		θεός,	theos	GOD,	G2316	6	N-NSM-T		Greek	Virtually all manuscripts						
+Rom1:9	9	Rom1:9.07		ᾧ	hō	WHOM	G3739	7	R-DSM		Greek	Virtually all manuscripts						
+Rom1:9	9	Rom1:9.08		λατρεύω	latreuō	I SERVE	G3000	8	V-PAI-1S		Greek	Virtually all manuscripts						
+Rom1:9	9	Rom1:9.09		ἐν	en	IN	G1722	9	PREP		Greek	Virtually all manuscripts						
+Rom1:9	9	Rom1:9.10		τῷ	tō	THE	G3588	10	T-DSN		Greek	Virtually all manuscripts						
+Rom1:9	9	Rom1:9.11		πνεύματί	pneumati	SPIRIT	G4151G	11	N-DSN		Greek	Virtually all manuscripts						
+Rom1:9	9	Rom1:9.12		μου	mou	OF MINE	G3165	12	P-1GS		Greek	Virtually all manuscripts						
+Rom1:9	9	Rom1:9.13		ἐν	en	IN	G1722	13	PREP		Greek	Virtually all manuscripts						
+Rom1:9	9	Rom1:9.14		τῷ	tō	THE	G3588	14	T-DSN		Greek	Virtually all manuscripts						
+Rom1:9	9	Rom1:9.15		εὐαγγελίῳ	euangeliō	GOSPEL	G2098	15	N-DSN		Greek	Virtually all manuscripts						
+Rom1:9	9	Rom1:9.16		τοῦ	tou	OF THE	G3588	16	T-GSM		Greek	Virtually all manuscripts						
+Rom1:9	9	Rom1:9.17		υἱοῦ	huiou	SON	G5207	17	N-GSM		Greek	Virtually all manuscripts						
+Rom1:9	9	Rom1:9.18		αὐτοῦ,	autou	OF HIM,	G0846	18	P-GSM		Greek	Virtually all manuscripts						
+Rom1:9	9	Rom1:9.19		ὡς	hōs	HOW	G5613	19	PRT		Greek	Virtually all manuscripts						
+Rom1:9	9	Rom1:9.20		ἀδιαλείπτως	adialeiptōs	UNCEASINGLY	G0089	20	ADV		Greek	Virtually all manuscripts						
+Rom1:9	9	Rom1:9.21		μνείαν	mneian	MENTION	G3417	21	N-ASF		Greek	Virtually all manuscripts						
+Rom1:9	9	Rom1:9.22		ὑμῶν	humōn	OF YOU	G4771	22	P-2GP		Greek	Virtually all manuscripts						
+Rom1:9	9	Rom1:9.23		ποιοῦμαι	poioumai	I MAKE	G4160G	23	V-PMI-1S		Greek	Virtually all manuscripts						
+Rom1:10	10	Rom1:10.01		πάντοτε	pantote	ALWAYS	G3842	1	ADV		Greek	Virtually all manuscripts						
+Rom1:10	10	Rom1:10.02		ἐπὶ	epi	UPON	G1909	2	PREP		Greek	Virtually all manuscripts						
+Rom1:10	10	Rom1:10.03		τῶν	tōn	THE	G3588	3	T-GPF		Greek	Virtually all manuscripts						
+Rom1:10	10	Rom1:10.04		προσευχῶν	proseuchōn	PRAYERS	G4335	4	N-GPF		Greek	Virtually all manuscripts						
+Rom1:10	10	Rom1:10.05		μου	mou	OF MINE	G3165	5	P-1GS		Greek	Virtually all manuscripts						
+Rom1:10	10	Rom1:10.06		δεόμενος,	deomenos	[10] IMPLORING,	G1189	6	V-PNP-NSM		Greek	Virtually all manuscripts						
+Rom1:10	10	Rom1:10.07		εἴ	ei	IF	G1487G	7	COND		Greek	Virtually all manuscripts						
+Rom1:10	10	Rom1:10.08		πως	pōs	SOMEHOW	G4458	8	PRT		Greek	Virtually all manuscripts						
+Rom1:10	10	Rom1:10.09		ἤδη	ēdē	NOW	G2235	9	ADV		Greek	Virtually all manuscripts						
+Rom1:10	10	Rom1:10.10		ποτὲ	pote	AT LAST	G4218	10	PRT		Greek	Virtually all manuscripts						
+Rom1:10	10	Rom1:10.11		εὐοδωθήσομαι	euodōthēsomai	I WILL SUCCEED	G2137	11	V-FPI-1S		Greek	Virtually all manuscripts						
+Rom1:10	10	Rom1:10.12		ἐν	en	BY	G1722	12	PREP		Greek	Virtually all manuscripts						
+Rom1:10	10	Rom1:10.13		τῷ	tō	THE	G3588	13	T-DSN		Greek	Virtually all manuscripts						
+Rom1:10	10	Rom1:10.14		θελήματι	thelēmati	WILL	G2307	14	N-DSN		Greek	Virtually all manuscripts						
+Rom1:10	10	Rom1:10.15		τοῦ	tou	<THE>	G3588	15	T-GSM		Greek	Virtually all manuscripts						
+Rom1:10	10	Rom1:10.16		θεοῦ	theou	OF GOD	G2316	16	N-GSM-T		Greek	Virtually all manuscripts						
+Rom1:10	10	Rom1:10.17		ἐλθεῖν	elthein	TO COME	G2064	17	V-2AAN		Greek	Virtually all manuscripts						
+Rom1:10	10	Rom1:10.18		πρὸς	pros	TO	G4314	18	PREP		Greek	Virtually all manuscripts						
+Rom1:10	10	Rom1:10.19		ὑμᾶς·	humas	YOU;	G4771	19	P-2AP		Greek	Virtually all manuscripts						
+Rom1:11	11	Rom1:11.01		ἐπιποθῶ	epipothō	I LONG	G1971	1	V-PAI-1S		Greek	Virtually all manuscripts						
+Rom1:11	11	Rom1:11.02		γὰρ	gar	FOR	G1063	2	CONJ		Greek	Virtually all manuscripts						
+Rom1:11	11	Rom1:11.03		ἰδεῖν	idein	TO SEE	G1492H	3	V-2AAN		Greek	Virtually all manuscripts						
+Rom1:11	11	Rom1:11.04		ὑμᾶς,	humas	YOU,	G4771	4	P-2AP		Greek	Virtually all manuscripts						
+Rom1:11	11	Rom1:11.05		ἵνα	ina	THAT	G2443	5	CONJ		Greek	Virtually all manuscripts						
+Rom1:11	11	Rom1:11.06		τι	ti	SOME	G5100	6	X-ASN		Greek	Virtually all manuscripts						
+Rom1:11	11	Rom1:11.07		μεταδῶ	metadō	I MAY IMPART	G3330	7	V-2AAS-1S		Greek	Virtually all manuscripts						
+Rom1:11	11	Rom1:11.08		χάρισμα	charisma	GIFT	G5486	8	N-ASN		Greek	Virtually all manuscripts						
+Rom1:11	11	Rom1:11.09		ὑμῖν	humin	TO YOU	G4771	9	P-2DP		Greek	Virtually all manuscripts						
+Rom1:11	11	Rom1:11.10		πνευματικὸν	pneumatikon	SPIRITUAL	G4152	10	A-ASN		Greek	Virtually all manuscripts						
+Rom1:11	11	Rom1:11.11		εἰς	eis	TO	G1519	11	PREP		Greek	Virtually all manuscripts						
+Rom1:11	11	Rom1:11.12		τὸ	to	THE	G3588	12	T-ASN		Greek	Virtually all manuscripts						
+Rom1:11	11	Rom1:11.13		στηριχθῆναι	stērichthēnai	STRENGTHENING	G4741	13	V-APN		Greek	Virtually all manuscripts						
+Rom1:11	11	Rom1:11.14		ὑμᾶς,	humas	OF YOU,	G4771	14	P-2AP		Greek	Virtually all manuscripts						
+Rom1:12	12	Rom1:12.01		τοῦτο	touto	THAT	G3778	1	D-NSN		Greek	Virtually all manuscripts						
+Rom1:12	12	Rom1:12.02		δέ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Rom1:12	12	Rom1:12.03		ἐστιν	estin	IS	G1510	3	V-PAI-3S		Greek	Virtually all manuscripts						
+Rom1:12	12	Rom1:12.04		συμπαρακληθῆναι	sumparaklēthēnai	TO BE ENCOURAGED TOGETHER	G4837	4	V-APN		Greek	Virtually all manuscripts						
+Rom1:12	12	Rom1:12.05		ἐν	en	AMONG	G1722	5	PREP		Greek	Virtually all manuscripts						
+Rom1:12	12	Rom1:12.06		ὑμῖν	humin	YOU	G4771	6	P-2DP		Greek	Virtually all manuscripts						
+Rom1:12	12	Rom1:12.07		διὰ	dia	THROUGH	G1223	7	PREP		Greek	Virtually all manuscripts						
+Rom1:12	12	Rom1:12.08		τῆς	tēs	THE	G3588	8	T-GSF		Greek	Virtually all manuscripts						
+Rom1:12	12	Rom1:12.09		ἐν	en	AMONG	G1722	9	PREP		Greek	Virtually all manuscripts						
+Rom1:12	12	Rom1:12.10		ἀλλήλοις	allēlois	ONE ANOTHER	G0240	10	C-DPM		Greek	Virtually all manuscripts						
+Rom1:12	12	Rom1:12.11		πίστεως,	pisteōs	FAITH	G4102G	11	N-GSF		Greek	Virtually all manuscripts						
+Rom1:12	12	Rom1:12.12		ὑμῶν	humōn	OF YOU	G4771	12	P-2GP		Greek	Virtually all manuscripts						
+Rom1:12	12	Rom1:12.13		τε	te	BOTH	G5037	13	CONJ		Greek	Virtually all manuscripts						
+Rom1:12	12	Rom1:12.14		καὶ	kai	AND	G2532	14	CONJ		Greek	Virtually all manuscripts						
+Rom1:12	12	Rom1:12.15		ἐμοῦ.¶	emou	OF ME.	G1473	15	S-1SGSN		Greek	Virtually all manuscripts						
+Rom1:13	13	Rom1:13.01		Οὐ	Ou	NOT	G3756	1	PRT-N		Greek	Virtually all manuscripts						
+Rom1:13	13	Rom1:13.02		θέλω	thelō	I DO WANT	G2309	2	V-PAI-1S		Greek	Virtually all manuscripts						
+Rom1:13	13	Rom1:13.03		δὲ	de	NOW	G1161	3	CONJ		Greek	Virtually all manuscripts						
+Rom1:13	13	Rom1:13.04		ὑμᾶς	humas	YOU	G4771	4	P-2AP		Greek	Virtually all manuscripts						
+Rom1:13	13	Rom1:13.05		ἀγνοεῖν,	agnoein	TO BE IGNORANT,	G0050	5	V-PAN		Greek	Virtually all manuscripts						
+Rom1:13	13	Rom1:13.06		ἀδελφοί,	adelphoi	BROTHERS,	G0080	6	N-VPM		Greek	Virtually all manuscripts						
+Rom1:13	13	Rom1:13.07		ὅτι	hoti	THAT	G3754G	7	CONJ		Greek	Virtually all manuscripts						
+Rom1:13	13	Rom1:13.08		πολλάκις	pollakis	MANY TIMES	G4178	8	ADV		Greek	Virtually all manuscripts						
+Rom1:13	13	Rom1:13.09		προεθέμην	proethemēn	I PURPOSED	G4388	9	V-2AMI-1S		Greek	Virtually all manuscripts						
+Rom1:13	13	Rom1:13.10		ἐλθεῖν	elthein	TO COME	G2064	10	V-2AAN		Greek	Virtually all manuscripts						
+Rom1:13	13	Rom1:13.11		πρὸς	pros	TO	G4314	11	PREP		Greek	Virtually all manuscripts						
+Rom1:13	13	Rom1:13.12		ὑμᾶς	humas	YOU	G4771	12	P-2AP		Greek	Virtually all manuscripts						
+Rom1:13	13	Rom1:13.13		καὶ	kai	AND	G2532	13	CONJ		Greek	Virtually all manuscripts						
+Rom1:13	13	Rom1:13.14		ἐκωλύθην	ekōluthēn	WAS HINDERED	G2967	14	V-API-1S		Greek	Virtually all manuscripts						
+Rom1:13	13	Rom1:13.15		ἄχρι	achri	UNTIL	G0891	15	PREP		Greek	Virtually all manuscripts						
+Rom1:13	13	Rom1:13.16		τοῦ	tou	THE	G3588	16	T-GSM		Greek	Virtually all manuscripts						
+Rom1:13	13	Rom1:13.17		δεῦρο,	deuro	PRESENT,	G1204	17	INJ		Greek	Virtually all manuscripts						
+Rom1:13	13	Rom1:13.18		ἵνα	ina	THAT	G2443	18	CONJ		Greek	Virtually all manuscripts						
+Rom1:13	13	Rom1:13.19		τινὰ	tina	SOME	G5100	19	X-ASM		Greek	Virtually all manuscripts						
+Rom1:13	13	Rom1:13.20		καρπὸν	karpon	FRUIT	G2590	20	N-ASM		Greek	Virtually all manuscripts						
+Rom1:13	13	Rom1:13.21		σχῶ	schō	I MAY HAVE	G2192	21	V-2AAS-1S		Greek	Virtually all manuscripts						
+Rom1:13	13	Rom1:13.22		καὶ	kai	ALSO	G2532	22	CONJ		Greek	Virtually all manuscripts						
+Rom1:13	13	Rom1:13.23		ἐν	en	AMONG	G1722	23	PREP		Greek	Virtually all manuscripts						
+Rom1:13	13	Rom1:13.24		ὑμῖν	humin	YOU	G4771	24	P-2DP		Greek	Virtually all manuscripts						
+Rom1:13	13	Rom1:13.25		καθὼς	kathōs	EVEN AS	G2531	25	CONJ		Greek	Virtually all manuscripts						
+Rom1:13	13	Rom1:13.26		καὶ	kai	EVEN	G2532	26	CONJ		Greek	Virtually all manuscripts						
+Rom1:13	13	Rom1:13.27		ἐν	en	AMONG	G1722	27	PREP		Greek	Virtually all manuscripts						
+Rom1:13	13	Rom1:13.28		τοῖς	tois	THE	G3588	28	T-DPN		Greek	Virtually all manuscripts						
+Rom1:13	13	Rom1:13.29		λοιποῖς	loipois	OTHER	G3062	29	A-DPN		Greek	Virtually all manuscripts						
+Rom1:13	13	Rom1:13.30		ἔθνεσιν.	ethnesin	GENTILES.	G1484	30	N-DPN		Greek	Virtually all manuscripts						
+Rom1:14	14	Rom1:14.01		Ἕλλησίν	Hellēsin	TO GREEKS	G1672	1	N-DPM-LG		Greek	Virtually all manuscripts						
+Rom1:14	14	Rom1:14.02		τε	te	BOTH	G5037	2	CONJ		Greek	Virtually all manuscripts						
+Rom1:14	14	Rom1:14.03		καὶ	kai	AND	G2532	3	CONJ		Greek	Virtually all manuscripts						
+Rom1:14	14	Rom1:14.04		βαρβάροις,	barbarois	TO BARBARIANS,	G0915	4	A-DPM		Greek	Virtually all manuscripts						
+Rom1:14	14	Rom1:14.05		σοφοῖς	sophois	TO [THE] WISE	G4680	5	A-DPM		Greek	Virtually all manuscripts						
+Rom1:14	14	Rom1:14.06		τε	te	BOTH	G5037	6	CONJ		Greek	Virtually all manuscripts						
+Rom1:14	14	Rom1:14.07		καὶ	kai	AND	G2532	7	CONJ		Greek	Virtually all manuscripts						
+Rom1:14	14	Rom1:14.08		ἀνοήτοις	anoētois	TO [THE] FOOLISH	G0453	8	A-DPM		Greek	Virtually all manuscripts						
+Rom1:14	14	Rom1:14.09		ὀφειλέτης	opheiletēs	A DEBTOR	G3781	9	N-NSM		Greek	Virtually all manuscripts						
+Rom1:14	14	Rom1:14.10		εἰμί·	eimi	I AM;	G1510	10	V-PAI-1S		Greek	Virtually all manuscripts						
+Rom1:15	15	Rom1:15.01		οὕτως	houtōs	THUS	G3779	1	ADV		Greek	Virtually all manuscripts						
+Rom1:15	15	Rom1:15.02		τὸ	to	<THE>	G3588	2	T-NSN		Greek	Virtually all manuscripts						
+Rom1:15	15	Rom1:15.03		κατ᾽	kat᾽	AS TO	G2596	3	PREP		Greek	Virtually all manuscripts						
+Rom1:15	15	Rom1:15.04		ἐμὲ	eme	ME MYSELF [THERE IS]	G1473	4	P-1AS		Greek	Virtually all manuscripts						
+Rom1:15	15	Rom1:15.05		πρόθυμον	prothumon	READINESS	G4289	5	A-NSN		Greek	Virtually all manuscripts						
+Rom1:15	15	Rom1:15.06		καὶ	kai	ALSO	G2532	6	CONJ		Greek	Virtually all manuscripts						
+Rom1:15	15	Rom1:15.07		ὑμῖν	humin	TO YOU	G4771	7	P-2DP		Greek	Virtually all manuscripts						
+Rom1:15	15	Rom1:15.08		τοῖς	tois	WHO [ARE]	G3588	8	T-DPM		Greek	Virtually all manuscripts						
+Rom1:15	15	Rom1:15.09		ἐν	en	IN	G1722	9	PREP		Greek	Virtually all manuscripts						
+Rom1:15	15	Rom1:15.10		Ῥώμῃ	Rhōmē	ROME	G4516	10	N-DSF-L		Greek	Virtually all manuscripts						
+Rom1:15	15	Rom1:15.11		εὐαγγελίσασθαι.	euangelisasthai	TO EVANGELISE.	G2097	11	V-AMN		Greek	Virtually all manuscripts						
+Rom1:16	16	Rom1:16.01		οὐ	ou	NOT	G3756	1	PRT-N		Greek	Virtually all manuscripts						
+Rom1:16	16	Rom1:16.02		γὰρ	gar	FOR	G1063	2	CONJ		Greek	Virtually all manuscripts						
+Rom1:16	16	Rom1:16.03		ἐπαισχύνομαι	epaischunomai	I AM ASHAMED OF	G1870	3	V-PNI-1S		Greek	Virtually all manuscripts						
+Rom1:16	16	Rom1:16.04		τὸ	to	THE	G3588	4	T-ASN		Greek	Virtually all manuscripts						
+Rom1:16	16	Rom1:16.05		εὐαγγέλιον	euangelion	GOSPEL	G2098	5	N-ASN		Greek	Virtually all manuscripts						
+Rom1:16	16	Rom1:16.06		τοῦ	tou	OF THE	G3588	6	T-GSM		Greek	Common manuscripts, not early or outlier						
+Rom1:16	16	Rom1:16.07		χριστοῦ·	christou	CHRIST;	G5547	7	N-GSM-T		Greek	Common manuscripts, not early or outlier						
+Rom1:16	16	Rom1:16.08		δύναμις	dunamis	[THE] POWER	G1411	8	N-NSF		Greek	Virtually all manuscripts						
+Rom1:16	16	Rom1:16.09		γὰρ	gar	FOR	G1063	9	CONJ		Greek	Virtually all manuscripts						
+Rom1:16	16	Rom1:16.10		θεοῦ	theou	OF GOD	G2316	10	N-GSM-T		Greek	Virtually all manuscripts						
+Rom1:16	16	Rom1:16.11		ἐστιν	estin	IT IS	G1510	11	V-PAI-3S		Greek	Virtually all manuscripts						
+Rom1:16	16	Rom1:16.12		εἰς	eis	UNTO	G1519	12	PREP		Greek	Virtually all manuscripts						
+Rom1:16	16	Rom1:16.13		σωτηρίαν	sōtērian	SALVATION	G4991	13	N-ASF		Greek	Virtually all manuscripts						
+Rom1:16	16	Rom1:16.14		παντὶ	panti	TO EVERYONE	G3956	14	A-DSM		Greek	Virtually all manuscripts						
+Rom1:16	16	Rom1:16.15		τῷ	tō	WHO	G3588	15	T-DSM		Greek	Virtually all manuscripts						
+Rom1:16	16	Rom1:16.16		πιστεύοντι,	pisteuonti	IS BELIEVING —	G4100	16	V-PAP-DSM		Greek	Virtually all manuscripts						
+Rom1:16	16	Rom1:16.17		Ἰουδαίῳ	Ioudaiō	TO JEW	G2453	17	N-DSM-PG		Greek	Virtually all manuscripts						
+Rom1:16	16	Rom1:16.18		τε	te	BOTH	G5037	18	CONJ		Greek	Virtually all manuscripts						
+Rom1:16	16	Rom1:16.19		πρῶτον	prōton	FIRST	G4413G	19	A-ASN		Greek	Virtually all manuscripts						
+Rom1:16	16	Rom1:16.20		καὶ	kai	AND	G2532	20	CONJ		Greek	Virtually all manuscripts						
+Rom1:16	16	Rom1:16.21		Ἕλληνι.	Hellēni	TO GREEK.	G1672	21	N-DSM-LG		Greek	Virtually all manuscripts						
+Rom1:17	17	Rom1:17.01		δικαιοσύνη	dikaiosunē	[THE] RIGHTEOUSNESS	G1343	1	N-NSF		Greek	Virtually all manuscripts						
+Rom1:17	17	Rom1:17.02		γὰρ	gar	FOR	G1063	2	CONJ		Greek	Virtually all manuscripts						
+Rom1:17	17	Rom1:17.03		θεοῦ	theou	OF GOD	G2316	3	N-GSM-T		Greek	Virtually all manuscripts						
+Rom1:17	17	Rom1:17.04		ἐν	en	IN	G1722	4	PREP		Greek	Virtually all manuscripts						
+Rom1:17	17	Rom1:17.05		αὐτῷ	autō	IT	G0846	5	P-DSN		Greek	Virtually all manuscripts						
+Rom1:17	17	Rom1:17.06		ἀποκαλύπτεται	apokaluptetai	IS REVEALED	G0601	6	V-PPI-3S		Greek	Virtually all manuscripts						
+Rom1:17	17	Rom1:17.07		ἐκ	ek	FROM	G1537	7	PREP		Greek	Virtually all manuscripts						
+Rom1:17	17	Rom1:17.08		πίστεως	pisteōs	FAITH	G4102G	8	N-GSF		Greek	Virtually all manuscripts						
+Rom1:17	17	Rom1:17.09		εἰς	eis	TO	G1519	9	PREP		Greek	Virtually all manuscripts						
+Rom1:17	17	Rom1:17.10		πίστιν	pistin	FAITH	G4102G	10	N-ASF		Greek	Virtually all manuscripts						
+Rom1:17	17	Rom1:17.11		καθὼς	kathōs	EVEN AS	G2531	11	CONJ		Greek	Virtually all manuscripts						
+Rom1:17	17	Rom1:17.12		γέγραπται·	gegraptai	IT HAS BEEN WRITTEN:	G1125	12	V-RPI-3S		Greek	Virtually all manuscripts						
+Rom1:17	17	Rom1:17.13		ὁ	ho	<THE>	G3588	13	T-NSM		Greek	Virtually all manuscripts						
+Rom1:17	17	Rom1:17.14		δὲ	de	AND	G1161	14	CONJ		Greek	Virtually all manuscripts						
+Rom1:17	17	Rom1:17.15		δίκαιος	dikaios	THE RIGHTEOUS	G1342	15	A-NSM		Greek	Virtually all manuscripts						
+Rom1:17	17	Rom1:17.16		ἐκ	ek	BY	G1537	16	PREP		Greek	Virtually all manuscripts						
+Rom1:17	17	Rom1:17.17		πίστεως	pisteōs	FAITH	G4102G	17	N-GSF		Greek	Virtually all manuscripts						
+Rom1:17	17	Rom1:17.18		ζήσεται.¶	zēsetai	WILL LIVE.	G2198	18	V-FDI-3S		Greek	Virtually all manuscripts						
+Rom1:18	18	Rom1:18.01		Ἀποκαλύπτεται	Apokaluptetai	IS REVEALED	G0601	1	V-PPI-3S		Greek	Virtually all manuscripts						
+Rom1:18	18	Rom1:18.02		γὰρ	gar	FOR	G1063	2	CONJ		Greek	Virtually all manuscripts						
+Rom1:18	18	Rom1:18.03		ὀργὴ	orgē	[THE] WRATH	G3709	3	N-NSF		Greek	Virtually all manuscripts						
+Rom1:18	18	Rom1:18.04		θεοῦ	theou	OF GOD	G2316	4	N-GSM-T		Greek	Virtually all manuscripts						
+Rom1:18	18	Rom1:18.05		ἀπ᾽	ap᾽	FROM	G0575	5	PREP		Greek	Virtually all manuscripts						
+Rom1:18	18	Rom1:18.06		οὐρανοῦ	ouranou	HEAVEN	G3772	6	N-GSM		Greek	Virtually all manuscripts						
+Rom1:18	18	Rom1:18.07		ἐπὶ	epi	UPON	G1909	7	PREP		Greek	Virtually all manuscripts						
+Rom1:18	18	Rom1:18.08		πᾶσαν	pasan	ALL	G3956	8	A-ASF		Greek	Virtually all manuscripts						
+Rom1:18	18	Rom1:18.09		ἀσέβειαν	asebeian	UNGODLINESS	G0763	9	N-ASF		Greek	Virtually all manuscripts						
+Rom1:18	18	Rom1:18.10		καὶ	kai	AND	G2532	10	CONJ		Greek	Virtually all manuscripts						
+Rom1:18	18	Rom1:18.11		ἀδικίαν	adikian	UNRIGHTEOUSNESS	G0093	11	N-ASF		Greek	Virtually all manuscripts						
+Rom1:18	18	Rom1:18.12		ἀνθρώπων	anthrōpōn	OF MEN	G0444	12	N-GPM		Greek	Virtually all manuscripts						
+Rom1:18	18	Rom1:18.13		τῶν	tōn	<THE>	G3588	13	T-GPM		Greek	Virtually all manuscripts						
+Rom1:18	18	Rom1:18.14		τὴν	tēn	THE	G3588	14	T-ASF		Greek	Virtually all manuscripts						
+Rom1:18	18	Rom1:18.15		ἀλήθειαν	alētheian	TRUTH	G0225	15	N-ASF		Greek	Virtually all manuscripts						
+Rom1:18	18	Rom1:18.16		ἐν	en	BY	G1722	16	PREP		Greek	Virtually all manuscripts						
+Rom1:18	18	Rom1:18.17		ἀδικίᾳ	adikia	UNRIGHTEOUSNESS	G0093	17	N-DSF		Greek	Virtually all manuscripts						
+Rom1:18	18	Rom1:18.18		κατεχόντων,	katechontōn	SUPPRESSING,	G2722	18	V-PAP-GPM		Greek	Virtually all manuscripts						
+Rom1:19	19	Rom1:19.01		διότι	dioti	BECAUSE	G1360	1	CONJ		Greek	Virtually all manuscripts						
+Rom1:19	19	Rom1:19.02		τὸ	to	THE	G3588	2	T-NSN		Greek	Virtually all manuscripts						
+Rom1:19	19	Rom1:19.03		γνωστὸν	gnōston	KNOWN	G1110	3	A-NSN		Greek	Virtually all manuscripts						
+Rom1:19	19	Rom1:19.04		τοῦ	tou	<THE>	G3588	4	T-GSM		Greek	Virtually all manuscripts						
+Rom1:19	19	Rom1:19.05		θεοῦ	theou	OF GOD	G2316	5	N-GSM-T		Greek	Virtually all manuscripts						
+Rom1:19	19	Rom1:19.06		φανερόν	phaneron	MANIFEST	G5318	6	A-NSN		Greek	Virtually all manuscripts						
+Rom1:19	19	Rom1:19.07		ἐστιν	estin	IS	G1510	7	V-PAI-3S		Greek	Virtually all manuscripts						
+Rom1:19	19	Rom1:19.08		ἐν	en	AMONG	G1722	8	PREP		Greek	Virtually all manuscripts						
+Rom1:19	19	Rom1:19.09		αὐτοῖς·	autois	THEM;	G0846	9	P-DPM		Greek	Virtually all manuscripts						
+Rom1:19	19	Rom1:19.10		ὁ	ho	<THE>	G3588	10	T-NSM		Greek	Virtually all manuscripts						
+Rom1:19	19	Rom1:19.11		θεὸς	theos	GOD	G2316	11	N-NSM-T		Greek	Virtually all manuscripts						
+Rom1:19	19	Rom1:19.12		γὰρ	gar	FOR	G1063	12	CONJ		Greek	Virtually all manuscripts						
+Rom1:19	19	Rom1:19.13		αὐτοῖς	autois	TO THEM	G0846	13	P-DPM		Greek	Virtually all manuscripts						
+Rom1:19	19	Rom1:19.14		ἐφανέρωσεν.	ephanerōsen	HAS REVEALED [IT].	G5319	14	V-AAI-3S		Greek	Virtually all manuscripts						
+Rom1:20	20	Rom1:20.01		τὰ	ta	THE	G3588	1	T-NPN		Greek	Virtually all manuscripts						
+Rom1:20	20	Rom1:20.02		γὰρ	gar	FOR	G1063	2	CONJ		Greek	Virtually all manuscripts						
+Rom1:20	20	Rom1:20.03		ἀόρατα	aorata	INVISIBLE QUALITIES	G0517	3	A-NPN		Greek	Virtually all manuscripts						
+Rom1:20	20	Rom1:20.04		αὐτοῦ	autou	OF HIM	G0846	4	P-GSM		Greek	Virtually all manuscripts						
+Rom1:20	20	Rom1:20.05		ἀπὸ	apo	FROM	G0575	5	PREP		Greek	Virtually all manuscripts						
+Rom1:20	20	Rom1:20.06		κτίσεως	ktiseōs	[THE] CREATION	G2937	6	N-GSF		Greek	Virtually all manuscripts						
+Rom1:20	20	Rom1:20.07		κόσμου	kosmou	OF [THE] WORLD	G2889	7	N-GSM		Greek	Virtually all manuscripts						
+Rom1:20	20	Rom1:20.08		τοῖς	tois	BY THE	G3588	8	T-DPN		Greek	Virtually all manuscripts						
+Rom1:20	20	Rom1:20.09		ποιήμασιν	poiēmasin	THINGS MADE	G4161	9	N-DPN		Greek	Virtually all manuscripts						
+Rom1:20	20	Rom1:20.10		νοούμενα	nooumena	BEING UNDERSTOOD	G3539	10	V-PPP-NPN		Greek	Virtually all manuscripts						
+Rom1:20	20	Rom1:20.11		καθορᾶται,	kathoratai	ARE CLEARLY SEEN,	G2529	11	V-PPI-3S		Greek	Virtually all manuscripts						
+Rom1:20	20	Rom1:20.12		ἥ	hē	THE	G3588	12	T-NSF		Greek	Virtually all manuscripts						
+Rom1:20	20	Rom1:20.13		τε	te	BOTH	G5037	13	CONJ		Greek	Virtually all manuscripts						
+Rom1:20	20	Rom1:20.14		ἀΐδιος	aidios	ETERNAL	G0126	14	A-NSF		Greek	Virtually all manuscripts						
+Rom1:20	20	Rom1:20.15		αὐτοῦ	autou	OF HIM	G0846	15	P-GSM		Greek	Virtually all manuscripts						
+Rom1:20	20	Rom1:20.16		δύναμις	dunamis	POWER	G1411	16	N-NSF		Greek	Virtually all manuscripts						
+Rom1:20	20	Rom1:20.17		καὶ	kai	AND	G2532	17	CONJ		Greek	Virtually all manuscripts						
+Rom1:20	20	Rom1:20.18		θειότης,	theiotēs	DIVINITY,	G2305	18	N-NSF		Greek	Virtually all manuscripts						
+Rom1:20	20	Rom1:20.19		εἰς	eis	FOR	G1519	19	PREP		Greek	Virtually all manuscripts						
+Rom1:20	20	Rom1:20.20		τὸ	to	<THE>	G3588	20	T-ASN		Greek	Virtually all manuscripts						
+Rom1:20	20	Rom1:20.21		εἶναι	einai	TO BE	G1511	21	V-PAN		Greek	Virtually all manuscripts						
+Rom1:20	20	Rom1:20.22		αὐτοὺς	autous	THEM	G0846	22	P-APM		Greek	Virtually all manuscripts						
+Rom1:20	20	Rom1:20.23		ἀναπολογήτους.	anapologētous	WITHOUT EXCUSE.	G0379	23	A-APM		Greek	Virtually all manuscripts						
+Rom1:21	21	Rom1:21.01		διότι	dioti	FOR	G1360	1	CONJ		Greek	Virtually all manuscripts						
+Rom1:21	21	Rom1:21.02		γνόντες	gnontes	HAVING KNOWN	G1097	2	V-2AAP-NPM		Greek	Virtually all manuscripts						
+Rom1:21	21	Rom1:21.03		τὸν	ton	<THE>	G3588	3	T-ASM		Greek	Virtually all manuscripts						
+Rom1:21	21	Rom1:21.04		θεὸν	theon	GOD	G2316	4	N-ASM-T		Greek	Virtually all manuscripts						
+Rom1:21	21	Rom1:21.05		οὐχ	ouch	NOT	G3756	5	PRT-N		Greek	Virtually all manuscripts						
+Rom1:21	21	Rom1:21.06		ὡς	hōs	AS	G5613	6	PRT		Greek	Virtually all manuscripts						
+Rom1:21	21	Rom1:21.07		θεὸν	theon	GOD	G2316	7	N-ASM-T		Greek	Virtually all manuscripts						
+Rom1:21	21	Rom1:21.08		ἐδόξασαν	edoxasan	THEY GLORIFIED [HIM]	G1392	8	V-AAI-3P		Greek	Virtually all manuscripts						
+Rom1:21	21	Rom1:21.09		ἢ	ē	OR	G2228	9	CONJ		Greek	Virtually all manuscripts						
+Rom1:21	21	Rom1:21.10		ηὐχαρίστησαν,	ēucharistēsan	WERE THANKFUL,	G2168	10	V-AAI-3P		Greek	Virtually all manuscripts						
+Rom1:21	21	Rom1:21.11		ἀλλ᾽	all᾽	BUT	G0235	11	CONJ		Greek	Virtually all manuscripts						
+Rom1:21	21	Rom1:21.12		ἐματαιώθησαν	emataiōthēsan	THEY BECAME FUTILE	G3154	12	V-API-3P		Greek	Virtually all manuscripts						
+Rom1:21	21	Rom1:21.13		ἐν	en	IN	G1722	13	PREP		Greek	Virtually all manuscripts						
+Rom1:21	21	Rom1:21.14		τοῖς	tois	THE	G3588	14	T-DPM		Greek	Virtually all manuscripts						
+Rom1:21	21	Rom1:21.15		διαλογισμοῖς	dialogismois	THINKING	G1261	15	N-DPM		Greek	Virtually all manuscripts						
+Rom1:21	21	Rom1:21.16		αὐτῶν,	autōn	OF THEM,	G0846	16	P-GPM		Greek	Virtually all manuscripts						
+Rom1:21	21	Rom1:21.17		καὶ	kai	AND	G2532	17	CONJ		Greek	Virtually all manuscripts						
+Rom1:21	21	Rom1:21.18		ἐσκοτίσθη	eskotisthē	WAS DARKENED	G4654	18	V-API-3S		Greek	Virtually all manuscripts						
+Rom1:21	21	Rom1:21.19		ἡ	hē	THE	G3588	19	T-NSF		Greek	Virtually all manuscripts						
+Rom1:21	21	Rom1:21.20		ἀσύνετος	asunetos	FOOLISH	G0801	20	A-NSF		Greek	Virtually all manuscripts						
+Rom1:21	21	Rom1:21.21		αὐτῶν	autōn	OF THEM	G0846	21	P-GPM		Greek	Virtually all manuscripts						
+Rom1:21	21	Rom1:21.22		καρδία·	kardia	HEART;	G2588	22	N-NSF		Greek	Virtually all manuscripts						
+Rom1:22	22	Rom1:22.01		φάσκοντες	phaskontes	PROFESSING	G5335	1	V-PAP-NPM		Greek	Virtually all manuscripts						
+Rom1:22	22	Rom1:22.02		εἶναι	einai	TO BE	G1511	2	V-PAN		Greek	Virtually all manuscripts						
+Rom1:22	22	Rom1:22.03		σοφοὶ	sophoi	WISE	G4680	3	A-NPM		Greek	Virtually all manuscripts						
+Rom1:22	22	Rom1:22.04		ἐμωράνθησαν	emōranthēsan	THEY BECAME FOOLS	G3471	4	V-API-3P		Greek	Virtually all manuscripts						
+Rom1:23	23	Rom1:23.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Rom1:23	23	Rom1:23.02		ἤλλαξαν	ēllaxan	THEY CHANGED	G0236	2	V-AAI-3P		Greek	Virtually all manuscripts						
+Rom1:23	23	Rom1:23.03		τὴν	tēn	THE	G3588	3	T-ASF		Greek	Virtually all manuscripts						
+Rom1:23	23	Rom1:23.04		δόξαν	doxan	GLORY	G1391	4	N-ASF		Greek	Virtually all manuscripts						
+Rom1:23	23	Rom1:23.05		τοῦ	tou	OF THE	G3588	5	T-GSM		Greek	Virtually all manuscripts						
+Rom1:23	23	Rom1:23.06		ἀφθάρτου	aphthartou	IMMORTAL	G0862	6	A-GSM		Greek	Virtually all manuscripts						
+Rom1:23	23	Rom1:23.07		θεοῦ	theou	GOD	G2316	7	N-GSM-T		Greek	Virtually all manuscripts						
+Rom1:23	23	Rom1:23.08		ἐν	en	INTO	G1722	8	PREP		Greek	Virtually all manuscripts						
+Rom1:23	23	Rom1:23.09		ὁμοιώματι	homoiōmati	A LIKENESS	G3667	9	N-DSN		Greek	Virtually all manuscripts						
+Rom1:23	23	Rom1:23.10		εἰκόνος	eikonos	OF AN IMAGE	G1504	10	N-GSF		Greek	Virtually all manuscripts						
+Rom1:23	23	Rom1:23.11		φθαρτοῦ	phthartou	OF MORTAL	G5349	11	A-GSM		Greek	Virtually all manuscripts						
+Rom1:23	23	Rom1:23.12		ἀνθρώπου	anthrōpou	MAN	G0444	12	N-GSM		Greek	Virtually all manuscripts						
+Rom1:23	23	Rom1:23.13		καὶ	kai	AND	G2532	13	CONJ		Greek	Virtually all manuscripts						
+Rom1:23	23	Rom1:23.14		πετεινῶν	peteinōn	BIRDS	G4071	14	N-GPN		Greek	Virtually all manuscripts						
+Rom1:23	23	Rom1:23.15		καὶ	kai	AND	G2532	15	CONJ		Greek	Virtually all manuscripts						
+Rom1:23	23	Rom1:23.16		τετραπόδων	tetrapodōn	QUADRUPEDS	G5074	16	A-GPN		Greek	Virtually all manuscripts						
+Rom1:23	23	Rom1:23.17		καὶ	kai	AND	G2532	17	CONJ		Greek	Virtually all manuscripts						
+Rom1:23	23	Rom1:23.18		ἑρπετῶν.¶	herpetōn	CREEPING THINGS.	G2062	18	N-GPN		Greek	Virtually all manuscripts						
+Rom1:24	24	Rom1:24.01		Διὸ	Dio	THEREFORE	G1352	1	CONJ		Greek	Virtually all manuscripts						
+Rom1:24	24	Rom1:24.02		καὶ	kai	AND	G2532	2	CONJ		Greek	Common manuscripts, not early or outlier						
+Rom1:24	24	Rom1:24.03		παρέδωκεν	paredōken	GAVE UP	G3860	3	V-AAI-3S		Greek	Virtually all manuscripts						
+Rom1:24	24	Rom1:24.04		αὐτοὺς	autous	THEM	G0846	4	P-APM		Greek	Virtually all manuscripts						
+Rom1:24	24	Rom1:24.05		ὁ	ho	<THE>	G3588	5	T-NSM		Greek	Virtually all manuscripts						
+Rom1:24	24	Rom1:24.06		θεὸς	theos	GOD	G2316	6	N-NSM-T		Greek	Virtually all manuscripts						
+Rom1:24	24	Rom1:24.07		ἐν	en	IN	G1722	7	PREP		Greek	Virtually all manuscripts						
+Rom1:24	24	Rom1:24.08		ταῖς	tais	THE	G3588	8	T-DPF		Greek	Virtually all manuscripts						
+Rom1:24	24	Rom1:24.09		ἐπιθυμίαις	epithumiais	DESIRES	G1939	9	N-DPF		Greek	Virtually all manuscripts						
+Rom1:24	24	Rom1:24.10		τῶν	tōn	OF THE	G3588	10	T-GPF		Greek	Virtually all manuscripts						
+Rom1:24	24	Rom1:24.11		καρδιῶν	kardiōn	HEARTS	G2588	11	N-GPF		Greek	Virtually all manuscripts						
+Rom1:24	24	Rom1:24.12		αὐτῶν	autōn	OF THEM	G0846	12	P-GPM		Greek	Virtually all manuscripts						
+Rom1:24	24	Rom1:24.13		εἰς	eis	TO	G1519	13	PREP		Greek	Virtually all manuscripts						
+Rom1:24	24	Rom1:24.14		ἀκαθαρσίαν	akatharsian	IMPURITY	G0167	14	N-ASF		Greek	Virtually all manuscripts						
+Rom1:24	24	Rom1:24.15		τοῦ	tou	<THE>	G3588	15	T-GSN		Greek	Virtually all manuscripts						
+Rom1:24	24	Rom1:24.16		ἀτιμάζεσθαι	atimazesthai	TO DISHONOR	G0818	16	V-PEN		Greek	Virtually all manuscripts						
+Rom1:24	24	Rom1:24.17		τὰ	ta	THE	G3588	17	T-APN		Greek	Virtually all manuscripts						
+Rom1:24	24	Rom1:24.18		σώματα	sōmata	BODIES	G4983	18	N-APN		Greek	Virtually all manuscripts						
+Rom1:24	24	Rom1:24.19		αὐτῶν	autōn	OF THEM	G0846	19	P-GPM		Greek	Virtually all manuscripts						
+Rom1:24	24	Rom1:24.20		ἐν	en	BETWEEN	G1722	20	PREP		Greek	Virtually all manuscripts						
+Rom1:24	24	Rom1:24.21		αὐτοῖς,	autois	THEMSELVES,	G0846	21	P-DPM		Greek	Early manuscripts, not common or outlier						
+Rom1:25	25	Rom1:25.01		οἵτινες	oitines	WHO	G3748	1	R-NPM		Greek	Virtually all manuscripts						
+Rom1:25	25	Rom1:25.02		μετήλλαξαν	metēllaxan	CHANGED	G3337	2	V-AAI-3P		Greek	Virtually all manuscripts						
+Rom1:25	25	Rom1:25.03		τὴν	tēn	THE	G3588	3	T-ASF		Greek	Virtually all manuscripts						
+Rom1:25	25	Rom1:25.04		ἀλήθειαν	alētheian	TRUTH	G0225	4	N-ASF		Greek	Virtually all manuscripts						
+Rom1:25	25	Rom1:25.05		τοῦ	tou	<THE>	G3588	5	T-GSM		Greek	Virtually all manuscripts						
+Rom1:25	25	Rom1:25.06		θεοῦ	theou	OF GOD	G2316	6	N-GSM-T		Greek	Virtually all manuscripts						
+Rom1:25	25	Rom1:25.07		ἐν	en	INTO	G1722	7	PREP		Greek	Virtually all manuscripts						
+Rom1:25	25	Rom1:25.08		τῷ	tō	THE	G3588	8	T-DSN		Greek	Virtually all manuscripts						
+Rom1:25	25	Rom1:25.09		ψεύδει,	pseudei	FALSEHOOD,	G5579	9	N-DSN		Greek	Virtually all manuscripts						
+Rom1:25	25	Rom1:25.10		καὶ	kai	AND	G2532	10	CONJ		Greek	Virtually all manuscripts						
+Rom1:25	25	Rom1:25.11		ἐσεβάσθησαν	esebasthēsan	THEY REVERENCED	G4573	11	V-ADI-3P		Greek	Virtually all manuscripts						
+Rom1:25	25	Rom1:25.12		καὶ	kai	AND	G2532	12	CONJ		Greek	Virtually all manuscripts						
+Rom1:25	25	Rom1:25.13		ἐλάτρευσαν	elatreusan	THEY SERVED	G3000	13	V-AAI-3P		Greek	Virtually all manuscripts						
+Rom1:25	25	Rom1:25.14		τῇ	tē	THE	G3588	14	T-DSF		Greek	Virtually all manuscripts						
+Rom1:25	25	Rom1:25.15		κτίσει	ktisei	CREATED THING	G2937	15	N-DSF		Greek	Virtually all manuscripts						
+Rom1:25	25	Rom1:25.16		παρὰ	para	BEYOND	G3844	16	PREP		Greek	Virtually all manuscripts						
+Rom1:25	25	Rom1:25.17		τὸν	ton	THE [ONE]	G3588	17	T-ASM		Greek	Virtually all manuscripts						
+Rom1:25	25	Rom1:25.18		κτίσαντα,	ktisanta	HAVING CREATED [IT],	G2936	18	V-AAP-ASM		Greek	Virtually all manuscripts						
+Rom1:25	25	Rom1:25.19		ὅς	hos	WHO	G3739	19	R-NSM		Greek	Virtually all manuscripts						
+Rom1:25	25	Rom1:25.20		ἐστιν	estin	IS	G1510	20	V-PAI-3S		Greek	Virtually all manuscripts						
+Rom1:25	25	Rom1:25.21		εὐλογητὸς	eulogētos	BLESSED	G2128	21	A-NSM		Greek	Virtually all manuscripts						
+Rom1:25	25	Rom1:25.22		εἰς	eis	TO	G1519	22	PREP		Greek	Virtually all manuscripts						
+Rom1:25	25	Rom1:25.23		τοὺς	tous	THE	G3588	23	T-APM		Greek	Virtually all manuscripts						
+Rom1:25	25	Rom1:25.24		αἰῶνας,	aiōnas	AGES!	G0165H	24	N-APM		Greek	Virtually all manuscripts						
+Rom1:25	25	Rom1:25.25		ἀμήν.¶	amēn	AMEN.	G0281	25	INJ-HEB		Greek	Virtually all manuscripts						
+Rom1:26	26	Rom1:26.01		Διὰ	Dia	BECAUSE OF	G1223	1	PREP		Greek	Virtually all manuscripts						
+Rom1:26	26	Rom1:26.02		τοῦτο	touto	THIS	G3778	2	D-ASN		Greek	Virtually all manuscripts						
+Rom1:26	26	Rom1:26.03		παρέδωκεν	paredōken	GAVE UP	G3860	3	V-AAI-3S		Greek	Virtually all manuscripts						
+Rom1:26	26	Rom1:26.04		αὐτοὺς	autous	THEM	G0846	4	P-APM		Greek	Virtually all manuscripts						
+Rom1:26	26	Rom1:26.05		ὁ	ho	<THE>	G3588	5	T-NSM		Greek	Virtually all manuscripts						
+Rom1:26	26	Rom1:26.06		θεὸς	theos	GOD	G2316	6	N-NSM-T		Greek	Virtually all manuscripts						
+Rom1:26	26	Rom1:26.07		εἰς	eis	TO	G1519	7	PREP		Greek	Virtually all manuscripts						
+Rom1:26	26	Rom1:26.08		πάθη	pathē	PASSIONS	G3806	8	N-APN		Greek	Virtually all manuscripts						
+Rom1:26	26	Rom1:26.09		ἀτιμίας·	atimias	OF DISHONOR;	G0819	9	N-GSF		Greek	Virtually all manuscripts						
+Rom1:26	26	Rom1:26.10		αἵ	ai	<THE>	G3588	10	T-NPF		Greek	Virtually all manuscripts						
+Rom1:26	26	Rom1:26.11		τε	te	EVEN	G5037	11	CONJ		Greek	Virtually all manuscripts						
+Rom1:26	26	Rom1:26.12		γὰρ	gar	FOR	G1063	12	CONJ		Greek	Virtually all manuscripts						
+Rom1:26	26	Rom1:26.13		θήλειαι	thēleiai	FEMALES	G2338	13	A-NPF		Greek	Virtually all manuscripts						
+Rom1:26	26	Rom1:26.14		αὐτῶν	autōn	OF THEM	G0846	14	P-GPM		Greek	Virtually all manuscripts						
+Rom1:26	26	Rom1:26.15		μετήλλαξαν	metēllaxan	CHANGED	G3337	15	V-AAI-3P		Greek	Virtually all manuscripts						
+Rom1:26	26	Rom1:26.16		τὴν	tēn	THE	G3588	16	T-ASF		Greek	Virtually all manuscripts						
+Rom1:26	26	Rom1:26.17		φυσικὴν	phusikēn	NATURAL	G5446	17	A-ASF		Greek	Virtually all manuscripts						
+Rom1:26	26	Rom1:26.18		χρῆσιν	chrēsin	USE	G5540	18	N-ASF		Greek	Virtually all manuscripts						
+Rom1:26	26	Rom1:26.19		εἰς	eis	INTO	G1519	19	PREP		Greek	Virtually all manuscripts						
+Rom1:26	26	Rom1:26.20		τὴν	tēn	THAT	G3588	20	T-ASF		Greek	Virtually all manuscripts						
+Rom1:26	26	Rom1:26.21		παρὰ	para	CONTRARY TO	G3844	21	PREP		Greek	Virtually all manuscripts						
+Rom1:26	26	Rom1:26.22		φύσιν,	phusin	NATURE,	G5449	22	N-ASF		Greek	Virtually all manuscripts						
+Rom1:27	27	Rom1:27.01		ὁμοίως	homoiōs	LIKEWISE	G3668	1	ADV		Greek	Virtually all manuscripts						
+Rom1:27	27	Rom1:27.02		τε	te	THEN	G5037	2	CONJ		Greek	Virtually all manuscripts						
+Rom1:27	27	Rom1:27.03		καὶ	kai	ALSO	G2532	3	CONJ		Greek	Virtually all manuscripts						
+Rom1:27	27	Rom1:27.04		οἱ	hoi	THE	G3588	4	T-NPM		Greek	Virtually all manuscripts						
+Rom1:27	27	Rom1:27.05		ἄρσενες	arsenes	MALES	G0730	5	A-NPM		Greek	Virtually all manuscripts						
+Rom1:27	27	Rom1:27.06		ἀφέντες	aphentes	HAVING LEFT	G0863I	6	V-2AAP-NPM		Greek	Virtually all manuscripts						
+Rom1:27	27	Rom1:27.07		τὴν	tēn	THE	G3588	7	T-ASF		Greek	Virtually all manuscripts						
+Rom1:27	27	Rom1:27.08		φυσικὴν	phusikēn	NATURAL	G5446	8	A-ASF		Greek	Virtually all manuscripts						
+Rom1:27	27	Rom1:27.09		χρῆσιν	chrēsin	USE	G5540	9	N-ASF		Greek	Virtually all manuscripts						
+Rom1:27	27	Rom1:27.10		τῆς	tēs	OF THE	G3588	10	T-GSF		Greek	Virtually all manuscripts						
+Rom1:27	27	Rom1:27.11		θηλείας	thēleias	FEMALE	G2338	11	A-GSF		Greek	Virtually all manuscripts						
+Rom1:27	27	Rom1:27.12		ἐξεκαύθησαν	exekauthēsan	WERE INFLAMED	G1572	12	V-API-3P		Greek	Virtually all manuscripts						
+Rom1:27	27	Rom1:27.13		ἐν	en	IN	G1722	13	PREP		Greek	Virtually all manuscripts						
+Rom1:27	27	Rom1:27.14		τῇ	tē	THE	G3588	14	T-DSF		Greek	Virtually all manuscripts						
+Rom1:27	27	Rom1:27.15		ὀρέξει	orexei	DESIRE	G3715	15	N-DSF		Greek	Virtually all manuscripts						
+Rom1:27	27	Rom1:27.16		αὐτῶν	autōn	OF THEM	G0846	16	P-GPM		Greek	Virtually all manuscripts						
+Rom1:27	27	Rom1:27.17		εἰς	eis	TOWARD	G1519	17	PREP		Greek	Virtually all manuscripts						
+Rom1:27	27	Rom1:27.18		ἀλλήλους,	allēlous	ONE ANOTHER,	G0240	18	C-APM		Greek	Virtually all manuscripts						
+Rom1:27	27	Rom1:27.19		ἄρσενες	arsenes	MALES	G0730	19	A-NPM		Greek	Virtually all manuscripts						
+Rom1:27	27	Rom1:27.20		ἐν	en	WITH	G1722	20	PREP		Greek	Virtually all manuscripts						
+Rom1:27	27	Rom1:27.21		ἄρσεσιν	arsesin	MALES	G0730	21	A-DPM		Greek	Virtually all manuscripts						
+Rom1:27	27	Rom1:27.22		τὴν	tēn	THE	G3588	22	T-ASF		Greek	Virtually all manuscripts						
+Rom1:27	27	Rom1:27.23		ἀσχημοσύνην	aschēmosunēn	SHAME	G0808	23	N-ASF		Greek	Virtually all manuscripts						
+Rom1:27	27	Rom1:27.24		κατεργαζόμενοι,	katergazomenoi	WORKING OUT,	G2716	24	V-PNP-NPM		Greek	Virtually all manuscripts						
+Rom1:27	27	Rom1:27.25		καὶ	kai	AND	G2532	25	CONJ		Greek	Virtually all manuscripts						
+Rom1:27	27	Rom1:27.26		τὴν	tēn	THE	G3588	26	T-ASF		Greek	Virtually all manuscripts						
+Rom1:27	27	Rom1:27.27		ἀντιμισθίαν	antimisthian	RECOMPENSE	G0489	27	N-ASF		Greek	Virtually all manuscripts						
+Rom1:27	27	Rom1:27.28		ἣν	hēn	WHICH	G3739	28	R-ASF		Greek	Virtually all manuscripts						
+Rom1:27	27	Rom1:27.29		ἔδει	edei	WAS FITTING	G1163	29	V-IAI-3S		Greek	Virtually all manuscripts						
+Rom1:27	27	Rom1:27.30		τῆς	tēs	OF THE	G3588	30	T-GSF		Greek	Virtually all manuscripts						
+Rom1:27	27	Rom1:27.31		πλάνης	planēs	ERROR	G4106	31	N-GSF		Greek	Virtually all manuscripts						
+Rom1:27	27	Rom1:27.32		αὐτῶν	autōn	OF THEM	G0846	32	P-GPM		Greek	Virtually all manuscripts						
+Rom1:27	27	Rom1:27.33		ἐν	en	IN	G1722	33	PREP		Greek	Virtually all manuscripts						
+Rom1:27	27	Rom1:27.34		ἑαυτοῖς	he'autois	THEMSELVES	G1438	34	F-3DPM		Greek	Virtually all manuscripts						
+Rom1:27	27	Rom1:27.35		ἀπολαμβάνοντες.¶	apolambanontes	RECEIVING.	G0618	35	V-PAP-NPM		Greek	Virtually all manuscripts						
+Rom1:28	28	Rom1:28.01		Καὶ	Kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Rom1:28	28	Rom1:28.02		καθὼς	kathōs	EVEN AS	G2531	2	CONJ		Greek	Virtually all manuscripts						
+Rom1:28	28	Rom1:28.03		οὐκ	ouk	NOT	G3756	3	PRT-N		Greek	Virtually all manuscripts						
+Rom1:28	28	Rom1:28.04		ἐδοκίμασαν	edokimasan	THEY DID SEE FIT	G1381	4	V-AAI-3P		Greek	Virtually all manuscripts						
+Rom1:28	28	Rom1:28.05		τὸν	ton	<THE>	G3588	5	T-ASM		Greek	Virtually all manuscripts						
+Rom1:28	28	Rom1:28.06		θεὸν	theon	GOD	G2316	6	N-ASM-T		Greek	Virtually all manuscripts						
+Rom1:28	28	Rom1:28.07		ἔχειν	echein	TO HAVE	G2192	7	V-PAN		Greek	Virtually all manuscripts						
+Rom1:28	28	Rom1:28.08		ἐν	en	IN [THEIR]	G1722	8	PREP		Greek	Virtually all manuscripts						
+Rom1:28	28	Rom1:28.09		ἐπιγνώσει,	epignōsei	KNOWLEDGE,	G1922	9	N-DSF		Greek	Virtually all manuscripts						
+Rom1:28	28	Rom1:28.10		παρέδωκεν	paredōken	GAVE UP	G3860	10	V-AAI-3S		Greek	Virtually all manuscripts						
+Rom1:28	28	Rom1:28.11		αὐτοὺς	autous	THEM	G0846	11	P-APM		Greek	Virtually all manuscripts						
+Rom1:28	28	Rom1:28.12		ὁ	ho	<THE>	G3588	12	T-NSM		Greek	Virtually all manuscripts						
+Rom1:28	28	Rom1:28.13		θεὸς	theos	GOD	G2316	13	N-NSM-T		Greek	Virtually all manuscripts						
+Rom1:28	28	Rom1:28.14		εἰς	eis	TO	G1519	14	PREP		Greek	Virtually all manuscripts						
+Rom1:28	28	Rom1:28.15		ἀδόκιμον	adokimon	A DEPRAVED	G0096	15	A-ASM		Greek	Virtually all manuscripts						
+Rom1:28	28	Rom1:28.16		νοῦν	noun	MIND	G3563	16	N-ASM		Greek	Virtually all manuscripts						
+Rom1:28	28	Rom1:28.17		ποιεῖν	poiein	TO DO	G4160G	17	V-PAN		Greek	Virtually all manuscripts						
+Rom1:28	28	Rom1:28.18		τὰ	ta	THE [THINGS]	G3588	18	T-APN		Greek	Virtually all manuscripts						
+Rom1:28	28	Rom1:28.19		μὴ	mē	NOT	G3361	19	PRT-N		Greek	Virtually all manuscripts						
+Rom1:28	28	Rom1:28.20		καθήκοντα,	kathēkonta	BEING PROPER,	G2520	20	V-PAP-APN		Greek	Virtually all manuscripts						
+Rom1:29	29	Rom1:29.01		πεπληρωμένους	peplērōmenous	FILLED WITH	G4137	1	V-RPP-APM		Greek	Virtually all manuscripts						
+Rom1:29	29	Rom1:29.02		πάσῃ	pasē	ALL	G3956	2	A-DSF		Greek	Virtually all manuscripts						
+Rom1:29	29	Rom1:29.03		ἀδικίᾳ	adikia	UNRIGHTEOUSNESS	G0093	3	N-DSF		Greek	Virtually all manuscripts						
+Rom1:29	29	Rom1:29.04		πορνείᾳ,	porneia	SEXUAL IMMORALITY	G4202	4	N-DSF		Greek	Common manuscripts, not early or outlier						
+Rom1:29	29	Rom1:29.05		πονηρίᾳ,	ponēria	WICKEDNESS,	G4189	5	N-DSF		Greek	Virtually all manuscripts						
+Rom1:29	29	Rom1:29.06		πλεονεξίᾳ,	pleonexia	COVETOUSNESS,	G4124	6	N-DSF		Greek	Virtually all manuscripts						
+Rom1:29	29	Rom1:29.07		κακίᾳ,	kakia	MALICE,	G2549	7	N-DSF		Greek	Virtually all manuscripts						
+Rom1:29	29	Rom1:29.08		μεστοὺς	mestous	FULL	G3324	8	A-APM		Greek	Virtually all manuscripts						
+Rom1:29	29	Rom1:29.09		φθόνου,	phthonou	OF ENVY,	G5355	9	N-GSM		Greek	Virtually all manuscripts						
+Rom1:29	29	Rom1:29.10		φόνου,	phonou	MURDER,	G5408	10	N-GSM		Greek	Virtually all manuscripts						
+Rom1:29	29	Rom1:29.11		ἔριδος,	eridos	STRIFE,	G2054	11	N-GSF		Greek	Virtually all manuscripts						
+Rom1:29	29	Rom1:29.12		δόλου,	dolou	DECEIT,	G1388	12	N-GSM		Greek	Virtually all manuscripts						
+Rom1:29	29	Rom1:29.13		κακοηθείας,	kakoētheias	MALICIOUSNESS,	G2550	13	N-GSF		Greek	Virtually all manuscripts						
+Rom1:29	29	Rom1:29.14		ψιθυριστάς,	psithuristas	GOSSIPS	G5588	14	N-APM		Greek	Virtually all manuscripts						
+Rom1:30	30	Rom1:30.01		καταλάλους,	katalalous	SLANDERERS,	G2637	1	A-APM		Greek	Virtually all manuscripts						
+Rom1:30	30	Rom1:30.02		θεοστυγεῖς,	theostugeis	HATEFUL TO GOD,	G2319	2	A-APM		Greek	Virtually all manuscripts						
+Rom1:30	30	Rom1:30.03		ὑβριστάς,	hubristas	INSOLENT	G5197	3	N-APM		Greek	Virtually all manuscripts						
+Rom1:30	30	Rom1:30.04		ὑπερηφάνους,	huperēphanous	ARROGANT,	G5244	4	A-APM		Greek	Virtually all manuscripts						
+Rom1:30	30	Rom1:30.05		ἀλαζόνας,	alazonas	BOASTFUL,	G0213	5	N-APM		Greek	Virtually all manuscripts						
+Rom1:30	30	Rom1:30.06		ἐφευρετὰς	epheuretas	INVENTORS	G2182	6	N-APM		Greek	Virtually all manuscripts						
+Rom1:30	30	Rom1:30.07		κακῶν,	kakōn	OF EVIL THINGS,	G2556G	7	A-GPN		Greek	Virtually all manuscripts						
+Rom1:30	30	Rom1:30.08		γονεῦσιν	goneusin	TO PARENTS	G1118	8	N-DPM		Greek	Virtually all manuscripts						
+Rom1:30	30	Rom1:30.09		ἀπειθεῖς,	apeitheis	DISOBEDIENT,	G0545	9	A-APM		Greek	Virtually all manuscripts						
+Rom1:31	31	Rom1:31.01		ἀσυνέτους,	asunetous	FOOLISH,	G0801	1	A-APM		Greek	Virtually all manuscripts						
+Rom1:31	31	Rom1:31.02		ἀσυνθέτους,	asunthetous	UNTRUSTWORTHY,	G0802	2	A-APM		Greek	Virtually all manuscripts						
+Rom1:31	31	Rom1:31.03		ἀστόργους	astorgous	HEARTLESS	G0794	3	A-APM		Greek	Virtually all manuscripts						
+Rom1:31	31	Rom1:31.04		ἀσπόνδους,	aspondous	IMPLACABLE,	G0786	4	A-APM		Greek	Common manuscripts, not early or outlier						
+Rom1:31	31	Rom1:31.05		ἀνελεήμονας,	aneleēmonas	UNMERCIFUL,	G0415	5	A-APM		Greek	Virtually all manuscripts						
+Rom1:32	32	Rom1:32.01		οἵτινες	oitines	WHO	G3748	1	R-NPM			Virtually all manuscripts						
+Rom1:32	32	Rom1:32.02		τὸ	to	THE	G3588	2	T-ASN			Virtually all manuscripts						
+Rom1:32	32	Rom1:32.03		δικαίωμα	dikaiōma	RIGHTEOUS DECREE	G1345	3	N-ASN			Virtually all manuscripts						
+Rom1:32	32	Rom1:32.04		τοῦ	tou	<THE>	G3588	4	T-GSM			Virtually all manuscripts						
+Rom1:32	32	Rom1:32.05		θεοῦ	theou	OF GOD	G2316	5	N-GSM-T			Virtually all manuscripts						
+Rom1:32	32	Rom1:32.06		ἐπιγνόντες	epignontes	HAVING KNOWN	G1921	6	V-2AAP-NPM			Virtually all manuscripts						
+Rom1:32	32	Rom1:32.07		ὅτι	hoti	THAT	G3754G	7	CONJ			Virtually all manuscripts						
+Rom1:32	32	Rom1:32.08		οἱ	hoi	THOSE	G3588	8	T-NPM			Virtually all manuscripts						
+Rom1:32	32	Rom1:32.09		τὰ	ta	SUCH	G3588	9	T-APN			Virtually all manuscripts						
+Rom1:32	32	Rom1:32.10		τοιαῦτα	toiauta	THINGS	G5108	10	D-APN			Virtually all manuscripts						
+Rom1:32	32	Rom1:32.11		πράσσοντες	prassontes	DOING	G4238	11	V-PAP-NPM			Virtually all manuscripts						
+Rom1:32	32	Rom1:32.12		ἄξιοι	axioi	WORTHY	G0514	12	A-NPM			Virtually all manuscripts						
+Rom1:32	32	Rom1:32.13		θανάτου	thanatou	OF DEATH	G2288	13	N-GSM			Virtually all manuscripts						
+Rom1:32	32	Rom1:32.14		εἰσίν,	eisin	ARE,	G1510	14	V-PAI-3P			Virtually all manuscripts						
+Rom1:32	32	Rom1:32.15		οὐ	ou	NOT	G3756	15	PRT-N			Virtually all manuscripts						
+Rom1:32	32	Rom1:32.16		μόνον	monon	ONLY	G3441	16	A-ASN			Virtually all manuscripts						
+Rom1:32	32	Rom1:32.17		αὐτὰ	auta	THEM	G0846	17	P-APN			Virtually all manuscripts						
+Rom1:32	32	Rom1:32.18		ποιοῦσιν	poiousin	THEY ARE PRACTICING	G4160G	18	V-PAI-3P			Virtually all manuscripts						
+Rom1:32	32	Rom1:32.19		ἀλλὰ	alla	BUT	G0235	19	CONJ			Virtually all manuscripts						
+Rom1:32	32	Rom1:32.20		καὶ	kai	ALSO	G2532	20	CONJ			Virtually all manuscripts						
+Rom1:32	32	Rom1:32.21		συνευδοκοῦσιν	suneudokousin	THEY ARE APPROVING	G4909	21	V-PAI-3P			Virtually all manuscripts						
+Rom1:32	32	Rom1:32.22		τοῖς	tois	OF THOSE	G3588	22	T-DPM			Virtually all manuscripts						
+Rom1:32	32	Rom1:32.23		πράσσουσιν.¶	prassousin	PRACTICING [THEM].	G4238	23	V-PAP-DPM			Virtually all manuscripts						

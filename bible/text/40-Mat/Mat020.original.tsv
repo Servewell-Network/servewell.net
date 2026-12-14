@@ -1,0 +1,586 @@
+verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	punctuation	language	source	root_gloss	root_translit	root_script	substitution	sense	meaning_variants
+Mat20:1	1	Mat20:1.01		Ὁμοία	Homoia	LIKE	G3664	1	A-NSF		Greek	Virtually all manuscripts						
+Mat20:1	1	Mat20:1.02		γάρ	gar	FOR	G1063	2	CONJ		Greek	Virtually all manuscripts						
+Mat20:1	1	Mat20:1.03		ἐστιν	estin	IS	G1510	3	V-PAI-3S		Greek	Virtually all manuscripts						
+Mat20:1	1	Mat20:1.04		ἡ	hē	THE	G3588	4	T-NSF		Greek	Virtually all manuscripts						
+Mat20:1	1	Mat20:1.05		βασιλεία	basileia	KINGDOM	G0932	5	N-NSF		Greek	Virtually all manuscripts						
+Mat20:1	1	Mat20:1.06		τῶν	tōn	OF THE	G3588	6	T-GPM		Greek	Virtually all manuscripts						
+Mat20:1	1	Mat20:1.07		οὐρανῶν	ouranōn	HEAVENS	G3772	7	N-GPM		Greek	Virtually all manuscripts						
+Mat20:1	1	Mat20:1.08		ἀνθρώπῳ	anthrōpō	TO A MAN	G0444	8	N-DSM		Greek	Virtually all manuscripts						
+Mat20:1	1	Mat20:1.09		οἰκοδεσπότῃ	oikodespotē	A MASTER OF A HOUSE	G3617	9	N-DSM		Greek	Virtually all manuscripts						
+Mat20:1	1	Mat20:1.10		ὅστις	hostis	WHO	G3748	10	R-NSM		Greek	Virtually all manuscripts						
+Mat20:1	1	Mat20:1.11		ἐξῆλθεν	exēlthen	WENT OUT	G1831	11	V-2AAI-3S		Greek	Virtually all manuscripts						
+Mat20:1	1	Mat20:1.12		ἅμα	hama	IN [THE]	G0260	12	ADV		Greek	Virtually all manuscripts						
+Mat20:1	1	Mat20:1.13		πρωῒ	prōi	MORNING	G4404	13	ADV		Greek	Virtually all manuscripts						
+Mat20:1	1	Mat20:1.14		μισθώσασθαι	misthōsasthai	TO HIRE	G3409	14	V-AMN		Greek	Virtually all manuscripts						
+Mat20:1	1	Mat20:1.15		ἐργάτας	ergatas	WORKMEN	G2040	15	N-APM		Greek	Virtually all manuscripts						
+Mat20:1	1	Mat20:1.16		εἰς	eis	FOR	G1519	16	PREP		Greek	Virtually all manuscripts						
+Mat20:1	1	Mat20:1.17		τὸν	ton	THE	G3588	17	T-ASM		Greek	Virtually all manuscripts						
+Mat20:1	1	Mat20:1.18		ἀμπελῶνα	ampelōna	VINEYARD	G0290	18	N-ASM		Greek	Virtually all manuscripts						
+Mat20:1	1	Mat20:1.19		αὐτοῦ.	autou	OF HIM.	G0846	19	P-GSM		Greek	Virtually all manuscripts						
+Mat20:2	2	Mat20:2.01		Καὶ	Kai	AND	G2532	1	CONJ		Greek	Outlier manuscripts only (minor variation)						
+Mat20:2	2	Mat20:2.02		συμφωνήσας	sumphōnēsas	HAVING AGREED	G4856	2	V-AAP-NSM		Greek	Virtually all manuscripts						
+Mat20:2	2	Mat20:2.03		δὲ	de	THEN	G1161	3	CONJ		Greek	Virtually all manuscripts						
+Mat20:2	2	Mat20:2.04		μετὰ	meta	WITH	G3326	4	PREP		Greek	Virtually all manuscripts						
+Mat20:2	2	Mat20:2.05		τῶν	tōn	THE	G3588	5	T-GPM		Greek	Virtually all manuscripts						
+Mat20:2	2	Mat20:2.06		ἐργατῶν	ergatōn	WORKMEN	G2040	6	N-GPM		Greek	Virtually all manuscripts						
+Mat20:2	2	Mat20:2.07		ἐκ	ek	FOR	G1537	7	PREP		Greek	Virtually all manuscripts						
+Mat20:2	2	Mat20:2.08		δηναρίου	dēnariou	A DENARIUS	G1220	8	N-GSN		Greek	Virtually all manuscripts						
+Mat20:2	2	Mat20:2.09		τὴν	tēn	FOR THE	G3588	9	T-ASF		Greek	Virtually all manuscripts						
+Mat20:2	2	Mat20:2.10		ἡμέραν	hēmeran	DAY	G2250	10	N-ASF		Greek	Virtually all manuscripts						
+Mat20:2	2	Mat20:2.11		ἀπέστειλεν	apesteilen	HE SENT	G0649	11	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat20:2	2	Mat20:2.12		αὐτοὺς	autous	THEM	G0846	12	P-APM		Greek	Virtually all manuscripts						
+Mat20:2	2	Mat20:2.13		εἰς	eis	INTO	G1519	13	PREP		Greek	Virtually all manuscripts						
+Mat20:2	2	Mat20:2.14		τὸν	ton	THE	G3588	14	T-ASM		Greek	Virtually all manuscripts						
+Mat20:2	2	Mat20:2.15		ἀμπελῶνα	ampelōna	VINEYARD	G0290	15	N-ASM		Greek	Virtually all manuscripts						
+Mat20:2	2	Mat20:2.16		αὐτοῦ.	autou	OF HIM.	G0846	16	P-GSM		Greek	Virtually all manuscripts						
+Mat20:3	3	Mat20:3.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mat20:3	3	Mat20:3.02		ἐξελθὼν	exelthōn	HAVING GONE OUT	G1831	2	V-2AAP-NSM		Greek	Virtually all manuscripts						
+Mat20:3	3	Mat20:3.03		περὶ	peri	ABOUT	G4012	3	PREP		Greek	Virtually all manuscripts						
+Mat20:3	3	Mat20:3.04		τήν	tēn	THE	G3588	4	T-ASF		Greek	Common manuscripts, not early or outlier						
+Mat20:3	3	Mat20:3.05		τρίτην	tritēn	THIRD	G5154	5	A-ASF		Greek	Virtually all manuscripts						
+Mat20:3	3	Mat20:3.06		ὥραν	hōran	HOUR	G5610	6	N-ASF		Greek	Virtually all manuscripts						
+Mat20:3	3	Mat20:3.07		εἶδεν	eiden	HE SAW	G1492H	7	V-2AAI-3S		Greek	Virtually all manuscripts						
+Mat20:3	3	Mat20:3.08		ἄλλους	allous	OTHERS	G0243	8	A-APM		Greek	Virtually all manuscripts						
+Mat20:3	3	Mat20:3.09		ἑστῶτας	hestōtas	ALREADY STANDING	G2476	9	V-RAP-APM		Greek	Virtually all manuscripts						
+Mat20:3	3	Mat20:3.10		ἐν	en	IN	G1722	10	PREP		Greek	Virtually all manuscripts						
+Mat20:3	3	Mat20:3.11		τῇ	tē	THE	G3588	11	T-DSF		Greek	Virtually all manuscripts						
+Mat20:3	3	Mat20:3.12		ἀγορᾷ	agora	MARKETPLACE	G0058	12	N-DSF		Greek	Virtually all manuscripts						
+Mat20:3	3	Mat20:3.13		ἀργούς	argous	IDLE	G0692	13	A-APM		Greek	Virtually all manuscripts						
+Mat20:4	4	Mat20:4.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mat20:4	4	Mat20:4.02		ἐκείνοις	ekeinois	TO THOSE	G1565	2	D-DPM		Greek	Virtually all manuscripts						
+Mat20:4	4	Mat20:4.03		εἶπεν·	eipen	HE SAID;	G2036	3	V-2AAI-3S		Greek	Virtually all manuscripts						
+Mat20:4	4	Mat20:4.04		ὑπάγετε	hupagete	DO GO	G5217	4	V-PAM-2P		Greek	Virtually all manuscripts						
+Mat20:4	4	Mat20:4.05		καὶ	kai	ALSO	G2532	5	CONJ		Greek	Virtually all manuscripts						
+Mat20:4	4	Mat20:4.06		ὑμεῖς	humeis	YOU YOURSELVES	G4771	6	P-2NP		Greek	Virtually all manuscripts						
+Mat20:4	4	Mat20:4.07		εἰς	eis	INTO	G1519	7	PREP		Greek	Virtually all manuscripts						
+Mat20:4	4	Mat20:4.08		τὸν	ton	THE	G3588	8	T-ASM		Greek	Virtually all manuscripts						
+Mat20:4	4	Mat20:4.09		ἀμπελῶνα,	ampelōna	VINEYARD,	G0290	9	N-ASM		Greek	Virtually all manuscripts						
+Mat20:4	4	Mat20:4.10		καὶ	kai	AND	G2532	10	CONJ		Greek	Virtually all manuscripts						
+Mat20:4	4	Mat20:4.11		ὃ	ho	WHATEVER	G3739	11	R-NSN		Greek	Virtually all manuscripts						
+Mat20:4	4	Mat20:4.12		ἐὰν	ean	IF	G1437	12	COND		Greek	Virtually all manuscripts						
+Mat20:4	4	Mat20:4.13		ᾖ	ē	SHALL BE	G1510	13	V-PAS-3S		Greek	Virtually all manuscripts						
+Mat20:4	4	Mat20:4.14		δίκαιον	dikaion	RIGHT	G1342	14	A-NSN		Greek	Virtually all manuscripts						
+Mat20:4	4	Mat20:4.15		δώσω	dōsō	I WILL GIVE	G1325	15	V-FAI-1S		Greek	Virtually all manuscripts						
+Mat20:4	4	Mat20:4.16		ὑμῖν.	humin	YOU.	G4771	16	P-2DP		Greek	Virtually all manuscripts						
+Mat20:5	5	Mat20:5.01		οἱ	hoi	<THE>	G3588	1	T-NPM		Greek	Virtually all manuscripts						
+Mat20:5	5	Mat20:5.02		δὲ	de	AND	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat20:5	5	Mat20:5.03		ἀπῆλθον.	apēlthon	THEY WENT.	G0565	3	V-2AAI-3P		Greek	Virtually all manuscripts						
+Mat20:5	5	Mat20:5.04		πάλιν	palin	[5] AGAIN	G3825	4	ADV		Greek	Virtually all manuscripts						
+Mat20:5	5	Mat20:5.05		δὲ	de	THEN	G1161	5	CONJ		Greek	Early and outlier manuscripts, not common						
+Mat20:5	5	Mat20:5.06		ἐξελθὼν	exelthōn	HAVING GONE OUT	G1831	6	V-2AAP-NSM		Greek	Virtually all manuscripts						
+Mat20:5	5	Mat20:5.07		περὶ	peri	ABOUT [THE]	G4012	7	PREP		Greek	Virtually all manuscripts						
+Mat20:5	5	Mat20:5.08		ἕκτην	hektēn	SIXTH	G1623	8	A-ASF		Greek	Virtually all manuscripts						
+Mat20:5	5	Mat20:5.09		καὶ	kai	AND	G2532	9	CONJ		Greek	Virtually all manuscripts						
+Mat20:5	5	Mat20:5.10		ἐνάτην	enatēn	NINTH	G1766	10	A-ASF		Greek	Virtually all manuscripts						
+Mat20:5	5	Mat20:5.11		ὥραν	hōran	HOUR	G5610	11	N-ASF		Greek	Virtually all manuscripts						
+Mat20:5	5	Mat20:5.12		ἐποίησεν	epoiēsen	HE DID	G4160G	12	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat20:5	5	Mat20:5.13		ὡσαύτως.	hōsautōs	LIKEWISE.	G5615	13	ADV		Greek	Virtually all manuscripts						
+Mat20:6	6	Mat20:6.01		περὶ	peri	ABOUT	G4012	1	PREP		Greek	Virtually all manuscripts						
+Mat20:6	6	Mat20:6.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat20:6	6	Mat20:6.03		τὴν	tēn	THE	G3588	3	T-ASF		Greek	Virtually all manuscripts						
+Mat20:6	6	Mat20:6.04		ἑνδεκάτην	hendekatēn	ELEVENTH	G1734	4	A-ASF		Greek	Virtually all manuscripts						
+Mat20:6	6	Mat20:6.05		ὥραν	hōran	HOUR	G5610	5	N-ASF		Greek	Common manuscripts, not early or outlier						
+Mat20:6	6	Mat20:6.06		ἐξελθὼν	exelthōn	HAVING GONE OUT	G1831	6	V-2AAP-NSM		Greek	Virtually all manuscripts						
+Mat20:6	6	Mat20:6.07		εὗρεν	heuren	HE FOUND	G2147	7	V-2AAI-3S		Greek	Virtually all manuscripts						
+Mat20:6	6	Mat20:6.08		ἄλλους	allous	OTHERS	G0243	8	A-APM		Greek	Virtually all manuscripts						
+Mat20:6	6	Mat20:6.09		ἑστῶτας	hestōtas	ALREADY STANDING	G2476	9	V-RAP-APM		Greek	Virtually all manuscripts						
+Mat20:6	6	Mat20:6.10		ἀργούς	argous	IDLE	G0692	10	A-APM		Greek	Common manuscripts, not early or outlier						
+Mat20:6	6	Mat20:6.11		καὶ	kai	AND	G2532	11	CONJ		Greek	Virtually all manuscripts						
+Mat20:6	6	Mat20:6.12		λέγει	legei	HE SAYS	G3004G	12	V-PAI-3S		Greek	Virtually all manuscripts						
+Mat20:6	6	Mat20:6.13		αὐτοῖς·	autois	TO THEM;	G0846	13	P-DPM		Greek	Virtually all manuscripts						
+Mat20:6	6	Mat20:6.14		τί	ti	WHY	G5101	14	I-ASN		Greek	Virtually all manuscripts						
+Mat20:6	6	Mat20:6.15		ὧδε	hōde	HERE	G5602	15	ADV		Greek	Virtually all manuscripts						
+Mat20:6	6	Mat20:6.16		ἑστήκατε	hestēkate	YOU HAVE STOOD	G2476	16	V-RAI-2P		Greek	Virtually all manuscripts						
+Mat20:6	6	Mat20:6.17		ὅλην	holēn	ALL	G3650	17	A-ASF		Greek	Virtually all manuscripts						
+Mat20:6	6	Mat20:6.18		τὴν	tēn	THE	G3588	18	T-ASF		Greek	Virtually all manuscripts						
+Mat20:6	6	Mat20:6.19		ἡμέραν	hēmeran	DAY	G2250	19	N-ASF		Greek	Virtually all manuscripts						
+Mat20:6	6	Mat20:6.20		ἀργοί;	argoi	IDLE?	G0692	20	A-NPM		Greek	Virtually all manuscripts						
+Mat20:7	7	Mat20:7.01		λέγουσιν	legousin	THEY SAY	G3004G	1	V-PAI-3P		Greek	Virtually all manuscripts						
+Mat20:7	7	Mat20:7.02		αὐτῷ	autō	TO HIM	G0846	2	P-DSM		Greek	Virtually all manuscripts						
+Mat20:7	7	Mat20:7.03		ὅτι	hoti	BECAUSE	G3754H	3	CONJ		Greek	Virtually all manuscripts						
+Mat20:7	7	Mat20:7.04		οὐδεὶς	oudeis	NO [ONE]	G3762	4	A-NSM		Greek	Virtually all manuscripts						
+Mat20:7	7	Mat20:7.05		ἡμᾶς	hēmas	US	G3165	5	P-1AP		Greek	Virtually all manuscripts						
+Mat20:7	7	Mat20:7.06		ἐμισθώσατο.	emisthōsato	HAS HIRED.	G3409	6	V-AMI-3S		Greek	Virtually all manuscripts						
+Mat20:7	7	Mat20:7.07		λέγει	legei	HE SAYS	G3004G	7	V-PAI-3S		Greek	Virtually all manuscripts						
+Mat20:7	7	Mat20:7.08		αὐτοῖς·	autois	TO THEM;	G0846	8	P-DPM		Greek	Virtually all manuscripts						
+Mat20:7	7	Mat20:7.09		ὑπάγετε	hupagete	DO GO	G5217	9	V-PAM-2P		Greek	Virtually all manuscripts						
+Mat20:7	7	Mat20:7.10		καὶ	kai	ALSO	G2532	10	CONJ		Greek	Virtually all manuscripts						
+Mat20:7	7	Mat20:7.11		ὑμεῖς	humeis	YOU YOURSELVES	G4771	11	P-2NP		Greek	Virtually all manuscripts						
+Mat20:7	7	Mat20:7.12		εἰς	eis	INTO	G1519	12	PREP		Greek	Virtually all manuscripts						
+Mat20:7	7	Mat20:7.13		τὸν	ton	THE	G3588	13	T-ASM		Greek	Virtually all manuscripts						
+Mat20:7	7	Mat20:7.14		ἀμπελῶνα	ampelōna	VINEYARD’	G0290	14	N-ASM		Greek	Virtually all manuscripts						
+Mat20:7	7	Mat20:7.15		καὶ	kai	AND	G2532	15	CONJ		Greek	Common manuscripts, not early or outlier						
+Mat20:7	7	Mat20:7.16		ὃ	ho	WHAT	G3739	16	R-ASN		Greek	Common manuscripts, not early or outlier						
+Mat20:7	7	Mat20:7.17		ἐὰν	ean	IF	G1437	17	COND		Greek	Common manuscripts, not early or outlier						
+Mat20:7	7	Mat20:7.18		ᾖ	ē	SHALL BE	G1510	18	V-PAS-3S		Greek	Common manuscripts, not early or outlier						
+Mat20:7	7	Mat20:7.19		δίκαιον	dikaion	RIGHT	G1342	19	A-NSN		Greek	Common manuscripts, not early or outlier						
+Mat20:7	7	Mat20:7.20		λήψεσθε.¶	lēpsesthe	YOU WILL RECEIVE.	G2983	20	V-FDI-2P		Greek	Common manuscripts, not early or outlier						
+Mat20:8	8	Mat20:8.01		Ὀψίας	Opsias	EVENING	G3798	1	A-GSF		Greek	Virtually all manuscripts						
+Mat20:8	8	Mat20:8.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat20:8	8	Mat20:8.03		γενομένης	genomenēs	HAVING ARRIVED	G1096	3	V-2ADP-GSF		Greek	Virtually all manuscripts						
+Mat20:8	8	Mat20:8.04		λέγει	legei	SAYS	G3004G	4	V-PAI-3S		Greek	Virtually all manuscripts						
+Mat20:8	8	Mat20:8.05		ὁ	ho	THE	G3588	5	T-NSM		Greek	Virtually all manuscripts						
+Mat20:8	8	Mat20:8.06		κύριος	kurios	MASTER	G2962H	6	N-NSM		Greek	Virtually all manuscripts				1_God		
+Mat20:8	8	Mat20:8.07		τοῦ	tou	OF THE	G3588	7	T-GSM		Greek	Virtually all manuscripts						
+Mat20:8	8	Mat20:8.08		ἀμπελῶνος	ampelōnos	VINEYARD	G0290	8	N-GSM		Greek	Virtually all manuscripts						
+Mat20:8	8	Mat20:8.09		τῷ	tō	TO THE	G3588	9	T-DSM		Greek	Virtually all manuscripts						
+Mat20:8	8	Mat20:8.10		ἐπιτρόπῳ	epitropō	FOREMAN	G2012	10	N-DSM		Greek	Virtually all manuscripts						
+Mat20:8	8	Mat20:8.11		αὐτοῦ·	autou	OF HIM;	G0846	11	P-GSM		Greek	Virtually all manuscripts						
+Mat20:8	8	Mat20:8.12		κάλεσον	kaleson	DO CALL	G2564G	12	V-AAM-2S		Greek	Virtually all manuscripts						
+Mat20:8	8	Mat20:8.13		τοὺς	tous	THE	G3588	13	T-APM		Greek	Virtually all manuscripts						
+Mat20:8	8	Mat20:8.14		ἐργάτας	ergatas	WORKMEN	G2040	14	N-APM		Greek	Virtually all manuscripts						
+Mat20:8	8	Mat20:8.15		καὶ	kai	AND	G2532	15	CONJ		Greek	Virtually all manuscripts						
+Mat20:8	8	Mat20:8.16		ἀπόδος	apodos	DO PAY	G0591	16	V-2AAM-2S		Greek	Virtually all manuscripts						
+Mat20:8	8	Mat20:8.17		αὐτοῖς	autois	TO THEM	G0846	17	P-DPM		Greek	Virtually all manuscripts						
+Mat20:8	8	Mat20:8.18		τὸν	ton	THE	G3588	18	T-ASM		Greek	Virtually all manuscripts						
+Mat20:8	8	Mat20:8.19		μισθὸν	misthon	WAGES	G3408	19	N-ASM		Greek	Virtually all manuscripts						
+Mat20:8	8	Mat20:8.20		ἀρξάμενος	arxamenos	HAVING BEGUN	G0757	20	V-AMP-NSM		Greek	Virtually all manuscripts						
+Mat20:8	8	Mat20:8.21		ἀπὸ	apo	FROM	G0575	21	PREP		Greek	Virtually all manuscripts						
+Mat20:8	8	Mat20:8.22		τῶν	tōn	THE	G3588	22	T-GPM		Greek	Virtually all manuscripts						
+Mat20:8	8	Mat20:8.23		ἐσχάτων	eschatōn	LAST	G2078	23	A-GPM		Greek	Virtually all manuscripts						
+Mat20:8	8	Mat20:8.24		ἕως	he'ōs	UNTIL	G2193	24	PREP		Greek	Virtually all manuscripts						
+Mat20:8	8	Mat20:8.25		τῶν	tōn	THE	G3588	25	T-GPM		Greek	Virtually all manuscripts						
+Mat20:8	8	Mat20:8.26		πρώτων.	prōtōn	FIRST.	G4413G	26	A-GPM		Greek	Virtually all manuscripts						
+Mat20:9	9	Mat20:9.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mat20:9	9	Mat20:9.02		ἐλθόντες	elthontes	HAVING COME	G2064	2	V-2AAP-NPM		Greek	Virtually all manuscripts						
+Mat20:9	9	Mat20:9.03		δὲ	de	NOW	G1161	3	CONJ		Greek	Outlier manuscripts only (minor variation)						
+Mat20:9	9	Mat20:9.04		οἱ	hoi	THOSE [HIRED]	G3588	4	T-NPM		Greek	Virtually all manuscripts						
+Mat20:9	9	Mat20:9.05		περὶ	peri	ABOUT	G4012	5	PREP		Greek	Virtually all manuscripts						
+Mat20:9	9	Mat20:9.06		τὴν	tēn	THE	G3588	6	T-ASF		Greek	Virtually all manuscripts						
+Mat20:9	9	Mat20:9.07		ἑνδεκάτην	hendekatēn	ELEVENTH	G1734	7	A-ASF		Greek	Virtually all manuscripts						
+Mat20:9	9	Mat20:9.08		ὥραν	hōran	HOUR	G5610	8	N-ASF		Greek	Virtually all manuscripts						
+Mat20:9	9	Mat20:9.09		ἔλαβον	elabon	THEY RECEIVED	G2983	9	V-2AAI-3P		Greek	Virtually all manuscripts						
+Mat20:9	9	Mat20:9.10		ἀνὰ	ana	EACH	G0303	10	PREP		Greek	Virtually all manuscripts						
+Mat20:9	9	Mat20:9.11		δηνάριον.	dēnarion	A DENARIUS.	G1220	11	N-ASN		Greek	Virtually all manuscripts						
+Mat20:10	10	Mat20:10.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Early and outlier manuscripts, not common						
+Mat20:10	10	Mat20:10.02		ἐλθόντες	elthontes	HAVING COME	G2064	2	V-2AAP-NPM		Greek	Virtually all manuscripts						
+Mat20:10	10	Mat20:10.03		δὲ	de	NOW	G1161	3	CONJ		Greek	Common manuscripts, not early or outlier						
+Mat20:10	10	Mat20:10.04		οἱ	hoi	THE	G3588	4	T-NPM		Greek	Virtually all manuscripts						
+Mat20:10	10	Mat20:10.05		πρῶτοι	prōtoi	FIRST	G4413G	5	A-NPM		Greek	Virtually all manuscripts						
+Mat20:10	10	Mat20:10.06		ἐνόμισαν	enomisan	THEY THOUGHT	G3543	6	V-AAI-3P		Greek	Virtually all manuscripts						
+Mat20:10	10	Mat20:10.07		ὅτι	hoti	THAT	G3754G	7	CONJ		Greek	Virtually all manuscripts						
+Mat20:10	10	Mat20:10.08		πλεῖον	pleion	MORE	G4119	8	A-ASN-C		Greek	Early manuscripts, not common or outlier						
+Mat20:10	10	Mat20:10.09		λήμψονται·	lēmpsontai	THEY WILL RECEIVE;	G2983	9	V-FDI-3P		Greek	Virtually all manuscripts						
+Mat20:10	10	Mat20:10.10		καὶ	kai	BUT	G2532	10	CONJ		Greek	Virtually all manuscripts						
+Mat20:10	10	Mat20:10.11		ἔλαβον	elabon	THEY RECEIVED	G2983	11	V-2AAI-3P		Greek	Virtually all manuscripts						
+Mat20:10	10	Mat20:10.12		τὸ	to	THOSE	G3588	12	T-ASN		Greek	Early and outlier manuscripts, not common						
+Mat20:10	10	Mat20:10.13		ἀνὰ	ana	EACH	G0303	13	PREP		Greek	Virtually all manuscripts						
+Mat20:10	10	Mat20:10.14		δηνάριον	dēnarion	A DENARIUS	G1220	14	N-ASN		Greek	Virtually all manuscripts						
+Mat20:10	10	Mat20:10.15		καὶ	kai	ALSO	G2532	15	CONJ		Greek	Virtually all manuscripts						
+Mat20:10	10	Mat20:10.16		αὐτοί.	autoi	THEMSELVES.	G0846	16	P-NPM		Greek	Virtually all manuscripts						
+Mat20:11	11	Mat20:11.01		λαβόντες	labontes	HAVING RECEIVED	G2983	1	V-2AAP-NPM		Greek	Virtually all manuscripts						
+Mat20:11	11	Mat20:11.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat20:11	11	Mat20:11.03		ἐγόγγυζον	egonguzon	THEY WERE GRUMBLING	G1111	3	V-IAI-3P		Greek	Virtually all manuscripts						
+Mat20:11	11	Mat20:11.04		κατὰ	kata	AGAINST	G2596	4	PREP		Greek	Virtually all manuscripts						
+Mat20:11	11	Mat20:11.05		τοῦ	tou	THE	G3588	5	T-GSM		Greek	Virtually all manuscripts						
+Mat20:11	11	Mat20:11.06		οἰκοδεσπότου	oikodespotou	MASTER OF THE HOUSE	G3617	6	N-GSM		Greek	Virtually all manuscripts						
+Mat20:12	12	Mat20:12.01		λέγοντες	legontes	SAYING	G3004G	1	V-PAP-NPM		Greek	Virtually all manuscripts						
+Mat20:12	12	Mat20:12.02		ὅτι·	hoti	THAT:	G3754G	2	CONJ		Greek	Common manuscripts, not early or outlier						
+Mat20:12	12	Mat20:12.03		οὗτοι	houtoi	THESE	G3778	3	D-NPM		Greek	Virtually all manuscripts						
+Mat20:12	12	Mat20:12.04		οἱ	hoi	THE	G3588	4	T-NPM		Greek	Virtually all manuscripts						
+Mat20:12	12	Mat20:12.05		ἔσχατοι	eschatoi	LAST	G2078	5	A-NPM		Greek	Virtually all manuscripts						
+Mat20:12	12	Mat20:12.06		μίαν	mian	ONE	G1520	6	A-ASF		Greek	Virtually all manuscripts						
+Mat20:12	12	Mat20:12.07		ὥραν	hōran	HOUR	G5610	7	N-ASF		Greek	Virtually all manuscripts						
+Mat20:12	12	Mat20:12.08		ἐποίησαν,	epoiēsan	WORKED,	G4160G	8	V-AAI-3P		Greek	Virtually all manuscripts						
+Mat20:12	12	Mat20:12.09		καὶ	kai	AND	G2532	9	CONJ		Greek	Virtually all manuscripts						
+Mat20:12	12	Mat20:12.10		ἴσους	isous	EQUAL	G2470	10	A-APM		Greek	Virtually all manuscripts						
+Mat20:12	12	Mat20:12.11		ἡμῖν	hēmin	TO US	G3165	11	P-1DP		Greek	Virtually all manuscripts						
+Mat20:12	12	Mat20:12.12		αὐτοὺς	autous	THEM	G0846	12	P-APM		Greek	Virtually all manuscripts						
+Mat20:12	12	Mat20:12.13		ἐποίησας,	epoiēsas	YOU HAVE MADE,	G4160G	13	V-AAI-2S		Greek	Virtually all manuscripts						
+Mat20:12	12	Mat20:12.14		τοῖς	tois	TO [WE] WHO	G3588	14	T-DPM		Greek	Virtually all manuscripts						
+Mat20:12	12	Mat20:12.15		βαστάσασιν	bastasasin	HAVING BORNE	G0941	15	V-AAP-DPM		Greek	Virtually all manuscripts						
+Mat20:12	12	Mat20:12.16		τὸ	to	THE	G3588	16	T-ASN		Greek	Virtually all manuscripts						
+Mat20:12	12	Mat20:12.17		βάρος	baros	BURDEN	G0922	17	N-ASN		Greek	Virtually all manuscripts						
+Mat20:12	12	Mat20:12.18		τῆς	tēs	OF THE	G3588	18	T-GSF		Greek	Virtually all manuscripts						
+Mat20:12	12	Mat20:12.19		ἡμέρας	hēmeras	DAY	G2250	19	N-GSF		Greek	Virtually all manuscripts						
+Mat20:12	12	Mat20:12.20		καὶ	kai	AND	G2532	20	CONJ		Greek	Virtually all manuscripts						
+Mat20:12	12	Mat20:12.21		τὸν	ton	THE	G3588	21	T-ASM		Greek	Virtually all manuscripts						
+Mat20:12	12	Mat20:12.22		καύσωνα.	kausōna	SCORCHING HEAT.	G2742	22	N-ASM		Greek	Virtually all manuscripts						
+Mat20:13	13	Mat20:13.01		ὁ	ho	<THE>	G3588	1	T-NSM		Greek	Virtually all manuscripts						
+Mat20:13	13	Mat20:13.02		δὲ	de	AND	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat20:13	13	Mat20:13.03		ἀποκριθεὶς	apokritheis	ANSWERING	G0611	3	V-AOP-NSM		Greek	Virtually all manuscripts						
+Mat20:13	13	Mat20:13.04		ἑνὶ	heni	TO ONE	G1520	4	A-DSM		Greek	Virtually all manuscripts						
+Mat20:13	13	Mat20:13.05		αὐτῶν	autōn	OF THEM	G0846	5	P-GPM		Greek	Virtually all manuscripts						
+Mat20:13	13	Mat20:13.06		εἶπεν·	eipen	HE SAID;	G2036	6	V-2AAI-3S		Greek	Virtually all manuscripts						
+Mat20:13	13	Mat20:13.07		ἑταῖρε,	hetaire	FRIEND,	G2083	7	N-VSM		Greek	Virtually all manuscripts						
+Mat20:13	13	Mat20:13.08		οὐκ	ouk	NOT	G3756	8	PRT-N		Greek	Virtually all manuscripts						
+Mat20:13	13	Mat20:13.09		ἀδικῶ	adikō	I DO WRONG	G0091	9	V-PAI-1S		Greek	Virtually all manuscripts						
+Mat20:13	13	Mat20:13.10		σε·	se	YOU;	G4771	10	P-2AS		Greek	Virtually all manuscripts						
+Mat20:13	13	Mat20:13.11		οὐχὶ	ouchi	SURELY	G3780	11	PRT-N		Greek	Virtually all manuscripts						
+Mat20:13	13	Mat20:13.12		δηναρίου	dēnariou	FOR A DENARIUS	G1220	12	N-GSN		Greek	Virtually all manuscripts						
+Mat20:13	13	Mat20:13.13		συνεφώνησάς	sunephōnēsas	YOU DID AGREE WITH	G4856	13	V-AAI-2S		Greek	Virtually all manuscripts						
+Mat20:13	13	Mat20:13.14		μοι;	moi	ME?	G3165	14	P-1DS		Greek	Virtually all manuscripts						
+Mat20:14	14	Mat20:14.01		ἆρον	aron	DO TAKE	G0142	1	V-AAM-2S		Greek	Virtually all manuscripts						
+Mat20:14	14	Mat20:14.02		τὸ	to	WHAT [IS]	G3588	2	T-ASN		Greek	Virtually all manuscripts						
+Mat20:14	14	Mat20:14.03		σὸν	son	YOURS	G4771	3	S-2SASN		Greek	Virtually all manuscripts	your		σός			
+Mat20:14	14	Mat20:14.04		καὶ	kai	AND	G2532	4	CONJ		Greek	Virtually all manuscripts						
+Mat20:14	14	Mat20:14.05		ὕπαγε.	hupage	DO GO.	G5217	5	V-PAM-2S		Greek	Virtually all manuscripts						
+Mat20:14	14	Mat20:14.06		θέλω	thelō	I DESIRE	G2309	6	V-PAI-1S		Greek	Virtually all manuscripts						
+Mat20:14	14	Mat20:14.07		δὲ	de	NOW	G1161	7	CONJ		Greek	Virtually all manuscripts						
+Mat20:14	14	Mat20:14.08		τούτῳ	toutō	TO THIS	G3778	8	D-DSM		Greek	Virtually all manuscripts						
+Mat20:14	14	Mat20:14.09		τῷ	tō	<THE>	G3588	9	T-DSM		Greek	Virtually all manuscripts						
+Mat20:14	14	Mat20:14.10		ἐσχάτῳ	eschatō	LAST	G2078	10	A-DSM		Greek	Virtually all manuscripts						
+Mat20:14	14	Mat20:14.11		δοῦναι	dounai	TO GIVE	G1325	11	V-2AAN		Greek	Virtually all manuscripts						
+Mat20:14	14	Mat20:14.12		ὡς	hōs	AS	G5613	12	PRT		Greek	Virtually all manuscripts						
+Mat20:14	14	Mat20:14.13		καὶ	kai	ALSO	G2532	13	CONJ		Greek	Virtually all manuscripts						
+Mat20:14	14	Mat20:14.14		σοί·	soi	TO YOU;	G4771	14	P-2DS		Greek	Virtually all manuscripts						
+Mat20:15	15	Mat20:15.01		ἢ	ē	OR	G2228	1	CONJ		Greek	Virtually all manuscripts						
+Mat20:15	15	Mat20:15.02		οὐκ	ouk	SURELY	G3756	2	PRT-N		Greek	Virtually all manuscripts						
+Mat20:15	15	Mat20:15.03		ἔξεστίν	exestin	IT IS LAWFUL	G1832	3	V-PAI-3S		Greek	Virtually all manuscripts						
+Mat20:15	15	Mat20:15.04		μοι	moi	FOR ME	G3165	4	P-1DS		Greek	Virtually all manuscripts						
+Mat20:15	15	Mat20:15.05		ὃ	ho	WHAT	G3739	5	R-ASN		Greek	Virtually all manuscripts						
+Mat20:15	15	Mat20:15.06		θέλω	thelō	I WANT	G2309	6	V-PAI-1S		Greek	Virtually all manuscripts						
+Mat20:15	15	Mat20:15.07		ποιῆσαι	poiēsai	TO DO	G4160G	7	V-AAN		Greek	Virtually all manuscripts						
+Mat20:15	15	Mat20:15.08		ἐν	en	WITH	G1722	8	PREP		Greek	Virtually all manuscripts						
+Mat20:15	15	Mat20:15.09		τοῖς	tois	THAT WHICH [IS]	G3588	9	T-DPN		Greek	Virtually all manuscripts						
+Mat20:15	15	Mat20:15.10		ἐμοῖς;	emois	MINE?	G1473	10	S-1SDPN		Greek	Virtually all manuscripts	my		ἐμός			
+Mat20:15	15	Mat20:15.11		ἢ	ē	OR	G2228	11	CONJ		Greek	Early manuscripts, not common or outlier						
+Mat20:15	15	Mat20:15.12		ὁ	ho	THE	G3588	12	T-NSM		Greek	Virtually all manuscripts						
+Mat20:15	15	Mat20:15.13		ὀφθαλμός	ophthalmos	EYE	G3788	13	N-NSM		Greek	Virtually all manuscripts						
+Mat20:15	15	Mat20:15.14		σου	sou	OF YOU	G4771	14	P-2GS		Greek	Virtually all manuscripts						
+Mat20:15	15	Mat20:15.15		πονηρός	ponēros	ENVIOUS	G4190	15	A-NSM		Greek	Virtually all manuscripts						
+Mat20:15	15	Mat20:15.16		ἐστιν	estin	IS	G1510	16	V-PAI-3S		Greek	Virtually all manuscripts						
+Mat20:15	15	Mat20:15.17		ὅτι	hoti	BECAUSE	G3754H	17	CONJ		Greek	Virtually all manuscripts						
+Mat20:15	15	Mat20:15.18		ἐγὼ	egō	I MYSELF	G1473	18	P-1NS		Greek	Virtually all manuscripts						
+Mat20:15	15	Mat20:15.19		ἀγαθός	agathos	GENEROUS	G0018	19	A-NSM		Greek	Virtually all manuscripts						
+Mat20:15	15	Mat20:15.20		εἰμι;	eimi	AM?	G1510	20	V-PAI-1S		Greek	Virtually all manuscripts						
+Mat20:16	16	Mat20:16.01		οὕτως	houtōs	THUS	G3779	1	ADV		Greek	Virtually all manuscripts						
+Mat20:16	16	Mat20:16.02		ἔσονται	esontai	WILL BE	G1510	2	V-FDI-3P		Greek	Virtually all manuscripts						
+Mat20:16	16	Mat20:16.03		οἱ	hoi	THE	G3588	3	T-NPM		Greek	Virtually all manuscripts						
+Mat20:16	16	Mat20:16.04		ἔσχατοι	eschatoi	LAST	G2078	4	A-NPM		Greek	Virtually all manuscripts						
+Mat20:16	16	Mat20:16.05		πρῶτοι	prōtoi	FIRST	G4413G	5	A-NPM		Greek	Virtually all manuscripts						
+Mat20:16	16	Mat20:16.06		καὶ	kai	AND	G2532	6	CONJ		Greek	Virtually all manuscripts						
+Mat20:16	16	Mat20:16.07		οἱ	hoi	THE	G3588	7	T-NPM		Greek	Virtually all manuscripts						
+Mat20:16	16	Mat20:16.08		πρῶτοι	prōtoi	FIRST	G4413G	8	A-NPM		Greek	Virtually all manuscripts						
+Mat20:16	16	Mat20:16.09		ἔσχατοι	eschatoi	LAST	G2078	9	A-NPM		Greek	Virtually all manuscripts						
+Mat20:16	16	Mat20:16.10		πολλοὶ	polloi	MANY	G4183	10	A-NPM		Greek	Common and outlier manuscripts, not early						
+Mat20:16	16	Mat20:16.11		γὰρ	gar	FOR	G1063	11	CONJ		Greek	Common and outlier manuscripts, not early						
+Mat20:16	16	Mat20:16.12		εἰσιν	eisin	ARE	G1510	12	V-PAI-3P		Greek	Common and outlier manuscripts, not early						
+Mat20:16	16	Mat20:16.13		κλητοί	klētoi	CALLED	G2822	13	A-NPM		Greek	Common and outlier manuscripts, not early						
+Mat20:16	16	Mat20:16.14		ὀλίγοι	oligoi	FEW	G3641	14	A-NPM		Greek	Common and outlier manuscripts, not early						
+Mat20:16	16	Mat20:16.15		δὲ	de	NOW	G1161	15	CONJ		Greek	Common and outlier manuscripts, not early						
+Mat20:16	16	Mat20:16.16		ἐκλεκτοί.¶	eklektoi	CHOSEN.	G1588	16	A-NPM		Greek	Common and outlier manuscripts, not early						
+Mat20:17	17	Mat20:17.01		Καὶ	Kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mat20:17	17	Mat20:17.02		μέλλων	mellōn	SOON TO BE	G3195	2	V-PAP-NSM		Greek	Outlier manuscripts only						
+Mat20:17	17	Mat20:17.03		δὲ	de	NOW	G1161	3	CONJ		Greek	Outlier manuscripts only (minor variation)						
+Mat20:17	17	Mat20:17.04		ἀναβαίνων	anabainōn	GOING UP	G0305	4	V-PAP-NSM		Greek	Early and common manuscripts, not outlier						
+Mat20:17	17	Mat20:17.05		ὁ	ho	<THE>	G3588	5	T-NSM		Greek	Virtually all manuscripts						
+Mat20:17	17	Mat20:17.06		Ἰησοῦς	Iēsous	JESUS	G2424G	6	N-NSM-P		Greek	Virtually all manuscripts						
+Mat20:17	17	Mat20:17.07		εἰς	eis	TO	G1519	7	PREP		Greek	Virtually all manuscripts						
+Mat20:17	17	Mat20:17.08		Ἱεροσόλυμα	Hi'erosoluma	JERUSALEM	G2414	8	N-APN-L		Greek	Virtually all manuscripts						
+Mat20:17	17	Mat20:17.09		παρέλαβεν	parelaben	HE TOOK	G3880	9	V-2AAI-3S		Greek	Virtually all manuscripts						
+Mat20:17	17	Mat20:17.10		τοὺς	tous	THE	G3588	10	T-APM		Greek	Virtually all manuscripts						
+Mat20:17	17	Mat20:17.11		δώδεκα	dōdeka	TWELVE	G1427	11	A-NUI		Greek	Virtually all manuscripts						
+Mat20:17	17	Mat20:17.12		μαθητὰς	mathētas	DISCIPLES	G3101	12	N-APM		Greek	Virtually all manuscripts						
+Mat20:17	17	Mat20:17.13		κατ᾽	kat᾽	ASIDE	G2596	13	PREP		Greek	Virtually all manuscripts						
+Mat20:17	17	Mat20:17.14		ἰδίαν	idian	[ON THEIR] OWN	G2398	14	A-ASF		Greek	Virtually all manuscripts						
+Mat20:17	17	Mat20:17.15		καὶ	kai	AND	G2532	15	CONJ		Greek	Virtually all manuscripts						
+Mat20:17	17	Mat20:17.16		ἐν	en	ON	G1722	16	PREP		Greek	Virtually all manuscripts						
+Mat20:17	17	Mat20:17.17		τῇ	tē	THE	G3588	17	T-DSF		Greek	Virtually all manuscripts						
+Mat20:17	17	Mat20:17.18		ὁδῷ	hodō	WAY	G3598	18	N-DSF		Greek	Virtually all manuscripts						
+Mat20:17	17	Mat20:17.19		εἶπεν	eipen	HE SAID	G2036	19	V-2AAI-3S		Greek	Virtually all manuscripts						
+Mat20:17	17	Mat20:17.20		αὐτοῖς·	autois	TO THEM;	G0846	20	P-DPM		Greek	Virtually all manuscripts						
+Mat20:18	18	Mat20:18.01		ἰδοὺ	idou	BEHOLD	G2400	1	INJ		Greek	Virtually all manuscripts						
+Mat20:18	18	Mat20:18.02		ἀναβαίνομεν	anabainomen	WE GO UP	G0305	2	V-PAI-1P		Greek	Virtually all manuscripts						
+Mat20:18	18	Mat20:18.03		εἰς	eis	TO	G1519	3	PREP		Greek	Virtually all manuscripts						
+Mat20:18	18	Mat20:18.04		Ἱεροσόλυμα,	Hi'erosoluma	JERUSALEM,	G2414	4	N-APN-L		Greek	Virtually all manuscripts						
+Mat20:18	18	Mat20:18.05		καὶ	kai	AND	G2532	5	CONJ		Greek	Virtually all manuscripts						
+Mat20:18	18	Mat20:18.06		ὁ	ho	THE	G3588	6	T-NSM		Greek	Virtually all manuscripts						
+Mat20:18	18	Mat20:18.07		υἱὸς	huios	SON	G5207	7	N-NSM-T		Greek	Virtually all manuscripts						
+Mat20:18	18	Mat20:18.08		τοῦ	tou	<THE>	G3588	8	T-GSM		Greek	Virtually all manuscripts						
+Mat20:18	18	Mat20:18.09		ἀνθρώπου	anthrōpou	OF MAN	G0444	9	N-GSM-T		Greek	Virtually all manuscripts						
+Mat20:18	18	Mat20:18.10		παραδοθήσεται	paradothēsetai	WILL BE BETRAYED	G3860	10	V-FPI-3S		Greek	Virtually all manuscripts						
+Mat20:18	18	Mat20:18.11		τοῖς	tois	TO THE	G3588	11	T-DPM		Greek	Virtually all manuscripts						
+Mat20:18	18	Mat20:18.12		ἀρχιερεῦσιν	archiereusin	CHIEF PRIESTS	G0749	12	N-DPM		Greek	Virtually all manuscripts						
+Mat20:18	18	Mat20:18.13		καὶ	kai	AND	G2532	13	CONJ		Greek	Virtually all manuscripts						
+Mat20:18	18	Mat20:18.14		γραμματεῦσιν,	grammateusin	SCRIBES,	G1122	14	N-DPM		Greek	Virtually all manuscripts						
+Mat20:18	18	Mat20:18.15		καὶ	kai	AND	G2532	15	CONJ		Greek	Virtually all manuscripts						
+Mat20:18	18	Mat20:18.16		κατακρινοῦσιν	katakrinousin	THEY WILL CONDEMN	G2632	16	V-FAI-3P		Greek	Virtually all manuscripts						
+Mat20:18	18	Mat20:18.17		αὐτὸν	auton	HIM	G0846	17	P-ASM		Greek	Virtually all manuscripts						
+Mat20:18	18	Mat20:18.18		θανάτῳ	thanatō	TO DEATH	G2288	18	N-DSM		Greek	Virtually all manuscripts						
+Mat20:19	19	Mat20:19.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mat20:19	19	Mat20:19.02		παραδώσουσιν	paradōsousin	THEY WILL BETRAY	G3860	2	V-FAI-3P		Greek	Virtually all manuscripts						
+Mat20:19	19	Mat20:19.03		αὐτὸν	auton	HIM	G0846	3	P-ASM		Greek	Virtually all manuscripts						
+Mat20:19	19	Mat20:19.04		τοῖς	tois	TO THE	G3588	4	T-DPN		Greek	Virtually all manuscripts						
+Mat20:19	19	Mat20:19.05		ἔθνεσιν	ethnesin	GENTILES	G1484	5	N-DPN		Greek	Virtually all manuscripts						
+Mat20:19	19	Mat20:19.06		εἰς	eis	UNTO	G1519	6	PREP		Greek	Virtually all manuscripts						
+Mat20:19	19	Mat20:19.07		τὸ	to	<THE>	G3588	7	T-ASN		Greek	Virtually all manuscripts						
+Mat20:19	19	Mat20:19.08		ἐμπαῖξαι	empaixai	TO MOCK	G1702	8	V-AAN		Greek	Virtually all manuscripts						
+Mat20:19	19	Mat20:19.09		καὶ	kai	AND	G2532	9	CONJ		Greek	Virtually all manuscripts						
+Mat20:19	19	Mat20:19.10		μαστιγῶσαι	mastigōsai	TO FLOG	G3146	10	V-AAN		Greek	Virtually all manuscripts						
+Mat20:19	19	Mat20:19.11		καὶ	kai	AND	G2532	11	CONJ		Greek	Virtually all manuscripts						
+Mat20:19	19	Mat20:19.12		σταυρῶσαι·	staurōsai	TO CRUCIFY;	G4717	12	V-AAN		Greek	Virtually all manuscripts						
+Mat20:19	19	Mat20:19.13		καὶ	kai	AND	G2532	13	CONJ		Greek	Virtually all manuscripts						
+Mat20:19	19	Mat20:19.14		τῇ	tē	ON THE	G3588	14	T-DSF		Greek	Virtually all manuscripts						
+Mat20:19	19	Mat20:19.15		τρίτῃ	tritē	THIRD	G5154	15	A-DSF		Greek	Virtually all manuscripts						
+Mat20:19	19	Mat20:19.16		ἡμέρᾳ	hēmera	DAY	G2250	16	N-DSF		Greek	Virtually all manuscripts						
+Mat20:19	19	Mat20:19.17		ἐγερθήσεται.¶	egerthēsetai	HE WILL RISE AGAIN.	G1453	17	V-FPI-3S		Greek	Early manuscripts, not common or outlier						
+Mat20:20	20	Mat20:20.01		Τότε	Tote	THEN	G5119	1	ADV		Greek	Virtually all manuscripts						
+Mat20:20	20	Mat20:20.02		προσῆλθεν	prosēlthen	CAME	G4334	2	V-2AAI-3S		Greek	Virtually all manuscripts						
+Mat20:20	20	Mat20:20.03		αὐτῷ	autō	TO HIM	G0846	3	P-DSM		Greek	Virtually all manuscripts						
+Mat20:20	20	Mat20:20.04		ἡ	hē	THE	G3588	4	T-NSF		Greek	Virtually all manuscripts						
+Mat20:20	20	Mat20:20.05		μήτηρ	mētēr	MOTHER	G3384	5	N-NSF		Greek	Virtually all manuscripts						
+Mat20:20	20	Mat20:20.06		τῶν	tōn	OF THE	G3588	6	T-GPM		Greek	Virtually all manuscripts						
+Mat20:20	20	Mat20:20.07		υἱῶν	huiōn	SONS	G5207	7	N-GPM		Greek	Virtually all manuscripts						
+Mat20:20	20	Mat20:20.08		Ζεβεδαίου	Zebedaiou	OF ZEBEDEE	G2199G	8	N-GSM-P		Greek	Virtually all manuscripts						
+Mat20:20	20	Mat20:20.09		μετὰ	meta	WITH	G3326	9	PREP		Greek	Virtually all manuscripts						
+Mat20:20	20	Mat20:20.10		τῶν	tōn	THE	G3588	10	T-GPM		Greek	Virtually all manuscripts						
+Mat20:20	20	Mat20:20.11		υἱῶν	huiōn	SONS	G5207	11	N-GPM		Greek	Virtually all manuscripts						
+Mat20:20	20	Mat20:20.12		αὐτῆς	autēs	OF HER	G0846	12	P-GSF		Greek	Virtually all manuscripts						
+Mat20:20	20	Mat20:20.13		προσκυνοῦσα	proskunousa	KNEELING DOWN	G4352	13	V-PAP-NSF		Greek	Virtually all manuscripts						
+Mat20:20	20	Mat20:20.14		καὶ	kai	AND	G2532	14	CONJ		Greek	Virtually all manuscripts						
+Mat20:20	20	Mat20:20.15		αἰτοῦσά	aitousa	ASKING	G0154	15	V-PAP-NSF		Greek	Virtually all manuscripts						
+Mat20:20	20	Mat20:20.16		τι	ti	SOMETHING	G5100	16	X-ASN		Greek	Virtually all manuscripts						
+Mat20:20	20	Mat20:20.17		ἀπ᾽	ap᾽	AWAY FROM	G0575	17	PREP		Greek	Early manuscripts, not common or outlier						
+Mat20:20	20	Mat20:20.18		αὐτοῦ.¶	autou	HIM.	G0846	18	P-GSM		Greek	Virtually all manuscripts						
+Mat20:21	21	Mat20:21.01		Ὁ	Ho	<THE>	G3588	1	T-NSM		Greek	Virtually all manuscripts						
+Mat20:21	21	Mat20:21.02		δὲ	de	AND	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat20:21	21	Mat20:21.03		εἶπεν	eipen	HE SAID	G2036	3	V-2AAI-3S		Greek	Virtually all manuscripts						
+Mat20:21	21	Mat20:21.04		αὐτῇ·	autē	TO HER;	G0846	4	P-DSF		Greek	Virtually all manuscripts						
+Mat20:21	21	Mat20:21.05		τί	ti	WHAT	G5101	5	I-ASN		Greek	Virtually all manuscripts						
+Mat20:21	21	Mat20:21.06		θέλεις;	theleis	DO YOU DESIRE?	G2309	6	V-PAI-2S		Greek	Virtually all manuscripts						
+Mat20:21	21	Mat20:21.07		λέγει	legei	SHE SAYS	G3004G	7	V-PAI-3S		Greek	Virtually all manuscripts						
+Mat20:21	21	Mat20:21.08		αὐτῷ·	autō	TO HIM;	G0846	8	P-DSM		Greek	Virtually all manuscripts						
+Mat20:21	21	Mat20:21.09		εἰπὲ	eipe	DO SAY	G2036	9	V-2AAM-2S		Greek	Virtually all manuscripts						
+Mat20:21	21	Mat20:21.10		ἵνα	ina	THAT	G2443	10	CONJ		Greek	Virtually all manuscripts						
+Mat20:21	21	Mat20:21.11		καθίσωσιν	kathisōsin	MAY SIT	G2523	11	V-AAS-3P		Greek	Virtually all manuscripts						
+Mat20:21	21	Mat20:21.12		οὗτοι	houtoi	THESE	G3778	12	D-NPM		Greek	Virtually all manuscripts						
+Mat20:21	21	Mat20:21.13		οἱ	hoi	<THE>	G3588	13	T-NPM		Greek	Virtually all manuscripts						
+Mat20:21	21	Mat20:21.14		δύο	duo	TWO	G1417	14	A-NUI		Greek	Virtually all manuscripts						
+Mat20:21	21	Mat20:21.15		υἱοί	huioi	SONS	G5207	15	N-NPM		Greek	Virtually all manuscripts						
+Mat20:21	21	Mat20:21.16		μου	mou	OF MINE	G3165	16	P-1GS		Greek	Virtually all manuscripts						
+Mat20:21	21	Mat20:21.17		εἷς	heis	ONE	G1520	17	A-NSM		Greek	Virtually all manuscripts						
+Mat20:21	21	Mat20:21.18		ἐκ	ek	ON	G1537	18	PREP		Greek	Virtually all manuscripts						
+Mat20:21	21	Mat20:21.19		δεξιῶν	dexiōn	[THE] RIGHT HAND	G1188	19	A-GPN		Greek	Virtually all manuscripts						
+Mat20:21	21	Mat20:21.20		σου	sou	OF YOU	G4771	20	P-2GS		Greek	Virtually all manuscripts						
+Mat20:21	21	Mat20:21.21		καὶ	kai	AND	G2532	21	CONJ		Greek	Virtually all manuscripts						
+Mat20:21	21	Mat20:21.22		εἷς	heis	ONE	G1520	22	A-NSM		Greek	Virtually all manuscripts						
+Mat20:21	21	Mat20:21.23		ἐξ	ex	ON	G1537	23	PREP		Greek	Virtually all manuscripts						
+Mat20:21	21	Mat20:21.24		εὐωνύμων	euōnumōn	[THE] LEFT HAND	G2176	24	A-GPN		Greek	Virtually all manuscripts						
+Mat20:21	21	Mat20:21.25		σου	sou	OF YOU	G4771	25	P-2GS		Greek	Early and outlier manuscripts, not common						
+Mat20:21	21	Mat20:21.26		ἐν	en	IN	G1722	26	PREP		Greek	Virtually all manuscripts						
+Mat20:21	21	Mat20:21.27		τῇ	tē	THE	G3588	27	T-DSF		Greek	Virtually all manuscripts						
+Mat20:21	21	Mat20:21.28		βασιλείᾳ	basileia	KINGDOM	G0932	28	N-DSF		Greek	Virtually all manuscripts						
+Mat20:21	21	Mat20:21.29		σου.¶	sou	OF YOU.	G4771	29	P-2GS		Greek	Virtually all manuscripts						
+Mat20:22	22	Mat20:22.01		Ἀποκριθεὶς	Apokritheis	ANSWERING	G0611	1	V-AOP-NSM		Greek	Virtually all manuscripts						
+Mat20:22	22	Mat20:22.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat20:22	22	Mat20:22.03		ὁ	ho	<THE>	G3588	3	T-NSM		Greek	Virtually all manuscripts						
+Mat20:22	22	Mat20:22.04		Ἰησοῦς	Iēsous	JESUS	G2424G	4	N-NSM-P		Greek	Virtually all manuscripts						
+Mat20:22	22	Mat20:22.05		εἶπεν·	eipen	SAID;	G2036	5	V-2AAI-3S		Greek	Virtually all manuscripts						
+Mat20:22	22	Mat20:22.06		οὐκ	ouk	NOT	G3756	6	PRT-N		Greek	Virtually all manuscripts						
+Mat20:22	22	Mat20:22.07		οἴδατε	oidate	YOU KNOW	G6063	7	V-RAI-2P		Greek	Virtually all manuscripts						
+Mat20:22	22	Mat20:22.08		τί	ti	WHAT	G5101	8	I-ASN		Greek	Virtually all manuscripts						
+Mat20:22	22	Mat20:22.09		αἰτεῖσθε.	aiteisthe	YOU ASK FOR.	G0154	9	V-PMI-2P		Greek	Virtually all manuscripts						
+Mat20:22	22	Mat20:22.10		δύνασθε	dunasthe	ARE YOU ABLE	G1410	10	V-PNI-2P		Greek	Virtually all manuscripts						
+Mat20:22	22	Mat20:22.11		πιεῖν	piein	TO DRINK	G4095	11	V-2AAN		Greek	Virtually all manuscripts						
+Mat20:22	22	Mat20:22.12		τὸ	to	THE	G3588	12	T-ASN		Greek	Virtually all manuscripts						
+Mat20:22	22	Mat20:22.13		ποτήριον	potērion	CUP	G4221	13	N-ASN		Greek	Virtually all manuscripts						
+Mat20:22	22	Mat20:22.14		ὃ	ho	WHICH	G3739	14	R-ASN		Greek	Virtually all manuscripts						
+Mat20:22	22	Mat20:22.15		ἐγὼ	egō	I MYSELF	G1473	15	P-1NS		Greek	Virtually all manuscripts						
+Mat20:22	22	Mat20:22.16		μέλλω	mellō	AM ABOUT	G3195	16	V-PAI-1S		Greek	Virtually all manuscripts						
+Mat20:22	22	Mat20:22.17		πίνειν	pinein	TO DRINK	G4095	17	V-PAN		Greek	Virtually all manuscripts						
+Mat20:22	22	Mat20:22.18		καὶ	kai	AND	G2532	18	CONJ		Greek	Common manuscripts, not early or outlier						
+Mat20:22	22	Mat20:22.19		τὸ	to	<THE>	G3588	19	T-ASN		Greek	Common manuscripts, not early or outlier						
+Mat20:22	22	Mat20:22.20		βάπτισμα	baptisma	BAPTISM	G0908	20	N-ASN		Greek	Common manuscripts, not early or outlier						
+Mat20:22	22	Mat20:22.21		ὃ	ho	WHAT	G3739	21	R-ASN		Greek	Common manuscripts, not early or outlier						
+Mat20:22	22	Mat20:22.22		ἐγὼ	egō	I MYSELF	G1473	22	P-1NS		Greek	Common manuscripts, not early or outlier						
+Mat20:22	22	Mat20:22.23		βαπτίζομαι	baptizomai	AM BAPTIZED	G0907	23	V-PPI-1S		Greek	Common manuscripts, not early or outlier						
+Mat20:22	22	Mat20:22.24		βαπτισθῆναι;	baptisthēnai	TO BE BAPTIZED?	G0907	24	V-APN		Greek	Common manuscripts, not early or outlier						
+Mat20:22	22	Mat20:22.25		λέγουσιν	legousin	THEY SAY	G3004G	25	V-PAI-3P		Greek	Virtually all manuscripts						
+Mat20:22	22	Mat20:22.26		αὐτῷ·	autō	TO HIM;	G0846	26	P-DSM		Greek	Virtually all manuscripts						
+Mat20:22	22	Mat20:22.27		δυνάμεθα.¶	dunametha	WE ARE ABLE.	G1410	27	V-PNI-1P		Greek	Virtually all manuscripts						
+Mat20:23	23	Mat20:23.01		Καὶ	Kai	AND	G2532	1	CONJ		Greek	Common manuscripts, not early or outlier						
+Mat20:23	23	Mat20:23.02		λέγει	legei	HE SAYS	G3004G	2	V-PAI-3S		Greek	Virtually all manuscripts						
+Mat20:23	23	Mat20:23.03		αὐτοῖς·	autois	TO THEM;	G0846	3	P-DPM		Greek	Virtually all manuscripts						
+Mat20:23	23	Mat20:23.04		τὸ	to	<THE>	G3588	4	T-ASN		Greek	Virtually all manuscripts						
+Mat20:23	23	Mat20:23.05		μὲν	men	INDEED	G3303	5	PRT		Greek	Virtually all manuscripts						
+Mat20:23	23	Mat20:23.06		ποτήριόν	potērion	THE CUP	G4221	6	N-ASN		Greek	Virtually all manuscripts						
+Mat20:23	23	Mat20:23.07		μου	mou	OF MINE	G3165	7	P-1GS		Greek	Virtually all manuscripts						
+Mat20:23	23	Mat20:23.08		πίεσθε	piesthe	YOU WILL DRINK	G4095	8	V-FDI-2P		Greek	Virtually all manuscripts						
+Mat20:23	23	Mat20:23.09		καὶ	kai	AND	G2532	9	CONJ		Greek	Common manuscripts, not early or outlier						
+Mat20:23	23	Mat20:23.10		τὸ	to	<THE>	G3588	10	T-ASN		Greek	Common manuscripts, not early or outlier						
+Mat20:23	23	Mat20:23.11		βάπτισμα	baptisma	BAPTISM	G0908	11	N-ASN		Greek	Common manuscripts, not early or outlier						
+Mat20:23	23	Mat20:23.12		ὃ	ho	WHAT	G3739	12	R-ASN		Greek	Common manuscripts, not early or outlier						
+Mat20:23	23	Mat20:23.13		ἐγὼ	egō	I MYSELF	G1473	13	P-1NS		Greek	Common manuscripts, not early or outlier						
+Mat20:23	23	Mat20:23.14		βαπτίζομαι	baptizomai	AM BAPTIZED	G0907	14	V-PPI-1S		Greek	Common manuscripts, not early or outlier						
+Mat20:23	23	Mat20:23.15		βαπτισθήσεσθε,	baptisthēsesthe	WILL BE BAPTIZED	G0907	15	V-FPI-2P		Greek	Common manuscripts, not early or outlier						
+Mat20:23	23	Mat20:23.16		τὸ	to	<THE>	G3588	16	T-ASN		Greek	Virtually all manuscripts						
+Mat20:23	23	Mat20:23.17		δὲ	de	BUT	G1161	17	CONJ		Greek	Virtually all manuscripts						
+Mat20:23	23	Mat20:23.18		καθίσαι	kathisai	TO SIT	G2523	18	V-AAN		Greek	Virtually all manuscripts						
+Mat20:23	23	Mat20:23.19		ἐκ	ek	ON	G1537	19	PREP		Greek	Virtually all manuscripts						
+Mat20:23	23	Mat20:23.20		δεξιῶν	dexiōn	[THE] RIGHT HAND	G1188	20	A-GPN		Greek	Virtually all manuscripts						
+Mat20:23	23	Mat20:23.21		μου	mou	OF ME	G3165	21	P-1GS		Greek	Virtually all manuscripts						
+Mat20:23	23	Mat20:23.22		καὶ	kai	AND	G2532	22	CONJ		Greek	Virtually all manuscripts						
+Mat20:23	23	Mat20:23.23		ἐξ	ex	ON	G1537	23	PREP		Greek	Virtually all manuscripts						
+Mat20:23	23	Mat20:23.24		εὐωνύμων	euōnumōn	[THE] LEFT	G2176	24	A-GPN		Greek	Virtually all manuscripts						
+Mat20:23	23	Mat20:23.25		μου	mou	OF ME	G3165	25	P-1GS		Greek	Common manuscripts, not early or outlier						
+Mat20:23	23	Mat20:23.26		οὐκ	ouk	NOT	G3756	26	PRT-N		Greek	Virtually all manuscripts						
+Mat20:23	23	Mat20:23.27		ἔστιν	estin	IS	G1510	27	V-PAI-3S		Greek	Virtually all manuscripts						
+Mat20:23	23	Mat20:23.28		ἐμὸν	emon	MINE	G1473	28	S-1SNSN		Greek	Virtually all manuscripts	my		ἐμός			
+Mat20:23	23	Mat20:23.29		τοῦτο	touto	THIS	G3778	29	D-ASN		Greek	Early manuscripts, not common or outlier						
+Mat20:23	23	Mat20:23.30		δοῦναι,	dounai	TO GIVE,	G1325	30	V-2AAN		Greek	Virtually all manuscripts						
+Mat20:23	23	Mat20:23.31		ἀλλ᾽	all᾽	BUT [TO THOSE]	G0235	31	CONJ		Greek	Virtually all manuscripts						
+Mat20:23	23	Mat20:23.32		οἷς	hois	FOR WHOM	G3739	32	R-DPM		Greek	Virtually all manuscripts						
+Mat20:23	23	Mat20:23.33		ἡτοίμασται	hētoimastai	IT HAS BEEN PREPARED	G2090	33	V-RPI-3S		Greek	Virtually all manuscripts						
+Mat20:23	23	Mat20:23.34		ὑπὸ	hupo	BY	G5259G	34	PREP		Greek	Virtually all manuscripts						
+Mat20:23	23	Mat20:23.35		τοῦ	tou	THE	G3588	35	T-GSM		Greek	Virtually all manuscripts						
+Mat20:23	23	Mat20:23.36		πατρός	patros	FATHER	G3962	36	N-GSM-T		Greek	Virtually all manuscripts						
+Mat20:23	23	Mat20:23.37		μου.¶	mou	OF MINE.	G3165	37	P-1GS		Greek	Virtually all manuscripts						
+Mat20:24	24	Mat20:24.01		Καὶ	Kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mat20:24	24	Mat20:24.02		ἀκούσαντες	akousantes	HAVING HEARD [THIS]	G0191	2	V-AAP-NPM		Greek	Virtually all manuscripts						
+Mat20:24	24	Mat20:24.03		οἱ	hoi	THE	G3588	3	T-NPM		Greek	Virtually all manuscripts						
+Mat20:24	24	Mat20:24.04		δέκα	deka	TEN	G1176	4	A-NUI		Greek	Virtually all manuscripts						
+Mat20:24	24	Mat20:24.05		ἠγανάκτησαν	ēganaktēsan	WERE INDIGNANT	G0023	5	V-AAI-3P		Greek	Virtually all manuscripts						
+Mat20:24	24	Mat20:24.06		περὶ	peri	ABOUT	G4012	6	PREP		Greek	Virtually all manuscripts						
+Mat20:24	24	Mat20:24.07		τῶν	tōn	THE	G3588	7	T-GPM		Greek	Virtually all manuscripts						
+Mat20:24	24	Mat20:24.08		δύο	duo	TWO	G1417	8	A-NUI		Greek	Virtually all manuscripts						
+Mat20:24	24	Mat20:24.09		ἀδελφῶν.¶	adelphōn	BROTHERS.	G0080	9	N-GPM		Greek	Virtually all manuscripts						
+Mat20:25	25	Mat20:25.01		Ὁ	Ho	<THE>	G3588	1	T-NSM		Greek	Virtually all manuscripts						
+Mat20:25	25	Mat20:25.02		δὲ	de	AND	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat20:25	25	Mat20:25.03		Ἰησοῦς	Iēsous	JESUS	G2424G	3	N-NSM-P		Greek	Virtually all manuscripts						
+Mat20:25	25	Mat20:25.04		προσκαλεσάμενος	proskalesamenos	HAVING CALLED TO [HIM]	G4341	4	V-ADP-NSM		Greek	Virtually all manuscripts						
+Mat20:25	25	Mat20:25.05		αὐτοὺς	autous	THEM	G0846	5	P-APM		Greek	Virtually all manuscripts						
+Mat20:25	25	Mat20:25.06		εἶπεν·	eipen	SAID;	G2036	6	V-2AAI-3S		Greek	Virtually all manuscripts						
+Mat20:25	25	Mat20:25.07		οἴδατε	oidate	YOU KNOW	G6063	7	V-RAI-2P		Greek	Virtually all manuscripts						
+Mat20:25	25	Mat20:25.08		ὅτι	hoti	THAT	G3754G	8	CONJ		Greek	Virtually all manuscripts						
+Mat20:25	25	Mat20:25.09		οἱ	hoi	THE	G3588	9	T-NPM		Greek	Virtually all manuscripts						
+Mat20:25	25	Mat20:25.10		ἄρχοντες	archontes	RULERS	G0758	10	N-NPM		Greek	Virtually all manuscripts						
+Mat20:25	25	Mat20:25.11		τῶν	tōn	OF THE	G3588	11	T-GPN		Greek	Virtually all manuscripts						
+Mat20:25	25	Mat20:25.12		ἐθνῶν	ethnōn	GENTILES	G1484	12	N-GPN		Greek	Virtually all manuscripts						
+Mat20:25	25	Mat20:25.13		κατακυριεύουσιν	katakurieuousin	EXERCISE LORDSHIP OVER	G2634	13	V-PAI-3P		Greek	Virtually all manuscripts						
+Mat20:25	25	Mat20:25.14		αὐτῶν,	autōn	THEM,	G0846	14	P-GPN		Greek	Virtually all manuscripts						
+Mat20:25	25	Mat20:25.15		καὶ	kai	AND	G2532	15	CONJ		Greek	Virtually all manuscripts						
+Mat20:25	25	Mat20:25.16		οἱ	hoi	THE	G3588	16	T-NPM		Greek	Virtually all manuscripts						
+Mat20:25	25	Mat20:25.17		μεγάλοι	megaloi	GREAT ONES	G3173	17	A-NPM		Greek	Virtually all manuscripts						
+Mat20:25	25	Mat20:25.18		κατεξουσιάζουσιν	katexousiazousin	EXERCISE AUTHORITY OVER	G2715	18	V-PAI-3P		Greek	Virtually all manuscripts						
+Mat20:25	25	Mat20:25.19		αὐτῶν.	autōn	THEM.	G0846	19	P-GPN		Greek	Virtually all manuscripts						
+Mat20:26	26	Mat20:26.01		οὐχ	ouch	NOT	G3756	1	PRT-N		Greek	Virtually all manuscripts						
+Mat20:26	26	Mat20:26.02		οὕτως	houtōs	THUS	G3779	2	ADV		Greek	Virtually all manuscripts						
+Mat20:26	26	Mat20:26.03		δέ	de	NOW	G1161	3	CONJ		Greek	Common manuscripts, not early or outlier						
+Mat20:26	26	Mat20:26.04		ἔσται	estai	WILL IT BE	G1510	4	V-FDI-3S		Greek	Early and common manuscripts, not outlier						
+Mat20:26	26	Mat20:26.05		ἐν	en	AMONG	G1722	5	PREP		Greek	Virtually all manuscripts						
+Mat20:26	26	Mat20:26.06		ὑμῖν,	humin	YOU,	G4771	6	P-2DP		Greek	Virtually all manuscripts						
+Mat20:26	26	Mat20:26.07		ἀλλ᾽	all᾽	BUT	G0235	7	CONJ		Greek	Virtually all manuscripts						
+Mat20:26	26	Mat20:26.08		ὃς	hos	WHO[EVER]	G3739	8	R-NSM		Greek	Virtually all manuscripts						
+Mat20:26	26	Mat20:26.09		ἐὰν	ean	IF	G1437	9	COND		Greek	Early and common manuscripts, not outlier						
+Mat20:26	26	Mat20:26.10		θέλῃ	thelē	SHALL WISH	G2309	10	V-PAS-3S		Greek	Virtually all manuscripts						
+Mat20:26	26	Mat20:26.11		ἐν	en	AMONG	G1722	11	PREP		Greek	Virtually all manuscripts						
+Mat20:26	26	Mat20:26.12		ὑμῖν	humin	YOU	G4771	12	P-2DP		Greek	Virtually all manuscripts						
+Mat20:26	26	Mat20:26.13		μέγας	megas	GREAT	G3173	13	A-NSM		Greek	Virtually all manuscripts						
+Mat20:26	26	Mat20:26.14		γενέσθαι,	genesthai	TO BECOME,	G1096	14	V-2ADN		Greek	Virtually all manuscripts						
+Mat20:26	26	Mat20:26.15		ἔσται	estai	HE WILL BE	G1510	15	V-FDI-3S		Greek	Early manuscripts, not common or outlier						
+Mat20:26	26	Mat20:26.16		ὑμῶν	humōn	YOUR	G4771	16	P-2GP		Greek	Virtually all manuscripts						
+Mat20:26	26	Mat20:26.17		διάκονος·	diakonos	SERVANT;	G1249	17	N-NSM		Greek	Virtually all manuscripts						
+Mat20:27	27	Mat20:27.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mat20:27	27	Mat20:27.02		ὃς	hos	WHO[EVER]	G3739	2	R-NSM		Greek	Virtually all manuscripts						
+Mat20:27	27	Mat20:27.03		ἂν	an	MAYBE	G0302	3	PRT		Greek	Early manuscripts, not common or outlier						
+Mat20:27	27	Mat20:27.04		θέλῃ	thelē	SHALL WISH	G2309	4	V-PAS-3S		Greek	Virtually all manuscripts						
+Mat20:27	27	Mat20:27.05		ἐν	en	AMONG	G1722	5	PREP		Greek	Virtually all manuscripts						
+Mat20:27	27	Mat20:27.06		ὑμῖν	humin	YOU	G4771	6	P-2DP		Greek	Virtually all manuscripts						
+Mat20:27	27	Mat20:27.07		εἶναι	einai	TO BE	G1511	7	V-PAN		Greek	Virtually all manuscripts						
+Mat20:27	27	Mat20:27.08		πρῶτος,	prōtos	FIRST,	G4413G	8	A-NSM		Greek	Virtually all manuscripts						
+Mat20:27	27	Mat20:27.09		ἔσται	estai	HE WILL BE	G1510	9	V-FDI-3S		Greek	Early manuscripts, not common or outlier						
+Mat20:27	27	Mat20:27.10		ὑμῶν	humōn	YOUR	G4771	10	P-2GP		Greek	Virtually all manuscripts						
+Mat20:27	27	Mat20:27.11		δοῦλος·	doulos	SLAVE;	G1401	11	N-NSM		Greek	Virtually all manuscripts						
+Mat20:28	28	Mat20:28.01		ὥσπερ	hōsper	EVEN AS	G5618	1	CONJ		Greek	Virtually all manuscripts						
+Mat20:28	28	Mat20:28.02		ὁ	ho	THE	G3588	2	T-NSM		Greek	Virtually all manuscripts						
+Mat20:28	28	Mat20:28.03		υἱὸς	huios	SON	G5207	3	N-NSM-T		Greek	Virtually all manuscripts						
+Mat20:28	28	Mat20:28.04		τοῦ	tou	<THE>	G3588	4	T-GSM		Greek	Virtually all manuscripts						
+Mat20:28	28	Mat20:28.05		ἀνθρώπου	anthrōpou	OF MAN	G0444	5	N-GSM-T		Greek	Virtually all manuscripts						
+Mat20:28	28	Mat20:28.06		οὐκ	ouk	NOT	G3756	6	PRT-N		Greek	Virtually all manuscripts						
+Mat20:28	28	Mat20:28.07		ἦλθεν	ēlthen	CAME	G2064	7	V-2AAI-3S		Greek	Virtually all manuscripts						
+Mat20:28	28	Mat20:28.08		διακονηθῆναι	diakonēthēnai	TO BE SERVED	G1247	8	V-APN		Greek	Virtually all manuscripts						
+Mat20:28	28	Mat20:28.09		ἀλλὰ	alla	BUT	G0235	9	CONJ		Greek	Virtually all manuscripts						
+Mat20:28	28	Mat20:28.10		διακονῆσαι	diakonēsai	TO SERVE	G1247	10	V-AAN		Greek	Virtually all manuscripts						
+Mat20:28	28	Mat20:28.11		καὶ	kai	AND	G2532	11	CONJ		Greek	Virtually all manuscripts						
+Mat20:28	28	Mat20:28.12		δοῦναι	dounai	TO GIVE	G1325	12	V-2AAN		Greek	Virtually all manuscripts						
+Mat20:28	28	Mat20:28.13		τὴν	tēn	THE	G3588	13	T-ASF		Greek	Virtually all manuscripts						
+Mat20:28	28	Mat20:28.14		ψυχὴν	psuchēn	LIFE	G5590H	14	N-ASF		Greek	Virtually all manuscripts						
+Mat20:28	28	Mat20:28.15		αὐτοῦ	autou	OF HIM	G0846	15	P-GSM		Greek	Virtually all manuscripts						
+Mat20:28	28	Mat20:28.16		λύτρον	lutron	[AS] A RANSOM	G3083	16	N-ASN		Greek	Virtually all manuscripts						
+Mat20:28	28	Mat20:28.17		ἀντὶ	anti	FOR	G0473	17	PREP		Greek	Virtually all manuscripts						
+Mat20:28	28	Mat20:28.18		πολλῶν.¶	pollōn	MANY.	G4183	18	A-GPM		Greek	Virtually all manuscripts						
+Mat20:29	29	Mat20:29.01		Καὶ	Kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mat20:29	29	Mat20:29.02		ἐκπορευομένων	ekporeuomenōn	WHEN WERE GOING OUT	G1607	2	V-PNP-GPM		Greek	Virtually all manuscripts						
+Mat20:29	29	Mat20:29.03		αὐτῶν	autōn	THEY	G0846	3	P-GPM		Greek	Virtually all manuscripts						
+Mat20:29	29	Mat20:29.04		ἀπὸ	apo	FROM	G0575	4	PREP		Greek	Virtually all manuscripts						
+Mat20:29	29	Mat20:29.05		Ἰεριχὼ	Ierichō	JERICHO	G2410	5	N-GSF-L		Greek	Virtually all manuscripts						
+Mat20:29	29	Mat20:29.06		ἠκολούθησεν	ēkolouthēsen	FOLLOWED	G0190	6	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat20:29	29	Mat20:29.07		αὐτῷ	autō	HIM	G0846	7	P-DSM		Greek	Virtually all manuscripts						
+Mat20:29	29	Mat20:29.08		ὄχλος	ochlos	A CROWD	G3793	8	N-NSM		Greek	Virtually all manuscripts						
+Mat20:29	29	Mat20:29.09		πολύς.	polus	GREAT.	G4183	9	A-NSM		Greek	Virtually all manuscripts						
+Mat20:30	30	Mat20:30.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mat20:30	30	Mat20:30.02		ἰδοὺ	idou	BEHOLD	G2400	2	INJ		Greek	Virtually all manuscripts						
+Mat20:30	30	Mat20:30.03		δύο	duo	TWO	G1417	3	A-NUI		Greek	Virtually all manuscripts						
+Mat20:30	30	Mat20:30.04		τυφλοὶ	tuphloi	BLIND [MEN]	G5185	4	A-NPM		Greek	Virtually all manuscripts						
+Mat20:30	30	Mat20:30.05		καθήμενοι	kathēmenoi	SITTING	G2521	5	V-PNP-NPM		Greek	Virtually all manuscripts						
+Mat20:30	30	Mat20:30.06		παρὰ	para	BESIDE	G3844	6	PREP		Greek	Virtually all manuscripts						
+Mat20:30	30	Mat20:30.07		τὴν	tēn	THE	G3588	7	T-ASF		Greek	Virtually all manuscripts						
+Mat20:30	30	Mat20:30.08		ὁδόν,	hodon	ROAD,	G3598	8	N-ASF		Greek	Virtually all manuscripts						
+Mat20:30	30	Mat20:30.09		ἀκούσαντες	akousantes	HAVING HEARD	G0191	9	V-AAP-NPM		Greek	Virtually all manuscripts						
+Mat20:30	30	Mat20:30.10		ὅτι	hoti	THAT	G3754G	10	CONJ		Greek	Virtually all manuscripts						
+Mat20:30	30	Mat20:30.11		Ἰησοῦς	Iēsous	JESUS	G2424G	11	N-NSM-P		Greek	Virtually all manuscripts						
+Mat20:30	30	Mat20:30.12		παράγει,	paragei	IS PASSING BY,	G3855	12	V-PAI-3S		Greek	Virtually all manuscripts						
+Mat20:30	30	Mat20:30.13		ἔκραξαν	ekraxan	CRIED OUT	G2896	13	V-AAI-3P		Greek	Virtually all manuscripts						
+Mat20:30	30	Mat20:30.14		λέγοντες·	legontes	SAYING;	G3004G	14	V-PAP-NPM		Greek	Virtually all manuscripts						
+Mat20:30	30	Mat20:30.15		ἐλέησον	eleēson	DO HAVE MERCY ON	G1653	15	V-AAM-2S		Greek	Virtually all manuscripts						
+Mat20:30	30	Mat20:30.16		ἡμᾶς	hēmas	US	G3165	16	P-1AP		Greek	Virtually all manuscripts						
+Mat20:30	30	Mat20:30.17		κύριε	kurie	LORD	G2962G	17	N-VSM-T		Greek	Virtually all manuscripts						
+Mat20:30	30	Mat20:30.18		Ἰησοῦ,	Iēsou	JESUS	G2424G	18	N-NSM-P		Greek	Outlier manuscripts only						
+Mat20:30	30	Mat20:30.19		υἱὸς	huios	SON	G5207	19	N-NSM		Greek	Early and common manuscripts, not outlier						
+Mat20:30	30	Mat20:30.20		Δαυίδ.¶	Dauid	OF DAVID.	G1138	20	N-GSM-P		Greek	Virtually all manuscripts						
+Mat20:31	31	Mat20:31.01		Ὁ	Ho	<THE>	G3588	1	T-NSM		Greek	Virtually all manuscripts						
+Mat20:31	31	Mat20:31.02		δὲ	de	AND	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat20:31	31	Mat20:31.03		ὄχλος	ochlos	THE CROWD	G3793	3	N-NSM		Greek	Virtually all manuscripts						
+Mat20:31	31	Mat20:31.04		ἐπετίμησεν	epetimēsen	REBUKED	G2008	4	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat20:31	31	Mat20:31.05		αὐτοῖς	autois	THEM	G0846	5	P-DPM		Greek	Virtually all manuscripts						
+Mat20:31	31	Mat20:31.06		ἵνα	ina	THAT	G2443	6	CONJ		Greek	Virtually all manuscripts						
+Mat20:31	31	Mat20:31.07		σιωπήσωσιν.	siōpēsōsin	THEY MAY BE SILENT.	G4623	7	V-AAS-3P		Greek	Virtually all manuscripts						
+Mat20:31	31	Mat20:31.08		οἱ	hoi	<THE>	G3588	8	T-NPM		Greek	Virtually all manuscripts						
+Mat20:31	31	Mat20:31.09		δὲ	de	BUT	G1161	9	CONJ		Greek	Virtually all manuscripts						
+Mat20:31	31	Mat20:31.10		μεῖζον	meizon	ALL THE MORE	G3173	10	A-ASN-C		Greek	Virtually all manuscripts						
+Mat20:31	31	Mat20:31.11		ἔκραξαν	ekraxan	THEY CRIED OUT	G2896	11	V-AAI-3P		Greek	Early manuscripts, not common or outlier						
+Mat20:31	31	Mat20:31.12		λέγοντες·	legontes	SAYING:	G3004G	12	V-PAP-NPM		Greek	Virtually all manuscripts						
+Mat20:31	31	Mat20:31.13		ἐλέησον	eleēson	DO HAVE MERCY ON	G1653	13	V-AAM-2S		Greek	Virtually all manuscripts						
+Mat20:31	31	Mat20:31.14		ἡμᾶς	hēmas	US	G3165	14	P-1AP		Greek	Virtually all manuscripts						
+Mat20:31	31	Mat20:31.15		κύριε,	kurie	LORD,	G2962G	15	N-VSM-T		Greek	Virtually all manuscripts						
+Mat20:31	31	Mat20:31.16		υἱὸς	huios	SON	G5207	16	N-NSM		Greek	Early and common manuscripts, not outlier						
+Mat20:31	31	Mat20:31.17		Δαυίδ.¶	Dauid	OF DAVID.	G1138	17	N-GSM-P		Greek	Virtually all manuscripts						
+Mat20:32	32	Mat20:32.01		Καὶ	Kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mat20:32	32	Mat20:32.02		στὰς	stas	HAVING STOPPED	G2476	2	V-2AAP-NSM		Greek	Virtually all manuscripts						
+Mat20:32	32	Mat20:32.03		ὁ	ho	<THE>	G3588	3	T-NSM		Greek	Virtually all manuscripts						
+Mat20:32	32	Mat20:32.04		Ἰησοῦς	Iēsous	JESUS	G2424G	4	N-NSM-P		Greek	Virtually all manuscripts						
+Mat20:32	32	Mat20:32.05		ἐφώνησεν	ephōnēsen	CALLED	G5455	5	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat20:32	32	Mat20:32.06		αὐτοὺς	autous	THEM	G0846	6	P-APM		Greek	Virtually all manuscripts						
+Mat20:32	32	Mat20:32.07		καὶ	kai	AND	G2532	7	CONJ		Greek	Virtually all manuscripts						
+Mat20:32	32	Mat20:32.08		εἶπεν·	eipen	SAID;	G2036	8	V-2AAI-3S		Greek	Virtually all manuscripts						
+Mat20:32	32	Mat20:32.09		τί	ti	WHAT	G5101	9	I-ASN		Greek	Virtually all manuscripts						
+Mat20:32	32	Mat20:32.10		θέλετε	thelete	DO YOU DESIRE	G2309	10	V-PAI-2P		Greek	Virtually all manuscripts						
+Mat20:32	32	Mat20:32.11		ποιήσω	poiēsō	I MAY DO	G4160G	11	V-AAS-1S		Greek	Virtually all manuscripts						
+Mat20:32	32	Mat20:32.12		ὑμῖν;	humin	UNTO YOU?	G4771	12	P-2DP		Greek	Virtually all manuscripts						
+Mat20:33	33	Mat20:33.01		λέγουσιν	legousin	THEY SAY	G3004G	1	V-PAI-3P		Greek	Virtually all manuscripts						
+Mat20:33	33	Mat20:33.02		αὐτῷ·	autō	TO HIM;	G0846	2	P-DSM		Greek	Virtually all manuscripts						
+Mat20:33	33	Mat20:33.03		κύριε,	kurie	LORD,	G2962G	3	N-VSM-T		Greek	Virtually all manuscripts						
+Mat20:33	33	Mat20:33.04		ἵνα	ina	THAT	G2443	4	CONJ		Greek	Virtually all manuscripts						
+Mat20:33	33	Mat20:33.05		ἀνοιγῶσιν	anoigōsin	MAY BE OPENED	G0455	5	V-2APS-3P		Greek	Early manuscripts, not common or outlier						
+Mat20:33	33	Mat20:33.06		οἱ	hoi	THE	G3588	6	T-NPM		Greek	Virtually all manuscripts						
+Mat20:33	33	Mat20:33.07		ὀφθαλμοὶ	ophthalmoi	EYES	G3788	7	N-NPM		Greek	Virtually all manuscripts						
+Mat20:33	33	Mat20:33.08		ἡμῶν.	hēmōn	OF US.	G3165	8	P-1GP		Greek	Virtually all manuscripts						
+Mat20:34	34	Mat20:34.01		σπλαγχνισθεὶς	splagchnistheis	HAVING BEEN MOVED WITH COMPASSION	G4697	1	V-AOP-NSM			Virtually all manuscripts						
+Mat20:34	34	Mat20:34.02		δὲ	de	THEN	G1161	2	CONJ			Virtually all manuscripts						
+Mat20:34	34	Mat20:34.03		ὁ	ho	<THE>	G3588	3	T-NSM			Virtually all manuscripts						
+Mat20:34	34	Mat20:34.04		Ἰησοῦς	Iēsous	JESUS	G2424G	4	N-NSM-P			Virtually all manuscripts						
+Mat20:34	34	Mat20:34.05		ἥψατο	hēpsato	TOUCHED	G0681	5	V-ADI-3S			Virtually all manuscripts						
+Mat20:34	34	Mat20:34.06		τῶν	tōn	THE	G3588	6	T-GPN			Virtually all manuscripts						
+Mat20:34	34	Mat20:34.07		ὀμμάτων	ommatōn	EYES	G3659	7	N-GPN			Early manuscripts, not common or outlier						
+Mat20:34	34	Mat20:34.08		αὐτῶν,	autōn	OF THEM,	G0846	8	P-GPM			Virtually all manuscripts						
+Mat20:34	34	Mat20:34.09		καὶ	kai	AND	G2532	9	CONJ			Virtually all manuscripts						
+Mat20:34	34	Mat20:34.10		εὐθέως	eutheōs	IMMEDIATELY	G2112	10	ADV			Virtually all manuscripts						
+Mat20:34	34	Mat20:34.11		ἀνέβλεψαν	aneblepsan	THEY RECEIVED SIGHT	G0308	11	V-AAI-3P			Virtually all manuscripts						
+Mat20:34	34	Mat20:34.12		αὐτῶν	autōn	OF THEM	G0846	12	P-GPM			Common manuscripts, not early or outlier						
+Mat20:34	34	Mat20:34.13		οἱ	hoi	<THE>	G3588	13	T-NPM			Common manuscripts, not early or outlier						
+Mat20:34	34	Mat20:34.14		ὀφθαλμοί	ophthalmoi	EYES	G3788	14	N-NPM			Common manuscripts, not early or outlier						
+Mat20:34	34	Mat20:34.15		καὶ	kai	AND	G2532	15	CONJ			Virtually all manuscripts						
+Mat20:34	34	Mat20:34.16		ἠκολούθησαν	ēkolouthēsan	THEY FOLLOWED	G0190	16	V-AAI-3P			Virtually all manuscripts						
+Mat20:34	34	Mat20:34.17		αὐτῷ.¶	autō	HIM.	G0846	17	P-DSM			Virtually all manuscripts						

@@ -6,8 +6,10 @@ It is intended for both human contributors and AI coding agents.
 ## Core Principles
 
 1. Respect phase boundaries.
-- Phase 1 scripts ingest and align source data.
-- Phase 2 JSON is the canonical intermediate representation.
+- `bible/` (tracked TSV files) is the source of truth for Bible text, morphemes, traditional words, and alignments. Edit it directly; see `bible/README.md`.
+- Phase 1 (`npm run p1-canonical`, used by `npm run phasing`) generates Phase 2 JSON from `bible/`.
+- STEP/BSB ingestion (`p1a-2`, `p1b-2`) is upstream-update tooling only: it feeds `npm run upstream:update`, which proposes changes to `bible/`. It is no longer part of the normal build.
+- Phase 2 JSON is the intermediate representation consumed by rendering.
 - Phase 3 scripts render static output from Phase 2.
 
 2. Treat generated artifacts as outputs, not authoring surfaces.
@@ -55,7 +57,8 @@ It is intended for both human contributors and AI coding agents.
 
 ## Standard Validation Checklist
 
-- Data ingestion/alignment changes: run `npm run p1a-2` and/or `npm run p1b-2` as applicable.
+- Canonical Bible edits (`bible/`): run `npm run phasing` (or `npm run p1-canonical` then later steps).
+- Upstream ingestion/alignment tooling changes: run `npm run p1a-2` and/or `npm run p1b-2` in an isolated copy, then `npm run upstream:update -- --dry-run`.
 - Alignment review workflow changes: run `npm run p1b-review` and `npm run p1b-apply-review` (or copy variant) as applicable.
 - Rendering/output changes: run `npm run p2-3`.
 - App shell/browser module changes: run `npm run build:servewell-app-shell`.
@@ -63,7 +66,9 @@ It is intended for both human contributors and AI coding agents.
 
 ## Change Placement Guide
 
-- Input/source parsing logic: `src/phasingScripts/phase1aTo2.ts`, `src/phasingScripts/phase1bTo2.ts`
+- Canonical Bible source and its format: `bible/`, `src/phasingScripts/canonical/*`, `src/phasingScripts/phase1FromCanonical.ts`
+- Upstream refresh workflow: `scripts/upstream-update.mjs`, `src/phasingScripts/canonical/upstreamMerge.ts`
+- Upstream source parsing logic: `src/phasingScripts/phase1aTo2.ts`, `src/phasingScripts/phase1bTo2.ts`
 - Review tooling and supplement management: `src/phasingScripts/generateAlignmentDoubleCheck.ts`, `src/phasingScripts/applyAlignmentReviewSelections.ts`
 - Rendering/generation: `src/phasingScripts/phase2To3.ts`, `src/phasingScripts/phase2To3/*`
 - Runtime edge worker entry: `src/index.ts`

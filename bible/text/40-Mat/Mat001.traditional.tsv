@@ -1,0 +1,582 @@
+verse	id	kind	text	strongs	morpheme	resolved	candidates
+Mat1:1	Mat1:1.t1	Heading	The Genealogy of Jesus				
+Mat1:1	Mat1:1.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../ruth/4.htm#18|>Ruth 4:18–22</a>; <a href =|../luke/3.htm#23|>Luke 3:23–38</a>)</span>				
+Mat1:1	Mat1:1.t3	Paragraph Start					
+Mat1:1	Mat1:1.t4	word	[This	G976	None		
+Mat1:1	Mat1:1.t5	word	is	G976	Mat1:1.01		
+Mat1:1	Mat1:1.t6	word	the]	G976	None		
+Mat1:1	Mat1:1.t7	word	record	G976	Mat1:1.01		
+Mat1:1	Mat1:1.t8	word	of	G1078	Mat1:1.02		
+Mat1:1	Mat1:1.t9	word	[the]	G1078	None		
+Mat1:1	Mat1:1.t10	word	genealogy	G1078	Mat1:1.02		
+Mat1:1	Mat1:1.t11	word	of	G2424	Mat1:1.03		
+Mat1:1	Mat1:1.t12	word	Jesus	G2424	Mat1:1.03		
+Mat1:1	Mat1:1.t13	word	Christ,	G5547	Mat1:1.04		
+Mat1:1	Mat1:1.t14	word	[the]	G5207	None		
+Mat1:1	Mat1:1.t15	word	son	G5207	Mat1:1.05		
+Mat1:1	Mat1:1.t16	word	of	G1138	Mat1:1.06		
+Mat1:1	Mat1:1.t17	word	David,	G1138	Mat1:1.06		
+Mat1:1	Mat1:1.t18	word	[the]	G5207	None		
+Mat1:1	Mat1:1.t19	word	son	G5207	Mat1:1.07		
+Mat1:1	Mat1:1.t20	word	of	G11	Mat1:1.08		
+Mat1:1	Mat1:1.t21	word	Abraham:	G11	Mat1:1.08		
+Mat1:2	Mat1:2.t1	Paragraph Start					
+Mat1:2	Mat1:2.t2	word	Abraham	G11	Mat1:2.01		
+Mat1:2	Mat1:2.t3	word	was	G1080	Mat1:2.02		
+Mat1:2	Mat1:2.t4	word	the	G1080			Mat1:2.03+Mat1:2.08+Mat1:2.13+Mat1:2.16
+Mat1:2	Mat1:2.t5	word	father	G1080	Mat1:2.02		
+Mat1:2	Mat1:2.t6	word	of	G1080	Mat1:2.02		
+Mat1:2	Mat1:2.t7	word	Isaac,	G2464	Mat1:2.04		
+Mat1:2	Mat1:2.t8	Paragraph Start					
+Mat1:2	Mat1:2.t9	word	Isaac	G2464	Mat1:2.05		
+Mat1:2	Mat1:2.t10	word	the	G1080			Mat1:2.03+Mat1:2.08+Mat1:2.13+Mat1:2.16
+Mat1:2	Mat1:2.t11	word	father	G1080	Mat1:2.07		
+Mat1:2	Mat1:2.t12	word	of	G1080	Mat1:2.07		
+Mat1:2	Mat1:2.t13	word	Jacob,	G2384	Mat1:2.09		
+Mat1:2	Mat1:2.t14	Paragraph Start					
+Mat1:2	Mat1:2.t15	word	and	G1161	Mat1:2.11		
+Mat1:2	Mat1:2.t16	word	Jacob	G2384	Mat1:2.10		
+Mat1:2	Mat1:2.t17	word	the	G1080			Mat1:2.03+Mat1:2.08+Mat1:2.13+Mat1:2.16
+Mat1:2	Mat1:2.t18	word	father	G1080	Mat1:2.12		
+Mat1:2	Mat1:2.t19	word	of	G1080	Mat1:2.12		
+Mat1:2	Mat1:2.t20	word	Judah	G2455	Mat1:2.14		
+Mat1:2	Mat1:2.t21	word	and	G2532	Mat1:2.15		
+Mat1:2	Mat1:2.t22	word	his	G846	Mat1:2.18		
+Mat1:2	Mat1:2.t23	word	brothers.	G80	Mat1:2.17		
+Mat1:3	Mat1:3.t1	Paragraph Start					
+Mat1:3	Mat1:3.t2	word	Judah	G2455	Mat1:3.01		
+Mat1:3	Mat1:3.t3	word	was	G1080	Mat1:3.03		
+Mat1:3	Mat1:3.t4	word	the	G1080			Mat1:3.04+Mat1:3.07+Mat1:3.10+Mat1:3.15+Mat1:3.20
+Mat1:3	Mat1:3.t5	word	father	G1080	Mat1:3.03		
+Mat1:3	Mat1:3.t6	word	of	G1080	Mat1:3.03		
+Mat1:3	Mat1:3.t7	word	Perez	G5329	Mat1:3.05		
+Mat1:3	Mat1:3.t8	word	and	G2532	Mat1:3.06		
+Mat1:3	Mat1:3.t9	word	Zerah	G2196	Mat1:3.08		
+Mat1:3	Mat1:3.t10	word	by	G1537	Mat1:3.09		
+Mat1:3	Mat1:3.t11	word	Tamar,	G2283	Mat1:3.11		
+Mat1:3	Mat1:3.t12	Paragraph Start					
+Mat1:3	Mat1:3.t13	word	Perez	G5329	Mat1:3.12		
+Mat1:3	Mat1:3.t14	word	the	G1080			Mat1:3.04+Mat1:3.07+Mat1:3.10+Mat1:3.15+Mat1:3.20
+Mat1:3	Mat1:3.t15	word	father	G1080	Mat1:3.14		
+Mat1:3	Mat1:3.t16	word	of	G1080	Mat1:3.14		
+Mat1:3	Mat1:3.t17	word	Hezron,	G2074	Mat1:3.16		
+Mat1:3	Mat1:3.t18	Paragraph Start					
+Mat1:3	Mat1:3.t19	word	and	G1161	Mat1:3.18		
+Mat1:3	Mat1:3.t20	word	Hezron	G2074	Mat1:3.17		
+Mat1:3	Mat1:3.t21	word	the	G1080			Mat1:3.04+Mat1:3.07+Mat1:3.10+Mat1:3.15+Mat1:3.20
+Mat1:3	Mat1:3.t22	word	father	G1080	Mat1:3.19		
+Mat1:3	Mat1:3.t23	word	of	G1080	Mat1:3.19		
+Mat1:3	Mat1:3.t24	word	Ram.	G689	Mat1:3.21		
+Mat1:3	Mat1:3.t25	Footnotes	Greek <i>Aram</i>, a variant of <i>Ram</i>; also in verse 4; see 1 Chronicles 2:9–10.				
+Mat1:4	Mat1:4.t1	Paragraph Start					
+Mat1:4	Mat1:4.t2	word	Ram	G689	Mat1:4.01		
+Mat1:4	Mat1:4.t3	word	was	G1080	Mat1:4.03		
+Mat1:4	Mat1:4.t4	word	the	G1080			Mat1:4.04+Mat1:4.09+Mat1:4.14
+Mat1:4	Mat1:4.t5	word	father	G1080	Mat1:4.03		
+Mat1:4	Mat1:4.t6	word	of	G1080	Mat1:4.03		
+Mat1:4	Mat1:4.t7	word	Amminadab,	G284	Mat1:4.05		
+Mat1:4	Mat1:4.t8	Paragraph Start					
+Mat1:4	Mat1:4.t9	word	Amminadab	G284	Mat1:4.06		
+Mat1:4	Mat1:4.t10	word	the	G1080			Mat1:4.04+Mat1:4.09+Mat1:4.14
+Mat1:4	Mat1:4.t11	word	father	G1080	Mat1:4.08		
+Mat1:4	Mat1:4.t12	word	of	G1080	Mat1:4.08		
+Mat1:4	Mat1:4.t13	word	Nahshon,	G3476	Mat1:4.10		
+Mat1:4	Mat1:4.t14	Paragraph Start					
+Mat1:4	Mat1:4.t15	word	and	G1161	Mat1:4.12		
+Mat1:4	Mat1:4.t16	word	Nahshon	G3476	Mat1:4.11		
+Mat1:4	Mat1:4.t17	word	the	G1080			Mat1:4.04+Mat1:4.09+Mat1:4.14
+Mat1:4	Mat1:4.t18	word	father	G1080	Mat1:4.13		
+Mat1:4	Mat1:4.t19	word	of	G1080	Mat1:4.13		
+Mat1:4	Mat1:4.t20	word	Salmon.	G4533	Mat1:4.15		
+Mat1:5	Mat1:5.t1	Paragraph Start					
+Mat1:5	Mat1:5.t2	word	Salmon	G4533	Mat1:5.01		
+Mat1:5	Mat1:5.t3	word	was	G1080	Mat1:5.03		
+Mat1:5	Mat1:5.t4	word	the	G1080			Mat1:5.04+Mat1:5.07+Mat1:5.12+Mat1:5.15+Mat1:5.20
+Mat1:5	Mat1:5.t5	word	father	G1080	Mat1:5.03		
+Mat1:5	Mat1:5.t6	word	of	G1080	Mat1:5.03		
+Mat1:5	Mat1:5.t7	word	Boaz	G1003	Mat1:5.05		
+Mat1:5	Mat1:5.t8	word	by	G1537	Mat1:5.06		
+Mat1:5	Mat1:5.t9	word	Rahab,	G4477	Mat1:5.08		
+Mat1:5	Mat1:5.t10	Paragraph Start					
+Mat1:5	Mat1:5.t11	word	Boaz	G1003	Mat1:5.09		
+Mat1:5	Mat1:5.t12	word	the	G1080			Mat1:5.04+Mat1:5.07+Mat1:5.12+Mat1:5.15+Mat1:5.20
+Mat1:5	Mat1:5.t13	word	father	G1080	Mat1:5.11		
+Mat1:5	Mat1:5.t14	word	of	G1080	Mat1:5.11		
+Mat1:5	Mat1:5.t15	word	Obed	G5601	Mat1:5.13		
+Mat1:5	Mat1:5.t16	word	by	G1537	Mat1:5.14		
+Mat1:5	Mat1:5.t17	word	Ruth,	G4503	Mat1:5.16		
+Mat1:5	Mat1:5.t18	Paragraph Start					
+Mat1:5	Mat1:5.t19	word	Obed	G5601	Mat1:5.17		
+Mat1:5	Mat1:5.t20	word	the	G1080			Mat1:5.04+Mat1:5.07+Mat1:5.12+Mat1:5.15+Mat1:5.20
+Mat1:5	Mat1:5.t21	word	father	G1080	Mat1:5.19		
+Mat1:5	Mat1:5.t22	word	of	G1080	Mat1:5.19		
+Mat1:5	Mat1:5.t23	word	Jesse,	G2421	Mat1:5.21		
+Mat1:6	Mat1:6.t1	Paragraph Start					
+Mat1:6	Mat1:6.t2	word	and	G1161	Mat1:6.02		
+Mat1:6	Mat1:6.t3	word	Jesse	G2421	Mat1:6.01		
+Mat1:6	Mat1:6.t4	word	the	G1080			Mat1:6.04+Mat1:6.06+Mat1:6.10+Mat1:6.13+Mat1:6.16+Mat1:6.17
+Mat1:6	Mat1:6.t5	word	father	G1080	Mat1:6.03		
+Mat1:6	Mat1:6.t6	word	of	G1080	Mat1:6.03		
+Mat1:6	Mat1:6.t7	word	David	G1138	Mat1:6.05		
+Mat1:6	Mat1:6.t8	word	the	G3588			Mat1:6.04+Mat1:6.06+Mat1:6.10+Mat1:6.13+Mat1:6.16+Mat1:6.17
+Mat1:6	Mat1:6.t9	word	king.	G935	Mat1:6.07		
+Mat1:6	Mat1:6.t10	Paragraph Start					
+Mat1:6	Mat1:6.t11	word	Next:	G1161	Mat1:6.09		
+Mat1:6	Mat1:6.t12	Paragraph Start					
+Mat1:6	Mat1:6.t13	word	David	G1138	Mat1:6.08		
+Mat1:6	Mat1:6.t14	word	was	G1080	Mat1:6.12		
+Mat1:6	Mat1:6.t15	word	the	G1080			Mat1:6.04+Mat1:6.06+Mat1:6.10+Mat1:6.13+Mat1:6.16+Mat1:6.17
+Mat1:6	Mat1:6.t16	word	father	G1080	Mat1:6.12		
+Mat1:6	Mat1:6.t17	word	of	G1080	Mat1:6.12		
+Mat1:6	Mat1:6.t18	word	Solomon	G4672	Mat1:6.14		
+Mat1:6	Mat1:6.t19	word	by	G1537	Mat1:6.15		
+Mat1:6	Mat1:6.t20	word	Uriah’s	G3774	Mat1:6.18		
+Mat1:6	Mat1:6.t21	word	[wife],	G3588	None		
+Mat1:7	Mat1:7.t1	Paragraph Start					
+Mat1:7	Mat1:7.t2	word	Solomon	G4672	Mat1:7.01		
+Mat1:7	Mat1:7.t3	word	the	G1080			Mat1:7.04+Mat1:7.09+Mat1:7.14
+Mat1:7	Mat1:7.t4	word	father	G1080	Mat1:7.03		
+Mat1:7	Mat1:7.t5	word	of	G1080	Mat1:7.03		
+Mat1:7	Mat1:7.t6	word	Rehoboam,	G4497	Mat1:7.05		
+Mat1:7	Mat1:7.t7	Paragraph Start					
+Mat1:7	Mat1:7.t8	word	Rehoboam	G4497	Mat1:7.06		
+Mat1:7	Mat1:7.t9	word	the	G1080			Mat1:7.04+Mat1:7.09+Mat1:7.14
+Mat1:7	Mat1:7.t10	word	father	G1080	Mat1:7.08		
+Mat1:7	Mat1:7.t11	word	of	G1080	Mat1:7.08		
+Mat1:7	Mat1:7.t12	word	Abijah,	G7	Mat1:7.10		
+Mat1:7	Mat1:7.t13	Paragraph Start					
+Mat1:7	Mat1:7.t14	word	and	G1161	Mat1:7.12		
+Mat1:7	Mat1:7.t15	word	Abijah	G7	Mat1:7.11		
+Mat1:7	Mat1:7.t16	word	the	G1080			Mat1:7.04+Mat1:7.09+Mat1:7.14
+Mat1:7	Mat1:7.t17	word	father	G1080	Mat1:7.13		
+Mat1:7	Mat1:7.t18	word	of	G1080	Mat1:7.13		
+Mat1:7	Mat1:7.t19	word	Asa.	G760	Mat1:7.15		
+Mat1:7	Mat1:7.t20	Footnotes	Greek <i>Asaph</i>, a variant of <i>Asa</i>; also in verse 8; see 1 Chronicles 3:10.				
+Mat1:8	Mat1:8.t1	Paragraph Start					
+Mat1:8	Mat1:8.t2	word	Asa	G760	Mat1:8.01		
+Mat1:8	Mat1:8.t3	word	was	G1080	Mat1:8.03		
+Mat1:8	Mat1:8.t4	word	the	G1080			Mat1:8.04+Mat1:8.09+Mat1:8.14
+Mat1:8	Mat1:8.t5	word	father	G1080	Mat1:8.03		
+Mat1:8	Mat1:8.t6	word	of	G1080	Mat1:8.03		
+Mat1:8	Mat1:8.t7	word	Jehoshaphat,	G2498	Mat1:8.05		
+Mat1:8	Mat1:8.t8	Paragraph Start					
+Mat1:8	Mat1:8.t9	word	Jehoshaphat	G2498	Mat1:8.06		
+Mat1:8	Mat1:8.t10	word	the	G1080			Mat1:8.04+Mat1:8.09+Mat1:8.14
+Mat1:8	Mat1:8.t11	word	father	G1080	Mat1:8.08		
+Mat1:8	Mat1:8.t12	word	of	G1080	Mat1:8.08		
+Mat1:8	Mat1:8.t13	word	Joram,	G2496	Mat1:8.10		
+Mat1:8	Mat1:8.t14	Paragraph Start					
+Mat1:8	Mat1:8.t15	word	and	G1161	Mat1:8.12		
+Mat1:8	Mat1:8.t16	word	Joram	G2496	Mat1:8.11		
+Mat1:8	Mat1:8.t17	word	the	G1080			Mat1:8.04+Mat1:8.09+Mat1:8.14
+Mat1:8	Mat1:8.t18	word	father	G1080	Mat1:8.13		
+Mat1:8	Mat1:8.t19	word	of	G1080	Mat1:8.13		
+Mat1:8	Mat1:8.t20	word	Uzziah.	G3604	Mat1:8.15		
+Mat1:9	Mat1:9.t1	Paragraph Start					
+Mat1:9	Mat1:9.t2	word	Uzziah	G3604	Mat1:9.01		
+Mat1:9	Mat1:9.t3	word	was	G1080	Mat1:9.03		
+Mat1:9	Mat1:9.t4	word	the	G1080			Mat1:9.04+Mat1:9.09+Mat1:9.14
+Mat1:9	Mat1:9.t5	word	father	G1080	Mat1:9.03		
+Mat1:9	Mat1:9.t6	word	of	G1080	Mat1:9.03		
+Mat1:9	Mat1:9.t7	word	Jotham,	G2488	Mat1:9.05		
+Mat1:9	Mat1:9.t8	Paragraph Start					
+Mat1:9	Mat1:9.t9	word	Jotham	G2488	Mat1:9.06		
+Mat1:9	Mat1:9.t10	word	the	G1080			Mat1:9.04+Mat1:9.09+Mat1:9.14
+Mat1:9	Mat1:9.t11	word	father	G1080	Mat1:9.08		
+Mat1:9	Mat1:9.t12	word	of	G1080	Mat1:9.08		
+Mat1:9	Mat1:9.t13	word	Ahaz,	G881	Mat1:9.10		
+Mat1:9	Mat1:9.t14	Paragraph Start					
+Mat1:9	Mat1:9.t15	word	and	G1161	Mat1:9.12		
+Mat1:9	Mat1:9.t16	word	Ahaz	G881	Mat1:9.11		
+Mat1:9	Mat1:9.t17	word	the	G1080			Mat1:9.04+Mat1:9.09+Mat1:9.14
+Mat1:9	Mat1:9.t18	word	father	G1080	Mat1:9.13		
+Mat1:9	Mat1:9.t19	word	of	G1080	Mat1:9.13		
+Mat1:9	Mat1:9.t20	word	Hezekiah.	G1478	Mat1:9.15		
+Mat1:10	Mat1:10.t1	Paragraph Start					
+Mat1:10	Mat1:10.t2	word	Hezekiah	G1478	Mat1:10.01		
+Mat1:10	Mat1:10.t3	word	was	G1080	Mat1:10.03		
+Mat1:10	Mat1:10.t4	word	the	G1080			Mat1:10.04+Mat1:10.09+Mat1:10.14
+Mat1:10	Mat1:10.t5	word	father	G1080	Mat1:10.03		
+Mat1:10	Mat1:10.t6	word	of	G1080	Mat1:10.03		
+Mat1:10	Mat1:10.t7	word	Manasseh,	G3128	Mat1:10.05		
+Mat1:10	Mat1:10.t8	Paragraph Start					
+Mat1:10	Mat1:10.t9	word	Manasseh	G3128	Mat1:10.06		
+Mat1:10	Mat1:10.t10	word	the	G1080			Mat1:10.04+Mat1:10.09+Mat1:10.14
+Mat1:10	Mat1:10.t11	word	father	G1080	Mat1:10.08		
+Mat1:10	Mat1:10.t12	word	of	G1080	Mat1:10.08		
+Mat1:10	Mat1:10.t13	word	Amon,	G301	Mat1:10.10		
+Mat1:10	Mat1:10.t14	Footnotes	Greek <i>Am&#333;s</i>, a variant spelling of Amon; twice in this verse; see 1 Chronicles 3:14.				
+Mat1:10	Mat1:10.t15	Paragraph Start					
+Mat1:10	Mat1:10.t16	word	Amon	G301	Mat1:10.11		
+Mat1:10	Mat1:10.t17	word	the	G1080			Mat1:10.04+Mat1:10.09+Mat1:10.14
+Mat1:10	Mat1:10.t18	word	father	G1080	Mat1:10.13		
+Mat1:10	Mat1:10.t19	word	of	G1080	Mat1:10.13		
+Mat1:10	Mat1:10.t20	word	Josiah,	G2502	Mat1:10.15		
+Mat1:11	Mat1:11.t1	Paragraph Start					
+Mat1:11	Mat1:11.t2	word	and	G1161	Mat1:11.06		
+Mat1:11	Mat1:11.t3	word	Josiah	G2502	Mat1:11.01		
+Mat1:11	Mat1:11.t4	word	the	G1080			Mat1:11.04+Mat1:11.07+Mat1:11.11
+Mat1:11	Mat1:11.t5	word	father	G1080	Mat1:11.03		
+Mat1:11	Mat1:11.t6	word	of	G1080	Mat1:11.03		
+Mat1:11	Mat1:11.t7	word	Jeconiah	G2423	Mat1:11.05		
+Mat1:11	Mat1:11.t8	word	and	G2532	Mat1:11.06		
+Mat1:11	Mat1:11.t9	word	his	G846	Mat1:11.09		
+Mat1:11	Mat1:11.t10	word	brothers	G80	Mat1:11.08		
+Mat1:11	Mat1:11.t11	Paragraph Start					
+Mat1:11	Mat1:11.t12	word	at	G1909	Mat1:11.10		
+Mat1:11	Mat1:11.t13	word	[the	G1909	None		
+Mat1:11	Mat1:11.t14	word	time]	G1909	None		
+Mat1:11	Mat1:11.t15	word	of	G3588	Mat1:11.09		
+Mat1:11	Mat1:11.t16	word	the	G3588			Mat1:11.04+Mat1:11.07+Mat1:11.11
+Mat1:11	Mat1:11.t17	word	exile	G3350	Mat1:11.12		
+Mat1:11	Mat1:11.t18	word	to	G897	Mat1:11.13		
+Mat1:11	Mat1:11.t19	word	Babylon.	G897	Mat1:11.13		
+Mat1:12	Mat1:12.t1	Paragraph Start					
+Mat1:12	Mat1:12.t2	word	After	G3326	Mat1:12.01		
+Mat1:12	Mat1:12.t3	word	the	G3588			Mat1:12.03+Mat1:12.08+Mat1:12.13
+Mat1:12	Mat1:12.t4	word	exile	G3350	Mat1:12.04		
+Mat1:12	Mat1:12.t5	word	to	G897	Mat1:12.05		
+Mat1:12	Mat1:12.t6	word	Babylon:	G897	Mat1:12.05		
+Mat1:12	Mat1:12.t7	Paragraph Start					
+Mat1:12	Mat1:12.t8	word	Jeconiah	G2423	Mat1:12.06		
+Mat1:12	Mat1:12.t9	word	was	G1080	Mat1:12.07		
+Mat1:12	Mat1:12.t10	word	the	G1080			Mat1:12.03+Mat1:12.08+Mat1:12.13
+Mat1:12	Mat1:12.t11	word	father	G1080	Mat1:12.07		
+Mat1:12	Mat1:12.t12	word	of	G1080	Mat1:12.07		
+Mat1:12	Mat1:12.t13	word	Shealtiel,	G4528	Mat1:12.09		
+Mat1:12	Mat1:12.t14	Paragraph Start					
+Mat1:12	Mat1:12.t15	word	Shealtiel	G4528	Mat1:12.10		
+Mat1:12	Mat1:12.t16	word	the	G1080			Mat1:12.03+Mat1:12.08+Mat1:12.13
+Mat1:12	Mat1:12.t17	word	father	G1080	Mat1:12.12		
+Mat1:12	Mat1:12.t18	word	of	G1080	Mat1:12.12		
+Mat1:12	Mat1:12.t19	word	Zerubbabel,	G2216	Mat1:12.14		
+Mat1:13	Mat1:13.t1	Paragraph Start					
+Mat1:13	Mat1:13.t2	word	Zerubbabel	G2216	Mat1:13.01		
+Mat1:13	Mat1:13.t3	word	the	G1080			Mat1:13.04+Mat1:13.09+Mat1:13.14
+Mat1:13	Mat1:13.t4	word	father	G1080	Mat1:13.03		
+Mat1:13	Mat1:13.t5	word	of	G1080	Mat1:13.03		
+Mat1:13	Mat1:13.t6	word	Abiud,	G10	Mat1:13.05		
+Mat1:13	Mat1:13.t7	Paragraph Start					
+Mat1:13	Mat1:13.t8	word	Abiud	G10	Mat1:13.06		
+Mat1:13	Mat1:13.t9	word	the	G1080			Mat1:13.04+Mat1:13.09+Mat1:13.14
+Mat1:13	Mat1:13.t10	word	father	G1080	Mat1:13.08		
+Mat1:13	Mat1:13.t11	word	of	G1080	Mat1:13.08		
+Mat1:13	Mat1:13.t12	word	Eliakim,	G1662	Mat1:13.10		
+Mat1:13	Mat1:13.t13	Paragraph Start					
+Mat1:13	Mat1:13.t14	word	and	G1161	Mat1:13.12		
+Mat1:13	Mat1:13.t15	word	Eliakim	G1662	Mat1:13.11		
+Mat1:13	Mat1:13.t16	word	the	G1080			Mat1:13.04+Mat1:13.09+Mat1:13.14
+Mat1:13	Mat1:13.t17	word	father	G1080	Mat1:13.13		
+Mat1:13	Mat1:13.t18	word	of	G1080	Mat1:13.13		
+Mat1:13	Mat1:13.t19	word	Azor.	G107	Mat1:13.15		
+Mat1:14	Mat1:14.t1	Paragraph Start					
+Mat1:14	Mat1:14.t2	word	Azor	G107	Mat1:14.01		
+Mat1:14	Mat1:14.t3	word	was	G1080	Mat1:14.03		
+Mat1:14	Mat1:14.t4	word	the	G1080			Mat1:14.04+Mat1:14.09+Mat1:14.14
+Mat1:14	Mat1:14.t5	word	father	G1080	Mat1:14.03		
+Mat1:14	Mat1:14.t6	word	of	G1080	Mat1:14.03		
+Mat1:14	Mat1:14.t7	word	Zadok,	G4524	Mat1:14.05		
+Mat1:14	Mat1:14.t8	Paragraph Start					
+Mat1:14	Mat1:14.t9	word	Zadok	G4524	Mat1:14.06		
+Mat1:14	Mat1:14.t10	word	the	G1080			Mat1:14.04+Mat1:14.09+Mat1:14.14
+Mat1:14	Mat1:14.t11	word	father	G1080	Mat1:14.08		
+Mat1:14	Mat1:14.t12	word	of	G1080	Mat1:14.08		
+Mat1:14	Mat1:14.t13	word	Achim,	G885	Mat1:14.10		
+Mat1:14	Mat1:14.t14	Paragraph Start					
+Mat1:14	Mat1:14.t15	word	and	G1161	Mat1:14.12		
+Mat1:14	Mat1:14.t16	word	Achim	G885	Mat1:14.11		
+Mat1:14	Mat1:14.t17	word	the	G1080			Mat1:14.04+Mat1:14.09+Mat1:14.14
+Mat1:14	Mat1:14.t18	word	father	G1080	Mat1:14.13		
+Mat1:14	Mat1:14.t19	word	of	G1080	Mat1:14.13		
+Mat1:14	Mat1:14.t20	word	Eliud.	G1664	Mat1:14.15		
+Mat1:15	Mat1:15.t1	Paragraph Start					
+Mat1:15	Mat1:15.t2	word	Eliud	G1664	Mat1:15.01		
+Mat1:15	Mat1:15.t3	word	was	G1080	Mat1:15.03		
+Mat1:15	Mat1:15.t4	word	the	G1080			Mat1:15.04+Mat1:15.09+Mat1:15.14
+Mat1:15	Mat1:15.t5	word	father	G1080	Mat1:15.03		
+Mat1:15	Mat1:15.t6	word	of	G1080	Mat1:15.03		
+Mat1:15	Mat1:15.t7	word	Eleazar,	G1648	Mat1:15.05		
+Mat1:15	Mat1:15.t8	Paragraph Start					
+Mat1:15	Mat1:15.t9	word	Eleazar	G1648	Mat1:15.06		
+Mat1:15	Mat1:15.t10	word	the	G1080			Mat1:15.04+Mat1:15.09+Mat1:15.14
+Mat1:15	Mat1:15.t11	word	father	G1080	Mat1:15.08		
+Mat1:15	Mat1:15.t12	word	of	G1080	Mat1:15.08		
+Mat1:15	Mat1:15.t13	word	Matthan,	G3157	Mat1:15.10		
+Mat1:15	Mat1:15.t14	Paragraph Start					
+Mat1:15	Mat1:15.t15	word	Matthan	G3157	Mat1:15.11		
+Mat1:15	Mat1:15.t16	word	the	G1080			Mat1:15.04+Mat1:15.09+Mat1:15.14
+Mat1:15	Mat1:15.t17	word	father	G1080	Mat1:15.13		
+Mat1:15	Mat1:15.t18	word	of	G1080	Mat1:15.13		
+Mat1:15	Mat1:15.t19	word	Jacob,	G2384	Mat1:15.15		
+Mat1:16	Mat1:16.t1	Paragraph Start					
+Mat1:16	Mat1:16.t2	word	and	G1161	Mat1:16.02		
+Mat1:16	Mat1:16.t3	word	Jacob	G2384	Mat1:16.01		
+Mat1:16	Mat1:16.t4	word	the	G1080			Mat1:16.04+Mat1:16.06+Mat1:16.13
+Mat1:16	Mat1:16.t5	word	father	G1080	Mat1:16.03		
+Mat1:16	Mat1:16.t6	word	of	G1080	Mat1:16.03		
+Mat1:16	Mat1:16.t7	word	Joseph,	G2501	Mat1:16.05		
+Mat1:16	Mat1:16.t8	word	the	G3588			Mat1:16.04+Mat1:16.06+Mat1:16.13
+Mat1:16	Mat1:16.t9	word	husband	G435	Mat1:16.07		
+Mat1:16	Mat1:16.t10	word	of	G3137	Mat1:16.08		
+Mat1:16	Mat1:16.t11	word	Mary,	G3137	Mat1:16.08		
+Mat1:16	Mat1:16.t12	Paragraph Start					
+Mat1:16	Mat1:16.t13	word	of	G1537	Mat1:16.08		
+Mat1:16	Mat1:16.t14	word	whom	G3739	Mat1:16.10		
+Mat1:16	Mat1:16.t15	word	was	G1080	Mat1:16.11		
+Mat1:16	Mat1:16.t16	word	born	G1080	Mat1:16.11		
+Mat1:16	Mat1:16.t17	word	Jesus,	G2424	Mat1:16.12		
+Mat1:16	Mat1:16.t18	word	who	G3588	Mat1:16.13		
+Mat1:16	Mat1:16.t19	word	is	G3004	Mat1:16.14		
+Mat1:16	Mat1:16.t20	word	called	G3004	Mat1:16.14		
+Mat1:16	Mat1:16.t21	word	Christ.	G5547	Mat1:16.15		
+Mat1:17	Mat1:17.t1	Paragraph Start					
+Mat1:17	Mat1:17.t2	word	In	G3956	Mat1:17.01		
+Mat1:17	Mat1:17.t3	word	all,	G3956	Mat1:17.01		
+Mat1:17	Mat1:17.t4	word	then,	G3767	Mat1:17.02		
+Mat1:17	Mat1:17.t5	word	[there	G1180	None		
+Mat1:17	Mat1:17.t6	word	were]	G1180	None		
+Mat1:17	Mat1:17.t7	word	fourteen	G1180	Mat1:17.10		
+Mat1:17	Mat1:17.t8	word	generations	G1074	Mat1:17.09		
+Mat1:17	Mat1:17.t9	word	from	G575	Mat1:17.05		
+Mat1:17	Mat1:17.t10	word	Abraham	G11	Mat1:17.06		
+Mat1:17	Mat1:17.t11	word	to	G2193	Mat1:17.07		
+Mat1:17	Mat1:17.t12	word	David,	G1138	Mat1:17.08		
+Mat1:17	Mat1:17.t13	word	fourteen	G1180	Mat1:17.19		
+Mat1:17	Mat1:17.t14	word	from	G575	Mat1:17.12		
+Mat1:17	Mat1:17.t15	word	David	G1138	Mat1:17.13		
+Mat1:17	Mat1:17.t16	word	to	G2193	Mat1:17.14		
+Mat1:17	Mat1:17.t17	word	the	G3588			Mat1:17.03+Mat1:17.15+Mat1:17.22+Mat1:17.26
+Mat1:17	Mat1:17.t18	word	exile	G3350	Mat1:17.16		
+Mat1:17	Mat1:17.t19	word	to	G897	Mat1:17.17		
+Mat1:17	Mat1:17.t20	word	Babylon,	G897	Mat1:17.17		
+Mat1:17	Mat1:17.t21	word	and	G2532	Mat1:17.20		
+Mat1:17	Mat1:17.t22	word	fourteen	G1180	Mat1:17.29		
+Mat1:17	Mat1:17.t23	word	from	G575	Mat1:17.21		
+Mat1:17	Mat1:17.t24	word	the	G3588			Mat1:17.03+Mat1:17.15+Mat1:17.22+Mat1:17.26
+Mat1:17	Mat1:17.t25	word	exile	G3350	Mat1:17.23		
+Mat1:17	Mat1:17.t26	word	to	G2193	Mat1:17.25		
+Mat1:17	Mat1:17.t27	word	the	G3588			Mat1:17.03+Mat1:17.15+Mat1:17.22+Mat1:17.26
+Mat1:17	Mat1:17.t28	word	Christ.	G5547	Mat1:17.27		
+Mat1:18	Mat1:18.t1	Heading	The Birth of Jesus				
+Mat1:18	Mat1:18.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../isaiah/7.htm#10|>Isaiah 7:10–16</a>; <a href =|../luke/2.htm|>Luke 2:1–7</a>)</span>				
+Mat1:18	Mat1:18.t3	Paragraph Start					
+Mat1:18	Mat1:18.t4	word	This	G3779	Mat1:18.07		
+Mat1:18	Mat1:18.t5	word	is	G3779	Mat1:18.07		
+Mat1:18	Mat1:18.t6	word	how	G3779	Mat1:18.07		
+Mat1:18	Mat1:18.t7	word	the	G3588			Mat1:18.01+Mat1:18.05+Mat1:18.11+Mat1:18.15
+Mat1:18	Mat1:18.t8	word	birth	G1078	Mat1:18.06		
+Mat1:18	Mat1:18.t9	word	of	G2424	Mat1:18.03		
+Mat1:18	Mat1:18.t10	word	Jesus	G2424	Mat1:18.03		
+Mat1:18	Mat1:18.t11	word	Christ	G5547	Mat1:18.04		
+Mat1:18	Mat1:18.t12	word	came	G1510	Mat1:18.08		
+Mat1:18	Mat1:18.t13	word	about:	G1510	Mat1:18.08		
+Mat1:18	Mat1:18.t14	word	His	G846	Mat1:18.13		
+Mat1:18	Mat1:18.t15	word	mother	G3384	Mat1:18.12		
+Mat1:18	Mat1:18.t16	word	Mary	G3137	Mat1:18.14		
+Mat1:18	Mat1:18.t17	word	was	G3423	Mat1:18.08		
+Mat1:18	Mat1:18.t18	word	pledged	G3423	Mat1:18.09		
+Mat1:18	Mat1:18.t19	word	in	G3423	Mat1:18.09		
+Mat1:18	Mat1:18.t20	word	marriage	G3423	Mat1:18.09		
+Mat1:18	Mat1:18.t21	word	to	G2501	Mat1:18.16		
+Mat1:18	Mat1:18.t22	word	Joseph,	G2501	Mat1:18.16		
+Mat1:18	Mat1:18.t23	word	but	G2228	Mat1:18.18		
+Mat1:18	Mat1:18.t24	word	before	G4250	Mat1:18.17		
+Mat1:18	Mat1:18.t25	word	they	G846	Mat1:18.20		
+Mat1:18	Mat1:18.t26	word	came	G4905	Mat1:18.19		
+Mat1:18	Mat1:18.t27	word	together,	G4905	Mat1:18.19		
+Mat1:18	Mat1:18.t28	word	she	G2147	Mat1:18.21		
+Mat1:18	Mat1:18.t29	word	was	G2147	Mat1:18.21		
+Mat1:18	Mat1:18.t30	word	found	G2147	Mat1:18.21		
+Mat1:18	Mat1:18.t31	word	to	G2192	Mat1:18.19		
+Mat1:18	Mat1:18.t32	word	be	G2192	Mat1:18.24		
+Mat1:18	Mat1:18.t33	word	with	G2192	Mat1:18.24		
+Mat1:18	Mat1:18.t34	word	child	G2192	Mat1:18.24		
+Mat1:18	Mat1:18.t35	word	through	G1537	Mat1:18.25		
+Mat1:18	Mat1:18.t36	word	[the]	G40	None		
+Mat1:18	Mat1:18.t37	word	Holy	G40	Mat1:18.27		
+Mat1:18	Mat1:18.t38	word	Spirit.	G4151	Mat1:18.26		
+Mat1:19	Mat1:19.t1	word	Because	G1161	Mat1:19.02		
+Mat1:19	Mat1:19.t2	word	Joseph	G2501	Mat1:19.01		
+Mat1:19	Mat1:19.t3	word	her	G846	Mat1:19.05		
+Mat1:19	Mat1:19.t4	word	husband	G435	Mat1:19.04		
+Mat1:19	Mat1:19.t5	word	was	G1510	Mat1:19.07		
+Mat1:19	Mat1:19.t6	word	a	G1342			Mat1:19.03
+Mat1:19	Mat1:19.t7	word	righteous	G1342	Mat1:19.06		
+Mat1:19	Mat1:19.t8	word	man	G1342	Mat1:19.06		
+Mat1:19	Mat1:19.t9	word	and	G2532	Mat1:19.08		
+Mat1:19	Mat1:19.t10	word	was	G2309	Mat1:19.10		
+Mat1:19	Mat1:19.t11	word	unwilling	G2309	Mat1:19.10		
+Mat1:19	Mat1:19.t12	word	to	G1165	Mat1:19.12		
+Mat1:19	Mat1:19.t13	word	disgrace	G1165	Mat1:19.12		
+Mat1:19	Mat1:19.t14	word	her	G1165	Mat1:19.11		
+Mat1:19	Mat1:19.t15	word	publicly,	G1165	Mat1:19.12		
+Mat1:19	Mat1:19.t16	word	he	G1014	Mat1:19.13		
+Mat1:19	Mat1:19.t17	word	resolved	G1014	Mat1:19.13		
+Mat1:19	Mat1:19.t18	word	to	G630	Mat1:19.15		
+Mat1:19	Mat1:19.t19	word	divorce	G630	Mat1:19.15		
+Mat1:19	Mat1:19.t20	word	her	G846	Mat1:19.16		
+Mat1:19	Mat1:19.t21	word	quietly.	G2977	Mat1:19.14		
+Mat1:20	Mat1:20.t1	Paragraph Start					
+Mat1:20	Mat1:20.t2	word	But	G1161	Mat1:20.02		
+Mat1:20	Mat1:20.t3	word	after	G846	Mat1:20.03		
+Mat1:20	Mat1:20.t4	word	he	G1760	Mat1:20.03		
+Mat1:20	Mat1:20.t5	word	had	G1760	Mat1:20.04		
+Mat1:20	Mat1:20.t6	word	pondered	G1760	Mat1:20.04		
+Mat1:20	Mat1:20.t7	word	these	G3778	Mat1:20.01		
+Mat1:20	Mat1:20.t8	word	things,	G3778	Mat1:20.01		
+Mat1:20	Mat1:20.t9	word	an	G32			Mat1:20.20+Mat1:20.23
+Mat1:20	Mat1:20.t10	word	angel	G32	Mat1:20.06		
+Mat1:20	Mat1:20.t11	word	of	G2962	Mat1:20.07		
+Mat1:20	Mat1:20.t12	word	[the]	G2962	None		
+Mat1:20	Mat1:20.t13	word	Lord	G2962	Mat1:20.07		
+Mat1:20	Mat1:20.t14	word	appeared	G5316	Mat1:20.10		
+Mat1:20	Mat1:20.t15	word	to	G846	Mat1:20.11		
+Mat1:20	Mat1:20.t16	word	him	G846	Mat1:20.11		
+Mat1:20	Mat1:20.t17	word	in	G2596	Mat1:20.08		
+Mat1:20	Mat1:20.t18	word	a	G3677			Mat1:20.20+Mat1:20.23
+Mat1:20	Mat1:20.t19	word	dream	G3677	Mat1:20.09		
+Mat1:20	Mat1:20.t20	word	[and]	G3004	None		
+Mat1:20	Mat1:20.t21	word	said,	G3004	Mat1:20.12		
+Mat1:20	Mat1:20.t22	word	“Joseph,	G2501	Mat1:20.13		
+Mat1:20	Mat1:20.t23	word	son	G5207	Mat1:20.14		
+Mat1:20	Mat1:20.t24	word	of	G1138	Mat1:20.15		
+Mat1:20	Mat1:20.t25	word	David,	G1138	Mat1:20.15		
+Mat1:20	Mat1:20.t26	word	do	G5399	Mat1:20.17		
+Mat1:20	Mat1:20.t27	word	not	G5399	Mat1:20.16		
+Mat1:20	Mat1:20.t28	word	be	G5399	Mat1:20.17		
+Mat1:20	Mat1:20.t29	word	afraid	G5399	Mat1:20.17		
+Mat1:20	Mat1:20.t30	word	to	G3880	Mat1:20.18		
+Mat1:20	Mat1:20.t31	word	embrace	G3880	Mat1:20.18		
+Mat1:20	Mat1:20.t32	word	Mary	G3137	Mat1:20.19		
+Mat1:20	Mat1:20.t33	word	[as]	G3588	None		
+Mat1:20	Mat1:20.t34	word	your	G4771	Mat1:20.22		
+Mat1:20	Mat1:20.t35	word	wife,	G1135	Mat1:20.21		
+Mat1:20	Mat1:20.t36	word	for	G1063	Mat1:20.24		
+Mat1:20	Mat1:20.t37	word	the	G3588			Mat1:20.20+Mat1:20.23
+Mat1:20	Mat1:20.t38	word	[One]	G3588	None		
+Mat1:20	Mat1:20.t39	word	conceived	G1080	Mat1:20.27		
+Mat1:20	Mat1:20.t40	word	in	G1722	Mat1:20.25		
+Mat1:20	Mat1:20.t41	word	her	G846	Mat1:20.26		
+Mat1:20	Mat1:20.t42	word	is	G1510	Mat1:20.30		
+Mat1:20	Mat1:20.t43	word	from	G1537	Mat1:20.28		
+Mat1:20	Mat1:20.t44	word	[the]	G40	None		
+Mat1:20	Mat1:20.t45	word	Holy	G40	Mat1:20.31		
+Mat1:20	Mat1:20.t46	word	Spirit.	G4151	Mat1:20.29		
+Mat1:21	Mat1:21.t1	word	She	G5088	Mat1:21.01		
+Mat1:21	Mat1:21.t2	word	will	G5088	Mat1:21.01		
+Mat1:21	Mat1:21.t3	word	give	G5088	Mat1:21.01		
+Mat1:21	Mat1:21.t4	word	birth	G5088	Mat1:21.01		
+Mat1:21	Mat1:21.t5	word	to	G5088	Mat1:21.01		
+Mat1:21	Mat1:21.t6	word	a	G5207			Mat1:21.06+Mat1:21.13+Mat1:21.17
+Mat1:21	Mat1:21.t7	word	Son,	G5207	Mat1:21.03		
+Mat1:21	Mat1:21.t8	word	and	G2532	Mat1:21.04		
+Mat1:21	Mat1:21.t9	word	you	G2564	Mat1:21.05		
+Mat1:21	Mat1:21.t10	word	are	G2564	Mat1:21.05		
+Mat1:21	Mat1:21.t11	word	to	G2564	Mat1:21.05		
+Mat1:21	Mat1:21.t12	word	give	G2564	Mat1:21.05		
+Mat1:21	Mat1:21.t13	word	Him	G846	Mat1:21.08		
+Mat1:21	Mat1:21.t14	word	the	G3588			Mat1:21.06+Mat1:21.13+Mat1:21.17
+Mat1:21	Mat1:21.t15	word	name	G3686	Mat1:21.07		
+Mat1:21	Mat1:21.t16	word	Jesus,	G2424	Mat1:21.09		
+Mat1:21	Mat1:21.t17	Footnotes	<i>Jesus</i> means <i>The LORD saves</i>.				
+Mat1:21	Mat1:21.t18	word	because	G1063	Mat1:21.11		
+Mat1:21	Mat1:21.t19	word	He	G846	Mat1:21.10		
+Mat1:21	Mat1:21.t20	word	will	G4982	Mat1:21.12		
+Mat1:21	Mat1:21.t21	word	save	G4982	Mat1:21.12		
+Mat1:21	Mat1:21.t22	word	His	G846	Mat1:21.15		
+Mat1:21	Mat1:21.t23	word	people	G2992	Mat1:21.14		
+Mat1:21	Mat1:21.t24	word	from	G575	Mat1:21.16		
+Mat1:21	Mat1:21.t25	word	their	G846	Mat1:21.19		
+Mat1:21	Mat1:21.t26	word	sins.”	G266	Mat1:21.18		
+Mat1:22	Mat1:22.t1	Paragraph Start					
+Mat1:22	Mat1:22.t2	word	All	G3650	Mat1:22.03		
+Mat1:22	Mat1:22.t3	word	this	G3778	Mat1:22.01		
+Mat1:22	Mat1:22.t4	word	took	G1096	Mat1:22.04		
+Mat1:22	Mat1:22.t5	word	place	G1096	Mat1:22.04		
+Mat1:22	Mat1:22.t6	word	to	G2443	Mat1:22.04		
+Mat1:22	Mat1:22.t7	word	fulfill	G4137	Mat1:22.06		
+Mat1:22	Mat1:22.t8	word	what	G3588	Mat1:22.07		
+Mat1:22	Mat1:22.t9	word	the	G2962			Mat1:22.07+Mat1:22.10+Mat1:22.13
+Mat1:22	Mat1:22.t10	word	Lord	G2962	Mat1:22.11		
+Mat1:22	Mat1:22.t11	word	had	G2046	Mat1:22.08		
+Mat1:22	Mat1:22.t12	word	said	G2046	Mat1:22.08		
+Mat1:22	Mat1:22.t13	word	through	G1223	Mat1:22.12		
+Mat1:22	Mat1:22.t14	word	the	G3588			Mat1:22.07+Mat1:22.10+Mat1:22.13
+Mat1:22	Mat1:22.t15	word	prophet:	G4396	Mat1:22.14		
+Mat1:23	Mat1:23.t1	Paragraph Start					
+Mat1:23	Mat1:23.t2	word	“Behold,	G2400	Mat1:23.01		
+Mat1:23	Mat1:23.t3	word	the	G3588			Mat1:23.02+Mat1:23.12+Mat1:23.21
+Mat1:23	Mat1:23.t4	word	virgin	G3933	Mat1:23.03		
+Mat1:23	Mat1:23.t5	word	will	G2192	Mat1:23.06		
+Mat1:23	Mat1:23.t6	word	be	G2192	Mat1:23.06		
+Mat1:23	Mat1:23.t7	word	with	G2192	Mat1:23.06		
+Mat1:23	Mat1:23.t8	word	child	G2192	Mat1:23.06		
+Mat1:23	Mat1:23.t9	Paragraph Start					
+Mat1:23	Mat1:23.t10	word	and	G2532	Mat1:23.07		
+Mat1:23	Mat1:23.t11	word	will	G5088	Mat1:23.08		
+Mat1:23	Mat1:23.t12	word	give	G5088	Mat1:23.08		
+Mat1:23	Mat1:23.t13	word	birth	G5088	Mat1:23.08		
+Mat1:23	Mat1:23.t14	word	to	G5088	Mat1:23.08		
+Mat1:23	Mat1:23.t15	word	a	G5207			Mat1:23.02+Mat1:23.12+Mat1:23.21
+Mat1:23	Mat1:23.t16	word	son,	G5207	Mat1:23.09		
+Mat1:23	Mat1:23.t17	Paragraph Start					
+Mat1:23	Mat1:23.t18	word	and	G2532	Mat1:23.10		
+Mat1:23	Mat1:23.t19	word	they	G2564	Mat1:23.11		
+Mat1:23	Mat1:23.t20	word	will	G2564	Mat1:23.11		
+Mat1:23	Mat1:23.t21	word	call	G2564	Mat1:23.11		
+Mat1:23	Mat1:23.t22	word	Him	G846	Mat1:23.14		
+Mat1:23	Mat1:23.t23	word	Immanuel”	G1694	Mat1:23.15		
+Mat1:23	Mat1:23.t24	Footnotes	Literally <i>they will call His name Immanuel</i>; Isaiah 7:14 (see also DSS)				
+Mat1:23	Mat1:23.t25	End Text	 				
+Mat1:23	Mat1:23.t26	Paragraph Start					
+Mat1:23	Mat1:23.t27	word	(which	G3739	Mat1:23.16		
+Mat1:23	Mat1:23.t28	word	means	G1510	Mat1:23.17		
+Mat1:23	Mat1:23.t29	word	“God	G2316	Mat1:23.22		
+Mat1:23	Mat1:23.t30	word	with	G3326	Mat1:23.19		
+Mat1:23	Mat1:23.t31	word	us”	G1473	Mat1:23.20		
+Mat1:23	Mat1:23.t32	Footnotes	See Isaiah 7:14, Isaiah 8:8, and Isaiah 8:10.				
+Mat1:23	Mat1:23.t33	End Text	).				
+Mat1:24	Mat1:24.t1	Paragraph Start					
+Mat1:24	Mat1:24.t2	word	When	G1161	Mat1:24.02		
+Mat1:24	Mat1:24.t3	word	Joseph	G2501	Mat1:24.04		
+Mat1:24	Mat1:24.t4	word	woke	G1453	Mat1:24.01		
+Mat1:24	Mat1:24.t5	word	up,	G1453	Mat1:24.01		
+Mat1:24	Mat1:24.t6	word	he	G4160	Mat1:24.08		
+Mat1:24	Mat1:24.t7	word	did	G4160	Mat1:24.08		
+Mat1:24	Mat1:24.t8	word	as	G5613	Mat1:24.09		
+Mat1:24	Mat1:24.t9	word	the	G3588			Mat1:24.03+Mat1:24.06+Mat1:24.12+Mat1:24.17
+Mat1:24	Mat1:24.t10	word	angel	G32	Mat1:24.13		
+Mat1:24	Mat1:24.t11	word	of	G2962	Mat1:24.14		
+Mat1:24	Mat1:24.t12	word	[the]	G2962	None		
+Mat1:24	Mat1:24.t13	word	Lord	G2962	Mat1:24.14		
+Mat1:24	Mat1:24.t14	word	had	G4367	Mat1:24.10		
+Mat1:24	Mat1:24.t15	word	commanded	G4367	Mat1:24.10		
+Mat1:24	Mat1:24.t16	word	him	G846	Mat1:24.11		
+Mat1:24	Mat1:24.t17	word	and	G2532	Mat1:24.15		
+Mat1:24	Mat1:24.t18	word	embraced	G3880	Mat1:24.16		
+Mat1:24	Mat1:24.t19	word	[Mary	G3588	None		
+Mat1:24	Mat1:24.t20	word	as]	G3588	None		
+Mat1:24	Mat1:24.t21	word	his	G846	Mat1:24.19		
+Mat1:24	Mat1:24.t22	word	wife.	G1135	Mat1:24.18		
+Mat1:25	Mat1:25.t1	word	[But]	G2532	None		
+Mat1:25	Mat1:25.t2	word	he	G1097	Mat1:25.03		
+Mat1:25	Mat1:25.t3	word	had	G1097	Mat1:25.03		
+Mat1:25	Mat1:25.t4	word	no	G1097	Mat1:25.03		
+Mat1:25	Mat1:25.t5	word	union	G1097	Mat1:25.03		
+Mat1:25	Mat1:25.t6	word	with	G846	Mat1:25.04		
+Mat1:25	Mat1:25.t7	word	her	G846	Mat1:25.04		
+Mat1:25	Mat1:25.t8	Footnotes	Literally <i>he did not know her</i>				
+Mat1:25	Mat1:25.t9	word	until	G2193	Mat1:25.05		
+Mat1:25	Mat1:25.t10	word	she	G5088	Mat1:25.07		
+Mat1:25	Mat1:25.t11	word	gave	G5088	Mat1:25.07		
+Mat1:25	Mat1:25.t12	word	birth	G5088	Mat1:25.07		
+Mat1:25	Mat1:25.t13	word	to	G5088	Mat1:25.07		
+Mat1:25	Mat1:25.t14	word	a	G5207			Mat1:25.08+Mat1:25.11+Mat1:25.15
+Mat1:25	Mat1:25.t15	word	Son.	G5207	Mat1:25.09		
+Mat1:25	Mat1:25.t16	word	And	G2532	Mat1:25.13		
+Mat1:25	Mat1:25.t17	word	he	G2564	Mat1:25.03		
+Mat1:25	Mat1:25.t18	word	gave	G2564	Mat1:25.14		
+Mat1:25	Mat1:25.t19	word	Him	G2564	Mat1:25.14		
+Mat1:25	Mat1:25.t20	word	the	G2564			Mat1:25.08+Mat1:25.11+Mat1:25.15
+Mat1:25	Mat1:25.t21	word	name	G2564	Mat1:25.14		
+Mat1:25	Mat1:25.t22	word	Jesus.	G2424	Mat1:25.18		

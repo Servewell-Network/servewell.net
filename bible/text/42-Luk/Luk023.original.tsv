@@ -1,0 +1,896 @@
+verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	punctuation	language	source	root_gloss	root_translit	root_script	substitution	sense	meaning_variants
+Luk23:1	1	Luk23:1.01		Καὶ	Kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Luk23:1	1	Luk23:1.02		ἀναστὰν	anastan	HAVING RISEN UP	G0450	2	V-2AAP-NSN		Greek	Virtually all manuscripts						
+Luk23:1	1	Luk23:1.03		ἅπαν	hapan	ALL	G0537	3	A-NSN		Greek	Virtually all manuscripts						
+Luk23:1	1	Luk23:1.04		τὸ	to	THE	G3588	4	T-NSN		Greek	Virtually all manuscripts						
+Luk23:1	1	Luk23:1.05		πλῆθος	plēthos	MULTITUDE	G4128	5	N-NSN		Greek	Virtually all manuscripts						
+Luk23:1	1	Luk23:1.06		αὐτῶν	autōn	OF THEM	G0846	6	P-GPM		Greek	Virtually all manuscripts						
+Luk23:1	1	Luk23:1.07		ἤγαγον	ēgagon	THEY LED	G0071	7	V-2AAI-3P		Greek	Early manuscripts, not common or outlier						
+Luk23:1	1	Luk23:1.08		αὐτὸν	auton	HIM	G0846	8	P-ASM		Greek	Virtually all manuscripts						
+Luk23:1	1	Luk23:1.09		ἐπὶ	epi	TO	G1909	9	PREP		Greek	Virtually all manuscripts						
+Luk23:1	1	Luk23:1.10		τὸν	ton	<THE>	G3588	10	T-ASM		Greek	Virtually all manuscripts						
+Luk23:1	1	Luk23:1.11		Πιλᾶτον.¶	Pilaton	PILATE.	G4091	11	N-ASM-P		Greek	Virtually all manuscripts						
+Luk23:2	2	Luk23:2.01		Ἤρξαντο	Ērxanto	THEY BEGAN	G0757	1	V-ADI-3P		Greek	Virtually all manuscripts						
+Luk23:2	2	Luk23:2.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk23:2	2	Luk23:2.03		κατηγορεῖν	katēgorein	TO ACCUSE	G2723	3	V-PAN		Greek	Virtually all manuscripts						
+Luk23:2	2	Luk23:2.04		αὐτοῦ	autou	HIM	G0846	4	P-GSM		Greek	Virtually all manuscripts						
+Luk23:2	2	Luk23:2.05		λέγοντες·	legontes	SAYING;	G3004G	5	V-PAP-NPM		Greek	Virtually all manuscripts						
+Luk23:2	2	Luk23:2.06		τοῦτον	touton	THIS [MAN]	G3778	6	D-ASM		Greek	Virtually all manuscripts						
+Luk23:2	2	Luk23:2.07		εὕραμεν	heuramen	WE FOUND	G2147	7	V-2AAI-1P		Greek	Virtually all manuscripts						
+Luk23:2	2	Luk23:2.08		διαστρέφοντα	diastrephonta	MISLEADING	G1294	8	V-PAP-ASM		Greek	Virtually all manuscripts						
+Luk23:2	2	Luk23:2.09		τὸ	to	THE	G3588	9	T-ASN		Greek	Virtually all manuscripts						
+Luk23:2	2	Luk23:2.10		ἔθνος	ethnos	NATION	G1484	10	N-ASN		Greek	Virtually all manuscripts						
+Luk23:2	2	Luk23:2.11		ἡμῶν	hēmōn	OF US	G3165	11	P-1GP		Greek	Early and outlier manuscripts, not common						
+Luk23:2	2	Luk23:2.12		καὶ	kai	AND	G2532	12	CONJ		Greek	Virtually all manuscripts						
+Luk23:2	2	Luk23:2.13		κωλύοντα	kōluonta	FORBIDDING	G2967	13	V-PAP-ASM		Greek	Virtually all manuscripts						
+Luk23:2	2	Luk23:2.14		φόρους	phorous	TRIBUTE	G5411	14	N-APM		Greek	Virtually all manuscripts						
+Luk23:2	2	Luk23:2.15		Καίσαρι	Kaisari	TO CAESAR	G2541J	15	N-DSM-T		Greek	Virtually all manuscripts						
+Luk23:2	2	Luk23:2.16		διδόναι	didonai	TO BE GIVEN	G1325	16	V-PAN		Greek	Virtually all manuscripts						
+Luk23:2	2	Luk23:2.17		καὶ	kai	AND	G2532	17	CONJ		Greek	Early and outlier manuscripts, not common						
+Luk23:2	2	Luk23:2.18		λέγοντα	legonta	DECLARING	G3004G	18	V-PAP-ASM		Greek	Virtually all manuscripts						
+Luk23:2	2	Luk23:2.19		ἑαυτὸν	he'auton	HIMSELF	G1438	19	F-3ASM		Greek	Virtually all manuscripts						
+Luk23:2	2	Luk23:2.20		χριστὸν	christon	CHRIST	G5547	20	N-ASM-T		Greek	Virtually all manuscripts						
+Luk23:2	2	Luk23:2.21		βασιλέα	basilea	A KING	G0935	21	N-ASM		Greek	Virtually all manuscripts						
+Luk23:2	2	Luk23:2.22		εἶναι.¶	einai	TO BE.	G1511	22	V-PAN		Greek	Virtually all manuscripts						
+Luk23:3	3	Luk23:3.01		Ὁ	Ho	<THE>	G3588	1	T-NSM		Greek	Virtually all manuscripts						
+Luk23:3	3	Luk23:3.02		δὲ	de	AND	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk23:3	3	Luk23:3.03		Πιλᾶτος	Pilatos	PILATE	G4091	3	N-NSM-P		Greek	Virtually all manuscripts						
+Luk23:3	3	Luk23:3.04		ἠρώτησεν	ērōtēsen	ASKED	G2065	4	V-AAI-3S		Greek	Early manuscripts, not common or outlier						
+Luk23:3	3	Luk23:3.05		αὐτὸν	auton	HIM	G0846	5	P-ASM		Greek	Virtually all manuscripts						
+Luk23:3	3	Luk23:3.06		λέγων·	legōn	SAYING;	G3004G	6	V-PAP-NSM		Greek	Virtually all manuscripts						
+Luk23:3	3	Luk23:3.07		σὺ	su	YOU YOURSELF	G4771	7	P-2NS		Greek	Virtually all manuscripts						
+Luk23:3	3	Luk23:3.08		εἶ	ei	ARE	G1510	8	V-PAI-2S		Greek	Virtually all manuscripts						
+Luk23:3	3	Luk23:3.09		ὁ	ho	THE	G3588	9	T-NSM		Greek	Virtually all manuscripts						
+Luk23:3	3	Luk23:3.10		βασιλεὺς	basileus	KING	G0935	10	N-NSM-T		Greek	Virtually all manuscripts						
+Luk23:3	3	Luk23:3.11		τῶν	tōn	OF THE	G3588	11	T-GPM		Greek	Virtually all manuscripts						
+Luk23:3	3	Luk23:3.12		Ἰουδαίων;	Ioudaiōn	JEWS?	G2453	12	N-GPM-PG		Greek	Virtually all manuscripts						
+Luk23:3	3	Luk23:3.13		ὁ	ho	<THE>	G3588	13	T-NSM		Greek	Virtually all manuscripts						
+Luk23:3	3	Luk23:3.14		δὲ	de	AND	G1161	14	CONJ		Greek	Virtually all manuscripts						
+Luk23:3	3	Luk23:3.15		ἀποκριθεὶς	apokritheis	ANSWERING	G0611	15	V-AOP-NSM		Greek	Virtually all manuscripts						
+Luk23:3	3	Luk23:3.16		αὐτῷ	autō	HIM	G0846	16	P-DSM		Greek	Virtually all manuscripts						
+Luk23:3	3	Luk23:3.17		ἔφη·	ephē	HE WAS SAYING;	G5346	17	V-IAI-3S		Greek	Virtually all manuscripts						
+Luk23:3	3	Luk23:3.18		σὺ	su	YOU YOURSELF	G4771	18	P-2NS		Greek	Virtually all manuscripts						
+Luk23:3	3	Luk23:3.19		λέγεις.	legeis	SAY.	G3004G	19	V-PAI-2S		Greek	Virtually all manuscripts						
+Luk23:4	4	Luk23:4.01		ὁ	ho	<THE>	G3588	1	T-NSM		Greek	Virtually all manuscripts						
+Luk23:4	4	Luk23:4.02		δὲ	de	AND	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk23:4	4	Luk23:4.03		Πιλᾶτος	Pilatos	PILATE	G4091	3	N-NSM-P		Greek	Virtually all manuscripts						
+Luk23:4	4	Luk23:4.04		εἶπεν	eipen	SAID	G2036	4	V-2AAI-3S		Greek	Virtually all manuscripts						
+Luk23:4	4	Luk23:4.05		πρὸς	pros	TO	G4314	5	PREP		Greek	Virtually all manuscripts						
+Luk23:4	4	Luk23:4.06		τοὺς	tous	THE	G3588	6	T-APM		Greek	Virtually all manuscripts						
+Luk23:4	4	Luk23:4.07		ἀρχιερεῖς	archiereis	CHIEF PRIESTS	G0749	7	N-APM		Greek	Virtually all manuscripts						
+Luk23:4	4	Luk23:4.08		καὶ	kai	AND	G2532	8	CONJ		Greek	Virtually all manuscripts						
+Luk23:4	4	Luk23:4.09		τοὺς	tous	THE	G3588	9	T-APM		Greek	Virtually all manuscripts						
+Luk23:4	4	Luk23:4.10		ὄχλους·	ochlous	CROWDS;	G3793	10	N-APM		Greek	Virtually all manuscripts						
+Luk23:4	4	Luk23:4.11		οὐδὲν	ouden	NO [THING]	G3762	11	A-ASN		Greek	Virtually all manuscripts						
+Luk23:4	4	Luk23:4.12		εὑρίσκω	heuriskō	FIND I	G2147	12	V-PAI-1S		Greek	Virtually all manuscripts						
+Luk23:4	4	Luk23:4.13		αἴτιον	aition	GUILTY	G0159	13	A-ASN		Greek	Virtually all manuscripts						
+Luk23:4	4	Luk23:4.14		ἐν	en	IN	G1722	14	PREP		Greek	Virtually all manuscripts						
+Luk23:4	4	Luk23:4.15		τῷ	tō	<THE>	G3588	15	T-DSM		Greek	Virtually all manuscripts						
+Luk23:4	4	Luk23:4.16		ἀνθρώπῳ	anthrōpō	MAN	G0444	16	N-DSM		Greek	Virtually all manuscripts						
+Luk23:4	4	Luk23:4.17		τούτῳ.	toutō	THIS.	G3778	17	D-DSM		Greek	Virtually all manuscripts						
+Luk23:5	5	Luk23:5.01		οἱ	hoi	<THE>	G3588	1	T-NPM		Greek	Virtually all manuscripts						
+Luk23:5	5	Luk23:5.02		δὲ	de	BUT	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk23:5	5	Luk23:5.03		ἐπίσχυον	epischuon	THEY WERE INSISTING	G2001	3	V-IAI-3P		Greek	Virtually all manuscripts						
+Luk23:5	5	Luk23:5.04		λέγοντες	legontes	SAYING	G3004G	4	V-PAP-NPM		Greek	Virtually all manuscripts						
+Luk23:5	5	Luk23:5.05		ὅτι	hoti	THAT	G3754G	5	CONJ		Greek	Virtually all manuscripts						
+Luk23:5	5	Luk23:5.06		ἀνασείει	anaseiei	HE STIRS UP	G0383	6	V-PAI-3S		Greek	Virtually all manuscripts						
+Luk23:5	5	Luk23:5.07		τὸν	ton	THE	G3588	7	T-ASM		Greek	Virtually all manuscripts						
+Luk23:5	5	Luk23:5.08		λαὸν	laon	PEOPLE	G2992	8	N-ASM		Greek	Virtually all manuscripts						
+Luk23:5	5	Luk23:5.09		διδάσκων	didaskōn	TEACHING	G1321	9	V-PAP-NSM		Greek	Virtually all manuscripts						
+Luk23:5	5	Luk23:5.10		καθ᾽	kath᾽	THROUGHOUT	G2596	10	PREP		Greek	Virtually all manuscripts						
+Luk23:5	5	Luk23:5.11		ὅλης	holēs	ALL	G3650	11	A-GSF		Greek	Virtually all manuscripts						
+Luk23:5	5	Luk23:5.12		τῆς	tēs	<THE>	G3588	12	T-GSF		Greek	Virtually all manuscripts						
+Luk23:5	5	Luk23:5.13		Ἰουδαίας	Ioudaias	OF JUDEA	G2449	13	N-GSF-L		Greek	Virtually all manuscripts						
+Luk23:5	5	Luk23:5.14		καὶ	kai	AND	G2532	14	CONJ		Greek	Early and outlier manuscripts, not common						
+Luk23:5	5	Luk23:5.15		ἀρξάμενος	arxamenos	HE HAS BEGUN	G0757	15	V-AMP-NSM		Greek	Virtually all manuscripts						
+Luk23:5	5	Luk23:5.16		ἀπὸ	apo	FROM	G0575	16	PREP		Greek	Virtually all manuscripts						
+Luk23:5	5	Luk23:5.17		τῆς	tēs	<THE>	G3588	17	T-GSF		Greek	Virtually all manuscripts						
+Luk23:5	5	Luk23:5.18		Γαλιλαίας	Galilaias	GALILEE	G1056G	18	N-GSF-L		Greek	Virtually all manuscripts						
+Luk23:5	5	Luk23:5.19		ἕως	he'ōs	UNTIL	G2193	19	PREP		Greek	Virtually all manuscripts						
+Luk23:5	5	Luk23:5.20		ὧδε.¶	hōde	HERE.	G5602	20	ADV		Greek	Virtually all manuscripts						
+Luk23:6	6	Luk23:6.01		Πιλᾶτος	Pilatos	PILATE	G4091	1	N-NSM-P		Greek	Virtually all manuscripts						
+Luk23:6	6	Luk23:6.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk23:6	6	Luk23:6.03		ἀκούσας	akousas	HAVING HEARD	G0191	3	V-AAP-NSM		Greek	Virtually all manuscripts						
+Luk23:6	6	Luk23:6.04		Γαλιλαίαν	Galilaian	GALILEE	G1056G	4	N-ASF-L		Greek	Common and outlier manuscripts, not early						
+Luk23:6	6	Luk23:6.05		ἐπηρώτησεν	epērōtēsen	ASKED	G1905	5	V-AAI-3S		Greek	Virtually all manuscripts						
+Luk23:6	6	Luk23:6.06		εἰ	ei	WHETHER	G1487G	6	COND		Greek	Virtually all manuscripts						
+Luk23:6	6	Luk23:6.07		ὁ	ho	THE	G3588	7	T-NSM		Greek	Virtually all manuscripts						
+Luk23:6	6	Luk23:6.08		ἄνθρωπος	anthrōpos	MAN	G0444	8	N-NSM		Greek	Virtually all manuscripts						
+Luk23:6	6	Luk23:6.09		Γαλιλαῖός	Galilaios	A GALILEAN	G1057	9	N-NSM-LG		Greek	Virtually all manuscripts						
+Luk23:6	6	Luk23:6.10		ἐστιν,	estin	IS,	G1510	10	V-PAI-3S		Greek	Virtually all manuscripts						
+Luk23:7	7	Luk23:7.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Luk23:7	7	Luk23:7.02		ἐπιγνοὺς	epignous	HAVING LEARNED	G1921	2	V-2AAP-NSM		Greek	Virtually all manuscripts						
+Luk23:7	7	Luk23:7.03		ὅτι	hoti	THAT	G3754G	3	CONJ		Greek	Virtually all manuscripts						
+Luk23:7	7	Luk23:7.04		ἐκ	ek	FROM	G1537	4	PREP		Greek	Virtually all manuscripts						
+Luk23:7	7	Luk23:7.05		τῆς	tēs	THE	G3588	5	T-GSF		Greek	Virtually all manuscripts						
+Luk23:7	7	Luk23:7.06		ἐξουσίας	exousias	JURISDICTION	G1849	6	N-GSF		Greek	Virtually all manuscripts						
+Luk23:7	7	Luk23:7.07		Ἡρῴδου	Hērōdou	OF HEROD	G2264H	7	N-GSM-P		Greek	Virtually all manuscripts						
+Luk23:7	7	Luk23:7.08		ἐστίν,	estin	HE IS,	G1510	8	V-PAI-3S		Greek	Virtually all manuscripts						
+Luk23:7	7	Luk23:7.09		ἀνέπεμψεν	anepempsen	HE SENT UP	G0375	9	V-AAI-3S		Greek	Virtually all manuscripts						
+Luk23:7	7	Luk23:7.10		αὐτὸν	auton	HIM	G0846	10	P-ASM		Greek	Virtually all manuscripts						
+Luk23:7	7	Luk23:7.11		πρὸς	pros	TO	G4314	11	PREP		Greek	Virtually all manuscripts						
+Luk23:7	7	Luk23:7.12		τὸν	ton	<THE>	G3588	12	T-ASM		Greek	Outlier manuscripts only (minor variation)						
+Luk23:7	7	Luk23:7.13		Ἡρῴδην	Hērōdēn	HEROD	G2264H	13	N-ASM-P		Greek	Virtually all manuscripts						
+Luk23:7	7	Luk23:7.14		ὄντα	onta	BEING	G1510	14	V-PAP-ASM		Greek	Virtually all manuscripts						
+Luk23:7	7	Luk23:7.15		καὶ	kai	ALSO	G2532	15	CONJ		Greek	Virtually all manuscripts						
+Luk23:7	7	Luk23:7.16		αὐτὸν	auton	HE HIMSELF	G0846	16	P-ASM		Greek	Virtually all manuscripts						
+Luk23:7	7	Luk23:7.17		ἐν	en	IN	G1722	17	PREP		Greek	Virtually all manuscripts						
+Luk23:7	7	Luk23:7.18		Ἱεροσολύμοις	Hi'erosolumois	JERUSALEM	G2414	18	N-DPN-L		Greek	Virtually all manuscripts						
+Luk23:7	7	Luk23:7.19		ἐν	en	IN	G1722	19	PREP		Greek	Virtually all manuscripts						
+Luk23:7	7	Luk23:7.20		ταύταις	tautais	THOSE	G3778	20	D-DPF		Greek	Virtually all manuscripts						
+Luk23:7	7	Luk23:7.21		ταῖς	tais	<THE>	G3588	21	T-DPF		Greek	Virtually all manuscripts						
+Luk23:7	7	Luk23:7.22		ἡμέραις.¶	hēmerais	DAYS.	G2250	22	N-DPF		Greek	Virtually all manuscripts						
+Luk23:8	8	Luk23:8.01		Ὁ	Ho	<THE>	G3588	1	T-NSM		Greek	Virtually all manuscripts						
+Luk23:8	8	Luk23:8.02		δὲ	de	AND	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk23:8	8	Luk23:8.03		Ἡρῴδης	Hērōdēs	HEROD	G2264H	3	N-NSM-P		Greek	Virtually all manuscripts						
+Luk23:8	8	Luk23:8.04		ἰδὼν	idōn	HAVING SEEN	G1492H	4	V-2AAP-NSM		Greek	Virtually all manuscripts						
+Luk23:8	8	Luk23:8.05		τὸν	ton	<THE>	G3588	5	T-ASM		Greek	Virtually all manuscripts						
+Luk23:8	8	Luk23:8.06		Ἰησοῦν	Iēsoun	JESUS	G2424G	6	N-ASM-P		Greek	Virtually all manuscripts						
+Luk23:8	8	Luk23:8.07		ἐχάρη	echarē	[WAS] GLAD	G5463	7	V-2AOI-3S		Greek	Virtually all manuscripts						
+Luk23:8	8	Luk23:8.08		λίαν·	lian	EXCEEDINGLY;	G3029	8	ADV		Greek	Virtually all manuscripts						
+Luk23:8	8	Luk23:8.09		ἦν	ēn	HE WAS	G1510	9	V-IAI-3S		Greek	Virtually all manuscripts						
+Luk23:8	8	Luk23:8.10		γὰρ	gar	FOR	G1063	10	CONJ		Greek	Virtually all manuscripts						
+Luk23:8	8	Luk23:8.11		ἐξ	ex	OF	G1537	11	PREP		Greek	Virtually all manuscripts						
+Luk23:8	8	Luk23:8.12		ἱκανῶν	hikanōn	LONG	G2425	12	A-GPM		Greek	Early manuscripts, not common or outlier						
+Luk23:8	8	Luk23:8.13		χρόνων	chronōn	TIME	G5550	13	N-GPM		Greek	Virtually all manuscripts						
+Luk23:8	8	Luk23:8.14		θέλων	thelōn	WISHING	G2309	14	V-PAP-NSM		Greek	Virtually all manuscripts						
+Luk23:8	8	Luk23:8.15		ἰδεῖν	idein	TO SEE	G1492H	15	V-2AAN		Greek	Virtually all manuscripts						
+Luk23:8	8	Luk23:8.16		αὐτὸν	auton	HIM	G0846	16	P-ASM		Greek	Virtually all manuscripts						
+Luk23:8	8	Luk23:8.17		διὰ	dia	BECAUSE OF	G1223	17	PREP		Greek	Virtually all manuscripts						
+Luk23:8	8	Luk23:8.18		τὸ	to	<THE>	G3588	18	T-ASN		Greek	Virtually all manuscripts						
+Luk23:8	8	Luk23:8.19		ἀκούειν	akouein	HEARING	G0191	19	V-PAN		Greek	Virtually all manuscripts						
+Luk23:8	8	Luk23:8.20		πολλὰ	polla	MANY THINGS	G4183	20	A-APN		Greek	Common manuscripts, not early or outlier						
+Luk23:8	8	Luk23:8.21		περὶ	peri	CONCERNING	G4012	21	PREP		Greek	Virtually all manuscripts						
+Luk23:8	8	Luk23:8.22		αὐτοῦ	autou	HIM	G0846	22	P-GSM		Greek	Virtually all manuscripts						
+Luk23:8	8	Luk23:8.23		καὶ	kai	AND	G2532	23	CONJ		Greek	Virtually all manuscripts						
+Luk23:8	8	Luk23:8.24		ἤλπιζέν	ēlpizen	HE WAS HOPING	G1679	24	V-IAI-3S		Greek	Virtually all manuscripts						
+Luk23:8	8	Luk23:8.25		τι	ti	SOME	G5100	25	X-ASN		Greek	Virtually all manuscripts						
+Luk23:8	8	Luk23:8.26		σημεῖον	sēmeion	SIGN	G4592	26	N-ASN		Greek	Virtually all manuscripts						
+Luk23:8	8	Luk23:8.27		ἰδεῖν	idein	TO SEE	G1492H	27	V-2AAN		Greek	Virtually all manuscripts						
+Luk23:8	8	Luk23:8.28		ὑπ᾽	hup᾽	BY	G5259G	28	PREP		Greek	Virtually all manuscripts						
+Luk23:8	8	Luk23:8.29		αὐτοῦ	autou	HIM	G0846	29	P-GSM		Greek	Virtually all manuscripts						
+Luk23:8	8	Luk23:8.30		γινόμενον.	ginomenon	DONE.	G1096	30	V-PNP-ASN		Greek	Virtually all manuscripts						
+Luk23:9	9	Luk23:9.01		ἐπηρώτα	epērōta	HE WAS QUESTIONING	G1905	1	V-IAI-3S		Greek	Virtually all manuscripts						
+Luk23:9	9	Luk23:9.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk23:9	9	Luk23:9.03		αὐτὸν	auton	HIM	G0846	3	P-ASM		Greek	Virtually all manuscripts						
+Luk23:9	9	Luk23:9.04		ἐν	en	IN	G1722	4	PREP		Greek	Virtually all manuscripts						
+Luk23:9	9	Luk23:9.05		λόγοις	logois	WORDS	G3056	5	N-DPM		Greek	Virtually all manuscripts						
+Luk23:9	9	Luk23:9.06		ἱκανοῖς·	hikanois	MANY;	G2425	6	A-DPM		Greek	Virtually all manuscripts						
+Luk23:9	9	Luk23:9.07		αὐτὸς	autos	HE HIMSELF	G0846	7	P-NSM		Greek	Virtually all manuscripts						
+Luk23:9	9	Luk23:9.08		δὲ	de	HOWEVER	G1161	8	CONJ		Greek	Virtually all manuscripts						
+Luk23:9	9	Luk23:9.09		οὐδὲν	ouden	NO [THING]	G3762	9	A-ASN		Greek	Virtually all manuscripts						
+Luk23:9	9	Luk23:9.10		ἀπεκρίνατο	apekrinato	ANSWERED	G0611	10	V-ADI-3S		Greek	Virtually all manuscripts						
+Luk23:9	9	Luk23:9.11		αὐτῷ.	autō	HIM.	G0846	11	P-DSM		Greek	Virtually all manuscripts						
+Luk23:10	10	Luk23:10.01		εἱστήκεισαν	heistēkeisan	HAD BEEN STANDING BY	G2476	1	V-LAI-3P		Greek	Virtually all manuscripts						
+Luk23:10	10	Luk23:10.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk23:10	10	Luk23:10.03		οἱ	hoi	THE	G3588	3	T-NPM		Greek	Virtually all manuscripts						
+Luk23:10	10	Luk23:10.04		ἀρχιερεῖς	archiereis	CHIEF PRIESTS	G0749	4	N-NPM		Greek	Virtually all manuscripts						
+Luk23:10	10	Luk23:10.05		καὶ	kai	AND	G2532	5	CONJ		Greek	Virtually all manuscripts						
+Luk23:10	10	Luk23:10.06		οἱ	hoi	THE	G3588	6	T-NPM		Greek	Virtually all manuscripts						
+Luk23:10	10	Luk23:10.07		γραμματεῖς	grammateis	SCRIBES	G1122	7	N-NPM		Greek	Virtually all manuscripts						
+Luk23:10	10	Luk23:10.08		εὐτόνως	eutonōs	VEHEMENTLY	G2159	8	ADV		Greek	Virtually all manuscripts						
+Luk23:10	10	Luk23:10.09		κατηγοροῦντες	katēgorountes	ACCUSING	G2723	9	V-PAP-NPM		Greek	Virtually all manuscripts						
+Luk23:10	10	Luk23:10.10		αὐτοῦ.	autou	HIM.	G0846	10	P-GSM		Greek	Virtually all manuscripts						
+Luk23:11	11	Luk23:11.01		ἐξουθενήσας	exouthenēsas	HAVING SET AT NAUGHT	G1848	1	V-AAP-NSM		Greek	Virtually all manuscripts						
+Luk23:11	11	Luk23:11.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk23:11	11	Luk23:11.03		αὐτὸν	auton	HIM	G0846	3	P-ASM		Greek	Virtually all manuscripts						
+Luk23:11	11	Luk23:11.04		καὶ	kai	ALSO	G2532	4	CONJ		Greek	Early and outlier manuscripts, not common						
+Luk23:11	11	Luk23:11.05		ὁ	ho	<THE>	G3588	5	T-NSM		Greek	Virtually all manuscripts						
+Luk23:11	11	Luk23:11.06		Ἡρῴδης	Hērōdēs	HEROD	G2264H	6	N-NSM-P		Greek	Virtually all manuscripts						
+Luk23:11	11	Luk23:11.07		σὺν	sun	WITH	G4862	7	PREP		Greek	Virtually all manuscripts						
+Luk23:11	11	Luk23:11.08		τοῖς	tois	THE	G3588	8	T-DPN		Greek	Virtually all manuscripts						
+Luk23:11	11	Luk23:11.09		στρατεύμασιν	strateumasin	TROOPS	G4753	9	N-DPN		Greek	Virtually all manuscripts						
+Luk23:11	11	Luk23:11.10		αὐτοῦ	autou	OF HIM	G0846	10	P-GSM		Greek	Virtually all manuscripts						
+Luk23:11	11	Luk23:11.11		καὶ	kai	AND	G2532	11	CONJ		Greek	Virtually all manuscripts						
+Luk23:11	11	Luk23:11.12		ἐμπαίξας,	empaixas	HAVING MOCKED	G1702	12	V-AAP-NSM		Greek	Virtually all manuscripts						
+Luk23:11	11	Luk23:11.13		περιβαλὼν	peribalōn	[AND] HAVING PUT ON	G4016	13	V-2AAP-NSM		Greek	Virtually all manuscripts						
+Luk23:11	11	Luk23:11.14		αὐτὸν	auton	HIM	G0846	14	P-ASM		Greek	Common and outlier manuscripts, not early						
+Luk23:11	11	Luk23:11.15		ἐσθῆτα	esthēta	APPAREL	G2066	15	N-ASF		Greek	Virtually all manuscripts						
+Luk23:11	11	Luk23:11.16		λαμπρὰν	lampran	SPLENDID,	G2986	16	A-ASF		Greek	Virtually all manuscripts						
+Luk23:11	11	Luk23:11.17		ἀνέπεμψεν	anepempsen	SENT BACK	G0375	17	V-AAI-3S		Greek	Virtually all manuscripts						
+Luk23:11	11	Luk23:11.18		αὐτὸν	auton	HIM	G0846	18	P-ASM		Greek	Virtually all manuscripts						
+Luk23:11	11	Luk23:11.19		τῷ	tō	<THE>	G3588	19	T-DSM		Greek	Virtually all manuscripts						
+Luk23:11	11	Luk23:11.20		Πιλάτῳ.	Pilatō	TO PILATE.	G4091	20	N-DSM-P		Greek	Virtually all manuscripts						
+Luk23:12	12	Luk23:12.01		ἐγένοντο	egenonto	BECAME	G1096	1	V-2ADI-3P		Greek	Virtually all manuscripts						
+Luk23:12	12	Luk23:12.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk23:12	12	Luk23:12.03		φίλοι	philoi	FRIENDS	G5384	3	A-NPM		Greek	Virtually all manuscripts						
+Luk23:12	12	Luk23:12.04		ὅ	ho	<THE>	G3588	4	T-NSM		Greek	Virtually all manuscripts						
+Luk23:12	12	Luk23:12.05		τε	te	BOTH	G5037	5	CONJ		Greek	Virtually all manuscripts						
+Luk23:12	12	Luk23:12.06		Ἡρῴδης	Hērōdēs	HEROD	G2264H	6	N-NSM-P		Greek	Virtually all manuscripts						
+Luk23:12	12	Luk23:12.07		καὶ	kai	AND	G2532	7	CONJ		Greek	Virtually all manuscripts						
+Luk23:12	12	Luk23:12.08		ὁ	ho	<THE>	G3588	8	T-NSM		Greek	Virtually all manuscripts						
+Luk23:12	12	Luk23:12.09		Πιλᾶτος	Pilatos	PILATE	G4091	9	N-NSM-P		Greek	Virtually all manuscripts						
+Luk23:12	12	Luk23:12.10		ἐν	en	ON	G1722	10	PREP		Greek	Virtually all manuscripts						
+Luk23:12	12	Luk23:12.11		αὐτῇ	autē	THAT	G0846	11	P-DSF		Greek	Virtually all manuscripts						
+Luk23:12	12	Luk23:12.12		τῇ	tē	<THE>	G3588	12	T-DSF		Greek	Virtually all manuscripts						
+Luk23:12	12	Luk23:12.13		ἡμέρᾳ	hēmera	DAY	G2250	13	N-DSF		Greek	Virtually all manuscripts						
+Luk23:12	12	Luk23:12.14		μετ᾽	met᾽	WITH	G3326	14	PREP		Greek	Virtually all manuscripts						
+Luk23:12	12	Luk23:12.15		ἀλλήλων·	allēlōn	ONE ANOTHER;	G0240	15	C-GPM		Greek	Virtually all manuscripts						
+Luk23:12	12	Luk23:12.16		προϋπῆρχον	proupērchon	THEY WERE FORMERLY	G4391	16	V-IAI-3P		Greek	Virtually all manuscripts						
+Luk23:12	12	Luk23:12.17		γὰρ	gar	FOR	G1063	17	CONJ		Greek	Virtually all manuscripts						
+Luk23:12	12	Luk23:12.18		ἐν	en	AT	G1722	18	PREP		Greek	Virtually all manuscripts						
+Luk23:12	12	Luk23:12.19		ἔχθρᾳ	echthra	ENMITY	G2189	19	N-DSF		Greek	Virtually all manuscripts						
+Luk23:12	12	Luk23:12.20		ὄντες	ontes	THEY WERE	G1510	20	V-PAP-NPM		Greek	Virtually all manuscripts						
+Luk23:12	12	Luk23:12.21		πρὸς	pros	BETWEEN	G4314	21	PREP		Greek	Virtually all manuscripts						
+Luk23:12	12	Luk23:12.22		αὐτούς.¶	autous	THEM.	G0846	22	P-APM		Greek	Early manuscripts, not common or outlier						
+Luk23:13	13	Luk23:13.01		Πιλᾶτος	Pilatos	PILATE	G4091	1	N-NSM-P		Greek	Virtually all manuscripts						
+Luk23:13	13	Luk23:13.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk23:13	13	Luk23:13.03		συγκαλεσάμενος	sugkalesamenos	HAVING CALLED TOGETHER	G4779	3	V-AMP-NSM		Greek	Virtually all manuscripts						
+Luk23:13	13	Luk23:13.04		τοὺς	tous	THE	G3588	4	T-APM		Greek	Virtually all manuscripts						
+Luk23:13	13	Luk23:13.05		ἀρχιερεῖς	archiereis	CHIEF PRIESTS	G0749	5	N-APM		Greek	Virtually all manuscripts						
+Luk23:13	13	Luk23:13.06		καὶ	kai	AND	G2532	6	CONJ		Greek	Virtually all manuscripts						
+Luk23:13	13	Luk23:13.07		τοὺς	tous	THE	G3588	7	T-APM		Greek	Virtually all manuscripts						
+Luk23:13	13	Luk23:13.08		ἄρχοντας	archontas	RULERS	G0758	8	N-APM		Greek	Virtually all manuscripts						
+Luk23:13	13	Luk23:13.09		καὶ	kai	AND	G2532	9	CONJ		Greek	Virtually all manuscripts						
+Luk23:13	13	Luk23:13.10		τὸν	ton	THE	G3588	10	T-ASM		Greek	Virtually all manuscripts						
+Luk23:13	13	Luk23:13.11		λαὸν	laon	PEOPLE	G2992	11	N-ASM		Greek	Virtually all manuscripts						
+Luk23:14	14	Luk23:14.01		εἶπεν	eipen	SAID	G2036	1	V-2AAI-3S		Greek	Virtually all manuscripts						
+Luk23:14	14	Luk23:14.02		πρὸς	pros	TO	G4314	2	PREP		Greek	Virtually all manuscripts						
+Luk23:14	14	Luk23:14.03		αὐτούς·	autous	THEM;	G0846	3	P-APM		Greek	Virtually all manuscripts						
+Luk23:14	14	Luk23:14.04		προσηνέγκατέ	prosēnegkate	YOU BROUGHT	G4374	4	V-AAI-2P		Greek	Virtually all manuscripts						
+Luk23:14	14	Luk23:14.05		μοι	moi	TO ME	G3165	5	P-1DS		Greek	Virtually all manuscripts						
+Luk23:14	14	Luk23:14.06		τὸν	ton	<THE>	G3588	6	T-ASM		Greek	Virtually all manuscripts						
+Luk23:14	14	Luk23:14.07		ἄνθρωπον	anthrōpon	MAN	G0444	7	N-ASM		Greek	Virtually all manuscripts						
+Luk23:14	14	Luk23:14.08		τοῦτον	touton	THIS	G3778	8	D-ASM		Greek	Virtually all manuscripts						
+Luk23:14	14	Luk23:14.09		ὡς	hōs	AS	G5613	9	PRT		Greek	Virtually all manuscripts						
+Luk23:14	14	Luk23:14.10		ἀποστρέφοντα	apostrephonta	MISLEADING	G0654	10	V-PAP-ASM		Greek	Virtually all manuscripts						
+Luk23:14	14	Luk23:14.11		τὸν	ton	THE	G3588	11	T-ASM		Greek	Virtually all manuscripts						
+Luk23:14	14	Luk23:14.12		λαόν·	laon	PEOPLE;	G2992	12	N-ASM		Greek	Virtually all manuscripts						
+Luk23:14	14	Luk23:14.13		καὶ	kai	AND	G2532	13	CONJ		Greek	Virtually all manuscripts						
+Luk23:14	14	Luk23:14.14		ἰδοὺ	idou	BEHOLD	G2400	14	INJ		Greek	Virtually all manuscripts						
+Luk23:14	14	Luk23:14.15		ἐγὼ	egō	I MYSELF	G1473	15	P-1NS		Greek	Virtually all manuscripts						
+Luk23:14	14	Luk23:14.16		ἐνώπιον	enōpion	BEFORE	G1799	16	PREP		Greek	Virtually all manuscripts						
+Luk23:14	14	Luk23:14.17		ὑμῶν	humōn	YOU	G4771	17	P-2GP		Greek	Virtually all manuscripts						
+Luk23:14	14	Luk23:14.18		ἀνακρίνας	anakrinas	HAVING EXAMINED [HIM]	G0350	18	V-AAP-NSM		Greek	Virtually all manuscripts						
+Luk23:14	14	Luk23:14.19		οὐθὲν	outhen	NO [THING]	G3762	19	A-ASN		Greek	Virtually all manuscripts						
+Luk23:14	14	Luk23:14.20		εὗρον	heuron	FOUND	G2147	20	V-2AAI-1S		Greek	Virtually all manuscripts						
+Luk23:14	14	Luk23:14.21		ἐν	en	IN	G1722	21	PREP		Greek	Virtually all manuscripts						
+Luk23:14	14	Luk23:14.22		τῷ	tō	<THE>	G3588	22	T-DSM		Greek	Virtually all manuscripts						
+Luk23:14	14	Luk23:14.23		ἀνθρώπῳ	anthrōpō	MAN	G0444	23	N-DSM		Greek	Virtually all manuscripts						
+Luk23:14	14	Luk23:14.24		τούτῳ	toutō	THIS	G3778	24	D-DSM		Greek	Virtually all manuscripts						
+Luk23:14	14	Luk23:14.25		αἴτιον	aition	GUILTY	G0159	25	A-ASN		Greek	Virtually all manuscripts						
+Luk23:14	14	Luk23:14.26		ὧν	hōn	OF THAT	G3739	26	R-GPN		Greek	Virtually all manuscripts						
+Luk23:14	14	Luk23:14.27		κατηγορεῖτε	katēgoreite	ACCUSATION YOU ARE BRINGING	G2723	27	V-PAI-2P		Greek	Virtually all manuscripts						
+Luk23:14	14	Luk23:14.28		κατ᾽	kat᾽	AGAINST	G2596	28	PREP		Greek	Virtually all manuscripts						
+Luk23:14	14	Luk23:14.29		αὐτοῦ·	autou	HIM;	G0846	29	P-GSM		Greek	Virtually all manuscripts						
+Luk23:15	15	Luk23:15.01		ἀλλ᾽	all᾽	BUT	G0235	1	CONJ		Greek	Virtually all manuscripts						
+Luk23:15	15	Luk23:15.02		οὐδὲ	oude	NOT EVEN [DID]	G3761	2	CONJ-N		Greek	Virtually all manuscripts						
+Luk23:15	15	Luk23:15.03		Ἡρῴδης·	Hērōdēs	HEROD;	G2264H	3	N-NSM-P		Greek	Virtually all manuscripts						
+Luk23:15	15	Luk23:15.04		ἀνέπεμψεν	anepempsen	HE SENT BACK	G0375	4	V-AAI-3S		Greek	Early manuscripts, not common or outlier						
+Luk23:15	15	Luk23:15.05		γὰρ	gar	FOR	G1063	5	CONJ		Greek	Virtually all manuscripts						
+Luk23:15	15	Luk23:15.06		αὐτὸν	auton	HIM	G0846	6	P-ASM		Greek	Virtually all manuscripts						
+Luk23:15	15	Luk23:15.07		πρὸς	pros	TO	G4314	7	PREP		Greek	Virtually all manuscripts						
+Luk23:15	15	Luk23:15.08		ἡμᾶς,	hēmas	US	G3165	8	P-1AP		Greek	Early manuscripts, not common or outlier						
+Luk23:15	15	Luk23:15.09		καὶ	kai	AND	G2532	9	CONJ		Greek	Virtually all manuscripts						
+Luk23:15	15	Luk23:15.10		ἰδοὺ	idou	BEHOLD	G2400	10	INJ		Greek	Virtually all manuscripts						
+Luk23:15	15	Luk23:15.11		οὐδὲν	ouden	NO [THING]	G3762	11	A-NSN		Greek	Virtually all manuscripts						
+Luk23:15	15	Luk23:15.12		ἄξιον	axion	WORTHY	G0514	12	A-NSN		Greek	Virtually all manuscripts						
+Luk23:15	15	Luk23:15.13		θανάτου	thanatou	OF DEATH	G2288	13	N-GSM		Greek	Virtually all manuscripts						
+Luk23:15	15	Luk23:15.14		ἐστὶν	estin	IS	G1510	14	V-PAI-3S		Greek	Virtually all manuscripts						
+Luk23:15	15	Luk23:15.15		πεπραγμένον	pepragmenon	DONE	G4238	15	V-RPP-NSN		Greek	Virtually all manuscripts						
+Luk23:15	15	Luk23:15.16		αὐτῷ.	autō	BY HIM.	G0846	16	P-DSM		Greek	Virtually all manuscripts						
+Luk23:16	16	Luk23:16.01		παιδεύσας	paideusas	HAVING CHASTISED	G3811	1	V-AAP-NSM		Greek	Virtually all manuscripts						
+Luk23:16	16	Luk23:16.02		οὖν	oun	THEREFORE	G3767	2	CONJ		Greek	Virtually all manuscripts						
+Luk23:16	16	Luk23:16.03		αὐτὸν	auton	HIM	G0846	3	P-ASM		Greek	Virtually all manuscripts						
+Luk23:16	16	Luk23:16.04		ἀπολύσω.	apolusō	I WILL RELEASE [HIM].	G0630G	4	V-FAI-1S		Greek	Virtually all manuscripts						
+Luk23:17	17	Luk23:17.01		ἀνάγκην	anagkēn	NECESSITY	G0318	1	N-ASF			Common and outlier manuscripts, not early						
+Luk23:17	17	Luk23:17.02		δέ	de	NOW	G1161	2	CONJ			Common manuscripts, not early or outlier						
+Luk23:17	17	Luk23:17.03		εἶχεν	eichen	HAD	G2192	3	V-IAI-3S			Common manuscripts, not early or outlier						
+Luk23:17	17	Luk23:17.04		ἀπολύειν	apoluein	TO RELEASE	G0630G	4	V-PAN			Common manuscripts, not early or outlier						
+Luk23:17	17	Luk23:17.05		αὐτοῖς	autois	TO THEM	G0846	5	P-DPM			Common manuscripts, not early or outlier						
+Luk23:17	17	Luk23:17.06		κατὰ	kata	ACCORDING TO	G2596	6	PREP			Common manuscripts, not early or outlier						
+Luk23:17	17	Luk23:17.07		ἑορτὴν	he'ortēn	FEAST	G1859	7	N-ASF			Common manuscripts, not early or outlier						
+Luk23:17	17	Luk23:17.08		ἕνα.	hena	ONE.	G1520	8	A-ASM			Common manuscripts, not early or outlier						
+Luk23:18	18	Luk23:18.01		ἀνέκραγον	anekragon	THEY CRIED OUT	G0349	1	V-2AAI-3P		Greek	Early manuscripts, not common or outlier						
+Luk23:18	18	Luk23:18.02		δὲ	de	HOWEVER	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk23:18	18	Luk23:18.03		παμπληθεὶ	pamplēthei	ALL TOGETHER	G3826	3	ADV		Greek	Virtually all manuscripts						
+Luk23:18	18	Luk23:18.04		λέγοντες·	legontes	SAYING;	G3004G	4	V-PAP-NPM		Greek	Virtually all manuscripts						
+Luk23:18	18	Luk23:18.05		αἶρε	aire	DO REMOVE	G0142	5	V-PAM-2S		Greek	Virtually all manuscripts						
+Luk23:18	18	Luk23:18.06		τοῦτον,	touton	THIS [MAN],	G3778	6	D-ASM		Greek	Virtually all manuscripts						
+Luk23:18	18	Luk23:18.07		ἀπόλυσον	apoluson	DO RELEASE	G0630G	7	V-AAM-2S		Greek	Virtually all manuscripts						
+Luk23:18	18	Luk23:18.08		δὲ	de	NOW	G1161	8	CONJ		Greek	Virtually all manuscripts						
+Luk23:18	18	Luk23:18.09		ἡμῖν	hēmin	TO US	G3165	9	P-1DP		Greek	Virtually all manuscripts						
+Luk23:18	18	Luk23:18.10		τὸν	ton	<THE>	G3588	10	T-ASM		Greek	Virtually all manuscripts						
+Luk23:18	18	Luk23:18.11		Βαραββᾶν·	Barabban	BARABBAS;	G0912	11	N-ASM-P		Greek	Virtually all manuscripts						
+Luk23:19	19	Luk23:19.01		ὅστις	hostis	WHO	G3748	1	R-NSM		Greek	Virtually all manuscripts						
+Luk23:19	19	Luk23:19.02		ἦν	ēn	WAS	G1510	2	V-IAI-3S		Greek	Virtually all manuscripts						
+Luk23:19	19	Luk23:19.03		διὰ	dia	ON ACCOUNT OF	G1223	3	PREP		Greek	Virtually all manuscripts						
+Luk23:19	19	Luk23:19.04		στάσιν	stasin	INSURRECTION	G4714	4	N-ASF		Greek	Virtually all manuscripts						
+Luk23:19	19	Luk23:19.05		τινὰ	tina	A CERTAIN	G5100	5	X-ASF		Greek	Virtually all manuscripts						
+Luk23:19	19	Luk23:19.06		γενομένην	genomenēn	HAVING BEEN MADE	G1096	6	V-2ADP-ASF		Greek	Virtually all manuscripts						
+Luk23:19	19	Luk23:19.07		ἐν	en	IN	G1722	7	PREP		Greek	Virtually all manuscripts						
+Luk23:19	19	Luk23:19.08		τῇ	tē	THE	G3588	8	T-DSF		Greek	Virtually all manuscripts						
+Luk23:19	19	Luk23:19.09		πόλει	polei	CITY	G4172	9	N-DSF		Greek	Virtually all manuscripts						
+Luk23:19	19	Luk23:19.10		καὶ	kai	AND	G2532	10	CONJ		Greek	Virtually all manuscripts						
+Luk23:19	19	Luk23:19.11		φόνον	phonon	MURDER	G5408	11	N-ASM		Greek	Virtually all manuscripts						
+Luk23:19	19	Luk23:19.12		βληθεὶς	blētheis	BEING CAST	G0906G	12	V-APP-NSM		Greek	Early manuscripts, not common or outlier						
+Luk23:19	19	Luk23:19.13		ἐν	en	INTO	G1722	13	PREP		Greek	Early manuscripts, not common or outlier						
+Luk23:19	19	Luk23:19.14		τῇ	tē	THE	G3588	14	T-DSF		Greek	Early and outlier manuscripts, not common						
+Luk23:19	19	Luk23:19.15		φυλακῇ.¶	phulakē	PRISON.	G5438G	15	N-DSF		Greek	Early manuscripts, not common or outlier						
+Luk23:20	20	Luk23:20.01		Πάλιν	Palin	AGAIN	G3825	1	ADV		Greek	Virtually all manuscripts						
+Luk23:20	20	Luk23:20.02		δὲ	de	THEREFORE	G1161	2	CONJ		Greek	Early manuscripts, not common or outlier						
+Luk23:20	20	Luk23:20.03		ὁ	ho	<THE>	G3588	3	T-NSM		Greek	Virtually all manuscripts						
+Luk23:20	20	Luk23:20.04		Πιλᾶτος	Pilatos	PILATE	G4091	4	N-NSM-P		Greek	Virtually all manuscripts						
+Luk23:20	20	Luk23:20.05		προσεφώνησεν	prosephōnēsen	CALLED	G4377	5	V-AAI-3S		Greek	Virtually all manuscripts						
+Luk23:20	20	Luk23:20.06		αὐτοῖς	autois	TO THEM	G0846	6	P-DPM		Greek	Virtually all manuscripts						
+Luk23:20	20	Luk23:20.07		θέλων	thelōn	WISHING	G2309	7	V-PAP-NSM		Greek	Virtually all manuscripts						
+Luk23:20	20	Luk23:20.08		ἀπολῦσαι	apolusai	TO RELEASE	G0630G	8	V-AAN		Greek	Virtually all manuscripts						
+Luk23:20	20	Luk23:20.09		τὸν	ton	<THE>	G3588	9	T-ASM		Greek	Virtually all manuscripts						
+Luk23:20	20	Luk23:20.10		Ἰησοῦν.	Iēsoun	JESUS.	G2424G	10	N-ASM-P		Greek	Virtually all manuscripts						
+Luk23:21	21	Luk23:21.01		οἱ	hoi	<THE>	G3588	1	T-NPM		Greek	Virtually all manuscripts						
+Luk23:21	21	Luk23:21.02		δὲ	de	BUT	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk23:21	21	Luk23:21.03		ἐπεφώνουν	epephōnoun	THEY WERE CRYING OUT	G2019	3	V-IAI-3P		Greek	Virtually all manuscripts						
+Luk23:21	21	Luk23:21.04		λέγοντες·	legontes	SAYING;	G3004G	4	V-PAP-NPM		Greek	Virtually all manuscripts						
+Luk23:21	21	Luk23:21.05		σταύρου	staurou	DO CRUCIFY	G4717	5	V-PAM-2S		Greek	Early manuscripts, not common or outlier						
+Luk23:21	21	Luk23:21.06		σταύρου	staurou	DO CRUCIFY	G4717	6	V-PAM-2S		Greek	Early manuscripts, not common or outlier						
+Luk23:21	21	Luk23:21.07		αὐτόν.¶	auton	HIM.	G0846	7	P-ASM		Greek	Virtually all manuscripts						
+Luk23:22	22	Luk23:22.01		Ὁ	Ho	<THE>	G3588	1	T-NSM		Greek	Virtually all manuscripts						
+Luk23:22	22	Luk23:22.02		δὲ	de	AND	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk23:22	22	Luk23:22.03		τρίτον	triton	A THIRD [TIME]	G5154	3	A-ASN		Greek	Virtually all manuscripts						
+Luk23:22	22	Luk23:22.04		εἶπεν	eipen	HE SAID	G2036	4	V-2AAI-3S		Greek	Virtually all manuscripts						
+Luk23:22	22	Luk23:22.05		πρὸς	pros	TO	G4314	5	PREP		Greek	Virtually all manuscripts						
+Luk23:22	22	Luk23:22.06		αὐτούς·	autous	THEM;	G0846	6	P-APM		Greek	Virtually all manuscripts						
+Luk23:22	22	Luk23:22.07		τί	ti	WHAT	G5101	7	I-ASN		Greek	Virtually all manuscripts						
+Luk23:22	22	Luk23:22.08		γὰρ	gar	FOR	G1063	8	CONJ		Greek	Virtually all manuscripts						
+Luk23:22	22	Luk23:22.09		κακὸν	kakon	EVIL	G2556G	9	A-ASN		Greek	Virtually all manuscripts						
+Luk23:22	22	Luk23:22.10		ἐποίησεν	epoiēsen	DID COMMIT	G4160G	10	V-AAI-3S		Greek	Virtually all manuscripts						
+Luk23:22	22	Luk23:22.11		οὗτος;	houtos	THIS [MAN]?	G3778	11	D-NSM		Greek	Virtually all manuscripts						
+Luk23:22	22	Luk23:22.12		οὐδὲν	ouden	NO [THING]	G3762	12	A-ASN		Greek	Virtually all manuscripts						
+Luk23:22	22	Luk23:22.13		αἴτιον	aition	WORTHY	G0159	13	A-ASN		Greek	Virtually all manuscripts						
+Luk23:22	22	Luk23:22.14		θανάτου	thanatou	OF DEATH	G2288	14	N-GSM		Greek	Virtually all manuscripts						
+Luk23:22	22	Luk23:22.15		εὗρον	heuron	FOUND I	G2147	15	V-2AAI-1S		Greek	Virtually all manuscripts						
+Luk23:22	22	Luk23:22.16		ἐν	en	IN	G1722	16	PREP		Greek	Virtually all manuscripts						
+Luk23:22	22	Luk23:22.17		αὐτῷ.	autō	HIM.	G0846	17	P-DSM		Greek	Virtually all manuscripts						
+Luk23:22	22	Luk23:22.18		παιδεύσας	paideusas	HAVING CHASTISED	G3811	18	V-AAP-NSM		Greek	Virtually all manuscripts						
+Luk23:22	22	Luk23:22.19		οὖν	oun	THEREFORE	G3767	19	CONJ		Greek	Virtually all manuscripts						
+Luk23:22	22	Luk23:22.20		αὐτὸν	auton	HIM	G0846	20	P-ASM		Greek	Virtually all manuscripts						
+Luk23:22	22	Luk23:22.21		ἀπολύσω.	apolusō	I WILL RELEASE [HIM].	G0630G	21	V-FAI-1S		Greek	Virtually all manuscripts						
+Luk23:23	23	Luk23:23.01		οἱ	hoi	<THE>	G3588	1	T-NPM		Greek	Virtually all manuscripts						
+Luk23:23	23	Luk23:23.02		δὲ	de	BUT	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk23:23	23	Luk23:23.03		ἐπέκειντο	epekeinto	THEY WERE URGENT	G1945	3	V-INI-3P		Greek	Virtually all manuscripts						
+Luk23:23	23	Luk23:23.04		φωναῖς	phōnais	WITH VOICES	G5456G	4	N-DPF		Greek	Virtually all manuscripts						
+Luk23:23	23	Luk23:23.05		μεγάλαις	megalais	LOUD	G3173	5	A-DPF		Greek	Virtually all manuscripts						
+Luk23:23	23	Luk23:23.06		αἰτούμενοι	aitoumenoi	ASKING FOR	G0154	6	V-PMP-NPM		Greek	Virtually all manuscripts						
+Luk23:23	23	Luk23:23.07		αὐτὸν	auton	HIM	G0846	7	P-ASM		Greek	Virtually all manuscripts						
+Luk23:23	23	Luk23:23.08		σταυρωθῆναι,	staurōthēnai	TO BE CRUCIFIED,	G4717	8	V-APN		Greek	Virtually all manuscripts						
+Luk23:23	23	Luk23:23.09		καὶ	kai	AND	G2532	9	CONJ		Greek	Virtually all manuscripts						
+Luk23:23	23	Luk23:23.10		κατίσχυον	katischuon	WERE PREVAILING	G2729	10	V-IAI-3P		Greek	Virtually all manuscripts						
+Luk23:23	23	Luk23:23.11		αἱ	hai	THE	G3588	11	T-NPF		Greek	Virtually all manuscripts						
+Luk23:23	23	Luk23:23.12		φωναὶ	phōnai	VOICES	G5456G	12	N-NPF		Greek	Virtually all manuscripts						
+Luk23:23	23	Luk23:23.13		αὐτῶν	autōn	OF THEM	G0846	13	P-GPM		Greek	Virtually all manuscripts						
+Luk23:23	23	Luk23:23.14		καὶ	kai	AND	G2532	14	CONJ		Greek	Common and outlier manuscripts, not early						
+Luk23:23	23	Luk23:23.15		τῶν	tōn	OF THE	G3588	15	T-GPM		Greek	Common and outlier manuscripts, not early						
+Luk23:23	23	Luk23:23.16		ἀρχιερέων.	archiereōn	CHIEF PRIESTS.	G0749	16	N-GPM		Greek	Common and outlier manuscripts, not early						
+Luk23:24	24	Luk23:24.01		ὁ	ho	<THE>	G3588	1	T-NSM		Greek	Common manuscripts, not early or outlier						
+Luk23:24	24	Luk23:24.02		καὶ	kai	AND	G2532	2	CONJ		Greek	Early manuscripts, not common or outlier						
+Luk23:24	24	Luk23:24.03		Πιλᾶτος	Pilatos	PILATE	G4091	3	N-NSM-P		Greek	Virtually all manuscripts						
+Luk23:24	24	Luk23:24.04		ἐπέκρινεν	epekrinen	SENTENCED	G1948	4	V-AAI-3S		Greek	Virtually all manuscripts						
+Luk23:24	24	Luk23:24.05		γενέσθαι	genesthai	TO BE DONE	G1096	5	V-2ADN		Greek	Virtually all manuscripts						
+Luk23:24	24	Luk23:24.06		τὸ	to	THE	G3588	6	T-ASN		Greek	Virtually all manuscripts						
+Luk23:24	24	Luk23:24.07		αἴτημα	aitēma	DEMAND	G0155	7	N-ASN		Greek	Virtually all manuscripts						
+Luk23:24	24	Luk23:24.08		αὐτῶν.	autōn	OF THEM.	G0846	8	P-GPM		Greek	Virtually all manuscripts						
+Luk23:25	25	Luk23:25.01		ἀπέλυσεν	apelusen	HE RELEASED	G0630G	1	V-AAI-3S		Greek	Virtually all manuscripts						
+Luk23:25	25	Luk23:25.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk23:25	25	Luk23:25.03		αὐτοῖς	autois	TO THEM	G0846	3	P-DPM		Greek	Common manuscripts, not early or outlier						
+Luk23:25	25	Luk23:25.04		τὸν	ton	THE [ONE]	G3588	4	T-ASM		Greek	Virtually all manuscripts						
+Luk23:25	25	Luk23:25.05		διὰ	dia	ON ACCOUNT OF	G1223	5	PREP		Greek	Virtually all manuscripts						
+Luk23:25	25	Luk23:25.06		στάσιν	stasin	INSURRECTION	G4714	6	N-ASF		Greek	Virtually all manuscripts						
+Luk23:25	25	Luk23:25.07		καὶ	kai	AND	G2532	7	CONJ		Greek	Virtually all manuscripts						
+Luk23:25	25	Luk23:25.08		φόνον	phonon	MURDER	G5408	8	N-ASM		Greek	Virtually all manuscripts						
+Luk23:25	25	Luk23:25.09		βεβλημένον	beblēmenon	CAST	G0906G	9	V-RPP-ASM		Greek	Virtually all manuscripts						
+Luk23:25	25	Luk23:25.10		εἰς	eis	INTO	G1519	10	PREP		Greek	Virtually all manuscripts						
+Luk23:25	25	Luk23:25.11		τὴν	tēn	<THE>	G3588	11	T-ASF		Greek	Common manuscripts, not early or outlier						
+Luk23:25	25	Luk23:25.12		φυλακὴν	phulakēn	PRISON	G5438G	12	N-ASF		Greek	Virtually all manuscripts						
+Luk23:25	25	Luk23:25.13		ὃν	hon	WHOM	G3739	13	R-ASM		Greek	Virtually all manuscripts						
+Luk23:25	25	Luk23:25.14		ᾐτοῦντο·	ētounto	THEY WERE ASKING FOR;	G0154	14	V-IMI-3P		Greek	Virtually all manuscripts						
+Luk23:25	25	Luk23:25.15		τὸν	ton	<THE>	G3588	15	T-ASM		Greek	Virtually all manuscripts						
+Luk23:25	25	Luk23:25.16		δὲ	de	AND	G1161	16	CONJ		Greek	Virtually all manuscripts						
+Luk23:25	25	Luk23:25.17		Ἰησοῦν	Iēsoun	JESUS	G2424G	17	N-ASM-P		Greek	Virtually all manuscripts						
+Luk23:25	25	Luk23:25.18		παρέδωκεν	paredōken	HE DELIVERED	G3860	18	V-AAI-3S		Greek	Virtually all manuscripts						
+Luk23:25	25	Luk23:25.19		τῷ	tō	TO THE	G3588	19	T-DSN		Greek	Virtually all manuscripts						
+Luk23:25	25	Luk23:25.20		θελήματι	thelēmati	WILL	G2307	20	N-DSN		Greek	Virtually all manuscripts						
+Luk23:25	25	Luk23:25.21		αὐτῶν.¶	autōn	OF THEM.	G0846	21	P-GPM		Greek	Virtually all manuscripts						
+Luk23:26	26	Luk23:26.01		Καὶ	Kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Luk23:26	26	Luk23:26.02		ὡς	hōs	AS	G5613	2	PRT		Greek	Virtually all manuscripts						
+Luk23:26	26	Luk23:26.03		ἀπήγαγον	apēgagon	THEY LED AWAY	G0520	3	V-2AAI-3P		Greek	Virtually all manuscripts						
+Luk23:26	26	Luk23:26.04		αὐτόν,	auton	HIM,	G0846	4	P-ASM		Greek	Virtually all manuscripts						
+Luk23:26	26	Luk23:26.05		ἐπιλαβόμενοι	epilabomenoi	HAVING LAID HOLD ON	G1949	5	V-2ADP-NPM		Greek	Virtually all manuscripts						
+Luk23:26	26	Luk23:26.06		Σίμωνά	Simōna	SIMON	G4613J	6	N-ASM-P		Greek	Early manuscripts, not common or outlier						
+Luk23:26	26	Luk23:26.07		τινα	tina	A CERTAIN	G5100	7	X-ASM		Greek	Early manuscripts, not common or outlier						
+Luk23:26	26	Luk23:26.08		Κυρηναῖον	Kurēnaion	FROM CYRENE	G2956	8	N-ASM-LG		Greek	Early manuscripts, not common or outlier						
+Luk23:26	26	Luk23:26.09		τοῦ	tou	WHO	G3588	9	T-GSM		Greek	Common manuscripts, not early or outlier						
+Luk23:26	26	Luk23:26.10		ἐρχόμενον	erchomenon	IS COMING	G2064	10	V-PNP-ASM		Greek	Early manuscripts, not common or outlier						
+Luk23:26	26	Luk23:26.11		ἀπ᾽	ap᾽	FROM	G0575	11	PREP		Greek	Virtually all manuscripts						
+Luk23:26	26	Luk23:26.12		ἀγροῦ	agrou	[THE] COUNTRY	G0068G	12	N-GSM		Greek	Virtually all manuscripts						
+Luk23:26	26	Luk23:26.13		ἐπέθηκαν	epethēkan	THEY PUT UPON	G2007	13	V-2AAI-3P		Greek	Virtually all manuscripts						
+Luk23:26	26	Luk23:26.14		αὐτῷ	autō	HIM	G0846	14	P-DSM		Greek	Virtually all manuscripts						
+Luk23:26	26	Luk23:26.15		τὸν	ton	THE	G3588	15	T-ASM		Greek	Virtually all manuscripts						
+Luk23:26	26	Luk23:26.16		σταυρὸν	stauron	CROSS	G4716	16	N-ASM		Greek	Virtually all manuscripts						
+Luk23:26	26	Luk23:26.17		φέρειν	pherein	TO CARRY	G5342	17	V-PAN		Greek	Virtually all manuscripts						
+Luk23:26	26	Luk23:26.18		ὄπισθεν	opisthen	BEHIND	G3693	18	PREP		Greek	Virtually all manuscripts						
+Luk23:26	26	Luk23:26.19		τοῦ	tou	<THE>	G3588	19	T-GSM		Greek	Virtually all manuscripts						
+Luk23:26	26	Luk23:26.20		Ἰησοῦ.¶	Iēsou	JESUS.	G2424G	20	N-GSM-P		Greek	Virtually all manuscripts						
+Luk23:27	27	Luk23:27.01		Ἠκολούθει	Ēkolouthei	WERE FOLLOWING	G0190	1	V-IAI-3S		Greek	Virtually all manuscripts						
+Luk23:27	27	Luk23:27.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk23:27	27	Luk23:27.03		αὐτῷ	autō	HIM	G0846	3	P-DSM		Greek	Virtually all manuscripts						
+Luk23:27	27	Luk23:27.04		πολὺ	polu	A GREAT	G4183	4	A-NSN		Greek	Virtually all manuscripts						
+Luk23:27	27	Luk23:27.05		πλῆθος	plēthos	MULTITUDE	G4128	5	N-NSN		Greek	Virtually all manuscripts						
+Luk23:27	27	Luk23:27.06		τοῦ	tou	OF THE	G3588	6	T-GSM		Greek	Virtually all manuscripts						
+Luk23:27	27	Luk23:27.07		λαοῦ	laou	PEOPLE	G2992	7	N-GSM		Greek	Virtually all manuscripts						
+Luk23:27	27	Luk23:27.08		καὶ	kai	AND	G2532	8	CONJ		Greek	Virtually all manuscripts						
+Luk23:27	27	Luk23:27.09		γυναικῶν	gunaikōn	OF WOMEN	G1135G	9	N-GPF		Greek	Virtually all manuscripts						
+Luk23:27	27	Luk23:27.10		αἳ	hai	WHO	G3739	10	R-NPF		Greek	Virtually all manuscripts						
+Luk23:27	27	Luk23:27.11		καὶ	kai	ALSO	G2532	11	CONJ		Greek	Common manuscripts, not early or outlier						
+Luk23:27	27	Luk23:27.12		ἐκόπτοντο	ekoptonto	WERE MOURNING	G2875	12	V-IMI-3P		Greek	Virtually all manuscripts						
+Luk23:27	27	Luk23:27.13		καὶ	kai	AND	G2532	13	CONJ		Greek	Virtually all manuscripts						
+Luk23:27	27	Luk23:27.14		ἐθρήνουν	ethrēnoun	THEY WERE LAMENTING FOR	G2354	14	V-IAI-3P		Greek	Virtually all manuscripts						
+Luk23:27	27	Luk23:27.15		αὐτόν.	auton	HIM.	G0846	15	P-ASM		Greek	Virtually all manuscripts						
+Luk23:28	28	Luk23:28.01		στραφεὶς	strapheis	HAVING TURNED	G4762	1	V-2APP-NSM		Greek	Virtually all manuscripts						
+Luk23:28	28	Luk23:28.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk23:28	28	Luk23:28.03		πρὸς	pros	TO	G4314	3	PREP		Greek	Virtually all manuscripts						
+Luk23:28	28	Luk23:28.04		αὐτὰς	autas	THEM	G0846	4	P-APF		Greek	Virtually all manuscripts						
+Luk23:28	28	Luk23:28.05		ὁ	ho	<THE>	G3588	5	T-NSM		Greek	Virtually all manuscripts						
+Luk23:28	28	Luk23:28.06		Ἰησοῦς	Iēsous	JESUS	G2424G	6	N-NSM-P		Greek	Virtually all manuscripts						
+Luk23:28	28	Luk23:28.07		εἶπεν·	eipen	SAID;	G2036	7	V-2AAI-3S		Greek	Virtually all manuscripts						
+Luk23:28	28	Luk23:28.08		θυγατέρες	thugateres	DAUGHTERS	G2364	8	N-VPF		Greek	Virtually all manuscripts						
+Luk23:28	28	Luk23:28.09		Ἰερουσαλήμ,	Ierousalēm	OF JERUSALEM,	G2419	9	N-GSF-L		Greek	Virtually all manuscripts						
+Luk23:28	28	Luk23:28.10		μὴ	mē	NOT	G3361	10	PRT-N		Greek	Virtually all manuscripts						
+Luk23:28	28	Luk23:28.11		κλαίετε	klaiete	DO WEEP	G2799	11	V-PAM-2P		Greek	Virtually all manuscripts						
+Luk23:28	28	Luk23:28.12		ἐπ᾽	ep᾽	FOR	G1909	12	PREP		Greek	Virtually all manuscripts						
+Luk23:28	28	Luk23:28.13		ἐμέ,	eme	ME MYSELF,	G1473	13	P-1AS		Greek	Virtually all manuscripts						
+Luk23:28	28	Luk23:28.14		πλὴν	plēn	BUT	G4133	14	CONJ		Greek	Virtually all manuscripts						
+Luk23:28	28	Luk23:28.15		ἐφ᾽	eph᾽	FOR	G1909	15	PREP		Greek	Virtually all manuscripts						
+Luk23:28	28	Luk23:28.16		ἑαυτὰς	he'autas	YOURSELVES	G1438	16	F-2APF		Greek	Virtually all manuscripts						
+Luk23:28	28	Luk23:28.17		κλαίετε	klaiete	DO WEEP	G2799	17	V-PAM-2P		Greek	Virtually all manuscripts						
+Luk23:28	28	Luk23:28.18		καὶ	kai	AND	G2532	18	CONJ		Greek	Virtually all manuscripts						
+Luk23:28	28	Luk23:28.19		ἐπὶ	epi	FOR	G1909	19	PREP		Greek	Virtually all manuscripts						
+Luk23:28	28	Luk23:28.20		τὰ	ta	THE	G3588	20	T-APN		Greek	Virtually all manuscripts						
+Luk23:28	28	Luk23:28.21		τέκνα	tekna	CHILDREN	G5043	21	N-APN		Greek	Virtually all manuscripts						
+Luk23:28	28	Luk23:28.22		ὑμῶν.	humōn	OF YOU.	G4771	22	P-2GP		Greek	Virtually all manuscripts						
+Luk23:29	29	Luk23:29.01		ὅτι	hoti	FOR	G3754H	1	CONJ		Greek	Virtually all manuscripts						
+Luk23:29	29	Luk23:29.02		ἰδοὺ	idou	BEHOLD	G2400	2	INJ		Greek	Virtually all manuscripts						
+Luk23:29	29	Luk23:29.03		ἔρχονται	erchontai	ARE COMING	G2064	3	V-PNI-3P		Greek	Virtually all manuscripts						
+Luk23:29	29	Luk23:29.04		ἡμέραι	hēmerai	DAYS	G2250	4	N-NPF		Greek	Virtually all manuscripts						
+Luk23:29	29	Luk23:29.05		ἐν	en	IN	G1722	5	PREP		Greek	Virtually all manuscripts						
+Luk23:29	29	Luk23:29.06		αἷς	hais	WHICH	G3739	6	R-DPF		Greek	Virtually all manuscripts						
+Luk23:29	29	Luk23:29.07		ἐροῦσιν·	erousin	THEY WILL SAY;	G4483	7	V-FAI-3P		Greek	Virtually all manuscripts						
+Luk23:29	29	Luk23:29.08		μακάριαι	makariai	BLESSED [ARE]	G3107	8	A-NPF		Greek	Virtually all manuscripts						
+Luk23:29	29	Luk23:29.09		αἱ	hai	THE	G3588	9	T-NPF		Greek	Virtually all manuscripts						
+Luk23:29	29	Luk23:29.10		στεῖραι	steirai	BARREN	G4723	10	N-NPF		Greek	Virtually all manuscripts						
+Luk23:29	29	Luk23:29.11		καὶ	kai	AND	G2532	11	CONJ		Greek	Virtually all manuscripts						
+Luk23:29	29	Luk23:29.12		αἱ	hai	THE	G3588	12	T-NPF		Greek	Early and outlier manuscripts, not common						
+Luk23:29	29	Luk23:29.13		κοιλίαι	koiliai	WOMBS	G2836	13	N-NPF		Greek	Virtually all manuscripts						
+Luk23:29	29	Luk23:29.14		αἳ	hai	THAT	G3739	14	R-NPF		Greek	Virtually all manuscripts						
+Luk23:29	29	Luk23:29.15		οὐκ	ouk	NEVER	G3756	15	PRT-N		Greek	Virtually all manuscripts						
+Luk23:29	29	Luk23:29.16		ἐγέννησαν	egennēsan	DID BEAR	G1080	16	V-AAI-3P		Greek	Virtually all manuscripts						
+Luk23:29	29	Luk23:29.17		καὶ	kai	AND	G2532	17	CONJ		Greek	Virtually all manuscripts						
+Luk23:29	29	Luk23:29.18		μαστοὶ	mastoi	BREASTS	G3149	18	N-NPM		Greek	Virtually all manuscripts						
+Luk23:29	29	Luk23:29.19		οἳ	hoi	THAT	G3739	19	R-NPM		Greek	Virtually all manuscripts						
+Luk23:29	29	Luk23:29.20		οὐκ	ouk	NEVER	G3756	20	PRT-N		Greek	Virtually all manuscripts						
+Luk23:29	29	Luk23:29.21		ἔθρεψαν.	ethrepsan	THEY FEED.	G5142	21	V-AAI-3P		Greek	Early manuscripts, not common or outlier						
+Luk23:30	30	Luk23:30.01		τότε	tote	THEN	G5119	1	ADV		Greek	Virtually all manuscripts						
+Luk23:30	30	Luk23:30.02		ἄρξονται	arxontai	THEY WILL BEGIN	G0757	2	V-FMI-3P		Greek	Virtually all manuscripts						
+Luk23:30	30	Luk23:30.03		λέγειν	legein	TO SAY	G3004G	3	V-PAN		Greek	Virtually all manuscripts						
+Luk23:30	30	Luk23:30.04		τοῖς	tois	TO THE	G3588	4	T-DPN		Greek	Virtually all manuscripts						
+Luk23:30	30	Luk23:30.05		ὄρεσιν·	oresin	MOUNTAINS;	G3735	5	N-DPN		Greek	Virtually all manuscripts						
+Luk23:30	30	Luk23:30.06		πέσετε	pesete	DO FALL	G4098	6	V-2AAM-2P		Greek	Virtually all manuscripts						
+Luk23:30	30	Luk23:30.07		ἐφ᾽	eph᾽	UPON	G1909	7	PREP		Greek	Virtually all manuscripts						
+Luk23:30	30	Luk23:30.08		ἡμᾶς·	hēmas	US;	G3165	8	P-1AP		Greek	Virtually all manuscripts						
+Luk23:30	30	Luk23:30.09		καὶ	kai	AND	G2532	9	CONJ		Greek	Virtually all manuscripts						
+Luk23:30	30	Luk23:30.10		τοῖς	tois	TO THE	G3588	10	T-DPM		Greek	Virtually all manuscripts						
+Luk23:30	30	Luk23:30.11		βουνοῖς·	bounois	HILLS;	G1015	11	N-DPM		Greek	Virtually all manuscripts						
+Luk23:30	30	Luk23:30.12		καλύψατε	kalupsate	DO COVER	G2572	12	V-AAM-2P		Greek	Virtually all manuscripts						
+Luk23:30	30	Luk23:30.13		ἡμᾶς.	hēmas	US.	G3165	13	P-1AP		Greek	Virtually all manuscripts						
+Luk23:31	31	Luk23:31.01		ὅτι	hoti	FOR	G3754H	1	CONJ		Greek	Virtually all manuscripts						
+Luk23:31	31	Luk23:31.02		εἰ	ei	IF	G1487G	2	COND		Greek	Virtually all manuscripts						
+Luk23:31	31	Luk23:31.03		ἐν	en	IN	G1722	3	PREP		Greek	Virtually all manuscripts						
+Luk23:31	31	Luk23:31.04		τῷ	tō	THE	G3588	4	T-DSN		Greek	Virtually all manuscripts						
+Luk23:31	31	Luk23:31.05		ὑγρῷ	hugrō	GREEN	G5200	5	A-DSN		Greek	Virtually all manuscripts						
+Luk23:31	31	Luk23:31.06		ξύλῳ	xulō	TREE	G3586	6	N-DSN		Greek	Virtually all manuscripts						
+Luk23:31	31	Luk23:31.07		ταῦτα	tauta	THESE THINGS	G3778	7	D-APN		Greek	Virtually all manuscripts						
+Luk23:31	31	Luk23:31.08		ποιοῦσιν,	poiousin	THEY DO,	G4160G	8	V-PAI-3P		Greek	Virtually all manuscripts						
+Luk23:31	31	Luk23:31.09		ἐν	en	IN	G1722	9	PREP		Greek	Virtually all manuscripts						
+Luk23:31	31	Luk23:31.10		τῷ	tō	THE	G3588	10	T-DSN		Greek	Virtually all manuscripts						
+Luk23:31	31	Luk23:31.11		ξηρῷ	xērō	DRY	G3584	11	A-DSN		Greek	Virtually all manuscripts						
+Luk23:31	31	Luk23:31.12		τί	ti	WHAT	G5101	12	I-NSN		Greek	Virtually all manuscripts						
+Luk23:31	31	Luk23:31.13		γένηται;¶	genētai	MAY HAPPEN?	G1096	13	V-2ADS-3S		Greek	Virtually all manuscripts						
+Luk23:32	32	Luk23:32.01		Ἤγοντο	Ēgonto	WERE BEING LED AWAY	G0071	1	V-IPI-3P		Greek	Virtually all manuscripts						
+Luk23:32	32	Luk23:32.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk23:32	32	Luk23:32.03		καὶ	kai	ALSO	G2532	3	CONJ		Greek	Virtually all manuscripts						
+Luk23:32	32	Luk23:32.04		ἕτεροι	heteroi	OTHER	G2087	4	A-NPM		Greek	Virtually all manuscripts						
+Luk23:32	32	Luk23:32.05		κακοῦργοι	kakourgoi	CRIMINALS	G2557	5	A-NPM		Greek	Virtually all manuscripts						
+Luk23:32	32	Luk23:32.06		δύο	duo	TWO	G1417	6	A-NUI		Greek	Virtually all manuscripts						
+Luk23:32	32	Luk23:32.07		σὺν	sun	WITH	G4862	7	PREP		Greek	Virtually all manuscripts						
+Luk23:32	32	Luk23:32.08		αὐτῷ	autō	HIM	G0846	8	P-DSM		Greek	Virtually all manuscripts						
+Luk23:32	32	Luk23:32.09		ἀναιρεθῆναι.	anairethēnai	TO BE EXECUTED.	G0337	9	V-APN		Greek	Virtually all manuscripts						
+Luk23:33	33	Luk23:33.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Luk23:33	33	Luk23:33.02		ὅτε	hote	WHEN	G3753	2	CONJ		Greek	Virtually all manuscripts						
+Luk23:33	33	Luk23:33.03		ἦλθον	ēlthon	THEY CAME	G2064	3	V-2AAI-3P		Greek	Early manuscripts, not common or outlier						
+Luk23:33	33	Luk23:33.04		ἐπὶ	epi	TO	G1909	4	PREP		Greek	Virtually all manuscripts						
+Luk23:33	33	Luk23:33.05		τὸν	ton	THE	G3588	5	T-ASM		Greek	Virtually all manuscripts						
+Luk23:33	33	Luk23:33.06		τόπον	topon	PLACE	G5117	6	N-ASM		Greek	Virtually all manuscripts						
+Luk23:33	33	Luk23:33.07		τὸν	ton	WHICH	G3588	7	T-ASM		Greek	Virtually all manuscripts						
+Luk23:33	33	Luk23:33.08		καλούμενον	kaloumenon	IS BEING CALLED	G2564G	8	V-PPP-ASM		Greek	Virtually all manuscripts						
+Luk23:33	33	Luk23:33.09		Κρανίον,	Kranion	[THE] SKULL,	G2898	9	N-ASN-L		Greek	Virtually all manuscripts						
+Luk23:33	33	Luk23:33.10		ἐκεῖ	ekei	THERE	G1563	10	ADV		Greek	Virtually all manuscripts						
+Luk23:33	33	Luk23:33.11		ἐσταύρωσαν	estaurōsan	THEY CRUCIFIED	G4717	11	V-AAI-3P		Greek	Virtually all manuscripts						
+Luk23:33	33	Luk23:33.12		αὐτὸν	auton	HIM	G0846	12	P-ASM		Greek	Virtually all manuscripts						
+Luk23:33	33	Luk23:33.13		καὶ	kai	AND	G2532	13	CONJ		Greek	Virtually all manuscripts						
+Luk23:33	33	Luk23:33.14		τοὺς	tous	THE	G3588	14	T-APM		Greek	Virtually all manuscripts						
+Luk23:33	33	Luk23:33.15		κακούργους,	kakourgous	CRIMINALS,	G2557	15	A-APM		Greek	Virtually all manuscripts						
+Luk23:33	33	Luk23:33.16		ὃν	hon	THE	G3739	16	R-ASM		Greek	Virtually all manuscripts						
+Luk23:33	33	Luk23:33.17		μὲν	men	ONE	G3303	17	PRT		Greek	Virtually all manuscripts						
+Luk23:33	33	Luk23:33.18		ἐκ	ek	ON [THE]	G1537	18	PREP		Greek	Virtually all manuscripts						
+Luk23:33	33	Luk23:33.19		δεξιῶν,	dexiōn	RIGHT,	G1188	19	A-GPN		Greek	Virtually all manuscripts						
+Luk23:33	33	Luk23:33.20		ὃν	hon	ANOTHER	G3739	20	R-ASM		Greek	Virtually all manuscripts						
+Luk23:33	33	Luk23:33.21		δὲ	de	AND	G1161	21	CONJ		Greek	Virtually all manuscripts						
+Luk23:33	33	Luk23:33.22		ἐξ	ex	ON	G1537	22	PREP		Greek	Virtually all manuscripts						
+Luk23:33	33	Luk23:33.23		ἀριστερῶν.	aristerōn	[THE] LEFT.	G0710	23	A-GPN		Greek	Virtually all manuscripts						
+Luk23:34	34	Luk23:34.01		[[ὁ	ho	<THE>	G3588	1	T-NSM		Greek	Virtually all manuscripts						
+Luk23:34	34	Luk23:34.02		δὲ	de	AND	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk23:34	34	Luk23:34.03		Ἰησοῦς	Iēsous	JESUS	G2424G	3	N-NSM-P		Greek	Virtually all manuscripts						
+Luk23:34	34	Luk23:34.04		ἔλεγεν·	elegen	WAS SAYING;	G3004G	4	V-IAI-3S		Greek	Virtually all manuscripts						
+Luk23:34	34	Luk23:34.05		πάτερ,	pater	FATHER,	G3962	5	N-VSM-T		Greek	Virtually all manuscripts						
+Luk23:34	34	Luk23:34.06		ἄφες	aphes	DO FORGIVE	G0863H	6	V-2AAM-2S		Greek	Virtually all manuscripts						
+Luk23:34	34	Luk23:34.07		αὐτοῖς·	autois	THEM;	G0846	7	P-DPM		Greek	Virtually all manuscripts						
+Luk23:34	34	Luk23:34.08		οὐ	ou	NOT	G3756	8	PRT-N		Greek	Virtually all manuscripts						
+Luk23:34	34	Luk23:34.09		γὰρ	gar	FOR	G1063	9	CONJ		Greek	Virtually all manuscripts						
+Luk23:34	34	Luk23:34.10		οἴδασιν	oidasin	THEY KNOW	G6063	10	V-RAI-3P		Greek	Virtually all manuscripts						
+Luk23:34	34	Luk23:34.11		τί	ti	WHAT	G5101	11	I-ASN		Greek	Virtually all manuscripts						
+Luk23:34	34	Luk23:34.12		ποιοῦσιν.]]	poiousin	THEY DO.	G4160G	12	V-PAI-3P		Greek	Virtually all manuscripts						
+Luk23:34	34	Luk23:34.13		διαμεριζόμενοι	diamerizomenoi	DIVIDING	G1266	13	V-PEP-NPM		Greek	Virtually all manuscripts						
+Luk23:34	34	Luk23:34.14		δὲ	de	THEN	G1161	14	CONJ		Greek	Virtually all manuscripts						
+Luk23:34	34	Luk23:34.15		τὰ	ta	THE	G3588	15	T-APN		Greek	Virtually all manuscripts						
+Luk23:34	34	Luk23:34.16		ἱμάτια	himatia	GARMENTS	G2440	16	N-APN		Greek	Virtually all manuscripts						
+Luk23:34	34	Luk23:34.17		αὐτοῦ	autou	OF HIM	G0846	17	P-GSM		Greek	Virtually all manuscripts						
+Luk23:34	34	Luk23:34.18		ἔβαλον	ebalon	THEY CAST	G0906G	18	V-2AAI-3P		Greek	Virtually all manuscripts						
+Luk23:34	34	Luk23:34.19		κλήρους.	klērous	LOTS.	G2819	19	N-APM		Greek	Early and common manuscripts, not outlier						
+Luk23:35	35	Luk23:35.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Luk23:35	35	Luk23:35.02		εἱστήκει	heistēkei	HAD STOOD	G2476	2	V-LAI-3S		Greek	Virtually all manuscripts						
+Luk23:35	35	Luk23:35.03		ὁ	ho	THE	G3588	3	T-NSM		Greek	Virtually all manuscripts						
+Luk23:35	35	Luk23:35.04		λαὸς	laos	PEOPLE	G2992	4	N-NSM		Greek	Virtually all manuscripts						
+Luk23:35	35	Luk23:35.05		θεωρῶν.	theōrōn	BEHOLDING.	G2334	5	V-PAP-NSM		Greek	Virtually all manuscripts						
+Luk23:35	35	Luk23:35.06		ἐξεμυκτήριζον	exemuktērizon	WERE DERIDING [HIM]	G1592	6	V-IAI-3P		Greek	Virtually all manuscripts						
+Luk23:35	35	Luk23:35.07		δὲ	de	THEN	G1161	7	CONJ		Greek	Virtually all manuscripts						
+Luk23:35	35	Luk23:35.08		καὶ	kai	ALSO	G2532	8	CONJ		Greek	Virtually all manuscripts						
+Luk23:35	35	Luk23:35.09		οἱ	hoi	THE	G3588	9	T-NPM		Greek	Virtually all manuscripts						
+Luk23:35	35	Luk23:35.10		ἄρχοντες	archontes	RULERS	G0758	10	N-NPM		Greek	Virtually all manuscripts						
+Luk23:35	35	Luk23:35.11		σὺν	sun	WITH	G4862	11	PREP		Greek	Common manuscripts, not early or outlier						
+Luk23:35	35	Luk23:35.12		αὐτοῖς	autois	THEM	G0846	12	P-DPM		Greek	Common manuscripts, not early or outlier						
+Luk23:35	35	Luk23:35.13		λέγοντες·	legontes	SAYING;	G3004G	13	V-PAP-NPM		Greek	Virtually all manuscripts						
+Luk23:35	35	Luk23:35.14		ἄλλους	allous	OTHERS	G0243	14	A-APM		Greek	Virtually all manuscripts						
+Luk23:35	35	Luk23:35.15		ἔσωσεν,	esōsen	HE SAVED,	G4982	15	V-AAI-3S		Greek	Virtually all manuscripts						
+Luk23:35	35	Luk23:35.16		σωσάτω	sōsatō	HE SHOULD SAVE	G4982	16	V-AAM-3S		Greek	Virtually all manuscripts						
+Luk23:35	35	Luk23:35.17		ἑαυτόν,	he'auton	HIMSELF	G1438	17	F-3ASM		Greek	Virtually all manuscripts						
+Luk23:35	35	Luk23:35.18		εἰ	ei	IF	G1487G	18	COND		Greek	Virtually all manuscripts						
+Luk23:35	35	Luk23:35.19		οὗτός	houtos	THIS	G3778	19	D-NSM		Greek	Virtually all manuscripts						
+Luk23:35	35	Luk23:35.20		ἐστιν	estin	IS	G1510	20	V-PAI-3S		Greek	Virtually all manuscripts						
+Luk23:35	35	Luk23:35.21		ὁ	ho	THE	G3588	21	T-NSM		Greek	Virtually all manuscripts						
+Luk23:35	35	Luk23:35.22		χριστὸς	christos	CHRIST	G5547	22	N-NSM-T		Greek	Virtually all manuscripts						
+Luk23:35	35	Luk23:35.23		ὁ	ho	<THE>	G3588	23	T-NSM		Greek	Common and outlier manuscripts, not early						
+Luk23:35	35	Luk23:35.24		τοῦ	tou	<THE>	G3588	24	T-GSM		Greek	Virtually all manuscripts						
+Luk23:35	35	Luk23:35.25		θεοῦ	theou	OF GOD	G2316	25	N-GSM-T		Greek	Virtually all manuscripts						
+Luk23:35	35	Luk23:35.26		ὁ	ho	THE	G3588	26	T-NSM		Greek	Early and outlier manuscripts, not common						
+Luk23:35	35	Luk23:35.27		ἐκλεκτός.¶	eklektos	CHOSEN [ONE].	G1588	27	A-NSM		Greek	Virtually all manuscripts						
+Luk23:36	36	Luk23:36.01		ἐνέπαιξαν	enepaixan	MOCKED	G1702	1	V-AAI-3P		Greek	Early manuscripts, not common or outlier						
+Luk23:36	36	Luk23:36.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk23:36	36	Luk23:36.03		αὐτῷ	autō	HIM	G0846	3	P-DSM		Greek	Virtually all manuscripts						
+Luk23:36	36	Luk23:36.04		καὶ	kai	ALSO	G2532	4	CONJ		Greek	Virtually all manuscripts						
+Luk23:36	36	Luk23:36.05		οἱ	hoi	THE	G3588	5	T-NPM		Greek	Virtually all manuscripts						
+Luk23:36	36	Luk23:36.06		στρατιῶται	stratiōtai	SOLDIERS	G4757	6	N-NPM		Greek	Virtually all manuscripts						
+Luk23:36	36	Luk23:36.07		προσερχόμενοι,	proserchomenoi	COMING NEAR,	G4334	7	V-PNP-NPM		Greek	Virtually all manuscripts						
+Luk23:36	36	Luk23:36.08		καὶ	kai	AND	G2532	8	CONJ		Greek	Common manuscripts, not early or outlier						
+Luk23:36	36	Luk23:36.09		ὄξος	oxos	SOUR WINE	G3690	9	N-ASN		Greek	Virtually all manuscripts						
+Luk23:36	36	Luk23:36.10		προσφέροντες	prospherontes	OFFERING	G4374	10	V-PAP-NPM		Greek	Virtually all manuscripts						
+Luk23:36	36	Luk23:36.11		αὐτῷ	autō	TO HIM	G0846	11	P-DSM		Greek	Virtually all manuscripts						
+Luk23:37	37	Luk23:37.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Luk23:37	37	Luk23:37.02		λέγοντες·	legontes	SAYING;	G3004G	2	V-PAP-NPM		Greek	Virtually all manuscripts						
+Luk23:37	37	Luk23:37.03		εἰ	ei	IF	G1487G	3	COND		Greek	Virtually all manuscripts						
+Luk23:37	37	Luk23:37.04		σὺ	su	YOU YOURSELF	G4771	4	P-2NS		Greek	Virtually all manuscripts						
+Luk23:37	37	Luk23:37.05		εἶ	ei	ARE	G1510	5	V-PAI-2S		Greek	Virtually all manuscripts						
+Luk23:37	37	Luk23:37.06		ὁ	ho	THE	G3588	6	T-NSM		Greek	Virtually all manuscripts						
+Luk23:37	37	Luk23:37.07		βασιλεὺς	basileus	KING	G0935	7	N-NSM-T		Greek	Virtually all manuscripts						
+Luk23:37	37	Luk23:37.08		τῶν	tōn	OF THE	G3588	8	T-GPM		Greek	Virtually all manuscripts						
+Luk23:37	37	Luk23:37.09		Ἰουδαίων,	Ioudaiōn	JEWS,	G2453	9	N-GPM-PG		Greek	Virtually all manuscripts						
+Luk23:37	37	Luk23:37.10		σῶσον	sōson	DO SAVE	G4982	10	V-AAM-2S		Greek	Virtually all manuscripts						
+Luk23:37	37	Luk23:37.11		σεαυτόν.	seauton	YOURSELF!	G4771	11	F-2ASM		Greek	Virtually all manuscripts	yourself		σεαυτοῦ			
+Luk23:38	38	Luk23:38.01		ἦν	ēn	THERE WAS	G1510	1	V-IAI-3S		Greek	Virtually all manuscripts						
+Luk23:38	38	Luk23:38.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk23:38	38	Luk23:38.03		καὶ	kai	ALSO	G2532	3	CONJ		Greek	Virtually all manuscripts						
+Luk23:38	38	Luk23:38.04		ἐπιγραφὴ	epigraphē	AN INSCRIPTION	G1923	4	N-NSF		Greek	Virtually all manuscripts						
+Luk23:38	38	Luk23:38.05		γεγραμμένη	gegrammenē	WRITTEN	G1125	5	V-RPP-NSF		Greek	Common manuscripts, not early or outlier						
+Luk23:38	38	Luk23:38.06		ἐπ᾽	ep᾽	OVER	G1909	6	PREP		Greek	Virtually all manuscripts						
+Luk23:38	38	Luk23:38.07		αὐτῷ	autō	HIM	G0846	7	P-DSM		Greek	Virtually all manuscripts						
+Luk23:38	38	Luk23:38.08		γράμμασιν	grammasin	WRITINGS	G1121	8	N-DPN		Greek	Common manuscripts, not early or outlier						
+Luk23:38	38	Luk23:38.09		Ἑλληνικοῖς	Hellēnikois	IN GREEK	G1673	9	A-DPN-LG		Greek	Common manuscripts, not early or outlier						
+Luk23:38	38	Luk23:38.10		καὶ	kai	AND	G2532	10	CONJ		Greek	Common manuscripts, not early or outlier						
+Luk23:38	38	Luk23:38.11		Ῥωμαϊκοῖς	Rhōmaikois	IN LATIN	G4513	11	A-DPN-LG		Greek	Common manuscripts, not early or outlier						
+Luk23:38	38	Luk23:38.12		καὶ	kai	AND	G2532	12	CONJ		Greek	Common manuscripts, not early or outlier						
+Luk23:38	38	Luk23:38.13		Ἑβραϊκοῖς·	Hebraikois	IN HEBREW;	G1444	13	A-DPN-LG		Greek	Common manuscripts, not early or outlier						
+Luk23:38	38	Luk23:38.14		ἐστιν	estin	IS	G1510	14	V-PAI-3S		Greek	Common manuscripts, not early or outlier						
+Luk23:38	38	Luk23:38.15		ὁ	ho	THE	G3588	15	T-NSM		Greek	Virtually all manuscripts						
+Luk23:38	38	Luk23:38.16		βασιλεὺς	basileus	KING	G0935	16	N-NSM-T		Greek	Virtually all manuscripts						
+Luk23:38	38	Luk23:38.17		τῶν	tōn	OF THE	G3588	17	T-GPM		Greek	Virtually all manuscripts						
+Luk23:38	38	Luk23:38.18		Ἰουδαίων	Ioudaiōn	JEWS	G2453	18	N-GPM-PG		Greek	Virtually all manuscripts						
+Luk23:38	38	Luk23:38.19		οὗτος.¶	houtos	THIS [IS].	G3778	19	D-NSM		Greek	Virtually all manuscripts						
+Luk23:39	39	Luk23:39.01		Εἷς	Heis	ONE	G1520	1	A-NSM		Greek	Virtually all manuscripts						
+Luk23:39	39	Luk23:39.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk23:39	39	Luk23:39.03		τῶν	tōn	OF THOSE	G3588	3	T-GPM		Greek	Virtually all manuscripts						
+Luk23:39	39	Luk23:39.04		κρεμασθέντων	kremasthentōn	HAVING BEEN HANGED	G2910	4	V-APP-GPM		Greek	Virtually all manuscripts						
+Luk23:39	39	Luk23:39.05		κακούργων	kakourgōn	CRIMINALS	G2557	5	A-GPM		Greek	Virtually all manuscripts						
+Luk23:39	39	Luk23:39.06		ἐβλασφήμει	eblasphēmei	HE WAS DENIGRATING	G0987	6	V-IAI-3S		Greek	Virtually all manuscripts						
+Luk23:39	39	Luk23:39.07		αὐτὸν	auton	HIM	G0846	7	P-ASM		Greek	Virtually all manuscripts						
+Luk23:39	39	Luk23:39.08		λέγων·	legōn	SAYING:	G3004G	8	V-PAP-NSM		Greek	Virtually all manuscripts						
+Luk23:39	39	Luk23:39.09		οὐχὶ	ouchi	SURELY	G3780	9	PRT-N		Greek	Early manuscripts, not common or outlier						
+Luk23:39	39	Luk23:39.10		σὺ	su	YOU YOURSELF	G4771	10	P-2NS		Greek	Virtually all manuscripts						
+Luk23:39	39	Luk23:39.11		εἶ	ei	ARE	G1510	11	V-PAI-2S		Greek	Virtually all manuscripts						
+Luk23:39	39	Luk23:39.12		ὁ	ho	THE	G3588	12	T-NSM		Greek	Virtually all manuscripts						
+Luk23:39	39	Luk23:39.13		χριστός;	christos	CHRIST?	G5547	13	N-NSM-T		Greek	Virtually all manuscripts						
+Luk23:39	39	Luk23:39.14		σῶσον	sōson	DO SAVE	G4982	14	V-AAM-2S		Greek	Virtually all manuscripts						
+Luk23:39	39	Luk23:39.15		σεαυτὸν	seauton	YOURSELF	G4771	15	F-2ASM		Greek	Virtually all manuscripts	yourself		σεαυτοῦ			
+Luk23:39	39	Luk23:39.16		καὶ	kai	AND	G2532	16	CONJ		Greek	Virtually all manuscripts						
+Luk23:39	39	Luk23:39.17		ἡμᾶς.¶	hēmas	US!	G3165	17	P-1AP		Greek	Virtually all manuscripts						
+Luk23:40	40	Luk23:40.01		Ἀποκριθεὶς	Apokritheis	ANSWERING	G0611	1	V-AOP-NSM		Greek	Virtually all manuscripts						
+Luk23:40	40	Luk23:40.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk23:40	40	Luk23:40.03		ὁ	ho	THE	G3588	3	T-NSM		Greek	Virtually all manuscripts						
+Luk23:40	40	Luk23:40.04		ἕτερος	heteros	OTHER	G2087	4	A-NSM		Greek	Virtually all manuscripts						
+Luk23:40	40	Luk23:40.05		ἐπιτιμῶν	epitimōn	REBUKING	G2008	5	V-PAP-NSM		Greek	Early manuscripts, not common or outlier						
+Luk23:40	40	Luk23:40.06		αὐτῷ	autō	HIM	G0846	6	P-DSM		Greek	Virtually all manuscripts						
+Luk23:40	40	Luk23:40.07		ἔφη·	ephē	WAS SPEAKING;	G5346	7	V-IAI-3S		Greek	Early manuscripts, not common or outlier						
+Luk23:40	40	Luk23:40.08		οὐδὲ	oude	NOT EVEN	G3761	8	CONJ-N		Greek	Virtually all manuscripts						
+Luk23:40	40	Luk23:40.09		φοβῇ	phobē	DO FEAR	G5399	9	V-PNI-2S		Greek	Virtually all manuscripts						
+Luk23:40	40	Luk23:40.10		σὺ	su	YOU YOURSELF	G4771	10	P-2NS		Greek	Virtually all manuscripts						
+Luk23:40	40	Luk23:40.11		τὸν	ton	<THE>	G3588	11	T-ASM		Greek	Virtually all manuscripts						
+Luk23:40	40	Luk23:40.12		θεὸν	theon	GOD	G2316	12	N-ASM-T		Greek	Virtually all manuscripts						
+Luk23:40	40	Luk23:40.13		ὅτι	hoti	THAT	G3754H	13	CONJ		Greek	Virtually all manuscripts						
+Luk23:40	40	Luk23:40.14		ἐν	en	UNDER	G1722	14	PREP		Greek	Virtually all manuscripts						
+Luk23:40	40	Luk23:40.15		τῷ	tō	THE	G3588	15	T-DSN		Greek	Virtually all manuscripts						
+Luk23:40	40	Luk23:40.16		αὐτῷ	autō	SAME	G0846	16	P-DSN		Greek	Virtually all manuscripts						
+Luk23:40	40	Luk23:40.17		κρίματι	krimati	JUDGMENT	G2917	17	N-DSN		Greek	Virtually all manuscripts						
+Luk23:40	40	Luk23:40.18		εἶ;	ei	YOU ARE?	G1510	18	V-PAI-2S		Greek	Virtually all manuscripts						
+Luk23:41	41	Luk23:41.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Luk23:41	41	Luk23:41.02		ἡμεῖς	hēmeis	WE OURSELVES	G3165	2	P-1NP		Greek	Virtually all manuscripts						
+Luk23:41	41	Luk23:41.03		μὲν	men	INDEED	G3303	3	PRT		Greek	Virtually all manuscripts						
+Luk23:41	41	Luk23:41.04		δικαίως,	dikaiōs	JUSTLY,	G1346	4	ADV		Greek	Virtually all manuscripts						
+Luk23:41	41	Luk23:41.05		ἄξια	axia	WORTHY	G0514	5	A-APN		Greek	Virtually all manuscripts						
+Luk23:41	41	Luk23:41.06		γὰρ	gar	FOR	G1063	6	CONJ		Greek	Virtually all manuscripts						
+Luk23:41	41	Luk23:41.07		ὧν	hōn	OF WHAT	G3739	7	R-GPN		Greek	Virtually all manuscripts						
+Luk23:41	41	Luk23:41.08		ἐπράξαμεν	epraxamen	WE DID	G4238	8	V-AAI-1P		Greek	Virtually all manuscripts						
+Luk23:41	41	Luk23:41.09		ἀπολαμβάνομεν·	apolambanomen	WE ARE RECEIVING;	G0618	9	V-PAI-1P		Greek	Virtually all manuscripts						
+Luk23:41	41	Luk23:41.10		οὗτος	houtos	[THIS] MAN	G3778	10	D-NSM		Greek	Virtually all manuscripts						
+Luk23:41	41	Luk23:41.11		δὲ	de	HOWEVER	G1161	11	CONJ		Greek	Virtually all manuscripts						
+Luk23:41	41	Luk23:41.12		οὐδὲν	ouden	NO [THING]	G3762	12	A-ASN		Greek	Virtually all manuscripts						
+Luk23:41	41	Luk23:41.13		ἄτοπον	atopon	WRONG	G0824	13	A-ASN		Greek	Virtually all manuscripts						
+Luk23:41	41	Luk23:41.14		ἔπραξεν.	epraxen	DID.	G4238	14	V-AAI-3S		Greek	Virtually all manuscripts						
+Luk23:42	42	Luk23:42.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Luk23:42	42	Luk23:42.02		ἔλεγεν·	elegen	HE WAS SAYING:	G3004G	2	V-IAI-3S		Greek	Virtually all manuscripts						
+Luk23:42	42	Luk23:42.03		τῷ	tō	<THE>	G3588	3	T-DSM		Greek	Common manuscripts, not early or outlier						
+Luk23:42	42	Luk23:42.04		Ἰησοῦ,	Iēsou	JESUS,	G2424G	4	N-VSM-P		Greek	Virtually all manuscripts						
+Luk23:42	42	Luk23:42.05		μνήσθητί	mnēsthēti	DO REMEMBER	G3403	5	V-APM-2S		Greek	Virtually all manuscripts						
+Luk23:42	42	Luk23:42.06		μου	mou	ME	G3165	6	P-1GS		Greek	Virtually all manuscripts						
+Luk23:42	42	Luk23:42.07		κύριε	kurie	LORD	G2962G	7	N-VSM-T		Greek	Common manuscripts, not early or outlier						
+Luk23:42	42	Luk23:42.08		ὅταν	hotan	WHEN	G3752	8	CONJ		Greek	Virtually all manuscripts						
+Luk23:42	42	Luk23:42.09		ἔλθῃς	elthēs	YOU MAY COME	G2064	9	V-2AAS-2S		Greek	Virtually all manuscripts						
+Luk23:42	42	Luk23:42.10		εἰς	eis	INTO	G1519	10	PREP		Greek	Early manuscripts, not common or outlier						
+Luk23:42	42	Luk23:42.11		τὴν	tēn	THE	G3588	11	T-ASF		Greek	Early and common manuscripts, not outlier						
+Luk23:42	42	Luk23:42.12		βασιλείαν	basileian	KINGDOM	G0932	12	N-ASF		Greek	Early and common manuscripts, not outlier						
+Luk23:42	42	Luk23:42.13		σου.	sou	OF YOU!	G4771	13	P-2GS		Greek	Virtually all manuscripts						
+Luk23:43	43	Luk23:43.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Luk23:43	43	Luk23:43.02		εἶπεν	eipen	HE SAID	G2036	2	V-2AAI-3S		Greek	Virtually all manuscripts						
+Luk23:43	43	Luk23:43.03		αὐτῷ	autō	TO HIM	G0846	3	P-DSM		Greek	Virtually all manuscripts						
+Luk23:43	43	Luk23:43.04		ὁ	ho	<THE>	G3588	4	T-NSM		Greek	Common and outlier manuscripts, not early						
+Luk23:43	43	Luk23:43.05		Ἰησοῦς·	Iēsous	JESUS:	G2424G	5	N-NSM-P		Greek	Common and outlier manuscripts, not early						
+Luk23:43	43	Luk23:43.06		ἀμήν	amēn	AMEN	G0281	6	INJ-HEB		Greek	Virtually all manuscripts						
+Luk23:43	43	Luk23:43.07		σοι	soi	TO YOU	G4771	7	P-2DS		Greek	Virtually all manuscripts						
+Luk23:43	43	Luk23:43.08		λέγω·	legō	I SAY:	G3004G	8	V-PAI-1S		Greek	Virtually all manuscripts						
+Luk23:43	43	Luk23:43.09		σήμερον	sēmeron	TODAY	G4594	9	ADV		Greek	Virtually all manuscripts						
+Luk23:43	43	Luk23:43.10		μετ᾽	met᾽	WITH	G3326	10	PREP		Greek	Virtually all manuscripts						
+Luk23:43	43	Luk23:43.11		ἐμοῦ	emou	ME	G1473	11	S-1SGSN		Greek	Virtually all manuscripts						
+Luk23:43	43	Luk23:43.12		ἔσῃ	esē	YOU WILL BE	G1510	12	V-FDI-2S		Greek	Virtually all manuscripts						
+Luk23:43	43	Luk23:43.13		ἐν	en	IN	G1722	13	PREP		Greek	Virtually all manuscripts						
+Luk23:43	43	Luk23:43.14		τῷ	tō	<THE>	G3588	14	T-DSM		Greek	Virtually all manuscripts						
+Luk23:43	43	Luk23:43.15		παραδείσῳ.¶	paradeisō	PARADISE.	G3857	15	N-DSM		Greek	Virtually all manuscripts						
+Luk23:44	44	Luk23:44.01		Καὶ	Kai	AND	G2532	1	CONJ		Greek	Early and outlier manuscripts, not common						
+Luk23:44	44	Luk23:44.02		ἦν	ēn	IT WAS	G1510	2	V-IAI-3S		Greek	Virtually all manuscripts						
+Luk23:44	44	Luk23:44.03		δὲ	de	NOW	G1161	3	CONJ		Greek	Common manuscripts, not early or outlier						
+Luk23:44	44	Luk23:44.04		ἤδη	ēdē	ALREADY	G2235	4	ADV		Greek	Early and outlier manuscripts, not common						
+Luk23:44	44	Luk23:44.05		ὡσεὶ	hōsei	ABOUT	G5616	5	PREP		Greek	Virtually all manuscripts						
+Luk23:44	44	Luk23:44.06		ὥρα	hōra	[THE] HOUR	G5610	6	N-NSF		Greek	Virtually all manuscripts						
+Luk23:44	44	Luk23:44.07		ἕκτη,	hektē	SIXTH,	G1623	7	A-NSF		Greek	Virtually all manuscripts						
+Luk23:44	44	Luk23:44.08		καὶ	kai	AND	G2532	8	CONJ		Greek	Virtually all manuscripts						
+Luk23:44	44	Luk23:44.09		σκότος	skotos	DARKNESS	G4655	9	N-NSN		Greek	Virtually all manuscripts						
+Luk23:44	44	Luk23:44.10		ἐγένετο	egeneto	CAME	G1096	10	V-2ADI-3S		Greek	Virtually all manuscripts						
+Luk23:44	44	Luk23:44.11		ἐφ᾽	eph᾽	OVER	G1909	11	PREP		Greek	Virtually all manuscripts						
+Luk23:44	44	Luk23:44.12		ὅλην	holēn	ALL	G3650	12	A-ASF		Greek	Virtually all manuscripts						
+Luk23:44	44	Luk23:44.13		τὴν	tēn	THE	G3588	13	T-ASF		Greek	Virtually all manuscripts						
+Luk23:44	44	Luk23:44.14		γῆν	gēn	LAND	G1093H	14	N-ASF		Greek	Virtually all manuscripts						
+Luk23:44	44	Luk23:44.15		ἕως	he'ōs	UNTIL	G2193	15	PREP		Greek	Virtually all manuscripts						
+Luk23:44	44	Luk23:44.16		ὥρας	hōras	[THE] HOUR	G5610	16	N-GSF		Greek	Virtually all manuscripts						
+Luk23:44	44	Luk23:44.17		ἐνάτης	enatēs	NINTH	G1766	17	A-GSF		Greek	Virtually all manuscripts						
+Luk23:45	45	Luk23:45.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Common and outlier manuscripts, not early						
+Luk23:45	45	Luk23:45.02		τοῦ	tou	THE	G3588	2	T-GSM		Greek	Early manuscripts, not common or outlier						
+Luk23:45	45	Luk23:45.03		ἡλίου	hēliou	SUN	G2246	3	N-GSM		Greek	Early manuscripts, not common or outlier						
+Luk23:45	45	Luk23:45.04		ἐκλιπόντος.	eklipontos	DARKENED.	G1587	4	V-2AAP-GSM		Greek	Early manuscripts, not common or outlier						
+Luk23:45	45	Luk23:45.05		καὶ	kai	AND	G2532	5	CONJ		Greek	Common and outlier manuscripts, not early						
+Luk23:45	45	Luk23:45.06		ἐσχίσθη	eschisthē	WAS TORN	G4977	6	V-API-3S		Greek	Virtually all manuscripts						
+Luk23:45	45	Luk23:45.07		δὲ	de	THEN	G1161	7	CONJ		Greek	Early and outlier manuscripts, not common						
+Luk23:45	45	Luk23:45.08		τὸ	to	THE	G3588	8	T-NSN		Greek	Virtually all manuscripts						
+Luk23:45	45	Luk23:45.09		καταπέτασμα	katapetasma	VEIL	G2665	9	N-NSN		Greek	Virtually all manuscripts						
+Luk23:45	45	Luk23:45.10		τοῦ	tou	OF THE	G3588	10	T-GSM		Greek	Virtually all manuscripts						
+Luk23:45	45	Luk23:45.11		ναοῦ	naou	TEMPLE	G3485	11	N-GSM		Greek	Virtually all manuscripts						
+Luk23:45	45	Luk23:45.12		μέσον.	meson	IN [THE] MIDDLE.	G3319	12	A-ASN		Greek	Virtually all manuscripts						
+Luk23:46	46	Luk23:46.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Luk23:46	46	Luk23:46.02		φωνήσας	phōnēsas	HAVING CALLED OUT	G5455	2	V-AAP-NSM		Greek	Virtually all manuscripts						
+Luk23:46	46	Luk23:46.03		φωνῇ	phōnē	IN A VOICE	G5456G	3	N-DSF		Greek	Virtually all manuscripts						
+Luk23:46	46	Luk23:46.04		μεγάλῃ	megalē	LOUD	G3173	4	A-DSF		Greek	Virtually all manuscripts						
+Luk23:46	46	Luk23:46.05		ὁ	ho	<THE>	G3588	5	T-NSM		Greek	Virtually all manuscripts						
+Luk23:46	46	Luk23:46.06		Ἰησοῦς	Iēsous	JESUS	G2424G	6	N-NSM-P		Greek	Virtually all manuscripts						
+Luk23:46	46	Luk23:46.07		εἶπεν·	eipen	SAID;	G2036	7	V-2AAI-3S		Greek	Virtually all manuscripts						
+Luk23:46	46	Luk23:46.08		πάτερ,	pater	FATHER,	G3962	8	N-VSM-T		Greek	Virtually all manuscripts						
+Luk23:46	46	Luk23:46.09		εἰς	eis	INTO	G1519	9	PREP		Greek	Virtually all manuscripts						
+Luk23:46	46	Luk23:46.10		χεῖράς	cheiras	[THE] HANDS	G5495	10	N-APF		Greek	Virtually all manuscripts						
+Luk23:46	46	Luk23:46.11		σου	sou	OF YOU	G4771	11	P-2GS		Greek	Virtually all manuscripts						
+Luk23:46	46	Luk23:46.12		παρατίθεμαι	paratithemai	I MYSELF COMMIT	G3908	12	V-PMI-1S		Greek	Early manuscripts, not common or outlier						
+Luk23:46	46	Luk23:46.13		τὸ	to	THE	G3588	13	T-ASN		Greek	Virtually all manuscripts						
+Luk23:46	46	Luk23:46.14		πνεῦμά	pneuma	SPIRIT	G4151G	14	N-ASN		Greek	Virtually all manuscripts						
+Luk23:46	46	Luk23:46.15		μου.	mou	OF MINE.	G3165	15	P-1GS		Greek	Virtually all manuscripts						
+Luk23:46	46	Luk23:46.16		τοῦτο	touto	THIS	G3778	16	D-ASN		Greek	Early manuscripts, not common or outlier						
+Luk23:46	46	Luk23:46.17		δὲ	de	NOW	G1161	17	CONJ		Greek	Early manuscripts, not common or outlier						
+Luk23:46	46	Luk23:46.18		εἰπὼν	eipōn	HAVING SAID	G2036	18	V-2AAP-NSM		Greek	Virtually all manuscripts						
+Luk23:46	46	Luk23:46.19		ἐξέπνευσεν.¶	exepneusen	HE BREATHED HIS LAST.	G1606	19	V-AAI-3S		Greek	Virtually all manuscripts						
+Luk23:47	47	Luk23:47.01		Ἰδὼν	Idōn	HAVING SEEN	G1492H	1	V-2AAP-NSM		Greek	Virtually all manuscripts						
+Luk23:47	47	Luk23:47.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk23:47	47	Luk23:47.03		ὁ	ho	THE	G3588	3	T-NSM		Greek	Virtually all manuscripts						
+Luk23:47	47	Luk23:47.04		ἑκατοντάρχης	hekatontarchēs	CENTURION	G1543	4	N-NSM		Greek	Virtually all manuscripts						
+Luk23:47	47	Luk23:47.05		τὸ	to	THAT	G3588	5	T-ASN		Greek	Virtually all manuscripts						
+Luk23:47	47	Luk23:47.06		γενόμενον	genomenon	HAVING TAKEN PLACE	G1096	6	V-2ADP-ASN		Greek	Virtually all manuscripts						
+Luk23:47	47	Luk23:47.07		ἐδόξαζεν	edoxazen	HE WAS GLORIFYING	G1392	7	V-IAI-3S		Greek	Early manuscripts, not common or outlier						
+Luk23:47	47	Luk23:47.08		τὸν	ton	<THE>	G3588	8	T-ASM		Greek	Virtually all manuscripts						
+Luk23:47	47	Luk23:47.09		θεὸν	theon	GOD	G2316	9	N-ASM-T		Greek	Virtually all manuscripts						
+Luk23:47	47	Luk23:47.10		λέγων·	legōn	SAYING;	G3004G	10	V-PAP-NSM		Greek	Virtually all manuscripts						
+Luk23:47	47	Luk23:47.11		ὄντως	ontōs	CERTAINLY	G3689	11	ADV		Greek	Virtually all manuscripts						
+Luk23:47	47	Luk23:47.12		ὁ	ho	<THE>	G3588	12	T-NSM		Greek	Virtually all manuscripts						
+Luk23:47	47	Luk23:47.13		ἄνθρωπος	anthrōpos	MAN	G0444	13	N-NSM		Greek	Virtually all manuscripts						
+Luk23:47	47	Luk23:47.14		οὗτος	houtos	THIS	G3778	14	D-NSM		Greek	Virtually all manuscripts						
+Luk23:47	47	Luk23:47.15		δίκαιος	dikaios	RIGHTEOUS	G1342	15	A-NSM		Greek	Virtually all manuscripts						
+Luk23:47	47	Luk23:47.16		ἦν.	ēn	WAS.	G1510	16	V-IAI-3S		Greek	Virtually all manuscripts						
+Luk23:48	48	Luk23:48.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Luk23:48	48	Luk23:48.02		πάντες	pantes	ALL	G3956	2	A-NPM		Greek	Virtually all manuscripts						
+Luk23:48	48	Luk23:48.03		οἱ	hoi	THE	G3588	3	T-NPM		Greek	Virtually all manuscripts						
+Luk23:48	48	Luk23:48.04		συμπαραγενόμενοι	sumparagenomenoi	HAVING COME TOGETHER	G4836	4	V-2ADP-NPM		Greek	Virtually all manuscripts						
+Luk23:48	48	Luk23:48.05		ὄχλοι	ochloi	CROWDS	G3793	5	N-NPM		Greek	Virtually all manuscripts						
+Luk23:48	48	Luk23:48.06		ἐπὶ	epi	TO	G1909	6	PREP		Greek	Virtually all manuscripts						
+Luk23:48	48	Luk23:48.07		τὴν	tēn	<THE>	G3588	7	T-ASF		Greek	Virtually all manuscripts						
+Luk23:48	48	Luk23:48.08		θεωρίαν	theōrian	SPECTACLE	G2335	8	N-ASF		Greek	Virtually all manuscripts						
+Luk23:48	48	Luk23:48.09		ταύτην,	tautēn	THIS,	G3778	9	D-ASF		Greek	Virtually all manuscripts						
+Luk23:48	48	Luk23:48.10		θεωρήσαντες	theōrēsantes	HAVING SEEN	G2334	10	V-AAP-NPM		Greek	Early manuscripts, not common or outlier						
+Luk23:48	48	Luk23:48.11		τὰ	ta	THE [THINGS]	G3588	11	T-APN		Greek	Virtually all manuscripts						
+Luk23:48	48	Luk23:48.12		γενόμενα,	genomena	HAVING TAKEN PLACE,	G1096	12	V-2ADP-APN		Greek	Virtually all manuscripts						
+Luk23:48	48	Luk23:48.13		τύπτοντες	tuptontes	BEATING	G5180	13	V-PAP-NPM		Greek	Virtually all manuscripts						
+Luk23:48	48	Luk23:48.14		ἑαυτῶν	he'autōn	THEIR OWN	G1438	14	F-3GPM		Greek	Common manuscripts, not early or outlier						
+Luk23:48	48	Luk23:48.15		τὰ	ta	<THE>	G3588	15	T-APN		Greek	Virtually all manuscripts						
+Luk23:48	48	Luk23:48.16		στήθη	stēthē	BREASTS	G4738	16	N-APN		Greek	Virtually all manuscripts						
+Luk23:48	48	Luk23:48.17		ὑπέστρεφον.¶	hupestrephon	WERE RETURNING [HOME].	G5290	17	V-IAI-3P		Greek	Virtually all manuscripts						
+Luk23:49	49	Luk23:49.01		Εἱστήκεισαν	Heistēkeisan	HAD STOOD	G2476	1	V-LAI-3P		Greek	Virtually all manuscripts						
+Luk23:49	49	Luk23:49.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk23:49	49	Luk23:49.03		πάντες	pantes	ALL	G3956	3	A-NPM		Greek	Virtually all manuscripts						
+Luk23:49	49	Luk23:49.04		οἱ	hoi	THOSE WHO	G3588	4	T-NPM		Greek	Virtually all manuscripts						
+Luk23:49	49	Luk23:49.05		γνωστοὶ	gnōstoi	KNEW	G1110	5	A-NPM		Greek	Virtually all manuscripts						
+Luk23:49	49	Luk23:49.06		αὐτῷ	autō	WITH HIM	G0846	6	P-DSM		Greek	Early manuscripts, not common or outlier						
+Luk23:49	49	Luk23:49.07		ἀπὸ	apo	FROM	G0575	7	PREP		Greek	Early and outlier manuscripts, not common						
+Luk23:49	49	Luk23:49.08		μακρόθεν	makrothen	AFAR OFF	G3113	8	ADV		Greek	Virtually all manuscripts						
+Luk23:49	49	Luk23:49.09		καὶ	kai	ALSO	G2532	9	CONJ		Greek	Virtually all manuscripts						
+Luk23:49	49	Luk23:49.10		γυναῖκες	gunaikes	WOMEN	G1135G	10	N-NPF		Greek	Virtually all manuscripts						
+Luk23:49	49	Luk23:49.11		αἱ	hai	THOSE	G3588	11	T-NPF		Greek	Virtually all manuscripts						
+Luk23:49	49	Luk23:49.12		συνακολουθοῦσαι	sunakolouthousai	HAVING FOLLOWED	G4870	12	V-PAP-NPF		Greek	Early manuscripts, not common or outlier						
+Luk23:49	49	Luk23:49.13		αὐτῷ	autō	HIM	G0846	13	P-DSM		Greek	Virtually all manuscripts						
+Luk23:49	49	Luk23:49.14		ἀπὸ	apo	FROM	G0575	14	PREP		Greek	Virtually all manuscripts						
+Luk23:49	49	Luk23:49.15		τῆς	tēs	<THE>	G3588	15	T-GSF		Greek	Virtually all manuscripts						
+Luk23:49	49	Luk23:49.16		Γαλιλαίας	Galilaias	GALILEE	G1056G	16	N-GSF-L		Greek	Virtually all manuscripts						
+Luk23:49	49	Luk23:49.17		ὁρῶσαι	horōsai	BEHOLDING	G3708	17	V-PAP-NPF		Greek	Virtually all manuscripts						
+Luk23:49	49	Luk23:49.18		ταῦτα.¶	tauta	THESE THINGS.	G3778	18	D-APN		Greek	Virtually all manuscripts						
+Luk23:50	50	Luk23:50.01		Καὶ	Kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Luk23:50	50	Luk23:50.02		ἰδοὺ	idou	BEHOLD	G2400	2	INJ		Greek	Virtually all manuscripts						
+Luk23:50	50	Luk23:50.03		ἀνὴρ	anēr	A MAN	G0435G	3	N-NSM		Greek	Virtually all manuscripts						
+Luk23:50	50	Luk23:50.04		ὀνόματι	onomati	NAMED	G3686	4	N-DSN		Greek	Virtually all manuscripts						
+Luk23:50	50	Luk23:50.05		Ἰωσὴφ	Iōsēph	JOSEPH	G2501I	5	N-NSM-P		Greek	Virtually all manuscripts				\-		
+Luk23:50	50	Luk23:50.06		βουλευτὴς	bouleutēs	A COUNCIL MEMBER	G1010	6	N-NSM		Greek	Virtually all manuscripts						
+Luk23:50	50	Luk23:50.07		ὑπάρχων,	huparchōn	BEING	G5225	7	V-PAP-NSM		Greek	Virtually all manuscripts						
+Luk23:50	50	Luk23:50.08		καὶ	kai	ALSO	G2532	8	CONJ		Greek	Early manuscripts, not common or outlier						
+Luk23:50	50	Luk23:50.09		ἀνὴρ	anēr	A MAN	G0435G	9	N-NSM		Greek	Virtually all manuscripts						
+Luk23:50	50	Luk23:50.10		ἀγαθὸς	agathos	GOOD	G0018	10	A-NSM		Greek	Virtually all manuscripts						
+Luk23:50	50	Luk23:50.11		καὶ	kai	AND	G2532	11	CONJ		Greek	Virtually all manuscripts						
+Luk23:50	50	Luk23:50.12		δίκαιος·	dikaios	RIGHTEOUS;	G1342	12	A-NSM		Greek	Virtually all manuscripts						
+Luk23:51	51	Luk23:51.01		οὗτος	houtos	HE	G3778	1	D-NSM		Greek	Virtually all manuscripts						
+Luk23:51	51	Luk23:51.02		οὐκ	ouk	NOT	G3756	2	PRT-N		Greek	Virtually all manuscripts						
+Luk23:51	51	Luk23:51.03		ἦν	ēn	WAS	G1510	3	V-IAI-3S		Greek	Virtually all manuscripts						
+Luk23:51	51	Luk23:51.04		συγκατατεθειμένος	sugkatatetheimenos	HAVING CONSENTED	G4784	4	V-RNP-NSM		Greek	Virtually all manuscripts						
+Luk23:51	51	Luk23:51.05		τῇ	tē	TO THE	G3588	5	T-DSF		Greek	Virtually all manuscripts						
+Luk23:51	51	Luk23:51.06		βουλῇ	boulē	COUNSEL	G1012	6	N-DSF		Greek	Virtually all manuscripts						
+Luk23:51	51	Luk23:51.07		καὶ	kai	AND	G2532	7	CONJ		Greek	Virtually all manuscripts						
+Luk23:51	51	Luk23:51.08		τῇ	tē	TO THE	G3588	8	T-DSF		Greek	Virtually all manuscripts						
+Luk23:51	51	Luk23:51.09		πράξει	praxei	DEED	G4234	9	N-DSF		Greek	Virtually all manuscripts						
+Luk23:51	51	Luk23:51.10		αὐτῶν·	autōn	OF THEM;	G0846	10	P-GPM		Greek	Virtually all manuscripts						
+Luk23:51	51	Luk23:51.11		ἀπὸ	apo	FROM	G0575	11	PREP		Greek	Virtually all manuscripts						
+Luk23:51	51	Luk23:51.12		Ἁριμαθαίας	Harimathaias	ARIMATHEA	G0707	12	N-GSF-L		Greek	Virtually all manuscripts						
+Luk23:51	51	Luk23:51.13		πόλεως	poleōs	A CITY	G4172	13	N-GSF		Greek	Virtually all manuscripts						
+Luk23:51	51	Luk23:51.14		τῶν	tōn	OF THE	G3588	14	T-GPM		Greek	Virtually all manuscripts						
+Luk23:51	51	Luk23:51.15		Ἰουδαίων,	Ioudaiōn	JEWS,	G2453	15	N-GPM-PG		Greek	Virtually all manuscripts				Judea@Ezr.9.9		
+Luk23:51	51	Luk23:51.16		ὃς	hos	WHO	G3739	16	R-NSM		Greek	Virtually all manuscripts						
+Luk23:51	51	Luk23:51.17		καὶ	kai	AND	G2532	17	CONJ		Greek	Common manuscripts, not early or outlier						
+Luk23:51	51	Luk23:51.18		προσεδέχετο	prosedecheto	HE WAS WAITING FOR	G4327	18	V-INI-3S		Greek	Virtually all manuscripts						
+Luk23:51	51	Luk23:51.19		καὶ	kai	AND	G2532	19	CONJ		Greek	Common manuscripts, not early or outlier						
+Luk23:51	51	Luk23:51.20		αὐτὸς	autos	HIMSELF	G0846	20	P-NSM		Greek	Common manuscripts, not early or outlier						
+Luk23:51	51	Luk23:51.21		τὴν	tēn	THE	G3588	21	T-ASF		Greek	Virtually all manuscripts						
+Luk23:51	51	Luk23:51.22		βασιλείαν	basileian	KINGDOM	G0932	22	N-ASF		Greek	Virtually all manuscripts						
+Luk23:51	51	Luk23:51.23		τοῦ	tou	<THE>	G3588	23	T-GSM		Greek	Virtually all manuscripts						
+Luk23:51	51	Luk23:51.24		θεοῦ,	theou	OF GOD,	G2316	24	N-GSM-T		Greek	Virtually all manuscripts						
+Luk23:52	52	Luk23:52.01		οὗτος	houtos	HE	G3778	1	D-NSM		Greek	Virtually all manuscripts						
+Luk23:52	52	Luk23:52.02		προσελθὼν	proselthōn	HAVING GONE	G4334	2	V-2AAP-NSM		Greek	Virtually all manuscripts						
+Luk23:52	52	Luk23:52.03		τῷ	tō	<THE>	G3588	3	T-DSM		Greek	Virtually all manuscripts						
+Luk23:52	52	Luk23:52.04		Πιλάτῳ	Pilatō	TO PILATE	G4091	4	N-DSM-P		Greek	Virtually all manuscripts						
+Luk23:52	52	Luk23:52.05		ᾐτήσατο	ētēsato	ASKED [FOR]	G0154	5	V-AMI-3S		Greek	Virtually all manuscripts						
+Luk23:52	52	Luk23:52.06		τὸ	to	THE	G3588	6	T-ASN		Greek	Virtually all manuscripts						
+Luk23:52	52	Luk23:52.07		σῶμα	sōma	BODY	G4983	7	N-ASN		Greek	Virtually all manuscripts						
+Luk23:52	52	Luk23:52.08		τοῦ	tou	<THE>	G3588	8	T-GSM		Greek	Virtually all manuscripts						
+Luk23:52	52	Luk23:52.09		Ἰησοῦ.	Iēsou	OF JESUS.	G2424G	9	N-GSM-P		Greek	Virtually all manuscripts						
+Luk23:53	53	Luk23:53.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Luk23:53	53	Luk23:53.02		καθελὼν	kathelōn	HAVING TAKEN DOWN	G2507	2	V-2AAP-NSM		Greek	Virtually all manuscripts						
+Luk23:53	53	Luk23:53.03		αὐτὸ	auto	IT	G0846	3	P-ASN		Greek	Common manuscripts, not early or outlier						
+Luk23:53	53	Luk23:53.04		ἐνετύλιξεν	enetulixen	HE WRAPPED	G1794	4	V-AAI-3S		Greek	Virtually all manuscripts						
+Luk23:53	53	Luk23:53.05		αὐτὸ	auto	IT	G0846	5	P-ASN		Greek	Virtually all manuscripts						
+Luk23:53	53	Luk23:53.06		σινδόνι	sindoni	IN A LINEN CLOTH	G4616	6	N-DSF		Greek	Virtually all manuscripts						
+Luk23:53	53	Luk23:53.07		καὶ	kai	AND	G2532	7	CONJ		Greek	Virtually all manuscripts						
+Luk23:53	53	Luk23:53.08		ἔθηκεν	ethēken	PLACED	G5087	8	V-AAI-3S		Greek	Virtually all manuscripts						
+Luk23:53	53	Luk23:53.09		αὐτὸν	auton	IT	G0846	9	P-ASM		Greek	Early manuscripts, not common or outlier						
+Luk23:53	53	Luk23:53.10		ἐν	en	IN	G1722	10	PREP		Greek	Virtually all manuscripts						
+Luk23:53	53	Luk23:53.11		μνήματι	mnēmati	A TOMB	G3418	11	N-DSN		Greek	Virtually all manuscripts						
+Luk23:53	53	Luk23:53.12		λαξευτῷ	laxeutō	CUT IN A ROCK	G2991	12	A-DSN		Greek	Virtually all manuscripts						
+Luk23:53	53	Luk23:53.13		οὗ	hou	IN WHICH	G3757	13	ADV		Greek	Virtually all manuscripts						
+Luk23:53	53	Luk23:53.14		οὐκ	ouk	NO	G3756	14	PRT-N		Greek	Virtually all manuscripts						
+Luk23:53	53	Luk23:53.15		ἦν	ēn	WERE	G1510	15	V-IAI-3S		Greek	Virtually all manuscripts						
+Luk23:53	53	Luk23:53.16		οὐδεὶς	oudeis	NO [ONE]	G3762	16	A-NSM		Greek	Virtually all manuscripts						
+Luk23:53	53	Luk23:53.17		οὔπω	oupō	NOT YET	G3768	17	ADV-N		Greek	Early manuscripts, not common or outlier						
+Luk23:53	53	Luk23:53.18		κείμενος.¶	keimenos	LAID.	G2749	18	V-PNP-NSM		Greek	Virtually all manuscripts						
+Luk23:54	54	Luk23:54.01		Καὶ	Kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Luk23:54	54	Luk23:54.02		ἡμέρα	hēmera	[THE] DAY	G2250	2	N-NSF		Greek	Virtually all manuscripts						
+Luk23:54	54	Luk23:54.03		ἦν	ēn	IT WAS	G1510	3	V-IAI-3S		Greek	Virtually all manuscripts						
+Luk23:54	54	Luk23:54.04		παρασκευῆς,	paraskeuēs	OF PREPARATION,	G3904	4	N-GSF		Greek	Early and common manuscripts, not outlier						
+Luk23:54	54	Luk23:54.05		καὶ	kai	AND	G2532	5	CONJ		Greek	Virtually all manuscripts						
+Luk23:54	54	Luk23:54.06		σάββατον	sabbaton	SABBATH	G4521	6	N-NSN		Greek	Virtually all manuscripts						
+Luk23:54	54	Luk23:54.07		ἐπέφωσκεν.	epephōsken	WAS JUST BEGINNING.	G2020	7	V-IAI-3S		Greek	Virtually all manuscripts						
+Luk23:55	55	Luk23:55.01		κατακολουθήσασαι	katakolouthēsasai	HAVING FOLLOWED	G2628	1	V-AAP-NPF		Greek	Virtually all manuscripts						
+Luk23:55	55	Luk23:55.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Luk23:55	55	Luk23:55.03		καὶ	kai	AND	G2532	3	CONJ		Greek	Common manuscripts, not early or outlier						
+Luk23:55	55	Luk23:55.04		αἱ	hai	THE	G3588	4	T-NPF		Greek	Early and outlier manuscripts, not common						
+Luk23:55	55	Luk23:55.05		γυναῖκες	gunaikes	WOMEN	G1135G	5	N-NPF		Greek	Virtually all manuscripts						
+Luk23:55	55	Luk23:55.06		αἵτινες	aitines	WHO	G3748	6	R-NPF		Greek	Virtually all manuscripts						
+Luk23:55	55	Luk23:55.07		ἦσαν	ēsan	WERE	G1510	7	V-IAI-3P		Greek	Virtually all manuscripts						
+Luk23:55	55	Luk23:55.08		συνεληλυθυῖαι	sunelēluthuiai	HAVING COME	G4905	8	V-2RAP-NPF		Greek	Virtually all manuscripts						
+Luk23:55	55	Luk23:55.09		ἐκ	ek	FROM	G1537	9	PREP		Greek	Virtually all manuscripts						
+Luk23:55	55	Luk23:55.10		τῆς	tēs	<THE>	G3588	10	T-GSF		Greek	Virtually all manuscripts						
+Luk23:55	55	Luk23:55.11		Γαλιλαίας	Galilaias	GALILEE	G1056G	11	N-GSF-L		Greek	Virtually all manuscripts						
+Luk23:55	55	Luk23:55.12		αὐτῷ,	autō	WITH HIM	G0846	12	P-DSM		Greek	Virtually all manuscripts						
+Luk23:55	55	Luk23:55.13		ἐθεάσαντο	etheasanto	SAW	G2300	13	V-ADI-3P		Greek	Virtually all manuscripts						
+Luk23:55	55	Luk23:55.14		τὸ	to	THE	G3588	14	T-ASN		Greek	Virtually all manuscripts						
+Luk23:55	55	Luk23:55.15		μνημεῖον	mnēmeion	TOMB	G3419	15	N-ASN		Greek	Virtually all manuscripts						
+Luk23:55	55	Luk23:55.16		καὶ	kai	AND	G2532	16	CONJ		Greek	Virtually all manuscripts						
+Luk23:55	55	Luk23:55.17		ὡς	hōs	HOW	G5613	17	PRT		Greek	Virtually all manuscripts						
+Luk23:55	55	Luk23:55.18		ἐτέθη	etethē	WAS LAID	G5087	18	V-API-3S		Greek	Virtually all manuscripts						
+Luk23:55	55	Luk23:55.19		τὸ	to	THE	G3588	19	T-NSN		Greek	Virtually all manuscripts						
+Luk23:55	55	Luk23:55.20		σῶμα	sōma	BODY	G4983	20	N-NSN		Greek	Virtually all manuscripts						
+Luk23:55	55	Luk23:55.21		αὐτοῦ.	autou	OF HIM.	G0846	21	P-GSM		Greek	Virtually all manuscripts						
+Luk23:56	56	Luk23:56.01		ὑποστρέψασαι	hupostrepsasai	HAVING RETURNED	G5290	1	V-AAP-NPF			Virtually all manuscripts						
+Luk23:56	56	Luk23:56.02		δὲ	de	THEN	G1161	2	CONJ			Virtually all manuscripts						
+Luk23:56	56	Luk23:56.03		ἡτοίμασαν	hētoimasan	THEY PREPARED	G2090	3	V-AAI-3P			Virtually all manuscripts						
+Luk23:56	56	Luk23:56.04		ἀρώματα	arōmata	SPICES	G0759	4	N-APN			Virtually all manuscripts						
+Luk23:56	56	Luk23:56.05		καὶ	kai	AND	G2532	5	CONJ			Virtually all manuscripts						
+Luk23:56	56	Luk23:56.06		μύρα	mura	ANOINTING OILS	G3464	6	N-APN			Virtually all manuscripts						
+Luk23:56	56	Luk23:56.07		καὶ	kai	AND	G2532	7	CONJ			Virtually all manuscripts						
+Luk23:56	56	Luk23:56.08		τὸ	to	ON THE	G3588	8	T-ASN			Virtually all manuscripts						
+Luk23:56	56	Luk23:56.09		μὲν	men	INDEED	G3303	9	PRT			Virtually all manuscripts						
+Luk23:56	56	Luk23:56.10		σάββατον	sabbaton	SABBATH	G4521	10	N-ASN			Virtually all manuscripts						
+Luk23:56	56	Luk23:56.11		ἡσύχασαν	hēsuchasan	THEY RESTED	G2270	11	V-AAI-3P			Virtually all manuscripts						
+Luk23:56	56	Luk23:56.12		κατὰ	kata	ACCORDING TO	G2596	12	PREP			Virtually all manuscripts						
+Luk23:56	56	Luk23:56.13		τὴν	tēn	THE	G3588	13	T-ASF			Virtually all manuscripts						
+Luk23:56	56	Luk23:56.14		ἐντολήν.¶	entolēn	COMMANDMENT.	G1785	14	N-ASF			Virtually all manuscripts						

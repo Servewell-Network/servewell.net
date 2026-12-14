@@ -1,0 +1,905 @@
+verse	id	kind	text	strongs	morpheme	resolved	candidates
+2Sa23:1	2Sa23:1.t1	Heading	David’s Last Song				
+2Sa23:1	2Sa23:1.t2	Paragraph Start					
+2Sa23:1	2Sa23:1.t3	word	These	H428	2Sa23:1.2		
+2Sa23:1	2Sa23:1.t4	word	are	H314	2Sa23:1.6		
+2Sa23:1	2Sa23:1.t5	word	the	H314	2Sa23:1.5		
+2Sa23:1	2Sa23:1.t6	word	last	H314	2Sa23:1.6		
+2Sa23:1	2Sa23:1.t7	word	words	H1697	2Sa23:1.3		
+2Sa23:1	2Sa23:1.t8	word	of	H1732	2Sa23:1.4		
+2Sa23:1	2Sa23:1.t9	word	David:	H1732	2Sa23:1.4		
+2Sa23:1	2Sa23:1.t10	Paragraph Start					
+2Sa23:1	2Sa23:1.t11	word	“The	H5002			2Sa23:1.5+2Sa23:1.14
+2Sa23:1	2Sa23:1.t12	word	oracle	H5002	2Sa23:1.7		
+2Sa23:1	2Sa23:1.t13	word	of	H1732	2Sa23:1.8		
+2Sa23:1	2Sa23:1.t14	word	David	H1732	2Sa23:1.8		
+2Sa23:1	2Sa23:1.t15	word	son	H1121	2Sa23:1.9		
+2Sa23:1	2Sa23:1.t16	word	of	H3448	2Sa23:1.11		
+2Sa23:1	2Sa23:1.t17	word	Jesse,	H3448	2Sa23:1.11		
+2Sa23:1	2Sa23:1.t18	Paragraph Start					
+2Sa23:1	2Sa23:1.t19	word	the	H5002			2Sa23:1.5+2Sa23:1.14
+2Sa23:1	2Sa23:1.t20	word	oracle	H5002	2Sa23:1.13		
+2Sa23:1	2Sa23:1.t21	word	of	H1397	2Sa23:1.15		
+2Sa23:1	2Sa23:1.t22	word	the	H1397	2Sa23:1.14		
+2Sa23:1	2Sa23:1.t23	word	man	H1397	2Sa23:1.15		
+2Sa23:1	2Sa23:1.t24	word	raised	H6965	2Sa23:1.16		
+2Sa23:1	2Sa23:1.t25	word	on	H5920	2Sa23:1.17		
+2Sa23:1	2Sa23:1.t26	word	high,	H5920	2Sa23:1.17		
+2Sa23:1	2Sa23:1.t27	Paragraph Start					
+2Sa23:1	2Sa23:1.t28	word	the	H4899			2Sa23:1.5+2Sa23:1.14
+2Sa23:1	2Sa23:1.t29	word	one	H4899	2Sa23:1.18		
+2Sa23:1	2Sa23:1.t30	word	anointed	H4899	2Sa23:1.18		
+2Sa23:1	2Sa23:1.t31	word	by	H430	2Sa23:1.19		
+2Sa23:1	2Sa23:1.t32	word	the	H430			2Sa23:1.5+2Sa23:1.14
+2Sa23:1	2Sa23:1.t33	word	God	H430	2Sa23:1.19		
+2Sa23:1	2Sa23:1.t34	word	of	H3290	2Sa23:1.20		
+2Sa23:1	2Sa23:1.t35	word	Jacob,	H3290	2Sa23:1.20		
+2Sa23:1	2Sa23:1.t36	Paragraph Start					
+2Sa23:1	2Sa23:1.t37	word	and	H5273	2Sa23:1.21		
+2Sa23:1	2Sa23:1.t38	word	the	H5273			2Sa23:1.5+2Sa23:1.14
+2Sa23:1	2Sa23:1.t39	word	sweet	H5273	2Sa23:1.22		
+2Sa23:1	2Sa23:1.t40	word	psalmist	H2158	2Sa23:1.23		
+2Sa23:1	2Sa23:1.t41	word	of	H3478	2Sa23:1.24		
+2Sa23:1	2Sa23:1.t42	word	Israel:	H3478	2Sa23:1.24		
+2Sa23:1	2Sa23:1.t43	Footnotes	Or <i>the hero of the songs of Israel</i> or <i>the favorite of the Strong One of Israel</i>				
+2Sa23:2	2Sa23:2.t1	Paragraph Start					
+2Sa23:2	2Sa23:2.t2	word	The	H7307	None		
+2Sa23:2	2Sa23:2.t3	word	Spirit	H7307	2Sa23:2.1		
+2Sa23:2	2Sa23:2.t4	word	of	H3068	2Sa23:2.2		
+2Sa23:2	2Sa23:2.t5	word	the	H3068	None		
+2Sa23:2	2Sa23:2.t6	word	LORD	H3068	2Sa23:2.2		
+2Sa23:2	2Sa23:2.t7	word	spoke	H1696	2Sa23:2.3		
+2Sa23:2	2Sa23:2.t8	word	through	H1696	2Sa23:2.3		
+2Sa23:2	2Sa23:2.t9	word	me;		2Sa23:2.6		
+2Sa23:2	2Sa23:2.t10	Paragraph Start					
+2Sa23:2	2Sa23:2.t11	word	His	H4405	2Sa23:2.9		
+2Sa23:2	2Sa23:2.t12	word	word	H4405	2Sa23:2.8		
+2Sa23:2	2Sa23:2.t13	word	was	H5921	2Sa23:2.10		
+2Sa23:2	2Sa23:2.t14	word	on	H5921	2Sa23:2.10		
+2Sa23:2	2Sa23:2.t15	word	my	H3956	2Sa23:2.13		
+2Sa23:2	2Sa23:2.t16	word	tongue.	H3956	2Sa23:2.12		
+2Sa23:3	2Sa23:3.t1	Paragraph Start					
+2Sa23:3	2Sa23:3.t2	word	The	H430	None		
+2Sa23:3	2Sa23:3.t3	word	God	H430	2Sa23:3.15		
+2Sa23:3	2Sa23:3.t4	word	of	H3478	2Sa23:3.2		
+2Sa23:3	2Sa23:3.t5	word	Israel	H3478	2Sa23:3.3		
+2Sa23:3	2Sa23:3.t6	word	spoke;	H559	2Sa23:3.1		
+2Sa23:3	2Sa23:3.t7	Paragraph Start					
+2Sa23:3	2Sa23:3.t8	word	the	H6697	None		
+2Sa23:3	2Sa23:3.t9	word	Rock	H6697	2Sa23:3.7		
+2Sa23:3	2Sa23:3.t10	word	of	H3478	2Sa23:3.7		
+2Sa23:3	2Sa23:3.t11	word	Israel	H3478	2Sa23:3.3		
+2Sa23:3	2Sa23:3.t12	word	said	H1696	2Sa23:3.1		
+2Sa23:3	2Sa23:3.t13	word	to		2Sa23:3.3		
+2Sa23:3	2Sa23:3.t14	word	me,		2Sa23:3.3		
+2Sa23:3	2Sa23:3.t15	Paragraph Start					
+2Sa23:3	2Sa23:3.t16	word	‘He	H4910	2Sa23:3.6		
+2Sa23:3	2Sa23:3.t17	word	who	H4910	2Sa23:3.9		
+2Sa23:3	2Sa23:3.t18	word	rules	H4910	2Sa23:3.9		
+2Sa23:3	2Sa23:3.t19	word	the	H120	None		
+2Sa23:3	2Sa23:3.t20	word	people	H120	2Sa23:3.11		
+2Sa23:3	2Sa23:3.t21	word	with	H6662	2Sa23:3.10		
+2Sa23:3	2Sa23:3.t22	word	justice,	H6662	2Sa23:3.12		
+2Sa23:3	2Sa23:3.t23	Paragraph Start					
+2Sa23:3	2Sa23:3.t24	word	who	H4910	2Sa23:3.13		
+2Sa23:3	2Sa23:3.t25	word	rules	H4910	2Sa23:3.13		
+2Sa23:3	2Sa23:3.t26	word	in	H3374	2Sa23:3.14		
+2Sa23:3	2Sa23:3.t27	word	the	H3374	None		
+2Sa23:3	2Sa23:3.t28	word	fear	H3374	2Sa23:3.14		
+2Sa23:3	2Sa23:3.t29	word	of	H430	2Sa23:3.14		
+2Sa23:3	2Sa23:3.t30	word	God,	H430	2Sa23:3.15		
+2Sa23:4	2Sa23:4.t1	Paragraph Start					
+2Sa23:4	2Sa23:4.t2	word	is	H216	2Sa23:4.3		
+2Sa23:4	2Sa23:4.t3	word	like	H216	2Sa23:4.2		
+2Sa23:4	2Sa23:4.t4	word	the	H216	None		
+2Sa23:4	2Sa23:4.t5	word	light	H216	2Sa23:4.3		
+2Sa23:4	2Sa23:4.t6	word	of	H1242	2Sa23:4.4		
+2Sa23:4	2Sa23:4.t7	word	the	H1242	None		
+2Sa23:4	2Sa23:4.t8	word	morning	H1242	2Sa23:4.4		
+2Sa23:4	2Sa23:4.t9	Paragraph Start					
+2Sa23:4	2Sa23:4.t10	word	at	H8121	2Sa23:4.7		
+2Sa23:4	2Sa23:4.t11	word	sunrise	H8121	2Sa23:4.7		
+2Sa23:4	2Sa23:4.t12	word	of	H3808	2Sa23:4.9		
+2Sa23:4	2Sa23:4.t13	word	a	H3808	None		
+2Sa23:4	2Sa23:4.t14	word	cloudless	H3808	2Sa23:4.9		
+2Sa23:4	2Sa23:4.t15	word	dawn,	H1242	2Sa23:4.8		
+2Sa23:4	2Sa23:4.t16	Paragraph Start					
+2Sa23:4	2Sa23:4.t17	word	the	H5051	None		
+2Sa23:4	2Sa23:4.t18	word	glistening	H5051	2Sa23:4.12		
+2Sa23:4	2Sa23:4.t19	word	after	H4306	2Sa23:4.13		
+2Sa23:4	2Sa23:4.t20	word	the	H4306	None		
+2Sa23:4	2Sa23:4.t21	word	rain	H4306	2Sa23:4.14		
+2Sa23:4	2Sa23:4.t22	Paragraph Start					
+2Sa23:4	2Sa23:4.t23	word	on	H1877	2Sa23:4.15		
+2Sa23:4	2Sa23:4.t24	word	the	H1877	None		
+2Sa23:4	2Sa23:4.t25	word	sprouting	H1877	2Sa23:4.15		
+2Sa23:4	2Sa23:4.t26	word	grass	H1877	2Sa23:4.15		
+2Sa23:4	2Sa23:4.t27	word	of	H776	2Sa23:4.16		
+2Sa23:4	2Sa23:4.t28	word	the	H776	None		
+2Sa23:4	2Sa23:4.t29	word	earth.’	H776	2Sa23:4.17		
+2Sa23:5	2Sa23:5.t1	word	Is	H3808	2Sa23:5.6		
+2Sa23:5	2Sa23:5.t2	word	not	H3808	2Sa23:5.34		
+2Sa23:5	2Sa23:5.t3	word	my	H1004	2Sa23:5.7		
+2Sa23:5	2Sa23:5.t4	word	house	H1004	2Sa23:5.6		
+2Sa23:5	2Sa23:5.t5	word	right	H3651	2Sa23:5.5		
+2Sa23:5	2Sa23:5.t6	word	with	H5973	2Sa23:5.8		
+2Sa23:5	2Sa23:5.t7	word	God?	H410	2Sa23:5.10		
+2Sa23:5	2Sa23:5.t8	Paragraph Start					
+2Sa23:5	2Sa23:5.t9	word	For	H3588	2Sa23:5.11		
+2Sa23:5	2Sa23:5.t10	word	He	H7760	2Sa23:5.14		
+2Sa23:5	2Sa23:5.t11	word	has	H7760	2Sa23:5.14		
+2Sa23:5	2Sa23:5.t12	word	established	H7760	2Sa23:5.14		
+2Sa23:5	2Sa23:5.t13	word	with		2Sa23:5.14		
+2Sa23:5	2Sa23:5.t14	word	me		2Sa23:5.14		
+2Sa23:5	2Sa23:5.t15	Paragraph Start					
+2Sa23:5	2Sa23:5.t16	word	an	H5769	None		
+2Sa23:5	2Sa23:5.t17	word	everlasting	H5769	2Sa23:5.13		
+2Sa23:5	2Sa23:5.t18	word	covenant,	H1285	2Sa23:5.12		
+2Sa23:5	2Sa23:5.t19	Paragraph Start					
+2Sa23:5	2Sa23:5.t20	word	ordered	H6186	2Sa23:5.17		
+2Sa23:5	2Sa23:5.t21	word	and	H8104	2Sa23:5.20		
+2Sa23:5	2Sa23:5.t22	word	secured	H8104	2Sa23:5.21		
+2Sa23:5	2Sa23:5.t23	word	in	H3605	2Sa23:5.18		
+2Sa23:5	2Sa23:5.t24	word	every	H3605	2Sa23:5.29		
+2Sa23:5	2Sa23:5.t25	word	part.	H3605	2Sa23:5.29		
+2Sa23:5	2Sa23:5.t26	Paragraph Start					
+2Sa23:5	2Sa23:5.t27	word	Will	H3808	2Sa23:5.35		
+2Sa23:5	2Sa23:5.t28	word	He	H3808	2Sa23:5.35		
+2Sa23:5	2Sa23:5.t29	word	not	H3808	2Sa23:5.34		
+2Sa23:5	2Sa23:5.t30	word	bring	H6779	2Sa23:5.35		
+2Sa23:5	2Sa23:5.t31	word	about	H6779	2Sa23:5.35		
+2Sa23:5	2Sa23:5.t32	word	my	H3605	2Sa23:5.27		
+2Sa23:5	2Sa23:5.t33	word	full	H3605	2Sa23:5.19		
+2Sa23:5	2Sa23:5.t34	word	salvation	H3468	2Sa23:5.26		
+2Sa23:5	2Sa23:5.t35	Paragraph Start					
+2Sa23:5	2Sa23:5.t36	word	and	H3605	2Sa23:5.28		
+2Sa23:5	2Sa23:5.t37	word	my	H3605	2Sa23:5.27		
+2Sa23:5	2Sa23:5.t38	word	every	H3605	2Sa23:5.29		
+2Sa23:5	2Sa23:5.t39	word	desire?	H2656	2Sa23:5.31		
+2Sa23:6	2Sa23:6.t1	Paragraph Start					
+2Sa23:6	2Sa23:6.t2	word	But	H1100	2Sa23:6.1		
+2Sa23:6	2Sa23:6.t3	word	the	H1100	None		
+2Sa23:6	2Sa23:6.t4	word	worthless	H1100	2Sa23:6.2		
+2Sa23:6	2Sa23:6.t5	word	are	H3605	2Sa23:6.6		
+2Sa23:6	2Sa23:6.t6	word	all	H3605	2Sa23:6.6		
+2Sa23:6	2Sa23:6.t7	word	like	H6975	2Sa23:6.3		
+2Sa23:6	2Sa23:6.t8	word	thorns	H6975	2Sa23:6.4		
+2Sa23:6	2Sa23:6.t9	word	raked	H5074	2Sa23:6.5		
+2Sa23:6	2Sa23:6.t10	word	aside,	H5074	2Sa23:6.5		
+2Sa23:6	2Sa23:6.t11	Paragraph Start					
+2Sa23:6	2Sa23:6.t12	word	for	H3588	2Sa23:6.8		
+2Sa23:6	2Sa23:6.t13	word	they	H3808	2Sa23:6.10		
+2Sa23:6	2Sa23:6.t14	word	can	H3808	2Sa23:6.10		
+2Sa23:6	2Sa23:6.t15	word	never	H3808	2Sa23:6.10		
+2Sa23:6	2Sa23:6.t16	word	be	H3947	2Sa23:6.13		
+2Sa23:6	2Sa23:6.t17	word	gathered	H3947	2Sa23:6.13		
+2Sa23:6	2Sa23:6.t18	word	by	H3027	2Sa23:6.11		
+2Sa23:6	2Sa23:6.t19	word	hand.	H3027	2Sa23:6.12		
+2Sa23:7	2Sa23:7.t1	Paragraph Start					
+2Sa23:7	2Sa23:7.t2	word	The	H376	None		
+2Sa23:7	2Sa23:7.t3	word	man	H376	2Sa23:7.2		
+2Sa23:7	2Sa23:7.t4	word	[who]	H5060	None		
+2Sa23:7	2Sa23:7.t5	word	touches	H5060	2Sa23:7.3		
+2Sa23:7	2Sa23:7.t6	word	them		2Sa23:7.5		
+2Sa23:7	2Sa23:7.t7	word	must	H4390	2Sa23:7.6		
+2Sa23:7	2Sa23:7.t8	word	be	H4390	2Sa23:7.6		
+2Sa23:7	2Sa23:7.t9	word	armed	H4390	2Sa23:7.6		
+2Sa23:7	2Sa23:7.t10	word	with	H1270	2Sa23:7.7		
+2Sa23:7	2Sa23:7.t11	word	iron	H1270	2Sa23:7.7		
+2Sa23:7	2Sa23:7.t12	Paragraph Start					
+2Sa23:7	2Sa23:7.t13	word	or	H6086	2Sa23:7.8		
+2Sa23:7	2Sa23:7.t14	word	with	H6086	2Sa23:7.9		
+2Sa23:7	2Sa23:7.t15	word	the	H6086	None		
+2Sa23:7	2Sa23:7.t16	word	shaft	H6086	2Sa23:7.9		
+2Sa23:7	2Sa23:7.t17	word	of	H2595	2Sa23:7.10		
+2Sa23:7	2Sa23:7.t18	word	a	H2595	None		
+2Sa23:7	2Sa23:7.t19	word	spear.	H2595	2Sa23:7.10		
+2Sa23:7	2Sa23:7.t20	Paragraph Start					
+2Sa23:7	2Sa23:7.t21	word	The	H784	None		
+2Sa23:7	2Sa23:7.t22	word	fire	H784	2Sa23:7.13		
+2Sa23:7	2Sa23:7.t23	word	burns	H8313	2Sa23:7.14		
+2Sa23:7	2Sa23:7.t24	word	them	H8313	2Sa23:7.14		
+2Sa23:7	2Sa23:7.t25	word	to	H8313	2Sa23:7.14		
+2Sa23:7	2Sa23:7.t26	word	ashes	H8313	2Sa23:7.14		
+2Sa23:7	2Sa23:7.t27	Paragraph Start					
+2Sa23:7	2Sa23:7.t28	word	in	H7675	2Sa23:7.16		
+2Sa23:7	2Sa23:7.t29	word	[the]	H7675	None		
+2Sa23:7	2Sa23:7.t30	word	place	H7675	2Sa23:7.17		
+2Sa23:7	2Sa23:7.t31	word	[where	H7675	None		
+2Sa23:7	2Sa23:7.t32	word	they	H7675	2Sa23:7.17		
+2Sa23:7	2Sa23:7.t33	word	lie].”	H7675	None		
+2Sa23:8	2Sa23:8.t1	Heading	David’s Mighty Men				
+2Sa23:8	2Sa23:8.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../1_chronicles/11.htm#10|>1 Chronicles 11:10–47</a>)</span>				
+2Sa23:8	2Sa23:8.t3	Paragraph Start					
+2Sa23:8	2Sa23:8.t4	word	These	H428	2Sa23:8.1		
+2Sa23:8	2Sa23:8.t5	word	are	H8034	2Sa23:8.2		
+2Sa23:8	2Sa23:8.t6	word	the	H8034			2Sa23:8.3+2Sa23:8.13+2Sa23:8.17
+2Sa23:8	2Sa23:8.t7	word	names	H8034	2Sa23:8.2		
+2Sa23:8	2Sa23:8.t8	word	of	H1732	2Sa23:8.6		
+2Sa23:8	2Sa23:8.t9	word	David’s	H1732	2Sa23:8.7		
+2Sa23:8	2Sa23:8.t10	word	mighty	H1368	2Sa23:8.4		
+2Sa23:8	2Sa23:8.t11	word	men:	H1368	2Sa23:8.4		
+2Sa23:8	2Sa23:8.t12	Paragraph Start					
+2Sa23:8	2Sa23:8.t13	word	Josheb-basshebeth	H3429	2Sa23:8.8		
+2Sa23:8	2Sa23:8.t14	word	the	H8461			2Sa23:8.3+2Sa23:8.13+2Sa23:8.17
+2Sa23:8	2Sa23:8.t15	word	Tahchemonite	H8461	2Sa23:8.10		
+2Sa23:8	2Sa23:8.t16	Footnotes	<i>Tahchemonite</i> is probably a variant of <i>Hachmonite</i>; see 1 Chronicles 11:11.				
+2Sa23:8	2Sa23:8.t17	word	was	H7218	2Sa23:8.12		
+2Sa23:8	2Sa23:8.t18	word	chief	H7218	2Sa23:8.12		
+2Sa23:8	2Sa23:8.t19	word	of	H7991	2Sa23:8.14		
+2Sa23:8	2Sa23:8.t20	word	the	H7991	2Sa23:8.13		
+2Sa23:8	2Sa23:8.t21	word	Three.	H7991	2Sa23:8.14		
+2Sa23:8	2Sa23:8.t22	Footnotes	Or <i>chief among the captains</i>				
+2Sa23:8	2Sa23:8.t23	word	He	H1931	2Sa23:8.15		
+2Sa23:8	2Sa23:8.t24	word	wielded	H5722	2Sa23:8.16		
+2Sa23:8	2Sa23:8.t25	word	his	H6112	2Sa23:8.18		
+2Sa23:8	2Sa23:8.t26	word	spear	H6112	2Sa23:8.18		
+2Sa23:8	2Sa23:8.t27	word	against	H5921	2Sa23:8.19		
+2Sa23:8	2Sa23:8.t28	Footnotes	Some LXX manuscripts (see also 1 Chronicles 11:11); Hebrew <i>He was called Adino the Eznite because of</i>				
+2Sa23:8	2Sa23:8.t29	word	eight	H8083	2Sa23:8.21		
+2Sa23:8	2Sa23:8.t30	word	hundred	H3967	2Sa23:8.22		
+2Sa23:8	2Sa23:8.t31	word	[men],	H3967	None		
+2Sa23:8	2Sa23:8.t32	word	whom	H2491	2Sa23:8.23		
+2Sa23:8	2Sa23:8.t33	word	he	H2491	2Sa23:8.23		
+2Sa23:8	2Sa23:8.t34	word	killed	H2491	2Sa23:8.23		
+2Sa23:8	2Sa23:8.t35	word	at	H259	2Sa23:8.26		
+2Sa23:8	2Sa23:8.t36	word	one	H259	2Sa23:8.26		
+2Sa23:8	2Sa23:8.t37	word	time.	H6471	2Sa23:8.25		
+2Sa23:9	2Sa23:9.t1	Paragraph Start					
+2Sa23:9	2Sa23:9.t2	word	Next	H310	2Sa23:9.2		
+2Sa23:9	2Sa23:9.t3	word	in	H310	2Sa23:9.2		
+2Sa23:9	2Sa23:9.t4	word	command	H310	2Sa23:9.2		
+2Sa23:9	2Sa23:9.t5	word	was	H310	2Sa23:9.2		
+2Sa23:9	2Sa23:9.t6	word	Eleazar	H499	2Sa23:9.4		
+2Sa23:9	2Sa23:9.t7	word	son	H1121	2Sa23:9.5		
+2Sa23:9	2Sa23:9.t8	word	of	H1734	2Sa23:9.11		
+2Sa23:9	2Sa23:9.t9	word	Dodo	H1734	2Sa23:9.7		
+2Sa23:9	2Sa23:9.t10	Footnotes	<i>Dodo</i> is a variant of <i>Dodai</i>; see 1 Chronicles 27:4.				
+2Sa23:9	2Sa23:9.t11	word	the	H266			2Sa23:9.13
+2Sa23:9	2Sa23:9.t12	word	Ahohite.	H266	2Sa23:9.10		
+2Sa23:9	2Sa23:9.t13	word	As	H7969	2Sa23:9.18		
+2Sa23:9	2Sa23:9.t14	word	one	H7969	2Sa23:9.12		
+2Sa23:9	2Sa23:9.t15	word	of	H7969	2Sa23:9.18		
+2Sa23:9	2Sa23:9.t16	word	the	H7969			2Sa23:9.13
+2Sa23:9	2Sa23:9.t17	word	three	H7969	2Sa23:9.12		
+2Sa23:9	2Sa23:9.t18	word	mighty	H1368	2Sa23:9.14		
+2Sa23:9	2Sa23:9.t19	word	men,	H1368	2Sa23:9.14		
+2Sa23:9	2Sa23:9.t20	word	he	H5973	2Sa23:9.15		
+2Sa23:9	2Sa23:9.t21	word	[went]	H5973	None		
+2Sa23:9	2Sa23:9.t22	word	with	H5973	2Sa23:9.15		
+2Sa23:9	2Sa23:9.t23	word	David	H1732	2Sa23:9.17		
+2Sa23:9	2Sa23:9.t24	word	to	H2778	2Sa23:9.19		
+2Sa23:9	2Sa23:9.t25	word	taunt	H2778	2Sa23:9.19		
+2Sa23:9	2Sa23:9.t26	word	the	H6430			2Sa23:9.13
+2Sa23:9	2Sa23:9.t27	word	Philistines	H6430	2Sa23:9.22		
+2Sa23:9	2Sa23:9.t28	word	who	H622	2Sa23:9.23		
+2Sa23:9	2Sa23:9.t29	word	had	H622	2Sa23:9.23		
+2Sa23:9	2Sa23:9.t30	word	gathered	H622	2Sa23:9.23		
+2Sa23:9	2Sa23:9.t31	word	for	H4421	2Sa23:9.27		
+2Sa23:9	2Sa23:9.t32	word	battle	H4421	2Sa23:9.27		
+2Sa23:9	2Sa23:9.t33	word	[at	H8033	None		
+2Sa23:9	2Sa23:9.t34	word	Pas-dammim].	H8033	None		
+2Sa23:9	2Sa23:9.t35	word	The	H376			2Sa23:9.13
+2Sa23:9	2Sa23:9.t36	word	men	H376	2Sa23:9.30		
+2Sa23:9	2Sa23:9.t37	word	of	H3478	2Sa23:9.31		
+2Sa23:9	2Sa23:9.t38	word	Israel	H3478	2Sa23:9.31		
+2Sa23:9	2Sa23:9.t39	word	retreated,	H5927	2Sa23:9.29		
+2Sa23:10	2Sa23:10.t1	word	but	H1931	2Sa23:10.1		
+2Sa23:10	2Sa23:10.t2	word	Eleazar	H1931	2Sa23:10.1		
+2Sa23:10	2Sa23:10.t3	word	stood	H6965	2Sa23:10.2		
+2Sa23:10	2Sa23:10.t4	word	his	H6965	2Sa23:10.2		
+2Sa23:10	2Sa23:10.t5	word	ground	H6965	2Sa23:10.2		
+2Sa23:10	2Sa23:10.t6	word	and	H5221	2Sa23:10.3		
+2Sa23:10	2Sa23:10.t7	word	struck	H5221	2Sa23:10.4		
+2Sa23:10	2Sa23:10.t8	word	the	H6430			2Sa23:10.20+2Sa23:10.29+2Sa23:10.32
+2Sa23:10	2Sa23:10.t9	word	Philistines	H6430	2Sa23:10.6		
+2Sa23:10	2Sa23:10.t10	word	until	H5704	2Sa23:10.7		
+2Sa23:10	2Sa23:10.t11	word	his	H3027	2Sa23:10.13		
+2Sa23:10	2Sa23:10.t12	word	hand	H3027	2Sa23:10.12		
+2Sa23:10	2Sa23:10.t13	word	grew	H3021	2Sa23:10.11		
+2Sa23:10	2Sa23:10.t14	word	weary	H3021	2Sa23:10.11		
+2Sa23:10	2Sa23:10.t15	word	and	H1692	2Sa23:10.14		
+2Sa23:10	2Sa23:10.t16	word	stuck	H1692	2Sa23:10.15		
+2Sa23:10	2Sa23:10.t17	word	to	H413	2Sa23:10.18		
+2Sa23:10	2Sa23:10.t18	word	his	H2719	2Sa23:10.21		
+2Sa23:10	2Sa23:10.t19	word	sword.	H2719	2Sa23:10.21		
+2Sa23:10	2Sa23:10.t20	word	The	H3068			2Sa23:10.20+2Sa23:10.29+2Sa23:10.32
+2Sa23:10	2Sa23:10.t21	word	LORD	H3068	2Sa23:10.24		
+2Sa23:10	2Sa23:10.t22	word	brought	H6213	2Sa23:10.23		
+2Sa23:10	2Sa23:10.t23	word	about	H6213	2Sa23:10.23		
+2Sa23:10	2Sa23:10.t24	word	a	H1419			2Sa23:10.20+2Sa23:10.29+2Sa23:10.32
+2Sa23:10	2Sa23:10.t25	word	great	H1419	2Sa23:10.26		
+2Sa23:10	2Sa23:10.t26	word	victory	H8668	2Sa23:10.25		
+2Sa23:10	2Sa23:10.t27	word	that	H1931	2Sa23:10.30		
+2Sa23:10	2Sa23:10.t28	word	day.	H3117	2Sa23:10.28		
+2Sa23:10	2Sa23:10.t29	word	Then	H5971	2Sa23:10.31		
+2Sa23:10	2Sa23:10.t30	word	the	H5971	2Sa23:10.32		
+2Sa23:10	2Sa23:10.t31	word	troops	H5971	2Sa23:10.33		
+2Sa23:10	2Sa23:10.t32	word	returned	H7725	2Sa23:10.34		
+2Sa23:10	2Sa23:10.t33	word	to	H310	2Sa23:10.35		
+2Sa23:10	2Sa23:10.t34	word	him,	H310	2Sa23:10.36		
+2Sa23:10	2Sa23:10.t35	word	but	H389	2Sa23:10.37		
+2Sa23:10	2Sa23:10.t36	word	only	H389	2Sa23:10.37		
+2Sa23:10	2Sa23:10.t37	word	to	H6584	2Sa23:10.39		
+2Sa23:10	2Sa23:10.t38	word	plunder	H6584	2Sa23:10.40		
+2Sa23:10	2Sa23:10.t39	word	the	H6584			2Sa23:10.20+2Sa23:10.29+2Sa23:10.32
+2Sa23:10	2Sa23:10.t40	word	dead.	H6584	2Sa23:10.40		
+2Sa23:11	2Sa23:11.t1	Paragraph Start					
+2Sa23:11	2Sa23:11.t2	word	And	H310	2Sa23:11.1		
+2Sa23:11	2Sa23:11.t3	word	after	H310	2Sa23:11.2		
+2Sa23:11	2Sa23:11.t4	word	him	H310	2Sa23:11.3		
+2Sa23:11	2Sa23:11.t5	word	was	H8037	2Sa23:11.4		
+2Sa23:11	2Sa23:11.t6	word	Shammah	H8037	2Sa23:11.4		
+2Sa23:11	2Sa23:11.t7	word	son	H1121	2Sa23:11.5		
+2Sa23:11	2Sa23:11.t8	word	of	H89	2Sa23:11.7		
+2Sa23:11	2Sa23:11.t9	word	Agee	H89	2Sa23:11.7		
+2Sa23:11	2Sa23:11.t10	word	the	H2043			2Sa23:11.19+2Sa23:11.24
+2Sa23:11	2Sa23:11.t11	word	Hararite.	H2043	2Sa23:11.8		
+2Sa23:11	2Sa23:11.t12	word	When	H6430	2Sa23:11.9		
+2Sa23:11	2Sa23:11.t13	word	the	H6430			2Sa23:11.19+2Sa23:11.24
+2Sa23:11	2Sa23:11.t14	word	Philistines	H6430	2Sa23:11.11		
+2Sa23:11	2Sa23:11.t15	word	had	H622	2Sa23:11.10		
+2Sa23:11	2Sa23:11.t16	word	banded	H622	2Sa23:11.10		
+2Sa23:11	2Sa23:11.t17	word	together	H622	2Sa23:11.10		
+2Sa23:11	2Sa23:11.t18	word	near	H3896	2Sa23:11.12		
+2Sa23:11	2Sa23:11.t19	word	a	H2513			2Sa23:11.19+2Sa23:11.24
+2Sa23:11	2Sa23:11.t20	word	field	H2513	2Sa23:11.18		
+2Sa23:11	2Sa23:11.t21	word	full	H4392	2Sa23:11.21		
+2Sa23:11	2Sa23:11.t22	word	of	H4392	2Sa23:11.21		
+2Sa23:11	2Sa23:11.t23	word	lentils,	H5742	2Sa23:11.22		
+2Sa23:11	2Sa23:11.t24	word	[Israel’s]	H5971	None		
+2Sa23:11	2Sa23:11.t25	word	troops	H5971	2Sa23:11.25		
+2Sa23:11	2Sa23:11.t26	word	fled	H5127	2Sa23:11.26		
+2Sa23:11	2Sa23:11.t27	word	from	H6440	2Sa23:11.27		
+2Sa23:11	2Sa23:11.t28	word	[them].	H6430	None		
+2Sa23:12	2Sa23:12.t1	word	But	H3320	2Sa23:12.1		
+2Sa23:12	2Sa23:12.t2	word	[Shammah]	H3320	None		
+2Sa23:12	2Sa23:12.t3	word	took	H3320	2Sa23:12.2		
+2Sa23:12	2Sa23:12.t4	word	his	H3320	2Sa23:12.2		
+2Sa23:12	2Sa23:12.t5	word	stand	H3320	2Sa23:12.2		
+2Sa23:12	2Sa23:12.t6	word	in	H8432	2Sa23:12.3		
+2Sa23:12	2Sa23:12.t7	word	the	H8432			2Sa23:12.6
+2Sa23:12	2Sa23:12.t8	word	middle	H8432	2Sa23:12.4		
+2Sa23:12	2Sa23:12.t9	word	of	H2513	2Sa23:12.7		
+2Sa23:12	2Sa23:12.t10	word	the	H2513	2Sa23:12.6		
+2Sa23:12	2Sa23:12.t11	word	field,	H2513	2Sa23:12.7		
+2Sa23:12	2Sa23:12.t12	word	defended	H5337	2Sa23:12.9		
+2Sa23:12	2Sa23:12.t13	word	it,	H5337	2Sa23:12.10		
+2Sa23:12	2Sa23:12.t14	word	and	H5221	2Sa23:12.11		
+2Sa23:12	2Sa23:12.t15	word	struck	H5221	2Sa23:12.12		
+2Sa23:12	2Sa23:12.t16	word	down	H5221	2Sa23:12.12		
+2Sa23:12	2Sa23:12.t17	word	the	H6430			2Sa23:12.6
+2Sa23:12	2Sa23:12.t18	word	Philistines.	H6430	2Sa23:12.15		
+2Sa23:12	2Sa23:12.t19	word	So	H3068	2Sa23:12.16		
+2Sa23:12	2Sa23:12.t20	word	the	H3068			2Sa23:12.6
+2Sa23:12	2Sa23:12.t21	word	LORD	H3068	2Sa23:12.18		
+2Sa23:12	2Sa23:12.t22	word	brought	H6213	2Sa23:12.17		
+2Sa23:12	2Sa23:12.t23	word	about	H6213	2Sa23:12.17		
+2Sa23:12	2Sa23:12.t24	word	a	H1419			2Sa23:12.6
+2Sa23:12	2Sa23:12.t25	word	great	H1419	2Sa23:12.20		
+2Sa23:12	2Sa23:12.t26	word	victory.	H8668	2Sa23:12.19		
+2Sa23:13	2Sa23:13.t1	Paragraph Start					
+2Sa23:13	2Sa23:13.t2	word	At	H413	2Sa23:13.10		
+2Sa23:13	2Sa23:13.t3	word	harvest	H7105	2Sa23:13.12		
+2Sa23:13	2Sa23:13.t4	word	time,	H7105	2Sa23:13.12		
+2Sa23:13	2Sa23:13.t5	word	three	H7970	2Sa23:13.6		
+2Sa23:13	2Sa23:13.t6	word	of	H7970	2Sa23:13.6		
+2Sa23:13	2Sa23:13.t7	word	the	H7970	2Sa23:13.5		
+2Sa23:13	2Sa23:13.t8	word	thirty	H7970	2Sa23:13.6		
+2Sa23:13	2Sa23:13.t9	word	chief	H7218	2Sa23:13.7		
+2Sa23:13	2Sa23:13.t10	word	men	H7218	2Sa23:13.7		
+2Sa23:13	2Sa23:13.t11	word	went	H3381	2Sa23:13.2		
+2Sa23:13	2Sa23:13.t12	word	down	H3381	2Sa23:13.2		
+2Sa23:13	2Sa23:13.t13	word	to	H413	2Sa23:13.4		
+2Sa23:13	2Sa23:13.t14	word	David	H1732	2Sa23:13.15		
+2Sa23:13	2Sa23:13.t15	word	at	H413	2Sa23:13.16		
+2Sa23:13	2Sa23:13.t16	word	the	H4631			2Sa23:13.5
+2Sa23:13	2Sa23:13.t17	word	cave	H4631	2Sa23:13.18		
+2Sa23:13	2Sa23:13.t18	word	of	H5725	2Sa23:13.18		
+2Sa23:13	2Sa23:13.t19	word	Adullam,	H5725	2Sa23:13.19		
+2Sa23:13	2Sa23:13.t20	word	while	H2416	2Sa23:13.21		
+2Sa23:13	2Sa23:13.t21	word	a	H2416			2Sa23:13.5
+2Sa23:13	2Sa23:13.t22	word	company	H2416	2Sa23:13.21		
+2Sa23:13	2Sa23:13.t23	word	of	H6430	2Sa23:13.21		
+2Sa23:13	2Sa23:13.t24	word	Philistines	H6430	2Sa23:13.22		
+2Sa23:13	2Sa23:13.t25	word	was	H2583	2Sa23:13.23		
+2Sa23:13	2Sa23:13.t26	word	encamped	H2583	2Sa23:13.23		
+2Sa23:13	2Sa23:13.t27	word	in	H6010	2Sa23:13.24		
+2Sa23:13	2Sa23:13.t28	word	the	H6010			2Sa23:13.5
+2Sa23:13	2Sa23:13.t29	word	Valley	H6010	2Sa23:13.25		
+2Sa23:13	2Sa23:13.t30	word	of	H7497	2Sa23:13.25		
+2Sa23:13	2Sa23:13.t31	word	Rephaim.	H7497	2Sa23:13.26		
+2Sa23:14	2Sa23:14.t1	word	At	H227	2Sa23:14.3		
+2Sa23:14	2Sa23:14.t2	word	that	H227	2Sa23:14.3		
+2Sa23:14	2Sa23:14.t3	word	time	H227	2Sa23:14.3		
+2Sa23:14	2Sa23:14.t4	word	David	H1732	2Sa23:14.2		
+2Sa23:14	2Sa23:14.t5	word	was	H4686	2Sa23:14.4		
+2Sa23:14	2Sa23:14.t6	word	in	H4686	2Sa23:14.4		
+2Sa23:14	2Sa23:14.t7	word	the	H4686	None		
+2Sa23:14	2Sa23:14.t8	word	stronghold,	H4686	2Sa23:14.5		
+2Sa23:14	2Sa23:14.t9	word	and	H4673	2Sa23:14.6		
+2Sa23:14	2Sa23:14.t10	word	the	H4673	None		
+2Sa23:14	2Sa23:14.t11	word	garrison	H4673	2Sa23:14.7		
+2Sa23:14	2Sa23:14.t12	word	of	H6430	2Sa23:14.7		
+2Sa23:14	2Sa23:14.t13	word	the	H6430	None		
+2Sa23:14	2Sa23:14.t14	word	Philistines	H6430	2Sa23:14.8		
+2Sa23:14	2Sa23:14.t15	word	was	H1035	2Sa23:14.10		
+2Sa23:14	2Sa23:14.t16	word	at	H1035	2Sa23:14.11		
+2Sa23:14	2Sa23:14.t17	word	Bethlehem.	H1035	2Sa23:14.10		
+2Sa23:15	2Sa23:15.t1	word	David	H1732	2Sa23:15.3		
+2Sa23:15	2Sa23:15.t2	word	longed	H183	2Sa23:15.2		
+2Sa23:15	2Sa23:15.t3	word	[for	H183	None		
+2Sa23:15	2Sa23:15.t4	word	water]	H183	None		
+2Sa23:15	2Sa23:15.t5	word	and	H559	2Sa23:15.1		
+2Sa23:15	2Sa23:15.t6	word	said,	H559	2Sa23:15.5		
+2Sa23:15	2Sa23:15.t7	word	“Oh,	H4310	2Sa23:15.6		
+2Sa23:15	2Sa23:15.t8	word	that	H4310	2Sa23:15.6		
+2Sa23:15	2Sa23:15.t9	word	someone	H4310	2Sa23:15.6		
+2Sa23:15	2Sa23:15.t10	word	would	H8248	2Sa23:15.7		
+2Sa23:15	2Sa23:15.t11	word	get	H8248	2Sa23:15.7		
+2Sa23:15	2Sa23:15.t12	word	me	H8248	2Sa23:15.7		
+2Sa23:15	2Sa23:15.t13	word	a	H8248	None		
+2Sa23:15	2Sa23:15.t14	word	drink	H8248	2Sa23:15.7		
+2Sa23:15	2Sa23:15.t15	word	of	H4325	2Sa23:15.11		
+2Sa23:15	2Sa23:15.t16	word	water	H4325	2Sa23:15.9		
+2Sa23:15	2Sa23:15.t17	word	from	H877	2Sa23:15.10		
+2Sa23:15	2Sa23:15.t18	word	the	H877	None		
+2Sa23:15	2Sa23:15.t19	word	well	H877	2Sa23:15.11		
+2Sa23:15	2Sa23:15.t20	word	near	H8179	2Sa23:15.17		
+2Sa23:15	2Sa23:15.t21	word	the	H8179	None		
+2Sa23:15	2Sa23:15.t22	word	gate	H8179	2Sa23:15.17		
+2Sa23:15	2Sa23:15.t23	word	of	H1035	2Sa23:15.14		
+2Sa23:15	2Sa23:15.t24	word	Bethlehem	H1035	2Sa23:15.12		
+2Sa23:16	2Sa23:16.t1	Paragraph Start					
+2Sa23:16	2Sa23:16.t2	word	So	H7969	2Sa23:16.1		
+2Sa23:16	2Sa23:16.t3	word	the	H7969			2Sa23:16.4
+2Sa23:16	2Sa23:16.t4	word	three	H7969	2Sa23:16.3		
+2Sa23:16	2Sa23:16.t5	word	mighty	H1368	2Sa23:16.5		
+2Sa23:16	2Sa23:16.t6	word	men	H1368	2Sa23:16.5		
+2Sa23:16	2Sa23:16.t7	word	broke	H1234	2Sa23:16.2		
+2Sa23:16	2Sa23:16.t8	word	through	H6430	2Sa23:16.6		
+2Sa23:16	2Sa23:16.t9	word	the	H6430			2Sa23:16.4
+2Sa23:16	2Sa23:16.t10	word	Philistine	H6430	2Sa23:16.8		
+2Sa23:16	2Sa23:16.t11	word	camp,	H4264	2Sa23:16.7		
+2Sa23:16	2Sa23:16.t12	word	drew	H7579	2Sa23:16.10		
+2Sa23:16	2Sa23:16.t13	word	water	H4325	2Sa23:16.12		
+2Sa23:16	2Sa23:16.t14	word	from	H877	2Sa23:16.13		
+2Sa23:16	2Sa23:16.t15	word	the	H877			2Sa23:16.4
+2Sa23:16	2Sa23:16.t16	word	well	H877	2Sa23:16.14		
+2Sa23:16	2Sa23:16.t17	word	near	H8179	2Sa23:16.20		
+2Sa23:16	2Sa23:16.t18	word	the	H8179			2Sa23:16.4
+2Sa23:16	2Sa23:16.t19	word	gate	H8179	2Sa23:16.20		
+2Sa23:16	2Sa23:16.t20	word	of	H1035	2Sa23:16.17		
+2Sa23:16	2Sa23:16.t21	word	Bethlehem,	H1035	2Sa23:16.15		
+2Sa23:16	2Sa23:16.t22	word	and	H935	2Sa23:16.21		
+2Sa23:16	2Sa23:16.t23	word	brought	H935	2Sa23:16.24		
+2Sa23:16	2Sa23:16.t24	word	[it]	H935	None		
+2Sa23:16	2Sa23:16.t25	word	back	H413	2Sa23:16.25		
+2Sa23:16	2Sa23:16.t26	word	to	H413	2Sa23:16.25		
+2Sa23:16	2Sa23:16.t27	word	David.	H1732	2Sa23:16.27		
+2Sa23:16	2Sa23:16.t28	word	But	H3808	2Sa23:16.29		
+2Sa23:16	2Sa23:16.t29	word	he	H3808	2Sa23:16.29		
+2Sa23:16	2Sa23:16.t30	word	refused	H3808	2Sa23:16.29		
+2Sa23:16	2Sa23:16.t31	word	to	H8354	2Sa23:16.31		
+2Sa23:16	2Sa23:16.t32	word	drink	H8354	2Sa23:16.32		
+2Sa23:16	2Sa23:16.t33	word	it;	H8354	2Sa23:16.32		
+2Sa23:16	2Sa23:16.t34	word	instead	H5258	2Sa23:16.35		
+2Sa23:16	2Sa23:16.t35	word	he	H5258	2Sa23:16.35		
+2Sa23:16	2Sa23:16.t36	word	poured	H5258	2Sa23:16.35		
+2Sa23:16	2Sa23:16.t37	word	it	H5258	2Sa23:16.35		
+2Sa23:16	2Sa23:16.t38	word	out	H5258	2Sa23:16.35		
+2Sa23:16	2Sa23:16.t39	word	to	H3068	2Sa23:16.38		
+2Sa23:16	2Sa23:16.t40	word	the	H3068			2Sa23:16.4
+2Sa23:16	2Sa23:16.t41	word	LORD,	H3068	2Sa23:16.39		
+2Sa23:17	2Sa23:17.t1	word	saying,	H559	2Sa23:17.2		
+2Sa23:17	2Sa23:17.t2	word	“Far	H2486	2Sa23:17.3		
+2Sa23:17	2Sa23:17.t3	word	be	H2486	2Sa23:17.3		
+2Sa23:17	2Sa23:17.t4	word	it	H2486	2Sa23:17.3		
+2Sa23:17	2Sa23:17.t5	word	from		2Sa23:17.4		
+2Sa23:17	2Sa23:17.t6	word	me,		2Sa23:17.5		
+2Sa23:17	2Sa23:17.t7	word	O	H3068	2Sa23:17.6		
+2Sa23:17	2Sa23:17.t8	word	LORD,	H3068	2Sa23:17.6		
+2Sa23:17	2Sa23:17.t9	word	to	H6213	2Sa23:17.8		
+2Sa23:17	2Sa23:17.t10	word	do	H6213	2Sa23:17.8		
+2Sa23:17	2Sa23:17.t11	word	this!	H2063	2Sa23:17.10		
+2Sa23:17	2Sa23:17.t12	word	Is	H1818	2Sa23:17.12		
+2Sa23:17	2Sa23:17.t13	word	[this	H1818	None		
+2Sa23:17	2Sa23:17.t14	word	not]	H1818	None		
+2Sa23:17	2Sa23:17.t15	word	the	H1818			2Sa23:17.13+2Sa23:17.15+2Sa23:17.29
+2Sa23:17	2Sa23:17.t16	word	blood	H1818	2Sa23:17.12		
+2Sa23:17	2Sa23:17.t17	word	of	H582	2Sa23:17.14		
+2Sa23:17	2Sa23:17.t18	word	the	H582	2Sa23:17.13		
+2Sa23:17	2Sa23:17.t19	word	men	H582	2Sa23:17.14		
+2Sa23:17	2Sa23:17.t20	word	who	H5315	2Sa23:17.18		
+2Sa23:17	2Sa23:17.t21	word	risked	H5315	2Sa23:17.18		
+2Sa23:17	2Sa23:17.t22	word	their	H5315	2Sa23:17.19		
+2Sa23:17	2Sa23:17.t23	word	lives?”	H5315	2Sa23:17.18		
+2Sa23:17	2Sa23:17.t24	word	So	H3808	2Sa23:17.20		
+2Sa23:17	2Sa23:17.t25	word	he	H3808	2Sa23:17.21		
+2Sa23:17	2Sa23:17.t26	word	refused	H3808	2Sa23:17.21		
+2Sa23:17	2Sa23:17.t27	word	to	H8354	2Sa23:17.23		
+2Sa23:17	2Sa23:17.t28	word	drink	H8354	2Sa23:17.24		
+2Sa23:17	2Sa23:17.t29	word	it.	H8354	2Sa23:17.24		
+2Sa23:17	2Sa23:17.t30	Paragraph Start					
+2Sa23:17	2Sa23:17.t31	word	Such	H428	2Sa23:17.26		
+2Sa23:17	2Sa23:17.t32	word	were	H6213	2Sa23:17.27		
+2Sa23:17	2Sa23:17.t33	word	the	H6213			2Sa23:17.13+2Sa23:17.15+2Sa23:17.29
+2Sa23:17	2Sa23:17.t34	word	exploits	H6213	2Sa23:17.27		
+2Sa23:17	2Sa23:17.t35	word	of	H7969	2Sa23:17.28		
+2Sa23:17	2Sa23:17.t36	word	the	H7969			2Sa23:17.13+2Sa23:17.15+2Sa23:17.29
+2Sa23:17	2Sa23:17.t37	word	three	H7969	2Sa23:17.28		
+2Sa23:17	2Sa23:17.t38	word	mighty	H1368	2Sa23:17.30		
+2Sa23:17	2Sa23:17.t39	word	men.	H1368	2Sa23:17.30		
+2Sa23:18	2Sa23:18.t1	Paragraph Start					
+2Sa23:18	2Sa23:18.t2	word	Now	H52	2Sa23:18.1		
+2Sa23:18	2Sa23:18.t3	word	Abishai,	H52	2Sa23:18.2		
+2Sa23:18	2Sa23:18.t4	word	the	H251			2Sa23:18.11
+2Sa23:18	2Sa23:18.t5	word	brother	H251	2Sa23:18.3		
+2Sa23:18	2Sa23:18.t6	word	of	H3097	2Sa23:18.5		
+2Sa23:18	2Sa23:18.t7	word	Joab	H3097	2Sa23:18.5		
+2Sa23:18	2Sa23:18.t8	word	and	H1121	2Sa23:18.6		
+2Sa23:18	2Sa23:18.t9	word	son	H1121	2Sa23:18.6		
+2Sa23:18	2Sa23:18.t10	word	of	H6870	2Sa23:18.8		
+2Sa23:18	2Sa23:18.t11	word	Zeruiah,	H6870	2Sa23:18.8		
+2Sa23:18	2Sa23:18.t12	word	was	H7218	2Sa23:18.10		
+2Sa23:18	2Sa23:18.t13	word	chief	H7218	2Sa23:18.10		
+2Sa23:18	2Sa23:18.t14	word	of	H7992	2Sa23:18.11		
+2Sa23:18	2Sa23:18.t15	word	the	H7992			2Sa23:18.11
+2Sa23:18	2Sa23:18.t16	word	Three,	H7992	2Sa23:18.12		
+2Sa23:18	2Sa23:18.t17	Footnotes	Most Hebrew manuscripts (see also 1 Chronicles 11:20); two Hebrew manuscripts and Syriac <i>the Thirty</i>				
+2Sa23:18	2Sa23:18.t18	word	and	H1931	2Sa23:18.13		
+2Sa23:18	2Sa23:18.t19	word	he	H1931	2Sa23:18.9		
+2Sa23:18	2Sa23:18.t20	word	wielded	H5782	2Sa23:18.15		
+2Sa23:18	2Sa23:18.t21	word	his	H2595	2Sa23:18.19		
+2Sa23:18	2Sa23:18.t22	word	spear	H2595	2Sa23:18.18		
+2Sa23:18	2Sa23:18.t23	word	against	H5921	2Sa23:18.20		
+2Sa23:18	2Sa23:18.t24	word	three	H7969	2Sa23:18.12		
+2Sa23:18	2Sa23:18.t25	word	hundred	H3967	2Sa23:18.23		
+2Sa23:18	2Sa23:18.t26	word	[men],	H3967	None		
+2Sa23:18	2Sa23:18.t27	word	killed	H2491	2Sa23:18.24		
+2Sa23:18	2Sa23:18.t28	word	[them],	H2491	None		
+2Sa23:18	2Sa23:18.t29	word	and		2Sa23:18.25		
+2Sa23:18	2Sa23:18.t30	word	won				
+2Sa23:18	2Sa23:18.t31	word	a	H8034			2Sa23:18.11
+2Sa23:18	2Sa23:18.t32	word	name	H8034	2Sa23:18.29		
+2Sa23:18	2Sa23:18.t33	word	along	H7969	2Sa23:18.12		
+2Sa23:18	2Sa23:18.t34	word	with	H7969	2Sa23:18.12		
+2Sa23:18	2Sa23:18.t35	word	[the]	H7969	None		
+2Sa23:18	2Sa23:18.t36	word	Three.	H7969	2Sa23:18.31		
+2Sa23:19	2Sa23:19.t1	word	Was	H3588	2Sa23:19.7		
+2Sa23:19	2Sa23:19.t2	word	he	H3588	2Sa23:19.7		
+2Sa23:19	2Sa23:19.t3	word	not	H3588	2Sa23:19.19		
+2Sa23:19	2Sa23:19.t4	word	more	H3513	2Sa23:19.1		
+2Sa23:19	2Sa23:19.t5	word	honored	H3513	2Sa23:19.7		
+2Sa23:19	2Sa23:19.t6	word	than	H4480	2Sa23:19.1		
+2Sa23:19	2Sa23:19.t7	word	the	H7969	2Sa23:19.3		
+2Sa23:19	2Sa23:19.t8	word	Three?	H7969	2Sa23:19.4		
+2Sa23:19	2Sa23:19.t9	Footnotes	Hebrew; Syriac <i>the Thirty</i>				
+2Sa23:19	2Sa23:19.t10	word	And	H1961	2Sa23:19.8		
+2Sa23:19	2Sa23:19.t11	word	he	H1961	2Sa23:19.9		
+2Sa23:19	2Sa23:19.t12	word	became	H1961	2Sa23:19.9		
+2Sa23:19	2Sa23:19.t13	word	their		2Sa23:19.7		
+2Sa23:19	2Sa23:19.t14	word	commander,	H8269	2Sa23:19.13		
+2Sa23:19	2Sa23:19.t15	word	even	H3808	2Sa23:19.19		
+2Sa23:19	2Sa23:19.t16	word	though	H3808	2Sa23:19.19		
+2Sa23:19	2Sa23:19.t17	word	he	H3808	2Sa23:19.19		
+2Sa23:19	2Sa23:19.t18	word	was	H3808	2Sa23:19.19		
+2Sa23:19	2Sa23:19.t19	word	not	H3808	2Sa23:19.19		
+2Sa23:19	2Sa23:19.t20	word	included	H935	2Sa23:19.21		
+2Sa23:19	2Sa23:19.t21	word	among	H7969	2Sa23:19.12		
+2Sa23:19	2Sa23:19.t22	word	the	H7969	2Sa23:19.17		
+2Sa23:19	2Sa23:19.t23	word	Three.	H7969	2Sa23:19.4		
+2Sa23:20	2Sa23:20.t1	Paragraph Start					
+2Sa23:20	2Sa23:20.t2	word	And	H1141	2Sa23:20.1		
+2Sa23:20	2Sa23:20.t3	word	Benaiah	H1141	2Sa23:20.2		
+2Sa23:20	2Sa23:20.t4	word	son	H1121	2Sa23:20.3		
+2Sa23:20	2Sa23:20.t5	word	of	H3077	2Sa23:20.5		
+2Sa23:20	2Sa23:20.t6	word	Jehoiada	H3077	2Sa23:20.5		
+2Sa23:20	2Sa23:20.t7	word	[was]	H376	None		
+2Sa23:20	2Sa23:20.t8	word	a	H376			2Sa23:20.29+2Sa23:20.33+2Sa23:20.37
+2Sa23:20	2Sa23:20.t9	word	man	H376	2Sa23:20.8		
+2Sa23:20	2Sa23:20.t10	word	of	H2416	2Sa23:20.6		
+2Sa23:20	2Sa23:20.t11	word	valor	H2416	2Sa23:20.13		
+2Sa23:20	2Sa23:20.t12	Footnotes	Or <i>Benaiah son of Jehoiada was the son of Ishhai</i>				
+2Sa23:20	2Sa23:20.t13	word	from	H6909	2Sa23:20.14		
+2Sa23:20	2Sa23:20.t14	word	Kabzeel,	H6909	2Sa23:20.15		
+2Sa23:20	2Sa23:20.t15	word	a	H7227			2Sa23:20.29+2Sa23:20.33+2Sa23:20.37
+2Sa23:20	2Sa23:20.t16	word	man	H7227	2Sa23:20.8		
+2Sa23:20	2Sa23:20.t17	word	of	H7227	2Sa23:20.6		
+2Sa23:20	2Sa23:20.t18	word	many	H7227	2Sa23:20.11		
+2Sa23:20	2Sa23:20.t19	word	exploits.	H6467	2Sa23:20.13		
+2Sa23:20	2Sa23:20.t20	word	[He]	H1931	None		
+2Sa23:20	2Sa23:20.t21	word	struck	H5221	2Sa23:20.17		
+2Sa23:20	2Sa23:20.t22	word	down	H5221	2Sa23:20.17		
+2Sa23:20	2Sa23:20.t23	word	two	H8147	2Sa23:20.19		
+2Sa23:20	2Sa23:20.t24	word	champions	H739	2Sa23:20.20		
+2Sa23:20	2Sa23:20.t25	Footnotes	Or <i>two sons of Ariel</i>				
+2Sa23:20	2Sa23:20.t26	word	of	H4124	2Sa23:20.20		
+2Sa23:20	2Sa23:20.t27	word	Moab,	H4124	2Sa23:20.21		
+2Sa23:20	2Sa23:20.t28	word	and	H7950	2Sa23:20.38		
+2Sa23:20	2Sa23:20.t29	word	on	H7950	2Sa23:20.38		
+2Sa23:20	2Sa23:20.t30	word	a	H7950	2Sa23:20.37		
+2Sa23:20	2Sa23:20.t31	word	snowy	H7950	2Sa23:20.38		
+2Sa23:20	2Sa23:20.t32	word	day	H3117	2Sa23:20.36		
+2Sa23:20	2Sa23:20.t33	word	he	H1931	2Sa23:20.16		
+2Sa23:20	2Sa23:20.t34	word	went	H3381	2Sa23:20.24		
+2Sa23:20	2Sa23:20.t35	word	down	H3381	2Sa23:20.24		
+2Sa23:20	2Sa23:20.t36	word	into	H8432	2Sa23:20.32		
+2Sa23:20	2Sa23:20.t37	word	a	H953	2Sa23:20.33		
+2Sa23:20	2Sa23:20.t38	word	pit	H953	2Sa23:20.34		
+2Sa23:20	2Sa23:20.t39	word	and	H5221	2Sa23:20.25		
+2Sa23:20	2Sa23:20.t40	word	killed	H5221	2Sa23:20.26		
+2Sa23:20	2Sa23:20.t41	word	a	H738	2Sa23:20.29		
+2Sa23:20	2Sa23:20.t42	word	lion.	H738	2Sa23:20.30		
+2Sa23:21	2Sa23:21.t1	word	He	H1931	2Sa23:21.2		
+2Sa23:21	2Sa23:21.t2	word	also	H5221	2Sa23:21.4		
+2Sa23:21	2Sa23:21.t3	word	struck	H5221	2Sa23:21.4		
+2Sa23:21	2Sa23:21.t4	word	down	H5221	2Sa23:21.4		
+2Sa23:21	2Sa23:21.t5	word	an	H4713	2Sa23:21.14		
+2Sa23:21	2Sa23:21.t6	word	Egyptian,	H4713	2Sa23:21.8		
+2Sa23:21	2Sa23:21.t7	word	a	H4758			2Sa23:21.14+2Sa23:21.27+2Sa23:21.31
+2Sa23:21	2Sa23:21.t8	word	huge	H4758	2Sa23:21.10		
+2Sa23:21	2Sa23:21.t9	word	man.	H376	2Sa23:21.7		
+2Sa23:21	2Sa23:21.t10	word	Although	H4713	2Sa23:21.17		
+2Sa23:21	2Sa23:21.t11	word	the	H4713	2Sa23:21.31		
+2Sa23:21	2Sa23:21.t12	word	Egyptian	H4713	2Sa23:21.8		
+2Sa23:21	2Sa23:21.t13	word	had	H2595	2Sa23:21.16		
+2Sa23:21	2Sa23:21.t14	word	a	H2595	2Sa23:21.27		
+2Sa23:21	2Sa23:21.t15	word	spear	H2595	2Sa23:21.28		
+2Sa23:21	2Sa23:21.t16	word	in	H3027	2Sa23:21.12		
+2Sa23:21	2Sa23:21.t17	word	his	H3027	2Sa23:21.38		
+2Sa23:21	2Sa23:21.t18	word	hand,	H3027	2Sa23:21.13		
+2Sa23:21	2Sa23:21.t19	word	Benaiah	H3381	2Sa23:21.18		
+2Sa23:21	2Sa23:21.t20	word	went	H3381	2Sa23:21.18		
+2Sa23:21	2Sa23:21.t21	word	against	H3381	2Sa23:21.18		
+2Sa23:21	2Sa23:21.t22	word	him	H413	2Sa23:21.20		
+2Sa23:21	2Sa23:21.t23	word	with	H7626	2Sa23:21.36		
+2Sa23:21	2Sa23:21.t24	word	a	H7626			2Sa23:21.14+2Sa23:21.27+2Sa23:21.31
+2Sa23:21	2Sa23:21.t25	word	club,	H7626	2Sa23:21.22		
+2Sa23:21	2Sa23:21.t26	word	snatched	H1497	2Sa23:21.24		
+2Sa23:21	2Sa23:21.t27	word	the	H2595	2Sa23:21.27		
+2Sa23:21	2Sa23:21.t28	word	spear	H2595	2Sa23:21.28		
+2Sa23:21	2Sa23:21.t29	word	from	H4713	2Sa23:21.8		
+2Sa23:21	2Sa23:21.t30	word	[his]	H4713	None		
+2Sa23:21	2Sa23:21.t31	word	hand,	H3027	2Sa23:21.30		
+2Sa23:21	2Sa23:21.t32	word	and	H2026	2Sa23:21.34		
+2Sa23:21	2Sa23:21.t33	word	killed	H2026	2Sa23:21.34		
+2Sa23:21	2Sa23:21.t34	word	[the	H2026	None		
+2Sa23:21	2Sa23:21.t35	word	Egyptian]	H2026	None		
+2Sa23:21	2Sa23:21.t36	word	with	H2595	2Sa23:21.16		
+2Sa23:21	2Sa23:21.t37	word	his	H2595	2Sa23:21.16		
+2Sa23:21	2Sa23:21.t38	word	own	H2595	2Sa23:21.16		
+2Sa23:21	2Sa23:21.t39	word	spear.	H2595	2Sa23:21.28		
+2Sa23:22	2Sa23:22.t1	word	These	H428	2Sa23:22.1		
+2Sa23:22	2Sa23:22.t2	word	were	H6213	2Sa23:22.2		
+2Sa23:22	2Sa23:22.t3	word	the	H6213			2Sa23:22.14
+2Sa23:22	2Sa23:22.t4	word	exploits	H6213	2Sa23:22.2		
+2Sa23:22	2Sa23:22.t5	word	of	H1141	2Sa23:22.3		
+2Sa23:22	2Sa23:22.t6	word	Benaiah	H1141	2Sa23:22.3		
+2Sa23:22	2Sa23:22.t7	word	son	H1121	2Sa23:22.4		
+2Sa23:22	2Sa23:22.t8	word	of	H3077	2Sa23:22.6		
+2Sa23:22	2Sa23:22.t9	word	Jehoiada,	H3077	2Sa23:22.6		
+2Sa23:22	2Sa23:22.t10	word	who		2Sa23:22.9		
+2Sa23:22	2Sa23:22.t11	word	won		None		
+2Sa23:22	2Sa23:22.t12	word	a	H8034			2Sa23:22.14
+2Sa23:22	2Sa23:22.t13	word	name	H8034	2Sa23:22.11		
+2Sa23:22	2Sa23:22.t14	word	along	H7969	2Sa23:22.12		
+2Sa23:22	2Sa23:22.t15	word	with	H7969	2Sa23:22.13		
+2Sa23:22	2Sa23:22.t16	word	the	H7969			2Sa23:22.14
+2Sa23:22	2Sa23:22.t17	word	three	H7969	2Sa23:22.13		
+2Sa23:22	2Sa23:22.t18	word	mighty	H1368	2Sa23:22.15		
+2Sa23:22	2Sa23:22.t19	word	men.	H1368	2Sa23:22.15		
+2Sa23:23	2Sa23:23.t1	word	He	H3513	2Sa23:23.5		
+2Sa23:23	2Sa23:23.t2	word	was	H3513	2Sa23:23.5		
+2Sa23:23	2Sa23:23.t3	word	most	H3513	2Sa23:23.5		
+2Sa23:23	2Sa23:23.t4	word	honored	H3513	2Sa23:23.5		
+2Sa23:23	2Sa23:23.t5	word	among	H4480	2Sa23:23.1		
+2Sa23:23	2Sa23:23.t6	word	the	H7970	2Sa23:23.3		
+2Sa23:23	2Sa23:23.t7	word	Thirty,	H7970	2Sa23:23.4		
+2Sa23:23	2Sa23:23.t8	word	but	H3808	2Sa23:23.6		
+2Sa23:23	2Sa23:23.t9	word	he	H3808	2Sa23:23.5		
+2Sa23:23	2Sa23:23.t10	word	did	H3808	2Sa23:23.11		
+2Sa23:23	2Sa23:23.t11	word	not	H3808	2Sa23:23.11		
+2Sa23:23	2Sa23:23.t12	word	become	H935	2Sa23:23.13		
+2Sa23:23	2Sa23:23.t13	word	one	H7969	2Sa23:23.10		
+2Sa23:23	2Sa23:23.t14	word	of	H7969	2Sa23:23.10		
+2Sa23:23	2Sa23:23.t15	word	the	H7969	2Sa23:23.9		
+2Sa23:23	2Sa23:23.t16	word	Three.	H7969	2Sa23:23.10		
+2Sa23:23	2Sa23:23.t17	word	And	H1732	2Sa23:23.14		
+2Sa23:23	2Sa23:23.t18	word	David	H1732	2Sa23:23.17		
+2Sa23:23	2Sa23:23.t19	word	appointed	H7760	2Sa23:23.15		
+2Sa23:23	2Sa23:23.t20	word	him	H7760	2Sa23:23.15		
+2Sa23:23	2Sa23:23.t21	word	over	H413	2Sa23:23.7		
+2Sa23:23	2Sa23:23.t22	word	his	H4928	2Sa23:23.21		
+2Sa23:23	2Sa23:23.t23	word	guard.	H4928	2Sa23:23.20		
+2Sa23:24	2Sa23:24.t1	Paragraph Start					
+2Sa23:24	2Sa23:24.t2	word	Now	H7970	2Sa23:24.8		
+2Sa23:24	2Sa23:24.t3	word	[these	H7970	None		
+2Sa23:24	2Sa23:24.t4	word	were	H7970	2Sa23:24.8		
+2Sa23:24	2Sa23:24.t5	word	members	H7970	2Sa23:24.8		
+2Sa23:24	2Sa23:24.t6	word	of]	H7970	None		
+2Sa23:24	2Sa23:24.t7	word	the	H7970	None		
+2Sa23:24	2Sa23:24.t8	word	Thirty:	H7970	2Sa23:24.8		
+2Sa23:24	2Sa23:24.t9	Footnotes	Literally <i>In the Thirty (were):</i>				
+2Sa23:24	2Sa23:24.t10	Paragraph Start					
+2Sa23:24	2Sa23:24.t11	word	Asahel	H6214	2Sa23:24.3		
+2Sa23:24	2Sa23:24.t12	word	the	H251	None		
+2Sa23:24	2Sa23:24.t13	word	brother	H251	2Sa23:24.4		
+2Sa23:24	2Sa23:24.t14	word	of	H3097	2Sa23:24.6		
+2Sa23:24	2Sa23:24.t15	word	Joab,	H3097	2Sa23:24.6		
+2Sa23:24	2Sa23:24.t16	Paragraph Start					
+2Sa23:24	2Sa23:24.t17	word	Elhanan	H445	2Sa23:24.9		
+2Sa23:24	2Sa23:24.t18	word	son	H1121	2Sa23:24.10		
+2Sa23:24	2Sa23:24.t19	word	of	H1734	2Sa23:24.10		
+2Sa23:24	2Sa23:24.t20	word	Dodo	H1734	2Sa23:24.12		
+2Sa23:24	2Sa23:24.t21	word	of	H1035	2Sa23:24.14		
+2Sa23:24	2Sa23:24.t22	word	Bethlehem,	H1035	2Sa23:24.14		
+2Sa23:25	2Sa23:25.t1	Paragraph Start					
+2Sa23:25	2Sa23:25.t2	word	Shammah	H8048	2Sa23:25.1		
+2Sa23:25	2Sa23:25.t3	word	the	H2733	2Sa23:25.2		
+2Sa23:25	2Sa23:25.t4	word	Harodite,	H2733	2Sa23:25.3		
+2Sa23:25	2Sa23:25.t5	Paragraph Start					
+2Sa23:25	2Sa23:25.t6	word	Elika	H470	2Sa23:25.4		
+2Sa23:25	2Sa23:25.t7	word	the	H2733	2Sa23:25.5		
+2Sa23:25	2Sa23:25.t8	word	Harodite,	H2733	2Sa23:25.6		
+2Sa23:26	2Sa23:26.t1	Paragraph Start					
+2Sa23:26	2Sa23:26.t2	word	Helez	H2503	2Sa23:26.1		
+2Sa23:26	2Sa23:26.t3	word	the	H6407	2Sa23:26.2		
+2Sa23:26	2Sa23:26.t4	word	Paltite,	H6407	2Sa23:26.3		
+2Sa23:26	2Sa23:26.t5	Paragraph Start					
+2Sa23:26	2Sa23:26.t6	word	Ira	H5896	2Sa23:26.4		
+2Sa23:26	2Sa23:26.t7	word	son	H1121	2Sa23:26.5		
+2Sa23:26	2Sa23:26.t8	word	of	H6142	2Sa23:26.7		
+2Sa23:26	2Sa23:26.t9	word	Ikkesh	H6142	2Sa23:26.7		
+2Sa23:26	2Sa23:26.t10	word	the	H8621	2Sa23:26.8		
+2Sa23:26	2Sa23:26.t11	word	Tekoite,	H8621	2Sa23:26.9		
+2Sa23:27	2Sa23:27.t1	Paragraph Start					
+2Sa23:27	2Sa23:27.t2	word	Abiezer	H44	2Sa23:27.1		
+2Sa23:27	2Sa23:27.t3	word	the	H6069	2Sa23:27.2		
+2Sa23:27	2Sa23:27.t4	word	Anathothite,	H6069	2Sa23:27.3		
+2Sa23:27	2Sa23:27.t5	Paragraph Start					
+2Sa23:27	2Sa23:27.t6	word	Mebunnai	H4012	2Sa23:27.4		
+2Sa23:27	2Sa23:27.t7	Footnotes	Hebrew; some LXX manuscripts <i>Sibbecai</i>; see 2 Samuel 21:18 and 1 Chronicles 11:29.				
+2Sa23:27	2Sa23:27.t8	word	the	H2843	2Sa23:27.5		
+2Sa23:27	2Sa23:27.t9	word	Hushathite,	H2843	2Sa23:27.6		
+2Sa23:28	2Sa23:28.t1	Paragraph Start					
+2Sa23:28	2Sa23:28.t2	word	Zalmon	H6756	2Sa23:28.1		
+2Sa23:28	2Sa23:28.t3	word	the	H266	2Sa23:28.2		
+2Sa23:28	2Sa23:28.t4	word	Ahohite,	H266	2Sa23:28.3		
+2Sa23:28	2Sa23:28.t5	Paragraph Start					
+2Sa23:28	2Sa23:28.t6	word	Maharai	H4121	2Sa23:28.4		
+2Sa23:28	2Sa23:28.t7	word	the	H5200	2Sa23:28.5		
+2Sa23:28	2Sa23:28.t8	word	Netophathite,	H5200	2Sa23:28.6		
+2Sa23:29	2Sa23:29.t1	Paragraph Start					
+2Sa23:29	2Sa23:29.t2	word	Heled	H2460	2Sa23:29.1		
+2Sa23:29	2Sa23:29.t3	Footnotes	Some Hebrew manuscripts and Vulgate (see also 1 Chronicles 11:30); most MT manuscripts <i>Heleb</i>				
+2Sa23:29	2Sa23:29.t4	word	son	H1121	2Sa23:29.2		
+2Sa23:29	2Sa23:29.t5	word	of	H1196	2Sa23:29.4		
+2Sa23:29	2Sa23:29.t6	word	Baanah	H1196	2Sa23:29.4		
+2Sa23:29	2Sa23:29.t7	word	the	H5200	2Sa23:29.5		
+2Sa23:29	2Sa23:29.t8	word	Netophathite,	H5200	2Sa23:29.6		
+2Sa23:29	2Sa23:29.t9	Paragraph Start					
+2Sa23:29	2Sa23:29.t10	word	Ittai	H863	2Sa23:29.8		
+2Sa23:29	2Sa23:29.t11	Footnotes	<i>Ittai</i> is a variant of <i>Ithai</i>; see 1 Chronicles 11:31.				
+2Sa23:29	2Sa23:29.t12	word	son	H1121	2Sa23:29.9		
+2Sa23:29	2Sa23:29.t13	word	of	H7380	2Sa23:29.13		
+2Sa23:29	2Sa23:29.t14	word	Ribai	H7380	2Sa23:29.11		
+2Sa23:29	2Sa23:29.t15	word	from	H1390	2Sa23:29.12		
+2Sa23:29	2Sa23:29.t16	word	Gibeah	H1390	2Sa23:29.13		
+2Sa23:29	2Sa23:29.t17	word	of	H1121	2Sa23:29.13		
+2Sa23:29	2Sa23:29.t18	word	the	H1121			2Sa23:29.5
+2Sa23:29	2Sa23:29.t19	word	Benjamites,	H1121	2Sa23:29.14		
+2Sa23:30	2Sa23:30.t1	Paragraph Start					
+2Sa23:30	2Sa23:30.t2	word	Benaiah	H1141	2Sa23:30.1		
+2Sa23:30	2Sa23:30.t3	word	the	H6553	None		
+2Sa23:30	2Sa23:30.t4	word	Pirathonite,	H6553	2Sa23:30.2		
+2Sa23:30	2Sa23:30.t5	Paragraph Start					
+2Sa23:30	2Sa23:30.t6	word	Hiddai	H1914	2Sa23:30.3		
+2Sa23:30	2Sa23:30.t7	Footnotes	<i>Hiddai</i> is a variant of <i>Hurai</i>; see 1 Chronicles 11:32.				
+2Sa23:30	2Sa23:30.t8	word	from	H5158	2Sa23:30.4		
+2Sa23:30	2Sa23:30.t9	word	the	H5158	None		
+2Sa23:30	2Sa23:30.t10	word	brooks	H5158	2Sa23:30.5		
+2Sa23:30	2Sa23:30.t11	Footnotes	Or <i>from the ravines</i>				
+2Sa23:30	2Sa23:30.t12	word	of	H1608	2Sa23:30.6		
+2Sa23:30	2Sa23:30.t13	word	Gaash,	H1608	2Sa23:30.6		
+2Sa23:31	2Sa23:31.t1	Paragraph Start					
+2Sa23:31	2Sa23:31.t2	word	Abi-albon	H45	2Sa23:31.3		
+2Sa23:31	2Sa23:31.t3	word	the	H6164	2Sa23:31.4		
+2Sa23:31	2Sa23:31.t4	word	Arbathite,	H6164	2Sa23:31.5		
+2Sa23:31	2Sa23:31.t5	Paragraph Start					
+2Sa23:31	2Sa23:31.t6	word	Azmaveth	H5820	2Sa23:31.6		
+2Sa23:31	2Sa23:31.t7	word	the	H1273	2Sa23:31.7		
+2Sa23:31	2Sa23:31.t8	word	Barhumite,	H1273	2Sa23:31.8		
+2Sa23:32	2Sa23:32.t1	Paragraph Start					
+2Sa23:32	2Sa23:32.t2	word	Eliahba	H455	2Sa23:32.1		
+2Sa23:32	2Sa23:32.t3	word	the	H8170	2Sa23:32.2		
+2Sa23:32	2Sa23:32.t4	word	Shaalbonite,	H8170	2Sa23:32.3		
+2Sa23:32	2Sa23:32.t5	Paragraph Start					
+2Sa23:32	2Sa23:32.t6	word	the	H1121			2Sa23:32.2
+2Sa23:32	2Sa23:32.t7	word	sons	H1121	2Sa23:32.4		
+2Sa23:32	2Sa23:32.t8	word	of	H3464	2Sa23:32.5		
+2Sa23:32	2Sa23:32.t9	word	Jashen,	H3464	2Sa23:32.5		
+2Sa23:32	2Sa23:32.t10	Footnotes	<i>Jashen</i> is a variant of <i>Hashem</i>; see 1 Chronicles 11:34.				
+2Sa23:32	2Sa23:32.t11	Paragraph Start					
+2Sa23:32	2Sa23:32.t12	word	Jonathan	H3083	2Sa23:32.6		
+2Sa23:33	2Sa23:33.t1	word	[son	H8048	None		
+2Sa23:33	2Sa23:33.t2	word	of]	H8048	None		
+2Sa23:33	2Sa23:33.t3	word	Shammah	H8048	2Sa23:33.3		
+2Sa23:33	2Sa23:33.t4	Footnotes	Some LXX manuscripts (see also 1 Chronicles 11:34); Hebrew <i>Jonathan, <span class=|fnv|>33</span>Shammah</i>				
+2Sa23:33	2Sa23:33.t5	word	the	H2043	2Sa23:33.4		
+2Sa23:33	2Sa23:33.t6	word	Hararite,	H2043	2Sa23:33.5		
+2Sa23:33	2Sa23:33.t7	Paragraph Start					
+2Sa23:33	2Sa23:33.t8	word	Ahiam	H279	2Sa23:33.6		
+2Sa23:33	2Sa23:33.t9	word	son	H1121	2Sa23:33.7		
+2Sa23:33	2Sa23:33.t10	word	of	H8325	2Sa23:33.9		
+2Sa23:33	2Sa23:33.t11	word	Sharar	H8325	2Sa23:33.9		
+2Sa23:33	2Sa23:33.t12	Footnotes	Hebrew; some LXX manuscripts <i>Sachar</i>; see 1 Chronicles 11:35.				
+2Sa23:33	2Sa23:33.t13	word	the	H2043	2Sa23:33.10		
+2Sa23:33	2Sa23:33.t14	word	Hararite,	H2043	2Sa23:33.11		
+2Sa23:34	2Sa23:34.t1	Paragraph Start					
+2Sa23:34	2Sa23:34.t2	word	Eliphelet	H467	2Sa23:34.1		
+2Sa23:34	2Sa23:34.t3	word	son	H1121	2Sa23:34.2		
+2Sa23:34	2Sa23:34.t4	word	of	H308	2Sa23:34.4		
+2Sa23:34	2Sa23:34.t5	word	Ahasbai	H308	2Sa23:34.4		
+2Sa23:34	2Sa23:34.t6	word	the	H4602	2Sa23:34.7		
+2Sa23:34	2Sa23:34.t7	word	Maacathite,	H4602	2Sa23:34.8		
+2Sa23:34	2Sa23:34.t8	Paragraph Start					
+2Sa23:34	2Sa23:34.t9	word	Eliam	H463	2Sa23:34.10		
+2Sa23:34	2Sa23:34.t10	word	son	H1121	2Sa23:34.11		
+2Sa23:34	2Sa23:34.t11	word	of	H302	2Sa23:34.11		
+2Sa23:34	2Sa23:34.t12	word	Ahithophel	H302	2Sa23:34.13		
+2Sa23:34	2Sa23:34.t13	word	the	H1526	2Sa23:34.14		
+2Sa23:34	2Sa23:34.t14	word	Gilonite,	H1526	2Sa23:34.15		
+2Sa23:35	2Sa23:35.t1	Paragraph Start					
+2Sa23:35	2Sa23:35.t2	word	Hezro	H2695	2Sa23:35.1		
+2Sa23:35	2Sa23:35.t3	word	the	H3761	2Sa23:35.2		
+2Sa23:35	2Sa23:35.t4	word	Carmelite,	H3761	2Sa23:35.3		
+2Sa23:35	2Sa23:35.t5	Paragraph Start					
+2Sa23:35	2Sa23:35.t6	word	Paarai	H6474	2Sa23:35.4		
+2Sa23:35	2Sa23:35.t7	word	the	H701	2Sa23:35.5		
+2Sa23:35	2Sa23:35.t8	word	Arbite,	H701	2Sa23:35.6		
+2Sa23:36	2Sa23:36.t1	Paragraph Start					
+2Sa23:36	2Sa23:36.t2	word	Igal	H3008	2Sa23:36.1		
+2Sa23:36	2Sa23:36.t3	word	son	H1121	2Sa23:36.2		
+2Sa23:36	2Sa23:36.t4	word	of	H5416	2Sa23:36.4		
+2Sa23:36	2Sa23:36.t5	word	Nathan	H5416	2Sa23:36.4		
+2Sa23:36	2Sa23:36.t6	word	of	H6678	2Sa23:36.5		
+2Sa23:36	2Sa23:36.t7	word	Zobah,	H6678	2Sa23:36.6		
+2Sa23:36	2Sa23:36.t8	Paragraph Start					
+2Sa23:36	2Sa23:36.t9	word	Bani	H1137	2Sa23:36.8		
+2Sa23:36	2Sa23:36.t10	word	the	H1425	2Sa23:36.9		
+2Sa23:36	2Sa23:36.t11	word	Gadite,	H1425	2Sa23:36.10		
+2Sa23:37	2Sa23:37.t1	Paragraph Start					
+2Sa23:37	2Sa23:37.t2	word	Zelek	H6768	2Sa23:37.1		
+2Sa23:37	2Sa23:37.t3	word	the	H5984	2Sa23:37.2		
+2Sa23:37	2Sa23:37.t4	word	Ammonite,	H5984	2Sa23:37.3		
+2Sa23:37	2Sa23:37.t5	Paragraph Start					
+2Sa23:37	2Sa23:37.t6	word	Naharai	H5171	2Sa23:37.5		
+2Sa23:37	2Sa23:37.t7	word	the	H886	2Sa23:37.6		
+2Sa23:37	2Sa23:37.t8	word	Beerothite,	H886	2Sa23:37.7		
+2Sa23:37	2Sa23:37.t9	word	the	H5375			2Sa23:37.2+2Sa23:37.6
+2Sa23:37	2Sa23:37.t10	word	armor-bearer	H5375	2Sa23:37.8		
+2Sa23:37	2Sa23:37.t11	word	of	H3097	2Sa23:37.10		
+2Sa23:37	2Sa23:37.t12	word	Joab	H3097	2Sa23:37.10		
+2Sa23:37	2Sa23:37.t13	word	son	H1121	2Sa23:37.11		
+2Sa23:37	2Sa23:37.t14	word	of	H6870	2Sa23:37.13		
+2Sa23:37	2Sa23:37.t15	word	Zeruiah,	H6870	2Sa23:37.13		
+2Sa23:38	2Sa23:38.t1	Paragraph Start					
+2Sa23:38	2Sa23:38.t2	word	Ira	H5896	2Sa23:38.1		
+2Sa23:38	2Sa23:38.t3	word	the	H3505	2Sa23:38.2		
+2Sa23:38	2Sa23:38.t4	word	Ithrite,	H3505	2Sa23:38.3		
+2Sa23:38	2Sa23:38.t5	Paragraph Start					
+2Sa23:38	2Sa23:38.t6	word	Gareb	H1619	2Sa23:38.4		
+2Sa23:38	2Sa23:38.t7	word	the	H3505	2Sa23:38.5		
+2Sa23:38	2Sa23:38.t8	word	Ithrite,	H3505	2Sa23:38.6		
+2Sa23:39	2Sa23:39.t1	Paragraph Start					
+2Sa23:39	2Sa23:39.t2	word	and	H223	2Sa23:39.1		
+2Sa23:39	2Sa23:39.t3	word	Uriah	H223	2Sa23:39.1		
+2Sa23:39	2Sa23:39.t4	word	the	H2850	2Sa23:39.2		
+2Sa23:39	2Sa23:39.t5	word	Hittite.	H2850	2Sa23:39.3		
+2Sa23:39	2Sa23:39.t6	Paragraph Start					
+2Sa23:39	2Sa23:39.t7	word	There	H7970	2Sa23:39.5		
+2Sa23:39	2Sa23:39.t8	word	were	H7970	2Sa23:39.5		
+2Sa23:39	2Sa23:39.t9	word	thirty-seven	H7970	2Sa23:39.5		
+2Sa23:39	2Sa23:39.t10	word	in	H3605	2Sa23:39.4		
+2Sa23:39	2Sa23:39.t11	word	all.	H3605	2Sa23:39.4		

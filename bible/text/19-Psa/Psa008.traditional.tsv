@@ -1,0 +1,200 @@
+verse	id	kind	text	strongs	morpheme	resolved	candidates
+Psa8:0	Psa8:0.t1	Heading	How Majestic Is Your Name!				
+Psa8:0	Psa8:0.t2	Paragraph Start					
+Psa8:0	Psa8:0.t3	word	For	H5329	Psa8:0.1		
+Psa8:0	Psa8:0.t4	word	the	H5329			Psa8:0.5
+Psa8:0	Psa8:0.t5	word	choirmaster.	H5329	Psa8:0.2		
+Psa8:0	Psa8:0.t6	word	According	H5921	Psa8:0.3		
+Psa8:0	Psa8:0.t7	word	to	H5921	Psa8:0.3		
+Psa8:0	Psa8:0.t8	word	Gittith.	H1665	Psa8:0.6		
+Psa8:0	Psa8:0.t9	Footnotes	<i>Gittith</i> is probably a musical or liturgical term; here and in Psalms 81 and 84.				
+Psa8:0	Psa8:0.t10	word	A	H4210			Psa8:0.5
+Psa8:0	Psa8:0.t11	word	Psalm	H4210	Psa8:0.7		
+Psa8:0	Psa8:0.t12	word	of	H1732	Psa8:0.8		
+Psa8:0	Psa8:0.t13	word	David.	H1732	Psa8:0.9		
+Psa8:1	Psa8:1.t1	Paragraph Start					
+Psa8:1	Psa8:1.t2	word	O	H3068	Psa8:1.1		
+Psa8:1	Psa8:1.t3	word	LORD,	H3068	Psa8:1.1		
+Psa8:1	Psa8:1.t4	word	our	H113	Psa8:1.3		
+Psa8:1	Psa8:1.t5	word	Lord,	H113	Psa8:1.2		
+Psa8:1	Psa8:1.t6	Paragraph Start					
+Psa8:1	Psa8:1.t7	word	how	H4100	Psa8:1.4		
+Psa8:1	Psa8:1.t8	word	majestic	H117	Psa8:1.6		
+Psa8:1	Psa8:1.t9	word	is	H8034	Psa8:1.7		
+Psa8:1	Psa8:1.t10	word	Your	H8034	Psa8:1.18		
+Psa8:1	Psa8:1.t11	word	name	H8034	Psa8:1.7		
+Psa8:1	Psa8:1.t12	word	in	H3605	Psa8:1.19		
+Psa8:1	Psa8:1.t13	word	all	H3605	Psa8:1.10		
+Psa8:1	Psa8:1.t14	word	the	H776	Psa8:1.12		
+Psa8:1	Psa8:1.t15	word	earth!	H776	Psa8:1.13		
+Psa8:1	Psa8:1.t16	Paragraph Start					
+Psa8:1	Psa8:1.t17	word	You	H834	Psa8:1.14		
+Psa8:1	Psa8:1.t18	word	have	H5414	Psa8:1.15		
+Psa8:1	Psa8:1.t19	word	set	H5414	Psa8:1.15		
+Psa8:1	Psa8:1.t20	word	Your	H1935	Psa8:1.17		
+Psa8:1	Psa8:1.t21	word	glory	H1935	Psa8:1.17		
+Psa8:1	Psa8:1.t22	Paragraph Start					
+Psa8:1	Psa8:1.t23	word	above	H5921	Psa8:1.19		
+Psa8:1	Psa8:1.t24	word	the	H8064	Psa8:1.21		
+Psa8:1	Psa8:1.t25	word	heavens.	H8064	Psa8:1.22		
+Psa8:2	Psa8:2.t1	Paragraph Start					
+Psa8:2	Psa8:2.t2	word	From	H6310	Psa8:2.1		
+Psa8:2	Psa8:2.t3	word	the	H6310	None		
+Psa8:2	Psa8:2.t4	word	mouths	H6310	Psa8:2.2		
+Psa8:2	Psa8:2.t5	word	of	H5768	Psa8:2.3		
+Psa8:2	Psa8:2.t6	word	children	H5768	Psa8:2.3		
+Psa8:2	Psa8:2.t7	word	and	H3243	Psa8:2.5		
+Psa8:2	Psa8:2.t8	word	infants	H3243	Psa8:2.6		
+Psa8:2	Psa8:2.t9	Paragraph Start					
+Psa8:2	Psa8:2.t10	word	You	H3245	Psa8:2.7		
+Psa8:2	Psa8:2.t11	word	have	H3245	Psa8:2.7		
+Psa8:2	Psa8:2.t12	word	ordained	H3245	Psa8:2.7		
+Psa8:2	Psa8:2.t13	word	praise	H5797	Psa8:2.8		
+Psa8:2	Psa8:2.t14	Footnotes	Literally <i>You have ordained strength</i>; LXX <i>You have prepared praise</i>; cited in Matthew 21:16				
+Psa8:2	Psa8:2.t15	Paragraph Start					
+Psa8:2	Psa8:2.t16	word	on	H4616	Psa8:2.9		
+Psa8:2	Psa8:2.t17	word	account	H4616	Psa8:2.9		
+Psa8:2	Psa8:2.t18	word	of	H4616	Psa8:2.9		
+Psa8:2	Psa8:2.t19	word	Your	H6887	Psa8:2.11		
+Psa8:2	Psa8:2.t20	word	adversaries,	H6887	Psa8:2.10		
+Psa8:2	Psa8:2.t21	Paragraph Start					
+Psa8:2	Psa8:2.t22	word	to	H7673	Psa8:2.12		
+Psa8:2	Psa8:2.t23	word	silence	H7673	Psa8:2.13		
+Psa8:2	Psa8:2.t24	word	the	H341	None		
+Psa8:2	Psa8:2.t25	word	enemy	H341	Psa8:2.14		
+Psa8:2	Psa8:2.t26	word	and	H5358	Psa8:2.15		
+Psa8:2	Psa8:2.t27	word	avenger.	H5358	Psa8:2.16		
+Psa8:3	Psa8:3.t1	Paragraph Start					
+Psa8:3	Psa8:3.t2	word	When	H3588	Psa8:3.1		
+Psa8:3	Psa8:3.t3	word	I	H7200	Psa8:3.3		
+Psa8:3	Psa8:3.t4	word	behold	H7200	Psa8:3.3		
+Psa8:3	Psa8:3.t5	word	Your	H8064	Psa8:3.5		
+Psa8:3	Psa8:3.t6	word	heavens,	H8064	Psa8:3.4		
+Psa8:3	Psa8:3.t7	Paragraph Start					
+Psa8:3	Psa8:3.t8	word	the	H4639	None		
+Psa8:3	Psa8:3.t9	word	work	H4639	Psa8:3.6		
+Psa8:3	Psa8:3.t10	word	of	H676	Psa8:3.7		
+Psa8:3	Psa8:3.t11	word	Your	H676	Psa8:3.8		
+Psa8:3	Psa8:3.t12	word	fingers,	H676	Psa8:3.7		
+Psa8:3	Psa8:3.t13	Paragraph Start					
+Psa8:3	Psa8:3.t14	word	the	H3394	None		
+Psa8:3	Psa8:3.t15	word	moon	H3394	Psa8:3.9		
+Psa8:3	Psa8:3.t16	word	and	H3556	Psa8:3.10		
+Psa8:3	Psa8:3.t17	word	the	H3556	None		
+Psa8:3	Psa8:3.t18	word	stars,	H3556	Psa8:3.11		
+Psa8:3	Psa8:3.t19	Paragraph Start					
+Psa8:3	Psa8:3.t20	word	which	H834	Psa8:3.12		
+Psa8:3	Psa8:3.t21	word	You	H3559	Psa8:3.13		
+Psa8:3	Psa8:3.t22	word	have	H3559	Psa8:3.13		
+Psa8:3	Psa8:3.t23	word	set	H3559	Psa8:3.13		
+Psa8:3	Psa8:3.t24	word	in	H3559	Psa8:3.13		
+Psa8:3	Psa8:3.t25	word	place—	H3559	Psa8:3.13		
+Psa8:4	Psa8:4.t1	Paragraph Start					
+Psa8:4	Psa8:4.t2	word	what	H4100	Psa8:4.1		
+Psa8:4	Psa8:4.t3	word	is	H582	Psa8:4.3		
+Psa8:4	Psa8:4.t4	word	man	H582	Psa8:4.3		
+Psa8:4	Psa8:4.t5	word	that	H3588	Psa8:4.4		
+Psa8:4	Psa8:4.t6	word	You	H2142	Psa8:4.6		
+Psa8:4	Psa8:4.t7	word	are	H2142	Psa8:4.6		
+Psa8:4	Psa8:4.t8	word	mindful	H2142	Psa8:4.6		
+Psa8:4	Psa8:4.t9	word	[of	H2142	None		
+Psa8:4	Psa8:4.t10	word	him],	H2142	None		
+Psa8:4	Psa8:4.t11	Paragraph Start					
+Psa8:4	Psa8:4.t12	word	or	H1121	Psa8:4.8		
+Psa8:4	Psa8:4.t13	word	the	H1121	None		
+Psa8:4	Psa8:4.t14	word	son	H1121	Psa8:4.9		
+Psa8:4	Psa8:4.t15	word	of	H120	Psa8:4.11		
+Psa8:4	Psa8:4.t16	word	man	H120	Psa8:4.11		
+Psa8:4	Psa8:4.t17	word	that	H3588	Psa8:4.12		
+Psa8:4	Psa8:4.t18	word	You	H6485	Psa8:4.13		
+Psa8:4	Psa8:4.t19	word	care	H6485	Psa8:4.13		
+Psa8:4	Psa8:4.t20	word	for	H6485	Psa8:4.13		
+Psa8:4	Psa8:4.t21	word	him?	H6485	Psa8:4.14		
+Psa8:5	Psa8:5.t1	Paragraph Start					
+Psa8:5	Psa8:5.t2	word	You	H2637	Psa8:5.2		
+Psa8:5	Psa8:5.t3	word	made	H2637	Psa8:5.2		
+Psa8:5	Psa8:5.t4	word	him	H2637	Psa8:5.3		
+Psa8:5	Psa8:5.t5	word	a	H2637	None		
+Psa8:5	Psa8:5.t6	word	little	H2637	Psa8:5.2		
+Psa8:5	Psa8:5.t7	word	lower	H2637	Psa8:5.2		
+Psa8:5	Psa8:5.t8	word	than	H430	Psa8:5.5		
+Psa8:5	Psa8:5.t9	word	the	H430	None		
+Psa8:5	Psa8:5.t10	word	angels;	H430	Psa8:5.6		
+Psa8:5	Psa8:5.t11	Footnotes	Or <i>than God</i> or <i>than the heavenly beings</i>; see also LXX.				
+Psa8:5	Psa8:5.t12	Paragraph Start					
+Psa8:5	Psa8:5.t13	word	You	H5849	Psa8:5.11		
+Psa8:5	Psa8:5.t14	word	crowned	H5849	Psa8:5.11		
+Psa8:5	Psa8:5.t15	word	him	H5849	Psa8:5.12		
+Psa8:5	Psa8:5.t16	word	with	H3519	Psa8:5.8		
+Psa8:5	Psa8:5.t17	word	glory	H3519	Psa8:5.8		
+Psa8:5	Psa8:5.t18	word	and	H1926	Psa8:5.9		
+Psa8:5	Psa8:5.t19	word	honor.	H1926	Psa8:5.10		
+Psa8:6	Psa8:6.t1	Paragraph Start					
+Psa8:6	Psa8:6.t2	word	You	H4910	Psa8:6.1		
+Psa8:6	Psa8:6.t3	word	made	H4910	Psa8:6.1		
+Psa8:6	Psa8:6.t4	word	him	H4910	Psa8:6.2		
+Psa8:6	Psa8:6.t5	word	ruler	H4910	Psa8:6.1		
+Psa8:6	Psa8:6.t6	word	of	H4639	Psa8:6.4		
+Psa8:6	Psa8:6.t7	word	the	H4639	None		
+Psa8:6	Psa8:6.t8	word	works	H4639	Psa8:6.4		
+Psa8:6	Psa8:6.t9	word	of	H3027	Psa8:6.5		
+Psa8:6	Psa8:6.t10	word	Your	H3027	Psa8:6.6		
+Psa8:6	Psa8:6.t11	word	hands;	H3027	Psa8:6.5		
+Psa8:6	Psa8:6.t12	Paragraph Start					
+Psa8:6	Psa8:6.t13	word	You	H7896	Psa8:6.8		
+Psa8:6	Psa8:6.t14	word	have	H7896	Psa8:6.8		
+Psa8:6	Psa8:6.t15	word	placed	H7896	Psa8:6.8		
+Psa8:6	Psa8:6.t16	word	everything	H3605	Psa8:6.7		
+Psa8:6	Psa8:6.t17	word	under	H8478	Psa8:6.9		
+Psa8:6	Psa8:6.t18	word	his	H7272	Psa8:6.12		
+Psa8:6	Psa8:6.t19	word	feet:	H7272	Psa8:6.11		
+Psa8:6	Psa8:6.t20	Footnotes	Cited in 1 Corinthians 15:27 and Hebrews 2:6–8				
+Psa8:7	Psa8:7.t1	Paragraph Start					
+Psa8:7	Psa8:7.t2	word	all	H3605	Psa8:7.4		
+Psa8:7	Psa8:7.t3	word	sheep	H6792	Psa8:7.1		
+Psa8:7	Psa8:7.t4	word	and	H504	Psa8:7.3		
+Psa8:7	Psa8:7.t5	word	oxen,	H504	Psa8:7.3		
+Psa8:7	Psa8:7.t6	Paragraph Start					
+Psa8:7	Psa8:7.t7	word	and	H1571	Psa8:7.2		
+Psa8:7	Psa8:7.t8	word	even	H1571	Psa8:7.7		
+Psa8:7	Psa8:7.t9	word	the	H929	None		
+Psa8:7	Psa8:7.t10	word	beasts	H929	Psa8:7.8		
+Psa8:7	Psa8:7.t11	word	of	H7704	Psa8:7.8		
+Psa8:7	Psa8:7.t12	word	the	H7704	None		
+Psa8:7	Psa8:7.t13	word	field,	H7704	Psa8:7.9		
+Psa8:8	Psa8:8.t1	Paragraph Start					
+Psa8:8	Psa8:8.t2	word	the	H6833			Psa8:8.5
+Psa8:8	Psa8:8.t3	word	birds	H6833	Psa8:8.1		
+Psa8:8	Psa8:8.t4	word	of	H8064	Psa8:8.2		
+Psa8:8	Psa8:8.t5	word	the	H8064			Psa8:8.5
+Psa8:8	Psa8:8.t6	word	air	H8064	Psa8:8.2		
+Psa8:8	Psa8:8.t7	word	and	H1709	Psa8:8.3		
+Psa8:8	Psa8:8.t8	word	the	H1709			Psa8:8.5
+Psa8:8	Psa8:8.t9	word	fish	H1709	Psa8:8.4		
+Psa8:8	Psa8:8.t10	word	of	H3220	Psa8:8.6		
+Psa8:8	Psa8:8.t11	word	the	H3220	Psa8:8.5		
+Psa8:8	Psa8:8.t12	word	sea,	H3220	Psa8:8.6		
+Psa8:8	Psa8:8.t13	Paragraph Start					
+Psa8:8	Psa8:8.t14	word	all	H5674	Psa8:8.7		
+Psa8:8	Psa8:8.t15	word	that	H5674	Psa8:8.7		
+Psa8:8	Psa8:8.t16	word	swim	H5674	Psa8:8.7		
+Psa8:8	Psa8:8.t17	word	the	H734			Psa8:8.5
+Psa8:8	Psa8:8.t18	word	paths	H734	Psa8:8.8		
+Psa8:8	Psa8:8.t19	word	of	H3220	Psa8:8.9		
+Psa8:8	Psa8:8.t20	word	the	H3220	Psa8:8.5		
+Psa8:8	Psa8:8.t21	word	seas.	H3220	Psa8:8.9		
+Psa8:9	Psa8:9.t1	Paragraph Start					
+Psa8:9	Psa8:9.t2	word	O	H3068	Psa8:9.1		
+Psa8:9	Psa8:9.t3	word	LORD,	H3068	Psa8:9.1		
+Psa8:9	Psa8:9.t4	word	our	H113	Psa8:9.3		
+Psa8:9	Psa8:9.t5	word	Lord,	H113	Psa8:9.2		
+Psa8:9	Psa8:9.t6	Paragraph Start					
+Psa8:9	Psa8:9.t7	word	how	H4100	Psa8:9.4		
+Psa8:9	Psa8:9.t8	word	majestic	H117	Psa8:9.6		
+Psa8:9	Psa8:9.t9	word	is	H8034	Psa8:9.7		
+Psa8:9	Psa8:9.t10	word	Your	H8034	Psa8:9.8		
+Psa8:9	Psa8:9.t11	word	name	H8034	Psa8:9.7		
+Psa8:9	Psa8:9.t12	word	in	H3605	Psa8:9.9		
+Psa8:9	Psa8:9.t13	word	all	H3605	Psa8:9.10		
+Psa8:9	Psa8:9.t14	word	the	H776	Psa8:9.12		
+Psa8:9	Psa8:9.t15	word	earth!	H776	Psa8:9.13		

@@ -1,0 +1,535 @@
+verse	id	kind	text	strongs	morpheme	resolved	candidates
+Nam3:1	Nam3:1.t1	Heading	Judgment on Nineveh				
+Nam3:1	Nam3:1.t2	Paragraph Start					
+Nam3:1	Nam3:1.t3	word	Woe	H1945	Nam3:1.1		
+Nam3:1	Nam3:1.t4	word	to	H5892	Nam3:1.2		
+Nam3:1	Nam3:1.t5	word	the	H5892	None		
+Nam3:1	Nam3:1.t6	word	city	H5892	Nam3:1.2		
+Nam3:1	Nam3:1.t7	word	of	H1818	Nam3:1.3		
+Nam3:1	Nam3:1.t8	word	blood,	H1818	Nam3:1.3		
+Nam3:1	Nam3:1.t9	Paragraph Start					
+Nam3:1	Nam3:1.t10	word	full	H3605	Nam3:1.4		
+Nam3:1	Nam3:1.t11	word	of	H3585	Nam3:1.6		
+Nam3:1	Nam3:1.t12	word	lies,	H3585	Nam3:1.6		
+Nam3:1	Nam3:1.t13	Paragraph Start					
+Nam3:1	Nam3:1.t14	word	full	H4392	Nam3:1.8		
+Nam3:1	Nam3:1.t15	word	of	H4392	Nam3:1.8		
+Nam3:1	Nam3:1.t16	word	plunder,	H6563	Nam3:1.7		
+Nam3:1	Nam3:1.t17	Paragraph Start					
+Nam3:1	Nam3:1.t18	word	never	H3808	Nam3:1.9		
+Nam3:1	Nam3:1.t19	word	without	H4185	Nam3:1.10		
+Nam3:1	Nam3:1.t20	word	prey.	H2964	Nam3:1.11		
+Nam3:2	Nam3:2.t1	Paragraph Start					
+Nam3:2	Nam3:2.t2	word	The	H6963	None		
+Nam3:2	Nam3:2.t3	word	crack	H6963	Nam3:2.1		
+Nam3:2	Nam3:2.t4	word	of	H7752	Nam3:2.2		
+Nam3:2	Nam3:2.t5	word	the	H7752	None		
+Nam3:2	Nam3:2.t6	word	whip,	H7752	Nam3:2.2		
+Nam3:2	Nam3:2.t7	Paragraph Start					
+Nam3:2	Nam3:2.t8	word	the	H6963	None		
+Nam3:2	Nam3:2.t9	word	rumble	H6963	Nam3:2.4		
+Nam3:2	Nam3:2.t10	word	of	H212	Nam3:2.6		
+Nam3:2	Nam3:2.t11	word	the	H212	None		
+Nam3:2	Nam3:2.t12	word	wheel,	H212	Nam3:2.6		
+Nam3:2	Nam3:2.t13	Paragraph Start					
+Nam3:2	Nam3:2.t14	word	galloping	H1725	Nam3:2.9		
+Nam3:2	Nam3:2.t15	word	horse	H5483	Nam3:2.8		
+Nam3:2	Nam3:2.t16	Paragraph Start					
+Nam3:2	Nam3:2.t17	word	and	H7540	Nam3:2.10		
+Nam3:2	Nam3:2.t18	word	bounding	H7540	Nam3:2.12		
+Nam3:2	Nam3:2.t19	word	chariot!	H4818	Nam3:2.11		
+Nam3:3	Nam3:3.t1	Paragraph Start					
+Nam3:3	Nam3:3.t2	word	Charging	H5927	Nam3:3.2		
+Nam3:3	Nam3:3.t3	word	horseman,	H6571	Nam3:3.1		
+Nam3:3	Nam3:3.t4	Paragraph Start					
+Nam3:3	Nam3:3.t5	word	flashing	H3851	Nam3:3.7		
+Nam3:3	Nam3:3.t6	word	sword,	H2719	Nam3:3.5		
+Nam3:3	Nam3:3.t7	Paragraph Start					
+Nam3:3	Nam3:3.t8	word	shining	H1300	Nam3:3.7		
+Nam3:3	Nam3:3.t9	word	spear;	H2595	Nam3:3.8		
+Nam3:3	Nam3:3.t10	Paragraph Start					
+Nam3:3	Nam3:3.t11	word	heaps	H7230	Nam3:3.10		
+Nam3:3	Nam3:3.t12	word	of	H2491	Nam3:3.10		
+Nam3:3	Nam3:3.t13	word	slain,	H2491	Nam3:3.11		
+Nam3:3	Nam3:3.t14	Paragraph Start					
+Nam3:3	Nam3:3.t15	word	mounds	H3514	Nam3:3.13		
+Nam3:3	Nam3:3.t16	word	of	H6297	Nam3:3.13		
+Nam3:3	Nam3:3.t17	word	corpses,	H6297	Nam3:3.14		
+Nam3:3	Nam3:3.t18	Paragraph Start					
+Nam3:3	Nam3:3.t19	word	dead	H1472	Nam3:3.19		
+Nam3:3	Nam3:3.t20	word	bodies	H1472	Nam3:3.19		
+Nam3:3	Nam3:3.t21	word	without	H369	Nam3:3.16		
+Nam3:3	Nam3:3.t22	word	end—	H7097	Nam3:3.17		
+Nam3:3	Nam3:3.t23	Paragraph Start					
+Nam3:3	Nam3:3.t24	word	they	H3782	Nam3:3.21		
+Nam3:3	Nam3:3.t25	word	stumble	H3782	Nam3:3.21		
+Nam3:3	Nam3:3.t26	word	over	H1472	Nam3:3.19		
+Nam3:3	Nam3:3.t27	word	their	H1472	Nam3:3.19		
+Nam3:3	Nam3:3.t28	word	dead—	H1472	Nam3:3.19		
+Nam3:4	Nam3:4.t1	Paragraph Start					
+Nam3:4	Nam3:4.t2	word	because	H7230	Nam3:4.2		
+Nam3:4	Nam3:4.t3	word	of	H7230	Nam3:4.2		
+Nam3:4	Nam3:4.t4	word	the	H7230			Nam3:4.9
+Nam3:4	Nam3:4.t5	word	many	H7230	Nam3:4.2		
+Nam3:4	Nam3:4.t6	word	harlotries	H2183	Nam3:4.3		
+Nam3:4	Nam3:4.t7	word	of	H2181	Nam3:4.4		
+Nam3:4	Nam3:4.t8	word	the	H2181			Nam3:4.9
+Nam3:4	Nam3:4.t9	word	harlot,	H2181	Nam3:4.4		
+Nam3:4	Nam3:4.t10	Paragraph Start					
+Nam3:4	Nam3:4.t11	word	the	H2580			Nam3:4.9
+Nam3:4	Nam3:4.t12	word	seductive	H2580	Nam3:4.6		
+Nam3:4	Nam3:4.t13	word	mistress	H1172	Nam3:4.7		
+Nam3:4	Nam3:4.t14	word	of	H3785	Nam3:4.8		
+Nam3:4	Nam3:4.t15	word	sorcery,	H3785	Nam3:4.8		
+Nam3:4	Nam3:4.t16	Paragraph Start					
+Nam3:4	Nam3:4.t17	word	who	H4376	Nam3:4.9		
+Nam3:4	Nam3:4.t18	word	betrays	H4376	Nam3:4.10		
+Nam3:4	Nam3:4.t19	word	nations	H1471	Nam3:4.11		
+Nam3:4	Nam3:4.t20	word	by	H2183	Nam3:4.12		
+Nam3:4	Nam3:4.t21	word	her	H2183	Nam3:4.14		
+Nam3:4	Nam3:4.t22	word	prostitution	H2183	Nam3:4.13		
+Nam3:4	Nam3:4.t23	Paragraph Start					
+Nam3:4	Nam3:4.t24	word	and	H4940	Nam3:4.15		
+Nam3:4	Nam3:4.t25	word	clans	H4940	Nam3:4.16		
+Nam3:4	Nam3:4.t26	word	by	H3785	Nam3:4.17		
+Nam3:4	Nam3:4.t27	word	her	H3785	Nam3:4.19		
+Nam3:4	Nam3:4.t28	word	witchcraft.	H3785	Nam3:4.18		
+Nam3:5	Nam3:5.t1	Paragraph Start					
+Nam3:5	Nam3:5.t2	word	“Behold,	H2005	Nam3:5.1		
+Nam3:5	Nam3:5.t3	word	I	H413	Nam3:5.3		
+Nam3:5	Nam3:5.t4	word	[am]	H413	None		
+Nam3:5	Nam3:5.t5	word	against	H413	Nam3:5.3		
+Nam3:5	Nam3:5.t6	word	you,”	H413	Nam3:5.4		
+Nam3:5	Nam3:5.t7	Paragraph Start					
+Nam3:5	Nam3:5.t8	word	declares	H5002	Nam3:5.5		
+Nam3:5	Nam3:5.t9	word	the	H3068	None		
+Nam3:5	Nam3:5.t10	word	LORD	H3068	Nam3:5.6		
+Nam3:5	Nam3:5.t11	word	of	H6635	Nam3:5.7		
+Nam3:5	Nam3:5.t12	word	Hosts.	H6635	Nam3:5.7		
+Nam3:5	Nam3:5.t13	Paragraph Start					
+Nam3:5	Nam3:5.t14	word	“I	H1540	Nam3:5.9		
+Nam3:5	Nam3:5.t15	word	will	H1540	Nam3:5.9		
+Nam3:5	Nam3:5.t16	word	lift	H1540	Nam3:5.9		
+Nam3:5	Nam3:5.t17	word	your	H7757	Nam3:5.11		
+Nam3:5	Nam3:5.t18	word	skirts	H7757	Nam3:5.10		
+Nam3:5	Nam3:5.t19	word	over	H5921	Nam3:5.12		
+Nam3:5	Nam3:5.t20	word	your	H6440	Nam3:5.15		
+Nam3:5	Nam3:5.t21	word	face.	H6440	Nam3:5.14		
+Nam3:5	Nam3:5.t22	Paragraph Start					
+Nam3:5	Nam3:5.t23	word	I	H7200	Nam3:5.17		
+Nam3:5	Nam3:5.t24	word	will	H7200	Nam3:5.17		
+Nam3:5	Nam3:5.t25	word	show	H7200	Nam3:5.17		
+Nam3:5	Nam3:5.t26	word	your	H4626	Nam3:5.20		
+Nam3:5	Nam3:5.t27	word	nakedness	H4626	Nam3:5.19		
+Nam3:5	Nam3:5.t28	word	to	H1471	Nam3:5.18		
+Nam3:5	Nam3:5.t29	word	the	H1471	None		
+Nam3:5	Nam3:5.t30	word	nations	H1471	Nam3:5.18		
+Nam3:5	Nam3:5.t31	Paragraph Start					
+Nam3:5	Nam3:5.t32	word	and	H7036	Nam3:5.21		
+Nam3:5	Nam3:5.t33	word	your	H7036	Nam3:5.24		
+Nam3:5	Nam3:5.t34	word	shame	H7036	Nam3:5.23		
+Nam3:5	Nam3:5.t35	word	to	H4467	Nam3:5.22		
+Nam3:5	Nam3:5.t36	word	the	H4467	None		
+Nam3:5	Nam3:5.t37	word	kingdoms.	H4467	Nam3:5.22		
+Nam3:6	Nam3:6.t1	Paragraph Start					
+Nam3:6	Nam3:6.t2	word	I	H7993	Nam3:6.2		
+Nam3:6	Nam3:6.t3	word	will	H7993	Nam3:6.2		
+Nam3:6	Nam3:6.t4	word	pelt	H7993	Nam3:6.2		
+Nam3:6	Nam3:6.t5	word	you	H5921	Nam3:6.4		
+Nam3:6	Nam3:6.t6	word	with	H8251	Nam3:6.5		
+Nam3:6	Nam3:6.t7	word	filth	H8251	Nam3:6.5		
+Nam3:6	Nam3:6.t8	Paragraph Start					
+Nam3:6	Nam3:6.t9	word	and	H5034	Nam3:6.6		
+Nam3:6	Nam3:6.t10	word	treat	H5034	Nam3:6.7		
+Nam3:6	Nam3:6.t11	word	you	H5034	Nam3:6.8		
+Nam3:6	Nam3:6.t12	word	with	H5034	Nam3:6.7		
+Nam3:6	Nam3:6.t13	word	contempt;	H5034	Nam3:6.7		
+Nam3:6	Nam3:6.t14	Paragraph Start					
+Nam3:6	Nam3:6.t15	word	I	H7760	Nam3:6.10		
+Nam3:6	Nam3:6.t16	word	will	H7760	Nam3:6.10		
+Nam3:6	Nam3:6.t17	word	make	H7760	Nam3:6.10		
+Nam3:6	Nam3:6.t18	word	a	H7210	None		
+Nam3:6	Nam3:6.t19	word	spectacle	H7210	Nam3:6.13		
+Nam3:6	Nam3:6.t20	word	of	H7210	Nam3:6.13		
+Nam3:6	Nam3:6.t21	word	you.	H7210	Nam3:6.13		
+Nam3:7	Nam3:7.t1	Paragraph Start					
+Nam3:7	Nam3:7.t2	word	Then	H1961	Nam3:7.2		
+Nam3:7	Nam3:7.t3	word	all	H3605	Nam3:7.3		
+Nam3:7	Nam3:7.t4	word	who	H7200	Nam3:7.5		
+Nam3:7	Nam3:7.t5	word	see	H7200	Nam3:7.5		
+Nam3:7	Nam3:7.t6	word	you	H7200	Nam3:7.6		
+Nam3:7	Nam3:7.t7	Paragraph Start					
+Nam3:7	Nam3:7.t8	word	will	H5074	Nam3:7.7		
+Nam3:7	Nam3:7.t9	word	recoil	H5074	Nam3:7.7		
+Nam3:7	Nam3:7.t10	word	from	H4480	Nam3:7.8		
+Nam3:7	Nam3:7.t11	word	you	H4480	Nam3:7.9		
+Nam3:7	Nam3:7.t12	word	and	H559	Nam3:7.10		
+Nam3:7	Nam3:7.t13	word	say,	H559	Nam3:7.11		
+Nam3:7	Nam3:7.t14	Paragraph Start					
+Nam3:7	Nam3:7.t15	word	‘Nineveh	H5210	Nam3:7.13		
+Nam3:7	Nam3:7.t16	word	is	H7703	Nam3:7.12		
+Nam3:7	Nam3:7.t17	word	devastated;	H7703	Nam3:7.12		
+Nam3:7	Nam3:7.t18	Paragraph Start					
+Nam3:7	Nam3:7.t19	word	who	H4310	Nam3:7.14		
+Nam3:7	Nam3:7.t20	word	will	H5110	Nam3:7.15		
+Nam3:7	Nam3:7.t21	word	grieve	H5110	Nam3:7.15		
+Nam3:7	Nam3:7.t22	word	for		Nam3:7.16		
+Nam3:7	Nam3:7.t23	word	her?’		Nam3:7.17		
+Nam3:7	Nam3:7.t24	Paragraph Start					
+Nam3:7	Nam3:7.t25	word	Where	H370	Nam3:7.19		
+Nam3:7	Nam3:7.t26	word	can	H1245	Nam3:7.20		
+Nam3:7	Nam3:7.t27	word	I	H1245	Nam3:7.20		
+Nam3:7	Nam3:7.t28	word	find	H1245	Nam3:7.20		
+Nam3:7	Nam3:7.t29	Paragraph Start					
+Nam3:7	Nam3:7.t30	word	comforters	H5162	Nam3:7.21		
+Nam3:7	Nam3:7.t31	word	for		Nam3:7.22		
+Nam3:7	Nam3:7.t32	word	you?”		Nam3:7.23		
+Nam3:8	Nam3:8.t1	Paragraph Start					
+Nam3:8	Nam3:8.t2	word	Are	H3190	Nam3:8.2		
+Nam3:8	Nam3:8.t3	word	you	H3190	Nam3:8.2		
+Nam3:8	Nam3:8.t4	word	better	H3190	Nam3:8.2		
+Nam3:8	Nam3:8.t5	word	than	H4996	Nam3:8.3		
+Nam3:8	Nam3:8.t6	word	Thebes,	H4996	Nam3:8.4		
+Nam3:8	Nam3:8.t7	Footnotes	Hebrew <i>No-amon</i>				
+Nam3:8	Nam3:8.t8	Paragraph Start					
+Nam3:8	Nam3:8.t9	word	stationed	H3427	Nam3:8.7		
+Nam3:8	Nam3:8.t10	word	by	H2975	Nam3:8.8		
+Nam3:8	Nam3:8.t11	word	the	H2975			Nam3:8.6
+Nam3:8	Nam3:8.t12	word	Nile	H2975	Nam3:8.9		
+Nam3:8	Nam3:8.t13	word	with	H4325	Nam3:8.10		
+Nam3:8	Nam3:8.t14	word	water	H4325	Nam3:8.10		
+Nam3:8	Nam3:8.t15	word	around	H5439	Nam3:8.11		
+Nam3:8	Nam3:8.t16	word	her,		Nam3:8.13		
+Nam3:8	Nam3:8.t17	Paragraph Start					
+Nam3:8	Nam3:8.t18	word	whose	H834	Nam3:8.14		
+Nam3:8	Nam3:8.t19	word	rampart	H2426	Nam3:8.16		
+Nam3:8	Nam3:8.t20	word	was	H3220	Nam3:8.17		
+Nam3:8	Nam3:8.t21	word	the	H3220			Nam3:8.6
+Nam3:8	Nam3:8.t22	word	sea,	H3220	Nam3:8.17		
+Nam3:8	Nam3:8.t23	Paragraph Start					
+Nam3:8	Nam3:8.t24	word	whose	H2346	Nam3:8.20		
+Nam3:8	Nam3:8.t25	word	wall	H2346	Nam3:8.20		
+Nam3:8	Nam3:8.t26	word	was	H3220	Nam3:8.19		
+Nam3:8	Nam3:8.t27	word	the	H3220			Nam3:8.6
+Nam3:8	Nam3:8.t28	word	water?	H3220	Nam3:8.19		
+Nam3:9	Nam3:9.t1	Paragraph Start					
+Nam3:9	Nam3:9.t2	word	Cush	H3568	Nam3:9.1		
+Nam3:9	Nam3:9.t3	Footnotes	That is, the upper Nile region				
+Nam3:9	Nam3:9.t4	word	and	H4714	Nam3:9.4		
+Nam3:9	Nam3:9.t5	word	Egypt	H4714	Nam3:9.5		
+Nam3:9	Nam3:9.t6	word	were	H369	Nam3:9.7		
+Nam3:9	Nam3:9.t7	word	her	H369	Nam3:9.7		
+Nam3:9	Nam3:9.t8	word	boundless	H369	Nam3:9.7		
+Nam3:9	Nam3:9.t9	word	strength;	H6109	Nam3:9.2		
+Nam3:9	Nam3:9.t10	Paragraph Start					
+Nam3:9	Nam3:9.t11	word	Put	H6316	Nam3:9.9		
+Nam3:9	Nam3:9.t12	word	and	H3864	Nam3:9.10		
+Nam3:9	Nam3:9.t13	word	Libya	H3864	Nam3:9.11		
+Nam3:9	Nam3:9.t14	word	were	H1961	Nam3:9.12		
+Nam3:9	Nam3:9.t15	word	her	H5833	Nam3:9.14		
+Nam3:9	Nam3:9.t16	word	allies.	H5833	Nam3:9.14		
+Nam3:10	Nam3:10.t1	Paragraph Start					
+Nam3:10	Nam3:10.t2	word	Yet	H1571	Nam3:10.1		
+Nam3:10	Nam3:10.t3	word	she	H1931	Nam3:10.3		
+Nam3:10	Nam3:10.t4	word	became	H1473	Nam3:10.5		
+Nam3:10	Nam3:10.t5	word	an	H1473	None		
+Nam3:10	Nam3:10.t6	word	exile;	H1473	Nam3:10.5		
+Nam3:10	Nam3:10.t7	Paragraph Start					
+Nam3:10	Nam3:10.t8	word	she	H1980	Nam3:10.6		
+Nam3:10	Nam3:10.t9	word	went	H1980	Nam3:10.6		
+Nam3:10	Nam3:10.t10	word	into	H7628	Nam3:10.7		
+Nam3:10	Nam3:10.t11	word	captivity.	H7628	Nam3:10.8		
+Nam3:10	Nam3:10.t12	Paragraph Start					
+Nam3:10	Nam3:10.t13	word	Her	H5768	Nam3:10.10		
+Nam3:10	Nam3:10.t14	word	infants	H5768	Nam3:10.10		
+Nam3:10	Nam3:10.t15	word	were	H7376	Nam3:10.12		
+Nam3:10	Nam3:10.t16	word	dashed	H7376	Nam3:10.12		
+Nam3:10	Nam3:10.t17	word	to	H7376	Nam3:10.12		
+Nam3:10	Nam3:10.t18	word	pieces	H7376	Nam3:10.12		
+Nam3:10	Nam3:10.t19	Paragraph Start					
+Nam3:10	Nam3:10.t20	word	at	H7218	Nam3:10.13		
+Nam3:10	Nam3:10.t21	word	the	H7218	None		
+Nam3:10	Nam3:10.t22	word	head	H7218	Nam3:10.14		
+Nam3:10	Nam3:10.t23	word	of	H3605	Nam3:10.15		
+Nam3:10	Nam3:10.t24	word	every	H3605	Nam3:10.15		
+Nam3:10	Nam3:10.t25	word	street.	H2351	Nam3:10.17		
+Nam3:10	Nam3:10.t26	Paragraph Start					
+Nam3:10	Nam3:10.t27	word	They	H3032	Nam3:10.23		
+Nam3:10	Nam3:10.t28	word	cast	H3032	Nam3:10.23		
+Nam3:10	Nam3:10.t29	word	lots	H1486	Nam3:10.24		
+Nam3:10	Nam3:10.t30	word	for	H5921	Nam3:10.19		
+Nam3:10	Nam3:10.t31	word	her	H3513	Nam3:10.21		
+Nam3:10	Nam3:10.t32	word	dignitaries,	H3513	Nam3:10.21		
+Nam3:10	Nam3:10.t33	Paragraph Start					
+Nam3:10	Nam3:10.t34	word	and	H3605	Nam3:10.25		
+Nam3:10	Nam3:10.t35	word	all	H3605	Nam3:10.26		
+Nam3:10	Nam3:10.t36	word	her	H1419	Nam3:10.28		
+Nam3:10	Nam3:10.t37	word	nobles	H1419	Nam3:10.28		
+Nam3:10	Nam3:10.t38	word	were	H7576	Nam3:10.30		
+Nam3:10	Nam3:10.t39	word	bound	H7576	Nam3:10.30		
+Nam3:10	Nam3:10.t40	word	in	H2131	Nam3:10.31		
+Nam3:10	Nam3:10.t41	word	chains.	H2131	Nam3:10.32		
+Nam3:11	Nam3:11.t1	Paragraph Start					
+Nam3:11	Nam3:11.t2	word	You	H859	Nam3:11.3		
+Nam3:11	Nam3:11.t3	word	too	H1571	Nam3:11.1		
+Nam3:11	Nam3:11.t4	word	will	H7937	Nam3:11.4		
+Nam3:11	Nam3:11.t5	word	become	H7937	Nam3:11.4		
+Nam3:11	Nam3:11.t6	word	drunk;	H7937	Nam3:11.4		
+Nam3:11	Nam3:11.t7	Paragraph Start					
+Nam3:11	Nam3:11.t8	word	you	H1961	Nam3:11.4		
+Nam3:11	Nam3:11.t9	word	will	H1961	Nam3:11.4		
+Nam3:11	Nam3:11.t10	word	go	H1961	Nam3:11.5		
+Nam3:11	Nam3:11.t11	word	into	H5956	Nam3:11.6		
+Nam3:11	Nam3:11.t12	word	hiding	H5956	Nam3:11.6		
+Nam3:11	Nam3:11.t13	Paragraph Start					
+Nam3:11	Nam3:11.t14	word	and	H1571	Nam3:11.7		
+Nam3:11	Nam3:11.t15	word	seek	H1245	Nam3:11.10		
+Nam3:11	Nam3:11.t16	word	refuge	H4581	Nam3:11.11		
+Nam3:11	Nam3:11.t17	word	from	H341	Nam3:11.12		
+Nam3:11	Nam3:11.t18	word	the	H341	None		
+Nam3:11	Nam3:11.t19	word	enemy.	H341	Nam3:11.13		
+Nam3:12	Nam3:12.t1	Paragraph Start					
+Nam3:12	Nam3:12.t2	word	All	H3605	Nam3:12.1		
+Nam3:12	Nam3:12.t3	word	your	H4013	Nam3:12.4		
+Nam3:12	Nam3:12.t4	word	fortresses	H4013	Nam3:12.3		
+Nam3:12	Nam3:12.t5	word	are	H8384	Nam3:12.5		
+Nam3:12	Nam3:12.t6	word	fig	H8384	Nam3:12.5		
+Nam3:12	Nam3:12.t7	word	trees	H8384	Nam3:12.5		
+Nam3:12	Nam3:12.t8	Paragraph Start					
+Nam3:12	Nam3:12.t9	word	with	H5973	Nam3:12.6		
+Nam3:12	Nam3:12.t10	word	the	H1061	None		
+Nam3:12	Nam3:12.t11	word	first	H1061	Nam3:12.8		
+Nam3:12	Nam3:12.t12	word	ripe	H1061	Nam3:12.8		
+Nam3:12	Nam3:12.t13	word	figs;	H1061	Nam3:12.8		
+Nam3:12	Nam3:12.t14	Paragraph Start					
+Nam3:12	Nam3:12.t15	word	when	H518	Nam3:12.9		
+Nam3:12	Nam3:12.t16	word	shaken,	H5128	Nam3:12.11		
+Nam3:12	Nam3:12.t17	word	they	H5307	Nam3:12.13		
+Nam3:12	Nam3:12.t18	word	fall	H5307	Nam3:12.13		
+Nam3:12	Nam3:12.t19	Paragraph Start					
+Nam3:12	Nam3:12.t20	word	into	H5921	Nam3:12.14		
+Nam3:12	Nam3:12.t21	word	the	H6310	None		
+Nam3:12	Nam3:12.t22	word	mouth	H6310	Nam3:12.16		
+Nam3:12	Nam3:12.t23	word	of	H398	Nam3:12.17		
+Nam3:12	Nam3:12.t24	word	the	H398	None		
+Nam3:12	Nam3:12.t25	word	eater!	H398	Nam3:12.17		
+Nam3:13	Nam3:13.t1	Paragraph Start					
+Nam3:13	Nam3:13.t2	word	Look	H2009	Nam3:13.1		
+Nam3:13	Nam3:13.t3	word	at	H2009	Nam3:13.1		
+Nam3:13	Nam3:13.t4	word	your	H5971	Nam3:13.3		
+Nam3:13	Nam3:13.t5	word	troops—	H5971	Nam3:13.2		
+Nam3:13	Nam3:13.t6	Paragraph Start					
+Nam3:13	Nam3:13.t7	word	they	H802	Nam3:13.4		
+Nam3:13	Nam3:13.t8	word	are	H802	Nam3:13.4		
+Nam3:13	Nam3:13.t9	word	like	H802	Nam3:13.4		
+Nam3:13	Nam3:13.t10	word	your	H802	Nam3:13.4		
+Nam3:13	Nam3:13.t11	word	women!	H802	Nam3:13.4		
+Nam3:13	Nam3:13.t12	Paragraph Start					
+Nam3:13	Nam3:13.t13	word	The	H8179	None		
+Nam3:13	Nam3:13.t14	word	gates	H8179	Nam3:13.13		
+Nam3:13	Nam3:13.t15	word	of	H776	Nam3:13.14		
+Nam3:13	Nam3:13.t16	word	your	H776	Nam3:13.15		
+Nam3:13	Nam3:13.t17	word	land	H776	Nam3:13.14		
+Nam3:13	Nam3:13.t18	Paragraph Start					
+Nam3:13	Nam3:13.t19	word	are	H6605	Nam3:13.11		
+Nam3:13	Nam3:13.t20	word	wide	H6605	Nam3:13.11		
+Nam3:13	Nam3:13.t21	word	open	H6605	Nam3:13.11		
+Nam3:13	Nam3:13.t22	word	to	H341	Nam3:13.8		
+Nam3:13	Nam3:13.t23	word	your	H341	Nam3:13.10		
+Nam3:13	Nam3:13.t24	word	enemies;	H341	Nam3:13.9		
+Nam3:13	Nam3:13.t25	Paragraph Start					
+Nam3:13	Nam3:13.t26	word	fire	H784	Nam3:13.17		
+Nam3:13	Nam3:13.t27	word	consumes	H398	Nam3:13.16		
+Nam3:13	Nam3:13.t28	word	their	H1280	Nam3:13.18		
+Nam3:13	Nam3:13.t29	word	bars.	H1280	Nam3:13.18		
+Nam3:14	Nam3:14.t1	Paragraph Start					
+Nam3:14	Nam3:14.t2	word	Draw	H7579	Nam3:14.3		
+Nam3:14	Nam3:14.t3	word	your		Nam3:14.2		
+Nam3:14	Nam3:14.t4	word	water	H4325	Nam3:14.1		
+Nam3:14	Nam3:14.t5	word	for	H4692	Nam3:14.2		
+Nam3:14	Nam3:14.t6	word	the	H4692	None		
+Nam3:14	Nam3:14.t7	word	siege;	H4692	Nam3:14.2		
+Nam3:14	Nam3:14.t8	Paragraph Start					
+Nam3:14	Nam3:14.t9	word	strengthen	H2388	Nam3:14.7		
+Nam3:14	Nam3:14.t10	word	your	H4013	Nam3:14.9		
+Nam3:14	Nam3:14.t11	word	fortresses.	H4013	Nam3:14.8		
+Nam3:14	Nam3:14.t12	Paragraph Start					
+Nam3:14	Nam3:14.t13	word	Work	H935	Nam3:14.10		
+Nam3:14	Nam3:14.t14	word	the	H2916	None		
+Nam3:14	Nam3:14.t15	word	clay	H2916	Nam3:14.12		
+Nam3:14	Nam3:14.t16	word	and	H7429	Nam3:14.13		
+Nam3:14	Nam3:14.t17	word	tread	H7429	Nam3:14.14		
+Nam3:14	Nam3:14.t18	word	the	H2563	None		
+Nam3:14	Nam3:14.t19	word	mortar;	H2563	Nam3:14.16		
+Nam3:14	Nam3:14.t20	Paragraph Start					
+Nam3:14	Nam3:14.t21	word	repair	H2388	Nam3:14.17		
+Nam3:14	Nam3:14.t22	word	the	H4404	None		
+Nam3:14	Nam3:14.t23	word	brick	H4404	Nam3:14.18		
+Nam3:14	Nam3:14.t24	word	[kiln]!	H4404	None		
+Nam3:15	Nam3:15.t1	Paragraph Start					
+Nam3:15	Nam3:15.t2	word	There	H8033	Nam3:15.1		
+Nam3:15	Nam3:15.t3	word	the	H784	None		
+Nam3:15	Nam3:15.t4	word	fire	H784	Nam3:15.4		
+Nam3:15	Nam3:15.t5	word	will	H398	Nam3:15.2		
+Nam3:15	Nam3:15.t6	word	devour	H398	Nam3:15.2		
+Nam3:15	Nam3:15.t7	word	you;	H398	Nam3:15.3		
+Nam3:15	Nam3:15.t8	Paragraph Start					
+Nam3:15	Nam3:15.t9	word	the	H2719	None		
+Nam3:15	Nam3:15.t10	word	sword	H2719	Nam3:15.7		
+Nam3:15	Nam3:15.t11	word	will	H3772	Nam3:15.5		
+Nam3:15	Nam3:15.t12	word	cut	H3772	Nam3:15.5		
+Nam3:15	Nam3:15.t13	word	you	H3772	Nam3:15.6		
+Nam3:15	Nam3:15.t14	word	down	H3772	Nam3:15.5		
+Nam3:15	Nam3:15.t15	Paragraph Start					
+Nam3:15	Nam3:15.t16	word	and	H398	Nam3:15.8		
+Nam3:15	Nam3:15.t17	word	consume	H398	Nam3:15.8		
+Nam3:15	Nam3:15.t18	word	you	H398	Nam3:15.9		
+Nam3:15	Nam3:15.t19	word	like	H3218	Nam3:15.10		
+Nam3:15	Nam3:15.t20	word	a	H3218	None		
+Nam3:15	Nam3:15.t21	word	young	H3218	Nam3:15.11		
+Nam3:15	Nam3:15.t22	word	locust.	H3218	Nam3:15.11		
+Nam3:15	Nam3:15.t23	Paragraph Start					
+Nam3:15	Nam3:15.t24	word	Make	H3513	Nam3:15.12		
+Nam3:15	Nam3:15.t25	word	yourself	H3513	Nam3:15.12		
+Nam3:15	Nam3:15.t26	word	many	H3513	Nam3:15.12		
+Nam3:15	Nam3:15.t27	word	like	H3218	Nam3:15.13		
+Nam3:15	Nam3:15.t28	word	the	H3218	None		
+Nam3:15	Nam3:15.t29	word	young	H3218	Nam3:15.14		
+Nam3:15	Nam3:15.t30	word	locust;	H3218	Nam3:15.14		
+Nam3:15	Nam3:15.t31	Paragraph Start					
+Nam3:15	Nam3:15.t32	word	make	H3513	Nam3:15.15		
+Nam3:15	Nam3:15.t33	word	yourself	H3513	Nam3:15.15		
+Nam3:15	Nam3:15.t34	word	many	H3513	Nam3:15.15		
+Nam3:15	Nam3:15.t35	word	like	H697	Nam3:15.16		
+Nam3:15	Nam3:15.t36	word	the	H697	None		
+Nam3:15	Nam3:15.t37	word	swarming	H697	Nam3:15.17		
+Nam3:15	Nam3:15.t38	word	locust!	H697	Nam3:15.17		
+Nam3:16	Nam3:16.t1	Paragraph Start					
+Nam3:16	Nam3:16.t2	word	You	H7235	Nam3:16.1		
+Nam3:16	Nam3:16.t3	word	have	H7235	Nam3:16.1		
+Nam3:16	Nam3:16.t4	word	multiplied	H7235	Nam3:16.1		
+Nam3:16	Nam3:16.t5	word	your	H7402	Nam3:16.3		
+Nam3:16	Nam3:16.t6	word	merchants	H7402	Nam3:16.2		
+Nam3:16	Nam3:16.t7	Paragraph Start					
+Nam3:16	Nam3:16.t8	word	more	H3556	Nam3:16.5		
+Nam3:16	Nam3:16.t9	word	than	H3556	Nam3:16.5		
+Nam3:16	Nam3:16.t10	word	the	H3556			Nam3:16.6
+Nam3:16	Nam3:16.t11	word	stars	H3556	Nam3:16.5		
+Nam3:16	Nam3:16.t12	word	of	H8064	Nam3:16.7		
+Nam3:16	Nam3:16.t13	word	the	H8064	Nam3:16.6		
+Nam3:16	Nam3:16.t14	word	sky.	H8064	Nam3:16.7		
+Nam3:16	Nam3:16.t15	Paragraph Start					
+Nam3:16	Nam3:16.t16	word	The	H3218			Nam3:16.6
+Nam3:16	Nam3:16.t17	word	young	H3218	Nam3:16.8		
+Nam3:16	Nam3:16.t18	word	locust	H3218	Nam3:16.8		
+Nam3:16	Nam3:16.t19	word	strips	H6584	Nam3:16.9		
+Nam3:16	Nam3:16.t20	word	the	H6584			Nam3:16.6
+Nam3:16	Nam3:16.t21	word	land	H6584	Nam3:16.9		
+Nam3:16	Nam3:16.t22	Paragraph Start					
+Nam3:16	Nam3:16.t23	word	and	H5774	Nam3:16.10		
+Nam3:16	Nam3:16.t24	word	flies	H5774	Nam3:16.11		
+Nam3:16	Nam3:16.t25	word	away.	H5774	Nam3:16.11		
+Nam3:17	Nam3:17.t1	Paragraph Start					
+Nam3:17	Nam3:17.t2	word	Your	H4502	Nam3:17.2		
+Nam3:17	Nam3:17.t3	word	guards	H4502	Nam3:17.1		
+Nam3:17	Nam3:17.t4	Footnotes	Or <i>princes</i>				
+Nam3:17	Nam3:17.t5	word	are	H697	Nam3:17.4		
+Nam3:17	Nam3:17.t6	word	like	H697	Nam3:17.4		
+Nam3:17	Nam3:17.t7	word	the	H697			Nam3:17.11
+Nam3:17	Nam3:17.t8	word	swarming	H697	Nam3:17.4		
+Nam3:17	Nam3:17.t9	word	locust,	H697	Nam3:17.4		
+Nam3:17	Nam3:17.t10	Paragraph Start					
+Nam3:17	Nam3:17.t11	word	and	H2951	Nam3:17.5		
+Nam3:17	Nam3:17.t12	word	your	H2951	Nam3:17.7		
+Nam3:17	Nam3:17.t13	word	scribes	H2951	Nam3:17.6		
+Nam3:17	Nam3:17.t14	Footnotes	Or <i>marshals</i>				
+Nam3:17	Nam3:17.t15	word	like	H1462	Nam3:17.8		
+Nam3:17	Nam3:17.t16	word	clouds	H1462	Nam3:17.9		
+Nam3:17	Nam3:17.t17	word	of	H1462	Nam3:17.9		
+Nam3:17	Nam3:17.t18	word	locusts	H1462	Nam3:17.9		
+Nam3:17	Nam3:17.t19	Paragraph Start					
+Nam3:17	Nam3:17.t20	word	that	H2583	Nam3:17.12		
+Nam3:17	Nam3:17.t21	word	settle	H2583	Nam3:17.12		
+Nam3:17	Nam3:17.t22	word	on	H1448	Nam3:17.13		
+Nam3:17	Nam3:17.t23	word	the	H1448			Nam3:17.11
+Nam3:17	Nam3:17.t24	word	walls	H1448	Nam3:17.14		
+Nam3:17	Nam3:17.t25	word	on	H7135	Nam3:17.17		
+Nam3:17	Nam3:17.t26	word	a	H7135			Nam3:17.11
+Nam3:17	Nam3:17.t27	word	cold	H7135	Nam3:17.17		
+Nam3:17	Nam3:17.t28	word	day.	H3117	Nam3:17.16		
+Nam3:17	Nam3:17.t29	Paragraph Start					
+Nam3:17	Nam3:17.t30	word	When	H8121	Nam3:17.18		
+Nam3:17	Nam3:17.t31	word	the	H8121			Nam3:17.11
+Nam3:17	Nam3:17.t32	word	sun	H8121	Nam3:17.18		
+Nam3:17	Nam3:17.t33	word	rises,	H2224	Nam3:17.19		
+Nam3:17	Nam3:17.t34	word	they	H5074	Nam3:17.21		
+Nam3:17	Nam3:17.t35	word	fly	H5074	Nam3:17.21		
+Nam3:17	Nam3:17.t36	word	away,	H5074	Nam3:17.21		
+Nam3:17	Nam3:17.t37	Paragraph Start					
+Nam3:17	Nam3:17.t38	word	and	H3808	Nam3:17.22		
+Nam3:17	Nam3:17.t39	word	no	H3808	Nam3:17.23		
+Nam3:17	Nam3:17.t40	word	one	H3045	Nam3:17.25		
+Nam3:17	Nam3:17.t41	word	knows	H3045	Nam3:17.25		
+Nam3:17	Nam3:17.t42	word	where.	H335	Nam3:17.28		
+Nam3:18	Nam3:18.t1	Paragraph Start					
+Nam3:18	Nam3:18.t2	word	O	H4428	Nam3:18.4		
+Nam3:18	Nam3:18.t3	word	king	H4428	Nam3:18.4		
+Nam3:18	Nam3:18.t4	word	of	H804	Nam3:18.4		
+Nam3:18	Nam3:18.t5	word	Assyria,	H804	Nam3:18.5		
+Nam3:18	Nam3:18.t6	word	your	H7462	Nam3:18.2		
+Nam3:18	Nam3:18.t7	word	shepherds	H7462	Nam3:18.2		
+Nam3:18	Nam3:18.t8	word	slumber;	H5123	Nam3:18.1		
+Nam3:18	Nam3:18.t9	Paragraph Start					
+Nam3:18	Nam3:18.t10	word	your	H117	Nam3:18.8		
+Nam3:18	Nam3:18.t11	word	officers	H117	Nam3:18.7		
+Nam3:18	Nam3:18.t12	word	sleep.	H7931	Nam3:18.6		
+Nam3:18	Nam3:18.t13	Paragraph Start					
+Nam3:18	Nam3:18.t14	word	Your	H5971	Nam3:18.8		
+Nam3:18	Nam3:18.t15	word	people	H5971	Nam3:18.10		
+Nam3:18	Nam3:18.t16	word	are	H6335	Nam3:18.9		
+Nam3:18	Nam3:18.t17	word	scattered	H6335	Nam3:18.9		
+Nam3:18	Nam3:18.t18	word	on	H5921	Nam3:18.12		
+Nam3:18	Nam3:18.t19	word	the	H2022	Nam3:18.14		
+Nam3:18	Nam3:18.t20	word	mountains	H2022	Nam3:18.15		
+Nam3:18	Nam3:18.t21	Paragraph Start					
+Nam3:18	Nam3:18.t22	word	with	H369	Nam3:18.12		
+Nam3:18	Nam3:18.t23	word	no	H369	Nam3:18.17		
+Nam3:18	Nam3:18.t24	word	one	H369	Nam3:18.17		
+Nam3:18	Nam3:18.t25	word	to	H6908	Nam3:18.18		
+Nam3:18	Nam3:18.t26	word	gather	H6908	Nam3:18.18		
+Nam3:18	Nam3:18.t27	word	them.	H6908	Nam3:18.18		
+Nam3:19	Nam3:19.t1	Paragraph Start					
+Nam3:19	Nam3:19.t2	word	There	H369	Nam3:19.1		
+Nam3:19	Nam3:19.t3	word	is	H369	Nam3:19.1		
+Nam3:19	Nam3:19.t4	word	no	H369	Nam3:19.1		
+Nam3:19	Nam3:19.t5	word	healing	H3545	Nam3:19.3		
+Nam3:19	Nam3:19.t6	word	for	H7667	Nam3:19.4		
+Nam3:19	Nam3:19.t7	word	your	H7667	Nam3:19.6		
+Nam3:19	Nam3:19.t8	word	injury;	H7667	Nam3:19.5		
+Nam3:19	Nam3:19.t9	Paragraph Start					
+Nam3:19	Nam3:19.t10	word	your	H4347	Nam3:19.9		
+Nam3:19	Nam3:19.t11	word	wound	H4347	Nam3:19.8		
+Nam3:19	Nam3:19.t12	word	is	H2470	Nam3:19.7		
+Nam3:19	Nam3:19.t13	word	severe.	H2470	Nam3:19.7		
+Nam3:19	Nam3:19.t14	Paragraph Start					
+Nam3:19	Nam3:19.t15	word	All	H3605	Nam3:19.10		
+Nam3:19	Nam3:19.t16	word	who	H8085	Nam3:19.12		
+Nam3:19	Nam3:19.t17	word	hear	H8085	Nam3:19.12		
+Nam3:19	Nam3:19.t18	word	the	H8088	None		
+Nam3:19	Nam3:19.t19	word	news	H8088	Nam3:19.13		
+Nam3:19	Nam3:19.t20	word	of	H8088	Nam3:19.13		
+Nam3:19	Nam3:19.t21	word	you	H8088	Nam3:19.13		
+Nam3:19	Nam3:19.t22	Paragraph Start					
+Nam3:19	Nam3:19.t23	word	applaud	H8628	Nam3:19.15		
+Nam3:19	Nam3:19.t24	word	your	H5921	Nam3:19.17		
+Nam3:19	Nam3:19.t25	word	[downfall],	H5921	None		
+Nam3:19	Nam3:19.t26	Paragraph Start					
+Nam3:19	Nam3:19.t27	word	for	H3588	Nam3:19.19		
+Nam3:19	Nam3:19.t28	word	who	H4310	Nam3:19.22		
+Nam3:19	Nam3:19.t29	word	has	H3808	Nam3:19.23		
+Nam3:19	Nam3:19.t30	word	not	H3808	Nam3:19.23		
+Nam3:19	Nam3:19.t31	word	experienced	H5674	Nam3:19.25		
+Nam3:19	Nam3:19.t32	Paragraph Start					
+Nam3:19	Nam3:19.t33	word	your	H8548	Nam3:19.28		
+Nam3:19	Nam3:19.t34	word	constant	H8548	Nam3:19.28		
+Nam3:19	Nam3:19.t35	word	cruelty?	H7451	Nam3:19.26		

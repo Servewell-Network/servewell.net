@@ -1,0 +1,542 @@
+verse	id	kind	text	strongs	morpheme	resolved	candidates
+Pro22:1	Pro22:1.t1	Heading	A Good Name				
+Pro22:1	Pro22:1.t2	Paragraph Start					
+Pro22:1	Pro22:1.t3	word	A	H8034	None		
+Pro22:1	Pro22:1.t4	word	good	H8034	Pro22:1.12		
+Pro22:1	Pro22:1.t5	word	name	H8034	Pro22:1.2		
+Pro22:1	Pro22:1.t6	word	is	H977	Pro22:1.1		
+Pro22:1	Pro22:1.t7	word	more	H977	Pro22:1.1		
+Pro22:1	Pro22:1.t8	word	desirable	H977	Pro22:1.1		
+Pro22:1	Pro22:1.t9	word	than	H7227	Pro22:1.3		
+Pro22:1	Pro22:1.t10	word	great	H7227	Pro22:1.5		
+Pro22:1	Pro22:1.t11	word	riches;	H6239	Pro22:1.4		
+Pro22:1	Pro22:1.t12	Paragraph Start					
+Pro22:1	Pro22:1.t13	word	favor	H2580	Pro22:1.11		
+Pro22:1	Pro22:1.t14	word	is	H2896	Pro22:1.1		
+Pro22:1	Pro22:1.t15	word	better	H2896	Pro22:1.12		
+Pro22:1	Pro22:1.t16	word	than	H3701	Pro22:1.6		
+Pro22:1	Pro22:1.t17	word	silver	H3701	Pro22:1.7		
+Pro22:1	Pro22:1.t18	word	and	H2091	Pro22:1.8		
+Pro22:1	Pro22:1.t19	word	gold.	H2091	Pro22:1.10		
+Pro22:2	Pro22:2.t1	Paragraph Start					
+Pro22:2	Pro22:2.t2	word	The	H6223	None		
+Pro22:2	Pro22:2.t3	word	rich	H6223	Pro22:2.1		
+Pro22:2	Pro22:2.t4	word	and	H7326	Pro22:2.2		
+Pro22:2	Pro22:2.t5	word	the	H7326	None		
+Pro22:2	Pro22:2.t6	word	poor	H7326	Pro22:2.3		
+Pro22:2	Pro22:2.t7	word	have	H6298	Pro22:2.4		
+Pro22:2	Pro22:2.t8	word	this	H6298	Pro22:2.4		
+Pro22:2	Pro22:2.t9	word	in	H6298	Pro22:2.4		
+Pro22:2	Pro22:2.t10	word	common:	H6298	Pro22:2.4		
+Pro22:2	Pro22:2.t11	Paragraph Start					
+Pro22:2	Pro22:2.t12	word	The	H3068	None		
+Pro22:2	Pro22:2.t13	word	LORD	H3068	Pro22:2.8		
+Pro22:2	Pro22:2.t14	word	[is]	H6213	None		
+Pro22:2	Pro22:2.t15	word	Maker	H6213	Pro22:2.5		
+Pro22:2	Pro22:2.t16	word	of	H3605	Pro22:2.6		
+Pro22:2	Pro22:2.t17	word	them	H3605	Pro22:2.7		
+Pro22:2	Pro22:2.t18	word	all.	H3605	Pro22:2.6		
+Pro22:3	Pro22:3.t1	Paragraph Start					
+Pro22:3	Pro22:3.t2	word	The	H6175	None		
+Pro22:3	Pro22:3.t3	word	prudent	H6175	Pro22:3.1		
+Pro22:3	Pro22:3.t4	word	see	H7200	Pro22:3.3		
+Pro22:3	Pro22:3.t5	word	danger	H7451	Pro22:3.4		
+Pro22:3	Pro22:3.t6	word	and	H5641	Pro22:3.7		
+Pro22:3	Pro22:3.t7	word	take	H5641	Pro22:3.6		
+Pro22:3	Pro22:3.t8	word	cover,	H5641	Pro22:3.6		
+Pro22:3	Pro22:3.t9	Paragraph Start					
+Pro22:3	Pro22:3.t10	word	but	H6612	Pro22:3.8		
+Pro22:3	Pro22:3.t11	word	the	H6612	None		
+Pro22:3	Pro22:3.t12	word	simple	H6612	Pro22:3.8		
+Pro22:3	Pro22:3.t13	word	keep	H5674	Pro22:3.9		
+Pro22:3	Pro22:3.t14	word	going	H5674	Pro22:3.9		
+Pro22:3	Pro22:3.t15	word	and	H6064	Pro22:3.11		
+Pro22:3	Pro22:3.t16	word	suffer	H6064	Pro22:3.11		
+Pro22:3	Pro22:3.t17	word	the	H6064	None		
+Pro22:3	Pro22:3.t18	word	consequences.	H6064	Pro22:3.11		
+Pro22:4	Pro22:4.t1	Paragraph Start					
+Pro22:4	Pro22:4.t2	word	The	H6118	None		
+Pro22:4	Pro22:4.t3	word	rewards	H6118	Pro22:4.1		
+Pro22:4	Pro22:4.t4	word	of	H6038	Pro22:4.2		
+Pro22:4	Pro22:4.t5	word	humility	H6038	Pro22:4.2		
+Pro22:4	Pro22:4.t6	word	[and]	H3374	None		
+Pro22:4	Pro22:4.t7	word	the	H3374	None		
+Pro22:4	Pro22:4.t8	word	fear	H3374	Pro22:4.3		
+Pro22:4	Pro22:4.t9	word	of	H3068	Pro22:4.4		
+Pro22:4	Pro22:4.t10	word	the	H3068	None		
+Pro22:4	Pro22:4.t11	word	LORD	H3068	Pro22:4.4		
+Pro22:4	Pro22:4.t12	Paragraph Start					
+Pro22:4	Pro22:4.t13	word	[are]	H6239	None		
+Pro22:4	Pro22:4.t14	word	wealth	H6239	Pro22:4.5		
+Pro22:4	Pro22:4.t15	word	and	H3519	Pro22:4.6		
+Pro22:4	Pro22:4.t16	word	honor	H3519	Pro22:4.7		
+Pro22:4	Pro22:4.t17	word	and	H2416	Pro22:4.8		
+Pro22:4	Pro22:4.t18	word	life.	H2416	Pro22:4.9		
+Pro22:5	Pro22:5.t1	Paragraph Start					
+Pro22:5	Pro22:5.t2	word	Thorns	H6791	Pro22:5.1		
+Pro22:5	Pro22:5.t3	word	and	H6341	Pro22:5.2		
+Pro22:5	Pro22:5.t4	word	snares	H6341	Pro22:5.2		
+Pro22:5	Pro22:5.t5	word	[lie]	H1870	None		
+Pro22:5	Pro22:5.t6	word	on	H1870	Pro22:5.4		
+Pro22:5	Pro22:5.t7	word	the	H1870	None		
+Pro22:5	Pro22:5.t8	word	path	H1870	Pro22:5.4		
+Pro22:5	Pro22:5.t9	word	of	H6141	Pro22:5.5		
+Pro22:5	Pro22:5.t10	word	the	H6141	None		
+Pro22:5	Pro22:5.t11	word	perverse;	H6141	Pro22:5.5		
+Pro22:5	Pro22:5.t12	Paragraph Start					
+Pro22:5	Pro22:5.t13	word	he	H8104	Pro22:5.6		
+Pro22:5	Pro22:5.t14	word	who	H8104	Pro22:5.6		
+Pro22:5	Pro22:5.t15	word	guards	H8104	Pro22:5.6		
+Pro22:5	Pro22:5.t16	word	his	H5315	Pro22:5.8		
+Pro22:5	Pro22:5.t17	word	soul	H5315	Pro22:5.7		
+Pro22:5	Pro22:5.t18	word	stays	H7368	Pro22:5.9		
+Pro22:5	Pro22:5.t19	word	far	H7368	Pro22:5.9		
+Pro22:5	Pro22:5.t20	word	from		Pro22:5.10		
+Pro22:5	Pro22:5.t21	word	them.		Pro22:5.11		
+Pro22:6	Pro22:6.t1	Paragraph Start					
+Pro22:6	Pro22:6.t2	word	Train	H2596	Pro22:6.1		
+Pro22:6	Pro22:6.t3	word	up	H2596	Pro22:6.1		
+Pro22:6	Pro22:6.t4	word	a	H5288	None		
+Pro22:6	Pro22:6.t5	word	child	H5288	Pro22:6.3		
+Pro22:6	Pro22:6.t6	word	in	H5921	Pro22:6.4		
+Pro22:6	Pro22:6.t7	word	the	H1870	None		
+Pro22:6	Pro22:6.t8	word	way	H1870	Pro22:6.7		
+Pro22:6	Pro22:6.t9	word	he	H6310	Pro22:6.6		
+Pro22:6	Pro22:6.t10	word	should	H6310	Pro22:6.6		
+Pro22:6	Pro22:6.t11	word	go,	H6310	Pro22:6.6		
+Pro22:6	Pro22:6.t12	Paragraph Start					
+Pro22:6	Pro22:6.t13	word	and	H1571	Pro22:6.9		
+Pro22:6	Pro22:6.t14	word	when	H3588	Pro22:6.10		
+Pro22:6	Pro22:6.t15	word	he	H2204	Pro22:6.12		
+Pro22:6	Pro22:6.t16	word	is	H2204	Pro22:6.12		
+Pro22:6	Pro22:6.t17	word	old	H2204	Pro22:6.12		
+Pro22:6	Pro22:6.t18	word	he	H3808	Pro22:6.13		
+Pro22:6	Pro22:6.t19	word	will	H3808	Pro22:6.13		
+Pro22:6	Pro22:6.t20	word	not	H3808	Pro22:6.13		
+Pro22:6	Pro22:6.t21	word	depart	H5493	Pro22:6.15		
+Pro22:6	Pro22:6.t22	word	from	H4480	Pro22:6.16		
+Pro22:6	Pro22:6.t23	word	it.	H4480	Pro22:6.17		
+Pro22:7	Pro22:7.t1	Paragraph Start					
+Pro22:7	Pro22:7.t2	word	The	H6223	None		
+Pro22:7	Pro22:7.t3	word	rich	H6223	Pro22:7.1		
+Pro22:7	Pro22:7.t4	word	rule	H4910	Pro22:7.4		
+Pro22:7	Pro22:7.t5	word	over	H7326	Pro22:7.2		
+Pro22:7	Pro22:7.t6	word	the	H7326	None		
+Pro22:7	Pro22:7.t7	word	poor,	H7326	Pro22:7.3		
+Pro22:7	Pro22:7.t8	Paragraph Start					
+Pro22:7	Pro22:7.t9	word	and	H3867	Pro22:7.5		
+Pro22:7	Pro22:7.t10	word	the	H3867	None		
+Pro22:7	Pro22:7.t11	word	borrower	H3867	Pro22:7.7		
+Pro22:7	Pro22:7.t12	word	is	H5650	Pro22:7.6		
+Pro22:7	Pro22:7.t13	word	slave	H5650	Pro22:7.6		
+Pro22:7	Pro22:7.t14	word	to	H3867	Pro22:7.10		
+Pro22:7	Pro22:7.t15	word	the	H3867	None		
+Pro22:7	Pro22:7.t16	word	lender.	H3867	Pro22:7.10		
+Pro22:8	Pro22:8.t1	Paragraph Start					
+Pro22:8	Pro22:8.t2	word	He	H2232	Pro22:8.1		
+Pro22:8	Pro22:8.t3	word	who	H2232	Pro22:8.1		
+Pro22:8	Pro22:8.t4	word	sows	H2232	Pro22:8.1		
+Pro22:8	Pro22:8.t5	word	injustice	H5766	Pro22:8.2		
+Pro22:8	Pro22:8.t6	word	will	H7114	Pro22:8.3		
+Pro22:8	Pro22:8.t7	word	reap	H7114	Pro22:8.3		
+Pro22:8	Pro22:8.t8	word	disaster,	H7114	Pro22:8.3		
+Pro22:8	Pro22:8.t9	Paragraph Start					
+Pro22:8	Pro22:8.t10	word	and	H7626	Pro22:8.6		
+Pro22:8	Pro22:8.t11	word	the	H7626	None		
+Pro22:8	Pro22:8.t12	word	rod	H7626	Pro22:8.6		
+Pro22:8	Pro22:8.t13	word	of	H5678	Pro22:8.7		
+Pro22:8	Pro22:8.t14	word	his	H5678	Pro22:8.7		
+Pro22:8	Pro22:8.t15	word	fury	H5678	Pro22:8.7		
+Pro22:8	Pro22:8.t16	word	will	H3615	Pro22:8.9		
+Pro22:8	Pro22:8.t17	word	be	H3615	Pro22:8.9		
+Pro22:8	Pro22:8.t18	word	destroyed.	H3615	Pro22:8.9		
+Pro22:8	Pro22:8.t19	Footnotes	LXX includes <i>God blesses a cheerful and generous man, but foolish works will come to an end</i>; see also 2 Corinthians 9:7.				
+Pro22:9	Pro22:9.t1	Paragraph Start					
+Pro22:9	Pro22:9.t2	word	A	H2896	None		
+Pro22:9	Pro22:9.t3	word	generous	H2896	Pro22:9.1		
+Pro22:9	Pro22:9.t4	word	[man]	H2896	None		
+Pro22:9	Pro22:9.t5	Footnotes	Literally <i>He whose eye is good</i>				
+Pro22:9	Pro22:9.t6	word	will	H1288	Pro22:9.5		
+Pro22:9	Pro22:9.t7	word	be	H1288	Pro22:9.5		
+Pro22:9	Pro22:9.t8	word	blessed,	H1288	Pro22:9.5		
+Pro22:9	Pro22:9.t9	Paragraph Start					
+Pro22:9	Pro22:9.t10	word	for	H3588	Pro22:9.6		
+Pro22:9	Pro22:9.t11	word	he	H5414	Pro22:9.8		
+Pro22:9	Pro22:9.t12	word	shares	H5414	Pro22:9.8		
+Pro22:9	Pro22:9.t13	word	his	H3899	Pro22:9.11		
+Pro22:9	Pro22:9.t14	word	bread	H3899	Pro22:9.10		
+Pro22:9	Pro22:9.t15	word	with	H1800	Pro22:9.12		
+Pro22:9	Pro22:9.t16	word	the	H1800	None		
+Pro22:9	Pro22:9.t17	word	poor.	H1800	Pro22:9.13		
+Pro22:10	Pro22:10.t1	Paragraph Start					
+Pro22:10	Pro22:10.t2	word	Drive	H1644	Pro22:10.1		
+Pro22:10	Pro22:10.t3	word	out	H1644	Pro22:10.1		
+Pro22:10	Pro22:10.t4	word	the	H3887	None		
+Pro22:10	Pro22:10.t5	word	mocker,	H3887	Pro22:10.2		
+Pro22:10	Pro22:10.t6	word	and	H4066	Pro22:10.3		
+Pro22:10	Pro22:10.t7	word	conflict	H4066	Pro22:10.5		
+Pro22:10	Pro22:10.t8	word	will	H3318	Pro22:10.4		
+Pro22:10	Pro22:10.t9	word	depart;	H3318	Pro22:10.4		
+Pro22:10	Pro22:10.t10	Paragraph Start					
+Pro22:10	Pro22:10.t11	word	even	H1779	Pro22:10.6		
+Pro22:10	Pro22:10.t12	word	quarreling	H1779	Pro22:10.8		
+Pro22:10	Pro22:10.t13	word	and	H7036	Pro22:10.9		
+Pro22:10	Pro22:10.t14	word	insults	H7036	Pro22:10.10		
+Pro22:10	Pro22:10.t15	word	will	H7673	Pro22:10.7		
+Pro22:10	Pro22:10.t16	word	cease.	H7673	Pro22:10.7		
+Pro22:11	Pro22:11.t1	Paragraph Start					
+Pro22:11	Pro22:11.t2	word	He	H157	Pro22:11.1		
+Pro22:11	Pro22:11.t3	word	who	H157	Pro22:11.1		
+Pro22:11	Pro22:11.t4	word	loves	H157	Pro22:11.1		
+Pro22:11	Pro22:11.t5	word	a	H2889	None		
+Pro22:11	Pro22:11.t6	word	pure	H2889	Pro22:11.2		
+Pro22:11	Pro22:11.t7	word	heart	H2889	Pro22:11.2		
+Pro22:11	Pro22:11.t8	word	and	H2580	Pro22:11.4		
+Pro22:11	Pro22:11.t9	word	gracious	H2580	Pro22:11.4		
+Pro22:11	Pro22:11.t10	word	lips	H8193	Pro22:11.5		
+Pro22:11	Pro22:11.t11	Paragraph Start					
+Pro22:11	Pro22:11.t12	word	[will	H4428	None		
+Pro22:11	Pro22:11.t13	word	have]	H4428	None		
+Pro22:11	Pro22:11.t14	word	the	H4428	None		
+Pro22:11	Pro22:11.t15	word	king	H4428	Pro22:11.9		
+Pro22:11	Pro22:11.t16	word	for	H7453	Pro22:11.7		
+Pro22:11	Pro22:11.t17	word	a	H7453	None		
+Pro22:11	Pro22:11.t18	word	friend.	H7453	Pro22:11.7		
+Pro22:12	Pro22:12.t1	Paragraph Start					
+Pro22:12	Pro22:12.t2	word	The	H3068	None		
+Pro22:12	Pro22:12.t3	word	LORD’s	H3068	Pro22:12.2		
+Pro22:12	Pro22:12.t4	word	eyes	H5869	Pro22:12.1		
+Pro22:12	Pro22:12.t5	word	keep	H5341	Pro22:12.3		
+Pro22:12	Pro22:12.t6	word	watch	H5341	Pro22:12.3		
+Pro22:12	Pro22:12.t7	word	over	H5341	Pro22:12.3		
+Pro22:12	Pro22:12.t8	word	knowledge,	H1847	Pro22:12.4		
+Pro22:12	Pro22:12.t9	Paragraph Start					
+Pro22:12	Pro22:12.t10	word	but	H5557	Pro22:12.6		
+Pro22:12	Pro22:12.t11	word	He	H5557	Pro22:12.6		
+Pro22:12	Pro22:12.t12	word	frustrates	H5557	Pro22:12.6		
+Pro22:12	Pro22:12.t13	word	the	H1697	None		
+Pro22:12	Pro22:12.t14	word	words	H1697	Pro22:12.7		
+Pro22:12	Pro22:12.t15	word	of	H898	Pro22:12.7		
+Pro22:12	Pro22:12.t16	word	the	H898	None		
+Pro22:12	Pro22:12.t17	word	faithless.	H898	Pro22:12.8		
+Pro22:13	Pro22:13.t1	Paragraph Start					
+Pro22:13	Pro22:13.t2	word	The	H6102	None		
+Pro22:13	Pro22:13.t3	word	slacker	H6102	Pro22:13.2		
+Pro22:13	Pro22:13.t4	word	says,	H559	Pro22:13.1		
+Pro22:13	Pro22:13.t5	word	“[There	H738	None		
+Pro22:13	Pro22:13.t6	word	is]	H738	None		
+Pro22:13	Pro22:13.t7	word	a	H738	None		
+Pro22:13	Pro22:13.t8	word	lion	H738	Pro22:13.3		
+Pro22:13	Pro22:13.t9	word	outside!	H2351	Pro22:13.5		
+Pro22:13	Pro22:13.t10	Paragraph Start					
+Pro22:13	Pro22:13.t11	word	I	H7523	Pro22:13.9		
+Pro22:13	Pro22:13.t12	word	will	H7523	Pro22:13.9		
+Pro22:13	Pro22:13.t13	word	be	H7523	Pro22:13.9		
+Pro22:13	Pro22:13.t14	word	slain	H7523	Pro22:13.9		
+Pro22:13	Pro22:13.t15	word	in	H8432	Pro22:13.4		
+Pro22:13	Pro22:13.t16	word	the	H7339	None		
+Pro22:13	Pro22:13.t17	word	streets!”	H7339	Pro22:13.5		
+Pro22:14	Pro22:14.t1	Paragraph Start					
+Pro22:14	Pro22:14.t2	word	The	H6310	None		
+Pro22:14	Pro22:14.t3	word	mouth	H6310	Pro22:14.3		
+Pro22:14	Pro22:14.t4	word	of	H2114	Pro22:14.5		
+Pro22:14	Pro22:14.t5	word	an	H2114	None		
+Pro22:14	Pro22:14.t6	word	adulteress	H2114	Pro22:14.4		
+Pro22:14	Pro22:14.t7	word	is	H6013	Pro22:14.2		
+Pro22:14	Pro22:14.t8	word	a	H6013	None		
+Pro22:14	Pro22:14.t9	word	deep	H6013	Pro22:14.2		
+Pro22:14	Pro22:14.t10	word	pit;	H7745	Pro22:14.1		
+Pro22:14	Pro22:14.t11	Paragraph Start					
+Pro22:14	Pro22:14.t12	word	he	H2194	Pro22:14.7		
+Pro22:14	Pro22:14.t13	word	who	H2194	Pro22:14.5		
+Pro22:14	Pro22:14.t14	word	is	H2194	Pro22:14.5		
+Pro22:14	Pro22:14.t15	word	under	H2194	Pro22:14.5		
+Pro22:14	Pro22:14.t16	word	the	H2194	None		
+Pro22:14	Pro22:14.t17	word	wrath	H2194	Pro22:14.5		
+Pro22:14	Pro22:14.t18	word	of	H3068	Pro22:14.5		
+Pro22:14	Pro22:14.t19	word	the	H3068	None		
+Pro22:14	Pro22:14.t20	word	LORD	H3068	Pro22:14.6		
+Pro22:14	Pro22:14.t21	word	will	H5307	Pro22:14.7		
+Pro22:14	Pro22:14.t22	word	fall	H5307	Pro22:14.7		
+Pro22:14	Pro22:14.t23	word	into	H8033	Pro22:14.8		
+Pro22:14	Pro22:14.t24	word	it.	H8033	Pro22:14.8		
+Pro22:15	Pro22:15.t1	Paragraph Start					
+Pro22:15	Pro22:15.t2	word	Foolishness	H200	Pro22:15.1		
+Pro22:15	Pro22:15.t3	word	[is]	H7194	None		
+Pro22:15	Pro22:15.t4	word	bound	H7194	Pro22:15.2		
+Pro22:15	Pro22:15.t5	word	up	H7194	Pro22:15.2		
+Pro22:15	Pro22:15.t6	word	in	H3820	Pro22:15.3		
+Pro22:15	Pro22:15.t7	word	the	H3820	None		
+Pro22:15	Pro22:15.t8	word	heart	H3820	Pro22:15.4		
+Pro22:15	Pro22:15.t9	word	of	H5288	Pro22:15.6		
+Pro22:15	Pro22:15.t10	word	a	H5288	None		
+Pro22:15	Pro22:15.t11	word	child,	H5288	Pro22:15.6		
+Pro22:15	Pro22:15.t12	Paragraph Start					
+Pro22:15	Pro22:15.t13	word	[but]	H7626	None		
+Pro22:15	Pro22:15.t14	word	the	H7626	None		
+Pro22:15	Pro22:15.t15	word	rod	H7626	Pro22:15.7		
+Pro22:15	Pro22:15.t16	word	of	H4148	Pro22:15.8		
+Pro22:15	Pro22:15.t17	word	discipline	H4148	Pro22:15.8		
+Pro22:15	Pro22:15.t18	word	drives	H7368	Pro22:15.9		
+Pro22:15	Pro22:15.t19	word	it	H7368	Pro22:15.10		
+Pro22:15	Pro22:15.t20	word	far	H7368	Pro22:15.9		
+Pro22:15	Pro22:15.t21	word	from	H4480	Pro22:15.11		
+Pro22:15	Pro22:15.t22	word	him.	H4480	Pro22:15.12		
+Pro22:16	Pro22:16.t1	Paragraph Start					
+Pro22:16	Pro22:16.t2	word	Oppressing	H6231	Pro22:16.1		
+Pro22:16	Pro22:16.t3	word	the	H1800	None		
+Pro22:16	Pro22:16.t4	word	poor	H1800	Pro22:16.2		
+Pro22:16	Pro22:16.t5	word	to	H7235	Pro22:16.3		
+Pro22:16	Pro22:16.t6	word	enrich	H7235	Pro22:16.4		
+Pro22:16	Pro22:16.t7	word	oneself		Pro22:16.5	Pro22:16.5+Pro22:16.6	
+Pro22:16	Pro22:16.t8	word	or	H5414	Pro22:16.7		
+Pro22:16	Pro22:16.t9	word	giving	H5414	Pro22:16.7		
+Pro22:16	Pro22:16.t10	word	gifts	H5414	Pro22:16.7		
+Pro22:16	Pro22:16.t11	word	to	H6223	Pro22:16.8		
+Pro22:16	Pro22:16.t12	word	the	H6223	None		
+Pro22:16	Pro22:16.t13	word	rich	H6223	Pro22:16.9		
+Pro22:16	Pro22:16.t14	Paragraph Start					
+Pro22:16	Pro22:16.t15	word	[will]	H389	None		
+Pro22:16	Pro22:16.t16	word	surely	H389	Pro22:16.10		
+Pro22:16	Pro22:16.t17	word	lead	H389	Pro22:16.10		
+Pro22:16	Pro22:16.t18	word	to	H4270	Pro22:16.12		
+Pro22:16	Pro22:16.t19	word	poverty.	H4270	Pro22:16.13		
+Pro22:17	Pro22:17.t1	Heading	Thirty Sayings of the Wise<p class=|subhdg|				
+Pro22:17	Pro22:17.t2	Paragraph Start					
+Pro22:17	Pro22:17.t3	word	Incline	H5186	Pro22:17.1		
+Pro22:17	Pro22:17.t4	word	your	H241	Pro22:17.3		
+Pro22:17	Pro22:17.t5	word	ear	H241	Pro22:17.2		
+Pro22:17	Pro22:17.t6	word	and	H8085	Pro22:17.4		
+Pro22:17	Pro22:17.t7	word	hear	H8085	Pro22:17.5		
+Pro22:17	Pro22:17.t8	word	the	H1697	None		
+Pro22:17	Pro22:17.t9	word	words	H1697	Pro22:17.6		
+Pro22:17	Pro22:17.t10	word	of	H2450	Pro22:17.7		
+Pro22:17	Pro22:17.t11	word	the	H2450	None		
+Pro22:17	Pro22:17.t12	word	wise—	H2450	Pro22:17.7		
+Pro22:17	Pro22:17.t13	Paragraph Start					
+Pro22:17	Pro22:17.t14	word	apply	H7896	Pro22:17.11		
+Pro22:17	Pro22:17.t15	word	your	H3820	Pro22:17.10		
+Pro22:17	Pro22:17.t16	word	mind	H3820	Pro22:17.9		
+Pro22:17	Pro22:17.t17	word	to	H1847	Pro22:17.12		
+Pro22:17	Pro22:17.t18	word	my	H1847	Pro22:17.14		
+Pro22:17	Pro22:17.t19	word	knowledge—	H1847	Pro22:17.13		
+Pro22:18	Pro22:18.t1	Paragraph Start					
+Pro22:18	Pro22:18.t2	word	for	H3588	Pro22:18.1		
+Pro22:18	Pro22:18.t3	word	it	H5273	Pro22:18.3		
+Pro22:18	Pro22:18.t4	word	is	H5273	Pro22:18.3		
+Pro22:18	Pro22:18.t5	word	pleasing	H5273	Pro22:18.3		
+Pro22:18	Pro22:18.t6	word	when	H3588	Pro22:18.4		
+Pro22:18	Pro22:18.t7	word	you	H8104	Pro22:18.6		
+Pro22:18	Pro22:18.t8	word	keep	H8104	Pro22:18.6		
+Pro22:18	Pro22:18.t9	word	them	H8104	Pro22:18.7		
+Pro22:18	Pro22:18.t10	word	within	H990	Pro22:18.8		
+Pro22:18	Pro22:18.t11	word	you	H990	Pro22:18.9		
+Pro22:18	Pro22:18.t12	Paragraph Start					
+Pro22:18	Pro22:18.t13	word	and	H3162	Pro22:18.12		
+Pro22:18	Pro22:18.t14	word	they	H3162	Pro22:18.12		
+Pro22:18	Pro22:18.t15	word	are	H3162	Pro22:18.12		
+Pro22:18	Pro22:18.t16	word	constantly	H3162	Pro22:18.12		
+Pro22:18	Pro22:18.t17	word	on	H5921	Pro22:18.13		
+Pro22:18	Pro22:18.t18	word	your	H8193	Pro22:18.16		
+Pro22:18	Pro22:18.t19	word	lips.	H8193	Pro22:18.15		
+Pro22:19	Pro22:19.t1	Paragraph Start					
+Pro22:19	Pro22:19.t2	word	So	H4009	Pro22:19.5		
+Pro22:19	Pro22:19.t3	word	that	H4009	Pro22:19.5		
+Pro22:19	Pro22:19.t4	word	your	H4009	Pro22:19.5		
+Pro22:19	Pro22:19.t5	word	trust	H4009	Pro22:19.5		
+Pro22:19	Pro22:19.t6	word	may	H1961	Pro22:19.2		
+Pro22:19	Pro22:19.t7	word	be	H1961	Pro22:19.2		
+Pro22:19	Pro22:19.t8	word	in	H3068	Pro22:19.4		
+Pro22:19	Pro22:19.t9	word	the	H3068			Pro22:19.9
+Pro22:19	Pro22:19.t10	word	LORD,	H3068	Pro22:19.4		
+Pro22:19	Pro22:19.t11	Paragraph Start					
+Pro22:19	Pro22:19.t12	word	I	H3045	Pro22:19.7		
+Pro22:19	Pro22:19.t13	word	instruct	H3045	Pro22:19.7		
+Pro22:19	Pro22:19.t14	word	you	H3045	Pro22:19.7		
+Pro22:19	Pro22:19.t15	word	today—	H3117	Pro22:19.10		
+Pro22:19	Pro22:19.t16	word	yes,	H637	Pro22:19.11		
+Pro22:19	Pro22:19.t17	word	you.	H859	Pro22:19.13		
+Pro22:20	Pro22:20.t1	Paragraph Start					
+Pro22:20	Pro22:20.t2	word	Have	H3808	Pro22:20.2		
+Pro22:20	Pro22:20.t3	word	I	H3808	Pro22:20.2		
+Pro22:20	Pro22:20.t4	word	not	H3808	Pro22:20.2		
+Pro22:20	Pro22:20.t5	word	written	H3789	Pro22:20.3		
+Pro22:20	Pro22:20.t6	word	for		Pro22:20.4		
+Pro22:20	Pro22:20.t7	word	you		Pro22:20.5		
+Pro22:20	Pro22:20.t8	word	thirty	H8032	Pro22:20.6		
+Pro22:20	Pro22:20.t9	word	sayings	H8032	Pro22:20.6		
+Pro22:20	Pro22:20.t10	Footnotes	Or <i>written for you excellent sayings</i> or <i>written for you three times</i>				
+Pro22:20	Pro22:20.t11	Paragraph Start					
+Pro22:20	Pro22:20.t12	word	about	H4156	Pro22:20.8		
+Pro22:20	Pro22:20.t13	word	counsel	H4156	Pro22:20.8		
+Pro22:20	Pro22:20.t14	word	and	H1847	Pro22:20.10		
+Pro22:20	Pro22:20.t15	word	knowledge,	H1847	Pro22:20.10		
+Pro22:21	Pro22:21.t1	Paragraph Start					
+Pro22:21	Pro22:21.t2	word	to	H3045	Pro22:21.1		
+Pro22:21	Pro22:21.t3	word	show	H3045	Pro22:21.2		
+Pro22:21	Pro22:21.t4	word	you	H3045	Pro22:21.3		
+Pro22:21	Pro22:21.t5	word	true	H7189	Pro22:21.4		
+Pro22:21	Pro22:21.t6	word	and	H571	Pro22:21.6		
+Pro22:21	Pro22:21.t7	word	reliable	H571	Pro22:21.6		
+Pro22:21	Pro22:21.t8	word	words,	H561	Pro22:21.5		
+Pro22:21	Pro22:21.t9	Paragraph Start					
+Pro22:21	Pro22:21.t10	word	that	H7725	Pro22:21.8		
+Pro22:21	Pro22:21.t11	word	you	H7725	Pro22:21.8		
+Pro22:21	Pro22:21.t12	word	may	H7725	Pro22:21.8		
+Pro22:21	Pro22:21.t13	word	soundly	H571	Pro22:21.10		
+Pro22:21	Pro22:21.t14	word	answer	H561	Pro22:21.9		
+Pro22:21	Pro22:21.t15	word	those	H7971	Pro22:21.12		
+Pro22:21	Pro22:21.t16	word	who	H7971	Pro22:21.12		
+Pro22:21	Pro22:21.t17	word	sent	H7971	Pro22:21.12		
+Pro22:21	Pro22:21.t18	word	you?	H7971	Pro22:21.13		
+Pro22:22	Pro22:22.t1	Heading	Saying 2				
+Pro22:22	Pro22:22.t2	Paragraph Start					
+Pro22:22	Pro22:22.t3	word	Do	H408	Pro22:22.1		
+Pro22:22	Pro22:22.t4	word	not	H408	Pro22:22.1		
+Pro22:22	Pro22:22.t5	word	rob	H1497	Pro22:22.3		
+Pro22:22	Pro22:22.t6	word	a	H1800	None		
+Pro22:22	Pro22:22.t7	word	poor	H1800	Pro22:22.5		
+Pro22:22	Pro22:22.t8	word	man	H3588	Pro22:22.6		
+Pro22:22	Pro22:22.t9	word	because	H3588	Pro22:22.6		
+Pro22:22	Pro22:22.t10	word	he	H1931	Pro22:22.9		
+Pro22:22	Pro22:22.t11	word	is	H1800	Pro22:22.7		
+Pro22:22	Pro22:22.t12	word	poor,	H1800	Pro22:22.7		
+Pro22:22	Pro22:22.t13	Paragraph Start					
+Pro22:22	Pro22:22.t14	word	and	H408	Pro22:22.10		
+Pro22:22	Pro22:22.t15	word	do	H408	Pro22:22.11		
+Pro22:22	Pro22:22.t16	word	not	H408	Pro22:22.11		
+Pro22:22	Pro22:22.t17	word	crush	H1792	Pro22:22.13		
+Pro22:22	Pro22:22.t18	word	the	H6041	None		
+Pro22:22	Pro22:22.t19	word	afflicted	H6041	Pro22:22.14		
+Pro22:22	Pro22:22.t20	word	at	H8179	Pro22:22.16		
+Pro22:22	Pro22:22.t21	word	the	H8179	None		
+Pro22:22	Pro22:22.t22	word	gate,	H8179	Pro22:22.16		
+Pro22:23	Pro22:23.t1	Paragraph Start					
+Pro22:23	Pro22:23.t2	word	for	H3588	Pro22:23.1		
+Pro22:23	Pro22:23.t3	word	the	H3068	None		
+Pro22:23	Pro22:23.t4	word	LORD	H3068	Pro22:23.3		
+Pro22:23	Pro22:23.t5	word	will	H7378	Pro22:23.4		
+Pro22:23	Pro22:23.t6	word	take	H7378	Pro22:23.4		
+Pro22:23	Pro22:23.t7	word	up	H7378	Pro22:23.4		
+Pro22:23	Pro22:23.t8	word	their	H7379	Pro22:23.6		
+Pro22:23	Pro22:23.t9	word	case	H7379	Pro22:23.5		
+Pro22:23	Pro22:23.t10	Paragraph Start					
+Pro22:23	Pro22:23.t11	word	and	H6906	Pro22:23.7		
+Pro22:23	Pro22:23.t12	word	will	H6906	Pro22:23.8		
+Pro22:23	Pro22:23.t13	word	plunder	H6906	Pro22:23.8		
+Pro22:23	Pro22:23.t14	word	those	H6906	Pro22:23.11		
+Pro22:23	Pro22:23.t15	word	who	H6906	Pro22:23.11		
+Pro22:23	Pro22:23.t16	word	rob	H6906	Pro22:23.11		
+Pro22:23	Pro22:23.t17	word	them.	H6906	Pro22:23.12		
+Pro22:24	Pro22:24.t1	Heading	Saying 3				
+Pro22:24	Pro22:24.t2	Paragraph Start					
+Pro22:24	Pro22:24.t3	word	Do	H408	Pro22:24.1		
+Pro22:24	Pro22:24.t4	word	not	H408	Pro22:24.1		
+Pro22:24	Pro22:24.t5	word	make	H7462	Pro22:24.3		
+Pro22:24	Pro22:24.t6	word	friends	H7462	Pro22:24.3		
+Pro22:24	Pro22:24.t7	word	with	H854	Pro22:24.4		
+Pro22:24	Pro22:24.t8	word	an	H639	None		
+Pro22:24	Pro22:24.t9	word	angry	H639	Pro22:24.7		
+Pro22:24	Pro22:24.t10	word	man,	H1167	Pro22:24.6		
+Pro22:24	Pro22:24.t11	Paragraph Start					
+Pro22:24	Pro22:24.t12	word	and	H3808	Pro22:24.13		
+Pro22:24	Pro22:24.t13	word	do	H3808	Pro22:24.13		
+Pro22:24	Pro22:24.t14	word	not	H3808	Pro22:24.13		
+Pro22:24	Pro22:24.t15	word	associate	H935	Pro22:24.14		
+Pro22:24	Pro22:24.t16	word	with	H854	Pro22:24.9		
+Pro22:24	Pro22:24.t17	word	a	H2534	None		
+Pro22:24	Pro22:24.t18	word	hot-tempered	H2534	Pro22:24.12		
+Pro22:24	Pro22:24.t19	word	man,	H376	Pro22:24.11		
+Pro22:25	Pro22:25.t1	Paragraph Start					
+Pro22:25	Pro22:25.t2	word	or	H6435	Pro22:25.1		
+Pro22:25	Pro22:25.t3	word	you	H502	Pro22:25.3		
+Pro22:25	Pro22:25.t4	word	may	H502	Pro22:25.3		
+Pro22:25	Pro22:25.t5	word	learn	H502	Pro22:25.3		
+Pro22:25	Pro22:25.t6	word	his	H734	Pro22:25.5		
+Pro22:25	Pro22:25.t7	word	ways	H734	Pro22:25.4		
+Pro22:25	Pro22:25.t8	Paragraph Start					
+Pro22:25	Pro22:25.t9	word	and	H3947	Pro22:25.7		
+Pro22:25	Pro22:25.t10	word	entangle	H3947	Pro22:25.7		
+Pro22:25	Pro22:25.t11	word	yourself	H5315	Pro22:25.10		
+Pro22:25	Pro22:25.t12	word	in	H4170	Pro22:25.8		
+Pro22:25	Pro22:25.t13	word	a	H4170	None		
+Pro22:25	Pro22:25.t14	word	snare.	H4170	Pro22:25.8		
+Pro22:26	Pro22:26.t1	Heading	Saying 4				
+Pro22:26	Pro22:26.t2	Paragraph Start					
+Pro22:26	Pro22:26.t3	word	Do	H408	Pro22:26.1		
+Pro22:26	Pro22:26.t4	word	not	H408	Pro22:26.1		
+Pro22:26	Pro22:26.t5	word	be	H1961	Pro22:26.3		
+Pro22:26	Pro22:26.t6	word	one	H8628	Pro22:26.5		
+Pro22:26	Pro22:26.t7	word	who	H8628	Pro22:26.5		
+Pro22:26	Pro22:26.t8	word	gives	H8628	Pro22:26.5		
+Pro22:26	Pro22:26.t9	word	pledges,	H8628	Pro22:26.5		
+Pro22:26	Pro22:26.t10	Paragraph Start					
+Pro22:26	Pro22:26.t11	word	who	H6148	Pro22:26.9		
+Pro22:26	Pro22:26.t12	word	puts	H6148	Pro22:26.9		
+Pro22:26	Pro22:26.t13	word	up	H6148	Pro22:26.9		
+Pro22:26	Pro22:26.t14	word	security	H6148	Pro22:26.9		
+Pro22:26	Pro22:26.t15	word	for	H4859	Pro22:26.10		
+Pro22:26	Pro22:26.t16	word	debts.	H4859	Pro22:26.10		
+Pro22:27	Pro22:27.t1	Paragraph Start					
+Pro22:27	Pro22:27.t2	word	If	H518	Pro22:27.1		
+Pro22:27	Pro22:27.t3	word	you	H369	Pro22:27.3		
+Pro22:27	Pro22:27.t4	word	have	H369	Pro22:27.3		
+Pro22:27	Pro22:27.t5	word	nothing	H369	Pro22:27.3		
+Pro22:27	Pro22:27.t6	word	with		Pro22:27.5		
+Pro22:27	Pro22:27.t7	word	which		None		
+Pro22:27	Pro22:27.t8	word	to	H7999	Pro22:27.7		
+Pro22:27	Pro22:27.t9	word	pay,	H7999	Pro22:27.8		
+Pro22:27	Pro22:27.t10	Paragraph Start					
+Pro22:27	Pro22:27.t11	word	why	H4100	Pro22:27.10		
+Pro22:27	Pro22:27.t12	word	should	H4904	Pro22:27.12		
+Pro22:27	Pro22:27.t13	word	your	H4904	Pro22:27.13		
+Pro22:27	Pro22:27.t14	word	bed	H4904	Pro22:27.12		
+Pro22:27	Pro22:27.t15	word	be	H3947	Pro22:27.11		
+Pro22:27	Pro22:27.t16	word	taken	H3947	Pro22:27.11		
+Pro22:27	Pro22:27.t17	word	from	H8478	Pro22:27.14		
+Pro22:27	Pro22:27.t18	word	under	H8478	Pro22:27.15		
+Pro22:27	Pro22:27.t19	word	you?	H8478	Pro22:27.16		
+Pro22:28	Pro22:28.t1	Heading	Saying 5				
+Pro22:28	Pro22:28.t2	Paragraph Start					
+Pro22:28	Pro22:28.t3	word	Do	H408	Pro22:28.1		
+Pro22:28	Pro22:28.t4	word	not	H408	Pro22:28.1		
+Pro22:28	Pro22:28.t5	word	move	H5253	Pro22:28.3		
+Pro22:28	Pro22:28.t6	word	an	H5769	None		
+Pro22:28	Pro22:28.t7	word	ancient	H5769	Pro22:28.5		
+Pro22:28	Pro22:28.t8	word	boundary	H1366	Pro22:28.4		
+Pro22:28	Pro22:28.t9	word	stone	H1366	Pro22:28.4		
+Pro22:28	Pro22:28.t10	Paragraph Start					
+Pro22:28	Pro22:28.t11	word	which	H834	Pro22:28.6		
+Pro22:28	Pro22:28.t12	word	your	H1	Pro22:28.9		
+Pro22:28	Pro22:28.t13	word	fathers	H1	Pro22:28.8		
+Pro22:28	Pro22:28.t14	word	have	H6213	Pro22:28.7		
+Pro22:28	Pro22:28.t15	word	placed.	H6213	Pro22:28.7		
+Pro22:29	Pro22:29.t1	Heading	Saying 6				
+Pro22:29	Pro22:29.t2	Paragraph Start					
+Pro22:29	Pro22:29.t3	word	Do	H2372	Pro22:29.1		
+Pro22:29	Pro22:29.t4	word	you	H2372	Pro22:29.1		
+Pro22:29	Pro22:29.t5	word	see	H2372	Pro22:29.1		
+Pro22:29	Pro22:29.t6	word	a	H376	None		
+Pro22:29	Pro22:29.t7	word	man	H376	Pro22:29.2		
+Pro22:29	Pro22:29.t8	word	skilled	H4106	Pro22:29.4		
+Pro22:29	Pro22:29.t9	word	in	H4399	Pro22:29.5		
+Pro22:29	Pro22:29.t10	word	his	H4399	Pro22:29.7		
+Pro22:29	Pro22:29.t11	word	work?	H4399	Pro22:29.6		
+Pro22:29	Pro22:29.t12	Paragraph Start					
+Pro22:29	Pro22:29.t13	word	He	H3320	Pro22:29.12		
+Pro22:29	Pro22:29.t14	word	will	H3320	Pro22:29.12		
+Pro22:29	Pro22:29.t15	word	be	H3320	Pro22:29.12		
+Pro22:29	Pro22:29.t16	word	stationed	H3320	Pro22:29.12		
+Pro22:29	Pro22:29.t17	word	in	H6440	Pro22:29.8		
+Pro22:29	Pro22:29.t18	word	the	H6440	None		
+Pro22:29	Pro22:29.t19	word	presence	H6440	Pro22:29.9		
+Pro22:29	Pro22:29.t20	word	of	H4428	Pro22:29.11		
+Pro22:29	Pro22:29.t21	word	kings;	H4428	Pro22:29.11		
+Pro22:29	Pro22:29.t22	Paragraph Start					
+Pro22:29	Pro22:29.t23	word	he	H1077	Pro22:29.13		
+Pro22:29	Pro22:29.t24	word	will	H1077	Pro22:29.13		
+Pro22:29	Pro22:29.t25	word	not	H1077	Pro22:29.13		
+Pro22:29	Pro22:29.t26	word	stand	H3320	Pro22:29.15		
+Pro22:29	Pro22:29.t27	word	before	H6440	Pro22:29.17		
+Pro22:29	Pro22:29.t28	word	obscure	H2823	Pro22:29.18		
+Pro22:29	Pro22:29.t29	word	men.	H2823	Pro22:29.18		

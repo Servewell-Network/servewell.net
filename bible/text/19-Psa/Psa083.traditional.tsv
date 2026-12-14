@@ -1,0 +1,287 @@
+verse	id	kind	text	strongs	morpheme	resolved	candidates
+Psa83:0	Psa83:0.t1	Heading	O God, Be Not Silent				
+Psa83:0	Psa83:0.t2	Paragraph Start					
+Psa83:0	Psa83:0.t3	word	A	H7892	None		
+Psa83:0	Psa83:0.t4	word	song.	H7892	Psa83:0.1		
+Psa83:0	Psa83:0.t5	word	A	H4210	None		
+Psa83:0	Psa83:0.t6	word	Psalm	H4210	Psa83:0.2		
+Psa83:0	Psa83:0.t7	word	of	H623	Psa83:0.3		
+Psa83:0	Psa83:0.t8	word	Asaph.	H623	Psa83:0.4		
+Psa83:1	Psa83:1.t1	Paragraph Start					
+Psa83:1	Psa83:1.t2	word	O	H430	Psa83:1.1		
+Psa83:1	Psa83:1.t3	word	God,	H430	Psa83:1.1		
+Psa83:1	Psa83:1.t4	word	{be}	H408	None		
+Psa83:1	Psa83:1.t5	word	not	H408	Psa83:1.8		
+Psa83:1	Psa83:1.t6	word	silent;	H1824	Psa83:1.10		
+Psa83:1	Psa83:1.t7	word	{be}	H408	None		
+Psa83:1	Psa83:1.t8	word	not	H408	Psa83:1.12		
+Psa83:1	Psa83:1.t9	word	speechless;	H2790	Psa83:1.10		
+Psa83:1	Psa83:1.t10	Footnotes	Or <i>deaf</i>				
+Psa83:1	Psa83:1.t11	Paragraph Start					
+Psa83:1	Psa83:1.t12	word	{be}	H408	None		
+Psa83:1	Psa83:1.t13	word	not	H408	Psa83:1.2		
+Psa83:1	Psa83:1.t14	word	still,	H8252	Psa83:1.14		
+Psa83:1	Psa83:1.t15	word	O	H410	Psa83:1.15		
+Psa83:1	Psa83:1.t16	word	God.	H410	Psa83:1.15		
+Psa83:2	Psa83:2.t1	Paragraph Start					
+Psa83:2	Psa83:2.t2	word	See	H2009	Psa83:2.3		
+Psa83:2	Psa83:2.t3	word	how	H3588	Psa83:2.1		
+Psa83:2	Psa83:2.t4	word	Your	H341	Psa83:2.5		
+Psa83:2	Psa83:2.t5	word	enemies	H341	Psa83:2.4		
+Psa83:2	Psa83:2.t6	word	rage,	H1993	Psa83:2.6		
+Psa83:2	Psa83:2.t7	Paragraph Start					
+Psa83:2	Psa83:2.t8	word	how	H8130	Psa83:2.9		
+Psa83:2	Psa83:2.t9	word	Your	H8130	Psa83:2.9		
+Psa83:2	Psa83:2.t10	word	foes	H8130	Psa83:2.9		
+Psa83:2	Psa83:2.t11	word	have	H5375	Psa83:2.11		
+Psa83:2	Psa83:2.t12	word	reared	H5375	Psa83:2.11		
+Psa83:2	Psa83:2.t13	word	their	H7218	Psa83:2.12		
+Psa83:2	Psa83:2.t14	word	heads.	H7218	Psa83:2.12		
+Psa83:3	Psa83:3.t1	Paragraph Start					
+Psa83:3	Psa83:3.t2	word	With	H6191	Psa83:3.1		
+Psa83:3	Psa83:3.t3	word	cunning	H6191	Psa83:3.5		
+Psa83:3	Psa83:3.t4	word	they	H5475	Psa83:3.8		
+Psa83:3	Psa83:3.t5	word	scheme	H5475	Psa83:3.6		
+Psa83:3	Psa83:3.t6	word	against	H5921	Psa83:3.1		
+Psa83:3	Psa83:3.t7	word	Your	H5971	Psa83:3.3		
+Psa83:3	Psa83:3.t8	word	people	H5971	Psa83:3.3		
+Psa83:3	Psa83:3.t9	Paragraph Start					
+Psa83:3	Psa83:3.t10	word	and	H3289	Psa83:3.8		
+Psa83:3	Psa83:3.t11	word	conspire	H3289	Psa83:3.8		
+Psa83:3	Psa83:3.t12	word	against	H5921	Psa83:3.9		
+Psa83:3	Psa83:3.t13	word	those	H6845	Psa83:3.11		
+Psa83:3	Psa83:3.t14	word	You	H6845	Psa83:3.11		
+Psa83:3	Psa83:3.t15	word	cherish,	H6845	Psa83:3.11		
+Psa83:4	Psa83:4.t1	Paragraph Start					
+Psa83:4	Psa83:4.t2	word	saying,	H559	Psa83:4.1		
+Psa83:4	Psa83:4.t3	word	“Come,	H1980	Psa83:4.2		
+Psa83:4	Psa83:4.t4	word	let	H3582	Psa83:4.4		
+Psa83:4	Psa83:4.t5	word	us	H3582	Psa83:4.4		
+Psa83:4	Psa83:4.t6	word	erase	H3582	Psa83:4.4		
+Psa83:4	Psa83:4.t7	word	them	H3582	Psa83:4.5		
+Psa83:4	Psa83:4.t8	word	as	H1471	Psa83:4.6		
+Psa83:4	Psa83:4.t9	word	a	H1471	None		
+Psa83:4	Psa83:4.t10	word	nation;	H1471	Psa83:4.7		
+Psa83:4	Psa83:4.t11	Paragraph Start					
+Psa83:4	Psa83:4.t12	word	may	H8034	Psa83:4.12		
+Psa83:4	Psa83:4.t13	word	the	H8034	None		
+Psa83:4	Psa83:4.t14	word	name	H8034	Psa83:4.12		
+Psa83:4	Psa83:4.t15	word	of	H3478	Psa83:4.14		
+Psa83:4	Psa83:4.t16	word	Israel	H3478	Psa83:4.14		
+Psa83:4	Psa83:4.t17	word	be	H2142	Psa83:4.11		
+Psa83:4	Psa83:4.t18	word	remembered	H2142	Psa83:4.11		
+Psa83:4	Psa83:4.t19	word	no	H3808	Psa83:4.9		
+Psa83:4	Psa83:4.t20	word	more.”	H5750	Psa83:4.15		
+Psa83:5	Psa83:5.t1	Paragraph Start					
+Psa83:5	Psa83:5.t2	word	For	H3588	Psa83:5.1		
+Psa83:5	Psa83:5.t3	word	with	H3820	Psa83:5.3		
+Psa83:5	Psa83:5.t4	word	one	H3820	Psa83:5.3		
+Psa83:5	Psa83:5.t5	word	mind	H3820	Psa83:5.3		
+Psa83:5	Psa83:5.t6	word	they	H3289	Psa83:5.2		
+Psa83:5	Psa83:5.t7	word	plot	H3289	Psa83:5.2		
+Psa83:5	Psa83:5.t8	word	together;	H3162	Psa83:5.4		
+Psa83:5	Psa83:5.t9	Paragraph Start					
+Psa83:5	Psa83:5.t10	word	they	H3772	Psa83:5.8		
+Psa83:5	Psa83:5.t11	word	form	H3772	Psa83:5.8		
+Psa83:5	Psa83:5.t12	word	an	H1285	None		
+Psa83:5	Psa83:5.t13	word	alliance	H1285	Psa83:5.7		
+Psa83:5	Psa83:5.t14	word	against	H5921	Psa83:5.5		
+Psa83:5	Psa83:5.t15	word	You—	H5921	Psa83:5.6		
+Psa83:6	Psa83:6.t1	Paragraph Start					
+Psa83:6	Psa83:6.t2	word	the	H168	None		
+Psa83:6	Psa83:6.t3	word	tents	H168	Psa83:6.1		
+Psa83:6	Psa83:6.t4	word	of	H123	Psa83:6.2		
+Psa83:6	Psa83:6.t5	word	Edom	H123	Psa83:6.2		
+Psa83:6	Psa83:6.t6	word	and	H3459	Psa83:6.3		
+Psa83:6	Psa83:6.t7	word	the	H3459	None		
+Psa83:6	Psa83:6.t8	word	Ishmaelites,	H3459	Psa83:6.4		
+Psa83:6	Psa83:6.t9	Paragraph Start					
+Psa83:6	Psa83:6.t10	word	of	H4124	Psa83:6.5		
+Psa83:6	Psa83:6.t11	word	Moab	H4124	Psa83:6.5		
+Psa83:6	Psa83:6.t12	word	and	H1905	Psa83:6.6		
+Psa83:6	Psa83:6.t13	word	the	H1905	None		
+Psa83:6	Psa83:6.t14	word	Hagrites,	H1905	Psa83:6.7		
+Psa83:7	Psa83:7.t1	Paragraph Start					
+Psa83:7	Psa83:7.t2	word	[of]	H1381	None		
+Psa83:7	Psa83:7.t3	word	Gebal,	H1381	Psa83:7.1		
+Psa83:7	Psa83:7.t4	word	Ammon,	H5983	Psa83:7.3		
+Psa83:7	Psa83:7.t5	word	and	H6002	Psa83:7.4		
+Psa83:7	Psa83:7.t6	word	Amalek,	H6002	Psa83:7.5		
+Psa83:7	Psa83:7.t7	Paragraph Start					
+Psa83:7	Psa83:7.t8	word	[of]	H6429	None		
+Psa83:7	Psa83:7.t9	word	Philistia	H6429	Psa83:7.6		
+Psa83:7	Psa83:7.t10	word	with	H5973	Psa83:7.7		
+Psa83:7	Psa83:7.t11	word	the	H3427	None		
+Psa83:7	Psa83:7.t12	word	people	H3427	Psa83:7.9		
+Psa83:7	Psa83:7.t13	word	of	H6865	Psa83:7.10		
+Psa83:7	Psa83:7.t14	word	Tyre.	H6865	Psa83:7.10		
+Psa83:8	Psa83:8.t1	Paragraph Start					
+Psa83:8	Psa83:8.t2	word	Even	H1571	Psa83:8.1		
+Psa83:8	Psa83:8.t3	word	Assyria	H804	Psa83:8.3		
+Psa83:8	Psa83:8.t4	word	has	H3867	Psa83:8.4		
+Psa83:8	Psa83:8.t5	word	joined	H3867	Psa83:8.4		
+Psa83:8	Psa83:8.t6	word	them,	H5973	Psa83:8.6		
+Psa83:8	Psa83:8.t7	Paragraph Start					
+Psa83:8	Psa83:8.t8	word	lending	H1961	Psa83:8.7		
+Psa83:8	Psa83:8.t9	word	strength	H2220	Psa83:8.8		
+Psa83:8	Psa83:8.t10	word	to	H1121	Psa83:8.9		
+Psa83:8	Psa83:8.t11	word	the	H1121	None		
+Psa83:8	Psa83:8.t12	word	sons	H1121	Psa83:8.10		
+Psa83:8	Psa83:8.t13	word	of	H3876	Psa83:8.12		
+Psa83:8	Psa83:8.t14	word	Lot.	H3876	Psa83:8.12		
+Psa83:8	Psa83:8.t15	Paragraph Start					
+Psa83:8	Psa83:8.t16	word	Selah	H5542	Psa83:8.13		
+Psa83:9	Psa83:9.t1	Paragraph Start					
+Psa83:9	Psa83:9.t2	word	Do	H6213	Psa83:9.1		
+Psa83:9	Psa83:9.t3	word	to		Psa83:9.3		
+Psa83:9	Psa83:9.t4	word	them		Psa83:9.4		
+Psa83:9	Psa83:9.t5	word	as	H4080	Psa83:9.5		
+Psa83:9	Psa83:9.t6	word	You	H4080	Psa83:9.6		
+Psa83:9	Psa83:9.t7	word	did	H4080	Psa83:9.6		
+Psa83:9	Psa83:9.t8	word	to	H4080	Psa83:9.6		
+Psa83:9	Psa83:9.t9	word	Midian,	H4080	Psa83:9.6		
+Psa83:9	Psa83:9.t10	Paragraph Start					
+Psa83:9	Psa83:9.t11	word	as	H5516	Psa83:9.7		
+Psa83:9	Psa83:9.t12	word	to	H5516	Psa83:9.8		
+Psa83:9	Psa83:9.t13	word	Sisera	H5516	Psa83:9.8		
+Psa83:9	Psa83:9.t14	word	and	H2985	Psa83:9.10		
+Psa83:9	Psa83:9.t15	word	Jabin	H2985	Psa83:9.10		
+Psa83:9	Psa83:9.t16	word	at	H5158	Psa83:9.11		
+Psa83:9	Psa83:9.t17	word	the	H5158	None		
+Psa83:9	Psa83:9.t18	word	River	H5158	Psa83:9.12		
+Psa83:9	Psa83:9.t19	word	Kishon,	H7028	Psa83:9.13		
+Psa83:10	Psa83:10.t1	Paragraph Start					
+Psa83:10	Psa83:10.t2	word	who	H8045	Psa83:10.1		
+Psa83:10	Psa83:10.t3	word	perished	H8045	Psa83:10.1		
+Psa83:10	Psa83:10.t4	word	at	H5874	Psa83:10.5		
+Psa83:10	Psa83:10.t5	word	Endor	H5874	Psa83:10.5		
+Psa83:10	Psa83:10.t6	Paragraph Start					
+Psa83:10	Psa83:10.t7	word	and	H1961	Psa83:10.6		
+Psa83:10	Psa83:10.t8	word	became	H1961	Psa83:10.6		
+Psa83:10	Psa83:10.t9	word	[like]	H1828	None		
+Psa83:10	Psa83:10.t10	word	dung	H1828	Psa83:10.7		
+Psa83:10	Psa83:10.t11	word	on	H127	Psa83:10.8		
+Psa83:10	Psa83:10.t12	word	the	H127	None		
+Psa83:10	Psa83:10.t13	word	ground.	H127	Psa83:10.9		
+Psa83:11	Psa83:11.t1	Paragraph Start					
+Psa83:11	Psa83:11.t2	word	Make	H7896	Psa83:11.1		
+Psa83:11	Psa83:11.t3	word	their	H5081	Psa83:11.4		
+Psa83:11	Psa83:11.t4	word	nobles	H5081	Psa83:11.3		
+Psa83:11	Psa83:11.t5	word	like	H6159	Psa83:11.5		
+Psa83:11	Psa83:11.t6	word	Oreb	H6159	Psa83:11.6		
+Psa83:11	Psa83:11.t7	word	and	H2062	Psa83:11.7		
+Psa83:11	Psa83:11.t8	word	Zeeb,	H2062	Psa83:11.9		
+Psa83:11	Psa83:11.t9	Paragraph Start					
+Psa83:11	Psa83:11.t10	word	and	H3605	Psa83:11.16		
+Psa83:11	Psa83:11.t11	word	all	H3605	Psa83:11.16		
+Psa83:11	Psa83:11.t12	word	their	H5257	Psa83:11.19		
+Psa83:11	Psa83:11.t13	word	princes	H5257	Psa83:11.18		
+Psa83:11	Psa83:11.t14	word	like	H2078	Psa83:11.11		
+Psa83:11	Psa83:11.t15	word	Zebah	H2078	Psa83:11.12		
+Psa83:11	Psa83:11.t16	word	and	H6759	Psa83:11.13		
+Psa83:11	Psa83:11.t17	word	Zalmunna,	H6759	Psa83:11.15		
+Psa83:12	Psa83:12.t1	Paragraph Start					
+Psa83:12	Psa83:12.t2	word	who	H834	Psa83:12.1		
+Psa83:12	Psa83:12.t3	word	said,	H559	Psa83:12.2		
+Psa83:12	Psa83:12.t4	word	“Let	H3423	Psa83:12.3		
+Psa83:12	Psa83:12.t5	word	us	H3423	Psa83:12.3		
+Psa83:12	Psa83:12.t6	word	possess	H3423	Psa83:12.3		
+Psa83:12	Psa83:12.t7	word	for		Psa83:12.4		
+Psa83:12	Psa83:12.t8	word	ourselves		Psa83:12.5		
+Psa83:12	Psa83:12.t9	Paragraph Start					
+Psa83:12	Psa83:12.t10	word	the	H4999	None		
+Psa83:12	Psa83:12.t11	word	pastures	H4999	Psa83:12.7		
+Psa83:12	Psa83:12.t12	word	of	H430	Psa83:12.8		
+Psa83:12	Psa83:12.t13	word	God.”	H430	Psa83:12.8		
+Psa83:13	Psa83:13.t1	Paragraph Start					
+Psa83:13	Psa83:13.t2	word	Make	H7896	Psa83:13.3		
+Psa83:13	Psa83:13.t3	word	them	H7896	Psa83:13.3		
+Psa83:13	Psa83:13.t4	word	like	H1534	Psa83:13.7		
+Psa83:13	Psa83:13.t5	word	tumbleweed,	H1534	Psa83:13.6		
+Psa83:13	Psa83:13.t6	word	O	H430	Psa83:13.1		
+Psa83:13	Psa83:13.t7	word	my	H430	Psa83:13.1		
+Psa83:13	Psa83:13.t8	word	God,	H430	Psa83:13.1		
+Psa83:13	Psa83:13.t9	Paragraph Start					
+Psa83:13	Psa83:13.t10	word	like	H7179	Psa83:13.5		
+Psa83:13	Psa83:13.t11	word	chaff	H7179	Psa83:13.8		
+Psa83:13	Psa83:13.t12	word	before	H6440	Psa83:13.7		
+Psa83:13	Psa83:13.t13	word	the	H7307	None		
+Psa83:13	Psa83:13.t14	word	wind.	H7307	Psa83:13.12		
+Psa83:14	Psa83:14.t1	Paragraph Start					
+Psa83:14	Psa83:14.t2	word	As	H784	Psa83:14.1		
+Psa83:14	Psa83:14.t3	word	fire	H784	Psa83:14.2		
+Psa83:14	Psa83:14.t4	word	consumes	H1197	Psa83:14.3		
+Psa83:14	Psa83:14.t5	word	a	H3293	None		
+Psa83:14	Psa83:14.t6	word	forest,	H3293	Psa83:14.5		
+Psa83:14	Psa83:14.t7	Paragraph Start					
+Psa83:14	Psa83:14.t8	word	as	H3852	Psa83:14.7		
+Psa83:14	Psa83:14.t9	word	a	H3852	None		
+Psa83:14	Psa83:14.t10	word	flame	H3852	Psa83:14.8		
+Psa83:14	Psa83:14.t11	word	sets	H3857	Psa83:14.9		
+Psa83:14	Psa83:14.t12	word	the	H2022	None		
+Psa83:14	Psa83:14.t13	word	mountains	H2022	Psa83:14.10		
+Psa83:14	Psa83:14.t14	word	{ablaze},	H2022	None		
+Psa83:15	Psa83:15.t1	Paragraph Start					
+Psa83:15	Psa83:15.t2	word	so	H3651	Psa83:15.1		
+Psa83:15	Psa83:15.t3	word	pursue	H7291	Psa83:15.2		
+Psa83:15	Psa83:15.t4	word	them	H7291	Psa83:15.3		
+Psa83:15	Psa83:15.t5	word	with	H5591	Psa83:15.4		
+Psa83:15	Psa83:15.t6	word	Your	H5591	Psa83:15.6		
+Psa83:15	Psa83:15.t7	word	tempest,	H5591	Psa83:15.5		
+Psa83:15	Psa83:15.t8	Paragraph Start					
+Psa83:15	Psa83:15.t9	word	and	H926	Psa83:15.11		
+Psa83:15	Psa83:15.t10	word	terrify	H926	Psa83:15.11		
+Psa83:15	Psa83:15.t11	word	them	H926	Psa83:15.12		
+Psa83:15	Psa83:15.t12	word	with	H5492	Psa83:15.8		
+Psa83:15	Psa83:15.t13	word	Your	H5492	Psa83:15.10		
+Psa83:15	Psa83:15.t14	word	storm.	H5492	Psa83:15.9		
+Psa83:16	Psa83:16.t1	Paragraph Start					
+Psa83:16	Psa83:16.t2	word	Cover	H4390	Psa83:16.1		
+Psa83:16	Psa83:16.t3	word	their	H6440	Psa83:16.3		
+Psa83:16	Psa83:16.t4	word	faces	H6440	Psa83:16.2		
+Psa83:16	Psa83:16.t5	word	with	H7036	Psa83:16.4		
+Psa83:16	Psa83:16.t6	word	shame,	H7036	Psa83:16.4		
+Psa83:16	Psa83:16.t7	Paragraph Start					
+Psa83:16	Psa83:16.t8	word	that	H1245	Psa83:16.6		
+Psa83:16	Psa83:16.t9	word	they	H1245	Psa83:16.6		
+Psa83:16	Psa83:16.t10	word	may	H1245	Psa83:16.6		
+Psa83:16	Psa83:16.t11	word	seek	H1245	Psa83:16.6		
+Psa83:16	Psa83:16.t12	word	Your	H8034	Psa83:16.8		
+Psa83:16	Psa83:16.t13	word	name,	H8034	Psa83:16.7		
+Psa83:16	Psa83:16.t14	word	O	H3068	Psa83:16.9		
+Psa83:16	Psa83:16.t15	word	LORD.	H3068	Psa83:16.9		
+Psa83:17	Psa83:17.t1	Paragraph Start					
+Psa83:17	Psa83:17.t2	word	May	H954	Psa83:17.1		
+Psa83:17	Psa83:17.t3	word	they	H954	Psa83:17.1		
+Psa83:17	Psa83:17.t4	word	be	H954	Psa83:17.1		
+Psa83:17	Psa83:17.t5	word	ever	H954	Psa83:17.1		
+Psa83:17	Psa83:17.t6	word	ashamed	H954	Psa83:17.1		
+Psa83:17	Psa83:17.t7	word	and	H926	Psa83:17.2		
+Psa83:17	Psa83:17.t8	word	terrified;	H926	Psa83:17.3		
+Psa83:17	Psa83:17.t9	Paragraph Start					
+Psa83:17	Psa83:17.t10	word	may	H6	Psa83:17.10		
+Psa83:17	Psa83:17.t11	word	they	H6	Psa83:17.10		
+Psa83:17	Psa83:17.t12	word	perish	H6	Psa83:17.10		
+Psa83:17	Psa83:17.t13	word	in	H2659	Psa83:17.8		
+Psa83:17	Psa83:17.t14	word	disgrace.	H2659	Psa83:17.8		
+Psa83:18	Psa83:18.t1	Paragraph Start					
+Psa83:18	Psa83:18.t2	word	May	H3045	Psa83:18.2		
+Psa83:18	Psa83:18.t3	word	they	H3045	Psa83:18.2		
+Psa83:18	Psa83:18.t4	word	know	H3045	Psa83:18.2		
+Psa83:18	Psa83:18.t5	word	that	H3588	Psa83:18.3		
+Psa83:18	Psa83:18.t6	word	You	H859	Psa83:18.5		
+Psa83:18	Psa83:18.t7	word	alone,	H905	Psa83:18.10		
+Psa83:18	Psa83:18.t8	Paragraph Start					
+Psa83:18	Psa83:18.t9	word	whose	H8034	Psa83:18.6		
+Psa83:18	Psa83:18.t10	word	name	H8034	Psa83:18.6		
+Psa83:18	Psa83:18.t11	word	is	H3068	Psa83:18.8		
+Psa83:18	Psa83:18.t12	word	the	H3068			Psa83:18.17
+Psa83:18	Psa83:18.t13	word	LORD,	H3068	Psa83:18.8		
+Psa83:18	Psa83:18.t14	Paragraph Start					
+Psa83:18	Psa83:18.t15	word	are	H5945	Psa83:18.12		
+Psa83:18	Psa83:18.t16	word	Most	H5945	Psa83:18.12		
+Psa83:18	Psa83:18.t17	word	High	H5945	Psa83:18.12		
+Psa83:18	Psa83:18.t18	word	over	H5921	Psa83:18.13		
+Psa83:18	Psa83:18.t19	word	all	H3605	Psa83:18.15		
+Psa83:18	Psa83:18.t20	word	the	H776	Psa83:18.17		
+Psa83:18	Psa83:18.t21	word	earth.	H776	Psa83:18.18		

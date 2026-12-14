@@ -1,0 +1,558 @@
+verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	punctuation	language	source	root_gloss	root_translit	root_script	substitution	sense	meaning_variants
+Col1:1	1	Col1:1.01		Παῦλος	Paulos	PAUL	G3972G	1	N-NSM-P		Greek	Virtually all manuscripts						
+Col1:1	1	Col1:1.02		ἀπόστολος	apostolos	AN APOSTLE	G0652	2	N-NSM		Greek	Virtually all manuscripts						
+Col1:1	1	Col1:1.03		Χριστοῦ	Christou	OF CHRIST	G5547	3	N-GSM-T		Greek	Virtually all manuscripts						
+Col1:1	1	Col1:1.04		Ἰησοῦ	Iēsou	JESUS	G2424G	4	N-GSM-P		Greek	Virtually all manuscripts						
+Col1:1	1	Col1:1.05		διὰ	dia	THROUGH	G1223	5	PREP		Greek	Virtually all manuscripts						
+Col1:1	1	Col1:1.06		θελήματος	thelēmatos	[THE] WILL	G2307	6	N-GSN		Greek	Virtually all manuscripts						
+Col1:1	1	Col1:1.07		θεοῦ	theou	OF GOD	G2316	7	N-GSM-T		Greek	Virtually all manuscripts						
+Col1:1	1	Col1:1.08		καὶ	kai	AND	G2532	8	CONJ		Greek	Virtually all manuscripts						
+Col1:1	1	Col1:1.09		Τιμόθεος	Timotheos	TIMOTHY	G5095	9	N-NSM-P		Greek	Virtually all manuscripts						
+Col1:1	1	Col1:1.10		ὁ	ho	THE	G3588	10	T-NSM		Greek	Virtually all manuscripts						
+Col1:1	1	Col1:1.11		ἀδελφὸς	adelphos	BROTHER	G0080	11	N-NSM		Greek	Virtually all manuscripts						
+Col1:2	2	Col1:2.01		τοῖς	tois	TO THOSE	G3588	1	T-DPM		Greek	Virtually all manuscripts						
+Col1:2	2	Col1:2.02		ἐν	en	IN	G1722	2	PREP		Greek	Virtually all manuscripts						
+Col1:2	2	Col1:2.03		Κολοσσαῖς	Kolossais	COLOSSAE	G2857G	3	N-DPF-L		Greek	Virtually all manuscripts						
+Col1:2	2	Col1:2.04		ἁγίοις	hagiois	SAINTS	G0040H	4	A-DPM		Greek	Virtually all manuscripts						
+Col1:2	2	Col1:2.05		καὶ	kai	AND	G2532	5	CONJ		Greek	Virtually all manuscripts						
+Col1:2	2	Col1:2.06		πιστοῖς	pistois	FAITHFUL	G4103	6	A-DPM		Greek	Virtually all manuscripts						
+Col1:2	2	Col1:2.07		ἀδελφοῖς	adelphois	BROTHERS	G0080	7	N-DPM		Greek	Virtually all manuscripts						
+Col1:2	2	Col1:2.08		ἐν	en	IN	G1722	8	PREP		Greek	Virtually all manuscripts						
+Col1:2	2	Col1:2.09		Χριστῷ·	Christō	CHRIST:	G5547	9	N-DSM-T		Greek	Virtually all manuscripts						
+Col1:2	2	Col1:2.10		χάρις	charis	GRACE	G5485	10	N-NSF		Greek	Virtually all manuscripts						
+Col1:2	2	Col1:2.11		ὑμῖν	humin	TO YOU	G4771	11	P-2DP		Greek	Virtually all manuscripts						
+Col1:2	2	Col1:2.12		καὶ	kai	AND	G2532	12	CONJ		Greek	Virtually all manuscripts						
+Col1:2	2	Col1:2.13		εἰρήνη	eirēnē	PEACE	G1515	13	N-NSF		Greek	Virtually all manuscripts						
+Col1:2	2	Col1:2.14		ἀπὸ	apo	FROM	G0575	14	PREP		Greek	Virtually all manuscripts						
+Col1:2	2	Col1:2.15		θεοῦ	theou	GOD	G2316	15	N-GSM-T		Greek	Virtually all manuscripts						
+Col1:2	2	Col1:2.16		πατρὸς	patros	[THE] FATHER	G3962	16	N-GSM-T		Greek	Virtually all manuscripts						
+Col1:2	2	Col1:2.17		ἡμῶν	hēmōn	OF US	G3165	17	P-1GP		Greek	Virtually all manuscripts						
+Col1:2	2	Col1:2.18		καὶ	kai	AND	G2532	18	CONJ		Greek	Common manuscripts, not early or outlier						
+Col1:2	2	Col1:2.19		κυρίου	kuriou	LORD	G2962G	19	N-GSM-T		Greek	Common manuscripts, not early or outlier						
+Col1:2	2	Col1:2.20		Ἰησοῦ	Iēsou	JESUS	G2424G	20	N-GSM-P		Greek	Common manuscripts, not early or outlier						
+Col1:2	2	Col1:2.21		Χριστοῦ.¶	Christou	CHRIST.	G5547	21	N-GSM-T		Greek	Common manuscripts, not early or outlier						
+Col1:3	3	Col1:3.01		Εὐχαριστοῦμεν	Eucharistoumen	WE GIVE THANKS	G2168	1	V-PAI-1P		Greek	Virtually all manuscripts						
+Col1:3	3	Col1:3.02		τῷ	tō	TO THE	G3588	2	T-DSM		Greek	Virtually all manuscripts						
+Col1:3	3	Col1:3.03		θεῷ	theō	GOD	G2316	3	N-DSM-T		Greek	Virtually all manuscripts						
+Col1:3	3	Col1:3.04		καὶ	kai	AND	G2532	4	CONJ		Greek	Common and outlier manuscripts, not early						
+Col1:3	3	Col1:3.05		πατρὶ	patri	FATHER	G3962	5	N-DSM-T		Greek	Virtually all manuscripts						
+Col1:3	3	Col1:3.06		τοῦ	tou	OF THE	G3588	6	T-GSM		Greek	Virtually all manuscripts						
+Col1:3	3	Col1:3.07		κυρίου	kuriou	LORD	G2962G	7	N-GSM-T		Greek	Virtually all manuscripts						
+Col1:3	3	Col1:3.08		ἡμῶν	hēmōn	OF US	G3165	8	P-1GP		Greek	Virtually all manuscripts						
+Col1:3	3	Col1:3.09		Ἰησοῦ	Iēsou	JESUS	G2424G	9	N-GSM-P		Greek	Virtually all manuscripts						
+Col1:3	3	Col1:3.10		Χριστοῦ	Christou	CHRIST	G5547	10	N-GSM-T		Greek	Virtually all manuscripts						
+Col1:3	3	Col1:3.11		πάντοτε	pantote	CONTINUALLY	G3842	11	ADV		Greek	Virtually all manuscripts						
+Col1:3	3	Col1:3.12		περὶ	peri	FOR	G4012	12	PREP		Greek	Early and common manuscripts, not outlier						
+Col1:3	3	Col1:3.13		ὑμῶν	humōn	YOU	G4771	13	P-2GP		Greek	Virtually all manuscripts						
+Col1:3	3	Col1:3.14		προσευχόμενοι,	proseuchomenoi	PRAYING,	G4336	14	V-PNP-NPM		Greek	Virtually all manuscripts						
+Col1:4	4	Col1:4.01		ἀκούσαντες	akousantes	HAVING HEARD OF	G0191	1	V-AAP-NPM		Greek	Virtually all manuscripts						
+Col1:4	4	Col1:4.02		τὴν	tēn	THE	G3588	2	T-ASF		Greek	Virtually all manuscripts						
+Col1:4	4	Col1:4.03		πίστιν	pistin	FAITH	G4102G	3	N-ASF		Greek	Virtually all manuscripts						
+Col1:4	4	Col1:4.04		ὑμῶν	humōn	OF YOU	G4771	4	P-2GP		Greek	Virtually all manuscripts						
+Col1:4	4	Col1:4.05		ἐν	en	IN	G1722	5	PREP		Greek	Virtually all manuscripts						
+Col1:4	4	Col1:4.06		Χριστῷ	Christō	CHRIST	G5547	6	N-DSM-T		Greek	Virtually all manuscripts						
+Col1:4	4	Col1:4.07		Ἰησοῦ	Iēsou	JESUS	G2424G	7	N-DSM-P		Greek	Virtually all manuscripts						
+Col1:4	4	Col1:4.08		καὶ	kai	AND	G2532	8	CONJ		Greek	Virtually all manuscripts						
+Col1:4	4	Col1:4.09		τὴν	tēn	THE	G3588	9	T-ASF		Greek	Virtually all manuscripts						
+Col1:4	4	Col1:4.10		ἀγάπην	agapēn	LOVE	G0026	10	N-ASF		Greek	Virtually all manuscripts						
+Col1:4	4	Col1:4.11		ἣν	hēn	THAT	G3739	11	R-ASF		Greek	Early manuscripts, not common or outlier						
+Col1:4	4	Col1:4.12		ἔχετε	echete	YOU HAVE	G2192	12	V-PAI-2P		Greek	Early and outlier manuscripts, not common						
+Col1:4	4	Col1:4.13		εἰς	eis	TOWARD	G1519	13	PREP		Greek	Virtually all manuscripts						
+Col1:4	4	Col1:4.14		πάντας	pantas	ALL	G3956	14	A-APM		Greek	Virtually all manuscripts						
+Col1:4	4	Col1:4.15		τοὺς	tous	THE	G3588	15	T-APM		Greek	Virtually all manuscripts						
+Col1:4	4	Col1:4.16		ἁγίους,	hagious	SAINTS,	G0040H	16	A-APM		Greek	Virtually all manuscripts						
+Col1:5	5	Col1:5.01		διὰ	dia	BECAUSE OF	G1223	1	PREP		Greek	Virtually all manuscripts						
+Col1:5	5	Col1:5.02		τὴν	tēn	THE	G3588	2	T-ASF		Greek	Virtually all manuscripts						
+Col1:5	5	Col1:5.03		ἐλπίδα	elpida	HOPE	G1680	3	N-ASF		Greek	Virtually all manuscripts						
+Col1:5	5	Col1:5.04		τὴν	tēn	WHICH	G3588	4	T-ASF		Greek	Virtually all manuscripts						
+Col1:5	5	Col1:5.05		ἀποκειμένην	apokeimenēn	IS BEING LAID UP	G0606	5	V-PNP-ASF		Greek	Virtually all manuscripts						
+Col1:5	5	Col1:5.06		ὑμῖν	humin	FOR YOU	G4771	6	P-2DP		Greek	Virtually all manuscripts						
+Col1:5	5	Col1:5.07		ἐν	en	IN	G1722	7	PREP		Greek	Virtually all manuscripts						
+Col1:5	5	Col1:5.08		τοῖς	tois	THE	G3588	8	T-DPM		Greek	Virtually all manuscripts						
+Col1:5	5	Col1:5.09		οὐρανοῖς	ouranois	HEAVENS	G3772	9	N-DPM		Greek	Virtually all manuscripts						
+Col1:5	5	Col1:5.10		ἣν	hēn	WHICH	G3739	10	R-ASF		Greek	Virtually all manuscripts						
+Col1:5	5	Col1:5.11		προηκούσατε	proēkousate	YOU HEARD OF BEFORE	G4257	11	V-AAI-2P		Greek	Virtually all manuscripts						
+Col1:5	5	Col1:5.12		ἐν	en	IN	G1722	12	PREP		Greek	Virtually all manuscripts						
+Col1:5	5	Col1:5.13		τῷ	tō	THE	G3588	13	T-DSM		Greek	Virtually all manuscripts						
+Col1:5	5	Col1:5.14		λόγῳ	logō	WORD	G3056	14	N-DSM		Greek	Virtually all manuscripts						
+Col1:5	5	Col1:5.15		τῆς	tēs	<THE>	G3588	15	T-GSF		Greek	Virtually all manuscripts						
+Col1:5	5	Col1:5.16		ἀληθείας	alētheias	OF TRUTH	G0225	16	N-GSF		Greek	Virtually all manuscripts						
+Col1:5	5	Col1:5.17		τοῦ	tou	THE	G3588	17	T-GSN		Greek	Virtually all manuscripts						
+Col1:5	5	Col1:5.18		εὐαγγελίου	euangeliou	GOSPEL	G2098	18	N-GSN		Greek	Virtually all manuscripts						
+Col1:6	6	Col1:6.01		τοῦ	tou	WHICH	G3588	1	T-GSN		Greek	Virtually all manuscripts						
+Col1:6	6	Col1:6.02		παρόντος	parontos	IS BEING PRESENT	G3918	2	V-PAP-GSN		Greek	Virtually all manuscripts						
+Col1:6	6	Col1:6.03		εἰς	eis	UNTO	G1519	3	PREP		Greek	Virtually all manuscripts						
+Col1:6	6	Col1:6.04		ὑμᾶς,	humas	YOU,	G4771	4	P-2AP		Greek	Virtually all manuscripts						
+Col1:6	6	Col1:6.05		καθὼς	kathōs	EVEN AS	G2531	5	CONJ		Greek	Virtually all manuscripts						
+Col1:6	6	Col1:6.06		καὶ	kai	ALSO	G2532	6	CONJ		Greek	Virtually all manuscripts						
+Col1:6	6	Col1:6.07		ἐν	en	IN	G1722	7	PREP		Greek	Virtually all manuscripts						
+Col1:6	6	Col1:6.08		παντὶ	panti	ALL	G3956	8	A-DSM		Greek	Virtually all manuscripts						
+Col1:6	6	Col1:6.09		τῷ	tō	THE	G3588	9	T-DSM		Greek	Virtually all manuscripts						
+Col1:6	6	Col1:6.10		κόσμῳ	kosmō	WORLD	G2889	10	N-DSM		Greek	Virtually all manuscripts						
+Col1:6	6	Col1:6.11		καὶ	kai	AND	G2532	11	CONJ		Greek	Common manuscripts, not early or outlier						
+Col1:6	6	Col1:6.12		ἐστὶν	estin	IT IS	G1510	12	V-PAI-3S		Greek	Virtually all manuscripts						
+Col1:6	6	Col1:6.13		καρποφορούμενον	karpophoroumenon	BEARING FRUIT	G2592	13	V-PMP-NSN		Greek	Virtually all manuscripts						
+Col1:6	6	Col1:6.14		καὶ	kai	AND	G2532	14	CONJ		Greek	Early and outlier manuscripts, not common						
+Col1:6	6	Col1:6.15		αὐξανόμενον	auxanomenon	INCREASING	G0837	15	V-PPP-NSN		Greek	Early and outlier manuscripts, not common						
+Col1:6	6	Col1:6.16		καθὼς	kathōs	EVEN AS	G2531	16	CONJ		Greek	Virtually all manuscripts						
+Col1:6	6	Col1:6.17		καὶ	kai	ALSO	G2532	17	CONJ		Greek	Virtually all manuscripts						
+Col1:6	6	Col1:6.18		ἐν	en	AMONG	G1722	18	PREP		Greek	Virtually all manuscripts						
+Col1:6	6	Col1:6.19		ὑμῖν	humin	YOU	G4771	19	P-2DP		Greek	Virtually all manuscripts						
+Col1:6	6	Col1:6.20		ἀφ᾽	aph᾽	FROM	G0575	20	PREP		Greek	Virtually all manuscripts						
+Col1:6	6	Col1:6.21		ἧς	hēs	THE	G3739	21	R-GSF		Greek	Virtually all manuscripts						
+Col1:6	6	Col1:6.22		ἡμέρας	hēmeras	DAY	G2250	22	N-GSF		Greek	Virtually all manuscripts						
+Col1:6	6	Col1:6.23		ἠκούσατε	ēkousate	YOU HEARD	G0191	23	V-AAI-2P		Greek	Virtually all manuscripts						
+Col1:6	6	Col1:6.24		καὶ	kai	AND	G2532	24	CONJ		Greek	Virtually all manuscripts						
+Col1:6	6	Col1:6.25		ἐπέγνωτε	epegnōte	YOU KNEW	G1921	25	V-2AAI-2P		Greek	Virtually all manuscripts						
+Col1:6	6	Col1:6.26		τὴν	tēn	THE	G3588	26	T-ASF		Greek	Virtually all manuscripts						
+Col1:6	6	Col1:6.27		χάριν	charin	GRACE	G5485	27	N-ASF		Greek	Virtually all manuscripts						
+Col1:6	6	Col1:6.28		τοῦ	tou	<THE>	G3588	28	T-GSM		Greek	Virtually all manuscripts						
+Col1:6	6	Col1:6.29		θεοῦ	theou	OF GOD	G2316	29	N-GSM-T		Greek	Virtually all manuscripts						
+Col1:6	6	Col1:6.30		ἐν	en	IN	G1722	30	PREP		Greek	Virtually all manuscripts						
+Col1:6	6	Col1:6.31		ἀληθείᾳ,	alētheia	TRUTH,	G0225	31	N-DSF		Greek	Virtually all manuscripts						
+Col1:7	7	Col1:7.01		καθὼς	kathōs	EVEN AS	G2531	1	CONJ		Greek	Virtually all manuscripts						
+Col1:7	7	Col1:7.02		καὶ	kai	AND	G2532	2	CONJ		Greek	Common manuscripts, not early or outlier						
+Col1:7	7	Col1:7.03		ἐμάθετε	emathete	YOU LEARNED	G3129	3	V-2AAI-2P		Greek	Virtually all manuscripts						
+Col1:7	7	Col1:7.04		ἀπὸ	apo	FROM	G0575	4	PREP		Greek	Virtually all manuscripts						
+Col1:7	7	Col1:7.05		Ἐπαφρᾶ	Epaphra	EPAPHRAS	G1889	5	N-GSM-P		Greek	Virtually all manuscripts						
+Col1:7	7	Col1:7.06		τοῦ	tou	THE	G3588	6	T-GSM		Greek	Virtually all manuscripts						
+Col1:7	7	Col1:7.07		ἀγαπητοῦ	agapētou	BELOVED	G0027	7	A-GSM		Greek	Virtually all manuscripts						
+Col1:7	7	Col1:7.08		συνδούλου	sundoulou	FELLOW BOND-SERVANT	G4889	8	N-GSM		Greek	Virtually all manuscripts						
+Col1:7	7	Col1:7.09		ἡμῶν,	hēmōn	OF US,	G3165	9	P-1GP		Greek	Virtually all manuscripts						
+Col1:7	7	Col1:7.10		ὅς	hos	WHO	G3739	10	R-NSM		Greek	Virtually all manuscripts						
+Col1:7	7	Col1:7.11		ἐστιν	estin	IS	G1510	11	V-PAI-3S		Greek	Virtually all manuscripts						
+Col1:7	7	Col1:7.12		πιστὸς	pistos	FAITHFUL	G4103	12	A-NSM		Greek	Virtually all manuscripts						
+Col1:7	7	Col1:7.13		ὑπὲρ	huper	ON BEHALF OF	G5228	13	PREP		Greek	Virtually all manuscripts						
+Col1:7	7	Col1:7.14		ὑμῶν	humōn	OF YOU	G4771	14	P-2GP		Greek	Early and common manuscripts, not outlier						
+Col1:7	7	Col1:7.15		διάκονος	diakonos	A SERVANT	G1249	15	N-NSM		Greek	Virtually all manuscripts						
+Col1:7	7	Col1:7.16		τοῦ	tou	<THE>	G3588	16	T-GSM		Greek	Virtually all manuscripts						
+Col1:7	7	Col1:7.17		Χριστοῦ,	Christou	OF CHRIST,	G5547	17	N-GSM-T		Greek	Virtually all manuscripts						
+Col1:8	8	Col1:8.01		ὁ	ho	THE [ONE]	G3588	1	T-NSM		Greek	Virtually all manuscripts						
+Col1:8	8	Col1:8.02		καὶ	kai	ALSO	G2532	2	CONJ		Greek	Virtually all manuscripts						
+Col1:8	8	Col1:8.03		δηλώσας	dēlōsas	HAVING MADE KNOWN	G1213	3	V-AAP-NSM		Greek	Virtually all manuscripts						
+Col1:8	8	Col1:8.04		ἡμῖν	hēmin	TO US	G3165	4	P-1DP		Greek	Virtually all manuscripts						
+Col1:8	8	Col1:8.05		τὴν	tēn	<THE>	G3588	5	T-ASF		Greek	Virtually all manuscripts						
+Col1:8	8	Col1:8.06		ὑμῶν	humōn	YOUR	G4771	6	P-2GP		Greek	Virtually all manuscripts						
+Col1:8	8	Col1:8.07		ἀγάπην	agapēn	LOVE	G0026	7	N-ASF		Greek	Virtually all manuscripts						
+Col1:8	8	Col1:8.08		ἐν	en	IN	G1722	8	PREP		Greek	Virtually all manuscripts						
+Col1:8	8	Col1:8.09		πνεύματι.¶	pneumati	[THE] SPIRIT.	G4151G	9	N-DSN		Greek	Virtually all manuscripts						
+Col1:9	9	Col1:9.01		Διὰ	Dia	BECAUSE OF	G1223	1	PREP		Greek	Virtually all manuscripts						
+Col1:9	9	Col1:9.02		τοῦτο	touto	THIS	G3778	2	D-ASN		Greek	Virtually all manuscripts						
+Col1:9	9	Col1:9.03		καὶ	kai	ALSO	G2532	3	CONJ		Greek	Virtually all manuscripts						
+Col1:9	9	Col1:9.04		ἡμεῖς,	hēmeis	WE OURSELVES	G3165	4	P-1NP		Greek	Virtually all manuscripts						
+Col1:9	9	Col1:9.05		ἀφ᾽	aph᾽	FROM	G0575	5	PREP		Greek	Virtually all manuscripts						
+Col1:9	9	Col1:9.06		ἧς	hēs	THE	G3739	6	R-GSF		Greek	Virtually all manuscripts						
+Col1:9	9	Col1:9.07		ἡμέρας	hēmeras	DAY	G2250	7	N-GSF		Greek	Virtually all manuscripts						
+Col1:9	9	Col1:9.08		ἠκούσαμεν,	ēkousamen	WE HEARD,	G0191	8	V-AAI-1P		Greek	Virtually all manuscripts						
+Col1:9	9	Col1:9.09		οὐ	ou	NOT	G3756	9	PRT-N		Greek	Virtually all manuscripts						
+Col1:9	9	Col1:9.10		παυόμεθα	pauometha	CEASE	G3973	10	V-PMI-1P		Greek	Virtually all manuscripts						
+Col1:9	9	Col1:9.11		ὑπὲρ	huper	FOR	G5228	11	PREP		Greek	Virtually all manuscripts						
+Col1:9	9	Col1:9.12		ὑμῶν	humōn	YOU	G4771	12	P-2GP		Greek	Virtually all manuscripts						
+Col1:9	9	Col1:9.13		προσευχόμενοι	proseuchomenoi	PRAYING	G4336	13	V-PNP-NPM		Greek	Virtually all manuscripts						
+Col1:9	9	Col1:9.14		καὶ	kai	AND	G2532	14	CONJ		Greek	Virtually all manuscripts						
+Col1:9	9	Col1:9.15		αἰτούμενοι	aitoumenoi	ASKING	G0154	15	V-PMP-NPM		Greek	Virtually all manuscripts						
+Col1:9	9	Col1:9.16		ἵνα	ina	THAT	G2443	16	CONJ		Greek	Virtually all manuscripts						
+Col1:9	9	Col1:9.17		πληρωθῆτε	plērōthēte	YOU MAY BE FILLED WITH	G4137	17	V-APS-2P		Greek	Virtually all manuscripts						
+Col1:9	9	Col1:9.18		τὴν	tēn	THE	G3588	18	T-ASF		Greek	Virtually all manuscripts						
+Col1:9	9	Col1:9.19		ἐπίγνωσιν	epignōsin	KNOWLEDGE	G1922	19	N-ASF		Greek	Virtually all manuscripts						
+Col1:9	9	Col1:9.20		τοῦ	tou	OF THE	G3588	20	T-GSN		Greek	Virtually all manuscripts						
+Col1:9	9	Col1:9.21		θελήματος	thelēmatos	WILL	G2307	21	N-GSN		Greek	Virtually all manuscripts						
+Col1:9	9	Col1:9.22		αὐτοῦ	autou	OF HIM	G0846	22	P-GSM		Greek	Virtually all manuscripts						
+Col1:9	9	Col1:9.23		ἐν	en	IN	G1722	23	PREP		Greek	Virtually all manuscripts						
+Col1:9	9	Col1:9.24		πάσῃ	pasē	ALL	G3956	24	A-DSF		Greek	Virtually all manuscripts						
+Col1:9	9	Col1:9.25		σοφίᾳ	sophia	WISDOM	G4678	25	N-DSF		Greek	Virtually all manuscripts						
+Col1:9	9	Col1:9.26		καὶ	kai	AND	G2532	26	CONJ		Greek	Virtually all manuscripts						
+Col1:9	9	Col1:9.27		συνέσει	sunesei	IN UNDERSTANDING	G4907	27	N-DSF		Greek	Virtually all manuscripts						
+Col1:9	9	Col1:9.28		πνευματικῇ	pneumatikē	SPIRITUAL	G4152	28	A-DSF		Greek	Virtually all manuscripts						
+Col1:10	10	Col1:10.01		περιπατῆσαι	peripatēsai	TO WALK	G4043	1	V-AAN		Greek	Virtually all manuscripts						
+Col1:10	10	Col1:10.02		ὑμᾶς	humas	YOU	G4771	2	P-2AP		Greek	Common manuscripts, not early or outlier						
+Col1:10	10	Col1:10.03		ἀξίως	axiōs	WORTHILY	G0516	3	ADV		Greek	Virtually all manuscripts						
+Col1:10	10	Col1:10.04		τοῦ	tou	OF THE	G3588	4	T-GSM		Greek	Virtually all manuscripts						
+Col1:10	10	Col1:10.05		κυρίου	kuriou	LORD	G2962G	5	N-GSM-T		Greek	Virtually all manuscripts						
+Col1:10	10	Col1:10.06		εἰς	eis	IN	G1519	6	PREP		Greek	Virtually all manuscripts						
+Col1:10	10	Col1:10.07		πᾶσαν	pasan	ALL	G3956	7	A-ASF		Greek	Virtually all manuscripts						
+Col1:10	10	Col1:10.08		ἀρεσκείαν	areskeian	PLEASING	G0699	8	N-ASF		Greek	Virtually all manuscripts						
+Col1:10	10	Col1:10.09		ἐν	en	IN	G1722	9	PREP		Greek	Virtually all manuscripts						
+Col1:10	10	Col1:10.10		παντὶ	panti	EVERY	G3956	10	A-DSN		Greek	Virtually all manuscripts						
+Col1:10	10	Col1:10.11		ἔργῳ	ergō	WORK	G2041	11	N-DSN		Greek	Virtually all manuscripts						
+Col1:10	10	Col1:10.12		ἀγαθῷ	agathō	GOOD	G0018	12	A-DSN		Greek	Virtually all manuscripts						
+Col1:10	10	Col1:10.13		καρποφοροῦντες	karpophorountes	BRINGING FORTH FRUIT	G2592	13	V-PAP-NPM		Greek	Virtually all manuscripts						
+Col1:10	10	Col1:10.14		καὶ	kai	AND	G2532	14	CONJ		Greek	Virtually all manuscripts						
+Col1:10	10	Col1:10.15		αὐξανόμενοι	auxanomenoi	GROWING	G0837	15	V-PPP-NPM		Greek	Virtually all manuscripts						
+Col1:10	10	Col1:10.16		εἰς	eis	INTO	G1519	16	PREP		Greek	Common manuscripts, not early or outlier						
+Col1:10	10	Col1:10.17		τῇ	tē	<THE>	G3588	17	T-DSF		Greek	Early manuscripts, not common or outlier						
+Col1:10	10	Col1:10.18		ἐπιγνώσει	epignōsei	KNOWLEDGE	G1922	18	N-DSF		Greek	Early manuscripts, not common or outlier						
+Col1:10	10	Col1:10.19		τοῦ	tou	<THE>	G3588	19	T-GSM		Greek	Virtually all manuscripts						
+Col1:10	10	Col1:10.20		θεοῦ,	theou	OF GOD,	G2316	20	N-GSM-T		Greek	Virtually all manuscripts						
+Col1:11	11	Col1:11.01		ἐν	en	WITH	G1722	1	PREP		Greek	Virtually all manuscripts						
+Col1:11	11	Col1:11.02		πάσῃ	pasē	ALL	G3956	2	A-DSF		Greek	Virtually all manuscripts						
+Col1:11	11	Col1:11.03		δυνάμει	dunamei	POWER	G1411	3	N-DSF		Greek	Virtually all manuscripts						
+Col1:11	11	Col1:11.04		δυναμούμενοι	dunamoumenoi	BEING STRENGTHENED	G1412	4	V-PPP-NPM		Greek	Virtually all manuscripts						
+Col1:11	11	Col1:11.05		κατὰ	kata	ACCORDING TO	G2596	5	PREP		Greek	Virtually all manuscripts						
+Col1:11	11	Col1:11.06		τὸ	to	THE	G3588	6	T-ASN		Greek	Virtually all manuscripts						
+Col1:11	11	Col1:11.07		κράτος	kratos	MIGHT	G2904	7	N-ASN		Greek	Virtually all manuscripts						
+Col1:11	11	Col1:11.08		τῆς	tēs	<THE>	G3588	8	T-GSF		Greek	Virtually all manuscripts						
+Col1:11	11	Col1:11.09		δόξης	doxēs	GLORIOUS	G1391	9	N-GSF		Greek	Virtually all manuscripts						
+Col1:11	11	Col1:11.10		αὐτοῦ	autou	OF HIM	G0846	10	P-GSM		Greek	Virtually all manuscripts						
+Col1:11	11	Col1:11.11		εἰς	eis	UNTO	G1519	11	PREP		Greek	Virtually all manuscripts						
+Col1:11	11	Col1:11.12		πᾶσαν	pasan	ALL	G3956	12	A-ASF		Greek	Virtually all manuscripts						
+Col1:11	11	Col1:11.13		ὑπομονὴν	hupomonēn	ENDURANCE	G5281	13	N-ASF		Greek	Virtually all manuscripts						
+Col1:11	11	Col1:11.14		καὶ	kai	AND	G2532	14	CONJ		Greek	Virtually all manuscripts						
+Col1:11	11	Col1:11.15		μακροθυμίαν	makrothumian	PATIENCE	G3115	15	N-ASF		Greek	Virtually all manuscripts						
+Col1:11	11	Col1:11.16		μετὰ	meta	{12} WITH	G3326	16	PREP		Greek	Virtually all manuscripts						
+Col1:11	11	Col1:11.17		χαρᾶς.	charas	JOY.	G5479	17	N-GSF		Greek	Virtually all manuscripts						
+Col1:12	12	Col1:12.01		εὐχαριστοῦντες	eucharistountes	GIVING THANKS	G2168	1	V-PAP-NPM		Greek	Virtually all manuscripts						
+Col1:12	12	Col1:12.02		τῷ	tō	TO THE	G3588	2	T-DSM		Greek	Virtually all manuscripts						
+Col1:12	12	Col1:12.03		πατρὶ	patri	FATHER	G3962	3	N-DSM-T		Greek	Virtually all manuscripts						
+Col1:12	12	Col1:12.04		τῷ	tō	THE [ONE]	G3588	4	T-DSM		Greek	Virtually all manuscripts						
+Col1:12	12	Col1:12.05		ἱκανώσαντι	hikanōsanti	HAVING QUALIFIED	G2427	5	V-AAP-DSM		Greek	Virtually all manuscripts						
+Col1:12	12	Col1:12.06		ὑμᾶς	humas	YOU	G4771	6	P-2AP		Greek	Early manuscripts, not common or outlier						
+Col1:12	12	Col1:12.07		εἰς	eis	FOR	G1519	7	PREP		Greek	Virtually all manuscripts						
+Col1:12	12	Col1:12.08		τὴν	tēn	THE	G3588	8	T-ASF		Greek	Virtually all manuscripts						
+Col1:12	12	Col1:12.09		μερίδα	merida	SHARE	G3310	9	N-ASF		Greek	Virtually all manuscripts						
+Col1:12	12	Col1:12.10		τοῦ	tou	OF THE	G3588	10	T-GSM		Greek	Virtually all manuscripts						
+Col1:12	12	Col1:12.11		κλήρου	klērou	INHERITANCE	G2819	11	N-GSM		Greek	Virtually all manuscripts						
+Col1:12	12	Col1:12.12		τῶν	tōn	OF THE	G3588	12	T-GPM		Greek	Virtually all manuscripts						
+Col1:12	12	Col1:12.13		ἁγίων	hagiōn	SAINTS	G0040H	13	A-GPM		Greek	Virtually all manuscripts						
+Col1:12	12	Col1:12.14		ἐν	en	IN	G1722	14	PREP		Greek	Virtually all manuscripts						
+Col1:12	12	Col1:12.15		τῷ	tō	THE	G3588	15	T-DSN		Greek	Virtually all manuscripts						
+Col1:12	12	Col1:12.16		φωτί,	phōti	LIGHT,	G5457	16	N-DSN		Greek	Virtually all manuscripts						
+Col1:13	13	Col1:13.01		ὃς	hos	WHO	G3739	1	R-NSM		Greek	Virtually all manuscripts						
+Col1:13	13	Col1:13.02		ἐρρύσατο	errusato	HAS DELIVERED	G4506	2	V-ANI-3S		Greek	Virtually all manuscripts						
+Col1:13	13	Col1:13.03		ἡμᾶς	hēmas	US	G3165	3	P-1AP		Greek	Virtually all manuscripts						
+Col1:13	13	Col1:13.04		ἐκ	ek	FROM	G1537	4	PREP		Greek	Virtually all manuscripts						
+Col1:13	13	Col1:13.05		τῆς	tēs	THE	G3588	5	T-GSF		Greek	Virtually all manuscripts						
+Col1:13	13	Col1:13.06		ἐξουσίας	exousias	DOMINION	G1849	6	N-GSF		Greek	Virtually all manuscripts						
+Col1:13	13	Col1:13.07		τοῦ	tou	<THE>	G3588	7	T-GSN		Greek	Virtually all manuscripts						
+Col1:13	13	Col1:13.08		σκότους	skotous	OF DARKNESS	G4655	8	N-GSN		Greek	Virtually all manuscripts						
+Col1:13	13	Col1:13.09		καὶ	kai	AND	G2532	9	CONJ		Greek	Virtually all manuscripts						
+Col1:13	13	Col1:13.10		μετέστησεν	metestēsen	TRANSFERRED [US]	G3179	10	V-AAI-3S		Greek	Virtually all manuscripts						
+Col1:13	13	Col1:13.11		εἰς	eis	INTO	G1519	11	PREP		Greek	Virtually all manuscripts						
+Col1:13	13	Col1:13.12		τὴν	tēn	THE	G3588	12	T-ASF		Greek	Virtually all manuscripts						
+Col1:13	13	Col1:13.13		βασιλείαν	basileian	KINGDOM	G0932	13	N-ASF		Greek	Virtually all manuscripts						
+Col1:13	13	Col1:13.14		τοῦ	tou	OF THE	G3588	14	T-GSM		Greek	Virtually all manuscripts						
+Col1:13	13	Col1:13.15		υἱοῦ	huiou	SON	G5207	15	N-GSM		Greek	Virtually all manuscripts						
+Col1:13	13	Col1:13.16		τῆς	tēs	THE	G3588	16	T-GSF		Greek	Virtually all manuscripts						
+Col1:13	13	Col1:13.17		ἀγάπης	agapēs	BELOVED	G0026	17	N-GSF		Greek	Virtually all manuscripts						
+Col1:13	13	Col1:13.18		αὐτοῦ,	autou	OF HIM,	G0846	18	P-GSM		Greek	Virtually all manuscripts						
+Col1:14	14	Col1:14.01		ἐν	en	IN	G1722	1	PREP		Greek	Virtually all manuscripts						
+Col1:14	14	Col1:14.02		ᾧ	hō	WHOM	G3739	2	R-DSM		Greek	Virtually all manuscripts						
+Col1:14	14	Col1:14.03		ἔχομεν	echomen	WE HAVE	G2192	3	V-PAI-1P		Greek	Virtually all manuscripts						
+Col1:14	14	Col1:14.04		τὴν	tēn	<THE>	G3588	4	T-ASF		Greek	Virtually all manuscripts						
+Col1:14	14	Col1:14.05		ἀπολύτρωσιν	apolutrōsin	REDEMPTION	G0629	5	N-ASF		Greek	Virtually all manuscripts						
+Col1:14	14	Col1:14.06		διὰ	dia	THROUGH	G1223	6	PREP		Greek	Common manuscripts, not early or outlier						
+Col1:14	14	Col1:14.07		τοῦ	tou	THE	G3588	7	T-GSN		Greek	Common manuscripts, not early or outlier						
+Col1:14	14	Col1:14.08		αἵματος	aimatos	BLOOD	G0129G	8	N-GSN		Greek	Common manuscripts, not early or outlier						
+Col1:14	14	Col1:14.09		αὐτοῦ,	autou	OF HIM	G0846	9	P-GSM		Greek	Common manuscripts, not early or outlier						
+Col1:14	14	Col1:14.10		τὴν	tēn	THE	G3588	10	T-ASF		Greek	Virtually all manuscripts						
+Col1:14	14	Col1:14.11		ἄφεσιν	aphesin	FORGIVENESS	G0859	11	N-ASF		Greek	Virtually all manuscripts						
+Col1:14	14	Col1:14.12		τῶν	tōn	<THE>	G3588	12	T-GPF		Greek	Virtually all manuscripts						
+Col1:14	14	Col1:14.13		ἁμαρτιῶν·	hamartiōn	OF SINS;	G0266	13	N-GPF		Greek	Virtually all manuscripts						
+Col1:15	15	Col1:15.01		ὅς	hos	[HE]	G3739	1	R-NSM		Greek	Virtually all manuscripts						
+Col1:15	15	Col1:15.02		ἐστιν	estin	IS	G1510	2	V-PAI-3S		Greek	Virtually all manuscripts						
+Col1:15	15	Col1:15.03		εἰκὼν	eikōn	[THE] IMAGE	G1504	3	N-NSF		Greek	Virtually all manuscripts						
+Col1:15	15	Col1:15.04		τοῦ	tou	OF THE	G3588	4	T-GSM		Greek	Virtually all manuscripts						
+Col1:15	15	Col1:15.05		θεοῦ	theou	GOD	G2316	5	N-GSM-T		Greek	Virtually all manuscripts						
+Col1:15	15	Col1:15.06		τοῦ	tou	<THE>	G3588	6	T-GSM		Greek	Virtually all manuscripts						
+Col1:15	15	Col1:15.07		ἀοράτου,	aoratou	INVISIBLE,	G0517	7	A-GSM		Greek	Virtually all manuscripts						
+Col1:15	15	Col1:15.08		πρωτότοκος	prōtotokos	[THE] FIRSTBORN	G4416	8	A-NSM		Greek	Virtually all manuscripts						
+Col1:15	15	Col1:15.09		πάσης	pasēs	OVER ALL	G3956	9	A-GSF		Greek	Virtually all manuscripts						
+Col1:15	15	Col1:15.10		κτίσεως·	ktiseōs	CREATION;	G2937	10	N-GSF		Greek	Virtually all manuscripts						
+Col1:16	16	Col1:16.01		ὅτι	hoti	BECAUSE	G3754H	1	CONJ		Greek	Virtually all manuscripts						
+Col1:16	16	Col1:16.02		ἐν	en	IN	G1722	2	PREP		Greek	Virtually all manuscripts						
+Col1:16	16	Col1:16.03		αὐτῷ	autō	HIM	G0846	3	P-DSM		Greek	Virtually all manuscripts						
+Col1:16	16	Col1:16.04		ἐκτίσθη	ektisthē	WERE CREATED	G2936	4	V-API-3S		Greek	Virtually all manuscripts						
+Col1:16	16	Col1:16.05		τὰ	ta	<THE>	G3588	5	T-NPN		Greek	Virtually all manuscripts						
+Col1:16	16	Col1:16.06		πάντα	panta	ALL THINGS	G3956	6	A-NPN		Greek	Virtually all manuscripts						
+Col1:16	16	Col1:16.07		τὰ	ta	WHICH [ARE]	G3588	7	T-NPN		Greek	Common manuscripts, not early or outlier						
+Col1:16	16	Col1:16.08		ἐν	en	IN	G1722	8	PREP		Greek	Virtually all manuscripts						
+Col1:16	16	Col1:16.09		τοῖς	tois	THE	G3588	9	T-DPM		Greek	Virtually all manuscripts						
+Col1:16	16	Col1:16.10		οὐρανοῖς	ouranois	HEAVENS	G3772	10	N-DPM		Greek	Virtually all manuscripts						
+Col1:16	16	Col1:16.11		καὶ	kai	AND	G2532	11	CONJ		Greek	Virtually all manuscripts						
+Col1:16	16	Col1:16.12		τὰ	ta	<THE>	G3588	12	T-NPN		Greek	Common and outlier manuscripts, not early						
+Col1:16	16	Col1:16.13		ἐπὶ	epi	UPON	G1909	13	PREP		Greek	Virtually all manuscripts						
+Col1:16	16	Col1:16.14		τῆς	tēs	THE	G3588	14	T-GSF		Greek	Virtually all manuscripts						
+Col1:16	16	Col1:16.15		γῆς,	gēs	EARTH,	G1093G	15	N-GSF		Greek	Virtually all manuscripts						
+Col1:16	16	Col1:16.16		τὰ	ta	THE	G3588	16	T-NPN		Greek	Virtually all manuscripts						
+Col1:16	16	Col1:16.17		ὁρατὰ	horata	VISIBLE	G3707	17	A-NPN		Greek	Virtually all manuscripts						
+Col1:16	16	Col1:16.18		καὶ	kai	AND	G2532	18	CONJ		Greek	Virtually all manuscripts						
+Col1:16	16	Col1:16.19		τὰ	ta	THE	G3588	19	T-NPN		Greek	Virtually all manuscripts						
+Col1:16	16	Col1:16.20		ἀόρατα,	aorata	INVISIBLE,	G0517	20	A-NPN		Greek	Virtually all manuscripts						
+Col1:16	16	Col1:16.21		εἴτε	eite	WHETHER	G1535	21	COND		Greek	Virtually all manuscripts						
+Col1:16	16	Col1:16.22		θρόνοι	thronoi	THRONES	G2362	22	N-NPM		Greek	Virtually all manuscripts						
+Col1:16	16	Col1:16.23		εἴτε	eite	OR	G1535	23	COND		Greek	Virtually all manuscripts						
+Col1:16	16	Col1:16.24		κυριότητες	kuriotētes	DOMINIONS	G2963	24	N-NPF		Greek	Virtually all manuscripts						
+Col1:16	16	Col1:16.25		εἴτε	eite	OR	G1535	25	COND		Greek	Virtually all manuscripts						
+Col1:16	16	Col1:16.26		ἀρχαὶ	archai	RULERS	G0746	26	N-NPF		Greek	Virtually all manuscripts						
+Col1:16	16	Col1:16.27		εἴτε	eite	OR	G1535	27	COND		Greek	Virtually all manuscripts						
+Col1:16	16	Col1:16.28		ἐξουσίαι·	exousiai	AUTHORITIES;	G1849	28	N-NPF		Greek	Virtually all manuscripts						
+Col1:16	16	Col1:16.29		τὰ	ta	<THE>	G3588	29	T-NPN		Greek	Virtually all manuscripts						
+Col1:16	16	Col1:16.30		πάντα	panta	ALL THINGS	G3956	30	A-NPN		Greek	Virtually all manuscripts						
+Col1:16	16	Col1:16.31		δι᾽	di᾽	THROUGH	G1223	31	PREP		Greek	Virtually all manuscripts						
+Col1:16	16	Col1:16.32		αὐτοῦ	autou	HIM	G0846	32	P-GSM		Greek	Virtually all manuscripts						
+Col1:16	16	Col1:16.33		καὶ	kai	AND	G2532	33	CONJ		Greek	Virtually all manuscripts						
+Col1:16	16	Col1:16.34		εἰς	eis	UNTO	G1519	34	PREP		Greek	Virtually all manuscripts						
+Col1:16	16	Col1:16.35		αὐτὸν	auton	HIM	G0846	35	P-ASM		Greek	Virtually all manuscripts						
+Col1:16	16	Col1:16.36		ἔκτισται,	ektistai	HAVE BEEN CREATED,	G2936	36	V-RPI-3S		Greek	Virtually all manuscripts						
+Col1:17	17	Col1:17.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Col1:17	17	Col1:17.02		αὐτός	autos	HE HIMSELF	G0846	2	P-NSM		Greek	Virtually all manuscripts						
+Col1:17	17	Col1:17.03		ἐστιν	estin	IS	G1510	3	V-PAI-3S		Greek	Virtually all manuscripts						
+Col1:17	17	Col1:17.04		πρὸ	pro	BEFORE	G4253	4	PREP		Greek	Virtually all manuscripts						
+Col1:17	17	Col1:17.05		πάντων,	pantōn	ALL THINGS,	G3956	5	A-GPN		Greek	Virtually all manuscripts						
+Col1:17	17	Col1:17.06		καὶ	kai	AND	G2532	6	CONJ		Greek	Virtually all manuscripts						
+Col1:17	17	Col1:17.07		τὰ	ta	<THE>	G3588	7	T-NPN		Greek	Virtually all manuscripts						
+Col1:17	17	Col1:17.08		πάντα	panta	ALL THINGS	G3956	8	A-NPN		Greek	Virtually all manuscripts						
+Col1:17	17	Col1:17.09		ἐν	en	IN	G1722	9	PREP		Greek	Virtually all manuscripts						
+Col1:17	17	Col1:17.10		αὐτῷ	autō	HIM	G0846	10	P-DSM		Greek	Virtually all manuscripts						
+Col1:17	17	Col1:17.11		συνέστηκεν,	sunestēken	HAVE HELD TOGETHER,	G4921	11	V-RAI-3S		Greek	Virtually all manuscripts						
+Col1:18	18	Col1:18.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Col1:18	18	Col1:18.02		αὐτός	autos	HE HIMSELF	G0846	2	P-NSM		Greek	Virtually all manuscripts						
+Col1:18	18	Col1:18.03		ἐστιν	estin	IS	G1510	3	V-PAI-3S		Greek	Virtually all manuscripts						
+Col1:18	18	Col1:18.04		ἡ	hē	THE	G3588	4	T-NSF		Greek	Virtually all manuscripts						
+Col1:18	18	Col1:18.05		κεφαλὴ	kephalē	HEAD	G2776	5	N-NSF		Greek	Virtually all manuscripts						
+Col1:18	18	Col1:18.06		τοῦ	tou	OF THE	G3588	6	T-GSN		Greek	Virtually all manuscripts						
+Col1:18	18	Col1:18.07		σώματος	sōmatos	BODY	G4983	7	N-GSN		Greek	Virtually all manuscripts						
+Col1:18	18	Col1:18.08		τῆς	tēs	THE	G3588	8	T-GSF		Greek	Virtually all manuscripts						
+Col1:18	18	Col1:18.09		ἐκκλησίας·	ekklēsias	CHURCH;	G1577	9	N-GSF		Greek	Virtually all manuscripts						
+Col1:18	18	Col1:18.10		ὅς	hos	WHO	G3739	10	R-NSM		Greek	Virtually all manuscripts						
+Col1:18	18	Col1:18.11		ἐστιν	estin	IS	G1510	11	V-PAI-3S		Greek	Virtually all manuscripts						
+Col1:18	18	Col1:18.12		ἡ	hē	THE	G3588	12	T-NSF		Greek	Outlier manuscripts only (minor variation)						
+Col1:18	18	Col1:18.13		ἀρχή,	archē	BEGINNING,	G0746	13	N-NSF		Greek	Virtually all manuscripts						
+Col1:18	18	Col1:18.14		πρωτότοκος	prōtotokos	FIRSTBORN	G4416	14	A-NSM		Greek	Virtually all manuscripts						
+Col1:18	18	Col1:18.15		ἐκ	ek	OUT FROM	G1537	15	PREP		Greek	Virtually all manuscripts						
+Col1:18	18	Col1:18.16		τῶν	tōn	THE	G3588	16	T-GPM		Greek	Virtually all manuscripts						
+Col1:18	18	Col1:18.17		νεκρῶν,	nekrōn	DEAD,	G3498	17	A-GPM		Greek	Virtually all manuscripts						
+Col1:18	18	Col1:18.18		ἵνα	ina	SO THAT	G2443	18	CONJ		Greek	Virtually all manuscripts						
+Col1:18	18	Col1:18.19		γένηται	genētai	MAY BE	G1096	19	V-2ADS-3S		Greek	Virtually all manuscripts						
+Col1:18	18	Col1:18.20		ἐν	en	IN	G1722	20	PREP		Greek	Virtually all manuscripts						
+Col1:18	18	Col1:18.21		πᾶσιν	pasin	ALL THINGS	G3956	21	A-DPN		Greek	Virtually all manuscripts						
+Col1:18	18	Col1:18.22		αὐτὸς	autos	HE HIMSELF	G0846	22	P-NSM		Greek	Virtually all manuscripts						
+Col1:18	18	Col1:18.23		πρωτεύων·	prōteuōn	HOLDING PREEMINENCE;	G4409	23	V-PAP-NSM		Greek	Virtually all manuscripts						
+Col1:19	19	Col1:19.01		ὅτι	hoti	BECAUSE	G3754H	1	CONJ		Greek	Virtually all manuscripts						
+Col1:19	19	Col1:19.02		ἐν	en	IN	G1722	2	PREP		Greek	Virtually all manuscripts						
+Col1:19	19	Col1:19.03		αὐτῷ	autō	HIM	G0846	3	P-DSM		Greek	Virtually all manuscripts						
+Col1:19	19	Col1:19.04		εὐδόκησεν	eudokēsen	WAS PLEASED	G2106	4	V-AAI-3S		Greek	Virtually all manuscripts						
+Col1:19	19	Col1:19.05		πᾶν	pan	ALL	G3956	5	A-ASN		Greek	Virtually all manuscripts						
+Col1:19	19	Col1:19.06		τὸ	to	THE	G3588	6	T-ASN		Greek	Virtually all manuscripts						
+Col1:19	19	Col1:19.07		πλήρωμα	plērōma	FULLNESS	G4138	7	N-ASN		Greek	Virtually all manuscripts						
+Col1:19	19	Col1:19.08		κατοικῆσαι	katoikēsai	TO DWELL	G2730	8	V-AAN		Greek	Virtually all manuscripts						
+Col1:20	20	Col1:20.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Col1:20	20	Col1:20.02		δι᾽	di᾽	THROUGH	G1223	2	PREP		Greek	Virtually all manuscripts						
+Col1:20	20	Col1:20.03		αὐτοῦ	autou	HIM	G0846	3	P-GSM		Greek	Virtually all manuscripts						
+Col1:20	20	Col1:20.04		ἀποκαταλλάξαι	apokatallaxai	TO RECONCILE	G0604	4	V-AAN		Greek	Virtually all manuscripts						
+Col1:20	20	Col1:20.05		τὰ	ta	<THE>	G3588	5	T-APN		Greek	Virtually all manuscripts						
+Col1:20	20	Col1:20.06		πάντα	panta	ALL THINGS	G3956	6	A-APN		Greek	Virtually all manuscripts						
+Col1:20	20	Col1:20.07		εἰς	eis	TO	G1519	7	PREP		Greek	Virtually all manuscripts						
+Col1:20	20	Col1:20.08		αὐτόν,	auton	HIMSELF,	G0846	8	P-ASM		Greek	Virtually all manuscripts						
+Col1:20	20	Col1:20.09		εἰρηνοποιήσας	eirēnopoiēsas	HAVING MADE PEACE	G1517	9	V-AAP-NSM		Greek	Virtually all manuscripts						
+Col1:20	20	Col1:20.10		διὰ	dia	THROUGH	G1223	10	PREP		Greek	Virtually all manuscripts						
+Col1:20	20	Col1:20.11		τοῦ	tou	THE	G3588	11	T-GSN		Greek	Virtually all manuscripts						
+Col1:20	20	Col1:20.12		αἵματος	aimatos	BLOOD	G0129G	12	N-GSN		Greek	Virtually all manuscripts						
+Col1:20	20	Col1:20.13		τοῦ	tou	OF THE	G3588	13	T-GSM		Greek	Virtually all manuscripts						
+Col1:20	20	Col1:20.14		σταυροῦ	staurou	CROSS	G4716	14	N-GSM		Greek	Virtually all manuscripts						
+Col1:20	20	Col1:20.15		αὐτοῦ,	autou	OF HIM,	G0846	15	P-GSM		Greek	Virtually all manuscripts						
+Col1:20	20	Col1:20.16		δι᾽	di᾽	THROUGH	G1223	16	PREP		Greek	Virtually all manuscripts						
+Col1:20	20	Col1:20.17		αὐτοῦ	autou	HIM	G0846	17	P-GSM		Greek	Virtually all manuscripts						
+Col1:20	20	Col1:20.18		εἴτε	eite	WHETHER	G1535	18	COND		Greek	Virtually all manuscripts						
+Col1:20	20	Col1:20.19		τὰ	ta	THE [THINGS]	G3588	19	T-APN		Greek	Virtually all manuscripts						
+Col1:20	20	Col1:20.20		ἐπὶ	epi	ON	G1909	20	PREP		Greek	Virtually all manuscripts						
+Col1:20	20	Col1:20.21		τῆς	tēs	THE	G3588	21	T-GSF		Greek	Virtually all manuscripts						
+Col1:20	20	Col1:20.22		γῆς	gēs	EARTH	G1093G	22	N-GSF		Greek	Virtually all manuscripts						
+Col1:20	20	Col1:20.23		εἴτε	eite	OR	G1535	23	COND		Greek	Virtually all manuscripts						
+Col1:20	20	Col1:20.24		τὰ	ta	THE [THINGS]	G3588	24	T-APN		Greek	Virtually all manuscripts						
+Col1:20	20	Col1:20.25		ἐν	en	IN	G1722	25	PREP		Greek	Early and common manuscripts, not outlier						
+Col1:20	20	Col1:20.26		τοῖς	tois	THE	G3588	26	T-DPM		Greek	Virtually all manuscripts						
+Col1:20	20	Col1:20.27		οὐρανοῖς·	ouranois	HEAVENS;	G3772	27	N-DPM		Greek	Virtually all manuscripts						
+Col1:21	21	Col1:21.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Col1:21	21	Col1:21.02		ὑμᾶς	humas	YOU	G4771	2	P-2AP		Greek	Virtually all manuscripts						
+Col1:21	21	Col1:21.03		ποτε	pote	ONCE	G4218	3	PRT		Greek	Virtually all manuscripts						
+Col1:21	21	Col1:21.04		ὄντας	ontas	BEING	G1510	4	V-PAP-APM		Greek	Virtually all manuscripts						
+Col1:21	21	Col1:21.05		ἀπηλλοτριωμένους	apēllotriōmenous	ALIENATED	G0526	5	V-RPP-APM		Greek	Virtually all manuscripts						
+Col1:21	21	Col1:21.06		καὶ	kai	AND	G2532	6	CONJ		Greek	Virtually all manuscripts						
+Col1:21	21	Col1:21.07		ἐχθροὺς	echthrous	HOSTILE	G2190	7	N-APM		Greek	Virtually all manuscripts						
+Col1:21	21	Col1:21.08		τῇ	tē	<THE>	G3588	8	T-DSF		Greek	Virtually all manuscripts						
+Col1:21	21	Col1:21.09		διανοίᾳ	dianoia	IN MIND	G1271	9	N-DSF		Greek	Virtually all manuscripts						
+Col1:21	21	Col1:21.10		ἐν	en	IN	G1722	10	PREP		Greek	Virtually all manuscripts						
+Col1:21	21	Col1:21.11		τοῖς	tois	THE	G3588	11	T-DPN		Greek	Virtually all manuscripts						
+Col1:21	21	Col1:21.12		ἔργοις	ergois	DEEDS	G2041	12	N-DPN		Greek	Virtually all manuscripts						
+Col1:21	21	Col1:21.13		τοῖς	tois	<THE>	G3588	13	T-DPN		Greek	Virtually all manuscripts						
+Col1:21	21	Col1:21.14		πονηροῖς,	ponērois	EVIL,	G4190	14	A-DPN		Greek	Virtually all manuscripts						
+Col1:22	22	Col1:22.01		νυνὶ	nuni	NOW	G3570	1	ADV		Greek	Virtually all manuscripts						
+Col1:22	22	Col1:22.02		δὲ	de	HOWEVER	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Col1:22	22	Col1:22.03		ἀποκατήλλαξεν	apokatēllaxen	HE HAS RECONCILED [YOU]	G0604	3	V-AAI-3S		Greek	Early and common manuscripts, not outlier						
+Col1:22	22	Col1:22.04		ἐν	en	[22] IN	G1722	4	PREP		Greek	Virtually all manuscripts						
+Col1:22	22	Col1:22.05		τῷ	tō	THE	G3588	5	T-DSN		Greek	Virtually all manuscripts						
+Col1:22	22	Col1:22.06		σώματι	sōmati	BODY	G4983	6	N-DSN		Greek	Virtually all manuscripts						
+Col1:22	22	Col1:22.07		τῆς	tēs	OF THE	G3588	7	T-GSF		Greek	Virtually all manuscripts						
+Col1:22	22	Col1:22.08		σαρκὸς	sarkos	FLESH	G4561	8	N-GSF		Greek	Virtually all manuscripts						
+Col1:22	22	Col1:22.09		αὐτοῦ	autou	OF HIM	G0846	9	P-GSM		Greek	Virtually all manuscripts						
+Col1:22	22	Col1:22.10		διὰ	dia	THROUGH	G1223	10	PREP		Greek	Virtually all manuscripts						
+Col1:22	22	Col1:22.11		τοῦ	tou	<THE>	G3588	11	T-GSM		Greek	Virtually all manuscripts						
+Col1:22	22	Col1:22.12		θανάτου	thanatou	DEATH	G2288	12	N-GSM		Greek	Virtually all manuscripts						
+Col1:22	22	Col1:22.13		παραστῆσαι	parastēsai	TO PRESENT	G3936	13	V-2AAN		Greek	Virtually all manuscripts						
+Col1:22	22	Col1:22.14		ὑμᾶς	humas	YOU	G4771	14	P-2AP		Greek	Virtually all manuscripts						
+Col1:22	22	Col1:22.15		ἁγίους	hagious	HOLY	G0040G	15	A-APM		Greek	Virtually all manuscripts						
+Col1:22	22	Col1:22.16		καὶ	kai	AND	G2532	16	CONJ		Greek	Virtually all manuscripts						
+Col1:22	22	Col1:22.17		ἀμώμους	amōmous	UNBLEMISHED	G0299	17	A-APM		Greek	Virtually all manuscripts						
+Col1:22	22	Col1:22.18		καὶ	kai	AND	G2532	18	CONJ		Greek	Virtually all manuscripts						
+Col1:22	22	Col1:22.19		ἀνεγκλήτους	anegklētous	BLAMELESS	G0410	19	A-APM		Greek	Virtually all manuscripts						
+Col1:22	22	Col1:22.20		κατενώπιον	katenōpion	BEFORE	G2714	20	PREP		Greek	Virtually all manuscripts						
+Col1:22	22	Col1:22.21		αὐτοῦ.¶	autou	HIM.	G0846	21	P-GSM		Greek	Virtually all manuscripts						
+Col1:23	23	Col1:23.01		Εἴ	Ei	IF	G1487G	1	COND		Greek	Virtually all manuscripts						
+Col1:23	23	Col1:23.02		γε	ge	INDEED	G1065	2	PRT		Greek	Virtually all manuscripts						
+Col1:23	23	Col1:23.03		ἐπιμένετε	epimenete	YOU CONTINUE	G1961	3	V-PAI-2P		Greek	Virtually all manuscripts						
+Col1:23	23	Col1:23.04		τῇ	tē	<THE>	G3588	4	T-DSF		Greek	Virtually all manuscripts						
+Col1:23	23	Col1:23.05		πίστει	pistei	IN THE FAITH	G4102G	5	N-DSF		Greek	Virtually all manuscripts						
+Col1:23	23	Col1:23.06		τεθεμελιωμένοι	tethemeliōmenoi	ESTABLISHED	G2311	6	V-RPP-NPM		Greek	Virtually all manuscripts						
+Col1:23	23	Col1:23.07		καὶ	kai	AND	G2532	7	CONJ		Greek	Virtually all manuscripts						
+Col1:23	23	Col1:23.08		ἑδραῖοι	hedraioi	FIRM	G1476	8	A-NPM		Greek	Virtually all manuscripts						
+Col1:23	23	Col1:23.09		καὶ	kai	AND	G2532	9	CONJ		Greek	Virtually all manuscripts						
+Col1:23	23	Col1:23.10		μὴ	mē	NOT	G3361	10	PRT-N		Greek	Virtually all manuscripts						
+Col1:23	23	Col1:23.11		μετακινούμενοι	metakinoumenoi	BEING MOVED AWAY	G3334	11	V-PPP-NPM		Greek	Virtually all manuscripts						
+Col1:23	23	Col1:23.12		ἀπὸ	apo	FROM	G0575	12	PREP		Greek	Virtually all manuscripts						
+Col1:23	23	Col1:23.13		τῆς	tēs	THE	G3588	13	T-GSF		Greek	Virtually all manuscripts						
+Col1:23	23	Col1:23.14		ἐλπίδος	elpidos	HOPE	G1680	14	N-GSF		Greek	Virtually all manuscripts						
+Col1:23	23	Col1:23.15		τοῦ	tou	OF THE	G3588	15	T-GSN		Greek	Virtually all manuscripts						
+Col1:23	23	Col1:23.16		εὐαγγελίου	euangeliou	GOSPEL	G2098	16	N-GSN		Greek	Virtually all manuscripts						
+Col1:23	23	Col1:23.17		οὗ	hou	THAT	G3739	17	R-GSN		Greek	Virtually all manuscripts						
+Col1:23	23	Col1:23.18		ἠκούσατε,	ēkousate	YOU HAVE HEARD,	G0191	18	V-AAI-2P		Greek	Virtually all manuscripts						
+Col1:23	23	Col1:23.19		τοῦ	tou	WHICH	G3588	19	T-GSN		Greek	Virtually all manuscripts						
+Col1:23	23	Col1:23.20		κηρυχθέντος	kēruchthentos	HAVING BEEN PROCLAIMED	G2784	20	V-APP-GSN		Greek	Virtually all manuscripts						
+Col1:23	23	Col1:23.21		ἐν	en	IN	G1722	21	PREP		Greek	Virtually all manuscripts						
+Col1:23	23	Col1:23.22		πάσῃ	pasē	ALL	G3956	22	A-DSF		Greek	Virtually all manuscripts						
+Col1:23	23	Col1:23.23		τῇ	tē	<THE>	G3588	23	T-DSF		Greek	Common manuscripts, not early or outlier						
+Col1:23	23	Col1:23.24		κτίσει	ktisei	CREATION	G2937	24	N-DSF		Greek	Virtually all manuscripts						
+Col1:23	23	Col1:23.25		τῇ	tē	<THE>	G3588	25	T-DSF		Greek	Virtually all manuscripts						
+Col1:23	23	Col1:23.26		ὑπὸ	hupo	UNDER	G5259H	26	PREP		Greek	Virtually all manuscripts						
+Col1:23	23	Col1:23.27		τὸν	ton	<THE>	G3588	27	T-ASM		Greek	Virtually all manuscripts						
+Col1:23	23	Col1:23.28		οὐρανόν,	ouranon	HEAVEN,	G3772	28	N-ASM		Greek	Virtually all manuscripts						
+Col1:23	23	Col1:23.29		οὗ	hou	OF WHICH	G3739	29	R-GSN		Greek	Virtually all manuscripts						
+Col1:23	23	Col1:23.30		ἐγενόμην	egenomēn	HAVE BECOME	G1096	30	V-2ADI-1S		Greek	Virtually all manuscripts						
+Col1:23	23	Col1:23.31		ἐγὼ	egō	I MYSELF	G1473	31	P-1NS		Greek	Virtually all manuscripts						
+Col1:23	23	Col1:23.32		Παῦλος	Paulos	PAUL	G3972G	32	N-NSM-P		Greek	Virtually all manuscripts						
+Col1:23	23	Col1:23.33		διάκονος.¶	diakonos	A MINISTER.	G1249	33	N-NSM		Greek	Virtually all manuscripts						
+Col1:24	24	Col1:24.01		Νῦν	Nun	NOW	G3568	1	ADV		Greek	Virtually all manuscripts						
+Col1:24	24	Col1:24.02		χαίρω	chairō	I REJOICE	G5463	2	V-PAI-1S		Greek	Virtually all manuscripts						
+Col1:24	24	Col1:24.03		ἐν	en	IN	G1722	3	PREP		Greek	Virtually all manuscripts						
+Col1:24	24	Col1:24.04		τοῖς	tois	THE	G3588	4	T-DPN		Greek	Virtually all manuscripts						
+Col1:24	24	Col1:24.05		παθήμασιν	pathēmasin	SUFFERINGS	G3804	5	N-DPN		Greek	Virtually all manuscripts						
+Col1:24	24	Col1:24.06		μου	mou	OF MINE	G3165	6	P-1GS		Greek	Common manuscripts, not early or outlier						
+Col1:24	24	Col1:24.07		ὑπὲρ	huper	FOR	G5228	7	PREP		Greek	Virtually all manuscripts						
+Col1:24	24	Col1:24.08		ὑμῶν	humōn	YOU	G4771	8	P-2GP		Greek	Virtually all manuscripts						
+Col1:24	24	Col1:24.09		καὶ	kai	AND	G2532	9	CONJ		Greek	Virtually all manuscripts						
+Col1:24	24	Col1:24.10		ἀνταναπληρῶ	antanaplērō	I AM FILLING UP	G0466	10	V-PAI-1S		Greek	Virtually all manuscripts						
+Col1:24	24	Col1:24.11		τὰ	ta	THAT WHICH	G3588	11	T-APN		Greek	Virtually all manuscripts						
+Col1:24	24	Col1:24.12		ὑστερήματα	husterēmata	IS LACKING	G5303	12	N-APN		Greek	Virtually all manuscripts						
+Col1:24	24	Col1:24.13		τῶν	tōn	OF THE	G3588	13	T-GPF		Greek	Virtually all manuscripts						
+Col1:24	24	Col1:24.14		θλίψεων	thlipseōn	TRIBULATIONS	G2347	14	N-GPF		Greek	Virtually all manuscripts						
+Col1:24	24	Col1:24.15		τοῦ	tou	<THE>	G3588	15	T-GSM		Greek	Virtually all manuscripts						
+Col1:24	24	Col1:24.16		Χριστοῦ	Christou	OF CHRIST	G5547	16	N-GSM-T		Greek	Virtually all manuscripts						
+Col1:24	24	Col1:24.17		ἐν	en	IN	G1722	17	PREP		Greek	Virtually all manuscripts						
+Col1:24	24	Col1:24.18		τῇ	tē	THE	G3588	18	T-DSF		Greek	Virtually all manuscripts						
+Col1:24	24	Col1:24.19		σαρκί	sarki	FLESH	G4561	19	N-DSF		Greek	Virtually all manuscripts						
+Col1:24	24	Col1:24.20		μου	mou	OF MINE	G3165	20	P-1GS		Greek	Virtually all manuscripts						
+Col1:24	24	Col1:24.21		ὑπὲρ	huper	FOR	G5228	21	PREP		Greek	Virtually all manuscripts						
+Col1:24	24	Col1:24.22		τοῦ	tou	THE	G3588	22	T-GSN		Greek	Virtually all manuscripts						
+Col1:24	24	Col1:24.23		σώματος	sōmatos	BODY	G4983	23	N-GSN		Greek	Virtually all manuscripts						
+Col1:24	24	Col1:24.24		αὐτοῦ,	autou	OF HIM	G0846	24	P-GSM		Greek	Virtually all manuscripts						
+Col1:24	24	Col1:24.25		ὅ	ho	WHICH	G3739	25	R-NSN		Greek	Virtually all manuscripts						
+Col1:24	24	Col1:24.26		ἐστιν	estin	IS	G1510	26	V-PAI-3S		Greek	Virtually all manuscripts						
+Col1:24	24	Col1:24.27		ἡ	hē	THE	G3588	27	T-NSF		Greek	Virtually all manuscripts						
+Col1:24	24	Col1:24.28		ἐκκλησία·	ekklēsia	CHURCH;	G1577	28	N-NSF		Greek	Virtually all manuscripts						
+Col1:25	25	Col1:25.01		ἧς	hēs	OF WHICH	G3739	1	R-GSF		Greek	Virtually all manuscripts						
+Col1:25	25	Col1:25.02		ἐγενόμην	egenomēn	BECAME	G1096	2	V-2ADI-1S		Greek	Virtually all manuscripts						
+Col1:25	25	Col1:25.03		ἐγὼ	egō	I MYSELF	G1473	3	P-1NS		Greek	Virtually all manuscripts						
+Col1:25	25	Col1:25.04		διάκονος	diakonos	A MINISTER	G1249	4	N-NSM		Greek	Virtually all manuscripts						
+Col1:25	25	Col1:25.05		κατὰ	kata	ACCORDING TO	G2596	5	PREP		Greek	Virtually all manuscripts						
+Col1:25	25	Col1:25.06		τὴν	tēn	THE	G3588	6	T-ASF		Greek	Virtually all manuscripts						
+Col1:25	25	Col1:25.07		οἰκονομίαν	oikonomian	ADMINISTRATION	G3622	7	N-ASF		Greek	Virtually all manuscripts						
+Col1:25	25	Col1:25.08		τοῦ	tou	<THE>	G3588	8	T-GSM		Greek	Virtually all manuscripts						
+Col1:25	25	Col1:25.09		θεοῦ	theou	OF GOD	G2316	9	N-GSM-T		Greek	Virtually all manuscripts						
+Col1:25	25	Col1:25.10		τὴν	tēn	WHICH	G3588	10	T-ASF		Greek	Virtually all manuscripts						
+Col1:25	25	Col1:25.11		δοθεῖσάν	dotheisan	HAVING BEEN GIVEN	G1325	11	V-APP-ASF		Greek	Virtually all manuscripts						
+Col1:25	25	Col1:25.12		μοι	moi	ME	G3165	12	P-1DS		Greek	Virtually all manuscripts						
+Col1:25	25	Col1:25.13		εἰς	eis	TOWARD	G1519	13	PREP		Greek	Virtually all manuscripts						
+Col1:25	25	Col1:25.14		ὑμᾶς	humas	YOU	G4771	14	P-2AP		Greek	Virtually all manuscripts						
+Col1:25	25	Col1:25.15		πληρῶσαι	plērōsai	TO COMPLETE	G4137	15	V-AAN		Greek	Virtually all manuscripts						
+Col1:25	25	Col1:25.16		τὸν	ton	THE	G3588	16	T-ASM		Greek	Virtually all manuscripts						
+Col1:25	25	Col1:25.17		λόγον	logon	WORD	G3056	17	N-ASM		Greek	Virtually all manuscripts						
+Col1:25	25	Col1:25.18		τοῦ	tou	<THE>	G3588	18	T-GSM		Greek	Virtually all manuscripts						
+Col1:25	25	Col1:25.19		θεοῦ,	theou	OF GOD,	G2316	19	N-GSM-T		Greek	Virtually all manuscripts						
+Col1:26	26	Col1:26.01		τὸ	to	THE	G3588	1	T-ASN		Greek	Virtually all manuscripts						
+Col1:26	26	Col1:26.02		μυστήριον	mustērion	MYSTERY	G3466	2	N-ASN		Greek	Virtually all manuscripts						
+Col1:26	26	Col1:26.03		τὸ	to	WHICH	G3588	3	T-ASN		Greek	Virtually all manuscripts						
+Col1:26	26	Col1:26.04		ἀποκεκρυμμένον	apokekrummenon	HIDDEN	G0613	4	V-RPP-ASN		Greek	Virtually all manuscripts						
+Col1:26	26	Col1:26.05		ἀπὸ	apo	FROM	G0575	5	PREP		Greek	Virtually all manuscripts						
+Col1:26	26	Col1:26.06		τῶν	tōn	THE	G3588	6	T-GPM		Greek	Virtually all manuscripts						
+Col1:26	26	Col1:26.07		αἰώνων	aiōnōn	AGES	G0165G	7	N-GPM		Greek	Virtually all manuscripts						
+Col1:26	26	Col1:26.08		καὶ	kai	AND	G2532	8	CONJ		Greek	Virtually all manuscripts						
+Col1:26	26	Col1:26.09		ἀπὸ	apo	FROM	G0575	9	PREP		Greek	Virtually all manuscripts						
+Col1:26	26	Col1:26.10		τῶν	tōn	THE	G3588	10	T-GPF		Greek	Virtually all manuscripts						
+Col1:26	26	Col1:26.11		γενεῶν,	geneōn	GENERATIONS,	G1074	11	N-GPF		Greek	Virtually all manuscripts						
+Col1:26	26	Col1:26.12		νῦν	nun	NOW	G3568	12	ADV		Greek	Early manuscripts, not common or outlier						
+Col1:26	26	Col1:26.13		δὲ	de	HOWEVER	G1161	13	CONJ		Greek	Virtually all manuscripts						
+Col1:26	26	Col1:26.14		ἐφανερώθη	ephanerōthē	HAVING BEEN MANIFESTED	G5319	14	V-API-3S		Greek	Virtually all manuscripts						
+Col1:26	26	Col1:26.15		τοῖς	tois	TO THE	G3588	15	T-DPM		Greek	Virtually all manuscripts						
+Col1:26	26	Col1:26.16		ἁγίοις	hagiois	SAINTS	G0040H	16	A-DPM		Greek	Virtually all manuscripts						
+Col1:26	26	Col1:26.17		αὐτοῦ·	autou	OF HIM;	G0846	17	P-GSM		Greek	Virtually all manuscripts						
+Col1:27	27	Col1:27.01		οἷς	hois	TO WHOM	G3739	1	R-DPM		Greek	Virtually all manuscripts						
+Col1:27	27	Col1:27.02		ἠθέλησεν	ēthelēsen	HAS WILLED	G2309	2	V-AAI-3S		Greek	Virtually all manuscripts						
+Col1:27	27	Col1:27.03		ὁ	ho	<THE>	G3588	3	T-NSM		Greek	Virtually all manuscripts						
+Col1:27	27	Col1:27.04		θεὸς	theos	GOD	G2316	4	N-NSM-T		Greek	Virtually all manuscripts						
+Col1:27	27	Col1:27.05		γνωρίσαι,	gnōrisai	TO MAKE KNOWN	G1107	5	V-AAN		Greek	Virtually all manuscripts						
+Col1:27	27	Col1:27.06		τί	ti	WHAT	G5101	6	I-NSN		Greek	Early manuscripts, not common or outlier						
+Col1:27	27	Col1:27.07		τὸ	to	THE	G3588	7	T-NSN		Greek	Early manuscripts, not common or outlier						
+Col1:27	27	Col1:27.08		πλοῦτος	ploutos	RICHES	G4149	8	N-NSN		Greek	Virtually all manuscripts						
+Col1:27	27	Col1:27.09		τῆς	tēs	OF THE	G3588	9	T-GSF		Greek	Virtually all manuscripts						
+Col1:27	27	Col1:27.10		δόξης	doxēs	GLORY	G1391	10	N-GSF		Greek	Virtually all manuscripts						
+Col1:27	27	Col1:27.11		τοῦ	tou	OF THE	G3588	11	T-GSN		Greek	Virtually all manuscripts						
+Col1:27	27	Col1:27.12		μυστηρίου	mustēriou	MYSTERY	G3466	12	N-GSN		Greek	Virtually all manuscripts						
+Col1:27	27	Col1:27.13		τούτου	toutou	THIS	G3778	13	D-GSN		Greek	Virtually all manuscripts						
+Col1:27	27	Col1:27.14		ἐν	en	AMONG	G1722	14	PREP		Greek	Virtually all manuscripts						
+Col1:27	27	Col1:27.15		τοῖς	tois	THE	G3588	15	T-DPN		Greek	Virtually all manuscripts						
+Col1:27	27	Col1:27.16		ἔθνεσιν,	ethnesin	GENTILES,	G1484	16	N-DPN		Greek	Virtually all manuscripts						
+Col1:27	27	Col1:27.17		ὅ	ho	WHICH	G3739	17	R-NSN		Greek	Early manuscripts, not common or outlier						
+Col1:27	27	Col1:27.18		ἐστιν	estin	IS	G1510	18	V-PAI-3S		Greek	Virtually all manuscripts						
+Col1:27	27	Col1:27.19		Χριστὸς	Christos	CHRIST	G5547	19	N-NSM-T		Greek	Virtually all manuscripts						
+Col1:27	27	Col1:27.20		ἐν	en	IN	G1722	20	PREP		Greek	Virtually all manuscripts						
+Col1:27	27	Col1:27.21		ὑμῖν,	humin	YOU,	G4771	21	P-2DP		Greek	Virtually all manuscripts						
+Col1:27	27	Col1:27.22		ἡ	hē	THE	G3588	22	T-NSF		Greek	Virtually all manuscripts						
+Col1:27	27	Col1:27.23		ἐλπὶς	elpis	HOPE	G1680	23	N-NSF		Greek	Virtually all manuscripts						
+Col1:27	27	Col1:27.24		τῆς	tēs	<THE>	G3588	24	T-GSF		Greek	Virtually all manuscripts						
+Col1:27	27	Col1:27.25		δόξης·	doxēs	OF GLORY;	G1391	25	N-GSF		Greek	Virtually all manuscripts						
+Col1:28	28	Col1:28.01		ὃν	hon	WHOM	G3739	1	R-ASM		Greek	Virtually all manuscripts						
+Col1:28	28	Col1:28.02		ἡμεῖς	hēmeis	WE OURSELVES	G3165	2	P-1NP		Greek	Virtually all manuscripts						
+Col1:28	28	Col1:28.03		καταγγέλλομεν	katangellomen	PREACH	G2605	3	V-PAI-1P		Greek	Virtually all manuscripts						
+Col1:28	28	Col1:28.04		νουθετοῦντες	nouthetountes	ADMONISHING	G3560	4	V-PAP-NPM		Greek	Virtually all manuscripts						
+Col1:28	28	Col1:28.05		πάντα	panta	EVERY	G3956	5	A-ASM		Greek	Virtually all manuscripts						
+Col1:28	28	Col1:28.06		ἄνθρωπον	anthrōpon	MAN	G0444	6	N-ASM		Greek	Virtually all manuscripts						
+Col1:28	28	Col1:28.07		καὶ	kai	AND	G2532	7	CONJ		Greek	Virtually all manuscripts						
+Col1:28	28	Col1:28.08		διδάσκοντες	didaskontes	TEACHING	G1321	8	V-PAP-NPM		Greek	Virtually all manuscripts						
+Col1:28	28	Col1:28.09		πάντα	panta	EVERY	G3956	9	A-ASM		Greek	Virtually all manuscripts						
+Col1:28	28	Col1:28.10		ἄνθρωπον	anthrōpon	MAN	G0444	10	N-ASM		Greek	Virtually all manuscripts						
+Col1:28	28	Col1:28.11		ἐν	en	IN	G1722	11	PREP		Greek	Virtually all manuscripts						
+Col1:28	28	Col1:28.12		πάσῃ	pasē	ALL	G3956	12	A-DSF		Greek	Virtually all manuscripts						
+Col1:28	28	Col1:28.13		σοφίᾳ,	sophia	WISDOM,	G4678	13	N-DSF		Greek	Virtually all manuscripts						
+Col1:28	28	Col1:28.14		ἵνα	ina	SO THAT	G2443	14	CONJ		Greek	Virtually all manuscripts						
+Col1:28	28	Col1:28.15		παραστήσωμεν	parastēsōmen	WE MAY PRESENT	G3936	15	V-AAS-1P		Greek	Virtually all manuscripts						
+Col1:28	28	Col1:28.16		πάντα	panta	EVERY	G3956	16	A-ASM		Greek	Virtually all manuscripts						
+Col1:28	28	Col1:28.17		ἄνθρωπον	anthrōpon	MAN	G0444	17	N-ASM		Greek	Virtually all manuscripts						
+Col1:28	28	Col1:28.18		τέλειον	teleion	PERFECT	G5046	18	A-ASM		Greek	Virtually all manuscripts						
+Col1:28	28	Col1:28.19		ἐν	en	IN	G1722	19	PREP		Greek	Virtually all manuscripts						
+Col1:28	28	Col1:28.20		Χριστῷ	Christō	CHRIST	G5547	20	N-DSM-T		Greek	Virtually all manuscripts						
+Col1:28	28	Col1:28.21		Ἰησοῦ,	Iēsou	JESUS	G2424G	21	N-DSM-P		Greek	Common manuscripts, not early or outlier						
+Col1:29	29	Col1:29.01		εἰς	eis	UNTO	G1519	1	PREP			Virtually all manuscripts						
+Col1:29	29	Col1:29.02		ὃ	ho	THIS	G3739	2	R-ASN			Virtually all manuscripts						
+Col1:29	29	Col1:29.03		καὶ	kai	ALSO	G2532	3	CONJ			Virtually all manuscripts						
+Col1:29	29	Col1:29.04		κοπιῶ	kopiō	I TOIL	G2872	4	V-PAI-1S			Virtually all manuscripts						
+Col1:29	29	Col1:29.05		ἀγωνιζόμενος	agōnizomenos	STRIVING	G0075	5	V-PNP-NSM			Virtually all manuscripts						
+Col1:29	29	Col1:29.06		κατὰ	kata	ACCORDING TO	G2596	6	PREP			Virtually all manuscripts						
+Col1:29	29	Col1:29.07		τὴν	tēn	THE	G3588	7	T-ASF			Virtually all manuscripts						
+Col1:29	29	Col1:29.08		ἐνέργειαν	energeian	ENERGY	G1753	8	N-ASF			Virtually all manuscripts						
+Col1:29	29	Col1:29.09		αὐτοῦ	autou	OF HIM	G0846	9	P-GSM			Virtually all manuscripts						
+Col1:29	29	Col1:29.10		τὴν	tēn	WHO	G3588	10	T-ASF			Virtually all manuscripts						
+Col1:29	29	Col1:29.11		ἐνεργουμένην	energoumenēn	IS WORKING	G1754	11	V-PMP-ASF			Virtually all manuscripts						
+Col1:29	29	Col1:29.12		ἐν	en	IN	G1722	12	PREP			Virtually all manuscripts						
+Col1:29	29	Col1:29.13		ἐμοὶ	emoi	ME MYSELF	G1473	13	P-1DS			Virtually all manuscripts						
+Col1:29	29	Col1:29.14		ἐν	en	IN	G1722	14	PREP			Virtually all manuscripts						
+Col1:29	29	Col1:29.15		δυνάμει.¶	dunamei	POWER.	G1411	15	N-DSF			Virtually all manuscripts						

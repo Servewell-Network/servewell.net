@@ -217,7 +217,7 @@ async function main() {
   try {
     console.log('Starting pre-deploy checks...');
 
-    const rerunPhasing = isYes || await askYesNo('Rerun phasing (p1a-2, p1b-2, p2-3, word pages)? (y/n): ');
+    const rerunPhasing = isYes || await askYesNo('Rerun phasing (Bible source in bible/, p2-3, word pages)? (y/n): ');
     if (rerunPhasing) {
       await run('npm', ['run', 'phasing'], 'Run full phasing pipeline');
     } else {

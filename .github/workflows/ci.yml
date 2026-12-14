@@ -35,6 +35,7 @@ jobs:
               - 'wrangler.jsonc'
             phasing:
               - 'src/phasingScripts/**'
+              - 'bible/**'
               - 'src/json-Phase2/**'
               - 'test/phasing.spec.ts'
               - 'scripts/generate-bible-spot-check-fixture.mjs'

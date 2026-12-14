@@ -1,0 +1,699 @@
+verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	punctuation	language	source	root_gloss	root_translit	root_script	substitution	sense	meaning_variants
+Mat18:1	1	Mat18:1.01		Ἐν	En	IN	G1722	1	PREP		Greek	Virtually all manuscripts						
+Mat18:1	1	Mat18:1.02		ἐκείνῃ	ekeinē	THAT [VERY]	G1565	2	D-DSF		Greek	Virtually all manuscripts						
+Mat18:1	1	Mat18:1.03		τῇ	tē	<THE>	G3588	3	T-DSF		Greek	Virtually all manuscripts						
+Mat18:1	1	Mat18:1.04		ὥρᾳ	hōra	HOUR	G5610	4	N-DSF		Greek	Virtually all manuscripts						
+Mat18:1	1	Mat18:1.05		προσῆλθον	prosēlthon	CAME	G4334	5	V-2AAI-3P		Greek	Virtually all manuscripts						
+Mat18:1	1	Mat18:1.06		οἱ	hoi	THE	G3588	6	T-NPM		Greek	Virtually all manuscripts						
+Mat18:1	1	Mat18:1.07		μαθηταὶ	mathētai	DISCIPLES	G3101	7	N-NPM		Greek	Virtually all manuscripts						
+Mat18:1	1	Mat18:1.08		τῷ	tō	<THE>	G3588	8	T-DSM		Greek	Virtually all manuscripts						
+Mat18:1	1	Mat18:1.09		Ἰησοῦ	Iēsou	TO JESUS	G2424G	9	N-DSM-P		Greek	Virtually all manuscripts						
+Mat18:1	1	Mat18:1.10		λέγοντες·	legontes	SAYING;	G3004G	10	V-PAP-NPM		Greek	Virtually all manuscripts						
+Mat18:1	1	Mat18:1.11		τίς	tis	WHO	G5101	11	I-NSM		Greek	Virtually all manuscripts						
+Mat18:1	1	Mat18:1.12		ἄρα	ara	THEN	G0686	12	CONJ		Greek	Virtually all manuscripts						
+Mat18:1	1	Mat18:1.13		μείζων	meizōn	[THE] GREATEST	G3173	13	A-NSM-C		Greek	Virtually all manuscripts						
+Mat18:1	1	Mat18:1.14		ἐστὶν	estin	IS	G1510	14	V-PAI-3S		Greek	Virtually all manuscripts						
+Mat18:1	1	Mat18:1.15		ἐν	en	IN	G1722	15	PREP		Greek	Virtually all manuscripts						
+Mat18:1	1	Mat18:1.16		τῇ	tē	THE	G3588	16	T-DSF		Greek	Virtually all manuscripts						
+Mat18:1	1	Mat18:1.17		βασιλείᾳ	basileia	KINGDOM	G0932	17	N-DSF		Greek	Virtually all manuscripts						
+Mat18:1	1	Mat18:1.18		τῶν	tōn	OF THE	G3588	18	T-GPM		Greek	Virtually all manuscripts						
+Mat18:1	1	Mat18:1.19		οὐρανῶν;	ouranōn	HEAVENS?	G3772	19	N-GPM		Greek	Virtually all manuscripts						
+Mat18:2	2	Mat18:2.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mat18:2	2	Mat18:2.02		προσκαλεσάμενος	proskalesamenos	HAVING CALLED TO [HIM]	G4341	2	V-ADP-NSM		Greek	Virtually all manuscripts						
+Mat18:2	2	Mat18:2.03		ὁ	ho	<THE>	G3588	3	T-NSM		Greek	Common manuscripts, not early or outlier						
+Mat18:2	2	Mat18:2.04		Ἰησοῦς	Iēsous	JESUS	G2424G	4	N-NSM-P		Greek	Common manuscripts, not early or outlier						
+Mat18:2	2	Mat18:2.05		παιδίον	paidion	A CHILD	G3813	5	N-ASN		Greek	Virtually all manuscripts						
+Mat18:2	2	Mat18:2.06		ἔστησεν	estēsen	HE SET	G2476	6	V-2AAI-3S		Greek	Virtually all manuscripts						
+Mat18:2	2	Mat18:2.07		αὐτὸ	auto	IT	G0846	7	P-ASN		Greek	Virtually all manuscripts						
+Mat18:2	2	Mat18:2.08		ἐν	en	IN	G1722	8	PREP		Greek	Virtually all manuscripts						
+Mat18:2	2	Mat18:2.09		μέσῳ	mesō	MIDST	G3319	9	A-DSN		Greek	Virtually all manuscripts						
+Mat18:2	2	Mat18:2.10		αὐτῶν	autōn	OF THEM	G0846	10	P-GPM		Greek	Virtually all manuscripts						
+Mat18:3	3	Mat18:3.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mat18:3	3	Mat18:3.02		εἶπεν·	eipen	SAID;	G2036	2	V-2AAI-3S		Greek	Virtually all manuscripts						
+Mat18:3	3	Mat18:3.03		ἀμὴν	amēn	AMEN	G0281	3	INJ-HEB		Greek	Virtually all manuscripts						
+Mat18:3	3	Mat18:3.04		λέγω	legō	I SAY	G3004G	4	V-PAI-1S		Greek	Virtually all manuscripts						
+Mat18:3	3	Mat18:3.05		ὑμῖν·	humin	TO YOU;	G4771	5	P-2DP		Greek	Virtually all manuscripts						
+Mat18:3	3	Mat18:3.06		ἐὰν	ean	ONLY	G1437	6	COND		Greek	Virtually all manuscripts						
+Mat18:3	3	Mat18:3.07		μὴ	mē	UNLESS	G3361	7	PRT-N		Greek	Virtually all manuscripts						
+Mat18:3	3	Mat18:3.08		στραφῆτε	straphēte	YOU MAY TURN	G4762	8	V-2APS-2P		Greek	Virtually all manuscripts						
+Mat18:3	3	Mat18:3.09		καὶ	kai	AND	G2532	9	CONJ		Greek	Virtually all manuscripts						
+Mat18:3	3	Mat18:3.10		γένησθε	genēsthe	MAY BECOME	G1096	10	V-2ADS-2P		Greek	Virtually all manuscripts						
+Mat18:3	3	Mat18:3.11		ὡς	hōs	AS	G5613	11	PRT		Greek	Virtually all manuscripts						
+Mat18:3	3	Mat18:3.12		τὰ	ta	THE	G3588	12	T-NPN		Greek	Virtually all manuscripts						
+Mat18:3	3	Mat18:3.13		παιδία,	paidia	LITTLE CHILDREN,	G3813	13	N-NPN		Greek	Virtually all manuscripts						
+Mat18:3	3	Mat18:3.14		οὐ	ou	CERTAINLY	G3756	14	PRT-N		Greek	Virtually all manuscripts						
+Mat18:3	3	Mat18:3.15		μὴ	mē	NOT	G3361	15	PRT-N		Greek	Virtually all manuscripts						
+Mat18:3	3	Mat18:3.16		εἰσέλθητε	eiselthēte	SHALL YOU ENTER	G1525	16	V-2AAS-2P		Greek	Virtually all manuscripts						
+Mat18:3	3	Mat18:3.17		εἰς	eis	INTO	G1519	17	PREP		Greek	Virtually all manuscripts						
+Mat18:3	3	Mat18:3.18		τὴν	tēn	THE	G3588	18	T-ASF		Greek	Virtually all manuscripts						
+Mat18:3	3	Mat18:3.19		βασιλείαν	basileian	KINGDOM	G0932	19	N-ASF		Greek	Virtually all manuscripts						
+Mat18:3	3	Mat18:3.20		τῶν	tōn	OF THE	G3588	20	T-GPM		Greek	Virtually all manuscripts						
+Mat18:3	3	Mat18:3.21		οὐρανῶν.	ouranōn	HEAVENS.	G3772	21	N-GPM		Greek	Virtually all manuscripts						
+Mat18:4	4	Mat18:4.01		ὅστις	hostis	WHOEVER	G3748	1	R-NSM		Greek	Virtually all manuscripts						
+Mat18:4	4	Mat18:4.02		οὖν	oun	THEREFORE	G3767	2	CONJ		Greek	Virtually all manuscripts						
+Mat18:4	4	Mat18:4.03		ταπεινώσει	tapeinōsei	WILL HUMBLE	G5013	3	V-FAI-3S		Greek	Early manuscripts, not common or outlier						
+Mat18:4	4	Mat18:4.04		ἑαυτὸν	he'auton	HIMSELF	G1438	4	F-3ASM		Greek	Virtually all manuscripts						
+Mat18:4	4	Mat18:4.05		ὡς	hōs	AS	G5613	5	PRT		Greek	Virtually all manuscripts						
+Mat18:4	4	Mat18:4.06		τὸ	to	<THE>	G3588	6	T-NSN		Greek	Virtually all manuscripts						
+Mat18:4	4	Mat18:4.07		παιδίον	paidion	LITTLE CHILD	G3813	7	N-NSN		Greek	Virtually all manuscripts						
+Mat18:4	4	Mat18:4.08		τοῦτο,	touto	THIS,	G3778	8	D-NSN		Greek	Virtually all manuscripts						
+Mat18:4	4	Mat18:4.09		οὗτός	houtos	HE	G3778	9	D-NSM		Greek	Virtually all manuscripts						
+Mat18:4	4	Mat18:4.10		ἐστιν	estin	IS	G1510	10	V-PAI-3S		Greek	Virtually all manuscripts						
+Mat18:4	4	Mat18:4.11		ὁ	ho	THE	G3588	11	T-NSM		Greek	Virtually all manuscripts						
+Mat18:4	4	Mat18:4.12		μείζων	meizōn	GREATER	G3173	12	A-NSM-C		Greek	Virtually all manuscripts						
+Mat18:4	4	Mat18:4.13		ἐν	en	IN	G1722	13	PREP		Greek	Virtually all manuscripts						
+Mat18:4	4	Mat18:4.14		τῇ	tē	THE	G3588	14	T-DSF		Greek	Virtually all manuscripts						
+Mat18:4	4	Mat18:4.15		βασιλείᾳ	basileia	KINGDOM	G0932	15	N-DSF		Greek	Virtually all manuscripts						
+Mat18:4	4	Mat18:4.16		τῶν	tōn	OF THE	G3588	16	T-GPM		Greek	Virtually all manuscripts						
+Mat18:4	4	Mat18:4.17		οὐρανῶν.	ouranōn	HEAVENS.	G3772	17	N-GPM		Greek	Virtually all manuscripts						
+Mat18:5	5	Mat18:5.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mat18:5	5	Mat18:5.02		ὃς	hos	WHO[EVER]	G3739	2	R-NSM		Greek	Virtually all manuscripts						
+Mat18:5	5	Mat18:5.03		ἐὰν	ean	IF	G1437	3	COND		Greek	Early and common manuscripts, not outlier						
+Mat18:5	5	Mat18:5.04		δέξηται	dexētai	SHALL RECEIVE	G1209	4	V-ADS-3S		Greek	Virtually all manuscripts						
+Mat18:5	5	Mat18:5.05		ἓν	hen	ONE	G1520	5	A-ASN		Greek	Virtually all manuscripts						
+Mat18:5	5	Mat18:5.06		παιδίον	paidion	LITTLE CHILD	G3813	6	N-ASN		Greek	Virtually all manuscripts						
+Mat18:5	5	Mat18:5.07		τοιοῦτο	toiouto	SUCH	G5108	7	D-ASN		Greek	Early manuscripts, not common or outlier						
+Mat18:5	5	Mat18:5.08		ἐπὶ	epi	IN	G1909	8	PREP		Greek	Virtually all manuscripts						
+Mat18:5	5	Mat18:5.09		τῷ	tō	THE	G3588	9	T-DSN		Greek	Virtually all manuscripts						
+Mat18:5	5	Mat18:5.10		ὀνόματί	onomati	NAME	G3686	10	N-DSN		Greek	Virtually all manuscripts						
+Mat18:5	5	Mat18:5.11		μου,	mou	OF ME,	G3165	11	P-1GS		Greek	Virtually all manuscripts						
+Mat18:5	5	Mat18:5.12		ἐμὲ	eme	ME MYSELF	G1473	12	P-1AS		Greek	Virtually all manuscripts						
+Mat18:5	5	Mat18:5.13		δέχεται.	dechetai	RECEIVES.	G1209	13	V-PNI-3S		Greek	Virtually all manuscripts						
+Mat18:6	6	Mat18:6.01		ὃς	hos	WHO[EVER]	G3739	1	R-NSM		Greek	Virtually all manuscripts						
+Mat18:6	6	Mat18:6.02		δ᾽	d᾽	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat18:6	6	Mat18:6.03		ἂν	an	MAYBE	G0302	3	PRT		Greek	Virtually all manuscripts						
+Mat18:6	6	Mat18:6.04		σκανδαλίσῃ	skandalisē	MAY CAUSE TO STUMBLE	G4624	4	V-AAS-3S		Greek	Virtually all manuscripts						
+Mat18:6	6	Mat18:6.05		ἕνα	hena	ONE	G1520	5	A-ASM		Greek	Virtually all manuscripts						
+Mat18:6	6	Mat18:6.06		τῶν	tōn	OF THE	G3588	6	T-GPM		Greek	Virtually all manuscripts						
+Mat18:6	6	Mat18:6.07		μικρῶν	mikrōn	LITTLE ONES	G3398	7	A-GPM		Greek	Virtually all manuscripts						
+Mat18:6	6	Mat18:6.08		τούτων	toutōn	OF THESE	G3778	8	D-GPM		Greek	Virtually all manuscripts						
+Mat18:6	6	Mat18:6.09		τῶν	tōn	WHO	G3588	9	T-GPM		Greek	Virtually all manuscripts						
+Mat18:6	6	Mat18:6.10		πιστευόντων	pisteuontōn	ARE BELIEVING	G4100	10	V-PAP-GPM		Greek	Virtually all manuscripts						
+Mat18:6	6	Mat18:6.11		εἰς	eis	IN	G1519	11	PREP		Greek	Virtually all manuscripts						
+Mat18:6	6	Mat18:6.12		ἐμέ,	eme	ME MYSELF,	G1473	12	P-1AS		Greek	Virtually all manuscripts						
+Mat18:6	6	Mat18:6.13		συμφέρει	sumpherei	IT IS BETTER	G4851	13	V-PAI-3S		Greek	Virtually all manuscripts						
+Mat18:6	6	Mat18:6.14		αὐτῷ	autō	FOR HIM	G0846	14	P-DSM		Greek	Virtually all manuscripts						
+Mat18:6	6	Mat18:6.15		ἵνα	ina	THAT	G2443	15	CONJ		Greek	Virtually all manuscripts						
+Mat18:6	6	Mat18:6.16		κρεμασθῇ	kremasthē	MAY BE HUNG	G2910	16	V-APS-3S		Greek	Virtually all manuscripts						
+Mat18:6	6	Mat18:6.17		μύλος	mulos	A MILLSTONE	G3458	17	N-NSM		Greek	Virtually all manuscripts						
+Mat18:6	6	Mat18:6.18		ὀνικὸς	onikos	HEAVY	G3684	18	A-NSM		Greek	Virtually all manuscripts						
+Mat18:6	6	Mat18:6.19		περὶ	peri	AROUND	G4012	19	PREP		Greek	Early manuscripts, not common or outlier						
+Mat18:6	6	Mat18:6.20		τὸν	ton	THE	G3588	20	T-ASM		Greek	Virtually all manuscripts						
+Mat18:6	6	Mat18:6.21		τράχηλον	trachēlon	NECK	G5137	21	N-ASM		Greek	Virtually all manuscripts						
+Mat18:6	6	Mat18:6.22		αὐτοῦ,	autou	OF HIM,	G0846	22	P-GSM		Greek	Virtually all manuscripts						
+Mat18:6	6	Mat18:6.23		καὶ	kai	AND	G2532	23	CONJ		Greek	Virtually all manuscripts						
+Mat18:6	6	Mat18:6.24		καταποντισθῇ	katapontisthē	HE MAY BE SUNK	G2670	24	V-APS-3S		Greek	Virtually all manuscripts						
+Mat18:6	6	Mat18:6.25		ἐν	en	IN	G1722	25	PREP		Greek	Virtually all manuscripts						
+Mat18:6	6	Mat18:6.26		τῷ	tō	THE	G3588	26	T-DSN		Greek	Virtually all manuscripts						
+Mat18:6	6	Mat18:6.27		πελάγει	pelagei	DEPTH	G3989	27	N-DSN		Greek	Virtually all manuscripts						
+Mat18:6	6	Mat18:6.28		τῆς	tēs	OF THE	G3588	28	T-GSF		Greek	Virtually all manuscripts						
+Mat18:6	6	Mat18:6.29		θαλάσσης.¶	thalassēs	SEA.	G2281	29	N-GSF		Greek	Virtually all manuscripts						
+Mat18:7	7	Mat18:7.01		Οὐαὶ	Ouai	WOE	G3759	1	INJ		Greek	Virtually all manuscripts						
+Mat18:7	7	Mat18:7.02		τῷ	tō	TO THE	G3588	2	T-DSM		Greek	Virtually all manuscripts						
+Mat18:7	7	Mat18:7.03		κόσμῳ	kosmō	WORLD	G2889	3	N-DSM		Greek	Virtually all manuscripts						
+Mat18:7	7	Mat18:7.04		ἀπὸ	apo	BECAUSE OF	G0575	4	PREP		Greek	Virtually all manuscripts						
+Mat18:7	7	Mat18:7.05		τῶν	tōn	THE	G3588	5	T-GPN		Greek	Virtually all manuscripts						
+Mat18:7	7	Mat18:7.06		σκανδάλων·	skandalōn	CAUSES OF SIN;	G4625	6	N-GPN		Greek	Virtually all manuscripts						
+Mat18:7	7	Mat18:7.07		ἀνάγκη	anagkē	NECESSARY [ARE]	G0318	7	N-NSF		Greek	Virtually all manuscripts						
+Mat18:7	7	Mat18:7.08		γὰρ	gar	FOR	G1063	8	CONJ		Greek	Virtually all manuscripts						
+Mat18:7	7	Mat18:7.09		ἐστιν	estin	IS	G1510	9	V-PAI-3S		Greek	Common and outlier manuscripts, not early						
+Mat18:7	7	Mat18:7.10		ἐλθεῖν	elthein	TO COME	G2064	10	V-2AAN		Greek	Virtually all manuscripts						
+Mat18:7	7	Mat18:7.11		τὰ	ta	THE	G3588	11	T-APN		Greek	Virtually all manuscripts						
+Mat18:7	7	Mat18:7.12		σκάνδαλα,	skandala	STUMBLING BLOCKS,	G4625	12	N-APN		Greek	Virtually all manuscripts						
+Mat18:7	7	Mat18:7.13		πλὴν	plēn	BUT	G4133	13	CONJ		Greek	Virtually all manuscripts						
+Mat18:7	7	Mat18:7.14		οὐαὶ	ouai	WOE	G3759	14	INJ		Greek	Virtually all manuscripts						
+Mat18:7	7	Mat18:7.15		τῷ	tō	TO THE	G3588	15	T-DSM		Greek	Virtually all manuscripts						
+Mat18:7	7	Mat18:7.16		ἀνθρώπῳ	anthrōpō	MAN	G0444	16	N-DSM		Greek	Virtually all manuscripts						
+Mat18:7	7	Mat18:7.17		ἐκείνῳ	ekeinō	THAT [ONE]	G1565	17	D-DSM		Greek	Common manuscripts, not early or outlier						
+Mat18:7	7	Mat18:7.18		δι᾽	di᾽	THROUGH	G1223	18	PREP		Greek	Virtually all manuscripts						
+Mat18:7	7	Mat18:7.19		οὗ	hou	WHOM	G3739	19	R-GSM		Greek	Virtually all manuscripts						
+Mat18:7	7	Mat18:7.20		τὸ	to	THE	G3588	20	T-NSN		Greek	Virtually all manuscripts						
+Mat18:7	7	Mat18:7.21		σκάνδαλον	skandalon	OFFENSE	G4625	21	N-NSN		Greek	Virtually all manuscripts						
+Mat18:7	7	Mat18:7.22		ἔρχεται.	erchetai	COMES!	G2064	22	V-PNI-3S		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.01		εἰ	ei	IF	G1487G	1	COND		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.03		ἡ	hē	THE	G3588	3	T-NSF		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.04		χείρ	cheir	HAND	G5495	4	N-NSF		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.05		σου	sou	OF YOU	G4771	5	P-2GS		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.06		ἢ	ē	OR	G2228	6	CONJ		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.07		ὁ	ho	THE	G3588	7	T-NSM		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.08		πούς	pous	FOOT	G4228	8	N-NSM		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.09		σου	sou	OF YOU	G4771	9	P-2GS		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.10		σκανδαλίζει	skandalizei	CAUSES TO SIN	G4624	10	V-PAI-3S		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.11		σε,	se	YOU,	G4771	11	P-2AS		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.12		ἔκκοψον	ekkopson	DO CUT OFF	G1581	12	V-AAM-2S		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.13		αὐτὸν	auton	IT	G0846	13	P-ASM		Greek	Early manuscripts, not common or outlier						
+Mat18:8	8	Mat18:8.14		καὶ	kai	AND	G2532	14	CONJ		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.15		βάλε	bale	DO CAST [IT]	G0906G	15	V-2AAM-2S		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.16		ἀπὸ	apo	FROM	G0575	16	PREP		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.17		σοῦ·	sou	YOU;	G4771	17	P-2GS		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.18		καλόν	kalon	BETTER	G2570G	18	A-NSN		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.19		σοί	soi	FOR YOU	G4771	19	P-2DS		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.20		ἐστιν	estin	IT IS	G1510	20	V-PAI-3S		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.21		εἰσελθεῖν	eiselthein	TO ENTER	G1525	21	V-2AAN		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.22		εἰς	eis	INTO	G1519	22	PREP		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.23		τὴν	tēn	<THE>	G3588	23	T-ASF		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.24		ζωὴν	zōēn	LIFE	G2222	24	N-ASF		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.25		κυλλὸν	kullon	CRIPPLED	G2948	25	A-ASM		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.26		ἢ	ē	OR	G2228	26	CONJ		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.27		χωλὸν	chōlon	LAME	G5560	27	A-ASM		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.28		ἢ	ē	THAN	G2228	28	CONJ		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.29		δύο	duo	TWO	G1417	29	A-NUI		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.30		χεῖρας	cheiras	HANDS	G5495	30	N-APF		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.31		ἢ	ē	OR	G2228	31	CONJ		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.32		δύο	duo	TWO	G1417	32	A-NUI		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.33		πόδας	podas	FEET	G4228	33	N-APM		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.34		ἔχοντα	echonta	HAVING	G2192	34	V-PAP-ASM		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.35		βληθῆναι	blēthēnai	TO BE CAST	G0906G	35	V-APN		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.36		εἰς	eis	INTO	G1519	36	PREP		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.37		τὸ	to	THE	G3588	37	T-ASN		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.38		πῦρ	pur	FIRE	G4442	38	N-ASN		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.39		τὸ	to	<THE>	G3588	39	T-ASN		Greek	Virtually all manuscripts						
+Mat18:8	8	Mat18:8.40		αἰώνιον.	aiōnion	ETERNAL.	G0166	40	A-ASN		Greek	Virtually all manuscripts						
+Mat18:9	9	Mat18:9.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mat18:9	9	Mat18:9.02		εἰ	ei	IF	G1487G	2	COND		Greek	Virtually all manuscripts						
+Mat18:9	9	Mat18:9.03		ὁ	ho	THE	G3588	3	T-NSM		Greek	Virtually all manuscripts						
+Mat18:9	9	Mat18:9.04		ὀφθαλμός	ophthalmos	EYE	G3788	4	N-NSM		Greek	Virtually all manuscripts						
+Mat18:9	9	Mat18:9.05		σου	sou	OF YOU	G4771	5	P-2GS		Greek	Virtually all manuscripts						
+Mat18:9	9	Mat18:9.06		σκανδαλίζει	skandalizei	CAUSES TO SIN	G4624	6	V-PAI-3S		Greek	Virtually all manuscripts						
+Mat18:9	9	Mat18:9.07		σε,	se	YOU,	G4771	7	P-2AS		Greek	Virtually all manuscripts						
+Mat18:9	9	Mat18:9.08		ἔξελε	exele	DO GOUGE OUT	G1807	8	V-2AAM-2S		Greek	Virtually all manuscripts						
+Mat18:9	9	Mat18:9.09		αὐτὸν	auton	IT	G0846	9	P-ASM		Greek	Virtually all manuscripts						
+Mat18:9	9	Mat18:9.10		καὶ	kai	AND	G2532	10	CONJ		Greek	Virtually all manuscripts						
+Mat18:9	9	Mat18:9.11		βάλε	bale	DO CAST [IT]	G0906G	11	V-2AAM-2S		Greek	Virtually all manuscripts						
+Mat18:9	9	Mat18:9.12		ἀπὸ	apo	FROM	G0575	12	PREP		Greek	Virtually all manuscripts						
+Mat18:9	9	Mat18:9.13		σοῦ·	sou	YOU;	G4771	13	P-2GS		Greek	Virtually all manuscripts						
+Mat18:9	9	Mat18:9.14		καλόν	kalon	BETTER	G2570G	14	A-NSN		Greek	Virtually all manuscripts						
+Mat18:9	9	Mat18:9.15		σοί	soi	FOR YOU	G4771	15	P-2DS		Greek	Virtually all manuscripts						
+Mat18:9	9	Mat18:9.16		ἐστιν	estin	IT IS	G1510	16	V-PAI-3S		Greek	Virtually all manuscripts						
+Mat18:9	9	Mat18:9.17		μονόφθαλμον	monophthalmon	ONE-EYED	G3442	17	A-ASM		Greek	Virtually all manuscripts						
+Mat18:9	9	Mat18:9.18		εἰς	eis	INTO	G1519	18	PREP		Greek	Virtually all manuscripts						
+Mat18:9	9	Mat18:9.19		τὴν	tēn	<THE>	G3588	19	T-ASF		Greek	Virtually all manuscripts						
+Mat18:9	9	Mat18:9.20		ζωὴν	zōēn	LIFE	G2222	20	N-ASF		Greek	Virtually all manuscripts						
+Mat18:9	9	Mat18:9.21		εἰσελθεῖν	eiselthein	TO ENTER	G1525	21	V-2AAN		Greek	Virtually all manuscripts						
+Mat18:9	9	Mat18:9.22		ἢ	ē	THAN	G2228	22	CONJ		Greek	Virtually all manuscripts						
+Mat18:9	9	Mat18:9.23		δύο	duo	TWO	G1417	23	A-NUI		Greek	Virtually all manuscripts						
+Mat18:9	9	Mat18:9.24		ὀφθαλμοὺς	ophthalmous	EYES	G3788	24	N-APM		Greek	Virtually all manuscripts						
+Mat18:9	9	Mat18:9.25		ἔχοντα	echonta	HAVING	G2192	25	V-PAP-ASM		Greek	Virtually all manuscripts						
+Mat18:9	9	Mat18:9.26		βληθῆναι	blēthēnai	TO BE CAST	G0906G	26	V-APN		Greek	Virtually all manuscripts						
+Mat18:9	9	Mat18:9.27		εἰς	eis	INTO	G1519	27	PREP		Greek	Virtually all manuscripts						
+Mat18:9	9	Mat18:9.28		τὴν	tēn	THE	G3588	28	T-ASF		Greek	Virtually all manuscripts						
+Mat18:9	9	Mat18:9.29		γέενναν	geennan	HELL	G1067	29	N-ASF-T		Greek	Virtually all manuscripts						
+Mat18:9	9	Mat18:9.30		τοῦ	tou	OF THE	G3588	30	T-GSN		Greek	Virtually all manuscripts						
+Mat18:9	9	Mat18:9.31		πυρός.	puros	FIRE.	G4442	31	N-GSN		Greek	Virtually all manuscripts						
+Mat18:10	10	Mat18:10.01		Ὁρᾶτε	Horate	DO SEE [THAT]	G3708	1	V-PAM-2P		Greek	Virtually all manuscripts						
+Mat18:10	10	Mat18:10.02		μὴ	mē	NOT	G3361	2	PRT-N		Greek	Virtually all manuscripts						
+Mat18:10	10	Mat18:10.03		καταφρονήσητε	kataphronēsēte	MAY YOU DESPISE	G2706	3	V-AAS-2P		Greek	Virtually all manuscripts						
+Mat18:10	10	Mat18:10.04		ἑνὸς	henos	ONE	G1520	4	A-GSM		Greek	Virtually all manuscripts						
+Mat18:10	10	Mat18:10.05		τῶν	tōn	OF THE	G3588	5	T-GPM		Greek	Virtually all manuscripts						
+Mat18:10	10	Mat18:10.06		μικρῶν	mikrōn	LITTLE ONES	G3398	6	A-GPM		Greek	Virtually all manuscripts						
+Mat18:10	10	Mat18:10.07		τούτων·	toutōn	OF THESE;	G3778	7	D-GPM		Greek	Virtually all manuscripts						
+Mat18:10	10	Mat18:10.08		λέγω	legō	I SAY	G3004G	8	V-PAI-1S		Greek	Virtually all manuscripts						
+Mat18:10	10	Mat18:10.09		γὰρ	gar	FOR	G1063	9	CONJ		Greek	Virtually all manuscripts						
+Mat18:10	10	Mat18:10.10		ὑμῖν	humin	TO YOU	G4771	10	P-2DP		Greek	Virtually all manuscripts						
+Mat18:10	10	Mat18:10.11		ὅτι	hoti	THAT	G3754G	11	CONJ		Greek	Virtually all manuscripts						
+Mat18:10	10	Mat18:10.12		οἱ	hoi	THE	G3588	12	T-NPM		Greek	Virtually all manuscripts						
+Mat18:10	10	Mat18:10.13		ἄγγελοι	angeloi	ANGELS	G0032G	13	N-NPM		Greek	Virtually all manuscripts						
+Mat18:10	10	Mat18:10.14		αὐτῶν	autōn	OF THEM	G0846	14	P-GPM		Greek	Virtually all manuscripts						
+Mat18:10	10	Mat18:10.15		ἐν	en	IN	G1722	15	PREP		Greek	Virtually all manuscripts						
+Mat18:10	10	Mat18:10.16		οὐρανοῖς	ouranois	[THE] HEAVENS	G3772	16	N-DPM		Greek	Virtually all manuscripts						
+Mat18:10	10	Mat18:10.17		διὰ	dia	THROUGH	G1223	17	PREP		Greek	Virtually all manuscripts						
+Mat18:10	10	Mat18:10.18		παντὸς	pantos	ALL [TIMES]	G3956	18	A-GSM		Greek	Virtually all manuscripts						
+Mat18:10	10	Mat18:10.19		βλέπουσιν	blepousin	BEHOLD	G0991	19	V-PAI-3P		Greek	Virtually all manuscripts						
+Mat18:10	10	Mat18:10.20		τὸ	to	THE	G3588	20	T-ASN		Greek	Virtually all manuscripts						
+Mat18:10	10	Mat18:10.21		πρόσωπον	prosōpon	FACE	G4383	21	N-ASN		Greek	Virtually all manuscripts						
+Mat18:10	10	Mat18:10.22		τοῦ	tou	OF THE	G3588	22	T-GSM		Greek	Virtually all manuscripts						
+Mat18:10	10	Mat18:10.23		πατρός	patros	FATHER	G3962	23	N-GSM-T		Greek	Virtually all manuscripts						
+Mat18:10	10	Mat18:10.24		μου	mou	OF MINE	G3165	24	P-1GS		Greek	Virtually all manuscripts						
+Mat18:10	10	Mat18:10.25		τοῦ	tou	WHO [IS]	G3588	25	T-GSM		Greek	Virtually all manuscripts						
+Mat18:10	10	Mat18:10.26		ἐν	en	IN	G1722	26	PREP		Greek	Virtually all manuscripts						
+Mat18:10	10	Mat18:10.27		οὐρανοῖς.	ouranois	[THE] HEAVENS.	G3772	27	N-DPM		Greek	Virtually all manuscripts						
+Mat18:11	11	Mat18:11.01		ἦλθεν	ēlthen	CAME	G2064	1	V-2AAI-3S			Common and outlier manuscripts, not early						
+Mat18:11	11	Mat18:11.02		γὰρ	gar	FOR	G1063	2	CONJ			Common manuscripts, not early or outlier						
+Mat18:11	11	Mat18:11.03		ὁ	ho	<THE>	G3588	3	T-NSM			Common manuscripts, not early or outlier						
+Mat18:11	11	Mat18:11.04		υἱὸς	huios	SON	G5207	4	N-NSM			Common manuscripts, not early or outlier						
+Mat18:11	11	Mat18:11.05		τοῦ	tou	<THE>	G3588	5	T-GSM			Common manuscripts, not early or outlier						
+Mat18:11	11	Mat18:11.06		ἀνθρώπου	anthrōpou	OF MAN	G0444	6	N-GSM			Common manuscripts, not early or outlier						
+Mat18:11	11	Mat18:11.07		σῶσαι	sōsai	TO SAVE	G4982	7	V-AAN			Common manuscripts, not early or outlier						
+Mat18:11	11	Mat18:11.08		τὸ	to	THOSE	G3588	8	T-ASN			Common manuscripts, not early or outlier						
+Mat18:11	11	Mat18:11.09		ἀπολωλός.¶	apolōlos	ALREADY PERISHING.	G0622	9	V-2RAP-ASN			Common manuscripts, not early or outlier						
+Mat18:12	12	Mat18:12.01		Τί	Ti	WHAT	G5101	1	I-NSN		Greek	Virtually all manuscripts						
+Mat18:12	12	Mat18:12.02		ὑμῖν	humin	YOU	G4771	2	P-2DP		Greek	Virtually all manuscripts						
+Mat18:12	12	Mat18:12.03		δοκεῖ;	dokei	DO THINK?	G1380	3	V-PAI-3S		Greek	Virtually all manuscripts						
+Mat18:12	12	Mat18:12.04		ἐὰν	ean	IF	G1437	4	COND		Greek	Virtually all manuscripts						
+Mat18:12	12	Mat18:12.05		γένηταί	genētai	MAY HAPPEN	G1096	5	V-2ADS-3S		Greek	Virtually all manuscripts						
+Mat18:12	12	Mat18:12.06		τινι	tini	A CERTAIN	G5100	6	X-DSM		Greek	Virtually all manuscripts						
+Mat18:12	12	Mat18:12.07		ἀνθρώπῳ	anthrōpō	MAN [HAS]	G0444	7	N-DSM		Greek	Virtually all manuscripts						
+Mat18:12	12	Mat18:12.08		ἑκατὸν	hekaton	A HUNDRED	G1540	8	A-NUI		Greek	Virtually all manuscripts						
+Mat18:12	12	Mat18:12.09		πρόβατα	probata	SHEEP	G4263	9	N-NPN		Greek	Virtually all manuscripts						
+Mat18:12	12	Mat18:12.10		καὶ	kai	AND	G2532	10	CONJ		Greek	Virtually all manuscripts						
+Mat18:12	12	Mat18:12.11		πλανηθῇ	planēthē	SHALL HAVE GONE ASTRAY	G4105	11	V-APS-3S		Greek	Virtually all manuscripts						
+Mat18:12	12	Mat18:12.12		ἓν	hen	ONE	G1520	12	A-NSN		Greek	Virtually all manuscripts						
+Mat18:12	12	Mat18:12.13		ἐξ	ex	OF	G1537	13	PREP		Greek	Virtually all manuscripts						
+Mat18:12	12	Mat18:12.14		αὐτῶν,	autōn	THEM,	G0846	14	P-GPN		Greek	Virtually all manuscripts						
+Mat18:12	12	Mat18:12.15		οὐχὶ	ouchi	SURELY	G3780	15	PRT-N		Greek	Virtually all manuscripts						
+Mat18:12	12	Mat18:12.16		ἀφήσει	aphēsei	HE WILL LEAVE	G0863G	16	V-FAI-3S		Greek	Early manuscripts, not common or outlier						
+Mat18:12	12	Mat18:12.17		τὰ	ta	THE	G3588	17	T-APN		Greek	Virtually all manuscripts						
+Mat18:12	12	Mat18:12.18		ἐνενήκοντα	enenēkonta	NINETY	G1768	18	A-NUI		Greek	Virtually all manuscripts						
+Mat18:12	12	Mat18:12.19		ἐννέα	ennea	NINE	G1767	19	A-NUI		Greek	Virtually all manuscripts						
+Mat18:12	12	Mat18:12.20		ἐπὶ	epi	ON	G1909	20	PREP		Greek	Virtually all manuscripts						
+Mat18:12	12	Mat18:12.21		τὰ	ta	THE	G3588	21	T-APN		Greek	Virtually all manuscripts						
+Mat18:12	12	Mat18:12.22		ὄρη,	orē	MOUNTAINS,	G3735	22	N-APN		Greek	Virtually all manuscripts						
+Mat18:12	12	Mat18:12.23		καὶ	kai	AND	G2532	23	CONJ		Greek	Early and outlier manuscripts, not common						
+Mat18:12	12	Mat18:12.24		πορευθεὶς	poreutheis	HAVING GONE	G4198	24	V-AOP-NSM		Greek	Virtually all manuscripts						
+Mat18:12	12	Mat18:12.25		ζητεῖ	zētei	WILL SEEK	G2212	25	V-FAI-3S		Greek	Virtually all manuscripts						
+Mat18:12	12	Mat18:12.26		τὸ	to	THE [ONE]	G3588	26	T-ASN		Greek	Virtually all manuscripts						
+Mat18:12	12	Mat18:12.27		πλανώμενον;	planōmenon	GOING ASTRAY?	G4105	27	V-PPP-ASN		Greek	Virtually all manuscripts						
+Mat18:13	13	Mat18:13.01		καὶ	kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mat18:13	13	Mat18:13.02		ἐὰν	ean	IF	G1437	2	COND		Greek	Virtually all manuscripts						
+Mat18:13	13	Mat18:13.03		γένηται	genētai	HE MAY HAPPEN	G1096	3	V-2ADS-3S		Greek	Virtually all manuscripts						
+Mat18:13	13	Mat18:13.04		εὑρεῖν	heurein	TO FIND	G2147	4	V-2AAN		Greek	Virtually all manuscripts						
+Mat18:13	13	Mat18:13.05		αὐτό,	auto	IT,	G0846	5	P-ASN		Greek	Virtually all manuscripts						
+Mat18:13	13	Mat18:13.06		ἀμὴν	amēn	AMEN	G0281	6	INJ-HEB		Greek	Virtually all manuscripts						
+Mat18:13	13	Mat18:13.07		λέγω	legō	I SAY	G3004G	7	V-PAI-1S		Greek	Virtually all manuscripts						
+Mat18:13	13	Mat18:13.08		ὑμῖν	humin	TO YOU	G4771	8	P-2DP		Greek	Virtually all manuscripts						
+Mat18:13	13	Mat18:13.09		ὅτι	hoti	THAT	G3754G	9	CONJ		Greek	Virtually all manuscripts						
+Mat18:13	13	Mat18:13.10		χαίρει	chairei	HE REJOICES	G5463	10	V-PAI-3S		Greek	Virtually all manuscripts						
+Mat18:13	13	Mat18:13.11		ἐπ᾽	ep᾽	OVER	G1909	11	PREP		Greek	Virtually all manuscripts						
+Mat18:13	13	Mat18:13.12		αὐτῷ	autō	IT	G0846	12	P-DSN		Greek	Virtually all manuscripts						
+Mat18:13	13	Mat18:13.13		μᾶλλον	mallon	MORE	G3123G	13	ADV		Greek	Virtually all manuscripts						
+Mat18:13	13	Mat18:13.14		ἢ	ē	THAN	G2228	14	CONJ		Greek	Virtually all manuscripts						
+Mat18:13	13	Mat18:13.15		ἐπὶ	epi	OVER	G1909	15	PREP		Greek	Virtually all manuscripts						
+Mat18:13	13	Mat18:13.16		τοῖς	tois	THE	G3588	16	T-DPN		Greek	Virtually all manuscripts						
+Mat18:13	13	Mat18:13.17		ἐνενήκοντα	enenēkonta	NINETY	G1768	17	A-NUI		Greek	Virtually all manuscripts						
+Mat18:13	13	Mat18:13.18		ἐννέα	ennea	NINE	G1767	18	A-NUI		Greek	Virtually all manuscripts						
+Mat18:13	13	Mat18:13.19		τοῖς	tois	WHICH	G3588	19	T-DPN		Greek	Virtually all manuscripts						
+Mat18:13	13	Mat18:13.20		μὴ	mē	NOT	G3361	20	PRT-N		Greek	Virtually all manuscripts						
+Mat18:13	13	Mat18:13.21		πεπλανημένοις.	peplanēmenois	GONE ASTRAY.	G4105	21	V-RPP-DPN		Greek	Virtually all manuscripts						
+Mat18:14	14	Mat18:14.01		οὕτως	houtōs	THUS	G3779	1	ADV		Greek	Virtually all manuscripts						
+Mat18:14	14	Mat18:14.02		οὐκ	ouk	NOT	G3756	2	PRT-N		Greek	Virtually all manuscripts						
+Mat18:14	14	Mat18:14.03		ἔστιν	estin	IT IS	G1510	3	V-PAI-3S		Greek	Virtually all manuscripts						
+Mat18:14	14	Mat18:14.04		θέλημα	thelēma	[THE] WILL	G2307	4	N-NSN		Greek	Virtually all manuscripts						
+Mat18:14	14	Mat18:14.05		ἔμπροσθεν	emprosthen	OF	G1715	5	PREP		Greek	Virtually all manuscripts						
+Mat18:14	14	Mat18:14.06		τοῦ	tou	THE	G3588	6	T-GSM		Greek	Virtually all manuscripts						
+Mat18:14	14	Mat18:14.07		πατρὸς	patros	FATHER	G3962	7	N-GSM-T		Greek	Virtually all manuscripts						
+Mat18:14	14	Mat18:14.08		ὑμῶν	humōn	OF YOU	G4771	8	P-2GP		Greek	Early and common manuscripts, not outlier						
+Mat18:14	14	Mat18:14.09		τοῦ	tou	WHO [IS]	G3588	9	T-GSM		Greek	Virtually all manuscripts						
+Mat18:14	14	Mat18:14.10		ἐν	en	IN	G1722	10	PREP		Greek	Virtually all manuscripts						
+Mat18:14	14	Mat18:14.11		οὐρανοῖς	ouranois	[THE] HEAVENS	G3772	11	N-DPM		Greek	Virtually all manuscripts						
+Mat18:14	14	Mat18:14.12		ἵνα	ina	THAT	G2443	12	CONJ		Greek	Virtually all manuscripts						
+Mat18:14	14	Mat18:14.13		ἀπόληται	apolētai	MAY PERISH	G0622	13	V-2AMS-3S		Greek	Virtually all manuscripts						
+Mat18:14	14	Mat18:14.14		ἓν	hen	ONE	G1520	14	A-NSN		Greek	Early manuscripts, not common or outlier						
+Mat18:14	14	Mat18:14.15		τῶν	tōn	OF THE	G3588	15	T-GPN		Greek	Virtually all manuscripts						
+Mat18:14	14	Mat18:14.16		μικρῶν	mikrōn	LITTLE ONES	G3398	16	A-GPN		Greek	Virtually all manuscripts						
+Mat18:14	14	Mat18:14.17		τούτων.¶	toutōn	OF THESE.	G3778	17	D-GPN		Greek	Virtually all manuscripts						
+Mat18:15	15	Mat18:15.01		Ἐὰν	Ean	IF	G1437	1	COND		Greek	Virtually all manuscripts						
+Mat18:15	15	Mat18:15.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat18:15	15	Mat18:15.03		ἁμαρτήσῃ	hamartēsē	SHALL SIN	G0264	3	V-AAS-3S		Greek	Virtually all manuscripts						
+Mat18:15	15	Mat18:15.04		εἰς	eis	AGAINST	G1519	4	PREP		Greek	Virtually all manuscripts						
+Mat18:15	15	Mat18:15.05		σὲ	se	YOU	G4771	5	P-2AS		Greek	Virtually all manuscripts						
+Mat18:15	15	Mat18:15.06		ὁ	ho	THE	G3588	6	T-NSM		Greek	Virtually all manuscripts						
+Mat18:15	15	Mat18:15.07		ἀδελφός	adelphos	BROTHER	G0080	7	N-NSM		Greek	Virtually all manuscripts						
+Mat18:15	15	Mat18:15.08		σου,	sou	OF YOU,	G4771	8	P-2GS		Greek	Virtually all manuscripts						
+Mat18:15	15	Mat18:15.09		ὕπαγε	hupage	DO GO	G5217	9	V-PAM-2S		Greek	Virtually all manuscripts						
+Mat18:15	15	Mat18:15.10		καὶ	kai	AND	G2532	10	CONJ		Greek	Common manuscripts, not early or outlier						
+Mat18:15	15	Mat18:15.11		ἔλεγξον	elegxon	DO REPROVE	G1651	11	V-AAM-2S		Greek	Virtually all manuscripts						
+Mat18:15	15	Mat18:15.12		αὐτὸν	auton	HIM	G0846	12	P-ASM		Greek	Virtually all manuscripts						
+Mat18:15	15	Mat18:15.13		μεταξὺ	metaxu	BETWEEN	G3342	13	PREP		Greek	Virtually all manuscripts						
+Mat18:15	15	Mat18:15.14		σοῦ	sou	YOU	G4771	14	P-2GS		Greek	Virtually all manuscripts						
+Mat18:15	15	Mat18:15.15		καὶ	kai	AND	G2532	15	CONJ		Greek	Virtually all manuscripts						
+Mat18:15	15	Mat18:15.16		αὐτοῦ	autou	HIM	G0846	16	P-GSM		Greek	Virtually all manuscripts						
+Mat18:15	15	Mat18:15.17		μόνου.	monou	ALONE.	G3441	17	A-GSM		Greek	Virtually all manuscripts						
+Mat18:15	15	Mat18:15.18		ἐάν	ean	IF	G1437	18	COND		Greek	Virtually all manuscripts						
+Mat18:15	15	Mat18:15.19		σου	sou	YOU	G4771	19	P-2GS		Greek	Virtually all manuscripts						
+Mat18:15	15	Mat18:15.20		ἀκούσῃ,	akousē	HE SHALL HEAR,	G0191	20	V-AAS-3S		Greek	Virtually all manuscripts						
+Mat18:15	15	Mat18:15.21		ἐκέρδησας	ekerdēsas	YOU HAVE GAINED	G2770	21	V-AAI-2S		Greek	Virtually all manuscripts						
+Mat18:15	15	Mat18:15.22		τὸν	ton	THE	G3588	22	T-ASM		Greek	Virtually all manuscripts						
+Mat18:15	15	Mat18:15.23		ἀδελφόν	adelphon	BROTHER	G0080	23	N-ASM		Greek	Virtually all manuscripts						
+Mat18:15	15	Mat18:15.24		σου.	sou	OF YOU.	G4771	24	P-2GS		Greek	Virtually all manuscripts						
+Mat18:16	16	Mat18:16.01		ἐὰν	ean	ONLY	G1437	1	COND		Greek	Virtually all manuscripts						
+Mat18:16	16	Mat18:16.02		δὲ	de	HOWEVER	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat18:16	16	Mat18:16.03		μὴ	mē	UNLESS	G3361	3	PRT-N		Greek	Virtually all manuscripts						
+Mat18:16	16	Mat18:16.04		ἀκούσῃ,	akousē	HE SHALL HEAR,	G0191	4	V-AAS-3S		Greek	Virtually all manuscripts						
+Mat18:16	16	Mat18:16.05		παράλαβε	paralabe	DO TAKE	G3880	5	V-2AAM-2S		Greek	Virtually all manuscripts						
+Mat18:16	16	Mat18:16.06		μετὰ	meta	WITH	G3326	6	PREP		Greek	Virtually all manuscripts						
+Mat18:16	16	Mat18:16.07		σοῦ	sou	YOU	G4771	7	P-2GS		Greek	Virtually all manuscripts						
+Mat18:16	16	Mat18:16.08		ἔτι	eti	MORE	G2089	8	ADV		Greek	Virtually all manuscripts						
+Mat18:16	16	Mat18:16.09		ἕνα	hena	ONE	G1520	9	A-ASM		Greek	Virtually all manuscripts						
+Mat18:16	16	Mat18:16.10		ἢ	ē	OR	G2228	10	CONJ		Greek	Virtually all manuscripts						
+Mat18:16	16	Mat18:16.11		δύο	duo	TWO	G1417	11	A-NUI		Greek	Virtually all manuscripts						
+Mat18:16	16	Mat18:16.12		ἵνα	ina	THAT	G2443	12	CONJ		Greek	Virtually all manuscripts						
+Mat18:16	16	Mat18:16.13		ἐπὶ	epi	UPON	G1909	13	PREP		Greek	Virtually all manuscripts						
+Mat18:16	16	Mat18:16.14		στόματος	stomatos	[THE] TESTIMONY	G4750	14	N-GSN		Greek	Virtually all manuscripts						
+Mat18:16	16	Mat18:16.15		δύο	duo	OF TWO	G1417	15	A-NUI		Greek	Virtually all manuscripts						
+Mat18:16	16	Mat18:16.16		μαρτύρων	marturōn	WITNESSES	G3144	16	N-GPM		Greek	Virtually all manuscripts						
+Mat18:16	16	Mat18:16.17		ἢ	ē	OR	G2228	17	CONJ		Greek	Virtually all manuscripts						
+Mat18:16	16	Mat18:16.18		τριῶν	triōn	OF THREE	G5140	18	A-GPM		Greek	Virtually all manuscripts						
+Mat18:16	16	Mat18:16.19		σταθῇ	stathē	MAY BE STRENGTHENED	G2476	19	V-APS-3S		Greek	Virtually all manuscripts						
+Mat18:16	16	Mat18:16.20		πᾶν	pan	EVERY	G3956	20	A-NSN		Greek	Virtually all manuscripts						
+Mat18:16	16	Mat18:16.21		ῥῆμα.	rhēma	DECLARATION.	G4487	21	N-NSN		Greek	Virtually all manuscripts						
+Mat18:17	17	Mat18:17.01		ἐὰν	ean	IF	G1437	1	COND		Greek	Virtually all manuscripts						
+Mat18:17	17	Mat18:17.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat18:17	17	Mat18:17.03		παρακούσῃ	parakousē	HE SHALL FAIL TO LISTEN	G3878	3	V-AAS-3S		Greek	Virtually all manuscripts						
+Mat18:17	17	Mat18:17.04		αὐτῶν,	autōn	TO THEM,	G0846	4	P-GPM		Greek	Virtually all manuscripts						
+Mat18:17	17	Mat18:17.05		εἰπὲ	eipe	DO TELL [IT]	G2036	5	V-2AAM-2S		Greek	Virtually all manuscripts						
+Mat18:17	17	Mat18:17.06		τῇ	tē	TO THE	G3588	6	T-DSF		Greek	Virtually all manuscripts						
+Mat18:17	17	Mat18:17.07		ἐκκλησίᾳ.	ekklēsia	CHURCH.	G1577	7	N-DSF		Greek	Virtually all manuscripts						
+Mat18:17	17	Mat18:17.08		ἐὰν	ean	IF	G1437	8	COND		Greek	Virtually all manuscripts						
+Mat18:17	17	Mat18:17.09		δὲ	de	NOW	G1161	9	CONJ		Greek	Virtually all manuscripts						
+Mat18:17	17	Mat18:17.10		καὶ	kai	ALSO	G2532	10	CONJ		Greek	Virtually all manuscripts						
+Mat18:17	17	Mat18:17.11		τῆς	tēs	TO THE	G3588	11	T-GSF		Greek	Virtually all manuscripts						
+Mat18:17	17	Mat18:17.12		ἐκκλησίας	ekklēsias	CHURCH	G1577	12	N-GSF		Greek	Virtually all manuscripts						
+Mat18:17	17	Mat18:17.13		παρακούσῃ,	parakousē	HE SHALL FAIL TO LISTEN,	G3878	13	V-AAS-3S		Greek	Virtually all manuscripts						
+Mat18:17	17	Mat18:17.14		ἔστω	estō	HE SHOULD BE	G1510	14	V-PAM-3S		Greek	Virtually all manuscripts						
+Mat18:17	17	Mat18:17.15		σοι	soi	TO YOU	G4771	15	P-2DS		Greek	Virtually all manuscripts						
+Mat18:17	17	Mat18:17.16		ὥσπερ	hōsper	AS	G5618	16	CONJ		Greek	Virtually all manuscripts						
+Mat18:17	17	Mat18:17.17		ὁ	ho	THE	G3588	17	T-NSM		Greek	Virtually all manuscripts						
+Mat18:17	17	Mat18:17.18		ἐθνικὸς	ethnikos	PAGAN	G1482	18	A-NSM		Greek	Virtually all manuscripts						
+Mat18:17	17	Mat18:17.19		καὶ	kai	AND	G2532	19	CONJ		Greek	Virtually all manuscripts						
+Mat18:17	17	Mat18:17.20		ὁ	ho	THE	G3588	20	T-NSM		Greek	Virtually all manuscripts						
+Mat18:17	17	Mat18:17.21		τελώνης.¶	telōnēs	TAX COLLECTOR.	G5057	21	N-NSM		Greek	Virtually all manuscripts						
+Mat18:18	18	Mat18:18.01		Ἀμὴν	Amēn	AMEN	G0281	1	INJ-HEB		Greek	Virtually all manuscripts						
+Mat18:18	18	Mat18:18.02		λέγω	legō	I SAY	G3004G	2	V-PAI-1S		Greek	Virtually all manuscripts						
+Mat18:18	18	Mat18:18.03		ὑμῖν·	humin	TO YOU;	G4771	3	P-2DP		Greek	Virtually all manuscripts						
+Mat18:18	18	Mat18:18.04		ὅσα	hosa	AS MUCH AS	G3745	4	K-APN		Greek	Virtually all manuscripts						
+Mat18:18	18	Mat18:18.05		ἐὰν	ean	IF	G1437	5	COND		Greek	Early and common manuscripts, not outlier						
+Mat18:18	18	Mat18:18.06		δήσητε	dēsēte	YOU SHALL BIND	G1210	6	V-AAS-2P		Greek	Virtually all manuscripts						
+Mat18:18	18	Mat18:18.07		ἐπὶ	epi	ON	G1909	7	PREP		Greek	Virtually all manuscripts						
+Mat18:18	18	Mat18:18.08		τῆς	tēs	THE	G3588	8	T-GSF		Greek	Virtually all manuscripts						
+Mat18:18	18	Mat18:18.09		γῆς,	gēs	EARTH,	G1093G	9	N-GSF		Greek	Virtually all manuscripts						
+Mat18:18	18	Mat18:18.10		ἔσται	estai	WILL HAVE BEEN	G1510	10	V-FDI-3S		Greek	Virtually all manuscripts						
+Mat18:18	18	Mat18:18.11		δεδεμένα	dedemena	BOUND	G1210	11	V-RPP-NPN		Greek	Virtually all manuscripts						
+Mat18:18	18	Mat18:18.12		ἐν	en	IN	G1722	12	PREP		Greek	Virtually all manuscripts						
+Mat18:18	18	Mat18:18.13		τῷ	tō	<THE>	G3588	13	T-DSM		Greek	Common and outlier manuscripts, not early						
+Mat18:18	18	Mat18:18.14		οὐρανῷ·	ouranō	HEAVEN;	G3772	14	N-DSM		Greek	Virtually all manuscripts						
+Mat18:18	18	Mat18:18.15		καὶ	kai	AND	G2532	15	CONJ		Greek	Virtually all manuscripts						
+Mat18:18	18	Mat18:18.16		ὅσα	hosa	AS MUCH AS	G3745	16	K-APN		Greek	Virtually all manuscripts						
+Mat18:18	18	Mat18:18.17		ἐὰν	ean	IF	G1437	17	COND		Greek	Virtually all manuscripts						
+Mat18:18	18	Mat18:18.18		λύσητε	lusēte	YOU SHALL LOOSE	G3089	18	V-AAS-2P		Greek	Virtually all manuscripts						
+Mat18:18	18	Mat18:18.19		ἐπὶ	epi	ON	G1909	19	PREP		Greek	Virtually all manuscripts						
+Mat18:18	18	Mat18:18.20		τῆς	tēs	THE	G3588	20	T-GSF		Greek	Virtually all manuscripts						
+Mat18:18	18	Mat18:18.21		γῆς,	gēs	EARTH,	G1093G	21	N-GSF		Greek	Virtually all manuscripts						
+Mat18:18	18	Mat18:18.22		ἔσται	estai	WILL HAVE BEEN	G1510	22	V-FDI-3S		Greek	Virtually all manuscripts						
+Mat18:18	18	Mat18:18.23		λελυμένα	lelumena	LOOSED	G3089	23	V-RPP-NPN		Greek	Virtually all manuscripts						
+Mat18:18	18	Mat18:18.24		ἐν	en	IN	G1722	24	PREP		Greek	Virtually all manuscripts						
+Mat18:18	18	Mat18:18.25		τῷ	tō	<THE>	G3588	25	T-DSM		Greek	Common and outlier manuscripts, not early						
+Mat18:18	18	Mat18:18.26		οὐρανῷ.¶	ouranō	HEAVEN.	G3772	26	N-DSM		Greek	Virtually all manuscripts						
+Mat18:19	19	Mat18:19.01		Πάλιν	Palin	AGAIN	G3825	1	ADV		Greek	Virtually all manuscripts						
+Mat18:19	19	Mat18:19.02		ἀμὴν	amēn	AMEN	G0281	2	INJ-HEB		Greek	Early and outlier manuscripts, not common						
+Mat18:19	19	Mat18:19.03		λέγω	legō	I SAY	G3004G	3	V-PAI-1S		Greek	Virtually all manuscripts						
+Mat18:19	19	Mat18:19.04		ὑμῖν	humin	TO YOU	G4771	4	P-2DP		Greek	Virtually all manuscripts						
+Mat18:19	19	Mat18:19.05		ὅτι	hoti	THAT	G3754G	5	CONJ		Greek	Virtually all manuscripts						
+Mat18:19	19	Mat18:19.06		ἐὰν	ean	IF	G1437	6	COND		Greek	Virtually all manuscripts						
+Mat18:19	19	Mat18:19.07		δύο	duo	TWO	G1417	7	A-NUI		Greek	Virtually all manuscripts						
+Mat18:19	19	Mat18:19.08		συμφωνήσωσιν	sumphōnēsōsin	SHALL AGREE	G4856	8	V-AAS-3P		Greek	Virtually all manuscripts						
+Mat18:19	19	Mat18:19.09		ἐξ	ex	OF	G1537	9	PREP		Greek	Early and outlier manuscripts, not common						
+Mat18:19	19	Mat18:19.10		ὑμῶν	humōn	YOU	G4771	10	P-2GP		Greek	Virtually all manuscripts						
+Mat18:19	19	Mat18:19.11		ἐπὶ	epi	ON	G1909	11	PREP		Greek	Virtually all manuscripts						
+Mat18:19	19	Mat18:19.12		τῆς	tēs	THE	G3588	12	T-GSF		Greek	Virtually all manuscripts						
+Mat18:19	19	Mat18:19.13		γῆς	gēs	EARTH	G1093G	13	N-GSF		Greek	Virtually all manuscripts						
+Mat18:19	19	Mat18:19.14		περὶ	peri	CONCERNING	G4012	14	PREP		Greek	Virtually all manuscripts						
+Mat18:19	19	Mat18:19.15		παντὸς	pantos	ANY	G3956	15	A-GSN		Greek	Virtually all manuscripts						
+Mat18:19	19	Mat18:19.16		πράγματος	pragmatos	MATTER	G4229	16	N-GSN		Greek	Virtually all manuscripts						
+Mat18:19	19	Mat18:19.17		οὗ	hou	THAT	G3739	17	R-GSN		Greek	Virtually all manuscripts						
+Mat18:19	19	Mat18:19.18		ἐὰν	ean	IF	G1437	18	COND		Greek	Virtually all manuscripts						
+Mat18:19	19	Mat18:19.19		αἰτήσωνται,	aitēsōntai	THEY SHALL ASK,	G0154	19	V-AMS-3P		Greek	Virtually all manuscripts						
+Mat18:19	19	Mat18:19.20		γενήσεται	genēsetai	IT WILL BE DONE	G1096	20	V-FDI-3S		Greek	Virtually all manuscripts						
+Mat18:19	19	Mat18:19.21		αὐτοῖς	autois	FOR THEM	G0846	21	P-DPM		Greek	Virtually all manuscripts						
+Mat18:19	19	Mat18:19.22		παρὰ	para	BY	G3844	22	PREP		Greek	Virtually all manuscripts						
+Mat18:19	19	Mat18:19.23		τοῦ	tou	THE	G3588	23	T-GSM		Greek	Virtually all manuscripts						
+Mat18:19	19	Mat18:19.24		πατρός	patros	FATHER	G3962	24	N-GSM-T		Greek	Virtually all manuscripts						
+Mat18:19	19	Mat18:19.25		μου	mou	OF MINE	G3165	25	P-1GS		Greek	Virtually all manuscripts						
+Mat18:19	19	Mat18:19.26		τοῦ	tou	WHO [IS]	G3588	26	T-GSM		Greek	Virtually all manuscripts						
+Mat18:19	19	Mat18:19.27		ἐν	en	IN	G1722	27	PREP		Greek	Virtually all manuscripts						
+Mat18:19	19	Mat18:19.28		οὐρανοῖς.	ouranois	[THE] HEAVENS.	G3772	28	N-DPM		Greek	Virtually all manuscripts						
+Mat18:20	20	Mat18:20.01		οὗ	hou	WHERE	G3757	1	ADV		Greek	Virtually all manuscripts						
+Mat18:20	20	Mat18:20.02		γάρ	gar	FOR	G1063	2	CONJ		Greek	Virtually all manuscripts						
+Mat18:20	20	Mat18:20.03		εἰσιν	eisin	ARE	G1510	3	V-PAI-3P		Greek	Virtually all manuscripts						
+Mat18:20	20	Mat18:20.04		δύο	duo	TWO	G1417	4	A-NUI		Greek	Virtually all manuscripts						
+Mat18:20	20	Mat18:20.05		ἢ	ē	OR	G2228	5	CONJ		Greek	Virtually all manuscripts						
+Mat18:20	20	Mat18:20.06		τρεῖς	treis	THREE	G5140	6	A-NPM		Greek	Virtually all manuscripts						
+Mat18:20	20	Mat18:20.07		συνηγμένοι	sunēgmenoi	ASSEMBLED	G4863	7	V-RPP-NPM		Greek	Virtually all manuscripts						
+Mat18:20	20	Mat18:20.08		εἰς	eis	UNTO	G1519	8	PREP		Greek	Virtually all manuscripts						
+Mat18:20	20	Mat18:20.09		τὸ	to	<THE>	G3588	9	T-ASN		Greek	Virtually all manuscripts						
+Mat18:20	20	Mat18:20.10		ἐμὸν	emon	MY	G1473	10	S-1SASN		Greek	Virtually all manuscripts	my		ἐμός			
+Mat18:20	20	Mat18:20.11		ὄνομα,	onoma	NAME,	G3686	11	N-ASN		Greek	Virtually all manuscripts						
+Mat18:20	20	Mat18:20.12		ἐκεῖ	ekei	THERE	G1563	12	ADV		Greek	Virtually all manuscripts						
+Mat18:20	20	Mat18:20.13		εἰμι	eimi	AM I	G1510	13	V-PAI-1S		Greek	Virtually all manuscripts						
+Mat18:20	20	Mat18:20.14		ἐν	en	IN	G1722	14	PREP		Greek	Virtually all manuscripts						
+Mat18:20	20	Mat18:20.15		μέσῳ	mesō	[THE] MIDST	G3319	15	A-DSN		Greek	Virtually all manuscripts						
+Mat18:20	20	Mat18:20.16		αὐτῶν.¶	autōn	OF THEM.	G0846	16	P-GPM		Greek	Virtually all manuscripts						
+Mat18:21	21	Mat18:21.01		Τότε	Tote	THEN	G5119	1	ADV		Greek	Virtually all manuscripts						
+Mat18:21	21	Mat18:21.02		προσελθὼν	proselthōn	HAVING COME	G4334	2	V-2AAP-NSM		Greek	Virtually all manuscripts						
+Mat18:21	21	Mat18:21.03		ὁ	ho	<THE>	G3588	3	T-NSM		Greek	Virtually all manuscripts						
+Mat18:21	21	Mat18:21.04		Πέτρος	Petros	PETER	G4074G	4	N-NSM-P		Greek	Virtually all manuscripts						
+Mat18:21	21	Mat18:21.05		εἶπεν	eipen	SAID	G2036	5	V-2AAI-3S		Greek	Virtually all manuscripts						
+Mat18:21	21	Mat18:21.06		αὐτῷ·	autō	TO HIM;	G0846	6	P-DSM		Greek	Virtually all manuscripts						
+Mat18:21	21	Mat18:21.07		κύριε,	kurie	LORD,	G2962G	7	N-VSM-T		Greek	Virtually all manuscripts						
+Mat18:21	21	Mat18:21.08		ποσάκις	posakis	HOW OFTEN	G4212	8	ADV		Greek	Virtually all manuscripts						
+Mat18:21	21	Mat18:21.09		ἁμαρτήσει	hamartēsei	WILL SIN	G0264	9	V-FAI-3S		Greek	Virtually all manuscripts						
+Mat18:21	21	Mat18:21.10		εἰς	eis	AGAINST	G1519	10	PREP		Greek	Virtually all manuscripts						
+Mat18:21	21	Mat18:21.11		ἐμὲ	eme	ME MYSELF	G1473	11	P-1AS		Greek	Virtually all manuscripts						
+Mat18:21	21	Mat18:21.12		ὁ	ho	THE	G3588	12	T-NSM		Greek	Virtually all manuscripts						
+Mat18:21	21	Mat18:21.13		ἀδελφός	adelphos	BROTHER	G0080	13	N-NSM		Greek	Virtually all manuscripts						
+Mat18:21	21	Mat18:21.14		μου	mou	OF MINE	G3165	14	P-1GS		Greek	Virtually all manuscripts						
+Mat18:21	21	Mat18:21.15		καὶ	kai	AND	G2532	15	CONJ		Greek	Virtually all manuscripts						
+Mat18:21	21	Mat18:21.16		ἀφήσω	aphēsō	I WILL FORGIVE	G0863H	16	V-FAI-1S		Greek	Virtually all manuscripts						
+Mat18:21	21	Mat18:21.17		αὐτῷ;	autō	HIM?	G0846	17	P-DSM		Greek	Virtually all manuscripts						
+Mat18:21	21	Mat18:21.18		ἕως	he'ōs	UP TO	G2193	18	PREP		Greek	Virtually all manuscripts						
+Mat18:21	21	Mat18:21.19		ἑπτάκις;¶	heptakis	SEVEN TIMES?	G2034	19	ADV		Greek	Virtually all manuscripts						
+Mat18:22	22	Mat18:22.01		Λέγει	Legei	SAYS	G3004G	1	V-PAI-3S		Greek	Virtually all manuscripts						
+Mat18:22	22	Mat18:22.02		αὐτῷ	autō	TO HIM	G0846	2	P-DSM		Greek	Virtually all manuscripts						
+Mat18:22	22	Mat18:22.03		ὁ	ho	<THE>	G3588	3	T-NSM		Greek	Virtually all manuscripts						
+Mat18:22	22	Mat18:22.04		Ἰησοῦς·	Iēsous	JESUS;	G2424G	4	N-NSM-P		Greek	Virtually all manuscripts						
+Mat18:22	22	Mat18:22.05		οὐ	ou	NOT	G3756	5	PRT-N		Greek	Virtually all manuscripts						
+Mat18:22	22	Mat18:22.06		λέγω	legō	I SAY	G3004G	6	V-PAI-1S		Greek	Virtually all manuscripts						
+Mat18:22	22	Mat18:22.07		σοι	soi	TO YOU	G4771	7	P-2DS		Greek	Virtually all manuscripts						
+Mat18:22	22	Mat18:22.08		ἕως	he'ōs	UP TO	G2193	8	PREP		Greek	Virtually all manuscripts						
+Mat18:22	22	Mat18:22.09		ἑπτάκις	heptakis	SEVEN TIMES	G2034	9	ADV		Greek	Virtually all manuscripts						
+Mat18:22	22	Mat18:22.10		ἀλλ᾽	all᾽	BUT	G0235	10	CONJ		Greek	Virtually all manuscripts						
+Mat18:22	22	Mat18:22.11		ἕως	he'ōs	UP TO	G2193	11	PREP		Greek	Virtually all manuscripts						
+Mat18:22	22	Mat18:22.12		ἑβδομηκοντάκις	hebdomēkontakis	SEVENTY TIMES	G1441	12	ADV		Greek	Virtually all manuscripts						
+Mat18:22	22	Mat18:22.13		ἑπτά.¶	hepta	SEVEN!	G2033	13	A-NUI		Greek	Virtually all manuscripts						
+Mat18:23	23	Mat18:23.01		Διὰ	Dia	BECAUSE OF	G1223	1	PREP		Greek	Virtually all manuscripts						
+Mat18:23	23	Mat18:23.02		τοῦτο	touto	THIS	G3778	2	D-ASN		Greek	Virtually all manuscripts						
+Mat18:23	23	Mat18:23.03		ὡμοιώθη	hōmoiōthē	HAS BECOME LIKE	G3666	3	V-API-3S		Greek	Virtually all manuscripts						
+Mat18:23	23	Mat18:23.04		ἡ	hē	THE	G3588	4	T-NSF		Greek	Virtually all manuscripts						
+Mat18:23	23	Mat18:23.05		βασιλεία	basileia	KINGDOM	G0932	5	N-NSF		Greek	Virtually all manuscripts						
+Mat18:23	23	Mat18:23.06		τῶν	tōn	OF THE	G3588	6	T-GPM		Greek	Virtually all manuscripts						
+Mat18:23	23	Mat18:23.07		οὐρανῶν	ouranōn	HEAVENS	G3772	7	N-GPM		Greek	Virtually all manuscripts						
+Mat18:23	23	Mat18:23.08		ἀνθρώπῳ	anthrōpō	TO A MAN	G0444	8	N-DSM		Greek	Virtually all manuscripts						
+Mat18:23	23	Mat18:23.09		βασιλεῖ	basilei	A KING	G0935	9	N-DSM		Greek	Virtually all manuscripts						
+Mat18:23	23	Mat18:23.10		ὃς	hos	WHO	G3739	10	R-NSM		Greek	Virtually all manuscripts						
+Mat18:23	23	Mat18:23.11		ἠθέλησεν	ēthelēsen	DESIRED	G2309	11	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat18:23	23	Mat18:23.12		συνᾶραι	sunarai	TO SETTLE	G4868	12	V-AAN		Greek	Virtually all manuscripts						
+Mat18:23	23	Mat18:23.13		λόγον	logon	ACCOUNTS	G3056	13	N-ASM		Greek	Virtually all manuscripts						
+Mat18:23	23	Mat18:23.14		μετὰ	meta	WITH	G3326	14	PREP		Greek	Virtually all manuscripts						
+Mat18:23	23	Mat18:23.15		τῶν	tōn	THE	G3588	15	T-GPM		Greek	Virtually all manuscripts						
+Mat18:23	23	Mat18:23.16		δούλων	doulōn	SERVANTS	G1401	16	N-GPM		Greek	Virtually all manuscripts						
+Mat18:23	23	Mat18:23.17		αὐτοῦ.	autou	OF HIM.	G0846	17	P-GSM		Greek	Virtually all manuscripts						
+Mat18:24	24	Mat18:24.01		ἀρξαμένου	arxamenou	WHEN WAS BEGINNING	G0757	1	V-AMP-GSM		Greek	Virtually all manuscripts						
+Mat18:24	24	Mat18:24.02		δὲ	de	THEN	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat18:24	24	Mat18:24.03		αὐτοῦ	autou	HE	G0846	3	P-GSM		Greek	Virtually all manuscripts						
+Mat18:24	24	Mat18:24.04		συναίρειν	sunairein	TO SETTLE	G4868	4	V-PAN		Greek	Virtually all manuscripts						
+Mat18:24	24	Mat18:24.05		προσηνέχθη	prosēnechthē	WAS BROUGHT TO	G4374	5	V-API-3S		Greek	Early and common manuscripts, not outlier						
+Mat18:24	24	Mat18:24.06		αὐτῷ	autō	TO HIM	G0846	6	P-DSM		Greek	Virtually all manuscripts						
+Mat18:24	24	Mat18:24.07		εἷς	heis	ONE	G1520	7	A-NSM		Greek	Virtually all manuscripts						
+Mat18:24	24	Mat18:24.08		ὀφειλέτης	opheiletēs	A DEBTOR	G3781	8	N-NSM		Greek	Virtually all manuscripts						
+Mat18:24	24	Mat18:24.09		μυρίων	muriōn	OF TEN THOUSAND	G3463	9	A-GPN		Greek	Virtually all manuscripts						
+Mat18:24	24	Mat18:24.10		ταλάντων.	talantōn	TALENTS.	G5007	10	N-GPN		Greek	Virtually all manuscripts						
+Mat18:25	25	Mat18:25.01		μὴ	mē	[WHEN] NOT	G3361	1	PRT-N		Greek	Virtually all manuscripts						
+Mat18:25	25	Mat18:25.02		ἔχοντος	echontos	IS HAVING [ANYTHING]	G2192	2	V-PAP-GSM		Greek	Virtually all manuscripts						
+Mat18:25	25	Mat18:25.03		δὲ	de	NOW	G1161	3	CONJ		Greek	Virtually all manuscripts						
+Mat18:25	25	Mat18:25.04		αὐτοῦ	autou	HE	G0846	4	P-GSM		Greek	Virtually all manuscripts						
+Mat18:25	25	Mat18:25.05		ἀποδοῦναι	apodounai	TO PAY	G0591	5	V-2AAN		Greek	Virtually all manuscripts						
+Mat18:25	25	Mat18:25.06		ἐκέλευσεν	ekeleusen	HE COMMANDED	G2753	6	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat18:25	25	Mat18:25.07		αὐτὸν	auton	HIM	G0846	7	P-ASM		Greek	Virtually all manuscripts						
+Mat18:25	25	Mat18:25.08		ὁ	ho	THE	G3588	8	T-NSM		Greek	Virtually all manuscripts						
+Mat18:25	25	Mat18:25.09		κύριος	kurios	MASTER	G2962H	9	N-NSM		Greek	Virtually all manuscripts						
+Mat18:25	25	Mat18:25.10		αὐτοῦ	autou	OF HIM	G0846	10	P-GSM		Greek	Common manuscripts, not early or outlier						
+Mat18:25	25	Mat18:25.11		πραθῆναι	prathēnai	TO BE SOLD	G4097	11	V-APN		Greek	Virtually all manuscripts						
+Mat18:25	25	Mat18:25.12		καὶ	kai	AND	G2532	12	CONJ		Greek	Virtually all manuscripts						
+Mat18:25	25	Mat18:25.13		τὴν	tēn	THE	G3588	13	T-ASF		Greek	Virtually all manuscripts						
+Mat18:25	25	Mat18:25.14		γυναῖκα	gunaika	WIFE	G1135H	14	N-ASF		Greek	Virtually all manuscripts						
+Mat18:25	25	Mat18:25.15		αὐτοῦ	autou	OF HIM	G0846	15	P-GSM		Greek	Common and outlier manuscripts, not early						
+Mat18:25	25	Mat18:25.16		καὶ	kai	AND	G2532	16	CONJ		Greek	Virtually all manuscripts						
+Mat18:25	25	Mat18:25.17		τὰ	ta	THE	G3588	17	T-APN		Greek	Virtually all manuscripts						
+Mat18:25	25	Mat18:25.18		τέκνα	tekna	CHILDREN	G5043	18	N-APN		Greek	Virtually all manuscripts						
+Mat18:25	25	Mat18:25.19		καὶ	kai	AND	G2532	19	CONJ		Greek	Virtually all manuscripts						
+Mat18:25	25	Mat18:25.20		πάντα	panta	ALL	G3956	20	A-APN		Greek	Virtually all manuscripts						
+Mat18:25	25	Mat18:25.21		ὅσα	hosa	AS MUCH AS	G3745	21	K-APN		Greek	Virtually all manuscripts						
+Mat18:25	25	Mat18:25.22		ἔχει	echei	HE HAS	G2192	22	V-PAI-3S		Greek	Early manuscripts, not common or outlier						
+Mat18:25	25	Mat18:25.23		καὶ	kai	AND	G2532	23	CONJ		Greek	Virtually all manuscripts						
+Mat18:25	25	Mat18:25.24		ἀποδοθῆναι.¶	apodothēnai	PAYMENT TO BE MADE.	G0591	24	V-APN		Greek	Virtually all manuscripts						
+Mat18:26	26	Mat18:26.01		Πεσὼν	Pesōn	HAVING FALLEN DOWN	G4098	1	V-2AAP-NSM		Greek	Virtually all manuscripts						
+Mat18:26	26	Mat18:26.02		οὖν	oun	THEREFORE	G3767	2	CONJ		Greek	Virtually all manuscripts						
+Mat18:26	26	Mat18:26.03		ὁ	ho	THE	G3588	3	T-NSM		Greek	Virtually all manuscripts						
+Mat18:26	26	Mat18:26.04		δοῦλος	doulos	SERVANT	G1401	4	N-NSM		Greek	Virtually all manuscripts						
+Mat18:26	26	Mat18:26.05		προσεκύνει	prosekunei	WAS BOWING ON HIS KNEES	G4352	5	V-IAI-3S		Greek	Virtually all manuscripts						
+Mat18:26	26	Mat18:26.06		αὐτῷ	autō	TO HIM	G0846	6	P-DSM		Greek	Virtually all manuscripts						
+Mat18:26	26	Mat18:26.07		λέγων·	legōn	SAYING;	G3004G	7	V-PAP-NSM		Greek	Virtually all manuscripts						
+Mat18:26	26	Mat18:26.08		κύριε,	kurie	LORD	G2962H	8	N-VSM		Greek	Common and outlier manuscripts, not early						
+Mat18:26	26	Mat18:26.09		μακροθύμησον	makrothumēson	DO HAVE PATIENCE	G3114	9	V-AAM-2S		Greek	Virtually all manuscripts						
+Mat18:26	26	Mat18:26.10		ἐπ᾽	ep᾽	WITH	G1909	10	PREP		Greek	Virtually all manuscripts						
+Mat18:26	26	Mat18:26.11		ἐμοί,	emoi	ME MYSELF,	G1473	11	P-1DS		Greek	Early and common manuscripts, not outlier						
+Mat18:26	26	Mat18:26.12		καὶ	kai	AND	G2532	12	CONJ		Greek	Virtually all manuscripts						
+Mat18:26	26	Mat18:26.13		πάντα	panta	ALL	G3956	13	A-APN		Greek	Virtually all manuscripts						
+Mat18:26	26	Mat18:26.14		ἀποδώσω	apodōsō	I WILL PAY	G0591	14	V-FAI-1S		Greek	Virtually all manuscripts						
+Mat18:26	26	Mat18:26.15		σοι.¶	soi	TO YOU.	G4771	15	P-2DS		Greek	Virtually all manuscripts						
+Mat18:27	27	Mat18:27.01		Σπλαγχνισθεὶς	Splagchnistheis	HAVING BEEN MOVED WITH COMPASSION	G4697	1	V-AOP-NSM		Greek	Virtually all manuscripts						
+Mat18:27	27	Mat18:27.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat18:27	27	Mat18:27.03		ὁ	ho	THE	G3588	3	T-NSM		Greek	Virtually all manuscripts						
+Mat18:27	27	Mat18:27.04		κύριος	kurios	MASTER	G2962H	4	N-NSM		Greek	Virtually all manuscripts						
+Mat18:27	27	Mat18:27.05		τοῦ	tou	OF THE	G3588	5	T-GSM		Greek	Virtually all manuscripts						
+Mat18:27	27	Mat18:27.06		δούλου	doulou	SERVANT,	G1401	6	N-GSM		Greek	Virtually all manuscripts						
+Mat18:27	27	Mat18:27.07		ἐκείνου	ekeinou	THAT [ONE]	G1565	7	D-GSM		Greek	Virtually all manuscripts						
+Mat18:27	27	Mat18:27.08		ἀπέλυσεν	apelusen	RELEASED	G0630G	8	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat18:27	27	Mat18:27.09		αὐτὸν	auton	HIM	G0846	9	P-ASM		Greek	Virtually all manuscripts						
+Mat18:27	27	Mat18:27.10		καὶ	kai	AND	G2532	10	CONJ		Greek	Virtually all manuscripts						
+Mat18:27	27	Mat18:27.11		τὸ	to	THE	G3588	11	T-ASN		Greek	Virtually all manuscripts						
+Mat18:27	27	Mat18:27.12		δάνειον	daneion	DEBT	G1156	12	N-ASN		Greek	Virtually all manuscripts						
+Mat18:27	27	Mat18:27.13		ἀφῆκεν	aphēken	FORGAVE	G0863H	13	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat18:27	27	Mat18:27.14		αὐτῷ.	autō	HIM.	G0846	14	P-DSM		Greek	Virtually all manuscripts						
+Mat18:28	28	Mat18:28.01		ἐξελθὼν	exelthōn	HAVING GONE OUT	G1831	1	V-2AAP-NSM		Greek	Virtually all manuscripts						
+Mat18:28	28	Mat18:28.02		δὲ	de	HOWEVER	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat18:28	28	Mat18:28.03		ὁ	ho	THE	G3588	3	T-NSM		Greek	Virtually all manuscripts						
+Mat18:28	28	Mat18:28.04		δοῦλος	doulos	SERVANT	G1401	4	N-NSM		Greek	Virtually all manuscripts						
+Mat18:28	28	Mat18:28.05		ἐκεῖνος	ekeinos	SAME	G1565	5	D-NSM		Greek	Virtually all manuscripts						
+Mat18:28	28	Mat18:28.06		εὗρεν	heuren	FOUND	G2147	6	V-2AAI-3S		Greek	Virtually all manuscripts						
+Mat18:28	28	Mat18:28.07		ἕνα	hena	ONE	G1520	7	A-ASM		Greek	Virtually all manuscripts						
+Mat18:28	28	Mat18:28.08		τῶν	tōn	OF THE	G3588	8	T-GPM		Greek	Virtually all manuscripts						
+Mat18:28	28	Mat18:28.09		συνδούλων	sundoulōn	FELLOW SERVANTS	G4889	9	N-GPM		Greek	Virtually all manuscripts						
+Mat18:28	28	Mat18:28.10		αὐτοῦ	autou	OF HIM	G0846	10	P-GSM		Greek	Virtually all manuscripts						
+Mat18:28	28	Mat18:28.11		ὃς	hos	WHO	G3739	11	R-NSM		Greek	Virtually all manuscripts						
+Mat18:28	28	Mat18:28.12		ὤφειλεν	ōpheilen	WAS OWING	G3784	12	V-IAI-3S		Greek	Virtually all manuscripts						
+Mat18:28	28	Mat18:28.13		αὐτῷ	autō	TO HIM	G0846	13	P-DSM		Greek	Virtually all manuscripts						
+Mat18:28	28	Mat18:28.14		ἑκατὸν	hekaton	A HUNDRED	G1540	14	A-NUI		Greek	Virtually all manuscripts						
+Mat18:28	28	Mat18:28.15		δηνάρια,	dēnaria	DENARII,	G1220	15	N-APN		Greek	Virtually all manuscripts						
+Mat18:28	28	Mat18:28.16		καὶ	kai	AND	G2532	16	CONJ		Greek	Virtually all manuscripts						
+Mat18:28	28	Mat18:28.17		κρατήσας	kratēsas	HAVING SEIZED	G2902	17	V-AAP-NSM		Greek	Virtually all manuscripts						
+Mat18:28	28	Mat18:28.18		αὐτὸν	auton	HIM	G0846	18	P-ASM		Greek	Virtually all manuscripts						
+Mat18:28	28	Mat18:28.19		ἔπνιγεν	epnigen	HE WAS THROTTLING [HIM]	G4155	19	V-IAI-3S		Greek	Virtually all manuscripts						
+Mat18:28	28	Mat18:28.20		λέγων·	legōn	SAYING;	G3004G	20	V-PAP-NSM		Greek	Virtually all manuscripts						
+Mat18:28	28	Mat18:28.21		ἀπόδος	apodos	DO PAY	G0591	21	V-2AAM-2S		Greek	Virtually all manuscripts						
+Mat18:28	28	Mat18:28.22		μοι	moi	TO ME	G3165	22	P-1DS		Greek	Common manuscripts, not early or outlier						
+Mat18:28	28	Mat18:28.23		εἴ	ei	IF	G1487G	23	COND		Greek	Early manuscripts, not common or outlier						
+Mat18:28	28	Mat18:28.24		τι	ti	ANY	G5100	24	X-ASN		Greek	Virtually all manuscripts						
+Mat18:28	28	Mat18:28.25		ὀφείλεις.	opheileis	YOU OWE.’	G3784	25	V-PAI-2S		Greek	Virtually all manuscripts						
+Mat18:29	29	Mat18:29.01		πεσὼν	pesōn	HAVING FALLEN DOWN	G4098	1	V-2AAP-NSM		Greek	Virtually all manuscripts						
+Mat18:29	29	Mat18:29.02		οὖν	oun	THEREFORE	G3767	2	CONJ		Greek	Virtually all manuscripts						
+Mat18:29	29	Mat18:29.03		ὁ	ho	THE	G3588	3	T-NSM		Greek	Virtually all manuscripts						
+Mat18:29	29	Mat18:29.04		σύνδουλος	sundoulos	FELLOW SERVANT	G4889	4	N-NSM		Greek	Virtually all manuscripts						
+Mat18:29	29	Mat18:29.05		αὐτοῦ	autou	OF HIM	G0846	5	P-GSM		Greek	Virtually all manuscripts						
+Mat18:29	29	Mat18:29.06		εἰς	eis	INTO	G1519	6	PREP		Greek	Common manuscripts, not early or outlier						
+Mat18:29	29	Mat18:29.07		τοὺς	tous	THE	G3588	7	T-APM		Greek	Common manuscripts, not early or outlier						
+Mat18:29	29	Mat18:29.08		πόδας	podas	FEET	G4228	8	N-APM		Greek	Common manuscripts, not early or outlier						
+Mat18:29	29	Mat18:29.09		αὐτοῦ	autou	OF HIM	G0846	9	P-GSM		Greek	Common manuscripts, not early or outlier						
+Mat18:29	29	Mat18:29.10		παρεκάλει	parekalei	WAS BEGGING	G3870	10	V-IAI-3S		Greek	Virtually all manuscripts						
+Mat18:29	29	Mat18:29.11		αὐτὸν	auton	HIM	G0846	11	P-ASM		Greek	Virtually all manuscripts						
+Mat18:29	29	Mat18:29.12		λέγων·	legōn	SAYING;	G3004G	12	V-PAP-NSM		Greek	Virtually all manuscripts						
+Mat18:29	29	Mat18:29.13		μακροθύμησον	makrothumēson	DO HAVE PATIENCE	G3114	13	V-AAM-2S		Greek	Virtually all manuscripts						
+Mat18:29	29	Mat18:29.14		ἐπ᾽	ep᾽	WITH	G1909	14	PREP		Greek	Virtually all manuscripts						
+Mat18:29	29	Mat18:29.15		ἐμοί,	emoi	ME MYSELF,	G1473	15	P-1DS		Greek	Early and common manuscripts, not outlier						
+Mat18:29	29	Mat18:29.16		καὶ	kai	AND	G2532	16	CONJ		Greek	Virtually all manuscripts						
+Mat18:29	29	Mat18:29.17		πάντα	panta	ALL THINGS	G3956	17	A-APN		Greek	Common manuscripts, not early or outlier						
+Mat18:29	29	Mat18:29.18		ἀποδώσω	apodōsō	I WILL PAY	G0591	18	V-FAI-1S		Greek	Virtually all manuscripts						
+Mat18:29	29	Mat18:29.19		σοι.	soi	YOU.	G4771	19	P-2DS		Greek	Virtually all manuscripts						
+Mat18:30	30	Mat18:30.01		ὁ	ho	<THE>	G3588	1	T-NSM		Greek	Virtually all manuscripts						
+Mat18:30	30	Mat18:30.02		δὲ	de	BUT	G1161	2	CONJ		Greek	Virtually all manuscripts						
+Mat18:30	30	Mat18:30.03		οὐκ	ouk	NOT	G3756	3	PRT-N		Greek	Virtually all manuscripts						
+Mat18:30	30	Mat18:30.04		ἤθελεν,	ēthelen	HE WAS WILLING,	G2309	4	V-IAI-3S		Greek	Virtually all manuscripts						
+Mat18:30	30	Mat18:30.05		ἀλλ᾽	all᾽	BUT	G0235	5	CONJ		Greek	Virtually all manuscripts						
+Mat18:30	30	Mat18:30.06		ἀπελθὼν	apelthōn	HAVING GONE	G0565	6	V-2AAP-NSM		Greek	Virtually all manuscripts						
+Mat18:30	30	Mat18:30.07		ἔβαλεν	ebalen	HE CAST	G0906H	7	V-2AAI-3S		Greek	Virtually all manuscripts						
+Mat18:30	30	Mat18:30.08		αὐτὸν	auton	HIM	G0846	8	P-ASM		Greek	Virtually all manuscripts						
+Mat18:30	30	Mat18:30.09		εἰς	eis	INTO	G1519	9	PREP		Greek	Virtually all manuscripts						
+Mat18:30	30	Mat18:30.10		φυλακὴν	phulakēn	PRISON	G5438G	10	N-ASF		Greek	Virtually all manuscripts						
+Mat18:30	30	Mat18:30.11		ἕως	he'ōs	UNTIL	G2193	11	PREP		Greek	Virtually all manuscripts						
+Mat18:30	30	Mat18:30.12		οὗ	hou	WHAT OF HIM	G3739	12	R-GSM		Greek	Common and outlier manuscripts, not early						
+Mat18:30	30	Mat18:30.13		ἀποδῷ	apodō	HE MAY PAY	G0591	13	V-2AAS-3S		Greek	Virtually all manuscripts						
+Mat18:30	30	Mat18:30.14		τὸ	to	THAT WHICH	G3588	14	T-ASN		Greek	Virtually all manuscripts						
+Mat18:30	30	Mat18:30.15		ὀφειλόμενον.¶	opheilomenon	IS BEING OWED.	G3784	15	V-PPP-ASN		Greek	Virtually all manuscripts						
+Mat18:31	31	Mat18:31.01		Ἰδόντες	Idontes	HAVING SEEN	G1492H	1	V-2AAP-NPM		Greek	Virtually all manuscripts						
+Mat18:31	31	Mat18:31.02		οὖν	oun	THEREFORE	G3767	2	CONJ		Greek	Early manuscripts, not common or outlier						
+Mat18:31	31	Mat18:31.03		οἱ	hoi	THE	G3588	3	T-NPM		Greek	Virtually all manuscripts						
+Mat18:31	31	Mat18:31.04		σύνδουλοι	sundouloi	FELLOW SERVANTS	G4889	4	N-NPM		Greek	Virtually all manuscripts						
+Mat18:31	31	Mat18:31.05		αὐτοῦ	autou	OF HIM	G0846	5	P-GSM		Greek	Virtually all manuscripts						
+Mat18:31	31	Mat18:31.06		τὰ	ta	THE [THINGS]	G3588	6	T-APN		Greek	Virtually all manuscripts						
+Mat18:31	31	Mat18:31.07		γενόμενα	genomena	HAVING TAKEN PLACE	G1096	7	V-2ADP-APN		Greek	Virtually all manuscripts						
+Mat18:31	31	Mat18:31.08		ἐλυπήθησαν	elupēthēsan	THEY WERE GRIEVED	G3076	8	V-API-3P		Greek	Virtually all manuscripts						
+Mat18:31	31	Mat18:31.09		σφόδρα,	sphodra	DEEPLY,	G4970	9	ADV		Greek	Virtually all manuscripts						
+Mat18:31	31	Mat18:31.10		καὶ	kai	AND	G2532	10	CONJ		Greek	Virtually all manuscripts						
+Mat18:31	31	Mat18:31.11		ἐλθόντες	elthontes	HAVING GONE	G2064	11	V-2AAP-NPM		Greek	Virtually all manuscripts						
+Mat18:31	31	Mat18:31.12		διεσάφησαν	diesaphēsan	THEY NARRATED	G1285	12	V-AAI-3P		Greek	Virtually all manuscripts						
+Mat18:31	31	Mat18:31.13		τῷ	tō	TO THE	G3588	13	T-DSM		Greek	Virtually all manuscripts						
+Mat18:31	31	Mat18:31.14		κυρίῳ	kuriō	MASTER	G2962H	14	N-DSM		Greek	Virtually all manuscripts						
+Mat18:31	31	Mat18:31.15		ἑαυτῶν	he'autōn	OF THEMSELVES	G1438	15	F-3GPM		Greek	Early manuscripts, not common or outlier						
+Mat18:31	31	Mat18:31.16		πάντα	panta	ALL	G3956	16	A-APN		Greek	Virtually all manuscripts						
+Mat18:31	31	Mat18:31.17		τὰ	ta	THAT	G3588	17	T-APN		Greek	Virtually all manuscripts						
+Mat18:31	31	Mat18:31.18		γενόμενα.¶	genomena	HAVING TAKEN PLACE.	G1096	18	V-2ADP-APN		Greek	Virtually all manuscripts						
+Mat18:32	32	Mat18:32.01		Τότε	Tote	THEN	G5119	1	ADV		Greek	Virtually all manuscripts						
+Mat18:32	32	Mat18:32.02		προσκαλεσάμενος	proskalesamenos	HAVING CALLED TO	G4341	2	V-ADP-NSM		Greek	Virtually all manuscripts						
+Mat18:32	32	Mat18:32.03		αὐτὸν	auton	HIM	G0846	3	P-ASM		Greek	Virtually all manuscripts						
+Mat18:32	32	Mat18:32.04		ὁ	ho	THE	G3588	4	T-NSM		Greek	Virtually all manuscripts						
+Mat18:32	32	Mat18:32.05		κύριος	kurios	MASTER	G2962H	5	N-NSM		Greek	Virtually all manuscripts						
+Mat18:32	32	Mat18:32.06		αὐτοῦ	autou	OF HIM	G0846	6	P-GSM		Greek	Virtually all manuscripts						
+Mat18:32	32	Mat18:32.07		λέγει	legei	SAYS	G3004G	7	V-PAI-3S		Greek	Virtually all manuscripts						
+Mat18:32	32	Mat18:32.08		αὐτῷ·	autō	TO HIM;	G0846	8	P-DSM		Greek	Virtually all manuscripts						
+Mat18:32	32	Mat18:32.09		δοῦλε	doule	SERVANT	G1401	9	N-VSM		Greek	Virtually all manuscripts						
+Mat18:32	32	Mat18:32.10		πονηρέ,	ponēre	EVIL,	G4190	10	A-VSM		Greek	Virtually all manuscripts						
+Mat18:32	32	Mat18:32.11		πᾶσαν	pasan	ALL	G3956	11	A-ASF		Greek	Virtually all manuscripts						
+Mat18:32	32	Mat18:32.12		τὴν	tēn	THE	G3588	12	T-ASF		Greek	Virtually all manuscripts						
+Mat18:32	32	Mat18:32.13		ὀφειλὴν	opheilēn	DEBT,	G3782	13	N-ASF		Greek	Virtually all manuscripts						
+Mat18:32	32	Mat18:32.14		ἐκείνην	ekeinēn	THAT [ONE]	G1565	14	D-ASF		Greek	Virtually all manuscripts						
+Mat18:32	32	Mat18:32.15		ἀφῆκά	aphēka	I FORGAVE	G0863H	15	V-AAI-1S		Greek	Virtually all manuscripts						
+Mat18:32	32	Mat18:32.16		σοι	soi	YOU	G4771	16	P-2DS		Greek	Virtually all manuscripts						
+Mat18:32	32	Mat18:32.17		ἐπεὶ	epei	BECAUSE	G1893	17	CONJ		Greek	Virtually all manuscripts						
+Mat18:32	32	Mat18:32.18		παρεκάλεσάς	parekalesas	YOU BEGGED	G3870	18	V-AAI-2S		Greek	Virtually all manuscripts						
+Mat18:32	32	Mat18:32.19		με.	me	ME.	G3165	19	P-1AS		Greek	Virtually all manuscripts						
+Mat18:33	33	Mat18:33.01		οὐκ	ouk	SURELY	G3756	1	PRT-N		Greek	Virtually all manuscripts						
+Mat18:33	33	Mat18:33.02		ἔδει	edei	IT WAS NECESSARY	G1163	2	V-IAI-3S		Greek	Virtually all manuscripts						
+Mat18:33	33	Mat18:33.03		καὶ	kai	ALSO	G2532	3	CONJ		Greek	Virtually all manuscripts						
+Mat18:33	33	Mat18:33.04		σὲ	se	YOU	G4771	4	P-2AS		Greek	Virtually all manuscripts						
+Mat18:33	33	Mat18:33.05		ἐλεῆσαι	eleēsai	TO HAVE PITIED	G1653	5	V-AAN		Greek	Virtually all manuscripts						
+Mat18:33	33	Mat18:33.06		τὸν	ton	THE	G3588	6	T-ASM		Greek	Virtually all manuscripts						
+Mat18:33	33	Mat18:33.07		σύνδουλόν	sundoulon	FELLOW SERVANT	G4889	7	N-ASM		Greek	Virtually all manuscripts						
+Mat18:33	33	Mat18:33.08		σου	sou	OF YOU	G4771	8	P-2GS		Greek	Virtually all manuscripts						
+Mat18:33	33	Mat18:33.09		ὡς	hōs	AS	G5613	9	PRT		Greek	Virtually all manuscripts						
+Mat18:33	33	Mat18:33.10		κἀγὼ	kagō	ALSO I MYSELF	G1473	10	P-1NS + G2532		Greek	Virtually all manuscripts	and I		κἀγώ			
+Mat18:33	33	Mat18:33.11		σὲ	se	YOU	G4771	11	P-2AS		Greek	Virtually all manuscripts						
+Mat18:33	33	Mat18:33.12		ἠλέησα;¶	ēleēsa	PITIED?	G1653	12	V-AAI-1S		Greek	Virtually all manuscripts						
+Mat18:34	34	Mat18:34.01		Καὶ	Kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
+Mat18:34	34	Mat18:34.02		ὀργισθεὶς	orgistheis	HAVING BEEN ANGRY	G3710	2	V-APP-NSM		Greek	Virtually all manuscripts						
+Mat18:34	34	Mat18:34.03		ὁ	ho	THE	G3588	3	T-NSM		Greek	Virtually all manuscripts						
+Mat18:34	34	Mat18:34.04		κύριος	kurios	MASTER	G2962H	4	N-NSM		Greek	Virtually all manuscripts						
+Mat18:34	34	Mat18:34.05		αὐτοῦ	autou	OF HIM	G0846	5	P-GSM		Greek	Virtually all manuscripts						
+Mat18:34	34	Mat18:34.06		παρέδωκεν	paredōken	DELIVERED	G3860	6	V-AAI-3S		Greek	Virtually all manuscripts						
+Mat18:34	34	Mat18:34.07		αὐτὸν	auton	HIM	G0846	7	P-ASM		Greek	Virtually all manuscripts						
+Mat18:34	34	Mat18:34.08		τοῖς	tois	TO THE	G3588	8	T-DPM		Greek	Virtually all manuscripts						
+Mat18:34	34	Mat18:34.09		βασανισταῖς	basanistais	JAILERS	G0930	9	N-DPM		Greek	Virtually all manuscripts						
+Mat18:34	34	Mat18:34.10		ἕως	he'ōs	UNTIL	G2193	10	PREP		Greek	Virtually all manuscripts						
+Mat18:34	34	Mat18:34.11		οὗ	hou	THAT	G3739	11	R-GSM		Greek	Virtually all manuscripts						
+Mat18:34	34	Mat18:34.12		ἀποδῷ	apodō	HE MAY PAY	G0591	12	V-2AAS-3S		Greek	Virtually all manuscripts						
+Mat18:34	34	Mat18:34.13		πᾶν	pan	ALL	G3956	13	A-ASN		Greek	Virtually all manuscripts						
+Mat18:34	34	Mat18:34.14		τὸ	to	WHICH	G3588	14	T-ASN		Greek	Virtually all manuscripts						
+Mat18:34	34	Mat18:34.15		ὀφειλόμενον	opheilomenon	IS BEING OWED	G3784	15	V-PPP-ASN		Greek	Virtually all manuscripts						
+Mat18:34	34	Mat18:34.16		αὐτῷ.	autō	TO HIM.	G0846	16	P-DSM		Greek	Common and outlier manuscripts, not early						
+Mat18:35	35	Mat18:35.01		οὕτως	houtōs	THUS	G3779	1	ADV			Virtually all manuscripts						
+Mat18:35	35	Mat18:35.02		καὶ	kai	ALSO	G2532	2	CONJ			Virtually all manuscripts						
+Mat18:35	35	Mat18:35.03		ὁ	ho	THE	G3588	3	T-NSM			Virtually all manuscripts						
+Mat18:35	35	Mat18:35.04		πατήρ	patēr	FATHER	G3962	4	N-NSM-T			Virtually all manuscripts						
+Mat18:35	35	Mat18:35.05		μου	mou	OF MINE	G3165	5	P-1GS			Virtually all manuscripts						
+Mat18:35	35	Mat18:35.06		ὁ	ho	<THE>	G3588	6	T-NSM			Virtually all manuscripts						
+Mat18:35	35	Mat18:35.07		οὐράνιος	ouranios	HEAVENLY	G3770	7	A-NSM			Early manuscripts, not common or outlier						
+Mat18:35	35	Mat18:35.08		ποιήσει	poiēsei	WILL DO	G4160G	8	V-FAI-3S			Virtually all manuscripts						
+Mat18:35	35	Mat18:35.09		ὑμῖν	humin	TO YOU	G4771	9	P-2DP			Virtually all manuscripts						
+Mat18:35	35	Mat18:35.10		ἐὰν	ean	ONLY	G1437	10	COND			Virtually all manuscripts						
+Mat18:35	35	Mat18:35.11		μὴ	mē	UNLESS	G3361	11	PRT-N			Virtually all manuscripts						
+Mat18:35	35	Mat18:35.12		ἀφῆτε	aphēte	YOU MAY FORGIVE	G0863H	12	V-2AAS-2P			Virtually all manuscripts						
+Mat18:35	35	Mat18:35.13		ἕκαστος	hekastos	EACH	G1538	13	A-NSM			Virtually all manuscripts						
+Mat18:35	35	Mat18:35.14		τῷ	tō	THE	G3588	14	T-DSM			Virtually all manuscripts						
+Mat18:35	35	Mat18:35.15		ἀδελφῷ	adelphō	BROTHER	G0080	15	N-DSM			Virtually all manuscripts						
+Mat18:35	35	Mat18:35.16		αὐτοῦ	autou	OF HIM	G0846	16	P-GSM			Virtually all manuscripts						
+Mat18:35	35	Mat18:35.17		ἀπὸ	apo	FROM	G0575	17	PREP			Virtually all manuscripts						
+Mat18:35	35	Mat18:35.18		τῶν	tōn	THE	G3588	18	T-GPF			Virtually all manuscripts						
+Mat18:35	35	Mat18:35.19		καρδιῶν	kardiōn	HEART	G2588	19	N-GPF			Virtually all manuscripts						
+Mat18:35	35	Mat18:35.20		ὑμῶν	humōn	OF YOU	G4771	20	P-2GP			Virtually all manuscripts						
+Mat18:35	35	Mat18:35.21		τὰ	ta	THE	G3588	21	T-APN			Common manuscripts, not early or outlier						
+Mat18:35	35	Mat18:35.22		παραπτώματα	paraptōmata	TRESPASSES	G3900	22	N-APN			Common manuscripts, not early or outlier						
+Mat18:35	35	Mat18:35.23		αὐτῶν.¶	autōn	OF THEM.	G0846	23	P-GPM			Common manuscripts, not early or outlier						
