@@ -1,6 +1,6 @@
 # Bible Plan Phase 1: Baseline And Source Inventory
 
-Part of [Bible Plan: December 2026](Bible-Plan-December-2026.md). Progress log: [Bible-Plan-December-2026-Progress.md](Bible-Plan-December-2026-Progress.md). Upstream difference review: [Bible-Plan-Phase1-Upstream-Review.md](Bible-Plan-Phase1-Upstream-Review.md).
+Upstream difference review: [Bible-Plan-Phase1-Upstream-Review.md](Bible-Plan-Phase1-Upstream-Review.md).
 
 Recorded 2026-12-14 at workspace commit `a80cbc25`. This is a factual record, not a legal opinion or approval to publish. Rights notes below summarize the license text we found. A human must confirm them before anything changes on the public site.
 

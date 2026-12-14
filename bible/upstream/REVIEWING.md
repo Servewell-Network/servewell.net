@@ -27,10 +27,6 @@ npm run phasing && npm run test:phasing
 
 Decisions are logged in `bible/upstream/history.tsv`. Items whose target changed since the review was written are left pending and marked stale.
 
-## Asking Claude To Review
-
-From a checkout of the pull request branch, ask Claude Code something like: "Review the upstream update pull request: read bible/upstream/REVIEWING.md, check each pending item in the review file against the verse context in bible/text, set decisions with a short `note` explaining each, and list anything you are unsure about for me." Then check its decisions before running the apply command. Linguistic and theological judgments remain yours.
-
 ## Files
 
 - `last-import.json`: STEP commit, file checksums, and BSB checksum of the last import. Only the tool writes it.

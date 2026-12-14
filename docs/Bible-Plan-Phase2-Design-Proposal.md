@@ -1,6 +1,6 @@
 # Bible Plan Phase 2: Design Proposal For An Editable Canonical Source
 
-Part of [Bible Plan: December 2026](Bible-Plan-December-2026.md). Builds on [Phase 1 findings](Bible-Plan-Phase1-Upstream-Review.md). **Status (2026-12-14):** design approved; TSV format chosen. Steps 1–6 below are implemented: importer, adapter and parity (byte-identical for all 1,189 chapters), the upstream workflow (replay-tested on the 2026-11 refresh), the build switch to `bible/`, and protection (the build never writes into `bible/`). Remaining decisions are marked **Decision**.
+Builds on [Phase 1 findings](Bible-Plan-Phase1-Upstream-Review.md). **Status (2026-12-14):** design approved; TSV format chosen. Steps 1–6 below are implemented: importer, adapter and parity (byte-identical for all 1,189 chapters), the upstream workflow (replay-tested on the 2026-11 refresh), the build switch to `bible/`, and protection (the build never writes into `bible/`). Remaining decisions are marked **Decision**.
 
 ## The Idea In One Paragraph
 

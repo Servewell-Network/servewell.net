@@ -22,6 +22,25 @@ This directory is the source of truth for the ServeWell.Net Literal Bible and th
 - **Alignment columns:** `morpheme` is the primary linked morpheme (`None` means deliberately unlinked). `resolved` lists confirmed one-to-many links joined by `+`. `candidates` lists unresolved alternatives joined by `+`.
 - Check an edit with `npm run phasing` (or `npm run p1-canonical` for just the JSON) and `npm run test:phasing`.
 
+## Edit Lists
+
+For many small corrections at once, write an edit list and apply it:
+
+```sh
+npm run bible:apply-edits -- edits.tsv --dry-run   # report only
+npm run bible:apply-edits -- edits.tsv             # apply, then: npm run phasing && npm run test:phasing
+```
+
+An edit list is a TSV file with the header `id	field	current	new	note`:
+
+- `id`: a permanent row id, such as `Gen1:1.3` (original morpheme) or `Gen1:1.t5` (traditional English word).
+- `field`: a column of that row's file, such as `english` for a literal gloss or `text` for a traditional word.
+- `current`: the value expected now. If the source has a different value, the edit is skipped and reported as stale.
+- `new`: the replacement value.
+- `note`: a comment for reviewers. It is not stored.
+
+Values use the same escapes as the source files. Edits that are already applied are reported as unchanged, so a list can be applied more than once. Review the resulting diff before committing.
+
 ## Sources And Licenses
 
 - Original-language text, glosses, grammar, and lexicon data are adapted from [STEPBible Data](https://github.com/STEPBible/STEPBible-Data) by Tyndale House, Cambridge, licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We have changed it (reformatted, corrected, and edited); see git history and `corrections/`.

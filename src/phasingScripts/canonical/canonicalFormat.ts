@@ -1,4 +1,4 @@
-// Canonical Bible source format (Phase 2 of docs/Bible-Plan-December-2026.md).
+// Canonical Bible source format (see bible/README.md).
 //
 // Layout of a canonical directory:
 //   chapters.tsv                         one row per chapter (metadata, in build order)

@@ -1,6 +1,6 @@
 // Quarterly upstream update: download the latest STEPBible-Data files and BSB tables, compare them with the
 // last import (bible/upstream/last-import.json), and merge upstream changes into bible/ as described in
-// upstreamMerge.ts. Writes a Markdown report and, when needed, a review file for a person or Claude.
+// upstreamMerge.ts. Writes a Markdown report and, when needed, a review file for anything that needs a decision.
 //
 // Usage: npm run upstream:update -- [--dry-run] [--force] [--from-dir <dir>] [--work-dir <dir>] [--report <file>]
 //   --dry-run   merge into a copy of bible/ in the work directory; the repository is not modified

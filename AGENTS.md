@@ -67,6 +67,7 @@ It is intended for both human contributors and AI coding agents.
 ## Change Placement Guide
 
 - Canonical Bible source and its format: `bible/`, `src/phasingScripts/canonical/*`, `src/phasingScripts/phase1FromCanonical.ts`
+- Bulk text corrections (edit lists): `src/phasingScripts/canonical/applyEditList.ts`, documented in `bible/README.md`
 - Upstream refresh workflow: `src/phasingScripts/canonical/upstreamUpdate.ts`, `upstreamMerge.ts`, `applyUpstreamReview.ts`, `.github/workflows/bible-upstream-update.yml`, `bible/upstream/REVIEWING.md`
 - Upstream source parsing logic: `src/phasingScripts/phase1aTo2.ts`, `src/phasingScripts/phase1bTo2.ts`
 - Review tooling and supplement management: `src/phasingScripts/generateAlignmentDoubleCheck.ts`, `src/phasingScripts/applyAlignmentReviewSelections.ts`

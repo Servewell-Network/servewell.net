@@ -1,6 +1,6 @@
 # Bible Plan Phase 1: Review Of The Upstream Refresh
 
-Part of [Bible Plan: December 2026](Bible-Plan-December-2026.md). Inputs and reproduction: [Bible-Plan-Phase1-Baseline-And-Sources.md](Bible-Plan-Phase1-Baseline-And-Sources.md).
+Inputs and reproduction: [Bible-Plan-Phase1-Baseline-And-Sources.md](Bible-Plan-Phase1-Baseline-And-Sources.md).
 
 **Question:** if we update to the latest STEP data (commit `5de0a47f`, 2026-11-02) and Berean's current `bsb_tables.tsv` (fetched 2026-12-14), what changes on the site, and should we accept it?
 
