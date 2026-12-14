@@ -4,6 +4,8 @@ Part of [Bible Plan: December 2026](Bible-Plan-December-2026.md). Inputs and rep
 
 **Question:** if we update to the latest STEP data (commit `5de0a47f`, 2026-11-02) and Berean's current `bsb_tables.tsv` (fetched 2026-12-14), what changes on the site, and should we accept it?
 
+**Outcome (2026-12-14):** adopted on branch `bible-plan-dec-2026` with the two fixes below. "dimish" is handled by `bible/corrections/root-glosses.tsv`, and Gen 35:18 by a manual supplement entry. All 14 unused keys were removed; output is unchanged.
+
 **Short answer:** almost all of it is a correction worth taking. Two items should not go through unchanged: an upstream typo in the Hebrew lexicon and one alignment regression in Genesis 35:18. Nothing has been adopted; the refreshed data exists only in `Bible-plan-baselines/2026-12-14-upstream-rebuild/`.
 
 Raw field-level report: `/Users/mreese/Documents/Bible-plan-baselines/2026-12-14-upstream-comparison.json` (1,628 field differences in 296 of 1,189 chapters).
@@ -49,10 +51,9 @@ All 14 are in `bsb_supplement_auto_high.json` (automatic suggestions), none in t
 
 | Keys | Finding | Recommendation |
 |---|---|---|
-| `1Ki20:3#13-mine`, `1Ki20:3#21-mine`, `Amo6:5#14-own`, `Deu25:5#31-his`, `Gen48:5#22-mine`, `Gen48:5#28-mine`, `Isa50:4#33-my`, `Jdg7:1#32-them` | Off by one position. The aligner already produces exactly the morpheme each key wanted. | Harmless; safe to delete or re-key. |
-| `1Ki4:11#14-his` | Off by one. Wanted `.14`; aligner currently gives `.13`. | Human check of which is right. |
-| `1Sa25:40#19-his` | Off by one. Wanted `.21`; aligner currently gives `.25`. | Human check. |
-| `Oba1:8#31-us`, `Oba1:12#55-it`, `Oba1:12#65-i`, `Oba1:13#65-them` | Positions beyond the end of the verse; the words aren't at those places. Probably generated from an older text or a different verse grouping. | Human check of the three Obadiah verses, then delete or replace. |
+| `1Ki20:3#13-mine`, `1Ki20:3#21-mine`, `Amo6:5#14-own`, `Deu25:5#31-his`, `Gen48:5#22-mine`, `Gen48:5#28-mine`, `Isa50:4#33-my`, `Jdg7:1#32-them` | Off by one position. The aligner already produces exactly the morpheme each key wanted. | Removed; output unchanged. |
+| `1Ki4:11#14-his`, `1Sa25:40#19-his` | Off by one. On closer inspection, the aligner already links "his" to both morphemes of לוֹ (`ResolvedOriginalMorphemeIds`), which includes what the key wanted. | Removed; output unchanged. |
+| `Oba1:8#31-us`, `Oba1:12#55-it`, `Oba1:12#65-i`, `Oba1:13#65-them` | Positions beyond the end of the verse; the words aren't at those places. Probably generated from an older text or a different verse grouping. | Removed; current alignments in those verses are reasonable. |
 
 The underlying lesson for Phase 2: keys based on array position break silently when upstream inserts or removes a token. That happened here, and it will happen again with C, D, and E above, which all shift positions.
 

@@ -53,6 +53,8 @@ The Bible pipeline itself does not read TVTMS. A copy is in the snapshot under `
 
 ## 2. Commentary Sources (Gitignored, `tmpSources/free/`)
 
+> **Update 2026-12-14:** `scripts/commentary-rights.mjs` removed all copyright-restricted rows (Sefaria merged text, C.S. Lewis, Tolkien, Douglas Wilson, and Google Books modern translations; 26,026 rows) from the working copy and from the snapshot copy. It labels the remaining rows `public-domain` or `unverified` in a `commentary_rights` table, and the local query tool returns only public-domain rows by default. Sefaria is now re-imported only from per-book versions that Sefaria marks Public Domain or CC0. Correction to the table below: Sefaria licenses the Judaica Press, Metsudah, and Chavel translations as CC-BY (usable with attribution). The problem was merged files mixing them with CC-BY-NC and unknown-license text. Re-verify the snapshot with `2026-12-14.after-rights-cleanup.sha256.json`; the original manifest no longer matches because of this cleanup.
+
 None of these are used by the published site yet. **The folder name `free/` is not accurate for all of its contents.**
 
 | Source | File(s) | SHA-256 | Rights status |

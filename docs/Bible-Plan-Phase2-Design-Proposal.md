@@ -1,6 +1,6 @@
 # Bible Plan Phase 2: Design Proposal For An Editable Canonical Source
 
-Part of [Bible Plan: December 2026](Bible-Plan-December-2026.md). Builds on [Phase 1 findings](Bible-Plan-Phase1-Upstream-Review.md). **Status: proposal for review. Nothing here has been implemented.** Decisions needing your input are marked **Decision**.
+Part of [Bible Plan: December 2026](Bible-Plan-December-2026.md). Builds on [Phase 1 findings](Bible-Plan-Phase1-Upstream-Review.md). **Status (2026-12-14):** design approved; TSV format chosen. Steps 1–3 below (importer, adapter, parity) are implemented and pass with byte-identical output for all 1,189 chapters. Remaining decisions are marked **Decision**.
 
 ## The Idea In One Paragraph
 
@@ -14,41 +14,35 @@ Today, every build re-derives the Bible from upstream files (STEP, BSB) and re-r
 4. **Public identifiers leak.** Morpheme IDs appear in popovers ("Instance ID"); verse keys anchor reader commentary submissions in the database; word-page URLs (`/words/diminish_2`) are derived from glosses and collision order, so a gloss typo would move a public URL.
 5. **Most of the 943 MB of Phase 2 JSON is repetition.** Across 682,563 morphemes, grammar fields are fully determined by 2,136 grammar codes and most lexicon fields by 17,308 Strong's entries. Per-morpheme data is ~9 fields. Estimated canonical size: ~100 MB, less than the ~190 MB of STEP and BSB files already tracked in git.
 
-## Proposed Layout
+## Layout (As Implemented)
 
 ```
-bible/                                  # new canonical source (tracked)
-  README.md                             # editing rules, field meanings
-  upstream-baseline.json                # exactly which upstream files/commits/checksums we last imported
-  lexicon/hebrew.tsv, greek.tsv         # one row per Strong's ID: glosses, transliteration, definitions
-  grammar/hebrew.tsv, greek.tsv         # one row per grammar code: readable expansions
-  text/01-Gen/Gen001.tsv …              # one file per chapter: morphemes, then traditional words
-  corrections.tsv                       # optional: tiny overrides of upstream-derived fields with reason + reviewer
-  history/                              # review decisions log (who, when, why) for accepted/rejected upstream suggestions
-src/step-Phase1a/, bsb_tables.tsv       # stay, unchanged, as the recorded upstream baseline (read-only)
+chapters.tsv                           one row per chapter: metadata, in build order
+lexicon.tsv                            one row per Strong's ID (17,308): default root gloss, root transliteration, root script, substitution, sense
+grammar.tsv                            one row per grammar code (2,135): readable expansion
+text/01-Gen/Gen001.original.tsv        one row per original-language morpheme
+text/01-Gen/Gen001.traditional.tsv     one row per traditional English word, heading, footnote, cross-reference, or paragraph marker
 ```
 
-**Decision: file format.** Recommendation: **tab-separated, one row per morpheme / per English word**, same style as STEP's own files. Each word edit is then a one-line git diff, files open in a spreadsheet, and moderators' tools can patch one row. Alternative: JSON Lines (better for nested fields like many-to-many alignments, worse in spreadsheets). Many-to-many alignments fit in TSV as a `+`-joined ID column, which is how STEP already does it.
+Code: `src/phasingScripts/canonical/` (`canonicalFormat.ts`, `importToCanonical.ts`, `canonicalToPhase2.ts`); `npm run canonical:import -- <phase2-docs> <new-dir>` and `npm run canonical:export -- <canonical-dir> <docs-out>`. Tests: `test/canonical-format.spec.ts`. Full import: 682,558 morpheme rows, 775,846 traditional rows, 114 MB.
 
-Chapter file sketch, using real Genesis 1:1 data (fields abbreviated; `source` stores the short code, expanded at build time):
+Cell rules: tab, newline, CR, and backslash are escaped (`\t \n \r \\`). An empty cell means absent for optional fields. In the lexicon columns of `original.tsv`, an empty cell means "same as lexicon.tsv" and `\-` means "absent for this word". Editing a row in `lexicon.tsv` therefore changes every occurrence that uses the default, while occurrence-specific glosses (1,291 rows) keep their own value.
+
+Real Genesis 1:1 rows (columns abbreviated):
 
 ```
-#morphemes
-id          word  script      translit  gloss        strongs  code     source
-Gen1:1.1    1     בְּ          be.       in           H9003    HR       L
-Gen1:1.2    1     רֵאשִׁ֖ית     re.Shit   beginning    H7225G   Ncfsa    L
-Gen1:1.3    2     בָּרָ֣א       ba.Ra'    he created   H1254A   HVqp3ms  L
-Gen1:1.4    3     אֱלֹהִ֑ים     'E.lo.Him God          H0430G   HNcmpa   L
-#traditional
-id          order  text        morphemes            status
-Gen1:1.t1   1      In          Gen1:1.1             accepted
-Gen1:1.t2   2      the         ?Gen1:1.6|Gen1:1.10  ambiguous
-Gen1:1.t3   3      beginning   Gen1:1.2             accepted
-Gen1:1.t4   4      God         Gen1:1.4             accepted
-Gen1:1.t5   5      created     Gen1:1.3             accepted
+#original.tsv
+verse   id        word script     translit english   strongs ordinal grammar_code language source                              root_gloss …
+Gen1:1  Gen1:1.1  1    בְּ         be.      IN        H9003   1       HR           Hebrew   Common Masoretic (e.g., Leningrad)
+Gen1:1  Gen1:1.2  1    רֵאשִׁ֖ית    re.Shit  BEGINNING H7225G  2       Ncfsa        Hebrew   Common Masoretic (e.g., Leningrad)
+#traditional.tsv
+verse   id         kind        text           strongs morpheme  resolved  candidates
+Gen1:1  Gen1:1.t1  Heading     The Creation
+Gen1:1  Gen1:1.t4  word        In             H7225   Gen1:1.1
+Gen1:1  Gen1:1.t5  word        the            H7225                       Gen1:1.6+Gen1:1.10
 ```
 
-`?a|b` marks today's "candidate" alignments (`OriginalMorphemeIds`) as unresolved, distinct from resolved one-to-many links written `a+b`.
+`resolved` holds confirmed one-to-many links; `candidates` holds today's unresolved alternatives. They are kept in separate columns so the two are never confused.
 
 ## Stable Identifiers
 
@@ -77,9 +71,9 @@ The Phase 1 refresh is a ready-made test case with known answers: the workflow s
 
 ## Migration Steps (Each Reversible)
 
-1. **Importer** (new script): approved baseline Phase 2 JSON + current supplements → `bible/` in a staging directory. Report every field it could not place.
-2. **Adapter** (new script): `bible/` → the existing Phase 2 JSON contract (`phase2Types.ts` unchanged), so `p2-3`, word pages, and the site need no changes.
-3. **Parity check:** adapter output vs current Phase 2 JSON using `scripts/compare-bible-baselines.mjs`. Target: **byte-identical** for all 1,189 chapters. This is achievable because nothing semantic changes.
+1. **Importer** (done: `importToCanonical.ts`): approved baseline Phase 2 JSON + current supplements → `bible/` in a staging directory. Report every field it could not place.
+2. **Adapter** (done: `canonicalToPhase2.ts`): `bible/` → the existing Phase 2 JSON contract (`phase2Types.ts` unchanged), so `p2-3`, word pages, and the site need no changes.
+3. **Parity check** (done, byte-identical for all 1,189 chapters): adapter output vs current Phase 2 JSON using `scripts/compare-bible-baselines.mjs`. Target: **byte-identical** for all 1,189 chapters. This is achievable because nothing semantic changes.
 4. **Upstream workflow** (above), tested on the 2026-11 refresh.
 5. **Switch** the build to `bible/` → adapter → existing Phase 3. Keep `npm run p1a-2`/`p1b-2` working as a documented rollback path for at least one release.
 6. **Protect:** the build never writes into `bible/`; only the importer (one-time) and the review tool do.
@@ -88,7 +82,7 @@ The existing aligner and review tools (`generateAlignmentDoubleCheck.ts`, `apply
 
 ## Ordering Question
 
-**Decision: adopt the upstream refresh before or after the flip?**
+**Decided: before.** The refresh was adopted in the current pipeline on 2026-12-14 (see the progress log). The considerations were:
 
 - **Before (recommended if Phase 2 won't start for weeks):** adopt the refresh in the current pipeline now (with the two fixes from the review). Visible errors like "NOT NATIONS" and `{Amaziah]` get fixed soon. The flip then imports already-corrected data.
 - **After (recommended if Phase 2 starts now):** import today's baseline, then use the refresh as the first real run of the new workflow, with known expected results.
