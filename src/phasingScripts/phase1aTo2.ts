@@ -7,9 +7,11 @@ import ancientDocNames from './phase1To2/ancientDocNames.json' with { type: 'jso
 import { fileURLToPath } from 'node:url';
 import { dirname } from 'node:path';
 import { Chapter, Morpheme, Snippet } from './phase1To2/phase2Types';
+import { loadRootGlossCorrector } from './phase1To2/rootGlossCorrections';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
+const rootGlossCorrector = loadRootGlossCorrector();
 
 const pathToPhase1a = path.join(__dirname, '../step-Phase1a/');
 const pathToPhase2 = path.join(__dirname, '../json-Phase2/');
@@ -117,6 +119,9 @@ async function main() {
   await processStepFile(file4);
   await processStepFile(file5, 'NT');
   await processStepFile(file6, 'NT');
+  for (const stale of rootGlossCorrector.staleCorrections()) {
+    console.warn(`Root gloss correction for ${stale.strongs} no longer matches upstream ("${stale.upstreamValue}"); review and retire it in bible/corrections/root-glosses.tsv`);
+  }
 }
 
 async function processStepFile(fileName: string, isNt?: string) {
@@ -227,7 +232,7 @@ function processGreekWord(currentChapter: Partial<Chapter>, currentSnippet: Snip
     Source: getGreekSourceName(source),
     OriginalMorphemeTransliteration: translit,
     OriginalRootScript: origRoot,
-    EnglishRootTranslation: engRoot,
+    EnglishRootTranslation: engRoot === undefined ? engRoot : rootGlossCorrector.correct(strongs, engRoot),
     ...(rootTranslit ? { OriginalRootTransliteration: rootTranslit } : {}),
   };
   applyMorphologyDefinition(morpheme, grammarCode, greekMorphologyDefinitions, 'Greek');
@@ -305,7 +310,7 @@ function createMorphemeFromSemiticWord(
     returnable.OriginalMorphemeTransliteration = fields[SemiticWord.Transliteration];
   }
   if (engRoot) {
-    returnable.EnglishRootTranslation = engRoot;
+    returnable.EnglishRootTranslation = rootGlossCorrector.correct(strongs, engRoot);
   }
   const rootTranslit = lexiconRootTranslit(strongs);
   if (rootTranslit) {

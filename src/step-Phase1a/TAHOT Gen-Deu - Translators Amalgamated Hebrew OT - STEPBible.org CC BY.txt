@@ -7,16 +7,16 @@ TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt
 																
 	==============================================================															
 	Data created by www.STEPBible.org based on work at Tyndale House Cambridge (CC BY 4.0)															
-	==============================================================															
-	This licence allows you to:															
-	* Include any part of this data in software or publications without requesting permission 															
-	* Download the data and reformat it for your application, without changing the data															
-	* Send any proposed corrections to STEPBibleATGmail.com. to be verified 															
-	  (You MAY make changes yourself, but you should include a note of changes that can be viewed by those who use your new data)															
-	* Refer others to github.com/STEPBible as the source of the data. Please do not redistribute it yourself. 															
-	  (Updates or corrections are easier to implement when the data is distributed from a single source)															
-	* We'd love to hear about your project when you make it available. Email us at STEPBibleATGmail.com..															
-	==============================================================															
+	==============================================================												
+	This licence allows you to:												
+	* Include any part of this data in software or publications and send it to AI servers  without requesting permission 												
+	* Download the data and reformat it for your application												
+	* Send any proposed corrections to STEPBible@Gmail.com to be verified 												
+	  (You MAY make changes yourself, but you should include a note of changes that can be viewed by those who use your new data)												
+	* Attribute the data to Tyndale House and STEPBible.org, and include a link to STEPBible.github.io/STEPBible-Data as the source of this data. 												
+	 Please do not post copies of this data file elsewhere, so that this remains the single up-to-date source"												
+	* We'd love to hear about your project and add it to our Partners Page when you make it available. Email us at STEPBible@Gmail.com.												
+	==============================================================												
 																
 Translators Amalgamated Hebrew OT tagged with disambiguated Strongs extended for BDB including tags for prefixes & suffixes, with ETCBC morphology																
 This data is based on the exact Leningrad codex. Divergences from other important Hebrew manuscripts are recorded as variants. (see the list of abbreviaitons below). Each verse is displayed as word-per-line and also in  interlinear format. 
@@ -38932,7 +38932,7 @@ Exo.5.8#08=L	שִׁלְשֹׁם֙	shil.Shom	three days ago	{H8032}	HNcmsa			H803
 Exo.5.8#09=L	תָּשִׂ֣ימוּ	ta.Si.mu	you will place	{H7760H}	HVqi2mp			H7760H			{H7760H=שׂוּם=: put»to set:2_put;_give}					
 Exo.5.8#10=L	עֲלֵי/הֶ֔ם	'a.lei./Hem	on/ them	{H5921A}/H9038	HRd/Sp3mp			H5921A_A			{H5921A=עַל=upon}/H9038=Op3m=them					
 Exo.5.8#11=L	לֹ֥א	lo'	not	{H3808}	HTn			H3808			{H3808=לֹא=not}					
-Exo.5.8#12=L	תִגְרְע֖וּ	tig.re.'U	you will diminish	{H1639}	HVqi2mp			H1639			{H1639=גָּרַע=to diminish}					
+Exo.5.8#12=L	תִגְרְע֖וּ	tig.re.'U	you will diminish	{H1639}	HVqi2mp			H1639			{H1639=גָּרַע=to dimish}					
 Exo.5.8#13=L	מִמֶּ֑/נּוּ	mi.Me./nu	from/ it	{H4480A}/H9033	HRd/Sp3ms			H4480A			{H4480A=מִן־=from}/H9033=Os3m=him					
 Exo.5.8#14=L	כִּֽי\־	ki-	for	{H3588A}\H9014	HTc			H3588A			{H3588A=כִּי=for}\H9014=־=link					
 Exo.5.8#15=L	נִרְפִּ֣ים	nir.Pim	[are] idle	{H7503}	HVNrmpa			H7503			{H7503=רָפָה=to slacken}					
@@ -39008,7 +39008,7 @@ Exo.5.11#06=L	מֵ/אֲשֶׁ֖ר	me./'a.Sher	from/ where	H9006/{H0834C}	HR/Tr		
 Exo.5.11#07=L	תִּמְצָ֑אוּ	tim.Tza.'u	you will find [it]	{H4672}	HVqi2mp			H4672			{H4672=מָצָא=to find}					
 Exo.5.11#08=L	כִּ֣י	ki	for	{H3588A}	HTc			H3588A			{H3588A=כִּי=for}					
 Exo.5.11#09=L	אֵ֥ין	'ein	not	{H0369}	HNcmsc			H0369			{H0369=אַ֫יִן=nothing}					
-Exo.5.11#10=L	נִגְרָ֛ע	nig.Ra'	[is] diminished	{H1639}	HVNrmsa			H1639			{H1639=גָּרַע=to diminish}					
+Exo.5.11#10=L	נִגְרָ֛ע	nig.Ra'	[is] diminished	{H1639}	HVNrmsa			H1639			{H1639=גָּרַע=to dimish}					
 Exo.5.11#11=L	מֵ/עֲבֹדַתְ/כֶ֖ם	me./'a.vo.dat./Khem	from/ labor/ your	H9006/{H5656I}/H9026	HR/Ncfsc/Sp2mp			H5656I			H9006=מ=from/{H5656I=עֲבֹדָה=: work»service:3_work;_labour}/H9026=Pp2m=your					
 Exo.5.11#12=L	דָּבָֽר\׃	da.Var	anything	{H1697I}\H9016	HNcmsa			H1697I			{H1697I=דָּבָר=: thing»word:3_thing;_matter}\H9016=׃=verseEnd					
 																
@@ -39189,7 +39189,7 @@ Exo.5.19#05=L	אֹתָ֖/ם	'o.Ta/m	<obj.>/ themselves	{H0853}/H9038	HTo/Sp3mp		
 Exo.5.19#06=L	בְּ/רָ֣ע	be./Ra'	in/ trouble	H9003/{H7451B}	HR/Aamsa			H7451B			H9003=ב=in/{H7451B=רַע=evil}					
 Exo.5.19#07=L	לֵ/אמֹ֑ר	le./Mor	<to>/ saying	H9005/{H0559}	HR/Vqcc			H0559			H9005=ל=to/{H0559=אָמַר=to say}					
 Exo.5.19#08=L	לֹא\־	lo'-	not	{H3808}\H9014	HTn			H3808			{H3808=לֹא=not}\H9014=־=link					
-Exo.5.19#09=L	תִגְרְע֥וּ	tig.re.'U	you will diminish	{H1639}	HVqi2mp			H1639			{H1639=גָּרַע=to diminish}					
+Exo.5.19#09=L	תִגְרְע֥וּ	tig.re.'U	you will diminish	{H1639}	HVqi2mp			H1639			{H1639=גָּרַע=to dimish}					
 Exo.5.19#10=L	מִ/לִּבְנֵי/כֶ֖ם	mi./liv.nei./Khem	from/ bricks/ your	H9006/{H3843}/H9026	HR/Ncmpc/Sp2mp			H3843			H9006=מ=from/{H3843=לְבֵנָה=brick}/H9026=Pp2m=your					
 Exo.5.19#11=L	דְּבַר\־	de.var-	a matter of	{H1697I}\H9014	HNcmsc			H1697I			{H1697I=דָּבָר=: thing»word:3_thing;_matter}\H9014=־=link					
 Exo.5.19#12=L	י֥וֹם	Yom	a day	{H3117J}	HNcmsa			H3117J_A			{H3117J=יוֹם=: daily»day:4_daily;_regularly}					
@@ -50179,7 +50179,7 @@ Exo.21.10#05=L	שְׁאֵרָ֛/הּ	she.'e.Ra/h	food/ her	{H7607}/H9024	HNcmsc/
 Exo.21.10#06=L	כְּסוּתָ֥/הּ	ke.su.Ta/h	covering/ her	{H3682}/H9024	HNcfsc/Sp3fs			H3682			{H3682=כְּסוּת=covering}/H9024=Ps3f=her					
 Exo.21.10#07=L	וְ/עֹנָתָ֖/הּ	ve./'o.na.Ta/h	and/ right to intercourse/ her	H9002/{H5772}/H9024	HC/Ncfsc/Sp3fs			H5772			H9002=ו=and/{H5772=עֹנָה=cohabitation}/H9024=Ps3f=her					
 Exo.21.10#08=L	לֹ֥א	lo'	not	{H3808}	HTn			H3808			{H3808=לֹא=not}					
-Exo.21.10#09=L	יִגְרָֽע\׃	yig.Ra'	he will reduce	{H1639}\H9016	HVqi3ms			H1639			{H1639=גָּרַע=to diminish}\H9016=׃=verseEnd					
+Exo.21.10#09=L	יִגְרָֽע\׃	yig.Ra'	he will reduce	{H1639}\H9016	HVqi3ms			H1639			{H1639=גָּרַע=to dimish}\H9016=׃=verseEnd					
 																
 # Exo.21.11	ve.'im- (וְאִם־)	she.Lash- (שְׁלָ֨שׁ־)	'E.leh (אֵ֔לֶּה)	lo' (לֹ֥א)	ya.'a.Seh (יַעֲשֶׂ֖ה)	Lah (לָ֑הּ)	ve.ya.tze.'Ah (וְיָצְאָ֥ה)	chi.Nam (חִנָּ֖ם)	'ein (אֵ֥ין)	Ka.sef (כָּֽסֶף׃ ס)						
 #_Translation	and/ if	three [things]	these	not	he will do	for <the>/ her	and/ she will go out	without paying	not	money						
@@ -85938,7 +85938,7 @@ Lev.27.18#14=L	הַ/נּ֣וֹתָרֹ֔ת	ha./No.ta.Rot	which/ remain	H9009/{H3
 Lev.27.18#15=L	עַ֖ד	'ad	until	{H5704}	HR			H5704			{H5704=עַד=till}					
 Lev.27.18#16=L	שְׁנַ֣ת	she.Nat	[the] year of	{H8141}	HNcfsc			H8141_B			{H8141=שָׁנָה=year}					
 Lev.27.18#17=L	הַ/יֹּבֵ֑ל	hai./yo.Vel	the/ jubilee	H9009/{H3104}	HTd/Ncmsa			H3104_B			H9009=ה=the/{H3104=יוֹבֵל=jubilee|horn}					
-Lev.27.18#18=L	וְ/נִגְרַ֖ע	ve./nig.Ra'	and/ it will be deducted	H9001/{H1639}	Hc/VNq3ms			H1639			H9001=ו=&/{H1639=גָּרַע=to diminish}					
+Lev.27.18#18=L	וְ/נִגְרַ֖ע	ve./nig.Ra'	and/ it will be deducted	H9001/{H1639}	Hc/VNq3ms			H1639			H9001=ו=&/{H1639=גָּרַע=to dimish}					
 Lev.27.18#19=L	מֵֽ/עֶרְכֶּֽ/ךָ\׃	Me./'er.Ke./kha	from/ valuation/ your	H9006/{H6187}/H9021\H9016	HR/Ncmsc/Sp2ms			H6187			H9006=מ=from/{H6187=עֵ֫רֶךְ=valuation}/H9021=Ps2m=your\H9016=׃=verseEnd					
 																
 # Lev.27.19	ve.'im- (וְאִם־)	ga.'Ol (גָּאֹ֤ל)	yig.'Al (יִגְאַל֙)	'et- (אֶת־)	ha.sa.Deh (הַשָּׂדֶ֔ה)	ha.mak.Dish (הַמַּקְדִּ֖ישׁ)	'o.To (אֹת֑וֹ)	Ve.ya.saf (וְ֠יָסַף)	cha.mi.Shit (חֲמִשִׁ֧ית)	ke.sef- (כֶּֽסֶף־)						
@@ -94429,7 +94429,7 @@ Num.9.7#06=L	טְמֵאִ֖ים	te.me.'Im	[are] unclean	{H2931}	HAampa			H2931		
 Num.9.7#07=L	לְ/נֶ֣פֶשׁ	le./Ne.fesh	to/ a corpse of	H9005/{H5315M}	HR/Ncfsc			H5315M			H9005=ל=to/{H5315M=נֶ֫פֶשׁ=: dead»soul:7_dead}					
 Num.9.7#08=L	אָדָ֑ם	'a.Dam	a person	{H0120G}	HNcmsa			H0120G			{H0120G=אָדָם=man}					
 Num.9.7#09=L	לָ֣/מָּה	La./mah	<to>/ why?	H9005/{H4100}	HR/Pi			H4100			H9005=ל=to/{H4100=מָה=what?}					
-Num.9.7#10=L	נִגָּרַ֗ע	ni.ga.Ra'	are we restrained	{H1639}	HVNi1cp			H1639			{H1639=גָּרַע=to diminish}					
+Num.9.7#10=L	נִגָּרַ֗ע	ni.ga.Ra'	are we restrained	{H1639}	HVNi1cp			H1639			{H1639=גָּרַע=to dimish}					
 Num.9.7#11=L	לְ/בִלְתִּ֨י	le./vil.Ti	to/ not	H9005/{H1115}	HR/Ncbsa			H1115			H9005=ל=to/{H1115=בִּלְתִּי=lest}					
 Num.9.7#12=L	הַקְרִ֜ב	hak.Riv	to bring near	{H7126H}	HVhcc			H7126H			{H7126H=קָרַב=: bring»to present:2_bring;_offer}					
 Num.9.7#13=L	אֶת\־	'et-	<obj.>	{H0853}\H9014	HTo			H0853			{H0853=אֵת=[Obj.]}\H9014=־=link					
@@ -108239,7 +108239,7 @@ Num.27.3#20=L	לֽ/וֹ\׃	l/o	to <the>/ him	H9005/{H9033}\H9016	HRd/Sp3ms			H90
 																
 Eng (Heb) Ref & Type	Hebrew	Transliteration	Translation	dStrongs	Grammar	Meaning Variants	Spelling Variants	Root dStrong+Instance	Alternative Strongs+Instance	Conjoin word	Expanded Strong tags					
 Num.27.4#01=L	לָ֣/מָּה	La./mah	<to>/ why?	H9005/{H4100}	HR/Pi			H4100			H9005=ל=to/{H4100=מָה=what?}					
-Num.27.4#02=L	יִגָּרַ֤ע	yi.ga.Ra'	will it be withdrawn	{H1639}	HVNi3ms			H1639			{H1639=גָּרַע=to diminish}					
+Num.27.4#02=L	יִגָּרַ֤ע	yi.ga.Ra'	will it be withdrawn	{H1639}	HVNi3ms			H1639			{H1639=גָּרַע=to dimish}					
 Num.27.4#03=L	שֵׁם\־	shem-	[the] name of	{H8034}\H9014	HNcmsc			H8034			{H8034=שֵׁם=name}\H9014=־=link					
 Num.27.4#04=L	אָבִ֙י/נוּ֙	'a.Vi./nu	father/ our	{H0001G}/H9025	HNcmsc/Sp1bp			H0001G_A			{H0001G=אָב=father}/H9025=Pp1c=our					
 Num.27.4#05=L	מִ/תּ֣וֹךְ	mi./Tokh	from/ among	H9006/{H8432}	HR/Ncmsc			H8432_A			H9006=מ=from/{H8432=תָּ֫וֶךְ=midst}					
@@ -115102,7 +115102,7 @@ Num.36.3#04=L	שִׁבְטֵ֥י	shiv.Tei	[the] tribes of	{H7626H}	HNcmpc			H762
 Num.36.3#05=L	בְנֵֽי\־	ve.nei-	[the] people of	{H1121G}\H9014	HNcmpc			H1121G_B			{H1121G=בֵּן=: descendant»son:2_descendant;_people}\H9014=־=link					
 Num.36.3#06=L	יִשְׂרָאֵל֮	Yis.ra.'El	Israel	{H3478}	HNpl			H3478			{H3478=יִשְׂרָאֵל=Israel»Israel@Gen.25.26-Rev}					
 Num.36.3#07=L	לְ/נָשִׁים֒	le./na.Shim	to/ wives	H9005/{H0802H}	HR/Ncmpa			H0802H			H9005=ל=to/{H0802H=אִשָּׁה=: wife»woman:2_wife;_widow}					
-Num.36.3#08=L	וְ/נִגְרְעָ֤ה	ve./nig.re.'Ah	and/ it will be withdrawn	H9001/{H1639}	Hc/VNq3fs			H1639_A			H9001=ו=&/{H1639=גָּרַע=to diminish}					
+Num.36.3#08=L	וְ/נִגְרְעָ֤ה	ve./nig.re.'Ah	and/ it will be withdrawn	H9001/{H1639}	Hc/VNq3fs			H1639_A			H9001=ו=&/{H1639=גָּרַע=to dimish}					
 Num.36.3#09=L	נַחֲלָתָ/ן֙	na.cha.la.Ta/n	inheritance/ their	{H5159}/H9029	HNcfsc/Sp3fp			H5159_A			{H5159=נַחֲלָה=inheritance}/H9029=Pp3f=their					
 Num.36.3#10=L	מִ/נַּחֲלַ֣ת	mi./na.cha.Lat	from/ [the] inheritance of	H9006/{H5159}	HR/Ncfsc			H5159_B			H9006=מ=from/{H5159=נַחֲלָה=inheritance}					
 Num.36.3#11=L	אֲבֹתֵ֔י/נוּ	'a.vo.Tei./nu	ancestors/ our	{H0001G}/H9025	HNcfpc/Sp1bp			H0001G			{H0001G=אָב=father}/H9025=Pp1c=our					
@@ -115115,7 +115115,7 @@ Num.36.3#17=L	תִּהְיֶ֖ינָה	tih.Yei.nah	they will belong	{H1961}	HVqi
 Num.36.3#18=L	לָ/הֶ֑ם	la./Hem	to <the>/ them	H9005/{H9038}	HRd/Sp3mp			H9038			H9005=ל=to/{H9038=Op3m=them}					
 Num.36.3#19=L	וּ/מִ/גֹּרַ֥ל	u./mi./go.Ral	and/ from/ [the] lot of	H9002/H9006/{H1486}	HC/R/Ncmsc			H1486			H9002=ו=and/H9006=מ=from/{H1486=גּוֹרָל=lot}					
 Num.36.3#20=L	נַחֲלָתֵ֖/נוּ	na.cha.la.Te./nu	inheritance/ our	{H5159}/H9025	HNcfsc/Sp1bp			H5159_D			{H5159=נַחֲלָה=inheritance}/H9025=Pp1c=our					
-Num.36.3#21=L	יִגָּרֵֽעַ\׃	yi.ga.Re.a'	it will be withdrawn	{H1639}\H9016	HVNi3ms			H1639_B			{H1639=גָּרַע=to diminish}\H9016=׃=verseEnd					
+Num.36.3#21=L	יִגָּרֵֽעַ\׃	yi.ga.Re.a'	it will be withdrawn	{H1639}\H9016	HVNi3ms			H1639_B			{H1639=גָּרַע=to dimish}\H9016=׃=verseEnd					
 																
 # Num.36.4	ve.'im- (וְאִם־)	yih.Yeh (יִהְיֶ֣ה)	hai.yo.Vel (הַיֹּבֵל֮)	liv.Nei (לִבְנֵ֣י)	Yis.ra.'El (יִשְׂרָאֵל֒)	ve.nos.Fah (וְנֽוֹסְפָה֙)	na.cha.la.Tan (נַחֲלָתָ֔ן)	'al (עַ֚ל)	na.cha.Lat (נַחֲלַ֣ת)	ha.ma.Teh (הַמַּטֶּ֔ה)						
 #_Translation	and/ if	it will come	the/ jubilee	of/ [the] people of	Israel	and/ it will be added	inheritance/ their	to	[the] inheritance of	the/ tribe						
@@ -115143,7 +115143,7 @@ Num.36.4#13=L	לָ/הֶ֑ם	la./Hem	to <the>/ them	H9005/{H9038}	HRd/Sp3mp			H90
 Num.36.4#14=L	וּ/מִֽ/נַּחֲלַת֙	u./mi./na.cha.Lat	and/ from/ [the] inheritance of	H9002/H9006/{H5159}	HC/R/Ncfsc			H5159_C			H9002=ו=and/H9006=מ=from/{H5159=נַחֲלָה=inheritance}					
 Num.36.4#15=L	מַטֵּ֣ה	ma.Teh	[the] tribe of	{H4294H}	HNcmsc			H4294H_B			{H4294H=מַטֶּה=: tribe»tribe:1_tribe}					
 Num.36.4#16=L	אֲבֹתֵ֔י/נוּ	'a.vo.Tei./nu	ancestors/ our	{H0001G}/H9025	HNcfpc/Sp1bp			H0001G			{H0001G=אָב=father}/H9025=Pp1c=our					
-Num.36.4#17=L	יִגָּרַ֖ע	yi.ga.Ra'	it will be withdrawn	{H1639}	HVNi3ms			H1639			{H1639=גָּרַע=to diminish}					
+Num.36.4#17=L	יִגָּרַ֖ע	yi.ga.Ra'	it will be withdrawn	{H1639}	HVNi3ms			H1639			{H1639=גָּרַע=to dimish}					
 Num.36.4#18=L	נַחֲלָתָֽ/ן\׃	na.cha.la.Ta/n	inheritance/ their	{H5159}/H9029\H9016	HNcfsc/Sp3fp			H5159_D			{H5159=נַחֲלָה=inheritance}/H9029=Pp3f=their\H9016=׃=verseEnd					
 																
 # Num.36.5	vay.Tzav (וַיְצַ֤ו)	mo.Sheh (מֹשֶׁה֙)	'et- (אֶת־)	be.Nei (בְּנֵ֣י)	Yis.ra.'El (יִשְׂרָאֵ֔ל)	'al- (עַל־)	pi (פִּ֥י)	Yah.weh (יְהוָ֖ה)	le.Mor (לֵאמֹ֑ר)	ken (כֵּ֛ן)						
@@ -118284,7 +118284,7 @@ Deu.4.2#06=L	אָנֹכִי֙	'a.no.Khi	I	{H0595}	HPp1bs			H0595_A			{H0595=אָ
 Deu.4.2#07=L	מְצַוֶּ֣ה	me.tza.Veh	[am] about to command	{H6680}	HVprmsa			H6680_A			{H6680=צָוָה=to command}					
 Deu.4.2#08=L	אֶתְ/כֶ֔ם	'et./Khem	<obj.>/ you	{H0853}/H9036	HTo/Sp2mp			H0853_A			{H0853=אֵת=[Obj.]}/H9036=Op2m=you					
 Deu.4.2#09=L	וְ/לֹ֥א	ve./Lo'	and/ not	H9002/{H3808}	HC/Tn			H3808_B			H9002=ו=and/{H3808=לֹא=not}					
-Deu.4.2#10=L	תִגְרְע֖וּ	tig.re.'U	you must diminish	{H1639}	HVqi2mp			H1639			{H1639=גָּרַע=to diminish}					
+Deu.4.2#10=L	תִגְרְע֖וּ	tig.re.'U	you must diminish	{H1639}	HVqi2mp			H1639			{H1639=גָּרַע=to dimish}					
 Deu.4.2#11=L	מִמֶּ֑/נּוּ	mi.Me./nu	from/ it	{H4480A}/H9033	HR/Sp3ms			H4480A			{H4480A=מִן־=from}/H9033=Os3m=him					
 Deu.4.2#12=L	לִ/שְׁמֹ֗ר	li/sh.Mor	to/ keep	H9005/{H8104G}	HR/Vqcc			H8104G			H9005=ל=to/{H8104G=שָׁמַר=: obey»to keep:1_obey;_observe}					
 Deu.4.2#13=L	אֶת\־	'et-	<obj.>	{H0853}\H9014	HTo			H0853_B			{H0853=אֵת=[Obj.]}\H9014=־=link					
@@ -125350,7 +125350,7 @@ Deu.12.32(13.1)#11=L	לֹא\־	lo'-	not	{H3808}\H9014	HTn			H3808_A			{H3808=ל�
 Deu.12.32(13.1)#12=L	תֹסֵ֣ף	to.Sef	you must add	{H3254H}	HVhj2ms			H3254H			{H3254H=יָסַף=: add»to add:1_add;_more[amount]}					
 Deu.12.32(13.1)#13=L	עָלָ֔י/ו	'a.La/v	to/ it	{H5921A}/H9033	HR/Sp3ms			H5921A			{H5921A=עַל=upon}/H9033=Os3m=him					
 Deu.12.32(13.1)#14=L	וְ/לֹ֥א	ve./Lo'	and/ not	H9002/{H3808}	HC/Tn			H3808_B			H9002=ו=and/{H3808=לֹא=not}					
-Deu.12.32(13.1)#15=L	תִגְרַ֖ע	tig.Ra'	you must diminish	{H1639}	HVqi2ms			H1639			{H1639=גָּרַע=to diminish}					
+Deu.12.32(13.1)#15=L	תִגְרַ֖ע	tig.Ra'	you must diminish	{H1639}	HVqi2ms			H1639			{H1639=גָּרַע=to dimish}					
 Deu.12.32(13.1)#16=L	מִמֶּֽ/נּוּ\׃\ \פ	mi.Me./nu	from/ it	{H4480A}/H9033\H9016\ \H9017	HR/Sp3ms			H4480A			{H4480A=מִן־=from}/H9033=Os3m=him\H9016=׃=verseEnd\ \H9017=פ=para					
 																
 # Deu.13.1 (Heb: 13.2)	ki- (כִּֽי־)	ya.Kum (יָק֤וּם)	be.kir.be.Cha (בְּקִרְבְּךָ֙)	na.Vi' (נָבִ֔יא)	'o (א֖וֹ)	cho.Lem (חֹלֵ֣ם)	cha.Lom (חֲל֑וֹם)	ve.na.Tan (וְנָתַ֥ן)	'e.Lei.kha (אֵלֶ֛יךָ)	'ot (א֖וֹת)						

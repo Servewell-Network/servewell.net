@@ -7,16 +7,16 @@ TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt
 																
 	==============================================================															
 	Data created by www.STEPBible.org based on work at Tyndale House Cambridge (CC BY 4.0)															
-	==============================================================															
-	This licence allows you to:															
-	* Include any part of this data in software or publications without requesting permission 															
-	* Download the data and reformat it for your application, without changing the data															
-	* Send any proposed corrections to STEPBibleATGmail.com. to be verified 															
-	  (You MAY make changes yourself, but you should include a note of changes that can be viewed by those who use your new data)															
-	* Refer others to github.com/STEPBible as the source of the data. Please do not redistribute it yourself. 															
-	  (Updates or corrections are easier to implement when the data is distributed from a single source)															
-	* We'd love to hear about your project when you make it available. Email us at STEPBibleATGmail.com..															
-	==============================================================															
+	==============================================================												
+	This licence allows you to:												
+	* Include any part of this data in software or publications and send it to AI servers  without requesting permission 												
+	* Download the data and reformat it for your application												
+	* Send any proposed corrections to STEPBible@Gmail.com to be verified 												
+	  (You MAY make changes yourself, but you should include a note of changes that can be viewed by those who use your new data)												
+	* Attribute the data to Tyndale House and STEPBible.org, and include a link to STEPBible.github.io/STEPBible-Data as the source of this data. 												
+	 Please do not post copies of this data file elsewhere, so that this remains the single up-to-date source"												
+	* We'd love to hear about your project and add it to our Partners Page when you make it available. Email us at STEPBible@Gmail.com.												
+	==============================================================												
 																
 Translators Amalgamated Hebrew OT tagged with disambiguated Strongs extended for BDB including tags for prefixes & suffixes, with ETCBC morphology																
 This data is based on the exact Leningrad codex. Divergences from other important Hebrew manuscripts are recorded as variants. (see the list of abbreviaitons below). Each verse is displayed as word-per-line and also in  interlinear format. 
@@ -6845,7 +6845,7 @@ Isa.15.2#13=L	רֹאשָׁ֣י/ו	ro.Sha/v	heads/ its	{H7218A}/H9023	HNcmpc/Sp3m
 Isa.15.2#14=L	קָרְחָ֔ה	ka.re.Chah	baldness	{H7144}	HNcfsa			H7144			{H7144=קׇרְחָה=bald spot}					
 Isa.15.2#15=L	כָּל\־	kol-	every	{H3605}\H9014	HNcmsc			H3605_B			{H3605=כֹּל=all}\H9014=־=link					
 Isa.15.2#16=L	זָקָ֖ן	za.Kan	beard	{H2206}	HNcmsa			H2206			{H2206=זָקָן=beard}					
-Isa.15.2#17=L	גְּרוּעָֽה\׃	ge.ru.'Ah	[is] diminished	{H1639}\H9016	HVqsfsa			H1639	H1438		{H1639=גָּרַע=to diminish}\H9016=׃=verseEnd					
+Isa.15.2#17=L	גְּרוּעָֽה\׃	ge.ru.'Ah	[is] diminished	{H1639}\H9016	HVqsfsa			H1639	H1438		{H1639=גָּרַע=to dimish}\H9016=׃=verseEnd					
 																
 # Isa.15.3	be.chu.tzo.Tav (בְּחוּצֹתָ֖יו)	Cha.ge.ru (חָ֣גְרוּ)	Sak (שָׂ֑ק)	'al (עַ֣ל)	ga.go.Tei.ha (גַּגּוֹתֶ֧יהָ)	u.vir.cho.Tei.ha (וּבִרְחֹבֹתֶ֛יהָ)	ku.Loh (כֻּלֹּ֥ה)	ye.ye.Lil (יְיֵלִ֖יל)	yo.Red (יֹרֵ֥ד)	ba.Be.khi (בַּבֶּֽכִי׃)						
 #_Translation	in/ streets/ its	they have girded on	sackcloth	on	roofs/ its	and/ in/ open places/ its	all of/ it	it is wailing	going down	in <the>/ weeping						
@@ -46371,7 +46371,7 @@ Jer.26.2#21=L	צִוִּיתִ֖י/ךָ	tzi.vi.Ti./kha	I have commanded/ you	{H6
 Jer.26.2#22=L	לְ/דַבֵּ֣ר	le./da.Ber	to/ speak	H9005/{H1696G}	HR/Vpcc			H1696G_B			H9005=ל=to/{H1696G=דָבַר=: speak»to speak:1_speak;_tell;_command}					
 Jer.26.2#23=L	אֲלֵי/הֶ֑ם	'a.lei./Hem	to/ them	{H0413}/H9038	HRd/Sp3mp			H0413			{H0413=אֶל=to(wards)}/H9038=Op3m=them					
 Jer.26.2#24=L	אַל\־	'al-	may not	{H0408}\H9014	HTn			H0408			{H0408=אַל=not}\H9014=־=link					
-Jer.26.2#25=L	תִּגְרַ֖ע	tig.Ra'	you hold back	{H1639}	HVqj2ms			H1639			{H1639=גָּרַע=to diminish}					
+Jer.26.2#25=L	תִּגְרַ֖ע	tig.Ra'	you hold back	{H1639}	HVqj2ms			H1639			{H1639=גָּרַע=to dimish}					
 Jer.26.2#26=L	דָּבָֽר\׃	da.Var	a word	{H1697G}\H9016	HNcmsa			H1697G_B			{H1697G=דָּבָר=: word»word:1_word;_speech;_command}\H9016=׃=verseEnd					
 																
 # Jer.26.3	'u.Lai (אוּלַ֣י)	yish.me.'U (יִשְׁמְע֔וּ)	ve.ya.Shu.vu (וְיָשֻׁ֕בוּ)	'ish (אִ֖ישׁ)	mi.dar.Ko (מִדַּרְכּ֣וֹ)	ha.ra.'Ah (הָרָעָ֑ה)	ve.ni.cham.Ti (וְנִחַמְתִּ֣י)	'el- (אֶל־)	ha.ra.'Ah (הָרָעָ֗ה)	'a.Sher (אֲשֶׁ֨ר)						
@@ -62154,7 +62154,7 @@ Jer.48.37#03=L	רֹאשׁ֙	roSh	head	{H7218A}	HNcmsa			H7218A			{H7218A=רֹא�
 Jer.48.37#04=L	קָרְחָ֔ה	ka.re.Chah	[will be] baldness	{H7144}	HNcfsa			H7144			{H7144=קׇרְחָה=bald spot}					
 Jer.48.37#05=L	וְ/כָל\־	ve./khol	and/ every	H9002/{H3605}\H9014	HC/Ncmsc			H3605_B			H9002=ו=and/{H3605=כֹּל=all}\H9014=־=link					
 Jer.48.37#06=L	זָקָ֖ן	za.Kan	beard	{H2206}	HNcmsa			H2206			{H2206=זָקָן=beard}					
-Jer.48.37#07=L	גְּרֻעָ֑ה	ge.ru.'Ah	[will be] clipped	{H1639}	HVqsfsa			H1639			{H1639=גָּרַע=to diminish}					
+Jer.48.37#07=L	גְּרֻעָ֑ה	ge.ru.'Ah	[will be] clipped	{H1639}	HVqsfsa			H1639			{H1639=גָּרַע=to dimish}					
 Jer.48.37#08=L	עַ֤ל	'al	[will be] on	{H5921A}	HR			H5921A_A			{H5921A=עַל=upon}					
 Jer.48.37#09=L	כָּל\־	kol-	all	{H3605}\H9014	HNcmsc			H3605_C			{H3605=כֹּל=all}\H9014=־=link					
 Jer.48.37#10=L	יָדַ֙יִם֙	ya.Da.yim	hands	{H3027G}	HNcbda			H3027G			{H3027G=יָד=: hand»hand:1_hand;_arm[anatomy]}					
@@ -72384,7 +72384,7 @@ Ezk.5.11#15=L	וּ/בְ/כָל\־	u./ve./Khol-	and/ by/ all	H9002/H9003/{H3605}\
 Ezk.5.11#16=L	תּוֹעֲבֹתָ֑יִ/ךְ	to.'a.vo.Ta.yi/kh	abominations/ your	{H8441}/H9022	HNcfpc/Sp2fs			H8441			{H8441=תּוֹעֵבַה=abomination}/H9022=Ps2f=your					
 Ezk.5.11#17=L	וְ/גַם\־	ve./gam-	and/ also	H9002/{H1571}\H9014	HC/D			H1571_A			H9002=ו=and/{H1571=גַּם=also}\H9014=־=link					
 Ezk.5.11#18=L	אֲנִ֤י	'a.Ni	I	{H0589}	HPp1bs			H0589_B			{H0589=אֲנִי, אָֽנֹכִ֫י=I}					
-Ezk.5.11#19=L	אֶגְרַע֙	'eg.Ra'	I will shave [you]	{H1639}	HVqi1cs			H1639			{H1639=גָּרַע=to diminish}					
+Ezk.5.11#19=L	אֶגְרַע֙	'eg.Ra'	I will shave [you]	{H1639}	HVqi1cs			H1639			{H1639=גָּרַע=to dimish}					
 Ezk.5.11#20=L	וְ/לֹא\־	ve./lo'-	and/ not	H9002/{H3808}\H9014	HC/Tn			H3808_B			H9002=ו=and/{H3808=לֹא=not}\H9014=־=link					
 Ezk.5.11#21=L	תָח֣וֹס	ta.Chos	it will look with compassion	{H2347}	HVqi3fs			H2347			{H2347=חוּס=to pity}					
 Ezk.5.11#22=L	עֵינִ֔/י	'ei.N/i	eye/ my	{H5869A}/H9020	HNcfsc/Sp1bs			H5869A			{H5869A=עַ֫יִן=: eye»eye:1_eye}/H9020=Ps1c=my					
@@ -78284,7 +78284,7 @@ Ezk.16.27#01=L	וְ/הִנֵּ֨ה	ve./hi.Neh	and/ there!	H9002/{H2009}	HC/Tj			
 Ezk.16.27#02=L	נָטִ֤יתִי	na.Ti.ti	I stretched out	{H5186}	HVqp1cs			H5186			{H5186=נָטָה=to stretch}					
 Ezk.16.27#03=L	יָדִ/י֙	ya.D/i	hand/ my	{H3027H}/H9020	HNcbsc/Sp1bs			H3027H			{H3027H=יָד=: power»hand:2_power;_rule;_ownership}/H9020=Ps1c=my					
 Ezk.16.27#04=L	עָלַ֔יִ/ךְ	'a.La.yi/kh	on/ you	{H5921A}/H9032	HR/Sp2fs			H5921A			{H5921A=עַל=upon}/H9032=Os2f=you					
-Ezk.16.27#05=L	וָ/אֶגְרַ֖ע	va./'eg.Ra'	and/ I diminished	H9001/{H1639}	Hc/Vqw1cs			H1639			H9001=ו=&/{H1639=גָּרַע=to diminish}					
+Ezk.16.27#05=L	וָ/אֶגְרַ֖ע	va./'eg.Ra'	and/ I diminished	H9001/{H1639}	Hc/Vqw1cs			H1639			H9001=ו=&/{H1639=גָּרַע=to dimish}					
 Ezk.16.27#06=L	חֻקֵּ֑/ךְ	chu.Ke/kh	allotment/ your	{H2706H}/H9022	HNcmsc/Sp2fs			H2706H			{H2706H=חֹק=: portion»statute:2_portion}/H9022=Ps2f=your					
 Ezk.16.27#07=L	וָ/אֶתְּנֵ֞/ךְ	va./'e.te.Ne/kh	and/ I gave/ you	H9001/{H5414G}/H9032	Hc/Vqw1cs/Sp2fs			H5414G			H9001=ו=&/{H5414G=נָתַן=: give»to give:1_give;_deliver;_send;_produce}/H9032=Os2f=you					
 Ezk.16.27#08=L	בְּ/נֶ֤פֶשׁ	be./Ne.fesh	in/ [the] will of	H9003/{H5315L}	HR/Ncfsc			H5315L			H9003=ב=in/{H5315L=נֶ֫פֶשׁ=: appetite»soul:6_appetite;_wish}					

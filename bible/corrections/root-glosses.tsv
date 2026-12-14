@@ -1,0 +1,5 @@
+# Corrections to upstream English root glosses (STEPBible TAHOT/TAGNT dictionary-form gloss).
+# Applied by src/phasingScripts/phase1To2/rootGlossCorrections.ts during `npm run p1a-2`.
+# A correction applies only while upstream still says upstream_value; if upstream changes, the build warns so the row can be retired.
+strongs	upstream_value	corrected_value	reason	approved
+H1639	to dimish	to diminish	Typo in STEPBible TAHOT and TBESH (present since first import, 2026-03). Previously fixed by hand-editing the source files in commit e7742fef (2026-04-23).	2026-12-14
