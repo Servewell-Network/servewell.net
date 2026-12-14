@@ -84,6 +84,8 @@ describe('Contacts private pages', () => {
 	it('renders the group registry management controls only for editable owners', () => {
 		const editable = privateContactGroupsPage(true);
 		const readOnly = privateContactGroupsPage(false);
+		expect(editable).toContain('data-can-edit="true"');
+		expect(readOnly).toContain('data-can-edit="false"');
 		expect(editable).toContain('id="group-create-form"');
 		expect(editable).toContain("method: 'DELETE'");
 		expect(readOnly).not.toContain('id="group-create-form"');

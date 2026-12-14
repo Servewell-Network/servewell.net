@@ -4,6 +4,7 @@ import net from 'node:net';
 import readline from 'node:readline';
 import fs from 'node:fs';
 import path from 'node:path';
+import { startPreviewServer, stopPreviewServer } from './preview-server.mjs';
 
 const isYes = process.argv.includes('--yes');
 const skipE2E = process.argv.includes('--skip-e2e');
@@ -39,8 +40,13 @@ function ask(question) {
     input: process.stdin,
     output: process.stdout
   });
-  return new Promise((resolve) => {
+  return new Promise((resolve, reject) => {
+    let answered = false;
+    rl.once('close', () => {
+      if (!answered) reject(new Error('Input closed before the prompt was answered.'));
+    });
     rl.question(question, (answer) => {
+      answered = true;
       rl.close();
       resolve(answer.trim());
     });
@@ -66,14 +72,6 @@ async function findAvailablePort(preferredPort = 8787, maxOffset = 20) {
     }
   }
   throw new Error(`No available local port found between ${preferredPort} and ${preferredPort + maxOffset}`);
-}
-
-function startDevServer(port) {
-  return spawn('npx', ['wrangler', 'dev', '--port', String(port)], {
-    // Keep stdout/stderr visible, but prevent dev server from consuming prompt input.
-    stdio: ['ignore', 'inherit', 'inherit'],
-    shell: process.platform === 'win32'
-  });
 }
 
 function openVisualPage(port) {
@@ -244,19 +242,33 @@ async function main() {
     }
 
     console.log('\n== Visual inspection gate ==');
-  const visualPort = await findAvailablePort(8787, 20);
-  console.log(`Starting local dev server on http://localhost:${visualPort}`);
-  const dev = startDevServer(visualPort);
+    const visualPort = await findAvailablePort(8787, 20);
+    console.log(`Starting local dev server on http://localhost:${visualPort}`);
+    const dev = startPreviewServer(visualPort);
+    let stopping;
+    const stop = () => stopping ??= stopPreviewServer(dev);
+    const interrupt = (signal) => {
+      stop().then(() => process.exit(signal === 'SIGINT' ? 130 : 143), error => {
+        console.error('Could not stop visual preview server:', error);
+        process.exit(1);
+      });
+    };
+    const onInterrupt = () => interrupt('SIGINT');
+    const onTerminate = () => interrupt('SIGTERM');
+    process.once('SIGINT', onInterrupt);
+    process.once('SIGTERM', onTerminate);
 
-  await waitForDevServerBoot(dev, 3500);
-    console.log('Opening visual preview page...');
-  openVisualPage(visualPort);
-    console.log('Review the slideshow in browser, then return here.');
-
-    await ask('Press Enter after visual inspection is complete... ');
-
-    dev.kill('SIGINT');
-    await new Promise((resolve) => setTimeout(resolve, 500));
+    try {
+      await waitForDevServerBoot(dev, 3500);
+      console.log('Opening visual preview page...');
+      openVisualPage(visualPort);
+      console.log('Review the slideshow in browser, then return here.');
+      await ask('Press Enter after visual inspection is complete... ');
+    } finally {
+      await stop();
+      process.off('SIGINT', onInterrupt);
+      process.off('SIGTERM', onTerminate);
+    }
 
     let approved = isYes;
     if (!approved) {

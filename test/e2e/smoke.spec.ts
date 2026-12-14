@@ -132,6 +132,7 @@ test('synthetic Contacts editor never writes to the Contacts API', async ({ page
   await page.getByRole('button', { name: 'Save changes' }).click();
   await expect(page.locator('#contacts-status')).toHaveText('Sample edits are not saved.');
   await expect(page.locator('#contact-sample-alice input[name="uniqueName"][type="text"]')).toHaveValue('Synthetic change');
+  page.once('dialog', dialog => dialog.accept());
   await page.getByRole('button', { name: 'Cancel' }).click();
   await page.getByRole('button', { name: 'Alice', exact: true }).click();
   await expect(page.getByText(sampleNote)).toBeVisible();
@@ -321,7 +322,7 @@ test('signed-in menu status links to the My page', async ({ page }) => {
   });
   await page.goto('/features');
   await expect.poll(() => authRequestIntercepted).toBe(true);
-  await expect(page.locator('[data-auth-panel-status]')).toHaveText('Signed in as mvp@example.com');
+  await expect(page.locator('[data-auth-panel-status] [data-auth-panel-status-text]')).toHaveText('Signed in as mvp@example.com');
   await page.getByRole('button', { name: 'Open menu' }).first().click();
 
   const signedInLink = page.locator('[data-auth-panel-status]');

@@ -87,6 +87,8 @@ ${isAmbassador ? '' : '<section><h2>Contacts access</h2><p>Only the Ambassador r
 
 type EmbeddedPopoverNotes = { byTarget: Record<string, { id: string; body: string; isPrivate: boolean; createdAt: number; updatedAt: number }[]> };
 type ContactsSnapshotFixture = { id: string; listRevision: number; templateVersion: number; schemaId: string; contacts: { id: string; uniqueName: string; casualName?: string | null; birthdate?: string | null; otherNotes?: string | null; revision: number; groupIds: string[]; friendIds: string[] }[]; groups: { id: string; groupName: string }[] };
+type FieldType = { kind: string; format?: string; unknownComponent?: string; items?: FieldType };
+type SchemaField = { fieldId: string; label: string; required: boolean; type: FieldType };
 
 function safeJsonForHtml(value: unknown): string {
   return JSON.stringify(value).replace(/[<>&\u2028\u2029]/g, character => ({ '<': '\\u003c', '>': '\\u003e', '&': '\\u0026', '\u2028': '\\u2028', '\u2029': '\\u2029' })[character] || character);
@@ -442,6 +444,9 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
   window.addEventListener('beforeunload', event => {
     if (activeEditor?.hasDraft()) { event.preventDefault(); event.returnValue = ''; }
   });
+  ${isSample ? `if (sampleMode) {
+      console.log('private-sample-load');
+    }` : ''}
   ${isSample ? '' : contactsExportScript()}
   function retryDeferred() {
     if (refreshDeferred && !quarantined && !trashDialog && !trashPending && !trashBlocked && !activeEditor && !pendingWrites && !pendingLoads && !hasDraft()) {
@@ -923,6 +928,7 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
     groupSelect.replaceChildren(new Option('All groups', ''), ...snapshot.groups.map(group => new Option(group.groupName, group.id)));
     groupSelect.value = selectedGroup;
     list.replaceChildren();
+    empty.textContent = snapshot.contacts.length ? 'No contacts match your filters.' : 'No contacts to display.';
     empty.hidden = matching.length !== 0;
     for (const contact of matching) {
       const article = document.createElement('article');
@@ -1239,7 +1245,8 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
           uncertainLease = false;
           lastHeartbeat = performance.now();
           keepButton.hidden = true;
-          leaseMessage.textContent = editForm.hidden ? '' : 'Editing enabled.';
+          updateLeaseControls();
+          leaseMessage.textContent = 'Editing enabled.';
           return true;
           } finally {
             if (finishAcquisition) {
@@ -1291,6 +1298,7 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
           activeEditor = null;
           editForm.hidden = true;
           editButton.disabled = false;
+          popover.hidePopover();
           render();
           if (previous) {
             try { await reservationRequest('DELETE', previous.leaseId, true, previous.tabId); } catch {}
@@ -1381,13 +1389,12 @@ ${canEdit ? `<section class="create-panel"><h2>Add contact</h2><form id="contact
             retryDeferred();
           }
         });
-        function cancelEditor(closePopover = false) {
+        function cancelEditor() {
           if (activeEditor?.hasDraft() && !confirm('Discard unsaved contact changes?')) return;
           activeEditor?.cancelOpening();
-          if (closePopover) popover.hidePopover();
           void closeEditor();
         }
-        closeAction = () => { if (activeEditor && popover.contains(activeEditor.form)) cancelEditor(true); else popover.hidePopover(); };
+        closeAction = () => { if (activeEditor && popover.contains(activeEditor.form)) cancelEditor(); else popover.hidePopover(); };
         cancelButton.addEventListener('click', () => cancelEditor());
         keepButton.addEventListener('click', async () => {
           if (saveUncertain) return;
@@ -1815,7 +1822,7 @@ main { max-width: 70rem; }
 </style></head><body><main data-can-restore="${canRestore ? 'true' : 'false'}">
 <header class="page-head" data-identity-safe-navigation><p><a href="/my/contacts/">Contacts</a> · <a id="contacts-export" href="/api/my/contacts/export.csv" download>Export&nbsp;CSV</a> · <a href="/my/">Account</a></p><h1>Contacts Trash</h1><p id="export-status" role="status" aria-live="polite"></p></header>
 <p id="trash-status" class="status" role="status" aria-live="polite">Loading Trash…</p>
-<p id="trash-empty" hidden></p><section id="trash-list"></section>
+<p id="trash-empty" hidden></p><section id="trash-list" aria-label="Contact groups"></section>
 </main><script src="/js/servewell-app-shell.js"></script><script>
 (() => {
   const root = document.querySelector('main');
@@ -1919,19 +1926,13 @@ main { max-width: 70rem; }
 }
 
 export function privateContactGroupsPage(canEdit: boolean, ownerId = ''): string {
-  return `<!doctype html><html lang="en"><head>${privateHead}<title>Contact groups | ServeWell.Net</title>
-<style>
-main { max-width: 58rem; }
-.page-head { border-bottom: 1px solid #d5dce2; padding-bottom: .75rem; }
-.group-row { display: flex; gap: .75rem; align-items: end; flex-wrap: wrap; padding: .8rem 0; border-bottom: 1px solid #d5dce2; }
-.group-row label { flex: 1 1 18rem; }
-.group-row form { display: contents; }
-.group-row form input { width: 100%; box-sizing: border-box; }
-.status { min-height: 1.5em; }
-</style></head><body><main data-can-edit="${canEdit ? 'true' : 'false'}">
-<header class="page-head"><p><a href="/my/contacts/">Contacts</a> · <a href="/my/">Account</a></p><h1>Contact groups</h1></header>
+  return `<!doctype html><html lang="en"><head>${privateHead}<title>Contact groups | ServeWell.Net</title></head><body><main data-can-edit="${canEdit ? 'true' : 'false'}">
+<h1>Contact groups</h1>
+<p><a href="/my/contacts/">Contacts</a> · <a href="/my/">Account</a></p>
+${canEdit ? `<form id="group-create-form" style="display: contents">
+<label>New group <input name="groupName" maxlength="200" required></label> <button type="submit">Create group</button>
+</form>` : ''}
 <p id="group-status" class="status" role="status" aria-live="polite">Loading groups…</p>
-${canEdit ? `<form id="group-create-form"><label>New group <input name="groupName" maxlength="200" required></label> <button type="submit">Create group</button></form>` : ''}
 <section id="group-list" aria-label="Contact groups"></section>
 </main><script src="/js/servewell-app-shell.js"></script><script>
 (() => {
@@ -2019,13 +2020,10 @@ ${canEdit ? `<form id="group-create-form"><label>New group <input name="groupNam
     } catch (error) { if (!quarantined) status.textContent = error.message || 'Could not create group.'; }
     finally { button.disabled = false; }
   });
-  startInitialLoad();
+  load();
 })();
 </script></body></html>`;
 }
-
-type FieldType = { kind: string; format?: string; unknownComponent?: string; items?: FieldType };
-type SchemaField = { fieldId: string; label: string; required: boolean; type: FieldType };
 
 function escapeText(value: string): string {
   return value.replace(/[&<>"']/g, character => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[character] || character);
