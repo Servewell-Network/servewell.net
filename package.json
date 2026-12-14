@@ -39,6 +39,8 @@
 		"p2-words-all": "npm run p2-words && npm run p2-words-html",
 		"canonical:import": "tsx src/phasingScripts/canonical/importToCanonical.ts",
 		"canonical:export": "tsx src/phasingScripts/canonical/canonicalToPhase2.ts",
+		"upstream:update": "tsx src/phasingScripts/canonical/upstreamUpdate.ts",
+		"upstream:apply-review": "tsx src/phasingScripts/canonical/applyUpstreamReview.ts",
 		"before-after": "node scripts/generate-before-after-report.js",
 		"build:servewell-app-shell": "esbuild src/phasingScripts/phase2To3/browserEntry.ts --bundle --platform=browser --format=iife --target=es2020 --outfile=public/js/servewell-app-shell.js",
 		"build:servewell-word-page": "esbuild src/phasingScripts/phase2To3/wordPageEntry.ts --bundle --platform=browser --format=iife --target=es2020 --outfile=public/js/servewell-word-page.js",
