@@ -1,0 +1,87 @@
+name: Bible upstream update
+
+# Quarterly: download the latest STEPBible-Data files and BSB tables, merge upstream changes into bible/,
+# open a pull request with the report, and email the result (good or bad).
+# Setup (repository settings): secret RESEND_API_KEY; variable UPSTREAM_REPORT_EMAIL (recipient);
+# Actions > General > "Allow GitHub Actions to create and approve pull requests" must be enabled.
+on:
+  schedule:
+    - cron: '0 14 1 1,4,7,10 *' # 14:00 UTC on Jan 1, Apr 1, Jul 1, Oct 1
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Report only; do not open a pull request
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: bible-upstream-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      HUSKY: '0'
+      NODE_OPTIONS: --max-old-space-size=12288
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+
+      - name: Download, compare, and merge upstream changes
+        id: update
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: npm run upstream:update -- --work-dir "$RUNNER_TEMP/upstream" ${{ inputs.dry_run && '--dry-run' || '' }}
+
+      - name: Open pull request
+        id: pr
+        if: steps.update.outputs.changed == 'true' && !inputs.dry_run
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPORT: ${{ steps.update.outputs.report }}
+        run: |
+          branch="bible-upstream/$(date -u +%F)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add bible src/step-Phase1a src/phasingScripts/phase1To2/bsb_tables.tsv
+          git commit -m "feat(bible): upstream update $(date -u +%F)"
+          git push origin "$branch"
+          head -c 60000 "$REPORT" > "$RUNNER_TEMP/pr-body.md"
+          url=$(gh pr create --base main --head "$branch" --title "Bible upstream update $(date -u +%F)" --body-file "$RUNNER_TEMP/pr-body.md")
+          echo "url=$url" >> "$GITHUB_OUTPUT"
+
+      - name: Upload report and logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bible-upstream-update
+          path: |
+            ${{ runner.temp }}/upstream/*.log
+            ${{ steps.update.outputs.report }}
+          if-no-files-found: ignore
+
+      - name: Email result
+        if: always()
+        env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          REPORT_TO: ${{ vars.UPSTREAM_REPORT_EMAIL }}
+          JOB_STATUS: ${{ job.status }}
+          CHANGED: ${{ steps.update.outputs.changed }}
+          REVIEW_ITEMS: ${{ steps.update.outputs.review_items }}
+          REPORT_FILE: ${{ steps.update.outputs.report }}
+          PR_URL: ${{ steps.pr.outputs.url }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: node scripts/send-upstream-report-email.mjs

@@ -1,6 +1,6 @@
 // Phase 1 (default build): regenerate Phase 2 chapter JSON from the canonical Bible source in bible/.
 // bible/ is the source of truth. STEP and BSB files are only read by the upstream-update tooling
-// (p1a-2, p1b-2, scripts/upstream-update.mjs), never by the normal build.
+// (p1a-2, p1b-2, npm run upstream:update), never by the normal build.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
