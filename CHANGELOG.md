@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.1.21](https://github.com/Servewell-Network/servewell.net/compare/v0.1.20...v0.1.21) (2026-12-14)
+
+
+### Features
+
+* **bible:** adopt STEP 5de0a47f and current BSB tables with tracked corrections ([05f24e5](https://github.com/Servewell-Network/servewell.net/commit/05f24e55179eae20173ecdb8f9443f6b60e16adc))
+* **bible:** canonical TSV importer and Phase 2 adapter with byte-identical parity ([e095619](https://github.com/Servewell-Network/servewell.net/commit/e095619835d54d375fd54178191b368d354a76b4))
+* **bible:** make bible/ the canonical source and build from it ([062c9bf](https://github.com/Servewell-Network/servewell.net/commit/062c9bffeed141ffc19c9b56e92c5f920d22f5aa))
+* **bible:** quarterly upstream update workflow with email report ([7b2b03e](https://github.com/Servewell-Network/servewell.net/commit/7b2b03e94b23c4ace475c72ed7f3028cd053ea9e))
+* **bible:** upstream three-way merge, quarterly update orchestrator, review applier ([444fed8](https://github.com/Servewell-Network/servewell.net/commit/444fed866937c606c78b58aa5e3cd8357d369f7d))
+
 ## [0.1.20](https://github.com/Servewell-Network/servewell.net/compare/v0.1.19...v0.1.20) (2026-12-14)
 
 
