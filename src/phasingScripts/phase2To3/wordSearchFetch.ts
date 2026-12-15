@@ -31,7 +31,16 @@ export const WORDS_BASE_URL = 'https://words.servewell.net';
 // Word file types
 // ---------------------------------------------------------------------------
 
-export interface WordInstance { ref: string; trad: string; lit: string; }
+// Positions of reverential capitals for each traditional verse text seen (the same verse text always has
+// the same positions), so views that only keep the text can still apply reverentCapitalsText.
+const reverentCapitalsByText = new Map<string, number[]>();
+
+/** Positions of reverential capitals in a traditional verse text from the word data, if any. */
+export function reverentCapitalPositions(trad: string): number[] | undefined {
+  return reverentCapitalsByText.get(trad);
+}
+
+export interface WordInstance { ref: string; trad: string; lit: string; tc?: number[]; }
 export interface WordTranslation { totalInstances: number; instances: WordInstance[]; }
 export interface WordSlot { grammarFull: string; totalInstances: number; translations: Record<string, WordTranslation>; }
 export interface WordMeta { wordKey: string; totalInstances: number; }
@@ -170,6 +179,7 @@ export function fetchWordFile(fileName: string): Promise<LoadedWordData | null> 
             if (inst.lit && !litByVerse.has(vr)) litByVerse.set(vr, inst.lit);
             // Allow overwriting a falsy/undefined trad with a real value.
             if (inst.trad && !tradByVerse.get(vr)) tradByVerse.set(vr, inst.trad);
+            if (inst.trad && inst.tc) reverentCapitalsByText.set(inst.trad, inst.tc);
           }
         }
       }

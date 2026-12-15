@@ -1308,7 +1308,7 @@ body.app-panel-open #app-shell-root .app-overlay {
   // src/phasingScripts/phase2To3/createTheme.ts
   function createTheme(shell) {
     const themeStorageKey = "servewell-theme";
-    function set(theme) {
+    function set2(theme) {
       document.documentElement.dataset.theme = theme;
       shell.syncThemeInputs(theme);
       try {
@@ -1322,9 +1322,9 @@ body.app-panel-open #app-shell-root .app-overlay {
         savedTheme = localStorage.getItem(themeStorageKey) || "";
       } catch {
       }
-      set(savedTheme === "dark" ? "dark" : "light");
+      set2(savedTheme === "dark" ? "dark" : "light");
     }
-    return { set, restore };
+    return { set: set2, restore };
   }
 
   // src/phasingScripts/phase2To3/createModuleRegistry.ts
@@ -3555,21 +3555,41 @@ body.app-panel-open #app-shell-root .app-overlay {
     };
   }
 
-  // src/phasingScripts/phase2To3/createReverentCapitalsModule.ts
+  // src/phasingScripts/phase2To3/reverentCapitalsText.ts
+  var REVERENT_CAPITALS_EVENT = "servewell-reverent-capitals-changed";
   var REVERENT_CAPITALS_CLASS = "reverent-capitals";
+  function withReverentCapitals(trad, positions, on) {
+    if (on || !positions?.length || !trad) return trad;
+    const words = trad.split(" ");
+    for (const position of positions) {
+      const word = words[position];
+      if (word) words[position] = word.replace(/[A-Z]/, (letter) => letter.toLowerCase());
+    }
+    return words.join(" ");
+  }
+  function reverentCapitalsOn() {
+    return typeof document !== "undefined" && document.documentElement.classList.contains(REVERENT_CAPITALS_CLASS);
+  }
+
+  // src/phasingScripts/phase2To3/createReverentCapitalsModule.ts
+  function set(on) {
+    document.documentElement.classList.toggle(REVERENT_CAPITALS_CLASS, on);
+    window.dispatchEvent(new CustomEvent(REVERENT_CAPITALS_EVENT, { detail: { on } }));
+  }
   function createReverentCapitalsModule() {
     return {
       id: "reverent-capitals",
       label: "Reverential capitalization",
+      infoHref: "/features#need-reverent-capitals",
       active: false,
       includeInMenu: true,
       activate() {
         this.active = true;
-        document.documentElement.classList.add(REVERENT_CAPITALS_CLASS);
+        set(true);
       },
       deactivate() {
         this.active = false;
-        document.documentElement.classList.remove(REVERENT_CAPITALS_CLASS);
+        set(false);
       }
     };
   }
@@ -4294,6 +4314,10 @@ ${bodyText}` : prefix : bodyText;
     return h === "servewell.net" || h === "localhost" || h === "127.0.0.1" ? "/_word_index.json" : "https://servewell.net/_word_index.json";
   })();
   var WORDS_BASE_URL = "https://words.servewell.net";
+  var reverentCapitalsByText = /* @__PURE__ */ new Map();
+  function reverentCapitalPositions(trad) {
+    return reverentCapitalsByText.get(trad);
+  }
   var indexData = null;
   var indexLoading = false;
   var indexLoadFailed = false;
@@ -4400,6 +4424,7 @@ ${bodyText}` : prefix : bodyText;
             if (!byVerse.has(vr)) byVerse.set(vr, rendering);
             if (inst.lit && !litByVerse.has(vr)) litByVerse.set(vr, inst.lit);
             if (inst.trad && !tradByVerse.get(vr)) tradByVerse.set(vr, inst.trad);
+            if (inst.trad && inst.tc) reverentCapitalsByText.set(inst.trad, inst.tc);
           }
         }
       }
@@ -5494,7 +5519,8 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
       if (tradDiv) {
         if (showTrad) {
           if (!tradDiv.dataset.loaded) {
-            const text = currentTradByVerse.get(vr) ?? "";
+            const raw = currentTradByVerse.get(vr) ?? "";
+            const text = withReverentCapitals(raw, reverentCapitalPositions(raw), reverentCapitalsOn());
             tradDiv.innerHTML = text ? highlightRenderings(text, renderings) : "";
             tradDiv.dataset.loaded = "1";
           }
@@ -5796,6 +5822,14 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
         };
         document.addEventListener("keydown", keydownHandler);
         disposers.push(() => document.removeEventListener("keydown", keydownHandler));
+        const capitalsHandler = () => {
+          document.querySelectorAll(`#${RESULTS_ID} .ws-sr-trad`).forEach((div) => {
+            delete div.dataset.loaded;
+          });
+          void updateVerseText();
+        };
+        window.addEventListener(REVERENT_CAPITALS_EVENT, capitalsHandler);
+        disposers.push(() => window.removeEventListener(REVERENT_CAPITALS_EVENT, capitalsHandler));
         if (typeof requestIdleCallback !== "undefined") {
           const handle = requestIdleCallback(() => {
             prefetchIndex();

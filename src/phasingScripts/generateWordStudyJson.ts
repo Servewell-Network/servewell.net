@@ -284,7 +284,7 @@ interface Morpheme {
   IsPunctuation?: boolean;
 }
 
-interface EnglishWordInfo { EnglishWord: string; }
+interface EnglishWordInfo { EnglishWord: string; ReverentCapital?: boolean; }
 interface EnglishInsertion { InsertionType: string; Text: string; }
 
 interface Snippet {
@@ -302,7 +302,8 @@ interface Chapter {
 // ---------------------------------------------------------------------------
 // Accumulator types
 // ---------------------------------------------------------------------------
-interface InstanceEntry { ref: string; lit: string; trad: string; litTargetOccurrence?: number; }
+// tc: positions (in trad split on spaces) of words capitalized only out of reverence; see reverentCapitalsText.ts.
+interface InstanceEntry { ref: string; lit: string; trad: string; tc?: number[]; litTargetOccurrence?: number; }
 interface TranslationAcc {
   /** Instances grouped by Bible book (canonical abbreviation). */
   instancesByBook: Map<string, InstanceEntry[]>;
@@ -527,6 +528,18 @@ function getLiteralTargetOccurrence(snippet: Snippet, target: Morpheme, renderin
   return [...literalThroughTarget.matchAll(pattern)].length;
 }
 
+/** Positions of reverential capitals among the words of buildTraditionalCtx, or undefined if none. */
+function buildTraditionalCaps(snippet: Snippet): number[] | undefined {
+  const positions: number[] = [];
+  let index = 0;
+  for (const item of snippet.EnglishHeadingsAndWords) {
+    if (!('EnglishWord' in item)) continue;
+    if (item.ReverentCapital) positions.push(index);
+    index++;
+  }
+  return positions.length ? positions : undefined;
+}
+
 function buildTraditionalCtx(snippet: Snippet): string {
   const words: string[] = [];
   for (const item of snippet.EnglishHeadingsAndWords) {
@@ -587,6 +600,7 @@ for (const filePath of allFiles) {
 
     const litCtx = buildLiteralCtx(snippet);
     const tradCtx = buildTraditionalCtx(snippet);
+    const tradCaps = buildTraditionalCaps(snippet);
 
     for (const morph of snippet.OriginalMorphemes) {
       if (morph.IsPunctuation) continue;
@@ -652,6 +666,7 @@ for (const filePath of allFiles) {
         ref,
         lit: litCtx,
         trad: tradCtx,
+        ...(tradCaps ? { tc: tradCaps } : {}),
         ...(litTargetOccurrence > 1 ? { litTargetOccurrence } : {}),
       });
       translation.instancesByBook.set(book, bookInst);
@@ -1070,14 +1085,14 @@ for (const [fileName, data] of wordFileData) {
 
   // Generate overflow sub-documents if needed
   let overflowIndex: Record<string, { label: string; total: number }> | undefined;
-  let bookPreviews: Record<string, { ref: string; lit: string; trad: string; total: number }> | undefined;
+  let bookPreviews: Record<string, { ref: string; lit: string; trad: string; tc?: number[]; total: number }> | undefined;
   if (needsSectionOverflow) {
     const byBook = buildOverflowSlots(fileName, data);
     const activeBooks = BOOK_ORDER.filter(b => byBook.has(b));
     overflowIndex = {};
 
     // Build bookPreviews: earliest instance per book across all slots+translations.
-    const bookPreviewMap = new Map<string, { ref: string; lit: string; trad: string }>();
+    const bookPreviewMap = new Map<string, { ref: string; lit: string; trad: string; tc?: number[] }>();
     for (const [, slot] of data.slots) {
       for (const [, trans] of slot.translations) {
         for (const [book, instances] of trans.instancesByBook) {
@@ -1085,7 +1100,7 @@ for (const [fileName, data] of wordFileData) {
           const inst = instances[0];
           const existing = bookPreviewMap.get(book);
           if (!existing || compareRefs(inst.ref, existing.ref) < 0) {
-            bookPreviewMap.set(book, { ref: inst.ref, lit: inst.lit, trad: inst.trad });
+            bookPreviewMap.set(book, { ref: inst.ref, lit: inst.lit, trad: inst.trad, ...(inst.tc ? { tc: inst.tc } : {}) });
           }
         }
       }

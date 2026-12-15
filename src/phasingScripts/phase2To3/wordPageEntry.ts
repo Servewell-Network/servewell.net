@@ -1,3 +1,4 @@
+import { reverentCapitalsOn, withReverentCapitals } from './reverentCapitalsText';
 /**
  * wordPageEntry.ts
  *
@@ -12,7 +13,7 @@
 // Types (mirror generateWordStudyHtml.ts interfaces)
 // ---------------------------------------------------------------------------
 
-interface InstanceEntry { ref: string; lit: string; trad: string; litTargetOccurrence?: number; }
+interface InstanceEntry { ref: string; lit: string; trad: string; tc?: number[]; litTargetOccurrence?: number; }
 interface TranslationOut { totalInstances: number; instances: InstanceEntry[]; }
 interface SlotOut {
   grammarFull: string; grammarFn: string;
@@ -25,7 +26,7 @@ interface MetaOut {
   rootTranslation?: string; transliteration?: string; totalInstances: number; totalSlots: number;
 }
 interface OverflowInfo { label: string; total: number; }
-interface BookPreviewEntry { ref: string; lit: string; trad: string; total: number; }
+interface BookPreviewEntry { ref: string; lit: string; trad: string; tc?: number[]; total: number; }
 interface AncientWordOut {
   _meta: MetaOut;
   overflow?: Record<string, OverflowInfo>;
@@ -208,7 +209,7 @@ function docInstHtml(inst: InstanceEntry, rendering?: string): string {
     `<div class="ws-instance">`,
     refHtml,
     rendering ? `<span class="ws-doc-rendering">${esc(rendering)}</span>` : '',
-    `<p class="ws-trad">${highlightTarget(inst.trad, rendering ?? '', false)}</p>`,
+    `<p class="ws-trad">${highlightTarget(withReverentCapitals(inst.trad, inst.tc, reverentCapitalsOn()), rendering ?? '', false)}</p>`,
     `<p class="ws-lit">${highlightTarget(inst.lit, rendering ?? '', true, inst.litTargetOccurrence)}</p>`,
     `</div>`,
   ].join('');
@@ -435,7 +436,7 @@ function renderInstance(inst: InstanceEntry, rendering: string): string {
   return [
     `<div class="ws-instance">`,
     refHtml,
-    `<p class="ws-trad">${highlightTarget(inst.trad, rendering, false)}</p>`,
+    `<p class="ws-trad">${highlightTarget(withReverentCapitals(inst.trad, inst.tc, reverentCapitalsOn()), rendering, false)}</p>`,
     `<p class="ws-lit">${highlightTarget(inst.lit, rendering, true, inst.litTargetOccurrence)}</p>`,
     `</div>`,
   ].join('');

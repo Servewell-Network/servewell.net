@@ -7,6 +7,7 @@ import { canonicalToPhase2 } from '../src/phasingScripts/canonical/canonicalToPh
 import { REVERENT_CAPITALS_FILE, coreWord, reverentCapitalsFromTsv } from '../src/phasingScripts/canonical/canonicalFormat';
 import { capitalsTsv, checkCapitals, parseCapitalList } from '../src/phasingScripts/canonical/importReverentCapitals';
 import { loadTables } from '../src/phasingScripts/canonical/upstreamMerge';
+import { withReverentCapitals } from '../src/phasingScripts/phase2To3/reverentCapitalsText';
 
 const bible = path.join(process.cwd(), 'bible');
 
@@ -80,5 +81,13 @@ describe('reverent capitals', () => {
       'line 6: Gen1:1.3 is not a traditional word id',
     ]);
     expect(capitalsTsv(accepted)).toBe('id\tword\nJhn14:2.t3\tFather\n');
+  });
+
+  it('lowercases listed words in plain verse text unless the option is on', () => {
+    const trad = 'In My “Father’s house are many rooms. He said';
+    expect(withReverentCapitals(trad, [1, 2, 7], false)).toBe('In my “father’s house are many rooms. he said');
+    expect(withReverentCapitals(trad, [1, 2, 7], true)).toBe(trad);
+    expect(withReverentCapitals(trad, undefined, false)).toBe(trad);
+    expect(withReverentCapitals(trad, [99], false)).toBe(trad);
   });
 });

@@ -19,7 +19,9 @@ import {
   getTradIndexSync,
   loadTradIndex,
   prefetchTradIndex,
+  reverentCapitalPositions,
 } from './wordSearchFetch';
+import { REVERENT_CAPITALS_EVENT, reverentCapitalsOn, withReverentCapitals } from './reverentCapitalsText';
 import { searchContactsSnapshot, type ContactsSearchField, type ContactsSearchNotes, type ContactsSearchSnapshot } from './contactsSearchLogic';
 
 // ---------------------------------------------------------------------------
@@ -963,7 +965,8 @@ async function updateVerseText(): Promise<void> {
     if (tradDiv) {
       if (showTrad) {
         if (!tradDiv.dataset.loaded) {
-          const text = currentTradByVerse.get(vr) ?? '';
+          const raw = currentTradByVerse.get(vr) ?? '';
+          const text = withReverentCapitals(raw, reverentCapitalPositions(raw), reverentCapitalsOn());
           tradDiv.innerHTML = text ? highlightRenderings(text, renderings) : '';
           tradDiv.dataset.loaded = '1';
         }
@@ -1370,6 +1373,14 @@ export function createWordSearchModule(): AppModule {
       };
       document.addEventListener('keydown', keydownHandler);
       disposers.push(() => document.removeEventListener('keydown', keydownHandler));
+
+      // Redraw shown traditional text when reverential capitalization is turned on or off.
+      const capitalsHandler = () => {
+        document.querySelectorAll<HTMLDivElement>(`#${RESULTS_ID} .ws-sr-trad`).forEach(div => { delete div.dataset.loaded; });
+        void updateVerseText();
+      };
+      window.addEventListener(REVERENT_CAPITALS_EVENT, capitalsHandler);
+      disposers.push(() => window.removeEventListener(REVERENT_CAPITALS_EVENT, capitalsHandler));
 
       // Prefetch word index on idle, trad index a beat later so it doesn't
       // compete with the primary index fetch on page load.

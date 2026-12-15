@@ -1,5 +1,20 @@
 "use strict";
 (() => {
+  // src/phasingScripts/phase2To3/reverentCapitalsText.ts
+  var REVERENT_CAPITALS_CLASS = "reverent-capitals";
+  function withReverentCapitals(trad, positions, on) {
+    if (on || !positions?.length || !trad) return trad;
+    const words = trad.split(" ");
+    for (const position of positions) {
+      const word = words[position];
+      if (word) words[position] = word.replace(/[A-Z]/, (letter) => letter.toLowerCase());
+    }
+    return words.join(" ");
+  }
+  function reverentCapitalsOn() {
+    return typeof document !== "undefined" && document.documentElement.classList.contains(REVERENT_CAPITALS_CLASS);
+  }
+
   // src/phasingScripts/phase2To3/wordPageEntry.ts
   var BOOK_TO_DISPLAY_NAME = {
     Gen: "Genesis",
@@ -219,7 +234,7 @@
       `<div class="ws-instance">`,
       refHtml,
       rendering ? `<span class="ws-doc-rendering">${esc(rendering)}</span>` : "",
-      `<p class="ws-trad">${highlightTarget(inst.trad, rendering ?? "", false)}</p>`,
+      `<p class="ws-trad">${highlightTarget(withReverentCapitals(inst.trad, inst.tc, reverentCapitalsOn()), rendering ?? "", false)}</p>`,
       `<p class="ws-lit">${highlightTarget(inst.lit, rendering ?? "", true, inst.litTargetOccurrence)}</p>`,
       `</div>`
     ].join("");
@@ -398,7 +413,7 @@
     return [
       `<div class="ws-instance">`,
       refHtml,
-      `<p class="ws-trad">${highlightTarget(inst.trad, rendering, false)}</p>`,
+      `<p class="ws-trad">${highlightTarget(withReverentCapitals(inst.trad, inst.tc, reverentCapitalsOn()), rendering, false)}</p>`,
       `<p class="ws-lit">${highlightTarget(inst.lit, rendering, true, inst.litTargetOccurrence)}</p>`,
       `</div>`
     ].join("");
