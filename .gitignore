@@ -173,6 +173,7 @@ dist
 
 # other
 .DS_Store
+*.code-workspace
 
 
 # specific to this project
