@@ -315,6 +315,13 @@
 				};
 				clearMatchingKeys(window.localStorage);
 				clearMatchingKeys(window.sessionStorage);
+				// Shared settings (dark mode, reverential capitals) also live in sw- cookies, which win over localStorage.
+				document.cookie.split(';').forEach((part) => {
+					const name = part.split('=')[0].trim();
+					if (name.startsWith('sw-')) {
+						document.cookie = `${name}=; Path=/; Max-Age=0`;
+					}
+				});
 			}
 
 			function updateControls() {
