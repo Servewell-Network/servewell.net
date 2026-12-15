@@ -8,7 +8,7 @@ Inputs and reproduction: [Bible-Plan-Phase1-Baseline-And-Sources.md](Bible-Plan-
 
 **Short answer:** almost all of it is a correction worth taking. Two items should not go through unchanged: an upstream typo in the Hebrew lexicon and one alignment regression in Genesis 35:18. Nothing has been adopted; the refreshed data exists only in `Bible-plan-baselines/2026-12-14-upstream-rebuild/`.
 
-Raw field-level report: `/Users/mreese/Documents/Bible-plan-baselines/2026-12-14-upstream-comparison.json` (1,628 field differences in 296 of 1,189 chapters).
+Raw field-level report: `/Users/mreese/Work/Bible-plan-baselines/2026-12-14-upstream-comparison.json` (1,628 field differences in 296 of 1,189 chapters).
 
 ## Summary
 

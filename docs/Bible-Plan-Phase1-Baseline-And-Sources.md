@@ -47,7 +47,7 @@ b083f6d2a802e963aea4962c6d65b06b02b07a644c2a1f3f0a670b3b89397956  TAHOT Job-Sng
 
 | Input | Location | SHA-256 | Used by | Rights |
 |---|---|---|---|---|
-| TVTMS versification mapping | `/Users/mreese/Documents/STEPBible-Data/` (hard-coded path) | `cd5d8d44…66ee806` | `tmpSources/parse-sefaria.mjs` only (Hebrew → English verse numbers for Sefaria commentaries) | CC BY 4.0 |
+| TVTMS versification mapping | `/Users/mreese/Work/STEPBible-Data/` (hard-coded path) | `cd5d8d44…66ee806` | `tmpSources/parse-sefaria.mjs` only (Hebrew → English verse numbers for Sefaria commentaries) | CC BY 4.0 |
 
 The Bible pipeline itself does not read TVTMS. A copy is in the snapshot under `external-step/`.
 
@@ -81,9 +81,9 @@ Never run these in the live working tree during this plan. `p1a-2` deletes `src/
 
 ```sh
 # 1. Copy the snapshot to a fresh directory (example name)
-cp -R /Users/mreese/Documents/Bible-plan-baselines/2026-12-14 /tmp/bible-rebuild
+cp -R /Users/mreese/Work/Bible-plan-baselines/2026-12-14 /tmp/bible-rebuild
 cd /tmp/bible-rebuild
-ln -s /Users/mreese/Documents/servewell.net/node_modules node_modules   # shared, not snapshotted
+ln -s /Users/mreese/Work/servewell.net/node_modules node_modules   # shared, not snapshotted
 
 # 2. Rebuild, in this order
 npm run p1a-2           # STEP -> Phase 2 JSON (resets src/json-Phase2)
@@ -94,8 +94,8 @@ npm run p2-3            # chapter HTML
 npm run p2-words-html   # word pages (dist/words)
 
 # 3. Compare against the snapshot
-node /Users/mreese/Documents/servewell.net/scripts/compare-bible-baselines.mjs \
-  /Users/mreese/Documents/Bible-plan-baselines/2026-12-14/src/json-Phase2/docs \
+node /Users/mreese/Work/servewell.net/scripts/compare-bible-baselines.mjs \
+  /Users/mreese/Work/Bible-plan-baselines/2026-12-14/src/json-Phase2/docs \
   src/json-Phase2/docs  /tmp/bible-rebuild-compare.json
 ```
 
@@ -112,8 +112,8 @@ Environment used: Node v22.17.0, npm 11.11.1, macOS (Darwin 25.6).
 
 ```sh
 node scripts/bible-baseline-manifest.mjs verify \
-  /Users/mreese/Documents/Bible-plan-baselines/2026-12-14 \
-  /Users/mreese/Documents/Bible-plan-baselines/2026-12-14.sha256.json
+  /Users/mreese/Work/Bible-plan-baselines/2026-12-14 \
+  /Users/mreese/Work/Bible-plan-baselines/2026-12-14.sha256.json
 ```
 
 ## 5. Rollback
