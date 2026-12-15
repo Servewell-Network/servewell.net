@@ -1123,7 +1123,8 @@
         {
           "EnglishWord": "His",
           "StrongsId": "H6440",
-          "OriginalMorphemeId": "Num6:25.4"
+          "OriginalMorphemeId": "Num6:25.4",
+          "ReverentCapital": true
         },
         {
           "EnglishWord": "face",
@@ -1218,7 +1219,8 @@
         {
           "EnglishWord": "His",
           "StrongsId": "H6440",
-          "OriginalMorphemeId": "Num6:26.5"
+          "OriginalMorphemeId": "Num6:26.5",
+          "ReverentCapital": true
         },
         {
           "EnglishWord": "countenance",
@@ -1578,7 +1580,8 @@
         {
           "EnglishWord": "Him,",
           "StrongsId": "H3045",
-          "OriginalMorphemeId": "Pro3:6.7"
+          "OriginalMorphemeId": "Pro3:6.7",
+          "ReverentCapital": true
         },
         {
           "InsertionType": "Paragraph Start",
@@ -1592,7 +1595,8 @@
         {
           "EnglishWord": "He",
           "StrongsId": "H1931",
-          "OriginalMorphemeId": "Pro3:6.9"
+          "OriginalMorphemeId": "Pro3:6.9",
+          "ReverentCapital": true
         },
         {
           "EnglishWord": "will",
@@ -1702,7 +1706,8 @@
         {
           "EnglishWord": "He",
           "StrongsId": "H1931",
-          "OriginalMorphemeId": "Isa53:5.2"
+          "OriginalMorphemeId": "Isa53:5.2",
+          "ReverentCapital": true
         },
         {
           "EnglishWord": "was",
@@ -1736,7 +1741,8 @@
         {
           "EnglishWord": "He",
           "StrongsId": "H1792",
-          "OriginalMorphemeId": "Isa53:5.7"
+          "OriginalMorphemeId": "Isa53:5.7",
+          "ReverentCapital": true
         },
         {
           "EnglishWord": "was",
@@ -1810,7 +1816,8 @@
         {
           "EnglishWord": "Him,",
           "StrongsId": "H5921",
-          "OriginalMorphemeId": "Isa53:5.15"
+          "OriginalMorphemeId": "Isa53:5.15",
+          "ReverentCapital": true
         },
         {
           "InsertionType": "Paragraph Start",
@@ -1829,7 +1836,8 @@
         {
           "EnglishWord": "His",
           "StrongsId": "H2250",
-          "OriginalMorphemeId": "Isa53:5.19"
+          "OriginalMorphemeId": "Isa53:5.19",
+          "ReverentCapital": true
         },
         {
           "EnglishWord": "stripes",

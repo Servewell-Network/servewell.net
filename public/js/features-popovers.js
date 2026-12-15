@@ -141,7 +141,7 @@
     },
     'need-reverent-capitals': {
       title: 'Reverential capitalization',
-      content: '<p><strong>Value</strong><br>The Traditional translation capitalizes some words out of reverence for God, such as "He" and "His", or "Father" in "my Father\'s house". By default these are shown the way normal English grammar would write them: names stay capitalized (God, the Lord, the Holy Spirit), while pronouns and common nouns are lowercase. Turn the option on to see the reverential capitals.</p><p><strong>Status</strong><br>Coming soon. The checkbox is in the menu, but the list of words is still being reviewed, so for now it has no effect.</p><p><strong>Steps</strong><br>Tap the three-stroke hamburger menu in the top-left corner and select the checkbox labeled "Reverential capitalization". Your choice is remembered in this browser.</p>'
+      content: '<p><strong>Value</strong><br>The Bible\'s original languages do not start any words with capital letters. English does so for names (including God, the Lord, and the Holy Spirit when used as names). Some people also prefer reverential capitalization for divine pronouns, such as "He" and "His", and similar references such as "Father" in "my Father\'s house", so this option applies that rule.</p><p><strong>Principles</strong><br>See <a href="/reverential-capitalization" style="color:var(--fg);text-decoration:underline;">how each kind of word is capitalized</a>, with examples.</p><p><strong>Status</strong><br>Experimental.</p><p><strong>Steps</strong><br>Tap the three-stroke hamburger menu in the top-left corner and select the checkbox labeled "Reverential capitalization". Your choice is remembered in this browser.</p>'
     },
     'need-bible-navigation': {
       title: 'Bible navigation',
