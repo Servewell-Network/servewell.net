@@ -41,6 +41,7 @@ export interface EnglishWordInfo {
     "OriginalMorphemeId"?: string;
   "ResolvedOriginalMorphemeIds"?: string[]; // explicit resolved mappings when one traditional word maps to multiple literal morphemes
     "OriginalMorphemeIds"?: string[]; // candidate literal morphemes when one-to-one alignment is ambiguous
+    "ReverentCapital"?: boolean; // capitalized only out of reverence; shown lowercase unless the reader turns reverential capitalization on (bible/display/reverent-capitals.tsv)
 }
 export interface EnglishInsertion {
     "InsertionType": 'Heading' | 'Cross Ref.' | 'Paragraph Start' | 'Space' | 'Footnotes' | 'End Text';

@@ -109,14 +109,13 @@ function ensureStyle(): void {
 }
 
 export function createTransliterationModule(): AppModule {
-  const isChapterPage = !!document.querySelector('main.chapter-page');
-
+  // In the menu on every page, so the choice can be made (and is remembered) before opening a chapter.
   return {
     id: 'transliteration',
     label: 'Transliteration interlinear',
     infoHref: '/features#need-interlinear',
     active: false,
-    includeInMenu: isChapterPage,
+    includeInMenu: true,
     activate() {
       this.active = true;
       ensureStyle();

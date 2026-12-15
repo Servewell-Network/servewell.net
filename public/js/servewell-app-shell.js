@@ -3535,13 +3535,12 @@ body.app-panel-open #app-shell-root .app-overlay {
     document.head.appendChild(style);
   }
   function createTransliterationModule() {
-    const isChapterPage = !!document.querySelector("main.chapter-page");
     return {
       id: "transliteration",
       label: "Transliteration interlinear",
       infoHref: "/features#need-interlinear",
       active: false,
-      includeInMenu: isChapterPage,
+      includeInMenu: true,
       activate() {
         this.active = true;
         ensureStyle();
@@ -3552,6 +3551,25 @@ body.app-panel-open #app-shell-root .app-overlay {
         this.active = false;
         document.documentElement.classList.remove("show-translit");
         removeTransliterations();
+      }
+    };
+  }
+
+  // src/phasingScripts/phase2To3/createReverentCapitalsModule.ts
+  var REVERENT_CAPITALS_CLASS = "reverent-capitals";
+  function createReverentCapitalsModule() {
+    return {
+      id: "reverent-capitals",
+      label: "Reverential capitalization",
+      active: false,
+      includeInMenu: true,
+      activate() {
+        this.active = true;
+        document.documentElement.classList.add(REVERENT_CAPITALS_CLASS);
+      },
+      deactivate() {
+        this.active = false;
+        document.documentElement.classList.remove(REVERENT_CAPITALS_CLASS);
       }
     };
   }
@@ -5849,6 +5867,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     modules.register(createBibleNavModule(delegator));
     modules.register(createVerseNumberPopoverModule(delegator));
     modules.register(createTransliterationModule());
+    modules.register(createReverentCapitalsModule());
     modules.register(createSelectionControlModule());
     modules.register(createWordSearchModule());
     registerShellListeners(delegator, shell, theme, modules);

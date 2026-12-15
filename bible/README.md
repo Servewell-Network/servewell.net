@@ -11,6 +11,7 @@ This directory is the source of truth for the ServeWell.Net Literal Bible and th
 | `grammar.tsv` | grammar code | Readable expansion of each morphology code |
 | `text/<book>/<Chapter>.original.tsv` | original-language morpheme | Literal Bible: script, transliteration, gloss, Strong's, grammar code, source |
 | `text/<book>/<Chapter>.traditional.tsv` | traditional English word or insertion | Traditional Bible: words (`kind` = `word`), headings, footnotes, cross-references, paragraph markers, and their alignment to morphemes |
+| `display/reverent-capitals.tsv` | traditional word | Words capitalized only out of reverence (`id`, `word`). Chapter pages show them in lowercase unless the reader turns on "Reverential capitalization". |
 | `corrections/root-glosses.tsv` | correction | Fixes applied to upstream data during upstream updates (e.g., a STEP typo) |
 | `upstream/` | — | Record of the last imported upstream release and review files from `npm run upstream:update` |
 
@@ -40,6 +41,19 @@ An edit list is a TSV file with the header `id	field	current	new	note`:
 - `note`: a comment for reviewers. It is not stored.
 
 Values use the same escapes as the source files. Edits that are already applied are reported as unchanged, so a list can be applied more than once. Review the resulting diff before committing.
+
+## Reverential Capitalization
+
+The Traditional Bible capitalizes some words only out of reverence for God (`He`, `His`, `Father` in "my Father's house"). Chapter pages show those words in normal English capitalization (proper nouns capitalized, the rest lowercase) unless the reader checks "Reverential capitalization" in the menu; the choice is saved in the browser.
+
+The words are listed in `display/reverent-capitals.tsv` by traditional word id, with the word as a check. To replace the list:
+
+```sh
+npm run bible:import-reverent-capitals -- list.tsv --dry-run   # report only
+npm run bible:import-reverent-capitals -- list.tsv             # write, then: npm run phasing
+```
+
+The input needs `id` and `word` columns. If it has a `label` column, only rows labeled `reverential` are imported; other columns (notes, context) are ignored. Each id must be a traditional word whose text, without punctuation or a possessive `'s`, is that word; otherwise nothing is written. If a later text edit changes a listed word, `npm run phasing` warns and shows that word with its capital.
 
 ## Sources And Licenses
 

@@ -4,7 +4,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {
-  CHAPTER_COLUMNS, ORIGINAL_COLUMNS, TRADITIONAL_COLUMNS, grammarFromTsv, lexiconFromTsv, readTsv, rowsToChapter, serializeChapterJson,
+  CHAPTER_COLUMNS, ORIGINAL_COLUMNS, REVERENT_CAPITALS_FILE, TRADITIONAL_COLUMNS, grammarFromTsv, lexiconFromTsv, readTsv, reverentCapitalsFromTsv,
+  rowsToChapter, serializeChapterJson, type DisplayOptions,
 } from './canonicalFormat';
 
 export function canonicalToPhase2(canonicalDir: string, docsOutDir: string) {
@@ -15,17 +16,22 @@ export function canonicalToPhase2(canonicalDir: string, docsOutDir: string) {
   const lexicon = lexiconFromTsv(read('lexicon.tsv'));
   const grammar = grammarFromTsv(read('grammar.tsv'));
   const chapterRows = readTsv(read('chapters.tsv'), ['path', ...CHAPTER_COLUMNS.map(column => column.column)], 'chapters.tsv');
+  const warnings: string[] = [];
+  const display: DisplayOptions = { used: new Set(), warn: message => warnings.push(message) };
+  if (fs.existsSync(path.join(canonicalDir, REVERENT_CAPITALS_FILE))) display.reverentCapitals = reverentCapitalsFromTsv(read(REVERENT_CAPITALS_FILE));
   for (const chapterRow of chapterRows) {
     const chapterPath = chapterRow.path;
     const chapter = rowsToChapter({
       chapterRow,
       originalRows: readTsv(read(`text/${chapterPath}.original.tsv`), ORIGINAL_COLUMNS, `${chapterPath}.original.tsv`),
       traditionalRows: readTsv(read(`text/${chapterPath}.traditional.tsv`), TRADITIONAL_COLUMNS, `${chapterPath}.traditional.tsv`),
-    }, lexicon, grammar);
+    }, lexicon, grammar, display);
     fs.mkdirSync(path.join(docsOutDir, path.dirname(chapterPath)), { recursive: true });
     fs.writeFileSync(path.join(docsOutDir, `${chapterPath}.json`), serializeChapterJson(chapter));
   }
-  return { chapters: chapterRows.length };
+  for (const id of display.reverentCapitals?.keys() ?? []) if (!display.used!.has(id)) warnings.push(`${REVERENT_CAPITALS_FILE}: ${id} is not a word in the text; skipped`);
+  for (const warning of warnings) console.warn(warning);
+  return { chapters: chapterRows.length, ...(display.reverentCapitals ? { reverentCapitals: display.used!.size, warnings: warnings.length } : {}) };
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(new URL(import.meta.url).pathname)) {

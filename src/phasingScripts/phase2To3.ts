@@ -100,6 +100,10 @@ function combinedRootValue(morpheme: Snippet['OriginalMorphemes'][number]): stri
   return [sound, idea].filter((part) => part.length > 0).join(' — ');
 }
 
+// Words capitalized only out of reverence. The text keeps its capital; CSS shows it in lowercase unless the
+// reader turns on reverential capitalization (html.reverent-capitals, see createReverentCapitalsModule).
+const REVERENT_CAPITAL_CLASS = 'reverent-capital';
+
 interface RenderableTokenPart {
   text: string;
   html: string;
@@ -116,6 +120,7 @@ type TraditionalParagraphToken =
       originalToken?: string;
       tokenSegmentOrdinal?: number;
       tokenSegmentCount?: number;
+      reverentCapital?: boolean;
     }
   | {
       kind: 'text';
@@ -543,7 +548,8 @@ function renderTraditionalPane(snippet: Snippet, idPrefix = ''): string {
             resolvedOriginalMorphemeIds: item.ResolvedOriginalMorphemeIds,
             originalToken: wordSegments.length > 1 ? token : undefined,
             tokenSegmentOrdinal: wordSegments.length > 1 ? segmentIndex + 1 : undefined,
-            tokenSegmentCount: wordSegments.length > 1 ? wordSegments.length : undefined
+            tokenSegmentCount: wordSegments.length > 1 ? wordSegments.length : undefined,
+            reverentCapital: item.ReverentCapital
           });
         }
       }
@@ -679,7 +685,7 @@ function renderTraditionalParagraphTokens(
 
     const hasTrailingEmDash = token.text.endsWith('\u2014');
     const displayText = hasTrailingEmDash ? token.text.slice(0, -1) : token.text;
-    appendTokenHtml(displayText, renderWordToken(displayText, popoverId, metadataEntries));
+    appendTokenHtml(displayText, renderWordToken(displayText, popoverId, metadataEntries, token.reverentCapital ? REVERENT_CAPITAL_CLASS : undefined));
     if (hasTrailingEmDash) {
       html += ' \u2013';
       plainText += ' \u2013';
@@ -745,7 +751,8 @@ function splitTokenIntoWords(tokenText: string): string[] {
   return normalized.split(' ').filter((segment) => segment.length > 0);
 }
 
-function renderWordToken(displayText: string, popoverId: string, metadataEntries: MetadataEntry[]): string {
+function renderWordToken(displayText: string, popoverId: string, metadataEntries: MetadataEntry[], extraClass?: string): string {
+  const tokenClass = extraClass ? `word-token ${extraClass}` : 'word-token';
   const escapedDisplayText = escapeHtml(displayText);
   const escapedDisplayTextAttribute = escapeHtmlAttribute(displayText);
 
@@ -755,7 +762,7 @@ function renderWordToken(displayText: string, popoverId: string, metadataEntries
 
     return [
       `<span class="word-wrap">`,
-      `<button type="button" class="word-token" popovertarget="${escapedSharedPopoverId}" data-m="${encodedMetadata}" aria-label="Show metadata for ${escapedDisplayTextAttribute}">${escapedDisplayText}</button>`,
+      `<button type="button" class="${tokenClass}" popovertarget="${escapedSharedPopoverId}" data-m="${encodedMetadata}" aria-label="Show metadata for ${escapedDisplayTextAttribute}">${escapedDisplayText}</button>`,
       `</span>`
     ].join('');
   }
@@ -764,7 +771,7 @@ function renderWordToken(displayText: string, popoverId: string, metadataEntries
 
   return [
     `<span class="word-wrap">`,
-    `<button type="button" class="word-token" popovertarget="${escapedPopoverId}" aria-label="Show metadata for ${escapedDisplayTextAttribute}">${escapedDisplayText}</button>`,
+    `<button type="button" class="${tokenClass}" popovertarget="${escapedPopoverId}" aria-label="Show metadata for ${escapedDisplayTextAttribute}">${escapedDisplayText}</button>`,
     `<span id="${escapedPopoverId}" class="word-popover" popover="auto">`,
     `<span class="word-popover-header">`,
     `<strong class="word-popover-title">${escapedDisplayText}</strong>`,
@@ -1459,6 +1466,9 @@ function getChapterPageCss(): string[] {
     '  padding: 0.04rem 0.08rem;',
     '  border-radius: 0.25rem;',
     '  line-height: inherit;',
+    '}',
+    'html:not(.reverent-capitals) .word-token.reverent-capital {',
+    '  text-transform: lowercase;',
     '}',
     '.word-token:hover {',
     '  background: var(--hover-bg);',

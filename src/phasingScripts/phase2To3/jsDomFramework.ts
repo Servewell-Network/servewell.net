@@ -42,6 +42,7 @@ import { createDeveloperRoleModule } from './createDeveloperRoleModule';
 import { createModeratorRoleModule } from './createModeratorRoleModule';
 import { createDevTimeModule } from './createDevTimeModule';
 import { createTransliterationModule } from './createTransliterationModule';
+import { createReverentCapitalsModule } from './createReverentCapitalsModule';
 import { createSelectionControlModule } from './createSelectionControlModule';
 import { createWordSearchModule } from './createWordSearchModule';
 
@@ -102,6 +103,7 @@ export function jsDomFramework() {
   modules.register(createBibleNavModule(delegator));
   modules.register(createVerseNumberPopoverModule(delegator));
   modules.register(createTransliterationModule());
+  modules.register(createReverentCapitalsModule());
   modules.register(createSelectionControlModule());
   modules.register(createWordSearchModule());
 

@@ -58,7 +58,7 @@ export const GREEK_MORPHEME_KEYS = ['MorphemeId', 'OriginalMorphemeScript', 'Eng
   'OriginalRootTransliteration', 'OriginalMorphemeGrammarCode', 'OriginalMorphemeGrammar', 'OriginalMorphemeGrammarFunction',
   'OriginalMorphemeVerbalAspect', 'OriginalMorphemeVerbalTenseOrTime', 'OriginalMorphemeVerbalPerson', 'OriginalMorphemeVerbalNumber',
   'EnglishSubstitutionInfo', 'OriginalLanguage'];
-export const WORD_KEYS = ['EnglishWord', 'StrongsId', 'OriginalMorphemeId', 'ResolvedOriginalMorphemeIds', 'OriginalMorphemeIds'];
+export const WORD_KEYS = ['EnglishWord', 'StrongsId', 'OriginalMorphemeId', 'ResolvedOriginalMorphemeIds', 'OriginalMorphemeIds', 'ReverentCapital'];
 export const CHAPTER_KEYS = ['DocumentOrBook', 'DocOrBookAbbreviation', 'PaddedNumWithDocAbbr', 'PaddedChapterNumber', 'ChapterId',
   'ChapterNumber', 'NumPrecedingVersesToInclude', 'NumFollowingVersesToInclude', 'SnippetsAndExplanations'];
 
@@ -76,6 +76,9 @@ export const ORIGINAL_COLUMNS = ['verse', 'verse_number', ...MORPHEME_FIELDS.map
 export const TRADITIONAL_COLUMNS = ['verse', 'id', 'kind', 'text', 'strongs', 'morpheme', 'resolved', 'candidates'];
 export const LEXICON_COLUMNS = ['strongs', ...LEXICON_FIELDS.map(field => field.column)];
 export const GRAMMAR_COLUMNS = ['code', ...GRAMMAR_FIELDS.map(field => field.column)];
+// display/reverent-capitals.tsv: traditional words capitalized only out of reverence (id, and the word as a check).
+export const REVERENT_CAPITAL_COLUMNS = ['id', 'word'];
+export const REVERENT_CAPITALS_FILE = 'display/reverent-capitals.tsv';
 export const WORD_KIND = 'word';
 const ID_LIST_SEPARATOR = '+';
 
@@ -289,7 +292,32 @@ export function chapterToRows(chapter: Chapter, path: string, lexicon: Map<strin
   return { chapterRow, originalRows, traditionalRows };
 }
 
-export function rowsToChapter(canonical: CanonicalChapter, lexicon: Map<string, LexiconEntry>, grammar: Map<string, GrammarEntry>): Chapter {
+/** The word itself, for checking a display list against the text: no surrounding punctuation or possessive ending. */
+export function coreWord(text: string): string {
+  return text.replace(/^[^A-Za-z]+/, '').replace(/[^A-Za-z]+$/, '').replace(/[’']s$/, '');
+}
+
+export function reverentCapitalsFromTsv(text: string, label = REVERENT_CAPITALS_FILE): Map<string, string> {
+  const result = new Map<string, string>();
+  for (const row of readTsv(text, REVERENT_CAPITAL_COLUMNS, label)) {
+    const id = unescapeCell(row.id);
+    if (result.has(id)) throw new Error(`${label}: ${id} is listed twice`);
+    result.set(id, unescapeCell(row.word));
+  }
+  return result;
+}
+
+/**
+ * Display options for rowsToChapter. reverentCapitals maps traditional word ids to the expected word; a listed
+ * word that matches gets ReverentCapital. Ids it uses are added to used; mismatches are reported through warn.
+ */
+export interface DisplayOptions {
+  reverentCapitals?: Map<string, string>;
+  used?: Set<string>;
+  warn?: (message: string) => void;
+}
+
+export function rowsToChapter(canonical: CanonicalChapter, lexicon: Map<string, LexiconEntry>, grammar: Map<string, GrammarEntry>, display: DisplayOptions = {}): Chapter {
   const { chapterRow } = canonical;
   const greek = isGreekBook(unescapeCell(chapterRow.padded_book));
   const chapterValues: Record<string, unknown> = {};
@@ -329,12 +357,26 @@ export function rowsToChapter(canonical: CanonicalChapter, lexicon: Map<string, 
         OriginalMorphemeId: cellToValue(row.morpheme, 'optional'),
         ResolvedOriginalMorphemeIds: row.resolved === '' ? undefined : row.resolved.split(ID_LIST_SEPARATOR).map(unescapeCell),
         OriginalMorphemeIds: row.candidates === '' ? undefined : row.candidates.split(ID_LIST_SEPARATOR).map(unescapeCell),
+        ReverentCapital: reverentCapital(row, display),
       }, WORD_KEYS) as unknown as EnglishWordInfo);
     } else {
       snippet.EnglishHeadingsAndWords.push({ InsertionType: unescapeCell(row.kind), Text: unescapeCell(row.text) } as EnglishInsertion);
     }
   }
   return { ...chapterValues, SnippetsAndExplanations: [...snippets.values()] } as unknown as Chapter;
+}
+
+function reverentCapital(row: Record<string, string>, display: DisplayOptions): true | undefined {
+  const id = unescapeCell(row.id);
+  const expected = display.reverentCapitals?.get(id);
+  if (expected === undefined) return undefined;
+  display.used?.add(id);
+  const actual = coreWord(unescapeCell(row.text));
+  if (actual !== expected) {
+    display.warn?.(`${REVERENT_CAPITALS_FILE}: ${id} is "${actual}" in the text, not "${expected}"; skipped`);
+    return undefined;
+  }
+  return true;
 }
 
 export function serializeChapterJson(chapter: Chapter): string {
