@@ -1,3 +1,5 @@
+import { absolutizeSiteLinks, siteHref } from './siteLinks';
+
 export type ShellModuleListItem = {
   id: string;
   label: string;
@@ -791,6 +793,9 @@ body.app-panel-open #app-shell-root .app-overlay {
   </div>
 </div>`
     );
+    // On words.servewell.net, "/features" and the like must open the main site.
+    const shellRoot = qs('#app-shell-root');
+    if (shellRoot) absolutizeSiteLinks(shellRoot);
   }
 
   document.body.classList.add('with-app-shell');
@@ -1352,7 +1357,7 @@ body.app-panel-open #app-shell-root .app-overlay {
       .map((module) => {
         const checked = module.active ? ' checked' : '';
         const infoLink = module.infoHref
-          ? `<a class="app-checkrow-info" href="${module.infoHref}" title="Open details" aria-label="Open details for ${module.label}">i</a>`
+          ? `<a class="app-checkrow-info" href="${siteHref(module.infoHref)}" title="Open details" aria-label="Open details for ${module.label}">i</a>`
           : '';
         return `
 <label class="app-checkrow">

@@ -40,6 +40,23 @@
     return { registerSublistener };
   }
 
+  // src/phasingScripts/phase2To3/siteLinks.ts
+  var MAIN_SITE = "https://servewell.net";
+  function onSubdomain() {
+    if (typeof location === "undefined") return false;
+    return location.hostname.endsWith(".servewell.net");
+  }
+  function siteHref(href) {
+    if (!href.startsWith("/") || href.startsWith("//")) return href;
+    return onSubdomain() ? `${MAIN_SITE}${href}` : href;
+  }
+  function absolutizeSiteLinks(root) {
+    if (!onSubdomain()) return;
+    root.querySelectorAll('a[href^="/"]').forEach((link) => {
+      link.setAttribute("href", siteHref(link.getAttribute("href") || ""));
+    });
+  }
+
   // src/phasingScripts/phase2To3/createShell.ts
   function qs(selector) {
     return document.querySelector(selector);
@@ -812,6 +829,8 @@ body.app-panel-open #app-shell-root .app-overlay {
   </div>
 </div>`
       );
+      const shellRoot = qs("#app-shell-root");
+      if (shellRoot) absolutizeSiteLinks(shellRoot);
     }
     document.body.classList.add("with-app-shell");
     const legacyHomeLink = document.querySelector('body > a[href="/"]');
@@ -1284,7 +1303,7 @@ body.app-panel-open #app-shell-root .app-overlay {
       if (!container) return;
       container.innerHTML = modules.map((module) => {
         const checked = module.active ? " checked" : "";
-        const infoLink = module.infoHref ? `<a class="app-checkrow-info" href="${module.infoHref}" title="Open details" aria-label="Open details for ${module.label}">i</a>` : "";
+        const infoLink = module.infoHref ? `<a class="app-checkrow-info" href="${siteHref(module.infoHref)}" title="Open details" aria-label="Open details for ${module.label}">i</a>` : "";
         return `
 <label class="app-checkrow">
   <input type="checkbox" data-module-id="${module.id}"${checked}>
