@@ -2,6 +2,8 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.1.24](https://github.com/Servewell-Network/servewell.net/compare/v0.1.23...v0.1.24) (2026-12-15)
+
 ## [0.1.23](https://github.com/Servewell-Network/servewell.net/compare/v0.1.22...v0.1.23) (2026-12-15)
 
 
