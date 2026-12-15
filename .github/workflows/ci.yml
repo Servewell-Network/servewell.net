@@ -1,5 +1,11 @@
 name: CI
 
+# A quick check that a clean checkout builds and passes the fast tests, which
+# catches a file that works locally but was never committed. The slower checks
+# (page-rendering tests on the generated Bible pages, Playwright end-to-end
+# tests, smoke tests) run locally in `npm run pre-deploy`, which every deploy
+# goes through, so they are not repeated here.
+
 on:
   push:
     branches: ["**"]
@@ -10,43 +16,8 @@ permissions:
   contents: read
 
 jobs:
-  changes:
-    runs-on: ubuntu-latest
-    outputs:
-      frontend: ${{ steps.filter.outputs.frontend }}
-      backend: ${{ steps.filter.outputs.backend }}
-      phasing: ${{ steps.filter.outputs.phasing }}
-      shared: ${{ steps.filter.outputs.shared }}
-    steps:
-      - uses: actions/checkout@v4
-      - uses: dorny/paths-filter@v3
-        id: filter
-        with:
-          filters: |
-            frontend:
-              - 'public/**'
-              - 'playwright.config.ts'
-              - 'test/e2e/**'
-            backend:
-              - 'src/index.ts'
-              - 'test/index.spec.ts'
-              - 'test/api-contracts.spec.ts'
-              - 'test/schemas/**'
-              - 'wrangler.jsonc'
-            phasing:
-              - 'src/phasingScripts/**'
-              - 'bible/**'
-              - 'src/json-Phase2/**'
-              - 'test/phasing.spec.ts'
-              - 'scripts/generate-bible-spot-check-fixture.mjs'
-              - 'test/fixtures/bible-spot-checks.json'
-            shared:
-              - 'src/shared/**'
-              - 'test/feature-inventory.spec.ts'
-              - 'scripts/generate-feature-inventory.mjs'
-
   base-checks:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -63,10 +34,9 @@ jobs:
       - name: Type check
         run: npx tsc --noEmit
 
-  backend-tests:
-    runs-on: ubuntu-latest
-    needs: [changes, base-checks]
-    if: needs.changes.outputs.backend == 'true' || github.event_name == 'push'
+  unit-tests:
+    runs-on: ubuntu-24.04
+    needs: base-checks
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -74,13 +44,14 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - name: Run backend and inventory unit tests
-        run: npm run test:run
+      - name: Run worker unit tests
+        run: npm run test:unit
+      - name: Run script tests
+        run: npm run test:scripts
 
   phasing-tests:
-    runs-on: ubuntu-latest
-    needs: [changes, base-checks]
-    if: needs.changes.outputs.phasing == 'true' || github.event_name == 'push'
+    runs-on: ubuntu-24.04
+    needs: base-checks
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -91,20 +62,3 @@ jobs:
       - run: npm run generate:bible-spot-checks
       - name: Run phasing exact-match tests
         run: npm run test:phasing
-
-  e2e-tests:
-    runs-on: ubuntu-latest
-    needs: [changes, base-checks]
-    if: needs.changes.outputs.frontend == 'true' || github.event_name == 'push'
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: npm
-      - run: npm ci
-      - run: npx playwright install --with-deps chromium
-      - name: Run e2e smoke tests
-        run: npm run test:e2e
-        env:
-          CI: true

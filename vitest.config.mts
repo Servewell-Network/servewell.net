@@ -12,6 +12,11 @@ export default defineWorkersConfig({
 		poolOptions: {
 			workers: {
 				wrangler: { configPath: './wrangler.jsonc' },
+				// Test-only values, so the tests do not depend on a private .dev.vars file
+				// (CI has none). They override .dev.vars locally too.
+				miniflare: {
+					bindings: { AUTH_MODERATOR_EMAILS: 'moderator@example.com' },
+				},
 			},
 		},
 	},
