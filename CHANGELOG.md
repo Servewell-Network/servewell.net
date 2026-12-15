@@ -2,6 +2,23 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.1.22](https://github.com/Servewell-Network/servewell.net/compare/v0.1.21...v0.1.22) (2026-12-15)
+
+
+### Features
+
+* **bible:** apply edit lists to the canonical source ([8187ea6](https://github.com/Servewell-Network/servewell.net/commit/8187ea65f1741610e44ed264653e163ed6b179ee))
+* **bible:** keep the capital on "the Name" standing alone ([fca3721](https://github.com/Servewell-Network/servewell.net/commit/fca37211321dbb1bef029b5f2d9cab544b8d5d25))
+* **bible:** optional reverential capitalization, off by default ([c3c07e6](https://github.com/Servewell-Network/servewell.net/commit/c3c07e64c088dde751954d52892a05235299f38f))
+* **bible:** reverential capitalization in search results and word study pages; features page entry ([ba20c51](https://github.com/Servewell-Network/servewell.net/commit/ba20c516f3d66a8d0e88d7f87ce70c0e126be215))
+* **bible:** reverential capitalization word list and principles page ([cdd0616](https://github.com/Servewell-Network/servewell.net/commit/cdd0616d21795092914c4c9a493d529cd0691927))
+* share dark mode and reverential capitalization with words.servewell.net ([6ce2271](https://github.com/Servewell-Network/servewell.net/commit/6ce2271287a18fb6acdeeef3fd29b114407a0a11))
+
+
+### Bug Fixes
+
+* **contacts:** moderator access requests, load-time shield flash, error wording ([9c97ea1](https://github.com/Servewell-Network/servewell.net/commit/9c97ea113789454eb10a666e359cf6b1099daad4))
+
 ## [0.1.21](https://github.com/Servewell-Network/servewell.net/compare/v0.1.20...v0.1.21) (2026-12-14)
 
 
