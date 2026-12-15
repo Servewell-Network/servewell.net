@@ -22,7 +22,8 @@
     "need-copy-simplification",
     "need-word-study-groupings",
     "need-recent-changes",
-    "need-receiving-suggestions"
+    "need-receiving-suggestions",
+    "need-friend-list"
   ],
   "whatsNextPageIds": [
     "need-settings-in-links",
@@ -39,7 +40,6 @@
     "need-swn-swan-logo",
     "need-clarified-bible-column",
     "need-inspire-equip",
-    "need-friend-list",
     "need-footnotes",
     "need-topical-index",
     "need-bookmark-sync",
