@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.1.23](https://github.com/Servewell-Network/servewell.net/compare/v0.1.22...v0.1.23) (2026-12-15)
+
+
+### Bug Fixes
+
+* menu links on word study pages (What's Next, Features, About) now open the right page ([0da7d88](https://github.com/Servewell-Network/servewell.net/commit/0da7d8882de46af60d2e526ac6c55ad2773e2cb2))
+
 ## [0.1.22](https://github.com/Servewell-Network/servewell.net/compare/v0.1.21...v0.1.22) (2026-12-15)
 
 
