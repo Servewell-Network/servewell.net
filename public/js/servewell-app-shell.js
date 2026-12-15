@@ -1305,23 +1305,68 @@ body.app-panel-open #app-shell-root .app-overlay {
     };
   }
 
+  // src/phasingScripts/phase2To3/sharedPrefs.ts
+  var SHARED_PREF_COOKIES = {
+    "servewell-theme": "sw-theme",
+    "servewell-module-reverent-capitals": "sw-reverent-capitals"
+  };
+  var ONE_YEAR_SECONDS = 365 * 24 * 60 * 60;
+  var SHARED_DOMAIN = "servewell.net";
+  function readCookie(name) {
+    try {
+      const match = document.cookie.match(new RegExp("(?:^|;\\s*)" + name + "=([^;]*)"));
+      return match ? decodeURIComponent(match[1]) : null;
+    } catch {
+      return null;
+    }
+  }
+  function writeCookie(name, value) {
+    try {
+      const host = location.hostname;
+      const onSharedDomain = host === SHARED_DOMAIN || host.endsWith("." + SHARED_DOMAIN);
+      const parts = [
+        `${name}=${encodeURIComponent(value)}`,
+        "Path=/",
+        `Max-Age=${ONE_YEAR_SECONDS}`,
+        "SameSite=Lax"
+      ];
+      if (onSharedDomain) parts.push(`Domain=${SHARED_DOMAIN}`);
+      if (location.protocol === "https:") parts.push("Secure");
+      document.cookie = parts.join("; ");
+    } catch {
+    }
+  }
+  function readPref(storageKey2) {
+    const cookieName = SHARED_PREF_COOKIES[storageKey2];
+    if (cookieName) {
+      const fromCookie = readCookie(cookieName);
+      if (fromCookie !== null) return fromCookie;
+    }
+    try {
+      return localStorage.getItem(storageKey2) ?? "";
+    } catch {
+      return "";
+    }
+  }
+  function writePref(storageKey2, value) {
+    try {
+      localStorage.setItem(storageKey2, value);
+    } catch {
+    }
+    const cookieName = SHARED_PREF_COOKIES[storageKey2];
+    if (cookieName) writeCookie(cookieName, value);
+  }
+
   // src/phasingScripts/phase2To3/createTheme.ts
   function createTheme(shell) {
     const themeStorageKey = "servewell-theme";
     function set2(theme) {
       document.documentElement.dataset.theme = theme;
       shell.syncThemeInputs(theme);
-      try {
-        localStorage.setItem(themeStorageKey, theme);
-      } catch {
-      }
+      writePref(themeStorageKey, theme);
     }
     function restore() {
-      let savedTheme = "";
-      try {
-        savedTheme = localStorage.getItem(themeStorageKey) || "";
-      } catch {
-      }
+      const savedTheme = readPref(themeStorageKey);
       set2(savedTheme === "dark" ? "dark" : "light");
     }
     return { set: set2, restore };
@@ -1345,10 +1390,7 @@ body.app-panel-open #app-shell-root .app-overlay {
       if (!module) return;
       module.activate();
       shell.syncModuleInputs(id, true);
-      try {
-        localStorage.setItem(storageKey(id), "1");
-      } catch {
-      }
+      writePref(storageKey(id), "1");
     }
     function deactivate(id, options) {
       const module = modules[id];
@@ -1356,10 +1398,7 @@ body.app-panel-open #app-shell-root .app-overlay {
       module.deactivate();
       shell.syncModuleInputs(id, false);
       if (options?.persist === false) return;
-      try {
-        localStorage.setItem(storageKey(id), "0");
-      } catch {
-      }
+      writePref(storageKey(id), "0");
     }
     function isActive(id) {
       return !!modules[id]?.active;
@@ -1371,11 +1410,7 @@ body.app-panel-open #app-shell-root .app-overlay {
       Object.values(modules).forEach((module) => {
         if (module.includeInMenu === false) return;
         if (module.available === false) return;
-        let saved = "";
-        try {
-          saved = localStorage.getItem(storageKey(module.id)) ?? "";
-        } catch {
-        }
+        const saved = readPref(storageKey(module.id));
         if (saved === "1") activate(module.id);
         else if (!saved && module.defaultActive) activate(module.id);
       });

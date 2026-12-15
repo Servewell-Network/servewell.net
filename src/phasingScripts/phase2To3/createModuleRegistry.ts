@@ -1,4 +1,5 @@
 import type { ShellApi } from './createShell';
+import { readPref, writePref } from './sharedPrefs';
 
 export type AppModule = {
   id: string;
@@ -48,7 +49,7 @@ export function createModuleRegistry(shell: ShellApi): ModuleRegistry {
     if (!module) return;
     module.activate();
     shell.syncModuleInputs(id, true);
-    try { localStorage.setItem(storageKey(id), '1'); } catch {}
+    writePref(storageKey(id), '1');
   }
 
   function deactivate(id: string, options?: { persist?: boolean }) {
@@ -57,7 +58,7 @@ export function createModuleRegistry(shell: ShellApi): ModuleRegistry {
     module.deactivate();
     shell.syncModuleInputs(id, false);
     if (options?.persist === false) return;
-    try { localStorage.setItem(storageKey(id), '0'); } catch {}
+    writePref(storageKey(id), '0');
   }
 
   function isActive(id: string): boolean {
@@ -72,8 +73,8 @@ export function createModuleRegistry(shell: ShellApi): ModuleRegistry {
     Object.values(modules).forEach((module) => {
       if (module.includeInMenu === false) return;
       if (module.available === false) return;
-      let saved = '';
-      try { saved = localStorage.getItem(storageKey(module.id)) ?? ''; } catch {}
+      // Some choices are shared with words.servewell.net through a cookie (sharedPrefs).
+      const saved = readPref(storageKey(module.id));
       if (saved === '1') activate(module.id);
       else if (!saved && module.defaultActive) activate(module.id);
     });

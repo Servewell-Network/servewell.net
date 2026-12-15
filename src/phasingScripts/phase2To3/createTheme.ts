@@ -1,4 +1,5 @@
 import type { ShellApi } from './createShell';
+import { readPref, writePref } from './sharedPrefs';
 
 export type ThemeName = 'light' | 'dark';
 
@@ -14,16 +15,12 @@ export function createTheme(shell: Pick<ShellApi, 'syncThemeInputs'>): ThemeApi 
     document.documentElement.dataset.theme = theme;
     shell.syncThemeInputs(theme);
 
-    try {
-      localStorage.setItem(themeStorageKey, theme);
-    } catch {}
+    // Also saved in a cookie shared with words.servewell.net (sharedPrefs).
+    writePref(themeStorageKey, theme);
   }
 
   function restore() {
-    let savedTheme = '';
-    try {
-      savedTheme = localStorage.getItem(themeStorageKey) || '';
-    } catch {}
+    const savedTheme = readPref(themeStorageKey);
 
     set(savedTheme === 'dark' ? 'dark' : 'light');
   }
