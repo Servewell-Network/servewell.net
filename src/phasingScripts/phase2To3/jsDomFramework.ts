@@ -1,35 +1,3 @@
-/*
-We need. An object. Where the keys are events. And the value. Is. Event listener objects. 
-We need. Event listener objects. Where the. Keys. Are. Tag names. And the values. Are. Modules. Better listening. 
-We need. A register and deregister function. So that A modules tag name and event name. Can be added or removed. 
-We need a button type. That has a checkbox. And either. Symbol or text or both? 
-When you click on the symbol or text. Comma which represent an action like mute.A flyout. 
-The flyout gives information. And the ability to pin or unpin. 
-There are special buttons. That are similar. But they represent a mode. 
-A mode is a collection of settings. Where settings are. Key value pairs. 
-If a mode. Is set to on. It controls all of those key value pairs. 
-If someone. Changes the value of a key the mode owns. Comma then the Mode automatically turns. Itself off. 
-There's a pinned section. And a recent section. In the top bar. 
-There's a default mode, always pinned. And that brings back pinned things like search. 
-There's also a hamburger menu. Or such. That is. Always pinned. it is the overflow. 
-When a. Checkbox. Is toggled. It removes. Or registers. That module's listeners. 
-Dark Mode may be an exception. As it may have no listeners. 
-So putting those together, let's say. That. Toggle. Runs. A module's init function. 
-I think proving all of this. Would be a decent basis. 
-I'm making this simple. JS DOM framework because I don't. Know that I need. A multipurpose tool. 
-It feels more efficient and lightweight to just have what I need. 
-Does this work for Bible nav? That has. More state, not just Boolean. 
-Maybe that's an alternate pattern. If there's no checkbox. You still see the fly out. 
-I wonder if the flyout can also be used. For the side menu. 
-For bookmarks, I might have a star Or bookmark. symbol and a check box. 
-When you select the check box. I might animate a star going into the list that's hidden. 
-Then if you select the star Or bookmark. you see the flyout with. Existing bookmarks.
-Maybe. A hint. For first time users that says. Tap anything to see. More info about it. 
-
-
-
-*/
-
 import { createDelegator } from './createDelegator';
 import { createShell } from './createShell';
 import { createTheme } from './createTheme';
