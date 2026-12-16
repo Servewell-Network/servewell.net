@@ -43,7 +43,7 @@ Mrk6:2	Mrk6:2.t24	word	these	G3778	Mrk6:2.17
 Mrk6:2	Mrk6:2.t25	word	[ideas]?”	G3778	None		
 Mrk6:2	Mrk6:2.t26	word	they	G3004	Mrk6:2.14		
 Mrk6:2	Mrk6:2.t27	word	asked.	G3004	Mrk6:2.14		
-Mrk6:2	Mrk6:2.t28	word	What	G5101	Mrk6:2.19		
+Mrk6:2	Mrk6:2.t28	word	“What	G5101	Mrk6:2.19		
 Mrk6:2	Mrk6:2.t29	word	[is]	G5101	None		
 Mrk6:2	Mrk6:2.t30	word	[this]	G3588	None		
 Mrk6:2	Mrk6:2.t31	word	wisdom	G4678	Mrk6:2.21		
@@ -304,7 +304,7 @@ Mrk6:14	Mrk6:14.t16	word	known,	G5318	Mrk6:14.06
 Mrk6:14	Mrk6:14.t17	word	and	G2532	Mrk6:14.12		
 Mrk6:14	Mrk6:14.t18	word	[people]	G2036	None		
 Mrk6:14	Mrk6:14.t19	word	were	G2036	Mrk6:14.13		
-Mrk6:14	Mrk6:14.t20	word	saying	G2036	Mrk6:14.13		
+Mrk6:14	Mrk6:14.t20	word	saying,	G2036	Mrk6:14.13		
 Mrk6:14	Mrk6:14.t21	Footnotes	Literally <i>they were saying</i>; some manuscripts <i>he was saying</i>				
 Mrk6:14	Mrk6:14.t22	word	“John	G2491	Mrk6:14.15		
 Mrk6:14	Mrk6:14.t23	word	the	G3588			Mrk6:14.03+Mrk6:14.09+Mrk6:14.16+Mrk6:14.25
@@ -332,7 +332,7 @@ Mrk6:15	Mrk6:15.t5	word	is	G1510	Mrk6:15.06
 Mrk6:15	Mrk6:15.t6	word	Elijah,”	G2243	Mrk6:15.05		
 Mrk6:15	Mrk6:15.t7	word	and	G1161	Mrk6:15.02		
 Mrk6:15	Mrk6:15.t8	word	still	G243	Mrk6:15.01		
-Mrk6:15	Mrk6:15.t9	word	others	G243	Mrk6:15.01		
+Mrk6:15	Mrk6:15.t9	word	others,	G243	Mrk6:15.01		
 Mrk6:15	Mrk6:15.t10	word	“[He	G4396	None		
 Mrk6:15	Mrk6:15.t11	word	is]	G4396	None		
 Mrk6:15	Mrk6:15.t12	word	a	G4396			Mrk6:15.16
@@ -392,7 +392,7 @@ Mrk6:18	Mrk6:18.t3	word	had	G2036
 Mrk6:18	Mrk6:18.t4	word	been	G2036			
 Mrk6:18	Mrk6:18.t5	word	telling	G2036			
 Mrk6:18	Mrk6:18.t6	word	Herod,	G2264	Mrk6:18.06		
-Mrk6:18	Mrk6:18.t7	word	It	G1832	Mrk6:18.09		
+Mrk6:18	Mrk6:18.t7	word	“It	G1832	Mrk6:18.09		
 Mrk6:18	Mrk6:18.t8	word	is	G1832	Mrk6:18.09		
 Mrk6:18	Mrk6:18.t9	word	not	G1832	Mrk6:18.08		
 Mrk6:18	Mrk6:18.t10	word	lawful	G1832	Mrk6:18.09		
@@ -514,7 +514,7 @@ Mrk6:23	Mrk6:23.t1	word	And	G2532	Mrk6:23.01
 Mrk6:23	Mrk6:23.t2	word	he	G3660	Mrk6:23.02		
 Mrk6:23	Mrk6:23.t3	word	swore	G3660	Mrk6:23.02		
 Mrk6:23	Mrk6:23.t4	word	to	G846	Mrk6:23.03		
-Mrk6:23	Mrk6:23.t5	word	her	G846	Mrk6:23.03		
+Mrk6:23	Mrk6:23.t5	word	her,	G846	Mrk6:23.03		
 Mrk6:23	Mrk6:23.t6	word	“Whatever	G4183	Mrk6:23.04		
 Mrk6:23	Mrk6:23.t7	word	you	G154	Mrk6:23.11		
 Mrk6:23	Mrk6:23.t8	word	ask	G154	Mrk6:23.09		
@@ -806,7 +806,7 @@ Mrk6:35	Mrk6:35.t12	word	came	G4334	Mrk6:35.06
 Mrk6:35	Mrk6:35.t13	word	to	G846	Mrk6:35.07		
 Mrk6:35	Mrk6:35.t14	word	[Jesus]	G846	None		
 Mrk6:35	Mrk6:35.t15	word	[and]	G2036	None		
-Mrk6:35	Mrk6:35.t16	word	said	G2036	Mrk6:35.11		
+Mrk6:35	Mrk6:35.t16	word	said,	G2036	Mrk6:35.11		
 Mrk6:35	Mrk6:35.t17	word	“This	G3588	Mrk6:35.15		
 Mrk6:35	Mrk6:35.t18	word	is	G1510	Mrk6:35.14		
 Mrk6:35	Mrk6:35.t19	word	a	G2048			Mrk6:35.08+Mrk6:35.15
@@ -1152,7 +1152,7 @@ Mrk6:51	Mrk6:51.t15	word	[the	G3029	None
 Mrk6:51	Mrk6:51.t16	word	disciples	G3029	Mrk6:51.13		
 Mrk6:51	Mrk6:51.t17	word	were]	G3029	None		
 Mrk6:51	Mrk6:51.t18	word	utterly	G3029	Mrk6:51.13		
-Mrk6:51	Mrk6:51.t19	word	astounded	G1839	Mrk6:51.18		
+Mrk6:51	Mrk6:51.t19	word	astounded,	G1839	Mrk6:51.18		
 Mrk6:52	Mrk6:52.t1	word	for	G1063	Mrk6:52.02		
 Mrk6:52	Mrk6:52.t2	word	they	G4920	Mrk6:52.03		
 Mrk6:52	Mrk6:52.t3	word	had	G4920	Mrk6:52.03		
@@ -1216,7 +1216,7 @@ Mrk6:55	Mrk6:55.t17	word	was.	G1510	Mrk6:55.19
 Mrk6:56	Mrk6:56.t1	word	And	G2532	Mrk6:56.01		
 Mrk6:56	Mrk6:56.t2	word	wherever	G3699	Mrk6:56.02		
 Mrk6:56	Mrk6:56.t3	word	He	G1531	Mrk6:56.04		
-Mrk6:56	Mrk6:56.t4	word	went	G1531	Mrk6:56.04		
+Mrk6:56	Mrk6:56.t4	word	went—	G1531	Mrk6:56.04		
 Mrk6:56	Mrk6:56.t5	word	villages	G2968	Mrk6:56.06		
 Mrk6:56	Mrk6:56.t6	word	[and]	G2228	None		
 Mrk6:56	Mrk6:56.t7	word	towns	G4172	Mrk6:56.09		

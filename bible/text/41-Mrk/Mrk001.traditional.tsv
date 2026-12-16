@@ -472,7 +472,7 @@ Mrk1:23	Mrk1:23.t13	word	synagogue:	G4864	Mrk1:23.06
 Mrk1:24	Mrk1:24.t1	word	“What	G5101	Mrk1:24.03		
 Mrk1:24	Mrk1:24.t2	word	do	G4771	Mrk1:24.06		
 Mrk1:24	Mrk1:24.t3	word	You	G4771	Mrk1:24.06		
-Mrk1:24	Mrk1:24.t4	word	want	G4771	Mrk1:24.06		
+Mrk1:24	Mrk1:24.t4	word	[want]	G4771	Mrk1:24.06		
 Mrk1:24	Mrk1:24.t5	word	with	G1473	Mrk1:24.03		
 Mrk1:24	Mrk1:24.t6	word	us,	G1473	Mrk1:24.11		
 Mrk1:24	Mrk1:24.t7	word	Jesus	G2424	Mrk1:24.07		
@@ -507,7 +507,7 @@ Mrk1:25	Mrk1:25.t10	End Text	</span>
 Mrk1:25	Mrk1:25.t11	word	He	G3004	Mrk1:25.06		
 Mrk1:25	Mrk1:25.t12	word	said.	G3004	Mrk1:25.06		
 Mrk1:25	Mrk1:25.t13	Paragraph Start					
-Mrk1:25	Mrk1:25.t14	word	Come	G1831	Mrk1:25.09		
+Mrk1:25	Mrk1:25.t14	word	“Come	G1831	Mrk1:25.09		
 Mrk1:25	Mrk1:25.t15	word	out	G1537	Mrk1:25.10		
 Mrk1:25	Mrk1:25.t16	word	of	G1537	Mrk1:25.10		
 Mrk1:25	Mrk1:25.t17	word	him!”	G846	Mrk1:25.11		
@@ -540,7 +540,7 @@ Mrk1:27	Mrk1:27.t8	word	began	G4802	Mrk1:27.05
 Mrk1:27	Mrk1:27.t9	word	to	G4802	Mrk1:27.05		
 Mrk1:27	Mrk1:27.t10	word	ask	G4802	Mrk1:27.05		
 Mrk1:27	Mrk1:27.t11	word	one	G1438	Mrk1:27.07		
-Mrk1:27	Mrk1:27.t12	word	another	G1438	Mrk1:27.07		
+Mrk1:27	Mrk1:27.t12	word	another,	G1438	Mrk1:27.07		
 Mrk1:27	Mrk1:27.t13	word	“What	G5101	Mrk1:27.09		
 Mrk1:27	Mrk1:27.t14	word	is	G1510	Mrk1:27.10		
 Mrk1:27	Mrk1:27.t15	word	this?	G3778	Mrk1:27.11		
@@ -628,7 +628,7 @@ Mrk1:31	Mrk1:31.t10	word	hand,	G5495	Mrk1:31.07
 Mrk1:31	Mrk1:31.t11	word	and	G1453	Mrk1:31.03		
 Mrk1:31	Mrk1:31.t12	word	helped	G1453	Mrk1:31.03		
 Mrk1:31	Mrk1:31.t13	word	her	G1453	Mrk1:31.03		
-Mrk1:31	Mrk1:31.t14	word	up	G1453	Mrk1:31.03		
+Mrk1:31	Mrk1:31.t14	word	up.	G1453	Mrk1:31.03		
 Mrk1:31	Mrk1:31.t15	word	The	G3588			Mrk1:31.06+Mrk1:31.12
 Mrk1:31	Mrk1:31.t16	word	fever	G4446	Mrk1:31.13		
 Mrk1:31	Mrk1:31.t17	word	left	G863	Mrk1:31.10		
@@ -730,7 +730,7 @@ Mrk1:37	Mrk1:37.t3	word	they	G2147	Mrk1:37.02
 Mrk1:37	Mrk1:37.t4	word	found	G2147	Mrk1:37.02		
 Mrk1:37	Mrk1:37.t5	word	Him,	G846	Mrk1:37.03		
 Mrk1:37	Mrk1:37.t6	word	they	G3004	Mrk1:37.05		
-Mrk1:37	Mrk1:37.t7	word	said	G3004	Mrk1:37.05		
+Mrk1:37	Mrk1:37.t7	word	said,	G3004	Mrk1:37.05		
 Mrk1:37	Mrk1:37.t8	word	“Everyone	G3956	Mrk1:37.08		
 Mrk1:37	Mrk1:37.t9	word	is	G2212	Mrk1:37.09		
 Mrk1:37	Mrk1:37.t10	word	looking	G2212	Mrk1:37.09		
@@ -799,7 +799,7 @@ Mrk1:40	Mrk1:40.t19	word	You	G1410	Mrk1:40.16
 Mrk1:40	Mrk1:40.t20	word	can	G1410	Mrk1:40.17		
 Mrk1:40	Mrk1:40.t21	word	make	G2511	Mrk1:40.19		
 Mrk1:40	Mrk1:40.t22	word	me	G2511	Mrk1:40.18		
-Mrk1:40	Mrk1:40.t23	word	clean	G2511	Mrk1:40.19		
+Mrk1:40	Mrk1:40.t23	word	clean.”	G2511	Mrk1:40.19		
 Mrk1:41	Mrk1:41.t1	Paragraph Start					
 Mrk1:41	Mrk1:41.t2	word	Moved	G4697	Mrk1:41.04		
 Mrk1:41	Mrk1:41.t3	word	with	G4697	Mrk1:41.04		

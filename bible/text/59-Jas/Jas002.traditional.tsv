@@ -57,7 +57,7 @@ Jas2:3	Jas2:3.t9	word	fine	G2986	Jas2:3.10
 Jas2:3	Jas2:3.t10	word	clothes	G2066	Jas2:3.08		
 Jas2:3	Jas2:3.t11	word	and	G2532	Jas2:3.11		
 Jas2:3	Jas2:3.t12	word	say,	G2036	Jas2:3.12		
-Jas2:3	Jas2:3.t13	word	Here	G5602	Jas2:3.16		
+Jas2:3	Jas2:3.t13	word	“Here	G5602	Jas2:3.16		
 Jas2:3	Jas2:3.t14	word	[is]	G5602	None		
 Jas2:3	Jas2:3.t15	word	a	G2521			Jas2:3.05+Jas2:3.07+Jas2:3.09+Jas2:3.19+Jas2:3.29
 Jas2:3	Jas2:3.t16	word	seat	G2521	Jas2:3.15		
@@ -221,7 +221,7 @@ Jas2:11	Jas2:11.t8	word	adultery,”	G3431	Jas2:11.05
 Jas2:11	Jas2:11.t9	Footnotes	Exodus 20:14; Deuteronomy 5:18				
 Jas2:11	Jas2:11.t10	word	also	G2532	Jas2:11.07		
 Jas2:11	Jas2:11.t11	word	said,	G2036	Jas2:11.06		
-Jas2:11	Jas2:11.t12	word	Do	G5407	Jas2:11.14		
+Jas2:11	Jas2:11.t12	word	“Do	G5407	Jas2:11.14		
 Jas2:11	Jas2:11.t13	word	not	G5407	Jas2:11.08		
 Jas2:11	Jas2:11.t14	word	murder.”	G5407	Jas2:11.09		
 Jas2:11	Jas2:11.t15	Footnotes	Exodus 20:13; Deuteronomy 5:17				
@@ -262,10 +262,10 @@ Jas2:13	Jas2:13.t1	word	For	G1063	Jas2:13.02
 Jas2:13	Jas2:13.t2	word	judgment	G2920	Jas2:13.03		
 Jas2:13	Jas2:13.t3	word	without	G448	Jas2:13.04		
 Jas2:13	Jas2:13.t4	word	mercy	G448	Jas2:13.04		
-Jas2:13	Jas2:13.t5	word	will	G448	Jas2:13.04		
+Jas2:13	Jas2:13.t5	word	[will	G448	Jas2:13.04		
 Jas2:13	Jas2:13.t6	word	be	G448	Jas2:13.04		
 Jas2:13	Jas2:13.t7	word	shown	G448	Jas2:13.04		
-Jas2:13	Jas2:13.t8	word	to	G448	Jas2:13.04		
+Jas2:13	Jas2:13.t8	word	to]	G448	Jas2:13.04		
 Jas2:13	Jas2:13.t9	word	anyone	G3588	Jas2:13.01		
 Jas2:13	Jas2:13.t10	word	who	G3588	Jas2:13.01		
 Jas2:13	Jas2:13.t11	word	has	G4160	Jas2:13.07		
@@ -335,8 +335,8 @@ Jas2:16	Jas2:16.t21	word	physical	G4983	Jas2:16.20
 Jas2:16	Jas2:16.t22	word	needs,	G2006	Jas2:16.18		
 Jas2:16	Jas2:16.t23	word	what	G5101	Jas2:16.21		
 Jas2:16	Jas2:16.t24	word	good	G3786	Jas2:16.23		
-Jas2:16	Jas2:16.t25	word	is	G3786	Jas2:16.23		
-Jas2:16	Jas2:16.t26	word	that?	G3786	Jas2:16.23		
+Jas2:16	Jas2:16.t25	word	[is	G3786	Jas2:16.23		
+Jas2:16	Jas2:16.t26	word	that]?	G3786	Jas2:16.23		
 Jas2:17	Jas2:17.t1	word	So	G3779	Jas2:17.01		
 Jas2:17	Jas2:17.t2	word	too,	G2532	Jas2:17.02		
 Jas2:17	Jas2:17.t3	word	faith	G4102	Jas2:17.04		
@@ -457,7 +457,7 @@ Jas2:23	Jas2:23.t4	word	was	G4137	Jas2:23.02
 Jas2:23	Jas2:23.t5	word	fulfilled	G4137	Jas2:23.02		
 Jas2:23	Jas2:23.t6	word	that	G3588	Jas2:23.05		
 Jas2:23	Jas2:23.t7	word	says,	G3004	Jas2:23.06		
-Jas2:23	Jas2:23.t8	word	Abraham	G11	Jas2:23.09		
+Jas2:23	Jas2:23.t8	word	“Abraham	G11	Jas2:23.09		
 Jas2:23	Jas2:23.t9	word	believed	G4100	Jas2:23.07		
 Jas2:23	Jas2:23.t10	word	God,	G2316	Jas2:23.11		
 Jas2:23	Jas2:23.t11	word	and	G2532	Jas2:23.12		
@@ -481,7 +481,7 @@ Jas2:23	Jas2:23.t28	Footnotes	See Isaiah 41:8.
 Jas2:24	Jas2:24.t1	word	As	G3708	Jas2:24.01		
 Jas2:24	Jas2:24.t2	word	you	G3708	Jas2:24.01		
 Jas2:24	Jas2:24.t3	word	can	G3708	Jas2:24.01		
-Jas2:24	Jas2:24.t4	word	see	G3708	Jas2:24.01		
+Jas2:24	Jas2:24.t4	word	see,	G3708	Jas2:24.01		
 Jas2:24	Jas2:24.t5	word	a	G444	None		
 Jas2:24	Jas2:24.t6	word	man	G444	Jas2:24.07		
 Jas2:24	Jas2:24.t7	word	is	G1344	Jas2:24.06		

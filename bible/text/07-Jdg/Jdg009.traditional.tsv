@@ -25,15 +25,15 @@ Jdg9:1	Jdg9:1.t23	word	the	H4940	None
 Jdg9:1	Jdg9:1.t24	word	clan	H4940	Jdg9:1.23		
 Jdg9:1	Jdg9:1.t25	word	of	H517	Jdg9:1.26		
 Jdg9:1	Jdg9:1.t26	word	his	H517	Jdg9:1.13		
-Jdg9:1	Jdg9:1.t27	word	mother	H517	Jdg9:1.12		
+Jdg9:1	Jdg9:1.t27	word	mother,	H517	Jdg9:1.12		
 Jdg9:2	Jdg9:2.t1	word	“Please	H4994	Jdg9:2.3		
 Jdg9:2	Jdg9:2.t2	word	ask	H1696	Jdg9:2.1		
 Jdg9:2	Jdg9:2.t3	word	all	H3605	Jdg9:2.6		
 Jdg9:2	Jdg9:2.t4	word	the	H1167	None		
 Jdg9:2	Jdg9:2.t5	word	leaders	H1167	Jdg9:2.8		
 Jdg9:2	Jdg9:2.t6	word	of	H7927	Jdg9:2.8		
-Jdg9:2	Jdg9:2.t7	word	Shechem,.	H7927	Jdg9:2.9		
-Jdg9:2	Jdg9:2.t8	word	Is	H2896	Jdg9:2.12		
+Jdg9:2	Jdg9:2.t7	word	Shechem,	H7927	Jdg9:2.9		
+Jdg9:2	Jdg9:2.t8	word	‘Is	H2896	Jdg9:2.12		
 Jdg9:2	Jdg9:2.t9	word	it	H2896	Jdg9:2.12		
 Jdg9:2	Jdg9:2.t10	word	better	H2896	Jdg9:2.12		
 Jdg9:2	Jdg9:2.t11	word	for		Jdg9:2.12		
@@ -52,7 +52,7 @@ Jdg9:2	Jdg9:2.t23	word	you,		Jdg9:2.28
 Jdg9:2	Jdg9:2.t24	word	or	H518	Jdg9:2.24		
 Jdg9:2	Jdg9:2.t25	word	just	H259	Jdg9:2.30		
 Jdg9:2	Jdg9:2.t26	word	one	H259	Jdg9:2.30		
-Jdg9:2	Jdg9:2.t27	word	man	H376	Jdg9:2.20		
+Jdg9:2	Jdg9:2.t27	word	man?’	H376	Jdg9:2.20		
 Jdg9:2	Jdg9:2.t28	word	Remember	H2142	Jdg9:2.32		
 Jdg9:2	Jdg9:2.t29	word	that	H3588	Jdg9:2.33		
 Jdg9:2	Jdg9:2.t30	word	I	H589	Jdg9:2.40		
@@ -248,7 +248,7 @@ Jdg9:9	Jdg9:9.t2	word	But	H2132	Jdg9:9.1
 Jdg9:9	Jdg9:9.t3	word	the	H2132	Jdg9:9.5		
 Jdg9:9	Jdg9:9.t4	word	olive	H2132	Jdg9:9.6		
 Jdg9:9	Jdg9:9.t5	word	tree	H2132	Jdg9:9.6		
-Jdg9:9	Jdg9:9.t6	word	replied	H559	Jdg9:9.2		
+Jdg9:9	Jdg9:9.t6	word	replied,	H559	Jdg9:9.2		
 Jdg9:9	Jdg9:9.t7	Paragraph Start					
 Jdg9:9	Jdg9:9.t8	word	‘Should	H2308	Jdg9:9.8		
 Jdg9:9	Jdg9:9.t9	word	I	H2308	Jdg9:9.8		
@@ -290,7 +290,7 @@ Jdg9:11	Jdg9:11.t2	word	But	H8384	Jdg9:11.1
 Jdg9:11	Jdg9:11.t3	word	the	H8384	Jdg9:11.5		
 Jdg9:11	Jdg9:11.t4	word	fig	H8384	Jdg9:11.6		
 Jdg9:11	Jdg9:11.t5	word	tree	H8384	Jdg9:11.6		
-Jdg9:11	Jdg9:11.t6	word	replied	H559	Jdg9:11.2		
+Jdg9:11	Jdg9:11.t6	word	replied,	H559	Jdg9:11.2		
 Jdg9:11	Jdg9:11.t7	Paragraph Start					
 Jdg9:11	Jdg9:11.t8	word	‘Should	H2308	Jdg9:11.8		
 Jdg9:11	Jdg9:11.t9	word	I	H2308	Jdg9:11.8		
@@ -328,7 +328,7 @@ Jdg9:13	Jdg9:13.t1	Paragraph Start
 Jdg9:13	Jdg9:13.t2	word	But	H1612	Jdg9:13.1		
 Jdg9:13	Jdg9:13.t3	word	the	H1612	Jdg9:13.5		
 Jdg9:13	Jdg9:13.t4	word	grapevine	H1612	Jdg9:13.6		
-Jdg9:13	Jdg9:13.t5	word	replied	H559	Jdg9:13.2		
+Jdg9:13	Jdg9:13.t5	word	replied,	H559	Jdg9:13.2		
 Jdg9:13	Jdg9:13.t6	Paragraph Start					
 Jdg9:13	Jdg9:13.t7	word	‘Should	H2308	Jdg9:13.8		
 Jdg9:13	Jdg9:13.t8	word	I	H2308	Jdg9:13.8		
@@ -369,7 +369,7 @@ Jdg9:15	Jdg9:15.t1	Paragraph Start
 Jdg9:15	Jdg9:15.t2	word	But	H329	Jdg9:15.1		
 Jdg9:15	Jdg9:15.t3	word	the	H329	Jdg9:15.3		
 Jdg9:15	Jdg9:15.t4	word	thornbush	H329	Jdg9:15.4		
-Jdg9:15	Jdg9:15.t5	word	replied	H559	Jdg9:15.2		
+Jdg9:15	Jdg9:15.t5	word	replied,	H559	Jdg9:15.2		
 Jdg9:15	Jdg9:15.t6	Paragraph Start					
 Jdg9:15	Jdg9:15.t7	word	‘If	H518	Jdg9:15.9		
 Jdg9:15	Jdg9:15.t8	word	you	H859	Jdg9:15.12		
@@ -906,7 +906,7 @@ Jdg9:33	Jdg9:33.t25	word	them		Jdg9:33.33
 Jdg9:33	Jdg9:33.t26	word	whatever	H834	Jdg9:33.35		
 Jdg9:33	Jdg9:33.t27	word	you	H4672	Jdg9:33.36		
 Jdg9:33	Jdg9:33.t28	word	are	H4672	Jdg9:33.36		
-Jdg9:33	Jdg9:33.t29	word	able	H4672	Jdg9:33.36		
+Jdg9:33	Jdg9:33.t29	word	able.”	H4672	Jdg9:33.36		
 Jdg9:34	Jdg9:34.t1	Paragraph Start					
 Jdg9:34	Jdg9:34.t2	word	So	H40	Jdg9:34.1		
 Jdg9:34	Jdg9:34.t3	word	Abimelech	H40	Jdg9:34.3		
@@ -973,7 +973,7 @@ Jdg9:36	Jdg9:36.t14	word	coming	H3381	Jdg9:36.17
 Jdg9:36	Jdg9:36.t15	word	down	H3381	Jdg9:36.17		
 Jdg9:36	Jdg9:36.t16	word	from	H7218	Jdg9:36.18		
 Jdg9:36	Jdg9:36.t17	word	the	H7218			Jdg9:36.7+Jdg9:36.20+Jdg9:36.29
-Jdg9:36	Jdg9:36.t18	word	mountains	H7218	Jdg9:36.21		
+Jdg9:36	Jdg9:36.t18	word	mountains!”	H7218	Jdg9:36.21		
 Jdg9:36	Jdg9:36.t19	Paragraph Start					
 Jdg9:36	Jdg9:36.t20	word	But	H2083	Jdg9:36.22		
 Jdg9:36	Jdg9:36.t21	word	Zebul	H2083	Jdg9:36.13		
@@ -1042,7 +1042,7 @@ Jdg9:38	Jdg9:38.t21	word	not	H3808	Jdg9:38.18
 Jdg9:38	Jdg9:38.t22	word	the	H5971	Jdg9:38.20		
 Jdg9:38	Jdg9:38.t23	word	people	H5971	Jdg9:38.21		
 Jdg9:38	Jdg9:38.t24	word	you	H3988	Jdg9:38.23		
-Jdg9:38	Jdg9:38.t25	word	ridiculed	H3988	Jdg9:38.23		
+Jdg9:38	Jdg9:38.t25	word	ridiculed?	H3988	Jdg9:38.23		
 Jdg9:38	Jdg9:38.t26	word	Go	H3318	Jdg9:38.26		
 Jdg9:38	Jdg9:38.t27	word	out	H3318	Jdg9:38.26		
 Jdg9:38	Jdg9:38.t28	word	now	H6258	Jdg9:38.29		
@@ -1292,7 +1292,7 @@ Jdg9:48	Jdg9:48.t30	word	shoulder,	H7926	Jdg9:48.38
 Jdg9:48	Jdg9:48.t31	word	saying	H559	Jdg9:48.41		
 Jdg9:48	Jdg9:48.t32	word	to	H413	Jdg9:48.42		
 Jdg9:48	Jdg9:48.t33	word	his	H5971	Jdg9:48.39		
-Jdg9:48	Jdg9:48.t34	word	men	H5971	Jdg9:48.45		
+Jdg9:48	Jdg9:48.t34	word	men,	H5971	Jdg9:48.45		
 Jdg9:48	Jdg9:48.t35	word	“Hurry	H4116	Jdg9:48.53		
 Jdg9:48	Jdg9:48.t36	word	and	H6213	Jdg9:48.17		
 Jdg9:48	Jdg9:48.t37	word	do	H6213	Jdg9:48.54		
@@ -1301,7 +1301,7 @@ Jdg9:48	Jdg9:48.t39	word	you	H7200	Jdg9:48.51
 Jdg9:48	Jdg9:48.t40	word	have	H7200	Jdg9:48.51		
 Jdg9:48	Jdg9:48.t41	word	seen	H7200	Jdg9:48.51		
 Jdg9:48	Jdg9:48.t42	word	me	H7200	Jdg9:48.51		
-Jdg9:48	Jdg9:48.t43	word	do	H6213	Jdg9:48.54		
+Jdg9:48	Jdg9:48.t43	word	do.”	H6213	Jdg9:48.54		
 Jdg9:49	Jdg9:49.t1	Paragraph Start					
 Jdg9:49	Jdg9:49.t2	word	So	H3605	Jdg9:49.1		
 Jdg9:49	Jdg9:49.t3	word	each	H3605	Jdg9:49.5		
@@ -1425,7 +1425,7 @@ Jdg9:54	Jdg9:54.t2	word	quickly	H4120	Jdg9:54.3
 Jdg9:54	Jdg9:54.t3	word	called	H7121	Jdg9:54.2		
 Jdg9:54	Jdg9:54.t4	word	his	H5375	Jdg9:54.11		
 Jdg9:54	Jdg9:54.t5	word	armor-bearer,	H5375	Jdg9:54.9		
-Jdg9:54	Jdg9:54.t6	word	saying	H559	Jdg9:54.13		
+Jdg9:54	Jdg9:54.t6	word	saying,	H559	Jdg9:54.13		
 Jdg9:54	Jdg9:54.t7	word	“Draw	H8025	Jdg9:54.16		
 Jdg9:54	Jdg9:54.t8	word	your	H2719	Jdg9:54.18		
 Jdg9:54	Jdg9:54.t9	word	sword	H2719	Jdg9:54.17		

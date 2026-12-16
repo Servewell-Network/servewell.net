@@ -190,9 +190,9 @@ Mrk7:9	Mrk7:9.t2	word	He	G2036	Mrk7:9.02
 Mrk7:9	Mrk7:9.t3	word	went	G2036	Mrk7:9.02		
 Mrk7:9	Mrk7:9.t4	word	on	G2036	Mrk7:9.02		
 Mrk7:9	Mrk7:9.t5	word	to	G2036	Mrk7:9.03		
-Mrk7:9	Mrk7:9.t6	word	say	G2036	Mrk7:9.02		
+Mrk7:9	Mrk7:9.t6	word	say,	G2036	Mrk7:9.02		
 Mrk7:9	Mrk7:9.t7	Paragraph Start					
-Mrk7:9	Mrk7:9.t8	word	You	G114	Mrk7:9.05		
+Mrk7:9	Mrk7:9.t8	word	“You	G114	Mrk7:9.05		
 Mrk7:9	Mrk7:9.t9	word	neatly	G114	Mrk7:9.05		
 Mrk7:9	Mrk7:9.t10	word	set	G114	Mrk7:9.05		
 Mrk7:9	Mrk7:9.t11	word	aside	G114	Mrk7:9.05		
@@ -258,7 +258,7 @@ Mrk7:11	Mrk7:11.t25	word	a	G1435			Mrk7:11.07+Mrk7:11.10
 Mrk7:11	Mrk7:11.t26	word	gift	G1435	Mrk7:11.15		
 Mrk7:11	Mrk7:11.t27	word	devoted	G1435	Mrk7:11.15		
 Mrk7:11	Mrk7:11.t28	word	[to	G1435	None		
-Mrk7:11	Mrk7:11.t29	word	God]	G1435	None		
+Mrk7:11	Mrk7:11.t29	word	God]),	G1435	None		
 Mrk7:12	Mrk7:12.t1	word	he	G846	Mrk7:12.04		
 Mrk7:12	Mrk7:12.t2	word	[is]	G846	None		
 Mrk7:12	Mrk7:12.t3	word	no	G3765	Mrk7:12.05		
@@ -307,7 +307,7 @@ Mrk7:14	Mrk7:14.t9	word	crowd	G3793	Mrk7:14.05
 Mrk7:14	Mrk7:14.t10	word	[to	G3793	None		
 Mrk7:14	Mrk7:14.t11	word	Him]	G3793	None		
 Mrk7:14	Mrk7:14.t12	word	[and]	G2036	None		
-Mrk7:14	Mrk7:14.t13	word	said	G2036	Mrk7:14.06		
+Mrk7:14	Mrk7:14.t13	word	said,	G2036	Mrk7:14.06		
 Mrk7:14	Mrk7:14.t14	Paragraph Start					
 Mrk7:14	Mrk7:14.t15	word	“All	G3956	Mrk7:14.10		
 Mrk7:14	Mrk7:14.t16	word	of	G3956	Mrk7:14.10		
@@ -371,7 +371,7 @@ Mrk7:18	Mrk7:18.t7	End Text	</span>
 Mrk7:18	Mrk7:18.t8	word	He	G3004	Mrk7:18.02		
 Mrk7:18	Mrk7:18.t9	word	asked.	G3004	Mrk7:18.02		
 Mrk7:18	Mrk7:18.t10	Paragraph Start					
-Mrk7:18	Mrk7:18.t11	word	Do	G3539	Mrk7:18.10		
+Mrk7:18	Mrk7:18.t11	word	“Do	G3539	Mrk7:18.10		
 Mrk7:18	Mrk7:18.t12	word	you	G3539	Mrk7:18.10		
 Mrk7:18	Mrk7:18.t13	word	not	G3539	Mrk7:18.10		
 Mrk7:18	Mrk7:18.t14	word	understand?	G3539	Mrk7:18.10		
@@ -402,7 +402,7 @@ Mrk7:19	Mrk7:19.t13	word	stomach	G2836	Mrk7:19.11
 Mrk7:19	Mrk7:19.t14	word	and	G2532	Mrk7:19.12		
 Mrk7:19	Mrk7:19.t15	word	then	G2532	Mrk7:19.12		
 Mrk7:19	Mrk7:19.t16	word	is	G1607	Mrk7:19.16		
-Mrk7:19	Mrk7:19.t17	word	eliminated	G1607	Mrk7:19.16		
+Mrk7:19	Mrk7:19.t17	word	eliminated.”	G1607	Mrk7:19.16		
 Mrk7:19	Mrk7:19.t18	End Text	</span>				
 Mrk7:19	Mrk7:19.t19	word	([Thus]	G3956	None		
 Mrk7:19	Mrk7:19.t20	word	all	G3956	Mrk7:19.18		
@@ -722,7 +722,7 @@ Mrk7:34	Mrk7:34.t16	word	(which	G3739	Mrk7:34.11
 Mrk7:34	Mrk7:34.t17	word	means,	G1510	Mrk7:34.12		
 Mrk7:34	Mrk7:34.t18	Paragraph Start					
 Mrk7:34	Mrk7:34.t19	word	“Be	G1272	Mrk7:34.13		
-Mrk7:34	Mrk7:34.t20	word	opened!”.	G1272	Mrk7:34.13		
+Mrk7:34	Mrk7:34.t20	word	opened!”).	G1272	Mrk7:34.13		
 Mrk7:35	Mrk7:35.t1	word	Immediately	G2112	Mrk7:35.02		
 Mrk7:35	Mrk7:35.t2	Footnotes	ECM, WH, and SBL do not include <i>Immediately</i>.				
 Mrk7:35	Mrk7:35.t3	word	[the	G846	None		

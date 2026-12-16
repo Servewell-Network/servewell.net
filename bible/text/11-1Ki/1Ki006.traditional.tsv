@@ -155,7 +155,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki6:6	1Ki6:6.t10	word	middle	H8484	1Ki6:6.12		
 1Ki6:6	1Ki6:6.t11	word	floor	H8484	1Ki6:6.12		
 1Ki6:6	1Ki6:6.t12	word	six	H8337	1Ki6:6.13		
-1Ki6:6	1Ki6:6.t13	word	cubits	H520	1Ki6:6.15		
+1Ki6:6	1Ki6:6.t13	word	cubits,	H520	1Ki6:6.15		
 1Ki6:6	1Ki6:6.t14	Footnotes	<i>6 cubits</i> is approximately 9 feet or 2.7 meters.				
 1Ki6:6	1Ki6:6.t15	word	and	H7992	1Ki6:6.18		
 1Ki6:6	1Ki6:6.t16	word	the	H7992	1Ki6:6.19		
@@ -686,7 +686,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki6:27	1Ki6:27.t46	word	room	H1004	1Ki6:27.47		
 1Ki6:27	1Ki6:27.t47	word	their	H3671	1Ki6:27.42		
 1Ki6:27	1Ki6:27.t48	word	wingtips	H3671	1Ki6:27.41		
-1Ki6:27	1Ki6:27.t49	word	touched	H5060	1Ki6:27.48		
+1Ki6:27	1Ki6:27.t49	word	touched.	H5060	1Ki6:27.48		
 1Ki6:28	1Ki6:28.t1	word	He	H6823	1Ki6:28.2		
 1Ki6:28	1Ki6:28.t2	word	also	H6823	1Ki6:28.2		
 1Ki6:28	1Ki6:28.t3	word	overlaid	H6823	1Ki6:28.2		
@@ -782,7 +782,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki6:32	1Ki6:32.t26	word	trees	H8561	1Ki6:32.31		
 1Ki6:32	1Ki6:32.t27	word	with	H2091	1Ki6:32.20		
 1Ki6:32	1Ki6:32.t28	word	hammered	H2091	1Ki6:32.20		
-1Ki6:32	1Ki6:32.t29	word	gold	H2091	1Ki6:32.20		
+1Ki6:32	1Ki6:32.t29	word	gold.	H2091	1Ki6:32.20		
 1Ki6:33	1Ki6:33.t1	Paragraph Start					
 1Ki6:33	1Ki6:33.t2	word	In	H3651	1Ki6:33.2		
 1Ki6:33	1Ki6:33.t3	word	the	H3651			1Ki6:33.6

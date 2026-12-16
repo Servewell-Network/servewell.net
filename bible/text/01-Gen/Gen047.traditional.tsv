@@ -20,7 +20,7 @@ Gen47:1	Gen47:1.t18	word	herds	H1241	Gen47:1.19
 Gen47:1	Gen47:1.t19	word	and	H3605	Gen47:1.18		
 Gen47:1	Gen47:1.t20	word	all	H3605	Gen47:1.22		
 Gen47:1	Gen47:1.t21	word	they	H834	Gen47:1.33		
-Gen47:1	Gen47:1.t22	word	own	H834	Gen47:1.24		
+Gen47:1	Gen47:1.t22	word	own,	H834	Gen47:1.24		
 Gen47:1	Gen47:1.t23	word	have	H935	Gen47:1.27		
 Gen47:1	Gen47:1.t24	word	come	H935	Gen47:1.27		
 Gen47:1	Gen47:1.t25	word	from	H776	Gen47:1.28		
@@ -59,7 +59,7 @@ Gen47:3	Gen47:3.t10	Paragraph Start
 Gen47:3	Gen47:3.t11	word	“Your	H5650	Gen47:3.20		
 Gen47:3	Gen47:3.t12	word	servants	H5650	Gen47:3.19		
 Gen47:3	Gen47:3.t13	word	are	H7462	Gen47:3.10		
-Gen47:3	Gen47:3.t14	word	shepherds	H7462	Gen47:3.17		
+Gen47:3	Gen47:3.t14	word	shepherds,”	H7462	Gen47:3.17		
 Gen47:3	Gen47:3.t15	word	they	H559	Gen47:3.13		
 Gen47:3	Gen47:3.t16	word	replied,	H559	Gen47:3.13		
 Gen47:3	Gen47:3.t17	word	“both	H1571	Gen47:3.21		
@@ -178,7 +178,7 @@ Gen47:6	Gen47:6.t41	word	charge	H8269	Gen47:6.40
 Gen47:6	Gen47:6.t42	word	of	H8269	Gen47:6.40		
 Gen47:6	Gen47:6.t43	word	my	H4735	Gen47:6.41		
 Gen47:6	Gen47:6.t44	word	own	H4735	Gen47:6.41		
-Gen47:6	Gen47:6.t45	word	livestock	H4735	Gen47:6.41		
+Gen47:6	Gen47:6.t45	word	livestock.”	H4735	Gen47:6.41		
 Gen47:7	Gen47:7.t1	Paragraph Start					
 Gen47:7	Gen47:7.t2	word	Then	H3130	Gen47:7.1		
 Gen47:7	Gen47:7.t3	word	Joseph	H3130	Gen47:7.3		
@@ -467,7 +467,7 @@ Gen47:18	Gen47:18.t11	word	the	H8145	Gen47:18.13
 Gen47:18	Gen47:18.t12	word	second	H8145	Gen47:18.14		
 Gen47:18	Gen47:18.t13	word	year	H8141	Gen47:18.4		
 Gen47:18	Gen47:18.t14	word	and	H559	Gen47:18.15		
-Gen47:18	Gen47:18.t15	word	said	H559	Gen47:18.16		
+Gen47:18	Gen47:18.t15	word	said,	H559	Gen47:18.16		
 Gen47:18	Gen47:18.t16	word	“We	H3808	Gen47:18.21		
 Gen47:18	Gen47:18.t17	word	cannot	H3808	Gen47:18.19		
 Gen47:18	Gen47:18.t18	word	hide	H3582	Gen47:18.21		
@@ -621,9 +621,9 @@ Gen47:22	Gen47:22.t21	word	They	H398	Gen47:22.15
 Gen47:22	Gen47:22.t22	word	ate	H398	Gen47:22.15		
 Gen47:22	Gen47:22.t23	word	the	H2706			Gen47:22.3
 Gen47:22	Gen47:22.t24	word	rations	H2706	Gen47:22.18		
-Gen47:22	Gen47:22.t25	word	that.	H2706	Gen47:22.18		
+Gen47:22	Gen47:22.t25	word	that	H2706	Gen47:22.18		
 Gen47:22	Gen47:22.t26	word	Pharaoh	H6547	Gen47:22.24		
-Gen47:22	Gen47:22.t27	word	supplied	H5414	Gen47:22.21		
+Gen47:22	Gen47:22.t27	word	supplied;	H5414	Gen47:22.21		
 Gen47:22	Gen47:22.t28	word	so	H5921	Gen47:22.25		
 Gen47:22	Gen47:22.t29	word	they	H3808	Gen47:22.28		
 Gen47:22	Gen47:22.t30	word	did	H3808	Gen47:22.28		
@@ -650,7 +650,7 @@ Gen47:23	Gen47:23.t16	word	land	H127	Gen47:23.17
 Gen47:23	Gen47:23.t17	word	for	H6547	Gen47:23.19		
 Gen47:23	Gen47:23.t18	word	Pharaoh	H6547	Gen47:23.20		
 Gen47:23	Gen47:23.t19	word	this	H3117	Gen47:23.12		
-Gen47:23	Gen47:23.t20	word	day	H3117	Gen47:23.13		
+Gen47:23	Gen47:23.t20	word	day,	H3117	Gen47:23.13		
 Gen47:23	Gen47:23.t21	word	here	H1887	Gen47:23.21		
 Gen47:23	Gen47:23.t22	word	is	H2233	Gen47:23.25		
 Gen47:23	Gen47:23.t23	word	seed	H2233	Gen47:23.25		

@@ -134,7 +134,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa25:6	1Sa25:6.t1	word	and	H559	1Sa25:6.1		
 1Sa25:6	1Sa25:6.t2	word	say	H559	1Sa25:6.2		
 1Sa25:6	1Sa25:6.t3	word	to	H559	1Sa25:6.2		
-1Sa25:6	1Sa25:6.t4	word	him	H559	1Sa25:6.2		
+1Sa25:6	1Sa25:6.t4	word	him,	H559	1Sa25:6.2		
 1Sa25:6	1Sa25:6.t5	word	‘Long	H2416	1Sa25:6.5		
 1Sa25:6	1Sa25:6.t6	word	life	H2416	1Sa25:6.5		
 1Sa25:6	1Sa25:6.t7	word	to	H2416	1Sa25:6.5		
@@ -162,7 +162,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa25:7	1Sa25:7.t6	word	is	H1494	1Sa25:7.5		
 1Sa25:7	1Sa25:7.t7	word	time	H1494	1Sa25:7.5		
 1Sa25:7	1Sa25:7.t8	word	for	H1494	1Sa25:7.5		
-1Sa25:7	1Sa25:7.t9	word	shearing	H1494	1Sa25:7.5		
+1Sa25:7	1Sa25:7.t9	word	shearing.	H1494	1Sa25:7.5		
 1Sa25:7	1Sa25:7.t10	word	When	H7462	1Sa25:7.10		
 1Sa25:7	1Sa25:7.t11	word	your	H7462	1Sa25:7.10		
 1Sa25:7	1Sa25:7.t12	word	shepherds	H7462	1Sa25:7.10		
@@ -326,7 +326,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa25:13	1Sa25:13.t5	word	to	H582	1Sa25:13.4		
 1Sa25:13	1Sa25:13.t6	word	his	H582	1Sa25:13.6		
 1Sa25:13	1Sa25:13.t7	word	men,	H582	1Sa25:13.5		
-1Sa25:13	1Sa25:13.t8	word	Strap	H2296	1Sa25:13.7		
+1Sa25:13	1Sa25:13.t8	word	“Strap	H2296	1Sa25:13.7		
 1Sa25:13	1Sa25:13.t9	word	on	H2296	1Sa25:13.4		
 1Sa25:13	1Sa25:13.t10	word	your	H2719	1Sa25:13.12		
 1Sa25:13	1Sa25:13.t11	word	swords!”	H2719	1Sa25:13.12		
@@ -591,7 +591,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa25:22	1Sa25:22.t1	word	May	H430	1Sa25:22.3		
 1Sa25:22	1Sa25:22.t2	word	God	H430	1Sa25:22.4		
 1Sa25:22	1Sa25:22.t3	word	punish	H3541	1Sa25:22.1		
-1Sa25:22	1Sa25:22.t4	word	David	H1732	1Sa25:22.7		
+1Sa25:22	1Sa25:22.t4	word	David,	H1732	1Sa25:22.7		
 1Sa25:22	1Sa25:22.t5	Footnotes	Some LXX manuscripts; MT <i>David’s enemies</i>				
 1Sa25:22	1Sa25:22.t6	word	and	H3541	1Sa25:22.8		
 1Sa25:22	1Sa25:22.t7	word	ever	H3541	1Sa25:22.9		
@@ -607,7 +607,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa25:22	1Sa25:22.t17	word	[Nabal]		None		
 1Sa25:22	1Sa25:22.t18	word	survive	H7604	1Sa25:22.13		
 1Sa25:22	1Sa25:22.t19	word	until	H5704	1Sa25:22.21		
-1Sa25:22	1Sa25:22.t20	word	morning	H1242	1Sa25:22.24		
+1Sa25:22	1Sa25:22.t20	word	morning.”	H1242	1Sa25:22.24		
 1Sa25:23	1Sa25:23.t1	Paragraph Start					
 1Sa25:23	1Sa25:23.t2	word	When	H26	1Sa25:23.3		
 1Sa25:23	1Sa25:23.t3	word	Abigail	H26	1Sa25:23.3		
@@ -855,7 +855,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa25:30	1Sa25:30.t11	word	the	H2896	1Sa25:30.17		
 1Sa25:30	1Sa25:30.t12	word	good	H2896	1Sa25:30.18		
 1Sa25:30	1Sa25:30.t13	word	He	H1696	1Sa25:30.14		
-1Sa25:30	1Sa25:30.t14	word	promised	H1696	1Sa25:30.14		
+1Sa25:30	1Sa25:30.t14	word	promised,	H1696	1Sa25:30.14		
 1Sa25:30	1Sa25:30.t15	word	and	H6680	1Sa25:30.21		
 1Sa25:30	1Sa25:30.t16	word	[when]	H6680	None		
 1Sa25:30	1Sa25:30.t17	word	He	H6680	1Sa25:30.22		
@@ -982,7 +982,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa25:34	1Sa25:34.t39	word	alive	H3498	1Sa25:34.27		
 1Sa25:34	1Sa25:34.t40	word	by	H5704	1Sa25:34.3		
 1Sa25:34	1Sa25:34.t41	word	morning	H1242	1Sa25:34.34		
-1Sa25:34	1Sa25:34.t42	word	light	H216	1Sa25:34.32		
+1Sa25:34	1Sa25:34.t42	word	light.”	H216	1Sa25:34.32		
 1Sa25:35	1Sa25:35.t1	Paragraph Start					
 1Sa25:35	1Sa25:35.t2	word	Then	H1732	1Sa25:35.1		
 1Sa25:35	1Sa25:35.t3	word	David	H1732	1Sa25:35.3		
@@ -1013,7 +1013,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa25:35	1Sa25:35.t28	word	and	H5375	1Sa25:35.28		
 1Sa25:35	1Sa25:35.t29	word	granted	H5375	1Sa25:35.29		
 1Sa25:35	1Sa25:35.t30	word	your	H5375	1Sa25:35.27		
-1Sa25:35	1Sa25:35.t31	word	request	H5375	1Sa25:35.29		
+1Sa25:35	1Sa25:35.t31	word	request.”	H5375	1Sa25:35.29		
 1Sa25:36	1Sa25:36.t1	Paragraph Start					
 1Sa25:36	1Sa25:36.t2	word	When	H26	1Sa25:36.3		
 1Sa25:36	1Sa25:36.t3	word	Abigail	H26	1Sa25:36.3		
@@ -1150,7 +1150,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa25:40	1Sa25:40.t7	word	at	H3760	1Sa25:40.5		
 1Sa25:40	1Sa25:40.t8	word	Carmel,	H3760	1Sa25:40.9		
 1Sa25:40	1Sa25:40.t9	word	they	H1696	1Sa25:40.12		
-1Sa25:40	1Sa25:40.t10	word	said	H1696	1Sa25:40.12		
+1Sa25:40	1Sa25:40.t10	word	said,	H1696	1Sa25:40.12		
 1Sa25:40	1Sa25:40.t11	word	“David	H1732	1Sa25:40.4		
 1Sa25:40	1Sa25:40.t12	word	has	H7971	1Sa25:40.18		
 1Sa25:40	1Sa25:40.t13	word	sent	H7971	1Sa25:40.18		

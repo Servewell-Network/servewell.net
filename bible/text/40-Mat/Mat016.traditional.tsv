@@ -126,7 +126,7 @@ Mat16:6	Mat16:6.t5	word	Jesus	G2424	Mat16:6.03
 Mat16:6	Mat16:6.t6	word	told	G2036	Mat16:6.04		
 Mat16:6	Mat16:6.t7	word	them.	G846	Mat16:6.05		
 Mat16:6	Mat16:6.t8	Paragraph Start					
-Mat16:6	Mat16:6.t9	word	Beware	G4337	Mat16:6.08		
+Mat16:6	Mat16:6.t9	word	“Beware	G4337	Mat16:6.08		
 Mat16:6	Mat16:6.t10	word	of	G575	Mat16:6.09		
 Mat16:6	Mat16:6.t11	word	the	G3588			Mat16:6.01+Mat16:6.10+Mat16:6.12
 Mat16:6	Mat16:6.t12	word	leaven	G2219	Mat16:6.11		
@@ -157,7 +157,7 @@ Mat16:8	Mat16:8.t1	Paragraph Start
 Mat16:8	Mat16:8.t2	word	Aware	G1097	Mat16:8.01		
 Mat16:8	Mat16:8.t3	word	[of	G1097	None		
 Mat16:8	Mat16:8.t4	word	their	G1097	Mat16:8.01		
-Mat16:8	Mat16:8.t5	word	conversation]	G1097	None		
+Mat16:8	Mat16:8.t5	word	conversation],	G1097	None		
 Mat16:8	Mat16:8.t6	word	Jesus	G2424	Mat16:8.04		
 Mat16:8	Mat16:8.t7	word	said,	G2036	Mat16:8.05		
 Mat16:8	Mat16:8.t8	Paragraph Start					
@@ -328,7 +328,7 @@ Mat16:15	Mat16:15.t16	End Text	</span>
 Mat16:16	Mat16:16.t1	Paragraph Start					
 Mat16:16	Mat16:16.t2	word	Simon	G4613	Mat16:16.03		
 Mat16:16	Mat16:16.t3	word	Peter	G4074	Mat16:16.04		
-Mat16:16	Mat16:16.t4	word	answered	G611	Mat16:16.01		
+Mat16:16	Mat16:16.t4	word	answered,	G611	Mat16:16.01		
 Mat16:16	Mat16:16.t5	word	“You	G4771	Mat16:16.06		
 Mat16:16	Mat16:16.t6	word	are	G1510	Mat16:16.07		
 Mat16:16	Mat16:16.t7	word	the	G3588			Mat16:16.08+Mat16:16.10+Mat16:16.12+Mat16:16.14

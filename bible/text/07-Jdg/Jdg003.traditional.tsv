@@ -25,7 +25,7 @@ Jdg3:1	Jdg3:1.t23	word	wars	H4421	Jdg3:1.25
 Jdg3:1	Jdg3:1.t24	word	in	H3667	Jdg3:1.26		
 Jdg3:1	Jdg3:1.t25	word	Canaan,	H3667	Jdg3:1.26		
 Jdg3:2	Jdg3:2.t1	word	if	H7535	Jdg3:2.1		
-Jdg3:2	Jdg3:2.t2	word	only.	H7535	Jdg3:2.1		
+Jdg3:2	Jdg3:2.t2	word	only	H7535	Jdg3:2.1		
 Jdg3:2	Jdg3:2.t3	word	to	H3925	Jdg3:2.8		
 Jdg3:2	Jdg3:2.t4	word	teach	H3925	Jdg3:2.9		
 Jdg3:2	Jdg3:2.t5	word	warfare	H4421	Jdg3:2.11		
@@ -246,7 +246,7 @@ Jdg3:10	Jdg3:10.t27	word	into	H3027	Jdg3:10.21
 Jdg3:10	Jdg3:10.t28	word	the	H3027	None		
 Jdg3:10	Jdg3:10.t29	word	hand	H3027	Jdg3:10.21		
 Jdg3:10	Jdg3:10.t30	word	[of	H3027	None		
-Jdg3:10	Jdg3:10.t31	word	Othniel]	H3027	None		
+Jdg3:10	Jdg3:10.t31	word	Othniel],	H3027	None		
 Jdg3:10	Jdg3:10.t32	word	who	H5810	Jdg3:10.30		
 Jdg3:10	Jdg3:10.t33	word	prevailed	H5810	Jdg3:10.30		
 Jdg3:10	Jdg3:10.t34	word	against	H5921	Jdg3:10.33		
@@ -350,10 +350,10 @@ Jdg3:15	Jdg3:15.t12	word	up	H6965	Jdg3:15.10
 Jdg3:15	Jdg3:15.t13	word	Ehud	H164	Jdg3:15.17		
 Jdg3:15	Jdg3:15.t14	word	son	H1121	Jdg3:15.18		
 Jdg3:15	Jdg3:15.t15	word	of	H1617	Jdg3:15.18		
-Jdg3:15	Jdg3:15.t16	word	Gera	H1617	Jdg3:15.20		
+Jdg3:15	Jdg3:15.t16	word	Gera,	H1617	Jdg3:15.20		
 Jdg3:15	Jdg3:15.t17	word	a	H334			Jdg3:15.23
 Jdg3:15	Jdg3:15.t18	word	left-handed	H334	Jdg3:15.26		
-Jdg3:15	Jdg3:15.t19	word	Benjamite	H1121	Jdg3:15.33		
+Jdg3:15	Jdg3:15.t19	word	Benjamite,	H1121	Jdg3:15.33		
 Jdg3:15	Jdg3:15.t20	word	as	H3467	Jdg3:15.12		
 Jdg3:15	Jdg3:15.t21	word	their	H3467	Jdg3:15.14		
 Jdg3:15	Jdg3:15.t22	word	deliverer.	H3467	Jdg3:15.14		
@@ -575,8 +575,8 @@ Jdg3:24	Jdg3:24.t14	word	of	H5944	Jdg3:24.14
 Jdg3:24	Jdg3:24.t15	word	the	H5944	Jdg3:24.13		
 Jdg3:24	Jdg3:24.t16	word	upper	H5944	Jdg3:24.14		
 Jdg3:24	Jdg3:24.t17	word	room	H5944	Jdg3:24.14		
-Jdg3:24	Jdg3:24.t18	word	locked..	H5274	Jdg3:24.15		
-Jdg3:24	Jdg3:24.t19	word	He	H1931	Jdg3:24.20		
+Jdg3:24	Jdg3:24.t18	word	locked.	H5274	Jdg3:24.15		
+Jdg3:24	Jdg3:24.t19	word	“He	H1931	Jdg3:24.20		
 Jdg3:24	Jdg3:24.t20	word	must	H1931	Jdg3:24.20		
 Jdg3:24	Jdg3:24.t21	word	be	H1931	Jdg3:24.20		
 Jdg3:24	Jdg3:24.t22	word	relieving	H5526	Jdg3:24.19		

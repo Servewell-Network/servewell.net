@@ -137,7 +137,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki3:5	1Ki3:5.t14	word	and	H430	1Ki3:5.12		
 1Ki3:5	1Ki3:5.t15	word	God	H430	1Ki3:5.14		
 1Ki3:5	1Ki3:5.t16	word	said,	H559	1Ki3:5.13		
-1Ki3:5	1Ki3:5.t17	word	“Ask	H7592	1Ki3:5.15		
+1Ki3:5	1Ki3:5.t17	word	“Ask,	H7592	1Ki3:5.15		
 1Ki3:5	1Ki3:5.t18	word	[and]	H5414	None		
 1Ki3:5	1Ki3:5.t19	word	I	H5414	1Ki3:5.17		
 1Ki3:5	1Ki3:5.t20	word	will	H5414	1Ki3:5.17		
@@ -649,7 +649,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki3:23	1Ki3:23.t6	word	“This	H2063	1Ki3:23.7		
 1Ki3:23	1Ki3:23.t7	word	woman	H559	1Ki3:23.6		
 1Ki3:23	1Ki3:23.t8	word	says,	H559	1Ki3:23.6		
-1Ki3:23	1Ki3:23.t9	word	My	H1121	1Ki3:23.10		
+1Ki3:23	1Ki3:23.t9	word	‘My	H1121	1Ki3:23.10		
 1Ki3:23	1Ki3:23.t10	word	son	H1121	1Ki3:23.9		
 1Ki3:23	1Ki3:23.t11	word	is	H2416	1Ki3:23.6		
 1Ki3:23	1Ki3:23.t12	word	alive	H2416	1Ki3:23.12		
@@ -683,7 +683,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki3:24	1Ki3:24.t11	word	brought	H935	1Ki3:24.11		
 1Ki3:24	1Ki3:24.t12	word	him	H935	1Ki3:24.11		
 1Ki3:24	1Ki3:24.t13	word	a	H2719			1Ki3:24.3+1Ki3:24.12+1Ki3:24.16
-1Ki3:24	1Ki3:24.t14	word	sword	H2719	1Ki3:24.13		
+1Ki3:24	1Ki3:24.t14	word	sword,	H2719	1Ki3:24.13		
 1Ki3:25	1Ki3:25.t1	word	and	H4428	1Ki3:25.1		
 1Ki3:25	1Ki3:25.t2	word	the	H4428	1Ki3:25.3		
 1Ki3:25	1Ki3:25.t3	word	king	H4428	1Ki3:25.4		
@@ -737,7 +737,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki3:26	1Ki3:26.t31	word	Do	H408	1Ki3:26.42		
 1Ki3:26	1Ki3:26.t32	word	not	H408	1Ki3:26.42		
 1Ki3:26	1Ki3:26.t33	word	kill	H4191	1Ki3:26.44		
-1Ki3:26	1Ki3:26.t34	word	him	H4191	1Ki3:26.44		
+1Ki3:26	1Ki3:26.t34	word	him!”	H4191	1Ki3:26.44		
 1Ki3:26	1Ki3:26.t35	Paragraph Start					
 1Ki3:26	1Ki3:26.t36	word	But	H2063	1Ki3:26.47		
 1Ki3:26	1Ki3:26.t37	word	the	H2063			1Ki3:26.3+1Ki3:26.9+1Ki3:26.13+1Ki3:26.36+1Ki3:26.38

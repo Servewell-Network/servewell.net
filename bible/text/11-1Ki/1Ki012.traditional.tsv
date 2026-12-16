@@ -96,7 +96,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki12:4	1Ki12:4.t32	word	you.”	H5647	1Ki12:4.31		
 1Ki12:5	1Ki12:5.t1	Paragraph Start					
 1Ki12:5	1Ki12:5.t2	word	Rehoboam	H559	1Ki12:5.2		
-1Ki12:5	1Ki12:5.t3	word	answered	H559	1Ki12:5.2		
+1Ki12:5	1Ki12:5.t3	word	answered,	H559	1Ki12:5.2		
 1Ki12:5	1Ki12:5.t4	word	“Go	H1980	1Ki12:5.5		
 1Ki12:5	1Ki12:5.t5	word	away	H1980	1Ki12:5.5		
 1Ki12:5	1Ki12:5.t6	word	for	H5750	1Ki12:5.6		
@@ -142,7 +142,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki12:6	1Ki12:6.t29	word	asked.	H559	1Ki12:6.25		
 1Ki12:7	1Ki12:7.t1	Paragraph Start					
 1Ki12:7	1Ki12:7.t2	word	They	H1696	1Ki12:7.2		
-1Ki12:7	1Ki12:7.t3	word	replied	H1696	1Ki12:7.2		
+1Ki12:7	1Ki12:7.t3	word	replied,	H1696	1Ki12:7.2		
 1Ki12:7	1Ki12:7.t4	word	“If	H518	1Ki12:7.7		
 1Ki12:7	1Ki12:7.t5	word	you	H1961	1Ki12:7.33		
 1Ki12:7	1Ki12:7.t6	word	will	H1961	1Ki12:7.11		
@@ -173,7 +173,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki12:7	1Ki12:7.t31	word	be	H1961	1Ki12:7.31		
 1Ki12:7	1Ki12:7.t32	word	your		1Ki12:7.34		
 1Ki12:7	1Ki12:7.t33	word	servants	H5650	1Ki12:7.34		
-1Ki12:7	1Ki12:7.t34	word	forever	H3605	1Ki12:7.35		
+1Ki12:7	1Ki12:7.t34	word	forever.”	H3605	1Ki12:7.35		
 1Ki12:8	1Ki12:8.t1	Paragraph Start					
 1Ki12:8	1Ki12:8.t2	word	But	H5800	1Ki12:8.1		
 1Ki12:8	1Ki12:8.t3	word	[Rehoboam]	H5800	None		
@@ -237,7 +237,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki12:10	1Ki12:10.t8	word	up	H1431	1Ki12:10.8		
 1Ki12:10	1Ki12:10.t9	word	with	H854	1Ki12:10.9		
 1Ki12:10	1Ki12:10.t10	word	him	H854	1Ki12:10.9		
-1Ki12:10	1Ki12:10.t11	word	replied	H1696	1Ki12:10.2		
+1Ki12:10	1Ki12:10.t11	word	replied,	H1696	1Ki12:10.2		
 1Ki12:10	1Ki12:10.t12	word	“This	H3541	1Ki12:10.19		
 1Ki12:10	1Ki12:10.t13	word	is	H3541	1Ki12:10.45		
 1Ki12:10	1Ki12:10.t14	word	how	H3541	1Ki12:10.13		
@@ -261,7 +261,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki12:10	1Ki12:10.t32	word	must	H7043	1Ki12:10.35		
 1Ki12:10	1Ki12:10.t33	word	make	H7043	1Ki12:10.35		
 1Ki12:10	1Ki12:10.t34	word	it	H7043	1Ki12:10.35		
-1Ki12:10	1Ki12:10.t35	word	lighter	H7043	1Ki12:10.35		
+1Ki12:10	1Ki12:10.t35	word	lighter.’	H7043	1Ki12:10.35		
 1Ki12:10	1Ki12:10.t36	word	This	H3541	1Ki12:10.19		
 1Ki12:10	1Ki12:10.t37	word	is	H3541	1Ki12:10.45		
 1Ki12:10	1Ki12:10.t38	word	what	H3541	1Ki12:10.39		

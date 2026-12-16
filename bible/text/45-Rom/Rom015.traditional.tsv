@@ -300,7 +300,7 @@ Rom15:14	Rom15:14.t2	Paragraph Start
 Rom15:14	Rom15:14.t3	word	I	G1473	Rom15:14.07		
 Rom15:14	Rom15:14.t4	word	myself	G846	Rom15:14.06		
 Rom15:14	Rom15:14.t5	word	am	G3982	Rom15:14.01		
-Rom15:14	Rom15:14.t6	word	convinced	G3982	Rom15:14.01		
+Rom15:14	Rom15:14.t6	word	convinced,	G3982	Rom15:14.01		
 Rom15:14	Rom15:14.t7	word	my	G1473	Rom15:14.07		
 Rom15:14	Rom15:14.t8	word	brothers,	G80	Rom15:14.03		
 Rom15:14	Rom15:14.t9	word	that	G3754	Rom15:14.10		
@@ -381,8 +381,8 @@ Rom15:17	Rom15:17.t5	word	in	G1722	Rom15:17.05
 Rom15:17	Rom15:17.t6	word	Christ	G5547	Rom15:17.06		
 Rom15:17	Rom15:17.t7	word	Jesus	G2424	Rom15:17.07		
 Rom15:17	Rom15:17.t8	word	in	G3588	Rom15:17.05		
-Rom15:17	Rom15:17.t9	word	my	G3588	Rom15:17.08		
-Rom15:17	Rom15:17.t10	word	service	G3588	Rom15:17.08		
+Rom15:17	Rom15:17.t9	word	[my	G3588	Rom15:17.08		
+Rom15:17	Rom15:17.t10	word	service]	G3588	Rom15:17.08		
 Rom15:17	Rom15:17.t11	word	to	G4314	Rom15:17.09		
 Rom15:17	Rom15:17.t12	word	God.	G2316	Rom15:17.11		
 Rom15:18	Rom15:18.t1	word	I	G5111	Rom15:18.03		

@@ -12,7 +12,7 @@ Exo15:1	Exo15:1.t10	word	this	H2063	Exo15:1.13
 Exo15:1	Exo15:1.t11	word	song	H7892	Exo15:1.11		
 Exo15:1	Exo15:1.t12	word	to	H3068	Exo15:1.14		
 Exo15:1	Exo15:1.t13	word	the	H3068			Exo15:1.10+Exo15:1.12
-Exo15:1	Exo15:1.t14	word	LORD	H3068	Exo15:1.15		
+Exo15:1	Exo15:1.t14	word	LORD:	H3068	Exo15:1.15		
 Exo15:1	Exo15:1.t15	Paragraph Start					
 Exo15:1	Exo15:1.t16	word	“I	H7891	Exo15:1.20		
 Exo15:1	Exo15:1.t17	word	will	H7891	Exo15:1.20		
@@ -221,7 +221,7 @@ Exo15:9	Exo15:9.t20	word	will	H4390	Exo15:9.14
 Exo15:9	Exo15:9.t21	word	gorge	H4390	Exo15:9.7		
 Exo15:9	Exo15:9.t22	word	myself	H4390	Exo15:9.7		
 Exo15:9	Exo15:9.t23	word	on	H4390	Exo15:9.7		
-Exo15:9	Exo15:9.t24	word	them	H4390	Exo15:9.7		
+Exo15:9	Exo15:9.t24	word	them.	H4390	Exo15:9.7		
 Exo15:9	Exo15:9.t25	Paragraph Start					
 Exo15:9	Exo15:9.t26	word	I	H7324	Exo15:9.11		
 Exo15:9	Exo15:9.t27	word	will	H7324	Exo15:9.11		

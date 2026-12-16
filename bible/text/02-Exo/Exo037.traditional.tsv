@@ -147,7 +147,7 @@ Exo37:8	Exo37:8.t6	word	and	H259	Exo37:8.8
 Exo37:8	Exo37:8.t7	word	one	H259	Exo37:8.3		
 Exo37:8	Exo37:8.t8	word	on	H2088	Exo37:8.12		
 Exo37:8	Exo37:8.t9	word	the	H2088			Exo37:8.18+Exo37:8.23
-Exo37:8	Exo37:8.t10	word	other	H2088	Exo37:8.7		
+Exo37:8	Exo37:8.t10	word	other,	H2088	Exo37:8.7		
 Exo37:8	Exo37:8.t11	word	[all]	H6213	None		
 Exo37:8	Exo37:8.t12	word	made	H6213	Exo37:8.20		
 Exo37:8	Exo37:8.t13	word	[from	H7117	None		
@@ -430,7 +430,7 @@ Exo37:21	Exo37:21.t16	word	bud	H3730	Exo37:21.10
 Exo37:21	Exo37:21.t17	word	under	H8478	Exo37:21.11		
 Exo37:21	Exo37:21.t18	word	the	H8147			Exo37:21.5+Exo37:21.13+Exo37:21.22+Exo37:21.28+Exo37:21.30
 Exo37:21	Exo37:21.t19	word	second	H8147	Exo37:21.12		
-Exo37:21	Exo37:21.t20	word	pair	H8147	Exo37:21.12		
+Exo37:21	Exo37:21.t20	word	pair,	H8147	Exo37:21.12		
 Exo37:21	Exo37:21.t21	word	and	H3730	Exo37:21.17		
 Exo37:21	Exo37:21.t22	word	a	H3730			Exo37:21.5+Exo37:21.13+Exo37:21.22+Exo37:21.28+Exo37:21.30
 Exo37:21	Exo37:21.t23	word	bud	H3730	Exo37:21.18		

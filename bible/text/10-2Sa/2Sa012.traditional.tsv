@@ -14,7 +14,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa12:1	2Sa12:1.t13	word	he	H935	2Sa12:1.11		
 2Sa12:1	2Sa12:1.t14	word	arrived,	H935	2Sa12:1.11		
 2Sa12:1	2Sa12:1.t15	word	he	H559	2Sa12:1.15		
-2Sa12:1	2Sa12:1.t16	word	said	H559	2Sa12:1.15		
+2Sa12:1	2Sa12:1.t16	word	said,	H559	2Sa12:1.15		
 2Sa12:1	2Sa12:1.t17	word	“There	H1961	2Sa12:1.20		
 2Sa12:1	2Sa12:1.t18	word	were	H1961	2Sa12:1.20		
 2Sa12:1	2Sa12:1.t19	word	two	H8147	2Sa12:1.18		
@@ -131,7 +131,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa12:4	2Sa12:4.t40	word	it	H6213	2Sa12:4.38		
 2Sa12:4	2Sa12:4.t41	word	for	H376	2Sa12:4.37		
 2Sa12:4	2Sa12:4.t42	word	his	H376	2Sa12:4.18		
-2Sa12:4	2Sa12:4.t43	word	guest	H376	2Sa12:4.41		
+2Sa12:4	2Sa12:4.t43	word	guest.”	H376	2Sa12:4.41		
 2Sa12:5	2Sa12:5.t1	Paragraph Start					
 2Sa12:5	2Sa12:5.t2	word	David	H1732	2Sa12:5.5		
 2Sa12:5	2Sa12:5.t3	word	burned	H2734	2Sa12:5.2		
@@ -399,7 +399,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa12:13	2Sa12:13.t20	word	your	H2403	2Sa12:13.22		
 2Sa12:13	2Sa12:13.t21	word	sin,”	H2403	2Sa12:13.21		
 2Sa12:13	2Sa12:13.t22	word	Nathan	H5416	2Sa12:13.13		
-2Sa12:13	2Sa12:13.t23	word	replied	H559	2Sa12:13.12		
+2Sa12:13	2Sa12:13.t23	word	replied.	H559	2Sa12:13.12		
 2Sa12:13	2Sa12:13.t24	word	“You	H3808	2Sa12:13.23		
 2Sa12:13	2Sa12:13.t25	word	will	H3808	2Sa12:13.23		
 2Sa12:13	2Sa12:13.t26	word	not	H3808	2Sa12:13.23		
@@ -428,7 +428,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa12:14	2Sa12:14.t22	word	you		2Sa12:14.20		
 2Sa12:14	2Sa12:14.t23	word	will	H4191	2Sa12:14.21		
 2Sa12:14	2Sa12:14.t24	word	surely	H4191	2Sa12:14.21		
-2Sa12:14	2Sa12:14.t25	word	die	H4191	2Sa12:14.21		
+2Sa12:14	2Sa12:14.t25	word	die.”	H4191	2Sa12:14.21		
 2Sa12:15	2Sa12:15.t1	Paragraph Start					
 2Sa12:15	2Sa12:15.t2	word	After	H5416	2Sa12:15.3		
 2Sa12:15	2Sa12:15.t3	word	Nathan	H5416	2Sa12:15.3		
@@ -502,6 +502,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa12:17	2Sa12:17.t24	word	anything	H854	2Sa12:17.22		
 2Sa12:17	2Sa12:17.t25	word	with	H854	2Sa12:17.22		
 2Sa12:17	2Sa12:17.t26	word	them.	H854	2Sa12:17.22		
+2Sa12:18	2Sa12:18.t56	Paragraph Start					
 2Sa12:18	2Sa12:18.t1	word	On	H7637	2Sa12:18.3		
 2Sa12:18	2Sa12:18.t2	word	the	H7637	2Sa12:18.5		
 2Sa12:18	2Sa12:18.t3	word	seventh	H7637	2Sa12:18.6		
@@ -556,7 +557,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa12:18	2Sa12:18.t52	word	may	H6213	2Sa12:18.52		
 2Sa12:18	2Sa12:18.t53	word	even	H6213	2Sa12:18.52		
 2Sa12:18	2Sa12:18.t54	word	harm	H6213	2Sa12:18.52		
-2Sa12:18	2Sa12:18.t55	word	himself	H6213	2Sa12:18.52		
+2Sa12:18	2Sa12:18.t55	word	himself.”	H6213	2Sa12:18.52		
 2Sa12:19	2Sa12:19.t1	Paragraph Start					
 2Sa12:19	2Sa12:19.t2	word	When	H1732	2Sa12:19.3		
 2Sa12:19	2Sa12:19.t3	word	David	H1732	2Sa12:19.3		
@@ -662,7 +663,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa12:21	2Sa12:21.t25	word	got	H6965	2Sa12:21.29		
 2Sa12:21	2Sa12:21.t26	word	up	H6965	2Sa12:21.24		
 2Sa12:21	2Sa12:21.t27	word	and	H398	2Sa12:21.30		
-2Sa12:21	2Sa12:21.t28	word	ate	H398	2Sa12:21.31		
+2Sa12:21	2Sa12:21.t28	word	ate.”	H398	2Sa12:21.31		
 2Sa12:22	2Sa12:22.t1	Paragraph Start					
 2Sa12:22	2Sa12:22.t2	word	[David]	H559	None		
 2Sa12:22	2Sa12:22.t3	word	answered,	H559	2Sa12:22.2		
@@ -840,7 +841,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa12:28	2Sa12:28.t26	word	be	H7121	2Sa12:28.27		
 2Sa12:28	2Sa12:28.t27	word	named	H7121	2Sa12:28.27		
 2Sa12:28	2Sa12:28.t28	word	after	H8034	2Sa12:28.28		
-2Sa12:28	2Sa12:28.t29	word	me	H8034	2Sa12:28.28		
+2Sa12:28	2Sa12:28.t29	word	me.”	H8034	2Sa12:28.28		
 2Sa12:29	2Sa12:29.t1	Paragraph Start					
 2Sa12:29	2Sa12:29.t2	word	So	H1732	2Sa12:29.1		
 2Sa12:29	2Sa12:29.t3	word	David	H1732	2Sa12:29.3		
@@ -923,7 +924,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa12:31	2Sa12:31.t18	word	iron	H1270	2Sa12:31.19		
 2Sa12:31	2Sa12:31.t19	word	picks,	H2757	2Sa12:31.17		
 2Sa12:31	2Sa12:31.t20	word	and	H4037	2Sa12:31.20		
-2Sa12:31	2Sa12:31.t21	word	axes	H4037	2Sa12:31.22		
+2Sa12:31	2Sa12:31.t21	word	axes,	H4037	2Sa12:31.22		
 2Sa12:31	2Sa12:31.t22	word	and	H5674	2Sa12:31.25		
 2Sa12:31	2Sa12:31.t23	word	he	H5674	2Sa12:31.26		
 2Sa12:31	2Sa12:31.t24	word	made	H5674	2Sa12:31.26		

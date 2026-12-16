@@ -145,7 +145,7 @@ Jdg1:6	Jdg1:6.t16	word	big	H7272	Jdg1:6.21
 Jdg1:6	Jdg1:6.t17	word	toes.	H7272	Jdg1:6.21		
 Jdg1:7	Jdg1:7.t1	word	Then	H137	Jdg1:7.1		
 Jdg1:7	Jdg1:7.t2	word	Adoni-bezek	H137	Jdg1:7.3		
-Jdg1:7	Jdg1:7.t3	word	said	H559	Jdg1:7.2		
+Jdg1:7	Jdg1:7.t3	word	said,	H559	Jdg1:7.2		
 Jdg1:7	Jdg1:7.t4	word	“Seventy	H7657	Jdg1:7.6		
 Jdg1:7	Jdg1:7.t5	word	kings	H4428	Jdg1:7.8		
 Jdg1:7	Jdg1:7.t6	word	with	H931	Jdg1:7.9		
@@ -351,7 +351,7 @@ Jdg1:15	Jdg1:15.t3	word	me		Jdg1:15.9
 Jdg1:15	Jdg1:15.t4	word	a	H1293			Jdg1:15.13
 Jdg1:15	Jdg1:15.t5	word	blessing,”	H1293	Jdg1:15.10		
 Jdg1:15	Jdg1:15.t6	word	she	H559	Jdg1:15.2		
-Jdg1:15	Jdg1:15.t7	word	answered	H559	Jdg1:15.2		
+Jdg1:15	Jdg1:15.t7	word	answered.	H559	Jdg1:15.2		
 Jdg1:15	Jdg1:15.t8	word	“Since	H3588	Jdg1:15.11		
 Jdg1:15	Jdg1:15.t9	word	you	H5414	Jdg1:15.15		
 Jdg1:15	Jdg1:15.t10	word	have	H5414	Jdg1:15.15		
@@ -446,7 +446,7 @@ Jdg1:17	Jdg1:17.t25	Footnotes	Forms of the Hebrew <i>cherem</i> refer to the giv
 Jdg1:17	Jdg1:17.t26	word	So	H7121	Jdg1:17.22		
 Jdg1:17	Jdg1:17.t27	word	[it]	H7121	None		
 Jdg1:17	Jdg1:17.t28	word	was	H7121	Jdg1:17.22		
-Jdg1:17	Jdg1:17.t29	word	called.	H7121	Jdg1:17.22		
+Jdg1:17	Jdg1:17.t29	word	called	H7121	Jdg1:17.22		
 Jdg1:17	Jdg1:17.t30	word	Hormah.	H2767	Jdg1:17.29		
 Jdg1:17	Jdg1:17.t31	Footnotes	<i>Hormah</i> means <i>destruction</i>.				
 Jdg1:18	Jdg1:18.t1	word	And	H3063	Jdg1:18.1		
@@ -454,8 +454,8 @@ Jdg1:18	Jdg1:18.t2	word	Judah	H3063	Jdg1:18.3
 Jdg1:18	Jdg1:18.t3	word	also	H3920	Jdg1:18.2		
 Jdg1:18	Jdg1:18.t4	word	captured	H3920	Jdg1:18.2		
 Jdg1:18	Jdg1:18.t5	Footnotes	Hebrew; LXX <i>But Judah did not capture</i>				
-Jdg1:18	Jdg1:18.t6	word	Gaza	H5804	Jdg1:18.6		
-Jdg1:18	Jdg1:18.t7	word	Ashkelon	H831	Jdg1:18.15		
+Jdg1:18	Jdg1:18.t6	word	Gaza,	H5804	Jdg1:18.6		
+Jdg1:18	Jdg1:18.t7	word	Ashkelon,	H831	Jdg1:18.15		
 Jdg1:18	Jdg1:18.t8	word	and	H6138	Jdg1:18.21		
 Jdg1:18	Jdg1:18.t9	word	Ekron—	H6138	Jdg1:18.24		
 Jdg1:18	Jdg1:18.t10	word	each	H853	Jdg1:18.24		
@@ -557,7 +557,7 @@ Jdg1:23	Jdg1:23.t2	word	sent	H8446	Jdg1:23.2
 Jdg1:23	Jdg1:23.t3	word	spies	H8446	Jdg1:23.2		
 Jdg1:23	Jdg1:23.t4	word	to	H1008	Jdg1:23.6		
 Jdg1:23	Jdg1:23.t5	word	Bethel	H1008	Jdg1:23.7		
-Jdg1:23	Jdg1:23.t6	word	formerly	H6440	Jdg1:23.16		
+Jdg1:23	Jdg1:23.t6	word	(formerly	H6440	Jdg1:23.16		
 Jdg1:23	Jdg1:23.t7	word	known	H8034	Jdg1:23.11		
 Jdg1:23	Jdg1:23.t8	word	as	H8034	Jdg1:23.11		
 Jdg1:23	Jdg1:23.t9	word	Luz),	H3870	Jdg1:23.17		

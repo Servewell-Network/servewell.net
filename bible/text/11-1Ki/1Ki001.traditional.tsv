@@ -261,7 +261,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki1:11	1Ki1:11.t8	word	the	H517	None		
 1Ki1:11	1Ki1:11.t9	word	mother	H517	1Ki1:11.9		
 1Ki1:11	1Ki1:11.t10	word	of	H8010	1Ki1:11.9		
-1Ki1:11	1Ki1:11.t11	word	Solomon	H8010	1Ki1:11.11		
+1Ki1:11	1Ki1:11.t11	word	Solomon,	H8010	1Ki1:11.11		
 1Ki1:11	1Ki1:11.t12	word	“Have	H3808	1Ki1:11.16		
 1Ki1:11	1Ki1:11.t13	word	you	H3808	1Ki1:11.16		
 1Ki1:11	1Ki1:11.t14	word	not	H3808	1Ki1:11.27		
@@ -308,7 +308,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki1:13	1Ki1:13.t5	word	King	H4428	1Ki1:13.8		
 1Ki1:13	1Ki1:13.t6	word	David	H1732	1Ki1:13.9		
 1Ki1:13	1Ki1:13.t7	word	and	H559	1Ki1:13.10		
-1Ki1:13	1Ki1:13.t8	word	say	H559	1Ki1:13.11		
+1Ki1:13	1Ki1:13.t8	word	say,	H559	1Ki1:13.11		
 1Ki1:13	1Ki1:13.t9	word	‘My	H113	1Ki1:13.19		
 1Ki1:13	1Ki1:13.t10	word	lord	H113	1Ki1:13.18		
 1Ki1:13	1Ki1:13.t11	word	the	H4428	1Ki1:13.7		
@@ -319,7 +319,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki1:13	1Ki1:13.t16	word	swear	H7650	1Ki1:13.22		
 1Ki1:13	1Ki1:13.t17	word	to	H519	1Ki1:13.23		
 1Ki1:13	1Ki1:13.t18	word	your	H519	1Ki1:13.25		
-1Ki1:13	1Ki1:13.t19	word	maidservant	H519	1Ki1:13.24		
+1Ki1:13	1Ki1:13.t19	word	maidservant,	H519	1Ki1:13.24		
 1Ki1:13	1Ki1:13.t20	word	“Surely	H3588	1Ki1:13.28		
 1Ki1:13	1Ki1:13.t21	word	your	H1121	1Ki1:13.32		
 1Ki1:13	1Ki1:13.t22	word	son	H1121	1Ki1:13.31		
@@ -403,7 +403,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki1:17	1Ki1:17.t2	word	“My	H113	1Ki1:17.6		
 1Ki1:17	1Ki1:17.t3	word	lord,”	H113	1Ki1:17.5		
 1Ki1:17	1Ki1:17.t4	word	she	H559	1Ki1:17.2		
-1Ki1:17	1Ki1:17.t5	word	replied	H559	1Ki1:17.2		
+1Ki1:17	1Ki1:17.t5	word	replied,	H559	1Ki1:17.2		
 1Ki1:17	1Ki1:17.t6	word	“you	H859	1Ki1:17.7		
 1Ki1:17	1Ki1:17.t7	word	yourself	H859	1Ki1:17.7		
 1Ki1:17	1Ki1:17.t8	word	swore	H7650	1Ki1:17.8		
@@ -698,7 +698,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki1:28	1Ki1:28.t3	word	Then	H4428	1Ki1:28.1		
 1Ki1:28	1Ki1:28.t4	word	King	H4428	1Ki1:28.4		
 1Ki1:28	1Ki1:28.t5	word	David	H1732	1Ki1:28.5		
-1Ki1:28	1Ki1:28.t6	word	said	H6030	1Ki1:28.2		
+1Ki1:28	1Ki1:28.t6	word	said,	H6030	1Ki1:28.2		
 1Ki1:28	1Ki1:28.t7	word	“Call	H7121	1Ki1:28.8		
 1Ki1:28	1Ki1:28.t8	word	in	H7121	1Ki1:28.8		
 1Ki1:28	1Ki1:28.t9	word	Bathsheba	H1339	1Ki1:28.15		
@@ -1243,7 +1243,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki1:47	1Ki1:47.t47	word	on	H5921	1Ki1:47.41		
 1Ki1:47	1Ki1:47.t48	word	his	H4904	1Ki1:47.44		
 1Ki1:47	1Ki1:47.t49	word	bed,	H4904	1Ki1:47.44		
-1Ki1:48	1Ki1:48.t1	word	saying	H559	1Ki1:48.5		
+1Ki1:48	1Ki1:48.t1	word	saying,	H559	1Ki1:48.5		
 1Ki1:48	1Ki1:48.t2	word	‘Blessed	H1288	1Ki1:48.8		
 1Ki1:48	1Ki1:48.t3	word	[be]	H1288	None		
 1Ki1:48	1Ki1:48.t4	word	the	H3068			1Ki1:48.6+1Ki1:48.14

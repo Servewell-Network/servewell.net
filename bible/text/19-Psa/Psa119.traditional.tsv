@@ -1,5 +1,5 @@
 verse	id	kind	text	strongs	morpheme	resolved	candidates
-Psa119:1	Psa119:1.t1	Heading	Your Word Is a Lamp to My Feet<p class=|acrostic|				
+Psa119:1	Psa119:1.t1	Heading	Your Word Is a Lamp to My Feet\nא ALEPH				
 Psa119:1	Psa119:1.t2	Paragraph Start					
 Psa119:1	Psa119:1.t3	word	Blessed	H835	Psa119:1.1		
 Psa119:1	Psa119:1.t4	Footnotes	This psalm is an acrostic poem of twenty-two stanzas, following the letters of the Hebrew alphabet; within a stanza, each verse begins with the same Hebrew letter.				
@@ -112,7 +112,7 @@ Psa119:8	Psa119:8.t9	word	not	H408	Psa119:8.6
 Psa119:8	Psa119:8.t10	word	utterly	H5704	Psa119:8.10		
 Psa119:8	Psa119:8.t11	word	forsake	H5800	Psa119:8.8		
 Psa119:8	Psa119:8.t12	word	me.	H5800	Psa119:8.9		
-Psa119:9	Psa119:9.t1	Heading	&#1489;<br				
+Psa119:9	Psa119:9.t1	Heading	ב BETH				
 Psa119:9	Psa119:9.t2	Paragraph Start					
 Psa119:9	Psa119:9.t3	word	How	H4100	Psa119:9.2		
 Psa119:9	Psa119:9.t4	word	can	H5288	Psa119:9.5		
@@ -232,7 +232,7 @@ Psa119:16	Psa119:16.t11	word	not	H3808	Psa119:16.5
 Psa119:16	Psa119:16.t12	word	forget	H7911	Psa119:16.6		
 Psa119:16	Psa119:16.t13	word	Your	H1697	Psa119:16.8		
 Psa119:16	Psa119:16.t14	word	word.	H1697	Psa119:16.7		
-Psa119:17	Psa119:17.t1	Heading	&#1490;<br				
+Psa119:17	Psa119:17.t1	Heading	ג GIMEL				
 Psa119:17	Psa119:17.t2	Paragraph Start					
 Psa119:17	Psa119:17.t3	word	Deal	H1580	Psa119:17.1		
 Psa119:17	Psa119:17.t4	word	bountifully	H1580	Psa119:17.1		
@@ -344,7 +344,7 @@ Psa119:24	Psa119:24.t9	word	[they	H6098	None
 Psa119:24	Psa119:24.t10	word	are]	H6098	None		
 Psa119:24	Psa119:24.t11	word	my	H6098	Psa119:24.9		
 Psa119:24	Psa119:24.t12	word	counselors.	H582	Psa119:24.8		
-Psa119:25	Psa119:25.t1	Heading	&#1491;<br				
+Psa119:25	Psa119:25.t1	Heading	ד DALETH				
 Psa119:25	Psa119:25.t2	Paragraph Start					
 Psa119:25	Psa119:25.t3	word	My	H5315	Psa119:25.5		
 Psa119:25	Psa119:25.t4	word	soul	H5315	Psa119:25.4		
@@ -467,7 +467,7 @@ Psa119:32	Psa119:32.t13	word	will	H7337	Psa119:32.7
 Psa119:32	Psa119:32.t14	word	enlarge	H7337	Psa119:32.7		
 Psa119:32	Psa119:32.t15	word	my	H3820	Psa119:32.9		
 Psa119:32	Psa119:32.t16	word	heart.	H3820	Psa119:32.8		
-Psa119:33	Psa119:33.t1	Heading	&#1492;<br				
+Psa119:33	Psa119:33.t1	Heading	ה HE				
 Psa119:33	Psa119:33.t2	Paragraph Start					
 Psa119:33	Psa119:33.t3	word	Teach	H3384	Psa119:33.1		
 Psa119:33	Psa119:33.t4	word	me,	H3384	Psa119:33.2		
@@ -588,7 +588,7 @@ Psa119:40	Psa119:40.t10	word	me	H2421	Psa119:40.10
 Psa119:40	Psa119:40.t11	word	in	H6666	Psa119:40.6		
 Psa119:40	Psa119:40.t12	word	Your	H6666	Psa119:40.8		
 Psa119:40	Psa119:40.t13	word	righteousness.	H6666	Psa119:40.7		
-Psa119:41	Psa119:41.t1	Heading	&#1493;<br				
+Psa119:41	Psa119:41.t1	Heading	ו WAW				
 Psa119:41	Psa119:41.t2	Paragraph Start					
 Psa119:41	Psa119:41.t3	word	May	H2617	Psa119:41.2		
 Psa119:41	Psa119:41.t4	word	Your	H2617	Psa119:41.5		
@@ -709,7 +709,7 @@ Psa119:48	Psa119:48.t16	word	meditate	H7878	Psa119:48.13
 Psa119:48	Psa119:48.t17	word	on	H2706	Psa119:48.14		
 Psa119:48	Psa119:48.t18	word	Your	H2706	Psa119:48.16		
 Psa119:48	Psa119:48.t19	word	statutes.	H2706	Psa119:48.15		
-Psa119:49	Psa119:49.t1	Heading	&#1494;<br				
+Psa119:49	Psa119:49.t1	Heading	ז ZAYIN				
 Psa119:49	Psa119:49.t2	Paragraph Start					
 Psa119:49	Psa119:49.t3	word	Remember	H2142	Psa119:49.1		
 Psa119:49	Psa119:49.t4	word	Your	H1697	Psa119:49.3		
@@ -822,14 +822,14 @@ Psa119:56	Psa119:56.t1	Paragraph Start
 Psa119:56	Psa119:56.t2	word	This	H2063	Psa119:56.1		
 Psa119:56	Psa119:56.t3	word	is	H1961	Psa119:56.2		
 Psa119:56	Psa119:56.t4	word	my	H1961	Psa119:56.2		
-Psa119:56	Psa119:56.t5	word	practice	H1961	Psa119:56.2		
+Psa119:56	Psa119:56.t5	word	practice,	H1961	Psa119:56.2		
 Psa119:56	Psa119:56.t6	Paragraph Start					
 Psa119:56	Psa119:56.t7	word	for	H3588	Psa119:56.6		
 Psa119:56	Psa119:56.t8	word	I	H5341	Psa119:56.9		
 Psa119:56	Psa119:56.t9	word	obey	H5341	Psa119:56.9		
 Psa119:56	Psa119:56.t10	word	Your	H6490	Psa119:56.8		
 Psa119:56	Psa119:56.t11	word	precepts.	H6490	Psa119:56.7		
-Psa119:57	Psa119:57.t1	Heading	&#1495;<br				
+Psa119:57	Psa119:57.t1	Heading	ח HETH				
 Psa119:57	Psa119:57.t2	Paragraph Start					
 Psa119:57	Psa119:57.t3	word	The	H3068	None		
 Psa119:57	Psa119:57.t4	word	LORD	H3068	Psa119:57.3		
@@ -950,7 +950,7 @@ Psa119:64	Psa119:64.t13	word	teach	H3925	Psa119:64.9
 Psa119:64	Psa119:64.t14	word	me	H3925	Psa119:64.9		
 Psa119:64	Psa119:64.t15	word	Your	H2706	Psa119:64.8		
 Psa119:64	Psa119:64.t16	word	statutes.	H2706	Psa119:64.7		
-Psa119:65	Psa119:65.t1	Heading	&#1496;<br				
+Psa119:65	Psa119:65.t1	Heading	ט TETH				
 Psa119:65	Psa119:65.t2	Paragraph Start					
 Psa119:65	Psa119:65.t3	word	You	H6213	Psa119:65.2		
 Psa119:65	Psa119:65.t4	word	are	H6213	Psa119:65.2		
@@ -1078,7 +1078,7 @@ Psa119:72	Psa119:72.t17	word	of	H2091	Psa119:72.10
 Psa119:72	Psa119:72.t18	word	gold	H2091	Psa119:72.11		
 Psa119:72	Psa119:72.t19	word	and	H3701	Psa119:72.12		
 Psa119:72	Psa119:72.t20	word	silver.	H3701	Psa119:72.13		
-Psa119:73	Psa119:73.t1	Heading	&#1497;<br				
+Psa119:73	Psa119:73.t1	Heading	י YODH				
 Psa119:73	Psa119:73.t2	Paragraph Start					
 Psa119:73	Psa119:73.t3	word	Your	H3027	Psa119:73.2		
 Psa119:73	Psa119:73.t4	word	hands	H3027	Psa119:73.1		
@@ -1222,7 +1222,7 @@ Psa119:80	Psa119:80.t15	word	be	H954	Psa119:80.11
 Psa119:80	Psa119:80.t16	word	put	H954	Psa119:80.11		
 Psa119:80	Psa119:80.t17	word	to	H954	Psa119:80.11		
 Psa119:80	Psa119:80.t18	word	shame.	H954	Psa119:80.11		
-Psa119:81	Psa119:81.t1	Heading	&#1499;<br				
+Psa119:81	Psa119:81.t1	Heading	כ KAPH				
 Psa119:81	Psa119:81.t2	Paragraph Start					
 Psa119:81	Psa119:81.t3	word	My	H5315	Psa119:81.6		
 Psa119:81	Psa119:81.t4	word	soul	H5315	Psa119:81.5		
@@ -1350,7 +1350,7 @@ Psa119:88	Psa119:88.t15	word	testimony	H5715	Psa119:88.8
 Psa119:88	Psa119:88.t16	word	of	H6310	Psa119:88.8		
 Psa119:88	Psa119:88.t17	word	Your	H6310	Psa119:88.10		
 Psa119:88	Psa119:88.t18	word	mouth.	H6310	Psa119:88.9		
-Psa119:89	Psa119:89.t1	Heading	&#1500;<br				
+Psa119:89	Psa119:89.t1	Heading	ל LAMEDH				
 Psa119:89	Psa119:89.t2	Paragraph Start					
 Psa119:89	Psa119:89.t3	word	Your	H1697	Psa119:89.5		
 Psa119:89	Psa119:89.t4	word	word,	H1697	Psa119:89.4		
@@ -1473,7 +1473,7 @@ Psa119:96	Psa119:96.t13	word	commandment	H4687	Psa119:96.7
 Psa119:96	Psa119:96.t14	word	is	H3966	Psa119:96.6		
 Psa119:96	Psa119:96.t15	word	without	H3966	Psa119:96.9		
 Psa119:96	Psa119:96.t16	word	limit.	H3966	Psa119:96.9		
-Psa119:97	Psa119:97.t1	Heading	&#1502;<br				
+Psa119:97	Psa119:97.t1	Heading	מ MEM				
 Psa119:97	Psa119:97.t2	Paragraph Start					
 Psa119:97	Psa119:97.t3	word	Oh,	H4100	Psa119:97.1		
 Psa119:97	Psa119:97.t4	word	how	H4100	Psa119:97.1		
@@ -1520,7 +1520,7 @@ Psa119:99	Psa119:99.t12	word	Your	H5715	Psa119:99.9
 Psa119:99	Psa119:99.t13	word	testimonies	H5715	Psa119:99.8		
 Psa119:99	Psa119:99.t14	word	are	H7881	Psa119:99.10		
 Psa119:99	Psa119:99.t15	word	my	H7881	Psa119:99.10		
-Psa119:99	Psa119:99.t16	word	meditation	H7881	Psa119:99.10		
+Psa119:99	Psa119:99.t16	word	meditation.	H7881	Psa119:99.10		
 Psa119:100	Psa119:100.t1	Paragraph Start					
 Psa119:100	Psa119:100.t2	word	I	H995	Psa119:100.3		
 Psa119:100	Psa119:100.t3	word	discern	H995	Psa119:100.3		
@@ -1596,7 +1596,7 @@ Psa119:104	Psa119:104.t11	word	hate	H8130	Psa119:104.8
 Psa119:104	Psa119:104.t12	word	every	H3605	Psa119:104.10		
 Psa119:104	Psa119:104.t13	word	false	H8267	Psa119:104.13		
 Psa119:104	Psa119:104.t14	word	way.	H734	Psa119:104.12		
-Psa119:105	Psa119:105.t1	Heading	&#1504;<br				
+Psa119:105	Psa119:105.t1	Heading	נ NUN				
 Psa119:105	Psa119:105.t2	Paragraph Start					
 Psa119:105	Psa119:105.t3	word	Your	H1697	Psa119:105.7		
 Psa119:105	Psa119:105.t4	word	word	H1697	Psa119:105.6		
@@ -1723,7 +1723,7 @@ Psa119:112	Psa119:112.t13	word	to	H6118	Psa119:112.10
 Psa119:112	Psa119:112.t14	word	the	H6118	None		
 Psa119:112	Psa119:112.t15	word	very	H6118	Psa119:112.10		
 Psa119:112	Psa119:112.t16	word	end.	H6118	Psa119:112.10		
-Psa119:113	Psa119:113.t1	Heading	&#1505;<br				
+Psa119:113	Psa119:113.t1	Heading	ס SAMEKH				
 Psa119:113	Psa119:113.t2	Paragraph Start					
 Psa119:113	Psa119:113.t3	word	The	H5588	None		
 Psa119:113	Psa119:113.t4	word	double-minded	H5588	Psa119:113.1		
@@ -1851,7 +1851,7 @@ Psa119:120	Psa119:120.t13	word	fear	H3372	Psa119:120.11
 Psa119:120	Psa119:120.t14	word	of	H4941	Psa119:120.3		
 Psa119:120	Psa119:120.t15	word	Your	H4941	Psa119:120.10		
 Psa119:120	Psa119:120.t16	word	judgments.	H4941	Psa119:120.9		
-Psa119:121	Psa119:121.t1	Heading	&#1506;<br				
+Psa119:121	Psa119:121.t1	Heading	ע AYIN				
 Psa119:121	Psa119:121.t2	Paragraph Start					
 Psa119:121	Psa119:121.t3	word	I	H6213	Psa119:121.1		
 Psa119:121	Psa119:121.t4	word	have	H6213	Psa119:121.1		
@@ -1970,7 +1970,7 @@ Psa119:128	Psa119:128.t10	word	hate	H8130	Psa119:128.14
 Psa119:128	Psa119:128.t11	word	every	H3605	Psa119:128.10		
 Psa119:128	Psa119:128.t12	word	false	H8267	Psa119:128.13		
 Psa119:128	Psa119:128.t13	word	way.	H734	Psa119:128.12		
-Psa119:129	Psa119:129.t1	Heading	&#1508;<br				
+Psa119:129	Psa119:129.t1	Heading	פ PE				
 Psa119:129	Psa119:129.t2	Paragraph Start					
 Psa119:129	Psa119:129.t3	word	Wonderful	H6382	Psa119:129.1		
 Psa119:129	Psa119:129.t4	word	are	H6382	Psa119:129.1		
@@ -2081,7 +2081,7 @@ Psa119:136	Psa119:136.t11	word	law	H8451	Psa119:136.11
 Psa119:136	Psa119:136.t12	word	is	H3808	Psa119:136.8		
 Psa119:136	Psa119:136.t13	word	not	H3808	Psa119:136.8		
 Psa119:136	Psa119:136.t14	word	obeyed.	H8104	Psa119:136.10		
-Psa119:137	Psa119:137.t1	Heading	&#1510;<br				
+Psa119:137	Psa119:137.t1	Heading	צ TZADE				
 Psa119:137	Psa119:137.t2	Paragraph Start					
 Psa119:137	Psa119:137.t3	word	Righteous	H6662	Psa119:137.1		
 Psa119:137	Psa119:137.t4	word	are	H859	Psa119:137.2		
@@ -2185,7 +2185,7 @@ Psa119:144	Psa119:144.t11	word	that	H2421	Psa119:144.9
 Psa119:144	Psa119:144.t12	word	I	H2421	Psa119:144.9		
 Psa119:144	Psa119:144.t13	word	may	H2421	Psa119:144.9		
 Psa119:144	Psa119:144.t14	word	live.	H2421	Psa119:144.9		
-Psa119:145	Psa119:145.t1	Heading	&#1511;<br				
+Psa119:145	Psa119:145.t1	Heading	ק KOPH				
 Psa119:145	Psa119:145.t2	Paragraph Start					
 Psa119:145	Psa119:145.t3	word	I	H7121	Psa119:145.1		
 Psa119:145	Psa119:145.t4	word	call	H7121	Psa119:145.1		
@@ -2313,7 +2313,7 @@ Psa119:152	Psa119:152.t12	word	have	H3245	Psa119:152.9
 Psa119:152	Psa119:152.t13	word	established	H3245	Psa119:152.9		
 Psa119:152	Psa119:152.t14	word	them	H3245	Psa119:152.10		
 Psa119:152	Psa119:152.t15	word	forever.	H5769	Psa119:152.8		
-Psa119:153	Psa119:153.t1	Heading	&#1512;<br				
+Psa119:153	Psa119:153.t1	Heading	ר RESH				
 Psa119:153	Psa119:153.t2	Paragraph Start					
 Psa119:153	Psa119:153.t3	word	Look	H7200	Psa119:153.1		
 Psa119:153	Psa119:153.t4	word	upon	H6040	Psa119:153.3		
@@ -2439,7 +2439,7 @@ Psa119:160	Psa119:160.t13	word	righteous	H6664	Psa119:160.12
 Psa119:160	Psa119:160.t14	word	judgments	H4941	Psa119:160.11		
 Psa119:160	Psa119:160.t15	word	endure	H5769	Psa119:160.8		
 Psa119:160	Psa119:160.t16	word	forever.	H5769	Psa119:160.8		
-Psa119:161	Psa119:161.t1	Heading	&#1513;<br				
+Psa119:161	Psa119:161.t1	Heading	ש SIN and SHIN				
 Psa119:161	Psa119:161.t2	Paragraph Start					
 Psa119:161	Psa119:161.t3	word	Rulers	H8269	Psa119:161.1		
 Psa119:161	Psa119:161.t4	word	persecute	H7291	Psa119:161.2		
@@ -2549,7 +2549,7 @@ Psa119:168	Psa119:168.t13	word	ways	H1870	Psa119:168.10
 Psa119:168	Psa119:168.t14	word	are	H5048	Psa119:168.12		
 Psa119:168	Psa119:168.t15	word	before	H5048	Psa119:168.12		
 Psa119:168	Psa119:168.t16	word	You.	H5048	Psa119:168.13		
-Psa119:169	Psa119:169.t1	Heading	&#1514;<br				
+Psa119:169	Psa119:169.t1	Heading	ת TAW				
 Psa119:169	Psa119:169.t2	Paragraph Start					
 Psa119:169	Psa119:169.t3	word	May	H7440	Psa119:169.1		
 Psa119:169	Psa119:169.t4	word	my	H7440	Psa119:169.3		

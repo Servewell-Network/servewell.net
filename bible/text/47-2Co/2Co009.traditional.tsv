@@ -43,8 +43,8 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co9:2	2Co9:2.t22	word	Achaia	G882	2Co9:2.12		
 2Co9:2	2Co9:2.t23	word	were	G3903	2Co9:2.13		
 2Co9:2	2Co9:2.t24	word	prepared	G3903	2Co9:2.13		
-2Co9:2	2Co9:2.t25	word	to	G3903	2Co9:2.13		
-2Co9:2	2Co9:2.t26	word	give.	G3903	2Co9:2.13		
+2Co9:2	2Co9:2.t25	word	[to	G3903	2Co9:2.13		
+2Co9:2	2Co9:2.t26	word	give].	G3903	2Co9:2.13		
 2Co9:2	2Co9:2.t27	word	And	G2532	2Co9:2.16		
 2Co9:2	2Co9:2.t28	word	your	G4771	2Co9:2.19		
 2Co9:2	2Co9:2.t29	word	zeal	G2205	2Co9:2.20		
@@ -53,9 +53,9 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co9:2	2Co9:2.t32	word	most	G4119	2Co9:2.23		
 2Co9:2	2Co9:2.t33	word	of	G4119	2Co9:2.23		
 2Co9:2	2Co9:2.t34	word	them	G4119	2Co9:2.23		
-2Co9:2	2Co9:2.t35	word	to	G4119	2Co9:2.23		
+2Co9:2	2Co9:2.t35	word	[to	G4119	2Co9:2.23		
 2Co9:2	2Co9:2.t36	word	do	G4119	2Co9:2.23		
-2Co9:2	2Co9:2.t37	word	likewise.	G4119	2Co9:2.23		
+2Co9:2	2Co9:2.t37	word	likewise].	G4119	2Co9:2.23		
 2Co9:3	2Co9:3.t1	Paragraph Start					
 2Co9:3	2Co9:3.t2	word	But	G1161	2Co9:3.02		
 2Co9:3	2Co9:3.t3	word	I	G3992	2Co9:3.01		
@@ -166,8 +166,8 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co9:6	2Co9:6.t18	word	generously.	G2129	2Co9:6.15		
 2Co9:7	2Co9:7.t1	word	Each	G1538	2Co9:7.01		
 2Co9:7	2Co9:7.t2	word	one	G1538	2Co9:7.01		
-2Co9:7	2Co9:7.t3	word	should	G2531	2Co9:7.02		
-2Co9:7	2Co9:7.t4	word	give	G2531	2Co9:7.02		
+2Co9:7	2Co9:7.t3	word	[should	G2531	2Co9:7.02		
+2Co9:7	2Co9:7.t4	word	give]	G2531	2Co9:7.02		
 2Co9:7	2Co9:7.t5	word	what	G2531	2Co9:7.02		
 2Co9:7	2Co9:7.t6	word	he	G4255	2Co9:7.03		
 2Co9:7	2Co9:7.t7	word	has	G4255	2Co9:7.03		
@@ -176,7 +176,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co9:7	2Co9:7.t10	word	[his]	G3588	None		
 2Co9:7	2Co9:7.t11	word	heart	G2588	2Co9:7.05		
 2Co9:7	2Co9:7.t12	word	[to	G2588	None		
-2Co9:7	2Co9:7.t13	word	give	G2588	2Co9:7.05		
+2Co9:7	2Co9:7.t13	word	give],	G2588	2Co9:7.05		
 2Co9:7	2Co9:7.t14	word	not	G3361	2Co9:7.06		
 2Co9:7	2Co9:7.t15	word	out	G1537	2Co9:7.07		
 2Co9:7	2Co9:7.t16	word	of	G1537	2Co9:7.07		
@@ -239,7 +239,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co9:9	2Co9:9.t16	word	His	G846	2Co9:9.09		
 2Co9:9	2Co9:9.t17	word	righteousness	G1343	2Co9:9.08		
 2Co9:9	2Co9:9.t18	word	endures	G3306	2Co9:9.10		
-2Co9:9	2Co9:9.t19	word	forever	G1519	2Co9:9.11		
+2Co9:9	2Co9:9.t19	word	forever.”	G1519	2Co9:9.11		
 2Co9:9	2Co9:9.t20	Footnotes	Psalm 112:9				
 2Co9:10	2Co9:10.t1	Paragraph Start					
 2Co9:10	2Co9:10.t2	word	Now	G1161	2Co9:10.02		

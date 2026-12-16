@@ -37,7 +37,7 @@ Ezk48:1	Ezk48:1.t35	word	border	H1366	Ezk48:1.22
 Ezk48:1	Ezk48:1.t36	word	of	H1834	Ezk48:1.23		
 Ezk48:1	Ezk48:1.t37	word	Damascus	H1834	Ezk48:1.23		
 Ezk48:1	Ezk48:1.t38	word	with	H2574	Ezk48:1.29		
-Ezk48:1	Ezk48:1.t39	word	Hamath.	H2574	Ezk48:1.29		
+Ezk48:1	Ezk48:1.t39	word	Hamath	H2574	Ezk48:1.29		
 Ezk48:1	Ezk48:1.t40	word	to	H6828	Ezk48:1.24		
 Ezk48:1	Ezk48:1.t41	word	the	H6828			Ezk48:1.4+Ezk48:1.38
 Ezk48:1	Ezk48:1.t42	word	north,	H6828	Ezk48:1.24		
@@ -597,7 +597,7 @@ Ezk48:21	Ezk48:21.t44	word	district	H8641	Ezk48:21.31
 Ezk48:21	Ezk48:21.t45	word	toward	H5704	Ezk48:21.32		
 Ezk48:21	Ezk48:21.t46	word	the	H6921			Ezk48:21.2+Ezk48:21.16+Ezk48:21.21+Ezk48:21.60+Ezk48:21.64
 Ezk48:21	Ezk48:21.t47	word	eastern	H6921	Ezk48:21.35		
-Ezk48:21	Ezk48:21.t48	word	border	H1366	Ezk48:21.34		
+Ezk48:21	Ezk48:21.t48	word	border,	H1366	Ezk48:21.34		
 Ezk48:21	Ezk48:21.t49	word	[and]	H3220	None		
 Ezk48:21	Ezk48:21.t50	word	westward	H3220	Ezk48:21.38		
 Ezk48:21	Ezk48:21.t51	word	from	H2568	Ezk48:21.43		
@@ -851,7 +851,7 @@ Ezk48:31	Ezk48:31.t31	word	and	H8179	Ezk48:31.20
 Ezk48:31	Ezk48:31.t32	word	the	H8179			Ezk48:31.3
 Ezk48:31	Ezk48:31.t33	word	gate	H8179	Ezk48:31.20		
 Ezk48:31	Ezk48:31.t34	word	of	H3881	Ezk48:31.21		
-Ezk48:31	Ezk48:31.t35	word	Levi	H3881	Ezk48:31.21		
+Ezk48:31	Ezk48:31.t35	word	Levi.	H3881	Ezk48:31.21		
 Ezk48:32	Ezk48:32.t1	Paragraph Start					
 Ezk48:32	Ezk48:32.t2	word	On	H413	Ezk48:32.2		
 Ezk48:32	Ezk48:32.t3	word	the	H6921	None		
@@ -862,7 +862,7 @@ Ezk48:32	Ezk48:32.t7	word	will	H2568	Ezk48:32.7
 Ezk48:32	Ezk48:32.t8	word	be	H2568	Ezk48:32.7		
 Ezk48:32	Ezk48:32.t9	word	4,500	H2568	Ezk48:32.7		
 Ezk48:32	Ezk48:32.t10	word	[cubits	H2568	None		
-Ezk48:32	Ezk48:32.t11	word	long]	H2568	None		
+Ezk48:32	Ezk48:32.t11	word	long],	H2568	None		
 Ezk48:32	Ezk48:32.t12	word	there	H7969	Ezk48:32.14		
 Ezk48:32	Ezk48:32.t13	word	will	H7969	Ezk48:32.14		
 Ezk48:32	Ezk48:32.t14	word	be	H7969	Ezk48:32.14		
@@ -871,16 +871,16 @@ Ezk48:32	Ezk48:32.t16	word	gates:	H8179	Ezk48:32.13
 Ezk48:32	Ezk48:32.t17	word	the	H8179	None		
 Ezk48:32	Ezk48:32.t18	word	gate	H8179	Ezk48:32.16		
 Ezk48:32	Ezk48:32.t19	word	of	H3130	Ezk48:32.17		
-Ezk48:32	Ezk48:32.t20	word	Joseph	H3130	Ezk48:32.17		
+Ezk48:32	Ezk48:32.t20	word	Joseph,	H3130	Ezk48:32.17		
 Ezk48:32	Ezk48:32.t21	word	the	H8179	None		
 Ezk48:32	Ezk48:32.t22	word	gate	H8179	Ezk48:32.19		
 Ezk48:32	Ezk48:32.t23	word	of	H1144	Ezk48:32.20		
-Ezk48:32	Ezk48:32.t24	word	Benjamin	H1144	Ezk48:32.20		
+Ezk48:32	Ezk48:32.t24	word	Benjamin,	H1144	Ezk48:32.20		
 Ezk48:32	Ezk48:32.t25	word	and	H8179	Ezk48:32.22		
 Ezk48:32	Ezk48:32.t26	word	the	H8179	None		
 Ezk48:32	Ezk48:32.t27	word	gate	H8179	Ezk48:32.22		
 Ezk48:32	Ezk48:32.t28	word	of	H1835	Ezk48:32.23		
-Ezk48:32	Ezk48:32.t29	word	Dan	H1835	Ezk48:32.23		
+Ezk48:32	Ezk48:32.t29	word	Dan.	H1835	Ezk48:32.23		
 Ezk48:33	Ezk48:33.t1	Paragraph Start					
 Ezk48:33	Ezk48:33.t2	word	On	H5045	Ezk48:33.4		
 Ezk48:33	Ezk48:33.t3	word	the	H5045	None		
@@ -900,16 +900,16 @@ Ezk48:33	Ezk48:33.t16	word	gates:	H8179	Ezk48:33.13
 Ezk48:33	Ezk48:33.t17	word	the	H8179	None		
 Ezk48:33	Ezk48:33.t18	word	gate	H8179	Ezk48:33.13		
 Ezk48:33	Ezk48:33.t19	word	of	H8095	Ezk48:33.15		
-Ezk48:33	Ezk48:33.t20	word	Simeon	H8095	Ezk48:33.16		
+Ezk48:33	Ezk48:33.t20	word	Simeon,	H8095	Ezk48:33.16		
 Ezk48:33	Ezk48:33.t21	word	the	H8179	None		
 Ezk48:33	Ezk48:33.t22	word	gate	H8179	Ezk48:33.15		
 Ezk48:33	Ezk48:33.t23	word	of	H3485	Ezk48:33.18		
-Ezk48:33	Ezk48:33.t24	word	Issachar	H3485	Ezk48:33.19		
+Ezk48:33	Ezk48:33.t24	word	Issachar,	H3485	Ezk48:33.19		
 Ezk48:33	Ezk48:33.t25	word	and	H8179	Ezk48:33.12		
 Ezk48:33	Ezk48:33.t26	word	the	H8179	None		
 Ezk48:33	Ezk48:33.t27	word	gate	H8179	Ezk48:33.13		
 Ezk48:33	Ezk48:33.t28	word	of	H2074	Ezk48:33.21		
-Ezk48:33	Ezk48:33.t29	word	Zebulun	H2074	Ezk48:33.22		
+Ezk48:33	Ezk48:33.t29	word	Zebulun.	H2074	Ezk48:33.22		
 Ezk48:34	Ezk48:34.t1	Paragraph Start					
 Ezk48:34	Ezk48:34.t2	word	And	H3220	Ezk48:34.7		
 Ezk48:34	Ezk48:34.t3	word	on	H3220	Ezk48:34.3		
@@ -930,16 +930,16 @@ Ezk48:34	Ezk48:34.t17	word	gates:	H8179	Ezk48:34.10
 Ezk48:34	Ezk48:34.t18	word	the	H8179	None		
 Ezk48:34	Ezk48:34.t19	word	gate	H8179	Ezk48:34.10		
 Ezk48:34	Ezk48:34.t20	word	of	H1410	Ezk48:34.13		
-Ezk48:34	Ezk48:34.t21	word	Gad	H1410	Ezk48:34.14		
+Ezk48:34	Ezk48:34.t21	word	Gad,	H1410	Ezk48:34.14		
 Ezk48:34	Ezk48:34.t22	word	the	H8179	None		
 Ezk48:34	Ezk48:34.t23	word	gate	H8179	Ezk48:34.13		
 Ezk48:34	Ezk48:34.t24	word	of	H836	Ezk48:34.16		
-Ezk48:34	Ezk48:34.t25	word	Asher	H836	Ezk48:34.17		
+Ezk48:34	Ezk48:34.t25	word	Asher,	H836	Ezk48:34.17		
 Ezk48:34	Ezk48:34.t26	word	and	H8179	Ezk48:34.7		
 Ezk48:34	Ezk48:34.t27	word	the	H8179	None		
 Ezk48:34	Ezk48:34.t28	word	gate	H8179	Ezk48:34.10		
 Ezk48:34	Ezk48:34.t29	word	of	H5321	Ezk48:34.19		
-Ezk48:34	Ezk48:34.t30	word	Naphtali	H5321	Ezk48:34.20		
+Ezk48:34	Ezk48:34.t30	word	Naphtali.	H5321	Ezk48:34.20		
 Ezk48:35	Ezk48:35.t1	Paragraph Start					
 Ezk48:35	Ezk48:35.t2	word	The	H5439			Ezk48:35.8
 Ezk48:35	Ezk48:35.t3	word	perimeter	H5439	Ezk48:35.1		

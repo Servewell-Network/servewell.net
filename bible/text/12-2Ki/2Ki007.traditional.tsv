@@ -89,7 +89,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki7:2	2Ki7:2.t39	word	eyes,”	H5869	2Ki7:2.39		
 2Ki7:2	2Ki7:2.t40	word	replied	H559	2Ki7:2.20		
 2Ki7:2	2Ki7:2.t41	word	[Elisha],	H559	None		
-2Ki7:2	2Ki7:2.t42	word	but	H398	2Ki7:2.45		
+2Ki7:2	2Ki7:2.t42	word	“but	H398	2Ki7:2.45		
 2Ki7:2	2Ki7:2.t43	word	you	H398	2Ki7:2.45		
 2Ki7:2	2Ki7:2.t44	word	will	H398	2Ki7:2.45		
 2Ki7:2	2Ki7:2.t45	word	not	H398	2Ki7:2.44		
@@ -278,7 +278,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki7:7	2Ki7:7.t18	word	The	H4264	2Ki7:7.23		
 2Ki7:7	2Ki7:7.t19	word	camp	H4264	2Ki7:7.24		
 2Ki7:7	2Ki7:7.t20	word	was	H4264	2Ki7:7.24		
-2Ki7:7	2Ki7:7.t21	word	intact	H4264	2Ki7:7.24		
+2Ki7:7	2Ki7:7.t21	word	intact,	H4264	2Ki7:7.24		
 2Ki7:7	2Ki7:7.t22	word	and	H5127	2Ki7:7.29		
 2Ki7:7	2Ki7:7.t23	word	they	H5127	2Ki7:7.30		
 2Ki7:7	2Ki7:7.t24	word	had	H5127	2Ki7:7.30		
@@ -406,7 +406,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki7:10	2Ki7:10.t25	word	there—	H8033	2Ki7:10.25		
 2Ki7:10	2Ki7:10.t26	word	not	H6963	2Ki7:10.28		
 2Ki7:10	2Ki7:10.t27	word	a	H6963			2Ki7:10.8+2Ki7:10.33+2Ki7:10.37
-2Ki7:10	2Ki7:10.t28	word	trace	H6963	2Ki7:10.28		
+2Ki7:10	2Ki7:10.t28	word	trace—	H6963	2Ki7:10.28		
 2Ki7:10	2Ki7:10.t29	word	only	H518	2Ki7:10.31		
 2Ki7:10	2Ki7:10.t30	word	tethered	H631	2Ki7:10.35		
 2Ki7:10	2Ki7:10.t31	word	horses	H5483	2Ki7:10.34		
@@ -753,13 +753,13 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki7:19	2Ki7:19.t22	word	could	H2088	2Ki7:19.24		
 2Ki7:19	2Ki7:19.t23	word	this	H2088	2Ki7:19.24		
 2Ki7:19	2Ki7:19.t24	word	really	H1961	2Ki7:19.20		
-2Ki7:19	2Ki7:19.t25	word	happen	H1961	2Ki7:19.20		
+2Ki7:19	2Ki7:19.t25	word	happen?”	H1961	2Ki7:19.20		
 2Ki7:19	2Ki7:19.t26	Paragraph Start					
 2Ki7:19	2Ki7:19.t27	word	So	H559	2Ki7:19.11		
 2Ki7:19	2Ki7:19.t28	word	Elisha	H559	2Ki7:19.11		
 2Ki7:19	2Ki7:19.t29	word	had	H559	2Ki7:19.11		
 2Ki7:19	2Ki7:19.t30	word	replied,	H559	2Ki7:19.11		
-2Ki7:19	2Ki7:19.t31	word	You	H7200	2Ki7:19.28		
+2Ki7:19	2Ki7:19.t31	word	“You	H7200	2Ki7:19.28		
 2Ki7:19	2Ki7:19.t32	word	will	H7200	2Ki7:19.37		
 2Ki7:19	2Ki7:19.t33	word	see	H7200	2Ki7:19.29		
 2Ki7:19	2Ki7:19.t34	word	[it]	H7200	None		

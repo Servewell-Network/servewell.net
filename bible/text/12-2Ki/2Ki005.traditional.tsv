@@ -122,7 +122,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki5:4	2Ki5:4.t18	word	said.	H1696	2Ki5:4.15		
 2Ki5:5	2Ki5:5.t1	Paragraph Start					
 2Ki5:5	2Ki5:5.t2	word	“Go	H1980	2Ki5:5.8		
-2Ki5:5	2Ki5:5.t3	word	now	H1980	2Ki5:5.1		
+2Ki5:5	2Ki5:5.t3	word	now,”	H1980	2Ki5:5.1		
 2Ki5:5	2Ki5:5.t4	word	said	H559	2Ki5:5.2		
 2Ki5:5	2Ki5:5.t5	word	the	H4428	None		
 2Ki5:5	2Ki5:5.t6	word	king	H4428	2Ki5:5.3		
@@ -413,7 +413,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki5:13	2Ki5:13.t5	word	approached	H5066	2Ki5:13.2		
 2Ki5:13	2Ki5:13.t6	word	him	H5066	2Ki5:13.2		
 2Ki5:13	2Ki5:13.t7	word	and	H1696	2Ki5:13.1		
-2Ki5:13	2Ki5:13.t8	word	said	H1696	2Ki5:13.10		
+2Ki5:13	2Ki5:13.t8	word	said,	H1696	2Ki5:13.10		
 2Ki5:13	2Ki5:13.t9	word	“My	H1	2Ki5:13.11		
 2Ki5:13	2Ki5:13.t10	word	father,	H1	2Ki5:13.11		
 2Ki5:13	2Ki5:13.t11	word	if	H5030	2Ki5:13.24		
@@ -638,7 +638,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki5:18	2Ki5:18.t34	word	the	H1004			2Ki5:18.3+2Ki5:18.46
 2Ki5:18	2Ki5:18.t35	word	temple	H1004	2Ki5:18.31		
 2Ki5:18	2Ki5:18.t36	word	of	H7417	2Ki5:18.36		
-2Ki5:18	2Ki5:18.t37	word	Rimmon	H7417	2Ki5:18.16		
+2Ki5:18	2Ki5:18.t37	word	Rimmon,	H7417	2Ki5:18.16		
 2Ki5:18	2Ki5:18.t38	word	may	H4494	2Ki5:18.38		
 2Ki5:18	2Ki5:18.t39	word	the	H3068			2Ki5:18.3+2Ki5:18.46
 2Ki5:18	2Ki5:18.t40	word	LORD	H3068	2Ki5:18.40		
@@ -653,7 +653,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki5:19	2Ki5:19.t3	word	in	H7965	2Ki5:19.3		
 2Ki5:19	2Ki5:19.t4	word	peace,”	H7965	2Ki5:19.7		
 2Ki5:19	2Ki5:19.t5	word	said	H559	2Ki5:19.2		
-2Ki5:19	2Ki5:19.t6	word	[Elisha]	H559	None		
+2Ki5:19	2Ki5:19.t6	word	[Elisha].	H559	None		
 2Ki5:19	2Ki5:19.t7	Paragraph Start					
 2Ki5:19	2Ki5:19.t8	word	But	H1980	2Ki5:19.5		
 2Ki5:19	2Ki5:19.t9	word	after	H1980	2Ki5:19.5		
@@ -662,7 +662,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki5:19	2Ki5:19.t12	word	traveled	H1980	2Ki5:19.5		
 2Ki5:19	2Ki5:19.t13	word	a	H3530	None		
 2Ki5:19	2Ki5:19.t14	word	short	H3530	2Ki5:19.13		
-2Ki5:19	2Ki5:19.t15	word	distance	H3530	2Ki5:19.13		
+2Ki5:19	2Ki5:19.t15	word	distance,	H3530	2Ki5:19.13		
 2Ki5:20	2Ki5:20.t1	word	Gehazi,	H1522	2Ki5:20.3		
 2Ki5:20	2Ki5:20.t2	word	the	H5288			2Ki5:20.8+2Ki5:20.18+2Ki5:20.20
 2Ki5:20	2Ki5:20.t3	word	servant	H5288	2Ki5:20.4		

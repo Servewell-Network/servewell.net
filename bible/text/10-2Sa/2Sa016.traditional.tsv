@@ -59,7 +59,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa16:2	2Sa16:2.t9	word	king.	H4428	2Sa16:2.4		
 2Sa16:2	2Sa16:2.t10	Paragraph Start					
 2Sa16:2	2Sa16:2.t11	word	Ziba	H6717	2Sa16:2.7		
-2Sa16:2	2Sa16:2.t12	word	replied	H559	2Sa16:2.14		
+2Sa16:2	2Sa16:2.t12	word	replied,	H559	2Sa16:2.14		
 2Sa16:2	2Sa16:2.t13	word	“The	H2543	2Sa16:2.16		
 2Sa16:2	2Sa16:2.t14	word	donkeys	H2543	2Sa16:2.17		
 2Sa16:2	2Sa16:2.t15	word	are	H4428	2Sa16:2.18		
@@ -106,7 +106,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa16:3	2Sa16:3.t10	Paragraph Start					
 2Sa16:3	2Sa16:3.t11	word	And	H6717	2Sa16:3.5		
 2Sa16:3	2Sa16:3.t12	word	Ziba	H6717	2Sa16:3.13		
-2Sa16:3	2Sa16:3.t13	word	answered	H559	2Sa16:3.12		
+2Sa16:3	2Sa16:3.t13	word	answered,	H559	2Sa16:3.12		
 2Sa16:3	2Sa16:3.t14	word	“Indeed,	H2009	2Sa16:3.18		
 2Sa16:3	2Sa16:3.t15	word	he	H3427	2Sa16:3.19		
 2Sa16:3	2Sa16:3.t16	word	is	H3427	2Sa16:3.19		
@@ -145,7 +145,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa16:4	2Sa16:4.t12	word	Mephibosheth	H4648	2Sa16:4.13		
 2Sa16:4	2Sa16:4.t13	word	is	H2009	2Sa16:4.7		
 2Sa16:4	2Sa16:4.t14	word	now	H2009	2Sa16:4.7		
-2Sa16:4	2Sa16:4.t15	word	yours	H2009	2Sa16:4.7		
+2Sa16:4	2Sa16:4.t15	word	yours!”	H2009	2Sa16:4.7		
 2Sa16:4	2Sa16:4.t16	Paragraph Start					
 2Sa16:4	2Sa16:4.t17	word	“I	H7812	2Sa16:4.19		
 2Sa16:4	2Sa16:4.t18	word	humbly	H7812	2Sa16:4.19		
@@ -322,7 +322,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa16:9	2Sa16:9.t26	word	cut	H7218	2Sa16:9.33		
 2Sa16:9	2Sa16:9.t27	word	off	H7218	2Sa16:9.33		
 2Sa16:9	2Sa16:9.t28	word	his	H7218	2Sa16:9.33		
-2Sa16:9	2Sa16:9.t29	word	head	H7218	2Sa16:9.33		
+2Sa16:9	2Sa16:9.t29	word	head!”	H7218	2Sa16:9.33		
 2Sa16:10	2Sa16:10.t1	Paragraph Start					
 2Sa16:10	2Sa16:10.t2	word	But	H4428	2Sa16:10.1		
 2Sa16:10	2Sa16:10.t3	word	the	H4428	2Sa16:10.3		
@@ -419,7 +419,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa16:12	2Sa16:12.t15	word	cursing	H7045	2Sa16:12.14		
 2Sa16:12	2Sa16:12.t16	word	[I	H7045	None		
 2Sa16:12	2Sa16:12.t17	word	receive]	H7045	None		
-2Sa16:12	2Sa16:12.t18	word	today	H3117	2Sa16:12.17		
+2Sa16:12	2Sa16:12.t18	word	today.”	H3117	2Sa16:12.17		
 2Sa16:13	2Sa16:13.t1	Paragraph Start					
 2Sa16:13	2Sa16:13.t2	word	So	H1732	2Sa16:13.1		
 2Sa16:13	2Sa16:13.t3	word	David	H1732	2Sa16:13.3		
@@ -600,7 +600,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa16:20	2Sa16:20.t13	word	do?”	H6213	2Sa16:20.13		
 2Sa16:21	2Sa16:21.t1	Paragraph Start					
 2Sa16:21	2Sa16:21.t2	word	Ahithophel	H302	2Sa16:21.3		
-2Sa16:21	2Sa16:21.t3	word	replied	H559	2Sa16:21.2		
+2Sa16:21	2Sa16:21.t3	word	replied,	H559	2Sa16:21.2		
 2Sa16:21	2Sa16:21.t4	word	“Sleep	H935	2Sa16:21.7		
 2Sa16:21	2Sa16:21.t5	word	with	H935	2Sa16:21.7		
 2Sa16:21	2Sa16:21.t6	word	your	H1	2Sa16:21.12		

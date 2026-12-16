@@ -333,7 +333,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co7:15	1Co7:15.t8	word	him	G5563	1Co7:15.05		
 1Co7:15	1Co7:15.t9	word	go.	G5563	1Co7:15.05		
 1Co7:15	1Co7:15.t10	word	The	G3588			1Co7:15.03+1Co7:15.09+1Co7:15.12+1Co7:15.15+1Co7:15.22
-1Co7:15	1Co7:15.t11	word	believing	G3588	1Co7:15.03		
+1Co7:15	1Co7:15.t11	word	[believing]	G3588	1Co7:15.03		
 1Co7:15	1Co7:15.t12	word	brother	G80	1Co7:15.10		
 1Co7:15	1Co7:15.t13	word	or	G2228	1Co7:15.11		
 1Co7:15	1Co7:15.t14	word	sister	G79	1Co7:15.13		
@@ -382,8 +382,8 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co7:17	1Co7:17.t5	word	one	G1538	1Co7:17.03		
 1Co7:17	1Co7:17.t6	word	should	G4043	1Co7:17.14		
 1Co7:17	1Co7:17.t7	word	lead	G4043	1Co7:17.14		
-1Co7:17	1Co7:17.t8	word	the	G3779			1Co7:17.06+1Co7:17.11+1Co7:17.18
-1Co7:17	1Co7:17.t9	word	life	G3779	1Co7:17.13		
+1Co7:17	1Co7:17.t8	word	[the	G3779			1Co7:17.06+1Co7:17.11+1Co7:17.18
+1Co7:17	1Co7:17.t9	word	life]	G3779	1Co7:17.13		
 1Co7:17	1Co7:17.t10	word	[that]	G5613	None		
 1Co7:17	1Co7:17.t11	word	the	G3588			1Co7:17.06+1Co7:17.11+1Co7:17.18
 1Co7:17	1Co7:17.t12	word	Lord	G2962	1Co7:17.07		

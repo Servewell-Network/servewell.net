@@ -73,7 +73,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Pe3:4	2Pe3:4.t8	word	they	G3004	2Pe3:4.02		
 2Pe3:4	2Pe3:4.t9	word	will	G3004	2Pe3:4.02		
 2Pe3:4	2Pe3:4.t10	word	ask.	G3004	2Pe3:4.02		
-2Pe3:4	2Pe3:4.t11	word	Ever	G575	2Pe3:4.10		
+2Pe3:4	2Pe3:4.t11	word	“Ever	G575	2Pe3:4.10		
 2Pe3:4	2Pe3:4.t12	word	since	G3739	2Pe3:4.11		
 2Pe3:4	2Pe3:4.t13	word	[our]	G3588	None		
 2Pe3:4	2Pe3:4.t14	word	fathers	G3962	2Pe3:4.14		
@@ -157,7 +157,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Pe3:8	2Pe3:8.t1	Heading	The Day of the Lord				
 2Pe3:8	2Pe3:8.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../zephaniah/1.htm#7|>Zephaniah 1:7–18</a>; <a href =|../malachi/4.htm|>Malachi 4:1–6</a>; <a href =|../1_thessalonians/5.htm|>1 Thessalonians 5:1–11</a>)</span>				
 2Pe3:8	2Pe3:8.t3	Paragraph Start					
-2Pe3:8	2Pe3:8.t4	word	Beloved	G27	2Pe3:8.07		
+2Pe3:8	2Pe3:8.t4	word	Beloved,	G27	2Pe3:8.07		
 2Pe3:8	2Pe3:8.t5	word	{do}	G3361	None		
 2Pe3:8	2Pe3:8.t6	word	not	G3361	2Pe3:8.04		
 2Pe3:8	2Pe3:8.t7	word	{let}	G3361	None		
@@ -376,8 +376,8 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Pe3:15	2Pe3:15.t22	word	[God]	G1325	None		
 2Pe3:15	2Pe3:15.t23	word	gave	G1325	2Pe3:15.18		
 2Pe3:15	2Pe3:15.t24	word	him.	G1325	2Pe3:15.18		
-2Pe3:16	2Pe3:16.t1	word	He	G5613	2Pe3:16.01		
-2Pe3:16	2Pe3:16.t2	word	writes	G5613	2Pe3:16.01		
+2Pe3:16	2Pe3:16.t1	word	[He	G5613	2Pe3:16.01		
+2Pe3:16	2Pe3:16.t2	word	writes]	G5613	2Pe3:16.01		
 2Pe3:16	2Pe3:16.t3	word	this	G5613	2Pe3:16.01		
 2Pe3:16	2Pe3:16.t4	word	way	G5613	2Pe3:16.01		
 2Pe3:16	2Pe3:16.t5	word	in	G1722	2Pe3:16.03		

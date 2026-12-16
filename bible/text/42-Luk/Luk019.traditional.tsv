@@ -73,7 +73,7 @@ Luk19:5	Luk19:5.t3	word	[Jesus]	G2064	None
 Luk19:5	Luk19:5.t4	word	came	G2064	Luk19:5.03		
 Luk19:5	Luk19:5.t5	word	to	G1909	Luk19:5.04		
 Luk19:5	Luk19:5.t6	word	that	G3588	Luk19:5.05		
-Luk19:5	Luk19:5.t7	word	place	G5117	Luk19:5.06		
+Luk19:5	Luk19:5.t7	word	place,	G5117	Luk19:5.06		
 Luk19:5	Luk19:5.t8	word	[He]	G2424	None		
 Luk19:5	Luk19:5.t9	word	looked	G308	Luk19:5.07		
 Luk19:5	Luk19:5.t10	word	up	G308	Luk19:5.07		
@@ -520,15 +520,15 @@ Luk19:24	Luk19:24.t22	word	minas.’	G3414	Luk19:24.15
 Luk19:25	Luk19:25.t1	Paragraph Start					
 Luk19:25	Luk19:25.t2	word	‘Master,’	G2962	Luk19:25.04		
 Luk19:25	Luk19:25.t3	word	they	G2036	Luk19:25.02		
-Luk19:25	Luk19:25.t4	word	said	G2036	Luk19:25.02		
+Luk19:25	Luk19:25.t4	word	said,	G2036	Luk19:25.02		
 Luk19:25	Luk19:25.t5	word	‘he	G2192	Luk19:25.05		
 Luk19:25	Luk19:25.t6	word	[already]	G2192	None		
 Luk19:25	Luk19:25.t7	word	has	G2192	Luk19:25.05		
-Luk19:25	Luk19:25.t8	word	ten	G1176	Luk19:25.06		
+Luk19:25	Luk19:25.t8	word	ten!’	G1176	Luk19:25.06		
 Luk19:26	Luk19:26.t1	Paragraph Start					
 Luk19:26	Luk19:26.t2	word	[He	G3004	None		
 Luk19:26	Luk19:26.t3	word	replied,]	G3004	None		
-Luk19:26	Luk19:26.t4	word	I	G3004	Luk19:26.01		
+Luk19:26	Luk19:26.t4	word	‘I	G3004	Luk19:26.01		
 Luk19:26	Luk19:26.t5	word	tell	G3004	Luk19:26.01		
 Luk19:26	Luk19:26.t6	word	you	G4771	Luk19:26.03		
 Luk19:26	Luk19:26.t7	word	that	G3754	Luk19:26.04		
@@ -651,7 +651,7 @@ Luk19:30	Luk19:30.t33	word	[it	G71	None
 Luk19:30	Luk19:30.t34	word	here].	G71	None		
 Luk19:31	Luk19:31.t1	word	If	G1437	Luk19:31.02		
 Luk19:31	Luk19:31.t2	word	anyone	G5100	Luk19:31.03		
-Luk19:31	Luk19:31.t3	word	asks	G2065	Luk19:31.05		
+Luk19:31	Luk19:31.t3	word	asks,	G2065	Luk19:31.05		
 Luk19:31	Luk19:31.t4	word	‘Why	G1223	Luk19:31.06		
 Luk19:31	Luk19:31.t5	word	are	G3089	Luk19:31.08		
 Luk19:31	Luk19:31.t6	word	you	G3089	Luk19:31.08		
@@ -689,7 +689,7 @@ Luk19:33	Luk19:33.t5	word	the	G3588			Luk19:33.04+Luk19:33.07+Luk19:33.14
 Luk19:33	Luk19:33.t6	word	colt,	G4454	Luk19:33.05		
 Luk19:33	Luk19:33.t7	word	its	G846	Luk19:33.09		
 Luk19:33	Luk19:33.t8	word	owners	G2962	Luk19:33.08		
-Luk19:33	Luk19:33.t9	word	asked	G2036	Luk19:33.06		
+Luk19:33	Luk19:33.t9	word	asked,	G2036	Luk19:33.06		
 Luk19:33	Luk19:33.t10	word	“Why	G5101	Luk19:33.12		
 Luk19:33	Luk19:33.t11	word	are	G3089	Luk19:33.01		
 Luk19:33	Luk19:33.t12	word	you	G3089	Luk19:33.01		
@@ -725,8 +725,8 @@ Luk19:36	Luk19:36.t2	word	As	G846	Luk19:36.03
 Luk19:36	Luk19:36.t3	word	He	G846	Luk19:36.03		
 Luk19:36	Luk19:36.t4	word	rode	G4198	Luk19:36.01		
 Luk19:36	Luk19:36.t5	word	along,	G4198	Luk19:36.01		
-Luk19:36	Luk19:36.t6	word	the	G5291			Luk19:36.05+Luk19:36.09
-Luk19:36	Luk19:36.t7	word	people	G5291	Luk19:36.04		
+Luk19:36	Luk19:36.t6	word	[the	G5291			Luk19:36.05+Luk19:36.09
+Luk19:36	Luk19:36.t7	word	people]	G5291	Luk19:36.04		
 Luk19:36	Luk19:36.t8	word	spread	G5291	Luk19:36.04		
 Luk19:36	Luk19:36.t9	word	their	G1438	Luk19:36.06		
 Luk19:36	Luk19:36.t10	word	cloaks	G2440	Luk19:36.06		
@@ -811,7 +811,7 @@ Luk19:40	Luk19:40.t3	word	tell	G3004	Luk19:40.05
 Luk19:40	Luk19:40.t4	word	you,”	G4771	Luk19:40.06		
 Luk19:40	Luk19:40.t5	End Text	</span>				
 Luk19:40	Luk19:40.t6	word	He	G611	Luk19:40.02		
-Luk19:40	Luk19:40.t7	word	answered	G611	Luk19:40.02		
+Luk19:40	Luk19:40.t7	word	answered,	G611	Luk19:40.02		
 Luk19:40	Luk19:40.t8	Paragraph Start					
 Luk19:40	Luk19:40.t9	word	“if	G1437	Luk19:40.08		
 Luk19:40	Luk19:40.t10	word	they	G3778	Luk19:40.09		
@@ -840,7 +840,7 @@ Luk19:41	Luk19:41.t13	word	wept	G2799	Luk19:41.07
 Luk19:41	Luk19:41.t14	word	over	G1909	Luk19:41.08		
 Luk19:41	Luk19:41.t15	word	it	G846	Luk19:41.09		
 Luk19:42	Luk19:42.t1	word	[and]	G3004	None		
-Luk19:42	Luk19:42.t2	word	said	G3004	Luk19:42.01		
+Luk19:42	Luk19:42.t2	word	said,	G3004	Luk19:42.01		
 Luk19:42	Luk19:42.t3	Paragraph Start					
 Luk19:42	Luk19:42.t4	word	“If	G1487	Luk19:42.03		
 Luk19:42	Luk19:42.t5	word	only	G1487	Luk19:42.03		
@@ -907,7 +907,7 @@ Luk19:44	Luk19:44.t18	word	leave	G863	Luk19:44.12
 Luk19:44	Luk19:44.t19	word	one	G3037	Luk19:44.13		
 Luk19:44	Luk19:44.t20	word	stone	G3037	Luk19:44.13		
 Luk19:44	Luk19:44.t21	word	on	G1909	Luk19:44.14		
-Luk19:44	Luk19:44.t22	word	[another]	G3037	None		
+Luk19:44	Luk19:44.t22	word	[another],	G3037	None		
 Luk19:44	Luk19:44.t23	word	because	G473	Luk19:44.18		
 Luk19:44	Luk19:44.t24	word	you	G1097	Luk19:44.21		
 Luk19:44	Luk19:44.t25	word	did	G1097	Luk19:44.21		

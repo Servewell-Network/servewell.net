@@ -143,7 +143,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki19:5	2Ki19:5.t9	word	to	H413	2Ki19:5.7		
 2Ki19:5	2Ki19:5.t10	word	Isaiah,	H3470	2Ki19:5.9		
 2Ki19:6	2Ki19:6.t1	word	who	H3470	2Ki19:6.5		
-2Ki19:6	2Ki19:6.t2	word	replied	H559	2Ki19:6.2		
+2Ki19:6	2Ki19:6.t2	word	replied,	H559	2Ki19:6.2		
 2Ki19:6	2Ki19:6.t3	word	“Tell	H559	2Ki19:6.2		
 2Ki19:6	2Ki19:6.t4	word	your	H113	2Ki19:6.12		
 2Ki19:6	2Ki19:6.t5	word	master	H113	2Ki19:6.11		
@@ -241,7 +241,8 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki19:9	2Ki19:9.t8	word	Tirhakah	H8640	2Ki19:9.5		
 2Ki19:9	2Ki19:9.t9	word	king	H4428	2Ki19:9.6		
 2Ki19:9	2Ki19:9.t10	word	of	H3568	2Ki19:9.8		
-2Ki19:9	2Ki19:9.t11	word	Cush	H3568	2Ki19:9.8		
+2Ki19:9	2Ki19:9.t11	word	Cush:	H3568	2Ki19:9.8		
+2Ki19:9	2Ki19:9.t31	Footnotes	That is, the upper Nile region				
 2Ki19:9	2Ki19:9.t12	word	“Look,	H2009	2Ki19:9.11		
 2Ki19:9	2Ki19:9.t13	word	he	H3318	2Ki19:9.12		
 2Ki19:9	2Ki19:9.t14	word	has	H3318	2Ki19:9.12		
@@ -267,7 +268,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki19:10	2Ki19:10.t5	word	Hezekiah	H2396	2Ki19:10.6		
 2Ki19:10	2Ki19:10.t6	word	king	H4428	2Ki19:10.7		
 2Ki19:10	2Ki19:10.t7	word	of	H3063	2Ki19:10.7		
-2Ki19:10	2Ki19:10.t8	word	Judah	H3063	2Ki19:10.9		
+2Ki19:10	2Ki19:10.t8	word	Judah:	H3063	2Ki19:10.9		
 2Ki19:10	2Ki19:10.t9	Paragraph Start					
 2Ki19:10	2Ki19:10.t10	word	‘Do	H408	2Ki19:10.12		
 2Ki19:10	2Ki19:10.t11	word	not	H408	2Ki19:10.12		
@@ -277,7 +278,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki19:10	2Ki19:10.t15	word	in	H834	2Ki19:10.21		
 2Ki19:10	2Ki19:10.t16	word	whom	H834	2Ki19:10.18		
 2Ki19:10	2Ki19:10.t17	word	you	H859	2Ki19:10.19		
-2Ki19:10	2Ki19:10.t18	word	trust	H982	2Ki19:10.20		
+2Ki19:10	2Ki19:10.t18	word	trust,	H982	2Ki19:10.20		
 2Ki19:10	2Ki19:10.t19	word	deceive	H5377	2Ki19:10.14		
 2Ki19:10	2Ki19:10.t20	word	you	H5377	2Ki19:10.14		
 2Ki19:10	2Ki19:10.t21	word	by	H559	2Ki19:10.21		
@@ -535,7 +536,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki19:20	2Ki19:20.t10	word	a	H413	None		
 2Ki19:20	2Ki19:20.t11	word	message	H413	2Ki19:20.7		
 2Ki19:20	2Ki19:20.t12	word	to	H413	2Ki19:20.7		
-2Ki19:20	2Ki19:20.t13	word	Hezekiah	H2396	2Ki19:20.9		
+2Ki19:20	2Ki19:20.t13	word	Hezekiah:	H2396	2Ki19:20.9		
 2Ki19:20	2Ki19:20.t14	word	“This	H3541	2Ki19:20.12		
 2Ki19:20	2Ki19:20.t15	word	is	H3541	2Ki19:20.12		
 2Ki19:20	2Ki19:20.t16	word	what	H3541	2Ki19:20.12		
@@ -844,7 +845,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki19:28	2Ki19:28.t37	word	the	H1870	None		
 2Ki19:28	2Ki19:28.t38	word	way	H1870	2Ki19:28.30		
 2Ki19:28	2Ki19:28.t39	word	you	H935	2Ki19:28.33		
-2Ki19:28	2Ki19:28.t40	word	came	H935	2Ki19:28.33		
+2Ki19:28	2Ki19:28.t40	word	came.’	H935	2Ki19:28.33		
 2Ki19:29	2Ki19:29.t1	Paragraph Start					
 2Ki19:29	2Ki19:29.t2	word	And	H2088	2Ki19:29.1		
 2Ki19:29	2Ki19:29.t3	word	this	H2088	2Ki19:29.2		
@@ -1003,7 +1004,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki19:33	2Ki19:33.t6	word	the	H1870			2Ki19:33.12+2Ki19:33.14
 2Ki19:33	2Ki19:33.t7	word	way	H1870	2Ki19:33.2		
 2Ki19:33	2Ki19:33.t8	word	he	H935	2Ki19:33.5		
-2Ki19:33	2Ki19:33.t9	word	came	H935	2Ki19:33.5		
+2Ki19:33	2Ki19:33.t9	word	came,	H935	2Ki19:33.5		
 2Ki19:33	2Ki19:33.t10	Paragraph Start					
 2Ki19:33	2Ki19:33.t11	word	and	H3808	2Ki19:33.9		
 2Ki19:33	2Ki19:33.t12	word	he	H3808	2Ki19:33.8		

@@ -27,7 +27,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki21:2	1Ki21:2.t2	word	Ahab	H256	1Ki21:2.3		
 1Ki21:2	1Ki21:2.t3	word	said	H1696	1Ki21:2.2		
 1Ki21:2	1Ki21:2.t4	word	to	H413	1Ki21:2.4		
-1Ki21:2	1Ki21:2.t5	word	Naboth	H5022	1Ki21:2.6		
+1Ki21:2	1Ki21:2.t5	word	Naboth,	H5022	1Ki21:2.6		
 1Ki21:2	1Ki21:2.t6	word	“Give	H5414	1Ki21:2.11		
 1Ki21:2	1Ki21:2.t7	word	me		1Ki21:2.15		
 1Ki21:2	1Ki21:2.t8	word	your	H3754	1Ki21:2.19		
@@ -70,7 +70,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki21:3	1Ki21:3.t1	Paragraph Start					
 1Ki21:3	1Ki21:3.t2	word	But	H5022	1Ki21:3.1		
 1Ki21:3	1Ki21:3.t3	word	Naboth	H5022	1Ki21:3.3		
-1Ki21:3	1Ki21:3.t4	word	replied	H559	1Ki21:3.2		
+1Ki21:3	1Ki21:3.t4	word	replied,	H559	1Ki21:3.2		
 1Ki21:3	1Ki21:3.t5	word	“The	H3068	None		
 1Ki21:3	1Ki21:3.t6	word	LORD	H3068	1Ki21:3.11		
 1Ki21:3	1Ki21:3.t7	word	forbid	H2486	1Ki21:3.7		
@@ -100,7 +100,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki21:4	1Ki21:4.t14	word	Jezreelite	H3158	1Ki21:4.22		
 1Ki21:4	1Ki21:4.t15	word	had	H1696	1Ki21:4.17		
 1Ki21:4	1Ki21:4.t16	word	told	H1696	1Ki21:4.17		
-1Ki21:4	1Ki21:4.t17	word	him	H1696	1Ki21:4.17		
+1Ki21:4	1Ki21:4.t17	word	him,	H1696	1Ki21:4.17		
 1Ki21:4	1Ki21:4.t18	word	“I	H3808	1Ki21:4.27		
 1Ki21:4	1Ki21:4.t19	word	will	H3808	1Ki21:4.27		
 1Ki21:4	1Ki21:4.t20	word	not	H3808	1Ki21:4.48		
@@ -133,7 +133,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki21:5	1Ki21:5.t6	word	came	H935	1Ki21:5.2		
 1Ki21:5	1Ki21:5.t7	word	in	H935	1Ki21:5.2		
 1Ki21:5	1Ki21:5.t8	word	and	H1696	1Ki21:5.1		
-1Ki21:5	1Ki21:5.t9	word	asked	H1696	1Ki21:5.9		
+1Ki21:5	1Ki21:5.t9	word	asked,	H1696	1Ki21:5.9		
 1Ki21:5	1Ki21:5.t10	word	“Why	H4100	1Ki21:5.12		
 1Ki21:5	1Ki21:5.t11	word	are	H7307	1Ki21:5.21		
 1Ki21:5	1Ki21:5.t12	word	you	H7307	1Ki21:5.20		
@@ -143,7 +143,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki21:5	1Ki21:5.t16	word	you	H369	1Ki21:5.19		
 1Ki21:5	1Ki21:5.t17	word	refuse	H369	1Ki21:5.19		
 1Ki21:5	1Ki21:5.t18	word	to	H398	1Ki21:5.3		
-1Ki21:5	1Ki21:5.t19	word	eat	H398	1Ki21:5.21		
+1Ki21:5	1Ki21:5.t19	word	eat?”	H398	1Ki21:5.21		
 1Ki21:6	1Ki21:6.t1	Paragraph Start					
 1Ki21:6	1Ki21:6.t2	word	Ahab	H1696	1Ki21:6.2		
 1Ki21:6	1Ki21:6.t3	word	answered,	H1696	1Ki21:6.2		
@@ -510,7 +510,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki21:19	1Ki21:19.t7	word	what	H3541	1Ki21:19.7		
 1Ki21:19	1Ki21:19.t8	word	the	H3068			1Ki21:19.29+1Ki21:19.36
 1Ki21:19	1Ki21:19.t9	word	LORD	H3068	1Ki21:19.9		
-1Ki21:19	1Ki21:19.t10	word	says	H559	1Ki21:19.6		
+1Ki21:19	1Ki21:19.t10	word	says:	H559	1Ki21:19.6		
 1Ki21:19	1Ki21:19.t11	word	‘Have	H7523	1Ki21:19.11		
 1Ki21:19	1Ki21:19.t12	word	you	H7523	1Ki21:19.11		
 1Ki21:19	1Ki21:19.t13	word	not	H7523	1Ki21:19.11		
@@ -664,7 +664,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki21:22	1Ki21:22.t32	word	caused	H3478	1Ki21:22.30		
 1Ki21:22	1Ki21:22.t33	word	Israel	H3478	1Ki21:22.30		
 1Ki21:22	1Ki21:22.t34	word	to	H2398	1Ki21:22.27		
-1Ki21:22	1Ki21:22.t35	word	sin.	H2398	1Ki21:22.27		
+1Ki21:22	1Ki21:22.t35	word	sin.’	H2398	1Ki21:22.27		
 1Ki21:23	1Ki21:23.t1	Paragraph Start					
 1Ki21:23	1Ki21:23.t2	word	And	H3068	1Ki21:23.1		
 1Ki21:23	1Ki21:23.t3	word	the	H3068			1Ki21:23.10
@@ -768,7 +768,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki21:26	1Ki21:26.t20	word	out	H3423	1Ki21:26.16		
 1Ki21:26	1Ki21:26.t21	word	before	H6440	1Ki21:26.19		
 1Ki21:26	1Ki21:26.t22	word	the	H1121			1Ki21:26.7+1Ki21:26.13
-1Ki21:26	1Ki21:26.t23	word	Israelites	H1121	1Ki21:26.21		
+1Ki21:26	1Ki21:26.t23	word	Israelites.)	H1121	1Ki21:26.21		
 1Ki21:27	1Ki21:27.t1	Paragraph Start					
 1Ki21:27	1Ki21:27.t2	word	When	H256	1Ki21:27.5		
 1Ki21:27	1Ki21:27.t3	word	Ahab	H256	1Ki21:27.5		
@@ -781,7 +781,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki21:27	1Ki21:27.t10	word	clothes,	H899	1Ki21:27.14		
 1Ki21:27	1Ki21:27.t11	word	put	H7760	1Ki21:27.17		
 1Ki21:27	1Ki21:27.t12	word	on	H8242	1Ki21:27.19		
-1Ki21:27	1Ki21:27.t13	word	sackcloth	H8242	1Ki21:27.19		
+1Ki21:27	1Ki21:27.t13	word	sackcloth,	H8242	1Ki21:27.19		
 1Ki21:27	1Ki21:27.t14	word	and	H6684	1Ki21:27.24		
 1Ki21:27	1Ki21:27.t15	word	fasted.	H6684	1Ki21:27.25		
 1Ki21:27	1Ki21:27.t16	word	He	H7901	1Ki21:27.27		

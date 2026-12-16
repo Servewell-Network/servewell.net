@@ -408,7 +408,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki10:14	1Ki10:14.t13	word	year	H8141	1Ki10:14.12		
 1Ki10:14	1Ki10:14.t14	word	was	H1961	1Ki10:14.2		
 1Ki10:14	1Ki10:14.t15	word	666	H8337	1Ki10:14.14		
-1Ki10:14	1Ki10:14.t16	word	talents	H3603	1Ki10:14.19		
+1Ki10:14	1Ki10:14.t16	word	talents,	H3603	1Ki10:14.19		
 1Ki10:14	1Ki10:14.t17	Footnotes	<i>666 talents</i> is approximately 25.1 tons or 22.8 metric tons of gold.				
 1Ki10:15	1Ki10:15.t1	word	not	H905	1Ki10:15.2		
 1Ki10:15	1Ki10:15.t2	word	including	H905	1Ki10:15.2		
@@ -676,7 +676,8 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki10:25	1Ki10:25.t20	word	mules.	H6505	1Ki10:25.20		
 1Ki10:26	1Ki10:26.t1	Paragraph Start					
 1Ki10:26	1Ki10:26.t2	word	Solomon	H8010	1Ki10:26.3		
-1Ki10:26	1Ki10:26.t3	word	accumulated.	H622	1Ki10:26.2		
+1Ki10:26	1Ki10:26.t3	word	accumulated	H622	1Ki10:26.2		
+1Ki10:26	1Ki10:26.t24	Footnotes	Literally <i>Solomon accumulated chariots and horses; he had</i>				
 1Ki10:26	1Ki10:26.t4	word	1,400	H505	1Ki10:26.12		
 1Ki10:26	1Ki10:26.t5	word	chariots	H7393	1Ki10:26.17		
 1Ki10:26	1Ki10:26.t6	word	and	H8147	1Ki10:26.18		

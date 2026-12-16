@@ -8,7 +8,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa2:1	2Sa2:1.t7	word	inquired	H7592	2Sa2:1.7		
 2Sa2:1	2Sa2:1.t8	word	of	H3068	2Sa2:1.9		
 2Sa2:1	2Sa2:1.t9	word	the	H3068	None		
-2Sa2:1	2Sa2:1.t10	word	LORD	H3068	2Sa2:1.10		
+2Sa2:1	2Sa2:1.t10	word	LORD,	H3068	2Sa2:1.10		
 2Sa2:1	2Sa2:1.t11	word	“Should	H5927	2Sa2:1.15		
 2Sa2:1	2Sa2:1.t12	word	I	H5927	2Sa2:1.15		
 2Sa2:1	2Sa2:1.t13	word	go	H5927	2Sa2:1.15		
@@ -191,7 +191,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa2:7	2Sa2:7.t20	word	me	H4886	2Sa2:7.24		
 2Sa2:7	2Sa2:7.t21	word	as	H4428	2Sa2:7.28		
 2Sa2:7	2Sa2:7.t22	word	their	H4428	2Sa2:7.29		
-2Sa2:7	2Sa2:7.t23	word	king	H4428	2Sa2:7.29		
+2Sa2:7	2Sa2:7.t23	word	king.”	H4428	2Sa2:7.29		
 2Sa2:8	2Sa2:8.t1	Heading	Ish-bosheth Made King of Israel				
 2Sa2:8	2Sa2:8.t2	Paragraph Start					
 2Sa2:8	2Sa2:8.t3	word	Meanwhile,	H74	2Sa2:8.2		
@@ -454,7 +454,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa2:18	2Sa2:18.t19	word	like	H259	2Sa2:18.19		
 2Sa2:18	2Sa2:18.t20	word	a	H259			2Sa2:18.21
 2Sa2:18	2Sa2:18.t21	word	wild	H7704	2Sa2:18.25		
-2Sa2:18	2Sa2:18.t22	word	gazelle	H6643	2Sa2:18.22		
+2Sa2:18	2Sa2:18.t22	word	gazelle,	H6643	2Sa2:18.22		
 2Sa2:19	2Sa2:19.t1	word	and	H6214	2Sa2:19.1		
 2Sa2:19	2Sa2:19.t2	word	he	H6214	2Sa2:19.2		
 2Sa2:19	2Sa2:19.t3	word	chased	H7291	2Sa2:19.2		
@@ -643,7 +643,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa2:26	2Sa2:26.t3	word	called	H7121	2Sa2:26.2		
 2Sa2:26	2Sa2:26.t4	word	out	H7121	2Sa2:26.2		
 2Sa2:26	2Sa2:26.t5	word	to	H413	2Sa2:26.4		
-2Sa2:26	2Sa2:26.t6	word	Joab	H3097	2Sa2:26.6		
+2Sa2:26	2Sa2:26.t6	word	Joab:	H3097	2Sa2:26.6		
 2Sa2:26	2Sa2:26.t7	word	“Must	H2719	2Sa2:26.13		
 2Sa2:26	2Sa2:26.t8	word	the	H2719	None		
 2Sa2:26	2Sa2:26.t9	word	sword	H2719	2Sa2:26.13		

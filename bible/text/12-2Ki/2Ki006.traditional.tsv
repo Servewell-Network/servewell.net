@@ -154,7 +154,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki6:7	2Ki6:7.t1	Paragraph Start					
 2Ki6:7	2Ki6:7.t2	word	“Lift	H7311	2Ki6:7.3		
 2Ki6:7	2Ki6:7.t3	word	[it]	H7311	None		
-2Ki6:7	2Ki6:7.t4	word	out	H7311	2Ki6:7.3		
+2Ki6:7	2Ki6:7.t4	word	out,”	H7311	2Ki6:7.3		
 2Ki6:7	2Ki6:7.t5	word	he	H559	2Ki6:7.2		
 2Ki6:7	2Ki6:7.t6	word	said,	H559	2Ki6:7.2		
 2Ki6:7	2Ki6:7.t7	word	and	H7971	2Ki6:7.6		
@@ -241,7 +241,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki6:10	2Ki6:10.t15	word	God	H430	2Ki6:10.17		
 2Ki6:10	2Ki6:10.t16	word	had	H559	2Ki6:10.10		
 2Ki6:10	2Ki6:10.t17	word	pointed	H559	2Ki6:10.10		
-2Ki6:10	2Ki6:10.t18	word	out	H559	2Ki6:10.10		
+2Ki6:10	2Ki6:10.t18	word	out.	H559	2Ki6:10.10		
 2Ki6:10	2Ki6:10.t19	word	Time	H259	2Ki6:10.28		
 2Ki6:10	2Ki6:10.t20	word	and	H259	2Ki6:10.26		
 2Ki6:10	2Ki6:10.t21	word	again	H259	2Ki6:10.25		
@@ -278,7 +278,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki6:11	2Ki6:11.t16	word	of	H413	2Ki6:11.7		
 2Ki6:11	2Ki6:11.t17	word	them,	H413	2Ki6:11.22		
 2Ki6:11	2Ki6:11.t18	word	“Tell	H5046	2Ki6:11.25		
-2Ki6:11	2Ki6:11.t19	word	me	H5046	2Ki6:11.25		
+2Ki6:11	2Ki6:11.t19	word	me,	H5046	2Ki6:11.25		
 2Ki6:11	2Ki6:11.t20	word	which	H4310	2Ki6:11.28		
 2Ki6:11	2Ki6:11.t21	word	one	H4310	2Ki6:11.28		
 2Ki6:11	2Ki6:11.t22	word	of		2Ki6:11.35		
@@ -323,7 +323,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki6:12	2Ki6:12.t29	word	speak	H1696	2Ki6:12.29		
 2Ki6:12	2Ki6:12.t30	word	in	H2315	2Ki6:12.30		
 2Ki6:12	2Ki6:12.t31	word	your	H2315	2Ki6:12.33		
-2Ki6:12	2Ki6:12.t32	word	bedroom	H2315	2Ki6:12.31		
+2Ki6:12	2Ki6:12.t32	word	bedroom.”	H2315	2Ki6:12.31		
 2Ki6:13	2Ki6:13.t1	Paragraph Start					
 2Ki6:13	2Ki6:13.t2	word	So	H559	2Ki6:13.1		
 2Ki6:13	2Ki6:13.t3	word	the	H559	None		
@@ -347,7 +347,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki6:13	2Ki6:13.t21	word	On	H5046	2Ki6:13.14		
 2Ki6:13	2Ki6:13.t22	word	receiving	H5046	2Ki6:13.14		
 2Ki6:13	2Ki6:13.t23	word	the	H5046	None		
-2Ki6:13	2Ki6:13.t24	word	report	H5046	2Ki6:13.14		
+2Ki6:13	2Ki6:13.t24	word	report,	H5046	2Ki6:13.14		
 2Ki6:13	2Ki6:13.t25	word	“Elisha	H1886	2Ki6:13.22		
 2Ki6:13	2Ki6:13.t26	word	is	H1886	2Ki6:13.22		
 2Ki6:13	2Ki6:13.t27	word	in	H1886	2Ki6:13.21		
@@ -685,7 +685,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki6:24	2Ki6:24.t2	Paragraph Start					
 2Ki6:24	2Ki6:24.t3	word	Some	H310	2Ki6:24.3		
 2Ki6:24	2Ki6:24.t4	word	time	H310	2Ki6:24.3		
-2Ki6:24	2Ki6:24.t5	word	later	H310	2Ki6:24.3		
+2Ki6:24	2Ki6:24.t5	word	later,	H310	2Ki6:24.3		
 2Ki6:24	2Ki6:24.t6	word	Ben-hadad	H1130	2Ki6:24.10		
 2Ki6:24	2Ki6:24.t7	word	king	H4428	2Ki6:24.11		
 2Ki6:24	2Ki6:24.t8	word	of	H758	2Ki6:24.13		

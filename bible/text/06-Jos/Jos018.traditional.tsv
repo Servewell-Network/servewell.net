@@ -88,7 +88,7 @@ Jos18:4	Jos18:4.t16	word	land	H776	Jos18:4.16
 Jos18:4	Jos18:4.t17	word	and	H3789	Jos18:4.18		
 Jos18:4	Jos18:4.t18	word	map	H3789	Jos18:4.18		
 Jos18:4	Jos18:4.t19	word	it	H3789	Jos18:4.18		
-Jos18:4	Jos18:4.t20	word	out	H3789	Jos18:4.18		
+Jos18:4	Jos18:4.t20	word	out,	H3789	Jos18:4.18		
 Jos18:4	Jos18:4.t21	word	according	H6310	Jos18:4.21		
 Jos18:4	Jos18:4.t22	word	to	H6310	Jos18:4.21		
 Jos18:4	Jos18:4.t23	word	the	H5159	None		
@@ -270,7 +270,7 @@ Jos18:9	Jos18:9.t14	word	by	H5892	Jos18:9.13
 Jos18:9	Jos18:9.t15	word	city	H5892	Jos18:9.13		
 Jos18:9	Jos18:9.t16	word	into	H7651	Jos18:9.12		
 Jos18:9	Jos18:9.t17	word	seven	H7651	Jos18:9.15		
-Jos18:9	Jos18:9.t18	word	portions	H2506	Jos18:9.16		
+Jos18:9	Jos18:9.t18	word	portions.	H2506	Jos18:9.16		
 Jos18:9	Jos18:9.t19	word	Then	H935	Jos18:9.21		
 Jos18:9	Jos18:9.t20	word	they	H935	Jos18:9.21		
 Jos18:9	Jos18:9.t21	word	returned	H935	Jos18:9.21		

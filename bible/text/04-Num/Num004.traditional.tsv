@@ -30,7 +30,7 @@ Num4:3	Num4:3.t3	word	thirty	H7970	Num4:3.3
 Num4:3	Num4:3.t4	word	to	H5704	Num4:3.9		
 Num4:3	Num4:3.t5	word	fifty	H2572	Num4:3.12		
 Num4:3	Num4:3.t6	word	years	H1121	Num4:3.13		
-Num4:3	Num4:3.t7	word	old	H1121	Num4:3.10		
+Num4:3	Num4:3.t7	word	old—	H1121	Num4:3.10		
 Num4:3	Num4:3.t8	word	everyone	H3605	Num4:3.14		
 Num4:3	Num4:3.t9	word	who	H935	Num4:3.16		
 Num4:3	Num4:3.t10	word	is	H935	Num4:3.16		
@@ -308,7 +308,7 @@ Num4:14	Num4:14.t7	word	vessels	H3627	Num4:14.9
 Num4:14	Num4:14.t8	word	used	H8334	Num4:14.12		
 Num4:14	Num4:14.t9	word	to	H8334	Num4:14.12		
 Num4:14	Num4:14.t10	word	serve	H8334	Num4:14.12		
-Num4:14	Num4:14.t11	word	there	H5921	Num4:14.13		
+Num4:14	Num4:14.t11	word	there:	H5921	Num4:14.13		
 Num4:14	Num4:14.t12	word	the	H4289	Num4:14.19		
 Num4:14	Num4:14.t13	word	firepans,	H4289	Num4:14.20		
 Num4:14	Num4:14.t14	word	meat	H4207	Num4:14.24		
@@ -353,7 +353,7 @@ Num4:15	Num4:15.t12	word	objects	H6944	Num4:15.13
 Num4:15	Num4:15.t13	word	and	H3605	Num4:15.14		
 Num4:15	Num4:15.t14	word	all	H3605	Num4:15.17		
 Num4:15	Num4:15.t15	word	their	H3627	Num4:15.19		
-Num4:15	Num4:15.t16	word	equipment	H3627	Num4:15.19		
+Num4:15	Num4:15.t16	word	equipment,	H3627	Num4:15.19		
 Num4:15	Num4:15.t17	word	as	H4264	Num4:15.22		
 Num4:15	Num4:15.t18	word	soon	H4264	Num4:15.25		
 Num4:15	Num4:15.t19	word	as	H4264	Num4:15.22		
@@ -665,7 +665,7 @@ Num4:27	Num4:27.t3	word	the	H5656			Num4:27.13
 Num4:27	Num4:27.t4	word	service	H5656	Num4:27.23		
 Num4:27	Num4:27.t5	word	of	H1121	Num4:27.6		
 Num4:27	Num4:27.t6	word	the	H1121			Num4:27.13
-Num4:27	Num4:27.t7	word	Gershonites	H1121	Num4:27.6		
+Num4:27	Num4:27.t7	word	Gershonites—	H1121	Num4:27.6		
 Num4:27	Num4:27.t8	word	all	H3605	Num4:27.9		
 Num4:27	Num4:27.t9	word	their	H4853	Num4:27.19		
 Num4:27	Num4:27.t10	word	transport	H4853	Num4:27.18		

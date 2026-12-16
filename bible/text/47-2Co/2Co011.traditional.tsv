@@ -47,7 +47,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co11:3	2Co11:3.t1	Paragraph Start					
 2Co11:3	2Co11:3.t2	word	I	G5399	2Co11:3.01		
 2Co11:3	2Co11:3.t3	word	am	G5399	2Co11:3.01		
-2Co11:3	2Co11:3.t4	word	afraid	G5399	2Co11:3.01		
+2Co11:3	2Co11:3.t4	word	afraid,	G5399	2Co11:3.01		
 2Co11:3	2Co11:3.t5	word	however,	G1161	2Co11:3.02		
 2Co11:3	2Co11:3.t6	word	that	G4459	2Co11:3.04		
 2Co11:3	2Co11:3.t7	word	just	G4459	2Co11:3.04		
@@ -125,7 +125,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co11:5	2Co11:5.t8	word	inferior	G5302	2Co11:5.04		
 2Co11:5	2Co11:5.t9	word	to	G3588	2Co11:5.04		
 2Co11:5	2Co11:5.t10	word	those	G3588	2Co11:5.05		
-2Co11:5	2Co11:5.t11	word	“super-apostles	G5228	2Co11:5.06		
+2Co11:5	2Co11:5.t11	word	“super-apostles.”	G5228	2Co11:5.06		
 2Co11:6	2Co11:6.t1	word	Although	G2532	2Co11:6.03		
 2Co11:6	2Co11:6.t2	word	[I	G2399	None		
 2Co11:6	2Co11:6.t3	word	am]	G2399	None		

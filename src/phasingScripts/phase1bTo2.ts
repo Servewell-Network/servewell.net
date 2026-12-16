@@ -237,6 +237,18 @@ let uniquelyAlignedWords = 0;
 let unresolvedWords = 0;
 let noneAssignedWords = 0;
 let bsbSupplementMap: BsbSupplementMap = {};
+const TEXT_COLUMNS_BESIDE_ENGLISH = [BsbWord.Hdg, BsbWord.Crossref, BsbWord.Par, BsbWord.Space, BsbWord.begQ, BsbWord.pnc, BsbWord.endQ, BsbWord.footnotes, BsbWord.EndText];
+
+interface Punctuation {
+    lead: string; // opening marks, for the next word
+    trail: string; // everything else, for the word before
+}
+
+// Punctuation carried by tokens that are not words. The BSB tables put ". . .", "-", or nothing in rows whose English
+// is given elsewhere, but the punctuation of those rows is still part of the text. The tokens themselves stay in the
+// verse until the chapter is done, because alignment looks at them.
+const placeholderPunctuation = new WeakMap<object, Punctuation>();
+
 const unusedBsbSupplementKeys = new Set<string>();
 const alignmentReasonCounts: Record<string, number> = {};
 const alignmentIssueSamples: AlignmentIssueSample[] = [];
@@ -259,10 +271,13 @@ async function processBSBFile(fileName: string) {
         if (fields[BsbWord.VerseId]) {
             currentVerseId = fields[BsbWord.VerseId];
         }
-        if (!fields[BsbWord.BsbVersion] || currentVerseId === 'VerseId') {
+        // A row without English can still carry punctuation, a footnote, or a heading.
+        const hasEnglish = Boolean(fields[BsbWord.BsbVersion]);
+        const hasOtherText = TEXT_COLUMNS_BESIDE_ENGLISH.some((column) => fields[column]?.trim());
+        if ((!hasEnglish && !hasOtherText) || currentVerseId === 'VerseId') {
             continue; // skip lines without a verse (blank lines or header)
         }
-        currentBsbRowSequence += 1;
+        if (hasEnglish) currentBsbRowSequence += 1;
         const idParts = currentVerseId.split(' ');
         const chapterVerse = idParts.pop();
         const ancientDoc = idParts.join(' ');
@@ -340,7 +355,7 @@ async function processBSBFile(fileName: string) {
         }
         const rowOutputTarget = resolveTraditionalRowTarget(fields);
         const targetSnippet = rowOutputTarget.targetSnippet;
-        const heading = fields[BsbWord.Hdg].split('>')[1];
+        const heading = headingText(fields[BsbWord.Hdg]);
         if (heading) {
             targetSnippet?.EnglishHeadingsAndWords.push({ InsertionType: 'Heading', Text: heading });
         }
@@ -371,7 +386,9 @@ async function processBSBFile(fileName: string) {
                 for (let k = items.length - 1; k >= 0; k--) {
                     const item = items[k];
                     if ('EnglishWord' in item) {
-                        item.EnglishWord += leadingCloseQuote;
+                        const placeholder = placeholderPunctuation.get(item);
+                        if (placeholder) placeholder.trail += leadingCloseQuote;
+                        else item.EnglishWord += leadingCloseQuote;
                         attached = true;
                         break;
                     }
@@ -401,6 +418,7 @@ async function processBSBFile(fileName: string) {
 }
 await processBSBFile(pathToPhase1b).catch(err => {
     console.error('Error processing BSB file:', err);
+    process.exitCode = 1;
 });
 
 async function writeChapter(currentChapterData: Chapter, currentChapterPath: string) {
@@ -656,6 +674,7 @@ function appendAlignedWords(
     const targetSnippet = rowOutputTarget.targetSnippet;
     const context = buildRowAlignmentContext(fields, rowLanguage, targetSnippet);
     const normalizedRowWords = words.map((rowWord) => normalizeTokenForAlignment(rowWord));
+    const punctuation = readPlaceholderPunctuation(fields, rowOutputTarget.cleanedBegQ, words);
 
     for (let wordIndex = 0; wordIndex < words.length; wordIndex += 1) {
         const word = words[wordIndex];
@@ -676,7 +695,9 @@ function appendAlignedWords(
 
         // Skip metrics counting for non-lexical tokens since they will be removed from final output
         const isNonLexical = isNonLexicalToken(word);
-        if (!isNonLexical) {
+        if (isNonLexical) {
+            placeholderPunctuation.set(entry, punctuation[wordIndex]);
+        } else {
             totalTraditionalWords += 1;
         }
 
@@ -2611,129 +2632,73 @@ function isNonLexicalToken(token: string): boolean {
     return normalized === '' || normalized === 'vvv';
 }
 
-function endsWithStandardPunctuation(token: string): boolean {
-    return /[.!?;:]$/.test(token);
-}
+/** The punctuation for each token of a row; empty for words, which already include theirs. */
+function readPlaceholderPunctuation(fields: string[], begQ: string, words: string[]): Punctuation[] {
+    const result = words.map(() => ({ lead: '', trail: '' }));
+    const version = fields[BsbWord.BsbVersion]
+        .replace(/<[^>]*>/g, ' ')
+        .replace(/\. \. \.|\bvvv\b|\{\}/g, ' ')
+        .replace(/(^|\s)-(?=\s|$)/g, ' ');
+    // "3,000 {}" with a comma: the comma is on the placeholder, not on the word.
+    const gap = isNonLexicalToken(fields[BsbWord.BsbVersion].trim().split(/\s+/).pop() ?? '') ? ' ' : '';
+    const visible = `${begQ}${version.trim()}${gap}${fields[BsbWord.pnc].trim()}${fields[BsbWord.endQ].trim()}`.replace(/<[^>]*>/g, ' ');
 
-function extractTrailingPunctuation(token: string): string {
-    // Extract trailing standard punctuation marks only
-    const match = token.match(/[.!?;:]+$/);
-    return match ? match[0] : '';
-}
-
-function isEllipsisMarkerGroup(nonLexicalGroup: string[]): boolean {
-    // Skip leading BSB composite continuation markers '{}' before checking
-    // for the ellipsis pattern. A '{}' token marks that the preceding lexical
-    // word's English spans multiple Hebrew morphemes; the subsequent '. . .'
-    // rows are continuation dots, not independent punctuation.
-    const firstNonContinuationIdx = nonLexicalGroup.findIndex(t => t !== '{}');
-    const group = firstNonContinuationIdx > 0
-        ? nonLexicalGroup.slice(firstNonContinuationIdx)
-        : nonLexicalGroup;
-
-    if (group.length < 3) {
-        return false;
-    }
-
-    if (group[0] !== '.' || group[1] !== '.') {
-        return false;
-    }
-
-    return /^\.[,.;:!?]*$/.test(group[group.length - 1]);
-}
-
-function extractEllipsisCarryPunctuation(lastToken: string): string {
-    const match = lastToken.match(/^\.([,.;:!?]+)$/);
-    return match ? match[1] : '';
-}
-
-function getCarryPunctuationFromNonLexicalGroup(nonLexicalGroup: string[]): string {
-    const lastToken = nonLexicalGroup[nonLexicalGroup.length - 1];
-
-    // BSB ellipsis marker rows use ". . ."; only carry punctuation explicitly
-    // attached to the marker (for example ". . .." => ".").
-    if (isEllipsisMarkerGroup(nonLexicalGroup)) {
-        return extractEllipsisCarryPunctuation(lastToken);
-    }
-
-    if (!endsWithStandardPunctuation(lastToken)) {
-        return '';
-    }
-
-    return extractTrailingPunctuation(lastToken);
-}
-
-/**
- * If a non-lexical group starts with one or more open-paren characters
- * (e.g. the BSB token "( -"), return those parens so they can be prepended
- * to the next lexical token rather than silently dropped.
- */
-function getLeadPunctuationFromNonLexicalGroup(nonLexicalGroup: string[]): string {
-    const firstToken = nonLexicalGroup[0];
-    const match = firstToken.match(/^\(+/);
-    return match ? match[0] : '';
-}
-
-function cleanNonLexicalTokensFromChapter(chapter: Chapter): void {
-    chapter.SnippetsAndExplanations.forEach(snippet => {
-        const cleaned: (EnglishWordInfo | EnglishInsertion)[] = [];
-        let i = 0;
-        let pendingLeadingPunctuation = '';
-
-        while (i < snippet.EnglishHeadingsAndWords.length) {
-            const entry = snippet.EnglishHeadingsAndWords[i];
-
-            if (!isEnglishWordInfo(entry)) {
-                // Keep insertions as-is
-                cleaned.push(entry);
-                i++;
-                continue;
-            }
-
-            if (!isNonLexicalToken(entry.EnglishWord)) {
-                // Attach any pending leading punctuation (e.g. open paren) as prefix.
-                if (pendingLeadingPunctuation) {
-                    cleaned.push({ ...entry, EnglishWord: pendingLeadingPunctuation + entry.EnglishWord });
-                    pendingLeadingPunctuation = '';
-                } else {
-                    cleaned.push(entry);
-                }
-                i++;
-                continue;
-            }
-
-            // Found a non-lexical token; group consecutive non-lexical tokens
-            const nonLexicalGroup: string[] = [entry.EnglishWord];
-            let j = i + 1;
-            while (j < snippet.EnglishHeadingsAndWords.length) {
-                const nextEntry = snippet.EnglishHeadingsAndWords[j];
-                if (isEnglishWordInfo(nextEntry) && isNonLexicalToken(nextEntry.EnglishWord)) {
-                    nonLexicalGroup.push(nextEntry.EnglishWord);
-                    j++;
-                } else {
-                    break;
-                }
-            }
-
-            // Process the non-lexical group.
-            const trailingPunctuation = getCarryPunctuationFromNonLexicalGroup(nonLexicalGroup);
-            if (trailingPunctuation && cleaned.length > 0) {
-                const lastEntry = cleaned[cleaned.length - 1];
-                if (isEnglishWordInfo(lastEntry)) {
-                    lastEntry.EnglishWord += trailingPunctuation;
-                }
-            }
-
-            // Carry any leading open-paren forward to the next lexical token.
-            const leadingPunctuation = getLeadPunctuationFromNonLexicalGroup(nonLexicalGroup);
-            if (leadingPunctuation) {
-                pendingLeadingPunctuation = leadingPunctuation + pendingLeadingPunctuation;
-            }
-            // All non-lexical tokens are discarded
-
-            i = j;
+    let wordsBefore = 0;
+    for (const token of visible.split(/\s+/).filter(Boolean)) {
+        if (!isNonLexicalToken(token)) {
+            wordsBefore += 1;
+            continue;
         }
+        // Keep it on the token at the same place between the row's words.
+        let seen = 0;
+        const index = words.findIndex((word) => {
+            if (isNonLexicalToken(word)) return seen === wordsBefore;
+            seen += 1;
+            return false;
+        });
+        if (index < 0) continue;
+        const lead = token.match(/^(?:\[\u201c\]|[\u201c\u2018(\[{])+/)?.[0] ?? '';
+        result[index].lead += lead;
+        result[index].trail += token.slice(lead.length);
+    }
+    return result;
+}
 
-        snippet.EnglishHeadingsAndWords = cleaned;
+/** Heading lines as plain text, one per line: "BOOK II", "Psalms 42\u201372", "As the Deer Pants for the Water". */
+function headingText(html: string): string {
+    return html
+        .split(/<p\b[^>]*>/)
+        .map((line) => line
+            .replace(/<[^>]*>/g, ' ')
+            .replace(/&#(\d+);/g, (_match, code: string) => String.fromCodePoint(Number(code)))
+            .replace(/\s+/g, ' ')
+            .trim())
+        .filter(Boolean)
+        .join('\n');
+}
+
+/** Drops tokens that are not words and moves their punctuation to the words around them. */
+function cleanNonLexicalTokensFromChapter(chapter: Chapter): void {
+    let pendingLead = '';
+
+    chapter.SnippetsAndExplanations.forEach(snippet => {
+        let previousWord: EnglishWordInfo | undefined;
+        snippet.EnglishHeadingsAndWords = snippet.EnglishHeadingsAndWords.filter((entry) => {
+            if (!isEnglishWordInfo(entry)) return true;
+
+            if (isNonLexicalToken(entry.EnglishWord)) {
+                const punctuation = placeholderPunctuation.get(entry);
+                // At the start of a verse there is only the next word: "...for this reason" (Eph 3:14).
+                if (previousWord) previousWord.EnglishWord += punctuation?.trail ?? '';
+                else pendingLead += punctuation?.trail ?? '';
+                pendingLead += punctuation?.lead ?? '';
+                return false;
+            }
+
+            entry.EnglishWord = pendingLead + entry.EnglishWord;
+            pendingLead = '';
+            previousWord = entry;
+            return true;
+        });
     });
 }

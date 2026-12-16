@@ -79,8 +79,8 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ch25:3	1Ch25:3.t6	word	Jeduthun:	H3038	1Ch25:3.4		
 1Ch25:3	1Ch25:3.t7	word	Gedaliah,	H1436	1Ch25:3.5		
 1Ch25:3	1Ch25:3.t8	word	Zeri,	H6874	1Ch25:3.7		
-1Ch25:3	1Ch25:3.t9	word	Jeshaiah	H3470	1Ch25:3.9		
-1Ch25:3	1Ch25:3.t10	word	Shimei],	H3470	None		
+1Ch25:3	1Ch25:3.t9	word	Jeshaiah,	H3470	1Ch25:3.9		
+1Ch25:3	1Ch25:3.t10	word	[Shimei],	H3470	None		
 1Ch25:3	1Ch25:3.t11	Footnotes	One Hebrew manuscript and some LXX manuscripts (see also verse 17); most Hebrew manuscripts do not include <i>Shimei</i>.				
 1Ch25:3	1Ch25:3.t12	word	Hashabiah,	H2811	1Ch25:3.10		
 1Ch25:3	1Ch25:3.t13	word	and	H4993	1Ch25:3.11		
@@ -260,7 +260,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ch25:9	1Ch25:9.t21	word	the	H8145	1Ch25:9.21		
 1Ch25:9	1Ch25:9.t22	word	second	H8145	1Ch25:9.22		
 1Ch25:9	1Ch25:9.t23	word	to	H1436	1Ch25:9.7		
-1Ch25:9	1Ch25:9.t24	word	Gedaliah	H1436	1Ch25:9.20		
+1Ch25:9	1Ch25:9.t24	word	Gedaliah,	H1436	1Ch25:9.20		
 1Ch25:9	1Ch25:9.t25	word	his	H1121	1Ch25:9.16		
 1Ch25:9	1Ch25:9.t26	word	sons,	H1121	1Ch25:9.15		
 1Ch25:9	1Ch25:9.t27	word	and	H251	1Ch25:9.11		

@@ -125,7 +125,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki12:5	2Ki12:5.t18	word	found	H4672	2Ki12:5.23		
 2Ki12:5	2Ki12:5.t19	word	in	H1004	2Ki12:5.18		
 2Ki12:5	2Ki12:5.t20	word	the	H1004	2Ki12:5.17		
-2Ki12:5	2Ki12:5.t21	word	temple	H1004	2Ki12:5.18		
+2Ki12:5	2Ki12:5.t21	word	temple.”	H1004	2Ki12:5.18		
 2Ki12:6	2Ki12:6.t1	Paragraph Start					
 2Ki12:6	2Ki12:6.t2	word	By	H6242	2Ki12:6.5		
 2Ki12:6	2Ki12:6.t3	word	the	H6242			2Ki12:6.15+2Ki12:6.20
@@ -332,7 +332,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki12:11	2Ki12:11.t28	word	those	H6213	2Ki12:11.12		
 2Ki12:11	2Ki12:11.t29	word	doing	H6213	2Ki12:11.12		
 2Ki12:11	2Ki12:11.t30	word	the	H6213			2Ki12:11.5+2Ki12:11.7+2Ki12:11.13+2Ki12:11.15+2Ki12:11.24+2Ki12:11.29
-2Ki12:11	2Ki12:11.t31	word	work	H6213	2Ki12:11.12		
+2Ki12:11	2Ki12:11.t31	word	work—	H6213	2Ki12:11.12		
 2Ki12:11	2Ki12:11.t32	word	the	H2796			2Ki12:11.5+2Ki12:11.7+2Ki12:11.13+2Ki12:11.15+2Ki12:11.24+2Ki12:11.29
 2Ki12:11	2Ki12:11.t33	word	carpenters,	H2796	2Ki12:11.23		
 2Ki12:11	2Ki12:11.t34	word	builders,	H1129	2Ki12:11.28		
@@ -564,7 +564,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki12:19	2Ki12:19.t12	word	with	H3605	2Ki12:19.6		
 2Ki12:19	2Ki12:19.t13	word	all	H3605	2Ki12:19.6		
 2Ki12:19	2Ki12:19.t14	word	his	H834	2Ki12:19.8		
-2Ki12:19	2Ki12:19.t15	word	accomplishments	H834	2Ki12:19.8		
+2Ki12:19	2Ki12:19.t15	word	accomplishments,	H834	2Ki12:19.8		
 2Ki12:19	2Ki12:19.t16	word	are	H3789	2Ki12:19.14		
 2Ki12:19	2Ki12:19.t17	word	they	H3789	2Ki12:19.14		
 2Ki12:19	2Ki12:19.t18	word	not	H3789	2Ki12:19.14		

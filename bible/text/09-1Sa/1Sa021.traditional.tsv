@@ -101,8 +101,8 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa21:4	1Sa21:4.t8	word	hand,”	H3027	1Sa21:4.17		
 1Sa21:4	1Sa21:4.t9	word	the	H3548	1Sa21:4.3		
 1Sa21:4	1Sa21:4.t10	word	priest	H3548	1Sa21:4.4		
-1Sa21:4	1Sa21:4.t11	word	replied	H6030	1Sa21:4.2		
-1Sa21:4	1Sa21:4.t12	word	but	H518	1Sa21:4.21		
+1Sa21:4	1Sa21:4.t11	word	replied,	H6030	1Sa21:4.2		
+1Sa21:4	1Sa21:4.t12	word	“but	H518	1Sa21:4.21		
 1Sa21:4	1Sa21:4.t13	word	there	H3426	1Sa21:4.25		
 1Sa21:4	1Sa21:4.t14	word	is	H3426	1Sa21:4.25		
 1Sa21:4	1Sa21:4.t15	word	some	H3426	1Sa21:4.25		
@@ -120,14 +120,14 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa21:4	1Sa21:4.t27	word	women.”	H802	1Sa21:4.33		
 1Sa21:5	1Sa21:5.t1	Paragraph Start					
 1Sa21:5	1Sa21:5.t2	word	David	H1732	1Sa21:5.3		
-1Sa21:5	1Sa21:5.t3	word	answered	H6030	1Sa21:5.2		
+1Sa21:5	1Sa21:5.t3	word	answered,	H6030	1Sa21:5.2		
 1Sa21:5	1Sa21:5.t4	word	“Women	H802	1Sa21:5.15		
 1Sa21:5	1Sa21:5.t5	word	[have]	H802	None		
 1Sa21:5	1Sa21:5.t6	word	indeed	H518	1Sa21:5.38		
 1Sa21:5	1Sa21:5.t7	word	[been]	H6113	None		
 1Sa21:5	1Sa21:5.t8	word	kept	H6113	1Sa21:5.16		
 1Sa21:5	1Sa21:5.t9	word	from		1Sa21:5.16		
-1Sa21:5	1Sa21:5.t10	word	us		1Sa21:5.16		
+1Sa21:5	1Sa21:5.t10	word	us,		1Sa21:5.16		
 1Sa21:5	1Sa21:5.t11	word	as	H8032	1Sa21:5.20		
 1Sa21:5	1Sa21:5.t12	word	is	H8032	1Sa21:5.16		
 1Sa21:5	1Sa21:5.t13	word	usual	H8032	1Sa21:5.22		

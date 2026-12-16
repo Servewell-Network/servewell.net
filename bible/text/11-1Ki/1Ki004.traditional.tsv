@@ -12,7 +12,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki4:2	1Ki4:2.t3	word	were	H8269	1Ki4:2.4		
 1Ki4:2	1Ki4:2.t4	word	his	H8269	1Ki4:2.4		
 1Ki4:2	1Ki4:2.t5	word	chief	H8269	1Ki4:2.4		
-1Ki4:2	1Ki4:2.t6	word	officials	H8269	1Ki4:2.4		
+1Ki4:2	1Ki4:2.t6	word	officials:	H8269	1Ki4:2.4		
 1Ki4:2	1Ki4:2.t7	Paragraph Start					
 1Ki4:2	1Ki4:2.t8	word	Azariah	H5838	1Ki4:2.9		
 1Ki4:2	1Ki4:2.t9	word	son	H1121	1Ki4:2.10		
@@ -524,7 +524,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki4:28	1Ki4:28.t5	word	to	H413	1Ki4:28.13		
 1Ki4:28	1Ki4:28.t6	word	the	H4725	1Ki4:28.15		
 1Ki4:28	1Ki4:28.t7	word	required	H4725	1Ki4:28.16		
-1Ki4:28	1Ki4:28.t8	word	place.	H4725	1Ki4:28.16		
+1Ki4:28	1Ki4:28.t8	word	place	H4725	1Ki4:28.16		
 1Ki4:28	1Ki4:28.t9	word	their	H4941	1Ki4:28.23		
 1Ki4:28	1Ki4:28.t10	word	quotas	H4941	1Ki4:28.23		
 1Ki4:28	1Ki4:28.t11	word	of	H8184	1Ki4:28.3		

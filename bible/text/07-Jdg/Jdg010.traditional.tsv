@@ -22,7 +22,7 @@ Jdg10:1	Jdg10:1.t20	word	rose	H6965	Jdg10:1.2
 Jdg10:1	Jdg10:1.t21	word	up	H6965	Jdg10:1.2		
 Jdg10:1	Jdg10:1.t22	word	to	H3467	Jdg10:1.5		
 Jdg10:1	Jdg10:1.t23	word	save	H3467	Jdg10:1.6		
-Jdg10:1	Jdg10:1.t24	word	Israel	H3478	Jdg10:1.9		
+Jdg10:1	Jdg10:1.t24	word	Israel.	H3478	Jdg10:1.9		
 Jdg10:1	Jdg10:1.t25	word	He	H3427	Jdg10:1.20		
 Jdg10:1	Jdg10:1.t26	word	lived	H3427	Jdg10:1.22		
 Jdg10:1	Jdg10:1.t27	word	in	H8069	Jdg10:1.23		
@@ -252,12 +252,12 @@ Jdg10:10	Jdg10:10.t26	word	Baals.”	H1168	Jdg10:10.25
 Jdg10:11	Jdg10:11.t1	Paragraph Start					
 Jdg10:11	Jdg10:11.t2	word	The	H3068			Jdg10:11.15
 Jdg10:11	Jdg10:11.t3	word	LORD	H3068	Jdg10:11.3		
-Jdg10:11	Jdg10:11.t4	word	replied	H559	Jdg10:11.2		
+Jdg10:11	Jdg10:11.t4	word	replied,	H559	Jdg10:11.2		
 Jdg10:11	Jdg10:11.t5	word	“When	H4714	Jdg10:11.11		
 Jdg10:11	Jdg10:11.t6	word	the	H4714			Jdg10:11.15
 Jdg10:11	Jdg10:11.t7	word	Egyptians,	H4714	Jdg10:11.11		
 Jdg10:11	Jdg10:11.t8	word	Amorites,	H567	Jdg10:11.16		
-Jdg10:11	Jdg10:11.t9	word	Ammonites	H1121	Jdg10:11.21		
+Jdg10:11	Jdg10:11.t9	word	Ammonites,	H1121	Jdg10:11.21		
 Jdg10:11	Jdg10:11.t10	word	Philistines,	H6430	Jdg10:11.25		
 Jdg10:12	Jdg10:12.t1	word	Sidonians,	H6722	Jdg10:12.2		
 Jdg10:12	Jdg10:12.t2	word	Amalekites,	H6002	Jdg10:12.4		
@@ -305,7 +305,7 @@ Jdg10:14	Jdg10:14.t6	word	the	H430	Jdg10:14.6
 Jdg10:14	Jdg10:14.t7	word	gods	H430	Jdg10:14.7		
 Jdg10:14	Jdg10:14.t8	word	you	H977	Jdg10:14.9		
 Jdg10:14	Jdg10:14.t9	word	have	H977	Jdg10:14.9		
-Jdg10:14	Jdg10:14.t10	word	chosen	H977	Jdg10:14.9		
+Jdg10:14	Jdg10:14.t10	word	chosen.	H977	Jdg10:14.9		
 Jdg10:14	Jdg10:14.t11	word	Let	H1992	Jdg10:14.12		
 Jdg10:14	Jdg10:14.t12	word	them	H1992	Jdg10:14.12		
 Jdg10:14	Jdg10:14.t13	word	save	H3467	Jdg10:14.13		
@@ -336,7 +336,7 @@ Jdg10:15	Jdg10:15.t18	word	but	H389	Jdg10:15.23
 Jdg10:15	Jdg10:15.t19	word	please	H4994	Jdg10:15.26		
 Jdg10:15	Jdg10:15.t20	word	deliver	H5337	Jdg10:15.24		
 Jdg10:15	Jdg10:15.t21	word	us	H5337	Jdg10:15.14		
-Jdg10:15	Jdg10:15.t22	word	today	H5337	Jdg10:15.24		
+Jdg10:15	Jdg10:15.t22	word	today!”	H5337	Jdg10:15.24		
 Jdg10:16	Jdg10:16.t1	word	So	H5493	Jdg10:16.1		
 Jdg10:16	Jdg10:16.t2	word	they	H5493	Jdg10:16.2		
 Jdg10:16	Jdg10:16.t3	word	put	H5493	Jdg10:16.2		

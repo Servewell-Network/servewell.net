@@ -29,7 +29,7 @@ Psa49:2	Psa49:2.t1	Paragraph Start
 Psa49:2	Psa49:2.t2	word	both	H1571	Psa49:2.1		
 Psa49:2	Psa49:2.t3	word	low	H1121	Psa49:2.3		
 Psa49:2	Psa49:2.t4	word	and	H1121	Psa49:2.3		
-Psa49:2	Psa49:2.t5	word	high	H1121	Psa49:2.3		
+Psa49:2	Psa49:2.t5	word	high,	H1121	Psa49:2.3		
 Psa49:2	Psa49:2.t6	Paragraph Start					
 Psa49:2	Psa49:2.t7	word	rich	H6223	Psa49:2.11		
 Psa49:2	Psa49:2.t8	word	and	H34	Psa49:2.12		
@@ -178,7 +178,7 @@ Psa49:11	Psa49:11.t10	word	their	H4908	Psa49:11.9
 Psa49:11	Psa49:11.t11	word	dwellings	H4908	Psa49:11.8		
 Psa49:11	Psa49:11.t12	word	for	H1755	Psa49:11.10		
 Psa49:11	Psa49:11.t13	word	endless	H1755	Psa49:11.11		
-Psa49:11	Psa49:11.t14	word	generations	H1755	Psa49:11.11		
+Psa49:11	Psa49:11.t14	word	generations—	H1755	Psa49:11.11		
 Psa49:11	Psa49:11.t15	Paragraph Start					
 Psa49:11	Psa49:11.t16	word	even	H5921	Psa49:11.18		
 Psa49:11	Psa49:11.t17	word	though	H5921	Psa49:11.18		
@@ -259,7 +259,7 @@ Psa49:14	Psa49:14.t33	word	far	H2073	Psa49:14.25
 Psa49:14	Psa49:14.t34	word	from	H2073	Psa49:14.25		
 Psa49:14	Psa49:14.t35	word	their	H2073	Psa49:14.25		
 Psa49:14	Psa49:14.t36	word	lofty	H2073	Psa49:14.25		
-Psa49:14	Psa49:14.t37	word	abode	H2073	Psa49:14.25		
+Psa49:14	Psa49:14.t37	word	abode.	H2073	Psa49:14.25		
 Psa49:15	Psa49:15.t1	Paragraph Start					
 Psa49:15	Psa49:15.t2	word	But	H389	Psa49:15.1		
 Psa49:15	Psa49:15.t3	word	God	H430	Psa49:15.3		
@@ -332,7 +332,7 @@ Psa49:18	Psa49:18.t13	word	praise	H3034	Psa49:18.10
 Psa49:18	Psa49:18.t14	word	you	H3588	Psa49:18.12		
 Psa49:18	Psa49:18.t15	word	when	H3588	Psa49:18.12		
 Psa49:18	Psa49:18.t16	word	you	H3190	Psa49:18.14		
-Psa49:18	Psa49:18.t17	word	prosper	H3190	Psa49:18.14		
+Psa49:18	Psa49:18.t17	word	prosper—	H3190	Psa49:18.14		
 Psa49:19	Psa49:19.t1	Paragraph Start					
 Psa49:19	Psa49:19.t2	word	he	H935	Psa49:19.1		
 Psa49:19	Psa49:19.t3	word	will	H935	Psa49:19.1		

@@ -38,7 +38,7 @@ Mrk10:2	Mrk10:2.t4	word	came	G4334	Mrk10:2.02
 Mrk10:2	Mrk10:2.t5	word	to	G3985	Mrk10:2.11		
 Mrk10:2	Mrk10:2.t6	word	test	G3985	Mrk10:2.12		
 Mrk10:2	Mrk10:2.t7	word	Him.	G846	Mrk10:2.13		
-Mrk10:2	Mrk10:2.t8	word	Is	G1832	Mrk10:2.08		
+Mrk10:2	Mrk10:2.t8	word	“Is	G1832	Mrk10:2.08		
 Mrk10:2	Mrk10:2.t9	word	it	G1832	Mrk10:2.08		
 Mrk10:2	Mrk10:2.t10	word	lawful	G1832	Mrk10:2.08		
 Mrk10:2	Mrk10:2.t11	word	for	G435	Mrk10:2.09		
@@ -324,7 +324,7 @@ Mrk10:17	Mrk10:17.t17	word	Him.	G846	Mrk10:17.10
 Mrk10:17	Mrk10:17.t18	word	“Good	G18	Mrk10:17.14		
 Mrk10:17	Mrk10:17.t19	word	Teacher,”	G1320	Mrk10:17.13		
 Mrk10:17	Mrk10:17.t20	word	he	G1905	Mrk10:17.11		
-Mrk10:17	Mrk10:17.t21	word	asked	G1905	Mrk10:17.11		
+Mrk10:17	Mrk10:17.t21	word	asked,	G1905	Mrk10:17.11		
 Mrk10:17	Mrk10:17.t22	word	“what	G5101	Mrk10:17.15		
 Mrk10:17	Mrk10:17.t23	word	must	G4160	Mrk10:17.16		
 Mrk10:17	Mrk10:17.t24	word	I	G4160	Mrk10:17.16		
@@ -384,7 +384,7 @@ Mrk10:19	Mrk10:19.t30	End Text	</span>
 Mrk10:20	Mrk10:20.t1	Paragraph Start					
 Mrk10:20	Mrk10:20.t2	word	“Teacher,”	G1320	Mrk10:20.06		
 Mrk10:20	Mrk10:20.t3	word	he	G5346	Mrk10:20.04		
-Mrk10:20	Mrk10:20.t4	word	replied	G5346	Mrk10:20.04		
+Mrk10:20	Mrk10:20.t4	word	replied,	G5346	Mrk10:20.04		
 Mrk10:20	Mrk10:20.t5	word	“all	G3956	Mrk10:20.08		
 Mrk10:20	Mrk10:20.t6	word	these	G3778	Mrk10:20.07		
 Mrk10:20	Mrk10:20.t7	word	I	G5442	Mrk10:20.09		
@@ -598,7 +598,7 @@ Mrk10:29	Mrk10:29.t6	End Text	</span>
 Mrk10:29	Mrk10:29.t7	word	Jesus	G2424	Mrk10:29.05		
 Mrk10:29	Mrk10:29.t8	word	replied,	G5346	Mrk10:29.03		
 Mrk10:29	Mrk10:29.t9	Paragraph Start					
-Mrk10:29	Mrk10:29.t10	word	no	G3762	Mrk10:29.09		
+Mrk10:29	Mrk10:29.t10	word	“no	G3762	Mrk10:29.09		
 Mrk10:29	Mrk10:29.t11	word	one	G3762	Mrk10:29.09		
 Mrk10:29	Mrk10:29.t12	word	who	G3739	Mrk10:29.11		
 Mrk10:29	Mrk10:29.t13	word	has	G863	Mrk10:29.12		
@@ -791,7 +791,7 @@ Mrk10:35	Mrk10:35.t12	word	came	G4365	Mrk10:35.02
 Mrk10:35	Mrk10:35.t13	word	to	G846	Mrk10:35.03		
 Mrk10:35	Mrk10:35.t14	word	[Jesus]	G846	None		
 Mrk10:35	Mrk10:35.t15	word	[and]	G3004	None		
-Mrk10:35	Mrk10:35.t16	word	declared	G3004	Mrk10:35.11		
+Mrk10:35	Mrk10:35.t16	word	declared,	G3004	Mrk10:35.11		
 Mrk10:35	Mrk10:35.t17	word	“Teacher,	G1320	Mrk10:35.13		
 Mrk10:35	Mrk10:35.t18	word	we	G2309	Mrk10:35.14		
 Mrk10:35	Mrk10:35.t19	word	want	G2309	Mrk10:35.14		
@@ -802,7 +802,7 @@ Mrk10:35	Mrk10:35.t23	word	for	G1473	Mrk10:35.21
 Mrk10:35	Mrk10:35.t24	word	us	G1473	Mrk10:35.21		
 Mrk10:35	Mrk10:35.t25	word	whatever	G3739	Mrk10:35.16		
 Mrk10:35	Mrk10:35.t26	word	we	G154	Mrk10:35.18		
-Mrk10:35	Mrk10:35.t27	word	ask	G154	Mrk10:35.18		
+Mrk10:35	Mrk10:35.t27	word	ask.”	G154	Mrk10:35.18		
 Mrk10:36	Mrk10:36.t1	Paragraph Start					
 Mrk10:36	Mrk10:36.t2	word	“What	G5101	Mrk10:36.05		
 Mrk10:36	Mrk10:36.t3	word	do	G2309	Mrk10:36.08		
@@ -840,7 +840,7 @@ Mrk10:37	Mrk10:37.t21	word	in	G1722	Mrk10:37.18
 Mrk10:37	Mrk10:37.t22	word	Your	G4771	Mrk10:37.09		
 Mrk10:37	Mrk10:37.t23	word	glory.”	G1391	Mrk10:37.20		
 Mrk10:38	Mrk10:38.t1	Paragraph Start					
-Mrk10:38	Mrk10:38.t2	word	You	G1492	Mrk10:38.07		
+Mrk10:38	Mrk10:38.t2	word	“You	G1492	Mrk10:38.07		
 Mrk10:38	Mrk10:38.t3	word	do	G1492	Mrk10:38.02		
 Mrk10:38	Mrk10:38.t4	word	not	G1492	Mrk10:38.06		
 Mrk10:38	Mrk10:38.t5	word	know	G1492	Mrk10:38.07		
@@ -887,7 +887,7 @@ Mrk10:39	Mrk10:39.t14	word	I	G1473	Mrk10:39.15
 Mrk10:39	Mrk10:39.t15	word	drink,”	G4095	Mrk10:39.16		
 Mrk10:39	Mrk10:39.t16	End Text	</span>				
 Mrk10:39	Mrk10:39.t17	word	Jesus	G2424	Mrk10:39.08		
-Mrk10:39	Mrk10:39.t18	word	said	G2036	Mrk10:39.09		
+Mrk10:39	Mrk10:39.t18	word	said,	G2036	Mrk10:39.09		
 Mrk10:39	Mrk10:39.t19	Paragraph Start					
 Mrk10:39	Mrk10:39.t20	word	“and	G2532	Mrk10:39.18		
 Mrk10:39	Mrk10:39.t21	word	you	G907	Mrk10:39.24		
@@ -917,7 +917,7 @@ Mrk10:40	Mrk10:40.t14	word	[These	G235	None
 Mrk10:40	Mrk10:40.t15	word	seats	G235	Mrk10:40.15		
 Mrk10:40	Mrk10:40.t16	word	belong	G235	Mrk10:40.15		
 Mrk10:40	Mrk10:40.t17	word	to	G235	Mrk10:40.15		
-Mrk10:40	Mrk10:40.t18	word	those	G235	Mrk10:40.15		
+Mrk10:40	Mrk10:40.t18	word	those]	G235	Mrk10:40.15		
 Mrk10:40	Mrk10:40.t19	word	for	G3739	Mrk10:40.16		
 Mrk10:40	Mrk10:40.t20	word	whom	G3739	Mrk10:40.16		
 Mrk10:40	Mrk10:40.t21	Footnotes	Literally <i>Mine to grant, but for whom</i>				
@@ -1164,8 +1164,8 @@ Mrk10:51	Mrk10:51.t15	word	“Rabboni,”	G4462	Mrk10:51.16
 Mrk10:51	Mrk10:51.t16	word	said	G2036	Mrk10:51.06		
 Mrk10:51	Mrk10:51.t17	word	the	G3588			Mrk10:51.04+Mrk10:51.11
 Mrk10:51	Mrk10:51.t18	word	blind	G5185	Mrk10:51.13		
-Mrk10:51	Mrk10:51.t19	word	[man]	G5185	None		
-Mrk10:51	Mrk10:51.t20	word	let	G308	Mrk10:51.18		
+Mrk10:51	Mrk10:51.t19	word	[man],	G5185	None		
+Mrk10:51	Mrk10:51.t20	word	“let	G308	Mrk10:51.18		
 Mrk10:51	Mrk10:51.t21	word	me	G308	Mrk10:51.18		
 Mrk10:51	Mrk10:51.t22	word	see	G308	Mrk10:51.18		
 Mrk10:51	Mrk10:51.t23	word	again.”	G308	Mrk10:51.18		
@@ -1173,7 +1173,7 @@ Mrk10:52	Mrk10:52.t1	Paragraph Start
 Mrk10:52	Mrk10:52.t2	word	“Go,”	G5217	Mrk10:52.07		
 Mrk10:52	Mrk10:52.t3	End Text	</span>				
 Mrk10:52	Mrk10:52.t4	word	said	G2036	Mrk10:52.05		
-Mrk10:52	Mrk10:52.t5	word	Jesus	G2424	Mrk10:52.04		
+Mrk10:52	Mrk10:52.t5	word	Jesus,	G2424	Mrk10:52.04		
 Mrk10:52	Mrk10:52.t6	Paragraph Start					
 Mrk10:52	Mrk10:52.t7	word	“your	G4771	Mrk10:52.10		
 Mrk10:52	Mrk10:52.t8	word	faith	G4102	Mrk10:52.09		

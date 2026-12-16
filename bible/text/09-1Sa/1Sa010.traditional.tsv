@@ -448,7 +448,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa10:16	1Sa10:16.t1	Paragraph Start					
 1Sa10:16	1Sa10:16.t2	word	And	H7586	1Sa10:16.1		
 1Sa10:16	1Sa10:16.t3	word	Saul	H7586	1Sa10:16.3		
-1Sa10:16	1Sa10:16.t4	word	replied	H559	1Sa10:16.2		
+1Sa10:16	1Sa10:16.t4	word	replied,	H559	1Sa10:16.2		
 1Sa10:16	1Sa10:16.t5	word	“He	H5046	1Sa10:16.2		
 1Sa10:16	1Sa10:16.t6	word	assured	H5046	1Sa10:16.8		
 1Sa10:16	1Sa10:16.t7	word	us		1Sa10:16.9		
@@ -654,7 +654,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa10:23	1Sa10:23.t4	word	ran	H7323	1Sa10:23.2		
 1Sa10:23	1Sa10:23.t5	word	and	H3947	1Sa10:23.3		
 1Sa10:23	1Sa10:23.t6	word	brought	H3947	1Sa10:23.4		
-1Sa10:23	1Sa10:23.t7	word	[Saul]	H3947	None		
+1Sa10:23	1Sa10:23.t7	word	[Saul],	H3947	None		
 1Sa10:23	1Sa10:23.t8	word	and	H3320	1Sa10:23.8		
 1Sa10:23	1Sa10:23.t9	word	when	H3320	1Sa10:23.9		
 1Sa10:23	1Sa10:23.t10	word	he	H3320	1Sa10:23.9		
@@ -686,7 +686,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa10:24	1Sa10:24.t12	word	the	H3068			1Sa10:24.8+1Sa10:24.25+1Sa10:24.31+1Sa10:24.36
 1Sa10:24	1Sa10:24.t13	word	LORD	H3068	1Sa10:24.17		
 1Sa10:24	1Sa10:24.t14	word	has	H977	1Sa10:24.13		
-1Sa10:24	1Sa10:24.t15	word	chosen	H977	1Sa10:24.13		
+1Sa10:24	1Sa10:24.t15	word	chosen?	H977	1Sa10:24.13		
 1Sa10:24	1Sa10:24.t16	word	[There	H369	None		
 1Sa10:24	1Sa10:24.t17	word	is]	H369	None		
 1Sa10:24	1Sa10:24.t18	word	no	H369	1Sa10:24.19		

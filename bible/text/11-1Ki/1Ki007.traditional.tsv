@@ -82,6 +82,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki7:5	1Ki7:5.t1	word	All	H3605	1Ki7:5.2		
 1Ki7:5	1Ki7:5.t2	word	the	H6607	1Ki7:5.4		
 1Ki7:5	1Ki7:5.t3	word	doorways	H6607	1Ki7:5.5		
+1Ki7:5	1Ki7:5.t16	Footnotes	Literally <i>doorways and doorposts</i>				
 1Ki7:5	1Ki7:5.t4	word	had	H7251	1Ki7:5.9		
 1Ki7:5	1Ki7:5.t5	word	rectangular	H7251	1Ki7:5.9		
 1Ki7:5	1Ki7:5.t6	word	frames,	H8260	1Ki7:5.10		
@@ -163,7 +164,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki7:8	1Ki7:8.t8	word	live,	H3427	1Ki7:8.6		
 1Ki7:8	1Ki7:8.t9	word	set	H312	1Ki7:8.10		
 1Ki7:8	1Ki7:8.t10	word	further	H312	1Ki7:8.10		
-1Ki7:8	1Ki7:8.t11	word	back	H312	1Ki7:8.10		
+1Ki7:8	1Ki7:8.t11	word	back,	H312	1Ki7:8.10		
 1Ki7:8	1Ki7:8.t12	word	was	H1961	1Ki7:8.19		
 1Ki7:8	1Ki7:8.t13	word	of	H2088	1Ki7:8.18		
 1Ki7:8	1Ki7:8.t14	word	similar	H2088	1Ki7:8.18		
@@ -346,7 +347,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki7:15	1Ki7:15.t4	word	two	H8147	1Ki7:15.5		
 1Ki7:15	1Ki7:15.t5	word	pillars	H5982	1Ki7:15.7		
 1Ki7:15	1Ki7:15.t6	word	of	H5178	1Ki7:15.8		
-1Ki7:15	1Ki7:15.t7	word	bronze	H5178	1Ki7:15.8		
+1Ki7:15	1Ki7:15.t7	word	bronze,	H5178	1Ki7:15.8		
 1Ki7:15	1Ki7:15.t8	word	each	H259	1Ki7:15.16		
 1Ki7:15	1Ki7:15.t9	word	eighteen	H8083	1Ki7:15.9		
 1Ki7:15	1Ki7:15.t10	word	cubits	H520	1Ki7:15.11		
@@ -754,7 +755,8 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki7:31	1Ki7:31.t29	word	and	H2677	1Ki7:31.21		
 1Ki7:31	1Ki7:31.t30	word	a	H2677			1Ki7:31.23
 1Ki7:31	1Ki7:31.t31	word	half	H2677	1Ki7:31.22		
-1Ki7:31	1Ki7:31.t32	word	[wide]	H2677	None		
+1Ki7:31	1Ki7:31.t32	word	[wide].	H2677	None		
+1Ki7:31	1Ki7:31.t50	Footnotes	<i>A cubit and a half</i> is approximately 2.25 feet or 68.6 centimeters wide; similarly in verse 32.				
 1Ki7:31	1Ki7:31.t33	word	And	H1571	1Ki7:31.25		
 1Ki7:31	1Ki7:31.t34	word	around	H5921	1Ki7:31.28		
 1Ki7:31	1Ki7:31.t35	word	its	H6310	1Ki7:31.31		
@@ -928,7 +930,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki7:38	1Ki7:38.t24	word	of	H6235	1Ki7:38.29		
 1Ki7:38	1Ki7:38.t25	word	the	H6235			1Ki7:38.10+1Ki7:38.12+1Ki7:38.17+1Ki7:38.19+1Ki7:38.25+1Ki7:38.27+1Ki7:38.31
 1Ki7:38	1Ki7:38.t26	word	ten	H6235	1Ki7:38.30		
-1Ki7:38	1Ki7:38.t27	word	stands	H4350	1Ki7:38.26		
+1Ki7:38	1Ki7:38.t27	word	stands.	H4350	1Ki7:38.26		
 1Ki7:39	1Ki7:39.t1	Paragraph Start					
 1Ki7:39	1Ki7:39.t2	word	He	H5414	1Ki7:39.2		
 1Ki7:39	1Ki7:39.t3	word	set	H5414	1Ki7:39.2		
@@ -945,7 +947,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki7:39	1Ki7:39.t14	word	five	H2568	1Ki7:39.16		
 1Ki7:39	1Ki7:39.t15	word	on	H5921	1Ki7:39.17		
 1Ki7:39	1Ki7:39.t16	word	the	H8040			1Ki7:39.5+1Ki7:39.11+1Ki7:39.20+1Ki7:39.28+1Ki7:39.33+1Ki7:39.35
-1Ki7:39	1Ki7:39.t17	word	north	H8040	1Ki7:39.23		
+1Ki7:39	1Ki7:39.t17	word	north,	H8040	1Ki7:39.23		
 1Ki7:39	1Ki7:39.t18	word	and	H853	1Ki7:39.25		
 1Ki7:39	1Ki7:39.t19	word	he	H5414	1Ki7:39.30		
 1Ki7:39	1Ki7:39.t20	word	put	H5414	1Ki7:39.30		

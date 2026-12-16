@@ -76,7 +76,7 @@ Gen23:5	Gen23:5.t2	word	The	H1121	None
 Gen23:5	Gen23:5.t3	word	Hittites	H1121	Gen23:5.3		
 Gen23:5	Gen23:5.t4	word	replied	H6030	Gen23:5.2		
 Gen23:5	Gen23:5.t5	word	to	H85	Gen23:5.9		
-Gen23:5	Gen23:5.t6	word	Abraham	H85	Gen23:5.8		
+Gen23:5	Gen23:5.t6	word	Abraham,	H85	Gen23:5.8		
 Gen23:6	Gen23:6.t1	word	“Listen	H8085	Gen23:6.1		
 Gen23:6	Gen23:6.t2	word	to	H8085	Gen23:6.1		
 Gen23:6	Gen23:6.t3	word	us,	H8085	Gen23:6.2		
@@ -137,7 +137,7 @@ Gen23:8	Gen23:8.t11	word	he	H1696	Gen23:8.2
 Gen23:8	Gen23:8.t12	word	said	H1696	Gen23:8.2		
 Gen23:8	Gen23:8.t13	word	to	H854	Gen23:8.3		
 Gen23:8	Gen23:8.t14	word	them,	H854	Gen23:8.3		
-Gen23:8	Gen23:8.t15	word	listen	H8085	Gen23:8.24		
+Gen23:8	Gen23:8.t15	word	“listen	H8085	Gen23:8.24		
 Gen23:8	Gen23:8.t16	word	to	H8085	Gen23:8.24		
 Gen23:8	Gen23:8.t17	word	me,	H8085	Gen23:8.24		
 Gen23:8	Gen23:8.t18	word	and	H6293	Gen23:8.26		
@@ -272,7 +272,7 @@ Gen23:13	Gen23:13.t3	word	to	H413	Gen23:13.3
 Gen23:13	Gen23:13.t4	word	Ephron	H6085	Gen23:13.5		
 Gen23:13	Gen23:13.t5	word	in	H241	Gen23:13.6		
 Gen23:13	Gen23:13.t6	word	their	H241	Gen23:13.7		
-Gen23:13	Gen23:13.t7	word	presence	H241	Gen23:13.7		
+Gen23:13	Gen23:13.t7	word	presence,	H241	Gen23:13.7		
 Gen23:13	Gen23:13.t8	word	“If	H518	Gen23:13.15		
 Gen23:13	Gen23:13.t9	word	you	H859	Gen23:13.17		
 Gen23:13	Gen23:13.t10	word	will	H3863	Gen23:13.18		
@@ -304,7 +304,7 @@ Gen23:13	Gen23:13.t35	word	there.”	H8033	Gen23:13.34
 Gen23:14	Gen23:14.t1	Paragraph Start					
 Gen23:14	Gen23:14.t2	word	Ephron	H6085	Gen23:14.3		
 Gen23:14	Gen23:14.t3	word	answered	H6030	Gen23:14.2		
-Gen23:14	Gen23:14.t4	word	Abraham	H85	Gen23:14.6		
+Gen23:14	Gen23:14.t4	word	Abraham,	H85	Gen23:14.6		
 Gen23:15	Gen23:15.t1	word	“Listen	H8085	Gen23:15.3		
 Gen23:15	Gen23:15.t2	word	to	H8085	Gen23:15.3		
 Gen23:15	Gen23:15.t3	word	me,	H8085	Gen23:15.3		
@@ -372,7 +372,7 @@ Gen23:17	Gen23:17.t4	word	field	H7704	Gen23:17.14
 Gen23:17	Gen23:17.t5	word	at	H4375	Gen23:17.8		
 Gen23:17	Gen23:17.t6	word	Machpelah	H4375	Gen23:17.8		
 Gen23:17	Gen23:17.t7	word	near	H6440	Gen23:17.7		
-Gen23:17	Gen23:17.t8	word	Mamre	H4471	Gen23:17.12		
+Gen23:17	Gen23:17.t8	word	Mamre,	H4471	Gen23:17.12		
 Gen23:17	Gen23:17.t9	word	the	H4631	Gen23:17.16		
 Gen23:17	Gen23:17.t10	word	cave	H4631	Gen23:17.17		
 Gen23:17	Gen23:17.t11	word	that	H834	Gen23:17.9		

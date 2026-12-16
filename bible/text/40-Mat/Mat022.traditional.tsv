@@ -134,7 +134,7 @@ Mat22:8	Mat22:8.t3	word	said	G3004	Mat22:8.02
 Mat22:8	Mat22:8.t4	word	to	G3588	Mat22:8.03		
 Mat22:8	Mat22:8.t5	word	his	G846	Mat22:8.05		
 Mat22:8	Mat22:8.t6	word	servants,	G1401	Mat22:8.04		
-Mat22:8	Mat22:8.t7	word	The	G3588			Mat22:8.03+Mat22:8.06+Mat22:8.11
+Mat22:8	Mat22:8.t7	word	‘The	G3588			Mat22:8.03+Mat22:8.06+Mat22:8.11
 Mat22:8	Mat22:8.t8	word	wedding	G1062	Mat22:8.08		
 Mat22:8	Mat22:8.t9	word	banquet	G1062	Mat22:8.08		
 Mat22:8	Mat22:8.t10	word	is	G1510	Mat22:8.10		
@@ -213,7 +213,7 @@ Mat22:11	Mat22:11.t21	word	wedding	G1062	Mat22:11.14
 Mat22:11	Mat22:11.t22	word	clothes.	G1742	Mat22:11.13		
 Mat22:12	Mat22:12.t1	word	‘Friend,’	G2083	Mat22:12.04		
 Mat22:12	Mat22:12.t2	word	he	G3004	Mat22:12.02		
-Mat22:12	Mat22:12.t3	word	asked	G3004	Mat22:12.02		
+Mat22:12	Mat22:12.t3	word	asked,	G3004	Mat22:12.02		
 Mat22:12	Mat22:12.t4	word	‘how	G4459	Mat22:12.05		
 Mat22:12	Mat22:12.t5	word	did	G1525	Mat22:12.06		
 Mat22:12	Mat22:12.t6	word	you	G1525	Mat22:12.06		
@@ -544,7 +544,7 @@ Mat22:28	Mat22:28.t19	word	to	G846	Mat22:28.13
 Mat22:28	Mat22:28.t20	word	her.”	G846	Mat22:28.13		
 Mat22:29	Mat22:29.t1	Paragraph Start					
 Mat22:29	Mat22:29.t2	word	Jesus	G2424	Mat22:29.04		
-Mat22:29	Mat22:29.t3	word	answered	G611	Mat22:29.01		
+Mat22:29	Mat22:29.t3	word	answered,	G611	Mat22:29.01		
 Mat22:29	Mat22:29.t4	Paragraph Start					
 Mat22:29	Mat22:29.t5	word	“You	G4105	Mat22:29.07		
 Mat22:29	Mat22:29.t6	word	are	G4105	Mat22:29.07		
@@ -683,7 +683,7 @@ Mat22:36	Mat22:36.t8	word	the	G3588			Mat22:36.06
 Mat22:36	Mat22:36.t9	word	Law?”	G3551	Mat22:36.07		
 Mat22:37	Mat22:37.t1	Paragraph Start					
 Mat22:37	Mat22:37.t2	word	[Jesus]	G5346	None		
-Mat22:37	Mat22:37.t3	word	declared	G5346	Mat22:37.04		
+Mat22:37	Mat22:37.t3	word	declared,	G5346	Mat22:37.04		
 Mat22:37	Mat22:37.t4	Paragraph Start					
 Mat22:37	Mat22:37.t5	word	“‘Love	G25	Mat22:37.06		
 Mat22:37	Mat22:37.t6	word	[the]	G2962	None		
@@ -761,7 +761,7 @@ Mat22:42	Mat22:42.t11	word	is	G1510	Mat22:42.10
 Mat22:42	Mat22:42.t12	word	He?”	G1510	Mat22:42.10		
 Mat22:42	Mat22:42.t13	End Text	</span>				
 Mat22:42	Mat22:42.t14	Paragraph Start					
-Mat22:42	Mat22:42.t15	word	David’s,”	G1138	Mat22:42.14		
+Mat22:42	Mat22:42.t15	word	“David’s,”	G1138	Mat22:42.14		
 Mat22:42	Mat22:42.t16	word	they	G3004	Mat22:42.11		
 Mat22:42	Mat22:42.t17	word	answered.	G3004	Mat22:42.11		
 Mat22:43	Mat22:43.t1	Paragraph Start					

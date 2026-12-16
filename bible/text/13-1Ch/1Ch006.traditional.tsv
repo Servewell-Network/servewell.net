@@ -333,7 +333,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ch6:26	1Ch6:26.t9	word	his	H1121	1Ch6:26.2		
 1Ch6:26	1Ch6:26.t10	word	son,	H1121	1Ch6:26.5		
 1Ch6:27	1Ch6:27.t1	word	Eliab	H446	1Ch6:27.1		
-1Ch6:27	1Ch6:27.t2	Footnotes	<i>Eliab</i> is also called <i>Eliel</i>; see verse 34. Both of these are other names for Elihu</i>; see 1 Samuel 1:1.				
+1Ch6:27	1Ch6:27.t2	Footnotes	<i>Eliab</i> is also called <i>Eliel</i>; see verse 34. Both of these are other names for <i>Elihu</i>; see 1 Samuel 1:1.				
 1Ch6:27	1Ch6:27.t3	word	his	H1121	1Ch6:27.3		
 1Ch6:27	1Ch6:27.t4	word	son,	H1121	1Ch6:27.2		
 1Ch6:27	1Ch6:27.t5	word	Jeroham	H3395	1Ch6:27.4		
@@ -477,7 +477,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ch6:34	1Ch6:34.t10	word	son	H1121	1Ch6:34.7		
 1Ch6:34	1Ch6:34.t11	word	of	H447	1Ch6:34.9		
 1Ch6:34	1Ch6:34.t12	word	Eliel,	H447	1Ch6:34.9		
-1Ch6:34	1Ch6:34.t13	Footnotes	<i>Eliel</i> is also called <i>Eliab</i>; see verse 27. Both of these are other names for Elihu</i>; see 1 Samuel 1:1.				
+1Ch6:34	1Ch6:34.t13	Footnotes	<i>Eliel</i> is also called <i>Eliab</i>; see verse 27. Both of these are other names for <i>Elihu</i>; see 1 Samuel 1:1.				
 1Ch6:34	1Ch6:34.t14	word	the	H1121	None		
 1Ch6:34	1Ch6:34.t15	word	son	H1121	1Ch6:34.10		
 1Ch6:34	1Ch6:34.t16	word	of	H8430	1Ch6:34.12		
@@ -855,13 +855,13 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ch6:57	1Ch6:57.t10	word	city	H5892	1Ch6:57.8		
 1Ch6:57	1Ch6:57.t11	word	of	H4733	1Ch6:57.10		
 1Ch6:57	1Ch6:57.t12	word	refuge),	H4733	1Ch6:57.10		
-1Ch6:57	1Ch6:57.t13	word	Libnah	H3841	1Ch6:57.17		
+1Ch6:57	1Ch6:57.t13	word	Libnah,	H3841	1Ch6:57.17		
 1Ch6:57	1Ch6:57.t14	Footnotes	As in the parallel text at Joshua 21:13; Hebrew <i>were given the cities of refuge: Hebron, Libnah</i>				
 1Ch6:57	1Ch6:57.t15	word	Jattir,	H3492	1Ch6:57.26		
-1Ch6:57	1Ch6:57.t16	word	Eshtemoa	H851	1Ch6:57.30		
-1Ch6:58	1Ch6:58.t1	word	Hilen	H2432	1Ch6:58.4		
+1Ch6:57	1Ch6:57.t16	word	Eshtemoa,	H851	1Ch6:57.30		
+1Ch6:58	1Ch6:58.t1	word	Hilen,	H2432	1Ch6:58.4		
 1Ch6:58	1Ch6:58.t2	Footnotes	Some Hebrew manuscripts; MT <i>Hilez</i>; parallel text at Joshua 21:15 <i>Holon</i>				
-1Ch6:58	1Ch6:58.t3	word	Debir	H1688	1Ch6:58.12		
+1Ch6:58	1Ch6:58.t3	word	Debir,	H1688	1Ch6:58.12		
 1Ch6:59	1Ch6:59.t1	word	Ashan,	H6228	1Ch6:59.4		
 1Ch6:59	1Ch6:59.t2	Footnotes	<i>Ashan</i> is a variant of <i>Ain</i>; see Joshua 21:16.				
 1Ch6:59	1Ch6:59.t3	word	[Juttah,]	H4054	None		
@@ -920,7 +920,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ch6:61	1Ch6:61.t16	word	Manasseh.	H4519	1Ch6:61.15		
 1Ch6:62	1Ch6:62.t1	Paragraph Start					
 1Ch6:62	1Ch6:62.t2	word	The	H1121	None		
-1Ch6:62	1Ch6:62.t3	word	Gershomites	H1121	1Ch6:62.3		
+1Ch6:62	1Ch6:62.t3	word	Gershomites,	H1121	1Ch6:62.3		
 1Ch6:62	1Ch6:62.t4	Footnotes	<i>Gershomites</i> is a variant of <i>Gershonites</i>; also in verse 71; see 1 Chronicles 23:7.				
 1Ch6:62	1Ch6:62.t5	word	according	H4940	1Ch6:62.5		
 1Ch6:62	1Ch6:62.t6	word	to	H4940	1Ch6:62.5		
@@ -985,10 +985,10 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ch6:65	1Ch6:65.t10	word	the	H4294			1Ch6:65.22+1Ch6:65.24
 1Ch6:65	1Ch6:65.t11	word	tribes	H4294	1Ch6:65.6		
 1Ch6:65	1Ch6:65.t12	word	of	H1121	1Ch6:65.7		
-1Ch6:65	1Ch6:65.t13	word	Judah	H1121	1Ch6:65.7		
-1Ch6:65	1Ch6:65.t14	word	Simeon	H1121	1Ch6:65.13		
+1Ch6:65	1Ch6:65.t13	word	Judah,	H1121	1Ch6:65.7		
+1Ch6:65	1Ch6:65.t14	word	Simeon,	H1121	1Ch6:65.13		
 1Ch6:65	1Ch6:65.t15	word	and	H1121	1Ch6:65.19		
-1Ch6:65	1Ch6:65.t16	word	Benjamin	H1121	1Ch6:65.19		
+1Ch6:65	1Ch6:65.t16	word	Benjamin.	H1121	1Ch6:65.19		
 1Ch6:66	1Ch6:66.t1	Paragraph Start					
 1Ch6:66	1Ch6:66.t2	word	And	H4940	1Ch6:66.1		
 1Ch6:66	1Ch6:66.t3	word	some	H4940	1Ch6:66.3		
@@ -1029,10 +1029,10 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ch6:67	1Ch6:67.t18	word	of	H669	1Ch6:67.20		
 1Ch6:67	1Ch6:67.t19	word	Ephraim,	H669	1Ch6:67.20		
 1Ch6:67	1Ch6:67.t20	word	and	H853	1Ch6:67.21		
-1Ch6:67	1Ch6:67.t21	word	Gezer	H1507	1Ch6:67.24		
-1Ch6:68	1Ch6:68.t1	word	Jokmeam	H3361	1Ch6:68.4		
-1Ch6:68	1Ch6:68.t2	word	Beth-horon	H1032	1Ch6:68.14		
-1Ch6:69	1Ch6:69.t1	word	Aijalon	H357	1Ch6:69.4		
+1Ch6:67	1Ch6:67.t21	word	Gezer,	H1507	1Ch6:67.24		
+1Ch6:68	1Ch6:68.t1	word	Jokmeam,	H3361	1Ch6:68.4		
+1Ch6:68	1Ch6:68.t2	word	Beth-horon,	H1032	1Ch6:68.14		
+1Ch6:69	1Ch6:69.t1	word	Aijalon,	H357	1Ch6:69.4		
 1Ch6:69	1Ch6:69.t2	word	and	H1667	1Ch6:69.15		
 1Ch6:69	1Ch6:69.t3	word	Gath-rimmon,	H1667	1Ch6:69.15		
 1Ch6:69	1Ch6:69.t4	word	together	H853	1Ch6:69.16		
@@ -1100,9 +1100,9 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ch6:72	1Ch6:72.t7	word	[they	H853	None		
 1Ch6:72	1Ch6:72.t8	word	were	H853	1Ch6:72.6		
 1Ch6:72	1Ch6:72.t9	word	given]	H853	None		
-1Ch6:72	1Ch6:72.t10	word	Kedesh	H6943	1Ch6:72.7		
-1Ch6:72	1Ch6:72.t11	word	Daberath	H1705	1Ch6:72.15		
-1Ch6:73	1Ch6:73.t1	word	Ramoth	H7216	1Ch6:73.4		
+1Ch6:72	1Ch6:72.t10	word	Kedesh,	H6943	1Ch6:72.7		
+1Ch6:72	1Ch6:72.t11	word	Daberath,	H1705	1Ch6:72.15		
+1Ch6:73	1Ch6:73.t1	word	Ramoth,	H7216	1Ch6:73.4		
 1Ch6:73	1Ch6:73.t2	word	and	H6046	1Ch6:73.13		
 1Ch6:73	1Ch6:73.t3	word	Anem,	H6046	1Ch6:73.13		
 1Ch6:73	1Ch6:73.t4	word	together	H853	1Ch6:73.14		
@@ -1118,9 +1118,9 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ch6:74	1Ch6:74.t7	word	[they	H853	None		
 1Ch6:74	1Ch6:74.t8	word	were	H853	1Ch6:74.6		
 1Ch6:74	1Ch6:74.t9	word	given]	H853	None		
-1Ch6:74	1Ch6:74.t10	word	Mashal	H4913	1Ch6:74.7		
-1Ch6:74	1Ch6:74.t11	word	Abdon	H5658	1Ch6:74.16		
-1Ch6:75	1Ch6:75.t1	word	Hukok	H2712	1Ch6:75.4		
+1Ch6:74	1Ch6:74.t10	word	Mashal,	H4913	1Ch6:74.7		
+1Ch6:74	1Ch6:74.t11	word	Abdon,	H5658	1Ch6:74.16		
+1Ch6:75	1Ch6:75.t1	word	Hukok,	H2712	1Ch6:75.4		
 1Ch6:75	1Ch6:75.t2	word	and	H7340	1Ch6:75.13		
 1Ch6:75	1Ch6:75.t3	word	Rehob,	H7340	1Ch6:75.13		
 1Ch6:75	1Ch6:75.t4	word	together	H853	1Ch6:75.14		
@@ -1139,8 +1139,8 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ch6:76	1Ch6:76.t10	word	given]	H853	None		
 1Ch6:76	1Ch6:76.t11	word	Kedesh	H6943	1Ch6:76.7		
 1Ch6:76	1Ch6:76.t12	word	in	H1551	1Ch6:76.8		
-1Ch6:76	1Ch6:76.t13	word	Galilee	H1551	1Ch6:76.9		
-1Ch6:76	1Ch6:76.t14	word	Hammon	H2540	1Ch6:76.18		
+1Ch6:76	1Ch6:76.t13	word	Galilee,	H1551	1Ch6:76.9		
+1Ch6:76	1Ch6:76.t14	word	Hammon,	H2540	1Ch6:76.18		
 1Ch6:76	1Ch6:76.t15	word	and	H7156	1Ch6:76.27		
 1Ch6:76	1Ch6:76.t16	word	Kiriathaim,	H7156	1Ch6:76.27		
 1Ch6:76	1Ch6:76.t17	word	together	H853	1Ch6:76.28		
@@ -1193,10 +1193,10 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ch6:78	1Ch6:78.t16	word	Bezer	H1221	1Ch6:78.16		
 1Ch6:78	1Ch6:78.t17	word	in	H4057	1Ch6:78.17		
 1Ch6:78	1Ch6:78.t18	word	the	H4057			1Ch6:78.9
-1Ch6:78	1Ch6:78.t19	word	wilderness	H4057	1Ch6:78.18		
-1Ch6:78	1Ch6:78.t20	word	Jahzah	H3096	1Ch6:78.27		
+1Ch6:78	1Ch6:78.t19	word	wilderness,	H4057	1Ch6:78.18		
+1Ch6:78	1Ch6:78.t20	word	Jahzah,	H3096	1Ch6:78.27		
 1Ch6:78	1Ch6:78.t21	Footnotes	<i>Jahzah</i> is a variant of <i>Jahaz</i>; see Numbers 21:23.				
-1Ch6:79	1Ch6:79.t1	word	Kedemoth	H6932	1Ch6:79.4		
+1Ch6:79	1Ch6:79.t1	word	Kedemoth,	H6932	1Ch6:79.4		
 1Ch6:79	1Ch6:79.t2	word	and	H4158	1Ch6:79.13		
 1Ch6:79	1Ch6:79.t3	word	Mephaath,	H4158	1Ch6:79.13		
 1Ch6:79	1Ch6:79.t4	word	together	H853	1Ch6:79.14		
@@ -1215,9 +1215,9 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ch6:80	1Ch6:80.t10	word	given]	H853	None		
 1Ch6:80	1Ch6:80.t11	word	Ramoth	H7216	1Ch6:80.8		
 1Ch6:80	1Ch6:80.t12	word	in	H1568	1Ch6:80.9		
-1Ch6:80	1Ch6:80.t13	word	Gilead	H1568	1Ch6:80.10		
-1Ch6:80	1Ch6:80.t14	word	Mahanaim	H4266	1Ch6:80.19		
-1Ch6:81	1Ch6:81.t1	word	Heshbon	H2809	1Ch6:81.4		
+1Ch6:80	1Ch6:80.t13	word	Gilead,	H1568	1Ch6:80.10		
+1Ch6:80	1Ch6:80.t14	word	Mahanaim,	H4266	1Ch6:80.19		
+1Ch6:81	1Ch6:81.t1	word	Heshbon,	H2809	1Ch6:81.4		
 1Ch6:81	1Ch6:81.t2	word	and	H3270	1Ch6:81.13		
 1Ch6:81	1Ch6:81.t3	word	Jazer,	H3270	1Ch6:81.13		
 1Ch6:81	1Ch6:81.t4	word	together	H853	1Ch6:81.14		

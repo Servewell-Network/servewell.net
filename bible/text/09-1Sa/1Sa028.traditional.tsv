@@ -37,7 +37,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa28:1	1Sa28:1.t36	word	me.”	H854	1Sa28:1.30		
 1Sa28:2	1Sa28:2.t1	Paragraph Start					
 1Sa28:2	1Sa28:2.t2	word	David	H1732	1Sa28:2.3		
-1Sa28:2	1Sa28:2.t3	word	replied	H559	1Sa28:2.2		
+1Sa28:2	1Sa28:2.t3	word	replied,	H559	1Sa28:2.2		
 1Sa28:2	1Sa28:2.t4	word	“Then	H3651	1Sa28:2.8		
 1Sa28:2	1Sa28:2.t5	word	you	H859	1Sa28:2.9		
 1Sa28:2	1Sa28:2.t6	word	will	H3045	1Sa28:2.10		
@@ -219,7 +219,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa28:8	1Sa28:8.t39	word	the	H834			1Sa28:8.20
 1Sa28:8	1Sa28:8.t40	word	one	H834	1Sa28:8.36		
 1Sa28:8	1Sa28:8.t41	word	I	H559	1Sa28:8.24		
-1Sa28:8	1Sa28:8.t42	word	name	H559	1Sa28:8.24		
+1Sa28:8	1Sa28:8.t42	word	name.”	H559	1Sa28:8.24		
 1Sa28:9	1Sa28:9.t1	Paragraph Start					
 1Sa28:9	1Sa28:9.t2	word	But	H802	1Sa28:9.1		
 1Sa28:9	1Sa28:9.t3	word	the	H802	1Sa28:9.3		
@@ -326,8 +326,8 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa28:13	1Sa28:13.t5	word	afraid,”	H3372	1Sa28:13.9		
 1Sa28:13	1Sa28:13.t6	word	the	H4428	1Sa28:13.5		
 1Sa28:13	1Sa28:13.t7	word	king	H4428	1Sa28:13.6		
-1Sa28:13	1Sa28:13.t8	word	replied	H559	1Sa28:13.2		
-1Sa28:13	1Sa28:13.t9	word	What	H4100	1Sa28:13.11		
+1Sa28:13	1Sa28:13.t8	word	replied.	H559	1Sa28:13.2		
+1Sa28:13	1Sa28:13.t9	word	“What	H4100	1Sa28:13.11		
 1Sa28:13	1Sa28:13.t10	word	do	H7200	1Sa28:13.12		
 1Sa28:13	1Sa28:13.t11	word	you	H7200	1Sa28:13.9		
 1Sa28:13	1Sa28:13.t12	word	see?”	H7200	1Sa28:13.21		
@@ -353,7 +353,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa28:14	1Sa28:14.t5	word	look	H8389	1Sa28:14.7		
 1Sa28:14	1Sa28:14.t6	word	like?”	H8389	1Sa28:14.7		
 1Sa28:14	1Sa28:14.t7	word	asked	H559	1Sa28:14.2		
-1Sa28:14	1Sa28:14.t8	word	Saul	H559	1Sa28:14.2		
+1Sa28:14	1Sa28:14.t8	word	Saul.	H559	1Sa28:14.2		
 1Sa28:14	1Sa28:14.t9	Paragraph Start					
 1Sa28:14	1Sa28:14.t10	word	“An	H2205	None		
 1Sa28:14	1Sa28:14.t11	word	old	H2205	1Sa28:14.12		
@@ -397,7 +397,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa28:15	1Sa28:15.t12	word	by	H5927	1Sa28:15.11		
 1Sa28:15	1Sa28:15.t13	word	bringing	H5927	1Sa28:15.12		
 1Sa28:15	1Sa28:15.t14	word	me	H5927	1Sa28:15.10		
-1Sa28:15	1Sa28:15.t15	word	up	H5927	1Sa28:15.12		
+1Sa28:15	1Sa28:15.t15	word	up?”	H5927	1Sa28:15.12		
 1Sa28:15	1Sa28:15.t16	Paragraph Start					
 1Sa28:15	1Sa28:15.t17	word	“I		1Sa28:15.18		
 1Sa28:15	1Sa28:15.t18	word	am		1Sa28:15.18		
@@ -501,7 +501,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa28:18	1Sa28:18.t12	word	burning	H2740	1Sa28:18.13		
 1Sa28:18	1Sa28:18.t13	word	anger	H639	1Sa28:18.15		
 1Sa28:18	1Sa28:18.t14	word	against	H6002	1Sa28:18.17		
-1Sa28:18	1Sa28:18.t15	word	Amalek,.	H6002	1Sa28:18.18		
+1Sa28:18	1Sa28:18.t15	word	Amalek,	H6002	1Sa28:18.18		
 1Sa28:18	1Sa28:18.t16	word	the	H3068			1Sa28:18.22+1Sa28:18.24+1Sa28:18.31+1Sa28:18.33
 1Sa28:18	1Sa28:18.t17	word	LORD	H3068	1Sa28:18.30		
 1Sa28:18	1Sa28:18.t18	word	has	H6213	1Sa28:18.26		

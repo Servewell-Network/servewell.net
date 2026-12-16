@@ -373,7 +373,7 @@ Luk1:17	Luk1:17.t42	word	for	G2962	Luk1:17.22
 Luk1:17	Luk1:17.t43	word	[the]	G2962	None		
 Luk1:17	Luk1:17.t44	word	Lord.”	G2962	Luk1:17.22		
 Luk1:18	Luk1:18.t1	Paragraph Start					
-Luk1:18	Luk1:18.t2	word	How	G5101	Luk1:18.08		
+Luk1:18	Luk1:18.t2	word	“How	G5101	Luk1:18.08		
 Luk1:18	Luk1:18.t3	word	can	G1097	Luk1:18.09		
 Luk1:18	Luk1:18.t4	word	I	G1097	Luk1:18.09		
 Luk1:18	Luk1:18.t5	word	be	G1097	Luk1:18.09		
@@ -384,7 +384,7 @@ Luk1:18	Luk1:18.t9	word	Zechariah	G2197	Luk1:18.03
 Luk1:18	Luk1:18.t10	word	asked	G2036	Luk1:18.02		
 Luk1:18	Luk1:18.t11	word	the	G3588			Luk1:18.05+Luk1:18.16+Luk1:18.21
 Luk1:18	Luk1:18.t12	word	angel.	G32	Luk1:18.06		
-Luk1:18	Luk1:18.t13	word	I	G1473	Luk1:18.09		
+Luk1:18	Luk1:18.t13	word	“I	G1473	Luk1:18.09		
 Luk1:18	Luk1:18.t14	word	am	G1510	Luk1:18.13		
 Luk1:18	Luk1:18.t15	word	an	G4246			Luk1:18.05+Luk1:18.16+Luk1:18.21
 Luk1:18	Luk1:18.t16	word	old	G4246	Luk1:18.14		
@@ -404,7 +404,7 @@ Luk1:19	Luk1:19.t4	word	Gabriel,”	G1043	Luk1:19.09
 Luk1:19	Luk1:19.t5	word	replied	G611	Luk1:19.02		
 Luk1:19	Luk1:19.t6	word	the	G3588			Luk1:19.03+Luk1:19.10+Luk1:19.13
 Luk1:19	Luk1:19.t7	word	angel.	G32	Luk1:19.04		
-Luk1:19	Luk1:19.t8	word	I	G3936	Luk1:19.07		
+Luk1:19	Luk1:19.t8	word	“I	G3936	Luk1:19.07		
 Luk1:19	Luk1:19.t9	word	stand	G3936	Luk1:19.11		
 Luk1:19	Luk1:19.t10	word	in	G1799	Luk1:19.12		
 Luk1:19	Luk1:19.t11	word	the	G1799			Luk1:19.03+Luk1:19.10+Luk1:19.13
@@ -719,7 +719,7 @@ Luk1:33	Luk1:33.t13	word	will	G1510	Luk1:33.15
 Luk1:33	Luk1:33.t14	word	never	G3756	Luk1:33.14		
 Luk1:33	Luk1:33.t15	word	end!”	G5056	Luk1:33.16		
 Luk1:34	Luk1:34.t1	Paragraph Start					
-Luk1:34	Luk1:34.t2	word	How	G4459	Luk1:34.07		
+Luk1:34	Luk1:34.t2	word	“How	G4459	Luk1:34.07		
 Luk1:34	Luk1:34.t3	word	can	G1510	Luk1:34.08		
 Luk1:34	Luk1:34.t4	word	this	G1510	Luk1:34.08		
 Luk1:34	Luk1:34.t5	word	be,”	G1510	Luk1:34.08		
@@ -731,7 +731,7 @@ Luk1:34	Luk1:34.t10	word	“since	G1893	Luk1:34.10
 Luk1:34	Luk1:34.t11	word	I	G1097	Luk1:34.13		
 Luk1:34	Luk1:34.t12	word	am	G1097	Luk1:34.13		
 Luk1:34	Luk1:34.t13	word	a	G1097			Luk1:34.05
-Luk1:34	Luk1:34.t14	word	virgin	G1097	Luk1:34.13		
+Luk1:34	Luk1:34.t14	word	virgin?”	G1097	Luk1:34.13		
 Luk1:35	Luk1:35.t1	Paragraph Start					
 Luk1:35	Luk1:35.t2	word	The	G3588			Luk1:35.03+Luk1:35.19
 Luk1:35	Luk1:35.t3	word	angel	G32	Luk1:35.04		
@@ -1220,7 +1220,7 @@ Luk1:63	Luk1:63.t4	word	for	G154	Luk1:63.02
 Luk1:63	Luk1:63.t5	word	a	G4093			Luk1:63.08
 Luk1:63	Luk1:63.t6	word	tablet	G4093	Luk1:63.03		
 Luk1:63	Luk1:63.t7	word	[and]	G1125	None		
-Luk1:63	Luk1:63.t8	word	wrote	G1125	Luk1:63.04		
+Luk1:63	Luk1:63.t8	word	wrote,	G1125	Luk1:63.04		
 Luk1:63	Luk1:63.t9	word	“His	G846	Luk1:63.10		
 Luk1:63	Luk1:63.t10	word	name	G3686	Luk1:63.09		
 Luk1:63	Luk1:63.t11	word	is	G1510	Luk1:63.07		

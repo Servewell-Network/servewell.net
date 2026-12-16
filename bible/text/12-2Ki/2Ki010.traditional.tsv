@@ -464,7 +464,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki10:15	2Ki10:15.t19	word	greeted	H1288	2Ki10:15.17		
 2Ki10:15	2Ki10:15.t20	word	him	H1288	2Ki10:15.18		
 2Ki10:15	2Ki10:15.t21	word	and	H559	2Ki10:15.19		
-2Ki10:15	2Ki10:15.t22	word	asked	H559	2Ki10:15.20		
+2Ki10:15	2Ki10:15.t22	word	asked,	H559	2Ki10:15.20		
 2Ki10:15	2Ki10:15.t23	word	“Is	H3426	2Ki10:15.24		
 2Ki10:15	2Ki10:15.t24	word	your	H3824	2Ki10:15.28		
 2Ki10:15	2Ki10:15.t25	word	heart	H3824	2Ki10:15.27		
@@ -569,7 +569,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki10:18	2Ki10:18.t8	word	people	H5971	2Ki10:18.9		
 2Ki10:18	2Ki10:18.t9	word	together	H6908	2Ki10:18.2		
 2Ki10:18	2Ki10:18.t10	word	and	H559	2Ki10:18.10		
-2Ki10:18	2Ki10:18.t11	word	said	H559	2Ki10:18.11		
+2Ki10:18	2Ki10:18.t11	word	said,	H559	2Ki10:18.11		
 2Ki10:18	2Ki10:18.t12	word	“Ahab	H256	2Ki10:18.14		
 2Ki10:18	2Ki10:18.t13	word	served	H5647	2Ki10:18.15		
 2Ki10:18	2Ki10:18.t14	word	Baal	H1168	2Ki10:18.19		
@@ -749,7 +749,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki10:23	2Ki10:23.t37	word	only	H3588	2Ki10:23.31		
 2Ki10:23	2Ki10:23.t38	word	servants	H5647	2Ki10:23.29		
 2Ki10:23	2Ki10:23.t39	word	of	H1168	2Ki10:23.35		
-2Ki10:23	2Ki10:23.t40	word	Baal	H1168	2Ki10:23.11		
+2Ki10:23	2Ki10:23.t40	word	Baal.”	H1168	2Ki10:23.11		
 2Ki10:24	2Ki10:24.t1	Paragraph Start					
 2Ki10:24	2Ki10:24.t2	word	And	H935	2Ki10:24.1		
 2Ki10:24	2Ki10:24.t3	word	they	H935	2Ki10:24.2		

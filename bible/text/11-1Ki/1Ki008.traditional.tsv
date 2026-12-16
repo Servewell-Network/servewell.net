@@ -516,7 +516,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki8:19	1Ki8:19.t12	word	son,	H1121	1Ki8:19.10		
 1Ki8:19	1Ki8:19.t13	word	your	H3318	1Ki8:19.13		
 1Ki8:19	1Ki8:19.t14	word	own	H3318	1Ki8:19.13		
-1Ki8:19	1Ki8:19.t15	word	offspring	H3318	1Ki8:19.13		
+1Ki8:19	1Ki8:19.t15	word	offspring,	H3318	1Ki8:19.13		
 1Ki8:19	1Ki8:19.t16	word	will	H1129	1Ki8:19.19		
 1Ki8:19	1Ki8:19.t17	word	build	H1129	1Ki8:19.19		
 1Ki8:19	1Ki8:19.t18	word	the	H1004	1Ki8:19.5		
@@ -742,7 +742,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki8:25	1Ki8:25.t50	word	as	H834	1Ki8:25.52		
 1Ki8:25	1Ki8:25.t51	word	you	H1980	1Ki8:25.53		
 1Ki8:25	1Ki8:25.t52	word	have	H1980	1Ki8:25.53		
-1Ki8:25	1Ki8:25.t53	word	[done]	H1980	None		
+1Ki8:25	1Ki8:25.t53	word	[done].’	H1980	None		
 1Ki8:26	1Ki8:26.t1	word	And	H6258	1Ki8:26.1		
 1Ki8:26	1Ki8:26.t2	word	now,	H6258	1Ki8:26.2		
 1Ki8:26	1Ki8:26.t3	word	O	H430	1Ki8:26.3		
@@ -1079,7 +1079,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki8:36	1Ki8:36.t27	word	which	H834	1Ki8:36.26		
 1Ki8:36	1Ki8:36.t28	word	they	H1980	1Ki8:36.27		
 1Ki8:36	1Ki8:36.t29	word	should	H1980	1Ki8:36.27		
-1Ki8:36	1Ki8:36.t30	word	walk	H1980	1Ki8:36.27		
+1Ki8:36	1Ki8:36.t30	word	walk.	H1980	1Ki8:36.27		
 1Ki8:36	1Ki8:36.t31	word	May	H5414	1Ki8:36.32		
 1Ki8:36	1Ki8:36.t32	word	You	H5414	1Ki8:36.32		
 1Ki8:36	1Ki8:36.t33	word	send	H5414	1Ki8:36.32		
@@ -1132,11 +1132,11 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki8:38	1Ki8:38.t3	word	whatever	H3605	1Ki8:38.1		
 1Ki8:38	1Ki8:38.t4	word	prayer	H8605	1Ki8:38.3		
 1Ki8:38	1Ki8:38.t5	word	or	H8467	1Ki8:38.6		
-1Ki8:38	1Ki8:38.t6	word	petition.	H8467	1Ki8:38.6		
+1Ki8:38	1Ki8:38.t6	word	petition	H8467	1Ki8:38.6		
 1Ki8:38	1Ki8:38.t7	word	Your	H5971	1Ki8:38.17		
 1Ki8:38	1Ki8:38.t8	word	people	H5971	1Ki8:38.16		
 1Ki8:38	1Ki8:38.t9	word	Israel	H3478	1Ki8:38.18		
-1Ki8:38	1Ki8:38.t10	word	make	H1961	1Ki8:38.8		
+1Ki8:38	1Ki8:38.t10	word	make—	H1961	1Ki8:38.8		
 1Ki8:38	1Ki8:38.t11	word	each	H376	1Ki8:38.22		
 1Ki8:38	1Ki8:38.t12	word	knowing	H3045	1Ki8:38.20		
 1Ki8:38	1Ki8:38.t13	word	his	H3824	1Ki8:38.25		
@@ -1649,7 +1649,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki8:54	1Ki8:54.t13	word	petition	H8467	1Ki8:54.19		
 1Ki8:54	1Ki8:54.t14	word	to	H413	1Ki8:54.9		
 1Ki8:54	1Ki8:54.t15	word	the	H3068			1Ki8:54.15+1Ki8:54.18+1Ki8:54.20+1Ki8:54.38
-1Ki8:54	1Ki8:54.t16	word	LORD	H3068	1Ki8:54.11		
+1Ki8:54	1Ki8:54.t16	word	LORD,	H3068	1Ki8:54.11		
 1Ki8:54	1Ki8:54.t17	word	he	H6965	1Ki8:54.22		
 1Ki8:54	1Ki8:54.t18	word	got	H6965	1Ki8:54.22		
 1Ki8:54	1Ki8:54.t19	word	up	H6965	1Ki8:54.22		
@@ -1956,7 +1956,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki8:64	1Ki8:64.t50	word	contain	H3557	1Ki8:64.48		
 1Ki8:64	1Ki8:64.t51	word	[all	H5930	None		
 1Ki8:64	1Ki8:64.t52	word	these	H5930	1Ki8:64.52		
-1Ki8:64	1Ki8:64.t53	word	offerings]..	H5930	None		
+1Ki8:64	1Ki8:64.t53	word	offerings].	H5930	None		
 1Ki8:65	1Ki8:65.t1	Paragraph Start					
 1Ki8:65	1Ki8:65.t2	word	So	H1931	1Ki8:65.1		
 1Ki8:65	1Ki8:65.t3	word	at	H1931	1Ki8:65.4		

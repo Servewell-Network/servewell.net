@@ -372,7 +372,7 @@ Mat25:20	Mat25:20.t28	word	more.’	G243	Mat25:20.19
 Mat25:21	Mat25:21.t1	Paragraph Start					
 Mat25:21	Mat25:21.t2	word	His	G846	Mat25:21.03		
 Mat25:21	Mat25:21.t3	word	master	G2962	Mat25:21.05		
-Mat25:21	Mat25:21.t4	word	replied	G5346	Mat25:21.01		
+Mat25:21	Mat25:21.t4	word	replied,	G5346	Mat25:21.01		
 Mat25:21	Mat25:21.t5	word	‘Well	G2095	Mat25:21.07		
 Mat25:21	Mat25:21.t6	word	done,	G2095	Mat25:21.07		
 Mat25:21	Mat25:21.t7	word	good	G18	Mat25:21.09		
@@ -432,7 +432,7 @@ Mat25:22	Mat25:22.t26	word	more.’	G243	Mat25:22.16
 Mat25:23	Mat25:23.t1	Paragraph Start					
 Mat25:23	Mat25:23.t2	word	His	G846	Mat25:23.02		
 Mat25:23	Mat25:23.t3	word	master	G2962	Mat25:23.04		
-Mat25:23	Mat25:23.t4	word	replied	G5346	Mat25:23.01		
+Mat25:23	Mat25:23.t4	word	replied,	G5346	Mat25:23.01		
 Mat25:23	Mat25:23.t5	word	‘Well	G2095	Mat25:23.06		
 Mat25:23	Mat25:23.t6	word	done,	G2095	Mat25:23.06		
 Mat25:23	Mat25:23.t7	word	good	G18	Mat25:23.08		
@@ -788,7 +788,7 @@ Mat25:37	Mat25:37.t3	word	the	G3588			Mat25:37.04
 Mat25:37	Mat25:37.t4	word	righteous	G1342	Mat25:37.05		
 Mat25:37	Mat25:37.t5	word	will	G611	Mat25:37.02		
 Mat25:37	Mat25:37.t6	word	answer	G611	Mat25:37.02		
-Mat25:37	Mat25:37.t7	word	Him	G846	Mat25:37.03		
+Mat25:37	Mat25:37.t7	word	Him,	G846	Mat25:37.03		
 Mat25:37	Mat25:37.t8	word	‘Lord,	G2962	Mat25:37.07		
 Mat25:37	Mat25:37.t9	word	when	G4219	Mat25:37.08		
 Mat25:37	Mat25:37.t10	word	did	G3708	Mat25:37.10		
@@ -949,7 +949,7 @@ Mat25:44	Mat25:44.t2	word	And	G5119	Mat25:44.01
 Mat25:44	Mat25:44.t3	word	they	G846	Mat25:44.03		
 Mat25:44	Mat25:44.t4	word	too	G2532	Mat25:44.04		
 Mat25:44	Mat25:44.t5	word	will	G611	Mat25:44.02		
-Mat25:44	Mat25:44.t6	word	reply	G611	Mat25:44.02		
+Mat25:44	Mat25:44.t6	word	reply,	G611	Mat25:44.02		
 Mat25:44	Mat25:44.t7	word	‘Lord,	G2962	Mat25:44.07		
 Mat25:44	Mat25:44.t8	word	when	G4219	Mat25:44.08		
 Mat25:44	Mat25:44.t9	word	did	G3708	Mat25:44.25		
@@ -980,7 +980,7 @@ Mat25:45	Mat25:45.t2	word	Then	G5119	Mat25:45.01
 Mat25:45	Mat25:45.t3	word	[the	G611	None		
 Mat25:45	Mat25:45.t4	word	King]	G611	None		
 Mat25:45	Mat25:45.t5	word	will	G611	Mat25:45.02		
-Mat25:45	Mat25:45.t6	word	answer	G611	Mat25:45.02		
+Mat25:45	Mat25:45.t6	word	answer,	G611	Mat25:45.02		
 Mat25:45	Mat25:45.t7	word	‘Truly	G281	Mat25:45.05		
 Mat25:45	Mat25:45.t8	word	I	G3004	Mat25:45.06		
 Mat25:45	Mat25:45.t9	word	tell	G3004	Mat25:45.06		

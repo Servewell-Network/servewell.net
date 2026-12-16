@@ -112,7 +112,7 @@ Jhn10:5	Jhn10:5.t17	word	do	G1492	Jhn10:5.11
 Jhn10:5	Jhn10:5.t18	word	not	G1492	Jhn10:5.11		
 Jhn10:5	Jhn10:5.t19	word	recognize	G1492	Jhn10:5.11		
 Jhn10:5	Jhn10:5.t20	word	[his]	G5456	None		
-Jhn10:5	Jhn10:5.t21	word	voice	G5456	Jhn10:5.16		
+Jhn10:5	Jhn10:5.t21	word	voice.”	G5456	Jhn10:5.16		
 Jhn10:6	Jhn10:6.t1	Paragraph Start					
 Jhn10:6	Jhn10:6.t2	word	Jesus	G2424	Jhn10:6.07		
 Jhn10:6	Jhn10:6.t3	word	spoke	G2036	Jhn10:6.04		
@@ -270,10 +270,10 @@ Jhn10:12	Jhn10:12.t34	word	and	G2532	Jhn10:12.29
 Jhn10:12	Jhn10:12.t35	word	scatters	G4650	Jhn10:12.30		
 Jhn10:12	Jhn10:12.t36	word	[the	G4650	None		
 Jhn10:12	Jhn10:12.t37	word	flock].	G4650	None		
-Jhn10:13	Jhn10:13.t1	word	The	G3754			Jhn10:13.01+Jhn10:13.13
+Jhn10:13	Jhn10:13.t1	word	[The	G3754			Jhn10:13.01+Jhn10:13.13
 Jhn10:13	Jhn10:13.t2	word	man	G3754	Jhn10:13.05		
 Jhn10:13	Jhn10:13.t3	word	runs	G3754	Jhn10:13.05		
-Jhn10:13	Jhn10:13.t4	word	away	G3754	Jhn10:13.05		
+Jhn10:13	Jhn10:13.t4	word	away]	G3754	Jhn10:13.05		
 Jhn10:13	Jhn10:13.t5	word	because	G3754	Jhn10:13.05		
 Jhn10:13	Jhn10:13.t6	word	he	G1510	Jhn10:13.07		
 Jhn10:13	Jhn10:13.t7	word	is	G1510	Jhn10:13.07		
@@ -500,7 +500,7 @@ Jhn10:24	Jhn10:24.t4	word	gathered	G2944	Jhn10:24.01
 Jhn10:24	Jhn10:24.t5	word	around	G2944	Jhn10:24.01		
 Jhn10:24	Jhn10:24.t6	word	Him	G846	Jhn10:24.03		
 Jhn10:24	Jhn10:24.t7	word	and	G2532	Jhn10:24.06		
-Jhn10:24	Jhn10:24.t8	word	demanded	G2036	Jhn10:24.20		
+Jhn10:24	Jhn10:24.t8	word	demanded,	G2036	Jhn10:24.20		
 Jhn10:24	Jhn10:24.t9	word	“How	G2193	Jhn10:24.09		
 Jhn10:24	Jhn10:24.t10	word	long	G2193	Jhn10:24.09		
 Jhn10:24	Jhn10:24.t11	word	will	G142	Jhn10:24.14		
@@ -524,7 +524,7 @@ Jhn10:25	Jhn10:25.t4	word	told	G2036	Jhn10:25.05
 Jhn10:25	Jhn10:25.t5	word	you,”	G4771	Jhn10:25.06		
 Jhn10:25	Jhn10:25.t6	End Text	</span>				
 Jhn10:25	Jhn10:25.t7	word	Jesus	G2424	Jhn10:25.04		
-Jhn10:25	Jhn10:25.t8	word	replied	G611	Jhn10:25.01		
+Jhn10:25	Jhn10:25.t8	word	replied,	G611	Jhn10:25.01		
 Jhn10:25	Jhn10:25.t9	Paragraph Start					
 Jhn10:25	Jhn10:25.t10	word	“but	G2532	Jhn10:25.07		
 Jhn10:25	Jhn10:25.t11	word	you	G4100	Jhn10:25.06		
@@ -576,7 +576,7 @@ Jhn10:28	Jhn10:28.t6	word	and	G2532	Jhn10:28.06
 Jhn10:28	Jhn10:28.t7	word	they	G622	Jhn10:28.09		
 Jhn10:28	Jhn10:28.t8	word	will	G622	Jhn10:28.09		
 Jhn10:28	Jhn10:28.t9	word	never	G622	Jhn10:28.09		
-Jhn10:28	Jhn10:28.t10	word	perish	G622	Jhn10:28.09		
+Jhn10:28	Jhn10:28.t10	word	perish.	G622	Jhn10:28.09		
 Jhn10:28	Jhn10:28.t11	word	No	G3756	Jhn10:28.14		
 Jhn10:28	Jhn10:28.t12	word	one	G5100	Jhn10:28.16		
 Jhn10:28	Jhn10:28.t13	word	can	G726	Jhn10:28.15		
@@ -629,7 +629,7 @@ Jhn10:31	Jhn10:31.t11	word	stone	G3034	Jhn10:31.08
 Jhn10:31	Jhn10:31.t12	word	Him.	G846	Jhn10:31.09		
 Jhn10:32	Jhn10:32.t1	word	[But]	G2424	None		
 Jhn10:32	Jhn10:32.t2	word	Jesus	G2424	Jhn10:32.04		
-Jhn10:32	Jhn10:32.t3	word	responded	G611	Jhn10:32.01		
+Jhn10:32	Jhn10:32.t3	word	responded,	G611	Jhn10:32.01		
 Jhn10:32	Jhn10:32.t4	Paragraph Start					
 Jhn10:32	Jhn10:32.t5	word	“I	G1166	Jhn10:32.08		
 Jhn10:32	Jhn10:32.t6	word	have	G1166	Jhn10:32.08		
@@ -651,7 +651,7 @@ Jhn10:32	Jhn10:32.t21	word	stone	G3034	Jhn10:32.19
 Jhn10:32	Jhn10:32.t22	word	Me?”	G1473	Jhn10:32.18		
 Jhn10:32	Jhn10:32.t23	End Text	</span>				
 Jhn10:33	Jhn10:33.t1	Paragraph Start					
-Jhn10:33	Jhn10:33.t2	word	We	G3034	Jhn10:33.10		
+Jhn10:33	Jhn10:33.t2	word	“We	G3034	Jhn10:33.10		
 Jhn10:33	Jhn10:33.t3	word	are	G3034	Jhn10:33.10		
 Jhn10:33	Jhn10:33.t4	word	not	G3034	Jhn10:33.10		
 Jhn10:33	Jhn10:33.t5	word	stoning	G3034	Jhn10:33.10		
@@ -662,7 +662,7 @@ Jhn10:33	Jhn10:33.t9	word	good	G2570	Jhn10:33.07
 Jhn10:33	Jhn10:33.t10	word	work,”	G2041	Jhn10:33.08		
 Jhn10:33	Jhn10:33.t11	word	said	G611	Jhn10:33.01		
 Jhn10:33	Jhn10:33.t12	word	the	G3588			Jhn10:33.03
-Jhn10:33	Jhn10:33.t13	word	Jews	G2453	Jhn10:33.04		
+Jhn10:33	Jhn10:33.t13	word	Jews,	G2453	Jhn10:33.04		
 Jhn10:33	Jhn10:33.t14	word	“but	G235	Jhn10:33.12		
 Jhn10:33	Jhn10:33.t15	word	for	G4012	Jhn10:33.13		
 Jhn10:33	Jhn10:33.t16	word	blasphemy,	G988	Jhn10:33.14		
@@ -680,7 +680,7 @@ Jhn10:33	Jhn10:33.t27	word	be	G4160	Jhn10:33.20
 Jhn10:33	Jhn10:33.t28	word	God.”	G2316	Jhn10:33.22		
 Jhn10:34	Jhn10:34.t1	Paragraph Start					
 Jhn10:34	Jhn10:34.t2	word	Jesus	G2424	Jhn10:34.04		
-Jhn10:34	Jhn10:34.t3	word	replied	G611	Jhn10:34.01		
+Jhn10:34	Jhn10:34.t3	word	replied,	G611	Jhn10:34.01		
 Jhn10:34	Jhn10:34.t4	Paragraph Start					
 Jhn10:34	Jhn10:34.t5	word	“Is	G1510	Jhn10:34.06		
 Jhn10:34	Jhn10:34.t6	word	it	G1510	Jhn10:34.06		
@@ -715,11 +715,11 @@ Jhn10:35	Jhn10:35.t15	word	Scripture	G1124	Jhn10:35.17
 Jhn10:35	Jhn10:35.t16	word	cannot	G1410	Jhn10:35.14		
 Jhn10:35	Jhn10:35.t17	word	be	G3089	Jhn10:35.15		
 Jhn10:35	Jhn10:35.t18	word	broken—	G3089	Jhn10:35.15		
-Jhn10:36	Jhn10:36.t1	word	then	G3739	Jhn10:36.01		
+Jhn10:36	Jhn10:36.t1	word	[then	G3739	Jhn10:36.01		
 Jhn10:36	Jhn10:36.t2	word	what	G3739	Jhn10:36.01		
 Jhn10:36	Jhn10:36.t3	word	about	G3739	Jhn10:36.01		
 Jhn10:36	Jhn10:36.t4	word	the	G3739			Jhn10:36.02+Jhn10:36.08+Jhn10:36.17
-Jhn10:36	Jhn10:36.t5	word	One	G3739	Jhn10:36.01		
+Jhn10:36	Jhn10:36.t5	word	One]	G3739	Jhn10:36.01		
 Jhn10:36	Jhn10:36.t6	word	whom	G3739	Jhn10:36.01		
 Jhn10:36	Jhn10:36.t7	word	the	G3588			Jhn10:36.02+Jhn10:36.08+Jhn10:36.17
 Jhn10:36	Jhn10:36.t8	word	Father	G3962	Jhn10:36.03		

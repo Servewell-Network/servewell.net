@@ -18,7 +18,7 @@ Jos8:1	Jos8:1.t16	word	the	H3605			Jos8:1.21+Jos8:1.26+Jos8:1.37
 Jos8:1	Jos8:1.t17	word	whole	H3605	Jos8:1.18		
 Jos8:1	Jos8:1.t18	word	army	H4421	Jos8:1.22		
 Jos8:1	Jos8:1.t19	word	with	H5973	Jos8:1.15		
-Jos8:1	Jos8:1.t20	word	you	H5973	Jos8:1.15		
+Jos8:1	Jos8:1.t20	word	you,	H5973	Jos8:1.15		
 Jos8:1	Jos8:1.t21	word	and	H6965	Jos8:1.23		
 Jos8:1	Jos8:1.t22	word	go	H6965	Jos8:1.25		
 Jos8:1	Jos8:1.t23	word	up	H6965	Jos8:1.25		
@@ -186,7 +186,7 @@ Jos8:6	Jos8:6.t24	word	us	H6440	Jos8:6.19
 Jos8:6	Jos8:6.t25	word	as	H834	Jos8:6.21		
 Jos8:6	Jos8:6.t26	word	they	H834	Jos8:6.21		
 Jos8:6	Jos8:6.t27	word	did	H834	Jos8:6.21		
-Jos8:6	Jos8:6.t28	word	before	H834	Jos8:6.21		
+Jos8:6	Jos8:6.t28	word	before.’	H834	Jos8:6.21		
 Jos8:6	Jos8:6.t29	word	So	H5127	Jos8:6.24		
 Jos8:6	Jos8:6.t30	word	as	H5127	Jos8:6.25		
 Jos8:6	Jos8:6.t31	word	we	H5127	Jos8:6.25		
@@ -237,7 +237,7 @@ Jos8:8	Jos8:8.t19	word	I	H6680	Jos8:8.22
 Jos8:8	Jos8:8.t20	word	have	H6680	Jos8:8.22		
 Jos8:8	Jos8:8.t21	word	given	H6680	Jos8:8.22		
 Jos8:8	Jos8:8.t22	word	you	H6680	Jos8:8.22		
-Jos8:8	Jos8:8.t23	word	orders	H6680	Jos8:8.22		
+Jos8:8	Jos8:8.t23	word	orders.”	H6680	Jos8:8.22		
 Jos8:9	Jos8:9.t1	Paragraph Start					
 Jos8:9	Jos8:9.t2	word	So	H3091	Jos8:9.1		
 Jos8:9	Jos8:9.t3	word	Joshua	H3091	Jos8:9.4		
@@ -677,7 +677,7 @@ Jos8:22	Jos8:22.t33	word	no	H1115	Jos8:22.30
 Jos8:22	Jos8:22.t34	word	survivor	H8300	Jos8:22.35		
 Jos8:22	Jos8:22.t35	word	or	H6412	Jos8:22.36		
 Jos8:22	Jos8:22.t36	word	fugitive	H6412	Jos8:22.37		
-Jos8:22	Jos8:22.t37	word	remained	H7604	Jos8:22.31		
+Jos8:22	Jos8:22.t37	word	remained.	H7604	Jos8:22.31		
 Jos8:23	Jos8:23.t1	word	But	H853	Jos8:23.1		
 Jos8:23	Jos8:23.t2	word	they	H8610	Jos8:23.7		
 Jos8:23	Jos8:23.t3	word	took	H8610	Jos8:23.7		

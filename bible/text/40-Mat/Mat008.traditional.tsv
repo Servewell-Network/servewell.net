@@ -32,7 +32,7 @@ Mat8:2	Mat8:2.t16	word	You	G1410	Mat8:2.11
 Mat8:2	Mat8:2.t17	word	can	G1410	Mat8:2.11		
 Mat8:2	Mat8:2.t18	word	make	G2511	Mat8:2.13		
 Mat8:2	Mat8:2.t19	word	me	G2511	Mat8:2.13		
-Mat8:2	Mat8:2.t20	word	clean	G2511	Mat8:2.13		
+Mat8:2	Mat8:2.t20	word	clean.”	G2511	Mat8:2.13		
 Mat8:3	Mat8:3.t1	Paragraph Start					
 Mat8:3	Mat8:3.t2	word	[Jesus]	G1614	None		
 Mat8:3	Mat8:3.t3	word	reached	G1614	Mat8:3.02		
@@ -436,7 +436,7 @@ Mat8:19	Mat8:19.t17	word	You	G565	Mat8:19.12
 Mat8:19	Mat8:19.t18	word	go.”	G565	Mat8:19.12		
 Mat8:20	Mat8:20.t1	Paragraph Start					
 Mat8:20	Mat8:20.t2	word	Jesus	G2424	Mat8:20.05		
-Mat8:20	Mat8:20.t3	word	replied	G3004	Mat8:20.02		
+Mat8:20	Mat8:20.t3	word	replied,	G3004	Mat8:20.02		
 Mat8:20	Mat8:20.t4	Paragraph Start					
 Mat8:20	Mat8:20.t5	word	“Foxes	G258	Mat8:20.07		
 Mat8:20	Mat8:20.t6	word	have	G2192	Mat8:20.09		
@@ -466,7 +466,7 @@ Mat8:21	Mat8:21.t2	word	Another	G2087	Mat8:21.01
 Mat8:21	Mat8:21.t3	word	of	G846	Mat8:21.03		
 Mat8:21	Mat8:21.t4	word	His	G846	Mat8:21.05		
 Mat8:21	Mat8:21.t5	word	disciples	G3101	Mat8:21.04		
-Mat8:21	Mat8:21.t6	word	requested	G2036	Mat8:21.06		
+Mat8:21	Mat8:21.t6	word	requested,	G2036	Mat8:21.06		
 Mat8:21	Mat8:21.t7	word	“Lord,	G2962	Mat8:21.08		
 Mat8:21	Mat8:21.t8	word	first	G4412	Mat8:21.11		
 Mat8:21	Mat8:21.t9	word	let	G2010	Mat8:21.09		
@@ -670,7 +670,7 @@ Mat8:31	Mat8:31.t1	word	So	G1161	Mat8:31.02
 Mat8:31	Mat8:31.t2	word	the	G3588			Mat8:31.01+Mat8:31.14+Mat8:31.16
 Mat8:31	Mat8:31.t3	word	demons	G1142	Mat8:31.03		
 Mat8:31	Mat8:31.t4	word	begged	G3870	Mat8:31.04		
-Mat8:31	Mat8:31.t5	word	[Jesus]	G846	None		
+Mat8:31	Mat8:31.t5	word	[Jesus],	G846	None		
 Mat8:31	Mat8:31.t6	word	“If	G1487	Mat8:31.07		
 Mat8:31	Mat8:31.t7	word	You	G1544	Mat8:31.08		
 Mat8:31	Mat8:31.t8	word	drive	G1544	Mat8:31.08		

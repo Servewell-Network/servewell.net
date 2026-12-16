@@ -3,7 +3,7 @@ Gen40:1	Gen40:1.t1	Heading	The Cupbearer and the Baker
 Gen40:1	Gen40:1.t2	Paragraph Start					
 Gen40:1	Gen40:1.t3	word	Some	H310	Gen40:1.3		
 Gen40:1	Gen40:1.t4	word	time	H310	Gen40:1.3		
-Gen40:1	Gen40:1.t5	word	later	H310	Gen40:1.3		
+Gen40:1	Gen40:1.t5	word	later,	H310	Gen40:1.3		
 Gen40:1	Gen40:1.t6	word	the	H4428			Gen40:1.4+Gen40:1.6+Gen40:1.14
 Gen40:1	Gen40:1.t7	word	king’s	H4428	Gen40:1.10		
 Gen40:1	Gen40:1.t8	word	cupbearer	H4945	Gen40:1.9		
@@ -90,7 +90,7 @@ Gen40:5	Gen40:5.t13	word	being	H631	Gen40:5.27
 Gen40:5	Gen40:5.t14	word	held	H631	Gen40:5.27		
 Gen40:5	Gen40:5.t15	word	in	H1004	Gen40:5.28		
 Gen40:5	Gen40:5.t16	word	the	H1004			Gen40:5.17+Gen40:5.20+Gen40:5.30
-Gen40:5	Gen40:5.t17	word	prison	H1004	Gen40:5.31		
+Gen40:5	Gen40:5.t17	word	prison—	H1004	Gen40:5.31		
 Gen40:5	Gen40:5.t18	word	had	H2492	Gen40:5.2		
 Gen40:5	Gen40:5.t19	word	a	H2492			Gen40:5.17+Gen40:5.20+Gen40:5.30
 Gen40:5	Gen40:5.t20	word	dream	H2492	Gen40:5.2		
@@ -148,7 +148,7 @@ Gen40:8	Gen40:8.t1	Paragraph Start
 Gen40:8	Gen40:8.t2	word	“We	H2472	Gen40:8.6		
 Gen40:8	Gen40:8.t3	word	both	H2472	Gen40:8.5		
 Gen40:8	Gen40:8.t4	word	had	H2472	Gen40:8.5		
-Gen40:8	Gen40:8.t5	word	dreams	H2472	Gen40:8.5		
+Gen40:8	Gen40:8.t5	word	dreams,”	H2472	Gen40:8.5		
 Gen40:8	Gen40:8.t6	word	they	H559	Gen40:8.2		
 Gen40:8	Gen40:8.t7	word	replied,	H559	Gen40:8.2		
 Gen40:8	Gen40:8.t8	word	“but	H369	Gen40:8.9		
@@ -173,7 +173,7 @@ Gen40:8	Gen40:8.t26	word	God?	H430	Gen40:8.20
 Gen40:8	Gen40:8.t27	word	Tell	H5608	Gen40:8.22		
 Gen40:8	Gen40:8.t28	word	me	H5608	Gen40:8.22		
 Gen40:8	Gen40:8.t29	word	your	H5608	Gen40:8.22		
-Gen40:8	Gen40:8.t30	word	dreams	H5608	Gen40:8.22		
+Gen40:8	Gen40:8.t30	word	dreams.”	H5608	Gen40:8.22		
 Gen40:9	Gen40:9.t1	Paragraph Start					
 Gen40:9	Gen40:9.t2	word	So	H8269	Gen40:9.1		
 Gen40:9	Gen40:9.t3	word	the	H8269			Gen40:9.5
@@ -182,7 +182,7 @@ Gen40:9	Gen40:9.t5	word	cupbearer	H4945	Gen40:9.6
 Gen40:9	Gen40:9.t6	word	told	H5608	Gen40:9.2		
 Gen40:9	Gen40:9.t7	word	Joseph	H3130	Gen40:9.12		
 Gen40:9	Gen40:9.t8	word	his	H2472	Gen40:9.10		
-Gen40:9	Gen40:9.t9	word	dream	H2472	Gen40:9.9		
+Gen40:9	Gen40:9.t9	word	dream:	H2472	Gen40:9.9		
 Gen40:9	Gen40:9.t10	word	“In	H2472	Gen40:9.15		
 Gen40:9	Gen40:9.t11	word	my	H2472	Gen40:9.19		
 Gen40:9	Gen40:9.t12	word	dream	H2472	Gen40:9.9		
@@ -434,7 +434,7 @@ Gen40:20	Gen40:20.t5	word	day,	H3117	Gen40:20.5
 Gen40:20	Gen40:20.t6	word	which	H6547	Gen40:20.12		
 Gen40:20	Gen40:20.t7	word	was	H6547	Gen40:20.12		
 Gen40:20	Gen40:20.t8	word	Pharaoh’s	H6547	Gen40:20.12		
-Gen40:20	Gen40:20.t9	word	birthday	H3117	Gen40:20.8		
+Gen40:20	Gen40:20.t9	word	birthday,	H3117	Gen40:20.8		
 Gen40:20	Gen40:20.t10	word	he	H6213	Gen40:20.14		
 Gen40:20	Gen40:20.t11	word	held	H6213	Gen40:20.14		
 Gen40:20	Gen40:20.t12	word	a	H4960			Gen40:20.6+Gen40:20.28+Gen40:20.35

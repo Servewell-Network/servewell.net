@@ -270,7 +270,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa15:11	1Sa15:11.t5	word	have	H7586	1Sa15:11.7		
 1Sa15:11	1Sa15:11.t6	word	made	H7586	1Sa15:11.7		
 1Sa15:11	1Sa15:11.t7	word	Saul	H7586	1Sa15:11.7		
-1Sa15:11	1Sa15:11.t8	word	king	H4427	1Sa15:11.4		
+1Sa15:11	1Sa15:11.t8	word	king,	H4427	1Sa15:11.4		
 1Sa15:11	1Sa15:11.t9	word	for	H3588	1Sa15:11.10		
 1Sa15:11	1Sa15:11.t10	word	he	H7725	1Sa15:11.12		
 1Sa15:11	1Sa15:11.t11	word	has	H7725	1Sa15:11.12		
@@ -314,7 +314,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa15:12	1Sa15:12.t12	word	but	H5046	1Sa15:12.1		
 1Sa15:12	1Sa15:12.t13	word	[he]	H5046	None		
 1Sa15:12	1Sa15:12.t14	word	was	H5046	1Sa15:12.10		
-1Sa15:12	1Sa15:12.t15	word	told	H5046	1Sa15:12.10		
+1Sa15:12	1Sa15:12.t15	word	told,	H5046	1Sa15:12.10		
 1Sa15:12	1Sa15:12.t16	word	“Saul	H7586	1Sa15:12.6		
 1Sa15:12	1Sa15:12.t17	word	has	H935	1Sa15:12.15		
 1Sa15:12	1Sa15:12.t18	word	gone	H935	1Sa15:12.15		
@@ -428,7 +428,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa15:16	1Sa15:16.t18	word	“Tell	H1696	1Sa15:16.9		
 1Sa15:16	1Sa15:16.t19	word	me,”	H1696	1Sa15:16.17		
 1Sa15:16	1Sa15:16.t20	word	Saul	H559	1Sa15:16.6		
-1Sa15:16	1Sa15:16.t21	word	replied	H559	1Sa15:16.2		
+1Sa15:16	1Sa15:16.t21	word	replied.	H559	1Sa15:16.2		
 1Sa15:17	1Sa15:17.t1	Paragraph Start					
 1Sa15:17	1Sa15:17.t2	word	And	H8050	1Sa15:17.1		
 1Sa15:17	1Sa15:17.t3	word	Samuel	H8050	1Sa15:17.3		
@@ -483,7 +483,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa15:18	1Sa15:18.t21	word	have	H3615	1Sa15:18.24		
 1Sa15:18	1Sa15:18.t22	word	wiped	H3615	1Sa15:18.24		
 1Sa15:18	1Sa15:18.t23	word	them	H3615	1Sa15:18.24		
-1Sa15:18	1Sa15:18.t24	word	out	H3615	1Sa15:18.24		
+1Sa15:18	1Sa15:18.t24	word	out.’	H3615	1Sa15:18.24		
 1Sa15:19	1Sa15:19.t1	word	So	H4100	1Sa15:19.1		
 1Sa15:19	1Sa15:19.t2	word	why	H4100	1Sa15:19.3		
 1Sa15:19	1Sa15:19.t3	word	did	H3808	1Sa15:19.4		

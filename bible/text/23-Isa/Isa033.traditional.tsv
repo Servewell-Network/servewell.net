@@ -12,7 +12,7 @@ Isa33:1	Isa33:1.t10	Paragraph Start
 Isa33:1	Isa33:1.t11	word	O	H898	Isa33:1.8		
 Isa33:1	Isa33:1.t12	word	traitor	H898	Isa33:1.8		
 Isa33:1	Isa33:1.t13	word	never	H3808	Isa33:1.10		
-Isa33:1	Isa33:1.t14	word	betrayed	H898	Isa33:1.12		
+Isa33:1	Isa33:1.t14	word	betrayed!	H898	Isa33:1.12		
 Isa33:1	Isa33:1.t15	Paragraph Start					
 Isa33:1	Isa33:1.t16	word	When	H8552	Isa33:1.15		
 Isa33:1	Isa33:1.t17	word	you	H8552	Isa33:1.17		
@@ -34,7 +34,7 @@ Isa33:1	Isa33:1.t32	Paragraph Start
 Isa33:1	Isa33:1.t33	word	you	H898	Isa33:1.25		
 Isa33:1	Isa33:1.t34	word	will	H898	Isa33:1.25		
 Isa33:1	Isa33:1.t35	word	be	H898	Isa33:1.25		
-Isa33:1	Isa33:1.t36	word	betrayed	H898	Isa33:1.25		
+Isa33:1	Isa33:1.t36	word	betrayed.	H898	Isa33:1.25		
 Isa33:2	Isa33:2.t1	Paragraph Start					
 Isa33:2	Isa33:2.t2	word	O	H3068	Isa33:2.1		
 Isa33:2	Isa33:2.t3	word	LORD,	H3068	Isa33:2.1		
@@ -444,7 +444,7 @@ Isa33:19	Isa33:19.t11	word	people	H5971	Isa33:19.7
 Isa33:19	Isa33:19.t12	word	whose	H8193	Isa33:19.9		
 Isa33:19	Isa33:19.t13	word	speech	H8193	Isa33:19.9		
 Isa33:19	Isa33:19.t14	word	is	H6012	Isa33:19.8		
-Isa33:19	Isa33:19.t15	word	unintelligible	H6012	Isa33:19.8		
+Isa33:19	Isa33:19.t15	word	unintelligible,	H6012	Isa33:19.8		
 Isa33:19	Isa33:19.t16	Paragraph Start					
 Isa33:19	Isa33:19.t17	word	who	H3932	Isa33:19.12		
 Isa33:19	Isa33:19.t18	word	stammer	H3932	Isa33:19.12		
@@ -526,7 +526,7 @@ Isa33:21	Isa33:21.t24	word	galley	H590	Isa33:21.20
 Isa33:21	Isa33:21.t25	word	with	H7885	Isa33:21.22		
 Isa33:21	Isa33:21.t26	word	oars	H7885	Isa33:21.22		
 Isa33:21	Isa33:21.t27	word	will	H1980	Isa33:21.17		
-Isa33:21	Isa33:21.t28	word	row	H1980	Isa33:21.17		
+Isa33:21	Isa33:21.t28	word	row,	H1980	Isa33:21.17		
 Isa33:21	Isa33:21.t29	Paragraph Start					
 Isa33:21	Isa33:21.t30	word	and	H3808	Isa33:21.26		
 Isa33:21	Isa33:21.t31	word	no	H3808	Isa33:21.26		

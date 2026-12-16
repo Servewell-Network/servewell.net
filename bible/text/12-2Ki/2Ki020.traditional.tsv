@@ -19,7 +19,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki20:1	2Ki20:1.t18	word	to	H413	2Ki20:1.11		
 2Ki20:1	2Ki20:1.t19	word	him	H413	2Ki20:1.11		
 2Ki20:1	2Ki20:1.t20	word	and	H559	2Ki20:1.19		
-2Ki20:1	2Ki20:1.t21	word	said	H559	2Ki20:1.20		
+2Ki20:1	2Ki20:1.t21	word	said,	H559	2Ki20:1.20		
 2Ki20:1	2Ki20:1.t22	word	“This	H3541	2Ki20:1.23		
 2Ki20:1	2Ki20:1.t23	word	is	H3541	2Ki20:1.23		
 2Ki20:1	2Ki20:1.t24	word	what	H3541	2Ki20:1.23		
@@ -84,6 +84,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki20:3	2Ki20:3.t26	word	Hezekiah	H2396	2Ki20:3.27		
 2Ki20:3	2Ki20:3.t27	word	wept	H1058	2Ki20:3.26		
 2Ki20:3	2Ki20:3.t28	word	bitterly.	H1419	2Ki20:3.29		
+2Ki20:4	2Ki20:4.t18	Paragraph Start					
 2Ki20:4	2Ki20:4.t1	word	Before	H3808	2Ki20:4.4		
 2Ki20:4	2Ki20:4.t2	word	Isaiah	H3470	2Ki20:4.3		
 2Ki20:4	2Ki20:4.t3	word	had	H3318	2Ki20:4.5		
@@ -393,7 +394,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki20:13	2Ki20:13.t27	word	well	H1004	2Ki20:13.38		
 2Ki20:13	2Ki20:13.t28	word	as	H1004	2Ki20:13.38		
 2Ki20:13	2Ki20:13.t29	word	his	H1004	2Ki20:13.38		
-2Ki20:13	2Ki20:13.t30	word	armory	H1004	2Ki20:13.38		
+2Ki20:13	2Ki20:13.t30	word	armory—	H1004	2Ki20:13.38		
 2Ki20:13	2Ki20:13.t31	word	all	H3605	2Ki20:13.11		
 2Ki20:13	2Ki20:13.t32	word	that	H834	2Ki20:13.45		
 2Ki20:13	2Ki20:13.t33	word	was	H4672	2Ki20:13.46		

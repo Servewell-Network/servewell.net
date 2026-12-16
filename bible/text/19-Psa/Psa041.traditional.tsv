@@ -103,7 +103,7 @@ Psa41:5	Psa41:5.t2	word	My	H341	Psa41:5.2
 Psa41:5	Psa41:5.t3	word	enemies	H341	Psa41:5.1		
 Psa41:5	Psa41:5.t4	word	say	H559	Psa41:5.3		
 Psa41:5	Psa41:5.t5	word	with	H7451	Psa41:5.4		
-Psa41:5	Psa41:5.t6	word	malice	H7451	Psa41:5.4		
+Psa41:5	Psa41:5.t6	word	malice:	H7451	Psa41:5.4		
 Psa41:5	Psa41:5.t7	Paragraph Start					
 Psa41:5	Psa41:5.t8	word	“When	H4970	Psa41:5.7		
 Psa41:5	Psa41:5.t9	word	will	H4191	Psa41:5.8		
@@ -111,7 +111,7 @@ Psa41:5	Psa41:5.t10	word	he	H4191	Psa41:5.8
 Psa41:5	Psa41:5.t11	word	die	H4191	Psa41:5.8		
 Psa41:5	Psa41:5.t12	word	and	H6	Psa41:5.9		
 Psa41:5	Psa41:5.t13	word	be	H6	Psa41:5.10		
-Psa41:5	Psa41:5.t14	word	forgotten	H6	Psa41:5.10		
+Psa41:5	Psa41:5.t14	word	forgotten?”	H6	Psa41:5.10		
 Psa41:6	Psa41:6.t1	Paragraph Start					
 Psa41:6	Psa41:6.t2	word	My	H518	Psa41:6.2		
 Psa41:6	Psa41:6.t3	word	visitor	H518	Psa41:6.2		
@@ -173,7 +173,7 @@ Psa41:9	Psa41:9.t4	word	close	H376	Psa41:9.3
 Psa41:9	Psa41:9.t5	word	friend	H376	Psa41:9.3		
 Psa41:9	Psa41:9.t6	word	whom	H834	Psa41:9.7		
 Psa41:9	Psa41:9.t7	word	I	H982	Psa41:9.9		
-Psa41:9	Psa41:9.t8	word	trusted	H982	Psa41:9.9		
+Psa41:9	Psa41:9.t8	word	trusted,	H982	Psa41:9.9		
 Psa41:9	Psa41:9.t9	Paragraph Start					
 Psa41:9	Psa41:9.t10	word	the	H398	None		
 Psa41:9	Psa41:9.t11	word	one	H398	Psa41:9.12		

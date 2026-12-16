@@ -28,7 +28,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki9:1	2Ki9:1.t27	word	this	H2088	2Ki9:1.25		
 2Ki9:1	2Ki9:1.t28	word	flask	H6378	2Ki9:1.21		
 2Ki9:1	2Ki9:1.t29	word	of	H8081	2Ki9:1.23		
-2Ki9:1	2Ki9:1.t30	word	oil	H8081	2Ki9:1.23		
+2Ki9:1	2Ki9:1.t30	word	oil,	H8081	2Ki9:1.23		
 2Ki9:1	2Ki9:1.t31	word	and	H1980	2Ki9:1.29		
 2Ki9:1	2Ki9:1.t32	word	go	H1980	2Ki9:1.30		
 2Ki9:1	2Ki9:1.t33	word	to	H7418	2Ki9:1.31		
@@ -156,7 +156,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki9:6	2Ki9:6.t19	word	his	H7218	2Ki9:6.15		
 2Ki9:6	2Ki9:6.t20	word	head	H7218	2Ki9:6.14		
 2Ki9:6	2Ki9:6.t21	word	and	H559	2Ki9:6.16		
-2Ki9:6	2Ki9:6.t22	word	declared	H559	2Ki9:6.17		
+2Ki9:6	2Ki9:6.t22	word	declared,	H559	2Ki9:6.17		
 2Ki9:6	2Ki9:6.t23	word	“This	H3541	2Ki9:6.20		
 2Ki9:6	2Ki9:6.t24	word	is	H3541	2Ki9:6.20		
 2Ki9:6	2Ki9:6.t25	word	what	H3541	2Ki9:6.20		
@@ -303,7 +303,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki9:11	2Ki9:11.t10	word	his	H113	2Ki9:11.8		
 2Ki9:11	2Ki9:11.t11	word	master,	H113	2Ki9:11.7		
 2Ki9:11	2Ki9:11.t12	word	they	H559	2Ki9:11.10		
-2Ki9:11	2Ki9:11.t13	word	asked	H559	2Ki9:11.10		
+2Ki9:11	2Ki9:11.t13	word	asked,	H559	2Ki9:11.10		
 2Ki9:11	2Ki9:11.t14	word	“Is	H7965	2Ki9:11.14		
 2Ki9:11	2Ki9:11.t15	word	everything	H7965	2Ki9:11.14		
 2Ki9:11	2Ki9:11.t16	word	all	H7965	2Ki9:11.14		
@@ -445,7 +445,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki9:15	2Ki9:15.t26	word	against	H854	2Ki9:15.21		
 2Ki9:15	2Ki9:15.t27	word	Hazael	H2371	2Ki9:15.23		
 2Ki9:15	2Ki9:15.t28	word	their	H4428	2Ki9:15.5		
-2Ki9:15	2Ki9:15.t29	word	king	H4428	2Ki9:15.5		
+2Ki9:15	2Ki9:15.t29	word	king.)	H4428	2Ki9:15.5		
 2Ki9:15	2Ki9:15.t30	Paragraph Start					
 2Ki9:15	2Ki9:15.t31	word	So	H3058	2Ki9:15.28		
 2Ki9:15	2Ki9:15.t32	word	Jehu	H3058	2Ki9:15.28		

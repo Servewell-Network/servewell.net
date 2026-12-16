@@ -144,7 +144,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ch7:7	1Ch7:7.t12	word	heads	H7218	1Ch7:7.14		
 1Ch7:7	1Ch7:7.t13	word	of	H1	1Ch7:7.16		
 1Ch7:7	1Ch7:7.t14	word	their	H1	1Ch7:7.16		
-1Ch7:7	1Ch7:7.t15	word	families	H1	1Ch7:7.16		
+1Ch7:7	1Ch7:7.t15	word	families—	H1	1Ch7:7.16		
 1Ch7:7	1Ch7:7.t16	word	five	H2568	1Ch7:7.13		
 1Ch7:7	1Ch7:7.t17	word	[in	H2568	None		
 1Ch7:7	1Ch7:7.t18	word	all].	H2568	None		
@@ -189,7 +189,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ch7:9	1Ch7:9.t8	word	heads	H7218	1Ch7:9.7		
 1Ch7:9	1Ch7:9.t9	word	of	H1	1Ch7:9.8		
 1Ch7:9	1Ch7:9.t10	word	their	H1	1Ch7:9.10		
-1Ch7:9	1Ch7:9.t11	word	families	H1	1Ch7:9.9		
+1Ch7:9	1Ch7:9.t11	word	families—	H1	1Ch7:9.9		
 1Ch7:9	1Ch7:9.t12	word	20,200	H6242	1Ch7:9.13		
 1Ch7:9	1Ch7:9.t13	word	mighty	H1368	1Ch7:9.11		
 1Ch7:9	1Ch7:9.t14	word	men	H1368	1Ch7:9.11		
@@ -554,7 +554,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ch7:28	1Ch7:28.t28	word	far	H5704	1Ch7:28.29		
 1Ch7:28	1Ch7:28.t29	word	as	H5704	1Ch7:28.29		
 1Ch7:28	1Ch7:28.t30	word	Ayyah	H5804	1Ch7:28.31		
-1Ch7:28	1Ch7:28.t31	Footnotes	<i>Ayyah</i> is another name for </i>Gaza</i>; see also LXX.				
+1Ch7:28	1Ch7:28.t31	Footnotes	<i>Ayyah</i> is another name for <i>Gaza</i>; see also LXX.				
 1Ch7:28	1Ch7:28.t32	word	and	H1323	1Ch7:28.32		
 1Ch7:28	1Ch7:28.t33	word	its	H1323	1Ch7:28.34		
 1Ch7:28	1Ch7:28.t34	word	villages.	H1323	1Ch7:28.33		
@@ -565,10 +565,10 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ch7:29	1Ch7:29.t5	word	of	H4519	1Ch7:29.7		
 1Ch7:29	1Ch7:29.t6	word	Manasseh	H4519	1Ch7:29.7		
 1Ch7:29	1Ch7:29.t7	word	[were]	H1052	None		
-1Ch7:29	1Ch7:29.t8	word	Beth-shean	H1052	1Ch7:29.10		
+1Ch7:29	1Ch7:29.t8	word	Beth-shean,	H1052	1Ch7:29.10		
 1Ch7:29	1Ch7:29.t9	Footnotes	<i>Beth-shean</i> is a variant of <i>Beth-shan</i>; see 1 Samuel 31:10 and 2 Samuel 21:12.				
-1Ch7:29	1Ch7:29.t10	word	Taanach	H8590	1Ch7:29.14		
-1Ch7:29	1Ch7:29.t11	word	Megiddo	H4023	1Ch7:29.18		
+1Ch7:29	1Ch7:29.t10	word	Taanach,	H8590	1Ch7:29.14		
+1Ch7:29	1Ch7:29.t11	word	Megiddo,	H4023	1Ch7:29.18		
 1Ch7:29	1Ch7:29.t12	word	and	H1756	1Ch7:29.22		
 1Ch7:29	1Ch7:29.t13	word	Dor,	H1756	1Ch7:29.22		
 1Ch7:29	1Ch7:29.t14	word	together	H1323	1Ch7:29.24		
@@ -734,7 +734,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ch7:40	1Ch7:40.t27	word	men	H582	1Ch7:40.27		
 1Ch7:40	1Ch7:40.t28	word	fit	H4421	1Ch7:40.24		
 1Ch7:40	1Ch7:40.t29	word	for	H4421	1Ch7:40.24		
-1Ch7:40	1Ch7:40.t30	word	battle	H4421	1Ch7:40.24		
+1Ch7:40	1Ch7:40.t30	word	battle,	H4421	1Ch7:40.24		
 1Ch7:40	1Ch7:40.t31	word	recorded	H3187	1Ch7:40.19		
 1Ch7:40	1Ch7:40.t32	word	in	H3187	1Ch7:40.19		
 1Ch7:40	1Ch7:40.t33	word	their	H3187	1Ch7:40.19		

@@ -2,7 +2,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 Act22:1	Act22:1.t1	Heading	Paul’s Defense to the Crowd				
 Act22:1	Act22:1.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../acts/9.htm|>Acts 9:1–19</a>; <a href =|../acts/26.htm|>Acts 26:1–23</a>)</span>				
 Act22:1	Act22:1.t3	Paragraph Start					
-Act22:1	Act22:1.t4	word	Brothers	G80	Act22:1.02		
+Act22:1	Act22:1.t4	word	“Brothers	G80	Act22:1.02		
 Act22:1	Act22:1.t5	word	and	G2532	Act22:1.03		
 Act22:1	Act22:1.t6	word	fathers,	G3962	Act22:1.04		
 Act22:1	Act22:1.t7	word	listen	G191	Act22:1.05		
@@ -255,7 +255,7 @@ Act22:11	Act22:11.t6	word	the	G1565			Act22:11.06+Act22:11.08+Act22:11.13
 Act22:11	Act22:11.t7	word	light	G5457	Act22:11.09		
 Act22:11	Act22:11.t8	word	had	G1689	Act22:11.04		
 Act22:11	Act22:11.t9	word	blinded	G1689	Act22:11.04		
-Act22:11	Act22:11.t10	word	me	G1689	Act22:11.04		
+Act22:11	Act22:11.t10	word	me,	G1689	Act22:11.04		
 Act22:11	Act22:11.t11	word	my	G3588	Act22:11.06		
 Act22:11	Act22:11.t12	word	companions	G3588	Act22:11.06		
 Act22:11	Act22:11.t13	word	led	G5496	Act22:11.11		
@@ -294,7 +294,7 @@ Act22:13	Act22:13.t5	word	me.	G1473	Act22:13.03
 Act22:13	Act22:13.t6	word	‘Brother	G80	Act22:13.09		
 Act22:13	Act22:13.t7	word	Saul,’	G4549	Act22:13.08		
 Act22:13	Act22:13.t8	word	he	G2036	Act22:13.06		
-Act22:13	Act22:13.t9	word	said	G2036	Act22:13.06		
+Act22:13	Act22:13.t9	word	said,	G2036	Act22:13.06		
 Act22:13	Act22:13.t10	word	‘receive	G308	Act22:13.10		
 Act22:13	Act22:13.t11	word	your	G308	Act22:13.10		
 Act22:13	Act22:13.t12	word	sight.’	G308	Act22:13.10		
@@ -368,7 +368,7 @@ Act22:16	Act22:16.t18	word	on	G1941	Act22:16.12
 Act22:16	Act22:16.t19	word	His	G846	Act22:16.15		
 Act22:16	Act22:16.t20	word	name.’	G3686	Act22:16.14		
 Act22:17	Act22:17.t1	Paragraph Start					
-Act22:17	Act22:17.t2	word	Later	G1161	Act22:17.02		
+Act22:17	Act22:17.t2	word	Later,	G1161	Act22:17.02		
 Act22:17	Act22:17.t3	word	[when]	G1473	None		
 Act22:17	Act22:17.t4	word	I	G1473	Act22:17.14		
 Act22:17	Act22:17.t5	word	had	G5290	Act22:17.04		
@@ -415,7 +415,7 @@ Act22:19	Act22:19.t1	Paragraph Start
 Act22:19	Act22:19.t2	word	‘Lord,’	G2962	Act22:19.03		
 Act22:19	Act22:19.t3	word	I	G2504	Act22:19.07		
 Act22:19	Act22:19.t4	word	answered,	G2036	Act22:19.02		
-Act22:19	Act22:19.t5	word	they	G1987	Act22:19.04		
+Act22:19	Act22:19.t5	word	‘they	G1987	Act22:19.04		
 Act22:19	Act22:19.t6	word	know	G1987	Act22:19.05		
 Act22:19	Act22:19.t7	word	very	G1987	Act22:19.05		
 Act22:19	Act22:19.t8	word	well	G1987	Act22:19.05		
@@ -571,7 +571,7 @@ Act22:25	Act22:25.t15	word	the	G3588			Act22:25.05+Act22:25.09+Act22:25.12
 Act22:25	Act22:25.t16	word	centurion	G1543	Act22:25.11		
 Act22:25	Act22:25.t17	word	standing	G2476	Act22:25.10		
 Act22:25	Act22:25.t18	word	there,	G2476	Act22:25.10		
-Act22:25	Act22:25.t19	word	Is	G1832	Act22:25.19		
+Act22:25	Act22:25.t19	word	“Is	G1832	Act22:25.19		
 Act22:25	Act22:25.t20	word	it	G1832	Act22:25.19		
 Act22:25	Act22:25.t21	word	lawful	G1832	Act22:25.19		
 Act22:25	Act22:25.t22	word	for	G4771	Act22:25.20		
@@ -605,7 +605,7 @@ Act22:26	Act22:26.t18	word	to	G4160	Act22:26.13
 Act22:26	Act22:26.t19	word	do?”	G4160	Act22:26.13		
 Act22:26	Act22:26.t20	word	he	G3004	Act22:26.08		
 Act22:26	Act22:26.t21	word	said.	G3004	Act22:26.09		
-Act22:26	Act22:26.t22	word	This	G3778	Act22:26.17		
+Act22:26	Act22:26.t22	word	“This	G3778	Act22:26.17		
 Act22:26	Act22:26.t23	word	man	G444	Act22:26.16		
 Act22:26	Act22:26.t24	word	is	G1510	Act22:26.19		
 Act22:26	Act22:26.t25	word	a	G4514			Act22:26.03+Act22:26.06+Act22:26.14

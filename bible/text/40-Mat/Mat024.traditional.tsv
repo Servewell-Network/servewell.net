@@ -23,7 +23,7 @@ Mat24:1	Mat24:1.t21	word	out	G1925	Mat24:1.14
 Mat24:1	Mat24:1.t22	word	[its]	G2411	None		
 Mat24:1	Mat24:1.t23	word	buildings.	G3619	Mat24:1.17		
 Mat24:2	Mat24:2.t1	Paragraph Start					
-Mat24:2	Mat24:2.t2	word	Do	G991	Mat24:2.08		
+Mat24:2	Mat24:2.t2	word	“Do	G991	Mat24:2.08		
 Mat24:2	Mat24:2.t3	word	you	G991	Mat24:2.08		
 Mat24:2	Mat24:2.t4	word	see	G991	Mat24:2.08		
 Mat24:2	Mat24:2.t5	word	all	G3956	Mat24:2.10		
@@ -702,7 +702,7 @@ Mat24:33	Mat24:33.t20	word	door.	G2374	Mat24:33.13
 Mat24:34	Mat24:34.t1	word	Truly	G281	Mat24:34.01		
 Mat24:34	Mat24:34.t2	word	I	G3004	Mat24:34.02		
 Mat24:34	Mat24:34.t3	word	tell	G3004	Mat24:34.02		
-Mat24:34	Mat24:34.t4	word	you	G4771	Mat24:34.03		
+Mat24:34	Mat24:34.t4	word	you,	G4771	Mat24:34.03		
 Mat24:34	Mat24:34.t5	word	this	G3778	Mat24:34.10		
 Mat24:34	Mat24:34.t6	word	generation	G1074	Mat24:34.09		
 Mat24:34	Mat24:34.t7	word	{will}	G3756	None		
@@ -810,7 +810,7 @@ Mat24:39	Mat24:39.t9	word	and	G2532	Mat24:39.08
 Mat24:39	Mat24:39.t10	word	swept	G142	Mat24:39.09		
 Mat24:39	Mat24:39.t11	word	them	G142	Mat24:39.09		
 Mat24:39	Mat24:39.t12	word	all	G142	Mat24:39.09		
-Mat24:39	Mat24:39.t13	word	away	G142	Mat24:39.09		
+Mat24:39	Mat24:39.t13	word	away.	G142	Mat24:39.09		
 Mat24:39	Mat24:39.t14	word	So	G3779	Mat24:39.11		
 Mat24:39	Mat24:39.t15	word	will	G1510	Mat24:39.12		
 Mat24:39	Mat24:39.t16	word	it	G1510	Mat24:39.12		
@@ -971,7 +971,7 @@ Mat24:46	Mat24:46.t13	word	returns.	G2064	Mat24:46.06
 Mat24:47	Mat24:47.t1	word	Truly	G281	Mat24:47.01		
 Mat24:47	Mat24:47.t2	word	I	G3004	Mat24:47.02		
 Mat24:47	Mat24:47.t3	word	tell	G3004	Mat24:47.02		
-Mat24:47	Mat24:47.t4	word	you	G4771	Mat24:47.03		
+Mat24:47	Mat24:47.t4	word	you,	G4771	Mat24:47.03		
 Mat24:47	Mat24:47.t5	word	he	G2525	Mat24:47.10		
 Mat24:47	Mat24:47.t6	word	will	G2525	Mat24:47.10		
 Mat24:47	Mat24:47.t7	word	put	G2525	Mat24:47.10		

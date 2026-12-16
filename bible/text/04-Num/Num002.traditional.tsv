@@ -23,7 +23,7 @@ Num2:2	Num2:2.t11	word	at	H5048	Num2:2.2
 Num2:2	Num2:2.t12	word	a	H5048	None		
 Num2:2	Num2:2.t13	word	distance	H5048	Num2:2.16		
 Num2:2	Num2:2.t14	word	from	H5048	Num2:2.16		
-Num2:2	Num2:2.t15	word	it	H5048	Num2:2.16		
+Num2:2	Num2:2.t15	word	it,	H5048	Num2:2.16		
 Num2:2	Num2:2.t16	word	each	H376	Num2:2.1		
 Num2:2	Num2:2.t17	word	[man]	H376	None		
 Num2:2	Num2:2.t18	word	under	H5921	Num2:2.2		
@@ -233,7 +233,7 @@ Num2:16	Num2:16.t12	word	camp	H4264	Num2:16.6
 Num2:16	Num2:16.t13	word	of	H7205	Num2:16.7		
 Num2:16	Num2:16.t14	word	Reuben	H7205	Num2:16.7		
 Num2:16	Num2:16.t15	word	is	H3967	Num2:16.8		
-Num2:16	Num2:16.t16	word	151,450	H3967	Num2:16.8		
+Num2:16	Num2:16.t16	word	151,450;	H3967	Num2:16.8		
 Num2:16	Num2:16.t17	word	they	H5265	Num2:16.26		
 Num2:16	Num2:16.t18	word	shall	H5265	Num2:16.26		
 Num2:16	Num2:16.t19	word	set	H5265	Num2:16.26		
@@ -371,7 +371,7 @@ Num2:24	Num2:24.t12	word	camp	H4264	Num2:24.6
 Num2:24	Num2:24.t13	word	of	H669	Num2:24.7		
 Num2:24	Num2:24.t14	word	Ephraim	H669	Num2:24.7		
 Num2:24	Num2:24.t15	word	[is]	H3967	None		
-Num2:24	Num2:24.t16	word	108,100	H3967	Num2:24.8		
+Num2:24	Num2:24.t16	word	108,100;	H3967	Num2:24.8		
 Num2:24	Num2:24.t17	word	they	H5265	Num2:24.21		
 Num2:24	Num2:24.t18	word	shall	H5265	Num2:24.21		
 Num2:24	Num2:24.t19	word	set	H5265	Num2:24.21		

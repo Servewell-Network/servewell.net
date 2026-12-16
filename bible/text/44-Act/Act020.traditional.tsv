@@ -242,10 +242,10 @@ Act20:10	Act20:10.t16	word	be	G2350	Act20:10.11
 Act20:10	Act20:10.t17	word	alarmed!”	G2350	Act20:10.11		
 Act20:10	Act20:10.t18	word	he	G2036	Act20:10.09		
 Act20:10	Act20:10.t19	word	said.	G2036	Act20:10.09		
-Act20:10	Act20:10.t20	word	He	G846	Act20:10.15		
+Act20:10	Act20:10.t20	word	“He	G846	Act20:10.15		
 Act20:10	Act20:10.t21	word	is	G1510	Act20:10.18		
 Act20:10	Act20:10.t22	word	still	G5590	Act20:10.14		
-Act20:10	Act20:10.t23	word	alive	G5590	Act20:10.14		
+Act20:10	Act20:10.t23	word	alive!”	G5590	Act20:10.14		
 Act20:11	Act20:11.t1	Paragraph Start					
 Act20:11	Act20:11.t2	word	Then	G1161	Act20:11.02		
 Act20:11	Act20:11.t3	word	[Paul]	G305	None		
@@ -378,7 +378,7 @@ Act20:16	Act20:16.t24	word	to	G1096	Act20:16.26
 Act20:16	Act20:16.t25	word	reach	G1096	Act20:16.26		
 Act20:16	Act20:16.t26	word	Jerusalem,	G2414	Act20:16.28		
 Act20:16	Act20:16.t27	word	if	G1487	Act20:16.18		
-Act20:16	Act20:16.t28	word	possible	G1415	Act20:16.19		
+Act20:16	Act20:16.t28	word	possible,	G1415	Act20:16.19		
 Act20:16	Act20:16.t29	word	by	G3588	Act20:16.05		
 Act20:16	Act20:16.t30	word	the	G3588			Act20:16.03+Act20:16.06+Act20:16.14+Act20:16.22+Act20:16.24
 Act20:16	Act20:16.t31	word	day	G2250	Act20:16.23		
@@ -406,7 +406,7 @@ Act20:18	Act20:18.t4	word	came	G3854	Act20:18.03
 Act20:18	Act20:18.t5	word	to	G4314	Act20:18.04		
 Act20:18	Act20:18.t6	word	him,	G846	Act20:18.05		
 Act20:18	Act20:18.t7	word	he	G2036	Act20:18.06		
-Act20:18	Act20:18.t8	word	said	G2036	Act20:18.06		
+Act20:18	Act20:18.t8	word	said,	G2036	Act20:18.06		
 Act20:18	Act20:18.t9	word	“You	G4771	Act20:18.21		
 Act20:18	Act20:18.t10	word	know	G1987	Act20:18.09		
 Act20:18	Act20:18.t11	word	how	G4459	Act20:18.19		
@@ -552,7 +552,7 @@ Act20:24	Act20:24.t15	word	finish	G5048	Act20:24.13
 Act20:24	Act20:24.t16	word	my	G1473	Act20:24.11		
 Act20:24	Act20:24.t17	word	course	G1408	Act20:24.15		
 Act20:24	Act20:24.t18	word	and	G2532	Act20:24.19		
-Act20:24	Act20:24.t19	word	complete	G2532	Act20:24.19		
+Act20:24	Act20:24.t19	word	[complete]	G2532	Act20:24.19		
 Act20:24	Act20:24.t20	word	the	G3588			Act20:24.07+Act20:24.14+Act20:24.20+Act20:24.25+Act20:24.29+Act20:24.31+Act20:24.33
 Act20:24	Act20:24.t21	word	ministry	G1248	Act20:24.21		
 Act20:24	Act20:24.t22	word	I	G2983	Act20:24.23		
@@ -562,8 +562,8 @@ Act20:24	Act20:24.t25	word	from	G3844	Act20:24.24
 Act20:24	Act20:24.t26	word	the	G3588			Act20:24.07+Act20:24.14+Act20:24.20+Act20:24.25+Act20:24.29+Act20:24.31+Act20:24.33
 Act20:24	Act20:24.t27	word	Lord	G2962	Act20:24.26		
 Act20:24	Act20:24.t28	word	Jesus—	G2424	Act20:24.27		
-Act20:24	Act20:24.t29	word	the	G1263			Act20:24.07+Act20:24.14+Act20:24.20+Act20:24.25+Act20:24.29+Act20:24.31+Act20:24.33
-Act20:24	Act20:24.t30	word	ministry	G1263	Act20:24.21		
+Act20:24	Act20:24.t29	word	[the	G1263			Act20:24.07+Act20:24.14+Act20:24.20+Act20:24.25+Act20:24.29+Act20:24.31+Act20:24.33
+Act20:24	Act20:24.t30	word	ministry]	G1263	Act20:24.21		
 Act20:24	Act20:24.t31	word	of	G1263	Act20:24.09		
 Act20:24	Act20:24.t32	word	testifying	G1263	Act20:24.28		
 Act20:24	Act20:24.t33	word	to	G3588	Act20:24.28		

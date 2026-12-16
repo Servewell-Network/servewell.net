@@ -116,7 +116,7 @@ Act2:7	Act2:7.t3	word	and	G2532	Act2:7.04
 Act2:7	Act2:7.t4	word	amazed,	G2296	Act2:7.01		
 Act2:7	Act2:7.t5	word	they	G3004	Act2:7.01		
 Act2:7	Act2:7.t6	word	asked,	G3004	Act2:7.06		
-Act2:7	Act2:7.t7	word	Are	G1510	Act2:7.13		
+Act2:7	Act2:7.t7	word	“Are	G1510	Act2:7.13		
 Act2:7	Act2:7.t8	word	not	G3756	Act2:7.09		
 Act2:7	Act2:7.t9	word	all	G3956	Act2:7.03		
 Act2:7	Act2:7.t10	word	these	G3778	Act2:7.12		
@@ -281,10 +281,10 @@ Act2:16	Act2:16.t8	word	the	G3588			Act2:16.04+Act2:16.07
 Act2:16	Act2:16.t9	word	prophet	G4396	Act2:16.08		
 Act2:16	Act2:16.t10	word	Joel:	G2493	Act2:16.09		
 Act2:17	Act2:17.t1	Paragraph Start					
-Act2:17	Act2:17.t2	word	In	G1722	Act2:17.03		
+Act2:17	Act2:17.t2	word	‘In	G1722	Act2:17.03		
 Act2:17	Act2:17.t3	word	the	G3588			Act2:17.04+Act2:17.08+Act2:17.12+Act2:17.20+Act2:17.24+Act2:17.28+Act2:17.34
 Act2:17	Act2:17.t4	word	last	G2078	Act2:17.05		
-Act2:17	Act2:17.t5	word	days	G2250	Act2:17.06		
+Act2:17	Act2:17.t5	word	days,	G2250	Act2:17.06		
 Act2:17	Act2:17.t6	word	God	G2316	Act2:17.09		
 Act2:17	Act2:17.t7	word	says,	G3004	Act2:17.07		
 Act2:17	Act2:17.t8	Paragraph Start					
@@ -777,14 +777,14 @@ Act2:37	Act2:37.t17	word	and	G2532	Act2:37.11
 Act2:37	Act2:37.t18	word	the	G3588			Act2:37.04+Act2:37.09+Act2:37.12
 Act2:37	Act2:37.t19	word	other	G3062	Act2:37.13		
 Act2:37	Act2:37.t20	word	apostles,	G652	Act2:37.14		
-Act2:37	Act2:37.t21	word	Brothers,	G80	Act2:37.18		
+Act2:37	Act2:37.t21	word	“Brothers,	G80	Act2:37.18		
 Act2:37	Act2:37.t22	word	what	G5101	Act2:37.15		
 Act2:37	Act2:37.t23	word	shall	G4160	Act2:37.16		
 Act2:37	Act2:37.t24	word	we	G4160	Act2:37.16		
 Act2:37	Act2:37.t25	word	do?”	G4160	Act2:37.16		
 Act2:38	Act2:38.t1	Paragraph Start					
 Act2:38	Act2:38.t2	word	Peter	G4074	Act2:38.01		
-Act2:38	Act2:38.t3	word	replied	G5346	Act2:38.06		
+Act2:38	Act2:38.t3	word	replied,	G5346	Act2:38.06		
 Act2:38	Act2:38.t4	word	“Repent	G3340	Act2:38.05		
 Act2:38	Act2:38.t5	word	and	G2532	Act2:38.07		
 Act2:38	Act2:38.t6	word	be	G907	Act2:38.08		
@@ -851,7 +851,7 @@ Act2:40	Act2:40.t7	word	testified,	G1263	Act2:40.05
 Act2:40	Act2:40.t8	word	and	G2532	Act2:40.06		
 Act2:40	Act2:40.t9	word	he	G3870	Act2:40.05		
 Act2:40	Act2:40.t10	word	urged	G3870	Act2:40.07		
-Act2:40	Act2:40.t11	word	them	G846	Act2:40.08		
+Act2:40	Act2:40.t11	word	them,	G846	Act2:40.08		
 Act2:40	Act2:40.t12	word	“Be	G4982	Act2:40.10		
 Act2:40	Act2:40.t13	word	saved	G4982	Act2:40.10		
 Act2:40	Act2:40.t14	word	from	G575	Act2:40.11		
@@ -871,9 +871,9 @@ Act2:41	Act2:41.t10	word	three	G5153	Act2:41.18
 Act2:41	Act2:41.t11	word	thousand	G5153	Act2:41.18		
 Act2:41	Act2:41.t12	word	were	G4369	Act2:41.11		
 Act2:41	Act2:41.t13	word	added	G4369	Act2:41.11		
-Act2:41	Act2:41.t14	word	to	G4369	Act2:41.11		
+Act2:41	Act2:41.t14	word	[to	G4369	Act2:41.11		
 Act2:41	Act2:41.t15	word	the	G4369			Act2:41.01+Act2:41.06+Act2:41.13
-Act2:41	Act2:41.t16	word	believers	G4369	Act2:41.11		
+Act2:41	Act2:41.t16	word	believers]	G4369	Act2:41.11		
 Act2:41	Act2:41.t17	word	that	G1565	Act2:41.15		
 Act2:41	Act2:41.t18	word	day.	G2250	Act2:41.14		
 Act2:41	Act2:41.t19	Footnotes	Literally <i>about three thousand souls were added that day</i>				

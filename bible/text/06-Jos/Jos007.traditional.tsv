@@ -131,7 +131,7 @@ Jos7:3	Jos7:3.t42	word	out	H3021	Jos7:3.34
 Jos7:3	Jos7:3.t43	word	all	H3605	Jos7:3.40		
 Jos7:3	Jos7:3.t44	word	our	H5971	Jos7:3.43		
 Jos7:3	Jos7:3.t45	word	people	H5971	Jos7:3.43		
-Jos7:3	Jos7:3.t46	word	there	H8033	Jos7:3.36		
+Jos7:3	Jos7:3.t46	word	there.”	H8033	Jos7:3.36		
 Jos7:4	Jos7:4.t1	Paragraph Start					
 Jos7:4	Jos7:4.t2	word	So	H7969	Jos7:4.1		
 Jos7:4	Jos7:4.t3	word	about	H7969	Jos7:4.9		
@@ -322,7 +322,7 @@ Jos7:10	Jos7:10.t5	word	said	H559	Jos7:10.2
 Jos7:10	Jos7:10.t6	word	to	H413	Jos7:10.4		
 Jos7:10	Jos7:10.t7	word	Joshua,	H3091	Jos7:10.6		
 Jos7:10	Jos7:10.t8	word	“Stand	H6965	Jos7:10.7		
-Jos7:10	Jos7:10.t9	word	up	H6965	Jos7:10.7		
+Jos7:10	Jos7:10.t9	word	up!	H6965	Jos7:10.7		
 Jos7:10	Jos7:10.t10	word	Why	H4100	Jos7:10.11		
 Jos7:10	Jos7:10.t11	word	have	H859	Jos7:10.13		
 Jos7:10	Jos7:10.t12	word	you	H859	Jos7:10.13		
@@ -520,7 +520,7 @@ Jos7:15	Jos7:15.t10	word	to	H2764	Jos7:15.6
 Jos7:15	Jos7:15.t11	word	destruction	H2764	Jos7:15.6		
 Jos7:15	Jos7:15.t12	word	must	H8313	Jos7:15.7		
 Jos7:15	Jos7:15.t13	word	be	H8313	Jos7:15.7		
-Jos7:15	Jos7:15.t14	word	burned	H8313	Jos7:15.7		
+Jos7:15	Jos7:15.t14	word	burned,	H8313	Jos7:15.7		
 Jos7:15	Jos7:15.t15	word	along	H853	Jos7:15.12		
 Jos7:15	Jos7:15.t16	word	with	H853	Jos7:15.8		
 Jos7:15	Jos7:15.t17	word	all	H853	Jos7:15.15		
@@ -675,7 +675,7 @@ Jos7:20	Jos7:20.t2	word	“It	H546	Jos7:20.9
 Jos7:20	Jos7:20.t3	word	is	H546	Jos7:20.9		
 Jos7:20	Jos7:20.t4	word	true,”	H546	Jos7:20.9		
 Jos7:20	Jos7:20.t5	word	Achan	H5912	Jos7:20.3		
-Jos7:20	Jos7:20.t6	word	replied	H6030	Jos7:20.2		
+Jos7:20	Jos7:20.t6	word	replied,	H6030	Jos7:20.2		
 Jos7:20	Jos7:20.t7	word	“I	H595	Jos7:20.10		
 Jos7:20	Jos7:20.t8	word	have	H2398	Jos7:20.11		
 Jos7:20	Jos7:20.t9	word	sinned	H2398	Jos7:20.11		
@@ -819,7 +819,7 @@ Jos7:24	Jos7:24.t33	word	and	H3605	Jos7:24.56
 Jos7:24	Jos7:24.t34	word	everything	H3605	Jos7:24.66		
 Jos7:24	Jos7:24.t35	word	[else]	H3605	None		
 Jos7:24	Jos7:24.t36	word	he	H834	Jos7:24.2		
-Jos7:24	Jos7:24.t37	word	owned	H834	Jos7:24.61		
+Jos7:24	Jos7:24.t37	word	owned,	H834	Jos7:24.61		
 Jos7:24	Jos7:24.t38	word	and	H5927	Jos7:24.71		
 Jos7:24	Jos7:24.t39	word	brought	H5927	Jos7:24.72		
 Jos7:24	Jos7:24.t40	word	them	H5927	Jos7:24.72		

@@ -73,7 +73,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa7:3	1Sa7:3.t7	word	the	H1004			1Sa7:3.28+1Sa7:3.34
 1Sa7:3	1Sa7:3.t8	word	house	H1004	1Sa7:3.8		
 1Sa7:3	1Sa7:3.t9	word	of	H3478	1Sa7:3.8		
-1Sa7:3	1Sa7:3.t10	word	Israel	H3478	1Sa7:3.9		
+1Sa7:3	1Sa7:3.t10	word	Israel,	H3478	1Sa7:3.9		
 1Sa7:3	1Sa7:3.t11	word	“If	H518	1Sa7:3.12		
 1Sa7:3	1Sa7:3.t12	word	you	H859	1Sa7:3.19		
 1Sa7:3	1Sa7:3.t13	word	are	H7725	1Sa7:3.20		
@@ -408,7 +408,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa7:14	1Sa7:14.t8	word	the	H6430			1Sa7:14.3+1Sa7:14.38
 1Sa7:14	1Sa7:14.t9	word	Philistines	H6430	1Sa7:14.30		
 1Sa7:14	1Sa7:14.t10	word	had	H3947	1Sa7:14.6		
-1Sa7:14	1Sa7:14.t11	word	taken	H3947	1Sa7:14.6		
+1Sa7:14	1Sa7:14.t11	word	taken,	H3947	1Sa7:14.6		
 1Sa7:14	1Sa7:14.t12	word	were	H7725	1Sa7:14.2		
 1Sa7:14	1Sa7:14.t13	word	restored	H7725	1Sa7:14.2		
 1Sa7:14	1Sa7:14.t14	word	to	H3478	1Sa7:14.11		

@@ -216,7 +216,7 @@ Rev7:9	Rev7:9.t10	word	multitude	G3793	Rev7:9.06
 Rev7:9	Rev7:9.t11	word	too	G4183	Rev7:9.07		
 Rev7:9	Rev7:9.t12	word	large	G4183	Rev7:9.07		
 Rev7:9	Rev7:9.t13	word	to	G705	Rev7:9.09		
-Rev7:9	Rev7:9.t14	word	count	G705	Rev7:9.09		
+Rev7:9	Rev7:9.t14	word	count,	G705	Rev7:9.09		
 Rev7:9	Rev7:9.t15	word	from	G1537	Rev7:9.13		
 Rev7:9	Rev7:9.t16	word	every	G3956	Rev7:9.14		
 Rev7:9	Rev7:9.t17	word	nation	G1484	Rev7:9.15		
@@ -255,7 +255,7 @@ Rev7:10	Rev7:10.t6	word	a	G5456			Rev7:10.06+Rev7:10.08+Rev7:10.11+Rev7:10.14+Re
 Rev7:10	Rev7:10.t7	word	loud	G5456	Rev7:10.03		
 Rev7:10	Rev7:10.t8	word	voice:	G5456	Rev7:10.03		
 Rev7:10	Rev7:10.t9	Paragraph Start					
-Rev7:10	Rev7:10.t10	word	Salvation	G4991	Rev7:10.07		
+Rev7:10	Rev7:10.t10	word	“Salvation	G4991	Rev7:10.07		
 Rev7:10	Rev7:10.t11	word	to	G3588	Rev7:10.08		
 Rev7:10	Rev7:10.t12	word	our	G1473	Rev7:10.10		
 Rev7:10	Rev7:10.t13	word	God,	G2316	Rev7:10.09		
@@ -345,15 +345,15 @@ Rev7:13	Rev7:13.t21	word	they	G2064	Rev7:13.20
 Rev7:13	Rev7:13.t22	word	come	G2064	Rev7:13.20		
 Rev7:13	Rev7:13.t23	word	{from}?”	G2064	None		
 Rev7:14	Rev7:14.t1	Paragraph Start					
-Rev7:14	Rev7:14.t2	word	“Sir	G1473	Rev7:14.01		
+Rev7:14	Rev7:14.t2	word	“Sir,”	G1473	Rev7:14.01		
 Rev7:14	Rev7:14.t3	word	I	G2046	Rev7:14.02		
-Rev7:14	Rev7:14.t4	word	answered	G2046	Rev7:14.02		
+Rev7:14	Rev7:14.t4	word	answered,	G2046	Rev7:14.02		
 Rev7:14	Rev7:14.t5	word	“you	G4771	Rev7:14.06		
 Rev7:14	Rev7:14.t6	word	know.”	G1492	Rev7:14.07		
 Rev7:14	Rev7:14.t7	Paragraph Start					
 Rev7:14	Rev7:14.t8	word	[So]	G2532	None		
 Rev7:14	Rev7:14.t9	word	he	G2036	Rev7:14.09		
-Rev7:14	Rev7:14.t10	word	replied	G2036	Rev7:14.09		
+Rev7:14	Rev7:14.t10	word	replied,	G2036	Rev7:14.09		
 Rev7:14	Rev7:14.t11	word	“These	G3778	Rev7:14.11		
 Rev7:14	Rev7:14.t12	word	are	G1510	Rev7:14.12		
 Rev7:14	Rev7:14.t13	word	the	G3588			Rev7:14.13+Rev7:14.16+Rev7:14.18+Rev7:14.22+Rev7:14.30+Rev7:14.32
@@ -461,7 +461,7 @@ Rev7:17	Rev7:17.t14	word	their	G4165	Rev7:17.09
 Rev7:17	Rev7:17.t15	word	shepherd.	G4165	Rev7:17.09		
 Rev7:17	Rev7:17.t16	Footnotes	See Psalm 23:1.				
 Rev7:17	Rev7:17.t17	Paragraph Start					
-Rev7:17	Rev7:17.t18	word	He	G3594	Rev7:17.12		
+Rev7:17	Rev7:17.t18	word	‘He	G3594	Rev7:17.12		
 Rev7:17	Rev7:17.t19	word	will	G3594	Rev7:17.12		
 Rev7:17	Rev7:17.t20	word	lead	G3594	Rev7:17.12		
 Rev7:17	Rev7:17.t21	word	them	G846	Rev7:17.13		

@@ -68,8 +68,8 @@ Mrk15:4	Mrk15:4.t2	word	Then	G1161	Mrk15:4.02
 Mrk15:4	Mrk15:4.t3	word	Pilate	G4091	Mrk15:4.03		
 Mrk15:4	Mrk15:4.t4	word	questioned	G1905	Mrk15:4.05		
 Mrk15:4	Mrk15:4.t5	word	Him	G846	Mrk15:4.06		
-Mrk15:4	Mrk15:4.t6	word	again	G3825	Mrk15:4.04		
-Mrk15:4	Mrk15:4.t7	word	Have	G611	Mrk15:4.09		
+Mrk15:4	Mrk15:4.t6	word	again,	G3825	Mrk15:4.04		
+Mrk15:4	Mrk15:4.t7	word	“Have	G611	Mrk15:4.09		
 Mrk15:4	Mrk15:4.t8	word	You	G611	Mrk15:4.09		
 Mrk15:4	Mrk15:4.t9	word	no	G611	Mrk15:4.09		
 Mrk15:4	Mrk15:4.t10	word	answer?	G611	Mrk15:4.09		
@@ -693,7 +693,7 @@ Mrk15:36	Mrk15:36.t37	word	comes	G2064	Mrk15:36.17
 Mrk15:36	Mrk15:36.t38	word	to	G2507	Mrk15:36.19		
 Mrk15:36	Mrk15:36.t39	word	take	G2507	Mrk15:36.19		
 Mrk15:36	Mrk15:36.t40	word	Him	G2507	Mrk15:36.19		
-Mrk15:36	Mrk15:36.t41	word	down	G2507	Mrk15:36.19		
+Mrk15:36	Mrk15:36.t41	word	down.”	G2507	Mrk15:36.19		
 Mrk15:37	Mrk15:37.t1	Paragraph Start					
 Mrk15:37	Mrk15:37.t2	word	But	G1161	Mrk15:37.02		
 Mrk15:37	Mrk15:37.t3	word	Jesus	G2424	Mrk15:37.03		
@@ -823,7 +823,7 @@ Mrk15:42	Mrk15:42.t16	word	[the	G4315	None
 Mrk15:42	Mrk15:42.t17	word	day]	G4315	None		
 Mrk15:42	Mrk15:42.t18	word	before	G4315	Mrk15:42.10		
 Mrk15:42	Mrk15:42.t19	word	the	G4315	None		
-Mrk15:42	Mrk15:42.t20	word	Sabbath	G4315	Mrk15:42.10		
+Mrk15:42	Mrk15:42.t20	word	Sabbath),	G4315	Mrk15:42.10		
 Mrk15:43	Mrk15:43.t1	word	Joseph	G2501	Mrk15:43.02		
 Mrk15:43	Mrk15:43.t2	word	of	G575	Mrk15:43.16		
 Mrk15:43	Mrk15:43.t3	word	Arimathea,	G707	Mrk15:43.05		

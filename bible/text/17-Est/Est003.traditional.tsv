@@ -129,7 +129,7 @@ Est3:5	Est3:5.t10	word	down	H3766	Est3:5.8
 Est3:5	Est3:5.t11	word	or	H7812	Est3:5.10		
 Est3:5	Est3:5.t12	word	pay	H7812	Est3:5.10		
 Est3:5	Est3:5.t13	word	him	H7812	Est3:5.10		
-Est3:5	Est3:5.t14	word	homage	H7812	Est3:5.10		
+Est3:5	Est3:5.t14	word	homage,	H7812	Est3:5.10		
 Est3:5	Est3:5.t15	word	he	H2001	Est3:5.14		
 Est3:5	Est3:5.t16	word	was	H4390	Est3:5.14		
 Est3:5	Est3:5.t17	word	filled	H4390	Est3:5.14		
@@ -300,7 +300,7 @@ Est3:9	Est3:9.t30	word	those	H6213	Est3:9.22
 Est3:9	Est3:9.t31	word	who	H6213	Est3:9.22		
 Est3:9	Est3:9.t32	word	carry	H6213	Est3:9.22		
 Est3:9	Est3:9.t33	word	it	H6213	Est3:9.22		
-Est3:9	Est3:9.t34	word	out	H6213	Est3:9.22		
+Est3:9	Est3:9.t34	word	out.”	H6213	Est3:9.22		
 Est3:10	Est3:10.t1	Paragraph Start					
 Est3:10	Est3:10.t2	word	So	H4428	Est3:10.1		
 Est3:10	Est3:10.t3	word	the	H4428	Est3:10.3		
@@ -347,7 +347,7 @@ Est3:11	Est3:11.t17	word	with		Est3:11.10
 Est3:11	Est3:11.t18	word	them		Est3:11.11		
 Est3:11	Est3:11.t19	word	as	H5869	Est3:11.15		
 Est3:11	Est3:11.t20	word	you	H5869	Est3:11.11		
-Est3:11	Est3:11.t21	word	please	H5869	Est3:11.22		
+Est3:11	Est3:11.t21	word	please.”	H5869	Est3:11.22		
 Est3:12	Est3:12.t1	Paragraph Start					
 Est3:12	Est3:12.t2	word	On	H7969	Est3:12.10		
 Est3:12	Est3:12.t3	word	the	H7969			Est3:12.4+Est3:12.8+Est3:12.28+Est3:12.33+Est3:12.64+Est3:12.72
@@ -378,13 +378,13 @@ Est3:12	Est3:12.t27	word	the	H6346	Est3:12.33
 Est3:12	Est3:12.t28	word	governors	H6346	Est3:12.34		
 Est3:12	Est3:12.t29	word	of	H4082	Est3:12.26		
 Est3:12	Est3:12.t30	word	each	H4082	Est3:12.39		
-Est3:12	Est3:12.t31	word	province	H4082	Est3:12.39		
+Est3:12	Est3:12.t31	word	province,	H4082	Est3:12.39		
 Est3:12	Est3:12.t32	word	and	H8269	Est3:12.40		
 Est3:12	Est3:12.t33	word	the	H8269			Est3:12.4+Est3:12.8+Est3:12.28+Est3:12.33+Est3:12.64+Est3:12.72
 Est3:12	Est3:12.t34	word	officials	H8269	Est3:12.45		
 Est3:12	Est3:12.t35	word	of	H5971	Est3:12.37		
 Est3:12	Est3:12.t36	word	each	H5971	Est3:12.46		
-Est3:12	Est3:12.t37	word	people	H5971	Est3:12.46		
+Est3:12	Est3:12.t37	word	people,	H5971	Est3:12.46		
 Est3:12	Est3:12.t38	word	in	H3791	Est3:12.62		
 Est3:12	Est3:12.t39	word	the	H3791			Est3:12.4+Est3:12.8+Est3:12.28+Est3:12.33+Est3:12.64+Est3:12.72
 Est3:12	Est3:12.t40	word	script	H3791	Est3:12.53		
@@ -460,7 +460,7 @@ Est3:13	Est3:13.t44	word	of	H143	Est3:13.50
 Est3:13	Est3:13.t45	word	Adar,	H143	Est3:13.51		
 Est3:13	Est3:13.t46	word	the	H8147			Est3:13.6+Est3:13.13+Est3:13.26
 Est3:13	Est3:13.t47	word	twelfth	H8147	Est3:13.45		
-Est3:13	Est3:13.t48	word	month	H2320	Est3:13.44		
+Est3:13	Est3:13.t48	word	month.	H2320	Est3:13.44		
 Est3:14	Est3:14.t1	Paragraph Start					
 Est3:14	Est3:14.t2	word	A	H6572			Est3:14.2+Est3:14.17+Est3:14.24
 Est3:14	Est3:14.t3	word	copy	H6572	Est3:14.1		

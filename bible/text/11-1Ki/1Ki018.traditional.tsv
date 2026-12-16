@@ -145,7 +145,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki18:6	1Ki18:6.t5	word	the	H776	1Ki18:6.7		
 1Ki18:6	1Ki18:6.t6	word	land	H776	1Ki18:6.8		
 1Ki18:6	1Ki18:6.t7	word	to	H5674	1Ki18:6.9		
-1Ki18:6	1Ki18:6.t8	word	explore	H5674	1Ki18:6.10		
+1Ki18:6	1Ki18:6.t8	word	explore.	H5674	1Ki18:6.10		
 1Ki18:6	1Ki18:6.t9	word	Ahab	H256	1Ki18:6.14		
 1Ki18:6	1Ki18:6.t10	word	went	H1980	1Ki18:6.15		
 1Ki18:6	1Ki18:6.t11	word	one	H259	1Ki18:6.18		
@@ -764,11 +764,11 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki18:27	1Ki18:27.t21	word	in	H7879	1Ki18:27.22		
 1Ki18:27	1Ki18:27.t22	word	thought,	H7879	1Ki18:27.22		
 1Ki18:27	1Ki18:27.t23	word	or	H7873	1Ki18:27.26		
-1Ki18:27	1Ki18:27.t24	word	occupied	H7873	1Ki18:27.26		
+1Ki18:27	1Ki18:27.t24	word	occupied,	H7873	1Ki18:27.26		
 1Ki18:27	1Ki18:27.t25	word	or	H1870	1Ki18:27.32		
 1Ki18:27	1Ki18:27.t26	word	on	H1870	1Ki18:27.32		
 1Ki18:27	1Ki18:27.t27	word	a	H1870	None		
-1Ki18:27	1Ki18:27.t28	word	journey	H1870	1Ki18:27.32		
+1Ki18:27	1Ki18:27.t28	word	journey.	H1870	1Ki18:27.32		
 1Ki18:27	1Ki18:27.t29	word	Perhaps	H194	1Ki18:27.35		
 1Ki18:27	1Ki18:27.t30	word	he	H1931	1Ki18:27.37		
 1Ki18:27	1Ki18:27.t31	word	is	H1931	1Ki18:27.37		
@@ -799,6 +799,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki18:28	1Ki18:28.t20	word	gushed	H8210	1Ki18:28.18		
 1Ki18:28	1Ki18:28.t21	word	over	H5921	1Ki18:28.21		
 1Ki18:28	1Ki18:28.t22	word	them.	H5921	1Ki18:28.22		
+1Ki18:29	1Ki18:29.t27	Paragraph Start					
 1Ki18:29	1Ki18:29.t1	word	Midday	H5674	1Ki18:29.4		
 1Ki18:29	1Ki18:29.t2	word	passed,	H5674	1Ki18:29.4		
 1Ki18:29	1Ki18:29.t3	word	and	H5012	1Ki18:29.7		
@@ -1231,7 +1232,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki18:43	1Ki18:43.t22	word	“[There	H369	None		
 1Ki18:43	1Ki18:43.t23	word	is]	H369	None		
 1Ki18:43	1Ki18:43.t24	word	nothing	H369	1Ki18:43.20		
-1Ki18:43	1Ki18:43.t25	word	there	H369	1Ki18:43.20		
+1Ki18:43	1Ki18:43.t25	word	there.”	H369	1Ki18:43.20		
 1Ki18:43	1Ki18:43.t26	Paragraph Start					
 1Ki18:43	1Ki18:43.t27	word	Seven	H7651	1Ki18:43.25		
 1Ki18:43	1Ki18:43.t28	word	times	H6471	1Ki18:43.26		

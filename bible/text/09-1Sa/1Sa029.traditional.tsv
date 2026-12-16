@@ -55,7 +55,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa29:3	1Sa29:3.t12	word	Hebrews?”	H5680	1Sa29:3.7		
 1Sa29:3	1Sa29:3.t13	Paragraph Start					
 1Sa29:3	1Sa29:3.t14	word	Achish	H397	1Sa29:3.12		
-1Sa29:3	1Sa29:3.t15	word	replied	H559	1Sa29:3.11		
+1Sa29:3	1Sa29:3.t15	word	replied,	H559	1Sa29:3.11		
 1Sa29:3	1Sa29:3.t16	word	“Is	H2088	1Sa29:3.20		
 1Sa29:3	1Sa29:3.t17	word	this	H2088	1Sa29:3.20		
 1Sa29:3	1Sa29:3.t18	word	not	H3808	1Sa29:3.39		
@@ -105,7 +105,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa29:4	1Sa29:4.t11	word	Achish	H5921	1Sa29:4.3		
 1Sa29:4	1Sa29:4.t12	word	and	H559	1Sa29:4.7		
 1Sa29:4	1Sa29:4.t13	word	told	H559	1Sa29:4.8		
-1Sa29:4	1Sa29:4.t14	word	him		1Sa29:4.6		
+1Sa29:4	1Sa29:4.t14	word	him,		1Sa29:4.6		
 1Sa29:4	1Sa29:4.t15	word	“Send	H376	1Sa29:4.13		
 1Sa29:4	1Sa29:4.t16	word	that	H376	1Sa29:4.17		
 1Sa29:4	1Sa29:4.t17	word	man	H376	1Sa29:4.17		
@@ -311,7 +311,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa29:8	1Sa29:8.t40	word	king?”	H4428	1Sa29:8.39		
 1Sa29:9	1Sa29:9.t1	Paragraph Start					
 1Sa29:9	1Sa29:9.t2	word	Achish	H397	1Sa29:9.3		
-1Sa29:9	1Sa29:9.t3	word	replied	H6030	1Sa29:9.2		
+1Sa29:9	1Sa29:9.t3	word	replied,	H6030	1Sa29:9.2		
 1Sa29:9	1Sa29:9.t4	word	“I	H3045	1Sa29:9.9		
 1Sa29:9	1Sa29:9.t5	word	know	H3045	1Sa29:9.9		
 1Sa29:9	1Sa29:9.t6	word	that	H3588	1Sa29:9.10		
@@ -367,7 +367,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa29:10	1Sa29:10.t22	word	as	H7925	1Sa29:10.16		
 1Sa29:10	1Sa29:10.t23	word	it	H215	1Sa29:10.20		
 1Sa29:10	1Sa29:10.t24	word	is	H215	1Sa29:10.20		
-1Sa29:10	1Sa29:10.t25	word	light	H215	1Sa29:10.20		
+1Sa29:10	1Sa29:10.t25	word	light.”	H215	1Sa29:10.20		
 1Sa29:11	1Sa29:11.t1	Paragraph Start					
 1Sa29:11	1Sa29:11.t2	word	So	H1732	1Sa29:11.1		
 1Sa29:11	1Sa29:11.t3	word	David	H1732	1Sa29:11.3		

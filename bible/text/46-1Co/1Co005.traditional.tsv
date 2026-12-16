@@ -57,15 +57,15 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co5:3	1Co5:3.t3	word	I	G1473	1Co5:3.01		
 1Co5:3	1Co5:3.t4	word	am	G548	1Co5:3.05		
 1Co5:3	1Co5:3.t5	word	absent	G548	1Co5:3.05		
-1Co5:3	1Co5:3.t6	word	from	G548	1Co5:3.05		
-1Co5:3	1Co5:3.t7	word	you	G548	1Co5:3.05		
+1Co5:3	1Co5:3.t6	word	[from	G548	1Co5:3.05		
+1Co5:3	1Co5:3.t7	word	you]	G548	1Co5:3.05		
 1Co5:3	1Co5:3.t8	word	in	G4983	1Co5:3.07		
 1Co5:3	1Co5:3.t9	word	body,	G4983	1Co5:3.07		
 1Co5:3	1Co5:3.t10	word	I	G3918	1Co5:3.01		
 1Co5:3	1Co5:3.t11	word	am	G3918	1Co5:3.08		
 1Co5:3	1Co5:3.t12	word	present	G3918	1Co5:3.08		
 1Co5:3	1Co5:3.t13	word	[with	G3918	None		
-1Co5:3	1Co5:3.t14	word	you	G3918	1Co5:3.08		
+1Co5:3	1Co5:3.t14	word	you]	G3918	1Co5:3.08		
 1Co5:3	1Co5:3.t15	word	in	G4151	1Co5:3.11		
 1Co5:3	1Co5:3.t16	word	spirit,	G4151	1Co5:3.11		
 1Co5:3	1Co5:3.t17	word	and	G2919	1Co5:3.13		
@@ -230,7 +230,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co5:10	1Co5:10.t1	word	I	G3756	1Co5:10.02		
 1Co5:10	1Co5:10.t2	word	was	G3756	1Co5:10.02		
 1Co5:10	1Co5:10.t3	word	not	G3756	1Co5:10.02		
-1Co5:10	1Co5:10.t4	word	[including	G3843	None		
+1Co5:10	1Co5:10.t4	word	[including]	G3843	None		
 1Co5:10	1Co5:10.t5	word	the	G3588			1Co5:10.04+1Co5:10.06+1Co5:10.10+1Co5:10.20
 1Co5:10	1Co5:10.t6	word	sexually	G4205	1Co5:10.05		
 1Co5:10	1Co5:10.t7	word	immoral	G4205	1Co5:10.05		
@@ -308,7 +308,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co5:12	1Co5:12.t10	word	those	G3588	1Co5:12.09		
 1Co5:12	1Co5:12.t11	word	outside	G1854	1Co5:12.06		
 1Co5:12	1Co5:12.t12	word	[the	G1854	None		
-1Co5:12	1Co5:12.t13	word	church?	G1854	1Co5:12.06		
+1Co5:12	1Co5:12.t13	word	church]?	G1854	1Co5:12.06		
 1Co5:12	1Co5:12.t14	word	{Are}	G4771	None		
 1Co5:12	1Co5:12.t15	word	you	G4771	1Co5:12.11		
 1Co5:12	1Co5:12.t16	word	not	G3780	1Co5:12.08		
@@ -327,5 +327,5 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co5:13	1Co5:13.t9	word	[man]	G4190	None		
 1Co5:13	1Co5:13.t10	word	from	G1537	1Co5:13.11		
 1Co5:13	1Co5:13.t11	word	among	G4771	1Co5:13.12		
-1Co5:13	1Co5:13.t12	word	you	G4771	1Co5:13.12		
+1Co5:13	1Co5:13.t12	word	you.”	G4771	1Co5:13.12		
 1Co5:13	1Co5:13.t13	Footnotes	Literally <i>Expel the evil from among you</i>; Deuteronomy 13:5, 17:7, 19:19, 21:21, 22:21, 22:24, and 24:7				

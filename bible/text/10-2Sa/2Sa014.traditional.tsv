@@ -79,6 +79,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa14:3	2Sa14:3.t17	word	in	H6310	2Sa14:3.22		
 2Sa14:3	2Sa14:3.t18	word	her	H6310	2Sa14:3.24		
 2Sa14:3	2Sa14:3.t19	word	mouth.	H6310	2Sa14:3.23		
+2Sa14:4	2Sa14:4.t21	Paragraph Start					
 2Sa14:4	2Sa14:4.t1	word	When	H802	2Sa14:4.4		
 2Sa14:4	2Sa14:4.t2	word	the	H802	2Sa14:4.3		
 2Sa14:4	2Sa14:4.t3	word	woman	H802	2Sa14:4.4		
@@ -281,7 +282,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa14:10	2Sa14:10.t17	word	not	H3808	2Sa14:10.15		
 2Sa14:10	2Sa14:10.t18	word	trouble	H5060	2Sa14:10.20		
 2Sa14:10	2Sa14:10.t19	word	you		2Sa14:10.18		
-2Sa14:10	2Sa14:10.t20	word	again	H3254	2Sa14:10.18		
+2Sa14:10	2Sa14:10.t20	word	again!”	H3254	2Sa14:10.18		
 2Sa14:11	2Sa14:11.t1	Paragraph Start					
 2Sa14:11	2Sa14:11.t2	word	“Please,”	H4994	2Sa14:11.5		
 2Sa14:11	2Sa14:11.t3	word	she	H559	2Sa14:11.2		
@@ -827,7 +828,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa14:26	2Sa14:26.t17	word	hair	H3515	2Sa14:26.21		
 2Sa14:26	2Sa14:26.t18	word	got	H3515	2Sa14:26.21		
 2Sa14:26	2Sa14:26.t19	word	so	H3515	2Sa14:26.21		
-2Sa14:26	2Sa14:26.t20	word	heavy	H3515	2Sa14:26.21		
+2Sa14:26	2Sa14:26.t20	word	heavy—	H3515	2Sa14:26.21		
 2Sa14:26	2Sa14:26.t21	word	he	H8254	2Sa14:26.28		
 2Sa14:26	2Sa14:26.t22	word	would	H8254	2Sa14:26.28		
 2Sa14:26	2Sa14:26.t23	word	weigh	H8254	2Sa14:26.28		
@@ -964,7 +965,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa14:32	2Sa14:32.t1	Paragraph Start					
 2Sa14:32	2Sa14:32.t2	word	“Look,”	H2009	2Sa14:32.7		
 2Sa14:32	2Sa14:32.t3	word	said	H559	2Sa14:32.2		
-2Sa14:32	2Sa14:32.t4	word	Absalom	H53	2Sa14:32.3		
+2Sa14:32	2Sa14:32.t4	word	Absalom,	H53	2Sa14:32.3		
 2Sa14:32	2Sa14:32.t5	word	“I	H7971	2Sa14:32.35		
 2Sa14:32	2Sa14:32.t6	word	sent	H7971	2Sa14:32.8		
 2Sa14:32	2Sa14:32.t7	word	for	H413	2Sa14:32.4		

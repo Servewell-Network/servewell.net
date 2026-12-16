@@ -40,7 +40,7 @@ Dan9:2	Dan9:2.t10	word	understood	H995	Dan9:2.9
 Dan9:2	Dan9:2.t11	word	from	H5612	Dan9:2.11		
 Dan9:2	Dan9:2.t12	word	the	H5612			Dan9:2.13+Dan9:2.23
 Dan9:2	Dan9:2.t13	word	sacred	H5612	Dan9:2.11		
-Dan9:2	Dan9:2.t14	word	books	H5612	Dan9:2.11		
+Dan9:2	Dan9:2.t14	word	books,	H5612	Dan9:2.11		
 Dan9:2	Dan9:2.t15	word	according	H1697	Dan9:2.17		
 Dan9:2	Dan9:2.t16	word	to	H1697	Dan9:2.17		
 Dan9:2	Dan9:2.t17	word	the	H1697			Dan9:2.13+Dan9:2.23
@@ -171,7 +171,7 @@ Dan9:7	Dan9:7.t3	word	You,		Dan9:7.2
 Dan9:7	Dan9:7.t4	word	O	H136	Dan9:7.3		
 Dan9:7	Dan9:7.t5	word	Lord,	H136	Dan9:7.3		
 Dan9:7	Dan9:7.t6	word	[belongs]	H6666	None		
-Dan9:7	Dan9:7.t7	word	righteousness	H6666	Dan9:7.5		
+Dan9:7	Dan9:7.t7	word	righteousness,	H6666	Dan9:7.5		
 Dan9:7	Dan9:7.t8	word	but	H2088	Dan9:7.15		
 Dan9:7	Dan9:7.t9	word	this	H2088	Dan9:7.15		
 Dan9:7	Dan9:7.t10	word	day	H3117	Dan9:7.13		
@@ -560,7 +560,7 @@ Dan9:18	Dan9:18.t18	word	city	H5892	Dan9:18.18
 Dan9:18	Dan9:18.t19	word	that	H7121	Dan9:18.21		
 Dan9:18	Dan9:18.t20	word	bears	H7121	Dan9:18.21		
 Dan9:18	Dan9:18.t21	word	Your	H8034	Dan9:18.23		
-Dan9:18	Dan9:18.t22	word	name	H8034	Dan9:18.22		
+Dan9:18	Dan9:18.t22	word	name.	H8034	Dan9:18.22		
 Dan9:18	Dan9:18.t23	word	For	H3588	Dan9:18.26		
 Dan9:18	Dan9:18.t24	word	we	H587	Dan9:18.33		
 Dan9:18	Dan9:18.t25	word	are	H3808	Dan9:18.34		
@@ -825,7 +825,7 @@ Dan9:26	Dan9:26.t13	word	off	H3772	Dan9:26.8
 Dan9:26	Dan9:26.t14	word	and	H369	Dan9:26.10		
 Dan9:26	Dan9:26.t15	word	will	H369	Dan9:26.11		
 Dan9:26	Dan9:26.t16	word	have	H369	Dan9:26.11		
-Dan9:26	Dan9:26.t17	word	nothing	H369	Dan9:26.11		
+Dan9:26	Dan9:26.t17	word	nothing.	H369	Dan9:26.11		
 Dan9:26	Dan9:26.t18	Paragraph Start					
 Dan9:26	Dan9:26.t19	word	Then	H5971	Dan9:26.21		
 Dan9:26	Dan9:26.t20	word	the	H5971			Dan9:26.3+Dan9:26.15+Dan9:26.18+Dan9:26.23

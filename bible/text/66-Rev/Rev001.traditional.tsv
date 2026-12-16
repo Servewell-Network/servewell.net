@@ -2,9 +2,9 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 Rev1:1	Rev1:1.t1	Heading	Prologue				
 Rev1:1	Rev1:1.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../daniel/12.htm|>Daniel 12:1–13</a>)</span>				
 Rev1:1	Rev1:1.t3	Paragraph Start					
-Rev1:1	Rev1:1.t4	word	This	G602	Rev1:1.01		
+Rev1:1	Rev1:1.t4	word	[This	G602	Rev1:1.01		
 Rev1:1	Rev1:1.t5	word	is	G602	Rev1:1.01		
-Rev1:1	Rev1:1.t6	word	the	G602			Rev1:1.07+Rev1:1.10+Rev1:1.22+Rev1:1.25
+Rev1:1	Rev1:1.t6	word	the]	G602			Rev1:1.07+Rev1:1.10+Rev1:1.22+Rev1:1.25
 Rev1:1	Rev1:1.t7	word	revelation	G602	Rev1:1.01		
 Rev1:1	Rev1:1.t8	word	of	G2424	Rev1:1.02		
 Rev1:1	Rev1:1.t9	word	Jesus	G2424	Rev1:1.02		
@@ -68,8 +68,8 @@ Rev1:3	Rev1:3.t11	word	of	G3588	Rev1:3.09
 Rev1:3	Rev1:3.t12	word	[this]	G3588	None		
 Rev1:3	Rev1:3.t13	word	prophecy,	G4394	Rev1:3.10		
 Rev1:3	Rev1:3.t14	word	and	G2532	Rev1:3.04		
-Rev1:3	Rev1:3.t15	word	blessed	G2532	Rev1:3.04		
-Rev1:3	Rev1:3.t16	word	are	G2532	Rev1:3.04		
+Rev1:3	Rev1:3.t15	word	[blessed	G2532	Rev1:3.04		
+Rev1:3	Rev1:3.t16	word	are]	G2532	Rev1:3.04		
 Rev1:3	Rev1:3.t17	word	those	G3588	Rev1:3.05		
 Rev1:3	Rev1:3.t18	word	who	G3588	Rev1:3.05		
 Rev1:3	Rev1:3.t19	word	hear	G191	Rev1:3.06		
@@ -365,7 +365,7 @@ Rev1:13	Rev1:13.t13	word	dressed	G1746	Rev1:13.10
 Rev1:13	Rev1:13.t14	word	in	G1746	Rev1:13.10		
 Rev1:13	Rev1:13.t15	word	a	G1746			Rev1:13.04+Rev1:13.15
 Rev1:13	Rev1:13.t16	word	long	G1746	Rev1:13.10		
-Rev1:13	Rev1:13.t17	word	robe	G1746	Rev1:13.10		
+Rev1:13	Rev1:13.t17	word	robe,	G1746	Rev1:13.10		
 Rev1:13	Rev1:13.t18	word	with	G5552	Rev1:13.17		
 Rev1:13	Rev1:13.t19	word	a	G5552			Rev1:13.04+Rev1:13.15
 Rev1:13	Rev1:13.t20	word	golden	G5552	Rev1:13.18		

@@ -545,7 +545,7 @@ Lev4:20	Lev4:20.t11	word	bull	H6499	Lev4:20.9
 Lev4:20	Lev4:20.t12	word	for	H2403	Lev4:20.11		
 Lev4:20	Lev4:20.t13	word	the	H2403	Lev4:20.10		
 Lev4:20	Lev4:20.t14	word	sin	H2403	Lev4:20.11		
-Lev4:20	Lev4:20.t15	word	offering	H2403	Lev4:20.11		
+Lev4:20	Lev4:20.t15	word	offering;	H2403	Lev4:20.11		
 Lev4:20	Lev4:20.t16	word	in	H3651	Lev4:20.12		
 Lev4:20	Lev4:20.t17	word	this	H3651	Lev4:20.12		
 Lev4:20	Lev4:20.t18	word	way	H3651	Lev4:20.12		
@@ -623,7 +623,7 @@ Lev4:23	Lev4:23.t6	word	the	H2403	None
 Lev4:23	Lev4:23.t7	word	sin	H2403	Lev4:23.6		
 Lev4:23	Lev4:23.t8	word	he	H2398	Lev4:23.9		
 Lev4:23	Lev4:23.t9	word	has	H2398	Lev4:23.9		
-Lev4:23	Lev4:23.t10	word	committed	H2398	Lev4:23.9		
+Lev4:23	Lev4:23.t10	word	committed,	H2398	Lev4:23.9		
 Lev4:23	Lev4:23.t11	word	he	H935	Lev4:23.13		
 Lev4:23	Lev4:23.t12	word	must	H935	Lev4:23.13		
 Lev4:23	Lev4:23.t13	word	bring	H935	Lev4:23.13		
@@ -738,7 +738,7 @@ Lev4:26	Lev4:26.t27	word	and	H5545	Lev4:26.26
 Lev4:26	Lev4:26.t28	word	he	H5545	Lev4:26.27		
 Lev4:26	Lev4:26.t29	word	will	H5545	Lev4:26.27		
 Lev4:26	Lev4:26.t30	word	be	H5545	Lev4:26.27		
-Lev4:26	Lev4:26.t31	word	forgiven	H5545	Lev4:26.27		
+Lev4:26	Lev4:26.t31	word	forgiven.	H5545	Lev4:26.27		
 Lev4:27	Lev4:27.t1	Paragraph Start					
 Lev4:27	Lev4:27.t2	word	And	H518	Lev4:27.1		
 Lev4:27	Lev4:27.t3	word	if	H518	Lev4:27.2		
@@ -895,7 +895,7 @@ Lev4:31	Lev4:31.t45	word	and	H5545	Lev4:31.36
 Lev4:31	Lev4:31.t46	word	he	H5545	Lev4:31.37		
 Lev4:31	Lev4:31.t47	word	will	H5545	Lev4:31.37		
 Lev4:31	Lev4:31.t48	word	be	H5545	Lev4:31.37		
-Lev4:31	Lev4:31.t49	word	forgiven	H5545	Lev4:31.37		
+Lev4:31	Lev4:31.t49	word	forgiven.	H5545	Lev4:31.37		
 Lev4:32	Lev4:32.t1	Paragraph Start					
 Lev4:32	Lev4:32.t2	word	If,	H518	Lev4:32.2		
 Lev4:32	Lev4:32.t3	word	however,	H518	Lev4:32.2		
@@ -1041,4 +1041,5 @@ Lev4:35	Lev4:35.t53	word	and	H5545	Lev4:35.45
 Lev4:35	Lev4:35.t54	word	he	H5545	Lev4:35.46		
 Lev4:35	Lev4:35.t55	word	will	H5545	Lev4:35.46		
 Lev4:35	Lev4:35.t56	word	be	H5545	Lev4:35.46		
-Lev4:35	Lev4:35.t57	word	forgiven	H5545	Lev4:35.46		
+Lev4:35	Lev4:35.t57	word	forgiven.	H5545	Lev4:35.46		
+Lev4:35	Lev4:35.t59	End Text	[’’]				

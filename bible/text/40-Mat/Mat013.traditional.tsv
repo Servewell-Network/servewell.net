@@ -165,7 +165,7 @@ Mat13:10	Mat13:10.t7	word	came	G4334	Mat13:10.02
 Mat13:10	Mat13:10.t8	word	to	G4334	Mat13:10.02		
 Mat13:10	Mat13:10.t9	word	[Jesus]	G4334	None		
 Mat13:10	Mat13:10.t10	word	[and]	G2036	None		
-Mat13:10	Mat13:10.t11	word	asked	G2036	Mat13:10.05		
+Mat13:10	Mat13:10.t11	word	asked,	G2036	Mat13:10.05		
 Mat13:10	Mat13:10.t12	word	“Why	G1223	Mat13:10.07		
 Mat13:10	Mat13:10.t13	word	do	G2980	Mat13:10.11		
 Mat13:10	Mat13:10.t14	word	You	G2980	Mat13:10.11		
@@ -177,7 +177,7 @@ Mat13:10	Mat13:10.t19	word	in	G1722	Mat13:10.09
 Mat13:10	Mat13:10.t20	word	parables?”	G3850	Mat13:10.10		
 Mat13:11	Mat13:11.t1	Paragraph Start					
 Mat13:11	Mat13:11.t2	word	He	G611	Mat13:11.04		
-Mat13:11	Mat13:11.t3	word	replied	G611	Mat13:11.03		
+Mat13:11	Mat13:11.t3	word	replied,	G611	Mat13:11.03		
 Mat13:11	Mat13:11.t4	Paragraph Start					
 Mat13:11	Mat13:11.t5	word	“The	G1097			Mat13:11.01+Mat13:11.10+Mat13:11.12+Mat13:11.14
 Mat13:11	Mat13:11.t6	word	knowledge	G1097	Mat13:11.09		
@@ -621,7 +621,7 @@ Mat13:28	Mat13:28.t10	word	[the]	G1401	None
 Mat13:28	Mat13:28.t11	word	servants	G1401	Mat13:28.11		
 Mat13:28	Mat13:28.t12	word	asked	G3004	Mat13:28.12		
 Mat13:28	Mat13:28.t13	word	him,	G846	Mat13:28.13		
-Mat13:28	Mat13:28.t14	word	Do	G2309	Mat13:28.14		
+Mat13:28	Mat13:28.t14	word	‘Do	G2309	Mat13:28.14		
 Mat13:28	Mat13:28.t15	word	you	G2309	Mat13:28.14		
 Mat13:28	Mat13:28.t16	word	want	G2309	Mat13:28.14		
 Mat13:28	Mat13:28.t17	word	us	G565	Mat13:28.16		
@@ -630,9 +630,9 @@ Mat13:28	Mat13:28.t19	word	go	G565	Mat13:28.16
 Mat13:28	Mat13:28.t20	word	[and]	G565	None		
 Mat13:28	Mat13:28.t21	word	pull	G4816	Mat13:28.17		
 Mat13:28	Mat13:28.t22	word	them	G4816	Mat13:28.17		
-Mat13:28	Mat13:28.t23	word	up	G4816	Mat13:28.17		
+Mat13:28	Mat13:28.t23	word	up?’	G4816	Mat13:28.17		
 Mat13:29	Mat13:29.t1	Paragraph Start					
-Mat13:29	Mat13:29.t2	word	‘No	G3756	Mat13:29.04		
+Mat13:29	Mat13:29.t2	word	‘No,’	G3756	Mat13:29.04		
 Mat13:29	Mat13:29.t3	word	he	G5346	Mat13:29.03		
 Mat13:29	Mat13:29.t4	word	said,	G5346	Mat13:29.03		
 Mat13:29	Mat13:29.t5	word	‘if	G4219	Mat13:29.03		
@@ -866,7 +866,7 @@ Mat13:36	Mat13:36.t30	word	the	G3588			Mat13:36.03+Mat13:36.07+Mat13:36.09+Mat13
 Mat13:36	Mat13:36.t31	word	field.”	G68	Mat13:36.25		
 Mat13:37	Mat13:37.t1	Paragraph Start					
 Mat13:37	Mat13:37.t2	word	He	G611	Mat13:37.04		
-Mat13:37	Mat13:37.t3	word	replied	G611	Mat13:37.03		
+Mat13:37	Mat13:37.t3	word	replied,	G611	Mat13:37.03		
 Mat13:37	Mat13:37.t4	Paragraph Start					
 Mat13:37	Mat13:37.t5	word	“The	G3588			Mat13:37.01+Mat13:37.06+Mat13:37.08+Mat13:37.12+Mat13:37.14
 Mat13:37	Mat13:37.t6	word	[One]	G3588	None		

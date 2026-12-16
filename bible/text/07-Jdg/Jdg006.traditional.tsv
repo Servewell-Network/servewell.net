@@ -308,7 +308,7 @@ Jdg6:13	Jdg6:13.t2	word	“Please,	H994	Jdg6:13.6
 Jdg6:13	Jdg6:13.t3	word	my	H113	Jdg6:13.8		
 Jdg6:13	Jdg6:13.t4	word	Lord,”	H113	Jdg6:13.7		
 Jdg6:13	Jdg6:13.t5	word	Gideon	H1439	Jdg6:13.5		
-Jdg6:13	Jdg6:13.t6	word	replied	H559	Jdg6:13.2		
+Jdg6:13	Jdg6:13.t6	word	replied,	H559	Jdg6:13.2		
 Jdg6:13	Jdg6:13.t7	word	“if	H3068	Jdg6:13.11		
 Jdg6:13	Jdg6:13.t8	word	the	H3068	None		
 Jdg6:13	Jdg6:13.t9	word	LORD	H3068	Jdg6:13.11		
@@ -393,7 +393,7 @@ Jdg6:15	Jdg6:15.t2	word	“Please,	H994	Jdg6:15.5
 Jdg6:15	Jdg6:15.t3	word	my	H136	Jdg6:15.15		
 Jdg6:15	Jdg6:15.t4	word	Lord,”	H136	Jdg6:15.6		
 Jdg6:15	Jdg6:15.t5	word	[Gideon]	H559	None		
-Jdg6:15	Jdg6:15.t6	word	replied	H559	Jdg6:15.2		
+Jdg6:15	Jdg6:15.t6	word	replied,	H559	Jdg6:15.2		
 Jdg6:15	Jdg6:15.t7	word	“how	H4100	Jdg6:15.8		
 Jdg6:15	Jdg6:15.t8	word	can	H3467	Jdg6:15.9		
 Jdg6:15	Jdg6:15.t9	word	I	H3467	Jdg6:15.9		
@@ -425,7 +425,7 @@ Jdg6:16	Jdg6:16.t6	word	with	H5973	Jdg6:16.8
 Jdg6:16	Jdg6:16.t7	word	you,”	H5973	Jdg6:16.8		
 Jdg6:16	Jdg6:16.t8	word	the	H3068	None		
 Jdg6:16	Jdg6:16.t9	word	LORD	H3068	Jdg6:16.5		
-Jdg6:16	Jdg6:16.t10	word	replied	H559	Jdg6:16.2		
+Jdg6:16	Jdg6:16.t10	word	replied,	H559	Jdg6:16.2		
 Jdg6:16	Jdg6:16.t11	word	“and	H5221	Jdg6:16.10		
 Jdg6:16	Jdg6:16.t12	word	you	H5221	Jdg6:16.9		
 Jdg6:16	Jdg6:16.t13	word	will	H5221	Jdg6:16.11		
@@ -439,7 +439,7 @@ Jdg6:16	Jdg6:16.t20	word	one	H259	Jdg6:16.17
 Jdg6:16	Jdg6:16.t21	word	man.”	H376	Jdg6:16.16		
 Jdg6:17	Jdg6:17.t1	Paragraph Start					
 Jdg6:17	Jdg6:17.t2	word	Gideon	H559	Jdg6:17.2		
-Jdg6:17	Jdg6:17.t3	word	answered	H559	Jdg6:17.2		
+Jdg6:17	Jdg6:17.t3	word	answered,	H559	Jdg6:17.2		
 Jdg6:17	Jdg6:17.t4	word	“If	H518	Jdg6:17.5		
 Jdg6:17	Jdg6:17.t5	word	I	H4672	Jdg6:17.8		
 Jdg6:17	Jdg6:17.t6	word	have	H4672	Jdg6:17.8		
@@ -1136,7 +1136,7 @@ Jdg6:38	Jdg6:38.t17	word	and	H4680	Jdg6:38.15
 Jdg6:38	Jdg6:38.t18	word	wrung	H4680	Jdg6:38.16		
 Jdg6:38	Jdg6:38.t19	word	out	H4480	Jdg6:38.10		
 Jdg6:38	Jdg6:38.t20	word	the	H2919			Jdg6:38.13+Jdg6:38.20+Jdg6:38.23
-Jdg6:38	Jdg6:38.t21	word	dew	H2919	Jdg6:38.17		
+Jdg6:38	Jdg6:38.t21	word	dew—	H2919	Jdg6:38.17		
 Jdg6:38	Jdg6:38.t22	word	a	H5602	Jdg6:38.23		
 Jdg6:38	Jdg6:38.t23	word	bowlful	H5602	Jdg6:38.24		
 Jdg6:38	Jdg6:38.t24	word	of	H4325	Jdg6:38.22		

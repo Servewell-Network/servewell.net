@@ -34,7 +34,7 @@ Jer42:2	Jer42:2.t1	word	Jeremiah	H3414	Jer42:2.5
 Jer42:2	Jer42:2.t2	word	the	H5030	Jer42:2.6		
 Jer42:2	Jer42:2.t3	word	prophet	H5030	Jer42:2.7		
 Jer42:2	Jer42:2.t4	word	and	H559	Jer42:2.2		
-Jer42:2	Jer42:2.t5	word	said	H559	Jer42:2.2		
+Jer42:2	Jer42:2.t5	word	said,	H559	Jer42:2.2		
 Jer42:2	Jer42:2.t6	word	“May	H8467	Jer42:2.8		
 Jer42:2	Jer42:2.t7	word	our	H8467	Jer42:2.12		
 Jer42:2	Jer42:2.t8	word	petition	H8467	Jer42:2.11		
@@ -119,7 +119,7 @@ Jer42:4	Jer42:4.t27	word	everything	H3605	Jer42:4.22
 Jer42:4	Jer42:4.t28	word	that	H834	Jer42:4.26		
 Jer42:4	Jer42:4.t29	word	the	H3068			Jer42:4.6+Jer42:4.24
 Jer42:4	Jer42:4.t30	word	LORD	H3068	Jer42:4.29		
-Jer42:4	Jer42:4.t31	word	answers	H6030	Jer42:4.28		
+Jer42:4	Jer42:4.t31	word	answers.	H6030	Jer42:4.28		
 Jer42:4	Jer42:4.t32	word	I	H3808	Jer42:4.10		
 Jer42:4	Jer42:4.t33	word	will	H3808	Jer42:4.32		
 Jer42:4	Jer42:4.t34	word	not	H3808	Jer42:4.35		
@@ -458,7 +458,7 @@ Jer42:16	Jer42:16.t5	word	fear	H3373	Jer42:16.7
 Jer42:16	Jer42:16.t6	word	will	H5381	Jer42:16.11		
 Jer42:16	Jer42:16.t7	word	overtake	H5381	Jer42:16.11		
 Jer42:16	Jer42:16.t8	word	you	H853	Jer42:16.13		
-Jer42:16	Jer42:16.t9	word	there	H8033	Jer42:16.10		
+Jer42:16	Jer42:16.t9	word	there,	H8033	Jer42:16.10		
 Jer42:16	Jer42:16.t10	word	and	H7458	Jer42:16.17		
 Jer42:16	Jer42:16.t11	word	the	H7458	Jer42:16.18		
 Jer42:16	Jer42:16.t12	word	famine	H7458	Jer42:16.19		
@@ -572,7 +572,7 @@ Jer42:18	Jer42:18.t59	word	never	H3808	Jer42:18.44
 Jer42:18	Jer42:18.t60	word	see	H7200	Jer42:18.46		
 Jer42:18	Jer42:18.t61	word	this	H2088	Jer42:18.53		
 Jer42:18	Jer42:18.t62	word	place	H4725	Jer42:18.51		
-Jer42:18	Jer42:18.t63	word	again	H5750	Jer42:18.47		
+Jer42:18	Jer42:18.t63	word	again.’	H5750	Jer42:18.47		
 Jer42:19	Jer42:19.t1	Paragraph Start					
 Jer42:19	Jer42:19.t2	word	The	H3068			Jer42:19.18
 Jer42:19	Jer42:19.t3	word	LORD	H3068	Jer42:19.2		

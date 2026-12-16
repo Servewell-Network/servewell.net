@@ -41,7 +41,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki20:2	1Ki20:2.t10	word	king	H4428	1Ki20:2.7		
 1Ki20:2	1Ki20:2.t11	word	of	H3478	1Ki20:2.9		
 1Ki20:2	1Ki20:2.t12	word	Israel,	H3478	1Ki20:2.9		
-1Ki20:3	1Ki20:3.t1	word	saying	H559			
+1Ki20:3	1Ki20:3.t1	word	saying,	H559			
 1Ki20:3	1Ki20:3.t2	word	“This	H3541			
 1Ki20:3	1Ki20:3.t3	word	is	H3541			
 1Ki20:3	1Ki20:3.t4	word	what	H3541			
@@ -97,7 +97,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki20:5	1Ki20:5.t9	word	is	H3541	1Ki20:5.7		
 1Ki20:5	1Ki20:5.t10	word	what	H3541	1Ki20:5.7		
 1Ki20:5	1Ki20:5.t11	word	Ben-hadad	H1130	1Ki20:5.12		
-1Ki20:5	1Ki20:5.t12	word	says	H559	1Ki20:5.9		
+1Ki20:5	1Ki20:5.t12	word	says:	H559	1Ki20:5.9		
 1Ki20:5	1Ki20:5.t13	word	‘I	H7971	1Ki20:5.17		
 1Ki20:5	1Ki20:5.t14	word	have	H7971	1Ki20:5.17		
 1Ki20:5	1Ki20:5.t15	word	sent	H7971	1Ki20:5.17		
@@ -199,7 +199,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki20:8	1Ki20:8.t6	word	the	H5971	1Ki20:8.12		
 1Ki20:8	1Ki20:8.t7	word	people	H5971	1Ki20:8.13		
 1Ki20:8	1Ki20:8.t8	word	all	H3605	1Ki20:8.5		
-1Ki20:8	1Ki20:8.t9	word	said	H559	1Ki20:8.2		
+1Ki20:8	1Ki20:8.t9	word	said,	H559	1Ki20:8.2		
 1Ki20:8	1Ki20:8.t10	word	“Do	H408	1Ki20:8.14		
 1Ki20:8	1Ki20:8.t11	word	not	H408	1Ki20:8.14		
 1Ki20:8	1Ki20:8.t12	word	listen	H8085	1Ki20:8.16		
@@ -492,11 +492,11 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki20:17	1Ki20:17.t15	word	had	H7971	1Ki20:17.10		
 1Ki20:17	1Ki20:17.t16	word	sent	H7971	1Ki20:17.10		
 1Ki20:17	1Ki20:17.t17	word	out	H7971	1Ki20:17.10		
-1Ki20:17	1Ki20:17.t18	word	scouts	H7971	1Ki20:17.10		
+1Ki20:17	1Ki20:17.t18	word	scouts,	H7971	1Ki20:17.10		
 1Ki20:17	1Ki20:17.t19	word	who	H5046	1Ki20:17.15		
 1Ki20:17	1Ki20:17.t20	word	reported	H5046	1Ki20:17.15		
 1Ki20:17	1Ki20:17.t21	word	to		1Ki20:17.16		
-1Ki20:17	1Ki20:17.t22	word	him		1Ki20:17.17		
+1Ki20:17	1Ki20:17.t22	word	him,		1Ki20:17.17		
 1Ki20:17	1Ki20:17.t23	word	“Men	H582	1Ki20:17.20		
 1Ki20:17	1Ki20:17.t24	word	are	H3318	1Ki20:17.21		
 1Ki20:17	1Ki20:17.t25	word	marching	H3318	1Ki20:17.21		
@@ -604,7 +604,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki20:22	1Ki20:22.t8	word	of	H3478	1Ki20:22.7		
 1Ki20:22	1Ki20:22.t9	word	Israel	H3478	1Ki20:22.8		
 1Ki20:22	1Ki20:22.t10	word	and	H559	1Ki20:22.9		
-1Ki20:22	1Ki20:22.t11	word	said	H559	1Ki20:22.10		
+1Ki20:22	1Ki20:22.t11	word	said,	H559	1Ki20:22.10		
 1Ki20:22	1Ki20:22.t12	word	“Go	H1980	1Ki20:22.13		
 1Ki20:22	1Ki20:22.t13	word	and	H2388	1Ki20:22.15		
 1Ki20:22	1Ki20:22.t14	word	strengthen	H2388	1Ki20:22.14		
@@ -669,7 +669,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki20:23	1Ki20:23.t36	word	then	H518	1Ki20:23.26		
 1Ki20:23	1Ki20:23.t37	word	we	H2388	1Ki20:23.29		
 1Ki20:23	1Ki20:23.t38	word	will	H2388	1Ki20:23.29		
-1Ki20:23	1Ki20:23.t39	word	prevail	H2388	1Ki20:23.29		
+1Ki20:23	1Ki20:23.t39	word	prevail.	H2388	1Ki20:23.29		
 1Ki20:24	1Ki20:24.t1	word	So	H853	1Ki20:24.1		
 1Ki20:24	1Ki20:24.t2	word	do	H6213	1Ki20:24.8		
 1Ki20:24	1Ki20:24.t3	word	this:	H2088	1Ki20:24.7		
@@ -718,7 +718,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki20:25	1Ki20:25.t30	word	we	H518	1Ki20:25.31		
 1Ki20:25	1Ki20:25.t31	word	will	H518	1Ki20:25.31		
 1Ki20:25	1Ki20:25.t32	word	surely	H518	1Ki20:25.31		
-1Ki20:25	1Ki20:25.t33	word	prevail	H2388	1Ki20:25.34		
+1Ki20:25	1Ki20:25.t33	word	prevail.”	H2388	1Ki20:25.34		
 1Ki20:25	1Ki20:25.t34	Paragraph Start					
 1Ki20:25	1Ki20:25.t35	word	And	H8085	1Ki20:25.37		
 1Ki20:25	1Ki20:25.t36	word	[the	H8085	None		
@@ -789,7 +789,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki20:28	1Ki20:28.t10	word	of	H3478	1Ki20:28.10		
 1Ki20:28	1Ki20:28.t11	word	Israel	H3478	1Ki20:28.11		
 1Ki20:28	1Ki20:28.t12	word	and	H559	1Ki20:28.6		
-1Ki20:28	1Ki20:28.t13	word	said	H559	1Ki20:28.7		
+1Ki20:28	1Ki20:28.t13	word	said,	H559	1Ki20:28.7		
 1Ki20:28	1Ki20:28.t14	word	“This	H3541	1Ki20:28.42		
 1Ki20:28	1Ki20:28.t15	word	is	H3541	1Ki20:28.22		
 1Ki20:28	1Ki20:28.t16	word	what	H3541	1Ki20:28.14		
@@ -1029,7 +1029,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki20:33	1Ki20:33.t34	word	Then	H1130	1Ki20:33.30		
 1Ki20:33	1Ki20:33.t35	word	Ben-hadad	H1130	1Ki20:33.30		
 1Ki20:33	1Ki20:33.t36	word	came	H3318	1Ki20:33.25		
-1Ki20:33	1Ki20:33.t37	word	out	H3318	1Ki20:33.25		
+1Ki20:33	1Ki20:33.t37	word	out,	H3318	1Ki20:33.25		
 1Ki20:33	1Ki20:33.t38	word	and	H5927	1Ki20:33.31		
 1Ki20:33	1Ki20:33.t39	word	Ahab	H5927	1Ki20:33.32		
 1Ki20:33	1Ki20:33.t40	word	had	H5927	1Ki20:33.32		
@@ -1077,7 +1077,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki20:34	1Ki20:34.t36	Footnotes	Forms of the Hebrew <i>berit</i> are translated in most passages as <i>covenant</i>; twice in this verse.				
 1Ki20:34	1Ki20:34.t37	word	I	H589	1Ki20:34.34		
 1Ki20:34	1Ki20:34.t38	word	release	H7971	1Ki20:34.37		
-1Ki20:34	1Ki20:34.t39	word	you	H7971	1Ki20:34.38		
+1Ki20:34	1Ki20:34.t39	word	you,”	H7971	1Ki20:34.38		
 1Ki20:34	1Ki20:34.t40	word	[Ahab	H7971	None		
 1Ki20:34	1Ki20:34.t41	word	replied].	H7971	None		
 1Ki20:34	1Ki20:34.t42	word	So	H3772	1Ki20:34.39		

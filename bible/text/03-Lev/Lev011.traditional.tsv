@@ -15,8 +15,8 @@ Lev11:1	Lev11:1.t13	word	them,	H413	Lev11:1.14
 Lev11:2	Lev11:2.t1	word	“Say	H1696	Lev11:2.1		
 Lev11:2	Lev11:2.t2	word	to	H413	Lev11:2.2		
 Lev11:2	Lev11:2.t3	word	the	H1121			Lev11:2.9+Lev11:2.16+Lev11:2.21
-Lev11:2	Lev11:2.t4	word	Israelites	H1121	Lev11:2.4		
-Lev11:2	Lev11:2.t5	word	Of	H3605	Lev11:2.13		
+Lev11:2	Lev11:2.t4	word	Israelites,	H1121	Lev11:2.4		
+Lev11:2	Lev11:2.t5	word	‘Of	H3605	Lev11:2.13		
 Lev11:2	Lev11:2.t6	word	all	H3605	Lev11:2.14		
 Lev11:2	Lev11:2.t7	word	the	H929	Lev11:2.16		
 Lev11:2	Lev11:2.t8	word	beasts	H929	Lev11:2.17		
@@ -138,7 +138,7 @@ Lev11:7	Lev11:7.t8	word	a	H8157			Lev11:7.4
 Lev11:7	Lev11:7.t9	word	split	H8157	Lev11:7.13		
 Lev11:7	Lev11:7.t10	word	hoof	H6541	Lev11:7.9		
 Lev11:7	Lev11:7.t11	word	completely	H6536	Lev11:7.8		
-Lev11:7	Lev11:7.t12	word	divided	H6536	Lev11:7.8		
+Lev11:7	Lev11:7.t12	word	divided,	H6536	Lev11:7.8		
 Lev11:7	Lev11:7.t13	word	does	H3808	Lev11:7.18		
 Lev11:7	Lev11:7.t14	word	not	H3808	Lev11:7.18		
 Lev11:7	Lev11:7.t15	word	chew	H1641	Lev11:7.20		
@@ -182,7 +182,7 @@ Lev11:9	Lev11:9.t14	word	seas	H3220	Lev11:9.21
 Lev11:9	Lev11:9.t15	word	or	H5158	Lev11:9.22		
 Lev11:9	Lev11:9.t16	word	in	H5158	Lev11:9.24		
 Lev11:9	Lev11:9.t17	word	the	H5158	None		
-Lev11:9	Lev11:9.t18	word	streams	H5158	Lev11:9.24		
+Lev11:9	Lev11:9.t18	word	streams,	H5158	Lev11:9.24		
 Lev11:9	Lev11:9.t19	word	you	H398	Lev11:9.4		
 Lev11:9	Lev11:9.t20	word	may	H398	Lev11:9.4		
 Lev11:9	Lev11:9.t21	word	eat	H398	Lev11:9.4		
@@ -721,7 +721,7 @@ Lev11:37	Lev11:37.t5	word	on	H5921	Lev11:37.7
 Lev11:37	Lev11:37.t6	word	any	H3605	Lev11:37.9		
 Lev11:37	Lev11:37.t7	word	seed	H2233	Lev11:37.11		
 Lev11:37	Lev11:37.t8	word	for	H2221	Lev11:37.12		
-Lev11:37	Lev11:37.t9	word	sowing	H2221	Lev11:37.12		
+Lev11:37	Lev11:37.t9	word	sowing,	H2221	Lev11:37.12		
 Lev11:37	Lev11:37.t10	word	[the	H1931	None		
 Lev11:37	Lev11:37.t11	word	seed]	H1931	None		
 Lev11:37	Lev11:37.t12	word	is	H2889	Lev11:37.15		
@@ -960,4 +960,4 @@ Lev11:47	Lev11:47.t16	word	and	H2416	Lev11:47.16
 Lev11:47	Lev11:47.t17	word	those	H2416	Lev11:47.19		
 Lev11:47	Lev11:47.t18	word	that	H834	Lev11:47.20		
 Lev11:47	Lev11:47.t19	word	may	H3808	Lev11:47.21		
-Lev11:47	Lev11:47.t20	word	not	H3808	Lev11:47.21		
+Lev11:47	Lev11:47.t20	word	not.’”	H3808	Lev11:47.21		

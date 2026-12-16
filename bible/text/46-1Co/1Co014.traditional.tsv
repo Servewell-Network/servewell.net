@@ -200,7 +200,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co14:9	1Co14:9.t21	word	saying?	G2980	1Co14:9.15		
 1Co14:9	1Co14:9.t22	word	You	G1510	1Co14:9.16		
 1Co14:9	1Co14:9.t23	word	will	G1510	1Co14:9.16		
-1Co14:9	1Co14:9.t24	word	just	G1510	1Co14:9.16		
+1Co14:9	1Co14:9.t24	word	[just]	G1510	1Co14:9.16		
 1Co14:9	1Co14:9.t25	word	be	G1510	1Co14:9.16		
 1Co14:9	1Co14:9.t26	word	speaking	G2980	1Co14:9.20		
 1Co14:9	1Co14:9.t27	word	into	G1519	1Co14:9.18		
@@ -563,7 +563,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co14:25	1Co14:25.t16	word	[and]	G4352	None		
 1Co14:25	1Co14:25.t17	word	worship	G4352	1Co14:25.15		
 1Co14:25	1Co14:25.t18	word	God,	G2316	1Co14:25.17		
-1Co14:25	1Co14:25.t19	word	proclaiming	G518	1Co14:25.18		
+1Co14:25	1Co14:25.t19	word	proclaiming,	G518	1Co14:25.18		
 1Co14:25	1Co14:25.t20	word	“God	G2316	1Co14:25.22		
 1Co14:25	1Co14:25.t21	word	is	G1510	1Co14:25.25		
 1Co14:25	1Co14:25.t22	word	truly	G3689	1Co14:25.20		
@@ -604,8 +604,8 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co14:26	1Co14:26.t33	word	to	G4314	1Co14:26.20		
 1Co14:26	1Co14:26.t34	word	build	G3619	1Co14:26.21		
 1Co14:26	1Co14:26.t35	word	up	G3619	1Co14:26.21		
-1Co14:26	1Co14:26.t36	word	the	G3619	None		
-1Co14:26	1Co14:26.t37	word	church.	G3619	1Co14:26.21		
+1Co14:26	1Co14:26.t36	word	[the	G3619	None		
+1Co14:26	1Co14:26.t37	word	church].	G3619	1Co14:26.21		
 1Co14:27	1Co14:27.t1	Paragraph Start					
 1Co14:27	1Co14:27.t2	word	If	G1535	1Co14:27.01		
 1Co14:27	1Co14:27.t3	word	anyone	G5100	1Co14:27.03		

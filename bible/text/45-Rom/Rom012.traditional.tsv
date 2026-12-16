@@ -90,7 +90,7 @@ Rom12:3	Rom12:3.t20	word	more	G3844	Rom12:3.16
 Rom12:3	Rom12:3.t21	word	highly	G3844	Rom12:3.16		
 Rom12:3	Rom12:3.t22	word	than	G1163	Rom12:3.18		
 Rom12:3	Rom12:3.t23	word	you	G1163	Rom12:3.18		
-Rom12:3	Rom12:3.t24	word	ought	G1163	Rom12:3.18		
+Rom12:3	Rom12:3.t24	word	ought,	G1163	Rom12:3.18		
 Rom12:3	Rom12:3.t25	word	but	G235	Rom12:3.20		
 Rom12:3	Rom12:3.t26	word	think	G5426	Rom12:3.21		
 Rom12:3	Rom12:3.t27	word	of	G5426	Rom12:3.21		
@@ -136,7 +136,7 @@ Rom12:5	Rom12:5.t6	word	are	G1510	Rom12:5.06
 Rom12:5	Rom12:5.t7	word	many	G4183	Rom12:5.03		
 Rom12:5	Rom12:5.t8	word	[are]	G1520	None		
 Rom12:5	Rom12:5.t9	word	one	G1520	Rom12:5.04		
-Rom12:5	Rom12:5.t10	word	body	G4983	Rom12:5.05		
+Rom12:5	Rom12:5.t10	word	body,	G4983	Rom12:5.05		
 Rom12:5	Rom12:5.t11	word	and	G1161	Rom12:5.10		
 Rom12:5	Rom12:5.t12	word	each	G2596	Rom12:5.11		
 Rom12:5	Rom12:5.t13	word	member	G3196	Rom12:5.14		
@@ -202,7 +202,7 @@ Rom12:8	Rom12:8.t16	word	[if	G3588	None
 Rom12:8	Rom12:8.t17	word	it	G3588	Rom12:8.11		
 Rom12:8	Rom12:8.t18	word	is]	G3588	None		
 Rom12:8	Rom12:8.t19	word	leading,	G4291	Rom12:8.12		
-Rom12:8	Rom12:8.t20	word	let	G1722	Rom12:8.13		
+Rom12:8	Rom12:8.t20	word	[let	G1722	Rom12:8.13		
 Rom12:8	Rom12:8.t21	word	him	G1722	Rom12:8.13		
 Rom12:8	Rom12:8.t22	word	lead]	G1722	None		
 Rom12:8	Rom12:8.t23	word	with	G1722	Rom12:8.13		
@@ -212,7 +212,7 @@ Rom12:8	Rom12:8.t26	word	it	G3588	Rom12:8.15
 Rom12:8	Rom12:8.t27	word	is]	G3588	None		
 Rom12:8	Rom12:8.t28	word	showing	G1653	Rom12:8.16		
 Rom12:8	Rom12:8.t29	word	mercy,	G1653	Rom12:8.16		
-Rom12:8	Rom12:8.t30	word	let	G1722	Rom12:8.17		
+Rom12:8	Rom12:8.t30	word	[let	G1722	Rom12:8.17		
 Rom12:8	Rom12:8.t31	word	him	G1722	Rom12:8.17		
 Rom12:8	Rom12:8.t32	word	do	G1722	Rom12:8.17		
 Rom12:8	Rom12:8.t33	word	it]	G1722	None		

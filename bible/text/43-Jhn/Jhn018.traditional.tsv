@@ -94,7 +94,7 @@ Jhn18:5	Jhn18:5.t5	word	they	G611	Jhn18:5.01
 Jhn18:5	Jhn18:5.t6	word	answered.	G611	Jhn18:5.01		
 Jhn18:5	Jhn18:5.t7	Paragraph Start					
 Jhn18:5	Jhn18:5.t8	word	[Jesus]	G3004	None		
-Jhn18:5	Jhn18:5.t9	word	said	G3004	Jhn18:5.06		
+Jhn18:5	Jhn18:5.t9	word	said,	G3004	Jhn18:5.06		
 Jhn18:5	Jhn18:5.t10	Paragraph Start					
 Jhn18:5	Jhn18:5.t11	word	“I	G1473	Jhn18:5.10		
 Jhn18:5	Jhn18:5.t12	word	am	G1510	Jhn18:5.11		
@@ -112,7 +112,7 @@ Jhn18:5	Jhn18:5.t23	word	with	G3326	Jhn18:5.19
 Jhn18:5	Jhn18:5.t24	word	them.	G846	Jhn18:5.20		
 Jhn18:6	Jhn18:6.t1	word	When	G5613	Jhn18:6.01		
 Jhn18:6	Jhn18:6.t2	word	[Jesus]	G2036	None		
-Jhn18:6	Jhn18:6.t3	word	said	G2036	Jhn18:6.03		
+Jhn18:6	Jhn18:6.t3	word	said,	G2036	Jhn18:6.03		
 Jhn18:6	Jhn18:6.t4	Paragraph Start					
 Jhn18:6	Jhn18:6.t5	word	“I	G1473	Jhn18:6.06		
 Jhn18:6	Jhn18:6.t6	word	am	G1510	Jhn18:6.07		
@@ -511,7 +511,7 @@ Jhn18:22	Jhn18:22.t26	word	high	G749	Jhn18:22.17
 Jhn18:22	Jhn18:22.t27	word	priest?”	G749	Jhn18:22.17		
 Jhn18:23	Jhn18:23.t1	Paragraph Start					
 Jhn18:23	Jhn18:23.t2	word	Jesus	G2424	Jhn18:23.04		
-Jhn18:23	Jhn18:23.t3	word	replied	G611	Jhn18:23.01		
+Jhn18:23	Jhn18:23.t3	word	replied,	G611	Jhn18:23.01		
 Jhn18:23	Jhn18:23.t4	Paragraph Start					
 Jhn18:23	Jhn18:23.t5	word	“If	G1487	Jhn18:23.05		
 Jhn18:23	Jhn18:23.t6	word	I	G2980	Jhn18:23.07		
@@ -540,7 +540,7 @@ Jhn18:24	Jhn18:24.t2	word	Then	G3767	Jhn18:24.02
 Jhn18:24	Jhn18:24.t3	word	Annas	G452	Jhn18:24.05		
 Jhn18:24	Jhn18:24.t4	word	sent	G649	Jhn18:24.01		
 Jhn18:24	Jhn18:24.t5	word	Him,	G846	Jhn18:24.03		
-Jhn18:24	Jhn18:24.t6	word	still	G1210	Jhn18:24.06		
+Jhn18:24	Jhn18:24.t6	word	[still]	G1210	Jhn18:24.06		
 Jhn18:24	Jhn18:24.t7	word	bound,	G1210	Jhn18:24.06		
 Jhn18:24	Jhn18:24.t8	word	to	G4314	Jhn18:24.07		
 Jhn18:24	Jhn18:24.t9	word	Caiaphas	G2533	Jhn18:24.08		
@@ -679,8 +679,8 @@ Jhn18:30	Jhn18:30.t5	word	not	G3361	Jhn18:30.11
 Jhn18:30	Jhn18:30.t6	word	a	G2556	None		
 Jhn18:30	Jhn18:30.t7	word	criminal,”	G2556	Jhn18:30.09		
 Jhn18:30	Jhn18:30.t8	word	they	G611	Jhn18:30.01		
-Jhn18:30	Jhn18:30.t9	word	replied	G611	Jhn18:30.01		
-Jhn18:30	Jhn18:30.t10	word	we	G3860	Jhn18:30.14		
+Jhn18:30	Jhn18:30.t9	word	replied,	G611	Jhn18:30.01		
+Jhn18:30	Jhn18:30.t10	word	“we	G3860	Jhn18:30.14		
 Jhn18:30	Jhn18:30.t11	word	would	G3860	Jhn18:30.14		
 Jhn18:30	Jhn18:30.t12	word	not	G3860	Jhn18:30.14		
 Jhn18:30	Jhn18:30.t13	word	have	G3860	Jhn18:30.14		
@@ -704,13 +704,13 @@ Jhn18:31	Jhn18:31.t12	word	Pilate	G4091	Jhn18:31.05
 Jhn18:31	Jhn18:31.t13	word	told	G2036	Jhn18:31.01		
 Jhn18:31	Jhn18:31.t14	word	them.	G846	Jhn18:31.03		
 Jhn18:31	Jhn18:31.t15	Paragraph Start					
-Jhn18:31	Jhn18:31.t16	word	We	G1832	Jhn18:31.23		
+Jhn18:31	Jhn18:31.t16	word	“We	G1832	Jhn18:31.23		
 Jhn18:31	Jhn18:31.t17	word	are	G1832	Jhn18:31.23		
 Jhn18:31	Jhn18:31.t18	word	not	G1832	Jhn18:31.23		
 Jhn18:31	Jhn18:31.t19	word	permitted	G1832	Jhn18:31.23		
 Jhn18:31	Jhn18:31.t20	word	to	G615	Jhn18:31.18		
 Jhn18:31	Jhn18:31.t21	word	execute	G615	Jhn18:31.24		
-Jhn18:31	Jhn18:31.t22	word	anyone	G615	Jhn18:31.24		
+Jhn18:31	Jhn18:31.t22	word	anyone,”	G615	Jhn18:31.24		
 Jhn18:31	Jhn18:31.t23	word	the	G3588			Jhn18:31.04+Jhn18:31.11+Jhn18:31.19
 Jhn18:31	Jhn18:31.t24	word	Jews	G2453	Jhn18:31.20		
 Jhn18:31	Jhn18:31.t25	word	replied.	G2036	Jhn18:31.16		
@@ -782,7 +782,7 @@ Jhn18:35	Jhn18:35.t4	word	a	G2453			Jhn18:35.02+Jhn18:35.08+Jhn18:35.10+Jhn18:35
 Jhn18:35	Jhn18:35.t5	word	Jew?”	G2453	Jhn18:35.06		
 Jhn18:35	Jhn18:35.t6	word	Pilate	G4091	Jhn18:35.03		
 Jhn18:35	Jhn18:35.t7	word	replied.	G611	Jhn18:35.01		
-Jhn18:35	Jhn18:35.t8	word	Your	G4674	Jhn18:35.05		
+Jhn18:35	Jhn18:35.t8	word	“Your	G4674	Jhn18:35.05		
 Jhn18:35	Jhn18:35.t9	word	[own]	G3588	None		
 Jhn18:35	Jhn18:35.t10	word	people	G1484	Jhn18:35.09		
 Jhn18:35	Jhn18:35.t11	word	and	G2532	Jhn18:35.12		
@@ -810,7 +810,7 @@ Jhn18:36	Jhn18:36.t10	word	this	G3778	Jhn18:36.13
 Jhn18:36	Jhn18:36.t11	word	world;	G2889	Jhn18:36.12		
 Jhn18:36	Jhn18:36.t12	word	if	G1487	Jhn18:36.14		
 Jhn18:36	Jhn18:36.t13	word	[it]	G932	None		
-Jhn18:36	Jhn18:36.t14	word	were	G1510	Jhn18:36.19		
+Jhn18:36	Jhn18:36.t14	word	were,	G1510	Jhn18:36.19		
 Jhn18:36	Jhn18:36.t15	word	My	G1699	Jhn18:36.26		
 Jhn18:36	Jhn18:36.t16	word	servants	G5257	Jhn18:36.25		
 Jhn18:36	Jhn18:36.t17	word	would	G75	Jhn18:36.29		
@@ -945,11 +945,11 @@ Jhn18:40	Jhn18:40.t2	word	“Not	G3361	Jhn18:40.06
 Jhn18:40	Jhn18:40.t3	word	this	G3778	Jhn18:40.07		
 Jhn18:40	Jhn18:40.t4	word	[man],”	G3778	None		
 Jhn18:40	Jhn18:40.t5	word	they	G2905	Jhn18:40.01		
-Jhn18:40	Jhn18:40.t6	word	shouted	G2905	Jhn18:40.01		
+Jhn18:40	Jhn18:40.t6	word	shouted,	G2905	Jhn18:40.01		
 Jhn18:40	Jhn18:40.t7	word	“but	G235	Jhn18:40.08		
 Jhn18:40	Jhn18:40.t8	word	Barabbas!”	G912	Jhn18:40.10		
 Jhn18:40	Jhn18:40.t9	word	(Now	G1161	Jhn18:40.12		
 Jhn18:40	Jhn18:40.t10	word	Barabbas	G912	Jhn18:40.10		
 Jhn18:40	Jhn18:40.t11	word	was	G1510	Jhn18:40.11		
 Jhn18:40	Jhn18:40.t12	word	an	G3027			Jhn18:40.09+Jhn18:40.13
-Jhn18:40	Jhn18:40.t13	word	insurrectionist.	G3027	Jhn18:40.15		
+Jhn18:40	Jhn18:40.t13	word	insurrectionist.)	G3027	Jhn18:40.15		

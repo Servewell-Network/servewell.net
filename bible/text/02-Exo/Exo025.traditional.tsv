@@ -314,7 +314,7 @@ Exo25:19	Exo25:19.t6	word	and	H259	Exo25:19.12
 Exo25:19	Exo25:19.t7	word	one	H259	Exo25:19.12		
 Exo25:19	Exo25:19.t8	word	on	H7098	Exo25:19.13		
 Exo25:19	Exo25:19.t9	word	the	H7098			Exo25:19.19+Exo25:19.24
-Exo25:19	Exo25:19.t10	word	other	H7098	Exo25:19.14		
+Exo25:19	Exo25:19.t10	word	other,	H7098	Exo25:19.14		
 Exo25:19	Exo25:19.t11	word	[all]	H6213	None		
 Exo25:19	Exo25:19.t12	word	made	H6213	Exo25:19.21		
 Exo25:19	Exo25:19.t13	word	[from	H7098	None		
@@ -335,7 +335,7 @@ Exo25:20	Exo25:20.t10	word	upward,	H4605	Exo25:20.8
 Exo25:20	Exo25:20.t11	word	overshadowing	H5526	Exo25:20.14		
 Exo25:20	Exo25:20.t12	word	the	H3727	Exo25:20.16		
 Exo25:20	Exo25:20.t13	word	mercy	H3727	Exo25:20.17		
-Exo25:20	Exo25:20.t14	word	seat	H3727	Exo25:20.17		
+Exo25:20	Exo25:20.t14	word	seat.	H3727	Exo25:20.17		
 Exo25:20	Exo25:20.t15	word	[The	H6440	None		
 Exo25:20	Exo25:20.t16	word	cherubim]	H6440	None		
 Exo25:20	Exo25:20.t17	word	are	H6440	Exo25:20.19		
@@ -523,7 +523,7 @@ Exo25:28	Exo25:28.t16	word	may	H5375	Exo25:28.15
 Exo25:28	Exo25:28.t17	word	be	H5375	Exo25:28.15		
 Exo25:28	Exo25:28.t18	word	carried	H5375	Exo25:28.15		
 Exo25:28	Exo25:28.t19	word	with		Exo25:28.17		
-Exo25:28	Exo25:28.t20	word	them		Exo25:28.18		
+Exo25:28	Exo25:28.t20	word	them.		Exo25:28.18		
 Exo25:29	Exo25:29.t1	Paragraph Start					
 Exo25:29	Exo25:29.t2	word	You	H6213	Exo25:29.2		
 Exo25:29	Exo25:29.t3	word	are	H6213	Exo25:29.2		
@@ -693,13 +693,13 @@ Exo25:35	Exo25:35.t15	word	the	H8147			Exo25:35.5+Exo25:35.13+Exo25:35.22+Exo25:
 Exo25:35	Exo25:35.t16	word	first	H8147	Exo25:35.4		
 Exo25:35	Exo25:35.t17	word	pair	H8147	Exo25:35.4		
 Exo25:35	Exo25:35.t18	word	of	H7070	Exo25:35.6		
-Exo25:35	Exo25:35.t19	word	branches	H7070	Exo25:35.14		
+Exo25:35	Exo25:35.t19	word	branches,	H7070	Exo25:35.14		
 Exo25:35	Exo25:35.t20	word	a	H3730			Exo25:35.5+Exo25:35.13+Exo25:35.22+Exo25:35.28+Exo25:35.30+Exo25:35.34
 Exo25:35	Exo25:35.t21	word	bud	H3730	Exo25:35.2		
 Exo25:35	Exo25:35.t22	word	under	H8478	Exo25:35.3		
 Exo25:35	Exo25:35.t23	word	the	H8147			Exo25:35.5+Exo25:35.13+Exo25:35.22+Exo25:35.28+Exo25:35.30+Exo25:35.34
 Exo25:35	Exo25:35.t24	word	second	H8147	Exo25:35.4		
-Exo25:35	Exo25:35.t25	word	pair	H8147	Exo25:35.4		
+Exo25:35	Exo25:35.t25	word	pair,	H8147	Exo25:35.4		
 Exo25:35	Exo25:35.t26	word	and	H3730	Exo25:35.2		
 Exo25:35	Exo25:35.t27	word	a	H3730			Exo25:35.5+Exo25:35.13+Exo25:35.22+Exo25:35.28+Exo25:35.30+Exo25:35.34
 Exo25:35	Exo25:35.t28	word	bud	H3730	Exo25:35.2		

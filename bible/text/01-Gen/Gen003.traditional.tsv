@@ -92,7 +92,7 @@ Gen3:4	Gen3:4.t2	word	“You	H3808	Gen3:4.12
 Gen3:4	Gen3:4.t3	word	will	H3808	Gen3:4.12		
 Gen3:4	Gen3:4.t4	word	not	H3808	Gen3:4.9		
 Gen3:4	Gen3:4.t5	word	surely	H4191	Gen3:4.11		
-Gen3:4	Gen3:4.t6	word	die	H4191	Gen3:4.11		
+Gen3:4	Gen3:4.t6	word	die,”	H4191	Gen3:4.11		
 Gen3:4	Gen3:4.t7	word	the	H5175	Gen3:4.3		
 Gen3:4	Gen3:4.t8	word	serpent	H5175	Gen3:4.4		
 Gen3:4	Gen3:4.t9	word	told	H559	Gen3:4.2		
@@ -251,7 +251,7 @@ Gen3:9	Gen3:9.t6	word	called	H7121	Gen3:9.2
 Gen3:9	Gen3:9.t7	word	out	H7121	Gen3:9.2		
 Gen3:9	Gen3:9.t8	word	to	H413	Gen3:9.5		
 Gen3:9	Gen3:9.t9	word	the	H120	Gen3:9.7		
-Gen3:9	Gen3:9.t10	word	man	H120	Gen3:9.8		
+Gen3:9	Gen3:9.t10	word	man,	H120	Gen3:9.8		
 Gen3:9	Gen3:9.t11	word	“Where	H335	Gen3:9.13		
 Gen3:9	Gen3:9.t12	word	[are]	H335	None		
 Gen3:9	Gen3:9.t13	word	you?”	H335	Gen3:9.13		
@@ -264,7 +264,7 @@ Gen3:10	Gen3:10.t6	word	in	H1588	Gen3:10.8
 Gen3:10	Gen3:10.t7	word	the	H1588	None		
 Gen3:10	Gen3:10.t8	word	garden,”	H1588	Gen3:10.9		
 Gen3:10	Gen3:10.t9	word	he	H559	Gen3:10.2		
-Gen3:10	Gen3:10.t10	word	replied	H559	Gen3:10.2		
+Gen3:10	Gen3:10.t10	word	replied,	H559	Gen3:10.2		
 Gen3:10	Gen3:10.t11	word	“and	H3372	Gen3:10.10		
 Gen3:10	Gen3:10.t12	word	I	H3372	Gen3:10.15		
 Gen3:10	Gen3:10.t13	word	was	H3372	Gen3:10.14		
@@ -302,7 +302,7 @@ Gen3:11	Gen3:11.t22	word	commanded	H6680	Gen3:11.16
 Gen3:11	Gen3:11.t23	word	you	H6680	Gen3:11.16		
 Gen3:11	Gen3:11.t24	word	not	H1115	Gen3:11.19		
 Gen3:11	Gen3:11.t25	word	to	H1115	Gen3:11.19		
-Gen3:11	Gen3:11.t26	word	eat	H398	Gen3:11.20		
+Gen3:11	Gen3:11.t26	word	eat?”	H398	Gen3:11.20		
 Gen3:12	Gen3:12.t1	Paragraph Start					
 Gen3:12	Gen3:12.t2	word	And	H120	Gen3:12.1		
 Gen3:12	Gen3:12.t3	word	the	H120	Gen3:12.3		
@@ -506,7 +506,7 @@ Gen3:17	Gen3:17.t29	word	commanded	H6680	Gen3:17.19
 Gen3:17	Gen3:17.t30	word	you	H3808	Gen3:17.23		
 Gen3:17	Gen3:17.t31	word	not	H3808	Gen3:17.23		
 Gen3:17	Gen3:17.t32	word	to	H398	Gen3:17.24		
-Gen3:17	Gen3:17.t33	word	eat	H398	Gen3:17.24		
+Gen3:17	Gen3:17.t33	word	eat,	H398	Gen3:17.24		
 Gen3:17	Gen3:17.t34	Paragraph Start					
 Gen3:17	Gen3:17.t35	word	cursed	H779	Gen3:17.27		
 Gen3:17	Gen3:17.t36	word	[is]	H127	None		

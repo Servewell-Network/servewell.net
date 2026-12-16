@@ -95,7 +95,7 @@ Num23:4	Num23:4.t9	word	up	H6186	Num23:4.16
 Num23:4	Num23:4.t10	word	seven	H7651	Num23:4.13		
 Num23:4	Num23:4.t11	word	altars,”	H4196	Num23:4.15		
 Num23:4	Num23:4.t12	word	Balaam	H559	Num23:4.6		
-Num23:4	Num23:4.t13	word	said	H559	Num23:4.8		
+Num23:4	Num23:4.t13	word	said,	H559	Num23:4.8		
 Num23:4	Num23:4.t14	word	“and	H4196	Num23:4.20		
 Num23:4	Num23:4.t15	word	on	H4196	Num23:4.22		
 Num23:4	Num23:4.t16	word	each	H4196	Num23:4.23		
@@ -300,7 +300,7 @@ Num23:11	Num23:11.t23	word	you	H1288	Num23:11.16
 Num23:11	Num23:11.t24	word	have	H1288	Num23:11.19		
 Num23:11	Num23:11.t25	word	only	H1288	Num23:11.19		
 Num23:11	Num23:11.t26	word	blessed	H1288	Num23:11.19		
-Num23:11	Num23:11.t27	word	them	H1288	Num23:11.19		
+Num23:11	Num23:11.t27	word	them!”	H1288	Num23:11.19		
 Num23:12	Num23:12.t1	Paragraph Start					
 Num23:12	Num23:12.t2	word	But	H6030	Num23:12.1		
 Num23:12	Num23:12.t3	word	[Balaam]	H6030	None		
@@ -316,7 +316,7 @@ Num23:12	Num23:12.t12	word	LORD	H3068	Num23:12.10
 Num23:12	Num23:12.t13	word	puts	H7760	Num23:12.9		
 Num23:12	Num23:12.t14	word	in	H6310	Num23:12.11		
 Num23:12	Num23:12.t15	word	my	H6310	Num23:12.13		
-Num23:12	Num23:12.t16	word	mouth	H6310	Num23:12.12		
+Num23:12	Num23:12.t16	word	mouth?”	H6310	Num23:12.12		
 Num23:13	Num23:13.t1	Heading	Balaam’s Second Oracle				
 Num23:13	Num23:13.t2	Paragraph Start					
 Num23:13	Num23:13.t3	word	Then	H1111	Num23:13.1		
@@ -454,7 +454,7 @@ Num23:17	Num23:17.t23	word	the	H3068	None
 Num23:17	Num23:17.t24	word	LORD	H3068	Num23:17.26		
 Num23:17	Num23:17.t25	word	say?”	H1696	Num23:17.25		
 Num23:17	Num23:17.t26	word	Balak	H1111	Num23:17.22		
-Num23:17	Num23:17.t27	word	asked	H559	Num23:17.19		
+Num23:17	Num23:17.t27	word	asked.	H559	Num23:17.19		
 Num23:18	Num23:18.t1	Paragraph Start					
 Num23:18	Num23:18.t2	word	Then	H5375	Num23:18.1		
 Num23:18	Num23:18.t3	word	Balaam	H5375	Num23:18.2		
@@ -577,7 +577,7 @@ Num23:22	Num23:22.t10	word	strength	H8443	Num23:22.7
 Num23:22	Num23:22.t11	word	like	H7214	Num23:22.8		
 Num23:22	Num23:22.t12	word	a	H7214	None		
 Num23:22	Num23:22.t13	word	wild	H7214	Num23:22.8		
-Num23:22	Num23:22.t14	word	ox	H7214	Num23:22.8		
+Num23:22	Num23:22.t14	word	ox.	H7214	Num23:22.8		
 Num23:23	Num23:23.t1	Paragraph Start					
 Num23:23	Num23:23.t2	word	For	H3588	Num23:23.1		
 Num23:23	Num23:23.t3	word	there	H3808	Num23:23.2		
@@ -660,7 +660,7 @@ Num23:25	Num23:25.t17	word	all!”	H1288	Num23:25.15
 Num23:26	Num23:26.t1	Paragraph Start					
 Num23:26	Num23:26.t2	word	But	H1109	Num23:26.1		
 Num23:26	Num23:26.t3	word	Balaam	H1109	Num23:26.3		
-Num23:26	Num23:26.t4	word	replied	H6030	Num23:26.2		
+Num23:26	Num23:26.t4	word	replied,	H6030	Num23:26.2		
 Num23:26	Num23:26.t5	word	“Did	H3808	Num23:26.11		
 Num23:26	Num23:26.t6	word	I	H3808	Num23:26.23		
 Num23:26	Num23:26.t7	word	not	H3808	Num23:26.10		
@@ -678,7 +678,7 @@ Num23:27	Num23:27.t1	Paragraph Start
 Num23:27	Num23:27.t2	word	“Please	H4994	Num23:27.10		
 Num23:27	Num23:27.t3	word	come,”	H1980	Num23:27.7		
 Num23:27	Num23:27.t4	word	said	H559	Num23:27.2		
-Num23:27	Num23:27.t5	word	Balak	H1111	Num23:27.3		
+Num23:27	Num23:27.t5	word	Balak,	H1111	Num23:27.3		
 Num23:27	Num23:27.t6	word	“I	H3947	Num23:27.11		
 Num23:27	Num23:27.t7	word	will	H3947	Num23:27.11		
 Num23:27	Num23:27.t8	word	take	H3947	Num23:27.11		
@@ -717,7 +717,7 @@ Num23:28	Num23:28.t15	Footnotes	Or <i>Jeshimon</i>
 Num23:29	Num23:29.t1	Paragraph Start					
 Num23:29	Num23:29.t2	word	Then	H1109	Num23:29.1		
 Num23:29	Num23:29.t3	word	Balaam	H1109	Num23:29.3		
-Num23:29	Num23:29.t4	word	said	H559	Num23:29.2		
+Num23:29	Num23:29.t4	word	said,	H559	Num23:29.2		
 Num23:29	Num23:29.t5	word	“Build	H1129	Num23:29.7		
 Num23:29	Num23:29.t6	word	for		Num23:29.7		
 Num23:29	Num23:29.t7	word	me		Num23:29.7		

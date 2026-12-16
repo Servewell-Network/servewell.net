@@ -64,7 +64,7 @@ Act1:3	Act1:3.t19	word	to	G846	Act1:3.17
 Act1:3	Act1:3.t20	word	them	G846	Act1:3.17		
 Act1:3	Act1:3.t21	word	over	G1223	Act1:3.13		
 Act1:3	Act1:3.t22	word	[a	G1223	None		
-Act1:3	Act1:3.t23	word	span	G1223	Act1:3.13		
+Act1:3	Act1:3.t23	word	span]	G1223	Act1:3.13		
 Act1:3	Act1:3.t24	word	of	G5062	Act1:3.25		
 Act1:3	Act1:3.t25	word	forty	G5062	Act1:3.15		
 Act1:3	Act1:3.t26	word	days	G2250	Act1:3.14		
@@ -104,7 +104,7 @@ Act1:4	Act1:4.t26	word	you	G191	Act1:4.16
 Act1:4	Act1:4.t27	word	have	G191	Act1:4.16		
 Act1:4	Act1:4.t28	word	heard	G191	Act1:4.16		
 Act1:4	Act1:4.t29	word	Me	G1473	Act1:4.17		
-Act1:4	Act1:4.t30	word	discuss.	G1473	Act1:4.17		
+Act1:4	Act1:4.t30	word	[discuss].	G1473	Act1:4.17		
 Act1:5	Act1:5.t1	word	For	G3754	Act1:5.01		
 Act1:5	Act1:5.t2	word	John	G2491	Act1:5.02		
 Act1:5	Act1:5.t3	word	baptized	G907	Act1:5.04		
@@ -135,7 +135,7 @@ Act1:6	Act1:6.t7	word	came	G4905	Act1:6.04
 Act1:6	Act1:6.t8	word	together,	G4905	Act1:6.04		
 Act1:6	Act1:6.t9	word	they	G2065	Act1:6.05		
 Act1:6	Act1:6.t10	word	asked	G2065	Act1:6.05		
-Act1:6	Act1:6.t11	word	Him	G846	Act1:6.06		
+Act1:6	Act1:6.t11	word	Him,	G846	Act1:6.06		
 Act1:6	Act1:6.t12	word	“Lord,	G2962	Act1:6.08		
 Act1:6	Act1:6.t13	word	{will	G1722	None		
 Act1:6	Act1:6.t14	word	You}	G1722	None		
@@ -377,17 +377,17 @@ Act1:15	Act1:15.t7	word	up	G450	Act1:15.06
 Act1:15	Act1:15.t8	word	among	G3319	Act1:15.09		
 Act1:15	Act1:15.t9	word	the	G3588			Act1:15.03+Act1:15.10+Act1:15.18
 Act1:15	Act1:15.t10	word	brothers	G80	Act1:15.11		
-Act1:15	Act1:15.t11	word	a	G1909			Act1:15.03+Act1:15.10+Act1:15.18
+Act1:15	Act1:15.t11	word	(a	G1909			Act1:15.03+Act1:15.10+Act1:15.18
 Act1:15	Act1:15.t12	word	gathering	G1909	Act1:15.17		
 Act1:15	Act1:15.t13	word	of	G1909	Act1:15.17		
 Act1:15	Act1:15.t14	word	about	G5616	Act1:15.20		
 Act1:15	Act1:15.t15	word	a	G1540			Act1:15.03+Act1:15.10+Act1:15.18
 Act1:15	Act1:15.t16	word	hundred	G1540	Act1:15.21		
 Act1:15	Act1:15.t17	word	[and]	G1501	None		
-Act1:15	Act1:15.t18	word	twenty	G1501	Act1:15.22		
+Act1:15	Act1:15.t18	word	twenty)	G1501	Act1:15.22		
 Act1:15	Act1:15.t19	word	[and]	G3588	None		
 Act1:15	Act1:15.t20	word	said,	G2036	Act1:15.12		
-Act1:16	Act1:16.t1	word	Brothers,	G80	Act1:16.02		
+Act1:16	Act1:16.t1	word	“Brothers,	G80	Act1:16.02		
 Act1:16	Act1:16.t2	word	the	G3588			Act1:16.05+Act1:16.10+Act1:16.12+Act1:16.19+Act1:16.22+Act1:16.24
 Act1:16	Act1:16.t3	word	Scripture	G1124	Act1:16.06		
 Act1:16	Act1:16.t4	word	had	G1163	Act1:16.03		
@@ -584,7 +584,7 @@ Act1:23	Act1:23.t14	word	and	G2532	Act1:23.11
 Act1:23	Act1:23.t15	word	Matthias.	G3159	Act1:23.12		
 Act1:24	Act1:24.t1	word	And	G2532	Act1:24.01		
 Act1:24	Act1:24.t2	word	they	G4336	Act1:24.02		
-Act1:24	Act1:24.t3	word	prayed	G4336	Act1:24.02		
+Act1:24	Act1:24.t3	word	prayed,	G4336	Act1:24.02		
 Act1:24	Act1:24.t4	word	“Lord,	G2962	Act1:24.05		
 Act1:24	Act1:24.t5	word	You	G4771	Act1:24.04		
 Act1:24	Act1:24.t6	word	know	G2589	Act1:24.06		

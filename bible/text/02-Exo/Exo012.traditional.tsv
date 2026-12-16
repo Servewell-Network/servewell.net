@@ -164,7 +164,7 @@ Exo12:7	Exo12:7.t24	word	where	H834	Exo12:7.22
 Exo12:7	Exo12:7.t25	word	they	H398	Exo12:7.24		
 Exo12:7	Exo12:7.t26	word	eat	H398	Exo12:7.24		
 Exo12:7	Exo12:7.t27	word	[the	H398	None		
-Exo12:7	Exo12:7.t28	word	lambs]	H398	None		
+Exo12:7	Exo12:7.t28	word	lambs].	H398	None		
 Exo12:8	Exo12:8.t1	Paragraph Start					
 Exo12:8	Exo12:8.t2	word	They	H398	Exo12:8.2		
 Exo12:8	Exo12:8.t3	word	are	H398	Exo12:8.2		
@@ -290,7 +290,7 @@ Exo12:12	Exo12:12.t14	word	strike	H5221	Exo12:12.12
 Exo12:12	Exo12:12.t15	word	down	H5221	Exo12:12.12		
 Exo12:12	Exo12:12.t16	word	every	H3605	Exo12:12.13		
 Exo12:12	Exo12:12.t17	word	firstborn	H1060	Exo12:12.15		
-Exo12:12	Exo12:12.t18	word	male	H1060	Exo12:12.15		
+Exo12:12	Exo12:12.t18	word	male,	H1060	Exo12:12.15		
 Exo12:12	Exo12:12.t19	word	both	H120	Exo12:12.20		
 Exo12:12	Exo12:12.t20	word	man	H120	Exo12:12.20		
 Exo12:12	Exo12:12.t21	word	and	H5704	Exo12:12.21		
@@ -451,13 +451,13 @@ Exo12:16	Exo12:16.t28	word	except	H834	Exo12:16.29
 Exo12:16	Exo12:16.t29	word	to	H834	Exo12:16.29		
 Exo12:16	Exo12:16.t30	word	prepare	H834	Exo12:16.29		
 Exo12:16	Exo12:16.t31	word	the	H398			Exo12:16.4+Exo12:16.12
-Exo12:16	Exo12:16.t32	word	meals	H398	Exo12:16.30		
+Exo12:16	Exo12:16.t32	word	meals—	H398	Exo12:16.30		
 Exo12:16	Exo12:16.t33	word	that	H1931	Exo12:16.29		
 Exo12:16	Exo12:16.t34	word	is	H905	Exo12:16.37		
 Exo12:16	Exo12:16.t35	word	all	H905	Exo12:16.37		
 Exo12:16	Exo12:16.t36	word	you	H6213	Exo12:16.41		
 Exo12:16	Exo12:16.t37	word	may	H6213	Exo12:16.25		
-Exo12:16	Exo12:16.t38	word	do	H6213	Exo12:16.25		
+Exo12:16	Exo12:16.t38	word	do.	H6213	Exo12:16.25		
 Exo12:17	Exo12:17.t1	Paragraph Start					
 Exo12:17	Exo12:17.t2	word	So	H8104	Exo12:17.1		
 Exo12:17	Exo12:17.t3	word	you	H8104	Exo12:17.2		
@@ -1149,7 +1149,7 @@ Exo12:42	Exo12:42.t21	word	[is	H3915	None
 Exo12:42	Exo12:42.t22	word	to	H3915	Exo12:42.9		
 Exo12:42	Exo12:42.t23	word	be	H3915	Exo12:42.1		
 Exo12:42	Exo12:42.t24	word	a	H3915	Exo12:42.14		
-Exo12:42	Exo12:42.t25	word	vigil	H3915	Exo12:42.2		
+Exo12:42	Exo12:42.t25	word	vigil]	H3915	Exo12:42.2		
 Exo12:42	Exo12:42.t26	word	to	H3068	Exo12:42.26		
 Exo12:42	Exo12:42.t27	word	the	H3068			Exo12:42.14+Exo12:42.16
 Exo12:42	Exo12:42.t28	word	LORD,	H3068	Exo12:42.19		
@@ -1275,7 +1275,7 @@ Exo12:48	Exo12:48.t18	word	the	H2145			Exo12:48.29
 Exo12:48	Exo12:48.t19	word	household]	H2145	None		
 Exo12:48	Exo12:48.t20	word	must	H4135	Exo12:48.13		
 Exo12:48	Exo12:48.t21	word	be	H4135	Exo12:48.13		
-Exo12:48	Exo12:48.t22	word	circumcised	H4135	Exo12:48.13		
+Exo12:48	Exo12:48.t22	word	circumcised;	H4135	Exo12:48.13		
 Exo12:48	Exo12:48.t23	word	then	H227	Exo12:48.20		
 Exo12:48	Exo12:48.t24	word	he	H7126	Exo12:48.21		
 Exo12:48	Exo12:48.t25	word	may	H7126	Exo12:48.21		

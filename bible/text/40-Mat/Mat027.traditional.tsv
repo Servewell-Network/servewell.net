@@ -119,7 +119,7 @@ Mat27:6	Mat27:6.t9	word	of	G694	Mat27:6.06
 Mat27:6	Mat27:6.t10	word	silver	G694	Mat27:6.06		
 Mat27:6	Mat27:6.t11	word	[and]	G2036	None		
 Mat27:6	Mat27:6.t12	word	said,	G2036	Mat27:6.07		
-Mat27:6	Mat27:6.t13	word	It	G1832	Mat27:6.09		
+Mat27:6	Mat27:6.t13	word	“It	G1832	Mat27:6.09		
 Mat27:6	Mat27:6.t14	word	is	G1832	Mat27:6.09		
 Mat27:6	Mat27:6.t15	word	unlawful	G1832	Mat27:6.09		
 Mat27:6	Mat27:6.t16	word	to	G906	Mat27:6.10		
@@ -176,7 +176,7 @@ Mat27:9	Mat27:9.t8	word	prophet	G4396	Mat27:9.08
 Mat27:9	Mat27:9.t9	word	was	G4137	Mat27:9.02		
 Mat27:9	Mat27:9.t10	word	fulfilled:	G4137	Mat27:9.02		
 Mat27:9	Mat27:9.t11	Paragraph Start					
-Mat27:9	Mat27:9.t12	word	They	G2983	Mat27:9.11		
+Mat27:9	Mat27:9.t12	word	“They	G2983	Mat27:9.11		
 Mat27:9	Mat27:9.t13	word	took	G2983	Mat27:9.11		
 Mat27:9	Mat27:9.t14	word	the	G3588			Mat27:9.03+Mat27:9.07+Mat27:9.12+Mat27:9.15+Mat27:9.17
 Mat27:9	Mat27:9.t15	word	thirty	G5144	Mat27:9.13		
@@ -259,7 +259,7 @@ Mat27:13	Mat27:13.t2	word	Then	G5119	Mat27:13.01
 Mat27:13	Mat27:13.t3	word	Pilate	G4091	Mat27:13.05		
 Mat27:13	Mat27:13.t4	word	asked	G3004	Mat27:13.02		
 Mat27:13	Mat27:13.t5	word	Him,	G846	Mat27:13.03		
-Mat27:13	Mat27:13.t6	word	Do	G191	Mat27:13.07		
+Mat27:13	Mat27:13.t6	word	“Do	G191	Mat27:13.07		
 Mat27:13	Mat27:13.t7	word	You	G191	Mat27:13.07		
 Mat27:13	Mat27:13.t8	word	not	G191	Mat27:13.07		
 Mat27:13	Mat27:13.t9	word	hear	G191	Mat27:13.07		
@@ -437,7 +437,7 @@ Mat27:21	Mat27:21.t14	word	asked	G611	Mat27:21.01
 Mat27:21	Mat27:21.t15	word	the	G3588			Mat27:21.03+Mat27:21.10+Mat27:21.14+Mat27:21.17
 Mat27:21	Mat27:21.t16	word	governor.	G2232	Mat27:21.04		
 Mat27:21	Mat27:21.t17	Paragraph Start					
-Mat27:21	Mat27:21.t18	word	Barabbas,”	G912	Mat27:21.18		
+Mat27:21	Mat27:21.t18	word	“Barabbas,”	G912	Mat27:21.18		
 Mat27:21	Mat27:21.t19	word	they	G2036	Mat27:21.16		
 Mat27:21	Mat27:21.t20	word	replied.	G2036	Mat27:21.16		
 Mat27:22	Mat27:22.t1	Paragraph Start					
@@ -475,7 +475,7 @@ Mat27:23	Mat27:23.t12	word	they	G2896	Mat27:23.12
 Mat27:23	Mat27:23.t13	word	shouted	G2896	Mat27:23.12		
 Mat27:23	Mat27:23.t14	word	all	G4057	Mat27:23.11		
 Mat27:23	Mat27:23.t15	word	the	G4057			Mat27:23.01+Mat27:23.09
-Mat27:23	Mat27:23.t16	word	louder	G4057	Mat27:23.11		
+Mat27:23	Mat27:23.t16	word	louder,	G4057	Mat27:23.11		
 Mat27:23	Mat27:23.t17	word	“Crucify	G4717	Mat27:23.14		
 Mat27:23	Mat27:23.t18	word	Him!”	G4717	Mat27:23.14		
 Mat27:24	Mat27:24.t1	Heading	Pilate Washes His Hands				
@@ -525,7 +525,7 @@ Mat27:25	Mat27:25.t1	Paragraph Start
 Mat27:25	Mat27:25.t2	word	All	G3956	Mat27:25.03		
 Mat27:25	Mat27:25.t3	word	the	G3588			Mat27:25.04+Mat27:25.07+Mat27:25.14
 Mat27:25	Mat27:25.t4	word	people	G2992	Mat27:25.05		
-Mat27:25	Mat27:25.t5	word	answered	G611	Mat27:25.02		
+Mat27:25	Mat27:25.t5	word	answered,	G611	Mat27:25.02		
 Mat27:25	Mat27:25.t6	word	“His	G846	Mat27:25.09		
 Mat27:25	Mat27:25.t7	word	blood	G129	Mat27:25.08		
 Mat27:25	Mat27:25.t8	word	[be]	G1909	None		
@@ -830,7 +830,7 @@ Mat27:41	Mat27:41.t1	Paragraph Start
 Mat27:41	Mat27:41.t2	word	In	G3668	Mat27:41.01		
 Mat27:41	Mat27:41.t3	word	the	G3668			Mat27:41.04+Mat27:41.08
 Mat27:41	Mat27:41.t4	word	same	G3668	Mat27:41.01		
-Mat27:41	Mat27:41.t5	word	way	G3668	Mat27:41.01		
+Mat27:41	Mat27:41.t5	word	way,	G3668	Mat27:41.01		
 Mat27:41	Mat27:41.t6	word	the	G3588			Mat27:41.04+Mat27:41.08
 Mat27:41	Mat27:41.t7	word	chief	G749	Mat27:41.05		
 Mat27:41	Mat27:41.t8	word	priests,	G749	Mat27:41.05		
@@ -936,7 +936,7 @@ Mat27:46	Mat27:46.t7	word	out	G310	Mat27:46.06
 Mat27:46	Mat27:46.t8	word	in	G5456	Mat27:46.09		
 Mat27:46	Mat27:46.t9	word	a	G5456			Mat27:46.03+Mat27:46.07
 Mat27:46	Mat27:46.t10	word	loud	G5456	Mat27:46.09		
-Mat27:46	Mat27:46.t11	word	voice	G5456	Mat27:46.09		
+Mat27:46	Mat27:46.t11	word	voice,	G5456	Mat27:46.09		
 Mat27:46	Mat27:46.t12	Paragraph Start					
 Mat27:46	Mat27:46.t13	word	“Eli,	G2241	Mat27:46.12		
 Mat27:46	Mat27:46.t14	word	Eli,	G2241	Mat27:46.12		

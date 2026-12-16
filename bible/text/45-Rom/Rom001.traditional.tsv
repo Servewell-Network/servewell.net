@@ -146,7 +146,7 @@ Rom1:7	Rom1:7.t29	word	Jesus	G2424	Rom1:7.20
 Rom1:7	Rom1:7.t30	word	Christ.	G5547	Rom1:7.21		
 Rom1:8	Rom1:8.t1	Heading	Unashamed of the Gospel				
 Rom1:8	Rom1:8.t2	Paragraph Start					
-Rom1:8	Rom1:8.t3	word	First	G4412	Rom1:8.01		
+Rom1:8	Rom1:8.t3	word	First,	G4412	Rom1:8.01		
 Rom1:8	Rom1:8.t4	word	I	G2168	Rom1:8.03		
 Rom1:8	Rom1:8.t5	word	thank	G2168	Rom1:8.03		
 Rom1:8	Rom1:8.t6	word	my	G1473	Rom1:8.06		
@@ -281,7 +281,7 @@ Rom1:13	Rom1:13.t33	word	have	G2192	Rom1:13.21
 Rom1:13	Rom1:13.t34	word	a	G5100			Rom1:13.16+Rom1:13.28
 Rom1:13	Rom1:13.t35	word	harvest	G2590	Rom1:13.20		
 Rom1:13	Rom1:13.t36	word	among	G1722	Rom1:13.23		
-Rom1:13	Rom1:13.t37	word	you	G4771	Rom1:13.24		
+Rom1:13	Rom1:13.t37	word	you,	G4771	Rom1:13.24		
 Rom1:13	Rom1:13.t38	word	just	G2532	Rom1:13.13		
 Rom1:13	Rom1:13.t39	word	as	G2531	Rom1:13.25		
 Rom1:13	Rom1:13.t40	word	[I	G1722	None		
@@ -376,7 +376,7 @@ Rom1:17	Rom1:17.t19	word	as	G2531	Rom1:17.11
 Rom1:17	Rom1:17.t20	word	it	G1125	Rom1:17.05		
 Rom1:17	Rom1:17.t21	word	is	G1125	Rom1:17.06		
 Rom1:17	Rom1:17.t22	word	written:	G1125	Rom1:17.12		
-Rom1:17	Rom1:17.t23	word	The	G3588			Rom1:17.13
+Rom1:17	Rom1:17.t23	word	“The	G3588			Rom1:17.13
 Rom1:17	Rom1:17.t24	word	righteous	G1342	Rom1:17.15		
 Rom1:17	Rom1:17.t25	word	will	G2198	Rom1:17.18		
 Rom1:17	Rom1:17.t26	word	live	G2198	Rom1:17.18		

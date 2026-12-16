@@ -237,7 +237,7 @@ Ecc7:11	Ecc7:11.t15	word	the	H8121	Ecc7:11.10
 Ecc7:11	Ecc7:11.t16	word	sun.	H8121	Ecc7:11.11		
 Ecc7:12	Ecc7:12.t1	Paragraph Start					
 Ecc7:12	Ecc7:12.t2	word	For	H3588	Ecc7:12.1		
-Ecc7:12	Ecc7:12.t3	word	wisdom	H2451	Ecc7:12.5		
+Ecc7:12	Ecc7:12.t3	word	wisdom,	H2451	Ecc7:12.5		
 Ecc7:12	Ecc7:12.t4	word	like	H3701	Ecc7:12.9		
 Ecc7:12	Ecc7:12.t5	word	money,	H3701	Ecc7:12.9		
 Ecc7:12	Ecc7:12.t6	word	[is]	H6738	None		
@@ -562,7 +562,7 @@ Ecc7:26	Ecc7:26.t31	word	but	H2398	Ecc7:26.31
 Ecc7:26	Ecc7:26.t32	word	the	H2398			Ecc7:26.9+Ecc7:26.25
 Ecc7:26	Ecc7:26.t33	word	sinner	H2398	Ecc7:26.31		
 Ecc7:26	Ecc7:26.t34	word	is	H3920	Ecc7:26.32		
-Ecc7:26	Ecc7:26.t35	word	ensnared	H3920	Ecc7:26.32		
+Ecc7:26	Ecc7:26.t35	word	ensnared.	H3920	Ecc7:26.32		
 Ecc7:27	Ecc7:27.t1	Paragraph Start					
 Ecc7:27	Ecc7:27.t2	word	“Behold,”	H7200	Ecc7:27.1		
 Ecc7:27	Ecc7:27.t3	word	says	H559	Ecc7:27.4		

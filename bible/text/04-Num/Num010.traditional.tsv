@@ -6,7 +6,7 @@ Num10:1	Num10:1.t4	word	the	H3068	None
 Num10:1	Num10:1.t5	word	LORD	H3068	Num10:1.3		
 Num10:1	Num10:1.t6	word	said	H1696	Num10:1.2		
 Num10:1	Num10:1.t7	word	to	H413	Num10:1.4		
-Num10:1	Num10:1.t8	word	Moses	H4872	Num10:1.6		
+Num10:1	Num10:1.t8	word	Moses,	H4872	Num10:1.6		
 Num10:2	Num10:2.t1	word	“Make	H6213	Num10:2.1		
 Num10:2	Num10:2.t2	word	two	H8147	Num10:2.4		
 Num10:2	Num10:2.t3	word	trumpets	H2689	Num10:2.5		
@@ -30,7 +30,7 @@ Num10:2	Num10:2.t20	word	out.	H4550	Num10:2.21
 Num10:3	Num10:3.t1	word	When	H8628	Num10:3.2		
 Num10:3	Num10:3.t2	word	both	H8628	Num10:3.2		
 Num10:3	Num10:3.t3	word	are	H8628	Num10:3.2		
-Num10:3	Num10:3.t4	word	sounded	H8628	Num10:3.2		
+Num10:3	Num10:3.t4	word	sounded,	H8628	Num10:3.2		
 Num10:3	Num10:3.t5	word	the	H3605			Num10:3.11
 Num10:3	Num10:3.t6	word	whole	H3605	Num10:3.9		
 Num10:3	Num10:3.t7	word	congregation	H5712	Num10:3.12		
@@ -585,7 +585,7 @@ Num10:29	Num10:29.t38	word	we	H3190	Num10:29.15
 Num10:29	Num10:29.t39	word	will	H3190	Num10:29.33		
 Num10:29	Num10:29.t40	word	treat	H3190	Num10:29.33		
 Num10:29	Num10:29.t41	word	you	H3190	Num10:29.33		
-Num10:29	Num10:29.t42	word	well	H3190	Num10:29.33		
+Num10:29	Num10:29.t42	word	well,	H3190	Num10:29.33		
 Num10:29	Num10:29.t43	word	for	H3588	Num10:29.34		
 Num10:29	Num10:29.t44	word	the	H3068			Num10:29.9+Num10:29.18
 Num10:29	Num10:29.t45	word	LORD	H3068	Num10:29.38		

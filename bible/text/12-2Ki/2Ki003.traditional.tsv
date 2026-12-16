@@ -152,7 +152,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki3:7	2Ki3:7.t7	word	Jehoshaphat	H3092	2Ki3:7.7		
 2Ki3:7	2Ki3:7.t8	word	king	H4428	2Ki3:7.8		
 2Ki3:7	2Ki3:7.t9	word	of	H3063	2Ki3:7.10		
-2Ki3:7	2Ki3:7.t10	word	Judah	H3063	2Ki3:7.10		
+2Ki3:7	2Ki3:7.t10	word	Judah:	H3063	2Ki3:7.10		
 2Ki3:7	2Ki3:7.t11	word	“The	H4428	None		
 2Ki3:7	2Ki3:7.t12	word	king	H4428	2Ki3:7.13		
 2Ki3:7	2Ki3:7.t13	word	of	H4124	2Ki3:7.14		
@@ -418,7 +418,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki3:14	2Ki3:14.t13	word	before	H6440	2Ki3:14.11		
 2Ki3:14	2Ki3:14.t14	word	whom	H834	2Ki3:14.8		
 2Ki3:14	2Ki3:14.t15	word	I	H5975	2Ki3:14.20		
-2Ki3:14	2Ki3:14.t16	word	stand	H5975	2Ki3:14.9		
+2Ki3:14	2Ki3:14.t16	word	stand,	H5975	2Ki3:14.9		
 2Ki3:14	2Ki3:14.t17	word	were	H3884	2Ki3:14.14		
 2Ki3:14	2Ki3:14.t18	word	it	H3884	2Ki3:14.14		
 2Ki3:14	2Ki3:14.t19	word	not	H3884	2Ki3:14.14		

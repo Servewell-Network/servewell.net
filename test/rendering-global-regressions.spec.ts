@@ -48,6 +48,18 @@ describe('global rendered HTML regressions', () => {
     expect(offenders).toEqual([]);
   });
 
+  it('does not show raw markup from the source in footnotes', () => {
+    const offenders: string[] = [];
+
+    for (const file of htmlFiles) {
+      const html = fs.readFileSync(file, 'utf8');
+      const bodies = html.match(/<span class="footnote-popover-body">.*/g) || [];
+      if (bodies.some(body => /&lt;\/?(?:span|i)\b|&amp;#\d+;/.test(body))) offenders.push(toRelative(root, file));
+    }
+
+    expect(offenders).toEqual([]);
+  });
+
   it('does not repeat a single footnote id more than marker/popover/close-triplet usage', () => {
     const offenders: Array<{ file: string; id: string; count: number }> = [];
 

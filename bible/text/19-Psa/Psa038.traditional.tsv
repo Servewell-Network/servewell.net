@@ -32,7 +32,7 @@ Psa38:2	Psa38:2.t4	word	arrows	H2671	Psa38:2.3
 Psa38:2	Psa38:2.t5	word	have	H5181	Psa38:2.5		
 Psa38:2	Psa38:2.t6	word	pierced	H5181	Psa38:2.5		
 Psa38:2	Psa38:2.t7	word	me	H5181	Psa38:2.5		
-Psa38:2	Psa38:2.t8	word	deeply	H5181	Psa38:2.5		
+Psa38:2	Psa38:2.t8	word	deeply,	H5181	Psa38:2.5		
 Psa38:2	Psa38:2.t9	Paragraph Start					
 Psa38:2	Psa38:2.t10	word	and	H3027	Psa38:2.12		
 Psa38:2	Psa38:2.t11	word	Your	H3027	Psa38:2.13		
@@ -252,6 +252,7 @@ Psa38:14	Psa38:14.t12	word	mouth	H6310	Psa38:14.12
 Psa38:14	Psa38:14.t13	word	offers	H8433	Psa38:14.14		
 Psa38:14	Psa38:14.t14	word	no	H8433	Psa38:14.14		
 Psa38:14	Psa38:14.t15	word	reply.	H8433	Psa38:14.14		
+Psa38:15	Psa38:15.t15	Paragraph Start					
 Psa38:15	Psa38:15.t1	word	I	H3176	Psa38:15.6		
 Psa38:15	Psa38:15.t2	word	wait	H3176	Psa38:15.6		
 Psa38:15	Psa38:15.t3	word	for		Psa38:15.3		

@@ -117,6 +117,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa23:4	2Sa23:4.t27	word	of	H776	2Sa23:4.16		
 2Sa23:4	2Sa23:4.t28	word	the	H776	None		
 2Sa23:4	2Sa23:4.t29	word	earth.’	H776	2Sa23:4.17		
+2Sa23:5	2Sa23:5.t40	Paragraph Start					
 2Sa23:5	2Sa23:5.t1	word	Is	H3808	2Sa23:5.6		
 2Sa23:5	2Sa23:5.t2	word	not	H3808	2Sa23:5.34		
 2Sa23:5	2Sa23:5.t3	word	my	H1004	2Sa23:5.7		
@@ -449,7 +450,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa23:15	2Sa23:15.t21	word	the	H8179	None		
 2Sa23:15	2Sa23:15.t22	word	gate	H8179	2Sa23:15.17		
 2Sa23:15	2Sa23:15.t23	word	of	H1035	2Sa23:15.14		
-2Sa23:15	2Sa23:15.t24	word	Bethlehem	H1035	2Sa23:15.12		
+2Sa23:15	2Sa23:15.t24	word	Bethlehem!”	H1035	2Sa23:15.12		
 2Sa23:16	2Sa23:16.t1	Paragraph Start					
 2Sa23:16	2Sa23:16.t2	word	So	H7969	2Sa23:16.1		
 2Sa23:16	2Sa23:16.t3	word	the	H7969			2Sa23:16.4
@@ -483,7 +484,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa23:16	2Sa23:16.t31	word	to	H8354	2Sa23:16.31		
 2Sa23:16	2Sa23:16.t32	word	drink	H8354	2Sa23:16.32		
 2Sa23:16	2Sa23:16.t33	word	it;	H8354	2Sa23:16.32		
-2Sa23:16	2Sa23:16.t34	word	instead	H5258	2Sa23:16.35		
+2Sa23:16	2Sa23:16.t34	word	instead,	H5258	2Sa23:16.35		
 2Sa23:16	2Sa23:16.t35	word	he	H5258	2Sa23:16.35		
 2Sa23:16	2Sa23:16.t36	word	poured	H5258	2Sa23:16.35		
 2Sa23:16	2Sa23:16.t37	word	it	H5258	2Sa23:16.35		

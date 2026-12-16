@@ -238,7 +238,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa15:9	2Sa15:9.t4	word	peace,”	H7965	2Sa15:9.10		
 2Sa15:9	2Sa15:9.t5	word	said	H559	2Sa15:9.2		
 2Sa15:9	2Sa15:9.t6	word	the	H4428	2Sa15:9.6		
-2Sa15:9	2Sa15:9.t7	word	king	H4428	2Sa15:9.7		
+2Sa15:9	2Sa15:9.t7	word	king.	H4428	2Sa15:9.7		
 2Sa15:9	2Sa15:9.t8	word	So	H6965	2Sa15:9.12		
 2Sa15:9	2Sa15:9.t9	word	[Absalom]	H6965	None		
 2Sa15:9	2Sa15:9.t10	word	got	H6965	2Sa15:9.12		
@@ -404,7 +404,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa15:15	2Sa15:15.t2	word	The	H4428	2Sa15:15.5		
 2Sa15:15	2Sa15:15.t3	word	king’s	H4428	2Sa15:15.6		
 2Sa15:15	2Sa15:15.t4	word	servants	H5650	2Sa15:15.3		
-2Sa15:15	2Sa15:15.t5	word	replied	H559	2Sa15:15.2		
+2Sa15:15	2Sa15:15.t5	word	replied,	H559	2Sa15:15.2		
 2Sa15:15	2Sa15:15.t6	word	“Whatever	H3605	2Sa15:15.12		
 2Sa15:15	2Sa15:15.t7	word	our	H113	2Sa15:15.16		
 2Sa15:15	2Sa15:15.t8	word	lord	H113	2Sa15:15.16		
@@ -538,7 +538,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa15:20	2Sa15:20.t21	word	where	H834	2Sa15:20.18		
 2Sa15:20	2Sa15:20.t22	word	I	H589	2Sa15:20.15		
 2Sa15:20	2Sa15:20.t23	word	am	H1980	2Sa15:20.16		
-2Sa15:20	2Sa15:20.t24	word	going	H1980	2Sa15:20.16		
+2Sa15:20	2Sa15:20.t24	word	going?	H1980	2Sa15:20.16		
 2Sa15:20	2Sa15:20.t25	word	Go	H7725	2Sa15:20.13		
 2Sa15:20	2Sa15:20.t26	word	back	H7725	2Sa15:20.24		
 2Sa15:20	2Sa15:20.t27	word	and	H7725	2Sa15:20.24		
@@ -681,7 +681,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa15:24	2Sa15:24.t25	word	the	H727			2Sa15:24.9+2Sa15:24.18+2Sa15:24.25+2Sa15:24.35+2Sa15:24.41
 2Sa15:24	2Sa15:24.t26	word	ark	H727	2Sa15:24.24		
 2Sa15:24	2Sa15:24.t27	word	of	H430	2Sa15:24.24		
-2Sa15:24	2Sa15:24.t28	word	God	H430	2Sa15:24.19		
+2Sa15:24	2Sa15:24.t28	word	God,	H430	2Sa15:24.19		
 2Sa15:24	2Sa15:24.t29	word	and	H54	2Sa15:24.20		
 2Sa15:24	2Sa15:24.t30	word	Abiathar	H54	2Sa15:24.29		
 2Sa15:24	2Sa15:24.t31	word	offered	H5927	2Sa15:24.28		

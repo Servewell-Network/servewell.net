@@ -196,7 +196,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ch30:6	2Ch30:6.t47	word	of	H7604	2Ch30:6.30		
 2Ch30:6	2Ch30:6.t48	word	you	H7604	2Ch30:6.47		
 2Ch30:6	2Ch30:6.t49	word	who	H7604	2Ch30:6.45		
-2Ch30:6	2Ch30:6.t50	word	remain	H7604	2Ch30:6.45		
+2Ch30:6	2Ch30:6.t50	word	remain,	H7604	2Ch30:6.45		
 2Ch30:6	2Ch30:6.t51	word	who	H6413	2Ch30:6.43		
 2Ch30:6	2Ch30:6.t52	word	have	H6413	2Ch30:6.43		
 2Ch30:6	2Ch30:6.t53	word	escaped	H6413	2Ch30:6.43		
@@ -542,6 +542,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ch30:17	2Ch30:17.t31	word	to	H3068	2Ch30:17.24		
 2Ch30:17	2Ch30:17.t32	word	the	H3068			2Ch30:17.11+2Ch30:17.16
 2Ch30:17	2Ch30:17.t33	word	LORD.	H3068	2Ch30:17.25		
+2Ch30:18	2Ch30:18.t44	Paragraph Start					
 2Ch30:18	2Ch30:18.t1	word	A	H4768			2Ch30:18.3+2Ch30:18.20+2Ch30:18.34
 2Ch30:18	2Ch30:18.t2	word	large	H4768	2Ch30:18.2		
 2Ch30:18	2Ch30:18.t3	word	number	H4768	2Ch30:18.2		

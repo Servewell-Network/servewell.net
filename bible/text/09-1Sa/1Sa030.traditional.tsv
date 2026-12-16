@@ -18,7 +18,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa30:1	1Sa30:1.t17	word	had	H6584	1Sa30:1.16		
 1Sa30:1	1Sa30:1.t18	word	raided	H6584	1Sa30:1.16		
 1Sa30:1	1Sa30:1.t19	word	the	H5045			1Sa30:1.12
-1Sa30:1	1Sa30:1.t20	word	Negev	H5045	1Sa30:1.19		
+1Sa30:1	1Sa30:1.t20	word	Negev,	H5045	1Sa30:1.19		
 1Sa30:1	1Sa30:1.t21	word	attacked	H5221	1Sa30:1.25		
 1Sa30:1	1Sa30:1.t22	word	Ziklag,	H6860	1Sa30:1.9		
 1Sa30:1	1Sa30:1.t23	word	and	H8313	1Sa30:1.29		
@@ -183,7 +183,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa30:8	1Sa30:8.t3	word	inquired	H7592	1Sa30:8.2		
 1Sa30:8	1Sa30:8.t4	word	of	H3068	1Sa30:8.5		
 1Sa30:8	1Sa30:8.t5	word	the	H3068			1Sa30:8.10+1Sa30:8.13
-1Sa30:8	1Sa30:8.t6	word	LORD	H3068	1Sa30:8.5		
+1Sa30:8	1Sa30:8.t6	word	LORD:	H3068	1Sa30:8.5		
 1Sa30:8	1Sa30:8.t7	word	“Should	H7291	1Sa30:8.8		
 1Sa30:8	1Sa30:8.t8	word	I	H7291	1Sa30:8.8		
 1Sa30:8	1Sa30:8.t9	word	pursue	H7291	1Sa30:8.8		
@@ -195,10 +195,10 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa30:8	1Sa30:8.t15	word	them?”	H5381	1Sa30:8.16		
 1Sa30:8	1Sa30:8.t16	Paragraph Start					
 1Sa30:8	1Sa30:8.t17	word	“Pursue	H7291	1Sa30:8.22		
-1Sa30:8	1Sa30:8.t18	word	them	H7291	1Sa30:8.22		
+1Sa30:8	1Sa30:8.t18	word	them,”	H7291	1Sa30:8.22		
 1Sa30:8	1Sa30:8.t19	word	[the	H559	None		
 1Sa30:8	1Sa30:8.t20	word	LORD]	H559	None		
-1Sa30:8	1Sa30:8.t21	word	replied	H559	1Sa30:8.7		
+1Sa30:8	1Sa30:8.t21	word	replied,	H559	1Sa30:8.7		
 1Sa30:8	1Sa30:8.t22	word	“for	H5381	1Sa30:8.23		
 1Sa30:8	1Sa30:8.t23	word	you	H5381	1Sa30:8.26		
 1Sa30:8	1Sa30:8.t24	word	will	H5381	1Sa30:8.26		
@@ -208,7 +208,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa30:8	1Sa30:8.t28	word	and	H5337	1Sa30:8.27		
 1Sa30:8	1Sa30:8.t29	word	rescue	H5337	1Sa30:8.28		
 1Sa30:8	1Sa30:8.t30	word	the	H5337			1Sa30:8.10+1Sa30:8.13
-1Sa30:8	1Sa30:8.t31	word	captives	H5337	1Sa30:8.28		
+1Sa30:8	1Sa30:8.t31	word	captives.”	H5337	1Sa30:8.28		
 1Sa30:9	1Sa30:9.t1	Paragraph Start					
 1Sa30:9	1Sa30:9.t2	word	So	H1980	1Sa30:9.2		
 1Sa30:9	1Sa30:9.t3	word	David	H1732	1Sa30:9.3		
@@ -289,7 +289,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa30:12	1Sa30:12.t14	word	ate	H398	1Sa30:12.12		
 1Sa30:12	1Sa30:12.t15	word	and	H7725	1Sa30:12.13		
 1Sa30:12	1Sa30:12.t16	word	was	H7725	1Sa30:12.14		
-1Sa30:12	1Sa30:12.t17	word	revived	H7725	1Sa30:12.14		
+1Sa30:12	1Sa30:12.t17	word	revived,	H7725	1Sa30:12.14		
 1Sa30:12	1Sa30:12.t18	word	for	H3588	1Sa30:12.19		
 1Sa30:12	1Sa30:12.t19	word	he	H3808	1Sa30:12.20		
 1Sa30:12	1Sa30:12.t20	word	had	H3808	1Sa30:12.20		
@@ -373,7 +373,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa30:15	1Sa30:15.t7	word	these	H2088	1Sa30:15.14		
 1Sa30:15	1Sa30:15.t8	word	raiders?”	H1416	1Sa30:15.12		
 1Sa30:15	1Sa30:15.t9	word	David	H1732	1Sa30:15.5		
-1Sa30:15	1Sa30:15.t10	word	asked	H559	1Sa30:15.2		
+1Sa30:15	1Sa30:15.t10	word	asked.	H559	1Sa30:15.2		
 1Sa30:15	1Sa30:15.t11	Paragraph Start					
 1Sa30:15	1Sa30:15.t12	word	And	H559	1Sa30:15.2		
 1Sa30:15	1Sa30:15.t13	word	[the	H559	None		
@@ -405,7 +405,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa30:15	1Sa30:15.t39	word	lead	H3381	1Sa30:15.7		
 1Sa30:15	1Sa30:15.t40	word	you	H3381	1Sa30:15.30		
 1Sa30:15	1Sa30:15.t41	word	to	H413	1Sa30:15.32		
-1Sa30:15	1Sa30:15.t42	word	[them]	H1416	None		
+1Sa30:15	1Sa30:15.t42	word	[them].”	H1416	None		
 1Sa30:16	1Sa30:16.t1	Paragraph Start					
 1Sa30:16	1Sa30:16.t2	word	So	H3381	1Sa30:16.1		
 1Sa30:16	1Sa30:16.t3	word	he	H3381	1Sa30:16.2		
@@ -490,7 +490,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa30:18	1Sa30:18.t13	word	wives.	H802	1Sa30:18.14		
 1Sa30:19	1Sa30:19.t1	word	Nothing	H3808	1Sa30:19.2		
 1Sa30:19	1Sa30:19.t2	word	was	H5737	1Sa30:19.3		
-1Sa30:19	1Sa30:19.t3	word	missing	H5737	1Sa30:19.3		
+1Sa30:19	1Sa30:19.t3	word	missing,	H5737	1Sa30:19.3		
 1Sa30:19	1Sa30:19.t4	word	young	H6996	1Sa30:19.10		
 1Sa30:19	1Sa30:19.t5	word	or	H5704	1Sa30:19.12		
 1Sa30:19	1Sa30:19.t6	word	old,	H1419	1Sa30:19.15		

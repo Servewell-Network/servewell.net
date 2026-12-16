@@ -81,8 +81,8 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co10:4	2Co10:4.t5	word	warfare	G4752	2Co10:4.05		
 2Co10:4	2Co10:4.t6	word	[are]	G3756	None		
 2Co10:4	2Co10:4.t7	word	not	G3756	2Co10:4.07		
-2Co10:4	2Co10:4.t8	word	the	G4559			2Co10:4.01+2Co10:4.04+2Co10:4.11
-2Co10:4	2Co10:4.t9	word	weapons	G4559	2Co10:4.03		
+2Co10:4	2Co10:4.t8	word	[the	G4559			2Co10:4.01+2Co10:4.04+2Co10:4.11
+2Co10:4	2Co10:4.t9	word	weapons]	G4559	2Co10:4.03		
 2Co10:4	2Co10:4.t10	word	of	G4559	2Co10:4.04		
 2Co10:4	2Co10:4.t11	word	the	G4559			2Co10:4.01+2Co10:4.04+2Co10:4.11
 2Co10:4	2Co10:4.t12	word	flesh.	G4559	2Co10:4.08		
@@ -190,7 +190,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co10:8	2Co10:8.t20	word	than	G2532	2Co10:8.04		
 2Co10:8	2Co10:8.t21	word	tearing	G2506	2Co10:8.22		
 2Co10:8	2Co10:8.t22	word	you	G2506	2Co10:8.18		
-2Co10:8	2Co10:8.t23	word	down	G2506	2Co10:8.22		
+2Co10:8	2Co10:8.t23	word	down,	G2506	2Co10:8.22		
 2Co10:8	2Co10:8.t24	word	I	G153	2Co10:8.25		
 2Co10:8	2Co10:8.t25	word	will	G153	2Co10:8.25		
 2Co10:8	2Co10:8.t26	word	not	G153	2Co10:8.25		
@@ -327,7 +327,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co10:14	2Co10:14.t12	word	come	G2185	2Co10:14.05		
 2Co10:14	2Co10:14.t13	word	to	G1519	2Co10:14.06		
 2Co10:14	2Co10:14.t14	word	you.	G4771	2Co10:14.07		
-2Co10:14	2Co10:14.t15	word	Indeed	G1063	2Co10:14.02		
+2Co10:14	2Co10:14.t15	word	Indeed,	G1063	2Co10:14.02		
 2Co10:14	2Co10:14.t16	word	we	G5348	2Co10:14.14		
 2Co10:14	2Co10:14.t17	word	were	G5348	2Co10:14.14		
 2Co10:14	2Co10:14.t18	word	the	G5348			2Co10:14.16+2Co10:14.18
@@ -370,8 +370,8 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co10:15	2Co10:15.t28	word	will	G3170	2Co10:15.18		
 2Co10:15	2Co10:15.t29	word	greatly	G3170	2Co10:15.18		
 2Co10:15	2Co10:15.t30	word	increase	G3170	2Co10:15.18		
-2Co10:15	2Co10:15.t31	word	as	G3170	2Co10:15.18		
-2Co10:15	2Co10:15.t32	word	well	G3170	2Co10:15.18		
+2Co10:15	2Co10:15.t31	word	[as	G3170	2Co10:15.18		
+2Co10:15	2Co10:15.t32	word	well],	G3170	2Co10:15.18		
 2Co10:16	2Co10:16.t1	word	so	G1519	2Co10:16.01		
 2Co10:16	2Co10:16.t2	word	that	G1519	2Co10:16.01		
 2Co10:16	2Co10:16.t3	word	we	G2097	2Co10:16.05		

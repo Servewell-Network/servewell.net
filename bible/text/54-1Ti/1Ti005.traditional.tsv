@@ -268,7 +268,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ti5:13	1Ti5:13.t29	word	they	G1163	1Ti5:13.05		
 1Ti5:13	1Ti5:13.t30	word	should	G1163	1Ti5:13.21		
 1Ti5:13	1Ti5:13.t31	word	not	G3361	1Ti5:13.20		
-1Ti5:13	1Ti5:13.t32	word	mention.	G3361	1Ti5:13.20		
+1Ti5:13	1Ti5:13.t32	word	[mention].	G3361	1Ti5:13.20		
 1Ti5:14	1Ti5:14.t1	Paragraph Start					
 1Ti5:14	1Ti5:14.t2	word	So	G3767	1Ti5:14.02		
 1Ti5:14	1Ti5:14.t3	word	I	G1014	1Ti5:14.01		
@@ -329,8 +329,8 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ti5:16	1Ti5:16.t28	word	[who	G5503	None		
 1Ti5:16	1Ti5:16.t29	word	are]	G5503	None		
 1Ti5:16	1Ti5:16.t30	word	truly	G3689	1Ti5:16.17		
-1Ti5:16	1Ti5:16.t31	word	in	G3689	1Ti5:16.17		
-1Ti5:16	1Ti5:16.t32	word	need.	G3689	1Ti5:16.17		
+1Ti5:16	1Ti5:16.t31	word	[in	G3689	1Ti5:16.17		
+1Ti5:16	1Ti5:16.t32	word	need].	G3689	1Ti5:16.17		
 1Ti5:17	1Ti5:17.t1	Heading	Honoring Elders				
 1Ti5:17	1Ti5:17.t2	Paragraph Start					
 1Ti5:17	1Ti5:17.t3	word	Elders	G4245	1Ti5:17.04		
@@ -355,7 +355,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ti5:18	1Ti5:18.t2	word	the	G3588			1Ti5:18.03+1Ti5:18.11+1Ti5:18.13
 1Ti5:18	1Ti5:18.t3	word	Scripture	G1124	1Ti5:18.04		
 1Ti5:18	1Ti5:18.t4	word	says,	G3004	1Ti5:18.01		
-1Ti5:18	1Ti5:18.t5	word	Do	G5392	1Ti5:18.08		
+1Ti5:18	1Ti5:18.t5	word	“Do	G5392	1Ti5:18.08		
 1Ti5:18	1Ti5:18.t6	word	not	G5392	1Ti5:18.07		
 1Ti5:18	1Ti5:18.t7	word	muzzle	G5392	1Ti5:18.08		
 1Ti5:18	1Ti5:18.t8	word	an	G1016			1Ti5:18.03+1Ti5:18.11+1Ti5:18.13
@@ -515,7 +515,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ti5:25	1Ti5:25.t1	word	In	G5615	1Ti5:25.01		
 1Ti5:25	1Ti5:25.t2	word	the	G5615			1Ti5:25.03+1Ti5:25.05+1Ti5:25.10
 1Ti5:25	1Ti5:25.t3	word	same	G5615	1Ti5:25.01		
-1Ti5:25	1Ti5:25.t4	word	way	G5615	1Ti5:25.01		
+1Ti5:25	1Ti5:25.t4	word	way,	G5615	1Ti5:25.01		
 1Ti5:25	1Ti5:25.t5	word	good	G2570	1Ti5:25.06		
 1Ti5:25	1Ti5:25.t6	word	deeds	G2041	1Ti5:25.04		
 1Ti5:25	1Ti5:25.t7	word	[are]	G4271	None		

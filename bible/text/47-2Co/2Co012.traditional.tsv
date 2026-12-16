@@ -11,7 +11,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co12:1	2Co12:1.t10	word	is	G4851	2Co12:1.04		
 2Co12:1	2Co12:1.t11	word	nothing	G4851	2Co12:1.04		
 2Co12:1	2Co12:1.t12	word	to	G4851	2Co12:1.04		
-2Co12:1	2Co12:1.t13	word	gain	G4851	2Co12:1.04		
+2Co12:1	2Co12:1.t13	word	gain,	G4851	2Co12:1.04		
 2Co12:1	2Co12:1.t14	word	I	G2064	2Co12:1.06		
 2Co12:1	2Co12:1.t15	word	will	G2064	2Co12:1.06		
 2Co12:1	2Co12:1.t16	word	go	G2064	2Co12:1.06		
@@ -82,7 +82,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co12:4	2Co12:4.t2	word	caught	G726	2Co12:4.02		
 2Co12:4	2Co12:4.t3	word	up	G726	2Co12:4.02		
 2Co12:4	2Co12:4.t4	word	to	G1519	2Co12:4.03		
-2Co12:4	2Co12:4.t5	word	Paradise	G3857	2Co12:4.05		
+2Co12:4	2Co12:4.t5	word	Paradise.	G3857	2Co12:4.05		
 2Co12:4	2Co12:4.t6	word	[The	G191	None		
 2Co12:4	2Co12:4.t7	word	things]	G191	None		
 2Co12:4	2Co12:4.t8	word	he	G191	2Co12:4.07		
@@ -299,7 +299,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co12:11	2Co12:11.t27	word	inferior	G5302	2Co12:11.15		
 2Co12:11	2Co12:11.t28	word	to	G3588	2Co12:11.16		
 2Co12:11	2Co12:11.t29	word	those	G3588	2Co12:11.16		
-2Co12:11	2Co12:11.t30	word	“super-apostles	G5228	2Co12:11.17		
+2Co12:11	2Co12:11.t30	word	“super-apostles,”	G5228	2Co12:11.17		
 2Co12:11	2Co12:11.t31	word	even	G2532	2Co12:11.20		
 2Co12:11	2Co12:11.t32	word	though	G1487	2Co12:11.19		
 2Co12:11	2Co12:11.t33	word	I	G1510	2Co12:11.22		
@@ -346,7 +346,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co12:13	2Co12:13.t22	word	this	G3778	2Co12:13.22		
 2Co12:13	2Co12:13.t23	word	wrong!	G93	2Co12:13.21		
 2Co12:14	2Co12:14.t1	Paragraph Start					
-2Co12:14	2Co12:14.t2	word	See	G2400	2Co12:14.01		
+2Co12:14	2Co12:14.t2	word	See,	G2400	2Co12:14.01		
 2Co12:14	2Co12:14.t3	word	I	G2192	2Co12:14.05		
 2Co12:14	2Co12:14.t4	word	am	G2192	2Co12:14.05		
 2Co12:14	2Co12:14.t5	word	ready	G2093	2Co12:14.04		

@@ -1,7 +1,7 @@
 verse	id	kind	text	strongs	morpheme	resolved	candidates
 Jer3:1	Jer3:1.t1	Heading	The Wages of the Harlot				
 Jer3:1	Jer3:1.t2	Paragraph Start					
-Jer3:1	Jer3:1.t3	word	If	H2005	Jer3:1.3		
+Jer3:1	Jer3:1.t3	word	“If	H2005	Jer3:1.3		
 Jer3:1	Jer3:1.t4	word	a	H376			Jer3:1.30+Jer3:1.32
 Jer3:1	Jer3:1.t5	word	man	H376	Jer3:1.5		
 Jer3:1	Jer3:1.t6	word	divorces	H7971	Jer3:1.4		
@@ -366,7 +366,7 @@ Jer3:12	Jer3:12.t21	word	look	H5307	Jer3:12.23
 Jer3:12	Jer3:12.t22	word	on	H5307	Jer3:12.23		
 Jer3:12	Jer3:12.t23	word	you	H5307	Jer3:12.23		
 Jer3:12	Jer3:12.t24	word	with	H5307	Jer3:12.23		
-Jer3:12	Jer3:12.t25	word	anger	H5307	Jer3:12.23		
+Jer3:12	Jer3:12.t25	word	anger,	H5307	Jer3:12.23		
 Jer3:12	Jer3:12.t26	Paragraph Start					
 Jer3:12	Jer3:12.t27	word	for	H3588	Jer3:12.28		
 Jer3:12	Jer3:12.t28	word	I	H589	Jer3:12.31		
@@ -434,7 +434,7 @@ Jer3:14	Jer3:14.t9	word	“for	H3588	Jer3:14.7
 Jer3:14	Jer3:14.t10	word	I	H595	Jer3:14.8		
 Jer3:14	Jer3:14.t11	word	am	H1166	Jer3:14.9		
 Jer3:14	Jer3:14.t12	word	your	H1166	Jer3:14.9		
-Jer3:14	Jer3:14.t13	word	master	H1166	Jer3:14.9		
+Jer3:14	Jer3:14.t13	word	master,	H1166	Jer3:14.9		
 Jer3:14	Jer3:14.t14	word	and	H3947	Jer3:14.12		
 Jer3:14	Jer3:14.t15	word	I	H3947	Jer3:14.13		
 Jer3:14	Jer3:14.t16	word	will	H3947	Jer3:14.13		

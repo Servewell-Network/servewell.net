@@ -28,7 +28,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki19:2	1Ki19:2.t5	word	messenger	H4397	1Ki19:2.4		
 1Ki19:2	1Ki19:2.t6	word	to	H413	1Ki19:2.5		
 1Ki19:2	1Ki19:2.t7	word	Elijah,	H452	1Ki19:2.7		
-1Ki19:2	1Ki19:2.t8	word	saying	H559	1Ki19:2.9		
+1Ki19:2	1Ki19:2.t8	word	saying,	H559	1Ki19:2.9		
 1Ki19:2	1Ki19:2.t9	word	“May	H430	1Ki19:2.12		
 1Ki19:2	1Ki19:2.t10	word	the	H430	None		
 1Ki19:2	1Ki19:2.t11	word	gods	H430	1Ki19:2.14		
@@ -56,7 +56,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki19:2	1Ki19:2.t33	word	of	H259	1Ki19:2.30		
 1Ki19:2	1Ki19:2.t34	word	[those	H259	None		
 1Ki19:2	1Ki19:2.t35	word	you	H259	1Ki19:2.31		
-1Ki19:2	1Ki19:2.t36	word	killed]	H259	None		
+1Ki19:2	1Ki19:2.t36	word	killed]!”	H259	None		
 1Ki19:3	1Ki19:3.t1	Paragraph Start					
 1Ki19:3	1Ki19:3.t2	word	And	H7200	1Ki19:3.1		
 1Ki19:3	1Ki19:3.t3	word	Elijah	H7200	1Ki19:3.2		
@@ -139,7 +139,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki19:5	1Ki19:5.t17	word	touched	H5060	1Ki19:5.13		
 1Ki19:5	1Ki19:5.t18	word	him		1Ki19:5.15		
 1Ki19:5	1Ki19:5.t19	word	and	H559	1Ki19:5.16		
-1Ki19:5	1Ki19:5.t20	word	said	H559	1Ki19:5.17		
+1Ki19:5	1Ki19:5.t20	word	said,	H559	1Ki19:5.17		
 1Ki19:5	1Ki19:5.t21	word	“Get	H6965	1Ki19:5.20		
 1Ki19:5	1Ki19:5.t22	word	up	H6965	1Ki19:5.20		
 1Ki19:5	1Ki19:5.t23	word	and	H398	1Ki19:5.21		
@@ -254,7 +254,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki19:9	1Ki19:9.t18	word	came	H413	1Ki19:9.5		
 1Ki19:9	1Ki19:9.t19	word	to	H413	1Ki19:9.5		
 1Ki19:9	1Ki19:9.t20	word	him,	H413	1Ki19:9.5		
-1Ki19:9	1Ki19:9.t21	word	saying	H559	1Ki19:9.20		
+1Ki19:9	1Ki19:9.t21	word	saying,	H559	1Ki19:9.20		
 1Ki19:9	1Ki19:9.t22	word	“What	H4100	1Ki19:9.23		
 1Ki19:9	1Ki19:9.t23	word	are		1Ki19:9.16		
 1Ki19:9	1Ki19:9.t24	word	you		1Ki19:9.16		
@@ -659,7 +659,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki19:20	1Ki19:20.t29	word	on	H1980	1Ki19:20.31		
 1Ki19:20	1Ki19:20.t30	word	back,”	H7725	1Ki19:20.32		
 1Ki19:20	1Ki19:20.t31	word	[Elijah]	H559	None		
-1Ki19:20	1Ki19:20.t32	word	replied	H559	1Ki19:20.28		
+1Ki19:20	1Ki19:20.t32	word	replied,	H559	1Ki19:20.28		
 1Ki19:20	1Ki19:20.t33	word	“for	H3588	1Ki19:20.33		
 1Ki19:20	1Ki19:20.t34	word	what	H4100	1Ki19:20.34		
 1Ki19:20	1Ki19:20.t35	word	have	H6213	1Ki19:20.36		

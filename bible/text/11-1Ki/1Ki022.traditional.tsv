@@ -176,13 +176,13 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki22:7	1Ki22:7.t16	word	whom	H1875	1Ki22:7.12		
 1Ki22:7	1Ki22:7.t17	word	we	H1875	1Ki22:7.12		
 1Ki22:7	1Ki22:7.t18	word	can	H1875	1Ki22:7.12		
-1Ki22:7	1Ki22:7.t19	word	inquire	H1875	1Ki22:7.12		
+1Ki22:7	1Ki22:7.t19	word	inquire?”	H1875	1Ki22:7.12		
 1Ki22:8	1Ki22:8.t1	Paragraph Start					
 1Ki22:8	1Ki22:8.t2	word	The	H4428	1Ki22:8.47		
 1Ki22:8	1Ki22:8.t3	word	king	H4428	1Ki22:8.48		
 1Ki22:8	1Ki22:8.t4	word	of	H3478	1Ki22:8.3		
 1Ki22:8	1Ki22:8.t5	word	Israel	H3478	1Ki22:8.5		
-1Ki22:8	1Ki22:8.t6	word	answered	H559	1Ki22:8.2		
+1Ki22:8	1Ki22:8.t6	word	answered,	H559	1Ki22:8.2		
 1Ki22:8	1Ki22:8.t7	word	“There	H5750	1Ki22:8.10		
 1Ki22:8	1Ki22:8.t8	word	is	H5750	1Ki22:8.10		
 1Ki22:8	1Ki22:8.t9	word	still	H5750	1Ki22:8.10		
@@ -401,11 +401,11 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki22:14	1Ki22:14.t15	word	the	H3068	None		
 1Ki22:14	1Ki22:14.t16	word	LORD	H3068	1Ki22:14.12		
 1Ki22:14	1Ki22:14.t17	word	tells	H559	1Ki22:14.11		
-1Ki22:14	1Ki22:14.t18	word	me	H413	1Ki22:14.14		
+1Ki22:14	1Ki22:14.t18	word	me.”	H413	1Ki22:14.14		
 1Ki22:15	1Ki22:15.t1	Paragraph Start					
 1Ki22:15	1Ki22:15.t2	word	When	H935	1Ki22:15.2		
 1Ki22:15	1Ki22:15.t3	word	Micaiah	H935	1Ki22:15.2		
-1Ki22:15	1Ki22:15.t4	word	arrived	H935	1Ki22:15.2		
+1Ki22:15	1Ki22:15.t4	word	arrived,	H935	1Ki22:15.2		
 1Ki22:15	1Ki22:15.t5	word	the	H4428	1Ki22:15.5		
 1Ki22:15	1Ki22:15.t6	word	king	H4428	1Ki22:15.10		
 1Ki22:15	1Ki22:15.t7	word	asked	H559	1Ki22:15.8		
@@ -877,7 +877,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki22:31	1Ki22:31.t22	word	the	H4428			1Ki22:31.8
 1Ki22:31	1Ki22:31.t23	word	king	H4428	1Ki22:31.33		
 1Ki22:31	1Ki22:31.t24	word	of	H3478	1Ki22:31.34		
-1Ki22:31	1Ki22:31.t25	word	Israel	H3478	1Ki22:31.34		
+1Ki22:31	1Ki22:31.t25	word	Israel.”	H3478	1Ki22:31.34		
 1Ki22:32	1Ki22:32.t1	Paragraph Start					
 1Ki22:32	1Ki22:32.t2	word	When	H7393	1Ki22:32.7		
 1Ki22:32	1Ki22:32.t3	word	the	H7393	1Ki22:32.6		
@@ -1441,7 +1441,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki22:53	1Ki22:53.t3	word	served	H5647	1Ki22:53.2		
 1Ki22:53	1Ki22:53.t4	word	and	H7812	1Ki22:53.7		
 1Ki22:53	1Ki22:53.t5	word	worshiped	H7812	1Ki22:53.8		
-1Ki22:53	1Ki22:53.t6	word	Baal	H1168	1Ki22:53.6		
+1Ki22:53	1Ki22:53.t6	word	Baal,	H1168	1Ki22:53.6		
 1Ki22:53	1Ki22:53.t7	word	provoking	H3707	1Ki22:53.12		
 1Ki22:53	1Ki22:53.t8	word	the	H3068			1Ki22:53.5
 1Ki22:53	1Ki22:53.t9	word	LORD,	H3068	1Ki22:53.15		

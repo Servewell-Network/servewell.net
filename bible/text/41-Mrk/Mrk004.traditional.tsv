@@ -51,7 +51,7 @@ Mrk4:2	Mrk4:2.t11	word	in	G1722	Mrk4:2.10
 Mrk4:2	Mrk4:2.t12	word	His	G846	Mrk4:2.13		
 Mrk4:2	Mrk4:2.t13	word	teaching	G1322	Mrk4:2.12		
 Mrk4:2	Mrk4:2.t14	word	He	G2036	Mrk4:2.08		
-Mrk4:2	Mrk4:2.t15	word	said	G2036	Mrk4:2.08		
+Mrk4:2	Mrk4:2.t15	word	said,	G2036	Mrk4:2.08		
 Mrk4:3	Mrk4:3.t1	Paragraph Start					
 Mrk4:3	Mrk4:3.t2	word	“Listen!	G191	Mrk4:3.01		
 Mrk4:3	Mrk4:3.t3	word	A	G3588			Mrk4:3.04+Mrk4:3.06
@@ -122,7 +122,7 @@ Mrk4:6	Mrk4:6.t16	word	no	G3361	Mrk4:6.10
 Mrk4:6	Mrk4:6.t17	word	root.	G4491	Mrk4:6.12		
 Mrk4:7	Mrk4:7.t1	Paragraph Start					
 Mrk4:7	Mrk4:7.t2	word	Other	G243	Mrk4:7.02		
-Mrk4:7	Mrk4:7.t3	word	seed	G243	Mrk4:7.02		
+Mrk4:7	Mrk4:7.t3	word	[seed]	G243	Mrk4:7.02		
 Mrk4:7	Mrk4:7.t4	word	fell	G4098	Mrk4:7.03		
 Mrk4:7	Mrk4:7.t5	word	among	G1519	Mrk4:7.04		
 Mrk4:7	Mrk4:7.t6	word	thorns,	G173	Mrk4:7.06		
@@ -203,7 +203,7 @@ Mrk4:10	Mrk4:10.t21	word	the	G3588			Mrk4:10.09+Mrk4:10.13+Mrk4:10.15
 Mrk4:10	Mrk4:10.t22	word	parable.	G3850	Mrk4:10.16		
 Mrk4:11	Mrk4:11.t1	Paragraph Start					
 Mrk4:11	Mrk4:11.t2	word	He	G2036	Mrk4:11.02		
-Mrk4:11	Mrk4:11.t3	word	replied	G2036	Mrk4:11.02		
+Mrk4:11	Mrk4:11.t3	word	replied,	G2036	Mrk4:11.02		
 Mrk4:11	Mrk4:11.t4	Paragraph Start					
 Mrk4:11	Mrk4:11.t5	word	“The	G3588			Mrk4:11.06+Mrk4:11.09+Mrk4:11.11+Mrk4:11.15+Mrk4:11.19
 Mrk4:11	Mrk4:11.t6	word	mystery	G3466	Mrk4:11.07		
@@ -232,7 +232,7 @@ Mrk4:12	Mrk4:12.t1	word	so	G2443	Mrk4:12.01
 Mrk4:12	Mrk4:12.t2	word	that,	G2443	Mrk4:12.01		
 Mrk4:12	Mrk4:12.t3	End Text	</span>				
 Mrk4:12	Mrk4:12.t4	Paragraph Start					
-Mrk4:12	Mrk4:12.t5	word	they	G991	Mrk4:12.03		
+Mrk4:12	Mrk4:12.t5	word	‘they	G991	Mrk4:12.03		
 Mrk4:12	Mrk4:12.t6	word	may	G991	Mrk4:12.03		
 Mrk4:12	Mrk4:12.t7	word	be	G991	Mrk4:12.03		
 Mrk4:12	Mrk4:12.t8	word	ever	G991	Mrk4:12.03		
@@ -255,7 +255,7 @@ Mrk4:12	Mrk4:12.t24	word	turn	G1994	Mrk4:12.14
 Mrk4:12	Mrk4:12.t25	Paragraph Start					
 Mrk4:12	Mrk4:12.t26	word	and	G2532	Mrk4:12.15		
 Mrk4:12	Mrk4:12.t27	word	be	G863	Mrk4:12.16		
-Mrk4:12	Mrk4:12.t28	word	forgiven	G863	Mrk4:12.16		
+Mrk4:12	Mrk4:12.t28	word	forgiven.’”	G863	Mrk4:12.16		
 Mrk4:12	Mrk4:12.t29	Footnotes	Isaiah 6:9–10 (see also LXX)				
 Mrk4:13	Mrk4:13.t1	Heading	The Parable of the Sower Explained				
 Mrk4:13	Mrk4:13.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../matthew/13.htm#18|>Matthew 13:18–23</a>; <a href =|../luke/8.htm#11|>Luke 8:11–15</a>)</span>				
@@ -266,7 +266,7 @@ Mrk4:13	Mrk4:13.t6	word	said	G3004	Mrk4:13.02
 Mrk4:13	Mrk4:13.t7	word	to	G846	Mrk4:13.03		
 Mrk4:13	Mrk4:13.t8	word	them,	G846	Mrk4:13.03		
 Mrk4:13	Mrk4:13.t9	Paragraph Start					
-Mrk4:13	Mrk4:13.t10	word	Do	G1492	Mrk4:13.05		
+Mrk4:13	Mrk4:13.t10	word	“Do	G1492	Mrk4:13.05		
 Mrk4:13	Mrk4:13.t11	word	you	G1492	Mrk4:13.05		
 Mrk4:13	Mrk4:13.t12	word	not	G1492	Mrk4:13.04		
 Mrk4:13	Mrk4:13.t13	word	understand	G1492	Mrk4:13.05		
@@ -501,7 +501,7 @@ Mrk4:24	Mrk4:24.t2	word	He	G2036	Mrk4:24.02
 Mrk4:24	Mrk4:24.t3	word	went	G2036	Mrk4:24.02		
 Mrk4:24	Mrk4:24.t4	word	on	G2036	Mrk4:24.02		
 Mrk4:24	Mrk4:24.t5	word	to	G2036	Mrk4:24.03		
-Mrk4:24	Mrk4:24.t6	word	say	G2036	Mrk4:24.02		
+Mrk4:24	Mrk4:24.t6	word	say,	G2036	Mrk4:24.02		
 Mrk4:24	Mrk4:24.t7	Paragraph Start					
 Mrk4:24	Mrk4:24.t8	word	“Pay	G991	Mrk4:24.04		
 Mrk4:24	Mrk4:24.t9	word	attention	G991	Mrk4:24.04		
@@ -818,7 +818,7 @@ Mrk4:38	Mrk4:38.t12	word	they	G1453	Mrk4:38.12
 Mrk4:38	Mrk4:38.t13	word	woke	G1453	Mrk4:38.12		
 Mrk4:38	Mrk4:38.t14	word	Him	G846	Mrk4:38.13		
 Mrk4:38	Mrk4:38.t15	word	and	G2532	Mrk4:38.14		
-Mrk4:38	Mrk4:38.t16	word	said	G3004	Mrk4:38.15		
+Mrk4:38	Mrk4:38.t16	word	said,	G3004	Mrk4:38.15		
 Mrk4:38	Mrk4:38.t17	word	“Teacher,	G1320	Mrk4:38.17		
 Mrk4:38	Mrk4:38.t18	word	don’t	G3199	Mrk4:38.19		
 Mrk4:38	Mrk4:38.t19	word	You	G3199	Mrk4:38.19		
@@ -878,7 +878,7 @@ Mrk4:40	Mrk4:40.t17	End Text	</span>
 Mrk4:41	Mrk4:41.t1	Paragraph Start					
 Mrk4:41	Mrk4:41.t2	word	Overwhelmed	G5399	Mrk4:41.02		
 Mrk4:41	Mrk4:41.t3	word	with	G5399	Mrk4:41.02		
-Mrk4:41	Mrk4:41.t4	word	fear	G5399	Mrk4:41.02		
+Mrk4:41	Mrk4:41.t4	word	fear,	G5399	Mrk4:41.02		
 Mrk4:41	Mrk4:41.t5	word	they	G2036	Mrk4:41.02		
 Mrk4:41	Mrk4:41.t6	word	asked	G2036	Mrk4:41.06		
 Mrk4:41	Mrk4:41.t7	word	one	G240	Mrk4:41.08		

@@ -20,7 +20,7 @@ Jer36:1	Jer36:1.t18	word	to	H413	Jer36:1.19
 Jer36:1	Jer36:1.t19	word	Jeremiah	H3414	Jer36:1.21		
 Jer36:1	Jer36:1.t20	word	from	H3068	Jer36:1.22		
 Jer36:1	Jer36:1.t21	word	the	H3068			Jer36:1.5+Jer36:1.15+Jer36:1.17
-Jer36:1	Jer36:1.t22	word	LORD	H3068	Jer36:1.24		
+Jer36:1	Jer36:1.t22	word	LORD:	H3068	Jer36:1.24		
 Jer36:2	Jer36:2.t1	word	“Take	H3947	Jer36:2.1		
 Jer36:2	Jer36:2.t2	word	a	H4039			Jer36:2.15+Jer36:2.34+Jer36:2.46+Jer36:2.48
 Jer36:2	Jer36:2.t3	word	scroll	H4039	Jer36:2.5		
@@ -488,7 +488,7 @@ Jer36:15	Jer36:15.t2	word	“Please	H4994	Jer36:15.6
 Jer36:15	Jer36:15.t3	word	sit	H3427	Jer36:15.5		
 Jer36:15	Jer36:15.t4	word	down,”	H3427	Jer36:15.5		
 Jer36:15	Jer36:15.t5	word	they	H559	Jer36:15.2		
-Jer36:15	Jer36:15.t6	word	said	H559	Jer36:15.2		
+Jer36:15	Jer36:15.t6	word	said,	H559	Jer36:15.2		
 Jer36:15	Jer36:15.t7	word	“and	H7121	Jer36:15.1		
 Jer36:15	Jer36:15.t8	word	read	H7121	Jer36:15.8		
 Jer36:15	Jer36:15.t9	word	it	H241	Jer36:15.9		
@@ -711,7 +711,7 @@ Jer36:23	Jer36:23.t22	word	throw	H7993	Jer36:23.18
 Jer36:23	Jer36:23.t23	word	[them]	H7993	None		
 Jer36:23	Jer36:23.t24	word	into	H413	Jer36:23.19		
 Jer36:23	Jer36:23.t25	word	the	H254	Jer36:23.26		
-Jer36:23	Jer36:23.t26	word	firepot	H254	Jer36:23.27		
+Jer36:23	Jer36:23.t26	word	firepot,	H254	Jer36:23.27		
 Jer36:23	Jer36:23.t27	word	until	H5704	Jer36:23.28		
 Jer36:23	Jer36:23.t28	word	the	H3605			Jer36:23.15+Jer36:23.21+Jer36:23.26+Jer36:23.33+Jer36:23.37+Jer36:23.42
 Jer36:23	Jer36:23.t29	word	entire	H3605	Jer36:23.31		

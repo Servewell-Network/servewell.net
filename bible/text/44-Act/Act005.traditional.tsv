@@ -167,7 +167,7 @@ Act5:7	Act5:7.t15	word	happened.	G1096	Act5:7.14
 Act5:8	Act5:8.t1	word	“Tell	G2036	Act5:8.07		
 Act5:8	Act5:8.t2	word	me,”	G1473	Act5:8.08		
 Act5:8	Act5:8.t3	word	said	G611	Act5:8.01		
-Act5:8	Act5:8.t4	word	Peter	G4074	Act5:8.06		
+Act5:8	Act5:8.t4	word	Peter,	G4074	Act5:8.06		
 Act5:8	Act5:8.t5	word	“[is	G1487	None		
 Act5:8	Act5:8.t6	word	this]	G1487	None		
 Act5:8	Act5:8.t7	word	the	G5118			Act5:8.05+Act5:8.11+Act5:8.14
@@ -175,7 +175,7 @@ Act5:8	Act5:8.t8	word	price	G5118	Act5:8.10
 Act5:8	Act5:8.t9	word	you	G591	Act5:8.13		
 Act5:8	Act5:8.t10	word	[and	G591	None		
 Act5:8	Act5:8.t11	word	your	G591	Act5:8.13		
-Act5:8	Act5:8.t12	word	husband	G591	Act5:8.13		
+Act5:8	Act5:8.t12	word	husband]	G591	Act5:8.13		
 Act5:8	Act5:8.t13	word	got	G591	Act5:8.13		
 Act5:8	Act5:8.t14	word	for	G3588	Act5:8.10		
 Act5:8	Act5:8.t15	word	the	G3588			Act5:8.05+Act5:8.11+Act5:8.14
@@ -222,7 +222,7 @@ Act5:9	Act5:9.t31	word	will	G1627	Act5:9.27
 Act5:9	Act5:9.t32	word	carry	G1627	Act5:9.27		
 Act5:9	Act5:9.t33	word	you	G1627	Act5:9.27		
 Act5:9	Act5:9.t34	word	out	G1627	Act5:9.27		
-Act5:9	Act5:9.t35	word	[also]	G1627	None		
+Act5:9	Act5:9.t35	word	[also].”	G1627	None		
 Act5:10	Act5:10.t1	Paragraph Start					
 Act5:10	Act5:10.t2	word	At	G3916	Act5:10.04		
 Act5:10	Act5:10.t3	word	that	G3916	Act5:10.03		
@@ -325,7 +325,7 @@ Act5:14	Act5:14.t17	word	women.	G1135	Act5:14.11
 Act5:15	Act5:15.t1	Paragraph Start					
 Act5:15	Act5:15.t2	word	As	G5620	Act5:15.01		
 Act5:15	Act5:15.t3	word	a	G5620			Act5:15.04+Act5:15.07+Act5:15.19
-Act5:15	Act5:15.t4	word	result	G5620	Act5:15.01		
+Act5:15	Act5:15.t4	word	result,	G5620	Act5:15.01		
 Act5:15	Act5:15.t5	word	[people]	G1627	None		
 Act5:15	Act5:15.t6	word	brought	G1627	Act5:15.06		
 Act5:15	Act5:15.t7	word	the	G3588			Act5:15.04+Act5:15.07+Act5:15.19
@@ -576,7 +576,7 @@ Act5:25	Act5:25.t2	word	someone	G5100	Act5:25.03
 Act5:25	Act5:25.t3	word	came	G3854	Act5:25.01		
 Act5:25	Act5:25.t4	word	in	G3854	Act5:25.01		
 Act5:25	Act5:25.t5	word	[and]	G518	None		
-Act5:25	Act5:25.t6	word	announced	G518	Act5:25.04		
+Act5:25	Act5:25.t6	word	announced,	G518	Act5:25.04		
 Act5:25	Act5:25.t7	word	“Look,	G2400	Act5:25.08		
 Act5:25	Act5:25.t8	word	the	G3588			Act5:25.09+Act5:25.14+Act5:25.18+Act5:25.23
 Act5:25	Act5:25.t9	word	men	G435	Act5:25.10		
@@ -674,7 +674,7 @@ Act5:29	Act5:29.t4	word	and	G2532	Act5:29.05
 Act5:29	Act5:29.t5	word	the	G3588			Act5:29.03+Act5:29.06
 Act5:29	Act5:29.t6	word	other	G652	Act5:29.07		
 Act5:29	Act5:29.t7	word	apostles	G652	Act5:29.07		
-Act5:29	Act5:29.t8	word	replied	G611	Act5:29.01		
+Act5:29	Act5:29.t8	word	replied,	G611	Act5:29.01		
 Act5:29	Act5:29.t9	word	“We	G3980	Act5:29.09		
 Act5:29	Act5:29.t10	word	must	G3980	Act5:29.09		
 Act5:29	Act5:29.t11	word	obey	G3980	Act5:29.09		
@@ -711,8 +711,8 @@ Act5:31	Act5:31.t8	word	[as]	G747	None
 Act5:31	Act5:31.t9	word	Prince	G747	Act5:31.04		
 Act5:31	Act5:31.t10	word	and	G2532	Act5:31.05		
 Act5:31	Act5:31.t11	word	Savior,	G4990	Act5:31.06		
-Act5:31	Act5:31.t12	word	in	G1325	Act5:31.12		
-Act5:31	Act5:31.t13	word	order	G1325	Act5:31.12		
+Act5:31	Act5:31.t12	word	[in	G1325	Act5:31.12		
+Act5:31	Act5:31.t13	word	order]	G1325	Act5:31.12		
 Act5:31	Act5:31.t14	word	to	G1325	Act5:31.12		
 Act5:31	Act5:31.t15	word	grant	G1325	Act5:31.12		
 Act5:31	Act5:31.t16	word	repentance	G3341	Act5:31.13		
@@ -803,7 +803,7 @@ Act5:35	Act5:35.t2	word	“Men	G435	Act5:35.05
 Act5:35	Act5:35.t3	word	of	G2475	Act5:35.06		
 Act5:35	Act5:35.t4	word	Israel,”	G2475	Act5:35.06		
 Act5:35	Act5:35.t5	word	he	G2036	Act5:35.01		
-Act5:35	Act5:35.t6	word	said	G2036	Act5:35.01		
+Act5:35	Act5:35.t6	word	said,	G2036	Act5:35.01		
 Act5:35	Act5:35.t7	word	“consider	G4337	Act5:35.07		
 Act5:35	Act5:35.t8	word	carefully	G4337	Act5:35.07		
 Act5:35	Act5:35.t9	word	what	G5101	Act5:35.13		

@@ -1,4 +1,6 @@
 verse	id	kind	text	strongs	morpheme	resolved	candidates
+Ezk32:1	Ezk32:1.t22	Heading	A Lament for Pharaoh King of Egypt				
+Ezk32:1	Ezk32:1.t23	Paragraph Start					
 Ezk32:1	Ezk32:1.t1	word	In	H8147	Ezk32:1.3		
 Ezk32:1	Ezk32:1.t2	word	the	H8147	None		
 Ezk32:1	Ezk32:1.t3	word	twelfth	H8147	Ezk32:1.4		
@@ -196,7 +198,7 @@ Ezk32:6	Ezk32:6.t22	word	the	H650			Ezk32:6.11
 Ezk32:6	Ezk32:6.t23	word	ravines	H650	Ezk32:6.14		
 Ezk32:6	Ezk32:6.t24	word	will	H4390	Ezk32:6.15		
 Ezk32:6	Ezk32:6.t25	word	be	H4390	Ezk32:6.15		
-Ezk32:6	Ezk32:6.t26	word	filled	H4390	Ezk32:6.15		
+Ezk32:6	Ezk32:6.t26	word	filled.	H4390	Ezk32:6.15		
 Ezk32:7	Ezk32:7.t1	Paragraph Start					
 Ezk32:7	Ezk32:7.t2	word	When	H3518	Ezk32:7.3		
 Ezk32:7	Ezk32:7.t3	word	I	H3518	Ezk32:7.2		
@@ -511,7 +513,7 @@ Ezk32:16	Ezk32:16.t24	word	multitudes	H1995	Ezk32:16.20
 Ezk32:16	Ezk32:16.t25	word	they	H6969	Ezk32:16.22		
 Ezk32:16	Ezk32:16.t26	word	will	H6969	Ezk32:16.22		
 Ezk32:16	Ezk32:16.t27	word	chant	H6969	Ezk32:16.22		
-Ezk32:16	Ezk32:16.t28	word	it	H6969	Ezk32:16.22		
+Ezk32:16	Ezk32:16.t28	word	it,	H6969	Ezk32:16.22		
 Ezk32:16	Ezk32:16.t29	word	declares	H5002	Ezk32:16.25		
 Ezk32:16	Ezk32:16.t30	word	the	H136			Ezk32:16.7
 Ezk32:16	Ezk32:16.t31	word	Lord	H136	Ezk32:16.26		

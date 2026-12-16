@@ -680,8 +680,8 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co15:34	1Co15:34.t8	word	sinning;	G264	1Co15:34.05		
 1Co15:34	1Co15:34.t9	word	for	G1063	1Co15:34.07		
 1Co15:34	1Co15:34.t10	word	some	G5100	1Co15:34.09		
-1Co15:34	1Co15:34.t11	word	of	G5100	1Co15:34.09		
-1Co15:34	1Co15:34.t12	word	you	G5100	1Co15:34.09		
+1Co15:34	1Co15:34.t11	word	[of	G5100	1Co15:34.09		
+1Co15:34	1Co15:34.t12	word	you]	G5100	1Co15:34.09		
 1Co15:34	1Co15:34.t13	word	are	G56	1Co15:34.06		
 1Co15:34	1Co15:34.t14	word	ignorant	G56	1Co15:34.06		
 1Co15:34	1Co15:34.t15	word	of	G2316	1Co15:34.08		
@@ -781,9 +781,9 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co15:39	1Co15:39.t13	word	flesh,	G4561	1Co15:39.06		
 1Co15:39	1Co15:39.t14	word	animals	G2934	1Co15:39.15		
 1Co15:39	1Co15:39.t15	word	[have]	G2934	None		
-1Co15:39	1Co15:39.t16	word	another	G243	1Co15:39.12		
+1Co15:39	1Co15:39.t16	word	another,	G243	1Co15:39.12		
 1Co15:39	1Co15:39.t17	word	birds	G4421	1Co15:39.19		
-1Co15:39	1Co15:39.t18	word	another	G243	1Co15:39.20		
+1Co15:39	1Co15:39.t18	word	another,	G243	1Co15:39.20		
 1Co15:39	1Co15:39.t19	word	and	G1161	1Co15:39.17		
 1Co15:39	1Co15:39.t20	word	fish	G2486	1Co15:39.22		
 1Co15:39	1Co15:39.t21	word	another.	G243	1Co15:39.20		
@@ -825,7 +825,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co15:41	1Co15:41.t7	word	splendor,	G1391	1Co15:41.02		
 1Co15:41	1Co15:41.t8	word	[the]	G4582	None		
 1Co15:41	1Co15:41.t9	word	moon	G4582	1Co15:41.07		
-1Co15:41	1Co15:41.t10	word	another	G243	1Co15:41.09		
+1Co15:41	1Co15:41.t10	word	another,	G243	1Co15:41.09		
 1Co15:41	1Co15:41.t11	word	and	G2532	1Co15:41.04		
 1Co15:41	1Co15:41.t12	word	[the]	G792	None		
 1Co15:41	1Co15:41.t13	word	stars	G792	1Co15:41.11		
@@ -1007,7 +1007,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co15:50	1Co15:50.t5	word	I	G5346	1Co15:50.03		
 1Co15:50	1Co15:50.t6	word	declare	G5346	1Co15:50.03		
 1Co15:50	1Co15:50.t7	word	[to	G5346	None		
-1Co15:50	1Co15:50.t8	word	you]	G5346	None		
+1Co15:50	1Co15:50.t8	word	you],	G5346	None		
 1Co15:50	1Co15:50.t9	word	brothers,	G80	1Co15:50.04		
 1Co15:50	1Co15:50.t10	word	that	G3754	1Co15:50.05		
 1Co15:50	1Co15:50.t11	word	flesh	G4561	1Co15:50.06		

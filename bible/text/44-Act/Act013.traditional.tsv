@@ -29,7 +29,7 @@ Act13:1	Act13:1.t27	word	up	G4939	Act13:1.30
 Act13:1	Act13:1.t28	word	with	G4939	Act13:1.30		
 Act13:1	Act13:1.t29	word	Herod	G2264	Act13:1.27		
 Act13:1	Act13:1.t30	word	the	G3588			Act13:1.07+Act13:1.13+Act13:1.18+Act13:1.23+Act13:1.28
-Act13:1	Act13:1.t31	word	tetrarch	G5076	Act13:1.29		
+Act13:1	Act13:1.t31	word	tetrarch),	G5076	Act13:1.29		
 Act13:1	Act13:1.t32	word	and	G2532	Act13:1.31		
 Act13:1	Act13:1.t33	word	Saul.	G4569	Act13:1.32		
 Act13:2	Act13:2.t1	word	[While]	G1161	None		
@@ -367,7 +367,7 @@ Act13:15	Act13:15.t12	word	leaders	G752	Act13:15.12
 Act13:15	Act13:15.t13	word	sent	G649	Act13:15.10		
 Act13:15	Act13:15.t14	word	word	G649	Act13:15.10		
 Act13:15	Act13:15.t15	word	to	G4314	Act13:15.13		
-Act13:15	Act13:15.t16	word	them	G846	Act13:15.14		
+Act13:15	Act13:15.t16	word	them:	G846	Act13:15.14		
 Act13:15	Act13:15.t17	word	“Brothers,	G80	Act13:15.17		
 Act13:15	Act13:15.t18	word	if	G1487	Act13:15.18		
 Act13:15	Act13:15.t19	word	you	G1510	Act13:15.22		
@@ -625,7 +625,7 @@ Act13:26	Act13:26.t4	word	of	G11	Act13:26.05
 Act13:26	Act13:26.t5	word	Abraham,	G11	Act13:26.05		
 Act13:26	Act13:26.t6	word	and	G2532	Act13:26.06		
 Act13:26	Act13:26.t7	word	you	G4771	Act13:26.09		
-Act13:26	Act13:26.t8	word	Gentiles	G4771	Act13:26.09		
+Act13:26	Act13:26.t8	word	[Gentiles]	G4771	Act13:26.09		
 Act13:26	Act13:26.t9	word	who	G4771	Act13:26.09		
 Act13:26	Act13:26.t10	word	fear	G5399	Act13:26.10		
 Act13:26	Act13:26.t11	word	God,	G2316	Act13:26.12		
@@ -751,7 +751,7 @@ Act13:32	Act13:32.t6	word	to	G2097	Act13:32.04
 Act13:32	Act13:32.t7	word	you	G2097	Act13:32.04		
 Act13:32	Act13:32.t8	word	the	G2097			Act13:32.05+Act13:32.07
 Act13:32	Act13:32.t9	word	good	G2097	Act13:32.04		
-Act13:32	Act13:32.t10	word	news	G2097	Act13:32.04		
+Act13:32	Act13:32.t10	word	news:	G2097	Act13:32.04		
 Act13:32	Act13:32.t11	word	[What	G1860	None		
 Act13:32	Act13:32.t12	word	God]	G1860	None		
 Act13:32	Act13:32.t13	word	promised	G1860	Act13:32.09		
@@ -767,7 +767,7 @@ Act13:33	Act13:33.t7	word	children,	G5043	Act13:33.07
 Act13:33	Act13:33.t8	word	by	G450	Act13:33.10		
 Act13:33	Act13:33.t9	word	raising	G450	Act13:33.10		
 Act13:33	Act13:33.t10	word	up	G450	Act13:33.10		
-Act13:33	Act13:33.t11	word	Jesus	G450	Act13:33.10		
+Act13:33	Act13:33.t11	word	Jesus.	G450	Act13:33.10		
 Act13:33	Act13:33.t12	word	As	G5613	Act13:33.12		
 Act13:33	Act13:33.t13	word	it	G1125	Act13:33.17		
 Act13:33	Act13:33.t14	word	is	G1125	Act13:33.17		
@@ -787,7 +787,7 @@ Act13:33	Act13:33.t27	word	I	G1473	Act13:33.24
 Act13:33	Act13:33.t28	word	have	G1080	Act13:33.26		
 Act13:33	Act13:33.t29	word	become	G1080	Act13:33.26		
 Act13:33	Act13:33.t30	word	Your	G1080	Act13:33.26		
-Act13:33	Act13:33.t31	word	Father	G1080	Act13:33.26		
+Act13:33	Act13:33.t31	word	Father.’	G1080	Act13:33.26		
 Act13:33	Act13:33.t32	Footnotes	Psalm 2:7; literally <i>today I have begotten You</i>				
 Act13:34	Act13:34.t1	Paragraph Start					
 Act13:34	Act13:34.t2	word	In	G3754	Act13:34.01		

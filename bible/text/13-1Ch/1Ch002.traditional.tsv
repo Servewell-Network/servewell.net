@@ -132,7 +132,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ch2:9	1Ch2:9.t5	word	were	H3205	1Ch2:9.5		
 1Ch2:9	1Ch2:9.t6	word	born	H3205	1Ch2:9.5		
 1Ch2:9	1Ch2:9.t7	word	to	H2696	1Ch2:9.3		
-1Ch2:9	1Ch2:9.t8	word	Hezron	H2696	1Ch2:9.3		
+1Ch2:9	1Ch2:9.t8	word	Hezron:	H2696	1Ch2:9.3		
 1Ch2:9	1Ch2:9.t9	word	Jerahmeel,	H3396	1Ch2:9.11		
 1Ch2:9	1Ch2:9.t10	word	Ram,	H7410	1Ch2:9.15		
 1Ch2:9	1Ch2:9.t11	word	and	H3621	1Ch2:9.19		
@@ -341,7 +341,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ch2:23	1Ch2:23.t3	word	and	H758	1Ch2:23.1		
 1Ch2:23	1Ch2:23.t4	word	Aram	H758	1Ch2:23.6		
 1Ch2:23	1Ch2:23.t5	word	captured	H3947	1Ch2:23.2		
-1Ch2:23	1Ch2:23.t6	word	Havvoth-jair	H2334	1Ch2:23.9		
+1Ch2:23	1Ch2:23.t6	word	Havvoth-jair,	H2334	1Ch2:23.9		
 1Ch2:23	1Ch2:23.t7	Footnotes	Or <i>the villages of Jair</i>				
 1Ch2:23	1Ch2:23.t8	word	along	H853			1Ch2:23.11+1Ch2:23.12+1Ch2:23.13
 1Ch2:23	1Ch2:23.t9	word	with	H853	1Ch2:23.12		

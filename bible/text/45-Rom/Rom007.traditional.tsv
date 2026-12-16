@@ -461,9 +461,9 @@ Rom7:17	Rom7:17.t15	word	sin	G266	Rom7:17.12
 Rom7:17	Rom7:17.t16	word	living	G3611	Rom7:17.09		
 Rom7:17	Rom7:17.t17	word	in	G1722	Rom7:17.10		
 Rom7:17	Rom7:17.t18	word	me	G1473	Rom7:17.11		
-Rom7:17	Rom7:17.t19	word	that	G1473	Rom7:17.11		
+Rom7:17	Rom7:17.t19	word	[that	G1473	Rom7:17.11		
 Rom7:17	Rom7:17.t20	word	does	G1473	Rom7:17.11		
-Rom7:17	Rom7:17.t21	word	it.	G1473	Rom7:17.11		
+Rom7:17	Rom7:17.t21	word	it].	G1473	Rom7:17.11		
 Rom7:18	Rom7:18.t1	Paragraph Start					
 Rom7:18	Rom7:18.t2	word	I	G1492	Rom7:18.01		
 Rom7:18	Rom7:18.t3	word	know	G1492	Rom7:18.01		
@@ -542,9 +542,9 @@ Rom7:20	Rom7:20.t21	word	sin	G266	Rom7:20.18
 Rom7:20	Rom7:20.t22	word	living	G3611	Rom7:20.15		
 Rom7:20	Rom7:20.t23	word	in	G1722	Rom7:20.16		
 Rom7:20	Rom7:20.t24	word	me	G1473	Rom7:20.17		
-Rom7:20	Rom7:20.t25	word	that	G1473	Rom7:20.17		
+Rom7:20	Rom7:20.t25	word	[that	G1473	Rom7:20.17		
 Rom7:20	Rom7:20.t26	word	does	G1473	Rom7:20.17		
-Rom7:20	Rom7:20.t27	word	it.	G1473	Rom7:20.17		
+Rom7:20	Rom7:20.t27	word	it].	G1473	Rom7:20.17		
 Rom7:21	Rom7:21.t1	Paragraph Start					
 Rom7:21	Rom7:21.t2	word	So	G686	Rom7:21.02		
 Rom7:21	Rom7:21.t3	word	[this	G3588	None		
@@ -581,8 +581,8 @@ Rom7:23	Rom7:23.t2	word	I	G991	Rom7:23.01
 Rom7:23	Rom7:23.t3	word	see	G991	Rom7:23.01		
 Rom7:23	Rom7:23.t4	word	another	G2087	Rom7:23.03		
 Rom7:23	Rom7:23.t5	word	law	G3551	Rom7:23.04		
-Rom7:23	Rom7:23.t6	word	at	G3551	Rom7:23.04		
-Rom7:23	Rom7:23.t7	word	work	G3551	Rom7:23.04		
+Rom7:23	Rom7:23.t6	word	[at	G3551	Rom7:23.04		
+Rom7:23	Rom7:23.t7	word	work]	G3551	Rom7:23.04		
 Rom7:23	Rom7:23.t8	word	in	G1722	Rom7:23.05		
 Rom7:23	Rom7:23.t9	word	my	G1473	Rom7:23.07		
 Rom7:23	Rom7:23.t10	word	body,	G3196	Rom7:23.27		

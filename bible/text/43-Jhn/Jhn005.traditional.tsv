@@ -43,7 +43,7 @@ Jhn5:2	Jhn5:2.t23	word	Bethesda.	G964	Jhn5:2.13
 Jhn5:2	Jhn5:2.t24	Footnotes	NA, NE, and WH <i>Bethzatha</i>				
 Jhn5:3	Jhn5:3.t1	word	On	G1722	Jhn5:3.01		
 Jhn5:3	Jhn5:3.t2	word	these	G3778	Jhn5:3.02		
-Jhn5:3	Jhn5:3.t3	word	walkways	G3778	Jhn5:3.02		
+Jhn5:3	Jhn5:3.t3	word	[walkways]	G3778	Jhn5:3.02		
 Jhn5:3	Jhn5:3.t4	Footnotes	Literally <i>In these</i>				
 Jhn5:3	Jhn5:3.t5	word	lay	G2621	Jhn5:3.03		
 Jhn5:3	Jhn5:3.t6	word	a	G4128			Jhn5:3.06+Jhn5:3.12+Jhn5:3.13
@@ -104,7 +104,7 @@ Jhn5:7	Jhn5:7.t1	Paragraph Start
 Jhn5:7	Jhn5:7.t2	word	“Sir,”	G2962	Jhn5:7.05		
 Jhn5:7	Jhn5:7.t3	word	the	G3588			Jhn5:7.03+Jhn5:7.12+Jhn5:7.17
 Jhn5:7	Jhn5:7.t4	word	invalid	G770	Jhn5:7.04		
-Jhn5:7	Jhn5:7.t5	word	replied	G611	Jhn5:7.01		
+Jhn5:7	Jhn5:7.t5	word	replied,	G611	Jhn5:7.01		
 Jhn5:7	Jhn5:7.t6	word	“I	G2192	Jhn5:7.08		
 Jhn5:7	Jhn5:7.t7	word	have	G2192	Jhn5:7.08		
 Jhn5:7	Jhn5:7.t8	word	no	G3756	Jhn5:7.07		
@@ -199,7 +199,7 @@ Jhn5:10	Jhn5:10.t24	word	mat.”	G2895	Jhn5:10.15
 Jhn5:11	Jhn5:11.t1	Paragraph Start					
 Jhn5:11	Jhn5:11.t2	word	But	G1161	Jhn5:11.02		
 Jhn5:11	Jhn5:11.t3	word	he	G611	Jhn5:11.03		
-Jhn5:11	Jhn5:11.t4	word	answered	G611	Jhn5:11.03		
+Jhn5:11	Jhn5:11.t4	word	answered,	G611	Jhn5:11.03		
 Jhn5:11	Jhn5:11.t5	word	“The	G3588			Jhn5:11.01+Jhn5:11.05+Jhn5:11.13
 Jhn5:11	Jhn5:11.t6	word	[man	G3588	None		
 Jhn5:11	Jhn5:11.t7	word	who]	G3588	None		
@@ -256,7 +256,7 @@ Jhn5:13	Jhn5:13.t21	word	crowd	G3793	Jhn5:13.12
 Jhn5:13	Jhn5:13.t22	word	was	G1510	Jhn5:13.13		
 Jhn5:13	Jhn5:13.t23	word	there.	G5117	Jhn5:13.16		
 Jhn5:14	Jhn5:14.t1	Paragraph Start					
-Jhn5:14	Jhn5:14.t2	word	Afterward	G3326	Jhn5:14.01		
+Jhn5:14	Jhn5:14.t2	word	Afterward,	G3326	Jhn5:14.01		
 Jhn5:14	Jhn5:14.t3	word	Jesus	G2424	Jhn5:14.06		
 Jhn5:14	Jhn5:14.t4	word	found	G2147	Jhn5:14.03		
 Jhn5:14	Jhn5:14.t5	word	[the	G846	None		
@@ -538,7 +538,7 @@ Jhn5:25	Jhn5:25.t2	word	Truly,	G281	Jhn5:25.01
 Jhn5:25	Jhn5:25.t3	word	truly,	G281	Jhn5:25.02		
 Jhn5:25	Jhn5:25.t4	word	I	G3004	Jhn5:25.03		
 Jhn5:25	Jhn5:25.t5	word	tell	G3004	Jhn5:25.03		
-Jhn5:25	Jhn5:25.t6	word	you	G4771	Jhn5:25.04		
+Jhn5:25	Jhn5:25.t6	word	you,	G4771	Jhn5:25.04		
 Jhn5:25	Jhn5:25.t7	word	[the]	G5610	None		
 Jhn5:25	Jhn5:25.t8	word	hour	G5610	Jhn5:25.07		
 Jhn5:25	Jhn5:25.t9	word	is	G2064	Jhn5:25.06		
@@ -785,7 +785,7 @@ Jhn5:36	Jhn5:36.t17	word	has	G1325	Jhn5:36.33
 Jhn5:36	Jhn5:36.t18	word	given	G1325	Jhn5:36.13		
 Jhn5:36	Jhn5:36.t19	word	Me	G1473	Jhn5:36.28		
 Jhn5:36	Jhn5:36.t20	word	to	G5048	Jhn5:36.18		
-Jhn5:36	Jhn5:36.t21	word	accomplish	G5048	Jhn5:36.18		
+Jhn5:36	Jhn5:36.t21	word	accomplish—	G5048	Jhn5:36.18		
 Jhn5:36	Jhn5:36.t22	word	the	G3588			Jhn5:36.04+Jhn5:36.07+Jhn5:36.09+Jhn5:36.15+Jhn5:36.21+Jhn5:36.30
 Jhn5:36	Jhn5:36.t23	word	very	G846	Jhn5:36.19		
 Jhn5:36	Jhn5:36.t24	word	works	G2041	Jhn5:36.22		

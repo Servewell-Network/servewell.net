@@ -120,8 +120,8 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ti1:6	1Ti1:6.t2	word	have	G795	1Ti1:6.04		
 1Ti1:6	1Ti1:6.t3	word	strayed	G795	1Ti1:6.03		
 1Ti1:6	1Ti1:6.t4	word	from	G3739	1Ti1:6.01		
-1Ti1:6	1Ti1:6.t5	word	these	G3739	1Ti1:6.01		
-1Ti1:6	1Ti1:6.t6	word	ways	G3739	1Ti1:6.01		
+1Ti1:6	1Ti1:6.t5	word	[these	G3739	1Ti1:6.01		
+1Ti1:6	1Ti1:6.t6	word	ways]	G3739	1Ti1:6.01		
 1Ti1:6	1Ti1:6.t7	word	[and]	G1624	None		
 1Ti1:6	1Ti1:6.t8	word	turned	G1624	1Ti1:6.04		
 1Ti1:6	1Ti1:6.t9	word	aside	G1624	1Ti1:6.04		
@@ -346,8 +346,8 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ti1:16	1Ti1:16.t13	word	me,	G1473	1Ti1:16.07		
 1Ti1:16	1Ti1:16.t14	word	[the]	G4413	None		
 1Ti1:16	1Ti1:16.t15	word	worst	G4413	1Ti1:16.08		
-1Ti1:16	1Ti1:16.t16	word	of	G4413	1Ti1:16.08		
-1Ti1:16	1Ti1:16.t17	word	sinners	G4413	1Ti1:16.08		
+1Ti1:16	1Ti1:16.t16	word	[of	G4413	1Ti1:16.08		
+1Ti1:16	1Ti1:16.t17	word	sinners],	G4413	1Ti1:16.08		
 1Ti1:16	1Ti1:16.t18	word	Christ	G5547	1Ti1:16.10		
 1Ti1:16	1Ti1:16.t19	word	Jesus	G2424	1Ti1:16.11		
 1Ti1:16	1Ti1:16.t20	word	might	G1731	1Ti1:16.09		

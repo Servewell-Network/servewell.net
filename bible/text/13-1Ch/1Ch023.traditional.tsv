@@ -249,7 +249,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ch23:13	1Ch23:13.t19	word	the	H6944	None		
 1Ch23:13	1Ch23:13.t20	word	most	H6944	1Ch23:13.12		
 1Ch23:13	1Ch23:13.t21	word	holy	H6944	1Ch23:13.12		
-1Ch23:13	1Ch23:13.t22	word	things	H6944	1Ch23:13.12		
+1Ch23:13	1Ch23:13.t22	word	things,	H6944	1Ch23:13.12		
 1Ch23:13	1Ch23:13.t23	word	to	H6999	1Ch23:13.22		
 1Ch23:13	1Ch23:13.t24	word	burn	H6999	1Ch23:13.23		
 1Ch23:13	1Ch23:13.t25	word	incense	H6999	1Ch23:13.23		
@@ -426,7 +426,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ch23:24	1Ch23:24.t8	word	Levi	H3878	1Ch23:24.4		
 1Ch23:24	1Ch23:24.t9	word	by	H1	1Ch23:24.7		
 1Ch23:24	1Ch23:24.t10	word	their	H1	1Ch23:24.8		
-1Ch23:24	1Ch23:24.t11	word	families	H1	1Ch23:24.7		
+1Ch23:24	1Ch23:24.t11	word	families—	H1	1Ch23:24.7		
 1Ch23:24	1Ch23:24.t12	word	the	H7218			1Ch23:24.10+1Ch23:24.22
 1Ch23:24	1Ch23:24.t13	word	heads	H7218	1Ch23:24.9		
 1Ch23:24	1Ch23:24.t14	word	of	H1	1Ch23:24.11		

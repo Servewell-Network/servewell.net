@@ -1,5 +1,5 @@
 verse	id	kind	text	strongs	morpheme	resolved	candidates
-Pro24:1	Pro24:1.t1	Heading	Do Not Envy<p class=|indent1stline|				
+Pro24:1	Pro24:1.t1	Heading	Do Not Envy\nSaying 20				
 Pro24:1	Pro24:1.t2	Paragraph Start					
 Pro24:1	Pro24:1.t3	word	Do	H408	Pro24:1.1		
 Pro24:1	Pro24:1.t4	word	not	H408	Pro24:1.1		
@@ -480,7 +480,7 @@ Pro24:27	Pro24:27.t5	word	work	H4399	Pro24:27.5
 Pro24:27	Pro24:27.t6	word	and	H6257	Pro24:27.7		
 Pro24:27	Pro24:27.t7	word	prepare	H6257	Pro24:27.8		
 Pro24:27	Pro24:27.t8	word	your	H7704	Pro24:27.11		
-Pro24:27	Pro24:27.t9	word	field	H7704	Pro24:27.11		
+Pro24:27	Pro24:27.t9	word	field;	H7704	Pro24:27.11		
 Pro24:27	Pro24:27.t10	Paragraph Start					
 Pro24:27	Pro24:27.t11	word	after	H310	Pro24:27.14		
 Pro24:27	Pro24:27.t12	word	that,	H310	Pro24:27.14		

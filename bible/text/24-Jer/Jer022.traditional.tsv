@@ -21,7 +21,7 @@ Jer22:1	Jer22:1.t19	word	and	H1696	Jer22:1.9
 Jer22:1	Jer22:1.t20	word	proclaim	H1696	Jer22:1.10		
 Jer22:1	Jer22:1.t21	word	this	H2088	Jer22:1.17		
 Jer22:1	Jer22:1.t22	word	message	H1697	Jer22:1.15		
-Jer22:1	Jer22:1.t23	word	there	H8033	Jer22:1.11		
+Jer22:1	Jer22:1.t23	word	there,	H8033	Jer22:1.11		
 Jer22:2	Jer22:2.t1	word	saying,	H559	Jer22:2.2		
 Jer22:2	Jer22:2.t2	word	‘Hear	H8085	Jer22:2.3		
 Jer22:2	Jer22:2.t3	word	the	H1697			Jer22:2.9+Jer22:2.22+Jer22:2.26
@@ -295,7 +295,7 @@ Jer22:10	Jer22:10.t12	word	do	H408	Jer22:10.7
 Jer22:10	Jer22:10.t13	word	not	H408	Jer22:10.7		
 Jer22:10	Jer22:10.t14	word	mourn	H5110	Jer22:10.9		
 Jer22:10	Jer22:10.t15	word	his	H5110	Jer22:10.9		
-Jer22:10	Jer22:10.t16	word	loss	H5110	Jer22:10.9		
+Jer22:10	Jer22:10.t16	word	loss.	H5110	Jer22:10.9		
 Jer22:10	Jer22:10.t17	Paragraph Start					
 Jer22:10	Jer22:10.t18	word	Weep	H1058	Jer22:10.12		
 Jer22:10	Jer22:10.t19	word	bitterly	H1058	Jer22:10.12		
@@ -807,7 +807,7 @@ Jer22:27	Jer22:27.t7	word	land	H776	Jer22:27.5
 Jer22:27	Jer22:27.t8	word	for	H1992	Jer22:27.8		
 Jer22:27	Jer22:27.t9	word	which	H1992	Jer22:27.8		
 Jer22:27	Jer22:27.t10	word	[you]	H1992	None		
-Jer22:27	Jer22:27.t11	word	long	H5375	Jer22:27.9		
+Jer22:27	Jer22:27.t11	word	long.”	H5375	Jer22:27.9		
 Jer22:28	Jer22:28.t1	Paragraph Start					
 Jer22:28	Jer22:28.t2	word	Is	H2088	Jer22:28.5		
 Jer22:28	Jer22:28.t3	word	this	H2088	Jer22:28.8		
@@ -824,7 +824,7 @@ Jer22:28	Jer22:28.t13	word	jar	H3627	Jer22:28.12
 Jer22:28	Jer22:28.t14	word	that	H369	Jer22:28.13		
 Jer22:28	Jer22:28.t15	word	no	H369	Jer22:28.13		
 Jer22:28	Jer22:28.t16	word	one	H2656	Jer22:28.14		
-Jer22:28	Jer22:28.t17	word	wants	H2656	Jer22:28.14		
+Jer22:28	Jer22:28.t17	word	wants?	H2656	Jer22:28.14		
 Jer22:28	Jer22:28.t18	Paragraph Start					
 Jer22:28	Jer22:28.t19	word	Why	H4069	Jer22:28.17		
 Jer22:28	Jer22:28.t20	word	are	H1931	Jer22:28.19		

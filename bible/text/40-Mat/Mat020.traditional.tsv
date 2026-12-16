@@ -65,7 +65,7 @@ Mat20:4	Mat20:4.t4	word	into	G1519	Mat20:4.07
 Mat20:4	Mat20:4.t5	word	[my]	G3588	None		
 Mat20:4	Mat20:4.t6	word	vineyard,’	G290	Mat20:4.09		
 Mat20:4	Mat20:4.t7	word	he	G2036	Mat20:4.03		
-Mat20:4	Mat20:4.t8	word	said	G2036	Mat20:4.03		
+Mat20:4	Mat20:4.t8	word	said,	G2036	Mat20:4.03		
 Mat20:4	Mat20:4.t9	word	‘and	G2532	Mat20:4.05		
 Mat20:4	Mat20:4.t10	word	I	G1325	Mat20:4.15		
 Mat20:4	Mat20:4.t11	word	will	G1325	Mat20:4.15		
@@ -264,7 +264,7 @@ Mat20:13	Mat20:13.t3	word	he	G611	Mat20:13.06
 Mat20:13	Mat20:13.t4	word	answered	G611	Mat20:13.03		
 Mat20:13	Mat20:13.t5	word	one	G1520	Mat20:13.04		
 Mat20:13	Mat20:13.t6	word	of	G846	Mat20:13.05		
-Mat20:13	Mat20:13.t7	word	them	G846	Mat20:13.05		
+Mat20:13	Mat20:13.t7	word	them,	G846	Mat20:13.05		
 Mat20:13	Mat20:13.t8	word	‘Friend,	G2083	Mat20:13.07		
 Mat20:13	Mat20:13.t9	word	I	G91	Mat20:13.09		
 Mat20:13	Mat20:13.t10	word	am	G91	Mat20:13.09		
@@ -354,7 +354,7 @@ Mat20:17	Mat20:17.t14	word	twelve	G1427	Mat20:17.11
 Mat20:17	Mat20:17.t15	word	disciples	G3101	Mat20:17.12		
 Mat20:17	Mat20:17.t16	word	aside	G2596	Mat20:17.13		
 Mat20:17	Mat20:17.t17	word	and	G2532	Mat20:17.15		
-Mat20:17	Mat20:17.t18	word	said	G2036	Mat20:17.19		
+Mat20:17	Mat20:17.t18	word	said,	G2036	Mat20:17.19		
 Mat20:18	Mat20:18.t1	Paragraph Start					
 Mat20:18	Mat20:18.t2	word	“Look,	G2400	Mat20:18.01		
 Mat20:18	Mat20:18.t3	word	we	G305	Mat20:18.02		
@@ -471,7 +471,7 @@ Mat20:21	Mat20:21.t33	word	at	G1537	Mat20:21.23
 Mat20:21	Mat20:21.t34	word	Your	G4771	Mat20:21.20		
 Mat20:21	Mat20:21.t35	word	left.”	G2176	Mat20:21.24		
 Mat20:22	Mat20:22.t1	Paragraph Start					
-Mat20:22	Mat20:22.t2	word	You	G1492	Mat20:22.07		
+Mat20:22	Mat20:22.t2	word	“You	G1492	Mat20:22.07		
 Mat20:22	Mat20:22.t3	word	do	G1492	Mat20:22.02		
 Mat20:22	Mat20:22.t4	word	not	G1492	Mat20:22.06		
 Mat20:22	Mat20:22.t5	word	know	G1492	Mat20:22.07		
@@ -501,7 +501,7 @@ Mat20:22	Mat20:22.t28	word	[the	G3004	None
 Mat20:22	Mat20:22.t29	word	brothers]	G3004	None		
 Mat20:22	Mat20:22.t30	word	answered.	G3004	Mat20:22.25		
 Mat20:23	Mat20:23.t1	Paragraph Start					
-Mat20:23	Mat20:23.t2	word	You	G4095	Mat20:23.08		
+Mat20:23	Mat20:23.t2	word	“You	G4095	Mat20:23.08		
 Mat20:23	Mat20:23.t3	word	will	G4095	Mat20:23.08		
 Mat20:23	Mat20:23.t4	word	indeed	G4095	Mat20:23.08		
 Mat20:23	Mat20:23.t5	word	drink	G4095	Mat20:23.08		
@@ -692,7 +692,7 @@ Mat20:31	Mat20:31.t11	word	cried	G2896	Mat20:31.11
 Mat20:31	Mat20:31.t12	word	out	G2896	Mat20:31.11		
 Mat20:31	Mat20:31.t13	word	all	G3173	Mat20:31.10		
 Mat20:31	Mat20:31.t14	word	the	G3173			Mat20:31.01+Mat20:31.08
-Mat20:31	Mat20:31.t15	word	louder	G3173	Mat20:31.10		
+Mat20:31	Mat20:31.t15	word	louder,	G3173	Mat20:31.10		
 Mat20:31	Mat20:31.t16	word	“Lord,	G2962	Mat20:31.15		
 Mat20:31	Mat20:31.t17	word	Son	G5207	Mat20:31.16		
 Mat20:31	Mat20:31.t18	word	of	G1138	Mat20:31.17		

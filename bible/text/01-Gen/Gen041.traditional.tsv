@@ -334,7 +334,7 @@ Gen41:15	Gen41:15.t29	word	dream	H2472	Gen41:15.8
 Gen41:15	Gen41:15.t30	word	you	H6622	Gen41:15.18		
 Gen41:15	Gen41:15.t31	word	can	H6622	Gen41:15.24		
 Gen41:15	Gen41:15.t32	word	interpret	H6622	Gen41:15.24		
-Gen41:15	Gen41:15.t33	word	it	H6622	Gen41:15.24		
+Gen41:15	Gen41:15.t33	word	it.”	H6622	Gen41:15.24		
 Gen41:16	Gen41:16.t1	Paragraph Start					
 Gen41:16	Gen41:16.t2	word	“I	H1107	Gen41:16.9		
 Gen41:16	Gen41:16.t3	word	myself	H1107	Gen41:16.9		
@@ -345,12 +345,12 @@ Gen41:16	Gen41:16.t7	word	Joseph	H3130	Gen41:16.3
 Gen41:16	Gen41:16.t8	word	replied,	H6030	Gen41:16.2		
 Gen41:16	Gen41:16.t9	word	“but	H430	Gen41:16.1		
 Gen41:16	Gen41:16.t10	word	God	H430	Gen41:16.11		
-Gen41:16	Gen41:16.t11	word	will	H6547	Gen41:16.12		
-Gen41:16	Gen41:16.t12	word	give	H6547	Gen41:16.16		
+Gen41:16	Gen41:16.t11	word	{will	H6547	Gen41:16.12		
+Gen41:16	Gen41:16.t12	word	give}	H6547	Gen41:16.16		
 Gen41:16	Gen41:16.t13	word	Pharaoh	H6547	Gen41:16.16		
 Gen41:16	Gen41:16.t14	word	a	H7965	None		
 Gen41:16	Gen41:16.t15	word	sound	H7965	Gen41:16.15		
-Gen41:16	Gen41:16.t16	word	answer	H6030	Gen41:16.12		
+Gen41:16	Gen41:16.t16	word	answer.”	H6030	Gen41:16.12		
 Gen41:17	Gen41:17.t1	Paragraph Start					
 Gen41:17	Gen41:17.t2	word	Then	H6547	Gen41:17.1		
 Gen41:17	Gen41:17.t3	word	Pharaoh	H6547	Gen41:17.3		
@@ -395,7 +395,7 @@ Gen41:19	Gen41:19.t5	word	cows—	H6510	Gen41:19.5
 Gen41:19	Gen41:19.t6	word	sickly,	H7451	Gen41:19.12		
 Gen41:19	Gen41:19.t7	word	ugly,	H8389	Gen41:19.13		
 Gen41:19	Gen41:19.t8	word	and	H7534	Gen41:19.15		
-Gen41:19	Gen41:19.t9	word	thin	H7534	Gen41:19.16		
+Gen41:19	Gen41:19.t9	word	thin—	H7534	Gen41:19.16		
 Gen41:19	Gen41:19.t10	word	came	H5927	Gen41:19.7		
 Gen41:19	Gen41:19.t11	word	up.	H5927	Gen41:19.7		
 Gen41:19	Gen41:19.t12	word	I	H3808	Gen41:19.18		
@@ -901,7 +901,7 @@ Gen41:41	Gen41:41.t2	word	Pharaoh	H6547	Gen41:41.3
 Gen41:41	Gen41:41.t3	word	also	H559	Gen41:41.2		
 Gen41:41	Gen41:41.t4	word	told	H559	Gen41:41.2		
 Gen41:41	Gen41:41.t5	word	Joseph,	H3130	Gen41:41.6		
-Gen41:41	Gen41:41.t6	word	I	H5414	Gen41:41.8		
+Gen41:41	Gen41:41.t6	word	“I	H5414	Gen41:41.8		
 Gen41:41	Gen41:41.t7	word	hereby	H5414	Gen41:41.8		
 Gen41:41	Gen41:41.t8	word	place	H5414	Gen41:41.8		
 Gen41:41	Gen41:41.t9	word	you	H5921	Gen41:41.10		
@@ -1104,7 +1104,7 @@ Gen41:48	Gen41:48.t30	word	from	H7704	Gen41:48.23
 Gen41:48	Gen41:48.t31	word	the	H7704			Gen41:48.25
 Gen41:48	Gen41:48.t32	word	fields	H7704	Gen41:48.23		
 Gen41:48	Gen41:48.t33	word	around	H5439	Gen41:48.28		
-Gen41:48	Gen41:48.t34	word	it	H5439	Gen41:48.28		
+Gen41:48	Gen41:48.t34	word	it.	H5439	Gen41:48.28		
 Gen41:49	Gen41:49.t1	word	So	H3130	Gen41:49.1		
 Gen41:49	Gen41:49.t2	word	Joseph	H3130	Gen41:49.3		
 Gen41:49	Gen41:49.t3	word	stored	H6651	Gen41:49.2		
@@ -1112,7 +1112,7 @@ Gen41:49	Gen41:49.t4	word	up	H6651	Gen41:49.2
 Gen41:49	Gen41:49.t5	word	grain	H1250	Gen41:49.4		
 Gen41:49	Gen41:49.t6	word	in	H7235	Gen41:49.9		
 Gen41:49	Gen41:49.t7	word	such	H7235	Gen41:49.9		
-Gen41:49	Gen41:49.t8	word	abundance	H7235	Gen41:49.9		
+Gen41:49	Gen41:49.t8	word	abundance,	H7235	Gen41:49.9		
 Gen41:49	Gen41:49.t9	word	like	H2344	Gen41:49.5		
 Gen41:49	Gen41:49.t10	word	the	H2344			Gen41:49.7
 Gen41:49	Gen41:49.t11	word	sand	H2344	Gen41:49.6		

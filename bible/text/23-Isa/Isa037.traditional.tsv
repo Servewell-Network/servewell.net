@@ -142,7 +142,7 @@ Isa37:5	Isa37:5.t8	word	went	H935	Isa37:5.2
 Isa37:5	Isa37:5.t9	word	to	H413	Isa37:5.7		
 Isa37:5	Isa37:5.t10	word	Isaiah,	H3470	Isa37:5.9		
 Isa37:6	Isa37:6.t1	word	who	H3470	Isa37:6.5		
-Isa37:6	Isa37:6.t2	word	replied	H559	Isa37:6.2		
+Isa37:6	Isa37:6.t2	word	replied,	H559	Isa37:6.2		
 Isa37:6	Isa37:6.t3	word	“Tell	H559	Isa37:6.2		
 Isa37:6	Isa37:6.t4	word	your	H113	Isa37:6.12		
 Isa37:6	Isa37:6.t5	word	master	H113	Isa37:6.11		
@@ -277,7 +277,7 @@ Isa37:10	Isa37:10.t14	word	God,	H430	Isa37:10.16
 Isa37:10	Isa37:10.t15	word	in	H834	Isa37:10.28		
 Isa37:10	Isa37:10.t16	word	whom	H834	Isa37:10.18		
 Isa37:10	Isa37:10.t17	word	you	H859	Isa37:10.19		
-Isa37:10	Isa37:10.t18	word	trust	H982	Isa37:10.20		
+Isa37:10	Isa37:10.t18	word	trust,	H982	Isa37:10.20		
 Isa37:10	Isa37:10.t19	word	deceive	H5377	Isa37:10.14		
 Isa37:10	Isa37:10.t20	word	you	H5377	Isa37:10.14		
 Isa37:10	Isa37:10.t21	word	by	H559	Isa37:10.21		
@@ -539,7 +539,7 @@ Isa37:21	Isa37:21.t9	word	sent	H7971	Isa37:21.2
 Isa37:21	Isa37:21.t10	word	a	H7971	None		
 Isa37:21	Isa37:21.t11	word	message	H7971	Isa37:21.2		
 Isa37:21	Isa37:21.t12	word	to	H413	Isa37:21.20		
-Isa37:21	Isa37:21.t13	word	Hezekiah	H2396	Isa37:21.9		
+Isa37:21	Isa37:21.t13	word	Hezekiah:	H2396	Isa37:21.9		
 Isa37:21	Isa37:21.t14	word	“This	H3541	Isa37:21.12		
 Isa37:21	Isa37:21.t15	word	is	H3541	Isa37:21.12		
 Isa37:21	Isa37:21.t16	word	what	H3541	Isa37:21.12		
@@ -595,6 +595,7 @@ Isa37:22	Isa37:22.t31	word	her	H7218	Isa37:22.22
 Isa37:22	Isa37:22.t32	word	head	H7218	Isa37:22.22		
 Isa37:22	Isa37:22.t33	word	behind	H310	Isa37:22.20		
 Isa37:22	Isa37:22.t34	word	you.	H310	Isa37:22.21		
+Isa37:23	Isa37:23.t29	Paragraph Start					
 Isa37:23	Isa37:23.t1	word	Whom	H4310	Isa37:23.3		
 Isa37:23	Isa37:23.t2	word	have	H2778	Isa37:23.4		
 Isa37:23	Isa37:23.t3	word	you	H2778	Isa37:23.4		
@@ -1008,7 +1009,7 @@ Isa37:34	Isa37:34.t5	word	back	H7725	Isa37:34.8
 Isa37:34	Isa37:34.t6	word	the	H1870			Isa37:34.12+Isa37:34.14
 Isa37:34	Isa37:34.t7	word	way	H1870	Isa37:34.2		
 Isa37:34	Isa37:34.t8	word	he	H935	Isa37:34.5		
-Isa37:34	Isa37:34.t9	word	came	H935	Isa37:34.5		
+Isa37:34	Isa37:34.t9	word	came,	H935	Isa37:34.5		
 Isa37:34	Isa37:34.t10	Paragraph Start					
 Isa37:34	Isa37:34.t11	word	and	H3808	Isa37:34.9		
 Isa37:34	Isa37:34.t12	word	he	H3808	Isa37:34.8		

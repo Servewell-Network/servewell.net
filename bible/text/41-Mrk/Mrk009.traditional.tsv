@@ -215,7 +215,7 @@ Mrk9:10	Mrk9:10.t16	word	dead.	G3498	Mrk9:10.12
 Mrk9:11	Mrk9:11.t1	word	And	G2532	Mrk9:11.01		
 Mrk9:11	Mrk9:11.t2	word	they	G1905	Mrk9:11.02		
 Mrk9:11	Mrk9:11.t3	word	asked	G1905	Mrk9:11.02		
-Mrk9:11	Mrk9:11.t4	word	[Jesus]	G846	None		
+Mrk9:11	Mrk9:11.t4	word	[Jesus],	G846	None		
 Mrk9:11	Mrk9:11.t5	word	“{Why	G3588	None		
 Mrk9:11	Mrk9:11.t6	word	do}	G3588	None		
 Mrk9:11	Mrk9:11.t7	word	the	G3588			Mrk9:11.07
@@ -338,7 +338,7 @@ Mrk9:17	Mrk9:17.t2	word	Someone	G1520	Mrk9:17.04
 Mrk9:17	Mrk9:17.t3	word	in	G1537	Mrk9:17.05		
 Mrk9:17	Mrk9:17.t4	word	the	G3588			Mrk9:17.06+Mrk9:17.11
 Mrk9:17	Mrk9:17.t5	word	crowd	G3793	Mrk9:17.07		
-Mrk9:17	Mrk9:17.t6	word	replied	G611	Mrk9:17.02		
+Mrk9:17	Mrk9:17.t6	word	replied,	G611	Mrk9:17.02		
 Mrk9:17	Mrk9:17.t7	word	“Teacher,	G1320	Mrk9:17.09		
 Mrk9:17	Mrk9:17.t8	word	I	G5342	Mrk9:17.10		
 Mrk9:17	Mrk9:17.t9	word	brought	G5342	Mrk9:17.10		
@@ -362,7 +362,7 @@ Mrk9:18	Mrk9:18.t6	word	throws	G4486	Mrk9:18.06
 Mrk9:18	Mrk9:18.t7	word	him	G4486	Mrk9:18.06		
 Mrk9:18	Mrk9:18.t8	word	to	G4486	Mrk9:18.06		
 Mrk9:18	Mrk9:18.t9	word	the	G4486			Mrk9:18.12+Mrk9:18.19
-Mrk9:18	Mrk9:18.t10	word	ground	G4486	Mrk9:18.06		
+Mrk9:18	Mrk9:18.t10	word	ground.	G4486	Mrk9:18.06		
 Mrk9:18	Mrk9:18.t11	word	He	G875	Mrk9:18.09		
 Mrk9:18	Mrk9:18.t12	word	foams	G875	Mrk9:18.09		
 Mrk9:18	Mrk9:18.t13	word	at	G875	Mrk9:18.09		
@@ -420,7 +420,7 @@ Mrk9:20	Mrk9:20.t1	Paragraph Start
 Mrk9:20	Mrk9:20.t2	word	So	G2532	Mrk9:20.01		
 Mrk9:20	Mrk9:20.t3	word	they	G5342	Mrk9:20.02		
 Mrk9:20	Mrk9:20.t4	word	brought	G5342	Mrk9:20.02		
-Mrk9:20	Mrk9:20.t5	word	him	G846	Mrk9:20.03		
+Mrk9:20	Mrk9:20.t5	word	him,	G846	Mrk9:20.03		
 Mrk9:20	Mrk9:20.t6	word	and	G2532	Mrk9:20.06		
 Mrk9:20	Mrk9:20.t7	word	seeing	G3708	Mrk9:20.07		
 Mrk9:20	Mrk9:20.t8	word	[Jesus],	G846	None		
@@ -432,7 +432,7 @@ Mrk9:20	Mrk9:20.t13	word	[the	G4952	None
 Mrk9:20	Mrk9:20.t14	word	boy]	G4952	None		
 Mrk9:20	Mrk9:20.t15	word	into	G4952	Mrk9:20.12		
 Mrk9:20	Mrk9:20.t16	word	a	G4952			Mrk9:20.09+Mrk9:20.17
-Mrk9:20	Mrk9:20.t17	word	convulsion	G4952	Mrk9:20.12		
+Mrk9:20	Mrk9:20.t17	word	convulsion.	G4952	Mrk9:20.12		
 Mrk9:20	Mrk9:20.t18	word	He	G4098	Mrk9:20.15		
 Mrk9:20	Mrk9:20.t19	word	fell	G4098	Mrk9:20.15		
 Mrk9:20	Mrk9:20.t20	word	to	G1909	Mrk9:20.16		
@@ -465,7 +465,7 @@ Mrk9:21	Mrk9:21.t17	word	“From	G1537	Mrk9:21.16
 Mrk9:21	Mrk9:21.t18	word	childhood,”	G3812	Mrk9:21.17		
 Mrk9:21	Mrk9:21.t19	word	he	G2036	Mrk9:21.15		
 Mrk9:21	Mrk9:21.t20	word	said.	G2036	Mrk9:21.15		
-Mrk9:22	Mrk9:22.t1	word	It	G906	Mrk9:22.08		
+Mrk9:22	Mrk9:22.t1	word	“It	G906	Mrk9:22.08		
 Mrk9:22	Mrk9:22.t2	word	often	G906	Mrk9:22.08		
 Mrk9:22	Mrk9:22.t3	word	throws	G906	Mrk9:22.08		
 Mrk9:22	Mrk9:22.t4	word	him	G846	Mrk9:22.14		
@@ -516,7 +516,7 @@ Mrk9:24	Mrk9:24.t3	word	the	G3588			Mrk9:24.04+Mrk9:24.06+Mrk9:24.15
 Mrk9:24	Mrk9:24.t4	word	boy’s	G3813	Mrk9:24.07		
 Mrk9:24	Mrk9:24.t5	word	father	G3962	Mrk9:24.05		
 Mrk9:24	Mrk9:24.t6	word	cried	G2896	Mrk9:24.03		
-Mrk9:24	Mrk9:24.t7	word	out	G2896	Mrk9:24.03		
+Mrk9:24	Mrk9:24.t7	word	out,	G2896	Mrk9:24.03		
 Mrk9:24	Mrk9:24.t8	Footnotes	BYZ and TR <i>cried out with tears</i>				
 Mrk9:24	Mrk9:24.t9	word	“I	G4100	Mrk9:24.11		
 Mrk9:24	Mrk9:24.t10	word	do	G4100	Mrk9:24.11		
@@ -547,7 +547,7 @@ Mrk9:25	Mrk9:25.t20	word	mute	G216	Mrk9:25.16
 Mrk9:25	Mrk9:25.t21	word	spirit,”	G4151	Mrk9:25.20		
 Mrk9:25	Mrk9:25.t22	End Text	</span>				
 Mrk9:25	Mrk9:25.t23	word	He	G3004	Mrk9:25.08		
-Mrk9:25	Mrk9:25.t24	word	said	G3004	Mrk9:25.13		
+Mrk9:25	Mrk9:25.t24	word	said,	G3004	Mrk9:25.13		
 Mrk9:25	Mrk9:25.t25	Paragraph Start					
 Mrk9:25	Mrk9:25.t26	word	“I	G1473	Mrk9:25.21		
 Mrk9:25	Mrk9:25.t27	word	command	G2004	Mrk9:25.22		
@@ -581,7 +581,7 @@ Mrk9:26	Mrk9:26.t17	word	corpse,	G3498	Mrk9:26.11
 Mrk9:26	Mrk9:26.t18	word	so	G5620	Mrk9:26.12		
 Mrk9:26	Mrk9:26.t19	word	that	G5620	Mrk9:26.12		
 Mrk9:26	Mrk9:26.t20	word	many	G4183	Mrk9:26.14		
-Mrk9:26	Mrk9:26.t21	word	said	G3004	Mrk9:26.15		
+Mrk9:26	Mrk9:26.t21	word	said,	G3004	Mrk9:26.15		
 Mrk9:26	Mrk9:26.t22	word	“He	G599	Mrk9:26.17		
 Mrk9:26	Mrk9:26.t23	word	is	G599	Mrk9:26.17		
 Mrk9:26	Mrk9:26.t24	word	dead.”	G599	Mrk9:26.17		
@@ -620,10 +620,10 @@ Mrk9:28	Mrk9:28.t15	word	couldn’t	G1410	Mrk9:28.16
 Mrk9:28	Mrk9:28.t16	word	we	G1473	Mrk9:28.14		
 Mrk9:28	Mrk9:28.t17	word	drive	G1544	Mrk9:28.17		
 Mrk9:28	Mrk9:28.t18	word	it	G1544	Mrk9:28.17		
-Mrk9:28	Mrk9:28.t19	word	out	G1544	Mrk9:28.17		
+Mrk9:28	Mrk9:28.t19	word	out?”	G1544	Mrk9:28.17		
 Mrk9:29	Mrk9:29.t1	Paragraph Start					
 Mrk9:29	Mrk9:29.t2	word	[Jesus]	G2036	None		
-Mrk9:29	Mrk9:29.t3	word	answered	G2036	Mrk9:29.02		
+Mrk9:29	Mrk9:29.t3	word	answered,	G2036	Mrk9:29.02		
 Mrk9:29	Mrk9:29.t4	Paragraph Start					
 Mrk9:29	Mrk9:29.t5	word	“This	G3778	Mrk9:29.04		
 Mrk9:29	Mrk9:29.t6	word	kind	G1085	Mrk9:29.06		
@@ -663,7 +663,7 @@ Mrk9:31	Mrk9:31.t7	word	He	G2036	Mrk9:31.07
 Mrk9:31	Mrk9:31.t8	word	told	G2036	Mrk9:31.06		
 Mrk9:31	Mrk9:31.t9	word	them,	G846	Mrk9:31.08		
 Mrk9:31	Mrk9:31.t10	Paragraph Start					
-Mrk9:31	Mrk9:31.t11	word	The	G3588			Mrk9:31.03+Mrk9:31.10+Mrk9:31.12
+Mrk9:31	Mrk9:31.t11	word	“The	G3588			Mrk9:31.03+Mrk9:31.10+Mrk9:31.12
 Mrk9:31	Mrk9:31.t12	word	Son	G5207	Mrk9:31.11		
 Mrk9:31	Mrk9:31.t13	word	of	G444	Mrk9:31.13		
 Mrk9:31	Mrk9:31.t14	word	Man	G444	Mrk9:31.13		
@@ -756,7 +756,7 @@ Mrk9:35	Mrk9:35.t5	word	called	G5455	Mrk9:35.03
 Mrk9:35	Mrk9:35.t6	word	the	G3588			Mrk9:35.04
 Mrk9:35	Mrk9:35.t7	word	Twelve	G1427	Mrk9:35.05		
 Mrk9:35	Mrk9:35.t8	word	and	G2532	Mrk9:35.06		
-Mrk9:35	Mrk9:35.t9	word	said	G3004	Mrk9:35.07		
+Mrk9:35	Mrk9:35.t9	word	said,	G3004	Mrk9:35.07		
 Mrk9:35	Mrk9:35.t10	Paragraph Start					
 Mrk9:35	Mrk9:35.t11	word	“If	G1487	Mrk9:35.09		
 Mrk9:35	Mrk9:35.t12	word	anyone	G5100	Mrk9:35.10		

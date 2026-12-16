@@ -27,7 +27,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa14:1	1Sa14:1.t26	word	on	H5676	1Sa14:1.27		
 1Sa14:1	1Sa14:1.t27	word	the	H5676			1Sa14:1.3+1Sa14:1.13
 1Sa14:1	1Sa14:1.t28	word	other	H5676	1Sa14:1.28		
-1Sa14:1	1Sa14:1.t29	word	side	H5676	1Sa14:1.28		
+1Sa14:1	1Sa14:1.t29	word	side.”	H5676	1Sa14:1.28		
 1Sa14:1	1Sa14:1.t30	word	But	H3808	1Sa14:1.34		
 1Sa14:1	1Sa14:1.t31	word	[Jonathan]	H3808	None		
 1Sa14:1	1Sa14:1.t32	word	did	H3808	1Sa14:1.34		
@@ -194,7 +194,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa14:7	1Sa14:7.t1	Paragraph Start					
 1Sa14:7	1Sa14:7.t2	word	His	H5375	1Sa14:7.7		
 1Sa14:7	1Sa14:7.t3	word	armor-bearer	H5375	1Sa14:7.5		
-1Sa14:7	1Sa14:7.t4	word	replied	H559	1Sa14:7.2		
+1Sa14:7	1Sa14:7.t4	word	replied,	H559	1Sa14:7.2		
 1Sa14:7	1Sa14:7.t5	word	“Do	H6213	1Sa14:7.8		
 1Sa14:7	1Sa14:7.t6	word	all	H3605	1Sa14:7.9		
 1Sa14:7	1Sa14:7.t7	word	that	H834	1Sa14:7.11		
@@ -230,7 +230,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa14:8	1Sa14:8.t17	word	them.	H413	1Sa14:8.13		
 1Sa14:9	1Sa14:9.t1	word	If	H518	1Sa14:9.1		
 1Sa14:9	1Sa14:9.t2	word	they	H559	1Sa14:9.4		
-1Sa14:9	1Sa14:9.t3	word	say	H559	1Sa14:9.4		
+1Sa14:9	1Sa14:9.t3	word	say,	H559	1Sa14:9.4		
 1Sa14:9	1Sa14:9.t4	word	‘Wait	H1826	1Sa14:9.7		
 1Sa14:9	1Sa14:9.t5	word	until	H5704	1Sa14:9.8		
 1Sa14:9	1Sa14:9.t6	word	we	H5060	1Sa14:9.11		
@@ -321,7 +321,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa14:12	1Sa14:12.t11	word	Jonathan	H3129	1Sa14:12.8		
 1Sa14:12	1Sa14:12.t12	word	and	H5375	1Sa14:12.10		
 1Sa14:12	1Sa14:12.t13	word	his	H5375	1Sa14:12.15		
-1Sa14:12	1Sa14:12.t14	word	armor-bearer	H5375	1Sa14:12.13		
+1Sa14:12	1Sa14:12.t14	word	armor-bearer,	H5375	1Sa14:12.13		
 1Sa14:12	1Sa14:12.t15	word	“Come	H5927	1Sa14:12.18		
 1Sa14:12	1Sa14:12.t16	word	on	H5927	1Sa14:12.18		
 1Sa14:12	1Sa14:12.t17	word	up,	H5927	1Sa14:12.18		
@@ -513,7 +513,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa14:18	1Sa14:18.t17	word	was	H1961	1Sa14:18.13		
 1Sa14:18	1Sa14:18.t18	word	with	H1121	1Sa14:18.22		
 1Sa14:18	1Sa14:18.t19	word	the	H1121			1Sa14:18.9+1Sa14:18.15+1Sa14:18.19
-1Sa14:18	1Sa14:18.t20	word	Israelites	H1121	1Sa14:18.22		
+1Sa14:18	1Sa14:18.t20	word	Israelites.)	H1121	1Sa14:18.22		
 1Sa14:18	1Sa14:18.t21	Footnotes	Hebrew; LXX <i>“Bring the ephod.” For at that time he wore the ephod before the Israelites.</i>				
 1Sa14:19	1Sa14:19.t1	word	While	H5704	1Sa14:19.3		
 1Sa14:19	1Sa14:19.t2	word	Saul	H7586	1Sa14:19.5		
@@ -919,7 +919,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa14:33	1Sa14:33.t3	word	someone	H5046	1Sa14:33.2		
 1Sa14:33	1Sa14:33.t4	word	reported	H5046	1Sa14:33.2		
 1Sa14:33	1Sa14:33.t5	word	to	H7586	1Sa14:33.3		
-1Sa14:33	1Sa14:33.t6	word	Saul	H7586	1Sa14:33.4		
+1Sa14:33	1Sa14:33.t6	word	Saul:	H7586	1Sa14:33.4		
 1Sa14:33	1Sa14:33.t7	word	“Look,	H2009	1Sa14:33.7		
 1Sa14:33	1Sa14:33.t8	word	the	H5971	1Sa14:33.8		
 1Sa14:33	1Sa14:33.t9	word	troops	H5971	1Sa14:33.9		
@@ -1142,7 +1142,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa14:39	1Sa14:39.t16	word	Jonathan,	H3129	1Sa14:39.16		
 1Sa14:39	1Sa14:39.t17	word	he	H4191	1Sa14:39.20		
 1Sa14:39	1Sa14:39.t18	word	must	H4191	1Sa14:39.20		
-1Sa14:39	1Sa14:39.t19	word	die	H4191	1Sa14:39.20		
+1Sa14:39	1Sa14:39.t19	word	die!”	H4191	1Sa14:39.20		
 1Sa14:39	1Sa14:39.t20	Paragraph Start					
 1Sa14:39	1Sa14:39.t21	word	But	H369	1Sa14:39.22		
 1Sa14:39	1Sa14:39.t22	word	not	H369	1Sa14:39.23		
@@ -1320,7 +1320,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa14:44	1Sa14:44.t16	word	do	H3588	1Sa14:44.6		
 1Sa14:44	1Sa14:44.t17	word	not	H3588	1Sa14:44.11		
 1Sa14:44	1Sa14:44.t18	word	surely	H4191	1Sa14:44.13		
-1Sa14:44	1Sa14:44.t19	word	die	H4191	1Sa14:44.13		
+1Sa14:44	1Sa14:44.t19	word	die!”	H4191	1Sa14:44.13		
 1Sa14:45	1Sa14:45.t1	Paragraph Start					
 1Sa14:45	1Sa14:45.t2	word	But	H5971	1Sa14:45.1		
 1Sa14:45	1Sa14:45.t3	word	the	H5971	1Sa14:45.3		
@@ -1366,7 +1366,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa14:45	1Sa14:45.t43	word	has	H6213	1Sa14:45.40		
 1Sa14:45	1Sa14:45.t44	word	accomplished	H6213	1Sa14:45.40		
 1Sa14:45	1Sa14:45.t45	word	this	H6213	1Sa14:45.40		
-1Sa14:45	1Sa14:45.t46	word	today	H3117	1Sa14:45.42		
+1Sa14:45	1Sa14:45.t46	word	today.”	H3117	1Sa14:45.42		
 1Sa14:45	1Sa14:45.t47	Paragraph Start					
 1Sa14:45	1Sa14:45.t48	word	So	H5971	1Sa14:45.45		
 1Sa14:45	1Sa14:45.t49	word	the	H5971	1Sa14:45.47		

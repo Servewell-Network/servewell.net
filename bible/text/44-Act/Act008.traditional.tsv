@@ -55,7 +55,7 @@ Act8:3	Act8:3.t8	word	Going	G1531	Act8:3.09
 Act8:3	Act8:3.t9	word	from	G2596	Act8:3.06		
 Act8:3	Act8:3.t10	word	house	G2596	Act8:3.06		
 Act8:3	Act8:3.t11	word	to	G2596	Act8:3.06		
-Act8:3	Act8:3.t12	word	house	G2596	Act8:3.06		
+Act8:3	Act8:3.t12	word	house,	G2596	Act8:3.06		
 Act8:3	Act8:3.t13	word	he	G4951	Act8:3.10		
 Act8:3	Act8:3.t14	word	dragged	G4951	Act8:3.10		
 Act8:3	Act8:3.t15	word	off	G4951	Act8:3.10		
@@ -180,8 +180,8 @@ Act8:10	Act8:10.t8	word	to	G2193	Act8:10.01
 Act8:10	Act8:10.t9	word	the	G3173			Act8:10.11+Act8:10.13+Act8:10.15
 Act8:10	Act8:10.t10	word	greatest,	G3173	Act8:10.07		
 Act8:10	Act8:10.t11	word	heeded	G4337	Act8:10.02		
-Act8:10	Act8:10.t12	word	his	G4337	Act8:10.02		
-Act8:10	Act8:10.t13	word	words.	G4337	Act8:10.02		
+Act8:10	Act8:10.t12	word	[his	G4337	Act8:10.02		
+Act8:10	Act8:10.t13	word	words]	G4337	Act8:10.02		
 Act8:10	Act8:10.t14	word	[and]	G3004	None		
 Act8:10	Act8:10.t15	word	said,	G3004	Act8:10.08		
 Act8:10	Act8:10.t16	word	“This	G3778	Act8:10.09		
@@ -382,7 +382,7 @@ Act8:19	Act8:19.t22	word	Spirit.”	G4151	Act8:19.14
 Act8:20	Act8:20.t1	Paragraph Start					
 Act8:20	Act8:20.t2	word	But	G1161	Act8:20.02		
 Act8:20	Act8:20.t3	word	Peter	G4074	Act8:20.01		
-Act8:20	Act8:20.t4	word	replied	G2036	Act8:20.03		
+Act8:20	Act8:20.t4	word	replied,	G2036	Act8:20.03		
 Act8:20	Act8:20.t5	word	“{May}	G4771	None		
 Act8:20	Act8:20.t6	word	your	G4771	Act8:20.08		
 Act8:20	Act8:20.t7	word	silver	G694	Act8:20.07		
@@ -455,8 +455,8 @@ Act8:23	Act8:23.t13	word	iniquity.”	G93	Act8:23.07
 Act8:24	Act8:24.t1	Paragraph Start					
 Act8:24	Act8:24.t2	word	Then	G1161	Act8:24.02		
 Act8:24	Act8:24.t3	word	Simon	G4613	Act8:24.04		
-Act8:24	Act8:24.t4	word	answered	G611	Act8:24.01		
-Act8:24	Act8:24.t5	word	Pray	G1189	Act8:24.06		
+Act8:24	Act8:24.t4	word	answered,	G611	Act8:24.01		
+Act8:24	Act8:24.t5	word	“Pray	G1189	Act8:24.06		
 Act8:24	Act8:24.t6	word	to	G4314	Act8:24.10		
 Act8:24	Act8:24.t7	word	the	G3588			Act8:24.03+Act8:24.11
 Act8:24	Act8:24.t8	word	Lord	G2962	Act8:24.12		
@@ -511,7 +511,7 @@ Act8:26	Act8:26.t8	word	[the]	G2962	None
 Act8:26	Act8:26.t9	word	Lord	G2962	Act8:26.03		
 Act8:26	Act8:26.t10	word	said	G2980	Act8:26.04		
 Act8:26	Act8:26.t11	word	to	G4314	Act8:26.05		
-Act8:26	Act8:26.t12	word	Philip	G5376	Act8:26.06		
+Act8:26	Act8:26.t12	word	Philip,	G5376	Act8:26.06		
 Act8:26	Act8:26.t13	word	“Get	G450	Act8:26.08		
 Act8:26	Act8:26.t14	word	up	G450	Act8:26.08		
 Act8:26	Act8:26.t15	word	and	G2532	Act8:26.09		
@@ -699,7 +699,7 @@ Act8:33	Act8:33.t24	word	earth.”	G1093	Act8:33.19
 Act8:33	Act8:33.t25	Footnotes	Isaiah 53:7–8 (see also LXX)				
 Act8:34	Act8:34.t1	Paragraph Start					
 Act8:34	Act8:34.t2	word	“Tell	G1189	Act8:34.08		
-Act8:34	Act8:34.t3	word	me	G1189	Act8:34.08		
+Act8:34	Act8:34.t3	word	me,”	G1189	Act8:34.08		
 Act8:34	Act8:34.t4	word	said	G2036	Act8:34.07		
 Act8:34	Act8:34.t5	word	the	G3588			Act8:34.03+Act8:34.05+Act8:34.12
 Act8:34	Act8:34.t6	word	eunuch,	G2135	Act8:34.04		

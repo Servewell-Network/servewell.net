@@ -41,7 +41,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki13:2	1Ki13:2.t10	word	word	H1697	1Ki13:2.8		
 1Ki13:2	1Ki13:2.t11	word	of	H3068	1Ki13:2.9		
 1Ki13:2	1Ki13:2.t12	word	the	H3068			1Ki13:2.5+1Ki13:2.35+1Ki13:2.37
-1Ki13:2	1Ki13:2.t13	word	LORD	H3068	1Ki13:2.9		
+1Ki13:2	1Ki13:2.t13	word	LORD,	H3068	1Ki13:2.9		
 1Ki13:2	1Ki13:2.t14	word	“O	H4196	1Ki13:2.12		
 1Ki13:2	1Ki13:2.t15	word	altar,	H4196	1Ki13:2.12		
 1Ki13:2	1Ki13:2.t16	word	O	H4196	1Ki13:2.13		
@@ -127,7 +127,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki13:4	1Ki13:4.t2	word	Now	H1961	1Ki13:4.1		
 1Ki13:4	1Ki13:4.t3	word	when	H1961	1Ki13:4.2		
 1Ki13:4	1Ki13:4.t4	word	King	H4428	1Ki13:4.6		
-1Ki13:4	1Ki13:4.t5	word	Jeroboam	H3379	1Ki13:4.26		
+1Ki13:4	1Ki13:4.t5	word	Jeroboam,	H3379	1Ki13:4.26		
 1Ki13:4	1Ki13:4.t6	word	who	H5921	1Ki13:4.32		
 1Ki13:4	1Ki13:4.t7	word	was	H5921	1Ki13:4.32		
 1Ki13:4	1Ki13:4.t8	word	at	H5921	1Ki13:4.32		
@@ -184,7 +184,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki13:5	1Ki13:5.t8	word	the	H1880	1Ki13:5.7		
 1Ki13:5	1Ki13:5.t9	word	ashes	H1880	1Ki13:5.8		
 1Ki13:5	1Ki13:5.t10	word	poured	H8210	1Ki13:5.6		
-1Ki13:5	1Ki13:5.t11	word	out	H8210	1Ki13:5.6		
+1Ki13:5	1Ki13:5.t11	word	out,	H8210	1Ki13:5.6		
 1Ki13:5	1Ki13:5.t12	word	according	H4159	1Ki13:5.13		
 1Ki13:5	1Ki13:5.t13	word	to	H4159	1Ki13:5.14		
 1Ki13:5	1Ki13:5.t14	word	the	H4159			1Ki13:5.2+1Ki13:5.7+1Ki13:5.11+1Ki13:5.18
@@ -227,7 +227,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki13:6	1Ki13:6.t23	word	hand	H3027	1Ki13:6.28		
 1Ki13:6	1Ki13:6.t24	word	may	H7725	1Ki13:6.27		
 1Ki13:6	1Ki13:6.t25	word	be	H7725	1Ki13:6.27		
-1Ki13:6	1Ki13:6.t26	word	restored	H7725	1Ki13:6.27		
+1Ki13:6	1Ki13:6.t26	word	restored.”	H7725	1Ki13:6.27		
 1Ki13:6	1Ki13:6.t27	Paragraph Start					
 1Ki13:6	1Ki13:6.t28	word	So	H376	1Ki13:6.32		
 1Ki13:6	1Ki13:6.t29	word	the	H376			1Ki13:6.3+1Ki13:6.11+1Ki13:6.36+1Ki13:6.46
@@ -817,7 +817,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki13:25	1Ki13:25.t32	word	the	H2205	1Ki13:25.32		
 1Ki13:25	1Ki13:25.t33	word	old	H2205	1Ki13:25.33		
 1Ki13:25	1Ki13:25.t34	word	prophet	H5030	1Ki13:25.31		
-1Ki13:25	1Ki13:25.t35	word	lived	H3427	1Ki13:25.34		
+1Ki13:25	1Ki13:25.t35	word	lived.	H3427	1Ki13:25.34		
 1Ki13:26	1Ki13:26.t1	Paragraph Start					
 1Ki13:26	1Ki13:26.t2	word	When	H5030	1Ki13:26.4		
 1Ki13:26	1Ki13:26.t3	word	the	H5030	1Ki13:26.3		
@@ -1001,7 +1001,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki13:31	1Ki13:31.t26	word	of	H430	1Ki13:31.28		
 1Ki13:31	1Ki13:31.t27	word	God	H430	1Ki13:31.28		
 1Ki13:31	1Ki13:31.t28	word	is	H6912	1Ki13:31.29		
-1Ki13:31	1Ki13:31.t29	word	buried	H6912	1Ki13:31.29		
+1Ki13:31	1Ki13:31.t29	word	buried.	H6912	1Ki13:31.29		
 1Ki13:31	1Ki13:31.t30	word	Lay	H5117	1Ki13:31.35		
 1Ki13:31	1Ki13:31.t31	word	my	H6106	1Ki13:31.33		
 1Ki13:31	1Ki13:31.t32	word	bones	H6106	1Ki13:31.33		
@@ -1044,7 +1044,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki13:32	1Ki13:32.t34	word	surely	H1961	1Ki13:32.2		
 1Ki13:32	1Ki13:32.t35	word	come	H1961	1Ki13:32.2		
 1Ki13:32	1Ki13:32.t36	word	to	H1961	1Ki13:32.2		
-1Ki13:32	1Ki13:32.t37	word	pass	H1961	1Ki13:32.2		
+1Ki13:32	1Ki13:32.t37	word	pass.”	H1961	1Ki13:32.2		
 1Ki13:33	1Ki13:33.t1	Paragraph Start					
 1Ki13:33	1Ki13:33.t2	word	Even	H310	1Ki13:33.1		
 1Ki13:33	1Ki13:33.t3	word	after	H310	1Ki13:33.1		

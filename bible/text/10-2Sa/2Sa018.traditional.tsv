@@ -72,7 +72,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa18:3	2Sa18:3.t13	word	we	H5127	2Sa18:3.11		
 2Sa18:3	2Sa18:3.t14	word	have	H5127	2Sa18:3.11		
 2Sa18:3	2Sa18:3.t15	word	to	H5127	2Sa18:3.11		
-2Sa18:3	2Sa18:3.t16	word	flee	H5127	2Sa18:3.11		
+2Sa18:3	2Sa18:3.t16	word	flee,	H5127	2Sa18:3.11		
 2Sa18:3	2Sa18:3.t17	word	they	H7760	2Sa18:3.14		
 2Sa18:3	2Sa18:3.t18	word	will	H7760	2Sa18:3.14		
 2Sa18:3	2Sa18:3.t19	word	not	H7760	2Sa18:3.12		
@@ -290,7 +290,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa18:10	2Sa18:10.t7	word	this,	H7200	2Sa18:10.2		
 2Sa18:10	2Sa18:10.t8	word	he	H5046	2Sa18:10.6		
 2Sa18:10	2Sa18:10.t9	word	told	H5046	2Sa18:10.6		
-2Sa18:10	2Sa18:10.t10	word	Joab	H3097	2Sa18:10.8		
+2Sa18:10	2Sa18:10.t10	word	Joab,	H3097	2Sa18:10.8		
 2Sa18:10	2Sa18:10.t11	word	“I	H2009	2Sa18:10.12		
 2Sa18:10	2Sa18:10.t12	word	just	H2009	2Sa18:10.11		
 2Sa18:10	2Sa18:10.t13	word	saw	H7200	2Sa18:10.12		
@@ -335,7 +335,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa18:12	2Sa18:12.t1	Paragraph Start					
 2Sa18:12	2Sa18:12.t2	word	The	H376	2Sa18:12.3		
 2Sa18:12	2Sa18:12.t3	word	man	H376	2Sa18:12.4		
-2Sa18:12	2Sa18:12.t4	word	replied	H559	2Sa18:12.2		
+2Sa18:12	2Sa18:12.t4	word	replied,	H559	2Sa18:12.2		
 2Sa18:12	2Sa18:12.t5	word	“Even	H3863	2Sa18:12.9		
 2Sa18:12	2Sa18:12.t6	word	if	H3863	2Sa18:12.9		
 2Sa18:12	2Sa18:12.t7	word	a	H505			2Sa18:12.3+2Sa18:12.27+2Sa18:12.34
@@ -511,7 +511,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa18:18	2Sa18:18.t1	Paragraph Start					
 2Sa18:18	2Sa18:18.t2	word	During	H2416	2Sa18:18.10		
 2Sa18:18	2Sa18:18.t3	word	his	H2416	2Sa18:18.10		
-2Sa18:18	2Sa18:18.t4	word	lifetime	H2416	2Sa18:18.10		
+2Sa18:18	2Sa18:18.t4	word	lifetime,	H2416	2Sa18:18.10		
 2Sa18:18	2Sa18:18.t5	word	Absalom	H53	2Sa18:18.2		
 2Sa18:18	2Sa18:18.t6	word	had	H5324	2Sa18:18.5		
 2Sa18:18	2Sa18:18.t7	word	set	H5324	2Sa18:18.5		
@@ -586,7 +586,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa18:20	2Sa18:20.t1	Paragraph Start					
 2Sa18:20	2Sa18:20.t2	word	But	H3097	2Sa18:20.1		
 2Sa18:20	2Sa18:20.t3	word	Joab	H3097	2Sa18:20.5		
-2Sa18:20	2Sa18:20.t4	word	replied	H559	2Sa18:20.2		
+2Sa18:20	2Sa18:20.t4	word	replied,	H559	2Sa18:20.2		
 2Sa18:20	2Sa18:20.t5	word	“You	H859	2Sa18:20.9		
 2Sa18:20	2Sa18:20.t6	word	are	H3808	2Sa18:20.7		
 2Sa18:20	2Sa18:20.t7	word	not	H3808	2Sa18:20.24		
@@ -753,7 +753,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa18:25	2Sa18:25.t10	word	“If	H518	2Sa18:25.9		
 2Sa18:25	2Sa18:25.t11	word	he	H518	2Sa18:25.10		
 2Sa18:25	2Sa18:25.t12	word	is	H518	2Sa18:25.19		
-2Sa18:25	2Sa18:25.t13	word	alone	H518	2Sa18:25.13		
+2Sa18:25	2Sa18:25.t13	word	alone,”	H518	2Sa18:25.13		
 2Sa18:25	2Sa18:25.t14	word	the	H4428			2Sa18:25.3+2Sa18:25.11
 2Sa18:25	2Sa18:25.t15	word	king	H4428	2Sa18:25.8		
 2Sa18:25	2Sa18:25.t16	word	replied,	H559	2Sa18:25.10		
@@ -786,7 +786,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa18:26	2Sa18:26.t16	word	man	H376	2Sa18:26.21		
 2Sa18:26	2Sa18:26.t17	word	is	H7323	2Sa18:26.22		
 2Sa18:26	2Sa18:26.t18	word	running	H7323	2Sa18:26.22		
-2Sa18:26	2Sa18:26.t19	word	alone	H7323	2Sa18:26.22		
+2Sa18:26	2Sa18:26.t19	word	alone!”	H7323	2Sa18:26.22		
 2Sa18:26	2Sa18:26.t20	Paragraph Start					
 2Sa18:26	2Sa18:26.t21	word	“This	H2088	2Sa18:26.32		
 2Sa18:26	2Sa18:26.t22	word	[one]	H2088	None		
@@ -814,7 +814,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa18:27	2Sa18:27.t15	word	Ahimaaz	H290	2Sa18:27.14		
 2Sa18:27	2Sa18:27.t16	word	son	H1121	2Sa18:27.15		
 2Sa18:27	2Sa18:27.t17	word	of	H6659	2Sa18:27.15		
-2Sa18:27	2Sa18:27.t18	word	Zadok	H6659	2Sa18:27.17		
+2Sa18:27	2Sa18:27.t18	word	Zadok.”	H6659	2Sa18:27.17		
 2Sa18:27	2Sa18:27.t19	Paragraph Start					
 2Sa18:27	2Sa18:27.t20	word	“This	H2088	2Sa18:27.25		
 2Sa18:27	2Sa18:27.t21	word	is	H2896	2Sa18:27.22		

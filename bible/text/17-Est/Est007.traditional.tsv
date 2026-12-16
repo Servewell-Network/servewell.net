@@ -27,7 +27,7 @@ Est7:2	Est7:2.t11	word	the	H4428	Est7:2.3
 Est7:2	Est7:2.t12	word	king	H4428	Est7:2.4		
 Est7:2	Est7:2.t13	word	asked	H559	Est7:2.2		
 Est7:2	Est7:2.t14	word	once	H1571	Est7:2.7		
-Est7:2	Est7:2.t15	word	more	H1571	Est7:2.7		
+Est7:2	Est7:2.t15	word	more,	H1571	Est7:2.7		
 Est7:2	Est7:2.t16	word	“Queen	H4436	Est7:2.22		
 Est7:2	Est7:2.t17	word	Esther,	H635	Est7:2.6		
 Est7:2	Est7:2.t18	word	what	H4100	Est7:2.16		
@@ -57,7 +57,7 @@ Est7:2	Est7:2.t41	word	fulfilled.”	H6213	Est7:2.38
 Est7:3	Est7:3.t1	Paragraph Start					
 Est7:3	Est7:3.t2	word	Queen	H4436	Est7:3.5		
 Est7:3	Est7:3.t3	word	Esther	H635	Est7:3.3		
-Est7:3	Est7:3.t4	word	replied	H6030	Est7:3.2		
+Est7:3	Est7:3.t4	word	replied,	H6030	Est7:3.2		
 Est7:3	Est7:3.t5	word	“If	H518	Est7:3.8		
 Est7:3	Est7:3.t6	word	I	H4672	Est7:3.10		
 Est7:3	Est7:3.t7	word	have	H4672	Est7:3.10		
@@ -73,7 +73,7 @@ Est7:3	Est7:3.t16	word	if	H518	Est7:3.18
 Est7:3	Est7:3.t17	word	it	H2896	Est7:3.25		
 Est7:3	Est7:3.t18	word	pleases	H2896	Est7:3.24		
 Est7:3	Est7:3.t19	word	the	H4428	Est7:3.22		
-Est7:3	Est7:3.t20	word	king	H4428	Est7:3.16		
+Est7:3	Est7:3.t20	word	king,	H4428	Est7:3.16		
 Est7:3	Est7:3.t21	word	grant	H5414	Est7:3.25		
 Est7:3	Est7:3.t22	word	me		Est7:3.24		
 Est7:3	Est7:3.t23	word	my	H5315	Est7:3.30		
@@ -307,7 +307,7 @@ Est7:9	Est7:9.t32	word	report	H1696	Est7:9.25
 Est7:9	Est7:9.t33	word	that	H2896	Est7:9.27		
 Est7:9	Est7:9.t34	word	saved	H2896	Est7:9.27		
 Est7:9	Est7:9.t35	word	the	H4428	Est7:9.30		
-Est7:9	Est7:9.t36	word	king	H4428	Est7:9.12		
+Est7:9	Est7:9.t36	word	king.”	H4428	Est7:9.12		
 Est7:9	Est7:9.t37	Paragraph Start					
 Est7:9	Est7:9.t38	word	“Hang	H8518	Est7:9.43		
 Est7:9	Est7:9.t39	word	him	H8518	Est7:9.43		

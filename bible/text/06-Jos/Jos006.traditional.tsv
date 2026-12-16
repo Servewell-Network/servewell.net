@@ -34,7 +34,7 @@ Jos6:2	Jos6:2.t11	word	delivered	H5414	Jos6:2.8
 Jos6:2	Jos6:2.t12	word	Jericho	H3405	Jos6:2.14		
 Jos6:2	Jos6:2.t13	word	into	H3027	Jos6:2.10		
 Jos6:2	Jos6:2.t14	word	your	H3027	Jos6:2.10		
-Jos6:2	Jos6:2.t15	word	hand	H3027	Jos6:2.10		
+Jos6:2	Jos6:2.t15	word	hand,	H3027	Jos6:2.10		
 Jos6:2	Jos6:2.t16	word	along	H853	Jos6:2.14		
 Jos6:2	Jos6:2.t17	word	with	H853	Jos6:2.14		
 Jos6:2	Jos6:2.t18	word	its	H4428	Jos6:2.19		
@@ -148,7 +148,7 @@ Jos6:6	Jos6:6.t7	word	summoned	H7121	Jos6:6.2
 Jos6:6	Jos6:6.t8	word	the	H3548	Jos6:6.9		
 Jos6:6	Jos6:6.t9	word	priests	H3548	Jos6:6.10		
 Jos6:6	Jos6:6.t10	word	and	H559	Jos6:6.11		
-Jos6:6	Jos6:6.t11	word	said	H559	Jos6:6.12		
+Jos6:6	Jos6:6.t11	word	said,	H559	Jos6:6.12		
 Jos6:6	Jos6:6.t12	word	“Take	H5375	Jos6:6.15		
 Jos6:6	Jos6:6.t13	word	up	H5375	Jos6:6.13		
 Jos6:6	Jos6:6.t14	word	the	H727			Jos6:6.9+Jos6:6.19
@@ -260,7 +260,7 @@ Jos6:10	Jos6:10.t3	word	Joshua	H3091	Jos6:10.7
 Jos6:10	Jos6:10.t4	word	had	H6680	Jos6:10.6		
 Jos6:10	Jos6:10.t5	word	commanded	H6680	Jos6:10.6		
 Jos6:10	Jos6:10.t6	word	the	H5971	Jos6:10.4		
-Jos6:10	Jos6:10.t7	word	people	H5971	Jos6:10.5		
+Jos6:10	Jos6:10.t7	word	people:	H5971	Jos6:10.5		
 Jos6:10	Jos6:10.t8	word	“Do	H3808	Jos6:10.10		
 Jos6:10	Jos6:10.t9	word	not	H3808	Jos6:10.10		
 Jos6:10	Jos6:10.t10	word	give	H7321	Jos6:10.11		

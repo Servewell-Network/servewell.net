@@ -74,7 +74,7 @@ Jdg16:3	Jdg16:3.t8	word	midnight,	H2677	Jdg16:3.6
 Jdg16:3	Jdg16:3.t9	word	when	H6965	Jdg16:3.10		
 Jdg16:3	Jdg16:3.t10	word	he	H6965	Jdg16:3.10		
 Jdg16:3	Jdg16:3.t11	word	got	H6965	Jdg16:3.10		
-Jdg16:3	Jdg16:3.t12	word	up	H6965	Jdg16:3.10		
+Jdg16:3	Jdg16:3.t12	word	up,	H6965	Jdg16:3.10		
 Jdg16:3	Jdg16:3.t13	word	took	H270	Jdg16:3.17		
 Jdg16:3	Jdg16:3.t14	word	hold	H270	Jdg16:3.17		
 Jdg16:3	Jdg16:3.t15	word	of	H1817	Jdg16:3.19		
@@ -142,7 +142,7 @@ Jdg16:5	Jdg16:5.t6	word	went	H5927	Jdg16:5.2
 Jdg16:5	Jdg16:5.t7	word	to	H413	Jdg16:5.3		
 Jdg16:5	Jdg16:5.t8	word	her	H413	Jdg16:5.3		
 Jdg16:5	Jdg16:5.t9	word	and	H559	Jdg16:5.7		
-Jdg16:5	Jdg16:5.t10	word	said	H559	Jdg16:5.8		
+Jdg16:5	Jdg16:5.t10	word	said,	H559	Jdg16:5.8		
 Jdg16:5	Jdg16:5.t11	word	“Entice	H6601	Jdg16:5.11		
 Jdg16:5	Jdg16:5.t12	word	him	H853	Jdg16:5.13		
 Jdg16:5	Jdg16:5.t13	word	and	H7200	Jdg16:5.14		
@@ -266,7 +266,7 @@ Jdg16:9	Jdg16:9.t7	word	her		Jdg16:9.6
 Jdg16:9	Jdg16:9.t8	word	room,	H2315	Jdg16:9.8		
 Jdg16:9	Jdg16:9.t9	word	she	H559	Jdg16:9.10		
 Jdg16:9	Jdg16:9.t10	word	called	H559	Jdg16:9.10		
-Jdg16:9	Jdg16:9.t11	word	out	H559	Jdg16:9.10		
+Jdg16:9	Jdg16:9.t11	word	out,	H559	Jdg16:9.10		
 Jdg16:9	Jdg16:9.t12	word	“Samson,	H8123	Jdg16:9.16		
 Jdg16:9	Jdg16:9.t13	word	the	H6430			Jdg16:9.2+Jdg16:9.21+Jdg16:9.28
 Jdg16:9	Jdg16:9.t14	word	Philistines	H6430	Jdg16:9.13		
@@ -532,7 +532,7 @@ Jdg16:15	Jdg16:15.t35	word	source	H4100	Jdg16:15.28
 Jdg16:15	Jdg16:15.t36	word	of	H3581	Jdg16:15.25		
 Jdg16:15	Jdg16:15.t37	word	your	H3581	Jdg16:15.30		
 Jdg16:15	Jdg16:15.t38	word	great	H3581	Jdg16:15.31		
-Jdg16:15	Jdg16:15.t39	word	strength	H3581	Jdg16:15.29		
+Jdg16:15	Jdg16:15.t39	word	strength!”	H3581	Jdg16:15.29		
 Jdg16:16	Jdg16:16.t1	Paragraph Start					
 Jdg16:16	Jdg16:16.t2	word	Finally,	H1961	Jdg16:16.2		
 Jdg16:16	Jdg16:16.t3	word	after	H1961	Jdg16:16.2		
@@ -566,7 +566,7 @@ Jdg16:17	Jdg16:17.t11	word	hair	H7218	Jdg16:17.22
 Jdg16:17	Jdg16:17.t12	word	has	H3808	Jdg16:17.17		
 Jdg16:17	Jdg16:17.t13	word	never	H3808	Jdg16:17.17		
 Jdg16:17	Jdg16:17.t14	word	been	H4177	Jdg16:17.16		
-Jdg16:17	Jdg16:17.t15	word	cut	H4177	Jdg16:17.16		
+Jdg16:17	Jdg16:17.t15	word	cut,	H4177	Jdg16:17.16		
 Jdg16:17	Jdg16:17.t16	word	because	H3588	Jdg16:17.24		
 Jdg16:17	Jdg16:17.t17	word	I	H589	Jdg16:17.28		
 Jdg16:17	Jdg16:17.t18	word	[have	H589	None		
@@ -825,7 +825,7 @@ Jdg16:24	Jdg16:24.t8	word	they	H1984	Jdg16:24.8
 Jdg16:24	Jdg16:24.t9	word	praised	H1984	Jdg16:24.8		
 Jdg16:24	Jdg16:24.t10	word	their	H430	Jdg16:24.12		
 Jdg16:24	Jdg16:24.t11	word	god,	H430	Jdg16:24.11		
-Jdg16:24	Jdg16:24.t12	word	saying	H3588	Jdg16:24.13		
+Jdg16:24	Jdg16:24.t12	word	saying:	H3588	Jdg16:24.13		
 Jdg16:24	Jdg16:24.t13	Paragraph Start					
 Jdg16:24	Jdg16:24.t14	word	“Our	H430	Jdg16:24.17		
 Jdg16:24	Jdg16:24.t15	word	god	H430	Jdg16:24.11		

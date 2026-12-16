@@ -47,7 +47,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti4:2	2Ti4:2.t15	word	encourage	G3870	2Ti4:2.09		
 2Ti4:2	2Ti4:2.t16	word	with	G1722	2Ti4:2.10		
 2Ti4:2	2Ti4:2.t17	word	every	G3956	2Ti4:2.11		
-2Ti4:2	2Ti4:2.t18	word	form	G3956	2Ti4:2.11		
+2Ti4:2	2Ti4:2.t18	word	[form	G3956	2Ti4:2.11		
 2Ti4:2	2Ti4:2.t19	word	of]	G3956	None		
 2Ti4:2	2Ti4:2.t20	word	patient	G3115	2Ti4:2.12		
 2Ti4:2	2Ti4:2.t21	word	instruction.	G1322	2Ti4:2.14		
@@ -418,8 +418,8 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti4:21	2Ti4:21.t4	word	effort	G4704	2Ti4:21.01		
 2Ti4:21	2Ti4:21.t5	word	to	G2064	2Ti4:21.04		
 2Ti4:21	2Ti4:21.t6	word	come	G2064	2Ti4:21.04		
-2Ti4:21	2Ti4:21.t7	word	to	G2064	2Ti4:21.04		
-2Ti4:21	2Ti4:21.t8	word	me	G2064	2Ti4:21.04		
+2Ti4:21	2Ti4:21.t7	word	[to	G2064	2Ti4:21.04		
+2Ti4:21	2Ti4:21.t8	word	me]	G2064	2Ti4:21.04		
 2Ti4:21	2Ti4:21.t9	word	before	G4253	2Ti4:21.02		
 2Ti4:21	2Ti4:21.t10	word	winter.	G5494	2Ti4:21.03		
 2Ti4:21	2Ti4:21.t11	Paragraph Start					

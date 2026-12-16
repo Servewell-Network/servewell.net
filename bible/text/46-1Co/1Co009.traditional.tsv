@@ -101,7 +101,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co9:6	1Co9:6.t5	word	I	G1473	1Co9:6.03		
 1Co9:6	1Co9:6.t6	word	the	G3441			1Co9:6.09
 1Co9:6	1Co9:6.t7	word	only	G3441	1Co9:6.02		
-1Co9:6	1Co9:6.t8	word	apostles	G3441	1Co9:6.02		
+1Co9:6	1Co9:6.t8	word	[apostles]	G3441	1Co9:6.02		
 1Co9:6	1Co9:6.t9	word	who	G3756	1Co9:6.06		
 1Co9:6	1Co9:6.t10	word	must	G3756	1Co9:6.06		
 1Co9:6	1Co9:6.t11	word	work	G2038	1Co9:6.11		
@@ -149,7 +149,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co9:8	1Co9:8.t6	word	from	G2596	1Co9:8.02		
 1Co9:8	1Co9:8.t7	word	a	G2596			1Co9:8.08
 1Co9:8	1Co9:8.t8	word	human	G2596	1Co9:8.02		
-1Co9:8	1Co9:8.t9	word	perspective	G2596	1Co9:8.02		
+1Co9:8	1Co9:8.t9	word	perspective?	G2596	1Co9:8.02		
 1Co9:8	1Co9:8.t10	word	Doesn’t	G3756	1Co9:8.11		
 1Co9:8	1Co9:8.t11	word	[the]	G3551	None		
 1Co9:8	1Co9:8.t12	word	Law	G3551	1Co9:8.09		
@@ -166,7 +166,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co9:9	1Co9:9.t7	word	Law	G3551	1Co9:9.05		
 1Co9:9	1Co9:9.t8	word	of	G3475	1Co9:9.04		
 1Co9:9	1Co9:9.t9	word	Moses:	G3475	1Co9:9.04		
-1Co9:9	1Co9:9.t10	word	Do	G5392	1Co9:9.08		
+1Co9:9	1Co9:9.t10	word	“Do	G5392	1Co9:9.08		
 1Co9:9	1Co9:9.t11	word	not	G5392	1Co9:9.07		
 1Co9:9	1Co9:9.t12	word	muzzle	G5392	1Co9:9.08		
 1Co9:9	1Co9:9.t13	word	an	G1016			1Co9:9.03+1Co9:9.12+1Co9:9.15
@@ -208,7 +208,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co9:10	1Co9:10.t19	word	and	G2532	1Co9:10.17		
 1Co9:10	1Co9:10.t20	word	the	G3588			1Co9:10.14+1Co9:10.18+1Co9:10.20+1Co9:10.25
 1Co9:10	1Co9:10.t21	word	thresher	G248	1Co9:10.19		
-1Co9:10	1Co9:10.t22	word	threshes	G248	1Co9:10.19		
+1Co9:10	1Co9:10.t22	word	[threshes],	G248	1Co9:10.19		
 1Co9:10	1Co9:10.t23	word	[they]	G3784	None		
 1Co9:10	1Co9:10.t24	word	should	G3784	1Co9:10.11		
 1Co9:10	1Co9:10.t25	word	[also]	G1680	None		
@@ -375,7 +375,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co9:16	1Co9:16.t16	word	am	G318	1Co9:16.08		
 1Co9:16	1Co9:16.t17	word	obligated	G318	1Co9:16.08		
 1Co9:16	1Co9:16.t18	word	[to	G318	None		
-1Co9:16	1Co9:16.t19	word	preach]	G318	None		
+1Co9:16	1Co9:16.t19	word	preach].	G318	None		
 1Co9:16	1Co9:16.t20	word	Woe	G3759	1Co9:16.12		
 1Co9:16	1Co9:16.t21	word	to	G1473	1Co9:16.14		
 1Co9:16	1Co9:16.t22	word	me	G1473	1Co9:16.10		
@@ -616,7 +616,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co9:25	1Co9:25.t7	word	trains	G1467	1Co9:25.06		
 1Co9:25	1Co9:25.t8	word	with	G1467	1Co9:25.06		
 1Co9:25	1Co9:25.t9	word	strict	G1467	1Co9:25.06		
-1Co9:25	1Co9:25.t10	word	discipline	G1467	1Co9:25.06		
+1Co9:25	1Co9:25.t10	word	discipline.	G1467	1Co9:25.06		
 1Co9:25	1Co9:25.t11	word	They	G1565	1Co9:25.07		
 1Co9:25	1Co9:25.t12	word	[do	G1565	None		
 1Co9:25	1Co9:25.t13	word	it]	G1565	None		
@@ -628,11 +628,11 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co9:25	1Co9:25.t19	word	perishable,	G5349	1Co9:25.11		
 1Co9:25	1Co9:25.t20	word	but	G1161	1Co9:25.02		
 1Co9:25	1Co9:25.t21	word	we	G1473	1Co9:25.14		
-1Co9:25	1Co9:25.t22	word	do	G1473	1Co9:25.13		
+1Co9:25	1Co9:25.t22	word	[do	G1473	1Co9:25.13		
 1Co9:25	1Co9:25.t23	word	it	G1473	1Co9:25.13		
 1Co9:25	1Co9:25.t24	word	for	G1473	1Co9:25.13		
 1Co9:25	1Co9:25.t25	word	a	G1473			1Co9:25.03
-1Co9:25	1Co9:25.t26	word	crown	G1473	1Co9:25.12		
+1Co9:25	1Co9:25.t26	word	crown]	G1473	1Co9:25.12		
 1Co9:25	1Co9:25.t27	word	[that	G862	None		
 1Co9:25	1Co9:25.t28	word	is]	G862	None		
 1Co9:25	1Co9:25.t29	word	imperishable.	G862	1Co9:25.16		

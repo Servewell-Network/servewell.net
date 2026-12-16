@@ -246,7 +246,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki22:9	2Ki22:9.t8	word	the	H4428	2Ki22:9.8		
 2Ki22:9	2Ki22:9.t9	word	king	H4428	2Ki22:9.9		
 2Ki22:9	2Ki22:9.t10	word	and	H7725	2Ki22:9.10		
-2Ki22:9	2Ki22:9.t11	word	reported	H7725	2Ki22:9.11		
+2Ki22:9	2Ki22:9.t11	word	reported,	H7725	2Ki22:9.11		
 2Ki22:9	2Ki22:9.t12	word	“Your	H5650	2Ki22:9.21		
 2Ki22:9	2Ki22:9.t13	word	servants	H5650	2Ki22:9.20		
 2Ki22:9	2Ki22:9.t14	word	have	H5413	2Ki22:9.31		
@@ -279,7 +279,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki22:9	2Ki22:9.t41	word	the	H3068			2Ki22:9.4+2Ki22:9.8+2Ki22:9.14+2Ki22:9.24+2Ki22:9.26+2Ki22:9.37+2Ki22:9.39
 2Ki22:9	2Ki22:9.t42	word	LORD.”	H3068	2Ki22:9.42		
 2Ki22:10	2Ki22:10.t1	Paragraph Start					
-2Ki22:10	2Ki22:10.t2	word	Moreover	H8227	2Ki22:10.3		
+2Ki22:10	2Ki22:10.t2	word	Moreover,	H8227	2Ki22:10.3		
 2Ki22:10	2Ki22:10.t3	word	Shaphan	H8227	2Ki22:10.3		
 2Ki22:10	2Ki22:10.t4	word	the	H5608	2Ki22:10.4		
 2Ki22:10	2Ki22:10.t5	word	scribe	H5608	2Ki22:10.5		

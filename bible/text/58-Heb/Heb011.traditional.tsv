@@ -108,7 +108,7 @@ Heb11:5	Heb11:5.t12	word	did	G3708	Heb11:5.06
 Heb11:5	Heb11:5.t13	word	not	G3708	Heb11:5.05		
 Heb11:5	Heb11:5.t14	word	see	G3708	Heb11:5.06		
 Heb11:5	Heb11:5.t15	word	death:	G2288	Heb11:5.07		
-Heb11:5	Heb11:5.t16	word	He	G2147	Heb11:5.10		
+Heb11:5	Heb11:5.t16	word	“He	G2147	Heb11:5.10		
 Heb11:5	Heb11:5.t17	word	could	G2147	Heb11:5.10		
 Heb11:5	Heb11:5.t18	word	not	G2147	Heb11:5.10		
 Heb11:5	Heb11:5.t19	word	be	G2147	Heb11:5.10		
@@ -118,7 +118,7 @@ Heb11:5	Heb11:5.t22	word	God	G2316	Heb11:5.15
 Heb11:5	Heb11:5.t23	word	had	G3346	Heb11:5.12		
 Heb11:5	Heb11:5.t24	word	taken	G3346	Heb11:5.12		
 Heb11:5	Heb11:5.t25	word	him	G3346	Heb11:5.12		
-Heb11:5	Heb11:5.t26	word	away	G3346	Heb11:5.12		
+Heb11:5	Heb11:5.t26	word	away.”	G3346	Heb11:5.12		
 Heb11:5	Heb11:5.t27	Footnotes	Genesis 5:24 (see also LXX)				
 Heb11:5	Heb11:5.t28	word	For	G1063	Heb11:5.17		
 Heb11:5	Heb11:5.t29	word	before	G4253	Heb11:5.16		
@@ -446,9 +446,9 @@ Heb11:17	Heb11:17.t8	word	tested,	G3985	Heb11:17.06
 Heb11:17	Heb11:17.t9	word	offered	G4374	Heb11:17.02		
 Heb11:17	Heb11:17.t10	word	up	G4374	Heb11:17.02		
 Heb11:17	Heb11:17.t11	word	Isaac	G2464	Heb11:17.05		
-Heb11:17	Heb11:17.t12	word	on	G2464	Heb11:17.05		
+Heb11:17	Heb11:17.t12	word	[on	G2464	Heb11:17.05		
 Heb11:17	Heb11:17.t13	word	the	G2464			Heb11:17.04+Heb11:17.08+Heb11:17.11+Heb11:17.12
-Heb11:17	Heb11:17.t14	word	altar	G2464	Heb11:17.05		
+Heb11:17	Heb11:17.t14	word	altar].	G2464	Heb11:17.05		
 Heb11:17	Heb11:17.t15	word	He	G3588	Heb11:17.11		
 Heb11:17	Heb11:17.t16	word	who	G3588	Heb11:17.11		
 Heb11:17	Heb11:17.t17	word	had	G324	Heb11:17.14		
@@ -471,7 +471,7 @@ Heb11:18	Heb11:18.t3	word	[God]	G2980	None
 Heb11:18	Heb11:18.t4	word	had	G2980	Heb11:18.03		
 Heb11:18	Heb11:18.t5	word	said	G2980	Heb11:18.03		
 Heb11:18	Heb11:18.t6	word	to	G3739	Heb11:18.02		
-Heb11:18	Heb11:18.t7	word	him	G3739	Heb11:18.02		
+Heb11:18	Heb11:18.t7	word	him,	G3739	Heb11:18.02		
 Heb11:18	Heb11:18.t8	word	“Through	G1722	Heb11:18.05		
 Heb11:18	Heb11:18.t9	word	Isaac	G2464	Heb11:18.06		
 Heb11:18	Heb11:18.t10	word	your	G4771	Heb11:18.08		
@@ -685,7 +685,7 @@ Heb11:28	Heb11:28.t20	word	not	G2345	Heb11:28.16
 Heb11:28	Heb11:28.t21	word	touch	G2345	Heb11:28.16		
 Heb11:28	Heb11:28.t22	word	[Israel’s	G846	None		
 Heb11:28	Heb11:28.t23	word	own]	G846	None		
-Heb11:28	Heb11:28.t24	word	firstborn.	G846	Heb11:28.17		
+Heb11:28	Heb11:28.t24	word	[firstborn].	G846	Heb11:28.17		
 Heb11:29	Heb11:29.t1	Paragraph Start					
 Heb11:29	Heb11:29.t2	word	By	G4102	Heb11:29.01		
 Heb11:29	Heb11:29.t3	word	faith	G4102	Heb11:29.01		
@@ -899,8 +899,8 @@ Heb11:38	Heb11:38.t11	word	deserts	G2047	Heb11:38.08
 Heb11:38	Heb11:38.t12	word	and	G2532	Heb11:38.10		
 Heb11:38	Heb11:38.t13	word	mountains,	G3735	Heb11:38.11		
 Heb11:38	Heb11:38.t14	word	and	G2532	Heb11:38.12		
-Heb11:38	Heb11:38.t15	word	hid	G2532	Heb11:38.12		
-Heb11:38	Heb11:38.t16	word	in	G2532	Heb11:38.12		
+Heb11:38	Heb11:38.t15	word	[hid	G2532	Heb11:38.12		
+Heb11:38	Heb11:38.t16	word	in]	G2532	Heb11:38.12		
 Heb11:38	Heb11:38.t17	word	caves	G4693	Heb11:38.13		
 Heb11:38	Heb11:38.t18	word	and	G2532	Heb11:38.10		
 Heb11:38	Heb11:38.t19	word	holes	G3692	Heb11:38.16		

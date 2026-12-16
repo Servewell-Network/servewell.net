@@ -170,7 +170,7 @@ Num6:7	Num6:7.t14	word	is	H3808	Num6:7.15
 Num6:7	Num6:7.t15	word	not	H3808	Num6:7.15		
 Num6:7	Num6:7.t16	word	to	H2930	Num6:7.17		
 Num6:7	Num6:7.t17	word	defile	H2930	Num6:7.17		
-Num6:7	Num6:7.t18	word	himself	H2930	Num6:7.17		
+Num6:7	Num6:7.t18	word	himself,	H2930	Num6:7.17		
 Num6:7	Num6:7.t19	word	because	H3588	Num6:7.23		
 Num6:7	Num6:7.t20	word	the	H5145	None		
 Num6:7	Num6:7.t21	word	symbol	H5145	Num6:7.24		
@@ -489,10 +489,10 @@ Num6:18	Num6:18.t14	word	to	H1548	Num6:18.2
 Num6:18	Num6:18.t15	word	shave	H1548	Num6:18.2		
 Num6:18	Num6:18.t16	word	his	H5145	Num6:18.12		
 Num6:18	Num6:18.t17	word	consecrated	H5145	Num6:18.11		
-Num6:18	Num6:18.t18	word	head	H7218	Num6:18.18		
+Num6:18	Num6:18.t18	word	head,	H7218	Num6:18.18		
 Num6:18	Num6:18.t19	word	take	H3947	Num6:18.14		
 Num6:18	Num6:18.t20	word	the	H8181			Num6:18.3+Num6:18.25+Num6:18.31
-Num6:18	Num6:18.t21	word	hair	H8181	Num6:18.17		
+Num6:18	Num6:18.t21	word	hair,	H8181	Num6:18.17		
 Num6:18	Num6:18.t22	word	and	H5414	Num6:18.21		
 Num6:18	Num6:18.t23	word	put	H5414	Num6:18.22		
 Num6:18	Num6:18.t24	word	it	H5921	Num6:18.22		
@@ -611,7 +611,7 @@ Num6:21	Num6:21.t22	word	whatever	H834	Num6:21.18
 Num6:21	Num6:21.t23	word	else	H834	Num6:21.18		
 Num6:21	Num6:21.t24	word	he	H5381	Num6:21.20		
 Num6:21	Num6:21.t25	word	can	H5381	Num6:21.20		
-Num6:21	Num6:21.t26	word	afford	H5381	Num6:21.20		
+Num6:21	Num6:21.t26	word	afford;	H5381	Num6:21.20		
 Num6:21	Num6:21.t27	word	he	H6213	Num6:21.30		
 Num6:21	Num6:21.t28	word	must	H6213	Num6:21.30		
 Num6:21	Num6:21.t29	word	fulfill	H6213	Num6:21.30		

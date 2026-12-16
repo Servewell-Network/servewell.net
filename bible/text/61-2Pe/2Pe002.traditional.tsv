@@ -205,13 +205,13 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Pe2:8	2Pe2:8.t22	word	saw	G990	2Pe2:8.01		
 2Pe2:8	2Pe2:8.t23	word	and	G2532	2Pe2:8.03		
 2Pe2:8	2Pe2:8.t24	word	heard)—	G189	2Pe2:8.04		
-2Pe2:9	2Pe2:9.t1	word	if	G2962	2Pe2:9.02		
+2Pe2:9	2Pe2:9.t1	word	[if	G2962	2Pe2:9.02		
 2Pe2:9	2Pe2:9.t2	word	all	G2962	2Pe2:9.02		
 2Pe2:9	2Pe2:9.t3	word	this	G2962	2Pe2:9.02		
 2Pe2:9	2Pe2:9.t4	word	is	G2962	2Pe2:9.02		
 2Pe2:9	2Pe2:9.t5	word	so,	G2962	2Pe2:9.02		
 2Pe2:9	2Pe2:9.t6	word	then	G2962	2Pe2:9.01		
-2Pe2:9	2Pe2:9.t7	word	the	G2962	None		
+2Pe2:9	2Pe2:9.t7	word	the]	G2962	None		
 2Pe2:9	2Pe2:9.t8	word	Lord	G2962	2Pe2:9.02		
 2Pe2:9	2Pe2:9.t9	word	knows	G1492	2Pe2:9.01		
 2Pe2:9	2Pe2:9.t10	word	how	G1492			
@@ -234,9 +234,9 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Pe2:9	2Pe2:9.t27	word	of	G2920	2Pe2:9.11		
 2Pe2:9	2Pe2:9.t28	word	judgment.	G2920	2Pe2:9.11		
 2Pe2:10	2Pe2:10.t1	Paragraph Start					
-2Pe2:10	2Pe2:10.t2	word	Such	G1161	2Pe2:10.02		
+2Pe2:10	2Pe2:10.t2	word	[Such	G1161	2Pe2:10.02		
 2Pe2:10	2Pe2:10.t3	word	punishment	G1161	2Pe2:10.02		
-2Pe2:10	2Pe2:10.t4	word	is	G1161	2Pe2:10.02		
+2Pe2:10	2Pe2:10.t4	word	is]	G1161	2Pe2:10.02		
 2Pe2:10	2Pe2:10.t5	word	specially	G3122	2Pe2:10.01		
 2Pe2:10	2Pe2:10.t6	word	[reserved]	G3122	None		
 2Pe2:10	2Pe2:10.t7	word	for	G3588	2Pe2:10.03		
@@ -311,7 +311,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Pe2:12	2Pe2:12.t25	word	[and	G1722	None		
 2Pe2:12	2Pe2:12.t26	word	like	G1722	2Pe2:12.03		
 2Pe2:12	2Pe2:12.t27	word	such	G1722	2Pe2:12.12		
-2Pe2:12	2Pe2:12.t28	word	creatures]	G1722	None		
+2Pe2:12	2Pe2:12.t28	word	creatures],	G1722	None		
 2Pe2:12	2Pe2:12.t29	word	they	G5351	2Pe2:12.14		
 2Pe2:12	2Pe2:12.t30	word	too	G5351	2Pe2:12.21		
 2Pe2:12	2Pe2:12.t31	word	will	G5351	2Pe2:12.21		
@@ -415,7 +415,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Pe2:16	2Pe2:16.t8	word	by	G5268	2Pe2:16.06		
 2Pe2:16	2Pe2:16.t9	word	a	G5268			2Pe2:16.13+2Pe2:16.14
 2Pe2:16	2Pe2:16.t10	word	donkey,	G5268	2Pe2:16.06		
-2Pe2:16	2Pe2:16.t11	word	otherwise	G880	2Pe2:16.07		
+2Pe2:16	2Pe2:16.t11	word	[otherwise]	G880	2Pe2:16.07		
 2Pe2:16	2Pe2:16.t12	word	without	G880	2Pe2:16.07		
 2Pe2:16	2Pe2:16.t13	word	speech,	G880	2Pe2:16.07		
 2Pe2:16	2Pe2:16.t14	word	that	G5350	2Pe2:16.11		

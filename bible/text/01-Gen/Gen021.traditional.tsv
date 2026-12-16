@@ -273,7 +273,7 @@ Gen21:14	Gen21:14.t11	word	and	H2573	Gen21:14.7
 Gen21:14	Gen21:14.t12	word	a	H2573			Gen21:14.27
 Gen21:14	Gen21:14.t13	word	skin	H2573	Gen21:14.12		
 Gen21:14	Gen21:14.t14	word	of	H2573	Gen21:14.12		
-Gen21:14	Gen21:14.t15	word	water	H2573	Gen21:14.12		
+Gen21:14	Gen21:14.t15	word	water,	H2573	Gen21:14.12		
 Gen21:14	Gen21:14.t16	word	put	H7760	Gen21:14.19		
 Gen21:14	Gen21:14.t17	word	them	H7760	Gen21:14.19		
 Gen21:14	Gen21:14.t18	word	on	H5921	Gen21:14.20		
@@ -366,10 +366,10 @@ Gen21:17	Gen21:17.t15	word	called	H7121	Gen21:17.10
 Gen21:17	Gen21:17.t16	word	to	H413	Gen21:17.14		
 Gen21:17	Gen21:17.t17	word	Hagar	H1904	Gen21:17.16		
 Gen21:17	Gen21:17.t18	word	from	H4480	Gen21:17.17		
-Gen21:17	Gen21:17.t19	word	heaven	H8064	Gen21:17.20		
+Gen21:17	Gen21:17.t19	word	heaven,	H8064	Gen21:17.20		
 Gen21:17	Gen21:17.t20	word	“What	H4100	Gen21:17.25		
 Gen21:17	Gen21:17.t21	word	is	H4100	Gen21:17.25		
-Gen21:17	Gen21:17.t22	word	wrong	H4100	Gen21:17.25		
+Gen21:17	Gen21:17.t22	word	wrong,	H4100	Gen21:17.25		
 Gen21:17	Gen21:17.t23	word	Hagar?	H1904	Gen21:17.16		
 Gen21:17	Gen21:17.t24	word	Do	H408	Gen21:17.30		
 Gen21:17	Gen21:17.t25	word	not	H408	Gen21:17.30		
@@ -392,7 +392,7 @@ Gen21:18	Gen21:18.t2	word	up,	H6965	Gen21:18.1
 Gen21:18	Gen21:18.t3	word	lift	H5375	Gen21:18.2		
 Gen21:18	Gen21:18.t4	word	up	H5375	Gen21:18.2		
 Gen21:18	Gen21:18.t5	word	the	H5288	Gen21:18.5		
-Gen21:18	Gen21:18.t6	word	boy	H5288	Gen21:18.6		
+Gen21:18	Gen21:18.t6	word	boy,	H5288	Gen21:18.6		
 Gen21:18	Gen21:18.t7	word	and	H2388	Gen21:18.7		
 Gen21:18	Gen21:18.t8	word	take	H2388	Gen21:18.8		
 Gen21:18	Gen21:18.t9	word	him		Gen21:18.14		
@@ -589,7 +589,7 @@ Gen21:26	Gen21:26.t20	word	heard	H8085	Gen21:26.27
 Gen21:26	Gen21:26.t21	word	about	H1115	Gen21:26.28		
 Gen21:26	Gen21:26.t22	word	it	H1115	Gen21:26.28		
 Gen21:26	Gen21:26.t23	word	until	H1115	Gen21:26.28		
-Gen21:26	Gen21:26.t24	word	today	H1115	Gen21:26.28		
+Gen21:26	Gen21:26.t24	word	today.”	H1115	Gen21:26.28		
 Gen21:27	Gen21:27.t1	Paragraph Start					
 Gen21:27	Gen21:27.t2	word	So	H85	Gen21:27.1		
 Gen21:27	Gen21:27.t3	word	Abraham	H85	Gen21:27.3		
@@ -632,7 +632,7 @@ Gen21:29	Gen21:29.t12	word	ewe	H3535	Gen21:29.10
 Gen21:29	Gen21:29.t13	word	lambs?”	H3535	Gen21:29.10		
 Gen21:30	Gen21:30.t1	Paragraph Start					
 Gen21:30	Gen21:30.t2	word	He	H559	Gen21:30.2		
-Gen21:30	Gen21:30.t3	word	replied	H559	Gen21:30.2		
+Gen21:30	Gen21:30.t3	word	replied,	H559	Gen21:30.2		
 Gen21:30	Gen21:30.t4	word	“You	H3947	Gen21:30.8		
 Gen21:30	Gen21:30.t5	word	are	H3947	Gen21:30.8		
 Gen21:30	Gen21:30.t6	word	to	H3947	Gen21:30.8		

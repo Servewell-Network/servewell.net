@@ -58,7 +58,7 @@ Jer5:2	Jer5:2.t11	Paragraph Start
 Jer5:2	Jer5:2.t12	word	they	H7650	Jer5:2.11		
 Jer5:2	Jer5:2.t13	word	are	H7650	Jer5:2.11		
 Jer5:2	Jer5:2.t14	word	swearing	H7650	Jer5:2.11		
-Jer5:2	Jer5:2.t15	word	falsely	H7650	Jer5:2.11		
+Jer5:2	Jer5:2.t15	word	falsely.”	H7650	Jer5:2.11		
 Jer5:3	Jer5:3.t1	Paragraph Start					
 Jer5:3	Jer5:3.t2	word	O	H3068	Jer5:3.1		
 Jer5:3	Jer5:3.t3	word	LORD,	H3068	Jer5:3.1		
@@ -299,7 +299,8 @@ Jer5:9	Jer5:9.t10	Paragraph Start
 Jer5:9	Jer5:9.t11	word	declares	H5002	Jer5:9.8		
 Jer5:9	Jer5:9.t12	word	the	H3068	None		
 Jer5:9	Jer5:9.t13	word	LORD.	H3068	Jer5:9.10		
-Jer5:9	Jer5:9.t14	word	Should	H3808	Jer5:9.19		
+Jer5:9	Jer5:9.t26	Paragraph Start					
+Jer5:9	Jer5:9.t14	word	“Should	H3808	Jer5:9.19		
 Jer5:9	Jer5:9.t15	word	I	H3808	Jer5:9.19		
 Jer5:9	Jer5:9.t16	word	not	H3808	Jer5:9.19		
 Jer5:9	Jer5:9.t17	word	avenge	H5358	Jer5:9.20		
@@ -560,7 +561,7 @@ Jer5:17	Jer5:17.t46	word	cities	H5892	Jer5:17.27
 Jer5:17	Jer5:17.t47	word	in	H834	Jer5:17.30		
 Jer5:17	Jer5:17.t48	word	which	H834	Jer5:17.30		
 Jer5:17	Jer5:17.t49	word	you	H859	Jer5:17.31		
-Jer5:17	Jer5:17.t50	word	trust	H982	Jer5:17.32		
+Jer5:17	Jer5:17.t50	word	trust.”	H982	Jer5:17.32		
 Jer5:18	Jer5:18.t1	Paragraph Start					
 Jer5:18	Jer5:18.t2	word	“Yet	H1571	Jer5:18.1		
 Jer5:18	Jer5:18.t3	word	even	H1571	Jer5:18.2		
@@ -677,7 +678,8 @@ Jer5:22	Jer5:22.t7	Paragraph Start
 Jer5:22	Jer5:22.t8	word	declares	H5002	Jer5:22.7		
 Jer5:22	Jer5:22.t9	word	the	H3068	None		
 Jer5:22	Jer5:22.t10	word	LORD.	H3068	Jer5:22.9		
-Jer5:22	Jer5:22.t11	word	Do	H3808	Jer5:22.14		
+Jer5:22	Jer5:22.t52	Paragraph Start					
+Jer5:22	Jer5:22.t11	word	“Do	H3808	Jer5:22.14		
 Jer5:22	Jer5:22.t12	word	you	H3808	Jer5:22.14		
 Jer5:22	Jer5:22.t13	word	not	H3808	Jer5:22.14		
 Jer5:22	Jer5:22.t14	word	tremble	H2342	Jer5:22.15		
@@ -892,7 +894,8 @@ Jer5:29	Jer5:29.t10	Paragraph Start
 Jer5:29	Jer5:29.t11	word	declares	H5002	Jer5:29.8		
 Jer5:29	Jer5:29.t12	word	the	H3068	None		
 Jer5:29	Jer5:29.t13	word	LORD.	H3068	Jer5:29.10		
-Jer5:29	Jer5:29.t14	word	Should	H3808	Jer5:29.18		
+Jer5:29	Jer5:29.t26	Paragraph Start					
+Jer5:29	Jer5:29.t14	word	“Should	H3808	Jer5:29.18		
 Jer5:29	Jer5:29.t15	word	I	H3808	Jer5:29.18		
 Jer5:29	Jer5:29.t16	word	not	H3808	Jer5:29.18		
 Jer5:29	Jer5:29.t17	word	avenge	H5358	Jer5:29.19		

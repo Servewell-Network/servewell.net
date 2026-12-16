@@ -226,7 +226,7 @@ Job8:15	Job8:15.t10	word	way;	H5975	Job8:15.8
 Job8:15	Job8:15.t11	Paragraph Start					
 Job8:15	Job8:15.t12	word	he	H2388	Job8:15.9		
 Job8:15	Job8:15.t13	word	holds	H2388	Job8:15.9		
-Job8:15	Job8:15.t14	word	fast	H2388	Job8:15.9		
+Job8:15	Job8:15.t14	word	fast,	H2388	Job8:15.9		
 Job8:15	Job8:15.t15	word	but	H3808	Job8:15.12		
 Job8:15	Job8:15.t16	word	it	H3808	Job8:15.13		
 Job8:15	Job8:15.t17	word	does	H3808	Job8:15.13		
@@ -279,7 +279,7 @@ Job8:18	Job8:18.t11	word	will	H3584	Job8:18.9
 Job8:18	Job8:18.t12	word	disown	H3584	Job8:18.9		
 Job8:18	Job8:18.t13	word	him,		Job8:18.11		
 Job8:18	Job8:18.t14	word	saying,	H3808	Job8:18.12		
-Job8:18	Job8:18.t15	word	I	H3808	Job8:18.12		
+Job8:18	Job8:18.t15	word	‘I	H3808	Job8:18.12		
 Job8:18	Job8:18.t16	word	never	H3808	Job8:18.12		
 Job8:18	Job8:18.t17	word	saw	H7200	Job8:18.13		
 Job8:18	Job8:18.t18	word	you.’	H7200	Job8:18.14		

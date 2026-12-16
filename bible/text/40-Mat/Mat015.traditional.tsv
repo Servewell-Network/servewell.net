@@ -32,7 +32,7 @@ Mat15:2	Mat15:2.t15	word	their	G846	Mat15:2.16
 Mat15:2	Mat15:2.t16	word	hands	G5495	Mat15:2.15		
 Mat15:2	Mat15:2.t17	word	before	G3752	Mat15:2.17		
 Mat15:2	Mat15:2.t18	word	they	G2068	Mat15:2.19		
-Mat15:2	Mat15:2.t19	word	eat	G2068	Mat15:2.19		
+Mat15:2	Mat15:2.t19	word	eat.”	G2068	Mat15:2.19		
 Mat15:3	Mat15:3.t1	Paragraph Start					
 Mat15:3	Mat15:3.t2	word	[Jesus]	G611	None		
 Mat15:3	Mat15:3.t3	word	replied,	G611	Mat15:3.03		
@@ -174,7 +174,7 @@ Mat15:10	Mat15:10.t7	word	crowd	G3793	Mat15:10.04
 Mat15:10	Mat15:10.t8	word	[to	G3793	None		
 Mat15:10	Mat15:10.t9	word	Him]	G3793	None		
 Mat15:10	Mat15:10.t10	word	[and]	G2036	None		
-Mat15:10	Mat15:10.t11	word	said	G2036	Mat15:10.05		
+Mat15:10	Mat15:10.t11	word	said,	G2036	Mat15:10.05		
 Mat15:10	Mat15:10.t12	Paragraph Start					
 Mat15:10	Mat15:10.t13	word	“Listen	G191	Mat15:10.07		
 Mat15:10	Mat15:10.t14	word	and	G2532	Mat15:10.08		
@@ -217,11 +217,11 @@ Mat15:12	Mat15:12.t17	word	offended	G4624	Mat15:12.15
 Mat15:12	Mat15:12.t18	word	when	G191	Mat15:12.12		
 Mat15:12	Mat15:12.t19	word	they	G191	Mat15:12.12		
 Mat15:12	Mat15:12.t20	word	heard	G191	Mat15:12.12		
-Mat15:12	Mat15:12.t21	word	this	G3588	Mat15:12.03		
+Mat15:12	Mat15:12.t21	word	this?”	G3588	Mat15:12.03		
 Mat15:13	Mat15:13.t1	Paragraph Start					
 Mat15:13	Mat15:13.t2	word	But	G1161	Mat15:13.02		
 Mat15:13	Mat15:13.t3	word	[Jesus]	G611	None		
-Mat15:13	Mat15:13.t4	word	replied	G611	Mat15:13.03		
+Mat15:13	Mat15:13.t4	word	replied,	G611	Mat15:13.03		
 Mat15:13	Mat15:13.t5	Paragraph Start					
 Mat15:13	Mat15:13.t6	word	“Every	G3956	Mat15:13.05		
 Mat15:13	Mat15:13.t7	word	plant	G5451	Mat15:13.06		
@@ -281,7 +281,7 @@ Mat15:16	Mat15:16.t7	End Text	</span>
 Mat15:16	Mat15:16.t8	word	[Jesus]	G2036	None		
 Mat15:16	Mat15:16.t9	word	asked.	G2036	Mat15:16.04		
 Mat15:17	Mat15:17.t1	Paragraph Start					
-Mat15:17	Mat15:17.t2	word	Do	G3539	Mat15:17.02		
+Mat15:17	Mat15:17.t2	word	“Do	G3539	Mat15:17.02		
 Mat15:17	Mat15:17.t3	word	you	G3539	Mat15:17.02		
 Mat15:17	Mat15:17.t4	word	not	G3539	Mat15:17.02		
 Mat15:17	Mat15:17.t5	word	yet	G3539	Mat15:17.02		
@@ -377,7 +377,7 @@ Mat15:22	Mat15:22.t8	word	came	G1831	Mat15:22.09
 Mat15:22	Mat15:22.t9	word	[to	G1831	None		
 Mat15:22	Mat15:22.t10	word	Him],	G1831	None		
 Mat15:22	Mat15:22.t11	word	crying	G2896	Mat15:22.10		
-Mat15:22	Mat15:22.t12	word	out	G2896	Mat15:22.10		
+Mat15:22	Mat15:22.t12	word	out,	G2896	Mat15:22.10		
 Mat15:22	Mat15:22.t13	word	“Lord,	G2962	Mat15:22.15		
 Mat15:22	Mat15:22.t14	word	Son	G5207	Mat15:22.16		
 Mat15:22	Mat15:22.t15	word	of	G1138	Mat15:22.17		
@@ -408,7 +408,7 @@ Mat15:23	Mat15:23.t11	word	disciples	G3101	Mat15:23.10
 Mat15:23	Mat15:23.t12	word	came	G4334	Mat15:23.08		
 Mat15:23	Mat15:23.t13	word	[and]	G2065	None		
 Mat15:23	Mat15:23.t14	word	urged	G2065	Mat15:23.12		
-Mat15:23	Mat15:23.t15	word	Him	G846	Mat15:23.13		
+Mat15:23	Mat15:23.t15	word	Him,	G846	Mat15:23.13		
 Mat15:23	Mat15:23.t16	word	“Send	G630	Mat15:23.15		
 Mat15:23	Mat15:23.t17	word	her	G630	Mat15:23.15		
 Mat15:23	Mat15:23.t18	word	away,	G630	Mat15:23.15		
@@ -423,7 +423,7 @@ Mat15:24	Mat15:24.t1	Paragraph Start
 Mat15:24	Mat15:24.t2	word	He	G611	Mat15:24.04		
 Mat15:24	Mat15:24.t3	word	answered,	G611	Mat15:24.03		
 Mat15:24	Mat15:24.t4	Paragraph Start					
-Mat15:24	Mat15:24.t5	word	I	G649	Mat15:24.06		
+Mat15:24	Mat15:24.t5	word	“I	G649	Mat15:24.06		
 Mat15:24	Mat15:24.t6	word	was	G649	Mat15:24.06		
 Mat15:24	Mat15:24.t7	word	sent	G649	Mat15:24.06		
 Mat15:24	Mat15:24.t8	word	only	G1487	Mat15:24.07		
@@ -453,7 +453,7 @@ Mat15:25	Mat15:25.t13	word	said.	G3004	Mat15:25.06
 Mat15:26	Mat15:26.t1	Paragraph Start					
 Mat15:26	Mat15:26.t2	word	But	G1161	Mat15:26.02		
 Mat15:26	Mat15:26.t3	word	[Jesus]	G611	None		
-Mat15:26	Mat15:26.t4	word	replied	G611	Mat15:26.03		
+Mat15:26	Mat15:26.t4	word	replied,	G611	Mat15:26.03		
 Mat15:26	Mat15:26.t5	Paragraph Start					
 Mat15:26	Mat15:26.t6	word	“It	G1510	Mat15:26.06		
 Mat15:26	Mat15:26.t7	word	is	G1510	Mat15:26.06		
@@ -476,7 +476,7 @@ Mat15:27	Mat15:27.t2	word	“Yes,	G3483	Mat15:27.04
 Mat15:27	Mat15:27.t3	word	Lord,”	G2962	Mat15:27.05		
 Mat15:27	Mat15:27.t4	word	she	G2036	Mat15:27.03		
 Mat15:27	Mat15:27.t5	word	said,	G2036	Mat15:27.03		
-Mat15:27	Mat15:27.t6	word	even	G2532	Mat15:27.06		
+Mat15:27	Mat15:27.t6	word	“even	G2532	Mat15:27.06		
 Mat15:27	Mat15:27.t7	word	the	G3588			Mat15:27.01+Mat15:27.08+Mat15:27.12+Mat15:27.14+Mat15:27.17+Mat15:27.19
 Mat15:27	Mat15:27.t8	word	dogs	G2952	Mat15:27.09		
 Mat15:27	Mat15:27.t9	Footnotes	Or <i>puppies</i>				
@@ -648,7 +648,7 @@ Mat15:32	Mat15:32.t48	End Text	</span>
 Mat15:33	Mat15:33.t1	Paragraph Start					
 Mat15:33	Mat15:33.t2	word	The	G3588			Mat15:33.04
 Mat15:33	Mat15:33.t3	word	disciples	G3101	Mat15:33.05		
-Mat15:33	Mat15:33.t4	word	replied	G3004	Mat15:33.02		
+Mat15:33	Mat15:33.t4	word	replied,	G3004	Mat15:33.02		
 Mat15:33	Mat15:33.t5	word	“Where	G4159	Mat15:33.07		
 Mat15:33	Mat15:33.t6	word	in	G1722	Mat15:33.09		
 Mat15:33	Mat15:33.t7	word	this	G2047	Mat15:33.10		

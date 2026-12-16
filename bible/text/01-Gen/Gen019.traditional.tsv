@@ -35,8 +35,8 @@ Gen19:1	Gen19:1.t33	word	them,	H7122	Gen19:1.24
 Gen19:1	Gen19:1.t34	word	bowed	H7812	Gen19:1.27		
 Gen19:1	Gen19:1.t35	word	facedown,	H639	Gen19:1.28		
 Gen19:2	Gen19:2.t1	word	and	H559	Gen19:2.1		
-Gen19:2	Gen19:2.t2	word	said,.	H559	Gen19:2.2		
-Gen19:2	Gen19:2.t3	word	My	H113	Gen19:2.7		
+Gen19:2	Gen19:2.t2	word	said,	H559	Gen19:2.2		
+Gen19:2	Gen19:2.t3	word	“My	H113	Gen19:2.7		
 Gen19:2	Gen19:2.t4	word	lords,	H113	Gen19:2.6		
 Gen19:2	Gen19:2.t5	word	please	H4994	Gen19:2.9		
 Gen19:2	Gen19:2.t6	word	turn	H5493	Gen19:2.8		
@@ -129,7 +129,7 @@ Gen19:5	Gen19:5.t2	word	called	H7121	Gen19:5.2
 Gen19:5	Gen19:5.t3	word	out	H7121	Gen19:5.2		
 Gen19:5	Gen19:5.t4	word	to	H413	Gen19:5.3		
 Gen19:5	Gen19:5.t5	word	Lot,	H3876	Gen19:5.5		
-Gen19:5	Gen19:5.t6	word	saying	H559	Gen19:5.7		
+Gen19:5	Gen19:5.t6	word	saying,	H559	Gen19:5.7		
 Gen19:5	Gen19:5.t7	word	“Where	H346	Gen19:5.10		
 Gen19:5	Gen19:5.t8	word	are	H582	Gen19:5.12		
 Gen19:5	Gen19:5.t9	word	the	H582	Gen19:5.11		
@@ -224,7 +224,7 @@ Gen19:9	Gen19:9.t2	word	“Get	H5066	Gen19:9.4
 Gen19:9	Gen19:9.t3	word	out	H5066	Gen19:9.4		
 Gen19:9	Gen19:9.t4	word	of	H5066	Gen19:9.4		
 Gen19:9	Gen19:9.t5	word	the	H5066			Gen19:9.9+Gen19:9.35
-Gen19:9	Gen19:9.t6	word	way	H5066	Gen19:9.4		
+Gen19:9	Gen19:9.t6	word	way!”	H5066	Gen19:9.4		
 Gen19:9	Gen19:9.t7	word	they	H559	Gen19:9.2		
 Gen19:9	Gen19:9.t8	word	replied.	H559	Gen19:9.2		
 Gen19:9	Gen19:9.t9	word	And	H559	Gen19:9.2		

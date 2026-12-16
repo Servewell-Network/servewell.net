@@ -33,7 +33,7 @@ Gen24:2	Gen24:2.t10	word	who	H4910	Gen24:2.11
 Gen24:2	Gen24:2.t11	word	managed	H4910	Gen24:2.12		
 Gen24:2	Gen24:2.t12	word	all	H3605	Gen24:2.14		
 Gen24:2	Gen24:2.t13	word	he	H3605	Gen24:2.14		
-Gen24:2	Gen24:2.t14	word	owned	H3605	Gen24:2.14		
+Gen24:2	Gen24:2.t14	word	owned,	H3605	Gen24:2.14		
 Gen24:2	Gen24:2.t15	word	“Place	H7760	Gen24:2.20		
 Gen24:2	Gen24:2.t16	word	your	H3027	Gen24:2.24		
 Gen24:2	Gen24:2.t17	word	hand	H3027	Gen24:2.23		
@@ -756,7 +756,7 @@ Gen24:30	Gen24:30.t12	word	his	H269	Gen24:30.19
 Gen24:30	Gen24:30.t13	word	sister’s	H269	Gen24:30.18		
 Gen24:30	Gen24:30.t14	word	wrists,	H3027	Gen24:30.17		
 Gen24:30	Gen24:30.t15	word	and	H8085	Gen24:30.20		
-Gen24:30	Gen24:30.t16	word	heard.	H8085	Gen24:30.22		
+Gen24:30	Gen24:30.t16	word	heard	H8085	Gen24:30.22		
 Gen24:30	Gen24:30.t17	word	Rebekah’s	H7259	Gen24:30.27		
 Gen24:30	Gen24:30.t18	word	words,	H1697	Gen24:30.26		
 Gen24:30	Gen24:30.t19	word	“The	H376	Gen24:30.37		
@@ -926,7 +926,7 @@ Gen24:36	Gen24:36.t18	word	given	H5414	Gen24:36.15
 Gen24:36	Gen24:36.t19	word	him		Gen24:36.11		
 Gen24:36	Gen24:36.t20	word	everything	H3605	Gen24:36.21		
 Gen24:36	Gen24:36.t21	word	he	H3605	Gen24:36.15		
-Gen24:36	Gen24:36.t22	word	owns	H3605	Gen24:36.21		
+Gen24:36	Gen24:36.t22	word	owns.	H3605	Gen24:36.21		
 Gen24:37	Gen24:37.t1	Paragraph Start					
 Gen24:37	Gen24:37.t2	word	My	H113	Gen24:37.5		
 Gen24:37	Gen24:37.t3	word	master	H113	Gen24:37.4		
@@ -1081,7 +1081,7 @@ Gen24:42	Gen24:42.t21	word	You	H3426	Gen24:42.19
 Gen24:42	Gen24:42.t22	word	would	H3426	Gen24:42.18		
 Gen24:42	Gen24:42.t23	word	make	H1870	Gen24:42.23		
 Gen24:42	Gen24:42.t24	word	my	H1870	Gen24:42.24		
-Gen24:42	Gen24:42.t25	word	journey.	H1870	Gen24:42.23		
+Gen24:42	Gen24:42.t25	word	journey	H1870	Gen24:42.23		
 Gen24:42	Gen24:42.t26	word	a	H6743			Gen24:42.3+Gen24:42.7
 Gen24:42	Gen24:42.t27	word	success!	H6743	Gen24:42.22		
 Gen24:43	Gen24:43.t1	word	Here	H2009	Gen24:43.1		
@@ -1306,13 +1306,13 @@ Gen24:49	Gen24:49.t16	word	if	H518	Gen24:49.19
 Gen24:49	Gen24:49.t17	word	not,	H3808	Gen24:49.21		
 Gen24:49	Gen24:49.t18	word	let	H5046	Gen24:49.22		
 Gen24:49	Gen24:49.t19	word	me	H5046	Gen24:49.22		
-Gen24:49	Gen24:49.t20	word	know	H5046	Gen24:49.22		
+Gen24:49	Gen24:49.t20	word	know,	H5046	Gen24:49.22		
 Gen24:49	Gen24:49.t21	word	so	H6437	Gen24:49.25		
 Gen24:49	Gen24:49.t22	word	that	H6437	Gen24:49.26		
 Gen24:49	Gen24:49.t23	word	I	H6437	Gen24:49.26		
 Gen24:49	Gen24:49.t24	word	may	H6437	Gen24:49.26		
 Gen24:49	Gen24:49.t25	word	go	H6437	Gen24:49.26		
-Gen24:49	Gen24:49.t26	word	elsewhere	H5921	Gen24:49.27		
+Gen24:49	Gen24:49.t26	word	elsewhere.”	H5921	Gen24:49.27		
 Gen24:50	Gen24:50.t1	Paragraph Start					
 Gen24:50	Gen24:50.t2	word	Laban	H3837	Gen24:50.3		
 Gen24:50	Gen24:50.t3	word	and	H1328	Gen24:50.1		

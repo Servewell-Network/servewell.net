@@ -351,9 +351,9 @@ Php1:17	Php1:17.t22	word	chains.	G1199	Php1:17.14
 Php1:18	Php1:18.t1	Paragraph Start					
 Php1:18	Php1:18.t2	word	What	G5101	Php1:18.01		
 Php1:18	Php1:18.t3	word	then	G1063	Php1:18.02		
-Php1:18	Php1:18.t4	word	is	G1063	Php1:18.02		
+Php1:18	Php1:18.t4	word	[is	G1063	Php1:18.02		
 Php1:18	Php1:18.t5	word	the	G1063	None		
-Php1:18	Php1:18.t6	word	issue?	G1063	Php1:18.02		
+Php1:18	Php1:18.t6	word	issue]?	G1063	Php1:18.02		
 Php1:18	Php1:18.t7	Footnotes	Literally <i>What then?</i>				
 Php1:18	Php1:18.t8	word	Just	G4133	Php1:18.03		
 Php1:18	Php1:18.t9	word	this:	G4133	Php1:18.03		
@@ -398,8 +398,8 @@ Php1:19	Php1:19.t13	word	Spirit	G4151	Php1:19.16
 Php1:19	Php1:19.t14	word	of	G2424	Php1:19.17		
 Php1:19	Php1:19.t15	word	Jesus	G2424	Php1:19.17		
 Php1:19	Php1:19.t16	word	Christ,	G5547	Php1:19.18		
-Php1:19	Php1:19.t17	word	my	G3778	Php1:19.04		
-Php1:19	Php1:19.t18	word	distress	G3778	Php1:19.04		
+Php1:19	Php1:19.t17	word	[my	G3778	Php1:19.04		
+Php1:19	Php1:19.t18	word	distress]	G3778	Php1:19.04		
 Php1:19	Php1:19.t19	word	will	G576	Php1:19.06		
 Php1:19	Php1:19.t20	word	turn	G576	Php1:19.06		
 Php1:19	Php1:19.t21	word	out	G576	Php1:19.06		

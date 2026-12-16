@@ -44,7 +44,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa9:2	1Sa9:2.t12	word	equal	H369	1Sa9:2.15		
 1Sa9:2	1Sa9:2.t13	word	among	H4480	1Sa9:2.21		
 1Sa9:2	1Sa9:2.t14	word	the	H1121			1Sa9:2.33
-1Sa9:2	1Sa9:2.t15	word	Israelites	H1121	1Sa9:2.18		
+1Sa9:2	1Sa9:2.t15	word	Israelites—	H1121	1Sa9:2.18		
 1Sa9:2	1Sa9:2.t16	word	a	H7926			1Sa9:2.33
 1Sa9:2	1Sa9:2.t17	word	head	H7926	1Sa9:2.24		
 1Sa9:2	1Sa9:2.t18	word	taller	H1364	1Sa9:2.29		
@@ -148,7 +148,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa9:5	1Sa9:5.t10	word	said	H559	1Sa9:5.8		
 1Sa9:5	1Sa9:5.t11	word	to	H5288	1Sa9:5.9		
 1Sa9:5	1Sa9:5.t12	word	his	H5288	1Sa9:5.11		
-1Sa9:5	1Sa9:5.t13	word	servant	H5288	1Sa9:5.10		
+1Sa9:5	1Sa9:5.t13	word	servant,	H5288	1Sa9:5.10		
 1Sa9:5	1Sa9:5.t14	word	“Come,	H1980	1Sa9:5.16		
 1Sa9:5	1Sa9:5.t15	word	let	H7725	1Sa9:5.19		
 1Sa9:5	1Sa9:5.t16	word	us	H7725	1Sa9:5.19		
@@ -172,7 +172,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa9:6	1Sa9:6.t2	word	“Look,”	H2009	1Sa9:6.5		
 1Sa9:6	1Sa9:6.t3	word	said	H559	1Sa9:6.2		
 1Sa9:6	1Sa9:6.t4	word	the	H559			1Sa9:6.13+1Sa9:6.16
-1Sa9:6	1Sa9:6.t5	word	servant	H559	1Sa9:6.2		
+1Sa9:6	1Sa9:6.t5	word	servant,	H559	1Sa9:6.2		
 1Sa9:6	1Sa9:6.t6	word	“in	H2063	1Sa9:6.11		
 1Sa9:6	1Sa9:6.t7	word	this	H2063	1Sa9:6.14		
 1Sa9:6	1Sa9:6.t8	word	city	H5892	1Sa9:6.12		
@@ -206,14 +206,14 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa9:6	1Sa9:6.t36	word	which	H834	1Sa9:6.36		
 1Sa9:6	1Sa9:6.t37	word	way	H1870	1Sa9:6.34		
 1Sa9:6	1Sa9:6.t38	word	to	H1980	1Sa9:6.30		
-1Sa9:6	1Sa9:6.t39	word	go	H1980	1Sa9:6.26		
+1Sa9:6	1Sa9:6.t39	word	go.”	H1980	1Sa9:6.26		
 1Sa9:7	1Sa9:7.t1	Paragraph Start					
 1Sa9:7	1Sa9:7.t2	word	“If	H2009	1Sa9:7.1		
 1Sa9:7	1Sa9:7.t3	word	we	H1980	1Sa9:7.9		
 1Sa9:7	1Sa9:7.t4	word	do	H1980	1Sa9:7.9		
 1Sa9:7	1Sa9:7.t5	word	go,”	H1980	1Sa9:7.9		
 1Sa9:7	1Sa9:7.t6	word	Saul	H7586	1Sa9:7.3		
-1Sa9:7	1Sa9:7.t7	word	replied	H559	1Sa9:7.2		
+1Sa9:7	1Sa9:7.t7	word	replied,	H559	1Sa9:7.2		
 1Sa9:7	1Sa9:7.t8	word	“what	H4100	1Sa9:7.11		
 1Sa9:7	1Sa9:7.t9	word	can	H935	1Sa9:7.13		
 1Sa9:7	1Sa9:7.t10	word	we	H935	1Sa9:7.13		
@@ -358,11 +358,11 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa9:11	1Sa9:11.t19	word	draw	H7579	1Sa9:11.13		
 1Sa9:11	1Sa9:11.t20	word	water	H4325	1Sa9:11.14		
 1Sa9:11	1Sa9:11.t21	word	and	H559	1Sa9:11.15		
-1Sa9:11	1Sa9:11.t22	word	asked	H559	1Sa9:11.16		
+1Sa9:11	1Sa9:11.t22	word	asked,	H559	1Sa9:11.16		
 1Sa9:11	1Sa9:11.t23	word	“Is	H3426	1Sa9:11.20		
 1Sa9:11	1Sa9:11.t24	word	the	H7203	1Sa9:11.23		
 1Sa9:11	1Sa9:11.t25	word	seer	H7203	1Sa9:11.24		
-1Sa9:11	1Sa9:11.t26	word	here	H7203	1Sa9:11.24		
+1Sa9:11	1Sa9:11.t26	word	here?”	H7203	1Sa9:11.24		
 1Sa9:12	1Sa9:12.t1	Paragraph Start					
 1Sa9:12	1Sa9:12.t2	word	“Yes,	H2009	1Sa9:12.8		
 1Sa9:12	1Sa9:12.t3	word	he	H3426	1Sa9:12.7		
@@ -583,7 +583,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa9:19	1Sa9:19.t3	word	am	H7203	1Sa9:19.10		
 1Sa9:19	1Sa9:19.t4	word	the	H7203			1Sa9:19.10+1Sa9:19.16+1Sa9:19.22
 1Sa9:19	1Sa9:19.t5	word	seer,”	H7203	1Sa9:19.11		
-1Sa9:19	1Sa9:19.t6	word	Samuel.	H8050	1Sa9:19.3		
+1Sa9:19	1Sa9:19.t6	word	Samuel	H8050	1Sa9:19.3		
 1Sa9:19	1Sa9:19.t7	word	replied.	H6030	1Sa9:19.2		
 1Sa9:19	1Sa9:19.t8	word	“Go	H5927	1Sa9:19.12		
 1Sa9:19	1Sa9:19.t9	word	up	H5927	1Sa9:19.12		
@@ -718,7 +718,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa9:22	1Sa9:22.t23	word	those	H7121	1Sa9:22.24		
 1Sa9:22	1Sa9:22.t24	word	who	H7121	1Sa9:22.25		
 1Sa9:22	1Sa9:22.t25	word	were	H7121	1Sa9:22.25		
-1Sa9:22	1Sa9:22.t26	word	invited	H7121	1Sa9:22.25		
+1Sa9:22	1Sa9:22.t26	word	invited—	H7121	1Sa9:22.25		
 1Sa9:22	1Sa9:22.t27	word	about	H7970	1Sa9:22.28		
 1Sa9:22	1Sa9:22.t28	word	thirty	H7970	1Sa9:22.29		
 1Sa9:22	1Sa9:22.t29	word	in	H376	1Sa9:22.28		

@@ -56,7 +56,7 @@ Mrk5:3	Mrk5:3.t10	word	could	G1410	Mrk5:3.13
 Mrk5:3	Mrk5:3.t11	word	no	G3765	Mrk5:3.11		
 Mrk5:3	Mrk5:3.t12	word	longer	G3765	Mrk5:3.11		
 Mrk5:3	Mrk5:3.t13	word	be	G1210	Mrk5:3.15		
-Mrk5:3	Mrk5:3.t14	word	restrained	G1210	Mrk5:3.15		
+Mrk5:3	Mrk5:3.t14	word	restrained,	G1210	Mrk5:3.15		
 Mrk5:3	Mrk5:3.t15	word	[even]	G3761	None		
 Mrk5:3	Mrk5:3.t16	word	with	G254	Mrk5:3.10		
 Mrk5:3	Mrk5:3.t17	word	chains.	G254	Mrk5:3.10		
@@ -132,7 +132,7 @@ Mrk5:7	Mrk5:7.t3	word	shouted	G2896	Mrk5:7.02
 Mrk5:7	Mrk5:7.t4	word	in	G5456	Mrk5:7.03		
 Mrk5:7	Mrk5:7.t5	word	a	G5456			Mrk5:7.12+Mrk5:7.14+Mrk5:7.18
 Mrk5:7	Mrk5:7.t6	word	loud	G5456	Mrk5:7.03		
-Mrk5:7	Mrk5:7.t7	word	voice	G5456	Mrk5:7.03		
+Mrk5:7	Mrk5:7.t7	word	voice,	G5456	Mrk5:7.03		
 Mrk5:7	Mrk5:7.t8	word	“What	G5101	Mrk5:7.06		
 Mrk5:7	Mrk5:7.t9	word	do	G4771	Mrk5:7.09		
 Mrk5:7	Mrk5:7.t10	word	You	G4771	Mrk5:7.09		
@@ -165,7 +165,7 @@ Mrk5:8	Mrk5:8.t7	word	“Come	G1831	Mrk5:8.04
 Mrk5:8	Mrk5:8.t8	word	out	G1537	Mrk5:8.09		
 Mrk5:8	Mrk5:8.t9	word	of	G1537	Mrk5:8.09		
 Mrk5:8	Mrk5:8.t10	word	[this]	G3588	None		
-Mrk5:8	Mrk5:8.t11	word	man	G444	Mrk5:8.11		
+Mrk5:8	Mrk5:8.t11	word	man,	G444	Mrk5:8.11		
 Mrk5:8	Mrk5:8.t12	word	{you}	G169	None		
 Mrk5:8	Mrk5:8.t13	word	unclean	G169	Mrk5:8.08		
 Mrk5:8	Mrk5:8.t14	word	spirit!”	G4151	Mrk5:8.06		
@@ -219,7 +219,7 @@ Mrk5:12	Mrk5:12.t1	word	[So]	G2532	None
 Mrk5:12	Mrk5:12.t2	word	[the	G3870	None		
 Mrk5:12	Mrk5:12.t3	word	demons]	G3870	None		
 Mrk5:12	Mrk5:12.t4	word	begged	G3870	Mrk5:12.02		
-Mrk5:12	Mrk5:12.t5	word	[Jesus]	G846	None		
+Mrk5:12	Mrk5:12.t5	word	[Jesus],	G846	None		
 Mrk5:12	Mrk5:12.t6	word	“Send	G3992	Mrk5:12.08		
 Mrk5:12	Mrk5:12.t7	word	us	G1473	Mrk5:12.09		
 Mrk5:12	Mrk5:12.t8	word	to	G1519	Mrk5:12.10		
@@ -390,7 +390,7 @@ Mrk5:19	Mrk5:19.t12	word	own	G4674	Mrk5:19.18
 Mrk5:19	Mrk5:19.t13	word	[people],”	G4674	None		
 Mrk5:19	Mrk5:19.t14	End Text	</span>				
 Mrk5:19	Mrk5:19.t15	word	He	G3004	Mrk5:19.06		
-Mrk5:19	Mrk5:19.t16	word	said	G3004	Mrk5:19.09		
+Mrk5:19	Mrk5:19.t16	word	said,	G3004	Mrk5:19.09		
 Mrk5:19	Mrk5:19.t17	Paragraph Start					
 Mrk5:19	Mrk5:19.t18	word	“and	G2532	Mrk5:19.01		
 Mrk5:19	Mrk5:19.t19	word	tell	G518	Mrk5:19.20		
@@ -477,7 +477,7 @@ Mrk5:23	Mrk5:23.t1	word	and	G2532	Mrk5:23.01
 Mrk5:23	Mrk5:23.t2	word	pleaded	G3870	Mrk5:23.02		
 Mrk5:23	Mrk5:23.t3	word	with	G3870	Mrk5:23.02		
 Mrk5:23	Mrk5:23.t4	word	Him	G846	Mrk5:23.03		
-Mrk5:23	Mrk5:23.t5	word	urgently	G4183	Mrk5:23.04		
+Mrk5:23	Mrk5:23.t5	word	urgently,	G4183	Mrk5:23.04		
 Mrk5:23	Mrk5:23.t6	word	“My	G1473	Mrk5:23.09		
 Mrk5:23	Mrk5:23.t7	word	little	G2365	Mrk5:23.08		
 Mrk5:23	Mrk5:23.t8	word	daughter	G2365	Mrk5:23.08		
@@ -578,7 +578,7 @@ Mrk5:27	Mrk5:27.t19	word	cloak.	G2440	Mrk5:27.13
 Mrk5:28	Mrk5:28.t1	word	For	G1063	Mrk5:28.02		
 Mrk5:28	Mrk5:28.t2	word	she	G2036	Mrk5:28.01		
 Mrk5:28	Mrk5:28.t3	word	kept	G2036			
-Mrk5:28	Mrk5:28.t4	word	saying	G2036	Mrk5:28.01		
+Mrk5:28	Mrk5:28.t4	word	saying,	G2036	Mrk5:28.01		
 Mrk5:28	Mrk5:28.t5	word	“If	G1437	Mrk5:28.04		
 Mrk5:28	Mrk5:28.t6	word	only	G1437	Mrk5:28.04		
 Mrk5:28	Mrk5:28.t7	word	I	G680	Mrk5:28.05		
@@ -634,7 +634,7 @@ Mrk5:30	Mrk5:30.t25	End Text	</span>
 Mrk5:31	Mrk5:31.t1	Paragraph Start					
 Mrk5:31	Mrk5:31.t2	word	His	G846	Mrk5:31.06		
 Mrk5:31	Mrk5:31.t3	word	disciples	G3101	Mrk5:31.05		
-Mrk5:31	Mrk5:31.t4	word	answered	G2036	Mrk5:31.02		
+Mrk5:31	Mrk5:31.t4	word	answered,	G2036	Mrk5:31.02		
 Mrk5:31	Mrk5:31.t5	word	“You	G991	Mrk5:31.07		
 Mrk5:31	Mrk5:31.t6	word	can	G991	Mrk5:31.07		
 Mrk5:31	Mrk5:31.t7	word	see	G991	Mrk5:31.07		
@@ -694,7 +694,7 @@ Mrk5:34	Mrk5:34.t1	Paragraph Start
 Mrk5:34	Mrk5:34.t2	word	“Daughter,”	G2364	Mrk5:34.05		
 Mrk5:34	Mrk5:34.t3	End Text	</span>				
 Mrk5:34	Mrk5:34.t4	word	said	G2036	Mrk5:34.03		
-Mrk5:34	Mrk5:34.t5	word	[Jesus]	G2036	None		
+Mrk5:34	Mrk5:34.t5	word	[Jesus],	G2036	None		
 Mrk5:34	Mrk5:34.t6	Paragraph Start					
 Mrk5:34	Mrk5:34.t7	word	“your	G4771	Mrk5:34.08		
 Mrk5:34	Mrk5:34.t8	word	faith	G4102	Mrk5:34.07		
@@ -717,7 +717,7 @@ Mrk5:35	Mrk5:35.t3	word	He	G2980	Mrk5:35.03
 Mrk5:35	Mrk5:35.t4	word	was	G2980	Mrk5:35.03		
 Mrk5:35	Mrk5:35.t5	word	still	G2980	Mrk5:35.03		
 Mrk5:35	Mrk5:35.t6	word	speaking,	G2980	Mrk5:35.03		
-Mrk5:35	Mrk5:35.t7	word	messengers	G575	Mrk5:35.05		
+Mrk5:35	Mrk5:35.t7	word	[messengers]	G575	Mrk5:35.05		
 Mrk5:35	Mrk5:35.t8	word	from	G575	Mrk5:35.05		
 Mrk5:35	Mrk5:35.t9	word	[the	G752	None		
 Mrk5:35	Mrk5:35.t10	word	house	G752	Mrk5:35.07		
@@ -798,7 +798,7 @@ Mrk5:39	Mrk5:39.t1	word	He	G1525	Mrk5:39.02
 Mrk5:39	Mrk5:39.t2	word	went	G1525	Mrk5:39.02		
 Mrk5:39	Mrk5:39.t3	word	inside	G1525	Mrk5:39.02		
 Mrk5:39	Mrk5:39.t4	word	[and]	G3004	None		
-Mrk5:39	Mrk5:39.t5	word	asked	G3004	Mrk5:39.03		
+Mrk5:39	Mrk5:39.t5	word	asked,	G3004	Mrk5:39.03		
 Mrk5:39	Mrk5:39.t6	Paragraph Start					
 Mrk5:39	Mrk5:39.t7	word	“Why	G5101	Mrk5:39.05		
 Mrk5:39	Mrk5:39.t8	word	all	G2350	Mrk5:39.06		
@@ -826,7 +826,7 @@ Mrk5:40	Mrk5:40.t9	word	had	G1544	Mrk5:40.06
 Mrk5:40	Mrk5:40.t10	word	put	G1544	Mrk5:40.06		
 Mrk5:40	Mrk5:40.t11	word	them	G1544	Mrk5:40.06		
 Mrk5:40	Mrk5:40.t12	word	all	G1544	Mrk5:40.06		
-Mrk5:40	Mrk5:40.t13	word	outside	G1544	Mrk5:40.06		
+Mrk5:40	Mrk5:40.t13	word	outside,	G1544	Mrk5:40.06		
 Mrk5:40	Mrk5:40.t14	word	He	G3880	Mrk5:40.08		
 Mrk5:40	Mrk5:40.t15	word	took	G3880	Mrk5:40.08		
 Mrk5:40	Mrk5:40.t16	word	the	G3588			Mrk5:40.09+Mrk5:40.11+Mrk5:40.14+Mrk5:40.17+Mrk5:40.24
@@ -851,7 +851,7 @@ Mrk5:41	Mrk5:41.t3	word	by	G3588	Mrk5:41.03
 Mrk5:41	Mrk5:41.t4	word	the	G3588			Mrk5:41.03+Mrk5:41.05+Mrk5:41.14
 Mrk5:41	Mrk5:41.t5	word	hand,	G5495	Mrk5:41.04		
 Mrk5:41	Mrk5:41.t6	word	[Jesus]	G3004	None		
-Mrk5:41	Mrk5:41.t7	word	said	G3004	Mrk5:41.07		
+Mrk5:41	Mrk5:41.t7	word	said,	G3004	Mrk5:41.07		
 Mrk5:41	Mrk5:41.t8	Paragraph Start					
 Mrk5:41	Mrk5:41.t9	word	“Talitha	G5008	Mrk5:41.09		
 Mrk5:41	Mrk5:41.t10	word	koum!”	G2891	Mrk5:41.10		

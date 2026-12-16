@@ -101,7 +101,7 @@ Rev4:4	Rev4:4.t13	word	twenty-four	G1501	Rev4:4.15
 Rev4:4	Rev4:4.t14	word	elders	G4245	Rev4:4.18		
 Rev4:4	Rev4:4.t15	word	dressed	G4016	Rev4:4.20		
 Rev4:4	Rev4:4.t16	word	in	G1722	Rev4:4.21		
-Rev4:4	Rev4:4.t17	word	white	G3022	Rev4:4.23		
+Rev4:4	Rev4:4.t17	word	white,	G3022	Rev4:4.23		
 Rev4:4	Rev4:4.t18	word	[with]	G2532	None		
 Rev4:4	Rev4:4.t19	word	golden	G5552	Rev4:4.31		
 Rev4:4	Rev4:4.t20	word	crowns	G4735	Rev4:4.30		
@@ -155,7 +155,7 @@ Rev4:6	Rev4:6.t14	word	as]	G3664	None
 Rev4:6	Rev4:6.t15	word	crystal.	G2930	Rev4:6.09		
 Rev4:6	Rev4:6.t16	word	In	G1722	Rev4:6.11		
 Rev4:6	Rev4:6.t17	word	[the]	G3319	None		
-Rev4:6	Rev4:6.t18	word	center	G3319	Rev4:6.12		
+Rev4:6	Rev4:6.t18	word	center,	G3319	Rev4:6.12		
 Rev4:6	Rev4:6.t19	word	around	G2945	Rev4:6.16		
 Rev4:6	Rev4:6.t20	word	the	G3588			Rev4:6.03+Rev4:6.13+Rev4:6.17
 Rev4:6	Rev4:6.t21	word	throne,	G2362	Rev4:6.18		

@@ -65,14 +65,14 @@ Mrk11:2	Mrk11:2.t38	word	[it	G5342	None
 Mrk11:2	Mrk11:2.t39	word	here].	G5342	None		
 Mrk11:3	Mrk11:3.t1	word	If	G1437	Mrk11:3.02		
 Mrk11:3	Mrk11:3.t2	word	anyone	G5100	Mrk11:3.03		
-Mrk11:3	Mrk11:3.t3	word	asks	G2036	Mrk11:3.05		
+Mrk11:3	Mrk11:3.t3	word	asks,	G2036	Mrk11:3.05		
 Mrk11:3	Mrk11:3.t4	word	‘Why	G5101	Mrk11:3.06		
 Mrk11:3	Mrk11:3.t5	word	are	G4160	Mrk11:3.07		
 Mrk11:3	Mrk11:3.t6	word	you	G4160	Mrk11:3.07		
 Mrk11:3	Mrk11:3.t7	word	doing	G4160	Mrk11:3.07		
 Mrk11:3	Mrk11:3.t8	word	this?’	G3778	Mrk11:3.08		
 Mrk11:3	Mrk11:3.t9	word	tell	G2036	Mrk11:3.09		
-Mrk11:3	Mrk11:3.t10	word	[him]	G2036	None		
+Mrk11:3	Mrk11:3.t10	word	[him],	G2036	None		
 Mrk11:3	Mrk11:3.t11	word	‘The	G3588			Mrk11:3.11
 Mrk11:3	Mrk11:3.t12	word	Lord	G2962	Mrk11:3.12		
 Mrk11:3	Mrk11:3.t13	word	needs	G5532	Mrk11:3.14		
@@ -150,9 +150,9 @@ Mrk11:7	Mrk11:7.t17	word	on	G1909	Mrk11:7.16
 Mrk11:7	Mrk11:7.t18	word	it.	G846	Mrk11:7.17		
 Mrk11:8	Mrk11:8.t1	Paragraph Start					
 Mrk11:8	Mrk11:8.t2	word	Many	G4183	Mrk11:8.02		
-Mrk11:8	Mrk11:8.t3	word	in	G4183	Mrk11:8.02		
+Mrk11:8	Mrk11:8.t3	word	[in	G4183	Mrk11:8.02		
 Mrk11:8	Mrk11:8.t4	word	the	G4183			Mrk11:8.04+Mrk11:8.09+Mrk11:8.16+Mrk11:8.21
-Mrk11:8	Mrk11:8.t5	word	crowd	G4183	Mrk11:8.02		
+Mrk11:8	Mrk11:8.t5	word	crowd]	G4183	Mrk11:8.02		
 Mrk11:8	Mrk11:8.t6	word	spread	G4766	Mrk11:8.07		
 Mrk11:8	Mrk11:8.t7	word	their	G846	Mrk11:8.06		
 Mrk11:8	Mrk11:8.t8	word	cloaks	G2440	Mrk11:8.05		
@@ -383,7 +383,7 @@ Mrk11:17	Mrk11:17.t7	word	and	G2532	Mrk11:17.03
 Mrk11:17	Mrk11:17.t8	word	He	G2036	Mrk11:17.02		
 Mrk11:17	Mrk11:17.t9	word	declared,	G2036	Mrk11:17.04		
 Mrk11:17	Mrk11:17.t10	Paragraph Start					
-Mrk11:17	Mrk11:17.t11	word	Is	G1125	Mrk11:17.07		
+Mrk11:17	Mrk11:17.t11	word	“Is	G1125	Mrk11:17.07		
 Mrk11:17	Mrk11:17.t12	word	it	G1125	Mrk11:17.07		
 Mrk11:17	Mrk11:17.t13	word	not	G1125	Mrk11:17.07		
 Mrk11:17	Mrk11:17.t14	word	written:	G1125	Mrk11:17.07		
@@ -484,7 +484,7 @@ Mrk11:21	Mrk11:21.t1	word	Peter	G4074	Mrk11:21.04
 Mrk11:21	Mrk11:21.t2	word	remembered	G363	Mrk11:21.02		
 Mrk11:21	Mrk11:21.t3	word	[it]	G363	None		
 Mrk11:21	Mrk11:21.t4	word	[and]	G3004	None		
-Mrk11:21	Mrk11:21.t5	word	said	G3004	Mrk11:21.05		
+Mrk11:21	Mrk11:21.t5	word	said,	G3004	Mrk11:21.05		
 Mrk11:21	Mrk11:21.t6	word	“Look,	G2400	Mrk11:21.08		
 Mrk11:21	Mrk11:21.t7	word	Rabbi!	G4461	Mrk11:21.07		
 Mrk11:21	Mrk11:21.t8	word	The	G3588			Mrk11:21.03+Mrk11:21.09
@@ -707,7 +707,7 @@ Mrk11:32	Mrk11:32.t2	word	if	G2036	Mrk11:32.02
 Mrk11:32	Mrk11:32.t3	word	we	G2036	Mrk11:32.03		
 Mrk11:32	Mrk11:32.t4	word	say,	G2036	Mrk11:32.03		
 Mrk11:32	Mrk11:32.t5	word	‘From	G1537	Mrk11:32.04		
-Mrk11:32	Mrk11:32.t6	word	men’	G444	Mrk11:32.05		
+Mrk11:32	Mrk11:32.t6	word	men’...”	G444	Mrk11:32.05		
 Mrk11:32	Mrk11:32.t7	word	they	G5399	Mrk11:32.06		
 Mrk11:32	Mrk11:32.t8	word	were	G5399	Mrk11:32.06		
 Mrk11:32	Mrk11:32.t9	word	afraid	G5399	Mrk11:32.06		
@@ -726,7 +726,7 @@ Mrk11:32	Mrk11:32.t21	word	a	G4396			Mrk11:32.07+Mrk11:32.12
 Mrk11:32	Mrk11:32.t22	word	prophet.	G4396	Mrk11:32.16		
 Mrk11:33	Mrk11:33.t1	word	So	G2532	Mrk11:33.01		
 Mrk11:33	Mrk11:33.t2	word	they	G611	Mrk11:33.02		
-Mrk11:33	Mrk11:33.t3	word	answered	G611	Mrk11:33.02		
+Mrk11:33	Mrk11:33.t3	word	answered,	G611	Mrk11:33.02		
 Mrk11:33	Mrk11:33.t4	word	“We	G1492	Mrk11:33.07		
 Mrk11:33	Mrk11:33.t5	word	do	G1492	Mrk11:33.07		
 Mrk11:33	Mrk11:33.t6	word	not	G1492	Mrk11:33.06		

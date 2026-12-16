@@ -133,7 +133,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Th3:6	1Th3:6.t7	word	has	G2064	1Th3:6.03		
 1Th3:6	1Th3:6.t8	word	returned	G2064	1Th3:6.03		
 1Th3:6	1Th3:6.t9	word	from	G575	1Th3:6.07		
-1Th3:6	1Th3:6.t10	word	his	G4771	1Th3:6.08		
+1Th3:6	1Th3:6.t10	word	[his	G4771	1Th3:6.08		
 1Th3:6	1Th3:6.t11	word	visit]	G4771	None		
 1Th3:6	1Th3:6.t12	word	with	G2097	1Th3:6.10		
 1Th3:6	1Th3:6.t13	word	the	G2097			1Th3:6.12+1Th3:6.15
@@ -150,7 +150,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Th3:6	1Th3:6.t24	word	memories	G3417	1Th3:6.21		
 1Th3:6	1Th3:6.t25	word	you	G2192	1Th3:6.31		
 1Th3:6	1Th3:6.t26	word	have	G2192	1Th3:6.20		
-1Th3:6	1Th3:6.t27	word	preserved	G2192	1Th3:6.20		
+1Th3:6	1Th3:6.t27	word	preserved,	G2192	1Th3:6.20		
 1Th3:6	1Th3:6.t28	word	longing	G1971	1Th3:6.25		
 1Th3:6	1Th3:6.t29	word	to	G3708	1Th3:6.05		
 1Th3:6	1Th3:6.t30	word	see	G3708	1Th3:6.27		

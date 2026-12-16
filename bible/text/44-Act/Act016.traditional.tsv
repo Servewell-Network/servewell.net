@@ -185,7 +185,7 @@ Act16:9	Act16:9.t14	word	standing	G2476	Act16:9.13
 Act16:9	Act16:9.t15	word	and	G2532	Act16:9.14		
 Act16:9	Act16:9.t16	word	pleading	G3870	Act16:9.15		
 Act16:9	Act16:9.t17	word	with	G3870	Act16:9.15		
-Act16:9	Act16:9.t18	word	him	G846	Act16:9.16		
+Act16:9	Act16:9.t18	word	him,	G846	Act16:9.16		
 Act16:9	Act16:9.t19	word	“Come	G1224	Act16:9.19		
 Act16:9	Act16:9.t20	word	over	G1224	Act16:9.19		
 Act16:9	Act16:9.t21	word	to	G1519	Act16:9.20		
@@ -246,7 +246,7 @@ Act16:12	Act16:12.t6	word	[the	G2862	None
 Act16:12	Act16:12.t7	word	Roman]	G2862	None		
 Act16:12	Act16:12.t8	word	colony	G2862	Act16:12.12		
 Act16:12	Act16:12.t9	word	of	G5375	Act16:12.03		
-Act16:12	Act16:12.t10	word	Philippi	G5375	Act16:12.03		
+Act16:12	Act16:12.t10	word	Philippi,	G5375	Act16:12.03		
 Act16:12	Act16:12.t11	word	[the]	G4413	None		
 Act16:12	Act16:12.t12	word	leading	G4413	Act16:12.06		
 Act16:12	Act16:12.t13	word	city	G4172	Act16:12.18		
@@ -670,7 +670,7 @@ Act16:28	Act16:28.t4	word	out	G5455	Act16:28.01
 Act16:28	Act16:28.t5	word	in	G3173	Act16:28.03		
 Act16:28	Act16:28.t6	word	a	G3173			Act16:28.05
 Act16:28	Act16:28.t7	word	loud	G3173	Act16:28.03		
-Act16:28	Act16:28.t8	word	voice	G5456	Act16:28.04		
+Act16:28	Act16:28.t8	word	voice,	G5456	Act16:28.04		
 Act16:28	Act16:28.t9	word	“Do	G4238	Act16:28.09		
 Act16:28	Act16:28.t10	word	not	G3367	Act16:28.08		
 Act16:28	Act16:28.t11	word	harm	G2556	Act16:28.11		
@@ -878,7 +878,7 @@ Act16:37	Act16:37.t41	word	themselves	G846	Act16:37.26
 Act16:37	Act16:37.t42	word	and	G1806	Act16:37.17		
 Act16:37	Act16:37.t43	word	escort	G1806	Act16:37.28		
 Act16:37	Act16:37.t44	word	us	G1806	Act16:37.27		
-Act16:37	Act16:37.t45	word	out	G1806	Act16:37.28		
+Act16:37	Act16:37.t45	word	out!”	G1806	Act16:37.28		
 Act16:38	Act16:38.t1	Paragraph Start					
 Act16:38	Act16:38.t2	word	[So]	G1161	None		
 Act16:38	Act16:38.t3	word	the	G3588			Act16:38.03+Act16:38.05+Act16:38.07
@@ -940,5 +940,5 @@ Act16:40	Act16:40.t21	word	[them].	G3870	None
 Act16:40	Act16:40.t22	word	Then	G2532	Act16:40.02		
 Act16:40	Act16:40.t23	word	they	G1831	Act16:40.12		
 Act16:40	Act16:40.t24	word	left	G1831	Act16:40.17		
-Act16:40	Act16:40.t25	word	the	G1831			Act16:40.04+Act16:40.08+Act16:40.13
-Act16:40	Act16:40.t26	word	city.	G1831	Act16:40.17		
+Act16:40	Act16:40.t25	word	[the	G1831			Act16:40.04+Act16:40.08+Act16:40.13
+Act16:40	Act16:40.t26	word	city].	G1831	Act16:40.17		

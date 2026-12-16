@@ -97,7 +97,7 @@ Mat17:5	Mat17:5.t2	word	While	G2089	Mat17:5.01
 Mat17:5	Mat17:5.t3	word	[Peter]	G846	None		
 Mat17:5	Mat17:5.t4	word	was	G2980	Mat17:5.03		
 Mat17:5	Mat17:5.t5	word	{still}	G2980	None		
-Mat17:5	Mat17:5.t6	word	speaking	G2980	Mat17:5.03		
+Mat17:5	Mat17:5.t6	word	speaking,	G2980	Mat17:5.03		
 Mat17:5	Mat17:5.t7	word	a	G5460			Mat17:5.13+Mat17:5.18+Mat17:5.21
 Mat17:5	Mat17:5.t8	word	bright	G5460	Mat17:5.06		
 Mat17:5	Mat17:5.t9	word	cloud	G3507	Mat17:5.05		
@@ -150,7 +150,7 @@ Mat17:7	Mat17:7.t12	End Text	</span>
 Mat17:7	Mat17:7.t13	word	He	G2036	Mat17:7.08		
 Mat17:7	Mat17:7.t14	word	said.	G2036	Mat17:7.08		
 Mat17:7	Mat17:7.t15	Paragraph Start					
-Mat17:7	Mat17:7.t16	word	Do	G5399	Mat17:7.12		
+Mat17:7	Mat17:7.t16	word	“Do	G5399	Mat17:7.12		
 Mat17:7	Mat17:7.t17	word	not	G5399	Mat17:7.12		
 Mat17:7	Mat17:7.t18	word	be	G5399	Mat17:7.12		
 Mat17:7	Mat17:7.t19	word	afraid.”	G5399	Mat17:7.12		
@@ -176,7 +176,7 @@ Mat17:9	Mat17:9.t7	word	the	G3588			Mat17:9.05+Mat17:9.09+Mat17:9.14+Mat17:9.18+
 Mat17:9	Mat17:9.t8	word	mountain,	G3735	Mat17:9.06		
 Mat17:9	Mat17:9.t9	word	Jesus	G2424	Mat17:9.10		
 Mat17:9	Mat17:9.t10	word	commanded	G1781	Mat17:9.07		
-Mat17:9	Mat17:9.t11	word	them	G846	Mat17:9.08		
+Mat17:9	Mat17:9.t11	word	them,	G846	Mat17:9.08		
 Mat17:9	Mat17:9.t12	Paragraph Start					
 Mat17:9	Mat17:9.t13	word	“Do	G2036	Mat17:9.13		
 Mat17:9	Mat17:9.t14	word	not	G2036	Mat17:9.13		
@@ -201,7 +201,7 @@ Mat17:10	Mat17:10.t1	Paragraph Start
 Mat17:10	Mat17:10.t2	word	The	G3588			Mat17:10.04+Mat17:10.10
 Mat17:10	Mat17:10.t3	word	disciples	G3101	Mat17:10.05		
 Mat17:10	Mat17:10.t4	word	asked	G1905	Mat17:10.02		
-Mat17:10	Mat17:10.t5	word	Him	G846	Mat17:10.03		
+Mat17:10	Mat17:10.t5	word	Him,	G846	Mat17:10.03		
 Mat17:10	Mat17:10.t6	word	“Why	G5101	Mat17:10.08		
 Mat17:10	Mat17:10.t7	word	then	G3767	Mat17:10.09		
 Mat17:10	Mat17:10.t8	word	{do}	G3588	None		
@@ -262,7 +262,7 @@ Mat17:12	Mat17:12.t32	word	will	G3195	Mat17:12.24
 Mat17:12	Mat17:12.t33	word	suffer	G3958	Mat17:12.25		
 Mat17:12	Mat17:12.t34	word	at	G5259	Mat17:12.26		
 Mat17:12	Mat17:12.t35	word	their	G5259	Mat17:12.26		
-Mat17:12	Mat17:12.t36	word	hands	G5259	Mat17:12.26		
+Mat17:12	Mat17:12.t36	word	hands.”	G5259	Mat17:12.26		
 Mat17:12	Mat17:12.t37	End Text	</span>				
 Mat17:13	Mat17:13.t1	Paragraph Start					
 Mat17:13	Mat17:13.t2	word	Then	G5119	Mat17:13.01		
@@ -306,7 +306,7 @@ Mat17:15	Mat17:15.t5	word	my	G1473	Mat17:15.05
 Mat17:15	Mat17:15.t6	word	son,”	G5207	Mat17:15.07		
 Mat17:15	Mat17:15.t7	word	he	G3004	Mat17:15.02		
 Mat17:15	Mat17:15.t8	word	said.	G3004	Mat17:15.02		
-Mat17:15	Mat17:15.t9	word	He	G4583	Mat17:15.09		
+Mat17:15	Mat17:15.t9	word	“He	G4583	Mat17:15.09		
 Mat17:15	Mat17:15.t10	word	has	G4583	Mat17:15.09		
 Mat17:15	Mat17:15.t11	word	seizures	G4583	Mat17:15.09		
 Mat17:15	Mat17:15.t12	word	and	G2532	Mat17:15.10		
@@ -403,7 +403,7 @@ Mat17:19	Mat17:19.t14	word	couldn’t	G1410	Mat17:19.14
 Mat17:19	Mat17:19.t15	word	we	G1473	Mat17:19.12		
 Mat17:19	Mat17:19.t16	word	drive	G1544	Mat17:19.15		
 Mat17:19	Mat17:19.t17	word	it	G1544	Mat17:19.15		
-Mat17:19	Mat17:19.t18	word	out	G1544	Mat17:19.15		
+Mat17:19	Mat17:19.t18	word	out?”	G1544	Mat17:19.15		
 Mat17:20	Mat17:20.t1	Paragraph Start					
 Mat17:20	Mat17:20.t2	word	“Because	G1223	Mat17:20.06		
 Mat17:20	Mat17:20.t3	word	you	G4771	Mat17:20.09		

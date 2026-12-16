@@ -147,7 +147,7 @@ Jhn12:6	Jhn12:6.t33	word	[it].	G906	None
 Jhn12:7	Jhn12:7.t1	Paragraph Start					
 Jhn12:7	Jhn12:7.t2	word	“Leave	G863	Jhn12:7.05		
 Jhn12:7	Jhn12:7.t3	word	her	G863	Jhn12:7.05		
-Jhn12:7	Jhn12:7.t4	word	alone	G863	Jhn12:7.05		
+Jhn12:7	Jhn12:7.t4	word	alone,”	G863	Jhn12:7.05		
 Jhn12:7	Jhn12:7.t5	End Text	</span>				
 Jhn12:7	Jhn12:7.t6	word	Jesus	G2424	Jhn12:7.04		
 Jhn12:7	Jhn12:7.t7	word	replied.	G2036	Jhn12:7.01		
@@ -292,8 +292,8 @@ Jhn12:13	Jhn12:13.t25	word	[the]	G2962	None
 Jhn12:13	Jhn12:13.t26	word	Lord!”	G2962	Jhn12:13.19		
 Jhn12:13	Jhn12:13.t27	Footnotes	Psalm 118:26				
 Jhn12:13	Jhn12:13.t28	Paragraph Start					
-Jhn12:13	Jhn12:13.t29	word	Blessed	G2532	Jhn12:13.20		
-Jhn12:13	Jhn12:13.t30	word	is	G2532	Jhn12:13.20		
+Jhn12:13	Jhn12:13.t29	word	“[Blessed	G2532	Jhn12:13.20		
+Jhn12:13	Jhn12:13.t30	word	is]	G2532	Jhn12:13.20		
 Jhn12:13	Jhn12:13.t31	word	the	G3588			Jhn12:13.02+Jhn12:13.04+Jhn12:13.15+Jhn12:13.21+Jhn12:13.23
 Jhn12:13	Jhn12:13.t32	word	King	G935	Jhn12:13.22		
 Jhn12:13	Jhn12:13.t33	word	of	G2474	Jhn12:13.24		
@@ -358,7 +358,7 @@ Jhn12:16	Jhn12:16.t20	word	been	G4160	Jhn12:16.25
 Jhn12:16	Jhn12:16.t21	word	done	G4160	Jhn12:16.25		
 Jhn12:16	Jhn12:16.t22	word	to	G846	Jhn12:16.26		
 Jhn12:16	Jhn12:16.t23	word	Him,	G846	Jhn12:16.26		
-Jhn12:16	Jhn12:16.t24	word	and	G3754	Jhn12:16.23		
+Jhn12:16	Jhn12:16.t24	word	[and	G3754	Jhn12:16.23		
 Jhn12:16	Jhn12:16.t25	word	they	G3754	Jhn12:16.25		
 Jhn12:16	Jhn12:16.t26	word	realized]	G3754	None		
 Jhn12:16	Jhn12:16.t27	word	that	G3754	Jhn12:16.17		
@@ -726,7 +726,7 @@ Jhn12:33	Jhn12:33.t14	word	die.	G599	Jhn12:33.08
 Jhn12:34	Jhn12:34.t1	Paragraph Start					
 Jhn12:34	Jhn12:34.t2	word	The	G3588			Jhn12:34.04+Jhn12:34.09+Jhn12:34.12+Jhn12:34.16+Jhn12:34.25+Jhn12:34.27+Jhn12:34.32+Jhn12:34.34
 Jhn12:34	Jhn12:34.t3	word	crowd	G3793	Jhn12:34.05		
-Jhn12:34	Jhn12:34.t4	word	replied	G611	Jhn12:34.01		
+Jhn12:34	Jhn12:34.t4	word	replied,	G611	Jhn12:34.01		
 Jhn12:34	Jhn12:34.t5	word	“We	G1473	Jhn12:34.06		
 Jhn12:34	Jhn12:34.t6	word	have	G191	Jhn12:34.07		
 Jhn12:34	Jhn12:34.t7	word	heard	G191	Jhn12:34.07		
@@ -847,7 +847,7 @@ Jhn12:37	Jhn12:37.t8	word	many	G5118	Jhn12:37.01
 Jhn12:37	Jhn12:37.t9	word	signs	G4592	Jhn12:37.04		
 Jhn12:37	Jhn12:37.t10	word	in	G1715	Jhn12:37.10		
 Jhn12:37	Jhn12:37.t11	word	their	G1715	Jhn12:37.06		
-Jhn12:37	Jhn12:37.t12	word	presence	G1715	Jhn12:37.06		
+Jhn12:37	Jhn12:37.t12	word	presence,	G1715	Jhn12:37.06		
 Jhn12:37	Jhn12:37.t13	word	they	G4100	Jhn12:37.09		
 Jhn12:37	Jhn12:37.t14	word	still	G4100	Jhn12:37.09		
 Jhn12:37	Jhn12:37.t15	word	did	G4100	Jhn12:37.09		

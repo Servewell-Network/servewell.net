@@ -66,7 +66,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa24:2	2Sa24:2.t36	word	may	H3045	2Sa24:2.39		
 2Sa24:2	2Sa24:2.t37	word	know	H3045	2Sa24:2.39		
 2Sa24:2	2Sa24:2.t38	word	their	H4557	2Sa24:2.41		
-2Sa24:2	2Sa24:2.t39	word	number	H4557	2Sa24:2.41		
+2Sa24:2	2Sa24:2.t39	word	number.”	H4557	2Sa24:2.41		
 2Sa24:3	2Sa24:3.t1	Paragraph Start					
 2Sa24:3	2Sa24:3.t2	word	But	H3097	2Sa24:3.1		
 2Sa24:3	2Sa24:3.t3	word	Joab	H3097	2Sa24:3.3		
@@ -111,7 +111,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa24:3	2Sa24:3.t42	word	a	H1697			2Sa24:3.6+2Sa24:3.15+2Sa24:3.30+2Sa24:3.36+2Sa24:3.43
 2Sa24:3	2Sa24:3.t43	word	thing?”	H1697	2Sa24:3.42		
 2Sa24:4	2Sa24:4.t1	Paragraph Start					
-2Sa24:4	2Sa24:4.t2	word	Nevertheless	H4428	2Sa24:4.6		
+2Sa24:4	2Sa24:4.t2	word	Nevertheless,	H4428	2Sa24:4.6		
 2Sa24:4	2Sa24:4.t3	word	the	H4428	2Sa24:4.5		
 2Sa24:4	2Sa24:4.t4	word	king’s	H4428	2Sa24:4.6		
 2Sa24:4	2Sa24:4.t5	word	word	H1697	2Sa24:4.3		
@@ -373,7 +373,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa24:13	2Sa24:13.t5	word	and	H5046	2Sa24:13.8		
 2Sa24:13	2Sa24:13.t6	word	said	H5046	2Sa24:13.14		
 2Sa24:13	2Sa24:13.t7	word	to	H413	2Sa24:13.5		
-2Sa24:13	2Sa24:13.t8	word	David	H1732	2Sa24:13.7		
+2Sa24:13	2Sa24:13.t8	word	David,	H1732	2Sa24:13.7		
 2Sa24:13	2Sa24:13.t9	word	“Do	H935	2Sa24:13.18		
 2Sa24:13	2Sa24:13.t10	word	you	H935	2Sa24:13.18		
 2Sa24:13	2Sa24:13.t11	word	choose	H935	2Sa24:13.18		
@@ -665,7 +665,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa24:21	2Sa24:21.t15	word	buy	H7069	2Sa24:21.19		
 2Sa24:21	2Sa24:21.t16	word	your	H1637	2Sa24:21.26		
 2Sa24:21	2Sa24:21.t17	word	threshing	H1637	2Sa24:21.26		
-2Sa24:21	2Sa24:21.t18	word	floor	H1637	2Sa24:21.26		
+2Sa24:21	2Sa24:21.t18	word	floor,”	H1637	2Sa24:21.26		
 2Sa24:21	2Sa24:21.t19	word	David	H1732	2Sa24:21.17		
 2Sa24:21	2Sa24:21.t20	word	replied,	H559	2Sa24:21.16		
 2Sa24:21	2Sa24:21.t21	word	“that	H1129	2Sa24:21.28		
@@ -751,7 +751,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa24:24	2Sa24:24.t2	word	“No,”	H3808	2Sa24:24.8		
 2Sa24:24	2Sa24:24.t3	word	replied	H559	2Sa24:24.2		
 2Sa24:24	2Sa24:24.t4	word	the	H4428	2Sa24:24.3		
-2Sa24:24	2Sa24:24.t5	word	king	H4428	2Sa24:24.4		
+2Sa24:24	2Sa24:24.t5	word	king,	H4428	2Sa24:24.4		
 2Sa24:24	2Sa24:24.t6	word	“I	H7069	2Sa24:24.12		
 2Sa24:24	2Sa24:24.t7	word	insist	H7069	2Sa24:24.12		
 2Sa24:24	2Sa24:24.t8	word	on	H7069	2Sa24:24.5		

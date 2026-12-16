@@ -70,7 +70,7 @@ Job10:4	Job10:4.t3	word	You	H5869	Job10:4.2
 Job10:4	Job10:4.t4	word	have	H5869	Job10:4.2		
 Job10:4	Job10:4.t5	word	eyes	H5869	Job10:4.2		
 Job10:4	Job10:4.t6	word	of	H1320	Job10:4.3		
-Job10:4	Job10:4.t7	word	flesh	H1320	Job10:4.3		
+Job10:4	Job10:4.t7	word	flesh?	H1320	Job10:4.3		
 Job10:4	Job10:4.t8	Paragraph Start					
 Job10:4	Job10:4.t9	word	Do	H7200	Job10:4.9		
 Job10:4	Job10:4.t10	word	You	H7200	Job10:4.9		
@@ -383,7 +383,7 @@ Job10:20	Job10:20.t13	word	may	H1082	Job10:20.14
 Job10:20	Job10:20.t14	word	have	H1082	Job10:20.14		
 Job10:20	Job10:20.t15	word	a	H1082	None		
 Job10:20	Job10:20.t16	word	little	H1082	Job10:20.14		
-Job10:20	Job10:20.t17	word	comfort	H1082	Job10:20.14		
+Job10:20	Job10:20.t17	word	comfort,	H1082	Job10:20.14		
 Job10:21	Job10:21.t1	Paragraph Start					
 Job10:21	Job10:21.t2	word	before	H2962	Job10:21.2		
 Job10:21	Job10:21.t3	word	I	H1980	Job10:21.3		

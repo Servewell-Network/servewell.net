@@ -175,7 +175,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa1:7	1Sa1:7.t14	word	house	H1004	1Sa1:7.12		
 1Sa1:7	1Sa1:7.t15	word	of	H3068	1Sa1:7.13		
 1Sa1:7	1Sa1:7.t16	word	the	H3068	None		
-1Sa1:7	1Sa1:7.t17	word	LORD	H3068	1Sa1:7.13		
+1Sa1:7	1Sa1:7.t17	word	LORD,	H3068	1Sa1:7.13		
 1Sa1:7	1Sa1:7.t18	word	[her	H3707	None		
 1Sa1:7	1Sa1:7.t19	word	rival]	H3707	None		
 1Sa1:7	1Sa1:7.t20	word	taunted	H3707	1Sa1:7.15		
@@ -196,7 +196,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa1:8	1Sa1:8.t7	word	her	H376	1Sa1:8.6		
 1Sa1:8	1Sa1:8.t8	word	husband	H376	1Sa1:8.6		
 1Sa1:8	1Sa1:8.t9	word	Elkanah	H511	1Sa1:8.5		
-1Sa1:8	1Sa1:8.t10	word	asked	H559	1Sa1:8.2		
+1Sa1:8	1Sa1:8.t10	word	asked.	H559	1Sa1:8.2		
 1Sa1:8	1Sa1:8.t11	word	“Why	H4100	1Sa1:8.10		
 1Sa1:8	1Sa1:8.t12	word	won’t	H3808	1Sa1:8.15		
 1Sa1:8	1Sa1:8.t13	word	you	H3808	1Sa1:8.15		
@@ -370,7 +370,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa1:14	1Sa1:14.t11	word	Put	H5493	1Sa1:14.11		
 1Sa1:14	1Sa1:14.t12	word	away	H5493	1Sa1:14.11		
 1Sa1:14	1Sa1:14.t13	word	your	H3196	1Sa1:14.15		
-1Sa1:14	1Sa1:14.t14	word	wine	H3196	1Sa1:14.14		
+1Sa1:14	1Sa1:14.t14	word	wine!”	H3196	1Sa1:14.14		
 1Sa1:15	1Sa1:15.t1	Paragraph Start					
 1Sa1:15	1Sa1:15.t2	word	“No,	H3808	1Sa1:15.6		
 1Sa1:15	1Sa1:15.t3	word	my	H113	1Sa1:15.8		
@@ -476,7 +476,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa1:18	1Sa1:18.t25	word	{was}	H3808	None		
 1Sa1:18	1Sa1:18.t26	word	no	H3808	1Sa1:18.22		
 1Sa1:18	1Sa1:18.t27	word	longer	H5750	1Sa1:18.28		
-1Sa1:18	1Sa1:18.t28	word	downcast	H1961	1Sa1:18.24		
+1Sa1:18	1Sa1:18.t28	word	downcast.	H1961	1Sa1:18.24		
 1Sa1:19	1Sa1:19.t1	Heading	The Birth of Samuel				
 1Sa1:19	1Sa1:19.t2	Paragraph Start					
 1Sa1:19	1Sa1:19.t3	word	The	H1242			1Sa1:19.18
@@ -593,7 +593,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa1:22	1Sa1:22.t26	word	to	H3427	1Sa1:22.25		
 1Sa1:22	1Sa1:22.t27	word	stay	H3427	1Sa1:22.25		
 1Sa1:22	1Sa1:22.t28	word	there	H8033	1Sa1:22.26		
-1Sa1:22	1Sa1:22.t29	word	permanently	H5704	1Sa1:22.27		
+1Sa1:22	1Sa1:22.t29	word	permanently.”	H5704	1Sa1:22.27		
 1Sa1:22	1Sa1:22.t30	Footnotes	MT; DSS include <i>I will offer him as a Nazirite for all time.</i>				
 1Sa1:23	1Sa1:23.t1	Paragraph Start					
 1Sa1:23	1Sa1:23.t2	word	“Do	H6213	1Sa1:23.8		
@@ -605,7 +605,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa1:23	1Sa1:23.t8	word	her	H376	1Sa1:23.6		
 1Sa1:23	1Sa1:23.t9	word	husband	H376	1Sa1:23.6		
 1Sa1:23	1Sa1:23.t10	word	Elkanah	H511	1Sa1:23.5		
-1Sa1:23	1Sa1:23.t11	word	replied	H559	1Sa1:23.2		
+1Sa1:23	1Sa1:23.t11	word	replied,	H559	1Sa1:23.2		
 1Sa1:23	1Sa1:23.t12	word	“and	H3427	1Sa1:23.28		
 1Sa1:23	1Sa1:23.t13	word	stay	H3427	1Sa1:23.14		
 1Sa1:23	1Sa1:23.t14	word	here	H5704	1Sa1:23.15		

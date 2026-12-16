@@ -619,7 +619,7 @@ Luk11:27	Luk11:27.t14	word	raised	G1869	Luk11:27.08
 Luk11:27	Luk11:27.t15	word	[her]	G5456	None		
 Luk11:27	Luk11:27.t16	word	voice	G5456	Luk11:27.10		
 Luk11:27	Luk11:27.t17	word	[and]	G2036	None		
-Luk11:27	Luk11:27.t18	word	said	G2036	Luk11:27.15		
+Luk11:27	Luk11:27.t18	word	said,	G2036	Luk11:27.15		
 Luk11:27	Luk11:27.t19	word	“Blessed	G3107	Luk11:27.17		
 Luk11:27	Luk11:27.t20	word	[is]	G3588	None		
 Luk11:27	Luk11:27.t21	word	the	G3588			Luk11:27.04+Luk11:27.13+Luk11:27.18+Luk11:27.20
@@ -932,7 +932,7 @@ Luk11:39	Luk11:39.t1	Paragraph Start
 Luk11:39	Luk11:39.t2	word	Then	G1161	Luk11:39.02		
 Luk11:39	Luk11:39.t3	word	the	G3588			Luk11:39.03+Luk11:39.09+Luk11:39.11+Luk11:39.13+Luk11:39.16+Luk11:39.19
 Luk11:39	Luk11:39.t4	word	Lord	G2962	Luk11:39.04		
-Luk11:39	Luk11:39.t5	word	said	G2036	Luk11:39.01		
+Luk11:39	Luk11:39.t5	word	said,	G2036	Luk11:39.01		
 Luk11:39	Luk11:39.t6	Paragraph Start					
 Luk11:39	Luk11:39.t7	word	“Now	G3568	Luk11:39.07		
 Luk11:39	Luk11:39.t8	word	you	G4771	Luk11:39.08		
@@ -1155,7 +1155,7 @@ Luk11:48	Luk11:48.t19	word	[their	G3618	None
 Luk11:48	Luk11:48.t20	word	tombs].	G3618	None		
 Luk11:49	Luk11:49.t1	word	Because	G1223	Luk11:49.01		
 Luk11:49	Luk11:49.t2	word	of	G1223	Luk11:49.01		
-Luk11:49	Luk11:49.t3	word	this	G1223	Luk11:49.01		
+Luk11:49	Luk11:49.t3	word	this,	G1223	Luk11:49.01		
 Luk11:49	Luk11:49.t4	word	the	G3588			Luk11:49.04+Luk11:49.06
 Luk11:49	Luk11:49.t5	word	wisdom	G4678	Luk11:49.05		
 Luk11:49	Luk11:49.t6	word	of	G2316	Luk11:49.07		
@@ -1229,8 +1229,8 @@ Luk11:51	Luk11:51.t21	word	Yes,	G3483	Luk11:51.17
 Luk11:51	Luk11:51.t22	word	I	G3004	Luk11:51.18		
 Luk11:51	Luk11:51.t23	word	tell	G3004	Luk11:51.18		
 Luk11:51	Luk11:51.t24	word	you,	G4771	Luk11:51.19		
-Luk11:51	Luk11:51.t25	word	all	G1567	Luk11:51.20		
-Luk11:51	Luk11:51.t26	word	of	G1567	Luk11:51.20		
+Luk11:51	Luk11:51.t25	word	[all	G1567	Luk11:51.20		
+Luk11:51	Luk11:51.t26	word	of]	G1567	Luk11:51.20		
 Luk11:51	Luk11:51.t27	word	it	G1567	Luk11:51.20		
 Luk11:51	Luk11:51.t28	word	will	G1567	Luk11:51.20		
 Luk11:51	Luk11:51.t29	word	be	G1567	Luk11:51.20		

@@ -55,7 +55,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa17:3	1Sa17:3.t10	word	Israelites	H3478	1Sa17:3.11		
 1Sa17:3	1Sa17:3.t11	word	stood	H5975	1Sa17:3.12		
 1Sa17:3	1Sa17:3.t12	word	on	H413	1Sa17:3.13		
-1Sa17:3	1Sa17:3.t13	word	another	H2088	1Sa17:3.18		
+1Sa17:3	1Sa17:3.t13	word	another,	H2088	1Sa17:3.18		
 1Sa17:3	1Sa17:3.t14	word	with	H1516	1Sa17:3.21		
 1Sa17:3	1Sa17:3.t15	word	the	H1516	1Sa17:3.20		
 1Sa17:3	1Sa17:3.t16	word	valley	H1516	1Sa17:3.21		
@@ -163,7 +163,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa17:8	1Sa17:8.t8	word	the	H4634			1Sa17:8.22
 1Sa17:8	1Sa17:8.t9	word	ranks	H4634	1Sa17:8.7		
 1Sa17:8	1Sa17:8.t10	word	of	H3478	1Sa17:8.8		
-1Sa17:8	1Sa17:8.t11	word	Israel	H3478	1Sa17:8.8		
+1Sa17:8	1Sa17:8.t11	word	Israel,	H3478	1Sa17:8.8		
 1Sa17:8	1Sa17:8.t12	word	“Why	H4100	1Sa17:8.14		
 1Sa17:8	1Sa17:8.t13	word	do	H3318	1Sa17:8.15		
 1Sa17:8	1Sa17:8.t14	word	you	H3318	1Sa17:8.15		
@@ -251,7 +251,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa17:10	1Sa17:10.t16	word	a	H376			1Sa17:10.3+1Sa17:10.11+1Sa17:10.13
 1Sa17:10	1Sa17:10.t17	word	man	H376	1Sa17:10.19		
 1Sa17:10	1Sa17:10.t18	word	to	H3898	1Sa17:10.17		
-1Sa17:10	1Sa17:10.t19	word	fight	H3898	1Sa17:10.21		
+1Sa17:10	1Sa17:10.t19	word	fight!”	H3898	1Sa17:10.21		
 1Sa17:11	1Sa17:11.t1	Paragraph Start					
 1Sa17:11	1Sa17:11.t2	word	On	H8085	1Sa17:11.2		
 1Sa17:11	1Sa17:11.t3	word	hearing	H8085	1Sa17:11.2		
@@ -575,7 +575,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa17:24	1Sa17:24.t6	word	of	H3478	1Sa17:24.4		
 1Sa17:24	1Sa17:24.t7	word	Israel	H3478	1Sa17:24.4		
 1Sa17:24	1Sa17:24.t8	word	saw	H7200	1Sa17:24.6		
-1Sa17:24	1Sa17:24.t9	word	Goliath	H7200	1Sa17:24.6		
+1Sa17:24	1Sa17:24.t9	word	Goliath,	H7200	1Sa17:24.6		
 1Sa17:24	1Sa17:24.t10	word	they	H5127	1Sa17:24.13		
 1Sa17:24	1Sa17:24.t11	word	fled	H5127	1Sa17:24.13		
 1Sa17:24	1Sa17:24.t12	word	from	H6440	1Sa17:24.14		
@@ -826,7 +826,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa17:32	1Sa17:32.t20	word	go	H1980	1Sa17:32.17		
 1Sa17:32	1Sa17:32.t21	word	and	H3898	1Sa17:32.18		
 1Sa17:32	1Sa17:32.t22	word	fight	H3898	1Sa17:32.19		
-1Sa17:32	1Sa17:32.t23	word	him	H3898	1Sa17:32.19		
+1Sa17:32	1Sa17:32.t23	word	him!”	H3898	1Sa17:32.19		
 1Sa17:33	1Sa17:33.t1	Paragraph Start					
 1Sa17:33	1Sa17:33.t2	word	But	H7586	1Sa17:33.1		
 1Sa17:33	1Sa17:33.t3	word	Saul	H7586	1Sa17:33.3		
@@ -857,7 +857,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa17:33	1Sa17:33.t28	word	youth.”	H5271	1Sa17:33.30		
 1Sa17:34	1Sa17:34.t1	Paragraph Start					
 1Sa17:34	1Sa17:34.t2	word	David	H1732	1Sa17:34.3		
-1Sa17:34	1Sa17:34.t3	word	replied	H559	1Sa17:34.2		
+1Sa17:34	1Sa17:34.t3	word	replied,	H559	1Sa17:34.2		
 1Sa17:34	1Sa17:34.t4	word	“Your	H5650	1Sa17:34.10		
 1Sa17:34	1Sa17:34.t5	word	servant	H5650	1Sa17:34.9		
 1Sa17:34	1Sa17:34.t6	word	has	H7462	1Sa17:34.7		
@@ -970,7 +970,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa17:37	1Sa17:37.t27	Paragraph Start					
 1Sa17:37	1Sa17:37.t28	word	“Go,”	H1980	1Sa17:37.33		
 1Sa17:37	1Sa17:37.t29	word	said	H559	1Sa17:37.28		
-1Sa17:37	1Sa17:37.t30	word	Saul	H7586	1Sa17:37.29		
+1Sa17:37	1Sa17:37.t30	word	Saul,	H7586	1Sa17:37.29		
 1Sa17:37	1Sa17:37.t31	word	“and	H3068	1Sa17:37.34		
 1Sa17:37	1Sa17:37.t32	word	may	H3068	1Sa17:37.35		
 1Sa17:37	1Sa17:37.t33	word	the	H3068			1Sa17:37.10+1Sa17:37.15+1Sa17:37.22+1Sa17:37.24
@@ -1216,7 +1216,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa17:46	1Sa17:46.t18	word	cut	H7218	1Sa17:46.18		
 1Sa17:46	1Sa17:46.t19	word	off	H7218	1Sa17:46.18		
 1Sa17:46	1Sa17:46.t20	word	your	H7218	1Sa17:46.18		
-1Sa17:46	1Sa17:46.t21	word	head	H7218	1Sa17:46.18		
+1Sa17:46	1Sa17:46.t21	word	head,	H7218	1Sa17:46.18		
 1Sa17:46	1Sa17:46.t22	word	and	H5414	1Sa17:46.23		
 1Sa17:46	1Sa17:46.t23	word	give	H5414	1Sa17:46.24		
 1Sa17:46	1Sa17:46.t24	word	the	H6297			1Sa17:46.1+1Sa17:46.3+1Sa17:46.28+1Sa17:46.30+1Sa17:46.34+1Sa17:46.39+1Sa17:46.45

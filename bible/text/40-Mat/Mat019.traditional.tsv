@@ -40,7 +40,7 @@ Mat19:3	Mat19:3.t6	word	[and]	G3985	None
 Mat19:3	Mat19:3.t7	word	tested	G3985	Mat19:3.06		
 Mat19:3	Mat19:3.t8	word	Him	G846	Mat19:3.07		
 Mat19:3	Mat19:3.t9	word	by	G3004	Mat19:3.09		
-Mat19:3	Mat19:3.t10	word	asking	G3004	Mat19:3.09		
+Mat19:3	Mat19:3.t10	word	asking,	G3004	Mat19:3.09		
 Mat19:3	Mat19:3.t11	word	“Is	G1832	Mat19:3.12		
 Mat19:3	Mat19:3.t12	word	it	G1832	Mat19:3.12		
 Mat19:3	Mat19:3.t13	word	lawful	G1832	Mat19:3.12		
@@ -56,9 +56,9 @@ Mat19:3	Mat19:3.t22	word	any	G3956	Mat19:3.19
 Mat19:3	Mat19:3.t23	word	reason?”	G156	Mat19:3.20		
 Mat19:4	Mat19:4.t1	Paragraph Start					
 Mat19:4	Mat19:4.t2	word	[Jesus]	G611	None		
-Mat19:4	Mat19:4.t3	word	answered	G611	Mat19:4.03		
+Mat19:4	Mat19:4.t3	word	answered,	G611	Mat19:4.03		
 Mat19:4	Mat19:4.t4	Paragraph Start					
-Mat19:4	Mat19:4.t5	word	Have	G314	Mat19:4.07		
+Mat19:4	Mat19:4.t5	word	“Have	G314	Mat19:4.07		
 Mat19:4	Mat19:4.t6	word	you	G314	Mat19:4.07		
 Mat19:4	Mat19:4.t7	word	not	G314	Mat19:4.07		
 Mat19:4	Mat19:4.t8	word	read	G314	Mat19:4.07		
@@ -126,7 +126,7 @@ Mat19:7	Mat19:7.t1	Paragraph Start
 Mat19:7	Mat19:7.t2	word	“Why	G5101	Mat19:7.03		
 Mat19:7	Mat19:7.t3	word	then,”	G3767	Mat19:7.04		
 Mat19:7	Mat19:7.t4	word	they	G3004	Mat19:7.01		
-Mat19:7	Mat19:7.t5	word	asked	G3004	Mat19:7.01		
+Mat19:7	Mat19:7.t5	word	asked,	G3004	Mat19:7.01		
 Mat19:7	Mat19:7.t6	word	“{did}	G3475	None		
 Mat19:7	Mat19:7.t7	word	Moses	G3475	Mat19:7.05		
 Mat19:7	Mat19:7.t8	word	order	G1781	Mat19:7.06		
@@ -143,11 +143,11 @@ Mat19:7	Mat19:7.t18	word	divorce	G647	Mat19:7.09
 Mat19:7	Mat19:7.t19	word	and	G2532	Mat19:7.10		
 Mat19:7	Mat19:7.t20	word	send	G630	Mat19:7.11		
 Mat19:7	Mat19:7.t21	word	[her]	G630	None		
-Mat19:7	Mat19:7.t22	word	away	G630	Mat19:7.11		
+Mat19:7	Mat19:7.t22	word	away?”	G630	Mat19:7.11		
 Mat19:7	Mat19:7.t23	Footnotes	See Deuteronomy 24:1.				
 Mat19:8	Mat19:8.t1	Paragraph Start					
 Mat19:8	Mat19:8.t2	word	Jesus	G3004	Mat19:8.01		
-Mat19:8	Mat19:8.t3	word	replied	G3004	Mat19:8.01		
+Mat19:8	Mat19:8.t3	word	replied,	G3004	Mat19:8.01		
 Mat19:8	Mat19:8.t4	Paragraph Start					
 Mat19:8	Mat19:8.t5	word	“Moses	G3475	Mat19:8.04		
 Mat19:8	Mat19:8.t6	word	permitted	G2010	Mat19:8.09		
@@ -441,7 +441,7 @@ Mat19:19	Mat19:19.t11	word	yourself.’”	G4572	Mat19:19.14
 Mat19:19	Mat19:19.t12	Footnotes	Exodus 20:12–16; Leviticus 19:18; Deuteronomy 5:16–20				
 Mat19:19	Mat19:19.t13	End Text	</span>				
 Mat19:20	Mat19:20.t1	Paragraph Start					
-Mat19:20	Mat19:20.t2	word	All	G3956	Mat19:20.05		
+Mat19:20	Mat19:20.t2	word	“All	G3956	Mat19:20.05		
 Mat19:20	Mat19:20.t3	word	these	G3956	Mat19:20.05		
 Mat19:20	Mat19:20.t4	word	I	G5442	Mat19:20.07		
 Mat19:20	Mat19:20.t5	word	have	G5442	Mat19:20.07		
@@ -493,7 +493,7 @@ Mat19:22	Mat19:22.t3	word	the	G3588			Mat19:22.03+Mat19:22.05
 Mat19:22	Mat19:22.t4	word	young	G3495	Mat19:22.04		
 Mat19:22	Mat19:22.t5	word	man	G3495	Mat19:22.04		
 Mat19:22	Mat19:22.t6	word	heard	G191	Mat19:22.01		
-Mat19:22	Mat19:22.t7	word	this	G3778	Mat19:22.06		
+Mat19:22	Mat19:22.t7	word	this,	G3778	Mat19:22.06		
 Mat19:22	Mat19:22.t8	word	he	G565	Mat19:22.08		
 Mat19:22	Mat19:22.t9	word	went	G565	Mat19:22.08		
 Mat19:22	Mat19:22.t10	word	away	G565	Mat19:22.08		

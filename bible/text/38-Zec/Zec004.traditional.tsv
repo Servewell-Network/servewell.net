@@ -47,7 +47,7 @@ Zec4:2	Zec4:2.t23	word	and	H7651	Zec4:2.24
 Zec4:2	Zec4:2.t24	word	seven	H7651	Zec4:2.25		
 Zec4:2	Zec4:2.t25	word	lamps	H5216	Zec4:2.26		
 Zec4:2	Zec4:2.t26	word	on	H5921	Zec4:2.28		
-Zec4:2	Zec4:2.t27	word	it	H5921	Zec4:2.28		
+Zec4:2	Zec4:2.t27	word	it,	H5921	Zec4:2.28		
 Zec4:2	Zec4:2.t28	word	with	H7651	Zec4:2.32		
 Zec4:2	Zec4:2.t29	word	seven	H7651	Zec4:2.32		
 Zec4:2	Zec4:2.t30	word	spouts	H4166	Zec4:2.33		
@@ -101,7 +101,7 @@ Zec4:5	Zec4:5.t7	word	they	H1992	Zec4:5.18
 Zec4:5	Zec4:5.t8	word	are?”	H1992	Zec4:5.18		
 Zec4:5	Zec4:5.t9	word	replied	H6030	Zec4:5.2		
 Zec4:5	Zec4:5.t10	word	the	H4397	Zec4:5.3		
-Zec4:5	Zec4:5.t11	word	angel	H4397	Zec4:5.4		
+Zec4:5	Zec4:5.t11	word	angel.	H4397	Zec4:5.4		
 Zec4:5	Zec4:5.t12	Paragraph Start					
 Zec4:5	Zec4:5.t13	word	“No,	H3808	Zec4:5.14		
 Zec4:5	Zec4:5.t14	word	my	H113	Zec4:5.24		
@@ -113,7 +113,7 @@ Zec4:6	Zec4:6.t2	word	So	H6030	Zec4:6.1
 Zec4:6	Zec4:6.t3	word	he	H6030	Zec4:6.2		
 Zec4:6	Zec4:6.t4	word	said	H6030	Zec4:6.2		
 Zec4:6	Zec4:6.t5	word	to	H6030	Zec4:6.2		
-Zec4:6	Zec4:6.t6	word	me	H6030	Zec4:6.2		
+Zec4:6	Zec4:6.t6	word	me,	H6030	Zec4:6.2		
 Zec4:6	Zec4:6.t7	word	“This	H2088	Zec4:6.9		
 Zec4:6	Zec4:6.t8	word	is	H1697	Zec4:6.10		
 Zec4:6	Zec4:6.t9	word	the	H1697	None		
@@ -263,7 +263,7 @@ Zec4:11	Zec4:11.t16	word	and	H8040	Zec4:11.22
 Zec4:11	Zec4:11.t17	word	left	H8040	Zec4:11.22		
 Zec4:11	Zec4:11.t18	word	of	H4501	Zec4:11.18		
 Zec4:11	Zec4:11.t19	word	the	H4501	Zec4:11.17		
-Zec4:11	Zec4:11.t20	word	lampstand	H4501	Zec4:11.18		
+Zec4:11	Zec4:11.t20	word	lampstand?”	H4501	Zec4:11.18		
 Zec4:12	Zec4:12.t1	word	And	H6030	Zec4:12.1		
 Zec4:12	Zec4:12.t2	word	I	H6030	Zec4:12.2		
 Zec4:12	Zec4:12.t3	word	questioned	H6030	Zec4:12.2		

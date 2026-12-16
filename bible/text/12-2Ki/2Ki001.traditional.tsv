@@ -122,7 +122,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki1:4	2Ki1:4.t21	word	You	H4191	2Ki1:4.20		
 2Ki1:4	2Ki1:4.t22	word	will	H4191	2Ki1:4.20		
 2Ki1:4	2Ki1:4.t23	word	surely	H4191	2Ki1:4.20		
-2Ki1:4	2Ki1:4.t24	word	die	H4191	2Ki1:4.20		
+2Ki1:4	2Ki1:4.t24	word	die.’”	H4191	2Ki1:4.20		
 2Ki1:4	2Ki1:4.t25	Paragraph Start					
 2Ki1:4	2Ki1:4.t26	word	So	H452	2Ki1:4.22		
 2Ki1:4	2Ki1:4.t27	word	Elijah	H452	2Ki1:4.24		
@@ -144,7 +144,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki1:5	2Ki1:5.t15	word	returned?”	H7725	2Ki1:5.14		
 2Ki1:6	2Ki1:6.t1	Paragraph Start					
 2Ki1:6	2Ki1:6.t2	word	They	H559	2Ki1:6.2		
-2Ki1:6	2Ki1:6.t3	word	replied	H559	2Ki1:6.2		
+2Ki1:6	2Ki1:6.t3	word	replied,	H559	2Ki1:6.2		
 2Ki1:6	2Ki1:6.t4	word	“A	H376			2Ki1:6.19+2Ki1:6.52
 2Ki1:6	2Ki1:6.t5	word	man	H376	2Ki1:6.5		
 2Ki1:6	2Ki1:6.t6	word	came	H5927	2Ki1:6.7		
@@ -153,7 +153,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki1:6	2Ki1:6.t9	word	meet	H7122	2Ki1:6.9		
 2Ki1:6	2Ki1:6.t10	word	us	H7122	2Ki1:6.10		
 2Ki1:6	2Ki1:6.t11	word	and	H559	2Ki1:6.11		
-2Ki1:6	2Ki1:6.t12	word	said	H559	2Ki1:6.12		
+2Ki1:6	2Ki1:6.t12	word	said,	H559	2Ki1:6.12		
 2Ki1:6	2Ki1:6.t13	word	‘Go	H1980	2Ki1:6.15		
 2Ki1:6	2Ki1:6.t14	word	back	H7725	2Ki1:6.16		
 2Ki1:6	2Ki1:6.t15	word	to	H413	2Ki1:6.17		
@@ -208,11 +208,11 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki1:6	2Ki1:6.t64	word	which	H834	2Ki1:6.54		
 2Ki1:6	2Ki1:6.t65	word	you	H5927	2Ki1:6.56		
 2Ki1:6	2Ki1:6.t66	word	are	H5927	2Ki1:6.56		
-2Ki1:6	2Ki1:6.t67	word	lying	H5927	2Ki1:6.56		
+2Ki1:6	2Ki1:6.t67	word	lying.	H5927	2Ki1:6.56		
 2Ki1:6	2Ki1:6.t68	word	You	H4191	2Ki1:6.65		
 2Ki1:6	2Ki1:6.t69	word	will	H4191	2Ki1:6.65		
 2Ki1:6	2Ki1:6.t70	word	surely	H4191	2Ki1:6.65		
-2Ki1:6	2Ki1:6.t71	word	die	H4191	2Ki1:6.65		
+2Ki1:6	2Ki1:6.t71	word	die.’”	H4191	2Ki1:6.65		
 2Ki1:7	2Ki1:7.t1	Paragraph Start					
 2Ki1:7	2Ki1:7.t2	word	The	H1696			2Ki1:7.7+2Ki1:7.20+2Ki1:7.22
 2Ki1:7	2Ki1:7.t3	word	king	H1696	2Ki1:7.2		
@@ -241,8 +241,8 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki1:8	2Ki1:8.t6	word	man,”	H376	2Ki1:8.5		
 2Ki1:8	2Ki1:8.t7	Footnotes	Or <i>He had a garment of hair</i>				
 2Ki1:8	2Ki1:8.t8	word	they	H559	2Ki1:8.2		
-2Ki1:8	2Ki1:8.t9	word	answered,.	H559	2Ki1:8.2		
-2Ki1:8	2Ki1:8.t10	word	with	H5785	2Ki1:8.10		
+2Ki1:8	2Ki1:8.t9	word	answered,	H559	2Ki1:8.2		
+2Ki1:8	2Ki1:8.t10	word	“with	H5785	2Ki1:8.10		
 2Ki1:8	2Ki1:8.t11	word	a	H5785			2Ki1:8.18
 2Ki1:8	2Ki1:8.t12	word	leather	H5785	2Ki1:8.10		
 2Ki1:8	2Ki1:8.t13	word	belt	H232	2Ki1:8.9		
@@ -576,11 +576,11 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki1:16	2Ki1:16.t53	word	which	H834	2Ki1:16.38		
 2Ki1:16	2Ki1:16.t54	word	you	H5927	2Ki1:16.40		
 2Ki1:16	2Ki1:16.t55	word	are	H5927	2Ki1:16.40		
-2Ki1:16	2Ki1:16.t56	word	lying	H5927	2Ki1:16.40		
+2Ki1:16	2Ki1:16.t56	word	lying.	H5927	2Ki1:16.40		
 2Ki1:16	2Ki1:16.t57	word	You	H4191	2Ki1:16.49		
 2Ki1:16	2Ki1:16.t58	word	will	H4191	2Ki1:16.49		
 2Ki1:16	2Ki1:16.t59	word	surely	H4191	2Ki1:16.49		
-2Ki1:16	2Ki1:16.t60	word	die	H4191	2Ki1:16.49		
+2Ki1:16	2Ki1:16.t60	word	die.”	H4191	2Ki1:16.49		
 2Ki1:17	2Ki1:17.t1	Heading	Jehoram Succeeds Ahaziah				
 2Ki1:17	2Ki1:17.t2	Paragraph Start					
 2Ki1:17	2Ki1:17.t3	word	So	H4191	2Ki1:17.1		

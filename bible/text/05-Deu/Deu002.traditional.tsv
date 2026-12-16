@@ -50,7 +50,7 @@ Deu2:3	Deu2:3.t6	word	this	H2088	Deu2:3.11
 Deu2:3	Deu2:3.t7	word	hill	H2022	Deu2:3.9		
 Deu2:3	Deu2:3.t8	word	country	H2022	Deu2:3.9		
 Deu2:3	Deu2:3.t9	word	long	H7227	Deu2:3.1		
-Deu2:3	Deu2:3.t10	word	enough	H7227	Deu2:3.1		
+Deu2:3	Deu2:3.t10	word	enough;	H7227	Deu2:3.1		
 Deu2:3	Deu2:3.t11	word	turn	H6437	Deu2:3.12		
 Deu2:3	Deu2:3.t12	word	to	H6828	Deu2:3.15		
 Deu2:3	Deu2:3.t13	word	the	H6828			Deu2:3.8+Deu2:3.10
@@ -105,7 +105,7 @@ Deu2:5	Deu2:5.t14	word	land,	H776	Deu2:5.13
 Deu2:5	Deu2:5.t15	word	not	H5704	Deu2:5.15		
 Deu2:5	Deu2:5.t16	word	even	H5704	Deu2:5.15		
 Deu2:5	Deu2:5.t17	word	a	H4096	None		
-Deu2:5	Deu2:5.t18	word	footprint	H4096	Deu2:5.16		
+Deu2:5	Deu2:5.t18	word	footprint,	H4096	Deu2:5.16		
 Deu2:5	Deu2:5.t19	word	because	H3588	Deu2:5.20		
 Deu2:5	Deu2:5.t20	word	I	H5414	Deu2:5.25		
 Deu2:5	Deu2:5.t21	word	have	H5414	Deu2:5.25		
@@ -240,7 +240,7 @@ Deu2:9	Deu2:9.t22	word	you		Deu2:9.22
 Deu2:9	Deu2:9.t23	word	any	H776	Deu2:9.25		
 Deu2:9	Deu2:9.t24	word	of	H776	Deu2:9.23		
 Deu2:9	Deu2:9.t25	word	their	H776	Deu2:9.26		
-Deu2:9	Deu2:9.t26	word	land	H776	Deu2:9.26		
+Deu2:9	Deu2:9.t26	word	land,	H776	Deu2:9.26		
 Deu2:9	Deu2:9.t27	word	because	H3588	Deu2:9.29		
 Deu2:9	Deu2:9.t28	word	I	H5414	Deu2:9.34		
 Deu2:9	Deu2:9.t29	word	have	H5414	Deu2:9.34		
@@ -459,7 +459,7 @@ Deu2:19	Deu2:19.t24	word	the	H776	None
 Deu2:19	Deu2:19.t25	word	land	H776	Deu2:19.21		
 Deu2:19	Deu2:19.t26	word	of	H1121	Deu2:19.22		
 Deu2:19	Deu2:19.t27	word	the	H1121	None		
-Deu2:19	Deu2:19.t28	word	Ammonites	H1121	Deu2:19.22		
+Deu2:19	Deu2:19.t28	word	Ammonites.	H1121	Deu2:19.22		
 Deu2:19	Deu2:19.t29	word	I	H5414	Deu2:19.33		
 Deu2:19	Deu2:19.t30	word	have	H5414	Deu2:19.33		
 Deu2:19	Deu2:19.t31	word	given	H5414	Deu2:19.33		
@@ -744,7 +744,7 @@ Deu2:29	Deu2:29.t16	word	in	H6144	Deu2:29.18
 Deu2:29	Deu2:29.t17	word	Ar	H6144	Deu2:29.19		
 Deu2:29	Deu2:29.t18	word	did	H6213	Deu2:29.3		
 Deu2:29	Deu2:29.t19	word	for	H6213	Deu2:29.3		
-Deu2:29	Deu2:29.t20	word	us	H6213	Deu2:29.3		
+Deu2:29	Deu2:29.t20	word	us,	H6213	Deu2:29.3		
 Deu2:29	Deu2:29.t21	word	until	H5704	Deu2:29.20		
 Deu2:29	Deu2:29.t22	word	we	H5674	Deu2:29.23		
 Deu2:29	Deu2:29.t23	word	cross	H5674	Deu2:29.23		

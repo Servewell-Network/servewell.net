@@ -20,7 +20,7 @@ Luk18:1	Luk18:1.t18	word	not	G3361	Luk18:1.13
 Luk18:1	Luk18:1.t19	word	lose	G1573	Luk18:1.14		
 Luk18:1	Luk18:1.t20	word	heart:	G1573	Luk18:1.14		
 Luk18:2	Luk18:2.t1	Paragraph Start					
-Luk18:2	Luk18:2.t2	word	In	G1722	Luk18:2.05		
+Luk18:2	Luk18:2.t2	word	“In	G1722	Luk18:2.05		
 Luk18:2	Luk18:2.t3	word	a	G5100			Luk18:2.08
 Luk18:2	Luk18:2.t4	word	certain	G5100	Luk18:2.06		
 Luk18:2	Luk18:2.t5	word	town	G4172	Luk18:2.07		
@@ -96,7 +96,7 @@ Luk18:5	Luk18:5.t18	word	out	G5299	Luk18:5.17
 Luk18:5	Luk18:5.t19	word	with	G1519	Luk18:5.14		
 Luk18:5	Luk18:5.t20	word	her	G1519	Luk18:5.14		
 Luk18:5	Luk18:5.t21	word	perpetual	G1519	Luk18:5.14		
-Luk18:5	Luk18:5.t22	word	requests	G1519	Luk18:5.14		
+Luk18:5	Luk18:5.t22	word	requests.’”	G1519	Luk18:5.14		
 Luk18:6	Luk18:6.t1	Paragraph Start					
 Luk18:6	Luk18:6.t2	word	And	G1161	Luk18:6.02		
 Luk18:6	Luk18:6.t3	word	the	G3588			Luk18:6.03+Luk18:6.07+Luk18:6.09
@@ -266,7 +266,7 @@ Luk18:13	Luk18:13.t21	word	beat	G5180	Luk18:13.17
 Luk18:13	Luk18:13.t22	word	his	G846	Luk18:13.21		
 Luk18:13	Luk18:13.t23	word	breast	G4738	Luk18:13.20		
 Luk18:13	Luk18:13.t24	word	[and]	G3004	None		
-Luk18:13	Luk18:13.t25	word	said	G3004	Luk18:13.22		
+Luk18:13	Luk18:13.t25	word	said,	G3004	Luk18:13.22		
 Luk18:13	Luk18:13.t26	word	‘God,	G2316	Luk18:13.24		
 Luk18:13	Luk18:13.t27	word	have	G2433	Luk18:13.25		
 Luk18:13	Luk18:13.t28	word	mercy	G2433	Luk18:13.25		
@@ -398,7 +398,7 @@ Luk18:18	Luk18:18.t5	word	a	G5100	None
 Luk18:18	Luk18:18.t6	word	certain	G5100	Luk18:18.03		
 Luk18:18	Luk18:18.t7	word	ruler	G758	Luk18:18.05		
 Luk18:18	Luk18:18.t8	word	asked	G1905	Luk18:18.02		
-Luk18:18	Luk18:18.t9	word	Him	G846	Luk18:18.04		
+Luk18:18	Luk18:18.t9	word	Him,	G846	Luk18:18.04		
 Luk18:18	Luk18:18.t10	word	“Good	G18	Luk18:18.08		
 Luk18:18	Luk18:18.t11	word	Teacher,	G1320	Luk18:18.07		
 Luk18:18	Luk18:18.t12	word	what	G5101	Luk18:18.09		
@@ -610,7 +610,7 @@ Luk18:29	Luk18:29.t4	word	tell	G3004	Luk18:29.06
 Luk18:29	Luk18:29.t5	word	you,”	G4771	Luk18:29.07		
 Luk18:29	Luk18:29.t6	End Text	</span>				
 Luk18:29	Luk18:29.t7	word	[Jesus]	G2036	None		
-Luk18:29	Luk18:29.t8	word	replied	G2036	Luk18:29.03		
+Luk18:29	Luk18:29.t8	word	replied,	G2036	Luk18:29.03		
 Luk18:29	Luk18:29.t9	Paragraph Start					
 Luk18:29	Luk18:29.t10	word	“no	G3762	Luk18:29.09		
 Luk18:29	Luk18:29.t11	word	one	G3762	Luk18:29.09		
@@ -792,7 +792,7 @@ Luk18:38	Luk18:38.t1	Paragraph Start
 Luk18:38	Luk18:38.t2	word	[So]	G2532	None		
 Luk18:38	Luk18:38.t3	word	he	G994	Luk18:38.02		
 Luk18:38	Luk18:38.t4	word	called	G994	Luk18:38.02		
-Luk18:38	Luk18:38.t5	word	out	G994	Luk18:38.02		
+Luk18:38	Luk18:38.t5	word	out,	G994	Luk18:38.02		
 Luk18:38	Luk18:38.t6	word	“Jesus,	G2424	Luk18:38.04		
 Luk18:38	Luk18:38.t7	word	Son	G5207	Luk18:38.05		
 Luk18:38	Luk18:38.t8	word	of	G1138	Luk18:38.06		

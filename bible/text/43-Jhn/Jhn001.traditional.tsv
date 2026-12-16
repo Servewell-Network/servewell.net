@@ -348,7 +348,7 @@ Jhn1:20	Jhn1:20.t5	word	to	G3670	Jhn1:20.02
 Jhn1:20	Jhn1:20.t6	word	confess,	G3670	Jhn1:20.02		
 Jhn1:20	Jhn1:20.t7	word	but	G2532	Jhn1:20.06		
 Jhn1:20	Jhn1:20.t8	word	openly	G3670	Jhn1:20.07		
-Jhn1:20	Jhn1:20.t9	word	declared	G3670	Jhn1:20.07		
+Jhn1:20	Jhn1:20.t9	word	declared,	G3670	Jhn1:20.07		
 Jhn1:20	Jhn1:20.t10	word	“I	G1473	Jhn1:20.09		
 Jhn1:20	Jhn1:20.t11	word	am	G1510	Jhn1:20.11		
 Jhn1:20	Jhn1:20.t12	word	not	G3756	Jhn1:20.10		
@@ -442,7 +442,7 @@ Jhn1:24	Jhn1:24.t6	word	had	G649	Jhn1:24.03
 Jhn1:24	Jhn1:24.t7	word	been	G649	Jhn1:24.03		
 Jhn1:24	Jhn1:24.t8	word	sent	G649	Jhn1:24.03		
 Jhn1:25	Jhn1:25.t1	word	asked	G2065	Jhn1:25.02		
-Jhn1:25	Jhn1:25.t2	word	him	G846	Jhn1:25.03		
+Jhn1:25	Jhn1:25.t2	word	him,	G846	Jhn1:25.03		
 Jhn1:25	Jhn1:25.t3	word	“Why	G5101	Jhn1:25.07		
 Jhn1:25	Jhn1:25.t4	word	then	G3767	Jhn1:25.08		
 Jhn1:25	Jhn1:25.t5	word	do	G907	Jhn1:25.09		
@@ -581,7 +581,7 @@ Jhn1:31	Jhn1:31.t22	word	Israel.”	G2474	Jhn1:31.09
 Jhn1:32	Jhn1:32.t1	Paragraph Start					
 Jhn1:32	Jhn1:32.t2	word	Then	G2532	Jhn1:32.01		
 Jhn1:32	Jhn1:32.t3	word	John	G2491	Jhn1:32.03		
-Jhn1:32	Jhn1:32.t4	word	testified	G3140	Jhn1:32.02		
+Jhn1:32	Jhn1:32.t4	word	testified,	G3140	Jhn1:32.02		
 Jhn1:32	Jhn1:32.t5	word	“I	G2300	Jhn1:32.06		
 Jhn1:32	Jhn1:32.t6	word	saw	G2300	Jhn1:32.06		
 Jhn1:32	Jhn1:32.t7	word	the	G3588			Jhn1:32.07
@@ -701,7 +701,7 @@ Jhn1:38	Jhn1:38.t11	word	you	G2212	Jhn1:38.12
 Jhn1:38	Jhn1:38.t12	word	want?”	G2212	Jhn1:38.12		
 Jhn1:38	Jhn1:38.t13	End Text	</span>				
 Jhn1:38	Jhn1:38.t14	word	He	G3004	Jhn1:38.09		
-Jhn1:38	Jhn1:38.t15	word	asked	G3004	Jhn1:38.09		
+Jhn1:38	Jhn1:38.t15	word	asked.	G3004	Jhn1:38.09		
 Jhn1:38	Jhn1:38.t16	Paragraph Start					
 Jhn1:38	Jhn1:38.t17	word	They	G2036	Jhn1:38.15		
 Jhn1:38	Jhn1:38.t18	word	said	G2036	Jhn1:38.15		
@@ -757,7 +757,7 @@ Jhn1:40	Jhn1:40.t10	word	two	G1417	Jhn1:40.10
 Jhn1:40	Jhn1:40.t11	word	who	G3588	Jhn1:40.03		
 Jhn1:40	Jhn1:40.t12	word	heard	G191	Jhn1:40.12		
 Jhn1:40	Jhn1:40.t13	word	John’s	G2491	Jhn1:40.14		
-Jhn1:40	Jhn1:40.t14	word	testimony	G2491	Jhn1:40.14		
+Jhn1:40	Jhn1:40.t14	word	[testimony]	G2491	Jhn1:40.14		
 Jhn1:40	Jhn1:40.t15	word	and	G2532	Jhn1:40.15		
 Jhn1:40	Jhn1:40.t16	word	followed	G190	Jhn1:40.16		
 Jhn1:40	Jhn1:40.t17	word	[Jesus].	G846	None		
@@ -861,7 +861,7 @@ Jhn1:45	Jhn1:45.t15	word	about	G1125	Jhn1:45.09
 Jhn1:45	Jhn1:45.t16	word	in	G1722	Jhn1:45.11		
 Jhn1:45	Jhn1:45.t17	word	the	G3588			Jhn1:45.03+Jhn1:45.12+Jhn1:45.15+Jhn1:45.19+Jhn1:45.21+Jhn1:45.23
 Jhn1:45	Jhn1:45.t18	word	Law,	G3551	Jhn1:45.13		
-Jhn1:45	Jhn1:45.t19	word	the	G2532			Jhn1:45.03+Jhn1:45.12+Jhn1:45.15+Jhn1:45.19+Jhn1:45.21+Jhn1:45.23
+Jhn1:45	Jhn1:45.t19	word	[the	G2532			Jhn1:45.03+Jhn1:45.12+Jhn1:45.15+Jhn1:45.19+Jhn1:45.21+Jhn1:45.23
 Jhn1:45	Jhn1:45.t20	word	One]	G2532	None		
 Jhn1:45	Jhn1:45.t21	word	the	G3588			Jhn1:45.03+Jhn1:45.12+Jhn1:45.15+Jhn1:45.19+Jhn1:45.21+Jhn1:45.23
 Jhn1:45	Jhn1:45.t22	word	prophets	G4396	Jhn1:45.16		
@@ -893,7 +893,7 @@ Jhn1:47	Jhn1:47.t2	word	[When]	G2424	None
 Jhn1:47	Jhn1:47.t3	word	Jesus	G2424	Jhn1:47.03		
 Jhn1:47	Jhn1:47.t4	word	saw	G3708	Jhn1:47.01		
 Jhn1:47	Jhn1:47.t5	word	Nathanael	G3482	Jhn1:47.05		
-Jhn1:47	Jhn1:47.t6	word	approaching	G2064	Jhn1:47.06		
+Jhn1:47	Jhn1:47.t6	word	approaching,	G2064	Jhn1:47.06		
 Jhn1:47	Jhn1:47.t7	word	He	G3004	Jhn1:47.10		
 Jhn1:47	Jhn1:47.t8	word	said	G3004	Jhn1:47.10		
 Jhn1:47	Jhn1:47.t9	word	of	G4012	Jhn1:47.11		
@@ -921,7 +921,7 @@ Jhn1:48	Jhn1:48.t7	word	Nathanael	G3482	Jhn1:48.03
 Jhn1:48	Jhn1:48.t8	word	asked.	G3004	Jhn1:48.01		
 Jhn1:48	Jhn1:48.t9	Paragraph Start					
 Jhn1:48	Jhn1:48.t10	word	Jesus	G2424	Jhn1:48.09		
-Jhn1:48	Jhn1:48.t11	word	replied	G611	Jhn1:48.07		
+Jhn1:48	Jhn1:48.t11	word	replied,	G611	Jhn1:48.07		
 Jhn1:48	Jhn1:48.t12	Paragraph Start					
 Jhn1:48	Jhn1:48.t13	word	“Before	G4253	Jhn1:48.13		
 Jhn1:48	Jhn1:48.t14	word	Philip	G5376	Jhn1:48.16		
@@ -938,7 +938,7 @@ Jhn1:48	Jhn1:48.t24	End Text	</span>
 Jhn1:49	Jhn1:49.t1	Paragraph Start					
 Jhn1:49	Jhn1:49.t2	word	“Rabbi,”	G4461	Jhn1:49.06		
 Jhn1:49	Jhn1:49.t3	word	Nathanael	G3482	Jhn1:49.03		
-Jhn1:49	Jhn1:49.t4	word	answered	G611	Jhn1:49.01		
+Jhn1:49	Jhn1:49.t4	word	answered,	G611	Jhn1:49.01		
 Jhn1:49	Jhn1:49.t5	word	“You	G4771	Jhn1:49.07		
 Jhn1:49	Jhn1:49.t6	word	are	G1510	Jhn1:49.08		
 Jhn1:49	Jhn1:49.t7	word	the	G3588			Jhn1:49.09+Jhn1:49.11+Jhn1:49.14+Jhn1:49.17

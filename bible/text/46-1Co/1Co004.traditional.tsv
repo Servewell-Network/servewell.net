@@ -35,7 +35,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co4:3	1Co4:3.t3	word	care	G1510	1Co4:3.05		
 1Co4:3	1Co4:3.t4	word	very	G1510	1Co4:3.05		
 1Co4:3	1Co4:3.t5	word	little,	G1510	1Co4:3.05		
-1Co4:3	1Co4:3.t6	word	however	G1161	1Co4:3.02		
+1Co4:3	1Co4:3.t6	word	however,	G1161	1Co4:3.02		
 1Co4:3	1Co4:3.t7	word	if	G2443	1Co4:3.06		
 1Co4:3	1Co4:3.t8	word	I	G350	1Co4:3.09		
 1Co4:3	1Co4:3.t9	word	am	G350	1Co4:3.09		
@@ -101,7 +101,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co4:5	1Co4:5.t27	word	the	G3588			1Co4:5.10+1Co4:5.15+1Co4:5.17+1Co4:5.21+1Co4:5.23+1Co4:5.27+1Co4:5.32
 1Co4:5	1Co4:5.t28	word	motives	G1012	1Co4:5.22		
 1Co4:5	1Co4:5.t29	word	of	G3588	1Co4:5.23		
-1Co4:5	1Co4:5.t30	word	men’s	G3588	1Co4:5.23		
+1Co4:5	1Co4:5.t30	word	[men’s]	G3588	1Co4:5.23		
 1Co4:5	1Co4:5.t31	word	hearts.	G2588	1Co4:5.24		
 1Co4:5	1Co4:5.t32	word	At	G5119	1Co4:5.26		
 1Co4:5	1Co4:5.t33	word	that	G5119	1Co4:5.26		
@@ -157,7 +157,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co4:7	1Co4:7.t3	word	makes	G1252	1Co4:7.04		
 1Co4:7	1Co4:7.t4	word	you	G1252	1Co4:7.03		
 1Co4:7	1Co4:7.t5	word	so	G1252	1Co4:7.04		
-1Co4:7	1Co4:7.t6	word	superior	G1252	1Co4:7.04		
+1Co4:7	1Co4:7.t6	word	superior?	G1252	1Co4:7.04		
 1Co4:7	1Co4:7.t7	word	What	G5101	1Co4:7.05		
 1Co4:7	1Co4:7.t8	word	do	G2192	1Co4:7.07		
 1Co4:7	1Co4:7.t9	word	you	G2192	1Co4:7.07		
@@ -229,11 +229,11 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co4:9	1Co4:9.t12	word	at	G2078	1Co4:9.09		
 1Co4:9	1Co4:9.t13	word	the	G2078			1Co4:9.04+1Co4:9.07+1Co4:9.16
 1Co4:9	1Co4:9.t14	word	end	G2078	1Co4:9.09		
-1Co4:9	1Co4:9.t15	word	of	G2078	1Co4:9.09		
+1Co4:9	1Co4:9.t15	word	[of	G2078	1Co4:9.09		
 1Co4:9	1Co4:9.t16	word	the	G2078			1Co4:9.04+1Co4:9.07+1Co4:9.16
-1Co4:9	1Co4:9.t17	word	procession	G2078	1Co4:9.09		
+1Co4:9	1Co4:9.t17	word	procession],	G2078	1Co4:9.09		
 1Co4:9	1Co4:9.t18	word	like	G5613	1Co4:9.11		
-1Co4:9	1Co4:9.t19	word	prisoners	G1935	1Co4:9.12		
+1Co4:9	1Co4:9.t19	word	[prisoners]	G1935	1Co4:9.12		
 1Co4:9	1Co4:9.t20	word	appointed	G1935	1Co4:9.12		
 1Co4:9	1Co4:9.t21	word	for	G1935	1Co4:9.12		
 1Co4:9	1Co4:9.t22	word	death.	G1935	1Co4:9.12		

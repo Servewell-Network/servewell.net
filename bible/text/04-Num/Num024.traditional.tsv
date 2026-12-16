@@ -186,7 +186,7 @@ Num24:8	Num24:8.t10	word	strength	H8443	Num24:8.7
 Num24:8	Num24:8.t11	word	like	H7214	Num24:8.8		
 Num24:8	Num24:8.t12	word	a	H7214	None		
 Num24:8	Num24:8.t13	word	wild	H7214	Num24:8.8		
-Num24:8	Num24:8.t14	word	ox	H7214	Num24:8.8		
+Num24:8	Num24:8.t14	word	ox,	H7214	Num24:8.8		
 Num24:8	Num24:8.t15	Paragraph Start					
 Num24:8	Num24:8.t16	word	to	H398	Num24:8.11		
 Num24:8	Num24:8.t17	word	devour	H398	Num24:8.11		
@@ -271,7 +271,7 @@ Num24:10	Num24:10.t33	word	[them]	H1288	None
 Num24:10	Num24:10.t34	word	these	H2088	Num24:10.31		
 Num24:10	Num24:10.t35	word	three	H7969	Num24:10.32		
 Num24:10	Num24:10.t36	word	times.	H6471	Num24:10.33		
-Num24:11	Num24:11.t1	word	Therefore	H1272	Num24:11.2		
+Num24:11	Num24:11.t1	word	Therefore,	H1272	Num24:11.2		
 Num24:11	Num24:11.t2	word	flee	H1272	Num24:11.3		
 Num24:11	Num24:11.t3	word	at	H6258	Num24:11.2		
 Num24:11	Num24:11.t4	word	once	H6258	Num24:11.2		

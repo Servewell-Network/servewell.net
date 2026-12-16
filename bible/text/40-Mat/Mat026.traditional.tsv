@@ -163,7 +163,7 @@ Mat26:10	Mat26:10.t2	word	Aware	G1097	Mat26:10.01
 Mat26:10	Mat26:10.t3	word	of	G1097	Mat26:10.01		
 Mat26:10	Mat26:10.t4	word	this,	G1097	Mat26:10.01		
 Mat26:10	Mat26:10.t5	word	Jesus	G2424	Mat26:10.04		
-Mat26:10	Mat26:10.t6	word	asked	G2036	Mat26:10.05		
+Mat26:10	Mat26:10.t6	word	asked,	G2036	Mat26:10.05		
 Mat26:10	Mat26:10.t7	Paragraph Start					
 Mat26:10	Mat26:10.t8	word	“Why	G5101	Mat26:10.07		
 Mat26:10	Mat26:10.t9	word	are	G3930	Mat26:10.09		
@@ -399,7 +399,7 @@ Mat26:21	Mat26:21.t10	Paragraph Start
 Mat26:21	Mat26:21.t11	word	“Truly	G281	Mat26:21.05		
 Mat26:21	Mat26:21.t12	word	I	G3004	Mat26:21.06		
 Mat26:21	Mat26:21.t13	word	tell	G3004	Mat26:21.06		
-Mat26:21	Mat26:21.t14	word	you	G4771	Mat26:21.07		
+Mat26:21	Mat26:21.t14	word	you,	G4771	Mat26:21.07		
 Mat26:21	Mat26:21.t15	word	one	G1520	Mat26:21.09		
 Mat26:21	Mat26:21.t16	word	of	G1537	Mat26:21.10		
 Mat26:21	Mat26:21.t17	word	you	G4771	Mat26:21.11		
@@ -627,7 +627,7 @@ Mat26:31	Mat26:31.t6	word	said	G3004	Mat26:31.02
 Mat26:31	Mat26:31.t7	word	to	G846	Mat26:31.03		
 Mat26:31	Mat26:31.t8	word	them,	G846	Mat26:31.03		
 Mat26:31	Mat26:31.t9	Paragraph Start					
-Mat26:31	Mat26:31.t10	word	This	G3778	Mat26:31.14		
+Mat26:31	Mat26:31.t10	word	“This	G3778	Mat26:31.14		
 Mat26:31	Mat26:31.t11	word	very	G3588	Mat26:31.12		
 Mat26:31	Mat26:31.t12	word	night	G3571	Mat26:31.13		
 Mat26:31	Mat26:31.t13	word	you	G4771	Mat26:31.07		
@@ -699,9 +699,9 @@ Mat26:34	Mat26:34.t4	word	tell	G3004	Mat26:34.06
 Mat26:34	Mat26:34.t5	word	you,”	G4771	Mat26:34.07		
 Mat26:34	Mat26:34.t6	End Text	</span>				
 Mat26:34	Mat26:34.t7	word	Jesus	G2424	Mat26:34.04		
-Mat26:34	Mat26:34.t8	word	declared	G5346	Mat26:34.01		
+Mat26:34	Mat26:34.t8	word	declared,	G5346	Mat26:34.01		
 Mat26:34	Mat26:34.t9	Paragraph Start					
-Mat26:34	Mat26:34.t10	word	this	G3778	Mat26:34.10		
+Mat26:34	Mat26:34.t10	word	“this	G3778	Mat26:34.10		
 Mat26:34	Mat26:34.t11	word	very	G3588	Mat26:34.03		
 Mat26:34	Mat26:34.t12	word	night,	G3571	Mat26:34.12		
 Mat26:34	Mat26:34.t13	word	before	G4250	Mat26:34.13		
@@ -717,7 +717,7 @@ Mat26:34	Mat26:34.t22	word	times.”	G5151	Mat26:34.16
 Mat26:34	Mat26:34.t23	End Text	</span>				
 Mat26:35	Mat26:35.t1	Paragraph Start					
 Mat26:35	Mat26:35.t2	word	Peter	G4074	Mat26:35.04		
-Mat26:35	Mat26:35.t3	word	replied	G3004	Mat26:35.01		
+Mat26:35	Mat26:35.t3	word	replied,	G3004	Mat26:35.01		
 Mat26:35	Mat26:35.t4	word	“Even	G2579	Mat26:35.05		
 Mat26:35	Mat26:35.t5	word	if	G2579	Mat26:35.05		
 Mat26:35	Mat26:35.t6	word	I	G1163	Mat26:35.14		
@@ -823,7 +823,7 @@ Mat26:39	Mat26:39.t6	word	He	G4098	Mat26:39.04
 Mat26:39	Mat26:39.t7	word	fell	G4098	Mat26:39.04		
 Mat26:39	Mat26:39.t8	word	facedown	G4383	Mat26:39.06		
 Mat26:39	Mat26:39.t9	word	[and]	G4336	None		
-Mat26:39	Mat26:39.t10	word	prayed	G4336	Mat26:39.08		
+Mat26:39	Mat26:39.t10	word	prayed,	G4336	Mat26:39.08		
 Mat26:39	Mat26:39.t11	Paragraph Start					
 Mat26:39	Mat26:39.t12	word	“My	G1473	Mat26:39.18		
 Mat26:39	Mat26:39.t13	word	Father,	G3962	Mat26:39.11		
@@ -859,7 +859,7 @@ Mat26:40	Mat26:40.t9	word	found	G2147	Mat26:40.07
 Mat26:40	Mat26:40.t10	word	them	G846	Mat26:40.08		
 Mat26:40	Mat26:40.t11	word	sleeping.	G2518	Mat26:40.09		
 Mat26:40	Mat26:40.t12	Paragraph Start					
-Mat26:40	Mat26:40.t13	word	Were	G2480	Mat26:40.16		
+Mat26:40	Mat26:40.t13	word	“Were	G2480	Mat26:40.16		
 Mat26:40	Mat26:40.t14	word	you	G2480	Mat26:40.16		
 Mat26:40	Mat26:40.t15	word	not	G2480	Mat26:40.16		
 Mat26:40	Mat26:40.t16	word	able	G2480	Mat26:40.16		
@@ -906,7 +906,7 @@ Mat26:42	Mat26:42.t5	word	He	G565	Mat26:42.04
 Mat26:42	Mat26:42.t6	word	went	G565	Mat26:42.04		
 Mat26:42	Mat26:42.t7	word	away	G565	Mat26:42.04		
 Mat26:42	Mat26:42.t8	word	[and]	G4336	None		
-Mat26:42	Mat26:42.t9	word	prayed	G4336	Mat26:42.05		
+Mat26:42	Mat26:42.t9	word	prayed,	G4336	Mat26:42.05		
 Mat26:42	Mat26:42.t10	Paragraph Start					
 Mat26:42	Mat26:42.t11	word	“My	G1473	Mat26:42.17		
 Mat26:42	Mat26:42.t12	word	Father,	G3962	Mat26:42.07		
@@ -964,7 +964,7 @@ Mat26:45	Mat26:45.t4	word	to	G4314	Mat26:45.03
 Mat26:45	Mat26:45.t5	word	the	G3588			Mat26:45.04+Mat26:45.11+Mat26:45.17+Mat26:45.20+Mat26:45.22
 Mat26:45	Mat26:45.t6	word	disciples	G3101	Mat26:45.05		
 Mat26:45	Mat26:45.t7	word	and	G2532	Mat26:45.07		
-Mat26:45	Mat26:45.t8	word	said	G3004	Mat26:45.08		
+Mat26:45	Mat26:45.t8	word	said,	G3004	Mat26:45.08		
 Mat26:45	Mat26:45.t9	Paragraph Start					
 Mat26:45	Mat26:45.t10	word	“Are	G2518	Mat26:45.10		
 Mat26:45	Mat26:45.t11	word	you	G2518	Mat26:45.10		
@@ -1006,7 +1006,7 @@ Mat26:47	Mat26:47.t4	word	While	G2532	Mat26:47.01
 Mat26:47	Mat26:47.t5	word	[Jesus]	G846	None		
 Mat26:47	Mat26:47.t6	word	was	G2980	Mat26:47.04		
 Mat26:47	Mat26:47.t7	word	still	G2980	Mat26:47.04		
-Mat26:47	Mat26:47.t8	word	speaking	G2980	Mat26:47.04		
+Mat26:47	Mat26:47.t8	word	speaking,	G2980	Mat26:47.04		
 Mat26:47	Mat26:47.t9	word	Judas,	G2455	Mat26:47.06		
 Mat26:47	Mat26:47.t10	word	one	G1520	Mat26:47.07		
 Mat26:47	Mat26:47.t11	word	of	G3588	Mat26:47.08		
@@ -1067,7 +1067,7 @@ Mat26:50	Mat26:50.t1	Paragraph Start
 Mat26:50	Mat26:50.t2	word	“Friend,”	G2083	Mat26:50.06		
 Mat26:50	Mat26:50.t3	End Text	</span>				
 Mat26:50	Mat26:50.t4	word	Jesus	G2424	Mat26:50.03		
-Mat26:50	Mat26:50.t5	word	replied	G2036	Mat26:50.04		
+Mat26:50	Mat26:50.t5	word	replied,	G2036	Mat26:50.04		
 Mat26:50	Mat26:50.t6	Paragraph Start					
 Mat26:50	Mat26:50.t7	word	“[do]	G3739	None		
 Mat26:50	Mat26:50.t8	word	what	G3739	Mat26:50.08		
@@ -1487,7 +1487,7 @@ Mat26:66	Mat26:66.t2	word	{do}	G4771	None
 Mat26:66	Mat26:66.t3	word	you	G4771	Mat26:66.02		
 Mat26:66	Mat26:66.t4	word	think?”	G1380	Mat26:66.03		
 Mat26:66	Mat26:66.t5	Paragraph Start					
-Mat26:66	Mat26:66.t6	word	He	G1777	Mat26:66.08		
+Mat26:66	Mat26:66.t6	word	“He	G1777	Mat26:66.08		
 Mat26:66	Mat26:66.t7	word	deserves	G1777	Mat26:66.08		
 Mat26:66	Mat26:66.t8	word	to	G2288	Mat26:66.09		
 Mat26:66	Mat26:66.t9	word	die,”	G2288	Mat26:66.09		
@@ -1518,7 +1518,7 @@ Mat26:68	Mat26:68.t9	word	You?”	G4771	Mat26:68.09
 Mat26:69	Mat26:69.t1	Heading	Peter Denies Jesus				
 Mat26:69	Mat26:69.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../mark/14.htm#66|>Mark 14:66–72</a>; <a href =|../luke/22.htm#54|>Luke 22:54–62</a>; <a href =|../john/18.htm#15|>John 18:15–18</a>)</span>				
 Mat26:69	Mat26:69.t3	Paragraph Start					
-Mat26:69	Mat26:69.t4	word	Meanwhile	G1161	Mat26:69.02		
+Mat26:69	Mat26:69.t4	word	Meanwhile,	G1161	Mat26:69.02		
 Mat26:69	Mat26:69.t5	word	Peter	G4074	Mat26:69.03		
 Mat26:69	Mat26:69.t6	word	was	G2521	Mat26:69.04		
 Mat26:69	Mat26:69.t7	word	sitting	G2521	Mat26:69.04		
@@ -1550,8 +1550,8 @@ Mat26:70	Mat26:70.t4	word	denied	G720	Mat26:70.03
 Mat26:70	Mat26:70.t5	word	[it]	G720	None		
 Mat26:70	Mat26:70.t6	word	before	G1715	Mat26:70.04		
 Mat26:70	Mat26:70.t7	word	[them]	G3956	None		
-Mat26:70	Mat26:70.t8	word	all	G3956	Mat26:70.06		
-Mat26:70	Mat26:70.t9	word	I	G1492	Mat26:70.09		
+Mat26:70	Mat26:70.t8	word	all:	G3956	Mat26:70.06		
+Mat26:70	Mat26:70.t9	word	“I	G1492	Mat26:70.09		
 Mat26:70	Mat26:70.t10	word	do	G1492	Mat26:70.07		
 Mat26:70	Mat26:70.t11	word	not	G1492	Mat26:70.08		
 Mat26:70	Mat26:70.t12	word	know	G1492	Mat26:70.09		
@@ -1595,8 +1595,8 @@ Mat26:72	Mat26:72.t5	word	denied	G720	Mat26:72.03
 Mat26:72	Mat26:72.t6	word	[it]	G720	None		
 Mat26:72	Mat26:72.t7	word	with	G3326	Mat26:72.04		
 Mat26:72	Mat26:72.t8	word	an	G3727			Mat26:72.09
-Mat26:72	Mat26:72.t9	word	oath	G3727	Mat26:72.05		
-Mat26:72	Mat26:72.t10	word	I	G1492	Mat26:72.08		
+Mat26:72	Mat26:72.t9	word	oath:	G3727	Mat26:72.05		
+Mat26:72	Mat26:72.t10	word	“I	G1492	Mat26:72.08		
 Mat26:72	Mat26:72.t11	word	do	G1492	Mat26:72.08		
 Mat26:72	Mat26:72.t12	word	not	G1492	Mat26:72.07		
 Mat26:72	Mat26:72.t13	word	know	G1492	Mat26:72.08		
@@ -1638,8 +1638,8 @@ Mat26:74	Mat26:74.t7	word	curse	G2653	Mat26:74.03
 Mat26:74	Mat26:74.t8	word	and	G2532	Mat26:74.04		
 Mat26:74	Mat26:74.t9	word	swear	G3660	Mat26:74.05		
 Mat26:74	Mat26:74.t10	word	[to	G3660	None		
-Mat26:74	Mat26:74.t11	word	them]	G3660	None		
-Mat26:74	Mat26:74.t12	word	I	G1492	Mat26:74.08		
+Mat26:74	Mat26:74.t11	word	them],	G3660	None		
+Mat26:74	Mat26:74.t12	word	“I	G1492	Mat26:74.08		
 Mat26:74	Mat26:74.t13	word	do	G1492	Mat26:74.08		
 Mat26:74	Mat26:74.t14	word	not	G1492	Mat26:74.07		
 Mat26:74	Mat26:74.t15	word	know	G1492	Mat26:74.08		

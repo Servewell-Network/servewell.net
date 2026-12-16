@@ -61,7 +61,7 @@ Act10:3	Act10:3.t20	word	came	G1525	Act10:3.14
 Act10:3	Act10:3.t21	word	to	G4314	Act10:3.15		
 Act10:3	Act10:3.t22	word	him	G846	Act10:3.16		
 Act10:3	Act10:3.t23	word	and	G2532	Act10:3.17		
-Act10:3	Act10:3.t24	word	said	G2036	Act10:3.18		
+Act10:3	Act10:3.t24	word	said,	G2036	Act10:3.18		
 Act10:3	Act10:3.t25	word	“Cornelius!”	G2883	Act10:3.20		
 Act10:4	Act10:4.t1	Paragraph Start					
 Act10:4	Act10:4.t2	word	[Cornelius]	G816	None		
@@ -79,7 +79,7 @@ Act10:4	Act10:4.t13	word	Lord?”	G2962	Act10:4.11
 Act10:4	Act10:4.t14	Paragraph Start					
 Act10:4	Act10:4.t15	word	[The	G2036	None		
 Act10:4	Act10:4.t16	word	angel]	G2036	None		
-Act10:4	Act10:4.t17	word	answered	G2036	Act10:4.12		
+Act10:4	Act10:4.t17	word	answered,	G2036	Act10:4.12		
 Act10:4	Act10:4.t18	word	“Your	G4771	Act10:4.17		
 Act10:4	Act10:4.t19	word	prayers	G4335	Act10:4.16		
 Act10:4	Act10:4.t20	word	and	G2532	Act10:4.18		
@@ -92,7 +92,7 @@ Act10:4	Act10:4.t26	word	ascended	G305	Act10:4.22
 Act10:4	Act10:4.t27	word	as	G1519	Act10:4.23		
 Act10:4	Act10:4.t28	word	a	G3422			Act10:4.01+Act10:4.15+Act10:4.19+Act10:4.26
 Act10:4	Act10:4.t29	word	memorial	G3422	Act10:4.24		
-Act10:4	Act10:4.t30	word	offering	G3422	Act10:4.24		
+Act10:4	Act10:4.t30	word	[offering]	G3422	Act10:4.24		
 Act10:4	Act10:4.t31	word	before	G1715	Act10:4.25		
 Act10:4	Act10:4.t32	word	God.	G2316	Act10:4.27		
 Act10:5	Act10:5.t1	word	Now	G3568	Act10:5.02		
@@ -267,7 +267,7 @@ Act10:14	Act10:14.t2	word	“No,	G3365	Act10:14.05
 Act10:14	Act10:14.t3	word	Lord!”	G2962	Act10:14.06		
 Act10:14	Act10:14.t4	word	Peter	G4074	Act10:14.03		
 Act10:14	Act10:14.t5	word	answered.	G2036	Act10:14.04		
-Act10:14	Act10:14.t6	word	I	G5315	Act10:14.09		
+Act10:14	Act10:14.t6	word	“I	G5315	Act10:14.09		
 Act10:14	Act10:14.t7	word	have	G5315	Act10:14.09		
 Act10:14	Act10:14.t8	word	never	G5315	Act10:14.09		
 Act10:14	Act10:14.t9	word	eaten	G5315	Act10:14.09		
@@ -286,7 +286,7 @@ Act10:15	Act10:15.t7	word	a	G1208			Act10:15.09
 Act10:15	Act10:15.t8	word	second	G1208	Act10:15.05		
 Act10:15	Act10:15.t9	word	time:	G1208	Act10:15.05		
 Act10:15	Act10:15.t10	Paragraph Start					
-Act10:15	Act10:15.t11	word	Do	G2840	Act10:15.14		
+Act10:15	Act10:15.t11	word	“Do	G2840	Act10:15.14		
 Act10:15	Act10:15.t12	word	not	G2840	Act10:15.14		
 Act10:15	Act10:15.t13	word	call	G2840	Act10:15.14		
 Act10:15	Act10:15.t14	word	anything	G2840	Act10:15.14		
@@ -325,7 +325,7 @@ Act10:17	Act10:17.t8	word	the	G1510			Act10:17.06+Act10:17.11+Act10:17.17+Act10:
 Act10:17	Act10:17.t9	word	meaning	G1510	Act10:17.10		
 Act10:17	Act10:17.t10	word	of	G3588	Act10:17.28		
 Act10:17	Act10:17.t11	word	the	G3588			Act10:17.06+Act10:17.11+Act10:17.17+Act10:17.19+Act10:17.22+Act10:17.25+Act10:17.27+Act10:17.31
-Act10:17	Act10:17.t12	word	vision	G3705	Act10:17.12		
+Act10:17	Act10:17.t12	word	vision,	G3705	Act10:17.12		
 Act10:17	Act10:17.t13	word	the	G3588			Act10:17.06+Act10:17.11+Act10:17.17+Act10:17.19+Act10:17.22+Act10:17.25+Act10:17.27+Act10:17.31
 Act10:17	Act10:17.t14	word	men	G435	Act10:17.18		
 Act10:17	Act10:17.t15	word	sent	G649	Act10:17.20		
@@ -415,9 +415,9 @@ Act10:22	Act10:22.t1	Paragraph Start
 Act10:22	Act10:22.t2	word	“Cornelius	G2883	Act10:22.04		
 Act10:22	Act10:22.t3	word	[the]	G1543	None		
 Act10:22	Act10:22.t4	word	centurion	G1543	Act10:22.05		
-Act10:22	Act10:22.t5	word	has	G1543	Act10:22.05		
+Act10:22	Act10:22.t5	word	[has	G1543	Act10:22.05		
 Act10:22	Act10:22.t6	word	sent	G1543	Act10:22.05		
-Act10:22	Act10:22.t7	word	us	G1543	Act10:22.05		
+Act10:22	Act10:22.t7	word	us],”	G1543	Act10:22.05		
 Act10:22	Act10:22.t8	word	they	G2036	Act10:22.03		
 Act10:22	Act10:22.t9	word	said.	G2036	Act10:22.03		
 Act10:22	Act10:22.t10	word	“[He	G1342	None		

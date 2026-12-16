@@ -1,7 +1,7 @@
 verse	id	kind	text	strongs	morpheme	resolved	candidates
 Rev3:1	Rev3:1.t1	Heading	To the Church in Sardis				
 Rev3:1	Rev3:1.t2	Paragraph Start					
-Rev3:1	Rev3:1.t3	word	To	G3588	Rev3:1.02		
+Rev3:1	Rev3:1.t3	word	[“]To	G3588	Rev3:1.02		
 Rev3:1	Rev3:1.t4	word	the	G3588			Rev3:1.02+Rev3:1.04+Rev3:1.11+Rev3:1.13+Rev3:1.16+Rev3:1.19+Rev3:1.24+Rev3:1.27
 Rev3:1	Rev3:1.t5	word	angel	G32	Rev3:1.03		
 Rev3:1	Rev3:1.t6	word	of	G3588	Rev3:1.04		
@@ -387,7 +387,7 @@ Rev3:12	Rev3:12.t18	word	will	G1831	Rev3:12.16
 Rev3:12	Rev3:12.t19	word	never	G1831	Rev3:12.16		
 Rev3:12	Rev3:12.t20	word	again	G1831	Rev3:12.16		
 Rev3:12	Rev3:12.t21	word	leave	G1831	Rev3:12.16		
-Rev3:12	Rev3:12.t22	word	[it]	G1831	None		
+Rev3:12	Rev3:12.t22	word	[it].	G1831	None		
 Rev3:12	Rev3:12.t23	word	Upon	G1909	Rev3:12.20		
 Rev3:12	Rev3:12.t24	word	him	G846	Rev3:12.21		
 Rev3:12	Rev3:12.t25	word	I	G1125	Rev3:12.19		

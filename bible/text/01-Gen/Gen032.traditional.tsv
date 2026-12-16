@@ -365,7 +365,7 @@ Gen32:16	Gen32:16.t20	word	some	H7305	Gen32:16.24
 Gen32:16	Gen32:16.t21	word	distance	H7305	Gen32:16.24		
 Gen32:16	Gen32:16.t22	word	between	H996	Gen32:16.26		
 Gen32:16	Gen32:16.t23	word	the	H5739	None		
-Gen32:16	Gen32:16.t24	word	herds	H5739	Gen32:16.27		
+Gen32:16	Gen32:16.t24	word	herds.”	H5739	Gen32:16.27		
 Gen32:17	Gen32:17.t1	Paragraph Start					
 Gen32:17	Gen32:17.t2	word	He	H6680	Gen32:17.2		
 Gen32:17	Gen32:17.t3	word	instructed	H6680	Gen32:17.2		
@@ -550,7 +550,7 @@ Gen32:23	Gen32:23.t10	word	along	H834	Gen32:23.15
 Gen32:23	Gen32:23.t11	word	with	H834	Gen32:23.15		
 Gen32:23	Gen32:23.t12	word	all	H834	Gen32:23.15		
 Gen32:23	Gen32:23.t13	word	his	H834	Gen32:23.15		
-Gen32:23	Gen32:23.t14	word	possessions	H834	Gen32:23.15		
+Gen32:23	Gen32:23.t14	word	possessions.	H834	Gen32:23.15		
 Gen32:24	Gen32:24.t1	Paragraph Start					
 Gen32:24	Gen32:24.t2	word	So	H3290	Gen32:24.1		
 Gen32:24	Gen32:24.t3	word	Jacob	H3290	Gen32:24.3		
@@ -601,7 +601,7 @@ Gen32:26	Gen32:26.t7	word	go,	H7971	Gen32:26.3
 Gen32:26	Gen32:26.t8	word	for	H3588	Gen32:26.5		
 Gen32:26	Gen32:26.t9	word	it	H5927	Gen32:26.6		
 Gen32:26	Gen32:26.t10	word	is	H5927	Gen32:26.6		
-Gen32:26	Gen32:26.t11	word	daybreak	H5927	Gen32:26.6		
+Gen32:26	Gen32:26.t11	word	daybreak.”	H5927	Gen32:26.6		
 Gen32:26	Gen32:26.t12	Paragraph Start					
 Gen32:26	Gen32:26.t13	word	But	H559	Gen32:26.9		
 Gen32:26	Gen32:26.t14	word	Jacob	H559	Gen32:26.10		

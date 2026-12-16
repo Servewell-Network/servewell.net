@@ -16,7 +16,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ti2:1	1Ti2:1.t15	word	be	G4160	1Ti2:1.05		
 1Ti2:1	1Ti2:1.t16	word	offered	G4160	1Ti2:1.05		
 1Ti2:1	1Ti2:1.t17	word	for	G5228	1Ti2:1.10		
-1Ti2:1	1Ti2:1.t18	word	everyone	G3956	1Ti2:1.04		
+1Ti2:1	1Ti2:1.t18	word	everyone—	G3956	1Ti2:1.04		
 1Ti2:2	1Ti2:2.t1	word	for	G5228	1Ti2:2.01		
 1Ti2:2	1Ti2:2.t2	word	kings	G935	1Ti2:2.02		
 1Ti2:2	1Ti2:2.t3	word	and	G2532	1Ti2:2.03		
@@ -132,8 +132,8 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ti2:7	1Ti2:7.t28	word	am]	G3756	None		
 1Ti2:7	1Ti2:7.t29	word	not	G3756	1Ti2:7.12		
 1Ti2:7	1Ti2:7.t30	word	lying	G5574	1Ti2:7.13		
-1Ti2:7	1Ti2:7.t31	word	about	G5574	1Ti2:7.13		
-1Ti2:7	1Ti2:7.t32	word	anything.	G5574	1Ti2:7.13		
+1Ti2:7	1Ti2:7.t31	word	[about	G5574	1Ti2:7.13		
+1Ti2:7	1Ti2:7.t32	word	anything].	G5574	1Ti2:7.13		
 1Ti2:8	1Ti2:8.t1	word	Therefore	G3767	1Ti2:8.02		
 1Ti2:8	1Ti2:8.t2	word	I	G1014	1Ti2:8.01		
 1Ti2:8	1Ti2:8.t3	word	want	G1014	1Ti2:8.01		

@@ -104,23 +104,23 @@ Num35:5	Num35:5.t11	word	the	H5892	Num35:5.43
 Num35:5	Num35:5.t12	word	city	H5892	Num35:5.6		
 Num35:5	Num35:5.t13	word	on	H6924	Num35:5.11		
 Num35:5	Num35:5.t14	word	the	H6924			Num35:5.43+Num35:5.52
-Num35:5	Num35:5.t15	word	east	H6924	Num35:5.11		
+Num35:5	Num35:5.t15	word	east,	H6924	Num35:5.11		
 Num35:5	Num35:5.t16	word	two	H505	Num35:5.22		
 Num35:5	Num35:5.t17	word	thousand	H505	Num35:5.22		
 Num35:5	Num35:5.t18	word	on	H5045	Num35:5.21		
 Num35:5	Num35:5.t19	word	the	H5045			Num35:5.43+Num35:5.52
-Num35:5	Num35:5.t20	word	south	H5045	Num35:5.21		
+Num35:5	Num35:5.t20	word	south,	H5045	Num35:5.21		
 Num35:5	Num35:5.t21	word	two	H505	Num35:5.32		
 Num35:5	Num35:5.t22	word	thousand	H505	Num35:5.32		
 Num35:5	Num35:5.t23	word	on	H3220	Num35:5.30		
 Num35:5	Num35:5.t24	word	the	H3220			Num35:5.43+Num35:5.52
-Num35:5	Num35:5.t25	word	west	H3220	Num35:5.30		
+Num35:5	Num35:5.t25	word	west,	H3220	Num35:5.30		
 Num35:5	Num35:5.t26	word	[and]	H505	None		
 Num35:5	Num35:5.t27	word	two	H505	Num35:5.39		
 Num35:5	Num35:5.t28	word	thousand	H505	Num35:5.39		
 Num35:5	Num35:5.t29	word	on	H6828	Num35:5.38		
 Num35:5	Num35:5.t30	word	the	H6828			Num35:5.43+Num35:5.52
-Num35:5	Num35:5.t31	word	north	H6828	Num35:5.38		
+Num35:5	Num35:5.t31	word	north,	H6828	Num35:5.38		
 Num35:5	Num35:5.t32	word	with	H5892	Num35:5.44		
 Num35:5	Num35:5.t33	word	the	H5892	Num35:5.52		
 Num35:5	Num35:5.t34	word	city	H5892	Num35:5.44		
@@ -181,7 +181,7 @@ Num35:7	Num35:7.t8	word	the	H3881			Num35:7.3
 Num35:7	Num35:7.t9	word	Levites	H3881	Num35:7.8		
 Num35:7	Num35:7.t10	word	[will	H705	None		
 Num35:7	Num35:7.t11	word	be]	H705	None		
-Num35:7	Num35:7.t12	word	forty-eight	H705	Num35:7.9		
+Num35:7	Num35:7.t12	word	forty-eight,	H705	Num35:7.9		
 Num35:7	Num35:7.t13	word	with	H853	Num35:7.14		
 Num35:7	Num35:7.t14	word	their	H853	Num35:7.19		
 Num35:7	Num35:7.t15	word	corresponding	H853	Num35:7.14		
@@ -390,7 +390,7 @@ Num35:17	Num35:17.t8	word	a	H68			Num35:17.19
 Num35:17	Num35:17.t9	word	stone	H68	Num35:17.4		
 Num35:17	Num35:17.t10	word	of	H4191	Num35:17.8		
 Num35:17	Num35:17.t11	word	deadly	H4191	Num35:17.8		
-Num35:17	Num35:17.t12	word	size	H4191	Num35:17.8		
+Num35:17	Num35:17.t12	word	size,	H4191	Num35:17.8		
 Num35:17	Num35:17.t13	word	and	H5221	Num35:17.11		
 Num35:17	Num35:17.t14	word	he	H5221	Num35:17.11		
 Num35:17	Num35:17.t15	word	strikes	H5221	Num35:17.11		
@@ -419,7 +419,7 @@ Num35:18	Num35:18.t7	word	a	H4191			Num35:18.20
 Num35:18	Num35:18.t8	word	deadly	H4191	Num35:18.9		
 Num35:18	Num35:18.t9	word	object	H3627	Num35:18.3		
 Num35:18	Num35:18.t10	word	of	H6086	Num35:18.4		
-Num35:18	Num35:18.t11	word	wood	H6086	Num35:18.4		
+Num35:18	Num35:18.t11	word	wood,	H6086	Num35:18.4		
 Num35:18	Num35:18.t12	word	and	H5221	Num35:18.12		
 Num35:18	Num35:18.t13	word	he	H5221	Num35:18.12		
 Num35:18	Num35:18.t14	word	strikes	H5221	Num35:18.12		
@@ -511,7 +511,7 @@ Num35:21	Num35:21.t32	word	of	H1818	Num35:21.20
 Num35:21	Num35:21.t33	word	blood	H1818	Num35:21.20		
 Num35:21	Num35:21.t34	word	finds	H6293	Num35:21.27		
 Num35:21	Num35:21.t35	word	the	H7523			Num35:21.14+Num35:21.19+Num35:21.24
-Num35:21	Num35:21.t36	word	murderer	H7523	Num35:21.25		
+Num35:21	Num35:21.t36	word	murderer,	H7523	Num35:21.25		
 Num35:21	Num35:21.t37	word	he	H4191	Num35:21.21		
 Num35:21	Num35:21.t38	word	is	H4191	Num35:21.21		
 Num35:21	Num35:21.t39	word	to	H4191	Num35:21.21		
@@ -666,7 +666,7 @@ Num35:27	Num35:27.t21	word	not	H369	Num35:27.24
 Num35:27	Num35:27.t22	word	be	H1818	Num35:27.19		
 Num35:27	Num35:27.t23	word	guilty	H1818	Num35:27.19		
 Num35:27	Num35:27.t24	word	of	H1818	Num35:27.19		
-Num35:27	Num35:27.t25	word	bloodshed	H1818	Num35:27.19		
+Num35:27	Num35:27.t25	word	bloodshed,	H1818	Num35:27.19		
 Num35:28	Num35:28.t1	word	because	H3588	Num35:28.1		
 Num35:28	Num35:28.t2	word	[the	H3427	None		
 Num35:28	Num35:28.t3	word	manslayer]	H3427	None		
@@ -840,7 +840,7 @@ Num35:33	Num35:33.t25	word	which	H1818	Num35:33.29
 Num35:33	Num35:33.t26	word	the	H1818	Num35:33.14		
 Num35:33	Num35:33.t27	word	blood	H1818	Num35:33.29		
 Num35:33	Num35:33.t28	word	is	H8210	Num35:33.31		
-Num35:33	Num35:33.t29	word	shed	H8210	Num35:33.31		
+Num35:33	Num35:33.t29	word	shed,	H8210	Num35:33.31		
 Num35:33	Num35:33.t30	word	except	H3588	Num35:33.35		
 Num35:33	Num35:33.t31	word	by	H1818	Num35:33.38		
 Num35:33	Num35:33.t32	word	the	H1818	Num35:33.14		
@@ -862,7 +862,7 @@ Num35:34	Num35:34.t8	word	live	H3427	Num35:34.10
 Num35:34	Num35:34.t9	word	and	H834	Num35:34.13		
 Num35:34	Num35:34.t10	word	where	H834	Num35:34.13		
 Num35:34	Num35:34.t11	word	I	H589	Num35:34.14		
-Num35:34	Num35:34.t12	word	dwell	H7931	Num35:34.15		
+Num35:34	Num35:34.t12	word	dwell.	H7931	Num35:34.15		
 Num35:34	Num35:34.t13	word	For	H3588	Num35:34.19		
 Num35:34	Num35:34.t14	word	I,	H589	Num35:34.20		
 Num35:34	Num35:34.t15	word	the	H3068			Num35:34.6
@@ -870,4 +870,4 @@ Num35:34	Num35:34.t16	word	LORD,	H3068	Num35:34.21
 Num35:34	Num35:34.t17	word	dwell	H7931	Num35:34.22		
 Num35:34	Num35:34.t18	word	among	H8432	Num35:34.24		
 Num35:34	Num35:34.t19	word	the	H1121			Num35:34.6
-Num35:34	Num35:34.t20	word	Israelites	H1121	Num35:34.25		
+Num35:34	Num35:34.t20	word	Israelites.”	H1121	Num35:34.25		

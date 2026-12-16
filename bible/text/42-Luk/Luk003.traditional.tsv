@@ -247,7 +247,7 @@ Luk3:10	Luk3:10.t1	Paragraph Start
 Luk3:10	Luk3:10.t2	word	The	G3588			Luk3:10.04
 Luk3:10	Luk3:10.t3	word	crowds	G3793	Luk3:10.05		
 Luk3:10	Luk3:10.t4	word	asked	G1905	Luk3:10.02		
-Luk3:10	Luk3:10.t5	word	him	G846	Luk3:10.03		
+Luk3:10	Luk3:10.t5	word	him,	G846	Luk3:10.03		
 Luk3:10	Luk3:10.t6	word	“What	G5101	Luk3:10.07		
 Luk3:10	Luk3:10.t7	word	then	G3767	Luk3:10.08		
 Luk3:10	Luk3:10.t8	word	should	G4160	Luk3:10.09		
@@ -285,7 +285,7 @@ Luk3:12	Luk3:12.t7	word	be	G907	Luk3:12.05
 Luk3:12	Luk3:12.t8	word	baptized.	G907	Luk3:12.05		
 Luk3:12	Luk3:12.t9	word	“Teacher,”	G1320	Luk3:12.10		
 Luk3:12	Luk3:12.t10	word	they	G2036	Luk3:12.07		
-Luk3:12	Luk3:12.t11	word	asked	G2036	Luk3:12.07		
+Luk3:12	Luk3:12.t11	word	asked,	G2036	Luk3:12.07		
 Luk3:12	Luk3:12.t12	word	“what	G5101	Luk3:12.11		
 Luk3:12	Luk3:12.t13	word	should	G4160	Luk3:12.12		
 Luk3:12	Luk3:12.t14	word	we	G4160	Luk3:12.12		
@@ -305,7 +305,7 @@ Luk3:14	Luk3:14.t2	word	Then	G1161	Luk3:14.02
 Luk3:14	Luk3:14.t3	word	[some]	G4754	None		
 Luk3:14	Luk3:14.t4	word	soldiers	G4754	Luk3:14.05		
 Luk3:14	Luk3:14.t5	word	asked	G1905	Luk3:14.01		
-Luk3:14	Luk3:14.t6	word	him	G846	Luk3:14.03		
+Luk3:14	Luk3:14.t6	word	him,	G846	Luk3:14.03		
 Luk3:14	Luk3:14.t7	word	“And	G2532	Luk3:14.11		
 Luk3:14	Luk3:14.t8	word	what	G5101	Luk3:14.07		
 Luk3:14	Luk3:14.t9	word	should	G4160	Luk3:14.08		
@@ -322,8 +322,8 @@ Luk3:14	Luk3:14.t19	word	or	G3366	Luk3:14.17
 Luk3:14	Luk3:14.t20	word	false	G4811	Luk3:14.18		
 Luk3:14	Luk3:14.t21	word	accusation,”	G4811	Luk3:14.18		
 Luk3:14	Luk3:14.t22	word	he	G2036	Luk3:14.12		
-Luk3:14	Luk3:14.t23	word	said	G2036	Luk3:14.12		
-Luk3:14	Luk3:14.t24	word	Be	G714	Luk3:14.20		
+Luk3:14	Luk3:14.t23	word	said.	G2036	Luk3:14.12		
+Luk3:14	Luk3:14.t24	word	“Be	G714	Luk3:14.20		
 Luk3:14	Luk3:14.t25	word	content	G714	Luk3:14.20		
 Luk3:14	Luk3:14.t26	word	with	G714	Luk3:14.20		
 Luk3:14	Luk3:14.t27	word	your	G4771	Luk3:14.23		

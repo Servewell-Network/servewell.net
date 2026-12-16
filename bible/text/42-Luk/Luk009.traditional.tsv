@@ -19,7 +19,7 @@ Luk9:1	Luk9:1.t17	word	over	G1909	Luk9:1.12
 Luk9:1	Luk9:1.t18	word	all	G3956	Luk9:1.13		
 Luk9:1	Luk9:1.t19	word	demons,	G1140	Luk9:1.15		
 Luk9:1	Luk9:1.t20	word	and	G2532	Luk9:1.16		
-Luk9:1	Luk9:1.t21	word	power	G2323	Luk9:1.09		
+Luk9:1	Luk9:1.t21	word	[power]	G2323	Luk9:1.09		
 Luk9:1	Luk9:1.t22	word	to	G2323	Luk9:1.18		
 Luk9:1	Luk9:1.t23	word	cure	G2323	Luk9:1.18		
 Luk9:1	Luk9:1.t24	word	diseases.	G3554	Luk9:1.17		
@@ -171,7 +171,7 @@ Luk9:9	Luk9:9.t12	word	I	G191	Luk9:9.15
 Luk9:9	Luk9:9.t13	word	hear	G191	Luk9:9.16		
 Luk9:9	Luk9:9.t14	word	such	G5108	Luk9:9.17		
 Luk9:9	Luk9:9.t15	word	things	G5108	Luk9:9.17		
-Luk9:9	Luk9:9.t16	word	about	G4012	Luk9:9.13		
+Luk9:9	Luk9:9.t16	word	about?”	G4012	Luk9:9.13		
 Luk9:9	Luk9:9.t17	word	And	G2532	Luk9:9.18		
 Luk9:9	Luk9:9.t18	word	he	G2212	Luk9:9.19		
 Luk9:9	Luk9:9.t19	word	kept	G2212	Luk9:9.19		
@@ -286,7 +286,7 @@ Luk9:13	Luk9:13.t11	word	to	G5315	Luk9:13.06
 Luk9:13	Luk9:13.t12	word	eat.”	G5315	Luk9:13.08		
 Luk9:13	Luk9:13.t13	End Text	</span>				
 Luk9:13	Luk9:13.t14	Paragraph Start					
-Luk9:13	Luk9:13.t15	word	We	G1473	Luk9:13.25		
+Luk9:13	Luk9:13.t15	word	“We	G1473	Luk9:13.25		
 Luk9:13	Luk9:13.t16	word	have	G1473	Luk9:13.13		
 Luk9:13	Luk9:13.t17	word	only	G1473	Luk9:13.13		
 Luk9:13	Luk9:13.t18	word	five	G4002	Luk9:13.18		
@@ -489,7 +489,7 @@ Luk9:22	Luk9:22.t8	word	many	G4183	Luk9:22.08
 Luk9:22	Luk9:22.t9	word	things,”	G4183	Luk9:22.08		
 Luk9:22	Luk9:22.t10	End Text	</span>				
 Luk9:22	Luk9:22.t11	word	He	G2036	Luk9:22.01		
-Luk9:22	Luk9:22.t12	word	said	G2036	Luk9:22.01		
+Luk9:22	Luk9:22.t12	word	said.	G2036	Luk9:22.01		
 Luk9:22	Luk9:22.t13	Paragraph Start					
 Luk9:22	Luk9:22.t14	word	“He	G593	Luk9:22.11		
 Luk9:22	Luk9:22.t15	word	must	G593	Luk9:22.11		
@@ -748,7 +748,7 @@ Luk9:33	Luk9:33.t2	word	[Moses	G846	None
 Luk9:33	Luk9:33.t3	word	and	G846	Luk9:33.06		
 Luk9:33	Luk9:33.t4	word	Elijah]	G846	None		
 Luk9:33	Luk9:33.t5	word	were	G1316	Luk9:33.05		
-Luk9:33	Luk9:33.t6	word	leaving	G1316	Luk9:33.05		
+Luk9:33	Luk9:33.t6	word	leaving,	G1316	Luk9:33.05		
 Luk9:33	Luk9:33.t7	word	Peter	G4074	Luk9:33.11		
 Luk9:33	Luk9:33.t8	word	said	G2036	Luk9:33.09		
 Luk9:33	Luk9:33.t9	word	to	G4314	Luk9:33.12		
@@ -1190,7 +1190,7 @@ Luk9:50	Luk9:50.t4	word	stop	G2967	Luk9:50.09
 Luk9:50	Luk9:50.t5	word	[him],”	G2967	None		
 Luk9:50	Luk9:50.t6	End Text	</span>				
 Luk9:50	Luk9:50.t7	word	Jesus	G2424	Luk9:50.07		
-Luk9:50	Luk9:50.t8	word	replied	G2036	Luk9:50.02		
+Luk9:50	Luk9:50.t8	word	replied,	G2036	Luk9:50.02		
 Luk9:50	Luk9:50.t9	Paragraph Start					
 Luk9:50	Luk9:50.t10	word	“for	G1063	Luk9:50.11		
 Luk9:50	Luk9:50.t11	word	whoever	G3739	Luk9:50.10		
@@ -1316,9 +1316,9 @@ Luk9:57	Luk9:57.t20	word	You	G565	Luk9:57.14
 Luk9:57	Luk9:57.t21	word	go.”	G565	Luk9:57.17		
 Luk9:58	Luk9:58.t1	Paragraph Start					
 Luk9:58	Luk9:58.t2	word	Jesus	G2424	Luk9:58.05		
-Luk9:58	Luk9:58.t3	word	replied	G2036	Luk9:58.02		
+Luk9:58	Luk9:58.t3	word	replied,	G2036	Luk9:58.02		
 Luk9:58	Luk9:58.t4	Paragraph Start					
-Luk9:58	Luk9:58.t5	word	Foxes	G258	Luk9:58.07		
+Luk9:58	Luk9:58.t5	word	“Foxes	G258	Luk9:58.07		
 Luk9:58	Luk9:58.t6	word	have	G2192	Luk9:58.09		
 Luk9:58	Luk9:58.t7	word	dens	G5454	Luk9:58.08		
 Luk9:58	Luk9:58.t8	word	and	G2532	Luk9:58.10		

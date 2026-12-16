@@ -123,7 +123,7 @@ Mat28:7	Mat28:7.t3	word	quickly	G5035	Mat28:7.02
 Mat28:7	Mat28:7.t4	word	[and]	G2036	None		
 Mat28:7	Mat28:7.t5	word	tell	G2036	Mat28:7.04		
 Mat28:7	Mat28:7.t6	word	His	G846	Mat28:7.07		
-Mat28:7	Mat28:7.t7	word	disciples	G3101	Mat28:7.06		
+Mat28:7	Mat28:7.t7	word	disciples,	G3101	Mat28:7.06		
 Mat28:7	Mat28:7.t8	word	‘He	G1453	Mat28:7.09		
 Mat28:7	Mat28:7.t9	word	has	G1453	Mat28:7.09		
 Mat28:7	Mat28:7.t10	word	risen	G1453	Mat28:7.09		
@@ -219,7 +219,7 @@ Mat28:11	Mat28:11.t5	word	women]	G846	None
 Mat28:11	Mat28:11.t6	word	were	G4198	Mat28:11.01		
 Mat28:11	Mat28:11.t7	word	on	G4198	Mat28:11.01		
 Mat28:11	Mat28:11.t8	word	their	G4198	Mat28:11.01		
-Mat28:11	Mat28:11.t9	word	way	G4198	Mat28:11.01		
+Mat28:11	Mat28:11.t9	word	way,	G4198	Mat28:11.01		
 Mat28:11	Mat28:11.t10	word	some	G5100	Mat28:11.05		
 Mat28:11	Mat28:11.t11	word	of	G3588	Mat28:11.06		
 Mat28:11	Mat28:11.t12	word	the	G3588			Mat28:11.06+Mat28:11.10+Mat28:11.13+Mat28:11.16
@@ -267,7 +267,7 @@ Mat28:13	Mat28:13.t3	word	them:	G3004	Mat28:13.01
 Mat28:13	Mat28:13.t4	word	“You	G2036	Mat28:13.02		
 Mat28:13	Mat28:13.t5	word	are	G2036	Mat28:13.02		
 Mat28:13	Mat28:13.t6	word	to	G2036	Mat28:13.02		
-Mat28:13	Mat28:13.t7	word	say	G2036	Mat28:13.02		
+Mat28:13	Mat28:13.t7	word	say,	G2036	Mat28:13.02		
 Mat28:13	Mat28:13.t8	word	‘His	G846	Mat28:13.06		
 Mat28:13	Mat28:13.t9	word	disciples	G3101	Mat28:13.05		
 Mat28:13	Mat28:13.t10	word	came	G2064	Mat28:13.08		

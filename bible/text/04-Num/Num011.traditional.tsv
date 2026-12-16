@@ -358,7 +358,7 @@ Num11:15	Num11:15.t11	word	please	H4994	Num11:15.13
 Num11:15	Num11:15.t12	word	kill	H2026	Num11:15.14		
 Num11:15	Num11:15.t13	word	me	H2026	Num11:15.14		
 Num11:15	Num11:15.t14	word	right	H2026	Num11:15.14		
-Num11:15	Num11:15.t15	word	now	H2026	Num11:15.14		
+Num11:15	Num11:15.t15	word	now—	H2026	Num11:15.14		
 Num11:15	Num11:15.t16	word	if	H518	Num11:15.15		
 Num11:15	Num11:15.t17	word	I	H4672	Num11:15.17		
 Num11:15	Num11:15.t18	word	have	H4672	Num11:15.17		
@@ -537,7 +537,7 @@ Num11:20	Num11:20.t1	word	but	H5704	Num11:20.1
 Num11:20	Num11:20.t2	word	for	H5704	Num11:20.1		
 Num11:20	Num11:20.t3	word	a	H2320	None		
 Num11:20	Num11:20.t4	word	whole	H2320	Num11:20.3		
-Num11:20	Num11:20.t5	word	month	H2320	Num11:20.3		
+Num11:20	Num11:20.t5	word	month—	H2320	Num11:20.3		
 Num11:20	Num11:20.t6	word	until	H5704	Num11:20.5		
 Num11:20	Num11:20.t7	word	it	H3318	Num11:20.8		
 Num11:20	Num11:20.t8	word	comes	H3318	Num11:20.8		
@@ -598,7 +598,7 @@ Num11:21	Num11:21.t23	word	will	H398	Num11:21.24
 Num11:21	Num11:21.t24	word	eat	H398	Num11:21.24		
 Num11:21	Num11:21.t25	word	for	H2320	Num11:21.23		
 Num11:21	Num11:21.t26	word	a	H2320			Num11:21.9
-Num11:21	Num11:21.t27	word	month	H2320	Num11:21.25		
+Num11:21	Num11:21.t27	word	month.’	H2320	Num11:21.25		
 Num11:22	Num11:22.t1	word	If	H6629	Num11:22.2		
 Num11:22	Num11:22.t2	word	[all	H6629	None		
 Num11:22	Num11:22.t3	word	our]	H6629	None		
@@ -612,7 +612,7 @@ Num11:22	Num11:22.t10	word	them,		Num11:22.7
 Num11:22	Num11:22.t11	word	would	H4672	Num11:22.9		
 Num11:22	Num11:22.t12	word	they	H4672	Num11:22.9		
 Num11:22	Num11:22.t13	word	have	H4672	Num11:22.9		
-Num11:22	Num11:22.t14	word	enough	H4672	Num11:22.9		
+Num11:22	Num11:22.t14	word	enough?	H4672	Num11:22.9		
 Num11:22	Num11:22.t15	word	Or	H518	Num11:22.12		
 Num11:22	Num11:22.t16	word	if	H518	Num11:22.12		
 Num11:22	Num11:22.t17	word	all	H3605	Num11:22.15		
@@ -628,7 +628,7 @@ Num11:22	Num11:22.t26	word	them,		Num11:22.22
 Num11:22	Num11:22.t27	word	would	H4672	Num11:22.24		
 Num11:22	Num11:22.t28	word	they	H4672	Num11:22.24		
 Num11:22	Num11:22.t29	word	have	H4672	Num11:22.24		
-Num11:22	Num11:22.t30	word	enough	H4672	Num11:22.24		
+Num11:22	Num11:22.t30	word	enough?”	H4672	Num11:22.24		
 Num11:23	Num11:23.t1	Paragraph Start					
 Num11:23	Num11:23.t2	word	The	H3068	None		
 Num11:23	Num11:23.t3	word	LORD	H3068	Num11:23.3		
@@ -811,7 +811,7 @@ Num11:28	Num11:28.t20	word	them!”	H3607	Num11:28.17
 Num11:29	Num11:29.t1	Paragraph Start					
 Num11:29	Num11:29.t2	word	But	H4872	Num11:29.1		
 Num11:29	Num11:29.t3	word	Moses	H4872	Num11:29.5		
-Num11:29	Num11:29.t4	word	replied	H559	Num11:29.2		
+Num11:29	Num11:29.t4	word	replied,	H559	Num11:29.2		
 Num11:29	Num11:29.t5	word	“Are	H859	Num11:29.8		
 Num11:29	Num11:29.t6	word	you	H859	Num11:29.8		
 Num11:29	Num11:29.t7	word	jealous	H7065	Num11:29.7		

@@ -104,7 +104,7 @@ Luk5:4	Luk5:4.t25	End Text	</span>
 Luk5:5	Luk5:5.t1	Paragraph Start					
 Luk5:5	Luk5:5.t2	word	“Master,”	G1988	Luk5:5.07		
 Luk5:5	Luk5:5.t3	word	Simon	G4613	Luk5:5.04		
-Luk5:5	Luk5:5.t4	word	replied	G611	Luk5:5.02		
+Luk5:5	Luk5:5.t4	word	replied,	G611	Luk5:5.02		
 Luk5:5	Luk5:5.t5	word	“we	G2872	Luk5:5.14		
 Luk5:5	Luk5:5.t6	word	have	G2872	Luk5:5.14		
 Luk5:5	Luk5:5.t7	word	worked	G2872	Luk5:5.12		
@@ -287,7 +287,7 @@ Luk5:12	Luk5:12.t27	word	fell	G4098	Luk5:12.21
 Luk5:12	Luk5:12.t28	word	facedown	G4383	Luk5:12.23		
 Luk5:12	Luk5:12.t29	word	[and]	G1189	None		
 Luk5:12	Luk5:12.t30	word	begged	G1189	Luk5:12.24		
-Luk5:12	Luk5:12.t31	word	Him	G846	Luk5:12.25		
+Luk5:12	Luk5:12.t31	word	Him,	G846	Luk5:12.25		
 Luk5:12	Luk5:12.t32	word	“Lord,	G2962	Luk5:12.27		
 Luk5:12	Luk5:12.t33	word	if	G1437	Luk5:12.28		
 Luk5:12	Luk5:12.t34	word	You	G2309	Luk5:12.29		
@@ -297,7 +297,7 @@ Luk5:12	Luk5:12.t37	word	You	G1410	Luk5:12.29
 Luk5:12	Luk5:12.t38	word	can	G1410	Luk5:12.30		
 Luk5:12	Luk5:12.t39	word	make	G2511	Luk5:12.32		
 Luk5:12	Luk5:12.t40	word	me	G2511	Luk5:12.31		
-Luk5:12	Luk5:12.t41	word	clean	G2511	Luk5:12.32		
+Luk5:12	Luk5:12.t41	word	clean.”	G2511	Luk5:12.32		
 Luk5:13	Luk5:13.t1	Paragraph Start					
 Luk5:13	Luk5:13.t2	word	[Jesus]	G1614	None		
 Luk5:13	Luk5:13.t3	word	reached	G1614	Luk5:13.02		
@@ -511,7 +511,7 @@ Luk5:20	Luk5:20.t10	word	“Friend,	G444	Luk5:20.08
 Luk5:20	Luk5:20.t11	word	your	G4771	Luk5:20.10		
 Luk5:20	Luk5:20.t12	word	sins	G266	Luk5:20.12		
 Luk5:20	Luk5:20.t13	word	are	G863	Luk5:20.09		
-Luk5:20	Luk5:20.t14	word	forgiven	G863	Luk5:20.09		
+Luk5:20	Luk5:20.t14	word	forgiven.”	G863	Luk5:20.09		
 Luk5:20	Luk5:20.t15	End Text	</span>				
 Luk5:21	Luk5:21.t1	Paragraph Start					
 Luk5:21	Luk5:21.t2	word	But	G2532	Luk5:21.01		
@@ -563,7 +563,7 @@ Luk5:23	Luk5:23.t5	word	say,	G2036	Luk5:23.04
 Luk5:23	Luk5:23.t6	word	‘Your	G4771	Luk5:23.09		
 Luk5:23	Luk5:23.t7	word	sins	G266	Luk5:23.08		
 Luk5:23	Luk5:23.t8	word	are	G863	Luk5:23.05		
-Luk5:23	Luk5:23.t9	word	forgiven	G863	Luk5:23.05		
+Luk5:23	Luk5:23.t9	word	forgiven,’	G863	Luk5:23.05		
 Luk5:23	Luk5:23.t10	word	or	G2228	Luk5:23.10		
 Luk5:23	Luk5:23.t11	word	to	G2036	Luk5:23.11		
 Luk5:23	Luk5:23.t12	word	say,	G2036	Luk5:23.11		
@@ -645,7 +645,7 @@ Luk5:26	Luk5:26.t11	word	filled	G4130	Luk5:26.10
 Luk5:26	Luk5:26.t12	word	with	G5401	Luk5:26.11		
 Luk5:26	Luk5:26.t13	word	awe	G5401	Luk5:26.11		
 Luk5:26	Luk5:26.t14	word	[and]	G3004	None		
-Luk5:26	Luk5:26.t15	word	said	G3004	Luk5:26.12		
+Luk5:26	Luk5:26.t15	word	said,	G3004	Luk5:26.12		
 Luk5:26	Luk5:26.t16	word	“We	G3708	Luk5:26.14		
 Luk5:26	Luk5:26.t17	word	have	G3708	Luk5:26.14		
 Luk5:26	Luk5:26.t18	word	seen	G3708	Luk5:26.14		
@@ -725,7 +725,7 @@ Luk5:30	Luk5:30.t6	word	scribes	G1122	Luk5:30.07
 Luk5:30	Luk5:30.t7	word	complained	G1111	Luk5:30.02		
 Luk5:30	Luk5:30.t8	word	to	G4314	Luk5:30.09		
 Luk5:30	Luk5:30.t9	word	[Jesus’]	G846	None		
-Luk5:30	Luk5:30.t10	word	disciples	G3101	Luk5:30.11		
+Luk5:30	Luk5:30.t10	word	disciples,	G3101	Luk5:30.11		
 Luk5:30	Luk5:30.t11	word	“Why	G1223	Luk5:30.14		
 Luk5:30	Luk5:30.t12	word	do	G2068	Luk5:30.21		
 Luk5:30	Luk5:30.t13	word	you	G2068	Luk5:30.21		
@@ -796,7 +796,7 @@ Luk5:34	Luk5:34.t1	Paragraph Start
 Luk5:34	Luk5:34.t2	word	Jesus	G2424	Luk5:34.03		
 Luk5:34	Luk5:34.t3	word	replied,	G2036	Luk5:34.04		
 Luk5:34	Luk5:34.t4	Paragraph Start					
-Luk5:34	Luk5:34.t5	word	Can	G1410	Luk5:34.08		
+Luk5:34	Luk5:34.t5	word	“Can	G1410	Luk5:34.08		
 Luk5:34	Luk5:34.t6	word	you	G1410	Luk5:34.08		
 Luk5:34	Luk5:34.t7	word	make	G4160	Luk5:34.20		
 Luk5:34	Luk5:34.t8	word	the	G3588			Luk5:34.01+Luk5:34.09+Luk5:34.11+Luk5:34.15
@@ -923,7 +923,7 @@ Luk5:39	Luk5:39.t3	word	one	G3762	Luk5:39.02
 Luk5:39	Luk5:39.t4	word	after	G4095	Luk5:39.03		
 Luk5:39	Luk5:39.t5	word	drinking	G4095	Luk5:39.03		
 Luk5:39	Luk5:39.t6	word	old	G3820	Luk5:39.04		
-Luk5:39	Luk5:39.t7	word	[wine	G3820	None		
+Luk5:39	Luk5:39.t7	word	[wine]	G3820	None		
 Luk5:39	Luk5:39.t8	word	wants	G2309	Luk5:39.06		
 Luk5:39	Luk5:39.t9	word	new,	G3501	Luk5:39.07		
 Luk5:39	Luk5:39.t10	word	for	G1063	Luk5:39.09		

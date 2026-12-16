@@ -74,8 +74,8 @@ Rom11:3	Rom11:3.t20	word	are	G2212	Rom11:3.15
 Rom11:3	Rom11:3.t21	word	seeking	G2212	Rom11:3.15		
 Rom11:3	Rom11:3.t22	word	my	G1473	Rom11:3.11		
 Rom11:3	Rom11:3.t23	word	life	G5590	Rom11:3.17		
-Rom11:3	Rom11:3.t24	word	as	G5590	Rom11:3.17		
-Rom11:3	Rom11:3.t25	word	well	G5590	Rom11:3.17		
+Rom11:3	Rom11:3.t24	word	[as	G5590	Rom11:3.17		
+Rom11:3	Rom11:3.t25	word	well]”	G5590	Rom11:3.17		
 Rom11:3	Rom11:3.t26	Footnotes	1 Kings 19:10, 14				
 Rom11:3	Rom11:3.t27	End Text	?				
 Rom11:4	Rom11:4.t1	Paragraph Start					
@@ -147,7 +147,7 @@ Rom11:7	Rom11:7.t3	word	then?	G3767	Rom11:7.02
 Rom11:7	Rom11:7.t4	word	What	G3739	Rom11:7.03		
 Rom11:7	Rom11:7.t5	word	Israel	G2474	Rom11:7.05		
 Rom11:7	Rom11:7.t6	word	was	G1934	Rom11:7.04		
-Rom11:7	Rom11:7.t7	word	seeking	G1934	Rom11:7.04		
+Rom11:7	Rom11:7.t7	word	seeking,	G1934	Rom11:7.04		
 Rom11:7	Rom11:7.t8	word	it	G2013	Rom11:7.08		
 Rom11:7	Rom11:7.t9	word	failed	G2013	Rom11:7.08		
 Rom11:7	Rom11:7.t10	word	to	G2013	Rom11:7.08		
@@ -189,7 +189,7 @@ Rom11:8	Rom11:8.t26	Paragraph Start
 Rom11:8	Rom11:8.t27	word	to	G2193	Rom11:8.18		
 Rom11:8	Rom11:8.t28	word	this	G4594	Rom11:8.20		
 Rom11:8	Rom11:8.t29	word	very	G4594	Rom11:8.20		
-Rom11:8	Rom11:8.t30	word	day	G4594	Rom11:8.20		
+Rom11:8	Rom11:8.t30	word	day.”	G4594	Rom11:8.20		
 Rom11:8	Rom11:8.t31	Footnotes	See Deuteronomy 29:4 and Isaiah 29:10.				
 Rom11:9	Rom11:9.t1	Paragraph Start					
 Rom11:9	Rom11:9.t2	word	And	G2532	Rom11:9.01		
@@ -284,7 +284,7 @@ Rom11:12	Rom11:12.t17	word	Gentiles,	G1484	Rom11:12.13
 Rom11:12	Rom11:12.t18	word	how	G4214	Rom11:12.14		
 Rom11:12	Rom11:12.t19	word	much	G4214	Rom11:12.14		
 Rom11:12	Rom11:12.t20	word	greater	G3123	Rom11:12.15		
-Rom11:12	Rom11:12.t21	word	riches	G3123	Rom11:12.15		
+Rom11:12	Rom11:12.t21	word	[riches]	G3123	Rom11:12.15		
 Rom11:12	Rom11:12.t22	word	{will}	G846	None		
 Rom11:12	Rom11:12.t23	word	their	G846	Rom11:12.11		
 Rom11:12	Rom11:12.t24	word	fullness	G4138	Rom11:12.17		
@@ -420,7 +420,7 @@ Rom11:18	Rom11:18.t17	word	root,	G4491	Rom11:18.11
 Rom11:18	Rom11:18.t18	word	but	G235	Rom11:18.13		
 Rom11:18	Rom11:18.t19	word	the	G3588			Rom11:18.03+Rom11:18.10+Rom11:18.14
 Rom11:18	Rom11:18.t20	word	root	G4491	Rom11:18.15		
-Rom11:18	Rom11:18.t21	word	supports	G4491	Rom11:18.15		
+Rom11:18	Rom11:18.t21	word	[supports]	G4491	Rom11:18.15		
 Rom11:18	Rom11:18.t22	word	you.	G4771	Rom11:18.16		
 Rom11:19	Rom11:19.t1	Paragraph Start					
 Rom11:19	Rom11:19.t2	word	You	G2046	Rom11:19.01		
@@ -556,7 +556,7 @@ Rom11:24	Rom11:24.t21	word	cultivated,	G2565	Rom11:24.15
 Rom11:24	Rom11:24.t22	word	how	G4214	Rom11:24.16		
 Rom11:24	Rom11:24.t23	word	much	G4214	Rom11:24.16		
 Rom11:24	Rom11:24.t24	word	more	G3123	Rom11:24.17		
-Rom11:24	Rom11:24.t25	word	readily	G3123	Rom11:24.17		
+Rom11:24	Rom11:24.t25	word	[readily]	G3123	Rom11:24.17		
 Rom11:24	Rom11:24.t26	word	{will}	G3778	None		
 Rom11:24	Rom11:24.t27	word	these,	G3778	Rom11:24.18		
 Rom11:24	Rom11:24.t28	word	the	G3588			Rom11:24.05+Rom11:24.19+Rom11:24.23
@@ -589,7 +589,7 @@ Rom11:25	Rom11:25.t17	word	you	G1510	Rom11:25.04
 Rom11:25	Rom11:25.t18	word	will	G1510	Rom11:25.12		
 Rom11:25	Rom11:25.t19	word	not	G1510	Rom11:25.11		
 Rom11:25	Rom11:25.t20	word	be	G1510	Rom11:25.12		
-Rom11:25	Rom11:25.t21	word	conceited	G5429	Rom11:25.15		
+Rom11:25	Rom11:25.t21	word	conceited:	G5429	Rom11:25.15		
 Rom11:25	Rom11:25.t22	word	A	G4457			Rom11:25.07+Rom11:25.20+Rom11:25.25+Rom11:25.27
 Rom11:25	Rom11:25.t23	word	hardening	G4457	Rom11:25.17		
 Rom11:25	Rom11:25.t24	word	in	G575	Rom11:25.18		

@@ -45,7 +45,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki11:2	1Ki11:2.t17	word	not	H3808	1Ki11:2.13		
 1Ki11:2	1Ki11:2.t18	word	intermarry	H935	1Ki11:2.15		
 1Ki11:2	1Ki11:2.t19	word	with		1Ki11:2.16		
-1Ki11:2	1Ki11:2.t20	word	them		1Ki11:2.17		
+1Ki11:2	1Ki11:2.t20	word	them,		1Ki11:2.17		
 1Ki11:2	1Ki11:2.t21	word	for	H403	1Ki11:2.25		
 1Ki11:2	1Ki11:2.t22	word	surely	H403	1Ki11:2.25		
 1Ki11:2	1Ki11:2.t23	word	they	H5186	1Ki11:2.26		
@@ -569,7 +569,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki11:22	1Ki11:22.t3	word	Pharaoh	H6547	1Ki11:22.5		
 1Ki11:22	1Ki11:22.t4	word	asked	H559	1Ki11:22.2		
 1Ki11:22	1Ki11:22.t5	word	him,		1Ki11:22.4		
-1Ki11:22	1Ki11:22.t6	word	What	H4100	1Ki11:22.7		
+1Ki11:22	1Ki11:22.t6	word	“What	H4100	1Ki11:22.7		
 1Ki11:22	1Ki11:22.t7	word	have	H859	1Ki11:22.9		
 1Ki11:22	1Ki11:22.t8	word	you	H859	1Ki11:22.9		
 1Ki11:22	1Ki11:22.t9	word	lacked	H2638	1Ki11:22.10		
@@ -595,7 +595,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki11:22	1Ki11:22.t29	word	please	H7971	1Ki11:22.28		
 1Ki11:22	1Ki11:22.t30	word	let	H7971	1Ki11:22.28		
 1Ki11:22	1Ki11:22.t31	word	me	H7971	1Ki11:22.28		
-1Ki11:22	1Ki11:22.t32	word	go	H7971	1Ki11:22.28		
+1Ki11:22	1Ki11:22.t32	word	go.”	H7971	1Ki11:22.28		
 1Ki11:23	1Ki11:23.t1	Heading	Rezon’s Hostility				
 1Ki11:23	1Ki11:23.t2	Paragraph Start					
 1Ki11:23	1Ki11:23.t3	word	And	H430	1Ki11:23.1		
@@ -610,7 +610,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki11:23	1Ki11:23.t12	word	the	H1121	None		
 1Ki11:23	1Ki11:23.t13	word	son	H1121	1Ki11:23.10		
 1Ki11:23	1Ki11:23.t14	word	of	H450	1Ki11:23.10		
-1Ki11:23	1Ki11:23.t15	word	Eliada	H450	1Ki11:23.12		
+1Ki11:23	1Ki11:23.t15	word	Eliada,	H450	1Ki11:23.12		
 1Ki11:23	1Ki11:23.t16	word	who	H834	1Ki11:23.13		
 1Ki11:23	1Ki11:23.t17	word	had	H1272	1Ki11:23.14		
 1Ki11:23	1Ki11:23.t18	word	fled	H1272	1Ki11:23.14		
@@ -647,7 +647,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki11:24	1Ki11:24.t24	word	settled	H3427	1Ki11:24.20		
 1Ki11:24	1Ki11:24.t25	word	and	H4427	1Ki11:24.23		
 1Ki11:24	1Ki11:24.t26	word	gained	H4427	1Ki11:24.24		
-1Ki11:24	1Ki11:24.t27	word	control	H4427	1Ki11:24.24		
+1Ki11:24	1Ki11:24.t27	word	control.	H4427	1Ki11:24.24		
 1Ki11:25	1Ki11:25.t1	Paragraph Start					
 1Ki11:25	1Ki11:25.t2	word	Rezon	H1961	1Ki11:25.2		
 1Ki11:25	1Ki11:25.t3	word	was	H1961	1Ki11:25.2		
@@ -1070,6 +1070,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki11:37	1Ki11:37.t23	word	king	H4428	1Ki11:37.16		
 1Ki11:37	1Ki11:37.t24	word	over	H5921	1Ki11:37.17		
 1Ki11:37	1Ki11:37.t25	word	Israel.	H3478	1Ki11:37.19		
+1Ki11:38	1Ki11:38.t61	Paragraph Start					
 1Ki11:38	1Ki11:38.t1	word	If	H518	1Ki11:38.1		
 1Ki11:38	1Ki11:38.t2	word	you	H8085	1Ki11:38.5		
 1Ki11:38	1Ki11:38.t3	word	listen	H8085	1Ki11:38.5		
@@ -1140,7 +1141,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki11:39	1Ki11:39.t8	word	descendants—	H2233	1Ki11:39.5		
 1Ki11:39	1Ki11:39.t9	word	but	H389	1Ki11:39.9		
 1Ki11:39	1Ki11:39.t10	word	not	H3808	1Ki11:39.10		
-1Ki11:39	1Ki11:39.t11	word	forever	H3605	1Ki11:39.11		
+1Ki11:39	1Ki11:39.t11	word	forever.’”	H3605	1Ki11:39.11		
 1Ki11:40	1Ki11:40.t1	Paragraph Start					
 1Ki11:40	1Ki11:40.t2	word	Solomon	H8010	1Ki11:40.3		
 1Ki11:40	1Ki11:40.t3	word	therefore	H1245	1Ki11:40.2		

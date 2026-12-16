@@ -134,7 +134,7 @@ Act21:6	Act21:6.t3	word	we	G782	Act21:6.01
 Act21:6	Act21:6.t4	word	had	G782	Act21:6.01		
 Act21:6	Act21:6.t5	word	said	G782	Act21:6.01		
 Act21:6	Act21:6.t6	word	our	G782	Act21:6.01		
-Act21:6	Act21:6.t7	word	farewells	G782	Act21:6.01		
+Act21:6	Act21:6.t7	word	farewells,	G782	Act21:6.01		
 Act21:6	Act21:6.t8	word	we	G305	Act21:6.04		
 Act21:6	Act21:6.t9	word	went	G305	Act21:6.04		
 Act21:6	Act21:6.t10	word	aboard	G305	Act21:6.04		
@@ -235,7 +235,7 @@ Act21:11	Act21:11.t13	word	and	G2532	Act21:11.16
 Act21:11	Act21:11.t14	word	hands,	G5495	Act21:11.18		
 Act21:11	Act21:11.t15	word	[and]	G2036	None		
 Act21:11	Act21:11.t16	word	said,	G2036	Act21:11.19		
-Act21:11	Act21:11.t17	word	The	G3588			Act21:11.07+Act21:11.09+Act21:11.14+Act21:11.17+Act21:11.22+Act21:11.24+Act21:11.26+Act21:11.30+Act21:11.37
+Act21:11	Act21:11.t17	word	“The	G3588			Act21:11.07+Act21:11.09+Act21:11.14+Act21:11.17+Act21:11.22+Act21:11.24+Act21:11.26+Act21:11.30+Act21:11.37
 Act21:11	Act21:11.t18	word	Holy	G40	Act21:11.25		
 Act21:11	Act21:11.t19	word	Spirit	G4151	Act21:11.23		
 Act21:11	Act21:11.t20	word	says:	G3004	Act21:11.21		
@@ -906,7 +906,7 @@ Act21:37	Act21:37.t13	word	he	G3004	Act21:37.21
 Act21:37	Act21:37.t14	word	asked	G3004	Act21:37.09		
 Act21:37	Act21:37.t15	word	the	G3588			Act21:37.05+Act21:37.07+Act21:37.10+Act21:37.19
 Act21:37	Act21:37.t16	word	commander,	G5506	Act21:37.11		
-Act21:37	Act21:37.t17	word	May	G1832	Act21:37.13		
+Act21:37	Act21:37.t17	word	“May	G1832	Act21:37.13		
 Act21:37	Act21:37.t18	word	I	G1473	Act21:37.13		
 Act21:37	Act21:37.t19	word	say	G2036	Act21:37.15		
 Act21:37	Act21:37.t20	word	something	G5100	Act21:37.16		
@@ -919,7 +919,7 @@ Act21:37	Act21:37.t26	word	speak	G1097	Act21:37.23
 Act21:37	Act21:37.t27	word	Greek?”	G1676	Act21:37.22		
 Act21:37	Act21:37.t28	word	[he]	G3588	None		
 Act21:37	Act21:37.t29	word	replied.	G5346	Act21:37.21		
-Act21:38	Act21:38.t1	word	Aren’t	G1510	Act21:38.04		
+Act21:38	Act21:38.t1	word	“Aren’t	G1510	Act21:38.04		
 Act21:38	Act21:38.t2	word	you	G4771	Act21:38.03		
 Act21:38	Act21:38.t3	word	the	G3588			Act21:38.05+Act21:38.07+Act21:38.10+Act21:38.16+Act21:38.18+Act21:38.21
 Act21:38	Act21:38.t4	word	Egyptian	G124	Act21:38.06		
@@ -984,7 +984,7 @@ Act21:40	Act21:40.t10	word	[and]	G2678	None
 Act21:40	Act21:40.t11	word	motioned	G2678	Act21:40.10		
 Act21:40	Act21:40.t12	word	to	G3588	Act21:40.13		
 Act21:40	Act21:40.t13	word	the	G3588			Act21:40.04+Act21:40.08+Act21:40.11+Act21:40.13+Act21:40.20
-Act21:40	Act21:40.t14	word	crowd	G2992	Act21:40.14		
+Act21:40	Act21:40.t14	word	crowd.	G2992	Act21:40.14		
 Act21:40	Act21:40.t15	word	A	G4183			Act21:40.04+Act21:40.08+Act21:40.11+Act21:40.13+Act21:40.20
 Act21:40	Act21:40.t16	word	great	G4183	Act21:40.15		
 Act21:40	Act21:40.t17	word	hush	G4602	Act21:40.17		

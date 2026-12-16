@@ -144,7 +144,7 @@ Mrk12:7	Mrk12:7.t4	word	tenants	G1092	Mrk12:7.04
 Mrk12:7	Mrk12:7.t5	word	said	G2036	Mrk12:7.07		
 Mrk12:7	Mrk12:7.t6	word	to	G4314	Mrk12:7.05		
 Mrk12:7	Mrk12:7.t7	word	one	G1438	Mrk12:7.06		
-Mrk12:7	Mrk12:7.t8	word	another	G1438	Mrk12:7.06		
+Mrk12:7	Mrk12:7.t8	word	another,	G1438	Mrk12:7.06		
 Mrk12:7	Mrk12:7.t9	word	‘This	G3778	Mrk12:7.09		
 Mrk12:7	Mrk12:7.t10	word	is	G1510	Mrk12:7.10		
 Mrk12:7	Mrk12:7.t11	word	the	G3588			Mrk12:7.03+Mrk12:7.11+Mrk12:7.19
@@ -324,7 +324,7 @@ Mrk12:14	Mrk12:14.t42	word	we	G1325	Mrk12:14.32
 Mrk12:14	Mrk12:14.t43	word	pay	G1325	Mrk12:14.32		
 Mrk12:14	Mrk12:14.t44	word	[them]	G1325	None		
 Mrk12:14	Mrk12:14.t45	word	or	G2228	Mrk12:14.35		
-Mrk12:14	Mrk12:14.t46	word	not	G3361	Mrk12:14.36		
+Mrk12:14	Mrk12:14.t46	word	not?”	G3361	Mrk12:14.36		
 Mrk12:15	Mrk12:15.t1	Paragraph Start					
 Mrk12:15	Mrk12:15.t2	word	But	G1161	Mrk12:15.06		
 Mrk12:15	Mrk12:15.t3	word	[Jesus]	G1492	None		
@@ -333,7 +333,7 @@ Mrk12:15	Mrk12:15.t5	word	through	G1492	Mrk12:15.20
 Mrk12:15	Mrk12:15.t6	word	their	G846	Mrk12:15.08		
 Mrk12:15	Mrk12:15.t7	word	hypocrisy	G5272	Mrk12:15.10		
 Mrk12:15	Mrk12:15.t8	word	[and]	G2036	None		
-Mrk12:15	Mrk12:15.t9	word	said	G2036	Mrk12:15.11		
+Mrk12:15	Mrk12:15.t9	word	said,	G2036	Mrk12:15.11		
 Mrk12:15	Mrk12:15.t10	Paragraph Start					
 Mrk12:15	Mrk12:15.t11	word	“Why	G5101	Mrk12:15.13		
 Mrk12:15	Mrk12:15.t12	word	are	G3985	Mrk12:15.15		
@@ -519,7 +519,7 @@ Mrk12:24	Mrk12:24.t3	word	said	G5346	Mrk12:24.02
 Mrk12:24	Mrk12:24.t4	word	to	G846	Mrk12:24.03		
 Mrk12:24	Mrk12:24.t5	word	them,	G846	Mrk12:24.03		
 Mrk12:24	Mrk12:24.t6	Paragraph Start					
-Mrk12:24	Mrk12:24.t7	word	Aren’t	G4105	Mrk12:24.10		
+Mrk12:24	Mrk12:24.t7	word	“Aren’t	G4105	Mrk12:24.10		
 Mrk12:24	Mrk12:24.t8	word	you	G4105	Mrk12:24.10		
 Mrk12:24	Mrk12:24.t9	word	mistaken,	G4105	Mrk12:24.10		
 Mrk12:24	Mrk12:24.t10	word	because	G1223	Mrk12:24.08		
@@ -537,7 +537,7 @@ Mrk12:24	Mrk12:24.t21	word	God?	G2316	Mrk12:24.19
 Mrk12:25	Mrk12:25.t1	word	When	G3752	Mrk12:25.01		
 Mrk12:25	Mrk12:25.t2	word	the	G450			Mrk12:25.14+Mrk12:25.16
 Mrk12:25	Mrk12:25.t3	word	dead	G450	Mrk12:25.04		
-Mrk12:25	Mrk12:25.t4	word	rise	G450	Mrk12:25.05		
+Mrk12:25	Mrk12:25.t4	word	rise,	G450	Mrk12:25.05		
 Mrk12:25	Mrk12:25.t5	word	they	G1060	Mrk12:25.07		
 Mrk12:25	Mrk12:25.t6	word	will	G1060	Mrk12:25.07		
 Mrk12:25	Mrk12:25.t7	word	neither	G1060	Mrk12:25.06		
@@ -579,7 +579,7 @@ Mrk12:26	Mrk12:26.t19	word	Moses,	G3475	Mrk12:26.12
 Mrk12:26	Mrk12:26.t20	word	how	G4459	Mrk12:26.16		
 Mrk12:26	Mrk12:26.t21	word	God	G2316	Mrk12:26.20		
 Mrk12:26	Mrk12:26.t22	word	told	G2036	Mrk12:26.17		
-Mrk12:26	Mrk12:26.t23	word	him	G846	Mrk12:26.18		
+Mrk12:26	Mrk12:26.t23	word	him,	G846	Mrk12:26.18		
 Mrk12:26	Mrk12:26.t24	word	‘I	G1473	Mrk12:26.22		
 Mrk12:26	Mrk12:26.t25	word	[am]	G1473	None		
 Mrk12:26	Mrk12:26.t26	word	the	G3588			Mrk12:26.03+Mrk12:26.10+Mrk12:26.14+Mrk12:26.19+Mrk12:26.23+Mrk12:26.27+Mrk12:26.31
@@ -1004,7 +1004,7 @@ Mrk12:43	Mrk12:43.t5	word	disciples	G3101	Mrk12:43.04
 Mrk12:43	Mrk12:43.t6	word	{to	G3101	None		
 Mrk12:43	Mrk12:43.t7	word	Him}	G3101	None		
 Mrk12:43	Mrk12:43.t8	word	[and]	G2036	None		
-Mrk12:43	Mrk12:43.t9	word	said	G2036	Mrk12:43.06		
+Mrk12:43	Mrk12:43.t9	word	said,	G2036	Mrk12:43.06		
 Mrk12:43	Mrk12:43.t10	Paragraph Start					
 Mrk12:43	Mrk12:43.t11	word	“Truly	G281	Mrk12:43.08		
 Mrk12:43	Mrk12:43.t12	word	I	G3004	Mrk12:43.09		

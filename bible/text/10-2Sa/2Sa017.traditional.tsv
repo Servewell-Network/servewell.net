@@ -144,7 +144,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa17:6	2Sa17:6.t25	word	say?”	H1696	2Sa17:6.30		
 2Sa17:7	2Sa17:7.t1	Paragraph Start					
 2Sa17:7	2Sa17:7.t2	word	Hushai	H2365	2Sa17:7.3		
-2Sa17:7	2Sa17:7.t3	word	replied	H559	2Sa17:7.2		
+2Sa17:7	2Sa17:7.t3	word	replied,	H559	2Sa17:7.2		
 2Sa17:7	2Sa17:7.t4	word	“This	H2063	2Sa17:7.19		
 2Sa17:7	2Sa17:7.t5	word	time	H6471	2Sa17:7.17		
 2Sa17:7	2Sa17:7.t6	word	the	H6098	2Sa17:7.10		
@@ -329,7 +329,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa17:12	2Sa17:12.t29	word	even	H1571	2Sa17:12.41		
 2Sa17:12	2Sa17:12.t30	word	one	H259	2Sa17:12.43		
 2Sa17:12	2Sa17:12.t31	word	will	H3498	2Sa17:12.18		
-2Sa17:12	2Sa17:12.t32	word	remain	H3498	2Sa17:12.28		
+2Sa17:12	2Sa17:12.t32	word	remain.	H3498	2Sa17:12.28		
 2Sa17:13	2Sa17:13.t1	Paragraph Start					
 2Sa17:13	2Sa17:13.t2	word	If	H518	2Sa17:13.2		
 2Sa17:13	2Sa17:13.t3	word	he	H622	2Sa17:13.7		
@@ -597,9 +597,9 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa17:20	2Sa17:20.t22	word	crossed	H5674	2Sa17:20.24		
 2Sa17:20	2Sa17:20.t23	word	over	H5674	2Sa17:20.20		
 2Sa17:20	2Sa17:20.t24	word	the	H4323			2Sa17:20.7+2Sa17:20.9+2Sa17:20.22+2Sa17:20.26
-2Sa17:20	2Sa17:20.t25	word	brook	H4323	2Sa17:20.25		
+2Sa17:20	2Sa17:20.t25	word	brook,”	H4323	2Sa17:20.25		
 2Sa17:20	2Sa17:20.t26	word	she	H802	2Sa17:20.19		
-2Sa17:20	2Sa17:20.t27	word	replied	H559	2Sa17:20.19		
+2Sa17:20	2Sa17:20.t27	word	replied.	H559	2Sa17:20.19		
 2Sa17:20	2Sa17:20.t28	word	The	H1245			2Sa17:20.7+2Sa17:20.9+2Sa17:20.22+2Sa17:20.26
 2Sa17:20	2Sa17:20.t29	word	men	H1245	2Sa17:20.29		
 2Sa17:20	2Sa17:20.t30	word	searched	H1245	2Sa17:20.29		
@@ -634,7 +634,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa17:21	2Sa17:21.t19	word	inform	H5046	2Sa17:21.15		
 2Sa17:21	2Sa17:21.t20	word	King	H4428	2Sa17:21.17		
 2Sa17:21	2Sa17:21.t21	word	David,	H1732	2Sa17:21.18		
-2Sa17:21	2Sa17:21.t22	word	saying	H559	2Sa17:21.20		
+2Sa17:21	2Sa17:21.t22	word	saying,	H559	2Sa17:21.20		
 2Sa17:21	2Sa17:21.t23	word	“Get	H6965	2Sa17:21.24		
 2Sa17:21	2Sa17:21.t24	word	up	H6965	2Sa17:21.24		
 2Sa17:21	2Sa17:21.t25	word	and	H5674	2Sa17:21.25		
@@ -668,7 +668,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa17:22	2Sa17:22.t14	word	the	H3383	2Sa17:22.16		
 2Sa17:22	2Sa17:22.t15	word	Jordan.	H3383	2Sa17:22.17		
 2Sa17:22	2Sa17:22.t16	word	By	H5704	2Sa17:22.18		
-2Sa17:22	2Sa17:22.t17	word	daybreak	H216	2Sa17:22.20		
+2Sa17:22	2Sa17:22.t17	word	daybreak,	H216	2Sa17:22.20		
 2Sa17:22	2Sa17:22.t18	word	there	H3808	2Sa17:22.26		
 2Sa17:22	2Sa17:22.t19	word	was	H3808	2Sa17:22.26		
 2Sa17:22	2Sa17:22.t20	word	no	H3808	2Sa17:22.26		

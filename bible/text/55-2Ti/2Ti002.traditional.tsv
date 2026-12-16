@@ -72,7 +72,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti2:4	2Ti2:4.t16	word	who]	G3588	None		
 2Ti2:4	2Ti2:4.t17	word	enlisted	G4758	2Ti2:4.10		
 2Ti2:4	2Ti2:4.t18	word	him.	G4758	2Ti2:4.10		
-2Ti2:5	2Ti2:5.t1	word	Likewise	G1161	2Ti2:5.02		
+2Ti2:5	2Ti2:5.t1	word	Likewise,	G1161	2Ti2:5.02		
 2Ti2:5	2Ti2:5.t2	word	a	G5100	None		
 2Ti2:5	2Ti2:5.t3	word	competitor	G118	2Ti2:5.04		
 2Ti2:5	2Ti2:5.t4	word	does	G4737	2Ti2:5.07		
@@ -239,8 +239,8 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti2:14	2Ti2:14.t1	Heading	The Lord’s Approved Workman				
 2Ti2:14	2Ti2:14.t2	Paragraph Start					
 2Ti2:14	2Ti2:14.t3	word	Remind	G5279	2Ti2:14.02		
-2Ti2:14	2Ti2:14.t4	word	the	G5279			2Ti2:14.05+2Ti2:14.14
-2Ti2:14	2Ti2:14.t5	word	believers	G5279	2Ti2:14.02		
+2Ti2:14	2Ti2:14.t4	word	[the	G5279			2Ti2:14.05+2Ti2:14.14
+2Ti2:14	2Ti2:14.t5	word	believers]	G5279	2Ti2:14.02		
 2Ti2:14	2Ti2:14.t6	word	of	G3778	2Ti2:14.01		
 2Ti2:14	2Ti2:14.t7	word	these	G3778	2Ti2:14.01		
 2Ti2:14	2Ti2:14.t8	word	things,	G3778	2Ti2:14.01		

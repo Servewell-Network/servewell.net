@@ -320,7 +320,7 @@ Act9:15	Act9:15.t4	word	said	G2036	Act9:15.01
 Act9:15	Act9:15.t5	word	the	G3588			Act9:15.05+Act9:15.14+Act9:15.16+Act9:15.20
 Act9:15	Act9:15.t6	word	Lord.	G2962	Act9:15.06		
 Act9:15	Act9:15.t7	Paragraph Start					
-Act9:15	Act9:15.t8	word	This	G3778	Act9:15.13		
+Act9:15	Act9:15.t8	word	“This	G3778	Act9:15.13		
 Act9:15	Act9:15.t9	word	[man]	G3778	None		
 Act9:15	Act9:15.t10	word	is	G1510	Act9:15.11		
 Act9:15	Act9:15.t11	word	My	G1473	Act9:15.06		
@@ -365,7 +365,7 @@ Act9:17	Act9:17.t7	word	house,	G3614	Act9:17.08
 Act9:17	Act9:17.t8	word	and	G2532	Act9:17.09		
 Act9:17	Act9:17.t9	word	[when]	G2532	None		
 Act9:17	Act9:17.t10	word	he	G1525	Act9:17.15		
-Act9:17	Act9:17.t11	word	arrived	G1525	Act9:17.05		
+Act9:17	Act9:17.t11	word	arrived,	G1525	Act9:17.05		
 Act9:17	Act9:17.t12	word	he	G2007	Act9:17.15		
 Act9:17	Act9:17.t13	word	placed	G2007	Act9:17.10		
 Act9:17	Act9:17.t14	word	[his]	G3588	None		
@@ -459,7 +459,7 @@ Act9:20	Act9:20.t8	word	Jesus	G2424	Act9:20.08
 Act9:20	Act9:20.t9	word	in	G1722	Act9:20.03		
 Act9:20	Act9:20.t10	word	the	G3588			Act9:20.04+Act9:20.07+Act9:20.12+Act9:20.14
 Act9:20	Act9:20.t11	word	synagogues,	G4864	Act9:20.05		
-Act9:20	Act9:20.t12	word	declaring	G3754	Act9:20.09		
+Act9:20	Act9:20.t12	word	[declaring],	G3754	Act9:20.09		
 Act9:20	Act9:20.t13	word	“He	G3778	Act9:20.10		
 Act9:20	Act9:20.t14	word	is	G1510	Act9:20.11		
 Act9:20	Act9:20.t15	word	the	G3588			Act9:20.04+Act9:20.07+Act9:20.12+Act9:20.14
@@ -574,8 +574,8 @@ Act9:25	Act9:25.t11	word	in	G1722	Act9:25.13
 Act9:25	Act9:25.t12	word	a	G4711			Act9:25.03+Act9:25.08
 Act9:25	Act9:25.t13	word	basket	G4711	Act9:25.14		
 Act9:25	Act9:25.t14	word	through	G1223	Act9:25.07		
-Act9:25	Act9:25.t15	word	a	G1223			Act9:25.03+Act9:25.08
-Act9:25	Act9:25.t16	word	window	G1223	Act9:25.07		
+Act9:25	Act9:25.t15	word	[a	G1223			Act9:25.03+Act9:25.08
+Act9:25	Act9:25.t16	word	window]	G1223	Act9:25.07		
 Act9:25	Act9:25.t17	word	in	G3588	Act9:25.03		
 Act9:25	Act9:25.t18	word	the	G3588			Act9:25.03+Act9:25.08
 Act9:25	Act9:25.t19	word	wall.	G5038	Act9:25.09		
@@ -780,7 +780,7 @@ Act9:34	Act9:34.t12	word	and	G2532	Act9:34.13
 Act9:34	Act9:34.t13	word	put	G4766	Act9:34.14		
 Act9:34	Act9:34.t14	word	away	G4766	Act9:34.14		
 Act9:34	Act9:34.t15	word	your	G4766	Act9:34.14		
-Act9:34	Act9:34.t16	word	mat	G4766	Act9:34.14		
+Act9:34	Act9:34.t16	word	mat.”	G4766	Act9:34.14		
 Act9:34	Act9:34.t17	word	Immediately	G2112	Act9:34.17		
 Act9:34	Act9:34.t18	word	[Aeneas]	G450	None		
 Act9:34	Act9:34.t19	word	got	G450	Act9:34.12		

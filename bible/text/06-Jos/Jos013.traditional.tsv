@@ -129,7 +129,7 @@ Jos13:5	Jos13:5.t10	word	all	H3605	Jos13:5.7
 Jos13:5	Jos13:5.t11	word	Lebanon	H3844	Jos13:5.10		
 Jos13:5	Jos13:5.t12	word	to	H4217	Jos13:5.11		
 Jos13:5	Jos13:5.t13	word	the	H4217			Jos13:5.2+Jos13:5.4+Jos13:5.9+Jos13:5.12
-Jos13:5	Jos13:5.t14	word	east	H4217	Jos13:5.11		
+Jos13:5	Jos13:5.t14	word	east,	H4217	Jos13:5.11		
 Jos13:5	Jos13:5.t15	word	from	H1171	Jos13:5.16		
 Jos13:5	Jos13:5.t16	word	Baal-gad	H1171	Jos13:5.16		
 Jos13:5	Jos13:5.t17	word	below	H8478	Jos13:5.17		
@@ -526,7 +526,7 @@ Jos13:22	Jos13:22.t8	word	Balaam	H1109	Jos13:22.4
 Jos13:22	Jos13:22.t9	word	son	H1160	Jos13:22.5		
 Jos13:22	Jos13:22.t10	word	of	H1160	Jos13:22.11		
 Jos13:22	Jos13:22.t11	word	Beor	H1160	Jos13:22.7		
-Jos13:22	Jos13:22.t12	word	along	H2026	Jos13:22.10		
+Jos13:22	Jos13:22.t12	word	[along	H2026	Jos13:22.10		
 Jos13:22	Jos13:22.t13	word	with	H2026	Jos13:22.10		
 Jos13:22	Jos13:22.t14	word	the	H2026			Jos13:22.8
 Jos13:22	Jos13:22.t15	word	others]	H2026	None		

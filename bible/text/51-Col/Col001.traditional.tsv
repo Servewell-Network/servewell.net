@@ -445,8 +445,8 @@ Col1:21	Col1:21.t2	word	Once	G4218	Col1:21.03
 Col1:21	Col1:21.t3	word	you	G4771	Col1:21.02		
 Col1:21	Col1:21.t4	word	were	G1510	Col1:21.04		
 Col1:21	Col1:21.t5	word	alienated	G526	Col1:21.05		
-Col1:21	Col1:21.t6	word	from	G526	Col1:21.05		
-Col1:21	Col1:21.t7	word	God	G526	Col1:21.05		
+Col1:21	Col1:21.t6	word	[from	G526	Col1:21.05		
+Col1:21	Col1:21.t7	word	God]	G526	Col1:21.05		
 Col1:21	Col1:21.t8	word	and	G2532	Col1:21.06		
 Col1:21	Col1:21.t9	word	were	G2190	Col1:21.07		
 Col1:21	Col1:21.t10	word	hostile	G2190	Col1:21.07		
@@ -478,7 +478,7 @@ Col1:22	Col1:22.t18	word	and	G2532	Col1:22.18
 Col1:22	Col1:22.t19	word	blameless	G410	Col1:22.19		
 Col1:22	Col1:22.t20	word	in	G2714	Col1:22.04		
 Col1:22	Col1:22.t21	word	His	G2714	Col1:22.20		
-Col1:22	Col1:22.t22	word	presence	G2714	Col1:22.20		
+Col1:22	Col1:22.t22	word	presence—	G2714	Col1:22.20		
 Col1:23	Col1:23.t1	word	if	G1487	Col1:23.01		
 Col1:23	Col1:23.t2	word	indeed	G1065	Col1:23.02		
 Col1:23	Col1:23.t3	word	you	G1961	Col1:23.03		

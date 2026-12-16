@@ -47,7 +47,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ch11:2	1Ch11:2.t24	word	LORD	H3068	1Ch11:2.23		
 1Ch11:2	1Ch11:2.t25	word	your	H430	1Ch11:2.25		
 1Ch11:2	1Ch11:2.t26	word	God	H430	1Ch11:2.24		
-1Ch11:2	1Ch11:2.t27	word	said	H559	1Ch11:2.22		
+1Ch11:2	1Ch11:2.t27	word	said,	H559	1Ch11:2.22		
 1Ch11:2	1Ch11:2.t28	word	‘You	H859	1Ch11:2.28		
 1Ch11:2	1Ch11:2.t29	word	will	H7462	1Ch11:2.29		
 1Ch11:2	1Ch11:2.t30	word	shepherd	H7462	1Ch11:2.29		
@@ -60,7 +60,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ch11:2	1Ch11:2.t37	word	be	H1961	1Ch11:2.39		
 1Ch11:2	1Ch11:2.t38	word	ruler	H5057	1Ch11:2.40		
 1Ch11:2	1Ch11:2.t39	word	over	H5921	1Ch11:2.41		
-1Ch11:2	1Ch11:2.t40	word	[them]	H5971	None		
+1Ch11:2	1Ch11:2.t40	word	[them].’”	H5971	None		
 1Ch11:3	1Ch11:3.t1	Paragraph Start					
 1Ch11:3	1Ch11:3.t2	word	So	H3605	1Ch11:3.1		
 1Ch11:3	1Ch11:3.t3	word	all	H3605	1Ch11:3.3		
@@ -136,7 +136,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ch11:5	1Ch11:5.t13	word	in	H935	1Ch11:5.8		
 1Ch11:5	1Ch11:5.t14	word	here.”	H2008	1Ch11:5.9		
 1Ch11:5	1Ch11:5.t15	Paragraph Start					
-1Ch11:5	1Ch11:5.t16	word	Nevertheless	H1732	1Ch11:5.12		
+1Ch11:5	1Ch11:5.t16	word	Nevertheless,	H1732	1Ch11:5.12		
 1Ch11:5	1Ch11:5.t17	word	David	H1732	1Ch11:5.12		
 1Ch11:5	1Ch11:5.t18	word	captured	H3920	1Ch11:5.11		
 1Ch11:5	1Ch11:5.t19	word	the	H4686	None		
@@ -481,7 +481,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ch11:18	1Ch11:18.t29	word	to	H8354	1Ch11:18.32		
 1Ch11:18	1Ch11:18.t30	word	drink	H8354	1Ch11:18.33		
 1Ch11:18	1Ch11:18.t31	word	it;	H8354	1Ch11:18.33		
-1Ch11:18	1Ch11:18.t32	word	instead	H5258	1Ch11:18.36		
+1Ch11:18	1Ch11:18.t32	word	instead,	H5258	1Ch11:18.36		
 1Ch11:18	1Ch11:18.t33	word	he	H5258	1Ch11:18.36		
 1Ch11:18	1Ch11:18.t34	word	poured	H5258	1Ch11:18.36		
 1Ch11:18	1Ch11:18.t35	word	it	H5258	1Ch11:18.36		

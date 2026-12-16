@@ -69,11 +69,11 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ch18:3	2Ch18:3.t14	word	with	H5973	2Ch18:3.33		
 2Ch18:3	2Ch18:3.t15	word	me	H5973	2Ch18:3.33		
 2Ch18:3	2Ch18:3.t16	word	against	H7418	2Ch18:3.14		
-2Ch18:3	2Ch18:3.t17	word	Ramoth-gilead	H7418	2Ch18:3.16		
+2Ch18:3	2Ch18:3.t17	word	Ramoth-gilead?”	H7418	2Ch18:3.16		
 2Ch18:3	2Ch18:3.t18	Paragraph Start					
 2Ch18:3	2Ch18:3.t19	word	And	H559	2Ch18:3.1		
 2Ch18:3	2Ch18:3.t20	word	Jehoshaphat	H559	2Ch18:3.9		
-2Ch18:3	2Ch18:3.t21	word	replied	H559	2Ch18:3.19		
+2Ch18:3	2Ch18:3.t21	word	replied,	H559	2Ch18:3.19		
 2Ch18:3	2Ch18:3.t22	word	“I	H3644	2Ch18:3.22		
 2Ch18:3	2Ch18:3.t23	word	[am]	H3644	None		
 2Ch18:3	2Ch18:3.t24	word	as	H3644	2Ch18:3.22		
@@ -171,13 +171,13 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ch18:6	2Ch18:6.t16	word	whom	H853			2Ch18:6.11+2Ch18:6.12
 2Ch18:6	2Ch18:6.t17	word	we	H853	2Ch18:6.12		
 2Ch18:6	2Ch18:6.t18	word	can	H853			2Ch18:6.11+2Ch18:6.12
-2Ch18:6	2Ch18:6.t19	word	inquire	H853			2Ch18:6.11+2Ch18:6.12
+2Ch18:6	2Ch18:6.t19	word	inquire?”	H853			2Ch18:6.11+2Ch18:6.12
 2Ch18:7	2Ch18:7.t1	Paragraph Start					
 2Ch18:7	2Ch18:7.t2	word	The	H4428	2Ch18:7.53		
 2Ch18:7	2Ch18:7.t3	word	king	H4428	2Ch18:7.54		
 2Ch18:7	2Ch18:7.t4	word	of	H3478	2Ch18:7.3		
 2Ch18:7	2Ch18:7.t5	word	Israel	H3478	2Ch18:7.5		
-2Ch18:7	2Ch18:7.t6	word	answered	H559	2Ch18:7.2		
+2Ch18:7	2Ch18:7.t6	word	answered,	H559	2Ch18:7.2		
 2Ch18:7	2Ch18:7.t7	word	“There	H5750	2Ch18:7.10		
 2Ch18:7	2Ch18:7.t8	word	is	H5750	2Ch18:7.10		
 2Ch18:7	2Ch18:7.t9	word	still	H5750	2Ch18:7.10		
@@ -352,7 +352,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ch18:12	2Ch18:12.t11	word	call	H7121	2Ch18:12.9		
 2Ch18:12	2Ch18:12.t12	word	Micaiah	H4321	2Ch18:12.11		
 2Ch18:12	2Ch18:12.t13	word	instructed	H1696	2Ch18:12.12		
-2Ch18:12	2Ch18:12.t14	word	him	H1696	2Ch18:12.12		
+2Ch18:12	2Ch18:12.t14	word	him,	H1696	2Ch18:12.12		
 2Ch18:12	2Ch18:12.t15	word	“Behold,	H2009	2Ch18:12.17		
 2Ch18:12	2Ch18:12.t16	word	with	H6310	2Ch18:12.21		
 2Ch18:12	2Ch18:12.t17	word	one	H6310	2Ch18:12.21		
@@ -399,7 +399,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ch18:14	2Ch18:14.t1	Paragraph Start					
 2Ch18:14	2Ch18:14.t2	word	When	H935	2Ch18:14.2		
 2Ch18:14	2Ch18:14.t3	word	Micaiah	H935	2Ch18:14.2		
-2Ch18:14	2Ch18:14.t4	word	arrived	H935	2Ch18:14.2		
+2Ch18:14	2Ch18:14.t4	word	arrived,	H935	2Ch18:14.2		
 2Ch18:14	2Ch18:14.t5	word	the	H4428	2Ch18:14.5		
 2Ch18:14	2Ch18:14.t6	word	king	H4428	2Ch18:14.10		
 2Ch18:14	2Ch18:14.t7	word	asked	H559	2Ch18:14.8		
@@ -571,7 +571,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ch18:19	2Ch18:19.t16	word	and	H5307	2Ch18:19.12		
 2Ch18:19	2Ch18:19.t17	word	fall	H5307	2Ch18:19.15		
 2Ch18:19	2Ch18:19.t18	word	at	H7418	2Ch18:19.16		
-2Ch18:19	2Ch18:19.t19	word	Ramoth-gilead	H7418	2Ch18:19.17		
+2Ch18:19	2Ch18:19.t19	word	Ramoth-gilead?’	H7418	2Ch18:19.17		
 2Ch18:19	2Ch18:19.t20	Paragraph Start					
 2Ch18:19	2Ch18:19.t21	word	And	H2088	2Ch18:19.19		
 2Ch18:19	2Ch18:19.t22	word	one	H2088	2Ch18:19.25		
@@ -865,7 +865,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ch18:30	2Ch18:30.t21	word	the	H4428			2Ch18:30.8+2Ch18:30.20+2Ch18:30.24
 2Ch18:30	2Ch18:30.t22	word	king	H4428	2Ch18:30.31		
 2Ch18:30	2Ch18:30.t23	word	of	H3478	2Ch18:30.32		
-2Ch18:30	2Ch18:30.t24	word	Israel	H3478	2Ch18:30.32		
+2Ch18:30	2Ch18:30.t24	word	Israel.”	H3478	2Ch18:30.32		
 2Ch18:31	2Ch18:31.t1	Paragraph Start					
 2Ch18:31	2Ch18:31.t2	word	When	H7393	2Ch18:31.7		
 2Ch18:31	2Ch18:31.t3	word	the	H7393	2Ch18:31.6		

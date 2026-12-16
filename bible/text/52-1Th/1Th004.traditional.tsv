@@ -21,7 +21,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Th4:1	1Th4:1.t20	word	is	G700	1Th4:1.22		
 1Th4:1	1Th4:1.t21	word	pleasing	G700	1Th4:1.22		
 1Th4:1	1Th4:1.t22	word	to	G2316	1Th4:1.23		
-1Th4:1	1Th4:1.t23	word	God	G2316	1Th4:1.23		
+1Th4:1	1Th4:1.t23	word	God,	G2316	1Th4:1.23		
 1Th4:1	1Th4:1.t24	word	just	G2531	1Th4:1.12		
 1Th4:1	1Th4:1.t25	word	as	G2531	1Th4:1.12		
 1Th4:1	1Th4:1.t26	word	you	G3880	1Th4:1.13		
@@ -266,8 +266,8 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Th4:13	1Th4:13.t13	word	those	G3588	1Th4:13.08		
 1Th4:13	1Th4:13.t14	word	who	G3588	1Th4:13.08		
 1Th4:13	1Th4:13.t15	word	sleep	G2837	1Th4:13.09		
-1Th4:13	1Th4:13.t16	word	in	G2837	1Th4:13.09		
-1Th4:13	1Th4:13.t17	word	death	G2837	1Th4:13.09		
+1Th4:13	1Th4:13.t16	word	[in	G2837	1Th4:13.09		
+1Th4:13	1Th4:13.t17	word	death],	G2837	1Th4:13.09		
 1Th4:13	1Th4:13.t18	Footnotes	Literally <i>those who have fallen asleep</i>, as in verses 14 and 15				
 1Th4:13	1Th4:13.t19	word	so	G2443	1Th4:13.10		
 1Th4:13	1Th4:13.t20	word	that	G2443	1Th4:13.10		

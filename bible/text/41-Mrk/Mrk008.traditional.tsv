@@ -25,7 +25,7 @@ Mrk8:1	Mrk8:1.t23	word	disciples	G3101	Mrk8:1.18
 Mrk8:1	Mrk8:1.t24	word	{to	G3101	None		
 Mrk8:1	Mrk8:1.t25	word	Him}	G3101	None		
 Mrk8:1	Mrk8:1.t26	word	[and]	G3004	None		
-Mrk8:1	Mrk8:1.t27	word	said	G3004	Mrk8:1.20		
+Mrk8:1	Mrk8:1.t27	word	said,	G3004	Mrk8:1.20		
 Mrk8:2	Mrk8:2.t1	Paragraph Start					
 Mrk8:2	Mrk8:2.t2	word	“I	G4697	Mrk8:2.01		
 Mrk8:2	Mrk8:2.t3	word	have	G4697	Mrk8:2.01		
@@ -72,7 +72,7 @@ Mrk8:3	Mrk8:3.t22	End Text	</span>
 Mrk8:4	Mrk8:4.t1	Paragraph Start					
 Mrk8:4	Mrk8:4.t2	word	His	G846	Mrk8:4.06		
 Mrk8:4	Mrk8:4.t3	word	disciples	G3101	Mrk8:4.05		
-Mrk8:4	Mrk8:4.t4	word	replied	G611	Mrk8:4.02		
+Mrk8:4	Mrk8:4.t4	word	replied,	G611	Mrk8:4.02		
 Mrk8:4	Mrk8:4.t5	word	“Where	G4159	Mrk8:4.08		
 Mrk8:4	Mrk8:4.t6	word	in	G1909	Mrk8:4.15		
 Mrk8:4	Mrk8:4.t7	word	this	G2047	Mrk8:4.16		
@@ -192,7 +192,7 @@ Mrk8:9	Mrk8:9.t4	word	thousand	G5070	Mrk8:9.06
 Mrk8:9	Mrk8:9.t5	word	[men]	G5070	None		
 Mrk8:9	Mrk8:9.t6	Footnotes	<i>Men</i> is implied here, that is, in addition to women and children; see Matthew 15:38.				
 Mrk8:9	Mrk8:9.t7	word	were	G1510	Mrk8:9.01		
-Mrk8:9	Mrk8:9.t8	word	present.	G1510	Mrk8:9.01		
+Mrk8:9	Mrk8:9.t8	word	[present].	G1510	Mrk8:9.01		
 Mrk8:9	Mrk8:9.t9	Paragraph Start					
 Mrk8:9	Mrk8:9.t10	word	And	G2532	Mrk8:9.07		
 Mrk8:9	Mrk8:9.t11	word	when	G2532	Mrk8:9.07		
@@ -447,7 +447,7 @@ Mrk8:21	Mrk8:21.t3	word	He	G2036	Mrk8:21.02
 Mrk8:21	Mrk8:21.t4	word	asked	G2036	Mrk8:21.02		
 Mrk8:21	Mrk8:21.t5	word	them,	G846	Mrk8:21.03		
 Mrk8:21	Mrk8:21.t6	Paragraph Start					
-Mrk8:21	Mrk8:21.t7	word	Do	G4920	Mrk8:21.06		
+Mrk8:21	Mrk8:21.t7	word	“Do	G4920	Mrk8:21.06		
 Mrk8:21	Mrk8:21.t8	word	you	G4920	Mrk8:21.06		
 Mrk8:21	Mrk8:21.t9	word	still	G4920	Mrk8:21.06		
 Mrk8:21	Mrk8:21.t10	word	not	G4920	Mrk8:21.06		
@@ -502,7 +502,7 @@ Mrk8:23	Mrk8:23.t27	word	hands	G5495	Mrk8:23.20
 Mrk8:23	Mrk8:23.t28	word	on	G846	Mrk8:23.21		
 Mrk8:23	Mrk8:23.t29	word	him.	G846	Mrk8:23.21		
 Mrk8:23	Mrk8:23.t30	Paragraph Start					
-Mrk8:23	Mrk8:23.t31	word	Can	G991	Mrk8:23.26		
+Mrk8:23	Mrk8:23.t31	word	“Can	G991	Mrk8:23.26		
 Mrk8:23	Mrk8:23.t32	word	you	G991	Mrk8:23.26		
 Mrk8:23	Mrk8:23.t33	word	see	G991	Mrk8:23.26		
 Mrk8:23	Mrk8:23.t34	word	anything?”	G5100	Mrk8:23.25		
@@ -561,7 +561,7 @@ Mrk8:26	Mrk8:26.t4	word	home	G3624	Mrk8:26.06
 Mrk8:26	Mrk8:26.t5	word	[and]	G3004	None		
 Mrk8:26	Mrk8:26.t6	word	said,	G3004	Mrk8:26.08		
 Mrk8:26	Mrk8:26.t7	Paragraph Start					
-Mrk8:26	Mrk8:26.t8	word	Do	G1525	Mrk8:26.13		
+Mrk8:26	Mrk8:26.t8	word	“Do	G1525	Mrk8:26.13		
 Mrk8:26	Mrk8:26.t9	word	not	G1525	Mrk8:26.13		
 Mrk8:26	Mrk8:26.t10	word	go	G1525	Mrk8:26.13		
 Mrk8:26	Mrk8:26.t11	word	back	G1525	Mrk8:26.13		
@@ -602,7 +602,7 @@ Mrk8:27	Mrk8:27.t30	word	am?”	G1510	Mrk8:27.30
 Mrk8:27	Mrk8:27.t31	End Text	</span>				
 Mrk8:28	Mrk8:28.t1	Paragraph Start					
 Mrk8:28	Mrk8:28.t2	word	They	G2036	Mrk8:28.03		
-Mrk8:28	Mrk8:28.t3	word	replied	G2036	Mrk8:28.03		
+Mrk8:28	Mrk8:28.t3	word	replied,	G2036	Mrk8:28.03		
 Mrk8:28	Mrk8:28.t4	word	“[Some	G2491	None		
 Mrk8:28	Mrk8:28.t5	word	say]	G2491	None		
 Mrk8:28	Mrk8:28.t6	word	John	G2491	Mrk8:28.07		
@@ -636,7 +636,7 @@ Mrk8:29	Mrk8:29.t15	word	am?”	G1510	Mrk8:29.18
 Mrk8:29	Mrk8:29.t16	End Text	</span>				
 Mrk8:29	Mrk8:29.t17	Paragraph Start					
 Mrk8:29	Mrk8:29.t18	word	Peter	G4074	Mrk8:29.14		
-Mrk8:29	Mrk8:29.t19	word	answered	G611	Mrk8:29.11		
+Mrk8:29	Mrk8:29.t19	word	answered,	G611	Mrk8:29.11		
 Mrk8:29	Mrk8:29.t20	word	“You	G4771	Mrk8:29.17		
 Mrk8:29	Mrk8:29.t21	word	are	G1510	Mrk8:29.18		
 Mrk8:29	Mrk8:29.t22	word	the	G3588			Mrk8:29.13+Mrk8:29.19

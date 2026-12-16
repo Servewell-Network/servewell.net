@@ -47,8 +47,8 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co6:2	1Co6:2.t21	word	you	G370	1Co6:2.17		
 1Co6:2	1Co6:2.t22	word	not	G370	1Co6:2.17		
 1Co6:2	1Co6:2.t23	word	competent	G370	1Co6:2.17		
-1Co6:2	1Co6:2.t24	word	to	G1646	1Co6:2.20		
-1Co6:2	1Co6:2.t25	word	judge	G1646	1Co6:2.20		
+1Co6:2	1Co6:2.t24	word	[to	G1646	1Co6:2.20		
+1Co6:2	1Co6:2.t25	word	judge]	G1646	1Co6:2.20		
 1Co6:2	1Co6:2.t26	word	trivial	G1646	1Co6:2.20		
 1Co6:2	1Co6:2.t27	word	cases?	G2922	1Co6:2.19		
 1Co6:3	1Co6:3.t1	word	Do	G1492	1Co6:3.02		
@@ -275,7 +275,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co6:12	1Co6:12.t22	word	mastered	G1850	1Co6:12.14		
 1Co6:12	1Co6:12.t23	word	by	G5259	1Co6:12.15		
 1Co6:12	1Co6:12.t24	word	anything.	G5100	1Co6:12.16		
-1Co6:13	1Co6:13.t1	word	Food	G1033	1Co6:13.02		
+1Co6:13	1Co6:13.t1	word	“Food	G1033	1Co6:13.02		
 1Co6:13	1Co6:13.t2	word	for	G3588	1Co6:13.03		
 1Co6:13	1Co6:13.t3	word	the	G3588			1Co6:13.01+1Co6:13.03+1Co6:13.06+1Co6:13.08+1Co6:13.10+1Co6:13.18+1Co6:13.22+1Co6:13.25+1Co6:13.28+1Co6:13.30
 1Co6:13	1Co6:13.t4	word	stomach	G2836	1Co6:13.04		

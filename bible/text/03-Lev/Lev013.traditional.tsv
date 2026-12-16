@@ -79,7 +79,7 @@ Lev13:3	Lev13:3.t27	word	be	H6013	Lev13:3.25
 Lev13:3	Lev13:3.t28	word	deeper	H6013	Lev13:3.25		
 Lev13:3	Lev13:3.t29	word	than	H5785	Lev13:3.26		
 Lev13:3	Lev13:3.t30	word	the	H5785			Lev13:3.3+Lev13:3.7+Lev13:3.12+Lev13:3.23+Lev13:3.36
-Lev13:3	Lev13:3.t31	word	skin	H5785	Lev13:3.27		
+Lev13:3	Lev13:3.t31	word	skin,	H5785	Lev13:3.27		
 Lev13:3	Lev13:3.t32	word	it	H1931	Lev13:3.32		
 Lev13:3	Lev13:3.t33	word	is	H6883	Lev13:3.30		
 Lev13:3	Lev13:3.t34	word	a	H6883			Lev13:3.3+Lev13:3.7+Lev13:3.12+Lev13:3.23+Lev13:3.36
@@ -271,7 +271,7 @@ Lev13:9	Lev13:9.t3	word	anyone	H120	Lev13:9.6
 Lev13:9	Lev13:9.t4	word	develops	H1961	Lev13:9.4		
 Lev13:9	Lev13:9.t5	word	a	H5061			Lev13:9.11
 Lev13:9	Lev13:9.t6	word	skin	H5061	Lev13:9.1		
-Lev13:9	Lev13:9.t7	word	disease	H5061	Lev13:9.1		
+Lev13:9	Lev13:9.t7	word	disease,	H5061	Lev13:9.1		
 Lev13:9	Lev13:9.t8	word	he	H935	Lev13:9.8		
 Lev13:9	Lev13:9.t9	word	must	H935	Lev13:9.8		
 Lev13:9	Lev13:9.t10	word	be	H935	Lev13:9.4		
@@ -1181,7 +1181,7 @@ Lev13:43	Lev13:43.t21	word	reddish-white	H3836	Lev13:43.13
 Lev13:43	Lev13:43.t22	word	like	H4758	Lev13:43.22		
 Lev13:43	Lev13:43.t23	word	a	H5785			Lev13:43.5+Lev13:43.11
 Lev13:43	Lev13:43.t24	word	skin	H5785	Lev13:43.25		
-Lev13:43	Lev13:43.t25	word	disease	H6883	Lev13:43.24		
+Lev13:43	Lev13:43.t25	word	disease,	H6883	Lev13:43.24		
 Lev13:44	Lev13:44.t1	word	the	H376			Lev13:44.10
 Lev13:44	Lev13:44.t2	word	man	H376	Lev13:44.1		
 Lev13:44	Lev13:44.t3	word	is	H6879	Lev13:44.3		
@@ -1276,7 +1276,7 @@ Lev13:48	Lev13:48.t9	word	or	H176	Lev13:48.12
 Lev13:48	Lev13:48.t10	word	any	H5785	Lev13:48.14		
 Lev13:48	Lev13:48.t11	word	article	H5785	Lev13:48.14		
 Lev13:48	Lev13:48.t12	word	of	H5785	Lev13:48.14		
-Lev13:48	Lev13:48.t13	word	leather	H5785	Lev13:48.14		
+Lev13:48	Lev13:48.t13	word	leather—	H5785	Lev13:48.14		
 Lev13:49	Lev13:49.t1	word	and	H5061	Lev13:49.1		
 Lev13:49	Lev13:49.t2	word	if	H5061	Lev13:49.1		
 Lev13:49	Lev13:49.t3	word	the	H5061	Lev13:49.3		

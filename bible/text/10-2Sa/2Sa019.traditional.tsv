@@ -582,7 +582,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa19:18	2Sa19:18.t34	word	the	H4428	2Sa19:18.28		
 2Sa19:18	2Sa19:18.t35	word	king	H4428	2Sa19:18.29		
 2Sa19:19	2Sa19:19.t1	word	and	H559	2Sa19:19.1		
-2Sa19:19	2Sa19:19.t2	word	said	H559	2Sa19:19.2		
+2Sa19:19	2Sa19:19.t2	word	said,	H559	2Sa19:19.2		
 2Sa19:19	2Sa19:19.t3	word	“My	H113	2Sa19:19.14		
 2Sa19:19	2Sa19:19.t4	word	lord,	H113	2Sa19:19.13		
 2Sa19:19	2Sa19:19.t5	word	do	H408	2Sa19:19.7		
@@ -901,7 +901,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa19:29	2Sa19:29.t1	Paragraph Start					
 2Sa19:29	2Sa19:29.t2	word	The	H4428	2Sa19:29.5		
 2Sa19:29	2Sa19:29.t3	word	king	H4428	2Sa19:29.6		
-2Sa19:29	2Sa19:29.t4	word	replied	H559	2Sa19:29.2		
+2Sa19:29	2Sa19:29.t4	word	replied,	H559	2Sa19:29.2		
 2Sa19:29	2Sa19:29.t5	word	“Why	H4100	2Sa19:29.8		
 2Sa19:29	2Sa19:29.t6	word	say	H1696	2Sa19:29.13		
 2Sa19:29	2Sa19:29.t7	word	any	H5750	2Sa19:29.10		
@@ -1020,7 +1020,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa19:34	2Sa19:34.t1	Paragraph Start					
 2Sa19:34	2Sa19:34.t2	word	But	H1271	2Sa19:34.1		
 2Sa19:34	2Sa19:34.t3	word	Barzillai	H1271	2Sa19:34.3		
-2Sa19:34	2Sa19:34.t4	word	replied	H559	2Sa19:34.2		
+2Sa19:34	2Sa19:34.t4	word	replied,	H559	2Sa19:34.2		
 2Sa19:34	2Sa19:34.t5	word	“How	H4100	2Sa19:34.8		
 2Sa19:34	2Sa19:34.t6	word	many	H4100	2Sa19:34.9		
 2Sa19:34	2Sa19:34.t7	word	years	H3117	2Sa19:34.11		
@@ -1338,7 +1338,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa19:43	2Sa19:43.t10	word	the	H376	None		
 2Sa19:43	2Sa19:43.t11	word	men	H376	2Sa19:43.3		
 2Sa19:43	2Sa19:43.t12	word	of	H3478	2Sa19:43.5		
-2Sa19:43	2Sa19:43.t13	word	Israel	H3478	2Sa19:43.55		
+2Sa19:43	2Sa19:43.t13	word	Israel,	H3478	2Sa19:43.55		
 2Sa19:43	2Sa19:43.t14	word	“so	H1571	2Sa19:43.20		
 2Sa19:43	2Sa19:43.t15	word	we	H1571	2Sa19:43.20		
 2Sa19:43	2Sa19:43.t16	word	have	H1571	2Sa19:43.20		

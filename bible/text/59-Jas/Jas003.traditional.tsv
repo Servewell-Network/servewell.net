@@ -16,8 +16,8 @@ Jas3:1	Jas3:1.t14	word	you	G1492	Jas3:1.02
 Jas3:1	Jas3:1.t15	word	know	G1492	Jas3:1.07		
 Jas3:1	Jas3:1.t16	word	that	G3754	Jas3:1.08		
 Jas3:1	Jas3:1.t17	word	we	G2983	Jas3:1.11		
-Jas3:1	Jas3:1.t18	word	who	G2983	Jas3:1.11		
-Jas3:1	Jas3:1.t19	word	teach	G2983	Jas3:1.11		
+Jas3:1	Jas3:1.t18	word	[who	G2983	Jas3:1.11		
+Jas3:1	Jas3:1.t19	word	teach]	G2983	Jas3:1.11		
 Jas3:1	Jas3:1.t20	word	will	G2983	Jas3:1.11		
 Jas3:1	Jas3:1.t21	word	be	G2983	Jas3:1.11		
 Jas3:1	Jas3:1.t22	word	judged	G2917	Jas3:1.10		
@@ -345,8 +345,8 @@ Jas3:16	Jas3:16.t5	word	selfish	G2052	Jas3:16.05
 Jas3:16	Jas3:16.t6	word	ambition	G2052	Jas3:16.05		
 Jas3:16	Jas3:16.t7	word	[exist],	G2052	None		
 Jas3:16	Jas3:16.t8	word	there	G1563	Jas3:16.06		
-Jas3:16	Jas3:16.t9	word	will	G1563	Jas3:16.06		
-Jas3:16	Jas3:16.t10	word	be	G1563	Jas3:16.06		
+Jas3:16	Jas3:16.t9	word	[will	G1563	Jas3:16.06		
+Jas3:16	Jas3:16.t10	word	be]	G1563	Jas3:16.06		
 Jas3:16	Jas3:16.t11	word	disorder	G181	Jas3:16.07		
 Jas3:16	Jas3:16.t12	word	and	G2532	Jas3:16.08		
 Jas3:16	Jas3:16.t13	word	every	G3956	Jas3:16.09		
@@ -381,7 +381,7 @@ Jas3:18	Jas3:18.t2	word	[who]	G4687	None
 Jas3:18	Jas3:18.t3	word	sow	G4687	Jas3:18.07		
 Jas3:18	Jas3:18.t4	word	in	G1722	Jas3:18.05		
 Jas3:18	Jas3:18.t5	word	peace	G1515	Jas3:18.06		
-Jas3:18	Jas3:18.t6	word	reap	G1161	Jas3:18.02		
+Jas3:18	Jas3:18.t6	word	[reap]	G1161	Jas3:18.02		
 Jas3:18	Jas3:18.t7	word	[the]	G2590	None		
 Jas3:18	Jas3:18.t8	word	fruit	G2590	Jas3:18.01		
 Jas3:18	Jas3:18.t9	word	of	G1343	Jas3:18.04		

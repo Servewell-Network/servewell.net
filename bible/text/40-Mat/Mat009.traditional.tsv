@@ -315,7 +315,7 @@ Mat9:14	Mat9:14.t28	word	not	G3756	Mat9:14.20
 Mat9:14	Mat9:14.t29	word	fast?”	G3522	Mat9:14.21		
 Mat9:15	Mat9:15.t1	Paragraph Start					
 Mat9:15	Mat9:15.t2	word	Jesus	G2424	Mat9:15.05		
-Mat9:15	Mat9:15.t3	word	replied	G2036	Mat9:15.02		
+Mat9:15	Mat9:15.t3	word	replied,	G2036	Mat9:15.02		
 Mat9:15	Mat9:15.t4	Paragraph Start					
 Mat9:15	Mat9:15.t5	word	“How	G1410	Mat9:15.07		
 Mat9:15	Mat9:15.t6	word	can	G1410	Mat9:15.07		
@@ -425,7 +425,7 @@ Mat9:18	Mat9:18.t5	word	[Jesus]	G2980	None
 Mat9:18	Mat9:18.t6	word	was	G2980	Mat9:18.09		
 Mat9:18	Mat9:18.t7	word	saying	G2980	Mat9:18.11		
 Mat9:18	Mat9:18.t8	word	these	G3778	Mat9:18.01		
-Mat9:18	Mat9:18.t9	word	things	G3778	Mat9:18.01		
+Mat9:18	Mat9:18.t9	word	things,	G3778	Mat9:18.01		
 Mat9:18	Mat9:18.t10	word	a	G1520			Mat9:18.13+Mat9:18.21
 Mat9:18	Mat9:18.t11	word	synagogue	G758	Mat9:18.06		
 Mat9:18	Mat9:18.t12	word	leader	G758	Mat9:18.06		
@@ -558,7 +558,7 @@ Mat9:24	Mat9:24.t5	word	He	G2036	Mat9:24.01
 Mat9:24	Mat9:24.t6	word	told	G2036			
 Mat9:24	Mat9:24.t7	word	them.	G2036	Mat9:24.02		
 Mat9:24	Mat9:24.t8	Paragraph Start					
-Mat9:24	Mat9:24.t9	word	The	G3588			Mat9:24.07
+Mat9:24	Mat9:24.t9	word	“The	G3588			Mat9:24.07
 Mat9:24	Mat9:24.t10	word	girl	G2877	Mat9:24.08		
 Mat9:24	Mat9:24.t11	word	is	G3756	Mat9:24.06		
 Mat9:24	Mat9:24.t12	word	not	G3756	Mat9:24.04		
@@ -617,7 +617,7 @@ Mat9:27	Mat9:27.t12	word	[men]	G5185	None
 Mat9:27	Mat9:27.t13	word	followed	G190	Mat9:27.06		
 Mat9:27	Mat9:27.t14	word	Him,	G846	Mat9:27.07		
 Mat9:27	Mat9:27.t15	word	crying	G2896	Mat9:27.10		
-Mat9:27	Mat9:27.t16	word	out	G2896	Mat9:27.10		
+Mat9:27	Mat9:27.t16	word	out,	G2896	Mat9:27.10		
 Mat9:27	Mat9:27.t17	word	“Have	G1653	Mat9:27.13		
 Mat9:27	Mat9:27.t18	word	mercy	G1653	Mat9:27.13		
 Mat9:27	Mat9:27.t19	word	on	G1653	Mat9:27.13		
@@ -685,7 +685,7 @@ Mat9:30	Mat9:30.t5	word	opened.	G455	Mat9:30.02
 Mat9:30	Mat9:30.t6	word	Jesus	G2424	Mat9:30.10		
 Mat9:30	Mat9:30.t7	word	warned	G1690	Mat9:30.07		
 Mat9:30	Mat9:30.t8	word	them	G1690	Mat9:30.07		
-Mat9:30	Mat9:30.t9	word	sternly	G1690	Mat9:30.07		
+Mat9:30	Mat9:30.t9	word	sternly,	G1690	Mat9:30.07		
 Mat9:30	Mat9:30.t10	Paragraph Start					
 Mat9:30	Mat9:30.t11	word	“See	G3708	Mat9:30.12		
 Mat9:30	Mat9:30.t12	word	that	G3708	Mat9:30.12		

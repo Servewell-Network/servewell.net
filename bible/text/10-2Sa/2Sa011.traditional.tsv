@@ -235,7 +235,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa11:10	2Sa11:10.t2	word	And	H1732	2Sa11:10.1		
 2Sa11:10	2Sa11:10.t3	word	David	H1732	2Sa11:10.4		
 2Sa11:10	2Sa11:10.t4	word	was	H5046	2Sa11:10.2		
-2Sa11:10	2Sa11:10.t5	word	told	H5046	2Sa11:10.2		
+2Sa11:10	2Sa11:10.t5	word	told,	H5046	2Sa11:10.2		
 2Sa11:10	2Sa11:10.t6	word	“Uriah	H223	2Sa11:10.10		
 2Sa11:10	2Sa11:10.t7	word	did	H3808	2Sa11:10.7		
 2Sa11:10	2Sa11:10.t8	word	not	H3808	2Sa11:10.7		
@@ -259,7 +259,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa11:10	2Sa11:10.t26	word	home?”	H1004	2Sa11:10.33		
 2Sa11:11	2Sa11:11.t1	Paragraph Start					
 2Sa11:11	2Sa11:11.t2	word	Uriah	H223	2Sa11:11.3		
-2Sa11:11	2Sa11:11.t3	word	answered	H559	2Sa11:11.2		
+2Sa11:11	2Sa11:11.t3	word	answered,	H559	2Sa11:11.2		
 2Sa11:11	2Sa11:11.t4	word	“The	H727	2Sa11:11.7		
 2Sa11:11	2Sa11:11.t5	word	ark	H727	2Sa11:11.8		
 2Sa11:11	2Sa11:11.t6	word	and	H3478	2Sa11:11.9		
@@ -316,13 +316,13 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa11:11	2Sa11:11.t57	word	do	H6213	2Sa11:11.57		
 2Sa11:11	2Sa11:11.t58	word	such	H1697	2Sa11:11.61		
 2Sa11:11	2Sa11:11.t59	word	a	H1697	2Sa11:11.60		
-2Sa11:11	2Sa11:11.t60	word	thing	H1697	2Sa11:11.61		
+2Sa11:11	2Sa11:11.t60	word	thing!”	H1697	2Sa11:11.61		
 2Sa11:12	2Sa11:12.t1	Paragraph Start					
 2Sa11:12	2Sa11:12.t2	word	“Stay	H3427	2Sa11:12.7		
 2Sa11:12	2Sa11:12.t3	word	here	H2088	2Sa11:12.9		
 2Sa11:12	2Sa11:12.t4	word	one	H3117	2Sa11:12.13		
 2Sa11:12	2Sa11:12.t5	word	more	H3117	2Sa11:12.13		
-2Sa11:12	2Sa11:12.t6	word	day	H3117	2Sa11:12.13		
+2Sa11:12	2Sa11:12.t6	word	day,”	H3117	2Sa11:12.13		
 2Sa11:12	2Sa11:12.t7	word	David	H1732	2Sa11:12.3		
 2Sa11:12	2Sa11:12.t8	word	said	H559	2Sa11:12.2		
 2Sa11:12	2Sa11:12.t9	word	to	H413	2Sa11:12.4		

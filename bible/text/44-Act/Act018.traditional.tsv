@@ -17,7 +17,7 @@ Act18:2	Act18:2.t3	word	found	G2147	Act18:2.02
 Act18:2	Act18:2.t4	word	a	G5100			Act18:2.08+Act18:2.13+Act18:2.20+Act18:2.25+Act18:2.28
 Act18:2	Act18:2.t5	word	Jew	G2453	Act18:2.04		
 Act18:2	Act18:2.t6	word	named	G3686	Act18:2.05		
-Act18:2	Act18:2.t7	word	Aquila	G207	Act18:2.06		
+Act18:2	Act18:2.t7	word	Aquila,	G207	Act18:2.06		
 Act18:2	Act18:2.t8	word	a	G1085			Act18:2.08+Act18:2.13+Act18:2.20+Act18:2.25+Act18:2.28
 Act18:2	Act18:2.t9	word	native	G1085	Act18:2.09		
 Act18:2	Act18:2.t10	word	of	G4193	Act18:2.07		
@@ -45,7 +45,7 @@ Act18:2	Act18:2.t31	word	Rome.	G4516	Act18:2.29
 Act18:2	Act18:2.t32	word	[Paul]	G4334	None		
 Act18:2	Act18:2.t33	word	went	G4334	Act18:2.30		
 Act18:2	Act18:2.t34	word	to	G846	Act18:2.31		
-Act18:2	Act18:2.t35	word	visit	G846	Act18:2.31		
+Act18:2	Act18:2.t35	word	[visit]	G846	Act18:2.31		
 Act18:2	Act18:2.t36	word	them,	G846	Act18:2.31		
 Act18:3	Act18:3.t1	word	and	G2532	Act18:3.01		
 Act18:3	Act18:3.t2	word	he	G3306	Act18:3.06		
@@ -180,8 +180,8 @@ Act18:8	Act18:8.t16	word	the	G3588			Act18:8.03+Act18:8.06+Act18:8.10+Act18:8.15
 Act18:8	Act18:8.t17	word	Corinthians	G2881	Act18:8.16		
 Act18:8	Act18:8.t18	word	who	G191	Act18:8.17		
 Act18:8	Act18:8.t19	word	heard	G191	Act18:8.17		
-Act18:8	Act18:8.t20	word	the	G191			Act18:8.03+Act18:8.06+Act18:8.10+Act18:8.15
-Act18:8	Act18:8.t21	word	message	G191	Act18:8.17		
+Act18:8	Act18:8.t20	word	[the	G191			Act18:8.03+Act18:8.06+Act18:8.10+Act18:8.15
+Act18:8	Act18:8.t21	word	message]	G191	Act18:8.17		
 Act18:8	Act18:8.t22	word	believed	G4100	Act18:8.05		
 Act18:8	Act18:8.t23	word	and	G2532	Act18:8.19		
 Act18:8	Act18:8.t24	word	were	G907	Act18:8.20		
@@ -296,7 +296,7 @@ Act18:14	Act18:14.t5	word	Paul	G3972	Act18:14.04
 Act18:14	Act18:14.t6	word	was	G3195	Act18:14.01		
 Act18:14	Act18:14.t7	word	about	G3195	Act18:14.01		
 Act18:14	Act18:14.t8	word	to	G455	Act18:14.11		
-Act18:14	Act18:14.t9	word	speak	G455	Act18:14.05		
+Act18:14	Act18:14.t9	word	speak,	G455	Act18:14.05		
 Act18:14	Act18:14.t10	word	Gallio	G1058	Act18:14.10		
 Act18:14	Act18:14.t11	word	told	G2036	Act18:14.08		
 Act18:14	Act18:14.t12	word	the	G3588			Act18:14.03+Act18:14.06+Act18:14.09+Act18:14.12
@@ -321,7 +321,7 @@ Act18:14	Act18:14.t30	word	me	G430	Act18:14.28
 Act18:14	Act18:14.t31	word	to	G430	Act18:14.28		
 Act18:14	Act18:14.t32	word	hear	G430	Act18:14.28		
 Act18:14	Act18:14.t33	word	your	G4771	Act18:14.29		
-Act18:14	Act18:14.t34	word	complaint.	G4771	Act18:14.29		
+Act18:14	Act18:14.t34	word	[complaint].	G4771	Act18:14.29		
 Act18:15	Act18:15.t1	word	But	G1161	Act18:15.02		
 Act18:15	Act18:15.t2	word	since	G1487	Act18:15.01		
 Act18:15	Act18:15.t3	word	it	G1510	Act18:15.04		
@@ -415,7 +415,7 @@ Act18:18	Act18:18.t26	word	a	G2171			Act18:18.01+Act18:18.08+Act18:18.13+Act18:1
 Act18:18	Act18:18.t27	word	vow	G2171	Act18:18.28		
 Act18:18	Act18:18.t28	word	he	G2192	Act18:18.26		
 Act18:18	Act18:18.t29	word	had	G2192	Act18:18.26		
-Act18:18	Act18:18.t30	word	made	G2192	Act18:18.26		
+Act18:18	Act18:18.t30	word	[made],	G2192	Act18:18.26		
 Act18:18	Act18:18.t31	word	[and	G1602	None		
 Act18:18	Act18:18.t32	word	then]	G1602	None		
 Act18:18	Act18:18.t33	word	he	G1602	Act18:18.26		
@@ -458,7 +458,7 @@ Act18:20	Act18:20.t6	word	stay	G3306	Act18:20.07
 Act18:20	Act18:20.t7	word	for	G1909	Act18:20.04		
 Act18:20	Act18:20.t8	word	a	G4119	None		
 Act18:20	Act18:20.t9	word	while	G4119	Act18:20.05		
-Act18:20	Act18:20.t10	word	longer	G4119	Act18:20.05		
+Act18:20	Act18:20.t10	word	longer,	G4119	Act18:20.05		
 Act18:20	Act18:20.t11	word	he	G1962	Act18:20.11		
 Act18:20	Act18:20.t12	word	declined.	G1962	Act18:20.11		
 Act18:21	Act18:21.t1	word	But	G235	Act18:21.01		
@@ -467,7 +467,7 @@ Act18:21	Act18:21.t3	word	he	G657	Act18:21.02
 Act18:21	Act18:21.t4	word	left,	G657	Act18:21.02		
 Act18:21	Act18:21.t5	word	he	G2036	Act18:21.25		
 Act18:21	Act18:21.t6	word	said,	G2036	Act18:21.05		
-Act18:21	Act18:21.t7	word	I	G344	Act18:21.18		
+Act18:21	Act18:21.t7	word	“I	G344	Act18:21.18		
 Act18:21	Act18:21.t8	word	will	G344	Act18:21.18		
 Act18:21	Act18:21.t9	word	come	G344	Act18:21.18		
 Act18:21	Act18:21.t10	word	back	G344	Act18:21.18		
@@ -498,8 +498,8 @@ Act18:22	Act18:22.t11	word	and	G2532	Act18:22.06
 Act18:22	Act18:22.t12	word	greeted	G782	Act18:22.07		
 Act18:22	Act18:22.t13	word	the	G3588			Act18:22.08
 Act18:22	Act18:22.t14	word	church	G1577	Act18:22.09		
-Act18:22	Act18:22.t15	word	at	G1577	Act18:22.09		
-Act18:22	Act18:22.t16	word	Jerusalem.	G1577	Act18:22.09		
+Act18:22	Act18:22.t15	word	[at	G1577	Act18:22.09		
+Act18:22	Act18:22.t16	word	Jerusalem].	G1577	Act18:22.09		
 Act18:22	Act18:22.t17	Footnotes	Literally <i>he went up and greeted the church</i>				
 Act18:22	Act18:22.t18	word	[Then]	G2597	None		
 Act18:22	Act18:22.t19	word	he	G2597	Act18:22.10		

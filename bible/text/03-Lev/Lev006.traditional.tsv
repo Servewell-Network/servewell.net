@@ -49,7 +49,7 @@ Lev6:3	Lev6:3.t7	word	about		Lev6:3.7
 Lev6:3	Lev6:3.t8	word	it		Lev6:3.8		
 Lev6:3	Lev6:3.t9	word	and	H7650	Lev6:3.9		
 Lev6:3	Lev6:3.t10	word	swears	H7650	Lev6:3.10		
-Lev6:3	Lev6:3.t11	word	falsely	H8267	Lev6:3.13		
+Lev6:3	Lev6:3.t11	word	falsely,	H8267	Lev6:3.13		
 Lev6:3	Lev6:3.t12	word	or	H2398	Lev6:3.25		
 Lev6:3	Lev6:3.t13	word	if	H2398	Lev6:3.25		
 Lev6:3	Lev6:3.t14	word	he	H2398	Lev6:3.25		
@@ -107,7 +107,7 @@ Lev6:5	Lev6:5.t12	word	must	H7218	Lev6:5.16
 Lev6:5	Lev6:5.t13	word	make	H7218	Lev6:5.16		
 Lev6:5	Lev6:5.t14	word	restitution	H7999	Lev6:5.12		
 Lev6:5	Lev6:5.t15	word	in	H7999	Lev6:5.12		
-Lev6:5	Lev6:5.t16	word	full	H7999	Lev6:5.12		
+Lev6:5	Lev6:5.t16	word	full,	H7999	Lev6:5.12		
 Lev6:5	Lev6:5.t17	word	add	H3254	Lev6:5.21		
 Lev6:5	Lev6:5.t18	word	a	H2549	None		
 Lev6:5	Lev6:5.t19	word	fifth	H2549	Lev6:5.19		
@@ -175,7 +175,7 @@ Lev6:7	Lev6:7.t23	word	have	H6213	Lev6:7.21
 Lev6:7	Lev6:7.t24	word	done	H6213	Lev6:7.21		
 Lev6:7	Lev6:7.t25	word	to	H819	Lev6:7.22		
 Lev6:7	Lev6:7.t26	word	incur	H819	Lev6:7.23		
-Lev6:7	Lev6:7.t27	word	guilt	H819	Lev6:7.23		
+Lev6:7	Lev6:7.t27	word	guilt.”	H819	Lev6:7.23		
 Lev6:8	Lev6:8.t1	Heading	The Burnt Offering				
 Lev6:8	Lev6:8.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../leviticus/1.htm|>Leviticus 1:1–17</a>)</span>				
 Lev6:8	Lev6:8.t3	Paragraph Start					
@@ -224,7 +224,7 @@ Lev6:9	Lev6:9.t36	word	kept	H3344	Lev6:9.37
 Lev6:9	Lev6:9.t37	word	burning	H3344	Lev6:9.37		
 Lev6:9	Lev6:9.t38	word	on	H4196	Lev6:9.36		
 Lev6:9	Lev6:9.t39	word	the	H4196	Lev6:9.35		
-Lev6:9	Lev6:9.t40	word	altar	H4196	Lev6:9.36		
+Lev6:9	Lev6:9.t40	word	altar.	H4196	Lev6:9.36		
 Lev6:10	Lev6:10.t1	Paragraph Start					
 Lev6:10	Lev6:10.t2	word	And	H3548	Lev6:10.1		
 Lev6:10	Lev6:10.t3	word	the	H3548	Lev6:10.3		
@@ -293,7 +293,7 @@ Lev6:12	Lev6:12.t6	word	altar	H4196	Lev6:12.7
 Lev6:12	Lev6:12.t7	word	shall	H3344	Lev6:12.8		
 Lev6:12	Lev6:12.t8	word	be	H3344	Lev6:12.8		
 Lev6:12	Lev6:12.t9	word	kept	H3344	Lev6:12.8		
-Lev6:12	Lev6:12.t10	word	burning	H3344	Lev6:12.8		
+Lev6:12	Lev6:12.t10	word	burning;	H3344	Lev6:12.8		
 Lev6:12	Lev6:12.t11	word	it	H3808	Lev6:12.12		
 Lev6:12	Lev6:12.t12	word	must	H3808	Lev6:12.12		
 Lev6:12	Lev6:12.t13	word	not	H3808	Lev6:12.12		
@@ -379,7 +379,7 @@ Lev6:15	Lev6:15.t9	word	fine	H5560	Lev6:15.9
 Lev6:15	Lev6:15.t10	word	flour	H5560	Lev6:15.9		
 Lev6:15	Lev6:15.t11	word	and	H8081	Lev6:15.12		
 Lev6:15	Lev6:15.t12	word	olive	H8081	Lev6:15.14		
-Lev6:15	Lev6:15.t13	word	oil	H8081	Lev6:15.14		
+Lev6:15	Lev6:15.t13	word	oil,	H8081	Lev6:15.14		
 Lev6:15	Lev6:15.t14	word	together	H3605	Lev6:15.18		
 Lev6:15	Lev6:15.t15	word	with	H3605	Lev6:15.18		
 Lev6:15	Lev6:15.t16	word	all	H3605	Lev6:15.18		
@@ -413,7 +413,7 @@ Lev6:16	Lev6:16.t6	word	are	H398	Lev6:16.6
 Lev6:16	Lev6:16.t7	word	to	H398	Lev6:16.6		
 Lev6:16	Lev6:16.t8	word	eat	H398	Lev6:16.6		
 Lev6:16	Lev6:16.t9	word	the	H3498	Lev6:16.2		
-Lev6:16	Lev6:16.t10	word	remainder	H3498	Lev6:16.3		
+Lev6:16	Lev6:16.t10	word	remainder.	H3498	Lev6:16.3		
 Lev6:16	Lev6:16.t11	word	It	H398	Lev6:16.22		
 Lev6:16	Lev6:16.t12	word	must	H398	Lev6:16.12		
 Lev6:16	Lev6:16.t13	word	be	H398	Lev6:16.12		

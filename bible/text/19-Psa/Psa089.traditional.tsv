@@ -50,7 +50,7 @@ Psa89:2	Psa89:2.t15	word	heavens	H8064	Psa89:2.7
 Psa89:2	Psa89:2.t16	word	You	H3559	Psa89:2.9		
 Psa89:2	Psa89:2.t17	word	establish	H3559	Psa89:2.9		
 Psa89:2	Psa89:2.t18	word	Your	H530	Psa89:2.11		
-Psa89:2	Psa89:2.t19	word	faithfulness	H530	Psa89:2.10		
+Psa89:2	Psa89:2.t19	word	faithfulness.”	H530	Psa89:2.10		
 Psa89:3	Psa89:3.t1	Paragraph Start					
 Psa89:3	Psa89:3.t2	word	You	H3772	Psa89:3.1		
 Psa89:3	Psa89:3.t3	word	said,	H3772	Psa89:3.1		
@@ -86,7 +86,7 @@ Psa89:4	Psa89:4.t12	word	your	H3678	Psa89:4.15
 Psa89:4	Psa89:4.t13	word	throne	H3678	Psa89:4.14		
 Psa89:4	Psa89:4.t14	word	for	H1755	Psa89:4.10		
 Psa89:4	Psa89:4.t15	word	all	H1755	Psa89:4.10		
-Psa89:4	Psa89:4.t16	word	generations	H1755	Psa89:4.10		
+Psa89:4	Psa89:4.t16	word	generations.’”	H1755	Psa89:4.10		
 Psa89:4	Psa89:4.t17	Paragraph Start					
 Psa89:4	Psa89:4.t18	word	Selah	H5542	Psa89:4.16		
 Psa89:5	Psa89:5.t1	Paragraph Start					
@@ -209,7 +209,7 @@ Psa89:11	Psa89:11.t5	word	Yours,
 Psa89:11	Psa89:11.t6	word	and	H637	Psa89:11.10		
 Psa89:11	Psa89:11.t7	word	also	H637	Psa89:11.4		
 Psa89:11	Psa89:11.t8	word	the	H776	None		
-Psa89:11	Psa89:11.t9	word	earth	H776	Psa89:11.8		
+Psa89:11	Psa89:11.t9	word	earth.	H776	Psa89:11.8		
 Psa89:11	Psa89:11.t10	Paragraph Start					
 Psa89:11	Psa89:11.t11	word	The	H8398	None		
 Psa89:11	Psa89:11.t12	word	earth	H8398	Psa89:11.8		
@@ -234,6 +234,7 @@ Psa89:12	Psa89:12.t13	word	joy	H7442	Psa89:12.13
 Psa89:12	Psa89:12.t14	word	at	H8034	Psa89:12.10		
 Psa89:12	Psa89:12.t15	word	Your	H8034	Psa89:12.12		
 Psa89:12	Psa89:12.t16	word	name.	H8034	Psa89:12.11		
+Psa89:13	Psa89:13.t15	Paragraph Start					
 Psa89:13	Psa89:13.t1	word	Mighty	H1369	Psa89:13.6		
 Psa89:13	Psa89:13.t2	word	is	H5973	Psa89:13.4		
 Psa89:13	Psa89:13.t3	word	Your	H5973	Psa89:13.4		
@@ -403,7 +404,7 @@ Psa89:22	Psa89:22.t2	word	No	H3808	Psa89:22.1
 Psa89:22	Psa89:22.t3	word	enemy	H341	Psa89:22.4		
 Psa89:22	Psa89:22.t4	word	will	H5377	Psa89:22.3		
 Psa89:22	Psa89:22.t5	word	exact	H5377	Psa89:22.3		
-Psa89:22	Psa89:22.t6	word	tribute	H5377	Psa89:22.3		
+Psa89:22	Psa89:22.t6	word	tribute;	H5377	Psa89:22.3		
 Psa89:22	Psa89:22.t7	Paragraph Start					
 Psa89:22	Psa89:22.t8	word	no	H3808	Psa89:22.11		
 Psa89:22	Psa89:22.t9	word	wicked	H5766	Psa89:22.10		

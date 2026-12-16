@@ -23,7 +23,7 @@ Jdg14:2	Jdg14:2.t5	word	told	H5046	Jdg14:2.4
 Jdg14:2	Jdg14:2.t6	word	his	H1	Jdg14:2.7		
 Jdg14:2	Jdg14:2.t7	word	father	H1	Jdg14:2.6		
 Jdg14:2	Jdg14:2.t8	word	and	H517	Jdg14:2.8		
-Jdg14:2	Jdg14:2.t9	word	mother	H517	Jdg14:2.10		
+Jdg14:2	Jdg14:2.t9	word	mother,	H517	Jdg14:2.10		
 Jdg14:2	Jdg14:2.t10	word	“I	H7200	Jdg14:2.15		
 Jdg14:2	Jdg14:2.t11	word	have	H7200	Jdg14:2.15		
 Jdg14:2	Jdg14:2.t12	word	seen	H7200	Jdg14:2.15		
@@ -48,7 +48,7 @@ Jdg14:3	Jdg14:3.t3	word	his	H1	Jdg14:3.6
 Jdg14:3	Jdg14:3.t4	word	father	H1	Jdg14:3.5		
 Jdg14:3	Jdg14:3.t5	word	and	H517	Jdg14:3.1		
 Jdg14:3	Jdg14:3.t6	word	mother	H517	Jdg14:3.8		
-Jdg14:3	Jdg14:3.t7	word	replied	H559	Jdg14:3.2		
+Jdg14:3	Jdg14:3.t7	word	replied,	H559	Jdg14:3.2		
 Jdg14:3	Jdg14:3.t8	word	“Can’t	H369	Jdg14:3.11		
 Jdg14:3	Jdg14:3.t9	word	you	H369	Jdg14:3.11		
 Jdg14:3	Jdg14:3.t10	word	[find]	H369	None		
@@ -349,7 +349,7 @@ Jdg14:12	Jdg14:12.t21	word	seven	H7651	Jdg14:12.20
 Jdg14:12	Jdg14:12.t22	word	days	H3117	Jdg14:12.21		
 Jdg14:12	Jdg14:12.t23	word	of	H4960	Jdg14:12.18		
 Jdg14:12	Jdg14:12.t24	word	the	H4960	Jdg14:12.22		
-Jdg14:12	Jdg14:12.t25	word	feast	H4960	Jdg14:12.23		
+Jdg14:12	Jdg14:12.t25	word	feast,	H4960	Jdg14:12.23		
 Jdg14:12	Jdg14:12.t26	word	I	H5414	Jdg14:12.27		
 Jdg14:12	Jdg14:12.t27	word	will	H5414	Jdg14:12.27		
 Jdg14:12	Jdg14:12.t28	word	give	H5414	Jdg14:12.27		
@@ -367,7 +367,7 @@ Jdg14:13	Jdg14:13.t2	word	if	H518	Jdg14:13.2
 Jdg14:13	Jdg14:13.t3	word	you	H3808	Jdg14:13.4		
 Jdg14:13	Jdg14:13.t4	word	cannot	H3808	Jdg14:13.4		
 Jdg14:13	Jdg14:13.t5	word	solve	H5046	Jdg14:13.7		
-Jdg14:13	Jdg14:13.t6	word	it	H5046	Jdg14:13.7		
+Jdg14:13	Jdg14:13.t6	word	it,	H5046	Jdg14:13.7		
 Jdg14:13	Jdg14:13.t7	word	you	H859	Jdg14:13.12		
 Jdg14:13	Jdg14:13.t8	word	must	H5414	Jdg14:13.11		
 Jdg14:13	Jdg14:13.t9	word	give	H5414	Jdg14:13.11		
@@ -386,7 +386,7 @@ Jdg14:13	Jdg14:13.t21	word	us	H2330	Jdg14:13.25
 Jdg14:13	Jdg14:13.t22	word	your	H2420	Jdg14:13.28		
 Jdg14:13	Jdg14:13.t23	word	riddle,”	H2420	Jdg14:13.27		
 Jdg14:13	Jdg14:13.t24	word	they	H559	Jdg14:13.22		
-Jdg14:13	Jdg14:13.t25	word	replied	H559	Jdg14:13.22		
+Jdg14:13	Jdg14:13.t25	word	replied.	H559	Jdg14:13.22		
 Jdg14:13	Jdg14:13.t26	word	“Let	H8085	Jdg14:13.30		
 Jdg14:13	Jdg14:13.t27	word	us	H8085	Jdg14:13.30		
 Jdg14:13	Jdg14:13.t28	word	hear	H8085	Jdg14:13.30		
@@ -502,7 +502,7 @@ Jdg14:16	Jdg14:16.t34	word	me.”	H5046	Jdg14:16.26
 Jdg14:16	Jdg14:16.t35	Paragraph Start					
 Jdg14:16	Jdg14:16.t36	word	“Look,”	H2009	Jdg14:16.33		
 Jdg14:16	Jdg14:16.t37	word	he	H559	Jdg14:16.30		
-Jdg14:16	Jdg14:16.t38	word	said	H559	Jdg14:16.30		
+Jdg14:16	Jdg14:16.t38	word	said,	H559	Jdg14:16.30		
 Jdg14:16	Jdg14:16.t39	word	“I	H3808	Jdg14:16.42		
 Jdg14:16	Jdg14:16.t40	word	have	H3808	Jdg14:16.42		
 Jdg14:16	Jdg14:16.t41	word	not	H3808	Jdg14:16.41		

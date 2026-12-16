@@ -50,7 +50,7 @@ Exo36:2	Exo36:2.t11	word	whom	H834	Exo36:2.19
 Exo36:2	Exo36:2.t12	word	the	H3068			Exo36:2.36
 Exo36:2	Exo36:2.t13	word	LORD	H3068	Exo36:2.21		
 Exo36:2	Exo36:2.t14	word	had	H5414	Exo36:2.20		
-Exo36:2	Exo36:2.t15	word	gifted	H5414	Exo36:2.20		
+Exo36:2	Exo36:2.t15	word	gifted—	H5414	Exo36:2.20		
 Exo36:2	Exo36:2.t16	word	everyone	H3605	Exo36:2.26		
 Exo36:2	Exo36:2.t17	word	whose	H834	Exo36:2.27		
 Exo36:2	Exo36:2.t18	word	heart	H3820	Exo36:2.18		
@@ -112,7 +112,7 @@ Exo36:4	Exo36:4.t14	word	the	H6944	Exo36:4.13
 Exo36:4	Exo36:4.t15	word	sanctuary	H6944	Exo36:4.14		
 Exo36:4	Exo36:4.t16	word	left	H935	Exo36:4.2		
 Exo36:4	Exo36:4.t17	word	their	H4399	Exo36:4.12		
-Exo36:4	Exo36:4.t18	word	work.	H4399	Exo36:4.12		
+Exo36:4	Exo36:4.t18	word	work	H4399	Exo36:4.12		
 Exo36:5	Exo36:5.t1	word	and	H559	Exo36:5.1		
 Exo36:5	Exo36:5.t2	word	said	H559	Exo36:5.2		
 Exo36:5	Exo36:5.t3	word	to	H413	Exo36:5.3		
@@ -322,7 +322,7 @@ Exo36:13	Exo36:13.t7	word	to	H2266	Exo36:13.7
 Exo36:13	Exo36:13.t8	word	join	H2266	Exo36:13.7		
 Exo36:13	Exo36:13.t9	word	the	H3407	Exo36:13.10		
 Exo36:13	Exo36:13.t10	word	curtains	H3407	Exo36:13.11		
-Exo36:13	Exo36:13.t11	word	together	H413	Exo36:13.13		
+Exo36:13	Exo36:13.t11	word	together,	H413	Exo36:13.13		
 Exo36:13	Exo36:13.t12	word	so	H4908	Exo36:13.18		
 Exo36:13	Exo36:13.t13	word	that	H4908	Exo36:13.21		
 Exo36:13	Exo36:13.t14	word	the	H4908	Exo36:13.20		
@@ -474,7 +474,8 @@ Exo36:21	Exo36:21.t9	word	cubit	H520	Exo36:21.2
 Exo36:21	Exo36:21.t10	word	and	H2677	Exo36:21.8		
 Exo36:21	Exo36:21.t11	word	a	H2677			Exo36:21.4+Exo36:21.10+Exo36:21.13+Exo36:21.15
 Exo36:21	Exo36:21.t12	word	half	H2677	Exo36:21.9		
-Exo36:21	Exo36:21.t13	word	wide	H7341	Exo36:21.12		
+Exo36:21	Exo36:21.t13	word	wide.	H7341	Exo36:21.12		
+Exo36:21	Exo36:21.t15	Footnotes	Each frame was approximately 15 feet long and 2.25 feet wide (4.6 meters long and 68.6 centimeters wide).				
 Exo36:22	Exo36:22.t1	word	Two	H8147	Exo36:22.1		
 Exo36:22	Exo36:22.t2	word	tenons	H3027	Exo36:22.2		
 Exo36:22	Exo36:22.t3	Footnotes	That is, projecting pieces of wood made for insertion into another piece; similarly in verse 24.				
@@ -633,7 +634,7 @@ Exo36:32	Exo36:32.t3	word	[those]	H7175	None
 Exo36:32	Exo36:32.t4	word	on	H8145	Exo36:32.11		
 Exo36:32	Exo36:32.t5	word	the	H8145	Exo36:32.10		
 Exo36:32	Exo36:32.t6	word	other	H8145	Exo36:32.11		
-Exo36:32	Exo36:32.t7	word	side	H6763	Exo36:32.6		
+Exo36:32	Exo36:32.t7	word	side,	H6763	Exo36:32.6		
 Exo36:32	Exo36:32.t8	word	and	H2568	Exo36:32.12		
 Exo36:32	Exo36:32.t9	word	five	H2568	Exo36:32.13		
 Exo36:32	Exo36:32.t10	word	for	H7175	Exo36:32.15		

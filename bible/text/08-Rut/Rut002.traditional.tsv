@@ -60,7 +60,7 @@ Rut2:2	Rut2:2.t32	word	ahead,	H1980	Rut2:2.30
 Rut2:2	Rut2:2.t33	word	my	H1323	Rut2:2.32		
 Rut2:2	Rut2:2.t34	word	daughter,”	H1323	Rut2:2.31		
 Rut2:2	Rut2:2.t35	word	Naomi	H559	Rut2:2.8		
-Rut2:2	Rut2:2.t36	word	replied	H559	Rut2:2.27		
+Rut2:2	Rut2:2.t36	word	replied.	H559	Rut2:2.27		
 Rut2:3	Rut2:3.t1	Paragraph Start					
 Rut2:3	Rut2:3.t2	word	So	H1980	Rut2:3.1		
 Rut2:3	Rut2:3.t3	word	Ruth	H1980	Rut2:3.2		
@@ -120,7 +120,7 @@ Rut2:4	Rut2:4.t20	word	LORD	H3068	Rut2:4.22
 Rut2:4	Rut2:4.t21	word	bless	H1288	Rut2:4.20		
 Rut2:4	Rut2:4.t22	word	you,”	H1288	Rut2:4.21		
 Rut2:4	Rut2:4.t23	word	they	H559	Rut2:4.17		
-Rut2:4	Rut2:4.t24	word	replied	H559	Rut2:4.17		
+Rut2:4	Rut2:4.t24	word	replied.	H559	Rut2:4.17		
 Rut2:5	Rut2:5.t1	Paragraph Start					
 Rut2:5	Rut2:5.t2	word	And	H1162	Rut2:5.1		
 Rut2:5	Rut2:5.t3	word	Boaz	H1162	Rut2:5.3		
@@ -194,7 +194,7 @@ Rut2:8	Rut2:8.t3	word	Boaz	H1162	Rut2:8.3
 Rut2:8	Rut2:8.t4	word	said	H559	Rut2:8.2		
 Rut2:8	Rut2:8.t5	word	to	H413	Rut2:8.4		
 Rut2:8	Rut2:8.t6	word	Ruth,	H7327	Rut2:8.6		
-Rut2:8	Rut2:8.t7	word	Listen,	H8085	Rut2:8.9		
+Rut2:8	Rut2:8.t7	word	“Listen,	H8085	Rut2:8.9		
 Rut2:8	Rut2:8.t8	word	my	H1323	Rut2:8.11		
 Rut2:8	Rut2:8.t9	word	daughter.	H1323	Rut2:8.10		
 Rut2:8	Rut2:8.t10	word	Do	H408	Rut2:8.12		
@@ -634,7 +634,7 @@ Rut2:20	Rut2:20.t24	word	or	H4191	Rut2:20.21
 Rut2:20	Rut2:20.t25	word	the	H4191	Rut2:20.24		
 Rut2:20	Rut2:20.t26	word	dead.”	H4191	Rut2:20.25		
 Rut2:20	Rut2:20.t27	word	Naomi	H5281	Rut2:20.3		
-Rut2:20	Rut2:20.t28	word	continued	H559	Rut2:20.27		
+Rut2:20	Rut2:20.t28	word	continued,	H559	Rut2:20.27		
 Rut2:20	Rut2:20.t29	word	“The	H376	Rut2:20.34		
 Rut2:20	Rut2:20.t30	word	man	H376	Rut2:20.35		
 Rut2:20	Rut2:20.t31	word	is	H7138	Rut2:20.36		
@@ -670,7 +670,7 @@ Rut2:21	Rut2:21.t19	word	finished	H3615	Rut2:21.26
 Rut2:21	Rut2:21.t20	word	gathering	H3615	Rut2:21.26		
 Rut2:21	Rut2:21.t21	word	all	H3605	Rut2:21.28		
 Rut2:21	Rut2:21.t22	word	my		Rut2:21.32		
-Rut2:21	Rut2:21.t23	word	harvest	H7105	Rut2:21.31		
+Rut2:21	Rut2:21.t23	word	harvest.’”	H7105	Rut2:21.31		
 Rut2:22	Rut2:22.t1	Paragraph Start					
 Rut2:22	Rut2:22.t2	word	And	H5281	Rut2:22.1		
 Rut2:22	Rut2:22.t3	word	Naomi	H5281	Rut2:22.3		

@@ -726,7 +726,7 @@ Num16:29	Num16:29.t3	word	men	H4191	Num16:29.9
 Num16:29	Num16:29.t4	word	die	H4191	Num16:29.9		
 Num16:29	Num16:29.t5	word	a	H4194			Num16:29.7+Num16:29.16
 Num16:29	Num16:29.t6	word	natural	H4194	Num16:29.4		
-Num16:29	Num16:29.t7	word	death	H4194	Num16:29.4		
+Num16:29	Num16:29.t7	word	death,	H4194	Num16:29.4		
 Num16:29	Num16:29.t8	word	or	H6485	Num16:29.18		
 Num16:29	Num16:29.t9	word	if	H6485	Num16:29.18		
 Num16:29	Num16:29.t10	word	they	H6485	Num16:29.18		
@@ -831,7 +831,7 @@ Num16:33	Num16:33.t6	word	Sheol	H7585	Num16:33.11
 Num16:33	Num16:33.t7	word	with	H3605	Num16:33.5		
 Num16:33	Num16:33.t8	word	all	H3605	Num16:33.5		
 Num16:33	Num16:33.t9	word	they	H834	Num16:33.3		
-Num16:33	Num16:33.t10	word	owned	H834	Num16:33.7		
+Num16:33	Num16:33.t10	word	owned.	H834	Num16:33.7		
 Num16:33	Num16:33.t11	word	The	H776	Num16:33.17		
 Num16:33	Num16:33.t12	word	earth	H776	Num16:33.18		
 Num16:33	Num16:33.t13	word	closed	H3680	Num16:33.14		
@@ -958,7 +958,7 @@ Num16:38	Num16:38.t40	word	a	H226			Num16:38.3+Num16:38.5
 Num16:38	Num16:38.t41	word	sign	H226	Num16:38.32		
 Num16:38	Num16:38.t42	word	to	H1121	Num16:38.33		
 Num16:38	Num16:38.t43	word	the	H1121			Num16:38.3+Num16:38.5
-Num16:38	Num16:38.t44	word	Israelites	H1121	Num16:38.34		
+Num16:38	Num16:38.t44	word	Israelites.”	H1121	Num16:38.34		
 Num16:39	Num16:39.t1	Paragraph Start					
 Num16:39	Num16:39.t2	word	So	H499	Num16:39.1		
 Num16:39	Num16:39.t3	word	Eleazar	H499	Num16:39.3		
@@ -993,7 +993,7 @@ Num16:40	Num16:40.t4	word	LORD	H3068	Num16:40.23
 Num16:40	Num16:40.t5	word	commanded	H1696	Num16:40.36		
 Num16:40	Num16:40.t6	word	him	H1696	Num16:40.36		
 Num16:40	Num16:40.t7	word	through	H3027	Num16:40.31		
-Num16:40	Num16:40.t8	word	Moses	H4872	Num16:40.41		
+Num16:40	Num16:40.t8	word	Moses.	H4872	Num16:40.41		
 Num16:40	Num16:40.t9	word	This	H2146	Num16:40.1		
 Num16:40	Num16:40.t10	word	was	H2146	Num16:40.1		
 Num16:40	Num16:40.t11	word	to	H2146	Num16:40.1		
@@ -1220,7 +1220,7 @@ Num16:49	Num16:49.t5	word	from	H4046	Num16:49.5
 Num16:49	Num16:49.t6	word	the	H4046			Num16:49.3+Num16:49.16
 Num16:49	Num16:49.t7	word	plague	H4046	Num16:49.6		
 Num16:49	Num16:49.t8	word	numbered	H702	Num16:49.7		
-Num16:49	Num16:49.t9	word	14,700	H702	Num16:49.7		
+Num16:49	Num16:49.t9	word	14,700,	H702	Num16:49.7		
 Num16:49	Num16:49.t10	word	in	H905	Num16:49.14		
 Num16:49	Num16:49.t11	word	addition	H905	Num16:49.15		
 Num16:49	Num16:49.t12	word	to	H905	Num16:49.14		

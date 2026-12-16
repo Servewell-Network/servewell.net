@@ -47,7 +47,7 @@ Rom10:3	Rom10:3.t9	word	sought	G2212	Rom10:3.11
 Rom10:3	Rom10:3.t10	word	to	G2476	Rom10:3.12		
 Rom10:3	Rom10:3.t11	word	establish	G2476	Rom10:3.12		
 Rom10:3	Rom10:3.t12	word	[their]	G3588	None		
-Rom10:3	Rom10:3.t13	word	own	G2398	Rom10:3.09		
+Rom10:3	Rom10:3.t13	word	own,	G2398	Rom10:3.09		
 Rom10:3	Rom10:3.t14	word	they	G5293	Rom10:3.18		
 Rom10:3	Rom10:3.t15	word	did	G5293	Rom10:3.18		
 Rom10:3	Rom10:3.t16	word	not	G5293	Rom10:3.17		
@@ -100,8 +100,8 @@ Rom10:6	Rom10:6.t4	word	that	G1537	Rom10:6.19
 Rom10:6	Rom10:6.t5	word	is	G1537	Rom10:6.20		
 Rom10:6	Rom10:6.t6	word	by	G1537	Rom10:6.03		
 Rom10:6	Rom10:6.t7	word	faith	G4102	Rom10:6.04		
-Rom10:6	Rom10:6.t8	word	says	G3004	Rom10:6.07		
-Rom10:6	Rom10:6.t9	word	Do	G2036	Rom10:6.09		
+Rom10:6	Rom10:6.t8	word	says:	G3004	Rom10:6.07		
+Rom10:6	Rom10:6.t9	word	“Do	G2036	Rom10:6.09		
 Rom10:6	Rom10:6.t10	word	not	G2036	Rom10:6.08		
 Rom10:6	Rom10:6.t11	word	say	G2036	Rom10:6.09		
 Rom10:6	Rom10:6.t12	word	in	G1722	Rom10:6.10		
@@ -118,7 +118,7 @@ Rom10:6	Rom10:6.t22	word	is,	G1510	Rom10:6.20
 Rom10:6	Rom10:6.t23	word	to	G2609	Rom10:6.22		
 Rom10:6	Rom10:6.t24	word	bring	G2609	Rom10:6.22		
 Rom10:6	Rom10:6.t25	word	Christ	G2609	Rom10:6.21		
-Rom10:6	Rom10:6.t26	word	down	G2609	Rom10:6.22		
+Rom10:6	Rom10:6.t26	word	down)	G2609	Rom10:6.22		
 Rom10:7	Rom10:7.t1	word	or,	G2228	Rom10:7.01		
 Rom10:7	Rom10:7.t2	word	‘Who	G5101	Rom10:7.02		
 Rom10:7	Rom10:7.t3	word	will	G2597	Rom10:7.03		
@@ -330,7 +330,7 @@ Rom10:15	Rom10:15.t20	word	those	G3588	Rom10:15.13
 Rom10:15	Rom10:15.t21	word	who	G3588	Rom10:15.13		
 Rom10:15	Rom10:15.t22	word	bring	G2097	Rom10:15.14		
 Rom10:15	Rom10:15.t23	word	good	G2097	Rom10:15.14		
-Rom10:15	Rom10:15.t24	word	news	G2097	Rom10:15.14		
+Rom10:15	Rom10:15.t24	word	news!”	G2097	Rom10:15.14		
 Rom10:15	Rom10:15.t25	Footnotes	Literally <i>good news of good things</i>; BYZ and TR <i>How beautiful are the feet of those who bring good news of peace, who bring good news of good things</i>; Isaiah 52:7				
 Rom10:16	Rom10:16.t1	Paragraph Start					
 Rom10:16	Rom10:16.t2	word	But	G235	Rom10:16.01		

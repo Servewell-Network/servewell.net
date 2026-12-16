@@ -343,8 +343,8 @@ Luk15:16	Luk15:16.t16	word	one	G3762	Luk15:16.15
 Luk15:16	Luk15:16.t17	word	would	G1325	Luk15:16.16		
 Luk15:16	Luk15:16.t18	word	give	G1325	Luk15:16.16		
 Luk15:16	Luk15:16.t19	word	him	G846	Luk15:16.17		
-Luk15:16	Luk15:16.t20	word	a	G846			Luk15:16.04+Luk15:16.08+Luk15:16.12
-Luk15:16	Luk15:16.t21	word	thing.	G846	Luk15:16.17		
+Luk15:16	Luk15:16.t20	word	[a	G846			Luk15:16.04+Luk15:16.08+Luk15:16.12
+Luk15:16	Luk15:16.t21	word	thing].	G846	Luk15:16.17		
 Luk15:17	Luk15:17.t1	Paragraph Start					
 Luk15:17	Luk15:17.t2	word	Finally	G1161	Luk15:17.03		
 Luk15:17	Luk15:17.t3	word	he	G2064	Luk15:17.05		
@@ -453,7 +453,7 @@ Luk15:20	Luk15:20.t37	word	him.	G846	Luk15:20.29
 Luk15:21	Luk15:21.t1	Paragraph Start					
 Luk15:21	Luk15:21.t2	word	The	G3588			Luk15:21.03+Luk15:21.09+Luk15:21.25
 Luk15:21	Luk15:21.t3	word	son	G5207	Luk15:21.04		
-Luk15:21	Luk15:21.t4	word	declared	G2036	Luk15:21.01		
+Luk15:21	Luk15:21.t4	word	declared,	G2036	Luk15:21.01		
 Luk15:21	Luk15:21.t5	word	‘Father,	G3962	Luk15:21.06		
 Luk15:21	Luk15:21.t6	word	I	G264	Luk15:21.07		
 Luk15:21	Luk15:21.t7	word	have	G264	Luk15:21.07		
@@ -576,7 +576,7 @@ Luk15:27	Luk15:27.t3	word	brother	G80	Luk15:27.07
 Luk15:27	Luk15:27.t4	word	has	G2240	Luk15:27.11		
 Luk15:27	Luk15:27.t5	word	returned,’	G2240	Luk15:27.09		
 Luk15:27	Luk15:27.t6	word	he	G2036	Luk15:27.03		
-Luk15:27	Luk15:27.t7	word	said	G2036	Luk15:27.03		
+Luk15:27	Luk15:27.t7	word	said,	G2036	Luk15:27.03		
 Luk15:27	Luk15:27.t8	word	‘and	G2532	Luk15:27.10		
 Luk15:27	Luk15:27.t9	word	your	G4771	Luk15:27.14		
 Luk15:27	Luk15:27.t10	word	father	G3962	Luk15:27.13		
@@ -679,7 +679,7 @@ Luk15:31	Luk15:31.t6	word	with	G3326	Luk15:31.08
 Luk15:31	Luk15:31.t7	word	me,’	G1473	Luk15:31.09		
 Luk15:31	Luk15:31.t8	word	[the	G2036	None		
 Luk15:31	Luk15:31.t9	word	father]	G2036	None		
-Luk15:31	Luk15:31.t10	word	said	G2036	Luk15:31.03		
+Luk15:31	Luk15:31.t10	word	said,	G2036	Luk15:31.03		
 Luk15:31	Luk15:31.t11	word	‘and	G2532	Luk15:31.11		
 Luk15:31	Luk15:31.t12	word	all	G3956	Luk15:31.12		
 Luk15:31	Luk15:31.t13	word	that	G3588	Luk15:31.13		

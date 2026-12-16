@@ -66,7 +66,7 @@ Mat14:4	Mat14:4.t2	word	John	G2491	Mat14:4.04
 Mat14:4	Mat14:4.t3	word	had	G2036			
 Mat14:4	Mat14:4.t4	word	been	G2036			
 Mat14:4	Mat14:4.t5	word	telling	G2036			
-Mat14:4	Mat14:4.t6	word	him	G846	Mat14:4.05		
+Mat14:4	Mat14:4.t6	word	him,	G846	Mat14:4.05		
 Mat14:4	Mat14:4.t7	word	“It	G1832	Mat14:4.07		
 Mat14:4	Mat14:4.t8	word	is	G1832	Mat14:4.07		
 Mat14:4	Mat14:4.t9	word	not	G1832	Mat14:4.06		
@@ -217,8 +217,8 @@ Mat14:13	Mat14:13.t3	Paragraph Start
 Mat14:13	Mat14:13.t4	word	When	G1161	Mat14:13.03		
 Mat14:13	Mat14:13.t5	word	Jesus	G2424	Mat14:13.05		
 Mat14:13	Mat14:13.t6	word	heard	G191	Mat14:13.16		
-Mat14:13	Mat14:13.t7	word	about	G191	Mat14:13.02		
-Mat14:13	Mat14:13.t8	word	John	G191	Mat14:13.02		
+Mat14:13	Mat14:13.t7	word	[about	G191	Mat14:13.02		
+Mat14:13	Mat14:13.t8	word	John],	G191	Mat14:13.02		
 Mat14:13	Mat14:13.t9	word	He	G402	Mat14:13.06		
 Mat14:13	Mat14:13.t10	word	withdrew	G402	Mat14:13.06		
 Mat14:13	Mat14:13.t11	word	by	G1722	Mat14:13.08		
@@ -282,7 +282,7 @@ Mat14:15	Mat14:15.t18	word	the	G3588			Mat14:15.06+Mat14:15.12+Mat14:15.15+Mat14
 Mat14:15	Mat14:15.t19	word	hour	G5610	Mat14:15.16		
 Mat14:15	Mat14:15.t20	word	is	G2235	Mat14:15.11		
 Mat14:15	Mat14:15.t21	word	already	G2235	Mat14:15.17		
-Mat14:15	Mat14:15.t22	word	late	G2235	Mat14:15.17		
+Mat14:15	Mat14:15.t22	word	late.	G2235	Mat14:15.17		
 Mat14:15	Mat14:15.t23	word	Dismiss	G630	Mat14:15.19		
 Mat14:15	Mat14:15.t24	word	the	G3588			Mat14:15.06+Mat14:15.12+Mat14:15.15+Mat14:15.20+Mat14:15.25
 Mat14:15	Mat14:15.t25	word	crowds	G3793	Mat14:15.21		
@@ -318,7 +318,7 @@ Mat14:16	Mat14:16.t17	word	to	G5315	Mat14:16.13
 Mat14:16	Mat14:16.t18	word	eat.”	G5315	Mat14:16.13		
 Mat14:16	Mat14:16.t19	End Text	</span>				
 Mat14:17	Mat14:17.t1	Paragraph Start					
-Mat14:17	Mat14:17.t2	word	We	G2192	Mat14:17.06		
+Mat14:17	Mat14:17.t2	word	“We	G2192	Mat14:17.06		
 Mat14:17	Mat14:17.t3	word	have	G2192	Mat14:17.06		
 Mat14:17	Mat14:17.t4	word	here	G5602	Mat14:17.07		
 Mat14:17	Mat14:17.t5	word	only	G1487	Mat14:17.08		
@@ -520,7 +520,7 @@ Mat14:26	Mat14:26.t13	word	“It’s	G1510	Mat14:26.14
 Mat14:26	Mat14:26.t14	word	a	G5326			Mat14:26.01+Mat14:26.07+Mat14:26.17
 Mat14:26	Mat14:26.t15	word	ghost!”	G5326	Mat14:26.13		
 Mat14:26	Mat14:26.t16	word	they	G3004	Mat14:26.10		
-Mat14:26	Mat14:26.t17	word	said	G3004	Mat14:26.11		
+Mat14:26	Mat14:26.t17	word	said,	G3004	Mat14:26.11		
 Mat14:26	Mat14:26.t18	word	and	G2532	Mat14:26.15		
 Mat14:26	Mat14:26.t19	word	cried	G2896	Mat14:26.19		
 Mat14:26	Mat14:26.t20	word	out	G2896	Mat14:26.19		
@@ -562,7 +562,7 @@ Mat14:28	Mat14:28.t15	word	on	G1909	Mat14:28.16
 Mat14:28	Mat14:28.t16	word	the	G3588			Mat14:28.04+Mat14:28.17
 Mat14:28	Mat14:28.t17	word	water.”	G5204	Mat14:28.18		
 Mat14:29	Mat14:29.t1	Paragraph Start					
-Mat14:29	Mat14:29.t2	word	“Come	G2064	Mat14:29.04		
+Mat14:29	Mat14:29.t2	word	“Come,”	G2064	Mat14:29.04		
 Mat14:29	Mat14:29.t3	End Text	</span>				
 Mat14:29	Mat14:29.t4	word	said	G2036	Mat14:29.03		
 Mat14:29	Mat14:29.t5	word	[Jesus].	G2036	None		
@@ -601,7 +601,7 @@ Mat14:30	Mat14:30.t15	word	beginning	G756	Mat14:30.07
 Mat14:30	Mat14:30.t16	word	to	G2670	Mat14:30.09		
 Mat14:30	Mat14:30.t17	word	sink,	G2670	Mat14:30.09		
 Mat14:30	Mat14:30.t18	word	cried	G2896	Mat14:30.10		
-Mat14:30	Mat14:30.t19	word	out	G2896	Mat14:30.10		
+Mat14:30	Mat14:30.t19	word	out,	G2896	Mat14:30.10		
 Mat14:30	Mat14:30.t20	word	“Lord,	G2962	Mat14:30.12		
 Mat14:30	Mat14:30.t21	word	save	G4982	Mat14:30.13		
 Mat14:30	Mat14:30.t22	word	me!”	G1473	Mat14:30.14		
@@ -624,7 +624,7 @@ Mat14:31	Mat14:31.t16	word	little	G3640	Mat14:31.13
 Mat14:31	Mat14:31.t17	word	faith,”	G3640	Mat14:31.13		
 Mat14:31	Mat14:31.t18	End Text	</span>				
 Mat14:31	Mat14:31.t19	word	He	G3004	Mat14:31.11		
-Mat14:31	Mat14:31.t20	word	said	G3004	Mat14:31.11		
+Mat14:31	Mat14:31.t20	word	said,	G3004	Mat14:31.11		
 Mat14:31	Mat14:31.t21	Paragraph Start					
 Mat14:31	Mat14:31.t22	word	“why	G1519	Mat14:31.15		
 Mat14:31	Mat14:31.t23	word	did	G1365	Mat14:31.16		

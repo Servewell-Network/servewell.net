@@ -106,7 +106,7 @@ Mat4:6	Mat4:6.t5	word	Son	G5207	Mat4:6.05
 Mat4:6	Mat4:6.t6	word	of	G2316	Mat4:6.08		
 Mat4:6	Mat4:6.t7	word	God,”	G2316	Mat4:6.08		
 Mat4:6	Mat4:6.t8	word	he	G3004	Mat4:6.02		
-Mat4:6	Mat4:6.t9	word	said	G3004	Mat4:6.02		
+Mat4:6	Mat4:6.t9	word	said,	G3004	Mat4:6.02		
 Mat4:6	Mat4:6.t10	word	“throw	G906	Mat4:6.09		
 Mat4:6	Mat4:6.t11	word	Yourself	G4572	Mat4:6.10		
 Mat4:6	Mat4:6.t12	word	down.	G2736	Mat4:6.11		
@@ -148,7 +148,7 @@ Mat4:6	Mat4:6.t47	word	stone.’”	G3037	Mat4:6.29
 Mat4:6	Mat4:6.t48	Footnotes	Psalm 91:11–12				
 Mat4:7	Mat4:7.t1	Paragraph Start					
 Mat4:7	Mat4:7.t2	word	Jesus	G2424	Mat4:7.04		
-Mat4:7	Mat4:7.t3	word	replied	G5346	Mat4:7.01		
+Mat4:7	Mat4:7.t3	word	replied,	G5346	Mat4:7.01		
 Mat4:7	Mat4:7.t4	Paragraph Start					
 Mat4:7	Mat4:7.t5	word	“It	G1125	Mat4:7.06		
 Mat4:7	Mat4:7.t6	word	is	G1125	Mat4:7.06		
@@ -196,7 +196,7 @@ Mat4:9	Mat4:9.t4	word	will	G1325	Mat4:9.07
 Mat4:9	Mat4:9.t5	word	give	G1325	Mat4:9.07		
 Mat4:9	Mat4:9.t6	word	You,”	G4771	Mat4:9.05		
 Mat4:9	Mat4:9.t7	word	he	G2036	Mat4:9.02		
-Mat4:9	Mat4:9.t8	word	said	G2036	Mat4:9.02		
+Mat4:9	Mat4:9.t8	word	said,	G2036	Mat4:9.02		
 Mat4:9	Mat4:9.t9	word	“if	G1437	Mat4:9.08		
 Mat4:9	Mat4:9.t10	word	You	G4098	Mat4:9.10		
 Mat4:9	Mat4:9.t11	word	will	G4098	Mat4:9.07		
@@ -338,7 +338,7 @@ Mat4:16	Mat4:16.t25	Paragraph Start
 Mat4:16	Mat4:16.t26	word	a	G5457			Mat4:16.01+Mat4:16.03+Mat4:16.11
 Mat4:16	Mat4:16.t27	word	light	G5457	Mat4:16.18		
 Mat4:16	Mat4:16.t28	word	has	G393	Mat4:16.19		
-Mat4:16	Mat4:16.t29	word	dawned	G393	Mat4:16.19		
+Mat4:16	Mat4:16.t29	word	dawned.”	G393	Mat4:16.19		
 Mat4:16	Mat4:16.t30	Footnotes	Isaiah 9:1–2				
 Mat4:17	Mat4:17.t1	Paragraph Start					
 Mat4:17	Mat4:17.t2	word	From	G575	Mat4:17.01		
@@ -348,7 +348,7 @@ Mat4:17	Mat4:17.t5	word	[on]	G5119	None
 Mat4:17	Mat4:17.t6	word	Jesus	G2424	Mat4:17.05		
 Mat4:17	Mat4:17.t7	word	began	G756	Mat4:17.03		
 Mat4:17	Mat4:17.t8	word	to	G2784	Mat4:17.06		
-Mat4:17	Mat4:17.t9	word	preach	G2784	Mat4:17.06		
+Mat4:17	Mat4:17.t9	word	preach,	G2784	Mat4:17.06		
 Mat4:17	Mat4:17.t10	Paragraph Start					
 Mat4:17	Mat4:17.t11	word	“Repent,	G3340	Mat4:17.09		
 Mat4:17	Mat4:17.t12	word	for	G1063	Mat4:17.11		
@@ -400,7 +400,7 @@ Mat4:19	Mat4:19.t3	word	follow	G1205	Mat4:19.04
 Mat4:19	Mat4:19.t4	word	Me,”	G1473	Mat4:19.06		
 Mat4:19	Mat4:19.t5	End Text	</span>				
 Mat4:19	Mat4:19.t6	word	[Jesus]	G3004	None		
-Mat4:19	Mat4:19.t7	word	said	G3004	Mat4:19.02		
+Mat4:19	Mat4:19.t7	word	said,	G3004	Mat4:19.02		
 Mat4:19	Mat4:19.t8	Paragraph Start					
 Mat4:19	Mat4:19.t9	word	“and	G2532	Mat4:19.07		
 Mat4:19	Mat4:19.t10	word	I	G4160	Mat4:19.08		

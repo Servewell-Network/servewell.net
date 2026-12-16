@@ -171,7 +171,7 @@ Deu10:6	Deu10:6.t12	word	Aaron	H175	Deu10:6.13
 Deu10:6	Deu10:6.t13	word	died	H4191	Deu10:6.12		
 Deu10:6	Deu10:6.t14	word	and	H6912	Deu10:6.14		
 Deu10:6	Deu10:6.t15	word	was	H6912	Deu10:6.15		
-Deu10:6	Deu10:6.t16	word	buried	H6912	Deu10:6.15		
+Deu10:6	Deu10:6.t16	word	buried,	H6912	Deu10:6.15		
 Deu10:6	Deu10:6.t17	word	and	H499	Deu10:6.17		
 Deu10:6	Deu10:6.t18	word	Eleazar	H499	Deu10:6.19		
 Deu10:6	Deu10:6.t19	word	his	H1121	Deu10:6.21		
@@ -358,7 +358,7 @@ Deu10:12	Deu10:12.t28	word	His	H1870	Deu10:12.28
 Deu10:12	Deu10:12.t29	word	ways,	H1870	Deu10:12.27		
 Deu10:12	Deu10:12.t30	word	to	H157	Deu10:12.30		
 Deu10:12	Deu10:12.t31	word	love	H157	Deu10:12.31		
-Deu10:12	Deu10:12.t32	word	Him	H157	Deu10:12.31		
+Deu10:12	Deu10:12.t32	word	Him,	H157	Deu10:12.31		
 Deu10:12	Deu10:12.t33	word	to	H5647	Deu10:12.35		
 Deu10:12	Deu10:12.t34	word	serve	H5647	Deu10:12.36		
 Deu10:12	Deu10:12.t35	word	the	H3068	None		
@@ -394,7 +394,7 @@ Deu10:13	Deu10:13.t17	word	day	H3117	Deu10:13.17
 Deu10:13	Deu10:13.t18	word	for	H2896	Deu10:13.18		
 Deu10:13	Deu10:13.t19	word	your	H2896	Deu10:13.19		
 Deu10:13	Deu10:13.t20	word	own	H2896	Deu10:13.19		
-Deu10:13	Deu10:13.t21	word	good	H2896	Deu10:13.19		
+Deu10:13	Deu10:13.t21	word	good?	H2896	Deu10:13.19		
 Deu10:14	Deu10:14.t1	Paragraph Start					
 Deu10:14	Deu10:14.t2	word	Behold,	H2005	Deu10:14.1		
 Deu10:14	Deu10:14.t3	word	to	H3068	Deu10:14.2		

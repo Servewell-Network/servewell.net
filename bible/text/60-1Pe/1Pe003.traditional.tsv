@@ -72,7 +72,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Pe3:4	1Pe3:4.t8	word	heart,	G2588	1Pe3:4.05		
 1Pe3:4	1Pe3:4.t9	word	the	G3588			1Pe3:4.02+1Pe3:4.04+1Pe3:4.08+1Pe3:4.10+1Pe3:4.18
 1Pe3:4	1Pe3:4.t10	word	unfading	G862	1Pe3:4.09		
-1Pe3:4	1Pe3:4.t11	word	beauty	G862	1Pe3:4.09		
+1Pe3:4	1Pe3:4.t11	word	[beauty]	G862	1Pe3:4.09		
 1Pe3:4	1Pe3:4.t12	word	of	G3588	1Pe3:4.10		
 1Pe3:4	1Pe3:4.t13	word	a	G3588			1Pe3:4.02+1Pe3:4.04+1Pe3:4.08+1Pe3:4.10+1Pe3:4.18
 1Pe3:4	1Pe3:4.t14	word	gentle	G4239	1Pe3:4.11		
@@ -319,7 +319,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Pe3:14	1Pe3:14.t13	word	[you	G3107	None		
 1Pe3:14	1Pe3:14.t14	word	are]	G3107	None		
 1Pe3:14	1Pe3:14.t15	word	blessed.	G3107	1Pe3:14.07		
-1Pe3:14	1Pe3:14.t16	word	Do	G5399	1Pe3:14.13		
+1Pe3:14	1Pe3:14.t16	word	“Do	G5399	1Pe3:14.13		
 1Pe3:14	1Pe3:14.t17	word	not	G5399	1Pe3:14.13		
 1Pe3:14	1Pe3:14.t18	word	fear	G5399	1Pe3:14.13		
 1Pe3:14	1Pe3:14.t19	word	what	G846	1Pe3:14.11		

@@ -583,7 +583,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki2:20	1Ki2:20.t21	word	mother,”	H517	1Ki2:20.26		
 1Ki2:20	1Ki2:20.t22	word	the	H4428	1Ki2:20.23		
 1Ki2:20	1Ki2:20.t23	word	king	H4428	1Ki2:20.24		
-1Ki2:20	1Ki2:20.t24	word	replied	H559	1Ki2:20.19		
+1Ki2:20	1Ki2:20.t24	word	replied,	H559	1Ki2:20.19		
 1Ki2:20	1Ki2:20.t25	word	“for	H3588	1Ki2:20.21		
 1Ki2:20	1Ki2:20.t26	word	I	H3808	1Ki2:20.6		
 1Ki2:20	1Ki2:20.t27	word	will	H3808	1Ki2:20.31		
@@ -885,7 +885,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki2:29	1Ki2:29.t32	word	“Go,	H1980	1Ki2:29.29		
 1Ki2:29	1Ki2:29.t33	word	strike	H6293	1Ki2:29.30		
 1Ki2:29	1Ki2:29.t34	word	him	H6293	1Ki2:29.30		
-1Ki2:29	1Ki2:29.t35	word	down	H6293	1Ki2:29.30		
+1Ki2:29	1Ki2:29.t35	word	down!”	H6293	1Ki2:29.30		
 1Ki2:30	1Ki2:30.t1	Paragraph Start					
 1Ki2:30	1Ki2:30.t2	word	And	H1141	1Ki2:30.1		
 1Ki2:30	1Ki2:30.t3	word	Benaiah	H1141	1Ki2:30.3		
@@ -899,7 +899,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki2:30	1Ki2:30.t11	word	said	H559	1Ki2:30.9		
 1Ki2:30	1Ki2:30.t12	word	to	H413	1Ki2:30.10		
 1Ki2:30	1Ki2:30.t13	word	Joab,	H413	1Ki2:30.10		
-1Ki2:30	1Ki2:30.t14	word	The	H4428	1Ki2:30.15		
+1Ki2:30	1Ki2:30.t14	word	“The	H4428	1Ki2:30.15		
 1Ki2:30	1Ki2:30.t15	word	king	H4428	1Ki2:30.16		
 1Ki2:30	1Ki2:30.t16	word	says,	H559	1Ki2:30.14		
 1Ki2:30	1Ki2:30.t17	word	‘Come	H3318	1Ki2:30.17		
@@ -933,7 +933,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki2:31	1Ki2:31.t2	word	And	H4428	1Ki2:31.1		
 1Ki2:31	1Ki2:31.t3	word	the	H4428	1Ki2:31.5		
 1Ki2:31	1Ki2:31.t4	word	king	H4428	1Ki2:31.6		
-1Ki2:31	1Ki2:31.t5	word	replied	H559	1Ki2:31.2		
+1Ki2:31	1Ki2:31.t5	word	replied,	H559	1Ki2:31.2		
 1Ki2:31	1Ki2:31.t6	word	“Do	H6213	1Ki2:31.7		
 1Ki2:31	1Ki2:31.t7	word	just	H834	1Ki2:31.8		
 1Ki2:31	1Ki2:31.t8	word	as	H834	1Ki2:31.9		
@@ -1047,7 +1047,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki2:33	1Ki2:33.t29	word	from	H5973	1Ki2:33.35		
 1Ki2:33	1Ki2:33.t30	word	the	H3068	None		
 1Ki2:33	1Ki2:33.t31	word	LORD	H3068	1Ki2:33.37		
-1Ki2:33	1Ki2:33.t32	word	forever	H5704	1Ki2:33.32		
+1Ki2:33	1Ki2:33.t32	word	forever.”	H5704	1Ki2:33.32		
 1Ki2:34	1Ki2:34.t1	Paragraph Start					
 1Ki2:34	1Ki2:34.t2	word	So	H1141	1Ki2:34.1		
 1Ki2:34	1Ki2:34.t3	word	Benaiah	H1141	1Ki2:34.3		
@@ -1058,7 +1058,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki2:34	1Ki2:34.t8	word	up,	H5927	1Ki2:34.2		
 1Ki2:34	1Ki2:34.t9	word	struck	H6293	1Ki2:34.8		
 1Ki2:34	1Ki2:34.t10	word	down	H6293	1Ki2:34.8		
-1Ki2:34	1Ki2:34.t11	word	Joab	H6293	1Ki2:34.8		
+1Ki2:34	1Ki2:34.t11	word	Joab,	H6293	1Ki2:34.8		
 1Ki2:34	1Ki2:34.t12	word	and	H4191	1Ki2:34.12		
 1Ki2:34	1Ki2:34.t13	word	killed	H4191	1Ki2:34.13		
 1Ki2:34	1Ki2:34.t14	word	him.	H4191	1Ki2:34.11		
@@ -1265,7 +1265,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki2:42	1Ki2:42.t17	word	LORD	H3068	1Ki2:42.18		
 1Ki2:42	1Ki2:42.t18	word	and	H5749	1Ki2:42.19		
 1Ki2:42	1Ki2:42.t19	word	warn	H5749	1Ki2:42.20		
-1Ki2:42	1Ki2:42.t20	word	you		1Ki2:42.22		
+1Ki2:42	1Ki2:42.t20	word	you,		1Ki2:42.22		
 1Ki2:42	1Ki2:42.t21	word	‘On	H3117	1Ki2:42.23		
 1Ki2:42	1Ki2:42.t22	word	the	H3117			1Ki2:42.3+1Ki2:42.44
 1Ki2:42	1Ki2:42.t23	word	day	H3117	1Ki2:42.26		
@@ -1280,7 +1280,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki2:42	1Ki2:42.t32	word	that	H3588	1Ki2:42.36		
 1Ki2:42	1Ki2:42.t33	word	you	H4191	1Ki2:42.38		
 1Ki2:42	1Ki2:42.t34	word	will	H4191	1Ki2:42.38		
-1Ki2:42	1Ki2:42.t35	word	die?	H4191	1Ki2:42.38		
+1Ki2:42	1Ki2:42.t35	word	die’?	H4191	1Ki2:42.38		
 1Ki2:42	1Ki2:42.t36	word	And	H559	1Ki2:42.9		
 1Ki2:42	1Ki2:42.t37	word	you	H559	1Ki2:42.38		
 1Ki2:42	1Ki2:42.t38	word	told	H559	1Ki2:42.24		
@@ -1356,7 +1356,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki2:45	1Ki2:45.t13	word	before	H6440	1Ki2:45.12		
 1Ki2:45	1Ki2:45.t14	word	the	H3068			1Ki2:45.2
 1Ki2:45	1Ki2:45.t15	word	LORD	H3068	1Ki2:45.13		
-1Ki2:45	1Ki2:45.t16	word	forever	H5704	1Ki2:45.14		
+1Ki2:45	1Ki2:45.t16	word	forever.”	H5704	1Ki2:45.14		
 1Ki2:46	1Ki2:46.t1	Paragraph Start					
 1Ki2:46	1Ki2:46.t2	word	Then	H4428	1Ki2:46.1		
 1Ki2:46	1Ki2:46.t3	word	the	H4428	1Ki2:46.3		

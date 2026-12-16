@@ -61,7 +61,7 @@ Num31:4	Num31:4.t7	word	from	H3605	Num31:4.8
 Num31:4	Num31:4.t8	word	each	H3605	Num31:4.8		
 Num31:4	Num31:4.t9	word	tribe	H4294	Num31:4.3		
 Num31:4	Num31:4.t10	word	of	H3478	Num31:4.10		
-Num31:4	Num31:4.t11	word	Israel	H3478	Num31:4.10		
+Num31:4	Num31:4.t11	word	Israel.”	H3478	Num31:4.10		
 Num31:5	Num31:5.t1	Paragraph Start					
 Num31:5	Num31:5.t2	word	So	H505	Num31:5.1		
 Num31:5	Num31:5.t3	word	a	H505	None		
@@ -163,7 +163,7 @@ Num31:9	Num31:9.t6	word	Midianite	H4080	Num31:9.9
 Num31:9	Num31:9.t7	word	women	H802	Num31:9.8		
 Num31:9	Num31:9.t8	word	and	H2945	Num31:9.10		
 Num31:9	Num31:9.t9	word	their	H2945	Num31:9.14		
-Num31:9	Num31:9.t10	word	children	H2945	Num31:9.13		
+Num31:9	Num31:9.t10	word	children,	H2945	Num31:9.13		
 Num31:9	Num31:9.t11	word	and	H962	Num31:9.1		
 Num31:9	Num31:9.t12	word	they	H962	Num31:9.2		
 Num31:9	Num31:9.t13	word	plundered	H962	Num31:9.35		
@@ -229,7 +229,7 @@ Num31:12	Num31:12.t24	word	on	H413	Num31:12.37
 Num31:12	Num31:12.t25	word	the	H6160			Num31:12.10+Num31:12.21+Num31:12.26+Num31:12.31+Num31:12.35
 Num31:12	Num31:12.t26	word	plains	H6160	Num31:12.39		
 Num31:12	Num31:12.t27	word	of	H4124	Num31:12.40		
-Num31:12	Num31:12.t28	word	Moab	H4124	Num31:12.40		
+Num31:12	Num31:12.t28	word	Moab,	H4124	Num31:12.40		
 Num31:12	Num31:12.t29	word	by	H5921	Num31:12.42		
 Num31:12	Num31:12.t30	word	the	H3383			Num31:12.10+Num31:12.21+Num31:12.26+Num31:12.31+Num31:12.35
 Num31:12	Num31:12.t31	word	Jordan	H3383	Num31:12.44		
@@ -309,7 +309,7 @@ Num31:16	Num31:16.t17	word	against	H3068	Num31:16.14
 Num31:16	Num31:16.t18	word	the	H3068			Num31:16.23
 Num31:16	Num31:16.t19	word	LORD	H3068	Num31:16.15		
 Num31:16	Num31:16.t20	word	at	H5921	Num31:16.16		
-Num31:16	Num31:16.t21	word	Peor	H6465	Num31:16.20		
+Num31:16	Num31:16.t21	word	Peor,	H6465	Num31:16.20		
 Num31:16	Num31:16.t22	word	so	H4046	Num31:16.21		
 Num31:16	Num31:16.t23	word	that	H4046	Num31:16.24		
 Num31:16	Num31:16.t24	word	the	H4046	Num31:16.23		
@@ -707,7 +707,7 @@ Num31:37	Num31:37.t4	word	to	H3068	Num31:37.5
 Num31:37	Num31:37.t5	word	the	H3068			Num31:37.3+Num31:37.9
 Num31:37	Num31:37.t6	word	LORD	H3068	Num31:37.6		
 Num31:37	Num31:37.t7	word	of	H8337	Num31:37.11		
-Num31:37	Num31:37.t8	word	675	H8337	Num31:37.11		
+Num31:37	Num31:37.t8	word	675,	H8337	Num31:37.11		
 Num31:38	Num31:38.t1	Paragraph Start					
 Num31:38	Num31:38.t2	word	36,000	H8337	Num31:38.4		
 Num31:38	Num31:38.t3	word	cattle,	H1241	Num31:38.3		
@@ -800,6 +800,7 @@ Num31:46	Num31:46.t1	Paragraph Start
 Num31:46	Num31:46.t2	word	and	H8337	Num31:46.1		
 Num31:46	Num31:46.t3	word	16,000	H8337	Num31:46.4		
 Num31:46	Num31:46.t4	word	people.	H5315	Num31:46.2		
+Num31:47	Num31:47.t36	Paragraph Start					
 Num31:47	Num31:47.t1	word	From	H1121	Num31:47.4		
 Num31:47	Num31:47.t2	word	the	H1121			Num31:47.11+Num31:47.16+Num31:47.20+Num31:47.25
 Num31:47	Num31:47.t3	word	Israelites’	H1121	Num31:47.8		
@@ -858,7 +859,7 @@ Num31:48	Num31:48.t20	word	hundreds—	H3967	Num31:48.19
 Num31:48	Num31:48.t21	word	approached	H7126	Num31:48.2		
 Num31:48	Num31:48.t22	word	Moses	H4872	Num31:48.5		
 Num31:49	Num31:49.t1	word	and	H559	Num31:49.1		
-Num31:49	Num31:49.t2	word	said	H559	Num31:49.2		
+Num31:49	Num31:49.t2	word	said,	H559	Num31:49.2		
 Num31:49	Num31:49.t3	word	“Your	H5650	Num31:49.7		
 Num31:49	Num31:49.t4	word	servants	H5650	Num31:49.6		
 Num31:49	Num31:49.t5	word	have	H5375	Num31:49.8		

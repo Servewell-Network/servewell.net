@@ -459,7 +459,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ch25:15	2Ch25:15.t14	word	a	H5030			2Ch25:15.23
 2Ch25:15	2Ch25:15.t15	word	prophet,	H5030	2Ch25:15.12		
 2Ch25:15	2Ch25:15.t16	word	who	H559	2Ch25:15.14		
-2Ch25:15	2Ch25:15.t17	word	said	H559	2Ch25:15.14		
+2Ch25:15	2Ch25:15.t17	word	said,	H559	2Ch25:15.14		
 2Ch25:15	2Ch25:15.t18	word	“Why	H4100	2Ch25:15.18		
 2Ch25:15	2Ch25:15.t19	word	have	H1875	2Ch25:15.19		
 2Ch25:15	2Ch25:15.t20	word	you	H1875	2Ch25:15.19		
@@ -480,10 +480,10 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ch25:16	2Ch25:16.t3	word	he	H1696	2Ch25:16.6		
 2Ch25:16	2Ch25:16.t4	word	was	H1696	2Ch25:16.5		
 2Ch25:16	2Ch25:16.t5	word	still	H1696	2Ch25:16.5		
-2Ch25:16	2Ch25:16.t6	word	speaking	H1696	2Ch25:16.5		
+2Ch25:16	2Ch25:16.t6	word	speaking,	H1696	2Ch25:16.5		
 2Ch25:16	2Ch25:16.t7	word	the	H559			2Ch25:16.30
 2Ch25:16	2Ch25:16.t8	word	king	H559	2Ch25:16.10		
-2Ch25:16	2Ch25:16.t9	word	asked	H559	2Ch25:16.10		
+2Ch25:16	2Ch25:16.t9	word	asked,	H559	2Ch25:16.10		
 2Ch25:16	2Ch25:16.t10	word	“Have	H5414	2Ch25:16.18		
 2Ch25:16	2Ch25:16.t11	word	we	H5414	2Ch25:16.18		
 2Ch25:16	2Ch25:16.t12	word	made	H5414	2Ch25:16.18		
@@ -651,7 +651,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ch25:20	2Ch25:20.t7	word	for	H3588	2Ch25:20.6		
 2Ch25:20	2Ch25:20.t8	word	this	H1931	2Ch25:20.10		
 2Ch25:20	2Ch25:20.t9	word	[had	H1931	None		
-2Ch25:20	2Ch25:20.t10	word	come	H1931	2Ch25:20.10		
+2Ch25:20	2Ch25:20.t10	word	come]	H1931	2Ch25:20.10		
 2Ch25:20	2Ch25:20.t11	word	from	H430	2Ch25:20.7		
 2Ch25:20	2Ch25:20.t12	word	God	H430	2Ch25:20.9		
 2Ch25:20	2Ch25:20.t13	word	in	H4616	2Ch25:20.7		

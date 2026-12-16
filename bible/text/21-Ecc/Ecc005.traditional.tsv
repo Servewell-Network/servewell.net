@@ -136,7 +136,7 @@ Ecc5:6	Ecc5:6.t7	word	{cause}	H1320	None
 Ecc5:6	Ecc5:6.t8	word	your	H1320	Ecc5:6.13		
 Ecc5:6	Ecc5:6.t9	word	flesh	H1320	Ecc5:6.12		
 Ecc5:6	Ecc5:6.t10	word	to	H2398	Ecc5:6.8		
-Ecc5:6	Ecc5:6.t11	word	sin	H2398	Ecc5:6.9		
+Ecc5:6	Ecc5:6.t11	word	sin,	H2398	Ecc5:6.9		
 Ecc5:6	Ecc5:6.t12	word	and	H408	Ecc5:6.14		
 Ecc5:6	Ecc5:6.t13	word	do	H408	Ecc5:6.15		
 Ecc5:6	Ecc5:6.t14	word	not	H408	Ecc5:6.15		
@@ -475,7 +475,7 @@ Ecc5:19	Ecc5:19.t7	word	and	H5233	Ecc5:19.14
 Ecc5:19	Ecc5:19.t8	word	wealth	H5233	Ecc5:19.15		
 Ecc5:19	Ecc5:19.t9	word	to		Ecc5:19.9		
 Ecc5:19	Ecc5:19.t10	word	every	H3605	Ecc5:19.2		
-Ecc5:19	Ecc5:19.t11	word	man	H120	Ecc5:19.5		
+Ecc5:19	Ecc5:19.t11	word	man,	H120	Ecc5:19.5		
 Ecc5:19	Ecc5:19.t12	word	and	H7980	Ecc5:19.16		
 Ecc5:19	Ecc5:19.t13	word	He	H7980	Ecc5:19.17		
 Ecc5:19	Ecc5:19.t14	word	has	H7980	Ecc5:19.17		

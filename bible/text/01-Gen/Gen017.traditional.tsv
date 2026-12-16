@@ -39,7 +39,7 @@ Gen17:2	Gen17:2.t11	word	I	H7235	Gen17:2.11
 Gen17:2	Gen17:2.t12	word	will	H7235	Gen17:2.11		
 Gen17:2	Gen17:2.t13	word	multiply	H7235	Gen17:2.11		
 Gen17:2	Gen17:2.t14	word	you	H853	Gen17:2.13		
-Gen17:2	Gen17:2.t15	word	exceedingly	H3966	Gen17:2.15		
+Gen17:2	Gen17:2.t15	word	exceedingly.”	H3966	Gen17:2.15		
 Gen17:3	Gen17:3.t1	Paragraph Start					
 Gen17:3	Gen17:3.t2	word	Then	H87	Gen17:3.1		
 Gen17:3	Gen17:3.t3	word	Abram	H87	Gen17:3.3		
@@ -304,7 +304,7 @@ Gen17:14	Gen17:14.t4	word	any	H2145	Gen17:14.4
 Gen17:14	Gen17:14.t5	word	male	H2145	Gen17:14.4		
 Gen17:14	Gen17:14.t6	word	is	H3808	Gen17:14.6		
 Gen17:14	Gen17:14.t7	word	not	H3808	Gen17:14.6		
-Gen17:14	Gen17:14.t8	word	circumcised	H4135	Gen17:14.8		
+Gen17:14	Gen17:14.t8	word	circumcised,	H4135	Gen17:14.8		
 Gen17:14	Gen17:14.t9	word	[he]	H1931	None		
 Gen17:14	Gen17:14.t10	word	will	H3772	Gen17:14.15		
 Gen17:14	Gen17:14.t11	word	be	H3772	Gen17:14.15		
@@ -378,7 +378,7 @@ Gen17:16	Gen17:16.t33	word	her.”	H4480	Gen17:16.23
 Gen17:17	Gen17:17.t1	Paragraph Start					
 Gen17:17	Gen17:17.t2	word	Abraham	H85	Gen17:17.3		
 Gen17:17	Gen17:17.t3	word	fell	H5307	Gen17:17.2		
-Gen17:17	Gen17:17.t4	word	facedown	H5307	Gen17:17.2		
+Gen17:17	Gen17:17.t4	word	facedown.	H5307	Gen17:17.2		
 Gen17:17	Gen17:17.t5	word	Then	H6711	Gen17:17.9		
 Gen17:17	Gen17:17.t6	word	he	H6711	Gen17:17.9		
 Gen17:17	Gen17:17.t7	word	laughed	H6711	Gen17:17.9		
@@ -408,7 +408,7 @@ Gen17:17	Gen17:17.t30	word	at	H8673	Gen17:17.29
 Gen17:17	Gen17:17.t31	word	the	H8673	None		
 Gen17:17	Gen17:17.t32	word	age	H8673	Gen17:17.29		
 Gen17:17	Gen17:17.t33	word	of	H8673	Gen17:17.27		
-Gen17:17	Gen17:17.t34	word	ninety	H8673	Gen17:17.29		
+Gen17:17	Gen17:17.t34	word	ninety?”	H8673	Gen17:17.29		
 Gen17:18	Gen17:18.t1	word	And	H85	Gen17:18.1		
 Gen17:18	Gen17:18.t2	word	Abraham	H85	Gen17:18.3		
 Gen17:18	Gen17:18.t3	word	said	H559	Gen17:18.2		
@@ -615,7 +615,7 @@ Gen17:27	Gen17:27.t14	word	and	H4736	Gen17:27.9
 Gen17:27	Gen17:27.t15	word	those	H4736	Gen17:27.10		
 Gen17:27	Gen17:27.t16	word	purchased	H4736	Gen17:27.10		
 Gen17:27	Gen17:27.t17	word	from	H1121	Gen17:27.15		
-Gen17:27	Gen17:27.t18	word	foreigners	H1121	Gen17:27.15		
+Gen17:27	Gen17:27.t18	word	foreigners—	H1121	Gen17:27.15		
 Gen17:27	Gen17:27.t19	word	were	H4135	Gen17:27.18		
 Gen17:27	Gen17:27.t20	word	circumcised	H4135	Gen17:27.18		
 Gen17:27	Gen17:27.t21	word	with	H4135	Gen17:27.18		

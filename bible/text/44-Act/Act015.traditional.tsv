@@ -12,7 +12,7 @@ Act15:1	Act15:1.t10	word	[and]	G1321	None
 Act15:1	Act15:1.t11	word	were	G1321	Act15:1.07		
 Act15:1	Act15:1.t12	word	teaching	G1321	Act15:1.07		
 Act15:1	Act15:1.t13	word	the	G3588			Act15:1.05+Act15:1.08+Act15:1.14+Act15:1.16
-Act15:1	Act15:1.t14	word	brothers	G80	Act15:1.09		
+Act15:1	Act15:1.t14	word	brothers,	G80	Act15:1.09		
 Act15:1	Act15:1.t15	word	“Unless	G1437	Act15:1.11		
 Act15:1	Act15:1.t16	word	you	G4059	Act15:1.13		
 Act15:1	Act15:1.t17	word	are	G4059	Act15:1.13		
@@ -44,7 +44,7 @@ Act15:2	Act15:2.t14	word	along	G2532	Act15:2.20
 Act15:2	Act15:2.t15	word	with	G2532	Act15:2.20		
 Act15:2	Act15:2.t16	word	some	G5100	Act15:2.21		
 Act15:2	Act15:2.t17	word	other	G243	Act15:2.22		
-Act15:2	Act15:2.t18	word	believers	G1537	Act15:2.23		
+Act15:2	Act15:2.t18	word	[believers],	G1537	Act15:2.23		
 Act15:2	Act15:2.t19	word	to	G305	Act15:2.16		
 Act15:2	Act15:2.t20	word	go	G305	Act15:2.16		
 Act15:2	Act15:2.t21	word	up	G305	Act15:2.16		
@@ -128,7 +128,7 @@ Act15:5	Act15:5.t12	word	Pharisees	G5330	Act15:5.09
 Act15:5	Act15:5.t13	word	stood	G1817	Act15:5.01		
 Act15:5	Act15:5.t14	word	up	G1817	Act15:5.01		
 Act15:5	Act15:5.t15	word	[and]	G3004	None		
-Act15:5	Act15:5.t16	word	declared	G3004	Act15:5.11		
+Act15:5	Act15:5.t16	word	declared,	G3004	Act15:5.11		
 Act15:5	Act15:5.t17	word	“[The	G846	None		
 Act15:5	Act15:5.t18	word	Gentiles]	G846	None		
 Act15:5	Act15:5.t19	word	must	G1163	Act15:5.13		
@@ -313,8 +313,8 @@ Act15:13	Act15:13.t3	word	had	G4601	Act15:13.04
 Act15:13	Act15:13.t4	word	finished	G4601	Act15:13.04		
 Act15:13	Act15:13.t5	word	speaking,	G4601	Act15:13.04		
 Act15:13	Act15:13.t6	word	James	G2385	Act15:13.07		
-Act15:13	Act15:13.t7	word	declared	G611	Act15:13.06		
-Act15:13	Act15:13.t8	word	Brothers,	G80	Act15:13.10		
+Act15:13	Act15:13.t7	word	declared,	G611	Act15:13.06		
+Act15:13	Act15:13.t8	word	“Brothers,	G80	Act15:13.10		
 Act15:13	Act15:13.t9	word	listen	G191	Act15:13.11		
 Act15:13	Act15:13.t10	word	to	G191	Act15:13.11		
 Act15:13	Act15:13.t11	word	me!	G1473	Act15:13.12		
@@ -398,7 +398,7 @@ Act15:17	Act15:17.t18	word	are	G1941	Act15:17.16
 Act15:17	Act15:17.t19	word	called	G1941	Act15:17.16		
 Act15:17	Act15:17.t20	word	by	G1473	Act15:17.19		
 Act15:17	Act15:17.t21	word	My	G1473	Act15:17.19		
-Act15:17	Act15:17.t22	word	name	G3686	Act15:17.18		
+Act15:17	Act15:17.t22	word	name,	G3686	Act15:17.18		
 Act15:17	Act15:17.t23	Paragraph Start					
 Act15:17	Act15:17.t24	word	says	G3004	Act15:17.22		
 Act15:17	Act15:17.t25	word	[the]	G2962	None		
@@ -439,13 +439,13 @@ Act15:20	Act15:20.t1	word	Instead,	G235	Act15:20.01
 Act15:20	Act15:20.t2	word	we	G1989	Act15:20.02		
 Act15:20	Act15:20.t3	word	should	G1989	Act15:20.02		
 Act15:20	Act15:20.t4	word	write	G1989	Act15:20.02		
-Act15:20	Act15:20.t5	word	and	G846	Act15:20.03		
+Act15:20	Act15:20.t5	word	[and	G846	Act15:20.03		
 Act15:20	Act15:20.t6	word	tell]	G846	None		
 Act15:20	Act15:20.t7	word	them	G846	Act15:20.03		
 Act15:20	Act15:20.t8	word	to	G568	Act15:20.05		
 Act15:20	Act15:20.t9	word	abstain	G568	Act15:20.05		
 Act15:20	Act15:20.t10	word	from	G568	Act15:20.05		
-Act15:20	Act15:20.t11	word	food	G3588	Act15:20.07		
+Act15:20	Act15:20.t11	word	[food]	G3588	Act15:20.07		
 Act15:20	Act15:20.t12	word	polluted	G234	Act15:20.08		
 Act15:20	Act15:20.t13	word	by	G1497	Act15:20.10		
 Act15:20	Act15:20.t14	word	idols,	G1497	Act15:20.10		
@@ -776,7 +776,7 @@ Act15:36	Act15:36.t7	word	Paul	G3972	Act15:36.08
 Act15:36	Act15:36.t8	word	said	G2036	Act15:36.05		
 Act15:36	Act15:36.t9	word	to	G4314	Act15:36.06		
 Act15:36	Act15:36.t10	word	Barnabas,	G921	Act15:36.07		
-Act15:36	Act15:36.t11	word	Let	G1994	Act15:36.09		
+Act15:36	Act15:36.t11	word	“Let	G1994	Act15:36.09		
 Act15:36	Act15:36.t12	word	us	G1994	Act15:36.09		
 Act15:36	Act15:36.t13	word	go	G1994	Act15:36.09		
 Act15:36	Act15:36.t14	word	back	G1994	Act15:36.09		
@@ -795,8 +795,8 @@ Act15:36	Act15:36.t26	word	word	G3056	Act15:36.22
 Act15:36	Act15:36.t27	word	of	G3588	Act15:36.21		
 Act15:36	Act15:36.t28	word	the	G3588			Act15:36.12+Act15:36.21+Act15:36.23
 Act15:36	Act15:36.t29	word	Lord,	G2962	Act15:36.24		
-Act15:36	Act15:36.t30	word	to	G4459	Act15:36.06		
-Act15:36	Act15:36.t31	word	see	G4459	Act15:36.25		
+Act15:36	Act15:36.t30	word	[to	G4459	Act15:36.06		
+Act15:36	Act15:36.t31	word	see]	G4459	Act15:36.25		
 Act15:36	Act15:36.t32	word	how	G4459	Act15:36.25		
 Act15:36	Act15:36.t33	word	they	G2192	Act15:36.26		
 Act15:36	Act15:36.t34	word	are	G2192	Act15:36.26		

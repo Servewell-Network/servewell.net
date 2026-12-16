@@ -183,7 +183,7 @@ Jhn4:11	Jhn4:11.t1	Paragraph Start
 Jhn4:11	Jhn4:11.t2	word	“Sir,”	G2962	Jhn4:11.05		
 Jhn4:11	Jhn4:11.t3	word	the	G3588			Jhn4:11.03+Jhn4:11.10+Jhn4:11.17+Jhn4:11.19
 Jhn4:11	Jhn4:11.t4	word	woman	G1135	Jhn4:11.04		
-Jhn4:11	Jhn4:11.t5	word	replied	G3004	Jhn4:11.01		
+Jhn4:11	Jhn4:11.t5	word	replied,	G3004	Jhn4:11.01		
 Jhn4:11	Jhn4:11.t6	word	“You	G2192	Jhn4:11.08		
 Jhn4:11	Jhn4:11.t7	word	have	G2192	Jhn4:11.08		
 Jhn4:11	Jhn4:11.t8	word	nothing	G3777	Jhn4:11.06		
@@ -325,7 +325,7 @@ Jhn4:17	Jhn4:17.t9	Paragraph Start
 Jhn4:17	Jhn4:17.t10	word	Jesus	G2424	Jhn4:17.13		
 Jhn4:17	Jhn4:17.t11	word	said	G3004	Jhn4:17.05		
 Jhn4:17	Jhn4:17.t12	word	to	G846	Jhn4:17.06		
-Jhn4:17	Jhn4:17.t13	word	her	G846	Jhn4:17.06		
+Jhn4:17	Jhn4:17.t13	word	her,	G846	Jhn4:17.06		
 Jhn4:17	Jhn4:17.t14	Paragraph Start					
 Jhn4:17	Jhn4:17.t15	word	“You	G2036	Jhn4:17.05		
 Jhn4:17	Jhn4:17.t16	word	are	G2036	Jhn4:17.05		
@@ -363,7 +363,7 @@ Jhn4:19	Jhn4:19.t1	Paragraph Start
 Jhn4:19	Jhn4:19.t2	word	“Sir,”	G2962	Jhn4:19.05		
 Jhn4:19	Jhn4:19.t3	word	the	G3588			Jhn4:19.03
 Jhn4:19	Jhn4:19.t4	word	woman	G1135	Jhn4:19.04		
-Jhn4:19	Jhn4:19.t5	word	said	G3004	Jhn4:19.01		
+Jhn4:19	Jhn4:19.t5	word	said,	G3004	Jhn4:19.01		
 Jhn4:19	Jhn4:19.t6	word	“I	G2334	Jhn4:19.06		
 Jhn4:19	Jhn4:19.t7	word	see	G2334	Jhn4:19.06		
 Jhn4:19	Jhn4:19.t8	word	that	G3754	Jhn4:19.07		
@@ -379,7 +379,7 @@ Jhn4:20	Jhn4:20.t5	word	this	G3778	Jhn4:20.07
 Jhn4:20	Jhn4:20.t6	word	mountain,	G3735	Jhn4:20.06		
 Jhn4:20	Jhn4:20.t7	word	but	G2532	Jhn4:20.09		
 Jhn4:20	Jhn4:20.t8	word	you	G4771	Jhn4:20.10		
-Jhn4:20	Jhn4:20.t9	word	Jews	G4771	Jhn4:20.10		
+Jhn4:20	Jhn4:20.t9	word	[Jews]	G4771	Jhn4:20.10		
 Jhn4:20	Jhn4:20.t10	word	say	G3004	Jhn4:20.11		
 Jhn4:20	Jhn4:20.t11	word	that	G3754	Jhn4:20.12		
 Jhn4:20	Jhn4:20.t12	word	the	G3588			Jhn4:20.01+Jhn4:20.05+Jhn4:20.16
@@ -397,7 +397,7 @@ Jhn4:21	Jhn4:21.t3	word	Me,	G1473	Jhn4:21.06
 Jhn4:21	Jhn4:21.t4	word	woman,”	G1135	Jhn4:21.07		
 Jhn4:21	Jhn4:21.t5	End Text	</span>				
 Jhn4:21	Jhn4:21.t6	word	Jesus	G2424	Jhn4:21.04		
-Jhn4:21	Jhn4:21.t7	word	replied	G3004	Jhn4:21.01		
+Jhn4:21	Jhn4:21.t7	word	replied,	G3004	Jhn4:21.01		
 Jhn4:21	Jhn4:21.t8	Paragraph Start					
 Jhn4:21	Jhn4:21.t9	word	“a	G5610			Jhn4:21.03+Jhn4:21.14+Jhn4:21.21
 Jhn4:21	Jhn4:21.t10	word	time	G5610	Jhn4:21.10		
@@ -486,7 +486,7 @@ Jhn4:24	Jhn4:24.t15	End Text	</span>
 Jhn4:25	Jhn4:25.t1	Paragraph Start					
 Jhn4:25	Jhn4:25.t2	word	The	G3588			Jhn4:25.03+Jhn4:25.09
 Jhn4:25	Jhn4:25.t3	word	woman	G1135	Jhn4:25.04		
-Jhn4:25	Jhn4:25.t4	word	said	G3004	Jhn4:25.01		
+Jhn4:25	Jhn4:25.t4	word	said,	G3004	Jhn4:25.01		
 Jhn4:25	Jhn4:25.t5	word	“I	G1492	Jhn4:25.05		
 Jhn4:25	Jhn4:25.t6	word	know	G1492	Jhn4:25.05		
 Jhn4:25	Jhn4:25.t7	word	that	G3754	Jhn4:25.06		
@@ -506,7 +506,7 @@ Jhn4:25	Jhn4:25.t20	word	to	G1473	Jhn4:25.02
 Jhn4:25	Jhn4:25.t21	word	us.”	G1473	Jhn4:25.16		
 Jhn4:26	Jhn4:26.t1	Paragraph Start					
 Jhn4:26	Jhn4:26.t2	word	Jesus	G2424	Jhn4:26.04		
-Jhn4:26	Jhn4:26.t3	word	answered	G3004	Jhn4:26.01		
+Jhn4:26	Jhn4:26.t3	word	answered,	G3004	Jhn4:26.01		
 Jhn4:26	Jhn4:26.t4	Paragraph Start					
 Jhn4:26	Jhn4:26.t5	word	“I	G1473	Jhn4:26.05		
 Jhn4:26	Jhn4:26.t6	word	who	G3588	Jhn4:26.07		
@@ -601,7 +601,7 @@ Jhn4:31	Jhn4:31.t2	word	Meanwhile	G1722	Jhn4:31.01
 Jhn4:31	Jhn4:31.t3	word	the	G3588			Jhn4:31.03+Jhn4:31.07
 Jhn4:31	Jhn4:31.t4	word	disciples	G3101	Jhn4:31.08		
 Jhn4:31	Jhn4:31.t5	word	urged	G2065	Jhn4:31.05		
-Jhn4:31	Jhn4:31.t6	word	Him	G846	Jhn4:31.06		
+Jhn4:31	Jhn4:31.t6	word	Him,	G846	Jhn4:31.06		
 Jhn4:31	Jhn4:31.t7	word	“Rabbi,	G4461	Jhn4:31.10		
 Jhn4:31	Jhn4:31.t8	word	eat	G5315	Jhn4:31.11		
 Jhn4:31	Jhn4:31.t9	word	[something].”	G5315	None		
@@ -659,7 +659,7 @@ Jhn4:34	Jhn4:34.t21	word	work.	G2041	Jhn4:34.19
 Jhn4:35	Jhn4:35.t1	word	{Do}	G4771	None		
 Jhn4:35	Jhn4:35.t2	word	you	G4771	Jhn4:35.02		
 Jhn4:35	Jhn4:35.t3	word	not	G3756	Jhn4:35.01		
-Jhn4:35	Jhn4:35.t4	word	say	G3004	Jhn4:35.03		
+Jhn4:35	Jhn4:35.t4	word	say,	G3004	Jhn4:35.03		
 Jhn4:35	Jhn4:35.t5	word	‘There	G1510	Jhn4:35.07		
 Jhn4:35	Jhn4:35.t6	word	are	G1510	Jhn4:35.07		
 Jhn4:35	Jhn4:35.t7	word	still	G2089	Jhn4:35.05		
@@ -766,7 +766,7 @@ Jhn4:39	Jhn4:39.t13	word	because	G1223	Jhn4:39.12
 Jhn4:39	Jhn4:39.t14	word	of	G1223	Jhn4:39.12		
 Jhn4:39	Jhn4:39.t15	word	the	G3588			Jhn4:39.03+Jhn4:39.10+Jhn4:39.13+Jhn4:39.15
 Jhn4:39	Jhn4:39.t16	word	woman’s	G1135	Jhn4:39.16		
-Jhn4:39	Jhn4:39.t17	word	testimony	G3140	Jhn4:39.17		
+Jhn4:39	Jhn4:39.t17	word	testimony,	G3140	Jhn4:39.17		
 Jhn4:39	Jhn4:39.t18	word	“He	G2036	Jhn4:39.19		
 Jhn4:39	Jhn4:39.t19	word	told	G2036	Jhn4:39.19		
 Jhn4:39	Jhn4:39.t20	word	me	G1473	Jhn4:39.20		
@@ -862,7 +862,7 @@ Jhn4:44	Jhn4:44.t15	word	hometown.	G3968	Jhn4:44.11
 Jhn4:45	Jhn4:45.t1	word	Yet	G3767	Jhn4:45.02		
 Jhn4:45	Jhn4:45.t2	word	when	G3753	Jhn4:45.01		
 Jhn4:45	Jhn4:45.t3	word	He	G2064	Jhn4:45.03		
-Jhn4:45	Jhn4:45.t4	word	arrived	G2064	Jhn4:45.03		
+Jhn4:45	Jhn4:45.t4	word	arrived,	G2064	Jhn4:45.03		
 Jhn4:45	Jhn4:45.t5	word	the	G3588			Jhn4:45.05+Jhn4:45.09+Jhn4:45.18+Jhn4:45.25
 Jhn4:45	Jhn4:45.t6	word	Galileans	G1057	Jhn4:45.10		
 Jhn4:45	Jhn4:45.t7	word	welcomed	G1209	Jhn4:45.07		
@@ -969,7 +969,7 @@ Jhn4:49	Jhn4:49.t1	Paragraph Start
 Jhn4:49	Jhn4:49.t2	word	“Sir,”	G2962	Jhn4:49.06		
 Jhn4:49	Jhn4:49.t3	word	the	G3588			Jhn4:49.04+Jhn4:49.10
 Jhn4:49	Jhn4:49.t4	word	official	G937	Jhn4:49.05		
-Jhn4:49	Jhn4:49.t5	word	said	G3004	Jhn4:49.01		
+Jhn4:49	Jhn4:49.t5	word	said,	G3004	Jhn4:49.01		
 Jhn4:49	Jhn4:49.t6	word	“come	G2597	Jhn4:49.07		
 Jhn4:49	Jhn4:49.t7	word	down	G2597	Jhn4:49.07		
 Jhn4:49	Jhn4:49.t8	word	before	G4250	Jhn4:49.08		
@@ -1033,7 +1033,7 @@ Jhn4:52	Jhn4:52.t13	word	recovered,	G2192	Jhn4:52.10
 Jhn4:52	Jhn4:52.t14	word	and	G3767	Jhn4:52.11		
 Jhn4:52	Jhn4:52.t15	word	they	G2036	Jhn4:52.12		
 Jhn4:52	Jhn4:52.t16	word	told	G2036	Jhn4:52.12		
-Jhn4:52	Jhn4:52.t17	word	him	G846	Jhn4:52.20		
+Jhn4:52	Jhn4:52.t17	word	him,	G846	Jhn4:52.20		
 Jhn4:52	Jhn4:52.t18	word	“The	G3588			Jhn4:52.03+Jhn4:52.21
 Jhn4:52	Jhn4:52.t19	word	fever	G4446	Jhn4:52.22		
 Jhn4:52	Jhn4:52.t20	word	left	G863	Jhn4:52.19		

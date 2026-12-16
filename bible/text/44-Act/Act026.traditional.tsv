@@ -137,8 +137,8 @@ Act26:6	Act26:6.t17	word	made	G1096	Act26:6.11
 Act26:6	Act26:6.t18	word	to	G1519	Act26:6.06		
 Act26:6	Act26:6.t19	word	our	G1473	Act26:6.09		
 Act26:6	Act26:6.t20	word	fathers,	G3962	Act26:6.08		
-Act26:7	Act26:7.t1	word	the	G1519			Act26:7.03+Act26:7.20
-Act26:7	Act26:7.t2	word	promise	G1519	Act26:7.01		
+Act26:7	Act26:7.t1	word	[the	G1519			Act26:7.03+Act26:7.20
+Act26:7	Act26:7.t2	word	promise]	G1519	Act26:7.01		
 Act26:7	Act26:7.t3	word	our	G1473	Act26:7.05		
 Act26:7	Act26:7.t4	word	twelve	G1429	Act26:7.04		
 Act26:7	Act26:7.t5	word	tribes	G1429	Act26:7.04		
@@ -151,7 +151,7 @@ Act26:7	Act26:7.t11	word	as	G3000	Act26:7.11
 Act26:7	Act26:7.t12	word	they	G3000	Act26:7.11		
 Act26:7	Act26:7.t13	word	earnestly	G3000	Act26:7.11		
 Act26:7	Act26:7.t14	word	serve	G3000	Act26:7.11		
-Act26:7	Act26:7.t15	word	God.	G3000	Act26:7.11		
+Act26:7	Act26:7.t15	word	[God]	G3000	Act26:7.11		
 Act26:7	Act26:7.t16	word	day	G2250	Act26:7.10		
 Act26:7	Act26:7.t17	word	and	G2532	Act26:7.09		
 Act26:7	Act26:7.t18	word	night.	G3571	Act26:7.08		
@@ -306,7 +306,7 @@ Act26:13	Act26:13.t12	word	saw	G3708	Act26:13.06
 Act26:13	Act26:13.t13	word	a	G5457			Act26:13.04+Act26:13.10+Act26:13.12+Act26:13.18
 Act26:13	Act26:13.t14	word	light	G5457	Act26:13.16		
 Act26:13	Act26:13.t15	word	from	G3771	Act26:13.08		
-Act26:13	Act26:13.t16	word	heaven	G3771	Act26:13.08		
+Act26:13	Act26:13.t16	word	heaven,	G3771	Act26:13.08		
 Act26:13	Act26:13.t17	word	brighter	G2987	Act26:13.11		
 Act26:13	Act26:13.t18	word	than	G2987	Act26:13.11		
 Act26:13	Act26:13.t19	word	the	G3588			Act26:13.04+Act26:13.10+Act26:13.12+Act26:13.18
@@ -620,7 +620,7 @@ Act26:24	Act26:24.t26	word	madness!”	G3130	Act26:24.18
 Act26:25	Act26:25.t1	Paragraph Start					
 Act26:25	Act26:25.t2	word	But	G1161	Act26:25.02		
 Act26:25	Act26:25.t3	word	Paul	G3972	Act26:25.03		
-Act26:25	Act26:25.t4	word	answered	G5346	Act26:25.06		
+Act26:25	Act26:25.t4	word	answered,	G5346	Act26:25.06		
 Act26:25	Act26:25.t5	word	“I	G3105	Act26:25.05		
 Act26:25	Act26:25.t6	word	am	G3105	Act26:25.05		
 Act26:25	Act26:25.t7	word	not	G3105	Act26:25.04		
@@ -754,7 +754,7 @@ Act26:31	Act26:31.t5	word	they	G2980	Act26:31.03
 Act26:31	Act26:31.t6	word	said	G2980	Act26:31.03		
 Act26:31	Act26:31.t7	word	to	G4314	Act26:31.04		
 Act26:31	Act26:31.t8	word	one	G240	Act26:31.05		
-Act26:31	Act26:31.t9	word	another	G240	Act26:31.05		
+Act26:31	Act26:31.t9	word	another,	G240	Act26:31.05		
 Act26:31	Act26:31.t10	word	“This	G3778	Act26:31.17		
 Act26:31	Act26:31.t11	word	man	G444	Act26:31.16		
 Act26:31	Act26:31.t12	word	has	G4238	Act26:31.14		

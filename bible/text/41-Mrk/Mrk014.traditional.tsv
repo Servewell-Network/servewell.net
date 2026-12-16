@@ -469,8 +469,8 @@ Mrk14:20	Mrk14:20.t12	word	[one	G3588	None
 Mrk14:20	Mrk14:20.t13	word	who]	G3588	None		
 Mrk14:20	Mrk14:20.t14	word	is	G1686	Mrk14:20.11		
 Mrk14:20	Mrk14:20.t15	word	dipping	G1686	Mrk14:20.11		
-Mrk14:20	Mrk14:20.t16	word	his	G1686	Mrk14:20.11		
-Mrk14:20	Mrk14:20.t17	word	hand	G1686	Mrk14:20.11		
+Mrk14:20	Mrk14:20.t16	word	[his	G1686	Mrk14:20.11		
+Mrk14:20	Mrk14:20.t17	word	hand]	G1686	Mrk14:20.11		
 Mrk14:20	Mrk14:20.t18	Footnotes	Literally <i>the one who is dipping</i>				
 Mrk14:20	Mrk14:20.t19	word	into	G1519	Mrk14:20.14		
 Mrk14:20	Mrk14:20.t20	word	the	G3588			Mrk14:20.01+Mrk14:20.08+Mrk14:20.10+Mrk14:20.15
@@ -583,7 +583,7 @@ Mrk14:24	Mrk14:24.t19	word	many.	G4183	Mrk14:24.16
 Mrk14:25	Mrk14:25.t1	word	Truly	G281	Mrk14:25.01		
 Mrk14:25	Mrk14:25.t2	word	I	G3004	Mrk14:25.02		
 Mrk14:25	Mrk14:25.t3	word	tell	G3004	Mrk14:25.02		
-Mrk14:25	Mrk14:25.t4	word	you	G4771	Mrk14:25.03		
+Mrk14:25	Mrk14:25.t4	word	you,	G4771	Mrk14:25.03		
 Mrk14:25	Mrk14:25.t5	word	I	G4095	Mrk14:25.08		
 Mrk14:25	Mrk14:25.t6	word	will	G4095	Mrk14:25.08		
 Mrk14:25	Mrk14:25.t7	word	no	G4095	Mrk14:25.08		
@@ -688,10 +688,10 @@ Mrk14:30	Mrk14:30.t1	Paragraph Start
 Mrk14:30	Mrk14:30.t2	word	“Truly	G281	Mrk14:30.06		
 Mrk14:30	Mrk14:30.t3	word	I	G3004	Mrk14:30.02		
 Mrk14:30	Mrk14:30.t4	word	tell	G3004	Mrk14:30.02		
-Mrk14:30	Mrk14:30.t5	word	you	G4771	Mrk14:30.08		
+Mrk14:30	Mrk14:30.t5	word	you,”	G4771	Mrk14:30.08		
 Mrk14:30	Mrk14:30.t6	End Text	</span>				
 Mrk14:30	Mrk14:30.t7	word	Jesus	G2424	Mrk14:30.05		
-Mrk14:30	Mrk14:30.t8	word	replied	G3004	Mrk14:30.02		
+Mrk14:30	Mrk14:30.t8	word	replied,	G3004	Mrk14:30.02		
 Mrk14:30	Mrk14:30.t9	Paragraph Start					
 Mrk14:30	Mrk14:30.t10	word	“this	G3778	Mrk14:30.12		
 Mrk14:30	Mrk14:30.t11	word	very	G4594	Mrk14:30.11		
@@ -865,7 +865,7 @@ Mrk14:37	Mrk14:37.t14	End Text	</span>
 Mrk14:37	Mrk14:37.t15	word	He	G3004	Mrk14:37.08		
 Mrk14:37	Mrk14:37.t16	word	asked.	G3004	Mrk14:37.08		
 Mrk14:37	Mrk14:37.t17	Paragraph Start					
-Mrk14:37	Mrk14:37.t18	word	Were	G2480	Mrk14:37.14		
+Mrk14:37	Mrk14:37.t18	word	“Were	G2480	Mrk14:37.14		
 Mrk14:37	Mrk14:37.t19	word	you	G2480	Mrk14:37.14		
 Mrk14:37	Mrk14:37.t20	word	not	G2480	Mrk14:37.14		
 Mrk14:37	Mrk14:37.t21	word	able	G2480	Mrk14:37.14		
@@ -938,9 +938,9 @@ Mrk14:41	Mrk14:41.t5	word	the	G3588			Mrk14:41.03+Mrk14:41.09+Mrk14:41.15+Mrk14:
 Mrk14:41	Mrk14:41.t6	word	third	G5154	Mrk14:41.04		
 Mrk14:41	Mrk14:41.t7	word	time,	G5154	Mrk14:41.04		
 Mrk14:41	Mrk14:41.t8	word	He	G3004	Mrk14:41.06		
-Mrk14:41	Mrk14:41.t9	word	said	G3004	Mrk14:41.06		
+Mrk14:41	Mrk14:41.t9	word	said,	G3004	Mrk14:41.06		
 Mrk14:41	Mrk14:41.t10	Paragraph Start					
-Mrk14:41	Mrk14:41.t11	word	Are	G2518	Mrk14:41.08		
+Mrk14:41	Mrk14:41.t11	word	“Are	G2518	Mrk14:41.08		
 Mrk14:41	Mrk14:41.t12	word	you	G2518	Mrk14:41.08		
 Mrk14:41	Mrk14:41.t13	word	still	G2518	Mrk14:41.08		
 Mrk14:41	Mrk14:41.t14	word	sleeping	G2518	Mrk14:41.08		
@@ -1258,7 +1258,7 @@ Mrk14:57	Mrk14:57.t11	word	Him:	G846	Mrk14:57.06
 Mrk14:58	Mrk14:58.t1	word	“We	G1473	Mrk14:58.02		
 Mrk14:58	Mrk14:58.t2	word	heard	G191	Mrk14:58.03		
 Mrk14:58	Mrk14:58.t3	word	Him	G846	Mrk14:58.04		
-Mrk14:58	Mrk14:58.t4	word	say	G3004	Mrk14:58.05		
+Mrk14:58	Mrk14:58.t4	word	say,	G3004	Mrk14:58.05		
 Mrk14:58	Mrk14:58.t5	word	‘I	G1473	Mrk14:58.07		
 Mrk14:58	Mrk14:58.t6	word	will	G2647	Mrk14:58.08		
 Mrk14:58	Mrk14:58.t7	word	destroy	G2647	Mrk14:58.08		
@@ -1295,8 +1295,8 @@ Mrk14:60	Mrk14:60.t8	word	before	G3319	Mrk14:60.07
 Mrk14:60	Mrk14:60.t9	word	them	G3319	Mrk14:60.07		
 Mrk14:60	Mrk14:60.t10	word	[and]	G1905	None		
 Mrk14:60	Mrk14:60.t11	word	questioned	G1905	Mrk14:60.08		
-Mrk14:60	Mrk14:60.t12	word	Jesus	G2424	Mrk14:60.10		
-Mrk14:60	Mrk14:60.t13	word	Have	G611	Mrk14:60.13		
+Mrk14:60	Mrk14:60.t12	word	Jesus,	G2424	Mrk14:60.10		
+Mrk14:60	Mrk14:60.t13	word	“Have	G611	Mrk14:60.13		
 Mrk14:60	Mrk14:60.t14	word	You	G611	Mrk14:60.13		
 Mrk14:60	Mrk14:60.t15	word	no	G611	Mrk14:60.13		
 Mrk14:60	Mrk14:60.t16	word	answer?	G611	Mrk14:60.13		
@@ -1322,7 +1322,7 @@ Mrk14:61	Mrk14:61.t12	word	the	G3588			Mrk14:61.01+Mrk14:61.09+Mrk14:61.18+Mrk14
 Mrk14:61	Mrk14:61.t13	word	high	G749	Mrk14:61.10		
 Mrk14:61	Mrk14:61.t14	word	priest	G749	Mrk14:61.10		
 Mrk14:61	Mrk14:61.t15	word	questioned	G1905	Mrk14:61.11		
-Mrk14:61	Mrk14:61.t16	word	Him	G846	Mrk14:61.12		
+Mrk14:61	Mrk14:61.t16	word	Him,	G846	Mrk14:61.12		
 Mrk14:61	Mrk14:61.t17	word	“Are	G1510	Mrk14:61.17		
 Mrk14:61	Mrk14:61.t18	word	You	G4771	Mrk14:61.16		
 Mrk14:61	Mrk14:61.t19	word	the	G3588			Mrk14:61.01+Mrk14:61.09+Mrk14:61.18+Mrk14:61.20+Mrk14:61.22
@@ -1413,7 +1413,7 @@ Mrk14:65	Mrk14:65.t9	word	on	G1716	Mrk14:65.04
 Mrk14:65	Mrk14:65.t10	word	Him.	G846	Mrk14:65.05		
 Mrk14:65	Mrk14:65.t11	word	They	G4028	Mrk14:65.07		
 Mrk14:65	Mrk14:65.t12	word	blindfolded	G4028	Mrk14:65.07		
-Mrk14:65	Mrk14:65.t13	word	Him	G4028	Mrk14:65.07		
+Mrk14:65	Mrk14:65.t13	word	Him,	G4028	Mrk14:65.07		
 Mrk14:65	Mrk14:65.t14	word	struck	G2852	Mrk14:65.12		
 Mrk14:65	Mrk14:65.t15	word	Him	G2852	Mrk14:65.12		
 Mrk14:65	Mrk14:65.t16	word	with	G2852	Mrk14:65.12		
@@ -1479,7 +1479,7 @@ Mrk14:68	Mrk14:68.t2	word	But	G1161	Mrk14:68.02
 Mrk14:68	Mrk14:68.t3	word	he	G720	Mrk14:68.03		
 Mrk14:68	Mrk14:68.t4	word	denied	G720	Mrk14:68.03		
 Mrk14:68	Mrk14:68.t5	word	[it].	G720	None		
-Mrk14:68	Mrk14:68.t6	word	I	G1492	Mrk14:68.06		
+Mrk14:68	Mrk14:68.t6	word	“I	G1492	Mrk14:68.06		
 Mrk14:68	Mrk14:68.t7	word	do	G1492	Mrk14:68.05		
 Mrk14:68	Mrk14:68.t8	word	not	G1492	Mrk14:68.05		
 Mrk14:68	Mrk14:68.t9	word	know	G1492	Mrk14:68.06		
@@ -1565,7 +1565,7 @@ Mrk14:71	Mrk14:71.t5	word	to	G332	Mrk14:71.04
 Mrk14:71	Mrk14:71.t6	word	curse	G332	Mrk14:71.04		
 Mrk14:71	Mrk14:71.t7	word	and	G2532	Mrk14:71.05		
 Mrk14:71	Mrk14:71.t8	word	swear,	G3660	Mrk14:71.06		
-Mrk14:71	Mrk14:71.t9	word	I	G1492	Mrk14:71.09		
+Mrk14:71	Mrk14:71.t9	word	“I	G1492	Mrk14:71.09		
 Mrk14:71	Mrk14:71.t10	word	do	G1492	Mrk14:71.08		
 Mrk14:71	Mrk14:71.t11	word	not	G1492	Mrk14:71.08		
 Mrk14:71	Mrk14:71.t12	word	know	G1492	Mrk14:71.09		

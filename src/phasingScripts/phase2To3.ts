@@ -104,6 +104,10 @@ function combinedRootValue(morpheme: Snippet['OriginalMorphemes'][number]): stri
 // reader turns on reverential capitalization (html.reverent-capitals, see createReverentCapitalsModule).
 const REVERENT_CAPITAL_CLASS = 'reverent-capital';
 
+// "[’’]" at the end of a chapter means the speech goes on in the next chapter, which opens with "[“]" (see
+// bible/README.md). The opening quote is shown; the closing one is not, because the speech has not ended.
+const CONTINUED_SPEECH_END = /\[[’”]+\]/g;
+
 interface RenderableTokenPart {
   text: string;
   html: string;
@@ -562,8 +566,9 @@ function renderTraditionalPane(snippet: Snippet, idPrefix = ''): string {
     switch (item.InsertionType) {
       case 'Heading':
         flushParagraph();
-        if (text.trim()) {
-          paneLines.push(`<p class="traditional-heading">${escapeHtml(text.trim())}</p>`);
+        // A heading can have several lines, such as "BOOK II", "Psalms 42–72", and the title of the psalm.
+        for (const line of text.split('\n').map(part => part.trim()).filter(Boolean)) {
+          paneLines.push(`<p class="traditional-heading">${escapeHtml(line)}</p>`);
         }
         break;
       case 'Cross Ref.':
@@ -577,8 +582,8 @@ function renderTraditionalPane(snippet: Snippet, idPrefix = ''): string {
         break;
       case 'Space':
       case 'End Text':
-        if (text) {
-          currentParagraphTokens.push({ kind: 'text', text });
+        if (text.replace(CONTINUED_SPEECH_END, '')) {
+          currentParagraphTokens.push({ kind: 'text', text: text.replace(CONTINUED_SPEECH_END, '') });
         }
         break;
       case 'Footnotes':
@@ -1102,6 +1107,9 @@ function sanitizeRichHtml(rawHtml: string, normalizePipes: boolean): string {
     .replace(/&lt;(i|em|strong|b|sup|sub)&gt;/gi, '<$1>')
     .replace(/&lt;\/(i|em|strong|b|sup|sub)&gt;/gi, '</$1>')
     .replace(/&lt;span class=&quot;cross&quot;&gt;/gi, '<span class="cross">')
+    // Verse number inside a footnote; the source writes the attribute quotes as pipes.
+    .replace(/&lt;span class=(?:\||&quot;)fnv(?:\||&quot;)&gt;/gi, '<span class="fnv">')
+    .replace(/&amp;(#\d+;)/g, '&$1')
     .replace(/&lt;\/span&gt;/gi, '</span>');
 
   escaped = escaped.replace(/&lt;a\s+href\s*=\s*&quot;([^&]*)&quot;&gt;/gi, (_fullMatch, hrefText) => {
@@ -1447,6 +1455,11 @@ function getChapterPageCss(): string[] {
     '  font-size: 0.95em;',
     '  line-height: 1.5;',
     '  color: var(--pane-fg);',
+    '}',
+    '.footnote-popover-body .fnv {',
+    '  font-size: 0.75em;',
+    '  vertical-align: super;',
+    '  margin-right: 0.15em;',
     '}',
     '.footnote-popover-body a {',
     '  color: var(--link);',

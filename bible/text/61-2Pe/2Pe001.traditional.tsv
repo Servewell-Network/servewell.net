@@ -163,7 +163,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Pe1:8	2Pe1:8.t3	word	you	G4771	2Pe1:8.03		
 2Pe1:8	2Pe1:8.t4	word	possess	G5225	2Pe1:8.04		
 2Pe1:8	2Pe1:8.t5	word	these	G3778	2Pe1:8.01		
-2Pe1:8	2Pe1:8.t6	word	qualities	G3778	2Pe1:8.01		
+2Pe1:8	2Pe1:8.t6	word	[qualities]	G3778	2Pe1:8.01		
 2Pe1:8	2Pe1:8.t7	word	and	G2532	2Pe1:8.05		
 2Pe1:8	2Pe1:8.t8	word	continue	G4121	2Pe1:8.06		
 2Pe1:8	2Pe1:8.t9	word	to	G4121	2Pe1:8.06		
@@ -191,7 +191,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Pe1:9	2Pe1:9.t2	word	whoever	G3739	2Pe1:9.01		
 2Pe1:9	2Pe1:9.t3	word	lacks	G3918	2Pe1:9.04		
 2Pe1:9	2Pe1:9.t4	word	these	G3778	2Pe1:9.05		
-2Pe1:9	2Pe1:9.t5	word	traits	G3778	2Pe1:9.05		
+2Pe1:9	2Pe1:9.t5	word	[traits]	G3778	2Pe1:9.05		
 2Pe1:9	2Pe1:9.t6	word	is	G1510	2Pe1:9.07		
 2Pe1:9	2Pe1:9.t7	word	nearsighted	G3467	2Pe1:9.08		
 2Pe1:9	2Pe1:9.t8	word	to	G5185	2Pe1:9.06		
@@ -290,9 +290,9 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Pe1:13	2Pe1:13.t15	word	in	G1722	2Pe1:13.07		
 2Pe1:13	2Pe1:13.t16	word	the	G3588			2Pe1:13.09
 2Pe1:13	2Pe1:13.t17	word	tent	G4638	2Pe1:13.10		
-2Pe1:13	2Pe1:13.t18	word	of	G4638	2Pe1:13.10		
+2Pe1:13	2Pe1:13.t18	word	[of	G4638	2Pe1:13.10		
 2Pe1:13	2Pe1:13.t19	word	my	G4638	2Pe1:13.10		
-2Pe1:13	2Pe1:13.t20	word	body	G4638	2Pe1:13.10		
+2Pe1:13	2Pe1:13.t20	word	body],	G4638	2Pe1:13.10		
 2Pe1:13	2Pe1:13.t21	Footnotes	Literally <i>as long as I am in this tent</i>				
 2Pe1:14	2Pe1:14.t1	word	because	G1492	2Pe1:14.01		
 2Pe1:14	2Pe1:14.t2	word	I	G1492	2Pe1:14.01		

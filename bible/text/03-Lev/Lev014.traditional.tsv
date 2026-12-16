@@ -114,7 +114,7 @@ Lev14:6	Lev14:6.t11	word	the	H730	Lev14:6.14
 Lev14:6	Lev14:6.t12	word	cedar	H730	Lev14:6.15		
 Lev14:6	Lev14:6.t13	word	wood,	H6086	Lev14:6.13		
 Lev14:6	Lev14:6.t14	word	scarlet	H8144	Lev14:6.19		
-Lev14:6	Lev14:6.t15	word	yarn	H8144	Lev14:6.19		
+Lev14:6	Lev14:6.t15	word	yarn,	H8144	Lev14:6.19		
 Lev14:6	Lev14:6.t16	word	and	H231	Lev14:6.26		
 Lev14:6	Lev14:6.t17	word	hyssop,	H231	Lev14:6.26		
 Lev14:6	Lev14:6.t18	word	and	H2881	Lev14:6.27		
@@ -218,7 +218,7 @@ Lev14:9	Lev14:9.t13	word	head,	H7218	Lev14:9.16
 Lev14:9	Lev14:9.t14	word	his	H2206	Lev14:9.17		
 Lev14:9	Lev14:9.t15	word	beard,	H2206	Lev14:9.21		
 Lev14:9	Lev14:9.t16	word	his	H1354	Lev14:9.22		
-Lev14:9	Lev14:9.t17	word	eyebrows	H1354	Lev14:9.25		
+Lev14:9	Lev14:9.t17	word	eyebrows,	H1354	Lev14:9.25		
 Lev14:9	Lev14:9.t18	word	and	H3605	Lev14:9.23		
 Lev14:9	Lev14:9.t19	word	the	H3605			Lev14:9.5
 Lev14:9	Lev14:9.t20	word	rest	H3605	Lev14:9.31		
@@ -1004,7 +1004,7 @@ Lev14:34	Lev14:34.t25	word	a	H1004	None
 Lev14:34	Lev14:34.t26	word	house	H1004	Lev14:34.19		
 Lev14:34	Lev14:34.t27	word	in	H776	Lev14:34.20		
 Lev14:34	Lev14:34.t28	word	that	H776	Lev14:34.20		
-Lev14:34	Lev14:34.t29	word	land	H776	Lev14:34.20		
+Lev14:34	Lev14:34.t29	word	land,	H776	Lev14:34.20		
 Lev14:35	Lev14:35.t1	word	the	H834			Lev14:35.7
 Lev14:35	Lev14:35.t2	word	owner	H834	Lev14:35.3		
 Lev14:35	Lev14:35.t3	word	of	H1004	Lev14:35.5		
@@ -1130,7 +1130,7 @@ Lev14:39	Lev14:39.t18	word	has	H6581	Lev14:39.13
 Lev14:39	Lev14:39.t19	word	spread	H6581	Lev14:39.13		
 Lev14:39	Lev14:39.t20	word	on	H7023	Lev14:39.5		
 Lev14:39	Lev14:39.t21	word	the	H7023			Lev14:39.3+Lev14:39.7+Lev14:39.14+Lev14:39.18
-Lev14:39	Lev14:39.t22	word	walls	H7023	Lev14:39.17		
+Lev14:39	Lev14:39.t22	word	walls,	H7023	Lev14:39.17		
 Lev14:40	Lev14:40.t1	word	[he]	H3548	None		
 Lev14:40	Lev14:40.t2	word	must	H6680	Lev14:40.2		
 Lev14:40	Lev14:40.t3	word	order	H6680	Lev14:40.2		
@@ -1380,7 +1380,7 @@ Lev14:51	Lev14:51.t9	word	the	H231	Lev14:51.12
 Lev14:51	Lev14:51.t10	word	hyssop,	H231	Lev14:51.13		
 Lev14:51	Lev14:51.t11	word	the	H8144			Lev14:51.7+Lev14:51.12+Lev14:51.18+Lev14:51.22+Lev14:51.24+Lev14:51.32+Lev14:51.34+Lev14:51.39+Lev14:51.45
 Lev14:51	Lev14:51.t12	word	scarlet	H8144	Lev14:51.17		
-Lev14:51	Lev14:51.t13	word	yarn	H8144	Lev14:51.17		
+Lev14:51	Lev14:51.t13	word	yarn,	H8144	Lev14:51.17		
 Lev14:51	Lev14:51.t14	word	and	H2416	Lev14:51.25		
 Lev14:51	Lev14:51.t15	word	the	H2416	Lev14:51.24		
 Lev14:51	Lev14:51.t16	word	live	H2416	Lev14:51.25		

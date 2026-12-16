@@ -60,7 +60,7 @@ Luk7:4	Luk7:4.t5	word	[and]	G3870	None
 Luk7:4	Luk7:4.t6	word	pleaded	G3870	Luk7:4.07		
 Luk7:4	Luk7:4.t7	word	with	G3870	Luk7:4.07		
 Luk7:4	Luk7:4.t8	word	Him	G846	Luk7:4.08		
-Luk7:4	Luk7:4.t9	word	earnestly	G4709	Luk7:4.09		
+Luk7:4	Luk7:4.t9	word	earnestly,	G4709	Luk7:4.09		
 Luk7:4	Luk7:4.t10	word	“[This	G1510	None		
 Luk7:4	Luk7:4.t11	word	man]	G1510	None		
 Luk7:4	Luk7:4.t12	word	is	G1510	Luk7:4.13		
@@ -69,7 +69,7 @@ Luk7:4	Luk7:4.t14	word	to	G3930	Luk7:4.14
 Luk7:4	Luk7:4.t15	word	have	G3930	Luk7:4.15		
 Luk7:4	Luk7:4.t16	word	You	G3930	Luk7:4.15		
 Luk7:4	Luk7:4.t17	word	grant	G3930	Luk7:4.15		
-Luk7:4	Luk7:4.t18	word	this	G3778	Luk7:4.16		
+Luk7:4	Luk7:4.t18	word	this,	G3778	Luk7:4.16		
 Luk7:5	Luk7:5.t1	word	for	G1063	Luk7:5.02		
 Luk7:5	Luk7:5.t2	word	he	G25	Luk7:5.01		
 Luk7:5	Luk7:5.t3	word	loves	G25	Luk7:5.01		
@@ -297,7 +297,7 @@ Luk7:13	Luk7:13.t9	word	compassion	G4697	Luk7:13.06
 Luk7:13	Luk7:13.t10	word	on	G1909	Luk7:13.07		
 Luk7:13	Luk7:13.t11	word	her	G846	Luk7:13.08		
 Luk7:13	Luk7:13.t12	word	and	G2532	Luk7:13.09		
-Luk7:13	Luk7:13.t13	word	said	G2036	Luk7:13.10		
+Luk7:13	Luk7:13.t13	word	said,	G2036	Luk7:13.10		
 Luk7:13	Luk7:13.t14	Paragraph Start					
 Luk7:13	Luk7:13.t15	word	“{Do}	G3361	None		
 Luk7:13	Luk7:13.t16	word	not	G3361	Luk7:13.12		
@@ -371,8 +371,8 @@ Luk7:16	Luk7:16.t19	word	appeared	G1453	Luk7:16.13
 Luk7:16	Luk7:16.t20	word	among	G1722	Luk7:16.14		
 Luk7:16	Luk7:16.t21	word	us!”	G1473	Luk7:16.15		
 Luk7:16	Luk7:16.t22	word	they	G3004	Luk7:16.06		
-Luk7:16	Luk7:16.t23	word	said	G3004	Luk7:16.09		
-Luk7:16	Luk7:16.t24	word	God	G2316	Luk7:16.20		
+Luk7:16	Luk7:16.t23	word	said.	G3004	Luk7:16.09		
+Luk7:16	Luk7:16.t24	word	“God	G2316	Luk7:16.20		
 Luk7:16	Luk7:16.t25	word	has	G1980	Luk7:16.18		
 Luk7:16	Luk7:16.t26	word	visited	G1980	Luk7:16.18		
 Luk7:16	Luk7:16.t27	word	His	G846	Luk7:16.23		
@@ -446,7 +446,7 @@ Luk7:20	Luk7:20.t12	word	Baptist	G910	Luk7:20.10
 Luk7:20	Luk7:20.t13	word	sent	G649	Luk7:20.11		
 Luk7:20	Luk7:20.t14	word	us	G1473	Luk7:20.12		
 Luk7:20	Luk7:20.t15	word	to	G4314	Luk7:20.13		
-Luk7:20	Luk7:20.t16	word	ask	G3004	Luk7:20.15		
+Luk7:20	Luk7:20.t16	word	ask,	G3004	Luk7:20.15		
 Luk7:20	Luk7:20.t17	word	‘Are	G1510	Luk7:20.17		
 Luk7:20	Luk7:20.t18	word	You	G4771	Luk7:20.14		
 Luk7:20	Luk7:20.t19	word	the	G3588			Luk7:20.05+Luk7:20.09+Luk7:20.18
@@ -927,7 +927,7 @@ Luk7:39	Luk7:39.t10	word	[this],	G3708	None
 Luk7:39	Luk7:39.t11	word	he	G2036	Luk7:39.08		
 Luk7:39	Luk7:39.t12	word	said	G2036	Luk7:39.08		
 Luk7:39	Luk7:39.t13	word	to	G1722	Luk7:39.09		
-Luk7:39	Luk7:39.t14	word	himself	G1438	Luk7:39.10		
+Luk7:39	Luk7:39.t14	word	himself,	G1438	Luk7:39.10		
 Luk7:39	Luk7:39.t15	word	“If	G1487	Luk7:39.13		
 Luk7:39	Luk7:39.t16	word	this	G3778	Luk7:39.12		
 Luk7:39	Luk7:39.t17	word	[man]	G3778	None		
@@ -1114,7 +1114,7 @@ Luk7:46	Luk7:46.t16	word	perfume.	G3464	Luk7:46.09
 Luk7:47	Luk7:47.t1	word	Therefore	G5484	Luk7:47.02		
 Luk7:47	Luk7:47.t2	word	I	G3004	Luk7:47.03		
 Luk7:47	Luk7:47.t3	word	tell	G3004	Luk7:47.03		
-Luk7:47	Luk7:47.t4	word	you	G4771	Luk7:47.04		
+Luk7:47	Luk7:47.t4	word	you,	G4771	Luk7:47.04		
 Luk7:47	Luk7:47.t5	word	her	G846	Luk7:47.08		
 Luk7:47	Luk7:47.t6	word	many	G4183	Luk7:47.10		
 Luk7:47	Luk7:47.t7	word	sins	G266	Luk7:47.07		

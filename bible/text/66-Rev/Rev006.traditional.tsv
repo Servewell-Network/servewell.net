@@ -154,8 +154,8 @@ Rev6:5	Rev6:5.t38	word	scales.	G2218	Rev6:5.28
 Rev6:6	Rev6:6.t1	word	And	G2532	Rev6:6.01		
 Rev6:6	Rev6:6.t2	word	I	G191	Rev6:6.02		
 Rev6:6	Rev6:6.t3	word	heard	G191	Rev6:6.02		
-Rev6:6	Rev6:6.t4	word	what	G5613	Rev6:6.03		
-Rev6:6	Rev6:6.t5	word	sounded	G5613	Rev6:6.03		
+Rev6:6	Rev6:6.t4	word	[what	G5613	Rev6:6.03		
+Rev6:6	Rev6:6.t5	word	sounded]	G5613	Rev6:6.03		
 Rev6:6	Rev6:6.t6	word	like	G5613	Rev6:6.03		
 Rev6:6	Rev6:6.t7	word	a	G5456			Rev6:6.07+Rev6:6.20+Rev6:6.23
 Rev6:6	Rev6:6.t8	word	voice	G5456	Rev6:6.04		
@@ -299,7 +299,7 @@ Rev6:10	Rev6:10.t4	word	out	G2896	Rev6:10.02
 Rev6:10	Rev6:10.t5	word	in	G5456	Rev6:10.03		
 Rev6:10	Rev6:10.t6	word	a	G5456			Rev6:10.08+Rev6:10.10+Rev6:10.13+Rev6:10.19+Rev6:10.23+Rev6:10.26
 Rev6:10	Rev6:10.t7	word	loud	G5456	Rev6:10.03		
-Rev6:10	Rev6:10.t8	word	voice	G5456	Rev6:10.03		
+Rev6:10	Rev6:10.t8	word	voice,	G5456	Rev6:10.03		
 Rev6:10	Rev6:10.t9	word	“How	G4219	Rev6:10.07		
 Rev6:10	Rev6:10.t10	word	long,	G4219	Rev6:10.07		
 Rev6:10	Rev6:10.t11	word	O	G3588	Rev6:10.08		

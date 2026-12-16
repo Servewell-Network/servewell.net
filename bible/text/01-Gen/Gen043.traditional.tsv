@@ -140,7 +140,7 @@ Gen43:7	Gen43:7.t10	word	about	H4138	Gen43:7.11
 Gen43:7	Gen43:7.t11	word	ourselves	H4138	Gen43:7.12		
 Gen43:7	Gen43:7.t12	word	and	H4138	Gen43:7.10		
 Gen43:7	Gen43:7.t13	word	our	H4138	Gen43:7.13		
-Gen43:7	Gen43:7.t14	word	family	H4138	Gen43:7.12		
+Gen43:7	Gen43:7.t14	word	family:	H4138	Gen43:7.12		
 Gen43:7	Gen43:7.t15	word	‘Is	H1	Gen43:7.18		
 Gen43:7	Gen43:7.t16	word	your	H1	Gen43:7.19		
 Gen43:7	Gen43:7.t17	word	father	H1	Gen43:7.18		
@@ -155,7 +155,7 @@ Gen43:7	Gen43:7.t25	word	And	H5046	Gen43:7.26
 Gen43:7	Gen43:7.t26	word	we	H5046	Gen43:7.27		
 Gen43:7	Gen43:7.t27	word	answered	H5046	Gen43:7.27		
 Gen43:7	Gen43:7.t28	word	him		Gen43:7.30		
-Gen43:7	Gen43:7.t29	word	accordingly	H5921	Gen43:7.31		
+Gen43:7	Gen43:7.t29	word	accordingly.	H5921	Gen43:7.31		
 Gen43:7	Gen43:7.t30	word	How	H3045	Gen43:7.39		
 Gen43:7	Gen43:7.t31	word	could	H3045	Gen43:7.39		
 Gen43:7	Gen43:7.t32	word	we	H3045	Gen43:7.39		
@@ -504,7 +504,7 @@ Gen43:19	Gen43:19.t2	word	So	H5066	Gen43:19.1
 Gen43:19	Gen43:19.t3	word	they	H5066	Gen43:19.2		
 Gen43:19	Gen43:19.t4	word	approached	H5066	Gen43:19.2		
 Gen43:19	Gen43:19.t5	word	Joseph’s	H3130	Gen43:19.11		
-Gen43:19	Gen43:19.t6	word	steward.	H376	Gen43:19.6		
+Gen43:19	Gen43:19.t6	word	steward	H376	Gen43:19.6		
 Gen43:19	Gen43:19.t7	word	and	H1696	Gen43:19.12		
 Gen43:19	Gen43:19.t8	word	spoke	H1696	Gen43:19.13		
 Gen43:19	Gen43:19.t9	word	to	H413	Gen43:19.14		
@@ -601,7 +601,7 @@ Gen43:22	Gen43:22.t21	word	sacks.”	H572	Gen43:22.20
 Gen43:23	Gen43:23.t1	Paragraph Start					
 Gen43:23	Gen43:23.t2	word	“It	H7965	Gen43:23.24		
 Gen43:23	Gen43:23.t3	word	is	H7965	Gen43:23.3		
-Gen43:23	Gen43:23.t4	word	fine	H7965	Gen43:23.3		
+Gen43:23	Gen43:23.t4	word	fine,”	H7965	Gen43:23.3		
 Gen43:23	Gen43:23.t5	word	said	H559	Gen43:23.2		
 Gen43:23	Gen43:23.t6	word	the	H559	None		
 Gen43:23	Gen43:23.t7	word	steward.	H559	Gen43:23.2		
@@ -715,7 +715,7 @@ Gen43:27	Gen43:27.t8	word	and	H559	Gen43:27.7
 Gen43:27	Gen43:27.t9	word	then	H559	Gen43:27.8		
 Gen43:27	Gen43:27.t10	word	he	H559	Gen43:27.8		
 Gen43:27	Gen43:27.t11	word	asked,	H559	Gen43:27.8		
-Gen43:27	Gen43:27.t12	word	How	H2205	Gen43:27.14		
+Gen43:27	Gen43:27.t12	word	“How	H2205	Gen43:27.14		
 Gen43:27	Gen43:27.t13	word	is	H2205	Gen43:27.14		
 Gen43:27	Gen43:27.t14	word	your	H2205	Gen43:27.14		
 Gen43:27	Gen43:27.t15	word	elderly	H2205	Gen43:27.14		

@@ -122,8 +122,8 @@ Num22:5	Num22:5.t30	word	out	H3318	Num22:5.31
 Num22:5	Num22:5.t31	word	of	H4714	Num22:5.32		
 Num22:5	Num22:5.t32	word	Egypt,”	H4714	Num22:5.33		
 Num22:5	Num22:5.t33	word	said	H7121	Num22:5.23		
-Num22:5	Num22:5.t34	word	Balak	H7121	Num22:5.23		
-Num22:5	Num22:5.t35	word	They	H3680	Num22:5.35		
+Num22:5	Num22:5.t34	word	Balak.	H7121	Num22:5.23		
+Num22:5	Num22:5.t35	word	“They	H3680	Num22:5.35		
 Num22:5	Num22:5.t36	word	cover	H3680	Num22:5.35		
 Num22:5	Num22:5.t37	word	the	H5869			Num22:5.15+Num22:5.39
 Num22:5	Num22:5.t38	word	face	H5869	Num22:5.38		
@@ -398,7 +398,7 @@ Num22:16	Num22:16.t2	word	came	H935	Num22:16.2
 Num22:16	Num22:16.t3	word	to	H413	Num22:16.3		
 Num22:16	Num22:16.t4	word	Balaam	H1109	Num22:16.5		
 Num22:16	Num22:16.t5	word	and	H559	Num22:16.6		
-Num22:16	Num22:16.t6	word	said	H559	Num22:16.7		
+Num22:16	Num22:16.t6	word	said,	H559	Num22:16.7		
 Num22:16	Num22:16.t7	word	“This	H3541	Num22:16.10		
 Num22:16	Num22:16.t8	word	is	H3541	Num22:16.10		
 Num22:16	Num22:16.t9	word	what	H3541	Num22:16.10		
@@ -501,7 +501,7 @@ Num22:19	Num22:19.t19	word	LORD	H3068	Num22:19.17
 Num22:19	Num22:19.t20	word	has	H1696	Num22:19.18		
 Num22:19	Num22:19.t21	word	to	H1696	Num22:19.18		
 Num22:19	Num22:19.t22	word	tell	H1696	Num22:19.18		
-Num22:19	Num22:19.t23	word	me	H1696	Num22:19.18		
+Num22:19	Num22:19.t23	word	me.”	H1696	Num22:19.18		
 Num22:20	Num22:20.t1	Paragraph Start					
 Num22:20	Num22:20.t2	word	That	H3915	Num22:20.8		
 Num22:20	Num22:20.t3	word	night	H3915	Num22:20.8		
@@ -510,7 +510,7 @@ Num22:20	Num22:20.t5	word	came	H935	Num22:20.2
 Num22:20	Num22:20.t6	word	to	H413	Num22:20.35		
 Num22:20	Num22:20.t7	word	Balaam	H1109	Num22:20.7		
 Num22:20	Num22:20.t8	word	and	H559	Num22:20.1		
-Num22:20	Num22:20.t9	word	said	H559	Num22:20.10		
+Num22:20	Num22:20.t9	word	said,	H559	Num22:20.10		
 Num22:20	Num22:20.t10	word	“Since	H518	Num22:20.13		
 Num22:20	Num22:20.t11	word	these	H582	Num22:20.21		
 Num22:20	Num22:20.t12	word	men	H582	Num22:20.21		
@@ -533,7 +533,7 @@ Num22:20	Num22:20.t28	word	do	H6213	Num22:20.39
 Num22:20	Num22:20.t29	word	what	H834	Num22:20.32		
 Num22:20	Num22:20.t30	word	I	H1696	Num22:20.34		
 Num22:20	Num22:20.t31	word	tell	H1696	Num22:20.34		
-Num22:20	Num22:20.t32	word	you	H1696	Num22:20.34		
+Num22:20	Num22:20.t32	word	you.”	H1696	Num22:20.34		
 Num22:21	Num22:21.t1	word	So	H1242	Num22:21.1		
 Num22:21	Num22:21.t2	word	in	H1242	Num22:21.4		
 Num22:21	Num22:21.t3	word	the	H1242	None		
@@ -800,7 +800,7 @@ Num22:30	Num22:30.t16	word	all	H5750	Num22:30.19
 Num22:30	Num22:30.t17	word	your	H5750	Num22:30.19		
 Num22:30	Num22:30.t18	word	life	H5750	Num22:30.19		
 Num22:30	Num22:30.t19	word	until	H5704	Num22:30.18		
-Num22:30	Num22:30.t20	word	today	H5704	Num22:30.21		
+Num22:30	Num22:30.t20	word	today?	H5704	Num22:30.21		
 Num22:30	Num22:30.t21	word	Have	H6213	Num22:30.29		
 Num22:30	Num22:30.t22	word	I	H6213	Num22:30.29		
 Num22:30	Num22:30.t23	word	ever	H6213	Num22:30.31		
@@ -808,7 +808,7 @@ Num22:30	Num22:30.t24	word	treated	H6213	Num22:30.31
 Num22:30	Num22:30.t25	word	you		Num22:30.33		
 Num22:30	Num22:30.t26	word	this	H3541	Num22:30.26		
 Num22:30	Num22:30.t27	word	way	H3541	Num22:30.34		
-Num22:30	Num22:30.t28	word	before	H5532	Num22:30.28		
+Num22:30	Num22:30.t28	word	before?”	H5532	Num22:30.28		
 Num22:30	Num22:30.t29	Paragraph Start					
 Num22:30	Num22:30.t30	word	“No,”	H3808	Num22:30.37		
 Num22:30	Num22:30.t31	word	he	H559	Num22:30.36		
@@ -896,7 +896,7 @@ Num22:33	Num22:33.t14	word	she	H194	Num22:33.14
 Num22:33	Num22:33.t15	word	had	H194	Num22:33.14		
 Num22:33	Num22:33.t16	word	not	H194	Num22:33.14		
 Num22:33	Num22:33.t17	word	turned	H5186	Num22:33.15		
-Num22:33	Num22:33.t18	word	away	H5186	Num22:33.15		
+Num22:33	Num22:33.t18	word	away,	H5186	Num22:33.15		
 Num22:33	Num22:33.t19	word	then	H6258	Num22:33.20		
 Num22:33	Num22:33.t20	word	by	H6258	Num22:33.20		
 Num22:33	Num22:33.t21	word	now	H6258	Num22:33.20		
@@ -1048,8 +1048,8 @@ Num22:38	Num22:38.t5	word	come	H935	Num22:38.9
 Num22:38	Num22:38.t6	word	to	H413	Num22:38.4		
 Num22:38	Num22:38.t7	word	you,”	H413	Num22:38.4		
 Num22:38	Num22:38.t8	word	Balaam	H1109	Num22:38.3		
-Num22:38	Num22:38.t9	word	replied.	H559	Num22:38.2		
-Num22:38	Num22:38.t10	word	but	H3201	Num22:38.14		
+Num22:38	Num22:38.t9	word	replied,	H559	Num22:38.2		
+Num22:38	Num22:38.t10	word	“but	H3201	Num22:38.14		
 Num22:38	Num22:38.t11	word	can	H3201	Num22:38.14		
 Num22:38	Num22:38.t12	word	I	H1696	Num22:38.15		
 Num22:38	Num22:38.t13	word	say	H1696	Num22:38.16		

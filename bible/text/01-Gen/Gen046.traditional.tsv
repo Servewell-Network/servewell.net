@@ -165,12 +165,12 @@ Gen46:7	Gen46:7.t9	word	Egypt	H4714	Gen46:7.23
 Gen46:7	Gen46:7.t10	word	his	H1121	Gen46:7.1		
 Gen46:7	Gen46:7.t11	word	sons	H1121	Gen46:7.5		
 Gen46:7	Gen46:7.t12	word	and	H1121	Gen46:7.1		
-Gen46:7	Gen46:7.t13	word	grandsons	H1121	Gen46:7.1		
+Gen46:7	Gen46:7.t13	word	grandsons,	H1121	Gen46:7.1		
 Gen46:7	Gen46:7.t14	word	[and]	H1323	None		
 Gen46:7	Gen46:7.t15	word	his	H1323	Gen46:7.9		
 Gen46:7	Gen46:7.t16	word	daughters	H1323	Gen46:7.9		
 Gen46:7	Gen46:7.t17	word	and	H1323	Gen46:7.9		
-Gen46:7	Gen46:7.t18	word	granddaughters	H1323	Gen46:7.9		
+Gen46:7	Gen46:7.t18	word	granddaughters—	H1323	Gen46:7.9		
 Gen46:7	Gen46:7.t19	word	all	H3605	Gen46:7.16		
 Gen46:7	Gen46:7.t20	word	his	H2233	Gen46:7.18		
 Gen46:7	Gen46:7.t21	word	offspring.	H2233	Gen46:7.18		
@@ -469,7 +469,7 @@ Gen46:25	Gen46:25.t16	word	daughter	H1323	Gen46:25.10
 Gen46:25	Gen46:25.t17	word	Rachel—	H7354	Gen46:25.9		
 Gen46:25	Gen46:25.t18	word	seven	H7651	Gen46:25.22		
 Gen46:25	Gen46:25.t19	word	in	H3605	Gen46:25.19		
-Gen46:25	Gen46:25.t20	word	all	H3605	Gen46:25.19		
+Gen46:25	Gen46:25.t20	word	all.	H3605	Gen46:25.19		
 Gen46:26	Gen46:26.t1	Paragraph Start					
 Gen46:26	Gen46:26.t2	word	All	H3605	Gen46:26.1		
 Gen46:26	Gen46:26.t3	word	those	H3605	Gen46:26.1		
@@ -609,7 +609,7 @@ Gen46:31	Gen46:31.t14	word	go	H5927	Gen46:31.14
 Gen46:31	Gen46:31.t15	word	up	H5927	Gen46:31.14		
 Gen46:31	Gen46:31.t16	word	and	H5046	Gen46:31.15		
 Gen46:31	Gen46:31.t17	word	inform	H5046	Gen46:31.16		
-Gen46:31	Gen46:31.t18	word	Pharaoh	H6547	Gen46:31.18		
+Gen46:31	Gen46:31.t18	word	Pharaoh:	H6547	Gen46:31.18		
 Gen46:31	Gen46:31.t19	word	‘My	H251	Gen46:31.24		
 Gen46:31	Gen46:31.t20	word	brothers	H251	Gen46:31.6		
 Gen46:31	Gen46:31.t21	word	and	H1	Gen46:31.25		
@@ -628,7 +628,7 @@ Gen46:31	Gen46:31.t33	word	me.	H413	Gen46:31.9
 Gen46:32	Gen46:32.t1	word	The	H582	Gen46:32.2		
 Gen46:32	Gen46:32.t2	word	men	H582	Gen46:32.3		
 Gen46:32	Gen46:32.t3	word	are	H7462	Gen46:32.4		
-Gen46:32	Gen46:32.t4	word	shepherds	H7462	Gen46:32.4		
+Gen46:32	Gen46:32.t4	word	shepherds;	H7462	Gen46:32.4		
 Gen46:32	Gen46:32.t5	word	they	H4735	Gen46:32.9		
 Gen46:32	Gen46:32.t6	word	raise	H4735	Gen46:32.9		
 Gen46:32	Gen46:32.t7	word	livestock,	H4735	Gen46:32.9		
@@ -668,7 +668,7 @@ Gen46:34	Gen46:34.t9	word	livestock	H4735	Gen46:34.4
 Gen46:34	Gen46:34.t10	word	ever	H5271	Gen46:34.9		
 Gen46:34	Gen46:34.t11	word	since	H5271	Gen46:34.8		
 Gen46:34	Gen46:34.t12	word	our	H5271	Gen46:34.10		
-Gen46:34	Gen46:34.t13	word	youth	H5271	Gen46:34.9		
+Gen46:34	Gen46:34.t13	word	youth—	H5271	Gen46:34.9		
 Gen46:34	Gen46:34.t14	word	both	H1571	Gen46:34.15		
 Gen46:34	Gen46:34.t15	word	we	H587	Gen46:34.17		
 Gen46:34	Gen46:34.t16	word	and	H1571	Gen46:34.18		

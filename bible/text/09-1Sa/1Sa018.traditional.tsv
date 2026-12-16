@@ -166,7 +166,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa18:7	1Sa18:7.t2	word	as	H7832	1Sa18:7.6		
 1Sa18:7	1Sa18:7.t3	word	the	H7832	1Sa18:7.5		
 1Sa18:7	1Sa18:7.t4	word	women	H7832	1Sa18:7.4		
-1Sa18:7	1Sa18:7.t5	word	danced	H7832	1Sa18:7.6		
+1Sa18:7	1Sa18:7.t5	word	danced,	H7832	1Sa18:7.6		
 1Sa18:7	1Sa18:7.t6	word	they	H6030	1Sa18:7.2		
 1Sa18:7	1Sa18:7.t7	word	sang	H6030	1Sa18:7.2		
 1Sa18:7	1Sa18:7.t8	word	out:	H6030	1Sa18:7.2		
@@ -399,7 +399,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa18:17	1Sa18:17.t33	word	Saul	H7586	1Sa18:17.35		
 1Sa18:17	1Sa18:17.t34	word	was	H559	1Sa18:17.36		
 1Sa18:17	1Sa18:17.t35	word	thinking,	H559	1Sa18:17.36		
-1Sa18:17	1Sa18:17.t36	word	I	H1961	1Sa18:17.15		
+1Sa18:17	1Sa18:17.t36	word	“I	H1961	1Sa18:17.15		
 1Sa18:17	1Sa18:17.t37	word	need	H1961	1Sa18:17.45		
 1Sa18:17	1Sa18:17.t38	word	not	H1961	1Sa18:17.37		
 1Sa18:17	1Sa18:17.t39	word	raise	H1961	1Sa18:17.22		
@@ -525,7 +525,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa18:21	1Sa18:21.t39	word	can	H2859	1Sa18:21.31		
 1Sa18:21	1Sa18:21.t40	word	be	H2859	1Sa18:21.31		
 1Sa18:21	1Sa18:21.t41	word	my	H2859	1Sa18:21.31		
-1Sa18:21	1Sa18:21.t42	word	son-in-law	H2859	1Sa18:21.31		
+1Sa18:21	1Sa18:21.t42	word	son-in-law.”	H2859	1Sa18:21.31		
 1Sa18:22	1Sa18:22.t1	Paragraph Start					
 1Sa18:22	1Sa18:22.t2	word	Then	H7586	1Sa18:22.1		
 1Sa18:22	1Sa18:22.t3	word	Saul	H7586	1Sa18:22.3		

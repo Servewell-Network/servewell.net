@@ -96,7 +96,7 @@ Act23:5	Act23:5.t1	Paragraph Start
 Act23:5	Act23:5.t2	word	“Brothers,”	G80	Act23:5.07		
 Act23:5	Act23:5.t3	word	Paul	G3972	Act23:5.04		
 Act23:5	Act23:5.t4	word	replied,	G5346	Act23:5.01		
-Act23:5	Act23:5.t5	word	I	G1492	Act23:5.06		
+Act23:5	Act23:5.t5	word	“I	G1492	Act23:5.06		
 Act23:5	Act23:5.t6	word	was	G1492	Act23:5.06		
 Act23:5	Act23:5.t7	word	not	G1492	Act23:5.06		
 Act23:5	Act23:5.t8	word	aware	G1492	Act23:5.06		
@@ -109,8 +109,8 @@ Act23:5	Act23:5.t14	word	priest,	G749	Act23:5.10
 Act23:5	Act23:5.t15	word	for	G1063	Act23:5.12		
 Act23:5	Act23:5.t16	word	it	G1125	Act23:5.11		
 Act23:5	Act23:5.t17	word	is	G1125	Act23:5.11		
-Act23:5	Act23:5.t18	word	written	G1125	Act23:5.11		
-Act23:5	Act23:5.t19	word	Do	G2046	Act23:5.13		
+Act23:5	Act23:5.t18	word	written:	G1125	Act23:5.11		
+Act23:5	Act23:5.t19	word	‘Do	G2046	Act23:5.13		
 Act23:5	Act23:5.t20	word	not	G2046	Act23:5.18		
 Act23:5	Act23:5.t21	word	speak	G2046	Act23:5.19		
 Act23:5	Act23:5.t22	word	evil	G2560	Act23:5.20		
@@ -406,7 +406,7 @@ Act23:15	Act23:15.t29	word	kill	G337	Act23:15.32
 Act23:15	Act23:15.t30	word	him	G846	Act23:15.33		
 Act23:15	Act23:15.t31	word	on	G4253	Act23:15.25		
 Act23:15	Act23:15.t32	word	the	G4253			Act23:15.05+Act23:15.08+Act23:15.20+Act23:15.26+Act23:15.31
-Act23:15	Act23:15.t33	word	way	G4253	Act23:15.25		
+Act23:15	Act23:15.t33	word	way.”	G4253	Act23:15.25		
 Act23:16	Act23:16.t1	Paragraph Start					
 Act23:16	Act23:16.t2	word	But	G1161	Act23:16.02		
 Act23:16	Act23:16.t3	word	[when]	G1161	None		
@@ -834,7 +834,7 @@ Act23:35	Act23:35.t7	word	case	G1251	Act23:35.01
 Act23:35	Act23:35.t8	word	when	G3752	Act23:35.04		
 Act23:35	Act23:35.t9	word	your	G4771	Act23:35.02		
 Act23:35	Act23:35.t10	word	accusers	G2725	Act23:35.07		
-Act23:35	Act23:35.t11	word	arrive	G3854	Act23:35.09		
+Act23:35	Act23:35.t11	word	arrive.”	G3854	Act23:35.09		
 Act23:35	Act23:35.t12	word	Then	G2753	Act23:35.11		
 Act23:35	Act23:35.t13	word	he	G2753	Act23:35.03		
 Act23:35	Act23:35.t14	word	ordered	G2753	Act23:35.10		

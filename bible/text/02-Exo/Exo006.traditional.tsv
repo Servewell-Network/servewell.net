@@ -46,7 +46,7 @@ Exo6:2	Exo6:2.t1	Paragraph Start
 Exo6:2	Exo6:2.t2	word	God	H430	Exo6:2.3		
 Exo6:2	Exo6:2.t3	word	also	H430	Exo6:2.3		
 Exo6:2	Exo6:2.t4	word	told	H1696	Exo6:2.2		
-Exo6:2	Exo6:2.t5	word	Moses	H4872	Exo6:2.6		
+Exo6:2	Exo6:2.t5	word	Moses,	H4872	Exo6:2.6		
 Exo6:2	Exo6:2.t6	word	“I	H589	Exo6:2.11		
 Exo6:2	Exo6:2.t7	word	am	H3068	Exo6:2.12		
 Exo6:2	Exo6:2.t8	word	the	H3068	None		
@@ -98,7 +98,7 @@ Exo6:4	Exo6:4.t17	word	where	H834	Exo6:4.22
 Exo6:4	Exo6:4.t18	word	they	H1481	Exo6:4.24		
 Exo6:4	Exo6:4.t19	word	lived	H1481	Exo6:4.24		
 Exo6:4	Exo6:4.t20	word	as	H1481	Exo6:4.24		
-Exo6:4	Exo6:4.t21	word	foreigners	H1481	Exo6:4.24		
+Exo6:4	Exo6:4.t21	word	foreigners.	H1481	Exo6:4.24		
 Exo6:5	Exo6:5.t1	word	Furthermore,	H1571	Exo6:5.2		
 Exo6:5	Exo6:5.t2	word	I	H589	Exo6:5.4		
 Exo6:5	Exo6:5.t3	word	have	H8085	Exo6:5.5		
@@ -518,7 +518,7 @@ Exo6:23	Exo6:23.t9	word	Amminadab	H5992	Exo6:23.9
 Exo6:23	Exo6:23.t10	word	and	H269	Exo6:23.16		
 Exo6:23	Exo6:23.t11	word	sister	H269	Exo6:23.10		
 Exo6:23	Exo6:23.t12	word	of	H5177	Exo6:23.10		
-Exo6:23	Exo6:23.t13	word	Nahshon	H5177	Exo6:23.11		
+Exo6:23	Exo6:23.t13	word	Nahshon,	H5177	Exo6:23.11		
 Exo6:23	Exo6:23.t14	word	and	H3205	Exo6:23.16		
 Exo6:23	Exo6:23.t15	word	she	H3205	Exo6:23.17		
 Exo6:23	Exo6:23.t16	word	bore	H3205	Exo6:23.17		
@@ -557,7 +557,7 @@ Exo6:25	Exo6:25.t7	word	of	H1323	Exo6:25.11
 Exo6:25	Exo6:25.t8	word	the	H1323			Exo6:25.27
 Exo6:25	Exo6:25.t9	word	daughters	H1323	Exo6:25.11		
 Exo6:25	Exo6:25.t10	word	of	H6317	Exo6:25.8		
-Exo6:25	Exo6:25.t11	word	Putiel	H6317	Exo6:25.12		
+Exo6:25	Exo6:25.t11	word	Putiel,	H6317	Exo6:25.12		
 Exo6:25	Exo6:25.t12	word	and	H3205	Exo6:25.17		
 Exo6:25	Exo6:25.t13	word	she	H3205	Exo6:25.18		
 Exo6:25	Exo6:25.t14	word	bore	H3205	Exo6:25.18		

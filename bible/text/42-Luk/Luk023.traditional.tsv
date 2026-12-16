@@ -45,7 +45,7 @@ Luk23:3	Luk23:3.t1	Paragraph Start
 Luk23:3	Luk23:3.t2	word	So	G1161	Luk23:3.02		
 Luk23:3	Luk23:3.t3	word	Pilate	G4091	Luk23:3.03		
 Luk23:3	Luk23:3.t4	word	asked	G2065	Luk23:3.04		
-Luk23:3	Luk23:3.t5	word	Him	G846	Luk23:3.05		
+Luk23:3	Luk23:3.t5	word	Him,	G846	Luk23:3.05		
 Luk23:3	Luk23:3.t6	word	“Are	G1510	Luk23:3.08		
 Luk23:3	Luk23:3.t7	word	You	G4771	Luk23:3.18		
 Luk23:3	Luk23:3.t8	word	the	G3588			Luk23:3.01+Luk23:3.09+Luk23:3.11+Luk23:3.13
@@ -86,7 +86,7 @@ Luk23:5	Luk23:5.t1	Paragraph Start
 Luk23:5	Luk23:5.t2	word	But	G1161	Luk23:5.02		
 Luk23:5	Luk23:5.t3	word	they	G2001	Luk23:5.03		
 Luk23:5	Luk23:5.t4	word	kept	G2001	Luk23:5.03		
-Luk23:5	Luk23:5.t5	word	insisting	G2001	Luk23:5.03		
+Luk23:5	Luk23:5.t5	word	insisting,	G2001	Luk23:5.03		
 Luk23:5	Luk23:5.t6	word	“He	G383	Luk23:5.06		
 Luk23:5	Luk23:5.t7	word	stirs	G383	Luk23:5.06		
 Luk23:5	Luk23:5.t8	word	up	G383	Luk23:5.06		
@@ -230,7 +230,7 @@ Luk23:12	Luk23:12.t4	word	Herod	G2264	Luk23:12.06
 Luk23:12	Luk23:12.t5	word	and	G2532	Luk23:12.07		
 Luk23:12	Luk23:12.t6	word	Pilate	G4091	Luk23:12.09		
 Luk23:12	Luk23:12.t7	word	became	G1096	Luk23:12.01		
-Luk23:12	Luk23:12.t8	word	friends	G5384	Luk23:12.03		
+Luk23:12	Luk23:12.t8	word	friends;	G5384	Luk23:12.03		
 Luk23:12	Luk23:12.t9	word	before	G4391	Luk23:12.16		
 Luk23:12	Luk23:12.t10	word	this	G4391	Luk23:12.16		
 Luk23:12	Luk23:12.t11	word	[time]	G4391	None		
@@ -372,7 +372,7 @@ Luk23:22	Luk23:22.t4	word	[time]	G5154	None
 Luk23:22	Luk23:22.t5	word	he	G2036	Luk23:22.04		
 Luk23:22	Luk23:22.t6	word	said	G2036	Luk23:22.04		
 Luk23:22	Luk23:22.t7	word	to	G4314	Luk23:22.05		
-Luk23:22	Luk23:22.t8	word	them	G846	Luk23:22.06		
+Luk23:22	Luk23:22.t8	word	them,	G846	Luk23:22.06		
 Luk23:22	Luk23:22.t9	word	“What	G5101	Luk23:22.07		
 Luk23:22	Luk23:22.t10	word	evil	G2556	Luk23:22.09		
 Luk23:22	Luk23:22.t11	word	{has}	G3778	None		
@@ -548,7 +548,7 @@ Luk23:30	Luk23:30.t2	word	that	G5119	Luk23:30.01
 Luk23:30	Luk23:30.t3	word	time	G5119	Luk23:30.01		
 Luk23:30	Luk23:30.t4	End Text	</span>				
 Luk23:30	Luk23:30.t5	Paragraph Start					
-Luk23:30	Luk23:30.t6	word	they	G3004	Luk23:30.03		
+Luk23:30	Luk23:30.t6	word	‘they	G3004	Luk23:30.03		
 Luk23:30	Luk23:30.t7	word	will	G3004	Luk23:30.03		
 Luk23:30	Luk23:30.t8	word	say	G3004	Luk23:30.03		
 Luk23:30	Luk23:30.t9	word	to	G3588	Luk23:30.04		
@@ -775,8 +775,8 @@ Luk23:40	Luk23:40.t19	word	the	G3588			Luk23:40.03+Luk23:40.11+Luk23:40.15
 Luk23:40	Luk23:40.t20	word	same	G846	Luk23:40.16		
 Luk23:40	Luk23:40.t21	word	judgment?	G2917	Luk23:40.17		
 Luk23:41	Luk23:41.t1	word	We	G1473	Luk23:41.02		
-Luk23:41	Luk23:41.t2	word	are	G3303	Luk23:41.03		
-Luk23:41	Luk23:41.t3	word	punished	G3303	Luk23:41.03		
+Luk23:41	Luk23:41.t2	word	[are	G3303	Luk23:41.03		
+Luk23:41	Luk23:41.t3	word	punished]	G3303	Luk23:41.03		
 Luk23:41	Luk23:41.t4	word	justly,	G1346	Luk23:41.04		
 Luk23:41	Luk23:41.t5	word	for	G1063	Luk23:41.06		
 Luk23:41	Luk23:41.t6	word	we	G618	Luk23:41.09		

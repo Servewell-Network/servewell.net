@@ -76,7 +76,7 @@ Gen15:3	Gen15:3.t15	word	household	H1004	Gen15:3.14
 Gen15:3	Gen15:3.t16	word	will	H3423	Gen15:3.16		
 Gen15:3	Gen15:3.t17	word	be	H3423	Gen15:3.16		
 Gen15:3	Gen15:3.t18	word	my	H3423	Gen15:3.15		
-Gen15:3	Gen15:3.t19	word	heir	H3423	Gen15:3.16		
+Gen15:3	Gen15:3.t19	word	heir.”	H3423	Gen15:3.16		
 Gen15:4	Gen15:4.t1	Paragraph Start					
 Gen15:4	Gen15:4.t2	word	Then	H2009	Gen15:4.2		
 Gen15:4	Gen15:4.t3	word	the	H1697	None		
@@ -127,7 +127,7 @@ Gen15:5	Gen15:5.t17	word	stars,	H3556	Gen15:5.19
 Gen15:5	Gen15:5.t18	word	if	H518	Gen15:5.20		
 Gen15:5	Gen15:5.t19	word	you	H518	Gen15:5.20		
 Gen15:5	Gen15:5.t20	word	are	H3201	Gen15:5.22		
-Gen15:5	Gen15:5.t21	word	able	H3201	Gen15:5.22		
+Gen15:5	Gen15:5.t21	word	able.”	H3201	Gen15:5.22		
 Gen15:5	Gen15:5.t22	word	Then	H559	Gen15:5.27		
 Gen15:5	Gen15:5.t23	word	He	H559	Gen15:5.28		
 Gen15:5	Gen15:5.t24	word	told	H559	Gen15:5.28		
@@ -230,7 +230,7 @@ Gen15:10	Gen15:10.t4	word	brought	H3947	Gen15:10.2
 Gen15:10	Gen15:10.t5	word	all	H3605	Gen15:10.8		
 Gen15:10	Gen15:10.t6	word	these	H428	Gen15:10.10		
 Gen15:10	Gen15:10.t7	word	to		Gen15:10.4		
-Gen15:10	Gen15:10.t8	word	Him		Gen15:10.5		
+Gen15:10	Gen15:10.t8	word	Him,		Gen15:10.5		
 Gen15:10	Gen15:10.t9	word	split	H1334	Gen15:10.12		
 Gen15:10	Gen15:10.t10	word	each	H853	Gen15:10.19		
 Gen15:10	Gen15:10.t11	word	of	H853	Gen15:10.14		
@@ -431,7 +431,7 @@ Gen15:18	Gen15:18.t25	word	to	H5704	Gen15:18.26
 Gen15:18	Gen15:18.t26	word	the	H1419	Gen15:18.30		
 Gen15:18	Gen15:18.t27	word	great	H1419	Gen15:18.31		
 Gen15:18	Gen15:18.t28	word	River	H5104	Gen15:18.29		
-Gen15:18	Gen15:18.t29	word	Euphrates	H6578	Gen15:18.34		
+Gen15:18	Gen15:18.t29	word	Euphrates—	H6578	Gen15:18.34		
 Gen15:19	Gen15:19.t1	word	the	H7017	Gen15:19.3		
 Gen15:19	Gen15:19.t2	word	land	H7017	Gen15:19.4		
 Gen15:19	Gen15:19.t3	word	of	H7017	Gen15:19.4		

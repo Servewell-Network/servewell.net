@@ -25,7 +25,7 @@ Act19:1	Act19:1.t23	word	disciples	G3101	Act19:1.21
 Act19:2	Act19:2.t1	word	and	G5037	Act19:2.11		
 Act19:2	Act19:2.t2	word	asked	G2036	Act19:2.01		
 Act19:2	Act19:2.t3	word	them,	G846	Act19:2.04		
-Act19:2	Act19:2.t4	word	Did	G2983	Act19:2.08		
+Act19:2	Act19:2.t4	word	“Did	G2983	Act19:2.08		
 Act19:2	Act19:2.t5	word	you	G2983	Act19:2.08		
 Act19:2	Act19:2.t6	word	receive	G2983	Act19:2.08		
 Act19:2	Act19:2.t7	word	[the]	G40	None		
@@ -38,8 +38,8 @@ Act19:2	Act19:2.t13	word	believers?”	G4100	Act19:2.09
 Act19:2	Act19:2.t14	Paragraph Start					
 Act19:2	Act19:2.t15	word	“No,”	G235	Act19:2.15		
 Act19:2	Act19:2.t16	word	[they	G1161	None		
-Act19:2	Act19:2.t17	word	answered]	G1161	None		
-Act19:2	Act19:2.t18	word	we	G191	Act19:2.21		
+Act19:2	Act19:2.t17	word	answered],	G1161	None		
+Act19:2	Act19:2.t18	word	“we	G191	Act19:2.21		
 Act19:2	Act19:2.t19	word	have	G191	Act19:2.21		
 Act19:2	Act19:2.t20	word	not	G191	Act19:2.21		
 Act19:2	Act19:2.t21	word	even	G191	Act19:2.21		
@@ -60,7 +60,7 @@ Act19:3	Act19:3.t7	word	baptized?”	G907	Act19:3.08
 Act19:3	Act19:3.t8	word	[Paul]	G2036	None		
 Act19:3	Act19:3.t9	word	asked.	G2036	Act19:3.01		
 Act19:3	Act19:3.t10	Paragraph Start					
-Act19:3	Act19:3.t11	word	The	G3588			Act19:3.09+Act19:3.13
+Act19:3	Act19:3.t11	word	“The	G3588			Act19:3.09+Act19:3.13
 Act19:3	Act19:3.t12	word	baptism	G908	Act19:3.15		
 Act19:3	Act19:3.t13	word	of	G2491	Act19:3.14		
 Act19:3	Act19:3.t14	word	John,”	G2491	Act19:3.14		
@@ -302,7 +302,7 @@ Act19:15	Act19:15.t4	word	day]	G1161	None
 Act19:15	Act19:15.t5	word	the	G3588			Act19:15.03+Act19:15.05+Act19:15.09+Act19:15.14
 Act19:15	Act19:15.t6	word	evil	G4190	Act19:15.06		
 Act19:15	Act19:15.t7	word	spirit	G4151	Act19:15.04		
-Act19:15	Act19:15.t8	word	responded	G611	Act19:15.01		
+Act19:15	Act19:15.t8	word	responded,	G611	Act19:15.01		
 Act19:15	Act19:15.t9	word	“Jesus	G2424	Act19:15.11		
 Act19:15	Act19:15.t10	word	I	G1097	Act19:15.12		
 Act19:15	Act19:15.t11	word	know,	G1097	Act19:15.12		
@@ -465,7 +465,7 @@ Act19:21	Act19:21.t26	word	been	G1096	Act19:21.23
 Act19:21	Act19:21.t27	word	there,”	G1563	Act19:21.25		
 Act19:21	Act19:21.t28	word	he	G2036	Act19:21.19		
 Act19:21	Act19:21.t29	word	said,	G2036	Act19:21.19		
-Act19:21	Act19:21.t30	word	I	G1473	Act19:21.26		
+Act19:21	Act19:21.t30	word	“I	G1473	Act19:21.26		
 Act19:21	Act19:21.t31	word	must	G1163	Act19:21.26		
 Act19:21	Act19:21.t32	word	see	G3708	Act19:21.30		
 Act19:21	Act19:21.t33	word	Rome	G4516	Act19:21.29		
@@ -506,7 +506,7 @@ Act19:23	Act19:23.t10	Footnotes	Literally <i>there arose no little disturbance</
 Act19:23	Act19:23.t11	word	about	G4012	Act19:23.10		
 Act19:23	Act19:23.t12	word	the	G3588			Act19:23.04+Act19:23.11
 Act19:23	Act19:23.t13	word	Way.	G3598	Act19:23.12		
-Act19:24	Act19:24.t1	word	It	G1063	Act19:24.02		
+Act19:24	Act19:24.t1	word	[It	G1063	Act19:24.02		
 Act19:24	Act19:24.t2	word	began	G1063	Act19:24.02		
 Act19:24	Act19:24.t3	word	with]	G1063	None		
 Act19:24	Act19:24.t4	word	a	G5100			Act19:24.11
@@ -627,9 +627,9 @@ Act19:27	Act19:27.t32	word	is	G4576	Act19:27.05
 Act19:27	Act19:27.t33	word	worshiped	G4576	Act19:27.37		
 Act19:27	Act19:27.t34	word	by	G3650	Act19:27.31		
 Act19:27	Act19:27.t35	word	all	G3650	Act19:27.31		
-Act19:27	Act19:27.t36	word	the	G773			Act19:27.07+Act19:27.14+Act19:27.15+Act19:27.27+Act19:27.32+Act19:27.35
+Act19:27	Act19:27.t36	word	[the	G773			Act19:27.07+Act19:27.14+Act19:27.15+Act19:27.27+Act19:27.32+Act19:27.35
 Act19:27	Act19:27.t37	word	province	G773	Act19:27.33		
-Act19:27	Act19:27.t38	word	of	G773	Act19:27.33		
+Act19:27	Act19:27.t38	word	of]	G773	Act19:27.33		
 Act19:27	Act19:27.t39	word	Asia	G773	Act19:27.33		
 Act19:27	Act19:27.t40	word	and	G2532	Act19:27.34		
 Act19:27	Act19:27.t41	word	the	G3588			Act19:27.07+Act19:27.14+Act19:27.15+Act19:27.27+Act19:27.32+Act19:27.35
@@ -893,7 +893,7 @@ Act19:38	Act19:38.t25	word	charges	G1458	Act19:38.19
 Act19:38	Act19:38.t26	word	against	G1458	Act19:38.19		
 Act19:38	Act19:38.t27	word	one	G240	Act19:38.20		
 Act19:38	Act19:38.t28	word	another	G240	Act19:38.20		
-Act19:38	Act19:38.t29	word	there.	G240	Act19:38.18		
+Act19:38	Act19:38.t29	word	[there].	G240	Act19:38.18		
 Act19:39	Act19:39.t1	word	But	G1161	Act19:39.02		
 Act19:39	Act19:39.t2	word	if	G1487	Act19:39.01		
 Act19:39	Act19:39.t3	word	you	G1934	Act19:39.05		

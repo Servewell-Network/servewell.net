@@ -234,7 +234,7 @@ Gen31:11	Gen31:11.t18	word	I	H2009	Gen31:11.13
 Gen31:11	Gen31:11.t19	word	am.’	H2009	Gen31:11.13		
 Gen31:12	Gen31:12.t1	Paragraph Start					
 Gen31:12	Gen31:12.t2	word	‘Look	H5375	Gen31:12.3		
-Gen31:12	Gen31:12.t3	word	up	H5375	Gen31:12.3		
+Gen31:12	Gen31:12.t3	word	up,’	H5375	Gen31:12.3		
 Gen31:12	Gen31:12.t4	word	he	H559	Gen31:12.2		
 Gen31:12	Gen31:12.t5	word	said,	H559	Gen31:12.2		
 Gen31:12	Gen31:12.t6	word	‘and	H7200	Gen31:12.8		
@@ -302,7 +302,7 @@ Gen31:14	Gen31:14.t2	word	And	H7354	Gen31:14.1
 Gen31:14	Gen31:14.t3	word	Rachel	H7354	Gen31:14.3		
 Gen31:14	Gen31:14.t4	word	and	H3812	Gen31:14.1		
 Gen31:14	Gen31:14.t5	word	Leah	H3812	Gen31:14.5		
-Gen31:14	Gen31:14.t6	word	replied	H6030	Gen31:14.2		
+Gen31:14	Gen31:14.t6	word	replied,	H6030	Gen31:14.2		
 Gen31:14	Gen31:14.t7	word	“Do		None		
 Gen31:14	Gen31:14.t8	word	we		Gen31:14.13		
 Gen31:14	Gen31:14.t9	word	have	H2506	Gen31:14.14		
@@ -386,7 +386,7 @@ Gen31:18	Gen31:18.t4	word	all	H3605	Gen31:18.5
 Gen31:18	Gen31:18.t5	word	his	H4735	Gen31:18.8		
 Gen31:18	Gen31:18.t6	word	livestock	H4735	Gen31:18.7		
 Gen31:18	Gen31:18.t7	word	{before	H4735	None		
-Gen31:18	Gen31:18.t8	word	him},.	H4735	None		
+Gen31:18	Gen31:18.t8	word	him},	H4735	None		
 Gen31:18	Gen31:18.t9	word	along	H3605	Gen31:18.12		
 Gen31:18	Gen31:18.t10	word	with	H3605	Gen31:18.12		
 Gen31:18	Gen31:18.t11	word	all	H3605	Gen31:18.12		
@@ -446,7 +446,7 @@ Gen31:21	Gen31:21.t3	word	fled	H1272	Gen31:21.2
 Gen31:21	Gen31:21.t4	word	with	H3605	Gen31:21.5		
 Gen31:21	Gen31:21.t5	word	all	H3605	Gen31:21.5		
 Gen31:21	Gen31:21.t6	word	his	H834	Gen31:21.24		
-Gen31:21	Gen31:21.t7	word	possessions	H834	Gen31:21.7		
+Gen31:21	Gen31:21.t7	word	possessions,	H834	Gen31:21.7		
 Gen31:21	Gen31:21.t8	word	crossed	H5674	Gen31:21.14		
 Gen31:21	Gen31:21.t9	word	the	H5104	Gen31:21.17		
 Gen31:21	Gen31:21.t10	word	Euphrates,	H5104	Gen31:21.18		
@@ -608,7 +608,7 @@ Gen31:28	Gen31:28.t10	word	grandchildren	H1121	Gen31:28.8
 Gen31:28	Gen31:28.t11	word	and	H1323	Gen31:28.10		
 Gen31:28	Gen31:28.t12	word	my	H1323	Gen31:28.13		
 Gen31:28	Gen31:28.t13	word	daughters	H1323	Gen31:28.12		
-Gen31:28	Gen31:28.t14	word	goodbye.	H1323	Gen31:28.12		
+Gen31:28	Gen31:28.t14	word	{goodbye}.	H1323	Gen31:28.12		
 Gen31:28	Gen31:28.t15	word	Now	H6258	Gen31:28.14		
 Gen31:28	Gen31:28.t16	word	you	H6213	Gen31:28.16		
 Gen31:28	Gen31:28.t17	word	have	H6213	Gen31:28.16		
@@ -668,7 +668,7 @@ Gen31:30	Gen31:30.t17	word	stolen	H1589	Gen31:30.15
 Gen31:30	Gen31:30.t18	word	my	H430	Gen31:30.19		
 Gen31:30	Gen31:30.t19	word	gods?”	H430	Gen31:30.18		
 Gen31:31	Gen31:31.t1	Paragraph Start					
-Gen31:31	Gen31:31.t2	word	I	H3372	Gen31:31.9		
+Gen31:31	Gen31:31.t2	word	“I	H3372	Gen31:31.9		
 Gen31:31	Gen31:31.t3	word	was	H3372	Gen31:31.9		
 Gen31:31	Gen31:31.t4	word	afraid,”	H3372	Gen31:31.9		
 Gen31:31	Gen31:31.t5	word	Jacob	H3290	Gen31:31.3		
@@ -809,7 +809,7 @@ Gen31:35	Gen31:35.t20	word	I	H1870	Gen31:35.24
 Gen31:35	Gen31:35.t21	word	am	H1870	Gen31:35.24		
 Gen31:35	Gen31:35.t22	word	having	H1870	Gen31:35.24		
 Gen31:35	Gen31:35.t23	word	my	H1870	Gen31:35.24		
-Gen31:35	Gen31:35.t24	word	period	H1870	Gen31:35.24		
+Gen31:35	Gen31:35.t24	word	period.”	H1870	Gen31:35.24		
 Gen31:35	Gen31:35.t25	word	So	H2664	Gen31:35.28		
 Gen31:35	Gen31:35.t26	word	Laban	H2664	Gen31:35.29		
 Gen31:35	Gen31:35.t27	word	searched	H2664	Gen31:35.29		
@@ -1094,7 +1094,7 @@ Gen31:44	Gen31:44.t17	word	witness	H5707	Gen31:44.13
 Gen31:44	Gen31:44.t18	word	between	H996	Gen31:44.12		
 Gen31:44	Gen31:44.t19	word	you	H996	Gen31:44.18		
 Gen31:44	Gen31:44.t20	word	and	H996	Gen31:44.16		
-Gen31:44	Gen31:44.t21	word	me	H996	Gen31:44.15		
+Gen31:44	Gen31:44.t21	word	me.”	H996	Gen31:44.15		
 Gen31:45	Gen31:45.t1	Paragraph Start					
 Gen31:45	Gen31:45.t2	word	So	H3290	Gen31:45.1		
 Gen31:45	Gen31:45.t3	word	Jacob	H3290	Gen31:45.3		
@@ -1214,7 +1214,7 @@ Gen31:50	Gen31:50.t21	word	witness	H5707	Gen31:50.23
 Gen31:50	Gen31:50.t22	word	between	H996	Gen31:50.24		
 Gen31:50	Gen31:50.t23	word	you	H996	Gen31:50.24		
 Gen31:50	Gen31:50.t24	word	and	H996	Gen31:50.24		
-Gen31:50	Gen31:50.t25	word	me	H996	Gen31:50.25		
+Gen31:50	Gen31:50.t25	word	me.”	H996	Gen31:50.25		
 Gen31:51	Gen31:51.t1	Paragraph Start					
 Gen31:51	Gen31:51.t2	word	Laban	H3837	Gen31:51.3		
 Gen31:51	Gen31:51.t3	word	also	H559	Gen31:51.2		

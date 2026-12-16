@@ -2,7 +2,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 Exo26:1	Exo26:1.t1	Heading	The Ten Curtains for the Tabernacle				
 Exo26:1	Exo26:1.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../exodus/36.htm#8|>Exodus 36:8–13</a>)</span>				
 Exo26:1	Exo26:1.t3	Paragraph Start					
-Exo26:1	Exo26:1.t4	word	You	H6213	Exo26:1.6		
+Exo26:1	Exo26:1.t4	word	[“]You	H6213	Exo26:1.6		
 Exo26:1	Exo26:1.t5	word	are	H6213	Exo26:1.6		
 Exo26:1	Exo26:1.t6	word	to	H6213	Exo26:1.6		
 Exo26:1	Exo26:1.t7	word	construct	H6213	Exo26:1.6		
@@ -56,7 +56,7 @@ Exo26:3	Exo26:3.t6	word	are	H1961	Exo26:3.4
 Exo26:3	Exo26:3.t7	word	to	H1961	Exo26:3.4		
 Exo26:3	Exo26:3.t8	word	be	H1961	Exo26:3.4		
 Exo26:3	Exo26:3.t9	word	joined	H2266	Exo26:3.5		
-Exo26:3	Exo26:3.t10	word	together	H802	Exo26:3.6		
+Exo26:3	Exo26:3.t10	word	together,	H802	Exo26:3.6		
 Exo26:3	Exo26:3.t11	word	and	H2568	Exo26:3.11		
 Exo26:3	Exo26:3.t12	word	the	H2568			Exo26:3.2
 Exo26:3	Exo26:3.t13	word	other	H2568	Exo26:3.12		
@@ -295,7 +295,7 @@ Exo26:13	Exo26:13.t9	Footnotes	<i>A cubit</i> is approximately 18 inches or 45.7
 Exo26:13	Exo26:13.t10	word	longer	H753	Exo26:13.14		
 Exo26:13	Exo26:13.t11	word	on	H2088	Exo26:13.5		
 Exo26:13	Exo26:13.t12	word	either	H2088	Exo26:13.5		
-Exo26:13	Exo26:13.t13	word	side	H2088	Exo26:13.5		
+Exo26:13	Exo26:13.t13	word	side,	H2088	Exo26:13.5		
 Exo26:13	Exo26:13.t14	word	and	H5736	Exo26:13.12		
 Exo26:13	Exo26:13.t15	word	the	H5736			Exo26:13.2+Exo26:13.7+Exo26:13.16+Exo26:13.23
 Exo26:13	Exo26:13.t16	word	excess	H5736	Exo26:13.12		
@@ -436,7 +436,7 @@ Exo26:21	Exo26:21.t5	word	two	H8147	Exo26:21.6
 Exo26:21	Exo26:21.t6	word	bases	H134	Exo26:21.7		
 Exo26:21	Exo26:21.t7	word	under	H8478	Exo26:21.8		
 Exo26:21	Exo26:21.t8	word	each	H259	Exo26:21.12		
-Exo26:21	Exo26:21.t9	word	frame	H7175	Exo26:21.10		
+Exo26:21	Exo26:21.t9	word	frame.	H7175	Exo26:21.10		
 Exo26:22	Exo26:22.t1	Paragraph Start					
 Exo26:22	Exo26:22.t2	word	Make	H6213	Exo26:22.8		
 Exo26:22	Exo26:22.t3	word	six	H8337	Exo26:22.9		
@@ -494,7 +494,7 @@ Exo26:25	Exo26:25.t11	word	bases—	H134	Exo26:25.6
 Exo26:25	Exo26:25.t12	word	two	H8147	Exo26:25.12		
 Exo26:25	Exo26:25.t13	word	under	H8478	Exo26:25.14		
 Exo26:25	Exo26:25.t14	word	each	H259	Exo26:25.18		
-Exo26:25	Exo26:25.t15	word	frame	H7175	Exo26:25.16		
+Exo26:25	Exo26:25.t15	word	frame.	H7175	Exo26:25.16		
 Exo26:26	Exo26:26.t1	Paragraph Start					
 Exo26:26	Exo26:26.t2	word	You	H6213	Exo26:26.2		
 Exo26:26	Exo26:26.t3	word	are	H6213	Exo26:26.2		
@@ -521,7 +521,7 @@ Exo26:27	Exo26:27.t3	word	[those]	H7175	None
 Exo26:27	Exo26:27.t4	word	on	H8145	Exo26:27.11		
 Exo26:27	Exo26:27.t5	word	the	H8145	Exo26:27.10		
 Exo26:27	Exo26:27.t6	word	other	H8145	Exo26:27.11		
-Exo26:27	Exo26:27.t7	word	side	H6763	Exo26:27.6		
+Exo26:27	Exo26:27.t7	word	side,	H6763	Exo26:27.6		
 Exo26:27	Exo26:27.t8	word	and	H2568	Exo26:27.12		
 Exo26:27	Exo26:27.t9	word	five	H2568	Exo26:27.13		
 Exo26:27	Exo26:27.t10	word	for	H7175	Exo26:27.15		

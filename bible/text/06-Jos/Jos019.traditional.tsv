@@ -98,7 +98,7 @@ Jos19:9	Jos19:9.t8	word	from	H2256	Jos19:9.2
 Jos19:9	Jos19:9.t9	word	the	H2256	None		
 Jos19:9	Jos19:9.t10	word	territory	H2256	Jos19:9.2		
 Jos19:9	Jos19:9.t11	word	of	H3063	Jos19:9.4		
-Jos19:9	Jos19:9.t12	word	Judah	H3063	Jos19:9.14		
+Jos19:9	Jos19:9.t12	word	Judah,	H3063	Jos19:9.14		
 Jos19:9	Jos19:9.t13	word	because	H3588	Jos19:9.8		
 Jos19:9	Jos19:9.t14	word	the	H2506	None		
 Jos19:9	Jos19:9.t15	word	share	H2506	Jos19:9.11		
@@ -318,7 +318,7 @@ Jos19:23	Jos19:23.t9	word	of	H4294	Jos19:23.3
 Jos19:23	Jos19:23.t10	word	the	H4294			Jos19:23.10
 Jos19:23	Jos19:23.t11	word	tribe	H4294	Jos19:23.3		
 Jos19:23	Jos19:23.t12	word	of	H3485	Jos19:23.6		
-Jos19:23	Jos19:23.t13	word	Issachar	H3485	Jos19:23.6		
+Jos19:23	Jos19:23.t13	word	Issachar,	H3485	Jos19:23.6		
 Jos19:23	Jos19:23.t14	word	including	H5892	Jos19:23.11		
 Jos19:23	Jos19:23.t15	word	[these]	H5892	None		
 Jos19:23	Jos19:23.t16	word	cities	H5892	Jos19:23.11		
@@ -454,7 +454,7 @@ Jos19:31	Jos19:31.t9	word	of	H4294	Jos19:31.3
 Jos19:31	Jos19:31.t10	word	the	H4294			Jos19:31.10+Jos19:31.12
 Jos19:31	Jos19:31.t11	word	tribe	H4294	Jos19:31.3		
 Jos19:31	Jos19:31.t12	word	of	H836	Jos19:31.6		
-Jos19:31	Jos19:31.t13	word	Asher	H836	Jos19:31.6		
+Jos19:31	Jos19:31.t13	word	Asher,	H836	Jos19:31.6		
 Jos19:31	Jos19:31.t14	word	including	H428	Jos19:31.13		
 Jos19:31	Jos19:31.t15	word	these	H428	Jos19:31.13		
 Jos19:31	Jos19:31.t16	word	cities	H5892	Jos19:31.11		
@@ -574,7 +574,7 @@ Jos19:39	Jos19:39.t9	word	of	H4294	Jos19:39.3
 Jos19:39	Jos19:39.t10	word	the	H4294			Jos19:39.10
 Jos19:39	Jos19:39.t11	word	tribe	H4294	Jos19:39.3		
 Jos19:39	Jos19:39.t12	word	of	H5321	Jos19:39.6		
-Jos19:39	Jos19:39.t13	word	Naphtali	H5321	Jos19:39.6		
+Jos19:39	Jos19:39.t13	word	Naphtali,	H5321	Jos19:39.6		
 Jos19:39	Jos19:39.t14	word	including	H5892	Jos19:39.11		
 Jos19:39	Jos19:39.t15	word	[these]	H5892	None		
 Jos19:39	Jos19:39.t16	word	cities	H5892	Jos19:39.11		
@@ -668,7 +668,7 @@ Jos19:47	Jos19:47.t38	word	[it]	H3959	None
 Jos19:47	Jos19:47.t39	word	after	H8034	Jos19:47.47		
 Jos19:47	Jos19:47.t40	word	their	H1	Jos19:47.50		
 Jos19:47	Jos19:47.t41	word	father	H1	Jos19:47.49		
-Jos19:47	Jos19:47.t42	word	Dan	H1835	Jos19:47.7		
+Jos19:47	Jos19:47.t42	word	Dan.)	H1835	Jos19:47.7		
 Jos19:48	Jos19:48.t1	Paragraph Start					
 Jos19:48	Jos19:48.t2	word	This	H2063	Jos19:48.1		
 Jos19:48	Jos19:48.t3	word	was	H5159	Jos19:48.2		
