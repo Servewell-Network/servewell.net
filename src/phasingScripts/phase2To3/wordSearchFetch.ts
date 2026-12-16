@@ -167,6 +167,19 @@ export function majorityTextOf(verseRef: string): string | undefined {
 }
 
 // ---------------------------------------------------------------------------
+// Similar words to suggest (_similar_words.json: word → similar words)
+// ---------------------------------------------------------------------------
+
+let similarWordsLoad: Promise<Record<string, string[]>> | null = null;
+
+/** Load once. Without it there are only no suggestions. */
+export function loadSimilarWords(): Promise<Record<string, string[]>> {
+  return similarWordsLoad ??= fetch(TRAD_INDEX_URL.replace('_trad_index', '_similar_words'))
+    .then((r): Promise<Record<string, string[]>> => r.ok ? r.json() : Promise.resolve({}))
+    .catch(() => ({}));
+}
+
+// ---------------------------------------------------------------------------
 // Word file fetching
 // ---------------------------------------------------------------------------
 

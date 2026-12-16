@@ -40,3 +40,12 @@ test('with the Majority text chosen, results show it without a label', async ({ 
   await expect(text).toContainText('bless those who curse you');
   await expect(text).not.toContainText('Majority:');
 });
+
+test('search suggests similar words, and a click searches for one', async ({ page }) => {
+  await search(page, 'boat');
+  await page.getByRole('button', { name: 'Search for ship instead of boat' }).click();
+  await expect(page.locator('#ws-search-input')).toHaveValue('ship');
+  await expect(page.locator('#ws-search-status')).toContainText('verses for "ship"');
+  await page.locator('#ws-search-input').fill('');
+  await expect(page.locator('#ws-similar-words')).toBeHidden();
+});

@@ -13,6 +13,8 @@ This directory is the source of truth for the ServeWell.Net Literal Bible and th
 | `text/<book>/<Chapter>.traditional.tsv` | traditional English word or insertion | Traditional Bible: words (`kind` = `word`), headings, footnotes, cross-references, paragraph markers, and their alignment to morphemes |
 | `majority-text.tsv` | difference from the Majority text | New Testament only. With `text/`, this is our Majority text; edit it like the other files. See [below](#new-testament-text-eclectic-majority-or-both). |
 | `display/reverent-capitals.tsv` | traditional word | Words capitalized only out of reverence (`id`, `word`). Chapter pages show them in lowercase unless the reader turns on "Reverential capitalization". |
+| `word-choices.tsv` | Strong's ID and English word | How often our texts used that word for that original word (`traditional`, `literal`). Search suggests similar words from it. `npm run bible:capture-word-choices` adds new words and never removes any, so it remembers wording that has since been made more consistent. |
+| `compared-words.tsv` | Strong's ID and English word | Optional. How often other public-domain translations (WEB, ASV, KJV) use that word where we use a different one. Also for similar words in search. |
 | `corrections/root-glosses.tsv` | correction | Fixes applied to upstream data during upstream updates (e.g., a STEP typo) |
 | `upstream/` | — | Record of the last imported upstream release and review files from `npm run upstream:update` |
 

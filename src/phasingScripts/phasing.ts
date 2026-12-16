@@ -7,6 +7,7 @@ import { execSync } from 'child_process';
 //   (STEP/BSB ingestion via phase1aTo2/phase1bTo2 is now only used by the upstream-update tooling)
 // - phase2To3 renders static chapter HTML pages
 // - generateWordStudyJson generates per-word JSON files from Phase 2 data
+// - generateSimilarWords writes the words that search suggests ("Try also")
 // - generateWordStudyHtml renders per-word HTML pages
 // - build:phase2to3-client bundles browser JS (servewell-app-shell.js, servewell-word-page.js)
 
@@ -14,10 +15,12 @@ async function runNeighborScripts() {
   const phase1FromCanonical = path.resolve(path.dirname(fileURLToPath(import.meta.url)), './phase1FromCanonical.ts');
   const phase2To3 = path.resolve(path.dirname(fileURLToPath(import.meta.url)), './phase2To3.ts');
   const generateWordStudyJson = path.resolve(path.dirname(fileURLToPath(import.meta.url)), './generateWordStudyJson.ts');
+  const generateSimilarWords = path.resolve(path.dirname(fileURLToPath(import.meta.url)), './generateSimilarWords.ts');
   const generateWordStudyHtml = path.resolve(path.dirname(fileURLToPath(import.meta.url)), './generateWordStudyHtml.ts');
   try {
     await tsImport(phase1FromCanonical, import.meta.url);
     await tsImport(generateWordStudyJson, import.meta.url);
+    await tsImport(generateSimilarWords, import.meta.url);
     await tsImport(phase2To3, import.meta.url);
     await tsImport(generateWordStudyHtml, import.meta.url);
     console.info('Building browser JS bundles...');

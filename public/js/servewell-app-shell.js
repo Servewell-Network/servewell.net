@@ -4326,6 +4326,17 @@ ${bodyText}` : prefix : bodyText;
   function bestMatchCount(texts, patterns) {
     return Math.max(0, ...texts.map((text) => patterns.filter((pattern) => pattern.test(text)).length));
   }
+  function suggestSimilarWords(words, index) {
+    const typed = new Set(words.flatMap((word) => [word.typed.toLowerCase(), word.lemma ?? ""]));
+    const found = words.flatMap(({ typed: token, lemma }) => {
+      const lower = token.toLowerCase();
+      const base = simplelemmatize(lower);
+      const key = [lower, base, base.replace(/e$/, ""), lemma ?? ""].find((form) => Object.hasOwn(index, form));
+      const similar = key === void 0 ? [] : index[key].filter((word) => !typed.has(word));
+      return similar.length ? [{ typed: token, similar }] : [];
+    });
+    return found.length > 1 ? found.slice(0, 3).map((entry) => ({ ...entry, similar: entry.similar.slice(0, 3) })) : found;
+  }
   function textsToShow(early, common, choice, patterns) {
     if (!common || common === early) return early ? [{ text: early }] : [];
     if (!early) return [{ text: common, label: choice === "common" ? void 0 : "Majority" }];
@@ -4524,6 +4535,10 @@ ${bodyText}` : prefix : bodyText;
   }
   function majorityTextOf(verseRef) {
     return majorityText[verseRef]?.[0];
+  }
+  var similarWordsLoad = null;
+  function loadSimilarWords() {
+    return similarWordsLoad ?? (similarWordsLoad = fetch(TRAD_INDEX_URL.replace("_trad_index", "_similar_words")).then((r2) => r2.ok ? r2.json() : Promise.resolve({})).catch(() => ({})));
   }
   var fileCache = /* @__PURE__ */ new Map();
   function fetchWordFile(fileName) {
@@ -5153,6 +5168,17 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
   line-height: 1.55;
 }
 .ws-sr-trad { font-size: 0.9rem; }
+#ws-similar-words { font-size: 0.8rem; color: var(--muted); margin: 0.15rem 0 0.25rem; line-height: 1.7; }
+#ws-similar-words button {
+  border: 1px solid var(--border);
+  border-radius: 0.8rem;
+  background: none;
+  color: var(--ink, inherit);
+  font: inherit;
+  padding: 0 0.5rem;
+  cursor: pointer;
+}
+#ws-similar-words button:hover { background: var(--hover-bg); color: var(--hover-fg); }
 .ws-sr-text-label { font-weight: 600; }
 .ws-sr-nav-link {
   display: flex;
@@ -5217,7 +5243,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     <span id="ws-contacts-group-empty" hidden>No groups yet.</span>
   </details>
 </div>
-<div id="ws-search-status" aria-live="polite"></div><div id="ws-see-text-bar">Show: <label><input type="checkbox" id="ws-show-lit"> Literal</label> <label><input type="checkbox" id="ws-show-trad"> Traditional</label></div><ul id="${RESULTS_ID}" role="list" aria-label="Search results"></ul>`;
+<div id="ws-search-status" aria-live="polite"></div><div id="ws-similar-words" hidden></div><div id="ws-see-text-bar">Show: <label><input type="checkbox" id="ws-show-lit"> Literal</label> <label><input type="checkbox" id="ws-show-trad"> Traditional</label></div><ul id="${RESULTS_ID}" role="list" aria-label="Search results"></ul>`;
       document.body.appendChild(popover);
     }
     const scopeRadios = Array.from(document.querySelectorAll('input[name="ws-search-scope"]'));
@@ -5518,7 +5544,36 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     list.appendChild(item);
     setStatus("Match on this page.");
   }
+  async function showSimilarWords(words, searchId) {
+    const index = await loadSimilarWords();
+    const box = document.getElementById("ws-similar-words");
+    if (!box || searchId !== activeSearchId) return;
+    const suggestions = suggestSimilarWords(words, index);
+    box.hidden = suggestions.length === 0;
+    box.replaceChildren(...suggestions.length ? ["Try also: "] : [], ...suggestions.flatMap(({ typed, similar }) => [
+      ...suggestions.length > 1 ? [` ${typed} \u2192 `] : [],
+      ...similar.flatMap((word) => {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.textContent = word;
+        button.setAttribute("aria-label", `Search for ${word} instead of ${typed}`);
+        button.addEventListener("click", () => {
+          const input = document.getElementById(INPUT_ID);
+          if (!input) return;
+          input.value = input.value.trim().split(/\s+/).map((part) => part === typed ? word : part).join(" ");
+          input.focus();
+          void handleInput(input.value);
+        });
+        return [button, " "];
+      })
+    ]));
+  }
+  function hideSimilarWords() {
+    const box = document.getElementById("ws-similar-words");
+    if (box) box.hidden = true;
+  }
   function clearDisplay() {
+    hideSimilarWords();
     const ul = document.getElementById(RESULTS_ID);
     if (ul) ul.innerHTML = "";
     setStatus("");
@@ -5672,6 +5727,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
   async function handleInput(rawQuery) {
     const searchId = ++activeSearchId;
     const query = rawQuery.trim();
+    hideSimilarWords();
     if (activeScope === "contacts") {
       currentVerseUrl = null;
       await handleContactsSearch(query, searchId);
@@ -5744,6 +5800,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
         }
       }
     }
+    const suggestFor = resolutions.map(({ token, res }) => ({ typed: token, lemma: res.kind === "resolved" ? res.lemma : void 0 }));
     const resolvedLemmas = resolutions.filter((r2) => r2.res.kind === "resolved").map((r2) => r2.res.lemma);
     if (resolvedLemmas.length === 0) {
       let tradIdx2 = getTradIndexSync();
@@ -5780,11 +5837,13 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
         clearDisplay();
         setStatus("No matching words found.");
       }
+      void showSimilarWords(suggestFor, searchId);
       return;
     }
     const sorted = sortByRarity(resolvedLemmas, idx);
     const primary = sorted[0];
     setStatus(`Searching "${sorted.join(" + ")}"\u2026`);
+    void showSimilarWords(suggestFor, searchId);
     const fetchPromises = new Map(sorted.map((lemma) => [lemma, fetchLemmaFiles(lemma, idx)]));
     const [primaryResult] = await Promise.all([fetchPromises.get(primary), majorityReady]);
     if (searchId !== activeSearchId) return;

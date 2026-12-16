@@ -18,6 +18,7 @@ import {
   bestMatchCount,
   findTraditionalWord,
   textsToShow,
+  suggestSimilarWords,
   type WordIndex,
 } from '../src/phasingScripts/phase2To3/wordSearchLogic';
 
@@ -367,5 +368,21 @@ describe('Eclectic and Majority text', () => {
     expect(findTraditionalWord('courteous', index)).toBe('humble');
     expect(findTraditionalWord('constructor', index)).toBeUndefined();
     expect(resolveToken('constructor', { love: 1 })).toEqual({ kind: 'unresolved' });
+  });
+});
+
+describe('suggestSimilarWords', () => {
+  const index = { kill: ['slay', 'strike'], slay: ['kill', 'strike'], war: ['battle', 'fight', 'army', 'camp'], boat: ['ship'] };
+
+  it('finds the typed word in any form, or the word study it led to', () => {
+    expect(suggestSimilarWords([{ typed: 'Kills' }], index)).toEqual([{ typed: 'Kills', similar: ['slay', 'strike'] }]);
+    expect(suggestSimilarWords([{ typed: 'warfare', lemma: 'war' }], index)).toEqual([{ typed: 'warfare', similar: index.war }]);
+    expect(suggestSimilarWords([{ typed: 'constructor' }], index)).toEqual([]);
+  });
+
+  it('suggests fewer for several words, and never a word already typed', () => {
+    expect(suggestSimilarWords([{ typed: 'kill', lemma: 'kill' }, { typed: 'slay', lemma: 'slay' }, { typed: 'war', lemma: 'war' }], index)).toEqual([
+      { typed: 'kill', similar: ['strike'] }, { typed: 'slay', similar: ['strike'] }, { typed: 'war', similar: ['battle', 'fight', 'army'] },
+    ]);
   });
 });

@@ -8,6 +8,7 @@ import {
   canonicalNumericForm,
   bestMatchCount,
   findTraditionalWord,
+  suggestSimilarWords,
   textsToShow,
 } from './wordSearchLogic';
 import {
@@ -23,6 +24,7 @@ import {
   loadTradIndex,
   prefetchTradIndex,
   loadMajorityText,
+  loadSimilarWords,
   majorityTextOf,
   reverentCapitalPositions,
 } from './wordSearchFetch';
@@ -412,6 +414,17 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
   line-height: 1.55;
 }
 .ws-sr-trad { font-size: 0.9rem; }
+#ws-similar-words { font-size: 0.8rem; color: var(--muted); margin: 0.15rem 0 0.25rem; line-height: 1.7; }
+#ws-similar-words button {
+  border: 1px solid var(--border);
+  border-radius: 0.8rem;
+  background: none;
+  color: var(--ink, inherit);
+  font: inherit;
+  padding: 0 0.5rem;
+  cursor: pointer;
+}
+#ws-similar-words button:hover { background: var(--hover-bg); color: var(--hover-fg); }
 .ws-sr-text-label { font-weight: 600; }
 .ws-sr-nav-link {
   display: flex;
@@ -484,7 +497,7 @@ function injectOnce(): void {
     <span id="ws-contacts-group-empty" hidden>No groups yet.</span>
   </details>
 </div>
-<div id="ws-search-status" aria-live="polite"></div><div id="ws-see-text-bar">Show: <label><input type="checkbox" id="ws-show-lit"> Literal</label> <label><input type="checkbox" id="ws-show-trad"> Traditional</label></div><ul id="${RESULTS_ID}" role="list" aria-label="Search results"></ul>`;
+<div id="ws-search-status" aria-live="polite"></div><div id="ws-similar-words" hidden></div><div id="ws-see-text-bar">Show: <label><input type="checkbox" id="ws-show-lit"> Literal</label> <label><input type="checkbox" id="ws-show-trad"> Traditional</label></div><ul id="${RESULTS_ID}" role="list" aria-label="Search results"></ul>`;
     document.body.appendChild(popover);
   }
 
@@ -785,7 +798,39 @@ function handleThisPageSearch(query: string): void {
   setStatus('Match on this page.');
 }
 
+/** Suggest words that translate the same original words as the typed ones. Clicking one searches for it instead. */
+async function showSimilarWords(words: { typed: string; lemma?: string }[], searchId: number): Promise<void> {
+  const index = await loadSimilarWords();
+  const box = document.getElementById('ws-similar-words');
+  if (!box || searchId !== activeSearchId) return;
+  const suggestions = suggestSimilarWords(words, index);
+  box.hidden = suggestions.length === 0;
+  box.replaceChildren(...(suggestions.length ? ['Try also: '] : []), ...suggestions.flatMap(({ typed, similar }) => [
+    ...(suggestions.length > 1 ? [` ${typed} → `] : []),
+    ...similar.flatMap(word => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.textContent = word;
+      button.setAttribute('aria-label', `Search for ${word} instead of ${typed}`);
+      button.addEventListener('click', () => {
+        const input = document.getElementById(INPUT_ID) as HTMLInputElement | null;
+        if (!input) return;
+        input.value = input.value.trim().split(/\s+/).map(part => (part === typed ? word : part)).join(' ');
+        input.focus();
+        void handleInput(input.value);
+      });
+      return [button, ' '];
+    }),
+  ]));
+}
+
+function hideSimilarWords(): void {
+  const box = document.getElementById('ws-similar-words');
+  if (box) box.hidden = true;
+}
+
 function clearDisplay(): void {
+  hideSimilarWords();
   const ul = document.getElementById(RESULTS_ID);
   if (ul) ul.innerHTML = '';
   setStatus('');
@@ -1000,6 +1045,7 @@ async function updateVerseText(): Promise<void> {
 async function handleInput(rawQuery: string): Promise<void> {
   const searchId = ++activeSearchId;
   const query = rawQuery.trim();
+  hideSimilarWords();
   if (activeScope === 'contacts') {
     currentVerseUrl = null;
     await handleContactsSearch(query, searchId);
@@ -1090,6 +1136,8 @@ async function handleInput(rawQuery: string): Promise<void> {
     }
   }
 
+  const suggestFor = resolutions.map(({ token, res }) => ({ typed: token, lemma: res.kind === 'resolved' ? res.lemma : undefined }));
+
   const resolvedLemmas = resolutions
     .filter((r) => r.res.kind === 'resolved')
     .map((r) => (r.res as { kind: 'resolved'; lemma: string }).lemma);
@@ -1136,6 +1184,7 @@ async function handleInput(rawQuery: string): Promise<void> {
       clearDisplay();
       setStatus('No matching words found.');
     }
+    void showSimilarWords(suggestFor, searchId);
     return;
   }
 
@@ -1144,6 +1193,7 @@ async function handleInput(rawQuery: string): Promise<void> {
   const primary = sorted[0];
 
   setStatus(`Searching "${sorted.join(' + ')}"…`);
+  void showSimilarWords(suggestFor, searchId);
 
   // Launch all fetches in parallel immediately; use primary result first
   const fetchPromises = new Map(sorted.map((lemma) => [lemma, fetchLemmaFiles(lemma, idx!)]));

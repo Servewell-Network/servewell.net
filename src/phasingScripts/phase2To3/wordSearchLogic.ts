@@ -163,6 +163,25 @@ export function bestMatchCount(texts: readonly string[], patterns: readonly RegE
   return Math.max(0, ...texts.map(text => patterns.filter(pattern => pattern.test(text)).length));
 }
 
+export interface SimilarWords { typed: string; similar: string[] }
+
+/**
+ * Similar words for the typed words, to suggest under the search box. `words` pairs each typed word with the word
+ * study it was resolved to, if any; the typed form is tried first ("dimly" before "darken").
+ */
+export function suggestSimilarWords(words: readonly { typed: string; lemma?: string }[], index: Record<string, string[]>): SimilarWords[] {
+  const typed = new Set(words.flatMap(word => [word.typed.toLowerCase(), word.lemma ?? '']));
+  const found = words.flatMap(({ typed: token, lemma }) => {
+    const lower = token.toLowerCase();
+    const base = simplelemmatize(lower);
+    const key = [lower, base, base.replace(/e$/, ''), lemma ?? ''].find(form => Object.hasOwn(index, form));
+    const similar = key === undefined ? [] : index[key].filter(word => !typed.has(word));
+    return similar.length ? [{ typed: token, similar }] : [];
+  });
+  // With several words there is room for only a few suggestions each.
+  return found.length > 1 ? found.slice(0, 3).map(entry => ({ ...entry, similar: entry.similar.slice(0, 3) })) : found;
+}
+
 export interface ShownText { text: string; label?: 'Majority' | 'Eclectic' }
 
 /**

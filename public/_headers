@@ -4,6 +4,8 @@
   Access-Control-Allow-Origin: https://words.servewell.net
 /_majority_text.json
   Access-Control-Allow-Origin: https://words.servewell.net
+/_similar_words.json
+  Access-Control-Allow-Origin: https://words.servewell.net
 /_trad_index.json
   Access-Control-Allow-Origin: https://words.servewell.net
 
