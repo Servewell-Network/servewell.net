@@ -285,7 +285,7 @@
     },
     'need-concordance-word-studies': {
       title: 'Concordance word studies',
-      content: '<p><strong>Value</strong><br>One of the best ways to discover the meaning of a word is to look at the different places where it is used across the full corpus.</p><p><strong>Status</strong><br>Stable</p><p><strong>Steps</strong><br>Click any word token in a chapter page to open its popover. Click &ldquo;All occurrences&rdquo; to open a word study page listing every verse where that original word appears. Each occurrence shows the verse reference and both the literal and traditional renderings in context.</p>'
+      content: '<p><strong>Value</strong><br>One of the best ways to discover the meaning of a word is to look at the different places where it is used across the full corpus.</p><p><strong>Status</strong><br>Stable</p><p><strong>Steps</strong><br>Click any word token in a chapter page to open its popover. Click the link next to &ldquo;Root&rdquo; to open a word study page listing every verse where that original word appears. Each occurrence shows the verse reference and both the literal and traditional renderings in context.</p>'
     },
     'need-improved-search': {
       title: 'Improved search',
@@ -325,7 +325,7 @@
     },
     'need-word-dictionary': {
       title: 'Dictionary on word study pages',
-      content: '<p><strong>Value</strong><br>Shows what the original Hebrew, Aramaic, or Greek word means, and which verses use it in each sense, right where you can read those verses.</p><p><strong>Status</strong><br>Experimental. A few very common Hebrew words do not have an entry yet.</p><p><strong>Steps to use</strong><br>Open any <a href="https://words.servewell.net/grace">word study page</a> and open &ldquo;Dictionary&rdquo; near the top. The most common meaning comes first. Open the verses under a meaning to read them. The definitions are adapted from the dictionaries of the United Bible Societies; see <a href="/about#sources">Sources</a>.</p>'
+      content: '<p><strong>Value</strong><br>Shows what the original Hebrew, Aramaic, or Greek word means, and which verses use it in each sense, right where you can read those verses.</p><p><strong>Status</strong><br>Experimental. Some very common Hebrew words, such as &ldquo;all&rdquo;, &ldquo;for&rdquo;, and &ldquo;not&rdquo;, and most prefixes and endings, have no Dictionary box yet.</p><p><strong>Steps to use</strong><br>Open any <a href="https://words.servewell.net/grace">word study page</a> and open &ldquo;Dictionary&rdquo; near the top. The most common meaning comes first. Open the verses under a meaning to read them. The definitions are adapted from the dictionaries of the United Bible Societies; see <a href="/about#sources">Sources</a>.</p>'
     },
     'need-word-study-groupings': {
       title: 'Word study groupings',

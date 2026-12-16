@@ -874,13 +874,16 @@ function renderWordMetadata(metadataEntries: MetadataEntry[]): string {
     .map(({ label, value }) => ({ label, value: value === undefined ? '' : String(value).trim() }))
     .filter(({ value }) => value.length > 0);
   const grammarCode = rows.find(r => r.label === 'Grammar Code')?.value;
+  // The word's study page has no row of its own: the Root value links to it.
+  const studyPage = rows.find(r => r.label === 'Occurrences')?.value;
   const rowsHtml = rows
+    .filter(({ label }) => label !== 'Occurrences')
     .map(
       ({ label, value }) => {
         let valueHtml: string;
-        if (label === 'Occurrences') {
+        if (label === 'Root' && studyPage) {
           const fragment = grammarCode ? `#grammar=${encodeURIComponent(grammarCode)}` : '';
-          valueHtml = `<a href="https://words.servewell.net/${escapeHtmlAttribute(value)}${escapeHtmlAttribute(fragment)}" class="word-meta-link">See all instances</a>`;
+          valueHtml = `<a href="https://words.servewell.net/${escapeHtmlAttribute(studyPage)}${escapeHtmlAttribute(fragment)}" class="word-meta-link">${escapeHtml(value)}</a>`;
         } else {
           valueHtml = escapeHtml(value);
         }
@@ -986,7 +989,9 @@ function renderSharedWordPopoverScript(): string {
     '    metaList.textContent = "";',
     '    var gcEntry = entries.find(function(e) { return e.label === "Grammar Code"; });',
     '    var grammarCode = gcEntry ? gcEntry.value : null;',
+    '    var studyEntry = entries.find(function(e) { return e.label === "Occurrences"; });',
     '    for (const entry of entries) {',
+    '      if (entry === studyEntry) continue;',
     '      const row = document.createElement("span");',
     '      row.className = "word-meta-row";',
     '      const label = document.createElement("span");',
@@ -994,7 +999,7 @@ function renderSharedWordPopoverScript(): string {
     '      label.textContent = entry.label;',
     '      const value = document.createElement("span");',
     '      value.className = "word-meta-value";',
-    '      if (entry.label === "Occurrences") {',
+    '      if (entry.label === "Root" && studyEntry) {',
     '        const link = document.createElement("a");',
     '        var pathParts = window.location.pathname.split("/");',
     '        var bookName = pathParts.length >= 3 ? decodeURIComponent(pathParts[2]).replace(/-/g, " ") : "";',
@@ -1002,8 +1007,8 @@ function renderSharedWordPopoverScript(): string {
     '        if (grammarCode) fragment += "grammar=" + encodeURIComponent(grammarCode) + "&";',
     '        if (bookName) fragment += "document=" + encodeURIComponent(bookName);',
     '        fragment = fragment.replace(/[&#]+$/, "");',
-    '        link.href = "https://words.servewell.net/" + encodeURIComponent(entry.value) + fragment;',
-    '        link.textContent = "See all instances";',
+    '        link.href = "https://words.servewell.net/" + encodeURIComponent(studyEntry.value) + fragment;',
+    '        link.textContent = entry.value;',
     '        link.className = "word-meta-link";',
     '        value.appendChild(link);',
     '      } else if (entry.label === "Source") {',
