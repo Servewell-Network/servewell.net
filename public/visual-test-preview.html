@@ -201,8 +201,13 @@
 					{ type: 'page', title: `${label}: About - Wide`, path: '/about', width: 1220, height: 600 },
 					{ type: 'page', title: `${label}: About - Narrow`, path: '/about', width: 375, height: 600 },
 					{ type: 'page', title: `${label}: Genesis 1`, path: '/-/Genesis/1', width: 1220, height: 600 },
-					{ type: 'page', title: `${label}: Malachi 4:6`, path: '/-/Malachi/4#6', width: 1220, height: 600 },
-					{ type: 'page', title: `${label}: Matthew 1`, path: '/-/Matthew/1', width: 1220, height: 600 },
+					// "Both" first, so the next slide checks switching back and leaves the default on.
+					{ type: 'page', title: `${label}: Matthew 5:44 - Both (gray ⟦ ⟧ and "heavenly")`, path: '/-/Matthew/5#44', width: 1220, height: 600, actions: [
+						{ selector: 'input[data-setting="nt-text"][value="both"]', event: 'check' }
+					] },
+					{ type: 'page', title: `${label}: Matthew 5:44 - Eclectic (no gray, no ⟦ ⟧)`, path: '/-/Matthew/5#44', width: 1220, height: 600, actions: [
+						{ selector: 'input[data-setting="nt-text"][value="early"]', event: 'check' }
+					] },
 					{ type: 'page', title: `${label}: Revelation 22:2`, path: '/-/Revelation/22#2', width: 1220, height: 600 }
 				];
 			}
