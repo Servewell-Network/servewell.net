@@ -1094,7 +1094,9 @@ let totalInstances = 0;
 
 for (const [fileName, data] of wordFileData) {
   const related = relatedFilesMap.get(fileName) ?? [];
-  const crossRefs = crossRefsMap.get(fileName) ?? [];
+  // "Loosely Related Pages" leaves out what "Closely Related Pages" already lists, and the page itself.
+  const listed = new Set([fileName, ...(relatedFilesMap.get(fileName) ?? []).map(related => related.fileName)]);
+  const crossRefs = (crossRefsMap.get(fileName) ?? []).filter(ref => !listed.has(ref.fileName));
 
   // True total instances from running counts
   let fileTotalInstances = 0;

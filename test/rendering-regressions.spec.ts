@@ -73,13 +73,20 @@ describe('original words on word study pages', () => {
     expect(word('youth').relatedFiles[0]).toMatchObject({ fileName: 'youth_2', lemma: 'נְעוּרִים'.normalize(), translit: 'na.ur' });
   });
 
-  it('gives every link under "Related pages" a transliteration', () => {
+  it('gives every related page a transliteration and lists it once', () => {
     const folder = path.join(root, 'src/json-Phase2/words');
     const missing: string[] = [];
+    const repeated: string[] = [];
     for (const file of fs.readdirSync(folder).filter(name => name.endsWith('.json') && !name.startsWith('_'))) {
       const word = JSON.parse(fs.readFileSync(path.join(folder, file), 'utf8'));
-      for (const link of [...(word.relatedFiles ?? []), ...(word.crossRefs ?? [])]) if (!link.translit) missing.push(`${file} → ${link.fileName}`);
+      const seen = new Set([file.replace('.json', '')]);
+      for (const link of [...(word.relatedFiles ?? []), ...(word.crossRefs ?? [])]) {
+        if (!link.translit) missing.push(`${file} → ${link.fileName}`);
+        if (seen.has(link.fileName)) repeated.push(`${file} → ${link.fileName}`);
+        seen.add(link.fileName);
+      }
     }
     expect(missing).toEqual([]);
+    expect(repeated).toEqual([]);
   });
 });
