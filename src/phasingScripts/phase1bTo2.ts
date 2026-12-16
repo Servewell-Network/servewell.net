@@ -237,6 +237,9 @@ let uniquelyAlignedWords = 0;
 let unresolvedWords = 0;
 let noneAssignedWords = 0;
 let bsbSupplementMap: BsbSupplementMap = {};
+// Verses of the BSB whose original words are in another verse of our source.
+const VERSES_NUMBERED_DIFFERENTLY: Record<string, string> = { '2 Corinthians 13:14': '13' };
+
 const TEXT_COLUMNS_BESIDE_ENGLISH = [BsbWord.Hdg, BsbWord.Crossref, BsbWord.Par, BsbWord.Space, BsbWord.begQ, BsbWord.pnc, BsbWord.endQ, BsbWord.footnotes, BsbWord.EndText];
 
 interface Punctuation {
@@ -334,7 +337,9 @@ async function processBSBFile(fileName: string) {
                 });
             }
             currentVerse = verse;
-            currentVerseData = currentChapterData.SnippetsAndExplanations.find(snippet => snippet.SnippetNumber === parseFloat(verse));
+            const verseInSource = VERSES_NUMBERED_DIFFERENTLY[currentVerseId] ?? verse;
+            currentVerseData = currentChapterData.SnippetsAndExplanations.find(snippet => snippet.SnippetNumber === parseFloat(verseInSource));
+            if (!currentVerseData) console.warn(`\nWarning: ${currentVerseId} is not in the original-language source, so its English is left out`);
             currentVerseFirstHebSort = null;
             currentVerseFirstGreekSort = null;
             currentTraditionalSnippetData = currentVerseData;

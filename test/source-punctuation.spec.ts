@@ -33,6 +33,10 @@ describe('traditional text from rows without English words', () => {
     expect(heading('19-Psa/Psa042.traditional.tsv', 'Psa42:0')).toBe('BOOK II\\nPsalms 42–72\\nAs the Deer Pants for the Water');
   });
 
+  it('has the closing blessing of 2 Corinthians, whose Greek is in 13:13 of our source', () => {
+    expect(verseText('47-2Co/2Co013.traditional.tsv', '2Co13:13')).toBe('All the saints send you greetings. The grace of the Lord Jesus Christ, and the love of God, and the fellowship of the Holy Spirit [be] with all of you.');
+  });
+
   it('closes every bracket and parenthesis it opens', () => {
     const pairs: Record<string, string> = { '(': ')', '[': ']', '{': '}' };
     const offenders: string[] = [];
