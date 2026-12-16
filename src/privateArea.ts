@@ -1,4 +1,5 @@
 const privateHead = `<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/js/early-theme.js"></script>
 <style>
 body { margin: 0; font-family: sans-serif; font-size: 1.125rem; line-height: 1.5; color: var(--fg, #24292f); background: var(--bg, #fff); }
 main { max-width: 42rem; margin: 2.25rem auto; padding: 0 1.25rem; }

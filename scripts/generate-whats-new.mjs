@@ -123,6 +123,7 @@ function buildPage(sections) {
 \t\t<meta charset="UTF-8" />
 \t\t<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 \t\t<title>What's New | ServeWell.Net</title>
+\t\t<script src="/js/early-theme.js"></script>
 \t\t<meta name="description" content="Recent changes to ServeWell.Net" />
 \t\t<style>
 \t\t\tbody {
