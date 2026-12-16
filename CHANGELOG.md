@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.1.27](https://github.com/Servewell-Network/servewell.net/compare/v0.1.26...v0.1.27) (2026-12-16)
+
+
+### Bug Fixes
+
+* pages like Features and About no longer flash white in dark mode ([f3f4752](https://github.com/Servewell-Network/servewell.net/commit/f3f47523667998565f6a92356a61842ae6e2d0b8))
+
 ## [0.1.26](https://github.com/Servewell-Network/servewell.net/compare/v0.1.25...v0.1.26) (2026-12-16)
 
 
