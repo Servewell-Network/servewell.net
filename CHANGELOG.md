@@ -2,6 +2,19 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.1.25](https://github.com/Servewell-Network/servewell.net/compare/v0.1.24...v0.1.25) (2026-12-16)
+
+
+### Features
+
+* choose the New Testament text: Eclectic (early), Majority (common), or both ([ac0eaf4](https://github.com/Servewell-Network/servewell.net/commit/ac0eaf4d61034ce219e3cf39c39c7bae64e77ab9))
+
+
+### Bug Fixes
+
+* **bible:** 2 Corinthians ends with its closing blessing again (13:14) ([66da0b4](https://github.com/Servewell-Network/servewell.net/commit/66da0b40acc61a8bb17f90d60550cc371d7f01e7))
+* **bible:** restore missing punctuation, headings, and footnotes in the Traditional text ([dc10dbc](https://github.com/Servewell-Network/servewell.net/commit/dc10dbc8b37b8a639f210b35a99922403fd3a85f))
+
 ## [0.1.24](https://github.com/Servewell-Network/servewell.net/compare/v0.1.23...v0.1.24) (2026-12-15)
 
 ## [0.1.23](https://github.com/Servewell-Network/servewell.net/compare/v0.1.22...v0.1.23) (2026-12-15)
