@@ -16,6 +16,7 @@ import { getFormTemplate } from './contacts/templates';
 import { readContactsSnapshot } from './contacts/snapshot';
 import { readContactsExport } from './contacts/export';
 import { acquireContactReservation, heartbeatContactReservation, releaseContactReservation } from './contacts/reservations';
+import { handleSiteReview, recordSiteHistory } from './siteReview';
 
 type AuthDbEnv = Env & {
 	AUTH_DB?: D1Database;
@@ -24,6 +25,8 @@ type AuthDbEnv = Env & {
 	AUTH_DEVELOPER_EMAILS?: string;
 	AUTH_MODERATOR_EMAILS?: string;
 	RESEND_API_KEY?: string;
+	SITE_REVIEW_CF_TOKEN?: string;
+	SITE_REVIEW_KEY?: string;
 };
 
 const MAGIC_LINK_TTL_MS = 15 * 60 * 1000;
@@ -199,6 +202,7 @@ export default {
 		if (url.pathname === '/my' || url.pathname.startsWith('/my/')) {
 			return handlePrivateArea(request, env as AuthDbEnv, url);
 		}
+		if (method === 'GET' && url.pathname === '/api/site-review') return handleSiteReview(request, env as AuthDbEnv, url);
 		if (url.pathname === '/api/my' || url.pathname.startsWith('/api/my/')) {
 			const user = await requireAuthUser(request, env as AuthDbEnv);
 			if (user && (url.pathname === '/api/my/contacts' || url.pathname.startsWith('/api/my/contacts/'))) {
@@ -419,11 +423,20 @@ export default {
 		return env.ASSETS.fetch(request);
 	},
 
-	async scheduled(_event, env, _ctx): Promise<void> {
+	async scheduled(event, env, _ctx): Promise<void> {
 		const authEnv = env as AuthDbEnv;
 		await runNotificationSweep(authEnv);
 		await runChapterHealthCheck(authEnv);
 		if (authEnv.AUTH_DB) await purgeExpiredContactTrash(authEnv.AUTH_DB);
+		// Once a day, at the first run after 02:00 UTC, when yesterday's totals are complete.
+		const time = new Date(event.scheduledTime);
+		if (time.getUTCHours() === 2 && time.getUTCMinutes() < 5) {
+			try {
+				await recordSiteHistory(authEnv, event.scheduledTime);
+			} catch (error) {
+				console.error('[site-review] could not record the daily totals:', error);
+			}
+		}
 	},
 } satisfies ExportedHandler<Env>;
 

@@ -1,8 +1,9 @@
 name: Bible upstream update
 
 # Quarterly: download the latest STEPBible-Data files, BSB and MSB tables, and UBS dictionaries, merge upstream changes into bible/,
-# open a pull request with the report, and email the result (good or bad).
-# Setup (repository settings): secret RESEND_API_KEY; variable UPSTREAM_REPORT_EMAIL (recipient);
+# open a pull request with the report, and email the result (good or bad) with a retrospective of the quarter: use, people,
+# cost, storage, speed, and security. This repository is public, so the retrospective goes only into the email.
+# Setup (docs/quarterly-review.md): secrets RESEND_API_KEY and SITE_REVIEW_KEY; variable UPSTREAM_REPORT_EMAIL (recipient);
 # Actions > General > "Allow GitHub Actions to create and approve pull requests" must be enabled.
 on:
   schedule:
@@ -33,6 +34,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 0 # the retrospective compares packages with the start of the quarter
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -73,6 +75,15 @@ jobs:
             ${{ steps.update.outputs.report }}
           if-no-files-found: ignore
 
+      - name: Write the retrospective
+        if: always()
+        continue-on-error: true
+        env:
+          SITE_REVIEW_KEY: ${{ secrets.SITE_REVIEW_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+          RETROSPECTIVE_FILE: ${{ runner.temp }}/retrospective.md
+        run: node scripts/quarterly-retrospective.mjs
+
       - name: Email result
         if: always()
         env:
@@ -82,6 +93,7 @@ jobs:
           CHANGED: ${{ steps.update.outputs.changed }}
           REVIEW_ITEMS: ${{ steps.update.outputs.review_items }}
           REPORT_FILE: ${{ steps.update.outputs.report }}
+          RETROSPECTIVE_FILE: ${{ runner.temp }}/retrospective.md
           PR_URL: ${{ steps.pr.outputs.url }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: node scripts/send-upstream-report-email.mjs

@@ -72,6 +72,7 @@ This file is the canonical project guidance for architecture, modularity, and sa
 - Word definitions: `bible/definitions/` (its own license, CC BY-SA 4.0), imported and merged by `src/phasingScripts/canonical/importDefinitions.ts`, read by `src/phasingScripts/wordDefinitions.ts`, shown by `wordPageEntry.ts`
 - Search data: `src/phasingScripts/generateWordStudyJson.ts` writes `public/_word_index.json`, `_trad_index.json`, and `_majority_text.json` (verses whose Majority text differs); `src/phasingScripts/generateSimilarWords.ts` writes `_similar_words.json` ("Try also") from `bible/word-choices.tsv`, the STEPBible lexicons, and `bible/compared-words.tsv` if present
 - Upstream refresh workflow: `src/phasingScripts/canonical/upstreamUpdate.ts`, `upstreamMerge.ts`, `applyUpstreamReview.ts`, `.github/workflows/bible-upstream-update.yml`, `bible/upstream/REVIEWING.md`
+- Quarterly retrospective: `src/siteReview.ts` (saves daily totals, answers `/api/site-review`), `scripts/quarterly-retrospective.mjs` (writes it), `scripts/send-upstream-report-email.mjs` (sends it), explained in `docs/quarterly-review.md`
 - Upstream source parsing logic: `src/phasingScripts/phase1aTo2.ts`, `src/phasingScripts/phase1bTo2.ts`
 - Review tooling and supplement management: `src/phasingScripts/generateAlignmentDoubleCheck.ts`, `src/phasingScripts/applyAlignmentReviewSelections.ts`
 - Rendering/generation: `src/phasingScripts/phase2To3.ts`, `src/phasingScripts/phase2To3/*`

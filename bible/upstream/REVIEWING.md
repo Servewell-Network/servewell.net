@@ -1,6 +1,6 @@
 # Reviewing An Upstream Update
 
-Every quarter, `.github/workflows/bible-upstream-update.yml` runs `npm run upstream:update`. If STEPBible-Data, the BSB or MSB tables, or the UBS dictionaries changed, it opens a pull request named "Bible upstream update YYYY-MM-DD" and emails the report. Nothing reaches the site until that pull request is merged and you deploy with `npm run pre-deploy`.
+Every quarter, `.github/workflows/bible-upstream-update.yml` runs `npm run upstream:update`. If STEPBible-Data, the BSB or MSB tables, or the UBS dictionaries changed, it opens a pull request named "Bible upstream update YYYY-MM-DD" and emails the report, along with a retrospective of the quarter (see `docs/quarterly-review.md`). Nothing reaches the site until that pull request is merged and you deploy with `npm run pre-deploy`.
 
 ## What was already applied
 
