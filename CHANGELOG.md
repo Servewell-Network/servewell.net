@@ -2,6 +2,21 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.1.28](https://github.com/Servewell-Network/servewell.net/compare/v0.1.27...v0.1.28) (2026-12-16)
+
+
+### Features
+
+* dictionary on word study pages ([13270b2](https://github.com/Servewell-Network/servewell.net/commit/13270b2ad974a5f65e243bd3d65eee32403c8441))
+* the Root in a word popover links to its word study page ([b91ff86](https://github.com/Servewell-Network/servewell.net/commit/b91ff8665ea1b556d5564a057d0b7412f0a991c2))
+* word study pages link to the other pages for the same Strong's number, with counts ([1b7edf8](https://github.com/Servewell-Network/servewell.net/commit/1b7edf82f58312ddcdedece1c51c6713da78c4ee))
+
+
+### Bug Fixes
+
+* missing or odd transliterations on word study pages ([3b56b4b](https://github.com/Servewell-Network/servewell.net/commit/3b56b4b9dec10b443d9b32f9aaccfce2e97d38ea))
+* word study pages no longer list the same related page twice ([4fd61b0](https://github.com/Servewell-Network/servewell.net/commit/4fd61b0121e335ad22c0e1e72ea8c8dbb9fd576d))
+
 ## [0.1.27](https://github.com/Servewell-Network/servewell.net/compare/v0.1.26...v0.1.27) (2026-12-16)
 
 
