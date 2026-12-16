@@ -495,12 +495,30 @@
       mergedSlotCount: sorted.length
     };
   }
-  function renderFooter(overflow, relatedFiles, crossRefs, meta) {
-    const anchorHtml = relatedFiles?.length || crossRefs?.length ? `<span id="ws-related-anchor"></span>` : "";
+  function renderSameNumberLine(sameNumber) {
+    if (!sameNumber) return "";
+    const links = sameNumber.pages.map((page) => `${wordLink(page.fileName, page.rootTranslation ?? page.wordKey)} (${page.totalInstances.toLocaleString()})`);
+    return `<p class="ws-meta-stats ws-same-number">${esc(sameNumber.number)} has ${sameNumber.totalInstances.toLocaleString()} in all. See also: ${links.join(", ")}</p>`;
+  }
+  function renderFooter(overflow, relatedFiles, allCrossRefs, meta, sameNumber) {
+    const sameNumberFiles = new Set(sameNumber?.pages.map((page) => page.fileName));
+    const crossRefs = allCrossRefs?.filter((ref) => !sameNumberFiles.has(ref.fileName));
+    const anchorHtml = relatedFiles?.length || crossRefs?.length || sameNumber ? `<span id="ws-related-anchor"></span>` : "";
     const parts = [];
     if (overflow && Object.keys(overflow).length > 0) {
       const items = Object.entries(overflow).map(([fn, info]) => `<li>${wordLink(fn, info.label)}</li>`).join("");
       parts.push(`<section class="ws-overflow-links"><h2>More Instances</h2><ul>${items}</ul></section>`);
+    }
+    const closelyRelated = new Set(relatedFiles?.map((related) => related.fileName));
+    const numberPages = sameNumber?.pages.filter((page) => !closelyRelated.has(page.fileName)) ?? [];
+    if (sameNumber && numberPages.length) {
+      const items = numberPages.map((r) => {
+        const label = `${r.rootTranslation ?? r.wordKey}${r.translit ? ` \u2014 ${r.translit}` : ""} (${r.lang}, ${r.strongsId})`;
+        return `<li>${wordLink(r.fileName, label)}, ${r.totalInstances.toLocaleString()} instance${r.totalInstances === 1 ? "" : "s"}</li>`;
+      }).join("");
+      parts.push(
+        `<section class="ws-same-number-pages"><h2>Pages with the Same Strong\u2019s Number</h2><p class="ws-section-desc">Other pages for ${esc(sameNumber.number)}, where it has a different primary English translation</p><ul>${items}</ul></section>`
+      );
     }
     if (relatedFiles?.length) {
       const selfLabel = meta.rootTranslation ? `${meta.rootTranslation}${meta.transliteration ? ` \u2014 ${meta.transliteration}` : ""} (${meta.lang}, ${meta.strongsId})` : `${meta.wordKey}${meta.transliteration ? ` \u2014 ${meta.transliteration}` : ""} (${meta.lang}, ${meta.strongsId})`;
@@ -619,10 +637,10 @@
     const displayWord = (meta.rootTranslation ?? meta.wordKey).toUpperCase();
     const hasAnyCollapse = meta.totalInstances > 30 && Object.values(data.ancientWord.slots).some((s) => Object.values(s.translations).some((t) => t.totalInstances > 5));
     const { html: slotsHtml, mergedSlotCount } = renderSlotsSection(data.ancientWord.slots, meta.totalInstances);
-    const footer = renderFooter(data.ancientWord.overflow, data.relatedFiles, data.crossRefs, meta);
+    const footer = renderFooter(data.ancientWord.overflow, data.relatedFiles, data.crossRefs, meta, data.sameNumber);
     let seeAlsoHref = "";
-    if (isMultiPage) {
-      if (hasRelatedSection) {
+    if (isMultiPage || data.sameNumber) {
+      if (hasRelatedSection || meta.fileNumber === 1) {
         seeAlsoHref = "#ws-related-anchor";
       } else {
         const primaryPath = location.pathname.replace(/_\d+$/, "");
@@ -642,6 +660,7 @@
       seeAlsoHtml,
       renderDictionary(data.meanings, meta.lang),
       `<p class="ws-meta-stats">${meta.totalInstances.toLocaleString()} total instance${meta.totalInstances === 1 ? "" : "s"} \xB7 ${mergedSlotCount} grammar slot${mergedSlotCount === 1 ? "" : "s"}${expandBtn}</p>`,
+      renderSameNumberLine(data.sameNumber),
       renderGroupByControl(),
       `<div id="ws-slots">${slotsHtml}</div>`,
       footer

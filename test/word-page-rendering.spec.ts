@@ -1,7 +1,7 @@
 // @vitest-environment node
 
 import { describe, expect, it } from 'vitest';
-import { renderByDocument, renderSlotsSection } from '../src/phasingScripts/phase2To3/wordPageEntry';
+import { renderByDocument, renderFooter, renderSameNumberLine, renderSlotsSection } from '../src/phasingScripts/phase2To3/wordPageEntry';
 
 type Instance = { ref: string; lit: string; trad: string; litTargetOccurrence?: number };
 
@@ -74,5 +74,28 @@ describe('word study document rendering', () => {
     const secondLiteral = secondInstance.match(/<p class="ws-lit">(.*?)<\/p>/)?.[1] ?? '';
     expect((secondLiteral.match(/class="ws-target"/g) ?? []).length).toBe(1);
     expect(secondLiteral).toContain('AND THE <mark class="ws-target">THRESHOLD</mark> ONE');
+  });
+});
+
+describe("pages for the same Strong's number", () => {
+  const page = (fileName: string, rootTranslation: string, totalInstances: number) =>
+    ({ fileName, wordKey: fileName, strongsId: 'H5945', lang: 'Hebrew', lemma: 'עֶלְיוֹן', rootTranslation, translit: 'el.yon', totalInstances });
+  const sameNumber = { number: 'H5945', totalInstances: 1053, pages: [page('most', 'Most High', 1030), page('upper_2', 'Upper', 3)] };
+  const meta = { wordKey: 'high', fileNumber: 2, strongsId: 'H5945', lang: 'Hebrew', lemma: 'עֶלְיוֹן', totalInstances: 20, totalSlots: 4 };
+
+  it('says how many there are in all and links the other pages', () => {
+    const html = renderSameNumberLine(sameNumber);
+    expect(html.replace(/<[^>]+>/g, '')).toBe('H5945 has 1,053 in all. See also: Most High (1,030), Upper (3)');
+    expect(html).toContain('href="https://words.servewell.net/upper_2"');
+    expect(renderSameNumberLine(undefined)).toBe('');
+  });
+
+  it('lists each page once at the bottom', () => {
+    const html = renderFooter(undefined, undefined, [page('most', 'Most High', 1030), page('great_11', 'great', 5)], meta, sameNumber);
+    expect(html).toContain('ws-related-anchor');
+    expect(html).toContain('Same Strong’s Number');
+    expect(html.match(/\/most"/g)).toHaveLength(1);
+    expect(html).toContain('/great_11"');
+    expect(renderFooter(undefined, [page('most', 'Most High', 1030), page('upper_2', 'Upper', 3)], undefined, meta, sameNumber)).not.toContain('Same Strong’s Number');
   });
 });

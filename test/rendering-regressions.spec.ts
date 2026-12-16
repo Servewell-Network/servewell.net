@@ -73,6 +73,15 @@ describe('original words on word study pages', () => {
     expect(word('youth').relatedFiles[0]).toMatchObject({ fileName: 'youth_2', lemma: 'נְעוּרִים'.normalize(), translit: 'na.ur' });
   });
 
+  it("counts every page of a Strong's number that has several", () => {
+    const word = (name: string) => JSON.parse(fs.readFileSync(path.join(root, `src/json-Phase2/words/${name}.json`), 'utf8'));
+    const pages = (name: string) => word(name).sameNumber.pages.map((page: { fileName: string; totalInstances: number }) => [page.fileName, page.totalInstances]);
+    expect(word('high_2').sameNumber).toMatchObject({ number: 'H5945', totalInstances: 53 });
+    expect(pages('high_2')).toEqual([['most', 30], ['upper_2', 3]]);
+    expect(pages('upper_2')).toEqual([['most', 30], ['high_2', 20]]);
+    expect(word('grace').sameNumber).toBeUndefined();
+  });
+
   it('gives every related page a transliteration and lists it once', () => {
     const folder = path.join(root, 'src/json-Phase2/words');
     const missing: string[] = [];

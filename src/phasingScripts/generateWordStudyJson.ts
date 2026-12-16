@@ -1092,17 +1092,36 @@ let fileCount = 0;
 let overflowFileCount = 0;
 let totalInstances = 0;
 
+// One Strong's number can have several pages, because its main English meaning differs by sense or verse.
+// Each of those pages lists the others, with their counts.
+const instancesIn = (fileName: string, data: WordFileAcc) =>
+  [...data.slots.keys()].reduce((total, code) => total + (grammarRunningCounts.get(`${fileName}::${code}`) ?? 0), 0);
+const plainNumber = (strongsId: string) => strongsId.replace(/[A-Za-z\s]+$/, '');
+const pagesByNumber = new Map<string, Array<{ fileName: string; wordKey: string; strongsId: string; lang: string; lemma: string; rootTranslation?: string; translit?: string; totalInstances: number }>>();
+for (const [fileName, data] of wordFileData) {
+  const number = plainNumber(data.strongsId);
+  pagesByNumber.set(number, [...(pagesByNumber.get(number) ?? []), {
+    fileName, wordKey: data.wordKey, strongsId: data.strongsId, lang: data.lang, lemma: data.lemmaScript,
+    ...(data.rootTranslation ? { rootTranslation: data.rootTranslation } : {}),
+    ...(data.transliteration ? { translit: data.transliteration } : {}),
+    totalInstances: instancesIn(fileName, data),
+  }]);
+}
+for (const pages of pagesByNumber.values()) pages.sort((a, b) => b.totalInstances - a.totalInstances || a.fileName.localeCompare(b.fileName));
+
 for (const [fileName, data] of wordFileData) {
   const related = relatedFilesMap.get(fileName) ?? [];
+  const number = plainNumber(data.strongsId);
+  const numberPages = pagesByNumber.get(number)!;
+  const sameNumber = numberPages.length > 1
+    ? { number, totalInstances: numberPages.reduce((total, page) => total + page.totalInstances, 0), pages: numberPages.filter(page => page.fileName !== fileName) }
+    : undefined;
   // "Loosely Related Pages" leaves out what "Closely Related Pages" already lists, and the page itself.
   const listed = new Set([fileName, ...(relatedFilesMap.get(fileName) ?? []).map(related => related.fileName)]);
   const crossRefs = (crossRefsMap.get(fileName) ?? []).filter(ref => !listed.has(ref.fileName));
 
   // True total instances from running counts
-  let fileTotalInstances = 0;
-  for (const [grammarCode] of data.slots) {
-    fileTotalInstances += grammarRunningCounts.get(`${fileName}::${grammarCode}`) ?? 0;
-  }
+  const fileTotalInstances = instancesIn(fileName, data);
 
   const strongsIds = lemmaToStrongsIds.get(data.wordKey) ?? [data.strongsId];
   const fileNumber = strongsIds.indexOf(data.strongsId) + 1;
@@ -1204,6 +1223,7 @@ for (const [fileName, data] of wordFileData) {
   const output = {
     ...(related.length > 0 ? { relatedFiles: related } : {}),
     ...(crossRefs.length > 0 ? { crossRefs } : {}),
+    ...(sameNumber ? { sameNumber } : {}),
     ...(wordMeanings ? { meanings: wordMeanings } : {}),
     ancientWord: {
       _meta: {

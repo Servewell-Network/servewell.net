@@ -35,8 +35,10 @@ interface AncientWordOut {
 }
 interface RelatedEntry { fileName: string; strongsId: string; lang: string; lemma: string; rootTranslation?: string; translit?: string; }
 interface CrossRefEntry { fileName: string; wordKey: string; strongsId: string; lang: string; lemma: string; rootTranslation?: string; translit?: string; }
+/** The other pages for the same Strong's number, and how often the number occurs on all of them together. */
+interface SameNumber { number: string; totalInstances: number; pages: Array<CrossRefEntry & { totalInstances: number }>; }
 interface Meaning { id: string; glosses: string[]; definition: string; refs: string[]; }
-interface MainWordFile { relatedFiles?: RelatedEntry[]; crossRefs?: CrossRefEntry[]; meanings?: Meaning[]; ancientWord: AncientWordOut; }
+interface MainWordFile { relatedFiles?: RelatedEntry[]; crossRefs?: CrossRefEntry[]; sameNumber?: SameNumber; meanings?: Meaning[]; ancientWord: AncientWordOut; }
 interface OverflowFile { type: 'overflow'; overflowFrom: string; label: string; ancientWord: AncientWordOut; }
 
 // ---------------------------------------------------------------------------
@@ -526,24 +528,51 @@ function renderSlotsSection(slots: Record<string, SlotOut>, fileTotal: number): 
   };
 }
 
-function renderFooter(
+/** "H5945 has 53 in all. See also: Most High (30), Upper (3)", under the count of a page that has only some of them. */
+export function renderSameNumberLine(sameNumber: SameNumber | undefined): string {
+  if (!sameNumber) return '';
+  const links = sameNumber.pages.map(page => `${wordLink(page.fileName, page.rootTranslation ?? page.wordKey)} (${page.totalInstances.toLocaleString()})`);
+  return `<p class="ws-meta-stats ws-same-number">${esc(sameNumber.number)} has ${sameNumber.totalInstances.toLocaleString()} in all. See also: ${links.join(', ')}</p>`;
+}
+
+export function renderFooter(
   overflow: Record<string, OverflowInfo> | undefined,
   relatedFiles: RelatedEntry[] | undefined,
-  crossRefs: CrossRefEntry[] | undefined,
+  allCrossRefs: CrossRefEntry[] | undefined,
   meta: MetaOut,
+  sameNumber?: SameNumber,
 ): string {
+  // Search uses all of crossRefs, so pages already listed under the same number are left out here, not in the data.
+  const sameNumberFiles = new Set(sameNumber?.pages.map(page => page.fileName));
+  const crossRefs = allCrossRefs?.filter(ref => !sameNumberFiles.has(ref.fileName));
   // The anchor is placed BEFORE the flex container so it is never a flex item.
   // If it were inside .ws-footer, it would be a zero-width flex child and the
   // column-gap would push the first visible section 2rem to the right while
   // any later section on its own wrapped row would start at position 0 —
   // causing the misalignment the user reported.
-  const anchorHtml = relatedFiles?.length || crossRefs?.length
+  const anchorHtml = relatedFiles?.length || crossRefs?.length || sameNumber
     ? `<span id="ws-related-anchor"></span>`
     : '';
   const parts: string[] = [];
   if (overflow && Object.keys(overflow).length > 0) {
     const items = Object.entries(overflow).map(([fn, info]) => `<li>${wordLink(fn, info.label)}</li>`).join('');
     parts.push(`<section class="ws-overflow-links"><h2>More Instances</h2><ul>${items}</ul></section>`);
+  }
+  // People who share a name and number, such as Zechariah, are already under "Closely Related Pages".
+  const closelyRelated = new Set(relatedFiles?.map(related => related.fileName));
+  const numberPages = sameNumber?.pages.filter(page => !closelyRelated.has(page.fileName)) ?? [];
+  if (sameNumber && numberPages.length) {
+    const items = numberPages.map(r => {
+      const label = `${r.rootTranslation ?? r.wordKey}${r.translit ? ` — ${r.translit}` : ''} (${r.lang}, ${r.strongsId})`;
+      return `<li>${wordLink(r.fileName, label)}, ${r.totalInstances.toLocaleString()} instance${r.totalInstances === 1 ? '' : 's'}</li>`;
+    }).join('');
+    parts.push(
+      `<section class="ws-same-number-pages">` +
+      `<h2>Pages with the Same Strong’s Number</h2>` +
+      `<p class="ws-section-desc">Other pages for ${esc(sameNumber.number)}, where it has a different primary English translation</p>` +
+      `<ul>${items}</ul>` +
+      `</section>`,
+    );
   }
   if (relatedFiles?.length) {
     // Build ordered list: self at position meta.fileNumber, others at their fileNumber.
@@ -700,13 +729,13 @@ function renderMain(data: MainWordFile, container: HTMLElement): void {
       Object.values(s.translations).some(t => t.totalInstances > 5));
 
   const { html: slotsHtml, mergedSlotCount } = renderSlotsSection(data.ancientWord.slots, meta.totalInstances);
-  const footer = renderFooter(data.ancientWord.overflow, data.relatedFiles, data.crossRefs, meta);
+  const footer = renderFooter(data.ancientWord.overflow, data.relatedFiles, data.crossRefs, meta, data.sameNumber);
 
   // "See also related pages" link — points to #ws-related-anchor on this page,
   // or on the primary page when we're on a secondary file (fileNumber > 1).
   let seeAlsoHref = '';
-  if (isMultiPage) {
-    if (hasRelatedSection) {
+  if (isMultiPage || data.sameNumber) {
+    if (hasRelatedSection || meta.fileNumber === 1) {
       seeAlsoHref = '#ws-related-anchor';
     } else {
       // Secondary page: derive primary page URL by stripping the _N suffix.
@@ -730,6 +759,7 @@ function renderMain(data: MainWordFile, container: HTMLElement): void {
     seeAlsoHtml,
     renderDictionary(data.meanings, meta.lang),
     `<p class="ws-meta-stats">${meta.totalInstances.toLocaleString()} total instance${meta.totalInstances === 1 ? '' : 's'} · ${mergedSlotCount} grammar slot${mergedSlotCount === 1 ? '' : 's'}${expandBtn}</p>`,
+    renderSameNumberLine(data.sameNumber),
     renderGroupByControl(),
     `<div id="ws-slots">${slotsHtml}</div>`,
     footer,
