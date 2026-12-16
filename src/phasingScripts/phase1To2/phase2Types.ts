@@ -35,6 +35,20 @@ export interface Morpheme { // unit of meaning = word or part of word
   "OccurrencesFile"?: string; // file name under /words/ for Strongs ID occurrences (set by generateWordStudyJson)
   "MeaningVariants"?: string[];
 }
+export interface MajorityWord { // a word of the Majority Text that the Traditional text does not have (bible/display/majority-text.tsv)
+    "Common": string; // as shown in the Majority (common) text
+    "Both"?: string; // as shown with both texts, in double brackets; absent when only the popover mentions it
+    "MorphemeId"?: string;
+    "ReverentCapital"?: boolean;
+    "Eclectic"?: string; // the words it stands in for, if any
+}
+export interface MajorityInfo {
+    "Replaced"?: boolean; // the Majority Text has other words here, or none
+    "Note"?: string; // "our words → Majority words", for the popover
+    "Common"?: string; // this word as shown in the Majority text, where only its punctuation differs
+    "Both"?: string; // the same, with both texts shown
+    "After"?: MajorityWord[]; // Majority words that follow this word
+}
 export interface EnglishWordInfo {
     "EnglishWord": string;
     "StrongsId"?: string; // once we know enough morpheme IDs, can remove this field
@@ -42,10 +56,12 @@ export interface EnglishWordInfo {
   "ResolvedOriginalMorphemeIds"?: string[]; // explicit resolved mappings when one traditional word maps to multiple literal morphemes
     "OriginalMorphemeIds"?: string[]; // candidate literal morphemes when one-to-one alignment is ambiguous
     "ReverentCapital"?: boolean; // capitalized only out of reverence; shown lowercase unless the reader turns reverential capitalization on (bible/display/reverent-capitals.tsv)
+    "Majority"?: MajorityInfo;
 }
 export interface EnglishInsertion {
     "InsertionType": 'Heading' | 'Cross Ref.' | 'Paragraph Start' | 'Space' | 'Footnotes' | 'End Text';
     'Text': string;
+    "MajorityFootnote"?: string; // a footnote's text where the Majority Text is shown; empty when nothing is left to say
 }
 export interface Snippet { // allows partial verses, plus 'verse' is misleading
   "SnippetId"?: string; // e.g., "Gen1:1" for verse, "Gen1:1a" for partial verse
@@ -54,6 +70,7 @@ export interface Snippet { // allows partial verses, plus 'verse' is misleading
   "PreceedingComment"?: string;
   "OriginalMorphemes": Morpheme[]
   "EnglishHeadingsAndWords": (EnglishWordInfo | EnglishInsertion)[];
+  "MajorityStart"?: MajorityWord[]; // Majority words before the first word of the verse
 }
 export interface Chapter {
   "DocumentOrBook": string; // e.g., "Genesis"

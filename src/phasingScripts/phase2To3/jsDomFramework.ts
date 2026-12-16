@@ -12,6 +12,7 @@ import { createDevTimeModule } from './createDevTimeModule';
 import { createTransliterationModule } from './createTransliterationModule';
 import { createReverentCapitalsModule } from './createReverentCapitalsModule';
 import { createSelectionControlModule } from './createSelectionControlModule';
+import { restoreNtText } from './createNtTextSetting';
 import { createWordSearchModule } from './createWordSearchModule';
 
 function isDemoRoute(pathname: string): boolean {
@@ -78,6 +79,7 @@ export function jsDomFramework() {
   registerShellListeners(delegator, shell, theme, modules);
 
   theme.restore();
+  restoreNtText();
   modules.render();
   modules.restoreFromStorage();
 

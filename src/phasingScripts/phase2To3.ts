@@ -2,7 +2,7 @@ console.info('Generate HTML pages from the untracked Phase2 JSON files');
 
 import fs from 'node:fs';
 import path from 'node:path';
-import type { Chapter, EnglishInsertion, EnglishWordInfo, Snippet } from './phase1To2/phase2Types';
+import type { Chapter, EnglishInsertion, EnglishWordInfo, MajorityInfo, MajorityWord, Snippet } from './phase1To2/phase2Types';
 import { makeHtmlBase } from './phase2To3/makeHtmlBase';
 import ancientDocNames from './phase1To2/ancientDocNames.json';
 
@@ -35,7 +35,9 @@ const METADATA_LABEL_TO_KEY: Record<string, string> = {
   'Token Segment': 'tseg',
   "Strong's ID": 'sid',
   'Original Morpheme ID': 'omid',
-  Occurrences: 'occ'
+  Occurrences: 'occ',
+  'Majority Text': 'mt',
+  'Eclectic Text': 'et'
 };
 
 const METADATA_KEY_TO_LABEL = Object.fromEntries(
@@ -108,6 +110,14 @@ const REVERENT_CAPITAL_CLASS = 'reverent-capital';
 // bible/README.md). The opening quote is shown; the closing one is not, because the speech has not ended.
 const CONTINUED_SPEECH_END = /\[[’”]+\]/g;
 
+// New Testament text (html.nt-common, html.nt-both, or neither for the Eclectic text; see createNtTextSetting).
+// Words that are not in every text carry the letters of the texts that show them: e(clectic), c(ommon), b(oth).
+type NtTextClass = 'nt-e' | 'nt-c' | 'nt-b' | 'nt-cb' | 'nt-eb';
+const NT_ADDED_CLASS = 'nt-added';
+// Our words whose Greek the common manuscripts do not have. Where the Majority wording differs but the Greek does not,
+// the word popover has a "Majority Text" note and the word is not gray.
+const NT_DIFFERS_CLASS = 'nt-differs';
+
 interface RenderableTokenPart {
   text: string;
   html: string;
@@ -125,6 +135,8 @@ type TraditionalParagraphToken =
       tokenSegmentOrdinal?: number;
       tokenSegmentCount?: number;
       reverentCapital?: boolean;
+      ntText?: string; // classes that limit the word to some of the New Testament texts
+      textNote?: MetadataEntry;
     }
   | {
       kind: 'text';
@@ -133,6 +145,7 @@ type TraditionalParagraphToken =
   | {
       kind: 'footnote';
       text: string;
+      ntText?: NtTextClass;
     };
 
 await resetDir(baseDistDir);
@@ -535,28 +548,77 @@ function renderTraditionalPane(snippet: Snippet, idPrefix = ''): string {
     }
   };
 
+  const pushWord = (text: string, token: Omit<Extract<TraditionalParagraphToken, { kind: 'word' }>, 'kind' | 'text' | 'wordOrdinal'>) => {
+    const wordSegments = splitTokenIntoWords(text);
+    for (const [segmentIndex, segmentText] of wordSegments.entries()) {
+      traditionalWordOrdinal += 1;
+      currentParagraphTokens.push({
+        ...token,
+        kind: 'word',
+        text: segmentText,
+        wordOrdinal: traditionalWordOrdinal,
+        originalToken: wordSegments.length > 1 ? text : undefined,
+        tokenSegmentOrdinal: wordSegments.length > 1 ? segmentIndex + 1 : undefined,
+        tokenSegmentCount: wordSegments.length > 1 ? wordSegments.length : undefined
+      });
+    }
+  };
+  // Words only the Majority Text has. With both texts shown, added words are gray and in double brackets; our words
+  // that the common manuscripts do not have are gray without brackets (NT_DIFFERS_CLASS).
+  const pushMajorityWords = (words: MajorityWord[]) => {
+    for (const word of words) {
+      const token = {
+        originalMorphemeId: word.MorphemeId,
+        reverentCapital: word.ReverentCapital,
+        textNote: word.Eclectic ? { label: 'Eclectic Text', value: word.Eclectic } : undefined
+      };
+      pushWord(word.Common, { ...token, ntText: 'nt-c' });
+      if (word.Both) pushWord(word.Both, { ...token, ntText: `nt-b ${NT_ADDED_CLASS}` });
+    }
+  };
+  const sourceOf = (item: EnglishWordInfo) => {
+    const id = item.ResolvedOriginalMorphemeIds?.[0] ?? item.OriginalMorphemeId;
+    return snippet.OriginalMorphemes.find(morpheme => morpheme.MorphemeId === id)?.Source;
+  };
+  const notCommon = (source: string | undefined) => source !== undefined && /not common|^Outlier manuscripts only/.test(source);
+  // Words without a Greek link of their own, such as "the" or "[your]", go with the rest of their phrase.
+  const phrasesNotCommon = new Set(snippet.EnglishHeadingsAndWords.filter(isEnglishWord).filter(item => notCommon(sourceOf(item))).map(item => item.Majority?.Note));
+  const differs = (item: EnglishWordInfo) => {
+    if (!item.Majority?.Replaced) return false;
+    const source = sourceOf(item);
+    return source === undefined ? phrasesNotCommon.has(item.Majority.Note) : notCommon(source);
+  };
+  const pushTraditionalWord = (item: EnglishWordInfo) => {
+    const majority: MajorityInfo = item.Majority ?? {};
+    const token = {
+      strongsId: item.StrongsId,
+      originalMorphemeId: item.OriginalMorphemeId,
+      resolvedOriginalMorphemeIds: item.ResolvedOriginalMorphemeIds,
+      reverentCapital: item.ReverentCapital,
+      textNote: majority.Note ? { label: 'Majority Text', value: majority.Note } : undefined
+    };
+    const text = normalizeTraditionalText(item.EnglishWord);
+    const common = majority.Common === undefined ? text : normalizeTraditionalText(majority.Common);
+    const both = majority.Both === undefined ? text : normalizeTraditionalText(majority.Both);
+    // The same word, up to three times where its punctuation differs between the texts.
+    if (common === text && both === text) pushWord(text, { ...token, ntText: majority.Replaced ? (differs(item) ? `nt-eb ${NT_DIFFERS_CLASS}` : 'nt-eb') : undefined });
+    else {
+      pushWord(text, { ...token, ntText: both === text ? 'nt-eb' : 'nt-e' });
+      if (both === common && !majority.Replaced) pushWord(both, { ...token, ntText: 'nt-cb' });
+      else {
+        if (both !== text) pushWord(both, { ...token, ntText: 'nt-b' });
+        if (!majority.Replaced) pushWord(common, { ...token, ntText: 'nt-c' });
+      }
+    }
+    if (majority.After) pushMajorityWords(majority.After);
+  };
+
+  if (snippet.MajorityStart) {
+    pushMajorityWords(snippet.MajorityStart);
+  }
   for (const item of snippet.EnglishHeadingsAndWords) {
     if (isEnglishWord(item)) {
-      const token = normalizeTraditionalText(item.EnglishWord);
-      if (token) {
-        const wordSegments = splitTokenIntoWords(token);
-
-        for (const [segmentIndex, segmentText] of wordSegments.entries()) {
-          traditionalWordOrdinal += 1;
-          currentParagraphTokens.push({
-            kind: 'word',
-            text: segmentText,
-            wordOrdinal: traditionalWordOrdinal,
-            strongsId: item.StrongsId,
-            originalMorphemeId: item.OriginalMorphemeId,
-            resolvedOriginalMorphemeIds: item.ResolvedOriginalMorphemeIds,
-            originalToken: wordSegments.length > 1 ? token : undefined,
-            tokenSegmentOrdinal: wordSegments.length > 1 ? segmentIndex + 1 : undefined,
-            tokenSegmentCount: wordSegments.length > 1 ? wordSegments.length : undefined,
-            reverentCapital: item.ReverentCapital
-          });
-        }
-      }
+      pushTraditionalWord(item);
       continue;
     }
 
@@ -588,7 +650,9 @@ function renderTraditionalPane(snippet: Snippet, idPrefix = ''): string {
         break;
       case 'Footnotes':
         if (text.trim()) {
-          currentParagraphTokens.push({ kind: 'footnote', text });
+          const left = item.MajorityFootnote;
+          currentParagraphTokens.push({ kind: 'footnote', text, ntText: left === undefined ? undefined : 'nt-e' });
+          if (left) currentParagraphTokens.push({ kind: 'footnote', text: left, ntText: 'nt-cb' });
         }
         break;
       default:
@@ -600,6 +664,10 @@ function renderTraditionalPane(snippet: Snippet, idPrefix = ''): string {
 
   if (paneLines.length === 0) {
     return `<p class="pane-empty">[no traditional text]</p>`;
+  }
+
+  if (snippet.MajorityStart && !snippet.EnglishHeadingsAndWords.some(isEnglishWord)) {
+    paneLines.push('<p class="pane-empty nt-e">[no traditional text]</p>');
   }
 
   if (!didRenderVerseNum) {
@@ -622,16 +690,21 @@ function renderTraditionalParagraphTokens(
   let didInsertLeadingHtml = false;
   let suppressSpacingBeforeNextToken = false;
 
-  const appendTokenHtml = (tokenText: string, tokenHtml: string) => {
+  let lastTokenIsLimited = false;
+
+  const appendTokenHtml = (tokenText: string, tokenHtml: string, ntText?: string) => {
     const normalizedText = normalizeTokenText(tokenText);
     if (!normalizedText) return;
 
+    let space = '';
     if (!suppressSpacingBeforeNextToken && plainText && shouldInsertSpaceBeforeToken(normalizedText, plainText)) {
-      html += ' ';
+      space = ' ';
       plainText += ' ';
     }
 
-    html += tokenHtml;
+    // A word that only some New Testament texts show is hidden together with the space before it.
+    html += ntText ? `<span class="${ntText}">${space}${tokenHtml}</span>` : space + tokenHtml;
+    lastTokenIsLimited = ntText !== undefined;
     plainText += normalizedText;
     suppressSpacingBeforeNextToken = false;
   };
@@ -661,9 +734,10 @@ function renderTraditionalParagraphTokens(
     if (token.kind === 'footnote') {
       if (token.text.trim()) {
         const footnoteId = nextFootnoteId();
-        const fnBtn = renderFootnoteMarker(token.text, footnoteId);
+        const marker = renderFootnoteMarker(token.text, footnoteId);
+        const fnBtn = token.ntText ? `<span class="${token.ntText}">${marker}</span>` : marker;
         const lastWordWrapIdx = html.lastIndexOf('<span class="word-wrap">');
-        if (lastWordWrapIdx >= 0) {
+        if (lastWordWrapIdx >= 0 && !lastTokenIsLimited) {
           html = html.slice(0, lastWordWrapIdx) + '<span class="fn-anchor">' + html.slice(lastWordWrapIdx) + fnBtn + '</span>';
         } else {
           html += fnBtn;
@@ -682,17 +756,24 @@ function renderTraditionalParagraphTokens(
         : token.originalMorphemeId;
     const literalEntries = matchMorphemeId ? literalMetaByMorphemeId.get(matchMorphemeId) : undefined;
     const metadataEntries: MetadataEntry[] = literalEntries
-      ? [...literalEntries, { label: 'Version Type', value: 'Traditional' }]
+      ? [...literalEntries]
+      : [];
+    if (token.textNote) {
+      const source = metadataEntries.findIndex(entry => entry.label === 'Source');
+      metadataEntries.splice(source < 0 ? metadataEntries.length : source + 1, 0, token.textNote);
+    }
+    metadataEntries.push(...(literalEntries
+      ? [{ label: 'Version Type', value: 'Traditional' }]
       : [
           { label: 'Version Type', value: 'Traditional' },
           { label: '—', value: "There's no direct match for this word in the original." }
-        ];
+        ]));
 
     const hasTrailingEmDash = token.text.endsWith('\u2014');
     const displayText = hasTrailingEmDash ? token.text.slice(0, -1) : token.text;
-    appendTokenHtml(displayText, renderWordToken(displayText, popoverId, metadataEntries, token.reverentCapital ? REVERENT_CAPITAL_CLASS : undefined));
+    appendTokenHtml(displayText, renderWordToken(displayText, popoverId, metadataEntries, token.reverentCapital ? REVERENT_CAPITAL_CLASS : undefined), token.ntText);
     if (hasTrailingEmDash) {
-      html += ' \u2013';
+      html += token.ntText ? `<span class="${token.ntText}"> \u2013</span>` : ' \u2013';
       plainText += ' \u2013';
     }
   }
@@ -1479,6 +1560,14 @@ function getChapterPageCss(): string[] {
     '  padding: 0.04rem 0.08rem;',
     '  border-radius: 0.25rem;',
     '  line-height: inherit;',
+    '}',
+    'html:not(.nt-common):not(.nt-both) :is(.nt-c, .nt-b, .nt-cb),',
+    'html.nt-common :is(.nt-e, .nt-b, .nt-eb),',
+    'html.nt-both :is(.nt-e, .nt-c) {',
+    '  display: none !important;',
+    '}',
+    ':is(.nt-added, html.nt-both .nt-differs) .word-token:not(:hover) {',
+    '  color: var(--muted);',
     '}',
     'html:not(.reverent-capitals) .word-token.reverent-capital {',
     '  text-transform: lowercase;',

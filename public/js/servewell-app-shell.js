@@ -365,6 +365,11 @@ body.with-app-shell main.chapter-page {
   gap: 0.5rem;
 }
 
+#app-shell-root .app-radioset {
+  display: grid;
+  gap: 0.35rem;
+}
+
 #app-shell-root .app-checkrow-info {
   margin-left: auto;
   color: var(--fg);
@@ -752,6 +757,18 @@ body.app-panel-open #app-shell-root .app-overlay {
 
     <section>
       <div id="app-module-list"></div>
+    </section>
+
+    <section>
+      <div class="app-radioset" role="radiogroup" aria-labelledby="app-nt-text-label">
+        <div class="app-checkrow">
+          <span id="app-nt-text-label">New Testament text</span>
+          <a class="app-checkrow-info" href="/features#need-nt-text" title="Open details" aria-label="Open details for New Testament text">i</a>
+        </div>
+        <label class="app-checkrow"><input type="radio" name="nt-text" value="early" data-setting="nt-text"><span>Eclectic (early)</span></label>
+        <label class="app-checkrow"><input type="radio" name="nt-text" value="common" data-setting="nt-text"><span>Majority (common)</span></label>
+        <label class="app-checkrow"><input type="radio" name="nt-text" value="both" data-setting="nt-text"><span>Both, with \u27E6Majority additions\u27E7</span></label>
+      </div>
     </section>
   </aside>
 
@@ -1327,7 +1344,8 @@ body.app-panel-open #app-shell-root .app-overlay {
   // src/phasingScripts/phase2To3/sharedPrefs.ts
   var SHARED_PREF_COOKIES = {
     "servewell-theme": "sw-theme",
-    "servewell-module-reverent-capitals": "sw-reverent-capitals"
+    "servewell-module-reverent-capitals": "sw-reverent-capitals",
+    "servewell-nt-text": "sw-nt-text"
   };
   var ONE_YEAR_SECONDS = 365 * 24 * 60 * 60;
   var SHARED_DOMAIN = "servewell.net";
@@ -1437,6 +1455,26 @@ body.app-panel-open #app-shell-root .app-overlay {
     return { register, render, activate, deactivate, isActive, getAll, restoreFromStorage };
   }
 
+  // src/phasingScripts/phase2To3/createNtTextSetting.ts
+  var NT_TEXT_STORAGE_KEY = "servewell-nt-text";
+  var NT_TEXT_INPUT = 'input[data-setting="nt-text"]';
+  function show(choice) {
+    document.documentElement.classList.toggle("nt-common", choice === "common");
+    document.documentElement.classList.toggle("nt-both", choice === "both");
+    document.querySelectorAll(NT_TEXT_INPUT).forEach((input) => {
+      input.checked = input.value === choice;
+    });
+  }
+  var toChoice = (value) => value === "common" || value === "both" ? value : "early";
+  function setNtText(value) {
+    const choice = toChoice(value);
+    show(choice);
+    writePref(NT_TEXT_STORAGE_KEY, choice);
+  }
+  function restoreNtText() {
+    show(toChoice(readPref(NT_TEXT_STORAGE_KEY)));
+  }
+
   // src/phasingScripts/phase2To3/registerShellListeners.ts
   function registerShellListeners(delegator, shell, theme, modules) {
     delegator.registerSublistener({
@@ -1469,6 +1507,14 @@ body.app-panel-open #app-shell-root .app-overlay {
       selector: 'button[data-action="scroll-top"]',
       handle() {
         window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+    });
+    delegator.registerSublistener({
+      eventName: "change",
+      tagName: "INPUT",
+      selector: NT_TEXT_INPUT,
+      handle(matched) {
+        setNtText(matched.value);
       }
     });
     delegator.registerSublistener({
@@ -3197,11 +3243,11 @@ body.app-panel-open #app-shell-root .app-overlay {
       if (mInput) mInput.value = String(m);
       return h * 60 + m;
     }
-    function showStopControls(show) {
+    function showStopControls(show2) {
       const duration = qs5("#dev-time-duration");
       const saveRow = qs5("#dev-time-save-row");
-      if (duration) duration.hidden = !show;
-      if (saveRow) saveRow.hidden = !show;
+      if (duration) duration.hidden = !show2;
+      if (saveRow) saveRow.hidden = !show2;
     }
     function getTotalMinutesFromSegments() {
       let totalMs = 0;
@@ -5960,6 +6006,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     modules.register(createWordSearchModule());
     registerShellListeners(delegator, shell, theme, modules);
     theme.restore();
+    restoreNtText();
     modules.render();
     modules.restoreFromStorage();
     modules.activate("word-search");

@@ -11,7 +11,8 @@
 
 export const SHARED_PREF_COOKIES: Record<string, string> = {
   'servewell-theme': 'sw-theme',
-  'servewell-module-reverent-capitals': 'sw-reverent-capitals'
+  'servewell-module-reverent-capitals': 'sw-reverent-capitals',
+  'servewell-nt-text': 'sw-nt-text'
 };
 
 const ONE_YEAR_SECONDS = 365 * 24 * 60 * 60;

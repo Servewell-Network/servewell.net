@@ -10,7 +10,7 @@
 // Cell rules: tab, newline, carriage return, and backslash are escaped as \t \n \r \\.
 // An empty cell means "absent" for optional fields and "" for required text fields.
 // In lexicon columns of original.tsv, an empty cell means "same as lexicon.tsv"; \- means "absent here".
-import type { Chapter, EnglishInsertion, EnglishWordInfo, Morpheme, Snippet } from '../phase1To2/phase2Types';
+import type { MajorityWord, Chapter, EnglishInsertion, EnglishWordInfo, Morpheme, Snippet } from '../phase1To2/phase2Types';
 
 export const ABSENT = '\\-';
 
@@ -58,7 +58,7 @@ export const GREEK_MORPHEME_KEYS = ['MorphemeId', 'OriginalMorphemeScript', 'Eng
   'OriginalRootTransliteration', 'OriginalMorphemeGrammarCode', 'OriginalMorphemeGrammar', 'OriginalMorphemeGrammarFunction',
   'OriginalMorphemeVerbalAspect', 'OriginalMorphemeVerbalTenseOrTime', 'OriginalMorphemeVerbalPerson', 'OriginalMorphemeVerbalNumber',
   'EnglishSubstitutionInfo', 'OriginalLanguage'];
-export const WORD_KEYS = ['EnglishWord', 'StrongsId', 'OriginalMorphemeId', 'ResolvedOriginalMorphemeIds', 'OriginalMorphemeIds', 'ReverentCapital'];
+export const WORD_KEYS = ['EnglishWord', 'StrongsId', 'OriginalMorphemeId', 'ResolvedOriginalMorphemeIds', 'OriginalMorphemeIds', 'ReverentCapital', 'Majority'];
 export const CHAPTER_KEYS = ['DocumentOrBook', 'DocOrBookAbbreviation', 'PaddedNumWithDocAbbr', 'PaddedChapterNumber', 'ChapterId',
   'ChapterNumber', 'NumPrecedingVersesToInclude', 'NumFollowingVersesToInclude', 'SnippetsAndExplanations'];
 
@@ -79,6 +79,9 @@ export const GRAMMAR_COLUMNS = ['code', ...GRAMMAR_FIELDS.map(field => field.col
 // display/reverent-capitals.tsv: traditional words capitalized only out of reverence (id, and the word as a check).
 export const REVERENT_CAPITAL_COLUMNS = ['id', 'word'];
 export const REVERENT_CAPITALS_FILE = 'display/reverent-capitals.tsv';
+// display/majority-text.tsv: where the Majority Text of the New Testament differs (see addMajorityText.ts).
+export const MAJORITY_TEXT_COLUMNS = ['verse', 'kind', 'after', 'replaces', 'words', 'both', 'morphemes', 'reverent', 'preceding', 'preceding_common', 'preceding_both'];
+export const MAJORITY_TEXT_FILE = 'display/majority-text.tsv';
 export const WORD_KIND = 'word';
 const ID_LIST_SEPARATOR = '+';
 
@@ -313,6 +316,8 @@ export function reverentCapitalsFromTsv(text: string, label = REVERENT_CAPITALS_
  */
 export interface DisplayOptions {
   reverentCapitals?: Map<string, string>;
+  /** Rows of display/majority-text.tsv by verse. */
+  majorityText?: Map<string, Record<string, string>[]>;
   used?: Set<string>;
   warn?: (message: string) => void;
 }
@@ -363,7 +368,47 @@ export function rowsToChapter(canonical: CanonicalChapter, lexicon: Map<string, 
       snippet.EnglishHeadingsAndWords.push({ InsertionType: unescapeCell(row.kind), Text: unescapeCell(row.text) } as EnglishInsertion);
     }
   }
+  if (display.majorityText) addMajorityText(canonical.traditionalRows, snippets, display.majorityText);
   return { ...chapterValues, SnippetsAndExplanations: [...snippets.values()] } as unknown as Chapter;
+}
+
+/** Attach the Majority Text differences to the words they belong to; the words themselves stay as they are. */
+function addMajorityText(rows: Record<string, string>[], snippets: Map<string, Snippet>, changes: Map<string, Record<string, string>[]>) {
+  // Items were pushed in row order, so the nth row of a verse is the nth item of its snippet.
+  const items = new Map<string, EnglishWordInfo | EnglishInsertion>();
+  const counts = new Map<string, number>();
+  for (const row of rows) {
+    const at = counts.get(row.verse) ?? 0;
+    items.set(row.id, snippets.get(unescapeCell(row.verse))!.EnglishHeadingsAndWords[at]);
+    counts.set(row.verse, at + 1);
+  }
+  const itemFor = (id: string) => {
+    const item = items.get(id);
+    if (!item) throw new Error(`${MAJORITY_TEXT_FILE}: ${id} is not in the text`);
+    return item as EnglishWordInfo & EnglishInsertion;
+  };
+  for (const [verse, snippet] of snippets) {
+    for (const change of changes.get(verse) ?? []) {
+      const text = unescapeCell(change.words);
+      if (change.kind === 'footnote') { itemFor(change.after).MajorityFootnote = text; continue; }
+      const common = text ? text.split(' ') : [];
+      const both = change.both ? unescapeCell(change.both).split(' ') : [];
+      const ids = change.morphemes.split(' ');
+      const reverent = new Set(change.reverent.split('+').map(Number));
+      const words: MajorityWord[] = common.map((word, index) => ({
+        Common: word, ...(both.length ? { Both: both[index] } : {}), ...(ids[index] !== 'None' ? { MorphemeId: ids[index] } : {}), ...(reverent.has(index + 1) ? { ReverentCapital: true } : {}),
+      }));
+      if (change.preceding) Object.assign((itemFor(change.preceding).Majority ??= {}), { Common: unescapeCell(change.preceding_common), Both: unescapeCell(change.preceding_both) });
+      const replaced = change.replaces ? change.replaces.split('+').map(itemFor) : [];
+      const eclectic = replaced.map(item => item.EnglishWord).join(' ').replace(/[[\]{}]/g, '');
+      for (const item of replaced) Object.assign((item.Majority ??= {}), { Replaced: true, Note: `${eclectic} → ${text || '(not included)'}` });
+      if (replaced.length) for (const word of words) word.Eclectic = eclectic;
+      if (!words.length) continue;
+      const anchor = replaced.length ? replaced[replaced.length - 1] : change.after ? itemFor(change.after) : undefined;
+      if (anchor) (anchor.Majority ??= {}).After = [...(anchor.Majority.After ?? []), ...words];
+      else snippet.MajorityStart = words;
+    }
+  }
 }
 
 function reverentCapital(row: Record<string, string>, display: DisplayOptions): true | undefined {

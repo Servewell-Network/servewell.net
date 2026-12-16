@@ -4,7 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {
-  CHAPTER_COLUMNS, ORIGINAL_COLUMNS, REVERENT_CAPITALS_FILE, TRADITIONAL_COLUMNS, grammarFromTsv, lexiconFromTsv, readTsv, reverentCapitalsFromTsv,
+  CHAPTER_COLUMNS, MAJORITY_TEXT_COLUMNS, MAJORITY_TEXT_FILE, ORIGINAL_COLUMNS, REVERENT_CAPITALS_FILE, TRADITIONAL_COLUMNS, grammarFromTsv, lexiconFromTsv, readTsv, reverentCapitalsFromTsv,
   rowsToChapter, serializeChapterJson, type DisplayOptions,
 } from './canonicalFormat';
 
@@ -19,6 +19,10 @@ export function canonicalToPhase2(canonicalDir: string, docsOutDir: string) {
   const warnings: string[] = [];
   const display: DisplayOptions = { used: new Set(), warn: message => warnings.push(message) };
   if (fs.existsSync(path.join(canonicalDir, REVERENT_CAPITALS_FILE))) display.reverentCapitals = reverentCapitalsFromTsv(read(REVERENT_CAPITALS_FILE));
+  if (fs.existsSync(path.join(canonicalDir, MAJORITY_TEXT_FILE))) {
+    display.majorityText = new Map();
+    for (const row of readTsv(read(MAJORITY_TEXT_FILE), MAJORITY_TEXT_COLUMNS, MAJORITY_TEXT_FILE)) display.majorityText.set(row.verse, [...(display.majorityText.get(row.verse) ?? []), row]);
+  }
   for (const chapterRow of chapterRows) {
     const chapterPath = chapterRow.path;
     const chapter = rowsToChapter({

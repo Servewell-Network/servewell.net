@@ -2,6 +2,7 @@ import type { Delegator } from './createDelegator';
 import type { ShellApi } from './createShell';
 import type { ThemeApi } from './createTheme';
 import type { ModuleRegistry } from './createModuleRegistry';
+import { NT_TEXT_INPUT, setNtText } from './createNtTextSetting';
 
 export function registerShellListeners(
   delegator: Delegator,
@@ -42,6 +43,15 @@ export function registerShellListeners(
     selector: 'button[data-action="scroll-top"]',
     handle() {
       window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  });
+
+  delegator.registerSublistener({
+    eventName: 'change',
+    tagName: 'INPUT',
+    selector: NT_TEXT_INPUT,
+    handle(matched) {
+      setNtText((matched as HTMLInputElement).value);
     }
   });
 

@@ -327,6 +327,11 @@ body.with-app-shell main.chapter-page {
   gap: 0.5rem;
 }
 
+#app-shell-root .app-radioset {
+  display: grid;
+  gap: 0.35rem;
+}
+
 #app-shell-root .app-checkrow-info {
   margin-left: auto;
   color: var(--fg);
@@ -716,6 +721,18 @@ body.app-panel-open #app-shell-root .app-overlay {
 
     <section>
       <div id="app-module-list"></div>
+    </section>
+
+    <section>
+      <div class="app-radioset" role="radiogroup" aria-labelledby="app-nt-text-label">
+        <div class="app-checkrow">
+          <span id="app-nt-text-label">New Testament text</span>
+          <a class="app-checkrow-info" href="/features#need-nt-text" title="Open details" aria-label="Open details for New Testament text">i</a>
+        </div>
+        <label class="app-checkrow"><input type="radio" name="nt-text" value="early" data-setting="nt-text"><span>Eclectic (early)</span></label>
+        <label class="app-checkrow"><input type="radio" name="nt-text" value="common" data-setting="nt-text"><span>Majority (common)</span></label>
+        <label class="app-checkrow"><input type="radio" name="nt-text" value="both" data-setting="nt-text"><span>Both, with ⟦Majority additions⟧</span></label>
+      </div>
     </section>
   </aside>
 
