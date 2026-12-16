@@ -28,6 +28,8 @@
 import fs from 'fs';
 import path from 'path';
 import { createRequire } from 'node:module';
+import type { EnglishInsertion, EnglishWordInfo, MajorityWord } from './phase1To2/phase2Types';
+import { majorityVerseText, type VerseText } from './phase2To3/majorityVerseText';
 const _require = createRequire(import.meta.url);
 const winkLemmatizer = _require('wink-lemmatizer') as {
   noun: (w: string) => string;
@@ -284,10 +286,10 @@ interface Morpheme {
   IsPunctuation?: boolean;
 }
 
-interface EnglishWordInfo { EnglishWord: string; ReverentCapital?: boolean; }
-interface EnglishInsertion { InsertionType: string; Text: string; }
 
 interface Snippet {
+  SnippetId?: string;
+  MajorityStart?: MajorityWord[];
   SnippetNumber: number;
   OriginalMorphemes: Morpheme[];
   EnglishHeadingsAndWords: (EnglishWordInfo | EnglishInsertion)[];
@@ -888,6 +890,41 @@ for (const filePath of allFiles) {
   }
 }
 
+// Words that only the Majority text has ("courteous" in 1Pe 3:8) can be searched too. A word our own text also
+// has keeps the target found above.
+const majorityVerses: Record<string, VerseText> = {};
+const majorityOnlyWords = new Set<string>();
+{
+  const added = new Map<string, Map<string, number>>();
+  for (const filePath of allFiles) {
+    const chapter = readChapter(filePath);
+    if (!chapter) continue;
+    for (const snippet of chapter.SnippetsAndExplanations) {
+      const verse = majorityVerseText(snippet);
+      if (!verse) continue;
+      majorityVerses[snippet.SnippetId ?? `${chapter.DocOrBookAbbreviation}${chapter.ChapterNumber}:${snippet.SnippetNumber}`] = verse;
+      // A word whose Greek is not in our source goes with the word of ours that it replaces.
+      const words = [
+        ...(snippet.MajorityStart ?? []).map(word => ({ word, instead: undefined as string | undefined })),
+        ...snippet.EnglishHeadingsAndWords.flatMap(item => ('EnglishWord' in item ? (item.Majority?.After ?? []).map(word => ({ word, instead: item.Majority?.Replaced ? item.StrongsId : undefined })) : [])),
+      ];
+      for (const { word, instead } of words) {
+        const stripped = word.Common.toLowerCase().replace(/[^a-z]/g, '');
+        const strongsId = snippet.OriginalMorphemes.find(morph => morph.MorphemeId === word.MorphemeId)?.OriginalRootStrongsID ?? instead;
+        const targetFile = strongsId && strongsToFile.get(strongsId);
+        if (!targetFile || stripped.length < 3 || TRAD_STOPWORDS.has(stripped)) continue;
+        const lemma = [winkLemmatizer.noun(stripped), winkLemmatizer.verb(stripped), winkLemmatizer.adjective(stripped), stripped]
+          .find((c: string) => lemmaToStrongsIds.has(c)) ?? winkLemmatizer.noun(stripped);
+        if (tradWordCounts.has(lemma) || lemmaToStrongsIds.has(lemma)) continue;
+        majorityOnlyWords.add(lemma);
+        const targets = added.get(lemma) ?? new Map<string, number>();
+        added.set(lemma, targets.set(targetFile, (targets.get(targetFile) ?? 0) + 1));
+      }
+    }
+  }
+  for (const [lemma, targets] of added) tradWordCounts.set(lemma, targets);
+}
+
 type TradRedirectEntry = { target: string; count: number; type: 'redirect' | 'crossref' };
 const traditionalRedirects: Record<string, TradRedirectEntry> = {};
 /** New redirect stubs to write into OUT_DIR: lemma → targetFile */
@@ -1223,13 +1260,19 @@ console.log(`_traditional-redirects.json: ${Object.keys(sortedTradRedirects).len
           )
         )
       );
-      if (!appearsInRendering && !appearsInTrad) continue;
+      if (!appearsInRendering && !appearsInTrad && !majorityOnlyWords.has(word)) continue;
     }
     tradIndex[word] = entry.target;
   }
   const publicDir = path.join(ROOT, 'public');
   fs.writeFileSync(path.join(publicDir, '_trad_index.json'), JSON.stringify(tradIndex), 'utf8');
   console.log(`_trad_index.json: ${Object.keys(tradIndex).length} entries → public/`);
+
+  // _majority_text.json — New Testament verses whose Majority text differs from ours: ref → [text, reverential capitals].
+  // One verse per line, so that diffs stay readable.
+  const verses = Object.entries(majorityVerses).map(([ref, verse]) => `${JSON.stringify(ref)}:${JSON.stringify(verse)}`);
+  fs.writeFileSync(path.join(publicDir, '_majority_text.json'), `{\n${verses.join(',\n')}\n}\n`, 'utf8');
+  console.log(`_majority_text.json: ${verses.length} verses → public/`);
 }
 
 // _strongs_index.json

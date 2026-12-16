@@ -6,6 +6,9 @@ import {
   parseQueryTokens,
   sortByRarity,
   canonicalNumericForm,
+  bestMatchCount,
+  findTraditionalWord,
+  textsToShow,
 } from './wordSearchLogic';
 import {
   type LoadedWordData,
@@ -19,8 +22,11 @@ import {
   getTradIndexSync,
   loadTradIndex,
   prefetchTradIndex,
+  loadMajorityText,
+  majorityTextOf,
   reverentCapitalPositions,
 } from './wordSearchFetch';
+import { currentNtText } from './createNtTextSetting';
 import { REVERENT_CAPITALS_EVENT, reverentCapitalsOn, withReverentCapitals } from './reverentCapitalsText';
 import { searchContactsSnapshot, type ContactsSearchField, type ContactsSearchNotes, type ContactsSearchSnapshot } from './contactsSearchLogic';
 
@@ -406,6 +412,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
   line-height: 1.55;
 }
 .ws-sr-trad { font-size: 0.9rem; }
+.ws-sr-text-label { font-weight: 600; }
 .ws-sr-nav-link {
   display: flex;
   align-items: center;
@@ -561,6 +568,7 @@ function injectOnce(): void {
       if (activeScope !== 'contacts') {
         prefetchIndex();
         prefetchTradIndex();
+        void loadMajorityText();
       }
     } else {
       // Clear on close so it's fresh next open.
@@ -940,6 +948,15 @@ function highlightRenderings(text: string, renderings: Set<string>): string {
   return result;
 }
 
+/** The traditional text of a result. In the New Testament that can be two texts; see textsToShow. */
+function traditionalTextHtml(vr: string, renderings: Set<string>): string {
+  const typed = currentRawTerms.map(term => new RegExp(`\\b${escapeRegex(term)}\\b`, 'i'));
+  return textsToShow(currentTradByVerse.get(vr) ?? '', majorityTextOf(vr), currentNtText(), typed).map(({ text, label }) => {
+    const html = highlightRenderings(withReverentCapitals(text, reverentCapitalPositions(text), reverentCapitalsOn()), renderings);
+    return `<div>${label ? `<span class="ws-sr-text-label">${label}:</span> ` : ''}${html}</div>`;
+  }).join('');
+}
+
 async function updateVerseText(): Promise<void> {
   const ul = document.getElementById(RESULTS_ID);
   if (!ul) return;
@@ -965,9 +982,7 @@ async function updateVerseText(): Promise<void> {
     if (tradDiv) {
       if (showTrad) {
         if (!tradDiv.dataset.loaded) {
-          const raw = currentTradByVerse.get(vr) ?? '';
-          const text = withReverentCapitals(raw, reverentCapitalPositions(raw), reverentCapitalsOn());
-          tradDiv.innerHTML = text ? highlightRenderings(text, renderings) : '';
+          tradDiv.innerHTML = traditionalTextHtml(vr, renderings);
           tradDiv.dataset.loaded = '1';
         }
         tradDiv.removeAttribute('hidden');
@@ -1012,6 +1027,7 @@ async function handleInput(rawQuery: string): Promise<void> {
     return;
   }
   currentVerseUrl = null;
+  const majorityReady = loadMajorityText();
 
   // Pre-compute a book suggestion (e.g. "gen" → "Genesis 1") to prepend to
   // all result lists — computed from the raw typed query, not the token list,
@@ -1047,7 +1063,7 @@ async function handleInput(rawQuery: string): Promise<void> {
   if (tradIdx) {
     for (const r of resolutions) {
       if (r.res.kind === 'unresolved') {
-        const raw = tradIdx[r.token];
+        const raw = findTraditionalWord(r.token, tradIdx);
         if (!raw) continue;
         // Trad index targets may be file names (e.g. "faint_3") rather than
         // base lemma keys — strip the _N suffix when the key isn't in the index.
@@ -1082,8 +1098,12 @@ async function handleInput(rawQuery: string): Promise<void> {
   if (resolvedLemmas.length === 0) {
     // Load the trad index now if it isn't ready — so trad suggestions can be included.
     let tradIdx2 = getTradIndexSync();
-    if (!tradIdx2) tradIdx2 = await loadTradIndex();
-    if (searchId !== activeSearchId) return;
+    if (!tradIdx2) {
+      tradIdx2 = await loadTradIndex();
+      if (searchId !== activeSearchId) return;
+      // The index was not there yet when the words were looked up above.
+      if (tradIdx2 && resolutions.some(r => r.res.kind === 'unresolved' && findTraditionalWord(r.token, tradIdx2!))) return handleInput(rawQuery);
+    }
 
     const lastRes = resolutions[resolutions.length - 1]?.res;
     const wordCandidates = lastRes?.kind === 'ambiguous' ? lastRes.candidates.slice(0, 8) : [];
@@ -1129,7 +1149,7 @@ async function handleInput(rawQuery: string): Promise<void> {
   const fetchPromises = new Map(sorted.map((lemma) => [lemma, fetchLemmaFiles(lemma, idx!)]));
 
   // Wait for the primary (rarest) word
-  const primaryResult = await fetchPromises.get(primary)!;
+  const [primaryResult] = await Promise.all([fetchPromises.get(primary)!, majorityReady]);
   if (searchId !== activeSearchId) return;
 
   if (!primaryResult || primaryResult.verseSet.size === 0) {
@@ -1190,7 +1210,7 @@ async function handleInput(rawQuery: string): Promise<void> {
             if (trad) break;
           }
         }
-        return { vr, score: tradPatterns.filter(re => re.test(trad)).length };
+        return { vr, score: bestMatchCount([trad, majorityTextOf(vr) ?? ''], tradPatterns) };
       })
       .filter(s => s.score > 0);
     scored.sort((a, b) =>
@@ -1210,7 +1230,7 @@ async function handleInput(rawQuery: string): Promise<void> {
     const spillOverVrs: string[] = [];
     for (const vr of currentSet) {
       const trad = currentTradByVerse.get(vr) ?? '';
-      if (tradRe.test(trad)) filteredVrs.push(vr);
+      if (bestMatchCount([trad, majorityTextOf(vr) ?? ''], [tradRe])) filteredVrs.push(vr);
       else spillOverVrs.push(vr);
     }
     if (filteredVrs.length > 0) {
@@ -1321,7 +1341,7 @@ async function handleInput(rawQuery: string): Promise<void> {
       for (const [, result] of collectedResults) {
         for (const [vr, trad] of result.tradByVerse) {
           if (!trad || currentSet.has(vr) || tradExpanded.has(vr)) continue;
-          if (tradPatterns.every(re => re.test(trad))) tradExpanded.add(vr);
+          if (bestMatchCount([trad, majorityTextOf(vr) ?? ''], tradPatterns) === tradPatterns.length) tradExpanded.add(vr);
         }
       }
       if (tradExpanded.size > 0) {

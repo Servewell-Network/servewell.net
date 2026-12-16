@@ -1474,6 +1474,10 @@ body.app-panel-open #app-shell-root .app-overlay {
   function restoreNtText() {
     show(toChoice(readPref(NT_TEXT_STORAGE_KEY)));
   }
+  function currentNtText() {
+    const { classList } = document.documentElement;
+    return classList.contains("nt-common") ? "common" : classList.contains("nt-both") ? "both" : "early";
+  }
 
   // src/phasingScripts/phase2To3/registerShellListeners.ts
   function registerShellListeners(delegator, shell, theme, modules) {
@@ -4268,7 +4272,7 @@ ${bodyText}` : prefix : bodyText;
   function simplelemmatize(word) {
     const w = word.toLowerCase().trim();
     if (!w) return w;
-    if (IRREGULARS[w]) return IRREGULARS[w];
+    if (Object.hasOwn(IRREGULARS, w)) return IRREGULARS[w];
     const n2 = w.length;
     if (n2 > 4 && w.endsWith("ies")) return w.slice(0, -3) + "y";
     if (n2 > 5 && w.endsWith("ing")) {
@@ -4291,16 +4295,16 @@ ${bodyText}` : prefix : bodyText;
   function resolveToken(token, idx) {
     const lower = token.toLowerCase().trim();
     if (!lower) return { kind: "unresolved" };
-    if (lower in idx) return { kind: "resolved", lemma: lower };
+    if (Object.hasOwn(idx, lower)) return { kind: "resolved", lemma: lower };
     const lem = simplelemmatize(lower);
-    if (lem !== lower && lem in idx) return { kind: "resolved", lemma: lem };
+    if (lem !== lower && Object.hasOwn(idx, lem)) return { kind: "resolved", lemma: lem };
     if (lem !== lower && lem.endsWith("e") && lem.length > 2) {
       const noE = lem.slice(0, -1);
-      if (noE in idx) return { kind: "resolved", lemma: noE };
+      if (Object.hasOwn(idx, noE)) return { kind: "resolved", lemma: noE };
     }
     if (lower.endsWith("ing") && lower.length > 5) {
       const bareStem = lower.slice(0, -3);
-      if (bareStem in idx) return { kind: "resolved", lemma: bareStem };
+      if (Object.hasOwn(idx, bareStem)) return { kind: "resolved", lemma: bareStem };
     }
     const MAX_CANDIDATES = 40;
     const candidates = [];
@@ -4313,6 +4317,21 @@ ${bodyText}` : prefix : bodyText;
     if (candidates.length === 1) return { kind: "resolved", lemma: candidates[0] };
     if (candidates.length > 1) return { kind: "ambiguous", candidates };
     return { kind: "unresolved" };
+  }
+  function findTraditionalWord(token, tradIndex) {
+    const lower = token.toLowerCase();
+    const base = simplelemmatize(lower);
+    return [lower, base, base.replace(/e$/, "")].map((key) => Object.hasOwn(tradIndex, key) ? tradIndex[key] : void 0).find(Boolean);
+  }
+  function bestMatchCount(texts, patterns) {
+    return Math.max(0, ...texts.map((text) => patterns.filter((pattern) => pattern.test(text)).length));
+  }
+  function textsToShow(early, common, choice, patterns) {
+    if (!common || common === early) return early ? [{ text: early }] : [];
+    if (!early) return [{ text: common, label: choice === "common" ? void 0 : "Majority" }];
+    const [first, second] = choice === "common" ? [{ text: common }, { text: early, label: "Eclectic" }] : [{ text: early }, { text: common, label: "Majority" }];
+    const more = bestMatchCount([second.text], patterns) > bestMatchCount([first.text], patterns);
+    return choice === "both" || more ? [first, second] : [first];
   }
   function getFileNamesForLemma(lemma, idx) {
     const count = idx[lemma] ?? 1;
@@ -4493,6 +4512,18 @@ ${bodyText}` : prefix : bodyText;
   function prefetchTradIndex() {
     if (!tradIndexData && !tradIndexLoading && !tradIndexLoadFailed) loadTradIndex().catch(() => {
     });
+  }
+  var majorityText = {};
+  var majorityTextLoad = null;
+  function loadMajorityText() {
+    return majorityTextLoad ?? (majorityTextLoad = fetch(TRAD_INDEX_URL.replace("_trad_index", "_majority_text")).then((r2) => r2.ok ? r2.json() : Promise.resolve({})).then((verses) => {
+      majorityText = verses;
+      for (const [text, capitals] of Object.values(verses)) if (capitals) reverentCapitalsByText.set(text, capitals);
+    }).catch(() => {
+    }));
+  }
+  function majorityTextOf(verseRef) {
+    return majorityText[verseRef]?.[0];
   }
   var fileCache = /* @__PURE__ */ new Map();
   function fetchWordFile(fileName) {
@@ -5122,6 +5153,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
   line-height: 1.55;
 }
 .ws-sr-trad { font-size: 0.9rem; }
+.ws-sr-text-label { font-weight: 600; }
 .ws-sr-nav-link {
   display: flex;
   align-items: center;
@@ -5268,6 +5300,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
         if (activeScope !== "contacts") {
           prefetchIndex();
           prefetchTradIndex();
+          void loadMajorityText();
         }
       } else {
         activeSearchId++;
@@ -5594,6 +5627,13 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     }
     return result;
   }
+  function traditionalTextHtml(vr, renderings) {
+    const typed = currentRawTerms.map((term) => new RegExp(`\\b${escapeRegex(term)}\\b`, "i"));
+    return textsToShow(currentTradByVerse.get(vr) ?? "", majorityTextOf(vr), currentNtText(), typed).map(({ text, label }) => {
+      const html = highlightRenderings(withReverentCapitals(text, reverentCapitalPositions(text), reverentCapitalsOn()), renderings);
+      return `<div>${label ? `<span class="ws-sr-text-label">${label}:</span> ` : ""}${html}</div>`;
+    }).join("");
+  }
   async function updateVerseText() {
     const ul = document.getElementById(RESULTS_ID);
     if (!ul) return;
@@ -5619,9 +5659,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
       if (tradDiv) {
         if (showTrad) {
           if (!tradDiv.dataset.loaded) {
-            const raw = currentTradByVerse.get(vr) ?? "";
-            const text = withReverentCapitals(raw, reverentCapitalPositions(raw), reverentCapitalsOn());
-            tradDiv.innerHTML = text ? highlightRenderings(text, renderings) : "";
+            tradDiv.innerHTML = traditionalTextHtml(vr, renderings);
             tradDiv.dataset.loaded = "1";
           }
           tradDiv.removeAttribute("hidden");
@@ -5660,6 +5698,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
       return;
     }
     currentVerseUrl = null;
+    const majorityReady = loadMajorityText();
     const bookSugHtml = bookSuggestionHtml(query);
     let idx = getIndexSync();
     if (!idx) {
@@ -5684,7 +5723,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     if (tradIdx) {
       for (const r2 of resolutions) {
         if (r2.res.kind === "unresolved") {
-          const raw = tradIdx[r2.token];
+          const raw = findTraditionalWord(r2.token, tradIdx);
           if (!raw) continue;
           const target = raw in idx ? raw : raw.replace(/_\d+$/, "");
           if (target && target in idx) {
@@ -5708,8 +5747,11 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     const resolvedLemmas = resolutions.filter((r2) => r2.res.kind === "resolved").map((r2) => r2.res.lemma);
     if (resolvedLemmas.length === 0) {
       let tradIdx2 = getTradIndexSync();
-      if (!tradIdx2) tradIdx2 = await loadTradIndex();
-      if (searchId !== activeSearchId) return;
+      if (!tradIdx2) {
+        tradIdx2 = await loadTradIndex();
+        if (searchId !== activeSearchId) return;
+        if (tradIdx2 && resolutions.some((r2) => r2.res.kind === "unresolved" && findTraditionalWord(r2.token, tradIdx2))) return handleInput(rawQuery);
+      }
       const lastRes = resolutions[resolutions.length - 1]?.res;
       const wordCandidates = lastRes?.kind === "ambiguous" ? lastRes.candidates.slice(0, 8) : [];
       const tradSugs = [];
@@ -5744,7 +5786,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     const primary = sorted[0];
     setStatus(`Searching "${sorted.join(" + ")}"\u2026`);
     const fetchPromises = new Map(sorted.map((lemma) => [lemma, fetchLemmaFiles(lemma, idx)]));
-    const primaryResult = await fetchPromises.get(primary);
+    const [primaryResult] = await Promise.all([fetchPromises.get(primary), majorityReady]);
     if (searchId !== activeSearchId) return;
     if (!primaryResult || primaryResult.verseSet.size === 0) {
       clearDisplay();
@@ -5785,7 +5827,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
             if (trad) break;
           }
         }
-        return { vr, score: tradPatterns.filter((re) => re.test(trad)).length };
+        return { vr, score: bestMatchCount([trad, majorityTextOf(vr) ?? ""], tradPatterns) };
       }).filter((s2) => s2.score > 0);
       scored.sort(
         (a2, b) => b.score - a2.score || (sortCanonical([a2.vr, b.vr])[0] === a2.vr ? -1 : 1)
@@ -5799,7 +5841,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
       const spillOverVrs = [];
       for (const vr of currentSet) {
         const trad = currentTradByVerse.get(vr) ?? "";
-        if (tradRe.test(trad)) filteredVrs.push(vr);
+        if (bestMatchCount([trad, majorityTextOf(vr) ?? ""], [tradRe])) filteredVrs.push(vr);
         else spillOverVrs.push(vr);
       }
       if (filteredVrs.length > 0) {
@@ -5882,7 +5924,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
         for (const [, result] of collectedResults) {
           for (const [vr, trad] of result.tradByVerse) {
             if (!trad || currentSet.has(vr) || tradExpanded.has(vr)) continue;
-            if (tradPatterns.every((re) => re.test(trad))) tradExpanded.add(vr);
+            if (bestMatchCount([trad, majorityTextOf(vr) ?? ""], tradPatterns) === tradPatterns.length) tradExpanded.add(vr);
           }
         }
         if (tradExpanded.size > 0) {

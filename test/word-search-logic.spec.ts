@@ -15,6 +15,9 @@ import {
   parseVerseRef,
   parseQueryTokens,
   sortByRarity,
+  bestMatchCount,
+  findTraditionalWord,
+  textsToShow,
   type WordIndex,
 } from '../src/phasingScripts/phase2To3/wordSearchLogic';
 
@@ -330,5 +333,39 @@ describe('sortByRarity', () => {
     const arr = ['god', 'neighbor'];
     sortByRarity(arr, idx);
     expect(arr).toEqual(['god', 'neighbor']);
+  });
+});
+
+// ---------------------------------------------------------------------------
+// Two New Testament texts
+// ---------------------------------------------------------------------------
+
+describe('Eclectic and Majority text', () => {
+  const early = 'love your enemies and pray for those who persecute you';
+  const common = 'love your enemies, bless those who curse you, and pray for those who mistreat you and persecute you';
+  const words = (...terms: string[]) => terms.map(term => new RegExp(`\\b${term}\\b`, 'i'));
+
+  it('counts words that occur together in one text, not spread over both', () => {
+    expect(bestMatchCount([early, common], words('bless', 'curse'))).toBe(2);
+    expect(bestMatchCount(['the humble man', 'the courteous man'], words('humble', 'courteous'))).toBe(1);
+    expect(bestMatchCount([], words('bless'))).toBe(0);
+  });
+
+  it('shows the chosen text, and the other one when it matches better', () => {
+    expect(textsToShow(early, common, 'early', words('enemies'))).toEqual([{ text: early }]);
+    expect(textsToShow(early, common, 'early', words('curse'))).toEqual([{ text: early }, { text: common, label: 'Majority' }]);
+    expect(textsToShow(early, common, 'common', words('curse'))).toEqual([{ text: common }]);
+    expect(textsToShow('be humble', 'be courteous', 'common', words('humble'))).toEqual([{ text: 'be courteous' }, { text: 'be humble', label: 'Eclectic' }]);
+    expect(textsToShow(early, common, 'both', words('enemies'))).toHaveLength(2);
+    expect(textsToShow(early, undefined, 'both', words('enemies'))).toEqual([{ text: early }]);
+    expect(textsToShow('', undefined, 'early', [])).toEqual([]);
+  });
+
+  it('finds traditional words in any form', () => {
+    const index = { principality: 'beginning_4', courteous: 'humble' };
+    expect(findTraditionalWord('Principalities', index)).toBe('beginning_4');
+    expect(findTraditionalWord('courteous', index)).toBe('humble');
+    expect(findTraditionalWord('constructor', index)).toBeUndefined();
+    expect(resolveToken('constructor', { love: 1 })).toEqual({ kind: 'unresolved' });
   });
 });

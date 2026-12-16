@@ -10,6 +10,7 @@ import {
   extractVerseRef,
   getFileNamesForLemma,
 } from './wordSearchLogic';
+import type { VerseText } from './majorityVerseText';
 
 // ---------------------------------------------------------------------------
 // URL constants
@@ -139,6 +140,30 @@ export function loadTradIndex(): Promise<Record<string, string> | null> {
 
 export function prefetchTradIndex(): void {
   if (!tradIndexData && !tradIndexLoading && !tradIndexLoadFailed) loadTradIndex().catch(() => {});
+}
+
+// ---------------------------------------------------------------------------
+// Majority text of New Testament verses (_majority_text.json: ref → [text, reverential capitals])
+// Only verses that differ from the text in the word files.
+// ---------------------------------------------------------------------------
+
+let majorityText: Record<string, VerseText> = {};
+let majorityTextLoad: Promise<void> | null = null;
+
+/** Load once. Search works without it, so a failure only means the Majority text is not searched. */
+export function loadMajorityText(): Promise<void> {
+  return majorityTextLoad ??= fetch(TRAD_INDEX_URL.replace('_trad_index', '_majority_text'))
+    .then((r): Promise<Record<string, VerseText>> => r.ok ? r.json() : Promise.resolve({}))
+    .then(verses => {
+      majorityText = verses;
+      for (const [text, capitals] of Object.values(verses)) if (capitals) reverentCapitalsByText.set(text, capitals);
+    })
+    .catch(() => {});
+}
+
+/** The Majority text of a verse, if it differs. */
+export function majorityTextOf(verseRef: string): string | undefined {
+  return majorityText[verseRef]?.[0];
 }
 
 // ---------------------------------------------------------------------------

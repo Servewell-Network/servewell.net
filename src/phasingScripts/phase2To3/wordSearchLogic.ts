@@ -5,6 +5,8 @@
  * Extracted so they can be unit-tested in a Node environment.
  */
 
+import type { NtText } from './createNtTextSetting';
+
 // ---------------------------------------------------------------------------
 // Types
 // ---------------------------------------------------------------------------
@@ -55,7 +57,7 @@ export function simplelemmatize(word: string): string {
   const w = word.toLowerCase().trim();
   if (!w) return w;
 
-  if (IRREGULARS[w]) return IRREGULARS[w];
+  if (Object.hasOwn(IRREGULARS, w)) return IRREGULARS[w];
 
   const n = w.length;
 
@@ -110,24 +112,24 @@ export function resolveToken(token: string, idx: WordIndex): TokenResolution {
   if (!lower) return { kind: 'unresolved' };
 
   // 1. Exact
-  if (lower in idx) return { kind: 'resolved', lemma: lower };
+  if (Object.hasOwn(idx, lower)) return { kind: 'resolved', lemma: lower };
 
   // 2. Lemmatize
   const lem = simplelemmatize(lower);
-  if (lem !== lower && lem in idx) return { kind: 'resolved', lemma: lem };
+  if (lem !== lower && Object.hasOwn(idx, lem)) return { kind: 'resolved', lemma: lem };
 
   // 3. Additional simple fallbacks
   // If the lemmatizer produced a word ending in 'e' that's not in the index,
   // try dropping the trailing 'e' (handles "churche" → "church", "reade" → "read")
   if (lem !== lower && lem.endsWith('e') && lem.length > 2) {
     const noE = lem.slice(0, -1);
-    if (noE in idx) return { kind: 'resolved', lemma: noE };
+    if (Object.hasOwn(idx, noE)) return { kind: 'resolved', lemma: noE };
   }
   // For -ing: also try the bare stem without e-restoration
   // (e.g. "reading" → simplelemmatize → "reade" → not found → try "read")
   if (lower.endsWith('ing') && lower.length > 5) {
     const bareStem = lower.slice(0, -3);
-    if (bareStem in idx) return { kind: 'resolved', lemma: bareStem };
+    if (Object.hasOwn(idx, bareStem)) return { kind: 'resolved', lemma: bareStem };
   }
 
   // 4. Prefix match
@@ -143,6 +145,38 @@ export function resolveToken(token: string, idx: WordIndex): TokenResolution {
   if (candidates.length > 1) return { kind: 'ambiguous', candidates };
 
   return { kind: 'unresolved' };
+}
+
+/** Look up a typed word in the traditional word index, as typed or in its base form ("principalities"). */
+export function findTraditionalWord(token: string, tradIndex: Record<string, string>): string | undefined {
+  const lower = token.toLowerCase();
+  const base = simplelemmatize(lower);
+  return [lower, base, base.replace(/e$/, '')].map(key => (Object.hasOwn(tradIndex, key) ? tradIndex[key] : undefined)).find(Boolean);
+}
+
+// ---------------------------------------------------------------------------
+// Verse texts (the New Testament can have two: Eclectic, and Majority where it differs)
+// ---------------------------------------------------------------------------
+
+/** The most patterns found together in any one of the texts of a verse. */
+export function bestMatchCount(texts: readonly string[], patterns: readonly RegExp[]): number {
+  return Math.max(0, ...texts.map(text => patterns.filter(pattern => pattern.test(text)).length));
+}
+
+export interface ShownText { text: string; label?: 'Majority' | 'Eclectic' }
+
+/**
+ * Which texts of a verse to show under a search result: the one the reader chose, and the other one, labeled, if
+ * the reader chose both or if it has more of the typed words.
+ */
+export function textsToShow(early: string, common: string | undefined, choice: NtText, patterns: readonly RegExp[]): ShownText[] {
+  if (!common || common === early) return early ? [{ text: early }] : [];
+  if (!early) return [{ text: common, label: choice === 'common' ? undefined : 'Majority' }];
+  const [first, second]: ShownText[] = choice === 'common'
+    ? [{ text: common }, { text: early, label: 'Eclectic' }]
+    : [{ text: early }, { text: common, label: 'Majority' }];
+  const more = bestMatchCount([second.text], patterns) > bestMatchCount([first.text], patterns);
+  return choice === 'both' || more ? [first, second] : [first];
 }
 
 // ---------------------------------------------------------------------------

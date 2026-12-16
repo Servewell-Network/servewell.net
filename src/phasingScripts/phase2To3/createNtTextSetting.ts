@@ -25,3 +25,9 @@ export function setNtText(value: string) {
 export function restoreNtText() {
   show(toChoice(readPref(NT_TEXT_STORAGE_KEY)));
 }
+
+/** The choice this page shows now. */
+export function currentNtText(): NtText {
+  const { classList } = document.documentElement;
+  return classList.contains('nt-common') ? 'common' : classList.contains('nt-both') ? 'both' : 'early';
+}

@@ -2,6 +2,8 @@
 # Allow words.servewell.net to fetch the word search index cross-origin.
 /_word_index.json
   Access-Control-Allow-Origin: https://words.servewell.net
+/_majority_text.json
+  Access-Control-Allow-Origin: https://words.servewell.net
 /_trad_index.json
   Access-Control-Allow-Origin: https://words.servewell.net
 
