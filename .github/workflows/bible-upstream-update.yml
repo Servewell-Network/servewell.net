@@ -1,6 +1,6 @@
 name: Bible upstream update
 
-# Quarterly: download the latest STEPBible-Data files and BSB and MSB tables, merge upstream changes into bible/,
+# Quarterly: download the latest STEPBible-Data files, BSB and MSB tables, and UBS dictionaries, merge upstream changes into bible/,
 # open a pull request with the report, and email the result (good or bad).
 # Setup (repository settings): secret RESEND_API_KEY; variable UPSTREAM_REPORT_EMAIL (recipient);
 # Actions > General > "Allow GitHub Actions to create and approve pull requests" must be enabled.

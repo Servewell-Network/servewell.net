@@ -1,6 +1,6 @@
 # Reviewing An Upstream Update
 
-Every quarter, `.github/workflows/bible-upstream-update.yml` runs `npm run upstream:update`. If STEPBible-Data or the BSB or MSB tables changed, it opens a pull request named "Bible upstream update YYYY-MM-DD" and emails the report. Nothing reaches the site until that pull request is merged and you deploy with `npm run pre-deploy`.
+Every quarter, `.github/workflows/bible-upstream-update.yml` runs `npm run upstream:update`. If STEPBible-Data, the BSB or MSB tables, or the UBS dictionaries changed, it opens a pull request named "Bible upstream update YYYY-MM-DD" and emails the report. Nothing reaches the site until that pull request is merged and you deploy with `npm run pre-deploy`.
 
 ## What was already applied
 
@@ -17,6 +17,7 @@ The pull request includes `bible/upstream/review/<date>.json`. Each item has a `
 | `structural` | Words were added or removed in a verse we had edited | Compare `currentRows` and `proposedRows`; `accept` replaces the verse rows and retires removed IDs |
 | `verse-added`, `verse-removed`, `chapter` | Versification or chapter-level change | Needs a person; edit `bible/` by hand if needed, then `reject` to close |
 | `majority` | The Majority text of a verse changed (the MSB, or our own text under it), and we had edited that verse in `majority-text.tsv` | Compare `ours` and `theirs`; `accept` replaces the verse's rows, `reject` keeps ours |
+| `definition` | UBS changed part of a word's meaning that we had also edited (`rowId`, `column`), or removed the meaning (`column` is `removed`) | `accept` takes theirs, `reject` keeps ours, `edit` combines |
 | `grammar` | A grammar code's expansion changed where we had edited it | Usually `accept` |
 
 Set `decision` to `accept`, `reject`, or `edit` (with `"value": "..."`). Leave `pending` to decide later. Then:
@@ -30,7 +31,7 @@ Decisions are logged in `bible/upstream/history.tsv`. Items whose target changed
 
 ## Files
 
-- `last-import.json`: STEP commit, file checksums, and BSB and MSB checksums of the last import. Only the tool writes it.
+- `last-import.json`: STEP commit, file checksums, and BSB, MSB, and UBS checksums of the last import. Only the tool writes it.
 - `id-map.tsv`: upstream positional IDs that differ from our permanent IDs. Only the tool writes it.
 - `retired-ids.tsv`: IDs that must never be reused.
 - `reports/`: one Markdown report per run.

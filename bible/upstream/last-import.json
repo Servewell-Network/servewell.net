@@ -27,5 +27,13 @@
     "fetched": "2026-12-15",
     "sha256": "3a59f5633d28a0cc8c6c5ceca85531432837e7e8a377225e3280c7d42e48204a"
   },
+  "ubs": {
+    "repository": "ubsicap/ubs-open-license",
+    "fetched": "2026-12-15",
+    "files": {
+      "ubs-hebrew.json": "1ab518870900029925992f5e4f67892f570facd1f230095bc30e70defa98dd6a",
+      "ubs-greek.json": "514427b044e7af3cb0b63406dc8583f5f062fbb9d6b7fa265cbfc845984101fb"
+    }
+  },
   "imported": "2026-12-14"
 }

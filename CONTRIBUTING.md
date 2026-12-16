@@ -69,6 +69,7 @@ This file is the canonical project guidance for architecture, modularity, and sa
 - Bulk text corrections (edit lists): `src/phasingScripts/canonical/applyEditList.ts`, documented in `bible/README.md`
 - Reverential capitalization display list: `bible/display/reverent-capitals.tsv`, imported by `src/phasingScripts/canonical/importReverentCapitals.ts`, rendered via `ReverentCapital` in Phase 2 and `createReverentCapitalsModule.ts`
 - Majority text of the New Testament: `bible/majority-text.tsv`, compared and merged by `src/phasingScripts/canonical/majorityText.ts` (`npm run bible:compare-majority`), rendered via `Majority` in Phase 2 and `createNtTextSetting.ts`
+- Word definitions: `bible/definitions/` (its own license, CC BY-SA 4.0), imported and merged by `src/phasingScripts/canonical/importDefinitions.ts`, read by `src/phasingScripts/wordDefinitions.ts`, shown by `wordPageEntry.ts`
 - Search data: `src/phasingScripts/generateWordStudyJson.ts` writes `public/_word_index.json`, `_trad_index.json`, and `_majority_text.json` (verses whose Majority text differs); `src/phasingScripts/generateSimilarWords.ts` writes `_similar_words.json` ("Try also") from `bible/word-choices.tsv`, the STEPBible lexicons, and `bible/compared-words.tsv` if present
 - Upstream refresh workflow: `src/phasingScripts/canonical/upstreamUpdate.ts`, `upstreamMerge.ts`, `applyUpstreamReview.ts`, `.github/workflows/bible-upstream-update.yml`, `bible/upstream/REVIEWING.md`
 - Upstream source parsing logic: `src/phasingScripts/phase1aTo2.ts`, `src/phasingScripts/phase1bTo2.ts`

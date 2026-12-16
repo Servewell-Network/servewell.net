@@ -1,4 +1,4 @@
-// Quarterly upstream update: download the latest STEPBible-Data files and the BSB and MSB tables, compare them with the
+// Quarterly upstream update: download the latest STEPBible-Data files, BSB and MSB tables, and UBS dictionaries, compare them with the
 // last import (bible/upstream/last-import.json), and merge upstream changes into bible/ as described in
 // upstreamMerge.ts. Writes a Markdown report and, when needed, a review file for anything that needs a decision.
 //
@@ -6,7 +6,7 @@
 //   --dry-run   merge into a copy of bible/ in the work directory; the repository is not modified
 //   --force     run the merge even when upstream files are unchanged
 //   --from-dir  use already-downloaded files (the ten STEP file names plus bsb_tables.tsv
-//               and msb_nt_tables.tsv) instead of downloading
+//               and msb_nt_tables.tsv, ubs-hebrew.json, and ubs-greek.json) instead of downloading
 // Exit code 0 means the update ran (with or without changes); 1 means it failed. In GitHub Actions it also
 // writes `changed`, `report`, and `review_items` to $GITHUB_OUTPUT.
 import { execFileSync } from 'node:child_process';
@@ -15,6 +15,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { updateDefinitions } from './importDefinitions';
 import { importToCanonical } from './importToCanonical';
 import { MSB_TABLE, compareWithMsb, describeRows, loadMajority, mergeMajority, saveMajority, versesInOrder } from './majorityText';
 import { AppliedChange, ReviewItem, appendRetired, loadTables, mergeUpstream, readIdMap, readRetired, writeIdMap } from './upstreamMerge';
@@ -31,12 +32,20 @@ const BSB_URL = 'https://bereanbible.com/bsb_tables.tsv';
 const BSB_NAME = 'bsb_tables.tsv';
 const MSB_URL = 'https://majoritybible.com/msb_nt_tables.tsv';
 const MSB_NAME = 'msb_nt_tables.tsv';
+const UBS_REPO = 'ubsicap/ubs-open-license';
+// Their file names carry the version, e.g. dictionaries/hebrew/JSON/UBSHebrewDic-v0.9.4-en.JSON.
+const UBS_FILES = {
+  'ubs-hebrew.json': /^dictionaries\/hebrew\/JSON\/UBSHebrewDic-v[\d.]+-en\.json$/i,
+  'ubs-greek.json': /^dictionaries\/greek\/JSON\/UBSGreekNTDic-v[\d.]+-en\.json$/i,
+};
+const UBS_NAMES = Object.keys(UBS_FILES) as (keyof typeof UBS_FILES)[];
 
 interface LastImport {
   note: string;
   step: { repository: string; commit: string; commitDate: string; files: Record<string, string> };
   bsb: { url: string; fetched: string; sha256: string };
   msb: { url: string; fetched: string; sha256: string };
+  ubs: { repository: string; fetched: string; files: Record<string, string> };
   imported: string;
 }
 
@@ -62,7 +71,7 @@ async function fetchOk(url: string): Promise<Response> {
   return response;
 }
 
-/** Downloads the ten STEP files used by the pipeline (skipping "Older Formats/") and the BSB and MSB tables. */
+/** Downloads the ten STEP files used by the pipeline (skipping "Older Formats/"), the BSB and MSB tables, and the UBS dictionaries. */
 async function download(targetDir: string, stepFileNames: string[]) {
   fs.mkdirSync(targetDir, { recursive: true });
   const commit = await (await fetchOk(`https://api.github.com/repos/${STEP_REPO}/commits/master`)).json() as { sha: string; commit: { committer: { date: string } } };
@@ -80,6 +89,14 @@ async function download(targetDir: string, stepFileNames: string[]) {
   fs.writeFileSync(path.join(targetDir, MSB_NAME), Buffer.from(await (await fetchOk(MSB_URL)).arrayBuffer()));
   const msbSize = fs.statSync(path.join(targetDir, MSB_NAME)).size;
   if (msbSize < 5_000_000) throw new Error(`Downloaded MSB tables are only ${msbSize} bytes; expected a full table`);
+  const ubs = await (await fetchOk(`https://api.github.com/repos/${UBS_REPO}/git/trees/HEAD?recursive=1`)).json() as { sha: string; tree: { path: string; type: string }[]; truncated: boolean };
+  if (ubs.truncated) throw new Error('UBS repository listing was truncated; cannot locate files reliably');
+  for (const name of UBS_NAMES) {
+    const matches = ubs.tree.filter(entry => entry.type === 'blob' && UBS_FILES[name].test(entry.path));
+    if (matches.length !== 1) throw new Error(`Expected exactly one UBS dictionary for ${name}, found ${matches.length}. UBS may have renamed or moved it; update the pipeline.`);
+    const url = `https://raw.githubusercontent.com/${UBS_REPO}/HEAD/${matches[0].path.split('/').map(encodeURIComponent).join('/')}`;
+    fs.writeFileSync(path.join(targetDir, name), Buffer.from(await (await fetchOk(url)).arrayBuffer()));
+  }
   return { commit: commit.sha, commitDate: commit.commit.committer.date };
 }
 
@@ -106,7 +123,7 @@ function buildCanonicalFrom(worktree: string, inputs: { stepFiles: Record<string
 
 function summarize(applied: AppliedChange[], review: ReviewItem[]) {
   const count = <T,>(items: T[], key: (item: T) => string) => items.reduce((acc, item) => acc.set(key(item), (acc.get(key(item)) ?? 0) + 1), new Map<string, number>());
-  const appliedByKind = count(applied, change => (change.category === 'field' ? `${change.file} ${change.column}` : change.category));
+  const appliedByKind = count(applied, change => (change.category === 'field' ? `${change.file} ${change.column}` : change.category === 'definition' ? `definition ${change.column}` : change.category));
   const reviewByKind = count(review, item => item.category);
   return { appliedByKind, reviewByKind };
 }
@@ -164,7 +181,8 @@ async function main() {
   const meta = args.fromDir ? { commit: process.env.STEP_COMMIT ?? 'local-files', commitDate: today() } : await download(downloadDir, stepNames);
   const changedFiles = [...stepNames.filter(name => sha256(path.join(downloadDir, name)) !== last.step.files[name]),
     ...(sha256(path.join(downloadDir, BSB_NAME)) !== last.bsb.sha256 ? [BSB_NAME] : []),
-    ...(sha256(path.join(downloadDir, MSB_NAME)) !== last.msb.sha256 ? [MSB_NAME] : [])];
+    ...(sha256(path.join(downloadDir, MSB_NAME)) !== last.msb.sha256 ? [MSB_NAME] : []),
+    ...UBS_NAMES.filter(name => sha256(path.join(downloadDir, name)) !== last.ubs.files[name])];
 
   if (!changedFiles.length && !args.force) {
     writeReport(reportFile, { status: 'No upstream changes since the last import.', last, stepCommit: meta.commit, stepDate: meta.commitDate, changedFiles, applied: [], review: [], retired: 0, warnings: [], validation: [], dryRun: args.dryRun });
@@ -214,6 +232,11 @@ async function main() {
       ours: describeRows(item.currentRows), theirs: describeRows(item.proposedRows), decision: 'pending' as const })));
     result.retired.push(...majority.retired.map(id => ({ id, reason: 'removed or replaced upstream (majority)' })));
 
+    // Word definitions follow the new UBS dictionaries, except in cells we edited.
+    const definitions = updateDefinitions({ bibleDir: oursDir, stepDir: downloadDir, hebrewFile: path.join(downloadDir, 'ubs-hebrew.json'), greekFile: path.join(downloadDir, 'ubs-greek.json') });
+    result.applied.push(...definitions.applied);
+    result.review.push(...definitions.review);
+
     const oursUpstream = path.join(oursDir, 'upstream');
     writeIdMap(path.join(oursUpstream, 'id-map.tsv'), result.idMap);
     appendRetired(path.join(oursUpstream, 'retired-ids.tsv'), result.retired, today());
@@ -228,6 +251,7 @@ async function main() {
       step: { ...last.step, commit: meta.commit, commitDate: meta.commitDate, files: Object.fromEntries(stepNames.map(name => [name, sha256(path.join(downloadDir, name))])) },
       bsb: { ...last.bsb, fetched: today(), sha256: sha256(path.join(downloadDir, BSB_NAME)) },
       msb: { ...last.msb, fetched: today(), sha256: sha256(path.join(downloadDir, MSB_NAME)) },
+      ubs: { ...last.ubs, fetched: today(), files: Object.fromEntries(UBS_NAMES.map(name => [name, sha256(path.join(downloadDir, name))])) },
       imported: today(),
     };
     fs.writeFileSync(path.join(oursUpstream, 'last-import.json'), JSON.stringify(next, null, 2) + '\n');

@@ -15,6 +15,7 @@ This directory is the source of truth for the ServeWell.Net Literal Bible and th
 | `display/reverent-capitals.tsv` | traditional word | Words capitalized only out of reverence (`id`, `word`). Chapter pages show them in lowercase unless the reader turns on "Reverential capitalization". |
 | `word-choices.tsv` | Strong's ID and English word | How often our texts used that word for that original word (`traditional`, `literal`). Search suggests similar words from it. `npm run bible:capture-word-choices` adds new words and never removes any, so it remembers wording that has since been made more consistent. |
 | `compared-words.tsv` | Strong's ID and English word | Optional. How often other public-domain translations (WEB, ASV, KJV) use that word where we use a different one. Also for similar words in search. |
+| `definitions/` | meaning of a word | The dictionary on word study pages. **Licensed CC BY-SA 4.0**, unlike our other files; see its [README](definitions/README.md). |
 | `corrections/root-glosses.tsv` | correction | Fixes applied to upstream data during upstream updates (e.g., a STEP typo) |
 | `upstream/` | — | Record of the last imported upstream release and review files from `npm run upstream:update` |
 
@@ -94,5 +95,6 @@ The MSB has the doxology of Romans (16:25–27) after 14:23; here it stays at 16
 - Original-language text, glosses, grammar, and lexicon data are adapted from [STEPBible Data](https://github.com/STEPBible/STEPBible-Data) by Tyndale House, Cambridge, licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We have changed it (reformatted, corrected, and edited); see git history and `corrections/`.
 - Traditional English text is based on the Berean Standard Bible translation tables from [berean.bible](https://berean.bible), dedicated to the public domain. Alignments are our own. Because we may edit the wording, this is the ServeWell.Net Traditional Bible, not the unmodified Berean Standard Bible.
 - The Majority text is based on the translation tables of the Majority Standard Bible from [majoritybible.com](https://majoritybible.com), by the same publisher and also dedicated to the public domain. As with the Berean Standard Bible, we may edit the wording.
+- Word definitions are adapted from the [UBS dictionaries](https://github.com/ubsicap/ubs-open-license), © United Bible Societies, licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). `definitions/`, including our changes, keeps that license.
 - Mistakes found in upstream files are listed in [`upstream/source-issues.md`](upstream/source-issues.md), with whether they have been reported.
 - Upstream releases are compared with this source every quarter by `npm run upstream:update`; upstream changes are suggestions, not automatic overwrites of our edits.

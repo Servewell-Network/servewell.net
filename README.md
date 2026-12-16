@@ -107,6 +107,7 @@ This repository includes phased data-processing scripts used to generate chapter
 ServeWell.Net uses and derives from generous upstream Bible data/resources, including:
 
 - STEPBible data: https://github.com/STEPBible/STEPBible-Data
+- UBS dictionaries (`bible/definitions/`, licensed CC BY-SA 4.0): https://github.com/ubsicap/ubs-open-license
 - Berean Standard Bible resources: https://berean.bible/
 
 Please preserve and extend attribution where required when updating data workflows.

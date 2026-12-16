@@ -10,6 +10,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { escapeCell, writeTsv, readTsv } from './canonicalFormat';
+import { REMOVED, loadDefinitionRows, saveDefinitionRows } from './importDefinitions';
 import { loadMajority, retiredBy, saveMajority, versesInOrder } from './majorityText';
 import { ReviewItem, Row, appendRetired, loadChapterRows, loadTables, saveChapterRows, saveTables } from './upstreamMerge';
 
@@ -29,6 +30,8 @@ export function applyUpstreamReview(reviewFile: string, canonicalDir: string, by
     return cache.get(key)!;
   };
   let majority: Row[] | undefined;
+  const definitionsDir = path.join(canonicalDir, 'definitions');
+  let definitions: Row[] | undefined;
   const summary = { applied: 0, rejected: 0, stale: 0, pending: 0, unsupported: 0 };
 
   for (const item of review.items) {
@@ -62,6 +65,14 @@ export function applyUpstreamReview(reviewFile: string, canonicalDir: string, by
       rest.splice(at < 0 ? rest.length : at, 0, ...item.proposedRows);
       majority = rest;
       for (const id of retiredBy(current, item.proposedRows)) retired.push({ id, reason: 'replaced by accepted upstream review (majority)' });
+    } else if (item.category === 'definition' && item.rowId && item.column) {
+      definitions ??= loadDefinitionRows(definitionsDir);
+      const row = definitions.find(candidate => candidate.id === item.rowId);
+      const column = item.column === REMOVED ? 'definition' : item.column;
+      if (!row || row[column] !== item.ours) { remaining.push({ ...item, note: 'stale: bible/ changed since this review was created' }); summary.stale += 1; continue; }
+      if (item.column === REMOVED && item.decision === 'accept') definitions = definitions.filter(candidate => candidate !== row);
+      else if (newValue === undefined || newValue === null) { remaining.push({ ...item, note: 'edit decision needs a value' }); summary.stale += 1; continue; }
+      else row[column] = newValue;
     } else if (item.category === 'verse-removed' && item.file && item.verse) {
       const rows = rowsFor(item.chapter, item.file);
       for (const row of rows.filter(candidate => candidate.verse === item.verse)) retired.push({ id: row.id, reason: 'verse removed by accepted upstream review' });
@@ -88,6 +99,7 @@ export function applyUpstreamReview(reviewFile: string, canonicalDir: string, by
   }
   saveTables(tables);
   if (majority) saveMajority(canonicalDir, majority);
+  if (definitions) saveDefinitionRows(definitionsDir, definitions);
   const upstreamDir = path.join(canonicalDir, 'upstream');
   if (retired.length) appendRetired(path.join(upstreamDir, 'retired-ids.tsv'), retired, date);
   const historyFile = path.join(upstreamDir, 'history.tsv');
