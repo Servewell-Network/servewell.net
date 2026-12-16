@@ -58,6 +58,7 @@ const OVERFLOW_THRESHOLD = 1000;
 // Fallback: for disambiguated IDs (e.g. H5653G, H0157G) strip the trailing
 // uppercase letter(s) or + suffix and try again.
 interface LexiconEntry { translit: string; script: string; fromLang?: string; }
+const senses = new Map<string, LexiconEntry>(); // by exact sense number
 function buildLexiconMap(filePath: string): Map<string, LexiconEntry> {
   const map = new Map<string, LexiconEntry>();
   try {
@@ -77,7 +78,11 @@ function buildLexiconMap(filePath: string): Map<string, LexiconEntry> {
       if (/the Greek of/i.test(desc)) fromLang = 'Hebrew';
       else if (/in Aramaic of/i.test(desc)) fromLang = 'Hebrew';
       else if (/the Hebrew of/i.test(desc)) fromLang = 'Aramaic';
-      if (!map.has(id)) map.set(id, { translit, script, ...(fromLang ? { fromLang } : {}) });
+      const entry = { translit, script, ...(fromLang ? { fromLang } : {}) };
+      if (!map.has(id)) map.set(id, entry);
+      // The description starts with the exact sense number our text uses, e.g. "H7704M =" on the line for H7704a.
+      const sense = desc.match(/^\s*([HG]\d+[A-Z]+)\s*=/)?.[1];
+      if (sense && !senses.has(sense)) senses.set(sense, entry);
     }
   } catch { /* file not present — silent, falls back gracefully */ }
   return map;
@@ -90,12 +95,9 @@ function lexiconEntry(strongsId: string): LexiconEntry | undefined {
   const map = strongsId.startsWith('H') ? _tbesh : _tbesg;
   if (map.has(strongsId)) return map.get(strongsId);
   // Fallback: strip trailing uppercase letter suffix or + content (disambiguated IDs)
-  const base = strongsId.replace(/[A-Z]+$/, '').replace(/\+.*$/, '');
+  // Some numbers in the text end in a lowercase letter (people who share a name) or a space.
+  const base = strongsId.replace(/[A-Za-z\s]+$/, '').replace(/\+.*$/, '');
   return base !== strongsId ? map.get(base) : undefined;
-}
-
-function lexiconTranslit(strongsId: string): string | undefined {
-  return lexiconEntry(strongsId)?.translit;
 }
 
 /** Map dStrong# (e.g. H7307G, G4151H) to its eStrong# base (H7307, G4151).
@@ -320,7 +322,7 @@ interface SlotAcc {
 interface WordFileAcc {
   wordKey: string;      // canonical lemma
   strongsId: string;    // eStrong ID (e.g. H7307) — organizational grouping key
-  dStrongIds: Set<string>; // all contributing dStrong IDs (e.g. H7307G, H7307H)
+  dStrongIds: Map<string, number>; // all contributing dStrong IDs (e.g. H7307G, H7307H) and how often each occurs
   lemmaScript: string;  // original-script lemma form
   lang: string;
   rootTranslation?: string;
@@ -627,7 +629,7 @@ for (const filePath of allFiles) {
         wordFileData.set(fileName, {
           wordKey: lemma,
           strongsId: eStrongId,
-          dStrongIds: new Set(),
+          dStrongIds: new Map(),
           lemmaScript: lex?.script || getLemma(morph),
           lang: morph.OriginalLanguage
             ?? (() => {
@@ -642,7 +644,7 @@ for (const filePath of allFiles) {
       }
 
       const data = wordFileData.get(fileName)!;
-      data.dStrongIds.add(strongsId);
+      data.dStrongIds.set(strongsId, (data.dStrongIds.get(strongsId) ?? 0) + 1);
       const grammarCode = morph.OriginalMorphemeGrammarCode ?? 'Unknown';
       const grammarFull = morph.OriginalMorphemeGrammar ?? '';
       const renderingKey = normalizeRendering(rawRendering);
@@ -683,6 +685,19 @@ for (const filePath of allFiles) {
 console.log(`Processed ${morphemeCount} morphemes (${skippedCount} chapters skipped).`);
 console.log(`Unique word files to write: ${wordFileData.size}`);
 
+// Some words are in the lexicon only with a letter (H7311A and H7311B, but no H7311). Their spelling and transliteration
+// come from the lettered word used most often, not from the form in whichever verse came first.
+const noLexicon: string[] = [];
+for (const [fileName, data] of wordFileData) {
+  if (lexiconEntry(data.strongsId)) continue;
+  const [mostUsed] = [...data.dStrongIds.entries()]
+    .sort(([a, countA], [b, countB]) => countB - countA || a.localeCompare(b))
+    .flatMap(([id]) => senses.get(id) ?? lexiconEntry(id) ?? []);
+  if (!mostUsed) { noLexicon.push(`${data.strongsId} (${fileName})`); continue; }
+  data.lemmaScript = mostUsed.script || data.lemmaScript;
+  data.transliteration = mostUsed.translit;
+}
+
 // ---------------------------------------------------------------------------
 // Post-process: build relatedFiles for each file
 // ---------------------------------------------------------------------------
@@ -699,7 +714,7 @@ for (const [lemma, strongsIds] of lemmaToStrongsIds) {
   const related = strongsIds.slice(1).map(sid => {
     const fn = assignedFileNames.get(makeFileKey(lemma, sid))!;
     const acc = wordFileData.get(fn);
-    const translit = lexiconTranslit(sid);
+    const translit = acc?.transliteration;
     return {
       fileName: fn,
       strongsId: sid,
@@ -731,7 +746,7 @@ for (const [lemma, targets] of Object.entries(WORD_CROSS_REFS)) {
     const tFile = assignedFileNames.get(makeFileKey(target, tids[0]));
     if (tFile) {
       const tData = wordFileData.get(tFile);
-      const translit = lexiconTranslit(tData?.strongsId ?? '');
+      const translit = tData?.transliteration;
       refs.push({
         fileName: tFile, wordKey: target,
         strongsId: tData?.strongsId ?? '',
@@ -775,7 +790,7 @@ for (const [lemma, targets] of Object.entries(WORD_CROSS_REFS)) {
       if (!extData) continue;
       const existing = crossRefsMap.get(firstFile) ?? [];
       if (existing.some(e => e.fileName === extFile)) continue;
-      const extTranslit = lexiconTranslit(extData.strongsId);
+      const extTranslit = extData.transliteration;
       existing.push({
         fileName: extFile, wordKey: extData.wordKey,
         strongsId: extData.strongsId,
@@ -802,7 +817,7 @@ for (const [sid, reverseKeys] of pendingReverseKeys) {
     if (!revFirstFile || revFirstFile === targetFile) continue;
     const existing = crossRefsMap.get(revFirstFile) ?? [];
     if (!existing.some(e => e.fileName === targetFile)) {
-      const revTranslit = lexiconTranslit(targetData.strongsId);
+      const revTranslit = targetData.transliteration;
       existing.push({
         fileName: targetFile, wordKey: targetData.wordKey,
         strongsId: targetData.strongsId,
@@ -954,7 +969,7 @@ for (const [lemma, targetCounts] of tradWordCounts) {
       if (targetData) {
         const existing = crossRefsMap.get(firstFile) ?? [];
         if (!existing.some(e => e.fileName === dominantTarget)) {
-          const tradTranslit = lexiconTranslit(targetData.strongsId);
+          const tradTranslit = targetData.transliteration;
           existing.push({
             fileName: dominantTarget, wordKey: targetData.wordKey,
             strongsId: targetData.strongsId, lang: targetData.lang,
@@ -1163,7 +1178,7 @@ for (const [fileName, data] of wordFileData) {
           _meta: {
             wordKey: data.wordKey,
             strongsId: data.strongsId,
-            dStrongIds: [...data.dStrongIds].sort(),
+            dStrongIds: [...data.dStrongIds.keys()].sort(),
             lang: data.lang,
             lemma: data.lemmaScript,
             ...(data.rootTranslation ? { rootTranslation: data.rootTranslation } : {}),
@@ -1193,7 +1208,7 @@ for (const [fileName, data] of wordFileData) {
         wordKey: data.wordKey,
         fileNumber,
         strongsId: data.strongsId,
-        dStrongIds: [...data.dStrongIds].sort(),
+        dStrongIds: [...data.dStrongIds.keys()].sort(),
         lang: data.lang,
         lemma: data.lemmaScript,
         ...(data.rootTranslation ? { rootTranslation: data.rootTranslation } : {}),
@@ -1299,12 +1314,8 @@ console.log(`Total instance references: ${totalInstances}`);
   console.log('Copied _word_index.json → public/_word_index.json');
 }
 
-// Report Strongs IDs with no lexicon coverage (not even via base-strip fallback)
+// Report Strongs IDs with no lexicon coverage (with or without a letter)
 {
-  const noLexicon: string[] = [];
-  for (const [fileName, data] of wordFileData) {
-    if (!lexiconTranslit(data.strongsId)) noLexicon.push(`${data.strongsId} (${fileName})`);
-  }
   if (noLexicon.length > 0) {
     console.log(`\nStrongs IDs with no lexicon transliteration (${noLexicon.length}); morpheme fallback used:`);
     console.log('  ' + noLexicon.slice(0, 20).join(', ') + (noLexicon.length > 20 ? `, ... +${noLexicon.length - 20} more` : ''));

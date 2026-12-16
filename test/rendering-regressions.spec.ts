@@ -60,3 +60,26 @@ describe('H1639 diminish — no "dimish" typo', () => {
     expect(html).toContain('occ=diminish');
   });
 });
+
+describe('original words on word study pages', () => {
+  const root = process.cwd();
+
+  it('shows the dictionary form of words that the lexicon lists only by sense', () => {
+    const word = (name: string) => JSON.parse(fs.readFileSync(path.join(root, `src/json-Phase2/words/${name}.json`), 'utf8').normalize());
+    expect(word('make').ancientWord._meta).toMatchObject({ strongsId: 'H6213', lemma: 'עָשָׂה'.normalize(), transliteration: 'a.sah' });
+    expect(word('exalt').ancientWord._meta).toMatchObject({ strongsId: 'H7311', transliteration: 'rum' });
+    // "field" is H7704M, which the lexicon lists only in its description column.
+    expect(word('field').ancientWord._meta).toMatchObject({ strongsId: 'H7704', transliteration: 'sa.day' });
+    expect(word('youth').relatedFiles[0]).toMatchObject({ fileName: 'youth_2', lemma: 'נְעוּרִים'.normalize(), translit: 'na.ur' });
+  });
+
+  it('gives every link under "Related pages" a transliteration', () => {
+    const folder = path.join(root, 'src/json-Phase2/words');
+    const missing: string[] = [];
+    for (const file of fs.readdirSync(folder).filter(name => name.endsWith('.json') && !name.startsWith('_'))) {
+      const word = JSON.parse(fs.readFileSync(path.join(folder, file), 'utf8'));
+      for (const link of [...(word.relatedFiles ?? []), ...(word.crossRefs ?? [])]) if (!link.translit) missing.push(`${file} → ${link.fileName}`);
+    }
+    expect(missing).toEqual([]);
+  });
+});
