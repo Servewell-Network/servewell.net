@@ -43,7 +43,7 @@
 		"upstream:update": "tsx src/phasingScripts/canonical/upstreamUpdate.ts",
 		"upstream:apply-review": "tsx src/phasingScripts/canonical/applyUpstreamReview.ts",
 		"bible:apply-edits": "tsx src/phasingScripts/canonical/applyEditList.ts",
-		"bible:compare-majority": "tsx src/phasingScripts/canonical/addMajorityText.ts",
+		"bible:compare-majority": "tsx src/phasingScripts/canonical/compareMajority.ts",
 		"bible:import-reverent-capitals": "tsx src/phasingScripts/canonical/importReverentCapitals.ts",
 		"before-after": "node scripts/generate-before-after-report.js",
 		"build:servewell-app-shell": "esbuild src/phasingScripts/phase2To3/browserEntry.ts --bundle --platform=browser --format=iife --target=es2020 --outfile=public/js/servewell-app-shell.js",

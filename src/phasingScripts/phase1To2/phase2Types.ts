@@ -35,7 +35,7 @@ export interface Morpheme { // unit of meaning = word or part of word
   "OccurrencesFile"?: string; // file name under /words/ for Strongs ID occurrences (set by generateWordStudyJson)
   "MeaningVariants"?: string[];
 }
-export interface MajorityWord { // a word of the Majority Text that the Traditional text does not have (bible/display/majority-text.tsv)
+export interface MajorityWord { // a word of the Majority Text that the Traditional text does not have (bible/majority-text.tsv)
     "Common": string; // as shown in the Majority (common) text
     "Both"?: string; // as shown with both texts, in double brackets; absent when only the popover mentions it
     "MorphemeId"?: string;

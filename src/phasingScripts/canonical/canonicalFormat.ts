@@ -79,9 +79,9 @@ export const GRAMMAR_COLUMNS = ['code', ...GRAMMAR_FIELDS.map(field => field.col
 // display/reverent-capitals.tsv: traditional words capitalized only out of reverence (id, and the word as a check).
 export const REVERENT_CAPITAL_COLUMNS = ['id', 'word'];
 export const REVERENT_CAPITALS_FILE = 'display/reverent-capitals.tsv';
-// display/majority-text.tsv: where the Majority Text of the New Testament differs (see addMajorityText.ts).
-export const MAJORITY_TEXT_COLUMNS = ['verse', 'kind', 'after', 'replaces', 'words', 'both', 'morphemes', 'reverent', 'preceding', 'preceding_common', 'preceding_both'];
-export const MAJORITY_TEXT_FILE = 'display/majority-text.tsv';
+// majority-text.tsv: where the Majority Text of the New Testament differs (see bible/README.md and majorityText.ts).
+export const MAJORITY_TEXT_COLUMNS = ['verse', 'id', 'kind', 'after', 'replaces', 'words', 'both', 'word_ids', 'morphemes', 'reverent', 'preceding', 'preceding_common', 'preceding_both', 'ours'];
+export const MAJORITY_TEXT_FILE = 'majority-text.tsv';
 export const WORD_KIND = 'word';
 const ID_LIST_SEPARATOR = '+';
 
@@ -316,7 +316,7 @@ export function reverentCapitalsFromTsv(text: string, label = REVERENT_CAPITALS_
  */
 export interface DisplayOptions {
   reverentCapitals?: Map<string, string>;
-  /** Rows of display/majority-text.tsv by verse. */
+  /** Rows of majority-text.tsv by verse. */
   majorityText?: Map<string, Record<string, string>[]>;
   used?: Set<string>;
   warn?: (message: string) => void;

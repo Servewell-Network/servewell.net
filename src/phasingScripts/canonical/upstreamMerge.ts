@@ -26,7 +26,7 @@ export type FileKind = 'original' | 'traditional';
 
 export interface ReviewItem {
   id: string;
-  category: 'conflict' | 'alignment' | 'structural' | 'verse-added' | 'verse-removed' | 'chapter' | 'grammar';
+  category: 'conflict' | 'alignment' | 'structural' | 'verse-added' | 'verse-removed' | 'chapter' | 'grammar' | 'majority';
   chapter: string;
   file?: FileKind;
   verse?: string;
@@ -43,7 +43,7 @@ export interface ReviewItem {
 }
 
 export interface AppliedChange {
-  category: 'field' | 'structural' | 'grammar' | 'lexicon-added' | 'chapter';
+  category: 'field' | 'structural' | 'grammar' | 'lexicon-added' | 'chapter' | 'majority';
   chapter: string;
   file?: FileKind;
   verse?: string;

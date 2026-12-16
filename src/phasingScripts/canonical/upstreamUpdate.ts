@@ -1,11 +1,12 @@
-// Quarterly upstream update: download the latest STEPBible-Data files and BSB tables, compare them with the
+// Quarterly upstream update: download the latest STEPBible-Data files and the BSB and MSB tables, compare them with the
 // last import (bible/upstream/last-import.json), and merge upstream changes into bible/ as described in
 // upstreamMerge.ts. Writes a Markdown report and, when needed, a review file for anything that needs a decision.
 //
 // Usage: npm run upstream:update -- [--dry-run] [--force] [--from-dir <dir>] [--work-dir <dir>] [--report <file>]
 //   --dry-run   merge into a copy of bible/ in the work directory; the repository is not modified
 //   --force     run the merge even when upstream files are unchanged
-//   --from-dir  use already-downloaded files (the ten STEP file names plus bsb_tables.tsv) instead of downloading
+//   --from-dir  use already-downloaded files (the ten STEP file names plus bsb_tables.tsv
+//               and msb_nt_tables.tsv) instead of downloading
 // Exit code 0 means the update ran (with or without changes); 1 means it failed. In GitHub Actions it also
 // writes `changed`, `report`, and `review_items` to $GITHUB_OUTPUT.
 import { execFileSync } from 'node:child_process';
@@ -15,22 +16,27 @@ import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { importToCanonical } from './importToCanonical';
+import { MSB_TABLE, compareWithMsb, describeRows, loadMajority, mergeMajority, saveMajority, versesInOrder } from './majorityText';
 import { AppliedChange, ReviewItem, appendRetired, loadTables, mergeUpstream, readIdMap, readRetired, writeIdMap } from './upstreamMerge';
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../..');
 const stepDir = path.join(repoRoot, 'src/step-Phase1a');
 const bsbPath = path.join(repoRoot, 'src/phasingScripts/phase1To2/bsb_tables.tsv');
+const msbPath = path.join(repoRoot, MSB_TABLE);
 const bibleDir = path.join(repoRoot, 'bible');
 const upstreamDir = path.join(bibleDir, 'upstream');
 const lastImportPath = path.join(upstreamDir, 'last-import.json');
 const STEP_REPO = 'STEPBible/STEPBible-Data';
 const BSB_URL = 'https://bereanbible.com/bsb_tables.tsv';
 const BSB_NAME = 'bsb_tables.tsv';
+const MSB_URL = 'https://majoritybible.com/msb_nt_tables.tsv';
+const MSB_NAME = 'msb_nt_tables.tsv';
 
 interface LastImport {
   note: string;
   step: { repository: string; commit: string; commitDate: string; files: Record<string, string> };
   bsb: { url: string; fetched: string; sha256: string };
+  msb: { url: string; fetched: string; sha256: string };
   imported: string;
 }
 
@@ -56,7 +62,7 @@ async function fetchOk(url: string): Promise<Response> {
   return response;
 }
 
-/** Downloads the ten STEP files used by the pipeline (skipping "Older Formats/") and the BSB tables. */
+/** Downloads the ten STEP files used by the pipeline (skipping "Older Formats/") and the BSB and MSB tables. */
 async function download(targetDir: string, stepFileNames: string[]) {
   fs.mkdirSync(targetDir, { recursive: true });
   const commit = await (await fetchOk(`https://api.github.com/repos/${STEP_REPO}/commits/master`)).json() as { sha: string; commit: { committer: { date: string } } };
@@ -71,6 +77,9 @@ async function download(targetDir: string, stepFileNames: string[]) {
   fs.writeFileSync(path.join(targetDir, BSB_NAME), Buffer.from(await (await fetchOk(BSB_URL)).arrayBuffer()));
   const bsbSize = fs.statSync(path.join(targetDir, BSB_NAME)).size;
   if (bsbSize < 10_000_000) throw new Error(`Downloaded BSB tables are only ${bsbSize} bytes; expected a full table`);
+  fs.writeFileSync(path.join(targetDir, MSB_NAME), Buffer.from(await (await fetchOk(MSB_URL)).arrayBuffer()));
+  const msbSize = fs.statSync(path.join(targetDir, MSB_NAME)).size;
+  if (msbSize < 5_000_000) throw new Error(`Downloaded MSB tables are only ${msbSize} bytes; expected a full table`);
   return { commit: commit.sha, commitDate: commit.commit.committer.date };
 }
 
@@ -154,7 +163,8 @@ async function main() {
   const downloadDir = args.fromDir ? path.resolve(args.fromDir) : path.join(args.workDir, 'download');
   const meta = args.fromDir ? { commit: process.env.STEP_COMMIT ?? 'local-files', commitDate: today() } : await download(downloadDir, stepNames);
   const changedFiles = [...stepNames.filter(name => sha256(path.join(downloadDir, name)) !== last.step.files[name]),
-    ...(sha256(path.join(downloadDir, BSB_NAME)) !== last.bsb.sha256 ? [BSB_NAME] : [])];
+    ...(sha256(path.join(downloadDir, BSB_NAME)) !== last.bsb.sha256 ? [BSB_NAME] : []),
+    ...(sha256(path.join(downloadDir, MSB_NAME)) !== last.msb.sha256 ? [MSB_NAME] : [])];
 
   if (!changedFiles.length && !args.force) {
     writeReport(reportFile, { status: 'No upstream changes since the last import.', last, stepCommit: meta.commit, stepDate: meta.commitDate, changedFiles, applied: [], review: [], retired: 0, warnings: [], validation: [], dryRun: args.dryRun });
@@ -187,11 +197,22 @@ async function main() {
     const oursDir = args.dryRun ? path.join(args.workDir, 'ours') : bibleDir;
     if (args.dryRun) fs.cpSync(bibleDir, oursDir, { recursive: true });
     console.log('Merging…');
+    const majorityBase = compareWithMsb(oursDir, msbPath); // our text before the merge, and the MSB as last imported
     const result = mergeUpstream({
       base: loadTables(baseDir), theirs: loadTables(theirsDir), ours: loadTables(oursDir),
       idMap: readIdMap(path.join(upstreamDir, 'id-map.tsv')),
       retiredIds: new Set(readRetired(path.join(upstreamDir, 'retired-ids.tsv')).map(row => row.id)),
     });
+
+    // The Majority text follows the new MSB and the merged text, except in verses we edited.
+    const majority = mergeMajority(majorityBase, compareWithMsb(oursDir, path.join(downloadDir, MSB_NAME)), loadMajority(oursDir), versesInOrder(oursDir),
+      new Set(readRetired(path.join(upstreamDir, 'retired-ids.tsv')).map(row => row.id)));
+    saveMajority(oursDir, majority.rows);
+    const chapterOf = (verse: string) => verse.split(':')[0];
+    result.applied.push(...majority.applied.map(change => ({ category: 'majority' as const, chapter: chapterOf(change.verse), ...change })));
+    result.review.push(...majority.review.map(item => ({ id: `majority:${item.verse}`, category: 'majority' as const, chapter: chapterOf(item.verse), ...item,
+      ours: describeRows(item.currentRows), theirs: describeRows(item.proposedRows), decision: 'pending' as const })));
+    result.retired.push(...majority.retired.map(id => ({ id, reason: 'removed or replaced upstream (majority)' })));
 
     const oursUpstream = path.join(oursDir, 'upstream');
     writeIdMap(path.join(oursUpstream, 'id-map.tsv'), result.idMap);
@@ -206,6 +227,7 @@ async function main() {
       ...last,
       step: { ...last.step, commit: meta.commit, commitDate: meta.commitDate, files: Object.fromEntries(stepNames.map(name => [name, sha256(path.join(downloadDir, name))])) },
       bsb: { ...last.bsb, fetched: today(), sha256: sha256(path.join(downloadDir, BSB_NAME)) },
+      msb: { ...last.msb, fetched: today(), sha256: sha256(path.join(downloadDir, MSB_NAME)) },
       imported: today(),
     };
     fs.writeFileSync(path.join(oursUpstream, 'last-import.json'), JSON.stringify(next, null, 2) + '\n');
@@ -214,6 +236,7 @@ async function main() {
     if (!args.dryRun) {
       for (const name of stepNames) fs.copyFileSync(path.join(downloadDir, name), path.join(stepDir, name));
       fs.copyFileSync(path.join(downloadDir, BSB_NAME), bsbPath);
+      fs.copyFileSync(path.join(downloadDir, MSB_NAME), msbPath);
       for (const script of ['p1-canonical', 'test:phasing']) {
         try { run('npm', ['run', script], repoRoot, logFile); validation.push(`\`npm run ${script}\`: passed`); }
         catch { validation.push(`\`npm run ${script}\`: **failed** (see the workflow log)`); }

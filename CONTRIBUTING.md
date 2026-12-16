@@ -68,6 +68,7 @@ This file is the canonical project guidance for architecture, modularity, and sa
 - Canonical Bible source and its format: `bible/`, `src/phasingScripts/canonical/*`, `src/phasingScripts/phase1FromCanonical.ts`
 - Bulk text corrections (edit lists): `src/phasingScripts/canonical/applyEditList.ts`, documented in `bible/README.md`
 - Reverential capitalization display list: `bible/display/reverent-capitals.tsv`, imported by `src/phasingScripts/canonical/importReverentCapitals.ts`, rendered via `ReverentCapital` in Phase 2 and `createReverentCapitalsModule.ts`
+- Majority text of the New Testament: `bible/majority-text.tsv`, compared and merged by `src/phasingScripts/canonical/majorityText.ts` (`npm run bible:compare-majority`), rendered via `Majority` in Phase 2 and `createNtTextSetting.ts`
 - Upstream refresh workflow: `src/phasingScripts/canonical/upstreamUpdate.ts`, `upstreamMerge.ts`, `applyUpstreamReview.ts`, `.github/workflows/bible-upstream-update.yml`, `bible/upstream/REVIEWING.md`
 - Upstream source parsing logic: `src/phasingScripts/phase1aTo2.ts`, `src/phasingScripts/phase1bTo2.ts`
 - Review tooling and supplement management: `src/phasingScripts/generateAlignmentDoubleCheck.ts`, `src/phasingScripts/applyAlignmentReviewSelections.ts`

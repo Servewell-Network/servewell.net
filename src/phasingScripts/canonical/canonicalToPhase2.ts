@@ -4,9 +4,10 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {
-  CHAPTER_COLUMNS, MAJORITY_TEXT_COLUMNS, MAJORITY_TEXT_FILE, ORIGINAL_COLUMNS, REVERENT_CAPITALS_FILE, TRADITIONAL_COLUMNS, grammarFromTsv, lexiconFromTsv, readTsv, reverentCapitalsFromTsv,
+  CHAPTER_COLUMNS, MAJORITY_TEXT_FILE, ORIGINAL_COLUMNS, REVERENT_CAPITALS_FILE, TRADITIONAL_COLUMNS, grammarFromTsv, lexiconFromTsv, readTsv, reverentCapitalsFromTsv,
   rowsToChapter, serializeChapterJson, type DisplayOptions,
 } from './canonicalFormat';
+import { describeRows, hasItsWords, loadMajority, staleRows, textById } from './majorityText';
 
 export function canonicalToPhase2(canonicalDir: string, docsOutDir: string) {
   const resolvedCanonical = path.resolve(canonicalDir);
@@ -21,7 +22,12 @@ export function canonicalToPhase2(canonicalDir: string, docsOutDir: string) {
   if (fs.existsSync(path.join(canonicalDir, REVERENT_CAPITALS_FILE))) display.reverentCapitals = reverentCapitalsFromTsv(read(REVERENT_CAPITALS_FILE));
   if (fs.existsSync(path.join(canonicalDir, MAJORITY_TEXT_FILE))) {
     display.majorityText = new Map();
-    for (const row of readTsv(read(MAJORITY_TEXT_FILE), MAJORITY_TEXT_COLUMNS, MAJORITY_TEXT_FILE)) display.majorityText.set(row.verse, [...(display.majorityText.get(row.verse) ?? []), row]);
+    const rows = loadMajority(canonicalDir);
+    const texts = textById(canonicalDir);
+    for (const row of staleRows(rows, texts)) {
+      warnings.push(`${MAJORITY_TEXT_FILE}: ${row.id} (${describeRows([row])}) was written for words that have been edited since${hasItsWords(row, texts) ? '' : '; skipped'}. See "New Testament Text" in bible/README.md`);
+    }
+    for (const row of rows.filter(each => hasItsWords(each, texts))) display.majorityText.set(row.verse, [...(display.majorityText.get(row.verse) ?? []), row]);
   }
   for (const chapterRow of chapterRows) {
     const chapterPath = chapterRow.path;

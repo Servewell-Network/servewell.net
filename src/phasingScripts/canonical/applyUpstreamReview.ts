@@ -10,6 +10,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { escapeCell, writeTsv, readTsv } from './canonicalFormat';
+import { loadMajority, retiredBy, saveMajority, versesInOrder } from './majorityText';
 import { ReviewItem, Row, appendRetired, loadChapterRows, loadTables, saveChapterRows, saveTables } from './upstreamMerge';
 
 const HISTORY_COLUMNS = ['date', 'item', 'category', 'decision', 'value', 'by', 'note'];
@@ -27,6 +28,7 @@ export function applyUpstreamReview(reviewFile: string, canonicalDir: string, by
     if (!cache.has(key)) cache.set(key, loadChapterRows(tables, chapter, file) ?? []);
     return cache.get(key)!;
   };
+  let majority: Row[] | undefined;
   const summary = { applied: 0, rejected: 0, stale: 0, pending: 0, unsupported: 0 };
 
   for (const item of review.items) {
@@ -49,6 +51,17 @@ export function applyUpstreamReview(reviewFile: string, canonicalDir: string, by
       rows.splice(start, current.length, ...item.proposedRows);
       const kept = new Set(item.proposedRows.map(row => row.id));
       for (const row of current) if (!kept.has(row.id)) retired.push({ id: row.id, reason: `replaced by accepted upstream review (${item.file})` });
+    } else if (item.category === 'majority' && item.verse && item.proposedRows && item.decision === 'accept') {
+      majority ??= loadMajority(canonicalDir);
+      const current = majority.filter(row => row.verse === item.verse);
+      if (JSON.stringify(current) !== JSON.stringify(item.currentRows)) { remaining.push({ ...item, note: 'stale: verse changed since this review was created' }); summary.stale += 1; continue; }
+      const order = versesInOrder(canonicalDir);
+      const rest = majority.filter(row => row.verse !== item.verse);
+      const place = order.indexOf(item.verse);
+      const at = rest.findIndex(row => order.indexOf(row.verse) > place);
+      rest.splice(at < 0 ? rest.length : at, 0, ...item.proposedRows);
+      majority = rest;
+      for (const id of retiredBy(current, item.proposedRows)) retired.push({ id, reason: 'replaced by accepted upstream review (majority)' });
     } else if (item.category === 'verse-removed' && item.file && item.verse) {
       const rows = rowsFor(item.chapter, item.file);
       for (const row of rows.filter(candidate => candidate.verse === item.verse)) retired.push({ id: row.id, reason: 'verse removed by accepted upstream review' });
@@ -74,6 +87,7 @@ export function applyUpstreamReview(reviewFile: string, canonicalDir: string, by
     saveChapterRows(tables, chapter, file, rows);
   }
   saveTables(tables);
+  if (majority) saveMajority(canonicalDir, majority);
   const upstreamDir = path.join(canonicalDir, 'upstream');
   if (retired.length) appendRetired(path.join(upstreamDir, 'retired-ids.tsv'), retired, date);
   const historyFile = path.join(upstreamDir, 'history.tsv');

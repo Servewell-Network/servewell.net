@@ -1,6 +1,6 @@
 name: Bible upstream update
 
-# Quarterly: download the latest STEPBible-Data files and BSB tables, merge upstream changes into bible/,
+# Quarterly: download the latest STEPBible-Data files and BSB and MSB tables, merge upstream changes into bible/,
 # open a pull request with the report, and email the result (good or bad).
 # Setup (repository settings): secret RESEND_API_KEY; variable UPSTREAM_REPORT_EMAIL (recipient);
 # Actions > General > "Allow GitHub Actions to create and approve pull requests" must be enabled.
@@ -56,7 +56,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "$branch"
-          git add bible src/step-Phase1a src/phasingScripts/phase1To2/bsb_tables.tsv
+          git add bible src/step-Phase1a src/phasingScripts/phase1To2/bsb_tables.tsv src/phasingScripts/phase1To2/msb_nt_tables.tsv
           git commit -m "feat(bible): upstream update $(date -u +%F)"
           git push origin "$branch"
           head -c 60000 "$REPORT" > "$RUNNER_TEMP/pr-body.md"
