@@ -323,6 +323,10 @@
       title: 'Copy simplification',
       content: '<p><strong>Value</strong><br>Makes it easier to copy Bible text in a clean, readable format \u2014 without stray formatting, reference numbers, or interlinear annotations \u2014 suitable for pasting into messages, notes, or presentations.</p><p><strong>Status</strong><br>Experimental</p><p><strong>Steps to use</strong><br>Select any verse text and use the browser copy action, or use the dedicated copy button where available. The text is formatted to include just the reference and readable verse text.</p>'
     },
+    'need-word-dictionary': {
+      title: 'Dictionary on word study pages',
+      content: '<p><strong>Value</strong><br>Shows what the original Hebrew, Aramaic, or Greek word means, and which verses use it in each sense, right where you can read those verses.</p><p><strong>Status</strong><br>Experimental. A few very common Hebrew words do not have an entry yet.</p><p><strong>Steps to use</strong><br>Open any <a href="https://words.servewell.net/grace">word study page</a> and open &ldquo;Dictionary&rdquo; near the top. The most common meaning comes first. Open the verses under a meaning to read them. The definitions are adapted from the dictionaries of the United Bible Societies; see <a href="/about#sources">Sources</a>.</p>'
+    },
     'need-word-study-groupings': {
       title: 'Word study groupings',
       content: '<p><strong>Value</strong><br>Lets readers reorganize word study results by translation rendering, grammatical slot, or Bible book \u2014 making it easier to see patterns and compare usage across contexts.</p><p><strong>Status</strong><br>Experimental</p><p><strong>Steps to use</strong><br>Open any word study page. Use the group-by radio buttons to switch between Translation, Grammar, and Document groupings. Your last choice is remembered across visits.</p>'

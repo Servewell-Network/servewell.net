@@ -530,6 +530,87 @@
     }
     return parts.length ? `${anchorHtml}<div class="ws-footer">${parts.join("")}</div>` : "";
   }
+  var MEANINGS_SHOWN = 4;
+  function renderMeaningVerses(refs, slots) {
+    const instancesByVerse = /* @__PURE__ */ new Map();
+    for (const slot of Object.values(slots)) {
+      for (const [rendering, trans] of Object.entries(slot.translations)) {
+        for (const inst of trans.instances) {
+          const m = inst.ref.match(/^([0-9]?[A-Za-z]+)(\d+:\d+)/);
+          if (!m) continue;
+          const verse = (BOOK_ABBREV_ALIASES[m[1]] ?? m[1]) + m[2];
+          instancesByVerse.set(verse, [...instancesByVerse.get(verse) ?? [], { ...inst, rendering }]);
+        }
+      }
+    }
+    const links = /* @__PURE__ */ new Map();
+    const texts = [];
+    for (const ref of refs) {
+      const instances = instancesByVerse.get(ref);
+      if (instances) {
+        texts.push(...instances.map((inst) => docInstHtml(inst, inst.rendering)));
+        continue;
+      }
+      const m = ref.match(/^([0-9]?[A-Za-z]+)(\d+:\d+)/);
+      const url = refToUrl(ref);
+      if (!m || !url) continue;
+      const book = BOOK_TO_DISPLAY_NAME[m[1]];
+      links.set(book, [...links.get(book) ?? [], `<a href="${esc(url)}">${m[2]}</a>`]);
+    }
+    const linkList = [...links].map(([book, items]) => `<p class="ws-meaning-refs"><span>${esc(book)}</span> ${items.join(", ")}</p>`).join("");
+    return texts.join("") + (linkList && texts.length ? `<p class="ws-section-desc">Also in:</p>` : "") + linkList;
+  }
+  function renderMeaning(meaning, index) {
+    const count = meaning.refs.length;
+    const title = meaning.glosses.join(", ");
+    return [
+      `<li class="ws-meaning">`,
+      title ? `<strong>${esc(title)}</strong>` : "",
+      meaning.definition ? `<p class="ws-meaning-text">${esc(meaning.definition)}</p>` : "",
+      // Filled when opened (wireDictionary): a common word has thousands of verses.
+      count ? `<details class="ws-meaning-verses" data-meaning="${index}"><summary>${count.toLocaleString()} verse${count === 1 ? "" : "s"}</summary></details>` : "",
+      `</li>`
+    ].join("");
+  }
+  function renderDictionary(meanings, lang) {
+    if (!meanings?.length) return "";
+    const items = meanings.map(renderMeaning);
+    const list = (html, start) => `<ol class="ws-meaning-list" start="${start}">${html.join("")}</ol>`;
+    const hidden = items.length - MEANINGS_SHOWN;
+    const body = hidden > 1 ? `${list(items.slice(0, MEANINGS_SHOWN), 1)}<details class="ws-meanings-more"><summary>${hidden} more meanings</summary>${list(items.slice(MEANINGS_SHOWN), MEANINGS_SHOWN + 1)}</details>` : list(items, 1);
+    const source = lang === "Greek" ? "UBS Dictionary of New Testament Greek" : "UBS Dictionary of Biblical Hebrew";
+    return [
+      `<details class="ws-dictionary"><summary>Dictionary</summary>`,
+      body,
+      `<p class="ws-dictionary-credit">Adapted from the <a href="https://github.com/ubsicap/ubs-open-license">${source}</a> \xA9 United Bible Societies, `,
+      `<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>`,
+      `</details>`
+    ].join("");
+  }
+  function wireDictionary(data) {
+    const meanings = "meanings" in data ? data.meanings ?? [] : [];
+    document.querySelectorAll("details.ws-meaning-verses").forEach((details) => {
+      details.addEventListener("toggle", () => {
+        const meaning = meanings[Number(details.dataset.meaning)];
+        if (meaning) details.insertAdjacentHTML("beforeend", renderMeaningVerses(meaning.refs, data.ancientWord.slots));
+      }, { once: true });
+    });
+  }
+  function injectDictionaryStyles() {
+    const style = document.createElement("style");
+    style.textContent = [
+      `.ws-dictionary{background:var(--pane-bg);border:1px solid var(--pane-border);border-radius:8px;padding:0 1rem;margin:.8rem 0;max-width:52rem;}`,
+      `.ws-dictionary>summary{cursor:pointer;font-weight:600;padding:.55rem 0;}`,
+      `.ws-meaning-list{margin:0;padding-left:1.4rem;}`,
+      `.ws-meaning{margin:.55rem 0;line-height:1.45;}`,
+      `.ws-meaning-text{margin:.1rem 0 0;font-size:.95rem;}`,
+      `.ws-meaning-verses summary,.ws-meanings-more>summary{cursor:pointer;font-size:.85rem;color:var(--link);padding:.15rem 0;}`,
+      `.ws-meaning-refs{margin:.25rem 0;font-size:.9rem;}`,
+      `.ws-meaning-refs span{font-weight:600;}`,
+      `.ws-dictionary-credit{font-size:.75rem;color:var(--muted);margin:.7rem 0;}`
+    ].join("");
+    document.head.appendChild(style);
+  }
   function renderMain(data, container) {
     const meta = data.ancientWord._meta;
     const hasRelatedSection = !!(data.relatedFiles?.length || data.crossRefs?.length);
@@ -558,8 +639,9 @@
     const expandBtn = hasAnyCollapse ? ` <button id="ws-expand-all" class="ws-expand-btn">Expand all</button>` : "";
     container.innerHTML = [
       `<h1>${esc(displayWord)}${esc(suffix)} <span class="ws-title-sub">\xB7 ${subtitleParts.join(" \xB7 ")}</span></h1>`,
-      `<p class="ws-meta-stats">${meta.totalInstances.toLocaleString()} total instance${meta.totalInstances === 1 ? "" : "s"} \xB7 ${mergedSlotCount} grammar slot${mergedSlotCount === 1 ? "" : "s"}${expandBtn}</p>`,
       seeAlsoHtml,
+      renderDictionary(data.meanings, meta.lang),
+      `<p class="ws-meta-stats">${meta.totalInstances.toLocaleString()} total instance${meta.totalInstances === 1 ? "" : "s"} \xB7 ${mergedSlotCount} grammar slot${mergedSlotCount === 1 ? "" : "s"}${expandBtn}</p>`,
       renderGroupByControl(),
       `<div id="ws-slots">${slotsHtml}</div>`,
       footer
@@ -645,6 +727,8 @@
       renderMain(data, renderEl);
     }
     injectGroupByStyles();
+    injectDictionaryStyles();
+    wireDictionary(data);
     wireExpandAll();
     wireGroupBy(data);
   })();

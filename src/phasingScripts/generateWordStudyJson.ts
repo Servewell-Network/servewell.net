@@ -30,6 +30,7 @@ import path from 'path';
 import { createRequire } from 'node:module';
 import type { EnglishInsertion, EnglishWordInfo, MajorityWord } from './phase1To2/phase2Types';
 import { majorityVerseText, type VerseText } from './phase2To3/majorityVerseText';
+import { loadMeanings } from './wordDefinitions';
 const _require = createRequire(import.meta.url);
 const winkLemmatizer = _require('wink-lemmatizer') as {
   noun: (w: string) => string;
@@ -359,6 +360,7 @@ function assignFile(lemma: string, strongsId: string): string {
 // Per-file data and running counts
 // ---------------------------------------------------------------------------
 const wordFileData = new Map<string, WordFileAcc>();
+const meanings = loadMeanings(path.join(ROOT, 'bible/definitions'));
 // `${fileName}::${grammarCode}` → total instances for this grammar slot
 const grammarRunningCounts = new Map<string, number>();
 // `${fileName}::${grammarCode}::${rendering}` → total instances for this translation
@@ -1181,9 +1183,11 @@ for (const [fileName, data] of wordFileData) {
     }
   }
 
+  const wordMeanings = meanings.get(/^[HG]\d+/.exec(data.strongsId)?.[0] ?? '');
   const output = {
     ...(related.length > 0 ? { relatedFiles: related } : {}),
     ...(crossRefs.length > 0 ? { crossRefs } : {}),
+    ...(wordMeanings ? { meanings: wordMeanings } : {}),
     ancientWord: {
       _meta: {
         wordKey: data.wordKey,

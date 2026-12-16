@@ -21,6 +21,7 @@
     "need-search-all",
     "need-concordance-word-studies",
     "need-copy-simplification",
+    "need-word-dictionary",
     "need-word-study-groupings",
     "need-recent-changes",
     "need-receiving-suggestions",
@@ -110,6 +111,7 @@
     "need-wcag-aa",
     "need-word-popover-literal",
     "need-word-popover-traditional",
+    "need-word-dictionary",
     "need-word-study-groupings"
   ]
 }
