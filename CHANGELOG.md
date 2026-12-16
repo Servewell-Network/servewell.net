@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.1.26](https://github.com/Servewell-Network/servewell.net/compare/v0.1.25...v0.1.26) (2026-12-16)
+
+
+### Features
+
+* search finds New Testament wording that only the Majority text has ([eb063e6](https://github.com/Servewell-Network/servewell.net/commit/eb063e662576916bccfcda8e74d51792b7e7d74f))
+* search suggests similar words ("Try also") ([1f28e7c](https://github.com/Servewell-Network/servewell.net/commit/1f28e7c3ca8ef93a609e2f1a6b7db382a10d15a3))
+
 ## [0.1.25](https://github.com/Servewell-Network/servewell.net/compare/v0.1.24...v0.1.25) (2026-12-16)
 
 
