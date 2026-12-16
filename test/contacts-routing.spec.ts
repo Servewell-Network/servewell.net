@@ -4,8 +4,7 @@ import { mkdtemp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
-import ts from 'typescript';
-import { unstable_dev } from 'wrangler';
+import { experimental_readRawConfig, unstable_dev } from 'wrangler';
 
 describe('Contacts asset routing baseline', () => {
   let temporaryDirectory: string;
@@ -27,10 +26,8 @@ describe('Contacts asset routing baseline', () => {
     await mkdir(path.join(assetsDirectory, 'js'), { recursive: true });
     await writeFile(path.join(assetsDirectory, 'js', 'routing-test.js'), 'export const routingTest = true;');
 
-    const configText = await readFile(path.resolve('wrangler.jsonc'), 'utf8');
-    const parsed = ts.parseConfigFileTextToJson('wrangler.jsonc', configText);
-    if (parsed.error) throw new Error(ts.flattenDiagnosticMessageText(parsed.error.messageText, '\n'));
-    const config = parsed.config;
+    const config = experimental_readRawConfig({ config: path.resolve('wrangler.jsonc') }).rawConfig;
+    if (!config.assets) throw new Error('wrangler.jsonc has no assets');
     routingRules = config.assets.run_worker_first;
     config.assets.directory = assetsDirectory;
     const baselineConfigPath = path.join(temporaryDirectory, 'wrangler-baseline.json');

@@ -57,20 +57,20 @@
 		"decryptControlled": "unzip -o controlled.zip -d . && rm controlled.zip"
 	},
 	"devDependencies": {
-		"@aws-sdk/client-s3": "^3.796.0",
-		"@cloudflare/vitest-pool-workers": "^0.8.19",
-		"@commitlint/cli": "^20.5.0",
-		"@commitlint/config-conventional": "^20.5.0",
-		"@playwright/test": "^1.59.1",
-		"@types/better-sqlite3": "^7.6.13",
-		"@types/node": "^25.5.0",
-		"better-sqlite3": "^12.9.0",
+		"@aws-sdk/client-s3": "^3.1191.0",
+		"@cloudflare/vitest-plugin": "1.11.1",
+		"@commitlint/cli": "^21.3.0",
+		"@commitlint/config-conventional": "^21.3.0",
+		"@playwright/test": "^1.66.0",
+		"@types/better-sqlite3": "^9.6.0",
+		"@types/node": "^25.9.13",
+		"better-sqlite3": "^13.2.0",
 		"husky": "^9.1.7",
 		"standard-version": "^9.5.0",
-		"tsx": "^4.21.0",
-		"typescript": "^5.5.2",
-		"vitest": "~3.2.0",
-		"wrangler": "^4.94.0"
+		"tsx": "^4.23.16",
+		"typescript": "^7.0.2",
+		"vitest": "^5.1.2",
+		"wrangler": "~4.172.1"
 	},
 	"dependencies": {
 		"unicode-case-folding": "2.1.0",

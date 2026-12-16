@@ -9,7 +9,7 @@ for ServeWell.Net. It is designed to be checked in as-is and implemented increme
 
 | Area | Status |
 |---|---|
-| Unit/integration tests | 3 tests via Vitest + `@cloudflare/vitest-pool-workers` |
+| Unit/integration tests | 3 tests via Vitest + `@cloudflare/vitest-plugin` |
 | Coverage | Worker endpoints: votes, auth state |
 | CI | None |
 | CD | Manual `npx wrangler deploy` |
@@ -68,7 +68,7 @@ Notes:
 - `npx tsc --noEmit` catches TypeScript errors that the editor might not surface.
 - `npm test -- --run` exits after one pass (no watch mode) for CI.
 - No secrets needed for this phase — tests run against the local KV/D1 mocks provided
-  by `@cloudflare/vitest-pool-workers`.
+  by `@cloudflare/vitest-plugin`.
 
 ### 1.2 Add `tsconfig.json` `strict` check
 

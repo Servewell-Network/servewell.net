@@ -36,6 +36,7 @@ test('the New Testament text can be Eclectic, Majority, or both, and the choice 
   await page.locator('button[data-action="menu-open"]:visible').first().click();
   await page.getByRole('link', { name: 'Open details for New Testament text' }).click();
   await expect(page).toHaveURL(/\/features#need-nt-text$/);
+  await page.waitForLoadState(); // the click does nothing until the page's script has run
   // A real click fails if the sticky header covers the row.
   await page.locator('#need-nt-text .task-name').click({ timeout: 5000 });
   await expect(page.locator('#popoverContent')).toContainText('Gray words without brackets');
