@@ -21,6 +21,7 @@ export default defineConfig({
 			'test/api-contracts.spec.ts',
 			'test/word-search-logic.spec.ts',
 			'test/site-review.spec.ts',
+			'test/notes-api.spec.ts',
 		],
 	},
 });

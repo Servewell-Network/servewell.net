@@ -8,6 +8,7 @@ declare namespace Cloudflare {
 	interface Env {
 		VOTES: KVNamespace;
 		RECOVERY_LOG: KVNamespace;
+		NOTES_BUCKET: R2Bucket;
 		AUTH_DB: D1Database;
 		ASSETS: Fetcher;
 		AUTH_FROM_EMAIL: string;

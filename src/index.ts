@@ -17,6 +17,9 @@ import { readContactsSnapshot } from './contacts/snapshot';
 import { readContactsExport } from './contacts/export';
 import { acquireContactReservation, heartbeatContactReservation, releaseContactReservation } from './contacts/reservations';
 import { handleSiteReview, recordSiteHistory } from './siteReview';
+import { notesPage } from './notes/privateNotesPage';
+import { handleNotesApi, isNotesApi } from './notes/notesApi';
+import { previewNotes, runNotesSchedule } from './notes/notesPublish';
 
 type AuthDbEnv = Env & {
 	AUTH_DB?: D1Database;
@@ -202,6 +205,13 @@ export default {
 		if (url.pathname === '/my' || url.pathname.startsWith('/my/')) {
 			return handlePrivateArea(request, env as AuthDbEnv, url);
 		}
+		if (isNotesApi(url.pathname)) {
+			return handleNotesApi(request, env, url, async () => {
+				const user = await requireAuthUser(request, env as AuthDbEnv);
+				return user && { userId: user.id, moderator: (await getUserRoles(env.AUTH_DB, user.id)).includes('moderator') };
+			});
+		}
+		if (url.pathname.startsWith('/notes-preview/') && ['localhost', '127.0.0.1'].includes(url.hostname)) return previewNotes(env, url);
 		if (method === 'GET' && url.pathname === '/api/site-review') return handleSiteReview(request, env as AuthDbEnv, url);
 		if (url.pathname === '/api/my' || url.pathname.startsWith('/api/my/')) {
 			const user = await requireAuthUser(request, env as AuthDbEnv);
@@ -428,6 +438,11 @@ export default {
 		await runNotificationSweep(authEnv);
 		await runChapterHealthCheck(authEnv);
 		if (authEnv.AUTH_DB) await purgeExpiredContactTrash(authEnv.AUTH_DB);
+		try {
+			await runNotesSchedule(env, event.scheduledTime);
+		} catch (error) {
+			console.error('[notes] scheduled run failed:', error);
+		}
 		// Once a day, at the first run after 02:00 UTC, when yesterday's totals are complete.
 		const time = new Date(event.scheduledTime);
 		if (time.getUTCHours() === 2 && time.getUTCMinutes() < 5) {
@@ -1382,6 +1397,12 @@ async function handlePrivateArea(request: Request, env: AuthDbEnv, url: URL): Pr
 			const roles = env.AUTH_DB ? await getUserRoles(env.AUTH_DB, user.id) : [];
 			const hasList = await userHasContactsList(env.AUTH_DB, user.id);
 			return new Response(privateIndexPage(roles.includes('ambassador') || hasList, hasList, roles.includes('ambassador'), user.displayName || user.email, user.id), { headers: { ...headers, 'Content-Type': 'text/html; charset=utf-8' } });
+		}
+		if (url.pathname === '/my/drafts/' || /^\/my\/drafts\/[a-z0-9-]+$/.test(url.pathname)) {
+			return new Response(notesPage('drafts'), { headers: { ...headers, 'Content-Type': 'text/html; charset=utf-8' } });
+		}
+		if (url.pathname === '/my/note-moderation/' && env.AUTH_DB && (await getUserRoles(env.AUTH_DB, user.id)).includes('moderator')) {
+			return new Response(notesPage('moderation'), { headers: { ...headers, 'Content-Type': 'text/html; charset=utf-8' } });
 		}
 		if (url.pathname === '/my/contacts/preview/') {
 			const fixture = {

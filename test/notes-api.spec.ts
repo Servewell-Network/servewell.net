@@ -1,0 +1,122 @@
+import { env } from 'cloudflare:test';
+import { beforeEach, describe, expect, it } from 'vitest';
+import worker from '../src/index';
+import notesMigration from '../migrations/0002_notes.sql?raw';
+import { workerFetch } from './helpers';
+import { runNotesSchedule, writeQueuedFiles } from '../src/notes/notesPublish';
+
+const words = (verse: string, text: string) => text.split(' ').map((word, index) => [`${verse}.t${index + 1}`, word]);
+const JOHN_3 = {
+	book: 'John', chapter: 3, url: '/-/John/3', verses: {
+		'Jhn3:16': words('Jhn3:16', 'For God so loved the world that He gave His one and only Son, that everyone who believes in Him shall not perish but have eternal life.'),
+		'Jhn3:17': words('Jhn3:17', 'For God did not send His Son into the world to condemn the world, but to save the world through Him.'),
+	},
+};
+const testEnv = { ...env, ASSETS: { fetch: async (input: string) => input.endsWith('/-/_words/Jhn3.json') ? Response.json(JOHN_3) : new Response('', { status: 404 }) } as unknown as Fetcher };
+
+type Json = Record<string, any>;
+async function call(method: string, path: string, cookie = '', body?: unknown, headers: Record<string, string> = {}): Promise<{ status: number; json: Json; response: Response }> {
+	const response = await worker.fetch!(new Request(`http://localhost${path}`, {
+		method, headers: { cookie, ...(body === undefined ? {} : { origin: 'http://localhost', 'content-type': 'application/json' }), ...headers }, body: body === undefined ? undefined : JSON.stringify(body),
+	}) as never, testEnv as never, {} as never);
+	return { status: response.status, json: response.status === 204 ? {} : await response.clone().json() as Json, response };
+}
+
+async function signIn(email = `reader-${crypto.randomUUID()}@example.com`): Promise<string> {
+	const post = (path: string, body: unknown) => workerFetch(path, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
+	const link = await (await post('/api/auth/request-link', { email })).json() as { dev_magic_link: string };
+	const consumed = await post('/api/auth/consume', { token: new URL(link.dev_magic_link).searchParams.get('token') });
+	return consumed.headers.get('set-cookie')!.split(';')[0];
+}
+
+const FIELDS = { linkText: 'God’s Gift', body: 'He *gave* his Son.\n\n- freely\n- for all', tags: ['❤️', 'Word', 'Nonsense'], words: ['Jhn3:16.t4', 'Jhn3:16.t9'] };
+const index = async (page: string) => (await (await env.NOTES_BUCKET.get(`_index/${page}.json`))?.json() as Json | undefined)?.notes;
+
+describe('notes', () => {
+	let reader: string;
+	let moderator: string;
+	beforeEach(async () => {
+		reader = await signIn();
+		moderator = await signIn('moderator@example.com');
+		await env.AUTH_DB.batch(notesMigration.split(';').map(statement => statement.trim()).filter(Boolean).map(statement => env.AUTH_DB.prepare(statement)));
+	});
+
+	it('needs a signed-in person, our own page, words and consent', async () => {
+		expect((await call('GET', '/api/my/notes')).status).toBe(401);
+		expect((await call('POST', '/api/my/notes', reader, FIELDS, { origin: 'https://example.com' })).status).toBe(403);
+		expect((await call('POST', '/api/my/notes', reader, { ...FIELDS, words: [] })).json.error.code).toBe('WORDS_REQUIRED');
+		expect((await call('POST', '/api/my/notes', reader, { ...FIELDS, words: ['Jhn3:99.t1'] })).json.error.code).toBe('UNKNOWN_WORD');
+		expect((await call('POST', '/api/my/notes', reader, { ...FIELDS, submit: true })).json.error.code).toBe('CONSENT_REQUIRED');
+		expect((await call('GET', '/api/my/notes', reader)).json.notes).toEqual([]);
+		expect((await call('GET', '/api/moderation/notes', reader)).status).toBe(403);
+	});
+
+	it('goes from draft to moderator to published page', async () => {
+		const { json: { note } } = await call('POST', '/api/my/notes', reader, FIELDS);
+		expect(note).toMatchObject({ slug: 'gods-gift', status: 'draft', live: false, tags: ['Word', '❤️'], words: ['Jhn3:16.t4', 'Jhn3:16.t9'] });
+		// Nobody else can see a draft, moderators included.
+		expect((await call('GET', `/api/my/notes/${note.id}`, moderator)).status).toBe(404);
+		expect((await call('GET', `/api/moderation/notes/${note.id}`, moderator)).status).toBe(404);
+
+		expect((await call('POST', `/api/my/notes/${note.id}/submit`, reader, { revision: 1, consent: true })).json.note.status).toBe('proposed');
+		expect((await call('GET', '/api/moderation/notes', moderator)).json.notes).toHaveLength(1);
+		expect(await index('Jhn3')).toBeUndefined();
+		const decided = await call('POST', `/api/moderation/notes/${note.id}`, moderator, { revision: 1, decision: 'approve', linkText: 'God’s Great Gift' });
+		expect(decided.json.note).toMatchObject({ status: 'published', live: true, slug: 'gods-great-gift' });
+
+		const page = await (await env.NOTES_BUCKET.get('gods-great-gift'))!.text();
+		expect(page).toContain('<h1>God’s Great Gift</h1>');
+		expect(page).toContain('Context: <a href="https://servewell.net/-/John/3#16">John 3:16</a>');
+		expect(page).toContain('<span class="note-word note-significant" data-id="Jhn3:16.t4">loved</span>');
+		expect(page).toContain('…</blockquote>');
+		expect(page).not.toContain('perish');
+		expect(await index('Jhn3')).toEqual([{ slug: 'gods-great-gift', linkText: 'God’s Great Gift', tags: ['Word', '❤️'], words: ['Jhn3:16.t4', 'Jhn3:16.t9'] }]);
+	});
+
+	it('keeps the published copy until a change to it is approved', async () => {
+		const { json: { note } } = await call('POST', '/api/my/notes', moderator, { ...FIELDS, submit: true, consent: true, autoApproveHours: 0 });
+		expect(note.status).toBe('published');
+		const changed = await call('PUT', `/api/my/notes/${note.id}`, moderator, { ...FIELDS, revision: 1, linkText: 'Another Heading', words: ['Jhn3:17.t5'] });
+		expect(changed.json.note).toMatchObject({ status: 'draft', live: true, slug: 'gods-gift', revision: 2 });
+		expect((await call('PUT', `/api/my/notes/${note.id}`, moderator, { ...FIELDS, revision: 1 })).status).toBe(409);
+		await writeQueuedFiles(testEnv);
+		expect((await index('Jhn3'))[0]).toMatchObject({ linkText: 'God’s Gift', words: ['Jhn3:16.t4', 'Jhn3:16.t9'] });
+		await call('POST', `/api/my/notes/${note.id}/submit`, moderator, { revision: 2, consent: true, autoApproveHours: 0 });
+		expect((await index('Jhn3'))[0]).toMatchObject({ slug: 'gods-gift', linkText: 'Another Heading', words: ['Jhn3:17.t5'] });
+	});
+
+	it('publishes by itself after the hours a moderator chose', async () => {
+		const { json: { note } } = await call('POST', '/api/my/notes', moderator, { ...FIELDS, submit: true, consent: true });
+		expect(note.status).toBe('scheduled');
+		await runNotesSchedule(testEnv, Date.now() + 23 * 3600_000);
+		expect(await index('Jhn3')).toBeUndefined();
+		await runNotesSchedule(testEnv, Date.now() + 25 * 3600_000);
+		expect(await index('Jhn3')).toHaveLength(1);
+	});
+
+	it('links notes to words of notes, ranks by corrections, and takes a note down', async () => {
+		const publish = async (fields: Json) => (await call('POST', '/api/my/notes', moderator, { ...FIELDS, ...fields, submit: true, consent: true, autoApproveHours: 0 })).json.note;
+		const first = await publish({ linkText: 'First' });
+		await publish({ linkText: 'Second' });
+		expect((await index('Jhn3')).map((each: Json) => each.linkText)).toEqual(['First', 'Second']);
+		const correction = await publish({ linkText: 'Not quite', correction: true, words: [`${first.id}.w2`] });
+		expect(correction.status).toBe('published');
+		expect(await index(first.id)).toEqual([expect.objectContaining({ linkText: 'Not quite', correction: true, words: [`${first.id}.w2`] })]);
+		expect((await index('Jhn3')).map((each: Json) => each.linkText)).toEqual(['Second', 'First']);
+
+		expect((await call('POST', '/api/my/notes/links', reader, { note: 'https://notes.servewell.net/second', words: ['Jhn3:17.t2'] })).status).toBe(200);
+		const [link] = (await call('GET', '/api/moderation/notes', moderator)).json.links;
+		await call('POST', `/api/moderation/notes/links/${link.id}`, moderator, { decision: 'approve' });
+		expect((await index('Jhn3'))[0].words).toContain('Jhn3:17.t2');
+
+		await call('POST', `/api/moderation/notes/${first.id}`, moderator, { revision: 1, decision: 'take-down', reason: 'duplicate' });
+		expect(await env.NOTES_BUCKET.get('first')).toBeNull();
+		expect((await index('Jhn3')).map((each: Json) => each.linkText)).toEqual(['Second']);
+	});
+
+	it('lets pages of notes.servewell.net, and no other site, use the API', async () => {
+		const preflight = (origin: string) => call('OPTIONS', '/api/my/notes', '', undefined, { origin });
+		expect((await preflight('https://notes.servewell.net')).response.headers.get('access-control-allow-origin')).toBe('https://notes.servewell.net');
+		expect((await preflight('https://example.com')).response.headers.get('access-control-allow-origin')).toBeNull();
+	});
+});

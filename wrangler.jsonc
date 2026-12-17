@@ -33,6 +33,13 @@
 			"database_id": "b830fdcb-2dd6-43c6-af10-b6ee6a3df9f0"
 		}
 	],
+	// The pages of notes.servewell.net. The bucket must exist before deploying (see docs/notes.md).
+	"r2_buckets": [
+		{
+			"binding": "NOTES_BUCKET",
+			"bucket_name": "servewell-notes"
+		}
+	],
 	"observability": {
 		"enabled": true
 	},
