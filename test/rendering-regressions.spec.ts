@@ -97,5 +97,5 @@ describe('original words on word study pages', () => {
     }
     expect(missing).toEqual([]);
     expect(repeated).toEqual([]);
-  });
+  }, 30_000); // reads every word file, which can pass the usual 5 seconds
 });
