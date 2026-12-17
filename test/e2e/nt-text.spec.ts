@@ -1,6 +1,8 @@
 import { expect, test } from '@playwright/test';
 
 test('the New Testament text can be Eclectic, Majority, or both, and the choice is kept', async ({ page }) => {
+  // Without the interlinears, so that the verse reads as plain text.
+  await page.addInitScript(() => ['transliteration', 'alternate-words'].forEach(id => localStorage.setItem(`servewell-module-${id}`, '0')));
   await page.goto('/-/Matthew/5');
   const verse = page.locator('article.snippet-row[id="44"] .traditional-pane');
   const choose = async (label: RegExp) => {

@@ -207,11 +207,11 @@
 					{ type: 'page', title: `${label}: Matthew 5:44 - Eclectic (no gray, no ⟦ ⟧)`, path: '/-/Matthew/5#44', width: 1220, height: 600, actions: [
 						{ selector: 'input[data-setting="nt-text"][value="early"]', event: 'check' }
 					] },
-					{ type: 'page', title: `${label}: Psalm 23 - Alternate words interlinear`, path: '/-/Psalms/23', width: 1220, height: 600, actions: [
-						{ selector: 'input[data-module-id="alternate-words"]', event: 'check' }
+					{ type: 'page', title: `${label}: Psalm 23 - Alternate words only`, path: '/-/Psalms/23', width: 1220, height: 600, actions: [
+						{ selector: 'input[data-module-id="transliteration"]', event: 'uncheck' }
 					] },
-					// Leaves both rows on, so the dark mode slides show them too.
-					{ type: 'page', title: `${label}: Psalm 23 - Alternate words and Transliteration (same colors)`, path: '/-/Psalms/23', width: 1220, height: 600, actions: [
+					// Leaves both on, as they are by default.
+					{ type: 'page', title: `${label}: Psalm 23 - Both interlinears (Yahweh | Yah.weh, same colors)`, path: '/-/Psalms/23', width: 1220, height: 600, actions: [
 						{ selector: 'input[data-module-id="transliteration"]', event: 'check' }
 					] }
 				];

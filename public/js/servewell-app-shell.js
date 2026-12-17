@@ -3600,18 +3600,22 @@ body.app-panel-open #app-shell-root .app-overlay {
         const meta = parseDataM(btn.dataset.m ?? "");
         const color = colorMap.get(meta["mid"] ?? "");
         const isLiteral = btn.closest(".literal-pane") !== null;
-        const rows = [];
-        if (shown.transliteration || isLiteral) rows.push(["word-translit", meta["tr"] ?? ""]);
-        if (shown.alternates && !isLiteral) rows.push(["word-alternate", btn.dataset.alt ?? ""]);
-        if (!color && rows.every(([, text]) => !text)) return;
+        const parts = [
+          ["word-alternate", shown.alternates && !isLiteral ? btn.dataset.alt : void 0],
+          ["word-translit", shown.transliteration || isLiteral ? meta["tr"] : void 0]
+        ];
+        const texts = parts.filter(([, text]) => text);
+        if (!color && !texts.length) return;
         const area = document.createElement("span");
         area.className = "word-interlinear";
         if (color) area.style.background = color;
-        for (const [className, text] of rows) {
-          const row = document.createElement("span");
-          row.className = className;
-          row.textContent = text || "\xA0";
-          area.appendChild(row);
+        if (!texts.length) area.textContent = "\xA0";
+        for (const [className, text] of texts) {
+          if (area.childNodes.length) area.append(" | ");
+          const part = document.createElement("span");
+          part.className = className;
+          part.textContent = text;
+          area.appendChild(part);
         }
         area.addEventListener("click", () => btn.click());
         wrap.appendChild(area);
@@ -3644,26 +3648,24 @@ body.app-panel-open #app-shell-root .app-overlay {
   cursor: pointer;
   user-select: none;
 }
-.word-interlinear > span {
-  display: block;
-}
 .word-alternate {
   font-style: italic;
 }
 `;
     document.head.appendChild(style);
   }
-  function interlinearModule(row, module) {
+  function interlinearModule(part, module) {
     return {
       ...module,
       active: false,
+      defaultActive: true,
       includeInMenu: true,
       activate() {
-        this.active = shown[row] = true;
+        this.active = shown[part] = true;
         applyInterlinear();
       },
       deactivate() {
-        this.active = shown[row] = false;
+        this.active = shown[part] = false;
         applyInterlinear();
       }
     };
@@ -4646,7 +4648,7 @@ ${bodyText}` : prefix : bodyText;
     return { verseSet, primaryVerseSet, totalInstances, hasOverflow, sampleByVerse, litByVerse, tradByVerse };
   }
 
-  // node_modules/unicode-case-folding/index.mjs
+  // ../servewell.net/node_modules/unicode-case-folding/index.mjs
   function e(e2) {
     if (typeof e2 != `string`) throw TypeError(`Input must be a string`);
   }
@@ -6117,8 +6119,8 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     modules.register(devTimeModule);
     modules.register(createBibleNavModule(delegator));
     modules.register(createVerseNumberPopoverModule(delegator));
-    modules.register(createTransliterationModule());
     modules.register(createAlternateWordsModule());
+    modules.register(createTransliterationModule());
     modules.register(createReverentCapitalsModule());
     modules.register(createSelectionControlModule());
     modules.register(createWordSearchModule());

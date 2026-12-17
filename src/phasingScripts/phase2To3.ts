@@ -38,8 +38,7 @@ const METADATA_LABEL_TO_KEY: Record<string, string> = {
   Occurrences: 'occ',
   'Majority Text': 'mt',
   'Eclectic Text': 'et',
-  Alternate: 'alt',
-  'Other Alternates': 'alts'
+  Alternates: 'alt'
 };
 
 const METADATA_KEY_TO_LABEL = Object.fromEntries(
@@ -872,11 +871,10 @@ function renderWordToken(displayText: string, popoverId: string, metadataEntries
   ].join('');
 }
 
-/** Popover rows: "kindness (WEB)", and the phrase where the alternate stands for more than this word. */
+/** Popover row, main alternate first: "Yahweh (WEB), Jehovah (ASV)", with the phrase where one stands for more than this word. */
 function alternateEntries(alternates: AlternateWord[] = []): MetadataEntry[] {
   const describe = ({ Text, Sources, For }: AlternateWord) => `${Text} (${Sources})${For ? ` for “${For}”` : ''}`;
-  const [main, ...others] = alternates;
-  return main ? [{ label: 'Alternate', value: describe(main) }, { label: 'Other Alternates', value: others.map(describe).join('; ') }] : [];
+  return alternates.length ? [{ label: 'Alternates', value: alternates.map(describe).join(', ') }] : [];
 }
 
 /** What the Alternate words interlinear shows under a word. */
@@ -1041,7 +1039,7 @@ function renderSharedWordPopoverScript(): string {
     '        value.appendChild(hint);',
     '      } else {',
     '        value.textContent = entry.value;',
-    '        if (entry.label === "Alternate") {',
+    '        if (entry.label === "Alternates") {',
     '          var about = document.createElement("a");',
     '          about.href = "/features#need-alternate-words";',
     '          about.textContent = "\u24D8";',

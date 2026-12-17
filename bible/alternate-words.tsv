@@ -9500,7 +9500,6 @@ Lev27:28.t20		animal	beast	ASV, KJV
 Lev27:28.t38		LORD	Yahweh	WEB
 Lev27:28.t38		LORD	Jehovah	ASV
 Lev27:29.t10		ransomed	redeemed	KJV
-Lev27:30.t23		belongs	Jehovah	ASV
 Lev27:30.t26		LORD	Yahweh	WEB
 Lev27:30.t26		LORD	Jehovah	ASV
 Lev27:30.t32		LORD	Yahweh	WEB
@@ -10060,7 +10059,6 @@ Num5:8.t8		relative	kinsman	WEB, ASV, KJV
 Num5:8.t11		restitution	recompense	KJV
 Num5:8.t17		wrong	guilt	WEB, ASV
 Num5:8.t17		wrong	trespass	KJV
-Num5:8.t20		belongs	Jehovah	ASV
 Num5:8.t23		LORD	Yahweh	WEB
 Num5:8.t23		LORD	Jehovah	ASV
 Num5:8.t27		given	recompensed	KJV
@@ -19641,7 +19639,7 @@ Jdg20:26.t18		LORD	Jehovah	ASV
 Jdg20:26.t26		presented	offered	WEB, KJV
 Jdg20:26.t34		LORD	Yahweh	WEB
 Jdg20:26.t34		LORD	Jehovah	ASV
-Jdg20:27.t4		inquired	asked Yahweh	WEB
+Jdg20:27.t4		inquired	asked	WEB
 Jdg20:27.t7		LORD	Yahweh	WEB
 Jdg20:27.t7		LORD	Jehovah	ASV
 Jdg20:28.t10		served	stood	WEB, ASV, KJV
@@ -19941,7 +19939,7 @@ Rut3:13.t1		Stay	tarry	ASV, KJV
 Rut3:13.t14		good	well	ASV, KJV
 Rut3:13.t32		LORD	Yahweh	WEB
 Rut3:13.t32		LORD	Jehovah	ASV
-Rut3:13.t33		lives	Jehovah liveth	ASV
+Rut3:13.t33		lives	liveth	ASV
 Rut3:14.t13		got	rose	WEB, KJV
 Rut3:14.t19		recognize	discern	WEB
 Rut3:15.t3		told	said	WEB, ASV, KJV
@@ -28147,8 +28145,7 @@ Rut4:22.t13		father	begat	ASV, KJV
 2Ki17:27.t30		requirements	law	WEB, ASV
 2Ki17:27.t30		requirements	manner	KJV
 2Ki17:28.t13		lived	dwelt	ASV, KJV
-2Ki17:28.t25		worship	fear Yahweh	WEB
-2Ki17:28.t25		worship	fear Jehovah	ASV
+2Ki17:28.t25		worship	fear	WEB, ASV
 2Ki17:28.t27		LORD	Yahweh	WEB
 2Ki17:28.t27		LORD	Jehovah	ASV
 2Ki17:29.t2		Nevertheless	howbeit	ASV, KJV
@@ -28160,12 +28157,11 @@ Rut4:22.t13		father	begat	ASV, KJV
 2Ki17:32.t8		LORD	Jehovah	ASV
 2Ki17:32.t12		appointed	made	WEB, ASV, KJV
 2Ki17:32.t23		shrines	houses	WEB, ASV, KJV
-2Ki17:33.t2		worshiped	feared Yahweh	WEB
-2Ki17:33.t2		worshiped	feared Jehovah	ASV
+2Ki17:33.t2		worshiped	feared	WEB, ASV
 2Ki17:33.t4		LORD	Yahweh	WEB
 2Ki17:33.t4		LORD	Jehovah	ASV
 2Ki17:33.t15		customs	manner	ASV, KJV
-2Ki17:34.t15		worship	fear Yahweh	WEB
+2Ki17:34.t15		worship	fear	WEB
 2Ki17:34.t17		LORD	Yahweh	WEB
 2Ki17:34.t17		LORD	Jehovah	ASV
 2Ki17:34.t19		observe	follow	WEB
@@ -39098,7 +39094,7 @@ Psa48:6.t12		labor	travail	WEB, ASV, KJV
 Psa48:7.t10		wrecked	break	WEB, ASV, KJV
 Psa48:8.t16		LORD	Yahweh	WEB
 Psa48:8.t16		LORD	Jehovah	ASV
-Psa48:8.t18		Hosts	Yahweh of armies	WEB
+Psa48:8.t18		Hosts	armies	WEB
 Psa48:9.t9		contemplate	thought	WEB, ASV, KJV
 Psa48:9.t12		devotion	kindness	WEB
 Psa48:12.t2		March	walk	WEB, ASV, KJV
@@ -46726,7 +46722,7 @@ Isa19:19.t26		LORD	Yahweh	WEB
 Isa19:19.t26		LORD	Jehovah	ASV
 Isa19:20.t11		LORD	Yahweh	WEB
 Isa19:20.t11		LORD	Jehovah	ASV
-Isa19:20.t13		Hosts	Yahweh of armies	WEB
+Isa19:20.t13		Hosts	armies	WEB
 Isa19:20.t25		LORD	Yahweh	WEB
 Isa19:20.t25		LORD	Jehovah	ASV
 Isa19:20.t37		defender	great	KJV
@@ -48289,7 +48285,7 @@ Isa44:6.t5		LORD	Yahweh	WEB
 Isa44:6.t5		LORD	Jehovah	ASV
 Isa44:6.t14		LORD	Yahweh	WEB
 Isa44:6.t14		LORD	Jehovah	ASV
-Isa44:6.t16		Hosts	Yahweh of armies	WEB
+Isa44:6.t16		Hosts	armies	WEB
 Isa44:7.t23		established	appointed	KJV
 Isa44:7.t40		take	happen	WEB
 Isa44:8.t4		tremble	afraid	WEB, ASV, KJV
@@ -52197,7 +52193,7 @@ Jer28:13.t22		place	stead	ASV
 Jer28:13.t25		fashioned	made	WEB, ASV, KJV
 Jer28:14.t7		LORD	Yahweh	WEB
 Jer28:14.t7		LORD	Jehovah	ASV
-Jer28:14.t9		Hosts	Yahweh of armies	WEB
+Jer28:14.t9		Hosts	armies	WEB
 Jer28:14.t50		beasts	animals	WEB
 Jer28:15.t11		Listen	hear	ASV, KJV
 Jer28:15.t14		LORD	Yahweh	WEB
@@ -52319,7 +52315,7 @@ Jer29:23.t44		LORD	Jehovah	ASV
 Jer29:24.t6		tell	speak	WEB, ASV, KJV
 Jer29:25.t5		LORD	Yahweh	WEB
 Jer29:25.t5		LORD	Jehovah	ASV
-Jer29:25.t7		Hosts	Yahweh of armies	WEB
+Jer29:25.t7		Hosts	armies	WEB
 Jer29:26.t3		LORD	Yahweh	WEB
 Jer29:26.t3		LORD	Jehovah	ASV
 Jer29:26.t5		appointed	made	WEB, ASV, KJV
@@ -53517,7 +53513,7 @@ Jer43:9.t13		bury	hide	WEB, ASV, KJV
 Jer43:9.t27		palace	house	WEB, ASV, KJV
 Jer43:10.t10		LORD	Yahweh	WEB
 Jer43:10.t10		LORD	Jehovah	ASV
-Jer43:10.t12		Hosts	Yahweh of armies	WEB
+Jer43:10.t12		Hosts	armies	WEB
 Jer43:10.t24		Nebuchadnezzar	Nebuchadrezzar	ASV, KJV
 Jer43:10.t40		embedded	hidden	WEB, ASV, KJV
 Jer43:11.t5		strike	smite	ASV, KJV
@@ -54193,7 +54189,7 @@ Jer50:17.t29		crush	broken	WEB, ASV, KJV
 Jer50:17.t34		Nebuchadnezzar	Nebuchadrezzar	ASV, KJV
 Jer50:18.t7		LORD	Yahweh	WEB
 Jer50:18.t7		LORD	Jehovah	ASV
-Jer50:18.t9		Hosts	Yahweh of armies	WEB
+Jer50:18.t9		Hosts	armies	WEB
 Jer50:19.t4		return	bring	WEB, ASV, KJV
 Jer50:19.t8		pasture	habitation	KJV
 Jer50:19.t13		graze	feed	WEB, ASV, KJV
@@ -61140,7 +61136,7 @@ Amo9:4.t19		slay	kill	WEB
 Amo9:4.t31		harm	evil	WEB, ASV, KJV
 Amo9:5.t4		GOD	Yahweh	WEB
 Amo9:5.t4		GOD	Jehovah	ASV
-Amo9:5.t6		Hosts	Yahweh of armies	WEB
+Amo9:5.t6		Hosts	armies	WEB
 Amo9:5.t35		river	flood	KJV
 Amo9:6.t6		rooms	chambers	ASV
 Amo9:6.t20		summons	calls	WEB, ASV, KJV
@@ -61578,7 +61574,7 @@ Mic4:3.t49		train	learn	WEB, KJV
 Mic4:4.t23		frighten	make them afraid	WEB
 Mic4:4.t31		LORD	Yahweh	WEB
 Mic4:4.t31		LORD	Jehovah	ASV
-Mic4:4.t33		Hosts	Yahweh of armies	WEB
+Mic4:4.t33		Hosts	armies	WEB
 Mic4:5.t5		nations	peoples	ASV, KJV
 Mic4:5.t25		LORD	Yahweh	WEB
 Mic4:5.t25		LORD	Jehovah	ASV
@@ -62494,13 +62490,13 @@ Zec1:2.t6		angry	displeased	WEB
 Zec1:2.t6		angry	sore displeased	ASV, KJV
 Zec1:3.t10		LORD	Yahweh	WEB
 Zec1:3.t10		LORD	Jehovah	ASV
-Zec1:3.t12		Hosts	Yahweh of armies	WEB
+Zec1:3.t12		Hosts	armies	WEB
 Zec1:3.t19		LORD	Yahweh	WEB
 Zec1:3.t19		LORD	Jehovah	ASV
-Zec1:3.t21		Hosts	Yahweh of armies	WEB
+Zec1:3.t21		Hosts	armies	WEB
 Zec1:3.t30		LORD	Yahweh	WEB
 Zec1:3.t30		LORD	Jehovah	ASV
-Zec1:3.t32		Hosts	Yahweh of armies	WEB
+Zec1:3.t32		Hosts	armies	WEB
 Zec1:4.t13		proclaimed	cried	ASV, KJV
 Zec1:4.t19		LORD	Yahweh	WEB
 Zec1:4.t19		LORD	Jehovah	ASV
@@ -62793,7 +62789,7 @@ Zec7:2.t20		LORD	Jehovah	ASV
 Zec7:3.t2		asking	speak	WEB
 Zec7:3.t10		LORD	Yahweh	WEB
 Zec7:3.t10		LORD	Jehovah	ASV
-Zec7:3.t12		Hosts	Yahweh of armies	WEB
+Zec7:3.t12		Hosts	armies	WEB
 Zec7:4.t7		LORD	Yahweh	WEB
 Zec7:4.t7		LORD	Jehovah	ASV
 Zec7:4.t9		Hosts	armies	WEB
@@ -63266,7 +63262,7 @@ Zec14:16.t31		celebrate	keep	WEB, ASV, KJV
 Zec14:16.t35		Tabernacles	booths	WEB
 Zec14:17.t20		LORD	Yahweh	WEB
 Zec14:17.t20		LORD	Jehovah	ASV
-Zec14:17.t22		Hosts	Yahweh of armies	WEB
+Zec14:17.t22		Hosts	armies	WEB
 Zec14:18.t4		people	family	WEB, ASV, KJV
 Zec14:18.t12		enter	come	WEB, ASV, KJV
 Zec14:18.t30		LORD	Yahweh	WEB
@@ -63446,7 +63442,7 @@ Mal3:5.t45		foreigner	sojourner	ASV
 Mal3:5.t45		foreigner	stranger	KJV
 Mal3:5.t53		LORD	Yahweh	WEB
 Mal3:5.t53		LORD	Jehovah	ASV
-Mal3:5.t55		Hosts	Yahweh of armies	WEB
+Mal3:5.t55		Hosts	armies	WEB
 Mal3:6.t6		LORD	Yahweh	WEB
 Mal3:6.t6		LORD	Jehovah	ASV
 Mal3:6.t17		destroyed	consumed	WEB, ASV, KJV
@@ -63501,7 +63497,7 @@ Mal4:1.t13		furnace	oven	KJV
 Mal4:1.t17		arrogant	proud	WEB, ASV, KJV
 Mal4:1.t36		LORD	Yahweh	WEB
 Mal4:1.t36		LORD	Jehovah	ASV
-Mal4:1.t38		Hosts	Yahweh of armies	WEB
+Mal4:1.t38		Hosts	armies	WEB
 Mal4:2.t14		rise	arise	WEB, ASV, KJV
 Mal4:3.t4		trample	tread down	WEB, ASV, KJV
 Mal4:3.t23		preparing	make	WEB, ASV

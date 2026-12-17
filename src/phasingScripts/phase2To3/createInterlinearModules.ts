@@ -1,8 +1,8 @@
 import type { AppModule } from './createModuleRegistry';
 
-// The rows under each word: its transliteration, how another translation puts it, or both. A word has one colored area
-// that holds the rows. The colors depend only on the original words, never on which rows are chosen, because they show
-// by themselves how the two translations map to each other. So a word without an alternate keeps its area, left blank.
+// The line under each word: how another translation puts it, its transliteration, or both ("oven | tan.nur"), in one
+// colored area. The colors depend only on the original words, never on what is chosen, because they show by themselves
+// how the two translations map to each other. So a word with nothing to show keeps its area, left blank.
 
 // 10 perceptually-distinct semi-transparent colors.
 // Same morpheme ID in both panes ➔ same color, so cross-pane matching is visual.
@@ -68,21 +68,25 @@ function applyInterlinear(): void {
       const meta = parseDataM(btn.dataset.m ?? '');
       const color = colorMap.get(meta['mid'] ?? '');
 
-      // Only the Traditional text has alternates. The Literal text shows its transliteration whichever row is chosen.
+      // Only the Traditional text has alternates. The Literal text shows its transliteration whichever is chosen.
       const isLiteral = btn.closest('.literal-pane') !== null;
-      const rows: [className: string, text: string][] = [];
-      if (shown.transliteration || isLiteral) rows.push(['word-translit', meta['tr'] ?? '']);
-      if (shown.alternates && !isLiteral) rows.push(['word-alternate', btn.dataset.alt ?? '']);
-      if (!color && rows.every(([, text]) => !text)) return;
+      const parts: [className: string, text: string | undefined][] = [
+        ['word-alternate', shown.alternates && !isLiteral ? btn.dataset.alt : undefined],
+        ['word-translit', shown.transliteration || isLiteral ? meta['tr'] : undefined]
+      ];
+      const texts = parts.filter(([, text]) => text);
+      if (!color && !texts.length) return;
 
       const area = document.createElement('span');
       area.className = 'word-interlinear';
       if (color) area.style.background = color;
-      for (const [className, text] of rows) {
-        const row = document.createElement('span');
-        row.className = className;
-        row.textContent = text || '\u00a0'; // keeps a blank row as tall as the others
-        area.appendChild(row);
+      if (!texts.length) area.textContent = '\u00a0'; // keeps a blank area as tall as the others
+      for (const [className, text] of texts) {
+        if (area.childNodes.length) area.append(' | ');
+        const part = document.createElement('span');
+        part.className = className;
+        part.textContent = text!;
+        area.appendChild(part);
       }
       area.addEventListener('click', () => btn.click());
       wrap.appendChild(area);
@@ -116,9 +120,6 @@ function ensureStyle(): void {
   cursor: pointer;
   user-select: none;
 }
-.word-interlinear > span {
-  display: block;
-}
 .word-alternate {
   font-style: italic;
 }
@@ -126,18 +127,20 @@ function ensureStyle(): void {
   document.head.appendChild(style);
 }
 
-// Both are in the menu on every page, so the choice can be made (and is remembered) before opening a chapter.
-function interlinearModule(row: keyof typeof shown, module: Pick<AppModule, 'id' | 'label' | 'infoHref'>): AppModule {
+// Both are on until turned off, and in the menu on every page, so the choice can be made (and is remembered) before
+// opening a chapter.
+function interlinearModule(part: keyof typeof shown, module: Pick<AppModule, 'id' | 'label' | 'infoHref'>): AppModule {
   return {
     ...module,
     active: false,
+    defaultActive: true,
     includeInMenu: true,
     activate() {
-      this.active = shown[row] = true;
+      this.active = shown[part] = true;
       applyInterlinear();
     },
     deactivate() {
-      this.active = shown[row] = false;
+      this.active = shown[part] = false;
       applyInterlinear();
     }
   };

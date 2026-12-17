@@ -71,8 +71,8 @@ export function jsDomFramework() {
   modules.register(devTimeModule);
   modules.register(createBibleNavModule(delegator));
   modules.register(createVerseNumberPopoverModule(delegator));
-  modules.register(createTransliterationModule());
   modules.register(createAlternateWordsModule());
+  modules.register(createTransliterationModule());
   modules.register(createReverentCapitalsModule());
   modules.register(createSelectionControlModule());
   modules.register(createWordSearchModule());
