@@ -7,6 +7,7 @@
     "need-traditional",
     "need-word-popover-traditional",
     "need-interlinear",
+    "need-alternate-words",
     "need-reverent-capitals",
     "need-nt-text",
     "need-bible-navigation",
@@ -62,6 +63,7 @@
     "need-ability-to-donate",
     "need-accessibility",
     "need-advanced-search",
+    "need-alternate-words",
     "need-audio",
     "need-basic-search",
     "need-better-use-of-space",
@@ -109,9 +111,9 @@
     "need-topical-index",
     "need-traditional",
     "need-wcag-aa",
+    "need-word-dictionary",
     "need-word-popover-literal",
     "need-word-popover-traditional",
-    "need-word-dictionary",
     "need-word-study-groupings"
   ]
 }

@@ -35,12 +35,19 @@ export interface Morpheme { // unit of meaning = word or part of word
   "OccurrencesFile"?: string; // file name under /words/ for Strongs ID occurrences (set by generateWordStudyJson)
   "MeaningVariants"?: string[];
 }
+export interface AlternateWord { // how another translation puts this word here (bible/alternate-words.tsv)
+    "Text": string;
+    "Sources": string; // e.g., "WEB, ASV"
+    "For"?: string; // our whole phrase, where the alternate stands for more than this word
+    "ShownAtLastWord"?: true; // the interlinear shows it under the last word of the phrase, not under this one
+}
 export interface MajorityWord { // a word of the Majority Text that the Traditional text does not have (bible/majority-text.tsv)
     "Common": string; // as shown in the Majority (common) text
     "Both"?: string; // as shown with both texts, in double brackets; absent when only the popover mentions it
     "MorphemeId"?: string;
     "ReverentCapital"?: boolean;
     "Eclectic"?: string; // the words it stands in for, if any
+    "Alternates"?: AlternateWord[];
 }
 export interface MajorityInfo {
     "Replaced"?: boolean; // the Majority Text has other words here, or none
@@ -57,6 +64,7 @@ export interface EnglishWordInfo {
     "OriginalMorphemeIds"?: string[]; // candidate literal morphemes when one-to-one alignment is ambiguous
     "ReverentCapital"?: boolean; // capitalized only out of reverence; shown lowercase unless the reader turns reverential capitalization on (bible/display/reverent-capitals.tsv)
     "Majority"?: MajorityInfo;
+    "Alternates"?: AlternateWord[]; // the main one first
 }
 export interface EnglishInsertion {
     "InsertionType": 'Heading' | 'Cross Ref.' | 'Paragraph Start' | 'Space' | 'Footnotes' | 'End Text';

@@ -2,7 +2,7 @@ console.info('Generate HTML pages from the untracked Phase2 JSON files');
 
 import fs from 'node:fs';
 import path from 'node:path';
-import type { Chapter, EnglishInsertion, EnglishWordInfo, MajorityInfo, MajorityWord, Snippet } from './phase1To2/phase2Types';
+import type { AlternateWord, Chapter, EnglishInsertion, EnglishWordInfo, MajorityInfo, MajorityWord, Snippet } from './phase1To2/phase2Types';
 import { makeHtmlBase } from './phase2To3/makeHtmlBase';
 import ancientDocNames from './phase1To2/ancientDocNames.json';
 
@@ -37,7 +37,9 @@ const METADATA_LABEL_TO_KEY: Record<string, string> = {
   'Original Morpheme ID': 'omid',
   Occurrences: 'occ',
   'Majority Text': 'mt',
-  'Eclectic Text': 'et'
+  'Eclectic Text': 'et',
+  Alternate: 'alt',
+  'Other Alternates': 'alts'
 };
 
 const METADATA_KEY_TO_LABEL = Object.fromEntries(
@@ -135,6 +137,7 @@ type TraditionalParagraphToken =
       tokenSegmentOrdinal?: number;
       tokenSegmentCount?: number;
       reverentCapital?: boolean;
+      alternates?: AlternateWord[];
       ntText?: string; // classes that limit the word to some of the New Testament texts
       textNote?: MetadataEntry;
     }
@@ -570,6 +573,7 @@ function renderTraditionalPane(snippet: Snippet, idPrefix = ''): string {
       const token = {
         originalMorphemeId: word.MorphemeId,
         reverentCapital: word.ReverentCapital,
+        alternates: word.Alternates,
         textNote: word.Eclectic ? { label: 'Eclectic Text', value: word.Eclectic } : undefined
       };
       pushWord(word.Common, { ...token, ntText: 'nt-c' });
@@ -595,6 +599,7 @@ function renderTraditionalPane(snippet: Snippet, idPrefix = ''): string {
       originalMorphemeId: item.OriginalMorphemeId,
       resolvedOriginalMorphemeIds: item.ResolvedOriginalMorphemeIds,
       reverentCapital: item.ReverentCapital,
+      alternates: item.Alternates,
       textNote: majority.Note ? { label: 'Majority Text', value: majority.Note } : undefined
     };
     const text = normalizeTraditionalText(item.EnglishWord);
@@ -755,9 +760,7 @@ function renderTraditionalParagraphTokens(
         ? token.resolvedOriginalMorphemeIds[0]
         : token.originalMorphemeId;
     const literalEntries = matchMorphemeId ? literalMetaByMorphemeId.get(matchMorphemeId) : undefined;
-    const metadataEntries: MetadataEntry[] = literalEntries
-      ? [...literalEntries]
-      : [];
+    const metadataEntries: MetadataEntry[] = [...alternateEntries(token.alternates), ...(literalEntries ?? [])];
     if (token.textNote) {
       const source = metadataEntries.findIndex(entry => entry.label === 'Source');
       metadataEntries.splice(source < 0 ? metadataEntries.length : source + 1, 0, token.textNote);
@@ -771,7 +774,7 @@ function renderTraditionalParagraphTokens(
 
     const hasTrailingEmDash = token.text.endsWith('\u2014');
     const displayText = hasTrailingEmDash ? token.text.slice(0, -1) : token.text;
-    appendTokenHtml(displayText, renderWordToken(displayText, popoverId, metadataEntries, token.reverentCapital ? REVERENT_CAPITAL_CLASS : undefined), token.ntText);
+    appendTokenHtml(displayText, renderWordToken(displayText, popoverId, metadataEntries, token.reverentCapital ? REVERENT_CAPITAL_CLASS : undefined, shownAlternate(token)), token.ntText);
     if (hasTrailingEmDash) {
       html += token.ntText ? `<span class="${token.ntText}"> \u2013</span>` : ' \u2013';
       plainText += ' \u2013';
@@ -837,7 +840,7 @@ function splitTokenIntoWords(tokenText: string): string[] {
   return normalized.split(' ').filter((segment) => segment.length > 0);
 }
 
-function renderWordToken(displayText: string, popoverId: string, metadataEntries: MetadataEntry[], extraClass?: string): string {
+function renderWordToken(displayText: string, popoverId: string, metadataEntries: MetadataEntry[], extraClass?: string, alternate?: string): string {
   const tokenClass = extraClass ? `word-token ${extraClass}` : 'word-token';
   const escapedDisplayText = escapeHtml(displayText);
   const escapedDisplayTextAttribute = escapeHtmlAttribute(displayText);
@@ -848,7 +851,7 @@ function renderWordToken(displayText: string, popoverId: string, metadataEntries
 
     return [
       `<span class="word-wrap">`,
-      `<button type="button" class="${tokenClass}" popovertarget="${escapedSharedPopoverId}" data-m="${encodedMetadata}" aria-label="Show metadata for ${escapedDisplayTextAttribute}">${escapedDisplayText}</button>`,
+      `<button type="button" class="${tokenClass}" popovertarget="${escapedSharedPopoverId}" data-m="${encodedMetadata}"${alternate ? ` data-alt="${escapeHtmlAttribute(alternate)}"` : ''} aria-label="Show metadata for ${escapedDisplayTextAttribute}">${escapedDisplayText}</button>`,
       `</span>`
     ].join('');
   }
@@ -867,6 +870,19 @@ function renderWordToken(displayText: string, popoverId: string, metadataEntries
     `</span>`,
     `</span>`
   ].join('');
+}
+
+/** Popover rows: "kindness (WEB)", and the phrase where the alternate stands for more than this word. */
+function alternateEntries(alternates: AlternateWord[] = []): MetadataEntry[] {
+  const describe = ({ Text, Sources, For }: AlternateWord) => `${Text} (${Sources})${For ? ` for “${For}”` : ''}`;
+  const [main, ...others] = alternates;
+  return main ? [{ label: 'Alternate', value: describe(main) }, { label: 'Other Alternates', value: others.map(describe).join('; ') }] : [];
+}
+
+/** What the Alternate words interlinear shows under a word. */
+function shownAlternate(token: Extract<TraditionalParagraphToken, { kind: 'word' }>): string | undefined {
+  const main = token.alternates?.[0];
+  return main && !main.ShownAtLastWord && (token.tokenSegmentOrdinal ?? 1) === 1 ? main.Text : undefined;
 }
 
 function renderWordMetadata(metadataEntries: MetadataEntry[]): string {
@@ -1025,6 +1041,16 @@ function renderSharedWordPopoverScript(): string {
     '        value.appendChild(hint);',
     '      } else {',
     '        value.textContent = entry.value;',
+    '        if (entry.label === "Alternate") {',
+    '          var about = document.createElement("a");',
+    '          about.href = "/features#need-alternate-words";',
+    '          about.textContent = "\u24D8";',
+    '          about.title = "About alternate words";',
+    '          about.setAttribute("aria-label", "About alternate words");',
+    '          about.className = "word-meta-hint";',
+    '          about.target = "_blank";',
+    '          value.appendChild(about);',
+    '        }',
     '      }',
     '      row.append(label, value);',
     '      metaList.appendChild(row);',

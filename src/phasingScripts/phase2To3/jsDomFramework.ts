@@ -9,7 +9,7 @@ import { createVerseNumberPopoverModule } from './createVerseNumberPopoverModule
 import { createDeveloperRoleModule } from './createDeveloperRoleModule';
 import { createModeratorRoleModule } from './createModeratorRoleModule';
 import { createDevTimeModule } from './createDevTimeModule';
-import { createTransliterationModule } from './createTransliterationModule';
+import { createAlternateWordsModule, createTransliterationModule } from './createInterlinearModules';
 import { createReverentCapitalsModule } from './createReverentCapitalsModule';
 import { createSelectionControlModule } from './createSelectionControlModule';
 import { restoreNtText } from './createNtTextSetting';
@@ -72,6 +72,7 @@ export function jsDomFramework() {
   modules.register(createBibleNavModule(delegator));
   modules.register(createVerseNumberPopoverModule(delegator));
   modules.register(createTransliterationModule());
+  modules.register(createAlternateWordsModule());
   modules.register(createReverentCapitalsModule());
   modules.register(createSelectionControlModule());
   modules.register(createWordSearchModule());

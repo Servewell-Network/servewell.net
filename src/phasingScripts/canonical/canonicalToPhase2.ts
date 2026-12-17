@@ -4,7 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {
-  CHAPTER_COLUMNS, MAJORITY_TEXT_FILE, ORIGINAL_COLUMNS, REVERENT_CAPITALS_FILE, TRADITIONAL_COLUMNS, grammarFromTsv, lexiconFromTsv, readTsv, reverentCapitalsFromTsv,
+  ALTERNATE_WORDS_FILE, CHAPTER_COLUMNS, MAJORITY_TEXT_FILE, ORIGINAL_COLUMNS, REVERENT_CAPITALS_FILE, TRADITIONAL_COLUMNS, alternatesFromTsv, grammarFromTsv, lexiconFromTsv, readTsv, reverentCapitalsFromTsv,
   rowsToChapter, serializeChapterJson, type DisplayOptions,
 } from './canonicalFormat';
 import { describeRows, hasItsWords, loadMajority, staleRows, textById } from './majorityText';
@@ -29,6 +29,10 @@ export function canonicalToPhase2(canonicalDir: string, docsOutDir: string) {
     }
     for (const row of rows.filter(each => hasItsWords(each, texts))) display.majorityText.set(row.verse, [...(display.majorityText.get(row.verse) ?? []), row]);
   }
+  if (fs.existsSync(path.join(canonicalDir, ALTERNATE_WORDS_FILE))) {
+    display.alternates = alternatesFromTsv(read(ALTERNATE_WORDS_FILE));
+    display.usedAlternates = new Set();
+  }
   for (const chapterRow of chapterRows) {
     const chapterPath = chapterRow.path;
     const chapter = rowsToChapter({
@@ -40,6 +44,8 @@ export function canonicalToPhase2(canonicalDir: string, docsOutDir: string) {
     fs.writeFileSync(path.join(docsOutDir, `${chapterPath}.json`), serializeChapterJson(chapter));
   }
   for (const id of display.reverentCapitals?.keys() ?? []) if (!display.used!.has(id)) warnings.push(`${REVERENT_CAPITALS_FILE}: ${id} is not a word in the text; skipped`);
+  const unused = [...(display.alternates?.values() ?? [])].flat().filter(row => !display.usedAlternates!.has(row));
+  if (unused.length) warnings.push(`${ALTERNATE_WORDS_FILE}: ${unused.length} rows were written for words that have been edited since; skipped: ${unused.slice(0, 20).map(row => `${row.id} "${row.word}"`).join(', ')}${unused.length > 20 ? ', …' : ''}`);
   for (const warning of warnings) console.warn(warning);
   return { chapters: chapterRows.length, ...(display.reverentCapitals ? { reverentCapitals: display.used!.size, warnings: warnings.length } : {}) };
 }

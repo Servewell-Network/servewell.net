@@ -119,4 +119,24 @@ describe('canonical Bible source format', () => {
     fs.writeFileSync(path.join(docs, '01-Gen', 'Gen001.json'), JSON.stringify(broken, null, 2));
     expect(() => importToCanonical(docs, path.join(tmp, 'canonical'))).toThrow(/Unexpected is unknown/);
   });
+
+  it('adds alternate words to the words they were written for, and one to every word of a phrase', () => {
+    const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'canonical-'));
+    writeDocs(path.join(tmp, 'docs'));
+    const bible = path.join(tmp, 'bible');
+    importToCanonical(path.join(tmp, 'docs'), bible);
+    const ids = fs.readFileSync(path.join(bible, 'text/01-Gen/Gen001.traditional.tsv'), 'utf8').split('\n').map(line => line.split('\t')).filter(cells => cells[2] === 'word').map(cells => cells[1]);
+    fs.writeFileSync(path.join(bible, 'alternate-words.tsv'), ['id\tfrom\tword\talternate\tsources',
+      `${ids[0]}\t\tIn\tAt\tWEB`, `${ids[0]}\t\tIn\tWithin\tASV, KJV`, `${ids[2]}\t${ids[1]}\tthe his\tone’s own\tKJV`, `${ids[3]}\t\tedited\tthat\tWEB`].join('\n') + '\n');
+    const warnings: string[] = [];
+    const warn = console.warn;
+    console.warn = message => { warnings.push(message); };
+    try { canonicalToPhase2(bible, path.join(tmp, 'out')); } finally { console.warn = warn; }
+    const chapter = JSON.parse(fs.readFileSync(path.join(tmp, 'out/01-Gen/Gen001.json'), 'utf8'));
+    const words = chapter.SnippetsAndExplanations[0].EnglishHeadingsAndWords.filter((item: { EnglishWord?: string }) => item.EnglishWord);
+    const phrase = { Text: 'one’s own', Sources: 'KJV', For: 'the his' };
+    expect(words.map((word: { Alternates?: unknown }) => word.Alternates)).toEqual([
+      [{ Text: 'At', Sources: 'WEB' }, { Text: 'Within', Sources: 'ASV, KJV' }], [{ ...phrase, ShownAtLastWord: true }], [phrase], undefined]);
+    expect(warnings).toEqual([expect.stringContaining(`${ids[3]} "edited"`)]);
+  });
 });

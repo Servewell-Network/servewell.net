@@ -3538,8 +3538,8 @@ body.app-panel-open #app-shell-root .app-overlay {
     };
   }
 
-  // src/phasingScripts/phase2To3/createTransliterationModule.ts
-  var TRANSLIT_COLORS = [
+  // src/phasingScripts/phase2To3/createInterlinearModules.ts
+  var INTERLINEAR_COLORS = [
     "rgba(220,  60,  60, 0.28)",
     // red
     "rgba(225, 140,  30, 0.30)",
@@ -3561,7 +3561,8 @@ body.app-panel-open #app-shell-root .app-overlay {
     "rgba(120, 185,  20, 0.32)"
     // lime
   ];
-  var STYLE_ID2 = "translit-module-style";
+  var shown = { transliteration: false, alternates: false };
+  var STYLE_ID2 = "interlinear-style";
   function decodePart(s2) {
     try {
       return decodeURIComponent(s2);
@@ -3579,52 +3580,58 @@ body.app-panel-open #app-shell-root .app-overlay {
     }
     return result;
   }
-  function applyTransliterations() {
+  function removeInterlinear() {
+    document.querySelectorAll(".word-interlinear").forEach((el) => el.remove());
+  }
+  function applyInterlinear() {
+    removeInterlinear();
+    document.documentElement.classList.toggle("show-interlinear", shown.transliteration || shown.alternates);
+    if (!shown.transliteration && !shown.alternates) return;
+    ensureStyle();
     document.querySelectorAll(".snippet-row").forEach((snippetRow) => {
-      snippetRow.querySelectorAll(".word-translit").forEach((el) => el.remove());
       const colorMap = /* @__PURE__ */ new Map();
-      let colorCounter = 0;
       snippetRow.querySelectorAll(".literal-pane .word-token").forEach((btn) => {
         const mid = parseDataM(btn.dataset.m ?? "")["mid"];
-        if (mid && !colorMap.has(mid)) {
-          colorMap.set(mid, TRANSLIT_COLORS[colorCounter % TRANSLIT_COLORS.length]);
-          colorCounter++;
-        }
+        if (mid && !colorMap.has(mid)) colorMap.set(mid, INTERLINEAR_COLORS[colorMap.size % INTERLINEAR_COLORS.length]);
       });
       snippetRow.querySelectorAll(".word-token").forEach((btn) => {
         const wrap = btn.parentElement;
         if (!wrap) return;
         const meta = parseDataM(btn.dataset.m ?? "");
-        const translit = meta["tr"];
-        if (!translit) return;
-        const mid = meta["mid"];
-        const color = mid ? colorMap.get(mid) ?? "" : "";
-        const span = document.createElement("span");
-        span.className = "word-translit";
-        if (color) span.style.background = color;
-        span.textContent = translit;
-        span.addEventListener("click", () => btn.click());
-        wrap.appendChild(span);
+        const color = colorMap.get(meta["mid"] ?? "");
+        const isLiteral = btn.closest(".literal-pane") !== null;
+        const rows = [];
+        if (shown.transliteration || isLiteral) rows.push(["word-translit", meta["tr"] ?? ""]);
+        if (shown.alternates && !isLiteral) rows.push(["word-alternate", btn.dataset.alt ?? ""]);
+        if (!color && rows.every(([, text]) => !text)) return;
+        const area = document.createElement("span");
+        area.className = "word-interlinear";
+        if (color) area.style.background = color;
+        for (const [className, text] of rows) {
+          const row = document.createElement("span");
+          row.className = className;
+          row.textContent = text || "\xA0";
+          area.appendChild(row);
+        }
+        area.addEventListener("click", () => btn.click());
+        wrap.appendChild(area);
       });
     });
-  }
-  function removeTransliterations() {
-    document.querySelectorAll(".word-translit").forEach((el) => el.remove());
   }
   function ensureStyle() {
     if (document.getElementById(STYLE_ID2)) return;
     const style = document.createElement("style");
     style.id = STYLE_ID2;
     style.textContent = `
-/* Transliteration module */
-.show-translit .word-wrap {
+/* Transliteration and Alternate words interlinear */
+.show-interlinear .word-wrap {
   display: inline-flex;
   flex-direction: column;
   align-items: center;
   vertical-align: top;
   gap: 2px;
 }
-.word-translit {
+.word-interlinear {
   font-size: 0.65em;
   color: var(--muted);
   border-radius: 3px;
@@ -3632,31 +3639,40 @@ body.app-panel-open #app-shell-root .app-overlay {
   line-height: 1.4;
   white-space: nowrap;
   display: block;
+  min-width: 1.5em;
+  text-align: center;
   cursor: pointer;
   user-select: none;
+}
+.word-interlinear > span {
+  display: block;
+}
+.word-alternate {
+  font-style: italic;
 }
 `;
     document.head.appendChild(style);
   }
-  function createTransliterationModule() {
+  function interlinearModule(row, module) {
     return {
-      id: "transliteration",
-      label: "Transliteration interlinear",
-      infoHref: "/features#need-interlinear",
+      ...module,
       active: false,
       includeInMenu: true,
       activate() {
-        this.active = true;
-        ensureStyle();
-        applyTransliterations();
-        document.documentElement.classList.add("show-translit");
+        this.active = shown[row] = true;
+        applyInterlinear();
       },
       deactivate() {
-        this.active = false;
-        document.documentElement.classList.remove("show-translit");
-        removeTransliterations();
+        this.active = shown[row] = false;
+        applyInterlinear();
       }
     };
+  }
+  function createTransliterationModule() {
+    return interlinearModule("transliteration", { id: "transliteration", label: "Transliteration interlinear", infoHref: "/features#need-interlinear" });
+  }
+  function createAlternateWordsModule() {
+    return interlinearModule("alternates", { id: "alternate-words", label: "Alternate words interlinear", infoHref: "/features#need-alternate-words" });
   }
 
   // src/phasingScripts/phase2To3/reverentCapitalsText.ts
@@ -4630,7 +4646,7 @@ ${bodyText}` : prefix : bodyText;
     return { verseSet, primaryVerseSet, totalInstances, hasOverflow, sampleByVerse, litByVerse, tradByVerse };
   }
 
-  // node_modules/unicode-case-folding/index.mjs
+  // ../servewell.net/node_modules/unicode-case-folding/index.mjs
   function e(e2) {
     if (typeof e2 != `string`) throw TypeError(`Input must be a string`);
   }
@@ -6102,6 +6118,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     modules.register(createBibleNavModule(delegator));
     modules.register(createVerseNumberPopoverModule(delegator));
     modules.register(createTransliterationModule());
+    modules.register(createAlternateWordsModule());
     modules.register(createReverentCapitalsModule());
     modules.register(createSelectionControlModule());
     modules.register(createWordSearchModule());
