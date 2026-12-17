@@ -35,7 +35,8 @@ function getSnippet(filePath, snippetId) {
   if (!('EnglishHeadingsAndWords' in snippet)) {
     throw new Error(`EnglishHeadingsAndWords missing: ${snippetId} in ${filePath}`);
   }
-  return snippet.EnglishHeadingsAndWords;
+  // Alternate words are added to our text and change whenever bible/alternate-words.tsv does, so they aren't checked.
+  return snippet.EnglishHeadingsAndWords.map(({ Alternates: _alternates, ...item }) => item);
 }
 
 function listMissingSourceFiles() {
