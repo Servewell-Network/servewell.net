@@ -10,7 +10,7 @@
 // Cell rules: tab, newline, carriage return, and backslash are escaped as \t \n \r \\.
 // An empty cell means "absent" for optional fields and "" for required text fields.
 // In lexicon columns of original.tsv, an empty cell means "same as lexicon.tsv"; \- means "absent here".
-import type { MajorityWord, Chapter, EnglishInsertion, EnglishWordInfo, Morpheme, Snippet } from '../phase1To2/phase2Types';
+import type { AlternateWord, MajorityWord, Chapter, EnglishInsertion, EnglishWordInfo, Morpheme, Snippet } from '../phase1To2/phase2Types';
 
 export const ABSENT = '\\-';
 
@@ -58,7 +58,7 @@ export const GREEK_MORPHEME_KEYS = ['MorphemeId', 'OriginalMorphemeScript', 'Eng
   'OriginalRootTransliteration', 'OriginalMorphemeGrammarCode', 'OriginalMorphemeGrammar', 'OriginalMorphemeGrammarFunction',
   'OriginalMorphemeVerbalAspect', 'OriginalMorphemeVerbalTenseOrTime', 'OriginalMorphemeVerbalPerson', 'OriginalMorphemeVerbalNumber',
   'EnglishSubstitutionInfo', 'OriginalLanguage'];
-export const WORD_KEYS = ['EnglishWord', 'StrongsId', 'OriginalMorphemeId', 'ResolvedOriginalMorphemeIds', 'OriginalMorphemeIds', 'ReverentCapital', 'Majority'];
+export const WORD_KEYS = ['EnglishWord', 'StrongsId', 'OriginalMorphemeId', 'ResolvedOriginalMorphemeIds', 'OriginalMorphemeIds', 'ReverentCapital', 'Majority', 'Alternates'];
 export const CHAPTER_KEYS = ['DocumentOrBook', 'DocOrBookAbbreviation', 'PaddedNumWithDocAbbr', 'PaddedChapterNumber', 'ChapterId',
   'ChapterNumber', 'NumPrecedingVersesToInclude', 'NumFollowingVersesToInclude', 'SnippetsAndExplanations'];
 
@@ -82,6 +82,9 @@ export const REVERENT_CAPITALS_FILE = 'display/reverent-capitals.tsv';
 // majority-text.tsv: where the Majority Text of the New Testament differs (see bible/README.md and majorityText.ts).
 export const MAJORITY_TEXT_COLUMNS = ['verse', 'id', 'kind', 'after', 'replaces', 'words', 'both', 'word_ids', 'morphemes', 'reverent', 'preceding', 'preceding_common', 'preceding_both', 'ours'];
 export const MAJORITY_TEXT_FILE = 'majority-text.tsv';
+// alternate-words.tsv: how other translations put a word in the same verse (see bible/README.md).
+export const ALTERNATE_WORDS_COLUMNS = ['id', 'from', 'word', 'alternate', 'sources'];
+export const ALTERNATE_WORDS_FILE = 'alternate-words.tsv';
 export const WORD_KIND = 'word';
 const ID_LIST_SEPARATOR = '+';
 
@@ -318,6 +321,9 @@ export interface DisplayOptions {
   reverentCapitals?: Map<string, string>;
   /** Rows of majority-text.tsv by verse. */
   majorityText?: Map<string, Record<string, string>[]>;
+  /** Rows of alternate-words.tsv by word id, the main one first. Rows that were used are added to usedAlternates. */
+  alternates?: Map<string, Record<string, string>[]>;
+  usedAlternates?: Set<Record<string, string>>;
   used?: Set<string>;
   warn?: (message: string) => void;
 }
@@ -368,13 +374,13 @@ export function rowsToChapter(canonical: CanonicalChapter, lexicon: Map<string, 
       snippet.EnglishHeadingsAndWords.push({ InsertionType: unescapeCell(row.kind), Text: unescapeCell(row.text) } as EnglishInsertion);
     }
   }
-  if (display.majorityText) addMajorityText(canonical.traditionalRows, snippets, display.majorityText);
+  if (display.majorityText) addMajorityText(canonical.traditionalRows, snippets, display.majorityText, display);
+  if (display.alternates) addAlternates(canonical.traditionalRows, snippets, display);
   return { ...chapterValues, SnippetsAndExplanations: [...snippets.values()] } as unknown as Chapter;
 }
 
-/** Attach the Majority Text differences to the words they belong to; the words themselves stay as they are. */
-function addMajorityText(rows: Record<string, string>[], snippets: Map<string, Snippet>, changes: Map<string, Record<string, string>[]>) {
-  // Items were pushed in row order, so the nth row of a verse is the nth item of its snippet.
+/** The item of each row. Items were pushed in row order, so the nth row of a verse is the nth item of its snippet. */
+function itemsById(rows: Record<string, string>[], snippets: Map<string, Snippet>) {
   const items = new Map<string, EnglishWordInfo | EnglishInsertion>();
   const counts = new Map<string, number>();
   for (const row of rows) {
@@ -382,6 +388,52 @@ function addMajorityText(rows: Record<string, string>[], snippets: Map<string, S
     items.set(row.id, snippets.get(unescapeCell(row.verse))!.EnglishHeadingsAndWords[at]);
     counts.set(row.verse, at + 1);
   }
+  return items;
+}
+
+export function alternatesFromTsv(text: string, label = ALTERNATE_WORDS_FILE): Map<string, Record<string, string>[]> {
+  const result = new Map<string, Record<string, string>[]>();
+  for (const row of readTsv(text, ALTERNATE_WORDS_COLUMNS, label)) {
+    const rows = result.get(row.id);
+    if (rows) rows.push(row);
+    else result.set(row.id, [row]);
+  }
+  return result;
+}
+
+/** The alternates of one word. A row written for a word that has been edited since is left out. */
+function alternatesOf(id: string, word: string, display: DisplayOptions): AlternateWord[] {
+  return (display.alternates?.get(id) ?? []).filter(row => !row.from && unescapeCell(row.word) === coreWord(word)).map(row => {
+    display.usedAlternates?.add(row);
+    return { Text: unescapeCell(row.alternate), Sources: row.sources };
+  });
+}
+
+function addAlternates(rows: Record<string, string>[], snippets: Map<string, Snippet>, display: DisplayOptions) {
+  const items = itemsById(rows, snippets);
+  const words = rows.filter(row => row.kind === WORD_KIND);
+  const add = (id: string, alternates: AlternateWord[]) => {
+    const item = items.get(id) as EnglishWordInfo;
+    if (alternates.length) item.Alternates = [...(item.Alternates ?? []), ...alternates];
+  };
+  for (const [index, { id, text }] of words.entries()) {
+    add(id, alternatesOf(id, unescapeCell(text), display));
+    for (const row of display.alternates!.get(id) ?? []) {
+      if (!row.from) continue;
+      // A phrase: each of its words gets the alternate, and the last word shows it in the interlinear.
+      const first = words.findIndex(word => word.id === row.from);
+      if (first < 0 || first >= index) continue;
+      const phrase = words.slice(first, index + 1);
+      if (phrase.map(word => coreWord(unescapeCell(word.text))).join(' ') !== unescapeCell(row.word)) continue;
+      display.usedAlternates?.add(row);
+      for (const word of phrase) add(word.id, [{ Text: unescapeCell(row.alternate), Sources: row.sources, For: unescapeCell(row.word), ...(word.id === id ? {} : { ShownAtLastWord: true as const }) }]);
+    }
+  }
+}
+
+/** Attach the Majority Text differences to the words they belong to; the words themselves stay as they are. */
+function addMajorityText(rows: Record<string, string>[], snippets: Map<string, Snippet>, changes: Map<string, Record<string, string>[]>, display: DisplayOptions) {
+  const items = itemsById(rows, snippets);
   const itemFor = (id: string) => {
     const item = items.get(id);
     if (!item) throw new Error(`${MAJORITY_TEXT_FILE}: ${id} is not in the text`);
@@ -394,9 +446,11 @@ function addMajorityText(rows: Record<string, string>[], snippets: Map<string, S
       const common = text ? text.split(' ') : [];
       const both = change.both ? unescapeCell(change.both).split(' ') : [];
       const ids = change.morphemes.split(' ');
+      const wordIds = change.word_ids.split(' ');
       const reverent = new Set(change.reverent.split('+').map(Number));
       const words: MajorityWord[] = common.map((word, index) => ({
         Common: word, ...(both.length ? { Both: both[index] } : {}), ...(ids[index] !== 'None' ? { MorphemeId: ids[index] } : {}), ...(reverent.has(index + 1) ? { ReverentCapital: true } : {}),
+        ...(display.alternates?.has(wordIds[index]) ? { Alternates: alternatesOf(wordIds[index], word, display) } : {}),
       }));
       if (change.preceding) Object.assign((itemFor(change.preceding).Majority ??= {}), { Common: unescapeCell(change.preceding_common), Both: unescapeCell(change.preceding_both) });
       const replaced = change.replaces ? change.replaces.split('+').map(itemFor) : [];

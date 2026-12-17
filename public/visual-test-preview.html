@@ -200,7 +200,6 @@
 					{ type: 'page', title: `${label}: Recent Changes - Narrow`, path: '/recent-changes', width: 375, height: 600 },
 					{ type: 'page', title: `${label}: About - Wide`, path: '/about', width: 1220, height: 600 },
 					{ type: 'page', title: `${label}: About - Narrow`, path: '/about', width: 375, height: 600 },
-					{ type: 'page', title: `${label}: Genesis 1`, path: '/-/Genesis/1', width: 1220, height: 600 },
 					// "Both" first, so the next slide checks switching back and leaves the default on.
 					{ type: 'page', title: `${label}: Matthew 5:44 - Both (gray ⟦ ⟧ and "heavenly")`, path: '/-/Matthew/5#44', width: 1220, height: 600, actions: [
 						{ selector: 'input[data-setting="nt-text"][value="both"]', event: 'check' }
@@ -208,14 +207,20 @@
 					{ type: 'page', title: `${label}: Matthew 5:44 - Eclectic (no gray, no ⟦ ⟧)`, path: '/-/Matthew/5#44', width: 1220, height: 600, actions: [
 						{ selector: 'input[data-setting="nt-text"][value="early"]', event: 'check' }
 					] },
-					{ type: 'page', title: `${label}: Revelation 22:2`, path: '/-/Revelation/22#2', width: 1220, height: 600 }
+					{ type: 'page', title: `${label}: Psalm 23 - Alternate words interlinear`, path: '/-/Psalms/23', width: 1220, height: 600, actions: [
+						{ selector: 'input[data-module-id="alternate-words"]', event: 'check' }
+					] },
+					// Leaves both rows on, so the dark mode slides show them too.
+					{ type: 'page', title: `${label}: Psalm 23 - Alternate words and Transliteration (same colors)`, path: '/-/Psalms/23', width: 1220, height: 600, actions: [
+						{ selector: 'input[data-module-id="transliteration"]', event: 'check' }
+					] }
 				];
 			}
 
 			const rawSlides = [
 				...baseRun('Light Mode'),
+				{ type: 'action', title: 'Action: Show Traditional popover with alternates (LORD)', selector: '.snippet-row[id="1"] .traditional-pane .word-token[data-alt]', event: 'click' },
 				{ type: 'action', title: 'Action: Open app menu', selector: '[data-action="menu-open"]', event: 'click' },
-				{ type: 'action', title: 'Action: Enable transliteration', selector: 'input[data-module-id="transliteration"]', event: 'check' },
 				{ type: 'action', title: 'Action: Enable dark mode', selector: 'input[data-setting="dark-mode"]', event: 'check' },
 				{ type: 'page', title: 'Dark Mode: Recent Changes - Narrow', path: '/recent-changes', width: 375, height: 600 },
 
