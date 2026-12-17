@@ -58,7 +58,7 @@ export const GREEK_MORPHEME_KEYS = ['MorphemeId', 'OriginalMorphemeScript', 'Eng
   'OriginalRootTransliteration', 'OriginalMorphemeGrammarCode', 'OriginalMorphemeGrammar', 'OriginalMorphemeGrammarFunction',
   'OriginalMorphemeVerbalAspect', 'OriginalMorphemeVerbalTenseOrTime', 'OriginalMorphemeVerbalPerson', 'OriginalMorphemeVerbalNumber',
   'EnglishSubstitutionInfo', 'OriginalLanguage'];
-export const WORD_KEYS = ['EnglishWord', 'StrongsId', 'OriginalMorphemeId', 'ResolvedOriginalMorphemeIds', 'OriginalMorphemeIds', 'ReverentCapital', 'Majority', 'Alternates'];
+export const WORD_KEYS = ['EnglishWord', 'StrongsId', 'OriginalMorphemeId', 'ResolvedOriginalMorphemeIds', 'OriginalMorphemeIds', 'ReverentCapital', 'Majority', 'Alternates', 'WordId'];
 export const CHAPTER_KEYS = ['DocumentOrBook', 'DocOrBookAbbreviation', 'PaddedNumWithDocAbbr', 'PaddedChapterNumber', 'ChapterId',
   'ChapterNumber', 'NumPrecedingVersesToInclude', 'NumFollowingVersesToInclude', 'SnippetsAndExplanations'];
 
@@ -324,6 +324,8 @@ export interface DisplayOptions {
   /** Rows of alternate-words.tsv by word id, the main one first. Rows that were used are added to usedAlternates. */
   alternates?: Map<string, Record<string, string>[]>;
   usedAlternates?: Set<Record<string, string>>;
+  /** Give every word its permanent id, which notes are attached to. */
+  wordIds?: boolean;
   used?: Set<string>;
   warn?: (message: string) => void;
 }
@@ -376,6 +378,10 @@ export function rowsToChapter(canonical: CanonicalChapter, lexicon: Map<string, 
   }
   if (display.majorityText) addMajorityText(canonical.traditionalRows, snippets, display.majorityText, display);
   if (display.alternates) addAlternates(canonical.traditionalRows, snippets, display);
+  if (display.wordIds) {
+    const items = itemsById(canonical.traditionalRows, snippets);
+    for (const row of canonical.traditionalRows) if (row.kind === WORD_KIND) (items.get(row.id) as EnglishWordInfo).WordId = row.id;
+  }
   return { ...chapterValues, SnippetsAndExplanations: [...snippets.values()] } as unknown as Chapter;
 }
 
@@ -451,6 +457,7 @@ function addMajorityText(rows: Record<string, string>[], snippets: Map<string, S
       const words: MajorityWord[] = common.map((word, index) => ({
         Common: word, ...(both.length ? { Both: both[index] } : {}), ...(ids[index] !== 'None' ? { MorphemeId: ids[index] } : {}), ...(reverent.has(index + 1) ? { ReverentCapital: true } : {}),
         ...(display.alternates?.has(wordIds[index]) ? { Alternates: alternatesOf(wordIds[index], word, display) } : {}),
+        ...(display.wordIds && wordIds[index] ? { WordId: wordIds[index] } : {}),
       }));
       if (change.preceding) Object.assign((itemFor(change.preceding).Majority ??= {}), { Common: unescapeCell(change.preceding_common), Both: unescapeCell(change.preceding_both) });
       const replaced = change.replaces ? change.replaces.split('+').map(itemFor) : [];

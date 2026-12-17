@@ -48,6 +48,7 @@ export interface MajorityWord { // a word of the Majority Text that the Traditio
     "ReverentCapital"?: boolean;
     "Eclectic"?: string; // the words it stands in for, if any
     "Alternates"?: AlternateWord[];
+    "WordId"?: string; // e.g., "Mat5:44.m1"
 }
 export interface MajorityInfo {
     "Replaced"?: boolean; // the Majority Text has other words here, or none
@@ -65,6 +66,7 @@ export interface EnglishWordInfo {
     "ReverentCapital"?: boolean; // capitalized only out of reverence; shown lowercase unless the reader turns reverential capitalization on (bible/display/reverent-capitals.tsv)
     "Majority"?: MajorityInfo;
     "Alternates"?: AlternateWord[]; // the main one first
+    "WordId"?: string; // permanent, e.g., "Gen1:1.t5"; notes are attached to it
 }
 export interface EnglishInsertion {
     "InsertionType": 'Heading' | 'Cross Ref.' | 'Paragraph Start' | 'Space' | 'Footnotes' | 'End Text';

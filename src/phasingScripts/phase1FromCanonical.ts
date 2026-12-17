@@ -13,5 +13,5 @@ const phase2Dir = path.join(here, '../json-Phase2');
 console.info('phase1FromCanonical: building json-Phase2 from bible/');
 await fs.promises.rm(phase2Dir, { recursive: true, force: true });
 await fs.promises.mkdir(phase2Dir, { recursive: true });
-const result = canonicalToPhase2(canonicalDir, path.join(phase2Dir, 'docs'));
+const result = canonicalToPhase2(canonicalDir, path.join(phase2Dir, 'docs'), { wordIds: true });
 console.info(`Wrote ${result.chapters} chapter files to json-Phase2/docs`);

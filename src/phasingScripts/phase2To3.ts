@@ -137,6 +137,7 @@ type TraditionalParagraphToken =
       tokenSegmentCount?: number;
       reverentCapital?: boolean;
       alternates?: AlternateWord[];
+      wordId?: string;
       ntText?: string; // classes that limit the word to some of the New Testament texts
       textNote?: MetadataEntry;
     }
@@ -250,9 +251,33 @@ for (let i = 0; i < chapterPayloads.length; i++) {
   const outputPath = path.join(outputDir, `${chapterNumber}.html`);
   await fs.promises.writeFile(outputPath, renderChapterPage(chapter, bibleNavDataJson, prevInfo, nextInfo), { encoding: 'utf8' });
   renderedChapters += 1;
+  await writeChapterWords(chapter, `/-/${bookDirName}/${chapterNumber}`);
 }
 
 console.info(`Rendered ${renderedChapters} chapter pages from ${chapterFilePaths.length} source files`);
+
+/** The words of a chapter by permanent id, for quoting them in notes: /-/_words/Jhn3.json */
+async function writeChapterWords(chapter: Chapter, url: string) {
+  const verses: Record<string, [string, string][]> = {};
+  for (const snippet of chapter.SnippetsAndExplanations) {
+    if (!snippet.SnippetId) continue;
+    const words: [string, string][] = [];
+    const addMajority = (added: MajorityWord[] = []) => {
+      for (const word of added) if (word.WordId) words.push([word.WordId, normalizeTraditionalText(word.Common)]);
+    };
+    addMajority(snippet.MajorityStart);
+    for (const item of snippet.EnglishHeadingsAndWords) {
+      if (!isEnglishWord(item)) continue;
+      if (item.WordId) words.push([item.WordId, normalizeTraditionalText(item.EnglishWord)]);
+      addMajority(item.Majority?.After);
+    }
+    verses[snippet.SnippetId] = words;
+  }
+  const dir = path.join(baseDistDir, '_words');
+  await fs.promises.mkdir(dir, { recursive: true });
+  const key = `${chapter.DocOrBookAbbreviation}${chapter.ChapterNumber}`;
+  await fs.promises.writeFile(path.join(dir, `${key}.json`), JSON.stringify({ book: chapter.DocumentOrBook, chapter: chapter.ChapterNumber, url, verses }));
+}
 
 async function writeLegacyHeyPage() {
   const html = makeHtmlBase('hey', 'This is a description of the hey page');
@@ -444,7 +469,7 @@ function renderSnippetRow(snippet: Snippet, idPrefix = ''): string {
   const snippetId = toSafeDomId(`${idPrefix}${snippetLabel}`);
 
   return [
-    `<article class="snippet-row" id="${snippetId}">`,
+    `<article class="snippet-row" id="${snippetId}"${snippet.SnippetId ? ` data-verse="${escapeHtmlAttribute(snippet.SnippetId)}"` : ''}>`,
     `<div class="snippet-pane literal-pane" aria-label="Literal">`,
     renderLiteralPane(snippet, idPrefix),
     `</div>`,
@@ -573,6 +598,7 @@ function renderTraditionalPane(snippet: Snippet, idPrefix = ''): string {
         originalMorphemeId: word.MorphemeId,
         reverentCapital: word.ReverentCapital,
         alternates: word.Alternates,
+        wordId: word.WordId,
         textNote: word.Eclectic ? { label: 'Eclectic Text', value: word.Eclectic } : undefined
       };
       pushWord(word.Common, { ...token, ntText: 'nt-c' });
@@ -599,6 +625,7 @@ function renderTraditionalPane(snippet: Snippet, idPrefix = ''): string {
       resolvedOriginalMorphemeIds: item.ResolvedOriginalMorphemeIds,
       reverentCapital: item.ReverentCapital,
       alternates: item.Alternates,
+      wordId: item.WordId,
       textNote: majority.Note ? { label: 'Majority Text', value: majority.Note } : undefined
     };
     const text = normalizeTraditionalText(item.EnglishWord);
@@ -773,7 +800,7 @@ function renderTraditionalParagraphTokens(
 
     const hasTrailingEmDash = token.text.endsWith('\u2014');
     const displayText = hasTrailingEmDash ? token.text.slice(0, -1) : token.text;
-    appendTokenHtml(displayText, renderWordToken(displayText, popoverId, metadataEntries, token.reverentCapital ? REVERENT_CAPITAL_CLASS : undefined, shownAlternate(token)), token.ntText);
+    appendTokenHtml(displayText, renderWordToken(displayText, popoverId, metadataEntries, token.reverentCapital ? REVERENT_CAPITAL_CLASS : undefined, shownAlternate(token), token.wordId), token.ntText);
     if (hasTrailingEmDash) {
       html += token.ntText ? `<span class="${token.ntText}"> \u2013</span>` : ' \u2013';
       plainText += ' \u2013';
@@ -839,7 +866,7 @@ function splitTokenIntoWords(tokenText: string): string[] {
   return normalized.split(' ').filter((segment) => segment.length > 0);
 }
 
-function renderWordToken(displayText: string, popoverId: string, metadataEntries: MetadataEntry[], extraClass?: string, alternate?: string): string {
+function renderWordToken(displayText: string, popoverId: string, metadataEntries: MetadataEntry[], extraClass?: string, alternate?: string, wordId?: string): string {
   const tokenClass = extraClass ? `word-token ${extraClass}` : 'word-token';
   const escapedDisplayText = escapeHtml(displayText);
   const escapedDisplayTextAttribute = escapeHtmlAttribute(displayText);
@@ -850,7 +877,7 @@ function renderWordToken(displayText: string, popoverId: string, metadataEntries
 
     return [
       `<span class="word-wrap">`,
-      `<button type="button" class="${tokenClass}" popovertarget="${escapedSharedPopoverId}" data-m="${encodedMetadata}"${alternate ? ` data-alt="${escapeHtmlAttribute(alternate)}"` : ''} aria-label="Show metadata for ${escapedDisplayTextAttribute}">${escapedDisplayText}</button>`,
+      `<button type="button" class="${tokenClass}" popovertarget="${escapedSharedPopoverId}" data-m="${encodedMetadata}"${alternate ? ` data-alt="${escapeHtmlAttribute(alternate)}"` : ''}${wordId ? ` data-w="${escapeHtmlAttribute(wordId.slice(wordId.lastIndexOf('.') + 1))}"` : ''} aria-label="Show metadata for ${escapedDisplayTextAttribute}">${escapedDisplayText}</button>`,
       `</span>`
     ].join('');
   }

@@ -9,7 +9,7 @@ import {
 } from './canonicalFormat';
 import { describeRows, hasItsWords, loadMajority, staleRows, textById } from './majorityText';
 
-export function canonicalToPhase2(canonicalDir: string, docsOutDir: string) {
+export function canonicalToPhase2(canonicalDir: string, docsOutDir: string, { wordIds = false } = {}) {
   const resolvedCanonical = path.resolve(canonicalDir);
   const resolvedOut = path.resolve(docsOutDir);
   if (resolvedOut === resolvedCanonical || resolvedOut.startsWith(resolvedCanonical + path.sep)) throw new Error('Output must be outside the canonical directory');
@@ -18,7 +18,7 @@ export function canonicalToPhase2(canonicalDir: string, docsOutDir: string) {
   const grammar = grammarFromTsv(read('grammar.tsv'));
   const chapterRows = readTsv(read('chapters.tsv'), ['path', ...CHAPTER_COLUMNS.map(column => column.column)], 'chapters.tsv');
   const warnings: string[] = [];
-  const display: DisplayOptions = { used: new Set(), warn: message => warnings.push(message) };
+  const display: DisplayOptions = { used: new Set(), warn: message => warnings.push(message), wordIds };
   if (fs.existsSync(path.join(canonicalDir, REVERENT_CAPITALS_FILE))) display.reverentCapitals = reverentCapitalsFromTsv(read(REVERENT_CAPITALS_FILE));
   if (fs.existsSync(path.join(canonicalDir, MAJORITY_TEXT_FILE))) {
     display.majorityText = new Map();

@@ -63,9 +63,9 @@ describe('phasing bible spot checks', () => {
     it(`matches EnglishHeadingsAndWords exactly for ${check.reference}`, () => {
       const chapterPath = path.join(root, check.file);
       const chapterJson = loadJson(chapterPath);
-      // This checks our text. Alternate words are added to it, and change whenever bible/alternate-words.tsv is updated.
+      // This checks our text. Alternate words are added to it, and change whenever bible/alternate-words.tsv is updated. Word ids have their own test.
       const items = getSnippetEnglishHeadingsAndWords(chapterJson, check.snippetId) as Record<string, unknown>[];
-      const actual = items.map(({ Alternates: _alternates, ...item }) => item);
+      const actual = items.map(({ Alternates: _alternates, WordId: _wordId, ...item }) => item);
       expect(actual).toEqual(check.expectedEnglishHeadingsAndWords);
     });
   }
