@@ -1,0 +1,112 @@
+// The form for adding or changing a note, used beside a page, on a draft's page, and by moderators.
+import { MAX_BODY, MAX_LINK_TEXT, NOTE_TAGS, type NoteTag } from '../../notes/noteText';
+import { addTo, el } from './notesClient';
+
+// The box is checked at first. Change this to ask for a deliberate choice instead.
+const SUBMIT_CHECKED_AT_FIRST = true;
+
+export type NoteFormValues = {
+  existing?: string;
+  linkText: string;
+  body: string;
+  tags: NoteTag[];
+  correction: boolean;
+  agreement: boolean;
+  submit: boolean;
+  autoApproveHours?: string;
+};
+type Options = {
+  initial?: Partial<NoteFormValues>;
+  allowExisting?: boolean;
+  moderator?: boolean;
+  /** A moderator's review has its own buttons, and no question about submitting. */
+  review?: boolean;
+  onSubmit: (values: NoteFormValues) => Promise<void>;
+};
+
+let hints = 0;
+/** A labelled control, with its hint outside of the label, so that the hint isn't read as part of the name. */
+function field(label: string, control: HTMLElement, hint = ''): HTMLDivElement {
+  const row = el('div', { className: 'note-field' }, el('label', { className: 'note-field' }, el('span', { className: 'note-field-label' }, label), control));
+  if (hint) {
+    const note = el('small', { id: `note-hint-${++hints}` }, hint);
+    control.setAttribute('aria-describedby', note.id);
+    addTo(row, note);
+  }
+  return row;
+}
+
+function checkbox(label: string, name: string, checked = false): { row: HTMLLabelElement; input: HTMLInputElement } {
+  const input = el('input', { type: 'checkbox', name, checked });
+  return { row: el('label', { className: 'note-check' }, input, el('span', {}, label)), input };
+}
+
+export function createNoteForm({ initial = {}, allowExisting = false, moderator = false, review = false, onSubmit }: Options): { form: HTMLFormElement; read: () => NoteFormValues } {
+  const existing = checkbox('Use existing note page', 'useExisting');
+  const existingLink = el('input', { type: 'text', name: 'existing', placeholder: 'https://notes.servewell.net/…', autocomplete: 'off' });
+  const existingField = field('Link to the note page', existingLink);
+  const body = el('textarea', { name: 'body', rows: 8, maxLength: MAX_BODY, value: initial.body ?? '' });
+  const linkText = el('input', { type: 'text', name: 'linkText', maxLength: MAX_LINK_TEXT, value: initial.linkText ?? '', autocomplete: 'off' });
+  const tags = NOTE_TAGS.map(tag => ({ tag, ...checkbox(tag, `tag-${tag}`, initial.tags?.includes(tag)) }));
+  const correction = checkbox('This corrects the note it is attached to', 'correction', initial.correction);
+  const agreement = checkbox('This agrees with the note it is attached to', 'agreement', initial.agreement);
+  const submit = checkbox('I contribute this content to the public domain (waiving copyright) and submit for moderation to publish and possibly modify it', 'submit', initial.submit ?? SUBMIT_CHECKED_AT_FIRST);
+  const hours = el('input', { type: 'number', name: 'autoApproveHours', min: '0', max: '720', step: '1', value: '24' });
+  const hoursRow = el('label', { className: 'note-check' }, el('span', {}, 'Auto-approve in '), hours, el('span', {}, ' hours (0 = now)'));
+  const status = el('p', { className: 'note-form-status' });
+  status.setAttribute('role', 'status');
+  const button = el('button', { type: 'submit', className: 'note-primary' });
+
+  const newNote = el('div', { className: 'note-new-fields' },
+    field('Note', body, 'Leave an empty line between paragraphs. Start a line with "- " for a list or "> " for a quotation. **Bold**, *italic*, [link text](https://…).'),
+    field('Link Text', linkText, 'The heading of the note’s page, and the text of links to it.'),
+    el('fieldset', { className: 'note-tag-choices' }, el('legend', {}, 'Tags'), ...tags.map(({ row }) => row)),
+    correction.row, agreement.row);
+  const form = el('form', { className: 'note-form', noValidate: true });
+  if (allowExisting) addTo(form, existing.row, existingField);
+  addTo(form, newNote);
+  if (!review) addTo(form, submit.row, ...(moderator ? [hoursRow] : []), button);
+  addTo(form, status);
+
+  const sync = () => {
+    existingField.hidden = !existing.input.checked;
+    newNote.hidden = existing.input.checked;
+    submit.row.hidden = existing.input.checked;
+    hoursRow.hidden = !existing.input.checked && !submit.input.checked;
+    button.textContent = existing.input.checked || submit.input.checked ? 'Submit' : 'Save draft';
+  };
+  // Correcting and agreeing at once would cancel out.
+  correction.input.addEventListener('change', () => { if (correction.input.checked) agreement.input.checked = false; });
+  agreement.input.addEventListener('change', () => { if (agreement.input.checked) correction.input.checked = false; });
+  existing.input.addEventListener('change', sync);
+  submit.input.addEventListener('change', sync);
+  sync();
+
+  const read = (): NoteFormValues => ({
+    ...(existing.input.checked ? { existing: existingLink.value.trim() } : {}),
+    linkText: linkText.value.trim(), body: body.value.trim(), tags: tags.filter(({ input }) => input.checked).map(({ tag }) => tag),
+    correction: correction.input.checked, agreement: agreement.input.checked, submit: submit.input.checked,
+    ...(moderator ? { autoApproveHours: hours.value } : {})
+  });
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    const values = read();
+    const missing = values.existing !== undefined ? (values.existing ? null : existingLink) : !values.body ? body : !values.linkText ? linkText : null;
+    if (missing) {
+      status.textContent = missing === existingLink ? 'Enter the link to the note page.' : missing === body ? 'Write the note first.' : 'Link text is required.';
+      missing.focus();
+      return;
+    }
+    button.disabled = true;
+    status.textContent = 'Saving…';
+    try {
+      await onSubmit(values);
+      status.textContent = '';
+    } catch (error) {
+      status.textContent = error instanceof Error ? error.message : 'Something went wrong. Please try again.';
+    } finally {
+      button.disabled = false;
+    }
+  });
+  return { form, read };
+}

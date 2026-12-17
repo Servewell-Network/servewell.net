@@ -1,10 +1,11 @@
 // What a note is about: words of a chapter or of another note, kept by their permanent ids. The quotation is always
 // built from the page's own words, so a note can't misquote the Bible, and follows later corrections to the text.
-import { escapeHtml, type Word } from './noteText';
+import { escapeHtml } from './noteText';
 
 /** A chapter ("Jhn3") or a published note ("n-…"). */
 export type PageWords = { page: string; label: string; url: string; words: PageWord[] };
-export type PageWord = { id: string; text: string; verse?: number };
+/** majority: only the Majority Text has the word, so it is quoted only if the note is about it. */
+export type PageWord = { id: string; text: string; verse?: number; reverent?: true; majority?: true };
 export type Passage = {
 	page: string;
 	/** The verses the note is about, which can be more than the words it quotes. */
@@ -29,7 +30,7 @@ export const pageOfWord = (id: string) => {
 	return isNotePage(name) ? name : name.split(':')[0];
 };
 
-type ChapterFile = { book: string; chapter: number; url: string; verses: Record<string, Word[]> };
+type ChapterFile = { book: string; chapter: number; url: string; verses: Record<string, [id: string, text: string, marks?: string][]> };
 
 export function chapterPageWords(page: string, file: ChapterFile): PageWords {
 	return {
@@ -37,7 +38,10 @@ export function chapterPageWords(page: string, file: ChapterFile): PageWords {
 		label: `${file.book === 'Psalms' ? 'Psalm' : file.book} ${file.chapter}`,
 		url: file.url,
 		words: Object.entries(file.verses).flatMap(([verse, words]) =>
-			words.map(([id, text]) => ({ id, text, verse: Number.parseInt(verse.split(':')[1], 10) }))),
+			words.map(([id, text, marks = '']) => ({
+				id, text, verse: Number.parseInt(verse.split(':')[1], 10),
+				...(marks.includes('r') ? { reverent: true as const } : {}), ...(marks.includes('m') ? { majority: true as const } : {}),
+			}))),
 	};
 }
 
@@ -114,7 +118,9 @@ export function quotedPieces(source: PageWords, passage: Passage): (PageWord & {
 		const end = index.get(to);
 		if (start === undefined || end === undefined) continue; // the words have been removed from the text since
 		if (previous === undefined ? inAddress(source.words[start - 1]) : start > previous + 1) result.push('…');
-		for (const word of source.words.slice(start, end + 1)) result.push({ ...word, significant: significant.has(word.id) });
+		for (const word of source.words.slice(start, end + 1)) {
+			if (!word.majority || significant.has(word.id)) result.push({ ...word, significant: significant.has(word.id) });
+		}
 		previous = end;
 	}
 	if (previous !== undefined && inAddress(source.words[previous + 1])) result.push('…');
@@ -125,6 +131,6 @@ export function renderPassage(source: PageWords, passage: Passage, origin = ''):
 	const address = passageAddress(source, passage);
 	const url = address.url.startsWith('/') ? origin + address.url : address.url;
 	const words = quotedPieces(source, passage).map(piece => piece === '…' ? '…'
-		: `<span class="note-word${piece.significant ? ' note-significant' : ''}" data-id="${escapeHtml(piece.id)}">${escapeHtml(piece.text)}</span>`);
+		: `<span class="note-word${piece.significant ? ' note-significant' : ''}${piece.reverent ? ' reverent-capital' : ''}" data-id="${escapeHtml(piece.id)}">${escapeHtml(piece.text)}</span>`);
 	return `<section class="note-context"><h2>Context: <a href="${escapeHtml(url)}">${escapeHtml(address.label)}</a></h2>\n<blockquote>${words.join(' ')}</blockquote></section>`;
 }

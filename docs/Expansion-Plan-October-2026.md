@@ -7,7 +7,7 @@ Plan a coherent expansion of servewell.net rather than a set of disconnected fea
 Potential feature areas:
 - Personal contacts and contact groups
 - Personal reminders
-- Public and private comments on specific content words, including comments on specific words within comments (forming a theoretically infinite network of comments)
+- Public and private comments on specific content words, including comments on specific words within comments (forming a theoretically infinite network of comments). Drafted as [Notes on Words](notes.md)
 - Curriculum building, including collaboration of teachers and interactive experiences for learners
 - Tracking of group tasks, including recurring tasks
 - Assignments that combine contacts with tasks
@@ -63,7 +63,7 @@ For `/popover-patterns/basic/v1`, the Notes section appears at the top of the po
 
 Deliver the page's authorized popover notes grouped by target ID. Public data ships with the cacheable page or public JSON; private data (such as Contacts notes) is embedded as an inert JSON script block in the private server-rendered page, or fetched after authentication where the page itself is cached. Client code parses it only after the page has loaded, so it does not delay rendering. Escape the JSON for safe embedding. Keep private notes in authenticated `private, no-store` responses and exclude them from results for anyone except their author. Once loaded, note text is included in the app's authorized search index, including notes inside a collapsed Private Note disclosure; do not promise that native browser find will surface text hidden in a closed popover or automatically open it. A later unified search can index authorized note text and navigate to the corresponding target/popover.
 
-These short popover notes are text entries, not the separate linked comment pages described in [Comment Pages and URL Design](comment-pages-url-design.md). The basic pattern does not create pages or publish contributions. Non-private notes follow the target's sharing permissions; private notes remain visible only to their author.
+These short popover notes are text entries, not the separate linked comment pages described in [Comment Pages and URL Design](comment-pages-url-design.md). They are also not the notes on words of the Bible, which have pages of their own and are described in [Notes on Words](notes.md), with what is still undecided between that design and this plan. The basic pattern does not create pages or publish contributions. Non-private notes follow the target's sharing permissions; private notes remain visible only to their author.
 
 The popover default is part of the page pattern definition and is versioned with it, so changing a pattern's popover is a reviewable contract change. Page patterns and popover patterns may each inherit and extend a base version. The data template controls entry fields and types; the page pattern controls page behavior and its popover default; the popover pattern controls section structure. None of the three invents a second place to say another's job.
 

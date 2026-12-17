@@ -46,6 +46,11 @@ function removeInterlinear(): void {
   document.querySelectorAll('.word-interlinear').forEach((el) => el.remove());
 }
 
+/** Draw the lines again, after something they show has changed. */
+export function refreshInterlinear(): void {
+  if (shown.transliteration || shown.alternates) applyInterlinear();
+}
+
 function applyInterlinear(): void {
   // Clear first, so that applying again (a second choice, or focus/pageshow/visibility resume) does not stack areas.
   removeInterlinear();
@@ -75,12 +80,27 @@ function applyInterlinear(): void {
         ['word-translit', shown.transliteration || isLiteral ? meta['tr'] : undefined]
       ];
       const texts = parts.filter(([, text]) => text);
-      if (!color && !texts.length) return;
+      const notes = btn.dataset.notes;
+      if (!color && !texts.length && !notes) return;
 
       const area = document.createElement('span');
       area.className = 'word-interlinear';
       if (color) area.style.background = color;
-      if (!texts.length) area.textContent = '\u00a0'; // keeps a blank area as tall as the others
+      if (!texts.length && !notes) area.textContent = '\u00a0'; // keeps a blank area as tall as the others
+      if (notes) {
+        // The number of notes comes first: "2 | oven", or "0 + 1" with one that only its author sees.
+        const [published, own] = notes.split('+');
+        const count = document.createElement('span');
+        count.className = 'word-note-count';
+        count.textContent = published;
+        if (own) {
+          const mine = document.createElement('span');
+          mine.className = 'own';
+          mine.textContent = ` + ${own}`;
+          count.appendChild(mine);
+        }
+        area.appendChild(count);
+      }
       for (const [className, text] of texts) {
         if (area.childNodes.length) area.append(' | ');
         const part = document.createElement('span');

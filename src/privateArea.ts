@@ -19,7 +19,7 @@ form button { justify-self: start; }
 </style>`;
 
 export function privateIndexPage(showContacts: boolean, showTrash = false, isAmbassador = showContacts, displayName = 'My', ownerId = ''): string {
-  const links = [showContacts ? '<li><a href="/my/contacts/">Contacts</a></li>' : '', showTrash ? '<li><a href="/my/contacts/trash/">Contacts Trash</a></li>' : '', showTrash ? '<li><a id="contacts-export" href="/api/my/contacts/export.csv" download>Export Contacts CSV</a></li>' : ''].join('');
+  const links = ['<li><a href="/my/drafts/">My Notes</a></li>', showContacts ? '<li><a href="/my/contacts/">Contacts</a></li>' : '', showTrash ? '<li><a href="/my/contacts/trash/">Contacts Trash</a></li>' : '', showTrash ? '<li><a id="contacts-export" href="/api/my/contacts/export.csv" download>Export Contacts CSV</a></li>' : ''].join('');
   const safeDisplayName = escapeText(displayName.split('|')[0].trim() || 'My');
   return `<!doctype html><html lang="en"><head>${privateHead}<title>${safeDisplayName} | ServeWell.Net</title>
 <style>

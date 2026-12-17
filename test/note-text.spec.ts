@@ -45,6 +45,14 @@ describe('the quotation of a note', () => {
 		expect(passageProblem(source, passage)).toBeNull();
 	});
 
+	it('leaves out words that only the Majority Text has, unless the note is about one', () => {
+		const words: PageWords['words'] = ['a', 'b', 'c'].map((text, index) => ({ id: `Mat5:44.${text === 'b' ? 'm' : 't'}${index}`, text, verse: 44, ...(text === 'b' ? { majority: true as const } : {}) }));
+		const page: PageWords = { page: 'Mat5', label: 'Matthew 5', url: '/-/Matthew/5', words };
+		const texts = (id: string) => quotedPieces(page, passageAround(page, [id])!).map(piece => piece === '…' ? piece : piece.text).join(' ');
+		expect(texts('Mat5:44.t0')).toBe('a c');
+		expect(texts('Mat5:44.m1')).toBe('a b c');
+	});
+
 	it('refuses a passage that does not fit the page', () => {
 		const passage = passageAround(source, ['Act2:38.t1'])!;
 		expect(passageProblem(source, { ...passage, spans: [['Act2:38.t1', 'Act2:39.t2']] })).toContain('outside of the address');

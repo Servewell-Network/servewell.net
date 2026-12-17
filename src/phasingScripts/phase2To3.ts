@@ -256,19 +256,24 @@ for (let i = 0; i < chapterPayloads.length; i++) {
 
 console.info(`Rendered ${renderedChapters} chapter pages from ${chapterFilePaths.length} source files`);
 
-/** The words of a chapter by permanent id, for quoting them in notes: /-/_words/Jhn3.json */
+/**
+ * The words of a chapter by permanent id, for quoting them in notes: /-/_words/Jhn3.json
+ * The third value marks words with "r" for a capital of reverence, and "m" for words that only the Majority Text has.
+ */
 async function writeChapterWords(chapter: Chapter, url: string) {
-  const verses: Record<string, [string, string][]> = {};
+  type Word = [id: string, text: string, marks?: string];
+  const verses: Record<string, Word[]> = {};
+  const toWord = (id: string, text: string, marks: string): Word => marks ? [id, normalizeTraditionalText(text), marks] : [id, normalizeTraditionalText(text)];
   for (const snippet of chapter.SnippetsAndExplanations) {
     if (!snippet.SnippetId) continue;
-    const words: [string, string][] = [];
+    const words: Word[] = [];
     const addMajority = (added: MajorityWord[] = []) => {
-      for (const word of added) if (word.WordId) words.push([word.WordId, normalizeTraditionalText(word.Common)]);
+      for (const word of added) if (word.WordId) words.push(toWord(word.WordId, word.Common, word.ReverentCapital ? 'rm' : 'm'));
     };
     addMajority(snippet.MajorityStart);
     for (const item of snippet.EnglishHeadingsAndWords) {
       if (!isEnglishWord(item)) continue;
-      if (item.WordId) words.push([item.WordId, normalizeTraditionalText(item.EnglishWord)]);
+      if (item.WordId) words.push(toWord(item.WordId, item.EnglishWord, item.ReverentCapital ? 'r' : ''));
       addMajority(item.Majority?.After);
     }
     verses[snippet.SnippetId] = words;

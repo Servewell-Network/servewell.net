@@ -14,6 +14,8 @@ import { createReverentCapitalsModule } from './createReverentCapitalsModule';
 import { createSelectionControlModule } from './createSelectionControlModule';
 import { restoreNtText } from './createNtTextSetting';
 import { createWordSearchModule } from './createWordSearchModule';
+import { createNotesModule } from './createNotesModule';
+import { createNotesPagesModule } from './createNotesPagesModule';
 
 function isDemoRoute(pathname: string): boolean {
   const normalizedPath = pathname.replace(/\/+$/, '') || '/';
@@ -76,6 +78,8 @@ export function jsDomFramework() {
   modules.register(createReverentCapitalsModule());
   modules.register(createSelectionControlModule());
   modules.register(createWordSearchModule());
+  modules.register(createNotesModule());
+  modules.register(createNotesPagesModule());
 
   registerShellListeners(delegator, shell, theme, modules);
 
@@ -132,6 +136,9 @@ export function jsDomFramework() {
     shell.appendDemoLine('Framework booted');
   }
   modules.activate('bible-nav');
+  // Each of these does something only on its own pages.
+  modules.activate('notes');
+  modules.activate('notes-pages');
   if (document.querySelector('main.chapter-page')) {
     modules.activate('verse-number-popover');
     modules.activate('selection-control');

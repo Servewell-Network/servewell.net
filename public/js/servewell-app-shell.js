@@ -1,5 +1,9 @@
 "use strict";
 (() => {
+  var __defProp = Object.defineProperty;
+  var __defNormalProp = (obj, key, value) => key in obj ? __defProp(obj, key, { enumerable: true, configurable: true, writable: true, value }) : obj[key] = value;
+  var __publicField = (obj, key, value) => __defNormalProp(obj, typeof key !== "symbol" ? key + "" : key, value);
+
   // src/phasingScripts/phase2To3/createDelegator.ts
   function createDelegator() {
     const sublistenersByEvent = {};
@@ -1004,16 +1008,16 @@ body.app-panel-open #app-shell-root .app-overlay {
     function syncAuthUi() {
       const authenticated = authStatus === "confirmed" && authState.authenticated;
       const statusText = authStatus === "pending" ? "Checking account..." : authStatus === "unavailable" ? "Account verification unavailable" : authenticated && authState.email ? `Signed in as ${authState.email}` : "Not signed in";
-      qsa("[data-auth-menu-status]").forEach((el) => {
-        el.textContent = statusText;
+      qsa("[data-auth-menu-status]").forEach((el2) => {
+        el2.textContent = statusText;
       });
-      qsa("[data-auth-menu-copy]").forEach((el) => {
-        el.textContent = authenticated ? "You are signed in and can use account features, including role-based tools and contribution workflows." : "Magic-link sign-in unlocks account features like role-based tools and contribution workflows, not just voting.";
+      qsa("[data-auth-menu-copy]").forEach((el2) => {
+        el2.textContent = authenticated ? "You are signed in and can use account features, including role-based tools and contribution workflows." : "Magic-link sign-in unlocks account features like role-based tools and contribution workflows, not just voting.";
       });
-      qsa("[data-auth-panel-status]").forEach((el) => {
-        const text = el.querySelector("[data-auth-panel-status-text]");
+      qsa("[data-auth-panel-status]").forEach((el2) => {
+        const text = el2.querySelector("[data-auth-panel-status-text]");
         if (text) text.textContent = statusText;
-        else el.textContent = statusText;
+        else el2.textContent = statusText;
       });
       qsa("[data-auth-button]").forEach((button) => {
         button.textContent = authenticated ? "Sign out" : "Sign in";
@@ -1191,7 +1195,7 @@ body.app-panel-open #app-shell-root .app-overlay {
       if (!suggestionSubmit) return;
       const title = qs("[data-suggestion-title]")?.value.trim() || "";
       const description = qs("[data-suggestion-description]")?.value.trim() || "";
-      const anyCatChecked = qsa("[data-suggestion-cat]").some((el) => el.checked);
+      const anyCatChecked = qsa("[data-suggestion-cat]").some((el2) => el2.checked);
       suggestionSubmit.disabled = !title || !description || !anyCatChecked;
     }
     suggestionForm?.addEventListener("input", updateSuggestionSubmitButton);
@@ -1306,12 +1310,12 @@ body.app-panel-open #app-shell-root .app-overlay {
       });
     }
     function syncDemoButtons(active) {
-      qsa('[data-module-target="demo"]').forEach((el) => {
+      qsa('[data-module-target="demo"]').forEach((el2) => {
         const inactive = !active;
-        el.classList.toggle("is-inactive", inactive);
-        el.setAttribute("aria-disabled", inactive ? "true" : "false");
-        if (el instanceof HTMLButtonElement) {
-          el.disabled = inactive;
+        el2.classList.toggle("is-inactive", inactive);
+        el2.setAttribute("aria-disabled", inactive ? "true" : "false");
+        if (el2 instanceof HTMLButtonElement) {
+          el2.disabled = inactive;
         }
       });
     }
@@ -1657,8 +1661,8 @@ body.app-panel-open #app-shell-root .app-overlay {
   function loadNavData() {
     if (navData) return navData;
     try {
-      const el = document.getElementById("bible-nav-data");
-      if (el) navData = JSON.parse(el.textContent ?? "{}");
+      const el2 = document.getElementById("bible-nav-data");
+      if (el2) navData = JSON.parse(el2.textContent ?? "{}");
     } catch {
     }
     if (!navData) navData = { books: [], sections: [] };
@@ -1680,9 +1684,9 @@ body.app-panel-open #app-shell-root .app-overlay {
   }
   function loadNavDataFromHtml(html) {
     const doc = new DOMParser().parseFromString(html, "text/html");
-    const el = doc.getElementById("bible-nav-data");
-    if (!el?.textContent) return null;
-    return parseNavData(el.textContent);
+    const el2 = doc.getElementById("bible-nav-data");
+    if (!el2?.textContent) return null;
+    return parseNavData(el2.textContent);
   }
   var STORAGE_KEY_BOOKMARKS = "servewell-nav-bookmarks";
   var STORAGE_KEY_ALPHABETICAL = "servewell-nav-alphabetical";
@@ -2147,8 +2151,8 @@ body.app-panel-open #app-shell-root .app-overlay {
           eventName: "click",
           tagName: "BUTTON",
           selector: "button.nav-ref-btn",
-          handle(el) {
-            const slot = el.dataset.navSlot ?? "current";
+          handle(el2) {
+            const slot = el2.dataset.navSlot ?? "current";
             activeSlot = slot === "current" ? "current" : parseInt(slot, 10);
             navView = "books";
             navSelectedBook = null;
@@ -2159,9 +2163,9 @@ body.app-panel-open #app-shell-root .app-overlay {
           eventName: "click",
           tagName: "BUTTON",
           selector: "button[data-nav-remove-top-bookmark]",
-          handle(el, event) {
+          handle(el2, event) {
             event.preventDefault();
-            const idx = parseInt(el.dataset.navRemoveTopBookmark ?? "-1", 10);
+            const idx = parseInt(el2.dataset.navRemoveTopBookmark ?? "-1", 10);
             if (idx < 0) return;
             removeBookmarkAt(idx);
             renderTopbar();
@@ -2171,8 +2175,8 @@ body.app-panel-open #app-shell-root .app-overlay {
           eventName: "click",
           tagName: "BUTTON",
           selector: "button[data-nav-pick-book]",
-          handle(el) {
-            navSelectedBook = el.dataset.navPickBook ?? null;
+          handle(el2) {
+            navSelectedBook = el2.dataset.navPickBook ?? null;
             if (navSelectedBook) {
               navView = "chapters";
               renderPopover();
@@ -2193,8 +2197,8 @@ body.app-panel-open #app-shell-root .app-overlay {
           eventName: "change",
           tagName: "INPUT",
           selector: "input#nav-bookmark-chk",
-          handle(el) {
-            const input = el;
+          handle(el2) {
+            const input = el2;
             if (input.checked) {
               addCurrentBookmark();
             } else {
@@ -2219,8 +2223,8 @@ body.app-panel-open #app-shell-root .app-overlay {
           eventName: "change",
           tagName: "INPUT",
           selector: "input#nav-alpha-chk",
-          handle(el) {
-            alphabetical = el.checked;
+          handle(el2) {
+            alphabetical = el2.checked;
             saveAlphabetical();
             renderPopover();
           }
@@ -2475,7 +2479,7 @@ body.app-panel-open #app-shell-root .app-overlay {
     };
   }
   function hasCommentary(entry) {
-    return COMMENTARY_FIELDS.some((field) => entry[field.key].trim().length > 0);
+    return COMMENTARY_FIELDS.some((field2) => entry[field2.key].trim().length > 0);
   }
   function isModerator(auth) {
     return Boolean(auth.authenticated && auth.roles?.includes("moderator"));
@@ -2609,18 +2613,18 @@ body.app-panel-open #app-shell-root .app-overlay {
       }, 1200);
     }
     function buildCommentaryViewHtml(entry, includeEditButton) {
-      const sections = COMMENTARY_FIELDS.flatMap((field) => {
-        const value = entry[field.key].trim();
+      const sections = COMMENTARY_FIELDS.flatMap((field2) => {
+        const value = entry[field2.key].trim();
         if (!value) return [];
-        return [`<section class="verse-number-commentary-group"><h4 class="verse-number-commentary-heading">${escHtml2(field.heading)}</h4><p class="verse-number-commentary-value">${escHtml2(value)}</p></section>`];
+        return [`<section class="verse-number-commentary-group"><h4 class="verse-number-commentary-heading">${escHtml2(field2.heading)}</h4><p class="verse-number-commentary-value">${escHtml2(value)}</p></section>`];
       }).join("");
       const actions = includeEditButton ? `<div class="verse-number-commentary-actions"><button type="button" id="${COMMENTARY_EDIT_BTN_ID}" class="verse-number-commentary-btn">Edit</button></div>` : "";
       return `<div class="verse-number-popover-content">${sections}${actions}</div>`;
     }
     function buildCommentaryEditHtml(entry) {
-      const sections = COMMENTARY_FIELDS.map((field) => {
-        const instructionsHtml = field.instructions ? `<p class="verse-number-commentary-instructions">${escHtml2(field.instructions)}</p>` : "";
-        return `<section class="verse-number-commentary-group"><h4 class="verse-number-commentary-heading">${escHtml2(field.heading)}</h4>${instructionsHtml}<textarea class="verse-number-commentary-textarea" data-commentary-key="${escAttr(field.key)}">${escHtml2(entry[field.key])}</textarea></section>`;
+      const sections = COMMENTARY_FIELDS.map((field2) => {
+        const instructionsHtml = field2.instructions ? `<p class="verse-number-commentary-instructions">${escHtml2(field2.instructions)}</p>` : "";
+        return `<section class="verse-number-commentary-group"><h4 class="verse-number-commentary-heading">${escHtml2(field2.heading)}</h4>${instructionsHtml}<textarea class="verse-number-commentary-textarea" data-commentary-key="${escAttr(field2.key)}">${escHtml2(entry[field2.key])}</textarea></section>`;
       }).join("");
       return `<div class="verse-number-popover-content">${sections}<div class="verse-number-commentary-actions"><button type="button" id="${COMMENTARY_SAVE_BTN_ID}" class="verse-number-commentary-btn">Save</button><button type="button" id="${COMMENTARY_CANCEL_BTN_ID}" class="verse-number-commentary-btn">Cancel</button></div></div>`;
     }
@@ -2984,8 +2988,8 @@ body.app-panel-open #app-shell-root .app-overlay {
   function escHtml3(value) {
     return value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
   }
-  function isVisible(el) {
-    const rect = el.getBoundingClientRect();
+  function isVisible(el2) {
+    const rect = el2.getBoundingClientRect();
     return rect.width > 0 && rect.height > 0;
   }
   function toHoursMinutes(totalMinutes) {
@@ -3206,17 +3210,17 @@ body.app-panel-open #app-shell-root .app-overlay {
       }
     }
     function setMessage(message, tone = "info") {
-      const el = qs5("#dev-time-message");
-      if (!el) return;
+      const el2 = qs5("#dev-time-message");
+      if (!el2) return;
       if (!message) {
-        el.hidden = true;
-        el.textContent = "";
-        delete el.dataset.tone;
+        el2.hidden = true;
+        el2.textContent = "";
+        delete el2.dataset.tone;
         return;
       }
-      el.hidden = false;
-      el.textContent = message;
-      el.dataset.tone = tone;
+      el2.hidden = false;
+      el2.textContent = message;
+      el2.dataset.tone = tone;
     }
     function setRunningUi(value) {
       const playPause = qs5("#dev-time-playpause");
@@ -3225,12 +3229,12 @@ body.app-panel-open #app-shell-root .app-overlay {
       playPause.setAttribute("aria-label", value ? "Pause timer" : "Start timer");
     }
     function getNeedSelect() {
-      const el = qs5("#dev-time-need");
-      return el instanceof HTMLSelectElement ? el : null;
+      const el2 = qs5("#dev-time-need");
+      return el2 instanceof HTMLSelectElement ? el2 : null;
     }
     function getWorkTypeSelect() {
-      const el = qs5("#dev-time-work-type");
-      return el instanceof HTMLSelectElement ? el : null;
+      const el2 = qs5("#dev-time-work-type");
+      return el2 instanceof HTMLSelectElement ? el2 : null;
     }
     function setDurationInputs(totalMinutes) {
       const hm = toHoursMinutes(totalMinutes);
@@ -3581,7 +3585,10 @@ body.app-panel-open #app-shell-root .app-overlay {
     return result;
   }
   function removeInterlinear() {
-    document.querySelectorAll(".word-interlinear").forEach((el) => el.remove());
+    document.querySelectorAll(".word-interlinear").forEach((el2) => el2.remove());
+  }
+  function refreshInterlinear() {
+    if (shown.transliteration || shown.alternates) applyInterlinear();
   }
   function applyInterlinear() {
     removeInterlinear();
@@ -3605,11 +3612,25 @@ body.app-panel-open #app-shell-root .app-overlay {
           ["word-translit", shown.transliteration || isLiteral ? meta["tr"] : void 0]
         ];
         const texts = parts.filter(([, text]) => text);
-        if (!color && !texts.length) return;
+        const notes = btn.dataset.notes;
+        if (!color && !texts.length && !notes) return;
         const area = document.createElement("span");
         area.className = "word-interlinear";
         if (color) area.style.background = color;
-        if (!texts.length) area.textContent = "\xA0";
+        if (!texts.length && !notes) area.textContent = "\xA0";
+        if (notes) {
+          const [published, own] = notes.split("+");
+          const count = document.createElement("span");
+          count.className = "word-note-count";
+          count.textContent = published;
+          if (own) {
+            const mine = document.createElement("span");
+            mine.className = "own";
+            mine.textContent = ` + ${own}`;
+            count.appendChild(mine);
+          }
+          area.appendChild(count);
+        }
         for (const [className, text] of texts) {
           if (area.childNodes.length) area.append(" | ");
           const part = document.createElement("span");
@@ -4648,7 +4669,7 @@ ${bodyText}` : prefix : bodyText;
     return { verseSet, primaryVerseSet, totalInstances, hasOverflow, sampleByVerse, litByVerse, tradByVerse };
   }
 
-  // node_modules/unicode-case-folding/index.mjs
+  // ../servewell.net/node_modules/unicode-case-folding/index.mjs
   function e(e2) {
     if (typeof e2 != `string`) throw TypeError(`Input must be a string`);
   }
@@ -4715,7 +4736,7 @@ ${bodyText}` : prefix : bodyText;
         groups: contactGroupIds.map((id) => groups.get(id) || "").filter(Boolean),
         popoverNotes: [contact.otherNotes || "", ...(notes[contact.id] || []).map((note) => note.body)].filter(Boolean)
       };
-      const searchable = [...selected].flatMap((field) => (values[field] || []).map((value) => ({ field, value, normalized: normalizeNameKey(value) })));
+      const searchable = [...selected].flatMap((field2) => (values[field2] || []).map((value) => ({ field: field2, value, normalized: normalizeNameKey(value) })));
       if (terms.length && !terms.every((term) => searchable.some((item) => item.normalized.includes(term)))) continue;
       const matched = searchable.find((item) => terms.some((term) => item.normalized.includes(term))) || { value: contact.uniqueName, field: "uniqueName" };
       if (!matched) continue;
@@ -5381,8 +5402,8 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     }
   }
   function setStatus(msg) {
-    const el = document.getElementById("ws-search-status");
-    if (el) el.textContent = msg;
+    const el2 = document.getElementById("ws-search-status");
+    if (el2) el2.textContent = msg;
   }
   function syncSearchScopeUi() {
     const contactsOptions = document.getElementById("ws-contacts-search-options");
@@ -5404,14 +5425,14 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     empty.hidden = contactsSnapshot.groups.length > 0;
     for (const group of contactsSnapshot.groups) {
       const label = document.createElement("label");
-      const checkbox = document.createElement("input");
-      checkbox.type = "checkbox";
-      checkbox.value = group.id;
-      checkbox.checked = selected.has(group.id);
-      checkbox.addEventListener("change", () => {
+      const checkbox2 = document.createElement("input");
+      checkbox2.type = "checkbox";
+      checkbox2.value = group.id;
+      checkbox2.checked = selected.has(group.id);
+      checkbox2.addEventListener("change", () => {
         if (activeScope === "contacts") void handleInput(document.getElementById(INPUT_ID)?.value || "");
       });
-      label.appendChild(checkbox);
+      label.appendChild(checkbox2);
       label.appendChild(document.createTextNode(group.groupName));
       options.appendChild(label);
     }
@@ -6069,6 +6090,651 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     };
   }
 
+  // src/notes/noteText.ts
+  var NOTE_TAGS = ["Structure", "Word", "History", "Reality", "Wisdom", "\u2764\uFE0F"];
+  var MAX_LINK_TEXT = 120;
+  var MAX_BODY = 12e3;
+
+  // src/notes/noteContext.ts
+  var isNotePage = (page) => page.startsWith("n-");
+  var pageOfWord = (id) => {
+    const name = id.slice(0, id.lastIndexOf("."));
+    return isNotePage(name) ? name : name.split(":")[0];
+  };
+
+  // src/phasingScripts/phase2To3/notesClient.ts
+  var isLocal = () => ["localhost", "127.0.0.1"].includes(location.hostname);
+  var noteHref = (path) => `${isLocal() ? "/notes-preview" : "https://notes.servewell.net"}/${path}`;
+  var draftHref = (slug) => siteHref(`/my/drafts/${slug}`);
+  var NotesRequestError = class extends Error {
+    constructor(message, status) {
+      super(message);
+      __publicField(this, "status", status);
+    }
+  };
+  async function notesRequest(path, method = "GET", body) {
+    let response;
+    try {
+      response = await fetch(siteHref(path), {
+        method,
+        credentials: "include",
+        cache: "no-store",
+        headers: { Accept: "application/json", ...method === "GET" ? {} : { "Content-Type": "application/json" } },
+        ...method === "GET" ? {} : { body: JSON.stringify(body ?? {}) }
+      });
+    } catch {
+      throw new NotesRequestError("No connection. Your note has not been saved yet.", 0);
+    }
+    const data = await response.json().catch(() => ({}));
+    if (!response.ok) throw new NotesRequestError(response.status === 401 ? "Sign in to add notes." : data.error?.message ?? "Something went wrong. Please try again.", response.status);
+    return data;
+  }
+  async function loadPublished(page) {
+    try {
+      const response = await fetch(noteHref(`_index/${page}.json`));
+      if (!response.ok) return [];
+      const data = await response.json();
+      return Array.isArray(data.notes) ? data.notes : [];
+    } catch {
+      return [];
+    }
+  }
+  function addTo(parent, ...children) {
+    for (const child of children) parent.appendChild(typeof child === "string" ? document.createTextNode(child) : child);
+  }
+  function el(tag, props = {}, ...children) {
+    const element = Object.assign(document.createElement(tag), props);
+    addTo(element, ...children);
+    return element;
+  }
+  var tagText = (note) => [...note.tags, ...note.correction ? ["Correction"] : [], ...note.agreement ? ["Agreement"] : []].join(" \xB7 ");
+
+  // src/phasingScripts/phase2To3/noteForm.ts
+  var SUBMIT_CHECKED_AT_FIRST = true;
+  var hints = 0;
+  function field(label, control, hint = "") {
+    const row = el("div", { className: "note-field" }, el("label", { className: "note-field" }, el("span", { className: "note-field-label" }, label), control));
+    if (hint) {
+      const note = el("small", { id: `note-hint-${++hints}` }, hint);
+      control.setAttribute("aria-describedby", note.id);
+      addTo(row, note);
+    }
+    return row;
+  }
+  function checkbox(label, name, checked = false) {
+    const input = el("input", { type: "checkbox", name, checked });
+    return { row: el("label", { className: "note-check" }, input, el("span", {}, label)), input };
+  }
+  function createNoteForm({ initial = {}, allowExisting = false, moderator = false, review = false, onSubmit }) {
+    const existing = checkbox("Use existing note page", "useExisting");
+    const existingLink = el("input", { type: "text", name: "existing", placeholder: "https://notes.servewell.net/\u2026", autocomplete: "off" });
+    const existingField = field("Link to the note page", existingLink);
+    const body = el("textarea", { name: "body", rows: 8, maxLength: MAX_BODY, value: initial.body ?? "" });
+    const linkText = el("input", { type: "text", name: "linkText", maxLength: MAX_LINK_TEXT, value: initial.linkText ?? "", autocomplete: "off" });
+    const tags = NOTE_TAGS.map((tag) => ({ tag, ...checkbox(tag, `tag-${tag}`, initial.tags?.includes(tag)) }));
+    const correction = checkbox("This corrects the note it is attached to", "correction", initial.correction);
+    const agreement = checkbox("This agrees with the note it is attached to", "agreement", initial.agreement);
+    const submit = checkbox("I contribute this content to the public domain (waiving copyright) and submit for moderation to publish and possibly modify it", "submit", initial.submit ?? SUBMIT_CHECKED_AT_FIRST);
+    const hours = el("input", { type: "number", name: "autoApproveHours", min: "0", max: "720", step: "1", value: "24" });
+    const hoursRow = el("label", { className: "note-check" }, el("span", {}, "Auto-approve in "), hours, el("span", {}, " hours (0 = now)"));
+    const status = el("p", { className: "note-form-status" });
+    status.setAttribute("role", "status");
+    const button = el("button", { type: "submit", className: "note-primary" });
+    const newNote = el(
+      "div",
+      { className: "note-new-fields" },
+      field("Note", body, 'Leave an empty line between paragraphs. Start a line with "- " for a list or "> " for a quotation. **Bold**, *italic*, [link text](https://\u2026).'),
+      field("Link Text", linkText, "The heading of the note\u2019s page, and the text of links to it."),
+      el("fieldset", { className: "note-tag-choices" }, el("legend", {}, "Tags"), ...tags.map(({ row }) => row)),
+      correction.row,
+      agreement.row
+    );
+    const form = el("form", { className: "note-form", noValidate: true });
+    if (allowExisting) addTo(form, existing.row, existingField);
+    addTo(form, newNote);
+    if (!review) addTo(form, submit.row, ...moderator ? [hoursRow] : [], button);
+    addTo(form, status);
+    const sync = () => {
+      existingField.hidden = !existing.input.checked;
+      newNote.hidden = existing.input.checked;
+      submit.row.hidden = existing.input.checked;
+      hoursRow.hidden = !existing.input.checked && !submit.input.checked;
+      button.textContent = existing.input.checked || submit.input.checked ? "Submit" : "Save draft";
+    };
+    correction.input.addEventListener("change", () => {
+      if (correction.input.checked) agreement.input.checked = false;
+    });
+    agreement.input.addEventListener("change", () => {
+      if (agreement.input.checked) correction.input.checked = false;
+    });
+    existing.input.addEventListener("change", sync);
+    submit.input.addEventListener("change", sync);
+    sync();
+    const read = () => ({
+      ...existing.input.checked ? { existing: existingLink.value.trim() } : {},
+      linkText: linkText.value.trim(),
+      body: body.value.trim(),
+      tags: tags.filter(({ input }) => input.checked).map(({ tag }) => tag),
+      correction: correction.input.checked,
+      agreement: agreement.input.checked,
+      submit: submit.input.checked,
+      ...moderator ? { autoApproveHours: hours.value } : {}
+    });
+    form.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      const values = read();
+      const missing = values.existing !== void 0 ? values.existing ? null : existingLink : !values.body ? body : !values.linkText ? linkText : null;
+      if (missing) {
+        status.textContent = missing === existingLink ? "Enter the link to the note page." : missing === body ? "Write the note first." : "Link text is required.";
+        missing.focus();
+        return;
+      }
+      button.disabled = true;
+      status.textContent = "Saving\u2026";
+      try {
+        await onSubmit(values);
+        status.textContent = "";
+      } catch (error) {
+        status.textContent = error instanceof Error ? error.message : "Something went wrong. Please try again.";
+      } finally {
+        button.disabled = false;
+      }
+    });
+    return { form, read };
+  }
+
+  // src/phasingScripts/phase2To3/notesStyle.ts
+  var STYLE_ID4 = "notes-style";
+  function ensureNotesStyle() {
+    if (document.getElementById(STYLE_ID4)) return;
+    const style = document.createElement("style");
+    style.id = STYLE_ID4;
+    style.textContent = `
+/* A stripe under each word that has notes, whichever interlinears are chosen */
+.has-notes { box-shadow: 0 2px 0 0 #d97706; }
+.has-own-notes { box-shadow: 0 2px 0 0 #94a3b8; }
+.note-word { cursor: pointer; border-radius: 2px; }
+.note-word:hover { background: rgba(217, 119, 6, .15); }
+.note-word[data-notes]::after { content: attr(data-notes); margin-left: .15em; font-size: .6em; vertical-align: super; color: var(--muted, #475467); }
+.word-note-count { font-weight: 600; }
+.word-note-count .own { opacity: .6; font-weight: 400; }
+.word-token.note-chosen-word, .note-word.note-chosen-word { background: #fbbf24; color: #1f2937; }
+.note-popover-section { margin-top: .6rem; padding-top: .5rem; border-top: 1px solid var(--pane-border, #dbe3ea); }
+.note-popover-section ul { margin: .3rem 0; padding-left: 1.2rem; }
+.note-popover-section summary { cursor: pointer; font-weight: 600; }
+.note-popover-section a { color: var(--link, #1d4ed8); }
+.note-link-tags, .note-own-heading { color: var(--muted, #475467); font-size: .85em; }
+.note-own-heading { margin: .4rem 0 0; }
+.note-word-popover { width: min(26rem, 92vw); box-sizing: border-box; padding: .7rem .9rem; border: 1px solid var(--pane-border, #dbe3ea); border-radius: .6rem; background: var(--pane-bg, #fff); color: inherit; font-size: 1rem; }
+.note-popover-section button, .note-panel button, .notes-actions button { font: inherit; cursor: pointer; padding: .35rem .8rem; border: 1px solid var(--pane-border, #94a3b8); border-radius: .35rem; background: var(--pane-bg, #fff); color: inherit; }
+.note-panel button.note-primary, .notes-actions button.note-primary { background: #1d4ed8; border-color: #1d4ed8; color: #fff; justify-self: start; }
+.note-panel { position: fixed; z-index: 54; right: 0; bottom: 0; left: 0; height: 55vh; overflow: auto; box-sizing: border-box; padding: .75rem 1rem 2rem; background: var(--pane-bg, #fff); color: var(--page-fg, inherit); border-top: 2px solid #d97706; box-shadow: 0 -8px 24px rgba(15, 23, 42, .25); font-size: 1rem; line-height: 1.45; }
+.note-panel-open body { padding-bottom: 55vh; }
+.note-panel-head { display: flex; justify-content: space-between; align-items: center; }
+.note-chosen { margin: .5rem 0 0; font-weight: 600; }
+.note-panel-hint, .note-form small { color: var(--muted, #475467); font-size: .85rem; }
+.note-panel-hint { margin: .2rem 0 .8rem; }
+.note-form, .note-new-fields { display: grid; gap: .8rem; }
+.note-form [hidden], .note-form[hidden] { display: none; }
+.note-field { display: grid; gap: .25rem; }
+.note-field-label, .note-tag-choices legend { font-weight: 600; }
+.note-form input[type="text"], .note-form input[type="number"], .note-form textarea { font: inherit; min-width: 0; box-sizing: border-box; padding: .45rem; border: 1px solid var(--pane-border, #94a3b8); border-radius: .3rem; background: var(--page-bg, #fff); color: inherit; }
+.note-form input[type="number"] { width: 5rem; }
+.note-check { display: flex; gap: .5rem; align-items: baseline; }
+.note-tag-choices { display: flex; flex-wrap: wrap; gap: .3rem 1rem; margin: 0; border: 1px solid var(--pane-border, #dbe3ea); border-radius: .35rem; }
+.note-form-status { margin: 0; min-height: 1.4em; }
+.notes-list { list-style: none; padding: 0; display: grid; gap: .6rem; }
+.notes-list li, .notes-review { padding: .7rem .9rem; border: 1px solid var(--pane-border, #dbe3ea); border-radius: .4rem; background: var(--pane-bg, #fff); }
+.notes-state { color: var(--muted, #475467); font-size: .9rem; margin: .2rem 0 0; }
+.notes-actions { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; margin: 1rem 0; }
+.notes-actions input { font: inherit; width: 5rem; padding: .3rem; }
+@media (min-width: 56rem) {
+  .note-panel { top: 0; left: auto; width: 26rem; height: auto; padding-top: 4.2rem; border-top: 0; border-left: 2px solid #d97706; }
+  .note-panel-open body { padding-bottom: 0; padding-right: 26rem; }
+}
+`;
+    document.head.appendChild(style);
+  }
+
+  // src/phasingScripts/phase2To3/createNotesModule.ts
+  var WORD = ".word-token[data-w], .note-word[data-w], .note-word[data-id]";
+  var PANEL_ID = "note-panel";
+  var OWN_POPOVER_ID = "note-word-popover";
+  var STATE_TEXT = {
+    draft: "Draft",
+    proposed: "Submitted to publish",
+    scheduled: "Will be published automatically",
+    rejected: "Not accepted",
+    published: "Published"
+  };
+  function createNotesModule() {
+    const published = /* @__PURE__ */ new Map();
+    const own = /* @__PURE__ */ new Map();
+    let moderator = false;
+    let signedIn = false;
+    let panel = null;
+    const disposers = [];
+    const notePage = () => document.querySelector("main[data-note-page]");
+    const chapterPage = () => document.querySelector("main.chapter-page");
+    function wordId(word) {
+      if (word.dataset.id) return word.dataset.id;
+      const owner = word.closest("[data-verse]")?.dataset.verse ?? word.closest("[data-note-page]")?.dataset.notePage;
+      return owner && word.dataset.w ? `${owner}.${word.dataset.w}` : null;
+    }
+    const wordElements = () => [...document.querySelectorAll(WORD)];
+    function add(map, words, value) {
+      for (const word of words) map.set(word, [...map.get(word) ?? [], value]);
+    }
+    function countsOf(id) {
+      return { shown: id && published.get(id)?.length || 0, mine: id && own.get(id)?.length || 0 };
+    }
+    function decorate() {
+      for (const word of wordElements()) {
+        const { shown: shown2, mine } = countsOf(wordId(word));
+        word.classList.toggle("has-notes", shown2 > 0);
+        word.classList.toggle("has-own-notes", shown2 === 0 && mine > 0);
+        if (shown2 || mine) word.dataset.notes = mine ? `${shown2}+${mine}` : `${shown2}`;
+        else delete word.dataset.notes;
+      }
+      if (chapterPage()) refreshInterlinear();
+    }
+    async function loadPublic() {
+      const page = notePage()?.dataset.notePage;
+      const pages = page ? [page, ...new Set([...document.querySelectorAll(".note-context [data-id]")].map((word) => pageOfWord(word.dataset.id)))] : [document.querySelector("main.chapter-page [data-verse]")?.dataset.verse?.split(":")[0] ?? ""];
+      const lists = await Promise.all(pages.filter(Boolean).map(loadPublished));
+      published.clear();
+      for (const entry of lists.flat()) add(published, entry.words, entry);
+      decorate();
+    }
+    async function loadOwn() {
+      own.clear();
+      signedIn = false;
+      try {
+        const mine = await notesRequest("/api/my/notes");
+        signedIn = true;
+        moderator = mine.moderator;
+        for (const note of mine.notes) {
+          if (note.status !== "published") add(own, note.words, { href: draftHref(note.slug), linkText: note.linkText, state: STATE_TEXT[note.status], live: note.live });
+        }
+        for (const link of mine.links) add(own, link.words, { href: noteHref(link.slug), linkText: link.linkText, state: STATE_TEXT[link.status] ?? "", live: false });
+      } catch {
+      }
+      decorate();
+    }
+    function notesSection(id) {
+      const entries = published.get(id) ?? [];
+      const mine = own.get(id) ?? [];
+      const item = (href, text, tags) => el("li", {}, el("a", { href }, text), ...tags ? [el("span", { className: "note-link-tags" }, ` ${tags}`)] : []);
+      const section = el("div", { className: "note-popover-section" });
+      if (entries.length || mine.length) {
+        const details = el("details", { open: true }, el("summary", {}, `Notes (${entries.length}${mine.length ? ` + ${mine.length}` : ""})`));
+        if (entries.length) addTo(details, el("ul", {}, ...entries.map((entry) => item(noteHref(entry.slug), entry.linkText, tagText(entry)))));
+        if (mine.length) addTo(details, el("p", { className: "note-own-heading" }, "Visible only to you"), el("ul", {}, ...mine.map((each) => item(each.href, each.linkText, each.state))));
+        addTo(section, details);
+      }
+      const button = el("button", { type: "button", className: "note-add" }, "Add Note");
+      button.addEventListener("click", () => {
+        section.closest("[popover]")?.hidePopover();
+        openPanel([id]);
+      });
+      addTo(section, button);
+      return section;
+    }
+    function ownPopover() {
+      const found = document.getElementById(OWN_POPOVER_ID);
+      if (found) return found;
+      const popover = el("div", { id: OWN_POPOVER_ID, className: "note-word-popover" });
+      popover.setAttribute("popover", "auto");
+      addTo(document.body, popover);
+      disposers.push(() => popover.remove());
+      return popover;
+    }
+    function onClick(event) {
+      const target = event.target instanceof Element ? event.target : null;
+      const word = target?.closest(WORD) ?? target?.closest(".word-wrap")?.querySelector(WORD) ?? null;
+      if (!word) return;
+      const id = wordId(word);
+      if (!id) return;
+      if (panel) {
+        event.preventDefault();
+        event.stopImmediatePropagation();
+        panel.toggle(id);
+        return;
+      }
+      if (word.matches(".word-token")) {
+        const popover2 = document.getElementById("word-popover-shared");
+        popover2?.querySelector(".note-popover-section")?.remove();
+        if (popover2) addTo(popover2, notesSection(id));
+        return;
+      }
+      if (target?.closest("a")) return;
+      const popover = ownPopover();
+      popover.replaceChildren(el("strong", {}, word.textContent ?? ""), notesSection(id));
+      popover.showPopover();
+    }
+    function openPanel(firstWords, editing) {
+      panel?.close();
+      const chosen = new Set(firstWords);
+      const words = el("p", { className: "note-chosen" });
+      const content = el("div", { className: "note-panel-content" });
+      const closeButton = el("button", { type: "button", className: "note-panel-close" }, "Close");
+      closeButton.setAttribute("aria-label", "Close the note form");
+      const aside = el(
+        "aside",
+        { id: PANEL_ID, className: "note-panel" },
+        el("div", { className: "note-panel-head" }, el("strong", {}, editing ? "Change Note" : "Add Note"), closeButton),
+        words,
+        el("p", { className: "note-panel-hint" }, "Tap more words to include them, or a highlighted word to leave it out."),
+        content
+      );
+      aside.setAttribute("aria-label", "Add a note");
+      const mark = () => {
+        const shown2 = [];
+        for (const word of wordElements()) {
+          const id = wordId(word);
+          const on = id !== null && chosen.has(id);
+          word.classList.toggle("note-chosen-word", on);
+          if (on && word.offsetParent !== null) shown2.push(word.textContent ?? "");
+        }
+        words.textContent = shown2.length ? `On: ${shown2.join(" \u2026 ")}` : "Tap the words that the note is about.";
+      };
+      const close = () => {
+        aside.remove();
+        document.documentElement.classList.remove("note-panel-open");
+        document.querySelectorAll(".note-chosen-word").forEach((word) => word.classList.remove("note-chosen-word"));
+        panel = null;
+      };
+      panel = { close, toggle(id) {
+        if (!chosen.delete(id)) chosen.add(id);
+        mark();
+      } };
+      closeButton.addEventListener("click", close);
+      const save = async (values) => {
+        if (!chosen.size) throw new Error("Tap at least one word for the note.");
+        const payload = { ...values, words: [...chosen], consent: values.submit };
+        let done;
+        if (values.existing !== void 0) {
+          await notesRequest("/api/my/notes/links", "POST", { note: values.existing, words: [...chosen], autoApproveHours: values.autoApproveHours });
+          done = ["The link was submitted to a moderator.", ""];
+        } else {
+          const { note } = editing ? await notesRequest(`/api/my/notes/${editing.id}`, "PUT", { ...payload, revision: editing.revision }) : await notesRequest("/api/my/notes", "POST", payload);
+          done = [`${STATE_TEXT[note.status]}: `, note.status === "published" ? noteHref(note.slug) : draftHref(note.slug)];
+          content.replaceChildren(el("p", {}, done[0], el("a", { href: done[1] }, note.linkText)));
+        }
+        if (!done[1]) content.replaceChildren(el("p", {}, done[0]));
+        await Promise.all([loadOwn(), loadPublic()]);
+      };
+      if (signedIn) {
+        const { form } = createNoteForm({ allowExisting: !editing, moderator, initial: editing && { ...editing }, onSubmit: save });
+        addTo(content, form);
+      } else {
+        addTo(content, el("p", {}, el("a", { href: siteHref("/my/") }, "Sign in"), " to add a note."));
+      }
+      addTo(document.body, aside);
+      document.documentElement.classList.add("note-panel-open");
+      mark();
+      wordElements().find((word) => chosen.has(wordId(word) ?? ""))?.scrollIntoView({ block: "center" });
+    }
+    async function openRequestedNote() {
+      const id = new URLSearchParams(location.search).get("edit-note");
+      if (!id || !signedIn) return;
+      try {
+        const { note } = await notesRequest(`/api/my/notes/${encodeURIComponent(id)}`);
+        openPanel(note.words, note);
+      } catch (error) {
+        console.warn("Could not open the note", error);
+      }
+    }
+    return {
+      id: "notes",
+      label: "Notes",
+      active: false,
+      includeInMenu: false,
+      activate() {
+        if (this.active || !chapterPage() && !notePage()) return;
+        this.active = true;
+        ensureNotesStyle();
+        document.querySelectorAll("[data-note-hint]").forEach((hint) => {
+          hint.hidden = false;
+        });
+        void loadPublic();
+        let user = null;
+        const refresh = () => loadOwn().then(openRequestedNote);
+        const onAuth = (event) => {
+          const detail = event.detail;
+          const next = detail?.authenticated ? String(detail.userId) : null;
+          if (detail?.status === "pending" || next === user) return;
+          user = next;
+          if (next) void refresh();
+          else {
+            own.clear();
+            signedIn = false;
+            moderator = false;
+            panel?.close();
+            decorate();
+          }
+        };
+        if (location.hostname === "notes.servewell.net") void refresh();
+        else {
+          window.addEventListener("servewell-auth-changed", onAuth);
+          disposers.push(() => window.removeEventListener("servewell-auth-changed", onAuth));
+        }
+        window.addEventListener("click", onClick, { capture: true });
+        disposers.push(() => window.removeEventListener("click", onClick, { capture: true }));
+      },
+      deactivate() {
+        panel?.close();
+        disposers.splice(0).forEach((dispose) => dispose());
+        published.clear();
+        own.clear();
+        if (this.active) decorate();
+        this.active = false;
+      }
+    };
+  }
+
+  // src/phasingScripts/phase2To3/createNotesPagesModule.ts
+  var when = (time) => new Date(time).toLocaleString([], { dateStyle: "medium", timeStyle: "short" });
+  function stateText(note) {
+    const change = note.live ? "Published; your changes are " : "";
+    const states = {
+      draft: note.live ? "not submitted" : "Draft, visible only to you",
+      proposed: note.live ? "waiting for a moderator" : "Submitted to publish, waiting for a moderator",
+      scheduled: `${note.live ? "to" : "To"} be published ${note.publishAfter ? when(note.publishAfter) : "automatically"}`,
+      rejected: `${note.live ? "not" : "Not"} accepted${note.moderationNotes ? `: ${note.moderationNotes}` : ""}`,
+      published: "Published"
+    };
+    return note.status === "published" ? "Published" : change + states[note.status];
+  }
+  function action(label, run, status, primary = false) {
+    const button = el("button", { type: "button", className: primary ? "note-primary" : "" }, label);
+    button.addEventListener("click", async () => {
+      button.disabled = true;
+      status.textContent = "Saving\u2026";
+      try {
+        await run();
+        status.textContent = "";
+      } catch (error) {
+        status.textContent = error instanceof Error ? error.message : "Something went wrong. Please try again.";
+      } finally {
+        button.disabled = false;
+      }
+    });
+    return button;
+  }
+  function article(html) {
+    const element = el("div", { className: "notes-review" });
+    element.innerHTML = html;
+    return element;
+  }
+  var statusLine = () => {
+    const line = el("p", { className: "note-form-status" });
+    line.setAttribute("role", "status");
+    return line;
+  };
+  function linkItem(link, ...actions) {
+    return el("li", {}, `${link.page}, ${link.words.length} ${link.words.length === 1 ? "word" : "words"} \u2192 `, el("a", { href: noteHref(link.slug) }, link.linkText), ...actions);
+  }
+  async function showDrafts(content) {
+    const { notes, links } = await notesRequest("/api/my/notes");
+    const status = statusLine();
+    content.replaceChildren(
+      notes.length ? el("ul", { className: "notes-list" }, ...notes.map((note) => el(
+        "li",
+        {},
+        el("a", { href: note.status === "published" ? noteHref(note.slug) : draftHref(note.slug) }, note.linkText),
+        el("p", { className: "notes-state" }, [stateText(note), tagText(note)].filter(Boolean).join(" \xB7 ")),
+        ...note.status === "published" ? [el("a", { href: draftHref(note.slug) }, "Change")] : []
+      ))) : el("p", {}, "You have no notes yet. On any chapter, tap a word and choose Add Note."),
+      ...links.length ? [el("h2", {}, "Links waiting for a moderator"), el("ul", { className: "notes-list" }, ...links.map((link) => linkItem(link, el(
+        "div",
+        { className: "notes-actions" },
+        action("Remove", async () => {
+          await notesRequest(`/api/my/notes/links/${link.id}`, "DELETE");
+          await showDrafts(content);
+        }, status)
+      ))))] : [],
+      status
+    );
+  }
+  async function showDraft(content, slug) {
+    const list = await notesRequest("/api/my/notes");
+    const found = list.notes.find((note2) => note2.slug === slug);
+    if (!found) throw new Error("There is no note of yours at this address.");
+    const { note } = await notesRequest(`/api/my/notes/${found.id}`);
+    const heading = document.querySelector("main h1");
+    if (heading) heading.textContent = note.linkText;
+    document.title = `${note.linkText} | ServeWell.Net`;
+    const path = `/api/my/notes/${note.id}`;
+    const status = statusLine();
+    const show2 = async (updated) => {
+      if (updated.slug !== slug) history.replaceState(null, "", draftHref(updated.slug));
+      await showDraft(content, updated.slug);
+    };
+    const waiting = note.status === "proposed" || note.status === "scheduled";
+    const submitted = el("input", { type: "checkbox", checked: waiting });
+    submitted.addEventListener("change", async () => {
+      submitted.disabled = true;
+      try {
+        await show2((await notesRequest(`${path}/withdraw`, "POST", { revision: note.revision })).note);
+      } catch (error) {
+        submitted.checked = true;
+        submitted.disabled = false;
+        status.textContent = error instanceof Error ? error.message : "Something went wrong.";
+      }
+    });
+    const { form } = createNoteForm({
+      moderator: list.moderator,
+      initial: { ...note },
+      onSubmit: async (values) => {
+        await show2((await notesRequest(path, "PUT", { ...values, revision: note.revision, consent: values.submit })).note);
+      }
+    });
+    const chapter = /<a href="([^"#]+)/.exec(note.html)?.[1];
+    content.replaceChildren(
+      el("p", { className: "notes-state" }, stateText(note), ...note.live ? [" \xB7 ", el("a", { href: noteHref(note.slug) }, "See the published page")] : []),
+      ...waiting ? [el("label", { className: "note-check" }, submitted, el("span", {}, "Submitted to publish"))] : [],
+      article(note.html),
+      el(
+        "details",
+        { open: !waiting && note.status !== "published" },
+        el("summary", {}, "Change this note"),
+        ...chapter ? [el("p", {}, el("a", { href: `${chapter}?edit-note=${note.id}` }, "Choose other words"))] : [],
+        form
+      ),
+      el(
+        "div",
+        { className: "notes-actions" },
+        ...note.live && note.status === "published" ? [] : [action(note.live ? "Discard my changes" : "Delete", async () => {
+          if (!confirm(note.live ? "Discard your changes to this note?" : "Delete this note?")) return;
+          await notesRequest(path, "DELETE", { revision: note.revision });
+          location.href = draftHref("");
+        }, status)]
+      ),
+      status
+    );
+  }
+  async function showModeration(content) {
+    const id = new URLSearchParams(location.search).get("note");
+    const status = statusLine();
+    if (id) {
+      const { note } = await notesRequest(`/api/moderation/notes/${encodeURIComponent(id)}`);
+      const { form, read } = createNoteForm({ review: true, initial: { ...note }, onSubmit: async () => {
+      } });
+      const hours = el("input", { type: "number", min: "0", max: "720", value: "24" });
+      const reason = el("input", { type: "text", placeholder: "Reason, shown to the author" });
+      reason.style.width = "16rem";
+      const decide = (body) => async () => {
+        const { linkText, body: text, tags, correction, agreement } = read();
+        const edited = linkText !== note.linkText || text !== note.body || correction !== note.correction || agreement !== note.agreement || tags.join() !== note.tags.join();
+        await notesRequest(`/api/moderation/notes/${note.id}`, "POST", {
+          ...body,
+          revision: note.revision,
+          ...body.decision === "approve" && edited ? { linkText, body: text, tags, correction, agreement } : {}
+        });
+        history.replaceState(null, "", location.pathname);
+        await showModeration(content);
+      };
+      content.replaceChildren(
+        el("p", {}, el("a", { href: location.pathname }, "\u2190 All notes to review")),
+        el("h2", {}, note.linkText),
+        el("p", { className: "notes-state" }, note.imported ? "Imported" : stateText(note)),
+        article(note.html),
+        ...note.publishedHtml ? [el("details", {}, el("summary", {}, "Published now"), el("h2", {}, note.publishedLinkText ?? ""), article(note.publishedHtml))] : [],
+        el("details", {}, el("summary", {}, "Change before approving"), form),
+        el(
+          "div",
+          { className: "notes-actions" },
+          action("Approve now", decide({ decision: "approve", hours: 0 }), status, true),
+          action("Approve in", () => decide({ decision: "approve", hours: hours.value })(), status),
+          hours,
+          "hours"
+        ),
+        el("div", { className: "notes-actions" }, action("Reject", () => decide({ decision: "reject", reason: reason.value })(), status), reason),
+        status
+      );
+      return;
+    }
+    const { notes, links } = await notesRequest("/api/moderation/notes");
+    content.replaceChildren(
+      notes.length ? el("ul", { className: "notes-list" }, ...notes.map((note) => el(
+        "li",
+        {},
+        el("a", { href: `?note=${note.id}` }, note.linkText),
+        el("p", { className: "notes-state" }, [note.imported ? "Imported" : stateText(note), tagText(note)].filter(Boolean).join(" \xB7 "))
+      ))) : el("p", {}, "No notes are waiting."),
+      ...links.length ? [el("h2", {}, "Links to existing notes"), el("ul", { className: "notes-list" }, ...links.map((link) => {
+        const decide = (decision) => async () => {
+          await notesRequest(`/api/moderation/notes/links/${link.id}`, "POST", { decision });
+          await showModeration(content);
+        };
+        return linkItem(link, el("div", { className: "notes-actions" }, action("Approve", decide("approve"), status, true), action("Reject", decide("reject"), status)));
+      }))] : [],
+      status
+    );
+  }
+  function createNotesPagesModule() {
+    return {
+      id: "notes-pages",
+      label: "Notes pages",
+      active: false,
+      includeInMenu: false,
+      activate() {
+        const main = document.querySelector("main[data-notes-page]");
+        const content = main?.querySelector("[data-notes-content]");
+        if (this.active || !main || !content) return;
+        this.active = true;
+        ensureNotesStyle();
+        const slug = location.pathname.replace(/^\/my\/drafts\//, "").replace(/\/$/, "");
+        const shown2 = main.dataset.notesPage === "moderation" ? showModeration(content) : slug ? showDraft(content, slug) : showDrafts(content);
+        shown2.catch((error) => content.replaceChildren(el("p", {}, error instanceof Error ? error.message : "The notes could not be loaded.")));
+      },
+      deactivate() {
+        this.active = false;
+      }
+    };
+  }
+
   // src/phasingScripts/phase2To3/jsDomFramework.ts
   function isDemoRoute(pathname) {
     const normalizedPath = pathname.replace(/\/+$/, "") || "/";
@@ -6124,6 +6790,8 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     modules.register(createReverentCapitalsModule());
     modules.register(createSelectionControlModule());
     modules.register(createWordSearchModule());
+    modules.register(createNotesModule());
+    modules.register(createNotesPagesModule());
     registerShellListeners(delegator, shell, theme, modules);
     theme.restore();
     restoreNtText();
@@ -6168,6 +6836,8 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
       shell.appendDemoLine("Framework booted");
     }
     modules.activate("bible-nav");
+    modules.activate("notes");
+    modules.activate("notes-pages");
     if (document.querySelector("main.chapter-page")) {
       modules.activate("verse-number-popover");
       modules.activate("selection-control");
@@ -6213,9 +6883,9 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
       if (high - low > 200) return;
       const targets = [];
       for (let verse = low; verse <= high; verse += 1) {
-        const el = document.getElementById(String(verse));
-        if (el && el.classList.contains("snippet-row")) {
-          targets.push(el);
+        const el2 = document.getElementById(String(verse));
+        if (el2 && el2.classList.contains("snippet-row")) {
+          targets.push(el2);
         }
       }
       if (targets.length === 0) return;

@@ -5,6 +5,7 @@
 	"type": "module",
 	"scripts": {
 		"deploy:raw": "wrangler deploy",
+		"notes:import": "tsx scripts/import-notes.ts",
 		"deploy:words-r2": "node scripts/sync-words-to-r2.mjs",
 		"deploy:trad-redirects-cf": "node scripts/sync-trad-redirects-cf.mjs",
 		"dev": "wrangler dev",

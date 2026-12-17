@@ -16,6 +16,7 @@ main h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 1rem; }
 .note-context h2 { font-size: 1rem; font-weight: 600; margin: 1rem 0 .25rem; }
 .note-context blockquote { margin: 0; padding: .6rem 1rem; border-left: 4px solid var(--pane-border); background: var(--pane-bg); font-family: Georgia, serif; }
 .note-significant { background: var(--note-mark); border-radius: 3px; padding: 0 .15em; }
+html:not(.reverent-capitals) .reverent-capital { text-transform: lowercase; }
 .note-hint, .note-attribution, .note-tags, .note-legal { color: var(--muted); font-size: .9rem; }
 .note-tags span { display: inline-block; margin-right: .4rem; padding: 0 .5rem; border: 1px solid var(--pane-border); border-radius: 1rem; background: var(--pane-bg); }
 .note-body blockquote { margin: 1rem 0; padding-left: 1rem; border-left: 4px solid var(--pane-border); }
