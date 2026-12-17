@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.1.29](https://github.com/Servewell-Network/servewell.net/compare/v0.1.28...v0.1.29) (2026-12-17)
+
+
+### Features
+
+* "Alternate words interlinear" shows other translations' words below the text ([ce8b51a](https://github.com/Servewell-Network/servewell.net/commit/ce8b51abf87bd647ddc344f15384e01381d30887))
+* "Alternate words" and "Transliteration" interlinears are on by default and share one line ([281e6ff](https://github.com/Servewell-Network/servewell.net/commit/281e6ffd0e798b5a41627b5b60d51f74b5f4a8bc))
+* alternate words for the whole Bible, and better "Try also" words in search ([a359272](https://github.com/Servewell-Network/servewell.net/commit/a359272ace202d236656cfae5bbd143c412a21bf))
+
 ## [0.1.28](https://github.com/Servewell-Network/servewell.net/compare/v0.1.27...v0.1.28) (2026-12-16)
 
 
