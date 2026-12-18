@@ -2,8 +2,8 @@
 import { MAX_BODY, MAX_LINK_TEXT, NOTE_TAGS, type NoteTag } from '../../notes/noteText';
 import { addTo, el } from './notesClient';
 
-// The box is checked at first. Change this to ask for a deliberate choice instead.
-const SUBMIT_CHECKED_AT_FIRST = true;
+// Unchecked at first: giving up copyright and asking to publish is a deliberate choice.
+const SUBMIT_CHECKED_AT_FIRST = false;
 
 export type NoteFormValues = {
   existing?: string;

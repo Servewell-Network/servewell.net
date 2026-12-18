@@ -64,9 +64,13 @@ In this order:
 
 Until the migration is applied, the scheduled run skips notes and the rest of the site works as before.
 
+## Decided
+
+- `notes.servewell.net` and `/my/drafts/`, as in the Bible Plan, rather than the names in [Comment Pages and URL Design](comment-pages-url-design.md).
+- The public-domain box is unchecked at first, as the [Expansion Plan](Expansion-Plan-October-2026.md) asks.
+- Anyone signed in may submit notes. A moderator's own notes wait 24 hours unless the moderator changes that.
+
 ## Not decided yet
 
-- Whether the public-domain box is checked at first (`SUBMIT_CHECKED_AT_FIRST` in `noteForm.ts`). The [Expansion Plan](Expansion-Plan-October-2026.md) asks for an unchecked box.
 - The final wording of the agreement, and its legal review (`CONSENT_VERSION` in `notesStore.ts`).
-- The names `notes.servewell.net` and `/my/drafts/`; [Comment Pages and URL Design](comment-pages-url-design.md) uses `comments.servewell.net`, `/my/private/` and `/my/proposed/`.
 - Email to moderators when a note is submitted, and to authors when one is decided.

@@ -44,11 +44,14 @@ test('a note is written beside the chapter, on as many words as are tapped', asy
   await expect(page.locator('#word-popover-shared')).toBeHidden();
   const panel = page.locator('#note-panel');
   await expect(panel).toContainText('On: loved … gave');
-  await panel.getByRole('button', { name: 'Submit' }).click();
+  await panel.getByRole('button', { name: 'Save draft' }).click();
   await expect(panel.getByRole('status')).toHaveText('Write the note first.');
   await panel.getByRole('textbox', { name: 'Note', exact: true }).fill('He gave.');
   await panel.getByRole('textbox', { name: 'Link Text' }).fill('My Note');
   await panel.getByRole('checkbox', { name: 'Wisdom' }).check();
+  await expect(panel.getByRole('checkbox', { name: /public domain/ })).not.toBeChecked();
+  await panel.getByRole('checkbox', { name: /public domain/ }).check();
+  await expect(panel.getByRole('button', { name: 'Save draft' })).toBeHidden();
   await panel.getByRole('button', { name: 'Submit' }).click();
   await expect(panel.getByRole('link', { name: 'My Note' })).toHaveAttribute('href', '/my/drafts/my-note');
   const gave = `Jhn3:16.${await word(page, 'gave').getAttribute('data-w')}`;

@@ -6150,7 +6150,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
   var tagText = (note) => [...note.tags, ...note.correction ? ["Correction"] : [], ...note.agreement ? ["Agreement"] : []].join(" \xB7 ");
 
   // src/phasingScripts/phase2To3/noteForm.ts
-  var SUBMIT_CHECKED_AT_FIRST = true;
+  var SUBMIT_CHECKED_AT_FIRST = false;
   var hints = 0;
   function field(label, control, hint = "") {
     const row = el("div", { className: "note-field" }, el("label", { className: "note-field" }, el("span", { className: "note-field-label" }, label), control));
