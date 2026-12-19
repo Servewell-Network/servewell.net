@@ -9,7 +9,7 @@ Anyone who is signed in can attach a note to words of the Bible, and to words of
 - **Add Note:** a panel beside the chapter (below it on a phone). While it is open, tapping words adds them to the note or leaves them out.
 - **On a note's page:** its heading (the link text), its tags, each passage it is about with a link to the chapter, the note, and where it was adapted from. Its words can have notes too.
 - **`/my/drafts/`:** one's own notes; `/my/drafts/link-text` shows one, to change, submit, take back, or delete.
-- **`/my/note-moderation/`:** for moderators, what is waiting.
+- **`/my/note-moderation/`:** for moderators, what is waiting. Imported notes are counted apart, and reviewed one at a time at `/my/note-moderation/?imported`: A approves (and publishes at once), R rejects, S skips.
 
 ## From draft to page
 
@@ -48,7 +48,7 @@ The notes of a word are listed by agreements minus corrections: published notes 
 
 ## Importing prepared notes
 
-`npm run notes:import -- notes.jsonl notes.sql` checks each note against the chapter's words and writes SQL. It changes nothing by itself. The notes arrive as `proposed`, so a moderator decides on each one. Importing the same list again leaves notes that are already there as they are. The format of a line is described in `scripts/import-notes.ts`.
+`npm run notes:import -- notes.jsonl notes.sql` checks each note against the chapter's words and writes SQL. It changes nothing by itself. The notes arrive as `proposed`, so a moderator decides on each one, quickly, at `/my/note-moderation/?imported`. Importing the same list again leaves notes that are already there as they are. The format of a line is described in `scripts/import-notes.ts`.
 
 Only use sources whose rights allow it. `attribution` is shown as "Adapted from …".
 

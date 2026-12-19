@@ -61,3 +61,26 @@ test('a note is written beside the chapter, on as many words as are tapped', asy
   await word(page, 'loved').click();
   await expect(page.locator('#word-popover-shared')).toContainText('Visible only to you');
 });
+
+test('a moderator reviews imported notes one at a time, with keys', async ({ page }) => {
+  const imported = ['First', 'Second'].map((linkText, index) => ({ id: `n-${index}`, slug: linkText.toLowerCase(), linkText, tags: ['Wisdom'], correction: false, agreement: false, status: 'proposed', publishAfter: null, live: false, revision: 1, moderationNotes: null, words: [], imported: true }));
+  const decided: Record<string, unknown>[] = [];
+  await page.route('**/my/note-moderation/**', route => route.fulfill({ contentType: 'text/html', body: '<!doctype html><html><body><main data-notes-page="moderation"><div data-notes-content></div></main><script src="/js/servewell-app-shell.js"></script></body></html>' }));
+  await page.route('**/api/moderation/notes**', route => {
+    const path = new URL(route.request().url()).pathname;
+    if (path.endsWith('/notes')) return route.fulfill({ json: { notes: [], links: [], imported: 2 } });
+    if (path.endsWith('/imported')) return route.fulfill({ json: { notes: imported } });
+    const note = imported.find(each => path.endsWith(each.id))!;
+    if (route.request().method() === 'POST') { decided.push({ id: note.id, ...route.request().postDataJSON() }); return route.fulfill({ json: { note } }); }
+    return route.fulfill({ json: { note: { ...note, body: '', attribution: 'Adapted from a commentary', html: `<p>The note called ${note.linkText}.</p>` } } });
+  });
+  await page.goto('/my/note-moderation/');
+  await page.getByRole('link', { name: 'Review the 2 imported notes one at a time' }).click();
+  await expect(page.getByText('Imported note 1 of 2')).toBeVisible();
+  await expect(page.getByText('The note called First.')).toBeVisible();
+  await page.keyboard.press('a');
+  await expect(page.getByText('Imported note 2 of 2 · 1 approved, 0 rejected, 0 skipped')).toBeVisible();
+  await page.getByRole('button', { name: 'Reject (R)' }).click();
+  await expect(page.getByText('That was all of them: 1 approved, 1 rejected, 0 skipped.')).toBeVisible();
+  expect(decided).toMatchObject([{ id: 'n-0', decision: 'approve', hours: 0, revision: 1 }, { id: 'n-1', decision: 'reject' }]);
+});

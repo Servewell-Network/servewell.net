@@ -6654,7 +6654,92 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
       status
     );
   }
+  async function showImported(content) {
+    const { notes } = await notesRequest("/api/moderation/notes/imported");
+    const details = /* @__PURE__ */ new Map();
+    const load = (id) => {
+      if (!details.has(id)) details.set(id, notesRequest(`/api/moderation/notes/${encodeURIComponent(id)}`).then((answer) => answer.note));
+      return details.get(id);
+    };
+    const done = { approved: 0, rejected: 0, skipped: 0 };
+    const status = statusLine();
+    const back = () => el("p", {}, el("a", { href: location.pathname }, "\u2190 All notes to review"));
+    let index = 0;
+    let busy = false;
+    let current;
+    const buttons = [];
+    async function decide(decision) {
+      if (busy || !current) return;
+      busy = true;
+      buttons.forEach((button) => {
+        button.disabled = true;
+      });
+      try {
+        if (decision !== "skip") {
+          status.textContent = "Saving\u2026";
+          await notesRequest(`/api/moderation/notes/${current.id}`, "POST", { revision: current.revision, decision, hours: 0, reason: decision === "reject" ? "Not chosen in the review of imported notes" : void 0 });
+        }
+        done[decision === "approve" ? "approved" : decision === "reject" ? "rejected" : "skipped"]++;
+        index++;
+        await show2();
+      } catch (error) {
+        status.textContent = error instanceof Error ? error.message : "Something went wrong. Please try again.";
+      } finally {
+        busy = false;
+        buttons.forEach((button) => {
+          button.disabled = false;
+        });
+      }
+    }
+    async function show2() {
+      const tally = `${done.approved} approved, ${done.rejected} rejected, ${done.skipped} skipped`;
+      if (index >= notes.length) {
+        current = void 0;
+        content.replaceChildren(back(), el("p", {}, notes.length ? `That was all of them: ${tally}.` : "No imported notes are waiting."), el("p", {}, el("a", { href: "?imported" }, "Start again with the skipped ones")));
+        return;
+      }
+      current = await load(notes[index].id);
+      if (notes[index + 1]) load(notes[index + 1].id).catch(() => {
+      });
+      buttons.length = 0;
+      const button = (label, decision, primary = false) => {
+        const made = el("button", { type: "button", className: primary ? "note-primary" : "" }, label);
+        made.addEventListener("click", () => {
+          void decide(decision);
+        });
+        buttons.push(made);
+        return made;
+      };
+      content.replaceChildren(
+        back(),
+        el("p", { className: "notes-state" }, `Imported note ${index + 1} of ${notes.length} \xB7 ${tally}`),
+        el("h2", {}, current.linkText),
+        el("p", { className: "notes-state" }, tagText(current)),
+        article(current.html),
+        el(
+          "div",
+          { className: "notes-actions" },
+          button("Approve (A)", "approve", true),
+          button("Reject (R)", "reject"),
+          button("Skip (S)", "skip"),
+          el("a", { href: `?note=${current.id}`, target: "_blank" }, "Change before approving")
+        ),
+        el("p", { className: "notes-state" }, "Approving publishes the note at once."),
+        status
+      );
+      buttons[0].focus();
+    }
+    document.addEventListener("keydown", (event) => {
+      if (event.altKey || event.ctrlKey || event.metaKey || event.target?.closest("input, textarea, select")) return;
+      const decision = { a: "approve", r: "reject", s: "skip" }[event.key.toLowerCase()];
+      if (!decision || !current) return;
+      event.preventDefault();
+      void decide(decision);
+    });
+    await show2();
+  }
   async function showModeration(content) {
+    if (new URLSearchParams(location.search).has("imported")) return showImported(content);
     const id = new URLSearchParams(location.search).get("note");
     const status = statusLine();
     if (id) {
@@ -6695,14 +6780,15 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
       );
       return;
     }
-    const { notes, links } = await notesRequest("/api/moderation/notes");
+    const { notes, links, imported } = await notesRequest("/api/moderation/notes");
     content.replaceChildren(
+      ...imported ? [el("p", {}, el("a", { href: "?imported" }, `Review the ${imported} imported ${imported === 1 ? "note" : "notes"} one at a time`))] : [],
       notes.length ? el("ul", { className: "notes-list" }, ...notes.map((note) => el(
         "li",
         {},
         el("a", { href: `?note=${note.id}` }, note.linkText),
         el("p", { className: "notes-state" }, [note.imported ? "Imported" : stateText(note), tagText(note)].filter(Boolean).join(" \xB7 "))
-      ))) : el("p", {}, "No notes are waiting."),
+      ))) : el("p", {}, "No notes from people are waiting."),
       ...links.length ? [el("h2", {}, "Links to existing notes"), el("ul", { className: "notes-list" }, ...links.map((link) => {
         const decide = (decision) => async () => {
           await notesRequest(`/api/moderation/notes/links/${link.id}`, "POST", { decision });

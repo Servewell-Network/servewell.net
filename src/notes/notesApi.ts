@@ -2,7 +2,7 @@
 import { NOTES_SITE, renderNoteArticle, renderTags } from './notePage';
 import { sourcesOf, writeQueuedFiles, type NotesEnv } from './notesPublish';
 import {
-	contextFor, copyOf, createNote, decideLink, discardNote, listOwnLinks, listOwnNotes, listProposedLinks, listProposedNotes, NoteError, pageLoader, proposeLinks,
+	contextFor, copyOf, countImportedNotes, createNote, decideLink, discardNote, listImportedNotes, listOwnLinks, listOwnNotes, listProposedLinks, listProposedNotes, NoteError, pageLoader, proposeLinks,
 	publishNote, readFields, readNote, rejectNote, scheduleNote, submitNote, updateNote, withdrawLink, withdrawNote, type LoadPage, type Note,
 } from './notesStore';
 
@@ -127,8 +127,9 @@ async function handleModeration({ request, url, db, env, auth, loadPage, now }: 
 	const { method } = request;
 	const path = url.pathname.slice('/api/moderation/notes'.length);
 	if (method === 'GET' && path === '') {
-		return { notes: (await listProposedNotes(db)).map(summary), links: await listProposedLinks(db) };
+		return { notes: (await listProposedNotes(db)).map(summary), links: await listProposedLinks(db), imported: await countImportedNotes(db) };
 	}
+	if (method === 'GET' && path === '/imported') return { notes: (await listImportedNotes(db)).map(summary) };
 	const linkId = /^\/links\/([^/]+)$/.exec(path)?.[1];
 	if (linkId && method === 'POST') {
 		const payload = await readPayload(request, url);

@@ -249,9 +249,20 @@ export async function listOwnNotes(db: D1Database, userId: string): Promise<Note
 	return rows.results.map(fromRow);
 }
 
+/** Notes that people submitted and that wait for a moderator. */
 export async function listProposedNotes(db: D1Database): Promise<Note[]> {
-	const rows = await db.prepare(`SELECT * FROM notes WHERE status IN ('proposed', 'scheduled') ORDER BY author_user_id IS NULL, status, updated_at LIMIT 100`).all<NoteRow>();
+	const rows = await db.prepare(`SELECT * FROM notes WHERE status IN ('proposed', 'scheduled') AND author_user_id IS NOT NULL ORDER BY status, updated_at LIMIT 100`).all<NoteRow>();
 	return rows.results.map(fromRow);
+}
+
+/** Imported notes that wait for a moderator, in the order of the imported list. */
+export async function listImportedNotes(db: D1Database, limit = 500): Promise<Note[]> {
+	const rows = await db.prepare(`SELECT * FROM notes WHERE status = 'proposed' AND author_user_id IS NULL ORDER BY created_at, rowid LIMIT ?`).bind(limit).all<NoteRow>();
+	return rows.results.map(fromRow);
+}
+
+export async function countImportedNotes(db: D1Database): Promise<number> {
+	return (await db.prepare(`SELECT COUNT(*) AS total FROM notes WHERE status = 'proposed' AND author_user_id IS NULL`).first<{ total: number }>())?.total ?? 0;
 }
 
 // ---- "Use existing note page" ----

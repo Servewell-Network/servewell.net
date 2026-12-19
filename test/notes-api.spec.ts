@@ -114,6 +114,21 @@ describe('notes', () => {
 		expect((await index('Jhn3')).map((each: Json) => each.linkText)).toEqual(['Second']);
 	});
 
+	it('lists imported notes apart, in their order, for a quick review', async () => {
+		const made = [];
+		for (const linkText of ['First', 'Second']) made.push((await call('POST', '/api/my/notes', reader, { ...FIELDS, linkText })).json.note);
+		await env.AUTH_DB.prepare(`UPDATE notes SET author_user_id = NULL, status = 'proposed', attribution = 'Adapted from a commentary', created_at = 1`).run();
+		const fromPerson = (await call('POST', '/api/my/notes', reader, { ...FIELDS, linkText: 'Mine', submit: true, consent: true })).json.note;
+		expect((await call('GET', '/api/moderation/notes', moderator)).json).toMatchObject({ imported: 2, notes: [{ id: fromPerson.id }] });
+		expect((await call('GET', '/api/moderation/notes/imported', reader)).status).toBe(403);
+		const { json: { notes } } = await call('GET', '/api/moderation/notes/imported', moderator);
+		expect(notes.map((note: Json) => [note.linkText, note.imported])).toEqual([['First', true], ['Second', true]]);
+		await call('POST', `/api/moderation/notes/${made[0].id}`, moderator, { revision: notes[0].revision, decision: 'approve', hours: 0 });
+		await call('POST', `/api/moderation/notes/${made[1].id}`, moderator, { revision: notes[1].revision, decision: 'reject' });
+		expect((await call('GET', '/api/moderation/notes/imported', moderator)).json.notes).toEqual([]);
+		expect(await index('Jhn3')).toEqual([expect.objectContaining({ linkText: 'First' })]);
+	});
+
 	it('lets pages of notes.servewell.net, and no other site, use the API', async () => {
 		const preflight = (origin: string) => call('OPTIONS', '/api/my/notes', '', undefined, { origin });
 		expect((await preflight('https://notes.servewell.net')).response.headers.get('access-control-allow-origin')).toBe('https://notes.servewell.net');
