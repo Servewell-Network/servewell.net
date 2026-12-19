@@ -4669,7 +4669,7 @@ ${bodyText}` : prefix : bodyText;
     return { verseSet, primaryVerseSet, totalInstances, hasOverflow, sampleByVerse, litByVerse, tradByVerse };
   }
 
-  // ../servewell.net/node_modules/unicode-case-folding/index.mjs
+  // node_modules/unicode-case-folding/index.mjs
   function e(e2) {
     if (typeof e2 != `string`) throw TypeError(`Input must be a string`);
   }
