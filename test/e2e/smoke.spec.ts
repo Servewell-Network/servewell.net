@@ -358,3 +358,19 @@ test('side-panel Account line shows the same notification badge', async ({ page 
   await expect(page.locator('a.app-sidepanel-auth-status-row')).toHaveAttribute('href', '/my/');
   await expect(page.locator('a.app-sidepanel-auth-status-row [data-auth-panel-status-text]')).toContainText('Signed in');
 });
+
+test('visual preview shows Add Note on a word and the note panel', async ({ page }) => {
+  await page.goto('/visual-test-preview.html');
+  await expect(page.getByRole('button', { name: 'Next' })).toBeEnabled();
+  await page.evaluate(() => { eval("index = slides.findIndex(slide => slide.title.startsWith('Notes: John 3:16')); render(true)"); });
+  const frame = page.frameLocator('#previewFrame');
+  await expect(frame.locator('#word-popover-shared .note-add')).toBeVisible();
+  await page.getByRole('button', { name: 'Next' }).click();
+  await expect(frame.locator('#note-panel').getByRole('link', { name: 'Sign in' })).toBeVisible();
+  await page.getByRole('button', { name: 'Next' }).click();
+  await expect(frame.locator('#note-panel .note-chosen')).toContainText('loved … gave');
+  await page.getByRole('button', { name: 'Next' }).click();
+  await expect(page.locator('#slideTitle')).toContainText('Notes: Add Note panel - Narrow');
+  await expect(frame.locator('#note-panel')).toBeVisible();
+  await expect(page.locator('#slideDetail')).not.toContainText('failed');
+});
