@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.1.30](https://github.com/Servewell-Network/servewell.net/compare/v0.1.29...v0.1.30) (2026-12-20)
+
+
+### Features
+
+* notes on words of the Bible: tap a word to read its notes or add one ([30adac0](https://github.com/Servewell-Network/servewell.net/commit/30adac0d5f8ec6a42da5b1ea6b1e60c80b0827d9))
+
+
+### Bug Fixes
+
+* alternate words now have the same verb form as the text ("preparing": "making", not "make") ([1bbde8e](https://github.com/Servewell-Network/servewell.net/commit/1bbde8e18ad368a95c9d1b537a78a9fd0c6ed81a))
+
 ## [0.1.29](https://github.com/Servewell-Network/servewell.net/compare/v0.1.28...v0.1.29) (2026-12-17)
 
 
