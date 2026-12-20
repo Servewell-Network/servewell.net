@@ -2,7 +2,7 @@
 //   blank line = new paragraph, "- " = list, "> " = quotation, **bold**, *italic*, [text](https://…)
 // Everything else is shown as it was typed.
 
-export const NOTE_TAGS = ['Structure', 'Word', 'History', 'Reality', 'Wisdom', '❤️'] as const;
+export const NOTE_TAGS = ['Distress', 'Examples', 'Law of Love', 'Inspiration', 'History', 'Terminology', 'Structure'] as const;
 export type NoteTag = typeof NOTE_TAGS[number];
 export const MAX_LINK_TEXT = 120;
 export const MAX_BODY = 12_000;

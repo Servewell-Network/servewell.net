@@ -1,7 +1,7 @@
 // Turn a list of prepared notes into SQL for the database: npm run notes:import -- <notes.jsonl> <out.sql> [--status proposed]
 //
 // Each line of the list is one note, with the words it quotes by their permanent ids:
-//   {"key":"mhc:Jhn3:16:1","linkText":"…","body":"…","tags":["Wisdom","❤️"],"attribution":"Matthew Henry, …","attributionUrl":"https://…",
+//   {"key":"mhc:Jhn3:16:1","linkText":"…","body":"…","tags":["Law of Love","Inspiration"],"attribution":"Matthew Henry, …","attributionUrl":"https://…",
 //    "passages":[{"page":"Jhn3","firstVerse":16,"lastVerse":18,"spans":[["Jhn3:16.t1","Jhn3:16.t9"]],"significant":["Jhn3:16.t4"]}]}
 // "key" makes the import repeatable: a note that is already there is left as it is. See docs/notes.md.
 import { createHash } from 'node:crypto';

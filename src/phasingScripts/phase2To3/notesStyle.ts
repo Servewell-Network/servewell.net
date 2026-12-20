@@ -37,6 +37,7 @@ export function ensureNotesStyle() {
 .note-form input[type="number"] { width: 5rem; }
 .note-check { display: flex; gap: .5rem; align-items: baseline; }
 .note-tag-choices { display: flex; flex-wrap: wrap; gap: .3rem 1rem; margin: 0; border: 1px solid var(--pane-border, #dbe3ea); border-radius: .35rem; }
+.note-stance-choices { margin: 0; padding: 0; border: 0; }
 .note-form-status { margin: 0; min-height: 1.4em; }
 .notes-list { list-style: none; padding: 0; display: grid; gap: .6rem; }
 .notes-list li, .notes-review { padding: .7rem .9rem; border: 1px solid var(--pane-border, #dbe3ea); border-radius: .4rem; background: var(--pane-bg, #fff); }

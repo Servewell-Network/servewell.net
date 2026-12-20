@@ -48,8 +48,16 @@ export function createNoteForm({ initial = {}, allowExisting = false, moderator 
   const body = el('textarea', { name: 'body', rows: 8, maxLength: MAX_BODY, value: initial.body ?? '' });
   const linkText = el('input', { type: 'text', name: 'linkText', maxLength: MAX_LINK_TEXT, value: initial.linkText ?? '', autocomplete: 'off' });
   const tags = NOTE_TAGS.map(tag => ({ tag, ...checkbox(tag, `tag-${tag}`, initial.tags?.includes(tag)) }));
-  const correction = checkbox('This corrects the note it is attached to', 'correction', initial.correction);
-  const agreement = checkbox('This agrees with the note it is attached to', 'agreement', initial.agreement);
+  // One choice of three: correcting and agreeing at once would cancel out, and "Neither" lets a choice be undone.
+  const stance = (label: string, value: string, checked: boolean) => {
+    const input = el('input', { type: 'radio', name: 'stance', value, checked });
+    return { row: el('label', { className: 'note-check' }, input, el('span', {}, label)), input };
+  };
+  const correction = stance('This corrects the words it is on', 'correction', initial.correction === true);
+  const agreement = stance('This agrees with the words it is on', 'agreement', initial.agreement === true && initial.correction !== true);
+  const neither = stance('Neither', 'neither', !correction.input.checked && !agreement.input.checked);
+  const stances = el('fieldset', { className: 'note-stance-choices' }, neither.row, correction.row, agreement.row);
+  stances.setAttribute('aria-label', 'Correction or agreement');
   const submit = checkbox('I contribute this content to the public domain (waiving copyright) and submit for moderation to publish and possibly modify it', 'submit', initial.submit ?? SUBMIT_CHECKED_AT_FIRST);
   const hours = el('input', { type: 'number', name: 'autoApproveHours', min: '0', max: '720', step: '1', value: '24' });
   const hoursRow = el('label', { className: 'note-check' }, el('span', {}, 'Auto-approve in '), hours, el('span', {}, ' hours (0 = now)'));
@@ -61,7 +69,7 @@ export function createNoteForm({ initial = {}, allowExisting = false, moderator 
     field('Note', body, 'Leave an empty line between paragraphs. Start a line with "- " for a list or "> " for a quotation. **Bold**, *italic*, [link text](https://…).'),
     field('Link Text', linkText, 'The heading of the note’s page, and the text of links to it.'),
     el('fieldset', { className: 'note-tag-choices' }, el('legend', {}, 'Tags'), ...tags.map(({ row }) => row)),
-    correction.row, agreement.row);
+    stances);
   const form = el('form', { className: 'note-form', noValidate: true });
   if (allowExisting) addTo(form, existing.row, existingField);
   addTo(form, newNote);
@@ -75,9 +83,6 @@ export function createNoteForm({ initial = {}, allowExisting = false, moderator 
     hoursRow.hidden = !existing.input.checked && !submit.input.checked;
     button.textContent = existing.input.checked || submit.input.checked ? 'Submit' : 'Save draft';
   };
-  // Correcting and agreeing at once would cancel out.
-  correction.input.addEventListener('change', () => { if (correction.input.checked) agreement.input.checked = false; });
-  agreement.input.addEventListener('change', () => { if (agreement.input.checked) correction.input.checked = false; });
   existing.input.addEventListener('change', sync);
   submit.input.addEventListener('change', sync);
   sync();

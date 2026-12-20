@@ -29,7 +29,7 @@ async function signIn(email = `reader-${crypto.randomUUID()}@example.com`): Prom
 	return consumed.headers.get('set-cookie')!.split(';')[0];
 }
 
-const FIELDS = { linkText: 'God’s Gift', body: 'He *gave* his Son.\n\n- freely\n- for all', tags: ['❤️', 'Word', 'Nonsense'], words: ['Jhn3:16.t4', 'Jhn3:16.t9'] };
+const FIELDS = { linkText: 'God’s Gift', body: 'He *gave* his Son.\n\n- freely\n- for all', tags: ['Inspiration', 'Terminology', 'Nonsense'], words: ['Jhn3:16.t4', 'Jhn3:16.t9'] };
 const index = async (page: string) => (await (await env.NOTES_BUCKET.get(`_index/${page}.json`))?.json() as Json | undefined)?.notes;
 
 describe('notes', () => {
@@ -53,7 +53,7 @@ describe('notes', () => {
 
 	it('goes from draft to moderator to published page', async () => {
 		const { json: { note } } = await call('POST', '/api/my/notes', reader, FIELDS);
-		expect(note).toMatchObject({ slug: 'gods-gift', status: 'draft', live: false, tags: ['Word', '❤️'], words: ['Jhn3:16.t4', 'Jhn3:16.t9'] });
+		expect(note).toMatchObject({ slug: 'gods-gift', status: 'draft', live: false, tags: ['Inspiration', 'Terminology'], words: ['Jhn3:16.t4', 'Jhn3:16.t9'] });
 		// Nobody else can see a draft, moderators included.
 		expect((await call('GET', `/api/my/notes/${note.id}`, moderator)).status).toBe(404);
 		expect((await call('GET', `/api/moderation/notes/${note.id}`, moderator)).status).toBe(404);
@@ -70,7 +70,7 @@ describe('notes', () => {
 		expect(page).toContain('<span class="note-word note-significant" data-id="Jhn3:16.t4">loved</span>');
 		expect(page).toContain('…</blockquote>');
 		expect(page).not.toContain('perish');
-		expect(await index('Jhn3')).toEqual([{ slug: 'gods-great-gift', linkText: 'God’s Great Gift', tags: ['Word', '❤️'], words: ['Jhn3:16.t4', 'Jhn3:16.t9'] }]);
+		expect(await index('Jhn3')).toEqual([{ slug: 'gods-great-gift', linkText: 'God’s Great Gift', tags: ['Inspiration', 'Terminology'], words: ['Jhn3:16.t4', 'Jhn3:16.t9'] }]);
 	});
 
 	it('keeps the published copy until a change to it is approved', async () => {

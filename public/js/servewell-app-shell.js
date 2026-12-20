@@ -6091,7 +6091,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
   }
 
   // src/notes/noteText.ts
-  var NOTE_TAGS = ["Structure", "Word", "History", "Reality", "Wisdom", "\u2764\uFE0F"];
+  var NOTE_TAGS = ["Distress", "Examples", "Law of Love", "Inspiration", "History", "Terminology", "Structure"];
   var MAX_LINK_TEXT = 120;
   var MAX_BODY = 12e3;
 
@@ -6172,8 +6172,15 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     const body = el("textarea", { name: "body", rows: 8, maxLength: MAX_BODY, value: initial.body ?? "" });
     const linkText = el("input", { type: "text", name: "linkText", maxLength: MAX_LINK_TEXT, value: initial.linkText ?? "", autocomplete: "off" });
     const tags = NOTE_TAGS.map((tag) => ({ tag, ...checkbox(tag, `tag-${tag}`, initial.tags?.includes(tag)) }));
-    const correction = checkbox("This corrects the note it is attached to", "correction", initial.correction);
-    const agreement = checkbox("This agrees with the note it is attached to", "agreement", initial.agreement);
+    const stance = (label, value, checked) => {
+      const input = el("input", { type: "radio", name: "stance", value, checked });
+      return { row: el("label", { className: "note-check" }, input, el("span", {}, label)), input };
+    };
+    const correction = stance("This corrects the words it is on", "correction", initial.correction === true);
+    const agreement = stance("This agrees with the words it is on", "agreement", initial.agreement === true && initial.correction !== true);
+    const neither = stance("Neither", "neither", !correction.input.checked && !agreement.input.checked);
+    const stances = el("fieldset", { className: "note-stance-choices" }, neither.row, correction.row, agreement.row);
+    stances.setAttribute("aria-label", "Correction or agreement");
     const submit = checkbox("I contribute this content to the public domain (waiving copyright) and submit for moderation to publish and possibly modify it", "submit", initial.submit ?? SUBMIT_CHECKED_AT_FIRST);
     const hours = el("input", { type: "number", name: "autoApproveHours", min: "0", max: "720", step: "1", value: "24" });
     const hoursRow = el("label", { className: "note-check" }, el("span", {}, "Auto-approve in "), hours, el("span", {}, " hours (0 = now)"));
@@ -6186,8 +6193,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
       field("Note", body, 'Leave an empty line between paragraphs. Start a line with "- " for a list or "> " for a quotation. **Bold**, *italic*, [link text](https://\u2026).'),
       field("Link Text", linkText, "The heading of the note\u2019s page, and the text of links to it."),
       el("fieldset", { className: "note-tag-choices" }, el("legend", {}, "Tags"), ...tags.map(({ row }) => row)),
-      correction.row,
-      agreement.row
+      stances
     );
     const form = el("form", { className: "note-form", noValidate: true });
     if (allowExisting) addTo(form, existing.row, existingField);
@@ -6201,12 +6207,6 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
       hoursRow.hidden = !existing.input.checked && !submit.input.checked;
       button.textContent = existing.input.checked || submit.input.checked ? "Submit" : "Save draft";
     };
-    correction.input.addEventListener("change", () => {
-      if (correction.input.checked) agreement.input.checked = false;
-    });
-    agreement.input.addEventListener("change", () => {
-      if (agreement.input.checked) correction.input.checked = false;
-    });
     existing.input.addEventListener("change", sync);
     submit.input.addEventListener("change", sync);
     sync();
@@ -6282,6 +6282,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
 .note-form input[type="number"] { width: 5rem; }
 .note-check { display: flex; gap: .5rem; align-items: baseline; }
 .note-tag-choices { display: flex; flex-wrap: wrap; gap: .3rem 1rem; margin: 0; border: 1px solid var(--pane-border, #dbe3ea); border-radius: .35rem; }
+.note-stance-choices { margin: 0; padding: 0; border: 0; }
 .note-form-status { margin: 0; min-height: 1.4em; }
 .notes-list { list-style: none; padding: 0; display: grid; gap: .6rem; }
 .notes-list li, .notes-review { padding: .7rem .9rem; border: 1px solid var(--pane-border, #dbe3ea); border-radius: .4rem; background: var(--pane-bg, #fff); }

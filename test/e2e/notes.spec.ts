@@ -1,7 +1,7 @@
 import { expect, test, type Page } from '@playwright/test';
 
 // The server's side of notes is tested in test/notes-api.spec.ts. Here it is replaced with fixed answers.
-const NOTE = { slug: 'how-god-loved', linkText: 'How God Loved', tags: ['Wisdom', '❤️'] };
+const NOTE = { slug: 'how-god-loved', linkText: 'How God Loved', tags: ['Law of Love', 'Inspiration'] };
 const word = (page: Page, text: string) => page.locator('article[data-verse="Jhn3:16"] .traditional-pane .word-token').filter({ hasText: new RegExp(`^${text}$`) }).first();
 
 async function openChapter(page: Page, signedIn: boolean) {
@@ -48,14 +48,18 @@ test('a note is written beside the chapter, on as many words as are tapped', asy
   await expect(panel.getByRole('status')).toHaveText('Write the note first.');
   await panel.getByRole('textbox', { name: 'Note', exact: true }).fill('He gave.');
   await panel.getByRole('textbox', { name: 'Link Text' }).fill('My Note');
-  await panel.getByRole('checkbox', { name: 'Wisdom' }).check();
+  await panel.getByRole('checkbox', { name: 'Law of Love' }).check();
+  await expect(panel.getByRole('radio', { name: 'Neither' })).toBeChecked();
+  await panel.getByRole('radio', { name: 'This corrects the words it is on' }).check();
+  await panel.getByRole('radio', { name: 'This agrees with the words it is on' }).check();
+  await expect(panel.getByRole('radio', { name: 'This corrects the words it is on' })).not.toBeChecked();
   await expect(panel.getByRole('checkbox', { name: /public domain/ })).not.toBeChecked();
   await panel.getByRole('checkbox', { name: /public domain/ }).check();
   await expect(panel.getByRole('button', { name: 'Save draft' })).toBeHidden();
   await panel.getByRole('button', { name: 'Submit' }).click();
   await expect(panel.getByRole('link', { name: 'My Note' })).toHaveAttribute('href', '/my/drafts/my-note');
   const gave = `Jhn3:16.${await word(page, 'gave').getAttribute('data-w')}`;
-  expect(sent[0].body).toMatchObject({ linkText: 'My Note', body: 'He gave.', tags: ['Wisdom'], submit: true, consent: true, words: [loved, gave] });
+  expect(sent[0].body).toMatchObject({ linkText: 'My Note', body: 'He gave.', tags: ['Law of Love'], correction: false, agreement: true, submit: true, consent: true, words: [loved, gave] });
   await panel.getByRole('button', { name: 'Close' }).click();
   await expect(word(page, 'loved').locator('xpath=..').locator('.word-note-count')).toHaveText('1 + 1');
   await word(page, 'loved').click();
@@ -63,7 +67,7 @@ test('a note is written beside the chapter, on as many words as are tapped', asy
 });
 
 test('a moderator reviews imported notes one at a time, with keys', async ({ page }) => {
-  const imported = ['First', 'Second'].map((linkText, index) => ({ id: `n-${index}`, slug: linkText.toLowerCase(), linkText, tags: ['Wisdom'], correction: false, agreement: false, status: 'proposed', publishAfter: null, live: false, revision: 1, moderationNotes: null, words: [], imported: true }));
+  const imported = ['First', 'Second'].map((linkText, index) => ({ id: `n-${index}`, slug: linkText.toLowerCase(), linkText, tags: ['Law of Love'], correction: false, agreement: false, status: 'proposed', publishAfter: null, live: false, revision: 1, moderationNotes: null, words: [], imported: true }));
   const decided: Record<string, unknown>[] = [];
   await page.route('**/my/note-moderation/**', route => route.fulfill({ contentType: 'text/html', body: '<!doctype html><html><body><main data-notes-page="moderation"><div data-notes-content></div></main><script src="/js/servewell-app-shell.js"></script></body></html>' }));
   await page.route('**/api/moderation/notes**', route => {
