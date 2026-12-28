@@ -24,7 +24,11 @@
     button:focus-visible, input:focus-visible, a:focus-visible { outline: 3px solid #0b57d0; outline-offset: 2px; }
     .checkbox { display: flex; align-items: center; gap: .5rem; }
     .checkbox input { min-width: auto; }
-    #invitation-section[hidden], #ambassador-requests-section[hidden] { display: none; }
+    #invitation-section[hidden], #ambassador-requests-section[hidden], #waiting-section[hidden] { display: none; }
+    .waiting-list { list-style: none; margin: .5rem 0 0; padding: 0; display: grid; gap: .4rem; }
+    .waiting-list a { color: var(--fg, #171717); }
+    .waiting-count { display: inline-block; min-width: 1.6rem; margin-right: .5rem; padding: 0 .4rem; border-radius: 999px; background: var(--bar, #f4f6f7); text-align: center; font-weight: 700; }
+    .waiting-count[data-active="true"] { background: #d56f13; color: #fff; }
     .request-actions { display: flex; gap: .5rem; margin-top: .5rem; }
     @media (max-width: 40rem) { body { margin: 1rem; } }
   </style>
@@ -33,31 +37,36 @@
   <main>
     <h1>Moderator Page</h1>
 
+    <section id="waiting-section" hidden>
+      <h2>Waiting for you</h2>
+      <p id="waiting-status" class="queue-status">Loading…</p>
+      <ul id="waiting-list" class="waiting-list" hidden></ul>
+      <h2>Imported notes</h2>
+      <p id="imported-line">Loading…</p>
+    </section>
+
     <section id="ambassador-requests-section" hidden>
       <h2>Ambassador access requests</h2>
       <div id="ambassador-requests-status" class="queue-status">Loading requests...</div>
       <div id="ambassador-requests-list" class="queue-list" hidden></div>
     </section>
 
+    <section id="suggestions-section">
+      <h2>Suggestions</h2>
+      <div id="suggestions-status" class="queue-status">Loading suggestions...</div>
+      <div id="suggestions-list" class="queue-list" hidden></div>
+    </section>
+
+
     <section id="invitation-section" hidden>
-      <h2>Invite registrant</h2>
+      <h2>Tools</h2>
+      <h3>Invite registrant</h3>
       <form id="ambassador-invitation-form">
         <label>Email address <input type="email" name="email" autocomplete="email" maxlength="254" required></label>
         <label class="checkbox"><input type="checkbox" name="grantAmbassador"> Grant Ambassador access</label>
         <button type="submit">Send invitation</button>
       </form>
       <p id="invitation-status" class="queue-status" role="status" aria-live="polite"></p>
-    </section>
-
-    <section>
-      <h2>Suggestions</h2>
-      <div id="suggestions-status" class="queue-status">Loading suggestions...</div>
-      <div id="suggestions-list" class="queue-list" hidden></div>
-    </section>
-
-    <section>
-      <h2>Notes</h2>
-      <p><a href="/my/note-moderation/">Review notes on words</a></p>
     </section>
 
   </main>
@@ -120,6 +129,46 @@
           for (const button of card.querySelectorAll('button')) button.disabled = false;
         }
       }
+      const waitingSection = document.getElementById('waiting-section');
+      const waitingStatus = document.getElementById('waiting-status');
+      const waitingList = document.getElementById('waiting-list');
+      const importedLine = document.getElementById('imported-line');
+      // Everything that waits for a moderator, from /api/moderation/count, each kind with its count and a link to its list.
+      async function loadWaiting() {
+        try {
+          const response = await fetch('/api/moderation/count', { headers: { Accept: 'application/json' }, cache: 'no-store' });
+          const data = await response.json();
+          if (!response.ok) throw new Error(data.error?.message || data.error || 'Could not load what is waiting.');
+          const kinds = [
+            ['notes', 'Notes from people', '/my/note-moderation/'],
+            ['noteChanges', 'Suggested changes to notes', '#suggestions-section'],
+            ['links', 'Links to existing notes', '/my/note-moderation/'],
+            ['suggestions', 'Suggestions about the site', '#suggestions-section'],
+            ['ambassadorRequests', 'Requests for Ambassador access', '#ambassador-requests-section'],
+          ];
+          waitingList.replaceChildren(...kinds.map(([key, label, href]) => {
+            const item = document.createElement('li');
+            const count = document.createElement('span');
+            count.className = 'waiting-count';
+            count.textContent = String(data[key] || 0);
+            count.dataset.active = data[key] > 0 ? 'true' : 'false';
+            const link = document.createElement('a');
+            link.href = href;
+            link.textContent = label;
+            item.append(count, link);
+            return item;
+          }));
+          waitingList.hidden = false;
+          waitingStatus.textContent = data.count ? '' : 'Nothing is waiting.';
+          importedLine.replaceChildren();
+          if (data.imported) {
+            const link = document.createElement('a');
+            link.href = '/my/note-moderation/?imported';
+            link.textContent = 'Review them one at a time';
+            importedLine.append(document.createTextNode(`${data.imported} imported ${data.imported === 1 ? 'note is' : 'notes are'} waiting. `), link);
+          } else importedLine.textContent = 'No imported notes are waiting.';
+        } catch (error) { waitingStatus.textContent = error.message || 'Could not load what is waiting.'; }
+      }
       async function loadRole() {
         try {
           const response = await fetch('/api/auth/me', { headers: { Accept: 'application/json' } });
@@ -127,8 +176,9 @@
           const isModerator = Boolean(data.authenticated && Array.isArray(data.roles) && data.roles.includes('moderator'));
           section.hidden = !isModerator;
           requestsSection.hidden = !isModerator;
-          if (isModerator) void loadAmbassadorRequests();
-        } catch { section.hidden = true; requestsSection.hidden = true; }
+          waitingSection.hidden = !isModerator;
+          if (isModerator) { void loadAmbassadorRequests(); void loadWaiting(); }
+        } catch { section.hidden = true; requestsSection.hidden = true; waitingSection.hidden = true; }
       }
       form.addEventListener('submit', async event => {
         event.preventDefault();

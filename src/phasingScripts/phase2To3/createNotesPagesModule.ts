@@ -229,6 +229,7 @@ async function showModeration(content: HTMLElement) {
   }
   const { notes, links, imported } = await notesRequest<{ notes: OwnNote[]; links: OwnLink[]; imported: number }>('/api/moderation/notes');
   content.replaceChildren(
+    el('p', {}, el('a', { href: '/moderator-page' }, '← Moderator Page')),
     ...(imported ? [el('p', {}, el('a', { href: '?imported' }, `Review the ${imported} imported ${imported === 1 ? 'note' : 'notes'} one at a time`))] : []),
     notes.length ? el('ul', { className: 'notes-list' }, ...notes.map(note => el('li', {}, el('a', { href: `?note=${note.id}` }, note.linkText),
       el('p', { className: 'notes-state' }, [note.imported ? 'Imported' : stateText(note), tagText(note)].filter(Boolean).join(' · ')))))

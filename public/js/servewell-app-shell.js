@@ -6586,6 +6586,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     }
     const { notes, links, imported } = await notesRequest("/api/moderation/notes");
     content.replaceChildren(
+      el("p", {}, el("a", { href: "/moderator-page" }, "\u2190 Moderator Page")),
       ...imported ? [el("p", {}, el("a", { href: "?imported" }, `Review the ${imported} imported ${imported === 1 ? "note" : "notes"} one at a time`))] : [],
       notes.length ? el("ul", { className: "notes-list" }, ...notes.map((note) => el(
         "li",

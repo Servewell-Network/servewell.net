@@ -2264,13 +2264,16 @@ async function handleGetModerationCount(request: Request, env: AuthDbEnv): Promi
 	const count = async (sql: string) => {
 		try { return (await db.prepare(sql).first<{ total: number }>())?.total ?? 0; } catch { return 0; } // a table not yet created
 	};
+	// Suggested changes to notes are sent as suggestions titled 'Change to the note "…"' (see notesApi.ts).
 	const parts = {
-		suggestions: await count(`SELECT COUNT(*) AS total FROM general_suggestions WHERE status = 'pending'`),
+		suggestions: await count(`SELECT COUNT(*) AS total FROM general_suggestions WHERE status = 'pending' AND title NOT LIKE 'Change to the note %'`),
+		noteChanges: await count(`SELECT COUNT(*) AS total FROM general_suggestions WHERE status = 'pending' AND title LIKE 'Change to the note %'`),
 		ambassadorRequests: await count(`SELECT COUNT(*) AS total FROM ambassador_access_requests WHERE status = 'sent'`),
 		notes: await count(`SELECT COUNT(*) AS total FROM notes WHERE status = 'proposed' AND author_user_id IS NOT NULL`),
 		links: await count(`SELECT COUNT(*) AS total FROM note_links WHERE status = 'proposed'`),
 	};
-	return jsonResponse({ count: Object.values(parts).reduce((sum, each) => sum + each, 0), ...parts }, 200, headers);
+	const imported = await count(`SELECT COUNT(*) AS total FROM notes WHERE status = 'proposed' AND author_user_id IS NULL`);
+	return jsonResponse({ count: Object.values(parts).reduce((sum, each) => sum + each, 0), ...parts, imported }, 200, headers);
 }
 
 async function handleGetSuggestionsQueue(request: Request, env: AuthDbEnv): Promise<Response> {

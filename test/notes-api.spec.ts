@@ -99,7 +99,7 @@ describe('notes', () => {
 		expect(suggestion!.title).toBe('Change to the note "God’s Gift"');
 		expect(suggestion!.description).toContain('https://notes.servewell.net/gods-gift');
 		expect(suggestion!.description).toContain('He gave.');
-		expect((await call('GET', '/api/moderation/count', moderator)).json).toMatchObject({ count: 1, suggestions: 1, notes: 0 });
+		expect((await call('GET', '/api/moderation/count', moderator)).json).toMatchObject({ count: 1, suggestions: 0, noteChanges: 1, notes: 0, imported: 0 });
 
 		// Only a moderator changes it, and the change is published at once.
 		expect((await call('POST', `/api/moderation/notes/${note.id}`, other, { revision: read.json.note.revision, decision: 'edit', body: 'x' })).status).toBe(403);
