@@ -2,6 +2,19 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.1.35](https://github.com/Servewell-Network/servewell.net/compare/v0.1.34...v0.1.35) (2026-12-28)
+
+
+### Features
+
+* publishing a change to a note waits for the public-domain box, which links to CC0 ([b9fce88](https://github.com/Servewell-Network/servewell.net/commit/b9fce8811e4490aa2970b39f5c92a17bd0e91c1d))
+* the Moderator Page starts with what is waiting for a moderator, with counts ([a25dc6d](https://github.com/Servewell-Network/servewell.net/commit/a25dc6db2bfba4fc8517afbb1b557697d37f2095))
+
+
+### Bug Fixes
+
+* the verse box of a verse shown from the next or previous chapter gives its right address ([e7b7678](https://github.com/Servewell-Network/servewell.net/commit/e7b76785428407ff66b305a7d9c52a85a35a57f9))
+
 ## [0.1.34](https://github.com/Servewell-Network/servewell.net/compare/v0.1.33...v0.1.34) (2026-12-28)
 
 
