@@ -5842,7 +5842,12 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     const neither = stance("Neither", "neither", !correction.input.checked && !agreement.input.checked);
     const stances = el("fieldset", { className: "note-stance-choices" }, neither.row, correction.row, agreement.row);
     stances.setAttribute("aria-label", "Correction or agreement");
-    const submit = checkbox("I contribute this content to the public domain (waiving copyright) and submit for moderation to publish and possibly modify it", "submit", initial.submit ?? SUBMIT_CHECKED_AT_FIRST);
+    const submit = checkbox("", "submit", initial.submit ?? SUBMIT_CHECKED_AT_FIRST);
+    submit.row.querySelector("span").replaceChildren(
+      "I contribute this content to the ",
+      el("a", { href: "https://creativecommons.org/publicdomain/zero/1.0/", target: "_blank", rel: "noopener" }, "public domain"),
+      " (waiving copyright) and submit for moderation to publish and possibly modify it"
+    );
     const hours = el("input", { type: "number", name: "autoApproveHours", min: "0", max: "720", step: "1", value: firstHours });
     const hoursRow = el("label", { className: "note-check" }, el("span", {}, "Auto-approve in "), hours, el("span", {}, " hours (0 = now)"));
     const status = el("p", { className: "note-form-status" });
@@ -5867,6 +5872,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
       submit.row.hidden = existing.input.checked;
       hoursRow.hidden = !existing.input.checked && !submit.input.checked;
       button.textContent = submitLabel ?? (existing.input.checked || submit.input.checked ? "Submit" : "Save draft");
+      if (submitLabel) button.hidden = !submit.input.checked;
     };
     existing.input.addEventListener("change", sync);
     submit.input.addEventListener("change", sync);

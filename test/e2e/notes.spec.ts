@@ -174,8 +174,8 @@ test('on a note’s page, anyone signed in suggests an improvement to its text, 
   await expect(panel.getByRole('radio', { name: 'This agrees with the words it is on' })).toBeChecked();
   await expect(panel.getByRole('button', { name: 'Save draft' })).toHaveCount(0);
   await panel.getByRole('textbox', { name: 'Note', exact: true }).fill('He gave his Son.');
-  await panel.getByRole('button', { name: 'Send suggestion' }).click();
-  await expect(panel.getByRole('status')).toHaveText('Check the box to contribute your text to the public domain.');
+  await expect(panel.getByRole('button', { name: 'Send suggestion' })).toBeHidden();
+  await expect(panel.getByRole('link', { name: 'public domain' })).toHaveAttribute('href', 'https://creativecommons.org/publicdomain/zero/1.0/');
   await panel.getByRole('checkbox', { name: /public domain/ }).check();
   await panel.getByRole('button', { name: 'Send suggestion' }).click();
   await expect(panel).toContainText('Your suggestion was sent to the moderators.');
@@ -189,6 +189,7 @@ test('on a note’s page, a moderator changes the published note directly', asyn
   await page.getByRole('button', { name: 'Change this note' }).click();
   const panel = page.locator('#note-panel');
   await panel.getByRole('textbox', { name: 'Note', exact: true }).fill('He gave his Son.');
+  await expect(panel.getByRole('button', { name: 'Publish changes' })).toBeHidden();
   await panel.getByRole('checkbox', { name: /public domain/ }).check();
   await expect(panel.getByRole('spinbutton')).toHaveValue('0');
   await panel.getByRole('button', { name: 'Publish changes' }).click();
