@@ -21,6 +21,10 @@ type Options = {
   moderator?: boolean;
   /** A moderator's review has its own buttons, and no question about submitting. */
   review?: boolean;
+  /** Changing a published note: the button always says this, and the public-domain box must be checked. */
+  submitLabel?: string;
+  /** The first value of the moderator's "Auto-approve in … hours" (24 unless given). */
+  hours?: string;
   onSubmit: (values: NoteFormValues) => Promise<void>;
 };
 
@@ -61,7 +65,7 @@ function checkbox(label: string, name: string, checked = false): { row: HTMLLabe
   return { row: el('label', { className: 'note-check' }, input, el('span', {}, label)), input };
 }
 
-export function createNoteForm({ initial = {}, allowExisting = false, moderator = false, review = false, onSubmit }: Options): { form: HTMLFormElement; read: () => NoteFormValues } {
+export function createNoteForm({ initial = {}, allowExisting = false, moderator = false, review = false, submitLabel, hours: firstHours = '24', onSubmit }: Options): { form: HTMLFormElement; read: () => NoteFormValues } {
   const existing = checkbox('Use existing note page', 'useExisting');
   const existingLink = el('input', { type: 'text', name: 'existing', placeholder: 'https://notes.servewell.net/…', autocomplete: 'off' });
   const existingField = field('Link to the note page', existingLink);
@@ -79,7 +83,7 @@ export function createNoteForm({ initial = {}, allowExisting = false, moderator 
   const stances = el('fieldset', { className: 'note-stance-choices' }, neither.row, correction.row, agreement.row);
   stances.setAttribute('aria-label', 'Correction or agreement');
   const submit = checkbox('I contribute this content to the public domain (waiving copyright) and submit for moderation to publish and possibly modify it', 'submit', initial.submit ?? SUBMIT_CHECKED_AT_FIRST);
-  const hours = el('input', { type: 'number', name: 'autoApproveHours', min: '0', max: '720', step: '1', value: '24' });
+  const hours = el('input', { type: 'number', name: 'autoApproveHours', min: '0', max: '720', step: '1', value: firstHours });
   const hoursRow = el('label', { className: 'note-check' }, el('span', {}, 'Auto-approve in '), hours, el('span', {}, ' hours (0 = now)'));
   const status = el('p', { className: 'note-form-status' });
   status.setAttribute('role', 'status');
@@ -101,7 +105,7 @@ export function createNoteForm({ initial = {}, allowExisting = false, moderator 
     newNote.hidden = existing.input.checked;
     submit.row.hidden = existing.input.checked;
     hoursRow.hidden = !existing.input.checked && !submit.input.checked;
-    button.textContent = existing.input.checked || submit.input.checked ? 'Submit' : 'Save draft';
+    button.textContent = submitLabel ?? (existing.input.checked || submit.input.checked ? 'Submit' : 'Save draft');
   };
   existing.input.addEventListener('change', sync);
   submit.input.addEventListener('change', sync);
@@ -117,6 +121,11 @@ export function createNoteForm({ initial = {}, allowExisting = false, moderator 
     event.preventDefault();
     const values = read();
     const missing = values.existing !== undefined ? (values.existing ? null : existingLink) : !values.body ? body : !values.linkText ? linkText : null;
+    if (!missing && submitLabel && !values.submit) {
+      status.textContent = 'Check the box to contribute your text to the public domain.';
+      submit.input.focus();
+      return;
+    }
     if (missing) {
       status.textContent = missing === existingLink ? 'Enter the link to the note page.' : missing === body ? 'Write the note first.' : 'Link text is required.';
       missing.focus();

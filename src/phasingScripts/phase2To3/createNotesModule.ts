@@ -231,6 +231,72 @@ export function createNotesModule(): AppModule {
     wordElements().find(word => chosen.has(wordId(word) ?? ''))?.scrollIntoView({ block: 'center' });
   }
 
+  // ---- changing a published note, from its page ----
+
+  let changeButton: HTMLButtonElement | null = null;
+  type Published = { note: Pick<NoteDetail, 'id' | 'slug' | 'revision' | 'linkText' | 'body' | 'tags' | 'correction' | 'agreement'>; pending: boolean; mine: boolean; moderator: boolean };
+  const readPublished = () => notesRequest<Published>(`/api/my/notes/${encodeURIComponent(notePage()!.dataset.notePage!)}/published`);
+
+  async function labelChangeButton() {
+    if (!changeButton || !signedIn) return;
+    try {
+      const { mine, moderator: canChange } = await readPublished();
+      changeButton.textContent = mine || canChange ? 'Change this note' : 'Suggest an improvement';
+    } catch { /* not published yet, as on a preview */ }
+  }
+
+  async function changePublished() {
+    if (!signedIn) { openPanel([]); return; } // it asks to sign in
+    let published: Published;
+    try { published = await readPublished(); } catch (error) { alert(error instanceof Error ? error.message : 'Could not load the note.'); return; }
+    const { note, pending, mine, moderator: canChange } = published;
+    // An author changes a note on its draft page, where the change waits for a moderator (or, for a moderator, publishes).
+    if (mine && !canChange) { location.href = draftHref(note.slug); return; }
+    panel?.close();
+    const unsaved = unsavedCopy<NoteFormValues>(`published-${note.id}`);
+    const content = el('div', { className: 'note-panel-content' });
+    const closeButton = el('button', { type: 'button', className: 'note-panel-close' }, 'Close');
+    closeButton.setAttribute('aria-label', 'Close the note form');
+    const title = canChange ? 'Change Note' : 'Suggest an Improvement';
+    const aside = el('aside', { id: PANEL_ID, className: 'note-panel' }, el('div', { className: 'note-panel-head' }, el('strong', {}, title), closeButton), content);
+    aside.setAttribute('aria-label', title);
+    const close = () => { unsaved.forget(); aside.remove(); document.documentElement.classList.remove('note-panel-open'); panel = null; };
+    panel = { close, selecting: false, toggle() {} };
+    closeButton.addEventListener('click', close);
+
+    if (canChange && pending) {
+      addTo(content, el('p', {}, 'This note has changes that are waiting for a moderator. ',
+        el('a', { href: siteHref(`/my/note-moderation/?note=${encodeURIComponent(note.id)}`) }, 'Review them first'), '.'));
+    } else {
+      addTo(content, el('p', { className: 'note-panel-hint' }, canChange
+        ? 'Your change is published right away, or after the hours you choose.'
+        : 'A moderator reads your suggestion and may change the note to match it.'));
+      const { form, read } = createNoteForm({
+        moderator: canChange, initial: unsaved.load() ?? note, submitLabel: canChange ? 'Publish changes' : 'Send suggestion', hours: '0',
+        onSubmit: async values => {
+          if (canChange) {
+            await notesRequest(`/api/moderation/notes/${encodeURIComponent(note.id)}`, 'POST', {
+              decision: 'edit', revision: note.revision, linkText: values.linkText, body: values.body, tags: values.tags,
+              correction: values.correction, agreement: values.agreement, hours: values.autoApproveHours
+            });
+          } else {
+            await notesRequest(`/api/my/notes/${encodeURIComponent(note.id)}/suggest`, 'POST', { ...values, consent: values.submit });
+          }
+          unsaved.forget();
+          content.replaceChildren(el('p', {}, canChange
+            ? (values.autoApproveHours === '0' ? 'Published. Reload the page to see it.' : 'The change will be published automatically.')
+            : 'Thank you. Your suggestion was sent to the moderators.'));
+        }
+      });
+      const remember = () => unsaved.save(read());
+      form.addEventListener('input', remember);
+      form.addEventListener('change', remember);
+      addTo(content, form);
+    }
+    addTo(document.body, aside);
+    document.documentElement.classList.add('note-panel-open');
+  }
+
   /** Opens the panel again with what was typed in it before the page was reloaded. */
   async function restoreUnsaved() {
     if (!signedIn || panel) return;
@@ -267,18 +333,18 @@ export function createNotesModule(): AppModule {
       this.active = true;
       ensureNotesStyle();
       document.querySelectorAll<HTMLElement>('[data-note-hint]').forEach(hint => { hint.hidden = false; });
-      // A note's page: a suggestion is a note on the words of this one that corrects them.
+      // A note's page: its author or a moderator changes it; anyone else signed in suggests a change.
       const legal = notePage()?.querySelector<HTMLElement>('.note-legal');
       if (legal) {
-        const suggest = el('button', { type: 'button', className: 'note-suggest' }, 'Suggest an improvement');
-        suggest.addEventListener('click', () => openPanel([], undefined, { correction: true }));
-        legal.insertAdjacentElement('afterend', suggest);
-        disposers.push(() => suggest.remove());
+        changeButton = el('button', { type: 'button', className: 'note-suggest' }, 'Suggest an improvement');
+        changeButton.addEventListener('click', () => void changePublished());
+        legal.insertAdjacentElement('afterend', changeButton);
+        disposers.push(() => { changeButton?.remove(); changeButton = null; });
       }
       void loadPublic();
 
       let user: string | null = null;
-      const refresh = () => loadOwn().then(openRequestedNote).then(restoreUnsaved);
+      const refresh = () => loadOwn().then(openRequestedNote).then(restoreUnsaved).then(labelChangeButton);
       const onAuth = (event: Event) => {
         const detail = (event as CustomEvent).detail;
         const next = detail?.authenticated ? String(detail.userId) : null;

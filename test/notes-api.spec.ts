@@ -85,6 +85,29 @@ describe('notes', () => {
 		expect((await index('Jhn3'))[0]).toMatchObject({ slug: 'gods-gift', linkText: 'Another Heading', words: ['Jhn3:17.t5'] });
 	});
 
+	it('lets a moderator change anyone’s published note, and others suggest a change', async () => {
+		const { json: { note } } = await call('POST', '/api/my/notes', reader, { ...FIELDS, submit: true, consent: true });
+		await call('POST', `/api/moderation/notes/${note.id}`, moderator, { revision: 1, decision: 'approve' });
+		const other = await signIn();
+		const read = await call('GET', `/api/my/notes/${note.id}/published`, other);
+		expect(read.json).toMatchObject({ note: { linkText: 'God’s Gift', body: FIELDS.body, tags: ['Inspiration', 'Terminology'] }, pending: false, mine: false, moderator: false });
+		expect((await call('GET', `/api/my/notes/${note.id}/published`)).status).toBe(401);
+
+		expect((await call('POST', `/api/my/notes/${note.id}/suggest`, other, { ...FIELDS, body: 'He gave.' })).json.error.code).toBe('CONSENT_REQUIRED');
+		expect((await call('POST', `/api/my/notes/${note.id}/suggest`, other, { ...FIELDS, body: 'He gave.', consent: true })).json).toEqual({ ok: true });
+		const suggestion = await env.AUTH_DB.prepare(`SELECT title, description FROM general_suggestions WHERE status = 'pending'`).first<Json>();
+		expect(suggestion!.title).toBe('Change to the note "God’s Gift"');
+		expect(suggestion!.description).toContain('https://notes.servewell.net/gods-gift');
+		expect(suggestion!.description).toContain('He gave.');
+		expect((await call('GET', '/api/moderation/count', moderator)).json).toMatchObject({ count: 1, suggestions: 1, notes: 0 });
+
+		// Only a moderator changes it, and the change is published at once.
+		expect((await call('POST', `/api/moderation/notes/${note.id}`, other, { revision: read.json.note.revision, decision: 'edit', body: 'x' })).status).toBe(403);
+		const edited = await call('POST', `/api/moderation/notes/${note.id}`, moderator, { revision: read.json.note.revision, decision: 'edit', linkText: 'God’s Gift', body: 'He *gave* his only Son.', tags: ['Inspiration'], correction: false, agreement: false });
+		expect(edited.json.note).toMatchObject({ status: 'published', slug: 'gods-gift', tags: ['Inspiration'] });
+		expect(await (await env.NOTES_BUCKET.get('gods-gift'))!.text()).toContain('only');
+	});
+
 	it('publishes by itself after the hours a moderator chose', async () => {
 		const { json: { note } } = await call('POST', '/api/my/notes', moderator, { ...FIELDS, submit: true, consent: true });
 		expect(note.status).toBe('scheduled');

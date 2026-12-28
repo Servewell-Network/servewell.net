@@ -138,11 +138,19 @@ test('a change being made on a draft’s page comes back after the page is reloa
   await expect(body).toHaveValue('They lived east of Teheran.');
 });
 
-test('a note’s page offers to suggest an improvement, and its quotation has no numbers', async ({ page }) => {
+async function openNotePage(page: Page, moderator: boolean) {
+  const sent: { url: string; body: Record<string, unknown> }[] = [];
   await page.route('**/notes-preview/_index/**', route => route.request().url().endsWith('/Jhn3.json')
     ? route.fulfill({ json: { page: 'Jhn3', notes: [{ ...NOTE, words: ['Jhn3:16.t4'] }] } }) : route.fulfill({ status: 404, body: '' }));
-  await page.route('**/api/auth/me', route => route.fulfill({ json: { authenticated: true, userId: 'u1', email: 'reader@example.com', roles: [] } }));
-  await page.route('**/api/my/notes', route => route.fulfill({ json: { moderator: false, notes: [], links: [] } }));
+  await page.route('**/api/auth/me', route => route.fulfill({ json: { authenticated: true, userId: 'u1', email: 'reader@example.com', roles: moderator ? ['moderator'] : [] } }));
+  await page.route('**/api/my/notes', route => route.fulfill({ json: { moderator, notes: [], links: [] } }));
+  await page.route('**/api/my/notes/n-1/published', route => route.fulfill({ json: {
+    note: { id: 'n-1', slug: 'how-god-loved', revision: 3, linkText: 'How God Loved', body: 'He gave.', tags: ['Inspiration'], correction: false, agreement: true },
+    pending: false, mine: false, moderator } }));
+  await page.route(/\/api\/(my|moderation)\/notes\/n-1(\/suggest)?$/, route => {
+    sent.push({ url: route.request().url(), body: route.request().postDataJSON() });
+    return route.fulfill({ json: { ok: true } });
+  });
   await page.route('**/notes-preview/how-god-loved', route => route.fulfill({ contentType: 'text/html', body: `<!doctype html><html><body>
 <main class="note-page" data-note-page="n-1"><h1>How God Loved</h1>
 <section class="note-context"><blockquote><span class="note-word" data-id="Jhn3:16.t4">loved</span></blockquote></section>
@@ -150,13 +158,41 @@ test('a note’s page offers to suggest an improvement, and its quotation has no
 <p class="note-legal">The text of this note is in the public domain.</p></main>
 <script src="/js/servewell-app-shell.js"></script></body></html>` }));
   await page.goto('/notes-preview/how-god-loved');
+  return sent;
+}
+
+test('on a note’s page, anyone signed in suggests an improvement to its text, and its quotation has no numbers', async ({ page }) => {
+  const sent = await openNotePage(page, false);
   const quoted = page.locator('.note-context .note-word');
   await expect(quoted).toHaveAttribute('data-notes', '1');
   expect(await quoted.evaluate(word => getComputedStyle(word, '::after').content)).toBe('none');
   await page.getByRole('button', { name: 'Suggest an improvement' }).click();
   const panel = page.locator('#note-panel');
-  await expect(panel).toContainText('Tap the words that the note is about.');
-  await expect(panel.getByRole('radio', { name: 'This corrects the words it is on' })).toBeChecked();
-  await page.locator('.note-body .note-word', { hasText: 'gave.' }).click();
-  await expect(panel).toContainText('On: gave.');
+  await expect(panel.getByRole('textbox', { name: 'Note', exact: true })).toHaveValue('He gave.');
+  await expect(panel.getByRole('textbox', { name: 'Link Text' })).toHaveValue('How God Loved');
+  await expect(panel.getByRole('checkbox', { name: 'Inspiration' })).toBeChecked();
+  await expect(panel.getByRole('radio', { name: 'This agrees with the words it is on' })).toBeChecked();
+  await expect(panel.getByRole('button', { name: 'Save draft' })).toHaveCount(0);
+  await panel.getByRole('textbox', { name: 'Note', exact: true }).fill('He gave his Son.');
+  await panel.getByRole('button', { name: 'Send suggestion' }).click();
+  await expect(panel.getByRole('status')).toHaveText('Check the box to contribute your text to the public domain.');
+  await panel.getByRole('checkbox', { name: /public domain/ }).check();
+  await panel.getByRole('button', { name: 'Send suggestion' }).click();
+  await expect(panel).toContainText('Your suggestion was sent to the moderators.');
+  expect(sent).toHaveLength(1);
+  expect(sent[0].url).toContain('/api/my/notes/n-1/suggest');
+  expect(sent[0].body).toMatchObject({ body: 'He gave his Son.', linkText: 'How God Loved', agreement: true, consent: true });
+});
+
+test('on a note’s page, a moderator changes the published note directly', async ({ page }) => {
+  const sent = await openNotePage(page, true);
+  await page.getByRole('button', { name: 'Change this note' }).click();
+  const panel = page.locator('#note-panel');
+  await panel.getByRole('textbox', { name: 'Note', exact: true }).fill('He gave his Son.');
+  await panel.getByRole('checkbox', { name: /public domain/ }).check();
+  await expect(panel.getByRole('spinbutton')).toHaveValue('0');
+  await panel.getByRole('button', { name: 'Publish changes' }).click();
+  await expect(panel).toContainText('Published.');
+  expect(sent[0].url).toContain('/api/moderation/notes/n-1');
+  expect(sent[0].body).toMatchObject({ decision: 'edit', revision: 3, body: 'He gave his Son.', hours: '0' });
 });

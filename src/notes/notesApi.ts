@@ -3,7 +3,7 @@ import { NOTES_SITE, renderNoteArticle, renderTags } from './notePage';
 import { sourcesOf, writeQueuedFiles, type NotesEnv } from './notesPublish';
 import {
 	contextFor, copyOf, countImportedNotes, createNote, decideLink, discardNote, listImportedNotes, listOwnLinks, listOwnNotes, listProposedLinks, listProposedNotes, NoteError, pageLoader, proposeLinks,
-	publishNote, readFields, readNote, rejectNote, scheduleNote, submitNote, updateNote, withdrawLink, withdrawNote, type LoadPage, type Note,
+	publishNote, readFields, CONSENT_VERSION, readNote, rejectNote, scheduleNote, submitNote, updateNote, withdrawLink, withdrawNote, type LoadPage, type Note,
 } from './notesStore';
 
 export type NotesAuth = { userId: string; moderator: boolean };
@@ -72,6 +72,23 @@ async function submit({ db, env, auth, now }: Context, note: Note, payload: Reco
 	}
 }
 
+/** A suggested change to a published note goes to the moderators with the site's other suggestions. */
+async function suggestChange({ db, auth, now }: Context, note: Note, payload: Record<string, unknown>): Promise<unknown> {
+	if (payload.consent !== true) throw new NoteError('CONSENT_REQUIRED', 'To suggest a change, contribute your text to the public domain by checking the box.');
+	const fields = readFields(payload);
+	const stance = fields.correction ? 'Corrects the words it is on' : fields.agreement ? 'Agrees with the words it is on' : 'Neither corrects nor agrees';
+	const description = [
+		`Suggested change to the note ${NOTES_SITE}/${note.slug}`,
+		`(To use it, open that page while signed in as a moderator and choose "Change this note".)`,
+		'', `Link text: ${fields.linkText}`, `Tags: ${fields.tags.join(', ') || 'none'}`, stance, '', fields.body, '',
+		`The suggester contributed this text to the public domain (agreement ${CONSENT_VERSION}).`,
+	].join('\n');
+	await db.prepare(`INSERT INTO general_suggestions (id, user_id, title, description, categories, status, notify_submitter, created_at, updated_at)
+		VALUES (?, ?, ?, ?, '["content"]', 'pending', 1, ?, ?)`)
+		.bind(crypto.randomUUID(), auth.userId, `Change to the note "${note.published!.linkText}"`.slice(0, 200), description, now, now).run();
+	return { ok: true };
+}
+
 async function handleMine(context: Context): Promise<unknown> {
 	const { request, url, db, auth, loadPage, now } = context;
 	const { method } = request;
@@ -102,6 +119,16 @@ async function handleMine(context: Context): Promise<unknown> {
 	}
 
 	const note = await readNote(db, id);
+	// Any published note: its text, for a moderator to change it or for anyone signed in to suggest a change.
+	if (note?.published && action === 'published' && method === 'GET') {
+		const copy = note.published;
+		return {
+			note: { id: note.id, slug: note.slug, revision: note.revision, linkText: copy.linkText, body: copy.body, tags: copy.tags, correction: copy.correction, agreement: copy.agreement },
+			// Changes of its author or a moderator's are waiting, so a moderator should review those first.
+			pending: note.status !== 'published', mine: note.authorUserId === auth.userId, moderator: auth.moderator,
+		};
+	}
+	if (note?.published && action === 'suggest' && method === 'POST') return await suggestChange(context, note, await readPayload(request, url));
 	if (!note || note.authorUserId !== auth.userId) return null;
 	if (method === 'GET' && !action) return { note: await detail(note, loadPage), moderator: auth.moderator };
 	if (method === 'GET') return null;
@@ -147,7 +174,16 @@ async function handleModeration({ request, url, db, env, auth, loadPage, now }: 
 	const payload = await readPayload(request, url);
 	const revision = revisionOf(payload);
 	if (revision !== note.revision) throw new NoteError('CHANGED', 'This note was changed in the meantime. Reload the page to see the latest version.', 409);
-	if (payload.decision === 'take-down' && note.published) await rejectNote(db, note, auth.userId, String(payload.reason ?? '').slice(0, 1000), true, now);
+	if (payload.decision === 'edit') {
+		// A moderator changes a published note directly, whoever wrote it.
+		if (!note.published) throw new NoteError('NOT_PUBLISHED', 'Only a published note can be changed here.', 409);
+		if (note.status !== 'published') throw new NoteError('PENDING_CHANGES', 'This note has changes that are not published yet. Review them on the moderation page first.', 409);
+		const context = payload.words === undefined ? note.context : await contextFor(payload.words, loadPage);
+		note = await updateNote(db, note, revision, readFields({ ...copyOf(note), ...payload }), context, now);
+		const hours = hoursOf(payload.hours ?? 0);
+		if (hours > 0) await scheduleNote(db, note, auth.userId, now + hours * HOUR, now);
+		else await publishNote(db, note, auth.userId, now);
+	} else if (payload.decision === 'take-down' && note.published) await rejectNote(db, note, auth.userId, String(payload.reason ?? '').slice(0, 1000), true, now);
 	else if (note.status !== 'proposed' && note.status !== 'scheduled') throw new NoteError('NOT_PROPOSED', 'This note is not waiting for a moderator.', 409);
 	else if (payload.decision === 'reject') await rejectNote(db, note, auth.userId, String(payload.reason ?? '').slice(0, 1000), false, now);
 	else if (payload.decision === 'approve') {
