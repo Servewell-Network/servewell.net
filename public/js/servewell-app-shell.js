@@ -2365,11 +2365,18 @@ body.app-panel-open #app-shell-root .app-overlay {
     function getVerseContext(button) {
       const row = button.closest(".snippet-row");
       const main = qs4("main.chapter-page");
-      const verse = row?.id || button.textContent?.trim() || "";
+      let verse = row?.id || button.textContent?.trim() || "";
       const book = main?.dataset.book || "";
-      const chapter = main?.dataset.chapter || "";
+      let chapter = main?.dataset.chapter || "";
       if (!verse) return null;
       const url = new URL(window.location.href);
+      const nearby = /^(prev|next)-/.exec(verse);
+      const place = /(\d+):(\d+)$/.exec(row?.dataset.verse ?? "");
+      if (nearby && place) {
+        [, chapter, verse] = place;
+        const chapterLink = qs4(`a.chapter-nav-${nearby[1]}-link`);
+        if (chapterLink) url.href = chapterLink.href;
+      }
       url.hash = verse;
       return {
         verse,

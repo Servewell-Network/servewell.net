@@ -296,6 +296,14 @@ test('verse number popover shows link action and copy feedback', async ({ page }
   await expect(page.locator('#verse-link-copied-popover')).toContainText('link copied');
 });
 
+test('a verse shown from the chapter before has its own address in the verse box', async ({ page }) => {
+  await page.goto('/-/Revelation/22');
+  await page.locator('article#prev-27 button.verse-num:visible').first().click();
+  const versePopover = page.locator('#verse-number-popover');
+  await expect(versePopover).toContainText(/ 21:27/);
+  await expect(versePopover.getByRole('button', { name: 'Link' })).toHaveAttribute('data-verse-copy-link', /\/-\/Revelation\/21#27$/);
+});
+
 test('auth modal opens from auth button', async ({ page }) => {
   await page.goto('/features');
   await page.evaluate(() => {

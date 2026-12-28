@@ -139,14 +139,22 @@ export function createVerseNumberPopoverModule(delegator: Delegator): AppModule 
   }
 
   function getVerseContext(button: HTMLElement): VerseContext | null {
-    const row = button.closest('.snippet-row');
+    const row = button.closest<HTMLElement>('.snippet-row');
     const main = qs<HTMLElement>('main.chapter-page');
-    const verse = row?.id || button.textContent?.trim() || '';
+    let verse = row?.id || button.textContent?.trim() || '';
     const book = main?.dataset.book || '';
-    const chapter = main?.dataset.chapter || '';
+    let chapter = main?.dataset.chapter || '';
     if (!verse) return null;
 
     const url = new URL(window.location.href);
+    // A verse shown from the chapter before or after (id "prev-27" or "next-1"): its own chapter, and a link there.
+    const nearby = /^(prev|next)-/.exec(verse);
+    const place = /(\d+):(\d+)$/.exec(row?.dataset.verse ?? '');
+    if (nearby && place) {
+      [, chapter, verse] = place;
+      const chapterLink = qs<HTMLAnchorElement>(`a.chapter-nav-${nearby[1]}-link`);
+      if (chapterLink) url.href = chapterLink.href;
+    }
     url.hash = verse;
 
     return {
