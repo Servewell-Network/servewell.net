@@ -66,6 +66,26 @@ test('a note is written beside the chapter, on as many words as are tapped', asy
   await expect(page.locator('#word-popover-shared')).toContainText('Visible only to you');
 });
 
+test('what is typed in the note panel comes back after the page is reloaded, until it is closed', async ({ page }) => {
+  await openChapter(page, true);
+  await word(page, 'loved').click();
+  await page.getByRole('button', { name: 'Add Note' }).click();
+  await word(page, 'gave').click();
+  const panel = page.locator('#note-panel');
+  await panel.getByRole('textbox', { name: 'Note', exact: true }).fill('The Parthians lived east of Tehran.');
+  await panel.getByRole('checkbox', { name: 'History' }).check();
+  // As when the browser unloads a tab to save memory and loads it again.
+  await page.reload();
+  await expect(panel).toContainText('Your unsaved note was brought back.');
+  await expect(panel).toContainText('On: loved … gave');
+  await expect(panel.getByRole('textbox', { name: 'Note', exact: true })).toHaveValue('The Parthians lived east of Tehran.');
+  await expect(panel.getByRole('checkbox', { name: 'History' })).toBeChecked();
+  await panel.getByRole('button', { name: 'Close' }).click();
+  await page.reload();
+  await expect(word(page, 'loved')).toBeVisible();
+  await expect(panel).toHaveCount(0);
+});
+
 test('a moderator reviews imported notes one at a time, with keys', async ({ page }) => {
   const imported = ['First', 'Second'].map((linkText, index) => ({ id: `n-${index}`, slug: linkText.toLowerCase(), linkText, tags: ['Law of Love'], correction: false, agreement: false, status: 'proposed', publishAfter: null, live: false, revision: 1, moderationNotes: null, words: [], imported: true }));
   const decided: Record<string, unknown>[] = [];

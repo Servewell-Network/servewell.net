@@ -12,6 +12,11 @@ import { siteHref } from './siteLinks';
 const WORD = '.word-token[data-w], .note-word[data-w], .note-word[data-id]';
 const PANEL_ID = 'note-panel';
 const OWN_POPOVER_ID = 'note-word-popover';
+/** What is typed in the note panel, kept in the browser until it is saved or the panel is closed, so that a tab
+ * that the browser unloads to save memory (and reloads when the reader comes back) doesn't lose it. */
+const UNSAVED_KEY = 'servewell-note-unsaved';
+const UNSAVED_DAYS = 30;
+type Unsaved = { path: string; editing?: string; words: string[]; values: NoteFormValues; at: number };
 
 type Own = { href: string; linkText: string; state: string; live: boolean };
 
@@ -147,9 +152,16 @@ export function createNotesModule(): AppModule {
 
   // ---- adding a note ----
 
-  function openPanel(firstWords: string[], editing?: NoteDetail) {
+  function openPanel(firstWords: string[], editing?: NoteDetail, restored?: NoteFormValues) {
     panel?.close();
     const chosen = new Set(firstWords);
+    let read: (() => NoteFormValues) | null = null;
+    const remember = () => {
+      if (!read) return;
+      const unsaved: Unsaved = { path: location.pathname, ...(editing ? { editing: editing.id } : {}), words: [...chosen], values: read(), at: Date.now() };
+      try { localStorage.setItem(UNSAVED_KEY, JSON.stringify(unsaved)); } catch { /* storage full or blocked */ }
+    };
+    const forget = () => { try { localStorage.removeItem(UNSAVED_KEY); } catch { /* blocked */ } };
     const words = el('p', { className: 'note-chosen' });
     const content = el('div', { className: 'note-panel-content' });
     const closeButton = el('button', { type: 'button', className: 'note-panel-close' }, 'Close');
@@ -171,16 +183,18 @@ export function createNotesModule(): AppModule {
       words.textContent = shown.length ? `On: ${shown.join(' … ')}` : 'Tap the words that the note is about.';
     };
     const close = () => {
+      forget();
       aside.remove();
       document.documentElement.classList.remove('note-panel-open');
       document.querySelectorAll('.note-chosen-word').forEach(word => word.classList.remove('note-chosen-word'));
       panel = null;
     };
-    panel = { close, toggle(id) { if (!chosen.delete(id)) chosen.add(id); mark(); } };
+    panel = { close, toggle(id) { if (!chosen.delete(id)) chosen.add(id); mark(); remember(); } };
     closeButton.addEventListener('click', close);
 
     const save = async (values: NoteFormValues) => {
       if (!chosen.size) throw new Error('Tap at least one word for the note.');
+      remember();
       const payload = { ...values, words: [...chosen], consent: values.submit };
       let done: [text: string, href: string];
       if (values.existing !== undefined) {
@@ -194,12 +208,18 @@ export function createNotesModule(): AppModule {
         content.replaceChildren(el('p', {}, done[0], el('a', { href: done[1] }, note.linkText)));
       }
       if (!done[1]) content.replaceChildren(el('p', {}, done[0]));
+      forget();
+      read = null;
       await Promise.all([loadOwn(), loadPublic()]);
     };
 
     if (signedIn) {
-      const { form } = createNoteForm({ allowExisting: !editing, moderator, initial: editing && { ...editing }, onSubmit: save });
-      addTo(content, form);
+      const created = createNoteForm({ allowExisting: !editing, moderator, initial: restored ?? (editing && { ...editing }), onSubmit: save });
+      read = created.read;
+      created.form.addEventListener('input', remember);
+      created.form.addEventListener('change', remember);
+      if (restored) addTo(content, el('p', { className: 'note-restored' }, 'Your unsaved note was brought back.'));
+      addTo(content, created.form);
     } else {
       addTo(content, el('p', {}, el('a', { href: siteHref('/my/') }, 'Sign in'), ' to add a note.'));
     }
@@ -208,6 +228,22 @@ export function createNotesModule(): AppModule {
     mark();
     // The panel covers the bottom of a phone's screen, where the word may be.
     wordElements().find(word => chosen.has(wordId(word) ?? ''))?.scrollIntoView({ block: 'center' });
+  }
+
+  /** Opens the panel again with what was typed in it before the page was reloaded. */
+  async function restoreUnsaved() {
+    if (!signedIn || panel) return;
+    let unsaved: Unsaved | null = null;
+    try { unsaved = JSON.parse(localStorage.getItem(UNSAVED_KEY) ?? 'null'); } catch { return; }
+    if (!unsaved || unsaved.path !== location.pathname) return;
+    if (Date.now() - unsaved.at > UNSAVED_DAYS * 86_400_000) { localStorage.removeItem(UNSAVED_KEY); return; }
+    try {
+      const editing = unsaved.editing
+        ? (await notesRequest<{ note: NoteDetail }>(`/api/my/notes/${encodeURIComponent(unsaved.editing)}`)).note : undefined;
+      openPanel(unsaved.words, editing, unsaved.values);
+    } catch (error) {
+      console.warn('Could not bring back the unsaved note', error);
+    }
   }
 
   /** /-/John/3?edit-note=n-… opens a note of one's own, to choose other words for it. */
@@ -235,7 +271,7 @@ export function createNotesModule(): AppModule {
       void loadPublic();
 
       let user: string | null = null;
-      const refresh = () => loadOwn().then(openRequestedNote);
+      const refresh = () => loadOwn().then(openRequestedNote).then(restoreUnsaved);
       const onAuth = (event: Event) => {
         const detail = (event as CustomEvent).detail;
         const next = detail?.authenticated ? String(detail.userId) : null;

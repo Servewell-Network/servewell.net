@@ -6301,6 +6301,8 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
   var WORD = ".word-token[data-w], .note-word[data-w], .note-word[data-id]";
   var PANEL_ID = "note-panel";
   var OWN_POPOVER_ID = "note-word-popover";
+  var UNSAVED_KEY = "servewell-note-unsaved";
+  var UNSAVED_DAYS = 30;
   var STATE_TEXT = {
     draft: "Draft",
     proposed: "Submitted to publish",
@@ -6413,9 +6415,24 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
       popover.replaceChildren(el("strong", {}, word.textContent ?? ""), notesSection(id));
       popover.showPopover();
     }
-    function openPanel(firstWords, editing) {
+    function openPanel(firstWords, editing, restored) {
       panel?.close();
       const chosen = new Set(firstWords);
+      let read = null;
+      const remember = () => {
+        if (!read) return;
+        const unsaved = { path: location.pathname, ...editing ? { editing: editing.id } : {}, words: [...chosen], values: read(), at: Date.now() };
+        try {
+          localStorage.setItem(UNSAVED_KEY, JSON.stringify(unsaved));
+        } catch {
+        }
+      };
+      const forget = () => {
+        try {
+          localStorage.removeItem(UNSAVED_KEY);
+        } catch {
+        }
+      };
       const words = el("p", { className: "note-chosen" });
       const content = el("div", { className: "note-panel-content" });
       const closeButton = el("button", { type: "button", className: "note-panel-close" }, "Close");
@@ -6440,6 +6457,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
         words.textContent = shown2.length ? `On: ${shown2.join(" \u2026 ")}` : "Tap the words that the note is about.";
       };
       const close = () => {
+        forget();
         aside.remove();
         document.documentElement.classList.remove("note-panel-open");
         document.querySelectorAll(".note-chosen-word").forEach((word) => word.classList.remove("note-chosen-word"));
@@ -6448,10 +6466,12 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
       panel = { close, toggle(id) {
         if (!chosen.delete(id)) chosen.add(id);
         mark();
+        remember();
       } };
       closeButton.addEventListener("click", close);
       const save = async (values) => {
         if (!chosen.size) throw new Error("Tap at least one word for the note.");
+        remember();
         const payload = { ...values, words: [...chosen], consent: values.submit };
         let done;
         if (values.existing !== void 0) {
@@ -6463,11 +6483,17 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
           content.replaceChildren(el("p", {}, done[0], el("a", { href: done[1] }, note.linkText)));
         }
         if (!done[1]) content.replaceChildren(el("p", {}, done[0]));
+        forget();
+        read = null;
         await Promise.all([loadOwn(), loadPublic()]);
       };
       if (signedIn) {
-        const { form } = createNoteForm({ allowExisting: !editing, moderator, initial: editing && { ...editing }, onSubmit: save });
-        addTo(content, form);
+        const created = createNoteForm({ allowExisting: !editing, moderator, initial: restored ?? (editing && { ...editing }), onSubmit: save });
+        read = created.read;
+        created.form.addEventListener("input", remember);
+        created.form.addEventListener("change", remember);
+        if (restored) addTo(content, el("p", { className: "note-restored" }, "Your unsaved note was brought back."));
+        addTo(content, created.form);
       } else {
         addTo(content, el("p", {}, el("a", { href: siteHref("/my/") }, "Sign in"), " to add a note."));
       }
@@ -6475,6 +6501,26 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
       document.documentElement.classList.add("note-panel-open");
       mark();
       wordElements().find((word) => chosen.has(wordId(word) ?? ""))?.scrollIntoView({ block: "center" });
+    }
+    async function restoreUnsaved() {
+      if (!signedIn || panel) return;
+      let unsaved = null;
+      try {
+        unsaved = JSON.parse(localStorage.getItem(UNSAVED_KEY) ?? "null");
+      } catch {
+        return;
+      }
+      if (!unsaved || unsaved.path !== location.pathname) return;
+      if (Date.now() - unsaved.at > UNSAVED_DAYS * 864e5) {
+        localStorage.removeItem(UNSAVED_KEY);
+        return;
+      }
+      try {
+        const editing = unsaved.editing ? (await notesRequest(`/api/my/notes/${encodeURIComponent(unsaved.editing)}`)).note : void 0;
+        openPanel(unsaved.words, editing, unsaved.values);
+      } catch (error) {
+        console.warn("Could not bring back the unsaved note", error);
+      }
     }
     async function openRequestedNote() {
       const id = new URLSearchParams(location.search).get("edit-note");
@@ -6500,7 +6546,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
         });
         void loadPublic();
         let user = null;
-        const refresh = () => loadOwn().then(openRequestedNote);
+        const refresh = () => loadOwn().then(openRequestedNote).then(restoreUnsaved);
         const onAuth = (event) => {
           const detail = event.detail;
           const next = detail?.authenticated ? String(detail.userId) : null;
