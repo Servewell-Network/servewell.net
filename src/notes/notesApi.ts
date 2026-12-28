@@ -108,7 +108,7 @@ async function handleMine(context: Context): Promise<unknown> {
 		if (method === 'DELETE' && action) { await readPayload(request, url); await withdrawLink(db, action, auth.userId); return { ok: true }; }
 		if (method !== 'POST' || action) return null;
 		const payload = await readPayload(request, url);
-		const slug = typeof payload.note === 'string' ? payload.note.trim().replace(/[?#].*$/, '').replace(/\/+$/, '').replace(/^.*\//, '').toLowerCase() : '';
+		const slug = typeof payload.note === 'string' ? payload.note.trim().replace(/[?#].*$/, '').replace(/\/+$/, '').replace(/^.*\//, '') : '';
 		if (!slug) throw new NoteError('NOTE_REQUIRED', 'Enter the address of the note page.');
 		const links = await proposeLinks(db, slug, payload.words, loadPage, auth.userId, now);
 		if (auth.moderator && hoursOf(payload.autoApproveHours) === 0) {

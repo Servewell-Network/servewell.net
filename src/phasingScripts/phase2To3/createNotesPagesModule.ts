@@ -65,7 +65,7 @@ async function showDrafts(content: HTMLElement) {
 
 async function showDraft(content: HTMLElement, slug: string) {
   const list = await notesRequest<OwnNotes>('/api/my/notes');
-  const found = list.notes.find(note => note.slug === slug);
+  const found = list.notes.find(note => note.slug.toLowerCase() === slug.toLowerCase());
   if (!found) throw new Error('There is no note of yours at this address.');
   const { note } = await notesRequest<{ note: NoteDetail }>(`/api/my/notes/${found.id}`);
   const heading = document.querySelector('main h1');

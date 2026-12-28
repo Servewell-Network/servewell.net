@@ -158,6 +158,16 @@
             item.append(count, link);
             return item;
           }));
+          // Notes that will be published by themselves need nothing, but a moderator may want to look at them first.
+          const scheduledItem = document.createElement('li');
+          const scheduledCount = document.createElement('span');
+          scheduledCount.className = 'waiting-count';
+          scheduledCount.textContent = String(data.scheduled || 0);
+          const scheduledLink = document.createElement('a');
+          scheduledLink.href = '/my/note-moderation/';
+          scheduledLink.textContent = 'Notes that will be published by themselves';
+          scheduledItem.append(scheduledCount, scheduledLink);
+          waitingList.append(scheduledItem);
           waitingList.hidden = false;
           waitingStatus.textContent = data.count ? '' : 'Nothing is waiting.';
           importedLine.replaceChildren();

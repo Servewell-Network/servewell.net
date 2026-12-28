@@ -115,9 +115,10 @@ export function renderNoteBody(body: string, words: Word[]): string {
 }
 
 /** "God's Gift: to Whom?" → "gods-gift-to-whom" */
+/** The address of a note, from its link text, with the capitals it was written with: "More-About-Magi". */
 export function slugify(linkText: string): string {
-	return linkText.normalize('NFKD').replace(/[̀-ͯ'’‘]/g, '').toLowerCase()
-		.replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 80).replace(/-+$/, '') || 'note';
+	return linkText.normalize('NFKD').replace(/[̀-ͯ'’‘]/g, '')
+		.replace(/[^A-Za-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 80).replace(/-+$/, '') || 'note';
 }
 
 export function cleanTags(value: unknown): NoteTag[] {

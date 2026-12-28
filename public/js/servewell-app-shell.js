@@ -6452,7 +6452,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
   }
   async function showDraft(content, slug) {
     const list = await notesRequest("/api/my/notes");
-    const found = list.notes.find((note2) => note2.slug === slug);
+    const found = list.notes.find((note2) => note2.slug.toLowerCase() === slug.toLowerCase());
     if (!found) throw new Error("There is no note of yours at this address.");
     const { note } = await notesRequest(`/api/my/notes/${found.id}`);
     const heading = document.querySelector("main h1");

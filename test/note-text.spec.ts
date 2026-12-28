@@ -32,7 +32,7 @@ describe('the text of a note', () => {
 	});
 
 	it('makes an address of the link text', () => {
-		expect(slugify('God’s Gift: to Whom?')).toBe('gods-gift-to-whom');
+		expect(slugify('God’s Gift: to Whom?')).toBe('Gods-Gift-to-Whom');
 		expect(slugify('❤️')).toBe('note');
 	});
 });

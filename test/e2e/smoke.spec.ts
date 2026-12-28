@@ -206,10 +206,10 @@ test('the Moderator Page starts with what is waiting, each kind with its count',
   await page.route('**/api/auth/me', route => route.fulfill({ json: { authenticated: true, userId: 'moderator', roles: ['moderator'] } }));
   await page.route('**/api/moderation/suggestions/queue', route => route.fulfill({ json: { items: [] } }));
   await page.route('**/api/moderation/ambassador-requests', route => route.fulfill({ json: { requests: [] } }));
-  await page.route('**/api/moderation/count', route => route.fulfill({ json: { count: 3, notes: 2, noteChanges: 1, links: 0, suggestions: 0, ambassadorRequests: 0, imported: 21 } }));
+  await page.route('**/api/moderation/count', route => route.fulfill({ json: { count: 3, notes: 2, noteChanges: 1, links: 0, suggestions: 0, ambassadorRequests: 0, imported: 21, scheduled: 1 } }));
   await page.goto('/moderator-page');
   const waiting = page.locator('#waiting-list');
-  await expect(waiting.locator('li')).toHaveText(['2Notes from people', '1Suggested changes to notes', '0Links to existing notes', '0Suggestions about the site', '0Requests for Ambassador access']);
+  await expect(waiting.locator('li')).toHaveText(['2Notes from people', '1Suggested changes to notes', '0Links to existing notes', '0Suggestions about the site', '0Requests for Ambassador access', '1Notes that will be published by themselves']);
   await expect(waiting.getByRole('link', { name: 'Notes from people' })).toHaveAttribute('href', '/my/note-moderation/');
   await expect(page.locator('#imported-line')).toHaveText('21 imported notes are waiting. Review them one at a time');
   await expect(page.getByRole('heading', { name: 'Tools' })).toBeVisible();

@@ -53,7 +53,7 @@ describe('notes', () => {
 
 	it('goes from draft to moderator to published page', async () => {
 		const { json: { note } } = await call('POST', '/api/my/notes', reader, FIELDS);
-		expect(note).toMatchObject({ slug: 'gods-gift', status: 'draft', live: false, tags: ['Inspiration', 'Terminology'], words: ['Jhn3:16.t4', 'Jhn3:16.t9'] });
+		expect(note).toMatchObject({ slug: 'Gods-Gift', status: 'draft', live: false, tags: ['Inspiration', 'Terminology'], words: ['Jhn3:16.t4', 'Jhn3:16.t9'] });
 		// Nobody else can see a draft, moderators included.
 		expect((await call('GET', `/api/my/notes/${note.id}`, moderator)).status).toBe(404);
 		expect((await call('GET', `/api/moderation/notes/${note.id}`, moderator)).status).toBe(404);
@@ -62,27 +62,27 @@ describe('notes', () => {
 		expect((await call('GET', '/api/moderation/notes', moderator)).json.notes).toHaveLength(1);
 		expect(await index('Jhn3')).toBeUndefined();
 		const decided = await call('POST', `/api/moderation/notes/${note.id}`, moderator, { revision: 1, decision: 'approve', linkText: 'God’s Great Gift' });
-		expect(decided.json.note).toMatchObject({ status: 'published', live: true, slug: 'gods-great-gift' });
+		expect(decided.json.note).toMatchObject({ status: 'published', live: true, slug: 'Gods-Great-Gift' });
 
-		const page = await (await env.NOTES_BUCKET.get('gods-great-gift'))!.text();
+		const page = await (await env.NOTES_BUCKET.get('Gods-Great-Gift'))!.text();
 		expect(page).toContain('<h1>God’s Great Gift</h1>');
 		expect(page).toContain('Context: <a href="https://servewell.net/-/John/3#16">John 3:16</a>');
 		expect(page).toContain('<span class="note-word note-significant" data-id="Jhn3:16.t4">loved</span>');
 		expect(page).toContain('…</blockquote>');
 		expect(page).not.toContain('perish');
-		expect(await index('Jhn3')).toEqual([{ slug: 'gods-great-gift', linkText: 'God’s Great Gift', tags: ['Inspiration', 'Terminology'], words: ['Jhn3:16.t4', 'Jhn3:16.t9'] }]);
+		expect(await index('Jhn3')).toEqual([{ slug: 'Gods-Great-Gift', linkText: 'God’s Great Gift', tags: ['Inspiration', 'Terminology'], words: ['Jhn3:16.t4', 'Jhn3:16.t9'] }]);
 	});
 
 	it('keeps the published copy until a change to it is approved', async () => {
 		const { json: { note } } = await call('POST', '/api/my/notes', moderator, { ...FIELDS, submit: true, consent: true, autoApproveHours: 0 });
 		expect(note.status).toBe('published');
 		const changed = await call('PUT', `/api/my/notes/${note.id}`, moderator, { ...FIELDS, revision: 1, linkText: 'Another Heading', words: ['Jhn3:17.t5'] });
-		expect(changed.json.note).toMatchObject({ status: 'draft', live: true, slug: 'gods-gift', revision: 2 });
+		expect(changed.json.note).toMatchObject({ status: 'draft', live: true, slug: 'Gods-Gift', revision: 2 });
 		expect((await call('PUT', `/api/my/notes/${note.id}`, moderator, { ...FIELDS, revision: 1 })).status).toBe(409);
 		await writeQueuedFiles(testEnv);
 		expect((await index('Jhn3'))[0]).toMatchObject({ linkText: 'God’s Gift', words: ['Jhn3:16.t4', 'Jhn3:16.t9'] });
 		await call('POST', `/api/my/notes/${note.id}/submit`, moderator, { revision: 2, consent: true, autoApproveHours: 0 });
-		expect((await index('Jhn3'))[0]).toMatchObject({ slug: 'gods-gift', linkText: 'Another Heading', words: ['Jhn3:17.t5'] });
+		expect((await index('Jhn3'))[0]).toMatchObject({ slug: 'Gods-Gift', linkText: 'Another Heading', words: ['Jhn3:17.t5'] });
 	});
 
 	it('lets a moderator change anyone’s published note, and others suggest a change', async () => {
@@ -97,15 +97,21 @@ describe('notes', () => {
 		expect((await call('POST', `/api/my/notes/${note.id}/suggest`, other, { ...FIELDS, body: 'He gave.', consent: true })).json).toEqual({ ok: true });
 		const suggestion = await env.AUTH_DB.prepare(`SELECT title, description FROM general_suggestions WHERE status = 'pending'`).first<Json>();
 		expect(suggestion!.title).toBe('Change to the note "God’s Gift"');
-		expect(suggestion!.description).toContain('https://notes.servewell.net/gods-gift');
+		expect(suggestion!.description).toContain('https://notes.servewell.net/Gods-Gift');
 		expect(suggestion!.description).toContain('He gave.');
 		expect((await call('GET', '/api/moderation/count', moderator)).json).toMatchObject({ count: 1, suggestions: 0, noteChanges: 1, notes: 0, imported: 0 });
 
 		// Only a moderator changes it, and the change is published at once.
 		expect((await call('POST', `/api/moderation/notes/${note.id}`, other, { revision: read.json.note.revision, decision: 'edit', body: 'x' })).status).toBe(403);
 		const edited = await call('POST', `/api/moderation/notes/${note.id}`, moderator, { revision: read.json.note.revision, decision: 'edit', linkText: 'God’s Gift', body: 'He *gave* his only Son.', tags: ['Inspiration'], correction: false, agreement: false });
-		expect(edited.json.note).toMatchObject({ status: 'published', slug: 'gods-gift', tags: ['Inspiration'] });
-		expect(await (await env.NOTES_BUCKET.get('gods-gift'))!.text()).toContain('only');
+		expect(edited.json.note).toMatchObject({ status: 'published', slug: 'Gods-Gift', tags: ['Inspiration'] });
+		expect(await (await env.NOTES_BUCKET.get('Gods-Gift'))!.text()).toContain('only');
+	});
+
+	it('keeps the capitals of the link text in the address, but never two addresses that differ only in them', async () => {
+		const first = (await call('POST', '/api/my/notes', reader, FIELDS)).json.note;
+		const second = (await call('POST', '/api/my/notes', reader, { ...FIELDS, linkText: 'gods gift' })).json.note;
+		expect([first.slug, second.slug]).toEqual(['Gods-Gift', 'gods-gift-2']);
 	});
 
 	it('publishes by itself after the hours a moderator chose', async () => {

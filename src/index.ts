@@ -1374,7 +1374,7 @@ async function handlePrivateArea(request: Request, env: AuthDbEnv, url: URL): Pr
 			const hasList = await userHasContactsList(env.AUTH_DB, user.id);
 			return new Response(privateIndexPage(roles.includes('ambassador') || hasList, hasList, roles.includes('ambassador'), user.displayName || user.email, user.id), { headers: { ...headers, 'Content-Type': 'text/html; charset=utf-8' } });
 		}
-		if (url.pathname === '/my/drafts/' || /^\/my\/drafts\/[a-z0-9-]+$/.test(url.pathname)) {
+		if (url.pathname === '/my/drafts/' || /^\/my\/drafts\/[A-Za-z0-9-]+$/.test(url.pathname)) {
 			return new Response(notesPage('drafts'), { headers: { ...headers, 'Content-Type': 'text/html; charset=utf-8' } });
 		}
 		if (url.pathname === '/my/note-moderation/' && env.AUTH_DB && (await getUserRoles(env.AUTH_DB, user.id)).includes('moderator')) {
@@ -2273,7 +2273,9 @@ async function handleGetModerationCount(request: Request, env: AuthDbEnv): Promi
 		links: await count(`SELECT COUNT(*) AS total FROM note_links WHERE status = 'proposed'`),
 	};
 	const imported = await count(`SELECT COUNT(*) AS total FROM notes WHERE status = 'proposed' AND author_user_id IS NULL`);
-	return jsonResponse({ count: Object.values(parts).reduce((sum, each) => sum + each, 0), ...parts, imported }, 200, headers);
+	// Shown on the Moderator Page, but not in the total: they need nothing from a moderator.
+	const scheduled = await count(`SELECT COUNT(*) AS total FROM notes WHERE status = 'scheduled'`);
+	return jsonResponse({ count: Object.values(parts).reduce((sum, each) => sum + each, 0), ...parts, imported, scheduled }, 200, headers);
 }
 
 async function handleGetSuggestionsQueue(request: Request, env: AuthDbEnv): Promise<Response> {

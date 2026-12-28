@@ -121,7 +121,8 @@ export async function readNote(db: D1Database, id: string): Promise<Note | null>
 }
 
 export async function readNoteBySlug(db: D1Database, slug: string): Promise<Note | null> {
-	const row = await db.prepare('SELECT * FROM notes WHERE slug = ?').bind(slug).first<NoteRow>();
+	// Addresses keep their capitals, but two that differ only in capitals are the same address.
+	const row = await db.prepare('SELECT * FROM notes WHERE lower(slug) = lower(?)').bind(slug).first<NoteRow>();
 	return row && fromRow(row);
 }
 
@@ -129,7 +130,7 @@ export async function freeSlug(db: D1Database, linkText: string, ownId = ''): Pr
 	const wanted = slugify(linkText);
 	for (let number = 1; number <= 30; number += 1) {
 		const slug = number === 1 ? wanted : `${wanted}-${number}`;
-		if (!await db.prepare('SELECT 1 FROM notes WHERE slug = ? AND id <> ?').bind(slug, ownId).first()) return slug;
+		if (!await db.prepare('SELECT 1 FROM notes WHERE lower(slug) = lower(?) AND id <> ?').bind(slug, ownId).first()) return slug;
 	}
 	return `${wanted}-${newId('')}`;
 }
