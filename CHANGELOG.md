@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.1.34](https://github.com/Servewell-Network/servewell.net/compare/v0.1.33...v0.1.34) (2026-12-28)
+
+
+### Features
+
+* change a published note from its page, or suggest a change to it ([92e173a](https://github.com/Servewell-Network/servewell.net/commit/92e173a1491e3c1fde9acdaaf1a3bb297813cd11))
+* notes on words replace verse commentary, and the Moderator Page count includes them ([54ef8c6](https://github.com/Servewell-Network/servewell.net/commit/54ef8c6d6a035613836fe8e7dfb0f8006ed02fe1))
+
 ## [0.1.33](https://github.com/Servewell-Network/servewell.net/compare/v0.1.32...v0.1.33) (2026-12-28)
 
 
