@@ -31,7 +31,7 @@ function decodePart(s: string): string {
   }
 }
 
-function parseDataM(raw: string): Record<string, string> {
+export function parseDataM(raw: string): Record<string, string> {
   const result: Record<string, string> = {};
   for (const pair of raw.split('&')) {
     if (!pair) continue;

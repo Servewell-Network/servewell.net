@@ -24,7 +24,8 @@ async function openChapter(page: Page, signedIn: boolean) {
 test('a word with notes has a stripe, a number, and links to them', async ({ page }) => {
   await openChapter(page, false);
   await expect(word(page, 'loved')).toHaveClass(/has-notes/);
-  await expect(page.locator('.has-notes')).toHaveCount(1);
+  // "loved", and LOVED in the Literal text
+  await expect(page.locator('.has-notes')).toHaveCount(2);
   await expect(word(page, 'loved').locator('xpath=..').locator('.word-interlinear')).toHaveText(/^1 \| /);
   await word(page, 'loved').click();
   const popover = page.locator('#word-popover-shared');
@@ -32,6 +33,28 @@ test('a word with notes has a stripe, a number, and links to them', async ({ pag
   await expect(popover.getByRole('link', { name: 'How God Loved' })).toHaveAttribute('href', '/notes-preview/how-god-loved');
   await popover.getByRole('button', { name: 'Add Note' }).click();
   await expect(page.getByRole('link', { name: 'Sign in' })).toBeVisible();
+});
+
+test('a Literal word shows the notes of the Traditional word it is translated by, and their number', async ({ page }) => {
+  await openChapter(page, false);
+  const literal = page.locator('article[data-verse="Jhn3:16"] .literal-pane .word-token').filter({ hasText: /^LOVED$/ }).first();
+  await expect(literal).toHaveClass(/has-notes/);
+  await expect(literal.locator('xpath=..').locator('.word-interlinear')).toHaveText(/^1 \| /);
+  // Show the Literal column; the first tap on the page is on it.
+  await page.evaluate(() => {
+    const toggle = document.querySelector<HTMLInputElement>('#column-toggle-literal')!;
+    toggle.checked = true;
+    toggle.dispatchEvent(new Event('change', { bubbles: true }));
+  });
+  await literal.click();
+  const popover = page.locator('#word-popover-shared');
+  await expect(popover.getByText('Notes (1)')).toBeVisible();
+  await expect(popover.getByRole('link', { name: 'How God Loved' })).toBeVisible();
+  // A Literal word without notes doesn't keep the last word's notes.
+  await page.keyboard.press('Escape');
+  await page.locator('article[data-verse="Jhn3:16"] .literal-pane .word-token').filter({ hasText: /^WORLD,$/ }).first().click();
+  await expect(popover).toBeVisible();
+  await expect(popover.getByText('Notes (1)')).toHaveCount(0);
 });
 
 test('a note is written beside the chapter, on as many words as are tapped', async ({ page }) => {

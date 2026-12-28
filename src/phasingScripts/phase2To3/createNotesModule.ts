@@ -1,6 +1,6 @@
 import { pageOfWord } from '../../notes/noteContext';
 import type { AppModule } from './createModuleRegistry';
-import { refreshInterlinear } from './createInterlinearModules';
+import { parseDataM, refreshInterlinear } from './createInterlinearModules';
 import { createNoteForm, unsavedCopy, type NoteFormValues } from './noteForm';
 import { addTo, draftHref, el, loadPublished, noteHref, notesRequest, tagText, type NoteDetail, type OwnNote, type OwnNotes, type PublishedEntry } from './notesClient';
 import { ensureNotesStyle } from './notesStyle';
@@ -10,6 +10,9 @@ import { siteHref } from './siteLinks';
 // links to them when the word is tapped, and a panel for adding one. See docs/notes.md.
 
 const WORD = '.word-token[data-w], .note-word[data-w], .note-word[data-id]';
+/** Words of the Literal text: notes are on Traditional words, so a Literal word shows the notes of the Traditional
+ * words that translate the same original word (the same "mid", as the interlinear colors pair them). */
+const LITERAL = '.literal-pane .word-token';
 const PANEL_ID = 'note-panel';
 const OWN_POPOVER_ID = 'note-word-popover';
 /** What is typed in the note panel, kept until it is saved or the panel is closed (see unsavedCopy). */
@@ -27,7 +30,7 @@ export function createNotesModule(): AppModule {
   let moderator = false;
   let signedIn = false;
   /** selecting: words tapped while the panel is open are added to the note or left out (until it is saved). */
-  let panel: { close: () => void; toggle: (id: string) => void; selecting: boolean } | null = null;
+  let panel: { close: () => void; toggle: (ids: string[]) => void; selecting: boolean } | null = null;
   const disposers: (() => void)[] = [];
 
   const notePage = () => document.querySelector<HTMLElement>('main[data-note-page]');
@@ -41,18 +44,39 @@ export function createNotesModule(): AppModule {
   }
   const wordElements = () => [...document.querySelectorAll<HTMLElement>(WORD)];
 
+  /** The ids that a word stands for: its own, or for a Literal word, those of its Traditional words. */
+  function idsOf(word: HTMLElement): string[] {
+    const own = wordId(word);
+    if (own) return [own];
+    if (!word.matches(LITERAL)) return [];
+    const mid = parseDataM(word.dataset.m ?? '').mid;
+    if (!mid) return [];
+    return [...(word.closest('.snippet-row')?.querySelectorAll<HTMLElement>('.traditional-pane .word-token[data-w]') ?? [])]
+      .filter(each => parseDataM(each.dataset.m ?? '').mid === mid)
+      .map(each => wordId(each)!).filter(Boolean);
+  }
+  const literalElements = () => [...document.querySelectorAll<HTMLElement>(LITERAL)];
+
+  /** The notes on any of these words, each once. */
+  function notesOn(ids: string[]): { entries: PublishedEntry[]; mine: Own[] } {
+    const entries = new Map<string, PublishedEntry>();
+    const mine = new Map<string, Own>();
+    for (const id of ids) {
+      for (const entry of published.get(id) ?? []) entries.set(entry.slug, entry);
+      for (const each of own.get(id) ?? []) mine.set(each.href, each);
+    }
+    return { entries: [...entries.values()], mine: [...mine.values()] };
+  }
+
   function add<T>(map: Map<string, T[]>, words: string[], value: T) {
     for (const word of words) map.set(word, [...(map.get(word) ?? []), value]);
   }
 
-  /** "2", or "0 + 1" with one of the reader's own that isn't published. */
-  function countsOf(id: string | null): { shown: number; mine: number } {
-    return { shown: (id && published.get(id)?.length) || 0, mine: (id && own.get(id)?.length) || 0 };
-  }
-
   function decorate() {
-    for (const word of wordElements()) {
-      const { shown, mine } = countsOf(wordId(word));
+    for (const word of [...wordElements(), ...literalElements()]) {
+      const { entries, mine: mineNotes } = notesOn(idsOf(word));
+      const shown = entries.length;
+      const mine = mineNotes.length;
       word.classList.toggle('has-notes', shown > 0);
       word.classList.toggle('has-own-notes', shown === 0 && mine > 0);
       if (shown || mine) word.dataset.notes = mine ? `${shown}+${mine}` : `${shown}`;
@@ -92,9 +116,8 @@ export function createNotesModule(): AppModule {
 
   // ---- the popover of a word ----
 
-  function notesSection(id: string): HTMLElement {
-    const entries = published.get(id) ?? [];
-    const mine = own.get(id) ?? [];
+  function notesSection(ids: string[]): HTMLElement {
+    const { entries, mine } = notesOn(ids);
     const item = (href: string, text: string, tags: string) => el('li', {}, el('a', { href }, text), ...(tags ? [el('span', { className: 'note-link-tags' }, ` ${tags}`)] : []));
     const section = el('div', { className: 'note-popover-section' });
     if (entries.length || mine.length) {
@@ -106,7 +129,7 @@ export function createNotesModule(): AppModule {
     const button = el('button', { type: 'button', className: 'note-add' }, 'Add Note');
     button.addEventListener('click', () => {
       section.closest<HTMLElement>('[popover]')?.hidePopover();
-      openPanel([id]);
+      openPanel(ids);
     });
     addTo(section, button);
     return section;
@@ -126,25 +149,29 @@ export function createNotesModule(): AppModule {
   function onClick(event: MouseEvent) {
     const target = event.target instanceof Element ? event.target : null;
     // A tap on the line under a word counts as a tap on the word.
-    const word = target?.closest<HTMLElement>(WORD) ?? target?.closest('.word-wrap')?.querySelector<HTMLElement>(WORD) ?? null;
+    const selector = `${WORD}, ${LITERAL}`;
+    const word = target?.closest<HTMLElement>(selector) ?? target?.closest('.word-wrap')?.querySelector<HTMLElement>(selector) ?? null;
     if (!word) return;
-    const id = wordId(word);
-    if (!id) return;
+    const ids = idsOf(word);
+    if (word.matches('.word-token')) {
+      // The shared popover keeps what the last word put in it, so take that out first.
+      document.getElementById('word-popover-shared')?.querySelector('.note-popover-section')?.remove();
+    }
+    if (!ids.length) return;
     if (panel?.selecting) {
       event.preventDefault();
       event.stopImmediatePropagation();
-      panel.toggle(id);
+      panel.toggle(ids);
       return;
     }
     if (word.matches('.word-token')) {
       const popover = document.getElementById('word-popover-shared');
-      popover?.querySelector('.note-popover-section')?.remove();
-      if (popover) addTo(popover, notesSection(id));
+      if (popover) addTo(popover, notesSection(ids));
       return;
     }
     if (target?.closest('a')) return;
     const popover = ownPopover();
-    popover.replaceChildren(el('strong', {}, word.textContent ?? ''), notesSection(id));
+    popover.replaceChildren(el('strong', {}, word.textContent ?? ''), notesSection(ids));
     popover.showPopover();
   }
 
@@ -170,7 +197,7 @@ export function createNotesModule(): AppModule {
       let last = -2;
       // A word can be on the page more than once, such as with the punctuation of another text: only the visible ones.
       const visible = wordElements().filter(word => wordId(word) !== null && word.offsetParent !== null);
-      for (const word of wordElements()) word.classList.toggle('note-chosen-word', chosen.has(wordId(word) ?? ''));
+      for (const word of [...wordElements(), ...literalElements()]) word.classList.toggle('note-chosen-word', idsOf(word).some(id => chosen.has(id)));
       visible.forEach((word, index) => {
         if (!chosen.has(wordId(word)!)) return;
         // Words next to each other are joined by a space; a gap between them is shown with "…".
@@ -186,7 +213,15 @@ export function createNotesModule(): AppModule {
       document.querySelectorAll('.note-chosen-word').forEach(word => word.classList.remove('note-chosen-word'));
       panel = null;
     };
-    panel = { close, selecting: true, toggle(id) { if (!chosen.delete(id)) chosen.add(id); mark(); remember(); } };
+    panel = {
+      close, selecting: true,
+      // A Literal word stands for one or more Traditional words: tapping it chooses them all, or leaves them all out.
+      toggle(ids) {
+        if (ids.every(id => chosen.has(id))) ids.forEach(id => chosen.delete(id));
+        else ids.forEach(id => chosen.add(id));
+        mark(); remember();
+      }
+    };
     closeButton.addEventListener('click', close);
 
     const save = async (values: NoteFormValues) => {
