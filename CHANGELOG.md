@@ -2,6 +2,19 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.1.38](https://github.com/Servewell-Network/servewell.net/compare/v0.1.37...v0.1.38) (2026-12-28)
+
+
+### Features
+
+* a suggested improvement to a note can include a comment for moderators ([82e39d8](https://github.com/Servewell-Network/servewell.net/commit/82e39d8de447e87865f728d9da69f02fd8bb5b99))
+* note addresses keep the capitals of their link text ([4dbd5e1](https://github.com/Servewell-Network/servewell.net/commit/4dbd5e1b62748e447db9c8660f9832a92ca3d9c0))
+
+
+### Bug Fixes
+
+* the account menu shows you signed in on note and word pages ([dfe0bb9](https://github.com/Servewell-Network/servewell.net/commit/dfe0bb9f2fb2f5ddffe39a23df83172866f9de79))
+
 ## [0.1.37](https://github.com/Servewell-Network/servewell.net/compare/v0.1.36...v0.1.37) (2026-12-28)
 
 
