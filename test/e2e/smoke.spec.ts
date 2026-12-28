@@ -202,10 +202,9 @@ test('visual preview opens synthetic reference and narrow editor states', async 
   expect(apiRequests).toEqual([]);
 });
 
-test('moderator queue and processed link follow the active color theme', async ({ page }) => {
+test('moderator queue follows the active color theme', async ({ page }) => {
   await page.route('**/api/auth/me', route => route.fulfill({ json: { authenticated: true, userId: 'moderator', roles: ['moderator'] } }));
   await page.route('**/api/moderation/suggestions/queue', route => route.fulfill({ json: { items: [{ id: 'sample', title: 'Sample suggestion', description: 'Sample', createdAt: 1 }] } }));
-  await page.route('**/api/moderation/verse-commentary/queue', route => route.fulfill({ json: { items: [] } }));
   for (const darkMode of [false, true]) {
     await page.goto('/list-to-moderate');
     await expect(page).toHaveURL(/\/moderator-page\/?$/);
@@ -214,7 +213,6 @@ test('moderator queue and processed link follow the active color theme', async (
     await expect(page.locator('#ambassador-invitation-form')).toBeVisible();
     await expect(page.locator('#invitation-status')).toBeHidden();
     const colors = await page.evaluate(() => {
-      const link = document.querySelector('a[href="/moderation-processed"]')!;
       const status = document.querySelector('#suggestions-status')!;
       const card = document.querySelector('.queue-card')!;
       const input = document.querySelector('#ambassador-invitation-form input[type="email"]')!;
@@ -228,7 +226,6 @@ test('moderator queue and processed link follow the active color theme', async (
       const panel = getComputedStyle(sample).backgroundColor;
       sample.remove();
       return {
-        link: getComputedStyle(link).color,
         foreground,
         background: getComputedStyle(status).backgroundColor,
         bar,
@@ -239,7 +236,6 @@ test('moderator queue and processed link follow the active color theme', async (
         panel
       };
     });
-    expect(colors.link).toBe(colors.foreground);
     expect(colors.background).toBe(colors.bar);
     expect(colors.card).toBe(colors.panel);
     expect(colors.cardText).toBe(colors.foreground);
@@ -294,7 +290,7 @@ test('verse number popover shows link action and copy feedback', async ({ page }
 
   const versePopover = page.locator('#verse-number-popover');
   await expect(versePopover).toBeVisible();
-  await expect(versePopover).toContainText('More content is expected here in the future.');
+  await expect(versePopover.getByRole('button', { name: 'Link' })).toBeVisible();
 
   await versePopover.getByRole('button', { name: 'Link' }).click();
   await expect(page.locator('#verse-link-copied-popover')).toContainText('link copied');

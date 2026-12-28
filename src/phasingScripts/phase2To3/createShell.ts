@@ -985,7 +985,7 @@ body.app-panel-open #app-shell-root .app-overlay {
 
     const revision = authRevision;
     try {
-      const response = await fetch('/api/moderation/verse-commentary/queue', {
+      const response = await fetch('/api/moderation/count', {
         headers: { Accept: 'application/json' }
       });
       if (!response.ok) throw new Error('Could not load moderation queue');

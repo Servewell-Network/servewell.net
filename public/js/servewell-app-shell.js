@@ -992,7 +992,7 @@ body.app-panel-open #app-shell-root .app-overlay {
       }
       const revision = authRevision;
       try {
-        const response = await fetch("/api/moderation/verse-commentary/queue", {
+        const response = await fetch("/api/moderation/count", {
           headers: { Accept: "application/json" }
         });
         if (!response.ok) throw new Error("Could not load moderation queue");
@@ -2243,12 +2243,6 @@ body.app-panel-open #app-shell-root .app-overlay {
   var STYLE_ID = "verse-number-popover-style";
   var POPOVER_ID = "verse-number-popover";
   var COPIED_POPOVER_ID = "verse-link-copied-popover";
-  var COMMENTARY_EDIT_BTN_ID = "verse-commentary-edit-btn";
-  var COMMENTARY_SAVE_BTN_ID = "verse-commentary-save-btn";
-  var COMMENTARY_CANCEL_BTN_ID = "verse-commentary-cancel-btn";
-  var COMMENTARY_REJECTED_DISMISS_BTN_ID = "verse-commentary-rejected-dismiss-btn";
-  var COMMENTARY_REJECTED_DISMISS_KEY_PREFIX = "servewell-commentary-rejected-dismissed-";
-  var dismissedRejectedNoticeIds = /* @__PURE__ */ new Set();
   var CSS2 = `
 #verse-number-popover,
 #verse-link-copied-popover {
@@ -2327,82 +2321,6 @@ body.app-panel-open #app-shell-root .app-overlay {
   padding-right: 0.45rem;
 }
 
-.verse-number-commentary-actions {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  margin: 0.65rem 0 0;
-}
-
-.verse-number-commentary-btn {
-  border: 1px solid var(--border);
-  border-radius: 0.5rem;
-  background: var(--bar);
-  color: var(--fg);
-  padding: 0.35rem 0.6rem;
-  cursor: pointer;
-}
-
-.verse-number-commentary-btn:hover {
-  background: var(--bg);
-}
-
-.verse-number-commentary-group {
-  margin-top: 0.7rem;
-}
-
-.verse-number-commentary-note {
-  margin: 0.35rem 0 0;
-  padding: 0.55rem 0.65rem;
-  border: 1px solid var(--border);
-  border-radius: 0.55rem;
-  background: var(--bar);
-  color: var(--fg);
-  font-size: 0.9rem;
-  line-height: 1.35;
-  white-space: pre-wrap;
-}
-
-.verse-number-commentary-heading {
-  margin: 0;
-  color: var(--fg);
-  font-size: 0.9rem;
-  font-weight: 700;
-}
-
-.verse-number-commentary-instructions {
-  margin: 0.28rem 0 0;
-  color: var(--muted);
-  font-size: 0.82rem;
-  line-height: 1.35;
-}
-
-.verse-number-commentary-value {
-  margin: 0.35rem 0 0;
-  color: var(--fg);
-  font-size: 0.9rem;
-  line-height: 1.4;
-  white-space: pre-wrap;
-}
-
-.verse-number-commentary-textarea {
-  width: 100%;
-  margin-top: 0.35rem;
-  border: 1px solid var(--border);
-  border-radius: 0.5rem;
-  background: var(--bg);
-  color: var(--fg);
-  font: inherit;
-  font-size: 0.9rem;
-  padding: 0.5rem 0.55rem;
-  min-height: 4.2rem;
-  resize: vertical;
-}
-
-.verse-num.verse-num-has-commentary {
-  font-weight: 700;
-}
-
 #verse-link-copied-popover {
   padding: 0.35rem 0.6rem;
   border-radius: 999px;
@@ -2417,91 +2335,12 @@ body.app-panel-open #app-shell-root .app-overlay {
   function escHtml2(s2) {
     return s2.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   }
-  function escAttr(s2) {
-    return escHtml2(s2).replace(/'/g, "&#39;");
-  }
-  function rejectedDismissKey(commentaryId) {
-    return `${COMMENTARY_REJECTED_DISMISS_KEY_PREFIX}${commentaryId}`;
-  }
-  function isRejectedNoticeDismissed(commentaryId) {
-    if (dismissedRejectedNoticeIds.has(commentaryId)) return true;
-    try {
-      return localStorage.getItem(rejectedDismissKey(commentaryId)) === "1";
-    } catch {
-      return false;
-    }
-  }
-  function dismissRejectedNotice(commentaryId) {
-    dismissedRejectedNoticeIds.add(commentaryId);
-    try {
-      localStorage.setItem(rejectedDismissKey(commentaryId), "1");
-    } catch {
-    }
-  }
-  var COMMENTARY_FIELDS = [
-    {
-      key: "godAndPlan",
-      heading: "God and God's Plan",
-      instructions: "Give a short summary of what this verse or snippet illuminates about God and God's Plan and why that's important."
-    },
-    {
-      key: "examplesOfSuccess",
-      heading: "Examples of Success",
-      instructions: "Give a short list of examples of how people can succeed in this part of God's plan."
-    },
-    {
-      key: "memoryHelps",
-      heading: "Memory Helps",
-      instructions: "Give a short summary of how this concept can be taught or remembered, such as concepts in the text that can be used as metaphors."
-    },
-    {
-      key: "relatedTexts",
-      heading: "Related Texts",
-      instructions: "Give, if possible, references to a few texts that make this one more clear and a few texts that are more clear if you know this one."
-    }
-  ];
-  var EMPTY_COMMENTARY_ENTRY = {
-    godAndPlan: "",
-    examplesOfSuccess: "",
-    memoryHelps: "",
-    relatedTexts: ""
-  };
-  function getEmptyCommentaryEntry() {
-    return { ...EMPTY_COMMENTARY_ENTRY };
-  }
-  function normalizeCommentaryEntry(raw) {
-    const source = raw && typeof raw === "object" ? raw : {};
-    return {
-      godAndPlan: typeof source.godAndPlan === "string" ? source.godAndPlan : "",
-      examplesOfSuccess: typeof source.examplesOfSuccess === "string" ? source.examplesOfSuccess : "",
-      memoryHelps: typeof source.memoryHelps === "string" ? source.memoryHelps : "",
-      relatedTexts: typeof source.relatedTexts === "string" ? source.relatedTexts : ""
-    };
-  }
-  function hasCommentary(entry) {
-    return COMMENTARY_FIELDS.some((field2) => entry[field2.key].trim().length > 0);
-  }
-  function isModerator(auth) {
-    return Boolean(auth.authenticated && auth.roles?.includes("moderator"));
-  }
   function createVerseNumberPopoverModule(delegator) {
     let activeVerseLink = "";
     let activeVerseButton = null;
-    let activeContext = null;
-    let activeRejectionNoticeId = "";
-    let commentaryEditing = false;
     let manualPopoverPosition = null;
-    let authState = { authenticated: false };
     let copyToastTimer = 0;
     const disposers = [];
-    async function fetchJson(url, init) {
-      const response = await fetch(url, init);
-      const data = await response.json();
-      if (!response.ok) {
-        throw new Error(data.error || `Request failed: ${response.status}`);
-      }
-      return data;
-    }
     function injectOnce2() {
       if (!document.getElementById(STYLE_ID)) {
         const style = document.createElement("style");
@@ -2537,8 +2376,7 @@ body.app-panel-open #app-shell-root .app-overlay {
         book,
         chapter,
         title: book && chapter ? `${book} ${chapter}:${verse}` : `Verse ${verse}`,
-        link: url.toString(),
-        commentaryId: book && chapter ? `${book}|${chapter}|${verse}` : `${url.pathname}|${verse}`
+        link: url.toString()
       };
     }
     function positionPopover(popover, anchor, preferAbove = false) {
@@ -2612,143 +2450,24 @@ body.app-panel-open #app-shell-root .app-overlay {
         }
       }, 1200);
     }
-    function buildCommentaryViewHtml(entry, includeEditButton) {
-      const sections = COMMENTARY_FIELDS.flatMap((field2) => {
-        const value = entry[field2.key].trim();
-        if (!value) return [];
-        return [`<section class="verse-number-commentary-group"><h4 class="verse-number-commentary-heading">${escHtml2(field2.heading)}</h4><p class="verse-number-commentary-value">${escHtml2(value)}</p></section>`];
-      }).join("");
-      const actions = includeEditButton ? `<div class="verse-number-commentary-actions"><button type="button" id="${COMMENTARY_EDIT_BTN_ID}" class="verse-number-commentary-btn">Edit</button></div>` : "";
-      return `<div class="verse-number-popover-content">${sections}${actions}</div>`;
-    }
-    function buildCommentaryEditHtml(entry) {
-      const sections = COMMENTARY_FIELDS.map((field2) => {
-        const instructionsHtml = field2.instructions ? `<p class="verse-number-commentary-instructions">${escHtml2(field2.instructions)}</p>` : "";
-        return `<section class="verse-number-commentary-group"><h4 class="verse-number-commentary-heading">${escHtml2(field2.heading)}</h4>${instructionsHtml}<textarea class="verse-number-commentary-textarea" data-commentary-key="${escAttr(field2.key)}">${escHtml2(entry[field2.key])}</textarea></section>`;
-      }).join("");
-      return `<div class="verse-number-popover-content">${sections}<div class="verse-number-commentary-actions"><button type="button" id="${COMMENTARY_SAVE_BTN_ID}" class="verse-number-commentary-btn">Save</button><button type="button" id="${COMMENTARY_CANCEL_BTN_ID}" class="verse-number-commentary-btn">Cancel</button></div></div>`;
-    }
-    function buildStatusNotice(status, rejectionNoticeId, moderationNotes) {
-      if (status === "pending") {
-        return '<p class="verse-number-popover-body">Your saved commentary is pending moderation. Public display uses approved content only.</p>';
-      }
-      if (status === "rejected") {
-        if (isRejectedNoticeDismissed(rejectionNoticeId)) return "";
-        const note = moderationNotes.trim() ? moderationNotes.trim() : "No moderation notes were provided.";
-        return `<div class="verse-number-commentary-note"><strong>Rejected:</strong> ${escHtml2(note)}<div class="verse-number-commentary-actions"><button type="button" id="${COMMENTARY_REJECTED_DISMISS_BTN_ID}" class="verse-number-commentary-btn">Dismiss</button></div></div>`;
-      }
-      return "";
-    }
-    function buildPublicEmptyHtml() {
-      return '<p class="verse-number-popover-body">More content is expected here in the future.</p>';
-    }
-    function parseCommentaryForm(popover) {
-      const out = getEmptyCommentaryEntry();
-      popover.querySelectorAll("textarea[data-commentary-key]").forEach((textarea) => {
-        const key = textarea.dataset.commentaryKey;
-        if (!key || !(key in out)) return;
-        out[key] = textarea.value.trim();
-      });
-      return out;
-    }
-    async function loadVerseCommentary(context) {
-      const query = new URLSearchParams({ book: context.book, chapter: context.chapter, verse: context.verse }).toString();
-      const payload = await fetchJson(`/api/verse-commentary?${query}`);
-      return {
-        approved: payload.approved && payload.approved.entry ? {
-          entry: normalizeCommentaryEntry(payload.approved.entry),
-          status: payload.approved.status || "approved",
-          moderationNotes: typeof payload.approved.moderationNotes === "string" ? payload.approved.moderationNotes : "",
-          updatedAt: Number(payload.approved.updatedAt || 0) || 0
-        } : null,
-        mine: payload.mine && payload.mine.entry ? {
-          entry: normalizeCommentaryEntry(payload.mine.entry),
-          status: payload.mine.status || "",
-          moderationNotes: typeof payload.mine.moderationNotes === "string" ? payload.mine.moderationNotes : "",
-          updatedAt: Number(payload.mine.updatedAt || 0) || 0
-        } : null,
-        canEdit: Boolean(payload.canEdit)
-      };
-    }
-    async function syncVerseCommentaryMarkers() {
-      const main = qs4("main.chapter-page");
-      const book = main?.dataset.book || "";
-      const chapter = main?.dataset.chapter || "";
-      if (!book || !chapter) {
-        document.querySelectorAll("button.verse-num.verse-num-has-commentary").forEach((button) => {
-          button.classList.remove("verse-num-has-commentary");
-        });
-        return;
-      }
-      try {
-        const query = new URLSearchParams({ book, chapter }).toString();
-        const payload = await fetchJson(`/api/verse-commentary/chapter?${query}`);
-        const visibleVerses = /* @__PURE__ */ new Set([
-          ...Array.isArray(payload.approvedVerses) ? payload.approvedVerses : [],
-          ...authState.authenticated && Array.isArray(payload.mineVerses) ? payload.mineVerses : []
-        ]);
-        document.querySelectorAll("button.verse-num").forEach((button) => {
-          const row = button.closest(".snippet-row");
-          const verse = row?.id || button.textContent?.trim() || "";
-          button.classList.toggle("verse-num-has-commentary", Boolean(verse && visibleVerses.has(verse)));
-        });
-      } catch {
-        document.querySelectorAll("button.verse-num.verse-num-has-commentary").forEach((button) => {
-          button.classList.remove("verse-num-has-commentary");
-        });
-      }
-    }
-    async function renderVersePopover(button, options) {
+    function renderVersePopover(button) {
       const popover = qs4(`#${POPOVER_ID}`);
       if (!popover) return;
       const context = getVerseContext(button);
       if (!context) return;
-      if (!options?.forceRefresh && popover.matches(":popover-open") && activeVerseLink === context.link) {
+      if (popover.matches(":popover-open") && activeVerseLink === context.link) {
         popover.hidePopover();
         activeVerseButton = null;
-        activeContext = null;
-        commentaryEditing = false;
         return;
       }
       activeVerseLink = context.link;
       activeVerseButton = button;
-      activeContext = context;
-      const header = `<div class="verse-number-popover-header"><div class="verse-number-popover-title">${escHtml2(context.title)}</div></div><div class="verse-number-popover-actions"><button type="button" class="verse-number-popover-link-btn" data-verse-copy-link="${escHtml2(context.link)}">Link</button></div>`;
-      popover.innerHTML = `${header}<div class="verse-number-popover-content"><p class="verse-number-popover-body">Loading commentary...</p></div>`;
+      popover.innerHTML = `<div class="verse-number-popover-header"><div class="verse-number-popover-title">${escHtml2(context.title)}</div></div><div class="verse-number-popover-actions"><button type="button" class="verse-number-popover-link-btn" data-verse-copy-link="${escHtml2(context.link)}">Link</button></div>`;
       if (popover.matches(":popover-open")) {
         popover.hidePopover();
       }
       popover.showPopover();
       positionVersePopover(popover, button);
-      try {
-        const payload = await loadVerseCommentary(context);
-        if (activeVerseLink !== context.link || activeVerseButton !== button) return;
-        const approvedEntry = payload.approved?.entry || getEmptyCommentaryEntry();
-        const mineEntry = payload.mine?.entry || getEmptyCommentaryEntry();
-        const mineStatus = payload.mine?.status || "";
-        const mineUpdatedAt = payload.mine?.updatedAt || 0;
-        const rejectionNoticeId = `${context.commentaryId}:${mineUpdatedAt}`;
-        activeRejectionNoticeId = rejectionNoticeId;
-        const showRejectedDraft = mineStatus === "rejected" && Boolean(payload.mine?.entry) && !isRejectedNoticeDismissed(rejectionNoticeId);
-        const visibleEntry = showRejectedDraft ? mineEntry : approvedEntry;
-        const editEntry = payload.mine?.entry ? mineEntry : approvedEntry;
-        const moderator = isModerator(authState);
-        let body = "";
-        if (!moderator) {
-          body = payload.approved && hasCommentary(payload.approved.entry) ? buildCommentaryViewHtml(payload.approved.entry, false) : buildPublicEmptyHtml();
-        } else if (commentaryEditing) {
-          body = buildCommentaryEditHtml(editEntry);
-        } else {
-          body = `${buildCommentaryViewHtml(visibleEntry, true)}${buildStatusNotice(mineStatus, rejectionNoticeId, payload.mine?.moderationNotes || "")}`;
-        }
-        button.classList.toggle("verse-num-has-commentary", hasCommentary(payload.approved?.entry || payload.mine?.entry || getEmptyCommentaryEntry()));
-        popover.innerHTML = `${header}${body}`;
-        positionVersePopover(popover, button);
-      } catch (error) {
-        if (activeVerseLink !== context.link || activeVerseButton !== button) return;
-        popover.innerHTML = `${header}<div class="verse-number-popover-content"><p class="verse-number-popover-body">${escHtml2(error instanceof Error ? error.message : "Could not load commentary")}</p></div>`;
-        positionVersePopover(popover, button);
-      }
     }
     return {
       id: "verse-number-popover",
@@ -2799,7 +2518,7 @@ body.app-panel-open #app-shell-root .app-overlay {
             handle(button, event) {
               event.preventDefault();
               manualPopoverPosition = null;
-              void renderVersePopover(button);
+              renderVersePopover(button);
             }
           })
         );
@@ -2816,95 +2535,6 @@ body.app-panel-open #app-shell-root .app-overlay {
             }
           })
         );
-        disposers.push(
-          delegator.registerSublistener({
-            eventName: "click",
-            tagName: "BUTTON",
-            selector: `#${COMMENTARY_REJECTED_DISMISS_BTN_ID}`,
-            handle(_button, event) {
-              event.preventDefault();
-              if (!activeContext || !activeVerseButton) return;
-              dismissRejectedNotice(activeRejectionNoticeId || activeContext.commentaryId);
-              void renderVersePopover(activeVerseButton, { forceRefresh: true });
-            }
-          })
-        );
-        disposers.push(
-          delegator.registerSublistener({
-            eventName: "click",
-            tagName: "BUTTON",
-            selector: `#${COMMENTARY_EDIT_BTN_ID}`,
-            handle(_button, event) {
-              event.preventDefault();
-              if (!activeVerseButton) return;
-              commentaryEditing = true;
-              void renderVersePopover(activeVerseButton, { forceRefresh: true });
-            }
-          })
-        );
-        disposers.push(
-          delegator.registerSublistener({
-            eventName: "click",
-            tagName: "BUTTON",
-            selector: `#${COMMENTARY_CANCEL_BTN_ID}`,
-            handle(_button, event) {
-              event.preventDefault();
-              if (!activeVerseButton) return;
-              commentaryEditing = false;
-              void renderVersePopover(activeVerseButton, { forceRefresh: true });
-            }
-          })
-        );
-        disposers.push(
-          delegator.registerSublistener({
-            eventName: "click",
-            tagName: "BUTTON",
-            selector: `#${COMMENTARY_SAVE_BTN_ID}`,
-            handle(_button, event) {
-              event.preventDefault();
-              const popover = qs4(`#${POPOVER_ID}`);
-              if (!popover || !activeContext || !activeVerseButton) return;
-              const entry = parseCommentaryForm(popover);
-              void fetchJson(`/api/verse-commentary`, {
-                method: "POST",
-                headers: { "Content-Type": "application/json" },
-                body: JSON.stringify({
-                  book: activeContext.book,
-                  chapter: activeContext.chapter,
-                  verse: activeContext.verse,
-                  entry
-                })
-              }).then(() => {
-                commentaryEditing = false;
-                void syncVerseCommentaryMarkers();
-                void renderVersePopover(activeVerseButton, { forceRefresh: true });
-              }).catch((error) => {
-                const body = popover.querySelector(".verse-number-popover-body");
-                if (body) {
-                  body.textContent = error instanceof Error ? error.message : "Could not save commentary";
-                }
-              });
-            }
-          })
-        );
-        const onAuthChanged = (event) => {
-          const detail = event.detail;
-          authState = {
-            authenticated: Boolean(detail?.authenticated),
-            userId: typeof detail?.userId === "string" ? detail.userId : void 0,
-            email: typeof detail?.email === "string" ? detail.email : void 0,
-            roles: Array.isArray(detail?.roles) ? detail.roles.filter((role) => typeof role === "string") : []
-          };
-          void syncVerseCommentaryMarkers();
-          if (activeVerseButton && qs4(`#${POPOVER_ID}`)?.matches(":popover-open") && !commentaryEditing) {
-            void renderVersePopover(activeVerseButton, { forceRefresh: true });
-          }
-        };
-        window.addEventListener("servewell-auth-changed", onAuthChanged);
-        disposers.push(() => window.removeEventListener("servewell-auth-changed", onAuthChanged));
-        window.setTimeout(() => {
-          void syncVerseCommentaryMarkers();
-        }, 0);
       },
       deactivate() {
         this.active = false;
@@ -2919,8 +2549,6 @@ body.app-panel-open #app-shell-root .app-overlay {
         }
         activeVerseLink = "";
         activeVerseButton = null;
-        activeContext = null;
-        commentaryEditing = false;
         manualPopoverPosition = null;
       }
     };
@@ -6191,7 +5819,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     const input = el("input", { type: "checkbox", name, checked });
     return { row: el("label", { className: "note-check" }, input, el("span", {}, label)), input };
   }
-  function createNoteForm({ initial = {}, allowExisting = false, moderator = false, review = false, onSubmit }) {
+  function createNoteForm({ initial = {}, allowExisting = false, moderator = false, review = false, submitLabel, hours: firstHours = "24", onSubmit }) {
     const existing = checkbox("Use existing note page", "useExisting");
     const existingLink = el("input", { type: "text", name: "existing", placeholder: "https://notes.servewell.net/\u2026", autocomplete: "off" });
     const existingField = field("Link to the note page", existingLink);
@@ -6208,7 +5836,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     const stances = el("fieldset", { className: "note-stance-choices" }, neither.row, correction.row, agreement.row);
     stances.setAttribute("aria-label", "Correction or agreement");
     const submit = checkbox("I contribute this content to the public domain (waiving copyright) and submit for moderation to publish and possibly modify it", "submit", initial.submit ?? SUBMIT_CHECKED_AT_FIRST);
-    const hours = el("input", { type: "number", name: "autoApproveHours", min: "0", max: "720", step: "1", value: "24" });
+    const hours = el("input", { type: "number", name: "autoApproveHours", min: "0", max: "720", step: "1", value: firstHours });
     const hoursRow = el("label", { className: "note-check" }, el("span", {}, "Auto-approve in "), hours, el("span", {}, " hours (0 = now)"));
     const status = el("p", { className: "note-form-status" });
     status.setAttribute("role", "status");
@@ -6231,7 +5859,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
       newNote.hidden = existing.input.checked;
       submit.row.hidden = existing.input.checked;
       hoursRow.hidden = !existing.input.checked && !submit.input.checked;
-      button.textContent = existing.input.checked || submit.input.checked ? "Submit" : "Save draft";
+      button.textContent = submitLabel ?? (existing.input.checked || submit.input.checked ? "Submit" : "Save draft");
     };
     existing.input.addEventListener("change", sync);
     submit.input.addEventListener("change", sync);
@@ -6250,6 +5878,11 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
       event.preventDefault();
       const values = read();
       const missing = values.existing !== void 0 ? values.existing ? null : existingLink : !values.body ? body : !values.linkText ? linkText : null;
+      if (!missing && submitLabel && !values.submit) {
+        status.textContent = "Check the box to contribute your text to the public domain.";
+        submit.input.focus();
+        return;
+      }
       if (missing) {
         status.textContent = missing === existingLink ? "Enter the link to the note page." : missing === body ? "Write the note first." : "Link text is required.";
         missing.focus();
@@ -6524,6 +6157,92 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
       mark();
       wordElements().find((word) => chosen.has(wordId(word) ?? ""))?.scrollIntoView({ block: "center" });
     }
+    let changeButton = null;
+    const readPublished = () => notesRequest(`/api/my/notes/${encodeURIComponent(notePage().dataset.notePage)}/published`);
+    async function labelChangeButton() {
+      if (!changeButton || !signedIn) return;
+      try {
+        const { mine, moderator: canChange } = await readPublished();
+        changeButton.textContent = mine || canChange ? "Change this note" : "Suggest an improvement";
+      } catch {
+      }
+    }
+    async function changePublished() {
+      if (!signedIn) {
+        openPanel([]);
+        return;
+      }
+      let published2;
+      try {
+        published2 = await readPublished();
+      } catch (error) {
+        alert(error instanceof Error ? error.message : "Could not load the note.");
+        return;
+      }
+      const { note, pending, mine, moderator: canChange } = published2;
+      if (mine && !canChange) {
+        location.href = draftHref(note.slug);
+        return;
+      }
+      panel?.close();
+      const unsaved2 = unsavedCopy(`published-${note.id}`);
+      const content = el("div", { className: "note-panel-content" });
+      const closeButton = el("button", { type: "button", className: "note-panel-close" }, "Close");
+      closeButton.setAttribute("aria-label", "Close the note form");
+      const title = canChange ? "Change Note" : "Suggest an Improvement";
+      const aside = el("aside", { id: PANEL_ID, className: "note-panel" }, el("div", { className: "note-panel-head" }, el("strong", {}, title), closeButton), content);
+      aside.setAttribute("aria-label", title);
+      const close = () => {
+        unsaved2.forget();
+        aside.remove();
+        document.documentElement.classList.remove("note-panel-open");
+        panel = null;
+      };
+      panel = { close, selecting: false, toggle() {
+      } };
+      closeButton.addEventListener("click", close);
+      if (canChange && pending) {
+        addTo(content, el(
+          "p",
+          {},
+          "This note has changes that are waiting for a moderator. ",
+          el("a", { href: siteHref(`/my/note-moderation/?note=${encodeURIComponent(note.id)}`) }, "Review them first"),
+          "."
+        ));
+      } else {
+        addTo(content, el("p", { className: "note-panel-hint" }, canChange ? "Your change is published right away, or after the hours you choose." : "A moderator reads your suggestion and may change the note to match it."));
+        const { form, read } = createNoteForm({
+          moderator: canChange,
+          initial: unsaved2.load() ?? note,
+          submitLabel: canChange ? "Publish changes" : "Send suggestion",
+          hours: "0",
+          onSubmit: async (values) => {
+            if (canChange) {
+              await notesRequest(`/api/moderation/notes/${encodeURIComponent(note.id)}`, "POST", {
+                decision: "edit",
+                revision: note.revision,
+                linkText: values.linkText,
+                body: values.body,
+                tags: values.tags,
+                correction: values.correction,
+                agreement: values.agreement,
+                hours: values.autoApproveHours
+              });
+            } else {
+              await notesRequest(`/api/my/notes/${encodeURIComponent(note.id)}/suggest`, "POST", { ...values, consent: values.submit });
+            }
+            unsaved2.forget();
+            content.replaceChildren(el("p", {}, canChange ? values.autoApproveHours === "0" ? "Published. Reload the page to see it." : "The change will be published automatically." : "Thank you. Your suggestion was sent to the moderators."));
+          }
+        });
+        const remember = () => unsaved2.save(read());
+        form.addEventListener("input", remember);
+        form.addEventListener("change", remember);
+        addTo(content, form);
+      }
+      addTo(document.body, aside);
+      document.documentElement.classList.add("note-panel-open");
+    }
     async function restoreUnsaved() {
       if (!signedIn || panel) return;
       const kept = unsaved.load();
@@ -6559,14 +6278,17 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
         });
         const legal = notePage()?.querySelector(".note-legal");
         if (legal) {
-          const suggest = el("button", { type: "button", className: "note-suggest" }, "Suggest an improvement");
-          suggest.addEventListener("click", () => openPanel([], void 0, { correction: true }));
-          legal.insertAdjacentElement("afterend", suggest);
-          disposers.push(() => suggest.remove());
+          changeButton = el("button", { type: "button", className: "note-suggest" }, "Suggest an improvement");
+          changeButton.addEventListener("click", () => void changePublished());
+          legal.insertAdjacentElement("afterend", changeButton);
+          disposers.push(() => {
+            changeButton?.remove();
+            changeButton = null;
+          });
         }
         void loadPublic();
         let user = null;
-        const refresh = () => loadOwn().then(openRequestedNote).then(restoreUnsaved);
+        const refresh = () => loadOwn().then(openRequestedNote).then(restoreUnsaved).then(labelChangeButton);
         const onAuth = (event) => {
           const detail = event.detail;
           const next = detail?.authenticated ? String(detail.userId) : null;

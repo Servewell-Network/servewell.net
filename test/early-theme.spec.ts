@@ -36,7 +36,7 @@ function run(cookie: string, stored: string | null) {
 describe('theme applied before a page is drawn', () => {
   it('is loaded in the head of every standalone page', () => {
     const pages = pagesWithAppShell('public');
-    expect(pages.length).toBeGreaterThan(10);
+    expect(pages.length).toBeGreaterThan(5);
     const missing = pages.filter((file) => !fs.readFileSync(file, 'utf8').split('</head>')[0].includes(TAG));
     expect(missing).toEqual([]);
   });

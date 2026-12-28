@@ -11,7 +11,6 @@
     main { max-width: 62rem; margin: 0 auto; }
     h1 { margin-top: 0; }
     section { border-top: 1px solid var(--border, #d5dce2); padding: 1rem 0; }
-    .processed-link { color: var(--fg, #171717); opacity: .7; }
     .queue-list { display: grid; gap: .75rem; margin-top: 1rem; }
     .queue-card { border: 1px solid var(--border, #d5dce2); border-radius: 6px; padding: .8rem 1rem; background: var(--panel, #fff); }
     .queue-link { color: var(--fg, #171717); font-weight: 700; text-decoration: none; }
@@ -33,7 +32,6 @@
 <body>
   <main>
     <h1>Moderator Page</h1>
-    <p><a class="processed-link" href="/moderation-processed">View processed items</a></p>
 
     <section id="ambassador-requests-section" hidden>
       <h2>Ambassador access requests</h2>
@@ -62,11 +60,6 @@
       <p><a href="/my/note-moderation/">Review notes on words</a></p>
     </section>
 
-    <section>
-      <h2>Verse Commentary</h2>
-      <div id="moderation-status" class="queue-status">Loading moderation queue...</div>
-      <div id="moderation-list" class="queue-list" hidden></div>
-    </section>
   </main>
   <script>
     (() => {
@@ -170,7 +163,6 @@
     })();
   </script>
   <script src="/js/servewell-app-shell.js"></script>
-  <script src="/js/moderation-list.js"></script>
   <script src="/js/suggestion-queue.js"></script>
 </body>
 </html>

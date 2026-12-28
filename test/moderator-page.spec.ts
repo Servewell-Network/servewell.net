@@ -12,7 +12,7 @@ describe('Moderator Page', () => {
     expect(html).toContain('name="email"');
     expect(html).toContain('name="grantAmbassador"');
     expect(html).toContain('/api/moderation/ambassador-invitations');
-    expect(html).toContain('href="/moderation-processed"');
+    expect(html).not.toContain('Verse Commentary');
   });
 
   it('contains valid inline JavaScript and keeps invitation controls hidden until moderator auth resolves', () => {
@@ -39,7 +39,7 @@ describe('Moderator Page', () => {
   });
 
   it('uses the canonical route in navigation, notifications, and the preview', () => {
-    for (const file of ['public/moderate-verse-commentary.html', 'public/moderation-processed.html', 'public/js/moderation-item.js', 'src/index.ts', 'public/visual-test-preview.html']) {
+    for (const file of ['src/index.ts', 'public/visual-test-preview.html']) {
       const source = readFileSync(file, 'utf8');
       expect(source, file).not.toContain('/list-to-moderate');
       expect(source, file).toContain('/moderator-page');
