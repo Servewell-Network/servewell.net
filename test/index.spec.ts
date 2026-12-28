@@ -2521,6 +2521,17 @@ describe('servewell worker', () => {
 		expect((await workerFetch('/api/moderation/count')).status).toBe(401);
 	});
 
+	it('lets the notes and words sites check the session, but no other site', async () => {
+		const notes = await workerFetch('/api/auth/me', { headers: { Origin: 'https://notes.servewell.net' } });
+		expect(notes.headers.get('Access-Control-Allow-Origin')).toBe('https://notes.servewell.net');
+		expect(notes.headers.get('Access-Control-Allow-Credentials')).toBe('true');
+		const preflight = await workerFetch('/api/auth/logout', { method: 'OPTIONS', headers: { Origin: 'https://words.servewell.net' } });
+		expect(preflight.status).toBe(204);
+		expect(preflight.headers.get('Access-Control-Allow-Origin')).toBe('https://words.servewell.net');
+		const other = await workerFetch('/api/auth/me', { headers: { Origin: 'https://example.com' } });
+		expect(other.headers.get('Access-Control-Allow-Origin')).toBeNull();
+	});
+
 	it('logout is idempotent', async () => {
 		const response = await workerFetch('/api/auth/logout', { method: 'POST' });
 		expect(response.status).toBe(200);

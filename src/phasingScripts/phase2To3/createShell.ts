@@ -965,7 +965,7 @@ body.app-panel-open #app-shell-root .app-overlay {
     }
     const revision = authRevision;
     try {
-      const response = await fetch('/api/my/notifications', { headers: { Accept: 'application/json' } });
+      const response = await fetch(siteHref('/api/my/notifications'), { credentials: 'include', headers: { Accept: 'application/json' } });
       if (!response.ok) throw new Error('Could not load notifications');
       const data = await response.json() as { count?: unknown };
       if (revision !== authRevision || authStatus !== 'confirmed') return;
@@ -985,7 +985,7 @@ body.app-panel-open #app-shell-root .app-overlay {
 
     const revision = authRevision;
     try {
-      const response = await fetch('/api/moderation/count', {
+      const response = await fetch(siteHref('/api/moderation/count'), { credentials: 'include',
         headers: { Accept: 'application/json' }
       });
       if (!response.ok) throw new Error('Could not load moderation queue');
@@ -1041,7 +1041,7 @@ body.app-panel-open #app-shell-root .app-overlay {
     authStatus = 'pending';
     syncAuthUi();
     try {
-      const response = await fetch('/api/auth/me', {
+      const response = await fetch(siteHref('/api/auth/me'), { credentials: 'include',
         headers: { Accept: 'application/json' }, cache: 'no-store'
       });
       if (response.status === 401 || response.status === 403) {
@@ -1083,7 +1083,7 @@ body.app-panel-open #app-shell-root .app-overlay {
       authSubmit.textContent = 'Sending...';
     }
 
-    const response = await fetch('/api/auth/request-link', {
+    const response = await fetch(siteHref('/api/auth/request-link'), { credentials: 'include',
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ email })
@@ -1104,7 +1104,7 @@ body.app-panel-open #app-shell-root .app-overlay {
   }
 
   async function signOut() {
-    const response = await fetch('/api/auth/logout', {
+    const response = await fetch(siteHref('/api/auth/logout'), { credentials: 'include',
       method: 'POST',
       headers: { 'Content-Type': 'application/json' }
     });
@@ -1263,7 +1263,7 @@ body.app-panel-open #app-shell-root .app-overlay {
     }
 
     try {
-      const response = await fetch('/api/suggestions', {
+      const response = await fetch(siteHref('/api/suggestions'), { credentials: 'include',
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ title, description, submitterName, categories, notifyMe })

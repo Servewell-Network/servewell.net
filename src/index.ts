@@ -20,6 +20,7 @@ import { handleSiteReview, recordSiteHistory } from './siteReview';
 import { notesPage } from './notes/privateNotesPage';
 import { handleNotesApi, isNotesApi } from './notes/notesApi';
 import { previewNotes, runNotesSchedule } from './notes/notesPublish';
+import { NOTES_SITE } from './notes/notePage';
 
 type AuthDbEnv = Env & {
 	AUTH_DB?: D1Database;
@@ -190,223 +191,28 @@ const TABLES_SQL = [
 	`CREATE INDEX IF NOT EXISTS idx_pending_notifications_unsent ON pending_notifications(sent_at, created_at)`
 ];
 
+// The app shell's account menu also runs on the notes and words sites, and asks these of servewell.net
+// with the reader's own session.
+const SHARED_SITES = new Set([NOTES_SITE, 'https://words.servewell.net']);
+const SHARED_API = new Set(['/api/auth/me', '/api/auth/request-link', '/api/auth/logout', '/api/my/notifications', '/api/moderation/count', '/api/suggestions']);
+
+async function withSharedSites(request: Request, url: URL, route: () => Promise<Response>): Promise<Response> {
+	const origin = request.headers.get('Origin') ?? '';
+	if (!SHARED_API.has(url.pathname) || !SHARED_SITES.has(origin)) return route();
+	const cors = { 'Access-Control-Allow-Origin': origin, 'Access-Control-Allow-Credentials': 'true', Vary: 'Origin' };
+	if (request.method === 'OPTIONS') {
+		return new Response(null, { status: 204, headers: { ...cors, 'Access-Control-Allow-Methods': 'GET, POST', 'Access-Control-Allow-Headers': 'Content-Type', 'Access-Control-Max-Age': '86400' } });
+	}
+	const response = await route();
+	const shared = new Response(response.body, response);
+	for (const [name, value] of Object.entries(cors)) shared.headers.set(name, value);
+	return shared;
+}
+
 export default {
 	async fetch(request, env, ctx): Promise<Response> {
 		const url = new URL(request.url);
-		const method = request.method;
-		if (method === 'GET' && url.pathname === '/form-templates/contact/latest') {
-			return new Response(null, { status: 302, headers: { Location: '/form-templates/contact/v1', 'Cache-Control': 'public, no-cache' } });
-		}
-		if (method === 'GET' && url.pathname === '/form-templates/contact/v1') {
-			const template = getFormTemplate('contact', 1);
-			if (!template) return new Response('Not found', { status: 404 });
-			return new Response(publicContactTemplatePage(template.fields, template.version), { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'public, max-age=31536000, immutable' } });
-		}
-		if (url.pathname === '/my' || url.pathname.startsWith('/my/')) {
-			return handlePrivateArea(request, env as AuthDbEnv, url);
-		}
-		if (isNotesApi(url.pathname)) {
-			return handleNotesApi(request, env, url, async () => {
-				const user = await requireAuthUser(request, env as AuthDbEnv);
-				return user && { userId: user.id, moderator: (await getUserRoles(env.AUTH_DB, user.id)).includes('moderator') };
-			});
-		}
-		if (url.pathname.startsWith('/notes-preview/') && ['localhost', '127.0.0.1'].includes(url.hostname)) return previewNotes(env, url);
-		if (method === 'GET' && url.pathname === '/api/site-review') return handleSiteReview(request, env as AuthDbEnv, url);
-		if (url.pathname === '/api/my' || url.pathname.startsWith('/api/my/')) {
-			const user = await requireAuthUser(request, env as AuthDbEnv);
-			if (user && (url.pathname === '/api/my/contacts' || url.pathname.startsWith('/api/my/contacts/'))) {
-				const writing = !['GET', 'HEAD', 'OPTIONS'].includes(method);
-				const initializing = url.pathname === '/api/my/contacts' && method === 'POST';
-				const exporting = url.pathname === '/api/my/contacts/export.csv' && method === 'GET';
-				const expectedOwner = request.headers.get('X-Contacts-Owner');
-				const expectedList = request.headers.get('X-Contacts-List');
-				const headers = { 'Cache-Control': 'private, no-store' };
-				if ((writing || exporting) && (!expectedOwner || (!initializing && !expectedList))) {
-					return jsonResponse({ error: { code: 'IDENTITY_REQUIRED', message: 'Contacts identity required' } }, 428, headers);
-				}
-				if (expectedOwner && expectedOwner !== user.id) {
-					return jsonResponse({ error: { code: 'IDENTITY_CHANGED', message: 'Contacts account changed' } }, 409, headers);
-				}
-				if (expectedList) {
-					if (!env.AUTH_DB) return jsonResponse({ error: { code: 'UNAVAILABLE', message: 'Service unavailable' } }, 503, headers);
-					const list = await env.AUTH_DB.prepare('SELECT id FROM contact_lists WHERE owner_user_id = ?').bind(user.id).first<{ id: string }>();
-					if (!list || list.id !== expectedList) return jsonResponse({ error: { code: 'IDENTITY_CHANGED', message: 'Contacts list changed' } }, list ? 409 : 404, headers);
-				}
-			}
-			if (user && url.pathname === '/api/my/notifications' && method === 'GET') {
-				return handleGetMyNotifications(request, env as AuthDbEnv, user);
-			}
-			const myNotificationMatch = /^\/api\/my\/notifications\/([^/]+)$/.exec(url.pathname);
-			if (user && myNotificationMatch && method === 'DELETE') {
-				return handleDismissMyNotification(request, env as AuthDbEnv, user, myNotificationMatch[1]);
-			}
-			if (user && url.pathname === '/api/my/ambassador-requests' && method === 'POST') {
-				return handleAmbassadorAccessRequest(request, env as AuthDbEnv, user, url);
-			}
-			if (user && env.AUTH_DB && url.pathname === '/api/my/contacts/revision' && method === 'GET') {
-				const revision = await env.AUTH_DB.prepare('SELECT id, list_revision AS listRevision FROM contact_lists WHERE owner_user_id = ?').bind(user.id).first();
-				return revision
-					? jsonResponse(revision, 200, { 'Cache-Control': 'private, no-store' })
-					: jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, { 'Cache-Control': 'private, no-store' });
-			}
-			if (user && env.AUTH_DB && url.pathname === '/api/my/contacts/notes' && method === 'GET') {
-				const notes = await readContactPopoverNotes(env.AUTH_DB, user.id);
-				return await userHasContactsList(env.AUTH_DB, user.id)
-					? jsonResponse(notes, 200, { 'Cache-Control': 'private, no-store' })
-					: jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, { 'Cache-Control': 'private, no-store' });
-			}
-			if (user && env.AUTH_DB && url.pathname === '/api/my/contacts/trash' && method === 'GET') {
-				const trash = await readContactTrash(env.AUTH_DB, user.id);
-				const roles = await getUserRoles(env.AUTH_DB, user.id);
-				return roles.includes('ambassador') || await userHasContactsList(env.AUTH_DB, user.id)
-					? jsonResponse(trash, 200, { 'Cache-Control': 'private, no-store' })
-					: jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, { 'Cache-Control': 'private, no-store' });
-			}
-			if (user && url.pathname === '/api/my/contacts/notes' && method === 'POST') {
-				return handleContactPopoverNoteCreate(request, env as AuthDbEnv, user);
-			}
-			if (user && url.pathname === '/api/my/contacts/note-references/backfill' && method === 'POST') {
-				return handleContactNoteReferencesBackfill(request, env as AuthDbEnv, user);
-			}
-			const popoverNoteMatch = /^\/api\/my\/contacts\/notes\/([^/]+)$/.exec(url.pathname);
-			if (user && popoverNoteMatch && method === 'PUT') {
-				return handleContactPopoverNoteUpdate(request, env as AuthDbEnv, user, popoverNoteMatch[1]);
-			}
-			if (user && popoverNoteMatch && method === 'DELETE') {
-				return handleContactPopoverNoteDelete(request, env as AuthDbEnv, user, popoverNoteMatch[1]);
-			}
-			if (user && env.AUTH_DB && url.pathname === '/api/my/contacts' && method === 'GET') {
-				const snapshot = await readContactsSnapshot(env.AUTH_DB, user.id);
-				return snapshot
-					? jsonResponse(snapshot, 200, { 'Cache-Control': 'private, no-store' })
-					: jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, { 'Cache-Control': 'private, no-store' });
-			}
-			if (user && url.pathname === '/api/my/contacts/export.csv' && method === 'GET') {
-				const exported = await readContactsExport(env.AUTH_DB, user.id);
-				if (!exported) return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, { 'Cache-Control': 'private, no-store' });
-				return new Response(exported.csv, {
-					status: 200,
-					headers: {
-						'Cache-Control': 'private, no-store',
-						'Content-Type': 'text/csv; charset=utf-8',
-						'Content-Disposition': 'attachment; filename="contacts.csv"'
-					}
-				});
-			}
-			if (user && url.pathname === '/api/my/contacts/import' && method === 'POST') {
-				return handleContactImport(request, env as AuthDbEnv, user);
-			}
-			if (user && url.pathname === '/api/my/contacts/contact' && method === 'POST') {
-				return handleContactCreate(request, env as AuthDbEnv, user);
-			}
-			const reservationMatch = /^\/api\/my\/contacts\/contact\/([^/]+)\/reservation$/.exec(url.pathname);
-			if (user && reservationMatch && ['POST', 'PUT', 'DELETE'].includes(method)) {
-				return handleContactReservation(request, env as AuthDbEnv, user, reservationMatch[1]);
-			}
-			const friendCreateMatch = /^\/api\/my\/contacts\/contact\/([^/]+)\/friends$/.exec(url.pathname);
-			if (user && friendCreateMatch && method === 'POST') {
-				return handleFriendContactCreate(request, env as AuthDbEnv, user, friendCreateMatch[1]);
-			}
-			if (user && friendCreateMatch && method === 'PUT') {
-				return handleContactFriendsReplace(request, env as AuthDbEnv, user, friendCreateMatch[1]);
-			}
-			const contactGroupsMatch = /^\/api\/my\/contacts\/contact\/([^/]+)\/groups$/.exec(url.pathname);
-			if (user && contactGroupsMatch && method === 'PUT') {
-				return handleContactGroupsReplace(request, env as AuthDbEnv, user, contactGroupsMatch[1]);
-			}
-			if (user && url.pathname === '/api/my/contacts/groups' && method === 'POST') {
-				return handleContactGroupCreate(request, env as AuthDbEnv, user);
-			}
-			const contactGroupMatch = /^\/api\/my\/contacts\/groups\/([^/]+)$/.exec(url.pathname);
-			if (user && contactGroupMatch && method === 'PUT') {
-				return handleContactGroupRename(request, env as AuthDbEnv, user, contactGroupMatch[1]);
-			}
-			if (user && contactGroupMatch && method === 'DELETE') {
-				return handleContactGroupDelete(request, env as AuthDbEnv, user, contactGroupMatch[1]);
-			}
-			const contactMatch = /^\/api\/my\/contacts\/contact\/([^/]+)$/.exec(url.pathname);
-			if (user && contactMatch && method === 'PUT') {
-				return handleContactUpdate(request, env as AuthDbEnv, user, contactMatch[1]);
-			}
-			if (user && contactMatch && method === 'DELETE') {
-				return handleContactTrash(request, env as AuthDbEnv, user, contactMatch[1]);
-			}
-			const restoreContactMatch = /^\/api\/my\/contacts\/trash\/([^/]+)\/restore$/.exec(url.pathname);
-			if (user && restoreContactMatch && method === 'POST') {
-				return handleContactRestore(request, env as AuthDbEnv, user, restoreContactMatch[1]);
-			}
-			if (user && url.pathname === '/api/my/contacts' && method === 'POST') {
-				return handleContactsInitialization(request, env as AuthDbEnv, user);
-			}
-			return user
-				? jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, { 'Cache-Control': 'private, no-store' })
-				: jsonResponse({ error: { code: 'UNAUTHENTICATED', message: 'Sign-in required' } }, 401, { 'Cache-Control': 'private, no-store' });
-		}
-
-		if (url.pathname === '/api/auth/request-link' && method === 'POST') {
-			return handleRequestMagicLink(request, env as AuthDbEnv, url);
-		}
-		if (url.pathname === '/auth/verify' && method === 'GET') {
-			return handleVerifyPage(request, env as AuthDbEnv, url);
-		}
-		if (url.pathname === '/api/auth/consume' && method === 'POST') {
-			return handleConsumeMagicLink(request, env as AuthDbEnv, url);
-		}
-		if (url.pathname === '/api/moderation/ambassador-invitations' && method === 'POST') {
-			return handleAmbassadorInvitation(request, env as AuthDbEnv, url);
-		}
-		if (url.pathname === '/api/moderation/ambassador-requests' && method === 'GET') {
-			return handleListAmbassadorRequests(request, env as AuthDbEnv);
-		}
-		const ambassadorRequestMatch = /^\/api\/moderation\/ambassador-requests\/([^/]+)$/.exec(url.pathname);
-		if (ambassadorRequestMatch && method === 'POST') {
-			return handleDecideAmbassadorRequest(request, env as AuthDbEnv, url, ambassadorRequestMatch[1]);
-		}
-		if (url.pathname === '/api/auth/logout' && method === 'POST') {
-			return handleLogout(request, env as AuthDbEnv);
-		}
-		if (url.pathname === '/api/auth/me' && method === 'GET') {
-			return handleAuthMe(request, env as AuthDbEnv);
-		}
-		if (url.pathname === '/api/dev/time/needs' && method === 'GET') {
-			return handleDevTimeNeeds(request, env as AuthDbEnv);
-		}
-		if (url.pathname === '/api/dev/time/event' && method === 'POST') {
-			return handleDevTimeEvent(request, env as AuthDbEnv);
-		}
-		if (url.pathname === '/api/dev/time/save' && method === 'POST') {
-			return handleDevTimeSave(request, env as AuthDbEnv);
-		}
-		if (url.pathname === '/api/dev/time/summary' && method === 'GET') {
-			return handleDevTimeSummary(request, env as AuthDbEnv, url);
-		}
-		if (url.pathname === '/api/moderation/count' && method === 'GET') {
-			return handleGetModerationCount(request, env as AuthDbEnv);
-		}
-		if (url.pathname === '/api/suggestions' && method === 'POST') {
-			return handleSubmitSuggestion(request, env as AuthDbEnv);
-		}
-		if (url.pathname === '/api/moderation/suggestions/queue' && method === 'GET') {
-			return handleGetSuggestionsQueue(request, env as AuthDbEnv);
-		}
-		if (url.pathname === '/api/notification-preferences' && method === 'GET') {
-			return handleGetNotifPrefs(request, env as AuthDbEnv);
-		}
-		if (url.pathname === '/api/notification-preferences' && method === 'POST') {
-			return handleUpdateNotifPrefs(request, env as AuthDbEnv);
-		}
-
-		// Vote endpoints
-		if (url.pathname === '/api/votes' && method === 'GET') {
-			return handleGetVotes(env);
-		}
-		if (url.pathname.startsWith('/api/vote/') && method === 'POST') {
-			return handleVote(request, env, url);
-		}
-
-		// Fallback to static assets
-		return env.ASSETS.fetch(request);
+		return withSharedSites(request, url, () => route(request, env, ctx, url));
 	},
 
 	async scheduled(event, env, _ctx): Promise<void> {
@@ -430,6 +236,223 @@ export default {
 		}
 	},
 } satisfies ExportedHandler<Env>;
+
+async function route(request: Request, env: Env, ctx: ExecutionContext, url: URL): Promise<Response> {
+	const method = request.method;
+	if (method === 'GET' && url.pathname === '/form-templates/contact/latest') {
+		return new Response(null, { status: 302, headers: { Location: '/form-templates/contact/v1', 'Cache-Control': 'public, no-cache' } });
+	}
+	if (method === 'GET' && url.pathname === '/form-templates/contact/v1') {
+		const template = getFormTemplate('contact', 1);
+		if (!template) return new Response('Not found', { status: 404 });
+		return new Response(publicContactTemplatePage(template.fields, template.version), { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'public, max-age=31536000, immutable' } });
+	}
+	if (url.pathname === '/my' || url.pathname.startsWith('/my/')) {
+		return handlePrivateArea(request, env as AuthDbEnv, url);
+	}
+	if (isNotesApi(url.pathname)) {
+		return handleNotesApi(request, env, url, async () => {
+			const user = await requireAuthUser(request, env as AuthDbEnv);
+			return user && { userId: user.id, moderator: (await getUserRoles(env.AUTH_DB, user.id)).includes('moderator') };
+		});
+	}
+	if (url.pathname.startsWith('/notes-preview/') && ['localhost', '127.0.0.1'].includes(url.hostname)) return previewNotes(env, url);
+	if (method === 'GET' && url.pathname === '/api/site-review') return handleSiteReview(request, env as AuthDbEnv, url);
+	if (url.pathname === '/api/my' || url.pathname.startsWith('/api/my/')) {
+		const user = await requireAuthUser(request, env as AuthDbEnv);
+		if (user && (url.pathname === '/api/my/contacts' || url.pathname.startsWith('/api/my/contacts/'))) {
+			const writing = !['GET', 'HEAD', 'OPTIONS'].includes(method);
+			const initializing = url.pathname === '/api/my/contacts' && method === 'POST';
+			const exporting = url.pathname === '/api/my/contacts/export.csv' && method === 'GET';
+			const expectedOwner = request.headers.get('X-Contacts-Owner');
+			const expectedList = request.headers.get('X-Contacts-List');
+			const headers = { 'Cache-Control': 'private, no-store' };
+			if ((writing || exporting) && (!expectedOwner || (!initializing && !expectedList))) {
+				return jsonResponse({ error: { code: 'IDENTITY_REQUIRED', message: 'Contacts identity required' } }, 428, headers);
+			}
+			if (expectedOwner && expectedOwner !== user.id) {
+				return jsonResponse({ error: { code: 'IDENTITY_CHANGED', message: 'Contacts account changed' } }, 409, headers);
+			}
+			if (expectedList) {
+				if (!env.AUTH_DB) return jsonResponse({ error: { code: 'UNAVAILABLE', message: 'Service unavailable' } }, 503, headers);
+				const list = await env.AUTH_DB.prepare('SELECT id FROM contact_lists WHERE owner_user_id = ?').bind(user.id).first<{ id: string }>();
+				if (!list || list.id !== expectedList) return jsonResponse({ error: { code: 'IDENTITY_CHANGED', message: 'Contacts list changed' } }, list ? 409 : 404, headers);
+			}
+		}
+		if (user && url.pathname === '/api/my/notifications' && method === 'GET') {
+			return handleGetMyNotifications(request, env as AuthDbEnv, user);
+		}
+		const myNotificationMatch = /^\/api\/my\/notifications\/([^/]+)$/.exec(url.pathname);
+		if (user && myNotificationMatch && method === 'DELETE') {
+			return handleDismissMyNotification(request, env as AuthDbEnv, user, myNotificationMatch[1]);
+		}
+		if (user && url.pathname === '/api/my/ambassador-requests' && method === 'POST') {
+			return handleAmbassadorAccessRequest(request, env as AuthDbEnv, user, url);
+		}
+		if (user && env.AUTH_DB && url.pathname === '/api/my/contacts/revision' && method === 'GET') {
+			const revision = await env.AUTH_DB.prepare('SELECT id, list_revision AS listRevision FROM contact_lists WHERE owner_user_id = ?').bind(user.id).first();
+			return revision
+				? jsonResponse(revision, 200, { 'Cache-Control': 'private, no-store' })
+				: jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, { 'Cache-Control': 'private, no-store' });
+		}
+		if (user && env.AUTH_DB && url.pathname === '/api/my/contacts/notes' && method === 'GET') {
+			const notes = await readContactPopoverNotes(env.AUTH_DB, user.id);
+			return await userHasContactsList(env.AUTH_DB, user.id)
+				? jsonResponse(notes, 200, { 'Cache-Control': 'private, no-store' })
+				: jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, { 'Cache-Control': 'private, no-store' });
+		}
+		if (user && env.AUTH_DB && url.pathname === '/api/my/contacts/trash' && method === 'GET') {
+			const trash = await readContactTrash(env.AUTH_DB, user.id);
+			const roles = await getUserRoles(env.AUTH_DB, user.id);
+			return roles.includes('ambassador') || await userHasContactsList(env.AUTH_DB, user.id)
+				? jsonResponse(trash, 200, { 'Cache-Control': 'private, no-store' })
+				: jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, { 'Cache-Control': 'private, no-store' });
+		}
+		if (user && url.pathname === '/api/my/contacts/notes' && method === 'POST') {
+			return handleContactPopoverNoteCreate(request, env as AuthDbEnv, user);
+		}
+		if (user && url.pathname === '/api/my/contacts/note-references/backfill' && method === 'POST') {
+			return handleContactNoteReferencesBackfill(request, env as AuthDbEnv, user);
+		}
+		const popoverNoteMatch = /^\/api\/my\/contacts\/notes\/([^/]+)$/.exec(url.pathname);
+		if (user && popoverNoteMatch && method === 'PUT') {
+			return handleContactPopoverNoteUpdate(request, env as AuthDbEnv, user, popoverNoteMatch[1]);
+		}
+		if (user && popoverNoteMatch && method === 'DELETE') {
+			return handleContactPopoverNoteDelete(request, env as AuthDbEnv, user, popoverNoteMatch[1]);
+		}
+		if (user && env.AUTH_DB && url.pathname === '/api/my/contacts' && method === 'GET') {
+			const snapshot = await readContactsSnapshot(env.AUTH_DB, user.id);
+			return snapshot
+				? jsonResponse(snapshot, 200, { 'Cache-Control': 'private, no-store' })
+				: jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, { 'Cache-Control': 'private, no-store' });
+		}
+		if (user && url.pathname === '/api/my/contacts/export.csv' && method === 'GET') {
+			const exported = await readContactsExport(env.AUTH_DB, user.id);
+			if (!exported) return jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, { 'Cache-Control': 'private, no-store' });
+			return new Response(exported.csv, {
+				status: 200,
+				headers: {
+					'Cache-Control': 'private, no-store',
+					'Content-Type': 'text/csv; charset=utf-8',
+					'Content-Disposition': 'attachment; filename="contacts.csv"'
+				}
+			});
+		}
+		if (user && url.pathname === '/api/my/contacts/import' && method === 'POST') {
+			return handleContactImport(request, env as AuthDbEnv, user);
+		}
+		if (user && url.pathname === '/api/my/contacts/contact' && method === 'POST') {
+			return handleContactCreate(request, env as AuthDbEnv, user);
+		}
+		const reservationMatch = /^\/api\/my\/contacts\/contact\/([^/]+)\/reservation$/.exec(url.pathname);
+		if (user && reservationMatch && ['POST', 'PUT', 'DELETE'].includes(method)) {
+			return handleContactReservation(request, env as AuthDbEnv, user, reservationMatch[1]);
+		}
+		const friendCreateMatch = /^\/api\/my\/contacts\/contact\/([^/]+)\/friends$/.exec(url.pathname);
+		if (user && friendCreateMatch && method === 'POST') {
+			return handleFriendContactCreate(request, env as AuthDbEnv, user, friendCreateMatch[1]);
+		}
+		if (user && friendCreateMatch && method === 'PUT') {
+			return handleContactFriendsReplace(request, env as AuthDbEnv, user, friendCreateMatch[1]);
+		}
+		const contactGroupsMatch = /^\/api\/my\/contacts\/contact\/([^/]+)\/groups$/.exec(url.pathname);
+		if (user && contactGroupsMatch && method === 'PUT') {
+			return handleContactGroupsReplace(request, env as AuthDbEnv, user, contactGroupsMatch[1]);
+		}
+		if (user && url.pathname === '/api/my/contacts/groups' && method === 'POST') {
+			return handleContactGroupCreate(request, env as AuthDbEnv, user);
+		}
+		const contactGroupMatch = /^\/api\/my\/contacts\/groups\/([^/]+)$/.exec(url.pathname);
+		if (user && contactGroupMatch && method === 'PUT') {
+			return handleContactGroupRename(request, env as AuthDbEnv, user, contactGroupMatch[1]);
+		}
+		if (user && contactGroupMatch && method === 'DELETE') {
+			return handleContactGroupDelete(request, env as AuthDbEnv, user, contactGroupMatch[1]);
+		}
+		const contactMatch = /^\/api\/my\/contacts\/contact\/([^/]+)$/.exec(url.pathname);
+		if (user && contactMatch && method === 'PUT') {
+			return handleContactUpdate(request, env as AuthDbEnv, user, contactMatch[1]);
+		}
+		if (user && contactMatch && method === 'DELETE') {
+			return handleContactTrash(request, env as AuthDbEnv, user, contactMatch[1]);
+		}
+		const restoreContactMatch = /^\/api\/my\/contacts\/trash\/([^/]+)\/restore$/.exec(url.pathname);
+		if (user && restoreContactMatch && method === 'POST') {
+			return handleContactRestore(request, env as AuthDbEnv, user, restoreContactMatch[1]);
+		}
+		if (user && url.pathname === '/api/my/contacts' && method === 'POST') {
+			return handleContactsInitialization(request, env as AuthDbEnv, user);
+		}
+		return user
+			? jsonResponse({ error: { code: 'NOT_FOUND', message: 'Not found' } }, 404, { 'Cache-Control': 'private, no-store' })
+			: jsonResponse({ error: { code: 'UNAUTHENTICATED', message: 'Sign-in required' } }, 401, { 'Cache-Control': 'private, no-store' });
+	}
+
+	if (url.pathname === '/api/auth/request-link' && method === 'POST') {
+		return handleRequestMagicLink(request, env as AuthDbEnv, url);
+	}
+	if (url.pathname === '/auth/verify' && method === 'GET') {
+		return handleVerifyPage(request, env as AuthDbEnv, url);
+	}
+	if (url.pathname === '/api/auth/consume' && method === 'POST') {
+		return handleConsumeMagicLink(request, env as AuthDbEnv, url);
+	}
+	if (url.pathname === '/api/moderation/ambassador-invitations' && method === 'POST') {
+		return handleAmbassadorInvitation(request, env as AuthDbEnv, url);
+	}
+	if (url.pathname === '/api/moderation/ambassador-requests' && method === 'GET') {
+		return handleListAmbassadorRequests(request, env as AuthDbEnv);
+	}
+	const ambassadorRequestMatch = /^\/api\/moderation\/ambassador-requests\/([^/]+)$/.exec(url.pathname);
+	if (ambassadorRequestMatch && method === 'POST') {
+		return handleDecideAmbassadorRequest(request, env as AuthDbEnv, url, ambassadorRequestMatch[1]);
+	}
+	if (url.pathname === '/api/auth/logout' && method === 'POST') {
+		return handleLogout(request, env as AuthDbEnv);
+	}
+	if (url.pathname === '/api/auth/me' && method === 'GET') {
+		return handleAuthMe(request, env as AuthDbEnv);
+	}
+	if (url.pathname === '/api/dev/time/needs' && method === 'GET') {
+		return handleDevTimeNeeds(request, env as AuthDbEnv);
+	}
+	if (url.pathname === '/api/dev/time/event' && method === 'POST') {
+		return handleDevTimeEvent(request, env as AuthDbEnv);
+	}
+	if (url.pathname === '/api/dev/time/save' && method === 'POST') {
+		return handleDevTimeSave(request, env as AuthDbEnv);
+	}
+	if (url.pathname === '/api/dev/time/summary' && method === 'GET') {
+		return handleDevTimeSummary(request, env as AuthDbEnv, url);
+	}
+	if (url.pathname === '/api/moderation/count' && method === 'GET') {
+		return handleGetModerationCount(request, env as AuthDbEnv);
+	}
+	if (url.pathname === '/api/suggestions' && method === 'POST') {
+		return handleSubmitSuggestion(request, env as AuthDbEnv);
+	}
+	if (url.pathname === '/api/moderation/suggestions/queue' && method === 'GET') {
+		return handleGetSuggestionsQueue(request, env as AuthDbEnv);
+	}
+	if (url.pathname === '/api/notification-preferences' && method === 'GET') {
+		return handleGetNotifPrefs(request, env as AuthDbEnv);
+	}
+	if (url.pathname === '/api/notification-preferences' && method === 'POST') {
+		return handleUpdateNotifPrefs(request, env as AuthDbEnv);
+	}
+
+	// Vote endpoints
+	if (url.pathname === '/api/votes' && method === 'GET') {
+		return handleGetVotes(env);
+	}
+	if (url.pathname.startsWith('/api/vote/') && method === 'POST') {
+		return handleVote(request, env, url);
+	}
+
+	// Fallback to static assets
+	return env.ASSETS.fetch(request);
+}
 
 type AuthUser = {
 	id: string;

@@ -973,7 +973,7 @@ body.app-panel-open #app-shell-root .app-overlay {
       }
       const revision = authRevision;
       try {
-        const response = await fetch("/api/my/notifications", { headers: { Accept: "application/json" } });
+        const response = await fetch(siteHref("/api/my/notifications"), { credentials: "include", headers: { Accept: "application/json" } });
         if (!response.ok) throw new Error("Could not load notifications");
         const data = await response.json();
         if (revision !== authRevision || authStatus !== "confirmed") return;
@@ -992,7 +992,8 @@ body.app-panel-open #app-shell-root .app-overlay {
       }
       const revision = authRevision;
       try {
-        const response = await fetch("/api/moderation/count", {
+        const response = await fetch(siteHref("/api/moderation/count"), {
+          credentials: "include",
           headers: { Accept: "application/json" }
         });
         if (!response.ok) throw new Error("Could not load moderation queue");
@@ -1034,7 +1035,8 @@ body.app-panel-open #app-shell-root .app-overlay {
       authStatus = "pending";
       syncAuthUi();
       try {
-        const response = await fetch("/api/auth/me", {
+        const response = await fetch(siteHref("/api/auth/me"), {
+          credentials: "include",
           headers: { Accept: "application/json" },
           cache: "no-store"
         });
@@ -1072,7 +1074,8 @@ body.app-panel-open #app-shell-root .app-overlay {
         authSubmit.disabled = true;
         authSubmit.textContent = "Sending...";
       }
-      const response = await fetch("/api/auth/request-link", {
+      const response = await fetch(siteHref("/api/auth/request-link"), {
+        credentials: "include",
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ email })
@@ -1089,7 +1092,8 @@ body.app-panel-open #app-shell-root .app-overlay {
       setAuthModalMessage("Check your email for a sign-in link.", "success");
     }
     async function signOut() {
-      const response = await fetch("/api/auth/logout", {
+      const response = await fetch(siteHref("/api/auth/logout"), {
+        credentials: "include",
         method: "POST",
         headers: { "Content-Type": "application/json" }
       });
@@ -1233,7 +1237,8 @@ body.app-panel-open #app-shell-root .app-overlay {
         suggestionSubmit.textContent = "Sending...";
       }
       try {
-        const response = await fetch("/api/suggestions", {
+        const response = await fetch(siteHref("/api/suggestions"), {
+          credentials: "include",
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ title, description, submitterName, categories, notifyMe })
@@ -5851,7 +5856,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     const input = el("input", { type: "checkbox", name, checked });
     return { row: el("label", { className: "note-check" }, input, el("span", {}, label)), input };
   }
-  function createNoteForm({ initial = {}, allowExisting = false, moderator = false, review = false, submitLabel, hours: firstHours = "24", onSubmit }) {
+  function createNoteForm({ initial = {}, allowExisting = false, moderator = false, review = false, submitLabel, hours: firstHours = "24", commentForModerators = false, onSubmit }) {
     const existing = checkbox("Use existing note page", "useExisting");
     const existingLink = el("input", { type: "text", name: "existing", placeholder: "https://notes.servewell.net/\u2026", autocomplete: "off" });
     const existingField = field("Link to the note page", existingLink);
@@ -5873,6 +5878,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
       el("a", { href: "https://creativecommons.org/publicdomain/zero/1.0/", target: "_blank", rel: "noopener" }, "public domain"),
       " (waiving copyright) and submit for moderation to publish and possibly modify it"
     );
+    const comment = el("textarea", { name: "comment", rows: 3, maxLength: 2e3, value: initial.comment ?? "" });
     const hours = el("input", { type: "number", name: "autoApproveHours", min: "0", max: "720", step: "1", value: firstHours });
     const hoursRow = el("label", { className: "note-check" }, el("span", {}, "Auto-approve in "), hours, el("span", {}, " hours (0 = now)"));
     const status = el("p", { className: "note-form-status" });
@@ -5889,6 +5895,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     const form = el("form", { className: "note-form", noValidate: true });
     if (allowExisting) addTo(form, existing.row, existingField);
     addTo(form, newNote);
+    if (commentForModerators) addTo(form, field("Comment for moderators only", comment));
     if (!review) addTo(form, submit.row, ...moderator ? [hoursRow] : [], button);
     addTo(form, status);
     const sync = () => {
@@ -5910,7 +5917,8 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
       correction: correction.input.checked,
       agreement: agreement.input.checked,
       submit: submit.input.checked,
-      ...moderator ? { autoApproveHours: hours.value } : {}
+      ...moderator ? { autoApproveHours: hours.value } : {},
+      ...commentForModerators ? { comment: comment.value.trim() } : {}
     });
     form.addEventListener("submit", async (event) => {
       event.preventDefault();
@@ -5962,7 +5970,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
 .note-popover-section summary { cursor: pointer; font-weight: 600; }
 .note-popover-section a { color: var(--link, #1d4ed8); }
 .note-link-tags, .note-own-heading { color: var(--muted, #475467); font-size: .85em; }
-.note-own-heading { margin: .4rem 0 0; }
+.note-own-heading { margin: .9rem 0 0; }
 .note-word-popover { width: min(26rem, 92vw); box-sizing: border-box; padding: .7rem .9rem; border: 1px solid var(--pane-border, #dbe3ea); border-radius: .6rem; background: var(--pane-bg, #fff); color: inherit; font-size: 1rem; }
 .note-popover-section button, .note-panel button, .notes-actions button { font: inherit; cursor: pointer; padding: .35rem .8rem; border: 1px solid var(--pane-border, #94a3b8); border-radius: .35rem; background: var(--pane-bg, #fff); color: inherit; }
 .note-panel button.note-primary, .notes-actions button.note-primary { background: #1d4ed8; border-color: #1d4ed8; color: #fff; justify-self: start; }
@@ -6004,7 +6012,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
   var STATE_TEXT = {
     draft: "Draft",
     proposed: "Submitted to publish",
-    scheduled: "Will be published automatically",
+    scheduled: "Pending approval",
     rejected: "Not accepted",
     published: "Published"
   };
@@ -6086,7 +6094,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
       if (entries.length || mine.length) {
         const details = el("details", { open: true }, el("summary", {}, `Notes (${entries.length}${mine.length ? ` + ${mine.length}` : ""})`));
         if (entries.length) addTo(details, el("ul", {}, ...entries.map((entry) => item(noteHref(entry.slug), entry.linkText, tagText(entry)))));
-        if (mine.length) addTo(details, el("p", { className: "note-own-heading" }, "Visible only to you"), el("ul", {}, ...mine.map((each) => item(each.href, each.linkText, each.state))));
+        if (mine.length) addTo(details, el("p", { className: "note-own-heading" }, "Notes visible only to you"), el("ul", {}, ...mine.map((each) => item(each.href, each.linkText, each.state))));
         addTo(section, details);
       }
       const button = el("button", { type: "button", className: "note-add" }, "Add Note");
@@ -6223,14 +6231,6 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     }
     let changeButton = null;
     const readPublished = () => notesRequest(`/api/my/notes/${encodeURIComponent(notePage().dataset.notePage)}/published`);
-    async function labelChangeButton() {
-      if (!changeButton || !signedIn) return;
-      try {
-        const { mine, moderator: canChange } = await readPublished();
-        changeButton.textContent = mine || canChange ? "Change this note" : "Suggest an improvement";
-      } catch {
-      }
-    }
     async function changePublished() {
       if (!signedIn) {
         openPanel([]);
@@ -6280,6 +6280,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
           initial: unsaved2.load() ?? note,
           submitLabel: canChange ? "Publish changes" : "Send suggestion",
           hours: "0",
+          commentForModerators: !canChange,
           onSubmit: async (values) => {
             if (canChange) {
               await notesRequest(`/api/moderation/notes/${encodeURIComponent(note.id)}`, "POST", {
@@ -6352,7 +6353,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
         }
         void loadPublic();
         let user = null;
-        const refresh = () => loadOwn().then(openRequestedNote).then(restoreUnsaved).then(labelChangeButton);
+        const refresh = () => loadOwn().then(openRequestedNote).then(restoreUnsaved);
         const onAuth = (event) => {
           const detail = event.detail;
           const next = detail?.authenticated ? String(detail.userId) : null;
