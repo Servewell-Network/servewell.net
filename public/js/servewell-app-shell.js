@@ -6151,6 +6151,32 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
 
   // src/phasingScripts/phase2To3/noteForm.ts
   var SUBMIT_CHECKED_AT_FIRST = false;
+  function unsavedCopy(key) {
+    const name = `servewell-note-unsaved${key ? `-${key}` : ""}`;
+    return {
+      load() {
+        try {
+          const stored = JSON.parse(localStorage.getItem(name) ?? "null");
+          if (stored && Date.now() - stored.at < 30 * 864e5) return stored.value;
+          localStorage.removeItem(name);
+        } catch {
+        }
+        return null;
+      },
+      save(value) {
+        try {
+          localStorage.setItem(name, JSON.stringify({ value, at: Date.now() }));
+        } catch {
+        }
+      },
+      forget() {
+        try {
+          localStorage.removeItem(name);
+        } catch {
+        }
+      }
+    };
+  }
   var hints = 0;
   function field(label, control, hint = "") {
     const row = el("div", { className: "note-field" }, el("label", { className: "note-field" }, el("span", { className: "note-field-label" }, label), control));
@@ -6301,8 +6327,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
   var WORD = ".word-token[data-w], .note-word[data-w], .note-word[data-id]";
   var PANEL_ID = "note-panel";
   var OWN_POPOVER_ID = "note-word-popover";
-  var UNSAVED_KEY = "servewell-note-unsaved";
-  var UNSAVED_DAYS = 30;
+  var unsaved = unsavedCopy("");
   var STATE_TEXT = {
     draft: "Draft",
     proposed: "Submitted to publish",
@@ -6420,19 +6445,9 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
       const chosen = new Set(firstWords);
       let read = null;
       const remember = () => {
-        if (!read) return;
-        const unsaved = { path: location.pathname, ...editing ? { editing: editing.id } : {}, words: [...chosen], values: read(), at: Date.now() };
-        try {
-          localStorage.setItem(UNSAVED_KEY, JSON.stringify(unsaved));
-        } catch {
-        }
+        if (read) unsaved.save({ path: location.pathname, ...editing ? { editing: editing.id } : {}, words: [...chosen], values: read() });
       };
-      const forget = () => {
-        try {
-          localStorage.removeItem(UNSAVED_KEY);
-        } catch {
-        }
-      };
+      const forget = () => unsaved.forget();
       const words = el("p", { className: "note-chosen" });
       const content = el("div", { className: "note-panel-content" });
       const closeButton = el("button", { type: "button", className: "note-panel-close" }, "Close");
@@ -6492,7 +6507,6 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
         read = created.read;
         created.form.addEventListener("input", remember);
         created.form.addEventListener("change", remember);
-        if (restored) addTo(content, el("p", { className: "note-restored" }, "Your unsaved note was brought back."));
         addTo(content, created.form);
       } else {
         addTo(content, el("p", {}, el("a", { href: siteHref("/my/") }, "Sign in"), " to add a note."));
@@ -6504,20 +6518,11 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     }
     async function restoreUnsaved() {
       if (!signedIn || panel) return;
-      let unsaved = null;
+      const kept = unsaved.load();
+      if (!kept || kept.path !== location.pathname) return;
       try {
-        unsaved = JSON.parse(localStorage.getItem(UNSAVED_KEY) ?? "null");
-      } catch {
-        return;
-      }
-      if (!unsaved || unsaved.path !== location.pathname) return;
-      if (Date.now() - unsaved.at > UNSAVED_DAYS * 864e5) {
-        localStorage.removeItem(UNSAVED_KEY);
-        return;
-      }
-      try {
-        const editing = unsaved.editing ? (await notesRequest(`/api/my/notes/${encodeURIComponent(unsaved.editing)}`)).note : void 0;
-        openPanel(unsaved.words, editing, unsaved.values);
+        const editing = kept.editing ? (await notesRequest(`/api/my/notes/${encodeURIComponent(kept.editing)}`)).note : void 0;
+        openPanel(kept.words, editing, kept.values);
       } catch (error) {
         console.warn("Could not bring back the unsaved note", error);
       }
@@ -6670,13 +6675,20 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
         status.textContent = error instanceof Error ? error.message : "Something went wrong.";
       }
     });
-    const { form } = createNoteForm({
+    const unsaved2 = unsavedCopy(`draft-${note.id}`);
+    const kept = unsaved2.load();
+    const { form, read } = createNoteForm({
       moderator: list.moderator,
-      initial: { ...note },
+      initial: kept ?? { ...note },
       onSubmit: async (values) => {
-        await show2((await notesRequest(path, "PUT", { ...values, revision: note.revision, consent: values.submit })).note);
+        const saved = (await notesRequest(path, "PUT", { ...values, revision: note.revision, consent: values.submit })).note;
+        unsaved2.forget();
+        await show2(saved);
       }
     });
+    const remember = () => unsaved2.save(read());
+    form.addEventListener("input", remember);
+    form.addEventListener("change", remember);
     const chapter = /<a href="([^"#]+)/.exec(note.html)?.[1];
     content.replaceChildren(
       el("p", { className: "notes-state" }, stateText(note), ...note.live ? [" \xB7 ", el("a", { href: noteHref(note.slug) }, "See the published page")] : []),
@@ -6684,7 +6696,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
       article(note.html),
       el(
         "details",
-        { open: !waiting && note.status !== "published" },
+        { open: Boolean(kept) || !waiting && note.status !== "published" },
         el("summary", {}, "Change this note"),
         ...chapter ? [el("p", {}, el("a", { href: `${chapter}?edit-note=${note.id}` }, "Choose other words"))] : [],
         form
@@ -6695,6 +6707,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
         ...note.live && note.status === "published" ? [] : [action(note.live ? "Discard my changes" : "Delete", async () => {
           if (!confirm(note.live ? "Discard your changes to this note?" : "Delete this note?")) return;
           await notesRequest(path, "DELETE", { revision: note.revision });
+          unsaved2.forget();
           location.href = draftHref("");
         }, status)]
       ),

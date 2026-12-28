@@ -1,7 +1,7 @@
 import { pageOfWord } from '../../notes/noteContext';
 import type { AppModule } from './createModuleRegistry';
 import { refreshInterlinear } from './createInterlinearModules';
-import { createNoteForm, type NoteFormValues } from './noteForm';
+import { createNoteForm, unsavedCopy, type NoteFormValues } from './noteForm';
 import { addTo, draftHref, el, loadPublished, noteHref, notesRequest, tagText, type NoteDetail, type OwnNote, type OwnNotes, type PublishedEntry } from './notesClient';
 import { ensureNotesStyle } from './notesStyle';
 import { siteHref } from './siteLinks';
@@ -12,11 +12,8 @@ import { siteHref } from './siteLinks';
 const WORD = '.word-token[data-w], .note-word[data-w], .note-word[data-id]';
 const PANEL_ID = 'note-panel';
 const OWN_POPOVER_ID = 'note-word-popover';
-/** What is typed in the note panel, kept in the browser until it is saved or the panel is closed, so that a tab
- * that the browser unloads to save memory (and reloads when the reader comes back) doesn't lose it. */
-const UNSAVED_KEY = 'servewell-note-unsaved';
-const UNSAVED_DAYS = 30;
-type Unsaved = { path: string; editing?: string; words: string[]; values: NoteFormValues; at: number };
+/** What is typed in the note panel, kept until it is saved or the panel is closed (see unsavedCopy). */
+const unsaved = unsavedCopy<{ path: string; editing?: string; words: string[]; values: NoteFormValues }>('');
 
 type Own = { href: string; linkText: string; state: string; live: boolean };
 
@@ -156,12 +153,8 @@ export function createNotesModule(): AppModule {
     panel?.close();
     const chosen = new Set(firstWords);
     let read: (() => NoteFormValues) | null = null;
-    const remember = () => {
-      if (!read) return;
-      const unsaved: Unsaved = { path: location.pathname, ...(editing ? { editing: editing.id } : {}), words: [...chosen], values: read(), at: Date.now() };
-      try { localStorage.setItem(UNSAVED_KEY, JSON.stringify(unsaved)); } catch { /* storage full or blocked */ }
-    };
-    const forget = () => { try { localStorage.removeItem(UNSAVED_KEY); } catch { /* blocked */ } };
+    const remember = () => { if (read) unsaved.save({ path: location.pathname, ...(editing ? { editing: editing.id } : {}), words: [...chosen], values: read() }); };
+    const forget = () => unsaved.forget();
     const words = el('p', { className: 'note-chosen' });
     const content = el('div', { className: 'note-panel-content' });
     const closeButton = el('button', { type: 'button', className: 'note-panel-close' }, 'Close');
@@ -218,7 +211,6 @@ export function createNotesModule(): AppModule {
       read = created.read;
       created.form.addEventListener('input', remember);
       created.form.addEventListener('change', remember);
-      if (restored) addTo(content, el('p', { className: 'note-restored' }, 'Your unsaved note was brought back.'));
       addTo(content, created.form);
     } else {
       addTo(content, el('p', {}, el('a', { href: siteHref('/my/') }, 'Sign in'), ' to add a note.'));
@@ -233,14 +225,12 @@ export function createNotesModule(): AppModule {
   /** Opens the panel again with what was typed in it before the page was reloaded. */
   async function restoreUnsaved() {
     if (!signedIn || panel) return;
-    let unsaved: Unsaved | null = null;
-    try { unsaved = JSON.parse(localStorage.getItem(UNSAVED_KEY) ?? 'null'); } catch { return; }
-    if (!unsaved || unsaved.path !== location.pathname) return;
-    if (Date.now() - unsaved.at > UNSAVED_DAYS * 86_400_000) { localStorage.removeItem(UNSAVED_KEY); return; }
+    const kept = unsaved.load();
+    if (!kept || kept.path !== location.pathname) return;
     try {
-      const editing = unsaved.editing
-        ? (await notesRequest<{ note: NoteDetail }>(`/api/my/notes/${encodeURIComponent(unsaved.editing)}`)).note : undefined;
-      openPanel(unsaved.words, editing, unsaved.values);
+      const editing = kept.editing
+        ? (await notesRequest<{ note: NoteDetail }>(`/api/my/notes/${encodeURIComponent(kept.editing)}`)).note : undefined;
+      openPanel(kept.words, editing, kept.values);
     } catch (error) {
       console.warn('Could not bring back the unsaved note', error);
     }

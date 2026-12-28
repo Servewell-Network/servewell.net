@@ -24,6 +24,26 @@ type Options = {
   onSubmit: (values: NoteFormValues) => Promise<void>;
 };
 
+/**
+ * A copy of what is typed in a note form, kept in the browser until it is saved or given up, so that a tab that the
+ * browser unloads to save memory (and loads again when the reader comes back) doesn't lose it. Kept 30 days.
+ */
+export function unsavedCopy<T>(key: string): { load: () => T | null; save: (value: T) => void; forget: () => void } {
+  const name = `servewell-note-unsaved${key ? `-${key}` : ''}`;
+  return {
+    load() {
+      try {
+        const stored = JSON.parse(localStorage.getItem(name) ?? 'null') as { value: T; at: number } | null;
+        if (stored && Date.now() - stored.at < 30 * 86_400_000) return stored.value;
+        localStorage.removeItem(name);
+      } catch { /* blocked, or not ours */ }
+      return null;
+    },
+    save(value) { try { localStorage.setItem(name, JSON.stringify({ value, at: Date.now() })); } catch { /* full or blocked */ } },
+    forget() { try { localStorage.removeItem(name); } catch { /* blocked */ } }
+  };
+}
+
 let hints = 0;
 /** A labelled control, with its hint outside of the label, so that the hint isn't read as part of the name. */
 function field(label: string, control: HTMLElement, hint = ''): HTMLDivElement {

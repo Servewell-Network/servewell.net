@@ -1,5 +1,5 @@
 import type { AppModule } from './createModuleRegistry';
-import { createNoteForm } from './noteForm';
+import { createNoteForm, unsavedCopy, type NoteFormValues } from './noteForm';
 import { draftHref, el, noteHref, notesRequest, tagText, type NoteDetail, type OwnLink, type OwnNote, type OwnNotes } from './notesClient';
 import { ensureNotesStyle } from './notesStyle';
 
@@ -91,23 +91,32 @@ async function showDraft(content: HTMLElement, slug: string) {
     }
   });
 
-  const { form } = createNoteForm({
-    moderator: list.moderator, initial: { ...note }, onSubmit: async values => {
-      await show((await notesRequest<{ note: OwnNote }>(path, 'PUT', { ...values, revision: note.revision, consent: values.submit })).note);
+  // What is typed in "Change this note" is kept until it is saved or the note is deleted (see unsavedCopy).
+  const unsaved = unsavedCopy<NoteFormValues>(`draft-${note.id}`);
+  const kept = unsaved.load();
+  const { form, read } = createNoteForm({
+    moderator: list.moderator, initial: kept ?? { ...note }, onSubmit: async values => {
+      const saved = (await notesRequest<{ note: OwnNote }>(path, 'PUT', { ...values, revision: note.revision, consent: values.submit })).note;
+      unsaved.forget();
+      await show(saved);
     }
   });
+  const remember = () => unsaved.save(read());
+  form.addEventListener('input', remember);
+  form.addEventListener('change', remember);
   const chapter = /<a href="([^"#]+)/.exec(note.html)?.[1];
   content.replaceChildren(
     el('p', { className: 'notes-state' }, stateText(note), ...(note.live ? [' · ', el('a', { href: noteHref(note.slug) }, 'See the published page')] : [])),
     // Submitting needs the agreement in the form, so this box only takes a note back.
     ...(waiting ? [el('label', { className: 'note-check' }, submitted, el('span', {}, 'Submitted to publish'))] : []),
     article(note.html),
-    el('details', { open: !waiting && note.status !== 'published' }, el('summary', {}, 'Change this note'),
+    el('details', { open: Boolean(kept) || (!waiting && note.status !== 'published') }, el('summary', {}, 'Change this note'),
       ...(chapter ? [el('p', {}, el('a', { href: `${chapter}?edit-note=${note.id}` }, 'Choose other words'))] : []), form),
     el('div', { className: 'notes-actions' },
       ...(note.live && note.status === 'published' ? [] : [action(note.live ? 'Discard my changes' : 'Delete', async () => {
         if (!confirm(note.live ? 'Discard your changes to this note?' : 'Delete this note?')) return;
         await notesRequest(path, 'DELETE', { revision: note.revision });
+        unsaved.forget();
         location.href = draftHref('');
       }, status)])),
     status);

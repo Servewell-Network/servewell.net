@@ -76,7 +76,6 @@ test('what is typed in the note panel comes back after the page is reloaded, unt
   await panel.getByRole('checkbox', { name: 'History' }).check();
   // As when the browser unloads a tab to save memory and loads it again.
   await page.reload();
-  await expect(panel).toContainText('Your unsaved note was brought back.');
   await expect(panel).toContainText('On: loved … gave');
   await expect(panel.getByRole('textbox', { name: 'Note', exact: true })).toHaveValue('The Parthians lived east of Tehran.');
   await expect(panel.getByRole('checkbox', { name: 'History' })).toBeChecked();
@@ -107,4 +106,27 @@ test('a moderator reviews imported notes one at a time, with keys', async ({ pag
   await page.getByRole('button', { name: 'Reject (R)' }).click();
   await expect(page.getByText('That was all of them: 1 approved, 1 rejected, 0 skipped.')).toBeVisible();
   expect(decided).toMatchObject([{ id: 'n-0', decision: 'approve', hours: 0, revision: 1 }, { id: 'n-1', decision: 'reject' }]);
+});
+
+test('a change being made on a draft’s page comes back after the page is reloaded, until it is saved', async ({ page }) => {
+  const note = { id: 'n-7', slug: 'parthians', linkText: 'Parthians', tags: ['History'], correction: false, agreement: false, status: 'draft', publishAfter: null, live: false, revision: 1, moderationNotes: null, words: ['Act2:9.t3'], imported: false };
+  const saved: Record<string, unknown>[] = [];
+  await page.route('**/my/drafts/**', route => route.fulfill({ contentType: 'text/html', body: '<!doctype html><html><body><main data-notes-page="drafts"><h1>Draft</h1><div data-notes-content></div></main><script src="/js/servewell-app-shell.js"></script></body></html>' }));
+  await page.route('**/api/my/notes**', route => {
+    const path = new URL(route.request().url()).pathname;
+    if (path.endsWith('/notes')) return route.fulfill({ json: { moderator: false, notes: [note], links: [] } });
+    if (route.request().method() === 'PUT') { saved.push(route.request().postDataJSON()); return route.fulfill({ json: { note: { ...note, revision: 2 } } }); }
+    return route.fulfill({ json: { note: { ...note, body: 'They lived east of Teheran.', attribution: null, html: '<p>They lived east of Teheran.</p>' } } });
+  });
+  await page.goto('/my/drafts/parthians');
+  const body = page.getByRole('textbox', { name: 'Note', exact: true });
+  await body.fill('They lived east of Tehran.');
+  await page.reload();
+  await expect(body).toHaveValue('They lived east of Tehran.');
+  await page.getByRole('button', { name: 'Save draft' }).click();
+  await expect.poll(() => saved.length).toBe(1);
+  expect(saved[0]).toMatchObject({ body: 'They lived east of Tehran.' });
+  await expect.poll(() => page.evaluate(() => Object.keys(localStorage).some(key => key.startsWith('servewell-note-unsaved')))).toBe(false);
+  await page.reload();
+  await expect(body).toHaveValue('They lived east of Teheran.');
 });
