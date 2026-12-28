@@ -93,7 +93,7 @@ test('a note is written beside the chapter, on as many words as are tapped', asy
   await panel.getByRole('button', { name: 'Close' }).click();
   await expect(word(page, 'loved').locator('xpath=..').locator('.word-note-count')).toHaveText('1 + 1');
   await word(page, 'loved').click();
-  await expect(page.locator('#word-popover-shared')).toContainText('Visible only to you');
+  await expect(page.locator('#word-popover-shared')).toContainText('Notes visible only to you');
 });
 
 test('what is typed in the note panel comes back after the page is reloaded, until it is closed', async ({ page }) => {
@@ -199,17 +199,20 @@ test('on a note’s page, anyone signed in suggests an improvement to its text, 
   await panel.getByRole('textbox', { name: 'Note', exact: true }).fill('He gave his Son.');
   await expect(panel.getByRole('button', { name: 'Send suggestion' })).toBeHidden();
   await expect(panel.getByRole('link', { name: 'public domain' })).toHaveAttribute('href', 'https://creativecommons.org/publicdomain/zero/1.0/');
+  await panel.getByRole('textbox', { name: 'Comment for moderators only' }).fill('A typo.');
   await panel.getByRole('checkbox', { name: /public domain/ }).check();
   await panel.getByRole('button', { name: 'Send suggestion' }).click();
   await expect(panel).toContainText('Your suggestion was sent to the moderators.');
   expect(sent).toHaveLength(1);
   expect(sent[0].url).toContain('/api/my/notes/n-1/suggest');
-  expect(sent[0].body).toMatchObject({ body: 'He gave his Son.', linkText: 'How God Loved', agreement: true, consent: true });
+  expect(sent[0].body).toMatchObject({ body: 'He gave his Son.', linkText: 'How God Loved', agreement: true, consent: true, comment: 'A typo.' });
 });
 
 test('on a note’s page, a moderator changes the published note directly', async ({ page }) => {
   const sent = await openNotePage(page, true);
-  await page.getByRole('button', { name: 'Change this note' }).click();
+  await expect(page.getByRole('button', { name: 'Change this note' })).toHaveCount(0);
+  await page.getByRole('button', { name: 'Suggest an improvement' }).click();
+  await expect(page.locator('#note-panel').getByRole('textbox', { name: 'Comment for moderators only' })).toHaveCount(0);
   const panel = page.locator('#note-panel');
   await panel.getByRole('textbox', { name: 'Note', exact: true }).fill('He gave his Son.');
   await expect(panel.getByRole('button', { name: 'Publish changes' })).toBeHidden();

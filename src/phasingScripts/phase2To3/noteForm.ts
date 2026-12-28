@@ -14,6 +14,8 @@ export type NoteFormValues = {
   agreement: boolean;
   submit: boolean;
   autoApproveHours?: string;
+  /** Seen only by moderators, with a suggested change. */
+  comment?: string;
 };
 type Options = {
   initial?: Partial<NoteFormValues>;
@@ -25,6 +27,8 @@ type Options = {
   submitLabel?: string;
   /** The first value of the moderator's "Auto-approve in … hours" (24 unless given). */
   hours?: string;
+  /** A box for a comment that only moderators see (with a suggested change). */
+  commentForModerators?: boolean;
   onSubmit: (values: NoteFormValues) => Promise<void>;
 };
 
@@ -65,7 +69,7 @@ function checkbox(label: string, name: string, checked = false): { row: HTMLLabe
   return { row: el('label', { className: 'note-check' }, input, el('span', {}, label)), input };
 }
 
-export function createNoteForm({ initial = {}, allowExisting = false, moderator = false, review = false, submitLabel, hours: firstHours = '24', onSubmit }: Options): { form: HTMLFormElement; read: () => NoteFormValues } {
+export function createNoteForm({ initial = {}, allowExisting = false, moderator = false, review = false, submitLabel, hours: firstHours = '24', commentForModerators = false, onSubmit }: Options): { form: HTMLFormElement; read: () => NoteFormValues } {
   const existing = checkbox('Use existing note page', 'useExisting');
   const existingLink = el('input', { type: 'text', name: 'existing', placeholder: 'https://notes.servewell.net/…', autocomplete: 'off' });
   const existingField = field('Link to the note page', existingLink);
@@ -87,6 +91,7 @@ export function createNoteForm({ initial = {}, allowExisting = false, moderator 
   submit.row.querySelector('span')!.replaceChildren('I contribute this content to the ',
     el('a', { href: 'https://creativecommons.org/publicdomain/zero/1.0/', target: '_blank', rel: 'noopener' }, 'public domain'),
     ' (waiving copyright) and submit for moderation to publish and possibly modify it');
+  const comment = el('textarea', { name: 'comment', rows: 3, maxLength: 2000, value: initial.comment ?? '' });
   const hours = el('input', { type: 'number', name: 'autoApproveHours', min: '0', max: '720', step: '1', value: firstHours });
   const hoursRow = el('label', { className: 'note-check' }, el('span', {}, 'Auto-approve in '), hours, el('span', {}, ' hours (0 = now)'));
   const status = el('p', { className: 'note-form-status' });
@@ -101,6 +106,7 @@ export function createNoteForm({ initial = {}, allowExisting = false, moderator 
   const form = el('form', { className: 'note-form', noValidate: true });
   if (allowExisting) addTo(form, existing.row, existingField);
   addTo(form, newNote);
+  if (commentForModerators) addTo(form, field('Comment for moderators only', comment));
   if (!review) addTo(form, submit.row, ...(moderator ? [hoursRow] : []), button);
   addTo(form, status);
 
@@ -121,7 +127,8 @@ export function createNoteForm({ initial = {}, allowExisting = false, moderator 
     ...(existing.input.checked ? { existing: existingLink.value.trim() } : {}),
     linkText: linkText.value.trim(), body: body.value.trim(), tags: tags.filter(({ input }) => input.checked).map(({ tag }) => tag),
     correction: correction.input.checked, agreement: agreement.input.checked, submit: submit.input.checked,
-    ...(moderator ? { autoApproveHours: hours.value } : {})
+    ...(moderator ? { autoApproveHours: hours.value } : {}),
+    ...(commentForModerators ? { comment: comment.value.trim() } : {})
   });
   form.addEventListener('submit', async event => {
     event.preventDefault();

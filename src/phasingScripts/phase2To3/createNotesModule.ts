@@ -21,7 +21,7 @@ const unsaved = unsavedCopy<{ path: string; editing?: string; words: string[]; v
 type Own = { href: string; linkText: string; state: string; live: boolean };
 
 const STATE_TEXT: Record<string, string> = {
-  draft: 'Draft', proposed: 'Submitted to publish', scheduled: 'Will be published automatically', rejected: 'Not accepted', published: 'Published'
+  draft: 'Draft', proposed: 'Submitted to publish', scheduled: 'Pending approval', rejected: 'Not accepted', published: 'Published'
 };
 
 export function createNotesModule(): AppModule {
@@ -123,7 +123,7 @@ export function createNotesModule(): AppModule {
     if (entries.length || mine.length) {
       const details = el('details', { open: true }, el('summary', {}, `Notes (${entries.length}${mine.length ? ` + ${mine.length}` : ''})`));
       if (entries.length) addTo(details, el('ul', {}, ...entries.map(entry => item(noteHref(entry.slug), entry.linkText, tagText(entry)))));
-      if (mine.length) addTo(details, el('p', { className: 'note-own-heading' }, 'Visible only to you'), el('ul', {}, ...mine.map(each => item(each.href, each.linkText, each.state))));
+      if (mine.length) addTo(details, el('p', { className: 'note-own-heading' }, 'Notes visible only to you'), el('ul', {}, ...mine.map(each => item(each.href, each.linkText, each.state))));
       addTo(section, details);
     }
     const button = el('button', { type: 'button', className: 'note-add' }, 'Add Note');
@@ -272,14 +272,6 @@ export function createNotesModule(): AppModule {
   type Published = { note: Pick<NoteDetail, 'id' | 'slug' | 'revision' | 'linkText' | 'body' | 'tags' | 'correction' | 'agreement'>; pending: boolean; mine: boolean; moderator: boolean };
   const readPublished = () => notesRequest<Published>(`/api/my/notes/${encodeURIComponent(notePage()!.dataset.notePage!)}/published`);
 
-  async function labelChangeButton() {
-    if (!changeButton || !signedIn) return;
-    try {
-      const { mine, moderator: canChange } = await readPublished();
-      changeButton.textContent = mine || canChange ? 'Change this note' : 'Suggest an improvement';
-    } catch { /* not published yet, as on a preview */ }
-  }
-
   async function changePublished() {
     if (!signedIn) { openPanel([]); return; } // it asks to sign in
     let published: Published;
@@ -307,7 +299,7 @@ export function createNotesModule(): AppModule {
         ? 'Your change is published right away, or after the hours you choose.'
         : 'A moderator reads your suggestion and may change the note to match it.'));
       const { form, read } = createNoteForm({
-        moderator: canChange, initial: unsaved.load() ?? note, submitLabel: canChange ? 'Publish changes' : 'Send suggestion', hours: '0',
+        moderator: canChange, initial: unsaved.load() ?? note, submitLabel: canChange ? 'Publish changes' : 'Send suggestion', hours: '0', commentForModerators: !canChange,
         onSubmit: async values => {
           if (canChange) {
             await notesRequest(`/api/moderation/notes/${encodeURIComponent(note.id)}`, 'POST', {
@@ -379,7 +371,7 @@ export function createNotesModule(): AppModule {
       void loadPublic();
 
       let user: string | null = null;
-      const refresh = () => loadOwn().then(openRequestedNote).then(restoreUnsaved).then(labelChangeButton);
+      const refresh = () => loadOwn().then(openRequestedNote).then(restoreUnsaved);
       const onAuth = (event: Event) => {
         const detail = (event as CustomEvent).detail;
         const next = detail?.authenticated ? String(detail.userId) : null;

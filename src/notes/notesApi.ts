@@ -76,11 +76,13 @@ async function submit({ db, env, auth, now }: Context, note: Note, payload: Reco
 async function suggestChange({ db, auth, now }: Context, note: Note, payload: Record<string, unknown>): Promise<unknown> {
 	if (payload.consent !== true) throw new NoteError('CONSENT_REQUIRED', 'To suggest a change, contribute your text to the public domain by checking the box.');
 	const fields = readFields(payload);
+	const comment = typeof payload.comment === 'string' ? payload.comment.trim().slice(0, 2000) : '';
 	const stance = fields.correction ? 'Corrects the words it is on' : fields.agreement ? 'Agrees with the words it is on' : 'Neither corrects nor agrees';
 	const description = [
 		`Suggested change to the note ${NOTES_SITE}/${note.slug}`,
-		`(To use it, open that page while signed in as a moderator and choose "Change this note".)`,
+		`(To use it, open that page while signed in as a moderator and choose "Suggest an improvement".)`,
 		'', `Link text: ${fields.linkText}`, `Tags: ${fields.tags.join(', ') || 'none'}`, stance, '', fields.body, '',
+		...(comment ? [`Comment for moderators: ${comment}`, ''] : []),
 		`The suggester contributed this text to the public domain (agreement ${CONSENT_VERSION}).`,
 	].join('\n');
 	await db.prepare(`INSERT INTO general_suggestions (id, user_id, title, description, categories, status, notify_submitter, created_at, updated_at)

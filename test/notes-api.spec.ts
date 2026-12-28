@@ -94,11 +94,12 @@ describe('notes', () => {
 		expect((await call('GET', `/api/my/notes/${note.id}/published`)).status).toBe(401);
 
 		expect((await call('POST', `/api/my/notes/${note.id}/suggest`, other, { ...FIELDS, body: 'He gave.' })).json.error.code).toBe('CONSENT_REQUIRED');
-		expect((await call('POST', `/api/my/notes/${note.id}/suggest`, other, { ...FIELDS, body: 'He gave.', consent: true })).json).toEqual({ ok: true });
+		expect((await call('POST', `/api/my/notes/${note.id}/suggest`, other, { ...FIELDS, body: 'He gave.', consent: true, comment: 'A typo.' })).json).toEqual({ ok: true });
 		const suggestion = await env.AUTH_DB.prepare(`SELECT title, description FROM general_suggestions WHERE status = 'pending'`).first<Json>();
 		expect(suggestion!.title).toBe('Change to the note "God’s Gift"');
 		expect(suggestion!.description).toContain('https://notes.servewell.net/Gods-Gift');
 		expect(suggestion!.description).toContain('He gave.');
+		expect(suggestion!.description).toContain('Comment for moderators: A typo.');
 		expect((await call('GET', '/api/moderation/count', moderator)).json).toMatchObject({ count: 1, suggestions: 0, noteChanges: 1, notes: 0, imported: 0 });
 
 		// Only a moderator changes it, and the change is published at once.

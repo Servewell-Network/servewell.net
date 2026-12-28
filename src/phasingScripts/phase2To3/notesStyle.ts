@@ -20,7 +20,7 @@ export function ensureNotesStyle() {
 .note-popover-section summary { cursor: pointer; font-weight: 600; }
 .note-popover-section a { color: var(--link, #1d4ed8); }
 .note-link-tags, .note-own-heading { color: var(--muted, #475467); font-size: .85em; }
-.note-own-heading { margin: .4rem 0 0; }
+.note-own-heading { margin: .9rem 0 0; }
 .note-word-popover { width: min(26rem, 92vw); box-sizing: border-box; padding: .7rem .9rem; border: 1px solid var(--pane-border, #dbe3ea); border-radius: .6rem; background: var(--pane-bg, #fff); color: inherit; font-size: 1rem; }
 .note-popover-section button, .note-panel button, .notes-actions button { font: inherit; cursor: pointer; padding: .35rem .8rem; border: 1px solid var(--pane-border, #94a3b8); border-radius: .35rem; background: var(--pane-bg, #fff); color: inherit; }
 .note-panel button.note-primary, .notes-actions button.note-primary { background: #1d4ed8; border-color: #1d4ed8; color: #fff; justify-self: start; }
