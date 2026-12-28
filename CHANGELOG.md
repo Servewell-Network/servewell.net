@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.1.36](https://github.com/Servewell-Network/servewell.net/compare/v0.1.35...v0.1.36) (2026-12-28)
+
+
+### Features
+
+* the Bible picker works on note pages and shows the current book and chapter ([0bf3b45](https://github.com/Servewell-Network/servewell.net/commit/0bf3b45f89f462a182ab32ec015c55441b06204d))
+
 ## [0.1.35](https://github.com/Servewell-Network/servewell.net/compare/v0.1.34...v0.1.35) (2026-12-28)
 
 
