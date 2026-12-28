@@ -26,7 +26,8 @@ export function createNotesModule(): AppModule {
   const own = new Map<string, Own[]>();
   let moderator = false;
   let signedIn = false;
-  let panel: { close: () => void; toggle: (id: string) => void } | null = null;
+  /** selecting: words tapped while the panel is open are added to the note or left out (until it is saved). */
+  let panel: { close: () => void; toggle: (id: string) => void; selecting: boolean } | null = null;
   const disposers: (() => void)[] = [];
 
   const notePage = () => document.querySelector<HTMLElement>('main[data-note-page]');
@@ -129,7 +130,7 @@ export function createNotesModule(): AppModule {
     if (!word) return;
     const id = wordId(word);
     if (!id) return;
-    if (panel) {
+    if (panel?.selecting) {
       event.preventDefault();
       event.stopImmediatePropagation();
       panel.toggle(id);
@@ -149,7 +150,7 @@ export function createNotesModule(): AppModule {
 
   // ---- adding a note ----
 
-  function openPanel(firstWords: string[], editing?: NoteDetail, restored?: NoteFormValues) {
+  function openPanel(firstWords: string[], editing?: NoteDetail, restored?: Partial<NoteFormValues>) {
     panel?.close();
     const chosen = new Set(firstWords);
     let read: (() => NoteFormValues) | null = null;
@@ -159,21 +160,24 @@ export function createNotesModule(): AppModule {
     const content = el('div', { className: 'note-panel-content' });
     const closeButton = el('button', { type: 'button', className: 'note-panel-close' }, 'Close');
     closeButton.setAttribute('aria-label', 'Close the note form');
+    const hint = el('p', { className: 'note-panel-hint' }, 'Tap more words to include them, or a highlighted word to leave it out.');
     const aside = el('aside', { id: PANEL_ID, className: 'note-panel' },
-      el('div', { className: 'note-panel-head' }, el('strong', {}, editing ? 'Change Note' : 'Add Note'), closeButton), words,
-      el('p', { className: 'note-panel-hint' }, 'Tap more words to include them, or a highlighted word to leave it out.'), content);
+      el('div', { className: 'note-panel-head' }, el('strong', {}, editing ? 'Change Note' : 'Add Note'), closeButton), words, hint, content);
     aside.setAttribute('aria-label', 'Add a note');
 
     const mark = () => {
-      const shown: string[] = [];
-      for (const word of wordElements()) {
-        const id = wordId(word);
-        const on = id !== null && chosen.has(id);
-        word.classList.toggle('note-chosen-word', on);
-        // A word can be on the page more than once, such as with the punctuation of another text.
-        if (on && word.offsetParent !== null) shown.push(word.textContent ?? '');
-      }
-      words.textContent = shown.length ? `On: ${shown.join(' … ')}` : 'Tap the words that the note is about.';
+      let shown = '';
+      let last = -2;
+      // A word can be on the page more than once, such as with the punctuation of another text: only the visible ones.
+      const visible = wordElements().filter(word => wordId(word) !== null && word.offsetParent !== null);
+      for (const word of wordElements()) word.classList.toggle('note-chosen-word', chosen.has(wordId(word) ?? ''));
+      visible.forEach((word, index) => {
+        if (!chosen.has(wordId(word)!)) return;
+        // Words next to each other are joined by a space; a gap between them is shown with "…".
+        shown += (shown ? (index === last + 1 ? ' ' : ' … ') : '') + (word.textContent ?? '');
+        last = index;
+      });
+      words.textContent = shown ? `On: ${shown}` : 'Tap the words that the note is about.';
     };
     const close = () => {
       forget();
@@ -182,7 +186,7 @@ export function createNotesModule(): AppModule {
       document.querySelectorAll('.note-chosen-word').forEach(word => word.classList.remove('note-chosen-word'));
       panel = null;
     };
-    panel = { close, toggle(id) { if (!chosen.delete(id)) chosen.add(id); mark(); remember(); } };
+    panel = { close, selecting: true, toggle(id) { if (!chosen.delete(id)) chosen.add(id); mark(); remember(); } };
     closeButton.addEventListener('click', close);
 
     const save = async (values: NoteFormValues) => {
@@ -203,6 +207,11 @@ export function createNotesModule(): AppModule {
       if (!done[1]) content.replaceChildren(el('p', {}, done[0]));
       forget();
       read = null;
+      // Saved: taps on words open their popovers again, and the panel only says what became of the note.
+      if (panel) panel.selecting = false;
+      hint.hidden = true;
+      words.hidden = true;
+      document.querySelectorAll('.note-chosen-word').forEach(word => word.classList.remove('note-chosen-word'));
       await Promise.all([loadOwn(), loadPublic()]);
     };
 
@@ -258,6 +267,14 @@ export function createNotesModule(): AppModule {
       this.active = true;
       ensureNotesStyle();
       document.querySelectorAll<HTMLElement>('[data-note-hint]').forEach(hint => { hint.hidden = false; });
+      // A note's page: a suggestion is a note on the words of this one that corrects them.
+      const legal = notePage()?.querySelector<HTMLElement>('.note-legal');
+      if (legal) {
+        const suggest = el('button', { type: 'button', className: 'note-suggest' }, 'Suggest an improvement');
+        suggest.addEventListener('click', () => openPanel([], undefined, { correction: true }));
+        legal.insertAdjacentElement('afterend', suggest);
+        disposers.push(() => suggest.remove());
+      }
       void loadPublic();
 
       let user: string | null = null;

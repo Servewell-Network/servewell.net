@@ -87,7 +87,7 @@ export function createNoteForm({ initial = {}, allowExisting = false, moderator 
 
   const newNote = el('div', { className: 'note-new-fields' },
     field('Note', body, 'Leave an empty line between paragraphs. Start a line with "- " for a list or "> " for a quotation. **Bold**, *italic*, [link text](https://…).'),
-    field('Link Text', linkText, 'The heading of the note’s page, and the text of links to it.'),
+    field('Link Text', linkText, 'The heading of the note’s page, and the text of links to it. Suggestion: Capitalize the first letter of each word.'),
     el('fieldset', { className: 'note-tag-choices' }, el('legend', {}, 'Tags'), ...tags.map(({ row }) => row)),
     stances);
   const form = el('form', { className: 'note-form', noValidate: true });

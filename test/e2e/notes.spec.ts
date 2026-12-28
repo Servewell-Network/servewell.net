@@ -41,9 +41,10 @@ test('a note is written beside the chapter, on as many words as are tapped', asy
   await word(page, 'gave').click();
   await word(page, 'world').click();
   await word(page, 'world').click(); // and left out again
+  await word(page, 'so').click(); // next to "loved", so no "…" between them
   await expect(page.locator('#word-popover-shared')).toBeHidden();
   const panel = page.locator('#note-panel');
-  await expect(panel).toContainText('On: loved … gave');
+  await expect(panel).toContainText('On: so loved … gave');
   await panel.getByRole('button', { name: 'Save draft' }).click();
   await expect(panel.getByRole('status')).toHaveText('Write the note first.');
   await panel.getByRole('textbox', { name: 'Note', exact: true }).fill('He gave.');
@@ -59,7 +60,13 @@ test('a note is written beside the chapter, on as many words as are tapped', asy
   await panel.getByRole('button', { name: 'Submit' }).click();
   await expect(panel.getByRole('link', { name: 'My Note' })).toHaveAttribute('href', '/my/drafts/my-note');
   const gave = `Jhn3:16.${await word(page, 'gave').getAttribute('data-w')}`;
-  expect(sent[0].body).toMatchObject({ linkText: 'My Note', body: 'He gave.', tags: ['Law of Love'], correction: false, agreement: true, submit: true, consent: true, words: [loved, gave] });
+  expect(sent[0].body).toMatchObject({ linkText: 'My Note', body: 'He gave.', tags: ['Law of Love'], correction: false, agreement: true, submit: true, consent: true, words: [loved, gave, expect.stringMatching(/^Jhn3:16\.t/)] });
+  // Saved: the panel no longer asks for words, and a tap on a word opens its popover again.
+  await expect(panel.getByText('Tap more words to include them')).toBeHidden();
+  await expect(panel.locator('.note-chosen')).toBeHidden();
+  await word(page, 'gave').click();
+  await expect(page.locator('#word-popover-shared')).toBeVisible();
+  await page.keyboard.press('Escape');
   await panel.getByRole('button', { name: 'Close' }).click();
   await expect(word(page, 'loved').locator('xpath=..').locator('.word-note-count')).toHaveText('1 + 1');
   await word(page, 'loved').click();
@@ -129,4 +136,27 @@ test('a change being made on a draft’s page comes back after the page is reloa
   await expect.poll(() => page.evaluate(() => Object.keys(localStorage).some(key => key.startsWith('servewell-note-unsaved')))).toBe(false);
   await page.reload();
   await expect(body).toHaveValue('They lived east of Teheran.');
+});
+
+test('a note’s page offers to suggest an improvement, and its quotation has no numbers', async ({ page }) => {
+  await page.route('**/notes-preview/_index/**', route => route.request().url().endsWith('/Jhn3.json')
+    ? route.fulfill({ json: { page: 'Jhn3', notes: [{ ...NOTE, words: ['Jhn3:16.t4'] }] } }) : route.fulfill({ status: 404, body: '' }));
+  await page.route('**/api/auth/me', route => route.fulfill({ json: { authenticated: true, userId: 'u1', email: 'reader@example.com', roles: [] } }));
+  await page.route('**/api/my/notes', route => route.fulfill({ json: { moderator: false, notes: [], links: [] } }));
+  await page.route('**/notes-preview/how-god-loved', route => route.fulfill({ contentType: 'text/html', body: `<!doctype html><html><body>
+<main class="note-page" data-note-page="n-1"><h1>How God Loved</h1>
+<section class="note-context"><blockquote><span class="note-word" data-id="Jhn3:16.t4">loved</span></blockquote></section>
+<article class="note-body"><p><span class="note-word" data-w="w1">He</span> <span class="note-word" data-w="w2">gave.</span></p></article>
+<p class="note-legal">The text of this note is in the public domain.</p></main>
+<script src="/js/servewell-app-shell.js"></script></body></html>` }));
+  await page.goto('/notes-preview/how-god-loved');
+  const quoted = page.locator('.note-context .note-word');
+  await expect(quoted).toHaveAttribute('data-notes', '1');
+  expect(await quoted.evaluate(word => getComputedStyle(word, '::after').content)).toBe('none');
+  await page.getByRole('button', { name: 'Suggest an improvement' }).click();
+  const panel = page.locator('#note-panel');
+  await expect(panel).toContainText('Tap the words that the note is about.');
+  await expect(panel.getByRole('radio', { name: 'This corrects the words it is on' })).toBeChecked();
+  await page.locator('.note-body .note-word', { hasText: 'gave.' }).click();
+  await expect(panel).toContainText('On: gave.');
 });

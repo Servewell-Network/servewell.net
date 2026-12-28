@@ -6217,7 +6217,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
       "div",
       { className: "note-new-fields" },
       field("Note", body, 'Leave an empty line between paragraphs. Start a line with "- " for a list or "> " for a quotation. **Bold**, *italic*, [link text](https://\u2026).'),
-      field("Link Text", linkText, "The heading of the note\u2019s page, and the text of links to it."),
+      field("Link Text", linkText, "The heading of the note\u2019s page, and the text of links to it. Suggestion: Capitalize the first letter of each word."),
       el("fieldset", { className: "note-tag-choices" }, el("legend", {}, "Tags"), ...tags.map(({ row }) => row)),
       stances
     );
@@ -6276,12 +6276,13 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     const style = document.createElement("style");
     style.id = STYLE_ID4;
     style.textContent = `
-/* A stripe under each word that has notes, whichever interlinears are chosen */
-.has-notes { box-shadow: 0 2px 0 0 #d97706; }
-.has-own-notes { box-shadow: 0 2px 0 0 #94a3b8; }
 .note-word { cursor: pointer; border-radius: 2px; }
 .note-word:hover { background: rgba(217, 119, 6, .15); }
 .note-word[data-notes]::after { content: attr(data-notes); margin-left: .15em; font-size: .6em; vertical-align: super; color: var(--muted, #475467); }
+/* On a note's page, under the public-domain line */
+.note-suggest { margin: .25rem 0 1rem; padding: .35rem .8rem; border: 1px solid var(--pane-border, #dbe3ea); border-radius: .4rem; background: var(--pane-bg, #fff); color: inherit; font: inherit; cursor: pointer; }
+/* No numbers in the quotation of the Bible at the top of a note's page */
+.note-context .note-word[data-notes]::after { content: none; }
 .word-note-count { font-weight: 600; }
 .word-note-count .own { opacity: .6; font-weight: 400; }
 .word-token.note-chosen-word, .note-word.note-chosen-word { background: #fbbf24; color: #1f2937; }
@@ -6423,7 +6424,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
       if (!word) return;
       const id = wordId(word);
       if (!id) return;
-      if (panel) {
+      if (panel?.selecting) {
         event.preventDefault();
         event.stopImmediatePropagation();
         panel.toggle(id);
@@ -6452,24 +6453,27 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
       const content = el("div", { className: "note-panel-content" });
       const closeButton = el("button", { type: "button", className: "note-panel-close" }, "Close");
       closeButton.setAttribute("aria-label", "Close the note form");
+      const hint = el("p", { className: "note-panel-hint" }, "Tap more words to include them, or a highlighted word to leave it out.");
       const aside = el(
         "aside",
         { id: PANEL_ID, className: "note-panel" },
         el("div", { className: "note-panel-head" }, el("strong", {}, editing ? "Change Note" : "Add Note"), closeButton),
         words,
-        el("p", { className: "note-panel-hint" }, "Tap more words to include them, or a highlighted word to leave it out."),
+        hint,
         content
       );
       aside.setAttribute("aria-label", "Add a note");
       const mark = () => {
-        const shown2 = [];
-        for (const word of wordElements()) {
-          const id = wordId(word);
-          const on = id !== null && chosen.has(id);
-          word.classList.toggle("note-chosen-word", on);
-          if (on && word.offsetParent !== null) shown2.push(word.textContent ?? "");
-        }
-        words.textContent = shown2.length ? `On: ${shown2.join(" \u2026 ")}` : "Tap the words that the note is about.";
+        let shown2 = "";
+        let last = -2;
+        const visible = wordElements().filter((word) => wordId(word) !== null && word.offsetParent !== null);
+        for (const word of wordElements()) word.classList.toggle("note-chosen-word", chosen.has(wordId(word) ?? ""));
+        visible.forEach((word, index) => {
+          if (!chosen.has(wordId(word))) return;
+          shown2 += (shown2 ? index === last + 1 ? " " : " \u2026 " : "") + (word.textContent ?? "");
+          last = index;
+        });
+        words.textContent = shown2 ? `On: ${shown2}` : "Tap the words that the note is about.";
       };
       const close = () => {
         forget();
@@ -6478,7 +6482,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
         document.querySelectorAll(".note-chosen-word").forEach((word) => word.classList.remove("note-chosen-word"));
         panel = null;
       };
-      panel = { close, toggle(id) {
+      panel = { close, selecting: true, toggle(id) {
         if (!chosen.delete(id)) chosen.add(id);
         mark();
         remember();
@@ -6500,6 +6504,10 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
         if (!done[1]) content.replaceChildren(el("p", {}, done[0]));
         forget();
         read = null;
+        if (panel) panel.selecting = false;
+        hint.hidden = true;
+        words.hidden = true;
+        document.querySelectorAll(".note-chosen-word").forEach((word) => word.classList.remove("note-chosen-word"));
         await Promise.all([loadOwn(), loadPublic()]);
       };
       if (signedIn) {
@@ -6549,6 +6557,13 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
         document.querySelectorAll("[data-note-hint]").forEach((hint) => {
           hint.hidden = false;
         });
+        const legal = notePage()?.querySelector(".note-legal");
+        if (legal) {
+          const suggest = el("button", { type: "button", className: "note-suggest" }, "Suggest an improvement");
+          suggest.addEventListener("click", () => openPanel([], void 0, { correction: true }));
+          legal.insertAdjacentElement("afterend", suggest);
+          disposers.push(() => suggest.remove());
+        }
         void loadPublic();
         let user = null;
         const refresh = () => loadOwn().then(openRequestedNote).then(restoreUnsaved);

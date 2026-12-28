@@ -5,12 +5,13 @@ export function ensureNotesStyle() {
   const style = document.createElement('style');
   style.id = STYLE_ID;
   style.textContent = `
-/* A stripe under each word that has notes, whichever interlinears are chosen */
-.has-notes { box-shadow: 0 2px 0 0 #d97706; }
-.has-own-notes { box-shadow: 0 2px 0 0 #94a3b8; }
 .note-word { cursor: pointer; border-radius: 2px; }
 .note-word:hover { background: rgba(217, 119, 6, .15); }
 .note-word[data-notes]::after { content: attr(data-notes); margin-left: .15em; font-size: .6em; vertical-align: super; color: var(--muted, #475467); }
+/* On a note's page, under the public-domain line */
+.note-suggest { margin: .25rem 0 1rem; padding: .35rem .8rem; border: 1px solid var(--pane-border, #dbe3ea); border-radius: .4rem; background: var(--pane-bg, #fff); color: inherit; font: inherit; cursor: pointer; }
+/* No numbers in the quotation of the Bible at the top of a note's page */
+.note-context .note-word[data-notes]::after { content: none; }
 .word-note-count { font-weight: 600; }
 .word-note-count .own { opacity: .6; font-weight: 400; }
 .word-token.note-chosen-word, .note-word.note-chosen-word { background: #fbbf24; color: #1f2937; }

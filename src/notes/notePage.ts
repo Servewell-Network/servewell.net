@@ -57,7 +57,7 @@ export function renderNotePage(id: string, slug: string, copy: NoteCopy, sources
 <main class="note-page" data-note-page="${escapeHtml(id)}">
 <h1>${title}</h1>
 ${renderNoteArticle(copy, sources, SITE)}
-<p class="note-legal">The text of this note is in the public domain. <a href="${SITE}/">ServeWell.Net</a></p>
+<p class="note-legal">The text of this note is in the public domain.</p>
 </main>
 <script src="${SITE}/js/servewell-app-shell.js"></script>
 </body></html>`;
