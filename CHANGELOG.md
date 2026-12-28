@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.1.32](https://github.com/Servewell-Network/servewell.net/compare/v0.1.31...v0.1.32) (2026-12-28)
+
+
+### Bug Fixes
+
+* a change being made on a draft's page is kept if the browser reloads the page ([06837c0](https://github.com/Servewell-Network/servewell.net/commit/06837c0fd45e2171cd564015f83fa8d40cfab3f7))
+* a note being written is kept if the browser reloads the page ([8e122cb](https://github.com/Servewell-Network/servewell.net/commit/8e122cb581ef999a8a68358ded8c499336eb2d1b))
+
 ## [0.1.31](https://github.com/Servewell-Network/servewell.net/compare/v0.1.30...v0.1.31) (2026-12-28)
 
 
