@@ -12,7 +12,9 @@
 export const SHARED_PREF_COOKIES: Record<string, string> = {
   'servewell-theme': 'sw-theme',
   'servewell-module-reverent-capitals': 'sw-reverent-capitals',
-  'servewell-nt-text': 'sw-nt-text'
+  'servewell-nt-text': 'sw-nt-text',
+  // The chapter read last ("Jhn 3"), for the Bible picker on word and note pages. Not needed before drawing.
+  'servewell-nav-last': 'sw-nav-last'
 };
 
 const ONE_YEAR_SECONDS = 365 * 24 * 60 * 60;

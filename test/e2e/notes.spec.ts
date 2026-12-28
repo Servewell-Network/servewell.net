@@ -197,3 +197,38 @@ test('on a note’s page, a moderator changes the published note directly', asyn
   expect(sent[0].url).toContain('/api/moderation/notes/n-1');
   expect(sent[0].body).toMatchObject({ decision: 'edit', revision: 3, body: 'He gave his Son.', hours: '0' });
 });
+
+test('the Bible picker shows the current book and chapter, on chapter pages and on note pages', async ({ page }) => {
+  await page.goto('/-/John/3');
+  await page.locator('#bible-nav-btns .nav-ref-btn').first().click();
+  const picker = page.locator('#bible-nav-popover');
+  await expect(picker.locator('.nav-book-btn--current')).toHaveText('Jhn');
+  await picker.locator('.nav-book-btn--current').click();
+  await expect(picker.locator('[aria-current="page"]')).toHaveText('3');
+
+  // A note's page has no Bible text of its own: the chapter it quotes is current.
+  await page.route('https://servewell.net/-/Genesis/1', route => route.fulfill({ path: 'public/-/Genesis/1.html', contentType: 'text/html' }));
+  await page.route('**/notes-preview/on-love', route => route.fulfill({ contentType: 'text/html', body: `<!doctype html><html><body>
+<main class="note-page" data-note-page="n-2"><h1>On Love</h1>
+<section class="note-context"><blockquote><span class="note-word" data-id="Mat5:44.t5">love</span></blockquote></section>
+<article class="note-body"><p>Love them.</p></article></main>
+<script src="/js/servewell-app-shell.js"></script></body></html>` }));
+  await page.goto('/notes-preview/on-love');
+  await page.locator('#bible-nav-btns .nav-ref-btn').first().click();
+  await expect(picker.locator('.nav-book-btn--current')).toHaveText('Mat');
+  await picker.locator('.nav-book-btn--current').click();
+  await expect(picker.locator('[aria-current="page"]')).toHaveText('5');
+  await expect(picker.locator('[aria-current="page"]')).toHaveAttribute('href', 'https://servewell.net/-/Matthew/5');
+});
+
+test('on a word page, the Bible picker shows the chapter read last', async ({ page }) => {
+  await page.goto('/-/Psalms/23');
+  await expect(page.locator('#bible-nav-btns')).toBeVisible();
+  await page.route('https://servewell.net/-/Genesis/1', route => route.fulfill({ path: 'public/-/Genesis/1.html', contentType: 'text/html' }));
+  await page.goto('/test-r2/aaron');
+  await page.locator('#bible-nav-btns .nav-ref-btn').first().click();
+  const picker = page.locator('#bible-nav-popover');
+  await expect(picker.locator('.nav-book-btn--current')).toHaveText('Psa');
+  await picker.locator('.nav-book-btn--current').click();
+  await expect(picker.locator('[aria-current="page"]')).toHaveText('23');
+});

@@ -1,5 +1,6 @@
 import type { Delegator } from './createDelegator';
 import type { AppModule } from './createModuleRegistry';
+import { readPref, writePref } from './sharedPrefs';
 
 // ---- page-embedded book data -----------------------------------------------
 
@@ -62,6 +63,7 @@ function loadNavDataFromHtml(html: string): NavData | null {
 
 const STORAGE_KEY_BOOKMARKS   = 'servewell-nav-bookmarks';
 const STORAGE_KEY_ALPHABETICAL = 'servewell-nav-alphabetical';
+const STORAGE_KEY_LAST = 'servewell-nav-last';
 
 // ---- helpers ----------------------------------------------------------------
 
@@ -300,6 +302,14 @@ const CSS = `
 }
 
 .nav-back-btn:hover { color: var(--fg); }
+
+/* The current book and chapter in the picker */
+.nav-book-btn--current, .nav-ch-btn--current {
+  background: #d56f13;
+  border-color: #d56f13;
+  color: #fff;
+  font-weight: 700;
+}
 `;
 
 // ---- module -----------------------------------------------------------------
@@ -347,6 +357,17 @@ export function createBibleNavModule(delegator: Delegator): AppModule {
     const book = main.dataset.book ?? '';
     const chapter = parseInt(main.dataset.chapter ?? '0', 10);
     return (book && chapter) ? { book, chapter } : null;
+  }
+
+  /** The chapter to show as current in the picker: this chapter page's; on a note's page, the chapter it quotes;
+   * elsewhere (word pages), the chapter read last, from a cookie shared by servewell.net and its subdomains. */
+  function getHighlightRef(): NavRef | null {
+    const current = getCurrentRef();
+    if (current) return current;
+    const quoted = /^([1-3]?[A-Za-z]+)(\d+):/.exec(document.querySelector<HTMLElement>('.note-context [data-id]')?.dataset.id ?? '');
+    if (quoted) return { book: quoted[1], chapter: Number(quoted[2]) };
+    const last = /^(\S+) (\d+)$/.exec(readPref(STORAGE_KEY_LAST));
+    return last ? { book: last[1], chapter: Number(last[2]) } : null;
   }
 
   function loadStorage() {
@@ -508,6 +529,10 @@ export function createBibleNavModule(delegator: Delegator): AppModule {
     const slotRef: NavRef | null = isCurrentSlot
       ? currentRef
       : (bookmarks[bmIdx] ?? null);
+    const marked = (isCurrentSlot ? getHighlightRef() : slotRef)?.book;
+    const bookButton = (b: BookInfo) => b.abbr === marked
+      ? `<button type="button" class="nav-book-btn nav-book-btn--current" aria-current="true" data-nav-pick-book="${escHtml(b.abbr)}">${escHtml(b.displayAbbr)}</button>`
+      : `<button type="button" class="nav-book-btn" data-nav-pick-book="${escHtml(b.abbr)}">${escHtml(b.displayAbbr)}</button>`;
 
     // top controls
     let topControls = '';
@@ -536,7 +561,7 @@ export function createBibleNavModule(delegator: Delegator): AppModule {
     let booksHtml: string;
     if (alphabetical) {
       const sorted = [...data.books].sort((a, b) => a.displayAbbr.localeCompare(b.displayAbbr));
-      const btns = sorted.map(b => `<button type="button" class="nav-book-btn" data-nav-pick-book="${escHtml(b.abbr)}">${escHtml(b.displayAbbr)}</button>`).join('');
+      const btns = sorted.map(bookButton).join('');
       booksHtml = `<div class="nav-book-group">${btns}</div>`;
     } else {
       const bookMap = new Map(data.books.map(b => [b.abbr, b]));
@@ -544,7 +569,7 @@ export function createBibleNavModule(delegator: Delegator): AppModule {
         const btns = section.map(abbr => {
           const b = bookMap.get(abbr);
           if (!b) return '';
-          return `<button type="button" class="nav-book-btn" data-nav-pick-book="${escHtml(b.abbr)}">${escHtml(b.displayAbbr)}</button>`;
+          return bookButton(b);
         }).join('');
         return `<div class="nav-book-group">${btns}</div>`;
       }).join('');
@@ -560,8 +585,12 @@ export function createBibleNavModule(delegator: Delegator): AppModule {
   function renderChaptersView(abbr: string): string {
     const book = getBook(abbr);
     if (!book) return '';
+    const marked = activeSlot === 'current' ? getHighlightRef() : (bookmarks[activeSlot] ?? null);
+    const current = marked?.book === abbr ? marked.chapter : 0;
     const links = Array.from({ length: book.chapters }, (_, i) => i + 1)
-      .map(n => `<a class="nav-ch-btn" href="${escHtml(chapterUrl(book.url, n))}">${n}</a>`)
+      .map(n => n === current
+        ? `<a class="nav-ch-btn nav-ch-btn--current" aria-current="page" href="${escHtml(chapterUrl(book.url, n))}">${n}</a>`
+        : `<a class="nav-ch-btn" href="${escHtml(chapterUrl(book.url, n))}">${n}</a>`)
       .join('');
     return `<div class="nav-pop-inner">
 <div class="nav-pop-header"><button type="button" class="nav-back-btn" id="nav-back" aria-label="Back to book list">&#8249;</button><strong>${escHtml(book.name)}</strong></div>
@@ -582,6 +611,9 @@ export function createBibleNavModule(delegator: Delegator): AppModule {
       module.active = true;
 
       loadStorage();
+      // Remember this chapter, so that word and note pages can show it as current in the picker.
+      const reading = getCurrentRef();
+      if (reading) writePref(STORAGE_KEY_LAST, `${reading.book} ${reading.chapter}`);
       ensureNavDataLoaded();
       injectOnce();
       renderTopbar();

@@ -1,15 +1,14 @@
 # Cloudflare Pages / Workers static asset response headers.
-# Allow words.servewell.net to fetch the word search index cross-origin.
+# These files are public and read without cookies, so any site may fetch them. Word pages
+# (words.servewell.net) and note pages (notes.servewell.net) use them for search and for the
+# Bible picker, which loads the list of books and chapters from a chapter page.
 /_word_index.json
-  Access-Control-Allow-Origin: https://words.servewell.net
+  Access-Control-Allow-Origin: *
 /_majority_text.json
-  Access-Control-Allow-Origin: https://words.servewell.net
+  Access-Control-Allow-Origin: *
 /_similar_words.json
-  Access-Control-Allow-Origin: https://words.servewell.net
+  Access-Control-Allow-Origin: *
 /_trad_index.json
-  Access-Control-Allow-Origin: https://words.servewell.net
-
-# Allow words.servewell.net to fetch chapter pages cross-origin.
-# Needed by the Bible nav widget on word pages to load the book/chapter list.
+  Access-Control-Allow-Origin: *
 /-/*
-  Access-Control-Allow-Origin: https://words.servewell.net
+  Access-Control-Allow-Origin: *

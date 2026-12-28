@@ -1349,7 +1349,9 @@ body.app-panel-open #app-shell-root .app-overlay {
   var SHARED_PREF_COOKIES = {
     "servewell-theme": "sw-theme",
     "servewell-module-reverent-capitals": "sw-reverent-capitals",
-    "servewell-nt-text": "sw-nt-text"
+    "servewell-nt-text": "sw-nt-text",
+    // The chapter read last ("Jhn 3"), for the Bible picker on word and note pages. Not needed before drawing.
+    "servewell-nav-last": "sw-nav-last"
   };
   var ONE_YEAR_SECONDS = 365 * 24 * 60 * 60;
   var SHARED_DOMAIN = "servewell.net";
@@ -1690,6 +1692,7 @@ body.app-panel-open #app-shell-root .app-overlay {
   }
   var STORAGE_KEY_BOOKMARKS = "servewell-nav-bookmarks";
   var STORAGE_KEY_ALPHABETICAL = "servewell-nav-alphabetical";
+  var STORAGE_KEY_LAST = "servewell-nav-last";
   function isChapterRoute(pathname) {
     return /^\/-\/[^/]+\/(\d+)(?:\.html)?\/?$/.test(pathname);
   }
@@ -1918,6 +1921,14 @@ body.app-panel-open #app-shell-root .app-overlay {
 }
 
 .nav-back-btn:hover { color: var(--fg); }
+
+/* The current book and chapter in the picker */
+.nav-book-btn--current, .nav-ch-btn--current {
+  background: #d56f13;
+  border-color: #d56f13;
+  color: #fff;
+  font-weight: 700;
+}
 `;
   function createBibleNavModule(delegator) {
     let bookmarks = [];
@@ -1949,6 +1960,14 @@ body.app-panel-open #app-shell-root .app-overlay {
       const book = main.dataset.book ?? "";
       const chapter = parseInt(main.dataset.chapter ?? "0", 10);
       return book && chapter ? { book, chapter } : null;
+    }
+    function getHighlightRef() {
+      const current = getCurrentRef();
+      if (current) return current;
+      const quoted = /^([1-3]?[A-Za-z]+)(\d+):/.exec(document.querySelector(".note-context [data-id]")?.dataset.id ?? "");
+      if (quoted) return { book: quoted[1], chapter: Number(quoted[2]) };
+      const last = /^(\S+) (\d+)$/.exec(readPref(STORAGE_KEY_LAST));
+      return last ? { book: last[1], chapter: Number(last[2]) } : null;
     }
     function loadStorage() {
       try {
@@ -2085,6 +2104,8 @@ body.app-panel-open #app-shell-root .app-overlay {
       const bmIdx = typeof activeSlot === "number" ? activeSlot : -1;
       const currentRef = getCurrentRef();
       const slotRef = isCurrentSlot ? currentRef : bookmarks[bmIdx] ?? null;
+      const marked = (isCurrentSlot ? getHighlightRef() : slotRef)?.book;
+      const bookButton = (b) => b.abbr === marked ? `<button type="button" class="nav-book-btn nav-book-btn--current" aria-current="true" data-nav-pick-book="${escHtml(b.abbr)}">${escHtml(b.displayAbbr)}</button>` : `<button type="button" class="nav-book-btn" data-nav-pick-book="${escHtml(b.abbr)}">${escHtml(b.displayAbbr)}</button>`;
       let topControls = "";
       if (isCurrentSlot && currentRef) {
         const checked = isCurrentBookmarked() ? " checked" : "";
@@ -2107,7 +2128,7 @@ body.app-panel-open #app-shell-root .app-overlay {
       let booksHtml;
       if (alphabetical) {
         const sorted = [...data.books].sort((a2, b) => a2.displayAbbr.localeCompare(b.displayAbbr));
-        const btns = sorted.map((b) => `<button type="button" class="nav-book-btn" data-nav-pick-book="${escHtml(b.abbr)}">${escHtml(b.displayAbbr)}</button>`).join("");
+        const btns = sorted.map(bookButton).join("");
         booksHtml = `<div class="nav-book-group">${btns}</div>`;
       } else {
         const bookMap = new Map(data.books.map((b) => [b.abbr, b]));
@@ -2115,7 +2136,7 @@ body.app-panel-open #app-shell-root .app-overlay {
           const btns = section.map((abbr) => {
             const b = bookMap.get(abbr);
             if (!b) return "";
-            return `<button type="button" class="nav-book-btn" data-nav-pick-book="${escHtml(b.abbr)}">${escHtml(b.displayAbbr)}</button>`;
+            return bookButton(b);
           }).join("");
           return `<div class="nav-book-group">${btns}</div>`;
         }).join("");
@@ -2129,7 +2150,9 @@ body.app-panel-open #app-shell-root .app-overlay {
     function renderChaptersView(abbr) {
       const book = getBook(abbr);
       if (!book) return "";
-      const links = Array.from({ length: book.chapters }, (_, i) => i + 1).map((n2) => `<a class="nav-ch-btn" href="${escHtml(chapterUrl(book.url, n2))}">${n2}</a>`).join("");
+      const marked = activeSlot === "current" ? getHighlightRef() : bookmarks[activeSlot] ?? null;
+      const current = marked?.book === abbr ? marked.chapter : 0;
+      const links = Array.from({ length: book.chapters }, (_, i) => i + 1).map((n2) => n2 === current ? `<a class="nav-ch-btn nav-ch-btn--current" aria-current="page" href="${escHtml(chapterUrl(book.url, n2))}">${n2}</a>` : `<a class="nav-ch-btn" href="${escHtml(chapterUrl(book.url, n2))}">${n2}</a>`).join("");
       return `<div class="nav-pop-inner">
 <div class="nav-pop-header"><button type="button" class="nav-back-btn" id="nav-back" aria-label="Back to book list">&#8249;</button><strong>${escHtml(book.name)}</strong></div>
 <div class="nav-ch-grid">${links}</div>
@@ -2144,6 +2167,8 @@ body.app-panel-open #app-shell-root .app-overlay {
         if (module.active) return;
         module.active = true;
         loadStorage();
+        const reading = getCurrentRef();
+        if (reading) writePref(STORAGE_KEY_LAST, `${reading.book} ${reading.chapter}`);
         ensureNavDataLoaded();
         injectOnce2();
         renderTopbar();
