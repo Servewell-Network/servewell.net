@@ -22,6 +22,7 @@ This file is the canonical project guidance for architecture, modularity, and sa
 4. Keep runtime concerns separated.
 - Worker routing stays minimal and focused in `src/index.ts`.
 - Static content is served from `public/` via Wrangler assets config.
+- Don't put the Worker in front of pages that can be served without it. Chapter pages (static assets), word pages (words.servewell.net) and note pages (notes.servewell.net) come straight from storage. Keep it that way unless something can't be done otherwise; small conveniences (such as accepting any capitalization in a note address) are not worth the extra requests.
 - Data processing and rendering logic stays in `src/phasingScripts/`.
 
 5. Build client features as modules with lifecycle.
