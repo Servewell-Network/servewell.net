@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.1.31](https://github.com/Servewell-Network/servewell.net/compare/v0.1.30...v0.1.31) (2026-12-28)
+
+
+### Features
+
+* new tags for notes, and one choice between correcting or agreeing with the words ([21e7230](https://github.com/Servewell-Network/servewell.net/commit/21e72305e24a1229b471a2065fc7a80b2e28dc61))
+
 ## [0.1.30](https://github.com/Servewell-Network/servewell.net/compare/v0.1.29...v0.1.30) (2026-12-20)
 
 
