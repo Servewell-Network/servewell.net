@@ -13,7 +13,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ti4:1	1Ti4:1.t12	word	some	G5100	1Ti4:1.11		
 1Ti4:1	1Ti4:1.t13	word	will	G868	1Ti4:1.10		
 1Ti4:1	1Ti4:1.t14	word	abandon	G868	1Ti4:1.10		
-1Ti4:1	1Ti4:1.t15	word	the	G3588			1Ti4:1.01+1Ti4:1.12
+1Ti4:1	1Ti4:1.t15	word	the	G3588	1Ti4:1.12		
 1Ti4:1	1Ti4:1.t16	word	faith	G4102	1Ti4:1.13		
 1Ti4:1	1Ti4:1.t17	word	to	G4337	1Ti4:1.15		
 1Ti4:1	1Ti4:1.t18	word	follow	G4337	1Ti4:1.14		
@@ -64,7 +64,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ti4:3	1Ti4:3.t24	word	believe	G4103	1Ti4:3.14		
 1Ti4:3	1Ti4:3.t25	word	and	G2532	1Ti4:3.15		
 1Ti4:3	1Ti4:3.t26	word	know	G1921	1Ti4:3.16		
-1Ti4:3	1Ti4:3.t27	word	the	G3588			1Ti4:3.06+1Ti4:3.13+1Ti4:3.17
+1Ti4:3	1Ti4:3.t27	word	the	G3588	1Ti4:3.17		
 1Ti4:3	1Ti4:3.t28	word	truth.	G225	1Ti4:3.18		
 1Ti4:4	1Ti4:4.t1	word	For	G3754	1Ti4:4.01		
 1Ti4:4	1Ti4:4.t2	word	every	G3956	1Ti4:4.02		
@@ -102,7 +102,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ti4:6	1Ti4:6.t6	word	these	G3778	1Ti4:6.01		
 1Ti4:6	1Ti4:6.t7	word	things	G3778	1Ti4:6.01		
 1Ti4:6	1Ti4:6.t8	word	to	G3588	1Ti4:6.03		
-1Ti4:6	1Ti4:6.t9	word	the	G3588			1Ti4:6.03+1Ti4:6.11+1Ti4:6.13+1Ti4:6.16
+1Ti4:6	1Ti4:6.t9	word	the	G3588	1Ti4:6.03		
 1Ti4:6	1Ti4:6.t10	word	brothers,	G80	1Ti4:6.04		
 1Ti4:6	1Ti4:6.t11	word	you	G1510	1Ti4:6.06		
 1Ti4:6	1Ti4:6.t12	word	will	G1510	1Ti4:6.06		
@@ -115,7 +115,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ti4:6	1Ti4:6.t19	word	Jesus,	G2424	1Ti4:6.09		
 1Ti4:6	1Ti4:6.t20	word	nourished	G1789	1Ti4:6.10		
 1Ti4:6	1Ti4:6.t21	word	by	G3588	1Ti4:6.11		
-1Ti4:6	1Ti4:6.t22	word	the	G3588			1Ti4:6.03+1Ti4:6.11+1Ti4:6.13+1Ti4:6.16
+1Ti4:6	1Ti4:6.t22	word	the	G3588	1Ti4:6.11		
 1Ti4:6	1Ti4:6.t23	word	words	G3056	1Ti4:6.12		
 1Ti4:6	1Ti4:6.t24	word	of	G4102	1Ti4:6.13		
 1Ti4:6	1Ti4:6.t25	word	faith	G4102	1Ti4:6.14		
@@ -154,12 +154,12 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ti4:8	1Ti4:8.t15	word	holding	G2192	1Ti4:8.17		
 1Ti4:8	1Ti4:8.t16	word	promise	G1860	1Ti4:8.16		
 1Ti4:8	1Ti4:8.t17	word	for	G3588	1Ti4:8.12		
-1Ti4:8	1Ti4:8.t18	word	the	G3588			1Ti4:8.01+1Ti4:8.09+1Ti4:8.19+1Ti4:8.22
+1Ti4:8	1Ti4:8.t18	word	the	G3588	1Ti4:8.19		
 1Ti4:8	1Ti4:8.t19	word	present	G3568	1Ti4:8.20		
 1Ti4:8	1Ti4:8.t20	word	life	G2222	1Ti4:8.18		
 1Ti4:8	1Ti4:8.t21	word	and	G2532	1Ti4:8.21		
 1Ti4:8	1Ti4:8.t22	word	for	G3588	1Ti4:8.12		
-1Ti4:8	1Ti4:8.t23	word	the	G3588			1Ti4:8.01+1Ti4:8.09+1Ti4:8.19+1Ti4:8.22
+1Ti4:8	1Ti4:8.t23	word	the	G3588	1Ti4:8.22		
 1Ti4:8	1Ti4:8.t24	word	[one]	G3588	None		
 1Ti4:8	1Ti4:8.t25	word	to	G3195	1Ti4:8.23		
 1Ti4:8	1Ti4:8.t26	word	come.	G3195	1Ti4:8.23		
@@ -220,7 +220,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ti4:12	1Ti4:12.t10	word	an	G5179			1Ti4:12.03+1Ti4:12.09
 1Ti4:12	1Ti4:12.t11	word	example	G5179	1Ti4:12.07		
 1Ti4:12	1Ti4:12.t12	word	for	G3588	1Ti4:12.09		
-1Ti4:12	1Ti4:12.t13	word	the	G3588			1Ti4:12.03+1Ti4:12.09
+1Ti4:12	1Ti4:12.t13	word	the	G3588	1Ti4:12.09		
 1Ti4:12	1Ti4:12.t14	word	believers	G4103	1Ti4:12.10		
 1Ti4:12	1Ti4:12.t15	word	in	G1722	1Ti4:12.11		
 1Ti4:12	1Ti4:12.t16	word	speech,	G3056	1Ti4:12.12		
@@ -238,7 +238,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ti4:13	1Ti4:13.t4	word	devote	G4337	1Ti4:13.03		
 1Ti4:13	1Ti4:13.t5	word	yourself	G4337	1Ti4:13.03		
 1Ti4:13	1Ti4:13.t6	word	to	G3588	1Ti4:13.04		
-1Ti4:13	1Ti4:13.t7	word	the	G3588			1Ti4:13.04+1Ti4:13.06+1Ti4:13.08
+1Ti4:13	1Ti4:13.t7	word	the	G3588	1Ti4:13.04		
 1Ti4:13	1Ti4:13.t8	word	public	G320	1Ti4:13.05		
 1Ti4:13	1Ti4:13.t9	word	reading	G320	1Ti4:13.05		
 1Ti4:13	1Ti4:13.t10	word	of	G320	1Ti4:13.05		
@@ -273,10 +273,10 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ti4:14	1Ti4:14.t23	word	laying	G1936	1Ti4:14.13		
 1Ti4:14	1Ti4:14.t24	word	on	G1936	1Ti4:14.13		
 1Ti4:14	1Ti4:14.t25	word	of	G3588	1Ti4:14.14		
-1Ti4:14	1Ti4:14.t26	word	the	G3588			1Ti4:14.03+1Ti4:14.14+1Ti4:14.16
+1Ti4:14	1Ti4:14.t26	word	the	G3588	1Ti4:14.14		
 1Ti4:14	1Ti4:14.t27	word	hands	G5495	1Ti4:14.15		
 1Ti4:14	1Ti4:14.t28	word	of	G3588	1Ti4:14.16		
-1Ti4:14	1Ti4:14.t29	word	the	G3588			1Ti4:14.03+1Ti4:14.14+1Ti4:14.16
+1Ti4:14	1Ti4:14.t29	word	the	G3588	1Ti4:14.16		
 1Ti4:14	1Ti4:14.t30	word	elders.	G4244	1Ti4:14.17		
 1Ti4:15	1Ti4:15.t1	word	Be	G3191	1Ti4:15.05		
 1Ti4:15	1Ti4:15.t2	word	diligent	G3191	1Ti4:15.02		

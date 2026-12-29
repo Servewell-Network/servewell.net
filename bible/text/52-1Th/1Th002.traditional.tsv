@@ -45,7 +45,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Th2:2	1Th2:2.t29	word	speak	G2980	1Th2:2.15		
 1Th2:2	1Th2:2.t30	word	to	G4314	1Th2:2.16		
 1Th2:2	1Th2:2.t31	word	you	G4771	1Th2:2.17		
-1Th2:2	1Th2:2.t32	word	the	G3588			1Th2:2.12+1Th2:2.18+1Th2:2.20
+1Th2:2	1Th2:2.t32	word	the	G3588	1Th2:2.18		
 1Th2:2	1Th2:2.t33	word	gospel	G2098	1Th2:2.19		
 1Th2:2	1Th2:2.t34	word	of	G2316	1Th2:2.21		
 1Th2:2	1Th2:2.t35	word	God.	G2316	1Th2:2.21		
@@ -75,7 +75,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Th2:4	1Th2:4.t10	word	be	G4100	1Th2:4.07		
 1Th2:4	1Th2:4.t11	word	entrusted	G4100	1Th2:4.07		
 1Th2:4	1Th2:4.t12	word	with	G4100	1Th2:4.07		
-1Th2:4	1Th2:4.t13	word	the	G3588			1Th2:4.05+1Th2:4.08+1Th2:4.17+1Th2:4.19+1Th2:4.21
+1Th2:4	1Th2:4.t13	word	the	G3588	1Th2:4.08		
 1Th2:4	1Th2:4.t14	word	gospel,	G2098	1Th2:4.09		
 1Th2:4	1Th2:4.t15	word	not	G3756	1Th2:4.12		
 1Th2:4	1Th2:4.t16	word	in	G5613	1Th2:4.13		
@@ -162,7 +162,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Th2:8	1Th2:8.t12	word	you	G4771	1Th2:8.06		
 1Th2:8	1Th2:8.t13	word	not	G3756	1Th2:8.07		
 1Th2:8	1Th2:8.t14	word	only	G3440	1Th2:8.08		
-1Th2:8	1Th2:8.t15	word	the	G3588			1Th2:8.09+1Th2:8.11+1Th2:8.15
+1Th2:8	1Th2:8.t15	word	the	G3588	1Th2:8.09		
 1Th2:8	1Th2:8.t16	word	gospel	G2098	1Th2:8.10		
 1Th2:8	1Th2:8.t17	word	of	G2316	1Th2:8.12		
 1Th2:8	1Th2:8.t18	word	God,	G2316	1Th2:8.12		
@@ -210,7 +210,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Th2:9	1Th2:9.t27	word	proclaimed	G2784	1Th2:9.21		
 1Th2:9	1Th2:9.t28	word	to	G1519	1Th2:9.22		
 1Th2:9	1Th2:9.t29	word	you	G4771	1Th2:9.23		
-1Th2:9	1Th2:9.t30	word	the	G3588			1Th2:9.04+1Th2:9.08+1Th2:9.16+1Th2:9.24+1Th2:9.26
+1Th2:9	1Th2:9.t30	word	the	G3588	1Th2:9.24		
 1Th2:9	1Th2:9.t31	word	gospel	G2098	1Th2:9.25		
 1Th2:9	1Th2:9.t32	word	of	G2316	1Th2:9.27		
 1Th2:9	1Th2:9.t33	word	God.	G2316	1Th2:9.27		
@@ -328,7 +328,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Th2:14	1Th2:14.t5	word	became	G1096	1Th2:14.04		
 1Th2:14	1Th2:14.t6	word	imitators	G3402	1Th2:14.03		
 1Th2:14	1Th2:14.t7	word	of	G3588	1Th2:14.06		
-1Th2:14	1Th2:14.t8	word	the	G3588			1Th2:14.06+1Th2:14.08+1Th2:14.10+1Th2:14.13+1Th2:14.19+1Th2:14.25+1Th2:14.32
+1Th2:14	1Th2:14.t8	word	the	G3588	1Th2:14.06		
 1Th2:14	1Th2:14.t9	word	churches	G1577	1Th2:14.07		
 1Th2:14	1Th2:14.t10	word	of	G2316	1Th2:14.09		
 1Th2:14	1Th2:14.t11	word	God	G2316	1Th2:14.09		
@@ -351,12 +351,12 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Th2:14	1Th2:14.t28	word	they	G846	1Th2:14.30		
 1Th2:14	1Th2:14.t29	word	[suffered]	G2532	None		
 1Th2:14	1Th2:14.t30	word	from	G5259	1Th2:14.31		
-1Th2:14	1Th2:14.t31	word	the	G3588			1Th2:14.06+1Th2:14.08+1Th2:14.10+1Th2:14.13+1Th2:14.19+1Th2:14.25+1Th2:14.32
+1Th2:14	1Th2:14.t31	word	the	G3588	1Th2:14.32		
 1Th2:14	1Th2:14.t32	word	Jews,	G2453	1Th2:14.33		
 1Th2:15	1Th2:15.t1	word	who	G3588	1Th2:15.01		
 1Th2:15	1Th2:15.t2	word	killed	G615	1Th2:15.05		
 1Th2:15	1Th2:15.t3	word	both	G2532	1Th2:15.02		
-1Th2:15	1Th2:15.t4	word	the	G3588			1Th2:15.01+1Th2:15.03+1Th2:15.08
+1Th2:15	1Th2:15.t4	word	the	G3588	1Th2:15.03		
 1Th2:15	1Th2:15.t5	word	Lord	G2962	1Th2:15.04		
 1Th2:15	1Th2:15.t6	word	Jesus	G2424	1Th2:15.06		
 1Th2:15	1Th2:15.t7	word	and	G2532	1Th2:15.07		
@@ -383,7 +383,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Th2:16	1Th2:16.t2	word	us	G1473	1Th2:16.02		
 1Th2:16	1Th2:16.t3	word	from	G2980	1Th2:16.05		
 1Th2:16	1Th2:16.t4	word	telling	G2980	1Th2:16.05		
-1Th2:16	1Th2:16.t5	word	the	G3588			1Th2:16.03+1Th2:16.09+1Th2:16.12+1Th2:16.19+1Th2:16.21
+1Th2:16	1Th2:16.t5	word	the	G3588	1Th2:16.03		
 1Th2:16	1Th2:16.t6	word	Gentiles	G1484	1Th2:16.04		
 1Th2:16	1Th2:16.t7	word	how	G2443	1Th2:16.06		
 1Th2:16	1Th2:16.t8	word	they	G4982	1Th2:16.07		

@@ -20,7 +20,7 @@ Mrk8:1	Mrk8:1.t18	word	to	G5315	Mrk8:1.13
 Mrk8:1	Mrk8:1.t19	word	eat.	G5315	Mrk8:1.13		
 Mrk8:1	Mrk8:1.t20	word	[Jesus]	G4341	None		
 Mrk8:1	Mrk8:1.t21	word	called	G4341	Mrk8:1.14		
-Mrk8:1	Mrk8:1.t22	word	the	G3588			Mrk8:1.03+Mrk8:1.15+Mrk8:1.17
+Mrk8:1	Mrk8:1.t22	word	the	G3588	Mrk8:1.17		
 Mrk8:1	Mrk8:1.t23	word	disciples	G3101	Mrk8:1.18		
 Mrk8:1	Mrk8:1.t24	word	{to	G3101	None		
 Mrk8:1	Mrk8:1.t25	word	Him}	G3101	None		
@@ -57,7 +57,7 @@ Mrk8:3	Mrk8:3.t7	word	they	G1590	Mrk8:3.09
 Mrk8:3	Mrk8:3.t8	word	will	G1590	Mrk8:3.09		
 Mrk8:3	Mrk8:3.t9	word	faint	G1590	Mrk8:3.09		
 Mrk8:3	Mrk8:3.t10	word	along	G1722	Mrk8:3.10		
-Mrk8:3	Mrk8:3.t11	word	the	G3588			Mrk8:3.11
+Mrk8:3	Mrk8:3.t11	word	the	G3588	Mrk8:3.11		
 Mrk8:3	Mrk8:3.t12	word	way.	G3598	Mrk8:3.12		
 Mrk8:3	Mrk8:3.t13	word	For	G2532	Mrk8:3.13		
 Mrk8:3	Mrk8:3.t14	word	some	G5100	Mrk8:3.14		
@@ -106,18 +106,18 @@ Mrk8:6	Mrk8:6.t1	Paragraph Start
 Mrk8:6	Mrk8:6.t2	word	And	G2532	Mrk8:6.01		
 Mrk8:6	Mrk8:6.t3	word	He	G3853	Mrk8:6.02		
 Mrk8:6	Mrk8:6.t4	word	instructed	G3853	Mrk8:6.02		
-Mrk8:6	Mrk8:6.t5	word	the	G3588			Mrk8:6.03+Mrk8:6.07+Mrk8:6.11+Mrk8:6.18+Mrk8:6.25
+Mrk8:6	Mrk8:6.t5	word	the	G3588	Mrk8:6.03		
 Mrk8:6	Mrk8:6.t6	word	crowd	G3793	Mrk8:6.04		
 Mrk8:6	Mrk8:6.t7	word	to	G377	Mrk8:6.05		
 Mrk8:6	Mrk8:6.t8	word	sit	G377	Mrk8:6.05		
 Mrk8:6	Mrk8:6.t9	word	down	G377	Mrk8:6.05		
 Mrk8:6	Mrk8:6.t10	word	on	G1909	Mrk8:6.06		
-Mrk8:6	Mrk8:6.t11	word	the	G3588			Mrk8:6.03+Mrk8:6.07+Mrk8:6.11+Mrk8:6.18+Mrk8:6.25
+Mrk8:6	Mrk8:6.t11	word	the	G3588	Mrk8:6.07		
 Mrk8:6	Mrk8:6.t12	word	ground.	G1093	Mrk8:6.08		
 Mrk8:6	Mrk8:6.t13	word	Then	G2532	Mrk8:6.09		
 Mrk8:6	Mrk8:6.t14	word	He	G2983	Mrk8:6.10		
 Mrk8:6	Mrk8:6.t15	word	took	G2983	Mrk8:6.10		
-Mrk8:6	Mrk8:6.t16	word	the	G3588			Mrk8:6.03+Mrk8:6.07+Mrk8:6.11+Mrk8:6.18+Mrk8:6.25
+Mrk8:6	Mrk8:6.t16	word	the	G3588	Mrk8:6.11		
 Mrk8:6	Mrk8:6.t17	word	seven	G2033	Mrk8:6.12		
 Mrk8:6	Mrk8:6.t18	word	loaves,	G740	Mrk8:6.13		
 Mrk8:6	Mrk8:6.t19	word	gave	G2168	Mrk8:6.14		
@@ -141,7 +141,7 @@ Mrk8:6	Mrk8:6.t36	word	they	G3908	Mrk8:6.24
 Mrk8:6	Mrk8:6.t37	word	distributed	G3908	Mrk8:6.24		
 Mrk8:6	Mrk8:6.t38	word	[them]	G3908	None		
 Mrk8:6	Mrk8:6.t39	word	to	G3588	Mrk8:6.25		
-Mrk8:6	Mrk8:6.t40	word	the	G3588			Mrk8:6.03+Mrk8:6.07+Mrk8:6.11+Mrk8:6.18+Mrk8:6.25
+Mrk8:6	Mrk8:6.t40	word	the	G3588	Mrk8:6.25		
 Mrk8:6	Mrk8:6.t41	word	crowd.	G3793	Mrk8:6.26		
 Mrk8:7	Mrk8:7.t1	word	They	G2192	Mrk8:7.02		
 Mrk8:7	Mrk8:7.t2	word	also	G2192	Mrk8:7.02		
@@ -205,7 +205,7 @@ Mrk8:10	Mrk8:10.t1	word	He	G2112	Mrk8:10.02
 Mrk8:10	Mrk8:10.t2	word	immediately	G2112	Mrk8:10.02		
 Mrk8:10	Mrk8:10.t3	word	got	G1684	Mrk8:10.03		
 Mrk8:10	Mrk8:10.t4	word	into	G1519	Mrk8:10.04		
-Mrk8:10	Mrk8:10.t5	word	the	G3588			Mrk8:10.05+Mrk8:10.08+Mrk8:10.13
+Mrk8:10	Mrk8:10.t5	word	the	G3588	Mrk8:10.05		
 Mrk8:10	Mrk8:10.t6	word	boat	G4143	Mrk8:10.06		
 Mrk8:10	Mrk8:10.t7	word	with	G3326	Mrk8:10.07		
 Mrk8:10	Mrk8:10.t8	word	His	G846	Mrk8:10.10		
@@ -213,7 +213,7 @@ Mrk8:10	Mrk8:10.t9	word	disciples	G3101	Mrk8:10.09
 Mrk8:10	Mrk8:10.t10	word	[and]	G2064	None		
 Mrk8:10	Mrk8:10.t11	word	went	G2064	Mrk8:10.11		
 Mrk8:10	Mrk8:10.t12	word	to	G1519	Mrk8:10.12		
-Mrk8:10	Mrk8:10.t13	word	the	G3588			Mrk8:10.05+Mrk8:10.08+Mrk8:10.13
+Mrk8:10	Mrk8:10.t13	word	the	G3588	Mrk8:10.13		
 Mrk8:10	Mrk8:10.t14	word	district	G3313	Mrk8:10.14		
 Mrk8:10	Mrk8:10.t15	word	of	G1148	Mrk8:10.15		
 Mrk8:10	Mrk8:10.t16	word	Dalmanutha.	G1148	Mrk8:10.15		
@@ -221,7 +221,7 @@ Mrk8:11	Mrk8:11.t1	Heading	The Demand for a Sign
 Mrk8:11	Mrk8:11.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../matthew/16.htm|>Matthew 16:1–4</a>; <a href =|../luke/12.htm#54|>Luke 12:54–56</a>)</span>				
 Mrk8:11	Mrk8:11.t3	Paragraph Start					
 Mrk8:11	Mrk8:11.t4	word	Then	G2532	Mrk8:11.01		
-Mrk8:11	Mrk8:11.t5	word	the	G3588			Mrk8:11.03+Mrk8:11.14
+Mrk8:11	Mrk8:11.t5	word	the	G3588	Mrk8:11.03		
 Mrk8:11	Mrk8:11.t6	word	Pharisees	G5330	Mrk8:11.04		
 Mrk8:11	Mrk8:11.t7	word	came	G1831	Mrk8:11.02		
 Mrk8:11	Mrk8:11.t8	word	and	G2532	Mrk8:11.05		
@@ -282,7 +282,7 @@ Mrk8:13	Mrk8:13.t9	word	boat,	G1684	Mrk8:13.05
 Mrk8:13	Mrk8:13.t10	word	[and]	G565	None		
 Mrk8:13	Mrk8:13.t11	word	crossed	G565	Mrk8:13.09		
 Mrk8:13	Mrk8:13.t12	word	to	G1519	Mrk8:13.10		
-Mrk8:13	Mrk8:13.t13	word	the	G3588			Mrk8:13.07+Mrk8:13.11
+Mrk8:13	Mrk8:13.t13	word	the	G3588	Mrk8:13.11		
 Mrk8:13	Mrk8:13.t14	word	other	G4008	Mrk8:13.12		
 Mrk8:13	Mrk8:13.t15	word	side.	G4008	Mrk8:13.12		
 Mrk8:14	Mrk8:14.t1	Heading	The Leaven of the Pharisees and of Herod				
@@ -305,7 +305,7 @@ Mrk8:14	Mrk8:14.t17	word	had	G2192	Mrk8:14.11
 Mrk8:14	Mrk8:14.t18	word	with	G3326	Mrk8:14.12		
 Mrk8:14	Mrk8:14.t19	word	them	G1438	Mrk8:14.13		
 Mrk8:14	Mrk8:14.t20	word	in	G1722	Mrk8:14.14		
-Mrk8:14	Mrk8:14.t21	word	the	G3588			Mrk8:14.15
+Mrk8:14	Mrk8:14.t21	word	the	G3588	Mrk8:14.15		
 Mrk8:14	Mrk8:14.t22	word	boat.	G4143	Mrk8:14.16		
 Mrk8:15	Mrk8:15.t1	Paragraph Start					
 Mrk8:15	Mrk8:15.t2	word	“Watch	G3708	Mrk8:15.05		
@@ -317,10 +317,10 @@ Mrk8:15	Mrk8:15.t7	word	them.	G846	Mrk8:15.03
 Mrk8:15	Mrk8:15.t8	Paragraph Start					
 Mrk8:15	Mrk8:15.t9	word	“Beware	G991	Mrk8:15.06		
 Mrk8:15	Mrk8:15.t10	word	of	G575	Mrk8:15.07		
-Mrk8:15	Mrk8:15.t11	word	the	G3588			Mrk8:15.08+Mrk8:15.10+Mrk8:15.13
+Mrk8:15	Mrk8:15.t11	word	the	G3588	Mrk8:15.08		
 Mrk8:15	Mrk8:15.t12	word	leaven	G2219	Mrk8:15.09		
 Mrk8:15	Mrk8:15.t13	word	of	G3588	Mrk8:15.07		
-Mrk8:15	Mrk8:15.t14	word	the	G3588			Mrk8:15.08+Mrk8:15.10+Mrk8:15.13
+Mrk8:15	Mrk8:15.t14	word	the	G3588	Mrk8:15.10		
 Mrk8:15	Mrk8:15.t15	word	Pharisees	G5330	Mrk8:15.11		
 Mrk8:15	Mrk8:15.t16	word	and	G2532	Mrk8:15.12		
 Mrk8:15	Mrk8:15.t17	word	of	G2264	Mrk8:15.07		
@@ -394,11 +394,11 @@ Mrk8:18	Mrk8:18.t19	word	remember?	G3421	Mrk8:18.12
 Mrk8:19	Mrk8:19.t1	word	When	G3753	Mrk8:19.01		
 Mrk8:19	Mrk8:19.t2	word	I	G2806	Mrk8:19.05		
 Mrk8:19	Mrk8:19.t3	word	broke	G2806	Mrk8:19.05		
-Mrk8:19	Mrk8:19.t4	word	the	G3588			Mrk8:19.02+Mrk8:19.07
+Mrk8:19	Mrk8:19.t4	word	the	G3588	Mrk8:19.02		
 Mrk8:19	Mrk8:19.t5	word	five	G4002	Mrk8:19.03		
 Mrk8:19	Mrk8:19.t6	word	loaves	G740	Mrk8:19.04		
 Mrk8:19	Mrk8:19.t7	word	for	G1519	Mrk8:19.06		
-Mrk8:19	Mrk8:19.t8	word	the	G3588			Mrk8:19.02+Mrk8:19.07
+Mrk8:19	Mrk8:19.t8	word	the	G3588	Mrk8:19.07		
 Mrk8:19	Mrk8:19.t9	word	five	G4000	Mrk8:19.08		
 Mrk8:19	Mrk8:19.t10	word	thousand,	G4000	Mrk8:19.08		
 Mrk8:19	Mrk8:19.t11	word	how	G4214	Mrk8:19.09		
@@ -420,11 +420,11 @@ Mrk8:20	Mrk8:20.t2	word	“And	G2532	Mrk8:20.14
 Mrk8:20	Mrk8:20.t3	word	when	G3753	Mrk8:20.01		
 Mrk8:20	Mrk8:20.t4	word	[I	G3753	None		
 Mrk8:20	Mrk8:20.t5	word	broke]	G3753	None		
-Mrk8:20	Mrk8:20.t6	word	the	G3588			Mrk8:20.03+Mrk8:20.06+Mrk8:20.13
+Mrk8:20	Mrk8:20.t6	word	the	G3588	Mrk8:20.03		
 Mrk8:20	Mrk8:20.t7	word	seven	G2033	Mrk8:20.04		
 Mrk8:20	Mrk8:20.t8	word	[loaves]	G2033	None		
 Mrk8:20	Mrk8:20.t9	word	for	G1519	Mrk8:20.05		
-Mrk8:20	Mrk8:20.t10	word	the	G3588			Mrk8:20.03+Mrk8:20.06+Mrk8:20.13
+Mrk8:20	Mrk8:20.t10	word	the	G3588	Mrk8:20.06		
 Mrk8:20	Mrk8:20.t11	word	four	G5070	Mrk8:20.07		
 Mrk8:20	Mrk8:20.t12	word	thousand,	G5070	Mrk8:20.07		
 Mrk8:20	Mrk8:20.t13	word	how	G4214	Mrk8:20.08		
@@ -475,18 +475,18 @@ Mrk8:22	Mrk8:22.t19	word	him.	G846	Mrk8:22.13
 Mrk8:23	Mrk8:23.t1	word	So	G2532	Mrk8:23.01		
 Mrk8:23	Mrk8:23.t2	word	He	G1949	Mrk8:23.02		
 Mrk8:23	Mrk8:23.t3	word	took	G1949	Mrk8:23.02		
-Mrk8:23	Mrk8:23.t4	word	the	G3588			Mrk8:23.03+Mrk8:23.05+Mrk8:23.10+Mrk8:23.15+Mrk8:23.19
+Mrk8:23	Mrk8:23.t4	word	the	G3588	Mrk8:23.05		
 Mrk8:23	Mrk8:23.t5	word	blind	G5185	Mrk8:23.06		
 Mrk8:23	Mrk8:23.t6	word	[man]	G5185	None		
 Mrk8:23	Mrk8:23.t7	word	by	G3588	Mrk8:23.03		
-Mrk8:23	Mrk8:23.t8	word	the	G3588			Mrk8:23.03+Mrk8:23.05+Mrk8:23.10+Mrk8:23.15+Mrk8:23.19
+Mrk8:23	Mrk8:23.t8	word	the	G3588	Mrk8:23.03		
 Mrk8:23	Mrk8:23.t9	word	hand	G5495	Mrk8:23.04		
 Mrk8:23	Mrk8:23.t10	word	[and]	G1627	None		
 Mrk8:23	Mrk8:23.t11	word	led	G1627	Mrk8:23.07		
 Mrk8:23	Mrk8:23.t12	word	him	G1627	Mrk8:23.07		
 Mrk8:23	Mrk8:23.t13	word	out	G1854	Mrk8:23.09		
 Mrk8:23	Mrk8:23.t14	word	of	G3588	Mrk8:23.10		
-Mrk8:23	Mrk8:23.t15	word	the	G3588			Mrk8:23.03+Mrk8:23.05+Mrk8:23.10+Mrk8:23.15+Mrk8:23.19
+Mrk8:23	Mrk8:23.t15	word	the	G3588	Mrk8:23.10		
 Mrk8:23	Mrk8:23.t16	word	village.	G2968	Mrk8:23.11		
 Mrk8:23	Mrk8:23.t17	word	Then	G2532	Mrk8:23.12		
 Mrk8:23	Mrk8:23.t18	word	He	G4429	Mrk8:23.13		
@@ -519,7 +519,7 @@ Mrk8:24	Mrk8:24.t7	word	said,	G2036	Mrk8:24.03
 Mrk8:24	Mrk8:24.t8	word	“I	G991	Mrk8:24.04		
 Mrk8:24	Mrk8:24.t9	word	can	G991	Mrk8:24.04		
 Mrk8:24	Mrk8:24.t10	word	see	G991	Mrk8:24.04		
-Mrk8:24	Mrk8:24.t11	word	the	G3588			Mrk8:24.05
+Mrk8:24	Mrk8:24.t11	word	the	G3588	Mrk8:24.05		
 Mrk8:24	Mrk8:24.t12	word	people,	G444	Mrk8:24.06		
 Mrk8:24	Mrk8:24.t13	word	[but]	G3754	None		
 Mrk8:24	Mrk8:24.t14	word	they	G3708	Mrk8:24.10		
@@ -566,7 +566,7 @@ Mrk8:26	Mrk8:26.t9	word	not	G1525	Mrk8:26.13
 Mrk8:26	Mrk8:26.t10	word	go	G1525	Mrk8:26.13		
 Mrk8:26	Mrk8:26.t11	word	back	G1525	Mrk8:26.13		
 Mrk8:26	Mrk8:26.t12	word	into	G1519	Mrk8:26.10		
-Mrk8:26	Mrk8:26.t13	word	the	G3588			Mrk8:26.05+Mrk8:26.11+Mrk8:26.18
+Mrk8:26	Mrk8:26.t13	word	the	G3588	Mrk8:26.11		
 Mrk8:26	Mrk8:26.t14	word	village.”	G2968	Mrk8:26.12		
 Mrk8:26	Mrk8:26.t15	Footnotes	BYZ and TR <i>“Do not go and tell anyone in the village.”</i>				
 Mrk8:27	Mrk8:27.t1	Heading	Peter’s Confession of Christ				
@@ -580,13 +580,13 @@ Mrk8:27	Mrk8:27.t8	word	disciples	G3101	Mrk8:27.07
 Mrk8:27	Mrk8:27.t9	word	went	G1831	Mrk8:27.02		
 Mrk8:27	Mrk8:27.t10	word	on	G1831	Mrk8:27.02		
 Mrk8:27	Mrk8:27.t11	word	to	G1519	Mrk8:27.09		
-Mrk8:27	Mrk8:27.t12	word	the	G3588			Mrk8:27.03+Mrk8:27.06+Mrk8:27.10+Mrk8:27.13+Mrk8:27.17+Mrk8:27.20+Mrk8:27.28
+Mrk8:27	Mrk8:27.t12	word	the	G3588	Mrk8:27.10		
 Mrk8:27	Mrk8:27.t13	word	villages	G2968	Mrk8:27.11		
 Mrk8:27	Mrk8:27.t14	word	around	G2542	Mrk8:27.12		
 Mrk8:27	Mrk8:27.t15	word	Caesarea	G2542	Mrk8:27.12		
 Mrk8:27	Mrk8:27.t16	word	Philippi.	G5376	Mrk8:27.14		
 Mrk8:27	Mrk8:27.t17	word	On	G1722	Mrk8:27.16		
-Mrk8:27	Mrk8:27.t18	word	the	G3588			Mrk8:27.03+Mrk8:27.06+Mrk8:27.10+Mrk8:27.13+Mrk8:27.17+Mrk8:27.20+Mrk8:27.28
+Mrk8:27	Mrk8:27.t18	word	the	G3588	Mrk8:27.17		
 Mrk8:27	Mrk8:27.t19	word	way,	G3598	Mrk8:27.18		
 Mrk8:27	Mrk8:27.t20	word	He	G1905	Mrk8:27.19		
 Mrk8:27	Mrk8:27.t21	word	questioned	G1905	Mrk8:27.19		
@@ -606,7 +606,7 @@ Mrk8:28	Mrk8:28.t3	word	replied,	G2036	Mrk8:28.03
 Mrk8:28	Mrk8:28.t4	word	“[Some	G2491	None		
 Mrk8:28	Mrk8:28.t5	word	say]	G2491	None		
 Mrk8:28	Mrk8:28.t6	word	John	G2491	Mrk8:28.07		
-Mrk8:28	Mrk8:28.t7	word	the	G3588			Mrk8:28.01+Mrk8:28.08+Mrk8:28.17
+Mrk8:28	Mrk8:28.t7	word	the	G3588	Mrk8:28.08		
 Mrk8:28	Mrk8:28.t8	word	Baptist;	G910	Mrk8:28.09		
 Mrk8:28	Mrk8:28.t9	word	others	G243	Mrk8:28.11		
 Mrk8:28	Mrk8:28.t10	word	[say]	G243	None		
@@ -616,7 +616,7 @@ Mrk8:28	Mrk8:28.t13	word	still	G1161	Mrk8:28.02
 Mrk8:28	Mrk8:28.t14	word	others,	G243	Mrk8:28.11		
 Mrk8:28	Mrk8:28.t15	word	one	G1520	Mrk8:28.16		
 Mrk8:28	Mrk8:28.t16	word	of	G3588	Mrk8:28.17		
-Mrk8:28	Mrk8:28.t17	word	the	G3588			Mrk8:28.01+Mrk8:28.08+Mrk8:28.17
+Mrk8:28	Mrk8:28.t17	word	the	G3588	Mrk8:28.17		
 Mrk8:28	Mrk8:28.t18	word	prophets.”	G4396	Mrk8:28.18		
 Mrk8:29	Mrk8:29.t1	Paragraph Start					
 Mrk8:29	Mrk8:29.t2	word	“But	G1161	Mrk8:29.06		
@@ -639,7 +639,7 @@ Mrk8:29	Mrk8:29.t18	word	Peter	G4074	Mrk8:29.14
 Mrk8:29	Mrk8:29.t19	word	answered,	G611	Mrk8:29.11		
 Mrk8:29	Mrk8:29.t20	word	“You	G4771	Mrk8:29.17		
 Mrk8:29	Mrk8:29.t21	word	are	G1510	Mrk8:29.18		
-Mrk8:29	Mrk8:29.t22	word	the	G3588			Mrk8:29.13+Mrk8:29.19
+Mrk8:29	Mrk8:29.t22	word	the	G3588	Mrk8:29.19		
 Mrk8:29	Mrk8:29.t23	word	Christ.”	G5547	Mrk8:29.20		
 Mrk8:30	Mrk8:30.t1	Paragraph Start					
 Mrk8:30	Mrk8:30.t2	word	And	G2532	Mrk8:30.01		
@@ -662,7 +662,7 @@ Mrk8:31	Mrk8:31.t7	word	to	G1321	Mrk8:31.03
 Mrk8:31	Mrk8:31.t8	word	teach	G1321	Mrk8:31.03		
 Mrk8:31	Mrk8:31.t9	word	them	G846	Mrk8:31.04		
 Mrk8:31	Mrk8:31.t10	word	that	G3754	Mrk8:31.05		
-Mrk8:31	Mrk8:31.t11	word	the	G3588			Mrk8:31.07+Mrk8:31.09+Mrk8:31.16+Mrk8:31.19+Mrk8:31.22
+Mrk8:31	Mrk8:31.t11	word	the	G3588	Mrk8:31.07		
 Mrk8:31	Mrk8:31.t12	word	Son	G5207	Mrk8:31.08		
 Mrk8:31	Mrk8:31.t13	word	of	G444	Mrk8:31.10		
 Mrk8:31	Mrk8:31.t14	word	Man	G444	Mrk8:31.10		
@@ -674,7 +674,7 @@ Mrk8:31	Mrk8:31.t19	word	and	G2532	Mrk8:31.13
 Mrk8:31	Mrk8:31.t20	word	be	G593	Mrk8:31.14		
 Mrk8:31	Mrk8:31.t21	word	rejected	G593	Mrk8:31.14		
 Mrk8:31	Mrk8:31.t22	word	by	G5259	Mrk8:31.15		
-Mrk8:31	Mrk8:31.t23	word	the	G3588			Mrk8:31.07+Mrk8:31.09+Mrk8:31.16+Mrk8:31.19+Mrk8:31.22
+Mrk8:31	Mrk8:31.t23	word	the	G3588	Mrk8:31.16		
 Mrk8:31	Mrk8:31.t24	word	elders,	G4245	Mrk8:31.17		
 Mrk8:31	Mrk8:31.t25	word	chief	G749	Mrk8:31.20		
 Mrk8:31	Mrk8:31.t26	word	priests,	G749	Mrk8:31.20		
@@ -749,7 +749,7 @@ Mrk8:34	Mrk8:34.t3	Paragraph Start
 Mrk8:34	Mrk8:34.t4	word	Then	G2532	Mrk8:34.01		
 Mrk8:34	Mrk8:34.t5	word	[Jesus]	G4341	None		
 Mrk8:34	Mrk8:34.t6	word	called	G4341	Mrk8:34.02		
-Mrk8:34	Mrk8:34.t7	word	the	G3588			Mrk8:34.03+Mrk8:34.06+Mrk8:34.21
+Mrk8:34	Mrk8:34.t7	word	the	G3588	Mrk8:34.03		
 Mrk8:34	Mrk8:34.t8	word	crowd	G3793	Mrk8:34.04		
 Mrk8:34	Mrk8:34.t9	word	{to	G3793	None		
 Mrk8:34	Mrk8:34.t10	word	Him}	G3793	None		
@@ -801,7 +801,7 @@ Mrk8:35	Mrk8:35.t17	word	My	G1752	Mrk8:35.18
 Mrk8:35	Mrk8:35.t18	word	sake	G1752	Mrk8:35.18		
 Mrk8:35	Mrk8:35.t19	word	and	G2532	Mrk8:35.20		
 Mrk8:35	Mrk8:35.t20	word	for	G3588	Mrk8:35.02		
-Mrk8:35	Mrk8:35.t21	word	the	G3588			Mrk8:35.05+Mrk8:35.15+Mrk8:35.21
+Mrk8:35	Mrk8:35.t21	word	the	G3588	Mrk8:35.21		
 Mrk8:35	Mrk8:35.t22	word	gospel	G2098	Mrk8:35.22		
 Mrk8:35	Mrk8:35.t23	word	will	G4982	Mrk8:35.24		
 Mrk8:35	Mrk8:35.t24	word	save	G4982	Mrk8:35.24		
@@ -849,7 +849,7 @@ Mrk8:38	Mrk8:38.t12	word	adulterous	G3428	Mrk8:38.15
 Mrk8:38	Mrk8:38.t13	word	and	G2532	Mrk8:38.16		
 Mrk8:38	Mrk8:38.t14	word	sinful	G268	Mrk8:38.17		
 Mrk8:38	Mrk8:38.t15	word	generation,	G1074	Mrk8:38.12		
-Mrk8:38	Mrk8:38.t16	word	the	G3588			Mrk8:38.07+Mrk8:38.11+Mrk8:38.14+Mrk8:38.19+Mrk8:38.21+Mrk8:38.28+Mrk8:38.30+Mrk8:38.34+Mrk8:38.36
+Mrk8:38	Mrk8:38.t16	word	the	G3588	Mrk8:38.19		
 Mrk8:38	Mrk8:38.t17	word	Son	G5207	Mrk8:38.20		
 Mrk8:38	Mrk8:38.t18	word	of	G444	Mrk8:38.22		
 Mrk8:38	Mrk8:38.t19	word	Man	G444	Mrk8:38.22		
@@ -867,6 +867,6 @@ Mrk8:38	Mrk8:38.t30	word	His	G846	Mrk8:38.32
 Mrk8:38	Mrk8:38.t31	word	Father’s	G3962	Mrk8:38.31		
 Mrk8:38	Mrk8:38.t32	word	glory	G1391	Mrk8:38.29		
 Mrk8:38	Mrk8:38.t33	word	with	G3326	Mrk8:38.33		
-Mrk8:38	Mrk8:38.t34	word	the	G3588			Mrk8:38.07+Mrk8:38.11+Mrk8:38.14+Mrk8:38.19+Mrk8:38.21+Mrk8:38.28+Mrk8:38.30+Mrk8:38.34+Mrk8:38.36
+Mrk8:38	Mrk8:38.t34	word	the	G3588	Mrk8:38.36		
 Mrk8:38	Mrk8:38.t35	word	holy	G40	Mrk8:38.37		
 Mrk8:38	Mrk8:38.t36	word	angels.”	G32	Mrk8:38.35		

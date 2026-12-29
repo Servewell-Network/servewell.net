@@ -10,7 +10,7 @@ Act19:1	Act19:1.t8	word	Corinth,	G2882	Act19:1.09
 Act19:1	Act19:1.t9	word	Paul	G3972	Act19:1.10		
 Act19:1	Act19:1.t10	word	passed	G1330	Act19:1.11		
 Act19:1	Act19:1.t11	word	through	G1330	Act19:1.11		
-Act19:1	Act19:1.t12	word	the	G3588			Act19:1.04+Act19:1.05+Act19:1.12
+Act19:1	Act19:1.t12	word	the	G3588	Act19:1.12		
 Act19:1	Act19:1.t13	word	interior	G510	Act19:1.13		
 Act19:1	Act19:1.t14	Footnotes	Or <i>the highland</i>				
 Act19:1	Act19:1.t15	word	[and]	G2064	None		
@@ -78,12 +78,12 @@ Act19:4	Act19:4.t9	word	of	G3341	Act19:4.08
 Act19:4	Act19:4.t10	word	repentance.	G3341	Act19:4.08		
 Act19:4	Act19:4.t11	word	He	G3004	Act19:4.11		
 Act19:4	Act19:4.t12	word	told	G3004	Act19:4.11		
-Act19:4	Act19:4.t13	word	the	G3588			Act19:4.09+Act19:4.13+Act19:4.22
+Act19:4	Act19:4.t13	word	the	G3588	Act19:4.09		
 Act19:4	Act19:4.t14	word	people	G2992	Act19:4.10		
 Act19:4	Act19:4.t15	word	to	G2443	Act19:4.09		
 Act19:4	Act19:4.t16	word	believe	G4100	Act19:4.18		
 Act19:4	Act19:4.t17	word	in	G1519	Act19:4.21		
-Act19:4	Act19:4.t18	word	the	G3588			Act19:4.09+Act19:4.13+Act19:4.22
+Act19:4	Act19:4.t18	word	the	G3588	Act19:4.13		
 Act19:4	Act19:4.t19	word	[One]	G3588	None		
 Act19:4	Act19:4.t20	word	coming	G2064	Act19:4.14		
 Act19:4	Act19:4.t21	word	after	G3326	Act19:4.15		
@@ -100,10 +100,10 @@ Act19:5	Act19:5.t5	word	they	G907	Act19:5.03
 Act19:5	Act19:5.t6	word	were	G907	Act19:5.03		
 Act19:5	Act19:5.t7	word	baptized	G907	Act19:5.03		
 Act19:5	Act19:5.t8	word	into	G1519	Act19:5.04		
-Act19:5	Act19:5.t9	word	the	G3588			Act19:5.05+Act19:5.07
+Act19:5	Act19:5.t9	word	the	G3588	Act19:5.05		
 Act19:5	Act19:5.t10	word	name	G3686	Act19:5.06		
 Act19:5	Act19:5.t11	word	of	G3588	Act19:5.07		
-Act19:5	Act19:5.t12	word	the	G3588			Act19:5.05+Act19:5.07
+Act19:5	Act19:5.t12	word	the	G3588	Act19:5.07		
 Act19:5	Act19:5.t13	word	Lord	G2962	Act19:5.08		
 Act19:5	Act19:5.t14	word	Jesus.	G2424	Act19:5.09		
 Act19:6	Act19:6.t1	word	And	G2532	Act19:6.01		
@@ -114,7 +114,7 @@ Act19:6	Act19:6.t5	word	[his]	G3588	None
 Act19:6	Act19:6.t6	word	hands	G5495	Act19:6.07		
 Act19:6	Act19:6.t7	word	on	G846	Act19:6.03		
 Act19:6	Act19:6.t8	word	them,	G846	Act19:6.03		
-Act19:6	Act19:6.t9	word	the	G3588			Act19:6.04+Act19:6.06+Act19:6.09+Act19:6.11
+Act19:6	Act19:6.t9	word	the	G3588	Act19:6.11		
 Act19:6	Act19:6.t10	word	Holy	G40	Act19:6.12		
 Act19:6	Act19:6.t11	word	Spirit	G4151	Act19:6.10		
 Act19:6	Act19:6.t12	word	came	G2064	Act19:6.08		
@@ -141,7 +141,7 @@ Act19:8	Act19:8.t4	word	Then	G1161	Act19:8.02
 Act19:8	Act19:8.t5	word	[Paul]	G1525	None		
 Act19:8	Act19:8.t6	word	went	G1525	Act19:8.01		
 Act19:8	Act19:8.t7	word	into	G1519	Act19:8.03		
-Act19:8	Act19:8.t8	word	the	G3588			Act19:8.04+Act19:8.13+Act19:8.15+Act19:8.17
+Act19:8	Act19:8.t8	word	the	G3588	Act19:8.04		
 Act19:8	Act19:8.t9	word	synagogue	G4864	Act19:8.05		
 Act19:8	Act19:8.t10	word	[and]	G3955	None		
 Act19:8	Act19:8.t11	word	spoke	G3955	Act19:8.06		
@@ -153,7 +153,7 @@ Act19:8	Act19:8.t16	word	months,	G3376	Act19:8.08
 Act19:8	Act19:8.t17	word	arguing	G1256	Act19:8.10		
 Act19:8	Act19:8.t18	word	persuasively	G3982	Act19:8.12		
 Act19:8	Act19:8.t19	word	about	G4012	Act19:8.14		
-Act19:8	Act19:8.t20	word	the	G3588			Act19:8.04+Act19:8.13+Act19:8.15+Act19:8.17
+Act19:8	Act19:8.t20	word	the	G3588	Act19:8.15		
 Act19:8	Act19:8.t21	word	kingdom	G932	Act19:8.16		
 Act19:8	Act19:8.t22	word	of	G2316	Act19:8.18		
 Act19:8	Act19:8.t23	word	God.	G2316	Act19:8.18		
@@ -169,7 +169,7 @@ Act19:9	Act19:9.t9	word	believe	G544	Act19:9.06
 Act19:9	Act19:9.t10	word	[and]	G4128	None		
 Act19:9	Act19:9.t11	word	publicly	G4128	Act19:9.12		
 Act19:9	Act19:9.t12	word	maligned	G2551	Act19:9.07		
-Act19:9	Act19:9.t13	word	the	G3588			Act19:9.08+Act19:9.11+Act19:9.17+Act19:9.23
+Act19:9	Act19:9.t13	word	the	G3588	Act19:9.08		
 Act19:9	Act19:9.t14	word	Way,	G3598	Act19:9.09		
 Act19:9	Act19:9.t15	word	[Paul]	G873	None		
 Act19:9	Act19:9.t16	word	took	G873	Act19:9.16		
@@ -184,7 +184,7 @@ Act19:9	Act19:9.t24	word	conduct	G1256	Act19:9.21
 Act19:9	Act19:9.t25	word	daily	G1256	Act19:9.21		
 Act19:9	Act19:9.t26	word	discussions	G1256	Act19:9.21		
 Act19:9	Act19:9.t27	word	in	G1722	Act19:9.22		
-Act19:9	Act19:9.t28	word	the	G3588			Act19:9.08+Act19:9.11+Act19:9.17+Act19:9.23
+Act19:9	Act19:9.t28	word	the	G3588	Act19:9.23		
 Act19:9	Act19:9.t29	word	lecture	G4981	Act19:9.24		
 Act19:9	Act19:9.t30	word	hall	G4981	Act19:9.24		
 Act19:9	Act19:9.t31	word	of	G5181	Act19:9.25		
@@ -210,10 +210,10 @@ Act19:10	Act19:10.t18	word	and	G2532	Act19:10.21
 Act19:10	Act19:10.t19	word	Greeks	G1672	Act19:10.22		
 Act19:10	Act19:10.t20	word	alike,	G5037	Act19:10.20		
 Act19:10	Act19:10.t21	word	heard	G191	Act19:10.13		
-Act19:10	Act19:10.t22	word	the	G3588			Act19:10.09+Act19:10.11+Act19:10.14+Act19:10.16
+Act19:10	Act19:10.t22	word	the	G3588	Act19:10.14		
 Act19:10	Act19:10.t23	word	word	G3056	Act19:10.15		
 Act19:10	Act19:10.t24	word	of	G3588	Act19:10.16		
-Act19:10	Act19:10.t25	word	the	G3588			Act19:10.09+Act19:10.11+Act19:10.14+Act19:10.16
+Act19:10	Act19:10.t25	word	the	G3588	Act19:10.16		
 Act19:10	Act19:10.t26	word	Lord.	G2962	Act19:10.17		
 Act19:11	Act19:11.t1	Paragraph Start					
 Act19:11	Act19:11.t2	word	God	G2316	Act19:11.07		
@@ -221,7 +221,7 @@ Act19:11	Act19:11.t3	word	did	G4160	Act19:11.08
 Act19:11	Act19:11.t4	word	extraordinary	G5177	Act19:11.05		
 Act19:11	Act19:11.t5	word	miracles	G1411	Act19:11.01		
 Act19:11	Act19:11.t6	word	through	G1223	Act19:11.09		
-Act19:11	Act19:11.t7	word	the	G3588			Act19:11.04+Act19:11.06+Act19:11.10
+Act19:11	Act19:11.t7	word	the	G3588	Act19:11.10		
 Act19:11	Act19:11.t8	word	hands	G5495	Act19:11.11		
 Act19:11	Act19:11.t9	word	of	G3972	Act19:11.12		
 Act19:11	Act19:11.t10	word	Paul,	G3972	Act19:11.12		
@@ -239,10 +239,10 @@ Act19:12	Act19:12.t11	word	him	G5559	Act19:12.09
 Act19:12	Act19:12.t12	word	were	G667	Act19:12.06		
 Act19:12	Act19:12.t13	word	taken	G667	Act19:12.06		
 Act19:12	Act19:12.t14	word	to	G1909	Act19:12.03		
-Act19:12	Act19:12.t15	word	the	G3588			Act19:12.04+Act19:12.08+Act19:12.18+Act19:12.20+Act19:12.23
+Act19:12	Act19:12.t15	word	the	G3588	Act19:12.04		
 Act19:12	Act19:12.t16	word	sick,	G770	Act19:12.05		
 Act19:12	Act19:12.t17	word	and	G2532	Act19:12.14		
-Act19:12	Act19:12.t18	word	the	G3588			Act19:12.04+Act19:12.08+Act19:12.18+Act19:12.20+Act19:12.23
+Act19:12	Act19:12.t18	word	the	G3588	Act19:12.18		
 Act19:12	Act19:12.t19	word	diseases	G3554	Act19:12.19		
 Act19:12	Act19:12.t20	word	and	G5037	Act19:12.21		
 Act19:12	Act19:12.t21	word	evil	G4190	Act19:12.24		
@@ -262,10 +262,10 @@ Act19:13	Act19:13.t10	word	who	G2021	Act19:13.01
 Act19:13	Act19:13.t11	word	tried	G2021	Act19:13.01		
 Act19:13	Act19:13.t12	word	to	G3687	Act19:13.09		
 Act19:13	Act19:13.t13	word	invoke	G3687	Act19:13.09		
-Act19:13	Act19:13.t14	word	the	G3588			Act19:13.05+Act19:13.11+Act19:13.13+Act19:13.15+Act19:13.17+Act19:13.19+Act19:13.25+Act19:13.28
+Act19:13	Act19:13.t14	word	the	G3588	Act19:13.17		
 Act19:13	Act19:13.t15	word	name	G3686	Act19:13.18		
 Act19:13	Act19:13.t16	word	of	G3588	Act19:13.19		
-Act19:13	Act19:13.t17	word	the	G3588			Act19:13.05+Act19:13.11+Act19:13.13+Act19:13.15+Act19:13.17+Act19:13.19+Act19:13.25+Act19:13.28
+Act19:13	Act19:13.t17	word	the	G3588	Act19:13.19		
 Act19:13	Act19:13.t18	word	Lord	G2962	Act19:13.20		
 Act19:13	Act19:13.t19	word	Jesus	G2424	Act19:13.21		
 Act19:13	Act19:13.t20	word	over	G1909	Act19:13.10		
@@ -299,7 +299,7 @@ Act19:15	Act19:15.t1	Paragraph Start
 Act19:15	Act19:15.t2	word	But	G1161	Act19:15.02		
 Act19:15	Act19:15.t3	word	[one	G1161	None		
 Act19:15	Act19:15.t4	word	day]	G1161	None		
-Act19:15	Act19:15.t5	word	the	G3588			Act19:15.03+Act19:15.05+Act19:15.09+Act19:15.14
+Act19:15	Act19:15.t5	word	the	G3588	Act19:15.05		
 Act19:15	Act19:15.t6	word	evil	G4190	Act19:15.06		
 Act19:15	Act19:15.t7	word	spirit	G4151	Act19:15.04		
 Act19:15	Act19:15.t8	word	responded,	G611	Act19:15.01		
@@ -316,10 +316,10 @@ Act19:15	Act19:15.t18	word	who	G5101	Act19:15.19
 Act19:15	Act19:15.t19	word	are	G1510	Act19:15.20		
 Act19:15	Act19:15.t20	word	you?”	G4771	Act19:15.20		
 Act19:16	Act19:16.t1	word	Then	G2532	Act19:16.01		
-Act19:16	Act19:16.t2	word	the	G3588			Act19:16.03+Act19:16.10+Act19:16.12+Act19:16.26
+Act19:16	Act19:16.t2	word	the	G3588	Act19:16.03		
 Act19:16	Act19:16.t3	word	man	G444	Act19:16.04		
 Act19:16	Act19:16.t4	word	with	G3739	Act19:16.08		
-Act19:16	Act19:16.t5	word	the	G3588			Act19:16.03+Act19:16.10+Act19:16.12+Act19:16.26
+Act19:16	Act19:16.t5	word	the	G3588	Act19:16.12		
 Act19:16	Act19:16.t6	word	evil	G4190	Act19:16.13		
 Act19:16	Act19:16.t7	word	spirit	G4151	Act19:16.11		
 Act19:16	Act19:16.t8	word	jumped	G2177	Act19:16.02		
@@ -339,7 +339,7 @@ Act19:16	Act19:16.t21	word	they	G1628	Act19:16.24
 Act19:16	Act19:16.t22	word	ran	G1628	Act19:16.24		
 Act19:16	Act19:16.t23	word	out	G1537	Act19:16.25		
 Act19:16	Act19:16.t24	word	of	G1537	Act19:16.25		
-Act19:16	Act19:16.t25	word	the	G3588			Act19:16.03+Act19:16.10+Act19:16.12+Act19:16.26
+Act19:16	Act19:16.t25	word	the	G3588	Act19:16.26		
 Act19:16	Act19:16.t26	word	house	G3624	Act19:16.27		
 Act19:16	Act19:16.t27	word	naked	G1131	Act19:16.21		
 Act19:16	Act19:16.t28	word	and	G2532	Act19:16.22		
@@ -365,10 +365,10 @@ Act19:17	Act19:17.t18	word	all	G3956	Act19:17.18
 Act19:17	Act19:17.t19	word	of	G846	Act19:17.24		
 Act19:17	Act19:17.t20	word	them.	G846	Act19:17.19		
 Act19:17	Act19:17.t21	word	[So]	G2532	None		
-Act19:17	Act19:17.t22	word	the	G3588			Act19:17.10+Act19:17.12+Act19:17.22+Act19:17.24
+Act19:17	Act19:17.t22	word	the	G3588	Act19:17.22		
 Act19:17	Act19:17.t23	word	name	G3686	Act19:17.23		
 Act19:17	Act19:17.t24	word	of	G3588	Act19:17.24		
-Act19:17	Act19:17.t25	word	the	G3588			Act19:17.10+Act19:17.12+Act19:17.22+Act19:17.24
+Act19:17	Act19:17.t25	word	the	G3588	Act19:17.24		
 Act19:17	Act19:17.t26	word	Lord	G2962	Act19:17.25		
 Act19:17	Act19:17.t27	word	Jesus	G2424	Act19:17.26		
 Act19:17	Act19:17.t28	word	was	G3170	Act19:17.21		
@@ -409,7 +409,7 @@ Act19:19	Act19:19.t18	word	front	G1799	Act19:19.11
 Act19:19	Act19:19.t19	word	of	G1799	Act19:19.11		
 Act19:19	Act19:19.t20	word	everyone.	G3956	Act19:19.12		
 Act19:19	Act19:19.t21	word	[When]	G2532	None		
-Act19:19	Act19:19.t22	word	the	G3588			Act19:19.03+Act19:19.04+Act19:19.08+Act19:19.15
+Act19:19	Act19:19.t22	word	the	G3588	Act19:19.15		
 Act19:19	Act19:19.t23	word	value	G5092	Act19:19.16		
 Act19:19	Act19:19.t24	word	of	G846	Act19:19.03		
 Act19:19	Act19:19.t25	word	[the	G846	None		
@@ -425,10 +425,10 @@ Act19:19	Act19:19.t34	word	thousand	G4002	Act19:19.22
 Act19:19	Act19:19.t35	word	drachmas.	G694	Act19:19.20		
 Act19:19	Act19:19.t36	Footnotes	Or <i>fifty thousand pieces of silver.</i> A drachma was a silver coin worth about one day’s wages.				
 Act19:20	Act19:20.t1	word	So	G3779	Act19:20.01		
-Act19:20	Act19:20.t2	word	the	G3588			Act19:20.04+Act19:20.06
+Act19:20	Act19:20.t2	word	the	G3588	Act19:20.06		
 Act19:20	Act19:20.t3	word	word	G3056	Act19:20.07		
 Act19:20	Act19:20.t4	word	of	G3588	Act19:20.04		
-Act19:20	Act19:20.t5	word	the	G3588			Act19:20.04+Act19:20.06
+Act19:20	Act19:20.t5	word	the	G3588	Act19:20.04		
 Act19:20	Act19:20.t6	word	Lord	G2962	Act19:20.05		
 Act19:20	Act19:20.t7	word	powerfully	G2904	Act19:20.03		
 Act19:20	Act19:20.t8	word	continued	G837	Act19:20.08		
@@ -446,7 +446,7 @@ Act19:21	Act19:21.t7	word	happened,	G4137	Act19:21.03
 Act19:21	Act19:21.t8	word	Paul	G3972	Act19:21.07		
 Act19:21	Act19:21.t9	word	resolved	G5087	Act19:21.05		
 Act19:21	Act19:21.t10	word	in	G1722	Act19:21.08		
-Act19:21	Act19:21.t11	word	the	G3588			Act19:21.06+Act19:21.09+Act19:21.12+Act19:21.22
+Act19:21	Act19:21.t11	word	the	G3588	Act19:21.09		
 Act19:21	Act19:21.t12	word	Spirit	G4151	Act19:21.10		
 Act19:21	Act19:21.t13	Footnotes	Or <i>resolved in spirit</i>				
 Act19:21	Act19:21.t14	word	to	G4198	Act19:21.17		
@@ -504,7 +504,7 @@ Act19:23	Act19:23.t8	word	great	G3641	Act19:23.09
 Act19:23	Act19:23.t9	word	disturbance	G5017	Act19:23.07		
 Act19:23	Act19:23.t10	Footnotes	Literally <i>there arose no little disturbance</i>				
 Act19:23	Act19:23.t11	word	about	G4012	Act19:23.10		
-Act19:23	Act19:23.t12	word	the	G3588			Act19:23.04+Act19:23.11
+Act19:23	Act19:23.t12	word	the	G3588	Act19:23.11		
 Act19:23	Act19:23.t13	word	Way.	G3598	Act19:23.12		
 Act19:24	Act19:24.t1	word	[It	G1063	Act19:24.02		
 Act19:24	Act19:24.t2	word	began	G1063	Act19:24.02		
@@ -524,7 +524,7 @@ Act19:24	Act19:24.t15	word	much	G3641	Act19:24.14
 Act19:24	Act19:24.t16	word	business	G2039	Act19:24.15		
 Act19:24	Act19:24.t17	Footnotes	Literally <i>bringing no little business</i>				
 Act19:24	Act19:24.t18	word	to	G3588	Act19:24.11		
-Act19:24	Act19:24.t19	word	the	G3588			Act19:24.11
+Act19:24	Act19:24.t19	word	the	G3588	Act19:24.11		
 Act19:24	Act19:24.t20	word	craftsmen.	G5079	Act19:24.12		
 Act19:25	Act19:25.t1	Paragraph Start					
 Act19:25	Act19:25.t2	word	[Demetrius]	G4867	None		
@@ -610,7 +610,7 @@ Act19:27	Act19:27.t15	word	[that]	G2532	None
 Act19:27	Act19:27.t16	word	the	G3588			Act19:27.07+Act19:27.14+Act19:27.15+Act19:27.27+Act19:27.32+Act19:27.35
 Act19:27	Act19:27.t17	word	temple	G2411	Act19:27.19		
 Act19:27	Act19:27.t18	word	of	G3588	Act19:27.29		
-Act19:27	Act19:27.t19	word	the	G3588			Act19:27.07+Act19:27.14+Act19:27.15+Act19:27.27+Act19:27.32+Act19:27.35
+Act19:27	Act19:27.t19	word	the	G3588	Act19:27.15		
 Act19:27	Act19:27.t20	word	great	G3173	Act19:27.16		
 Act19:27	Act19:27.t21	word	goddess	G2299	Act19:27.17		
 Act19:27	Act19:27.t22	word	Artemis	G735	Act19:27.18		
@@ -627,12 +627,12 @@ Act19:27	Act19:27.t32	word	is	G4576	Act19:27.05
 Act19:27	Act19:27.t33	word	worshiped	G4576	Act19:27.37		
 Act19:27	Act19:27.t34	word	by	G3650	Act19:27.31		
 Act19:27	Act19:27.t35	word	all	G3650	Act19:27.31		
-Act19:27	Act19:27.t36	word	[the	G773			Act19:27.07+Act19:27.14+Act19:27.15+Act19:27.27+Act19:27.32+Act19:27.35
+Act19:27	Act19:27.t36	word	[the	G773	Act19:27.32		
 Act19:27	Act19:27.t37	word	province	G773	Act19:27.33		
 Act19:27	Act19:27.t38	word	of]	G773	Act19:27.33		
 Act19:27	Act19:27.t39	word	Asia	G773	Act19:27.33		
 Act19:27	Act19:27.t40	word	and	G2532	Act19:27.34		
-Act19:27	Act19:27.t41	word	the	G3588			Act19:27.07+Act19:27.14+Act19:27.15+Act19:27.27+Act19:27.32+Act19:27.35
+Act19:27	Act19:27.t41	word	the	G3588	Act19:27.35		
 Act19:27	Act19:27.t42	word	[whole]	G3588	None		
 Act19:27	Act19:27.t43	word	world.”	G3625	Act19:27.36		
 Act19:28	Act19:28.t1	Paragraph Start					
@@ -664,7 +664,7 @@ Act19:29	Act19:29.t8	word	They	G3729	Act19:29.08
 Act19:29	Act19:29.t9	word	rushed	G3729	Act19:29.08		
 Act19:29	Act19:29.t10	word	together	G3661	Act19:29.10		
 Act19:29	Act19:29.t11	word	into	G1519	Act19:29.11		
-Act19:29	Act19:29.t12	word	the	G3588			Act19:29.03+Act19:29.06+Act19:29.12+Act19:29.20
+Act19:29	Act19:29.t12	word	the	G3588	Act19:29.12		
 Act19:29	Act19:29.t13	word	theatre,	G2302	Act19:29.13		
 Act19:29	Act19:29.t14	word	dragging	G4884	Act19:29.14		
 Act19:29	Act19:29.t15	word	with	G4884	Act19:29.14		
@@ -683,10 +683,10 @@ Act19:30	Act19:30.t3	word	wanted	G1014	Act19:30.04
 Act19:30	Act19:30.t4	word	to	G1525	Act19:30.06		
 Act19:30	Act19:30.t5	word	go	G1525	Act19:30.05		
 Act19:30	Act19:30.t6	word	before	G1525	Act19:30.05		
-Act19:30	Act19:30.t7	word	the	G3588			Act19:30.01+Act19:30.07+Act19:30.12
+Act19:30	Act19:30.t7	word	the	G3588	Act19:30.07		
 Act19:30	Act19:30.t8	word	assembly,	G1218	Act19:30.08		
 Act19:30	Act19:30.t9	word	[but]	G3588	None		
-Act19:30	Act19:30.t10	word	the	G3588			Act19:30.01+Act19:30.07+Act19:30.12
+Act19:30	Act19:30.t10	word	the	G3588	Act19:30.12		
 Act19:30	Act19:30.t11	word	disciples	G3101	Act19:30.13		
 Act19:30	Act19:30.t12	word	would	G1439	Act19:30.10		
 Act19:30	Act19:30.t13	word	not	G1439	Act19:30.10		
@@ -716,11 +716,11 @@ Act19:31	Act19:31.t21	word	not	G3361	Act19:31.13
 Act19:31	Act19:31.t22	word	to	G1325	Act19:31.10		
 Act19:31	Act19:31.t23	word	venture	G1325	Act19:31.14		
 Act19:31	Act19:31.t24	word	into	G1519	Act19:31.16		
-Act19:31	Act19:31.t25	word	the	G3588			Act19:31.04+Act19:31.17
+Act19:31	Act19:31.t25	word	the	G3588	Act19:31.17		
 Act19:31	Act19:31.t26	word	theatre.	G2302	Act19:31.18		
 Act19:32	Act19:32.t1	Paragraph Start					
 Act19:32	Act19:32.t2	word	Meanwhile	G3767	Act19:32.03		
-Act19:32	Act19:32.t3	word	the	G3588			Act19:32.09+Act19:32.13
+Act19:32	Act19:32.t3	word	the	G3588	Act19:32.09		
 Act19:32	Act19:32.t4	word	assembly	G1577	Act19:32.10		
 Act19:32	Act19:32.t5	word	was	G1510	Act19:32.07		
 Act19:32	Act19:32.t6	word	in	G4797	Act19:32.11		
@@ -745,10 +745,10 @@ Act19:32	Act19:32.t24	word	why	G5101	Act19:32.17
 Act19:32	Act19:32.t25	word	they	G4905	Act19:32.19		
 Act19:32	Act19:32.t26	word	were	G4905	Act19:32.19		
 Act19:32	Act19:32.t27	word	there.	G4905	Act19:32.19		
-Act19:33	Act19:33.t1	word	The	G3588			Act19:33.03+Act19:33.09+Act19:33.11+Act19:33.15+Act19:33.19
+Act19:33	Act19:33.t1	word	The	G3588	Act19:33.09		
 Act19:33	Act19:33.t2	word	Jews	G2453	Act19:33.10		
 Act19:33	Act19:33.t3	word	in	G1537	Act19:33.01		
-Act19:33	Act19:33.t4	word	the	G3588			Act19:33.03+Act19:33.09+Act19:33.11+Act19:33.15+Act19:33.19
+Act19:33	Act19:33.t4	word	the	G3588	Act19:33.03		
 Act19:33	Act19:33.t5	word	crowd	G3793	Act19:33.04		
 Act19:33	Act19:33.t6	word	pushed	G4261	Act19:33.07		
 Act19:33	Act19:33.t7	word	Alexander	G223	Act19:33.13		
@@ -768,7 +768,7 @@ Act19:33	Act19:33.t20	word	make	G626	Act19:33.18
 Act19:33	Act19:33.t21	word	[his]	G626	None		
 Act19:33	Act19:33.t22	word	defense	G626	Act19:33.18		
 Act19:33	Act19:33.t23	word	to	G3588	Act19:33.18		
-Act19:33	Act19:33.t24	word	the	G3588			Act19:33.03+Act19:33.09+Act19:33.11+Act19:33.15+Act19:33.19
+Act19:33	Act19:33.t24	word	the	G3588	Act19:33.19		
 Act19:33	Act19:33.t25	word	people.	G1218	Act19:33.20		
 Act19:34	Act19:34.t1	word	But	G1161	Act19:34.02		
 Act19:34	Act19:34.t2	word	when	G1921	Act19:34.01		
@@ -800,7 +800,7 @@ Act19:35	Act19:35.t3	word	the	G3588			Act19:35.03+Act19:35.05+Act19:35.17+Act19:
 Act19:35	Act19:35.t4	word	city	G1122	Act19:35.19		
 Act19:35	Act19:35.t5	word	clerk	G1122	Act19:35.04		
 Act19:35	Act19:35.t6	word	quieted	G2687	Act19:35.01		
-Act19:35	Act19:35.t7	word	the	G3588			Act19:35.03+Act19:35.05+Act19:35.17+Act19:35.22+Act19:35.27
+Act19:35	Act19:35.t7	word	the	G3588	Act19:35.05		
 Act19:35	Act19:35.t8	word	crowd	G3793	Act19:35.06		
 Act19:35	Act19:35.t9	word	[and]	G5346	None		
 Act19:35	Act19:35.t10	word	declared,	G5346	Act19:35.07		
@@ -821,7 +821,7 @@ Act19:35	Act19:35.t24	word	of	G3511	Act19:35.20
 Act19:35	Act19:35.t25	word	the	G3511			Act19:35.03+Act19:35.05+Act19:35.17+Act19:35.22+Act19:35.27
 Act19:35	Act19:35.t26	word	temple	G3511	Act19:35.20		
 Act19:35	Act19:35.t27	word	of	G3588	Act19:35.27		
-Act19:35	Act19:35.t28	word	the	G3588			Act19:35.03+Act19:35.05+Act19:35.17+Act19:35.22+Act19:35.27
+Act19:35	Act19:35.t28	word	the	G3588	Act19:35.22		
 Act19:35	Act19:35.t29	word	great	G3173	Act19:35.23		
 Act19:35	Act19:35.t30	word	Artemis	G735	Act19:35.25		
 Act19:35	Act19:35.t31	word	and	G2532	Act19:35.26		
@@ -941,5 +941,5 @@ Act19:41	Act19:41.t5	word	said	G2036	Act19:41.03
 Act19:41	Act19:41.t6	word	[this],	G3778	None		
 Act19:41	Act19:41.t7	word	he	G630	Act19:41.04		
 Act19:41	Act19:41.t8	word	dismissed	G630	Act19:41.04		
-Act19:41	Act19:41.t9	word	the	G3588			Act19:41.05
+Act19:41	Act19:41.t9	word	the	G3588	Act19:41.05		
 Act19:41	Act19:41.t10	word	assembly.	G1577	Act19:41.06		

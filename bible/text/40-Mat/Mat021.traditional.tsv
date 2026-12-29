@@ -11,7 +11,7 @@ Mat21:1	Mat21:1.t9	word	came	G2064	Mat21:1.07
 Mat21:1	Mat21:1.t10	word	to	G1519	Mat21:1.08		
 Mat21:1	Mat21:1.t11	word	Bethphage	G967	Mat21:1.09		
 Mat21:1	Mat21:1.t12	word	on	G1519	Mat21:1.10		
-Mat21:1	Mat21:1.t13	word	the	G3588			Mat21:1.11+Mat21:1.13+Mat21:1.16
+Mat21:1	Mat21:1.t13	word	the	G3588	Mat21:1.11		
 Mat21:1	Mat21:1.t14	word	Mount	G3735	Mat21:1.12		
 Mat21:1	Mat21:1.t15	word	of	G1636	Mat21:1.14		
 Mat21:1	Mat21:1.t16	word	Olives,	G1636	Mat21:1.14		
@@ -26,7 +26,7 @@ Mat21:2	Mat21:2.t3	word	them,	G846	Mat21:2.02
 Mat21:2	Mat21:2.t4	Paragraph Start					
 Mat21:2	Mat21:2.t5	word	“Go	G4198	Mat21:2.03		
 Mat21:2	Mat21:2.t6	word	into	G1519	Mat21:2.04		
-Mat21:2	Mat21:2.t7	word	the	G3588			Mat21:2.05+Mat21:2.07
+Mat21:2	Mat21:2.t7	word	the	G3588	Mat21:2.05		
 Mat21:2	Mat21:2.t8	word	village	G2968	Mat21:2.06		
 Mat21:2	Mat21:2.t9	word	ahead	G2713	Mat21:2.08		
 Mat21:2	Mat21:2.t10	word	of	G4771	Mat21:2.09		
@@ -60,7 +60,7 @@ Mat21:3	Mat21:3.t4	word	you,	G4771	Mat21:3.04
 Mat21:3	Mat21:3.t5	word	tell	G2046	Mat21:3.07		
 Mat21:3	Mat21:3.t6	word	[him]	G2046	None		
 Mat21:3	Mat21:3.t7	word	that	G3754	Mat21:3.08		
-Mat21:3	Mat21:3.t8	word	the	G3588			Mat21:3.09
+Mat21:3	Mat21:3.t8	word	the	G3588	Mat21:3.09		
 Mat21:3	Mat21:3.t9	word	Lord	G2962	Mat21:3.10		
 Mat21:3	Mat21:3.t10	word	needs	G5532	Mat21:3.12		
 Mat21:3	Mat21:3.t11	word	them,	G846	Mat21:3.11		
@@ -82,12 +82,12 @@ Mat21:4	Mat21:4.t7	word	what	G3588	Mat21:4.07
 Mat21:4	Mat21:4.t8	word	was	G2046	Mat21:4.08		
 Mat21:4	Mat21:4.t9	word	spoken	G2046	Mat21:4.08		
 Mat21:4	Mat21:4.t10	word	through	G1223	Mat21:4.09		
-Mat21:4	Mat21:4.t11	word	the	G3588			Mat21:4.07+Mat21:4.10
+Mat21:4	Mat21:4.t11	word	the	G3588	Mat21:4.10		
 Mat21:4	Mat21:4.t12	word	prophet:	G4396	Mat21:4.11		
 Mat21:5	Mat21:5.t1	Paragraph Start					
 Mat21:5	Mat21:5.t2	word	“Say	G2036	Mat21:5.01		
 Mat21:5	Mat21:5.t3	word	to	G3588	Mat21:5.02		
-Mat21:5	Mat21:5.t4	word	the	G3588			Mat21:5.02+Mat21:5.06
+Mat21:5	Mat21:5.t4	word	the	G3588	Mat21:5.02		
 Mat21:5	Mat21:5.t5	word	Daughter	G2364	Mat21:5.03		
 Mat21:5	Mat21:5.t6	word	of	G4622	Mat21:5.04		
 Mat21:5	Mat21:5.t7	word	Zion,	G4622	Mat21:5.04		
@@ -117,7 +117,7 @@ Mat21:5	Mat21:5.t30	word	donkey.’”	G5268	Mat21:5.20
 Mat21:5	Mat21:5.t31	Footnotes	Zechariah 9:9				
 Mat21:6	Mat21:6.t1	Paragraph Start					
 Mat21:6	Mat21:6.t2	word	So	G1161	Mat21:6.02		
-Mat21:6	Mat21:6.t3	word	the	G3588			Mat21:6.03+Mat21:6.10
+Mat21:6	Mat21:6.t3	word	the	G3588	Mat21:6.03		
 Mat21:6	Mat21:6.t4	word	disciples	G3101	Mat21:6.04		
 Mat21:6	Mat21:6.t5	word	went	G4198	Mat21:6.01		
 Mat21:6	Mat21:6.t6	word	and	G2532	Mat21:6.05		
@@ -129,10 +129,10 @@ Mat21:6	Mat21:6.t11	word	directed	G4929	Mat21:6.08
 Mat21:6	Mat21:6.t12	word	them.	G846	Mat21:6.09		
 Mat21:7	Mat21:7.t1	word	They	G71	Mat21:7.01		
 Mat21:7	Mat21:7.t2	word	brought	G71	Mat21:7.01		
-Mat21:7	Mat21:7.t3	word	the	G3588			Mat21:7.02+Mat21:7.05+Mat21:7.11
+Mat21:7	Mat21:7.t3	word	the	G3588	Mat21:7.02		
 Mat21:7	Mat21:7.t4	word	donkey	G3688	Mat21:7.03		
 Mat21:7	Mat21:7.t5	word	and	G2532	Mat21:7.04		
-Mat21:7	Mat21:7.t6	word	the	G3588			Mat21:7.02+Mat21:7.05+Mat21:7.11
+Mat21:7	Mat21:7.t6	word	the	G3588	Mat21:7.05		
 Mat21:7	Mat21:7.t7	word	colt	G4454	Mat21:7.06		
 Mat21:7	Mat21:7.t8	word	and	G2532	Mat21:7.07		
 Mat21:7	Mat21:7.t9	word	laid	G2007	Mat21:7.08		
@@ -153,20 +153,20 @@ Mat21:8	Mat21:8.t5	word	spread	G4766	Mat21:8.05
 Mat21:8	Mat21:8.t6	word	their	G1438	Mat21:8.06		
 Mat21:8	Mat21:8.t7	word	cloaks	G2440	Mat21:8.08		
 Mat21:8	Mat21:8.t8	word	on	G1722	Mat21:8.09		
-Mat21:8	Mat21:8.t9	word	the	G3588			Mat21:8.01+Mat21:8.07+Mat21:8.10+Mat21:8.17+Mat21:8.22
+Mat21:8	Mat21:8.t9	word	the	G3588	Mat21:8.10		
 Mat21:8	Mat21:8.t10	word	road,	G3598	Mat21:8.11		
 Mat21:8	Mat21:8.t11	word	while	G1161	Mat21:8.02		
 Mat21:8	Mat21:8.t12	word	others	G243	Mat21:8.12		
 Mat21:8	Mat21:8.t13	word	cut	G2875	Mat21:8.14		
 Mat21:8	Mat21:8.t14	word	branches	G2798	Mat21:8.15		
 Mat21:8	Mat21:8.t15	word	from	G575	Mat21:8.16		
-Mat21:8	Mat21:8.t16	word	the	G3588			Mat21:8.01+Mat21:8.07+Mat21:8.10+Mat21:8.17+Mat21:8.22
+Mat21:8	Mat21:8.t16	word	the	G3588	Mat21:8.17		
 Mat21:8	Mat21:8.t17	word	trees	G1186	Mat21:8.18		
 Mat21:8	Mat21:8.t18	word	and	G2532	Mat21:8.19		
 Mat21:8	Mat21:8.t19	word	spread	G4766	Mat21:8.05		
 Mat21:8	Mat21:8.t20	word	[them]	G4766	None		
 Mat21:8	Mat21:8.t21	word	on	G1722	Mat21:8.21		
-Mat21:8	Mat21:8.t22	word	the	G3588			Mat21:8.01+Mat21:8.07+Mat21:8.10+Mat21:8.17+Mat21:8.22
+Mat21:8	Mat21:8.t22	word	the	G3588	Mat21:8.22		
 Mat21:8	Mat21:8.t23	word	road.	G3598	Mat21:8.23		
 Mat21:9	Mat21:9.t1	Paragraph Start					
 Mat21:9	Mat21:9.t2	word	The	G3588			Mat21:9.01+Mat21:9.04+Mat21:9.08+Mat21:9.13+Mat21:9.17+Mat21:9.24
@@ -185,7 +185,7 @@ Mat21:9	Mat21:9.t14	word	shouting:	G2896	Mat21:9.10
 Mat21:9	Mat21:9.t15	Paragraph Start					
 Mat21:9	Mat21:9.t16	word	“Hosanna	G5614	Mat21:9.12		
 Mat21:9	Mat21:9.t17	word	to	G3588	Mat21:9.13		
-Mat21:9	Mat21:9.t18	word	the	G3588			Mat21:9.01+Mat21:9.04+Mat21:9.08+Mat21:9.13+Mat21:9.17+Mat21:9.24
+Mat21:9	Mat21:9.t18	word	the	G3588	Mat21:9.13		
 Mat21:9	Mat21:9.t19	word	Son	G5207	Mat21:9.14		
 Mat21:9	Mat21:9.t20	word	of	G1138	Mat21:9.15		
 Mat21:9	Mat21:9.t21	word	David!”	G1138	Mat21:9.15		
@@ -206,7 +206,7 @@ Mat21:9	Mat21:9.t35	Footnotes	Psalm 118:26
 Mat21:9	Mat21:9.t36	Paragraph Start					
 Mat21:9	Mat21:9.t37	word	“Hosanna	G5614	Mat21:9.22		
 Mat21:9	Mat21:9.t38	word	in	G1722	Mat21:9.23		
-Mat21:9	Mat21:9.t39	word	the	G3588			Mat21:9.01+Mat21:9.04+Mat21:9.08+Mat21:9.13+Mat21:9.17+Mat21:9.24
+Mat21:9	Mat21:9.t39	word	the	G3588	Mat21:9.24		
 Mat21:9	Mat21:9.t40	word	highest!”	G5310	Mat21:9.25		
 Mat21:9	Mat21:9.t41	Footnotes	Or <i>“Hosanna in the highest heaven!”</i> See Psalm 118:25 and Psalm 148:1.				
 Mat21:10	Mat21:10.t1	Paragraph Start					
@@ -232,7 +232,7 @@ Mat21:11	Mat21:11.t4	word	replied,	G2036	Mat21:11.03
 Mat21:11	Mat21:11.t5	word	“This	G3778	Mat21:11.05		
 Mat21:11	Mat21:11.t6	word	is	G1510	Mat21:11.06		
 Mat21:11	Mat21:11.t7	word	Jesus,	G2424	Mat21:11.09		
-Mat21:11	Mat21:11.t8	word	the	G3588			Mat21:11.01+Mat21:11.07+Mat21:11.10+Mat21:11.13
+Mat21:11	Mat21:11.t8	word	the	G3588	Mat21:11.07		
 Mat21:11	Mat21:11.t9	word	prophet	G4396	Mat21:11.08		
 Mat21:11	Mat21:11.t10	word	from	G575	Mat21:11.11		
 Mat21:11	Mat21:11.t11	word	Nazareth	G3478	Mat21:11.12		
@@ -244,7 +244,7 @@ Mat21:12	Mat21:12.t3	Paragraph Start
 Mat21:12	Mat21:12.t4	word	Then	G2532	Mat21:12.01		
 Mat21:12	Mat21:12.t5	word	Jesus	G2424	Mat21:12.04		
 Mat21:12	Mat21:12.t6	word	entered	G1525	Mat21:12.02		
-Mat21:12	Mat21:12.t7	word	the	G3588			Mat21:12.03+Mat21:12.06+Mat21:12.08+Mat21:12.13+Mat21:12.18+Mat21:12.21+Mat21:12.23+Mat21:12.27+Mat21:12.29+Mat21:12.31
+Mat21:12	Mat21:12.t7	word	the	G3588	Mat21:12.06		
 Mat21:12	Mat21:12.t8	word	temple	G2411	Mat21:12.07		
 Mat21:12	Mat21:12.t9	word	[courts]	G2411	None		
 Mat21:12	Mat21:12.t10	Footnotes	Literally <i>the temple</i>; also in verses 15 and 23; BYZ and TR <i>the temple of God</i>				
@@ -260,14 +260,14 @@ Mat21:12	Mat21:12.t19	word	selling	G4453	Mat21:12.30
 Mat21:12	Mat21:12.t20	word	[there].	G1722	None		
 Mat21:12	Mat21:12.t21	word	He	G2690	Mat21:12.25		
 Mat21:12	Mat21:12.t22	word	overturned	G2690	Mat21:12.25		
-Mat21:12	Mat21:12.t23	word	the	G3588			Mat21:12.03+Mat21:12.06+Mat21:12.08+Mat21:12.13+Mat21:12.18+Mat21:12.21+Mat21:12.23+Mat21:12.27+Mat21:12.29+Mat21:12.31
+Mat21:12	Mat21:12.t23	word	the	G3588	Mat21:12.21		
 Mat21:12	Mat21:12.t24	word	tables	G5132	Mat21:12.22		
 Mat21:12	Mat21:12.t25	word	of	G3588	Mat21:12.23		
-Mat21:12	Mat21:12.t26	word	the	G3588			Mat21:12.03+Mat21:12.06+Mat21:12.08+Mat21:12.13+Mat21:12.18+Mat21:12.21+Mat21:12.23+Mat21:12.27+Mat21:12.29+Mat21:12.31
+Mat21:12	Mat21:12.t26	word	the	G3588	Mat21:12.23		
 Mat21:12	Mat21:12.t27	word	money	G2855	Mat21:12.24		
 Mat21:12	Mat21:12.t28	word	changers	G2855	Mat21:12.24		
 Mat21:12	Mat21:12.t29	word	and	G2532	Mat21:12.26		
-Mat21:12	Mat21:12.t30	word	the	G3588			Mat21:12.03+Mat21:12.06+Mat21:12.08+Mat21:12.13+Mat21:12.18+Mat21:12.21+Mat21:12.23+Mat21:12.27+Mat21:12.29+Mat21:12.31
+Mat21:12	Mat21:12.t30	word	the	G3588	Mat21:12.27		
 Mat21:12	Mat21:12.t31	word	seats	G2515	Mat21:12.28		
 Mat21:12	Mat21:12.t32	word	of	G3588	Mat21:12.29		
 Mat21:12	Mat21:12.t33	word	those	G3588	Mat21:12.29		
@@ -313,14 +313,14 @@ Mat21:14	Mat21:14.t7	word	came	G4334	Mat21:14.02
 Mat21:14	Mat21:14.t8	word	to	G846	Mat21:14.03		
 Mat21:14	Mat21:14.t9	word	Him	G846	Mat21:14.03		
 Mat21:14	Mat21:14.t10	word	at	G1722	Mat21:14.07		
-Mat21:14	Mat21:14.t11	word	the	G3588			Mat21:14.08
+Mat21:14	Mat21:14.t11	word	the	G3588	Mat21:14.08		
 Mat21:14	Mat21:14.t12	word	temple,	G2411	Mat21:14.09		
 Mat21:14	Mat21:14.t13	word	and	G2532	Mat21:14.10		
 Mat21:14	Mat21:14.t14	word	He	G2323	Mat21:14.11		
 Mat21:14	Mat21:14.t15	word	healed	G2323	Mat21:14.11		
 Mat21:14	Mat21:14.t16	word	them.	G846	Mat21:14.12		
 Mat21:15	Mat21:15.t1	word	But	G1161	Mat21:15.02		
-Mat21:15	Mat21:15.t2	word	the	G3588			Mat21:15.03+Mat21:15.06+Mat21:15.08+Mat21:15.13+Mat21:15.15+Mat21:15.18+Mat21:15.23
+Mat21:15	Mat21:15.t2	word	the	G3588	Mat21:15.03		
 Mat21:15	Mat21:15.t3	word	chief	G749	Mat21:15.04		
 Mat21:15	Mat21:15.t4	word	priests	G749	Mat21:15.04		
 Mat21:15	Mat21:15.t5	word	and	G2532	Mat21:15.05		
@@ -330,21 +330,21 @@ Mat21:15	Mat21:15.t8	word	indignant	G23	Mat21:15.26
 Mat21:15	Mat21:15.t9	word	when	G3708			
 Mat21:15	Mat21:15.t10	word	they	G3708	Mat21:15.26		
 Mat21:15	Mat21:15.t11	word	saw	G3708			
-Mat21:15	Mat21:15.t12	word	the	G3588			Mat21:15.03+Mat21:15.06+Mat21:15.08+Mat21:15.13+Mat21:15.15+Mat21:15.18+Mat21:15.23
+Mat21:15	Mat21:15.t12	word	the	G3588	Mat21:15.08		
 Mat21:15	Mat21:15.t13	word	wonders	G2297	Mat21:15.09		
 Mat21:15	Mat21:15.t14	word	He	G4160	Mat21:15.11		
 Mat21:15	Mat21:15.t15	word	performed	G4160	Mat21:15.11		
 Mat21:15	Mat21:15.t16	word	and	G2532	Mat21:15.12		
-Mat21:15	Mat21:15.t17	word	the	G3588			Mat21:15.03+Mat21:15.06+Mat21:15.08+Mat21:15.13+Mat21:15.15+Mat21:15.18+Mat21:15.23
+Mat21:15	Mat21:15.t17	word	the	G3588	Mat21:15.13		
 Mat21:15	Mat21:15.t18	word	children	G3816	Mat21:15.14		
 Mat21:15	Mat21:15.t19	word	shouting	G2896	Mat21:15.16		
 Mat21:15	Mat21:15.t20	word	in	G1722	Mat21:15.17		
-Mat21:15	Mat21:15.t21	word	the	G3588			Mat21:15.03+Mat21:15.06+Mat21:15.08+Mat21:15.13+Mat21:15.15+Mat21:15.18+Mat21:15.23
+Mat21:15	Mat21:15.t21	word	the	G3588	Mat21:15.18		
 Mat21:15	Mat21:15.t22	word	temple	G2411	Mat21:15.19		
 Mat21:15	Mat21:15.t23	word	[courts],	G2411	None		
 Mat21:15	Mat21:15.t24	word	“Hosanna	G5614	Mat21:15.22		
 Mat21:15	Mat21:15.t25	word	to	G3588	Mat21:15.23		
-Mat21:15	Mat21:15.t26	word	the	G3588			Mat21:15.03+Mat21:15.06+Mat21:15.08+Mat21:15.13+Mat21:15.15+Mat21:15.18+Mat21:15.23
+Mat21:15	Mat21:15.t26	word	the	G3588	Mat21:15.23		
 Mat21:15	Mat21:15.t27	word	Son	G5207	Mat21:15.24		
 Mat21:15	Mat21:15.t28	word	of	G1138	Mat21:15.25		
 Mat21:15	Mat21:15.t29	word	David!”	G1138	Mat21:15.25		
@@ -394,7 +394,7 @@ Mat21:17	Mat21:17.t6	word	[and]	G1831	None
 Mat21:17	Mat21:17.t7	word	went	G1831	Mat21:17.04		
 Mat21:17	Mat21:17.t8	word	out	G1854	Mat21:17.05		
 Mat21:17	Mat21:17.t9	word	of	G1854	Mat21:17.05		
-Mat21:17	Mat21:17.t10	word	the	G3588			Mat21:17.06
+Mat21:17	Mat21:17.t10	word	the	G3588	Mat21:17.06		
 Mat21:17	Mat21:17.t11	word	city	G4172	Mat21:17.07		
 Mat21:17	Mat21:17.t12	word	to	G1519	Mat21:17.08		
 Mat21:17	Mat21:17.t13	word	Bethany,	G963	Mat21:17.09		
@@ -414,7 +414,7 @@ Mat21:18	Mat21:18.t8	word	[Jesus]	G1877	None
 Mat21:18	Mat21:18.t9	word	was	G1877	Mat21:18.03		
 Mat21:18	Mat21:18.t10	word	returning	G1877	Mat21:18.03		
 Mat21:18	Mat21:18.t11	word	to	G1519	Mat21:18.04		
-Mat21:18	Mat21:18.t12	word	the	G3588			Mat21:18.05
+Mat21:18	Mat21:18.t12	word	the	G3588	Mat21:18.05		
 Mat21:18	Mat21:18.t13	word	city,	G4172	Mat21:18.06		
 Mat21:18	Mat21:18.t14	word	He	G3983	Mat21:18.07		
 Mat21:18	Mat21:18.t15	word	was	G3983	Mat21:18.07		
@@ -424,7 +424,7 @@ Mat21:19	Mat21:19.t2	word	a	G1520			Mat21:19.06+Mat21:19.30+Mat21:19.35
 Mat21:19	Mat21:19.t3	word	fig	G4808	Mat21:19.03		
 Mat21:19	Mat21:19.t4	word	tree	G4808	Mat21:19.03		
 Mat21:19	Mat21:19.t5	word	by	G1909	Mat21:19.05		
-Mat21:19	Mat21:19.t6	word	the	G3588			Mat21:19.06+Mat21:19.30+Mat21:19.35
+Mat21:19	Mat21:19.t6	word	the	G3588	Mat21:19.06		
 Mat21:19	Mat21:19.t7	word	road,	G3598	Mat21:19.07		
 Mat21:19	Mat21:19.t8	word	He	G2064	Mat21:19.08		
 Mat21:19	Mat21:19.t9	word	went	G2064	Mat21:19.08		
@@ -450,12 +450,12 @@ Mat21:19	Mat21:19.t28	word	He	G3004	Mat21:19.21
 Mat21:19	Mat21:19.t29	word	said.	G3004	Mat21:19.21		
 Mat21:19	Mat21:19.t30	word	And	G2532	Mat21:19.32		
 Mat21:19	Mat21:19.t31	word	immediately	G3916	Mat21:19.34		
-Mat21:19	Mat21:19.t32	word	the	G3588			Mat21:19.06+Mat21:19.30+Mat21:19.35
+Mat21:19	Mat21:19.t32	word	the	G3588	Mat21:19.35		
 Mat21:19	Mat21:19.t33	word	tree	G4808	Mat21:19.36		
 Mat21:19	Mat21:19.t34	word	withered.	G3583	Mat21:19.33		
 Mat21:20	Mat21:20.t1	Paragraph Start					
 Mat21:20	Mat21:20.t2	word	When	G2532	Mat21:20.01		
-Mat21:20	Mat21:20.t3	word	the	G3588			Mat21:20.03+Mat21:20.10
+Mat21:20	Mat21:20.t3	word	the	G3588	Mat21:20.03		
 Mat21:20	Mat21:20.t4	word	disciples	G3101	Mat21:20.04		
 Mat21:20	Mat21:20.t5	word	saw	G3708	Mat21:20.02		
 Mat21:20	Mat21:20.t6	word	[this],	G3708	None		
@@ -465,7 +465,7 @@ Mat21:20	Mat21:20.t9	word	[and]	G3004	None
 Mat21:20	Mat21:20.t10	word	asked,	G3004	Mat21:20.06		
 Mat21:20	Mat21:20.t11	word	“How	G4459	Mat21:20.07		
 Mat21:20	Mat21:20.t12	word	{did}	G4459	None		
-Mat21:20	Mat21:20.t13	word	the	G3588			Mat21:20.03+Mat21:20.10
+Mat21:20	Mat21:20.t13	word	the	G3588	Mat21:20.10		
 Mat21:20	Mat21:20.t14	word	fig	G4808	Mat21:20.11		
 Mat21:20	Mat21:20.t15	word	tree	G4808	Mat21:20.11		
 Mat21:20	Mat21:20.t16	word	wither	G3583	Mat21:20.09		
@@ -497,7 +497,7 @@ Mat21:21	Mat21:21.t23	word	what	G3588	Mat21:21.03
 Mat21:21	Mat21:21.t24	word	was	G3588	Mat21:21.03		
 Mat21:21	Mat21:21.t25	word	done	G3588	Mat21:21.03		
 Mat21:21	Mat21:21.t26	word	to	G3588	Mat21:21.03		
-Mat21:21	Mat21:21.t27	word	the	G3588			Mat21:21.03+Mat21:21.18+Mat21:21.19+Mat21:21.24+Mat21:21.32
+Mat21:21	Mat21:21.t27	word	the	G3588	Mat21:21.19		
 Mat21:21	Mat21:21.t28	word	fig	G4808	Mat21:21.20		
 Mat21:21	Mat21:21.t29	word	tree,	G4808	Mat21:21.20		
 Mat21:21	Mat21:21.t30	word	but	G235	Mat21:21.22		
@@ -514,7 +514,7 @@ Mat21:21	Mat21:21.t40	word	up	G142	Mat21:21.28
 Mat21:21	Mat21:21.t41	word	and	G2532	Mat21:21.23		
 Mat21:21	Mat21:21.t42	word	thrown	G906	Mat21:21.30		
 Mat21:21	Mat21:21.t43	word	into	G1519	Mat21:21.31		
-Mat21:21	Mat21:21.t44	word	the	G3588			Mat21:21.03+Mat21:21.18+Mat21:21.19+Mat21:21.24+Mat21:21.32
+Mat21:21	Mat21:21.t44	word	the	G3588	Mat21:21.32		
 Mat21:21	Mat21:21.t45	word	sea,’	G2281	Mat21:21.33		
 Mat21:21	Mat21:21.t46	word	it	G1096	Mat21:21.34		
 Mat21:21	Mat21:21.t47	word	will	G1096	Mat21:21.34		
@@ -539,20 +539,20 @@ Mat21:23	Mat21:23.t4	word	When	G2532	Mat21:23.01
 Mat21:23	Mat21:23.t5	word	[Jesus]	G846	None		
 Mat21:23	Mat21:23.t6	word	returned	G2064	Mat21:23.02		
 Mat21:23	Mat21:23.t7	word	to	G1519	Mat21:23.04		
-Mat21:23	Mat21:23.t8	word	the	G3588			Mat21:23.05+Mat21:23.10+Mat21:23.13+Mat21:23.15+Mat21:23.27
+Mat21:23	Mat21:23.t8	word	the	G3588	Mat21:23.05		
 Mat21:23	Mat21:23.t9	word	temple	G2411	Mat21:23.06		
 Mat21:23	Mat21:23.t10	word	[courts]	G2411	None		
 Mat21:23	Mat21:23.t11	word	[and]	G1321	None		
 Mat21:23	Mat21:23.t12	word	began	G1321	Mat21:23.09		
 Mat21:23	Mat21:23.t13	word	to	G1321	Mat21:23.09		
 Mat21:23	Mat21:23.t14	word	teach,	G1321	Mat21:23.09		
-Mat21:23	Mat21:23.t15	word	the	G3588			Mat21:23.05+Mat21:23.10+Mat21:23.13+Mat21:23.15+Mat21:23.27
+Mat21:23	Mat21:23.t15	word	the	G3588	Mat21:23.10		
 Mat21:23	Mat21:23.t16	word	chief	G749	Mat21:23.11		
 Mat21:23	Mat21:23.t17	word	priests	G749	Mat21:23.11		
 Mat21:23	Mat21:23.t18	word	and	G2532	Mat21:23.12		
 Mat21:23	Mat21:23.t19	word	elders	G4245	Mat21:23.14		
 Mat21:23	Mat21:23.t20	word	of	G3588	Mat21:23.15		
-Mat21:23	Mat21:23.t21	word	the	G3588			Mat21:23.05+Mat21:23.10+Mat21:23.13+Mat21:23.15+Mat21:23.27
+Mat21:23	Mat21:23.t21	word	the	G3588	Mat21:23.15		
 Mat21:23	Mat21:23.t22	word	people	G2992	Mat21:23.16		
 Mat21:23	Mat21:23.t23	word	came	G4334	Mat21:23.07		
 Mat21:23	Mat21:23.t24	word	up	G4334	Mat21:23.07		
@@ -650,7 +650,7 @@ Mat21:26	Mat21:26.t7	word	we	G5399	Mat21:26.06
 Mat21:26	Mat21:26.t8	word	are	G5399	Mat21:26.06		
 Mat21:26	Mat21:26.t9	word	afraid	G5399	Mat21:26.06		
 Mat21:26	Mat21:26.t10	word	of	G3588	Mat21:26.07		
-Mat21:26	Mat21:26.t11	word	the	G3588			Mat21:26.07+Mat21:26.14
+Mat21:26	Mat21:26.t11	word	the	G3588	Mat21:26.07		
 Mat21:26	Mat21:26.t12	word	people,	G3793	Mat21:26.08		
 Mat21:26	Mat21:26.t13	word	for	G1063	Mat21:26.10		
 Mat21:26	Mat21:26.t14	word	they	G3956	Mat21:26.09		
@@ -704,7 +704,7 @@ Mat21:28	Mat21:28.t15	word	sons.	G5043	Mat21:28.07
 Mat21:28	Mat21:28.t16	word	He	G4334	Mat21:28.13		
 Mat21:28	Mat21:28.t17	word	went	G4334	Mat21:28.10		
 Mat21:28	Mat21:28.t18	word	to	G3588	Mat21:28.11		
-Mat21:28	Mat21:28.t19	word	the	G3588			Mat21:28.11+Mat21:28.19
+Mat21:28	Mat21:28.t19	word	the	G3588	Mat21:28.11		
 Mat21:28	Mat21:28.t20	word	first	G4413	Mat21:28.12		
 Mat21:28	Mat21:28.t21	word	[one]	G4413	None		
 Mat21:28	Mat21:28.t22	word	[and]	G2036	None		
@@ -715,7 +715,7 @@ Mat21:28	Mat21:28.t26	word	[and]	G2038	None
 Mat21:28	Mat21:28.t27	word	work	G2038	Mat21:28.17		
 Mat21:28	Mat21:28.t28	word	today	G4594	Mat21:28.16		
 Mat21:28	Mat21:28.t29	word	in	G1722	Mat21:28.18		
-Mat21:28	Mat21:28.t30	word	the	G3588			Mat21:28.11+Mat21:28.19
+Mat21:28	Mat21:28.t30	word	the	G3588	Mat21:28.19		
 Mat21:28	Mat21:28.t31	word	vineyard.’	G290	Mat21:28.20		
 Mat21:29	Mat21:29.t1	Paragraph Start					
 Mat21:29	Mat21:29.t2	word	‘I	G2309	Mat21:29.06		
@@ -762,16 +762,16 @@ Mat21:30	Mat21:30.t27	End Text	</span>
 Mat21:31	Mat21:31.t1	Paragraph Start					
 Mat21:31	Mat21:31.t2	word	Which	G5101	Mat21:31.01		
 Mat21:31	Mat21:31.t3	word	of	G1537	Mat21:31.02		
-Mat21:31	Mat21:31.t4	word	the	G3588			Mat21:31.03+Mat21:31.06+Mat21:31.08+Mat21:31.12+Mat21:31.16+Mat21:31.22+Mat21:31.25+Mat21:31.30+Mat21:31.32
+Mat21:31	Mat21:31.t4	word	the	G3588	Mat21:31.03		
 Mat21:31	Mat21:31.t5	word	two	G1417	Mat21:31.04		
 Mat21:31	Mat21:31.t6	word	did	G4160	Mat21:31.05		
-Mat21:31	Mat21:31.t7	word	the	G3588			Mat21:31.03+Mat21:31.06+Mat21:31.08+Mat21:31.12+Mat21:31.16+Mat21:31.22+Mat21:31.25+Mat21:31.30+Mat21:31.32
+Mat21:31	Mat21:31.t7	word	the	G3588	Mat21:31.06		
 Mat21:31	Mat21:31.t8	word	will	G2307	Mat21:31.07		
 Mat21:31	Mat21:31.t9	word	of	G3588	Mat21:31.08		
 Mat21:31	Mat21:31.t10	word	[his]	G3588	None		
 Mat21:31	Mat21:31.t11	word	father?”	G3962	Mat21:31.09		
 Mat21:31	Mat21:31.t12	Paragraph Start					
-Mat21:31	Mat21:31.t13	word	“The	G3588			Mat21:31.03+Mat21:31.06+Mat21:31.08+Mat21:31.12+Mat21:31.16+Mat21:31.22+Mat21:31.25+Mat21:31.30+Mat21:31.32
+Mat21:31	Mat21:31.t13	word	“The	G3588	Mat21:31.12		
 Mat21:31	Mat21:31.t14	word	first,”	G4413	Mat21:31.13		
 Mat21:31	Mat21:31.t15	Footnotes	NE and WH <i>The latter</i>				
 Mat21:31	Mat21:31.t16	word	they	G3004	Mat21:31.10		
@@ -786,14 +786,14 @@ Mat21:31	Mat21:31.t24	word	“Truly	G281	Mat21:31.18
 Mat21:31	Mat21:31.t25	word	I	G3004	Mat21:31.19		
 Mat21:31	Mat21:31.t26	word	tell	G3004	Mat21:31.19		
 Mat21:31	Mat21:31.t27	word	you,	G4771	Mat21:31.28		
-Mat21:31	Mat21:31.t28	word	the	G3588			Mat21:31.03+Mat21:31.06+Mat21:31.08+Mat21:31.12+Mat21:31.16+Mat21:31.22+Mat21:31.25+Mat21:31.30+Mat21:31.32
+Mat21:31	Mat21:31.t28	word	the	G3588	Mat21:31.22		
 Mat21:31	Mat21:31.t29	word	tax	G5057	Mat21:31.23		
 Mat21:31	Mat21:31.t30	word	collectors	G5057	Mat21:31.23		
 Mat21:31	Mat21:31.t31	word	and	G2532	Mat21:31.24		
 Mat21:31	Mat21:31.t32	word	prostitutes	G4204	Mat21:31.26		
 Mat21:31	Mat21:31.t33	word	are	G4254	Mat21:31.27		
 Mat21:31	Mat21:31.t34	word	entering	G4254	Mat21:31.27		
-Mat21:31	Mat21:31.t35	word	the	G3588			Mat21:31.03+Mat21:31.06+Mat21:31.08+Mat21:31.12+Mat21:31.16+Mat21:31.22+Mat21:31.25+Mat21:31.30+Mat21:31.32
+Mat21:31	Mat21:31.t35	word	the	G3588	Mat21:31.30		
 Mat21:31	Mat21:31.t36	word	kingdom	G932	Mat21:31.31		
 Mat21:31	Mat21:31.t37	word	of	G2316	Mat21:31.02		
 Mat21:31	Mat21:31.t38	word	God	G2316	Mat21:31.33		
@@ -882,7 +882,7 @@ Mat21:33	Mat21:33.t43	word	a	G589	None
 Mat21:33	Mat21:33.t44	word	journey.	G589	Mat21:33.28		
 Mat21:34	Mat21:34.t1	Paragraph Start					
 Mat21:34	Mat21:34.t2	word	When	G3753	Mat21:34.01		
-Mat21:34	Mat21:34.t3	word	the	G3588			Mat21:34.04+Mat21:34.06+Mat21:34.09+Mat21:34.13+Mat21:34.16
+Mat21:34	Mat21:34.t3	word	the	G3588	Mat21:34.04		
 Mat21:34	Mat21:34.t4	word	harvest	G2540	Mat21:34.05		
 Mat21:34	Mat21:34.t5	word	time	G2540	Mat21:34.05		
 Mat21:34	Mat21:34.t6	word	drew	G1448	Mat21:34.03		
@@ -892,7 +892,7 @@ Mat21:34	Mat21:34.t9	word	sent	G649	Mat21:34.08
 Mat21:34	Mat21:34.t10	word	his	G846	Mat21:34.11		
 Mat21:34	Mat21:34.t11	word	servants	G1401	Mat21:34.10		
 Mat21:34	Mat21:34.t12	word	to	G4314	Mat21:34.12		
-Mat21:34	Mat21:34.t13	word	the	G3588			Mat21:34.04+Mat21:34.06+Mat21:34.09+Mat21:34.13+Mat21:34.16
+Mat21:34	Mat21:34.t13	word	the	G3588	Mat21:34.13		
 Mat21:34	Mat21:34.t14	word	tenants	G1092	Mat21:34.14		
 Mat21:34	Mat21:34.t15	word	to	G2983	Mat21:34.12		
 Mat21:34	Mat21:34.t16	word	collect	G2983	Mat21:34.15		
@@ -902,7 +902,7 @@ Mat21:34	Mat21:34.t19	word	of	G2590	Mat21:34.18
 Mat21:34	Mat21:34.t20	word	the]	G2590	None		
 Mat21:34	Mat21:34.t21	word	fruit.	G2590	Mat21:34.17		
 Mat21:35	Mat21:35.t1	word	But	G2532	Mat21:35.01		
-Mat21:35	Mat21:35.t2	word	the	G3588			Mat21:35.03+Mat21:35.05
+Mat21:35	Mat21:35.t2	word	the	G3588	Mat21:35.03		
 Mat21:35	Mat21:35.t3	word	tenants	G1092	Mat21:35.04		
 Mat21:35	Mat21:35.t4	word	seized	G2983	Mat21:35.02		
 Mat21:35	Mat21:35.t5	word	his	G846	Mat21:35.07		
@@ -924,7 +924,7 @@ Mat21:36	Mat21:36.t5	word	other	G243	Mat21:36.03
 Mat21:36	Mat21:36.t6	word	servants,	G1401	Mat21:36.04		
 Mat21:36	Mat21:36.t7	word	more	G4119	Mat21:36.05		
 Mat21:36	Mat21:36.t8	word	than	G3588	Mat21:36.06		
-Mat21:36	Mat21:36.t9	word	the	G3588			Mat21:36.06
+Mat21:36	Mat21:36.t9	word	the	G3588	Mat21:36.06		
 Mat21:36	Mat21:36.t10	word	first	G4413	Mat21:36.07		
 Mat21:36	Mat21:36.t11	word	[group].	G4413	None		
 Mat21:36	Mat21:36.t12	word	But	G2532	Mat21:36.08		
@@ -956,7 +956,7 @@ Mat21:38	Mat21:38.t3	word	when	G1161	Mat21:38.02
 Mat21:38	Mat21:38.t4	word	the	G3588			Mat21:38.01+Mat21:38.05+Mat21:38.12+Mat21:38.19
 Mat21:38	Mat21:38.t5	word	tenants	G1092	Mat21:38.03		
 Mat21:38	Mat21:38.t6	word	saw	G3708	Mat21:38.03		
-Mat21:38	Mat21:38.t7	word	the	G3588			Mat21:38.01+Mat21:38.05+Mat21:38.12+Mat21:38.19
+Mat21:38	Mat21:38.t7	word	the	G3588	Mat21:38.05		
 Mat21:38	Mat21:38.t8	word	son,	G5207	Mat21:38.06		
 Mat21:38	Mat21:38.t9	word	they	G2036	Mat21:38.07		
 Mat21:38	Mat21:38.t10	word	said	G2036	Mat21:38.07		
@@ -965,7 +965,7 @@ Mat21:38	Mat21:38.t12	word	one	G1438	Mat21:38.09
 Mat21:38	Mat21:38.t13	word	another,	G1438	Mat21:38.09		
 Mat21:38	Mat21:38.t14	word	‘This	G3778	Mat21:38.10		
 Mat21:38	Mat21:38.t15	word	is	G1510	Mat21:38.11		
-Mat21:38	Mat21:38.t16	word	the	G3588			Mat21:38.01+Mat21:38.05+Mat21:38.12+Mat21:38.19
+Mat21:38	Mat21:38.t16	word	the	G3588	Mat21:38.12		
 Mat21:38	Mat21:38.t17	word	heir.	G2818	Mat21:38.13		
 Mat21:38	Mat21:38.t18	word	Come,	G1205	Mat21:38.14		
 Mat21:38	Mat21:38.t19	word	let	G615	Mat21:38.15		
@@ -985,7 +985,7 @@ Mat21:39	Mat21:39.t6	word	threw	G1544	Mat21:39.04
 Mat21:39	Mat21:39.t7	word	[him]	G1544	None		
 Mat21:39	Mat21:39.t8	word	out	G1854	Mat21:39.05		
 Mat21:39	Mat21:39.t9	word	of	G1854	Mat21:39.05		
-Mat21:39	Mat21:39.t10	word	the	G3588			Mat21:39.06
+Mat21:39	Mat21:39.t10	word	the	G3588	Mat21:39.06		
 Mat21:39	Mat21:39.t11	word	vineyard	G290	Mat21:39.07		
 Mat21:39	Mat21:39.t12	word	and	G2532	Mat21:39.08		
 Mat21:39	Mat21:39.t13	word	killed	G615	Mat21:39.09		
@@ -993,10 +993,10 @@ Mat21:39	Mat21:39.t14	word	[him].	G615	None
 Mat21:40	Mat21:40.t1	Paragraph Start					
 Mat21:40	Mat21:40.t2	word	Therefore,	G3767	Mat21:40.02		
 Mat21:40	Mat21:40.t3	word	when	G3752	Mat21:40.01		
-Mat21:40	Mat21:40.t4	word	the	G3588			Mat21:40.04+Mat21:40.06+Mat21:40.10
+Mat21:40	Mat21:40.t4	word	the	G3588	Mat21:40.04		
 Mat21:40	Mat21:40.t5	word	owner	G2962	Mat21:40.05		
 Mat21:40	Mat21:40.t6	word	of	G3588	Mat21:40.06		
-Mat21:40	Mat21:40.t7	word	the	G3588			Mat21:40.04+Mat21:40.06+Mat21:40.10
+Mat21:40	Mat21:40.t7	word	the	G3588	Mat21:40.06		
 Mat21:40	Mat21:40.t8	word	vineyard	G290	Mat21:40.07		
 Mat21:40	Mat21:40.t9	word	returns,	G2064	Mat21:40.03		
 Mat21:40	Mat21:40.t10	word	what	G5101	Mat21:40.08		
@@ -1022,7 +1022,7 @@ Mat21:41	Mat21:41.t13	word	“and	G2532	Mat21:41.07
 Mat21:41	Mat21:41.t14	word	will	G1554	Mat21:41.05		
 Mat21:41	Mat21:41.t15	word	rent	G1554	Mat21:41.10		
 Mat21:41	Mat21:41.t16	word	out	G1554	Mat21:41.10		
-Mat21:41	Mat21:41.t17	word	the	G3588			Mat21:41.08+Mat21:41.16+Mat21:41.19
+Mat21:41	Mat21:41.t17	word	the	G3588	Mat21:41.08		
 Mat21:41	Mat21:41.t18	word	vineyard	G290	Mat21:41.09		
 Mat21:41	Mat21:41.t19	word	to	G243	Mat21:41.11		
 Mat21:41	Mat21:41.t20	word	other	G243	Mat21:41.11		
@@ -1034,7 +1034,7 @@ Mat21:41	Mat21:41.t25	word	him	G846	Mat21:41.15
 Mat21:41	Mat21:41.t26	word	[his]	G3588	None		
 Mat21:41	Mat21:41.t27	word	share	G2590	Mat21:41.17		
 Mat21:41	Mat21:41.t28	word	of	G2590	Mat21:41.17		
-Mat21:41	Mat21:41.t29	word	the	G2590			Mat21:41.08+Mat21:41.16+Mat21:41.19
+Mat21:41	Mat21:41.t29	word	the	G2590	Mat21:41.16		
 Mat21:41	Mat21:41.t30	word	fruit	G2590	Mat21:41.17		
 Mat21:41	Mat21:41.t31	word	at	G1722	Mat21:41.18		
 Mat21:41	Mat21:41.t32	word	harvest	G2540	Mat21:41.20		
@@ -1050,13 +1050,13 @@ Mat21:42	Mat21:42.t8	word	you	G314	Mat21:42.06
 Mat21:42	Mat21:42.t9	word	never	G314	Mat21:42.06		
 Mat21:42	Mat21:42.t10	word	read	G314	Mat21:42.06		
 Mat21:42	Mat21:42.t11	word	in	G1722	Mat21:42.07		
-Mat21:42	Mat21:42.t12	word	the	G3588			Mat21:42.03+Mat21:42.08+Mat21:42.13
+Mat21:42	Mat21:42.t12	word	the	G3588	Mat21:42.08		
 Mat21:42	Mat21:42.t13	word	Scriptures:	G1124	Mat21:42.09		
 Mat21:42	Mat21:42.t14	End Text	</span>				
 Mat21:42	Mat21:42.t15	Paragraph Start					
 Mat21:42	Mat21:42.t16	word	‘[The]	G3037	None		
 Mat21:42	Mat21:42.t17	word	stone	G3037	Mat21:42.10		
-Mat21:42	Mat21:42.t18	word	the	G3588			Mat21:42.03+Mat21:42.08+Mat21:42.13
+Mat21:42	Mat21:42.t18	word	the	G3588	Mat21:42.13		
 Mat21:42	Mat21:42.t19	word	builders	G3618	Mat21:42.14		
 Mat21:42	Mat21:42.t20	word	rejected	G593	Mat21:42.12		
 Mat21:42	Mat21:42.t21	Paragraph Start					
@@ -1086,7 +1086,7 @@ Mat21:43	Mat21:43.t3	word	I	G3004	Mat21:43.03
 Mat21:43	Mat21:43.t4	word	tell	G3004	Mat21:43.03		
 Mat21:43	Mat21:43.t5	word	you	G4771	Mat21:43.04		
 Mat21:43	Mat21:43.t6	word	that	G3754	Mat21:43.05		
-Mat21:43	Mat21:43.t7	word	the	G3588			Mat21:43.09+Mat21:43.11+Mat21:43.17
+Mat21:43	Mat21:43.t7	word	the	G3588	Mat21:43.09		
 Mat21:43	Mat21:43.t8	word	kingdom	G932	Mat21:43.10		
 Mat21:43	Mat21:43.t9	word	of	G2316	Mat21:43.12		
 Mat21:43	Mat21:43.t10	word	God	G2316	Mat21:43.12		
@@ -1129,7 +1129,7 @@ Mat21:44	Mat21:44.t20	word	crushed.”	G3039	Mat21:44.14
 Mat21:44	Mat21:44.t21	Footnotes	Tischendorf and some early manuscripts do not include verse 44; see also Luke 20:18.				
 Mat21:45	Mat21:45.t1	Paragraph Start					
 Mat21:45	Mat21:45.t2	word	When	G2532	Mat21:45.01		
-Mat21:45	Mat21:45.t3	word	the	G3588			Mat21:45.03+Mat21:45.06+Mat21:45.08
+Mat21:45	Mat21:45.t3	word	the	G3588	Mat21:45.03		
 Mat21:45	Mat21:45.t4	word	chief	G749	Mat21:45.04		
 Mat21:45	Mat21:45.t5	word	priests	G749	Mat21:45.04		
 Mat21:45	Mat21:45.t6	word	and	G2532	Mat21:45.05		
@@ -1155,7 +1155,7 @@ Mat21:46	Mat21:46.t7	word	they	G5399	Mat21:46.05
 Mat21:46	Mat21:46.t8	word	were	G5399	Mat21:46.05		
 Mat21:46	Mat21:46.t9	word	afraid	G5399	Mat21:46.05		
 Mat21:46	Mat21:46.t10	word	of	G3588	Mat21:46.06		
-Mat21:46	Mat21:46.t11	word	the	G3588			Mat21:46.06
+Mat21:46	Mat21:46.t11	word	the	G3588	Mat21:46.06		
 Mat21:46	Mat21:46.t12	word	crowds,	G3793	Mat21:46.07		
 Mat21:46	Mat21:46.t13	word	because	G1893	Mat21:46.08		
 Mat21:46	Mat21:46.t14	word	[the	G2192	None		

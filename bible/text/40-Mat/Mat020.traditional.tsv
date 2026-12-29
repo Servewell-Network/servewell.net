@@ -2,7 +2,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 Mat20:1	Mat20:1.t1	Heading	The Parable of the Workers				
 Mat20:1	Mat20:1.t2	Paragraph Start					
 Mat20:1	Mat20:1.t3	word	[“]For	G1063	None		
-Mat20:1	Mat20:1.t4	word	the	G3588			Mat20:1.04+Mat20:1.06+Mat20:1.17
+Mat20:1	Mat20:1.t4	word	the	G3588	Mat20:1.04		
 Mat20:1	Mat20:1.t5	word	kingdom	G932	Mat20:1.05		
 Mat20:1	Mat20:1.t6	word	of	G3588	Mat20:1.06		
 Mat20:1	Mat20:1.t7	word	heaven	G3772	Mat20:1.07		
@@ -32,7 +32,7 @@ Mat20:2	Mat20:2.t6	word	a	G1220			Mat20:2.05+Mat20:2.09+Mat20:2.14
 Mat20:2	Mat20:2.t7	word	denarius	G1220	Mat20:2.08		
 Mat20:2	Mat20:2.t8	Footnotes	A denarius was customarily a day’s wage for a laborer; similarly in verses 9, 10, and 13.				
 Mat20:2	Mat20:2.t9	word	for	G1537	Mat20:2.07		
-Mat20:2	Mat20:2.t10	word	the	G3588			Mat20:2.05+Mat20:2.09+Mat20:2.14
+Mat20:2	Mat20:2.t10	word	the	G3588	Mat20:2.09		
 Mat20:2	Mat20:2.t11	word	day	G2250	Mat20:2.10		
 Mat20:2	Mat20:2.t12	word	[and]	G649	None		
 Mat20:2	Mat20:2.t13	word	sent	G649	Mat20:2.11		
@@ -42,7 +42,7 @@ Mat20:2	Mat20:2.t16	word	his	G846	Mat20:2.16
 Mat20:2	Mat20:2.t17	word	vineyard.	G290	Mat20:2.15		
 Mat20:3	Mat20:3.t1	Paragraph Start					
 Mat20:3	Mat20:3.t2	word	About	G4012	Mat20:3.03		
-Mat20:3	Mat20:3.t3	word	the	G5154			Mat20:3.04+Mat20:3.11
+Mat20:3	Mat20:3.t3	word	the	G5154	Mat20:3.04		
 Mat20:3	Mat20:3.t4	word	third	G5154	Mat20:3.05		
 Mat20:3	Mat20:3.t5	word	hour	G5610	Mat20:3.06		
 Mat20:3	Mat20:3.t6	Footnotes	That is, about nine in the morning				
@@ -54,7 +54,7 @@ Mat20:3	Mat20:3.t11	word	saw	G3708	Mat20:3.07
 Mat20:3	Mat20:3.t12	word	others	G243	Mat20:3.08		
 Mat20:3	Mat20:3.t13	word	standing	G2476	Mat20:3.09		
 Mat20:3	Mat20:3.t14	word	in	G1722	Mat20:3.10		
-Mat20:3	Mat20:3.t15	word	the	G3588			Mat20:3.04+Mat20:3.11
+Mat20:3	Mat20:3.t15	word	the	G3588	Mat20:3.11		
 Mat20:3	Mat20:3.t16	word	marketplace	G58	Mat20:3.12		
 Mat20:3	Mat20:3.t17	word	doing	G692	Mat20:3.13		
 Mat20:3	Mat20:3.t18	word	nothing.	G692	Mat20:3.13		
@@ -98,7 +98,7 @@ Mat20:5	Mat20:5.t21	word	same	G5615	Mat20:5.13
 Mat20:5	Mat20:5.t22	word	thing.	G5615	Mat20:5.13		
 Mat20:6	Mat20:6.t1	Paragraph Start					
 Mat20:6	Mat20:6.t2	word	About	G4012	Mat20:6.01		
-Mat20:6	Mat20:6.t3	word	the	G3588			Mat20:6.03+Mat20:6.18
+Mat20:6	Mat20:6.t3	word	the	G3588	Mat20:6.03		
 Mat20:6	Mat20:6.t4	word	eleventh	G1734	Mat20:6.04		
 Mat20:6	Mat20:6.t5	word	[hour]	G1734	None		
 Mat20:6	Mat20:6.t6	Footnotes	That is, about five in the afternoon; also in verse 9				
@@ -149,17 +149,17 @@ Mat20:8	Mat20:8.t1	Paragraph Start
 Mat20:8	Mat20:8.t2	word	When	G1161	Mat20:8.02		
 Mat20:8	Mat20:8.t3	word	evening	G3798	Mat20:8.01		
 Mat20:8	Mat20:8.t4	word	came,	G1096	Mat20:8.03		
-Mat20:8	Mat20:8.t5	word	the	G3588			Mat20:8.05+Mat20:8.07+Mat20:8.09+Mat20:8.13+Mat20:8.18+Mat20:8.22+Mat20:8.25
+Mat20:8	Mat20:8.t5	word	the	G3588	Mat20:8.05		
 Mat20:8	Mat20:8.t6	word	owner	G2962	Mat20:8.06		
 Mat20:8	Mat20:8.t7	word	of	G3588	Mat20:8.07		
-Mat20:8	Mat20:8.t8	word	the	G3588			Mat20:8.05+Mat20:8.07+Mat20:8.09+Mat20:8.13+Mat20:8.18+Mat20:8.22+Mat20:8.25
+Mat20:8	Mat20:8.t8	word	the	G3588	Mat20:8.07		
 Mat20:8	Mat20:8.t9	word	vineyard	G290	Mat20:8.08		
 Mat20:8	Mat20:8.t10	word	said	G3004	Mat20:8.04		
 Mat20:8	Mat20:8.t11	word	to	G3588	Mat20:8.09		
 Mat20:8	Mat20:8.t12	word	his	G846	Mat20:8.11		
 Mat20:8	Mat20:8.t13	word	foreman,	G2012	Mat20:8.10		
 Mat20:8	Mat20:8.t14	word	‘Call	G2564	Mat20:8.12		
-Mat20:8	Mat20:8.t15	word	the	G3588			Mat20:8.05+Mat20:8.07+Mat20:8.09+Mat20:8.13+Mat20:8.18+Mat20:8.22+Mat20:8.25
+Mat20:8	Mat20:8.t15	word	the	G3588	Mat20:8.13		
 Mat20:8	Mat20:8.t16	word	workers	G2040	Mat20:8.14		
 Mat20:8	Mat20:8.t17	word	and	G2532	Mat20:8.15		
 Mat20:8	Mat20:8.t18	word	pay	G591	Mat20:8.16		
@@ -168,7 +168,7 @@ Mat20:8	Mat20:8.t20	word	[their]	G3588	None
 Mat20:8	Mat20:8.t21	word	wages,	G3408	Mat20:8.19		
 Mat20:8	Mat20:8.t22	word	starting	G756	Mat20:8.19		
 Mat20:8	Mat20:8.t23	word	with	G575	Mat20:8.21		
-Mat20:8	Mat20:8.t24	word	the	G3588			Mat20:8.05+Mat20:8.07+Mat20:8.09+Mat20:8.13+Mat20:8.18+Mat20:8.22+Mat20:8.25
+Mat20:8	Mat20:8.t24	word	the	G3588	Mat20:8.22		
 Mat20:8	Mat20:8.t25	word	last	G2078	Mat20:8.23		
 Mat20:8	Mat20:8.t26	word	[ones	G2078	None		
 Mat20:8	Mat20:8.t27	word	hired]	G2078	None		
@@ -176,7 +176,7 @@ Mat20:8	Mat20:8.t28	word	and	G2193	Mat20:8.15
 Mat20:8	Mat20:8.t29	word	moving	G2193	Mat20:8.24		
 Mat20:8	Mat20:8.t30	word	on	G2193	Mat20:8.24		
 Mat20:8	Mat20:8.t31	word	to	G3588	Mat20:8.17		
-Mat20:8	Mat20:8.t32	word	the	G3588			Mat20:8.05+Mat20:8.07+Mat20:8.09+Mat20:8.13+Mat20:8.18+Mat20:8.22+Mat20:8.25
+Mat20:8	Mat20:8.t32	word	the	G3588	Mat20:8.25		
 Mat20:8	Mat20:8.t33	word	first.’	G4413	Mat20:8.26		
 Mat20:9	Mat20:9.t1	Paragraph Start					
 Mat20:9	Mat20:9.t2	word	[The	G3588	None		
@@ -185,7 +185,7 @@ Mat20:9	Mat20:9.t4	word	who	G3588	Mat20:9.04
 Mat20:9	Mat20:9.t5	word	were	G3588	Mat20:9.04		
 Mat20:9	Mat20:9.t6	word	hired]	G3588	None		
 Mat20:9	Mat20:9.t7	word	about	G4012	Mat20:9.05		
-Mat20:9	Mat20:9.t8	word	the	G3588			Mat20:9.04+Mat20:9.06
+Mat20:9	Mat20:9.t8	word	the	G3588	Mat20:9.06		
 Mat20:9	Mat20:9.t9	word	eleventh	G1734	Mat20:9.07		
 Mat20:9	Mat20:9.t10	word	hour	G5610	Mat20:9.08		
 Mat20:9	Mat20:9.t11	word	came	G2064	Mat20:9.02		
@@ -196,7 +196,7 @@ Mat20:9	Mat20:9.t15	word	a	G1220			Mat20:9.04+Mat20:9.06
 Mat20:9	Mat20:9.t16	word	denarius.	G1220	Mat20:9.11		
 Mat20:10	Mat20:10.t1	word	So	G2532	Mat20:10.01		
 Mat20:10	Mat20:10.t2	word	when	G2532	Mat20:10.01		
-Mat20:10	Mat20:10.t3	word	the	G3588			Mat20:10.04+Mat20:10.12
+Mat20:10	Mat20:10.t3	word	the	G3588	Mat20:10.04		
 Mat20:10	Mat20:10.t4	word	original	G4413	Mat20:10.05		
 Mat20:10	Mat20:10.t5	word	[workers]	G4413	None		
 Mat20:10	Mat20:10.t6	word	came,	G2064	Mat20:10.02		
@@ -224,7 +224,7 @@ Mat20:11	Mat20:11.t7	word	began	G1111	Mat20:11.03
 Mat20:11	Mat20:11.t8	word	to	G1111	Mat20:11.03		
 Mat20:11	Mat20:11.t9	word	grumble	G1111	Mat20:11.03		
 Mat20:11	Mat20:11.t10	word	against	G2596	Mat20:11.04		
-Mat20:11	Mat20:11.t11	word	the	G3588			Mat20:11.05
+Mat20:11	Mat20:11.t11	word	the	G3588	Mat20:11.05		
 Mat20:11	Mat20:11.t12	word	landowner.	G3617	Mat20:11.06		
 Mat20:12	Mat20:12.t1	word	‘These	G3778	Mat20:12.03		
 Mat20:12	Mat20:12.t2	word	[men	G3588	None		
@@ -249,14 +249,14 @@ Mat20:12	Mat20:12.t20	word	us	G1473	Mat20:12.11
 Mat20:12	Mat20:12.t21	word	who	G3588	Mat20:12.14		
 Mat20:12	Mat20:12.t22	word	have	G941	Mat20:12.13		
 Mat20:12	Mat20:12.t23	word	borne	G941	Mat20:12.15		
-Mat20:12	Mat20:12.t24	word	the	G3588			Mat20:12.04+Mat20:12.14+Mat20:12.16+Mat20:12.18+Mat20:12.21
+Mat20:12	Mat20:12.t24	word	the	G3588	Mat20:12.16		
 Mat20:12	Mat20:12.t25	word	burden	G922	Mat20:12.17		
 Mat20:12	Mat20:12.t26	word	and	G2532	Mat20:12.20		
-Mat20:12	Mat20:12.t27	word	the	G3588			Mat20:12.04+Mat20:12.14+Mat20:12.16+Mat20:12.18+Mat20:12.21
+Mat20:12	Mat20:12.t27	word	the	G3588	Mat20:12.21		
 Mat20:12	Mat20:12.t28	word	scorching	G2742	Mat20:12.22		
 Mat20:12	Mat20:12.t29	word	heat	G2742	Mat20:12.22		
 Mat20:12	Mat20:12.t30	word	of	G3588	Mat20:12.16		
-Mat20:12	Mat20:12.t31	word	the	G3588			Mat20:12.04+Mat20:12.14+Mat20:12.16+Mat20:12.18+Mat20:12.21
+Mat20:12	Mat20:12.t31	word	the	G3588	Mat20:12.18		
 Mat20:12	Mat20:12.t32	word	day.’	G2250	Mat20:12.19		
 Mat20:13	Mat20:13.t1	Paragraph Start					
 Mat20:13	Mat20:13.t2	word	But	G1161	Mat20:13.02		
@@ -325,13 +325,13 @@ Mat20:15	Mat20:15.t22	word	am	G1510	Mat20:15.20
 Mat20:15	Mat20:15.t23	word	generous?’	G18	Mat20:15.19		
 Mat20:16	Mat20:16.t1	Paragraph Start					
 Mat20:16	Mat20:16.t2	word	So	G3779	Mat20:16.01		
-Mat20:16	Mat20:16.t3	word	the	G3588			Mat20:16.03+Mat20:16.07
+Mat20:16	Mat20:16.t3	word	the	G3588	Mat20:16.03		
 Mat20:16	Mat20:16.t4	word	last	G2078	Mat20:16.04		
 Mat20:16	Mat20:16.t5	word	will	G1510	Mat20:16.02		
 Mat20:16	Mat20:16.t6	word	be	G1510	Mat20:16.02		
 Mat20:16	Mat20:16.t7	word	first,	G4413	Mat20:16.05		
 Mat20:16	Mat20:16.t8	word	and	G2532	Mat20:16.06		
-Mat20:16	Mat20:16.t9	word	the	G3588			Mat20:16.03+Mat20:16.07
+Mat20:16	Mat20:16.t9	word	the	G3588	Mat20:16.07		
 Mat20:16	Mat20:16.t10	word	first	G4413	Mat20:16.08		
 Mat20:16	Mat20:16.t11	word	[will	G2078	None		
 Mat20:16	Mat20:16.t12	word	be]	G2078	None		
@@ -349,7 +349,7 @@ Mat20:17	Mat20:17.t9	word	to	G1519	Mat20:17.07
 Mat20:17	Mat20:17.t10	word	Jerusalem,	G2414	Mat20:17.08		
 Mat20:17	Mat20:17.t11	word	He	G3880	Mat20:17.09		
 Mat20:17	Mat20:17.t12	word	took	G3880	Mat20:17.09		
-Mat20:17	Mat20:17.t13	word	the	G3588			Mat20:17.05+Mat20:17.10+Mat20:17.17
+Mat20:17	Mat20:17.t13	word	the	G3588	Mat20:17.10		
 Mat20:17	Mat20:17.t14	word	twelve	G1427	Mat20:17.11		
 Mat20:17	Mat20:17.t15	word	disciples	G3101	Mat20:17.12		
 Mat20:17	Mat20:17.t16	word	aside	G2596	Mat20:17.13		
@@ -364,7 +364,7 @@ Mat20:18	Mat20:18.t6	word	up	G305	Mat20:18.02
 Mat20:18	Mat20:18.t7	word	to	G1519	Mat20:18.03		
 Mat20:18	Mat20:18.t8	word	Jerusalem,	G2414	Mat20:18.04		
 Mat20:18	Mat20:18.t9	word	and	G2532	Mat20:18.05		
-Mat20:18	Mat20:18.t10	word	the	G3588			Mat20:18.06+Mat20:18.08+Mat20:18.11
+Mat20:18	Mat20:18.t10	word	the	G3588	Mat20:18.06		
 Mat20:18	Mat20:18.t11	word	Son	G5207	Mat20:18.07		
 Mat20:18	Mat20:18.t12	word	of	G444	Mat20:18.09		
 Mat20:18	Mat20:18.t13	word	Man	G444	Mat20:18.09		
@@ -373,7 +373,7 @@ Mat20:18	Mat20:18.t15	word	be	G3860	Mat20:18.10
 Mat20:18	Mat20:18.t16	word	delivered	G3860	Mat20:18.10		
 Mat20:18	Mat20:18.t17	word	over	G3860	Mat20:18.10		
 Mat20:18	Mat20:18.t18	word	to	G3588	Mat20:18.11		
-Mat20:18	Mat20:18.t19	word	the	G3588			Mat20:18.06+Mat20:18.08+Mat20:18.11
+Mat20:18	Mat20:18.t19	word	the	G3588	Mat20:18.11		
 Mat20:18	Mat20:18.t20	word	chief	G749	Mat20:18.12		
 Mat20:18	Mat20:18.t21	word	priests	G749	Mat20:18.12		
 Mat20:18	Mat20:18.t22	word	and	G2532	Mat20:18.13		
@@ -390,7 +390,7 @@ Mat20:19	Mat20:19.t3	word	deliver	G3860	Mat20:19.02
 Mat20:19	Mat20:19.t4	word	Him	G846	Mat20:19.03		
 Mat20:19	Mat20:19.t5	word	{over}	G846	None		
 Mat20:19	Mat20:19.t6	word	to	G1519	Mat20:19.06		
-Mat20:19	Mat20:19.t7	word	the	G3588			Mat20:19.04+Mat20:19.07+Mat20:19.14
+Mat20:19	Mat20:19.t7	word	the	G3588	Mat20:19.04		
 Mat20:19	Mat20:19.t8	word	Gentiles	G1484	Mat20:19.05		
 Mat20:19	Mat20:19.t9	word	to	G1702	Mat20:19.08		
 Mat20:19	Mat20:19.t10	word	be	G1702	Mat20:19.08		
@@ -401,7 +401,7 @@ Mat20:19	Mat20:19.t14	word	and	G2532	Mat20:19.11
 Mat20:19	Mat20:19.t15	word	crucified.	G4717	Mat20:19.12		
 Mat20:19	Mat20:19.t16	word	And	G2532	Mat20:19.13		
 Mat20:19	Mat20:19.t17	word	on	G3588	Mat20:19.14		
-Mat20:19	Mat20:19.t18	word	the	G3588			Mat20:19.04+Mat20:19.07+Mat20:19.14
+Mat20:19	Mat20:19.t18	word	the	G3588	Mat20:19.14		
 Mat20:19	Mat20:19.t19	word	third	G5154	Mat20:19.15		
 Mat20:19	Mat20:19.t20	word	day	G2250	Mat20:19.16		
 Mat20:19	Mat20:19.t21	word	He	G1453	Mat20:19.17		
@@ -415,7 +415,7 @@ Mat20:20	Mat20:20.t1	Heading	A Mother’s Request
 Mat20:20	Mat20:20.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../mark/10.htm#35|>Mark 10:35–45</a>)</span>				
 Mat20:20	Mat20:20.t3	Paragraph Start					
 Mat20:20	Mat20:20.t4	word	Then	G5119	Mat20:20.01		
-Mat20:20	Mat20:20.t5	word	the	G3588			Mat20:20.04+Mat20:20.06+Mat20:20.10
+Mat20:20	Mat20:20.t5	word	the	G3588	Mat20:20.04		
 Mat20:20	Mat20:20.t6	word	mother	G3384	Mat20:20.05		
 Mat20:20	Mat20:20.t7	word	of	G2199	Mat20:20.08		
 Mat20:20	Mat20:20.t8	word	Zebedee’s	G2199	Mat20:20.08		
@@ -486,7 +486,7 @@ Mat20:22	Mat20:22.t13	Paragraph Start
 Mat20:22	Mat20:22.t14	word	“Can	G1410	Mat20:22.10		
 Mat20:22	Mat20:22.t15	word	you	G1410	Mat20:22.10		
 Mat20:22	Mat20:22.t16	word	drink	G4095	Mat20:22.11		
-Mat20:22	Mat20:22.t17	word	the	G3588			Mat20:22.03+Mat20:22.12+Mat20:22.19
+Mat20:22	Mat20:22.t17	word	the	G3588	Mat20:22.12		
 Mat20:22	Mat20:22.t18	word	cup	G4221	Mat20:22.13		
 Mat20:22	Mat20:22.t19	word	I	G1473	Mat20:22.15		
 Mat20:22	Mat20:22.t20	word	am	G3195	Mat20:22.16		
@@ -539,7 +539,7 @@ Mat20:23	Mat20:23.t36	word	them.”	G2090	Mat20:23.33
 Mat20:23	Mat20:23.t37	End Text	</span>				
 Mat20:24	Mat20:24.t1	Paragraph Start					
 Mat20:24	Mat20:24.t2	word	When	G2532	Mat20:24.01		
-Mat20:24	Mat20:24.t3	word	the	G3588			Mat20:24.03+Mat20:24.07
+Mat20:24	Mat20:24.t3	word	the	G3588	Mat20:24.03		
 Mat20:24	Mat20:24.t4	word	ten	G1176	Mat20:24.04		
 Mat20:24	Mat20:24.t5	word	heard	G191	Mat20:24.02		
 Mat20:24	Mat20:24.t6	word	about	G191	Mat20:24.02		
@@ -548,7 +548,7 @@ Mat20:24	Mat20:24.t8	word	they	G23	Mat20:24.05
 Mat20:24	Mat20:24.t9	word	were	G23	Mat20:24.05		
 Mat20:24	Mat20:24.t10	word	indignant	G23	Mat20:24.05		
 Mat20:24	Mat20:24.t11	word	with	G4012	Mat20:24.06		
-Mat20:24	Mat20:24.t12	word	the	G3588			Mat20:24.03+Mat20:24.07
+Mat20:24	Mat20:24.t12	word	the	G3588	Mat20:24.07		
 Mat20:24	Mat20:24.t13	word	two	G1417	Mat20:24.08		
 Mat20:24	Mat20:24.t14	word	brothers.	G80	Mat20:24.09		
 Mat20:25	Mat20:25.t1	word	But	G1161	Mat20:25.02		
@@ -562,10 +562,10 @@ Mat20:25	Mat20:25.t8	Paragraph Start
 Mat20:25	Mat20:25.t9	word	“You	G1492	Mat20:25.07		
 Mat20:25	Mat20:25.t10	word	know	G1492	Mat20:25.07		
 Mat20:25	Mat20:25.t11	word	that	G3754	Mat20:25.08		
-Mat20:25	Mat20:25.t12	word	the	G3588			Mat20:25.01+Mat20:25.09+Mat20:25.11+Mat20:25.16
+Mat20:25	Mat20:25.t12	word	the	G3588	Mat20:25.09		
 Mat20:25	Mat20:25.t13	word	rulers	G758	Mat20:25.10		
 Mat20:25	Mat20:25.t14	word	of	G3588	Mat20:25.11		
-Mat20:25	Mat20:25.t15	word	the	G3588			Mat20:25.01+Mat20:25.09+Mat20:25.11+Mat20:25.16
+Mat20:25	Mat20:25.t15	word	the	G3588	Mat20:25.11		
 Mat20:25	Mat20:25.t16	word	Gentiles	G1484	Mat20:25.12		
 Mat20:25	Mat20:25.t17	word	lord	G2634	Mat20:25.13		
 Mat20:25	Mat20:25.t18	word	it	G2634	Mat20:25.13		
@@ -612,7 +612,7 @@ Mat20:27	Mat20:27.t11	word	your	G4771	Mat20:27.10
 Mat20:27	Mat20:27.t12	word	slave—	G1401	Mat20:27.11		
 Mat20:28	Mat20:28.t1	word	just	G5618	Mat20:28.01		
 Mat20:28	Mat20:28.t2	word	as	G5618	Mat20:28.01		
-Mat20:28	Mat20:28.t3	word	the	G3588			Mat20:28.02+Mat20:28.04+Mat20:28.13
+Mat20:28	Mat20:28.t3	word	the	G3588	Mat20:28.02		
 Mat20:28	Mat20:28.t4	word	Son	G5207	Mat20:28.03		
 Mat20:28	Mat20:28.t5	word	of	G444	Mat20:28.05		
 Mat20:28	Mat20:28.t6	word	Man	G444	Mat20:28.05		
@@ -657,7 +657,7 @@ Mat20:30	Mat20:30.t5	word	blind	G5185	Mat20:30.04
 Mat20:30	Mat20:30.t6	word	[men]	G5185	None		
 Mat20:30	Mat20:30.t7	word	sitting	G2521	Mat20:30.05		
 Mat20:30	Mat20:30.t8	word	beside	G3844	Mat20:30.06		
-Mat20:30	Mat20:30.t9	word	the	G3588			Mat20:30.07
+Mat20:30	Mat20:30.t9	word	the	G3588	Mat20:30.07		
 Mat20:30	Mat20:30.t10	word	road.	G3598	Mat20:30.08		
 Mat20:30	Mat20:30.t11	word	When	G191	Mat20:30.09		
 Mat20:30	Mat20:30.t12	word	they	G191	Mat20:30.09		

@@ -30,7 +30,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co13:2	2Co13:2.t3	word	already	G4302	2Co13:2.03		
 2Co13:2	2Co13:2.t4	word	warned	G4302	2Co13:2.01		
 2Co13:2	2Co13:2.t5	word	[you]	G4302	None		
-2Co13:2	2Co13:2.t6	word	the	G3588			2Co13:2.06+2Co13:2.12+2Co13:2.15+2Co13:2.22
+2Co13:2	2Co13:2.t6	word	the	G3588	2Co13:2.06		
 2Co13:2	2Co13:2.t7	word	second	G1208	2Co13:2.07		
 2Co13:2	2Co13:2.t8	word	time	G1208	2Co13:2.07		
 2Co13:2	2Co13:2.t9	word	I	G3918	2Co13:2.05		
@@ -123,7 +123,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co13:5	2Co13:5.t7	word	you	G1510	2Co13:5.18		
 2Co13:5	2Co13:5.t8	word	are	G1510	2Co13:5.23		
 2Co13:5	2Co13:5.t9	word	in	G1722	2Co13:5.05		
-2Co13:5	2Co13:5.t10	word	the	G3588			2Co13:5.06
+2Co13:5	2Co13:5.t10	word	the	G3588	2Co13:5.06		
 2Co13:5	2Co13:5.t11	word	faith;	G4102	2Co13:5.07		
 2Co13:5	2Co13:5.t12	word	test	G1381	2Co13:5.09		
 2Co13:5	2Co13:5.t13	word	yourselves.	G1438	2Co13:5.13		
@@ -199,12 +199,12 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co13:8	2Co13:8.t4	word	do	G1410	2Co13:8.03		
 2Co13:8	2Co13:8.t5	word	anything	G5100	2Co13:8.04		
 2Co13:8	2Co13:8.t6	word	against	G2596	2Co13:8.05		
-2Co13:8	2Co13:8.t7	word	the	G3588			2Co13:8.06+2Co13:8.10
+2Co13:8	2Co13:8.t7	word	the	G3588	2Co13:8.06		
 2Co13:8	2Co13:8.t8	word	truth,	G225	2Co13:8.07		
 2Co13:8	2Co13:8.t9	word	but	G235	2Co13:8.08		
 2Co13:8	2Co13:8.t10	word	only	G235	2Co13:8.08		
 2Co13:8	2Co13:8.t11	word	for	G5228	2Co13:8.09		
-2Co13:8	2Co13:8.t12	word	the	G3588			2Co13:8.06+2Co13:8.10
+2Co13:8	2Co13:8.t12	word	the	G3588	2Co13:8.10		
 2Co13:8	2Co13:8.t13	word	truth.	G225	2Co13:8.11		
 2Co13:9	2Co13:9.t1	word	In	G1063	2Co13:9.02		
 2Co13:9	2Co13:9.t2	word	fact,	G1063	2Co13:9.02		
@@ -252,10 +252,10 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co13:10	2Co13:10.t25	word	my	G2596	2Co13:10.11		
 2Co13:10	2Co13:10.t26	word	use	G2596	2Co13:10.11		
 2Co13:10	2Co13:10.t27	word	of	G2596	2Co13:10.11		
-2Co13:10	2Co13:10.t28	word	the	G3588			2Co13:10.12+2Co13:10.15
+2Co13:10	2Co13:10.t28	word	the	G3588	2Co13:10.12		
 2Co13:10	2Co13:10.t29	word	authority	G1849	2Co13:10.13		
 2Co13:10	2Co13:10.t30	word	that	G3739	2Co13:10.14		
-2Co13:10	2Co13:10.t31	word	the	G3588			2Co13:10.12+2Co13:10.15
+2Co13:10	2Co13:10.t31	word	the	G3588	2Co13:10.15		
 2Co13:10	2Co13:10.t32	word	Lord	G2962	2Co13:10.16		
 2Co13:10	2Co13:10.t33	word	gave	G1325	2Co13:10.17		
 2Co13:10	2Co13:10.t34	word	me	G1473	2Co13:10.18		
@@ -289,7 +289,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co13:11	2Co13:11.t19	word	in	G1514	2Co13:11.09		
 2Co13:11	2Co13:11.t20	word	peace.	G1514	2Co13:11.09		
 2Co13:11	2Co13:11.t21	word	And	G2532	2Co13:11.10		
-2Co13:11	2Co13:11.t22	word	the	G3588			2Co13:11.06+2Co13:11.11+2Co13:11.13
+2Co13:11	2Co13:11.t22	word	the	G3588	2Co13:11.11		
 2Co13:11	2Co13:11.t23	word	God	G2316	2Co13:11.12		
 2Co13:11	2Co13:11.t24	word	of	G26	2Co13:11.14		
 2Co13:11	2Co13:11.t25	word	love	G26	2Co13:11.14		
@@ -309,29 +309,29 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co13:12	2Co13:12.t8	word	kiss.	G5370	2Co13:12.05		
 2Co13:13	2Co13:13.t1	Paragraph Start					
 2Co13:13	2Co13:13.t2	word	All	G3956	2Co13:13.19		
-2Co13:13	2Co13:13.t3	word	the	G3588			2Co13:13.01+2Co13:13.03+2Co13:13.08+2Co13:13.10+2Co13:13.13+2Co13:13.15+2Co13:13.28
+2Co13:13	2Co13:13.t3	word	the	G3588	2Co13:13.15		
 2Co13:13	2Co13:13.t4	word	saints	G40	2Co13:13.16		
 2Co13:13	2Co13:13.t5	word	send	G782			
 2Co13:13	2Co13:13.t6	word	you	G782	2Co13:13.20		
 2Co13:13	2Co13:13.t7	word	greetings.	G782			
 2Co13:13	2Co13:13.t8	Paragraph Start					
-2Co13:13	2Co13:13.t9	word	The	G3588			2Co13:13.01+2Co13:13.03+2Co13:13.08+2Co13:13.10+2Co13:13.13+2Co13:13.15+2Co13:13.28
+2Co13:13	2Co13:13.t9	word	The	G3588	2Co13:13.01		
 2Co13:13	2Co13:13.t10	word	grace	G5485	2Co13:13.02		
 2Co13:13	2Co13:13.t11	word	of	G3588	2Co13:13.03		
-2Co13:13	2Co13:13.t12	word	the	G3588			2Co13:13.01+2Co13:13.03+2Co13:13.08+2Co13:13.10+2Co13:13.13+2Co13:13.15+2Co13:13.28
+2Co13:13	2Co13:13.t12	word	the	G3588	2Co13:13.03		
 2Co13:13	2Co13:13.t13	word	Lord	G2962	2Co13:13.04		
 2Co13:13	2Co13:13.t14	word	Jesus	G2424	2Co13:13.05		
 2Co13:13	2Co13:13.t15	word	Christ,	G5547	2Co13:13.06		
 2Co13:13	2Co13:13.t16	word	and	G2532	2Co13:13.07		
-2Co13:13	2Co13:13.t17	word	the	G3588			2Co13:13.01+2Co13:13.03+2Co13:13.08+2Co13:13.10+2Co13:13.13+2Co13:13.15+2Co13:13.28
+2Co13:13	2Co13:13.t17	word	the	G3588	2Co13:13.08		
 2Co13:13	2Co13:13.t18	word	love	G26	2Co13:13.09		
 2Co13:13	2Co13:13.t19	word	of	G3588	2Co13:13.10		
 2Co13:13	2Co13:13.t20	word	God,	G2316	2Co13:13.11		
 2Co13:13	2Co13:13.t21	word	and	G2532	2Co13:13.12		
-2Co13:13	2Co13:13.t22	word	the	G3588			2Co13:13.01+2Co13:13.03+2Co13:13.08+2Co13:13.10+2Co13:13.13+2Co13:13.15+2Co13:13.28
+2Co13:13	2Co13:13.t22	word	the	G3588	2Co13:13.13		
 2Co13:13	2Co13:13.t23	word	fellowship	G2842	2Co13:13.14		
 2Co13:13	2Co13:13.t24	word	of	G3588	2Co13:13.15		
-2Co13:13	2Co13:13.t25	word	the	G3588			2Co13:13.01+2Co13:13.03+2Co13:13.08+2Co13:13.10+2Co13:13.13+2Co13:13.15+2Co13:13.28
+2Co13:13	2Co13:13.t25	word	the	G3588	2Co13:13.15		
 2Co13:13	2Co13:13.t26	word	Holy	G40	2Co13:13.16		
 2Co13:13	2Co13:13.t27	word	Spirit	G4151	2Co13:13.17		
 2Co13:13	2Co13:13.t28	word	[be]	G3326	None		

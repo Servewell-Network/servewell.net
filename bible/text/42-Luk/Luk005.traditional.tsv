@@ -10,13 +10,13 @@ Luk5:1	Luk5:1.t8	word	[Jesus]	G846	None
 Luk5:1	Luk5:1.t9	word	was	G1510	Luk5:1.17		
 Luk5:1	Luk5:1.t10	word	standing	G2476	Luk5:1.18		
 Luk5:1	Luk5:1.t11	word	by	G3844	Luk5:1.19		
-Luk5:1	Luk5:1.t12	word	the	G3588			Luk5:1.04+Luk5:1.05+Luk5:1.11+Luk5:1.13+Luk5:1.20
+Luk5:1	Luk5:1.t12	word	the	G3588	Luk5:1.20		
 Luk5:1	Luk5:1.t13	word	Lake	G3041	Luk5:1.21		
 Luk5:1	Luk5:1.t14	word	of	G1082	Luk5:1.22		
 Luk5:1	Luk5:1.t15	word	Gennesaret	G1082	Luk5:1.22		
 Luk5:1	Luk5:1.t16	Footnotes	That is, the Sea of Galilee				
 Luk5:1	Luk5:1.t17	word	[with]	G3588	None		
-Luk5:1	Luk5:1.t18	word	the	G3588			Luk5:1.04+Luk5:1.05+Luk5:1.11+Luk5:1.13+Luk5:1.20
+Luk5:1	Luk5:1.t18	word	the	G3588	Luk5:1.05		
 Luk5:1	Luk5:1.t19	word	crowd	G3793	Luk5:1.06		
 Luk5:1	Luk5:1.t20	word	pressing	G1945	Luk5:1.07		
 Luk5:1	Luk5:1.t21	word	in	G1945	Luk5:1.07		
@@ -24,7 +24,7 @@ Luk5:1	Luk5:1.t22	word	on	G1945	Luk5:1.07
 Luk5:1	Luk5:1.t23	word	Him	G846	Luk5:1.08		
 Luk5:1	Luk5:1.t24	word	to	G191	Luk5:1.10		
 Luk5:1	Luk5:1.t25	word	hear	G191	Luk5:1.10		
-Luk5:1	Luk5:1.t26	word	the	G3588			Luk5:1.04+Luk5:1.05+Luk5:1.11+Luk5:1.13+Luk5:1.20
+Luk5:1	Luk5:1.t26	word	the	G3588	Luk5:1.11		
 Luk5:1	Luk5:1.t27	word	word	G3056	Luk5:1.12		
 Luk5:1	Luk5:1.t28	word	of	G3588	Luk5:1.14		
 Luk5:1	Luk5:1.t29	word	God,	G2316	Luk5:1.14		
@@ -36,7 +36,7 @@ Luk5:2	Luk5:2.t5	word	at	G3844	Luk5:2.06
 Luk5:2	Luk5:2.t6	word	the	G3844			Luk5:2.07+Luk5:2.09+Luk5:2.16
 Luk5:2	Luk5:2.t7	word	edge	G3844	Luk5:2.06		
 Luk5:2	Luk5:2.t8	word	of	G3588	Luk5:2.07		
-Luk5:2	Luk5:2.t9	word	the	G3588			Luk5:2.07+Luk5:2.09+Luk5:2.16
+Luk5:2	Luk5:2.t9	word	the	G3588	Luk5:2.07		
 Luk5:2	Luk5:2.t10	word	lake.	G3041	Luk5:2.08		
 Luk5:2	Luk5:2.t11	word	The	G3588			Luk5:2.07+Luk5:2.09+Luk5:2.16
 Luk5:2	Luk5:2.t12	word	fishermen	G231	Luk5:2.11		
@@ -51,7 +51,7 @@ Luk5:2	Luk5:2.t20	word	nets.	G1350	Luk5:2.17
 Luk5:3	Luk5:3.t1	word	[Jesus]	G1684	None		
 Luk5:3	Luk5:3.t2	word	got	G1684	Luk5:3.01		
 Luk5:3	Luk5:3.t3	word	into	G1519	Luk5:3.03		
-Luk5:3	Luk5:3.t4	word	the	G3588			Luk5:3.05+Luk5:3.09+Luk5:3.14+Luk5:3.22+Luk5:3.25
+Luk5:3	Luk5:3.t4	word	the	G3588	Luk5:3.22		
 Luk5:3	Luk5:3.t5	word	boat	G4143	Luk5:3.23		
 Luk5:3	Luk5:3.t6	word	belonging	G1510	Luk5:3.08		
 Luk5:3	Luk5:3.t7	word	to	G4613	Luk5:3.16		
@@ -71,10 +71,10 @@ Luk5:3	Luk5:3.t20	word	sitting	G2523	Luk5:3.19
 Luk5:3	Luk5:3.t21	word	down,	G2523	Luk5:3.19		
 Luk5:3	Luk5:3.t22	word	He	G1321	Luk5:3.24		
 Luk5:3	Luk5:3.t23	word	taught	G1321	Luk5:3.24		
-Luk5:3	Luk5:3.t24	word	the	G3588			Luk5:3.05+Luk5:3.09+Luk5:3.14+Luk5:3.22+Luk5:3.25
+Luk5:3	Luk5:3.t24	word	the	G3588	Luk5:3.25		
 Luk5:3	Luk5:3.t25	word	people	G3793	Luk5:3.26		
 Luk5:3	Luk5:3.t26	word	from	G1537	Luk5:3.21		
-Luk5:3	Luk5:3.t27	word	the	G3588			Luk5:3.05+Luk5:3.09+Luk5:3.14+Luk5:3.22+Luk5:3.25
+Luk5:3	Luk5:3.t27	word	the	G3588	Luk5:3.22		
 Luk5:3	Luk5:3.t28	word	boat.	G4143	Luk5:3.23		
 Luk5:4	Luk5:4.t1	Paragraph Start					
 Luk5:4	Luk5:4.t2	word	When	G5613	Luk5:4.01		
@@ -123,7 +123,7 @@ Luk5:5	Luk5:5.t19	word	I	G5465	Luk5:5.20
 Luk5:5	Luk5:5.t20	word	will	G5465	Luk5:5.20		
 Luk5:5	Luk5:5.t21	word	let	G5465	Luk5:5.20		
 Luk5:5	Luk5:5.t22	word	down	G5465	Luk5:5.20		
-Luk5:5	Luk5:5.t23	word	the	G3588			Luk5:5.03+Luk5:5.10+Luk5:5.17+Luk5:5.21
+Luk5:5	Luk5:5.t23	word	the	G3588	Luk5:5.21		
 Luk5:5	Luk5:5.t24	word	nets.”	G1350	Luk5:5.22		
 Luk5:6	Luk5:6.t1	word	When	G2532	Luk5:6.01		
 Luk5:6	Luk5:6.t2	word	they	G4160	Luk5:6.03		
@@ -151,7 +151,7 @@ Luk5:7	Luk5:7.t4	word	to	G3588	Luk5:7.03
 Luk5:7	Luk5:7.t5	word	[their]	G3588	None		
 Luk5:7	Luk5:7.t6	word	partners	G3353	Luk5:7.04		
 Luk5:7	Luk5:7.t7	word	in	G1722	Luk5:7.06		
-Luk5:7	Luk5:7.t8	word	the	G3588			Luk5:7.03+Luk5:7.05+Luk5:7.07+Luk5:7.10+Luk5:7.19
+Luk5:7	Luk5:7.t8	word	the	G3588	Luk5:7.07		
 Luk5:7	Luk5:7.t9	word	other	G2087	Luk5:7.08		
 Luk5:7	Luk5:7.t10	word	boat	G4143	Luk5:7.09		
 Luk5:7	Luk5:7.t11	word	to	G2064	Luk5:7.12		
@@ -205,7 +205,7 @@ Luk5:9	Luk5:9.t5	word	companions	G3588	Luk5:9.07
 Luk5:9	Luk5:9.t6	word	were	G2285	Luk5:9.01		
 Luk5:9	Luk5:9.t7	word	astonished	G2285	Luk5:9.01		
 Luk5:9	Luk5:9.t8	word	at	G1909	Luk5:9.10		
-Luk5:9	Luk5:9.t9	word	the	G3588			Luk5:9.07+Luk5:9.11+Luk5:9.13
+Luk5:9	Luk5:9.t9	word	the	G3588	Luk5:9.11		
 Luk5:9	Luk5:9.t10	word	catch	G61	Luk5:9.12		
 Luk5:9	Luk5:9.t11	word	of	G3588	Luk5:9.13		
 Luk5:9	Luk5:9.t12	word	fish	G2486	Luk5:9.14		
@@ -266,7 +266,7 @@ Luk5:12	Luk5:12.t6	word	was	G1510	Luk5:12.05
 Luk5:12	Luk5:12.t7	word	in	G1722	Luk5:12.07		
 Luk5:12	Luk5:12.t8	word	one	G1520	Luk5:12.08		
 Luk5:12	Luk5:12.t9	word	of	G3588	Luk5:12.09		
-Luk5:12	Luk5:12.t10	word	the	G3588			Luk5:12.04+Luk5:12.09+Luk5:12.19
+Luk5:12	Luk5:12.t10	word	the	G3588	Luk5:12.09		
 Luk5:12	Luk5:12.t11	word	towns,	G4172	Luk5:12.10		
 Luk5:12	Luk5:12.t12	word	a	G435			Luk5:12.04+Luk5:12.09+Luk5:12.19
 Luk5:12	Luk5:12.t13	word	man	G435	Luk5:12.13		
@@ -321,7 +321,7 @@ Luk5:13	Luk5:13.t20	word	clean!”	G2511	Luk5:13.09
 Luk5:13	Luk5:13.t21	End Text	</span>				
 Luk5:13	Luk5:13.t22	word	And	G2532	Luk5:13.10		
 Luk5:13	Luk5:13.t23	word	immediately	G2112	Luk5:13.11		
-Luk5:13	Luk5:13.t24	word	the	G3588			Luk5:13.03+Luk5:13.12
+Luk5:13	Luk5:13.t24	word	the	G3588	Luk5:13.12		
 Luk5:13	Luk5:13.t25	word	leprosy	G3014	Luk5:13.13		
 Luk5:13	Luk5:13.t26	word	left	G565	Luk5:13.14		
 Luk5:13	Luk5:13.t27	word	him.	G846	Luk5:13.16		
@@ -340,7 +340,7 @@ Luk5:14	Luk5:14.t12	word	go,	G565	Luk5:14.08
 Luk5:14	Luk5:14.t13	word	show	G1166	Luk5:14.09		
 Luk5:14	Luk5:14.t14	word	yourself	G4572	Luk5:14.10		
 Luk5:14	Luk5:14.t15	word	to	G3588	Luk5:14.06		
-Luk5:14	Luk5:14.t16	word	the	G3588			Luk5:14.11+Luk5:14.16
+Luk5:14	Luk5:14.t16	word	the	G3588	Luk5:14.11		
 Luk5:14	Luk5:14.t17	word	priest	G2409	Luk5:14.12		
 Luk5:14	Luk5:14.t18	word	and	G2532	Luk5:14.13		
 Luk5:14	Luk5:14.t19	word	present	G4374	Luk5:14.14		
@@ -360,7 +360,7 @@ Luk5:14	Luk5:14.t32	Footnotes	See Leviticus 14:1–32.
 Luk5:14	Luk5:14.t33	End Text	</span>				
 Luk5:15	Luk5:15.t1	Paragraph Start					
 Luk5:15	Luk5:15.t2	word	But	G1161	Luk5:15.02		
-Luk5:15	Luk5:15.t3	word	the	G3588			Luk5:15.04+Luk5:15.18
+Luk5:15	Luk5:15.t3	word	the	G3588	Luk5:15.04		
 Luk5:15	Luk5:15.t4	word	news	G3056	Luk5:15.05		
 Luk5:15	Luk5:15.t5	word	about	G4012	Luk5:15.06		
 Luk5:15	Luk5:15.t6	word	[Jesus]	G846	None		
@@ -387,7 +387,7 @@ Luk5:16	Luk5:16.t2	word	He	G846	Luk5:16.01
 Luk5:16	Luk5:16.t3	word	frequently	G1510	Luk5:16.03		
 Luk5:16	Luk5:16.t4	word	withdrew	G5298	Luk5:16.04		
 Luk5:16	Luk5:16.t5	word	to	G1722	Luk5:16.05		
-Luk5:16	Luk5:16.t6	word	the	G3588			Luk5:16.06
+Luk5:16	Luk5:16.t6	word	the	G3588	Luk5:16.06		
 Luk5:16	Luk5:16.t7	word	wilderness	G2048	Luk5:16.07		
 Luk5:16	Luk5:16.t8	word	to	G2532	Luk5:16.08		
 Luk5:16	Luk5:16.t9	word	pray.	G4336	Luk5:16.09		
@@ -469,14 +469,14 @@ Luk5:19	Luk5:19.t5	word	find	G2147	Luk5:19.03
 Luk5:19	Luk5:19.t6	word	a	G4169			Luk5:19.09+Luk5:19.13+Luk5:19.16+Luk5:19.21+Luk5:19.24+Luk5:19.27
 Luk5:19	Luk5:19.t7	word	way	G4169	Luk5:19.05		
 Luk5:19	Luk5:19.t8	word	through	G1223	Luk5:19.15		
-Luk5:19	Luk5:19.t9	word	the	G3588			Luk5:19.09+Luk5:19.13+Luk5:19.16+Luk5:19.21+Luk5:19.24+Luk5:19.27
+Luk5:19	Luk5:19.t9	word	the	G3588	Luk5:19.09		
 Luk5:19	Luk5:19.t10	word	crowd.	G3793	Luk5:19.10		
 Luk5:19	Luk5:19.t11	word	So	G305	Luk5:19.11		
 Luk5:19	Luk5:19.t12	word	they	G305	Luk5:19.11		
 Luk5:19	Luk5:19.t13	word	went	G305	Luk5:19.11		
 Luk5:19	Luk5:19.t14	word	up	G305	Luk5:19.11		
 Luk5:19	Luk5:19.t15	word	on	G1909	Luk5:19.12		
-Luk5:19	Luk5:19.t16	word	the	G3588			Luk5:19.09+Luk5:19.13+Luk5:19.16+Luk5:19.21+Luk5:19.24+Luk5:19.27
+Luk5:19	Luk5:19.t16	word	the	G3588	Luk5:19.13		
 Luk5:19	Luk5:19.t17	word	roof	G1430	Luk5:19.14		
 Luk5:19	Luk5:19.t18	word	and	G2524	Luk5:19.01		
 Luk5:19	Luk5:19.t19	word	lowered	G2524	Luk5:19.18		
@@ -485,10 +485,10 @@ Luk5:19	Luk5:19.t21	word	on	G4862	Luk5:19.12
 Luk5:19	Luk5:19.t22	word	[his]	G3588	None		
 Luk5:19	Luk5:19.t23	word	mat	G2826	Luk5:19.22		
 Luk5:19	Luk5:19.t24	word	through	G1223	Luk5:19.15		
-Luk5:19	Luk5:19.t25	word	the	G3588			Luk5:19.09+Luk5:19.13+Luk5:19.16+Luk5:19.21+Luk5:19.24+Luk5:19.27
+Luk5:19	Luk5:19.t25	word	the	G3588	Luk5:19.16		
 Luk5:19	Luk5:19.t26	word	tiles	G2766	Luk5:19.17		
 Luk5:19	Luk5:19.t27	word	into	G1519	Luk5:19.23		
-Luk5:19	Luk5:19.t28	word	the	G3588			Luk5:19.09+Luk5:19.13+Luk5:19.16+Luk5:19.21+Luk5:19.24+Luk5:19.27
+Luk5:19	Luk5:19.t28	word	the	G3588	Luk5:19.24		
 Luk5:19	Luk5:19.t29	word	middle	G3319	Luk5:19.25		
 Luk5:19	Luk5:19.t30	word	[of	G3319	None		
 Luk5:19	Luk5:19.t31	word	the	G3319			Luk5:19.09+Luk5:19.13+Luk5:19.16+Luk5:19.21+Luk5:19.24+Luk5:19.27
@@ -515,7 +515,7 @@ Luk5:20	Luk5:20.t14	word	forgiven.”	G863	Luk5:20.09
 Luk5:20	Luk5:20.t15	End Text	</span>				
 Luk5:21	Luk5:21.t1	Paragraph Start					
 Luk5:21	Luk5:21.t2	word	But	G2532	Luk5:21.01		
-Luk5:21	Luk5:21.t3	word	the	G3588			Luk5:21.04+Luk5:21.07+Luk5:21.23
+Luk5:21	Luk5:21.t3	word	the	G3588	Luk5:21.04		
 Luk5:21	Luk5:21.t4	word	scribes	G1122	Luk5:21.05		
 Luk5:21	Luk5:21.t5	word	and	G2532	Luk5:21.06		
 Luk5:21	Luk5:21.t6	word	Pharisees	G5330	Luk5:21.08		
@@ -578,14 +578,14 @@ Luk5:24	Luk5:24.t4	word	you	G1492	Luk5:24.03
 Luk5:24	Luk5:24.t5	word	may	G1492	Luk5:24.03		
 Luk5:24	Luk5:24.t6	word	know	G1492	Luk5:24.03		
 Luk5:24	Luk5:24.t7	word	that	G3754	Luk5:24.04		
-Luk5:24	Luk5:24.t8	word	the	G3588			Luk5:24.05+Luk5:24.07+Luk5:24.12+Luk5:24.17+Luk5:24.24+Luk5:24.29
+Luk5:24	Luk5:24.t8	word	the	G3588	Luk5:24.05		
 Luk5:24	Luk5:24.t9	word	Son	G5207	Luk5:24.06		
 Luk5:24	Luk5:24.t10	word	of	G444	Luk5:24.08		
 Luk5:24	Luk5:24.t11	word	Man	G444	Luk5:24.08		
 Luk5:24	Luk5:24.t12	word	has	G2192	Luk5:24.10		
 Luk5:24	Luk5:24.t13	word	authority	G1849	Luk5:24.09		
 Luk5:24	Luk5:24.t14	word	on	G1909	Luk5:24.11		
-Luk5:24	Luk5:24.t15	word	the	G3588			Luk5:24.05+Luk5:24.07+Luk5:24.12+Luk5:24.17+Luk5:24.24+Luk5:24.29
+Luk5:24	Luk5:24.t15	word	the	G3588	Luk5:24.12		
 Luk5:24	Luk5:24.t16	word	earth	G1093	Luk5:24.13		
 Luk5:24	Luk5:24.t17	word	to	G863	Luk5:24.28		
 Luk5:24	Luk5:24.t18	word	forgive	G863	Luk5:24.14		
@@ -594,7 +594,7 @@ Luk5:24	Luk5:24.t20	End Text	</span>
 Luk5:24	Luk5:24.t21	word	He	G2036	Luk5:24.16		
 Luk5:24	Luk5:24.t22	word	said	G2036	Luk5:24.16		
 Luk5:24	Luk5:24.t23	word	to	G3588	Luk5:24.28		
-Luk5:24	Luk5:24.t24	word	the	G3588			Luk5:24.05+Luk5:24.07+Luk5:24.12+Luk5:24.17+Luk5:24.24+Luk5:24.29
+Luk5:24	Luk5:24.t24	word	the	G3588	Luk5:24.17		
 Luk5:24	Luk5:24.t25	word	paralytic,	G3886	Luk5:24.18		
 Luk5:24	Luk5:24.t26	Paragraph Start					
 Luk5:24	Luk5:24.t27	word	“I	G3004	Luk5:24.20		
@@ -669,7 +669,7 @@ Luk5:27	Luk5:27.t14	word	named	G3686	Luk5:27.08
 Luk5:27	Luk5:27.t15	word	Levi	G3018	Luk5:27.09		
 Luk5:27	Luk5:27.t16	word	sitting	G2521	Luk5:27.10		
 Luk5:27	Luk5:27.t17	word	at	G1909	Luk5:27.11		
-Luk5:27	Luk5:27.t18	word	the	G3588			Luk5:27.12
+Luk5:27	Luk5:27.t18	word	the	G3588	Luk5:27.12		
 Luk5:27	Luk5:27.t19	word	tax	G5058	Luk5:27.13		
 Luk5:27	Luk5:27.t20	word	booth.	G5058	Luk5:27.13		
 Luk5:27	Luk5:27.t21	Paragraph Start					
@@ -717,7 +717,7 @@ Luk5:29	Luk5:29.t26	word	eating	G2621	Luk5:29.23
 Luk5:29	Luk5:29.t27	word	with	G3326	Luk5:29.21		
 Luk5:29	Luk5:29.t28	word	them.	G846	Luk5:29.22		
 Luk5:30	Luk5:30.t1	word	But	G2532	Luk5:30.01		
-Luk5:30	Luk5:30.t2	word	the	G3588			Luk5:30.03+Luk5:30.06+Luk5:30.10+Luk5:30.17
+Luk5:30	Luk5:30.t2	word	the	G3588	Luk5:30.03		
 Luk5:30	Luk5:30.t3	word	Pharisees	G5330	Luk5:30.04		
 Luk5:30	Luk5:30.t4	word	and	G2532	Luk5:30.05		
 Luk5:30	Luk5:30.t5	word	their	G846	Luk5:30.08		
@@ -744,14 +744,14 @@ Luk5:31	Luk5:31.t4	Paragraph Start
 Luk5:31	Luk5:31.t5	word	“[It	G3756	None		
 Luk5:31	Luk5:31.t6	word	is]	G3756	None		
 Luk5:31	Luk5:31.t7	word	not	G3756	Luk5:31.08		
-Luk5:31	Luk5:31.t8	word	the	G3588			Luk5:31.03+Luk5:31.11+Luk5:31.15
+Luk5:31	Luk5:31.t8	word	the	G3588	Luk5:31.11		
 Luk5:31	Luk5:31.t9	word	healthy	G5198	Luk5:31.12		
 Luk5:31	Luk5:31.t10	word	[who]	G2192	None		
 Luk5:31	Luk5:31.t11	word	need	G5532	Luk5:31.09		
 Luk5:31	Luk5:31.t12	word	a	G2395			Luk5:31.03+Luk5:31.11+Luk5:31.15
 Luk5:31	Luk5:31.t13	word	doctor,	G2395	Luk5:31.13		
 Luk5:31	Luk5:31.t14	word	but	G235	Luk5:31.14		
-Luk5:31	Luk5:31.t15	word	the	G3588			Luk5:31.03+Luk5:31.11+Luk5:31.15
+Luk5:31	Luk5:31.t15	word	the	G3588	Luk5:31.15		
 Luk5:31	Luk5:31.t16	word	sick.	G2560	Luk5:31.16		
 Luk5:32	Luk5:32.t1	word	I	G2064	Luk5:32.02		
 Luk5:32	Luk5:32.t2	word	have	G2064	Luk5:32.02		
@@ -779,7 +779,7 @@ Luk5:33	Luk5:33.t10	word	disciples	G3101	Luk5:33.09
 Luk5:33	Luk5:33.t11	word	and	G2532	Luk5:33.25		
 Luk5:33	Luk5:33.t12	word	those	G3588	Luk5:33.18		
 Luk5:33	Luk5:33.t13	word	of	G3588	Luk5:33.18		
-Luk5:33	Luk5:33.t14	word	the	G3588			Luk5:33.01+Luk5:33.08+Luk5:33.18+Luk5:33.19+Luk5:33.21
+Luk5:33	Luk5:33.t14	word	the	G3588	Luk5:33.19		
 Luk5:33	Luk5:33.t15	word	Pharisees	G5330	Luk5:33.20		
 Luk5:33	Luk5:33.t16	word	frequently	G4437	Luk5:33.12		
 Luk5:33	Luk5:33.t17	word	fast	G3522	Luk5:33.11		
@@ -799,10 +799,10 @@ Luk5:34	Luk5:34.t4	Paragraph Start
 Luk5:34	Luk5:34.t5	word	“Can	G1410	Luk5:34.08		
 Luk5:34	Luk5:34.t6	word	you	G1410	Luk5:34.08		
 Luk5:34	Luk5:34.t7	word	make	G4160	Luk5:34.20		
-Luk5:34	Luk5:34.t8	word	the	G3588			Luk5:34.01+Luk5:34.09+Luk5:34.11+Luk5:34.15
+Luk5:34	Luk5:34.t8	word	the	G3588	Luk5:34.09		
 Luk5:34	Luk5:34.t9	word	guests	G5207	Luk5:34.10		
 Luk5:34	Luk5:34.t10	word	of	G3588	Luk5:34.11		
-Luk5:34	Luk5:34.t11	word	the	G3588			Luk5:34.01+Luk5:34.09+Luk5:34.11+Luk5:34.15
+Luk5:34	Luk5:34.t11	word	the	G3588	Luk5:34.15		
 Luk5:34	Luk5:34.t12	word	bridegroom	G3567	Luk5:34.16		
 Luk5:34	Luk5:34.t13	word	fast	G3522	Luk5:34.21		
 Luk5:34	Luk5:34.t14	word	while	G3739	Luk5:34.14		
@@ -816,7 +816,7 @@ Luk5:35	Luk5:35.t3	word	time	G2250	Luk5:35.03
 Luk5:35	Luk5:35.t4	word	will	G2064	Luk5:35.01		
 Luk5:35	Luk5:35.t5	word	come	G2064	Luk5:35.01		
 Luk5:35	Luk5:35.t6	word	when	G3752	Luk5:35.05		
-Luk5:35	Luk5:35.t7	word	the	G3588			Luk5:35.09+Luk5:35.15
+Luk5:35	Luk5:35.t7	word	the	G3588	Luk5:35.09		
 Luk5:35	Luk5:35.t8	word	bridegroom	G3566	Luk5:35.10		
 Luk5:35	Luk5:35.t9	word	will	G522	Luk5:35.12		
 Luk5:35	Luk5:35.t10	word	be	G522	Luk5:35.06		
@@ -862,7 +862,7 @@ Luk5:36	Luk5:36.t31	word	does,	G1487	Luk5:36.18
 Luk5:36	Luk5:36.t32	word	he	G4977	Luk5:36.01		
 Luk5:36	Luk5:36.t33	word	will	G4977	Luk5:36.25		
 Luk5:36	Luk5:36.t34	word	tear	G4977	Luk5:36.25		
-Luk5:36	Luk5:36.t35	word	the	G3588			Luk5:36.23+Luk5:36.27+Luk5:36.31+Luk5:36.33+Luk5:36.35
+Luk5:36	Luk5:36.t35	word	the	G3588	Luk5:36.35		
 Luk5:36	Luk5:36.t36	word	new	G2537	Luk5:36.36		
 Luk5:36	Luk5:36.t37	word	[garment]	G2537	None		
 Luk5:36	Luk5:36.t38	word	as	G2532	Luk5:36.22		
@@ -871,12 +871,12 @@ Luk5:36	Luk5:36.t40	word	and	G2532	Luk5:36.22
 Luk5:36	Luk5:36.t41	word	[the]	G1915	None		
 Luk5:36	Luk5:36.t42	word	patch	G1915	Luk5:36.09		
 Luk5:36	Luk5:36.t43	word	from	G575	Luk5:36.34		
-Luk5:36	Luk5:36.t44	word	the	G3588			Luk5:36.23+Luk5:36.27+Luk5:36.31+Luk5:36.33+Luk5:36.35
+Luk5:36	Luk5:36.t44	word	the	G3588	Luk5:36.35		
 Luk5:36	Luk5:36.t45	word	new	G2537	Luk5:36.36		
 Luk5:36	Luk5:36.t46	word	will	G4856	Luk5:36.30		
 Luk5:36	Luk5:36.t47	word	not	G4856	Luk5:36.30		
 Luk5:36	Luk5:36.t48	word	match	G4856	Luk5:36.30		
-Luk5:36	Luk5:36.t49	word	the	G3588			Luk5:36.23+Luk5:36.27+Luk5:36.31+Luk5:36.33+Luk5:36.35
+Luk5:36	Luk5:36.t49	word	the	G3588	Luk5:36.27		
 Luk5:36	Luk5:36.t50	word	old.	G3820	Luk5:36.28		
 Luk5:36	Luk5:36.t51	End Text	</span>				
 Luk5:37	Luk5:37.t1	Paragraph Start					
@@ -892,19 +892,19 @@ Luk5:37	Luk5:37.t10	word	wineskins.	G779	Luk5:37.07
 Luk5:37	Luk5:37.t11	word	If	G1490	Luk5:37.11		
 Luk5:37	Luk5:37.t12	word	he	G1490	Luk5:37.11		
 Luk5:37	Luk5:37.t13	word	does,	G1490	Luk5:37.11		
-Luk5:37	Luk5:37.t14	word	the	G3588			Luk5:37.14+Luk5:37.16+Luk5:37.18+Luk5:37.24
+Luk5:37	Luk5:37.t14	word	the	G3588	Luk5:37.16		
 Luk5:37	Luk5:37.t15	word	new	G3501	Luk5:37.17		
 Luk5:37	Luk5:37.t16	word	wine	G3631	Luk5:37.15		
 Luk5:37	Luk5:37.t17	word	will	G4486	Luk5:37.13		
 Luk5:37	Luk5:37.t18	word	burst	G4486	Luk5:37.13		
-Luk5:37	Luk5:37.t19	word	the	G3588			Luk5:37.14+Luk5:37.16+Luk5:37.18+Luk5:37.24
+Luk5:37	Luk5:37.t19	word	the	G3588	Luk5:37.18		
 Luk5:37	Luk5:37.t20	word	skins,	G779	Luk5:37.19		
 Luk5:37	Luk5:37.t21	word	[the	G846	None		
 Luk5:37	Luk5:37.t22	word	wine]	G846	None		
 Luk5:37	Luk5:37.t23	word	will	G1632	Luk5:37.22		
 Luk5:37	Luk5:37.t24	word	spill,	G1632	Luk5:37.22		
 Luk5:37	Luk5:37.t25	word	and	G2532	Luk5:37.23		
-Luk5:37	Luk5:37.t26	word	the	G3588			Luk5:37.14+Luk5:37.16+Luk5:37.18+Luk5:37.24
+Luk5:37	Luk5:37.t26	word	the	G3588	Luk5:37.24		
 Luk5:37	Luk5:37.t27	word	wineskins	G779	Luk5:37.25		
 Luk5:37	Luk5:37.t28	word	will	G622	Luk5:37.26		
 Luk5:37	Luk5:37.t29	word	be	G622	Luk5:37.26		
@@ -929,7 +929,7 @@ Luk5:39	Luk5:39.t9	word	new,	G3501	Luk5:39.07
 Luk5:39	Luk5:39.t10	word	for	G1063	Luk5:39.09		
 Luk5:39	Luk5:39.t11	word	he	G3004	Luk5:39.08		
 Luk5:39	Luk5:39.t12	word	says,	G3004	Luk5:39.08		
-Luk5:39	Luk5:39.t13	word	‘The	G3588			Luk5:39.10
+Luk5:39	Luk5:39.t13	word	‘The	G3588	Luk5:39.10		
 Luk5:39	Luk5:39.t14	word	old	G3820	Luk5:39.11		
 Luk5:39	Luk5:39.t15	word	is	G1510	Luk5:39.13		
 Luk5:39	Luk5:39.t16	word	better.’”	G5543	Luk5:39.12		

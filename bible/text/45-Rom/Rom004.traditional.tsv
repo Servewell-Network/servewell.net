@@ -37,7 +37,7 @@ Rom4:2	Rom4:2.t17	word	God.	G2316	Rom4:2.13
 Rom4:3	Rom4:3.t1	word	For	G1063	Rom4:3.02		
 Rom4:3	Rom4:3.t2	word	what	G5101	Rom4:3.01		
 Rom4:3	Rom4:3.t3	word	{does}	G3588	None		
-Rom4:3	Rom4:3.t4	word	the	G3588			Rom4:3.03+Rom4:3.09
+Rom4:3	Rom4:3.t4	word	the	G3588	Rom4:3.03		
 Rom4:3	Rom4:3.t5	word	Scripture	G1124	Rom4:3.04		
 Rom4:3	Rom4:3.t6	word	say?	G3004	Rom4:3.05		
 Rom4:3	Rom4:3.t7	word	“Abraham	G11	Rom4:3.08		
@@ -54,7 +54,7 @@ Rom4:3	Rom4:3.t17	word	righteousness.”	G1343	Rom4:3.15
 Rom4:3	Rom4:3.t18	Footnotes	Genesis 15:6				
 Rom4:4	Rom4:4.t1	Paragraph Start					
 Rom4:4	Rom4:4.t2	word	Now	G1161	Rom4:4.02		
-Rom4:4	Rom4:4.t3	word	the	G3588			Rom4:4.01+Rom4:4.04+Rom4:4.12
+Rom4:4	Rom4:4.t3	word	the	G3588	Rom4:4.04		
 Rom4:4	Rom4:4.t4	word	wages	G3408	Rom4:4.05		
 Rom4:4	Rom4:4.t5	word	of	G3588	Rom4:4.01		
 Rom4:4	Rom4:4.t6	word	[the]	G2038	None		
@@ -83,7 +83,7 @@ Rom4:5	Rom4:5.t11	word	in	G1909	Rom4:5.07
 Rom4:5	Rom4:5.t12	word	Him	G3588	Rom4:5.15		
 Rom4:5	Rom4:5.t13	word	who	G3588	Rom4:5.10		
 Rom4:5	Rom4:5.t14	word	justifies	G1344	Rom4:5.09		
-Rom4:5	Rom4:5.t15	word	the	G3588			Rom4:5.01+Rom4:5.08+Rom4:5.10+Rom4:5.13
+Rom4:5	Rom4:5.t15	word	the	G3588	Rom4:5.10		
 Rom4:5	Rom4:5.t16	word	ungodly,	G765	Rom4:5.11		
 Rom4:5	Rom4:5.t17	word	his	G846	Rom4:5.15		
 Rom4:5	Rom4:5.t18	word	faith	G4102	Rom4:5.14		
@@ -96,10 +96,10 @@ Rom4:6	Rom4:6.t2	word	David	G1138	Rom4:6.03
 Rom4:6	Rom4:6.t3	word	speaks	G3004	Rom4:6.04		
 Rom4:6	Rom4:6.t4	word	likewise	G2509	Rom4:6.01		
 Rom4:6	Rom4:6.t5	word	of	G3588	Rom4:6.07		
-Rom4:6	Rom4:6.t6	word	the	G3588			Rom4:6.05+Rom4:6.07+Rom4:6.10
+Rom4:6	Rom4:6.t6	word	the	G3588	Rom4:6.05		
 Rom4:6	Rom4:6.t7	word	blessedness	G3108	Rom4:6.06		
 Rom4:6	Rom4:6.t8	word	of	G3588	Rom4:6.07		
-Rom4:6	Rom4:6.t9	word	the	G3588			Rom4:6.05+Rom4:6.07+Rom4:6.10
+Rom4:6	Rom4:6.t9	word	the	G3588	Rom4:6.07		
 Rom4:6	Rom4:6.t10	word	man	G444	Rom4:6.08		
 Rom4:6	Rom4:6.t11	word	to	G3739	Rom4:6.09		
 Rom4:6	Rom4:6.t12	word	whom	G3739	Rom4:6.09		
@@ -145,12 +145,12 @@ Rom4:9	Rom4:9.t3	word	this	G3778	Rom4:9.04
 Rom4:9	Rom4:9.t4	word	blessing	G3108	Rom4:9.02		
 Rom4:9	Rom4:9.t5	word	[only]	G3767	None		
 Rom4:9	Rom4:9.t6	word	on	G1909	Rom4:9.05		
-Rom4:9	Rom4:9.t7	word	the	G3588			Rom4:9.01+Rom4:9.06+Rom4:9.11+Rom4:9.17+Rom4:9.19
+Rom4:9	Rom4:9.t7	word	the	G3588	Rom4:9.06		
 Rom4:9	Rom4:9.t8	word	circumcised,	G4061	Rom4:9.07		
 Rom4:9	Rom4:9.t9	word	or	G2228	Rom4:9.08		
 Rom4:9	Rom4:9.t10	word	also	G2532	Rom4:9.09		
 Rom4:9	Rom4:9.t11	word	on	G1909	Rom4:9.10		
-Rom4:9	Rom4:9.t12	word	the	G3588			Rom4:9.01+Rom4:9.06+Rom4:9.11+Rom4:9.17+Rom4:9.19
+Rom4:9	Rom4:9.t12	word	the	G3588	Rom4:9.11		
 Rom4:9	Rom4:9.t13	word	uncircumcised?	G203	Rom4:9.12		
 Rom4:9	Rom4:9.t14	word	We	G3004	Rom4:9.13		
 Rom4:9	Rom4:9.t15	word	have	G3004	Rom4:9.13		
@@ -197,7 +197,7 @@ Rom4:11	Rom4:11.t9	word	[as]	G4973	None
 Rom4:11	Rom4:11.t10	word	a	G4973			Rom4:11.06+Rom4:11.08+Rom4:11.10+Rom4:11.12+Rom4:11.15+Rom4:11.20+Rom4:11.25+Rom4:11.29
 Rom4:11	Rom4:11.t11	word	seal	G4973	Rom4:11.05		
 Rom4:11	Rom4:11.t12	word	of	G3588	Rom4:11.06		
-Rom4:11	Rom4:11.t13	word	the	G3588			Rom4:11.06+Rom4:11.08+Rom4:11.10+Rom4:11.12+Rom4:11.15+Rom4:11.20+Rom4:11.25+Rom4:11.29
+Rom4:11	Rom4:11.t13	word	the	G3588	Rom4:11.06		
 Rom4:11	Rom4:11.t14	word	righteousness	G1343	Rom4:11.07		
 Rom4:11	Rom4:11.t15	word	that	G3588	Rom4:11.10		
 Rom4:11	Rom4:11.t16	word	[he	G3588	None		
@@ -251,10 +251,10 @@ Rom4:12	Rom4:12.t16	word	who	G3588	Rom4:12.11
 Rom4:12	Rom4:12.t17	word	also	G2532	Rom4:12.10		
 Rom4:12	Rom4:12.t18	word	walk	G4748	Rom4:12.12		
 Rom4:12	Rom4:12.t19	word	in	G3588	Rom4:12.13		
-Rom4:12	Rom4:12.t20	word	the	G3588			Rom4:12.04+Rom4:12.11+Rom4:12.13+Rom4:12.15+Rom4:12.17+Rom4:12.19+Rom4:12.21
+Rom4:12	Rom4:12.t20	word	the	G3588	Rom4:12.13		
 Rom4:12	Rom4:12.t21	word	footsteps	G2487	Rom4:12.14		
 Rom4:12	Rom4:12.t22	word	of	G3588	Rom4:12.15		
-Rom4:12	Rom4:12.t23	word	the	G3588			Rom4:12.04+Rom4:12.11+Rom4:12.13+Rom4:12.15+Rom4:12.17+Rom4:12.19+Rom4:12.21
+Rom4:12	Rom4:12.t23	word	the	G3588	Rom4:12.19		
 Rom4:12	Rom4:12.t24	word	faith	G4102	Rom4:12.20		
 Rom4:12	Rom4:12.t25	word	[that]	G3588	None		
 Rom4:12	Rom4:12.t26	word	our	G1473	Rom4:12.21		
@@ -269,7 +269,7 @@ Rom4:13	Rom4:13.t1	Heading	Abraham Receives the Promise
 Rom4:13	Rom4:13.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../genesis/15.htm#8|>Genesis 15:8–21</a>)</span>				
 Rom4:13	Rom4:13.t3	Paragraph Start					
 Rom4:13	Rom4:13.t4	word	For	G1063	Rom4:13.02		
-Rom4:13	Rom4:13.t5	word	the	G3588			Rom4:13.05+Rom4:13.07+Rom4:13.10+Rom4:13.13+Rom4:13.17
+Rom4:13	Rom4:13.t5	word	the	G3588	Rom4:13.05		
 Rom4:13	Rom4:13.t6	word	promise	G1860	Rom4:13.06		
 Rom4:13	Rom4:13.t7	word	to	G11	Rom4:13.08		
 Rom4:13	Rom4:13.t8	word	Abraham	G11	Rom4:13.08		
@@ -312,7 +312,7 @@ Rom4:14	Rom4:14.t11	word	faith	G4102	Rom4:14.09
 Rom4:14	Rom4:14.t12	word	is	G2758	Rom4:14.07		
 Rom4:14	Rom4:14.t13	word	useless	G2758	Rom4:14.07		
 Rom4:14	Rom4:14.t14	word	and	G2532	Rom4:14.10		
-Rom4:14	Rom4:14.t15	word	the	G3588			Rom4:14.03+Rom4:14.08+Rom4:14.12
+Rom4:14	Rom4:14.t15	word	the	G3588	Rom4:14.12		
 Rom4:14	Rom4:14.t16	word	promise	G1860	Rom4:14.13		
 Rom4:14	Rom4:14.t17	word	is	G2673	Rom4:14.11		
 Rom4:14	Rom4:14.t18	word	worthless,	G2673	Rom4:14.11		
@@ -360,7 +360,7 @@ Rom4:16	Rom4:16.t26	word	those	G3588	Rom4:16.18
 Rom4:16	Rom4:16.t27	word	who	G3588	Rom4:16.18		
 Rom4:16	Rom4:16.t28	word	are	G3588	Rom4:16.18		
 Rom4:16	Rom4:16.t29	word	of	G1537	Rom4:16.19		
-Rom4:16	Rom4:16.t30	word	the	G3588			Rom4:16.09+Rom4:16.12+Rom4:16.15+Rom4:16.18+Rom4:16.20+Rom4:16.25
+Rom4:16	Rom4:16.t30	word	the	G3588	Rom4:16.20		
 Rom4:16	Rom4:16.t31	word	law,	G3551	Rom4:16.21		
 Rom4:16	Rom4:16.t32	word	but	G235	Rom4:16.23		
 Rom4:16	Rom4:16.t33	word	also	G2532	Rom4:16.24		
@@ -407,13 +407,13 @@ Rom4:17	Rom4:17.t24	word	in	G3739	Rom4:17.10
 Rom4:17	Rom4:17.t25	word	whom	G3739	Rom4:17.10		
 Rom4:17	Rom4:17.t26	word	he	G4100	Rom4:17.11		
 Rom4:17	Rom4:17.t27	word	believed,	G4100	Rom4:17.11		
-Rom4:17	Rom4:17.t28	word	the	G3588			Rom4:17.13+Rom4:17.15+Rom4:17.19
+Rom4:17	Rom4:17.t28	word	the	G3588	Rom4:17.13		
 Rom4:17	Rom4:17.t29	word	[God	G3588	None		
 Rom4:17	Rom4:17.t30	word	who]	G3588	None		
 Rom4:17	Rom4:17.t31	word	gives	G2227	Rom4:17.14		
 Rom4:17	Rom4:17.t32	word	life	G2227	Rom4:17.14		
 Rom4:17	Rom4:17.t33	word	to	G3588	Rom4:17.15		
-Rom4:17	Rom4:17.t34	word	the	G3588			Rom4:17.13+Rom4:17.15+Rom4:17.19
+Rom4:17	Rom4:17.t34	word	the	G3588	Rom4:17.15		
 Rom4:17	Rom4:17.t35	word	dead	G3498	Rom4:17.16		
 Rom4:17	Rom4:17.t36	word	and	G2532	Rom4:17.17		
 Rom4:17	Rom4:17.t37	word	calls	G2564	Rom4:17.18		
@@ -473,7 +473,7 @@ Rom4:19	Rom4:19.t18	word	hundred	G1541	Rom4:19.13
 Rom4:19	Rom4:19.t19	word	years	G1541	Rom4:19.13		
 Rom4:19	Rom4:19.t20	word	old)	G1541	Rom4:19.13		
 Rom4:19	Rom4:19.t21	word	and	G2532	Rom4:19.16		
-Rom4:19	Rom4:19.t22	word	the	G3588			Rom4:19.04+Rom4:19.08+Rom4:19.17+Rom4:19.19
+Rom4:19	Rom4:19.t22	word	the	G3588	Rom4:19.17		
 Rom4:19	Rom4:19.t23	word	lifelessness	G3500	Rom4:19.18		
 Rom4:19	Rom4:19.t24	word	of	G4564	Rom4:19.19		
 Rom4:19	Rom4:19.t25	word	Sarah’s	G4564	Rom4:19.21		
@@ -486,7 +486,7 @@ Rom4:20	Rom4:20.t5	word	waver	G1252	Rom4:20.08
 Rom4:20	Rom4:20.t6	word	through	G570	Rom4:20.10		
 Rom4:20	Rom4:20.t7	word	disbelief	G570	Rom4:20.10		
 Rom4:20	Rom4:20.t8	word	in	G1519	Rom4:20.01		
-Rom4:20	Rom4:20.t9	word	the	G3588			Rom4:20.03+Rom4:20.05+Rom4:20.09+Rom4:20.13+Rom4:20.17
+Rom4:20	Rom4:20.t9	word	the	G3588	Rom4:20.03		
 Rom4:20	Rom4:20.t10	word	promise	G1860	Rom4:20.04		
 Rom4:20	Rom4:20.t11	word	of	G2316	Rom4:20.06		
 Rom4:20	Rom4:20.t12	word	God,	G2316	Rom4:20.06		

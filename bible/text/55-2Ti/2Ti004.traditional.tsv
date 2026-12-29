@@ -31,7 +31,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti4:1	2Ti4:1.t30	word	His	G846	2Ti4:1.21		
 2Ti4:1	2Ti4:1.t31	word	kingdom:	G932	2Ti4:1.24		
 2Ti4:2	2Ti4:2.t1	word	Preach	G2784	2Ti4:2.01		
-2Ti4:2	2Ti4:2.t2	word	the	G3588			2Ti4:2.02
+2Ti4:2	2Ti4:2.t2	word	the	G3588	2Ti4:2.02		
 2Ti4:2	2Ti4:2.t3	word	word;	G3056	2Ti4:2.03		
 2Ti4:2	2Ti4:2.t4	word	be	G2186	2Ti4:2.04		
 2Ti4:2	2Ti4:2.t5	word	prepared	G2186	2Ti4:2.04		
@@ -87,7 +87,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti4:4	2Ti4:4.t6	word	ears	G189	2Ti4:4.07		
 2Ti4:4	2Ti4:4.t7	word	{away}	G189	None		
 2Ti4:4	2Ti4:4.t8	word	from	G575	2Ti4:4.02		
-2Ti4:4	2Ti4:4.t9	word	the	G3588			2Ti4:4.04+2Ti4:4.06+2Ti4:4.11
+2Ti4:4	2Ti4:4.t9	word	the	G3588	2Ti4:4.04		
 2Ti4:4	2Ti4:4.t10	word	truth	G225	2Ti4:4.05		
 2Ti4:4	2Ti4:4.t11	word	and	G1161	2Ti4:4.10		
 2Ti4:4	2Ti4:4.t12	word	turn	G1624	2Ti4:4.13		
@@ -125,7 +125,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti4:6	2Ti4:6.t10	word	drink	G4689	2Ti4:6.04		
 2Ti4:6	2Ti4:6.t11	word	offering,	G4689	2Ti4:6.04		
 2Ti4:6	2Ti4:6.t12	word	and	G2532	2Ti4:6.05		
-2Ti4:6	2Ti4:6.t13	word	the	G3588			2Ti4:6.06+2Ti4:6.08
+2Ti4:6	2Ti4:6.t13	word	the	G3588	2Ti4:6.06		
 2Ti4:6	2Ti4:6.t14	word	time	G2540	2Ti4:6.07		
 2Ti4:6	2Ti4:6.t15	word	of	G3588	2Ti4:6.08		
 2Ti4:6	2Ti4:6.t16	word	my	G1473	2Ti4:6.01		
@@ -136,18 +136,18 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti4:7	2Ti4:7.t1	word	I	G75	2Ti4:7.05		
 2Ti4:7	2Ti4:7.t2	word	have	G75	2Ti4:7.05		
 2Ti4:7	2Ti4:7.t3	word	fought	G75	2Ti4:7.05		
-2Ti4:7	2Ti4:7.t4	word	the	G3588			2Ti4:7.01+2Ti4:7.03+2Ti4:7.06+2Ti4:7.09
+2Ti4:7	2Ti4:7.t4	word	the	G3588	2Ti4:7.01		
 2Ti4:7	2Ti4:7.t5	word	good	G2570	2Ti4:7.02		
 2Ti4:7	2Ti4:7.t6	word	fight,	G73	2Ti4:7.04		
 2Ti4:7	2Ti4:7.t7	word	I	G5055	2Ti4:7.05		
 2Ti4:7	2Ti4:7.t8	word	have	G5055	2Ti4:7.08		
 2Ti4:7	2Ti4:7.t9	word	finished	G5055	2Ti4:7.08		
-2Ti4:7	2Ti4:7.t10	word	the	G3588			2Ti4:7.01+2Ti4:7.03+2Ti4:7.06+2Ti4:7.09
+2Ti4:7	2Ti4:7.t10	word	the	G3588	2Ti4:7.06		
 2Ti4:7	2Ti4:7.t11	word	race,	G1408	2Ti4:7.07		
 2Ti4:7	2Ti4:7.t12	word	I	G5083	2Ti4:7.08		
 2Ti4:7	2Ti4:7.t13	word	have	G5083	2Ti4:7.11		
 2Ti4:7	2Ti4:7.t14	word	kept	G5083	2Ti4:7.11		
-2Ti4:7	2Ti4:7.t15	word	the	G3588			2Ti4:7.01+2Ti4:7.03+2Ti4:7.06+2Ti4:7.09
+2Ti4:7	2Ti4:7.t15	word	the	G3588	2Ti4:7.09		
 2Ti4:7	2Ti4:7.t16	word	faith.	G4102	2Ti4:7.10		
 2Ti4:8	2Ti4:8.t1	word	From	G3063	2Ti4:8.01		
 2Ti4:8	2Ti4:8.t2	word	now	G3063	2Ti4:8.01		
@@ -163,9 +163,9 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti4:8	2Ti4:8.t12	word	of	G1343	2Ti4:8.06		
 2Ti4:8	2Ti4:8.t13	word	righteousness,	G1343	2Ti4:8.06		
 2Ti4:8	2Ti4:8.t14	word	which	G3739	2Ti4:8.08		
-2Ti4:8	2Ti4:8.t15	word	the	G3588			2Ti4:8.04+2Ti4:8.05+2Ti4:8.11+2Ti4:8.15+2Ti4:8.17+2Ti4:8.27+2Ti4:8.29
+2Ti4:8	2Ti4:8.t15	word	the	G3588	2Ti4:8.11		
 2Ti4:8	2Ti4:8.t16	word	Lord,	G2962	2Ti4:8.12		
-2Ti4:8	2Ti4:8.t17	word	the	G3588			2Ti4:8.04+2Ti4:8.05+2Ti4:8.11+2Ti4:8.15+2Ti4:8.17+2Ti4:8.27+2Ti4:8.29
+2Ti4:8	2Ti4:8.t17	word	the	G3588	2Ti4:8.17		
 2Ti4:8	2Ti4:8.t18	word	righteous	G1342	2Ti4:8.18		
 2Ti4:8	2Ti4:8.t19	word	Judge,	G2923	2Ti4:8.19		
 2Ti4:8	2Ti4:8.t20	word	will	G591	2Ti4:8.09		
@@ -253,7 +253,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti4:13	2Ti4:13.t2	word	you	G2064	2Ti4:13.09		
 2Ti4:13	2Ti4:13.t3	word	come,	G2064	2Ti4:13.09		
 2Ti4:13	2Ti4:13.t4	word	bring	G5342	2Ti4:13.10		
-2Ti4:13	2Ti4:13.t5	word	the	G3588			2Ti4:13.01+2Ti4:13.12+2Ti4:13.15
+2Ti4:13	2Ti4:13.t5	word	the	G3588	2Ti4:13.01		
 2Ti4:13	2Ti4:13.t6	word	cloak	G5341	2Ti4:13.02		
 2Ti4:13	2Ti4:13.t7	word	that	G3739	2Ti4:13.03		
 2Ti4:13	2Ti4:13.t8	word	I	G620	2Ti4:13.04		
@@ -266,18 +266,18 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti4:13	2Ti4:13.t15	word	[my]	G3588	None		
 2Ti4:13	2Ti4:13.t16	word	scrolls,	G975	2Ti4:13.13		
 2Ti4:13	2Ti4:13.t17	word	especially	G3122	2Ti4:13.14		
-2Ti4:13	2Ti4:13.t18	word	the	G3588			2Ti4:13.01+2Ti4:13.12+2Ti4:13.15
+2Ti4:13	2Ti4:13.t18	word	the	G3588	2Ti4:13.15		
 2Ti4:13	2Ti4:13.t19	word	parchments.	G3200	2Ti4:13.16		
 2Ti4:14	2Ti4:14.t1	Paragraph Start					
 2Ti4:14	2Ti4:14.t2	word	Alexander	G223	2Ti4:14.01		
-2Ti4:14	2Ti4:14.t3	word	the	G3588			2Ti4:14.02+2Ti4:14.10+2Ti4:14.13
+2Ti4:14	2Ti4:14.t3	word	the	G3588	2Ti4:14.02		
 2Ti4:14	2Ti4:14.t4	word	coppersmith	G5471	2Ti4:14.03		
 2Ti4:14	2Ti4:14.t5	word	did	G1731	2Ti4:14.07		
 2Ti4:14	2Ti4:14.t6	word	great	G4183	2Ti4:14.04		
 2Ti4:14	2Ti4:14.t7	word	harm	G2556	2Ti4:14.06		
 2Ti4:14	2Ti4:14.t8	word	to	G1473	2Ti4:14.05		
 2Ti4:14	2Ti4:14.t9	word	me.	G1473	2Ti4:14.05		
-2Ti4:14	2Ti4:14.t10	word	The	G3588			2Ti4:14.02+2Ti4:14.10+2Ti4:14.13
+2Ti4:14	2Ti4:14.t10	word	The	G3588	2Ti4:14.10		
 2Ti4:14	2Ti4:14.t11	word	Lord	G2962	2Ti4:14.11		
 2Ti4:14	2Ti4:14.t12	word	will	G591	2Ti4:14.08		
 2Ti4:14	2Ti4:14.t13	word	repay	G591	2Ti4:14.08		
@@ -334,7 +334,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti4:17	2Ti4:17.t11	word	that	G2443	2Ti4:17.09		
 2Ti4:17	2Ti4:17.t12	word	through	G1223	2Ti4:17.10		
 2Ti4:17	2Ti4:17.t13	word	me	G1473	2Ti4:17.11		
-2Ti4:17	2Ti4:17.t14	word	the	G3588			2Ti4:17.01+2Ti4:17.12+2Ti4:17.18
+2Ti4:17	2Ti4:17.t14	word	the	G3588	2Ti4:17.12		
 2Ti4:17	2Ti4:17.t15	word	message	G2782	2Ti4:17.13		
 2Ti4:17	2Ti4:17.t16	word	would	G4135	2Ti4:17.14		
 2Ti4:17	2Ti4:17.t17	word	be	G4135	2Ti4:17.14		
@@ -342,7 +342,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti4:17	2Ti4:17.t19	word	proclaimed,	G4135	2Ti4:17.14		
 2Ti4:17	2Ti4:17.t20	word	and	G2532	2Ti4:17.15		
 2Ti4:17	2Ti4:17.t21	word	all	G3956	2Ti4:17.17		
-2Ti4:17	2Ti4:17.t22	word	the	G3588			2Ti4:17.01+2Ti4:17.12+2Ti4:17.18
+2Ti4:17	2Ti4:17.t22	word	the	G3588	2Ti4:17.18		
 2Ti4:17	2Ti4:17.t23	word	Gentiles	G1484	2Ti4:17.19		
 2Ti4:17	2Ti4:17.t24	word	would	G191	2Ti4:17.16		
 2Ti4:17	2Ti4:17.t25	word	hear	G191	2Ti4:17.16		
@@ -358,7 +358,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti4:17	2Ti4:17.t35	word	the	G3023			2Ti4:17.01+2Ti4:17.12+2Ti4:17.18
 2Ti4:17	2Ti4:17.t36	word	lion.	G3023	2Ti4:17.24		
 2Ti4:18	2Ti4:18.t1	word	[And]	G3588	None		
-2Ti4:18	2Ti4:18.t2	word	the	G3588			2Ti4:18.04+2Ti4:18.13+2Ti4:18.16+2Ti4:18.19+2Ti4:18.22+2Ti4:18.24
+2Ti4:18	2Ti4:18.t2	word	the	G3588	2Ti4:18.04		
 2Ti4:18	2Ti4:18.t3	word	Lord	G2962	2Ti4:18.05		
 2Ti4:18	2Ti4:18.t4	word	will	G4506	2Ti4:18.02		
 2Ti4:18	2Ti4:18.t5	word	rescue	G4506	2Ti4:18.02		
@@ -378,7 +378,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti4:18	2Ti4:18.t19	word	To	G3739	2Ti4:18.18		
 2Ti4:18	2Ti4:18.t20	word	Him	G3739	2Ti4:18.15		
 2Ti4:18	2Ti4:18.t21	word	[be]	G3739	None		
-2Ti4:18	2Ti4:18.t22	word	the	G3588			2Ti4:18.04+2Ti4:18.13+2Ti4:18.16+2Ti4:18.19+2Ti4:18.22+2Ti4:18.24
+2Ti4:18	2Ti4:18.t22	word	the	G3588	2Ti4:18.19		
 2Ti4:18	2Ti4:18.t23	word	glory	G1391	2Ti4:18.20		
 2Ti4:18	2Ti4:18.t24	word	forever	G165	2Ti4:18.23		
 2Ti4:18	2Ti4:18.t25	word	[and]	G3588	None		
@@ -434,10 +434,10 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti4:21	2Ti4:21.t20	word	Claudia,	G2803	2Ti4:21.13		
 2Ti4:21	2Ti4:21.t21	word	and	G2532	2Ti4:21.14		
 2Ti4:21	2Ti4:21.t22	word	all	G3956	2Ti4:21.17		
-2Ti4:21	2Ti4:21.t23	word	the	G3588			2Ti4:21.15
+2Ti4:21	2Ti4:21.t23	word	the	G3588	2Ti4:21.15		
 2Ti4:21	2Ti4:21.t24	word	brothers.	G80	2Ti4:21.16		
 2Ti4:22	2Ti4:22.t1	Paragraph Start					
-2Ti4:22	2Ti4:22.t2	word	The	G3588			2Ti4:22.01+2Ti4:22.06+2Ti4:22.09+2Ti4:22.17+2Ti4:22.31
+2Ti4:22	2Ti4:22.t2	word	The	G3588	2Ti4:22.01		
 2Ti4:22	2Ti4:22.t3	word	Lord	G2962	2Ti4:22.02		
 2Ti4:22	2Ti4:22.t4	word	[be]	G3326	None		
 2Ti4:22	2Ti4:22.t5	word	with	G3326	2Ti4:22.11		

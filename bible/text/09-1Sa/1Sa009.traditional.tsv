@@ -581,7 +581,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa9:19	1Sa9:19.t1	Paragraph Start					
 1Sa9:19	1Sa9:19.t2	word	“I	H595	1Sa9:19.9		
 1Sa9:19	1Sa9:19.t3	word	am	H7203	1Sa9:19.10		
-1Sa9:19	1Sa9:19.t4	word	the	H7203			1Sa9:19.10+1Sa9:19.16+1Sa9:19.22
+1Sa9:19	1Sa9:19.t4	word	the	H7203	1Sa9:19.10		
 1Sa9:19	1Sa9:19.t5	word	seer,”	H7203	1Sa9:19.11		
 1Sa9:19	1Sa9:19.t6	word	Samuel	H8050	1Sa9:19.3		
 1Sa9:19	1Sa9:19.t7	word	replied.	H6030	1Sa9:19.2		

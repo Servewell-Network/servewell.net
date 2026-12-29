@@ -8,20 +8,20 @@ Rev16:1	Rev16:1.t6	word	[a]	G3173	None
 Rev16:1	Rev16:1.t7	word	loud	G3173	Rev16:1.03		
 Rev16:1	Rev16:1.t8	word	voice	G5456	Rev16:1.04		
 Rev16:1	Rev16:1.t9	word	from	G1537	Rev16:1.05		
-Rev16:1	Rev16:1.t10	word	the	G3588			Rev16:1.06+Rev16:1.09+Rev16:1.15+Rev16:1.18+Rev16:1.20+Rev16:1.23
+Rev16:1	Rev16:1.t10	word	the	G3588	Rev16:1.06		
 Rev16:1	Rev16:1.t11	word	temple	G3485	Rev16:1.07		
 Rev16:1	Rev16:1.t12	word	saying	G3004	Rev16:1.08		
 Rev16:1	Rev16:1.t13	word	to	G3588	Rev16:1.09		
-Rev16:1	Rev16:1.t14	word	the	G3588			Rev16:1.06+Rev16:1.09+Rev16:1.15+Rev16:1.18+Rev16:1.20+Rev16:1.23
+Rev16:1	Rev16:1.t14	word	the	G3588	Rev16:1.09		
 Rev16:1	Rev16:1.t15	word	seven	G2033	Rev16:1.10		
 Rev16:1	Rev16:1.t16	word	angels,	G32	Rev16:1.11		
 Rev16:1	Rev16:1.t17	word	“Go,	G5217	Rev16:1.12		
 Rev16:1	Rev16:1.t18	word	pour	G1632	Rev16:1.14		
 Rev16:1	Rev16:1.t19	word	out	G1632	Rev16:1.14		
 Rev16:1	Rev16:1.t20	word	on	G1519	Rev16:1.22		
-Rev16:1	Rev16:1.t21	word	the	G3588			Rev16:1.06+Rev16:1.09+Rev16:1.15+Rev16:1.18+Rev16:1.20+Rev16:1.23
+Rev16:1	Rev16:1.t21	word	the	G3588	Rev16:1.23		
 Rev16:1	Rev16:1.t22	word	earth	G1093	Rev16:1.24		
-Rev16:1	Rev16:1.t23	word	the	G3588			Rev16:1.06+Rev16:1.09+Rev16:1.15+Rev16:1.18+Rev16:1.20+Rev16:1.23
+Rev16:1	Rev16:1.t23	word	the	G3588	Rev16:1.15		
 Rev16:1	Rev16:1.t24	word	seven	G2033	Rev16:1.16		
 Rev16:1	Rev16:1.t25	word	bowls	G5357	Rev16:1.17		
 Rev16:1	Rev16:1.t26	word	of	G2316	Rev16:1.21		
@@ -29,7 +29,7 @@ Rev16:1	Rev16:1.t27	word	God’s	G2316	Rev16:1.21
 Rev16:1	Rev16:1.t28	word	wrath.”	G2372	Rev16:1.19		
 Rev16:2	Rev16:2.t1	Paragraph Start					
 Rev16:2	Rev16:2.t2	word	[So]	G2532	None		
-Rev16:2	Rev16:2.t3	word	the	G3588			Rev16:2.03+Rev16:2.07+Rev16:2.11+Rev16:2.20+Rev16:2.22+Rev16:2.24+Rev16:2.26+Rev16:2.29+Rev16:2.31
+Rev16:2	Rev16:2.t3	word	the	G3588	Rev16:2.03		
 Rev16:2	Rev16:2.t4	word	first	G4413	Rev16:2.04		
 Rev16:2	Rev16:2.t5	word	[angel]	G4413	None		
 Rev16:2	Rev16:2.t6	word	went	G565	Rev16:2.02		
@@ -39,7 +39,7 @@ Rev16:2	Rev16:2.t9	word	out	G1632	Rev16:2.06
 Rev16:2	Rev16:2.t10	word	his	G846	Rev16:2.09		
 Rev16:2	Rev16:2.t11	word	bowl	G5357	Rev16:2.08		
 Rev16:2	Rev16:2.t12	word	on	G1519	Rev16:2.10		
-Rev16:2	Rev16:2.t13	word	the	G3588			Rev16:2.03+Rev16:2.07+Rev16:2.11+Rev16:2.20+Rev16:2.22+Rev16:2.24+Rev16:2.26+Rev16:2.29+Rev16:2.31
+Rev16:2	Rev16:2.t13	word	the	G3588	Rev16:2.11		
 Rev16:2	Rev16:2.t14	word	earth,	G1093	Rev16:2.12		
 Rev16:2	Rev16:2.t15	word	and	G2532	Rev16:2.13		
 Rev16:2	Rev16:2.t16	word	loathsome,	G2556	Rev16:2.16		
@@ -51,10 +51,10 @@ Rev16:2	Rev16:2.t21	word	on	G1909	Rev16:2.19
 Rev16:2	Rev16:2.t22	word	those	G3588	Rev16:2.20		
 Rev16:2	Rev16:2.t23	word	who	G3588	Rev16:2.22		
 Rev16:2	Rev16:2.t24	word	had	G2192	Rev16:2.23		
-Rev16:2	Rev16:2.t25	word	the	G3588			Rev16:2.03+Rev16:2.07+Rev16:2.11+Rev16:2.20+Rev16:2.22+Rev16:2.24+Rev16:2.26+Rev16:2.29+Rev16:2.31
+Rev16:2	Rev16:2.t25	word	the	G3588	Rev16:2.24		
 Rev16:2	Rev16:2.t26	word	mark	G5480	Rev16:2.25		
 Rev16:2	Rev16:2.t27	word	of	G3588	Rev16:2.26		
-Rev16:2	Rev16:2.t28	word	the	G3588			Rev16:2.03+Rev16:2.07+Rev16:2.11+Rev16:2.20+Rev16:2.22+Rev16:2.24+Rev16:2.26+Rev16:2.29+Rev16:2.31
+Rev16:2	Rev16:2.t28	word	the	G3588	Rev16:2.26		
 Rev16:2	Rev16:2.t29	word	beast	G2342	Rev16:2.27		
 Rev16:2	Rev16:2.t30	word	and	G2532	Rev16:2.28		
 Rev16:2	Rev16:2.t31	word	worshiped	G4352	Rev16:2.30		
@@ -62,7 +62,7 @@ Rev16:2	Rev16:2.t32	word	its	G846	Rev16:2.33
 Rev16:2	Rev16:2.t33	word	image.	G1504	Rev16:2.32		
 Rev16:3	Rev16:3.t1	Paragraph Start					
 Rev16:3	Rev16:3.t2	word	And	G2532	Rev16:3.01		
-Rev16:3	Rev16:3.t3	word	the	G3588			Rev16:3.02+Rev16:3.06+Rev16:3.10+Rev16:3.22+Rev16:3.24
+Rev16:3	Rev16:3.t3	word	the	G3588	Rev16:3.02		
 Rev16:3	Rev16:3.t4	word	second	G1208	Rev16:3.03		
 Rev16:3	Rev16:3.t5	word	[angel]	G1208	None		
 Rev16:3	Rev16:3.t6	word	poured	G1632	Rev16:3.05		
@@ -70,7 +70,7 @@ Rev16:3	Rev16:3.t7	word	out	G1632	Rev16:3.05
 Rev16:3	Rev16:3.t8	word	his	G846	Rev16:3.08		
 Rev16:3	Rev16:3.t9	word	bowl	G5357	Rev16:3.07		
 Rev16:3	Rev16:3.t10	word	into	G1519	Rev16:3.09		
-Rev16:3	Rev16:3.t11	word	the	G3588			Rev16:3.02+Rev16:3.06+Rev16:3.10+Rev16:3.22+Rev16:3.24
+Rev16:3	Rev16:3.t11	word	the	G3588	Rev16:3.10		
 Rev16:3	Rev16:3.t12	word	sea,	G2281	Rev16:3.11		
 Rev16:3	Rev16:3.t13	word	and	G2532	Rev16:3.12		
 Rev16:3	Rev16:3.t14	word	it	G1096	Rev16:3.13		
@@ -87,12 +87,12 @@ Rev16:3	Rev16:3.t24	word	every	G3956	Rev16:3.18
 Rev16:3	Rev16:3.t25	word	living	G2222	Rev16:3.20		
 Rev16:3	Rev16:3.t26	word	thing	G5590	Rev16:3.19		
 Rev16:3	Rev16:3.t27	word	in	G1722	Rev16:3.23		
-Rev16:3	Rev16:3.t28	word	the	G3588			Rev16:3.02+Rev16:3.06+Rev16:3.10+Rev16:3.22+Rev16:3.24
+Rev16:3	Rev16:3.t28	word	the	G3588	Rev16:3.24		
 Rev16:3	Rev16:3.t29	word	sea	G2281	Rev16:3.25		
 Rev16:3	Rev16:3.t30	word	died.	G599	Rev16:3.21		
 Rev16:4	Rev16:4.t1	Paragraph Start					
 Rev16:4	Rev16:4.t2	word	And	G2532	Rev16:4.01		
-Rev16:4	Rev16:4.t3	word	the	G3588			Rev16:4.02+Rev16:4.06+Rev16:4.10+Rev16:4.14+Rev16:4.16
+Rev16:4	Rev16:4.t3	word	the	G3588	Rev16:4.02		
 Rev16:4	Rev16:4.t4	word	third	G5154	Rev16:4.03		
 Rev16:4	Rev16:4.t5	word	[angel]	G5154	None		
 Rev16:4	Rev16:4.t6	word	poured	G1632	Rev16:4.05		
@@ -100,7 +100,7 @@ Rev16:4	Rev16:4.t7	word	out	G1632	Rev16:4.05
 Rev16:4	Rev16:4.t8	word	his	G846	Rev16:4.08		
 Rev16:4	Rev16:4.t9	word	bowl	G5357	Rev16:4.07		
 Rev16:4	Rev16:4.t10	word	into	G1519	Rev16:4.09		
-Rev16:4	Rev16:4.t11	word	the	G3588			Rev16:4.02+Rev16:4.06+Rev16:4.10+Rev16:4.14+Rev16:4.16
+Rev16:4	Rev16:4.t11	word	the	G3588	Rev16:4.10		
 Rev16:4	Rev16:4.t12	word	rivers	G4215	Rev16:4.11		
 Rev16:4	Rev16:4.t13	word	and	G2532	Rev16:4.12		
 Rev16:4	Rev16:4.t14	word	springs	G4077	Rev16:4.15		
@@ -114,10 +114,10 @@ Rev16:4	Rev16:4.t21	word	blood.	G129	Rev16:4.20
 Rev16:5	Rev16:5.t1	word	And	G2532	Rev16:5.01		
 Rev16:5	Rev16:5.t2	word	I	G191	Rev16:5.02		
 Rev16:5	Rev16:5.t3	word	heard	G191	Rev16:5.02		
-Rev16:5	Rev16:5.t4	word	the	G3588			Rev16:5.03+Rev16:5.05+Rev16:5.11+Rev16:5.14+Rev16:5.17
+Rev16:5	Rev16:5.t4	word	the	G3588	Rev16:5.03		
 Rev16:5	Rev16:5.t5	word	angel	G32	Rev16:5.04		
 Rev16:5	Rev16:5.t6	word	of	G3588	Rev16:5.05		
-Rev16:5	Rev16:5.t7	word	the	G3588			Rev16:5.03+Rev16:5.05+Rev16:5.11+Rev16:5.14+Rev16:5.17
+Rev16:5	Rev16:5.t7	word	the	G3588	Rev16:5.05		
 Rev16:5	Rev16:5.t8	word	waters	G5204	Rev16:5.06		
 Rev16:5	Rev16:5.t9	word	say:	G3004	Rev16:5.07		
 Rev16:5	Rev16:5.t10	Paragraph Start					
@@ -167,7 +167,7 @@ Rev16:7	Rev16:7.t1	Paragraph Start
 Rev16:7	Rev16:7.t2	word	And	G2532	Rev16:7.01		
 Rev16:7	Rev16:7.t3	word	I	G191	Rev16:7.02		
 Rev16:7	Rev16:7.t4	word	heard	G191	Rev16:7.02		
-Rev16:7	Rev16:7.t5	word	the	G3588			Rev16:7.05+Rev16:7.10+Rev16:7.12+Rev16:7.17
+Rev16:7	Rev16:7.t5	word	the	G3588	Rev16:7.05		
 Rev16:7	Rev16:7.t6	word	altar	G2379	Rev16:7.06		
 Rev16:7	Rev16:7.t7	word	reply:	G3004	Rev16:7.07		
 Rev16:7	Rev16:7.t8	Paragraph Start					
@@ -184,7 +184,7 @@ Rev16:7	Rev16:7.t18	word	Your	G4771	Rev16:7.19
 Rev16:7	Rev16:7.t19	word	judgments.”	G2920	Rev16:7.18		
 Rev16:8	Rev16:8.t1	Paragraph Start					
 Rev16:8	Rev16:8.t2	word	Then	G2532	Rev16:8.01		
-Rev16:8	Rev16:8.t3	word	the	G3588			Rev16:8.02+Rev16:8.06+Rev16:8.10+Rev16:8.16
+Rev16:8	Rev16:8.t3	word	the	G3588	Rev16:8.02		
 Rev16:8	Rev16:8.t4	word	fourth	G5067	Rev16:8.03		
 Rev16:8	Rev16:8.t5	word	[angel]	G5067	None		
 Rev16:8	Rev16:8.t6	word	poured	G1632	Rev16:8.05		
@@ -192,7 +192,7 @@ Rev16:8	Rev16:8.t7	word	out	G1632	Rev16:8.05
 Rev16:8	Rev16:8.t8	word	his	G846	Rev16:8.08		
 Rev16:8	Rev16:8.t9	word	bowl	G5357	Rev16:8.07		
 Rev16:8	Rev16:8.t10	word	on	G1909	Rev16:8.09		
-Rev16:8	Rev16:8.t11	word	the	G3588			Rev16:8.02+Rev16:8.06+Rev16:8.10+Rev16:8.16
+Rev16:8	Rev16:8.t11	word	the	G3588	Rev16:8.10		
 Rev16:8	Rev16:8.t12	word	sun,	G2246	Rev16:8.11		
 Rev16:8	Rev16:8.t13	word	and	G2532	Rev16:8.12		
 Rev16:8	Rev16:8.t14	word	it	G1325	Rev16:8.14		
@@ -201,12 +201,12 @@ Rev16:8	Rev16:8.t16	word	given	G1325	Rev16:8.13
 Rev16:8	Rev16:8.t17	word	power	G1325	Rev16:8.13		
 Rev16:8	Rev16:8.t18	word	to	G2739	Rev16:8.14		
 Rev16:8	Rev16:8.t19	word	scorch	G2739	Rev16:8.15		
-Rev16:8	Rev16:8.t20	word	the	G3588			Rev16:8.02+Rev16:8.06+Rev16:8.10+Rev16:8.16
+Rev16:8	Rev16:8.t20	word	the	G3588	Rev16:8.16		
 Rev16:8	Rev16:8.t21	word	people	G444	Rev16:8.17		
 Rev16:8	Rev16:8.t22	word	with	G1722	Rev16:8.18		
 Rev16:8	Rev16:8.t23	word	fire.	G4442	Rev16:8.19		
 Rev16:9	Rev16:9.t1	word	And	G2532	Rev16:9.01		
-Rev16:9	Rev16:9.t2	word	the	G3588			Rev16:9.03+Rev16:9.09+Rev16:9.11+Rev16:9.13+Rev16:9.15+Rev16:9.17+Rev16:9.20
+Rev16:9	Rev16:9.t2	word	the	G3588	Rev16:9.03		
 Rev16:9	Rev16:9.t3	word	people	G444	Rev16:9.04		
 Rev16:9	Rev16:9.t4	word	were	G2739	Rev16:9.02		
 Rev16:9	Rev16:9.t5	word	scorched	G2739	Rev16:9.02		
@@ -216,7 +216,7 @@ Rev16:9	Rev16:9.t8	word	heat,	G2738	Rev16:9.05
 Rev16:9	Rev16:9.t9	word	and	G2532	Rev16:9.07		
 Rev16:9	Rev16:9.t10	word	they	G987	Rev16:9.08		
 Rev16:9	Rev16:9.t11	word	cursed	G987	Rev16:9.08		
-Rev16:9	Rev16:9.t12	word	the	G3588			Rev16:9.03+Rev16:9.09+Rev16:9.11+Rev16:9.13+Rev16:9.15+Rev16:9.17+Rev16:9.20
+Rev16:9	Rev16:9.t12	word	the	G3588	Rev16:9.11		
 Rev16:9	Rev16:9.t13	word	name	G3686	Rev16:9.12		
 Rev16:9	Rev16:9.t14	word	of	G2316	Rev16:9.14		
 Rev16:9	Rev16:9.t15	word	God,	G2316	Rev16:9.14		
@@ -237,7 +237,7 @@ Rev16:9	Rev16:9.t29	word	Him	G846	Rev16:9.27
 Rev16:9	Rev16:9.t30	word	glory.	G1391	Rev16:9.28		
 Rev16:10	Rev16:10.t1	Paragraph Start					
 Rev16:10	Rev16:10.t2	word	And	G2532	Rev16:10.01		
-Rev16:10	Rev16:10.t3	word	the	G3588			Rev16:10.02+Rev16:10.06+Rev16:10.10+Rev16:10.12+Rev16:10.16+Rev16:10.22+Rev16:10.26
+Rev16:10	Rev16:10.t3	word	the	G3588	Rev16:10.02		
 Rev16:10	Rev16:10.t4	word	fifth	G3991	Rev16:10.03		
 Rev16:10	Rev16:10.t5	word	[angel]	G3991	None		
 Rev16:10	Rev16:10.t6	word	poured	G1632	Rev16:10.05		
@@ -245,10 +245,10 @@ Rev16:10	Rev16:10.t7	word	out	G1632	Rev16:10.05
 Rev16:10	Rev16:10.t8	word	his	G846	Rev16:10.08		
 Rev16:10	Rev16:10.t9	word	bowl	G5357	Rev16:10.07		
 Rev16:10	Rev16:10.t10	word	on	G1909	Rev16:10.09		
-Rev16:10	Rev16:10.t11	word	the	G3588			Rev16:10.02+Rev16:10.06+Rev16:10.10+Rev16:10.12+Rev16:10.16+Rev16:10.22+Rev16:10.26
+Rev16:10	Rev16:10.t11	word	the	G3588	Rev16:10.10		
 Rev16:10	Rev16:10.t12	word	throne	G2362	Rev16:10.11		
 Rev16:10	Rev16:10.t13	word	of	G3588	Rev16:10.12		
-Rev16:10	Rev16:10.t14	word	the	G3588			Rev16:10.02+Rev16:10.06+Rev16:10.10+Rev16:10.12+Rev16:10.16+Rev16:10.22+Rev16:10.26
+Rev16:10	Rev16:10.t14	word	the	G3588	Rev16:10.12		
 Rev16:10	Rev16:10.t15	word	beast,	G2342	Rev16:10.13		
 Rev16:10	Rev16:10.t16	word	and	G2532	Rev16:10.14		
 Rev16:10	Rev16:10.t17	word	its	G846	Rev16:10.18		
@@ -268,7 +268,7 @@ Rev16:10	Rev16:10.t30	word	in	G1537	Rev16:10.25
 Rev16:10	Rev16:10.t31	word	anguish	G4192	Rev16:10.27		
 Rev16:11	Rev16:11.t1	word	and	G2532	Rev16:11.01		
 Rev16:11	Rev16:11.t2	word	curse	G987	Rev16:11.02		
-Rev16:11	Rev16:11.t3	word	the	G3588			Rev16:11.03+Rev16:11.05+Rev16:11.08+Rev16:11.13+Rev16:11.20
+Rev16:11	Rev16:11.t3	word	the	G3588	Rev16:11.03		
 Rev16:11	Rev16:11.t4	word	God	G2316	Rev16:11.04		
 Rev16:11	Rev16:11.t5	word	of	G3588	Rev16:11.05		
 Rev16:11	Rev16:11.t6	word	heaven	G3772	Rev16:11.06		
@@ -287,7 +287,7 @@ Rev16:11	Rev16:11.t18	word	their	G846	Rev16:11.22
 Rev16:11	Rev16:11.t19	word	deeds.	G2041	Rev16:11.21		
 Rev16:12	Rev16:12.t1	Paragraph Start					
 Rev16:12	Rev16:12.t2	word	And	G2532	Rev16:12.01		
-Rev16:12	Rev16:12.t3	word	the	G3588			Rev16:12.02+Rev16:12.06+Rev16:12.10+Rev16:12.12+Rev16:12.14+Rev16:12.18+Rev16:12.23+Rev16:12.25+Rev16:12.27
+Rev16:12	Rev16:12.t3	word	the	G3588	Rev16:12.02		
 Rev16:12	Rev16:12.t4	word	sixth	G1623	Rev16:12.03		
 Rev16:12	Rev16:12.t5	word	[angel]	G1623	None		
 Rev16:12	Rev16:12.t6	word	poured	G1632	Rev16:12.05		
@@ -295,7 +295,7 @@ Rev16:12	Rev16:12.t7	word	out	G1632	Rev16:12.05
 Rev16:12	Rev16:12.t8	word	his	G846	Rev16:12.08		
 Rev16:12	Rev16:12.t9	word	bowl	G5357	Rev16:12.07		
 Rev16:12	Rev16:12.t10	word	on	G1909	Rev16:12.09		
-Rev16:12	Rev16:12.t11	word	the	G3588			Rev16:12.02+Rev16:12.06+Rev16:12.10+Rev16:12.12+Rev16:12.14+Rev16:12.18+Rev16:12.23+Rev16:12.25+Rev16:12.27
+Rev16:12	Rev16:12.t11	word	the	G3588	Rev16:12.12		
 Rev16:12	Rev16:12.t12	word	great	G3173	Rev16:12.13		
 Rev16:12	Rev16:12.t13	word	river	G4215	Rev16:12.11		
 Rev16:12	Rev16:12.t14	word	Euphrates,	G2166	Rev16:12.15		
@@ -307,10 +307,10 @@ Rev16:12	Rev16:12.t19	word	dried	G3583	Rev16:12.17
 Rev16:12	Rev16:12.t20	word	up	G3583	Rev16:12.17		
 Rev16:12	Rev16:12.t21	word	to	G2443	Rev16:12.21		
 Rev16:12	Rev16:12.t22	word	prepare	G2090	Rev16:12.22		
-Rev16:12	Rev16:12.t23	word	the	G3588			Rev16:12.02+Rev16:12.06+Rev16:12.10+Rev16:12.12+Rev16:12.14+Rev16:12.18+Rev16:12.23+Rev16:12.25+Rev16:12.27
+Rev16:12	Rev16:12.t23	word	the	G3588	Rev16:12.23		
 Rev16:12	Rev16:12.t24	word	way	G3598	Rev16:12.24		
 Rev16:12	Rev16:12.t25	word	for	G3588	Rev16:12.02		
-Rev16:12	Rev16:12.t26	word	the	G3588			Rev16:12.02+Rev16:12.06+Rev16:12.10+Rev16:12.12+Rev16:12.14+Rev16:12.18+Rev16:12.23+Rev16:12.25+Rev16:12.27
+Rev16:12	Rev16:12.t26	word	the	G3588	Rev16:12.25		
 Rev16:12	Rev16:12.t27	word	kings	G935	Rev16:12.26		
 Rev16:12	Rev16:12.t28	word	of	G575	Rev16:12.30		
 Rev16:12	Rev16:12.t29	word	the	G575			Rev16:12.02+Rev16:12.06+Rev16:12.10+Rev16:12.12+Rev16:12.14+Rev16:12.18+Rev16:12.23+Rev16:12.25+Rev16:12.27
@@ -329,15 +329,15 @@ Rev16:13	Rev16:13.t11	word	frogs	G944	Rev16:13.24
 Rev16:13	Rev16:13.t12	word	[coming]	G1537	None		
 Rev16:13	Rev16:13.t13	word	out	G1537	Rev16:13.03		
 Rev16:13	Rev16:13.t14	word	of	G1537	Rev16:13.03		
-Rev16:13	Rev16:13.t15	word	the	G3588			Rev16:13.04+Rev16:13.06+Rev16:13.10+Rev16:13.12+Rev16:13.16+Rev16:13.18
+Rev16:13	Rev16:13.t15	word	the	G3588	Rev16:13.04		
 Rev16:13	Rev16:13.t16	word	mouths	G4750	Rev16:13.05		
 Rev16:13	Rev16:13.t17	word	of	G3588	Rev16:13.06		
-Rev16:13	Rev16:13.t18	word	the	G3588			Rev16:13.04+Rev16:13.06+Rev16:13.10+Rev16:13.12+Rev16:13.16+Rev16:13.18
+Rev16:13	Rev16:13.t18	word	the	G3588	Rev16:13.06		
 Rev16:13	Rev16:13.t19	word	dragon,	G1404	Rev16:13.07		
-Rev16:13	Rev16:13.t20	word	the	G3588			Rev16:13.04+Rev16:13.06+Rev16:13.10+Rev16:13.12+Rev16:13.16+Rev16:13.18
+Rev16:13	Rev16:13.t20	word	the	G3588	Rev16:13.12		
 Rev16:13	Rev16:13.t21	word	beast,	G2342	Rev16:13.13		
 Rev16:13	Rev16:13.t22	word	and	G2532	Rev16:13.14		
-Rev16:13	Rev16:13.t23	word	the	G3588			Rev16:13.04+Rev16:13.06+Rev16:13.10+Rev16:13.12+Rev16:13.16+Rev16:13.18
+Rev16:13	Rev16:13.t23	word	the	G3588	Rev16:13.18		
 Rev16:13	Rev16:13.t24	word	false	G5578	Rev16:13.19		
 Rev16:13	Rev16:13.t25	word	prophet.	G5578	Rev16:13.19		
 Rev16:14	Rev16:14.t1	word	[These]	G1510	None		
@@ -352,7 +352,7 @@ Rev16:14	Rev16:14.t9	word	go	G1607	Rev16:14.08
 Rev16:14	Rev16:14.t10	word	out	G1607	Rev16:14.08		
 Rev16:14	Rev16:14.t11	word	to	G1909	Rev16:14.09		
 Rev16:14	Rev16:14.t12	word	all	G3650	Rev16:14.17		
-Rev16:14	Rev16:14.t13	word	the	G3588			Rev16:14.10+Rev16:14.12+Rev16:14.15+Rev16:14.21+Rev16:14.23+Rev16:14.26+Rev16:14.28+Rev16:14.30
+Rev16:14	Rev16:14.t13	word	the	G3588	Rev16:14.10		
 Rev16:14	Rev16:14.t14	word	kings	G935	Rev16:14.11		
 Rev16:14	Rev16:14.t15	word	of	G3588	Rev16:14.29		
 Rev16:14	Rev16:14.t16	word	the	G3588			Rev16:14.10+Rev16:14.12+Rev16:14.15+Rev16:14.21+Rev16:14.23+Rev16:14.26+Rev16:14.28+Rev16:14.30
@@ -363,12 +363,12 @@ Rev16:14	Rev16:14.t20	word	them	G4863	Rev16:14.18
 Rev16:14	Rev16:14.t21	word	for	G1519	Rev16:14.02		
 Rev16:14	Rev16:14.t22	word	battle	G4171	Rev16:14.22		
 Rev16:14	Rev16:14.t23	word	on	G3588	Rev16:14.10		
-Rev16:14	Rev16:14.t24	word	the	G3588			Rev16:14.10+Rev16:14.12+Rev16:14.15+Rev16:14.21+Rev16:14.23+Rev16:14.26+Rev16:14.28+Rev16:14.30
+Rev16:14	Rev16:14.t24	word	the	G3588	Rev16:14.26		
 Rev16:14	Rev16:14.t25	word	great	G3173	Rev16:14.27		
 Rev16:14	Rev16:14.t26	word	day	G2250	Rev16:14.24		
 Rev16:14	Rev16:14.t27	word	of	G2316	Rev16:14.29		
 Rev16:14	Rev16:14.t28	word	God	G2316	Rev16:14.29		
-Rev16:14	Rev16:14.t29	word	the	G3588			Rev16:14.10+Rev16:14.12+Rev16:14.15+Rev16:14.21+Rev16:14.23+Rev16:14.26+Rev16:14.28+Rev16:14.30
+Rev16:14	Rev16:14.t29	word	the	G3588	Rev16:14.30		
 Rev16:14	Rev16:14.t30	word	Almighty.	G3841	Rev16:14.31		
 Rev16:15	Rev16:15.t1	Paragraph Start					
 Rev16:15	Rev16:15.t2	word	“Behold,	G2400	Rev16:15.01		
@@ -380,7 +380,7 @@ Rev16:15	Rev16:15.t7	word	a	G2812			Rev16:15.06+Rev16:15.10+Rev16:15.19
 Rev16:15	Rev16:15.t8	word	thief.	G2812	Rev16:15.04		
 Rev16:15	Rev16:15.t9	word	Blessed	G3107	Rev16:15.05		
 Rev16:15	Rev16:15.t10	word	[is]	G3107	None		
-Rev16:15	Rev16:15.t11	word	the	G3588			Rev16:15.06+Rev16:15.10+Rev16:15.19
+Rev16:15	Rev16:15.t11	word	the	G3588	Rev16:15.06		
 Rev16:15	Rev16:15.t12	word	[one	G3588	None		
 Rev16:15	Rev16:15.t13	word	who]	G3588	None		
 Rev16:15	Rev16:15.t14	word	remains	G1127	Rev16:15.07		
@@ -408,7 +408,7 @@ Rev16:16	Rev16:16.t4	word	assembled	G4863	Rev16:16.02
 Rev16:16	Rev16:16.t5	word	[the	G4863	None		
 Rev16:16	Rev16:16.t6	word	kings]	G4863	None		
 Rev16:16	Rev16:16.t7	word	in	G1519	Rev16:16.04		
-Rev16:16	Rev16:16.t8	word	the	G3588			Rev16:16.05+Rev16:16.07
+Rev16:16	Rev16:16.t8	word	the	G3588	Rev16:16.05		
 Rev16:16	Rev16:16.t9	word	place	G5117	Rev16:16.06		
 Rev16:16	Rev16:16.t10	word	that	G3588	Rev16:16.07		
 Rev16:16	Rev16:16.t11	word	in	G1447	Rev16:16.09		
@@ -419,7 +419,7 @@ Rev16:16	Rev16:16.t15	word	Armageddon.	G717	Rev16:16.10
 Rev16:17	Rev16:17.t1	Heading	The Seventh Bowl of Wrath				
 Rev16:17	Rev16:17.t2	Paragraph Start					
 Rev16:17	Rev16:17.t3	word	Then	G2532	Rev16:17.01		
-Rev16:17	Rev16:17.t4	word	the	G3588			Rev16:17.02+Rev16:17.06+Rev16:17.10+Rev16:17.17+Rev16:17.19+Rev16:17.22
+Rev16:17	Rev16:17.t4	word	the	G3588	Rev16:17.02		
 Rev16:17	Rev16:17.t5	word	seventh	G1442	Rev16:17.03		
 Rev16:17	Rev16:17.t6	word	[angel]	G1442	None		
 Rev16:17	Rev16:17.t7	word	poured	G1632	Rev16:17.05		
@@ -427,7 +427,7 @@ Rev16:17	Rev16:17.t8	word	out	G1632	Rev16:17.05
 Rev16:17	Rev16:17.t9	word	his	G846	Rev16:17.08		
 Rev16:17	Rev16:17.t10	word	bowl	G5357	Rev16:17.07		
 Rev16:17	Rev16:17.t11	word	into	G1909	Rev16:17.09		
-Rev16:17	Rev16:17.t12	word	the	G3588			Rev16:17.02+Rev16:17.06+Rev16:17.10+Rev16:17.17+Rev16:17.19+Rev16:17.22
+Rev16:17	Rev16:17.t12	word	the	G3588	Rev16:17.10		
 Rev16:17	Rev16:17.t13	word	air,	G109	Rev16:17.11		
 Rev16:17	Rev16:17.t14	word	and	G2532	Rev16:17.12		
 Rev16:17	Rev16:17.t15	word	a	G3173			Rev16:17.02+Rev16:17.06+Rev16:17.10+Rev16:17.17+Rev16:17.19+Rev16:17.22
@@ -435,10 +435,10 @@ Rev16:17	Rev16:17.t16	word	loud	G3173	Rev16:17.15
 Rev16:17	Rev16:17.t17	word	voice	G5456	Rev16:17.14		
 Rev16:17	Rev16:17.t18	word	came	G1831	Rev16:17.13		
 Rev16:17	Rev16:17.t19	word	from	G575	Rev16:17.21		
-Rev16:17	Rev16:17.t20	word	the	G3588			Rev16:17.02+Rev16:17.06+Rev16:17.10+Rev16:17.17+Rev16:17.19+Rev16:17.22
+Rev16:17	Rev16:17.t20	word	the	G3588	Rev16:17.22		
 Rev16:17	Rev16:17.t21	word	throne	G2362	Rev16:17.23		
 Rev16:17	Rev16:17.t22	word	[in]	G1537	None		
-Rev16:17	Rev16:17.t23	word	the	G3588			Rev16:17.02+Rev16:17.06+Rev16:17.10+Rev16:17.17+Rev16:17.19+Rev16:17.22
+Rev16:17	Rev16:17.t23	word	the	G3588	Rev16:17.17		
 Rev16:17	Rev16:17.t24	word	temple,	G3485	Rev16:17.18		
 Rev16:17	Rev16:17.t25	word	saying,	G3004	Rev16:17.24		
 Rev16:17	Rev16:17.t26	word	“It	G1096	Rev16:17.25		
@@ -470,7 +470,7 @@ Rev16:18	Rev16:18.t23	word	since	G575	Rev16:18.15
 Rev16:18	Rev16:18.t24	word	men	G444	Rev16:18.18		
 Rev16:18	Rev16:18.t25	word	were	G1096	Rev16:18.02		
 Rev16:18	Rev16:18.t26	word	upon	G1909	Rev16:18.20		
-Rev16:18	Rev16:18.t27	word	the	G3588			Rev16:18.17+Rev16:18.21
+Rev16:18	Rev16:18.t27	word	the	G3588	Rev16:18.21		
 Rev16:18	Rev16:18.t28	word	earth—	G1093	Rev16:18.22		
 Rev16:18	Rev16:18.t29	word	so	G3779	Rev16:18.25		
 Rev16:18	Rev16:18.t30	word	mighty	G5082	Rev16:18.26		
@@ -478,7 +478,7 @@ Rev16:18	Rev16:18.t31	word	[was	G3173	None
 Rev16:18	Rev16:18.t32	word	the]	G3173	None		
 Rev16:18	Rev16:18.t33	word	great	G3173	Rev16:18.26		
 Rev16:18	Rev16:18.t34	word	quake.	G4578	Rev16:18.24		
-Rev16:19	Rev16:19.t1	word	The	G3588			Rev16:19.03+Rev16:19.05+Rev16:19.11+Rev16:19.13+Rev16:19.18+Rev16:19.22+Rev16:19.26+Rev16:19.28+Rev16:19.30+Rev16:19.32
+Rev16:19	Rev16:19.t1	word	The	G3588	Rev16:19.05		
 Rev16:19	Rev16:19.t2	word	great	G3173	Rev16:19.06		
 Rev16:19	Rev16:19.t3	word	city	G4172	Rev16:19.04		
 Rev16:19	Rev16:19.t4	word	was	G1096	Rev16:19.02		
@@ -487,28 +487,28 @@ Rev16:19	Rev16:19.t6	word	into	G1519	Rev16:19.07
 Rev16:19	Rev16:19.t7	word	three	G5140	Rev16:19.08		
 Rev16:19	Rev16:19.t8	word	parts,	G3313	Rev16:19.09		
 Rev16:19	Rev16:19.t9	word	and	G2532	Rev16:19.10		
-Rev16:19	Rev16:19.t10	word	the	G3588			Rev16:19.03+Rev16:19.05+Rev16:19.11+Rev16:19.13+Rev16:19.18+Rev16:19.22+Rev16:19.26+Rev16:19.28+Rev16:19.30+Rev16:19.32
+Rev16:19	Rev16:19.t10	word	the	G3588	Rev16:19.11		
 Rev16:19	Rev16:19.t11	word	cities	G4172	Rev16:19.12		
 Rev16:19	Rev16:19.t12	word	of	G3588	Rev16:19.13		
-Rev16:19	Rev16:19.t13	word	the	G3588			Rev16:19.03+Rev16:19.05+Rev16:19.11+Rev16:19.13+Rev16:19.18+Rev16:19.22+Rev16:19.26+Rev16:19.28+Rev16:19.30+Rev16:19.32
+Rev16:19	Rev16:19.t13	word	the	G3588	Rev16:19.13		
 Rev16:19	Rev16:19.t14	word	nations	G1484	Rev16:19.14		
 Rev16:19	Rev16:19.t15	word	collapsed.	G4098	Rev16:19.15		
 Rev16:19	Rev16:19.t16	word	And	G2532	Rev16:19.16		
 Rev16:19	Rev16:19.t17	word	God	G2316	Rev16:19.23		
 Rev16:19	Rev16:19.t18	word	remembered	G3403	Rev16:19.20		
 Rev16:19	Rev16:19.t19	word	Babylon	G897	Rev16:19.17		
-Rev16:19	Rev16:19.t20	word	the	G3588			Rev16:19.03+Rev16:19.05+Rev16:19.11+Rev16:19.13+Rev16:19.18+Rev16:19.22+Rev16:19.26+Rev16:19.28+Rev16:19.30+Rev16:19.32
+Rev16:19	Rev16:19.t20	word	the	G3588	Rev16:19.18		
 Rev16:19	Rev16:19.t21	word	great	G3173	Rev16:19.19		
 Rev16:19	Rev16:19.t22	word	[and]	G1325	None		
 Rev16:19	Rev16:19.t23	word	gave	G1325	Rev16:19.24		
 Rev16:19	Rev16:19.t24	word	her	G846	Rev16:19.25		
-Rev16:19	Rev16:19.t25	word	the	G3588			Rev16:19.03+Rev16:19.05+Rev16:19.11+Rev16:19.13+Rev16:19.18+Rev16:19.22+Rev16:19.26+Rev16:19.28+Rev16:19.30+Rev16:19.32
+Rev16:19	Rev16:19.t25	word	the	G3588	Rev16:19.26		
 Rev16:19	Rev16:19.t26	word	cup	G4221	Rev16:19.27		
 Rev16:19	Rev16:19.t27	word	of	G3588	Rev16:19.28		
-Rev16:19	Rev16:19.t28	word	the	G3588			Rev16:19.03+Rev16:19.05+Rev16:19.11+Rev16:19.13+Rev16:19.18+Rev16:19.22+Rev16:19.26+Rev16:19.28+Rev16:19.30+Rev16:19.32
+Rev16:19	Rev16:19.t28	word	the	G3588	Rev16:19.28		
 Rev16:19	Rev16:19.t29	word	wine	G3631	Rev16:19.29		
 Rev16:19	Rev16:19.t30	word	of	G3588	Rev16:19.30		
-Rev16:19	Rev16:19.t31	word	the	G3588			Rev16:19.03+Rev16:19.05+Rev16:19.11+Rev16:19.13+Rev16:19.18+Rev16:19.22+Rev16:19.26+Rev16:19.28+Rev16:19.30+Rev16:19.32
+Rev16:19	Rev16:19.t31	word	the	G3588	Rev16:19.30		
 Rev16:19	Rev16:19.t32	word	fury	G2372	Rev16:19.31		
 Rev16:19	Rev16:19.t33	word	of	G846	Rev16:19.34		
 Rev16:19	Rev16:19.t34	word	His	G846	Rev16:19.34		
@@ -545,7 +545,7 @@ Rev16:21	Rev16:21.t18	word	men	G444	Rev16:21.16
 Rev16:21	Rev16:21.t19	word	cursed	G987	Rev16:21.14		
 Rev16:21	Rev16:21.t20	word	God	G2316	Rev16:21.18		
 Rev16:21	Rev16:21.t21	word	for	G1537	Rev16:21.19		
-Rev16:21	Rev16:21.t22	word	the	G3588			Rev16:21.08+Rev16:21.11+Rev16:21.15+Rev16:21.17+Rev16:21.20+Rev16:21.22+Rev16:21.27
+Rev16:21	Rev16:21.t22	word	the	G3588	Rev16:21.20		
 Rev16:21	Rev16:21.t23	word	plague	G4127	Rev16:21.21		
 Rev16:21	Rev16:21.t24	word	of	G3588	Rev16:21.22		
 Rev16:21	Rev16:21.t25	word	hail,	G5464	Rev16:21.23		

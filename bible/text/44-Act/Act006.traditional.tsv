@@ -6,13 +6,13 @@ Act6:1	Act6:1.t4	word	In	G1722	Act6:1.18
 Act6:1	Act6:1.t5	word	those	G3778	Act6:1.05		
 Act6:1	Act6:1.t6	word	days	G2250	Act6:1.04		
 Act6:1	Act6:1.t7	word	[when]	G2250	None		
-Act6:1	Act6:1.t8	word	the	G3588			Act6:1.03+Act6:1.07+Act6:1.11+Act6:1.14+Act6:1.19+Act6:1.21+Act6:1.23
+Act6:1	Act6:1.t8	word	the	G3588	Act6:1.07		
 Act6:1	Act6:1.t9	word	disciples	G3101	Act6:1.08		
 Act6:1	Act6:1.t10	word	were	G4129	Act6:1.17		
 Act6:1	Act6:1.t11	word	increasing	G4129	Act6:1.06		
 Act6:1	Act6:1.t12	word	in	G4129	Act6:1.06		
 Act6:1	Act6:1.t13	word	number,	G4129	Act6:1.06		
-Act6:1	Act6:1.t14	word	the	G3588			Act6:1.03+Act6:1.07+Act6:1.11+Act6:1.14+Act6:1.19+Act6:1.21+Act6:1.23
+Act6:1	Act6:1.t14	word	the	G3588	Act6:1.11		
 Act6:1	Act6:1.t15	word	Grecian	G1675	Act6:1.12		
 Act6:1	Act6:1.t16	word	[Jews	G1675	None		
 Act6:1	Act6:1.t17	word	among	G1675	Act6:1.12		
@@ -21,7 +21,7 @@ Act6:1	Act6:1.t19	word	began	G1096	Act6:1.09
 Act6:1	Act6:1.t20	word	to	G1112	Act6:1.10		
 Act6:1	Act6:1.t21	word	grumble	G1112	Act6:1.10		
 Act6:1	Act6:1.t22	word	against	G4314	Act6:1.13		
-Act6:1	Act6:1.t23	word	the	G3588			Act6:1.03+Act6:1.07+Act6:1.11+Act6:1.14+Act6:1.19+Act6:1.21+Act6:1.23
+Act6:1	Act6:1.t23	word	the	G3588	Act6:1.14		
 Act6:1	Act6:1.t24	word	Hebraic	G1445	Act6:1.15		
 Act6:1	Act6:1.t25	word	[Jews]	G1445	None		
 Act6:1	Act6:1.t26	Footnotes	Literally <i>the Hellenists began to grumble against the Hebrews</i>				
@@ -32,18 +32,18 @@ Act6:1	Act6:1.t30	word	were	G3865	Act6:1.17
 Act6:1	Act6:1.t31	word	being	G3865	Act6:1.17		
 Act6:1	Act6:1.t32	word	overlooked	G3865	Act6:1.17		
 Act6:1	Act6:1.t33	word	in	G1722	Act6:1.18		
-Act6:1	Act6:1.t34	word	the	G3588			Act6:1.03+Act6:1.07+Act6:1.11+Act6:1.14+Act6:1.19+Act6:1.21+Act6:1.23
+Act6:1	Act6:1.t34	word	the	G3588	Act6:1.21		
 Act6:1	Act6:1.t35	word	daily	G2522	Act6:1.22		
 Act6:1	Act6:1.t36	word	distribution	G1248	Act6:1.20		
 Act6:1	Act6:1.t37	word	[of	G1248	Act6:1.20		
 Act6:1	Act6:1.t38	word	food].	G1248	Act6:1.20		
 Act6:2	Act6:2.t1	Paragraph Start					
 Act6:2	Act6:2.t2	word	So	G1161	Act6:2.02		
-Act6:2	Act6:2.t3	word	the	G3588			Act6:2.03+Act6:2.05+Act6:2.07+Act6:2.15+Act6:2.17
+Act6:2	Act6:2.t3	word	the	G3588	Act6:2.03		
 Act6:2	Act6:2.t4	word	Twelve	G1427	Act6:2.04		
 Act6:2	Act6:2.t5	word	summoned	G4341	Act6:2.01		
 Act6:2	Act6:2.t6	word	all	G4128	Act6:2.06		
-Act6:2	Act6:2.t7	word	the	G3588			Act6:2.03+Act6:2.05+Act6:2.07+Act6:2.15+Act6:2.17
+Act6:2	Act6:2.t7	word	the	G3588	Act6:2.07		
 Act6:2	Act6:2.t8	word	disciples	G3101	Act6:2.08		
 Act6:2	Act6:2.t9	word	[and]	G2036	None		
 Act6:2	Act6:2.t10	word	said,	G2036	Act6:2.09		
@@ -54,7 +54,7 @@ Act6:2	Act6:2.t14	word	[for]	G1473	None
 Act6:2	Act6:2.t15	word	us	G1473	Act6:2.13		
 Act6:2	Act6:2.t16	word	to	G2641	Act6:2.19		
 Act6:2	Act6:2.t17	word	neglect	G2641	Act6:2.14		
-Act6:2	Act6:2.t18	word	the	G3588			Act6:2.03+Act6:2.05+Act6:2.07+Act6:2.15+Act6:2.17
+Act6:2	Act6:2.t18	word	the	G3588	Act6:2.15		
 Act6:2	Act6:2.t19	word	word	G3056	Act6:2.16		
 Act6:2	Act6:2.t20	word	of	G2316	Act6:2.18		
 Act6:2	Act6:2.t21	word	God	G2316	Act6:2.18		
@@ -96,10 +96,10 @@ Act6:4	Act6:4.t5	word	to	G3588	Act6:4.03
 Act6:4	Act6:4.t6	word	prayer	G4335	Act6:4.04		
 Act6:4	Act6:4.t7	word	and	G2532	Act6:4.05		
 Act6:4	Act6:4.t8	word	to	G3588	Act6:4.08		
-Act6:4	Act6:4.t9	word	the	G3588			Act6:4.03+Act6:4.06+Act6:4.08
+Act6:4	Act6:4.t9	word	the	G3588	Act6:4.06		
 Act6:4	Act6:4.t10	word	ministry	G1248	Act6:4.07		
 Act6:4	Act6:4.t11	word	of	G3588	Act6:4.08		
-Act6:4	Act6:4.t12	word	the	G3588			Act6:4.03+Act6:4.06+Act6:4.08
+Act6:4	Act6:4.t12	word	the	G3588	Act6:4.08		
 Act6:4	Act6:4.t13	word	word.”	G3056	Act6:4.09		
 Act6:5	Act6:5.t1	Paragraph Start					
 Act6:5	Act6:5.t2	word	[This]	G3588	None		
@@ -143,7 +143,7 @@ Act6:6	Act6:6.t2	word	presented	G2476	Act6:6.02
 Act6:6	Act6:6.t3	word	[these	G3739	None		
 Act6:6	Act6:6.t4	word	seven]	G3739	None		
 Act6:6	Act6:6.t5	word	to	G1799	Act6:6.03		
-Act6:6	Act6:6.t6	word	the	G3588			Act6:6.04+Act6:6.10
+Act6:6	Act6:6.t6	word	the	G3588	Act6:6.04		
 Act6:6	Act6:6.t7	word	apostles,	G652	Act6:6.05		
 Act6:6	Act6:6.t8	Footnotes	Literally <i>—whom they set before the apostles,</i>				
 Act6:6	Act6:6.t9	word	[who]	G2532	None		
@@ -156,14 +156,14 @@ Act6:6	Act6:6.t15	word	on	G846	Act6:6.09
 Act6:6	Act6:6.t16	word	them.	G846	Act6:6.09		
 Act6:7	Act6:7.t1	Paragraph Start					
 Act6:7	Act6:7.t2	word	[So]	G2532	None		
-Act6:7	Act6:7.t3	word	the	G3588			Act6:7.02+Act6:7.04+Act6:7.09+Act6:7.11+Act6:7.19+Act6:7.22
+Act6:7	Act6:7.t3	word	the	G3588	Act6:7.02		
 Act6:7	Act6:7.t4	word	word	G3056	Act6:7.03		
 Act6:7	Act6:7.t5	word	of	G2316	Act6:7.05		
 Act6:7	Act6:7.t6	word	God	G2316	Act6:7.05		
 Act6:7	Act6:7.t7	word	continued	G837	Act6:7.06		
 Act6:7	Act6:7.t8	word	to	G837	Act6:7.06		
 Act6:7	Act6:7.t9	word	spread.	G837	Act6:7.06		
-Act6:7	Act6:7.t10	word	The	G3588			Act6:7.02+Act6:7.04+Act6:7.09+Act6:7.11+Act6:7.19+Act6:7.22
+Act6:7	Act6:7.t10	word	The	G3588	Act6:7.09		
 Act6:7	Act6:7.t11	word	number	G706	Act6:7.10		
 Act6:7	Act6:7.t12	word	of	G3588	Act6:7.11		
 Act6:7	Act6:7.t13	word	disciples	G3101	Act6:7.12		
@@ -180,7 +180,7 @@ Act6:7	Act6:7.t23	word	priests	G2409	Act6:7.20
 Act6:7	Act6:7.t24	word	became	G5219	Act6:7.21		
 Act6:7	Act6:7.t25	word	obedient	G5219	Act6:7.21		
 Act6:7	Act6:7.t26	word	to	G3588	Act6:7.22		
-Act6:7	Act6:7.t27	word	the	G3588			Act6:7.02+Act6:7.04+Act6:7.09+Act6:7.11+Act6:7.19+Act6:7.22
+Act6:7	Act6:7.t27	word	the	G3588	Act6:7.22		
 Act6:7	Act6:7.t28	word	faith.	G4102	Act6:7.23		
 Act6:8	Act6:8.t1	Heading	The Arrest of Stephen				
 Act6:8	Act6:8.t2	Paragraph Start					
@@ -200,7 +200,7 @@ Act6:8	Act6:8.t15	word	wonders	G5059	Act6:8.08
 Act6:8	Act6:8.t16	word	and	G2532	Act6:8.09		
 Act6:8	Act6:8.t17	word	signs	G4592	Act6:8.10		
 Act6:8	Act6:8.t18	word	among	G1722	Act6:8.12		
-Act6:8	Act6:8.t19	word	the	G3588			Act6:8.13
+Act6:8	Act6:8.t19	word	the	G3588	Act6:8.13		
 Act6:8	Act6:8.t20	word	people.	G2992	Act6:8.14		
 Act6:9	Act6:9.t1	word	But	G1161	Act6:9.02		
 Act6:9	Act6:9.t2	word	resistance	G450	Act6:9.01		
@@ -241,7 +241,7 @@ Act6:10	Act6:10.t7	word	to	G436	Act6:10.04
 Act6:10	Act6:10.t8	word	[his]	G3588	None		
 Act6:10	Act6:10.t9	word	wisdom	G4678	Act6:10.06		
 Act6:10	Act6:10.t10	word	[or]	G2532	None		
-Act6:10	Act6:10.t11	word	the	G3588			Act6:10.05+Act6:10.08
+Act6:10	Act6:10.t11	word	the	G3588	Act6:10.08		
 Act6:10	Act6:10.t12	word	Spirit	G4151	Act6:10.09		
 Act6:10	Act6:10.t13	word	by	G3739	Act6:10.10		
 Act6:10	Act6:10.t14	word	whom	G3739	Act6:10.10		
@@ -272,7 +272,7 @@ Act6:12	Act6:12.t2	word	[So]	G5037	None
 Act6:12	Act6:12.t3	word	they	G4787	Act6:12.01		
 Act6:12	Act6:12.t4	word	stirred	G4787	Act6:12.01		
 Act6:12	Act6:12.t5	word	up	G4787	Act6:12.01		
-Act6:12	Act6:12.t6	word	the	G3588			Act6:12.03+Act6:12.06+Act6:12.09+Act6:12.18
+Act6:12	Act6:12.t6	word	the	G3588	Act6:12.03		
 Act6:12	Act6:12.t7	word	people,	G2992	Act6:12.04		
 Act6:12	Act6:12.t8	word	elders,	G4245	Act6:12.07		
 Act6:12	Act6:12.t9	word	and	G2532	Act6:12.05		
@@ -287,7 +287,7 @@ Act6:12	Act6:12.t17	word	and	G2532	Act6:12.15
 Act6:12	Act6:12.t18	word	brought	G71	Act6:12.16		
 Act6:12	Act6:12.t19	word	[him]	G71	None		
 Act6:12	Act6:12.t20	word	before	G1519	Act6:12.17		
-Act6:12	Act6:12.t21	word	the	G3588			Act6:12.03+Act6:12.06+Act6:12.09+Act6:12.18
+Act6:12	Act6:12.t21	word	the	G3588	Act6:12.18		
 Act6:12	Act6:12.t22	word	Sanhedrin,	G4892	Act6:12.19		
 Act6:12	Act6:12.t23	Footnotes	Or <i>the Council</i>; also in verse 15				
 Act6:13	Act6:13.t1	word	[where]	G5037	None		
@@ -308,7 +308,7 @@ Act6:13	Act6:13.t15	word	holy	G40	Act6:13.18
 Act6:13	Act6:13.t16	word	place	G5117	Act6:13.16		
 Act6:13	Act6:13.t17	word	and	G2532	Act6:13.20		
 Act6:13	Act6:13.t18	word	[against]	G3588	None		
-Act6:13	Act6:13.t19	word	the	G3588			Act6:13.06+Act6:13.15+Act6:13.17+Act6:13.21
+Act6:13	Act6:13.t19	word	the	G3588	Act6:13.21		
 Act6:13	Act6:13.t20	word	law.	G3551	Act6:13.22		
 Act6:14	Act6:14.t1	word	For	G1063	Act6:14.02		
 Act6:14	Act6:14.t2	word	we	G191	Act6:14.01		
@@ -326,7 +326,7 @@ Act6:14	Act6:14.t13	word	this	G3778	Act6:14.13
 Act6:14	Act6:14.t14	word	place	G5117	Act6:14.12		
 Act6:14	Act6:14.t15	word	and	G2532	Act6:14.14		
 Act6:14	Act6:14.t16	word	change	G236	Act6:14.15		
-Act6:14	Act6:14.t17	word	the	G3588			Act6:14.07+Act6:14.11+Act6:14.16
+Act6:14	Act6:14.t17	word	the	G3588	Act6:14.16		
 Act6:14	Act6:14.t18	word	customs	G1485	Act6:14.17		
 Act6:14	Act6:14.t19	word	that	G3739	Act6:14.18		
 Act6:14	Act6:14.t20	word	Moses	G3475	Act6:14.21		
@@ -340,7 +340,7 @@ Act6:15	Act6:15.t3	word	who	G3588	Act6:15.06
 Act6:15	Act6:15.t4	word	were	G2516	Act6:15.07		
 Act6:15	Act6:15.t5	word	sitting	G2516	Act6:15.07		
 Act6:15	Act6:15.t6	word	in	G1722	Act6:15.08		
-Act6:15	Act6:15.t7	word	the	G3588			Act6:15.06+Act6:15.09+Act6:15.12
+Act6:15	Act6:15.t7	word	the	G3588	Act6:15.09		
 Act6:15	Act6:15.t8	word	Sanhedrin	G4892	Act6:15.10		
 Act6:15	Act6:15.t9	word	looked	G816	Act6:15.02		
 Act6:15	Act6:15.t10	word	intently	G816	Act6:15.02		

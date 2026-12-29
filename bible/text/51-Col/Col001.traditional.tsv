@@ -73,7 +73,7 @@ Col1:4	Col1:4.t12	word	your	G2192	Col1:4.12
 Col1:4	Col1:4.t13	word	love	G26	Col1:4.10		
 Col1:4	Col1:4.t14	word	for	G1519	Col1:4.13		
 Col1:4	Col1:4.t15	word	all	G3956	Col1:4.14		
-Col1:4	Col1:4.t16	word	the	G3588			Col1:4.02+Col1:4.09+Col1:4.15
+Col1:4	Col1:4.t16	word	the	G3588	Col1:4.15		
 Col1:4	Col1:4.t17	word	saints—	G40	Col1:4.16		
 Col1:5	Col1:5.t1	word	[the	G1223	None		
 Col1:5	Col1:5.t2	word	faith	G1223	Col1:5.01		
@@ -81,7 +81,7 @@ Col1:5	Col1:5.t3	word	and	G1223	Col1:5.01
 Col1:5	Col1:5.t4	word	love]	G1223	None		
 Col1:5	Col1:5.t5	word	proceeding	G1223	Col1:5.01		
 Col1:5	Col1:5.t6	word	from	G1223	Col1:5.01		
-Col1:5	Col1:5.t7	word	the	G3588			Col1:5.02+Col1:5.04+Col1:5.08+Col1:5.13+Col1:5.15+Col1:5.17
+Col1:5	Col1:5.t7	word	the	G3588	Col1:5.02		
 Col1:5	Col1:5.t8	word	hope	G1680	Col1:5.03		
 Col1:5	Col1:5.t9	word	stored	G606	Col1:5.05		
 Col1:5	Col1:5.t10	word	up	G606	Col1:5.05		
@@ -96,11 +96,11 @@ Col1:5	Col1:5.t18	word	have	G4257	Col1:5.11
 Col1:5	Col1:5.t19	word	already	G4257	Col1:5.11		
 Col1:5	Col1:5.t20	word	heard	G4257	Col1:5.11		
 Col1:5	Col1:5.t21	word	in	G1722	Col1:5.12		
-Col1:5	Col1:5.t22	word	the	G3588			Col1:5.02+Col1:5.04+Col1:5.08+Col1:5.13+Col1:5.15+Col1:5.17
+Col1:5	Col1:5.t22	word	the	G3588	Col1:5.13		
 Col1:5	Col1:5.t23	word	word	G3056	Col1:5.14		
 Col1:5	Col1:5.t24	word	of	G225	Col1:5.16		
 Col1:5	Col1:5.t25	word	truth,	G225	Col1:5.16		
-Col1:5	Col1:5.t26	word	the	G3588			Col1:5.02+Col1:5.04+Col1:5.08+Col1:5.13+Col1:5.15+Col1:5.17
+Col1:5	Col1:5.t26	word	the	G3588	Col1:5.17		
 Col1:5	Col1:5.t27	word	gospel	G2098	Col1:5.18		
 Col1:6	Col1:6.t1	word	that	G3588	Col1:6.01		
 Col1:6	Col1:6.t2	word	has	G3918	Col1:6.02		
@@ -110,7 +110,7 @@ Col1:6	Col1:6.t5	word	you.	G4771	Col1:6.04
 Col1:6	Col1:6.t6	Paragraph Start					
 Col1:6	Col1:6.t7	word	All	G3956	Col1:6.08		
 Col1:6	Col1:6.t8	word	over	G1722	Col1:6.07		
-Col1:6	Col1:6.t9	word	the	G3588			Col1:6.01+Col1:6.09+Col1:6.26+Col1:6.28
+Col1:6	Col1:6.t9	word	the	G3588	Col1:6.09		
 Col1:6	Col1:6.t10	word	world	G2889	Col1:6.10		
 Col1:6	Col1:6.t11	word	[this	G1510	None		
 Col1:6	Col1:6.t12	word	gospel]	G1510	None		
@@ -136,7 +136,7 @@ Col1:6	Col1:6.t31	word	[it]	G191	None
 Col1:6	Col1:6.t32	word	and	G2532	Col1:6.24		
 Col1:6	Col1:6.t33	word	truly	G225	Col1:6.31		
 Col1:6	Col1:6.t34	word	understood	G1921	Col1:6.25		
-Col1:6	Col1:6.t35	word	the	G3588			Col1:6.01+Col1:6.09+Col1:6.26+Col1:6.28
+Col1:6	Col1:6.t35	word	the	G3588	Col1:6.26		
 Col1:6	Col1:6.t36	word	grace	G5485	Col1:6.27		
 Col1:6	Col1:6.t37	word	of	G2316	Col1:6.29		
 Col1:6	Col1:6.t38	word	God.	G2316	Col1:6.29		
@@ -196,7 +196,7 @@ Col1:9	Col1:9.t22	word	to	G2443	Col1:9.16
 Col1:9	Col1:9.t23	word	fill	G4137	Col1:9.17		
 Col1:9	Col1:9.t24	word	you	G4137	Col1:9.17		
 Col1:9	Col1:9.t25	word	with	G4137	Col1:9.17		
-Col1:9	Col1:9.t26	word	the	G3588			Col1:9.18+Col1:9.20
+Col1:9	Col1:9.t26	word	the	G3588	Col1:9.18		
 Col1:9	Col1:9.t27	word	knowledge	G1922	Col1:9.19		
 Col1:9	Col1:9.t28	word	of	G3588	Col1:9.20		
 Col1:9	Col1:9.t29	word	His	G846	Col1:9.22		
@@ -217,7 +217,7 @@ Col1:10	Col1:10.t7	word	a	G516			Col1:10.04+Col1:10.17+Col1:10.19
 Col1:10	Col1:10.t8	word	manner	G516	Col1:10.03		
 Col1:10	Col1:10.t9	word	worthy	G516	Col1:10.03		
 Col1:10	Col1:10.t10	word	of	G3588	Col1:10.04		
-Col1:10	Col1:10.t11	word	the	G3588			Col1:10.04+Col1:10.17+Col1:10.19
+Col1:10	Col1:10.t11	word	the	G3588	Col1:10.04		
 Col1:10	Col1:10.t12	word	Lord	G2962	Col1:10.05		
 Col1:10	Col1:10.t13	word	[and]	G699	None		
 Col1:10	Col1:10.t14	word	may	G699	Col1:10.08		
@@ -234,7 +234,7 @@ Col1:10	Col1:10.t24	word	good	G18	Col1:10.12
 Col1:10	Col1:10.t25	word	work,	G2041	Col1:10.11		
 Col1:10	Col1:10.t26	word	growing	G837	Col1:10.15		
 Col1:10	Col1:10.t27	word	in	G3588	Col1:10.09		
-Col1:10	Col1:10.t28	word	the	G3588			Col1:10.04+Col1:10.17+Col1:10.19
+Col1:10	Col1:10.t28	word	the	G3588	Col1:10.17		
 Col1:10	Col1:10.t29	word	knowledge	G1922	Col1:10.18		
 Col1:10	Col1:10.t30	word	of	G2316	Col1:10.20		
 Col1:10	Col1:10.t31	word	God,	G2316	Col1:10.20		
@@ -262,7 +262,7 @@ Col1:11	Col1:11.t21	word	joyfully	G3326	Col1:11.16
 Col1:12	Col1:12.t1	word	giving	G2168	Col1:12.01		
 Col1:12	Col1:12.t2	word	thanks	G2168	Col1:12.01		
 Col1:12	Col1:12.t3	word	to	G3588	Col1:12.02		
-Col1:12	Col1:12.t4	word	the	G3588			Col1:12.02+Col1:12.04+Col1:12.08+Col1:12.10+Col1:12.12+Col1:12.15
+Col1:12	Col1:12.t4	word	the	G3588	Col1:12.02		
 Col1:12	Col1:12.t5	word	Father,	G3962	Col1:12.03		
 Col1:12	Col1:12.t6	word	who	G3588	Col1:12.04		
 Col1:12	Col1:12.t7	word	has	G2427	Col1:12.05		
@@ -272,13 +272,13 @@ Col1:12	Col1:12.t10	Footnotes	BYZ and TR <i>us</i>
 Col1:12	Col1:12.t11	word	to	G3310	Col1:12.09		
 Col1:12	Col1:12.t12	word	share	G3310	Col1:12.09		
 Col1:12	Col1:12.t13	word	in	G3588	Col1:12.10		
-Col1:12	Col1:12.t14	word	the	G3588			Col1:12.02+Col1:12.04+Col1:12.08+Col1:12.10+Col1:12.12+Col1:12.15
+Col1:12	Col1:12.t14	word	the	G3588	Col1:12.10		
 Col1:12	Col1:12.t15	word	inheritance	G2819	Col1:12.11		
 Col1:12	Col1:12.t16	word	of	G3588	Col1:12.12		
-Col1:12	Col1:12.t17	word	the	G3588			Col1:12.02+Col1:12.04+Col1:12.08+Col1:12.10+Col1:12.12+Col1:12.15
+Col1:12	Col1:12.t17	word	the	G3588	Col1:12.12		
 Col1:12	Col1:12.t18	word	saints	G40	Col1:12.13		
 Col1:12	Col1:12.t19	word	in	G1722	Col1:12.14		
-Col1:12	Col1:12.t20	word	the	G3588			Col1:12.02+Col1:12.04+Col1:12.08+Col1:12.10+Col1:12.12+Col1:12.15
+Col1:12	Col1:12.t20	word	the	G3588	Col1:12.15		
 Col1:12	Col1:12.t21	word	light.	G5457	Col1:12.16		
 Col1:13	Col1:13.t1	Paragraph Start					
 Col1:13	Col1:13.t2	word	He	G3739	Col1:13.01		
@@ -286,7 +286,7 @@ Col1:13	Col1:13.t3	word	has	G4506	Col1:13.02
 Col1:13	Col1:13.t4	word	rescued	G4506	Col1:13.02		
 Col1:13	Col1:13.t5	word	us	G1473	Col1:13.03		
 Col1:13	Col1:13.t6	word	from	G1537	Col1:13.04		
-Col1:13	Col1:13.t7	word	the	G3588			Col1:13.05+Col1:13.07+Col1:13.12+Col1:13.14+Col1:13.16
+Col1:13	Col1:13.t7	word	the	G3588	Col1:13.05		
 Col1:13	Col1:13.t8	word	dominion	G1849	Col1:13.06		
 Col1:13	Col1:13.t9	word	of	G4655	Col1:13.08		
 Col1:13	Col1:13.t10	word	darkness	G4655	Col1:13.08		
@@ -294,7 +294,7 @@ Col1:13	Col1:13.t11	word	and	G2532	Col1:13.09
 Col1:13	Col1:13.t12	word	brought	G3179	Col1:13.10		
 Col1:13	Col1:13.t13	word	[us]	G3179	None		
 Col1:13	Col1:13.t14	word	into	G1519	Col1:13.11		
-Col1:13	Col1:13.t15	word	the	G3588			Col1:13.05+Col1:13.07+Col1:13.12+Col1:13.14+Col1:13.16
+Col1:13	Col1:13.t15	word	the	G3588	Col1:13.12		
 Col1:13	Col1:13.t16	word	kingdom	G932	Col1:13.13		
 Col1:13	Col1:13.t17	word	of	G3588	Col1:13.14		
 Col1:13	Col1:13.t18	word	His	G846	Col1:13.18		
@@ -306,7 +306,7 @@ Col1:14	Col1:14.t3	word	we	G2192	Col1:14.03
 Col1:14	Col1:14.t4	word	have	G2192	Col1:14.03		
 Col1:14	Col1:14.t5	word	redemption,	G629	Col1:14.05		
 Col1:14	Col1:14.t6	Footnotes	TR <i>redemption through His blood,</i>				
-Col1:14	Col1:14.t7	word	the	G3588			Col1:14.04+Col1:14.07+Col1:14.10+Col1:14.12
+Col1:14	Col1:14.t7	word	the	G3588	Col1:14.10		
 Col1:14	Col1:14.t8	word	forgiveness	G859	Col1:14.11		
 Col1:14	Col1:14.t9	word	of	G266	Col1:14.09		
 Col1:14	Col1:14.t10	word	sins.	G266	Col1:14.13		
@@ -319,7 +319,7 @@ Col1:15	Col1:15.t6	word	is	G1510	Col1:15.02
 Col1:15	Col1:15.t7	word	[the]	G1504	None		
 Col1:15	Col1:15.t8	word	image	G1504	Col1:15.03		
 Col1:15	Col1:15.t9	word	of	G3588	Col1:15.04		
-Col1:15	Col1:15.t10	word	the	G3588			Col1:15.04+Col1:15.06
+Col1:15	Col1:15.t10	word	the	G3588	Col1:15.06		
 Col1:15	Col1:15.t11	word	invisible	G517	Col1:15.07		
 Col1:15	Col1:15.t12	word	God,	G2316	Col1:15.05		
 Col1:15	Col1:15.t13	word	[the]	G4416	None		
@@ -376,22 +376,22 @@ Col1:17	Col1:17.t13	word	together.	G4921	Col1:17.11
 Col1:18	Col1:18.t1	word	And	G2532	Col1:18.01		
 Col1:18	Col1:18.t2	word	He	G846	Col1:18.02		
 Col1:18	Col1:18.t3	word	is	G1510	Col1:18.03		
-Col1:18	Col1:18.t4	word	the	G3588			Col1:18.04+Col1:18.06+Col1:18.08+Col1:18.12+Col1:18.16
+Col1:18	Col1:18.t4	word	the	G3588	Col1:18.04		
 Col1:18	Col1:18.t5	word	head	G2776	Col1:18.05		
 Col1:18	Col1:18.t6	word	of	G3588	Col1:18.06		
-Col1:18	Col1:18.t7	word	the	G3588			Col1:18.04+Col1:18.06+Col1:18.08+Col1:18.12+Col1:18.16
+Col1:18	Col1:18.t7	word	the	G3588	Col1:18.06		
 Col1:18	Col1:18.t8	word	body,	G4983	Col1:18.07		
-Col1:18	Col1:18.t9	word	the	G3588			Col1:18.04+Col1:18.06+Col1:18.08+Col1:18.12+Col1:18.16
+Col1:18	Col1:18.t9	word	the	G3588	Col1:18.08		
 Col1:18	Col1:18.t10	word	church;	G1577	Col1:18.09		
 Col1:18	Col1:18.t11	word	He	G3739	Col1:18.10		
 Col1:18	Col1:18.t12	word	is	G1510	Col1:18.11		
-Col1:18	Col1:18.t13	word	the	G3588			Col1:18.04+Col1:18.06+Col1:18.08+Col1:18.12+Col1:18.16
+Col1:18	Col1:18.t13	word	the	G3588	Col1:18.12		
 Col1:18	Col1:18.t14	word	beginning	G746	Col1:18.13		
 Col1:18	Col1:18.t15	word	[and]	G4416	None		
 Col1:18	Col1:18.t16	word	firstborn	G4416	Col1:18.14		
 Col1:18	Col1:18.t17	word	from	G1537	Col1:18.15		
 Col1:18	Col1:18.t18	word	among	G1537	Col1:18.15		
-Col1:18	Col1:18.t19	word	the	G3588			Col1:18.04+Col1:18.06+Col1:18.08+Col1:18.12+Col1:18.16
+Col1:18	Col1:18.t19	word	the	G3588	Col1:18.16		
 Col1:18	Col1:18.t20	word	dead,	G3498	Col1:18.17		
 Col1:18	Col1:18.t21	word	so	G2443	Col1:18.18		
 Col1:18	Col1:18.t22	word	that	G2443	Col1:18.18		
@@ -435,7 +435,7 @@ Col1:20	Col1:20.t18	word	by	G1517	Col1:20.09
 Col1:20	Col1:20.t19	word	making	G1517	Col1:20.09		
 Col1:20	Col1:20.t20	word	peace	G1517	Col1:20.09		
 Col1:20	Col1:20.t21	word	through	G1223	Col1:20.10		
-Col1:20	Col1:20.t22	word	the	G3588			Col1:20.05+Col1:20.11+Col1:20.13+Col1:20.19+Col1:20.21+Col1:20.24+Col1:20.26
+Col1:20	Col1:20.t22	word	the	G3588	Col1:20.11		
 Col1:20	Col1:20.t23	word	blood	G129	Col1:20.12		
 Col1:20	Col1:20.t24	word	of	G3588	Col1:20.13		
 Col1:20	Col1:20.t25	word	His	G846	Col1:20.15		
@@ -492,10 +492,10 @@ Col1:23	Col1:23.t10	word	firm,	G1476	Col1:23.08
 Col1:23	Col1:23.t11	word	not	G3361	Col1:23.10		
 Col1:23	Col1:23.t12	word	moved	G3334	Col1:23.11		
 Col1:23	Col1:23.t13	word	from	G575	Col1:23.12		
-Col1:23	Col1:23.t14	word	the	G3588			Col1:23.04+Col1:23.13+Col1:23.15+Col1:23.19+Col1:23.23+Col1:23.25+Col1:23.27
+Col1:23	Col1:23.t14	word	the	G3588	Col1:23.13		
 Col1:23	Col1:23.t15	word	hope	G1680	Col1:23.14		
 Col1:23	Col1:23.t16	word	of	G3588	Col1:23.15		
-Col1:23	Col1:23.t17	word	the	G3588			Col1:23.04+Col1:23.13+Col1:23.15+Col1:23.19+Col1:23.23+Col1:23.25+Col1:23.27
+Col1:23	Col1:23.t17	word	the	G3588	Col1:23.15		
 Col1:23	Col1:23.t18	word	gospel	G2098	Col1:23.16		
 Col1:23	Col1:23.t19	word	you	G191	Col1:23.18		
 Col1:23	Col1:23.t20	word	heard,	G191	Col1:23.18		
@@ -552,14 +552,14 @@ Col1:24	Col1:24.t31	word	His	G846	Col1:24.24
 Col1:24	Col1:24.t32	word	body,	G4983	Col1:24.23		
 Col1:24	Col1:24.t33	word	which	G3739	Col1:24.25		
 Col1:24	Col1:24.t34	word	is	G1510	Col1:24.26		
-Col1:24	Col1:24.t35	word	the	G3588			Col1:24.04+Col1:24.11+Col1:24.13+Col1:24.15+Col1:24.18+Col1:24.22+Col1:24.27
+Col1:24	Col1:24.t35	word	the	G3588	Col1:24.27		
 Col1:24	Col1:24.t36	word	church.	G1577	Col1:24.28		
 Col1:25	Col1:25.t1	word	I	G1473	Col1:25.03		
 Col1:25	Col1:25.t2	word	became	G1096	Col1:25.02		
 Col1:25	Col1:25.t3	word	its	G3739	Col1:25.01		
 Col1:25	Col1:25.t4	word	servant	G1249	Col1:25.04		
 Col1:25	Col1:25.t5	word	by	G2596	Col1:25.05		
-Col1:25	Col1:25.t6	word	the	G3588			Col1:25.06+Col1:25.08+Col1:25.10+Col1:25.16+Col1:25.18
+Col1:25	Col1:25.t6	word	the	G3588	Col1:25.06		
 Col1:25	Col1:25.t7	word	commission	G3622	Col1:25.07		
 Col1:25	Col1:25.t8	word	God	G2316	Col1:25.09		
 Col1:25	Col1:25.t9	word	gave	G1325	Col1:25.11		
@@ -569,11 +569,11 @@ Col1:25	Col1:25.t12	word	fully	G4137	Col1:25.15
 Col1:25	Col1:25.t13	word	proclaim	G4137	Col1:25.15		
 Col1:25	Col1:25.t14	word	to	G1519	Col1:25.15		
 Col1:25	Col1:25.t15	word	you	G4771	Col1:25.14		
-Col1:25	Col1:25.t16	word	the	G3588			Col1:25.06+Col1:25.08+Col1:25.10+Col1:25.16+Col1:25.18
+Col1:25	Col1:25.t16	word	the	G3588	Col1:25.16		
 Col1:25	Col1:25.t17	word	word	G3056	Col1:25.17		
 Col1:25	Col1:25.t18	word	of	G2316	Col1:25.19		
 Col1:25	Col1:25.t19	word	God,	G2316	Col1:25.19		
-Col1:26	Col1:26.t1	word	the	G3588			Col1:26.01+Col1:26.03+Col1:26.06+Col1:26.10+Col1:26.15
+Col1:26	Col1:26.t1	word	the	G3588	Col1:26.01		
 Col1:26	Col1:26.t2	word	mystery	G3466	Col1:26.02		
 Col1:26	Col1:26.t3	word	that	G3588	Col1:26.03		
 Col1:26	Col1:26.t4	word	was	G613	Col1:26.04		
@@ -598,9 +598,9 @@ Col1:27	Col1:27.t6	word	to	G1107	Col1:27.05
 Col1:27	Col1:27.t7	word	make	G1107	Col1:27.05		
 Col1:27	Col1:27.t8	word	known	G1107	Col1:27.05		
 Col1:27	Col1:27.t9	word	among	G1722	Col1:27.14		
-Col1:27	Col1:27.t10	word	the	G3588			Col1:27.03+Col1:27.07+Col1:27.09+Col1:27.11+Col1:27.15+Col1:27.22+Col1:27.24
+Col1:27	Col1:27.t10	word	the	G3588	Col1:27.15		
 Col1:27	Col1:27.t11	word	Gentiles	G1484	Col1:27.16		
-Col1:27	Col1:27.t12	word	the	G3588			Col1:27.03+Col1:27.07+Col1:27.09+Col1:27.11+Col1:27.15+Col1:27.22+Col1:27.24
+Col1:27	Col1:27.t12	word	the	G3588	Col1:27.09		
 Col1:27	Col1:27.t13	word	glorious	G1391	Col1:27.10		
 Col1:27	Col1:27.t14	word	riches	G4149	Col1:27.08		
 Col1:27	Col1:27.t15	word	of	G3778	Col1:27.13		
@@ -611,7 +611,7 @@ Col1:27	Col1:27.t19	word	is	G1510	Col1:27.18
 Col1:27	Col1:27.t20	word	Christ	G5547	Col1:27.19		
 Col1:27	Col1:27.t21	word	in	G1722	Col1:27.20		
 Col1:27	Col1:27.t22	word	you,	G4771	Col1:27.21		
-Col1:27	Col1:27.t23	word	the	G3588			Col1:27.03+Col1:27.07+Col1:27.09+Col1:27.11+Col1:27.15+Col1:27.22+Col1:27.24
+Col1:27	Col1:27.t23	word	the	G3588	Col1:27.22		
 Col1:27	Col1:27.t24	word	hope	G1680	Col1:27.23		
 Col1:27	Col1:27.t25	word	of	G3588	Col1:27.24		
 Col1:27	Col1:27.t26	word	glory.	G1391	Col1:27.25		

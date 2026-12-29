@@ -28,7 +28,7 @@ Act13:1	Act13:1.t26	word	brought	G4939	Act13:1.30
 Act13:1	Act13:1.t27	word	up	G4939	Act13:1.30		
 Act13:1	Act13:1.t28	word	with	G4939	Act13:1.30		
 Act13:1	Act13:1.t29	word	Herod	G2264	Act13:1.27		
-Act13:1	Act13:1.t30	word	the	G3588			Act13:1.07+Act13:1.13+Act13:1.18+Act13:1.23+Act13:1.28
+Act13:1	Act13:1.t30	word	the	G3588	Act13:1.28		
 Act13:1	Act13:1.t31	word	tetrarch),	G5076	Act13:1.29		
 Act13:1	Act13:1.t32	word	and	G2532	Act13:1.31		
 Act13:1	Act13:1.t33	word	Saul.	G4569	Act13:1.32		
@@ -36,11 +36,11 @@ Act13:2	Act13:2.t1	word	[While]	G1161	None
 Act13:2	Act13:2.t2	word	they	G846	Act13:2.03		
 Act13:2	Act13:2.t3	word	were	G3008	Act13:2.01		
 Act13:2	Act13:2.t4	word	worshiping	G3008	Act13:2.01		
-Act13:2	Act13:2.t5	word	the	G3588			Act13:2.04+Act13:2.09+Act13:2.11+Act13:2.16+Act13:2.20+Act13:2.23
+Act13:2	Act13:2.t5	word	the	G3588	Act13:2.04		
 Act13:2	Act13:2.t6	word	Lord	G2962	Act13:2.05		
 Act13:2	Act13:2.t7	word	and	G2532	Act13:2.06		
 Act13:2	Act13:2.t8	word	fasting,	G3522	Act13:2.07		
-Act13:2	Act13:2.t9	word	the	G3588			Act13:2.04+Act13:2.09+Act13:2.11+Act13:2.16+Act13:2.20+Act13:2.23
+Act13:2	Act13:2.t9	word	the	G3588	Act13:2.11		
 Act13:2	Act13:2.t10	word	Holy	G40	Act13:2.12		
 Act13:2	Act13:2.t11	word	Spirit	G4151	Act13:2.10		
 Act13:2	Act13:2.t12	word	said,	G2036	Act13:2.08		
@@ -52,7 +52,7 @@ Act13:2	Act13:2.t17	word	Barnabas	G921	Act13:2.18
 Act13:2	Act13:2.t18	word	and	G2532	Act13:2.19		
 Act13:2	Act13:2.t19	word	Saul	G4569	Act13:2.21		
 Act13:2	Act13:2.t20	word	for	G1519	Act13:2.22		
-Act13:2	Act13:2.t21	word	the	G3588			Act13:2.04+Act13:2.09+Act13:2.11+Act13:2.16+Act13:2.20+Act13:2.23
+Act13:2	Act13:2.t21	word	the	G3588	Act13:2.23		
 Act13:2	Act13:2.t22	word	work	G2041	Act13:2.24		
 Act13:2	Act13:2.t23	word	to	G3739	Act13:2.25		
 Act13:2	Act13:2.t24	word	which	G3739	Act13:2.25		
@@ -86,7 +86,7 @@ Act13:4	Act13:4.t6	word	Saul],	G846	None
 Act13:4	Act13:4.t7	word	sent	G1599	Act13:4.04		
 Act13:4	Act13:4.t8	word	forth	G1599	Act13:4.04		
 Act13:4	Act13:4.t9	word	by	G5259	Act13:4.05		
-Act13:4	Act13:4.t10	word	the	G3588			Act13:4.06+Act13:4.08+Act13:4.12+Act13:4.18
+Act13:4	Act13:4.t10	word	the	G3588	Act13:4.06		
 Act13:4	Act13:4.t11	word	Holy	G40	Act13:4.07		
 Act13:4	Act13:4.t12	word	Spirit,	G4151	Act13:4.09		
 Act13:4	Act13:4.t13	word	went	G2718	Act13:4.10		
@@ -106,12 +106,12 @@ Act13:5	Act13:5.t4	word	at	G1722	Act13:5.03
 Act13:5	Act13:5.t5	word	Salamis,	G4529	Act13:5.04		
 Act13:5	Act13:5.t6	word	they	G2605	Act13:5.05		
 Act13:5	Act13:5.t7	word	proclaimed	G2605	Act13:5.05		
-Act13:5	Act13:5.t8	word	the	G3588			Act13:5.06+Act13:5.08+Act13:5.11+Act13:5.13
+Act13:5	Act13:5.t8	word	the	G3588	Act13:5.06		
 Act13:5	Act13:5.t9	word	word	G3056	Act13:5.07		
 Act13:5	Act13:5.t10	word	of	G2316	Act13:5.09		
 Act13:5	Act13:5.t11	word	God	G2316	Act13:5.09		
 Act13:5	Act13:5.t12	word	in	G1722	Act13:5.10		
-Act13:5	Act13:5.t13	word	the	G3588			Act13:5.06+Act13:5.08+Act13:5.11+Act13:5.13
+Act13:5	Act13:5.t13	word	the	G3588	Act13:5.13		
 Act13:5	Act13:5.t14	word	Jewish	G2453	Act13:5.14		
 Act13:5	Act13:5.t15	word	synagogues.	G4864	Act13:5.12		
 Act13:5	Act13:5.t16	word	And	G1161	Act13:5.16		
@@ -147,7 +147,7 @@ Act13:6	Act13:6.t22	word	Bar-Jesus,	G919	Act13:6.16
 Act13:7	Act13:7.t1	word	an	G4862			Act13:7.04+Act13:7.17+Act13:7.19
 Act13:7	Act13:7.t2	word	attendant	G4862	Act13:7.03		
 Act13:7	Act13:7.t3	word	of	G3588	Act13:7.04		
-Act13:7	Act13:7.t4	word	the	G3588			Act13:7.04+Act13:7.17+Act13:7.19
+Act13:7	Act13:7.t4	word	the	G3588	Act13:7.04		
 Act13:7	Act13:7.t5	word	proconsul,	G446	Act13:7.05		
 Act13:7	Act13:7.t6	word	Sergius	G4588	Act13:7.06		
 Act13:7	Act13:7.t7	word	Paulus.	G3972	Act13:7.07		
@@ -166,13 +166,13 @@ Act13:7	Act13:7.t19	word	he	G1934	Act13:7.15
 Act13:7	Act13:7.t20	word	wanted	G1934	Act13:7.15		
 Act13:7	Act13:7.t21	word	to	G191	Act13:7.16		
 Act13:7	Act13:7.t22	word	hear	G191	Act13:7.16		
-Act13:7	Act13:7.t23	word	the	G3588			Act13:7.04+Act13:7.17+Act13:7.19
+Act13:7	Act13:7.t23	word	the	G3588	Act13:7.17		
 Act13:7	Act13:7.t24	word	word	G3056	Act13:7.18		
 Act13:7	Act13:7.t25	word	of	G2316	Act13:7.20		
 Act13:7	Act13:7.t26	word	God.	G2316	Act13:7.20		
 Act13:8	Act13:8.t1	word	But	G1161	Act13:8.02		
 Act13:8	Act13:8.t2	word	Elymas	G1681	Act13:8.04		
-Act13:8	Act13:8.t3	word	the	G3588			Act13:8.05+Act13:8.10+Act13:8.15+Act13:8.18
+Act13:8	Act13:8.t3	word	the	G3588	Act13:8.05		
 Act13:8	Act13:8.t4	word	sorcerer	G3097	Act13:8.06		
 Act13:8	Act13:8.t5	word	(for	G1063	Act13:8.08		
 Act13:8	Act13:8.t6	word	that	G3779	Act13:8.07		
@@ -187,10 +187,10 @@ Act13:8	Act13:8.t14	word	[and]	G2212	None
 Act13:8	Act13:8.t15	word	tried	G2212	Act13:8.13		
 Act13:8	Act13:8.t16	word	to	G1294	Act13:8.14		
 Act13:8	Act13:8.t17	word	turn	G1294	Act13:8.14		
-Act13:8	Act13:8.t18	word	the	G3588			Act13:8.05+Act13:8.10+Act13:8.15+Act13:8.18
+Act13:8	Act13:8.t18	word	the	G3588	Act13:8.15		
 Act13:8	Act13:8.t19	word	proconsul	G446	Act13:8.16		
 Act13:8	Act13:8.t20	word	from	G575	Act13:8.17		
-Act13:8	Act13:8.t21	word	the	G3588			Act13:8.05+Act13:8.10+Act13:8.15+Act13:8.18
+Act13:8	Act13:8.t21	word	the	G3588	Act13:8.18		
 Act13:8	Act13:8.t22	word	faith.	G4102	Act13:8.19		
 Act13:9	Act13:9.t1	Paragraph Start					
 Act13:9	Act13:9.t2	word	Then	G1161	Act13:9.02		
@@ -236,18 +236,18 @@ Act13:10	Act13:10.t24	word	you	G3973	Act13:10.15
 Act13:10	Act13:10.t25	word	never	G3973	Act13:10.15		
 Act13:10	Act13:10.t26	word	stop	G3973	Act13:10.15		
 Act13:10	Act13:10.t27	word	perverting	G1294	Act13:10.16		
-Act13:10	Act13:10.t28	word	the	G3588			Act13:10.17+Act13:10.19+Act13:10.21
+Act13:10	Act13:10.t28	word	the	G3588	Act13:10.21		
 Act13:10	Act13:10.t29	word	straight	G2117	Act13:10.22		
 Act13:10	Act13:10.t30	word	ways	G3598	Act13:10.18		
 Act13:10	Act13:10.t31	word	of	G3588	Act13:10.19		
-Act13:10	Act13:10.t32	word	the	G3588			Act13:10.17+Act13:10.19+Act13:10.21
+Act13:10	Act13:10.t32	word	the	G3588	Act13:10.19		
 Act13:10	Act13:10.t33	word	Lord?	G2962	Act13:10.20		
 Act13:11	Act13:11.t1	word	Now	G3568	Act13:11.02		
 Act13:11	Act13:11.t2	word	look,	G2400	Act13:11.03		
 Act13:11	Act13:11.t3	word	[the]	G5495	None		
 Act13:11	Act13:11.t4	word	hand	G5495	Act13:11.04		
 Act13:11	Act13:11.t5	word	of	G2962	Act13:11.06		
-Act13:11	Act13:11.t6	word	the	G2962			Act13:11.05+Act13:11.14
+Act13:11	Act13:11.t6	word	the	G2962	Act13:11.05		
 Act13:11	Act13:11.t7	word	Lord	G2962	Act13:11.06		
 Act13:11	Act13:11.t8	word	[is]	G1909	None		
 Act13:11	Act13:11.t9	word	against	G1909	Act13:11.07		
@@ -264,10 +264,10 @@ Act13:11	Act13:11.t19	word	[and]	G5185	None
 Act13:11	Act13:11.t20	word	unable	G991	Act13:11.13		
 Act13:11	Act13:11.t21	word	to	G991	Act13:11.13		
 Act13:11	Act13:11.t22	word	see	G991	Act13:11.13		
-Act13:11	Act13:11.t23	word	the	G3588			Act13:11.05+Act13:11.14
+Act13:11	Act13:11.t23	word	the	G3588	Act13:11.14		
 Act13:11	Act13:11.t24	word	light	G2246	Act13:11.15		
 Act13:11	Act13:11.t25	word	of	G2246	Act13:11.15		
-Act13:11	Act13:11.t26	word	the	G2246			Act13:11.05+Act13:11.14
+Act13:11	Act13:11.t26	word	the	G2246	Act13:11.14		
 Act13:11	Act13:11.t27	word	sun.”	G2246	Act13:11.15		
 Act13:11	Act13:11.t28	word	Immediately	G3916	Act13:11.18		
 Act13:11	Act13:11.t29	word	mist	G887	Act13:11.23		
@@ -290,7 +290,7 @@ Act13:11	Act13:11.t45	word	the	G5497			Act13:11.05+Act13:11.14
 Act13:11	Act13:11.t46	word	hand.	G5497	Act13:11.29		
 Act13:12	Act13:12.t1	Paragraph Start					
 Act13:12	Act13:12.t2	word	[When]	G5119	None		
-Act13:12	Act13:12.t3	word	the	G3588			Act13:12.03+Act13:12.05+Act13:12.10+Act13:12.12
+Act13:12	Act13:12.t3	word	the	G3588	Act13:12.03		
 Act13:12	Act13:12.t4	word	proconsul	G446	Act13:12.04		
 Act13:12	Act13:12.t5	word	saw	G3708	Act13:12.02		
 Act13:12	Act13:12.t6	word	what	G3588	Act13:12.05		
@@ -303,10 +303,10 @@ Act13:12	Act13:12.t12	word	he	G1605	Act13:12.08
 Act13:12	Act13:12.t13	word	was	G1605	Act13:12.08		
 Act13:12	Act13:12.t14	word	astonished	G1605	Act13:12.08		
 Act13:12	Act13:12.t15	word	at	G1909	Act13:12.09		
-Act13:12	Act13:12.t16	word	the	G3588			Act13:12.03+Act13:12.05+Act13:12.10+Act13:12.12
+Act13:12	Act13:12.t16	word	the	G3588	Act13:12.10		
 Act13:12	Act13:12.t17	word	teaching	G1322	Act13:12.11		
 Act13:12	Act13:12.t18	word	about	G3588	Act13:12.12		
-Act13:12	Act13:12.t19	word	the	G3588			Act13:12.03+Act13:12.05+Act13:12.10+Act13:12.12
+Act13:12	Act13:12.t19	word	the	G3588	Act13:12.12		
 Act13:12	Act13:12.t20	word	Lord.	G2962	Act13:12.13		
 Act13:13	Act13:13.t1	Heading	In Pisidian Antioch				
 Act13:13	Act13:13.t2	Paragraph Start					
@@ -344,24 +344,24 @@ Act13:14	Act13:14.t9	word	Antioch,	G490	Act13:14.09
 Act13:14	Act13:14.t10	word	where	G2532	Act13:14.12		
 Act13:14	Act13:14.t11	word	they	G1525	Act13:14.21		
 Act13:14	Act13:14.t12	word	entered	G1525	Act13:14.13		
-Act13:14	Act13:14.t13	word	the	G3588			Act13:14.05+Act13:14.10+Act13:14.15+Act13:14.17+Act13:14.19
+Act13:14	Act13:14.t13	word	the	G3588	Act13:14.15		
 Act13:14	Act13:14.t14	word	synagogue	G4864	Act13:14.16		
 Act13:14	Act13:14.t15	word	on	G3588	Act13:14.17		
-Act13:14	Act13:14.t16	word	the	G3588			Act13:14.05+Act13:14.10+Act13:14.15+Act13:14.17+Act13:14.19
+Act13:14	Act13:14.t16	word	the	G3588	Act13:14.19		
 Act13:14	Act13:14.t17	word	Sabbath	G4521	Act13:14.20		
 Act13:14	Act13:14.t18	word	[and]	G2523	None		
 Act13:14	Act13:14.t19	word	sat	G2523	Act13:14.21		
 Act13:14	Act13:14.t20	word	down.	G2523	Act13:14.21		
 Act13:15	Act13:15.t1	word	After	G3326	Act13:15.01		
-Act13:15	Act13:15.t2	word	the	G3588			Act13:15.03+Act13:15.05+Act13:15.08+Act13:15.11+Act13:15.26
+Act13:15	Act13:15.t2	word	the	G3588	Act13:15.03		
 Act13:15	Act13:15.t3	word	reading	G320	Act13:15.04		
 Act13:15	Act13:15.t4	word	from	G3588	Act13:15.03		
-Act13:15	Act13:15.t5	word	the	G3588			Act13:15.03+Act13:15.05+Act13:15.08+Act13:15.11+Act13:15.26
+Act13:15	Act13:15.t5	word	the	G3588	Act13:15.05		
 Act13:15	Act13:15.t6	word	Law	G3551	Act13:15.06		
 Act13:15	Act13:15.t7	word	and	G2532	Act13:15.07		
-Act13:15	Act13:15.t8	word	the	G3588			Act13:15.03+Act13:15.05+Act13:15.08+Act13:15.11+Act13:15.26
+Act13:15	Act13:15.t8	word	the	G3588	Act13:15.08		
 Act13:15	Act13:15.t9	word	Prophets,	G4396	Act13:15.09		
-Act13:15	Act13:15.t10	word	the	G3588			Act13:15.03+Act13:15.05+Act13:15.08+Act13:15.11+Act13:15.26
+Act13:15	Act13:15.t10	word	the	G3588	Act13:15.11		
 Act13:15	Act13:15.t11	word	synagogue	G752	Act13:15.12		
 Act13:15	Act13:15.t12	word	leaders	G752	Act13:15.12		
 Act13:15	Act13:15.t13	word	sent	G649	Act13:15.10		
@@ -377,7 +377,7 @@ Act13:15	Act13:15.t22	word	word	G3056	Act13:15.23
 Act13:15	Act13:15.t23	word	of	G3874	Act13:15.24		
 Act13:15	Act13:15.t24	word	encouragement	G3874	Act13:15.24		
 Act13:15	Act13:15.t25	word	for	G4314	Act13:15.25		
-Act13:15	Act13:15.t26	word	the	G3588			Act13:15.03+Act13:15.05+Act13:15.08+Act13:15.11+Act13:15.26
+Act13:15	Act13:15.t26	word	the	G3588	Act13:15.26		
 Act13:15	Act13:15.t27	word	people,	G2992	Act13:15.27		
 Act13:15	Act13:15.t28	word	please	G3004	Act13:15.15		
 Act13:15	Act13:15.t29	word	speak.”	G3004	Act13:15.15		
@@ -405,10 +405,10 @@ Act13:16	Act13:16.t21	word	God,	G2316	Act13:16.15
 Act13:16	Act13:16.t22	word	listen	G191	Act13:16.16		
 Act13:16	Act13:16.t23	word	[to	G191	None		
 Act13:16	Act13:16.t24	word	me]!	G191	None		
-Act13:17	Act13:17.t1	word	The	G3588			Act13:17.01+Act13:17.03+Act13:17.08+Act13:17.12+Act13:17.16
+Act13:17	Act13:17.t1	word	The	G3588	Act13:17.01		
 Act13:17	Act13:17.t2	word	God	G2316	Act13:17.02		
 Act13:17	Act13:17.t3	word	of	G3778	Act13:17.05		
-Act13:17	Act13:17.t4	word	the	G3588			Act13:17.01+Act13:17.03+Act13:17.08+Act13:17.12+Act13:17.16
+Act13:17	Act13:17.t4	word	the	G3588	Act13:17.03		
 Act13:17	Act13:17.t5	word	people	G2992	Act13:17.04		
 Act13:17	Act13:17.t6	word	of	G2474	Act13:17.06		
 Act13:17	Act13:17.t7	word	Israel	G2474	Act13:17.06		
@@ -448,7 +448,7 @@ Act13:18	Act13:18.t6	word	about	G5613	Act13:18.02
 Act13:18	Act13:18.t7	word	forty	G5063	Act13:18.03		
 Act13:18	Act13:18.t8	word	years	G5063	Act13:18.03		
 Act13:18	Act13:18.t9	word	in	G1722	Act13:18.07		
-Act13:18	Act13:18.t10	word	the	G3588			Act13:18.08
+Act13:18	Act13:18.t10	word	the	G3588	Act13:18.08		
 Act13:18	Act13:18.t11	word	wilderness.	G2048	Act13:18.09		
 Act13:19	Act13:19.t1	word	And	G2532	Act13:19.01		
 Act13:19	Act13:19.t2	word	having	G2507	Act13:19.02		
@@ -485,7 +485,7 @@ Act13:20	Act13:20.t15	word	the	G2193			Act13:20.13
 Act13:20	Act13:20.t16	word	time	G2193	Act13:20.11		
 Act13:20	Act13:20.t17	word	of	G4545	Act13:20.12		
 Act13:20	Act13:20.t18	word	Samuel	G4545	Act13:20.12		
-Act13:20	Act13:20.t19	word	the	G3588			Act13:20.13
+Act13:20	Act13:20.t19	word	the	G3588	Act13:20.13		
 Act13:20	Act13:20.t20	word	prophet.	G4396	Act13:20.14		
 Act13:21	Act13:21.t1	word	Then	G2547	Act13:21.01		
 Act13:21	Act13:21.t2	word	[the	G154	None		
@@ -550,7 +550,7 @@ Act13:22	Act13:22.t36	word	entirety.’	G3956	Act13:22.26
 Act13:22	Act13:22.t37	Footnotes	See 1 Samuel 13:14.				
 Act13:23	Act13:23.t1	Paragraph Start					
 Act13:23	Act13:23.t2	word	From	G575	Act13:23.04		
-Act13:23	Act13:23.t3	word	the	G3588			Act13:23.02+Act13:23.05+Act13:23.10
+Act13:23	Act13:23.t3	word	the	G3588	Act13:23.05		
 Act13:23	Act13:23.t4	word	descendants	G4690	Act13:23.06		
 Act13:23	Act13:23.t5	word	of	G3778	Act13:23.01		
 Act13:23	Act13:23.t6	word	this	G3778	Act13:23.01		
@@ -567,7 +567,7 @@ Act13:23	Act13:23.t16	word	as	G2596	Act13:23.07
 Act13:23	Act13:23.t17	word	He	G1860	Act13:23.08		
 Act13:23	Act13:23.t18	word	promised.	G1860	Act13:23.08		
 Act13:24	Act13:24.t1	word	Before	G4253	Act13:24.03		
-Act13:24	Act13:24.t2	word	the	G3588			Act13:24.05+Act13:24.11
+Act13:24	Act13:24.t2	word	the	G3588	Act13:24.05		
 Act13:24	Act13:24.t3	word	arrival	G1529	Act13:24.06		
 Act13:24	Act13:24.t4	word	of	G846	Act13:24.05		
 Act13:24	Act13:24.t5	word	[Jesus],	G846	None		
@@ -579,7 +579,7 @@ Act13:24	Act13:24.t10	word	of	G3341	Act13:24.07
 Act13:24	Act13:24.t11	word	repentance	G3341	Act13:24.09		
 Act13:24	Act13:24.t12	word	to	G3956	Act13:24.10		
 Act13:24	Act13:24.t13	word	all	G3956	Act13:24.10		
-Act13:24	Act13:24.t14	word	the	G3588			Act13:24.05+Act13:24.11
+Act13:24	Act13:24.t14	word	the	G3588	Act13:24.11		
 Act13:24	Act13:24.t15	word	people	G2992	Act13:24.12		
 Act13:24	Act13:24.t16	word	of	G2474	Act13:24.13		
 Act13:24	Act13:24.t17	word	Israel.	G2474	Act13:24.13		
@@ -658,10 +658,10 @@ Act13:27	Act13:27.t14	word	condemning	G2919	Act13:27.22
 Act13:27	Act13:27.t15	word	[Him]	G2919	None		
 Act13:27	Act13:27.t16	word	they	G4137	Act13:27.23		
 Act13:27	Act13:27.t17	word	fulfilled	G4137	Act13:27.23		
-Act13:27	Act13:27.t18	word	the	G3588			Act13:27.01+Act13:27.07+Act13:27.13+Act13:27.15+Act13:27.17
+Act13:27	Act13:27.t18	word	the	G3588	Act13:27.13		
 Act13:27	Act13:27.t19	word	words	G5456	Act13:27.14		
 Act13:27	Act13:27.t20	word	of	G3588	Act13:27.15		
-Act13:27	Act13:27.t21	word	the	G3588			Act13:27.01+Act13:27.07+Act13:27.13+Act13:27.15+Act13:27.17
+Act13:27	Act13:27.t21	word	the	G3588	Act13:27.15		
 Act13:27	Act13:27.t22	word	prophets	G4396	Act13:27.16		
 Act13:27	Act13:27.t23	word	that	G3588	Act13:27.17		
 Act13:27	Act13:27.t24	word	are	G314	Act13:27.21		
@@ -702,7 +702,7 @@ Act13:29	Act13:29.t14	word	took	G2507	Act13:29.09
 Act13:29	Act13:29.t15	word	[Him]	G2507	None		
 Act13:29	Act13:29.t16	word	down	G2507	Act13:29.09		
 Act13:29	Act13:29.t17	word	from	G575	Act13:29.10		
-Act13:29	Act13:29.t18	word	the	G3588			Act13:29.05+Act13:29.11
+Act13:29	Act13:29.t18	word	the	G3588	Act13:29.11		
 Act13:29	Act13:29.t19	word	tree	G3586	Act13:29.12		
 Act13:29	Act13:29.t20	word	[and]	G5087	None		
 Act13:29	Act13:29.t21	word	laid	G5087	Act13:29.13		
@@ -773,7 +773,7 @@ Act13:33	Act13:33.t13	word	it	G1125	Act13:33.17
 Act13:33	Act13:33.t14	word	is	G1125	Act13:33.17		
 Act13:33	Act13:33.t15	word	written	G1125	Act13:33.17		
 Act13:33	Act13:33.t16	word	in	G1722	Act13:33.14		
-Act13:33	Act13:33.t17	word	the	G3588			Act13:33.03+Act13:33.06+Act13:33.15+Act13:33.18
+Act13:33	Act13:33.t17	word	the	G3588	Act13:33.18		
 Act13:33	Act13:33.t18	word	second	G1208	Act13:33.19		
 Act13:33	Act13:33.t19	word	Psalm:	G5568	Act13:33.16		
 Act13:33	Act13:33.t20	Paragraph Start					
@@ -811,7 +811,7 @@ Act13:34	Act13:34.t19	word	‘I	G1325	Act13:34.15
 Act13:34	Act13:34.t20	word	will	G1325	Act13:34.15		
 Act13:34	Act13:34.t21	word	give	G1325	Act13:34.15		
 Act13:34	Act13:34.t22	word	you	G4771	Act13:34.16		
-Act13:34	Act13:34.t23	word	the	G3588			Act13:34.17+Act13:34.20
+Act13:34	Act13:34.t23	word	the	G3588	Act13:34.17		
 Act13:34	Act13:34.t24	word	holy	G3741	Act13:34.18		
 Act13:34	Act13:34.t25	word	[and]	G3741	None		
 Act13:34	Act13:34.t26	word	sure	G4103	Act13:34.21		
@@ -926,7 +926,7 @@ Act13:40	Act13:40.t5	word	what	G2046	Act13:40.08
 Act13:40	Act13:40.t6	word	was	G2046	Act13:40.08		
 Act13:40	Act13:40.t7	word	spoken	G2046	Act13:40.08		
 Act13:40	Act13:40.t8	word	by	G1722	Act13:40.09		
-Act13:40	Act13:40.t9	word	the	G3588			Act13:40.07+Act13:40.10
+Act13:40	Act13:40.t9	word	the	G3588	Act13:40.10		
 Act13:40	Act13:40.t10	word	prophets	G4396	Act13:40.11		
 Act13:40	Act13:40.t11	word	does	G1904	Act13:40.04		
 Act13:40	Act13:40.t12	word	not	G1904	Act13:40.04		
@@ -984,17 +984,17 @@ Act13:42	Act13:42.t17	word	continue	G2980	Act13:42.16
 Act13:42	Act13:42.t18	word	this	G3778	Act13:42.20		
 Act13:42	Act13:42.t19	word	message	G4487	Act13:42.19		
 Act13:42	Act13:42.t20	word	on	G1519	Act13:42.12		
-Act13:42	Act13:42.t21	word	the	G3588			Act13:42.05+Act13:42.07+Act13:42.10+Act13:42.13+Act13:42.18
+Act13:42	Act13:42.t21	word	the	G3588	Act13:42.13		
 Act13:42	Act13:42.t22	word	next	G3342	Act13:42.14		
 Act13:42	Act13:42.t23	word	Sabbath.	G4521	Act13:42.15		
 Act13:43	Act13:43.t1	word	[After]	G1161	None		
-Act13:43	Act13:43.t2	word	the	G3588			Act13:43.03+Act13:43.07+Act13:43.10+Act13:43.13+Act13:43.16+Act13:43.24+Act13:43.26
+Act13:43	Act13:43.t2	word	the	G3588	Act13:43.03		
 Act13:43	Act13:43.t3	word	synagogue	G4864	Act13:43.04		
 Act13:43	Act13:43.t4	word	was	G3089	Act13:43.01		
 Act13:43	Act13:43.t5	word	dismissed,	G3089	Act13:43.01		
 Act13:43	Act13:43.t6	word	many	G4183	Act13:43.06		
 Act13:43	Act13:43.t7	word	of	G3588	Act13:43.07		
-Act13:43	Act13:43.t8	word	the	G3588			Act13:43.03+Act13:43.07+Act13:43.10+Act13:43.13+Act13:43.16+Act13:43.24+Act13:43.26
+Act13:43	Act13:43.t8	word	the	G3588	Act13:43.07		
 Act13:43	Act13:43.t9	word	Jews	G2453	Act13:43.08		
 Act13:43	Act13:43.t10	word	and	G2532	Act13:43.09		
 Act13:43	Act13:43.t11	word	devout	G4576	Act13:43.11		
@@ -1015,7 +1015,7 @@ Act13:43	Act13:43.t25	word	them	G846	Act13:43.22
 Act13:43	Act13:43.t26	word	to	G4357	Act13:43.23		
 Act13:43	Act13:43.t27	word	continue	G4357	Act13:43.23		
 Act13:43	Act13:43.t28	word	in	G3588	Act13:43.24		
-Act13:43	Act13:43.t29	word	the	G3588			Act13:43.03+Act13:43.07+Act13:43.10+Act13:43.13+Act13:43.16+Act13:43.24+Act13:43.26
+Act13:43	Act13:43.t29	word	the	G3588	Act13:43.24		
 Act13:43	Act13:43.t30	word	grace	G5485	Act13:43.25		
 Act13:43	Act13:43.t31	word	of	G2316	Act13:43.27		
 Act13:43	Act13:43.t32	word	God.	G2316	Act13:43.27		
@@ -1031,17 +1031,17 @@ Act13:44	Act13:44.t9	word	city	G4172	Act13:44.08
 Act13:44	Act13:44.t10	word	gathered	G4863	Act13:44.09		
 Act13:44	Act13:44.t11	word	to	G191	Act13:44.10		
 Act13:44	Act13:44.t12	word	hear	G191	Act13:44.10		
-Act13:44	Act13:44.t13	word	the	G3588			Act13:44.01+Act13:44.07+Act13:44.11+Act13:44.13
+Act13:44	Act13:44.t13	word	the	G3588	Act13:44.11		
 Act13:44	Act13:44.t14	word	word	G3056	Act13:44.12		
 Act13:44	Act13:44.t15	word	of	G2962	Act13:44.14		
 Act13:44	Act13:44.t16	word	[the]	G2962	None		
 Act13:44	Act13:44.t17	word	Lord.	G2962	Act13:44.14		
 Act13:45	Act13:45.t1	word	But	G1161	Act13:45.02		
 Act13:45	Act13:45.t2	word	[when]	G1161	None		
-Act13:45	Act13:45.t3	word	the	G3588			Act13:45.03+Act13:45.05+Act13:45.11+Act13:45.13
+Act13:45	Act13:45.t3	word	the	G3588	Act13:45.03		
 Act13:45	Act13:45.t4	word	Jews	G2453	Act13:45.04		
 Act13:45	Act13:45.t5	word	saw	G3708			
-Act13:45	Act13:45.t6	word	the	G3588			Act13:45.03+Act13:45.05+Act13:45.11+Act13:45.13
+Act13:45	Act13:45.t6	word	the	G3588	Act13:45.05		
 Act13:45	Act13:45.t7	word	crowds,	G3793	Act13:45.06		
 Act13:45	Act13:45.t8	word	they	G4130	Act13:45.07		
 Act13:45	Act13:45.t9	word	were	G4130	Act13:45.07		
@@ -1069,7 +1069,7 @@ Act13:46	Act13:46.t10	word	was	G1510	Act13:46.10
 Act13:46	Act13:46.t11	word	necessary	G316	Act13:46.11		
 Act13:46	Act13:46.t12	word	to	G2980	Act13:46.32		
 Act13:46	Act13:46.t13	word	speak	G2980	Act13:46.13		
-Act13:46	Act13:46.t14	word	the	G3588			Act13:46.03+Act13:46.06+Act13:46.14+Act13:46.16+Act13:46.27+Act13:46.33
+Act13:46	Act13:46.t14	word	the	G3588	Act13:46.14		
 Act13:46	Act13:46.t15	word	word	G3056	Act13:46.15		
 Act13:46	Act13:46.t16	word	of	G2316	Act13:46.17		
 Act13:46	Act13:46.t17	word	God	G2316	Act13:46.17		
@@ -1094,13 +1094,13 @@ Act13:46	Act13:46.t35	word	we	G4762	Act13:46.31
 Act13:46	Act13:46.t36	word	now	G4762	Act13:46.31		
 Act13:46	Act13:46.t37	word	turn	G4762	Act13:46.31		
 Act13:46	Act13:46.t38	word	to	G1519	Act13:46.32		
-Act13:46	Act13:46.t39	word	the	G3588			Act13:46.03+Act13:46.06+Act13:46.14+Act13:46.16+Act13:46.27+Act13:46.33
+Act13:46	Act13:46.t39	word	the	G3588	Act13:46.33		
 Act13:46	Act13:46.t40	word	Gentiles.	G1484	Act13:46.34		
 Act13:47	Act13:47.t1	word	For	G1063	Act13:47.02		
 Act13:47	Act13:47.t2	word	this	G3779	Act13:47.01		
 Act13:47	Act13:47.t3	word	is	G3779	Act13:47.01		
 Act13:47	Act13:47.t4	word	what	G3779	Act13:47.01		
-Act13:47	Act13:47.t5	word	the	G3588			Act13:47.05+Act13:47.12+Act13:47.19
+Act13:47	Act13:47.t5	word	the	G3588	Act13:47.05		
 Act13:47	Act13:47.t6	word	Lord	G2962	Act13:47.06		
 Act13:47	Act13:47.t7	word	has	G1781	Act13:47.03		
 Act13:47	Act13:47.t8	word	commanded	G1781	Act13:47.03		
@@ -1123,12 +1123,12 @@ Act13:47	Act13:47.t24	word	to	G2193	Act13:47.13
 Act13:47	Act13:47.t25	word	[the]	G2078	None		
 Act13:47	Act13:47.t26	word	ends	G2078	Act13:47.18		
 Act13:47	Act13:47.t27	word	of	G3588	Act13:47.11		
-Act13:47	Act13:47.t28	word	the	G3588			Act13:47.05+Act13:47.12+Act13:47.19
+Act13:47	Act13:47.t28	word	the	G3588	Act13:47.19		
 Act13:47	Act13:47.t29	word	earth.’”	G1093	Act13:47.20		
 Act13:47	Act13:47.t30	Footnotes	Isaiah 49:6				
 Act13:48	Act13:48.t1	Paragraph Start					
 Act13:48	Act13:48.t2	word	[When]	G1161	None		
-Act13:48	Act13:48.t3	word	the	G3588			Act13:48.03+Act13:48.08+Act13:48.10
+Act13:48	Act13:48.t3	word	the	G3588	Act13:48.03		
 Act13:48	Act13:48.t4	word	Gentiles	G1484	Act13:48.04		
 Act13:48	Act13:48.t5	word	heard	G191	Act13:48.01		
 Act13:48	Act13:48.t6	word	[this],	G191	None		
@@ -1136,10 +1136,10 @@ Act13:48	Act13:48.t7	word	they	G5463	Act13:48.07
 Act13:48	Act13:48.t8	word	rejoiced	G5463	Act13:48.05		
 Act13:48	Act13:48.t9	word	and	G2532	Act13:48.06		
 Act13:48	Act13:48.t10	word	glorified	G1392	Act13:48.07		
-Act13:48	Act13:48.t11	word	the	G3588			Act13:48.03+Act13:48.08+Act13:48.10
+Act13:48	Act13:48.t11	word	the	G3588	Act13:48.08		
 Act13:48	Act13:48.t12	word	word	G3056	Act13:48.09		
 Act13:48	Act13:48.t13	word	of	G3588	Act13:48.10		
-Act13:48	Act13:48.t14	word	the	G3588			Act13:48.03+Act13:48.08+Act13:48.10
+Act13:48	Act13:48.t14	word	the	G3588	Act13:48.10		
 Act13:48	Act13:48.t15	word	Lord,	G2962	Act13:48.11		
 Act13:48	Act13:48.t16	word	and	G2532	Act13:48.12		
 Act13:48	Act13:48.t17	word	all	G3745	Act13:48.14		
@@ -1151,10 +1151,10 @@ Act13:48	Act13:48.t22	word	eternal	G166	Act13:48.19
 Act13:48	Act13:48.t23	word	life	G2222	Act13:48.18		
 Act13:48	Act13:48.t24	word	believed.	G4100	Act13:48.13		
 Act13:49	Act13:49.t1	word	And	G1161	Act13:49.02		
-Act13:49	Act13:49.t2	word	the	G3588			Act13:49.03+Act13:49.05+Act13:49.09
+Act13:49	Act13:49.t2	word	the	G3588	Act13:49.03		
 Act13:49	Act13:49.t3	word	word	G3056	Act13:49.04		
 Act13:49	Act13:49.t4	word	of	G3588	Act13:49.05		
-Act13:49	Act13:49.t5	word	the	G3588			Act13:49.03+Act13:49.05+Act13:49.09
+Act13:49	Act13:49.t5	word	the	G3588	Act13:49.05		
 Act13:49	Act13:49.t6	word	Lord	G2962	Act13:49.06		
 Act13:49	Act13:49.t7	word	spread	G1308	Act13:49.01		
 Act13:49	Act13:49.t8	word	throughout	G1223	Act13:49.07		
@@ -1165,17 +1165,17 @@ Act13:50	Act13:50.t2	word	The	G3588			Act13:50.01+Act13:50.05+Act13:50.09+Act13:
 Act13:50	Act13:50.t3	word	Jews,	G2453	Act13:50.03		
 Act13:50	Act13:50.t4	word	however,	G1161	Act13:50.02		
 Act13:50	Act13:50.t5	word	incited	G3951	Act13:50.04		
-Act13:50	Act13:50.t6	word	the	G3588			Act13:50.01+Act13:50.05+Act13:50.09+Act13:50.12+Act13:50.14+Act13:50.20+Act13:50.23+Act13:50.29
+Act13:50	Act13:50.t6	word	the	G3588	Act13:50.05		
 Act13:50	Act13:50.t7	word	religious	G4576	Act13:50.06		
 Act13:50	Act13:50.t8	word	women	G1135	Act13:50.07		
 Act13:50	Act13:50.t9	word	of	G2158	Act13:50.14		
 Act13:50	Act13:50.t10	word	prominence	G2158	Act13:50.10		
 Act13:50	Act13:50.t11	word	and	G2532	Act13:50.08		
-Act13:50	Act13:50.t12	word	the	G3588			Act13:50.01+Act13:50.05+Act13:50.09+Act13:50.12+Act13:50.14+Act13:50.20+Act13:50.23+Act13:50.29
+Act13:50	Act13:50.t12	word	the	G3588	Act13:50.12		
 Act13:50	Act13:50.t13	word	leading	G4413	Act13:50.13		
 Act13:50	Act13:50.t14	word	men	G4413	Act13:50.13		
 Act13:50	Act13:50.t15	word	of	G3588	Act13:50.14		
-Act13:50	Act13:50.t16	word	the	G3588			Act13:50.01+Act13:50.05+Act13:50.09+Act13:50.12+Act13:50.14+Act13:50.20+Act13:50.23+Act13:50.29
+Act13:50	Act13:50.t16	word	the	G3588	Act13:50.14		
 Act13:50	Act13:50.t17	word	city.	G4172	Act13:50.15		
 Act13:50	Act13:50.t18	word	They	G1892	Act13:50.17		
 Act13:50	Act13:50.t19	word	stirred	G1892	Act13:50.17		
@@ -1195,7 +1195,7 @@ Act13:50	Act13:50.t32	word	district.	G3725	Act13:50.30
 Act13:51	Act13:51.t1	word	[So]	G1161	None		
 Act13:51	Act13:51.t2	word	they	G1621	Act13:51.11		
 Act13:51	Act13:51.t3	word	shook	G1621	Act13:51.03		
-Act13:51	Act13:51.t4	word	the	G3588			Act13:51.01+Act13:51.04+Act13:51.06
+Act13:51	Act13:51.t4	word	the	G3588	Act13:51.04		
 Act13:51	Act13:51.t5	word	dust	G2868	Act13:51.05		
 Act13:51	Act13:51.t6	word	{off}	G3588	None		
 Act13:51	Act13:51.t7	word	[their]	G3588	None		

@@ -25,10 +25,10 @@ Heb8:1	Heb8:1.t23	word	[the]	G1188	None
 Heb8:1	Heb8:1.t24	word	right	G1188	Heb8:1.12		
 Heb8:1	Heb8:1.t25	word	hand	G1188	Heb8:1.12		
 Heb8:1	Heb8:1.t26	word	of	G3588	Heb8:1.03		
-Heb8:1	Heb8:1.t27	word	the	G3588			Heb8:1.04+Heb8:1.13+Heb8:1.15+Heb8:1.18
+Heb8:1	Heb8:1.t27	word	the	G3588	Heb8:1.13		
 Heb8:1	Heb8:1.t28	word	throne	G2362	Heb8:1.14		
 Heb8:1	Heb8:1.t29	word	of	G3588	Heb8:1.03		
-Heb8:1	Heb8:1.t30	word	the	G3588			Heb8:1.04+Heb8:1.13+Heb8:1.15+Heb8:1.18
+Heb8:1	Heb8:1.t30	word	the	G3588	Heb8:1.15		
 Heb8:1	Heb8:1.t31	word	Majesty	G3172	Heb8:1.16		
 Heb8:1	Heb8:1.t32	word	in	G1722	Heb8:1.17		
 Heb8:1	Heb8:1.t33	word	heaven,	G3772	Heb8:1.19		
@@ -44,7 +44,7 @@ Heb8:2	Heb8:2.t9	word	tabernacle	G4633	Heb8:2.06
 Heb8:2	Heb8:2.t10	word	set	G4078	Heb8:2.10		
 Heb8:2	Heb8:2.t11	word	up	G4078	Heb8:2.10		
 Heb8:2	Heb8:2.t12	word	by	G3588	Heb8:2.11		
-Heb8:2	Heb8:2.t13	word	the	G3588			Heb8:2.01+Heb8:2.05+Heb8:2.07+Heb8:2.11
+Heb8:2	Heb8:2.t13	word	the	G3588	Heb8:2.11		
 Heb8:2	Heb8:2.t14	word	Lord,	G2962	Heb8:2.12		
 Heb8:2	Heb8:2.t15	word	not	G3756	Heb8:2.14		
 Heb8:2	Heb8:2.t16	word	by	G444	Heb8:2.15		
@@ -126,7 +126,7 @@ Heb8:5	Heb8:5.t24	word	was	G3195	Heb8:5.11
 Heb8:5	Heb8:5.t25	word	about	G3195	Heb8:5.11		
 Heb8:5	Heb8:5.t26	word	to	G2005	Heb8:5.12		
 Heb8:5	Heb8:5.t27	word	build	G2005	Heb8:5.12		
-Heb8:5	Heb8:5.t28	word	the	G3588			Heb8:5.06+Heb8:5.13+Heb8:5.21+Heb8:5.23+Heb8:5.27
+Heb8:5	Heb8:5.t28	word	the	G3588	Heb8:5.13		
 Heb8:5	Heb8:5.t29	word	tabernacle:	G4633	Heb8:5.14		
 Heb8:5	Heb8:5.t30	word	“See	G3708	Heb8:5.15		
 Heb8:5	Heb8:5.t31	word	to	G3708	Heb8:5.15		
@@ -137,12 +137,12 @@ Heb8:5	Heb8:5.t35	word	make	G4160	Heb8:5.18
 Heb8:5	Heb8:5.t36	word	everything	G3956	Heb8:5.19		
 Heb8:5	Heb8:5.t37	word	according	G2596	Heb8:5.20		
 Heb8:5	Heb8:5.t38	word	to	G2596	Heb8:5.20		
-Heb8:5	Heb8:5.t39	word	the	G3588			Heb8:5.06+Heb8:5.13+Heb8:5.21+Heb8:5.23+Heb8:5.27
+Heb8:5	Heb8:5.t39	word	the	G3588	Heb8:5.21		
 Heb8:5	Heb8:5.t40	word	pattern	G5179	Heb8:5.22		
 Heb8:5	Heb8:5.t41	word	shown	G1166	Heb8:5.24		
 Heb8:5	Heb8:5.t42	word	you	G4771	Heb8:5.25		
 Heb8:5	Heb8:5.t43	word	on	G1722	Heb8:5.26		
-Heb8:5	Heb8:5.t44	word	the	G3588			Heb8:5.06+Heb8:5.13+Heb8:5.21+Heb8:5.23+Heb8:5.27
+Heb8:5	Heb8:5.t44	word	the	G3588	Heb8:5.27		
 Heb8:5	Heb8:5.t45	word	mountain.”	G3735	Heb8:5.28		
 Heb8:5	Heb8:5.t46	Footnotes	Exodus 25:40; see also Exodus 26:30.				
 Heb8:6	Heb8:6.t1	Heading	The New Covenant				
@@ -218,14 +218,14 @@ Heb8:8	Heb8:8.t25	word	new	G2537	Heb8:8.22
 Heb8:8	Heb8:8.t26	word	covenant	G1242	Heb8:8.21		
 Heb8:8	Heb8:8.t27	Paragraph Start					
 Heb8:8	Heb8:8.t28	word	with	G1909	Heb8:8.12		
-Heb8:8	Heb8:8.t29	word	the	G3588			Heb8:8.13+Heb8:8.18
+Heb8:8	Heb8:8.t29	word	the	G3588	Heb8:8.13		
 Heb8:8	Heb8:8.t30	word	house	G3624	Heb8:8.14		
 Heb8:8	Heb8:8.t31	word	of	G2474	Heb8:8.15		
 Heb8:8	Heb8:8.t32	word	Israel	G2474	Heb8:8.15		
 Heb8:8	Heb8:8.t33	Paragraph Start					
 Heb8:8	Heb8:8.t34	word	and	G2532	Heb8:8.16		
 Heb8:8	Heb8:8.t35	word	with	G1909	Heb8:8.17		
-Heb8:8	Heb8:8.t36	word	the	G3588			Heb8:8.13+Heb8:8.18
+Heb8:8	Heb8:8.t36	word	the	G3588	Heb8:8.18		
 Heb8:8	Heb8:8.t37	word	house	G3624	Heb8:8.19		
 Heb8:8	Heb8:8.t38	word	of	G2448	Heb8:8.20		
 Heb8:8	Heb8:8.t39	word	Judah.	G2448	Heb8:8.20		
@@ -235,7 +235,7 @@ Heb8:9	Heb8:9.t3	word	will]	G3756	None
 Heb8:9	Heb8:9.t4	word	not	G3756	Heb8:9.01		
 Heb8:9	Heb8:9.t5	word	be	G2596	Heb8:9.02		
 Heb8:9	Heb8:9.t6	word	like	G2596	Heb8:9.02		
-Heb8:9	Heb8:9.t7	word	the	G3588			Heb8:9.03+Heb8:9.07+Heb8:9.14+Heb8:9.27
+Heb8:9	Heb8:9.t7	word	the	G3588	Heb8:9.03		
 Heb8:9	Heb8:9.t8	word	covenant	G1242	Heb8:9.04		
 Heb8:9	Heb8:9.t9	Paragraph Start					
 Heb8:9	Heb8:9.t10	word	I	G4160	Heb8:9.06		
@@ -249,7 +249,7 @@ Heb8:9	Heb8:9.t17	word	I	G1473	Heb8:9.30
 Heb8:9	Heb8:9.t18	word	took	G1949	Heb8:9.12		
 Heb8:9	Heb8:9.t19	word	them	G846	Heb8:9.16		
 Heb8:9	Heb8:9.t20	word	by	G3588	Heb8:9.14		
-Heb8:9	Heb8:9.t21	word	the	G3588			Heb8:9.03+Heb8:9.07+Heb8:9.14+Heb8:9.27
+Heb8:9	Heb8:9.t21	word	the	G3588	Heb8:9.14		
 Heb8:9	Heb8:9.t22	word	hand	G5495	Heb8:9.15		
 Heb8:9	Heb8:9.t23	Paragraph Start					
 Heb8:9	Heb8:9.t24	word	to	G1806	Heb8:9.17		
@@ -283,14 +283,14 @@ Heb8:10	Heb8:10.t1	Paragraph Start
 Heb8:10	Heb8:10.t2	word	For	G3754	Heb8:10.01		
 Heb8:10	Heb8:10.t3	word	this	G3778	Heb8:10.02		
 Heb8:10	Heb8:10.t4	word	[is]	G3778	None		
-Heb8:10	Heb8:10.t5	word	the	G3588			Heb8:10.03+Heb8:10.07+Heb8:10.11+Heb8:10.20
+Heb8:10	Heb8:10.t5	word	the	G3588	Heb8:10.03		
 Heb8:10	Heb8:10.t6	word	covenant	G1242	Heb8:10.04		
 Heb8:10	Heb8:10.t7	word	I	G1303	Heb8:10.06		
 Heb8:10	Heb8:10.t8	word	will	G1303	Heb8:10.06		
 Heb8:10	Heb8:10.t9	word	make	G1303	Heb8:10.06		
 Heb8:10	Heb8:10.t10	Paragraph Start					
 Heb8:10	Heb8:10.t11	word	with	G3588	Heb8:10.07		
-Heb8:10	Heb8:10.t12	word	the	G3588			Heb8:10.03+Heb8:10.07+Heb8:10.11+Heb8:10.20
+Heb8:10	Heb8:10.t12	word	the	G3588	Heb8:10.07		
 Heb8:10	Heb8:10.t13	word	house	G3624	Heb8:10.08		
 Heb8:10	Heb8:10.t14	word	of	G2474	Heb8:10.09		
 Heb8:10	Heb8:10.t15	word	Israel	G2474	Heb8:10.09		
@@ -347,7 +347,7 @@ Heb8:11	Heb8:11.t12	word	brother,	G80	Heb8:11.12
 Heb8:11	Heb8:11.t13	Paragraph Start					
 Heb8:11	Heb8:11.t14	word	saying,	G3004	Heb8:11.14		
 Heb8:11	Heb8:11.t15	word	‘Know	G1097	Heb8:11.15		
-Heb8:11	Heb8:11.t16	word	the	G3588			Heb8:11.06+Heb8:11.11+Heb8:11.16
+Heb8:11	Heb8:11.t16	word	the	G3588	Heb8:11.16		
 Heb8:11	Heb8:11.t17	word	Lord,’	G2962	Heb8:11.17		
 Heb8:11	Heb8:11.t18	Paragraph Start					
 Heb8:11	Heb8:11.t19	word	because	G3754	Heb8:11.18		
@@ -392,7 +392,7 @@ Heb8:13	Heb8:13.t8	Footnotes	Literally <i>In saying new</i>; here and in Hebrews
 Heb8:13	Heb8:13.t9	word	He	G3822	Heb8:13.05		
 Heb8:13	Heb8:13.t10	word	has	G3822	Heb8:13.05		
 Heb8:13	Heb8:13.t11	word	made	G3822	Heb8:13.05		
-Heb8:13	Heb8:13.t12	word	the	G3588			Heb8:13.02+Heb8:13.06+Heb8:13.08
+Heb8:13	Heb8:13.t12	word	the	G3588	Heb8:13.06		
 Heb8:13	Heb8:13.t13	word	first	G4413	Heb8:13.07		
 Heb8:13	Heb8:13.t14	word	one	G4413	Heb8:13.07		
 Heb8:13	Heb8:13.t15	word	{obsolete};	G4413	None		

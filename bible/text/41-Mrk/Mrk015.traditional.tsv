@@ -4,9 +4,9 @@ Mrk15:1	Mrk15:1.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../matthew/27
 Mrk15:1	Mrk15:1.t3	Paragraph Start					
 Mrk15:1	Mrk15:1.t4	word	Early	G2112	Mrk15:1.02		
 Mrk15:1	Mrk15:1.t5	word	in	G4404	Mrk15:1.05		
-Mrk15:1	Mrk15:1.t6	word	the	G4404			Mrk15:1.04+Mrk15:1.08+Mrk15:1.11+Mrk15:1.17+Mrk15:1.20+Mrk15:1.25
+Mrk15:1	Mrk15:1.t6	word	the	G4404	Mrk15:1.04		
 Mrk15:1	Mrk15:1.t7	word	morning,	G4404	Mrk15:1.05		
-Mrk15:1	Mrk15:1.t8	word	the	G3588			Mrk15:1.04+Mrk15:1.08+Mrk15:1.11+Mrk15:1.17+Mrk15:1.20+Mrk15:1.25
+Mrk15:1	Mrk15:1.t8	word	the	G3588	Mrk15:1.08		
 Mrk15:1	Mrk15:1.t9	word	chief	G749	Mrk15:1.09		
 Mrk15:1	Mrk15:1.t10	word	priests,	G749	Mrk15:1.09		
 Mrk15:1	Mrk15:1.t11	word	elders,	G4245	Mrk15:1.12		
@@ -38,10 +38,10 @@ Mrk15:2	Mrk15:2.t4	word	questioned	G1905	Mrk15:2.02
 Mrk15:2	Mrk15:2.t5	word	Him,	G846	Mrk15:2.03		
 Mrk15:2	Mrk15:2.t6	word	“Are	G1510	Mrk15:2.07		
 Mrk15:2	Mrk15:2.t7	word	You	G4771	Mrk15:2.06		
-Mrk15:2	Mrk15:2.t8	word	the	G3588			Mrk15:2.04+Mrk15:2.08+Mrk15:2.10+Mrk15:2.12
+Mrk15:2	Mrk15:2.t8	word	the	G3588	Mrk15:2.08		
 Mrk15:2	Mrk15:2.t9	word	King	G935	Mrk15:2.09		
 Mrk15:2	Mrk15:2.t10	word	of	G3588	Mrk15:2.10		
-Mrk15:2	Mrk15:2.t11	word	the	G3588			Mrk15:2.04+Mrk15:2.08+Mrk15:2.10+Mrk15:2.12
+Mrk15:2	Mrk15:2.t11	word	the	G3588	Mrk15:2.10		
 Mrk15:2	Mrk15:2.t12	word	Jews?”	G2453	Mrk15:2.11		
 Mrk15:2	Mrk15:2.t13	Paragraph Start					
 Mrk15:2	Mrk15:2.t14	word	“You	G4771	Mrk15:2.17		
@@ -53,7 +53,7 @@ Mrk15:2	Mrk15:2.t19	word	[Jesus]	G611	None
 Mrk15:2	Mrk15:2.t20	word	replied.	G611	Mrk15:2.14		
 Mrk15:3	Mrk15:3.t1	Paragraph Start					
 Mrk15:3	Mrk15:3.t2	word	And	G2532	Mrk15:3.01		
-Mrk15:3	Mrk15:3.t3	word	the	G3588			Mrk15:3.04
+Mrk15:3	Mrk15:3.t3	word	the	G3588	Mrk15:3.04		
 Mrk15:3	Mrk15:3.t4	word	chief	G749	Mrk15:3.05		
 Mrk15:3	Mrk15:3.t5	word	priests	G749	Mrk15:3.05		
 Mrk15:3	Mrk15:3.t6	word	began	G2723	Mrk15:3.02		
@@ -122,17 +122,17 @@ Mrk15:7	Mrk15:7.t5	word	Barabbas	G912	Mrk15:7.05
 Mrk15:7	Mrk15:7.t6	word	was	G1510	Mrk15:7.01		
 Mrk15:7	Mrk15:7.t7	word	imprisoned	G1210	Mrk15:7.09		
 Mrk15:7	Mrk15:7.t8	word	with	G3326	Mrk15:7.06		
-Mrk15:7	Mrk15:7.t9	word	the	G3588			Mrk15:7.03+Mrk15:7.07+Mrk15:7.12
+Mrk15:7	Mrk15:7.t9	word	the	G3588	Mrk15:7.07		
 Mrk15:7	Mrk15:7.t10	word	rebels	G4955	Mrk15:7.08		
 Mrk15:7	Mrk15:7.t11	word	who	G3748	Mrk15:7.10		
 Mrk15:7	Mrk15:7.t12	word	had	G4160	Mrk15:7.15		
 Mrk15:7	Mrk15:7.t13	word	committed	G4160	Mrk15:7.15		
 Mrk15:7	Mrk15:7.t14	word	murder	G5408	Mrk15:7.14		
 Mrk15:7	Mrk15:7.t15	word	during	G1722	Mrk15:7.11		
-Mrk15:7	Mrk15:7.t16	word	the	G3588			Mrk15:7.03+Mrk15:7.07+Mrk15:7.12
+Mrk15:7	Mrk15:7.t16	word	the	G3588	Mrk15:7.12		
 Mrk15:7	Mrk15:7.t17	word	insurrection.	G4714	Mrk15:7.13		
 Mrk15:8	Mrk15:8.t1	word	[So]	G2532	None		
-Mrk15:8	Mrk15:8.t2	word	the	G3588			Mrk15:8.03
+Mrk15:8	Mrk15:8.t2	word	the	G3588	Mrk15:8.03		
 Mrk15:8	Mrk15:8.t3	word	crowd	G3793	Mrk15:8.04		
 Mrk15:8	Mrk15:8.t4	word	went	G305	Mrk15:8.02		
 Mrk15:8	Mrk15:8.t5	word	up	G305	Mrk15:8.02		
@@ -153,10 +153,10 @@ Mrk15:9	Mrk15:9.t6	word	to	G630	Mrk15:9.08
 Mrk15:9	Mrk15:9.t7	word	release	G630	Mrk15:9.08		
 Mrk15:9	Mrk15:9.t8	word	to	G4771	Mrk15:9.09		
 Mrk15:9	Mrk15:9.t9	word	you	G4771	Mrk15:9.09		
-Mrk15:9	Mrk15:9.t10	word	the	G3588			Mrk15:9.01+Mrk15:9.10+Mrk15:9.12
+Mrk15:9	Mrk15:9.t10	word	the	G3588	Mrk15:9.10		
 Mrk15:9	Mrk15:9.t11	word	King	G935	Mrk15:9.11		
 Mrk15:9	Mrk15:9.t12	word	of	G3588	Mrk15:9.12		
-Mrk15:9	Mrk15:9.t13	word	the	G3588			Mrk15:9.01+Mrk15:9.10+Mrk15:9.12
+Mrk15:9	Mrk15:9.t13	word	the	G3588	Mrk15:9.12		
 Mrk15:9	Mrk15:9.t14	word	Jews?”	G2453	Mrk15:9.13		
 Mrk15:9	Mrk15:9.t15	word	Pilate	G4091	Mrk15:9.03		
 Mrk15:9	Mrk15:9.t16	word	asked.	G611	Mrk15:9.04		
@@ -169,7 +169,7 @@ Mrk15:10	Mrk15:10.t6	word	out	G1223	Mrk15:10.04
 Mrk15:10	Mrk15:10.t7	word	of	G1223	Mrk15:10.04		
 Mrk15:10	Mrk15:10.t8	word	envy	G5355	Mrk15:10.05		
 Mrk15:10	Mrk15:10.t9	word	that	G3754	Mrk15:10.03		
-Mrk15:10	Mrk15:10.t10	word	the	G3588			Mrk15:10.08
+Mrk15:10	Mrk15:10.t10	word	the	G3588	Mrk15:10.08		
 Mrk15:10	Mrk15:10.t11	word	chief	G749	Mrk15:10.09		
 Mrk15:10	Mrk15:10.t12	word	priests	G749	Mrk15:10.09		
 Mrk15:10	Mrk15:10.t13	word	had	G3860	Mrk15:10.06		
@@ -183,7 +183,7 @@ Mrk15:11	Mrk15:11.t4	word	chief	G749	Mrk15:11.03
 Mrk15:11	Mrk15:11.t5	word	priests	G749	Mrk15:11.03		
 Mrk15:11	Mrk15:11.t6	word	stirred	G383	Mrk15:11.04		
 Mrk15:11	Mrk15:11.t7	word	up	G383	Mrk15:11.04		
-Mrk15:11	Mrk15:11.t8	word	the	G3588			Mrk15:11.01+Mrk15:11.05+Mrk15:11.09
+Mrk15:11	Mrk15:11.t8	word	the	G3588	Mrk15:11.05		
 Mrk15:11	Mrk15:11.t9	word	crowd	G3793	Mrk15:11.06		
 Mrk15:11	Mrk15:11.t10	word	to	G2443	Mrk15:11.12		
 Mrk15:11	Mrk15:11.t11	word	have	G630	Mrk15:11.11		
@@ -214,10 +214,10 @@ Mrk15:12	Mrk15:12.t18	word	the	G3739			Mrk15:12.01+Mrk15:12.14+Mrk15:12.16
 Mrk15:12	Mrk15:12.t19	word	[One]	G3739	None		
 Mrk15:12	Mrk15:12.t20	word	you	G3004	Mrk15:12.13		
 Mrk15:12	Mrk15:12.t21	word	call	G3004	Mrk15:12.13		
-Mrk15:12	Mrk15:12.t22	word	the	G3588			Mrk15:12.01+Mrk15:12.14+Mrk15:12.16
+Mrk15:12	Mrk15:12.t22	word	the	G3588	Mrk15:12.14		
 Mrk15:12	Mrk15:12.t23	word	King	G935	Mrk15:12.15		
 Mrk15:12	Mrk15:12.t24	word	of	G3588	Mrk15:12.16		
-Mrk15:12	Mrk15:12.t25	word	the	G3588			Mrk15:12.01+Mrk15:12.14+Mrk15:12.16
+Mrk15:12	Mrk15:12.t25	word	the	G3588	Mrk15:12.16		
 Mrk15:12	Mrk15:12.t26	word	Jews?”	G2453	Mrk15:12.17		
 Mrk15:13	Mrk15:13.t1	Paragraph Start					
 Mrk15:13	Mrk15:13.t2	word	And	G1161	Mrk15:13.02		
@@ -249,7 +249,7 @@ Mrk15:15	Mrk15:15.t2	word	And	G1161	Mrk15:15.02
 Mrk15:15	Mrk15:15.t3	word	wishing	G1014	Mrk15:15.04		
 Mrk15:15	Mrk15:15.t4	word	to	G4160	Mrk15:15.05		
 Mrk15:15	Mrk15:15.t5	word	satisfy	G2425	Mrk15:15.08		
-Mrk15:15	Mrk15:15.t6	word	the	G3588			Mrk15:15.01+Mrk15:15.05+Mrk15:15.07+Mrk15:15.12+Mrk15:15.16
+Mrk15:15	Mrk15:15.t6	word	the	G3588	Mrk15:15.05		
 Mrk15:15	Mrk15:15.t7	word	crowd,	G3793	Mrk15:15.06		
 Mrk15:15	Mrk15:15.t8	word	Pilate	G4091	Mrk15:15.03		
 Mrk15:15	Mrk15:15.t9	word	released	G630	Mrk15:15.10		
@@ -278,7 +278,7 @@ Mrk15:16	Mrk15:16.t7	word	led	G520	Mrk15:16.04
 Mrk15:16	Mrk15:16.t8	word	[Jesus]	G520	None		
 Mrk15:16	Mrk15:16.t9	word	away	G520	Mrk15:16.04		
 Mrk15:16	Mrk15:16.t10	word	into	G2080	Mrk15:16.06		
-Mrk15:16	Mrk15:16.t11	word	the	G3588			Mrk15:16.01+Mrk15:16.07+Mrk15:16.15
+Mrk15:16	Mrk15:16.t11	word	the	G3588	Mrk15:16.07		
 Mrk15:16	Mrk15:16.t12	word	palace	G833	Mrk15:16.08		
 Mrk15:16	Mrk15:16.t13	word	(that	G3739	Mrk15:16.09		
 Mrk15:16	Mrk15:16.t14	word	is,	G1510	Mrk15:16.10		
@@ -318,7 +318,7 @@ Mrk15:18	Mrk15:18.t6	word	Him:	G846	Mrk15:18.04
 Mrk15:18	Mrk15:18.t7	word	“Hail,	G5463	Mrk15:18.05		
 Mrk15:18	Mrk15:18.t8	word	King	G935	Mrk15:18.07		
 Mrk15:18	Mrk15:18.t9	word	of	G3588	Mrk15:18.08		
-Mrk15:18	Mrk15:18.t10	word	the	G3588			Mrk15:18.06+Mrk15:18.08
+Mrk15:18	Mrk15:18.t10	word	the	G3588	Mrk15:18.08		
 Mrk15:18	Mrk15:18.t11	word	Jews!”	G2453	Mrk15:18.09		
 Mrk15:19	Mrk15:19.t1	Paragraph Start					
 Mrk15:19	Mrk15:19.t2	word	They	G5180	Mrk15:19.02		
@@ -348,7 +348,7 @@ Mrk15:20	Mrk15:20.t4	word	mocked	G1702	Mrk15:20.03
 Mrk15:20	Mrk15:20.t5	word	Him,	G846	Mrk15:20.04		
 Mrk15:20	Mrk15:20.t6	word	they	G1562	Mrk15:20.05		
 Mrk15:20	Mrk15:20.t7	word	removed	G1562	Mrk15:20.05		
-Mrk15:20	Mrk15:20.t8	word	the	G3588			Mrk15:20.07+Mrk15:20.12
+Mrk15:20	Mrk15:20.t8	word	the	G3588	Mrk15:20.07		
 Mrk15:20	Mrk15:20.t9	word	purple	G4209	Mrk15:20.08		
 Mrk15:20	Mrk15:20.t10	word	[robe]	G4209	None		
 Mrk15:20	Mrk15:20.t11	word	and	G2532	Mrk15:20.09		
@@ -374,7 +374,7 @@ Mrk15:21	Mrk15:21.t4	word	[Now]	G5100	None
 Mrk15:21	Mrk15:21.t5	word	Simon	G4613	Mrk15:21.05		
 Mrk15:21	Mrk15:21.t6	word	of	G2956	Mrk15:21.06		
 Mrk15:21	Mrk15:21.t7	word	Cyrene,	G2956	Mrk15:21.06		
-Mrk15:21	Mrk15:21.t8	word	the	G3588			Mrk15:21.10+Mrk15:21.17
+Mrk15:21	Mrk15:21.t8	word	the	G3588	Mrk15:21.10		
 Mrk15:21	Mrk15:21.t9	word	father	G3962	Mrk15:21.11		
 Mrk15:21	Mrk15:21.t10	word	of	G223	Mrk15:21.12		
 Mrk15:21	Mrk15:21.t11	word	Alexander	G223	Mrk15:21.12		
@@ -397,7 +397,7 @@ Mrk15:21	Mrk15:21.t27	word	forced	G29	Mrk15:21.02
 Mrk15:21	Mrk15:21.t28	word	[him]	G29	None		
 Mrk15:21	Mrk15:21.t29	word	to	G2443	Mrk15:21.15		
 Mrk15:21	Mrk15:21.t30	word	carry	G142	Mrk15:21.16		
-Mrk15:21	Mrk15:21.t31	word	the	G3588			Mrk15:21.10+Mrk15:21.17
+Mrk15:21	Mrk15:21.t31	word	the	G3588	Mrk15:21.17		
 Mrk15:21	Mrk15:21.t32	word	cross	G4716	Mrk15:21.18		
 Mrk15:21	Mrk15:21.t33	word	of	G846	Mrk15:21.19		
 Mrk15:21	Mrk15:21.t34	word	[Jesus].	G846	None		
@@ -466,17 +466,17 @@ Mrk15:25	Mrk15:25.t9	word	they	G4717	Mrk15:25.06
 Mrk15:25	Mrk15:25.t10	word	crucified	G4717	Mrk15:25.06		
 Mrk15:25	Mrk15:25.t11	word	Him.	G846	Mrk15:25.07		
 Mrk15:26	Mrk15:26.t1	word	And	G2532	Mrk15:26.01		
-Mrk15:26	Mrk15:26.t2	word	the	G3588			Mrk15:26.03+Mrk15:26.05+Mrk15:26.09+Mrk15:26.11
+Mrk15:26	Mrk15:26.t2	word	the	G3588	Mrk15:26.05		
 Mrk15:26	Mrk15:26.t3	word	charge	G156	Mrk15:26.06		
 Mrk15:26	Mrk15:26.t4	word	inscribed	G1923	Mrk15:26.04		
 Mrk15:26	Mrk15:26.t5	word	against	G846	Mrk15:26.07		
 Mrk15:26	Mrk15:26.t6	word	Him	G846	Mrk15:26.07		
 Mrk15:26	Mrk15:26.t7	word	read:	G1924	Mrk15:26.08		
 Mrk15:26	Mrk15:26.t8	Paragraph Start					
-Mrk15:26	Mrk15:26.t9	word	THE	G3588			Mrk15:26.03+Mrk15:26.05+Mrk15:26.09+Mrk15:26.11
+Mrk15:26	Mrk15:26.t9	word	THE	G3588	Mrk15:26.09		
 Mrk15:26	Mrk15:26.t10	word	KING	G935	Mrk15:26.10		
 Mrk15:26	Mrk15:26.t11	word	OF	G3588	Mrk15:26.11		
-Mrk15:26	Mrk15:26.t12	word	THE	G3588			Mrk15:26.03+Mrk15:26.05+Mrk15:26.09+Mrk15:26.11
+Mrk15:26	Mrk15:26.t12	word	THE	G3588	Mrk15:26.11		
 Mrk15:26	Mrk15:26.t13	word	JEWS.	G2453	Mrk15:26.12		
 Mrk15:26	Mrk15:26.t14	End Text	</div>				
 Mrk15:27	Mrk15:27.t1	Paragraph Start					
@@ -520,7 +520,7 @@ Mrk15:29	Mrk15:29.t19	word	are	G2647	Mrk15:29.14
 Mrk15:29	Mrk15:29.t20	word	going	G2647	Mrk15:29.14		
 Mrk15:29	Mrk15:29.t21	word	to	G2647	Mrk15:29.14		
 Mrk15:29	Mrk15:29.t22	word	destroy	G2647	Mrk15:29.14		
-Mrk15:29	Mrk15:29.t23	word	the	G3588			Mrk15:29.02+Mrk15:29.07+Mrk15:29.13+Mrk15:29.15
+Mrk15:29	Mrk15:29.t23	word	the	G3588	Mrk15:29.15		
 Mrk15:29	Mrk15:29.t24	word	temple	G3485	Mrk15:29.16		
 Mrk15:29	Mrk15:29.t25	word	and	G2532	Mrk15:29.17		
 Mrk15:29	Mrk15:29.t26	word	rebuild	G3618	Mrk15:29.18		
@@ -531,7 +531,7 @@ Mrk15:29	Mrk15:29.t30	word	days,	G2250	Mrk15:29.21
 Mrk15:30	Mrk15:30.t1	word	come	G2597	Mrk15:30.04		
 Mrk15:30	Mrk15:30.t2	word	down	G2597	Mrk15:30.04		
 Mrk15:30	Mrk15:30.t3	word	from	G575	Mrk15:30.05		
-Mrk15:30	Mrk15:30.t4	word	the	G3588			Mrk15:30.06
+Mrk15:30	Mrk15:30.t4	word	the	G3588	Mrk15:30.06		
 Mrk15:30	Mrk15:30.t5	word	cross	G4716	Mrk15:30.07		
 Mrk15:30	Mrk15:30.t6	word	[and]	G4982	None		
 Mrk15:30	Mrk15:30.t7	word	save	G4982	Mrk15:30.01		
@@ -541,7 +541,7 @@ Mrk15:31	Mrk15:31.t2	word	In	G3668	Mrk15:31.01
 Mrk15:31	Mrk15:31.t3	word	the	G3668			Mrk15:31.04+Mrk15:31.10
 Mrk15:31	Mrk15:31.t4	word	same	G3668	Mrk15:31.01		
 Mrk15:31	Mrk15:31.t5	word	way,	G3668	Mrk15:31.01		
-Mrk15:31	Mrk15:31.t6	word	the	G3588			Mrk15:31.04+Mrk15:31.10
+Mrk15:31	Mrk15:31.t6	word	the	G3588	Mrk15:31.04		
 Mrk15:31	Mrk15:31.t7	word	chief	G749	Mrk15:31.05		
 Mrk15:31	Mrk15:31.t8	word	priests	G749	Mrk15:31.05		
 Mrk15:31	Mrk15:31.t9	word	and	G3326	Mrk15:31.09		
@@ -560,9 +560,9 @@ Mrk15:31	Mrk15:31.t21	word	cannot	G1410	Mrk15:31.17
 Mrk15:31	Mrk15:31.t22	word	save	G4982	Mrk15:31.18		
 Mrk15:31	Mrk15:31.t23	word	Himself!	G1438	Mrk15:31.15		
 Mrk15:32	Mrk15:32.t1	word	{Let}	G3588	None		
-Mrk15:32	Mrk15:32.t2	word	the	G3588			Mrk15:32.01+Mrk15:32.03+Mrk15:32.05+Mrk15:32.10+Mrk15:32.18
+Mrk15:32	Mrk15:32.t2	word	the	G3588	Mrk15:32.01		
 Mrk15:32	Mrk15:32.t3	word	Christ,	G5547	Mrk15:32.02		
-Mrk15:32	Mrk15:32.t4	word	the	G3588			Mrk15:32.01+Mrk15:32.03+Mrk15:32.05+Mrk15:32.10+Mrk15:32.18
+Mrk15:32	Mrk15:32.t4	word	the	G3588	Mrk15:32.03		
 Mrk15:32	Mrk15:32.t5	word	King	G935	Mrk15:32.04		
 Mrk15:32	Mrk15:32.t6	word	of	G2474	Mrk15:32.06		
 Mrk15:32	Mrk15:32.t7	word	Israel,	G2474	Mrk15:32.06		
@@ -570,7 +570,7 @@ Mrk15:32	Mrk15:32.t8	word	come	G2597	Mrk15:32.07
 Mrk15:32	Mrk15:32.t9	word	down	G2597	Mrk15:32.07		
 Mrk15:32	Mrk15:32.t10	word	now	G3568	Mrk15:32.08		
 Mrk15:32	Mrk15:32.t11	word	from	G575	Mrk15:32.09		
-Mrk15:32	Mrk15:32.t12	word	the	G3588			Mrk15:32.01+Mrk15:32.03+Mrk15:32.05+Mrk15:32.10+Mrk15:32.18
+Mrk15:32	Mrk15:32.t12	word	the	G3588	Mrk15:32.10		
 Mrk15:32	Mrk15:32.t13	word	cross,	G4716	Mrk15:32.11		
 Mrk15:32	Mrk15:32.t14	word	so	G2443	Mrk15:32.12		
 Mrk15:32	Mrk15:32.t15	word	that	G2443	Mrk15:32.12		
@@ -605,10 +605,10 @@ Mrk15:33	Mrk15:33.t13	word	darkness	G4655	Mrk15:33.06
 Mrk15:33	Mrk15:33.t14	word	came	G1096	Mrk15:33.07		
 Mrk15:33	Mrk15:33.t15	word	over	G1909	Mrk15:33.08		
 Mrk15:33	Mrk15:33.t16	word	all	G3650	Mrk15:33.09		
-Mrk15:33	Mrk15:33.t17	word	the	G3588			Mrk15:33.10
+Mrk15:33	Mrk15:33.t17	word	the	G3588	Mrk15:33.10		
 Mrk15:33	Mrk15:33.t18	word	land.	G1093	Mrk15:33.11		
 Mrk15:34	Mrk15:34.t1	word	At	G3588	Mrk15:34.02		
-Mrk15:34	Mrk15:34.t2	word	the	G3588			Mrk15:34.02+Mrk15:34.04+Mrk15:34.07+Mrk15:34.19+Mrk15:34.22
+Mrk15:34	Mrk15:34.t2	word	the	G3588	Mrk15:34.02		
 Mrk15:34	Mrk15:34.t3	word	ninth	G1766	Mrk15:34.03		
 Mrk15:34	Mrk15:34.t4	word	hour,	G5610	Mrk15:34.05		
 Mrk15:34	Mrk15:34.t5	word	Jesus	G2424	Mrk15:34.08		
@@ -707,10 +707,10 @@ Mrk15:37	Mrk15:37.t10	word	breathed	G1606	Mrk15:37.07
 Mrk15:37	Mrk15:37.t11	word	His	G1606	Mrk15:37.07		
 Mrk15:37	Mrk15:37.t12	word	last.	G1606	Mrk15:37.07		
 Mrk15:38	Mrk15:38.t1	word	And	G2532	Mrk15:38.01		
-Mrk15:38	Mrk15:38.t2	word	the	G3588			Mrk15:38.02+Mrk15:38.04
+Mrk15:38	Mrk15:38.t2	word	the	G3588	Mrk15:38.02		
 Mrk15:38	Mrk15:38.t3	word	veil	G2665	Mrk15:38.03		
 Mrk15:38	Mrk15:38.t4	word	of	G3588	Mrk15:38.04		
-Mrk15:38	Mrk15:38.t5	word	the	G3588			Mrk15:38.02+Mrk15:38.04
+Mrk15:38	Mrk15:38.t5	word	the	G3588	Mrk15:38.04		
 Mrk15:38	Mrk15:38.t6	word	temple	G3485	Mrk15:38.05		
 Mrk15:38	Mrk15:38.t7	word	was	G4977	Mrk15:38.06		
 Mrk15:38	Mrk15:38.t8	word	torn	G4977	Mrk15:38.06		
@@ -722,7 +722,7 @@ Mrk15:38	Mrk15:38.t13	word	to	G2193	Mrk15:38.11
 Mrk15:38	Mrk15:38.t14	word	bottom.	G2736	Mrk15:38.12		
 Mrk15:39	Mrk15:39.t1	Paragraph Start					
 Mrk15:39	Mrk15:39.t2	word	When	G1161	Mrk15:39.02		
-Mrk15:39	Mrk15:39.t3	word	the	G3588			Mrk15:39.03+Mrk15:39.05+Mrk15:39.17
+Mrk15:39	Mrk15:39.t3	word	the	G3588	Mrk15:39.03		
 Mrk15:39	Mrk15:39.t4	word	centurion	G2760	Mrk15:39.04		
 Mrk15:39	Mrk15:39.t5	word	standing	G3936	Mrk15:39.06		
 Mrk15:39	Mrk15:39.t6	word	there	G3936	Mrk15:39.06		
@@ -768,7 +768,7 @@ Mrk15:40	Mrk15:40.t17	word	the	G3588			Mrk15:40.13+Mrk15:40.17+Mrk15:40.18+Mrk15
 Mrk15:40	Mrk15:40.t18	word	mother	G3384	Mrk15:40.24		
 Mrk15:40	Mrk15:40.t19	word	of	G2385	Mrk15:40.19		
 Mrk15:40	Mrk15:40.t20	word	James	G2385	Mrk15:40.19		
-Mrk15:40	Mrk15:40.t21	word	the	G3588			Mrk15:40.13+Mrk15:40.17+Mrk15:40.18+Mrk15:40.20
+Mrk15:40	Mrk15:40.t21	word	the	G3588	Mrk15:40.20		
 Mrk15:40	Mrk15:40.t22	word	younger	G3398	Mrk15:40.21		
 Mrk15:40	Mrk15:40.t23	word	and	G2532	Mrk15:40.22		
 Mrk15:40	Mrk15:40.t24	word	of	G2500	Mrk15:40.23		
@@ -836,7 +836,7 @@ Mrk15:43	Mrk15:43.t9	word	himself	G846	Mrk15:43.10
 Mrk15:43	Mrk15:43.t10	word	was	G1510	Mrk15:43.11		
 Mrk15:43	Mrk15:43.t11	word	waiting	G4327	Mrk15:43.12		
 Mrk15:43	Mrk15:43.t12	word	for	G4327	Mrk15:43.12		
-Mrk15:43	Mrk15:43.t13	word	the	G3588			Mrk15:43.03+Mrk15:43.13+Mrk15:43.15+Mrk15:43.20+Mrk15:43.24+Mrk15:43.26
+Mrk15:43	Mrk15:43.t13	word	the	G3588	Mrk15:43.13		
 Mrk15:43	Mrk15:43.t14	word	kingdom	G932	Mrk15:43.14		
 Mrk15:43	Mrk15:43.t15	word	of	G2316	Mrk15:43.16		
 Mrk15:43	Mrk15:43.t16	word	God,	G2316	Mrk15:43.16		
@@ -847,7 +847,7 @@ Mrk15:43	Mrk15:43.t20	word	Pilate	G4091	Mrk15:43.21
 Mrk15:43	Mrk15:43.t21	word	to	G154	Mrk15:43.19		
 Mrk15:43	Mrk15:43.t22	word	ask	G154	Mrk15:43.23		
 Mrk15:43	Mrk15:43.t23	word	for	G154	Mrk15:43.23		
-Mrk15:43	Mrk15:43.t24	word	the	G3588			Mrk15:43.03+Mrk15:43.13+Mrk15:43.15+Mrk15:43.20+Mrk15:43.24+Mrk15:43.26
+Mrk15:43	Mrk15:43.t24	word	the	G3588	Mrk15:43.24		
 Mrk15:43	Mrk15:43.t25	word	body	G4983	Mrk15:43.25		
 Mrk15:43	Mrk15:43.t26	word	of	G2424	Mrk15:43.27		
 Mrk15:43	Mrk15:43.t27	word	Jesus.	G2424	Mrk15:43.27		
@@ -865,7 +865,7 @@ Mrk15:44	Mrk15:44.t11	word	dead,	G2348	Mrk15:44.07
 Mrk15:44	Mrk15:44.t12	word	so	G2532	Mrk15:44.08		
 Mrk15:44	Mrk15:44.t13	word	he	G4341	Mrk15:44.07		
 Mrk15:44	Mrk15:44.t14	word	summoned	G4341	Mrk15:44.09		
-Mrk15:44	Mrk15:44.t15	word	the	G3588			Mrk15:44.01+Mrk15:44.10
+Mrk15:44	Mrk15:44.t15	word	the	G3588	Mrk15:44.10		
 Mrk15:44	Mrk15:44.t16	word	centurion	G2760	Mrk15:44.11		
 Mrk15:44	Mrk15:44.t17	word	to	G1905	Mrk15:44.09		
 Mrk15:44	Mrk15:44.t18	word	ask	G1905	Mrk15:44.12		
@@ -879,11 +879,11 @@ Mrk15:45	Mrk15:45.t3	word	had	G1097	Mrk15:45.02
 Mrk15:45	Mrk15:45.t4	word	confirmed	G1097	Mrk15:45.02		
 Mrk15:45	Mrk15:45.t5	word	[it]	G1097	None		
 Mrk15:45	Mrk15:45.t6	word	with	G575	Mrk15:45.03		
-Mrk15:45	Mrk15:45.t7	word	the	G3588			Mrk15:45.04+Mrk15:45.07+Mrk15:45.09
+Mrk15:45	Mrk15:45.t7	word	the	G3588	Mrk15:45.04		
 Mrk15:45	Mrk15:45.t8	word	centurion,	G2760	Mrk15:45.05		
 Mrk15:45	Mrk15:45.t9	word	he	G1433	Mrk15:45.06		
 Mrk15:45	Mrk15:45.t10	word	granted	G1433	Mrk15:45.06		
-Mrk15:45	Mrk15:45.t11	word	the	G3588			Mrk15:45.04+Mrk15:45.07+Mrk15:45.09
+Mrk15:45	Mrk15:45.t11	word	the	G3588	Mrk15:45.07		
 Mrk15:45	Mrk15:45.t12	word	body	G4430	Mrk15:45.08		
 Mrk15:45	Mrk15:45.t13	word	to	G2501	Mrk15:45.10		
 Mrk15:45	Mrk15:45.t14	word	Joseph.	G2501	Mrk15:45.10		
@@ -903,7 +903,7 @@ Mrk15:46	Mrk15:46.t13	word	Jesus],	G846	None
 Mrk15:46	Mrk15:46.t14	word	wrapped	G1750	Mrk15:46.07		
 Mrk15:46	Mrk15:46.t15	word	[it]	G1750	None		
 Mrk15:46	Mrk15:46.t16	word	in	G1750	Mrk15:46.07		
-Mrk15:46	Mrk15:46.t17	word	the	G3588			Mrk15:46.08+Mrk15:46.24+Mrk15:46.26
+Mrk15:46	Mrk15:46.t17	word	the	G3588	Mrk15:46.08		
 Mrk15:46	Mrk15:46.t18	word	cloth,	G4616	Mrk15:46.09		
 Mrk15:46	Mrk15:46.t19	word	and	G2532	Mrk15:46.10		
 Mrk15:46	Mrk15:46.t20	word	placed	G5087	Mrk15:46.11		
@@ -925,16 +925,16 @@ Mrk15:46	Mrk15:46.t35	word	rolled	G4351	Mrk15:46.21
 Mrk15:46	Mrk15:46.t36	word	a	G3037			Mrk15:46.08+Mrk15:46.24+Mrk15:46.26
 Mrk15:46	Mrk15:46.t37	word	stone	G3037	Mrk15:46.22		
 Mrk15:46	Mrk15:46.t38	word	against	G1909	Mrk15:46.23		
-Mrk15:46	Mrk15:46.t39	word	the	G3588			Mrk15:46.08+Mrk15:46.24+Mrk15:46.26
+Mrk15:46	Mrk15:46.t39	word	the	G3588	Mrk15:46.24		
 Mrk15:46	Mrk15:46.t40	word	entrance	G2374	Mrk15:46.25		
 Mrk15:46	Mrk15:46.t41	word	to	G3588	Mrk15:46.23		
-Mrk15:46	Mrk15:46.t42	word	the	G3588			Mrk15:46.08+Mrk15:46.24+Mrk15:46.26
+Mrk15:46	Mrk15:46.t42	word	the	G3588	Mrk15:46.26		
 Mrk15:46	Mrk15:46.t43	word	tomb.	G3419	Mrk15:46.27		
 Mrk15:47	Mrk15:47.t1	word	Mary	G3137	Mrk15:47.03		
 Mrk15:47	Mrk15:47.t2	word	Magdalene	G3094	Mrk15:47.05		
 Mrk15:47	Mrk15:47.t3	word	and	G2532	Mrk15:47.06		
 Mrk15:47	Mrk15:47.t4	word	Mary	G3137	Mrk15:47.07		
-Mrk15:47	Mrk15:47.t5	word	the	G3588			Mrk15:47.01+Mrk15:47.04+Mrk15:47.08
+Mrk15:47	Mrk15:47.t5	word	the	G3588	Mrk15:47.08		
 Mrk15:47	Mrk15:47.t6	word	[mother]	G3588	None		
 Mrk15:47	Mrk15:47.t7	word	of	G2500	Mrk15:47.09		
 Mrk15:47	Mrk15:47.t8	word	Joseph	G2500	Mrk15:47.09		

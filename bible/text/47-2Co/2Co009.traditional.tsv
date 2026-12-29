@@ -4,10 +4,10 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co9:1	2Co9:1.t3	Paragraph Start					
 2Co9:1	2Co9:1.t4	word	Now	G1063	2Co9:1.02		
 2Co9:1	2Co9:1.t5	word	about	G4012	2Co9:1.01		
-2Co9:1	2Co9:1.t6	word	the	G3588			2Co9:1.04+2Co9:1.06+2Co9:1.08+2Co9:1.13
+2Co9:1	2Co9:1.t6	word	the	G3588	2Co9:1.04		
 2Co9:1	2Co9:1.t7	word	service	G1248	2Co9:1.05		
 2Co9:1	2Co9:1.t8	word	to	G1519	2Co9:1.14		
-2Co9:1	2Co9:1.t9	word	the	G3588			2Co9:1.04+2Co9:1.06+2Co9:1.08+2Co9:1.13
+2Co9:1	2Co9:1.t9	word	the	G3588	2Co9:1.08		
 2Co9:1	2Co9:1.t10	word	saints,	G40	2Co9:1.09		
 2Co9:1	2Co9:1.t11	word	there	G1510	2Co9:1.12		
 2Co9:1	2Co9:1.t12	word	is	G1510	2Co9:1.12		
@@ -61,7 +61,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co9:3	2Co9:3.t3	word	I	G3992	2Co9:3.01		
 2Co9:3	2Co9:3.t4	word	am	G3992	2Co9:3.01		
 2Co9:3	2Co9:3.t5	word	sending	G3992	2Co9:3.01		
-2Co9:3	2Co9:3.t6	word	the	G3588			2Co9:3.03+2Co9:3.07+2Co9:3.10+2Co9:3.15
+2Co9:3	2Co9:3.t6	word	the	G3588	2Co9:3.03		
 2Co9:3	2Co9:3.t7	word	brothers	G80	2Co9:3.04		
 2Co9:3	2Co9:3.t8	word	in	G2443	2Co9:3.14		
 2Co9:3	2Co9:3.t9	word	order	G2443	2Co9:3.05		
@@ -119,7 +119,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co9:5	2Co9:5.t5	word	necessary	G316	2Co9:5.01		
 2Co9:5	2Co9:5.t6	word	to	G3870	2Co9:5.04		
 2Co9:5	2Co9:5.t7	word	urge	G3870	2Co9:5.04		
-2Co9:5	2Co9:5.t8	word	the	G3588			2Co9:5.05+2Co9:5.13
+2Co9:5	2Co9:5.t8	word	the	G3588	2Co9:5.05		
 2Co9:5	2Co9:5.t9	word	brothers	G80	2Co9:5.06		
 2Co9:5	2Co9:5.t10	word	to	G2443	2Co9:5.19		
 2Co9:5	2Co9:5.t11	word	visit	G4281	2Co9:5.08		
@@ -233,7 +233,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co9:9	2Co9:9.t10	word	His	G1325	2Co9:9.04		
 2Co9:9	2Co9:9.t11	word	gifts	G1325	2Co9:9.04		
 2Co9:9	2Co9:9.t12	word	to	G3588	2Co9:9.05		
-2Co9:9	2Co9:9.t13	word	the	G3588			2Co9:9.05+2Co9:9.07+2Co9:9.12
+2Co9:9	2Co9:9.t13	word	the	G3588	2Co9:9.05		
 2Co9:9	2Co9:9.t14	word	poor;	G3993	2Co9:9.06		
 2Co9:9	2Co9:9.t15	Paragraph Start					
 2Co9:9	2Co9:9.t16	word	His	G846	2Co9:9.09		
@@ -248,7 +248,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co9:10	2Co9:10.t5	word	supplies	G2023	2Co9:10.03		
 2Co9:10	2Co9:10.t6	word	seed	G4703	2Co9:10.04		
 2Co9:10	2Co9:10.t7	word	to	G3588	2Co9:10.05		
-2Co9:10	2Co9:10.t8	word	the	G3588			2Co9:10.01+2Co9:10.05+2Co9:10.14+2Co9:10.19+2Co9:10.21
+2Co9:10	2Co9:10.t8	word	the	G3588	2Co9:10.05		
 2Co9:10	2Co9:10.t9	word	sower	G4687	2Co9:10.06		
 2Co9:10	2Co9:10.t10	word	and	G2532	2Co9:10.07		
 2Co9:10	2Co9:10.t11	word	bread	G740	2Co9:10.08		
@@ -302,10 +302,10 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co9:12	2Co9:12.t7	word	not	G3756	2Co9:12.07		
 2Co9:12	2Co9:12.t8	word	only	G3440	2Co9:12.08		
 2Co9:12	2Co9:12.t9	word	supplying	G4322	2Co9:12.10		
-2Co9:12	2Co9:12.t10	word	the	G3588			2Co9:12.02+2Co9:12.04+2Co9:12.11+2Co9:12.13+2Co9:12.21
+2Co9:12	2Co9:12.t10	word	the	G3588	2Co9:12.11		
 2Co9:12	2Co9:12.t11	word	needs	G5303	2Co9:12.12		
 2Co9:12	2Co9:12.t12	word	of	G3588	2Co9:12.13		
-2Co9:12	2Co9:12.t13	word	the	G3588			2Co9:12.02+2Co9:12.04+2Co9:12.11+2Co9:12.13+2Co9:12.21
+2Co9:12	2Co9:12.t13	word	the	G3588	2Co9:12.13		
 2Co9:12	2Co9:12.t14	word	saints	G40	2Co9:12.14		
 2Co9:12	2Co9:12.t15	word	but	G235	2Co9:12.15		
 2Co9:12	2Co9:12.t16	word	is	G4052	2Co9:12.17		
@@ -321,7 +321,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co9:13	2Co9:13.t1	Paragraph Start					
 2Co9:13	2Co9:13.t2	word	Because	G1223	2Co9:13.01		
 2Co9:13	2Co9:13.t3	word	of	G1223	2Co9:13.01		
-2Co9:13	2Co9:13.t4	word	the	G3588			2Co9:13.02+2Co9:13.04+2Co9:13.08+2Co9:13.11+2Co9:13.13+2Co9:13.17+2Co9:13.19+2Co9:13.23
+2Co9:13	2Co9:13.t4	word	the	G3588	2Co9:13.02		
 2Co9:13	2Co9:13.t5	word	proof	G1382	2Co9:13.03		
 2Co9:13	2Co9:13.t6	word	this	G3778	2Co9:13.06		
 2Co9:13	2Co9:13.t7	word	ministry	G1248	2Co9:13.05		
@@ -336,7 +336,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co9:13	2Co9:13.t16	word	obedient	G5292	2Co9:13.12		
 2Co9:13	2Co9:13.t17	word	confession	G3671	2Co9:13.14		
 2Co9:13	2Co9:13.t18	word	of	G1519	2Co9:13.16		
-2Co9:13	2Co9:13.t19	word	the	G3588			2Co9:13.02+2Co9:13.04+2Co9:13.08+2Co9:13.11+2Co9:13.13+2Co9:13.17+2Co9:13.19+2Co9:13.23
+2Co9:13	2Co9:13.t19	word	the	G3588	2Co9:13.17		
 2Co9:13	2Co9:13.t20	word	gospel	G2098	2Co9:13.18		
 2Co9:13	2Co9:13.t21	word	of	G5547	2Co9:13.20		
 2Co9:13	2Co9:13.t22	word	Christ,	G5547	2Co9:13.20		
@@ -367,7 +367,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co9:14	2Co9:14.t11	word	you,	G4771	2Co9:14.07		
 2Co9:14	2Co9:14.t12	word	because	G1223	2Co9:14.08		
 2Co9:14	2Co9:14.t13	word	of	G1223	2Co9:14.08		
-2Co9:14	2Co9:14.t14	word	the	G3588			2Co9:14.09+2Co9:14.12
+2Co9:14	2Co9:14.t14	word	the	G3588	2Co9:14.09		
 2Co9:14	2Co9:14.t15	word	surpassing	G5235	2Co9:14.10		
 2Co9:14	2Co9:14.t16	word	grace	G5485	2Co9:14.11		
 2Co9:14	2Co9:14.t17	word	God	G2316	2Co9:14.13		

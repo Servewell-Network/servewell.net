@@ -12,7 +12,7 @@ Php1:1	Php1:1.t10	word	Jesus,	G2424	Php1:1.06
 Php1:1	Php1:1.t11	Paragraph Start					
 Php1:1	Php1:1.t12	word	To	G3956	Php1:1.07		
 Php1:1	Php1:1.t13	word	all	G3956	Php1:1.07		
-Php1:1	Php1:1.t14	word	the	G3588			Php1:1.08+Php1:1.13
+Php1:1	Php1:1.t14	word	the	G3588	Php1:1.08		
 Php1:1	Php1:1.t15	word	saints	G40	Php1:1.09		
 Php1:1	Php1:1.t16	word	in	G1722	Php1:1.10		
 Php1:1	Php1:1.t17	word	Christ	G5547	Php1:1.11		
@@ -69,10 +69,10 @@ Php1:5	Php1:5.t2	word	of	G1909	Php1:5.01
 Php1:5	Php1:5.t3	word	your	G4771	Php1:5.04		
 Php1:5	Php1:5.t4	word	partnership	G2842	Php1:5.03		
 Php1:5	Php1:5.t5	word	in	G1519	Php1:5.05		
-Php1:5	Php1:5.t6	word	the	G3588			Php1:5.02+Php1:5.06+Php1:5.09+Php1:5.13
+Php1:5	Php1:5.t6	word	the	G3588	Php1:5.06		
 Php1:5	Php1:5.t7	word	gospel	G2098	Php1:5.07		
 Php1:5	Php1:5.t8	word	from	G575	Php1:5.08		
-Php1:5	Php1:5.t9	word	the	G3588			Php1:5.02+Php1:5.06+Php1:5.09+Php1:5.13
+Php1:5	Php1:5.t9	word	the	G3588	Php1:5.09		
 Php1:5	Php1:5.t10	word	first	G4413	Php1:5.10		
 Php1:5	Php1:5.t11	word	day	G2250	Php1:5.11		
 Php1:5	Php1:5.t12	word	until	G891	Php1:5.12		
@@ -134,7 +134,7 @@ Php1:7	Php1:7.t29	word	defense	G627	Php1:7.26
 Php1:7	Php1:7.t30	word	and	G2532	Php1:7.27		
 Php1:7	Php1:7.t31	word	confirmation	G951	Php1:7.28		
 Php1:7	Php1:7.t32	word	of	G3588	Php1:7.29		
-Php1:7	Php1:7.t33	word	the	G3588			Php1:7.11+Php1:7.15+Php1:7.20+Php1:7.25+Php1:7.29+Php1:7.33
+Php1:7	Php1:7.t33	word	the	G3588	Php1:7.29		
 Php1:7	Php1:7.t34	word	gospel,	G2098	Php1:7.30		
 Php1:7	Php1:7.t35	word	you	G4771	Php1:7.36		
 Php1:7	Php1:7.t36	word	are	G1510	Php1:7.37		
@@ -241,7 +241,7 @@ Php1:12	Php1:12.t15	word	actually	G3123	Php1:12.10
 Php1:12	Php1:12.t16	word	served	G2064	Php1:12.15		
 Php1:12	Php1:12.t17	word	to	G1519	Php1:12.11		
 Php1:12	Php1:12.t18	word	advance	G4297	Php1:12.12		
-Php1:12	Php1:12.t19	word	the	G3588			Php1:12.07+Php1:12.13
+Php1:12	Php1:12.t19	word	the	G3588	Php1:12.13		
 Php1:12	Php1:12.t20	word	gospel.	G2098	Php1:12.14		
 Php1:13	Php1:13.t1	word	As	G5620	Php1:13.01		
 Php1:13	Php1:13.t2	word	a	G5620			Php1:13.02+Php1:13.11+Php1:13.14
@@ -270,7 +270,7 @@ Php1:13	Php1:13.t24	word	Christ.	G5547	Php1:13.07
 Php1:14	Php1:14.t1	word	And	G2532	Php1:14.01		
 Php1:14	Php1:14.t2	word	most	G4119	Php1:14.03		
 Php1:14	Php1:14.t3	word	of	G3588	Php1:14.04		
-Php1:14	Php1:14.t4	word	the	G3588			Php1:14.02+Php1:14.04+Php1:14.09+Php1:14.15+Php1:14.17
+Php1:14	Php1:14.t4	word	the	G3588	Php1:14.04		
 Php1:14	Php1:14.t5	word	brothers,	G80	Php1:14.05		
 Php1:14	Php1:14.t6	word	confident	G3982	Php1:14.08		
 Php1:14	Php1:14.t7	word	in	G1722	Php1:14.06		
@@ -285,7 +285,7 @@ Php1:14	Php1:14.t15	word	more	G4057	Php1:14.12
 Php1:14	Php1:14.t16	word	greatly	G4057	Php1:14.12		
 Php1:14	Php1:14.t17	word	to	G2980	Php1:14.13		
 Php1:14	Php1:14.t18	word	speak	G2980	Php1:14.19		
-Php1:14	Php1:14.t19	word	the	G3588			Php1:14.02+Php1:14.04+Php1:14.09+Php1:14.15+Php1:14.17
+Php1:14	Php1:14.t19	word	the	G3588	Php1:14.15		
 Php1:14	Php1:14.t20	word	word	G3056	Php1:14.16		
 Php1:14	Php1:14.t21	Footnotes	NE and WH <i>the word of God</i>				
 Php1:14	Php1:14.t22	word	without	G870	Php1:14.14		
@@ -308,7 +308,7 @@ Php1:15	Php1:15.t15	word	[others]	G5100	None
 Php1:15	Php1:15.t16	word	out	G1223	Php1:15.11		
 Php1:15	Php1:15.t17	word	of	G1223	Php1:15.11		
 Php1:15	Php1:15.t18	word	goodwill.	G2107	Php1:15.12		
-Php1:16	Php1:16.t1	word	The	G3588			Php1:16.01+Php1:16.09
+Php1:16	Php1:16.t1	word	The	G3588	Php1:16.01		
 Php1:16	Php1:16.t2	word	[latter]	G3588	None		
 Php1:16	Php1:16.t3	word	do	G3303	Php1:16.02		
 Php1:16	Php1:16.t4	word	so	G3303	Php1:16.02		
@@ -323,10 +323,10 @@ Php1:16	Php1:16.t12	word	for	G1519	Php1:16.07
 Php1:16	Php1:16.t13	word	[the]	G627	None		
 Php1:16	Php1:16.t14	word	defense	G627	Php1:16.08		
 Php1:16	Php1:16.t15	word	of	G3588	Php1:16.09		
-Php1:16	Php1:16.t16	word	the	G3588			Php1:16.01+Php1:16.09
+Php1:16	Php1:16.t16	word	the	G3588	Php1:16.09		
 Php1:16	Php1:16.t17	word	gospel.	G2098	Php1:16.10		
 Php1:16	Php1:16.t18	Footnotes	BYZ and TR reverse the order of verses 16 and 17.				
-Php1:17	Php1:17.t1	word	The	G3588			Php1:17.01+Php1:17.05+Php1:17.13
+Php1:17	Php1:17.t1	word	The	G3588	Php1:17.01		
 Php1:17	Php1:17.t2	word	[former],	G3588	None		
 Php1:17	Php1:17.t3	word	however,	G1161	Php1:17.02		
 Php1:17	Php1:17.t4	word	preach	G2605	Php1:17.07		
@@ -393,7 +393,7 @@ Php1:19	Php1:19.t8	word	and	G2532	Php1:19.13
 Php1:19	Php1:19.t9	word	[the]	G2024	None		
 Php1:19	Php1:19.t10	word	provision	G2024	Php1:19.14		
 Php1:19	Php1:19.t11	word	of	G3588	Php1:19.15		
-Php1:19	Php1:19.t12	word	the	G3588			Php1:19.10+Php1:19.15
+Php1:19	Php1:19.t12	word	the	G3588	Php1:19.15		
 Php1:19	Php1:19.t13	word	Spirit	G4151	Php1:19.16		
 Php1:19	Php1:19.t14	word	of	G2424	Php1:19.17		
 Php1:19	Php1:19.t15	word	Jesus	G2424	Php1:19.17		
@@ -485,7 +485,7 @@ Php1:23	Php1:23.t1	word	I	G4912	Php1:23.01
 Php1:23	Php1:23.t2	word	am	G4912	Php1:23.01		
 Php1:23	Php1:23.t3	word	torn	G4912	Php1:23.01		
 Php1:23	Php1:23.t4	word	between	G1537	Php1:23.03		
-Php1:23	Php1:23.t5	word	the	G3588			Php1:23.04+Php1:23.06+Php1:23.10
+Php1:23	Php1:23.t5	word	the	G3588	Php1:23.04		
 Php1:23	Php1:23.t6	word	two.	G1417	Php1:23.05		
 Php1:23	Php1:23.t7	word	I	G1939	Php1:23.01		
 Php1:23	Php1:23.t8	word	desire	G1939	Php1:23.07		
@@ -511,7 +511,7 @@ Php1:24	Php1:24.t8	word	that	G1961	Php1:24.03
 Php1:24	Php1:24.t9	word	I	G1961	Php1:24.03		
 Php1:24	Php1:24.t10	word	remain	G1961	Php1:24.03		
 Php1:24	Php1:24.t11	word	in	G1722	Php1:24.04		
-Php1:24	Php1:24.t12	word	the	G3588			Php1:24.01+Php1:24.05
+Php1:24	Php1:24.t12	word	the	G3588	Php1:24.05		
 Php1:24	Php1:24.t13	word	body.	G4561	Php1:24.06		
 Php1:25	Php1:25.t1	Paragraph Start					
 Php1:25	Php1:25.t2	word	Convinced	G3982	Php1:25.03		
@@ -536,7 +536,7 @@ Php1:25	Php1:25.t20	word	progress	G4297	Php1:25.14
 Php1:25	Php1:25.t21	word	and	G2532	Php1:25.15		
 Php1:25	Php1:25.t22	word	joy	G5479	Php1:25.16		
 Php1:25	Php1:25.t23	word	in	G3588	Php1:25.17		
-Php1:25	Php1:25.t24	word	the	G3588			Php1:25.12+Php1:25.17
+Php1:25	Php1:25.t24	word	the	G3588	Php1:25.17		
 Php1:25	Php1:25.t25	word	faith,	G4102	Php1:25.18		
 Php1:26	Php1:26.t1	word	so	G2443	Php1:26.01		
 Php1:26	Php1:26.t2	word	that	G2443	Php1:26.01		
@@ -567,7 +567,7 @@ Php1:27	Php1:27.t7	word	a	G516			Php1:27.03+Php1:27.05+Php1:27.17+Php1:27.28+Php
 Php1:27	Php1:27.t8	word	manner	G516	Php1:27.02		
 Php1:27	Php1:27.t9	word	worthy	G516	Php1:27.02		
 Php1:27	Php1:27.t10	word	of	G3588	Php1:27.03		
-Php1:27	Php1:27.t11	word	the	G3588			Php1:27.03+Php1:27.05+Php1:27.17+Php1:27.28+Php1:27.30
+Php1:27	Php1:27.t11	word	the	G3588	Php1:27.03		
 Php1:27	Php1:27.t12	word	gospel	G2098	Php1:27.04		
 Php1:27	Php1:27.t13	word	of	G5547	Php1:27.06		
 Php1:27	Php1:27.t14	word	Christ.	G5547	Php1:27.06		
@@ -602,10 +602,10 @@ Php1:27	Php1:27.t42	word	as	G1520	Php1:27.25
 Php1:27	Php1:27.t43	word	one	G1520	Php1:27.25		
 Php1:27	Php1:27.t44	Footnotes	Or <i>striving together with one mind</i>				
 Php1:27	Php1:27.t45	word	for	G3588	Php1:27.28		
-Php1:27	Php1:27.t46	word	the	G3588			Php1:27.03+Php1:27.05+Php1:27.17+Php1:27.28+Php1:27.30
+Php1:27	Php1:27.t46	word	the	G3588	Php1:27.28		
 Php1:27	Php1:27.t47	word	faith	G4102	Php1:27.29		
 Php1:27	Php1:27.t48	word	of	G3588	Php1:27.30		
-Php1:27	Php1:27.t49	word	the	G3588			Php1:27.03+Php1:27.05+Php1:27.17+Php1:27.28+Php1:27.30
+Php1:27	Php1:27.t49	word	the	G3588	Php1:27.30		
 Php1:27	Php1:27.t50	word	gospel,	G2098	Php1:27.31		
 Php1:28	Php1:28.t1	word	without	G4426	Php1:28.03		
 Php1:28	Php1:28.t2	word	being	G4426	Php1:28.03		
@@ -662,7 +662,7 @@ Php1:30	Php1:30.t1	word	[since]	G2192	None
 Php1:30	Php1:30.t2	word	you	G2192	Php1:30.06		
 Php1:30	Php1:30.t3	word	are	G2192	Php1:30.04		
 Php1:30	Php1:30.t4	word	encountering	G2192	Php1:30.04		
-Php1:30	Php1:30.t5	word	the	G3588			Php1:30.01
+Php1:30	Php1:30.t5	word	the	G3588	Php1:30.01		
 Php1:30	Php1:30.t6	word	same	G846	Php1:30.02		
 Php1:30	Php1:30.t7	word	struggle	G73	Php1:30.03		
 Php1:30	Php1:30.t8	word	you	G3708	Php1:30.06		

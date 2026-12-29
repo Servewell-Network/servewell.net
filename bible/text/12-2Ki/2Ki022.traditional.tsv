@@ -156,13 +156,13 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki22:5	2Ki22:5.t28	word	give	H5414	2Ki22:5.15		
 2Ki22:5	2Ki22:5.t29	word	it	H853	2Ki22:5.17		
 2Ki22:5	2Ki22:5.t30	word	to	H6213	2Ki22:5.18		
-2Ki22:5	2Ki22:5.t31	word	the	H6213			2Ki22:5.8+2Ki22:5.10+2Ki22:5.20+2Ki22:5.29
+2Ki22:5	2Ki22:5.t31	word	the	H6213	2Ki22:5.20		
 2Ki22:5	2Ki22:5.t32	word	workmen	H6213	2Ki22:5.21		
 2Ki22:5	2Ki22:5.t33	word	repairing	H2388	2Ki22:5.27		
 2Ki22:5	2Ki22:5.t34	word	the	H919			2Ki22:5.8+2Ki22:5.10+2Ki22:5.20+2Ki22:5.29
 2Ki22:5	2Ki22:5.t35	word	damages	H919	2Ki22:5.28		
 2Ki22:5	2Ki22:5.t36	word	to	H1004	2Ki22:5.30		
-2Ki22:5	2Ki22:5.t37	word	the	H1004			2Ki22:5.8+2Ki22:5.10+2Ki22:5.20+2Ki22:5.29
+2Ki22:5	2Ki22:5.t37	word	the	H1004	2Ki22:5.29		
 2Ki22:5	2Ki22:5.t38	word	house	H1004	2Ki22:5.30		
 2Ki22:5	2Ki22:5.t39	word	of	H3068	2Ki22:5.13		
 2Ki22:5	2Ki22:5.t40	word	the	H3068			2Ki22:5.8+2Ki22:5.10+2Ki22:5.20+2Ki22:5.29
@@ -268,7 +268,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki22:9	2Ki22:9.t30	word	the	H3027			2Ki22:9.4+2Ki22:9.8+2Ki22:9.14+2Ki22:9.24+2Ki22:9.26+2Ki22:9.37+2Ki22:9.39
 2Ki22:9	2Ki22:9.t31	word	hands	H3027	2Ki22:9.35		
 2Ki22:9	2Ki22:9.t32	word	of	H6213	2Ki22:9.35		
-2Ki22:9	2Ki22:9.t33	word	the	H6213			2Ki22:9.4+2Ki22:9.8+2Ki22:9.14+2Ki22:9.24+2Ki22:9.26+2Ki22:9.37+2Ki22:9.39
+2Ki22:9	2Ki22:9.t33	word	the	H6213	2Ki22:9.37		
 2Ki22:9	2Ki22:9.t34	word	workers	H6213	2Ki22:9.38		
 2Ki22:9	2Ki22:9.t35	word	and	H6485	2Ki22:9.30		
 2Ki22:9	2Ki22:9.t36	word	supervisors	H6485	2Ki22:9.40		

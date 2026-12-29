@@ -106,7 +106,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ch34:4	2Ch34:4.t2	word	in	H6440	2Ch34:4.31		
 2Ch34:4	2Ch34:4.t3	word	his	H6440	2Ch34:4.4		
 2Ch34:4	2Ch34:4.t4	word	presence	H6440	2Ch34:4.4		
-2Ch34:4	2Ch34:4.t5	word	the	H4196			2Ch34:4.8+2Ch34:4.11+2Ch34:4.23+2Ch34:4.26+2Ch34:4.29+2Ch34:4.39+2Ch34:4.41
+2Ch34:4	2Ch34:4.t5	word	the	H4196	2Ch34:4.11		
 2Ch34:4	2Ch34:4.t6	word	altars	H4196	2Ch34:4.12		
 2Ch34:4	2Ch34:4.t7	word	of	H1168	2Ch34:4.7		
 2Ch34:4	2Ch34:4.t8	word	the	H1168	2Ch34:4.8		
@@ -996,7 +996,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ch34:30	2Ch34:30.t10	word	LORD	H3068	2Ch34:30.7		
 2Ch34:30	2Ch34:30.t11	word	with	H3605	2Ch34:30.9		
 2Ch34:30	2Ch34:30.t12	word	all	H3605	2Ch34:30.9		
-2Ch34:30	2Ch34:30.t13	word	the	H3427			2Ch34:30.3+2Ch34:30.17+2Ch34:30.20+2Ch34:30.25+2Ch34:30.44+2Ch34:30.46
+2Ch34:30	2Ch34:30.t13	word	the	H3427	2Ch34:30.25		
 2Ch34:30	2Ch34:30.t14	word	people	H3427	2Ch34:30.26		
 2Ch34:30	2Ch34:30.t15	word	of	H3063	2Ch34:30.11		
 2Ch34:30	2Ch34:30.t16	word	Judah	H3063	2Ch34:30.12		

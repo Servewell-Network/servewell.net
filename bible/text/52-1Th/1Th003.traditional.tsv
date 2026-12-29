@@ -32,7 +32,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Th3:2	1Th3:2.t10	word	God	G2316	1Th3:2.13		
 1Th3:2	1Th3:2.t11	Footnotes	Or <i>our brother and God’s fellow worker</i>; NE, WH, BYZ, and TR <i>our brother and minister of God</i>				
 1Th3:2	1Th3:2.t12	word	in	G1722	1Th3:2.14		
-1Th3:2	1Th3:2.t13	word	the	G3588			1Th3:2.04+1Th3:2.12+1Th3:2.15+1Th3:2.17+1Th3:2.20+1Th3:2.27
+1Th3:2	1Th3:2.t13	word	the	G3588	1Th3:2.15		
 1Th3:2	1Th3:2.t14	word	gospel	G2098	1Th3:2.16		
 1Th3:2	1Th3:2.t15	word	of	G5547	1Th3:2.18		
 1Th3:2	1Th3:2.t16	word	Christ,	G5547	1Th3:2.18		
@@ -109,7 +109,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Th3:5	1Th3:5.t19	word	[for	G3361	None		
 1Th3:5	1Th3:5.t20	word	fear	G3361	1Th3:5.13		
 1Th3:5	1Th3:5.t21	word	that]	G3361	None		
-1Th3:5	1Th3:5.t22	word	the	G3588			1Th3:5.08+1Th3:5.10+1Th3:5.17+1Th3:5.23
+1Th3:5	1Th3:5.t22	word	the	G3588	1Th3:5.17		
 1Th3:5	1Th3:5.t23	word	tempter	G3985	1Th3:5.18		
 1Th3:5	1Th3:5.t24	word	{had}	G4459	None		
 1Th3:5	1Th3:5.t25	word	somehow	G4459	1Th3:5.14		
@@ -261,7 +261,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Th3:11	1Th3:11.t17	word	you.	G4771	1Th3:11.19		
 1Th3:12	1Th3:12.t1	word	And	G1161	1Th3:12.06		
 1Th3:12	1Th3:12.t2	word	{may}	G3588	None		
-1Th3:12	1Th3:12.t3	word	the	G3588			1Th3:12.03+1Th3:12.08
+1Th3:12	1Th3:12.t3	word	the	G3588	1Th3:12.03		
 1Th3:12	1Th3:12.t4	word	Lord	G2962	1Th3:12.04		
 1Th3:12	1Th3:12.t5	word	cause	G4121	1Th3:12.05		
 1Th3:12	1Th3:12.t6	word	you	G4121	1Th3:12.05		
@@ -302,7 +302,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Th3:13	1Th3:13.t15	word	and	G2532	1Th3:13.13		
 1Th3:13	1Th3:13.t16	word	Father	G3962	1Th3:13.14		
 1Th3:13	1Th3:13.t17	word	at	G1722	1Th3:13.16		
-1Th3:13	1Th3:13.t18	word	the	G3588			1Th3:13.02+1Th3:13.05+1Th3:13.11+1Th3:13.17+1Th3:13.19+1Th3:13.26
+1Th3:13	1Th3:13.t18	word	the	G3588	1Th3:13.17		
 1Th3:13	1Th3:13.t19	word	coming	G3952	1Th3:13.18		
 1Th3:13	1Th3:13.t20	word	of	G1473	1Th3:13.21		
 1Th3:13	1Th3:13.t21	word	our	G1473	1Th3:13.21		

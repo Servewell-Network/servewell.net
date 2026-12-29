@@ -11,21 +11,21 @@ Act9:1	Act9:1.t9	word	out	G1709	Act9:1.05
 Act9:1	Act9:1.t10	word	murderous	G5408	Act9:1.08		
 Act9:1	Act9:1.t11	word	threats	G547	Act9:1.06		
 Act9:1	Act9:1.t12	word	against	G1519	Act9:1.09		
-Act9:1	Act9:1.t13	word	the	G3588			Act9:1.01+Act9:1.10+Act9:1.12+Act9:1.15
+Act9:1	Act9:1.t13	word	the	G3588	Act9:1.10		
 Act9:1	Act9:1.t14	word	disciples	G3101	Act9:1.11		
 Act9:1	Act9:1.t15	word	of	G3588	Act9:1.12		
-Act9:1	Act9:1.t16	word	the	G3588			Act9:1.01+Act9:1.10+Act9:1.12+Act9:1.15
+Act9:1	Act9:1.t16	word	the	G3588	Act9:1.12		
 Act9:1	Act9:1.t17	word	Lord.	G2962	Act9:1.13		
 Act9:1	Act9:1.t18	word	He	G4334	Act9:1.14		
 Act9:1	Act9:1.t19	word	approached	G4334	Act9:1.14		
-Act9:1	Act9:1.t20	word	the	G3588			Act9:1.01+Act9:1.10+Act9:1.12+Act9:1.15
+Act9:1	Act9:1.t20	word	the	G3588	Act9:1.15		
 Act9:1	Act9:1.t21	word	high	G749	Act9:1.16		
 Act9:1	Act9:1.t22	word	priest	G749	Act9:1.16		
 Act9:2	Act9:2.t1	word	and	G154	Act9:2.01		
 Act9:2	Act9:2.t2	word	requested	G154	Act9:2.01		
 Act9:2	Act9:2.t3	word	letters	G1992	Act9:2.04		
 Act9:2	Act9:2.t4	word	to	G4314	Act9:2.07		
-Act9:2	Act9:2.t5	word	the	G3588			Act9:2.08+Act9:2.14
+Act9:2	Act9:2.t5	word	the	G3588	Act9:2.08		
 Act9:2	Act9:2.t6	word	synagogues	G4864	Act9:2.09		
 Act9:2	Act9:2.t7	word	in	G1519	Act9:2.05		
 Act9:2	Act9:2.t8	word	Damascus,	G1154	Act9:2.06		
@@ -40,7 +40,7 @@ Act9:2	Act9:2.t16	word	[or]	G2532	None
 Act9:2	Act9:2.t17	word	women	G1135	Act9:2.20		
 Act9:2	Act9:2.t18	word	belonging	G1510	Act9:2.16		
 Act9:2	Act9:2.t19	word	to	G3588	Act9:2.14		
-Act9:2	Act9:2.t20	word	the	G3588			Act9:2.08+Act9:2.14
+Act9:2	Act9:2.t20	word	the	G3588	Act9:2.14		
 Act9:2	Act9:2.t21	word	Way,	G3598	Act9:2.15		
 Act9:2	Act9:2.t22	word	he	G1210	Act9:2.21		
 Act9:2	Act9:2.t23	word	could	G1210	Act9:2.21		
@@ -71,7 +71,7 @@ Act9:3	Act9:3.t18	word	him.	G846	Act9:3.12
 Act9:4	Act9:4.t1	word	He	G4098	Act9:4.02		
 Act9:4	Act9:4.t2	word	fell	G4098	Act9:4.02		
 Act9:4	Act9:4.t3	word	to	G1909	Act9:4.03		
-Act9:4	Act9:4.t4	word	the	G3588			Act9:4.04
+Act9:4	Act9:4.t4	word	the	G3588	Act9:4.04		
 Act9:4	Act9:4.t5	word	ground	G1093	Act9:4.05		
 Act9:4	Act9:4.t6	word	[and]	G191	None		
 Act9:4	Act9:4.t7	word	heard	G191	Act9:4.06		
@@ -115,7 +115,7 @@ Act9:6	Act9:6.t4	word	up	G450	Act9:6.17
 Act9:6	Act9:6.t5	word	and	G2532	Act9:6.03		
 Act9:6	Act9:6.t6	word	go	G1525	Act9:6.19		
 Act9:6	Act9:6.t7	word	into	G1525	Act9:6.19		
-Act9:6	Act9:6.t8	word	the	G3588			Act9:6.12+Act9:6.21
+Act9:6	Act9:6.t8	word	the	G3588	Act9:6.21		
 Act9:6	Act9:6.t9	word	city,	G4172	Act9:6.22		
 Act9:6	Act9:6.t10	word	and	G2532	Act9:6.23		
 Act9:6	Act9:6.t11	word	you	G2980	Act9:6.09		
@@ -138,7 +138,7 @@ Act9:7	Act9:7.t8	word	[there]	G2476	None
 Act9:7	Act9:7.t9	word	speechless.	G1769	Act9:7.08		
 Act9:7	Act9:7.t10	word	They	G191	Act9:7.09		
 Act9:7	Act9:7.t11	word	heard	G191	Act9:7.09		
-Act9:7	Act9:7.t12	word	the	G3588			Act9:7.01+Act9:7.04+Act9:7.11
+Act9:7	Act9:7.t12	word	the	G3588	Act9:7.11		
 Act9:7	Act9:7.t13	word	voice	G5456	Act9:7.12		
 Act9:7	Act9:7.t14	word	but	G1161	Act9:7.02		
 Act9:7	Act9:7.t15	word	did	G2334	Act9:7.15		
@@ -149,7 +149,7 @@ Act9:8	Act9:8.t1	word	Saul	G4569	Act9:8.04
 Act9:8	Act9:8.t2	word	got	G1453	Act9:8.01		
 Act9:8	Act9:8.t3	word	up	G1453	Act9:8.01		
 Act9:8	Act9:8.t4	word	from	G575	Act9:8.05		
-Act9:8	Act9:8.t5	word	the	G3588			Act9:8.03+Act9:8.06+Act9:8.10
+Act9:8	Act9:8.t5	word	the	G3588	Act9:8.06		
 Act9:8	Act9:8.t6	word	ground,	G1093	Act9:8.07		
 Act9:8	Act9:8.t7	word	but	G1161	Act9:8.02		
 Act9:8	Act9:8.t8	word	when	G455	Act9:8.08		
@@ -198,7 +198,7 @@ Act9:10	Act9:10.t7	word	a	G5100			Act9:10.15+Act9:10.18
 Act9:10	Act9:10.t8	word	disciple	G3101	Act9:10.04		
 Act9:10	Act9:10.t9	word	named	G3686	Act9:10.07		
 Act9:10	Act9:10.t10	word	Ananias.	G367	Act9:10.08		
-Act9:10	Act9:10.t11	word	The	G3588			Act9:10.15+Act9:10.18
+Act9:10	Act9:10.t11	word	The	G3588	Act9:10.15		
 Act9:10	Act9:10.t12	word	Lord	G2962	Act9:10.16		
 Act9:10	Act9:10.t13	word	spoke	G2036	Act9:10.10		
 Act9:10	Act9:10.t14	word	to	G4314	Act9:10.11		
@@ -302,7 +302,7 @@ Act9:14	Act9:14.t5	word	here	G5602	Act9:14.02
 Act9:14	Act9:14.t6	word	with	G2192	Act9:14.03		
 Act9:14	Act9:14.t7	word	authority	G1849	Act9:14.04		
 Act9:14	Act9:14.t8	word	from	G3844	Act9:14.05		
-Act9:14	Act9:14.t9	word	the	G3588			Act9:14.06+Act9:14.10+Act9:14.12
+Act9:14	Act9:14.t9	word	the	G3588	Act9:14.06		
 Act9:14	Act9:14.t10	word	chief	G749	Act9:14.07		
 Act9:14	Act9:14.t11	word	priests	G749	Act9:14.07		
 Act9:14	Act9:14.t12	word	to	G1210	Act9:14.08		
@@ -317,7 +317,7 @@ Act9:15	Act9:15.t1	Paragraph Start
 Act9:15	Act9:15.t2	word	“Go!”	G4198	Act9:15.07		
 Act9:15	Act9:15.t3	End Text	</span>				
 Act9:15	Act9:15.t4	word	said	G2036	Act9:15.01		
-Act9:15	Act9:15.t5	word	the	G3588			Act9:15.05+Act9:15.14+Act9:15.16+Act9:15.20
+Act9:15	Act9:15.t5	word	the	G3588	Act9:15.05		
 Act9:15	Act9:15.t6	word	Lord.	G2962	Act9:15.06		
 Act9:15	Act9:15.t7	Paragraph Start					
 Act9:15	Act9:15.t8	word	“This	G3778	Act9:15.13		
@@ -331,7 +331,7 @@ Act9:15	Act9:15.t15	word	carry	G941	Act9:15.15
 Act9:15	Act9:15.t16	word	My	G1473	Act9:15.12		
 Act9:15	Act9:15.t17	word	name	G3686	Act9:15.17		
 Act9:15	Act9:15.t18	word	before	G1799	Act9:15.19		
-Act9:15	Act9:15.t19	word	the	G3588			Act9:15.05+Act9:15.14+Act9:15.16+Act9:15.20
+Act9:15	Act9:15.t19	word	the	G3588	Act9:15.20		
 Act9:15	Act9:15.t20	word	Gentiles	G1484	Act9:15.21		
 Act9:15	Act9:15.t21	word	and	G5037	Act9:15.22		
 Act9:15	Act9:15.t22	word	their	G5037	Act9:15.22		
@@ -360,7 +360,7 @@ Act9:17	Act9:17.t2	word	[So]	G1161	None
 Act9:17	Act9:17.t3	word	Ananias	G367	Act9:17.03		
 Act9:17	Act9:17.t4	word	went	G565	Act9:17.01		
 Act9:17	Act9:17.t5	word	to	G3588	Act9:17.25		
-Act9:17	Act9:17.t6	word	the	G3588			Act9:17.07+Act9:17.13+Act9:17.18+Act9:17.23+Act9:17.27
+Act9:17	Act9:17.t6	word	the	G3588	Act9:17.07		
 Act9:17	Act9:17.t7	word	house,	G3614	Act9:17.08		
 Act9:17	Act9:17.t8	word	and	G2532	Act9:17.09		
 Act9:17	Act9:17.t9	word	[when]	G2532	None		
@@ -376,7 +376,7 @@ Act9:17	Act9:17.t18	word	“Brother	G80	Act9:17.17
 Act9:17	Act9:17.t19	word	Saul,”	G4549	Act9:17.16		
 Act9:17	Act9:17.t20	word	he	G2036	Act9:17.15		
 Act9:17	Act9:17.t21	word	said,	G2036	Act9:17.15		
-Act9:17	Act9:17.t22	word	“the	G3588			Act9:17.07+Act9:17.13+Act9:17.18+Act9:17.23+Act9:17.27
+Act9:17	Act9:17.t22	word	“the	G3588	Act9:17.18		
 Act9:17	Act9:17.t23	word	Lord	G2962	Act9:17.19		
 Act9:17	Act9:17.t24	word	Jesus,	G2424	Act9:17.22		
 Act9:17	Act9:17.t25	word	who	G3588	Act9:17.07		
@@ -384,7 +384,7 @@ Act9:17	Act9:17.t26	word	appeared	G3708	Act9:17.24
 Act9:17	Act9:17.t27	word	to	G4771	Act9:17.25		
 Act9:17	Act9:17.t28	word	you	G4771	Act9:17.25		
 Act9:17	Act9:17.t29	word	on	G1722	Act9:17.26		
-Act9:17	Act9:17.t30	word	the	G3588			Act9:17.07+Act9:17.13+Act9:17.18+Act9:17.23+Act9:17.27
+Act9:17	Act9:17.t30	word	the	G3588	Act9:17.27		
 Act9:17	Act9:17.t31	word	road	G3598	Act9:17.28		
 Act9:17	Act9:17.t32	word	[as]	G3739	None		
 Act9:17	Act9:17.t33	word	you	G2064	Act9:17.25		
@@ -457,12 +457,12 @@ Act9:20	Act9:20.t6	word	to	G2784	Act9:20.06
 Act9:20	Act9:20.t7	word	proclaim	G2784	Act9:20.06		
 Act9:20	Act9:20.t8	word	Jesus	G2424	Act9:20.08		
 Act9:20	Act9:20.t9	word	in	G1722	Act9:20.03		
-Act9:20	Act9:20.t10	word	the	G3588			Act9:20.04+Act9:20.07+Act9:20.12+Act9:20.14
+Act9:20	Act9:20.t10	word	the	G3588	Act9:20.04		
 Act9:20	Act9:20.t11	word	synagogues,	G4864	Act9:20.05		
 Act9:20	Act9:20.t12	word	[declaring],	G3754	Act9:20.09		
 Act9:20	Act9:20.t13	word	“He	G3778	Act9:20.10		
 Act9:20	Act9:20.t14	word	is	G1510	Act9:20.11		
-Act9:20	Act9:20.t15	word	the	G3588			Act9:20.04+Act9:20.07+Act9:20.12+Act9:20.14
+Act9:20	Act9:20.t15	word	the	G3588	Act9:20.12		
 Act9:20	Act9:20.t16	word	Son	G5207	Act9:20.13		
 Act9:20	Act9:20.t17	word	of	G2316	Act9:20.15		
 Act9:20	Act9:20.t18	word	God.”	G2316	Act9:20.15		
@@ -477,7 +477,7 @@ Act9:21	Act9:21.t8	word	and	G2532	Act9:21.06
 Act9:21	Act9:21.t9	word	asked,	G2036	Act9:21.06		
 Act9:21	Act9:21.t10	word	“Isn’t	G1510	Act9:21.10		
 Act9:21	Act9:21.t11	word	this	G3778	Act9:21.09		
-Act9:21	Act9:21.t12	word	the	G3588			Act9:21.04+Act9:21.11+Act9:21.15+Act9:21.17+Act9:21.30
+Act9:21	Act9:21.t12	word	the	G3588	Act9:21.11		
 Act9:21	Act9:21.t13	word	[man	G3588	None		
 Act9:21	Act9:21.t14	word	who]	G3588	None		
 Act9:21	Act9:21.t15	word	wreaked	G4199	Act9:21.12		
@@ -502,7 +502,7 @@ Act9:21	Act9:21.t33	word	them	G846	Act9:21.27
 Act9:21	Act9:21.t34	word	as	G1210	Act9:21.26		
 Act9:21	Act9:21.t35	word	prisoners	G1210	Act9:21.26		
 Act9:21	Act9:21.t36	word	to	G1909	Act9:21.29		
-Act9:21	Act9:21.t37	word	the	G3588			Act9:21.04+Act9:21.11+Act9:21.15+Act9:21.17+Act9:21.30
+Act9:21	Act9:21.t37	word	the	G3588	Act9:21.30		
 Act9:21	Act9:21.t38	word	chief	G749	Act9:21.31		
 Act9:21	Act9:21.t39	word	priests?”	G749	Act9:21.31		
 Act9:22	Act9:22.t1	Paragraph Start					
@@ -516,7 +516,7 @@ Act9:22	Act9:22.t8	word	more,	G3123	Act9:22.03
 Act9:22	Act9:22.t9	word	and	G2532	Act9:22.05		
 Act9:22	Act9:22.t10	word	he	G4797	Act9:22.06		
 Act9:22	Act9:22.t11	word	confounded	G4797	Act9:22.06		
-Act9:22	Act9:22.t12	word	the	G3588			Act9:22.07+Act9:22.09+Act9:22.17
+Act9:22	Act9:22.t12	word	the	G3588	Act9:22.07		
 Act9:22	Act9:22.t13	word	Jews	G2453	Act9:22.08		
 Act9:22	Act9:22.t14	word	living	G2730	Act9:22.10		
 Act9:22	Act9:22.t15	word	in	G1722	Act9:22.11		
@@ -526,7 +526,7 @@ Act9:22	Act9:22.t18	word	proving	G4822	Act9:22.13
 Act9:22	Act9:22.t19	word	that	G3754	Act9:22.14		
 Act9:22	Act9:22.t20	word	[Jesus]	G3778	None		
 Act9:22	Act9:22.t21	word	is	G1510	Act9:22.16		
-Act9:22	Act9:22.t22	word	the	G3588			Act9:22.07+Act9:22.09+Act9:22.17
+Act9:22	Act9:22.t22	word	the	G3588	Act9:22.17		
 Act9:22	Act9:22.t23	word	Christ.	G5547	Act9:22.18		
 Act9:23	Act9:23.t1	Heading	The Escape from Damascus				
 Act9:23	Act9:23.t2	Paragraph Start					
@@ -535,7 +535,7 @@ Act9:23	Act9:23.t4	word	many	G2425	Act9:23.05
 Act9:23	Act9:23.t5	word	days	G2250	Act9:23.04		
 Act9:23	Act9:23.t6	word	had	G4137	Act9:23.03		
 Act9:23	Act9:23.t7	word	passed,	G4137	Act9:23.03		
-Act9:23	Act9:23.t8	word	the	G3588			Act9:23.07
+Act9:23	Act9:23.t8	word	the	G3588	Act9:23.07		
 Act9:23	Act9:23.t9	word	Jews	G2453	Act9:23.08		
 Act9:23	Act9:23.t10	word	conspired	G4823	Act9:23.06		
 Act9:23	Act9:23.t11	word	to	G337	Act9:23.09		
@@ -552,7 +552,7 @@ Act9:24	Act9:24.t8	word	and	G5037	Act9:24.14
 Act9:24	Act9:24.t9	word	night	G3571	Act9:24.16		
 Act9:24	Act9:24.t10	word	they	G3906	Act9:24.19		
 Act9:24	Act9:24.t11	word	watched	G3906	Act9:24.08		
-Act9:24	Act9:24.t12	word	the	G3588			Act9:24.03+Act9:24.05+Act9:24.11
+Act9:24	Act9:24.t12	word	the	G3588	Act9:24.11		
 Act9:24	Act9:24.t13	word	[city]	G4439	None		
 Act9:24	Act9:24.t14	word	gates	G4439	Act9:24.12		
 Act9:24	Act9:24.t15	word	in	G3704	Act9:24.17		
@@ -577,7 +577,7 @@ Act9:25	Act9:25.t14	word	through	G1223	Act9:25.07
 Act9:25	Act9:25.t15	word	[a	G1223			Act9:25.03+Act9:25.08
 Act9:25	Act9:25.t16	word	window]	G1223	Act9:25.07		
 Act9:25	Act9:25.t17	word	in	G3588	Act9:25.03		
-Act9:25	Act9:25.t18	word	the	G3588			Act9:25.03+Act9:25.08
+Act9:25	Act9:25.t18	word	the	G3588	Act9:25.08		
 Act9:25	Act9:25.t19	word	wall.	G5038	Act9:25.09		
 Act9:25	Act9:25.t20	Footnotes	Literally <i>through the wall</i>; see 2 Corinthians 11:33.				
 Act9:26	Act9:26.t1	Heading	Saul in Jerusalem				
@@ -591,7 +591,7 @@ Act9:26	Act9:26.t8	word	he	G3985	Act9:26.07
 Act9:26	Act9:26.t9	word	tried	G3985	Act9:26.07		
 Act9:26	Act9:26.t10	word	to	G2853	Act9:26.08		
 Act9:26	Act9:26.t11	word	join	G2853	Act9:26.08		
-Act9:26	Act9:26.t12	word	the	G3588			Act9:26.03+Act9:26.09
+Act9:26	Act9:26.t12	word	the	G3588	Act9:26.09		
 Act9:26	Act9:26.t13	word	disciples,	G3101	Act9:26.10		
 Act9:26	Act9:26.t14	word	[but]	G2532	None		
 Act9:26	Act9:26.t15	word	they	G5399	Act9:26.13		
@@ -612,7 +612,7 @@ Act9:27	Act9:27.t2	word	Barnabas	G921	Act9:27.01
 Act9:27	Act9:27.t3	word	brought	G71	Act9:27.05		
 Act9:27	Act9:27.t4	word	[him]	G71	None		
 Act9:27	Act9:27.t5	word	to	G4314	Act9:27.06		
-Act9:27	Act9:27.t6	word	the	G3588			Act9:27.07+Act9:27.14+Act9:27.17+Act9:27.29+Act9:27.31
+Act9:27	Act9:27.t6	word	the	G3588	Act9:27.07		
 Act9:27	Act9:27.t7	word	apostles	G652	Act9:27.08		
 Act9:27	Act9:27.t8	word	and	G2532	Act9:27.09		
 Act9:27	Act9:27.t9	word	described	G1334	Act9:27.10		
@@ -620,7 +620,7 @@ Act9:27	Act9:27.t10	word	how	G4459	Act9:27.12
 Act9:27	Act9:27.t11	word	[Saul]	G3708	None		
 Act9:27	Act9:27.t12	word	had	G3708	Act9:27.16		
 Act9:27	Act9:27.t13	word	seen	G3708	Act9:27.16		
-Act9:27	Act9:27.t14	word	the	G3588			Act9:27.07+Act9:27.14+Act9:27.17+Act9:27.29+Act9:27.31
+Act9:27	Act9:27.t14	word	the	G3588	Act9:27.17		
 Act9:27	Act9:27.t15	word	Lord,	G2962	Act9:27.18		
 Act9:27	Act9:27.t16	word	[who]	G3754	None		
 Act9:27	Act9:27.t17	word	had	G2980	Act9:27.16		
@@ -628,7 +628,7 @@ Act9:27	Act9:27.t18	word	spoken	G2980	Act9:27.21
 Act9:27	Act9:27.t19	word	to	G846	Act9:27.06		
 Act9:27	Act9:27.t20	word	him	G846	Act9:27.04		
 Act9:27	Act9:27.t21	word	on	G1722	Act9:27.13		
-Act9:27	Act9:27.t22	word	the	G3588			Act9:27.07+Act9:27.14+Act9:27.17+Act9:27.29+Act9:27.31
+Act9:27	Act9:27.t22	word	the	G3588	Act9:27.14		
 Act9:27	Act9:27.t23	word	road	G3598	Act9:27.15		
 Act9:27	Act9:27.t24	word	[to	G3598	None		
 Act9:27	Act9:27.t25	word	Damascus],	G3598	None		
@@ -642,7 +642,7 @@ Act9:27	Act9:27.t32	word	in	G1722	Act9:27.28
 Act9:27	Act9:27.t33	word	[that	G1154	None		
 Act9:27	Act9:27.t34	word	city]	G1154	None		
 Act9:27	Act9:27.t35	word	in	G1722	Act9:27.28		
-Act9:27	Act9:27.t36	word	the	G3588			Act9:27.07+Act9:27.14+Act9:27.17+Act9:27.29+Act9:27.31
+Act9:27	Act9:27.t36	word	the	G3588	Act9:27.29		
 Act9:27	Act9:27.t37	word	name	G3686	Act9:27.30		
 Act9:27	Act9:27.t38	word	of	G2424	Act9:27.32		
 Act9:27	Act9:27.t39	word	Jesus.	G2424	Act9:27.32		
@@ -661,17 +661,17 @@ Act9:28	Act9:28.t12	word	[and]	G3955	None
 Act9:28	Act9:28.t13	word	speaking	G3955	Act9:28.11		
 Act9:28	Act9:28.t14	word	boldly	G3955	Act9:28.11		
 Act9:28	Act9:28.t15	word	in	G1722	Act9:28.12		
-Act9:28	Act9:28.t16	word	the	G3588			Act9:28.13+Act9:28.15
+Act9:28	Act9:28.t16	word	the	G3588	Act9:28.13		
 Act9:28	Act9:28.t17	word	name	G3686	Act9:28.14		
 Act9:28	Act9:28.t18	word	of	G3588	Act9:28.15		
-Act9:28	Act9:28.t19	word	the	G3588			Act9:28.13+Act9:28.15
+Act9:28	Act9:28.t19	word	the	G3588	Act9:28.15		
 Act9:28	Act9:28.t20	word	Lord.	G2962	Act9:28.16		
 Act9:29	Act9:29.t1	word	He	G2980	Act9:29.01		
 Act9:29	Act9:29.t2	word	talked	G2980	Act9:29.01		
 Act9:29	Act9:29.t3	word	and	G2532	Act9:29.03		
 Act9:29	Act9:29.t4	word	debated	G4802	Act9:29.04		
 Act9:29	Act9:29.t5	word	with	G4314	Act9:29.05		
-Act9:29	Act9:29.t6	word	the	G3588			Act9:29.06+Act9:29.08
+Act9:29	Act9:29.t6	word	the	G3588	Act9:29.06		
 Act9:29	Act9:29.t7	word	Grecian	G1675	Act9:29.07		
 Act9:29	Act9:29.t8	word	Jews,	G1675	Act9:29.07		
 Act9:29	Act9:29.t9	Footnotes	Or <i>Hellenists</i>				
@@ -682,7 +682,7 @@ Act9:29	Act9:29.t13	word	to	G337	Act9:29.11
 Act9:29	Act9:29.t14	word	kill	G337	Act9:29.11		
 Act9:29	Act9:29.t15	word	him.	G846	Act9:29.12		
 Act9:30	Act9:30.t1	word	[When]	G1161	None		
-Act9:30	Act9:30.t2	word	the	G3588			Act9:30.03
+Act9:30	Act9:30.t2	word	the	G3588	Act9:30.03		
 Act9:30	Act9:30.t3	word	brothers	G80	Act9:30.04		
 Act9:30	Act9:30.t4	word	learned	G1921	Act9:30.01		
 Act9:30	Act9:30.t5	word	of	G1921	Act9:30.01		
@@ -722,16 +722,16 @@ Act9:31	Act9:31.t20	word	and	G2532	Act9:31.16
 Act9:31	Act9:31.t21	word	numbers,	G4129	Act9:31.28		
 Act9:31	Act9:31.t22	word	living	G4198	Act9:31.17		
 Act9:31	Act9:31.t23	word	in	G3588	Act9:31.18		
-Act9:31	Act9:31.t24	word	the	G3588			Act9:31.01+Act9:31.07+Act9:31.18+Act9:31.20+Act9:31.23+Act9:31.25
+Act9:31	Act9:31.t24	word	the	G3588	Act9:31.18		
 Act9:31	Act9:31.t25	word	fear	G5401	Act9:31.19		
 Act9:31	Act9:31.t26	word	of	G3588	Act9:31.18		
-Act9:31	Act9:31.t27	word	the	G3588			Act9:31.01+Act9:31.07+Act9:31.18+Act9:31.20+Act9:31.23+Act9:31.25
+Act9:31	Act9:31.t27	word	the	G3588	Act9:31.20		
 Act9:31	Act9:31.t28	word	Lord	G2962	Act9:31.21		
 Act9:31	Act9:31.t29	word	and	G2532	Act9:31.22		
-Act9:31	Act9:31.t30	word	the	G3588			Act9:31.01+Act9:31.07+Act9:31.18+Act9:31.20+Act9:31.23+Act9:31.25
+Act9:31	Act9:31.t30	word	the	G3588	Act9:31.23		
 Act9:31	Act9:31.t31	word	encouragement	G3874	Act9:31.24		
 Act9:31	Act9:31.t32	word	of	G3588	Act9:31.23		
-Act9:31	Act9:31.t33	word	the	G3588			Act9:31.01+Act9:31.07+Act9:31.18+Act9:31.20+Act9:31.23+Act9:31.25
+Act9:31	Act9:31.t33	word	the	G3588	Act9:31.25		
 Act9:31	Act9:31.t34	word	Holy	G40	Act9:31.26		
 Act9:31	Act9:31.t35	word	Spirit.	G4151	Act9:31.27		
 Act9:32	Act9:32.t1	Paragraph Start					
@@ -745,7 +745,7 @@ Act9:32	Act9:32.t8	word	he	G2718	Act9:32.07
 Act9:32	Act9:32.t9	word	went	G2718	Act9:32.07		
 Act9:32	Act9:32.t10	word	to	G2718	Act9:32.07		
 Act9:32	Act9:32.t11	word	[visit]	G2718	None		
-Act9:32	Act9:32.t12	word	the	G3588			Act9:32.10+Act9:32.12
+Act9:32	Act9:32.t12	word	the	G3588	Act9:32.10		
 Act9:32	Act9:32.t13	word	saints	G40	Act9:32.11		
 Act9:32	Act9:32.t14	word	[in]	G2730	None		
 Act9:32	Act9:32.t15	word	Lydda.	G3069	Act9:32.14		
@@ -798,7 +798,7 @@ Act9:35	Act9:35.t10	word	him	G846	Act9:35.03
 Act9:35	Act9:35.t11	word	[and]	G3748	None		
 Act9:35	Act9:35.t12	word	turned	G1994	Act9:35.12		
 Act9:35	Act9:35.t13	word	to	G1909	Act9:35.13		
-Act9:35	Act9:35.t14	word	the	G3588			Act9:35.05+Act9:35.09+Act9:35.14
+Act9:35	Act9:35.t14	word	the	G3588	Act9:35.14		
 Act9:35	Act9:35.t15	word	Lord.	G2962	Act9:35.15		
 Act9:36	Act9:36.t1	Heading	The Raising of Tabitha				
 Act9:36	Act9:36.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../john/11.htm#38|>John 11:38–44</a>)</span>				
@@ -852,7 +852,7 @@ Act9:38	Act9:38.t2	word	Lydda	G3069	Act9:38.04
 Act9:38	Act9:38.t3	word	was	G1510	Act9:38.03		
 Act9:38	Act9:38.t4	word	near	G1451	Act9:38.01		
 Act9:38	Act9:38.t5	word	Joppa,	G2445	Act9:38.06		
-Act9:38	Act9:38.t6	word	the	G3588			Act9:38.05+Act9:38.07
+Act9:38	Act9:38.t6	word	the	G3588	Act9:38.07		
 Act9:38	Act9:38.t7	word	disciples,	G3101	Act9:38.08		
 Act9:38	Act9:38.t8	word	hearing	G191	Act9:38.09		
 Act9:38	Act9:38.t9	word	that	G3754	Act9:38.10		
@@ -886,11 +886,11 @@ Act9:39	Act9:39.t13	word	they	G321	Act9:39.08
 Act9:39	Act9:39.t14	word	took	G321	Act9:39.08		
 Act9:39	Act9:39.t15	word	[him]	G321	None		
 Act9:39	Act9:39.t16	word	to	G1519	Act9:39.09		
-Act9:39	Act9:39.t17	word	the	G3588			Act9:39.10+Act9:39.16+Act9:39.29
+Act9:39	Act9:39.t17	word	the	G3588	Act9:39.10		
 Act9:39	Act9:39.t18	word	upper	G5253	Act9:39.11		
 Act9:39	Act9:39.t19	word	room.	G5253	Act9:39.11		
 Act9:39	Act9:39.t20	word	All	G3956	Act9:39.15		
-Act9:39	Act9:39.t21	word	the	G3588			Act9:39.10+Act9:39.16+Act9:39.29
+Act9:39	Act9:39.t21	word	the	G3588	Act9:39.16		
 Act9:39	Act9:39.t22	word	widows	G5503	Act9:39.17		
 Act9:39	Act9:39.t23	word	stood	G3936	Act9:39.13		
 Act9:39	Act9:39.t24	word	around	G3936	Act9:39.13		
@@ -962,7 +962,7 @@ Act9:41	Act9:41.t10	word	up.	G450	Act9:41.05
 Act9:41	Act9:41.t11	word	Then	G1161	Act9:41.08		
 Act9:41	Act9:41.t12	word	he	G5455	Act9:41.14		
 Act9:41	Act9:41.t13	word	called	G5455	Act9:41.07		
-Act9:41	Act9:41.t14	word	the	G3588			Act9:41.09+Act9:41.12
+Act9:41	Act9:41.t14	word	the	G3588	Act9:41.09		
 Act9:41	Act9:41.t15	word	saints	G40	Act9:41.10		
 Act9:41	Act9:41.t16	word	and	G2532	Act9:41.11		
 Act9:41	Act9:41.t17	word	widows	G5503	Act9:41.13		
@@ -984,7 +984,7 @@ Act9:42	Act9:42.t9	word	many	G4183	Act9:42.10
 Act9:42	Act9:42.t10	word	[people]	G4183	None		
 Act9:42	Act9:42.t11	word	believed	G4100	Act9:42.09		
 Act9:42	Act9:42.t12	word	in	G1909	Act9:42.11		
-Act9:42	Act9:42.t13	word	the	G3588			Act9:42.06+Act9:42.12
+Act9:42	Act9:42.t13	word	the	G3588	Act9:42.12		
 Act9:42	Act9:42.t14	word	Lord.	G2962	Act9:42.13		
 Act9:43	Act9:43.t1	word	And	G1161	Act9:43.02		
 Act9:43	Act9:43.t2	word	[Peter]	G3306	None		

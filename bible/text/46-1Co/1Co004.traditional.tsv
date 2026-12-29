@@ -82,7 +82,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co4:5	1Co4:5.t8	word	time;	G2540	1Co4:5.04		
 1Co4:5	1Co4:5.t9	word	[wait]	G2193	None		
 1Co4:5	1Co4:5.t10	word	until	G2193	1Co4:5.07		
-1Co4:5	1Co4:5.t11	word	the	G3588			1Co4:5.10+1Co4:5.15+1Co4:5.17+1Co4:5.21+1Co4:5.23+1Co4:5.27+1Co4:5.32
+1Co4:5	1Co4:5.t11	word	the	G3588	1Co4:5.10		
 1Co4:5	1Co4:5.t12	word	Lord	G2962	1Co4:5.11		
 1Co4:5	1Co4:5.t13	word	comes.	G2064	1Co4:5.09		
 1Co4:5	1Co4:5.t14	word	[He]	G3739	None		
@@ -98,7 +98,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co4:5	1Co4:5.t24	word	and	G2532	1Co4:5.19		
 1Co4:5	1Co4:5.t25	word	will	G5319	1Co4:5.20		
 1Co4:5	1Co4:5.t26	word	expose	G5319	1Co4:5.20		
-1Co4:5	1Co4:5.t27	word	the	G3588			1Co4:5.10+1Co4:5.15+1Co4:5.17+1Co4:5.21+1Co4:5.23+1Co4:5.27+1Co4:5.32
+1Co4:5	1Co4:5.t27	word	the	G3588	1Co4:5.21		
 1Co4:5	1Co4:5.t28	word	motives	G1012	1Co4:5.22		
 1Co4:5	1Co4:5.t29	word	of	G3588	1Co4:5.23		
 1Co4:5	1Co4:5.t30	word	[men’s]	G3588	1Co4:5.23		
@@ -243,7 +243,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co4:9	1Co4:9.t26	word	a	G2302			1Co4:9.04+1Co4:9.07+1Co4:9.16
 1Co4:9	1Co4:9.t27	word	spectacle	G2302	1Co4:9.14		
 1Co4:9	1Co4:9.t28	word	to	G3588	1Co4:9.16		
-1Co4:9	1Co4:9.t29	word	the	G3588			1Co4:9.04+1Co4:9.07+1Co4:9.16
+1Co4:9	1Co4:9.t29	word	the	G3588	1Co4:9.16		
 1Co4:9	1Co4:9.t30	word	whole	G2889	1Co4:9.17		
 1Co4:9	1Co4:9.t31	word	world,	G2889	1Co4:9.17		
 1Co4:9	1Co4:9.t32	word	to	G32	1Co4:9.19		
@@ -336,7 +336,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co4:13	1Co4:13.t15	word	[the]	G4027	None		
 1Co4:13	1Co4:13.t16	word	scum	G4027	1Co4:13.04		
 1Co4:13	1Co4:13.t17	word	of	G3588	1Co4:13.05		
-1Co4:13	1Co4:13.t18	word	the	G3588			1Co4:13.05
+1Co4:13	1Co4:13.t18	word	the	G3588	1Co4:13.05		
 1Co4:13	1Co4:13.t19	word	earth,	G2889	1Co4:13.06		
 1Co4:13	1Co4:13.t20	word	[the]	G4067	None		
 1Co4:13	1Co4:13.t21	word	refuse	G4067	1Co4:13.09		
@@ -385,7 +385,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co4:15	1Co4:15.t22	word	your	G1080	1Co4:15.21		
 1Co4:15	1Co4:15.t23	word	father	G1080	1Co4:15.21		
 1Co4:15	1Co4:15.t24	word	through	G1223	1Co4:15.16		
-1Co4:15	1Co4:15.t25	word	the	G3588			1Co4:15.17
+1Co4:15	1Co4:15.t25	word	the	G3588	1Co4:15.17		
 1Co4:15	1Co4:15.t26	word	gospel.	G2098	1Co4:15.18		
 1Co4:16	1Co4:16.t1	word	Therefore	G3767	1Co4:16.02		
 1Co4:16	1Co4:16.t2	word	I	G3870	1Co4:16.01		
@@ -456,7 +456,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co4:19	1Co4:19.t6	word	you	G4771	1Co4:19.05		
 1Co4:19	1Co4:19.t7	word	shortly,	G5030	1Co4:19.03		
 1Co4:19	1Co4:19.t8	word	if	G1437	1Co4:19.06		
-1Co4:19	1Co4:19.t9	word	the	G3588			1Co4:19.07+1Co4:19.13+1Co4:19.15+1Co4:19.18
+1Co4:19	1Co4:19.t9	word	the	G3588	1Co4:19.07		
 1Co4:19	1Co4:19.t10	word	Lord	G2962	1Co4:19.08		
 1Co4:19	1Co4:19.t11	word	is	G2309	1Co4:19.09		
 1Co4:19	1Co4:19.t12	word	willing,	G2309	1Co4:19.09		
@@ -480,7 +480,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co4:19	1Co4:19.t30	word	[they	G1411	None		
 1Co4:19	1Co4:19.t31	word	have].	G1411	None		
 1Co4:20	1Co4:20.t1	word	For	G1063	1Co4:20.02		
-1Co4:20	1Co4:20.t2	word	the	G3588			1Co4:20.05+1Co4:20.07
+1Co4:20	1Co4:20.t2	word	the	G3588	1Co4:20.05		
 1Co4:20	1Co4:20.t3	word	kingdom	G932	1Co4:20.06		
 1Co4:20	1Co4:20.t4	word	of	G2316	1Co4:20.08		
 1Co4:20	1Co4:20.t5	word	God	G2316	1Co4:20.08		

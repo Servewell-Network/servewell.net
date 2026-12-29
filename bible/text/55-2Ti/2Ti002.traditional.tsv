@@ -9,7 +9,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti2:1	2Ti2:1.t8	word	be	G1743	2Ti2:1.05		
 2Ti2:1	2Ti2:1.t9	word	strong	G1743	2Ti2:1.05		
 2Ti2:1	2Ti2:1.t10	word	in	G1722	2Ti2:1.06		
-2Ti2:1	2Ti2:1.t11	word	the	G3588			2Ti2:1.07+2Ti2:1.09
+2Ti2:1	2Ti2:1.t11	word	the	G3588	2Ti2:1.07		
 2Ti2:1	2Ti2:1.t12	word	grace	G5485	2Ti2:1.08		
 2Ti2:1	2Ti2:1.t13	word	that	G3588	2Ti2:1.09		
 2Ti2:1	2Ti2:1.t14	word	[is]	G3588	None		
@@ -67,7 +67,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti2:4	2Ti2:4.t11	word	order	G2443	2Ti2:4.08		
 2Ti2:4	2Ti2:4.t12	word	to	G700	2Ti2:4.11		
 2Ti2:4	2Ti2:4.t13	word	please	G700	2Ti2:4.11		
-2Ti2:4	2Ti2:4.t14	word	the	G3588			2Ti2:4.04+2Ti2:4.05+2Ti2:4.09
+2Ti2:4	2Ti2:4.t14	word	the	G3588	2Ti2:4.09		
 2Ti2:4	2Ti2:4.t15	word	[one	G3588	None		
 2Ti2:4	2Ti2:4.t16	word	who]	G3588	None		
 2Ti2:4	2Ti2:4.t17	word	enlisted	G4758	2Ti2:4.10		
@@ -87,7 +87,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti2:5	2Ti2:5.t13	word	to	G3545	2Ti2:5.10		
 2Ti2:5	2Ti2:5.t14	word	the	G3545	None		
 2Ti2:5	2Ti2:5.t15	word	rules.	G3545	2Ti2:5.10		
-2Ti2:6	2Ti2:6.t1	word	The	G3588			2Ti2:6.01+2Ti2:6.06
+2Ti2:6	2Ti2:6.t1	word	The	G3588	2Ti2:6.01		
 2Ti2:6	2Ti2:6.t2	word	hardworking	G2872	2Ti2:6.02		
 2Ti2:6	2Ti2:6.t3	word	farmer	G1092	2Ti2:6.03		
 2Ti2:6	2Ti2:6.t4	word	should	G1163	2Ti2:6.04		
@@ -97,7 +97,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti2:6	2Ti2:6.t8	word	to	G3335	2Ti2:6.08		
 2Ti2:6	2Ti2:6.t9	word	partake	G3335	2Ti2:6.08		
 2Ti2:6	2Ti2:6.t10	word	of	G3588	2Ti2:6.06		
-2Ti2:6	2Ti2:6.t11	word	the	G3588			2Ti2:6.01+2Ti2:6.06
+2Ti2:6	2Ti2:6.t11	word	the	G3588	2Ti2:6.06		
 2Ti2:6	2Ti2:6.t12	word	crops.	G2590	2Ti2:6.07		
 2Ti2:7	2Ti2:7.t1	word	Consider	G3539	2Ti2:7.01		
 2Ti2:7	2Ti2:7.t2	word	what	G3739	2Ti2:7.02		
@@ -105,7 +105,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti2:7	2Ti2:7.t4	word	am	G3004	2Ti2:7.03		
 2Ti2:7	2Ti2:7.t5	word	saying,	G3004	2Ti2:7.03		
 2Ti2:7	2Ti2:7.t6	word	for	G1063	2Ti2:7.05		
-2Ti2:7	2Ti2:7.t7	word	the	G3588			2Ti2:7.07
+2Ti2:7	2Ti2:7.t7	word	the	G3588	2Ti2:7.07		
 2Ti2:7	2Ti2:7.t8	word	Lord	G2962	2Ti2:7.08		
 2Ti2:7	2Ti2:7.t9	word	will	G1325	2Ti2:7.04		
 2Ti2:7	2Ti2:7.t10	word	give	G1325	2Ti2:7.04		
@@ -144,7 +144,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti2:9	2Ti2:9.t12	word	a	G2557			2Ti2:9.09+2Ti2:9.11
 2Ti2:9	2Ti2:9.t13	word	criminal.	G2557	2Ti2:9.07		
 2Ti2:9	2Ti2:9.t14	word	But	G235	2Ti2:9.08		
-2Ti2:9	2Ti2:9.t15	word	the	G3588			2Ti2:9.09+2Ti2:9.11
+2Ti2:9	2Ti2:9.t15	word	the	G3588	2Ti2:9.09		
 2Ti2:9	2Ti2:9.t16	word	word	G3056	2Ti2:9.10		
 2Ti2:9	2Ti2:9.t17	word	of	G2316	2Ti2:9.12		
 2Ti2:9	2Ti2:9.t18	word	God	G2316	2Ti2:9.12		
@@ -162,7 +162,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti2:10	2Ti2:10.t9	word	the	G1223			2Ti2:10.06+2Ti2:10.13
 2Ti2:10	2Ti2:10.t10	word	sake	G1223	2Ti2:10.05		
 2Ti2:10	2Ti2:10.t11	word	of	G1223	2Ti2:10.05		
-2Ti2:10	2Ti2:10.t12	word	the	G3588			2Ti2:10.06+2Ti2:10.13
+2Ti2:10	2Ti2:10.t12	word	the	G3588	2Ti2:10.06		
 2Ti2:10	2Ti2:10.t13	word	elect,	G1588	2Ti2:10.07		
 2Ti2:10	2Ti2:10.t14	word	so	G2443	2Ti2:10.08		
 2Ti2:10	2Ti2:10.t15	word	that	G2443	2Ti2:10.08		
@@ -259,7 +259,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti2:14	2Ti2:14.t21	word	only	G3762	2Ti2:14.10		
 2Ti2:14	2Ti2:14.t22	word	in	G1909	2Ti2:14.09		
 2Ti2:14	2Ti2:14.t23	word	{leading}	G1909	None		
-2Ti2:14	2Ti2:14.t24	word	the	G3588			2Ti2:14.05+2Ti2:14.14
+2Ti2:14	2Ti2:14.t24	word	the	G3588	2Ti2:14.14		
 2Ti2:14	2Ti2:14.t25	word	listeners	G191	2Ti2:14.15		
 2Ti2:14	2Ti2:14.t26	word	to	G2692	2Ti2:14.12		
 2Ti2:14	2Ti2:14.t27	word	ruin.	G2692	2Ti2:14.13		
@@ -279,7 +279,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti2:15	2Ti2:15.t14	word	who	G3718	2Ti2:15.09		
 2Ti2:15	2Ti2:15.t15	word	accurately	G3718	2Ti2:15.09		
 2Ti2:15	2Ti2:15.t16	word	handles	G3718	2Ti2:15.09		
-2Ti2:15	2Ti2:15.t17	word	the	G3588			2Ti2:15.05+2Ti2:15.10+2Ti2:15.12
+2Ti2:15	2Ti2:15.t17	word	the	G3588	2Ti2:15.10		
 2Ti2:15	2Ti2:15.t18	word	word	G3056	2Ti2:15.11		
 2Ti2:15	2Ti2:15.t19	word	of	G225	2Ti2:15.13		
 2Ti2:15	2Ti2:15.t20	word	truth.	G225	2Ti2:15.13		
@@ -297,7 +297,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti2:16	2Ti2:16.t12	word	more	G4119	2Ti2:16.07		
 2Ti2:16	2Ti2:16.t13	word	ungodliness,	G763	2Ti2:16.10		
 2Ti2:17	2Ti2:17.t1	word	and	G2532	2Ti2:17.01		
-2Ti2:17	2Ti2:17.t2	word	the	G3588			2Ti2:17.02
+2Ti2:17	2Ti2:17.t2	word	the	G3588	2Ti2:17.02		
 2Ti2:17	2Ti2:17.t3	word	talk	G3056	2Ti2:17.03		
 2Ti2:17	2Ti2:17.t4	word	of	G846	2Ti2:17.04		
 2Ti2:17	2Ti2:17.t5	word	[such	G846	None		
@@ -316,12 +316,12 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti2:18	2Ti2:18.t2	word	have	G795	2Ti2:18.05		
 2Ti2:18	2Ti2:18.t3	word	deviated	G795	2Ti2:18.05		
 2Ti2:18	2Ti2:18.t4	word	from	G4012	2Ti2:18.02		
-2Ti2:18	2Ti2:18.t5	word	the	G3588			2Ti2:18.03+2Ti2:18.07+2Ti2:18.13
+2Ti2:18	2Ti2:18.t5	word	the	G3588	2Ti2:18.03		
 2Ti2:18	2Ti2:18.t6	word	truth.	G225	2Ti2:18.04		
 2Ti2:18	2Ti2:18.t7	word	They	G3004	2Ti2:18.06		
 2Ti2:18	2Ti2:18.t8	word	say	G3004	2Ti2:18.06		
 2Ti2:18	2Ti2:18.t9	word	that	G3004	2Ti2:18.06		
-2Ti2:18	2Ti2:18.t10	word	the	G3588			2Ti2:18.03+2Ti2:18.07+2Ti2:18.13
+2Ti2:18	2Ti2:18.t10	word	the	G3588	2Ti2:18.07		
 2Ti2:18	2Ti2:18.t11	word	resurrection	G386	2Ti2:18.08		
 2Ti2:18	2Ti2:18.t12	word	has	G1096	2Ti2:18.10		
 2Ti2:18	2Ti2:18.t13	word	already	G1096	2Ti2:18.10		
@@ -355,7 +355,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti2:19	2Ti2:19.t20	word	who	G3588	2Ti2:19.22		
 2Ti2:19	2Ti2:19.t21	word	calls	G3687	2Ti2:19.23		
 2Ti2:19	2Ti2:19.t22	word	on	G3687	2Ti2:19.23		
-2Ti2:19	2Ti2:19.t23	word	the	G3588			2Ti2:19.01+2Ti2:19.05+2Ti2:19.09+2Ti2:19.14+2Ti2:19.22+2Ti2:19.24
+2Ti2:19	2Ti2:19.t23	word	the	G3588	2Ti2:19.24		
 2Ti2:19	2Ti2:19.t24	word	name	G3686	2Ti2:19.25		
 2Ti2:19	2Ti2:19.t25	word	of	G2962	2Ti2:19.26		
 2Ti2:19	2Ti2:19.t26	word	the	G2962			2Ti2:19.01+2Ti2:19.05+2Ti2:19.09+2Ti2:19.14+2Ti2:19.22+2Ti2:19.24
@@ -415,7 +415,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti2:21	2Ti2:21.t18	word	sanctified,	G37	2Ti2:21.12		
 2Ti2:21	2Ti2:21.t19	word	useful	G2173	2Ti2:21.14		
 2Ti2:21	2Ti2:21.t20	word	to	G3588	2Ti2:21.15		
-2Ti2:21	2Ti2:21.t21	word	the	G3588			2Ti2:21.15
+2Ti2:21	2Ti2:21.t21	word	the	G3588	2Ti2:21.15		
 2Ti2:21	2Ti2:21.t22	word	Master,	G1203	2Ti2:21.16		
 2Ti2:21	2Ti2:21.t23	word	[and]	G2090	None		
 2Ti2:21	2Ti2:21.t24	word	prepared	G2090	2Ti2:21.21		
@@ -441,7 +441,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti2:22	2Ti2:22.t16	word	who	G3588	2Ti2:22.13		
 2Ti2:22	2Ti2:22.t17	word	call	G1941	2Ti2:22.14		
 2Ti2:22	2Ti2:22.t18	word	on	G1941	2Ti2:22.14		
-2Ti2:22	2Ti2:22.t19	word	the	G3588			2Ti2:22.01+2Ti2:22.13+2Ti2:22.15
+2Ti2:22	2Ti2:22.t19	word	the	G3588	2Ti2:22.15		
 2Ti2:22	2Ti2:22.t20	word	Lord	G2962	2Ti2:22.16		
 2Ti2:22	2Ti2:22.t21	word	out	G1537	2Ti2:22.17		
 2Ti2:22	2Ti2:22.t22	word	of	G1537	2Ti2:22.17		
@@ -519,7 +519,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti2:26	2Ti2:26.t10	word	the	G3588			2Ti2:26.04+2Ti2:26.05+2Ti2:26.12
 2Ti2:26	2Ti2:26.t11	word	snare	G3803	2Ti2:26.07		
 2Ti2:26	2Ti2:26.t12	word	of	G3588	2Ti2:26.05		
-2Ti2:26	2Ti2:26.t13	word	the	G3588			2Ti2:26.04+2Ti2:26.05+2Ti2:26.12
+2Ti2:26	2Ti2:26.t13	word	the	G3588	2Ti2:26.05		
 2Ti2:26	2Ti2:26.t14	word	devil,	G1228	2Ti2:26.06		
 2Ti2:26	2Ti2:26.t15	word	[who]	G846	None		
 2Ti2:26	2Ti2:26.t16	word	has	G2221	2Ti2:26.08		

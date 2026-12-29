@@ -2,7 +2,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Jn1:1	2Jn1:1.t1	Heading	A Greeting from the Elder				
 2Jn1:1	2Jn1:1.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../3_john/1.htm|>3 John 1:1–4</a>)</span>				
 2Jn1:1	2Jn1:1.t3	Paragraph Start					
-2Jn1:1	2Jn1:1.t4	word	The	G3588			2Jn1:1.01+2Jn1:1.06+2Jn1:1.21+2Jn1:1.23
+2Jn1:1	2Jn1:1.t4	word	The	G3588	2Jn1:1.01		
 2Jn1:1	2Jn1:1.t5	word	elder,	G4245	2Jn1:1.02		
 2Jn1:1	2Jn1:1.t6	Paragraph Start					
 2Jn1:1	2Jn1:1.t7	word	To	G1588	2Jn1:1.03		
@@ -27,11 +27,11 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Jn1:1	2Jn1:1.t26	word	all	G3956	2Jn1:1.20		
 2Jn1:1	2Jn1:1.t27	word	who	G3588	2Jn1:1.21		
 2Jn1:1	2Jn1:1.t28	word	know	G1097	2Jn1:1.22		
-2Jn1:1	2Jn1:1.t29	word	the	G3588			2Jn1:1.01+2Jn1:1.06+2Jn1:1.21+2Jn1:1.23
+2Jn1:1	2Jn1:1.t29	word	the	G3588	2Jn1:1.23		
 2Jn1:1	2Jn1:1.t30	word	truth—	G225	2Jn1:1.24		
 2Jn1:2	2Jn1:2.t1	word	because	G1223	2Jn1:2.01		
 2Jn1:2	2Jn1:2.t2	word	of	G1223	2Jn1:2.01		
-2Jn1:2	2Jn1:2.t3	word	the	G3588			2Jn1:2.02+2Jn1:2.04+2Jn1:2.13
+2Jn1:2	2Jn1:2.t3	word	the	G3588	2Jn1:2.02		
 2Jn1:2	2Jn1:2.t4	word	truth	G225	2Jn1:2.03		
 2Jn1:2	2Jn1:2.t5	word	that	G3588	2Jn1:2.04		
 2Jn1:2	2Jn1:2.t6	word	abides	G3306	2Jn1:2.05		
@@ -56,10 +56,10 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Jn1:3	2Jn1:3.t11	word	from	G3844	2Jn1:3.11		
 2Jn1:3	2Jn1:3.t12	word	Jesus	G2424	2Jn1:3.13		
 2Jn1:3	2Jn1:3.t13	word	Christ,	G5547	2Jn1:3.14		
-2Jn1:3	2Jn1:3.t14	word	the	G3588			2Jn1:3.15+2Jn1:3.17
+2Jn1:3	2Jn1:3.t14	word	the	G3588	2Jn1:3.15		
 2Jn1:3	2Jn1:3.t15	word	Son	G5207	2Jn1:3.16		
 2Jn1:3	2Jn1:3.t16	word	of	G3588	2Jn1:3.17		
-2Jn1:3	2Jn1:3.t17	word	the	G3588			2Jn1:3.15+2Jn1:3.17
+2Jn1:3	2Jn1:3.t17	word	the	G3588	2Jn1:3.17		
 2Jn1:3	2Jn1:3.t18	word	Father,	G3962	2Jn1:3.18		
 2Jn1:3	2Jn1:3.t19	word	will	G1510	2Jn1:3.01		
 2Jn1:3	2Jn1:3.t20	word	be	G1510	2Jn1:3.01		
@@ -87,7 +87,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Jn1:4	2Jn1:4.t16	word	truth,	G225	2Jn1:4.11		
 2Jn1:4	2Jn1:4.t17	word	just	G2531	2Jn1:4.12		
 2Jn1:4	2Jn1:4.t18	word	as	G2531	2Jn1:4.12		
-2Jn1:4	2Jn1:4.t19	word	the	G3588			2Jn1:4.06+2Jn1:4.16
+2Jn1:4	2Jn1:4.t19	word	the	G3588	2Jn1:4.16		
 2Jn1:4	2Jn1:4.t20	word	Father	G3962	2Jn1:4.17		
 2Jn1:4	2Jn1:4.t21	word	has	G1785	2Jn1:4.13		
 2Jn1:4	2Jn1:4.t22	word	commanded	G1785	2Jn1:4.13		
@@ -156,7 +156,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Jn1:7	2Jn1:7.t7	word	gone	G1831	2Jn1:7.04		
 2Jn1:7	2Jn1:7.t8	word	out	G1831	2Jn1:7.04		
 2Jn1:7	2Jn1:7.t9	word	into	G1519	2Jn1:7.05		
-2Jn1:7	2Jn1:7.t10	word	the	G3588			2Jn1:7.06+2Jn1:7.08+2Jn1:7.18+2Jn1:7.21
+2Jn1:7	2Jn1:7.t10	word	the	G3588	2Jn1:7.06		
 2Jn1:7	2Jn1:7.t11	word	world,	G2889	2Jn1:7.07		
 2Jn1:7	2Jn1:7.t12	word	refusing	G3361	2Jn1:7.09		
 2Jn1:7	2Jn1:7.t13	word	to	G3670	2Jn1:7.10		
@@ -173,10 +173,10 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Jn1:7	2Jn1:7.t24	word	such	G3778	2Jn1:7.16		
 2Jn1:7	2Jn1:7.t25	word	[person]	G3778	2Jn1:7.16		
 2Jn1:7	2Jn1:7.t26	word	is	G1510	2Jn1:7.17		
-2Jn1:7	2Jn1:7.t27	word	the	G3588			2Jn1:7.06+2Jn1:7.08+2Jn1:7.18+2Jn1:7.21
+2Jn1:7	2Jn1:7.t27	word	the	G3588	2Jn1:7.18		
 2Jn1:7	2Jn1:7.t28	word	deceiver	G4108	2Jn1:7.19		
 2Jn1:7	2Jn1:7.t29	word	and	G2532	2Jn1:7.20		
-2Jn1:7	2Jn1:7.t30	word	the	G3588			2Jn1:7.06+2Jn1:7.08+2Jn1:7.18+2Jn1:7.21
+2Jn1:7	2Jn1:7.t30	word	the	G3588	2Jn1:7.21		
 2Jn1:7	2Jn1:7.t31	word	antichrist.	G500	2Jn1:7.22		
 2Jn1:8	2Jn1:8.t1	word	Watch	G991	2Jn1:8.01		
 2Jn1:8	2Jn1:8.t2	word	yourselves,	G1438	2Jn1:8.02		
@@ -206,7 +206,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Jn1:9	2Jn1:9.t5	word	without	G3361	2Jn1:9.05		
 2Jn1:9	2Jn1:9.t6	word	remaining	G3306	2Jn1:9.06		
 2Jn1:9	2Jn1:9.t7	word	in	G1722	2Jn1:9.07		
-2Jn1:9	2Jn1:9.t8	word	the	G3588			2Jn1:9.02+2Jn1:9.08+2Jn1:9.10+2Jn1:9.15+2Jn1:9.18+2Jn1:9.20+2Jn1:9.24+2Jn1:9.27
+2Jn1:9	2Jn1:9.t8	word	the	G3588	2Jn1:9.08		
 2Jn1:9	2Jn1:9.t9	word	teaching	G1322	2Jn1:9.09		
 2Jn1:9	2Jn1:9.t10	word	of	G5547	2Jn1:9.11		
 2Jn1:9	2Jn1:9.t11	word	Christ	G5547	2Jn1:9.11		
@@ -221,10 +221,10 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Jn1:9	2Jn1:9.t20	word	teaching	G1322	2Jn1:9.19		
 2Jn1:9	2Jn1:9.t21	word	has	G2192	2Jn1:9.29		
 2Jn1:9	2Jn1:9.t22	word	both	G2532	2Jn1:9.23		
-2Jn1:9	2Jn1:9.t23	word	the	G3588			2Jn1:9.02+2Jn1:9.08+2Jn1:9.10+2Jn1:9.15+2Jn1:9.18+2Jn1:9.20+2Jn1:9.24+2Jn1:9.27
+2Jn1:9	2Jn1:9.t23	word	the	G3588	2Jn1:9.24		
 2Jn1:9	2Jn1:9.t24	word	Father	G3962	2Jn1:9.25		
 2Jn1:9	2Jn1:9.t25	word	and	G2532	2Jn1:9.26		
-2Jn1:9	2Jn1:9.t26	word	the	G3588			2Jn1:9.02+2Jn1:9.08+2Jn1:9.10+2Jn1:9.15+2Jn1:9.18+2Jn1:9.20+2Jn1:9.24+2Jn1:9.27
+2Jn1:9	2Jn1:9.t26	word	the	G3588	2Jn1:9.27		
 2Jn1:9	2Jn1:9.t27	word	Son.	G5207	2Jn1:9.28		
 2Jn1:10	2Jn1:10.t1	Paragraph Start					
 2Jn1:10	2Jn1:10.t2	word	If	G1487	2Jn1:10.01		
@@ -303,7 +303,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Jn1:12	2Jn1:12.t42	word	be	G1510	2Jn1:12.26		
 2Jn1:12	2Jn1:12.t43	word	complete.	G4137	2Jn1:12.25		
 2Jn1:13	2Jn1:13.t1	Paragraph Start					
-2Jn1:13	2Jn1:13.t2	word	The	G3588			2Jn1:13.03+2Jn1:13.05+2Jn1:13.08
+2Jn1:13	2Jn1:13.t2	word	The	G3588	2Jn1:13.03		
 2Jn1:13	2Jn1:13.t3	word	children	G5043	2Jn1:13.04		
 2Jn1:13	2Jn1:13.t4	word	of	G4771	2Jn1:13.05		
 2Jn1:13	2Jn1:13.t5	word	your	G4771	2Jn1:13.02		

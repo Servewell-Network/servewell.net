@@ -35,7 +35,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa5:2	2Sa5:2.t10	word	us,	H5921	2Sa5:2.12		
 2Sa5:2	2Sa5:2.t11	word	you	H859	2Sa5:2.13		
 2Sa5:2	2Sa5:2.t12	word	were	H1961	2Sa5:2.14		
-2Sa5:2	2Sa5:2.t13	word	the	H1961			2Sa5:2.15+2Sa5:2.18
+2Sa5:2	2Sa5:2.t13	word	the	H1961	2Sa5:2.18		
 2Sa5:2	2Sa5:2.t14	word	one	H1961	2Sa5:2.19		
 2Sa5:2	2Sa5:2.t15	word	who	H3318	2Sa5:2.19		
 2Sa5:2	2Sa5:2.t16	word	led	H3318	2Sa5:2.16		
@@ -152,7 +152,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa5:6	2Sa5:6.t17	word	inhabited	H3427	2Sa5:6.13		
 2Sa5:6	2Sa5:6.t18	word	the	H776	2Sa5:6.14		
 2Sa5:6	2Sa5:6.t19	word	land.	H776	2Sa5:6.15		
-2Sa5:6	2Sa5:6.t20	word	The	H559			2Sa5:6.3+2Sa5:6.11+2Sa5:6.14+2Sa5:6.31+2Sa5:6.34
+2Sa5:6	2Sa5:6.t20	word	The	H559	2Sa5:6.11		
 2Sa5:6	2Sa5:6.t21	word	Jebusites	H559	2Sa5:6.12		
 2Sa5:6	2Sa5:6.t22	word	said	H559	2Sa5:6.17		
 2Sa5:6	2Sa5:6.t23	word	to	H1732	2Sa5:6.18		

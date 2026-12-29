@@ -4,7 +4,7 @@ Rom3:1	Rom3:1.t2	Paragraph Start
 Rom3:1	Rom3:1.t3	word	What,	G5101	Rom3:1.01		
 Rom3:1	Rom3:1.t4	word	then,	G3767	Rom3:1.02		
 Rom3:1	Rom3:1.t5	word	[is]	G3588	None		
-Rom3:1	Rom3:1.t6	word	the	G3588			Rom3:1.03+Rom3:1.05+Rom3:1.09+Rom3:1.11
+Rom3:1	Rom3:1.t6	word	the	G3588	Rom3:1.03		
 Rom3:1	Rom3:1.t7	word	advantage	G4053	Rom3:1.04		
 Rom3:1	Rom3:1.t8	word	of	G3588	Rom3:1.05		
 Rom3:1	Rom3:1.t9	word	[being]	G2453	None		
@@ -13,7 +13,7 @@ Rom3:1	Rom3:1.t11	word	Jew?	G2453	Rom3:1.06
 Rom3:1	Rom3:1.t12	word	Or	G2228	Rom3:1.07		
 Rom3:1	Rom3:1.t13	word	what	G5101	Rom3:1.08		
 Rom3:1	Rom3:1.t14	word	[is]	G5101	None		
-Rom3:1	Rom3:1.t15	word	the	G3588			Rom3:1.03+Rom3:1.05+Rom3:1.09+Rom3:1.11
+Rom3:1	Rom3:1.t15	word	the	G3588	Rom3:1.09		
 Rom3:1	Rom3:1.t16	word	value	G5622	Rom3:1.10		
 Rom3:1	Rom3:1.t17	word	of	G4061	Rom3:1.12		
 Rom3:1	Rom3:1.t18	word	circumcision?	G4061	Rom3:1.12		
@@ -29,7 +29,7 @@ Rom3:2	Rom3:2.t9	word	have	G4100	Rom3:2.09
 Rom3:2	Rom3:2.t10	word	been	G4100	Rom3:2.09		
 Rom3:2	Rom3:2.t11	word	entrusted	G4100	Rom3:2.09		
 Rom3:2	Rom3:2.t12	word	with	G4100	Rom3:2.09		
-Rom3:2	Rom3:2.t13	word	the	G3588			Rom3:2.10+Rom3:2.12
+Rom3:2	Rom3:2.t13	word	the	G3588	Rom3:2.10		
 Rom3:2	Rom3:2.t14	word	very	G3051	Rom3:2.11		
 Rom3:2	Rom3:2.t15	word	words	G3051	Rom3:2.11		
 Rom3:2	Rom3:2.t16	Footnotes	Or <i>the oracles</i>				
@@ -123,7 +123,7 @@ Rom3:6	Rom3:6.t6	word	how	G4459	Rom3:6.04
 Rom3:6	Rom3:6.t7	word	{could}	G2316	None		
 Rom3:6	Rom3:6.t8	word	God	G2316	Rom3:6.07		
 Rom3:6	Rom3:6.t9	word	judge	G2919	Rom3:6.05		
-Rom3:6	Rom3:6.t10	word	the	G3588			Rom3:6.06+Rom3:6.08
+Rom3:6	Rom3:6.t10	word	the	G3588	Rom3:6.08		
 Rom3:6	Rom3:6.t11	word	world?	G2889	Rom3:6.09		
 Rom3:7	Rom3:7.t1	word	However,	G1161	Rom3:7.02		
 Rom3:7	Rom3:7.t2	word	if	G1487	Rom3:7.01		
@@ -325,7 +325,7 @@ Rom3:19	Rom3:19.t3	word	we	G1492	Rom3:19.01
 Rom3:19	Rom3:19.t4	word	know	G1492	Rom3:19.01		
 Rom3:19	Rom3:19.t5	word	that	G3754	Rom3:19.03		
 Rom3:19	Rom3:19.t6	word	whatever	G3745	Rom3:19.04		
-Rom3:19	Rom3:19.t7	word	the	G3588			Rom3:19.05+Rom3:19.08+Rom3:19.10+Rom3:19.21+Rom3:19.23
+Rom3:19	Rom3:19.t7	word	the	G3588	Rom3:19.05		
 Rom3:19	Rom3:19.t8	word	law	G3551	Rom3:19.06		
 Rom3:19	Rom3:19.t9	word	says,	G3004	Rom3:19.07		
 Rom3:19	Rom3:19.t10	word	it	G2980	Rom3:19.12		
@@ -335,7 +335,7 @@ Rom3:19	Rom3:19.t13	word	those	G3588	Rom3:19.08
 Rom3:19	Rom3:19.t14	word	who	G3588	Rom3:19.08		
 Rom3:19	Rom3:19.t15	word	are	G3588	Rom3:19.08		
 Rom3:19	Rom3:19.t16	word	under	G1722	Rom3:19.09		
-Rom3:19	Rom3:19.t17	word	the	G3588			Rom3:19.05+Rom3:19.08+Rom3:19.10+Rom3:19.21+Rom3:19.23
+Rom3:19	Rom3:19.t17	word	the	G3588	Rom3:19.10		
 Rom3:19	Rom3:19.t18	word	law,	G3551	Rom3:19.11		
 Rom3:19	Rom3:19.t19	word	so	G2443	Rom3:19.13		
 Rom3:19	Rom3:19.t20	word	that	G2443	Rom3:19.13		
@@ -393,10 +393,10 @@ Rom3:21	Rom3:21.t16	word	revealed,	G5319	Rom3:21.07
 Rom3:21	Rom3:21.t17	word	as	G3140	Rom3:21.08		
 Rom3:21	Rom3:21.t18	word	attested	G3140	Rom3:21.08		
 Rom3:21	Rom3:21.t19	word	by	G5259	Rom3:21.09		
-Rom3:21	Rom3:21.t20	word	the	G3588			Rom3:21.10+Rom3:21.13
+Rom3:21	Rom3:21.t20	word	the	G3588	Rom3:21.10		
 Rom3:21	Rom3:21.t21	word	Law	G3551	Rom3:21.11		
 Rom3:21	Rom3:21.t22	word	and	G2532	Rom3:21.12		
-Rom3:21	Rom3:21.t23	word	the	G3588			Rom3:21.10+Rom3:21.13
+Rom3:21	Rom3:21.t23	word	the	G3588	Rom3:21.13		
 Rom3:21	Rom3:21.t24	word	Prophets.	G4396	Rom3:21.14		
 Rom3:22	Rom3:22.t1	word	And	G1161	Rom3:22.10		
 Rom3:22	Rom3:22.t2	word	[this]	G1343	None		
@@ -425,7 +425,7 @@ Rom3:23	Rom3:23.t5	word	and	G2532	Rom3:23.04
 Rom3:23	Rom3:23.t6	word	fall	G5302	Rom3:23.05		
 Rom3:23	Rom3:23.t7	word	short	G5302	Rom3:23.05		
 Rom3:23	Rom3:23.t8	word	of	G3588	Rom3:23.06		
-Rom3:23	Rom3:23.t9	word	the	G3588			Rom3:23.06+Rom3:23.08
+Rom3:23	Rom3:23.t9	word	the	G3588	Rom3:23.06		
 Rom3:23	Rom3:23.t10	word	glory	G1391	Rom3:23.07		
 Rom3:23	Rom3:23.t11	word	of	G2316	Rom3:23.09		
 Rom3:23	Rom3:23.t12	word	God,	G2316	Rom3:23.09		
@@ -437,7 +437,7 @@ Rom3:24	Rom3:24.t5	word	by	G3588	Rom3:24.03
 Rom3:24	Rom3:24.t6	word	His	G846	Rom3:24.04		
 Rom3:24	Rom3:24.t7	word	grace	G5485	Rom3:24.05		
 Rom3:24	Rom3:24.t8	word	through	G1223	Rom3:24.06		
-Rom3:24	Rom3:24.t9	word	the	G3588			Rom3:24.03+Rom3:24.07+Rom3:24.09
+Rom3:24	Rom3:24.t9	word	the	G3588	Rom3:24.07		
 Rom3:24	Rom3:24.t10	word	redemption	G629	Rom3:24.08		
 Rom3:24	Rom3:24.t11	word	that	G3588	Rom3:24.09		
 Rom3:24	Rom3:24.t12	word	[is]	G1722	None		
@@ -484,7 +484,7 @@ Rom3:26	Rom3:26.t5	word	demonstrate	G1732	Rom3:26.03
 Rom3:26	Rom3:26.t6	word	His	G846	Rom3:26.06		
 Rom3:26	Rom3:26.t7	word	righteousness	G1343	Rom3:26.05		
 Rom3:26	Rom3:26.t8	word	at	G1722	Rom3:26.07		
-Rom3:26	Rom3:26.t9	word	the	G3588			Rom3:26.02+Rom3:26.04+Rom3:26.08+Rom3:26.12+Rom3:26.18
+Rom3:26	Rom3:26.t9	word	the	G3588	Rom3:26.08		
 Rom3:26	Rom3:26.t10	word	present	G3568	Rom3:26.09		
 Rom3:26	Rom3:26.t11	word	time,	G2540	Rom3:26.10		
 Rom3:26	Rom3:26.t12	word	so	G1519	Rom3:26.11		
@@ -542,7 +542,7 @@ Rom3:28	Rom3:28.t16	word	law.	G3551	Rom3:28.08
 Rom3:29	Rom3:29.t1	Paragraph Start					
 Rom3:29	Rom3:29.t2	word	[Is	G3588	None		
 Rom3:29	Rom3:29.t3	word	God]	G3588	None		
-Rom3:29	Rom3:29.t4	word	the	G3588			Rom3:29.03
+Rom3:29	Rom3:29.t4	word	the	G3588	Rom3:29.03		
 Rom3:29	Rom3:29.t5	word	God	G2316	Rom3:29.04		
 Rom3:29	Rom3:29.t6	word	of	G2453	Rom3:29.02		
 Rom3:29	Rom3:29.t7	word	Jews	G2453	Rom3:29.02		

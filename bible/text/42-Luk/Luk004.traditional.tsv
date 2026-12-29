@@ -11,16 +11,16 @@ Luk4:1	Luk4:1.t9	word	Holy	G40	Luk4:1.05
 Luk4:1	Luk4:1.t10	word	Spirit,	G4151	Luk4:1.14		
 Luk4:1	Luk4:1.t11	word	returned	G5290	Luk4:1.06		
 Luk4:1	Luk4:1.t12	word	from	G575	Luk4:1.07		
-Luk4:1	Luk4:1.t13	word	the	G3588			Luk4:1.08+Luk4:1.13+Luk4:1.16
+Luk4:1	Luk4:1.t13	word	the	G3588	Luk4:1.08		
 Luk4:1	Luk4:1.t14	word	Jordan	G2446	Luk4:1.09		
 Luk4:1	Luk4:1.t15	word	and	G2532	Luk4:1.10		
 Luk4:1	Luk4:1.t16	word	was	G71	Luk4:1.11		
 Luk4:1	Luk4:1.t17	word	led	G71	Luk4:1.11		
 Luk4:1	Luk4:1.t18	word	by	G1722	Luk4:1.12		
-Luk4:1	Luk4:1.t19	word	the	G3588			Luk4:1.08+Luk4:1.13+Luk4:1.16
+Luk4:1	Luk4:1.t19	word	the	G3588	Luk4:1.13		
 Luk4:1	Luk4:1.t20	word	Spirit	G4151	Luk4:1.14		
 Luk4:1	Luk4:1.t21	word	into	G1722	Luk4:1.15		
-Luk4:1	Luk4:1.t22	word	the	G3588			Luk4:1.08+Luk4:1.13+Luk4:1.16
+Luk4:1	Luk4:1.t22	word	the	G3588	Luk4:1.16		
 Luk4:1	Luk4:1.t23	word	wilderness,	G2048	Luk4:1.17		
 Luk4:1	Luk4:1.t24	Footnotes	Or <i>in the wilderness</i>				
 Luk4:2	Luk4:2.t1	word	[where	G5062	None		
@@ -31,7 +31,7 @@ Luk4:2	Luk4:2.t5	word	He	G3985	Luk4:2.09
 Luk4:2	Luk4:2.t6	word	was	G3985	Luk4:2.19		
 Luk4:2	Luk4:2.t7	word	tempted	G3985	Luk4:2.03		
 Luk4:2	Luk4:2.t8	word	by	G5259	Luk4:2.04		
-Luk4:2	Luk4:2.t9	word	the	G3588			Luk4:2.05+Luk4:2.12
+Luk4:2	Luk4:2.t9	word	the	G3588	Luk4:2.05		
 Luk4:2	Luk4:2.t10	word	devil.	G1228	Luk4:2.06		
 Luk4:2	Luk4:2.t11	word	He	G5315	Luk4:2.09		
 Luk4:2	Luk4:2.t12	word	ate	G5315	Luk4:2.09		
@@ -48,7 +48,7 @@ Luk4:2	Luk4:2.t22	word	He	G3983	Luk4:2.19
 Luk4:2	Luk4:2.t23	word	was	G3983	Luk4:2.19		
 Luk4:2	Luk4:2.t24	word	hungry.	G3983	Luk4:2.19		
 Luk4:3	Luk4:3.t1	Paragraph Start					
-Luk4:3	Luk4:3.t2	word	The	G3588			Luk4:3.05+Luk4:3.10+Luk4:3.13
+Luk4:3	Luk4:3.t2	word	The	G3588	Luk4:3.05		
 Luk4:3	Luk4:3.t3	word	devil	G1228	Luk4:3.06		
 Luk4:3	Luk4:3.t4	word	said	G2036	Luk4:3.02		
 Luk4:3	Luk4:3.t5	word	to	G846	Luk4:3.04		
@@ -101,10 +101,10 @@ Luk4:5	Luk4:5.t15	word	in	G1722	Luk4:5.16
 Luk4:5	Luk4:5.t16	word	an	G4743			Luk4:5.04+Luk4:5.12+Luk4:5.14
 Luk4:5	Luk4:5.t17	word	instant	G4743	Luk4:5.17		
 Luk4:5	Luk4:5.t18	word	all	G3956	Luk4:5.11		
-Luk4:5	Luk4:5.t19	word	the	G3588			Luk4:5.04+Luk4:5.12+Luk4:5.14
+Luk4:5	Luk4:5.t19	word	the	G3588	Luk4:5.12		
 Luk4:5	Luk4:5.t20	word	kingdoms	G932	Luk4:5.13		
 Luk4:5	Luk4:5.t21	word	of	G3588	Luk4:5.14		
-Luk4:5	Luk4:5.t22	word	the	G3588			Luk4:5.04+Luk4:5.12+Luk4:5.14
+Luk4:5	Luk4:5.t22	word	the	G3588	Luk4:5.14		
 Luk4:5	Luk4:5.t23	word	world.	G3625	Luk4:5.15		
 Luk4:6	Luk4:6.t1	word	“I	G1325	Luk4:6.07		
 Luk4:6	Luk4:6.t2	word	will	G1325	Luk4:6.07		
@@ -178,10 +178,10 @@ Luk4:9	Luk4:9.t9	word	and	G2532	Luk4:9.07
 Luk4:9	Luk4:9.t10	word	set	G2476	Luk4:9.08		
 Luk4:9	Luk4:9.t11	word	[Him]	G2476	None		
 Luk4:9	Luk4:9.t12	word	on	G1909	Luk4:9.10		
-Luk4:9	Luk4:9.t13	word	the	G3588			Luk4:9.11+Luk4:9.13+Luk4:9.19+Luk4:9.22
+Luk4:9	Luk4:9.t13	word	the	G3588	Luk4:9.11		
 Luk4:9	Luk4:9.t14	word	pinnacle	G4419	Luk4:9.12		
 Luk4:9	Luk4:9.t15	word	of	G3588	Luk4:9.13		
-Luk4:9	Luk4:9.t16	word	the	G3588			Luk4:9.11+Luk4:9.13+Luk4:9.19+Luk4:9.22
+Luk4:9	Luk4:9.t16	word	the	G3588	Luk4:9.13		
 Luk4:9	Luk4:9.t17	word	temple.	G2411	Luk4:9.14		
 Luk4:9	Luk4:9.t18	word	“If	G1487	Luk4:9.18		
 Luk4:9	Luk4:9.t19	word	You	G1510	Luk4:9.21		
@@ -259,7 +259,7 @@ Luk4:12	Luk4:12.t19	Footnotes	Deuteronomy 6:16
 Luk4:12	Luk4:12.t20	End Text	</span>				
 Luk4:13	Luk4:13.t1	Paragraph Start					
 Luk4:13	Luk4:13.t2	word	When	G2532	Luk4:13.01		
-Luk4:13	Luk4:13.t3	word	the	G3588			Luk4:13.05
+Luk4:13	Luk4:13.t3	word	the	G3588	Luk4:13.05		
 Luk4:13	Luk4:13.t4	word	devil	G1228	Luk4:13.06		
 Luk4:13	Luk4:13.t5	word	had	G4931	Luk4:13.02		
 Luk4:13	Luk4:13.t6	word	finished	G4931	Luk4:13.02		
@@ -280,10 +280,10 @@ Luk4:14	Luk4:14.t5	word	returned	G5290	Luk4:14.02
 Luk4:14	Luk4:14.t6	word	to	G1519	Luk4:14.10		
 Luk4:14	Luk4:14.t7	word	Galilee	G1056	Luk4:14.12		
 Luk4:14	Luk4:14.t8	word	in	G1722	Luk4:14.05		
-Luk4:14	Luk4:14.t9	word	the	G3588			Luk4:14.03+Luk4:14.06+Luk4:14.08+Luk4:14.11+Luk4:14.18
+Luk4:14	Luk4:14.t9	word	the	G3588	Luk4:14.06		
 Luk4:14	Luk4:14.t10	word	power	G1411	Luk4:14.07		
 Luk4:14	Luk4:14.t11	word	of	G3588	Luk4:14.08		
-Luk4:14	Luk4:14.t12	word	the	G3588			Luk4:14.03+Luk4:14.06+Luk4:14.08+Luk4:14.11+Luk4:14.18
+Luk4:14	Luk4:14.t12	word	the	G3588	Luk4:14.08		
 Luk4:14	Luk4:14.t13	word	Spirit,	G4151	Luk4:14.09		
 Luk4:14	Luk4:14.t14	word	and	G2532	Luk4:14.13		
 Luk4:14	Luk4:14.t15	word	[the]	G5345	None		
@@ -292,7 +292,7 @@ Luk4:14	Luk4:14.t17	word	about	G4012	Luk4:14.20
 Luk4:14	Luk4:14.t18	word	Him	G846	Luk4:14.21		
 Luk4:14	Luk4:14.t19	word	spread	G1831	Luk4:14.15		
 Luk4:14	Luk4:14.t20	word	throughout	G2596	Luk4:14.16		
-Luk4:14	Luk4:14.t21	word	the	G3588			Luk4:14.03+Luk4:14.06+Luk4:14.08+Luk4:14.11+Luk4:14.18
+Luk4:14	Luk4:14.t21	word	the	G3588	Luk4:14.18		
 Luk4:14	Luk4:14.t22	word	surrounding	G4066	Luk4:14.19		
 Luk4:14	Luk4:14.t23	word	region.	G4066	Luk4:14.19		
 Luk4:15	Luk4:15.t1	word	He	G846	Luk4:15.02		
@@ -325,10 +325,10 @@ Luk4:16	Luk4:16.t17	word	His	G846	Luk4:16.14
 Luk4:16	Luk4:16.t18	word	custom,	G1486	Luk4:16.13		
 Luk4:16	Luk4:16.t19	word	He	G1525	Luk4:16.10		
 Luk4:16	Luk4:16.t20	word	entered	G1525	Luk4:16.10		
-Luk4:16	Luk4:16.t21	word	the	G3588			Luk4:16.04+Luk4:16.12+Luk4:16.16+Luk4:16.18+Luk4:16.21
+Luk4:16	Luk4:16.t21	word	the	G3588	Luk4:16.21		
 Luk4:16	Luk4:16.t22	word	synagogue	G4864	Luk4:16.22		
 Luk4:16	Luk4:16.t23	word	on	G1722	Luk4:16.15		
-Luk4:16	Luk4:16.t24	word	the	G3588			Luk4:16.04+Luk4:16.12+Luk4:16.16+Luk4:16.18+Luk4:16.21
+Luk4:16	Luk4:16.t24	word	the	G3588	Luk4:16.18		
 Luk4:16	Luk4:16.t25	word	Sabbath.	G4521	Luk4:16.19		
 Luk4:16	Luk4:16.t26	word	And	G2532	Luk4:16.23		
 Luk4:16	Luk4:16.t27	word	[when]	G2532	None		
@@ -340,7 +340,7 @@ Luk4:16	Luk4:16.t32	word	read,	G314	Luk4:16.25
 Luk4:17	Luk4:17.t1	word	[the]	G975	None		
 Luk4:17	Luk4:17.t2	word	scroll	G975	Luk4:17.04		
 Luk4:17	Luk4:17.t3	word	of	G975	Luk4:17.04		
-Luk4:17	Luk4:17.t4	word	the	G3588			Luk4:17.05+Luk4:17.10+Luk4:17.13
+Luk4:17	Luk4:17.t4	word	the	G3588	Luk4:17.05		
 Luk4:17	Luk4:17.t5	word	prophet	G4396	Luk4:17.06		
 Luk4:17	Luk4:17.t6	word	Isaiah	G2268	Luk4:17.07		
 Luk4:17	Luk4:17.t7	word	was	G1929	Luk4:17.02		
@@ -351,7 +351,7 @@ Luk4:17	Luk4:17.t11	word	Unrolling	G380	Luk4:17.09
 Luk4:17	Luk4:17.t12	word	[it],	G975	None		
 Luk4:17	Luk4:17.t13	word	He	G2147	Luk4:17.12		
 Luk4:17	Luk4:17.t14	word	found	G2147	Luk4:17.12		
-Luk4:17	Luk4:17.t15	word	the	G3588			Luk4:17.05+Luk4:17.10+Luk4:17.13
+Luk4:17	Luk4:17.t15	word	the	G3588	Luk4:17.13		
 Luk4:17	Luk4:17.t16	word	place	G5117	Luk4:17.14		
 Luk4:17	Luk4:17.t17	word	where	G3739	Luk4:17.15		
 Luk4:17	Luk4:17.t18	word	it	G1510	Luk4:17.16		
@@ -420,22 +420,22 @@ Luk4:20	Luk4:20.t2	word	Then	G2532	Luk4:20.01
 Luk4:20	Luk4:20.t3	word	He	G4428	Luk4:20.02		
 Luk4:20	Luk4:20.t4	word	rolled	G4428	Luk4:20.02		
 Luk4:20	Luk4:20.t5	word	up	G4428	Luk4:20.02		
-Luk4:20	Luk4:20.t6	word	the	G3588			Luk4:20.03+Luk4:20.06+Luk4:20.11+Luk4:20.14
+Luk4:20	Luk4:20.t6	word	the	G3588	Luk4:20.03		
 Luk4:20	Luk4:20.t7	word	scroll,	G975	Luk4:20.04		
 Luk4:20	Luk4:20.t8	word	returned	G591	Luk4:20.05		
 Luk4:20	Luk4:20.t9	word	[it]	G591	None		
 Luk4:20	Luk4:20.t10	word	to	G3588	Luk4:20.06		
-Luk4:20	Luk4:20.t11	word	the	G3588			Luk4:20.03+Luk4:20.06+Luk4:20.11+Luk4:20.14
+Luk4:20	Luk4:20.t11	word	the	G3588	Luk4:20.06		
 Luk4:20	Luk4:20.t12	word	attendant,	G5257	Luk4:20.07		
 Luk4:20	Luk4:20.t13	word	[and]	G2523	None		
 Luk4:20	Luk4:20.t14	word	sat	G2523	Luk4:20.08		
 Luk4:20	Luk4:20.t15	word	down.	G2523	Luk4:20.08		
-Luk4:20	Luk4:20.t16	word	The	G3588			Luk4:20.03+Luk4:20.06+Luk4:20.11+Luk4:20.14
+Luk4:20	Luk4:20.t16	word	The	G3588	Luk4:20.11		
 Luk4:20	Luk4:20.t17	word	eyes	G3788	Luk4:20.12		
 Luk4:20	Luk4:20.t18	word	of	G3956	Luk4:20.10		
 Luk4:20	Luk4:20.t19	word	everyone	G3956	Luk4:20.10		
 Luk4:20	Luk4:20.t20	word	in	G1722	Luk4:20.13		
-Luk4:20	Luk4:20.t21	word	the	G3588			Luk4:20.03+Luk4:20.06+Luk4:20.11+Luk4:20.14
+Luk4:20	Luk4:20.t21	word	the	G3588	Luk4:20.14		
 Luk4:20	Luk4:20.t22	word	synagogue	G4864	Luk4:20.15		
 Luk4:20	Luk4:20.t23	word	were	G1510	Luk4:20.16		
 Luk4:20	Luk4:20.t24	word	fixed	G816	Luk4:20.17		
@@ -465,7 +465,7 @@ Luk4:22	Luk4:22.t6	word	Him	G846	Luk4:22.04
 Luk4:22	Luk4:22.t7	word	and	G2532	Luk4:22.05		
 Luk4:22	Luk4:22.t8	word	marveled	G2296	Luk4:22.06		
 Luk4:22	Luk4:22.t9	word	at	G1909	Luk4:22.07		
-Luk4:22	Luk4:22.t10	word	the	G3588			Luk4:22.08+Luk4:22.10+Luk4:22.12+Luk4:22.15+Luk4:22.23
+Luk4:22	Luk4:22.t10	word	the	G3588	Luk4:22.10		
 Luk4:22	Luk4:22.t11	word	gracious	G5485	Luk4:22.11		
 Luk4:22	Luk4:22.t12	word	words	G3056	Luk4:22.09		
 Luk4:22	Luk4:22.t13	word	that	G3588	Luk4:22.12		
@@ -542,12 +542,12 @@ Luk4:25	Luk4:25.t10	word	widows	G5503	Luk4:25.07
 Luk4:25	Luk4:25.t11	word	in	G1722	Luk4:25.09		
 Luk4:25	Luk4:25.t12	word	Israel	G2474	Luk4:25.15		
 Luk4:25	Luk4:25.t13	word	in	G1722	Luk4:25.13		
-Luk4:25	Luk4:25.t14	word	the	G3588			Luk4:25.10+Luk4:25.14+Luk4:25.18+Luk4:25.32
+Luk4:25	Luk4:25.t14	word	the	G3588	Luk4:25.10		
 Luk4:25	Luk4:25.t15	word	time	G2250	Luk4:25.11		
 Luk4:25	Luk4:25.t16	word	of	G2243	Luk4:25.12		
 Luk4:25	Luk4:25.t17	word	Elijah,	G2243	Luk4:25.12		
 Luk4:25	Luk4:25.t18	word	when	G3753	Luk4:25.16		
-Luk4:25	Luk4:25.t19	word	the	G3588			Luk4:25.10+Luk4:25.14+Luk4:25.18+Luk4:25.32
+Luk4:25	Luk4:25.t19	word	the	G3588	Luk4:25.18		
 Luk4:25	Luk4:25.t20	word	sky	G3772	Luk4:25.19		
 Luk4:25	Luk4:25.t21	word	was	G2808	Luk4:25.27		
 Luk4:25	Luk4:25.t22	word	shut	G2808	Luk4:25.17		
@@ -563,7 +563,7 @@ Luk4:25	Luk4:25.t31	word	famine	G3042	Luk4:25.28
 Luk4:25	Luk4:25.t32	word	swept	G1096	Luk4:25.27		
 Luk4:25	Luk4:25.t33	word	over	G1909	Luk4:25.30		
 Luk4:25	Luk4:25.t34	word	all	G3956	Luk4:25.31		
-Luk4:25	Luk4:25.t35	word	the	G3588			Luk4:25.10+Luk4:25.14+Luk4:25.18+Luk4:25.32
+Luk4:25	Luk4:25.t35	word	the	G3588	Luk4:25.32		
 Luk4:25	Luk4:25.t36	word	land.	G1093	Luk4:25.33		
 Luk4:26	Luk4:26.t1	word	Yet	G2532	Luk4:26.01		
 Luk4:26	Luk4:26.t2	word	Elijah	G2243	Luk4:26.06		
@@ -595,7 +595,7 @@ Luk4:27	Luk4:27.t10	word	the	G1909			Luk4:27.06+Luk4:27.10+Luk4:27.19
 Luk4:27	Luk4:27.t11	word	time	G1909	Luk4:27.08		
 Luk4:27	Luk4:27.t12	word	of	G1666	Luk4:27.09		
 Luk4:27	Luk4:27.t13	word	Elisha	G1666	Luk4:27.09		
-Luk4:27	Luk4:27.t14	word	the	G3588			Luk4:27.06+Luk4:27.10+Luk4:27.19
+Luk4:27	Luk4:27.t14	word	the	G3588	Luk4:27.10		
 Luk4:27	Luk4:27.t15	word	prophet.	G4396	Luk4:27.11		
 Luk4:27	Luk4:27.t16	word	Yet	G2532	Luk4:27.12		
 Luk4:27	Luk4:27.t17	word	not	G3762	Luk4:27.13		
@@ -606,7 +606,7 @@ Luk4:27	Luk4:27.t21	word	was	G2511	Luk4:27.15
 Luk4:27	Luk4:27.t22	word	cleansed—	G2511	Luk4:27.15		
 Luk4:27	Luk4:27.t23	word	only	G1487	Luk4:27.16		
 Luk4:27	Luk4:27.t24	word	Naaman	G3497	Luk4:27.18		
-Luk4:27	Luk4:27.t25	word	the	G3588			Luk4:27.06+Luk4:27.10+Luk4:27.19
+Luk4:27	Luk4:27.t25	word	the	G3588	Luk4:27.19		
 Luk4:27	Luk4:27.t26	word	Syrian.”	G4948	Luk4:27.20		
 Luk4:27	Luk4:27.t27	End Text	</span>				
 Luk4:28	Luk4:28.t1	Paragraph Start					
@@ -617,7 +617,7 @@ Luk4:28	Luk4:28.t5	word	all	G3956	Luk4:28.03
 Luk4:28	Luk4:28.t6	word	[the	G3956	None		
 Luk4:28	Luk4:28.t7	word	people]	G3956	None		
 Luk4:28	Luk4:28.t8	word	in	G1722	Luk4:28.05		
-Luk4:28	Luk4:28.t9	word	the	G3588			Luk4:28.06
+Luk4:28	Luk4:28.t9	word	the	G3588	Luk4:28.06		
 Luk4:28	Luk4:28.t10	word	synagogue	G4864	Luk4:28.07		
 Luk4:28	Luk4:28.t11	word	were	G4130	Luk4:28.02		
 Luk4:28	Luk4:28.t12	word	enraged.	G4130	Luk4:28.02		
@@ -637,11 +637,11 @@ Luk4:29	Luk4:29.t13	word	to	G2193	Luk4:29.11
 Luk4:29	Luk4:29.t14	word	[the]	G3790	None		
 Luk4:29	Luk4:29.t15	word	brow	G3790	Luk4:29.13		
 Luk4:29	Luk4:29.t16	word	of	G3588	Luk4:29.14		
-Luk4:29	Luk4:29.t17	word	the	G3588			Luk4:29.06+Luk4:29.12+Luk4:29.14+Luk4:29.18
+Luk4:29	Luk4:29.t17	word	the	G3588	Luk4:29.14		
 Luk4:29	Luk4:29.t18	word	hill	G3735	Luk4:29.15		
 Luk4:29	Luk4:29.t19	word	on	G1909	Luk4:29.16		
 Luk4:29	Luk4:29.t20	word	which	G3739	Luk4:29.17		
-Luk4:29	Luk4:29.t21	word	the	G3588			Luk4:29.06+Luk4:29.12+Luk4:29.14+Luk4:29.18
+Luk4:29	Luk4:29.t21	word	the	G3588	Luk4:29.18		
 Luk4:29	Luk4:29.t22	word	town	G4172	Luk4:29.19		
 Luk4:29	Luk4:29.t23	word	was	G3618	Luk4:29.20		
 Luk4:29	Luk4:29.t24	word	built,	G3618	Luk4:29.20		
@@ -679,7 +679,7 @@ Luk4:31	Luk4:31.t12	word	in	G1056	Luk4:31.07
 Luk4:31	Luk4:31.t13	word	Galilee,	G1056	Luk4:31.07		
 Luk4:31	Luk4:31.t14	word	and	G2532	Luk4:31.08		
 Luk4:31	Luk4:31.t15	word	on	G1722	Luk4:31.12		
-Luk4:31	Luk4:31.t16	word	the	G3588			Luk4:31.06+Luk4:31.13
+Luk4:31	Luk4:31.t16	word	the	G3588	Luk4:31.13		
 Luk4:31	Luk4:31.t17	word	Sabbath	G4521	Luk4:31.14		
 Luk4:31	Luk4:31.t18	word	He	G1510	Luk4:31.09		
 Luk4:31	Luk4:31.t19	word	began	G1510	Luk4:31.09		
@@ -700,7 +700,7 @@ Luk4:32	Luk4:32.t10	word	had	G1510	Luk4:32.10
 Luk4:32	Luk4:32.t11	word	authority.	G1849	Luk4:32.09		
 Luk4:33	Luk4:33.t1	Paragraph Start					
 Luk4:33	Luk4:33.t2	word	In	G1722	Luk4:33.02		
-Luk4:33	Luk4:33.t3	word	the	G3588			Luk4:33.03
+Luk4:33	Luk4:33.t3	word	the	G3588	Luk4:33.03		
 Luk4:33	Luk4:33.t4	word	synagogue	G4864	Luk4:33.04		
 Luk4:33	Luk4:33.t5	word	there	G1510	Luk4:33.05		
 Luk4:33	Luk4:33.t6	word	was	G1510	Luk4:33.05		
@@ -742,7 +742,7 @@ Luk4:34	Luk4:34.t18	word	know	G1492	Luk4:34.12
 Luk4:34	Luk4:34.t19	word	who	G5101	Luk4:34.14		
 Luk4:34	Luk4:34.t20	word	You	G4771	Luk4:34.13		
 Luk4:34	Luk4:34.t21	word	are—	G1510	Luk4:34.15		
-Luk4:34	Luk4:34.t22	word	the	G3588			Luk4:34.16+Luk4:34.18
+Luk4:34	Luk4:34.t22	word	the	G3588	Luk4:34.16		
 Luk4:34	Luk4:34.t23	word	Holy	G40	Luk4:34.17		
 Luk4:34	Luk4:34.t24	word	[One]	G40	None		
 Luk4:34	Luk4:34.t25	word	of	G2316	Luk4:34.19		
@@ -767,7 +767,7 @@ Luk4:35	Luk4:35.t17	word	him!”	G846	Luk4:35.11
 Luk4:35	Luk4:35.t18	End Text	</span>				
 Luk4:35	Luk4:35.t19	word	At	G2532	Luk4:35.12		
 Luk4:35	Luk4:35.t20	word	this,	G2532	Luk4:35.12		
-Luk4:35	Luk4:35.t21	word	the	G3588			Luk4:35.04+Luk4:35.15+Luk4:35.18
+Luk4:35	Luk4:35.t21	word	the	G3588	Luk4:35.15		
 Luk4:35	Luk4:35.t22	word	demon	G1140	Luk4:35.16		
 Luk4:35	Luk4:35.t23	word	threw	G4496	Luk4:35.13		
 Luk4:35	Luk4:35.t24	word	[the	G4496	None		
@@ -804,7 +804,7 @@ Luk4:36	Luk4:36.t19	word	and	G2532	Luk4:36.18
 Luk4:36	Luk4:36.t20	word	power	G1411	Luk4:36.19		
 Luk4:36	Luk4:36.t21	word	He	G2004	Luk4:36.20		
 Luk4:36	Luk4:36.t22	word	commands	G2004	Luk4:36.20		
-Luk4:36	Luk4:36.t23	word	the	G3588			Luk4:36.12+Luk4:36.21
+Luk4:36	Luk4:36.t23	word	the	G3588	Luk4:36.21		
 Luk4:36	Luk4:36.t24	word	unclean	G169	Luk4:36.22		
 Luk4:36	Luk4:36.t25	word	spirits,	G4151	Luk4:36.23		
 Luk4:36	Luk4:36.t26	word	and	G2532	Luk4:36.24		
@@ -818,7 +818,7 @@ Luk4:37	Luk4:37.t4	word	about	G4012	Luk4:37.04
 Luk4:37	Luk4:37.t5	word	[Jesus]	G846	None		
 Luk4:37	Luk4:37.t6	word	spread	G1607	Luk4:37.02		
 Luk4:37	Luk4:37.t7	word	throughout	G1519	Luk4:37.06		
-Luk4:37	Luk4:37.t8	word	the	G3588			Luk4:37.09
+Luk4:37	Luk4:37.t8	word	the	G3588	Luk4:37.09		
 Luk4:37	Luk4:37.t9	word	surrounding	G4066	Luk4:37.10		
 Luk4:37	Luk4:37.t10	word	region.	G4066	Luk4:37.10		
 Luk4:38	Luk4:38.t1	Heading	Jesus Heals at Peter’s House				
@@ -828,12 +828,12 @@ Luk4:38	Luk4:38.t4	word	After	G1161	Luk4:38.02
 Luk4:38	Luk4:38.t5	word	[Jesus]	G450	None		
 Luk4:38	Luk4:38.t6	word	had	G450	Luk4:38.01		
 Luk4:38	Luk4:38.t7	word	left	G450	Luk4:38.01		
-Luk4:38	Luk4:38.t8	word	the	G3588			Luk4:38.04+Luk4:38.08+Luk4:38.11+Luk4:38.14
+Luk4:38	Luk4:38.t8	word	the	G3588	Luk4:38.04		
 Luk4:38	Luk4:38.t9	word	synagogue,	G4864	Luk4:38.05		
 Luk4:38	Luk4:38.t10	word	He	G1525	Luk4:38.06		
 Luk4:38	Luk4:38.t11	word	went	G1525	Luk4:38.06		
 Luk4:38	Luk4:38.t12	word	to	G1519	Luk4:38.22		
-Luk4:38	Luk4:38.t13	word	the	G3588			Luk4:38.04+Luk4:38.08+Luk4:38.11+Luk4:38.14
+Luk4:38	Luk4:38.t13	word	the	G3588	Luk4:38.08		
 Luk4:38	Luk4:38.t14	word	home	G3614	Luk4:38.09		
 Luk4:38	Luk4:38.t15	word	of	G4613	Luk4:38.10		
 Luk4:38	Luk4:38.t16	word	Simon,	G4613	Luk4:38.10		
@@ -860,7 +860,7 @@ Luk4:39	Luk4:39.t4	word	over	G1883	Luk4:39.03
 Luk4:39	Luk4:39.t5	word	her	G846	Luk4:39.04		
 Luk4:39	Luk4:39.t6	word	[and]	G2008	None		
 Luk4:39	Luk4:39.t7	word	rebuked	G2008	Luk4:39.05		
-Luk4:39	Luk4:39.t8	word	the	G3588			Luk4:39.06
+Luk4:39	Luk4:39.t8	word	the	G3588	Luk4:39.06		
 Luk4:39	Luk4:39.t9	word	fever,	G4446	Luk4:39.07		
 Luk4:39	Luk4:39.t10	word	and	G2532	Luk4:39.08		
 Luk4:39	Luk4:39.t11	word	it	G863	Luk4:39.09		
@@ -911,7 +911,7 @@ Luk4:41	Luk4:41.t7	word	[people],	G4183	None
 Luk4:41	Luk4:41.t8	word	shouting,	G2905	Luk4:41.07		
 Luk4:41	Luk4:41.t9	word	“You	G4771	Luk4:41.11		
 Luk4:41	Luk4:41.t10	word	are	G1510	Luk4:41.12		
-Luk4:41	Luk4:41.t11	word	the	G3588			Luk4:41.13+Luk4:41.15+Luk4:41.17+Luk4:41.27
+Luk4:41	Luk4:41.t11	word	the	G3588	Luk4:41.15		
 Luk4:41	Luk4:41.t12	word	Son	G5207	Luk4:41.16		
 Luk4:41	Luk4:41.t13	word	of	G2316	Luk4:41.18		
 Luk4:41	Luk4:41.t14	word	God!”	G2316	Luk4:41.18		
@@ -932,7 +932,7 @@ Luk4:41	Luk4:41.t28	word	they	G1492	Luk4:41.26
 Luk4:41	Luk4:41.t29	word	knew	G1492	Luk4:41.26		
 Luk4:41	Luk4:41.t30	word	He	G846	Luk4:41.22		
 Luk4:41	Luk4:41.t31	word	was	G1510	Luk4:41.22		
-Luk4:41	Luk4:41.t32	word	the	G3588			Luk4:41.13+Luk4:41.15+Luk4:41.17+Luk4:41.27
+Luk4:41	Luk4:41.t32	word	the	G3588	Luk4:41.27		
 Luk4:41	Luk4:41.t33	word	Christ.	G5547	Luk4:41.28		
 Luk4:42	Luk4:42.t1	Heading	Jesus Preaches in Judea				
 Luk4:42	Luk4:42.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../mark/1.htm#35|>Mark 1:35–39</a>)</span>				
@@ -947,7 +947,7 @@ Luk4:42	Luk4:42.t10	word	a	G2048			Luk4:42.10+Luk4:42.21
 Luk4:42	Luk4:42.t11	word	solitary	G2048	Luk4:42.07		
 Luk4:42	Luk4:42.t12	word	place,	G5117	Luk4:42.08		
 Luk4:42	Luk4:42.t13	word	and	G2532	Luk4:42.09		
-Luk4:42	Luk4:42.t14	word	the	G3588			Luk4:42.10+Luk4:42.21
+Luk4:42	Luk4:42.t14	word	the	G3588	Luk4:42.10		
 Luk4:42	Luk4:42.t15	word	crowds	G3793	Luk4:42.11		
 Luk4:42	Luk4:42.t16	word	were	G1934	Luk4:42.12		
 Luk4:42	Luk4:42.t17	word	looking	G1934	Luk4:42.12		
@@ -976,12 +976,12 @@ Luk4:43	Luk4:43.t9	word	[the]	G2097	None
 Luk4:43	Luk4:43.t10	word	good	G2097	Luk4:43.11		
 Luk4:43	Luk4:43.t11	word	news	G2097	Luk4:43.11		
 Luk4:43	Luk4:43.t12	word	of	G3588	Luk4:43.14		
-Luk4:43	Luk4:43.t13	word	the	G3588			Luk4:43.01+Luk4:43.08+Luk4:43.14+Luk4:43.16
+Luk4:43	Luk4:43.t13	word	the	G3588	Luk4:43.14		
 Luk4:43	Luk4:43.t14	word	kingdom	G932	Luk4:43.15		
 Luk4:43	Luk4:43.t15	word	of	G2316	Luk4:43.17		
 Luk4:43	Luk4:43.t16	word	God	G2316	Luk4:43.17		
 Luk4:43	Luk4:43.t17	word	to	G3588	Luk4:43.04		
-Luk4:43	Luk4:43.t18	word	the	G3588			Luk4:43.01+Luk4:43.08+Luk4:43.14+Luk4:43.16
+Luk4:43	Luk4:43.t18	word	the	G3588	Luk4:43.08		
 Luk4:43	Luk4:43.t19	word	other	G2087	Luk4:43.09		
 Luk4:43	Luk4:43.t20	word	towns	G4172	Luk4:43.10		
 Luk4:43	Luk4:43.t21	word	as	G2532	Luk4:43.07		
@@ -1001,7 +1001,7 @@ Luk4:44	Luk4:44.t4	word	continued	G1510	Luk4:44.02
 Luk4:44	Luk4:44.t5	word	to	G2784	Luk4:44.03		
 Luk4:44	Luk4:44.t6	word	preach	G2784	Luk4:44.03		
 Luk4:44	Luk4:44.t7	word	in	G1519	Luk4:44.04		
-Luk4:44	Luk4:44.t8	word	the	G3588			Luk4:44.05+Luk4:44.07
+Luk4:44	Luk4:44.t8	word	the	G3588	Luk4:44.05		
 Luk4:44	Luk4:44.t9	word	synagogues	G4864	Luk4:44.06		
 Luk4:44	Luk4:44.t10	word	of	G2449	Luk4:44.08		
 Luk4:44	Luk4:44.t11	word	Judea.	G2449	Luk4:44.08		

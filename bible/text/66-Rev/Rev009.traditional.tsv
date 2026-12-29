@@ -2,7 +2,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 Rev9:1	Rev9:1.t1	Heading	The Fifth Trumpet				
 Rev9:1	Rev9:1.t2	Paragraph Start					
 Rev9:1	Rev9:1.t3	word	Then	G2532	Rev9:1.01		
-Rev9:1	Rev9:1.t4	word	the	G3588			Rev9:1.02+Rev9:1.10+Rev9:1.14+Rev9:1.19+Rev9:1.21+Rev9:1.23
+Rev9:1	Rev9:1.t4	word	the	G3588	Rev9:1.02		
 Rev9:1	Rev9:1.t5	word	fifth	G3991	Rev9:1.03		
 Rev9:1	Rev9:1.t6	word	angel	G32	Rev9:1.04		
 Rev9:1	Rev9:1.t7	word	sounded	G4537	Rev9:1.05		
@@ -24,21 +24,21 @@ Rev9:1	Rev9:1.t22	word	and	G2532	Rev9:1.16
 Rev9:1	Rev9:1.t23	word	it	G1325	Rev9:1.17		
 Rev9:1	Rev9:1.t24	word	was	G1325	Rev9:1.17		
 Rev9:1	Rev9:1.t25	word	given	G1325	Rev9:1.17		
-Rev9:1	Rev9:1.t26	word	the	G3588			Rev9:1.02+Rev9:1.10+Rev9:1.14+Rev9:1.19+Rev9:1.21+Rev9:1.23
+Rev9:1	Rev9:1.t26	word	the	G3588	Rev9:1.19		
 Rev9:1	Rev9:1.t27	word	key	G2807	Rev9:1.20		
 Rev9:1	Rev9:1.t28	word	to	G3588	Rev9:1.21		
-Rev9:1	Rev9:1.t29	word	the	G3588			Rev9:1.02+Rev9:1.10+Rev9:1.14+Rev9:1.19+Rev9:1.21+Rev9:1.23
+Rev9:1	Rev9:1.t29	word	the	G3588	Rev9:1.21		
 Rev9:1	Rev9:1.t30	word	pit	G5421	Rev9:1.22		
 Rev9:1	Rev9:1.t31	word	of	G3588	Rev9:1.23		
-Rev9:1	Rev9:1.t32	word	the	G3588			Rev9:1.02+Rev9:1.10+Rev9:1.14+Rev9:1.19+Rev9:1.21+Rev9:1.23
+Rev9:1	Rev9:1.t32	word	the	G3588	Rev9:1.23		
 Rev9:1	Rev9:1.t33	word	Abyss.	G12	Rev9:1.24		
 Rev9:2	Rev9:2.t1	word	[The	G455	None		
 Rev9:2	Rev9:2.t2	word	star]	G455	None		
 Rev9:2	Rev9:2.t3	word	opened	G455	Rev9:2.02		
-Rev9:2	Rev9:2.t4	word	the	G3588			Rev9:2.03+Rev9:2.05+Rev9:2.11+Rev9:2.19+Rev9:2.22+Rev9:2.25+Rev9:2.27
+Rev9:2	Rev9:2.t4	word	the	G3588	Rev9:2.03		
 Rev9:2	Rev9:2.t5	word	pit	G5421	Rev9:2.04		
 Rev9:2	Rev9:2.t6	word	of	G3588	Rev9:2.05		
-Rev9:2	Rev9:2.t7	word	the	G3588			Rev9:2.03+Rev9:2.05+Rev9:2.11+Rev9:2.19+Rev9:2.22+Rev9:2.25+Rev9:2.27
+Rev9:2	Rev9:2.t7	word	the	G3588	Rev9:2.05		
 Rev9:2	Rev9:2.t8	word	Abyss,	G12	Rev9:2.06		
 Rev9:2	Rev9:2.t9	word	and	G2532	Rev9:2.07		
 Rev9:2	Rev9:2.t10	word	smoke	G2586	Rev9:2.09		
@@ -54,29 +54,29 @@ Rev9:2	Rev9:2.t19	word	a	G3173			Rev9:2.03+Rev9:2.05+Rev9:2.11+Rev9:2.19+Rev9:2.
 Rev9:2	Rev9:2.t20	word	great	G3173	Rev9:2.16		
 Rev9:2	Rev9:2.t21	word	furnace,	G2575	Rev9:2.15		
 Rev9:2	Rev9:2.t22	word	and	G2532	Rev9:2.17		
-Rev9:2	Rev9:2.t23	word	the	G3588			Rev9:2.03+Rev9:2.05+Rev9:2.11+Rev9:2.19+Rev9:2.22+Rev9:2.25+Rev9:2.27
+Rev9:2	Rev9:2.t23	word	the	G3588	Rev9:2.19		
 Rev9:2	Rev9:2.t24	word	sun	G2246	Rev9:2.20		
 Rev9:2	Rev9:2.t25	word	and	G2532	Rev9:2.21		
-Rev9:2	Rev9:2.t26	word	the	G3588			Rev9:2.03+Rev9:2.05+Rev9:2.11+Rev9:2.19+Rev9:2.22+Rev9:2.25+Rev9:2.27
+Rev9:2	Rev9:2.t26	word	the	G3588	Rev9:2.22		
 Rev9:2	Rev9:2.t27	word	air	G109	Rev9:2.23		
 Rev9:2	Rev9:2.t28	word	were	G4656	Rev9:2.18		
 Rev9:2	Rev9:2.t29	word	darkened	G4656	Rev9:2.18		
 Rev9:2	Rev9:2.t30	word	by	G1537	Rev9:2.24		
-Rev9:2	Rev9:2.t31	word	the	G3588			Rev9:2.03+Rev9:2.05+Rev9:2.11+Rev9:2.19+Rev9:2.22+Rev9:2.25+Rev9:2.27
+Rev9:2	Rev9:2.t31	word	the	G3588	Rev9:2.25		
 Rev9:2	Rev9:2.t32	word	smoke	G2586	Rev9:2.26		
 Rev9:2	Rev9:2.t33	word	from	G3588	Rev9:2.27		
-Rev9:2	Rev9:2.t34	word	the	G3588			Rev9:2.03+Rev9:2.05+Rev9:2.11+Rev9:2.19+Rev9:2.22+Rev9:2.25+Rev9:2.27
+Rev9:2	Rev9:2.t34	word	the	G3588	Rev9:2.27		
 Rev9:2	Rev9:2.t35	word	pit.	G5421	Rev9:2.28		
 Rev9:3	Rev9:3.t1	Paragraph Start					
 Rev9:3	Rev9:3.t2	word	And	G2532	Rev9:3.01		
 Rev9:3	Rev9:3.t3	word	out	G1537	Rev9:3.02		
 Rev9:3	Rev9:3.t4	word	of	G1537	Rev9:3.02		
-Rev9:3	Rev9:3.t5	word	the	G3588			Rev9:3.03+Rev9:3.08+Rev9:3.17+Rev9:3.19
+Rev9:3	Rev9:3.t5	word	the	G3588	Rev9:3.03		
 Rev9:3	Rev9:3.t6	word	smoke,	G2586	Rev9:3.04		
 Rev9:3	Rev9:3.t7	word	locusts	G200	Rev9:3.06		
 Rev9:3	Rev9:3.t8	word	descended	G1831	Rev9:3.05		
 Rev9:3	Rev9:3.t9	word	on	G1831	Rev9:3.05		
-Rev9:3	Rev9:3.t10	word	the	G3588			Rev9:3.03+Rev9:3.08+Rev9:3.17+Rev9:3.19
+Rev9:3	Rev9:3.t10	word	the	G3588	Rev9:3.08		
 Rev9:3	Rev9:3.t11	word	earth,	G1093	Rev9:3.09		
 Rev9:3	Rev9:3.t12	word	and	G2532	Rev9:3.10		
 Rev9:3	Rev9:3.t13	word	they	G846	Rev9:3.12		
@@ -86,10 +86,10 @@ Rev9:3	Rev9:3.t16	word	power	G1849	Rev9:3.13
 Rev9:3	Rev9:3.t17	word	like	G5613	Rev9:3.14		
 Rev9:3	Rev9:3.t18	word	[that	G1849	None		
 Rev9:3	Rev9:3.t19	word	of]	G1849	None		
-Rev9:3	Rev9:3.t20	word	the	G3588			Rev9:3.03+Rev9:3.08+Rev9:3.17+Rev9:3.19
+Rev9:3	Rev9:3.t20	word	the	G3588	Rev9:3.17		
 Rev9:3	Rev9:3.t21	word	scorpions	G4651	Rev9:3.18		
 Rev9:3	Rev9:3.t22	word	of	G3588	Rev9:3.19		
-Rev9:3	Rev9:3.t23	word	the	G3588			Rev9:3.03+Rev9:3.08+Rev9:3.17+Rev9:3.19
+Rev9:3	Rev9:3.t23	word	the	G3588	Rev9:3.19		
 Rev9:3	Rev9:3.t24	word	earth.	G1093	Rev9:3.20		
 Rev9:4	Rev9:4.t1	word	They	G846	Rev9:4.03		
 Rev9:4	Rev9:4.t2	word	were	G2046	Rev9:4.02		
@@ -97,10 +97,10 @@ Rev9:4	Rev9:4.t3	word	told	G2046	Rev9:4.02
 Rev9:4	Rev9:4.t4	word	not	G3361	Rev9:4.05		
 Rev9:4	Rev9:4.t5	word	to	G91	Rev9:4.06		
 Rev9:4	Rev9:4.t6	word	harm	G91	Rev9:4.06		
-Rev9:4	Rev9:4.t7	word	the	G3588			Rev9:4.07+Rev9:4.09+Rev9:4.19+Rev9:4.25+Rev9:4.27+Rev9:4.30
+Rev9:4	Rev9:4.t7	word	the	G3588	Rev9:4.07		
 Rev9:4	Rev9:4.t8	word	grass	G5528	Rev9:4.08		
 Rev9:4	Rev9:4.t9	word	of	G3588	Rev9:4.09		
-Rev9:4	Rev9:4.t10	word	the	G3588			Rev9:4.07+Rev9:4.09+Rev9:4.19+Rev9:4.25+Rev9:4.27+Rev9:4.30
+Rev9:4	Rev9:4.t10	word	the	G3588	Rev9:4.09		
 Rev9:4	Rev9:4.t11	word	earth	G1093	Rev9:4.10		
 Rev9:4	Rev9:4.t12	word	[or]	G3761	None		
 Rev9:4	Rev9:4.t13	word	any	G3956	Rev9:4.12		
@@ -114,7 +114,7 @@ Rev9:4	Rev9:4.t20	word	who	G3748	Rev9:4.22
 Rev9:4	Rev9:4.t21	word	did	G2192	Rev9:4.24		
 Rev9:4	Rev9:4.t22	word	not	G2192	Rev9:4.23		
 Rev9:4	Rev9:4.t23	word	have	G2192	Rev9:4.24		
-Rev9:4	Rev9:4.t24	word	the	G3588			Rev9:4.07+Rev9:4.09+Rev9:4.19+Rev9:4.25+Rev9:4.27+Rev9:4.30
+Rev9:4	Rev9:4.t24	word	the	G3588	Rev9:4.25		
 Rev9:4	Rev9:4.t25	word	seal	G4973	Rev9:4.26		
 Rev9:4	Rev9:4.t26	word	of	G2316	Rev9:4.28		
 Rev9:4	Rev9:4.t27	word	God	G2316	Rev9:4.28		
@@ -172,7 +172,7 @@ Rev9:6	Rev9:6.t21	word	escape	G5343	Rev9:6.20
 Rev9:6	Rev9:6.t22	word	them.	G846	Rev9:6.24		
 Rev9:7	Rev9:7.t1	Paragraph Start					
 Rev9:7	Rev9:7.t2	word	And	G2532	Rev9:7.01		
-Rev9:7	Rev9:7.t3	word	the	G3588			Rev9:7.02+Rev9:7.04+Rev9:7.13+Rev9:7.21
+Rev9:7	Rev9:7.t3	word	the	G3588	Rev9:7.04		
 Rev9:7	Rev9:7.t4	word	locusts	G200	Rev9:7.05		
 Rev9:7	Rev9:7.t5	word	looked	G3667	Rev9:7.03		
 Rev9:7	Rev9:7.t6	word	like	G3664	Rev9:7.06		
@@ -220,7 +220,7 @@ Rev9:9	Rev9:9.t6	word	breastplates	G2382	Rev9:9.05
 Rev9:9	Rev9:9.t7	word	of	G4603	Rev9:9.06		
 Rev9:9	Rev9:9.t8	word	iron,	G4603	Rev9:9.06		
 Rev9:9	Rev9:9.t9	word	and	G2532	Rev9:9.07		
-Rev9:9	Rev9:9.t10	word	the	G3588			Rev9:9.08+Rev9:9.10
+Rev9:9	Rev9:9.t10	word	the	G3588	Rev9:9.08		
 Rev9:9	Rev9:9.t11	word	sound	G5456	Rev9:9.09		
 Rev9:9	Rev9:9.t12	word	of	G3588	Rev9:9.10		
 Rev9:9	Rev9:9.t13	word	their	G846	Rev9:9.12		
@@ -246,7 +246,7 @@ Rev9:10	Rev9:10.t6	word	like	G3664	Rev9:10.04
 Rev9:10	Rev9:10.t7	word	scorpions,	G4651	Rev9:10.05		
 Rev9:10	Rev9:10.t8	word	[which]	G3769	None		
 Rev9:10	Rev9:10.t9	word	had	G846	Rev9:10.18		
-Rev9:10	Rev9:10.t10	word	the	G3588			Rev9:10.11+Rev9:10.15+Rev9:10.20
+Rev9:10	Rev9:10.t10	word	the	G3588	Rev9:10.15		
 Rev9:10	Rev9:10.t11	word	power	G1849	Rev9:10.16		
 Rev9:10	Rev9:10.t12	word	to	G91	Rev9:10.19		
 Rev9:10	Rev9:10.t13	word	injure	G91	Rev9:10.19		
@@ -260,10 +260,10 @@ Rev9:11	Rev9:11.t3	word	ruled	G2192	Rev9:11.02
 Rev9:11	Rev9:11.t4	word	by	G2192	Rev9:11.02		
 Rev9:11	Rev9:11.t5	word	a	G935			Rev9:11.06+Rev9:11.08+Rev9:11.16
 Rev9:11	Rev9:11.t6	word	king,	G935	Rev9:11.05		
-Rev9:11	Rev9:11.t7	word	the	G3588			Rev9:11.06+Rev9:11.08+Rev9:11.16
+Rev9:11	Rev9:11.t7	word	the	G3588	Rev9:11.06		
 Rev9:11	Rev9:11.t8	word	angel	G32	Rev9:11.07		
 Rev9:11	Rev9:11.t9	word	of	G3588	Rev9:11.08		
-Rev9:11	Rev9:11.t10	word	the	G3588			Rev9:11.06+Rev9:11.08+Rev9:11.16
+Rev9:11	Rev9:11.t10	word	the	G3588	Rev9:11.08		
 Rev9:11	Rev9:11.t11	word	Abyss.	G12	Rev9:11.09		
 Rev9:11	Rev9:11.t12	word	His	G846	Rev9:11.04		
 Rev9:11	Rev9:11.t13	word	name	G3686	Rev9:11.10		
@@ -280,7 +280,7 @@ Rev9:11	Rev9:11.t23	word	is]	G3686	None
 Rev9:11	Rev9:11.t24	word	Apollyon.	G623	Rev9:11.20		
 Rev9:11	Rev9:11.t25	Footnotes	<i>Apollyon</i> means <i>Destroyer</i>.				
 Rev9:12	Rev9:12.t1	Paragraph Start					
-Rev9:12	Rev9:12.t2	word	The	G3588			Rev9:12.01+Rev9:12.03
+Rev9:12	Rev9:12.t2	word	The	G3588	Rev9:12.03		
 Rev9:12	Rev9:12.t3	word	first	G1520	Rev9:12.04		
 Rev9:12	Rev9:12.t4	word	woe	G3759	Rev9:12.02		
 Rev9:12	Rev9:12.t5	word	has	G565	Rev9:12.05		
@@ -295,7 +295,7 @@ Rev9:12	Rev9:12.t13	word	follow.	G2064	Rev9:12.07
 Rev9:13	Rev9:13.t1	Heading	The Sixth Trumpet				
 Rev9:13	Rev9:13.t2	Paragraph Start					
 Rev9:13	Rev9:13.t3	word	Then	G2532	Rev9:13.01		
-Rev9:13	Rev9:13.t4	word	the	G3588			Rev9:13.02+Rev9:13.11+Rev9:13.14+Rev9:13.16+Rev9:13.18+Rev9:13.20
+Rev9:13	Rev9:13.t4	word	the	G3588	Rev9:13.02		
 Rev9:13	Rev9:13.t5	word	sixth	G1623	Rev9:13.03		
 Rev9:13	Rev9:13.t6	word	angel	G32	Rev9:13.04		
 Rev9:13	Rev9:13.t7	word	sounded	G4537	Rev9:13.05		
@@ -307,38 +307,38 @@ Rev9:13	Rev9:13.t12	word	heard	G191	Rev9:13.07
 Rev9:13	Rev9:13.t13	word	a	G1520			Rev9:13.02+Rev9:13.11+Rev9:13.14+Rev9:13.16+Rev9:13.18+Rev9:13.20
 Rev9:13	Rev9:13.t14	word	voice	G5456	Rev9:13.08		
 Rev9:13	Rev9:13.t15	word	from	G1537	Rev9:13.10		
-Rev9:13	Rev9:13.t16	word	the	G3588			Rev9:13.02+Rev9:13.11+Rev9:13.14+Rev9:13.16+Rev9:13.18+Rev9:13.20
+Rev9:13	Rev9:13.t16	word	the	G3588	Rev9:13.11		
 Rev9:13	Rev9:13.t17	word	four	G5064	Rev9:13.12		
 Rev9:13	Rev9:13.t18	word	horns	G2768	Rev9:13.13		
 Rev9:13	Rev9:13.t19	word	of	G3588	Rev9:13.14		
-Rev9:13	Rev9:13.t20	word	the	G3588			Rev9:13.02+Rev9:13.11+Rev9:13.14+Rev9:13.16+Rev9:13.18+Rev9:13.20
+Rev9:13	Rev9:13.t20	word	the	G3588	Rev9:13.16		
 Rev9:13	Rev9:13.t21	word	golden	G5552	Rev9:13.17		
 Rev9:13	Rev9:13.t22	word	altar	G2379	Rev9:13.15		
 Rev9:13	Rev9:13.t23	word	before	G1799	Rev9:13.19		
 Rev9:13	Rev9:13.t24	word	God	G2316	Rev9:13.21		
 Rev9:14	Rev9:14.t1	word	saying	G3004	Rev9:14.01		
 Rev9:14	Rev9:14.t2	word	to	G3588	Rev9:14.02		
-Rev9:14	Rev9:14.t3	word	the	G3588			Rev9:14.02+Rev9:14.05+Rev9:14.07+Rev9:14.10+Rev9:14.13+Rev9:14.16+Rev9:14.18
+Rev9:14	Rev9:14.t3	word	the	G3588	Rev9:14.02		
 Rev9:14	Rev9:14.t4	word	sixth	G1623	Rev9:14.03		
 Rev9:14	Rev9:14.t5	word	angel	G32	Rev9:14.04		
 Rev9:14	Rev9:14.t6	word	with	G2192	Rev9:14.06		
-Rev9:14	Rev9:14.t7	word	the	G3588			Rev9:14.02+Rev9:14.05+Rev9:14.07+Rev9:14.10+Rev9:14.13+Rev9:14.16+Rev9:14.18
+Rev9:14	Rev9:14.t7	word	the	G3588	Rev9:14.07		
 Rev9:14	Rev9:14.t8	word	trumpet,	G4536	Rev9:14.08		
 Rev9:14	Rev9:14.t9	word	“Release	G3089	Rev9:14.09		
-Rev9:14	Rev9:14.t10	word	the	G3588			Rev9:14.02+Rev9:14.05+Rev9:14.07+Rev9:14.10+Rev9:14.13+Rev9:14.16+Rev9:14.18
+Rev9:14	Rev9:14.t10	word	the	G3588	Rev9:14.10		
 Rev9:14	Rev9:14.t11	word	four	G5064	Rev9:14.11		
 Rev9:14	Rev9:14.t12	word	angels	G32	Rev9:14.12		
 Rev9:14	Rev9:14.t13	word	who	G3588	Rev9:14.13		
 Rev9:14	Rev9:14.t14	word	are	G1210	Rev9:14.14		
 Rev9:14	Rev9:14.t15	word	bound	G1210	Rev9:14.14		
 Rev9:14	Rev9:14.t16	word	at	G1909	Rev9:14.15		
-Rev9:14	Rev9:14.t17	word	the	G3588			Rev9:14.02+Rev9:14.05+Rev9:14.07+Rev9:14.10+Rev9:14.13+Rev9:14.16+Rev9:14.18
+Rev9:14	Rev9:14.t17	word	the	G3588	Rev9:14.18		
 Rev9:14	Rev9:14.t18	word	great	G3173	Rev9:14.19		
 Rev9:14	Rev9:14.t19	word	river	G4215	Rev9:14.17		
 Rev9:14	Rev9:14.t20	word	Euphrates.”	G2166	Rev9:14.20		
 Rev9:15	Rev9:15.t1	Paragraph Start					
 Rev9:15	Rev9:15.t2	word	[So]	G2532	None		
-Rev9:15	Rev9:15.t3	word	the	G3588			Rev9:15.03+Rev9:15.06+Rev9:15.09+Rev9:15.13+Rev9:15.21+Rev9:15.23
+Rev9:15	Rev9:15.t3	word	the	G3588	Rev9:15.03		
 Rev9:15	Rev9:15.t4	word	four	G5064	Rev9:15.04		
 Rev9:15	Rev9:15.t5	word	angels	G32	Rev9:15.05		
 Rev9:15	Rev9:15.t6	word	who	G3588	Rev9:15.06		
@@ -363,7 +363,7 @@ Rev9:15	Rev9:15.t24	word	third	G5154	Rev9:15.22
 Rev9:15	Rev9:15.t25	word	of	G444	Rev9:15.24		
 Rev9:15	Rev9:15.t26	word	mankind.	G444	Rev9:15.24		
 Rev9:16	Rev9:16.t1	word	And	G2532	Rev9:16.01		
-Rev9:16	Rev9:16.t2	word	the	G3588			Rev9:16.02+Rev9:16.04+Rev9:16.06+Rev9:16.12
+Rev9:16	Rev9:16.t2	word	the	G3588	Rev9:16.02		
 Rev9:16	Rev9:16.t3	word	number	G706	Rev9:16.03		
 Rev9:16	Rev9:16.t4	word	of	G2461	Rev9:16.07		
 Rev9:16	Rev9:16.t5	word	mounted	G2461	Rev9:16.07		
@@ -378,7 +378,7 @@ Rev9:16	Rev9:16.t13	word	their	G846	Rev9:16.14
 Rev9:16	Rev9:16.t14	word	number.	G706	Rev9:16.13		
 Rev9:17	Rev9:17.t1	Paragraph Start					
 Rev9:17	Rev9:17.t2	word	[Now]	G2532	None		
-Rev9:17	Rev9:17.t3	word	the	G3588			Rev9:17.04+Rev9:17.07+Rev9:17.10+Rev9:17.22+Rev9:17.24+Rev9:17.31
+Rev9:17	Rev9:17.t3	word	the	G3588	Rev9:17.04		
 Rev9:17	Rev9:17.t4	word	horses	G2462	Rev9:17.05		
 Rev9:17	Rev9:17.t5	word	and	G2532	Rev9:17.09		
 Rev9:17	Rev9:17.t6	word	riders	G3588	Rev9:17.10		
@@ -399,10 +399,10 @@ Rev9:17	Rev9:17.t20	word	fire,	G4447	Rev9:17.16
 Rev9:17	Rev9:17.t21	word	sapphire,	G5191	Rev9:17.18		
 Rev9:17	Rev9:17.t22	word	and	G2532	Rev9:17.19		
 Rev9:17	Rev9:17.t23	word	sulfur.	G2306	Rev9:17.20		
-Rev9:17	Rev9:17.t24	word	The	G3588			Rev9:17.04+Rev9:17.07+Rev9:17.10+Rev9:17.22+Rev9:17.24+Rev9:17.31
+Rev9:17	Rev9:17.t24	word	The	G3588	Rev9:17.22		
 Rev9:17	Rev9:17.t25	word	heads	G2776	Rev9:17.23		
 Rev9:17	Rev9:17.t26	word	of	G3588	Rev9:17.24		
-Rev9:17	Rev9:17.t27	word	the	G3588			Rev9:17.04+Rev9:17.07+Rev9:17.10+Rev9:17.22+Rev9:17.24+Rev9:17.31
+Rev9:17	Rev9:17.t27	word	the	G3588	Rev9:17.24		
 Rev9:17	Rev9:17.t28	word	horses	G2462	Rev9:17.25		
 Rev9:17	Rev9:17.t29	word	[were]	G2462	None		
 Rev9:17	Rev9:17.t30	word	like	G5613	Rev9:17.26		
@@ -444,7 +444,7 @@ Rev9:19	Rev9:19.t1	word	For	G1063	Rev9:19.02
 Rev9:19	Rev9:19.t2	word	the	G3588			Rev9:19.01+Rev9:19.04+Rev9:19.07+Rev9:19.13+Rev9:19.16
 Rev9:19	Rev9:19.t3	word	power	G1849	Rev9:19.03		
 Rev9:19	Rev9:19.t4	word	of	G3588	Rev9:19.15		
-Rev9:19	Rev9:19.t5	word	the	G3588			Rev9:19.01+Rev9:19.04+Rev9:19.07+Rev9:19.13+Rev9:19.16
+Rev9:19	Rev9:19.t5	word	the	G3588	Rev9:19.04		
 Rev9:19	Rev9:19.t6	word	horses	G2462	Rev9:19.05		
 Rev9:19	Rev9:19.t7	word	was	G1510	Rev9:19.10		
 Rev9:19	Rev9:19.t8	word	in	G1722	Rev9:19.12		
@@ -469,7 +469,7 @@ Rev9:19	Rev9:19.t26	word	inflict	G91	Rev9:19.27
 Rev9:19	Rev9:19.t27	word	harm.	G91	Rev9:19.27		
 Rev9:20	Rev9:20.t1	Paragraph Start					
 Rev9:20	Rev9:20.t2	word	Now	G2532	Rev9:20.01		
-Rev9:20	Rev9:20.t3	word	the	G3588			Rev9:20.02+Rev9:20.04+Rev9:20.10+Rev9:20.16+Rev9:20.18+Rev9:20.24+Rev9:20.27+Rev9:20.29+Rev9:20.32+Rev9:20.35+Rev9:20.38+Rev9:20.41
+Rev9:20	Rev9:20.t3	word	the	G3588	Rev9:20.02		
 Rev9:20	Rev9:20.t4	word	rest	G3062	Rev9:20.03		
 Rev9:20	Rev9:20.t5	word	of	G3588	Rev9:20.04		
 Rev9:20	Rev9:20.t6	word	mankind	G444	Rev9:20.05		
@@ -485,7 +485,7 @@ Rev9:20	Rev9:20.t15	word	did	G3340	Rev9:20.14
 Rev9:20	Rev9:20.t16	word	not	G3340	Rev9:20.14		
 Rev9:20	Rev9:20.t17	word	repent	G3340	Rev9:20.14		
 Rev9:20	Rev9:20.t18	word	of	G1537	Rev9:20.15		
-Rev9:20	Rev9:20.t19	word	the	G3588			Rev9:20.02+Rev9:20.04+Rev9:20.10+Rev9:20.16+Rev9:20.18+Rev9:20.24+Rev9:20.27+Rev9:20.29+Rev9:20.32+Rev9:20.35+Rev9:20.38+Rev9:20.41
+Rev9:20	Rev9:20.t19	word	the	G3588	Rev9:20.16		
 Rev9:20	Rev9:20.t20	word	works	G2041	Rev9:20.17		
 Rev9:20	Rev9:20.t21	word	of	G846	Rev9:20.20		
 Rev9:20	Rev9:20.t22	word	their	G846	Rev9:20.20		

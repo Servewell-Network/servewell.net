@@ -19,7 +19,7 @@ Rom2:1	Rom2:1.t17	word	whatever	G3739	Rom2:1.10
 Rom2:1	Rom2:1.t18	word	grounds	G3739	Rom2:1.10		
 Rom2:1	Rom2:1.t19	word	you	G2919	Rom2:1.12		
 Rom2:1	Rom2:1.t20	word	judge	G2919	Rom2:1.12		
-Rom2:1	Rom2:1.t21	word	the	G3588			Rom2:1.07+Rom2:1.13+Rom2:1.17+Rom2:1.21
+Rom2:1	Rom2:1.t21	word	the	G3588	Rom2:1.13		
 Rom2:1	Rom2:1.t22	word	other,	G2087	Rom2:1.14		
 Rom2:1	Rom2:1.t23	word	you	G2632	Rom2:1.16		
 Rom2:1	Rom2:1.t24	word	are	G2632	Rom2:1.16		
@@ -61,7 +61,7 @@ Rom2:3	Rom2:3.t8	word	on	G2919	Rom2:3.07
 Rom2:3	Rom2:3.t9	word	[others],	G3588	None		
 Rom2:3	Rom2:3.t10	word	yet	G2532	Rom2:3.12		
 Rom2:3	Rom2:3.t11	word	do	G4160	Rom2:3.13		
-Rom2:3	Rom2:3.t12	word	the	G5108			Rom2:3.06+Rom2:3.08+Rom2:3.09+Rom2:3.18+Rom2:3.20
+Rom2:3	Rom2:3.t12	word	the	G5108	Rom2:3.09		
 Rom2:3	Rom2:3.t13	word	same	G5108	Rom2:3.10		
 Rom2:3	Rom2:3.t14	word	things,	G5108	Rom2:3.10		
 Rom2:3	Rom2:3.t15	word	do	G3049	Rom2:3.01		
@@ -76,7 +76,7 @@ Rom2:4	Rom2:4.t1	word	Or	G2228	Rom2:4.01
 Rom2:4	Rom2:4.t2	word	do	G2706	Rom2:4.13		
 Rom2:4	Rom2:4.t3	word	you	G2706	Rom2:4.13		
 Rom2:4	Rom2:4.t4	word	disregard	G2706	Rom2:4.13		
-Rom2:4	Rom2:4.t5	word	the	G3588			Rom2:4.02+Rom2:4.04+Rom2:4.08+Rom2:4.11+Rom2:4.16+Rom2:4.18
+Rom2:4	Rom2:4.t5	word	the	G3588	Rom2:4.02		
 Rom2:4	Rom2:4.t6	word	riches	G4149	Rom2:4.03		
 Rom2:4	Rom2:4.t7	word	of	G3588	Rom2:4.04		
 Rom2:4	Rom2:4.t8	word	His	G846	Rom2:4.06		
@@ -158,7 +158,7 @@ Rom2:8	Rom2:8.t6	word	self-seeking	G2052	Rom2:8.04
 Rom2:8	Rom2:8.t7	word	and	G2532	Rom2:8.05		
 Rom2:8	Rom2:8.t8	word	who	G544	Rom2:8.06		
 Rom2:8	Rom2:8.t9	word	reject	G544	Rom2:8.06		
-Rom2:8	Rom2:8.t10	word	the	G3588			Rom2:8.01+Rom2:8.08+Rom2:8.12
+Rom2:8	Rom2:8.t10	word	the	G3588	Rom2:8.08		
 Rom2:8	Rom2:8.t11	word	truth	G225	Rom2:8.09		
 Rom2:8	Rom2:8.t12	word	and	G1161	Rom2:8.15		
 Rom2:8	Rom2:8.t13	word	follow	G3982	Rom2:8.10		
@@ -247,7 +247,7 @@ Rom2:13	Rom2:13.t1	word	For	G1063	Rom2:13.02
 Rom2:13	Rom2:13.t2	word	[it	G1063	None		
 Rom2:13	Rom2:13.t3	word	is]	G1063	None		
 Rom2:13	Rom2:13.t4	word	not	G3756	Rom2:13.01		
-Rom2:13	Rom2:13.t5	word	the	G3588			Rom2:13.03+Rom2:13.05+Rom2:13.09+Rom2:13.12+Rom2:13.14
+Rom2:13	Rom2:13.t5	word	the	G3588	Rom2:13.03		
 Rom2:13	Rom2:13.t6	word	hearers	G202	Rom2:13.04		
 Rom2:13	Rom2:13.t7	word	of	G3551	Rom2:13.15		
 Rom2:13	Rom2:13.t8	word	[the]	G3551	None		
@@ -260,7 +260,7 @@ Rom2:13	Rom2:13.t14	word	God,	G2316	Rom2:13.10
 Rom2:13	Rom2:13.t15	word	but	G235	Rom2:13.11		
 Rom2:13	Rom2:13.t16	word	[it	G235	None		
 Rom2:13	Rom2:13.t17	word	is]	G235	None		
-Rom2:13	Rom2:13.t18	word	the	G3588			Rom2:13.03+Rom2:13.05+Rom2:13.09+Rom2:13.12+Rom2:13.14
+Rom2:13	Rom2:13.t18	word	the	G3588	Rom2:13.12		
 Rom2:13	Rom2:13.t19	word	doers	G4163	Rom2:13.13		
 Rom2:13	Rom2:13.t20	word	of	G3551	Rom2:13.15		
 Rom2:13	Rom2:13.t21	word	[the]	G3551	None		
@@ -284,7 +284,7 @@ Rom2:14	Rom2:14.t11	word	do	G4160	Rom2:14.12
 Rom2:14	Rom2:14.t12	word	by	G5449	Rom2:14.08		
 Rom2:14	Rom2:14.t13	word	nature	G5449	Rom2:14.08		
 Rom2:14	Rom2:14.t14	word	what	G3588	Rom2:14.09		
-Rom2:14	Rom2:14.t15	word	the	G3588			Rom2:14.04+Rom2:14.09+Rom2:14.10
+Rom2:14	Rom2:14.t15	word	the	G3588	Rom2:14.10		
 Rom2:14	Rom2:14.t16	word	law	G3551	Rom2:14.11		
 Rom2:14	Rom2:14.t17	word	[requires],	G3551	None		
 Rom2:14	Rom2:14.t18	word	they	G1510	Rom2:14.12		
@@ -305,10 +305,10 @@ Rom2:15	Rom2:15.t1	word	[So]	G3748	None
 Rom2:15	Rom2:15.t2	word	they	G3748	Rom2:15.01		
 Rom2:15	Rom2:15.t3	word	show	G1731	Rom2:15.02		
 Rom2:15	Rom2:15.t4	word	[that]	G1731	None		
-Rom2:15	Rom2:15.t5	word	the	G3588			Rom2:15.03+Rom2:15.05+Rom2:15.09+Rom2:15.14+Rom2:15.19
+Rom2:15	Rom2:15.t5	word	the	G3588	Rom2:15.03		
 Rom2:15	Rom2:15.t6	word	work	G2041	Rom2:15.04		
 Rom2:15	Rom2:15.t7	word	of	G3588	Rom2:15.05		
-Rom2:15	Rom2:15.t8	word	the	G3588			Rom2:15.03+Rom2:15.05+Rom2:15.09+Rom2:15.14+Rom2:15.19
+Rom2:15	Rom2:15.t8	word	the	G3588	Rom2:15.05		
 Rom2:15	Rom2:15.t9	word	law	G3551	Rom2:15.06		
 Rom2:15	Rom2:15.t10	word	is	G1123	Rom2:15.07		
 Rom2:15	Rom2:15.t11	word	written	G1123	Rom2:15.07		
@@ -382,7 +382,7 @@ Rom2:18	Rom2:18.t13	word	you	G2727	Rom2:18.09
 Rom2:18	Rom2:18.t14	word	are	G2727	Rom2:18.09		
 Rom2:18	Rom2:18.t15	word	instructed	G2727	Rom2:18.09		
 Rom2:18	Rom2:18.t16	word	by	G1537	Rom2:18.10		
-Rom2:18	Rom2:18.t17	word	the	G3588			Rom2:18.03+Rom2:18.07+Rom2:18.11
+Rom2:18	Rom2:18.t17	word	the	G3588	Rom2:18.11		
 Rom2:18	Rom2:18.t18	word	law;	G3551	Rom2:18.12		
 Rom2:19	Rom2:19.t1	word	[if	G5037	None		
 Rom2:19	Rom2:19.t2	word	you]	G5037	None		
@@ -415,9 +415,9 @@ Rom2:20	Rom2:20.t10	word	[because]	G2192	None
 Rom2:20	Rom2:20.t11	word	you	G2192	Rom2:20.05		
 Rom2:20	Rom2:20.t12	word	have	G2192	Rom2:20.05		
 Rom2:20	Rom2:20.t13	word	in	G1722	Rom2:20.13		
-Rom2:20	Rom2:20.t14	word	the	G3588			Rom2:20.06+Rom2:20.08+Rom2:20.11+Rom2:20.14
+Rom2:20	Rom2:20.t14	word	the	G3588	Rom2:20.14		
 Rom2:20	Rom2:20.t15	word	law	G3551	Rom2:20.15		
-Rom2:20	Rom2:20.t16	word	the	G3588			Rom2:20.06+Rom2:20.08+Rom2:20.11+Rom2:20.14
+Rom2:20	Rom2:20.t16	word	the	G3588	Rom2:20.06		
 Rom2:20	Rom2:20.t17	word	embodiment	G3446	Rom2:20.07		
 Rom2:20	Rom2:20.t18	word	of	G1108	Rom2:20.09		
 Rom2:20	Rom2:20.t19	word	knowledge	G1108	Rom2:20.09		
@@ -469,7 +469,7 @@ Rom2:23	Rom2:23.t9	word	dishonor	G818	Rom2:23.12
 Rom2:23	Rom2:23.t10	word	God	G2316	Rom2:23.11		
 Rom2:23	Rom2:23.t11	word	by	G1223	Rom2:23.05		
 Rom2:23	Rom2:23.t12	word	breaking	G3847	Rom2:23.07		
-Rom2:23	Rom2:23.t13	word	the	G3588			Rom2:23.06+Rom2:23.08+Rom2:23.10
+Rom2:23	Rom2:23.t13	word	the	G3588	Rom2:23.08		
 Rom2:23	Rom2:23.t14	word	law?	G3551	Rom2:23.09		
 Rom2:24	Rom2:24.t1	word	As	G2531	Rom2:24.12		
 Rom2:24	Rom2:24.t2	word	it	G1125	Rom2:24.13		
@@ -480,7 +480,7 @@ Rom2:24	Rom2:24.t6	word	name	G3686	Rom2:24.03
 Rom2:24	Rom2:24.t7	word	is	G987	Rom2:24.08		
 Rom2:24	Rom2:24.t8	word	blasphemed	G987	Rom2:24.08		
 Rom2:24	Rom2:24.t9	word	among	G1722	Rom2:24.09		
-Rom2:24	Rom2:24.t10	word	the	G3588			Rom2:24.01+Rom2:24.04+Rom2:24.10
+Rom2:24	Rom2:24.t10	word	the	G3588	Rom2:24.10		
 Rom2:24	Rom2:24.t11	word	Gentiles	G1484	Rom2:24.11		
 Rom2:24	Rom2:24.t12	word	because	G1223	Rom2:24.06		
 Rom2:24	Rom2:24.t13	word	of	G1223	Rom2:24.05		
@@ -514,10 +514,10 @@ Rom2:26	Rom2:26.t5	word	is	G203	Rom2:26.04
 Rom2:26	Rom2:26.t6	word	not	G203	Rom2:26.04		
 Rom2:26	Rom2:26.t7	word	circumcised	G203	Rom2:26.04		
 Rom2:26	Rom2:26.t8	word	keeps	G5442	Rom2:26.09		
-Rom2:26	Rom2:26.t9	word	the	G3588			Rom2:26.03+Rom2:26.05+Rom2:26.07+Rom2:26.11
+Rom2:26	Rom2:26.t9	word	the	G3588	Rom2:26.05		
 Rom2:26	Rom2:26.t10	word	requirements	G1345	Rom2:26.06		
 Rom2:26	Rom2:26.t11	word	of	G3588	Rom2:26.07		
-Rom2:26	Rom2:26.t12	word	the	G3588			Rom2:26.03+Rom2:26.05+Rom2:26.07+Rom2:26.11
+Rom2:26	Rom2:26.t12	word	the	G3588	Rom2:26.07		
 Rom2:26	Rom2:26.t13	word	law,	G3551	Rom2:26.08		
 Rom2:26	Rom2:26.t14	word	{will}	G3756	None		
 Rom2:26	Rom2:26.t15	word	not	G3756	Rom2:26.10		
@@ -535,7 +535,7 @@ Rom2:27	Rom2:27.t5	word	physically	G5449	Rom2:27.05
 Rom2:27	Rom2:27.t6	word	uncircumcised	G203	Rom2:27.06		
 Rom2:27	Rom2:27.t7	word	[yet]	G5055	None		
 Rom2:27	Rom2:27.t8	word	keeps	G5055	Rom2:27.09		
-Rom2:27	Rom2:27.t9	word	the	G3588			Rom2:27.03+Rom2:27.07+Rom2:27.11
+Rom2:27	Rom2:27.t9	word	the	G3588	Rom2:27.07		
 Rom2:27	Rom2:27.t10	word	law	G3551	Rom2:27.08		
 Rom2:27	Rom2:27.t11	word	will	G2919	Rom2:27.02		
 Rom2:27	Rom2:27.t12	word	condemn	G2919	Rom2:27.02		

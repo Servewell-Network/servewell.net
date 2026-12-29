@@ -11,7 +11,7 @@ Mat22:1	Mat22:1.t9	word	them	G846	Mat22:1.09
 Mat22:1	Mat22:1.t10	word	in	G1722	Mat22:1.07		
 Mat22:1	Mat22:1.t11	word	parables:	G3850	Mat22:1.08		
 Mat22:2	Mat22:2.t1	Paragraph Start					
-Mat22:2	Mat22:2.t2	word	“The	G3588			Mat22:2.02+Mat22:2.04+Mat22:2.11
+Mat22:2	Mat22:2.t2	word	“The	G3588	Mat22:2.02		
 Mat22:2	Mat22:2.t3	word	kingdom	G932	Mat22:2.03		
 Mat22:2	Mat22:2.t4	word	of	G3588	Mat22:2.04		
 Mat22:2	Mat22:2.t5	word	heaven	G3772	Mat22:2.05		
@@ -38,7 +38,7 @@ Mat22:3	Mat22:3.t8	word	he	G2564	Mat22:3.08
 Mat22:3	Mat22:3.t9	word	had	G2564	Mat22:3.08		
 Mat22:3	Mat22:3.t10	word	invited	G2564	Mat22:3.08		
 Mat22:3	Mat22:3.t11	word	to	G1519	Mat22:3.09		
-Mat22:3	Mat22:3.t12	word	the	G3588			Mat22:3.03+Mat22:3.07+Mat22:3.10
+Mat22:3	Mat22:3.t12	word	the	G3588	Mat22:3.10		
 Mat22:3	Mat22:3.t13	word	banquet,	G1062	Mat22:3.11		
 Mat22:3	Mat22:3.t14	word	but	G2532	Mat22:3.12		
 Mat22:3	Mat22:3.t15	word	they	G2309	Mat22:3.14		
@@ -80,7 +80,7 @@ Mat22:4	Mat22:4.t31	word	[is]	G3956	None
 Mat22:4	Mat22:4.t32	word	ready.	G2092	Mat22:4.23		
 Mat22:4	Mat22:4.t33	word	Come	G1205	Mat22:4.24		
 Mat22:4	Mat22:4.t34	word	to	G1519	Mat22:4.25		
-Mat22:4	Mat22:4.t35	word	the	G3588			Mat22:4.07+Mat22:4.10+Mat22:4.14+Mat22:4.18+Mat22:4.26
+Mat22:4	Mat22:4.t35	word	the	G3588	Mat22:4.26		
 Mat22:4	Mat22:4.t36	word	wedding	G1062	Mat22:4.27		
 Mat22:4	Mat22:4.t37	word	banquet.’	G1062	Mat22:4.27		
 Mat22:5	Mat22:5.t1	Paragraph Start					
@@ -149,12 +149,12 @@ Mat22:8	Mat22:8.t18	word	worthy.	G514	Mat22:8.16
 Mat22:9	Mat22:9.t1	word	Go	G4198	Mat22:9.01		
 Mat22:9	Mat22:9.t2	word	therefore	G3767	Mat22:9.02		
 Mat22:9	Mat22:9.t3	word	to	G1909	Mat22:9.03		
-Mat22:9	Mat22:9.t4	word	the	G3588			Mat22:9.04+Mat22:9.06+Mat22:9.14
+Mat22:9	Mat22:9.t4	word	the	G3588	Mat22:9.04		
 Mat22:9	Mat22:9.t5	word	crossroads	G1327	Mat22:9.05		
 Mat22:9	Mat22:9.t6	word	and	G2532	Mat22:9.08		
 Mat22:9	Mat22:9.t7	word	invite	G2564	Mat22:9.12		
 Mat22:9	Mat22:9.t8	word	to	G1519	Mat22:9.13		
-Mat22:9	Mat22:9.t9	word	the	G3588			Mat22:9.04+Mat22:9.06+Mat22:9.14
+Mat22:9	Mat22:9.t9	word	the	G3588	Mat22:9.14		
 Mat22:9	Mat22:9.t10	word	banquet	G1062	Mat22:9.15		
 Mat22:9	Mat22:9.t11	word	as	G3745	Mat22:9.09		
 Mat22:9	Mat22:9.t12	word	many	G3745	Mat22:9.09		
@@ -164,12 +164,12 @@ Mat22:9	Mat22:9.t15	word	can	G2147	Mat22:9.11
 Mat22:9	Mat22:9.t16	word	find.’	G2147	Mat22:9.11		
 Mat22:10	Mat22:10.t1	Paragraph Start					
 Mat22:10	Mat22:10.t2	word	So	G2532	Mat22:10.01		
-Mat22:10	Mat22:10.t3	word	the	G3588			Mat22:10.03+Mat22:10.07+Mat22:10.19
+Mat22:10	Mat22:10.t3	word	the	G3588	Mat22:10.03		
 Mat22:10	Mat22:10.t4	word	servants	G1401	Mat22:10.04		
 Mat22:10	Mat22:10.t5	word	went	G1831	Mat22:10.02		
 Mat22:10	Mat22:10.t6	word	out	G1831	Mat22:10.02		
 Mat22:10	Mat22:10.t7	word	into	G1519	Mat22:10.06		
-Mat22:10	Mat22:10.t8	word	the	G3588			Mat22:10.03+Mat22:10.07+Mat22:10.19
+Mat22:10	Mat22:10.t8	word	the	G3588	Mat22:10.07		
 Mat22:10	Mat22:10.t9	word	streets	G3598	Mat22:10.08		
 Mat22:10	Mat22:10.t10	word	[and]	G4863	None		
 Mat22:10	Mat22:10.t11	word	gathered	G4863	Mat22:10.09		
@@ -182,7 +182,7 @@ Mat22:10	Mat22:10.t17	word	evil	G4190	Mat22:10.13
 Mat22:10	Mat22:10.t18	word	and	G2532	Mat22:10.15		
 Mat22:10	Mat22:10.t19	word	good,	G18	Mat22:10.16		
 Mat22:10	Mat22:10.t20	word	and	G2532	Mat22:10.17		
-Mat22:10	Mat22:10.t21	word	the	G3588			Mat22:10.03+Mat22:10.07+Mat22:10.19
+Mat22:10	Mat22:10.t21	word	the	G3588	Mat22:10.19		
 Mat22:10	Mat22:10.t22	word	wedding	G1062	Mat22:10.20		
 Mat22:10	Mat22:10.t23	word	hall	G1062	Mat22:10.20		
 Mat22:10	Mat22:10.t24	word	was	G4130	Mat22:10.18		
@@ -192,13 +192,13 @@ Mat22:10	Mat22:10.t27	word	guests.	G345	Mat22:10.21
 Mat22:11	Mat22:11.t1	Paragraph Start					
 Mat22:11	Mat22:11.t2	word	But	G1161	Mat22:11.02		
 Mat22:11	Mat22:11.t3	word	when	G1161	Mat22:11.02		
-Mat22:11	Mat22:11.t4	word	the	G3588			Mat22:11.03+Mat22:11.06
+Mat22:11	Mat22:11.t4	word	the	G3588	Mat22:11.03		
 Mat22:11	Mat22:11.t5	word	king	G935	Mat22:11.04		
 Mat22:11	Mat22:11.t6	word	came	G1525	Mat22:11.01		
 Mat22:11	Mat22:11.t7	word	in	G1525	Mat22:11.01		
 Mat22:11	Mat22:11.t8	word	to	G2300	Mat22:11.05		
 Mat22:11	Mat22:11.t9	word	see	G2300	Mat22:11.05		
-Mat22:11	Mat22:11.t10	word	the	G3588			Mat22:11.03+Mat22:11.06
+Mat22:11	Mat22:11.t10	word	the	G3588	Mat22:11.06		
 Mat22:11	Mat22:11.t11	word	guests,	G345	Mat22:11.07		
 Mat22:11	Mat22:11.t12	word	he	G3708	Mat22:11.08		
 Mat22:11	Mat22:11.t13	word	spotted	G3708	Mat22:11.07		
@@ -231,10 +231,10 @@ Mat22:12	Mat22:12.t17	word	was	G5392	Mat22:12.14
 Mat22:12	Mat22:12.t18	word	speechless.	G5392	Mat22:12.14		
 Mat22:13	Mat22:13.t1	Paragraph Start					
 Mat22:13	Mat22:13.t2	word	Then	G5119	Mat22:13.01		
-Mat22:13	Mat22:13.t3	word	the	G3588			Mat22:13.02+Mat22:13.05+Mat22:13.17+Mat22:13.19+Mat22:13.23+Mat22:13.26+Mat22:13.28
+Mat22:13	Mat22:13.t3	word	the	G3588	Mat22:13.02		
 Mat22:13	Mat22:13.t4	word	king	G935	Mat22:13.03		
 Mat22:13	Mat22:13.t5	word	told	G2036	Mat22:13.04		
-Mat22:13	Mat22:13.t6	word	the	G3588			Mat22:13.02+Mat22:13.05+Mat22:13.17+Mat22:13.19+Mat22:13.23+Mat22:13.26+Mat22:13.28
+Mat22:13	Mat22:13.t6	word	the	G3588	Mat22:13.05		
 Mat22:13	Mat22:13.t7	word	servants,	G1249	Mat22:13.06		
 Mat22:13	Mat22:13.t8	word	‘Tie	G1210	Mat22:13.07		
 Mat22:13	Mat22:13.t9	word	him	G846	Mat22:13.08		
@@ -245,7 +245,7 @@ Mat22:13	Mat22:13.t13	word	[and]	G1544	None
 Mat22:13	Mat22:13.t14	word	throw	G1544	Mat22:13.14		
 Mat22:13	Mat22:13.t15	word	him	G1544	Mat22:13.14		
 Mat22:13	Mat22:13.t16	word	into	G1519	Mat22:13.16		
-Mat22:13	Mat22:13.t17	word	the	G3588			Mat22:13.02+Mat22:13.05+Mat22:13.17+Mat22:13.19+Mat22:13.23+Mat22:13.26+Mat22:13.28
+Mat22:13	Mat22:13.t17	word	the	G3588	Mat22:13.19		
 Mat22:13	Mat22:13.t18	word	outer	G1857	Mat22:13.20		
 Mat22:13	Mat22:13.t19	word	darkness,	G4655	Mat22:13.18		
 Mat22:13	Mat22:13.t20	word	[where]	G1563	None		
@@ -270,7 +270,7 @@ Mat22:15	Mat22:15.t1	Heading	Paying Taxes to Caesar
 Mat22:15	Mat22:15.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../mark/12.htm#13|>Mark 12:13–17</a>; <a href =|../luke/20.htm#19|>Luke 20:19–26</a>)</span>				
 Mat22:15	Mat22:15.t3	Paragraph Start					
 Mat22:15	Mat22:15.t4	word	Then	G5119	Mat22:15.01		
-Mat22:15	Mat22:15.t5	word	the	G3588			Mat22:15.03
+Mat22:15	Mat22:15.t5	word	the	G3588	Mat22:15.03		
 Mat22:15	Mat22:15.t6	word	Pharisees	G5330	Mat22:15.04		
 Mat22:15	Mat22:15.t7	word	went	G4198	Mat22:15.02		
 Mat22:15	Mat22:15.t8	word	out	G4198	Mat22:15.02		
@@ -290,7 +290,7 @@ Mat22:16	Mat22:16.t5	word	to	G846	Mat22:16.03
 Mat22:16	Mat22:16.t6	word	Him	G846	Mat22:16.03		
 Mat22:16	Mat22:16.t7	word	along	G3326	Mat22:16.07		
 Mat22:16	Mat22:16.t8	word	with	G3326	Mat22:16.07		
-Mat22:16	Mat22:16.t9	word	the	G3588			Mat22:16.04+Mat22:16.08+Mat22:16.17+Mat22:16.19
+Mat22:16	Mat22:16.t9	word	the	G3588	Mat22:16.08		
 Mat22:16	Mat22:16.t10	word	Herodians.	G2265	Mat22:16.09		
 Mat22:16	Mat22:16.t11	word	“Teacher,”	G1320	Mat22:16.11		
 Mat22:16	Mat22:16.t12	word	they	G3004	Mat22:16.10		
@@ -305,7 +305,7 @@ Mat22:16	Mat22:16.t20	word	and	G2532	Mat22:16.16
 Mat22:16	Mat22:16.t21	word	[that]	G2532	None		
 Mat22:16	Mat22:16.t22	word	You	G1321	Mat22:16.23		
 Mat22:16	Mat22:16.t23	word	teach	G1321	Mat22:16.23		
-Mat22:16	Mat22:16.t24	word	the	G3588			Mat22:16.04+Mat22:16.08+Mat22:16.17+Mat22:16.19
+Mat22:16	Mat22:16.t24	word	the	G3588	Mat22:16.17		
 Mat22:16	Mat22:16.t25	word	way	G3598	Mat22:16.18		
 Mat22:16	Mat22:16.t26	word	of	G2316	Mat22:16.20		
 Mat22:16	Mat22:16.t27	word	God	G2316	Mat22:16.20		
@@ -363,11 +363,11 @@ Mat22:18	Mat22:18.t16	word	testing	G3985	Mat22:18.11
 Mat22:18	Mat22:18.t17	word	Me?	G1473	Mat22:18.10		
 Mat22:19	Mat22:19.t1	word	Show	G1925	Mat22:19.01		
 Mat22:19	Mat22:19.t2	word	Me	G1473	Mat22:19.02		
-Mat22:19	Mat22:19.t3	word	the	G3588			Mat22:19.03+Mat22:19.05+Mat22:19.07
+Mat22:19	Mat22:19.t3	word	the	G3588	Mat22:19.03		
 Mat22:19	Mat22:19.t4	word	coin	G3546	Mat22:19.04		
 Mat22:19	Mat22:19.t5	word	used	G3588	Mat22:19.05		
 Mat22:19	Mat22:19.t6	word	for	G3588	Mat22:19.05		
-Mat22:19	Mat22:19.t7	word	the	G2778			Mat22:19.03+Mat22:19.05+Mat22:19.07
+Mat22:19	Mat22:19.t7	word	the	G2778	Mat22:19.05		
 Mat22:19	Mat22:19.t8	word	tax.”	G2778	Mat22:19.06		
 Mat22:19	Mat22:19.t9	End Text	</span>				
 Mat22:19	Mat22:19.t10	Paragraph Start					
@@ -468,7 +468,7 @@ Mat22:24	Mat22:24.t15	word	brother	G80	Mat22:24.13
 Mat22:24	Mat22:24.t16	word	is	G1918	Mat22:24.11		
 Mat22:24	Mat22:24.t17	word	to	G1918	Mat22:24.11		
 Mat22:24	Mat22:24.t18	word	marry	G1918	Mat22:24.11		
-Mat22:24	Mat22:24.t19	word	the	G3588			Mat22:24.12+Mat22:24.15+Mat22:24.21
+Mat22:24	Mat22:24.t19	word	the	G3588	Mat22:24.15		
 Mat22:24	Mat22:24.t20	word	widow	G1135	Mat22:24.16		
 Mat22:24	Mat22:24.t21	word	and	G2532	Mat22:24.18		
 Mat22:24	Mat22:24.t22	word	raise	G450	Mat22:24.19		
@@ -484,7 +484,7 @@ Mat22:25	Mat22:25.t4	word	seven	G2033	Mat22:25.05
 Mat22:25	Mat22:25.t5	word	brothers	G80	Mat22:25.06		
 Mat22:25	Mat22:25.t6	word	among	G3844	Mat22:25.03		
 Mat22:25	Mat22:25.t7	word	us.	G1473	Mat22:25.04		
-Mat22:25	Mat22:25.t8	word	The	G3588			Mat22:25.08+Mat22:25.17+Mat22:25.20
+Mat22:25	Mat22:25.t8	word	The	G3588	Mat22:25.08		
 Mat22:25	Mat22:25.t9	word	first	G4413	Mat22:25.09		
 Mat22:25	Mat22:25.t10	word	[one]	G4413	None		
 Mat22:25	Mat22:25.t11	word	married	G1060	Mat22:25.10		
@@ -506,24 +506,24 @@ Mat22:26	Mat22:26.t2	word	same	G3668	Mat22:26.01
 Mat22:26	Mat22:26.t3	word	thing	G3668	Mat22:26.01		
 Mat22:26	Mat22:26.t4	word	happened	G3668	Mat22:26.01		
 Mat22:26	Mat22:26.t5	word	to	G3668	Mat22:26.01		
-Mat22:26	Mat22:26.t6	word	the	G3588			Mat22:26.03+Mat22:26.06+Mat22:26.09
+Mat22:26	Mat22:26.t6	word	the	G3588	Mat22:26.03		
 Mat22:26	Mat22:26.t7	word	second	G1208	Mat22:26.04		
 Mat22:26	Mat22:26.t8	word	and	G2532	Mat22:26.05		
 Mat22:26	Mat22:26.t9	word	third	G5154	Mat22:26.07		
 Mat22:26	Mat22:26.t10	word	[brothers],	G5154	None		
 Mat22:26	Mat22:26.t11	word	down	G2193	Mat22:26.08		
 Mat22:26	Mat22:26.t12	word	to	G2193	Mat22:26.08		
-Mat22:26	Mat22:26.t13	word	the	G3588			Mat22:26.03+Mat22:26.06+Mat22:26.09
+Mat22:26	Mat22:26.t13	word	the	G3588	Mat22:26.09		
 Mat22:26	Mat22:26.t14	word	seventh.	G2033	Mat22:26.10		
 Mat22:27	Mat22:27.t1	word	And	G1161	Mat22:27.05		
 Mat22:27	Mat22:27.t2	word	last	G5305			
 Mat22:27	Mat22:27.t3	word	of	G3956	Mat22:27.03		
 Mat22:27	Mat22:27.t4	word	all,	G3956	Mat22:27.03		
-Mat22:27	Mat22:27.t5	word	the	G3588			Mat22:27.06
+Mat22:27	Mat22:27.t5	word	the	G3588	Mat22:27.06		
 Mat22:27	Mat22:27.t6	word	woman	G1135	Mat22:27.07		
 Mat22:27	Mat22:27.t7	word	died.	G599	Mat22:27.04		
 Mat22:28	Mat22:28.t1	word	In	G1722	Mat22:28.01		
-Mat22:28	Mat22:28.t2	word	the	G3588			Mat22:28.02+Mat22:28.06
+Mat22:28	Mat22:28.t2	word	the	G3588	Mat22:28.02		
 Mat22:28	Mat22:28.t3	word	resurrection,	G386	Mat22:28.03		
 Mat22:28	Mat22:28.t4	word	then,	G3767	Mat22:28.04		
 Mat22:28	Mat22:28.t5	word	whose	G5101	Mat22:28.05		
@@ -532,7 +532,7 @@ Mat22:28	Mat22:28.t7	word	will	G1510	Mat22:28.08
 Mat22:28	Mat22:28.t8	word	she	G1510	Mat22:28.08		
 Mat22:28	Mat22:28.t9	word	be	G1510	Mat22:28.08		
 Mat22:28	Mat22:28.t10	word	of	G3588	Mat22:28.06		
-Mat22:28	Mat22:28.t11	word	the	G3588			Mat22:28.02+Mat22:28.06
+Mat22:28	Mat22:28.t11	word	the	G3588	Mat22:28.06		
 Mat22:28	Mat22:28.t12	word	seven?	G2033	Mat22:28.07		
 Mat22:28	Mat22:28.t13	word	For	G1063	Mat22:28.11		
 Mat22:28	Mat22:28.t14	word	all	G3956	Mat22:28.10		
@@ -554,15 +554,15 @@ Mat22:29	Mat22:29.t9	word	you	G1492	Mat22:29.07
 Mat22:29	Mat22:29.t10	word	do	G1492	Mat22:29.08		
 Mat22:29	Mat22:29.t11	word	not	G1492	Mat22:29.08		
 Mat22:29	Mat22:29.t12	word	know	G1492	Mat22:29.09		
-Mat22:29	Mat22:29.t13	word	the	G3588			Mat22:29.03+Mat22:29.10+Mat22:29.13+Mat22:29.15
+Mat22:29	Mat22:29.t13	word	the	G3588	Mat22:29.10		
 Mat22:29	Mat22:29.t14	word	Scriptures	G1124	Mat22:29.11		
 Mat22:29	Mat22:29.t15	word	or	G3366	Mat22:29.12		
-Mat22:29	Mat22:29.t16	word	the	G3588			Mat22:29.03+Mat22:29.10+Mat22:29.13+Mat22:29.15
+Mat22:29	Mat22:29.t16	word	the	G3588	Mat22:29.13		
 Mat22:29	Mat22:29.t17	word	power	G1411	Mat22:29.14		
 Mat22:29	Mat22:29.t18	word	of	G2316	Mat22:29.16		
 Mat22:29	Mat22:29.t19	word	God.	G2316	Mat22:29.16		
 Mat22:30	Mat22:30.t1	word	In	G1722	Mat22:30.14		
-Mat22:30	Mat22:30.t2	word	the	G3588			Mat22:30.03+Mat22:30.12+Mat22:30.15
+Mat22:30	Mat22:30.t2	word	the	G3588	Mat22:30.03		
 Mat22:30	Mat22:30.t3	word	resurrection,	G386	Mat22:30.04		
 Mat22:30	Mat22:30.t4	word	[people]	G1060	None		
 Mat22:30	Mat22:30.t5	word	will	G1060	Mat22:30.06		
@@ -585,10 +585,10 @@ Mat22:30	Mat22:30.t21	word	in	G1722	Mat22:30.14
 Mat22:30	Mat22:30.t22	word	heaven.	G3772	Mat22:30.16		
 Mat22:31	Mat22:31.t1	word	But	G1161	Mat22:31.02		
 Mat22:31	Mat22:31.t2	word	concerning	G4012	Mat22:31.01		
-Mat22:31	Mat22:31.t3	word	the	G3588			Mat22:31.03+Mat22:31.05+Mat22:31.09+Mat22:31.13
+Mat22:31	Mat22:31.t3	word	the	G3588	Mat22:31.03		
 Mat22:31	Mat22:31.t4	word	resurrection	G386	Mat22:31.04		
 Mat22:31	Mat22:31.t5	word	of	G3588	Mat22:31.05		
-Mat22:31	Mat22:31.t6	word	the	G3588			Mat22:31.03+Mat22:31.05+Mat22:31.09+Mat22:31.13
+Mat22:31	Mat22:31.t6	word	the	G3588	Mat22:31.05		
 Mat22:31	Mat22:31.t7	word	dead,	G3498	Mat22:31.06		
 Mat22:31	Mat22:31.t8	word	have	G314	Mat22:31.08		
 Mat22:31	Mat22:31.t9	word	you	G314	Mat22:31.08		
@@ -601,16 +601,16 @@ Mat22:31	Mat22:31.t15	word	to	G4771	Mat22:31.11
 Mat22:31	Mat22:31.t16	word	you:	G4771	Mat22:31.11		
 Mat22:32	Mat22:32.t1	word	‘I	G1473	Mat22:32.01		
 Mat22:32	Mat22:32.t2	word	am	G1510	Mat22:32.02		
-Mat22:32	Mat22:32.t3	word	the	G3588			Mat22:32.03+Mat22:32.07+Mat22:32.11+Mat22:32.16
+Mat22:32	Mat22:32.t3	word	the	G3588	Mat22:32.03		
 Mat22:32	Mat22:32.t4	word	God	G2316	Mat22:32.04		
 Mat22:32	Mat22:32.t5	word	of	G11	Mat22:32.05		
 Mat22:32	Mat22:32.t6	word	Abraham,	G11	Mat22:32.05		
-Mat22:32	Mat22:32.t7	word	the	G3588			Mat22:32.03+Mat22:32.07+Mat22:32.11+Mat22:32.16
+Mat22:32	Mat22:32.t7	word	the	G3588	Mat22:32.07		
 Mat22:32	Mat22:32.t8	word	God	G2316	Mat22:32.08		
 Mat22:32	Mat22:32.t9	word	of	G2464	Mat22:32.09		
 Mat22:32	Mat22:32.t10	word	Isaac,	G2464	Mat22:32.09		
 Mat22:32	Mat22:32.t11	word	and	G2532	Mat22:32.10		
-Mat22:32	Mat22:32.t12	word	the	G3588			Mat22:32.03+Mat22:32.07+Mat22:32.11+Mat22:32.16
+Mat22:32	Mat22:32.t12	word	the	G3588	Mat22:32.11		
 Mat22:32	Mat22:32.t13	word	God	G2316	Mat22:32.12		
 Mat22:32	Mat22:32.t14	word	of	G2384	Mat22:32.13		
 Mat22:32	Mat22:32.t15	word	Jacob’	G2384	Mat22:32.13		
@@ -619,7 +619,7 @@ Mat22:32	Mat22:32.t17	End Text	?
 Mat22:32	Mat22:32.t18	word	He	G1510	Mat22:32.15		
 Mat22:32	Mat22:32.t19	word	is	G1510	Mat22:32.15		
 Mat22:32	Mat22:32.t20	word	not	G3756	Mat22:32.14		
-Mat22:32	Mat22:32.t21	word	the	G3588			Mat22:32.03+Mat22:32.07+Mat22:32.11+Mat22:32.16
+Mat22:32	Mat22:32.t21	word	the	G3588	Mat22:32.16		
 Mat22:32	Mat22:32.t22	word	God	G2316	Mat22:32.17		
 Mat22:32	Mat22:32.t23	word	of	G3498	Mat22:32.19		
 Mat22:32	Mat22:32.t24	word	[the]	G3498	None		
@@ -631,7 +631,7 @@ Mat22:32	Mat22:32.t29	word	living.”	G2198	Mat22:32.21
 Mat22:32	Mat22:32.t30	End Text	</span>				
 Mat22:33	Mat22:33.t1	Paragraph Start					
 Mat22:33	Mat22:33.t2	word	When	G2532	Mat22:33.01		
-Mat22:33	Mat22:33.t3	word	the	G3588			Mat22:33.03+Mat22:33.07
+Mat22:33	Mat22:33.t3	word	the	G3588	Mat22:33.03		
 Mat22:33	Mat22:33.t4	word	crowds	G3793	Mat22:33.04		
 Mat22:33	Mat22:33.t5	word	heard	G191	Mat22:33.02		
 Mat22:33	Mat22:33.t6	word	[this],	G191	None		
@@ -653,7 +653,7 @@ Mat22:34	Mat22:34.t9	word	that	G3754	Mat22:34.05
 Mat22:34	Mat22:34.t10	word	[Jesus]	G5392	None		
 Mat22:34	Mat22:34.t11	word	had	G5392	Mat22:34.06		
 Mat22:34	Mat22:34.t12	word	silenced	G5392	Mat22:34.06		
-Mat22:34	Mat22:34.t13	word	the	G3588			Mat22:34.01+Mat22:34.07+Mat22:34.11
+Mat22:34	Mat22:34.t13	word	the	G3588	Mat22:34.07		
 Mat22:34	Mat22:34.t14	word	Sadducees,	G4523	Mat22:34.08		
 Mat22:34	Mat22:34.t15	word	they	G4863	Mat22:34.09		
 Mat22:34	Mat22:34.t16	word	themselves	G4863	Mat22:34.09		
@@ -679,7 +679,7 @@ Mat22:36	Mat22:36.t4	word	[is	G3173	None
 Mat22:36	Mat22:36.t5	word	the]	G3173	None		
 Mat22:36	Mat22:36.t6	word	greatest	G3173	Mat22:36.04		
 Mat22:36	Mat22:36.t7	word	in	G1722	Mat22:36.05		
-Mat22:36	Mat22:36.t8	word	the	G3588			Mat22:36.06
+Mat22:36	Mat22:36.t8	word	the	G3588	Mat22:36.06		
 Mat22:36	Mat22:36.t9	word	Law?”	G3551	Mat22:36.07		
 Mat22:37	Mat22:37.t1	Paragraph Start					
 Mat22:37	Mat22:37.t2	word	[Jesus]	G5346	None		
@@ -725,10 +725,10 @@ Mat22:39	Mat22:39.t10	word	as	G5613	Mat22:39.09
 Mat22:39	Mat22:39.t11	word	yourself.’	G4572	Mat22:39.10		
 Mat22:39	Mat22:39.t12	Footnotes	Leviticus 19:18				
 Mat22:40	Mat22:40.t1	word	All	G3650	Mat22:40.06		
-Mat22:40	Mat22:40.t2	word	the	G3588			Mat22:40.03+Mat22:40.07+Mat22:40.11
+Mat22:40	Mat22:40.t2	word	the	G3588	Mat22:40.07		
 Mat22:40	Mat22:40.t3	word	Law	G3551	Mat22:40.08		
 Mat22:40	Mat22:40.t4	word	and	G2532	Mat22:40.10		
-Mat22:40	Mat22:40.t5	word	the	G3588			Mat22:40.03+Mat22:40.07+Mat22:40.11
+Mat22:40	Mat22:40.t5	word	the	G3588	Mat22:40.11		
 Mat22:40	Mat22:40.t6	word	Prophets	G4396	Mat22:40.12		
 Mat22:40	Mat22:40.t7	word	hang	G2910	Mat22:40.09		
 Mat22:40	Mat22:40.t8	word	on	G1722	Mat22:40.01		
@@ -740,7 +740,7 @@ Mat22:41	Mat22:41.t1	Heading	Whose Son Is the Christ?
 Mat22:41	Mat22:41.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../mark/12.htm#35|>Mark 12:35–37</a>; <a href =|../luke/20.htm#41|>Luke 20:41–44</a>)</span>				
 Mat22:41	Mat22:41.t3	Paragraph Start					
 Mat22:41	Mat22:41.t4	word	While	G1161	Mat22:41.02		
-Mat22:41	Mat22:41.t5	word	the	G3588			Mat22:41.03+Mat22:41.07
+Mat22:41	Mat22:41.t5	word	the	G3588	Mat22:41.03		
 Mat22:41	Mat22:41.t6	word	Pharisees	G5330	Mat22:41.04		
 Mat22:41	Mat22:41.t7	word	were	G4863	Mat22:41.01		
 Mat22:41	Mat22:41.t8	word	assembled,	G4863	Mat22:41.01		
@@ -753,7 +753,7 @@ Mat22:42	Mat22:42.t3	word	{do}	G4771	None
 Mat22:42	Mat22:42.t4	word	you	G4771	Mat22:42.03		
 Mat22:42	Mat22:42.t5	word	think	G1380	Mat22:42.04		
 Mat22:42	Mat22:42.t6	word	about	G4012	Mat22:42.05		
-Mat22:42	Mat22:42.t7	word	the	G3588			Mat22:42.06+Mat22:42.13
+Mat22:42	Mat22:42.t7	word	the	G3588	Mat22:42.06		
 Mat22:42	Mat22:42.t8	word	Christ?	G5547	Mat22:42.07		
 Mat22:42	Mat22:42.t9	word	Whose	G5101	Mat22:42.08		
 Mat22:42	Mat22:42.t10	word	son	G5207	Mat22:42.09		
@@ -785,7 +785,7 @@ Mat22:43	Mat22:43.t18	word	he	G3004	Mat22:43.11
 Mat22:43	Mat22:43.t19	word	says:	G3004	Mat22:43.11		
 Mat22:43	Mat22:43.t20	End Text	</span>				
 Mat22:44	Mat22:44.t1	Paragraph Start					
-Mat22:44	Mat22:44.t2	word	‘The	G2962			Mat22:44.02+Mat22:44.04+Mat22:44.14+Mat22:44.18
+Mat22:44	Mat22:44.t2	word	‘The	G2962	Mat22:44.02		
 Mat22:44	Mat22:44.t3	word	Lord	G2962	Mat22:44.03		
 Mat22:44	Mat22:44.t4	word	said	G2036	Mat22:44.01		
 Mat22:44	Mat22:44.t5	word	to	G3588	Mat22:44.02		

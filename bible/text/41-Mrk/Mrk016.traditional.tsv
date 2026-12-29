@@ -3,14 +3,14 @@ Mrk16:1	Mrk16:1.t1	Heading	The Resurrection
 Mrk16:1	Mrk16:1.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../matthew/28.htm|>Matthew 28:1–10</a>; <a href =|../luke/24.htm|>Luke 24:1–12</a>; <a href =|../john/20.htm|>John 20:1–9</a>)</span>				
 Mrk16:1	Mrk16:1.t3	Paragraph Start					
 Mrk16:1	Mrk16:1.t4	word	When	G2532	Mrk16:1.01		
-Mrk16:1	Mrk16:1.t5	word	the	G3588			Mrk16:1.03+Mrk16:1.05+Mrk16:1.07+Mrk16:1.11+Mrk16:1.12
+Mrk16:1	Mrk16:1.t5	word	the	G3588	Mrk16:1.03		
 Mrk16:1	Mrk16:1.t6	word	Sabbath	G4521	Mrk16:1.04		
 Mrk16:1	Mrk16:1.t7	word	was	G1230	Mrk16:1.02		
 Mrk16:1	Mrk16:1.t8	word	over,	G1230	Mrk16:1.02		
 Mrk16:1	Mrk16:1.t9	word	Mary	G3137	Mrk16:1.06		
 Mrk16:1	Mrk16:1.t10	word	Magdalene,	G3094	Mrk16:1.08		
 Mrk16:1	Mrk16:1.t11	word	Mary	G3137	Mrk16:1.10		
-Mrk16:1	Mrk16:1.t12	word	the	G3588			Mrk16:1.03+Mrk16:1.05+Mrk16:1.07+Mrk16:1.11+Mrk16:1.12
+Mrk16:1	Mrk16:1.t12	word	the	G3588	Mrk16:1.12		
 Mrk16:1	Mrk16:1.t13	word	[mother]	G3588	None		
 Mrk16:1	Mrk16:1.t14	word	of	G2385	Mrk16:1.13		
 Mrk16:1	Mrk16:1.t15	word	James,	G2385	Mrk16:1.13		
@@ -31,11 +31,11 @@ Mrk16:1	Mrk16:1.t29	word	Jesus].	G846	None
 Mrk16:2	Mrk16:2.t1	word	Very	G3029	Mrk16:2.02		
 Mrk16:2	Mrk16:2.t2	word	early	G4404	Mrk16:2.03		
 Mrk16:2	Mrk16:2.t3	word	on	G3588	Mrk16:2.04		
-Mrk16:2	Mrk16:2.t4	word	the	G3588			Mrk16:2.04+Mrk16:2.06+Mrk16:2.10+Mrk16:2.13
+Mrk16:2	Mrk16:2.t4	word	the	G3588	Mrk16:2.04		
 Mrk16:2	Mrk16:2.t5	word	first	G1520	Mrk16:2.05		
 Mrk16:2	Mrk16:2.t6	word	[day]	G1520	None		
 Mrk16:2	Mrk16:2.t7	word	of	G3588	Mrk16:2.06		
-Mrk16:2	Mrk16:2.t8	word	the	G3588			Mrk16:2.04+Mrk16:2.06+Mrk16:2.10+Mrk16:2.13
+Mrk16:2	Mrk16:2.t8	word	the	G3588	Mrk16:2.06		
 Mrk16:2	Mrk16:2.t9	word	week,	G4521	Mrk16:2.07		
 Mrk16:2	Mrk16:2.t10	Footnotes	Literally <i>And very early on the first of the Sabbaths,</i>				
 Mrk16:2	Mrk16:2.t11	word	just	G2246	Mrk16:2.14		
@@ -44,7 +44,7 @@ Mrk16:2	Mrk16:2.t13	word	sunrise,	G2246	Mrk16:2.14
 Mrk16:2	Mrk16:2.t14	word	they	G2064	Mrk16:2.08		
 Mrk16:2	Mrk16:2.t15	word	went	G2064	Mrk16:2.08		
 Mrk16:2	Mrk16:2.t16	word	to	G1909	Mrk16:2.09		
-Mrk16:2	Mrk16:2.t17	word	the	G3588			Mrk16:2.04+Mrk16:2.06+Mrk16:2.10+Mrk16:2.13
+Mrk16:2	Mrk16:2.t17	word	the	G3588	Mrk16:2.10		
 Mrk16:2	Mrk16:2.t18	word	tomb.	G3419	Mrk16:2.11		
 Mrk16:3	Mrk16:3.t1	word	They	G2036	Mrk16:3.02		
 Mrk16:3	Mrk16:3.t2	word	were	G2036	Mrk16:3.02		
@@ -55,13 +55,13 @@ Mrk16:3	Mrk16:3.t6	word	“Who	G5101	Mrk16:3.05
 Mrk16:3	Mrk16:3.t7	word	will	G617	Mrk16:3.06		
 Mrk16:3	Mrk16:3.t8	word	roll	G617	Mrk16:3.06		
 Mrk16:3	Mrk16:3.t9	word	away	G617	Mrk16:3.06		
-Mrk16:3	Mrk16:3.t10	word	the	G3588			Mrk16:3.08+Mrk16:3.11+Mrk16:3.13
+Mrk16:3	Mrk16:3.t10	word	the	G3588	Mrk16:3.08		
 Mrk16:3	Mrk16:3.t11	word	stone	G3037	Mrk16:3.09		
 Mrk16:3	Mrk16:3.t12	word	from	G1537	Mrk16:3.10		
-Mrk16:3	Mrk16:3.t13	word	the	G3588			Mrk16:3.08+Mrk16:3.11+Mrk16:3.13
+Mrk16:3	Mrk16:3.t13	word	the	G3588	Mrk16:3.11		
 Mrk16:3	Mrk16:3.t14	word	entrance	G2374	Mrk16:3.12		
 Mrk16:3	Mrk16:3.t15	word	of	G3588	Mrk16:3.13		
-Mrk16:3	Mrk16:3.t16	word	the	G3588			Mrk16:3.08+Mrk16:3.11+Mrk16:3.13
+Mrk16:3	Mrk16:3.t16	word	the	G3588	Mrk16:3.13		
 Mrk16:3	Mrk16:3.t17	word	tomb?”	G3419	Mrk16:3.14		
 Mrk16:4	Mrk16:4.t1	word	But	G2532	Mrk16:4.01		
 Mrk16:4	Mrk16:4.t2	word	when	G308	Mrk16:4.02		
@@ -71,7 +71,7 @@ Mrk16:4	Mrk16:4.t5	word	up,	G308	Mrk16:4.02
 Mrk16:4	Mrk16:4.t6	word	they	G2334	Mrk16:4.03		
 Mrk16:4	Mrk16:4.t7	word	saw	G2334	Mrk16:4.03		
 Mrk16:4	Mrk16:4.t8	word	that	G3754	Mrk16:4.04		
-Mrk16:4	Mrk16:4.t9	word	the	G3588			Mrk16:4.06
+Mrk16:4	Mrk16:4.t9	word	the	G3588	Mrk16:4.06		
 Mrk16:4	Mrk16:4.t10	word	stone	G3037	Mrk16:4.07		
 Mrk16:4	Mrk16:4.t11	word	had	G617	Mrk16:4.05		
 Mrk16:4	Mrk16:4.t12	word	been	G617	Mrk16:4.05		
@@ -87,7 +87,7 @@ Mrk16:5	Mrk16:5.t1	Paragraph Start
 Mrk16:5	Mrk16:5.t2	word	When	G2532	Mrk16:5.01		
 Mrk16:5	Mrk16:5.t3	word	they	G1525	Mrk16:5.02		
 Mrk16:5	Mrk16:5.t4	word	entered	G1525	Mrk16:5.02		
-Mrk16:5	Mrk16:5.t5	word	the	G3588			Mrk16:5.04+Mrk16:5.10
+Mrk16:5	Mrk16:5.t5	word	the	G3588	Mrk16:5.04		
 Mrk16:5	Mrk16:5.t6	word	tomb,	G3419	Mrk16:5.05		
 Mrk16:5	Mrk16:5.t7	word	they	G3708	Mrk16:5.06		
 Mrk16:5	Mrk16:5.t8	word	saw	G3708	Mrk16:5.06		
@@ -101,7 +101,7 @@ Mrk16:5	Mrk16:5.t15	word	white	G3022	Mrk16:5.14
 Mrk16:5	Mrk16:5.t16	word	robe	G4749	Mrk16:5.13		
 Mrk16:5	Mrk16:5.t17	word	sitting	G2521	Mrk16:5.08		
 Mrk16:5	Mrk16:5.t18	word	on	G1722	Mrk16:5.09		
-Mrk16:5	Mrk16:5.t19	word	the	G3588			Mrk16:5.04+Mrk16:5.10
+Mrk16:5	Mrk16:5.t19	word	the	G3588	Mrk16:5.10		
 Mrk16:5	Mrk16:5.t20	word	right	G1188	Mrk16:5.11		
 Mrk16:5	Mrk16:5.t21	word	side,	G1188	Mrk16:5.11		
 Mrk16:5	Mrk16:5.t22	word	and	G2532	Mrk16:5.15		
@@ -122,7 +122,7 @@ Mrk16:6	Mrk16:6.t11	word	are	G2212	Mrk16:6.08
 Mrk16:6	Mrk16:6.t12	word	looking	G2212	Mrk16:6.08		
 Mrk16:6	Mrk16:6.t13	word	for	G2212	Mrk16:6.08		
 Mrk16:6	Mrk16:6.t14	word	Jesus	G2424	Mrk16:6.07		
-Mrk16:6	Mrk16:6.t15	word	the	G3588			Mrk16:6.01+Mrk16:6.09+Mrk16:6.11+Mrk16:6.18
+Mrk16:6	Mrk16:6.t15	word	the	G3588	Mrk16:6.09		
 Mrk16:6	Mrk16:6.t16	word	Nazarene,	G3479	Mrk16:6.10		
 Mrk16:6	Mrk16:6.t17	word	who	G3588	Mrk16:6.01		
 Mrk16:6	Mrk16:6.t18	word	was	G4717	Mrk16:6.12		
@@ -135,7 +135,7 @@ Mrk16:6	Mrk16:6.t24	word	is	G1510	Mrk16:6.15
 Mrk16:6	Mrk16:6.t25	word	not	G3756	Mrk16:6.14		
 Mrk16:6	Mrk16:6.t26	word	here!	G5602	Mrk16:6.16		
 Mrk16:6	Mrk16:6.t27	word	See	G2400	Mrk16:6.16		
-Mrk16:6	Mrk16:6.t28	word	the	G3588			Mrk16:6.01+Mrk16:6.09+Mrk16:6.11+Mrk16:6.18
+Mrk16:6	Mrk16:6.t28	word	the	G3588	Mrk16:6.18		
 Mrk16:6	Mrk16:6.t29	word	place	G5117	Mrk16:6.19		
 Mrk16:6	Mrk16:6.t30	word	where	G3699	Mrk16:6.20		
 Mrk16:6	Mrk16:6.t31	word	they	G5087	Mrk16:6.21		
@@ -171,7 +171,7 @@ Mrk16:8	Mrk16:8.t2	word	So	G2532	Mrk16:8.01
 Mrk16:8	Mrk16:8.t3	word	[the	G1831	None		
 Mrk16:8	Mrk16:8.t4	word	women]	G1831	None		
 Mrk16:8	Mrk16:8.t5	word	left	G1831	Mrk16:8.02		
-Mrk16:8	Mrk16:8.t6	word	the	G3588			Mrk16:8.06+Mrk16:8.22+Mrk16:8.24+Mrk16:8.26+Mrk16:8.35+Mrk16:8.45+Mrk16:8.50
+Mrk16:8	Mrk16:8.t6	word	the	G3588	Mrk16:8.06		
 Mrk16:8	Mrk16:8.t7	word	tomb	G3419	Mrk16:8.07		
 Mrk16:8	Mrk16:8.t8	word	and	G5343	Mrk16:8.01		
 Mrk16:8	Mrk16:8.t9	word	ran	G5343	Mrk16:8.04		
@@ -286,7 +286,7 @@ Mrk16:13	Mrk16:13.t6	word	and	G518	Mrk16:13.03
 Mrk16:13	Mrk16:13.t7	word	reported	G518	Mrk16:13.03		
 Mrk16:13	Mrk16:13.t8	word	[it]	G518	None		
 Mrk16:13	Mrk16:13.t9	word	to	G3588	Mrk16:13.04		
-Mrk16:13	Mrk16:13.t10	word	the	G3588			Mrk16:13.04
+Mrk16:13	Mrk16:13.t10	word	the	G3588	Mrk16:13.04		
 Mrk16:13	Mrk16:13.t11	word	rest,	G3062	Mrk16:13.05		
 Mrk16:13	Mrk16:13.t12	word	but	G4100	Mrk16:13.08		
 Mrk16:13	Mrk16:13.t13	word	they	G4100	Mrk16:13.08		
@@ -306,7 +306,7 @@ Mrk16:14	Mrk16:14.t8	word	eating,	G345	Mrk16:14.03
 Mrk16:14	Mrk16:14.t9	word	[Jesus]	G5319	None		
 Mrk16:14	Mrk16:14.t10	word	appeared	G5319	Mrk16:14.07		
 Mrk16:14	Mrk16:14.t11	word	to	G3588	Mrk16:14.05		
-Mrk16:14	Mrk16:14.t12	word	the	G3588			Mrk16:14.05+Mrk16:14.10+Mrk16:14.16
+Mrk16:14	Mrk16:14.t12	word	the	G3588	Mrk16:14.05		
 Mrk16:14	Mrk16:14.t13	word	Eleven	G1733	Mrk16:14.06		
 Mrk16:14	Mrk16:14.t14	word	and	G2532	Mrk16:14.08		
 Mrk16:14	Mrk16:14.t15	word	rebuked	G3679	Mrk16:14.09		
@@ -342,11 +342,11 @@ Mrk16:15	Mrk16:15.t7	Paragraph Start
 Mrk16:15	Mrk16:15.t8	word	“Go	G4198	Mrk16:15.04		
 Mrk16:15	Mrk16:15.t9	word	into	G1519	Mrk16:15.05		
 Mrk16:15	Mrk16:15.t10	word	all	G537	Mrk16:15.08		
-Mrk16:15	Mrk16:15.t11	word	the	G3588			Mrk16:15.06+Mrk16:15.10+Mrk16:15.13
+Mrk16:15	Mrk16:15.t11	word	the	G3588	Mrk16:15.06		
 Mrk16:15	Mrk16:15.t12	word	world	G2889	Mrk16:15.07		
 Mrk16:15	Mrk16:15.t13	word	[and]	G2784	None		
 Mrk16:15	Mrk16:15.t14	word	preach	G2784	Mrk16:15.09		
-Mrk16:15	Mrk16:15.t15	word	the	G3588			Mrk16:15.06+Mrk16:15.10+Mrk16:15.13
+Mrk16:15	Mrk16:15.t15	word	the	G3588	Mrk16:15.10		
 Mrk16:15	Mrk16:15.t16	word	gospel	G2098	Mrk16:15.11		
 Mrk16:15	Mrk16:15.t17	word	to	G3956	Mrk16:15.12		
 Mrk16:15	Mrk16:15.t18	word	every	G3956	Mrk16:15.12		
@@ -461,7 +461,7 @@ Mrk16:20	Mrk16:20.t6	word	[and]	G2784	None
 Mrk16:20	Mrk16:20.t7	word	preached	G2784	Mrk16:20.04		
 Mrk16:20	Mrk16:20.t8	word	everywhere,	G3837	Mrk16:20.05		
 Mrk16:20	Mrk16:20.t9	word	[and]	G3588	None		
-Mrk16:20	Mrk16:20.t10	word	the	G3588			Mrk16:20.06+Mrk16:20.10+Mrk16:20.14
+Mrk16:20	Mrk16:20.t10	word	the	G3588	Mrk16:20.06		
 Mrk16:20	Mrk16:20.t11	word	Lord	G2962	Mrk16:20.07		
 Mrk16:20	Mrk16:20.t12	word	worked	G4903	Mrk16:20.08		
 Mrk16:20	Mrk16:20.t13	word	through	G4903	Mrk16:20.08		

@@ -128,12 +128,12 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co7:6	2Co7:6.t2	word	God,	G2316	2Co7:6.09		
 2Co7:6	2Co7:6.t3	word	who	G3588	2Co7:6.02		
 2Co7:6	2Co7:6.t4	word	comforts	G3870	2Co7:6.03		
-2Co7:6	2Co7:6.t5	word	the	G3588			2Co7:6.02+2Co7:6.04+2Co7:6.08+2Co7:6.11
+2Co7:6	2Co7:6.t5	word	the	G3588	2Co7:6.04		
 2Co7:6	2Co7:6.t6	word	downcast,	G5011	2Co7:6.05		
 2Co7:6	2Co7:6.t7	word	comforted	G3870	2Co7:6.06		
 2Co7:6	2Co7:6.t8	word	us	G1473	2Co7:6.07		
 2Co7:6	2Co7:6.t9	word	by	G1722	2Co7:6.10		
-2Co7:6	2Co7:6.t10	word	the	G3588			2Co7:6.02+2Co7:6.04+2Co7:6.08+2Co7:6.11
+2Co7:6	2Co7:6.t10	word	the	G3588	2Co7:6.11		
 2Co7:6	2Co7:6.t11	word	arrival	G3952	2Co7:6.12		
 2Co7:6	2Co7:6.t12	word	of	G5103	2Co7:6.13		
 2Co7:6	2Co7:6.t13	word	Titus,	G5103	2Co7:6.13		
@@ -146,7 +146,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co7:7	2Co7:7.t7	word	but	G235	2Co7:7.08		
 2Co7:7	2Co7:7.t8	word	also	G2532	2Co7:7.09		
 2Co7:7	2Co7:7.t9	word	by	G1722	2Co7:7.10		
-2Co7:7	2Co7:7.t10	word	the	G3588			2Co7:7.05+2Co7:7.11+2Co7:7.19+2Co7:7.22+2Co7:7.25
+2Co7:7	2Co7:7.t10	word	the	G3588	2Co7:7.11		
 2Co7:7	2Co7:7.t11	word	comfort	G3874	2Co7:7.12		
 2Co7:7	2Co7:7.t12	word	[he	G3870	None		
 2Co7:7	2Co7:7.t13	word	had	G3870	2Co7:7.14		
@@ -313,7 +313,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co7:12	2Co7:12.t11	word	on	G1752	2Co7:12.07		
 2Co7:12	2Co7:12.t12	word	account	G1752	2Co7:12.07		
 2Co7:12	2Co7:12.t13	word	of	G1752	2Co7:12.07		
-2Co7:12	2Co7:12.t14	word	the	G3588			2Co7:12.08+2Co7:12.13+2Co7:12.17+2Co7:12.19+2Co7:12.22+2Co7:12.28
+2Co7:12	2Co7:12.t14	word	the	G3588	2Co7:12.08		
 2Co7:12	2Co7:12.t15	word	[one	G3588	None		
 2Co7:12	2Co7:12.t16	word	who]	G3588	None		
 2Co7:12	2Co7:12.t17	word	did	G91	2Co7:12.09		
@@ -363,7 +363,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co7:13	2Co7:13.t18	word	more	G5463	2Co7:13.12		
 2Co7:13	2Co7:13.t19	word	delighted	G5463	2Co7:13.12		
 2Co7:13	2Co7:13.t20	word	by	G1909	2Co7:13.22		
-2Co7:13	2Co7:13.t21	word	the	G3588			2Co7:13.06+2Co7:13.14+2Co7:13.19
+2Co7:13	2Co7:13.t21	word	the	G3588	2Co7:13.14		
 2Co7:13	2Co7:13.t22	word	joy	G5479	2Co7:13.15		
 2Co7:13	2Co7:13.t23	word	of	G5103	2Co7:13.16		
 2Co7:13	2Co7:13.t24	word	Titus.	G5103	2Co7:13.16		

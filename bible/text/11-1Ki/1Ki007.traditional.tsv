@@ -954,7 +954,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki7:39	1Ki7:39.t21	word	the	H3220	1Ki7:39.28		
 1Ki7:39	1Ki7:39.t22	word	Sea	H3220	1Ki7:39.29		
 1Ki7:39	1Ki7:39.t23	word	on	H3233	1Ki7:39.17		
-1Ki7:39	1Ki7:39.t24	word	the	H3233			1Ki7:39.5+1Ki7:39.11+1Ki7:39.20+1Ki7:39.28+1Ki7:39.33+1Ki7:39.35
+1Ki7:39	1Ki7:39.t24	word	the	H3233	1Ki7:39.35		
 1Ki7:39	1Ki7:39.t25	word	south	H3233	1Ki7:39.36		
 1Ki7:39	1Ki7:39.t26	word	side,	H3802	1Ki7:39.32		
 1Ki7:39	1Ki7:39.t27	word	at	H6924	1Ki7:39.37		
@@ -1159,7 +1159,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki7:48	1Ki7:48.t18	word	golden	H2091	1Ki7:48.15		
 1Ki7:48	1Ki7:48.t19	word	altar;	H4196	1Ki7:48.13		
 1Ki7:48	1Ki7:48.t20	Paragraph Start					
-1Ki7:48	1Ki7:48.t21	word	the	H2091			1Ki7:48.7+1Ki7:48.14+1Ki7:48.19+1Ki7:48.25
+1Ki7:48	1Ki7:48.t21	word	the	H2091	1Ki7:48.14		
 1Ki7:48	1Ki7:48.t22	word	golden	H2091	1Ki7:48.15		
 1Ki7:48	1Ki7:48.t23	word	table	H7979	1Ki7:48.20		
 1Ki7:48	1Ki7:48.t24	word	on	H834	1Ki7:48.22		

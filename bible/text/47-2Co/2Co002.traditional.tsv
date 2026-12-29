@@ -120,13 +120,13 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co2:5	2Co2:5.t21	word	to	G2443	2Co2:5.11		
 2Co2:5	2Co2:5.t22	word	overstate	G1912	2Co2:5.13		
 2Co2:5	2Co2:5.t23	word	[it].	G1912	None		
-2Co2:6	2Co2:6.t1	word	The	G3588			2Co2:6.02+2Co2:6.04+2Co2:6.07+2Co2:6.09
+2Co2:6	2Co2:6.t1	word	The	G3588	2Co2:6.04		
 2Co2:6	2Co2:6.t2	word	punishment	G2009	2Co2:6.05		
 2Co2:6	2Co2:6.t3	word	[imposed	G3588	None		
 2Co2:6	2Co2:6.t4	word	on	G3588	2Co2:6.04		
 2Co2:6	2Co2:6.t5	word	him]	G3588	None		
 2Co2:6	2Co2:6.t6	word	by	G5259	2Co2:6.08		
-2Co2:6	2Co2:6.t7	word	the	G3588			2Co2:6.02+2Co2:6.04+2Co2:6.07+2Co2:6.09
+2Co2:6	2Co2:6.t7	word	the	G3588	2Co2:6.09		
 2Co2:6	2Co2:6.t8	word	majority	G4119	2Co2:6.10		
 2Co2:6	2Co2:6.t9	word	[is]	G2425	None		
 2Co2:6	2Co2:6.t10	word	sufficient	G2425	2Co2:6.01		
@@ -174,7 +174,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co2:9	2Co2:9.t11	word	you	G4771	2Co2:9.10		
 2Co2:9	2Co2:9.t12	word	would	G1382	2Co2:9.09		
 2Co2:9	2Co2:9.t13	word	stand	G1382	2Co2:9.09		
-2Co2:9	2Co2:9.t14	word	the	G1382			2Co2:9.08
+2Co2:9	2Co2:9.t14	word	the	G1382	2Co2:9.08		
 2Co2:9	2Co2:9.t15	word	test	G1382	2Co2:9.09		
 2Co2:9	2Co2:9.t16	word	[and]	G1510	None		
 2Co2:9	2Co2:9.t17	word	be	G5255	2Co2:9.14		
@@ -233,7 +233,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co2:12	2Co2:12.t8	word	Troas	G5174	2Co2:12.05		
 2Co2:12	2Co2:12.t9	word	[to	G1519	None		
 2Co2:12	2Co2:12.t10	word	preach]	G1519	None		
-2Co2:12	2Co2:12.t11	word	the	G3588			2Co2:12.04+2Co2:12.07+2Co2:12.09
+2Co2:12	2Co2:12.t11	word	the	G3588	2Co2:12.07		
 2Co2:12	2Co2:12.t12	word	gospel	G2098	2Co2:12.08		
 2Co2:12	2Co2:12.t13	word	of	G5547	2Co2:12.10		
 2Co2:12	2Co2:12.t14	word	Christ	G5547	2Co2:12.10		
@@ -294,7 +294,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co2:14	2Co2:14.t18	word	us	G1473	2Co2:14.20		
 2Co2:14	2Co2:14.t19	word	spreads	G5319	2Co2:14.18		
 2Co2:14	2Co2:14.t20	word	everywhere	G5117	2Co2:14.22		
-2Co2:14	2Co2:14.t21	word	the	G3588			2Co2:14.01+2Co2:14.05+2Co2:14.10+2Co2:14.13+2Co2:14.15
+2Co2:14	2Co2:14.t21	word	the	G3588	2Co2:14.13		
 2Co2:14	2Co2:14.t22	word	fragrance	G3744	2Co2:14.14		
 2Co2:14	2Co2:14.t23	word	of	G3588	2Co2:14.15		
 2Co2:14	2Co2:14.t24	word	[the]	G1108	None		
@@ -360,7 +360,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co2:17	2Co2:17.t9	word	others,	G4183	2Co2:17.06		
 2Co2:17	2Co2:17.t10	word	who	G3588	2Co2:17.05		
 2Co2:17	2Co2:17.t11	word	peddle	G2585	2Co2:17.07		
-2Co2:17	2Co2:17.t12	word	the	G3588			2Co2:17.05+2Co2:17.08+2Co2:17.10+2Co2:17.21
+2Co2:17	2Co2:17.t12	word	the	G3588	2Co2:17.08		
 2Co2:17	2Co2:17.t13	word	word	G3056	2Co2:17.09		
 2Co2:17	2Co2:17.t14	word	of	G2316	2Co2:17.18		
 2Co2:17	2Co2:17.t15	word	God	G2316	2Co2:17.19		

@@ -123,7 +123,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti3:8	2Ti3:8.t12	word	these	G3778	2Ti3:8.11		
 2Ti3:8	2Ti3:8.t13	word	men	G444	2Ti3:8.15		
 2Ti3:8	2Ti3:8.t14	word	oppose	G436	2Ti3:8.12		
-2Ti3:8	2Ti3:8.t15	word	the	G3588			2Ti3:8.13+2Ti3:8.17+2Ti3:8.21
+2Ti3:8	2Ti3:8.t15	word	the	G3588	2Ti3:8.13		
 2Ti3:8	2Ti3:8.t16	word	truth.	G225	2Ti3:8.14		
 2Ti3:8	2Ti3:8.t17	word	They	G2704	2Ti3:8.16		
 2Ti3:8	2Ti3:8.t18	word	are	G2704	2Ti3:8.16		
@@ -133,7 +133,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti3:8	2Ti3:8.t22	word	[and]	G96	None		
 2Ti3:8	2Ti3:8.t23	word	disqualified	G96	2Ti3:8.19		
 2Ti3:8	2Ti3:8.t24	word	from	G4012	2Ti3:8.20		
-2Ti3:8	2Ti3:8.t25	word	the	G3588			2Ti3:8.13+2Ti3:8.17+2Ti3:8.21
+2Ti3:8	2Ti3:8.t25	word	the	G3588	2Ti3:8.21		
 2Ti3:8	2Ti3:8.t26	word	faith.	G4102	2Ti3:8.22		
 2Ti3:9	2Ti3:9.t1	word	But	G235	2Ti3:9.01		
 2Ti3:9	2Ti3:9.t2	word	they	G4298	2Ti3:9.03		
@@ -195,7 +195,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti3:11	2Ti3:11.t17	word	I	G5297	2Ti3:11.16		
 2Ti3:11	2Ti3:11.t18	word	endured!	G5297	2Ti3:11.16		
 2Ti3:11	2Ti3:11.t19	word	Yet	G2532	2Ti3:11.17		
-2Ti3:11	2Ti3:11.t20	word	the	G3588			2Ti3:11.01+2Ti3:11.03+2Ti3:11.22
+2Ti3:11	2Ti3:11.t20	word	the	G3588	2Ti3:11.22		
 2Ti3:11	2Ti3:11.t21	word	Lord	G2962	2Ti3:11.23		
 2Ti3:11	2Ti3:11.t22	word	rescued	G4506	2Ti3:11.21		
 2Ti3:11	2Ti3:11.t23	word	me	G1473	2Ti3:11.20		
@@ -260,7 +260,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti3:15	2Ti3:15.t3	word	you	G1492	2Ti3:15.08		
 2Ti3:15	2Ti3:15.t4	word	have	G1492	2Ti3:15.08		
 2Ti3:15	2Ti3:15.t5	word	known	G1492	2Ti3:15.08		
-2Ti3:15	2Ti3:15.t6	word	the	G3588			2Ti3:15.05+2Ti3:15.09+2Ti3:15.17
+2Ti3:15	2Ti3:15.t6	word	the	G3588	2Ti3:15.05		
 2Ti3:15	2Ti3:15.t7	word	Holy	G2413	2Ti3:15.06		
 2Ti3:15	2Ti3:15.t8	word	Scriptures,	G1121	2Ti3:15.07		
 2Ti3:15	2Ti3:15.t9	word	which	G3588	2Ti3:15.09		

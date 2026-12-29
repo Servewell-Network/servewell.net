@@ -421,7 +421,7 @@ Gen39:17	Gen39:17.t1	word	Then	H1696	Gen39:17.1
 Gen39:17	Gen39:17.t2	word	she	H1696	Gen39:17.2		
 Gen39:17	Gen39:17.t3	word	told	H1696	Gen39:17.2		
 Gen39:17	Gen39:17.t4	word	him	H1696	Gen39:17.2		
-Gen39:17	Gen39:17.t5	word	the	H428			Gen39:17.7+Gen39:17.15+Gen39:17.17
+Gen39:17	Gen39:17.t5	word	the	H428	Gen39:17.7		
 Gen39:17	Gen39:17.t6	word	same	H428	Gen39:17.8		
 Gen39:17	Gen39:17.t7	word	story:	H1697	Gen39:17.6		
 Gen39:17	Gen39:17.t8	word	“The	H5680	Gen39:17.17		
@@ -490,7 +490,7 @@ Gen39:20	Gen39:20.t7	word	had	H5414	Gen39:20.8
 Gen39:20	Gen39:20.t8	word	him	H5414	Gen39:20.8		
 Gen39:20	Gen39:20.t9	word	thrown	H5414	Gen39:20.8		
 Gen39:20	Gen39:20.t10	word	into	H413	Gen39:20.10		
-Gen39:20	Gen39:20.t11	word	the	H1004			Gen39:20.13+Gen39:20.19+Gen39:20.28
+Gen39:20	Gen39:20.t11	word	the	H1004	Gen39:20.13		
 Gen39:20	Gen39:20.t12	word	prison	H1004	Gen39:20.14		
 Gen39:20	Gen39:20.t13	word	where	H4725	Gen39:20.16		
 Gen39:20	Gen39:20.t14	word	the	H4428	Gen39:20.19		
@@ -504,7 +504,7 @@ Gen39:20	Gen39:20.t21	word	[Joseph]	H1961	None
 Gen39:20	Gen39:20.t22	word	was	H1961	Gen39:20.23		
 Gen39:20	Gen39:20.t23	word	there	H8033	Gen39:20.25		
 Gen39:20	Gen39:20.t24	word	in	H1004	Gen39:20.26		
-Gen39:20	Gen39:20.t25	word	the	H1004			Gen39:20.13+Gen39:20.19+Gen39:20.28
+Gen39:20	Gen39:20.t25	word	the	H1004	Gen39:20.28		
 Gen39:20	Gen39:20.t26	word	prison,	H1004	Gen39:20.29		
 Gen39:21	Gen39:21.t1	word	the	H3068			Gen39:21.21
 Gen39:21	Gen39:21.t2	word	LORD	H3068	Gen39:21.3		
@@ -523,7 +523,7 @@ Gen39:21	Gen39:21.t14	word	in	H5869	Gen39:21.16
 Gen39:21	Gen39:21.t15	word	the	H5869			Gen39:21.21
 Gen39:21	Gen39:21.t16	word	eyes	H5869	Gen39:21.17		
 Gen39:21	Gen39:21.t17	word	of	H1004	Gen39:21.18		
-Gen39:21	Gen39:21.t18	word	the	H1004			Gen39:21.21
+Gen39:21	Gen39:21.t18	word	the	H1004	Gen39:21.21		
 Gen39:21	Gen39:21.t19	word	prison	H1004	Gen39:21.22		
 Gen39:21	Gen39:21.t20	word	warden.	H8269	Gen39:21.18		
 Gen39:22	Gen39:22.t1	word	And	H8269	Gen39:22.1		

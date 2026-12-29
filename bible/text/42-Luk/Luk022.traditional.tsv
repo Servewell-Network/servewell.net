@@ -3,7 +3,7 @@ Luk22:1	Luk22:1.t1	Heading	The Plot to Kill Jesus
 Luk22:1	Luk22:1.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../matthew/26.htm|>Matthew 26:1–5</a>; <a href =|../mark/14.htm|>Mark 14:1–2</a>; <a href =|../john/11.htm#45|>John 11:45–57</a>)</span>				
 Luk22:1	Luk22:1.t3	Paragraph Start					
 Luk22:1	Luk22:1.t4	word	Now	G1161	Luk22:1.02		
-Luk22:1	Luk22:1.t5	word	the	G3588			Luk22:1.03+Luk22:1.05+Luk22:1.07
+Luk22:1	Luk22:1.t5	word	the	G3588	Luk22:1.03		
 Luk22:1	Luk22:1.t6	word	Feast	G1859	Luk22:1.04		
 Luk22:1	Luk22:1.t7	word	of	G3588	Luk22:1.06		
 Luk22:1	Luk22:1.t8	word	Unleavened	G106	Luk22:1.06		
@@ -15,7 +15,7 @@ Luk22:1	Luk22:1.t13	word	Passover,	G3957	Luk22:1.09
 Luk22:1	Luk22:1.t14	word	was	G1448	Luk22:1.01		
 Luk22:1	Luk22:1.t15	word	approaching,	G1448	Luk22:1.01		
 Luk22:2	Luk22:2.t1	word	and	G2532	Luk22:2.01		
-Luk22:2	Luk22:2.t2	word	the	G3588			Luk22:2.03+Luk22:2.06+Luk22:2.08+Luk22:2.14
+Luk22:2	Luk22:2.t2	word	the	G3588	Luk22:2.03		
 Luk22:2	Luk22:2.t3	word	chief	G749	Luk22:2.04		
 Luk22:2	Luk22:2.t4	word	priests	G749	Luk22:2.04		
 Luk22:2	Luk22:2.t5	word	and	G2532	Luk22:2.05		
@@ -33,7 +33,7 @@ Luk22:2	Luk22:2.t16	word	death,	G337	Luk22:2.10
 Luk22:2	Luk22:2.t17	word	for	G1063	Luk22:2.13		
 Luk22:2	Luk22:2.t18	word	they	G5399	Luk22:2.12		
 Luk22:2	Luk22:2.t19	word	feared	G5399	Luk22:2.12		
-Luk22:2	Luk22:2.t20	word	the	G3588			Luk22:2.03+Luk22:2.06+Luk22:2.08+Luk22:2.14
+Luk22:2	Luk22:2.t20	word	the	G3588	Luk22:2.14		
 Luk22:2	Luk22:2.t21	word	people.	G2992	Luk22:2.15		
 Luk22:3	Luk22:3.t1	Heading	Judas Agrees to Betray Jesus				
 Luk22:3	Luk22:3.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../matthew/26.htm#14|>Matthew 26:14–16</a>; <a href =|../mark/14.htm#10|>Mark 14:10–11</a>)</span>				
@@ -47,7 +47,7 @@ Luk22:3	Luk22:3.t9	word	who	G1510	Luk22:3.07
 Luk22:3	Luk22:3.t10	word	was	G1510	Luk22:3.10		
 Luk22:3	Luk22:3.t11	word	[one]	G706	None		
 Luk22:3	Luk22:3.t12	word	of	G1537	Luk22:3.11		
-Luk22:3	Luk22:3.t13	word	the	G3588			Luk22:3.03+Luk22:3.07+Luk22:3.12+Luk22:3.14
+Luk22:3	Luk22:3.t13	word	the	G3588	Luk22:3.14		
 Luk22:3	Luk22:3.t14	word	Twelve.	G1427	Luk22:3.15		
 Luk22:4	Luk22:4.t1	word	And	G2532	Luk22:4.01		
 Luk22:4	Luk22:4.t2	word	[Judas]	G565	None		
@@ -55,7 +55,7 @@ Luk22:4	Luk22:4.t3	word	went	G565	Luk22:4.02
 Luk22:4	Luk22:4.t4	word	to	G4814	Luk22:4.03		
 Luk22:4	Luk22:4.t5	word	discuss	G4814	Luk22:4.03		
 Luk22:4	Luk22:4.t6	word	with	G4814	Luk22:4.03		
-Luk22:4	Luk22:4.t7	word	the	G3588			Luk22:4.04+Luk22:4.07+Luk22:4.09
+Luk22:4	Luk22:4.t7	word	the	G3588	Luk22:4.04		
 Luk22:4	Luk22:4.t8	word	chief	G749	Luk22:4.05		
 Luk22:4	Luk22:4.t9	word	priests	G749	Luk22:4.05		
 Luk22:4	Luk22:4.t10	word	and	G2532	Luk22:4.06		
@@ -102,14 +102,14 @@ Luk22:7	Luk22:7.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../matthew/26
 Luk22:7	Luk22:7.t3	Paragraph Start					
 Luk22:7	Luk22:7.t4	word	Then	G1161	Luk22:7.02		
 Luk22:7	Luk22:7.t5	word	came	G2064	Luk22:7.01		
-Luk22:7	Luk22:7.t6	word	the	G3588			Luk22:7.03+Luk22:7.05+Luk22:7.11
+Luk22:7	Luk22:7.t6	word	the	G3588	Luk22:7.03		
 Luk22:7	Luk22:7.t7	word	day	G2250	Luk22:7.04		
 Luk22:7	Luk22:7.t8	word	of	G3588	Luk22:7.06		
 Luk22:7	Luk22:7.t9	word	Unleavened	G106	Luk22:7.06		
 Luk22:7	Luk22:7.t10	word	[Bread]	G106	None		
 Luk22:7	Luk22:7.t11	word	on	G1722	Luk22:7.07		
 Luk22:7	Luk22:7.t12	word	which	G3739	Luk22:7.08		
-Luk22:7	Luk22:7.t13	word	the	G3588			Luk22:7.03+Luk22:7.05+Luk22:7.11
+Luk22:7	Luk22:7.t13	word	the	G3588	Luk22:7.11		
 Luk22:7	Luk22:7.t14	word	Passover	G3957	Luk22:7.12		
 Luk22:7	Luk22:7.t15	word	lamb	G3957	Luk22:7.12		
 Luk22:7	Luk22:7.t16	word	was	G1163	Luk22:7.09		
@@ -131,7 +131,7 @@ Luk22:8	Luk22:8.t12	word	for	G1473	Luk22:8.09
 Luk22:8	Luk22:8.t13	word	us	G1473	Luk22:8.09		
 Luk22:8	Luk22:8.t14	word	to	G2443	Luk22:8.12		
 Luk22:8	Luk22:8.t15	word	eat	G5315	Luk22:8.13		
-Luk22:8	Luk22:8.t16	word	the	G3588			Luk22:8.10
+Luk22:8	Luk22:8.t16	word	the	G3588	Luk22:8.10		
 Luk22:8	Luk22:8.t17	word	Passover.”	G3957	Luk22:8.11		
 Luk22:8	Luk22:8.t18	End Text	</span>				
 Luk22:9	Luk22:9.t1	Paragraph Start					
@@ -152,7 +152,7 @@ Luk22:10	Luk22:10.t4	Paragraph Start
 Luk22:10	Luk22:10.t5	word	“When	G1525	Luk22:10.06		
 Luk22:10	Luk22:10.t6	word	you	G1525	Luk22:10.06		
 Luk22:10	Luk22:10.t7	word	enter	G1525	Luk22:10.06		
-Luk22:10	Luk22:10.t8	word	the	G3588			Luk22:10.01+Luk22:10.09+Luk22:10.20
+Luk22:10	Luk22:10.t8	word	the	G3588	Luk22:10.09		
 Luk22:10	Luk22:10.t9	word	city,	G4172	Luk22:10.10		
 Luk22:10	Luk22:10.t10	word	a	G444			Luk22:10.01+Luk22:10.09+Luk22:10.20
 Luk22:10	Luk22:10.t11	word	man	G444	Luk22:10.13		
@@ -167,31 +167,31 @@ Luk22:10	Luk22:10.t19	word	you.	G4771	Luk22:10.12
 Luk22:10	Luk22:10.t20	word	Follow	G190	Luk22:10.17		
 Luk22:10	Luk22:10.t21	word	him	G846	Luk22:10.18		
 Luk22:10	Luk22:10.t22	word	to	G1519	Luk22:10.04		
-Luk22:10	Luk22:10.t23	word	the	G3588			Luk22:10.01+Luk22:10.09+Luk22:10.20
+Luk22:10	Luk22:10.t23	word	the	G3588	Luk22:10.20		
 Luk22:10	Luk22:10.t24	word	house	G3614	Luk22:10.21		
 Luk22:10	Luk22:10.t25	word	he	G1531	Luk22:10.24		
 Luk22:10	Luk22:10.t26	word	enters,	G1531	Luk22:10.24		
 Luk22:11	Luk22:11.t1	word	and	G2532	Luk22:11.01		
 Luk22:11	Luk22:11.t2	word	say	G2046	Luk22:11.02		
 Luk22:11	Luk22:11.t3	word	to	G3588	Luk22:11.03		
-Luk22:11	Luk22:11.t4	word	the	G3588			Luk22:11.03+Luk22:11.05+Luk22:11.09+Luk22:11.13+Luk22:11.16+Luk22:11.19
+Luk22:11	Luk22:11.t4	word	the	G3588	Luk22:11.03		
 Luk22:11	Luk22:11.t5	word	owner	G3617	Luk22:11.04		
 Luk22:11	Luk22:11.t6	word	of	G3588	Luk22:11.05		
 Luk22:11	Luk22:11.t7	word	that	G3588	Luk22:11.05		
 Luk22:11	Luk22:11.t8	word	house,	G3614	Luk22:11.06		
-Luk22:11	Luk22:11.t9	word	‘The	G3588			Luk22:11.03+Luk22:11.05+Luk22:11.09+Luk22:11.13+Luk22:11.16+Luk22:11.19
+Luk22:11	Luk22:11.t9	word	‘The	G3588	Luk22:11.09		
 Luk22:11	Luk22:11.t10	word	Teacher	G1320	Luk22:11.10		
 Luk22:11	Luk22:11.t11	word	asks:	G3004	Luk22:11.07		
 Luk22:11	Luk22:11.t12	word	Where	G4226	Luk22:11.11		
 Luk22:11	Luk22:11.t13	word	is	G1510	Luk22:11.12		
-Luk22:11	Luk22:11.t14	word	the	G3588			Luk22:11.03+Luk22:11.05+Luk22:11.09+Luk22:11.13+Luk22:11.16+Luk22:11.19
+Luk22:11	Luk22:11.t14	word	the	G3588	Luk22:11.13		
 Luk22:11	Luk22:11.t15	word	guest	G2646	Luk22:11.14		
 Luk22:11	Luk22:11.t16	word	room,	G2646	Luk22:11.14		
 Luk22:11	Luk22:11.t17	word	where	G3699	Luk22:11.15		
 Luk22:11	Luk22:11.t18	word	I	G5315	Luk22:11.22		
 Luk22:11	Luk22:11.t19	word	may	G5315	Luk22:11.22		
 Luk22:11	Luk22:11.t20	word	eat	G5315	Luk22:11.22		
-Luk22:11	Luk22:11.t21	word	the	G3588			Luk22:11.03+Luk22:11.05+Luk22:11.09+Luk22:11.13+Luk22:11.16+Luk22:11.19
+Luk22:11	Luk22:11.t21	word	the	G3588	Luk22:11.16		
 Luk22:11	Luk22:11.t22	word	Passover	G3957	Luk22:11.17		
 Luk22:11	Luk22:11.t23	word	with	G3326	Luk22:11.18		
 Luk22:11	Luk22:11.t24	word	My	G1473	Luk22:11.21		
@@ -227,13 +227,13 @@ Luk22:13	Luk22:13.t13	word	them.	G846	Luk22:13.06
 Luk22:13	Luk22:13.t14	word	And	G2532	Luk22:13.07		
 Luk22:13	Luk22:13.t15	word	they	G2090	Luk22:13.08		
 Luk22:13	Luk22:13.t16	word	prepared	G2090	Luk22:13.08		
-Luk22:13	Luk22:13.t17	word	the	G3588			Luk22:13.09
+Luk22:13	Luk22:13.t17	word	the	G3588	Luk22:13.09		
 Luk22:13	Luk22:13.t18	word	Passover.	G3957	Luk22:13.10		
 Luk22:14	Luk22:14.t1	Heading	The Last Supper				
 Luk22:14	Luk22:14.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../matthew/26.htm#20|>Matthew 26:20–30</a>; <a href =|../mark/14.htm#17|>Mark 14:17–26</a>; <a href =|../1_corinthians/11.htm#17|>1 Corinthians 11:17–34</a>)</span>				
 Luk22:14	Luk22:14.t3	Paragraph Start					
 Luk22:14	Luk22:14.t4	word	When	G3753	Luk22:14.02		
-Luk22:14	Luk22:14.t5	word	the	G3588			Luk22:14.04+Luk22:14.08
+Luk22:14	Luk22:14.t5	word	the	G3588	Luk22:14.04		
 Luk22:14	Luk22:14.t6	word	hour	G5610	Luk22:14.05		
 Luk22:14	Luk22:14.t7	word	had	G1096	Luk22:14.03		
 Luk22:14	Luk22:14.t8	word	come,	G1096	Luk22:14.03		
@@ -280,7 +280,7 @@ Luk22:16	Luk22:16.t13	word	it	G4137	Luk22:16.10
 Luk22:16	Luk22:16.t14	word	is	G4137	Luk22:16.13		
 Luk22:16	Luk22:16.t15	word	fulfilled	G4137	Luk22:16.13		
 Luk22:16	Luk22:16.t16	word	in	G1722	Luk22:16.14		
-Luk22:16	Luk22:16.t17	word	the	G3588			Luk22:16.15+Luk22:16.17
+Luk22:16	Luk22:16.t17	word	the	G3588	Luk22:16.15		
 Luk22:16	Luk22:16.t18	word	kingdom	G932	Luk22:16.16		
 Luk22:16	Luk22:16.t19	word	of	G2316	Luk22:16.18		
 Luk22:16	Luk22:16.t20	word	God.”	G2316	Luk22:16.18		
@@ -313,16 +313,16 @@ Luk22:18	Luk22:18.t7	word	will	G4095	Luk22:18.07
 Luk22:18	Luk22:18.t8	word	not	G4095	Luk22:18.06		
 Luk22:18	Luk22:18.t9	word	drink	G4095	Luk22:18.07		
 Luk22:18	Luk22:18.t10	word	of	G575	Luk22:18.11		
-Luk22:18	Luk22:18.t11	word	the	G3588			Luk22:18.09+Luk22:18.12+Luk22:18.14+Luk22:18.18+Luk22:18.20
+Luk22:18	Luk22:18.t11	word	the	G3588	Luk22:18.12		
 Luk22:18	Luk22:18.t12	word	fruit	G1081	Luk22:18.13		
 Luk22:18	Luk22:18.t13	word	of	G3588	Luk22:18.11		
-Luk22:18	Luk22:18.t14	word	the	G3588			Luk22:18.09+Luk22:18.12+Luk22:18.14+Luk22:18.18+Luk22:18.20
+Luk22:18	Luk22:18.t14	word	the	G3588	Luk22:18.14		
 Luk22:18	Luk22:18.t15	word	vine	G288	Luk22:18.15		
 Luk22:18	Luk22:18.t16	word	from	G575	Luk22:18.08		
 Luk22:18	Luk22:18.t17	word	now	G3568	Luk22:18.10		
 Luk22:18	Luk22:18.t18	word	on	G3568	Luk22:18.10		
 Luk22:18	Luk22:18.t19	word	until	G2193	Luk22:18.16		
-Luk22:18	Luk22:18.t20	word	the	G3588			Luk22:18.09+Luk22:18.12+Luk22:18.14+Luk22:18.18+Luk22:18.20
+Luk22:18	Luk22:18.t20	word	the	G3588	Luk22:18.18		
 Luk22:18	Luk22:18.t21	word	kingdom	G932	Luk22:18.19		
 Luk22:18	Luk22:18.t22	word	of	G2316	Luk22:18.11		
 Luk22:18	Luk22:18.t23	word	God	G2316	Luk22:18.21		
@@ -369,14 +369,14 @@ Luk22:20	Luk22:20.t6	word	after	G3326	Luk22:20.05
 Luk22:20	Luk22:20.t7	word	supper	G1172	Luk22:20.07		
 Luk22:20	Luk22:20.t8	word	[He	G3588	None		
 Luk22:20	Luk22:20.t9	word	took]	G3588	None		
-Luk22:20	Luk22:20.t10	word	the	G3588			Luk22:20.02+Luk22:20.06+Luk22:20.10+Luk22:20.12+Luk22:20.16+Luk22:20.19
+Luk22:20	Luk22:20.t10	word	the	G3588	Luk22:20.02		
 Luk22:20	Luk22:20.t11	word	cup,	G4221	Luk22:20.03		
 Luk22:20	Luk22:20.t12	word	saying,	G3004	Luk22:20.08		
 Luk22:20	Luk22:20.t13	Paragraph Start					
 Luk22:20	Luk22:20.t14	word	“This	G3778	Luk22:20.09		
 Luk22:20	Luk22:20.t15	word	cup	G4221	Luk22:20.11		
 Luk22:20	Luk22:20.t16	word	[is]	G4221	None		
-Luk22:20	Luk22:20.t17	word	the	G3588			Luk22:20.02+Luk22:20.06+Luk22:20.10+Luk22:20.12+Luk22:20.16+Luk22:20.19
+Luk22:20	Luk22:20.t17	word	the	G3588	Luk22:20.12		
 Luk22:20	Luk22:20.t18	word	new	G2537	Luk22:20.13		
 Luk22:20	Luk22:20.t19	word	covenant	G1242	Luk22:20.14		
 Luk22:20	Luk22:20.t20	word	in	G1722	Luk22:20.15		
@@ -392,7 +392,7 @@ Luk22:20	Luk22:20.t29	Footnotes	Some manuscripts end verse 19 after <i>This is M
 Luk22:20	Luk22:20.t30	End Text	</span>				
 Luk22:21	Luk22:21.t1	Paragraph Start					
 Luk22:21	Luk22:21.t2	word	Look!	G2400	Luk22:21.02		
-Luk22:21	Luk22:21.t3	word	The	G3588			Luk22:21.03+Luk22:21.05+Luk22:21.11
+Luk22:21	Luk22:21.t3	word	The	G3588	Luk22:21.03		
 Luk22:21	Luk22:21.t4	word	hand	G5495	Luk22:21.04		
 Luk22:21	Luk22:21.t5	word	of	G3860	Luk22:21.06		
 Luk22:21	Luk22:21.t6	word	My	G3860	Luk22:21.06		
@@ -401,10 +401,10 @@ Luk22:21	Luk22:21.t8	word	[is]	G3326	None
 Luk22:21	Luk22:21.t9	word	with	G3326	Luk22:21.08		
 Luk22:21	Luk22:21.t10	word	Mine	G1473	Luk22:21.09		
 Luk22:21	Luk22:21.t11	word	on	G1909	Luk22:21.10		
-Luk22:21	Luk22:21.t12	word	the	G3588			Luk22:21.03+Luk22:21.05+Luk22:21.11
+Luk22:21	Luk22:21.t12	word	the	G3588	Luk22:21.11		
 Luk22:21	Luk22:21.t13	word	table.	G5132	Luk22:21.12		
 Luk22:22	Luk22:22.t1	word	Indeed,	G3303	Luk22:22.04		
-Luk22:22	Luk22:22.t2	word	the	G3588			Luk22:22.02+Luk22:22.05+Luk22:22.08+Luk22:22.13
+Luk22:22	Luk22:22.t2	word	the	G3588	Luk22:22.02		
 Luk22:22	Luk22:22.t3	word	Son	G5207	Luk22:22.03		
 Luk22:22	Luk22:22.t4	word	of	G3588	Luk22:22.05		
 Luk22:22	Luk22:22.t5	word	Man	G444	Luk22:22.06		
@@ -462,10 +462,10 @@ Luk22:25	Luk22:25.t1	word	So	G1161	Luk22:25.02
 Luk22:25	Luk22:25.t2	word	[Jesus]	G2036	None		
 Luk22:25	Luk22:25.t3	word	declared,	G2036	Luk22:25.03		
 Luk22:25	Luk22:25.t4	Paragraph Start					
-Luk22:25	Luk22:25.t5	word	“The	G3588			Luk22:25.01+Luk22:25.05+Luk22:25.07+Luk22:25.12
+Luk22:25	Luk22:25.t5	word	“The	G3588	Luk22:25.05		
 Luk22:25	Luk22:25.t6	word	kings	G935	Luk22:25.06		
 Luk22:25	Luk22:25.t7	word	of	G3588	Luk22:25.07		
-Luk22:25	Luk22:25.t8	word	the	G3588			Luk22:25.01+Luk22:25.05+Luk22:25.07+Luk22:25.12
+Luk22:25	Luk22:25.t8	word	the	G3588	Luk22:25.07		
 Luk22:25	Luk22:25.t9	word	Gentiles	G1484	Luk22:25.08		
 Luk22:25	Luk22:25.t10	word	lord	G2961	Luk22:25.09		
 Luk22:25	Luk22:25.t11	word	it	G2961	Luk22:25.09		
@@ -488,22 +488,22 @@ Luk22:26	Luk22:26.t5	word	[be]	G3756	None
 Luk22:26	Luk22:26.t6	word	like	G3779	Luk22:26.04		
 Luk22:26	Luk22:26.t7	word	them.	G3779	Luk22:26.04		
 Luk22:26	Luk22:26.t8	word	Instead,	G235	Luk22:26.05		
-Luk22:26	Luk22:26.t9	word	the	G3588			Luk22:26.06+Luk22:26.12+Luk22:26.15+Luk22:26.18
+Luk22:26	Luk22:26.t9	word	the	G3588	Luk22:26.06		
 Luk22:26	Luk22:26.t10	word	greatest	G3173	Luk22:26.07		
 Luk22:26	Luk22:26.t11	word	among	G1722	Luk22:26.08		
 Luk22:26	Luk22:26.t12	word	you	G4771	Luk22:26.09		
 Luk22:26	Luk22:26.t13	word	should	G1096	Luk22:26.10		
 Luk22:26	Luk22:26.t14	word	be	G1096	Luk22:26.10		
 Luk22:26	Luk22:26.t15	word	like	G5613	Luk22:26.11		
-Luk22:26	Luk22:26.t16	word	the	G3588			Luk22:26.06+Luk22:26.12+Luk22:26.15+Luk22:26.18
+Luk22:26	Luk22:26.t16	word	the	G3588	Luk22:26.12		
 Luk22:26	Luk22:26.t17	word	youngest,	G3501	Luk22:26.13		
 Luk22:26	Luk22:26.t18	word	and	G2532	Luk22:26.14		
-Luk22:26	Luk22:26.t19	word	the	G3588			Luk22:26.06+Luk22:26.12+Luk22:26.15+Luk22:26.18
+Luk22:26	Luk22:26.t19	word	the	G3588	Luk22:26.15		
 Luk22:26	Luk22:26.t20	word	[one	G3588	None		
 Luk22:26	Luk22:26.t21	word	who]	G3588	None		
 Luk22:26	Luk22:26.t22	word	leads	G2233	Luk22:26.16		
 Luk22:26	Luk22:26.t23	word	like	G5613	Luk22:26.17		
-Luk22:26	Luk22:26.t24	word	the	G3588			Luk22:26.06+Luk22:26.12+Luk22:26.15+Luk22:26.18
+Luk22:26	Luk22:26.t24	word	the	G3588	Luk22:26.18		
 Luk22:26	Luk22:26.t25	word	[one	G3588	None		
 Luk22:26	Luk22:26.t26	word	who]	G3588	None		
 Luk22:26	Luk22:26.t27	word	serves.	G1247	Luk22:26.19		
@@ -511,22 +511,22 @@ Luk22:27	Luk22:27.t1	word	For	G1063	Luk22:27.02
 Luk22:27	Luk22:27.t2	word	who	G5101	Luk22:27.01		
 Luk22:27	Luk22:27.t3	word	[is]	G3173	None		
 Luk22:27	Luk22:27.t4	word	greater,	G3173	Luk22:27.03		
-Luk22:27	Luk22:27.t5	word	the	G3588			Luk22:27.04+Luk22:27.07+Luk22:27.10+Luk22:27.19
+Luk22:27	Luk22:27.t5	word	the	G3588	Luk22:27.04		
 Luk22:27	Luk22:27.t6	word	[one	G3588	None		
 Luk22:27	Luk22:27.t7	word	who]	G3588	None		
 Luk22:27	Luk22:27.t8	word	reclines	G345	Luk22:27.05		
 Luk22:27	Luk22:27.t9	word	at	G345	Luk22:27.05		
-Luk22:27	Luk22:27.t10	word	the	G345			Luk22:27.04+Luk22:27.07+Luk22:27.10+Luk22:27.19
+Luk22:27	Luk22:27.t10	word	the	G345	Luk22:27.04		
 Luk22:27	Luk22:27.t11	word	table	G345	Luk22:27.05		
 Luk22:27	Luk22:27.t12	word	or	G2228	Luk22:27.06		
-Luk22:27	Luk22:27.t13	word	the	G3588			Luk22:27.04+Luk22:27.07+Luk22:27.10+Luk22:27.19
+Luk22:27	Luk22:27.t13	word	the	G3588	Luk22:27.07		
 Luk22:27	Luk22:27.t14	word	[one	G3588	None		
 Luk22:27	Luk22:27.t15	word	who]	G3588	None		
 Luk22:27	Luk22:27.t16	word	serves?	G1247	Luk22:27.08		
 Luk22:27	Luk22:27.t17	word	[Is	G3780	None		
 Luk22:27	Luk22:27.t18	word	it]	G3780	None		
 Luk22:27	Luk22:27.t19	word	not	G3780	Luk22:27.09		
-Luk22:27	Luk22:27.t20	word	the	G3588			Luk22:27.04+Luk22:27.07+Luk22:27.10+Luk22:27.19
+Luk22:27	Luk22:27.t20	word	the	G3588	Luk22:27.10		
 Luk22:27	Luk22:27.t21	word	[one	G3588	None		
 Luk22:27	Luk22:27.t22	word	who]	G3588	None		
 Luk22:27	Luk22:27.t23	word	reclines?	G345	Luk22:27.11		
@@ -587,7 +587,7 @@ Luk22:30	Luk22:30.t15	word	sit	G2521	Luk22:30.14
 Luk22:30	Luk22:30.t16	word	on	G1909	Luk22:30.15		
 Luk22:30	Luk22:30.t17	word	thrones,	G2362	Luk22:30.16		
 Luk22:30	Luk22:30.t18	word	judging	G2919	Luk22:30.20		
-Luk22:30	Luk22:30.t19	word	the	G3588			Luk22:30.06+Luk22:30.10+Luk22:30.17+Luk22:30.21
+Luk22:30	Luk22:30.t19	word	the	G3588	Luk22:30.17		
 Luk22:30	Luk22:30.t20	word	twelve	G1427	Luk22:30.18		
 Luk22:30	Luk22:30.t21	word	tribes	G5443	Luk22:30.19		
 Luk22:30	Luk22:30.t22	word	of	G3588	Luk22:30.21		
@@ -706,7 +706,7 @@ Luk22:36	Luk22:36.t5	word	He	G2036	Luk22:36.01
 Luk22:36	Luk22:36.t6	word	told	G2036	Luk22:36.01		
 Luk22:36	Luk22:36.t7	word	them,	G846	Luk22:36.03		
 Luk22:36	Luk22:36.t8	Paragraph Start					
-Luk22:36	Luk22:36.t9	word	“the	G3588			Luk22:36.06+Luk22:36.14+Luk22:36.18
+Luk22:36	Luk22:36.t9	word	“the	G3588	Luk22:36.06		
 Luk22:36	Luk22:36.t10	word	[one]	G3588	None		
 Luk22:36	Luk22:36.t11	word	with	G2192	Luk22:36.07		
 Luk22:36	Luk22:36.t12	word	a	G905			Luk22:36.06+Luk22:36.14+Luk22:36.18
@@ -788,12 +788,12 @@ Luk22:39	Luk22:39.t6	word	out	G1831	Luk22:39.02
 Luk22:39	Luk22:39.t7	word	as	G2596	Luk22:39.04		
 Luk22:39	Luk22:39.t8	word	usual	G2596	Luk22:39.04		
 Luk22:39	Luk22:39.t9	word	to	G1519	Luk22:39.07		
-Luk22:39	Luk22:39.t10	word	the	G3588			Luk22:39.05+Luk22:39.08+Luk22:39.10+Luk22:39.16
+Luk22:39	Luk22:39.t10	word	the	G3588	Luk22:39.08		
 Luk22:39	Luk22:39.t11	word	Mount	G3735	Luk22:39.09		
 Luk22:39	Luk22:39.t12	word	of	G1636	Luk22:39.11		
 Luk22:39	Luk22:39.t13	word	Olives,	G1636	Luk22:39.11		
 Luk22:39	Luk22:39.t14	word	and	G1161	Luk22:39.13		
-Luk22:39	Luk22:39.t15	word	the	G3588			Luk22:39.05+Luk22:39.08+Luk22:39.10+Luk22:39.16
+Luk22:39	Luk22:39.t15	word	the	G3588	Luk22:39.16		
 Luk22:39	Luk22:39.t16	word	disciples	G3101	Luk22:39.17		
 Luk22:39	Luk22:39.t17	word	followed	G190	Luk22:39.12		
 Luk22:39	Luk22:39.t18	word	Him.	G846	Luk22:39.14		
@@ -801,7 +801,7 @@ Luk22:40	Luk22:40.t1	word	When	G1161	Luk22:40.02
 Luk22:40	Luk22:40.t2	word	He	G1096	Luk22:40.01		
 Luk22:40	Luk22:40.t3	word	came	G1096	Luk22:40.01		
 Luk22:40	Luk22:40.t4	word	to	G1909	Luk22:40.03		
-Luk22:40	Luk22:40.t5	word	the	G3588			Luk22:40.04
+Luk22:40	Luk22:40.t5	word	the	G3588	Luk22:40.04		
 Luk22:40	Luk22:40.t6	word	place,	G5117	Luk22:40.05		
 Luk22:40	Luk22:40.t7	word	He	G2036	Luk22:40.06		
 Luk22:40	Luk22:40.t8	word	told	G2036	Luk22:40.06		
@@ -882,7 +882,7 @@ Luk22:44	Luk22:44.t15	word	of	G129	Luk22:44.15
 Luk22:44	Luk22:44.t16	word	blood	G129	Luk22:44.15		
 Luk22:44	Luk22:44.t17	word	falling	G2597	Luk22:44.16		
 Luk22:44	Luk22:44.t18	word	to	G1909	Luk22:44.17		
-Luk22:44	Luk22:44.t19	word	the	G3588			Luk22:44.10+Luk22:44.18
+Luk22:44	Luk22:44.t19	word	the	G3588	Luk22:44.18		
 Luk22:44	Luk22:44.t20	word	ground.	G1093	Luk22:44.19		
 Luk22:44	Luk22:44.t21	Footnotes	Some manuscripts do not include verses 43 and 44.				
 Luk22:45	Luk22:45.t1	Paragraph Start					
@@ -894,7 +894,7 @@ Luk22:45	Luk22:45.t6	word	prayer	G4335	Luk22:45.05
 Luk22:45	Luk22:45.t7	word	[and]	G2064	None		
 Luk22:45	Luk22:45.t8	word	returned	G2064	Luk22:45.06		
 Luk22:45	Luk22:45.t9	word	to	G4314	Luk22:45.07		
-Luk22:45	Luk22:45.t10	word	the	G3588			Luk22:45.04+Luk22:45.08+Luk22:45.14
+Luk22:45	Luk22:45.t10	word	the	G3588	Luk22:45.08		
 Luk22:45	Luk22:45.t11	word	disciples,	G3101	Luk22:45.09		
 Luk22:45	Luk22:45.t12	word	He	G2147	Luk22:45.10		
 Luk22:45	Luk22:45.t13	word	found	G2147	Luk22:45.10		
@@ -938,13 +938,13 @@ Luk22:47	Luk22:47.t10	word	crowd	G3793	Luk22:47.06
 Luk22:47	Luk22:47.t11	word	arrived,	G2400	Luk22:47.05		
 Luk22:47	Luk22:47.t12	word	led	G4281	Luk22:47.14		
 Luk22:47	Luk22:47.t13	word	by	G4281	Luk22:47.14		
-Luk22:47	Luk22:47.t14	word	the	G3588			Luk22:47.08+Luk22:47.12+Luk22:47.18
+Luk22:47	Luk22:47.t14	word	the	G3588	Luk22:47.08		
 Luk22:47	Luk22:47.t15	word	[man]	G3588	None		
 Luk22:47	Luk22:47.t16	word	called	G3004	Luk22:47.09		
 Luk22:47	Luk22:47.t17	word	Judas,	G2455	Luk22:47.10		
 Luk22:47	Luk22:47.t18	word	one	G1520	Luk22:47.11		
 Luk22:47	Luk22:47.t19	word	of	G3588	Luk22:47.12		
-Luk22:47	Luk22:47.t20	word	the	G3588			Luk22:47.08+Luk22:47.12+Luk22:47.18
+Luk22:47	Luk22:47.t20	word	the	G3588	Luk22:47.12		
 Luk22:47	Luk22:47.t21	word	Twelve.	G1427	Luk22:47.13		
 Luk22:47	Luk22:47.t22	word	He	G1448	Luk22:47.17		
 Luk22:47	Luk22:47.t23	word	approached	G1448	Luk22:47.17		
@@ -961,7 +961,7 @@ Luk22:48	Luk22:48.t6	word	“Judas,	G2455	Luk22:48.06
 Luk22:48	Luk22:48.t7	word	are	G3860	Luk22:48.12		
 Luk22:48	Luk22:48.t8	word	you	G3860	Luk22:48.12		
 Luk22:48	Luk22:48.t9	word	betraying	G3860	Luk22:48.12		
-Luk22:48	Luk22:48.t10	word	the	G3588			Luk22:48.01+Luk22:48.08+Luk22:48.10
+Luk22:48	Luk22:48.t10	word	the	G3588	Luk22:48.08		
 Luk22:48	Luk22:48.t11	word	Son	G5207	Luk22:48.09		
 Luk22:48	Luk22:48.t12	word	of	G444	Luk22:48.11		
 Luk22:48	Luk22:48.t13	word	Man	G444	Luk22:48.11		
@@ -993,10 +993,10 @@ Luk22:50	Luk22:50.t2	word	one	G1520	Luk22:50.03
 Luk22:50	Luk22:50.t3	word	of	G1537	Luk22:50.05		
 Luk22:50	Luk22:50.t4	word	them	G846	Luk22:50.06		
 Luk22:50	Luk22:50.t5	word	struck	G3960	Luk22:50.02		
-Luk22:50	Luk22:50.t6	word	the	G3588			Luk22:50.07+Luk22:50.09+Luk22:50.13+Luk22:50.16
+Luk22:50	Luk22:50.t6	word	the	G3588	Luk22:50.09		
 Luk22:50	Luk22:50.t7	word	servant	G1401	Luk22:50.10		
 Luk22:50	Luk22:50.t8	word	of	G3588	Luk22:50.07		
-Luk22:50	Luk22:50.t9	word	the	G3588			Luk22:50.07+Luk22:50.09+Luk22:50.13+Luk22:50.16
+Luk22:50	Luk22:50.t9	word	the	G3588	Luk22:50.07		
 Luk22:50	Luk22:50.t10	word	high	G749	Luk22:50.08		
 Luk22:50	Luk22:50.t11	word	priest,	G749	Luk22:50.08		
 Luk22:50	Luk22:50.t12	word	cutting	G851	Luk22:50.12		
@@ -1017,7 +1017,7 @@ Luk22:51	Luk22:51.t10	End Text	</span>
 Luk22:51	Luk22:51.t11	word	And	G2532	Luk22:51.09		
 Luk22:51	Luk22:51.t12	word	[He]	G680	None		
 Luk22:51	Luk22:51.t13	word	touched	G680	Luk22:51.10		
-Luk22:51	Luk22:51.t14	word	the	G3588			Luk22:51.03+Luk22:51.11
+Luk22:51	Luk22:51.t14	word	the	G3588	Luk22:51.11		
 Luk22:51	Luk22:51.t15	word	[man’s]	G3588	None		
 Luk22:51	Luk22:51.t16	word	ear	G5621	Luk22:51.12		
 Luk22:51	Luk22:51.t17	word	[and]	G2390	None		
@@ -1062,7 +1062,7 @@ Luk22:53	Luk22:53.t4	word	was	G1510	Luk22:53.03
 Luk22:53	Luk22:53.t5	word	with	G3326	Luk22:53.05		
 Luk22:53	Luk22:53.t6	word	you	G4771	Luk22:53.06		
 Luk22:53	Luk22:53.t7	word	in	G1722	Luk22:53.07		
-Luk22:53	Luk22:53.t8	word	the	G3588			Luk22:53.08+Luk22:53.12+Luk22:53.20+Luk22:53.23+Luk22:53.25
+Luk22:53	Luk22:53.t8	word	the	G3588	Luk22:53.08		
 Luk22:53	Luk22:53.t9	word	temple	G2411	Luk22:53.09		
 Luk22:53	Luk22:53.t10	word	[courts],	G2411	None		
 Luk22:53	Luk22:53.t11	Footnotes	Literally <i>the temple</i>				
@@ -1083,7 +1083,7 @@ Luk22:53	Luk22:53.t25	word	to	G4771	Luk22:53.19
 Luk22:53	Luk22:53.t26	word	you	G4771	Luk22:53.19		
 Luk22:53	Luk22:53.t27	word	and	G2532	Luk22:53.22		
 Luk22:53	Luk22:53.t28	word	to	G3588	Luk22:53.23		
-Luk22:53	Luk22:53.t29	word	the	G3588			Luk22:53.08+Luk22:53.12+Luk22:53.20+Luk22:53.23+Luk22:53.25
+Luk22:53	Luk22:53.t29	word	the	G3588	Luk22:53.23		
 Luk22:53	Luk22:53.t30	word	power	G1849	Luk22:53.24		
 Luk22:53	Luk22:53.t31	word	of	G4655	Luk22:53.26		
 Luk22:53	Luk22:53.t32	word	darkness.”	G4655	Luk22:53.26		
@@ -1102,10 +1102,10 @@ Luk22:54	Luk22:54.t11	word	and	G2532	Luk22:54.05
 Luk22:54	Luk22:54.t12	word	took	G1521	Luk22:54.06		
 Luk22:54	Luk22:54.t13	word	[Him]	G1521	None		
 Luk22:54	Luk22:54.t14	word	into	G1519	Luk22:54.08		
-Luk22:54	Luk22:54.t15	word	the	G3588			Luk22:54.09+Luk22:54.11+Luk22:54.13
+Luk22:54	Luk22:54.t15	word	the	G3588	Luk22:54.09		
 Luk22:54	Luk22:54.t16	word	house	G3614	Luk22:54.10		
 Luk22:54	Luk22:54.t17	word	of	G3588	Luk22:54.09		
-Luk22:54	Luk22:54.t18	word	the	G3588			Luk22:54.09+Luk22:54.11+Luk22:54.13
+Luk22:54	Luk22:54.t18	word	the	G3588	Luk22:54.11		
 Luk22:54	Luk22:54.t19	word	high	G749	Luk22:54.12		
 Luk22:54	Luk22:54.t20	word	priest.	G749	Luk22:54.12		
 Luk22:54	Luk22:54.t21	word	And	G1161	Luk22:54.14		
@@ -1126,7 +1126,7 @@ Luk22:55	Luk22:55.t9	word	in	G1722	Luk22:55.04
 Luk22:55	Luk22:55.t10	word	[the]	G3319	None		
 Luk22:55	Luk22:55.t11	word	middle	G3319	Luk22:55.05		
 Luk22:55	Luk22:55.t12	word	of	G3588	Luk22:55.06		
-Luk22:55	Luk22:55.t13	word	the	G3588			Luk22:55.06+Luk22:55.12
+Luk22:55	Luk22:55.t13	word	the	G3588	Luk22:55.06		
 Luk22:55	Luk22:55.t14	word	courtyard	G833	Luk22:55.07		
 Luk22:55	Luk22:55.t15	word	and	G2532	Luk22:55.08		
 Luk22:55	Luk22:55.t16	word	sat	G4776	Luk22:55.09		
@@ -1144,7 +1144,7 @@ Luk22:56	Luk22:56.t4	word	saw	G3708
 Luk22:56	Luk22:56.t5	word	him	G846	Luk22:56.03		
 Luk22:56	Luk22:56.t6	word	seated	G2521	Luk22:56.06		
 Luk22:56	Luk22:56.t7	word	in	G4314	Luk22:56.07		
-Luk22:56	Luk22:56.t8	word	the	G3588			Luk22:56.08
+Luk22:56	Luk22:56.t8	word	the	G3588	Luk22:56.08		
 Luk22:56	Luk22:56.t9	word	firelight	G5457	Luk22:56.09		
 Luk22:56	Luk22:56.t10	word	and	G2532	Luk22:56.10		
 Luk22:56	Luk22:56.t11	word	looked	G816	Luk22:56.11		
@@ -1238,11 +1238,11 @@ Luk22:60	Luk22:60.t18	word	he	G846	Luk22:60.14
 Luk22:60	Luk22:60.t19	word	was	G2980	Luk22:60.13		
 Luk22:60	Luk22:60.t20	word	still	G2980	Luk22:60.13		
 Luk22:60	Luk22:60.t21	word	speaking,	G2980	Luk22:60.13		
-Luk22:60	Luk22:60.t22	word	the	G220			Luk22:60.03+Luk22:60.16
+Luk22:60	Luk22:60.t22	word	the	G220	Luk22:60.16		
 Luk22:60	Luk22:60.t23	word	rooster	G220	Luk22:60.17		
 Luk22:60	Luk22:60.t24	word	crowed.	G5455	Luk22:60.15		
 Luk22:61	Luk22:61.t1	word	And	G2532	Luk22:61.01		
-Luk22:61	Luk22:61.t2	word	the	G3588			Luk22:61.03+Luk22:61.06+Luk22:61.10+Luk22:61.12+Luk22:61.14
+Luk22:61	Luk22:61.t2	word	the	G3588	Luk22:61.03		
 Luk22:61	Luk22:61.t3	word	Lord	G2962	Luk22:61.04		
 Luk22:61	Luk22:61.t4	word	turned	G4762	Luk22:61.02		
 Luk22:61	Luk22:61.t5	word	[and]	G1689	None		
@@ -1253,10 +1253,10 @@ Luk22:61	Luk22:61.t9	Paragraph Start
 Luk22:61	Luk22:61.t10	word	Then	G2532	Luk22:61.08		
 Luk22:61	Luk22:61.t11	word	Peter	G4074	Luk22:61.11		
 Luk22:61	Luk22:61.t12	word	remembered	G5279	Luk22:61.09		
-Luk22:61	Luk22:61.t13	word	the	G3588			Luk22:61.03+Luk22:61.06+Luk22:61.10+Luk22:61.12+Luk22:61.14
+Luk22:61	Luk22:61.t13	word	the	G3588	Luk22:61.12		
 Luk22:61	Luk22:61.t14	word	word	G3056	Luk22:61.13		
 Luk22:61	Luk22:61.t15	word	that	G5613	Luk22:61.16		
-Luk22:61	Luk22:61.t16	word	the	G3588			Luk22:61.03+Luk22:61.06+Luk22:61.10+Luk22:61.12+Luk22:61.14
+Luk22:61	Luk22:61.t16	word	the	G3588	Luk22:61.14		
 Luk22:61	Luk22:61.t17	word	Lord	G2962	Luk22:61.15		
 Luk22:61	Luk22:61.t18	word	had	G2036	Luk22:61.17		
 Luk22:61	Luk22:61.t19	word	spoken	G2036	Luk22:61.17		
@@ -1285,7 +1285,7 @@ Luk22:62	Luk22:62.t7	word	bitterly.	G4090	Luk22:62.07
 Luk22:63	Luk22:63.t1	Heading	The Soldiers Mock Jesus				
 Luk22:63	Luk22:63.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../isaiah/50.htm#4|>Isaiah 50:4–11</a>; <a href =|../matthew/27.htm#27|>Matthew 27:27–31</a>; <a href =|../mark/15.htm#16|>Mark 15:16–20</a>; <a href =|../john/19.htm|>John 19:1–15</a>)</span>				
 Luk22:63	Luk22:63.t3	Paragraph Start					
-Luk22:63	Luk22:63.t4	word	The	G3588			Luk22:63.02+Luk22:63.04+Luk22:63.06
+Luk22:63	Luk22:63.t4	word	The	G3588	Luk22:63.02		
 Luk22:63	Luk22:63.t5	word	men	G435	Luk22:63.03		
 Luk22:63	Luk22:63.t6	word	who	G3588	Luk22:63.04		
 Luk22:63	Luk22:63.t7	word	were	G4912	Luk22:63.05		
@@ -1323,13 +1323,13 @@ Luk22:66	Luk22:66.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../matthew/
 Luk22:66	Luk22:66.t3	Paragraph Start					
 Luk22:66	Luk22:66.t4	word	At	G2250	Luk22:66.04		
 Luk22:66	Luk22:66.t5	word	daybreak	G2250	Luk22:66.04		
-Luk22:66	Luk22:66.t6	word	the	G3588			Luk22:66.06+Luk22:66.08+Luk22:66.18
+Luk22:66	Luk22:66.t6	word	the	G3588	Luk22:66.06		
 Luk22:66	Luk22:66.t7	word	council	G4244	Luk22:66.07		
 Luk22:66	Luk22:66.t8	word	of	G4244	Luk22:66.07		
-Luk22:66	Luk22:66.t9	word	the	G4244			Luk22:66.06+Luk22:66.08+Luk22:66.18
+Luk22:66	Luk22:66.t9	word	the	G4244	Luk22:66.06		
 Luk22:66	Luk22:66.t10	word	elders	G4244	Luk22:66.07		
 Luk22:66	Luk22:66.t11	word	of	G3588	Luk22:66.08		
-Luk22:66	Luk22:66.t12	word	the	G3588			Luk22:66.06+Luk22:66.08+Luk22:66.18
+Luk22:66	Luk22:66.t12	word	the	G3588	Luk22:66.08		
 Luk22:66	Luk22:66.t13	word	people,	G2992	Luk22:66.09		
 Luk22:66	Luk22:66.t14	word	both	G5037	Luk22:66.11		
 Luk22:66	Luk22:66.t15	word	[the]	G749	None		
@@ -1351,7 +1351,7 @@ Luk22:66	Luk22:66.t30	word	said,	G3004
 Luk22:67	Luk22:67.t1	word	“If	G1487	Luk22:67.02		
 Luk22:67	Luk22:67.t2	word	You	G4771	Luk22:67.13		
 Luk22:67	Luk22:67.t3	word	are	G1510	Luk22:67.04		
-Luk22:67	Luk22:67.t4	word	the	G3588			Luk22:67.05
+Luk22:67	Luk22:67.t4	word	the	G3588	Luk22:67.05		
 Luk22:67	Luk22:67.t5	word	Christ,	G5547	Luk22:67.06		
 Luk22:67	Luk22:67.t6	word	tell	G2036	Luk22:67.07		
 Luk22:67	Luk22:67.t7	word	us.”	G1473	Luk22:67.08		
@@ -1382,7 +1382,7 @@ Luk22:69	Luk22:69.t1	word	But	G1161	Luk22:69.04
 Luk22:69	Luk22:69.t2	word	from	G575	Luk22:69.01		
 Luk22:69	Luk22:69.t3	word	now	G3568	Luk22:69.03		
 Luk22:69	Luk22:69.t4	word	on	G3568	Luk22:69.03		
-Luk22:69	Luk22:69.t5	word	the	G3588			Luk22:69.02+Luk22:69.06+Luk22:69.08+Luk22:69.13+Luk22:69.15
+Luk22:69	Luk22:69.t5	word	the	G3588	Luk22:69.06		
 Luk22:69	Luk22:69.t6	word	Son	G5207	Luk22:69.07		
 Luk22:69	Luk22:69.t7	word	of	G444	Luk22:69.09		
 Luk22:69	Luk22:69.t8	word	Man	G444	Luk22:69.09		
@@ -1394,7 +1394,7 @@ Luk22:69	Luk22:69.t13	word	[the]	G1188	None
 Luk22:69	Luk22:69.t14	word	right	G1188	Luk22:69.12		
 Luk22:69	Luk22:69.t15	word	hand	G1188	Luk22:69.12		
 Luk22:69	Luk22:69.t16	word	of	G3588	Luk22:69.13		
-Luk22:69	Luk22:69.t17	word	the	G3588			Luk22:69.02+Luk22:69.06+Luk22:69.08+Luk22:69.13+Luk22:69.15
+Luk22:69	Luk22:69.t17	word	the	G3588	Luk22:69.13		
 Luk22:69	Luk22:69.t18	word	power	G1411	Luk22:69.14		
 Luk22:69	Luk22:69.t19	word	of	G2316	Luk22:69.13		
 Luk22:69	Luk22:69.t20	word	God.”	G2316	Luk22:69.16		
@@ -1407,7 +1407,7 @@ Luk22:70	Luk22:70.t5	word	asked,	G2036	Luk22:70.01
 Luk22:70	Luk22:70.t6	word	“Are	G1510	Luk22:70.06		
 Luk22:70	Luk22:70.t7	word	You	G4771	Luk22:70.16		
 Luk22:70	Luk22:70.t8	word	then	G3767	Luk22:70.05		
-Luk22:70	Luk22:70.t9	word	the	G3588			Luk22:70.07+Luk22:70.09+Luk22:70.11
+Luk22:70	Luk22:70.t9	word	the	G3588	Luk22:70.07		
 Luk22:70	Luk22:70.t10	word	Son	G5207	Luk22:70.08		
 Luk22:70	Luk22:70.t11	word	of	G2316	Luk22:70.10		
 Luk22:70	Luk22:70.t12	word	God?”	G2316	Luk22:70.10		

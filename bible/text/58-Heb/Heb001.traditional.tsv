@@ -17,7 +17,7 @@ Heb1:1	Heb1:1.t15	word	to	G3588	Heb1:1.05
 Heb1:1	Heb1:1.t16	word	[our]	G3588	None		
 Heb1:1	Heb1:1.t17	word	fathers	G3962	Heb1:1.09		
 Heb1:1	Heb1:1.t18	word	through	G1722	Heb1:1.10		
-Heb1:1	Heb1:1.t19	word	the	G3588			Heb1:1.05+Heb1:1.08+Heb1:1.11
+Heb1:1	Heb1:1.t19	word	the	G3588	Heb1:1.11		
 Heb1:1	Heb1:1.t20	word	prophets.	G4396	Heb1:1.12		
 Heb1:2	Heb1:2.t1	word	But	G1909	Heb1:2.01		
 Heb1:2	Heb1:2.t2	word	in	G1909	Heb1:2.01		
@@ -45,7 +45,7 @@ Heb1:2	Heb1:2.t23	word	through	G1223	Heb1:2.14
 Heb1:2	Heb1:2.t24	word	whom	G3739	Heb1:2.15		
 Heb1:2	Heb1:2.t25	word	He	G4160	Heb1:2.17		
 Heb1:2	Heb1:2.t26	word	made	G4160	Heb1:2.17		
-Heb1:2	Heb1:2.t27	word	the	G3588			Heb1:2.03+Heb1:2.18
+Heb1:2	Heb1:2.t27	word	the	G3588	Heb1:2.18		
 Heb1:2	Heb1:2.t28	word	universe.	G165	Heb1:2.19		
 Heb1:2	Heb1:2.t29	Footnotes	Or <i>the world</i>; literally <i>the ages</i>				
 Heb1:3	Heb1:3.t1	Paragraph Start					
@@ -86,7 +86,7 @@ Heb1:3	Heb1:3.t35	word	[the]	G1188	None
 Heb1:3	Heb1:3.t36	word	right	G1188	Heb1:3.29		
 Heb1:3	Heb1:3.t37	word	hand	G1188	Heb1:3.29		
 Heb1:3	Heb1:3.t38	word	of	G3588	Heb1:3.30		
-Heb1:3	Heb1:3.t39	word	the	G3588			Heb1:3.04+Heb1:3.08+Heb1:3.13+Heb1:3.15+Heb1:3.17+Heb1:3.23+Heb1:3.30
+Heb1:3	Heb1:3.t39	word	the	G3588	Heb1:3.30		
 Heb1:3	Heb1:3.t40	word	Majesty	G3172	Heb1:3.31		
 Heb1:3	Heb1:3.t41	word	on	G1722	Heb1:3.32		
 Heb1:3	Heb1:3.t42	word	high.	G5308	Heb1:3.33		
@@ -97,7 +97,7 @@ Heb1:4	Heb1:4.t4	word	as	G5118	Heb1:4.01
 Heb1:4	Heb1:4.t5	word	far	G5118	Heb1:4.01		
 Heb1:4	Heb1:4.t6	word	superior	G2909	Heb1:4.02		
 Heb1:4	Heb1:4.t7	word	to	G3588	Heb1:4.04		
-Heb1:4	Heb1:4.t8	word	the	G3588			Heb1:4.04
+Heb1:4	Heb1:4.t8	word	the	G3588	Heb1:4.04		
 Heb1:4	Heb1:4.t9	word	angels	G32	Heb1:4.05		
 Heb1:4	Heb1:4.t10	word	as	G3745	Heb1:4.06		
 Heb1:4	Heb1:4.t11	word	[the]	G3686	None		
@@ -113,7 +113,7 @@ Heb1:5	Heb1:5.t1	word	For	G1063	Heb1:5.02
 Heb1:5	Heb1:5.t2	word	to	G5101	Heb1:5.01		
 Heb1:5	Heb1:5.t3	word	which	G5101	Heb1:5.01		
 Heb1:5	Heb1:5.t4	word	of	G3588	Heb1:5.05		
-Heb1:5	Heb1:5.t5	word	the	G3588			Heb1:5.05
+Heb1:5	Heb1:5.t5	word	the	G3588	Heb1:5.05		
 Heb1:5	Heb1:5.t6	word	angels	G32	Heb1:5.06		
 Heb1:5	Heb1:5.t7	word	did	G2036	Heb1:5.03		
 Heb1:5	Heb1:5.t8	word	[God]	G2036	None		
@@ -160,7 +160,7 @@ Heb1:6	Heb1:6.t6	word	brings	G1521	Heb1:6.04
 Heb1:6	Heb1:6.t7	word	[His]	G3588	None		
 Heb1:6	Heb1:6.t8	word	firstborn	G4416	Heb1:6.06		
 Heb1:6	Heb1:6.t9	word	into	G1519	Heb1:6.07		
-Heb1:6	Heb1:6.t10	word	the	G3588			Heb1:6.05+Heb1:6.08
+Heb1:6	Heb1:6.t10	word	the	G3588	Heb1:6.08		
 Heb1:6	Heb1:6.t11	word	world,	G3625	Heb1:6.09		
 Heb1:6	Heb1:6.t12	word	He	G3004	Heb1:6.10		
 Heb1:6	Heb1:6.t13	word	says:	G3004	Heb1:6.10		
@@ -175,7 +175,7 @@ Heb1:6	Heb1:6.t21	Footnotes	Deuteronomy 32:43 (see DSS and LXX)
 Heb1:7	Heb1:7.t1	Paragraph Start					
 Heb1:7	Heb1:7.t2	word	Now	G2532	Heb1:7.01		
 Heb1:7	Heb1:7.t3	word	about	G4314	Heb1:7.02		
-Heb1:7	Heb1:7.t4	word	the	G3588			Heb1:7.04+Heb1:7.07+Heb1:7.09+Heb1:7.14
+Heb1:7	Heb1:7.t4	word	the	G3588	Heb1:7.04		
 Heb1:7	Heb1:7.t5	word	angels	G32	Heb1:7.05		
 Heb1:7	Heb1:7.t6	word	He	G3004	Heb1:7.06		
 Heb1:7	Heb1:7.t7	word	says:	G3004	Heb1:7.06		
@@ -195,7 +195,7 @@ Heb1:7	Heb1:7.t20	Footnotes	Psalm 104:4 (see also LXX)
 Heb1:8	Heb1:8.t1	Paragraph Start					
 Heb1:8	Heb1:8.t2	word	But	G1161	Heb1:8.02		
 Heb1:8	Heb1:8.t3	word	about	G4314	Heb1:8.01		
-Heb1:8	Heb1:8.t4	word	the	G3588			Heb1:8.03+Heb1:8.05+Heb1:8.08+Heb1:8.11+Heb1:8.13+Heb1:8.16+Heb1:8.18+Heb1:8.21
+Heb1:8	Heb1:8.t4	word	the	G3588	Heb1:8.03		
 Heb1:8	Heb1:8.t5	word	Son	G5207	Heb1:8.04		
 Heb1:8	Heb1:8.t6	word	[He	G5207	None		
 Heb1:8	Heb1:8.t7	word	says]:	G5207	None		
@@ -212,7 +212,7 @@ Heb1:8	Heb1:8.t17	Paragraph Start
 Heb1:8	Heb1:8.t18	word	and	G2532	Heb1:8.15		
 Heb1:8	Heb1:8.t19	word	justice	G2118	Heb1:8.19		
 Heb1:8	Heb1:8.t20	word	[is]	G2118	None		
-Heb1:8	Heb1:8.t21	word	the	G4464			Heb1:8.03+Heb1:8.05+Heb1:8.08+Heb1:8.11+Heb1:8.13+Heb1:8.16+Heb1:8.18+Heb1:8.21
+Heb1:8	Heb1:8.t21	word	the	G4464	Heb1:8.16		
 Heb1:8	Heb1:8.t22	word	scepter	G4464	Heb1:8.17		
 Heb1:8	Heb1:8.t23	word	of	G3588	Heb1:8.19		
 Heb1:8	Heb1:8.t24	word	Your	G4771	Heb1:8.23		
@@ -257,11 +257,11 @@ Heb1:10	Heb1:10.t10	word	laid	G2311	Heb1:10.08
 Heb1:10	Heb1:10.t11	word	the	G2311			Heb1:10.06+Heb1:10.11+Heb1:10.15
 Heb1:10	Heb1:10.t12	word	foundations	G2311	Heb1:10.08		
 Heb1:10	Heb1:10.t13	word	of	G3588	Heb1:10.06		
-Heb1:10	Heb1:10.t14	word	the	G3588			Heb1:10.06+Heb1:10.11+Heb1:10.15
+Heb1:10	Heb1:10.t14	word	the	G3588	Heb1:10.06		
 Heb1:10	Heb1:10.t15	word	earth,	G1093	Heb1:10.07		
 Heb1:10	Heb1:10.t16	Paragraph Start					
 Heb1:10	Heb1:10.t17	word	and	G2532	Heb1:10.09		
-Heb1:10	Heb1:10.t18	word	the	G3588			Heb1:10.06+Heb1:10.11+Heb1:10.15
+Heb1:10	Heb1:10.t18	word	the	G3588	Heb1:10.15		
 Heb1:10	Heb1:10.t19	word	heavens	G3772	Heb1:10.16		
 Heb1:10	Heb1:10.t20	word	are	G1510	Heb1:10.14		
 Heb1:10	Heb1:10.t21	word	[the]	G2041	None		
@@ -307,7 +307,7 @@ Heb1:12	Heb1:12.t19	Paragraph Start
 Heb1:12	Heb1:12.t20	word	but	G1161	Heb1:12.11		
 Heb1:12	Heb1:12.t21	word	You	G4771	Heb1:12.10		
 Heb1:12	Heb1:12.t22	word	remain	G1510	Heb1:12.14		
-Heb1:12	Heb1:12.t23	word	the	G3588			Heb1:12.12+Heb1:12.16
+Heb1:12	Heb1:12.t23	word	the	G3588	Heb1:12.12		
 Heb1:12	Heb1:12.t24	word	same,	G846	Heb1:12.13		
 Heb1:12	Heb1:12.t25	Paragraph Start					
 Heb1:12	Heb1:12.t26	word	and	G2532	Heb1:12.15		
@@ -322,7 +322,7 @@ Heb1:13	Heb1:13.t2	word	Yet	G1161	Heb1:13.03
 Heb1:13	Heb1:13.t3	word	to	G4314	Heb1:13.01		
 Heb1:13	Heb1:13.t4	word	which	G5101	Heb1:13.02		
 Heb1:13	Heb1:13.t5	word	of	G3588	Heb1:13.04		
-Heb1:13	Heb1:13.t6	word	the	G3588			Heb1:13.04+Heb1:13.15+Heb1:13.19
+Heb1:13	Heb1:13.t6	word	the	G3588	Heb1:13.04		
 Heb1:13	Heb1:13.t7	word	angels	G32	Heb1:13.05		
 Heb1:13	Heb1:13.t8	word	did	G2046	Heb1:13.06		
 Heb1:13	Heb1:13.t9	word	[God]	G2046	None		

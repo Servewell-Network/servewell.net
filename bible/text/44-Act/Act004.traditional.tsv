@@ -8,19 +8,19 @@ Act4:1	Act4:1.t6	word	John]	G846	None
 Act4:1	Act4:1.t7	word	were	G2980	Act4:1.01		
 Act4:1	Act4:1.t8	word	speaking	G2980	Act4:1.01		
 Act4:1	Act4:1.t9	word	to	G4314	Act4:1.04		
-Act4:1	Act4:1.t10	word	the	G3588			Act4:1.05+Act4:1.09+Act4:1.12+Act4:1.14+Act4:1.17
+Act4:1	Act4:1.t10	word	the	G3588	Act4:1.05		
 Act4:1	Act4:1.t11	word	people,	G2992	Act4:1.06		
-Act4:1	Act4:1.t12	word	the	G3588			Act4:1.05+Act4:1.09+Act4:1.12+Act4:1.14+Act4:1.17
+Act4:1	Act4:1.t12	word	the	G3588	Act4:1.09		
 Act4:1	Act4:1.t13	word	priests	G2409	Act4:1.10		
 Act4:1	Act4:1.t14	word	and	G2532	Act4:1.11		
-Act4:1	Act4:1.t15	word	the	G3588			Act4:1.05+Act4:1.09+Act4:1.12+Act4:1.14+Act4:1.17
+Act4:1	Act4:1.t15	word	the	G3588	Act4:1.12		
 Act4:1	Act4:1.t16	word	captain	G4755	Act4:1.13		
 Act4:1	Act4:1.t17	word	of	G3588	Act4:1.14		
-Act4:1	Act4:1.t18	word	the	G3588			Act4:1.05+Act4:1.09+Act4:1.12+Act4:1.14+Act4:1.17
+Act4:1	Act4:1.t18	word	the	G3588	Act4:1.14		
 Act4:1	Act4:1.t19	word	temple	G2411	Act4:1.15		
 Act4:1	Act4:1.t20	word	guard	G2411	Act4:1.15		
 Act4:1	Act4:1.t21	word	and	G2532	Act4:1.16		
-Act4:1	Act4:1.t22	word	the	G3588			Act4:1.05+Act4:1.09+Act4:1.12+Act4:1.14+Act4:1.17
+Act4:1	Act4:1.t22	word	the	G3588	Act4:1.17		
 Act4:1	Act4:1.t23	word	Sadducees	G4523	Act4:1.18		
 Act4:1	Act4:1.t24	word	came	G2186	Act4:1.07		
 Act4:1	Act4:1.t25	word	up	G846	Act4:1.03		
@@ -32,13 +32,13 @@ Act4:2	Act4:2.t3	word	that	G1223	Act4:2.02
 Act4:2	Act4:2.t4	word	they	G846	Act4:2.05		
 Act4:2	Act4:2.t5	word	were	G1321	Act4:2.04		
 Act4:2	Act4:2.t6	word	teaching	G1321	Act4:2.04		
-Act4:2	Act4:2.t7	word	the	G3588			Act4:2.03+Act4:2.06+Act4:2.11+Act4:2.13+Act4:2.15
+Act4:2	Act4:2.t7	word	the	G3588	Act4:2.06		
 Act4:2	Act4:2.t8	word	people	G2992	Act4:2.07		
 Act4:2	Act4:2.t9	word	and	G2532	Act4:2.08		
 Act4:2	Act4:2.t10	word	proclaiming	G2605	Act4:2.09		
 Act4:2	Act4:2.t11	word	in	G1722	Act4:2.10		
 Act4:2	Act4:2.t12	word	Jesus	G2424	Act4:2.12		
-Act4:2	Act4:2.t13	word	the	G3588			Act4:2.03+Act4:2.06+Act4:2.11+Act4:2.13+Act4:2.15
+Act4:2	Act4:2.t13	word	the	G3588	Act4:2.13		
 Act4:2	Act4:2.t14	word	resurrection	G386	Act4:2.14		
 Act4:2	Act4:2.t15	word	of	G1537	Act4:2.16		
 Act4:2	Act4:2.t16	word	[the]	G3498	None		
@@ -59,18 +59,18 @@ Act4:3	Act4:3.t13	word	[them]	G5087	None
 Act4:3	Act4:3.t14	word	in	G1519	Act4:3.08		
 Act4:3	Act4:3.t15	word	custody	G5084	Act4:3.09		
 Act4:3	Act4:3.t16	word	until	G1519	Act4:3.10		
-Act4:3	Act4:3.t17	word	the	G3588			Act4:3.04+Act4:3.11
+Act4:3	Act4:3.t17	word	the	G3588	Act4:3.11		
 Act4:3	Act4:3.t18	word	next	G839	Act4:3.12		
 Act4:3	Act4:3.t19	word	day.	G839	Act4:3.12		
 Act4:4	Act4:4.t1	word	But	G1161	Act4:4.02		
 Act4:4	Act4:4.t2	word	many	G4183	Act4:4.01		
 Act4:4	Act4:4.t3	word	who	G3588	Act4:4.03		
 Act4:4	Act4:4.t4	word	heard	G191	Act4:4.04		
-Act4:4	Act4:4.t5	word	the	G3588			Act4:4.03+Act4:4.05+Act4:4.10+Act4:4.12
+Act4:4	Act4:4.t5	word	the	G3588	Act4:4.05		
 Act4:4	Act4:4.t6	word	message	G3056	Act4:4.06		
 Act4:4	Act4:4.t7	word	believed,	G4100	Act4:4.07		
 Act4:4	Act4:4.t8	word	and	G2532	Act4:4.08		
-Act4:4	Act4:4.t9	word	the	G3588			Act4:4.03+Act4:4.05+Act4:4.10+Act4:4.12
+Act4:4	Act4:4.t9	word	the	G3588	Act4:4.10		
 Act4:4	Act4:4.t10	word	number	G706	Act4:4.11		
 Act4:4	Act4:4.t11	word	of	G3588	Act4:4.12		
 Act4:4	Act4:4.t12	word	men	G435	Act4:4.13		
@@ -80,7 +80,7 @@ Act4:4	Act4:4.t15	word	about	G5613	Act4:4.14
 Act4:4	Act4:4.t16	word	five	G4002	Act4:4.16		
 Act4:4	Act4:4.t17	word	thousand.	G5505	Act4:4.15		
 Act4:5	Act4:5.t1	Paragraph Start					
-Act4:5	Act4:5.t2	word	The	G3588			Act4:5.04+Act4:5.08+Act4:5.11+Act4:5.14
+Act4:5	Act4:5.t2	word	The	G3588	Act4:5.04		
 Act4:5	Act4:5.t3	word	next	G839	Act4:5.05		
 Act4:5	Act4:5.t4	word	day	G839	Act4:5.05		
 Act4:5	Act4:5.t5	word	[the]	G846	None		
@@ -94,7 +94,7 @@ Act4:5	Act4:5.t12	word	Jerusalem,	G2419	Act4:5.17
 Act4:6	Act4:6.t1	word	along	G2532	Act4:6.01		
 Act4:6	Act4:6.t2	word	with	G2532	Act4:6.01		
 Act4:6	Act4:6.t3	word	Annas	G452	Act4:6.02		
-Act4:6	Act4:6.t4	word	the	G3588			Act4:6.03
+Act4:6	Act4:6.t4	word	the	G3588	Act4:6.03		
 Act4:6	Act4:6.t5	word	high	G749	Act4:6.04		
 Act4:6	Act4:6.t6	word	priest,	G749	Act4:6.04		
 Act4:6	Act4:6.t7	word	Caiaphas,	G2533	Act4:6.06		
@@ -145,7 +145,7 @@ Act4:8	Act4:8.t12	word	“Rulers	G758	Act4:8.09
 Act4:8	Act4:8.t13	word	and	G2532	Act4:8.12		
 Act4:8	Act4:8.t14	word	elders	G4245	Act4:8.13		
 Act4:8	Act4:8.t15	word	of	G3588	Act4:8.10		
-Act4:8	Act4:8.t16	word	the	G3588			Act4:8.10+Act4:8.14
+Act4:8	Act4:8.t16	word	the	G3588	Act4:8.10		
 Act4:8	Act4:8.t17	word	people!	G2992	Act4:8.11		
 Act4:9	Act4:9.t1	word	If	G1487	Act4:9.01		
 Act4:9	Act4:9.t2	word	we	G1473	Act4:9.02		
@@ -181,14 +181,14 @@ Act4:10	Act4:10.t9	word	you	G4771	Act4:10.04
 Act4:10	Act4:10.t10	word	and	G2532	Act4:10.05		
 Act4:10	Act4:10.t11	word	to	G3956	Act4:10.06		
 Act4:10	Act4:10.t12	word	all	G3956	Act4:10.06		
-Act4:10	Act4:10.t13	word	the	G3588			Act4:10.07+Act4:10.12+Act4:10.16+Act4:10.22
+Act4:10	Act4:10.t13	word	the	G3588	Act4:10.07		
 Act4:10	Act4:10.t14	word	people	G2992	Act4:10.08		
 Act4:10	Act4:10.t15	word	of	G2474	Act4:10.09		
 Act4:10	Act4:10.t16	word	Israel:	G2474	Act4:10.09		
 Act4:10	Act4:10.t17	word	[It	G3754	None		
 Act4:10	Act4:10.t18	word	is]	G3754	None		
 Act4:10	Act4:10.t19	word	by	G1722	Act4:10.11		
-Act4:10	Act4:10.t20	word	the	G3588			Act4:10.07+Act4:10.12+Act4:10.16+Act4:10.22
+Act4:10	Act4:10.t20	word	the	G3588	Act4:10.12		
 Act4:10	Act4:10.t21	word	name	G3686	Act4:10.13		
 Act4:10	Act4:10.t22	word	of	G2424	Act4:10.14		
 Act4:10	Act4:10.t23	word	Jesus	G2424	Act4:10.14		
@@ -216,7 +216,7 @@ Act4:11	Act4:11.t1	word	This	G3778	Act4:11.01
 Act4:11	Act4:11.t2	word	[Jesus]	G3778	None		
 Act4:11	Act4:11.t3	word	is	G1510	Act4:11.02		
 Act4:11	Act4:11.t4	Paragraph Start					
-Act4:11	Act4:11.t5	word	‘the	G3588			Act4:11.03+Act4:11.05+Act4:11.09+Act4:11.11
+Act4:11	Act4:11.t5	word	‘the	G3588	Act4:11.03		
 Act4:11	Act4:11.t6	word	stone	G3037	Act4:11.04		
 Act4:11	Act4:11.t7	word	you	G4771	Act4:11.08		
 Act4:11	Act4:11.t8	word	builders	G3618	Act4:11.10		
@@ -308,7 +308,7 @@ Act4:15	Act4:15.t3	word	ordered	G2753	Act4:15.01
 Act4:15	Act4:15.t4	word	them	G846	Act4:15.03		
 Act4:15	Act4:15.t5	word	to	G565	Act4:15.07		
 Act4:15	Act4:15.t6	word	leave	G565	Act4:15.07		
-Act4:15	Act4:15.t7	word	the	G3588			Act4:15.05
+Act4:15	Act4:15.t7	word	the	G3588	Act4:15.05		
 Act4:15	Act4:15.t8	word	Sanhedrin	G4892	Act4:15.06		
 Act4:15	Act4:15.t9	Footnotes	Or <i>the Council</i>				
 Act4:15	Act4:15.t10	word	[and]	G4820	None		
@@ -356,7 +356,7 @@ Act4:17	Act4:17.t7	word	spreading	G1268	Act4:17.06
 Act4:17	Act4:17.t8	word	any	G4119	Act4:17.05		
 Act4:17	Act4:17.t9	word	further	G4119	Act4:17.05		
 Act4:17	Act4:17.t10	word	among	G1519	Act4:17.07		
-Act4:17	Act4:17.t11	word	the	G3588			Act4:17.08+Act4:17.16
+Act4:17	Act4:17.t11	word	the	G3588	Act4:17.08		
 Act4:17	Act4:17.t12	word	people,	G2992	Act4:17.09		
 Act4:17	Act4:17.t13	word	we	G546	Act4:17.11		
 Act4:17	Act4:17.t14	word	must	G546	Act4:17.11		
@@ -388,7 +388,7 @@ Act4:18	Act4:18.t15	word	teach	G1321	Act4:18.11
 Act4:18	Act4:18.t16	word	at	G2527	Act4:18.07		
 Act4:18	Act4:18.t17	word	all	G2527	Act4:18.07		
 Act4:18	Act4:18.t18	word	in	G1909	Act4:18.12		
-Act4:18	Act4:18.t19	word	the	G3588			Act4:18.06+Act4:18.13+Act4:18.15
+Act4:18	Act4:18.t19	word	the	G3588	Act4:18.13		
 Act4:18	Act4:18.t20	word	name	G3686	Act4:18.14		
 Act4:18	Act4:18.t21	word	of	G2424	Act4:18.16		
 Act4:18	Act4:18.t22	word	Jesus.	G2424	Act4:18.16		
@@ -445,7 +445,7 @@ Act4:21	Act4:21.t16	word	punish	G2849	Act4:21.10
 Act4:21	Act4:21.t17	word	them,	G846	Act4:21.11		
 Act4:21	Act4:21.t18	word	because	G1223	Act4:21.12		
 Act4:21	Act4:21.t19	word	{all}	G3588	None		
-Act4:21	Act4:21.t20	word	the	G3588			Act4:21.01+Act4:21.08+Act4:21.13+Act4:21.18+Act4:21.21
+Act4:21	Act4:21.t20	word	the	G3588	Act4:21.13		
 Act4:21	Act4:21.t21	word	people	G2992	Act4:21.14		
 Act4:21	Act4:21.t22	word	were	G1392	Act4:21.17		
 Act4:21	Act4:21.t23	word	glorifying	G1392	Act4:21.17		
@@ -455,7 +455,7 @@ Act4:21	Act4:21.t26	word	what	G3588	Act4:21.21
 Act4:21	Act4:21.t27	word	had	G1096	Act4:21.22		
 Act4:21	Act4:21.t28	word	happened.	G1096	Act4:21.22		
 Act4:22	Act4:22.t1	word	For	G1063	Act4:22.02		
-Act4:22	Act4:22.t2	word	the	G3588			Act4:22.06+Act4:22.11+Act4:22.14
+Act4:22	Act4:22.t2	word	the	G3588	Act4:22.06		
 Act4:22	Act4:22.t3	word	man	G444	Act4:22.07		
 Act4:22	Act4:22.t4	word	who	G3739	Act4:22.09		
 Act4:22	Act4:22.t5	word	was	G4592	Act4:22.03		
@@ -484,7 +484,7 @@ Act4:23	Act4:23.t15	word	and	G2532	Act4:23.07
 Act4:23	Act4:23.t16	word	reported	G518	Act4:23.08		
 Act4:23	Act4:23.t17	word	everything	G3745	Act4:23.09		
 Act4:23	Act4:23.t18	word	that	G3745	Act4:23.09		
-Act4:23	Act4:23.t19	word	the	G3588			Act4:23.05+Act4:23.12+Act4:23.15
+Act4:23	Act4:23.t19	word	the	G3588	Act4:23.12		
 Act4:23	Act4:23.t20	word	chief	G749	Act4:23.13		
 Act4:23	Act4:23.t21	word	priests	G749	Act4:23.13		
 Act4:23	Act4:23.t22	word	and	G2532	Act4:23.14		
@@ -514,13 +514,13 @@ Act4:24	Act4:24.t18	word	they	G2036	Act4:24.05
 Act4:24	Act4:24.t19	word	said,	G2036	Act4:24.11		
 Act4:24	Act4:24.t20	word	“You	G4771	Act4:24.13		
 Act4:24	Act4:24.t21	word	made	G4160	Act4:24.17		
-Act4:24	Act4:24.t22	word	the	G3588			Act4:24.01+Act4:24.08+Act4:24.14+Act4:24.16+Act4:24.18+Act4:24.21+Act4:24.24+Act4:24.28
+Act4:24	Act4:24.t22	word	the	G3588	Act4:24.18		
 Act4:24	Act4:24.t23	word	heaven	G3772	Act4:24.19		
 Act4:24	Act4:24.t24	word	and	G2532	Act4:24.20		
-Act4:24	Act4:24.t25	word	the	G3588			Act4:24.01+Act4:24.08+Act4:24.14+Act4:24.16+Act4:24.18+Act4:24.21+Act4:24.24+Act4:24.28
+Act4:24	Act4:24.t25	word	the	G3588	Act4:24.21		
 Act4:24	Act4:24.t26	word	earth	G1093	Act4:24.22		
 Act4:24	Act4:24.t27	word	and	G2532	Act4:24.20		
-Act4:24	Act4:24.t28	word	the	G3588			Act4:24.01+Act4:24.08+Act4:24.14+Act4:24.16+Act4:24.18+Act4:24.21+Act4:24.24+Act4:24.28
+Act4:24	Act4:24.t28	word	the	G3588	Act4:24.24		
 Act4:24	Act4:24.t29	word	sea	G2281	Act4:24.25		
 Act4:24	Act4:24.t30	word	and	G2532	Act4:24.23		
 Act4:24	Act4:24.t31	word	everything	G3956	Act4:24.27		
@@ -556,23 +556,23 @@ Act4:25	Act4:25.t27	word	plot	G3191	Act4:25.19
 Act4:25	Act4:25.t28	word	in	G2756	Act4:25.20		
 Act4:25	Act4:25.t29	word	vain?	G2756	Act4:25.20		
 Act4:26	Act4:26.t1	Paragraph Start					
-Act4:26	Act4:26.t2	word	The	G3588			Act4:26.02+Act4:26.04+Act4:26.07+Act4:26.11+Act4:26.14+Act4:26.18
+Act4:26	Act4:26.t2	word	The	G3588	Act4:26.02		
 Act4:26	Act4:26.t3	word	kings	G935	Act4:26.03		
 Act4:26	Act4:26.t4	word	of	G3588	Act4:26.04		
-Act4:26	Act4:26.t5	word	the	G3588			Act4:26.02+Act4:26.04+Act4:26.07+Act4:26.11+Act4:26.14+Act4:26.18
+Act4:26	Act4:26.t5	word	the	G3588	Act4:26.04		
 Act4:26	Act4:26.t6	word	earth	G1093	Act4:26.05		
 Act4:26	Act4:26.t7	word	take	G3936	Act4:26.01		
 Act4:26	Act4:26.t8	word	[their]	G3936	None		
 Act4:26	Act4:26.t9	word	stand	G3936	Act4:26.01		
 Act4:26	Act4:26.t10	Paragraph Start					
 Act4:26	Act4:26.t11	word	and	G2532	Act4:26.06		
-Act4:26	Act4:26.t12	word	the	G3588			Act4:26.02+Act4:26.04+Act4:26.07+Act4:26.11+Act4:26.14+Act4:26.18
+Act4:26	Act4:26.t12	word	the	G3588	Act4:26.07		
 Act4:26	Act4:26.t13	word	rulers	G758	Act4:26.08		
 Act4:26	Act4:26.t14	word	gather	G4863	Act4:26.09		
 Act4:26	Act4:26.t15	word	together	G1909	Act4:26.10		
 Act4:26	Act4:26.t16	Paragraph Start					
 Act4:26	Act4:26.t17	word	against	G2596	Act4:26.13		
-Act4:26	Act4:26.t18	word	the	G3588			Act4:26.02+Act4:26.04+Act4:26.07+Act4:26.11+Act4:26.14+Act4:26.18
+Act4:26	Act4:26.t18	word	the	G3588	Act4:26.14		
 Act4:26	Act4:26.t19	word	Lord	G2962	Act4:26.15		
 Act4:26	Act4:26.t20	Paragraph Start					
 Act4:26	Act4:26.t21	word	and	G2532	Act4:26.16		
@@ -586,7 +586,7 @@ Act4:27	Act4:27.t2	word	In	G1909	Act4:27.03
 Act4:27	Act4:27.t3	word	fact,	G225	Act4:27.04		
 Act4:27	Act4:27.t4	word	this	G3778	Act4:27.08		
 Act4:27	Act4:27.t5	word	is	G3588	Act4:27.06		
-Act4:27	Act4:27.t6	word	the	G3588			Act4:27.06+Act4:27.10
+Act4:27	Act4:27.t6	word	the	G3588	Act4:27.06		
 Act4:27	Act4:27.t7	word	[very]	G3588	None		
 Act4:27	Act4:27.t8	word	city	G4172	Act4:27.07		
 Act4:27	Act4:27.t9	word	[where]	G1722	None		
@@ -655,7 +655,7 @@ Act4:30	Act4:30.t11	word	signs	G4592	Act4:30.11
 Act4:30	Act4:30.t12	word	and	G2532	Act4:30.12		
 Act4:30	Act4:30.t13	word	wonders	G5059	Act4:30.13		
 Act4:30	Act4:30.t14	word	through	G1223	Act4:30.15		
-Act4:30	Act4:30.t15	word	the	G3588			Act4:30.02+Act4:30.03+Act4:30.16+Act4:30.18
+Act4:30	Act4:30.t15	word	the	G3588	Act4:30.16		
 Act4:30	Act4:30.t16	word	name	G3686	Act4:30.17		
 Act4:30	Act4:30.t17	word	of	G4771	Act4:30.21		
 Act4:30	Act4:30.t18	word	Your	G4771	Act4:30.21		
@@ -678,12 +678,12 @@ Act4:31	Act4:31.t13	word	were	G4130	Act4:31.12
 Act4:31	Act4:31.t14	word	all	G4130	Act4:31.12		
 Act4:31	Act4:31.t15	word	filled	G4130	Act4:31.12		
 Act4:31	Act4:31.t16	word	with	G4130	Act4:31.12		
-Act4:31	Act4:31.t17	word	the	G3588			Act4:31.05+Act4:31.14+Act4:31.19+Act4:31.21
+Act4:31	Act4:31.t17	word	the	G3588	Act4:31.14		
 Act4:31	Act4:31.t18	word	Holy	G40	Act4:31.15		
 Act4:31	Act4:31.t19	word	Spirit	G4151	Act4:31.16		
 Act4:31	Act4:31.t20	word	and	G2532	Act4:31.17		
 Act4:31	Act4:31.t21	word	spoke	G2980	Act4:31.18		
-Act4:31	Act4:31.t22	word	the	G3588			Act4:31.05+Act4:31.14+Act4:31.19+Act4:31.21
+Act4:31	Act4:31.t22	word	the	G3588	Act4:31.19		
 Act4:31	Act4:31.t23	word	word	G3056	Act4:31.20		
 Act4:31	Act4:31.t24	word	of	G2316	Act4:31.22		
 Act4:31	Act4:31.t25	word	God	G2316	Act4:31.22		
@@ -721,7 +721,7 @@ Act4:32	Act4:32.t30	word	owned.	G3956	Act4:32.23
 Act4:33	Act4:33.t1	word	[With]	G3173	None		
 Act4:33	Act4:33.t2	word	great	G3173	Act4:33.03		
 Act4:33	Act4:33.t3	word	power	G1411	Act4:33.02		
-Act4:33	Act4:33.t4	word	the	G3588			Act4:33.05+Act4:33.07+Act4:33.09+Act4:33.11
+Act4:33	Act4:33.t4	word	the	G3588	Act4:33.07		
 Act4:33	Act4:33.t5	word	apostles	G652	Act4:33.08		
 Act4:33	Act4:33.t6	word	continued	G591	Act4:33.04		
 Act4:33	Act4:33.t7	word	to	G591	Act4:33.04		
@@ -729,10 +729,10 @@ Act4:33	Act4:33.t8	word	give	G591	Act4:33.04
 Act4:33	Act4:33.t9	word	[their]	G3588	None		
 Act4:33	Act4:33.t10	word	testimony	G3142	Act4:33.06		
 Act4:33	Act4:33.t11	word	about	G3588	Act4:33.05		
-Act4:33	Act4:33.t12	word	the	G3588			Act4:33.05+Act4:33.07+Act4:33.09+Act4:33.11
+Act4:33	Act4:33.t12	word	the	G3588	Act4:33.09		
 Act4:33	Act4:33.t13	word	resurrection	G386	Act4:33.10		
 Act4:33	Act4:33.t14	word	of	G3588	Act4:33.09		
-Act4:33	Act4:33.t15	word	the	G3588			Act4:33.05+Act4:33.07+Act4:33.09+Act4:33.11
+Act4:33	Act4:33.t15	word	the	G3588	Act4:33.11		
 Act4:33	Act4:33.t16	word	Lord	G2962	Act4:33.12		
 Act4:33	Act4:33.t17	word	Jesus.	G2424	Act4:33.13		
 Act4:33	Act4:33.t18	word	And	G5037	Act4:33.15		
@@ -762,7 +762,7 @@ Act4:34	Act4:34.t17	word	sell	G4453	Act4:34.15
 Act4:34	Act4:34.t18	word	[their	G4453	Act4:34.15		
 Act4:34	Act4:34.t19	word	property],	G4453	Act4:34.15		
 Act4:34	Act4:34.t20	word	bring	G5342	Act4:34.16		
-Act4:34	Act4:34.t21	word	the	G3588			Act4:34.17+Act4:34.19
+Act4:34	Act4:34.t21	word	the	G3588	Act4:34.17		
 Act4:34	Act4:34.t22	word	proceeds	G5092	Act4:34.18		
 Act4:34	Act4:34.t23	word	from	G3588	Act4:34.17		
 Act4:34	Act4:34.t24	word	[the]	G4097	None		
@@ -771,7 +771,7 @@ Act4:35	Act4:35.t1	word	and	G2532	Act4:35.01
 Act4:35	Act4:35.t2	word	lay	G5087	Act4:35.02		
 Act4:35	Act4:35.t3	word	[them]	G5087	None		
 Act4:35	Act4:35.t4	word	at	G3844	Act4:35.03		
-Act4:35	Act4:35.t5	word	the	G3588			Act4:35.04+Act4:35.06
+Act4:35	Act4:35.t5	word	the	G3588	Act4:35.06		
 Act4:35	Act4:35.t6	word	apostles’	G652	Act4:35.07		
 Act4:35	Act4:35.t7	word	feet	G4228	Act4:35.05		
 Act4:35	Act4:35.t8	word	for	G1239	Act4:35.08		
@@ -789,7 +789,7 @@ Act4:36	Act4:36.t4	word	Levite	G3019	Act4:36.14
 Act4:36	Act4:36.t5	word	from	G2953	Act4:36.15		
 Act4:36	Act4:36.t6	word	Cyprus,	G2953	Act4:36.15		
 Act4:36	Act4:36.t7	word	whom	G3588	Act4:36.16		
-Act4:36	Act4:36.t8	word	the	G3588			Act4:36.03+Act4:36.07+Act4:36.16
+Act4:36	Act4:36.t8	word	the	G3588	Act4:36.07		
 Act4:36	Act4:36.t9	word	apostles	G652	Act4:36.08		
 Act4:36	Act4:36.t10	word	called	G1941	Act4:36.04		
 Act4:36	Act4:36.t11	word	Barnabas	G921	Act4:36.05		
@@ -803,12 +803,12 @@ Act4:37	Act4:37.t3	word	field	G68	Act4:37.03
 Act4:37	Act4:37.t4	word	he	G846	Act4:37.02		
 Act4:37	Act4:37.t5	word	owned,	G5225	Act4:37.01		
 Act4:37	Act4:37.t6	word	brought	G5342	Act4:37.05		
-Act4:37	Act4:37.t7	word	the	G3588			Act4:37.06+Act4:37.11+Act4:37.13
+Act4:37	Act4:37.t7	word	the	G3588	Act4:37.06		
 Act4:37	Act4:37.t8	word	money,	G5536	Act4:37.07		
 Act4:37	Act4:37.t9	word	and	G2532	Act4:37.08		
 Act4:37	Act4:37.t10	word	laid	G5087	Act4:37.09		
 Act4:37	Act4:37.t11	word	[it]	G5087	None		
 Act4:37	Act4:37.t12	word	at	G4314	Act4:37.10		
-Act4:37	Act4:37.t13	word	the	G3588			Act4:37.06+Act4:37.11+Act4:37.13
+Act4:37	Act4:37.t13	word	the	G3588	Act4:37.13		
 Act4:37	Act4:37.t14	word	apostles’	G652	Act4:37.14		
 Act4:37	Act4:37.t15	word	feet.	G4228	Act4:37.12		

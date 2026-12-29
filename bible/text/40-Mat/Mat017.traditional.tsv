@@ -13,7 +13,7 @@ Mat17:1	Mat17:1.t11	word	Peter,	G4074	Mat17:1.09
 Mat17:1	Mat17:1.t12	word	James,	G2385	Mat17:1.11		
 Mat17:1	Mat17:1.t13	word	and	G2532	Mat17:1.12		
 Mat17:1	Mat17:1.t14	word	John	G2491	Mat17:1.13		
-Mat17:1	Mat17:1.t15	word	the	G3588			Mat17:1.06+Mat17:1.08+Mat17:1.14
+Mat17:1	Mat17:1.t15	word	the	G3588	Mat17:1.14		
 Mat17:1	Mat17:1.t16	word	brother	G80	Mat17:1.15		
 Mat17:1	Mat17:1.t17	word	of	G846	Mat17:1.16		
 Mat17:1	Mat17:1.t18	word	[James],	G846	None		
@@ -36,7 +36,7 @@ Mat17:2	Mat17:2.t7	word	His	G846	Mat17:2.09
 Mat17:2	Mat17:2.t8	word	face	G4383	Mat17:2.08		
 Mat17:2	Mat17:2.t9	word	shone	G2989	Mat17:2.06		
 Mat17:2	Mat17:2.t10	word	like	G5613	Mat17:2.10		
-Mat17:2	Mat17:2.t11	word	the	G3588			Mat17:2.07+Mat17:2.11+Mat17:2.13+Mat17:2.20
+Mat17:2	Mat17:2.t11	word	the	G3588	Mat17:2.11		
 Mat17:2	Mat17:2.t12	word	sun,	G2246	Mat17:2.12		
 Mat17:2	Mat17:2.t13	word	and	G1161	Mat17:2.14		
 Mat17:2	Mat17:2.t14	word	His	G846	Mat17:2.16		
@@ -45,7 +45,7 @@ Mat17:2	Mat17:2.t16	word	became	G1096	Mat17:2.17
 Mat17:2	Mat17:2.t17	word	as	G3022	Mat17:2.18		
 Mat17:2	Mat17:2.t18	word	white	G3022	Mat17:2.18		
 Mat17:2	Mat17:2.t19	word	as	G5613	Mat17:2.19		
-Mat17:2	Mat17:2.t20	word	the	G3588			Mat17:2.07+Mat17:2.11+Mat17:2.13+Mat17:2.20
+Mat17:2	Mat17:2.t20	word	the	G3588	Mat17:2.20		
 Mat17:2	Mat17:2.t21	word	light.	G5457	Mat17:2.21		
 Mat17:3	Mat17:3.t1	Paragraph Start					
 Mat17:3	Mat17:3.t2	word	Suddenly	G2532	Mat17:3.01		
@@ -107,7 +107,7 @@ Mat17:5	Mat17:5.t12	word	and	G2532	Mat17:5.09
 Mat17:5	Mat17:5.t13	word	a	G5456			Mat17:5.13+Mat17:5.18+Mat17:5.21
 Mat17:5	Mat17:5.t14	word	voice	G5456	Mat17:5.11		
 Mat17:5	Mat17:5.t15	word	from	G1537	Mat17:5.12		
-Mat17:5	Mat17:5.t16	word	the	G3588			Mat17:5.13+Mat17:5.18+Mat17:5.21
+Mat17:5	Mat17:5.t16	word	the	G3588	Mat17:5.13		
 Mat17:5	Mat17:5.t17	word	cloud	G3507	Mat17:5.14		
 Mat17:5	Mat17:5.t18	word	said,	G3004	Mat17:5.15		
 Mat17:5	Mat17:5.t19	word	“This	G3778	Mat17:5.16		
@@ -126,7 +126,7 @@ Mat17:5	Mat17:5.t31	word	Listen	G191	Mat17:5.26
 Mat17:5	Mat17:5.t32	word	to	G846	Mat17:5.27		
 Mat17:5	Mat17:5.t33	word	Him!”	G846	Mat17:5.27		
 Mat17:6	Mat17:6.t1	word	When	G2532	Mat17:6.01		
-Mat17:6	Mat17:6.t2	word	the	G3588			Mat17:6.03
+Mat17:6	Mat17:6.t2	word	the	G3588	Mat17:6.03		
 Mat17:6	Mat17:6.t3	word	disciples	G3101	Mat17:6.04		
 Mat17:6	Mat17:6.t4	word	heard	G191	Mat17:6.02		
 Mat17:6	Mat17:6.t5	word	[this],	G191	None		
@@ -172,7 +172,7 @@ Mat17:9	Mat17:9.t3	word	they	G846	Mat17:9.03
 Mat17:9	Mat17:9.t4	word	were	G2597	Mat17:9.02		
 Mat17:9	Mat17:9.t5	word	coming	G2597	Mat17:9.02		
 Mat17:9	Mat17:9.t6	word	down	G2597	Mat17:9.02		
-Mat17:9	Mat17:9.t7	word	the	G3588			Mat17:9.05+Mat17:9.09+Mat17:9.14+Mat17:9.18+Mat17:9.20
+Mat17:9	Mat17:9.t7	word	the	G3588	Mat17:9.05		
 Mat17:9	Mat17:9.t8	word	mountain,	G3735	Mat17:9.06		
 Mat17:9	Mat17:9.t9	word	Jesus	G2424	Mat17:9.10		
 Mat17:9	Mat17:9.t10	word	commanded	G1781	Mat17:9.07		
@@ -186,7 +186,7 @@ Mat17:9	Mat17:9.t17	word	[about	G3588	None
 Mat17:9	Mat17:9.t18	word	this]	G3588	None		
 Mat17:9	Mat17:9.t19	word	vision	G3705	Mat17:9.15		
 Mat17:9	Mat17:9.t20	word	until	G2193	Mat17:9.16		
-Mat17:9	Mat17:9.t21	word	the	G3588			Mat17:9.05+Mat17:9.09+Mat17:9.14+Mat17:9.18+Mat17:9.20
+Mat17:9	Mat17:9.t21	word	the	G3588	Mat17:9.18		
 Mat17:9	Mat17:9.t22	word	Son	G5207	Mat17:9.19		
 Mat17:9	Mat17:9.t23	word	of	G444	Mat17:9.21		
 Mat17:9	Mat17:9.t24	word	Man	G444	Mat17:9.21		
@@ -198,14 +198,14 @@ Mat17:9	Mat17:9.t29	word	[the]	G3498	None
 Mat17:9	Mat17:9.t30	word	dead.”	G3498	Mat17:9.23		
 Mat17:9	Mat17:9.t31	End Text	</span>				
 Mat17:10	Mat17:10.t1	Paragraph Start					
-Mat17:10	Mat17:10.t2	word	The	G3588			Mat17:10.04+Mat17:10.10
+Mat17:10	Mat17:10.t2	word	The	G3588	Mat17:10.04		
 Mat17:10	Mat17:10.t3	word	disciples	G3101	Mat17:10.05		
 Mat17:10	Mat17:10.t4	word	asked	G1905	Mat17:10.02		
 Mat17:10	Mat17:10.t5	word	Him,	G846	Mat17:10.03		
 Mat17:10	Mat17:10.t6	word	“Why	G5101	Mat17:10.08		
 Mat17:10	Mat17:10.t7	word	then	G3767	Mat17:10.09		
 Mat17:10	Mat17:10.t8	word	{do}	G3588	None		
-Mat17:10	Mat17:10.t9	word	the	G3588			Mat17:10.04+Mat17:10.10
+Mat17:10	Mat17:10.t9	word	the	G3588	Mat17:10.10		
 Mat17:10	Mat17:10.t10	word	scribes	G1122	Mat17:10.11		
 Mat17:10	Mat17:10.t11	word	say	G3004	Mat17:10.12		
 Mat17:10	Mat17:10.t12	word	that	G3754	Mat17:10.13		
@@ -254,7 +254,7 @@ Mat17:12	Mat17:12.t24	word	In	G3779	Mat17:12.18
 Mat17:12	Mat17:12.t25	word	the	G3779			Mat17:12.20+Mat17:12.22
 Mat17:12	Mat17:12.t26	word	same	G3779	Mat17:12.18		
 Mat17:12	Mat17:12.t27	word	way,	G3779	Mat17:12.18		
-Mat17:12	Mat17:12.t28	word	the	G3588			Mat17:12.20+Mat17:12.22
+Mat17:12	Mat17:12.t28	word	the	G3588	Mat17:12.20		
 Mat17:12	Mat17:12.t29	word	Son	G5207	Mat17:12.21		
 Mat17:12	Mat17:12.t30	word	of	G444	Mat17:12.23		
 Mat17:12	Mat17:12.t31	word	Man	G444	Mat17:12.23		
@@ -266,7 +266,7 @@ Mat17:12	Mat17:12.t36	word	hands.”	G5259	Mat17:12.26
 Mat17:12	Mat17:12.t37	End Text	</span>				
 Mat17:13	Mat17:13.t1	Paragraph Start					
 Mat17:13	Mat17:13.t2	word	Then	G5119	Mat17:13.01		
-Mat17:13	Mat17:13.t3	word	the	G3588			Mat17:13.03+Mat17:13.08
+Mat17:13	Mat17:13.t3	word	the	G3588	Mat17:13.03		
 Mat17:13	Mat17:13.t4	word	disciples	G3101	Mat17:13.04		
 Mat17:13	Mat17:13.t5	word	understood	G4920	Mat17:13.02		
 Mat17:13	Mat17:13.t6	word	that	G3754	Mat17:13.05		
@@ -277,7 +277,7 @@ Mat17:13	Mat17:13.t10	word	to	G846	Mat17:13.11
 Mat17:13	Mat17:13.t11	word	them	G846	Mat17:13.11		
 Mat17:13	Mat17:13.t12	word	about	G4012	Mat17:13.06		
 Mat17:13	Mat17:13.t13	word	John	G2491	Mat17:13.07		
-Mat17:13	Mat17:13.t14	word	the	G3588			Mat17:13.03+Mat17:13.08
+Mat17:13	Mat17:13.t14	word	the	G3588	Mat17:13.08		
 Mat17:13	Mat17:13.t15	word	Baptist.	G910	Mat17:13.09		
 Mat17:14	Mat17:14.t1	Heading	The Boy with a Demon				
 Mat17:14	Mat17:14.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../mark/9.htm#14|>Mark 9:14–29</a>; <a href =|../luke/9.htm#37|>Luke 9:37–42</a>)</span>				
@@ -286,7 +286,7 @@ Mat17:14	Mat17:14.t4	word	When	G2532	Mat17:14.01
 Mat17:14	Mat17:14.t5	word	they	G2064	Mat17:14.02		
 Mat17:14	Mat17:14.t6	word	came	G2064	Mat17:14.02		
 Mat17:14	Mat17:14.t7	word	to	G4314	Mat17:14.04		
-Mat17:14	Mat17:14.t8	word	the	G3588			Mat17:14.05
+Mat17:14	Mat17:14.t8	word	the	G3588	Mat17:14.05		
 Mat17:14	Mat17:14.t9	word	crowd,	G3793	Mat17:14.06		
 Mat17:14	Mat17:14.t10	word	a	G444			Mat17:14.05
 Mat17:14	Mat17:14.t11	word	man	G444	Mat17:14.09		
@@ -317,11 +317,11 @@ Mat17:15	Mat17:15.t16	word	He	G4098	Mat17:15.15
 Mat17:15	Mat17:15.t17	word	often	G4098	Mat17:15.15		
 Mat17:15	Mat17:15.t18	word	falls	G4098	Mat17:15.15		
 Mat17:15	Mat17:15.t19	word	into	G1519	Mat17:15.16		
-Mat17:15	Mat17:15.t20	word	the	G3588			Mat17:15.06+Mat17:15.17+Mat17:15.22
+Mat17:15	Mat17:15.t20	word	the	G3588	Mat17:15.17		
 Mat17:15	Mat17:15.t21	word	fire	G4442	Mat17:15.18		
 Mat17:15	Mat17:15.t22	word	[or]	G2532	None		
 Mat17:15	Mat17:15.t23	word	into	G1519	Mat17:15.21		
-Mat17:15	Mat17:15.t24	word	the	G3588			Mat17:15.06+Mat17:15.17+Mat17:15.22
+Mat17:15	Mat17:15.t24	word	the	G3588	Mat17:15.22		
 Mat17:15	Mat17:15.t25	word	water.	G5204	Mat17:15.23		
 Mat17:16	Mat17:16.t1	word	I	G4374	Mat17:16.02		
 Mat17:16	Mat17:16.t2	word	brought	G4374	Mat17:16.02		
@@ -390,7 +390,7 @@ Mat17:19	Mat17:19.t1	Heading	The Power of Faith
 Mat17:19	Mat17:19.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../luke/17.htm#5|>Luke 17:5–10</a>)</span>				
 Mat17:19	Mat17:19.t3	Paragraph Start					
 Mat17:19	Mat17:19.t4	word	Afterward	G5119	Mat17:19.01		
-Mat17:19	Mat17:19.t5	word	the	G3588			Mat17:19.03+Mat17:19.05
+Mat17:19	Mat17:19.t5	word	the	G3588	Mat17:19.03		
 Mat17:19	Mat17:19.t6	word	disciples	G3101	Mat17:19.04		
 Mat17:19	Mat17:19.t7	word	came	G4334	Mat17:19.02		
 Mat17:19	Mat17:19.t8	word	to	G2424	Mat17:19.06		
@@ -465,7 +465,7 @@ Mat17:22	Mat17:22.t10	word	Jesus	G2424	Mat17:22.10
 Mat17:22	Mat17:22.t11	word	told	G2036	Mat17:22.07		
 Mat17:22	Mat17:22.t12	word	them,	G846	Mat17:22.08		
 Mat17:22	Mat17:22.t13	Paragraph Start					
-Mat17:22	Mat17:22.t14	word	“The	G3588			Mat17:22.05+Mat17:22.09+Mat17:22.12+Mat17:22.14
+Mat17:22	Mat17:22.t14	word	“The	G3588	Mat17:22.12		
 Mat17:22	Mat17:22.t15	word	Son	G5207	Mat17:22.13		
 Mat17:22	Mat17:22.t16	word	of	G444	Mat17:22.15		
 Mat17:22	Mat17:22.t17	word	Man	G444	Mat17:22.15		
@@ -485,7 +485,7 @@ Mat17:23	Mat17:23.t3	word	kill	G615	Mat17:23.02
 Mat17:23	Mat17:23.t4	word	Him,	G846	Mat17:23.03		
 Mat17:23	Mat17:23.t5	word	and	G2532	Mat17:23.04		
 Mat17:23	Mat17:23.t6	word	on	G3588	Mat17:23.05		
-Mat17:23	Mat17:23.t7	word	the	G3588			Mat17:23.05
+Mat17:23	Mat17:23.t7	word	the	G3588	Mat17:23.05		
 Mat17:23	Mat17:23.t8	word	third	G5154	Mat17:23.06		
 Mat17:23	Mat17:23.t9	word	day	G2250	Mat17:23.07		
 Mat17:23	Mat17:23.t10	word	He	G1453	Mat17:23.08		
@@ -512,7 +512,7 @@ Mat17:24	Mat17:24.t8	word	Capernaum,	G2584	Mat17:24.05
 Mat17:24	Mat17:24.t9	word	the	G3588			Mat17:24.07+Mat17:24.08+Mat17:24.11+Mat17:24.15+Mat17:24.20
 Mat17:24	Mat17:24.t10	word	collectors	G2983	Mat17:24.10		
 Mat17:24	Mat17:24.t11	word	of	G3588	Mat17:24.07		
-Mat17:24	Mat17:24.t12	word	the	G3588			Mat17:24.07+Mat17:24.08+Mat17:24.11+Mat17:24.15+Mat17:24.20
+Mat17:24	Mat17:24.t12	word	the	G3588	Mat17:24.08		
 Mat17:24	Mat17:24.t13	word	two-drachma	G1323	Mat17:24.09		
 Mat17:24	Mat17:24.t14	word	[tax]	G1323	None		
 Mat17:24	Mat17:24.t15	Footnotes	Greek <i>the didrachma</i>; twice in this verse				
@@ -525,7 +525,7 @@ Mat17:24	Mat17:24.t21	word	“{Does}	G4771	None
 Mat17:24	Mat17:24.t22	word	your	G4771	Mat17:24.17		
 Mat17:24	Mat17:24.t23	word	Teacher	G1320	Mat17:24.16		
 Mat17:24	Mat17:24.t24	word	pay	G5055	Mat17:24.19		
-Mat17:24	Mat17:24.t25	word	the	G3588			Mat17:24.07+Mat17:24.08+Mat17:24.11+Mat17:24.15+Mat17:24.20
+Mat17:24	Mat17:24.t25	word	the	G3588	Mat17:24.20		
 Mat17:24	Mat17:24.t26	word	two	G1323	Mat17:24.21		
 Mat17:24	Mat17:24.t27	word	drachmas?”	G1323	Mat17:24.21		
 Mat17:25	Mat17:25.t1	Paragraph Start					
@@ -536,7 +536,7 @@ Mat17:25	Mat17:25.t5	Paragraph Start
 Mat17:25	Mat17:25.t6	word	When	G2532	Mat17:25.04		
 Mat17:25	Mat17:25.t7	word	[Peter]	G2064	None		
 Mat17:25	Mat17:25.t8	word	entered	G2064	Mat17:25.05		
-Mat17:25	Mat17:25.t9	word	the	G3588			Mat17:25.07+Mat17:25.11+Mat17:25.18+Mat17:25.20+Mat17:25.29+Mat17:25.34
+Mat17:25	Mat17:25.t9	word	the	G3588	Mat17:25.07		
 Mat17:25	Mat17:25.t10	word	house,	G3614	Mat17:25.08		
 Mat17:25	Mat17:25.t11	word	Jesus	G2424	Mat17:25.12		
 Mat17:25	Mat17:25.t12	word	preempted	G4399	Mat17:25.09		
@@ -554,10 +554,10 @@ Mat17:25	Mat17:25.t23	Paragraph Start
 Mat17:25	Mat17:25.t24	word	“From	G575	Mat17:25.22		
 Mat17:25	Mat17:25.t25	word	whom	G5101	Mat17:25.23		
 Mat17:25	Mat17:25.t26	word	{do}	G3588	None		
-Mat17:25	Mat17:25.t27	word	the	G3588			Mat17:25.07+Mat17:25.11+Mat17:25.18+Mat17:25.20+Mat17:25.29+Mat17:25.34
+Mat17:25	Mat17:25.t27	word	the	G3588	Mat17:25.18		
 Mat17:25	Mat17:25.t28	word	kings	G935	Mat17:25.19		
 Mat17:25	Mat17:25.t29	word	of	G3588	Mat17:25.18		
-Mat17:25	Mat17:25.t30	word	the	G3588			Mat17:25.07+Mat17:25.11+Mat17:25.18+Mat17:25.20+Mat17:25.29+Mat17:25.34
+Mat17:25	Mat17:25.t30	word	the	G3588	Mat17:25.20		
 Mat17:25	Mat17:25.t31	word	earth	G1093	Mat17:25.21		
 Mat17:25	Mat17:25.t32	word	collect	G2983	Mat17:25.24		
 Mat17:25	Mat17:25.t33	word	customs	G5056	Mat17:25.25		
@@ -578,7 +578,7 @@ Mat17:26	Mat17:26.t4	word	[Peter]	G2036	None
 Mat17:26	Mat17:26.t5	word	answered.	G2036	Mat17:26.01		
 Mat17:26	Mat17:26.t6	Paragraph Start					
 Mat17:26	Mat17:26.t7	word	“Then	G686	Mat17:26.13		
-Mat17:26	Mat17:26.t8	word	the	G3588			Mat17:26.04+Mat17:26.07+Mat17:26.11+Mat17:26.17
+Mat17:26	Mat17:26.t8	word	the	G3588	Mat17:26.17		
 Mat17:26	Mat17:26.t9	word	sons	G5207	Mat17:26.18		
 Mat17:26	Mat17:26.t10	word	are	G1510	Mat17:26.16		
 Mat17:26	Mat17:26.t11	word	exempt,”	G1658	Mat17:26.15		
@@ -598,7 +598,7 @@ Mat17:27	Mat17:27.t8	word	offend	G4624	Mat17:27.04
 Mat17:27	Mat17:27.t9	word	them,	G846	Mat17:27.05		
 Mat17:27	Mat17:27.t10	word	go	G4198	Mat17:27.06		
 Mat17:27	Mat17:27.t11	word	to	G1519	Mat17:27.07		
-Mat17:27	Mat17:27.t12	word	the	G2281			Mat17:27.08+Mat17:27.13+Mat17:27.20
+Mat17:27	Mat17:27.t12	word	the	G2281	Mat17:27.08		
 Mat17:27	Mat17:27.t13	word	sea,	G2281	Mat17:27.09		
 Mat17:27	Mat17:27.t14	word	cast	G906	Mat17:27.10		
 Mat17:27	Mat17:27.t15	word	a	G44			Mat17:27.08+Mat17:27.13+Mat17:27.20

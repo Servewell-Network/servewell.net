@@ -36,7 +36,7 @@ Php2:2	Php2:2.t6	word	by	G5426	Php2:2.08
 Php2:2	Php2:2.t7	word	being	G5426	Php2:2.08		
 Php2:2	Php2:2.t8	word	like-minded,	G5426	Php2:2.08		
 Php2:2	Php2:2.t9	word	having	G2192	Php2:2.12		
-Php2:2	Php2:2.t10	word	the	G3588			Php2:2.03+Php2:2.06+Php2:2.09+Php2:2.14
+Php2:2	Php2:2.t10	word	the	G3588	Php2:2.14		
 Php2:2	Php2:2.t11	word	same	G846	Php2:2.15		
 Php2:2	Php2:2.t12	word	love,	G26	Php2:2.11		
 Php2:2	Php2:2.t13	word	being	G4861	Php2:2.13		
@@ -173,7 +173,7 @@ Php2:9	Php2:9.t10	Paragraph Start
 Php2:9	Php2:9.t11	word	and	G2532	Php2:9.07		
 Php2:9	Php2:9.t12	word	gave	G5483	Php2:9.08		
 Php2:9	Php2:9.t13	word	Him	G846	Php2:9.09		
-Php2:9	Php2:9.t14	word	the	G3588			Php2:9.03+Php2:9.10+Php2:9.12
+Php2:9	Php2:9.t14	word	the	G3588	Php2:9.10		
 Php2:9	Php2:9.t15	word	name	G3686	Php2:9.11		
 Php2:9	Php2:9.t16	word	above	G5228	Php2:9.13		
 Php2:9	Php2:9.t17	word	all	G3956	Php2:9.14		
@@ -181,7 +181,7 @@ Php2:9	Php2:9.t18	word	names,	G3686	Php2:9.15
 Php2:10	Php2:10.t1	Paragraph Start					
 Php2:10	Php2:10.t2	word	that	G2443	Php2:10.01		
 Php2:10	Php2:10.t3	word	at	G1722	Php2:10.02		
-Php2:10	Php2:10.t4	word	the	G3588			Php2:10.03
+Php2:10	Php2:10.t4	word	the	G3588	Php2:10.03		
 Php2:10	Php2:10.t5	word	name	G3686	Php2:10.04		
 Php2:10	Php2:10.t6	word	of	G2424	Php2:10.05		
 Php2:10	Php2:10.t7	word	Jesus	G2424	Php2:10.05		
@@ -348,7 +348,7 @@ Php2:17	Php2:17.t11	word	a	G4689			Php2:17.06+Php2:17.10
 Php2:17	Php2:17.t12	word	drink	G4689	Php2:17.04		
 Php2:17	Php2:17.t13	word	offering	G4689	Php2:17.04		
 Php2:17	Php2:17.t14	word	on	G1909	Php2:17.05		
-Php2:17	Php2:17.t15	word	the	G3588			Php2:17.06+Php2:17.10
+Php2:17	Php2:17.t15	word	the	G3588	Php2:17.06		
 Php2:17	Php2:17.t16	word	sacrifice	G2378	Php2:17.07		
 Php2:17	Php2:17.t17	word	and	G2532	Php2:17.08		
 Php2:17	Php2:17.t18	word	service	G3009	Php2:17.09		
@@ -450,7 +450,7 @@ Php2:22	Php2:22.t17	word	with	G4862	Php2:22.10
 Php2:22	Php2:22.t18	word	me	G1473	Php2:22.11		
 Php2:22	Php2:22.t19	word	to	G1519	Php2:22.13		
 Php2:22	Php2:22.t20	word	[advance]	G1519	None		
-Php2:22	Php2:22.t21	word	the	G3588			Php2:22.01+Php2:22.14
+Php2:22	Php2:22.t21	word	the	G3588	Php2:22.14		
 Php2:22	Php2:22.t22	word	gospel.	G2098	Php2:22.15		
 Php2:23	Php2:23.t1	word	So	G3767	Php2:23.03		
 Php2:23	Php2:23.t2	word	I	G1679	Php2:23.04		
@@ -599,7 +599,7 @@ Php2:30	Php2:30.t2	word	he	G1448	Php2:30.09
 Php2:30	Php2:30.t3	word	nearly	G1448	Php2:30.09		
 Php2:30	Php2:30.t4	word	died	G2288	Php2:30.08		
 Php2:30	Php2:30.t5	word	for	G1223	Php2:30.02		
-Php2:30	Php2:30.t6	word	the	G3588			Php2:30.03+Php2:30.05+Php2:30.11+Php2:30.15+Php2:30.18
+Php2:30	Php2:30.t6	word	the	G3588	Php2:30.03		
 Php2:30	Php2:30.t7	word	work	G2041	Php2:30.04		
 Php2:30	Php2:30.t8	word	of	G5547	Php2:30.06		
 Php2:30	Php2:30.t9	word	Christ,	G5547	Php2:30.06		

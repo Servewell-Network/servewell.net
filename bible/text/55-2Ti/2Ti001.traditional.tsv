@@ -125,7 +125,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti1:6	2Ti1:6.t9	word	fan	G329	2Ti1:6.06		
 2Ti1:6	2Ti1:6.t10	word	into	G329	2Ti1:6.06		
 2Ti1:6	2Ti1:6.t11	word	flame	G329	2Ti1:6.06		
-2Ti1:6	2Ti1:6.t12	word	the	G3588			2Ti1:6.07+2Ti1:6.09+2Ti1:6.16+2Ti1:6.18
+2Ti1:6	2Ti1:6.t12	word	the	G3588	2Ti1:6.07		
 2Ti1:6	2Ti1:6.t13	word	gift	G5486	2Ti1:6.08		
 2Ti1:6	2Ti1:6.t14	word	of	G2316	2Ti1:6.10		
 2Ti1:6	2Ti1:6.t15	word	God,	G2316	2Ti1:6.10		
@@ -134,7 +134,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti1:6	2Ti1:6.t18	word	in	G1722	2Ti1:6.13		
 2Ti1:6	2Ti1:6.t19	word	you	G4771	2Ti1:6.14		
 2Ti1:6	2Ti1:6.t20	word	through	G1223	2Ti1:6.15		
-2Ti1:6	2Ti1:6.t21	word	the	G3588			2Ti1:6.07+2Ti1:6.09+2Ti1:6.16+2Ti1:6.18
+2Ti1:6	2Ti1:6.t21	word	the	G3588	2Ti1:6.16		
 2Ti1:6	2Ti1:6.t22	word	laying	G1936	2Ti1:6.17		
 2Ti1:6	2Ti1:6.t23	word	on	G1936	2Ti1:6.17		
 2Ti1:6	2Ti1:6.t24	word	of	G3588	2Ti1:6.18		
@@ -164,7 +164,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti1:8	2Ti1:8.t5	word	be	G1870	2Ti1:8.03		
 2Ti1:8	2Ti1:8.t6	word	ashamed	G1870	2Ti1:8.03		
 2Ti1:8	2Ti1:8.t7	word	of	G1870	2Ti1:8.03		
-2Ti1:8	2Ti1:8.t8	word	the	G3588			2Ti1:8.04+2Ti1:8.06+2Ti1:8.11+2Ti1:8.16
+2Ti1:8	2Ti1:8.t8	word	the	G3588	2Ti1:8.04		
 2Ti1:8	2Ti1:8.t9	word	testimony	G3142	2Ti1:8.05		
 2Ti1:8	2Ti1:8.t10	word	of	G3588	2Ti1:8.03		
 2Ti1:8	2Ti1:8.t11	word	our	G1473	2Ti1:8.10		
@@ -180,7 +180,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti1:8	2Ti1:8.t21	word	in	G4777	2Ti1:8.15		
 2Ti1:8	2Ti1:8.t22	word	suffering	G4777	2Ti1:8.15		
 2Ti1:8	2Ti1:8.t23	word	for	G3588	2Ti1:8.16		
-2Ti1:8	2Ti1:8.t24	word	the	G3588			2Ti1:8.04+2Ti1:8.06+2Ti1:8.11+2Ti1:8.16
+2Ti1:8	2Ti1:8.t24	word	the	G3588	2Ti1:8.16		
 2Ti1:8	2Ti1:8.t25	word	gospel	G2098	2Ti1:8.17		
 2Ti1:8	2Ti1:8.t26	word	by	G2596	2Ti1:8.18		
 2Ti1:8	2Ti1:8.t27	word	[the]	G1411	None		
@@ -230,7 +230,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti1:10	2Ti1:10.t6	word	[this	G5319	None		
 2Ti1:10	2Ti1:10.t7	word	grace]	G5319	None		
 2Ti1:10	2Ti1:10.t8	word	through	G1223	2Ti1:10.04		
-2Ti1:10	2Ti1:10.t9	word	the	G3588			2Ti1:10.05+2Ti1:10.07+2Ti1:10.14+2Ti1:10.22
+2Ti1:10	2Ti1:10.t9	word	the	G3588	2Ti1:10.05		
 2Ti1:10	2Ti1:10.t10	word	appearing	G2015	2Ti1:10.06		
 2Ti1:10	2Ti1:10.t11	word	of	G1473	2Ti1:10.07		
 2Ti1:10	2Ti1:10.t12	word	our	G1473	2Ti1:10.08		
@@ -250,7 +250,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti1:10	2Ti1:10.t26	word	and	G2532	2Ti1:10.19		
 2Ti1:10	2Ti1:10.t27	word	immortality	G861	2Ti1:10.20		
 2Ti1:10	2Ti1:10.t28	word	through	G1223	2Ti1:10.21		
-2Ti1:10	2Ti1:10.t29	word	the	G3588			2Ti1:10.05+2Ti1:10.07+2Ti1:10.14+2Ti1:10.22
+2Ti1:10	2Ti1:10.t29	word	the	G3588	2Ti1:10.22		
 2Ti1:10	2Ti1:10.t30	word	gospel,	G2098	2Ti1:10.23		
 2Ti1:11	2Ti1:11.t1	word	to	G1519	2Ti1:11.01		
 2Ti1:11	2Ti1:11.t2	word	which	G3739	2Ti1:11.02		
@@ -334,7 +334,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti1:13	2Ti1:13.t25	word	Christ	G5547	2Ti1:13.15		
 2Ti1:13	2Ti1:13.t26	word	Jesus.	G2424	2Ti1:13.16		
 2Ti1:14	2Ti1:14.t1	word	Guard	G5442	2Ti1:14.04		
-2Ti1:14	2Ti1:14.t2	word	the	G3588			2Ti1:14.01+2Ti1:14.08
+2Ti1:14	2Ti1:14.t2	word	the	G3588	2Ti1:14.01		
 2Ti1:14	2Ti1:14.t3	word	treasure	G2570	2Ti1:14.02		
 2Ti1:14	2Ti1:14.t4	word	entrusted	G3866	2Ti1:14.03		
 2Ti1:14	2Ti1:14.t5	word	[to	G3866	None		
@@ -371,7 +371,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti1:15	2Ti1:15.t18	word	Hermogenes.	G2061	2Ti1:15.15		
 2Ti1:16	2Ti1:16.t1	Paragraph Start					
 2Ti1:16	2Ti1:16.t2	word	{May}	G3588	None		
-2Ti1:16	2Ti1:16.t3	word	the	G3588			2Ti1:16.03+2Ti1:16.05+2Ti1:16.13
+2Ti1:16	2Ti1:16.t3	word	the	G3588	2Ti1:16.03		
 2Ti1:16	2Ti1:16.t4	word	Lord	G2962	2Ti1:16.04		
 2Ti1:16	2Ti1:16.t5	word	grant	G1325	2Ti1:16.01		
 2Ti1:16	2Ti1:16.t6	word	mercy	G1656	2Ti1:16.02		
@@ -407,7 +407,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ti1:17	2Ti1:17.t13	word	me.	G1473	2Ti1:17.07		
 2Ti1:18	2Ti1:18.t1	Paragraph Start					
 2Ti1:18	2Ti1:18.t2	word	{May}	G3588	None		
-2Ti1:18	2Ti1:18.t3	word	the	G3588			2Ti1:18.03+2Ti1:18.11
+2Ti1:18	2Ti1:18.t3	word	the	G3588	2Ti1:18.03		
 2Ti1:18	2Ti1:18.t4	word	Lord	G2962	2Ti1:18.04		
 2Ti1:18	2Ti1:18.t5	word	grant	G1325	2Ti1:18.01		
 2Ti1:18	2Ti1:18.t6	word	[Onesiphorus]	G846	None		

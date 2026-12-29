@@ -7,7 +7,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co5:1	2Co5:1.t6	word	know	G1492	2Co5:1.01		
 2Co5:1	2Co5:1.t7	word	that	G3754	2Co5:1.03		
 2Co5:1	2Co5:1.t8	word	if	G1437	2Co5:1.04		
-2Co5:1	2Co5:1.t9	word	the	G3588			2Co5:1.05+2Co5:1.09+2Co5:1.20
+2Co5:1	2Co5:1.t9	word	the	G3588	2Co5:1.05		
 2Co5:1	2Co5:1.t10	word	earthly	G1919	2Co5:1.06		
 2Co5:1	2Co5:1.t11	word	tent	G4636	2Co5:1.10		
 2Co5:1	2Co5:1.t12	word	we	G1473	2Co5:1.15		
@@ -104,7 +104,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co5:5	2Co5:5.t14	word	has	G1325	2Co5:5.11		
 2Co5:5	2Co5:5.t15	word	given	G1325	2Co5:5.11		
 2Co5:5	2Co5:5.t16	word	us	G1473	2Co5:5.04		
-2Co5:5	2Co5:5.t17	word	the	G3588			2Co5:5.01+2Co5:5.09+2Co5:5.13+2Co5:5.15
+2Co5:5	2Co5:5.t17	word	the	G3588	2Co5:5.15		
 2Co5:5	2Co5:5.t18	word	Spirit	G4151	2Co5:5.16		
 2Co5:5	2Co5:5.t19	word	as	G728	2Co5:5.14		
 2Co5:5	2Co5:5.t20	word	a	G728			2Co5:5.01+2Co5:5.09+2Co5:5.13+2Co5:5.15
@@ -130,13 +130,13 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co5:6	2Co5:6.t14	word	at	G1736	2Co5:6.07		
 2Co5:6	2Co5:6.t15	word	home	G1736	2Co5:6.07		
 2Co5:6	2Co5:6.t16	word	in	G1722	2Co5:6.08		
-2Co5:6	2Co5:6.t17	word	the	G3588			2Co5:6.09+2Co5:6.13
+2Co5:6	2Co5:6.t17	word	the	G3588	2Co5:6.09		
 2Co5:6	2Co5:6.t18	word	body,	G4983	2Co5:6.10		
 2Co5:6	2Co5:6.t19	word	we	G1553	2Co5:6.11		
 2Co5:6	2Co5:6.t20	word	are	G1553	2Co5:6.11		
 2Co5:6	2Co5:6.t21	word	away	G1553	2Co5:6.11		
 2Co5:6	2Co5:6.t22	word	from	G575	2Co5:6.12		
-2Co5:6	2Co5:6.t23	word	the	G3588			2Co5:6.09+2Co5:6.13
+2Co5:6	2Co5:6.t23	word	the	G3588	2Co5:6.13		
 2Co5:6	2Co5:6.t24	word	Lord.	G2962	2Co5:6.14		
 2Co5:7	2Co5:7.t1	word	For	G1063	2Co5:7.03		
 2Co5:7	2Co5:7.t2	word	we	G4043	2Co5:7.04		
@@ -157,13 +157,13 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co5:8	2Co5:8.t9	word	be	G1553	2Co5:8.06		
 2Co5:8	2Co5:8.t10	word	away	G1553	2Co5:8.06		
 2Co5:8	2Co5:8.t11	word	from	G1537	2Co5:8.07		
-2Co5:8	2Co5:8.t12	word	the	G3588			2Co5:8.08+2Co5:8.13
+2Co5:8	2Co5:8.t12	word	the	G3588	2Co5:8.08		
 2Co5:8	2Co5:8.t13	word	body	G4983	2Co5:8.09		
 2Co5:8	2Co5:8.t14	word	and	G2532	2Co5:8.10		
 2Co5:8	2Co5:8.t15	word	at	G1736	2Co5:8.11		
 2Co5:8	2Co5:8.t16	word	home	G1736	2Co5:8.11		
 2Co5:8	2Co5:8.t17	word	with	G4314	2Co5:8.12		
-2Co5:8	2Co5:8.t18	word	the	G3588			2Co5:8.08+2Co5:8.13
+2Co5:8	2Co5:8.t18	word	the	G3588	2Co5:8.13		
 2Co5:8	2Co5:8.t19	word	Lord.	G2962	2Co5:8.14		
 2Co5:9	2Co5:9.t1	word	So	G1352	2Co5:9.01		
 2Co5:9	2Co5:9.t2	word	we	G5389	2Co5:9.03		
@@ -189,7 +189,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co5:10	2Co5:10.t4	word	all	G3956	2Co5:10.03		
 2Co5:10	2Co5:10.t5	word	appear	G5319	2Co5:10.05		
 2Co5:10	2Co5:10.t6	word	before	G1715	2Co5:10.07		
-2Co5:10	2Co5:10.t7	word	the	G3588			2Co5:10.01+2Co5:10.08+2Co5:10.10+2Co5:10.15+2Co5:10.17
+2Co5:10	2Co5:10.t7	word	the	G3588	2Co5:10.08		
 2Co5:10	2Co5:10.t8	word	judgment	G968	2Co5:10.09		
 2Co5:10	2Co5:10.t9	word	seat	G968	2Co5:10.09		
 2Co5:10	2Co5:10.t10	word	of	G5547	2Co5:10.11		
@@ -206,7 +206,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co5:10	2Co5:10.t21	word	things	G3739	2Co5:10.15		
 2Co5:10	2Co5:10.t22	word	done	G4238	2Co5:10.15		
 2Co5:10	2Co5:10.t23	word	in	G1223	2Co5:10.16		
-2Co5:10	2Co5:10.t24	word	the	G3588			2Co5:10.01+2Co5:10.08+2Co5:10.10+2Co5:10.15+2Co5:10.17
+2Co5:10	2Co5:10.t24	word	the	G3588	2Co5:10.17		
 2Co5:10	2Co5:10.t25	word	body,	G4983	2Co5:10.18		
 2Co5:10	2Co5:10.t26	word	whether	G1535	2Co5:10.22		
 2Co5:10	2Co5:10.t27	word	good	G18	2Co5:10.23		
@@ -223,7 +223,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co5:11	2Co5:11.t9	word	means]	G3588	None		
 2Co5:11	2Co5:11.t10	word	to	G5401	2Co5:11.09		
 2Co5:11	2Co5:11.t11	word	fear	G5401	2Co5:11.04		
-2Co5:11	2Co5:11.t12	word	the	G3588			2Co5:11.03+2Co5:11.05+2Co5:11.16
+2Co5:11	2Co5:11.t12	word	the	G3588	2Co5:11.05		
 2Co5:11	2Co5:11.t13	word	Lord,	G2962	2Co5:11.06		
 2Co5:11	2Co5:11.t14	word	we	G3982	2Co5:11.08		
 2Co5:11	2Co5:11.t15	word	try	G3982	2Co5:11.08		
@@ -387,7 +387,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co5:17	2Co5:17.t10	word	new	G2537	2Co5:17.06		
 2Co5:17	2Co5:17.t11	word	creation.	G2937	2Co5:17.07		
 2Co5:17	2Co5:17.t12	Footnotes	Or <i>a new creature</i>				
-2Co5:17	2Co5:17.t13	word	The	G3588			2Co5:17.08+2Co5:17.14
+2Co5:17	2Co5:17.t13	word	The	G3588	2Co5:17.08		
 2Co5:17	2Co5:17.t14	word	old	G744	2Co5:17.09		
 2Co5:17	2Co5:17.t15	word	has	G3928	2Co5:17.10		
 2Co5:17	2Co5:17.t16	word	passed	G3928	2Co5:17.10		
@@ -413,7 +413,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co5:18	2Co5:18.t14	word	and	G2532	2Co5:18.14		
 2Co5:18	2Co5:18.t15	word	gave	G1325	2Co5:18.15		
 2Co5:18	2Co5:18.t16	word	us	G1473	2Co5:18.09		
-2Co5:18	2Co5:18.t17	word	the	G3588			2Co5:18.01+2Co5:18.05+2Co5:18.07+2Co5:18.17+2Co5:18.19
+2Co5:18	2Co5:18.t17	word	the	G3588	2Co5:18.17		
 2Co5:18	2Co5:18.t18	word	ministry	G1248	2Co5:18.18		
 2Co5:18	2Co5:18.t19	word	of	G2643	2Co5:18.20		
 2Co5:18	2Co5:18.t20	word	reconciliation:	G2643	2Co5:18.20		
@@ -439,7 +439,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co5:19	2Co5:19.t20	word	committed	G5087	2Co5:19.17		
 2Co5:19	2Co5:19.t21	word	to	G1722	2Co5:19.18		
 2Co5:19	2Co5:19.t22	word	us	G1473	2Co5:19.19		
-2Co5:19	2Co5:19.t23	word	the	G3588			2Co5:19.13+2Co5:19.20+2Co5:19.22
+2Co5:19	2Co5:19.t23	word	the	G3588	2Co5:19.20		
 2Co5:19	2Co5:19.t24	word	message	G3056	2Co5:19.21		
 2Co5:19	2Co5:19.t25	word	of	G2643	2Co5:19.23		
 2Co5:19	2Co5:19.t26	word	reconciliation.	G2643	2Co5:19.23		

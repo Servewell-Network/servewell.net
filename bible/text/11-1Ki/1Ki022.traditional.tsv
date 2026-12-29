@@ -1228,7 +1228,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki22:43	1Ki22:43.t44	word	burned	H6999	1Ki22:43.34		
 1Ki22:43	1Ki22:43.t45	word	incense	H6999	1Ki22:43.34		
 1Ki22:43	1Ki22:43.t46	word	on	H1116	1Ki22:43.25		
-1Ki22:43	1Ki22:43.t47	word	the	H1116			1Ki22:43.17+1Ki22:43.24+1Ki22:43.30
+1Ki22:43	1Ki22:43.t47	word	the	H1116	1Ki22:43.24		
 1Ki22:43	1Ki22:43.t48	word	high	H1116	1Ki22:43.25		
 1Ki22:43	1Ki22:43.t49	word	places.	H1116	1Ki22:43.25		
 1Ki22:44	1Ki22:44.t1	word	Jehoshaphat	H3092	1Ki22:44.3		
@@ -1281,7 +1281,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki22:46	1Ki22:46.t3	word	from	H4480	1Ki22:46.13		
 1Ki22:46	1Ki22:46.t4	word	the	H776	1Ki22:46.15		
 1Ki22:46	1Ki22:46.t5	word	land	H776	1Ki22:46.16		
-1Ki22:46	1Ki22:46.t6	word	the	H3499			1Ki22:46.3+1Ki22:46.15
+1Ki22:46	1Ki22:46.t6	word	the	H3499	1Ki22:46.3		
 1Ki22:46	1Ki22:46.t7	word	male	H6945	1Ki22:46.4		
 1Ki22:46	1Ki22:46.t8	word	shrine	H6945	1Ki22:46.4		
 1Ki22:46	1Ki22:46.t9	word	prostitutes	H6945	1Ki22:46.4		

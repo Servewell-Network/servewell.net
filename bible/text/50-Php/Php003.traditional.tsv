@@ -17,7 +17,7 @@ Php3:1	Php3:1.t15	word	for	G1473	Php3:1.12
 Php3:1	Php3:1.t16	word	me	G1473	Php3:1.12		
 Php3:1	Php3:1.t17	word	to	G1125	Php3:1.10		
 Php3:1	Php3:1.t18	word	write	G1125	Php3:1.10		
-Php3:1	Php3:1.t19	word	the	G3588			Php3:1.01+Php3:1.08
+Php3:1	Php3:1.t19	word	the	G3588	Php3:1.08		
 Php3:1	Php3:1.t20	word	same	G846	Php3:1.09		
 Php3:1	Php3:1.t21	word	things	G846	Php3:1.09		
 Php3:1	Php3:1.t22	word	to	G4771	Php3:1.11		
@@ -43,7 +43,7 @@ Php3:2	Php3:2.t10	word	evil,	G2556	Php3:2.06
 Php3:2	Php3:2.t11	word	those	G3588	Php3:2.09		
 Php3:2	Php3:2.t12	word	mutilators	G2699	Php3:2.10		
 Php3:2	Php3:2.t13	word	of	G2699	Php3:2.10		
-Php3:2	Php3:2.t14	word	the	G2699			Php3:2.02+Php3:2.05+Php3:2.09
+Php3:2	Php3:2.t14	word	the	G2699	Php3:2.09		
 Php3:2	Php3:2.t15	word	flesh!	G2699	Php3:2.10		
 Php3:3	Php3:3.t1	word	For	G1063	Php3:3.02		
 Php3:3	Php3:3.t2	word	[it	G1473	None		
@@ -51,7 +51,7 @@ Php3:3	Php3:3.t3	word	is]	G1473	None
 Php3:3	Php3:3.t4	word	we	G1473	Php3:3.01		
 Php3:3	Php3:3.t5	word	[who]	G1510	None		
 Php3:3	Php3:3.t6	word	are	G1510	Php3:3.03		
-Php3:3	Php3:3.t7	word	the	G3588			Php3:3.04+Php3:3.06
+Php3:3	Php3:3.t7	word	the	G3588	Php3:3.04		
 Php3:3	Php3:3.t8	word	circumcision,	G4061	Php3:3.05		
 Php3:3	Php3:3.t9	word	we	G3588	Php3:3.01		
 Php3:3	Php3:3.t10	word	who	G3588	Php3:3.04		
@@ -126,7 +126,7 @@ Php3:6	Php3:6.t1	word	as	G2596	Php3:6.01
 Php3:6	Php3:6.t2	word	to	G2596	Php3:6.01		
 Php3:6	Php3:6.t3	word	zeal,	G2205	Php3:6.02		
 Php3:6	Php3:6.t4	word	persecuting	G1377	Php3:6.03		
-Php3:6	Php3:6.t5	word	the	G3588			Php3:6.04+Php3:6.08
+Php3:6	Php3:6.t5	word	the	G3588	Php3:6.04		
 Php3:6	Php3:6.t6	word	church;	G1577	Php3:6.05		
 Php3:6	Php3:6.t7	word	as	G2596	Php3:6.06		
 Php3:6	Php3:6.t8	word	to	G2596	Php3:6.06		
@@ -162,7 +162,7 @@ Php3:8	Php3:8.t8	word	as	G1510	Php3:8.09
 Php3:8	Php3:8.t9	word	loss	G2209	Php3:8.06		
 Php3:8	Php3:8.t10	word	compared	G1223	Php3:8.08		
 Php3:8	Php3:8.t11	word	to	G1223	Php3:8.08		
-Php3:8	Php3:8.t12	word	the	G3588			Php3:8.09+Php3:8.11+Php3:8.15+Php3:8.20
+Php3:8	Php3:8.t12	word	the	G3588	Php3:8.09		
 Php3:8	Php3:8.t13	word	surpassing	G5242	Php3:8.10		
 Php3:8	Php3:8.t14	word	excellence	G5242	Php3:8.10		
 Php3:8	Php3:8.t15	word	of	G3588	Php3:8.13		
@@ -225,13 +225,13 @@ Php3:10	Php3:10.t4	word	to	G1097	Php3:10.02
 Php3:10	Php3:10.t5	word	know	G1097	Php3:10.02		
 Php3:10	Php3:10.t6	word	[Christ]	G846	None		
 Php3:10	Php3:10.t7	word	and	G2532	Php3:10.04		
-Php3:10	Php3:10.t8	word	the	G3588			Php3:10.01+Php3:10.05+Php3:10.07+Php3:10.11+Php3:10.13+Php3:10.17
+Php3:10	Php3:10.t8	word	the	G3588	Php3:10.05		
 Php3:10	Php3:10.t9	word	power	G1411	Php3:10.06		
 Php3:10	Php3:10.t10	word	of	G3588	Php3:10.07		
 Php3:10	Php3:10.t11	word	His	G846	Php3:10.09		
 Php3:10	Php3:10.t12	word	resurrection	G386	Php3:10.08		
 Php3:10	Php3:10.t13	word	and	G2532	Php3:10.10		
-Php3:10	Php3:10.t14	word	the	G3588			Php3:10.01+Php3:10.05+Php3:10.07+Php3:10.11+Php3:10.13+Php3:10.17
+Php3:10	Php3:10.t14	word	the	G3588	Php3:10.11		
 Php3:10	Php3:10.t15	word	fellowship	G2842	Php3:10.12		
 Php3:10	Php3:10.t16	word	of	G3588	Php3:10.13		
 Php3:10	Php3:10.t17	word	His	G846	Php3:10.15		
@@ -249,7 +249,7 @@ Php3:11	Php3:11.t3	word	somehow,	G4459	Php3:11.02
 Php3:11	Php3:11.t4	word	to	G2658	Php3:11.03		
 Php3:11	Php3:11.t5	word	attain	G2658	Php3:11.03		
 Php3:11	Php3:11.t6	word	to	G1519	Php3:11.04		
-Php3:11	Php3:11.t7	word	the	G3588			Php3:11.05+Php3:11.07
+Php3:11	Php3:11.t7	word	the	G3588	Php3:11.05		
 Php3:11	Php3:11.t8	word	resurrection	G1815	Php3:11.06		
 Php3:11	Php3:11.t9	word	from	G1537	Php3:11.08		
 Php3:11	Php3:11.t10	word	[the]	G3498	None		
@@ -323,7 +323,7 @@ Php3:14	Php3:14.t5	word	[the]	G4649	None
 Php3:14	Php3:14.t6	word	goal	G4649	Php3:14.02		
 Php3:14	Php3:14.t7	word	to	G1519	Php3:14.04		
 Php3:14	Php3:14.t8	word	[win]	G1519	None		
-Php3:14	Php3:14.t9	word	the	G3588			Php3:14.05+Php3:14.07+Php3:14.10
+Php3:14	Php3:14.t9	word	the	G3588	Php3:14.05		
 Php3:14	Php3:14.t10	word	prize	G1017	Php3:14.06		
 Php3:14	Php3:14.t11	word	of	G3588	Php3:14.05		
 Php3:14	Php3:14.t12	word	God’s	G2316	Php3:14.11		
@@ -416,7 +416,7 @@ Php3:18	Php3:18.t17	word	live	G4043	Php3:18.03
 Php3:18	Php3:18.t18	word	[as]	G2190	None		
 Php3:18	Php3:18.t19	word	enemies	G2190	Php3:18.14		
 Php3:18	Php3:18.t20	word	of	G3588	Php3:18.15		
-Php3:18	Php3:18.t21	word	the	G3588			Php3:18.13+Php3:18.15+Php3:18.17
+Php3:18	Php3:18.t21	word	the	G3588	Php3:18.15		
 Php3:18	Php3:18.t22	word	cross	G4716	Php3:18.16		
 Php3:18	Php3:18.t23	word	of	G5547	Php3:18.18		
 Php3:18	Php3:18.t24	word	Christ.	G5547	Php3:18.18		
@@ -464,7 +464,7 @@ Php3:20	Php3:20.t18	word	Jesus	G2424	Php3:20.14
 Php3:20	Php3:20.t19	word	Christ,	G5547	Php3:20.15		
 Php3:21	Php3:21.t1	word	who,	G3739	Php3:21.01		
 Php3:21	Php3:21.t2	word	by	G2596	Php3:21.18		
-Php3:21	Php3:21.t3	word	the	G3588			Php3:21.03+Php3:21.05+Php3:21.09+Php3:21.13+Php3:21.15+Php3:21.19+Php3:21.21+Php3:21.27
+Php3:21	Php3:21.t3	word	the	G3588	Php3:21.19		
 Php3:21	Php3:21.t4	word	power	G1753	Php3:21.20		
 Php3:21	Php3:21.t5	word	that	G1410	Php3:21.22		
 Php3:21	Php3:21.t6	word	enables	G1410	Php3:21.22		

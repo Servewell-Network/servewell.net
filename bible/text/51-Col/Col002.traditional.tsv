@@ -56,7 +56,7 @@ Col2:2	Col2:2.t22	word	that	G1519	Col2:2.18
 Col2:2	Col2:2.t23	word	they	G1922	Col2:2.19		
 Col2:2	Col2:2.t24	word	may	G1922	Col2:2.19		
 Col2:2	Col2:2.t25	word	know	G1922	Col2:2.19		
-Col2:2	Col2:2.t26	word	the	G3588			Col2:2.03+Col2:2.12+Col2:2.14+Col2:2.16+Col2:2.20+Col2:2.22+Col2:2.27
+Col2:2	Col2:2.t26	word	the	G3588	Col2:2.20		
 Col2:2	Col2:2.t27	word	mystery	G3466	Col2:2.21		
 Col2:2	Col2:2.t28	word	of	G2316	Col2:2.23		
 Col2:2	Col2:2.t29	word	God,	G2316	Col2:2.23		
@@ -68,7 +68,7 @@ Col2:3	Col2:3.t2	word	whom	G3739	Col2:3.02
 Col2:3	Col2:3.t3	word	are	G1510	Col2:3.03		
 Col2:3	Col2:3.t4	word	hidden	G614	Col2:3.12		
 Col2:3	Col2:3.t5	word	all	G3956	Col2:3.04		
-Col2:3	Col2:3.t6	word	the	G3588			Col2:3.05+Col2:3.07+Col2:3.10
+Col2:3	Col2:3.t6	word	the	G3588	Col2:3.05		
 Col2:3	Col2:3.t7	word	treasures	G2344	Col2:3.06		
 Col2:3	Col2:3.t8	word	of	G4678	Col2:3.08		
 Col2:3	Col2:3.t9	word	wisdom	G4678	Col2:3.08		
@@ -143,7 +143,7 @@ Col2:7	Col2:7.t5	word	in	G1722	Col2:7.04
 Col2:7	Col2:7.t6	word	Him,	G846	Col2:7.05		
 Col2:7	Col2:7.t7	word	established	G950	Col2:7.07		
 Col2:7	Col2:7.t8	word	in	G950	Col2:7.07		
-Col2:7	Col2:7.t9	word	the	G3588			Col2:7.09
+Col2:7	Col2:7.t9	word	the	G3588	Col2:7.09		
 Col2:7	Col2:7.t10	word	faith	G4102	Col2:7.10		
 Col2:7	Col2:7.t11	word	as	G2531	Col2:7.11		
 Col2:7	Col2:7.t12	word	you	G1321	Col2:7.12		
@@ -175,11 +175,11 @@ Col2:8	Col2:8.t19	word	on	G2596	Col2:8.14
 Col2:8	Col2:8.t20	word	human	G444	Col2:8.18		
 Col2:8	Col2:8.t21	word	tradition	G3862	Col2:8.16		
 Col2:8	Col2:8.t22	word	[and]	G2596	None		
-Col2:8	Col2:8.t23	word	the	G3588			Col2:8.06+Col2:8.09+Col2:8.15+Col2:8.17+Col2:8.20+Col2:8.22
+Col2:8	Col2:8.t23	word	the	G3588	Col2:8.20		
 Col2:8	Col2:8.t24	word	spiritual	G4747	Col2:8.21		
 Col2:8	Col2:8.t25	word	forces	G4747	Col2:8.21		
 Col2:8	Col2:8.t26	word	of	G3588	Col2:8.22		
-Col2:8	Col2:8.t27	word	the	G3588			Col2:8.06+Col2:8.09+Col2:8.15+Col2:8.17+Col2:8.20+Col2:8.22
+Col2:8	Col2:8.t27	word	the	G3588	Col2:8.22		
 Col2:8	Col2:8.t28	word	world	G2889	Col2:8.23		
 Col2:8	Col2:8.t29	word	rather	G3756	Col2:8.25		
 Col2:8	Col2:8.t30	word	than	G3756	Col2:8.25		
@@ -189,10 +189,10 @@ Col2:9	Col2:9.t1	word	For	G3754	Col2:9.01
 Col2:9	Col2:9.t2	word	in	G1722	Col2:9.02		
 Col2:9	Col2:9.t3	word	[Christ]	G846	None		
 Col2:9	Col2:9.t4	word	all	G3956	Col2:9.05		
-Col2:9	Col2:9.t5	word	the	G3588			Col2:9.06+Col2:9.08
+Col2:9	Col2:9.t5	word	the	G3588	Col2:9.06		
 Col2:9	Col2:9.t6	word	fullness	G4138	Col2:9.07		
 Col2:9	Col2:9.t7	word	of	G3588	Col2:9.08		
-Col2:9	Col2:9.t8	word	the	G3588			Col2:9.06+Col2:9.08
+Col2:9	Col2:9.t8	word	the	G3588	Col2:9.08		
 Col2:9	Col2:9.t9	word	Deity	G2320	Col2:9.09		
 Col2:9	Col2:9.t10	word	dwells	G2730	Col2:9.04		
 Col2:9	Col2:9.t11	word	in	G4985	Col2:9.10		
@@ -208,7 +208,7 @@ Col2:10	Col2:10.t7	word	in	G1722	Col2:10.03
 Col2:10	Col2:10.t8	word	[Christ],	G846	None		
 Col2:10	Col2:10.t9	word	who	G3739	Col2:10.06		
 Col2:10	Col2:10.t10	word	is	G1510	Col2:10.07		
-Col2:10	Col2:10.t11	word	the	G3588			Col2:10.08
+Col2:10	Col2:10.t11	word	the	G3588	Col2:10.08		
 Col2:10	Col2:10.t12	word	head	G2776	Col2:10.09		
 Col2:10	Col2:10.t13	word	over	G3956	Col2:10.10		
 Col2:10	Col2:10.t14	word	every	G3956	Col2:10.10		
@@ -223,7 +223,7 @@ Col2:11	Col2:11.t5	word	were	G4059	Col2:11.04
 Col2:11	Col2:11.t6	word	also	G4059	Col2:11.04		
 Col2:11	Col2:11.t7	word	circumcised,	G4059	Col2:11.04		
 Col2:11	Col2:11.t8	word	in	G1722	Col2:11.07		
-Col2:11	Col2:11.t9	word	the	G3588			Col2:11.08+Col2:11.10+Col2:11.12+Col2:11.14+Col2:11.17+Col2:11.19
+Col2:11	Col2:11.t9	word	the	G3588	Col2:11.08		
 Col2:11	Col2:11.t10	word	putting	G555	Col2:11.09		
 Col2:11	Col2:11.t11	word	off	G555	Col2:11.09		
 Col2:11	Col2:11.t12	word	of	G3588	Col2:11.10		
@@ -259,7 +259,7 @@ Col2:12	Col2:12.t14	word	through	G1223	Col2:12.10
 Col2:12	Col2:12.t15	word	[your]	G3588	None		
 Col2:12	Col2:12.t16	word	faith	G4102	Col2:12.12		
 Col2:12	Col2:12.t17	word	in	G3588	Col2:12.06		
-Col2:12	Col2:12.t18	word	the	G3588			Col2:12.04+Col2:12.11+Col2:12.13+Col2:12.15+Col2:12.17+Col2:12.21
+Col2:12	Col2:12.t18	word	the	G3588	Col2:12.13		
 Col2:12	Col2:12.t19	word	power	G1753	Col2:12.14		
 Col2:12	Col2:12.t20	word	of	G2316	Col2:12.16		
 Col2:12	Col2:12.t21	word	God,	G2316	Col2:12.16		
@@ -267,7 +267,7 @@ Col2:12	Col2:12.t22	word	who	G3588	Col2:12.17
 Col2:12	Col2:12.t23	word	raised	G1453	Col2:12.18		
 Col2:12	Col2:12.t24	word	Him	G846	Col2:12.19		
 Col2:12	Col2:12.t25	word	from	G1537	Col2:12.20		
-Col2:12	Col2:12.t26	word	the	G3498			Col2:12.04+Col2:12.11+Col2:12.13+Col2:12.15+Col2:12.17+Col2:12.21
+Col2:12	Col2:12.t26	word	the	G3498	Col2:12.21		
 Col2:12	Col2:12.t27	word	dead.	G3498	Col2:12.22		
 Col2:13	Col2:13.t1	Paragraph Start					
 Col2:13	Col2:13.t2	word	[When]	G2532	None		
@@ -279,7 +279,7 @@ Col2:13	Col2:13.t7	word	[your]	G3588	None
 Col2:13	Col2:13.t8	word	trespasses	G3900	Col2:13.07		
 Col2:13	Col2:13.t9	word	and	G2532	Col2:13.08		
 Col2:13	Col2:13.t10	word	in	G3588	Col2:13.09		
-Col2:13	Col2:13.t11	word	the	G3588			Col2:13.06+Col2:13.09+Col2:13.11+Col2:13.21
+Col2:13	Col2:13.t11	word	the	G3588	Col2:13.09		
 Col2:13	Col2:13.t12	word	uncircumcision	G203	Col2:13.10		
 Col2:13	Col2:13.t13	word	of	G4771	Col2:13.13		
 Col2:13	Col2:13.t14	word	your	G4771	Col2:13.13		
@@ -305,7 +305,7 @@ Col2:14	Col2:14.t5	word	ascribed	G5498	Col2:14.05
 Col2:14	Col2:14.t6	word	to	G2596	Col2:14.03		
 Col2:14	Col2:14.t7	word	us	G1473	Col2:14.04		
 Col2:14	Col2:14.t8	word	in	G3588	Col2:14.06		
-Col2:14	Col2:14.t9	word	the	G3588			Col2:14.02+Col2:14.06+Col2:14.16+Col2:14.20
+Col2:14	Col2:14.t9	word	the	G3588	Col2:14.06		
 Col2:14	Col2:14.t10	word	decrees	G1378	Col2:14.07		
 Col2:14	Col2:14.t11	word	that	G3739	Col2:14.08		
 Col2:14	Col2:14.t12	word	stood	G1510	Col2:14.09		
@@ -318,12 +318,12 @@ Col2:14	Col2:14.t18	word	away,	G1537	Col2:14.15
 Col2:14	Col2:14.t19	word	nailing	G4338	Col2:14.18		
 Col2:14	Col2:14.t20	word	it	G846	Col2:14.19		
 Col2:14	Col2:14.t21	word	to	G3588	Col2:14.20		
-Col2:14	Col2:14.t22	word	the	G3588			Col2:14.02+Col2:14.06+Col2:14.16+Col2:14.20
+Col2:14	Col2:14.t22	word	the	G3588	Col2:14.20		
 Col2:14	Col2:14.t23	word	cross!	G4716	Col2:14.21		
 Col2:15	Col2:15.t1	word	[And]	G554	None		
 Col2:15	Col2:15.t2	word	having	G554	Col2:15.01		
 Col2:15	Col2:15.t3	word	disarmed	G554	Col2:15.01		
-Col2:15	Col2:15.t4	word	the	G3588			Col2:15.02+Col2:15.05
+Col2:15	Col2:15.t4	word	the	G3588	Col2:15.02		
 Col2:15	Col2:15.t5	word	powers	G746	Col2:15.03		
 Col2:15	Col2:15.t6	word	and	G2532	Col2:15.04		
 Col2:15	Col2:15.t7	word	authorities,	G1849	Col2:15.06		
@@ -424,7 +424,7 @@ Col2:19	Col2:19.t2	word	has	G2902	Col2:19.03
 Col2:19	Col2:19.t3	word	lost	G2902	Col2:19.03		
 Col2:19	Col2:19.t4	word	connection	G2902	Col2:19.03		
 Col2:19	Col2:19.t5	word	to	G3588	Col2:19.04		
-Col2:19	Col2:19.t6	word	the	G3588			Col2:19.04+Col2:19.09+Col2:19.12+Col2:19.20+Col2:19.22
+Col2:19	Col2:19.t6	word	the	G3588	Col2:19.04		
 Col2:19	Col2:19.t7	word	head,	G2776	Col2:19.05		
 Col2:19	Col2:19.t8	word	from	G1537	Col2:19.06		
 Col2:19	Col2:19.t9	word	whom	G3739	Col2:19.07		
@@ -455,11 +455,11 @@ Col2:20	Col2:20.t5	word	died	G599	Col2:20.03
 Col2:20	Col2:20.t6	word	with	G4862	Col2:20.04		
 Col2:20	Col2:20.t7	word	Christ	G5547	Col2:20.06		
 Col2:20	Col2:20.t8	word	to	G575	Col2:20.17		
-Col2:20	Col2:20.t9	word	the	G3588			Col2:20.05+Col2:20.08+Col2:20.10
+Col2:20	Col2:20.t9	word	the	G3588	Col2:20.08		
 Col2:20	Col2:20.t10	word	spiritual	G4747	Col2:20.09		
 Col2:20	Col2:20.t11	word	forces	G4747	Col2:20.09		
 Col2:20	Col2:20.t12	word	of	G3588	Col2:20.08		
-Col2:20	Col2:20.t13	word	the	G3588			Col2:20.05+Col2:20.08+Col2:20.10
+Col2:20	Col2:20.t13	word	the	G3588	Col2:20.10		
 Col2:20	Col2:20.t14	word	world,	G2889	Col2:20.11		
 Col2:20	Col2:20.t15	word	why,	G5101	Col2:20.12		
 Col2:20	Col2:20.t16	word	as	G5613	Col2:20.13		
@@ -533,5 +533,5 @@ Col2:23	Col2:23.t29	word	against	G4314	Col2:23.18
 Col2:23	Col2:23.t30	word	[the]	G4140	None		
 Col2:23	Col2:23.t31	word	indulgence	G4140	Col2:23.19		
 Col2:23	Col2:23.t32	word	of	G3588	Col2:23.20		
-Col2:23	Col2:23.t33	word	the	G3588			Col2:23.20
+Col2:23	Col2:23.t33	word	the	G3588	Col2:23.20		
 Col2:23	Col2:23.t34	word	flesh.	G4561	Col2:23.21		

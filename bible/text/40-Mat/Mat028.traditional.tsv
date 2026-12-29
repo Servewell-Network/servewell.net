@@ -18,13 +18,13 @@ Mat28:1	Mat28:1.t16	Footnotes	Literally <i>Now after the Sabbaths, it being dawn
 Mat28:1	Mat28:1.t17	word	Mary	G3137	Mat28:1.10		
 Mat28:1	Mat28:1.t18	word	Magdalene	G3094	Mat28:1.12		
 Mat28:1	Mat28:1.t19	word	and	G2532	Mat28:1.13		
-Mat28:1	Mat28:1.t20	word	the	G3588			Mat28:1.04+Mat28:1.11+Mat28:1.14+Mat28:1.18
+Mat28:1	Mat28:1.t20	word	the	G3588	Mat28:1.14		
 Mat28:1	Mat28:1.t21	word	other	G243	Mat28:1.15		
 Mat28:1	Mat28:1.t22	word	Mary	G3137	Mat28:1.16		
 Mat28:1	Mat28:1.t23	word	went	G2064	Mat28:1.09		
 Mat28:1	Mat28:1.t24	word	to	G2334	Mat28:1.17		
 Mat28:1	Mat28:1.t25	word	see	G2334	Mat28:1.17		
-Mat28:1	Mat28:1.t26	word	the	G3588			Mat28:1.04+Mat28:1.11+Mat28:1.14+Mat28:1.18
+Mat28:1	Mat28:1.t26	word	the	G3588	Mat28:1.18		
 Mat28:1	Mat28:1.t27	word	tomb.	G5028	Mat28:1.19		
 Mat28:2	Mat28:2.t1	Paragraph Start					
 Mat28:2	Mat28:2.t2	word	Suddenly	G2400	Mat28:2.02		
@@ -44,7 +44,7 @@ Mat28:2	Mat28:2.t15	word	from	G1537	Mat28:2.10
 Mat28:2	Mat28:2.t16	word	heaven,	G3772	Mat28:2.11		
 Mat28:2	Mat28:2.t17	word	rolled	G617	Mat28:2.14		
 Mat28:2	Mat28:2.t18	word	away	G617	Mat28:2.14		
-Mat28:2	Mat28:2.t19	word	the	G3588			Mat28:2.15+Mat28:2.18
+Mat28:2	Mat28:2.t19	word	the	G3588	Mat28:2.15		
 Mat28:2	Mat28:2.t20	word	stone,	G3037	Mat28:2.16		
 Mat28:2	Mat28:2.t21	word	and	G2532	Mat28:2.20		
 Mat28:2	Mat28:2.t22	word	sat	G2521	Mat28:2.21		
@@ -62,7 +62,7 @@ Mat28:3	Mat28:3.t9	word	[were]	G1742	None
 Mat28:3	Mat28:3.t10	word	white	G3022	Mat28:3.12		
 Mat28:3	Mat28:3.t11	word	as	G5613	Mat28:3.13		
 Mat28:3	Mat28:3.t12	word	snow.	G5510	Mat28:3.14		
-Mat28:4	Mat28:4.t1	word	The	G3588			Mat28:4.03+Mat28:4.07
+Mat28:4	Mat28:4.t1	word	The	G3588	Mat28:4.07		
 Mat28:4	Mat28:4.t2	word	guards	G5083	Mat28:4.08		
 Mat28:4	Mat28:4.t3	word	trembled	G4579	Mat28:4.06		
 Mat28:4	Mat28:4.t4	word	in	G575	Mat28:4.01		
@@ -76,11 +76,11 @@ Mat28:4	Mat28:4.t11	word	dead	G3498	Mat28:4.12
 Mat28:4	Mat28:4.t12	word	[men].	G3498	None		
 Mat28:5	Mat28:5.t1	Paragraph Start					
 Mat28:5	Mat28:5.t2	word	But	G1161	Mat28:5.02		
-Mat28:5	Mat28:5.t3	word	the	G3588			Mat28:5.03+Mat28:5.06+Mat28:5.15
+Mat28:5	Mat28:5.t3	word	the	G3588	Mat28:5.03		
 Mat28:5	Mat28:5.t4	word	angel	G32	Mat28:5.04		
 Mat28:5	Mat28:5.t5	word	said	G2036	Mat28:5.05		
 Mat28:5	Mat28:5.t6	word	to	G3588	Mat28:5.06		
-Mat28:5	Mat28:5.t7	word	the	G3588			Mat28:5.03+Mat28:5.06+Mat28:5.15
+Mat28:5	Mat28:5.t7	word	the	G3588	Mat28:5.06		
 Mat28:5	Mat28:5.t8	word	women,	G1135	Mat28:5.07		
 Mat28:5	Mat28:5.t9	word	“{Do}	G3361	None		
 Mat28:5	Mat28:5.t10	word	not	G3361	Mat28:5.08		
@@ -111,7 +111,7 @@ Mat28:6	Mat28:6.t10	word	He	G2036	Mat28:6.07
 Mat28:6	Mat28:6.t11	word	said!	G2036	Mat28:6.07		
 Mat28:6	Mat28:6.t12	word	Come,	G1205	Mat28:6.08		
 Mat28:6	Mat28:6.t13	word	see	G3708	Mat28:6.09		
-Mat28:6	Mat28:6.t14	word	the	G3588			Mat28:6.10+Mat28:6.14
+Mat28:6	Mat28:6.t14	word	the	G3588	Mat28:6.10		
 Mat28:6	Mat28:6.t15	word	place	G5117	Mat28:6.11		
 Mat28:6	Mat28:6.t16	word	where	G3699	Mat28:6.12		
 Mat28:6	Mat28:6.t17	word	He	G2749	Mat28:6.13		
@@ -128,7 +128,7 @@ Mat28:7	Mat28:7.t8	word	‘He	G1453	Mat28:7.09
 Mat28:7	Mat28:7.t9	word	has	G1453	Mat28:7.09		
 Mat28:7	Mat28:7.t10	word	risen	G1453	Mat28:7.09		
 Mat28:7	Mat28:7.t11	word	from	G575	Mat28:7.10		
-Mat28:7	Mat28:7.t12	word	the	G3588			Mat28:7.05+Mat28:7.11+Mat28:7.18
+Mat28:7	Mat28:7.t12	word	the	G3588	Mat28:7.11		
 Mat28:7	Mat28:7.t13	word	dead	G3498	Mat28:7.12		
 Mat28:7	Mat28:7.t14	word	and	G2532	Mat28:7.13		
 Mat28:7	Mat28:7.t15	word	is	G4254	Mat28:7.15		
@@ -154,7 +154,7 @@ Mat28:8	Mat28:8.t3	word	they	G565	Mat28:8.02
 Mat28:8	Mat28:8.t4	word	hurried	G565	Mat28:8.02		
 Mat28:8	Mat28:8.t5	word	away	G565	Mat28:8.02		
 Mat28:8	Mat28:8.t6	word	from	G575	Mat28:8.04		
-Mat28:8	Mat28:8.t7	word	the	G3588			Mat28:8.05+Mat28:8.14
+Mat28:8	Mat28:8.t7	word	the	G3588	Mat28:8.05		
 Mat28:8	Mat28:8.t8	word	tomb	G3419	Mat28:8.06		
 Mat28:8	Mat28:8.t9	word	in	G3326	Mat28:8.07		
 Mat28:8	Mat28:8.t10	word	fear	G5401	Mat28:8.08		
@@ -222,16 +222,16 @@ Mat28:11	Mat28:11.t8	word	their	G4198	Mat28:11.01
 Mat28:11	Mat28:11.t9	word	way,	G4198	Mat28:11.01		
 Mat28:11	Mat28:11.t10	word	some	G5100	Mat28:11.05		
 Mat28:11	Mat28:11.t11	word	of	G3588	Mat28:11.06		
-Mat28:11	Mat28:11.t12	word	the	G3588			Mat28:11.06+Mat28:11.10+Mat28:11.13+Mat28:11.16
+Mat28:11	Mat28:11.t12	word	the	G3588	Mat28:11.06		
 Mat28:11	Mat28:11.t13	word	guards	G2892	Mat28:11.07		
 Mat28:11	Mat28:11.t14	word	went	G2064	Mat28:11.08		
 Mat28:11	Mat28:11.t15	word	into	G1519	Mat28:11.09		
-Mat28:11	Mat28:11.t16	word	the	G3588			Mat28:11.06+Mat28:11.10+Mat28:11.13+Mat28:11.16
+Mat28:11	Mat28:11.t16	word	the	G3588	Mat28:11.10		
 Mat28:11	Mat28:11.t17	word	city	G4172	Mat28:11.11		
 Mat28:11	Mat28:11.t18	word	[and]	G518	None		
 Mat28:11	Mat28:11.t19	word	reported	G518	Mat28:11.12		
 Mat28:11	Mat28:11.t20	word	to	G3588	Mat28:11.13		
-Mat28:11	Mat28:11.t21	word	the	G3588			Mat28:11.06+Mat28:11.10+Mat28:11.13+Mat28:11.16
+Mat28:11	Mat28:11.t21	word	the	G3588	Mat28:11.13		
 Mat28:11	Mat28:11.t22	word	chief	G749	Mat28:11.14		
 Mat28:11	Mat28:11.t23	word	priests	G749	Mat28:11.14		
 Mat28:11	Mat28:11.t24	word	all	G537	Mat28:11.15		
@@ -246,7 +246,7 @@ Mat28:12	Mat28:12.t5	word	priests]	G4863	None
 Mat28:12	Mat28:12.t6	word	had	G4863	Mat28:12.02		
 Mat28:12	Mat28:12.t7	word	met	G4863	Mat28:12.02		
 Mat28:12	Mat28:12.t8	word	with	G3326	Mat28:12.03		
-Mat28:12	Mat28:12.t9	word	the	G3588			Mat28:12.04+Mat28:12.12
+Mat28:12	Mat28:12.t9	word	the	G3588	Mat28:12.04		
 Mat28:12	Mat28:12.t10	word	elders	G4245	Mat28:12.05		
 Mat28:12	Mat28:12.t11	word	and	G5037	Mat28:12.07		
 Mat28:12	Mat28:12.t12	word	formed	G2983	Mat28:12.08		
@@ -254,7 +254,7 @@ Mat28:12	Mat28:12.t13	word	a	G2983			Mat28:12.04+Mat28:12.12
 Mat28:12	Mat28:12.t14	word	plan,	G2983	Mat28:12.08		
 Mat28:12	Mat28:12.t15	word	they	G1325	Mat28:12.11		
 Mat28:12	Mat28:12.t16	word	gave	G1325	Mat28:12.11		
-Mat28:12	Mat28:12.t17	word	the	G3588			Mat28:12.04+Mat28:12.12
+Mat28:12	Mat28:12.t17	word	the	G3588	Mat28:12.12		
 Mat28:12	Mat28:12.t18	word	soldiers	G4757	Mat28:12.13		
 Mat28:12	Mat28:12.t19	word	a	G2425			Mat28:12.04+Mat28:12.12
 Mat28:12	Mat28:12.t20	word	large	G2425	Mat28:12.10		
@@ -285,7 +285,7 @@ Mat28:14	Mat28:14.t1	word	If	G1437	Mat28:14.02
 Mat28:14	Mat28:14.t2	word	this	G3778	Mat28:14.04		
 Mat28:14	Mat28:14.t3	word	[report]	G3778	None		
 Mat28:14	Mat28:14.t4	word	reaches	G191	Mat28:14.03		
-Mat28:14	Mat28:14.t5	word	the	G3588			Mat28:14.06
+Mat28:14	Mat28:14.t5	word	the	G3588	Mat28:14.06		
 Mat28:14	Mat28:14.t6	word	governor,	G2232	Mat28:14.07		
 Mat28:14	Mat28:14.t7	word	we	G1473	Mat28:14.08		
 Mat28:14	Mat28:14.t8	word	will	G3982	Mat28:14.09		
@@ -302,7 +302,7 @@ Mat28:15	Mat28:15.t2	word	So	G1161	Mat28:15.02
 Mat28:15	Mat28:15.t3	word	the	G3588			Mat28:15.01+Mat28:15.04+Mat28:15.11+Mat28:15.17
 Mat28:15	Mat28:15.t4	word	[guards]	G3588	None		
 Mat28:15	Mat28:15.t5	word	took	G2983	Mat28:15.03		
-Mat28:15	Mat28:15.t6	word	the	G3588			Mat28:15.01+Mat28:15.04+Mat28:15.11+Mat28:15.17
+Mat28:15	Mat28:15.t6	word	the	G3588	Mat28:15.04		
 Mat28:15	Mat28:15.t7	word	money	G694	Mat28:15.05		
 Mat28:15	Mat28:15.t8	word	[and]	G4160	None		
 Mat28:15	Mat28:15.t9	word	did	G4160	Mat28:15.06		
@@ -334,7 +334,7 @@ Mat28:16	Mat28:16.t8	word	went	G4198	Mat28:16.05
 Mat28:16	Mat28:16.t9	word	to	G1519	Mat28:16.09		
 Mat28:16	Mat28:16.t10	word	Galilee,	G1056	Mat28:16.08		
 Mat28:16	Mat28:16.t11	word	to	G1519	Mat28:16.09		
-Mat28:16	Mat28:16.t12	word	the	G3588			Mat28:16.01+Mat28:16.07+Mat28:16.10+Mat28:16.15
+Mat28:16	Mat28:16.t12	word	the	G3588	Mat28:16.10		
 Mat28:16	Mat28:16.t13	word	mountain	G3735	Mat28:16.11		
 Mat28:16	Mat28:16.t14	word	Jesus	G2424	Mat28:16.16		
 Mat28:16	Mat28:16.t15	word	had	G5021	Mat28:16.13		
@@ -382,18 +382,18 @@ Mat28:19	Mat28:19.t9	word	nations,	G1484	Mat28:19.06
 Mat28:19	Mat28:19.t10	word	baptizing	G907	Mat28:19.07		
 Mat28:19	Mat28:19.t11	word	them	G846	Mat28:19.08		
 Mat28:19	Mat28:19.t12	word	in	G1519	Mat28:19.09		
-Mat28:19	Mat28:19.t13	word	the	G3588			Mat28:19.05+Mat28:19.10+Mat28:19.12+Mat28:19.15+Mat28:19.18
+Mat28:19	Mat28:19.t13	word	the	G3588	Mat28:19.10		
 Mat28:19	Mat28:19.t14	word	name	G3686	Mat28:19.11		
 Mat28:19	Mat28:19.t15	word	of	G3588	Mat28:19.12		
-Mat28:19	Mat28:19.t16	word	the	G3588			Mat28:19.05+Mat28:19.10+Mat28:19.12+Mat28:19.15+Mat28:19.18
+Mat28:19	Mat28:19.t16	word	the	G3588	Mat28:19.12		
 Mat28:19	Mat28:19.t17	word	Father	G3962	Mat28:19.13		
 Mat28:19	Mat28:19.t18	word	and	G2532	Mat28:19.14		
 Mat28:19	Mat28:19.t19	word	of	G3588	Mat28:19.15		
-Mat28:19	Mat28:19.t20	word	the	G3588			Mat28:19.05+Mat28:19.10+Mat28:19.12+Mat28:19.15+Mat28:19.18
+Mat28:19	Mat28:19.t20	word	the	G3588	Mat28:19.15		
 Mat28:19	Mat28:19.t21	word	Son	G5207	Mat28:19.16		
 Mat28:19	Mat28:19.t22	word	and	G2532	Mat28:19.17		
 Mat28:19	Mat28:19.t23	word	of	G3588	Mat28:19.18		
-Mat28:19	Mat28:19.t24	word	the	G3588			Mat28:19.05+Mat28:19.10+Mat28:19.12+Mat28:19.15+Mat28:19.18
+Mat28:19	Mat28:19.t24	word	the	G3588	Mat28:19.18		
 Mat28:19	Mat28:19.t25	word	Holy	G40	Mat28:19.19		
 Mat28:19	Mat28:19.t26	word	Spirit,	G4151	Mat28:19.20		
 Mat28:20	Mat28:20.t1	word	[and]	G1321	None		
@@ -416,9 +416,9 @@ Mat28:20	Mat28:20.t17	word	you	G4771	Mat28:20.12
 Mat28:20	Mat28:20.t18	word	always,	G3956	Mat28:20.14		
 Mat28:20	Mat28:20.t19	word	even	G2193	Mat28:20.17		
 Mat28:20	Mat28:20.t20	word	to	G2193	Mat28:20.17		
-Mat28:20	Mat28:20.t21	word	the	G3588			Mat28:20.15+Mat28:20.18+Mat28:20.20
+Mat28:20	Mat28:20.t21	word	the	G3588	Mat28:20.18		
 Mat28:20	Mat28:20.t22	word	end	G4930	Mat28:20.19		
 Mat28:20	Mat28:20.t23	word	of	G3588	Mat28:20.20		
-Mat28:20	Mat28:20.t24	word	the	G3588			Mat28:20.15+Mat28:20.18+Mat28:20.20
+Mat28:20	Mat28:20.t24	word	the	G3588	Mat28:20.20		
 Mat28:20	Mat28:20.t25	word	age.”	G165	Mat28:20.21		
 Mat28:20	Mat28:20.t26	End Text	</span>				

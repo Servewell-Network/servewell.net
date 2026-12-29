@@ -286,7 +286,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ch11:11	1Ch11:11.t14	word	was	H7218	1Ch11:11.13		
 1Ch11:11	1Ch11:11.t15	word	chief	H7218	1Ch11:11.13		
 1Ch11:11	1Ch11:11.t16	word	of	H7970	1Ch11:11.13		
-1Ch11:11	1Ch11:11.t17	word	the	H7970			1Ch11:11.4+1Ch11:11.14
+1Ch11:11	1Ch11:11.t17	word	the	H7970	1Ch11:11.14		
 1Ch11:11	1Ch11:11.t18	word	officers;	H7970	1Ch11:11.15		
 1Ch11:11	1Ch11:11.t19	Footnotes	Or <i>of the Thirty</i>; some LXX manuscripts <i>of the Three</i>; see 2 Samuel 23:8.				
 1Ch11:11	1Ch11:11.t20	word	he	H1931	1Ch11:11.16		
@@ -667,7 +667,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ch11:23	1Ch11:23.t32	word	a	H7626			1Ch11:23.7+1Ch11:23.9+1Ch11:23.20+1Ch11:23.36+1Ch11:23.40
 1Ch11:23	1Ch11:23.t33	word	club,	H7626	1Ch11:23.31		
 1Ch11:23	1Ch11:23.t34	word	snatched	H1497	1Ch11:23.33		
-1Ch11:23	1Ch11:23.t35	word	the	H2595			1Ch11:23.7+1Ch11:23.9+1Ch11:23.20+1Ch11:23.36+1Ch11:23.40
+1Ch11:23	1Ch11:23.t35	word	the	H2595	1Ch11:23.36		
 1Ch11:23	1Ch11:23.t36	word	spear	H2595	1Ch11:23.37		
 1Ch11:23	1Ch11:23.t37	word	from	H4713	1Ch11:23.41		
 1Ch11:23	1Ch11:23.t38	word	[his]	H4713	None		

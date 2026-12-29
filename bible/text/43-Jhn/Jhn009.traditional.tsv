@@ -48,7 +48,7 @@ Jhn9:3	Jhn9:3.t13	word	[this	G2443	None
 Jhn9:3	Jhn9:3.t14	word	happened]	G2443	None		
 Jhn9:3	Jhn9:3.t15	word	so	G2443	Jhn9:3.12		
 Jhn9:3	Jhn9:3.t16	word	that	G2443	Jhn9:3.12		
-Jhn9:3	Jhn9:3.t17	word	the	G3588			Jhn9:3.02+Jhn9:3.08+Jhn9:3.14+Jhn9:3.16
+Jhn9:3	Jhn9:3.t17	word	the	G3588	Jhn9:3.14		
 Jhn9:3	Jhn9:3.t18	word	works	G2041	Jhn9:3.15		
 Jhn9:3	Jhn9:3.t19	word	of	G2316	Jhn9:3.17		
 Jhn9:3	Jhn9:3.t20	word	God	G2316	Jhn9:3.17		
@@ -65,7 +65,7 @@ Jhn9:4	Jhn9:4.t5	word	we	G1473
 Jhn9:4	Jhn9:4.t6	word	must	G1163	Jhn9:4.02		
 Jhn9:4	Jhn9:4.t7	word	do	G2038	Jhn9:4.03		
 Jhn9:4	Jhn9:4.t8	Footnotes	BYZ and TR <i>I must do</i>				
-Jhn9:4	Jhn9:4.t9	word	the	G3588			Jhn9:4.04+Jhn9:4.06
+Jhn9:4	Jhn9:4.t9	word	the	G3588	Jhn9:4.04		
 Jhn9:4	Jhn9:4.t10	word	works	G2041	Jhn9:4.05		
 Jhn9:4	Jhn9:4.t11	word	of	G3588	Jhn9:4.06		
 Jhn9:4	Jhn9:4.t12	word	Him	G3588	Jhn9:4.04		
@@ -84,14 +84,14 @@ Jhn9:5	Jhn9:5.t1	word	While	G3752	Jhn9:5.01
 Jhn9:5	Jhn9:5.t2	word	I	G1510	Jhn9:5.05		
 Jhn9:5	Jhn9:5.t3	word	am	G1510	Jhn9:5.05		
 Jhn9:5	Jhn9:5.t4	word	in	G1722	Jhn9:5.02		
-Jhn9:5	Jhn9:5.t5	word	the	G3588			Jhn9:5.03+Jhn9:5.08
+Jhn9:5	Jhn9:5.t5	word	the	G3588	Jhn9:5.03		
 Jhn9:5	Jhn9:5.t6	word	world,	G2889	Jhn9:5.04		
 Jhn9:5	Jhn9:5.t7	word	I	G1510	Jhn9:5.07		
 Jhn9:5	Jhn9:5.t8	word	am	G1510	Jhn9:5.07		
 Jhn9:5	Jhn9:5.t9	word	[the]	G5457	None		
 Jhn9:5	Jhn9:5.t10	word	light	G5457	Jhn9:5.06		
 Jhn9:5	Jhn9:5.t11	word	of	G3588	Jhn9:5.08		
-Jhn9:5	Jhn9:5.t12	word	the	G3588			Jhn9:5.03+Jhn9:5.08
+Jhn9:5	Jhn9:5.t12	word	the	G3588	Jhn9:5.08		
 Jhn9:5	Jhn9:5.t13	word	world.”	G2889	Jhn9:5.09		
 Jhn9:5	Jhn9:5.t14	End Text	</span>				
 Jhn9:6	Jhn9:6.t1	Paragraph Start					
@@ -123,7 +123,7 @@ Jhn9:7	Jhn9:7.t5	Paragraph Start
 Jhn9:7	Jhn9:7.t6	word	“Go,	G5217	Jhn9:7.04		
 Jhn9:7	Jhn9:7.t7	word	wash	G3538	Jhn9:7.05		
 Jhn9:7	Jhn9:7.t8	word	in	G1519	Jhn9:7.06		
-Jhn9:7	Jhn9:7.t9	word	the	G3588			Jhn9:7.07+Jhn9:7.09
+Jhn9:7	Jhn9:7.t9	word	the	G3588	Jhn9:7.07		
 Jhn9:7	Jhn9:7.t10	word	Pool	G2861	Jhn9:7.08		
 Jhn9:7	Jhn9:7.t11	word	of	G4611	Jhn9:7.10		
 Jhn9:7	Jhn9:7.t12	word	Siloam”	G4611	Jhn9:7.10		
@@ -159,7 +159,7 @@ Jhn9:8	Jhn9:8.t15	word	to	G2036	Jhn9:8.12
 Jhn9:8	Jhn9:8.t16	word	ask,	G2036	Jhn9:8.12		
 Jhn9:8	Jhn9:8.t17	word	“Isn’t	G1510	Jhn9:8.12		
 Jhn9:8	Jhn9:8.t18	word	this	G3778	Jhn9:8.15		
-Jhn9:8	Jhn9:8.t19	word	the	G3588			Jhn9:8.01+Jhn9:8.05+Jhn9:8.08+Jhn9:8.17
+Jhn9:8	Jhn9:8.t19	word	the	G3588	Jhn9:8.17		
 Jhn9:8	Jhn9:8.t20	word	[man	G3588	None		
 Jhn9:8	Jhn9:8.t21	word	who]	G3588	None		
 Jhn9:8	Jhn9:8.t22	word	used	G2521	Jhn9:8.18		
@@ -204,7 +204,7 @@ Jhn9:10	Jhn9:10.t9	word	asked.	G2036
 Jhn9:11	Jhn9:11.t1	Paragraph Start					
 Jhn9:11	Jhn9:11.t2	word	He	G1565	Jhn9:11.02		
 Jhn9:11	Jhn9:11.t3	word	answered,	G611	Jhn9:11.01		
-Jhn9:11	Jhn9:11.t4	word	“The	G3588			Jhn9:11.05+Jhn9:11.07+Jhn9:11.15+Jhn9:11.23+Jhn9:11.25
+Jhn9:11	Jhn9:11.t4	word	“The	G3588	Jhn9:11.05		
 Jhn9:11	Jhn9:11.t5	word	man	G444	Jhn9:11.06		
 Jhn9:11	Jhn9:11.t6	word	they	G3004	Jhn9:11.08		
 Jhn9:11	Jhn9:11.t7	word	call	G3004	Jhn9:11.08		
@@ -253,7 +253,7 @@ Jhn9:13	Jhn9:13.t2	Paragraph Start
 Jhn9:13	Jhn9:13.t3	word	They	G71	Jhn9:13.01		
 Jhn9:13	Jhn9:13.t4	word	brought	G71	Jhn9:13.01		
 Jhn9:13	Jhn9:13.t5	word	to	G4314	Jhn9:13.03		
-Jhn9:13	Jhn9:13.t6	word	the	G3588			Jhn9:13.04+Jhn9:13.06
+Jhn9:13	Jhn9:13.t6	word	the	G3588	Jhn9:13.04		
 Jhn9:13	Jhn9:13.t7	word	Pharisees	G5330	Jhn9:13.05		
 Jhn9:13	Jhn9:13.t8	word	[the	G846	None		
 Jhn9:13	Jhn9:13.t9	word	man]	G846	None		
@@ -269,7 +269,7 @@ Jhn9:14	Jhn9:14.t5	word	which	G3739	Jhn9:14.05
 Jhn9:14	Jhn9:14.t6	word	Jesus	G2424	Jhn9:14.12		
 Jhn9:14	Jhn9:14.t7	word	had	G4160	Jhn9:14.10		
 Jhn9:14	Jhn9:14.t8	word	made	G4160	Jhn9:14.10		
-Jhn9:14	Jhn9:14.t9	word	the	G3588			Jhn9:14.08+Jhn9:14.11+Jhn9:14.16
+Jhn9:14	Jhn9:14.t9	word	the	G3588	Jhn9:14.08		
 Jhn9:14	Jhn9:14.t10	word	mud	G4081	Jhn9:14.09		
 Jhn9:14	Jhn9:14.t11	word	and	G2532	Jhn9:14.13		
 Jhn9:14	Jhn9:14.t12	word	opened	G455	Jhn9:14.14		
@@ -279,7 +279,7 @@ Jhn9:14	Jhn9:14.t15	word	was	G1510	Jhn9:14.01
 Jhn9:14	Jhn9:14.t16	word	a	G4521			Jhn9:14.08+Jhn9:14.11+Jhn9:14.16
 Jhn9:14	Jhn9:14.t17	word	Sabbath.	G4521	Jhn9:14.03		
 Jhn9:15	Jhn9:15.t1	word	So	G3767	Jhn9:15.02		
-Jhn9:15	Jhn9:15.t2	word	the	G3588			Jhn9:15.06+Jhn9:15.10+Jhn9:15.18
+Jhn9:15	Jhn9:15.t2	word	the	G3588	Jhn9:15.06		
 Jhn9:15	Jhn9:15.t3	word	Pharisees	G5330	Jhn9:15.07		
 Jhn9:15	Jhn9:15.t4	word	also	G2532	Jhn9:15.05		
 Jhn9:15	Jhn9:15.t5	word	asked	G2065	Jhn9:15.03		
@@ -314,7 +314,7 @@ Jhn9:16	Jhn9:16.t3	word	of	G3767	Jhn9:16.02
 Jhn9:16	Jhn9:16.t4	word	this,	G3767	Jhn9:16.02		
 Jhn9:16	Jhn9:16.t5	word	some	G5100	Jhn9:16.06		
 Jhn9:16	Jhn9:16.t6	word	of	G1537	Jhn9:16.03		
-Jhn9:16	Jhn9:16.t7	word	the	G3588			Jhn9:16.04+Jhn9:16.11+Jhn9:16.13+Jhn9:16.16
+Jhn9:16	Jhn9:16.t7	word	the	G3588	Jhn9:16.04		
 Jhn9:16	Jhn9:16.t8	word	Pharisees	G5330	Jhn9:16.05		
 Jhn9:16	Jhn9:16.t9	word	said,	G2036			
 Jhn9:16	Jhn9:16.t10	word	“This	G3778	Jhn9:16.09		
@@ -328,7 +328,7 @@ Jhn9:16	Jhn9:16.t17	word	He	G5083	Jhn9:16.19
 Jhn9:16	Jhn9:16.t18	word	does	G5083	Jhn9:16.19		
 Jhn9:16	Jhn9:16.t19	word	not	G5083	Jhn9:16.19		
 Jhn9:16	Jhn9:16.t20	word	keep	G5083	Jhn9:16.19		
-Jhn9:16	Jhn9:16.t21	word	the	G3588			Jhn9:16.04+Jhn9:16.11+Jhn9:16.13+Jhn9:16.16
+Jhn9:16	Jhn9:16.t21	word	the	G3588	Jhn9:16.16		
 Jhn9:16	Jhn9:16.t22	word	Sabbath.”	G4521	Jhn9:16.17		
 Jhn9:16	Jhn9:16.t23	Paragraph Start					
 Jhn9:16	Jhn9:16.t24	word	But	G1161	Jhn9:16.21		
@@ -354,7 +354,7 @@ Jhn9:17	Jhn9:17.t2	word	once	G3825	Jhn9:17.05
 Jhn9:17	Jhn9:17.t3	word	again	G3825	Jhn9:17.05		
 Jhn9:17	Jhn9:17.t4	word	they	G3004	Jhn9:17.01		
 Jhn9:17	Jhn9:17.t5	word	asked	G3004	Jhn9:17.01		
-Jhn9:17	Jhn9:17.t6	word	the	G3588			Jhn9:17.03+Jhn9:17.14+Jhn9:17.16
+Jhn9:17	Jhn9:17.t6	word	the	G3588	Jhn9:17.03		
 Jhn9:17	Jhn9:17.t7	word	[man	G5185	None		
 Jhn9:17	Jhn9:17.t8	word	who	G5185	Jhn9:17.04		
 Jhn9:17	Jhn9:17.t9	word	had	G5185	Jhn9:17.04		
@@ -382,7 +382,7 @@ Jhn9:17	Jhn9:17.t30	word	[the	G2036	None
 Jhn9:17	Jhn9:17.t31	word	man]	G2036	None		
 Jhn9:17	Jhn9:17.t32	word	replied.	G2036	Jhn9:17.18		
 Jhn9:18	Jhn9:18.t1	Paragraph Start					
-Jhn9:18	Jhn9:18.t2	word	The	G3588			Jhn9:18.04+Jhn9:18.16+Jhn9:18.19
+Jhn9:18	Jhn9:18.t2	word	The	G3588	Jhn9:18.04		
 Jhn9:18	Jhn9:18.t3	word	Jews	G2453	Jhn9:18.05		
 Jhn9:18	Jhn9:18.t4	word	still	G3767	Jhn9:18.03		
 Jhn9:18	Jhn9:18.t5	word	{did}	G3756	None		
@@ -478,10 +478,10 @@ Jhn9:22	Jhn9:22.t7	word	they	G5399	Jhn9:22.07
 Jhn9:22	Jhn9:22.t8	word	were	G5399	Jhn9:22.07		
 Jhn9:22	Jhn9:22.t9	word	afraid	G5399	Jhn9:22.07		
 Jhn9:22	Jhn9:22.t10	word	of	G3588	Jhn9:22.08		
-Jhn9:22	Jhn9:22.t11	word	the	G3588			Jhn9:22.03+Jhn9:22.08+Jhn9:22.13
+Jhn9:22	Jhn9:22.t11	word	the	G3588	Jhn9:22.08		
 Jhn9:22	Jhn9:22.t12	word	Jews.	G2453	Jhn9:22.09		
 Jhn9:22	Jhn9:22.t13	word	For	G1063	Jhn9:22.11		
-Jhn9:22	Jhn9:22.t14	word	the	G3588			Jhn9:22.03+Jhn9:22.08+Jhn9:22.13
+Jhn9:22	Jhn9:22.t14	word	the	G3588	Jhn9:22.13		
 Jhn9:22	Jhn9:22.t15	word	Jews	G2453	Jhn9:22.14		
 Jhn9:22	Jhn9:22.t16	word	had	G4934	Jhn9:22.12		
 Jhn9:22	Jhn9:22.t17	word	already	G4934	Jhn9:22.12		
@@ -521,7 +521,7 @@ Jhn9:24	Jhn9:24.t5	word	time	G1208	Jhn9:24.06
 Jhn9:24	Jhn9:24.t6	word	they	G5455	Jhn9:24.01		
 Jhn9:24	Jhn9:24.t7	word	called	G5455	Jhn9:24.01		
 Jhn9:24	Jhn9:24.t8	word	for	G1537	Jhn9:24.05		
-Jhn9:24	Jhn9:24.t9	word	the	G3588			Jhn9:24.03+Jhn9:24.15+Jhn9:24.21
+Jhn9:24	Jhn9:24.t9	word	the	G3588	Jhn9:24.21		
 Jhn9:24	Jhn9:24.t10	word	man	G444	Jhn9:24.22		
 Jhn9:24	Jhn9:24.t11	word	who	G3739	Jhn9:24.07		
 Jhn9:24	Jhn9:24.t12	word	had	G1510	Jhn9:24.08		
@@ -650,7 +650,7 @@ Jhn9:30	Jhn9:30.t2	word	“That	G3778	Jhn9:30.13
 Jhn9:30	Jhn9:30.t3	word	is	G1510	Jhn9:30.12		
 Jhn9:30	Jhn9:30.t4	word	remarkable	G2298	Jhn9:30.11		
 Jhn9:30	Jhn9:30.t5	word	indeed!”	G1063	Jhn9:30.09		
-Jhn9:30	Jhn9:30.t6	word	the	G3588			Jhn9:30.02+Jhn9:30.10+Jhn9:30.22
+Jhn9:30	Jhn9:30.t6	word	the	G3588	Jhn9:30.02		
 Jhn9:30	Jhn9:30.t7	word	man	G444	Jhn9:30.03		
 Jhn9:30	Jhn9:30.t8	word	said.	G611	Jhn9:30.01		
 Jhn9:30	Jhn9:30.t9	word	“You	G4771	Jhn9:30.14		
@@ -758,7 +758,7 @@ Jhn9:35	Jhn9:35.t19	word	“{Do}	G4771	None
 Jhn9:35	Jhn9:35.t20	word	you	G4771	Jhn9:35.13		
 Jhn9:35	Jhn9:35.t21	word	believe	G4100	Jhn9:35.14		
 Jhn9:35	Jhn9:35.t22	word	in	G1519	Jhn9:35.15		
-Jhn9:35	Jhn9:35.t23	word	the	G3588			Jhn9:35.02+Jhn9:35.16+Jhn9:35.18
+Jhn9:35	Jhn9:35.t23	word	the	G3588	Jhn9:35.16		
 Jhn9:35	Jhn9:35.t24	word	Son	G5207	Jhn9:35.17		
 Jhn9:35	Jhn9:35.t25	word	of	G3588	Jhn9:35.19		
 Jhn9:35	Jhn9:35.t26	word	Man	G444	Jhn9:35.19		
@@ -793,7 +793,7 @@ Jhn9:37	Jhn9:37.t10	word	answered.	G2036	Jhn9:37.01
 Jhn9:37	Jhn9:37.t11	Paragraph Start					
 Jhn9:37	Jhn9:37.t12	word	“He	G1565	Jhn9:37.14		
 Jhn9:37	Jhn9:37.t13	word	is	G1510	Jhn9:37.15		
-Jhn9:37	Jhn9:37.t14	word	the	G3588			Jhn9:37.04+Jhn9:37.10
+Jhn9:37	Jhn9:37.t14	word	the	G3588	Jhn9:37.10		
 Jhn9:37	Jhn9:37.t15	word	[One]	G3588	None		
 Jhn9:37	Jhn9:37.t16	word	speaking	G2980	Jhn9:37.11		
 Jhn9:37	Jhn9:37.t17	word	with	G3326	Jhn9:37.12		
@@ -839,7 +839,7 @@ Jhn9:39	Jhn9:39.t27	Footnotes	Literally <i>so that those not seeing may see and 
 Jhn9:40	Jhn9:40.t1	Paragraph Start					
 Jhn9:40	Jhn9:40.t2	word	[Some]	G1537	None		
 Jhn9:40	Jhn9:40.t3	word	of	G1537	Jhn9:40.03		
-Jhn9:40	Jhn9:40.t4	word	the	G3588			Jhn9:40.04+Jhn9:40.07
+Jhn9:40	Jhn9:40.t4	word	the	G3588	Jhn9:40.04		
 Jhn9:40	Jhn9:40.t5	word	Pharisees	G5330	Jhn9:40.05		
 Jhn9:40	Jhn9:40.t6	word	who	G3588	Jhn9:40.07		
 Jhn9:40	Jhn9:40.t7	word	were	G1510	Jhn9:40.10		

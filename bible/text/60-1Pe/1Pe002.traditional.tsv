@@ -37,7 +37,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Pe2:3	1Pe2:3.t4	word	have	G1089	1Pe2:3.02		
 1Pe2:3	1Pe2:3.t5	word	tasted	G1089	1Pe2:3.02		
 1Pe2:3	1Pe2:3.t6	word	that	G3754	1Pe2:3.03		
-1Pe2:3	1Pe2:3.t7	word	the	G3588			1Pe2:3.05
+1Pe2:3	1Pe2:3.t7	word	the	G3588	1Pe2:3.05		
 1Pe2:3	1Pe2:3.t8	word	Lord	G2962	1Pe2:3.06		
 1Pe2:3	1Pe2:3.t9	word	[is]	G5543	None		
 1Pe2:3	1Pe2:3.t10	word	good.	G5543	1Pe2:3.04		
@@ -107,7 +107,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Pe2:6	1Pe2:6.t19	word	cornerstone;	G204	1Pe2:6.11		
 1Pe2:6	1Pe2:6.t20	Paragraph Start					
 1Pe2:6	1Pe2:6.t21	word	and	G2532	1Pe2:6.14		
-1Pe2:6	1Pe2:6.t22	word	the	G3588			1Pe2:6.04+1Pe2:6.15
+1Pe2:6	1Pe2:6.t22	word	the	G3588	1Pe2:6.15		
 1Pe2:6	1Pe2:6.t23	word	[one	G3588	None		
 1Pe2:6	1Pe2:6.t24	word	who]	G3588	None		
 1Pe2:6	1Pe2:6.t25	word	believes	G4100	1Pe2:6.16		
@@ -141,7 +141,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Pe2:7	1Pe2:7.t18	Paragraph Start					
 1Pe2:7	1Pe2:7.t19	word	“[The]	G3037	None		
 1Pe2:7	1Pe2:7.t20	word	stone	G3037	1Pe2:7.09		
-1Pe2:7	1Pe2:7.t21	word	the	G3588			1Pe2:7.03+1Pe2:7.05+1Pe2:7.12
+1Pe2:7	1Pe2:7.t21	word	the	G3588	1Pe2:7.12		
 1Pe2:7	1Pe2:7.t22	word	builders	G3618	1Pe2:7.13		
 1Pe2:7	1Pe2:7.t23	word	rejected	G593	1Pe2:7.11		
 1Pe2:7	1Pe2:7.t24	Paragraph Start					
@@ -170,7 +170,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Pe2:8	1Pe2:8.t18	word	[because]	G4350	None		
 1Pe2:8	1Pe2:8.t19	word	they	G544	1Pe2:8.11		
 1Pe2:8	1Pe2:8.t20	word	disobey	G544	1Pe2:8.11		
-1Pe2:8	1Pe2:8.t21	word	the	G3588			1Pe2:8.09
+1Pe2:8	1Pe2:8.t21	word	the	G3588	1Pe2:8.09		
 1Pe2:8	1Pe2:8.t22	word	word—	G3056	1Pe2:8.10		
 1Pe2:8	1Pe2:8.t23	word	and	G2532	1Pe2:8.14		
 1Pe2:8	1Pe2:8.t24	word	to	G1519	1Pe2:8.12		
@@ -199,7 +199,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Pe2:9	1Pe2:9.t19	word	possession,	G4047	1Pe2:9.11		
 1Pe2:9	1Pe2:9.t20	word	to	G3704	1Pe2:9.21		
 1Pe2:9	1Pe2:9.t21	word	proclaim	G1804	1Pe2:9.15		
-1Pe2:9	1Pe2:9.t22	word	the	G3588			1Pe2:9.13+1Pe2:9.16+1Pe2:9.22
+1Pe2:9	1Pe2:9.t22	word	the	G3588	1Pe2:9.13		
 1Pe2:9	1Pe2:9.t23	word	virtues	G703	1Pe2:9.14		
 1Pe2:9	1Pe2:9.t24	word	of	G3588	1Pe2:9.16		
 1Pe2:9	1Pe2:9.t25	word	Him	G3588	1Pe2:9.16		
@@ -255,7 +255,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Pe2:11	1Pe2:11.t13	word	[the]	G1939	None		
 1Pe2:11	1Pe2:11.t14	word	desires	G1939	1Pe2:11.10		
 1Pe2:11	1Pe2:11.t15	word	of	G4559	1Pe2:11.09		
-1Pe2:11	1Pe2:11.t16	word	the	G4559			1Pe2:11.08+1Pe2:11.14
+1Pe2:11	1Pe2:11.t16	word	the	G4559	1Pe2:11.08		
 1Pe2:11	1Pe2:11.t17	word	flesh,	G4559	1Pe2:11.09		
 1Pe2:11	1Pe2:11.t18	word	which	G3748	1Pe2:11.11		
 1Pe2:11	1Pe2:11.t19	word	war	G4754	1Pe2:11.12		
@@ -268,7 +268,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Pe2:12	1Pe2:12.t4	word	such	G2570	1Pe2:12.08		
 1Pe2:12	1Pe2:12.t5	word	honor	G2570	1Pe2:12.08		
 1Pe2:12	1Pe2:12.t6	word	among	G1722	1Pe2:12.04		
-1Pe2:12	1Pe2:12.t7	word	the	G3588			1Pe2:12.01+1Pe2:12.05+1Pe2:12.17+1Pe2:12.22
+1Pe2:12	1Pe2:12.t7	word	the	G3588	1Pe2:12.05		
 1Pe2:12	1Pe2:12.t8	word	Gentiles	G1484	1Pe2:12.06		
 1Pe2:12	1Pe2:12.t9	word	that,	G2443	1Pe2:12.09		
 1Pe2:12	1Pe2:12.t10	word	though	G3739	1Pe2:12.11		
@@ -298,7 +298,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Pe2:13	1Pe2:13.t4	word	Submit	G5293	1Pe2:13.01		
 1Pe2:13	1Pe2:13.t5	word	yourselves	G5293	1Pe2:13.01		
 1Pe2:13	1Pe2:13.t6	word	for	G3588	1Pe2:13.06		
-1Pe2:13	1Pe2:13.t7	word	the	G3588			1Pe2:13.07
+1Pe2:13	1Pe2:13.t7	word	the	G3588	1Pe2:13.07		
 1Pe2:13	1Pe2:13.t8	word	Lord’s	G2962	1Pe2:13.08		
 1Pe2:13	1Pe2:13.t9	word	sake	G1223	1Pe2:13.06		
 1Pe2:13	1Pe2:13.t10	word	to	G3956	1Pe2:13.10		
@@ -377,7 +377,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Pe2:17	1Pe2:17.t4	word	high	G5091	1Pe2:17.11		
 1Pe2:17	1Pe2:17.t5	word	regard:	G5091	1Pe2:17.11		
 1Pe2:17	1Pe2:17.t6	word	Love	G25	1Pe2:17.05		
-1Pe2:17	1Pe2:17.t7	word	the	G3588			1Pe2:17.03+1Pe2:17.06+1Pe2:17.09
+1Pe2:17	1Pe2:17.t7	word	the	G3588	1Pe2:17.03		
 1Pe2:17	1Pe2:17.t8	word	brotherhood	G81	1Pe2:17.04		
 1Pe2:17	1Pe2:17.t9	word	[of	G81	None		
 1Pe2:17	1Pe2:17.t10	word	believers],	G81	None		
@@ -385,7 +385,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Pe2:17	1Pe2:17.t12	word	fear	G5399	1Pe2:17.08		
 1Pe2:17	1Pe2:17.t13	word	God,	G2316	1Pe2:17.07		
 1Pe2:17	1Pe2:17.t14	word	honor	G5091	1Pe2:17.11		
-1Pe2:17	1Pe2:17.t15	word	the	G3588			1Pe2:17.03+1Pe2:17.06+1Pe2:17.09
+1Pe2:17	1Pe2:17.t15	word	the	G3588	1Pe2:17.09		
 1Pe2:17	1Pe2:17.t16	word	king.	G935	1Pe2:17.10		
 1Pe2:18	1Pe2:18.t1	Paragraph Start					
 1Pe2:18	1Pe2:18.t2	word	Servants,	G3610	1Pe2:18.02		
@@ -549,7 +549,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Pe2:24	1Pe2:24.t10	word	His	G846	1Pe2:24.10		
 1Pe2:24	1Pe2:24.t11	word	body	G4983	1Pe2:24.09		
 1Pe2:24	1Pe2:24.t12	word	on	G1909	1Pe2:24.11		
-1Pe2:24	1Pe2:24.t13	word	the	G3588			1Pe2:24.02+1Pe2:24.08+1Pe2:24.12+1Pe2:24.15+1Pe2:24.18+1Pe2:24.22
+1Pe2:24	1Pe2:24.t13	word	the	G3588	1Pe2:24.12		
 1Pe2:24	1Pe2:24.t14	word	tree,	G3586	1Pe2:24.13		
 1Pe2:24	1Pe2:24.t15	Paragraph Start					
 1Pe2:24	1Pe2:24.t16	word	so	G2443	1Pe2:24.14		
@@ -587,7 +587,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Pe2:25	1Pe2:25.t13	word	have	G1994	1Pe2:25.07		
 1Pe2:25	1Pe2:25.t14	word	returned	G1994	1Pe2:25.07		
 1Pe2:25	1Pe2:25.t15	word	to	G1909	1Pe2:25.09		
-1Pe2:25	1Pe2:25.t16	word	the	G3588			1Pe2:25.10+1Pe2:25.14
+1Pe2:25	1Pe2:25.t16	word	the	G3588	1Pe2:25.10		
 1Pe2:25	1Pe2:25.t17	word	Shepherd	G4166	1Pe2:25.11		
 1Pe2:25	1Pe2:25.t18	word	and	G2532	1Pe2:25.12		
 1Pe2:25	1Pe2:25.t19	word	Overseer	G1985	1Pe2:25.13		

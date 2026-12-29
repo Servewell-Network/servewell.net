@@ -230,7 +230,7 @@ Gen32:10	Gen32:10.t19	word	staff	H4731	Gen32:10.20
 Gen32:10	Gen32:10.t20	word	I	H5674	Gen32:10.22		
 Gen32:10	Gen32:10.t21	word	came	H5674	Gen32:10.22		
 Gen32:10	Gen32:10.t22	word	across	H5674	Gen32:10.22		
-Gen32:10	Gen32:10.t23	word	the	H2088			Gen32:10.4+Gen32:10.10+Gen32:10.25+Gen32:10.27
+Gen32:10	Gen32:10.t23	word	the	H2088	Gen32:10.25		
 Gen32:10	Gen32:10.t24	word	Jordan,	H3383	Gen32:10.26		
 Gen32:10	Gen32:10.t25	word	but	H6258	Gen32:10.29		
 Gen32:10	Gen32:10.t26	word	now	H6258	Gen32:10.30		
@@ -447,7 +447,7 @@ Gen32:19	Gen32:19.t20	word	you	H1696	Gen32:19.36
 Gen32:19	Gen32:19.t21	word	are	H1696	Gen32:19.29		
 Gen32:19	Gen32:19.t22	word	to	H1696	Gen32:19.29		
 Gen32:19	Gen32:19.t23	word	say	H1696	Gen32:19.29		
-Gen32:19	Gen32:19.t24	word	the	H2088			Gen32:19.6+Gen32:19.11+Gen32:19.18+Gen32:19.21+Gen32:19.27
+Gen32:19	Gen32:19.t24	word	the	H2088	Gen32:19.27		
 Gen32:19	Gen32:19.t25	word	same	H2088	Gen32:19.28		
 Gen32:19	Gen32:19.t26	word	thing	H1697	Gen32:19.26		
 Gen32:19	Gen32:19.t27	word	to	H413	Gen32:19.31		

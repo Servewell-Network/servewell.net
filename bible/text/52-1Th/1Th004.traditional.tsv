@@ -55,7 +55,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Th4:2	1Th4:2.t10	word	the	G1223			1Th4:2.08
 1Th4:2	1Th4:2.t11	word	authority	G1223	1Th4:2.07		
 1Th4:2	1Th4:2.t12	word	of	G1223	1Th4:2.07		
-1Th4:2	1Th4:2.t13	word	the	G3588			1Th4:2.08
+1Th4:2	1Th4:2.t13	word	the	G3588	1Th4:2.08		
 1Th4:2	1Th4:2.t14	word	Lord	G2962	1Th4:2.09		
 1Th4:2	1Th4:2.t15	word	Jesus.	G2424	1Th4:2.10		
 1Th4:3	1Th4:3.t1	Paragraph Start					
@@ -96,7 +96,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Th4:5	1Th4:5.t3	word	lustful	G1939	1Th4:5.04		
 1Th4:5	1Th4:5.t4	word	passion	G3806	1Th4:5.03		
 1Th4:5	1Th4:5.t5	word	like	G2509	1Th4:5.05		
-1Th4:5	1Th4:5.t6	word	the	G3588			1Th4:5.07+1Th4:5.09+1Th4:5.12
+1Th4:5	1Th4:5.t6	word	the	G3588	1Th4:5.07		
 1Th4:5	1Th4:5.t7	word	Gentiles	G1484	1Th4:5.08		
 1Th4:5	1Th4:5.t8	word	who	G3588	1Th4:5.09		
 1Th4:5	1Th4:5.t9	word	do	G1492	1Th4:5.11		
@@ -202,7 +202,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Th4:10	1Th4:10.t7	word	[love]	G846	None		
 1Th4:10	1Th4:10.t8	word	to	G1519	1Th4:10.05		
 1Th4:10	1Th4:10.t9	word	all	G3956	1Th4:10.06		
-1Th4:10	1Th4:10.t10	word	the	G3588			1Th4:10.07+1Th4:10.09+1Th4:10.12
+1Th4:10	1Th4:10.t10	word	the	G3588	1Th4:10.07		
 1Th4:10	1Th4:10.t11	word	brothers	G80	1Th4:10.08		
 1Th4:10	1Th4:10.t12	word	throughout	G1722	1Th4:10.10		
 1Th4:10	1Th4:10.t13	word	Macedonia.	G3109	1Th4:10.13		
@@ -276,7 +276,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Th4:13	1Th4:13.t23	word	not	G3076	1Th4:13.12		
 1Th4:13	1Th4:13.t24	word	grieve	G3076	1Th4:13.12		
 1Th4:13	1Th4:13.t25	word	like	G2531	1Th4:13.13		
-1Th4:13	1Th4:13.t26	word	the	G3588			1Th4:13.08+1Th4:13.15+1Th4:13.17
+1Th4:13	1Th4:13.t26	word	the	G3588	1Th4:13.15		
 1Th4:13	1Th4:13.t27	word	rest,	G3062	1Th4:13.16		
 1Th4:13	1Th4:13.t28	word	who	G3588	1Th4:13.15		
 1Th4:13	1Th4:13.t29	word	are	G2192	1Th4:13.19		
@@ -327,10 +327,10 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Th4:15	1Th4:15.t17	word	[and]	G4035	None		
 1Th4:15	1Th4:15.t18	word	remain	G4035	1Th4:15.13		
 1Th4:15	1Th4:15.t19	word	until	G1519	1Th4:15.14		
-1Th4:15	1Th4:15.t20	word	the	G3588			1Th4:15.10+1Th4:15.12+1Th4:15.15+1Th4:15.17+1Th4:15.22
+1Th4:15	1Th4:15.t20	word	the	G3588	1Th4:15.15		
 1Th4:15	1Th4:15.t21	word	coming	G3952	1Th4:15.16		
 1Th4:15	1Th4:15.t22	word	of	G3588	1Th4:15.17		
-1Th4:15	1Th4:15.t23	word	the	G3588			1Th4:15.10+1Th4:15.12+1Th4:15.15+1Th4:15.17+1Th4:15.22
+1Th4:15	1Th4:15.t23	word	the	G3588	1Th4:15.17		
 1Th4:15	1Th4:15.t24	word	Lord	G2962	1Th4:15.18		
 1Th4:15	1Th4:15.t25	word	will	G5348	1Th4:15.21		
 1Th4:15	1Th4:15.t26	word	by	G5348	1Th4:15.21		
@@ -343,7 +343,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Th4:15	1Th4:15.t33	word	fallen	G2837	1Th4:15.23		
 1Th4:15	1Th4:15.t34	word	asleep.	G2837	1Th4:15.23		
 1Th4:16	1Th4:16.t1	word	For	G3754	1Th4:16.01		
-1Th4:16	1Th4:16.t2	word	the	G3588			1Th4:16.03+1Th4:16.18
+1Th4:16	1Th4:16.t2	word	the	G3588	1Th4:16.03		
 1Th4:16	1Th4:16.t3	word	Lord	G2962	1Th4:16.04		
 1Th4:16	1Th4:16.t4	word	Himself	G846	1Th4:16.02		
 1Th4:16	1Th4:16.t5	word	will	G2597	1Th4:16.14		
@@ -367,7 +367,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Th4:16	1Th4:16.t23	word	of	G2316	1Th4:16.13		
 1Th4:16	1Th4:16.t24	word	God,	G2316	1Th4:16.13		
 1Th4:16	1Th4:16.t25	word	and	G2532	1Th4:16.17		
-1Th4:16	1Th4:16.t26	word	the	G3588			1Th4:16.03+1Th4:16.18
+1Th4:16	1Th4:16.t26	word	the	G3588	1Th4:16.18		
 1Th4:16	1Th4:16.t27	word	dead	G3498	1Th4:16.19		
 1Th4:16	1Th4:16.t28	word	in	G1722	1Th4:16.20		
 1Th4:16	1Th4:16.t29	word	Christ	G5547	1Th4:16.21		
@@ -397,7 +397,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Th4:17	1Th4:17.t18	word	clouds	G3507	1Th4:17.12		
 1Th4:17	1Th4:17.t19	word	to	G1519	1Th4:17.13		
 1Th4:17	1Th4:17.t20	word	meet	G529	1Th4:17.14		
-1Th4:17	1Th4:17.t21	word	the	G3588			1Th4:17.03+1Th4:17.05+1Th4:17.15
+1Th4:17	1Th4:17.t21	word	the	G3588	1Th4:17.15		
 1Th4:17	1Th4:17.t22	word	Lord	G2962	1Th4:17.16		
 1Th4:17	1Th4:17.t23	word	in	G1519	1Th4:17.17		
 1Th4:17	1Th4:17.t24	word	[the]	G109	None		

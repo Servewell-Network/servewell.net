@@ -7,7 +7,7 @@ Mat8:1	Mat8:1.t5	word	[Jesus]	G846	None
 Mat8:1	Mat8:1.t6	word	came	G2597	Mat8:1.01		
 Mat8:1	Mat8:1.t7	word	down	G2597	Mat8:1.01		
 Mat8:1	Mat8:1.t8	word	from	G575	Mat8:1.04		
-Mat8:1	Mat8:1.t9	word	the	G3588			Mat8:1.05
+Mat8:1	Mat8:1.t9	word	the	G3588	Mat8:1.05		
 Mat8:1	Mat8:1.t10	word	mountain,	G3735	Mat8:1.06		
 Mat8:1	Mat8:1.t11	word	large	G4183	Mat8:1.10		
 Mat8:1	Mat8:1.t12	word	crowds	G3793	Mat8:1.09		
@@ -77,11 +77,11 @@ Mat8:4	Mat8:4.t14	word	go,	G5217	Mat8:4.10
 Mat8:4	Mat8:4.t15	word	show	G1166	Mat8:4.12		
 Mat8:4	Mat8:4.t16	word	yourself	G4572	Mat8:4.11		
 Mat8:4	Mat8:4.t17	word	to	G3588	Mat8:4.13		
-Mat8:4	Mat8:4.t18	word	the	G3588			Mat8:4.04+Mat8:4.13+Mat8:4.17
+Mat8:4	Mat8:4.t18	word	the	G3588	Mat8:4.13		
 Mat8:4	Mat8:4.t19	word	priest	G2409	Mat8:4.14		
 Mat8:4	Mat8:4.t20	word	and	G2532	Mat8:4.15		
 Mat8:4	Mat8:4.t21	word	offer	G4374	Mat8:4.16		
-Mat8:4	Mat8:4.t22	word	the	G3588			Mat8:4.04+Mat8:4.13+Mat8:4.17
+Mat8:4	Mat8:4.t22	word	the	G3588	Mat8:4.17		
 Mat8:4	Mat8:4.t23	word	gift	G1435	Mat8:4.18		
 Mat8:4	Mat8:4.t24	word	prescribed	G4367	Mat8:4.20		
 Mat8:4	Mat8:4.t25	word	by	G3475	Mat8:4.21		
@@ -131,7 +131,7 @@ Mat8:7	Mat8:7.t8	End Text	</span>
 Mat8:7	Mat8:7.t9	word	[Jesus]	G3004	None		
 Mat8:7	Mat8:7.t10	word	replied.	G3004	Mat8:7.02		
 Mat8:8	Mat8:8.t1	Paragraph Start					
-Mat8:8	Mat8:8.t2	word	The	G3588			Mat8:8.04+Mat8:8.14+Mat8:8.23
+Mat8:8	Mat8:8.t2	word	The	G3588	Mat8:8.04		
 Mat8:8	Mat8:8.t3	word	centurion	G1543	Mat8:8.05		
 Mat8:8	Mat8:8.t4	word	answered,	G611	Mat8:8.02		
 Mat8:8	Mat8:8.t5	word	“Lord,	G2962	Mat8:8.07		
@@ -248,7 +248,7 @@ Mat8:11	Mat8:11.t21	word	Isaac,	G2464	Mat8:11.16
 Mat8:11	Mat8:11.t22	word	and	G2532	Mat8:11.17		
 Mat8:11	Mat8:11.t23	word	Jacob	G2384	Mat8:11.18		
 Mat8:11	Mat8:11.t24	word	in	G1722	Mat8:11.19		
-Mat8:11	Mat8:11.t25	word	the	G3588			Mat8:11.20+Mat8:11.22
+Mat8:11	Mat8:11.t25	word	the	G3588	Mat8:11.20		
 Mat8:11	Mat8:11.t26	word	kingdom	G932	Mat8:11.21		
 Mat8:11	Mat8:11.t27	word	of	G3588	Mat8:11.22		
 Mat8:11	Mat8:11.t28	word	heaven.	G3772	Mat8:11.23		
@@ -256,13 +256,13 @@ Mat8:12	Mat8:12.t1	word	But	G1161	Mat8:12.02
 Mat8:12	Mat8:12.t2	word	the	G3588			Mat8:12.01+Mat8:12.04+Mat8:12.08+Mat8:12.10+Mat8:12.14+Mat8:12.17+Mat8:12.19
 Mat8:12	Mat8:12.t3	word	sons	G5207	Mat8:12.03		
 Mat8:12	Mat8:12.t4	word	of	G3588	Mat8:12.04		
-Mat8:12	Mat8:12.t5	word	the	G3588			Mat8:12.01+Mat8:12.04+Mat8:12.08+Mat8:12.10+Mat8:12.14+Mat8:12.17+Mat8:12.19
+Mat8:12	Mat8:12.t5	word	the	G3588	Mat8:12.04		
 Mat8:12	Mat8:12.t6	word	kingdom	G932	Mat8:12.05		
 Mat8:12	Mat8:12.t7	word	will	G1544	Mat8:12.06		
 Mat8:12	Mat8:12.t8	word	be	G1544	Mat8:12.06		
 Mat8:12	Mat8:12.t9	word	thrown	G1544	Mat8:12.06		
 Mat8:12	Mat8:12.t10	word	into	G1519	Mat8:12.07		
-Mat8:12	Mat8:12.t11	word	the	G3588			Mat8:12.01+Mat8:12.04+Mat8:12.08+Mat8:12.10+Mat8:12.14+Mat8:12.17+Mat8:12.19
+Mat8:12	Mat8:12.t11	word	the	G3588	Mat8:12.10		
 Mat8:12	Mat8:12.t12	word	outer	G1857	Mat8:12.11		
 Mat8:12	Mat8:12.t13	word	darkness,	G4655	Mat8:12.09		
 Mat8:12	Mat8:12.t14	word	[where]	G1563	None		
@@ -280,7 +280,7 @@ Mat8:13	Mat8:13.t2	word	Then	G2532	Mat8:13.01
 Mat8:13	Mat8:13.t3	word	Jesus	G2424	Mat8:13.04		
 Mat8:13	Mat8:13.t4	word	said	G2036	Mat8:13.02		
 Mat8:13	Mat8:13.t5	word	to	G3588	Mat8:13.05		
-Mat8:13	Mat8:13.t6	word	the	G3588			Mat8:13.03+Mat8:13.05+Mat8:13.15+Mat8:13.19
+Mat8:13	Mat8:13.t6	word	the	G3588	Mat8:13.05		
 Mat8:13	Mat8:13.t7	word	centurion,	G1543	Mat8:13.06		
 Mat8:13	Mat8:13.t8	Paragraph Start					
 Mat8:13	Mat8:13.t9	word	“Go!	G5217	Mat8:13.07		
@@ -330,7 +330,7 @@ Mat8:15	Mat8:15.t3	word	touched	G680	Mat8:15.02
 Mat8:15	Mat8:15.t4	word	her	G846	Mat8:15.05		
 Mat8:15	Mat8:15.t5	word	hand,	G5495	Mat8:15.04		
 Mat8:15	Mat8:15.t6	word	and	G2532	Mat8:15.06		
-Mat8:15	Mat8:15.t7	word	the	G3588			Mat8:15.03+Mat8:15.09
+Mat8:15	Mat8:15.t7	word	the	G3588	Mat8:15.09		
 Mat8:15	Mat8:15.t8	word	fever	G4446	Mat8:15.10		
 Mat8:15	Mat8:15.t9	word	left	G863	Mat8:15.07		
 Mat8:15	Mat8:15.t10	word	her,	G846	Mat8:15.08		
@@ -359,7 +359,7 @@ Mat8:16	Mat8:16.t13	word	and	G2532	Mat8:16.08
 Mat8:16	Mat8:16.t14	word	He	G1544	Mat8:16.09		
 Mat8:16	Mat8:16.t15	word	drove	G1544	Mat8:16.09		
 Mat8:16	Mat8:16.t16	word	out	G1544	Mat8:16.09		
-Mat8:16	Mat8:16.t17	word	the	G3588			Mat8:16.10+Mat8:16.15
+Mat8:16	Mat8:16.t17	word	the	G3588	Mat8:16.10		
 Mat8:16	Mat8:16.t18	word	spirits	G4151	Mat8:16.11		
 Mat8:16	Mat8:16.t19	word	with	G3056	Mat8:16.12		
 Mat8:16	Mat8:16.t20	word	a	G3056			Mat8:16.10+Mat8:16.15
@@ -367,7 +367,7 @@ Mat8:16	Mat8:16.t21	word	word	G3056	Mat8:16.12
 Mat8:16	Mat8:16.t22	word	and	G2532	Mat8:16.13		
 Mat8:16	Mat8:16.t23	word	healed	G2323	Mat8:16.18		
 Mat8:16	Mat8:16.t24	word	all	G3956	Mat8:16.14		
-Mat8:16	Mat8:16.t25	word	the	G3588			Mat8:16.10+Mat8:16.15
+Mat8:16	Mat8:16.t25	word	the	G3588	Mat8:16.15		
 Mat8:16	Mat8:16.t26	word	sick.	G2560	Mat8:16.16		
 Mat8:17	Mat8:17.t1	word	This	G3704	Mat8:17.01		
 Mat8:17	Mat8:17.t2	word	was	G3704	Mat8:17.01		
@@ -377,7 +377,7 @@ Mat8:17	Mat8:17.t5	word	what	G3588	Mat8:17.03
 Mat8:17	Mat8:17.t6	word	was	G2046	Mat8:17.04		
 Mat8:17	Mat8:17.t7	word	spoken	G2046	Mat8:17.04		
 Mat8:17	Mat8:17.t8	word	through	G1223	Mat8:17.05		
-Mat8:17	Mat8:17.t9	word	the	G3588			Mat8:17.03+Mat8:17.07+Mat8:17.11+Mat8:17.16
+Mat8:17	Mat8:17.t9	word	the	G3588	Mat8:17.07		
 Mat8:17	Mat8:17.t10	word	prophet	G4396	Mat8:17.08		
 Mat8:17	Mat8:17.t11	word	Isaiah:	G2268	Mat8:17.06		
 Mat8:17	Mat8:17.t12	Paragraph Start					
@@ -409,7 +409,7 @@ Mat8:18	Mat8:18.t14	word	orders	G2753	Mat8:18.09
 Mat8:18	Mat8:18.t15	word	to	G565	Mat8:18.11		
 Mat8:18	Mat8:18.t16	word	cross	G565	Mat8:18.10		
 Mat8:18	Mat8:18.t17	word	to	G1519	Mat8:18.10		
-Mat8:18	Mat8:18.t18	word	the	G3588			Mat8:18.03+Mat8:18.12
+Mat8:18	Mat8:18.t18	word	the	G3588	Mat8:18.12		
 Mat8:18	Mat8:18.t19	word	other	G4008	Mat8:18.13		
 Mat8:18	Mat8:18.t20	word	side	G4008	Mat8:18.13		
 Mat8:18	Mat8:18.t21	word	[of	G4008	None		
@@ -444,7 +444,7 @@ Mat8:20	Mat8:20.t7	word	dens	G5454	Mat8:20.08
 Mat8:20	Mat8:20.t8	word	and	G2532	Mat8:20.10		
 Mat8:20	Mat8:20.t9	word	birds	G4071	Mat8:20.12		
 Mat8:20	Mat8:20.t10	word	of	G3588	Mat8:20.13		
-Mat8:20	Mat8:20.t11	word	the	G3588			Mat8:20.04+Mat8:20.06+Mat8:20.11+Mat8:20.13+Mat8:20.16+Mat8:20.19+Mat8:20.24
+Mat8:20	Mat8:20.t11	word	the	G3588	Mat8:20.13		
 Mat8:20	Mat8:20.t12	word	air	G3772	Mat8:20.14		
 Mat8:20	Mat8:20.t13	word	[have]	G3772	None		
 Mat8:20	Mat8:20.t14	word	nests,	G2682	Mat8:20.15		
@@ -486,7 +486,7 @@ Mat8:22	Mat8:22.t7	word	“Follow	G190	Mat8:22.06
 Mat8:22	Mat8:22.t8	word	Me,	G1473	Mat8:22.07		
 Mat8:22	Mat8:22.t9	word	and	G2532	Mat8:22.08		
 Mat8:22	Mat8:22.t10	word	let	G863	Mat8:22.09		
-Mat8:22	Mat8:22.t11	word	the	G3588			Mat8:22.01+Mat8:22.10+Mat8:22.13
+Mat8:22	Mat8:22.t11	word	the	G3588	Mat8:22.10		
 Mat8:22	Mat8:22.t12	word	dead	G3498	Mat8:22.11		
 Mat8:22	Mat8:22.t13	word	bury	G2290	Mat8:22.12		
 Mat8:22	Mat8:22.t14	word	their	G1438	Mat8:22.14		
@@ -500,7 +500,7 @@ Mat8:23	Mat8:23.t4	word	[When]	G2532	None
 Mat8:23	Mat8:23.t5	word	He	G846	Mat8:23.03		
 Mat8:23	Mat8:23.t6	word	got	G1684	Mat8:23.02		
 Mat8:23	Mat8:23.t7	word	into	G1684	Mat8:23.02		
-Mat8:23	Mat8:23.t8	word	the	G3588			Mat8:23.05+Mat8:23.09
+Mat8:23	Mat8:23.t8	word	the	G3588	Mat8:23.05		
 Mat8:23	Mat8:23.t9	word	boat,	G4143	Mat8:23.06		
 Mat8:23	Mat8:23.t10	word	His	G846	Mat8:23.11		
 Mat8:23	Mat8:23.t11	word	disciples	G3101	Mat8:23.10		
@@ -513,16 +513,16 @@ Mat8:24	Mat8:24.t4	word	storm	G4578	Mat8:24.03
 Mat8:24	Mat8:24.t5	word	came	G1096	Mat8:24.05		
 Mat8:24	Mat8:24.t6	word	up	G1096	Mat8:24.05		
 Mat8:24	Mat8:24.t7	word	on	G1722	Mat8:24.06		
-Mat8:24	Mat8:24.t8	word	the	G3588			Mat8:24.07+Mat8:24.10+Mat8:24.14
+Mat8:24	Mat8:24.t8	word	the	G3588	Mat8:24.07		
 Mat8:24	Mat8:24.t9	word	sea,	G2281	Mat8:24.08		
 Mat8:24	Mat8:24.t10	word	so	G5620	Mat8:24.09		
 Mat8:24	Mat8:24.t11	word	that	G5620	Mat8:24.09		
-Mat8:24	Mat8:24.t12	word	the	G3588			Mat8:24.07+Mat8:24.10+Mat8:24.14
+Mat8:24	Mat8:24.t12	word	the	G3588	Mat8:24.10		
 Mat8:24	Mat8:24.t13	word	boat	G4143	Mat8:24.11		
 Mat8:24	Mat8:24.t14	word	was	G2572	Mat8:24.12		
 Mat8:24	Mat8:24.t15	word	engulfed	G2572	Mat8:24.12		
 Mat8:24	Mat8:24.t16	word	by	G5259	Mat8:24.13		
-Mat8:24	Mat8:24.t17	word	the	G3588			Mat8:24.07+Mat8:24.10+Mat8:24.14
+Mat8:24	Mat8:24.t17	word	the	G3588	Mat8:24.14		
 Mat8:24	Mat8:24.t18	word	waves.	G2949	Mat8:24.15		
 Mat8:24	Mat8:24.t19	word	But	G1161	Mat8:24.17		
 Mat8:24	Mat8:24.t20	word	[Jesus]	G846	None		
@@ -562,10 +562,10 @@ Mat8:26	Mat8:26.t18	word	got	G1453	Mat8:26.09
 Mat8:26	Mat8:26.t19	word	up	G1453	Mat8:26.09		
 Mat8:26	Mat8:26.t20	word	[and]	G2008	None		
 Mat8:26	Mat8:26.t21	word	rebuked	G2008	Mat8:26.10		
-Mat8:26	Mat8:26.t22	word	the	G3588			Mat8:26.11+Mat8:26.14
+Mat8:26	Mat8:26.t22	word	the	G3588	Mat8:26.11		
 Mat8:26	Mat8:26.t23	word	winds	G417	Mat8:26.12		
 Mat8:26	Mat8:26.t24	word	and	G2532	Mat8:26.13		
-Mat8:26	Mat8:26.t25	word	the	G3588			Mat8:26.11+Mat8:26.14
+Mat8:26	Mat8:26.t25	word	the	G3588	Mat8:26.14		
 Mat8:26	Mat8:26.t26	word	sea,	G2281	Mat8:26.15		
 Mat8:26	Mat8:26.t27	word	and	G2532	Mat8:26.16		
 Mat8:26	Mat8:26.t28	word	it	G1096	Mat8:26.17		
@@ -586,10 +586,10 @@ Mat8:27	Mat8:27.t11	word	man]	G4217	None
 Mat8:27	Mat8:27.t12	word	is	G1510	Mat8:27.07		
 Mat8:27	Mat8:27.t13	word	this?	G3778	Mat8:27.08		
 Mat8:27	Mat8:27.t14	word	Even	G2532	Mat8:27.10		
-Mat8:27	Mat8:27.t15	word	the	G3588			Mat8:27.01+Mat8:27.11+Mat8:27.14
+Mat8:27	Mat8:27.t15	word	the	G3588	Mat8:27.11		
 Mat8:27	Mat8:27.t16	word	winds	G417	Mat8:27.12		
 Mat8:27	Mat8:27.t17	word	and	G2532	Mat8:27.13		
-Mat8:27	Mat8:27.t18	word	the	G3588			Mat8:27.01+Mat8:27.11+Mat8:27.14
+Mat8:27	Mat8:27.t18	word	the	G3588	Mat8:27.14		
 Mat8:27	Mat8:27.t19	word	sea	G2281	Mat8:27.15		
 Mat8:27	Mat8:27.t20	word	obey	G5219	Mat8:27.17		
 Mat8:27	Mat8:27.t21	word	Him!”	G846	Mat8:27.16		
@@ -600,14 +600,14 @@ Mat8:28	Mat8:28.t4	word	When	G2532	Mat8:28.01
 Mat8:28	Mat8:28.t5	word	[Jesus]	G846	None		
 Mat8:28	Mat8:28.t6	word	arrived	G2064	Mat8:28.02		
 Mat8:28	Mat8:28.t7	word	on	G1519	Mat8:28.04		
-Mat8:28	Mat8:28.t8	word	the	G3588			Mat8:28.05+Mat8:28.08+Mat8:28.10+Mat8:28.17+Mat8:28.28
+Mat8:28	Mat8:28.t8	word	the	G3588	Mat8:28.05		
 Mat8:28	Mat8:28.t9	word	other	G4008	Mat8:28.06		
 Mat8:28	Mat8:28.t10	word	side	G4008	Mat8:28.06		
 Mat8:28	Mat8:28.t11	word	in	G1519	Mat8:28.07		
-Mat8:28	Mat8:28.t12	word	the	G3588			Mat8:28.05+Mat8:28.08+Mat8:28.10+Mat8:28.17+Mat8:28.28
+Mat8:28	Mat8:28.t12	word	the	G3588	Mat8:28.08		
 Mat8:28	Mat8:28.t13	word	region	G5561	Mat8:28.09		
 Mat8:28	Mat8:28.t14	word	of	G3588	Mat8:28.10		
-Mat8:28	Mat8:28.t15	word	the	G3588			Mat8:28.05+Mat8:28.08+Mat8:28.10+Mat8:28.17+Mat8:28.28
+Mat8:28	Mat8:28.t15	word	the	G3588	Mat8:28.10		
 Mat8:28	Mat8:28.t16	word	Gadarenes,	G1046	Mat8:28.11		
 Mat8:28	Mat8:28.t17	Footnotes	BYZ, TR, and PT <i>Gergesenes</i>; other manuscripts <i>Gerasenes</i>				
 Mat8:28	Mat8:28.t18	word	He	G5221	Mat8:28.12		
@@ -619,7 +619,7 @@ Mat8:28	Mat8:28.t23	word	demon-possessed	G1139	Mat8:28.15
 Mat8:28	Mat8:28.t24	word	[men]	G1139	None		
 Mat8:28	Mat8:28.t25	word	coming	G1831	Mat8:28.19		
 Mat8:28	Mat8:28.t26	word	from	G1537	Mat8:28.16		
-Mat8:28	Mat8:28.t27	word	the	G3588			Mat8:28.05+Mat8:28.08+Mat8:28.10+Mat8:28.17+Mat8:28.28
+Mat8:28	Mat8:28.t27	word	the	G3588	Mat8:28.17		
 Mat8:28	Mat8:28.t28	word	tombs.	G3419	Mat8:28.18		
 Mat8:28	Mat8:28.t29	word	[They	G3029	None		
 Mat8:28	Mat8:28.t30	word	were]	G3029	None		
@@ -679,7 +679,7 @@ Mat8:31	Mat8:31.t10	word	out,	G1544	Mat8:31.08
 Mat8:31	Mat8:31.t11	word	send	G649	Mat8:31.11		
 Mat8:31	Mat8:31.t12	word	us	G649	Mat8:31.09		
 Mat8:31	Mat8:31.t13	word	into	G1519	Mat8:31.13		
-Mat8:31	Mat8:31.t14	word	the	G3588			Mat8:31.01+Mat8:31.14+Mat8:31.16
+Mat8:31	Mat8:31.t14	word	the	G3588	Mat8:31.14		
 Mat8:31	Mat8:31.t15	word	herd	G34	Mat8:31.15		
 Mat8:31	Mat8:31.t16	word	of	G5519	Mat8:31.17		
 Mat8:31	Mat8:31.t17	word	pigs.”	G5519	Mat8:31.17		
@@ -696,7 +696,7 @@ Mat8:32	Mat8:32.t10	word	out	G1831	Mat8:32.07
 Mat8:32	Mat8:32.t11	word	and	G565	Mat8:32.06		
 Mat8:32	Mat8:32.t12	word	went	G565	Mat8:32.08		
 Mat8:32	Mat8:32.t13	word	into	G1519	Mat8:32.09		
-Mat8:32	Mat8:32.t14	word	the	G3588			Mat8:32.05+Mat8:32.10+Mat8:32.12+Mat8:32.18+Mat8:32.20+Mat8:32.23+Mat8:32.26+Mat8:32.31
+Mat8:32	Mat8:32.t14	word	the	G3588	Mat8:32.12		
 Mat8:32	Mat8:32.t15	word	pigs,	G5519	Mat8:32.13		
 Mat8:32	Mat8:32.t16	word	and	G2532	Mat8:32.14		
 Mat8:32	Mat8:32.t17	word	the	G3588			Mat8:32.05+Mat8:32.10+Mat8:32.12+Mat8:32.18+Mat8:32.20+Mat8:32.23+Mat8:32.26+Mat8:32.31
@@ -704,16 +704,16 @@ Mat8:32	Mat8:32.t18	word	whole	G3956	Mat8:32.17
 Mat8:32	Mat8:32.t19	word	herd	G34	Mat8:32.19		
 Mat8:32	Mat8:32.t20	word	rushed	G3729	Mat8:32.16		
 Mat8:32	Mat8:32.t21	word	down	G2596	Mat8:32.22		
-Mat8:32	Mat8:32.t22	word	the	G3588			Mat8:32.05+Mat8:32.10+Mat8:32.12+Mat8:32.18+Mat8:32.20+Mat8:32.23+Mat8:32.26+Mat8:32.31
+Mat8:32	Mat8:32.t22	word	the	G3588	Mat8:32.23		
 Mat8:32	Mat8:32.t23	word	steep	G2911	Mat8:32.24		
 Mat8:32	Mat8:32.t24	word	bank	G2911	Mat8:32.24		
 Mat8:32	Mat8:32.t25	word	into	G1519	Mat8:32.25		
-Mat8:32	Mat8:32.t26	word	the	G3588			Mat8:32.05+Mat8:32.10+Mat8:32.12+Mat8:32.18+Mat8:32.20+Mat8:32.23+Mat8:32.26+Mat8:32.31
+Mat8:32	Mat8:32.t26	word	the	G3588	Mat8:32.26		
 Mat8:32	Mat8:32.t27	word	sea	G2281	Mat8:32.27		
 Mat8:32	Mat8:32.t28	word	and	G2532	Mat8:32.28		
 Mat8:32	Mat8:32.t29	word	died	G599	Mat8:32.29		
 Mat8:32	Mat8:32.t30	word	in	G1722	Mat8:32.30		
-Mat8:32	Mat8:32.t31	word	the	G3588			Mat8:32.05+Mat8:32.10+Mat8:32.12+Mat8:32.18+Mat8:32.20+Mat8:32.23+Mat8:32.26+Mat8:32.31
+Mat8:32	Mat8:32.t31	word	the	G3588	Mat8:32.31		
 Mat8:32	Mat8:32.t32	word	waters.	G5204	Mat8:32.32		
 Mat8:33	Mat8:33.t1	Paragraph Start					
 Mat8:33	Mat8:33.t2	word	Those	G3588	Mat8:33.01		
@@ -723,7 +723,7 @@ Mat8:33	Mat8:33.t5	word	pigs]	G1006	None
 Mat8:33	Mat8:33.t6	word	ran	G5343	Mat8:33.04		
 Mat8:33	Mat8:33.t7	word	off	G5343	Mat8:33.04		
 Mat8:33	Mat8:33.t8	word	into	G1519	Mat8:33.07		
-Mat8:33	Mat8:33.t9	word	the	G3588			Mat8:33.01+Mat8:33.08+Mat8:33.13+Mat8:33.14
+Mat8:33	Mat8:33.t9	word	the	G3588	Mat8:33.08		
 Mat8:33	Mat8:33.t10	word	town	G4172	Mat8:33.09		
 Mat8:33	Mat8:33.t11	word	[and]	G518	None		
 Mat8:33	Mat8:33.t12	word	reported	G518	Mat8:33.10		
@@ -733,7 +733,7 @@ Mat8:33	Mat8:33.t15	word	including	G2532	Mat8:33.12
 Mat8:33	Mat8:33.t16	word	the	G3588			Mat8:33.01+Mat8:33.08+Mat8:33.13+Mat8:33.14
 Mat8:33	Mat8:33.t17	word	[account]	G3588	None		
 Mat8:33	Mat8:33.t18	word	of	G3588	Mat8:33.13		
-Mat8:33	Mat8:33.t19	word	the	G3588			Mat8:33.01+Mat8:33.08+Mat8:33.13+Mat8:33.14
+Mat8:33	Mat8:33.t19	word	the	G3588	Mat8:33.14		
 Mat8:33	Mat8:33.t20	word	demon-possessed	G1139	Mat8:33.15		
 Mat8:33	Mat8:33.t21	word	[men].	G1139	None		
 Mat8:34	Mat8:34.t1	word	Then	G2532	Mat8:34.01		

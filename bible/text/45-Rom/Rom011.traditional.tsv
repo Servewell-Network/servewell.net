@@ -39,7 +39,7 @@ Rom11:2	Rom11:2.t11	word	you	G1492	Rom11:2.12
 Rom11:2	Rom11:2.t12	word	not	G1492	Rom11:2.11		
 Rom11:2	Rom11:2.t13	word	know	G1492	Rom11:2.12		
 Rom11:2	Rom11:2.t14	word	what	G5101	Rom11:2.15		
-Rom11:2	Rom11:2.t15	word	the	G3588			Rom11:2.03+Rom11:2.05+Rom11:2.17+Rom11:2.21+Rom11:2.24
+Rom11:2	Rom11:2.t15	word	the	G3588	Rom11:2.17		
 Rom11:2	Rom11:2.t16	word	Scripture	G1124	Rom11:2.18		
 Rom11:2	Rom11:2.t17	word	says	G3004	Rom11:2.16		
 Rom11:2	Rom11:2.t18	word	about	G1722	Rom11:2.13		
@@ -82,7 +82,7 @@ Rom11:4	Rom11:4.t1	Paragraph Start
 Rom11:4	Rom11:4.t2	word	[And]	G235	None		
 Rom11:4	Rom11:4.t3	word	what	G5101	Rom11:4.02		
 Rom11:4	Rom11:4.t4	word	[was]	G5101	None		
-Rom11:4	Rom11:4.t5	word	the	G3588			Rom11:4.05+Rom11:4.15
+Rom11:4	Rom11:4.t5	word	the	G3588	Rom11:4.05		
 Rom11:4	Rom11:4.t6	word	divine	G5538	Rom11:4.06		
 Rom11:4	Rom11:4.t7	word	reply	G5538	Rom11:4.06		
 Rom11:4	Rom11:4.t8	word	to	G846	Rom11:4.04		
@@ -110,7 +110,7 @@ Rom11:5	Rom11:5.t3	word	the	G3779			Rom11:5.05
 Rom11:5	Rom11:5.t4	word	same	G3779	Rom11:5.01		
 Rom11:5	Rom11:5.t5	word	way,	G3779	Rom11:5.01		
 Rom11:5	Rom11:5.t6	word	at	G1722	Rom11:5.04		
-Rom11:5	Rom11:5.t7	word	the	G3588			Rom11:5.05
+Rom11:5	Rom11:5.t7	word	the	G3588	Rom11:5.05		
 Rom11:5	Rom11:5.t8	word	present	G3568	Rom11:5.06		
 Rom11:5	Rom11:5.t9	word	time	G2540	Rom11:5.07		
 Rom11:5	Rom11:5.t10	word	there	G1096	Rom11:5.12		
@@ -258,7 +258,7 @@ Rom11:11	Rom11:11.t23	word	salvation	G4991	Rom11:11.14
 Rom11:11	Rom11:11.t24	word	[has	G4991	None		
 Rom11:11	Rom11:11.t25	word	come]	G4991	None		
 Rom11:11	Rom11:11.t26	word	to	G3588	Rom11:11.15		
-Rom11:11	Rom11:11.t27	word	the	G3588			Rom11:11.10+Rom11:11.13+Rom11:11.15+Rom11:11.18
+Rom11:11	Rom11:11.t27	word	the	G3588	Rom11:11.15		
 Rom11:11	Rom11:11.t28	word	Gentiles	G1484	Rom11:11.16		
 Rom11:11	Rom11:11.t29	word	to	G1519	Rom11:11.17		
 Rom11:11	Rom11:11.t30	word	make	G3863	Rom11:11.19		
@@ -347,7 +347,7 @@ Rom11:15	Rom11:15.t18	word	from	G1537	Rom11:15.14
 Rom11:15	Rom11:15.t19	word	[the]	G3498	None		
 Rom11:15	Rom11:15.t20	word	dead?	G3498	Rom11:15.15		
 Rom11:16	Rom11:16.t1	word	If	G1487	Rom11:16.10		
-Rom11:16	Rom11:16.t2	word	the	G3588			Rom11:16.03+Rom11:16.07+Rom11:16.11+Rom11:16.15
+Rom11:16	Rom11:16.t2	word	the	G3588	Rom11:16.03		
 Rom11:16	Rom11:16.t3	word	first	G536	Rom11:16.04		
 Rom11:16	Rom11:16.t4	word	part	G536	Rom11:16.04		
 Rom11:16	Rom11:16.t5	word	[of	G536	None		
@@ -357,17 +357,17 @@ Rom11:16	Rom11:16.t8	word	[is]	G40	None
 Rom11:16	Rom11:16.t9	word	holy,	G40	Rom11:16.05		
 Rom11:16	Rom11:16.t10	word	so	G2532	Rom11:16.06		
 Rom11:16	Rom11:16.t11	word	[is]	G2532	None		
-Rom11:16	Rom11:16.t12	word	the	G3588			Rom11:16.03+Rom11:16.07+Rom11:16.11+Rom11:16.15
+Rom11:16	Rom11:16.t12	word	the	G3588	Rom11:16.07		
 Rom11:16	Rom11:16.t13	word	whole	G5445	Rom11:16.08		
 Rom11:16	Rom11:16.t14	word	batch;	G5445	Rom11:16.08		
 Rom11:16	Rom11:16.t15	word	if	G1487	Rom11:16.10		
-Rom11:16	Rom11:16.t16	word	the	G3588			Rom11:16.03+Rom11:16.07+Rom11:16.11+Rom11:16.15
+Rom11:16	Rom11:16.t16	word	the	G3588	Rom11:16.11		
 Rom11:16	Rom11:16.t17	word	root	G4491	Rom11:16.12		
 Rom11:16	Rom11:16.t18	word	[is]	G40	None		
 Rom11:16	Rom11:16.t19	word	holy,	G40	Rom11:16.13		
 Rom11:16	Rom11:16.t20	word	so	G2532	Rom11:16.14		
 Rom11:16	Rom11:16.t21	word	[are]	G2532	None		
-Rom11:16	Rom11:16.t22	word	the	G3588			Rom11:16.03+Rom11:16.07+Rom11:16.11+Rom11:16.15
+Rom11:16	Rom11:16.t22	word	the	G3588	Rom11:16.15		
 Rom11:16	Rom11:16.t23	word	branches.	G2798	Rom11:16.16		
 Rom11:17	Rom11:17.t1	Paragraph Start					
 Rom11:17	Rom11:17.t2	word	Now	G1161	Rom11:17.08		
@@ -394,10 +394,10 @@ Rom11:17	Rom11:17.t22	word	others]	G846	None
 Rom11:17	Rom11:17.t23	word	to	G4791	Rom11:17.15		
 Rom11:17	Rom11:17.t24	word	share	G4791	Rom11:17.15		
 Rom11:17	Rom11:17.t25	word	in	G3588	Rom11:17.11		
-Rom11:17	Rom11:17.t26	word	the	G3588			Rom11:17.04+Rom11:17.16+Rom11:17.19+Rom11:17.21
+Rom11:17	Rom11:17.t26	word	the	G3588	Rom11:17.19		
 Rom11:17	Rom11:17.t27	word	nourishment	G4096	Rom11:17.20		
 Rom11:17	Rom11:17.t28	word	of	G3588	Rom11:17.19		
-Rom11:17	Rom11:17.t29	word	the	G3588			Rom11:17.04+Rom11:17.16+Rom11:17.19+Rom11:17.21
+Rom11:17	Rom11:17.t29	word	the	G3588	Rom11:17.21		
 Rom11:17	Rom11:17.t30	word	olive	G1636	Rom11:17.22		
 Rom11:17	Rom11:17.t31	word	root,	G4491	Rom11:17.17		
 Rom11:18	Rom11:18.t1	word	{do}	G3361	None		
@@ -415,10 +415,10 @@ Rom11:18	Rom11:18.t12	word	You	G4771	Rom11:18.09
 Rom11:18	Rom11:18.t13	word	{do}	G3756	None		
 Rom11:18	Rom11:18.t14	word	not	G3756	Rom11:18.08		
 Rom11:18	Rom11:18.t15	word	support	G941	Rom11:18.12		
-Rom11:18	Rom11:18.t16	word	the	G3588			Rom11:18.03+Rom11:18.10+Rom11:18.14
+Rom11:18	Rom11:18.t16	word	the	G3588	Rom11:18.10		
 Rom11:18	Rom11:18.t17	word	root,	G4491	Rom11:18.11		
 Rom11:18	Rom11:18.t18	word	but	G235	Rom11:18.13		
-Rom11:18	Rom11:18.t19	word	the	G3588			Rom11:18.03+Rom11:18.10+Rom11:18.14
+Rom11:18	Rom11:18.t19	word	the	G3588	Rom11:18.14		
 Rom11:18	Rom11:18.t20	word	root	G4491	Rom11:18.15		
 Rom11:18	Rom11:18.t21	word	[supports]	G4491	Rom11:18.15		
 Rom11:18	Rom11:18.t22	word	you.	G4771	Rom11:18.16		
@@ -599,11 +599,11 @@ Rom11:25	Rom11:25.t27	word	come	G1096	Rom11:25.22
 Rom11:25	Rom11:25.t28	word	to	G2474	Rom11:25.21		
 Rom11:25	Rom11:25.t29	word	Israel,	G2474	Rom11:25.21		
 Rom11:25	Rom11:25.t30	word	until	G891	Rom11:25.23		
-Rom11:25	Rom11:25.t31	word	the	G3588			Rom11:25.07+Rom11:25.20+Rom11:25.25+Rom11:25.27
+Rom11:25	Rom11:25.t31	word	the	G3588	Rom11:25.25		
 Rom11:25	Rom11:25.t32	word	full	G4138	Rom11:25.26		
 Rom11:25	Rom11:25.t33	word	number	G4138	Rom11:25.26		
 Rom11:25	Rom11:25.t34	word	of	G3588	Rom11:25.27		
-Rom11:25	Rom11:25.t35	word	the	G3588			Rom11:25.07+Rom11:25.20+Rom11:25.25+Rom11:25.27
+Rom11:25	Rom11:25.t35	word	the	G3588	Rom11:25.27		
 Rom11:25	Rom11:25.t36	word	Gentiles	G1484	Rom11:25.28		
 Rom11:25	Rom11:25.t37	word	has	G1525	Rom11:25.22		
 Rom11:25	Rom11:25.t38	word	come	G1525	Rom11:25.29		
@@ -620,7 +620,7 @@ Rom11:26	Rom11:26.t9	word	it	G1125	Rom11:26.07
 Rom11:26	Rom11:26.t10	word	is	G1125	Rom11:26.07		
 Rom11:26	Rom11:26.t11	word	written:	G1125	Rom11:26.07		
 Rom11:26	Rom11:26.t12	Paragraph Start					
-Rom11:26	Rom11:26.t13	word	“The	G3588			Rom11:26.11
+Rom11:26	Rom11:26.t13	word	“The	G3588	Rom11:26.11		
 Rom11:26	Rom11:26.t14	word	Deliverer	G4506	Rom11:26.12		
 Rom11:26	Rom11:26.t15	word	will	G2240	Rom11:26.08		
 Rom11:26	Rom11:26.t16	word	come	G2240	Rom11:26.08		
@@ -651,7 +651,7 @@ Rom11:27	Rom11:27.t15	word	sins.”	G266	Rom11:27.11
 Rom11:27	Rom11:27.t16	Footnotes	Isaiah 27:9 and Isaiah 59:20–21; see also LXX				
 Rom11:28	Rom11:28.t1	Paragraph Start					
 Rom11:28	Rom11:28.t2	word	Regarding	G2596	Rom11:28.01		
-Rom11:28	Rom11:28.t3	word	the	G3588			Rom11:28.03+Rom11:28.10+Rom11:28.14
+Rom11:28	Rom11:28.t3	word	the	G3588	Rom11:28.03		
 Rom11:28	Rom11:28.t4	word	gospel,	G2098	Rom11:28.04		
 Rom11:28	Rom11:28.t5	word	[they	G2190	None		
 Rom11:28	Rom11:28.t6	word	are]	G2190	None		
@@ -668,7 +668,7 @@ Rom11:28	Rom11:28.t16	word	loved	G27	Rom11:28.12
 Rom11:28	Rom11:28.t17	word	on	G1223	Rom11:28.13		
 Rom11:28	Rom11:28.t18	word	account	G1223	Rom11:28.13		
 Rom11:28	Rom11:28.t19	word	of	G1223	Rom11:28.13		
-Rom11:28	Rom11:28.t20	word	the	G3588			Rom11:28.03+Rom11:28.10+Rom11:28.14
+Rom11:28	Rom11:28.t20	word	the	G3588	Rom11:28.14		
 Rom11:28	Rom11:28.t21	word	patriarchs.	G3962	Rom11:28.15		
 Rom11:29	Rom11:29.t1	word	For	G1063	Rom11:29.02		
 Rom11:29	Rom11:29.t2	word	God’s	G2316	Rom11:29.09		
@@ -806,7 +806,7 @@ Rom11:36	Rom11:36.t14	Paragraph Start
 Rom11:36	Rom11:36.t15	word	To	G846	Rom11:36.12		
 Rom11:36	Rom11:36.t16	word	Him	G846	Rom11:36.12		
 Rom11:36	Rom11:36.t17	word	[be]	G846	None		
-Rom11:36	Rom11:36.t18	word	the	G3588			Rom11:36.10+Rom11:36.13+Rom11:36.16
+Rom11:36	Rom11:36.t18	word	the	G3588	Rom11:36.13		
 Rom11:36	Rom11:36.t19	word	glory	G1391	Rom11:36.14		
 Rom11:36	Rom11:36.t20	word	forever!	G165	Rom11:36.17		
 Rom11:36	Rom11:36.t21	word	Amen.	G281	Rom11:36.18		

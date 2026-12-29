@@ -83,7 +83,7 @@ Jas4:4	Jas4:4.t8	word	know	G1492	Jas4:4.05
 Jas4:4	Jas4:4.t9	word	that	G3754	Jas4:4.06		
 Jas4:4	Jas4:4.t10	word	friendship	G5373	Jas4:4.08		
 Jas4:4	Jas4:4.t11	word	with	G3588	Jas4:4.07		
-Jas4:4	Jas4:4.t12	word	the	G3588			Jas4:4.07+Jas4:4.09+Jas4:4.12+Jas4:4.21+Jas4:4.24
+Jas4:4	Jas4:4.t12	word	the	G3588	Jas4:4.09		
 Jas4:4	Jas4:4.t13	word	world	G2889	Jas4:4.10		
 Jas4:4	Jas4:4.t14	word	is	G1510	Jas4:4.14		
 Jas4:4	Jas4:4.t15	word	hostility	G2189	Jas4:4.11		
@@ -97,7 +97,7 @@ Jas4:4	Jas4:4.t22	word	be	G1510	Jas4:4.20
 Jas4:4	Jas4:4.t23	word	a	G5384			Jas4:4.07+Jas4:4.09+Jas4:4.12+Jas4:4.21+Jas4:4.24
 Jas4:4	Jas4:4.t24	word	friend	G5384	Jas4:4.19		
 Jas4:4	Jas4:4.t25	word	of	G3588	Jas4:4.21		
-Jas4:4	Jas4:4.t26	word	the	G3588			Jas4:4.07+Jas4:4.09+Jas4:4.12+Jas4:4.21+Jas4:4.24
+Jas4:4	Jas4:4.t26	word	the	G3588	Jas4:4.21		
 Jas4:4	Jas4:4.t27	word	world	G2889	Jas4:4.22		
 Jas4:4	Jas4:4.t28	word	renders	G2525	Jas4:4.26		
 Jas4:4	Jas4:4.t29	word	himself	G2525	Jas4:4.26		
@@ -110,13 +110,13 @@ Jas4:5	Jas4:5.t1	word	Or	G2228	Jas4:5.01
 Jas4:5	Jas4:5.t2	word	do	G1380	Jas4:5.02		
 Jas4:5	Jas4:5.t3	word	you	G1380	Jas4:5.02		
 Jas4:5	Jas4:5.t4	word	think	G1380	Jas4:5.02		
-Jas4:5	Jas4:5.t5	word	the	G3588			Jas4:5.05+Jas4:5.11
+Jas4:5	Jas4:5.t5	word	the	G3588	Jas4:5.05		
 Jas4:5	Jas4:5.t6	word	Scripture	G1124	Jas4:5.06		
 Jas4:5	Jas4:5.t7	word	says	G3004	Jas4:5.07		
 Jas4:5	Jas4:5.t8	word	without	G2761	Jas4:5.04		
 Jas4:5	Jas4:5.t9	word	reason	G2761	Jas4:5.04		
 Jas4:5	Jas4:5.t10	word	[that]	G2761	None		
-Jas4:5	Jas4:5.t11	word	the	G3588			Jas4:5.05+Jas4:5.11
+Jas4:5	Jas4:5.t11	word	the	G3588	Jas4:5.11		
 Jas4:5	Jas4:5.t12	word	Spirit	G4151	Jas4:5.12		
 Jas4:5	Jas4:5.t13	Footnotes	Or <i>the spirit</i>				
 Jas4:5	Jas4:5.t14	word	He	G2730	Jas4:5.14		
@@ -160,7 +160,7 @@ Jas4:7	Jas4:7.t5	word	then,	G3767	Jas4:7.02
 Jas4:7	Jas4:7.t6	word	to	G2316	Jas4:7.04		
 Jas4:7	Jas4:7.t7	word	God.	G2316	Jas4:7.04		
 Jas4:7	Jas4:7.t8	word	Resist	G436	Jas4:7.05		
-Jas4:7	Jas4:7.t9	word	the	G3588			Jas4:7.03+Jas4:7.07
+Jas4:7	Jas4:7.t9	word	the	G3588	Jas4:7.07		
 Jas4:7	Jas4:7.t10	word	devil,	G1228	Jas4:7.08		
 Jas4:7	Jas4:7.t11	word	and	G2532	Jas4:7.09		
 Jas4:7	Jas4:7.t12	word	he	G5343	Jas4:7.10		
@@ -263,7 +263,7 @@ Jas4:12	Jas4:12.t4	word	one	G1520	Jas4:12.01
 Jas4:12	Jas4:12.t5	word	Lawgiver	G3550	Jas4:12.04		
 Jas4:12	Jas4:12.t6	word	and	G2532	Jas4:12.05		
 Jas4:12	Jas4:12.t7	word	Judge,	G2923	Jas4:12.06		
-Jas4:12	Jas4:12.t8	word	the	G3588			Jas4:12.03+Jas4:12.07+Jas4:12.16+Jas4:12.18
+Jas4:12	Jas4:12.t8	word	the	G3588	Jas4:12.07		
 Jas4:12	Jas4:12.t9	word	[One	G3588	None		
 Jas4:12	Jas4:12.t10	word	who]	G3588	None		
 Jas4:12	Jas4:12.t11	word	is	G1410	Jas4:12.08		
@@ -343,7 +343,7 @@ Jas4:15	Jas4:15.t4	word	[ought]	G4771	None
 Jas4:15	Jas4:15.t5	word	to	G3004	Jas4:15.03		
 Jas4:15	Jas4:15.t6	word	say,	G3004	Jas4:15.03		
 Jas4:15	Jas4:15.t7	word	“If	G1437	Jas4:15.05		
-Jas4:15	Jas4:15.t8	word	the	G3588			Jas4:15.02+Jas4:15.06
+Jas4:15	Jas4:15.t8	word	the	G3588	Jas4:15.06		
 Jas4:15	Jas4:15.t9	word	Lord	G2962	Jas4:15.07		
 Jas4:15	Jas4:15.t10	word	is	G2309	Jas4:15.08		
 Jas4:15	Jas4:15.t11	word	willing,	G2309	Jas4:15.08		

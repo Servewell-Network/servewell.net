@@ -35,12 +35,12 @@ Mrk2:2	Mrk2:2.t12	word	room,	G5562	Mrk2:2.07
 Mrk2:2	Mrk2:2.t13	word	not	G3366	Mrk2:2.08		
 Mrk2:2	Mrk2:2.t14	word	even	G3366	Mrk2:2.08		
 Mrk2:2	Mrk2:2.t15	word	outside	G4314	Mrk2:2.10		
-Mrk2:2	Mrk2:2.t16	word	the	G3588			Mrk2:2.09+Mrk2:2.11+Mrk2:2.16
+Mrk2:2	Mrk2:2.t16	word	the	G3588	Mrk2:2.11		
 Mrk2:2	Mrk2:2.t17	word	door,	G2374	Mrk2:2.12		
 Mrk2:2	Mrk2:2.t18	word	[as	G2980	None		
 Mrk2:2	Mrk2:2.t19	word	Jesus]	G2980	None		
 Mrk2:2	Mrk2:2.t20	word	spoke	G2980	Mrk2:2.14		
-Mrk2:2	Mrk2:2.t21	word	the	G3588			Mrk2:2.09+Mrk2:2.11+Mrk2:2.16
+Mrk2:2	Mrk2:2.t21	word	the	G3588	Mrk2:2.16		
 Mrk2:2	Mrk2:2.t22	word	word	G3056	Mrk2:2.17		
 Mrk2:2	Mrk2:2.t23	word	to	G846	Mrk2:2.15		
 Mrk2:2	Mrk2:2.t24	word	them.	G846	Mrk2:2.15		
@@ -65,11 +65,11 @@ Mrk2:4	Mrk2:4.t6	word	get	G4374	Mrk2:4.04
 Mrk2:4	Mrk2:4.t7	word	to	G4374	Mrk2:4.04		
 Mrk2:4	Mrk2:4.t8	word	[Jesus]	G846	None		
 Mrk2:4	Mrk2:4.t9	word	through	G1223	Mrk2:4.06		
-Mrk2:4	Mrk2:4.t10	word	the	G3588			Mrk2:4.07+Mrk2:4.10+Mrk2:4.17+Mrk2:4.20
+Mrk2:4	Mrk2:4.t10	word	the	G3588	Mrk2:4.07		
 Mrk2:4	Mrk2:4.t11	word	crowd,	G3793	Mrk2:4.08		
 Mrk2:4	Mrk2:4.t12	word	they	G648	Mrk2:4.09		
 Mrk2:4	Mrk2:4.t13	word	uncovered	G648	Mrk2:4.09		
-Mrk2:4	Mrk2:4.t14	word	the	G3588			Mrk2:4.07+Mrk2:4.10+Mrk2:4.17+Mrk2:4.20
+Mrk2:4	Mrk2:4.t14	word	the	G3588	Mrk2:4.10		
 Mrk2:4	Mrk2:4.t15	word	roof	G4721	Mrk2:4.11		
 Mrk2:4	Mrk2:4.t16	word	above	G3699	Mrk2:4.12		
 Mrk2:4	Mrk2:4.t17	word	Him,	G3699	Mrk2:4.12		
@@ -78,7 +78,7 @@ Mrk2:4	Mrk2:4.t19	word	an	G1846			Mrk2:4.07+Mrk2:4.10+Mrk2:4.17+Mrk2:4.20
 Mrk2:4	Mrk2:4.t20	word	opening,	G1846	Mrk2:4.15		
 Mrk2:4	Mrk2:4.t21	word	[and]	G5465	None		
 Mrk2:4	Mrk2:4.t22	word	lowered	G5465	Mrk2:4.16		
-Mrk2:4	Mrk2:4.t23	word	the	G3588			Mrk2:4.07+Mrk2:4.10+Mrk2:4.17+Mrk2:4.20
+Mrk2:4	Mrk2:4.t23	word	the	G3588	Mrk2:4.20		
 Mrk2:4	Mrk2:4.t24	word	paralytic	G3885	Mrk2:4.21		
 Mrk2:4	Mrk2:4.t25	word	on	G3699	Mrk2:4.19		
 Mrk2:4	Mrk2:4.t26	word	[his]	G3588	None		
@@ -92,7 +92,7 @@ Mrk2:5	Mrk2:5.t6	word	faith,	G4102	Mrk2:5.07
 Mrk2:5	Mrk2:5.t7	word	He	G3004	Mrk2:5.09		
 Mrk2:5	Mrk2:5.t8	word	said	G3004	Mrk2:5.09		
 Mrk2:5	Mrk2:5.t9	word	to	G3588	Mrk2:5.10		
-Mrk2:5	Mrk2:5.t10	word	the	G3588			Mrk2:5.04+Mrk2:5.06+Mrk2:5.10+Mrk2:5.15
+Mrk2:5	Mrk2:5.t10	word	the	G3588	Mrk2:5.10		
 Mrk2:5	Mrk2:5.t11	word	paralytic,	G3885	Mrk2:5.11		
 Mrk2:5	Mrk2:5.t12	Paragraph Start					
 Mrk2:5	Mrk2:5.t13	word	“Son,	G5043	Mrk2:5.12		
@@ -105,7 +105,7 @@ Mrk2:6	Mrk2:6.t1	Paragraph Start
 Mrk2:6	Mrk2:6.t2	word	But	G1161	Mrk2:6.02		
 Mrk2:6	Mrk2:6.t3	word	some	G5100	Mrk2:6.03		
 Mrk2:6	Mrk2:6.t4	word	of	G3588	Mrk2:6.04		
-Mrk2:6	Mrk2:6.t5	word	the	G3588			Mrk2:6.04+Mrk2:6.11
+Mrk2:6	Mrk2:6.t5	word	the	G3588	Mrk2:6.04		
 Mrk2:6	Mrk2:6.t6	word	scribes	G1122	Mrk2:6.05		
 Mrk2:6	Mrk2:6.t7	word	were	G1510	Mrk2:6.01		
 Mrk2:6	Mrk2:6.t8	word	sitting	G2521	Mrk2:6.07		
@@ -193,7 +193,7 @@ Mrk2:10	Mrk2:10.t4	word	you	G1492	Mrk2:10.03
 Mrk2:10	Mrk2:10.t5	word	may	G1492	Mrk2:10.03		
 Mrk2:10	Mrk2:10.t6	word	know	G1492	Mrk2:10.03		
 Mrk2:10	Mrk2:10.t7	word	that	G3754	Mrk2:10.04		
-Mrk2:10	Mrk2:10.t8	word	the	G3588			Mrk2:10.07+Mrk2:10.09+Mrk2:10.14+Mrk2:10.17
+Mrk2:10	Mrk2:10.t8	word	the	G3588	Mrk2:10.07		
 Mrk2:10	Mrk2:10.t9	word	Son	G5207	Mrk2:10.08		
 Mrk2:10	Mrk2:10.t10	word	of	G444	Mrk2:10.10		
 Mrk2:10	Mrk2:10.t11	word	Man	G444	Mrk2:10.10		
@@ -208,7 +208,7 @@ Mrk2:10	Mrk2:10.t19	End Text	</span>
 Mrk2:10	Mrk2:10.t20	word	He	G3004	Mrk2:10.16		
 Mrk2:10	Mrk2:10.t21	word	said	G3004	Mrk2:10.16		
 Mrk2:10	Mrk2:10.t22	word	to	G3588	Mrk2:10.17		
-Mrk2:10	Mrk2:10.t23	word	the	G3588			Mrk2:10.07+Mrk2:10.09+Mrk2:10.14+Mrk2:10.17
+Mrk2:10	Mrk2:10.t23	word	the	G3588	Mrk2:10.17		
 Mrk2:10	Mrk2:10.t24	word	paralytic,	G3885	Mrk2:10.18		
 Mrk2:11	Mrk2:11.t1	Paragraph Start					
 Mrk2:11	Mrk2:11.t2	word	“I	G3004	Mrk2:11.02		
@@ -270,10 +270,10 @@ Mrk2:13	Mrk2:13.t6	word	[Jesus]	G1831	None
 Mrk2:13	Mrk2:13.t7	word	went	G1831	Mrk2:13.02		
 Mrk2:13	Mrk2:13.t8	word	out	G1831	Mrk2:13.02		
 Mrk2:13	Mrk2:13.t9	word	beside	G3844	Mrk2:13.04		
-Mrk2:13	Mrk2:13.t10	word	the	G3588			Mrk2:13.05+Mrk2:13.09
+Mrk2:13	Mrk2:13.t10	word	the	G3588	Mrk2:13.05		
 Mrk2:13	Mrk2:13.t11	word	sea.	G2281	Mrk2:13.06		
 Mrk2:13	Mrk2:13.t12	word	All	G3956	Mrk2:13.08		
-Mrk2:13	Mrk2:13.t13	word	the	G3588			Mrk2:13.05+Mrk2:13.09
+Mrk2:13	Mrk2:13.t13	word	the	G3588	Mrk2:13.09		
 Mrk2:13	Mrk2:13.t14	word	people	G3793	Mrk2:13.10		
 Mrk2:13	Mrk2:13.t15	word	came	G2064	Mrk2:13.11		
 Mrk2:13	Mrk2:13.t16	word	to	G4314	Mrk2:13.12		
@@ -297,7 +297,7 @@ Mrk2:14	Mrk2:14.t11	word	of	G256	Mrk2:14.07
 Mrk2:14	Mrk2:14.t12	word	Alphaeus	G256	Mrk2:14.07		
 Mrk2:14	Mrk2:14.t13	word	sitting	G2521	Mrk2:14.08		
 Mrk2:14	Mrk2:14.t14	word	at	G1909	Mrk2:14.09		
-Mrk2:14	Mrk2:14.t15	word	the	G3588			Mrk2:14.05+Mrk2:14.06+Mrk2:14.10
+Mrk2:14	Mrk2:14.t15	word	the	G3588	Mrk2:14.10		
 Mrk2:14	Mrk2:14.t16	word	tax	G5058	Mrk2:14.11		
 Mrk2:14	Mrk2:14.t17	word	booth.	G5058	Mrk2:14.11		
 Mrk2:14	Mrk2:14.t18	Paragraph Start					
@@ -342,7 +342,7 @@ Mrk2:15	Mrk2:15.t25	word	who	G190	Mrk2:15.27
 Mrk2:15	Mrk2:15.t26	word	followed	G190	Mrk2:15.27		
 Mrk2:15	Mrk2:15.t27	word	Him.	G846	Mrk2:15.28		
 Mrk2:16	Mrk2:16.t1	word	When	G2532	Mrk2:16.01		
-Mrk2:16	Mrk2:16.t2	word	the	G3588			Mrk2:16.02+Mrk2:16.05+Mrk2:16.12+Mrk2:16.17+Mrk2:16.23
+Mrk2:16	Mrk2:16.t2	word	the	G3588	Mrk2:16.02		
 Mrk2:16	Mrk2:16.t3	word	scribes	G1122	Mrk2:16.03		
 Mrk2:16	Mrk2:16.t4	word	who	G3588	Mrk2:16.02		
 Mrk2:16	Mrk2:16.t5	word	[were]	G3588	None		
@@ -378,14 +378,14 @@ Mrk2:17	Mrk2:17.t8	Paragraph Start
 Mrk2:17	Mrk2:17.t9	word	“[It	G3756	None		
 Mrk2:17	Mrk2:17.t10	word	is]	G3756	None		
 Mrk2:17	Mrk2:17.t11	word	not	G3756	Mrk2:17.08		
-Mrk2:17	Mrk2:17.t12	word	the	G3588			Mrk2:17.03+Mrk2:17.11+Mrk2:17.15
+Mrk2:17	Mrk2:17.t12	word	the	G3588	Mrk2:17.11		
 Mrk2:17	Mrk2:17.t13	word	healthy	G2480	Mrk2:17.12		
 Mrk2:17	Mrk2:17.t14	word	[who]	G2192	None		
 Mrk2:17	Mrk2:17.t15	word	need	G5532	Mrk2:17.09		
 Mrk2:17	Mrk2:17.t16	word	a	G2395			Mrk2:17.03+Mrk2:17.11+Mrk2:17.15
 Mrk2:17	Mrk2:17.t17	word	doctor,	G2395	Mrk2:17.13		
 Mrk2:17	Mrk2:17.t18	word	but	G235	Mrk2:17.14		
-Mrk2:17	Mrk2:17.t19	word	the	G3588			Mrk2:17.03+Mrk2:17.11+Mrk2:17.15
+Mrk2:17	Mrk2:17.t19	word	the	G3588	Mrk2:17.15		
 Mrk2:17	Mrk2:17.t20	word	sick.	G2560	Mrk2:17.16		
 Mrk2:17	Mrk2:17.t21	word	I	G2064	Mrk2:17.19		
 Mrk2:17	Mrk2:17.t22	word	have	G2064	Mrk2:17.19		
@@ -405,7 +405,7 @@ Mrk2:18	Mrk2:18.t4	word	Now	G2532	Mrk2:18.01
 Mrk2:18	Mrk2:18.t5	word	John’s	G2491	Mrk2:18.05		
 Mrk2:18	Mrk2:18.t6	word	disciples	G3101	Mrk2:18.04		
 Mrk2:18	Mrk2:18.t7	word	and	G2532	Mrk2:18.06		
-Mrk2:18	Mrk2:18.t8	word	the	G3588			Mrk2:18.03+Mrk2:18.07+Mrk2:18.08+Mrk2:18.18+Mrk2:18.22+Mrk2:18.24+Mrk2:18.27
+Mrk2:18	Mrk2:18.t8	word	the	G3588	Mrk2:18.08		
 Mrk2:18	Mrk2:18.t9	word	Pharisees	G5330	Mrk2:18.09		
 Mrk2:18	Mrk2:18.t10	word	were	G1510	Mrk2:18.02		
 Mrk2:18	Mrk2:18.t11	word	often	G1510	Mrk2:18.02		
@@ -428,7 +428,7 @@ Mrk2:18	Mrk2:18.t27	word	disciples	G3101	Mrk2:18.19
 Mrk2:18	Mrk2:18.t28	word	and	G2532	Mrk2:18.21		
 Mrk2:18	Mrk2:18.t29	word	[those]	G3101	None		
 Mrk2:18	Mrk2:18.t30	word	of	G3588	Mrk2:18.07		
-Mrk2:18	Mrk2:18.t31	word	the	G3588			Mrk2:18.03+Mrk2:18.07+Mrk2:18.08+Mrk2:18.18+Mrk2:18.22+Mrk2:18.24+Mrk2:18.27
+Mrk2:18	Mrk2:18.t31	word	the	G3588	Mrk2:18.08		
 Mrk2:18	Mrk2:18.t32	word	Pharisees?”	G5330	Mrk2:18.09		
 Mrk2:19	Mrk2:19.t1	Paragraph Start					
 Mrk2:19	Mrk2:19.t2	word	Jesus	G2424	Mrk2:19.05		
@@ -436,10 +436,10 @@ Mrk2:19	Mrk2:19.t3	word	replied,	G2036	Mrk2:19.02
 Mrk2:19	Mrk2:19.t4	Paragraph Start					
 Mrk2:19	Mrk2:19.t5	word	“How	G1410	Mrk2:19.07		
 Mrk2:19	Mrk2:19.t6	word	can	G1410	Mrk2:19.07		
-Mrk2:19	Mrk2:19.t7	word	the	G3588			Mrk2:19.04+Mrk2:19.08+Mrk2:19.10+Mrk2:19.14+Mrk2:19.23
+Mrk2:19	Mrk2:19.t7	word	the	G3588	Mrk2:19.08		
 Mrk2:19	Mrk2:19.t8	word	guests	G5207	Mrk2:19.09		
 Mrk2:19	Mrk2:19.t9	word	of	G3588	Mrk2:19.10		
-Mrk2:19	Mrk2:19.t10	word	the	G3588			Mrk2:19.04+Mrk2:19.08+Mrk2:19.10+Mrk2:19.14+Mrk2:19.23
+Mrk2:19	Mrk2:19.t10	word	the	G3588	Mrk2:19.10		
 Mrk2:19	Mrk2:19.t11	word	bridegroom	G3567	Mrk2:19.11		
 Mrk2:19	Mrk2:19.t12	word	fast	G3522	Mrk2:19.19		
 Mrk2:19	Mrk2:19.t13	word	while	G3739	Mrk2:19.13		
@@ -463,7 +463,7 @@ Mrk2:20	Mrk2:20.t3	word	time	G2250	Mrk2:20.03
 Mrk2:20	Mrk2:20.t4	word	will	G2064	Mrk2:20.01		
 Mrk2:20	Mrk2:20.t5	word	come	G2064	Mrk2:20.01		
 Mrk2:20	Mrk2:20.t6	word	when	G3752	Mrk2:20.04		
-Mrk2:20	Mrk2:20.t7	word	the	G3588			Mrk2:20.08+Mrk2:20.15
+Mrk2:20	Mrk2:20.t7	word	the	G3588	Mrk2:20.08		
 Mrk2:20	Mrk2:20.t8	word	bridegroom	G3566	Mrk2:20.09		
 Mrk2:20	Mrk2:20.t9	word	will	G522	Mrk2:20.12		
 Mrk2:20	Mrk2:20.t10	word	be	G522	Mrk2:20.05		
@@ -493,7 +493,7 @@ Mrk2:21	Mrk2:21.t15	word	garment.	G2440	Mrk2:21.08
 Mrk2:21	Mrk2:21.t16	word	If	G1487	Mrk2:21.10		
 Mrk2:21	Mrk2:21.t17	word	he	G1487	Mrk2:21.10		
 Mrk2:21	Mrk2:21.t18	word	does,	G1487	Mrk2:21.10		
-Mrk2:21	Mrk2:21.t19	word	the	G3588			Mrk2:21.14+Mrk2:21.18+Mrk2:21.20
+Mrk2:21	Mrk2:21.t19	word	the	G3588	Mrk2:21.14		
 Mrk2:21	Mrk2:21.t20	word	[new]	G4138	None		
 Mrk2:21	Mrk2:21.t21	word	piece	G4138	Mrk2:21.15		
 Mrk2:21	Mrk2:21.t22	word	will	G142	Mrk2:21.13		
@@ -521,18 +521,18 @@ Mrk2:22	Mrk2:22.t10	word	wineskins.	G779	Mrk2:22.07
 Mrk2:22	Mrk2:22.t11	word	If	G1487	Mrk2:22.09		
 Mrk2:22	Mrk2:22.t12	word	he	G1487	Mrk2:22.09		
 Mrk2:22	Mrk2:22.t13	word	does,	G1487	Mrk2:22.09		
-Mrk2:22	Mrk2:22.t14	word	the	G3588			Mrk2:22.13+Mrk2:22.15+Mrk2:22.17+Mrk2:22.20+Mrk2:22.24
+Mrk2:22	Mrk2:22.t14	word	the	G3588	Mrk2:22.13		
 Mrk2:22	Mrk2:22.t15	word	wine	G3631	Mrk2:22.14		
 Mrk2:22	Mrk2:22.t16	word	will	G4486	Mrk2:22.12		
 Mrk2:22	Mrk2:22.t17	word	burst	G4486	Mrk2:22.12		
-Mrk2:22	Mrk2:22.t18	word	the	G3588			Mrk2:22.13+Mrk2:22.15+Mrk2:22.17+Mrk2:22.20+Mrk2:22.24
+Mrk2:22	Mrk2:22.t18	word	the	G3588	Mrk2:22.17		
 Mrk2:22	Mrk2:22.t19	word	skins,	G779	Mrk2:22.18		
 Mrk2:22	Mrk2:22.t20	word	and	G2532	Mrk2:22.19		
 Mrk2:22	Mrk2:22.t21	word	[both]	G2532	None		
-Mrk2:22	Mrk2:22.t22	word	the	G3588			Mrk2:22.13+Mrk2:22.15+Mrk2:22.17+Mrk2:22.20+Mrk2:22.24
+Mrk2:22	Mrk2:22.t22	word	the	G3588	Mrk2:22.17		
 Mrk2:22	Mrk2:22.t23	word	wine	G3631	Mrk2:22.18		
 Mrk2:22	Mrk2:22.t24	word	and	G2532	Mrk2:22.19		
-Mrk2:22	Mrk2:22.t25	word	the	G3588			Mrk2:22.13+Mrk2:22.15+Mrk2:22.17+Mrk2:22.20+Mrk2:22.24
+Mrk2:22	Mrk2:22.t25	word	the	G3588	Mrk2:22.17		
 Mrk2:22	Mrk2:22.t26	word	wineskins	G779	Mrk2:22.18		
 Mrk2:22	Mrk2:22.t27	word	will	G622	Mrk2:22.26		
 Mrk2:22	Mrk2:22.t28	word	be	G622	Mrk2:22.26		
@@ -555,7 +555,7 @@ Mrk2:23	Mrk2:23.t6	word	[Jesus]	G846	None
 Mrk2:23	Mrk2:23.t7	word	was	G3899	Mrk2:23.07		
 Mrk2:23	Mrk2:23.t8	word	passing	G3899	Mrk2:23.07		
 Mrk2:23	Mrk2:23.t9	word	through	G1223	Mrk2:23.08		
-Mrk2:23	Mrk2:23.t10	word	the	G3588			Mrk2:23.05+Mrk2:23.09+Mrk2:23.12+Mrk2:23.19
+Mrk2:23	Mrk2:23.t10	word	the	G3588	Mrk2:23.09		
 Mrk2:23	Mrk2:23.t11	word	grainfields,	G4702	Mrk2:23.10		
 Mrk2:23	Mrk2:23.t12	word	and	G2532	Mrk2:23.11		
 Mrk2:23	Mrk2:23.t13	word	His	G846	Mrk2:23.14		
@@ -563,7 +563,7 @@ Mrk2:23	Mrk2:23.t14	word	disciples	G3101	Mrk2:23.13
 Mrk2:23	Mrk2:23.t15	word	began	G756	Mrk2:23.15		
 Mrk2:23	Mrk2:23.t16	word	to	G5089	Mrk2:23.18		
 Mrk2:23	Mrk2:23.t17	word	pick	G5089	Mrk2:23.18		
-Mrk2:23	Mrk2:23.t18	word	the	G3588			Mrk2:23.05+Mrk2:23.09+Mrk2:23.12+Mrk2:23.19
+Mrk2:23	Mrk2:23.t18	word	the	G3588	Mrk2:23.19		
 Mrk2:23	Mrk2:23.t19	word	heads	G4719	Mrk2:23.20		
 Mrk2:23	Mrk2:23.t20	word	of	G4719	Mrk2:23.20		
 Mrk2:23	Mrk2:23.t21	word	grain	G4719	Mrk2:23.20		
@@ -572,7 +572,7 @@ Mrk2:23	Mrk2:23.t23	word	they	G4160	Mrk2:23.17
 Mrk2:23	Mrk2:23.t24	word	walked	G4160	Mrk2:23.17		
 Mrk2:23	Mrk2:23.t25	word	along.	G4160	Mrk2:23.17		
 Mrk2:24	Mrk2:24.t1	word	[So]	G2532	None		
-Mrk2:24	Mrk2:24.t2	word	the	G3588			Mrk2:24.02+Mrk2:24.10
+Mrk2:24	Mrk2:24.t2	word	the	G3588	Mrk2:24.02		
 Mrk2:24	Mrk2:24.t3	word	Pharisees	G5330	Mrk2:24.03		
 Mrk2:24	Mrk2:24.t4	word	said	G2036	Mrk2:24.04		
 Mrk2:24	Mrk2:24.t5	word	to	G846	Mrk2:24.05		
@@ -586,7 +586,7 @@ Mrk2:24	Mrk2:24.t12	word	what	G3739	Mrk2:24.12
 Mrk2:24	Mrk2:24.t13	word	is	G1832	Mrk2:24.14		
 Mrk2:24	Mrk2:24.t14	word	unlawful	G1832	Mrk2:24.14		
 Mrk2:24	Mrk2:24.t15	word	on	G3588	Mrk2:24.10		
-Mrk2:24	Mrk2:24.t16	word	the	G3588			Mrk2:24.02+Mrk2:24.10
+Mrk2:24	Mrk2:24.t16	word	the	G3588	Mrk2:24.10		
 Mrk2:24	Mrk2:24.t17	word	Sabbath?”	G4521	Mrk2:24.11		
 Mrk2:25	Mrk2:25.t21	Paragraph Start					
 Mrk2:25	Mrk2:25.t1	word	[Jesus]	G3004	None		
@@ -610,20 +610,20 @@ Mrk2:25	Mrk2:25.t18	word	and	G2532	Mrk2:25.16
 Mrk2:25	Mrk2:25.t19	word	in	G5532	Mrk2:25.11		
 Mrk2:25	Mrk2:25.t20	word	need?	G5532	Mrk2:25.11		
 Mrk2:26	Mrk2:26.t1	word	During	G1909	Mrk2:26.08		
-Mrk2:26	Mrk2:26.t2	word	the	G749			Mrk2:26.04+Mrk2:26.06+Mrk2:26.10+Mrk2:26.13+Mrk2:26.15+Mrk2:26.24+Mrk2:26.29
+Mrk2:26	Mrk2:26.t2	word	the	G749	Mrk2:26.10		
 Mrk2:26	Mrk2:26.t3	word	high	G749	Mrk2:26.11		
 Mrk2:26	Mrk2:26.t4	word	priesthood	G749	Mrk2:26.11		
 Mrk2:26	Mrk2:26.t5	word	of	G8	Mrk2:26.08		
 Mrk2:26	Mrk2:26.t6	word	Abiathar,	G8	Mrk2:26.09		
 Mrk2:26	Mrk2:26.t7	word	he	G1525	Mrk2:26.02		
 Mrk2:26	Mrk2:26.t8	word	entered	G1525	Mrk2:26.02		
-Mrk2:26	Mrk2:26.t9	word	the	G3588			Mrk2:26.04+Mrk2:26.06+Mrk2:26.10+Mrk2:26.13+Mrk2:26.15+Mrk2:26.24+Mrk2:26.29
+Mrk2:26	Mrk2:26.t9	word	the	G3588	Mrk2:26.04		
 Mrk2:26	Mrk2:26.t10	word	house	G3624	Mrk2:26.05		
 Mrk2:26	Mrk2:26.t11	word	of	G2316	Mrk2:26.07		
 Mrk2:26	Mrk2:26.t12	word	God	G2316	Mrk2:26.07		
 Mrk2:26	Mrk2:26.t13	word	and	G2532	Mrk2:26.12		
 Mrk2:26	Mrk2:26.t14	word	ate	G5315	Mrk2:26.17		
-Mrk2:26	Mrk2:26.t15	word	the	G3588			Mrk2:26.04+Mrk2:26.06+Mrk2:26.10+Mrk2:26.13+Mrk2:26.15+Mrk2:26.24+Mrk2:26.29
+Mrk2:26	Mrk2:26.t15	word	the	G3588	Mrk2:26.13		
 Mrk2:26	Mrk2:26.t16	word	consecrated	G740	Mrk2:26.14		
 Mrk2:26	Mrk2:26.t17	word	bread,	G740	Mrk2:26.14		
 Mrk2:26	Mrk2:26.t18	Footnotes	Or <i>the Bread of the Presence</i>				
@@ -632,7 +632,7 @@ Mrk2:26	Mrk2:26.t20	word	was	G1832	Mrk2:26.20
 Mrk2:26	Mrk2:26.t21	word	lawful	G1832	Mrk2:26.20		
 Mrk2:26	Mrk2:26.t22	word	only	G1487	Mrk2:26.22		
 Mrk2:26	Mrk2:26.t23	word	for	G3588	Mrk2:26.15		
-Mrk2:26	Mrk2:26.t24	word	the	G3588			Mrk2:26.04+Mrk2:26.06+Mrk2:26.10+Mrk2:26.13+Mrk2:26.15+Mrk2:26.24+Mrk2:26.29
+Mrk2:26	Mrk2:26.t24	word	the	G3588	Mrk2:26.24		
 Mrk2:26	Mrk2:26.t25	word	priests.	G2409	Mrk2:26.25		
 Mrk2:26	Mrk2:26.t26	word	And	G2532	Mrk2:26.26		
 Mrk2:26	Mrk2:26.t27	word	he	G1325	Mrk2:26.27		
@@ -649,7 +649,7 @@ Mrk2:27	Mrk2:27.t2	word	Then	G2532	Mrk2:27.01
 Mrk2:27	Mrk2:27.t3	word	[Jesus]	G2036	None		
 Mrk2:27	Mrk2:27.t4	word	declared,	G2036	Mrk2:27.02		
 Mrk2:27	Mrk2:27.t5	Paragraph Start					
-Mrk2:27	Mrk2:27.t6	word	“The	G3588			Mrk2:27.04+Mrk2:27.07+Mrk2:27.12+Mrk2:27.15
+Mrk2:27	Mrk2:27.t6	word	“The	G3588	Mrk2:27.04		
 Mrk2:27	Mrk2:27.t7	word	Sabbath	G4521	Mrk2:27.05		
 Mrk2:27	Mrk2:27.t8	word	was	G1096	Mrk2:27.09		
 Mrk2:27	Mrk2:27.t9	word	made	G1096	Mrk2:27.09		
@@ -658,10 +658,10 @@ Mrk2:27	Mrk2:27.t11	word	man,	G444	Mrk2:27.08
 Mrk2:27	Mrk2:27.t12	word	not	G3756	Mrk2:27.11		
 Mrk2:27	Mrk2:27.t13	word	man	G444	Mrk2:27.13		
 Mrk2:27	Mrk2:27.t14	word	for	G1223	Mrk2:27.14		
-Mrk2:27	Mrk2:27.t15	word	the	G3588			Mrk2:27.04+Mrk2:27.07+Mrk2:27.12+Mrk2:27.15
+Mrk2:27	Mrk2:27.t15	word	the	G3588	Mrk2:27.15		
 Mrk2:27	Mrk2:27.t16	word	Sabbath.	G4521	Mrk2:27.16		
 Mrk2:28	Mrk2:28.t1	word	Therefore,	G5620	Mrk2:28.01		
-Mrk2:28	Mrk2:28.t2	word	the	G3588			Mrk2:28.04+Mrk2:28.06+Mrk2:28.09
+Mrk2:28	Mrk2:28.t2	word	the	G3588	Mrk2:28.04		
 Mrk2:28	Mrk2:28.t3	word	Son	G5207	Mrk2:28.05		
 Mrk2:28	Mrk2:28.t4	word	of	G444	Mrk2:28.07		
 Mrk2:28	Mrk2:28.t5	word	Man	G444	Mrk2:28.07		
@@ -669,6 +669,6 @@ Mrk2:28	Mrk2:28.t6	word	is	G1510	Mrk2:28.03
 Mrk2:28	Mrk2:28.t7	word	Lord	G2962	Mrk2:28.02		
 Mrk2:28	Mrk2:28.t8	word	even	G2532	Mrk2:28.08		
 Mrk2:28	Mrk2:28.t9	word	of	G3588	Mrk2:28.09		
-Mrk2:28	Mrk2:28.t10	word	the	G3588			Mrk2:28.04+Mrk2:28.06+Mrk2:28.09
+Mrk2:28	Mrk2:28.t10	word	the	G3588	Mrk2:28.09		
 Mrk2:28	Mrk2:28.t11	word	Sabbath.”	G4521	Mrk2:28.10		
 Mrk2:28	Mrk2:28.t12	End Text	</span>				

@@ -4,7 +4,7 @@ Act24:1	Act24:1.t2	Paragraph Start
 Act24:1	Act24:1.t3	word	Five	G4002	Act24:1.03		
 Act24:1	Act24:1.t4	word	days	G2250	Act24:1.04		
 Act24:1	Act24:1.t5	word	later	G3326	Act24:1.01		
-Act24:1	Act24:1.t6	word	the	G3588			Act24:1.06+Act24:1.10+Act24:1.19+Act24:1.22
+Act24:1	Act24:1.t6	word	the	G3588	Act24:1.06		
 Act24:1	Act24:1.t7	word	high	G749	Act24:1.07		
 Act24:1	Act24:1.t8	word	priest	G749	Act24:1.07		
 Act24:1	Act24:1.t9	word	Ananias	G367	Act24:1.08		
@@ -22,7 +22,7 @@ Act24:1	Act24:1.t20	word	Tertullus,	G5061	Act24:1.15
 Act24:1	Act24:1.t21	word	who	G3748	Act24:1.17		
 Act24:1	Act24:1.t22	word	presented	G1718	Act24:1.18		
 Act24:1	Act24:1.t23	word	to	G3588	Act24:1.19		
-Act24:1	Act24:1.t24	word	the	G3588			Act24:1.06+Act24:1.10+Act24:1.19+Act24:1.22
+Act24:1	Act24:1.t24	word	the	G3588	Act24:1.19		
 Act24:1	Act24:1.t25	word	governor	G2232	Act24:1.20		
 Act24:1	Act24:1.t26	word	{their	G2596	None		
 Act24:1	Act24:1.t27	word	case}	G2596	None		
@@ -102,11 +102,11 @@ Act24:5	Act24:5.t11	word	stirring	G2795	Act24:5.08
 Act24:5	Act24:5.t12	word	up	G2795	Act24:5.08		
 Act24:5	Act24:5.t13	word	dissension	G4714	Act24:5.09		
 Act24:5	Act24:5.t14	word	among	G3956	Act24:5.10		
-Act24:5	Act24:5.t15	word	the	G3588			Act24:5.03+Act24:5.11+Act24:5.13+Act24:5.15+Act24:5.19+Act24:5.20
+Act24:5	Act24:5.t15	word	the	G3588	Act24:5.11		
 Act24:5	Act24:5.t16	word	Jews	G2453	Act24:5.12		
 Act24:5	Act24:5.t17	word	all	G2596	Act24:5.10		
 Act24:5	Act24:5.t18	word	over	G2596	Act24:5.14		
-Act24:5	Act24:5.t19	word	the	G3588			Act24:5.03+Act24:5.11+Act24:5.13+Act24:5.15+Act24:5.19+Act24:5.20
+Act24:5	Act24:5.t19	word	the	G3588	Act24:5.15		
 Act24:5	Act24:5.t20	word	world.	G3625	Act24:5.16		
 Act24:5	Act24:5.t21	word	[He	G5037	None		
 Act24:5	Act24:5.t22	word	is]	G5037	None		
@@ -116,7 +116,7 @@ Act24:5	Act24:5.t25	word	of	G3588	Act24:5.19
 Act24:5	Act24:5.t26	word	the	G3588			Act24:5.03+Act24:5.11+Act24:5.13+Act24:5.15+Act24:5.19+Act24:5.20
 Act24:5	Act24:5.t27	word	sect	G139	Act24:5.22		
 Act24:5	Act24:5.t28	word	of	G3588	Act24:5.19		
-Act24:5	Act24:5.t29	word	the	G3588			Act24:5.03+Act24:5.11+Act24:5.13+Act24:5.15+Act24:5.19+Act24:5.20
+Act24:5	Act24:5.t29	word	the	G3588	Act24:5.20		
 Act24:5	Act24:5.t30	word	Nazarenes,	G3480	Act24:5.21		
 Act24:6	Act24:6.t1	word	[and	G3739	None		
 Act24:6	Act24:6.t2	word	he]	G3739	None		
@@ -124,7 +124,7 @@ Act24:6	Act24:6.t3	word	even	G2532	Act24:6.02
 Act24:6	Act24:6.t4	word	tried	G3985	Act24:6.05		
 Act24:6	Act24:6.t5	word	to	G953	Act24:6.06		
 Act24:6	Act24:6.t6	word	desecrate	G953	Act24:6.06		
-Act24:6	Act24:6.t7	word	the	G3588			Act24:6.03+Act24:6.12
+Act24:6	Act24:6.t7	word	the	G3588	Act24:6.03		
 Act24:6	Act24:6.t8	word	temple;	G2411	Act24:6.04		
 Act24:6	Act24:6.t9	word	[so]	G2532	None		
 Act24:6	Act24:6.t10	word	we	G2902	Act24:6.09		
@@ -150,7 +150,7 @@ Act24:8	Act24:8.t16	word	charges	G2723	Act24:8.19
 Act24:8	Act24:8.t17	word	[against]	G846	None		
 Act24:8	Act24:8.t18	word	him.”	G846	Act24:8.09		
 Act24:9	Act24:9.t1	Paragraph Start					
-Act24:9	Act24:9.t2	word	The	G3588			Act24:9.04
+Act24:9	Act24:9.t2	word	The	G3588	Act24:9.04		
 Act24:9	Act24:9.t3	word	Jews	G2453	Act24:9.05		
 Act24:9	Act24:9.t4	word	concurred,	G4934			
 Act24:9	Act24:9.t5	word	asserting	G5335	Act24:9.06		
@@ -162,7 +162,7 @@ Act24:9	Act24:9.t10	word	true.	G3779	Act24:9.08
 Act24:10	Act24:10.t1	Heading	Paul’s Defense to Felix				
 Act24:10	Act24:10.t2	Paragraph Start					
 Act24:10	Act24:10.t3	word	[When]	G5037	None		
-Act24:10	Act24:10.t4	word	the	G3588			Act24:10.03+Act24:10.07+Act24:10.16+Act24:10.21
+Act24:10	Act24:10.t4	word	the	G3588	Act24:10.07		
 Act24:10	Act24:10.t5	word	governor	G2232	Act24:10.08		
 Act24:10	Act24:10.t6	word	motioned	G3506	Act24:10.05		
 Act24:10	Act24:10.t7	word	for	G846	Act24:10.10		
@@ -221,7 +221,7 @@ Act24:12	Act24:12.t8	word	debating	G1256	Act24:12.10
 Act24:12	Act24:12.t9	word	with	G4314	Act24:12.08		
 Act24:12	Act24:12.t10	word	anyone	G5100	Act24:12.09		
 Act24:12	Act24:12.t11	word	in	G1722	Act24:12.03		
-Act24:12	Act24:12.t12	word	the	G3588			Act24:12.04+Act24:12.17+Act24:12.21
+Act24:12	Act24:12.t12	word	the	G3588	Act24:12.04		
 Act24:12	Act24:12.t13	word	temple	G2411	Act24:12.05		
 Act24:12	Act24:12.t14	word	or	G2228	Act24:12.11		
 Act24:12	Act24:12.t15	word	riling	G4160	Act24:12.13		
@@ -229,11 +229,11 @@ Act24:12	Act24:12.t16	word	up	G4160	Act24:12.13
 Act24:12	Act24:12.t17	word	a	G3793			Act24:12.04+Act24:12.17+Act24:12.21
 Act24:12	Act24:12.t18	word	crowd	G3793	Act24:12.14		
 Act24:12	Act24:12.t19	word	in	G1722	Act24:12.16		
-Act24:12	Act24:12.t20	word	the	G3588			Act24:12.04+Act24:12.17+Act24:12.21
+Act24:12	Act24:12.t20	word	the	G3588	Act24:12.17		
 Act24:12	Act24:12.t21	word	synagogues	G4864	Act24:12.18		
 Act24:12	Act24:12.t22	word	[or]	G3777	None		
 Act24:12	Act24:12.t23	word	in	G2596	Act24:12.20		
-Act24:12	Act24:12.t24	word	the	G3588			Act24:12.04+Act24:12.17+Act24:12.21
+Act24:12	Act24:12.t24	word	the	G3588	Act24:12.21		
 Act24:12	Act24:12.t25	word	city.	G4172	Act24:12.22		
 Act24:13	Act24:13.t1	word	Nor	G3761	Act24:13.01		
 Act24:13	Act24:13.t2	word	can	G1410	Act24:13.03		
@@ -264,7 +264,7 @@ Act24:14	Act24:14.t14	word	our	G3971	Act24:14.15
 Act24:14	Act24:14.t15	word	fathers	G3971	Act24:14.15		
 Act24:14	Act24:14.t16	word	according	G2596	Act24:14.06		
 Act24:14	Act24:14.t17	word	to	G2596	Act24:14.06		
-Act24:14	Act24:14.t18	word	the	G3588			Act24:14.07+Act24:14.14+Act24:14.19+Act24:14.21+Act24:14.24+Act24:14.26
+Act24:14	Act24:14.t18	word	the	G3588	Act24:14.07		
 Act24:14	Act24:14.t19	word	Way,	G3598	Act24:14.08		
 Act24:14	Act24:14.t20	word	which	G3739	Act24:14.09		
 Act24:14	Act24:14.t21	word	they	G3004	Act24:14.10		
@@ -279,12 +279,12 @@ Act24:14	Act24:14.t29	word	is	G2596	Act24:14.20
 Act24:14	Act24:14.t30	word	laid	G2596	Act24:14.20		
 Act24:14	Act24:14.t31	word	down	G2596	Act24:14.20		
 Act24:14	Act24:14.t32	word	by	G3588	Act24:14.21		
-Act24:14	Act24:14.t33	word	the	G3588			Act24:14.07+Act24:14.14+Act24:14.19+Act24:14.21+Act24:14.24+Act24:14.26
+Act24:14	Act24:14.t33	word	the	G3588	Act24:14.21		
 Act24:14	Act24:14.t34	word	Law	G3551	Act24:14.22		
 Act24:14	Act24:14.t35	word	and	G2532	Act24:14.23		
 Act24:14	Act24:14.t36	word	written	G1125	Act24:14.28		
 Act24:14	Act24:14.t37	word	in	G1722	Act24:14.25		
-Act24:14	Act24:14.t38	word	the	G3588			Act24:14.07+Act24:14.14+Act24:14.19+Act24:14.21+Act24:14.24+Act24:14.26
+Act24:14	Act24:14.t38	word	the	G3588	Act24:14.26		
 Act24:14	Act24:14.t39	word	Prophets,	G4396	Act24:14.27		
 Act24:15	Act24:15.t1	word	[and]	G2192	None		
 Act24:15	Act24:15.t2	word	I	G2192	Act24:15.02		
@@ -352,7 +352,7 @@ Act24:18	Act24:18.t4	word	they	G2147	Act24:18.03
 Act24:18	Act24:18.t5	word	found	G2147	Act24:18.03		
 Act24:18	Act24:18.t6	word	me	G1473	Act24:18.04		
 Act24:18	Act24:18.t7	word	in	G1722	Act24:18.06		
-Act24:18	Act24:18.t8	word	the	G3588			Act24:18.07
+Act24:18	Act24:18.t8	word	the	G3588	Act24:18.07		
 Act24:18	Act24:18.t9	word	temple,	G2411	Act24:18.08		
 Act24:18	Act24:18.t10	word	I	G48	Act24:18.05		
 Act24:18	Act24:18.t11	word	was	G48	Act24:18.05		
@@ -410,7 +410,7 @@ Act24:20	Act24:20.t14	word	when	G2476	Act24:20.11
 Act24:20	Act24:20.t15	word	I	G2476	Act24:20.11		
 Act24:20	Act24:20.t16	word	stood	G2476	Act24:20.11		
 Act24:20	Act24:20.t17	word	before	G1909	Act24:20.13		
-Act24:20	Act24:20.t18	word	the	G3588			Act24:20.14
+Act24:20	Act24:20.t18	word	the	G3588	Act24:20.14		
 Act24:20	Act24:20.t19	word	Sanhedrin,	G4892	Act24:20.15		
 Act24:20	Act24:20.t20	Footnotes	Or <i>the Council</i>				
 Act24:21	Act24:21.t1	word	unless	G2228	Act24:21.01		
@@ -453,7 +453,7 @@ Act24:22	Act24:22.t6	word	was	G1492	Act24:22.06
 Act24:22	Act24:22.t7	word	well	G1492	Act24:22.06		
 Act24:22	Act24:22.t8	word	informed	G1492	Act24:22.06		
 Act24:22	Act24:22.t9	word	about	G4012	Act24:22.11		
-Act24:22	Act24:22.t10	word	the	G3588			Act24:22.06+Act24:22.10+Act24:22.12+Act24:22.17+Act24:22.21
+Act24:22	Act24:22.t10	word	the	G3588	Act24:22.12		
 Act24:22	Act24:22.t11	word	Way,	G3598	Act24:22.13		
 Act24:22	Act24:22.t12	word	adjourned	G306	Act24:22.03		
 Act24:22	Act24:22.t13	word	the	G306			Act24:22.06+Act24:22.10+Act24:22.12+Act24:22.17+Act24:22.21
@@ -462,7 +462,7 @@ Act24:22	Act24:22.t15	word	[and]	G2036	None
 Act24:22	Act24:22.t16	word	said,	G2036	Act24:22.14		
 Act24:22	Act24:22.t17	word	“When	G3752	Act24:22.15		
 Act24:22	Act24:22.t18	word	Lysias	G3079	Act24:22.16		
-Act24:22	Act24:22.t19	word	the	G3588			Act24:22.06+Act24:22.10+Act24:22.12+Act24:22.17+Act24:22.21
+Act24:22	Act24:22.t19	word	the	G3588	Act24:22.17		
 Act24:22	Act24:22.t20	word	commander	G5506	Act24:22.18		
 Act24:22	Act24:22.t21	word	comes,	G2597	Act24:22.19		
 Act24:22	Act24:22.t22	word	I	G1231	Act24:22.20		
@@ -472,7 +472,7 @@ Act24:22	Act24:22.t25	word	your	G4771	Act24:22.23
 Act24:22	Act24:22.t26	word	case.”	G4771	Act24:22.23		
 Act24:23	Act24:23.t1	word	He	G1299	Act24:23.01		
 Act24:23	Act24:23.t2	word	ordered	G1299	Act24:23.01		
-Act24:23	Act24:23.t3	word	the	G3588			Act24:23.03+Act24:23.06+Act24:23.14
+Act24:23	Act24:23.t3	word	the	G3588	Act24:23.03		
 Act24:23	Act24:23.t4	word	centurion	G1543	Act24:23.04		
 Act24:23	Act24:23.t5	word	to	G5083	Act24:23.05		
 Act24:23	Act24:23.t6	word	keep	G5083	Act24:23.05		
@@ -529,7 +529,7 @@ Act24:25	Act24:25.t4	word	on	G4012	Act24:25.04
 Act24:25	Act24:25.t5	word	righteousness,	G1343	Act24:25.05		
 Act24:25	Act24:25.t6	word	self-control,	G1466	Act24:25.07		
 Act24:25	Act24:25.t7	word	and	G2532	Act24:25.08		
-Act24:25	Act24:25.t8	word	the	G3588			Act24:25.09+Act24:25.11+Act24:25.16+Act24:25.19
+Act24:25	Act24:25.t8	word	the	G3588	Act24:25.11		
 Act24:25	Act24:25.t9	word	coming	G3195	Act24:25.12		
 Act24:25	Act24:25.t10	word	judgment,	G2917	Act24:25.10		
 Act24:25	Act24:25.t11	word	Felix	G5344	Act24:25.17		

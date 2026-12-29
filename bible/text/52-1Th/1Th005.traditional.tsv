@@ -4,7 +4,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Th5:1	1Th5:1.t3	Paragraph Start					
 1Th5:1	1Th5:1.t4	word	Now	G1161	1Th5:1.02		
 1Th5:1	1Th5:1.t5	word	about	G4012	1Th5:1.01		
-1Th5:1	1Th5:1.t6	word	the	G3588			1Th5:1.03+1Th5:1.06
+1Th5:1	1Th5:1.t6	word	the	G3588	1Th5:1.03		
 1Th5:1	1Th5:1.t7	word	times	G5550	1Th5:1.04		
 1Th5:1	1Th5:1.t8	word	and	G2532	1Th5:1.05		
 1Th5:1	1Th5:1.t9	word	seasons,	G2540	1Th5:1.07		
@@ -111,7 +111,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Th5:6	1Th5:6.t5	word	not	G2518	1Th5:6.04		
 1Th5:6	1Th5:6.t6	word	sleep	G2518	1Th5:6.04		
 1Th5:6	1Th5:6.t7	word	as	G5613	1Th5:6.05		
-1Th5:6	1Th5:6.t8	word	the	G3588			1Th5:6.07
+1Th5:6	1Th5:6.t8	word	the	G3588	1Th5:6.07		
 1Th5:6	1Th5:6.t9	word	others	G3062	1Th5:6.08		
 1Th5:6	1Th5:6.t10	word	[do],	G3062	None		
 1Th5:6	1Th5:6.t11	word	but	G235	1Th5:6.09		
@@ -265,13 +265,13 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Th5:14	1Th5:14.t6	word	brothers,	G80	1Th5:14.04		
 1Th5:14	1Th5:14.t7	word	to	G3560	1Th5:14.05		
 1Th5:14	1Th5:14.t8	word	admonish	G3560	1Th5:14.05		
-1Th5:14	1Th5:14.t9	word	the	G3588			1Th5:14.06+1Th5:14.09+1Th5:14.12
+1Th5:14	1Th5:14.t9	word	the	G3588	1Th5:14.06		
 1Th5:14	1Th5:14.t10	word	unruly,	G813	1Th5:14.07		
 1Th5:14	1Th5:14.t11	word	encourage	G3888	1Th5:14.08		
-1Th5:14	1Th5:14.t12	word	the	G3588			1Th5:14.06+1Th5:14.09+1Th5:14.12
+1Th5:14	1Th5:14.t12	word	the	G3588	1Th5:14.09		
 1Th5:14	1Th5:14.t13	word	fainthearted,	G3642	1Th5:14.10		
 1Th5:14	1Th5:14.t14	word	help	G472	1Th5:14.11		
-1Th5:14	1Th5:14.t15	word	the	G3588			1Th5:14.06+1Th5:14.09+1Th5:14.12
+1Th5:14	1Th5:14.t15	word	the	G3588	1Th5:14.12		
 1Th5:14	1Th5:14.t16	word	weak,	G772	1Th5:14.13		
 1Th5:14	1Th5:14.t17	word	[and]	G3114	None		
 1Th5:14	1Th5:14.t18	word	be	G3114	1Th5:14.14		
@@ -327,7 +327,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Th5:19	1Th5:19.t2	word	Do	G4570	1Th5:19.04		
 1Th5:19	1Th5:19.t3	word	not	G4570	1Th5:19.04		
 1Th5:19	1Th5:19.t4	word	extinguish	G4570	1Th5:19.04		
-1Th5:19	1Th5:19.t5	word	the	G3588			1Th5:19.01
+1Th5:19	1Th5:19.t5	word	the	G3588	1Th5:19.01		
 1Th5:19	1Th5:19.t6	word	Spirit.	G4151	1Th5:19.02		
 1Th5:20	1Th5:20.t1	word	Do	G1848	1Th5:20.03		
 1Th5:20	1Th5:20.t2	word	not	G1848	1Th5:20.02		
@@ -355,7 +355,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Th5:23	1Th5:23.t2	Paragraph Start					
 1Th5:23	1Th5:23.t3	word	Now	G1161	1Th5:23.02		
 1Th5:23	1Th5:23.t4	word	{may}	G3588	None		
-1Th5:23	1Th5:23.t5	word	the	G3588			1Th5:23.03+1Th5:23.05+1Th5:23.13+1Th5:23.16+1Th5:23.19+1Th5:23.23+1Th5:23.25
+1Th5:23	1Th5:23.t5	word	the	G3588	1Th5:23.03		
 1Th5:23	1Th5:23.t6	word	God	G2316	1Th5:23.04		
 1Th5:23	1Th5:23.t7	word	of	G1515	1Th5:23.06		
 1Th5:23	1Th5:23.t8	word	peace	G1515	1Th5:23.06		
@@ -376,14 +376,14 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Th5:23	1Th5:23.t23	word	blameless	G274	1Th5:23.21		
 1Th5:23	1Th5:23.t24	Footnotes	Or <i>may your spirit, soul, and body be kept entirely blameless</i>				
 1Th5:23	1Th5:23.t25	word	at	G1722	1Th5:23.22		
-1Th5:23	1Th5:23.t26	word	the	G3588			1Th5:23.03+1Th5:23.05+1Th5:23.13+1Th5:23.16+1Th5:23.19+1Th5:23.23+1Th5:23.25
+1Th5:23	1Th5:23.t26	word	the	G3588	1Th5:23.23		
 1Th5:23	1Th5:23.t27	word	coming	G3952	1Th5:23.24		
 1Th5:23	1Th5:23.t28	word	of	G1473	1Th5:23.25		
 1Th5:23	1Th5:23.t29	word	our	G1473	1Th5:23.26		
 1Th5:23	1Th5:23.t30	word	Lord	G2962	1Th5:23.26		
 1Th5:23	1Th5:23.t31	word	Jesus	G2424	1Th5:23.28		
 1Th5:23	1Th5:23.t32	word	Christ.	G5547	1Th5:23.29		
-1Th5:24	1Th5:24.t1	word	The	G3588			1Th5:24.02
+1Th5:24	1Th5:24.t1	word	The	G3588	1Th5:24.02		
 1Th5:24	1Th5:24.t2	word	[One	G3588	None		
 1Th5:24	1Th5:24.t3	word	who]	G3588	None		
 1Th5:24	1Th5:24.t4	word	calls	G2564	1Th5:24.03		
@@ -405,7 +405,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Th5:26	1Th5:26.t1	Paragraph Start					
 1Th5:26	1Th5:26.t2	word	Greet	G782	1Th5:26.01		
 1Th5:26	1Th5:26.t3	word	all	G3956	1Th5:26.04		
-1Th5:26	1Th5:26.t4	word	the	G3588			1Th5:26.02
+1Th5:26	1Th5:26.t4	word	the	G3588	1Th5:26.02		
 1Th5:26	1Th5:26.t5	word	brothers	G80	1Th5:26.03		
 1Th5:26	1Th5:26.t6	word	with	G1722	1Th5:26.05		
 1Th5:26	1Th5:26.t7	word	a	G40			1Th5:26.02
@@ -416,7 +416,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Th5:27	1Th5:27.t3	word	charge	G3726	1Th5:27.01		
 1Th5:27	1Th5:27.t4	word	you	G4771	1Th5:27.02		
 1Th5:27	1Th5:27.t5	word	[before]	G3588	None		
-1Th5:27	1Th5:27.t6	word	the	G3588			1Th5:27.03+1Th5:27.06+1Th5:27.09
+1Th5:27	1Th5:27.t6	word	the	G3588	1Th5:27.03		
 1Th5:27	1Th5:27.t7	word	Lord	G2962	1Th5:27.04		
 1Th5:27	1Th5:27.t8	word	[to	G3588	None		
 1Th5:27	1Th5:27.t9	word	have	G3588	1Th5:27.06		
@@ -428,7 +428,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Th5:27	1Th5:27.t15	word	the	G3588			1Th5:27.03+1Th5:27.06+1Th5:27.09
 1Th5:27	1Th5:27.t16	word	brothers.	G80	1Th5:27.11		
 1Th5:28	1Th5:28.t1	Paragraph Start					
-1Th5:28	1Th5:28.t2	word	The	G3588			1Th5:28.01+1Th5:28.03
+1Th5:28	1Th5:28.t2	word	The	G3588	1Th5:28.01		
 1Th5:28	1Th5:28.t3	word	grace	G5485	1Th5:28.02		
 1Th5:28	1Th5:28.t4	word	of	G1473	1Th5:28.05		
 1Th5:28	1Th5:28.t5	word	our	G1473	1Th5:28.05		

@@ -3,7 +3,7 @@ Act2:1	Act2:1.t1	Heading	The Holy Spirit at Pentecost
 Act2:1	Act2:1.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../genesis/11.htm|>Genesis 11:1–9</a>; <a href =|../leviticus/23.htm#15|>Leviticus 23:15–22</a>)</span>				
 Act2:1	Act2:1.t3	Paragraph Start					
 Act2:1	Act2:1.t4	word	[When]	G1722	None		
-Act2:1	Act2:1.t5	word	the	G3588			Act2:1.03+Act2:1.05+Act2:1.07+Act2:1.13
+Act2:1	Act2:1.t5	word	the	G3588	Act2:1.05		
 Act2:1	Act2:1.t6	word	day	G2250	Act2:1.06		
 Act2:1	Act2:1.t7	word	of	G4005	Act2:1.08		
 Act2:1	Act2:1.t8	word	Pentecost	G4005	Act2:1.08		
@@ -70,7 +70,7 @@ Act2:4	Act2:4.t14	word	in	G2087	Act2:4.09
 Act2:4	Act2:4.t15	word	other	G2087	Act2:4.09		
 Act2:4	Act2:4.t16	word	tongues	G1100	Act2:4.10		
 Act2:4	Act2:4.t17	word	as	G2531	Act2:4.11		
-Act2:4	Act2:4.t18	word	the	G3588			Act2:4.12
+Act2:4	Act2:4.t18	word	the	G3588	Act2:4.12		
 Act2:4	Act2:4.t19	word	Spirit	G4151	Act2:4.13		
 Act2:4	Act2:4.t20	word	enabled	G1325	Act2:4.14		
 Act2:4	Act2:4.t21	word	them.	G846	Act2:4.16		
@@ -158,7 +158,7 @@ Act2:10	Act2:10.t2	word	and	G2532	Act2:10.03
 Act2:10	Act2:10.t3	word	Pamphylia,	G3828	Act2:10.04		
 Act2:10	Act2:10.t4	word	Egypt	G125	Act2:10.05		
 Act2:10	Act2:10.t5	word	and	G2532	Act2:10.03		
-Act2:10	Act2:10.t6	word	the	G3588			Act2:10.07+Act2:10.09+Act2:10.11+Act2:10.15
+Act2:10	Act2:10.t6	word	the	G3588	Act2:10.07		
 Act2:10	Act2:10.t7	word	parts	G3313	Act2:10.08		
 Act2:10	Act2:10.t8	word	of	G3033	Act2:10.10		
 Act2:10	Act2:10.t9	word	Libya	G3033	Act2:10.10		
@@ -180,7 +180,7 @@ Act2:11	Act2:11.t10	word	we	G191	Act2:11.08
 Act2:11	Act2:11.t11	word	hear	G191	Act2:11.08		
 Act2:11	Act2:11.t12	word	them	G846	Act2:11.10		
 Act2:11	Act2:11.t13	word	declaring	G2980	Act2:11.09		
-Act2:11	Act2:11.t14	word	the	G3588			Act2:11.11+Act2:11.14+Act2:11.16
+Act2:11	Act2:11.t14	word	the	G3588	Act2:11.14		
 Act2:11	Act2:11.t15	word	wonders	G3167	Act2:11.15		
 Act2:11	Act2:11.t16	word	of	G2316	Act2:11.17		
 Act2:11	Act2:11.t17	word	God	G2316	Act2:11.17		
@@ -221,7 +221,7 @@ Act2:14	Act2:14.t5	word	Peter	G4074	Act2:14.04
 Act2:14	Act2:14.t6	word	stood	G2476	Act2:14.01		
 Act2:14	Act2:14.t7	word	up	G2476	Act2:14.01		
 Act2:14	Act2:14.t8	word	with	G4862	Act2:14.05		
-Act2:14	Act2:14.t9	word	the	G3588			Act2:14.03+Act2:14.06+Act2:14.09+Act2:14.18+Act2:14.28
+Act2:14	Act2:14.t9	word	the	G3588	Act2:14.06		
 Act2:14	Act2:14.t10	word	Eleven,	G1733	Act2:14.07		
 Act2:14	Act2:14.t11	word	lifted	G1869	Act2:14.08		
 Act2:14	Act2:14.t12	word	up	G1869	Act2:14.08		
@@ -267,7 +267,7 @@ Act2:15	Act2:15.t12	word	the]	G5154	None
 Act2:15	Act2:15.t13	word	third	G5154	Act2:15.11		
 Act2:15	Act2:15.t14	word	hour	G5610	Act2:15.10		
 Act2:15	Act2:15.t15	word	of	G3588	Act2:15.12		
-Act2:15	Act2:15.t16	word	the	G3588			Act2:15.12
+Act2:15	Act2:15.t16	word	the	G3588	Act2:15.12		
 Act2:15	Act2:15.t17	word	day!	G2250	Act2:15.13		
 Act2:15	Act2:15.t18	Footnotes	That is, nine in the morning				
 Act2:16	Act2:16.t1	word	No,	G235	Act2:16.01		
@@ -277,12 +277,12 @@ Act2:16	Act2:16.t4	word	what	G3588	Act2:16.04
 Act2:16	Act2:16.t5	word	was	G2046	Act2:16.05		
 Act2:16	Act2:16.t6	word	spoken	G2046	Act2:16.05		
 Act2:16	Act2:16.t7	word	by	G1223	Act2:16.06		
-Act2:16	Act2:16.t8	word	the	G3588			Act2:16.04+Act2:16.07
+Act2:16	Act2:16.t8	word	the	G3588	Act2:16.07		
 Act2:16	Act2:16.t9	word	prophet	G4396	Act2:16.08		
 Act2:16	Act2:16.t10	word	Joel:	G2493	Act2:16.09		
 Act2:17	Act2:17.t1	Paragraph Start					
 Act2:17	Act2:17.t2	word	‘In	G1722	Act2:17.03		
-Act2:17	Act2:17.t3	word	the	G3588			Act2:17.04+Act2:17.08+Act2:17.12+Act2:17.20+Act2:17.24+Act2:17.28+Act2:17.34
+Act2:17	Act2:17.t3	word	the	G3588	Act2:17.04		
 Act2:17	Act2:17.t4	word	last	G2078	Act2:17.05		
 Act2:17	Act2:17.t5	word	days,	G2250	Act2:17.06		
 Act2:17	Act2:17.t6	word	God	G2316	Act2:17.09		
@@ -346,14 +346,14 @@ Act2:19	Act2:19.t3	word	will	G1325	Act2:19.02
 Act2:19	Act2:19.t4	word	show	G1325	Act2:19.02		
 Act2:19	Act2:19.t5	word	wonders	G5059	Act2:19.03		
 Act2:19	Act2:19.t6	word	in	G1722	Act2:19.04		
-Act2:19	Act2:19.t7	word	the	G3588			Act2:19.05+Act2:19.11
+Act2:19	Act2:19.t7	word	the	G3588	Act2:19.05		
 Act2:19	Act2:19.t8	word	heavens	G3772	Act2:19.06		
 Act2:19	Act2:19.t9	word	above	G507	Act2:19.07		
 Act2:19	Act2:19.t10	Paragraph Start					
 Act2:19	Act2:19.t11	word	and	G2532	Act2:19.08		
 Act2:19	Act2:19.t12	word	signs	G4592	Act2:19.09		
 Act2:19	Act2:19.t13	word	on	G1909	Act2:19.10		
-Act2:19	Act2:19.t14	word	the	G3588			Act2:19.05+Act2:19.11
+Act2:19	Act2:19.t14	word	the	G3588	Act2:19.11		
 Act2:19	Act2:19.t15	word	earth	G1093	Act2:19.12		
 Act2:19	Act2:19.t16	word	below,	G2736	Act2:19.13		
 Act2:19	Act2:19.t17	Paragraph Start					
@@ -365,7 +365,7 @@ Act2:19	Act2:19.t22	word	billows	G822	Act2:19.18
 Act2:19	Act2:19.t23	word	of	G2586	Act2:19.19		
 Act2:19	Act2:19.t24	word	smoke.	G2586	Act2:19.19		
 Act2:20	Act2:20.t1	Paragraph Start					
-Act2:20	Act2:20.t2	word	The	G3588			Act2:20.01+Act2:20.07+Act2:20.14+Act2:20.17
+Act2:20	Act2:20.t2	word	The	G3588	Act2:20.01		
 Act2:20	Act2:20.t3	word	sun	G2246	Act2:20.02		
 Act2:20	Act2:20.t4	word	will	G3344	Act2:20.03		
 Act2:20	Act2:20.t5	word	be	G3344	Act2:20.03		
@@ -374,7 +374,7 @@ Act2:20	Act2:20.t7	word	to	G1519	Act2:20.04
 Act2:20	Act2:20.t8	word	darkness,	G4655	Act2:20.05		
 Act2:20	Act2:20.t9	Paragraph Start					
 Act2:20	Act2:20.t10	word	and	G2532	Act2:20.06		
-Act2:20	Act2:20.t11	word	the	G3588			Act2:20.01+Act2:20.07+Act2:20.14+Act2:20.17
+Act2:20	Act2:20.t11	word	the	G3588	Act2:20.07		
 Act2:20	Act2:20.t12	word	moon	G4582	Act2:20.08		
 Act2:20	Act2:20.t13	word	to	G1519	Act2:20.09		
 Act2:20	Act2:20.t14	word	blood,	G129	Act2:20.10		
@@ -397,7 +397,7 @@ Act2:21	Act2:21.t3	word	everyone	G3956	Act2:21.03
 Act2:21	Act2:21.t4	word	who	G3739	Act2:21.04		
 Act2:21	Act2:21.t5	word	calls	G1941	Act2:21.06		
 Act2:21	Act2:21.t6	word	on	G3588	Act2:21.07		
-Act2:21	Act2:21.t7	word	the	G3588			Act2:21.07
+Act2:21	Act2:21.t7	word	the	G3588	Act2:21.07		
 Act2:21	Act2:21.t8	word	name	G3686	Act2:21.08		
 Act2:21	Act2:21.t9	word	of	G2962	Act2:21.09		
 Act2:21	Act2:21.t10	word	[the]	G2962	None		
@@ -480,7 +480,7 @@ Act2:24	Act2:24.t7	word	dead,	G450	Act2:24.04
 Act2:24	Act2:24.t8	word	releasing	G3089	Act2:24.05		
 Act2:24	Act2:24.t9	word	[Him]	G3089	None		
 Act2:24	Act2:24.t10	word	from	G3588	Act2:24.02		
-Act2:24	Act2:24.t11	word	the	G3588			Act2:24.02+Act2:24.06+Act2:24.08
+Act2:24	Act2:24.t11	word	the	G3588	Act2:24.06		
 Act2:24	Act2:24.t12	word	agony	G5604	Act2:24.07		
 Act2:24	Act2:24.t13	word	of	G3588	Act2:24.09		
 Act2:24	Act2:24.t14	word	death,	G2288	Act2:24.09		
@@ -505,7 +505,7 @@ Act2:25	Act2:25.t6	Paragraph Start
 Act2:25	Act2:25.t7	word	‘I	G4308	Act2:25.06		
 Act2:25	Act2:25.t8	word	saw	G4308	Act2:25.06		
 Act2:25	Act2:25.t9	Footnotes	Literally <i>I foresaw</i>; see verse 31.				
-Act2:25	Act2:25.t10	word	the	G3588			Act2:25.07
+Act2:25	Act2:25.t10	word	the	G3588	Act2:25.07		
 Act2:25	Act2:25.t11	word	Lord	G2962	Act2:25.08		
 Act2:25	Act2:25.t12	word	always	G1223	Act2:25.11		
 Act2:25	Act2:25.t13	word	before	G1799	Act2:25.09		
@@ -592,7 +592,7 @@ Act2:29	Act2:29.t6	word	you	G4771	Act2:29.08
 Act2:29	Act2:29.t7	word	with	G3954	Act2:29.06		
 Act2:29	Act2:29.t8	word	confidence	G3954	Act2:29.06		
 Act2:29	Act2:29.t9	word	that	G3754	Act2:29.13		
-Act2:29	Act2:29.t10	word	the	G3588			Act2:29.10+Act2:29.19+Act2:29.26
+Act2:29	Act2:29.t10	word	the	G3588	Act2:29.10		
 Act2:29	Act2:29.t11	word	patriarch	G3966	Act2:29.11		
 Act2:29	Act2:29.t12	word	David	G1138	Act2:29.12		
 Act2:29	Act2:29.t13	word	died	G5053	Act2:29.15		
@@ -639,10 +639,10 @@ Act2:31	Act2:31.t2	word	this,	G4308	Act2:31.01
 Act2:31	Act2:31.t3	word	[David]	G2980	None		
 Act2:31	Act2:31.t4	word	spoke	G2980	Act2:31.02		
 Act2:31	Act2:31.t5	word	about	G4012	Act2:31.03		
-Act2:31	Act2:31.t6	word	the	G3588			Act2:31.04+Act2:31.06+Act2:31.11+Act2:31.17
+Act2:31	Act2:31.t6	word	the	G3588	Act2:31.04		
 Act2:31	Act2:31.t7	word	resurrection	G386	Act2:31.05		
 Act2:31	Act2:31.t8	word	of	G3588	Act2:31.06		
-Act2:31	Act2:31.t9	word	the	G3588			Act2:31.04+Act2:31.06+Act2:31.11+Act2:31.17
+Act2:31	Act2:31.t9	word	the	G3588	Act2:31.06		
 Act2:31	Act2:31.t10	word	Christ,	G5547	Act2:31.07		
 Act2:31	Act2:31.t11	word	that	G3754	Act2:31.08		
 Act2:31	Act2:31.t12	word	He	G1459	Act2:31.10		
@@ -674,7 +674,7 @@ Act2:33	Act2:33.t1	Paragraph Start
 Act2:33	Act2:33.t2	word	Exalted,	G5312	Act2:33.06		
 Act2:33	Act2:33.t3	word	then,	G3767	Act2:33.03		
 Act2:33	Act2:33.t4	word	to	G3588	Act2:33.01		
-Act2:33	Act2:33.t5	word	the	G3588			Act2:33.01+Act2:33.04+Act2:33.07+Act2:33.10+Act2:33.12+Act2:33.16
+Act2:33	Act2:33.t5	word	the	G3588	Act2:33.01		
 Act2:33	Act2:33.t6	word	right	G1188	Act2:33.02		
 Act2:33	Act2:33.t7	word	hand	G1188	Act2:33.02		
 Act2:33	Act2:33.t8	word	of	G2316	Act2:33.05		
@@ -683,7 +683,7 @@ Act2:33	Act2:33.t10	word	He	G2983	Act2:33.18
 Act2:33	Act2:33.t11	word	has	G2983	Act2:33.18		
 Act2:33	Act2:33.t12	word	received	G2983	Act2:33.14		
 Act2:33	Act2:33.t13	word	from	G3844	Act2:33.15		
-Act2:33	Act2:33.t14	word	the	G3588			Act2:33.01+Act2:33.04+Act2:33.07+Act2:33.10+Act2:33.12+Act2:33.16
+Act2:33	Act2:33.t14	word	the	G3588	Act2:33.16		
 Act2:33	Act2:33.t15	word	Father	G3962	Act2:33.17		
 Act2:33	Act2:33.t16	word	the	G3588			Act2:33.01+Act2:33.04+Act2:33.07+Act2:33.10+Act2:33.12+Act2:33.16
 Act2:33	Act2:33.t17	word	promised	G1860	Act2:33.09		
@@ -711,7 +711,7 @@ Act2:34	Act2:34.t9	word	he	G846	Act2:34.08
 Act2:34	Act2:34.t10	word	himself	G846	Act2:34.10		
 Act2:34	Act2:34.t11	word	says:	G3004	Act2:34.08		
 Act2:34	Act2:34.t12	Paragraph Start					
-Act2:34	Act2:34.t13	word	‘The	G3588			Act2:34.06+Act2:34.12+Act2:34.14
+Act2:34	Act2:34.t13	word	‘The	G3588	Act2:34.12		
 Act2:34	Act2:34.t14	word	Lord	G2962	Act2:34.13		
 Act2:34	Act2:34.t15	word	said	G2036	Act2:34.11		
 Act2:34	Act2:34.t16	word	to	G3588	Act2:34.14		
@@ -768,13 +768,13 @@ Act2:37	Act2:37.t8	word	they	G2660	Act2:37.03
 Act2:37	Act2:37.t9	word	were	G2660	Act2:37.03		
 Act2:37	Act2:37.t10	word	cut	G2660	Act2:37.03		
 Act2:37	Act2:37.t11	word	to	G3588	Act2:37.08		
-Act2:37	Act2:37.t12	word	the	G3588			Act2:37.04+Act2:37.09+Act2:37.12
+Act2:37	Act2:37.t12	word	the	G3588	Act2:37.04		
 Act2:37	Act2:37.t13	word	heart	G2588	Act2:37.05		
 Act2:37	Act2:37.t14	word	and	G5037	Act2:37.11		
 Act2:37	Act2:37.t15	word	asked	G2036	Act2:37.06		
 Act2:37	Act2:37.t16	word	Peter	G4074	Act2:37.10		
 Act2:37	Act2:37.t17	word	and	G2532	Act2:37.11		
-Act2:37	Act2:37.t18	word	the	G3588			Act2:37.04+Act2:37.09+Act2:37.12
+Act2:37	Act2:37.t18	word	the	G3588	Act2:37.12		
 Act2:37	Act2:37.t19	word	other	G3062	Act2:37.13		
 Act2:37	Act2:37.t20	word	apostles,	G652	Act2:37.14		
 Act2:37	Act2:37.t21	word	“Brothers,	G80	Act2:37.18		
@@ -794,7 +794,7 @@ Act2:38	Act2:38.t9	word	one	G1538	Act2:38.09
 Act2:38	Act2:38.t10	word	of	G4771	Act2:38.10		
 Act2:38	Act2:38.t11	word	you,	G4771	Act2:38.10		
 Act2:38	Act2:38.t12	word	in	G1909	Act2:38.11		
-Act2:38	Act2:38.t13	word	the	G3588			Act2:38.12+Act2:38.18+Act2:38.23+Act2:38.25
+Act2:38	Act2:38.t13	word	the	G3588	Act2:38.12		
 Act2:38	Act2:38.t14	word	name	G3686	Act2:38.13		
 Act2:38	Act2:38.t15	word	of	G2424	Act2:38.14		
 Act2:38	Act2:38.t16	word	Jesus	G2424	Act2:38.14		
@@ -809,10 +809,10 @@ Act2:38	Act2:38.t24	word	and	G2532	Act2:38.21
 Act2:38	Act2:38.t25	word	you	G2983	Act2:38.22		
 Act2:38	Act2:38.t26	word	will	G2983	Act2:38.22		
 Act2:38	Act2:38.t27	word	receive	G2983	Act2:38.22		
-Act2:38	Act2:38.t28	word	the	G3588			Act2:38.12+Act2:38.18+Act2:38.23+Act2:38.25
+Act2:38	Act2:38.t28	word	the	G3588	Act2:38.23		
 Act2:38	Act2:38.t29	word	gift	G1431	Act2:38.24		
 Act2:38	Act2:38.t30	word	of	G3588	Act2:38.25		
-Act2:38	Act2:38.t31	word	the	G3588			Act2:38.12+Act2:38.18+Act2:38.23+Act2:38.25
+Act2:38	Act2:38.t31	word	the	G3588	Act2:38.25		
 Act2:38	Act2:38.t32	word	Holy	G40	Act2:38.26		
 Act2:38	Act2:38.t33	word	Spirit.	G4151	Act2:38.27		
 Act2:39	Act2:39.t1	word	[This]	G3588	None		
@@ -884,15 +884,15 @@ Act2:42	Act2:42.t4	word	They	G1510	Act2:42.01
 Act2:42	Act2:42.t5	word	devoted	G4342	Act2:42.03		
 Act2:42	Act2:42.t6	word	themselves	G4342	Act2:42.03		
 Act2:42	Act2:42.t7	word	to	G3588	Act2:42.04		
-Act2:42	Act2:42.t8	word	the	G3588			Act2:42.04+Act2:42.06+Act2:42.09+Act2:42.12+Act2:42.14+Act2:42.17
+Act2:42	Act2:42.t8	word	the	G3588	Act2:42.06		
 Act2:42	Act2:42.t9	word	apostles’	G652	Act2:42.07		
 Act2:42	Act2:42.t10	word	teaching	G1322	Act2:42.05		
 Act2:42	Act2:42.t11	word	and	G2532	Act2:42.08		
 Act2:42	Act2:42.t12	word	to	G3588	Act2:42.09		
-Act2:42	Act2:42.t13	word	the	G3588			Act2:42.04+Act2:42.06+Act2:42.09+Act2:42.12+Act2:42.14+Act2:42.17
+Act2:42	Act2:42.t13	word	the	G3588	Act2:42.09		
 Act2:42	Act2:42.t14	word	fellowship,	G2842	Act2:42.10		
 Act2:42	Act2:42.t15	word	to	G3588	Act2:42.14		
-Act2:42	Act2:42.t16	word	the	G3588			Act2:42.04+Act2:42.06+Act2:42.09+Act2:42.12+Act2:42.14+Act2:42.17
+Act2:42	Act2:42.t16	word	the	G3588	Act2:42.12		
 Act2:42	Act2:42.t17	word	breaking	G2800	Act2:42.13		
 Act2:42	Act2:42.t18	word	of	G740	Act2:42.14		
 Act2:42	Act2:42.t19	word	bread	G740	Act2:42.15		
@@ -908,7 +908,7 @@ Act2:43	Act2:43.t6	word	came	G1096	Act2:43.01
 Act2:43	Act2:43.t7	word	over	G1096	Act2:43.01		
 Act2:43	Act2:43.t8	word	everyone,	G3956	Act2:43.03		
 Act2:43	Act2:43.t9	word	and	G5037	Act2:43.09		
-Act2:43	Act2:43.t10	word	the	G3588			Act2:43.12
+Act2:43	Act2:43.t10	word	the	G3588	Act2:43.12		
 Act2:43	Act2:43.t11	word	apostles	G652	Act2:43.13		
 Act2:43	Act2:43.t12	word	performed	G1096	Act2:43.14		
 Act2:43	Act2:43.t13	word	many	G4183	Act2:43.06		
@@ -917,7 +917,7 @@ Act2:43	Act2:43.t15	word	and	G2532	Act2:43.09
 Act2:43	Act2:43.t16	word	signs.	G4592	Act2:43.10		
 Act2:44	Act2:44.t1	Paragraph Start					
 Act2:44	Act2:44.t2	word	All	G3956	Act2:44.01		
-Act2:44	Act2:44.t3	word	the	G3588			Act2:44.03+Act2:44.07
+Act2:44	Act2:44.t3	word	the	G3588	Act2:44.03		
 Act2:44	Act2:44.t4	word	believers	G4100	Act2:44.04		
 Act2:44	Act2:44.t5	word	were	G1510	Act2:44.05		
 Act2:44	Act2:44.t6	word	together	G1909	Act2:44.06		
@@ -949,7 +949,7 @@ Act2:46	Act2:46.t7	word	[to	G4342	None
 Act2:46	Act2:46.t8	word	meet]	G4342	None		
 Act2:46	Act2:46.t9	word	daily	G2250	Act2:46.02		
 Act2:46	Act2:46.t10	word	in	G1722	Act2:46.06		
-Act2:46	Act2:46.t11	word	the	G3588			Act2:46.07
+Act2:46	Act2:46.t11	word	the	G3588	Act2:46.07		
 Act2:46	Act2:46.t12	word	temple	G2411	Act2:46.08		
 Act2:46	Act2:46.t13	word	[courts]	G2411	None		
 Act2:46	Act2:46.t14	Footnotes	Literally <i>the temple</i>				
@@ -978,7 +978,7 @@ Act2:47	Act2:47.t5	word	[the]	G5485	None
 Act2:47	Act2:47.t6	word	favor	G5485	Act2:47.06		
 Act2:47	Act2:47.t7	word	of	G4314	Act2:47.07		
 Act2:47	Act2:47.t8	word	all	G3650	Act2:47.08		
-Act2:47	Act2:47.t9	word	the	G3588			Act2:47.02+Act2:47.09+Act2:47.11+Act2:47.15+Act2:47.20
+Act2:47	Act2:47.t9	word	the	G3588	Act2:47.09		
 Act2:47	Act2:47.t10	word	people.	G2992	Act2:47.10		
 Act2:47	Act2:47.t11	word	And	G1161	Act2:47.12		
 Act2:47	Act2:47.t12	word	the	G3588			Act2:47.02+Act2:47.09+Act2:47.11+Act2:47.15+Act2:47.20

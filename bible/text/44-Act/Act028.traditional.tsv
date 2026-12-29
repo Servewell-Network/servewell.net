@@ -9,7 +9,7 @@ Act28:1	Act28:1.t7	word	ashore,	G1295	Act28:1.02
 Act28:1	Act28:1.t8	word	we	G1921	Act28:1.04		
 Act28:1	Act28:1.t9	word	learned	G1921	Act28:1.04		
 Act28:1	Act28:1.t10	word	that	G3754	Act28:1.05		
-Act28:1	Act28:1.t11	word	the	G3588			Act28:1.07
+Act28:1	Act28:1.t11	word	the	G3588	Act28:1.07		
 Act28:1	Act28:1.t12	word	island	G3520	Act28:1.08		
 Act28:1	Act28:1.t13	word	was	G2564	Act28:1.09		
 Act28:1	Act28:1.t14	word	called	G2564	Act28:1.09		
@@ -48,14 +48,14 @@ Act28:3	Act28:3.t10	word	he	G2007	Act28:3.09
 Act28:3	Act28:3.t11	word	laid	G2007	Act28:3.09		
 Act28:3	Act28:3.t12	word	[them]	G2007	None		
 Act28:3	Act28:3.t13	word	on	G1909	Act28:3.10		
-Act28:3	Act28:3.t14	word	the	G3588			Act28:3.03+Act28:3.11+Act28:3.15+Act28:3.19
+Act28:3	Act28:3.t14	word	the	G3588	Act28:3.11		
 Act28:3	Act28:3.t15	word	fire,	G4443	Act28:3.12		
 Act28:3	Act28:3.t16	word	a	G2191			Act28:3.03+Act28:3.11+Act28:3.15+Act28:3.19
 Act28:3	Act28:3.t17	word	viper,	G2191	Act28:3.13		
 Act28:3	Act28:3.t18	word	driven	G1831	Act28:3.17		
 Act28:3	Act28:3.t19	word	out	G575	Act28:3.14		
 Act28:3	Act28:3.t20	word	by	G3588	Act28:3.03		
-Act28:3	Act28:3.t21	word	the	G3588			Act28:3.03+Act28:3.11+Act28:3.15+Act28:3.19
+Act28:3	Act28:3.t21	word	the	G3588	Act28:3.15		
 Act28:3	Act28:3.t22	word	heat,	G2329	Act28:3.16		
 Act28:3	Act28:3.t23	word	fastened	G2510	Act28:3.18		
 Act28:3	Act28:3.t24	word	[itself]	G2510	None		
@@ -63,10 +63,10 @@ Act28:3	Act28:3.t25	word	to	G3588	Act28:3.11
 Act28:3	Act28:3.t26	word	his	G846	Act28:3.21		
 Act28:3	Act28:3.t27	word	hand.	G5495	Act28:3.20		
 Act28:4	Act28:4.t1	word	When	G5613	Act28:4.01		
-Act28:4	Act28:4.t2	word	the	G3588			Act28:4.04+Act28:4.07+Act28:4.10+Act28:4.19+Act28:4.25+Act28:4.27
+Act28:4	Act28:4.t2	word	the	G3588	Act28:4.04		
 Act28:4	Act28:4.t3	word	islanders	G915	Act28:4.05		
 Act28:4	Act28:4.t4	word	saw	G3708	Act28:4.03		
-Act28:4	Act28:4.t5	word	the	G3588			Act28:4.04+Act28:4.07+Act28:4.10+Act28:4.19+Act28:4.25+Act28:4.27
+Act28:4	Act28:4.t5	word	the	G3588	Act28:4.07		
 Act28:4	Act28:4.t6	word	creature	G2342	Act28:4.08		
 Act28:4	Act28:4.t7	word	hanging	G2910	Act28:4.06		
 Act28:4	Act28:4.t8	word	from	G1537	Act28:4.09		
@@ -88,7 +88,7 @@ Act28:4	Act28:4.t23	word	he]	G3739	None
 Act28:4	Act28:4.t24	word	was	G1295	Act28:4.23		
 Act28:4	Act28:4.t25	word	saved	G1295	Act28:4.23		
 Act28:4	Act28:4.t26	word	from	G1537	Act28:4.24		
-Act28:4	Act28:4.t27	word	the	G3588			Act28:4.04+Act28:4.07+Act28:4.10+Act28:4.19+Act28:4.25+Act28:4.27
+Act28:4	Act28:4.t27	word	the	G3588	Act28:4.25		
 Act28:4	Act28:4.t28	word	sea,	G2281	Act28:4.26		
 Act28:4	Act28:4.t29	word	Justice	G1349	Act28:4.28		
 Act28:4	Act28:4.t30	Footnotes	Greek <i>Dike</i>; that is, the Greek goddess of justice				
@@ -101,11 +101,11 @@ Act28:4	Act28:4.t36	word	live.”	G2198	Act28:4.29
 Act28:5	Act28:5.t1	word	But	G3303	Act28:5.02		
 Act28:5	Act28:5.t2	word	[Paul]	G660	None		
 Act28:5	Act28:5.t3	word	shook	G660	Act28:5.04		
-Act28:5	Act28:5.t4	word	the	G3588			Act28:5.01+Act28:5.05+Act28:5.08
+Act28:5	Act28:5.t4	word	the	G3588	Act28:5.05		
 Act28:5	Act28:5.t5	word	creature	G2342	Act28:5.06		
 Act28:5	Act28:5.t6	word	{off}	G1519	None		
 Act28:5	Act28:5.t7	word	into	G1519	Act28:5.07		
-Act28:5	Act28:5.t8	word	the	G3588			Act28:5.01+Act28:5.05+Act28:5.08
+Act28:5	Act28:5.t8	word	the	G3588	Act28:5.08		
 Act28:5	Act28:5.t9	word	fire	G4442	Act28:5.09		
 Act28:5	Act28:5.t10	word	[and]	G3958	None		
 Act28:5	Act28:5.t11	word	suffered	G3958	Act28:5.10		
@@ -159,7 +159,7 @@ Act28:7	Act28:7.t9	word	[the]	G4413	None
 Act28:7	Act28:7.t10	word	chief	G4413	Act28:7.11		
 Act28:7	Act28:7.t11	word	official	G4413	Act28:7.11		
 Act28:7	Act28:7.t12	word	of	G3588	Act28:7.12		
-Act28:7	Act28:7.t13	word	the	G3588			Act28:7.03+Act28:7.05+Act28:7.10+Act28:7.12
+Act28:7	Act28:7.t13	word	the	G3588	Act28:7.12		
 Act28:7	Act28:7.t14	word	island.	G3520	Act28:7.13		
 Act28:7	Act28:7.t15	word	[He]	G3739	None		
 Act28:7	Act28:7.t16	word	welcomed	G324	Act28:7.17		
@@ -171,7 +171,7 @@ Act28:7	Act28:7.t21	word	hospitably	G5390	Act28:7.21
 Act28:7	Act28:7.t22	word	[for]	G5140	None		
 Act28:7	Act28:7.t23	word	three	G5140	Act28:7.19		
 Act28:7	Act28:7.t24	word	days.	G2250	Act28:7.20		
-Act28:8	Act28:8.t1	word	The	G3588			Act28:8.03+Act28:8.05+Act28:8.14+Act28:8.20
+Act28:8	Act28:8.t1	word	The	G3588	Act28:8.03		
 Act28:8	Act28:8.t2	word	father	G3962	Act28:8.04		
 Act28:8	Act28:8.t3	word	of	G4196	Act28:8.06		
 Act28:8	Act28:8.t4	word	Publius	G4196	Act28:8.06		
@@ -207,13 +207,13 @@ Act28:9	Act28:9.t1	word	[After]	G1161	None
 Act28:9	Act28:9.t2	word	this	G3778	Act28:9.01		
 Act28:9	Act28:9.t3	word	had	G1096	Act28:9.03		
 Act28:9	Act28:9.t4	word	happened,	G1096	Act28:9.03		
-Act28:9	Act28:9.t5	word	the	G3588			Act28:9.05+Act28:9.07+Act28:9.09
+Act28:9	Act28:9.t5	word	the	G3588	Act28:9.05		
 Act28:9	Act28:9.t6	word	rest	G3062	Act28:9.06		
 Act28:9	Act28:9.t7	word	of	G3588	Act28:9.01		
 Act28:9	Act28:9.t8	word	the	G3588			Act28:9.05+Act28:9.07+Act28:9.09
 Act28:9	Act28:9.t9	word	sick	G769	Act28:9.12		
 Act28:9	Act28:9.t10	word	on	G1722	Act28:9.08		
-Act28:9	Act28:9.t11	word	the	G3588			Act28:9.05+Act28:9.07+Act28:9.09
+Act28:9	Act28:9.t11	word	the	G3588	Act28:9.09		
 Act28:9	Act28:9.t12	word	island	G3520	Act28:9.10		
 Act28:9	Act28:9.t13	word	came	G4334	Act28:9.13		
 Act28:9	Act28:9.t14	word	and	G2532	Act28:9.14		
@@ -255,7 +255,7 @@ Act28:11	Act28:11.t13	word	that	G3914	Act28:11.08
 Act28:11	Act28:11.t14	word	had	G3914	Act28:11.08		
 Act28:11	Act28:11.t15	word	wintered	G3914	Act28:11.08		
 Act28:11	Act28:11.t16	word	in	G1722	Act28:11.09		
-Act28:11	Act28:11.t17	word	the	G3588			Act28:11.10
+Act28:11	Act28:11.t17	word	the	G3588	Act28:11.10		
 Act28:11	Act28:11.t18	word	island.	G3520	Act28:11.11		
 Act28:11	Act28:11.t19	word	It	G1359	Act28:11.14		
 Act28:11	Act28:11.t20	word	had	G1359	Act28:11.14		
@@ -322,7 +322,7 @@ Act28:14	Act28:14.t18	word	came	G2064	Act28:14.15
 Act28:14	Act28:14.t19	word	to	G1519	Act28:14.12		
 Act28:14	Act28:14.t20	word	Rome.	G4516	Act28:14.14		
 Act28:15	Act28:15.t1	Paragraph Start					
-Act28:15	Act28:15.t2	word	The	G3588			Act28:15.02+Act28:15.05+Act28:15.20+Act28:15.23
+Act28:15	Act28:15.t2	word	The	G3588	Act28:15.02		
 Act28:15	Act28:15.t3	word	brothers	G80	Act28:15.03		
 Act28:15	Act28:15.t4	word	there	G2547	Act28:15.01		
 Act28:15	Act28:15.t5	word	had	G191	Act28:15.04		
@@ -391,7 +391,7 @@ Act28:17	Act28:17.t7	word	together	G4779	Act28:17.06
 Act28:17	Act28:17.t8	word	the	G3588			Act28:17.07+Act28:17.09+Act28:17.11+Act28:17.26+Act28:17.29+Act28:17.31+Act28:17.38+Act28:17.40
 Act28:17	Act28:17.t9	word	leaders	G4413	Act28:17.13		
 Act28:17	Act28:17.t10	word	of	G3588	Act28:17.09		
-Act28:17	Act28:17.t11	word	the	G3588			Act28:17.07+Act28:17.09+Act28:17.11+Act28:17.26+Act28:17.29+Act28:17.31+Act28:17.38+Act28:17.40
+Act28:17	Act28:17.t11	word	the	G3588	Act28:17.11		
 Act28:17	Act28:17.t12	word	Jews.	G2453	Act28:17.12		
 Act28:17	Act28:17.t13	word	[When]	G1161	None		
 Act28:17	Act28:17.t14	word	they	G846	Act28:17.14		
@@ -411,7 +411,7 @@ Act28:17	Act28:17.t27	word	against	G1727	Act28:17.24
 Act28:17	Act28:17.t28	word	[our]	G3588	None		
 Act28:17	Act28:17.t29	word	people	G2992	Act28:17.27		
 Act28:17	Act28:17.t30	word	or	G2228	Act28:17.28		
-Act28:17	Act28:17.t31	word	the	G3588			Act28:17.07+Act28:17.09+Act28:17.11+Act28:17.26+Act28:17.29+Act28:17.31+Act28:17.38+Act28:17.40
+Act28:17	Act28:17.t31	word	the	G3588	Act28:17.29		
 Act28:17	Act28:17.t32	word	customs	G1485	Act28:17.30		
 Act28:17	Act28:17.t33	word	of	G3971	Act28:17.32		
 Act28:17	Act28:17.t34	word	our	G3971	Act28:17.32		
@@ -426,7 +426,7 @@ Act28:17	Act28:17.t42	word	[and]	G3860	None
 Act28:17	Act28:17.t43	word	handed	G3860	Act28:17.36		
 Act28:17	Act28:17.t44	word	over	G3860	Act28:17.36		
 Act28:17	Act28:17.t45	word	to	G1519	Act28:17.18		
-Act28:17	Act28:17.t46	word	the	G3588			Act28:17.07+Act28:17.09+Act28:17.11+Act28:17.26+Act28:17.29+Act28:17.31+Act28:17.38+Act28:17.40
+Act28:17	Act28:17.t46	word	the	G3588	Act28:17.40		
 Act28:17	Act28:17.t47	word	Romans.	G4514	Act28:17.41		
 Act28:18	Act28:18.t1	word	[They]	G3748	None		
 Act28:18	Act28:18.t2	word	examined	G350	Act28:18.02		
@@ -449,7 +449,7 @@ Act28:18	Act28:18.t18	word	against	G1722	Act28:18.12
 Act28:18	Act28:18.t19	word	me.	G1473	Act28:18.13		
 Act28:19	Act28:19.t1	word	But	G1161	Act28:19.02		
 Act28:19	Act28:19.t2	word	[when]	G3588	None		
-Act28:19	Act28:19.t3	word	the	G3588			Act28:19.03+Act28:19.10
+Act28:19	Act28:19.t3	word	the	G3588	Act28:19.03		
 Act28:19	Act28:19.t4	word	Jews	G2453	Act28:19.04		
 Act28:19	Act28:19.t5	word	objected,	G483	Act28:19.01		
 Act28:19	Act28:19.t6	word	I	G315	Act28:19.05		
@@ -488,7 +488,7 @@ Act28:20	Act28:20.t15	word	[It	G1063	None
 Act28:20	Act28:20.t16	word	is]	G1063	None		
 Act28:20	Act28:20.t17	word	because	G1752	Act28:20.11		
 Act28:20	Act28:20.t18	word	of	G1752	Act28:20.11		
-Act28:20	Act28:20.t19	word	the	G3588			Act28:20.04+Act28:20.13+Act28:20.15+Act28:20.17
+Act28:20	Act28:20.t19	word	the	G3588	Act28:20.13		
 Act28:20	Act28:20.t20	word	hope	G1680	Act28:20.14		
 Act28:20	Act28:20.t21	word	of	G2474	Act28:20.16		
 Act28:20	Act28:20.t22	word	Israel	G2474	Act28:20.16		
@@ -517,7 +517,7 @@ Act28:21	Act28:21.t15	word	nor	G3777	Act28:21.15
 Act28:21	Act28:21.t16	word	{have}	G5100	None		
 Act28:21	Act28:21.t17	word	any	G5100	Act28:21.17		
 Act28:21	Act28:21.t18	word	of	G3588	Act28:21.18		
-Act28:21	Act28:21.t19	word	the	G3588			Act28:21.01+Act28:21.13+Act28:21.18
+Act28:21	Act28:21.t19	word	the	G3588	Act28:21.18		
 Act28:21	Act28:21.t20	word	brothers	G80	Act28:21.19		
 Act28:21	Act28:21.t21	word	[from	G3854	None		
 Act28:21	Act28:21.t22	word	there]	G3854	None		
@@ -577,7 +577,7 @@ Act28:23	Act28:23.t27	word	to	G2193	Act28:23.36
 Act28:23	Act28:23.t28	word	evening,	G2073	Act28:23.37		
 Act28:23	Act28:23.t29	word	testifying	G1263	Act28:23.14		
 Act28:23	Act28:23.t30	word	about	G1263	Act28:23.14		
-Act28:23	Act28:23.t31	word	the	G3588			Act28:23.09+Act28:23.15+Act28:23.17+Act28:23.22+Act28:23.24+Act28:23.28+Act28:23.32
+Act28:23	Act28:23.t31	word	the	G3588	Act28:23.15		
 Act28:23	Act28:23.t32	word	kingdom	G932	Act28:23.16		
 Act28:23	Act28:23.t33	word	of	G2316	Act28:23.18		
 Act28:23	Act28:23.t34	word	God	G2316	Act28:23.18		
@@ -587,12 +587,12 @@ Act28:23	Act28:23.t37	word	them	G846	Act28:23.21
 Act28:23	Act28:23.t38	word	about	G4012	Act28:23.23		
 Act28:23	Act28:23.t39	word	Jesus	G2424	Act28:23.25		
 Act28:23	Act28:23.t40	word	from	G575	Act28:23.26		
-Act28:23	Act28:23.t41	word	the	G3588			Act28:23.09+Act28:23.15+Act28:23.17+Act28:23.22+Act28:23.24+Act28:23.28+Act28:23.32
+Act28:23	Act28:23.t41	word	the	G3588	Act28:23.28		
 Act28:23	Act28:23.t42	word	Law	G3551	Act28:23.29		
 Act28:23	Act28:23.t43	word	of	G3475	Act28:23.30		
 Act28:23	Act28:23.t44	word	Moses	G3475	Act28:23.30		
 Act28:23	Act28:23.t45	word	and	G2532	Act28:23.31		
-Act28:23	Act28:23.t46	word	the	G3588			Act28:23.09+Act28:23.15+Act28:23.17+Act28:23.22+Act28:23.24+Act28:23.28+Act28:23.32
+Act28:23	Act28:23.t46	word	the	G3588	Act28:23.32		
 Act28:23	Act28:23.t47	word	Prophets.	G4396	Act28:23.33		
 Act28:24	Act28:24.t1	Paragraph Start					
 Act28:24	Act28:24.t2	word	Some	G3588	Act28:24.02		
@@ -624,7 +624,7 @@ Act28:25	Act28:25.t12	word	made	G2036	Act28:25.07
 Act28:25	Act28:25.t13	word	[this	G1520	None		
 Act28:25	Act28:25.t14	word	final]	G1520	None		
 Act28:25	Act28:25.t15	word	statement:	G4487	Act28:25.10		
-Act28:25	Act28:25.t16	word	“The	G3588			Act28:25.08+Act28:25.14+Act28:25.16+Act28:25.21+Act28:25.24
+Act28:25	Act28:25.t16	word	“The	G3588	Act28:25.16		
 Act28:25	Act28:25.t17	word	Holy	G40	Act28:25.17		
 Act28:25	Act28:25.t18	word	Spirit	G4151	Act28:25.15		
 Act28:25	Act28:25.t19	word	was	G2573	Act28:25.07		
@@ -637,7 +637,7 @@ Act28:25	Act28:25.t25	word	your	G4771	Act28:25.26
 Act28:25	Act28:25.t26	word	fathers	G3962	Act28:25.25		
 Act28:25	Act28:25.t27	word	through	G1223	Act28:25.19		
 Act28:25	Act28:25.t28	word	Isaiah	G2268	Act28:25.20		
-Act28:25	Act28:25.t29	word	the	G3588			Act28:25.08+Act28:25.14+Act28:25.16+Act28:25.21+Act28:25.24
+Act28:25	Act28:25.t29	word	the	G3588	Act28:25.21		
 Act28:25	Act28:25.t30	word	prophet:	G4396	Act28:25.22		
 Act28:26	Act28:26.t1	Paragraph Start					
 Act28:26	Act28:26.t2	word	‘Go	G4198	Act28:26.02		
@@ -724,7 +724,7 @@ Act28:28	Act28:28.t8	word	has	G649	Act28:28.08
 Act28:28	Act28:28.t9	word	been	G649	Act28:28.08		
 Act28:28	Act28:28.t10	word	sent	G649	Act28:28.08		
 Act28:28	Act28:28.t11	word	to	G3588	Act28:28.04		
-Act28:28	Act28:28.t12	word	the	G3588			Act28:28.06+Act28:28.10+Act28:28.12
+Act28:28	Act28:28.t12	word	the	G3588	Act28:28.06		
 Act28:28	Act28:28.t13	word	Gentiles,	G1484	Act28:28.07		
 Act28:28	Act28:28.t14	word	and	G2532	Act28:28.15		
 Act28:28	Act28:28.t15	word	they	G846	Act28:28.14		
@@ -755,14 +755,14 @@ Act28:31	Act28:31.t2	word	[and]	G209	None
 Act28:31	Act28:31.t3	word	freely	G209	Act28:31.17		
 Act28:31	Act28:31.t4	word	he	G2784	Act28:31.01		
 Act28:31	Act28:31.t5	word	proclaimed	G2784	Act28:31.01		
-Act28:31	Act28:31.t6	word	the	G3588			Act28:31.02+Act28:31.04+Act28:31.08+Act28:31.10
+Act28:31	Act28:31.t6	word	the	G3588	Act28:31.02		
 Act28:31	Act28:31.t7	word	kingdom	G932	Act28:31.03		
 Act28:31	Act28:31.t8	word	of	G2316	Act28:31.05		
 Act28:31	Act28:31.t9	word	God	G2316	Act28:31.05		
 Act28:31	Act28:31.t10	word	and	G2532	Act28:31.06		
 Act28:31	Act28:31.t11	word	taught	G1321	Act28:31.07		
 Act28:31	Act28:31.t12	word	about	G4012	Act28:31.09		
-Act28:31	Act28:31.t13	word	the	G3588			Act28:31.02+Act28:31.04+Act28:31.08+Act28:31.10
+Act28:31	Act28:31.t13	word	the	G3588	Act28:31.10		
 Act28:31	Act28:31.t14	word	Lord	G2962	Act28:31.11		
 Act28:31	Act28:31.t15	word	Jesus	G2424	Act28:31.12		
 Act28:31	Act28:31.t16	word	Christ.	G5547	Act28:31.13		

@@ -57,7 +57,7 @@ Lev15:4	Lev15:4.t5	word	which	H834	Lev15:4.5
 Lev15:4	Lev15:4.t6	word	the	H2100	Lev15:4.9		
 Lev15:4	Lev15:4.t7	word	man	H2100	Lev15:4.10		
 Lev15:4	Lev15:4.t8	word	with	H2100	Lev15:4.10		
-Lev15:4	Lev15:4.t9	word	the	H2100			Lev15:4.3+Lev15:4.9+Lev15:4.15
+Lev15:4	Lev15:4.t9	word	the	H2100	Lev15:4.9		
 Lev15:4	Lev15:4.t10	word	discharge	H2100	Lev15:4.10		
 Lev15:4	Lev15:4.t11	word	lies	H7901	Lev15:4.6		
 Lev15:4	Lev15:4.t12	word	will	H2930	Lev15:4.11		
@@ -102,7 +102,7 @@ Lev15:6	Lev15:6.t6	word	which	H834	Lev15:6.8
 Lev15:6	Lev15:6.t7	word	the	H2100	Lev15:6.13		
 Lev15:6	Lev15:6.t8	word	man	H2100	Lev15:6.14		
 Lev15:6	Lev15:6.t9	word	with	H2100	Lev15:6.14		
-Lev15:6	Lev15:6.t10	word	the	H2100			Lev15:6.2+Lev15:6.6+Lev15:6.13+Lev15:6.26
+Lev15:6	Lev15:6.t10	word	the	H2100	Lev15:6.13		
 Lev15:6	Lev15:6.t11	word	discharge	H2100	Lev15:6.14		
 Lev15:6	Lev15:6.t12	word	was	H3427	Lev15:6.10		
 Lev15:6	Lev15:6.t13	word	sitting	H3427	Lev15:6.10		
@@ -151,7 +151,7 @@ Lev15:8	Lev15:8.t1	word	If	H3588	Lev15:8.2
 Lev15:8	Lev15:8.t2	word	the	H2100	Lev15:8.5		
 Lev15:8	Lev15:8.t3	word	man	H2100	Lev15:8.6		
 Lev15:8	Lev15:8.t4	word	with	H2100	Lev15:8.6		
-Lev15:8	Lev15:8.t5	word	the	H2100			Lev15:8.5+Lev15:8.21
+Lev15:8	Lev15:8.t5	word	the	H2100	Lev15:8.5		
 Lev15:8	Lev15:8.t6	word	discharge	H2100	Lev15:8.6		
 Lev15:8	Lev15:8.t7	word	spits	H7556	Lev15:8.4		
 Lev15:8	Lev15:8.t8	word	on	H2889	Lev15:8.7		
@@ -184,7 +184,7 @@ Lev15:9	Lev15:9.t5	word	which	H834	Lev15:9.6
 Lev15:9	Lev15:9.t6	word	the	H2100	Lev15:9.10		
 Lev15:9	Lev15:9.t7	word	man	H2100	Lev15:9.11		
 Lev15:9	Lev15:9.t8	word	with	H2100	Lev15:9.11		
-Lev15:9	Lev15:9.t9	word	the	H2100			Lev15:9.4+Lev15:9.10
+Lev15:9	Lev15:9.t9	word	the	H2100	Lev15:9.10		
 Lev15:9	Lev15:9.t10	word	discharge	H2100	Lev15:9.11		
 Lev15:9	Lev15:9.t11	word	rides	H7392	Lev15:9.7		
 Lev15:9	Lev15:9.t12	word	will	H2930	Lev15:9.12		
@@ -227,7 +227,7 @@ Lev15:11	Lev15:11.t2	word	If	H2100	Lev15:11.1
 Lev15:11	Lev15:11.t3	word	the	H2100	Lev15:11.8		
 Lev15:11	Lev15:11.t4	word	man	H2100	Lev15:11.9		
 Lev15:11	Lev15:11.t5	word	with	H2100	Lev15:11.9		
-Lev15:11	Lev15:11.t6	word	the	H2100			Lev15:11.8+Lev15:11.30
+Lev15:11	Lev15:11.t6	word	the	H2100	Lev15:11.8		
 Lev15:11	Lev15:11.t7	word	discharge	H2100	Lev15:11.9		
 Lev15:11	Lev15:11.t8	word	touches	H5060	Lev15:11.4		
 Lev15:11	Lev15:11.t9	word	anyone	H3605	Lev15:11.2		
@@ -238,7 +238,7 @@ Lev15:11	Lev15:11.t13	word	his	H3027	Lev15:11.12
 Lev15:11	Lev15:11.t14	word	hands	H3027	Lev15:11.11		
 Lev15:11	Lev15:11.t15	word	with	H4325	Lev15:11.24		
 Lev15:11	Lev15:11.t16	word	water,	H4325	Lev15:11.17		
-Lev15:11	Lev15:11.t17	word	the	H3526			Lev15:11.8+Lev15:11.30
+Lev15:11	Lev15:11.t17	word	the	H3526	Lev15:11.8		
 Lev15:11	Lev15:11.t18	word	one	H3526	Lev15:11.9		
 Lev15:11	Lev15:11.t19	word	who	H3526	Lev15:11.19		
 Lev15:11	Lev15:11.t20	word	was	H3526	Lev15:11.19		

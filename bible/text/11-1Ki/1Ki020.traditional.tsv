@@ -244,7 +244,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki20:9	1Ki20:9.t32	word	do.’”	H6213	1Ki20:9.33		
 1Ki20:9	1Ki20:9.t33	Paragraph Start					
 1Ki20:9	1Ki20:9.t34	word	So	H4397	1Ki20:9.34		
-1Ki20:9	1Ki20:9.t35	word	the	H4397			1Ki20:9.12+1Ki20:9.26+1Ki20:9.28+1Ki20:9.36
+1Ki20:9	1Ki20:9.t35	word	the	H4397	1Ki20:9.36		
 1Ki20:9	1Ki20:9.t36	word	messengers	H4397	1Ki20:9.37		
 1Ki20:9	1Ki20:9.t37	word	departed	H1980	1Ki20:9.35		
 1Ki20:9	1Ki20:9.t38	word	and	H1697	1Ki20:9.41		
@@ -693,7 +693,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ki20:25	1Ki20:25.t5	word	an	H2428			1Ki20:25.11
 1Ki20:25	1Ki20:25.t6	word	army	H2428	1Ki20:25.8		
 1Ki20:25	1Ki20:25.t7	word	like	H2428	1Ki20:25.9		
-1Ki20:25	1Ki20:25.t8	word	the	H2428			1Ki20:25.11
+1Ki20:25	1Ki20:25.t8	word	the	H2428	1Ki20:25.11		
 1Ki20:25	1Ki20:25.t9	word	[one]	H2428	None		
 1Ki20:25	1Ki20:25.t10	word	you	H5307	1Ki20:25.12		
 1Ki20:25	1Ki20:25.t11	word	have	H5307	1Ki20:25.12		

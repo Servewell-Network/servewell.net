@@ -50,7 +50,7 @@ Jas2:3	Jas2:3.t2	word	you	G1914	Jas2:3.02
 Jas2:3	Jas2:3.t3	word	lavish	G1914	Jas2:3.02		
 Jas2:3	Jas2:3.t4	word	attention	G1914	Jas2:3.02		
 Jas2:3	Jas2:3.t5	word	on	G1909	Jas2:3.04		
-Jas2:3	Jas2:3.t6	word	the	G3588			Jas2:3.05+Jas2:3.07+Jas2:3.09+Jas2:3.19+Jas2:3.29
+Jas2:3	Jas2:3.t6	word	the	G3588	Jas2:3.05		
 Jas2:3	Jas2:3.t7	word	[man]	G3588	None		
 Jas2:3	Jas2:3.t8	word	in	G5409	Jas2:3.06		
 Jas2:3	Jas2:3.t9	word	fine	G2986	Jas2:3.10		
@@ -66,7 +66,7 @@ Jas2:3	Jas2:3.t18	word	honor,”	G2573	Jas2:3.17
 Jas2:3	Jas2:3.t19	word	[but]	G2532	None		
 Jas2:3	Jas2:3.t20	word	say	G2036	Jas2:3.21		
 Jas2:3	Jas2:3.t21	word	to	G3588	Jas2:3.19		
-Jas2:3	Jas2:3.t22	word	the	G3588			Jas2:3.05+Jas2:3.07+Jas2:3.09+Jas2:3.19+Jas2:3.29
+Jas2:3	Jas2:3.t22	word	the	G3588	Jas2:3.19		
 Jas2:3	Jas2:3.t23	word	poor	G4434	Jas2:3.20		
 Jas2:3	Jas2:3.t24	word	[man],	G4434	None		
 Jas2:3	Jas2:3.t25	word	“You	G4771	Jas2:3.22		
@@ -98,7 +98,7 @@ Jas2:5	Jas2:5.t6	word	{Has}	G3756	None
 Jas2:5	Jas2:5.t7	word	not	G3756	Jas2:5.05		
 Jas2:5	Jas2:5.t8	word	God	G2316	Jas2:5.07		
 Jas2:5	Jas2:5.t9	word	chosen	G1586	Jas2:5.08		
-Jas2:5	Jas2:5.t10	word	the	G3588			Jas2:5.06+Jas2:5.09+Jas2:5.11+Jas2:5.19+Jas2:5.23
+Jas2:5	Jas2:5.t10	word	the	G3588	Jas2:5.09		
 Jas2:5	Jas2:5.t11	word	poor	G4434	Jas2:5.10		
 Jas2:5	Jas2:5.t12	word	of	G2889	Jas2:5.12		
 Jas2:5	Jas2:5.t13	word	this	G2889	Jas2:5.12		
@@ -111,7 +111,7 @@ Jas2:5	Jas2:5.t19	word	faith	G4102	Jas2:5.16
 Jas2:5	Jas2:5.t20	word	and	G2532	Jas2:5.17		
 Jas2:5	Jas2:5.t21	word	to	G2818	Jas2:5.23		
 Jas2:5	Jas2:5.t22	word	inherit	G2818	Jas2:5.18		
-Jas2:5	Jas2:5.t23	word	the	G3588			Jas2:5.06+Jas2:5.09+Jas2:5.11+Jas2:5.19+Jas2:5.23
+Jas2:5	Jas2:5.t23	word	the	G3588	Jas2:5.19		
 Jas2:5	Jas2:5.t24	word	kingdom	G932	Jas2:5.20		
 Jas2:5	Jas2:5.t25	word	He	G1861	Jas2:5.22		
 Jas2:5	Jas2:5.t26	word	promised	G1861	Jas2:5.22		
@@ -123,12 +123,12 @@ Jas2:6	Jas2:6.t1	word	But	G1161	Jas2:6.02
 Jas2:6	Jas2:6.t2	word	you	G4771	Jas2:6.10		
 Jas2:6	Jas2:6.t3	word	have	G818	Jas2:6.03		
 Jas2:6	Jas2:6.t4	word	dishonored	G818	Jas2:6.03		
-Jas2:6	Jas2:6.t5	word	the	G3588			Jas2:6.04+Jas2:6.07
+Jas2:6	Jas2:6.t5	word	the	G3588	Jas2:6.04		
 Jas2:6	Jas2:6.t6	word	poor.	G4434	Jas2:6.05		
 Jas2:6	Jas2:6.t7	word	[Is	G3756	None		
 Jas2:6	Jas2:6.t8	word	it]	G3756	None		
 Jas2:6	Jas2:6.t9	word	not	G3756	Jas2:6.06		
-Jas2:6	Jas2:6.t10	word	the	G3588			Jas2:6.04+Jas2:6.07
+Jas2:6	Jas2:6.t10	word	the	G3588	Jas2:6.07		
 Jas2:6	Jas2:6.t11	word	rich	G4145	Jas2:6.08		
 Jas2:6	Jas2:6.t12	word	who	G2616	Jas2:6.09		
 Jas2:6	Jas2:6.t13	word	oppress	G2616	Jas2:6.09		
@@ -145,7 +145,7 @@ Jas2:7	Jas2:7.t4	word	the	G987			Jas2:7.04+Jas2:7.07
 Jas2:7	Jas2:7.t5	word	ones	G987	Jas2:7.03		
 Jas2:7	Jas2:7.t6	word	who	G987	Jas2:7.03		
 Jas2:7	Jas2:7.t7	word	blaspheme	G987	Jas2:7.03		
-Jas2:7	Jas2:7.t8	word	the	G3588			Jas2:7.04+Jas2:7.07
+Jas2:7	Jas2:7.t8	word	the	G3588	Jas2:7.04		
 Jas2:7	Jas2:7.t9	word	noble	G2570	Jas2:7.05		
 Jas2:7	Jas2:7.t10	word	name	G3686	Jas2:7.06		
 Jas2:7	Jas2:7.t11	word	by	G1909	Jas2:7.09		
@@ -187,7 +187,7 @@ Jas2:9	Jas2:9.t8	word	[and]	G1651	None
 Jas2:9	Jas2:9.t9	word	are	G1651	Jas2:9.05		
 Jas2:9	Jas2:9.t10	word	convicted	G1651	Jas2:9.06		
 Jas2:9	Jas2:9.t11	word	by	G5259	Jas2:9.07		
-Jas2:9	Jas2:9.t12	word	the	G3588			Jas2:9.08
+Jas2:9	Jas2:9.t12	word	the	G3588	Jas2:9.08		
 Jas2:9	Jas2:9.t13	word	law	G3551	Jas2:9.09		
 Jas2:9	Jas2:9.t14	word	as	G5613	Jas2:9.10		
 Jas2:9	Jas2:9.t15	word	transgressors.	G3848	Jas2:9.11		
@@ -391,7 +391,7 @@ Jas2:19	Jas2:19.t8	word	Good	G2573	Jas2:19.08
 Jas2:19	Jas2:19.t9	word	for	G4160	Jas2:19.09		
 Jas2:19	Jas2:19.t10	word	you!	G4160	Jas2:19.09		
 Jas2:19	Jas2:19.t11	word	Even	G2532	Jas2:19.10		
-Jas2:19	Jas2:19.t12	word	the	G3588			Jas2:19.06+Jas2:19.11
+Jas2:19	Jas2:19.t12	word	the	G3588	Jas2:19.11		
 Jas2:19	Jas2:19.t13	word	demons	G1140	Jas2:19.12		
 Jas2:19	Jas2:19.t14	word	believe	G4100	Jas2:19.13		
 Jas2:19	Jas2:19.t15	word	[that]—	G4100	None		
@@ -429,7 +429,7 @@ Jas2:21	Jas2:21.t14	word	his	G846	Jas2:21.13
 Jas2:21	Jas2:21.t15	word	son	G5207	Jas2:21.12		
 Jas2:21	Jas2:21.t16	word	Isaac	G2464	Jas2:21.10		
 Jas2:21	Jas2:21.t17	word	on	G1909	Jas2:21.14		
-Jas2:21	Jas2:21.t18	word	the	G3588			Jas2:21.02+Jas2:21.11+Jas2:21.15
+Jas2:21	Jas2:21.t18	word	the	G3588	Jas2:21.15		
 Jas2:21	Jas2:21.t19	word	altar?	G2379	Jas2:21.16		
 Jas2:22	Jas2:22.t1	word	You	G991	Jas2:22.01		
 Jas2:22	Jas2:22.t2	word	see	G991	Jas2:22.01		
@@ -451,7 +451,7 @@ Jas2:22	Jas2:22.t17	word	what	G3588	Jas2:22.11
 Jas2:22	Jas2:22.t18	word	he	G2041	Jas2:22.12		
 Jas2:22	Jas2:22.t19	word	did.	G2041	Jas2:22.12		
 Jas2:23	Jas2:23.t1	word	And	G2532	Jas2:23.01		
-Jas2:23	Jas2:23.t2	word	the	G3588			Jas2:23.03+Jas2:23.05+Jas2:23.10
+Jas2:23	Jas2:23.t2	word	the	G3588	Jas2:23.03		
 Jas2:23	Jas2:23.t3	word	Scripture	G1124	Jas2:23.04		
 Jas2:23	Jas2:23.t4	word	was	G4137	Jas2:23.02		
 Jas2:23	Jas2:23.t5	word	fulfilled	G4137	Jas2:23.02		
@@ -503,7 +503,7 @@ Jas2:25	Jas2:25.t6	word	{was}	G3756	None
 Jas2:25	Jas2:25.t7	word	not	G3756	Jas2:25.07		
 Jas2:25	Jas2:25.t8	word	even	G2532	Jas2:25.03		
 Jas2:25	Jas2:25.t9	word	Rahab	G4460	Jas2:25.04		
-Jas2:25	Jas2:25.t10	word	the	G3588			Jas2:25.05+Jas2:25.12
+Jas2:25	Jas2:25.t10	word	the	G3588	Jas2:25.05		
 Jas2:25	Jas2:25.t11	word	prostitute	G4204	Jas2:25.06		
 Jas2:25	Jas2:25.t12	word	justified	G1344	Jas2:25.10		
 Jas2:25	Jas2:25.t13	word	by	G1537	Jas2:25.08		
@@ -512,7 +512,7 @@ Jas2:25	Jas2:25.t15	word	actions	G2041	Jas2:25.09
 Jas2:25	Jas2:25.t16	word	when	G5264	Jas2:25.11		
 Jas2:25	Jas2:25.t17	word	she	G5264	Jas2:25.11		
 Jas2:25	Jas2:25.t18	word	welcomed	G5264	Jas2:25.11		
-Jas2:25	Jas2:25.t19	word	the	G3588			Jas2:25.05+Jas2:25.12
+Jas2:25	Jas2:25.t19	word	the	G3588	Jas2:25.12		
 Jas2:25	Jas2:25.t20	word	spies	G32	Jas2:25.13		
 Jas2:25	Jas2:25.t21	Footnotes	Literally <i>messengers</i>				
 Jas2:25	Jas2:25.t22	word	and	G2532	Jas2:25.14		
@@ -523,7 +523,7 @@ Jas2:25	Jas2:25.t26	word	on	G2087	Jas2:25.15
 Jas2:25	Jas2:25.t27	word	another	G2087	Jas2:25.15		
 Jas2:25	Jas2:25.t28	word	route?	G3598	Jas2:25.16		
 Jas2:26	Jas2:26.t1	word	As	G5618	Jas2:26.01		
-Jas2:26	Jas2:26.t2	word	the	G3588			Jas2:26.03+Jas2:26.11+Jas2:26.14
+Jas2:26	Jas2:26.t2	word	the	G3588	Jas2:26.03		
 Jas2:26	Jas2:26.t3	word	body	G4983	Jas2:26.04		
 Jas2:26	Jas2:26.t4	word	without	G5565	Jas2:26.05		
 Jas2:26	Jas2:26.t5	word	[the]	G4151	None		

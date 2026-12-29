@@ -92,7 +92,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ti2:6	1Ti2:6.t6	word	ransom	G487	1Ti2:6.04		
 1Ti2:6	1Ti2:6.t7	word	for	G5228	1Ti2:6.05		
 1Ti2:6	1Ti2:6.t8	word	all—	G3956	1Ti2:6.06		
-1Ti2:6	1Ti2:6.t9	word	the	G3588			1Ti2:6.01+1Ti2:6.07
+1Ti2:6	1Ti2:6.t9	word	the	G3588	1Ti2:6.07		
 1Ti2:6	1Ti2:6.t10	word	testimony	G3142	1Ti2:6.08		
 1Ti2:6	1Ti2:6.t11	word	that	G3142	1Ti2:6.08		
 1Ti2:6	1Ti2:6.t12	word	was	G3142	1Ti2:6.08		
@@ -137,7 +137,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ti2:8	1Ti2:8.t1	word	Therefore	G3767	1Ti2:8.02		
 1Ti2:8	1Ti2:8.t2	word	I	G1014	1Ti2:8.01		
 1Ti2:8	1Ti2:8.t3	word	want	G1014	1Ti2:8.01		
-1Ti2:8	1Ti2:8.t4	word	the	G3588			1Ti2:8.04
+1Ti2:8	1Ti2:8.t4	word	the	G3588	1Ti2:8.04		
 1Ti2:8	1Ti2:8.t5	word	men	G435	1Ti2:8.05		
 1Ti2:8	1Ti2:8.t6	word	everywhere	G5117	1Ti2:8.07		
 1Ti2:8	1Ti2:8.t7	Footnotes	Or <i>in every place (of worship)</i>				

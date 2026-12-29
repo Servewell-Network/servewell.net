@@ -71,7 +71,7 @@ Lev13:3	Lev13:3.t19	word	has	H2015	Lev13:3.18
 Lev13:3	Lev13:3.t20	word	turned	H2015	Lev13:3.18		
 Lev13:3	Lev13:3.t21	word	white	H3836	Lev13:3.20		
 Lev13:3	Lev13:3.t22	word	and	H5061	Lev13:3.21		
-Lev13:3	Lev13:3.t23	word	the	H5061			Lev13:3.3+Lev13:3.7+Lev13:3.12+Lev13:3.23+Lev13:3.36
+Lev13:3	Lev13:3.t23	word	the	H5061	Lev13:3.23		
 Lev13:3	Lev13:3.t24	word	sore	H5061	Lev13:3.24		
 Lev13:3	Lev13:3.t25	word	appears	H4758	Lev13:3.22		
 Lev13:3	Lev13:3.t26	word	to	H6013	Lev13:3.25		
@@ -252,7 +252,7 @@ Lev13:8	Lev13:8.t9	word	rash	H4556	Lev13:8.9
 Lev13:8	Lev13:8.t10	word	has	H6581	Lev13:8.7		
 Lev13:8	Lev13:8.t11	word	spread	H6581	Lev13:8.7		
 Lev13:8	Lev13:8.t12	word	on	H5785	Lev13:8.11		
-Lev13:8	Lev13:8.t13	word	the	H5785			Lev13:8.3+Lev13:8.8+Lev13:8.15
+Lev13:8	Lev13:8.t13	word	the	H5785	Lev13:8.8		
 Lev13:8	Lev13:8.t14	word	skin,	H5785	Lev13:8.9		
 Lev13:8	Lev13:8.t15	word	the	H3548	Lev13:8.15		
 Lev13:8	Lev13:8.t16	word	priest	H3548	Lev13:8.4		
@@ -1418,7 +1418,7 @@ Lev13:54	Lev13:54.t2	word	priest	H3548	Lev13:54.4
 Lev13:54	Lev13:54.t3	word	is	H6680	Lev13:54.2		
 Lev13:54	Lev13:54.t4	word	to	H6680	Lev13:54.2		
 Lev13:54	Lev13:54.t5	word	order	H6680	Lev13:54.2		
-Lev13:54	Lev13:54.t6	word	the	H834			Lev13:54.3+Lev13:54.12
+Lev13:54	Lev13:54.t6	word	the	H834	Lev13:54.12		
 Lev13:54	Lev13:54.t7	word	contaminated	H5061	Lev13:54.13		
 Lev13:54	Lev13:54.t8	word	[article]	H5061	None		
 Lev13:54	Lev13:54.t9	word	to	H3526	Lev13:54.6		

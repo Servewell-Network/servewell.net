@@ -19,7 +19,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co1:1	2Co1:1.t18	word	brother,	G80	2Co1:1.11		
 2Co1:1	2Co1:1.t19	Paragraph Start					
 2Co1:1	2Co1:1.t20	word	To	G3588	2Co1:1.12		
-2Co1:1	2Co1:1.t21	word	the	G3588			2Co1:1.10+2Co1:1.12+2Co1:1.14+2Co1:1.16+2Co1:1.21+2Co1:1.24+2Co1:1.28
+2Co1:1	2Co1:1.t21	word	the	G3588	2Co1:1.12		
 2Co1:1	2Co1:1.t22	word	church	G1577	2Co1:1.13		
 2Co1:1	2Co1:1.t23	word	of	G2316	2Co1:1.15		
 2Co1:1	2Co1:1.t24	word	God	G2316	2Co1:1.15		
@@ -28,7 +28,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co1:1	2Co1:1.t27	word	together	G4862	2Co1:1.20		
 2Co1:1	2Co1:1.t28	word	with	G4862	2Co1:1.20		
 2Co1:1	2Co1:1.t29	word	all	G3956	2Co1:1.23		
-2Co1:1	2Co1:1.t30	word	the	G3588			2Co1:1.10+2Co1:1.12+2Co1:1.14+2Co1:1.16+2Co1:1.21+2Co1:1.24+2Co1:1.28
+2Co1:1	2Co1:1.t30	word	the	G3588	2Co1:1.21		
 2Co1:1	2Co1:1.t31	word	saints	G40	2Co1:1.22		
 2Co1:1	2Co1:1.t32	word	throughout	G1510	2Co1:1.25		
 2Co1:1	2Co1:1.t33	word	Achaia:	G882	2Co1:1.29		
@@ -51,7 +51,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co1:3	2Co1:3.t2	Paragraph Start					
 2Co1:3	2Co1:3.t3	word	Blessed	G2128	2Co1:3.01		
 2Co1:3	2Co1:3.t4	word	[be]	G2128	None		
-2Co1:3	2Co1:3.t5	word	the	G3588			2Co1:3.02+2Co1:3.06+2Co1:3.11+2Co1:3.13
+2Co1:3	2Co1:3.t5	word	the	G3588	2Co1:3.02		
 2Co1:3	2Co1:3.t6	word	God	G2316	2Co1:3.03		
 2Co1:3	2Co1:3.t7	word	and	G2532	2Co1:3.04		
 2Co1:3	2Co1:3.t8	word	Father	G3962	2Co1:3.05		
@@ -60,7 +60,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co1:3	2Co1:3.t11	word	Lord	G2962	2Co1:3.07		
 2Co1:3	2Co1:3.t12	word	Jesus	G2424	2Co1:3.09		
 2Co1:3	2Co1:3.t13	word	Christ,	G5547	2Co1:3.10		
-2Co1:3	2Co1:3.t14	word	the	G3588			2Co1:3.02+2Co1:3.06+2Co1:3.11+2Co1:3.13
+2Co1:3	2Co1:3.t14	word	the	G3588	2Co1:3.11		
 2Co1:3	2Co1:3.t15	word	Father	G3962	2Co1:3.12		
 2Co1:3	2Co1:3.t16	word	of	G3628	2Co1:3.14		
 2Co1:3	2Co1:3.t17	word	compassion	G3628	2Co1:3.14		
@@ -87,7 +87,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co1:4	2Co1:4.t15	word	any	G3956	2Co1:4.16		
 2Co1:4	2Co1:4.t16	word	trouble	G2347	2Co1:4.17		
 2Co1:4	2Co1:4.t17	word	with	G1223	2Co1:4.18		
-2Co1:4	2Co1:4.t18	word	the	G3588			2Co1:4.01+2Co1:4.06+2Co1:4.10+2Co1:4.14+2Co1:4.19+2Co1:4.25
+2Co1:4	2Co1:4.t18	word	the	G3588	2Co1:4.19		
 2Co1:4	2Co1:4.t19	word	comfort	G3874	2Co1:4.20		
 2Co1:4	2Co1:4.t20	word	we	G846	2Co1:4.23		
 2Co1:4	2Co1:4.t21	word	ourselves	G846	2Co1:4.23		
@@ -98,7 +98,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co1:5	2Co1:5.t1	word	For	G3754	2Co1:5.01		
 2Co1:5	2Co1:5.t2	word	just	G2531	2Co1:5.02		
 2Co1:5	2Co1:5.t3	word	as	G2531	2Co1:5.02		
-2Co1:5	2Co1:5.t4	word	the	G3588			2Co1:5.04+2Co1:5.06+2Co1:5.12+2Co1:5.16
+2Co1:5	2Co1:5.t4	word	the	G3588	2Co1:5.04		
 2Co1:5	2Co1:5.t5	word	sufferings	G3804	2Co1:5.05		
 2Co1:5	2Co1:5.t6	word	of	G5547	2Co1:5.07		
 2Co1:5	2Co1:5.t7	word	Christ	G5547	2Co1:5.07		
@@ -140,7 +140,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co1:6	2Co1:6.t26	word	patient	G5281	2Co1:6.21		
 2Co1:6	2Co1:6.t27	word	endurance	G5281	2Co1:6.21		
 2Co1:6	2Co1:6.t28	word	of	G3588	2Co1:6.22		
-2Co1:6	2Co1:6.t29	word	the	G3588			2Co1:6.05+2Co1:6.13+2Co1:6.18+2Co1:6.22
+2Co1:6	2Co1:6.t29	word	the	G3588	2Co1:6.22		
 2Co1:6	2Co1:6.t30	word	same	G846	2Co1:6.23		
 2Co1:6	2Co1:6.t31	word	sufferings	G3804	2Co1:6.24		
 2Co1:6	2Co1:6.t32	word	we	G1473	2Co1:6.27		
@@ -182,7 +182,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co1:8	2Co1:8.t9	word	unaware,	G50	2Co1:8.05		
 2Co1:8	2Co1:8.t10	word	brothers,	G80	2Co1:8.06		
 2Co1:8	2Co1:8.t11	word	of	G5228	2Co1:8.10		
-2Co1:8	2Co1:8.t12	word	the	G3588			2Co1:8.08+2Co1:8.11+2Co1:8.15+2Co1:8.27
+2Co1:8	2Co1:8.t12	word	the	G3588	2Co1:8.08		
 2Co1:8	2Co1:8.t13	word	hardships	G2347	2Co1:8.09		
 2Co1:8	2Co1:8.t14	word	we	G1473	2Co1:8.22		
 2Co1:8	2Co1:8.t15	word	encountered	G1096	2Co1:8.12		
@@ -216,7 +216,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co1:9	2Co1:9.t4	word	we	G1438	2Co1:9.04		
 2Co1:9	2Co1:9.t5	word	were	G1438	2Co1:9.04		
 2Co1:9	2Co1:9.t6	word	under	G1438	2Co1:9.04		
-2Co1:9	2Co1:9.t7	word	the	G3588			2Co1:9.05+2Co1:9.07+2Co1:9.18+2Co1:9.20+2Co1:9.22
+2Co1:9	2Co1:9.t7	word	the	G3588	2Co1:9.05		
 2Co1:9	2Co1:9.t8	word	sentence	G610	2Co1:9.06		
 2Co1:9	2Co1:9.t9	word	of	G2288	2Co1:9.08		
 2Co1:9	2Co1:9.t10	word	death,	G2288	2Co1:9.08		
@@ -234,7 +234,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co1:9	2Co1:9.t22	word	God,	G2316	2Co1:9.19		
 2Co1:9	2Co1:9.t23	word	who	G3588	2Co1:9.20		
 2Co1:9	2Co1:9.t24	word	raises	G1453	2Co1:9.21		
-2Co1:9	2Co1:9.t25	word	the	G3588			2Co1:9.05+2Co1:9.07+2Co1:9.18+2Co1:9.20+2Co1:9.22
+2Co1:9	2Co1:9.t25	word	the	G3588	2Co1:9.22		
 2Co1:9	2Co1:9.t26	word	dead.	G3498	2Co1:9.23		
 2Co1:10	2Co1:10.t1	Paragraph Start					
 2Co1:10	2Co1:10.t2	word	[He]	G3739	None		
@@ -306,7 +306,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co1:12	2Co1:12.t14	word	conducted	G390	2Co1:12.28		
 2Co1:12	2Co1:12.t15	word	ourselves	G390	2Co1:12.28		
 2Co1:12	2Co1:12.t16	word	in	G1722	2Co1:12.29		
-2Co1:12	2Co1:12.t17	word	the	G3588			2Co1:12.01+2Co1:12.07+2Co1:12.09+2Co1:12.17+2Co1:12.30
+2Co1:12	2Co1:12.t17	word	the	G3588	2Co1:12.30		
 2Co1:12	2Co1:12.t18	word	world,	G2889	2Co1:12.31		
 2Co1:12	2Co1:12.t19	word	and	G1161	2Co1:12.15		
 2Co1:12	2Co1:12.t20	word	especially	G4057	2Co1:12.31		
@@ -381,7 +381,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co1:14	2Co1:14.t20	word	of	G4771	2Co1:14.13		
 2Co1:14	2Co1:14.t21	word	you	G4771	2Co1:14.13		
 2Co1:14	2Co1:14.t22	word	in	G1722	2Co1:14.15		
-2Co1:14	2Co1:14.t23	word	the	G3588			2Co1:14.16+2Co1:14.18
+2Co1:14	2Co1:14.t23	word	the	G3588	2Co1:14.16		
 2Co1:14	2Co1:14.t24	word	day	G2250	2Co1:14.17		
 2Co1:14	2Co1:14.t25	word	of	G1473	2Co1:14.20		
 2Co1:14	2Co1:14.t26	word	our	G1473	2Co1:14.20		

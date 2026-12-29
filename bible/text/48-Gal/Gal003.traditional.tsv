@@ -33,7 +33,7 @@ Gal3:2	Gal3:2.t10	word	you:	G4771	Gal3:2.06
 Gal3:2	Gal3:2.t11	word	Did	G2983	Gal3:2.12		
 Gal3:2	Gal3:2.t12	word	you	G2983	Gal3:2.12		
 Gal3:2	Gal3:2.t13	word	receive	G2983	Gal3:2.12		
-Gal3:2	Gal3:2.t14	word	the	G3588			Gal3:2.10
+Gal3:2	Gal3:2.t14	word	the	G3588	Gal3:2.10		
 Gal3:2	Gal3:2.t15	word	Spirit	G4151	Gal3:2.11		
 Gal3:2	Gal3:2.t16	word	by	G1537	Gal3:2.14		
 Gal3:2	Gal3:2.t17	word	works	G2041	Gal3:2.08		
@@ -124,14 +124,14 @@ Gal3:7	Gal3:7.t8	word	are	G1510	Gal3:7.09
 Gal3:7	Gal3:7.t9	word	sons	G5207	Gal3:7.08		
 Gal3:7	Gal3:7.t10	word	of	G11	Gal3:7.10		
 Gal3:7	Gal3:7.t11	word	Abraham.	G11	Gal3:7.10		
-Gal3:8	Gal3:8.t1	word	The	G3588			Gal3:8.03+Gal3:8.09+Gal3:8.11+Gal3:8.14+Gal3:8.21
+Gal3:8	Gal3:8.t1	word	The	G3588	Gal3:8.03		
 Gal3:8	Gal3:8.t2	word	Scripture	G1124	Gal3:8.04		
 Gal3:8	Gal3:8.t3	word	foresaw	G4308	Gal3:8.01		
 Gal3:8	Gal3:8.t4	word	that	G3754	Gal3:8.05		
 Gal3:8	Gal3:8.t5	word	God	G2316	Gal3:8.12		
 Gal3:8	Gal3:8.t6	word	would	G1344	Gal3:8.08		
 Gal3:8	Gal3:8.t7	word	justify	G1344	Gal3:8.08		
-Gal3:8	Gal3:8.t8	word	the	G3588			Gal3:8.03+Gal3:8.09+Gal3:8.11+Gal3:8.14+Gal3:8.21
+Gal3:8	Gal3:8.t8	word	the	G3588	Gal3:8.09		
 Gal3:8	Gal3:8.t9	word	Gentiles	G1484	Gal3:8.10		
 Gal3:8	Gal3:8.t10	word	by	G1537	Gal3:8.06		
 Gal3:8	Gal3:8.t11	word	faith,	G4102	Gal3:8.07		
@@ -159,7 +159,7 @@ Gal3:9	Gal3:9.t7	word	blessed	G2127	Gal3:9.05
 Gal3:9	Gal3:9.t8	word	along	G4862	Gal3:9.06		
 Gal3:9	Gal3:9.t9	word	with	G4862	Gal3:9.06		
 Gal3:9	Gal3:9.t10	word	Abraham,	G11	Gal3:9.09		
-Gal3:9	Gal3:9.t11	word	the	G3588			Gal3:9.02+Gal3:9.07
+Gal3:9	Gal3:9.t11	word	the	G3588	Gal3:9.07		
 Gal3:9	Gal3:9.t12	word	[man]	G3588	None		
 Gal3:9	Gal3:9.t13	word	of	G4103	Gal3:9.08		
 Gal3:9	Gal3:9.t14	word	faith.	G4103	Gal3:9.08		
@@ -171,7 +171,7 @@ Gal3:10	Gal3:10.t5	word	rely	G1510	Gal3:10.06
 Gal3:10	Gal3:10.t6	word	on	G1510	Gal3:10.06		
 Gal3:10	Gal3:10.t7	word	works	G2041	Gal3:10.04		
 Gal3:10	Gal3:10.t8	word	of	G3551	Gal3:10.03		
-Gal3:10	Gal3:10.t9	word	the	G3551			Gal3:10.20+Gal3:10.23+Gal3:10.25+Gal3:10.27
+Gal3:10	Gal3:10.t9	word	the	G3551	Gal3:10.25		
 Gal3:10	Gal3:10.t10	word	law	G3551	Gal3:10.26		
 Gal3:10	Gal3:10.t11	word	are	G1510	Gal3:10.06		
 Gal3:10	Gal3:10.t12	word	under	G5259	Gal3:10.07		
@@ -193,10 +193,10 @@ Gal3:10	Gal3:10.t27	word	do	G4160	Gal3:10.28
 Gal3:10	Gal3:10.t28	word	everything	G3956	Gal3:10.19		
 Gal3:10	Gal3:10.t29	word	written	G1125	Gal3:10.21		
 Gal3:10	Gal3:10.t30	word	in	G1722	Gal3:10.22		
-Gal3:10	Gal3:10.t31	word	the	G3588			Gal3:10.20+Gal3:10.23+Gal3:10.25+Gal3:10.27
+Gal3:10	Gal3:10.t31	word	the	G3588	Gal3:10.23		
 Gal3:10	Gal3:10.t32	word	Book	G975	Gal3:10.24		
 Gal3:10	Gal3:10.t33	word	of	G3588	Gal3:10.23		
-Gal3:10	Gal3:10.t34	word	the	G3588			Gal3:10.20+Gal3:10.23+Gal3:10.25+Gal3:10.27
+Gal3:10	Gal3:10.t34	word	the	G3588	Gal3:10.25		
 Gal3:10	Gal3:10.t35	word	Law.”	G3551	Gal3:10.26		
 Gal3:10	Gal3:10.t36	Footnotes	Deuteronomy 27:26 (see also LXX)				
 Gal3:11	Gal3:11.t1	word	Now	G1161	Gal3:11.02		
@@ -214,7 +214,7 @@ Gal3:11	Gal3:11.t12	word	by	G1722	Gal3:11.03
 Gal3:11	Gal3:11.t13	word	[the]	G3551	None		
 Gal3:11	Gal3:11.t14	word	law,	G3551	Gal3:11.04		
 Gal3:11	Gal3:11.t15	word	because,	G3754	Gal3:11.11		
-Gal3:11	Gal3:11.t16	word	“The	G3588			Gal3:11.08+Gal3:11.12
+Gal3:11	Gal3:11.t16	word	“The	G3588	Gal3:11.12		
 Gal3:11	Gal3:11.t17	word	righteous	G1342	Gal3:11.13		
 Gal3:11	Gal3:11.t18	word	will	G2198	Gal3:11.16		
 Gal3:11	Gal3:11.t19	word	live	G2198	Gal3:11.16		
@@ -232,7 +232,7 @@ Gal3:12	Gal3:12.t8	word	faith;	G4102	Gal3:12.07
 Gal3:12	Gal3:12.t9	word	on	G235	Gal3:12.08		
 Gal3:12	Gal3:12.t10	word	the	G235			Gal3:12.01+Gal3:12.09
 Gal3:12	Gal3:12.t11	word	contrary,	G235	Gal3:12.08		
-Gal3:12	Gal3:12.t12	word	“The	G3588			Gal3:12.01+Gal3:12.09
+Gal3:12	Gal3:12.t12	word	“The	G3588	Gal3:12.09		
 Gal3:12	Gal3:12.t13	word	[man	G3588	None		
 Gal3:12	Gal3:12.t14	word	who]	G3588	None		
 Gal3:12	Gal3:12.t15	word	does	G4160	Gal3:12.10		
@@ -248,10 +248,10 @@ Gal3:13	Gal3:13.t2	word	Christ	G5547	Gal3:13.01
 Gal3:13	Gal3:13.t3	word	redeemed	G1805	Gal3:13.03		
 Gal3:13	Gal3:13.t4	word	us	G1473	Gal3:13.02		
 Gal3:13	Gal3:13.t5	word	from	G1537	Gal3:13.04		
-Gal3:13	Gal3:13.t6	word	the	G3588			Gal3:13.05+Gal3:13.07+Gal3:13.18
+Gal3:13	Gal3:13.t6	word	the	G3588	Gal3:13.05		
 Gal3:13	Gal3:13.t7	word	curse	G2671	Gal3:13.06		
 Gal3:13	Gal3:13.t8	word	of	G3588	Gal3:13.07		
-Gal3:13	Gal3:13.t9	word	the	G3588			Gal3:13.05+Gal3:13.07+Gal3:13.18
+Gal3:13	Gal3:13.t9	word	the	G3588	Gal3:13.07		
 Gal3:13	Gal3:13.t10	word	law	G3551	Gal3:13.08		
 Gal3:13	Gal3:13.t11	word	by	G1096	Gal3:13.09		
 Gal3:13	Gal3:13.t12	word	becoming	G1096	Gal3:13.09		
@@ -279,7 +279,7 @@ Gal3:14	Gal3:14.t3	word	us]	G2443	None
 Gal3:14	Gal3:14.t4	word	in	G2443	Gal3:14.01		
 Gal3:14	Gal3:14.t5	word	order	G2443	Gal3:14.01		
 Gal3:14	Gal3:14.t6	word	that	G2443	Gal3:14.01		
-Gal3:14	Gal3:14.t7	word	the	G3588			Gal3:14.03+Gal3:14.05+Gal3:14.07+Gal3:14.14+Gal3:14.16+Gal3:14.20
+Gal3:14	Gal3:14.t7	word	the	G3588	Gal3:14.05		
 Gal3:14	Gal3:14.t8	word	blessing	G2129	Gal3:14.06		
 Gal3:14	Gal3:14.t9	word	promised	G2129	Gal3:14.06		
 Gal3:14	Gal3:14.t10	word	to	G11	Gal3:14.08		
@@ -288,7 +288,7 @@ Gal3:14	Gal3:14.t12	Footnotes	Literally <i>the blessing of Abraham</i>
 Gal3:14	Gal3:14.t13	word	would	G1096	Gal3:14.09		
 Gal3:14	Gal3:14.t14	word	come	G1096	Gal3:14.09		
 Gal3:14	Gal3:14.t15	word	to	G1519	Gal3:14.02		
-Gal3:14	Gal3:14.t16	word	the	G3588			Gal3:14.03+Gal3:14.05+Gal3:14.07+Gal3:14.14+Gal3:14.16+Gal3:14.20
+Gal3:14	Gal3:14.t16	word	the	G3588	Gal3:14.03		
 Gal3:14	Gal3:14.t17	word	Gentiles	G1484	Gal3:14.04		
 Gal3:14	Gal3:14.t18	word	in	G1722	Gal3:14.10		
 Gal3:14	Gal3:14.t19	word	Christ	G5547	Gal3:14.11		
@@ -300,10 +300,10 @@ Gal3:14	Gal3:14.t24	word	faith	G4102	Gal3:14.21
 Gal3:14	Gal3:14.t25	word	we	G2983	Gal3:14.18		
 Gal3:14	Gal3:14.t26	word	might	G2983	Gal3:14.18		
 Gal3:14	Gal3:14.t27	word	receive	G2983	Gal3:14.18		
-Gal3:14	Gal3:14.t28	word	the	G3588			Gal3:14.03+Gal3:14.05+Gal3:14.07+Gal3:14.14+Gal3:14.16+Gal3:14.20
+Gal3:14	Gal3:14.t28	word	the	G3588	Gal3:14.14		
 Gal3:14	Gal3:14.t29	word	promise	G1860	Gal3:14.15		
 Gal3:14	Gal3:14.t30	word	of	G3588	Gal3:14.16		
-Gal3:14	Gal3:14.t31	word	the	G3588			Gal3:14.03+Gal3:14.05+Gal3:14.07+Gal3:14.14+Gal3:14.16+Gal3:14.20
+Gal3:14	Gal3:14.t31	word	the	G3588	Gal3:14.16		
 Gal3:14	Gal3:14.t32	word	Spirit.	G4151	Gal3:14.17		
 Gal3:15	Gal3:15.t1	Heading	The Purpose of the Law				
 Gal3:15	Gal3:15.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../romans/7.htm|>Romans 7:1–6</a>)</span>				
@@ -329,7 +329,7 @@ Gal3:15	Gal3:15.t21	word	be	G114	Gal3:15.10
 Gal3:15	Gal3:15.t22	word	canceled	G114	Gal3:15.10		
 Gal3:15	Gal3:15.t23	word	or	G2228	Gal3:15.11		
 Gal3:15	Gal3:15.t24	word	amended.	G1928	Gal3:15.12		
-Gal3:16	Gal3:16.t1	word	The	G3588			Gal3:16.01+Gal3:16.05+Gal3:16.08+Gal3:16.14+Gal3:16.24
+Gal3:16	Gal3:16.t1	word	The	G3588	Gal3:16.05		
 Gal3:16	Gal3:16.t2	word	promises	G1860	Gal3:16.06		
 Gal3:16	Gal3:16.t3	word	were	G2046	Gal3:16.04		
 Gal3:16	Gal3:16.t4	word	spoken	G2046	Gal3:16.04		
@@ -386,11 +386,11 @@ Gal3:17	Gal3:17.t23	word	so	G1519	Gal3:17.21
 Gal3:17	Gal3:17.t24	word	as	G1519	Gal3:17.21		
 Gal3:17	Gal3:17.t25	word	to	G2673	Gal3:17.23		
 Gal3:17	Gal3:17.t26	word	nullify	G2673	Gal3:17.23		
-Gal3:17	Gal3:17.t27	word	the	G3588			Gal3:17.07+Gal3:17.11+Gal3:17.22+Gal3:17.24
+Gal3:17	Gal3:17.t27	word	the	G3588	Gal3:17.24		
 Gal3:17	Gal3:17.t28	word	promise.	G1860	Gal3:17.25		
 Gal3:18	Gal3:18.t1	word	For	G1063	Gal3:18.02		
 Gal3:18	Gal3:18.t2	word	if	G1487	Gal3:18.01		
-Gal3:18	Gal3:18.t3	word	the	G3588			Gal3:18.05+Gal3:18.10+Gal3:18.16
+Gal3:18	Gal3:18.t3	word	the	G3588	Gal3:18.05		
 Gal3:18	Gal3:18.t4	word	inheritance	G2817	Gal3:18.06		
 Gal3:18	Gal3:18.t5	word	depends	G1537	Gal3:18.03		
 Gal3:18	Gal3:18.t6	word	on	G1537	Gal3:18.03		
@@ -418,7 +418,7 @@ Gal3:19	Gal3:19.t1	Paragraph Start
 Gal3:19	Gal3:19.t2	word	Why	G5101	Gal3:19.01		
 Gal3:19	Gal3:19.t3	word	then	G3767	Gal3:19.02		
 Gal3:19	Gal3:19.t4	word	[was]	G3588	Gal3:19.03		
-Gal3:19	Gal3:19.t5	word	the	G3588			Gal3:19.03+Gal3:19.05+Gal3:19.12
+Gal3:19	Gal3:19.t5	word	the	G3588	Gal3:19.03		
 Gal3:19	Gal3:19.t6	word	law	G3551	Gal3:19.04		
 Gal3:19	Gal3:19.t7	word	[given]?	G3551	Gal3:19.04		
 Gal3:19	Gal3:19.t8	word	It	G4369	Gal3:19.08		
@@ -431,7 +431,7 @@ Gal3:19	Gal3:19.t14	word	until	G891	Gal3:19.09
 Gal3:19	Gal3:19.t15	word	[the]	G2064	None		
 Gal3:19	Gal3:19.t16	word	arrival	G2064	Gal3:19.11		
 Gal3:19	Gal3:19.t17	word	of	G3588	Gal3:19.12		
-Gal3:19	Gal3:19.t18	word	the	G3588			Gal3:19.03+Gal3:19.05+Gal3:19.12
+Gal3:19	Gal3:19.t18	word	the	G3588	Gal3:19.12		
 Gal3:19	Gal3:19.t19	word	seed	G4690	Gal3:19.13		
 Gal3:19	Gal3:19.t20	word	to	G3739	Gal3:19.14		
 Gal3:19	Gal3:19.t21	word	whom	G3739	Gal3:19.14		
@@ -466,7 +466,7 @@ Gal3:21	Gal3:21.t4	word	law,	G3551	Gal3:21.03
 Gal3:21	Gal3:21.t5	word	then,	G3767	Gal3:21.02		
 Gal3:21	Gal3:21.t6	word	opposed	G2596	Gal3:21.04		
 Gal3:21	Gal3:21.t7	word	to	G2596	Gal3:21.04		
-Gal3:21	Gal3:21.t8	word	the	G3588			Gal3:21.01+Gal3:21.05+Gal3:21.07+Gal3:21.15+Gal3:21.23
+Gal3:21	Gal3:21.t8	word	the	G3588	Gal3:21.05		
 Gal3:21	Gal3:21.t9	word	promises	G1860	Gal3:21.06		
 Gal3:21	Gal3:21.t10	word	of	G2316	Gal3:21.08		
 Gal3:21	Gal3:21.t11	word	God?	G2316	Gal3:21.08		
@@ -493,7 +493,7 @@ Gal3:21	Gal3:21.t31	word	from	G1537	Gal3:21.19
 Gal3:21	Gal3:21.t32	word	[the]	G3551	None		
 Gal3:21	Gal3:21.t33	word	law.	G3551	Gal3:21.20		
 Gal3:22	Gal3:22.t1	word	But	G235	Gal3:22.01		
-Gal3:22	Gal3:22.t2	word	the	G3588			Gal3:22.03+Gal3:22.05+Gal3:22.10+Gal3:22.17
+Gal3:22	Gal3:22.t2	word	the	G3588	Gal3:22.03		
 Gal3:22	Gal3:22.t3	word	Scripture	G1124	Gal3:22.04		
 Gal3:22	Gal3:22.t4	word	[pronounces]	G1124	Gal3:22.04		
 Gal3:22	Gal3:22.t5	word	all	G3956	Gal3:22.06		
@@ -508,7 +508,7 @@ Gal3:22	Gal3:22.t13	word	faith	G4102	Gal3:22.13
 Gal3:22	Gal3:22.t14	word	in	G2424	Gal3:22.14		
 Gal3:22	Gal3:22.t15	word	Jesus	G2424	Gal3:22.14		
 Gal3:22	Gal3:22.t16	word	Christ	G5547	Gal3:22.15		
-Gal3:22	Gal3:22.t17	word	the	G3588			Gal3:22.03+Gal3:22.05+Gal3:22.10+Gal3:22.17
+Gal3:22	Gal3:22.t17	word	the	G3588	Gal3:22.10		
 Gal3:22	Gal3:22.t18	word	promise	G1860	Gal3:22.11		
 Gal3:22	Gal3:22.t19	word	might	G1325	Gal3:22.16		
 Gal3:22	Gal3:22.t20	word	be	G1325	Gal3:22.16		
@@ -538,7 +538,7 @@ Gal3:23	Gal3:23.t18	word	should	G3195	Gal3:23.13
 Gal3:23	Gal3:23.t19	word	be	G3195	Gal3:23.13		
 Gal3:23	Gal3:23.t20	word	revealed.	G601	Gal3:23.15		
 Gal3:24	Gal3:24.t1	word	So	G5620	Gal3:24.01		
-Gal3:24	Gal3:24.t2	word	the	G3588			Gal3:24.02
+Gal3:24	Gal3:24.t2	word	the	G3588	Gal3:24.02		
 Gal3:24	Gal3:24.t3	word	law	G3551	Gal3:24.03		
 Gal3:24	Gal3:24.t4	word	became	G1096	Gal3:24.06		
 Gal3:24	Gal3:24.t5	word	our	G1473	Gal3:24.05		

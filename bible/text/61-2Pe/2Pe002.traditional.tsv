@@ -9,7 +9,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Pe2:1	2Pe2:1.t8	word	false	G5578	2Pe2:1.04		
 2Pe2:1	2Pe2:1.t9	word	prophets	G5578	2Pe2:1.04		
 2Pe2:1	2Pe2:1.t10	word	among	G1722	2Pe2:1.05		
-2Pe2:1	2Pe2:1.t11	word	the	G3588			2Pe2:1.06+2Pe2:1.19
+2Pe2:1	2Pe2:1.t11	word	the	G3588	2Pe2:1.06		
 2Pe2:1	2Pe2:1.t12	word	people,	G2992	2Pe2:1.07		
 2Pe2:1	2Pe2:1.t13	word	just	G2532	2Pe2:1.09		
 2Pe2:1	2Pe2:1.t14	word	as	G5613	2Pe2:1.08		
@@ -48,7 +48,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Pe2:2	2Pe2:2.t8	word	because	G1223	2Pe2:2.07		
 2Pe2:2	2Pe2:2.t9	word	of	G1223	2Pe2:2.07		
 2Pe2:2	2Pe2:2.t10	word	[them]	G3739	None		
-2Pe2:2	2Pe2:2.t11	word	the	G3588			2Pe2:2.05+2Pe2:2.09+2Pe2:2.11
+2Pe2:2	2Pe2:2.t11	word	the	G3588	2Pe2:2.09		
 2Pe2:2	2Pe2:2.t12	word	way	G3598	2Pe2:2.10		
 2Pe2:2	2Pe2:2.t13	word	of	G3588	2Pe2:2.11		
 2Pe2:2	2Pe2:2.t14	word	truth	G225	2Pe2:2.12		
@@ -179,7 +179,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Pe2:7	2Pe2:7.t12	word	depraved	G766	2Pe2:7.10		
 2Pe2:7	2Pe2:7.t13	word	conduct	G391	2Pe2:7.11		
 2Pe2:7	2Pe2:7.t14	word	of	G3588	2Pe2:7.07		
-2Pe2:7	2Pe2:7.t15	word	the	G3588			2Pe2:7.06+2Pe2:7.07
+2Pe2:7	2Pe2:7.t15	word	the	G3588	2Pe2:7.07		
 2Pe2:7	2Pe2:7.t16	word	lawless	G113	2Pe2:7.08		
 2Pe2:8	2Pe2:8.t1	word	(for	G1063	2Pe2:8.02		
 2Pe2:8	2Pe2:8.t2	word	that	G3588	2Pe2:8.05		
@@ -391,7 +391,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Pe2:15	2Pe2:15.t10	word	off	G4105	2Pe2:15.05		
 2Pe2:15	2Pe2:15.t11	word	to	G1811	2Pe2:15.06		
 2Pe2:15	2Pe2:15.t12	word	follow	G1811	2Pe2:15.06		
-2Pe2:15	2Pe2:15.t13	word	the	G3588			2Pe2:15.02+2Pe2:15.07+2Pe2:15.09+2Pe2:15.11
+2Pe2:15	2Pe2:15.t13	word	the	G3588	2Pe2:15.07		
 2Pe2:15	2Pe2:15.t14	word	way	G3598	2Pe2:15.08		
 2Pe2:15	2Pe2:15.t15	word	of	G903	2Pe2:15.10		
 2Pe2:15	2Pe2:15.t16	word	Balaam	G903	2Pe2:15.10		
@@ -426,7 +426,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Pe2:16	2Pe2:16.t19	word	voice	G5456	2Pe2:16.10		
 2Pe2:16	2Pe2:16.t20	word	[and]	G2967	None		
 2Pe2:16	2Pe2:16.t21	word	restrained	G2967	2Pe2:16.12		
-2Pe2:16	2Pe2:16.t22	word	the	G3588			2Pe2:16.13+2Pe2:16.14
+2Pe2:16	2Pe2:16.t22	word	the	G3588	2Pe2:16.14		
 2Pe2:16	2Pe2:16.t23	word	prophet’s	G4396	2Pe2:16.15		
 2Pe2:16	2Pe2:16.t24	word	madness.	G3913	2Pe2:16.16		
 2Pe2:17	2Pe2:17.t1	Paragraph Start					
@@ -503,10 +503,10 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Pe2:20	2Pe2:20.t4	word	they	G668	2Pe2:20.03		
 2Pe2:20	2Pe2:20.t5	word	have	G668	2Pe2:20.03		
 2Pe2:20	2Pe2:20.t6	word	escaped	G668	2Pe2:20.03		
-2Pe2:20	2Pe2:20.t7	word	the	G3588			2Pe2:20.04+2Pe2:20.06+2Pe2:20.10+2Pe2:20.24+2Pe2:20.27
+2Pe2:20	2Pe2:20.t7	word	the	G3588	2Pe2:20.04		
 2Pe2:20	2Pe2:20.t8	word	corruption	G3393	2Pe2:20.05		
 2Pe2:20	2Pe2:20.t9	word	of	G3588	2Pe2:20.06		
-2Pe2:20	2Pe2:20.t10	word	the	G3588			2Pe2:20.04+2Pe2:20.06+2Pe2:20.10+2Pe2:20.24+2Pe2:20.27
+2Pe2:20	2Pe2:20.t10	word	the	G3588	2Pe2:20.06		
 2Pe2:20	2Pe2:20.t11	word	world	G2889	2Pe2:20.07		
 2Pe2:20	2Pe2:20.t12	word	through	G1722	2Pe2:20.08		
 2Pe2:20	2Pe2:20.t13	word	[the]	G1922	None		
@@ -549,7 +549,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Pe2:21	2Pe2:21.t9	word	to	G1921	2Pe2:21.06		
 2Pe2:21	2Pe2:21.t10	word	have	G1921	2Pe2:21.06		
 2Pe2:21	2Pe2:21.t11	word	known	G1921	2Pe2:21.06		
-2Pe2:21	2Pe2:21.t12	word	the	G3588			2Pe2:21.07+2Pe2:21.09+2Pe2:21.15
+2Pe2:21	2Pe2:21.t12	word	the	G3588	2Pe2:21.07		
 2Pe2:21	2Pe2:21.t13	word	way	G3598	2Pe2:21.08		
 2Pe2:21	2Pe2:21.t14	word	of	G1343	2Pe2:21.10		
 2Pe2:21	2Pe2:21.t15	word	righteousness	G1343	2Pe2:21.10		

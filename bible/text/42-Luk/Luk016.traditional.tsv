@@ -51,7 +51,7 @@ Luk16:2	Luk16:2.t27	word	any	G2089	Luk16:2.20
 Luk16:2	Luk16:2.t28	word	longer.’	G2089	Luk16:2.20		
 Luk16:2	Luk16:2.t29	End Text	</span>				
 Luk16:3	Luk16:3.t1	Paragraph Start					
-Luk16:3	Luk16:3.t2	word	The	G3588			Luk16:3.05+Luk16:3.10+Luk16:3.14
+Luk16:3	Luk16:3.t2	word	The	G3588	Luk16:3.05		
 Luk16:3	Luk16:3.t3	word	manager	G3623	Luk16:3.06		
 Luk16:3	Luk16:3.t4	word	said	G2036	Luk16:3.01		
 Luk16:3	Luk16:3.t5	word	to	G1722	Luk16:3.18		
@@ -120,7 +120,7 @@ Luk16:5	Luk16:5.t17	word	my	G1473	Luk16:5.17
 Luk16:5	Luk16:5.t18	word	master?’	G2962	Luk16:5.16		
 Luk16:5	Luk16:5.t19	word	he	G2036	Luk16:5.10		
 Luk16:5	Luk16:5.t20	word	asked	G2036	Luk16:5.10		
-Luk16:5	Luk16:5.t21	word	the	G3588			Luk16:5.05+Luk16:5.07+Luk16:5.11+Luk16:5.15
+Luk16:5	Luk16:5.t21	word	the	G3588	Luk16:5.11		
 Luk16:5	Luk16:5.t22	word	first.	G4413	Luk16:5.12		
 Luk16:6	Luk16:6.t1	Paragraph Start					
 Luk16:6	Luk16:6.t2	word	‘A	G1540			Luk16:6.01+Luk16:6.07+Luk16:6.13
@@ -176,10 +176,10 @@ Luk16:7	Luk16:7.t28	word	he	G3004	Luk16:7.15
 Luk16:7	Luk16:7.t29	word	told	G3004	Luk16:7.15		
 Luk16:7	Luk16:7.t30	word	him.	G846	Luk16:7.16		
 Luk16:8	Luk16:8.t1	Paragraph Start					
-Luk16:8	Luk16:8.t2	word	The	G3588			Luk16:8.03+Luk16:8.05+Luk16:8.07+Luk16:8.13+Luk16:8.15+Luk16:8.20+Luk16:8.22+Luk16:8.25+Luk16:8.27
+Luk16:8	Luk16:8.t2	word	The	G3588	Luk16:8.03		
 Luk16:8	Luk16:8.t3	word	master	G2962	Luk16:8.04		
 Luk16:8	Luk16:8.t4	word	commended	G1867	Luk16:8.02		
-Luk16:8	Luk16:8.t5	word	the	G3588			Luk16:8.03+Luk16:8.05+Luk16:8.07+Luk16:8.13+Luk16:8.15+Luk16:8.20+Luk16:8.22+Luk16:8.25+Luk16:8.27
+Luk16:8	Luk16:8.t5	word	the	G3588	Luk16:8.07		
 Luk16:8	Luk16:8.t6	word	dishonest	G93	Luk16:8.08		
 Luk16:8	Luk16:8.t7	word	manager	G3623	Luk16:8.06		
 Luk16:8	Luk16:8.t8	word	because	G3754	Luk16:8.09		
@@ -188,7 +188,7 @@ Luk16:8	Luk16:8.t10	word	had	G4160	Luk16:8.11
 Luk16:8	Luk16:8.t11	word	acted	G4160	Luk16:8.11		
 Luk16:8	Luk16:8.t12	word	shrewdly.	G5430	Luk16:8.10		
 Luk16:8	Luk16:8.t13	word	For	G3754	Luk16:8.12		
-Luk16:8	Luk16:8.t14	word	the	G3588			Luk16:8.03+Luk16:8.05+Luk16:8.07+Luk16:8.13+Luk16:8.15+Luk16:8.20+Luk16:8.22+Luk16:8.25+Luk16:8.27
+Luk16:8	Luk16:8.t14	word	the	G3588	Luk16:8.13		
 Luk16:8	Luk16:8.t15	word	sons	G5207	Luk16:8.14		
 Luk16:8	Luk16:8.t16	word	of	G3778	Luk16:8.17		
 Luk16:8	Luk16:8.t17	word	this	G3778	Luk16:8.17		
@@ -204,7 +204,7 @@ Luk16:8	Luk16:8.t26	word	own	G1438	Luk16:8.28
 Luk16:8	Luk16:8.t27	word	kind	G1074	Luk16:8.26		
 Luk16:8	Luk16:8.t28	word	than	G5228	Luk16:8.19		
 Luk16:8	Luk16:8.t29	word	[are]	G5228	None		
-Luk16:8	Luk16:8.t30	word	the	G3588			Luk16:8.03+Luk16:8.05+Luk16:8.07+Luk16:8.13+Luk16:8.15+Luk16:8.20+Luk16:8.22+Luk16:8.25+Luk16:8.27
+Luk16:8	Luk16:8.t30	word	the	G3588	Luk16:8.20		
 Luk16:8	Luk16:8.t31	word	sons	G5207	Luk16:8.21		
 Luk16:8	Luk16:8.t32	word	of	G5457	Luk16:8.23		
 Luk16:8	Luk16:8.t33	word	light.	G5457	Luk16:8.23		
@@ -283,7 +283,7 @@ Luk16:12	Luk16:12.t5	word	not	G1096	Luk16:12.08
 Luk16:12	Luk16:12.t6	word	been	G1096	Luk16:12.08		
 Luk16:12	Luk16:12.t7	word	faithful	G4103	Luk16:12.06		
 Luk16:12	Luk16:12.t8	word	with	G1722	Luk16:12.03		
-Luk16:12	Luk16:12.t9	word	the	G3588			Luk16:12.04+Luk16:12.09
+Luk16:12	Luk16:12.t9	word	the	G3588	Luk16:12.04		
 Luk16:12	Luk16:12.t10	word	[belongings]	G3588	None		
 Luk16:12	Luk16:12.t11	word	of	G245	Luk16:12.05		
 Luk16:12	Luk16:12.t12	word	another,	G245	Luk16:12.05		
@@ -306,11 +306,11 @@ Luk16:13	Luk16:13.t8	word	Either	G2228	Luk16:13.07
 Luk16:13	Luk16:13.t9	word	he	G3404	Luk16:13.11		
 Luk16:13	Luk16:13.t10	word	will	G3404	Luk16:13.11		
 Luk16:13	Luk16:13.t11	word	hate	G3404	Luk16:13.11		
-Luk16:13	Luk16:13.t12	word	the	G3588			Luk16:13.09+Luk16:13.13+Luk16:13.20
+Luk16:13	Luk16:13.t12	word	the	G3588	Luk16:13.09		
 Luk16:13	Luk16:13.t13	word	one	G1520	Luk16:13.10		
 Luk16:13	Luk16:13.t14	word	and	G2532	Luk16:13.12		
 Luk16:13	Luk16:13.t15	word	love	G25	Luk16:13.15		
-Luk16:13	Luk16:13.t16	word	the	G3588			Luk16:13.09+Luk16:13.13+Luk16:13.20
+Luk16:13	Luk16:13.t16	word	the	G3588	Luk16:13.13		
 Luk16:13	Luk16:13.t17	word	other,	G2087	Luk16:13.14		
 Luk16:13	Luk16:13.t18	word	or	G2228	Luk16:13.16		
 Luk16:13	Luk16:13.t19	word	he	G472	Luk16:13.18		
@@ -322,7 +322,7 @@ Luk16:13	Luk16:13.t24	word	[the]	G1520	None
 Luk16:13	Luk16:13.t25	word	one	G1520	Luk16:13.17		
 Luk16:13	Luk16:13.t26	word	and	G2532	Luk16:13.19		
 Luk16:13	Luk16:13.t27	word	despise	G2706	Luk16:13.22		
-Luk16:13	Luk16:13.t28	word	the	G3588			Luk16:13.09+Luk16:13.13+Luk16:13.20
+Luk16:13	Luk16:13.t28	word	the	G3588	Luk16:13.20		
 Luk16:13	Luk16:13.t29	word	other.	G2087	Luk16:13.21		
 Luk16:13	Luk16:13.t30	word	You	G1410	Luk16:13.24		
 Luk16:13	Luk16:13.t31	word	cannot	G1410	Luk16:13.24		
@@ -333,7 +333,7 @@ Luk16:13	Luk16:13.t35	word	and	G2532	Luk16:13.27
 Luk16:13	Luk16:13.t36	word	money.”	G3126	Luk16:13.28		
 Luk16:14	Luk16:14.t1	Heading	The Law and the Prophets				
 Luk16:14	Luk16:14.t2	Paragraph Start					
-Luk16:14	Luk16:14.t3	word	The	G3588			Luk16:14.06
+Luk16:14	Luk16:14.t3	word	The	G3588	Luk16:14.06		
 Luk16:14	Luk16:14.t4	word	Pharisees,	G5330	Luk16:14.07		
 Luk16:14	Luk16:14.t5	word	who	G5225	Luk16:14.09		
 Luk16:14	Luk16:14.t6	word	were	G5225	Luk16:14.09		
@@ -357,7 +357,7 @@ Luk16:15	Luk16:15.t5	word	them,	G846	Luk16:15.03
 Luk16:15	Luk16:15.t6	Paragraph Start					
 Luk16:15	Luk16:15.t7	word	“You	G4771	Luk16:15.04		
 Luk16:15	Luk16:15.t8	word	are	G1510	Luk16:15.05		
-Luk16:15	Luk16:15.t9	word	the	G3588			Luk16:15.06+Luk16:15.10+Luk16:15.12+Luk16:15.16+Luk16:15.20+Luk16:15.26
+Luk16:15	Luk16:15.t9	word	the	G3588	Luk16:15.06		
 Luk16:15	Luk16:15.t10	word	[ones	G3588	None		
 Luk16:15	Luk16:15.t11	word	who]	G3588	None		
 Luk16:15	Luk16:15.t12	word	justify	G1344	Luk16:15.07		
@@ -381,10 +381,10 @@ Luk16:15	Luk16:15.t29	word	before	G1799	Luk16:15.25
 Luk16:15	Luk16:15.t30	word	God.	G2316	Luk16:15.27		
 Luk16:15	Luk16:15.t31	End Text	</span>				
 Luk16:16	Luk16:16.t1	Paragraph Start					
-Luk16:16	Luk16:16.t2	word	The	G3588			Luk16:16.01+Luk16:16.04+Luk16:16.10+Luk16:16.12
+Luk16:16	Luk16:16.t2	word	The	G3588	Luk16:16.01		
 Luk16:16	Luk16:16.t3	word	Law	G3551	Luk16:16.02		
 Luk16:16	Luk16:16.t4	word	and	G2532	Luk16:16.03		
-Luk16:16	Luk16:16.t5	word	the	G3588			Luk16:16.01+Luk16:16.04+Luk16:16.10+Luk16:16.12
+Luk16:16	Luk16:16.t5	word	the	G3588	Luk16:16.04		
 Luk16:16	Luk16:16.t6	word	Prophets	G4396	Luk16:16.05		
 Luk16:16	Luk16:16.t7	word	[were	G4396	None		
 Luk16:16	Luk16:16.t8	word	proclaimed]	G4396	None		
@@ -393,10 +393,10 @@ Luk16:16	Luk16:16.t10	word	John.	G2491	Luk16:16.07
 Luk16:16	Luk16:16.t11	word	Since	G575	Luk16:16.08		
 Luk16:16	Luk16:16.t12	word	that	G5119	Luk16:16.09		
 Luk16:16	Luk16:16.t13	word	time,	G5119	Luk16:16.09		
-Luk16:16	Luk16:16.t14	word	the	G3588			Luk16:16.01+Luk16:16.04+Luk16:16.10+Luk16:16.12
+Luk16:16	Luk16:16.t14	word	the	G3588	Luk16:16.10		
 Luk16:16	Luk16:16.t15	word	{gospel}	G3588	None		
 Luk16:16	Luk16:16.t16	word	of	G932	Luk16:16.11		
-Luk16:16	Luk16:16.t17	word	the	G932			Luk16:16.01+Luk16:16.04+Luk16:16.10+Luk16:16.12
+Luk16:16	Luk16:16.t17	word	the	G932	Luk16:16.10		
 Luk16:16	Luk16:16.t18	word	kingdom	G932	Luk16:16.11		
 Luk16:16	Luk16:16.t19	word	of	G2316	Luk16:16.13		
 Luk16:16	Luk16:16.t20	word	God	G2316	Luk16:16.13		
@@ -435,7 +435,7 @@ Luk16:17	Luk16:17.t20	word	to	G4098	Luk16:17.15
 Luk16:17	Luk16:17.t21	word	drop	G4098	Luk16:17.15		
 Luk16:17	Luk16:17.t22	word	out	G4098	Luk16:17.15		
 Luk16:17	Luk16:17.t23	word	of	G3588	Luk16:17.11		
-Luk16:17	Luk16:17.t24	word	the	G3588			Luk16:17.04+Luk16:17.07+Luk16:17.11
+Luk16:17	Luk16:17.t24	word	the	G3588	Luk16:17.11		
 Luk16:17	Luk16:17.t25	word	Law.	G3551	Luk16:17.12		
 Luk16:18	Luk16:18.t1	Paragraph Start					
 Luk16:18	Luk16:18.t2	word	Anyone	G3956	Luk16:18.01		
@@ -498,17 +498,17 @@ Luk16:21	Luk16:21.t3	word	to	G5526	Luk16:21.03
 Luk16:21	Luk16:21.t4	word	be	G5526	Luk16:21.03		
 Luk16:21	Luk16:21.t5	word	fed	G5526	Luk16:21.03		
 Luk16:21	Luk16:21.t6	word	with	G575	Luk16:21.04		
-Luk16:21	Luk16:21.t7	word	the	G3588			Luk16:21.05+Luk16:21.07+Luk16:21.10+Luk16:21.12+Luk16:21.16+Luk16:21.20
+Luk16:21	Luk16:21.t7	word	the	G3588	Luk16:21.05		
 Luk16:21	Luk16:21.t8	word	crumbs	G4098	Luk16:21.06		
 Luk16:21	Luk16:21.t9	word	that	G4098	Luk16:21.07		
 Luk16:21	Luk16:21.t10	word	fell	G4098	Luk16:21.08		
 Luk16:21	Luk16:21.t11	word	from	G575	Luk16:21.09		
-Luk16:21	Luk16:21.t12	word	the	G3588			Luk16:21.05+Luk16:21.07+Luk16:21.10+Luk16:21.12+Luk16:21.16+Luk16:21.20
+Luk16:21	Luk16:21.t12	word	the	G3588	Luk16:21.12		
 Luk16:21	Luk16:21.t13	word	rich	G4145	Luk16:21.13		
 Luk16:21	Luk16:21.t14	word	man’s	G4145	Luk16:21.13		
 Luk16:21	Luk16:21.t15	word	table.	G5132	Luk16:21.11		
 Luk16:21	Luk16:21.t16	word	Even	G2532	Luk16:21.15		
-Luk16:21	Luk16:21.t17	word	the	G3588			Luk16:21.05+Luk16:21.07+Luk16:21.10+Luk16:21.12+Luk16:21.16+Luk16:21.20
+Luk16:21	Luk16:21.t17	word	the	G3588	Luk16:21.16		
 Luk16:21	Luk16:21.t18	word	dogs	G2965	Luk16:21.17		
 Luk16:21	Luk16:21.t19	word	came	G2064	Luk16:21.18		
 Luk16:21	Luk16:21.t20	word	[and]	G621	None		
@@ -518,21 +518,21 @@ Luk16:21	Luk16:21.t23	word	sores.	G1668	Luk16:21.21
 Luk16:22	Luk16:22.t1	Paragraph Start					
 Luk16:22	Luk16:22.t2	word	One	G1161	Luk16:22.02		
 Luk16:22	Luk16:22.t3	word	day	G1161	Luk16:22.02		
-Luk16:22	Luk16:22.t4	word	the	G3588			Luk16:22.04+Luk16:22.10+Luk16:22.13+Luk16:22.15+Luk16:22.20
+Luk16:22	Luk16:22.t4	word	the	G3588	Luk16:22.04		
 Luk16:22	Luk16:22.t5	word	beggar	G4434	Luk16:22.05		
 Luk16:22	Luk16:22.t6	word	died	G599	Luk16:22.17		
 Luk16:22	Luk16:22.t7	word	and	G2532	Luk16:22.22		
 Luk16:22	Luk16:22.t8	word	was	G667	Luk16:22.07		
 Luk16:22	Luk16:22.t9	word	carried	G667	Luk16:22.07		
 Luk16:22	Luk16:22.t10	word	by	G5259	Luk16:22.09		
-Luk16:22	Luk16:22.t11	word	the	G3588			Luk16:22.04+Luk16:22.10+Luk16:22.13+Luk16:22.15+Luk16:22.20
+Luk16:22	Luk16:22.t11	word	the	G3588	Luk16:22.10		
 Luk16:22	Luk16:22.t12	word	angels	G32	Luk16:22.11		
 Luk16:22	Luk16:22.t13	word	to	G1519	Luk16:22.01		
 Luk16:22	Luk16:22.t14	word	Abraham’s	G11	Luk16:22.16		
 Luk16:22	Luk16:22.t15	word	side.	G2859	Luk16:22.14		
 Luk16:22	Luk16:22.t16	Footnotes	Greek <i>into Abraham’s bosom</i>; similarly in verse 23				
 Luk16:22	Luk16:22.t17	word	And	G1161	Luk16:22.22		
-Luk16:22	Luk16:22.t18	word	the	G3588			Luk16:22.04+Luk16:22.10+Luk16:22.13+Luk16:22.15+Luk16:22.20
+Luk16:22	Luk16:22.t18	word	the	G3588	Luk16:22.20		
 Luk16:22	Luk16:22.t19	word	rich	G4145	Luk16:22.21		
 Luk16:22	Luk16:22.t20	word	man	G4145	Luk16:22.21		
 Luk16:22	Luk16:22.t21	word	also	G2532	Luk16:22.19		
@@ -576,7 +576,7 @@ Luk16:24	Luk16:24.t13	word	send	G3992	Luk16:24.10
 Luk16:24	Luk16:24.t14	word	Lazarus	G2976	Luk16:24.11		
 Luk16:24	Luk16:24.t15	word	to	G2443	Luk16:24.12		
 Luk16:24	Luk16:24.t16	word	dip	G911	Luk16:24.13		
-Luk16:24	Luk16:24.t17	word	the	G3588			Luk16:24.14+Luk16:24.16+Luk16:24.22+Luk16:24.28
+Luk16:24	Luk16:24.t17	word	the	G3588	Luk16:24.14		
 Luk16:24	Luk16:24.t18	word	tip	G206	Luk16:24.15		
 Luk16:24	Luk16:24.t19	word	of	G3588	Luk16:24.16		
 Luk16:24	Luk16:24.t20	word	his	G846	Luk16:24.18		
@@ -704,7 +704,7 @@ Luk16:29	Luk16:29.t5	word	‘They	G2192	Luk16:29.05
 Luk16:29	Luk16:29.t6	word	have	G2192	Luk16:29.05		
 Luk16:29	Luk16:29.t7	word	Moses	G3475	Luk16:29.06		
 Luk16:29	Luk16:29.t8	word	and	G2532	Luk16:29.07		
-Luk16:29	Luk16:29.t9	word	the	G3588			Luk16:29.08
+Luk16:29	Luk16:29.t9	word	the	G3588	Luk16:29.08		
 Luk16:29	Luk16:29.t10	word	Prophets;	G4396	Luk16:29.09		
 Luk16:29	Luk16:29.t11	word	let	G191	Luk16:29.10		
 Luk16:29	Luk16:29.t12	word	[your	G191	None		
@@ -745,7 +745,7 @@ Luk16:31	Luk16:31.t11	word	listen	G191	Luk16:31.10
 Luk16:31	Luk16:31.t12	word	to	G191	Luk16:31.10		
 Luk16:31	Luk16:31.t13	word	Moses	G3475	Luk16:31.05		
 Luk16:31	Luk16:31.t14	word	and	G2532	Luk16:31.06		
-Luk16:31	Luk16:31.t15	word	the	G3588			Luk16:31.07
+Luk16:31	Luk16:31.t15	word	the	G3588	Luk16:31.07		
 Luk16:31	Luk16:31.t16	word	Prophets,	G4396	Luk16:31.08		
 Luk16:31	Luk16:31.t17	word	they	G3982	Luk16:31.17		
 Luk16:31	Luk16:31.t18	word	will	G3982	Luk16:31.17		

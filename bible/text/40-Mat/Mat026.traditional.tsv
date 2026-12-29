@@ -18,14 +18,14 @@ Mat26:2	Mat26:2.t1	Paragraph Start
 Mat26:2	Mat26:2.t2	word	“You	G1492	Mat26:2.01		
 Mat26:2	Mat26:2.t3	word	know	G1492	Mat26:2.01		
 Mat26:2	Mat26:2.t4	word	that	G3754	Mat26:2.02		
-Mat26:2	Mat26:2.t5	word	the	G3588			Mat26:2.06+Mat26:2.10+Mat26:2.12+Mat26:2.16
+Mat26:2	Mat26:2.t5	word	the	G3588	Mat26:2.06		
 Mat26:2	Mat26:2.t6	word	Passover	G3957	Mat26:2.07		
 Mat26:2	Mat26:2.t7	word	is	G1096	Mat26:2.08		
 Mat26:2	Mat26:2.t8	word	two	G1417	Mat26:2.04		
 Mat26:2	Mat26:2.t9	word	days	G2250	Mat26:2.05		
 Mat26:2	Mat26:2.t10	word	away,	G3326	Mat26:2.03		
 Mat26:2	Mat26:2.t11	word	and	G2532	Mat26:2.09		
-Mat26:2	Mat26:2.t12	word	the	G3588			Mat26:2.06+Mat26:2.10+Mat26:2.12+Mat26:2.16
+Mat26:2	Mat26:2.t12	word	the	G3588	Mat26:2.10		
 Mat26:2	Mat26:2.t13	word	Son	G5207	Mat26:2.11		
 Mat26:2	Mat26:2.t14	word	of	G444	Mat26:2.13		
 Mat26:2	Mat26:2.t15	word	Man	G444	Mat26:2.13		
@@ -41,20 +41,20 @@ Mat26:3	Mat26:3.t1	Paragraph Start
 Mat26:3	Mat26:3.t2	word	At	G5119	Mat26:3.01		
 Mat26:3	Mat26:3.t3	word	that	G5119	Mat26:3.01		
 Mat26:3	Mat26:3.t4	word	time	G5119	Mat26:3.01		
-Mat26:3	Mat26:3.t5	word	the	G3588			Mat26:3.03+Mat26:3.06+Mat26:3.09+Mat26:3.11+Mat26:3.14+Mat26:3.16+Mat26:3.18
+Mat26:3	Mat26:3.t5	word	the	G3588	Mat26:3.03		
 Mat26:3	Mat26:3.t6	word	chief	G749	Mat26:3.04		
 Mat26:3	Mat26:3.t7	word	priests	G749	Mat26:3.04		
 Mat26:3	Mat26:3.t8	word	and	G2532	Mat26:3.05		
 Mat26:3	Mat26:3.t9	word	elders	G4245	Mat26:3.10		
 Mat26:3	Mat26:3.t10	word	of	G3588	Mat26:3.11		
-Mat26:3	Mat26:3.t11	word	the	G3588			Mat26:3.03+Mat26:3.06+Mat26:3.09+Mat26:3.11+Mat26:3.14+Mat26:3.16+Mat26:3.18
+Mat26:3	Mat26:3.t11	word	the	G3588	Mat26:3.11		
 Mat26:3	Mat26:3.t12	word	people	G2992	Mat26:3.12		
 Mat26:3	Mat26:3.t13	word	assembled	G4863	Mat26:3.02		
 Mat26:3	Mat26:3.t14	word	in	G1519	Mat26:3.13		
-Mat26:3	Mat26:3.t15	word	the	G3588			Mat26:3.03+Mat26:3.06+Mat26:3.09+Mat26:3.11+Mat26:3.14+Mat26:3.16+Mat26:3.18
+Mat26:3	Mat26:3.t15	word	the	G3588	Mat26:3.14		
 Mat26:3	Mat26:3.t16	word	courtyard	G833	Mat26:3.15		
 Mat26:3	Mat26:3.t17	word	of	G3588	Mat26:3.16		
-Mat26:3	Mat26:3.t18	word	the	G3588			Mat26:3.03+Mat26:3.06+Mat26:3.09+Mat26:3.11+Mat26:3.14+Mat26:3.16+Mat26:3.18
+Mat26:3	Mat26:3.t18	word	the	G3588	Mat26:3.16		
 Mat26:3	Mat26:3.t19	word	high	G749	Mat26:3.17		
 Mat26:3	Mat26:3.t20	word	priest,	G749	Mat26:3.17		
 Mat26:3	Mat26:3.t21	word	whose	G3588	Mat26:3.03		
@@ -74,7 +74,7 @@ Mat26:4	Mat26:4.t10	word	[Him].	G615	None
 Mat26:5	Mat26:5.t1	word	“But	G1161	Mat26:5.02		
 Mat26:5	Mat26:5.t2	word	not	G3361	Mat26:5.08		
 Mat26:5	Mat26:5.t3	word	during	G1722	Mat26:5.04		
-Mat26:5	Mat26:5.t4	word	the	G3588			Mat26:5.05+Mat26:5.12
+Mat26:5	Mat26:5.t4	word	the	G3588	Mat26:5.05		
 Mat26:5	Mat26:5.t5	word	feast,”	G1859	Mat26:5.06		
 Mat26:5	Mat26:5.t6	word	they	G2036	Mat26:5.01		
 Mat26:5	Mat26:5.t7	word	said,	G2036			
@@ -85,7 +85,7 @@ Mat26:5	Mat26:5.t11	word	be	G1096	Mat26:5.10
 Mat26:5	Mat26:5.t12	word	a	G2351			Mat26:5.05+Mat26:5.12
 Mat26:5	Mat26:5.t13	word	riot	G2351	Mat26:5.09		
 Mat26:5	Mat26:5.t14	word	among	G1722	Mat26:5.11		
-Mat26:5	Mat26:5.t15	word	the	G3588			Mat26:5.05+Mat26:5.12
+Mat26:5	Mat26:5.t15	word	the	G3588	Mat26:5.12		
 Mat26:5	Mat26:5.t16	word	people.”	G2992	Mat26:5.13		
 Mat26:6	Mat26:6.t1	Heading	Jesus Anointed at Bethany				
 Mat26:6	Mat26:6.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../mark/14.htm#3|>Mark 14:3–9</a>; <a href =|../luke/7.htm#36|>Luke 7:36–50</a>; <a href =|../john/12.htm|>John 12:1–8</a>)</span>				
@@ -100,7 +100,7 @@ Mat26:6	Mat26:6.t10	word	[the]	G3614	None
 Mat26:6	Mat26:6.t11	word	home	G3614	Mat26:6.08		
 Mat26:6	Mat26:6.t12	word	of	G4613	Mat26:6.09		
 Mat26:6	Mat26:6.t13	word	Simon	G4613	Mat26:6.09		
-Mat26:6	Mat26:6.t14	word	the	G3588			Mat26:6.01+Mat26:6.10
+Mat26:6	Mat26:6.t14	word	the	G3588	Mat26:6.10		
 Mat26:6	Mat26:6.t15	word	Leper,	G3015	Mat26:6.11		
 Mat26:6	Mat26:6.t16	Footnotes	Aramaic <i>Simon the Potter</i> or <i>Simon the Jar Maker</i>				
 Mat26:7	Mat26:7.t1	word	a	G1135			Mat26:7.11
@@ -129,7 +129,7 @@ Mat26:7	Mat26:7.t23	word	the	G345			Mat26:7.11
 Mat26:7	Mat26:7.t24	word	table.	G345	Mat26:7.14		
 Mat26:8	Mat26:8.t1	Paragraph Start					
 Mat26:8	Mat26:8.t2	word	When	G1161	Mat26:8.02		
-Mat26:8	Mat26:8.t3	word	the	G3588			Mat26:8.03+Mat26:8.10
+Mat26:8	Mat26:8.t3	word	the	G3588	Mat26:8.03		
 Mat26:8	Mat26:8.t4	word	disciples	G3101	Mat26:8.04		
 Mat26:8	Mat26:8.t5	word	saw	G3708			
 Mat26:8	Mat26:8.t6	word	this,	G3708	Mat26:8.12		
@@ -179,7 +179,7 @@ Mat26:10	Mat26:10.t18	word	beautiful	G2570	Mat26:10.14
 Mat26:10	Mat26:10.t19	word	deed	G2041	Mat26:10.12		
 Mat26:10	Mat26:10.t20	word	to	G1519	Mat26:10.16		
 Mat26:10	Mat26:10.t21	word	Me.	G1473	Mat26:10.17		
-Mat26:11	Mat26:11.t1	word	The	G3588			Mat26:11.03
+Mat26:11	Mat26:11.t1	word	The	G3588	Mat26:11.03		
 Mat26:11	Mat26:11.t2	word	poor	G4434	Mat26:11.04		
 Mat26:11	Mat26:11.t3	word	you	G2192	Mat26:11.05		
 Mat26:11	Mat26:11.t4	word	will	G2192	Mat26:11.05		
@@ -219,7 +219,7 @@ Mat26:13	Mat26:13.t8	word	is	G2784	Mat26:13.06
 Mat26:13	Mat26:13.t9	word	preached	G2784	Mat26:13.06		
 Mat26:13	Mat26:13.t10	word	in	G1722	Mat26:13.10		
 Mat26:13	Mat26:13.t11	word	all	G3650	Mat26:13.11		
-Mat26:13	Mat26:13.t12	word	the	G3588			Mat26:13.07+Mat26:13.12
+Mat26:13	Mat26:13.t12	word	the	G3588	Mat26:13.12		
 Mat26:13	Mat26:13.t13	word	world,	G2889	Mat26:13.13		
 Mat26:13	Mat26:13.t14	word	what	G3739	Mat26:13.16		
 Mat26:13	Mat26:13.t15	word	she	G3778	Mat26:13.18		
@@ -240,16 +240,16 @@ Mat26:14	Mat26:14.t3	Paragraph Start
 Mat26:14	Mat26:14.t4	word	Then	G5119	Mat26:14.01		
 Mat26:14	Mat26:14.t5	word	one	G1520	Mat26:14.03		
 Mat26:14	Mat26:14.t6	word	of	G3588	Mat26:14.04		
-Mat26:14	Mat26:14.t7	word	the	G3588			Mat26:14.04+Mat26:14.06+Mat26:14.11
+Mat26:14	Mat26:14.t7	word	the	G3588	Mat26:14.04		
 Mat26:14	Mat26:14.t8	word	Twelve,	G1427	Mat26:14.05		
-Mat26:14	Mat26:14.t9	word	the	G3588			Mat26:14.04+Mat26:14.06+Mat26:14.11
+Mat26:14	Mat26:14.t9	word	the	G3588	Mat26:14.06		
 Mat26:14	Mat26:14.t10	word	[one]	G3588	None		
 Mat26:14	Mat26:14.t11	word	called	G3004	Mat26:14.07		
 Mat26:14	Mat26:14.t12	word	Judas	G2455	Mat26:14.08		
 Mat26:14	Mat26:14.t13	word	Iscariot,	G2469	Mat26:14.09		
 Mat26:14	Mat26:14.t14	word	went	G4198	Mat26:14.02		
 Mat26:14	Mat26:14.t15	word	to	G4314	Mat26:14.10		
-Mat26:14	Mat26:14.t16	word	the	G3588			Mat26:14.04+Mat26:14.06+Mat26:14.11
+Mat26:14	Mat26:14.t16	word	the	G3588	Mat26:14.11		
 Mat26:14	Mat26:14.t17	word	chief	G749	Mat26:14.12		
 Mat26:14	Mat26:14.t18	word	priests	G749	Mat26:14.12		
 Mat26:15	Mat26:15.t1	word	[and]	G2036	None		
@@ -298,13 +298,13 @@ Mat26:17	Mat26:17.t5	word	the	G3588			Mat26:17.01+Mat26:17.04+Mat26:17.07+Mat26:
 Mat26:17	Mat26:17.t6	word	first	G4413	Mat26:17.03		
 Mat26:17	Mat26:17.t7	word	[day]	G4413	None		
 Mat26:17	Mat26:17.t8	word	of	G3588	Mat26:17.04		
-Mat26:17	Mat26:17.t9	word	the	G3588			Mat26:17.01+Mat26:17.04+Mat26:17.07+Mat26:17.09+Mat26:17.18
+Mat26:17	Mat26:17.t9	word	the	G3588	Mat26:17.04		
 Mat26:17	Mat26:17.t10	word	Feast	G106	Mat26:17.05		
 Mat26:17	Mat26:17.t11	word	of	G106	Mat26:17.04		
 Mat26:17	Mat26:17.t12	word	Unleavened	G106	Mat26:17.05		
 Mat26:17	Mat26:17.t13	word	[Bread],	G106	None		
 Mat26:17	Mat26:17.t14	Footnotes	Literally <i>On the first of the Unleavened</i>; see Exodus 12:14–20.				
-Mat26:17	Mat26:17.t15	word	the	G3588			Mat26:17.01+Mat26:17.04+Mat26:17.07+Mat26:17.09+Mat26:17.18
+Mat26:17	Mat26:17.t15	word	the	G3588	Mat26:17.07		
 Mat26:17	Mat26:17.t16	word	disciples	G3101	Mat26:17.08		
 Mat26:17	Mat26:17.t17	word	came	G4334	Mat26:17.06		
 Mat26:17	Mat26:17.t18	word	to	G2424	Mat26:17.10		
@@ -322,7 +322,7 @@ Mat26:17	Mat26:17.t29	word	for	G4771	Mat26:17.16
 Mat26:17	Mat26:17.t30	word	You	G4771	Mat26:17.14		
 Mat26:17	Mat26:17.t31	word	to	G5315	Mat26:17.17		
 Mat26:17	Mat26:17.t32	word	eat	G5315	Mat26:17.17		
-Mat26:17	Mat26:17.t33	word	the	G3588			Mat26:17.01+Mat26:17.04+Mat26:17.07+Mat26:17.09+Mat26:17.18
+Mat26:17	Mat26:17.t33	word	the	G3588	Mat26:17.18		
 Mat26:17	Mat26:17.t34	word	Passover?”	G3957	Mat26:17.19		
 Mat26:18	Mat26:18.t1	Paragraph Start					
 Mat26:18	Mat26:18.t2	word	He	G2036	Mat26:18.03		
@@ -330,7 +330,7 @@ Mat26:18	Mat26:18.t3	word	answered,	G2036	Mat26:18.03
 Mat26:18	Mat26:18.t4	Paragraph Start					
 Mat26:18	Mat26:18.t5	word	“Go	G5217	Mat26:18.04		
 Mat26:18	Mat26:18.t6	word	into	G1519	Mat26:18.05		
-Mat26:18	Mat26:18.t7	word	the	G3588			Mat26:18.01+Mat26:18.06+Mat26:18.09+Mat26:18.14+Mat26:18.17+Mat26:18.25+Mat26:18.28
+Mat26:18	Mat26:18.t7	word	the	G3588	Mat26:18.06		
 Mat26:18	Mat26:18.t8	word	city	G4172	Mat26:18.07		
 Mat26:18	Mat26:18.t9	word	to	G4314	Mat26:18.08		
 Mat26:18	Mat26:18.t10	word	a	G3588			Mat26:18.01+Mat26:18.06+Mat26:18.09+Mat26:18.14+Mat26:18.17+Mat26:18.25+Mat26:18.28
@@ -340,7 +340,7 @@ Mat26:18	Mat26:18.t13	word	and	G2532	Mat26:18.11
 Mat26:18	Mat26:18.t14	word	tell	G2036	Mat26:18.12		
 Mat26:18	Mat26:18.t15	word	him	G846	Mat26:18.13		
 Mat26:18	Mat26:18.t16	word	[that]	G846	None		
-Mat26:18	Mat26:18.t17	word	the	G3588			Mat26:18.01+Mat26:18.06+Mat26:18.09+Mat26:18.14+Mat26:18.17+Mat26:18.25+Mat26:18.28
+Mat26:18	Mat26:18.t17	word	the	G3588	Mat26:18.14		
 Mat26:18	Mat26:18.t18	word	Teacher	G1320	Mat26:18.15		
 Mat26:18	Mat26:18.t19	word	says,	G3004	Mat26:18.16		
 Mat26:18	Mat26:18.t20	word	‘My	G1473	Mat26:18.18		
@@ -350,7 +350,7 @@ Mat26:18	Mat26:18.t23	word	near.	G1451	Mat26:18.20
 Mat26:18	Mat26:18.t24	word	I	G4160	Mat26:18.24		
 Mat26:18	Mat26:18.t25	word	will	G4160	Mat26:18.24		
 Mat26:18	Mat26:18.t26	word	keep	G4160	Mat26:18.24		
-Mat26:18	Mat26:18.t27	word	the	G3588			Mat26:18.01+Mat26:18.06+Mat26:18.09+Mat26:18.14+Mat26:18.17+Mat26:18.25+Mat26:18.28
+Mat26:18	Mat26:18.t27	word	the	G3588	Mat26:18.25		
 Mat26:18	Mat26:18.t28	word	Passover	G3957	Mat26:18.26		
 Mat26:18	Mat26:18.t29	word	with	G3326	Mat26:18.27		
 Mat26:18	Mat26:18.t30	word	My	G1473	Mat26:18.29		
@@ -360,7 +360,7 @@ Mat26:18	Mat26:18.t33	word	your	G4771	Mat26:18.23
 Mat26:18	Mat26:18.t34	word	[house].’”	G4771	None		
 Mat26:18	Mat26:18.t35	End Text	</span>				
 Mat26:19	Mat26:19.t1	word	So	G2532	Mat26:19.01		
-Mat26:19	Mat26:19.t2	word	the	G3588			Mat26:19.03+Mat26:19.08+Mat26:19.12
+Mat26:19	Mat26:19.t2	word	the	G3588	Mat26:19.03		
 Mat26:19	Mat26:19.t3	word	disciples	G3101	Mat26:19.04		
 Mat26:19	Mat26:19.t4	word	did	G4160	Mat26:19.02		
 Mat26:19	Mat26:19.t5	word	as	G5613	Mat26:19.05		
@@ -370,7 +370,7 @@ Mat26:19	Mat26:19.t8	word	directed	G4929	Mat26:19.06
 Mat26:19	Mat26:19.t9	word	them	G846	Mat26:19.07		
 Mat26:19	Mat26:19.t10	word	and	G2532	Mat26:19.10		
 Mat26:19	Mat26:19.t11	word	prepared	G2090	Mat26:19.11		
-Mat26:19	Mat26:19.t12	word	the	G3588			Mat26:19.03+Mat26:19.08+Mat26:19.12
+Mat26:19	Mat26:19.t12	word	the	G3588	Mat26:19.12		
 Mat26:19	Mat26:19.t13	word	Passover.	G3957	Mat26:19.13		
 Mat26:20	Mat26:20.t1	Heading	The Last Supper				
 Mat26:20	Mat26:20.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../mark/14.htm#17|>Mark 14:17–26</a>; <a href =|../luke/22.htm#14|>Luke 22:14–23</a>; <a href =|../1_corinthians/11.htm#17|>1 Corinthians 11:17–34</a>)</span>				
@@ -382,7 +382,7 @@ Mat26:20	Mat26:20.t7	word	[Jesus]	G345	None
 Mat26:20	Mat26:20.t8	word	was	G345	Mat26:20.04		
 Mat26:20	Mat26:20.t9	word	reclining	G345	Mat26:20.04		
 Mat26:20	Mat26:20.t10	word	with	G3326	Mat26:20.05		
-Mat26:20	Mat26:20.t11	word	the	G3588			Mat26:20.06
+Mat26:20	Mat26:20.t11	word	the	G3588	Mat26:20.06		
 Mat26:20	Mat26:20.t12	word	twelve	G1427	Mat26:20.07		
 Mat26:20	Mat26:20.t13	word	disciples.	G3101	Mat26:20.08		
 Mat26:20	Mat26:20.t14	Footnotes	BYZ and TR <i>the Twelve</i>				
@@ -428,7 +428,7 @@ Mat26:23	Mat26:23.t1	Paragraph Start
 Mat26:23	Mat26:23.t2	word	[Jesus]	G611	None		
 Mat26:23	Mat26:23.t3	word	answered,	G611	Mat26:23.03		
 Mat26:23	Mat26:23.t4	Paragraph Start					
-Mat26:23	Mat26:23.t5	word	“The	G3588			Mat26:23.01+Mat26:23.05+Mat26:23.09+Mat26:23.12
+Mat26:23	Mat26:23.t5	word	“The	G3588	Mat26:23.05		
 Mat26:23	Mat26:23.t6	word	[one]	G3588	None		
 Mat26:23	Mat26:23.t7	word	who	G1686	Mat26:23.06		
 Mat26:23	Mat26:23.t8	word	has	G1686	Mat26:23.06		
@@ -436,14 +436,14 @@ Mat26:23	Mat26:23.t9	word	dipped	G1686	Mat26:23.06
 Mat26:23	Mat26:23.t10	word	[his]	G3588	None		
 Mat26:23	Mat26:23.t11	word	hand	G5495	Mat26:23.10		
 Mat26:23	Mat26:23.t12	word	into	G1722	Mat26:23.11		
-Mat26:23	Mat26:23.t13	word	the	G3588			Mat26:23.01+Mat26:23.05+Mat26:23.09+Mat26:23.12
+Mat26:23	Mat26:23.t13	word	the	G3588	Mat26:23.12		
 Mat26:23	Mat26:23.t14	word	bowl	G5165	Mat26:23.13		
 Mat26:23	Mat26:23.t15	word	with	G3326	Mat26:23.07		
 Mat26:23	Mat26:23.t16	word	Me	G1473	Mat26:23.08		
 Mat26:23	Mat26:23.t17	word	will	G3860	Mat26:23.16		
 Mat26:23	Mat26:23.t18	word	betray	G3860	Mat26:23.16		
 Mat26:23	Mat26:23.t19	word	Me.	G1473	Mat26:23.08		
-Mat26:24	Mat26:24.t1	word	The	G3588			Mat26:24.01+Mat26:24.04+Mat26:24.13+Mat26:24.18+Mat26:24.20+Mat26:24.29
+Mat26:24	Mat26:24.t1	word	The	G3588	Mat26:24.18		
 Mat26:24	Mat26:24.t2	word	Son	G5207	Mat26:24.19		
 Mat26:24	Mat26:24.t3	word	of	G444	Mat26:24.05		
 Mat26:24	Mat26:24.t4	word	Man	G444	Mat26:24.05		
@@ -519,7 +519,7 @@ Mat26:26	Mat26:26.t15	word	and	G2532	Mat26:26.09
 Mat26:26	Mat26:26.t16	word	gave	G1325	Mat26:26.13		
 Mat26:26	Mat26:26.t17	word	[it]	G1325	None		
 Mat26:26	Mat26:26.t18	word	to	G3588	Mat26:26.14		
-Mat26:26	Mat26:26.t19	word	the	G3588			Mat26:26.05+Mat26:26.07+Mat26:26.14+Mat26:26.22
+Mat26:26	Mat26:26.t19	word	the	G3588	Mat26:26.14		
 Mat26:26	Mat26:26.t20	word	disciples,	G3101	Mat26:26.15		
 Mat26:26	Mat26:26.t21	word	saying,	G2036	Mat26:26.17		
 Mat26:26	Mat26:26.t22	Paragraph Start					
@@ -582,7 +582,7 @@ Mat26:29	Mat26:29.t8	word	of	G1537	Mat26:29.10
 Mat26:29	Mat26:29.t9	word	this	G3778	Mat26:29.11		
 Mat26:29	Mat26:29.t10	word	fruit	G1081	Mat26:29.13		
 Mat26:29	Mat26:29.t11	word	of	G3588	Mat26:29.12		
-Mat26:29	Mat26:29.t12	word	the	G3588			Mat26:29.12+Mat26:29.14+Mat26:29.17+Mat26:29.27+Mat26:29.29
+Mat26:29	Mat26:29.t12	word	the	G3588	Mat26:29.14		
 Mat26:29	Mat26:29.t13	word	vine	G288	Mat26:29.15		
 Mat26:29	Mat26:29.t14	word	from	G575	Mat26:29.08		
 Mat26:29	Mat26:29.t15	word	now	G737	Mat26:29.09		
@@ -614,7 +614,7 @@ Mat26:30	Mat26:30.t9	word	they	G1831	Mat26:30.03
 Mat26:30	Mat26:30.t10	word	went	G1831	Mat26:30.03		
 Mat26:30	Mat26:30.t11	word	out	G1831	Mat26:30.03		
 Mat26:30	Mat26:30.t12	word	to	G1519	Mat26:30.04		
-Mat26:30	Mat26:30.t13	word	the	G3588			Mat26:30.05+Mat26:30.07
+Mat26:30	Mat26:30.t13	word	the	G3588	Mat26:30.05		
 Mat26:30	Mat26:30.t14	word	Mount	G3735	Mat26:30.06		
 Mat26:30	Mat26:30.t15	word	of	G1636	Mat26:30.08		
 Mat26:30	Mat26:30.t16	word	Olives.	G1636	Mat26:30.08		
@@ -648,14 +648,14 @@ Mat26:31	Mat26:31.t27	Paragraph Start
 Mat26:31	Mat26:31.t28	word	‘I	G3960	Mat26:31.17		
 Mat26:31	Mat26:31.t29	word	will	G3960	Mat26:31.17		
 Mat26:31	Mat26:31.t30	word	strike	G3960	Mat26:31.17		
-Mat26:31	Mat26:31.t31	word	the	G3588			Mat26:31.04+Mat26:31.12+Mat26:31.18+Mat26:31.22+Mat26:31.24
+Mat26:31	Mat26:31.t31	word	the	G3588	Mat26:31.18		
 Mat26:31	Mat26:31.t32	word	Shepherd,	G4166	Mat26:31.19		
 Mat26:31	Mat26:31.t33	Paragraph Start					
 Mat26:31	Mat26:31.t34	word	and	G2532	Mat26:31.20		
-Mat26:31	Mat26:31.t35	word	the	G3588			Mat26:31.04+Mat26:31.12+Mat26:31.18+Mat26:31.22+Mat26:31.24
+Mat26:31	Mat26:31.t35	word	the	G3588	Mat26:31.22		
 Mat26:31	Mat26:31.t36	word	sheep	G4263	Mat26:31.23		
 Mat26:31	Mat26:31.t37	word	of	G3588	Mat26:31.24		
-Mat26:31	Mat26:31.t38	word	the	G3588			Mat26:31.04+Mat26:31.12+Mat26:31.18+Mat26:31.22+Mat26:31.24
+Mat26:31	Mat26:31.t38	word	the	G3588	Mat26:31.24		
 Mat26:31	Mat26:31.t39	word	flock	G4167	Mat26:31.25		
 Mat26:31	Mat26:31.t40	word	will	G1287	Mat26:31.21		
 Mat26:31	Mat26:31.t41	word	be	G1287	Mat26:31.21		
@@ -776,7 +776,7 @@ Mat26:37	Mat26:37.t4	word	with	G3880	Mat26:37.02
 Mat26:37	Mat26:37.t5	word	Him	G3880	Mat26:37.02		
 Mat26:37	Mat26:37.t6	word	Peter	G4074	Mat26:37.04		
 Mat26:37	Mat26:37.t7	word	and	G2532	Mat26:37.05		
-Mat26:37	Mat26:37.t8	word	the	G3588			Mat26:37.03+Mat26:37.06
+Mat26:37	Mat26:37.t8	word	the	G3588	Mat26:37.06		
 Mat26:37	Mat26:37.t9	word	two	G1417	Mat26:37.07		
 Mat26:37	Mat26:37.t10	word	sons	G5207	Mat26:37.08		
 Mat26:37	Mat26:37.t11	word	of	G2199	Mat26:37.09		
@@ -852,7 +852,7 @@ Mat26:40	Mat26:40.t2	word	Then	G2532	Mat26:40.01
 Mat26:40	Mat26:40.t3	word	[Jesus]	G2064	None		
 Mat26:40	Mat26:40.t4	word	returned	G2064	Mat26:40.02		
 Mat26:40	Mat26:40.t5	word	to	G4314	Mat26:40.03		
-Mat26:40	Mat26:40.t6	word	the	G3588			Mat26:40.04+Mat26:40.12
+Mat26:40	Mat26:40.t6	word	the	G3588	Mat26:40.04		
 Mat26:40	Mat26:40.t7	word	disciples	G3101	Mat26:40.05		
 Mat26:40	Mat26:40.t8	word	and	G2532	Mat26:40.06		
 Mat26:40	Mat26:40.t9	word	found	G2147	Mat26:40.07		
@@ -954,14 +954,14 @@ Mat26:44	Mat26:44.t13	word	[a]	G5154	None
 Mat26:44	Mat26:44.t14	word	third	G5154	Mat26:44.08		
 Mat26:44	Mat26:44.t15	word	time,	G5154	Mat26:44.08		
 Mat26:44	Mat26:44.t16	word	saying	G2036	Mat26:44.12		
-Mat26:44	Mat26:44.t17	word	the	G3588			Mat26:44.09
+Mat26:44	Mat26:44.t17	word	the	G3588	Mat26:44.09		
 Mat26:44	Mat26:44.t18	word	same	G846	Mat26:44.10		
 Mat26:44	Mat26:44.t19	word	thing.	G3056	Mat26:44.11		
 Mat26:45	Mat26:45.t1	word	Then	G5119	Mat26:45.01		
 Mat26:45	Mat26:45.t2	word	He	G2064	Mat26:45.02		
 Mat26:45	Mat26:45.t3	word	returned	G2064	Mat26:45.02		
 Mat26:45	Mat26:45.t4	word	to	G4314	Mat26:45.03		
-Mat26:45	Mat26:45.t5	word	the	G3588			Mat26:45.04+Mat26:45.11+Mat26:45.17+Mat26:45.20+Mat26:45.22
+Mat26:45	Mat26:45.t5	word	the	G3588	Mat26:45.04		
 Mat26:45	Mat26:45.t6	word	disciples	G3101	Mat26:45.05		
 Mat26:45	Mat26:45.t7	word	and	G2532	Mat26:45.07		
 Mat26:45	Mat26:45.t8	word	said,	G3004	Mat26:45.08		
@@ -973,12 +973,12 @@ Mat26:45	Mat26:45.t13	word	sleeping	G2518	Mat26:45.10
 Mat26:45	Mat26:45.t14	word	and	G2532	Mat26:45.13		
 Mat26:45	Mat26:45.t15	word	resting?	G373	Mat26:45.14		
 Mat26:45	Mat26:45.t16	word	Look,	G2400	Mat26:45.15		
-Mat26:45	Mat26:45.t17	word	the	G3588			Mat26:45.04+Mat26:45.11+Mat26:45.17+Mat26:45.20+Mat26:45.22
+Mat26:45	Mat26:45.t17	word	the	G3588	Mat26:45.17		
 Mat26:45	Mat26:45.t18	word	hour	G5610	Mat26:45.18		
 Mat26:45	Mat26:45.t19	word	is	G1448	Mat26:45.24		
 Mat26:45	Mat26:45.t20	word	near,	G1448	Mat26:45.16		
 Mat26:45	Mat26:45.t21	word	and	G2532	Mat26:45.19		
-Mat26:45	Mat26:45.t22	word	the	G3588			Mat26:45.04+Mat26:45.11+Mat26:45.17+Mat26:45.20+Mat26:45.22
+Mat26:45	Mat26:45.t22	word	the	G3588	Mat26:45.20		
 Mat26:45	Mat26:45.t23	word	Son	G5207	Mat26:45.21		
 Mat26:45	Mat26:45.t24	word	of	G444	Mat26:45.23		
 Mat26:45	Mat26:45.t25	word	Man	G444	Mat26:45.23		
@@ -1010,7 +1010,7 @@ Mat26:47	Mat26:47.t8	word	speaking,	G2980	Mat26:47.04
 Mat26:47	Mat26:47.t9	word	Judas,	G2455	Mat26:47.06		
 Mat26:47	Mat26:47.t10	word	one	G1520	Mat26:47.07		
 Mat26:47	Mat26:47.t11	word	of	G3588	Mat26:47.08		
-Mat26:47	Mat26:47.t12	word	the	G3588			Mat26:47.08+Mat26:47.21+Mat26:47.25
+Mat26:47	Mat26:47.t12	word	the	G3588	Mat26:47.08		
 Mat26:47	Mat26:47.t13	word	Twelve,	G1427	Mat26:47.09		
 Mat26:47	Mat26:47.t14	word	arrived,	G2064	Mat26:47.10		
 Mat26:47	Mat26:47.t15	word	accompanied	G3326	Mat26:47.12		
@@ -1025,13 +1025,13 @@ Mat26:47	Mat26:47.t23	word	and	G2532	Mat26:47.18
 Mat26:47	Mat26:47.t24	word	clubs,	G3586	Mat26:47.19		
 Mat26:47	Mat26:47.t25	word	[sent]	G575	None		
 Mat26:47	Mat26:47.t26	word	from	G575	Mat26:47.20		
-Mat26:47	Mat26:47.t27	word	the	G3588			Mat26:47.08+Mat26:47.21+Mat26:47.25
+Mat26:47	Mat26:47.t27	word	the	G3588	Mat26:47.21		
 Mat26:47	Mat26:47.t28	word	chief	G749	Mat26:47.22		
 Mat26:47	Mat26:47.t29	word	priests	G749	Mat26:47.22		
 Mat26:47	Mat26:47.t30	word	and	G2532	Mat26:47.23		
 Mat26:47	Mat26:47.t31	word	elders	G4245	Mat26:47.24		
 Mat26:47	Mat26:47.t32	word	of	G3588	Mat26:47.25		
-Mat26:47	Mat26:47.t33	word	the	G3588			Mat26:47.08+Mat26:47.21+Mat26:47.25
+Mat26:47	Mat26:47.t33	word	the	G3588	Mat26:47.25		
 Mat26:47	Mat26:47.t34	word	people.	G2992	Mat26:47.26		
 Mat26:48	Mat26:48.t1	Paragraph Start					
 Mat26:48	Mat26:48.t2	word	Now	G1161	Mat26:48.02		
@@ -1097,10 +1097,10 @@ Mat26:51	Mat26:51.t8	word	his	G846	Mat26:51.13
 Mat26:51	Mat26:51.t9	word	sword	G3162	Mat26:51.12		
 Mat26:51	Mat26:51.t10	word	and	G2532	Mat26:51.14		
 Mat26:51	Mat26:51.t11	word	struck	G3960	Mat26:51.15		
-Mat26:51	Mat26:51.t12	word	the	G3588			Mat26:51.04+Mat26:51.08+Mat26:51.11+Mat26:51.16+Mat26:51.18+Mat26:51.22
+Mat26:51	Mat26:51.t12	word	the	G3588	Mat26:51.16		
 Mat26:51	Mat26:51.t13	word	servant	G1401	Mat26:51.17		
 Mat26:51	Mat26:51.t14	word	of	G3588	Mat26:51.18		
-Mat26:51	Mat26:51.t15	word	the	G3588			Mat26:51.04+Mat26:51.08+Mat26:51.11+Mat26:51.16+Mat26:51.18+Mat26:51.22
+Mat26:51	Mat26:51.t15	word	the	G3588	Mat26:51.18		
 Mat26:51	Mat26:51.t16	word	high	G749	Mat26:51.19		
 Mat26:51	Mat26:51.t17	word	priest,	G749	Mat26:51.19		
 Mat26:51	Mat26:51.t18	word	cutting	G851	Mat26:51.20		
@@ -1162,7 +1162,7 @@ Mat26:54	Mat26:54.t1	word	But	G4459	Mat26:54.01
 Mat26:54	Mat26:54.t2	word	how	G4459	Mat26:54.01		
 Mat26:54	Mat26:54.t3	word	then	G3767	Mat26:54.02		
 Mat26:54	Mat26:54.t4	word	{would}	G3588	None		
-Mat26:54	Mat26:54.t5	word	the	G3588			Mat26:54.04
+Mat26:54	Mat26:54.t5	word	the	G3588	Mat26:54.04		
 Mat26:54	Mat26:54.t6	word	Scriptures	G1124	Mat26:54.05		
 Mat26:54	Mat26:54.t7	word	be	G4137	Mat26:54.03		
 Mat26:54	Mat26:54.t8	word	fulfilled	G4137	Mat26:54.03		
@@ -1181,7 +1181,7 @@ Mat26:55	Mat26:55.t4	word	time	G5610	Mat26:55.04
 Mat26:55	Mat26:55.t5	word	Jesus	G2424	Mat26:55.07		
 Mat26:55	Mat26:55.t6	word	said	G2036	Mat26:55.05		
 Mat26:55	Mat26:55.t7	word	to	G3588	Mat26:55.08		
-Mat26:55	Mat26:55.t8	word	the	G3588			Mat26:55.03+Mat26:55.06+Mat26:55.08+Mat26:55.25
+Mat26:55	Mat26:55.t8	word	the	G3588	Mat26:55.08		
 Mat26:55	Mat26:55.t9	word	crowd,	G3793	Mat26:55.09		
 Mat26:55	Mat26:55.t10	Paragraph Start					
 Mat26:55	Mat26:55.t11	word	“Have	G1831	Mat26:55.13		
@@ -1206,7 +1206,7 @@ Mat26:55	Mat26:55.t29	word	I	G2516	Mat26:55.27
 Mat26:55	Mat26:55.t30	word	sat	G2516	Mat26:55.27		
 Mat26:55	Mat26:55.t31	word	teaching	G1321	Mat26:55.28		
 Mat26:55	Mat26:55.t32	word	in	G1722	Mat26:55.01		
-Mat26:55	Mat26:55.t33	word	the	G3588			Mat26:55.03+Mat26:55.06+Mat26:55.08+Mat26:55.25
+Mat26:55	Mat26:55.t33	word	the	G3588	Mat26:55.25		
 Mat26:55	Mat26:55.t34	word	temple	G2411	Mat26:55.26		
 Mat26:55	Mat26:55.t35	word	[courts],	G2411	None		
 Mat26:55	Mat26:55.t36	Footnotes	Literally <i>the temple</i>				
@@ -1223,10 +1223,10 @@ Mat26:56	Mat26:56.t4	word	all	G3650	Mat26:56.03
 Mat26:56	Mat26:56.t5	word	happened	G1096	Mat26:56.04		
 Mat26:56	Mat26:56.t6	word	so	G2443	Mat26:56.05		
 Mat26:56	Mat26:56.t7	word	that	G2443	Mat26:56.05		
-Mat26:56	Mat26:56.t8	word	the	G3588			Mat26:56.07+Mat26:56.09+Mat26:56.12
+Mat26:56	Mat26:56.t8	word	the	G3588	Mat26:56.07		
 Mat26:56	Mat26:56.t9	word	writings	G1124	Mat26:56.08		
 Mat26:56	Mat26:56.t10	word	of	G3588	Mat26:56.09		
-Mat26:56	Mat26:56.t11	word	the	G3588			Mat26:56.07+Mat26:56.09+Mat26:56.12
+Mat26:56	Mat26:56.t11	word	the	G3588	Mat26:56.09		
 Mat26:56	Mat26:56.t12	word	prophets	G4396	Mat26:56.10		
 Mat26:56	Mat26:56.t13	word	would	G4137	Mat26:56.06		
 Mat26:56	Mat26:56.t14	word	be	G4137	Mat26:56.06		
@@ -1235,7 +1235,7 @@ Mat26:56	Mat26:56.t16	End Text	</span>
 Mat26:56	Mat26:56.t17	Paragraph Start					
 Mat26:56	Mat26:56.t18	word	Then	G5119	Mat26:56.11		
 Mat26:56	Mat26:56.t19	word	all	G3956	Mat26:56.14		
-Mat26:56	Mat26:56.t20	word	the	G3588			Mat26:56.07+Mat26:56.09+Mat26:56.12
+Mat26:56	Mat26:56.t20	word	the	G3588	Mat26:56.12		
 Mat26:56	Mat26:56.t21	word	disciples	G3101	Mat26:56.13		
 Mat26:56	Mat26:56.t22	word	deserted	G863	Mat26:56.15		
 Mat26:56	Mat26:56.t23	word	Him	G846	Mat26:56.16		
@@ -1257,11 +1257,11 @@ Mat26:57	Mat26:57.t13	word	[the	G4314	None
 Mat26:57	Mat26:57.t14	word	house	G4314	Mat26:57.07		
 Mat26:57	Mat26:57.t15	word	of]	G4314	None		
 Mat26:57	Mat26:57.t16	word	Caiaphas	G2533	Mat26:57.08		
-Mat26:57	Mat26:57.t17	word	the	G3588			Mat26:57.01+Mat26:57.04+Mat26:57.09+Mat26:57.12+Mat26:57.15
+Mat26:57	Mat26:57.t17	word	the	G3588	Mat26:57.09		
 Mat26:57	Mat26:57.t18	word	high	G749	Mat26:57.10		
 Mat26:57	Mat26:57.t19	word	priest,	G749	Mat26:57.10		
 Mat26:57	Mat26:57.t20	word	where	G3699	Mat26:57.11		
-Mat26:57	Mat26:57.t21	word	the	G3588			Mat26:57.01+Mat26:57.04+Mat26:57.09+Mat26:57.12+Mat26:57.15
+Mat26:57	Mat26:57.t21	word	the	G3588	Mat26:57.12		
 Mat26:57	Mat26:57.t22	word	scribes	G1122	Mat26:57.13		
 Mat26:57	Mat26:57.t23	word	and	G2532	Mat26:57.14		
 Mat26:57	Mat26:57.t24	word	elders	G4245	Mat26:57.16		
@@ -1277,10 +1277,10 @@ Mat26:58	Mat26:58.t7	word	distance,	G3113	Mat26:58.07
 Mat26:58	Mat26:58.t8	word	right	G2193	Mat26:58.08		
 Mat26:58	Mat26:58.t9	word	up	G2193	Mat26:58.08		
 Mat26:58	Mat26:58.t10	word	to	G3588	Mat26:58.20		
-Mat26:58	Mat26:58.t11	word	the	G3588			Mat26:58.01+Mat26:58.09+Mat26:58.11+Mat26:58.18+Mat26:58.21
+Mat26:58	Mat26:58.t11	word	the	G3588	Mat26:58.09		
 Mat26:58	Mat26:58.t12	word	courtyard	G833	Mat26:58.10		
 Mat26:58	Mat26:58.t13	word	of	G3588	Mat26:58.11		
-Mat26:58	Mat26:58.t14	word	the	G3588			Mat26:58.01+Mat26:58.09+Mat26:58.11+Mat26:58.18+Mat26:58.21
+Mat26:58	Mat26:58.t14	word	the	G3588	Mat26:58.11		
 Mat26:58	Mat26:58.t15	word	high	G749	Mat26:58.12		
 Mat26:58	Mat26:58.t16	word	priest.	G749	Mat26:58.12		
 Mat26:58	Mat26:58.t17	word	And	G2532	Mat26:58.13		
@@ -1291,11 +1291,11 @@ Mat26:58	Mat26:58.t21	word	[and]	G2521	None
 Mat26:58	Mat26:58.t22	word	sat	G2521	Mat26:58.16		
 Mat26:58	Mat26:58.t23	word	down	G2521	Mat26:58.16		
 Mat26:58	Mat26:58.t24	word	with	G3326	Mat26:58.17		
-Mat26:58	Mat26:58.t25	word	the	G3588			Mat26:58.01+Mat26:58.09+Mat26:58.11+Mat26:58.18+Mat26:58.21
+Mat26:58	Mat26:58.t25	word	the	G3588	Mat26:58.18		
 Mat26:58	Mat26:58.t26	word	guards	G5257	Mat26:58.19		
 Mat26:58	Mat26:58.t27	word	to	G3708	Mat26:58.20		
 Mat26:58	Mat26:58.t28	word	see	G3708	Mat26:58.20		
-Mat26:58	Mat26:58.t29	word	the	G3588			Mat26:58.01+Mat26:58.09+Mat26:58.11+Mat26:58.18+Mat26:58.21
+Mat26:58	Mat26:58.t29	word	the	G3588	Mat26:58.21		
 Mat26:58	Mat26:58.t30	word	outcome.	G5056	Mat26:58.22		
 Mat26:59	Mat26:59.t1	Paragraph Start					
 Mat26:59	Mat26:59.t2	word	Now	G1161	Mat26:59.02		
@@ -1347,7 +1347,7 @@ Mat26:61	Mat26:61.t7	word	am	G1410	Mat26:61.04
 Mat26:61	Mat26:61.t8	word	able	G1410	Mat26:61.04		
 Mat26:61	Mat26:61.t9	word	to	G2647	Mat26:61.05		
 Mat26:61	Mat26:61.t10	word	destroy	G2647	Mat26:61.05		
-Mat26:61	Mat26:61.t11	word	the	G3588			Mat26:61.06+Mat26:61.08
+Mat26:61	Mat26:61.t11	word	the	G3588	Mat26:61.06		
 Mat26:61	Mat26:61.t12	word	temple	G3485	Mat26:61.07		
 Mat26:61	Mat26:61.t13	word	of	G2316	Mat26:61.09		
 Mat26:61	Mat26:61.t14	word	God	G2316	Mat26:61.09		
@@ -1359,7 +1359,7 @@ Mat26:61	Mat26:61.t19	word	three	G5140	Mat26:61.12
 Mat26:61	Mat26:61.t20	word	days.’”	G2250	Mat26:61.13		
 Mat26:62	Mat26:62.t1	Paragraph Start					
 Mat26:62	Mat26:62.t2	word	So	G2532	Mat26:62.01		
-Mat26:62	Mat26:62.t3	word	the	G3588			Mat26:62.03
+Mat26:62	Mat26:62.t3	word	the	G3588	Mat26:62.03		
 Mat26:62	Mat26:62.t4	word	high	G749	Mat26:62.04		
 Mat26:62	Mat26:62.t5	word	priest	G749	Mat26:62.04		
 Mat26:62	Mat26:62.t6	word	stood	G450	Mat26:62.02		
@@ -1385,7 +1385,7 @@ Mat26:63	Mat26:63.t4	word	remained	G4623	Mat26:63.04
 Mat26:63	Mat26:63.t5	word	silent.	G4623	Mat26:63.04		
 Mat26:63	Mat26:63.t6	Paragraph Start					
 Mat26:63	Mat26:63.t7	word	Then	G2532	Mat26:63.05		
-Mat26:63	Mat26:63.t8	word	the	G3588			Mat26:63.01+Mat26:63.07+Mat26:63.14+Mat26:63.16+Mat26:63.24+Mat26:63.26+Mat26:63.28
+Mat26:63	Mat26:63.t8	word	the	G3588	Mat26:63.07		
 Mat26:63	Mat26:63.t9	word	high	G749	Mat26:63.08		
 Mat26:63	Mat26:63.t10	word	priest	G749	Mat26:63.08		
 Mat26:63	Mat26:63.t11	word	said	G2036	Mat26:63.09		
@@ -1397,7 +1397,7 @@ Mat26:63	Mat26:63.t16	word	You	G1844	Mat26:63.11
 Mat26:63	Mat26:63.t17	word	under	G1844	Mat26:63.11		
 Mat26:63	Mat26:63.t18	word	oath	G1844	Mat26:63.11		
 Mat26:63	Mat26:63.t19	word	by	G2596	Mat26:63.13		
-Mat26:63	Mat26:63.t20	word	the	G3588			Mat26:63.01+Mat26:63.07+Mat26:63.14+Mat26:63.16+Mat26:63.24+Mat26:63.26+Mat26:63.28
+Mat26:63	Mat26:63.t20	word	the	G3588	Mat26:63.16		
 Mat26:63	Mat26:63.t21	word	living	G2198	Mat26:63.17		
 Mat26:63	Mat26:63.t22	word	God:	G2316	Mat26:63.15		
 Mat26:63	Mat26:63.t23	word	Tell	G2036	Mat26:63.20		
@@ -1405,9 +1405,9 @@ Mat26:63	Mat26:63.t24	word	us	G1473	Mat26:63.19
 Mat26:63	Mat26:63.t25	word	if	G1487	Mat26:63.21		
 Mat26:63	Mat26:63.t26	word	You	G4771	Mat26:63.20		
 Mat26:63	Mat26:63.t27	word	are	G1510	Mat26:63.23		
-Mat26:63	Mat26:63.t28	word	the	G3588			Mat26:63.01+Mat26:63.07+Mat26:63.14+Mat26:63.16+Mat26:63.24+Mat26:63.26+Mat26:63.28
+Mat26:63	Mat26:63.t28	word	the	G3588	Mat26:63.24		
 Mat26:63	Mat26:63.t29	word	Christ,	G5547	Mat26:63.25		
-Mat26:63	Mat26:63.t30	word	the	G3588			Mat26:63.01+Mat26:63.07+Mat26:63.14+Mat26:63.16+Mat26:63.24+Mat26:63.26+Mat26:63.28
+Mat26:63	Mat26:63.t30	word	the	G3588	Mat26:63.26		
 Mat26:63	Mat26:63.t31	word	Son	G5207	Mat26:63.27		
 Mat26:63	Mat26:63.t32	word	of	G2316	Mat26:63.29		
 Mat26:63	Mat26:63.t33	word	God.”	G2316	Mat26:63.29		
@@ -1434,7 +1434,7 @@ Mat26:64	Mat26:64.t20	word	on	G737	Mat26:64.11
 Mat26:64	Mat26:64.t21	word	you	G3708	Mat26:64.12		
 Mat26:64	Mat26:64.t22	word	will	G3708	Mat26:64.12		
 Mat26:64	Mat26:64.t23	word	see	G3708	Mat26:64.08		
-Mat26:64	Mat26:64.t24	word	the	G3588			Mat26:64.03+Mat26:64.13+Mat26:64.15+Mat26:64.20+Mat26:64.25+Mat26:64.27
+Mat26:64	Mat26:64.t24	word	the	G3588	Mat26:64.13		
 Mat26:64	Mat26:64.t25	word	Son	G5207	Mat26:64.14		
 Mat26:64	Mat26:64.t26	word	of	G444	Mat26:64.16		
 Mat26:64	Mat26:64.t27	word	Man	G444	Mat26:64.16		
@@ -1449,7 +1449,7 @@ Mat26:64	Mat26:64.t35	Footnotes	Or <i>the right hand of the Mighty One</i>
 Mat26:64	Mat26:64.t36	word	and	G2532	Mat26:64.22		
 Mat26:64	Mat26:64.t37	word	coming	G2064	Mat26:64.23		
 Mat26:64	Mat26:64.t38	word	on	G1909	Mat26:64.24		
-Mat26:64	Mat26:64.t39	word	the	G3588			Mat26:64.03+Mat26:64.13+Mat26:64.15+Mat26:64.20+Mat26:64.25+Mat26:64.27
+Mat26:64	Mat26:64.t39	word	the	G3588	Mat26:64.25		
 Mat26:64	Mat26:64.t40	word	clouds	G3507	Mat26:64.26		
 Mat26:64	Mat26:64.t41	word	of	G3772	Mat26:64.28		
 Mat26:64	Mat26:64.t42	word	heaven.”	G3772	Mat26:64.28		
@@ -1457,7 +1457,7 @@ Mat26:64	Mat26:64.t43	Footnotes	See Psalm 110:1 and Daniel 7:13.
 Mat26:65	Mat26:65.t1	Paragraph Start					
 Mat26:65	Mat26:65.t2	word	At	G5119	Mat26:65.01		
 Mat26:65	Mat26:65.t3	word	this,	G5119	Mat26:65.01		
-Mat26:65	Mat26:65.t4	word	the	G3588			Mat26:65.02+Mat26:65.05+Mat26:65.19
+Mat26:65	Mat26:65.t4	word	the	G3588	Mat26:65.02		
 Mat26:65	Mat26:65.t5	word	high	G749	Mat26:65.03		
 Mat26:65	Mat26:65.t6	word	priest	G749	Mat26:65.03		
 Mat26:65	Mat26:65.t7	word	tore	G1284	Mat26:65.04		
@@ -1480,7 +1480,7 @@ Mat26:65	Mat26:65.t23	word	now	G3568	Mat26:65.17
 Mat26:65	Mat26:65.t24	word	you	G191	Mat26:65.18		
 Mat26:65	Mat26:65.t25	word	have	G191	Mat26:65.18		
 Mat26:65	Mat26:65.t26	word	heard	G191	Mat26:65.18		
-Mat26:65	Mat26:65.t27	word	the	G3588			Mat26:65.02+Mat26:65.05+Mat26:65.19
+Mat26:65	Mat26:65.t27	word	the	G3588	Mat26:65.19		
 Mat26:65	Mat26:65.t28	word	blasphemy.	G988	Mat26:65.20		
 Mat26:66	Mat26:66.t1	word	What	G5101	Mat26:66.01		
 Mat26:66	Mat26:66.t2	word	{do}	G4771	None		
@@ -1524,7 +1524,7 @@ Mat26:69	Mat26:69.t6	word	was	G2521	Mat26:69.04
 Mat26:69	Mat26:69.t7	word	sitting	G2521	Mat26:69.04		
 Mat26:69	Mat26:69.t8	word	out	G1854	Mat26:69.05		
 Mat26:69	Mat26:69.t9	word	in	G1722	Mat26:69.06		
-Mat26:69	Mat26:69.t10	word	the	G3588			Mat26:69.01+Mat26:69.07+Mat26:69.20
+Mat26:69	Mat26:69.t10	word	the	G3588	Mat26:69.07		
 Mat26:69	Mat26:69.t11	word	courtyard,	G833	Mat26:69.08		
 Mat26:69	Mat26:69.t12	word	and	G2532	Mat26:69.09		
 Mat26:69	Mat26:69.t13	word	a	G1520			Mat26:69.01+Mat26:69.07+Mat26:69.20
@@ -1539,7 +1539,7 @@ Mat26:69	Mat26:69.t21	word	also	G2532	Mat26:69.15
 Mat26:69	Mat26:69.t22	word	were	G1510	Mat26:69.17		
 Mat26:69	Mat26:69.t23	word	with	G3326	Mat26:69.18		
 Mat26:69	Mat26:69.t24	word	Jesus	G2424	Mat26:69.19		
-Mat26:69	Mat26:69.t25	word	the	G3588			Mat26:69.01+Mat26:69.07+Mat26:69.20
+Mat26:69	Mat26:69.t25	word	the	G3588	Mat26:69.20		
 Mat26:69	Mat26:69.t26	word	Galilean,”	G1057	Mat26:69.21		
 Mat26:69	Mat26:69.t27	word	she	G3004	Mat26:69.14		
 Mat26:69	Mat26:69.t28	word	said.	G3004	Mat26:69.14		
@@ -1567,7 +1567,7 @@ Mat26:71	Mat26:71.t4	word	had	G1831	Mat26:71.01
 Mat26:71	Mat26:71.t5	word	gone	G1831	Mat26:71.01		
 Mat26:71	Mat26:71.t6	word	out	G1831	Mat26:71.01		
 Mat26:71	Mat26:71.t7	word	to	G1519	Mat26:71.04		
-Mat26:71	Mat26:71.t8	word	the	G3588			Mat26:71.05+Mat26:71.12+Mat26:71.19
+Mat26:71	Mat26:71.t8	word	the	G3588	Mat26:71.05		
 Mat26:71	Mat26:71.t9	word	gateway,	G4440	Mat26:71.06		
 Mat26:71	Mat26:71.t10	word	another	G243	Mat26:71.09		
 Mat26:71	Mat26:71.t11	word	[servant	G243	None		
@@ -1600,7 +1600,7 @@ Mat26:72	Mat26:72.t10	word	“I	G1492	Mat26:72.08
 Mat26:72	Mat26:72.t11	word	do	G1492	Mat26:72.08		
 Mat26:72	Mat26:72.t12	word	not	G1492	Mat26:72.07		
 Mat26:72	Mat26:72.t13	word	know	G1492	Mat26:72.08		
-Mat26:72	Mat26:72.t14	word	the	G3588			Mat26:72.09
+Mat26:72	Mat26:72.t14	word	the	G3588	Mat26:72.09		
 Mat26:72	Mat26:72.t15	word	man!”	G444	Mat26:72.10		
 Mat26:73	Mat26:73.t1	Paragraph Start					
 Mat26:73	Mat26:73.t2	word	After	G3326	Mat26:73.01		
@@ -1643,7 +1643,7 @@ Mat26:74	Mat26:74.t12	word	“I	G1492	Mat26:74.08
 Mat26:74	Mat26:74.t13	word	do	G1492	Mat26:74.08		
 Mat26:74	Mat26:74.t14	word	not	G1492	Mat26:74.07		
 Mat26:74	Mat26:74.t15	word	know	G1492	Mat26:74.08		
-Mat26:74	Mat26:74.t16	word	the	G3588			Mat26:74.09
+Mat26:74	Mat26:74.t16	word	the	G3588	Mat26:74.09		
 Mat26:74	Mat26:74.t17	word	man!”	G444	Mat26:74.10		
 Mat26:74	Mat26:74.t18	Paragraph Start					
 Mat26:74	Mat26:74.t19	word	And	G2532	Mat26:74.11		
@@ -1655,7 +1655,7 @@ Mat26:75	Mat26:75.t1	Paragraph Start
 Mat26:75	Mat26:75.t2	word	Then	G2532	Mat26:75.01		
 Mat26:75	Mat26:75.t3	word	Peter	G4074	Mat26:75.04		
 Mat26:75	Mat26:75.t4	word	remembered	G3403	Mat26:75.02		
-Mat26:75	Mat26:75.t5	word	the	G3588			Mat26:75.03+Mat26:75.05+Mat26:75.07
+Mat26:75	Mat26:75.t5	word	the	G3588	Mat26:75.05		
 Mat26:75	Mat26:75.t6	word	word	G4487	Mat26:75.06		
 Mat26:75	Mat26:75.t7	word	[that]	G4487	None		
 Mat26:75	Mat26:75.t8	word	Jesus	G2424	Mat26:75.08		

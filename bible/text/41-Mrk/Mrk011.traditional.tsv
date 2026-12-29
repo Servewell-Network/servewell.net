@@ -13,7 +13,7 @@ Mrk11:1	Mrk11:1.t11	word	Bethphage	G967	Mrk11:1.07
 Mrk11:1	Mrk11:1.t12	word	and	G2532	Mrk11:1.08		
 Mrk11:1	Mrk11:1.t13	word	Bethany	G963	Mrk11:1.09		
 Mrk11:1	Mrk11:1.t14	word	at	G4314	Mrk11:1.10		
-Mrk11:1	Mrk11:1.t15	word	the	G3588			Mrk11:1.11+Mrk11:1.13+Mrk11:1.17
+Mrk11:1	Mrk11:1.t15	word	the	G3588	Mrk11:1.11		
 Mrk11:1	Mrk11:1.t16	word	Mount	G3735	Mrk11:1.12		
 Mrk11:1	Mrk11:1.t17	word	of	G1636	Mrk11:1.14		
 Mrk11:1	Mrk11:1.t18	word	Olives,	G1636	Mrk11:1.14		
@@ -31,7 +31,7 @@ Mrk11:2	Mrk11:2.t4	word	them,	G846	Mrk11:2.03
 Mrk11:2	Mrk11:2.t5	Paragraph Start					
 Mrk11:2	Mrk11:2.t6	word	“Go	G5217	Mrk11:2.04		
 Mrk11:2	Mrk11:2.t7	word	into	G1519	Mrk11:2.05		
-Mrk11:2	Mrk11:2.t8	word	the	G3588			Mrk11:2.06+Mrk11:2.08
+Mrk11:2	Mrk11:2.t8	word	the	G3588	Mrk11:2.06		
 Mrk11:2	Mrk11:2.t9	word	village	G2968	Mrk11:2.07		
 Mrk11:2	Mrk11:2.t10	word	ahead	G2713	Mrk11:2.09		
 Mrk11:2	Mrk11:2.t11	word	of	G2713	Mrk11:2.09		
@@ -73,7 +73,7 @@ Mrk11:3	Mrk11:3.t7	word	doing	G4160	Mrk11:3.07
 Mrk11:3	Mrk11:3.t8	word	this?’	G3778	Mrk11:3.08		
 Mrk11:3	Mrk11:3.t9	word	tell	G2036	Mrk11:3.09		
 Mrk11:3	Mrk11:3.t10	word	[him],	G2036	None		
-Mrk11:3	Mrk11:3.t11	word	‘The	G3588			Mrk11:3.11
+Mrk11:3	Mrk11:3.t11	word	‘The	G3588	Mrk11:3.11		
 Mrk11:3	Mrk11:3.t12	word	Lord	G2962	Mrk11:3.12		
 Mrk11:3	Mrk11:3.t13	word	needs	G5532	Mrk11:3.14		
 Mrk11:3	Mrk11:3.t14	word	it	G846	Mrk11:3.13		
@@ -93,7 +93,7 @@ Mrk11:4	Mrk11:4.t7	word	[the]	G4454	None
 Mrk11:4	Mrk11:4.t8	word	colt	G4454	Mrk11:4.07		
 Mrk11:4	Mrk11:4.t9	word	outside	G1854	Mrk11:4.12		
 Mrk11:4	Mrk11:4.t10	word	in	G1909	Mrk11:4.13		
-Mrk11:4	Mrk11:4.t11	word	the	G3588			Mrk11:4.06+Mrk11:4.10+Mrk11:4.14
+Mrk11:4	Mrk11:4.t11	word	the	G3588	Mrk11:4.14		
 Mrk11:4	Mrk11:4.t12	word	street,	G296	Mrk11:4.15		
 Mrk11:4	Mrk11:4.t13	word	tied	G1210	Mrk11:4.08		
 Mrk11:4	Mrk11:4.t14	word	at	G4314	Mrk11:4.09		
@@ -113,7 +113,7 @@ Mrk11:5	Mrk11:5.t8	word	“Why	G5101	Mrk11:5.08
 Mrk11:5	Mrk11:5.t9	word	are	G4160	Mrk11:5.09		
 Mrk11:5	Mrk11:5.t10	word	you	G4160	Mrk11:5.09		
 Mrk11:5	Mrk11:5.t11	word	untying	G3089	Mrk11:5.10		
-Mrk11:5	Mrk11:5.t12	word	the	G3588			Mrk11:5.03+Mrk11:5.11
+Mrk11:5	Mrk11:5.t12	word	the	G3588	Mrk11:5.11		
 Mrk11:5	Mrk11:5.t13	word	colt?”	G4454	Mrk11:5.12		
 Mrk11:6	Mrk11:6.t1	Paragraph Start					
 Mrk11:6	Mrk11:6.t2	word	[The	G2036	None		
@@ -133,7 +133,7 @@ Mrk11:6	Mrk11:6.t15	word	permission.	G863	Mrk11:6.10
 Mrk11:7	Mrk11:7.t1	word	Then	G2532	Mrk11:7.01		
 Mrk11:7	Mrk11:7.t2	word	they	G5342	Mrk11:7.02		
 Mrk11:7	Mrk11:7.t3	word	led	G5342	Mrk11:7.02		
-Mrk11:7	Mrk11:7.t4	word	the	G3588			Mrk11:7.03+Mrk11:7.06+Mrk11:7.11
+Mrk11:7	Mrk11:7.t4	word	the	G3588	Mrk11:7.03		
 Mrk11:7	Mrk11:7.t5	word	colt	G4454	Mrk11:7.04		
 Mrk11:7	Mrk11:7.t6	word	to	G4314	Mrk11:7.05		
 Mrk11:7	Mrk11:7.t7	word	Jesus	G2424	Mrk11:7.07		
@@ -157,7 +157,7 @@ Mrk11:8	Mrk11:8.t6	word	spread	G4766	Mrk11:8.07
 Mrk11:8	Mrk11:8.t7	word	their	G846	Mrk11:8.06		
 Mrk11:8	Mrk11:8.t8	word	cloaks	G2440	Mrk11:8.05		
 Mrk11:8	Mrk11:8.t9	word	on	G1519	Mrk11:8.08		
-Mrk11:8	Mrk11:8.t10	word	the	G3588			Mrk11:8.04+Mrk11:8.09+Mrk11:8.16+Mrk11:8.21
+Mrk11:8	Mrk11:8.t10	word	the	G3588	Mrk11:8.09		
 Mrk11:8	Mrk11:8.t11	word	road,	G3598	Mrk11:8.10		
 Mrk11:8	Mrk11:8.t12	word	while	G1161	Mrk11:8.12		
 Mrk11:8	Mrk11:8.t13	word	others	G243	Mrk11:8.11		
@@ -167,9 +167,9 @@ Mrk11:8	Mrk11:8.t16	word	they	G2875	Mrk11:8.14
 Mrk11:8	Mrk11:8.t17	word	had	G2875	Mrk11:8.14		
 Mrk11:8	Mrk11:8.t18	word	cut	G2875	Mrk11:8.14		
 Mrk11:8	Mrk11:8.t19	word	from	G1537	Mrk11:8.15		
-Mrk11:8	Mrk11:8.t20	word	the	G3588			Mrk11:8.04+Mrk11:8.09+Mrk11:8.16+Mrk11:8.21
+Mrk11:8	Mrk11:8.t20	word	the	G3588	Mrk11:8.16		
 Mrk11:8	Mrk11:8.t21	word	fields.	G68	Mrk11:8.17		
-Mrk11:9	Mrk11:9.t1	word	The	G3588			Mrk11:9.02+Mrk11:9.05+Mrk11:9.11
+Mrk11:9	Mrk11:9.t1	word	The	G3588	Mrk11:9.02		
 Mrk11:9	Mrk11:9.t2	word	[ones	G3588	None		
 Mrk11:9	Mrk11:9.t3	word	who]	G3588	None		
 Mrk11:9	Mrk11:9.t4	word	went	G4254	Mrk11:9.03		
@@ -199,7 +199,7 @@ Mrk11:9	Mrk11:9.t27	Footnotes	Psalm 118:26
 Mrk11:10	Mrk11:10.t1	Paragraph Start					
 Mrk11:10	Mrk11:10.t2	word	“Blessed	G2127	Mrk11:10.01		
 Mrk11:10	Mrk11:10.t3	word	[is]	G3588	None		
-Mrk11:10	Mrk11:10.t4	word	the	G3588			Mrk11:10.02+Mrk11:10.08+Mrk11:10.14
+Mrk11:10	Mrk11:10.t4	word	the	G3588	Mrk11:10.02		
 Mrk11:10	Mrk11:10.t5	word	coming	G2064	Mrk11:10.03		
 Mrk11:10	Mrk11:10.t6	word	kingdom	G932	Mrk11:10.04		
 Mrk11:10	Mrk11:10.t7	word	of	G1473	Mrk11:10.07		
@@ -209,7 +209,7 @@ Mrk11:10	Mrk11:10.t10	word	David!”	G1138	Mrk11:10.11
 Mrk11:10	Mrk11:10.t11	Paragraph Start					
 Mrk11:10	Mrk11:10.t12	word	“Hosanna	G5614	Mrk11:10.12		
 Mrk11:10	Mrk11:10.t13	word	in	G1722	Mrk11:10.13		
-Mrk11:10	Mrk11:10.t14	word	the	G3588			Mrk11:10.02+Mrk11:10.08+Mrk11:10.14
+Mrk11:10	Mrk11:10.t14	word	the	G3588	Mrk11:10.14		
 Mrk11:10	Mrk11:10.t15	word	highest!”	G5310	Mrk11:10.15		
 Mrk11:10	Mrk11:10.t16	Footnotes	Or <i>“Hosanna in the highest heaven!”</i> See Psalm 118:25 and Psalm 148:1.				
 Mrk11:11	Mrk11:11.t1	Paragraph Start					
@@ -220,7 +220,7 @@ Mrk11:11	Mrk11:11.t5	word	Jerusalem	G2414	Mrk11:11.04
 Mrk11:11	Mrk11:11.t6	word	[and	G1519	None		
 Mrk11:11	Mrk11:11.t7	word	went]	G1519	None		
 Mrk11:11	Mrk11:11.t8	word	into	G1519	Mrk11:11.08		
-Mrk11:11	Mrk11:11.t9	word	the	G3588			Mrk11:11.05+Mrk11:11.09+Mrk11:11.17+Mrk11:11.23
+Mrk11:11	Mrk11:11.t9	word	the	G3588	Mrk11:11.09		
 Mrk11:11	Mrk11:11.t10	word	temple	G2411	Mrk11:11.10		
 Mrk11:11	Mrk11:11.t11	word	[courts].	G2411	None		
 Mrk11:11	Mrk11:11.t12	Footnotes	Literally <i>the temple</i>; also in verses 15, 16, and 27				
@@ -241,12 +241,12 @@ Mrk11:11	Mrk11:11.t26	word	out	G1831	Mrk11:11.19
 Mrk11:11	Mrk11:11.t27	word	to	G1519	Mrk11:11.20		
 Mrk11:11	Mrk11:11.t28	word	Bethany	G963	Mrk11:11.21		
 Mrk11:11	Mrk11:11.t29	word	with	G3326	Mrk11:11.22		
-Mrk11:11	Mrk11:11.t30	word	the	G3588			Mrk11:11.05+Mrk11:11.09+Mrk11:11.17+Mrk11:11.23
+Mrk11:11	Mrk11:11.t30	word	the	G3588	Mrk11:11.23		
 Mrk11:11	Mrk11:11.t31	word	Twelve.	G1427	Mrk11:11.24		
 Mrk11:12	Mrk11:12.t1	Heading	Jesus Curses the Fig Tree				
 Mrk11:12	Mrk11:12.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../matthew/21.htm#18|>Matthew 21:18–22</a>; <a href =|../mark/11.htm#20|>Mark 11:20–25</a>)</span>				
 Mrk11:12	Mrk11:12.t3	Paragraph Start					
-Mrk11:12	Mrk11:12.t4	word	The	G3588			Mrk11:12.02
+Mrk11:12	Mrk11:12.t4	word	The	G3588	Mrk11:12.02		
 Mrk11:12	Mrk11:12.t5	word	next	G1887	Mrk11:12.03		
 Mrk11:12	Mrk11:12.t6	word	day,	G1887	Mrk11:12.03		
 Mrk11:12	Mrk11:12.t7	word	[when]	G846	None		
@@ -330,7 +330,7 @@ Mrk11:15	Mrk11:15.t7	word	in	G1519	Mrk11:15.03
 Mrk11:15	Mrk11:15.t8	word	Jerusalem,	G2414	Mrk11:15.04		
 Mrk11:15	Mrk11:15.t9	word	[Jesus]	G1525	None		
 Mrk11:15	Mrk11:15.t10	word	entered	G1525	Mrk11:15.06		
-Mrk11:15	Mrk11:15.t11	word	the	G3588			Mrk11:15.07+Mrk11:15.10+Mrk11:15.14+Mrk11:15.17+Mrk11:15.20+Mrk11:15.23+Mrk11:15.25+Mrk11:15.28+Mrk11:15.30+Mrk11:15.32
+Mrk11:15	Mrk11:15.t11	word	the	G3588	Mrk11:15.10		
 Mrk11:15	Mrk11:15.t12	word	temple	G2411	Mrk11:15.11		
 Mrk11:15	Mrk11:15.t13	word	[courts]	G2411	None		
 Mrk11:15	Mrk11:15.t14	word	[and]	G756	None		
@@ -347,14 +347,14 @@ Mrk11:15	Mrk11:15.t24	word	selling	G4453	Mrk11:15.15
 Mrk11:15	Mrk11:15.t25	word	[there].	G2411	None		
 Mrk11:15	Mrk11:15.t26	word	He	G2690	Mrk11:15.34		
 Mrk11:15	Mrk11:15.t27	word	overturned	G2690	Mrk11:15.34		
-Mrk11:15	Mrk11:15.t28	word	the	G3588			Mrk11:15.07+Mrk11:15.10+Mrk11:15.14+Mrk11:15.17+Mrk11:15.20+Mrk11:15.23+Mrk11:15.25+Mrk11:15.28+Mrk11:15.30+Mrk11:15.32
+Mrk11:15	Mrk11:15.t28	word	the	G3588	Mrk11:15.23		
 Mrk11:15	Mrk11:15.t29	word	tables	G5132	Mrk11:15.24		
 Mrk11:15	Mrk11:15.t30	word	of	G3588	Mrk11:15.23		
-Mrk11:15	Mrk11:15.t31	word	the	G3588			Mrk11:15.07+Mrk11:15.10+Mrk11:15.14+Mrk11:15.17+Mrk11:15.20+Mrk11:15.23+Mrk11:15.25+Mrk11:15.28+Mrk11:15.30+Mrk11:15.32
+Mrk11:15	Mrk11:15.t31	word	the	G3588	Mrk11:15.25		
 Mrk11:15	Mrk11:15.t32	word	money	G2855	Mrk11:15.26		
 Mrk11:15	Mrk11:15.t33	word	changers	G2855	Mrk11:15.26		
 Mrk11:15	Mrk11:15.t34	word	and	G2532	Mrk11:15.27		
-Mrk11:15	Mrk11:15.t35	word	the	G3588			Mrk11:15.07+Mrk11:15.10+Mrk11:15.14+Mrk11:15.17+Mrk11:15.20+Mrk11:15.23+Mrk11:15.25+Mrk11:15.28+Mrk11:15.30+Mrk11:15.32
+Mrk11:15	Mrk11:15.t35	word	the	G3588	Mrk11:15.28		
 Mrk11:15	Mrk11:15.t36	word	seats	G2515	Mrk11:15.29		
 Mrk11:15	Mrk11:15.t37	word	of	G3588	Mrk11:15.28		
 Mrk11:15	Mrk11:15.t38	word	those	G3588	Mrk11:15.28		
@@ -370,7 +370,7 @@ Mrk11:16	Mrk11:16.t7	word	to	G1308	Mrk11:16.06
 Mrk11:16	Mrk11:16.t8	word	carry	G1308	Mrk11:16.06		
 Mrk11:16	Mrk11:16.t9	word	merchandise	G4632	Mrk11:16.07		
 Mrk11:16	Mrk11:16.t10	word	through	G1223	Mrk11:16.08		
-Mrk11:16	Mrk11:16.t11	word	the	G3588			Mrk11:16.09
+Mrk11:16	Mrk11:16.t11	word	the	G3588	Mrk11:16.09		
 Mrk11:16	Mrk11:16.t12	word	temple	G2411	Mrk11:16.10		
 Mrk11:16	Mrk11:16.t13	word	[courts].	G2411	None		
 Mrk11:17	Mrk11:17.t1	word	Then	G2532	Mrk11:17.01		
@@ -398,7 +398,7 @@ Mrk11:17	Mrk11:17.t22	word	of	G4335	Mrk11:17.13
 Mrk11:17	Mrk11:17.t23	word	prayer	G4335	Mrk11:17.13		
 Mrk11:17	Mrk11:17.t24	word	for	G3956	Mrk11:17.15		
 Mrk11:17	Mrk11:17.t25	word	all	G3956	Mrk11:17.15		
-Mrk11:17	Mrk11:17.t26	word	the	G3588			Mrk11:17.09+Mrk11:17.16
+Mrk11:17	Mrk11:17.t26	word	the	G3588	Mrk11:17.16		
 Mrk11:17	Mrk11:17.t27	word	nations’	G1484	Mrk11:17.17		
 Mrk11:17	Mrk11:17.t28	Footnotes	Isaiah 56:7				
 Mrk11:17	Mrk11:17.t29	End Text	?				
@@ -415,7 +415,7 @@ Mrk11:17	Mrk11:17.t39	Footnotes	Jeremiah 7:11
 Mrk11:17	Mrk11:17.t40	End Text	</span>				
 Mrk11:18	Mrk11:18.t1	Paragraph Start					
 Mrk11:18	Mrk11:18.t2	word	When	G2532	Mrk11:18.01		
-Mrk11:18	Mrk11:18.t3	word	the	G3588			Mrk11:18.03+Mrk11:18.06+Mrk11:18.18+Mrk11:18.22
+Mrk11:18	Mrk11:18.t3	word	the	G3588	Mrk11:18.03		
 Mrk11:18	Mrk11:18.t4	word	chief	G749	Mrk11:18.04		
 Mrk11:18	Mrk11:18.t5	word	priests	G749	Mrk11:18.04		
 Mrk11:18	Mrk11:18.t6	word	and	G2532	Mrk11:18.05		
@@ -458,7 +458,7 @@ Mrk11:19	Mrk11:19.t10	word	went	G1607	Mrk11:19.05
 Mrk11:19	Mrk11:19.t11	Footnotes	Literally <i>they went</i>; BYZ and TR <i>He went</i>				
 Mrk11:19	Mrk11:19.t12	word	out	G1854	Mrk11:19.06		
 Mrk11:19	Mrk11:19.t13	word	of	G1854	Mrk11:19.06		
-Mrk11:19	Mrk11:19.t14	word	the	G3588			Mrk11:19.07
+Mrk11:19	Mrk11:19.t14	word	the	G3588	Mrk11:19.07		
 Mrk11:19	Mrk11:19.t15	word	city.	G4172	Mrk11:19.08		
 Mrk11:20	Mrk11:20.t1	Heading	The Withered Fig Tree				
 Mrk11:20	Mrk11:20.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../matthew/21.htm#18|>Matthew 21:18–22</a>; <a href =|../mark/11.htm#12|>Mark 11:12–14</a>)</span>				
@@ -473,7 +473,7 @@ Mrk11:20	Mrk11:20.t10	word	the	G4404			Mrk11:20.05
 Mrk11:20	Mrk11:20.t11	word	morning,	G4404	Mrk11:20.03		
 Mrk11:20	Mrk11:20.t12	word	they	G3708	Mrk11:20.04		
 Mrk11:20	Mrk11:20.t13	word	saw	G3708	Mrk11:20.04		
-Mrk11:20	Mrk11:20.t14	word	the	G3588			Mrk11:20.05
+Mrk11:20	Mrk11:20.t14	word	the	G3588	Mrk11:20.05		
 Mrk11:20	Mrk11:20.t15	word	fig	G4808	Mrk11:20.06		
 Mrk11:20	Mrk11:20.t16	word	tree	G4808	Mrk11:20.06		
 Mrk11:20	Mrk11:20.t17	word	withered	G3583	Mrk11:20.07		
@@ -487,7 +487,7 @@ Mrk11:21	Mrk11:21.t4	word	[and]	G3004	None
 Mrk11:21	Mrk11:21.t5	word	said,	G3004	Mrk11:21.05		
 Mrk11:21	Mrk11:21.t6	word	“Look,	G2400	Mrk11:21.08		
 Mrk11:21	Mrk11:21.t7	word	Rabbi!	G4461	Mrk11:21.07		
-Mrk11:21	Mrk11:21.t8	word	The	G3588			Mrk11:21.03+Mrk11:21.09
+Mrk11:21	Mrk11:21.t8	word	The	G3588	Mrk11:21.09		
 Mrk11:21	Mrk11:21.t9	word	fig	G4808	Mrk11:21.10		
 Mrk11:21	Mrk11:21.t10	word	tree	G4808	Mrk11:21.10		
 Mrk11:21	Mrk11:21.t11	word	You	G2672	Mrk11:21.12		
@@ -522,7 +522,7 @@ Mrk11:23	Mrk11:23.t15	word	up	G142	Mrk11:23.12
 Mrk11:23	Mrk11:23.t16	word	and	G2532	Mrk11:23.13		
 Mrk11:23	Mrk11:23.t17	word	thrown	G906	Mrk11:23.14		
 Mrk11:23	Mrk11:23.t18	word	into	G1519	Mrk11:23.15		
-Mrk11:23	Mrk11:23.t19	word	the	G3588			Mrk11:23.09+Mrk11:23.16+Mrk11:23.22
+Mrk11:23	Mrk11:23.t19	word	the	G3588	Mrk11:23.16		
 Mrk11:23	Mrk11:23.t20	word	sea,’	G2281	Mrk11:23.17		
 Mrk11:23	Mrk11:23.t21	word	and	G2532	Mrk11:23.18		
 Mrk11:23	Mrk11:23.t22	word	has	G1252	Mrk11:23.20		
@@ -605,11 +605,11 @@ Mrk11:27	Mrk11:27.t9	word	[Jesus]	G846	None
 Mrk11:27	Mrk11:27.t10	word	was	G4043	Mrk11:27.10		
 Mrk11:27	Mrk11:27.t11	word	walking	G4043	Mrk11:27.10		
 Mrk11:27	Mrk11:27.t12	word	in	G1722	Mrk11:27.07		
-Mrk11:27	Mrk11:27.t13	word	the	G3588			Mrk11:27.08+Mrk11:27.15+Mrk11:27.18+Mrk11:27.21
+Mrk11:27	Mrk11:27.t13	word	the	G3588	Mrk11:27.08		
 Mrk11:27	Mrk11:27.t14	word	temple	G2411	Mrk11:27.09		
 Mrk11:27	Mrk11:27.t15	word	[courts],	G2411	None		
 Mrk11:27	Mrk11:27.t16	word	[and]	G3588	None		
-Mrk11:27	Mrk11:27.t17	word	the	G3588			Mrk11:27.08+Mrk11:27.15+Mrk11:27.18+Mrk11:27.21
+Mrk11:27	Mrk11:27.t17	word	the	G3588	Mrk11:27.15		
 Mrk11:27	Mrk11:27.t18	word	chief	G749	Mrk11:27.16		
 Mrk11:27	Mrk11:27.t19	word	priests,	G749	Mrk11:27.16		
 Mrk11:27	Mrk11:27.t20	word	scribes,	G1122	Mrk11:27.19		
@@ -633,7 +633,7 @@ Mrk11:28	Mrk11:28.t11	word	“[And]	G2228	None
 Mrk11:28	Mrk11:28.t12	word	who	G5101	Mrk11:28.10		
 Mrk11:28	Mrk11:28.t13	word	gave	G1325	Mrk11:28.12		
 Mrk11:28	Mrk11:28.t14	word	You	G4771	Mrk11:28.08		
-Mrk11:28	Mrk11:28.t15	word	the	G3588			Mrk11:28.13
+Mrk11:28	Mrk11:28.t15	word	the	G3588	Mrk11:28.13		
 Mrk11:28	Mrk11:28.t16	word	authority	G1849	Mrk11:28.14		
 Mrk11:28	Mrk11:28.t17	word	to	G2443	Mrk11:28.03		
 Mrk11:28	Mrk11:28.t18	word	do	G4160	Mrk11:28.18		
@@ -712,7 +712,7 @@ Mrk11:32	Mrk11:32.t7	word	they	G5399	Mrk11:32.06
 Mrk11:32	Mrk11:32.t8	word	were	G5399	Mrk11:32.06		
 Mrk11:32	Mrk11:32.t9	word	afraid	G5399	Mrk11:32.06		
 Mrk11:32	Mrk11:32.t10	word	of	G5399	Mrk11:32.06		
-Mrk11:32	Mrk11:32.t11	word	the	G3588			Mrk11:32.07+Mrk11:32.12
+Mrk11:32	Mrk11:32.t11	word	the	G3588	Mrk11:32.07		
 Mrk11:32	Mrk11:32.t12	word	people,	G3793	Mrk11:32.08		
 Mrk11:32	Mrk11:32.t13	word	for	G1063	Mrk11:32.10		
 Mrk11:32	Mrk11:32.t14	word	they	G537	Mrk11:32.06		

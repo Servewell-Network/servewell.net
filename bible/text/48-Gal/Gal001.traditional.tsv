@@ -33,7 +33,7 @@ Gal1:2	Gal1:2.t5	word	with	G4862	Gal1:2.03
 Gal1:2	Gal1:2.t6	word	me,	G1473	Gal1:2.04		
 Gal1:2	Gal1:2.t7	Paragraph Start					
 Gal1:2	Gal1:2.t8	word	To	G3588	Gal1:2.07		
-Gal1:2	Gal1:2.t9	word	the	G3588			Gal1:2.02+Gal1:2.07+Gal1:2.09
+Gal1:2	Gal1:2.t9	word	the	G3588	Gal1:2.07		
 Gal1:2	Gal1:2.t10	word	churches	G1577	Gal1:2.08		
 Gal1:2	Gal1:2.t11	word	of	G1053	Gal1:2.10		
 Gal1:2	Gal1:2.t12	word	Galatia:	G1053	Gal1:2.10		
@@ -63,13 +63,13 @@ Gal1:4	Gal1:4.t7	word	to	G3704	Gal1:4.08
 Gal1:4	Gal1:4.t8	word	rescue	G1807	Gal1:4.09		
 Gal1:4	Gal1:4.t9	word	us	G1473	Gal1:4.10		
 Gal1:4	Gal1:4.t10	word	from	G1537	Gal1:4.11		
-Gal1:4	Gal1:4.t11	word	the	G3588			Gal1:4.01+Gal1:4.05+Gal1:4.12+Gal1:4.14+Gal1:4.18+Gal1:4.20
+Gal1:4	Gal1:4.t11	word	the	G3588	Gal1:4.14		
 Gal1:4	Gal1:4.t12	word	present	G1764	Gal1:4.15		
 Gal1:4	Gal1:4.t13	word	evil	G4190	Gal1:4.16		
 Gal1:4	Gal1:4.t14	word	age,	G165	Gal1:4.13		
 Gal1:4	Gal1:4.t15	word	according	G2596	Gal1:4.17		
 Gal1:4	Gal1:4.t16	word	to	G2596	Gal1:4.17		
-Gal1:4	Gal1:4.t17	word	the	G3588			Gal1:4.01+Gal1:4.05+Gal1:4.12+Gal1:4.14+Gal1:4.18+Gal1:4.20
+Gal1:4	Gal1:4.t17	word	the	G3588	Gal1:4.18		
 Gal1:4	Gal1:4.t18	word	will	G2307	Gal1:4.19		
 Gal1:4	Gal1:4.t19	word	of	G1473	Gal1:4.24		
 Gal1:4	Gal1:4.t20	word	our	G1473	Gal1:4.24		
@@ -94,7 +94,7 @@ Gal1:6	Gal1:6.t7	word	quickly	G5030	Gal1:6.04
 Gal1:6	Gal1:6.t8	word	you	G3346	Gal1:6.05		
 Gal1:6	Gal1:6.t9	word	are	G3346	Gal1:6.05		
 Gal1:6	Gal1:6.t10	word	deserting	G3346	Gal1:6.05		
-Gal1:6	Gal1:6.t11	word	the	G3588			Gal1:6.07
+Gal1:6	Gal1:6.t11	word	the	G3588	Gal1:6.07		
 Gal1:6	Gal1:6.t12	word	[One	G3588	None		
 Gal1:6	Gal1:6.t13	word	who]	G3588	None		
 Gal1:6	Gal1:6.t14	word	called	G2564	Gal1:6.08		
@@ -127,7 +127,7 @@ Gal1:7	Gal1:7.t13	word	and	G2532	Gal1:7.12
 Gal1:7	Gal1:7.t14	word	trying	G2309	Gal1:7.13		
 Gal1:7	Gal1:7.t15	word	to	G3344	Gal1:7.14		
 Gal1:7	Gal1:7.t16	word	distort	G3344	Gal1:7.14		
-Gal1:7	Gal1:7.t17	word	the	G3588			Gal1:7.09+Gal1:7.15+Gal1:7.17
+Gal1:7	Gal1:7.t17	word	the	G3588	Gal1:7.15		
 Gal1:7	Gal1:7.t18	word	gospel	G2098	Gal1:7.16		
 Gal1:7	Gal1:7.t19	word	of	G5547	Gal1:7.18		
 Gal1:7	Gal1:7.t20	word	Christ.	G5547	Gal1:7.18		
@@ -233,7 +233,7 @@ Gal1:11	Gal1:11.t5	word	to	G1107	Gal1:11.01
 Gal1:11	Gal1:11.t6	word	know,	G1107	Gal1:11.01		
 Gal1:11	Gal1:11.t7	word	brothers,	G80	Gal1:11.04		
 Gal1:11	Gal1:11.t8	word	[that]	G3588	None		
-Gal1:11	Gal1:11.t9	word	the	G3588			Gal1:11.05+Gal1:11.07
+Gal1:11	Gal1:11.t9	word	the	G3588	Gal1:11.05		
 Gal1:11	Gal1:11.t10	word	gospel	G2098	Gal1:11.06		
 Gal1:11	Gal1:11.t11	word	I	G2097	Gal1:11.01		
 Gal1:11	Gal1:11.t12	word	preached	G2097	Gal1:11.08		
@@ -282,7 +282,7 @@ Gal1:13	Gal1:13.t14	word	how	G3754	Gal1:13.10
 Gal1:13	Gal1:13.t15	word	severely	G2596	Gal1:13.11		
 Gal1:13	Gal1:13.t16	word	I	G1377	Gal1:13.13		
 Gal1:13	Gal1:13.t17	word	persecuted	G1377	Gal1:13.13		
-Gal1:13	Gal1:13.t18	word	the	G3588			Gal1:13.03+Gal1:13.08+Gal1:13.14+Gal1:13.16
+Gal1:13	Gal1:13.t18	word	the	G3588	Gal1:13.14		
 Gal1:13	Gal1:13.t19	word	church	G1577	Gal1:13.15		
 Gal1:13	Gal1:13.t20	word	of	G2316	Gal1:13.17		
 Gal1:13	Gal1:13.t21	word	God	G2316	Gal1:13.17		
@@ -344,7 +344,7 @@ Gal1:16	Gal1:16.t10	word	might	G2097	Gal1:16.08
 Gal1:16	Gal1:16.t11	word	preach	G2097	Gal1:16.08		
 Gal1:16	Gal1:16.t12	word	Him	G846	Gal1:16.09		
 Gal1:16	Gal1:16.t13	word	among	G1722	Gal1:16.10		
-Gal1:16	Gal1:16.t14	word	the	G3588			Gal1:16.02+Gal1:16.11
+Gal1:16	Gal1:16.t14	word	the	G3588	Gal1:16.11		
 Gal1:16	Gal1:16.t15	word	Gentiles,	G1484	Gal1:16.12		
 Gal1:16	Gal1:16.t16	word	I	G4323	Gal1:16.15		
 Gal1:16	Gal1:16.t17	word	did	G4323	Gal1:16.15		
@@ -413,7 +413,7 @@ Gal1:19	Gal1:19.t7	word	other	G2087	Gal1:19.01
 Gal1:19	Gal1:19.t8	word	apostles	G652	Gal1:19.04		
 Gal1:19	Gal1:19.t9	word	except	G1487	Gal1:19.08		
 Gal1:19	Gal1:19.t10	word	James,	G2385	Gal1:19.09		
-Gal1:19	Gal1:19.t11	word	the	G3588			Gal1:19.03+Gal1:19.10+Gal1:19.12
+Gal1:19	Gal1:19.t11	word	the	G3588	Gal1:19.12		
 Gal1:19	Gal1:19.t12	word	Lord’s	G2962	Gal1:19.13		
 Gal1:19	Gal1:19.t13	word	brother.	G80	Gal1:19.11		
 Gal1:20	Gal1:20.t1	word	I	G2400	Gal1:20.03		
@@ -436,7 +436,7 @@ Gal1:21	Gal1:21.t2	word	Later	G1899	Gal1:21.01
 Gal1:21	Gal1:21.t3	word	I	G2064	Gal1:21.02		
 Gal1:21	Gal1:21.t4	word	went	G2064	Gal1:21.02		
 Gal1:21	Gal1:21.t5	word	to	G1519	Gal1:21.03		
-Gal1:21	Gal1:21.t6	word	the	G3588			Gal1:21.04+Gal1:21.06+Gal1:21.09
+Gal1:21	Gal1:21.t6	word	the	G3588	Gal1:21.04		
 Gal1:21	Gal1:21.t7	word	regions	G2824	Gal1:21.05		
 Gal1:21	Gal1:21.t8	word	of	G4947	Gal1:21.07		
 Gal1:21	Gal1:21.t9	word	Syria	G4947	Gal1:21.07		
@@ -448,7 +448,7 @@ Gal1:22	Gal1:22.t3	word	personally	G4383	Gal1:22.05
 Gal1:22	Gal1:22.t4	word	unknown,	G50	Gal1:22.03		
 Gal1:22	Gal1:22.t5	word	however,	G1161	Gal1:22.02		
 Gal1:22	Gal1:22.t6	word	to	G3588	Gal1:22.06		
-Gal1:22	Gal1:22.t7	word	the	G3588			Gal1:22.04+Gal1:22.06+Gal1:22.08+Gal1:22.10
+Gal1:22	Gal1:22.t7	word	the	G3588	Gal1:22.06		
 Gal1:22	Gal1:22.t8	word	churches	G1577	Gal1:22.07		
 Gal1:22	Gal1:22.t9	word	of	G2449	Gal1:22.09		
 Gal1:22	Gal1:22.t10	word	Judea	G2449	Gal1:22.09		
@@ -470,7 +470,7 @@ Gal1:23	Gal1:23.t11	word	us	G1473	Gal1:23.08
 Gal1:23	Gal1:23.t12	word	{is}	G3568	None		
 Gal1:23	Gal1:23.t13	word	now	G3568	Gal1:23.10		
 Gal1:23	Gal1:23.t14	word	preaching	G2097	Gal1:23.11		
-Gal1:23	Gal1:23.t15	word	the	G3588			Gal1:23.06+Gal1:23.12
+Gal1:23	Gal1:23.t15	word	the	G3588	Gal1:23.12		
 Gal1:23	Gal1:23.t16	word	faith	G4102	Gal1:23.13		
 Gal1:23	Gal1:23.t17	word	{he}	G4218	None		
 Gal1:23	Gal1:23.t18	word	once	G4218	Gal1:23.15		

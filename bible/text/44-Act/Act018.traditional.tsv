@@ -37,7 +37,7 @@ Act18:2	Act18:2.t23	word	Claudius	G2804	Act18:2.22
 Act18:2	Act18:2.t24	word	had	G1299	Act18:2.21		
 Act18:2	Act18:2.t25	word	ordered	G1299	Act18:2.21		
 Act18:2	Act18:2.t26	word	all	G3956	Act18:2.24		
-Act18:2	Act18:2.t27	word	the	G3588			Act18:2.08+Act18:2.13+Act18:2.20+Act18:2.25+Act18:2.28
+Act18:2	Act18:2.t27	word	the	G3588	Act18:2.25		
 Act18:2	Act18:2.t28	word	Jews	G2453	Act18:2.26		
 Act18:2	Act18:2.t29	word	to	G5563	Act18:2.23		
 Act18:2	Act18:2.t30	word	leave	G5563	Act18:2.23		
@@ -70,7 +70,7 @@ Act18:4	Act18:4.t3	word	Sabbath	G4521	Act18:4.08
 Act18:4	Act18:4.t4	word	he	G1256	Act18:4.01		
 Act18:4	Act18:4.t5	word	reasoned	G1256	Act18:4.01		
 Act18:4	Act18:4.t6	word	in	G1722	Act18:4.03		
-Act18:4	Act18:4.t7	word	the	G3588			Act18:4.04
+Act18:4	Act18:4.t7	word	the	G3588	Act18:4.04		
 Act18:4	Act18:4.t8	word	synagogue,	G4864	Act18:4.05		
 Act18:4	Act18:4.t9	word	trying	G3982	Act18:4.09		
 Act18:4	Act18:4.t10	word	to	G3982	Act18:4.09		
@@ -93,16 +93,16 @@ Act18:5	Act18:5.t11	word	devoted	G4912	Act18:5.13
 Act18:5	Act18:5.t12	word	himself	G4912	Act18:5.13		
 Act18:5	Act18:5.t13	word	fully	G4912	Act18:5.13		
 Act18:5	Act18:5.t14	word	to	G3588	Act18:5.21		
-Act18:5	Act18:5.t15	word	the	G3588			Act18:5.05+Act18:5.07+Act18:5.11+Act18:5.14+Act18:5.16+Act18:5.19+Act18:5.22
+Act18:5	Act18:5.t15	word	the	G3588	Act18:5.14		
 Act18:5	Act18:5.t16	word	word,	G3056	Act18:5.15		
 Act18:5	Act18:5.t17	word	testifying	G1263	Act18:5.18		
 Act18:5	Act18:5.t18	word	to	G3588	Act18:5.21		
-Act18:5	Act18:5.t19	word	the	G3588			Act18:5.05+Act18:5.07+Act18:5.11+Act18:5.14+Act18:5.16+Act18:5.19+Act18:5.22
+Act18:5	Act18:5.t19	word	the	G3588	Act18:5.19		
 Act18:5	Act18:5.t20	word	Jews	G2453	Act18:5.20		
 Act18:5	Act18:5.t21	word	[that]	G2424	None		
 Act18:5	Act18:5.t22	word	Jesus	G2424	Act18:5.24		
 Act18:5	Act18:5.t23	word	is	G1510	Act18:5.20		
-Act18:5	Act18:5.t24	word	the	G3588			Act18:5.05+Act18:5.07+Act18:5.11+Act18:5.14+Act18:5.16+Act18:5.19+Act18:5.22
+Act18:5	Act18:5.t24	word	the	G3588	Act18:5.22		
 Act18:5	Act18:5.t25	word	Christ.	G5547	Act18:5.23		
 Act18:6	Act18:6.t1	word	But	G1161	Act18:6.02		
 Act18:6	Act18:6.t2	word	[when]	G1161	None		
@@ -138,13 +138,13 @@ Act18:6	Act18:6.t31	word	I	G4198	Act18:6.27
 Act18:6	Act18:6.t32	word	will	G4198	Act18:6.27		
 Act18:6	Act18:6.t33	word	go	G4198	Act18:6.27		
 Act18:6	Act18:6.t34	word	to	G1519	Act18:6.24		
-Act18:6	Act18:6.t35	word	the	G3588			Act18:6.07+Act18:6.12+Act18:6.16+Act18:6.22+Act18:6.25
+Act18:6	Act18:6.t35	word	the	G3588	Act18:6.25		
 Act18:6	Act18:6.t36	word	Gentiles.”	G1484	Act18:6.26		
 Act18:7	Act18:7.t1	Paragraph Start					
 Act18:7	Act18:7.t2	word	[So]	G2532	None		
 Act18:7	Act18:7.t3	word	[Paul]	G3327	None		
 Act18:7	Act18:7.t4	word	left	G3327	Act18:7.02		
-Act18:7	Act18:7.t5	word	the	G3588			Act18:7.12+Act18:7.15+Act18:7.19
+Act18:7	Act18:7.t5	word	the	G3588	Act18:7.19		
 Act18:7	Act18:7.t6	word	synagogue	G4864	Act18:7.20		
 Act18:7	Act18:7.t7	word	[and]	G1525	None		
 Act18:7	Act18:7.t8	word	went	G1525	Act18:7.04		
@@ -162,7 +162,7 @@ Act18:7	Act18:7.t19	word	worshiper	G4576	Act18:7.11
 Act18:7	Act18:7.t20	word	of	G2316	Act18:7.13		
 Act18:7	Act18:7.t21	word	God.	G2316	Act18:7.13		
 Act18:8	Act18:8.t1	word	Crispus,	G2921	Act18:8.01		
-Act18:8	Act18:8.t2	word	the	G3588			Act18:8.03+Act18:8.06+Act18:8.10+Act18:8.15
+Act18:8	Act18:8.t2	word	the	G3588	Act18:8.03		
 Act18:8	Act18:8.t3	word	synagogue	G752	Act18:8.04		
 Act18:8	Act18:8.t4	word	leader,	G752	Act18:8.04		
 Act18:8	Act18:8.t5	word	and	G4862	Act18:8.13		
@@ -171,12 +171,12 @@ Act18:8	Act18:8.t7	word	whole	G3650	Act18:8.09
 Act18:8	Act18:8.t8	word	household	G3624	Act18:8.11		
 Act18:8	Act18:8.t9	word	believed	G4100	Act18:8.05		
 Act18:8	Act18:8.t10	word	in	G3588	Act18:8.06		
-Act18:8	Act18:8.t11	word	the	G3588			Act18:8.03+Act18:8.06+Act18:8.10+Act18:8.15
+Act18:8	Act18:8.t11	word	the	G3588	Act18:8.06		
 Act18:8	Act18:8.t12	word	Lord.	G2962	Act18:8.07		
 Act18:8	Act18:8.t13	word	And	G2532	Act18:8.19		
 Act18:8	Act18:8.t14	word	many	G4183	Act18:8.14		
 Act18:8	Act18:8.t15	word	of	G3588	Act18:8.15		
-Act18:8	Act18:8.t16	word	the	G3588			Act18:8.03+Act18:8.06+Act18:8.10+Act18:8.15
+Act18:8	Act18:8.t16	word	the	G3588	Act18:8.15		
 Act18:8	Act18:8.t17	word	Corinthians	G2881	Act18:8.16		
 Act18:8	Act18:8.t18	word	who	G191	Act18:8.17		
 Act18:8	Act18:8.t19	word	heard	G191	Act18:8.17		
@@ -189,7 +189,7 @@ Act18:8	Act18:8.t25	word	baptized.	G907	Act18:8.20
 Act18:9	Act18:9.t1	Paragraph Start					
 Act18:9	Act18:9.t2	word	One	G1161	Act18:9.02		
 Act18:9	Act18:9.t3	word	night	G3571	Act18:9.06		
-Act18:9	Act18:9.t4	word	the	G3588			Act18:9.03+Act18:9.09
+Act18:9	Act18:9.t4	word	the	G3588	Act18:9.03		
 Act18:9	Act18:9.t5	word	Lord	G2962	Act18:9.04		
 Act18:9	Act18:9.t6	word	spoke	G2036	Act18:9.01		
 Act18:9	Act18:9.t7	word	to	G3972	Act18:9.10		
@@ -242,7 +242,7 @@ Act18:11	Act18:11.t7	word	and	G2532	Act18:11.04
 Act18:11	Act18:11.t8	word	[a	G1803	None		
 Act18:11	Act18:11.t9	word	half],	G1803	None		
 Act18:11	Act18:11.t10	word	teaching	G1321	Act18:11.07		
-Act18:11	Act18:11.t11	word	the	G3588			Act18:11.10+Act18:11.12
+Act18:11	Act18:11.t11	word	the	G3588	Act18:11.10		
 Act18:11	Act18:11.t12	word	word	G3056	Act18:11.11		
 Act18:11	Act18:11.t13	word	of	G2316	Act18:11.13		
 Act18:11	Act18:11.t14	word	God	G2316	Act18:11.13		
@@ -257,7 +257,7 @@ Act18:12	Act18:12.t5	word	was	G1510	Act18:12.04
 Act18:12	Act18:12.t6	word	proconsul	G446	Act18:12.03		
 Act18:12	Act18:12.t7	word	of	G3588	Act18:12.06		
 Act18:12	Act18:12.t8	word	Achaia,	G882	Act18:12.06		
-Act18:12	Act18:12.t9	word	the	G3588			Act18:12.05+Act18:12.09+Act18:12.11+Act18:12.17
+Act18:12	Act18:12.t9	word	the	G3588	Act18:12.09		
 Act18:12	Act18:12.t10	word	Jews	G2453	Act18:12.10		
 Act18:12	Act18:12.t11	word	coordinated	G3661	Act18:12.08		
 Act18:12	Act18:12.t12	word	an	G3661			Act18:12.05+Act18:12.09+Act18:12.11+Act18:12.17
@@ -268,7 +268,7 @@ Act18:12	Act18:12.t16	word	and	G2532	Act18:12.13
 Act18:12	Act18:12.t17	word	brought	G71	Act18:12.14		
 Act18:12	Act18:12.t18	word	him	G846	Act18:12.15		
 Act18:12	Act18:12.t19	word	before	G1909	Act18:12.16		
-Act18:12	Act18:12.t20	word	the	G3588			Act18:12.05+Act18:12.09+Act18:12.11+Act18:12.17
+Act18:12	Act18:12.t20	word	the	G3588	Act18:12.17		
 Act18:12	Act18:12.t21	word	judgment	G968	Act18:12.18		
 Act18:12	Act18:12.t22	word	seat.	G968	Act18:12.18		
 Act18:13	Act18:13.t1	word	“This	G3778	Act18:13.07		
@@ -284,7 +284,7 @@ Act18:13	Act18:13.t10	word	in	G3844	Act18:13.03
 Act18:13	Act18:13.t11	word	ways	G3844	Act18:13.03		
 Act18:13	Act18:13.t12	word	contrary	G3844	Act18:13.03		
 Act18:13	Act18:13.t13	word	to	G3844	Act18:13.03		
-Act18:13	Act18:13.t14	word	the	G3588			Act18:13.04+Act18:13.08+Act18:13.11
+Act18:13	Act18:13.t14	word	the	G3588	Act18:13.04		
 Act18:13	Act18:13.t15	word	law,”	G3551	Act18:13.05		
 Act18:13	Act18:13.t16	word	they	G3004	Act18:13.01		
 Act18:13	Act18:13.t17	word	said.	G3004	Act18:13.01		
@@ -299,7 +299,7 @@ Act18:14	Act18:14.t8	word	to	G455	Act18:14.11
 Act18:14	Act18:14.t9	word	speak,	G455	Act18:14.05		
 Act18:14	Act18:14.t10	word	Gallio	G1058	Act18:14.10		
 Act18:14	Act18:14.t11	word	told	G2036	Act18:14.08		
-Act18:14	Act18:14.t12	word	the	G3588			Act18:14.03+Act18:14.06+Act18:14.09+Act18:14.12
+Act18:14	Act18:14.t12	word	the	G3588	Act18:14.12		
 Act18:14	Act18:14.t13	word	Jews,	G2453	Act18:14.13		
 Act18:14	Act18:14.t14	word	“If	G1487	Act18:14.14		
 Act18:14	Act18:14.t15	word	this	G1510	Act18:14.17		
@@ -354,7 +354,7 @@ Act18:16	Act18:16.t3	word	drove	G556	Act18:16.02
 Act18:16	Act18:16.t4	word	them	G846	Act18:16.03		
 Act18:16	Act18:16.t5	word	{away}	G846	None		
 Act18:16	Act18:16.t6	word	from	G575	Act18:16.04		
-Act18:16	Act18:16.t7	word	the	G3588			Act18:16.05
+Act18:16	Act18:16.t7	word	the	G3588	Act18:16.05		
 Act18:16	Act18:16.t8	word	judgment	G968	Act18:16.06		
 Act18:16	Act18:16.t9	word	seat.	G968	Act18:16.06		
 Act18:17	Act18:17.t1	Paragraph Start					
@@ -365,7 +365,7 @@ Act18:17	Act18:17.t5	word	crowd	G3956	Act18:17.03
 Act18:17	Act18:17.t6	Footnotes	Literally <i>they all</i>; BYZ and TR <i>all the Greeks</i>				
 Act18:17	Act18:17.t7	word	seized	G1949	Act18:17.01		
 Act18:17	Act18:17.t8	word	Sosthenes	G4988	Act18:17.06		
-Act18:17	Act18:17.t9	word	the	G3588			Act18:17.04+Act18:17.07+Act18:17.11+Act18:17.16
+Act18:17	Act18:17.t9	word	the	G3588	Act18:17.07		
 Act18:17	Act18:17.t10	word	synagogue	G752	Act18:17.08		
 Act18:17	Act18:17.t11	word	leader	G752	Act18:17.08		
 Act18:17	Act18:17.t12	word	[and]	G5180	None		
@@ -374,7 +374,7 @@ Act18:17	Act18:17.t14	word	[him]	G5180	None
 Act18:17	Act18:17.t15	word	in	G1715	Act18:17.10		
 Act18:17	Act18:17.t16	word	front	G1715	Act18:17.10		
 Act18:17	Act18:17.t17	word	of	G1715	Act18:17.10		
-Act18:17	Act18:17.t18	word	the	G3588			Act18:17.04+Act18:17.07+Act18:17.11+Act18:17.16
+Act18:17	Act18:17.t18	word	the	G3588	Act18:17.11		
 Act18:17	Act18:17.t19	word	judgment	G968	Act18:17.12		
 Act18:17	Act18:17.t20	word	seat.	G968	Act18:17.12		
 Act18:17	Act18:17.t21	word	[But]	G2532	None		
@@ -400,7 +400,7 @@ Act18:18	Act18:18.t11	word	[before]	G657	None
 Act18:18	Act18:18.t12	word	saying	G657	Act18:18.10		
 Act18:18	Act18:18.t13	word	goodbye	G657	Act18:18.10		
 Act18:18	Act18:18.t14	word	to	G3588	Act18:18.12		
-Act18:18	Act18:18.t15	word	the	G3588			Act18:18.01+Act18:18.08+Act18:18.13+Act18:18.24
+Act18:18	Act18:18.t15	word	the	G3588	Act18:18.08		
 Act18:18	Act18:18.t16	word	brothers.	G80	Act18:18.09		
 Act18:18	Act18:18.t17	word	{He	G3588	None		
 Act18:18	Act18:18.t18	word	had}	G3588	None		
@@ -441,13 +441,13 @@ Act18:19	Act18:19.t11	word	He	G846	Act18:19.08
 Act18:19	Act18:19.t12	word	himself	G846	Act18:19.08		
 Act18:19	Act18:19.t13	word	went	G1525	Act18:19.10		
 Act18:19	Act18:19.t14	word	into	G1519	Act18:19.11		
-Act18:19	Act18:19.t15	word	the	G3588			Act18:19.12+Act18:19.15
+Act18:19	Act18:19.t15	word	the	G3588	Act18:19.12		
 Act18:19	Act18:19.t16	word	synagogue	G4864	Act18:19.13		
 Act18:19	Act18:19.t17	word	[there]	G4864	None		
 Act18:19	Act18:19.t18	word	[and]	G1256	None		
 Act18:19	Act18:19.t19	word	reasoned	G1256	Act18:19.14		
 Act18:19	Act18:19.t20	word	with	G3588	Act18:19.15		
-Act18:19	Act18:19.t21	word	the	G3588			Act18:19.12+Act18:19.15
+Act18:19	Act18:19.t21	word	the	G3588	Act18:19.15		
 Act18:19	Act18:19.t22	word	Jews.	G2453	Act18:19.16		
 Act18:20	Act18:20.t1	word	[When]	G1161	None		
 Act18:20	Act18:20.t2	word	they	G846	Act18:20.03		
@@ -496,7 +496,7 @@ Act18:22	Act18:22.t9	word	went	G305	Act18:22.05
 Act18:22	Act18:22.t10	word	up	G305	Act18:22.05		
 Act18:22	Act18:22.t11	word	and	G2532	Act18:22.06		
 Act18:22	Act18:22.t12	word	greeted	G782	Act18:22.07		
-Act18:22	Act18:22.t13	word	the	G3588			Act18:22.08
+Act18:22	Act18:22.t13	word	the	G3588	Act18:22.08		
 Act18:22	Act18:22.t14	word	church	G1577	Act18:22.09		
 Act18:22	Act18:22.t15	word	[at	G1577	Act18:22.09		
 Act18:22	Act18:22.t16	word	Jerusalem].	G1577	Act18:22.09		
@@ -533,7 +533,7 @@ Act18:23	Act18:23.t23	word	and	G2532	Act18:23.11
 Act18:23	Act18:23.t24	word	Phrygia,	G5435	Act18:23.12		
 Act18:23	Act18:23.t25	word	strengthening	G1991	Act18:23.13		
 Act18:23	Act18:23.t26	word	all	G3956	Act18:23.14		
-Act18:23	Act18:23.t27	word	the	G3588			Act18:23.08+Act18:23.15
+Act18:23	Act18:23.t27	word	the	G3588	Act18:23.15		
 Act18:23	Act18:23.t28	word	disciples.	G3101	Act18:23.16		
 Act18:24	Act18:24.t1	Paragraph Start					
 Act18:24	Act18:24.t2	word	Meanwhile	G1161	Act18:24.02		
@@ -556,17 +556,17 @@ Act18:24	Act18:24.t18	word	man,	G435	Act18:24.09
 Act18:24	Act18:24.t19	word	well	G1415	Act18:24.14		
 Act18:24	Act18:24.t20	word	versed	G1415	Act18:24.14		
 Act18:24	Act18:24.t21	word	in	G1722	Act18:24.16		
-Act18:24	Act18:24.t22	word	the	G3588			Act18:24.07+Act18:24.17
+Act18:24	Act18:24.t22	word	the	G3588	Act18:24.17		
 Act18:24	Act18:24.t23	word	Scriptures.	G1124	Act18:24.18		
 Act18:25	Act18:25.t1	word	He	G3778	Act18:25.01		
 Act18:25	Act18:25.t2	word	had	G1510	Act18:25.02		
 Act18:25	Act18:25.t3	word	been	G1510	Act18:25.02		
 Act18:25	Act18:25.t4	word	instructed	G2727	Act18:25.03		
 Act18:25	Act18:25.t5	word	in	G2727	Act18:25.03		
-Act18:25	Act18:25.t6	word	the	G3588			Act18:25.04+Act18:25.06+Act18:25.10+Act18:25.16+Act18:25.18+Act18:25.22
+Act18:25	Act18:25.t6	word	the	G3588	Act18:25.04		
 Act18:25	Act18:25.t7	word	way	G3598	Act18:25.05		
 Act18:25	Act18:25.t8	word	of	G3588	Act18:25.06		
-Act18:25	Act18:25.t9	word	the	G3588			Act18:25.04+Act18:25.06+Act18:25.10+Act18:25.16+Act18:25.18+Act18:25.22
+Act18:25	Act18:25.t9	word	the	G3588	Act18:25.06		
 Act18:25	Act18:25.t10	word	Lord	G2962	Act18:25.07		
 Act18:25	Act18:25.t11	word	and	G2532	Act18:25.08		
 Act18:25	Act18:25.t12	word	was	G2204	Act18:25.09		
@@ -585,7 +585,7 @@ Act18:25	Act18:25.t24	word	[though]	G1987	None
 Act18:25	Act18:25.t25	word	he	G1987	Act18:25.20		
 Act18:25	Act18:25.t26	word	knew	G1987	Act18:25.20		
 Act18:25	Act18:25.t27	word	only	G3440	Act18:25.21		
-Act18:25	Act18:25.t28	word	the	G3588			Act18:25.04+Act18:25.06+Act18:25.10+Act18:25.16+Act18:25.18+Act18:25.22
+Act18:25	Act18:25.t28	word	the	G3588	Act18:25.22		
 Act18:25	Act18:25.t29	word	baptism	G908	Act18:25.23		
 Act18:25	Act18:25.t30	word	of	G2491	Act18:25.24		
 Act18:25	Act18:25.t31	word	John.	G2491	Act18:25.24		
@@ -596,7 +596,7 @@ Act18:26	Act18:26.t4	word	to	G3955	Act18:26.04
 Act18:26	Act18:26.t5	word	speak	G3955	Act18:26.04		
 Act18:26	Act18:26.t6	word	boldly	G3955	Act18:26.04		
 Act18:26	Act18:26.t7	word	in	G1722	Act18:26.05		
-Act18:26	Act18:26.t8	word	the	G3588			Act18:26.06+Act18:26.20+Act18:26.22
+Act18:26	Act18:26.t8	word	the	G3588	Act18:26.06		
 Act18:26	Act18:26.t9	word	synagogue.	G4864	Act18:26.07		
 Act18:26	Act18:26.t10	word	[When]	G1161	None		
 Act18:26	Act18:26.t11	word	Priscilla	G4252	Act18:26.11		
@@ -612,7 +612,7 @@ Act18:26	Act18:26.t20	word	and	G2532	Act18:26.16
 Act18:26	Act18:26.t21	word	explained	G1620	Act18:26.19		
 Act18:26	Act18:26.t22	word	to	G846	Act18:26.14		
 Act18:26	Act18:26.t23	word	him	G846	Act18:26.15		
-Act18:26	Act18:26.t24	word	the	G3588			Act18:26.06+Act18:26.20+Act18:26.22
+Act18:26	Act18:26.t24	word	the	G3588	Act18:26.20		
 Act18:26	Act18:26.t25	word	way	G3598	Act18:26.21		
 Act18:26	Act18:26.t26	word	of	G3588	Act18:26.23		
 Act18:26	Act18:26.t27	word	God	G2316	Act18:26.23		
@@ -627,14 +627,14 @@ Act18:27	Act18:27.t6	word	cross	G1330	Act18:27.04
 Act18:27	Act18:27.t7	word	over	G1330	Act18:27.04		
 Act18:27	Act18:27.t8	word	to	G1519	Act18:27.04		
 Act18:27	Act18:27.t9	word	Achaia,	G882	Act18:27.07		
-Act18:27	Act18:27.t10	word	the	G3588			Act18:27.06+Act18:27.09+Act18:27.12+Act18:27.20+Act18:27.23
+Act18:27	Act18:27.t10	word	the	G3588	Act18:27.09		
 Act18:27	Act18:27.t11	word	brothers	G80	Act18:27.10		
 Act18:27	Act18:27.t12	word	encouraged	G4389	Act18:27.08		
 Act18:27	Act18:27.t13	word	[him]	G4389	None		
 Act18:27	Act18:27.t14	word	[and]	G1125	None		
 Act18:27	Act18:27.t15	word	wrote	G1125	Act18:27.11		
 Act18:27	Act18:27.t16	word	to	G3588	Act18:27.12		
-Act18:27	Act18:27.t17	word	the	G3588			Act18:27.06+Act18:27.09+Act18:27.12+Act18:27.20+Act18:27.23
+Act18:27	Act18:27.t17	word	the	G3588	Act18:27.12		
 Act18:27	Act18:27.t18	word	disciples	G3101	Act18:27.13		
 Act18:27	Act18:27.t19	word	[there]	G3101	None		
 Act18:27	Act18:27.t20	word	to	G588	Act18:27.14		
@@ -659,17 +659,17 @@ Act18:28	Act18:28.t1	word	For	G1063	Act18:28.02
 Act18:28	Act18:28.t2	word	he	G2159	Act18:28.01		
 Act18:28	Act18:28.t3	word	powerfully	G2159	Act18:28.01		
 Act18:28	Act18:28.t4	word	refuted	G1246	Act18:28.05		
-Act18:28	Act18:28.t5	word	the	G3588			Act18:28.03+Act18:28.09+Act18:28.12
+Act18:28	Act18:28.t5	word	the	G3588	Act18:28.03		
 Act18:28	Act18:28.t6	word	Jews	G2453	Act18:28.04		
 Act18:28	Act18:28.t7	word	in	G1219	Act18:28.06		
 Act18:28	Act18:28.t8	word	public	G1219	Act18:28.06		
 Act18:28	Act18:28.t9	word	[debate],	G1219	None		
 Act18:28	Act18:28.t10	word	proving	G1925	Act18:28.07		
 Act18:28	Act18:28.t11	word	from	G1223	Act18:28.08		
-Act18:28	Act18:28.t12	word	the	G3588			Act18:28.03+Act18:28.09+Act18:28.12
+Act18:28	Act18:28.t12	word	the	G3588	Act18:28.09		
 Act18:28	Act18:28.t13	word	Scriptures	G1124	Act18:28.10		
 Act18:28	Act18:28.t14	word	[that]	G2424	None		
 Act18:28	Act18:28.t15	word	Jesus	G2424	Act18:28.14		
 Act18:28	Act18:28.t16	word	is	G1510	Act18:28.10		
-Act18:28	Act18:28.t17	word	the	G3588			Act18:28.03+Act18:28.09+Act18:28.12
+Act18:28	Act18:28.t17	word	the	G3588	Act18:28.12		
 Act18:28	Act18:28.t18	word	Christ.	G5547	Act18:28.13		

@@ -60,13 +60,13 @@ Php4:3	Php4:3.t17	word	at	G1473	Php4:3.14
 Php4:3	Php4:3.t18	word	my	G1473	Php4:3.14		
 Php4:3	Php4:3.t19	word	side	G1473	Php4:3.14		
 Php4:3	Php4:3.t20	word	for	G1722	Php4:3.10		
-Php4:3	Php4:3.t21	word	the	G3588			Php4:3.11+Php4:3.19+Php4:3.24
+Php4:3	Php4:3.t21	word	the	G3588	Php4:3.11		
 Php4:3	Php4:3.t22	word	gospel,	G2098	Php4:3.12		
 Php4:3	Php4:3.t23	word	along	G2532	Php4:3.16		
 Php4:3	Php4:3.t24	word	with	G3326	Php4:3.15		
 Php4:3	Php4:3.t25	word	Clement	G2815	Php4:3.17		
 Php4:3	Php4:3.t26	word	and	G2532	Php4:3.18		
-Php4:3	Php4:3.t27	word	the	G3588			Php4:3.11+Php4:3.19+Php4:3.24
+Php4:3	Php4:3.t27	word	the	G3588	Php4:3.19		
 Php4:3	Php4:3.t28	word	rest	G3062	Php4:3.20		
 Php4:3	Php4:3.t29	word	of	G1473	Php4:3.22		
 Php4:3	Php4:3.t30	word	my	G1473	Php4:3.22		
@@ -99,7 +99,7 @@ Php4:5	Php4:5.t4	word	be	G1097	Php4:5.04
 Php4:5	Php4:5.t5	word	apparent	G1097	Php4:5.04		
 Php4:5	Php4:5.t6	word	to	G3956	Php4:5.05		
 Php4:5	Php4:5.t7	word	all.	G3956	Php4:5.05		
-Php4:5	Php4:5.t8	word	The	G3588			Php4:5.01+Php4:5.07
+Php4:5	Php4:5.t8	word	The	G3588	Php4:5.07		
 Php4:5	Php4:5.t9	word	Lord	G2962	Php4:5.08		
 Php4:5	Php4:5.t10	word	[is]	G1451	None		
 Php4:5	Php4:5.t11	word	near.	G1451	Php4:5.09		
@@ -123,7 +123,7 @@ Php4:6	Php4:6.t17	word	requests	G155	Php4:6.14
 Php4:6	Php4:6.t18	word	to	G4314	Php4:6.17		
 Php4:6	Php4:6.t19	word	God.	G2316	Php4:6.19		
 Php4:7	Php4:7.t1	word	And	G2532	Php4:7.01		
-Php4:7	Php4:7.t2	word	the	G3588			Php4:7.02+Php4:7.04+Php4:7.06+Php4:7.11+Php4:7.15
+Php4:7	Php4:7.t2	word	the	G3588	Php4:7.02		
 Php4:7	Php4:7.t3	word	peace	G1515	Php4:7.03		
 Php4:7	Php4:7.t4	word	of	G2316	Php4:7.05		
 Php4:7	Php4:7.t5	word	God,	G2316	Php4:7.05		
@@ -191,7 +191,7 @@ Php4:9	Php4:9.t16	word	it	G4238	Php4:9.13
 Php4:9	Php4:9.t17	word	into	G4238	Php4:9.13		
 Php4:9	Php4:9.t18	word	practice.	G4238	Php4:9.13		
 Php4:9	Php4:9.t19	word	And	G2532	Php4:9.14		
-Php4:9	Php4:9.t20	word	the	G3588			Php4:9.15+Php4:9.17
+Php4:9	Php4:9.t20	word	the	G3588	Php4:9.15		
 Php4:9	Php4:9.t21	word	God	G2316	Php4:9.16		
 Php4:9	Php4:9.t22	word	of	G1515	Php4:9.18		
 Php4:9	Php4:9.t23	word	peace	G1515	Php4:9.18		
@@ -317,7 +317,7 @@ Php4:15	Php4:15.t7	word	[the]	G746	None
 Php4:15	Php4:15.t8	word	early	G746	Php4:15.08		
 Php4:15	Php4:15.t9	word	days	G746	Php4:15.08		
 Php4:15	Php4:15.t10	word	of	G3588	Php4:15.09		
-Php4:15	Php4:15.t11	word	the	G3588			Php4:15.09
+Php4:15	Php4:15.t11	word	the	G3588	Php4:15.09		
 Php4:15	Php4:15.t12	word	gospel,	G2098	Php4:15.10		
 Php4:15	Php4:15.t13	word	when	G3753	Php4:15.11		
 Php4:15	Php4:15.t14	word	I	G1831	Php4:15.12		
@@ -365,7 +365,7 @@ Php4:17	Php4:17.t10	word	I	G1934	Php4:17.07
 Php4:17	Php4:17.t11	word	am	G1934	Php4:17.07		
 Php4:17	Php4:17.t12	word	looking	G1934	Php4:17.07		
 Php4:17	Php4:17.t13	word	for	G1934	Php4:17.07		
-Php4:17	Php4:17.t14	word	the	G3588			Php4:17.04+Php4:17.08+Php4:17.10
+Php4:17	Php4:17.t14	word	the	G3588	Php4:17.08		
 Php4:17	Php4:17.t15	word	fruit	G2590	Php4:17.09		
 Php4:17	Php4:17.t16	word	that	G3588	Php4:17.10		
 Php4:17	Php4:17.t17	word	may	G4121	Php4:17.11		
@@ -451,7 +451,7 @@ Php4:21	Php4:21.t19	word	you	G782	Php4:21.07
 Php4:21	Php4:21.t20	word	greetings.	G782	Php4:21.07		
 Php4:22	Php4:22.t1	Paragraph Start					
 Php4:22	Php4:22.t2	word	All	G3956	Php4:22.03		
-Php4:22	Php4:22.t3	word	the	G3588			Php4:22.04+Php4:22.08+Php4:22.10
+Php4:22	Php4:22.t3	word	the	G3588	Php4:22.04		
 Php4:22	Php4:22.t4	word	saints	G40	Php4:22.05		
 Php4:22	Php4:22.t5	word	send	G782	Php4:22.01		
 Php4:22	Php4:22.t6	word	you	G782	Php4:22.01		
@@ -464,10 +464,10 @@ Php4:22	Php4:22.t12	word	household	G3614	Php4:22.12
 Php4:22	Php4:22.t13	word	of	G2541	Php4:22.11		
 Php4:22	Php4:22.t14	word	Caesar.	G2541	Php4:22.11		
 Php4:23	Php4:23.t1	Paragraph Start					
-Php4:23	Php4:23.t2	word	The	G3588			Php4:23.01+Php4:23.03+Php4:23.09
+Php4:23	Php4:23.t2	word	The	G3588	Php4:23.01		
 Php4:23	Php4:23.t3	word	grace	G5485	Php4:23.02		
 Php4:23	Php4:23.t4	word	of	G3588	Php4:23.03		
-Php4:23	Php4:23.t5	word	the	G3588			Php4:23.01+Php4:23.03+Php4:23.09
+Php4:23	Php4:23.t5	word	the	G3588	Php4:23.03		
 Php4:23	Php4:23.t6	word	Lord	G2962	Php4:23.04		
 Php4:23	Php4:23.t7	word	Jesus	G2424	Php4:23.06		
 Php4:23	Php4:23.t8	word	Christ	G5547	Php4:23.07		

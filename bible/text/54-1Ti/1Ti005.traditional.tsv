@@ -146,7 +146,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ti5:8	1Ti5:8.t14	word	he	G720	1Ti5:8.14		
 1Ti5:8	1Ti5:8.t15	word	has	G720	1Ti5:8.14		
 1Ti5:8	1Ti5:8.t16	word	denied	G720	1Ti5:8.14		
-1Ti5:8	1Ti5:8.t17	word	the	G3588			1Ti5:8.04+1Ti5:8.08+1Ti5:8.12
+1Ti5:8	1Ti5:8.t17	word	the	G3588	1Ti5:8.12		
 1Ti5:8	1Ti5:8.t18	word	faith	G4102	1Ti5:8.13		
 1Ti5:8	1Ti5:8.t19	word	and	G2532	1Ti5:8.15		
 1Ti5:8	1Ti5:8.t20	word	is	G1510	1Ti5:8.16		
@@ -285,7 +285,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ti5:14	1Ti5:14.t14	word	their	G3616	1Ti5:14.06		
 1Ti5:14	1Ti5:14.t15	word	households,	G3616	1Ti5:14.06		
 1Ti5:14	1Ti5:14.t16	word	denying	G1325	1Ti5:14.09		
-1Ti5:14	1Ti5:14.t17	word	the	G3588			1Ti5:14.10
+1Ti5:14	1Ti5:14.t17	word	the	G3588	1Ti5:14.10		
 1Ti5:14	1Ti5:14.t18	word	adversary	G480	1Ti5:14.11		
 1Ti5:14	1Ti5:14.t19	word	occasion	G874	1Ti5:14.08		
 1Ti5:14	1Ti5:14.t20	word	for	G5484	1Ti5:14.13		
@@ -314,7 +314,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ti5:16	1Ti5:16.t13	word	and	G2532	1Ti5:16.10		
 1Ti5:16	1Ti5:16.t14	word	not	G3361	1Ti5:16.11		
 1Ti5:16	1Ti5:16.t15	word	{allow}	G3588	None		
-1Ti5:16	1Ti5:16.t16	word	the	G3588			1Ti5:16.13+1Ti5:16.16
+1Ti5:16	1Ti5:16.t16	word	the	G3588	1Ti5:16.13		
 1Ti5:16	1Ti5:16.t17	word	church	G1577	1Ti5:16.14		
 1Ti5:16	1Ti5:16.t18	word	to	G916	1Ti5:16.16		
 1Ti5:16	1Ti5:16.t19	word	be	G916	1Ti5:16.12		
@@ -352,7 +352,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ti5:17	1Ti5:17.t19	word	and	G2532	1Ti5:17.13		
 1Ti5:17	1Ti5:17.t20	word	teaching.	G1319	1Ti5:17.14		
 1Ti5:18	1Ti5:18.t1	word	For	G1063	1Ti5:18.02		
-1Ti5:18	1Ti5:18.t2	word	the	G3588			1Ti5:18.03+1Ti5:18.11+1Ti5:18.13
+1Ti5:18	1Ti5:18.t2	word	the	G3588	1Ti5:18.03		
 1Ti5:18	1Ti5:18.t3	word	Scripture	G1124	1Ti5:18.04		
 1Ti5:18	1Ti5:18.t4	word	says,	G3004	1Ti5:18.01		
 1Ti5:18	1Ti5:18.t5	word	“Do	G5392	1Ti5:18.08		
@@ -369,7 +369,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ti5:18	1Ti5:18.t16	word	grain,”	G248	1Ti5:18.06		
 1Ti5:18	1Ti5:18.t17	Footnotes	Deuteronomy 25:4				
 1Ti5:18	1Ti5:18.t18	word	and,	G2532	1Ti5:18.09		
-1Ti5:18	1Ti5:18.t19	word	“The	G3588			1Ti5:18.03+1Ti5:18.11+1Ti5:18.13
+1Ti5:18	1Ti5:18.t19	word	“The	G3588	1Ti5:18.11		
 1Ti5:18	1Ti5:18.t20	word	worker	G2040	1Ti5:18.12		
 1Ti5:18	1Ti5:18.t21	word	[is]	G514	None		
 1Ti5:18	1Ti5:18.t22	word	worthy	G514	1Ti5:18.10		
@@ -410,7 +410,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ti5:20	1Ti5:20.t13	word	everyone,	G3956	1Ti5:20.05		
 1Ti5:20	1Ti5:20.t14	word	so	G2443	1Ti5:20.07		
 1Ti5:20	1Ti5:20.t15	word	that	G2443	1Ti5:20.07		
-1Ti5:20	1Ti5:20.t16	word	the	G3588			1Ti5:20.01+1Ti5:20.09
+1Ti5:20	1Ti5:20.t16	word	the	G3588	1Ti5:20.09		
 1Ti5:20	1Ti5:20.t17	word	others	G3062	1Ti5:20.10		
 1Ti5:20	1Ti5:20.t18	word	will	G2192	1Ti5:20.12		
 1Ti5:20	1Ti5:20.t19	word	stand	G5401	1Ti5:20.11		
@@ -430,7 +430,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ti5:21	1Ti5:21.t10	word	Christ	G5547	1Ti5:21.07		
 1Ti5:21	1Ti5:21.t11	word	Jesus	G2424	1Ti5:21.08		
 1Ti5:21	1Ti5:21.t12	word	and	G2532	1Ti5:21.09		
-1Ti5:21	1Ti5:21.t13	word	the	G3588			1Ti5:21.03+1Ti5:21.10
+1Ti5:21	1Ti5:21.t13	word	the	G3588	1Ti5:21.10		
 1Ti5:21	1Ti5:21.t14	word	elect	G1588	1Ti5:21.11		
 1Ti5:21	1Ti5:21.t15	word	angels	G32	1Ti5:21.12		
 1Ti5:21	1Ti5:21.t16	word	to	G2443	1Ti5:21.13		
@@ -489,7 +489,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ti5:23	1Ti5:23.t18	word	frequent	G4437	1Ti5:23.13		
 1Ti5:23	1Ti5:23.t19	word	ailments.	G769	1Ti5:23.15		
 1Ti5:24	1Ti5:24.t1	Paragraph Start					
-1Ti5:24	1Ti5:24.t2	word	The	G3588			1Ti5:24.03
+1Ti5:24	1Ti5:24.t2	word	The	G3588	1Ti5:24.03		
 1Ti5:24	1Ti5:24.t3	word	sins	G266	1Ti5:24.04		
 1Ti5:24	1Ti5:24.t4	word	of	G5100	1Ti5:24.01		
 1Ti5:24	1Ti5:24.t5	word	some	G5100	1Ti5:24.10		

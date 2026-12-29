@@ -37,7 +37,7 @@ Act1:2	Act1:2.t14	word	[the]	G40	None
 Act1:2	Act1:2.t15	word	Holy	G40	Act1:2.09		
 Act1:2	Act1:2.t16	word	Spirit	G4151	Act1:2.08		
 Act1:2	Act1:2.t17	word	to	G3588	Act1:2.05		
-Act1:2	Act1:2.t18	word	the	G3588			Act1:2.05
+Act1:2	Act1:2.t18	word	the	G3588	Act1:2.05		
 Act1:2	Act1:2.t19	word	apostles	G652	Act1:2.06		
 Act1:2	Act1:2.t20	word	He	G1586	Act1:2.11		
 Act1:2	Act1:2.t21	word	had	G1586	Act1:2.11		
@@ -71,7 +71,7 @@ Act1:3	Act1:3.t26	word	days	G2250	Act1:3.14
 Act1:3	Act1:3.t27	word	and	G2532	Act1:3.18		
 Act1:3	Act1:3.t28	word	spoke	G3004	Act1:3.19		
 Act1:3	Act1:3.t29	word	about	G4012	Act1:3.21		
-Act1:3	Act1:3.t30	word	the	G3588			Act1:3.07+Act1:3.20+Act1:3.22+Act1:3.24
+Act1:3	Act1:3.t30	word	the	G3588	Act1:3.22		
 Act1:3	Act1:3.t31	word	kingdom	G932	Act1:3.23		
 Act1:3	Act1:3.t32	word	of	G2316	Act1:3.25		
 Act1:3	Act1:3.t33	word	God.	G2316	Act1:3.25		
@@ -94,9 +94,9 @@ Act1:4	Act1:4.t16	word	Jerusalem,	G2414	Act1:4.06
 Act1:4	Act1:4.t17	word	but	G235	Act1:4.09		
 Act1:4	Act1:4.t18	word	wait	G4037	Act1:4.10		
 Act1:4	Act1:4.t19	word	for	G4037	Act1:4.10		
-Act1:4	Act1:4.t20	word	the	G3588			Act1:4.11+Act1:4.13
+Act1:4	Act1:4.t20	word	the	G3588	Act1:4.13		
 Act1:4	Act1:4.t21	word	[gift]	G3588	None		
-Act1:4	Act1:4.t22	word	the	G3588			Act1:4.11+Act1:4.13
+Act1:4	Act1:4.t22	word	the	G3588	Act1:4.13		
 Act1:4	Act1:4.t23	word	Father	G3962	Act1:4.14		
 Act1:4	Act1:4.t24	word	promised,	G1860	Act1:4.12		
 Act1:4	Act1:4.t25	word	which	G3739	Act1:4.15		
@@ -143,7 +143,7 @@ Act1:6	Act1:6.t15	word	at	G1722	Act1:6.10
 Act1:6	Act1:6.t16	word	this	G3778	Act1:6.13		
 Act1:6	Act1:6.t17	word	time	G5550	Act1:6.12		
 Act1:6	Act1:6.t18	word	restore	G600	Act1:6.14		
-Act1:6	Act1:6.t19	word	the	G3588			Act1:6.01+Act1:6.11+Act1:6.15+Act1:6.17
+Act1:6	Act1:6.t19	word	the	G3588	Act1:6.15		
 Act1:6	Act1:6.t20	word	kingdom	G932	Act1:6.16		
 Act1:6	Act1:6.t21	word	to	G2474	Act1:6.18		
 Act1:6	Act1:6.t22	word	Israel?”	G2474	Act1:6.18		
@@ -162,7 +162,7 @@ Act1:7	Act1:7.t12	word	times	G5550	Act1:7.09
 Act1:7	Act1:7.t13	word	or	G2228	Act1:7.10		
 Act1:7	Act1:7.t14	word	seasons	G2540	Act1:7.11		
 Act1:7	Act1:7.t15	word	that	G3739	Act1:7.12		
-Act1:7	Act1:7.t16	word	the	G3588			Act1:7.13+Act1:7.17
+Act1:7	Act1:7.t16	word	the	G3588	Act1:7.13		
 Act1:7	Act1:7.t17	word	Father	G3962	Act1:7.14		
 Act1:7	Act1:7.t18	word	has	G5087	Act1:7.15		
 Act1:7	Act1:7.t19	word	fixed	G5087	Act1:7.15		
@@ -176,7 +176,7 @@ Act1:8	Act1:8.t3	word	will	G2983	Act1:8.02
 Act1:8	Act1:8.t4	word	receive	G2983	Act1:8.02		
 Act1:8	Act1:8.t5	word	power	G1411	Act1:8.03		
 Act1:8	Act1:8.t6	word	[when]	G3588	None		
-Act1:8	Act1:8.t7	word	the	G3588			Act1:8.05+Act1:8.20+Act1:8.27
+Act1:8	Act1:8.t7	word	the	G3588	Act1:8.05		
 Act1:8	Act1:8.t8	word	Holy	G40	Act1:8.06		
 Act1:8	Act1:8.t9	word	Spirit	G4151	Act1:8.07		
 Act1:8	Act1:8.t10	word	comes	G1904	Act1:8.04		
@@ -201,7 +201,7 @@ Act1:8	Act1:8.t28	word	to	G2193	Act1:8.25
 Act1:8	Act1:8.t29	word	[the]	G2078	None		
 Act1:8	Act1:8.t30	word	ends	G2078	Act1:8.26		
 Act1:8	Act1:8.t31	word	of	G3588	Act1:8.27		
-Act1:8	Act1:8.t32	word	the	G3588			Act1:8.05+Act1:8.20+Act1:8.27
+Act1:8	Act1:8.t32	word	the	G3588	Act1:8.27		
 Act1:8	Act1:8.t33	word	earth.”	G1093	Act1:8.28		
 Act1:8	Act1:8.t34	End Text	</span>				
 Act1:9	Act1:9.t1	Paragraph Start					
@@ -230,7 +230,7 @@ Act1:10	Act1:10.t2	word	were	G1510	Act1:10.04
 Act1:10	Act1:10.t3	word	looking	G816	Act1:10.03		
 Act1:10	Act1:10.t4	word	intently	G816	Act1:10.03		
 Act1:10	Act1:10.t5	word	into	G1519	Act1:10.05		
-Act1:10	Act1:10.t6	word	the	G3588			Act1:10.06
+Act1:10	Act1:10.t6	word	the	G3588	Act1:10.06		
 Act1:10	Act1:10.t7	word	sky	G3772	Act1:10.07		
 Act1:10	Act1:10.t8	word	as	G846	Act1:10.09		
 Act1:10	Act1:10.t9	word	He	G846	Act1:10.09		
@@ -258,7 +258,7 @@ Act1:11	Act1:11.t9	word	stand	G2476	Act1:11.07
 Act1:11	Act1:11.t10	word	[here]	G2476	None		
 Act1:11	Act1:11.t11	word	looking	G991	Act1:11.08		
 Act1:11	Act1:11.t12	word	into	G1519	Act1:11.09		
-Act1:11	Act1:11.t13	word	the	G3588			Act1:11.10+Act1:11.13+Act1:11.15+Act1:11.20+Act1:11.30
+Act1:11	Act1:11.t13	word	the	G3588	Act1:11.10		
 Act1:11	Act1:11.t14	word	sky?	G3772	Act1:11.11		
 Act1:11	Act1:11.t15	word	This	G3778	Act1:11.12		
 Act1:11	Act1:11.t16	word	[same]	G3588	None		
@@ -314,7 +314,7 @@ Act1:13	Act1:13.t3	word	arrived,	G1525	Act1:13.03
 Act1:13	Act1:13.t4	word	they	G305	Act1:13.07		
 Act1:13	Act1:13.t5	word	went	G305	Act1:13.07		
 Act1:13	Act1:13.t6	word	to	G1519	Act1:13.04		
-Act1:13	Act1:13.t7	word	the	G3588			Act1:13.05+Act1:13.11+Act1:13.30
+Act1:13	Act1:13.t7	word	the	G3588	Act1:13.05		
 Act1:13	Act1:13.t8	word	upper	G5253	Act1:13.06		
 Act1:13	Act1:13.t9	word	room	G5253	Act1:13.06		
 Act1:13	Act1:13.t10	word	where	G3757	Act1:13.08		
@@ -338,7 +338,7 @@ Act1:13	Act1:13.t27	word	[son]	G2385	None
 Act1:13	Act1:13.t28	word	of	G256	Act1:13.27		
 Act1:13	Act1:13.t29	word	Alphaeus,	G256	Act1:13.27		
 Act1:13	Act1:13.t30	word	Simon	G4613	Act1:13.29		
-Act1:13	Act1:13.t31	word	the	G3588			Act1:13.05+Act1:13.11+Act1:13.30
+Act1:13	Act1:13.t31	word	the	G3588	Act1:13.30		
 Act1:13	Act1:13.t32	word	Zealot,	G2207	Act1:13.31		
 Act1:13	Act1:13.t33	word	and	G2532	Act1:13.32		
 Act1:13	Act1:13.t34	word	Judas	G2455	Act1:13.33		
@@ -359,7 +359,7 @@ Act1:14	Act1:14.t11	word	[the]	G1135	None
 Act1:14	Act1:14.t12	word	women	G1135	Act1:14.12		
 Act1:14	Act1:14.t13	word	and	G2532	Act1:14.13		
 Act1:14	Act1:14.t14	word	Mary	G3137	Act1:14.14		
-Act1:14	Act1:14.t15	word	the	G3588			Act1:14.06+Act1:14.09+Act1:14.15+Act1:14.17+Act1:14.21
+Act1:14	Act1:14.t15	word	the	G3588	Act1:14.15		
 Act1:14	Act1:14.t16	word	mother	G3384	Act1:14.16		
 Act1:14	Act1:14.t17	word	of	G2424	Act1:14.18		
 Act1:14	Act1:14.t18	word	Jesus,	G2424	Act1:14.18		
@@ -375,7 +375,7 @@ Act1:15	Act1:15.t5	word	Peter	G4074	Act1:15.07
 Act1:15	Act1:15.t6	word	stood	G450	Act1:15.06		
 Act1:15	Act1:15.t7	word	up	G450	Act1:15.06		
 Act1:15	Act1:15.t8	word	among	G3319	Act1:15.09		
-Act1:15	Act1:15.t9	word	the	G3588			Act1:15.03+Act1:15.10+Act1:15.18
+Act1:15	Act1:15.t9	word	the	G3588	Act1:15.10		
 Act1:15	Act1:15.t10	word	brothers	G80	Act1:15.11		
 Act1:15	Act1:15.t11	word	(a	G1909			Act1:15.03+Act1:15.10+Act1:15.18
 Act1:15	Act1:15.t12	word	gathering	G1909	Act1:15.17		
@@ -388,14 +388,14 @@ Act1:15	Act1:15.t18	word	twenty)	G1501	Act1:15.22
 Act1:15	Act1:15.t19	word	[and]	G3588	None		
 Act1:15	Act1:15.t20	word	said,	G2036	Act1:15.12		
 Act1:16	Act1:16.t1	word	“Brothers,	G80	Act1:16.02		
-Act1:16	Act1:16.t2	word	the	G3588			Act1:16.05+Act1:16.10+Act1:16.12+Act1:16.19+Act1:16.22+Act1:16.24
+Act1:16	Act1:16.t2	word	the	G3588	Act1:16.05		
 Act1:16	Act1:16.t3	word	Scripture	G1124	Act1:16.06		
 Act1:16	Act1:16.t4	word	had	G1163	Act1:16.03		
 Act1:16	Act1:16.t5	word	to	G1163	Act1:16.03		
 Act1:16	Act1:16.t6	word	be	G4137	Act1:16.04		
 Act1:16	Act1:16.t7	word	fulfilled	G4137	Act1:16.04		
 Act1:16	Act1:16.t8	word	that	G3739	Act1:16.08		
-Act1:16	Act1:16.t9	word	the	G3588			Act1:16.05+Act1:16.10+Act1:16.12+Act1:16.19+Act1:16.22+Act1:16.24
+Act1:16	Act1:16.t9	word	the	G3588	Act1:16.12		
 Act1:16	Act1:16.t10	word	Holy	G40	Act1:16.13		
 Act1:16	Act1:16.t11	word	Spirit	G4151	Act1:16.11		
 Act1:16	Act1:16.t12	word	foretold	G4277	Act1:16.09		
@@ -532,7 +532,7 @@ Act1:21	Act1:21.t15	word	us	G1473	Act1:21.05
 Act1:21	Act1:21.t16	word	[the]	G3956	None		
 Act1:21	Act1:21.t17	word	whole	G3956	Act1:21.08		
 Act1:21	Act1:21.t18	word	time	G5550	Act1:21.09		
-Act1:21	Act1:21.t19	word	the	G3588			Act1:21.03+Act1:21.17
+Act1:21	Act1:21.t19	word	the	G3588	Act1:21.17		
 Act1:21	Act1:21.t20	word	Lord	G2962	Act1:21.18		
 Act1:21	Act1:21.t21	word	Jesus	G2424	Act1:21.19		
 Act1:21	Act1:21.t22	word	went	G1525	Act1:21.14		
@@ -546,7 +546,7 @@ Act1:22	Act1:22.t2	word	from	G575	Act1:22.02
 Act1:22	Act1:22.t3	word	John’s	G2491	Act1:22.05		
 Act1:22	Act1:22.t4	word	baptism	G908	Act1:22.04		
 Act1:22	Act1:22.t5	word	until	G2193	Act1:22.06		
-Act1:22	Act1:22.t6	word	the	G3588			Act1:22.03+Act1:22.07+Act1:22.14
+Act1:22	Act1:22.t6	word	the	G3588	Act1:22.07		
 Act1:22	Act1:22.t7	word	day	G2250	Act1:22.08		
 Act1:22	Act1:22.t8	word	[Jesus]	G353	None		
 Act1:22	Act1:22.t9	word	was	G353	Act1:22.10		
@@ -621,7 +621,7 @@ Act1:26	Act1:26.t3	word	they	G1325	Act1:26.02
 Act1:26	Act1:26.t4	word	cast	G1325	Act1:26.02		
 Act1:26	Act1:26.t5	word	lots,	G2819	Act1:26.03		
 Act1:26	Act1:26.t6	word	and	G2532	Act1:26.05		
-Act1:26	Act1:26.t7	word	the	G3588			Act1:26.07+Act1:26.14
+Act1:26	Act1:26.t7	word	the	G3588	Act1:26.07		
 Act1:26	Act1:26.t8	word	lot	G2819	Act1:26.08		
 Act1:26	Act1:26.t9	word	fell	G4098	Act1:26.06		
 Act1:26	Act1:26.t10	word	to	G1909	Act1:26.09		
@@ -631,6 +631,6 @@ Act1:26	Act1:26.t13	word	he	G4785	Act1:26.12
 Act1:26	Act1:26.t14	word	was	G4785	Act1:26.12		
 Act1:26	Act1:26.t15	word	added	G4785	Act1:26.12		
 Act1:26	Act1:26.t16	word	to	G3326	Act1:26.13		
-Act1:26	Act1:26.t17	word	the	G3588			Act1:26.07+Act1:26.14
+Act1:26	Act1:26.t17	word	the	G3588	Act1:26.14		
 Act1:26	Act1:26.t18	word	eleven	G1733	Act1:26.15		
 Act1:26	Act1:26.t19	word	apostles.	G652	Act1:26.16		

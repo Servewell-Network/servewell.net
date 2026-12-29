@@ -9,12 +9,12 @@ Mat13:1	Mat13:1.t7	word	Jesus	G2424	Mat13:1.08
 Mat13:1	Mat13:1.t8	word	went	G1831	Mat13:1.06		
 Mat13:1	Mat13:1.t9	word	out	G1831	Mat13:1.06		
 Mat13:1	Mat13:1.t10	word	of	G3588	Mat13:1.03		
-Mat13:1	Mat13:1.t11	word	the	G3588			Mat13:1.03+Mat13:1.07+Mat13:1.10+Mat13:1.14
+Mat13:1	Mat13:1.t11	word	the	G3588	Mat13:1.10		
 Mat13:1	Mat13:1.t12	word	house	G3614	Mat13:1.11		
 Mat13:1	Mat13:1.t13	word	[and]	G2521	None		
 Mat13:1	Mat13:1.t14	word	sat	G2521	Mat13:1.12		
 Mat13:1	Mat13:1.t15	word	by	G3844	Mat13:1.13		
-Mat13:1	Mat13:1.t16	word	the	G3588			Mat13:1.03+Mat13:1.07+Mat13:1.10+Mat13:1.14
+Mat13:1	Mat13:1.t16	word	the	G3588	Mat13:1.14		
 Mat13:1	Mat13:1.t17	word	sea.	G2281	Mat13:1.15		
 Mat13:2	Mat13:2.t1	word	[Such]	G2532	None		
 Mat13:2	Mat13:2.t2	word	large	G4183	Mat13:2.06		
@@ -33,11 +33,11 @@ Mat13:2	Mat13:2.t14	word	sat	G2521	Mat13:2.13
 Mat13:2	Mat13:2.t15	word	down,	G2521	Mat13:2.13		
 Mat13:2	Mat13:2.t16	word	while	G2532	Mat13:2.01		
 Mat13:2	Mat13:2.t17	word	all	G3956	Mat13:2.15		
-Mat13:2	Mat13:2.t18	word	the	G3588			Mat13:2.10+Mat13:2.16+Mat13:2.19
+Mat13:2	Mat13:2.t18	word	the	G3588	Mat13:2.16		
 Mat13:2	Mat13:2.t19	word	people	G3793	Mat13:2.17		
 Mat13:2	Mat13:2.t20	word	stood	G2476	Mat13:2.21		
 Mat13:2	Mat13:2.t21	word	on	G1909	Mat13:2.18		
-Mat13:2	Mat13:2.t22	word	the	G3588			Mat13:2.10+Mat13:2.16+Mat13:2.19
+Mat13:2	Mat13:2.t22	word	the	G3588	Mat13:2.19		
 Mat13:2	Mat13:2.t23	word	shore.	G123	Mat13:2.20		
 Mat13:3	Mat13:3.t1	Paragraph Start					
 Mat13:3	Mat13:3.t2	word	And	G2532	Mat13:3.01		
@@ -67,10 +67,10 @@ Mat13:4	Mat13:4.t6	word	some	G3739	Mat13:4.06
 Mat13:4	Mat13:4.t7	word	[seed]	G3739	None		
 Mat13:4	Mat13:4.t8	word	fell	G4098	Mat13:4.08		
 Mat13:4	Mat13:4.t9	word	along	G3844	Mat13:4.09		
-Mat13:4	Mat13:4.t10	word	the	G3588			Mat13:4.03+Mat13:4.10+Mat13:4.14
+Mat13:4	Mat13:4.t10	word	the	G3588	Mat13:4.10		
 Mat13:4	Mat13:4.t11	word	path,	G3598	Mat13:4.11		
 Mat13:4	Mat13:4.t12	word	and	G2532	Mat13:4.12		
-Mat13:4	Mat13:4.t13	word	the	G3588			Mat13:4.03+Mat13:4.10+Mat13:4.14
+Mat13:4	Mat13:4.t13	word	the	G3588	Mat13:4.14		
 Mat13:4	Mat13:4.t14	word	birds	G4071	Mat13:4.15		
 Mat13:4	Mat13:4.t15	word	came	G2064	Mat13:4.13		
 Mat13:4	Mat13:4.t16	word	[and]	G2719	None		
@@ -159,7 +159,7 @@ Mat13:10	Mat13:10.t1	Heading	The Purpose of Jesus’ Parables
 Mat13:10	Mat13:10.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../isaiah/6.htm|>Isaiah 6:1–13</a>; <a href =|../mark/4.htm#10|>Mark 4:10–12</a>; <a href =|../luke/8.htm#9|>Luke 8:9–10</a>)</span>				
 Mat13:10	Mat13:10.t3	Paragraph Start					
 Mat13:10	Mat13:10.t4	word	Then	G2532	Mat13:10.01		
-Mat13:10	Mat13:10.t5	word	the	G3588			Mat13:10.03
+Mat13:10	Mat13:10.t5	word	the	G3588	Mat13:10.03		
 Mat13:10	Mat13:10.t6	word	disciples	G3101	Mat13:10.04		
 Mat13:10	Mat13:10.t7	word	came	G4334	Mat13:10.02		
 Mat13:10	Mat13:10.t8	word	to	G4334	Mat13:10.02		
@@ -182,10 +182,10 @@ Mat13:11	Mat13:11.t4	Paragraph Start
 Mat13:11	Mat13:11.t5	word	“The	G1097			Mat13:11.01+Mat13:11.10+Mat13:11.12+Mat13:11.14
 Mat13:11	Mat13:11.t6	word	knowledge	G1097	Mat13:11.09		
 Mat13:11	Mat13:11.t7	word	of	G3588	Mat13:11.12		
-Mat13:11	Mat13:11.t8	word	the	G3588			Mat13:11.01+Mat13:11.10+Mat13:11.12+Mat13:11.14
+Mat13:11	Mat13:11.t8	word	the	G3588	Mat13:11.10		
 Mat13:11	Mat13:11.t9	word	mysteries	G3466	Mat13:11.11		
 Mat13:11	Mat13:11.t10	word	of	G3588	Mat13:11.12		
-Mat13:11	Mat13:11.t11	word	the	G3588			Mat13:11.01+Mat13:11.10+Mat13:11.12+Mat13:11.14
+Mat13:11	Mat13:11.t11	word	the	G3588	Mat13:11.12		
 Mat13:11	Mat13:11.t12	word	kingdom	G932	Mat13:11.13		
 Mat13:11	Mat13:11.t13	word	of	G3588	Mat13:11.14		
 Mat13:11	Mat13:11.t14	word	heaven	G3772	Mat13:11.15		
@@ -254,7 +254,7 @@ Mat13:13	Mat13:13.t27	Footnotes	See Deuteronomy 29:4, Isaiah 42:20, Jeremiah 5:2
 Mat13:14	Mat13:14.t1	Paragraph Start					
 Mat13:14	Mat13:14.t2	word	In	G846	Mat13:14.10		
 Mat13:14	Mat13:14.t3	word	them	G846	Mat13:14.04		
-Mat13:14	Mat13:14.t4	word	the	G3588			Mat13:14.05+Mat13:14.08
+Mat13:14	Mat13:14.t4	word	the	G3588	Mat13:14.05		
 Mat13:14	Mat13:14.t5	word	prophecy	G4394	Mat13:14.06		
 Mat13:14	Mat13:14.t6	word	of	G2268	Mat13:14.07		
 Mat13:14	Mat13:14.t7	word	Isaiah	G2268	Mat13:14.07		
@@ -379,25 +379,25 @@ Mat13:18	Mat13:18.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../mark/4.h
 Mat13:18	Mat13:18.t3	Paragraph Start					
 Mat13:18	Mat13:18.t4	word	Consider,	G191	Mat13:18.03		
 Mat13:18	Mat13:18.t5	word	then,	G3767	Mat13:18.02		
-Mat13:18	Mat13:18.t6	word	the	G3588			Mat13:18.04+Mat13:18.06
+Mat13:18	Mat13:18.t6	word	the	G3588	Mat13:18.04		
 Mat13:18	Mat13:18.t7	word	parable	G3850	Mat13:18.05		
 Mat13:18	Mat13:18.t8	word	of	G3588	Mat13:18.06		
-Mat13:18	Mat13:18.t9	word	the	G3588			Mat13:18.04+Mat13:18.06
+Mat13:18	Mat13:18.t9	word	the	G3588	Mat13:18.06		
 Mat13:18	Mat13:18.t10	word	sower:	G4687	Mat13:18.07		
 Mat13:19	Mat13:19.t1	word	When	G3956	Mat13:19.01		
 Mat13:19	Mat13:19.t2	word	anyone	G3956	Mat13:19.01		
 Mat13:19	Mat13:19.t3	word	hears	G191	Mat13:19.02		
-Mat13:19	Mat13:19.t4	word	the	G3588			Mat13:19.03+Mat13:19.05+Mat13:19.11+Mat13:19.15+Mat13:19.18+Mat13:19.23+Mat13:19.25
+Mat13:19	Mat13:19.t4	word	the	G3588	Mat13:19.03		
 Mat13:19	Mat13:19.t5	word	message	G3056	Mat13:19.04		
 Mat13:19	Mat13:19.t6	word	of	G3588	Mat13:19.05		
-Mat13:19	Mat13:19.t7	word	the	G3588			Mat13:19.03+Mat13:19.05+Mat13:19.11+Mat13:19.15+Mat13:19.18+Mat13:19.23+Mat13:19.25
+Mat13:19	Mat13:19.t7	word	the	G3588	Mat13:19.05		
 Mat13:19	Mat13:19.t8	word	kingdom	G932	Mat13:19.06		
 Mat13:19	Mat13:19.t9	word	but	G2532	Mat13:19.07		
 Mat13:19	Mat13:19.t10	word	{does}	G3361	None		
 Mat13:19	Mat13:19.t11	word	not	G3361	Mat13:19.08		
 Mat13:19	Mat13:19.t12	word	understand	G4920	Mat13:19.09		
 Mat13:19	Mat13:19.t13	word	[it],	G4920	None		
-Mat13:19	Mat13:19.t14	word	the	G3588			Mat13:19.03+Mat13:19.05+Mat13:19.11+Mat13:19.15+Mat13:19.18+Mat13:19.23+Mat13:19.25
+Mat13:19	Mat13:19.t14	word	the	G3588	Mat13:19.11		
 Mat13:19	Mat13:19.t15	word	evil	G4190	Mat13:19.12		
 Mat13:19	Mat13:19.t16	word	one	G4190	Mat13:19.12		
 Mat13:19	Mat13:19.t17	word	comes	G2064	Mat13:19.10		
@@ -417,7 +417,7 @@ Mat13:19	Mat13:19.t30	word	[seed]	G3588	None
 Mat13:19	Mat13:19.t31	word	sown	G4687	Mat13:19.27		
 Mat13:19	Mat13:19.t32	Footnotes	Literally <i>the one sown</i>; also in verses 20, 22, and 23				
 Mat13:19	Mat13:19.t33	word	along	G3844	Mat13:19.24		
-Mat13:19	Mat13:19.t34	word	the	G3588			Mat13:19.03+Mat13:19.05+Mat13:19.11+Mat13:19.15+Mat13:19.18+Mat13:19.23+Mat13:19.25
+Mat13:19	Mat13:19.t34	word	the	G3588	Mat13:19.25		
 Mat13:19	Mat13:19.t35	word	path.	G3598	Mat13:19.26		
 Mat13:20	Mat13:20.t1	Paragraph Start					
 Mat13:20	Mat13:20.t2	word	The	G3588			Mat13:20.01+Mat13:20.04+Mat13:20.09+Mat13:20.10
@@ -431,7 +431,7 @@ Mat13:20	Mat13:20.t9	word	the	G3588			Mat13:20.01+Mat13:20.04+Mat13:20.09+Mat13:
 Mat13:20	Mat13:20.t10	word	[one	G3588	None		
 Mat13:20	Mat13:20.t11	word	who]	G3588	None		
 Mat13:20	Mat13:20.t12	word	hears	G191	Mat13:20.12		
-Mat13:20	Mat13:20.t13	word	the	G3588			Mat13:20.01+Mat13:20.04+Mat13:20.09+Mat13:20.10
+Mat13:20	Mat13:20.t13	word	the	G3588	Mat13:20.10		
 Mat13:20	Mat13:20.t14	word	word	G3056	Mat13:20.11		
 Mat13:20	Mat13:20.t15	word	and	G2532	Mat13:20.13		
 Mat13:20	Mat13:20.t16	word	at	G2112	Mat13:20.14		
@@ -459,7 +459,7 @@ Mat13:21	Mat13:21.t16	word	persecution	G1375	Mat13:21.14
 Mat13:21	Mat13:21.t17	word	comes	G1096	Mat13:21.10		
 Mat13:21	Mat13:21.t18	word	because	G1223	Mat13:21.15		
 Mat13:21	Mat13:21.t19	word	of	G1223	Mat13:21.15		
-Mat13:21	Mat13:21.t20	word	the	G3588			Mat13:21.16
+Mat13:21	Mat13:21.t20	word	the	G3588	Mat13:21.16		
 Mat13:21	Mat13:21.t21	word	word,	G3056	Mat13:21.17		
 Mat13:21	Mat13:21.t22	word	he	G4624	Mat13:21.19		
 Mat13:21	Mat13:21.t23	word	quickly	G4624	Mat13:21.19		
@@ -470,28 +470,28 @@ Mat13:22	Mat13:22.t2	word	The	G3588			Mat13:22.01+Mat13:22.04+Mat13:22.09+Mat13:
 Mat13:22	Mat13:22.t3	word	[seed]	G3588	None		
 Mat13:22	Mat13:22.t4	word	sown	G4687	Mat13:22.06		
 Mat13:22	Mat13:22.t5	word	among	G1519	Mat13:22.03		
-Mat13:22	Mat13:22.t6	word	the	G3588			Mat13:22.01+Mat13:22.04+Mat13:22.09+Mat13:22.10+Mat13:22.14+Mat13:22.16+Mat13:22.20+Mat13:22.22+Mat13:22.25
+Mat13:22	Mat13:22.t6	word	the	G3588	Mat13:22.04		
 Mat13:22	Mat13:22.t7	word	thorns	G173	Mat13:22.05		
 Mat13:22	Mat13:22.t8	word	is	G1510	Mat13:22.08		
 Mat13:22	Mat13:22.t9	word	the	G3588			Mat13:22.01+Mat13:22.04+Mat13:22.09+Mat13:22.10+Mat13:22.14+Mat13:22.16+Mat13:22.20+Mat13:22.22+Mat13:22.25
 Mat13:22	Mat13:22.t10	word	[one	G3588	None		
 Mat13:22	Mat13:22.t11	word	who]	G3588	None		
 Mat13:22	Mat13:22.t12	word	hears	G191	Mat13:22.12		
-Mat13:22	Mat13:22.t13	word	the	G3588			Mat13:22.01+Mat13:22.04+Mat13:22.09+Mat13:22.10+Mat13:22.14+Mat13:22.16+Mat13:22.20+Mat13:22.22+Mat13:22.25
+Mat13:22	Mat13:22.t13	word	the	G3588	Mat13:22.25		
 Mat13:22	Mat13:22.t14	word	word,	G3056	Mat13:22.26		
 Mat13:22	Mat13:22.t15	word	but	G2532	Mat13:22.13		
-Mat13:22	Mat13:22.t16	word	the	G3588			Mat13:22.01+Mat13:22.04+Mat13:22.09+Mat13:22.10+Mat13:22.14+Mat13:22.16+Mat13:22.20+Mat13:22.22+Mat13:22.25
+Mat13:22	Mat13:22.t16	word	the	G3588	Mat13:22.14		
 Mat13:22	Mat13:22.t17	word	worries	G3308	Mat13:22.15		
 Mat13:22	Mat13:22.t18	word	of	G3588	Mat13:22.16		
 Mat13:22	Mat13:22.t19	word	this	G3778	Mat13:22.18		
 Mat13:22	Mat13:22.t20	word	life	G165	Mat13:22.17		
 Mat13:22	Mat13:22.t21	word	and	G2532	Mat13:22.19		
-Mat13:22	Mat13:22.t22	word	the	G3588			Mat13:22.01+Mat13:22.04+Mat13:22.09+Mat13:22.10+Mat13:22.14+Mat13:22.16+Mat13:22.20+Mat13:22.22+Mat13:22.25
+Mat13:22	Mat13:22.t22	word	the	G3588	Mat13:22.20		
 Mat13:22	Mat13:22.t23	word	deceitfulness	G539	Mat13:22.21		
 Mat13:22	Mat13:22.t24	word	of	G4149	Mat13:22.23		
 Mat13:22	Mat13:22.t25	word	wealth	G4149	Mat13:22.23		
 Mat13:22	Mat13:22.t26	word	choke	G4846	Mat13:22.24		
-Mat13:22	Mat13:22.t27	word	the	G3588			Mat13:22.01+Mat13:22.04+Mat13:22.09+Mat13:22.10+Mat13:22.14+Mat13:22.16+Mat13:22.20+Mat13:22.22+Mat13:22.25
+Mat13:22	Mat13:22.t27	word	the	G3588	Mat13:22.25		
 Mat13:22	Mat13:22.t28	word	word,	G3056	Mat13:22.26		
 Mat13:22	Mat13:22.t29	word	and	G2532	Mat13:22.27		
 Mat13:22	Mat13:22.t30	word	it	G1096	Mat13:22.29		
@@ -510,7 +510,7 @@ Mat13:23	Mat13:23.t10	word	the	G3588			Mat13:23.01+Mat13:23.04+Mat13:23.06+Mat13
 Mat13:23	Mat13:23.t11	word	[one	G3588	None		
 Mat13:23	Mat13:23.t12	word	who]	G3588	None		
 Mat13:23	Mat13:23.t13	word	hears	G191	Mat13:23.14		
-Mat13:23	Mat13:23.t14	word	the	G3588			Mat13:23.01+Mat13:23.04+Mat13:23.06+Mat13:23.11+Mat13:23.12
+Mat13:23	Mat13:23.t14	word	the	G3588	Mat13:23.12		
 Mat13:23	Mat13:23.t15	word	word	G3056	Mat13:23.13		
 Mat13:23	Mat13:23.t16	word	[and]	G2532	None		
 Mat13:23	Mat13:23.t17	word	understands	G4920	Mat13:23.16		
@@ -538,7 +538,7 @@ Mat13:24	Mat13:24.t7	word	them	G846	Mat13:24.04
 Mat13:24	Mat13:24.t8	word	another	G243	Mat13:24.01		
 Mat13:24	Mat13:24.t9	word	parable:	G3850	Mat13:24.02		
 Mat13:24	Mat13:24.t10	Paragraph Start					
-Mat13:24	Mat13:24.t11	word	“The	G3588			Mat13:24.07+Mat13:24.09+Mat13:24.16
+Mat13:24	Mat13:24.t11	word	“The	G3588	Mat13:24.07		
 Mat13:24	Mat13:24.t12	word	kingdom	G932	Mat13:24.08		
 Mat13:24	Mat13:24.t13	word	of	G3588	Mat13:24.07		
 Mat13:24	Mat13:24.t14	word	heaven	G3772	Mat13:24.10		
@@ -565,26 +565,26 @@ Mat13:25	Mat13:25.t9	word	and	G2532	Mat13:25.11
 Mat13:25	Mat13:25.t10	word	sowed	G4687	Mat13:25.11		
 Mat13:25	Mat13:25.t11	word	weeds	G2215	Mat13:25.13		
 Mat13:25	Mat13:25.t12	word	among	G303	Mat13:25.14		
-Mat13:25	Mat13:25.t13	word	the	G3588			Mat13:25.03+Mat13:25.05+Mat13:25.09+Mat13:25.16
+Mat13:25	Mat13:25.t13	word	the	G3588	Mat13:25.16		
 Mat13:25	Mat13:25.t14	word	wheat,	G4621	Mat13:25.17		
 Mat13:25	Mat13:25.t15	word	and	G2532	Mat13:25.18		
 Mat13:25	Mat13:25.t16	word	slipped	G565	Mat13:25.19		
 Mat13:25	Mat13:25.t17	word	away.	G565	Mat13:25.19		
 Mat13:26	Mat13:26.t1	word	When	G3753	Mat13:26.01		
-Mat13:26	Mat13:26.t2	word	the	G3588			Mat13:26.04+Mat13:26.12
+Mat13:26	Mat13:26.t2	word	the	G3588	Mat13:26.04		
 Mat13:26	Mat13:26.t3	word	wheat	G5528	Mat13:26.05		
 Mat13:26	Mat13:26.t4	word	sprouted	G985	Mat13:26.03		
 Mat13:26	Mat13:26.t5	word	and	G2532	Mat13:26.06		
 Mat13:26	Mat13:26.t6	word	bore	G4160	Mat13:26.08		
 Mat13:26	Mat13:26.t7	word	grain,	G2590	Mat13:26.07		
 Mat13:26	Mat13:26.t8	word	then	G5119	Mat13:26.09		
-Mat13:26	Mat13:26.t9	word	the	G3588			Mat13:26.04+Mat13:26.12
+Mat13:26	Mat13:26.t9	word	the	G3588	Mat13:26.12		
 Mat13:26	Mat13:26.t10	word	weeds	G2215	Mat13:26.13		
 Mat13:26	Mat13:26.t11	word	also	G2532	Mat13:26.11		
 Mat13:26	Mat13:26.t12	word	appeared.	G5316	Mat13:26.10		
 Mat13:26	Mat13:26.t13	End Text	</span>				
 Mat13:27	Mat13:27.t1	Paragraph Start					
-Mat13:27	Mat13:27.t2	word	The	G3588			Mat13:27.03+Mat13:27.05+Mat13:27.15+Mat13:27.21
+Mat13:27	Mat13:27.t2	word	The	G3588	Mat13:27.05		
 Mat13:27	Mat13:27.t3	word	owner’s	G3617	Mat13:27.06		
 Mat13:27	Mat13:27.t4	word	servants	G1401	Mat13:27.04		
 Mat13:27	Mat13:27.t5	word	came	G4334	Mat13:27.01		
@@ -638,13 +638,13 @@ Mat13:29	Mat13:29.t4	word	said,	G5346	Mat13:29.03
 Mat13:29	Mat13:29.t5	word	‘if	G4219	Mat13:29.03		
 Mat13:29	Mat13:29.t6	word	you	G4816	Mat13:29.09		
 Mat13:29	Mat13:29.t7	word	pull	G4816	Mat13:29.06		
-Mat13:29	Mat13:29.t8	word	the	G3588			Mat13:29.01+Mat13:29.07+Mat13:29.12
+Mat13:29	Mat13:29.t8	word	the	G3588	Mat13:29.07		
 Mat13:29	Mat13:29.t9	word	weeds	G2215	Mat13:29.08		
 Mat13:29	Mat13:29.t10	word	[now],	G2215	None		
 Mat13:29	Mat13:29.t11	word	you	G1610	Mat13:29.09		
 Mat13:29	Mat13:29.t12	word	might	G1610	Mat13:29.09		
 Mat13:29	Mat13:29.t13	word	uproot	G1610	Mat13:29.09		
-Mat13:29	Mat13:29.t14	word	the	G3588			Mat13:29.01+Mat13:29.07+Mat13:29.12
+Mat13:29	Mat13:29.t14	word	the	G3588	Mat13:29.12		
 Mat13:29	Mat13:29.t15	word	wheat	G4621	Mat13:29.13		
 Mat13:29	Mat13:29.t16	word	with	G260	Mat13:29.10		
 Mat13:29	Mat13:29.t17	word	them.	G846	Mat13:29.11		
@@ -653,7 +653,7 @@ Mat13:30	Mat13:30.t2	word	both	G297	Mat13:30.03
 Mat13:30	Mat13:30.t3	word	grow	G4885	Mat13:30.02		
 Mat13:30	Mat13:30.t4	word	together	G4885	Mat13:30.02		
 Mat13:30	Mat13:30.t5	word	until	G2193	Mat13:30.04		
-Mat13:30	Mat13:30.t6	word	the	G3588			Mat13:30.05+Mat13:30.09+Mat13:30.11+Mat13:30.14+Mat13:30.18+Mat13:30.26+Mat13:30.29+Mat13:30.34
+Mat13:30	Mat13:30.t6	word	the	G3588	Mat13:30.05		
 Mat13:30	Mat13:30.t7	word	harvest.	G2326	Mat13:30.06		
 Mat13:30	Mat13:30.t8	word	At	G1722	Mat13:30.08		
 Mat13:30	Mat13:30.t9	word	that	G1722	Mat13:30.08		
@@ -661,11 +661,11 @@ Mat13:30	Mat13:30.t10	word	time	G1722	Mat13:30.08
 Mat13:30	Mat13:30.t11	word	I	G2046	Mat13:30.13		
 Mat13:30	Mat13:30.t12	word	will	G2046	Mat13:30.13		
 Mat13:30	Mat13:30.t13	word	tell	G2046	Mat13:30.12		
-Mat13:30	Mat13:30.t14	word	the	G3588			Mat13:30.05+Mat13:30.09+Mat13:30.11+Mat13:30.14+Mat13:30.18+Mat13:30.26+Mat13:30.29+Mat13:30.34
+Mat13:30	Mat13:30.t14	word	the	G3588	Mat13:30.14		
 Mat13:30	Mat13:30.t15	word	harvesters:	G2327	Mat13:30.15		
 Mat13:30	Mat13:30.t16	word	First	G4412	Mat13:30.17		
 Mat13:30	Mat13:30.t17	word	collect	G4816	Mat13:30.16		
-Mat13:30	Mat13:30.t18	word	the	G3588			Mat13:30.05+Mat13:30.09+Mat13:30.11+Mat13:30.14+Mat13:30.18+Mat13:30.26+Mat13:30.29+Mat13:30.34
+Mat13:30	Mat13:30.t18	word	the	G3588	Mat13:30.18		
 Mat13:30	Mat13:30.t19	word	weeds	G2215	Mat13:30.19		
 Mat13:30	Mat13:30.t20	word	and	G2532	Mat13:30.20		
 Mat13:30	Mat13:30.t21	word	tie	G1210	Mat13:30.21		
@@ -692,7 +692,7 @@ Mat13:31	Mat13:31.t7	word	them	G846	Mat13:31.04
 Mat13:31	Mat13:31.t8	word	another	G243	Mat13:31.01		
 Mat13:31	Mat13:31.t9	word	parable:	G3850	Mat13:31.02		
 Mat13:31	Mat13:31.t10	Paragraph Start					
-Mat13:31	Mat13:31.t11	word	“The	G3588			Mat13:31.08+Mat13:31.10+Mat13:31.19
+Mat13:31	Mat13:31.t11	word	“The	G3588	Mat13:31.08		
 Mat13:31	Mat13:31.t12	word	kingdom	G932	Mat13:31.09		
 Mat13:31	Mat13:31.t13	word	of	G3588	Mat13:31.08		
 Mat13:31	Mat13:31.t14	word	heaven	G3772	Mat13:31.11		
@@ -733,10 +733,10 @@ Mat13:32	Mat13:32.t20	word	a	G1186			Mat13:32.06+Mat13:32.12+Mat13:32.20+Mat13:3
 Mat13:32	Mat13:32.t21	word	tree,	G1186	Mat13:32.17		
 Mat13:32	Mat13:32.t22	word	so	G5620	Mat13:32.18		
 Mat13:32	Mat13:32.t23	word	that	G5620	Mat13:32.18		
-Mat13:32	Mat13:32.t24	word	the	G3588			Mat13:32.06+Mat13:32.12+Mat13:32.20+Mat13:32.22+Mat13:32.27
+Mat13:32	Mat13:32.t24	word	the	G3588	Mat13:32.20		
 Mat13:32	Mat13:32.t25	word	birds	G4071	Mat13:32.21		
 Mat13:32	Mat13:32.t26	word	of	G3588	Mat13:32.20		
-Mat13:32	Mat13:32.t27	word	the	G3588			Mat13:32.06+Mat13:32.12+Mat13:32.20+Mat13:32.22+Mat13:32.27
+Mat13:32	Mat13:32.t27	word	the	G3588	Mat13:32.22		
 Mat13:32	Mat13:32.t28	word	air	G3772	Mat13:32.23		
 Mat13:32	Mat13:32.t29	word	come	G2064	Mat13:32.19		
 Mat13:32	Mat13:32.t30	word	and	G2532	Mat13:32.24		
@@ -755,7 +755,7 @@ Mat13:33	Mat13:33.t7	word	still	G243	Mat13:33.01
 Mat13:33	Mat13:33.t8	word	another	G243	Mat13:33.01		
 Mat13:33	Mat13:33.t9	word	parable:	G3850	Mat13:33.02		
 Mat13:33	Mat13:33.t10	Paragraph Start					
-Mat13:33	Mat13:33.t11	word	“The	G3588			Mat13:33.07+Mat13:33.09
+Mat13:33	Mat13:33.t11	word	“The	G3588	Mat13:33.07		
 Mat13:33	Mat13:33.t12	word	kingdom	G932	Mat13:33.08		
 Mat13:33	Mat13:33.t13	word	of	G3588	Mat13:33.07		
 Mat13:33	Mat13:33.t14	word	heaven	G3772	Mat13:33.10		
@@ -789,7 +789,7 @@ Mat13:34	Mat13:34.t6	word	all	G3956	Mat13:34.02
 Mat13:34	Mat13:34.t7	word	these	G3778	Mat13:34.01		
 Mat13:34	Mat13:34.t8	word	things	G3778	Mat13:34.01		
 Mat13:34	Mat13:34.t9	word	to	G3588	Mat13:34.08		
-Mat13:34	Mat13:34.t10	word	the	G3588			Mat13:34.04+Mat13:34.08
+Mat13:34	Mat13:34.t10	word	the	G3588	Mat13:34.08		
 Mat13:34	Mat13:34.t11	word	crowds	G3793	Mat13:34.09		
 Mat13:34	Mat13:34.t12	word	in	G1722	Mat13:34.06		
 Mat13:34	Mat13:34.t13	word	parables.	G3850	Mat13:34.07		
@@ -810,7 +810,7 @@ Mat13:35	Mat13:35.t4	word	what	G3588	Mat13:35.03
 Mat13:35	Mat13:35.t5	word	was	G2046	Mat13:35.04		
 Mat13:35	Mat13:35.t6	word	spoken	G2046	Mat13:35.04		
 Mat13:35	Mat13:35.t7	word	through	G1223	Mat13:35.05		
-Mat13:35	Mat13:35.t8	word	the	G3588			Mat13:35.03+Mat13:35.06+Mat13:35.12
+Mat13:35	Mat13:35.t8	word	the	G3588	Mat13:35.06		
 Mat13:35	Mat13:35.t9	word	prophet:	G4396	Mat13:35.07		
 Mat13:35	Mat13:35.t10	Paragraph Start					
 Mat13:35	Mat13:35.t11	word	“I	G455	Mat13:35.09		
@@ -839,12 +839,12 @@ Mat13:36	Mat13:36.t3	Paragraph Start
 Mat13:36	Mat13:36.t4	word	Then	G5119	Mat13:36.01		
 Mat13:36	Mat13:36.t5	word	[Jesus]	G863	None		
 Mat13:36	Mat13:36.t6	word	dismissed	G863	Mat13:36.02		
-Mat13:36	Mat13:36.t7	word	the	G3588			Mat13:36.03+Mat13:36.07+Mat13:36.09+Mat13:36.14+Mat13:36.20+Mat13:36.22+Mat13:36.24
+Mat13:36	Mat13:36.t7	word	the	G3588	Mat13:36.03		
 Mat13:36	Mat13:36.t8	word	crowds	G3793	Mat13:36.04		
 Mat13:36	Mat13:36.t9	word	[and]	G2064	None		
 Mat13:36	Mat13:36.t10	word	went	G2064	Mat13:36.05		
 Mat13:36	Mat13:36.t11	word	into	G1519	Mat13:36.06		
-Mat13:36	Mat13:36.t12	word	the	G3588			Mat13:36.03+Mat13:36.07+Mat13:36.09+Mat13:36.14+Mat13:36.20+Mat13:36.22+Mat13:36.24
+Mat13:36	Mat13:36.t12	word	the	G3588	Mat13:36.07		
 Mat13:36	Mat13:36.t13	word	house.	G3614	Mat13:36.08		
 Mat13:36	Mat13:36.t14	word	His	G846	Mat13:36.13		
 Mat13:36	Mat13:36.t15	word	disciples	G3101	Mat13:36.15		
@@ -856,52 +856,52 @@ Mat13:36	Mat13:36.t20	word	said,	G3004	Mat13:36.17
 Mat13:36	Mat13:36.t21	word	“Explain	G1285	Mat13:36.18		
 Mat13:36	Mat13:36.t22	word	to	G1473	Mat13:36.19		
 Mat13:36	Mat13:36.t23	word	us	G1473	Mat13:36.19		
-Mat13:36	Mat13:36.t24	word	the	G3588			Mat13:36.03+Mat13:36.07+Mat13:36.09+Mat13:36.14+Mat13:36.20+Mat13:36.22+Mat13:36.24
+Mat13:36	Mat13:36.t24	word	the	G3588	Mat13:36.20		
 Mat13:36	Mat13:36.t25	word	parable	G3850	Mat13:36.21		
 Mat13:36	Mat13:36.t26	word	of	G3588	Mat13:36.20		
-Mat13:36	Mat13:36.t27	word	the	G3588			Mat13:36.03+Mat13:36.07+Mat13:36.09+Mat13:36.14+Mat13:36.20+Mat13:36.22+Mat13:36.24
+Mat13:36	Mat13:36.t27	word	the	G3588	Mat13:36.22		
 Mat13:36	Mat13:36.t28	word	weeds	G2215	Mat13:36.23		
 Mat13:36	Mat13:36.t29	word	in	G3588	Mat13:36.22		
-Mat13:36	Mat13:36.t30	word	the	G3588			Mat13:36.03+Mat13:36.07+Mat13:36.09+Mat13:36.14+Mat13:36.20+Mat13:36.22+Mat13:36.24
+Mat13:36	Mat13:36.t30	word	the	G3588	Mat13:36.24		
 Mat13:36	Mat13:36.t31	word	field.”	G68	Mat13:36.25		
 Mat13:37	Mat13:37.t1	Paragraph Start					
 Mat13:37	Mat13:37.t2	word	He	G611	Mat13:37.04		
 Mat13:37	Mat13:37.t3	word	replied,	G611	Mat13:37.03		
 Mat13:37	Mat13:37.t4	Paragraph Start					
-Mat13:37	Mat13:37.t5	word	“The	G3588			Mat13:37.01+Mat13:37.06+Mat13:37.08+Mat13:37.12+Mat13:37.14
+Mat13:37	Mat13:37.t5	word	“The	G3588	Mat13:37.06		
 Mat13:37	Mat13:37.t6	word	[One]	G3588	None		
 Mat13:37	Mat13:37.t7	word	who	G4687	Mat13:37.07		
 Mat13:37	Mat13:37.t8	word	sows	G4687	Mat13:37.07		
-Mat13:37	Mat13:37.t9	word	the	G3588			Mat13:37.01+Mat13:37.06+Mat13:37.08+Mat13:37.12+Mat13:37.14
+Mat13:37	Mat13:37.t9	word	the	G3588	Mat13:37.08		
 Mat13:37	Mat13:37.t10	word	good	G2570	Mat13:37.09		
 Mat13:37	Mat13:37.t11	word	seed	G4690	Mat13:37.10		
 Mat13:37	Mat13:37.t12	word	is	G1510	Mat13:37.11		
-Mat13:37	Mat13:37.t13	word	the	G3588			Mat13:37.01+Mat13:37.06+Mat13:37.08+Mat13:37.12+Mat13:37.14
+Mat13:37	Mat13:37.t13	word	the	G3588	Mat13:37.12		
 Mat13:37	Mat13:37.t14	word	Son	G5207	Mat13:37.13		
 Mat13:37	Mat13:37.t15	word	of	G444	Mat13:37.15		
 Mat13:37	Mat13:37.t16	word	Man.	G444	Mat13:37.15		
 Mat13:38	Mat13:38.t1	word	[The]	G68	None		
 Mat13:38	Mat13:38.t2	word	field	G68	Mat13:38.03		
 Mat13:38	Mat13:38.t3	word	is	G1510	Mat13:38.04		
-Mat13:38	Mat13:38.t4	word	the	G3588			Mat13:38.01+Mat13:38.05+Mat13:38.07+Mat13:38.13+Mat13:38.15+Mat13:38.17+Mat13:38.21+Mat13:38.23
+Mat13:38	Mat13:38.t4	word	the	G3588	Mat13:38.05		
 Mat13:38	Mat13:38.t5	word	world,	G2889	Mat13:38.06		
 Mat13:38	Mat13:38.t6	word	and	G1161	Mat13:38.08		
 Mat13:38	Mat13:38.t7	word	[the]	G2570	None		
 Mat13:38	Mat13:38.t8	word	good	G2570	Mat13:38.09		
 Mat13:38	Mat13:38.t9	word	seed	G4690	Mat13:38.10		
 Mat13:38	Mat13:38.t10	word	represents	G3778	Mat13:38.11		
-Mat13:38	Mat13:38.t11	word	the	G3588			Mat13:38.01+Mat13:38.05+Mat13:38.07+Mat13:38.13+Mat13:38.15+Mat13:38.17+Mat13:38.21+Mat13:38.23
+Mat13:38	Mat13:38.t11	word	the	G3588	Mat13:38.13		
 Mat13:38	Mat13:38.t12	word	sons	G5207	Mat13:38.14		
 Mat13:38	Mat13:38.t13	word	of	G3588	Mat13:38.15		
-Mat13:38	Mat13:38.t14	word	the	G3588			Mat13:38.01+Mat13:38.05+Mat13:38.07+Mat13:38.13+Mat13:38.15+Mat13:38.17+Mat13:38.21+Mat13:38.23
+Mat13:38	Mat13:38.t14	word	the	G3588	Mat13:38.15		
 Mat13:38	Mat13:38.t15	word	kingdom.	G932	Mat13:38.16		
 Mat13:38	Mat13:38.t16	word	[The]	G2215	None		
 Mat13:38	Mat13:38.t17	word	weeds	G2215	Mat13:38.19		
 Mat13:38	Mat13:38.t18	word	are	G1510	Mat13:38.20		
-Mat13:38	Mat13:38.t19	word	the	G3588			Mat13:38.01+Mat13:38.05+Mat13:38.07+Mat13:38.13+Mat13:38.15+Mat13:38.17+Mat13:38.21+Mat13:38.23
+Mat13:38	Mat13:38.t19	word	the	G3588	Mat13:38.21		
 Mat13:38	Mat13:38.t20	word	sons	G5207	Mat13:38.22		
 Mat13:38	Mat13:38.t21	word	of	G3588	Mat13:38.23		
-Mat13:38	Mat13:38.t22	word	the	G3588			Mat13:38.01+Mat13:38.05+Mat13:38.07+Mat13:38.13+Mat13:38.15+Mat13:38.17+Mat13:38.21+Mat13:38.23
+Mat13:38	Mat13:38.t22	word	the	G3588	Mat13:38.23		
 Mat13:38	Mat13:38.t23	word	evil	G4190	Mat13:38.24		
 Mat13:38	Mat13:38.t24	word	[one],	G4190	None		
 Mat13:39	Mat13:39.t1	word	and	G1161	Mat13:39.02		
@@ -911,7 +911,7 @@ Mat13:39	Mat13:39.t4	word	who	G4687	Mat13:39.05
 Mat13:39	Mat13:39.t5	word	sows	G4687	Mat13:39.05		
 Mat13:39	Mat13:39.t6	word	them	G846	Mat13:39.06		
 Mat13:39	Mat13:39.t7	word	is	G1510	Mat13:39.07		
-Mat13:39	Mat13:39.t8	word	the	G3588			Mat13:39.01+Mat13:39.04+Mat13:39.08+Mat13:39.10+Mat13:39.14+Mat13:39.17
+Mat13:39	Mat13:39.t8	word	the	G3588	Mat13:39.08		
 Mat13:39	Mat13:39.t9	word	devil.	G1228	Mat13:39.09		
 Mat13:39	Mat13:39.t10	word	The	G3588			Mat13:39.01+Mat13:39.04+Mat13:39.08+Mat13:39.10+Mat13:39.14+Mat13:39.17
 Mat13:39	Mat13:39.t11	word	harvest	G2326	Mat13:39.12		
@@ -919,7 +919,7 @@ Mat13:39	Mat13:39.t12	word	is	G1510	Mat13:39.16
 Mat13:39	Mat13:39.t13	word	[the]	G4930	None		
 Mat13:39	Mat13:39.t14	word	end	G4930	Mat13:39.13		
 Mat13:39	Mat13:39.t15	word	of	G165	Mat13:39.14		
-Mat13:39	Mat13:39.t16	word	the	G165			Mat13:39.01+Mat13:39.04+Mat13:39.08+Mat13:39.10+Mat13:39.14+Mat13:39.17
+Mat13:39	Mat13:39.t16	word	the	G165	Mat13:39.14		
 Mat13:39	Mat13:39.t17	word	age,	G165	Mat13:39.15		
 Mat13:39	Mat13:39.t18	word	and	G1161	Mat13:39.18		
 Mat13:39	Mat13:39.t19	word	[the]	G2327	None		
@@ -929,7 +929,7 @@ Mat13:39	Mat13:39.t22	word	angels.	G32	Mat13:39.20
 Mat13:39	Mat13:39.t23	End Text	</span>				
 Mat13:40	Mat13:40.t1	Paragraph Start					
 Mat13:40	Mat13:40.t2	word	As	G5618	Mat13:40.01		
-Mat13:40	Mat13:40.t3	word	the	G3588			Mat13:40.04+Mat13:40.12+Mat13:40.14
+Mat13:40	Mat13:40.t3	word	the	G3588	Mat13:40.04		
 Mat13:40	Mat13:40.t4	word	weeds	G2215	Mat13:40.05		
 Mat13:40	Mat13:40.t5	word	are	G4816	Mat13:40.03		
 Mat13:40	Mat13:40.t6	word	collected	G4816	Mat13:40.03		
@@ -943,12 +943,12 @@ Mat13:40	Mat13:40.t13	word	will	G1510	Mat13:40.10
 Mat13:40	Mat13:40.t14	word	it	G1510	Mat13:40.10		
 Mat13:40	Mat13:40.t15	word	be	G1510	Mat13:40.10		
 Mat13:40	Mat13:40.t16	word	at	G1722	Mat13:40.11		
-Mat13:40	Mat13:40.t17	word	the	G3588			Mat13:40.04+Mat13:40.12+Mat13:40.14
+Mat13:40	Mat13:40.t17	word	the	G3588	Mat13:40.12		
 Mat13:40	Mat13:40.t18	word	end	G4930	Mat13:40.13		
 Mat13:40	Mat13:40.t19	word	of	G3588	Mat13:40.14		
-Mat13:40	Mat13:40.t20	word	the	G3588			Mat13:40.04+Mat13:40.12+Mat13:40.14
+Mat13:40	Mat13:40.t20	word	the	G3588	Mat13:40.14		
 Mat13:40	Mat13:40.t21	word	age.	G165	Mat13:40.15		
-Mat13:41	Mat13:41.t1	word	The	G3588			Mat13:41.02+Mat13:41.04+Mat13:41.06+Mat13:41.12+Mat13:41.16+Mat13:41.19+Mat13:41.21
+Mat13:41	Mat13:41.t1	word	The	G3588	Mat13:41.02		
 Mat13:41	Mat13:41.t2	word	Son	G5207	Mat13:41.03		
 Mat13:41	Mat13:41.t3	word	of	G444	Mat13:41.05		
 Mat13:41	Mat13:41.t4	word	Man	G444	Mat13:41.05		
@@ -980,7 +980,7 @@ Mat13:42	Mat13:42.t3	word	will	G906	Mat13:42.02
 Mat13:42	Mat13:42.t4	word	throw	G906	Mat13:42.02		
 Mat13:42	Mat13:42.t5	word	them	G846	Mat13:42.03		
 Mat13:42	Mat13:42.t6	word	into	G1519	Mat13:42.04		
-Mat13:42	Mat13:42.t7	word	the	G3588			Mat13:42.05+Mat13:42.07+Mat13:42.11+Mat13:42.14+Mat13:42.16
+Mat13:42	Mat13:42.t7	word	the	G3588	Mat13:42.07		
 Mat13:42	Mat13:42.t8	word	fiery	G4442	Mat13:42.08		
 Mat13:42	Mat13:42.t9	word	furnace,	G2575	Mat13:42.06		
 Mat13:42	Mat13:42.t10	word	[where]	G1563	None		
@@ -993,15 +993,15 @@ Mat13:42	Mat13:42.t16	word	gnashing	G1030	Mat13:42.15
 Mat13:42	Mat13:42.t17	word	of	G3588	Mat13:42.16		
 Mat13:42	Mat13:42.t18	word	teeth.	G3599	Mat13:42.17		
 Mat13:43	Mat13:43.t1	word	Then	G5119	Mat13:43.01		
-Mat13:43	Mat13:43.t2	word	the	G3588			Mat13:43.02+Mat13:43.06+Mat13:43.09+Mat13:43.11+Mat13:43.14
+Mat13:43	Mat13:43.t2	word	the	G3588	Mat13:43.02		
 Mat13:43	Mat13:43.t3	word	righteous	G1342	Mat13:43.03		
 Mat13:43	Mat13:43.t4	word	will	G1584	Mat13:43.04		
 Mat13:43	Mat13:43.t5	word	shine	G1584	Mat13:43.04		
 Mat13:43	Mat13:43.t6	word	like	G5613	Mat13:43.05		
-Mat13:43	Mat13:43.t7	word	the	G3588			Mat13:43.02+Mat13:43.06+Mat13:43.09+Mat13:43.11+Mat13:43.14
+Mat13:43	Mat13:43.t7	word	the	G3588	Mat13:43.06		
 Mat13:43	Mat13:43.t8	word	sun	G2246	Mat13:43.07		
 Mat13:43	Mat13:43.t9	word	in	G1722	Mat13:43.08		
-Mat13:43	Mat13:43.t10	word	the	G3588			Mat13:43.02+Mat13:43.06+Mat13:43.09+Mat13:43.11+Mat13:43.14
+Mat13:43	Mat13:43.t10	word	the	G3588	Mat13:43.09		
 Mat13:43	Mat13:43.t11	word	kingdom	G932	Mat13:43.10		
 Mat13:43	Mat13:43.t12	word	of	G3588	Mat13:43.11		
 Mat13:43	Mat13:43.t13	word	their	G846	Mat13:43.13		
@@ -1017,7 +1017,7 @@ Mat13:43	Mat13:43.t22	word	him	G191	Mat13:43.17
 Mat13:43	Mat13:43.t23	word	hear.	G191	Mat13:43.17		
 Mat13:44	Mat13:44.t1	Heading	The Parables of the Treasure and the Pearl				
 Mat13:44	Mat13:44.t2	Paragraph Start					
-Mat13:44	Mat13:44.t3	word	The	G3588			Mat13:44.04+Mat13:44.06+Mat13:44.11+Mat13:44.19+Mat13:44.30
+Mat13:44	Mat13:44.t3	word	The	G3588	Mat13:44.04		
 Mat13:44	Mat13:44.t4	word	kingdom	G932	Mat13:44.05		
 Mat13:44	Mat13:44.t5	word	of	G3588	Mat13:44.06		
 Mat13:44	Mat13:44.t6	word	heaven	G3772	Mat13:44.07		
@@ -1054,7 +1054,7 @@ Mat13:44	Mat13:44.t36	word	that	G1565	Mat13:44.32
 Mat13:44	Mat13:44.t37	word	field.	G68	Mat13:44.31		
 Mat13:45	Mat13:45.t1	Paragraph Start					
 Mat13:45	Mat13:45.t2	word	Again,	G3825	Mat13:45.01		
-Mat13:45	Mat13:45.t3	word	the	G3588			Mat13:45.04+Mat13:45.06
+Mat13:45	Mat13:45.t3	word	the	G3588	Mat13:45.04		
 Mat13:45	Mat13:45.t4	word	kingdom	G932	Mat13:45.05		
 Mat13:45	Mat13:45.t5	word	of	G3588	Mat13:45.06		
 Mat13:45	Mat13:45.t6	word	heaven	G3772	Mat13:45.07		
@@ -1089,7 +1089,7 @@ Mat13:47	Mat13:47.t1	Heading	The Parable of the Net
 Mat13:47	Mat13:47.t2	Paragraph Start					
 Mat13:47	Mat13:47.t3	word	Once	G3825	Mat13:47.01		
 Mat13:47	Mat13:47.t4	word	again,	G3825	Mat13:47.01		
-Mat13:47	Mat13:47.t5	word	the	G3588			Mat13:47.04+Mat13:47.06+Mat13:47.11
+Mat13:47	Mat13:47.t5	word	the	G3588	Mat13:47.04		
 Mat13:47	Mat13:47.t6	word	kingdom	G932	Mat13:47.05		
 Mat13:47	Mat13:47.t7	word	of	G3588	Mat13:47.06		
 Mat13:47	Mat13:47.t8	word	heaven	G3772	Mat13:47.07		
@@ -1101,7 +1101,7 @@ Mat13:47	Mat13:47.t13	word	that	G906	Mat13:47.09
 Mat13:47	Mat13:47.t14	word	was	G906	Mat13:47.09		
 Mat13:47	Mat13:47.t15	word	cast	G906	Mat13:47.09		
 Mat13:47	Mat13:47.t16	word	into	G1519	Mat13:47.10		
-Mat13:47	Mat13:47.t17	word	the	G3588			Mat13:47.04+Mat13:47.06+Mat13:47.11
+Mat13:47	Mat13:47.t17	word	the	G3588	Mat13:47.11		
 Mat13:47	Mat13:47.t18	word	sea	G2281	Mat13:47.12		
 Mat13:47	Mat13:47.t19	word	and	G2532	Mat13:47.13		
 Mat13:47	Mat13:47.t20	word	caught	G4863	Mat13:47.17		
@@ -1124,7 +1124,7 @@ Mat13:48	Mat13:48.t12	word	sat	G2523	Mat13:48.09
 Mat13:48	Mat13:48.t13	word	down	G2523	Mat13:48.09		
 Mat13:48	Mat13:48.t14	word	[and]	G4816	None		
 Mat13:48	Mat13:48.t15	word	sorted	G4816	Mat13:48.10		
-Mat13:48	Mat13:48.t16	word	the	G3588			Mat13:48.06+Mat13:48.11+Mat13:48.15
+Mat13:48	Mat13:48.t16	word	the	G3588	Mat13:48.11		
 Mat13:48	Mat13:48.t17	word	good	G2570	Mat13:48.12		
 Mat13:48	Mat13:48.t18	word	[fish]	G2570	None		
 Mat13:48	Mat13:48.t19	word	into	G1519	Mat13:48.13		
@@ -1140,27 +1140,27 @@ Mat13:49	Mat13:49.t3	word	will	G1510	Mat13:49.02
 Mat13:49	Mat13:49.t4	word	it	G1510	Mat13:49.02		
 Mat13:49	Mat13:49.t5	word	be	G1510	Mat13:49.02		
 Mat13:49	Mat13:49.t6	word	at	G1722	Mat13:49.03		
-Mat13:49	Mat13:49.t7	word	the	G3588			Mat13:49.04+Mat13:49.06+Mat13:49.09+Mat13:49.13+Mat13:49.17
+Mat13:49	Mat13:49.t7	word	the	G3588	Mat13:49.04		
 Mat13:49	Mat13:49.t8	word	end	G4930	Mat13:49.05		
 Mat13:49	Mat13:49.t9	word	of	G3588	Mat13:49.06		
-Mat13:49	Mat13:49.t10	word	the	G3588			Mat13:49.04+Mat13:49.06+Mat13:49.09+Mat13:49.13+Mat13:49.17
+Mat13:49	Mat13:49.t10	word	the	G3588	Mat13:49.06		
 Mat13:49	Mat13:49.t11	word	age:	G165	Mat13:49.07		
-Mat13:49	Mat13:49.t12	word	The	G3588			Mat13:49.04+Mat13:49.06+Mat13:49.09+Mat13:49.13+Mat13:49.17
+Mat13:49	Mat13:49.t12	word	The	G3588	Mat13:49.09		
 Mat13:49	Mat13:49.t13	word	angels	G32	Mat13:49.10		
 Mat13:49	Mat13:49.t14	word	will	G1831	Mat13:49.08		
 Mat13:49	Mat13:49.t15	word	come	G1831	Mat13:49.08		
 Mat13:49	Mat13:49.t16	word	and	G2532	Mat13:49.11		
 Mat13:49	Mat13:49.t17	word	separate	G873	Mat13:49.12		
-Mat13:49	Mat13:49.t18	word	the	G3588			Mat13:49.04+Mat13:49.06+Mat13:49.09+Mat13:49.13+Mat13:49.17
+Mat13:49	Mat13:49.t18	word	the	G3588	Mat13:49.13		
 Mat13:49	Mat13:49.t19	word	wicked	G4190	Mat13:49.14		
 Mat13:49	Mat13:49.t20	word	from	G1537	Mat13:49.15		
-Mat13:49	Mat13:49.t21	word	the	G3588			Mat13:49.04+Mat13:49.06+Mat13:49.09+Mat13:49.13+Mat13:49.17
+Mat13:49	Mat13:49.t21	word	the	G3588	Mat13:49.17		
 Mat13:49	Mat13:49.t22	word	righteous	G1342	Mat13:49.18		
 Mat13:50	Mat13:50.t1	word	and	G2532	Mat13:50.01		
 Mat13:50	Mat13:50.t2	word	throw	G906	Mat13:50.02		
 Mat13:50	Mat13:50.t3	word	them	G846	Mat13:50.03		
 Mat13:50	Mat13:50.t4	word	into	G1519	Mat13:50.04		
-Mat13:50	Mat13:50.t5	word	the	G3588			Mat13:50.05+Mat13:50.07+Mat13:50.11+Mat13:50.14+Mat13:50.16
+Mat13:50	Mat13:50.t5	word	the	G3588	Mat13:50.07		
 Mat13:50	Mat13:50.t6	word	fiery	G4442	Mat13:50.08		
 Mat13:50	Mat13:50.t7	word	furnace,	G2575	Mat13:50.06		
 Mat13:50	Mat13:50.t8	word	[where]	G1563	None		
@@ -1199,7 +1199,7 @@ Mat13:52	Mat13:52.t13	word	has	G3100	Mat13:52.09
 Mat13:52	Mat13:52.t14	word	been	G3100	Mat13:52.09		
 Mat13:52	Mat13:52.t15	word	discipled	G3100	Mat13:52.09		
 Mat13:52	Mat13:52.t16	word	in	G3588	Mat13:52.11		
-Mat13:52	Mat13:52.t17	word	the	G3588			Mat13:52.01+Mat13:52.11+Mat13:52.13+Mat13:52.22
+Mat13:52	Mat13:52.t17	word	the	G3588	Mat13:52.11		
 Mat13:52	Mat13:52.t18	word	kingdom	G932	Mat13:52.12		
 Mat13:52	Mat13:52.t19	word	of	G3588	Mat13:52.11		
 Mat13:52	Mat13:52.t20	word	heaven	G3772	Mat13:52.14		
@@ -1263,7 +1263,7 @@ Mat13:54	Mat13:54.t26	word	they	G3004	Mat13:54.17
 Mat13:54	Mat13:54.t27	word	asked.	G3004	Mat13:54.17		
 Mat13:55	Mat13:55.t1	word	“Isn’t	G1510	Mat13:55.03		
 Mat13:55	Mat13:55.t2	word	this	G3778	Mat13:55.02		
-Mat13:55	Mat13:55.t3	word	the	G3588			Mat13:55.04+Mat13:55.05+Mat13:55.09+Mat13:55.15
+Mat13:55	Mat13:55.t3	word	the	G3588	Mat13:55.05		
 Mat13:55	Mat13:55.t4	word	carpenter’s	G5045	Mat13:55.06		
 Mat13:55	Mat13:55.t5	word	son?	G5207	Mat13:55.07		
 Mat13:55	Mat13:55.t6	word	Isn’t	G3756	Mat13:55.01		

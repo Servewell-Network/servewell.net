@@ -58,7 +58,7 @@ Tit2:4	Tit2:4.t3	word	way	G2443	Tit2:4.01
 Tit2:4	Tit2:4.t4	word	they	G4994	Tit2:4.02		
 Tit2:4	Tit2:4.t5	word	can	G4994	Tit2:4.02		
 Tit2:4	Tit2:4.t6	word	train	G4994	Tit2:4.02		
-Tit2:4	Tit2:4.t7	word	the	G3588			Tit2:4.03
+Tit2:4	Tit2:4.t7	word	the	G3588	Tit2:4.03		
 Tit2:4	Tit2:4.t8	word	young	G3501	Tit2:4.04		
 Tit2:4	Tit2:4.t9	word	[women]	G3501	None		
 Tit2:4	Tit2:4.t10	word	to	G1510	Tit2:4.06		
@@ -84,7 +84,7 @@ Tit2:5	Tit2:5.t14	word	own	G2398	Tit2:5.07
 Tit2:5	Tit2:5.t15	word	husbands,	G435	Tit2:5.08		
 Tit2:5	Tit2:5.t16	word	so	G2443	Tit2:5.09		
 Tit2:5	Tit2:5.t17	word	that	G2443	Tit2:5.09		
-Tit2:5	Tit2:5.t18	word	the	G3588			Tit2:5.06+Tit2:5.11+Tit2:5.13
+Tit2:5	Tit2:5.t18	word	the	G3588	Tit2:5.11		
 Tit2:5	Tit2:5.t19	word	word	G3056	Tit2:5.12		
 Tit2:5	Tit2:5.t20	word	of	G2316	Tit2:5.14		
 Tit2:5	Tit2:5.t21	word	God	G2316	Tit2:5.14		
@@ -98,7 +98,7 @@ Tit2:6	Tit2:6.t3	word	the	G5615			Tit2:6.01
 Tit2:6	Tit2:6.t4	word	same	G5615	Tit2:6.03		
 Tit2:6	Tit2:6.t5	word	way,	G5615	Tit2:6.03		
 Tit2:6	Tit2:6.t6	word	urge	G3870	Tit2:6.04		
-Tit2:6	Tit2:6.t7	word	the	G3588			Tit2:6.01
+Tit2:6	Tit2:6.t7	word	the	G3588	Tit2:6.01		
 Tit2:6	Tit2:6.t8	word	younger	G3501	Tit2:6.02		
 Tit2:6	Tit2:6.t9	word	[men]	G3501	None		
 Tit2:6	Tit2:6.t10	word	to	G4993	Tit2:6.05		
@@ -179,7 +179,7 @@ Tit2:10	Tit2:10.t14	word	respect	G3956	Tit2:10.18
 Tit2:10	Tit2:10.t15	word	they	G2885	Tit2:10.16		
 Tit2:10	Tit2:10.t16	word	will	G2885	Tit2:10.16		
 Tit2:10	Tit2:10.t17	word	adorn	G2885	Tit2:10.16		
-Tit2:10	Tit2:10.t18	word	the	G3588			Tit2:10.09+Tit2:10.11+Tit2:10.12
+Tit2:10	Tit2:10.t18	word	the	G3588	Tit2:10.09		
 Tit2:10	Tit2:10.t19	word	teaching	G1319	Tit2:10.10		
 Tit2:10	Tit2:10.t20	word	about	G3588	Tit2:10.11		
 Tit2:10	Tit2:10.t21	word	God	G2316	Tit2:10.15		
@@ -188,7 +188,7 @@ Tit2:10	Tit2:10.t23	word	Savior.	G4990	Tit2:10.13
 Tit2:11	Tit2:11.t1	Heading	God’s Grace Brings Salvation				
 Tit2:11	Tit2:11.t2	Paragraph Start					
 Tit2:11	Tit2:11.t3	word	For	G1063	Tit2:11.02		
-Tit2:11	Tit2:11.t4	word	the	G3588			Tit2:11.03+Tit2:11.05+Tit2:11.07
+Tit2:11	Tit2:11.t4	word	the	G3588	Tit2:11.03		
 Tit2:11	Tit2:11.t5	word	grace	G5485	Tit2:11.04		
 Tit2:11	Tit2:11.t6	word	of	G2316	Tit2:11.06		
 Tit2:11	Tit2:11.t7	word	God	G2316	Tit2:11.06		
@@ -216,13 +216,13 @@ Tit2:12	Tit2:12.t15	word	and	G2532	Tit2:12.14
 Tit2:12	Tit2:12.t16	word	godly	G2153	Tit2:12.15		
 Tit2:12	Tit2:12.t17	word	[lives]	G2153	None		
 Tit2:12	Tit2:12.t18	word	in	G1722	Tit2:12.17		
-Tit2:12	Tit2:12.t19	word	the	G3588			Tit2:12.05+Tit2:12.08+Tit2:12.18
+Tit2:12	Tit2:12.t19	word	the	G3588	Tit2:12.18		
 Tit2:12	Tit2:12.t20	word	present	G3568	Tit2:12.19		
 Tit2:12	Tit2:12.t21	word	age,	G165	Tit2:12.20		
 Tit2:13	Tit2:13.t1	word	as	G4327	Tit2:13.01		
 Tit2:13	Tit2:13.t2	word	we	G4327	Tit2:13.01		
 Tit2:13	Tit2:13.t3	word	await	G4327	Tit2:13.01		
-Tit2:13	Tit2:13.t4	word	the	G3588			Tit2:13.02+Tit2:13.07+Tit2:13.09
+Tit2:13	Tit2:13.t4	word	the	G3588	Tit2:13.02		
 Tit2:13	Tit2:13.t5	word	blessed	G3107	Tit2:13.03		
 Tit2:13	Tit2:13.t6	word	hope	G1680	Tit2:13.04		
 Tit2:13	Tit2:13.t7	word	and	G2532	Tit2:13.05		

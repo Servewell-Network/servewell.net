@@ -7,16 +7,16 @@ Mat4:1	Mat4:1.t5	word	Jesus	G2424	Mat4:1.03
 Mat4:1	Mat4:1.t6	word	was	G321	Mat4:1.04		
 Mat4:1	Mat4:1.t7	word	led	G321	Mat4:1.04		
 Mat4:1	Mat4:1.t8	word	by	G5259	Mat4:1.08		
-Mat4:1	Mat4:1.t9	word	the	G3588			Mat4:1.02+Mat4:1.06+Mat4:1.09+Mat4:1.13
+Mat4:1	Mat4:1.t9	word	the	G3588	Mat4:1.09		
 Mat4:1	Mat4:1.t10	word	Spirit	G4151	Mat4:1.10		
 Mat4:1	Mat4:1.t11	word	into	G1519	Mat4:1.05		
-Mat4:1	Mat4:1.t12	word	the	G3588			Mat4:1.02+Mat4:1.06+Mat4:1.09+Mat4:1.13
+Mat4:1	Mat4:1.t12	word	the	G3588	Mat4:1.06		
 Mat4:1	Mat4:1.t13	word	wilderness	G2048	Mat4:1.07		
 Mat4:1	Mat4:1.t14	word	to	G3985	Mat4:1.11		
 Mat4:1	Mat4:1.t15	word	be	G3985	Mat4:1.11		
 Mat4:1	Mat4:1.t16	word	tempted	G3985	Mat4:1.11		
 Mat4:1	Mat4:1.t17	word	by	G5259	Mat4:1.12		
-Mat4:1	Mat4:1.t18	word	the	G3588			Mat4:1.02+Mat4:1.06+Mat4:1.09+Mat4:1.13
+Mat4:1	Mat4:1.t18	word	the	G3588	Mat4:1.13		
 Mat4:1	Mat4:1.t19	word	devil.	G1228	Mat4:1.14		
 Mat4:2	Mat4:2.t1	word	After	G3522	Mat4:2.02		
 Mat4:2	Mat4:2.t2	word	fasting	G3522	Mat4:2.02		
@@ -29,7 +29,7 @@ Mat4:2	Mat4:2.t8	word	He	G3983	Mat4:2.09
 Mat4:2	Mat4:2.t9	word	was	G3983	Mat4:2.09		
 Mat4:2	Mat4:2.t10	word	hungry.	G3983	Mat4:2.09		
 Mat4:3	Mat4:3.t1	Paragraph Start					
-Mat4:3	Mat4:3.t2	word	The	G3588			Mat4:3.03+Mat4:3.10+Mat4:3.14
+Mat4:3	Mat4:3.t2	word	The	G3588	Mat4:3.03		
 Mat4:3	Mat4:3.t3	word	tempter	G3985	Mat4:3.04		
 Mat4:3	Mat4:3.t4	word	came	G4334	Mat4:3.02		
 Mat4:3	Mat4:3.t5	word	to	G846	Mat4:3.06		
@@ -81,22 +81,22 @@ Mat4:4	Mat4:4.t29	word	God.’”	G2316	Mat4:4.20
 Mat4:4	Mat4:4.t30	Footnotes	Deuteronomy 8:3				
 Mat4:5	Mat4:5.t1	Paragraph Start					
 Mat4:5	Mat4:5.t2	word	Then	G5119	Mat4:5.01		
-Mat4:5	Mat4:5.t3	word	the	G3588			Mat4:5.04+Mat4:5.07+Mat4:5.14+Mat4:5.16
+Mat4:5	Mat4:5.t3	word	the	G3588	Mat4:5.04		
 Mat4:5	Mat4:5.t4	word	devil	G1228	Mat4:5.05		
 Mat4:5	Mat4:5.t5	word	took	G3880	Mat4:5.02		
 Mat4:5	Mat4:5.t6	word	Him	G846	Mat4:5.03		
 Mat4:5	Mat4:5.t7	word	to	G1519	Mat4:5.06		
-Mat4:5	Mat4:5.t8	word	the	G3588			Mat4:5.04+Mat4:5.07+Mat4:5.14+Mat4:5.16
+Mat4:5	Mat4:5.t8	word	the	G3588	Mat4:5.07		
 Mat4:5	Mat4:5.t9	word	holy	G40	Mat4:5.08		
 Mat4:5	Mat4:5.t10	word	city	G4172	Mat4:5.09		
 Mat4:5	Mat4:5.t11	word	and	G2532	Mat4:5.10		
 Mat4:5	Mat4:5.t12	word	set	G2476	Mat4:5.11		
 Mat4:5	Mat4:5.t13	word	Him	G846	Mat4:5.12		
 Mat4:5	Mat4:5.t14	word	on	G1909	Mat4:5.13		
-Mat4:5	Mat4:5.t15	word	the	G3588			Mat4:5.04+Mat4:5.07+Mat4:5.14+Mat4:5.16
+Mat4:5	Mat4:5.t15	word	the	G3588	Mat4:5.14		
 Mat4:5	Mat4:5.t16	word	pinnacle	G4419	Mat4:5.15		
 Mat4:5	Mat4:5.t17	word	of	G3588	Mat4:5.16		
-Mat4:5	Mat4:5.t18	word	the	G3588			Mat4:5.04+Mat4:5.07+Mat4:5.14+Mat4:5.16
+Mat4:5	Mat4:5.t18	word	the	G3588	Mat4:5.16		
 Mat4:5	Mat4:5.t19	word	temple.	G2411	Mat4:5.17		
 Mat4:6	Mat4:6.t1	word	“If	G1487	Mat4:6.04		
 Mat4:6	Mat4:6.t2	word	You	G1510	Mat4:6.06		
@@ -168,7 +168,7 @@ Mat4:7	Mat4:7.t19	Footnotes	Deuteronomy 6:16
 Mat4:7	Mat4:7.t20	End Text	</span>				
 Mat4:8	Mat4:8.t1	Paragraph Start					
 Mat4:8	Mat4:8.t2	word	Again,	G3825	Mat4:8.01		
-Mat4:8	Mat4:8.t3	word	the	G3588			Mat4:8.04+Mat4:8.14+Mat4:8.16+Mat4:8.19
+Mat4:8	Mat4:8.t3	word	the	G3588	Mat4:8.04		
 Mat4:8	Mat4:8.t4	word	devil	G1228	Mat4:8.05		
 Mat4:8	Mat4:8.t5	word	took	G3880	Mat4:8.02		
 Mat4:8	Mat4:8.t6	word	Him	G846	Mat4:8.03		
@@ -181,10 +181,10 @@ Mat4:8	Mat4:8.t12	word	and	G2532	Mat4:8.10
 Mat4:8	Mat4:8.t13	word	showed	G1166	Mat4:8.11		
 Mat4:8	Mat4:8.t14	word	Him	G846	Mat4:8.12		
 Mat4:8	Mat4:8.t15	word	all	G3956	Mat4:8.13		
-Mat4:8	Mat4:8.t16	word	the	G3588			Mat4:8.04+Mat4:8.14+Mat4:8.16+Mat4:8.19
+Mat4:8	Mat4:8.t16	word	the	G3588	Mat4:8.14		
 Mat4:8	Mat4:8.t17	word	kingdoms	G932	Mat4:8.15		
 Mat4:8	Mat4:8.t18	word	of	G3588	Mat4:8.16		
-Mat4:8	Mat4:8.t19	word	the	G3588			Mat4:8.04+Mat4:8.14+Mat4:8.16+Mat4:8.19
+Mat4:8	Mat4:8.t19	word	the	G3588	Mat4:8.16		
 Mat4:8	Mat4:8.t20	word	world	G2889	Mat4:8.17		
 Mat4:8	Mat4:8.t21	word	and	G2532	Mat4:8.18		
 Mat4:8	Mat4:8.t22	word	their	G846	Mat4:8.21		
@@ -232,7 +232,7 @@ Mat4:10	Mat4:10.t24	Footnotes	Deuteronomy 6:13
 Mat4:10	Mat4:10.t25	End Text	</span>				
 Mat4:11	Mat4:11.t1	Paragraph Start					
 Mat4:11	Mat4:11.t2	word	Then	G5119	Mat4:11.01		
-Mat4:11	Mat4:11.t3	word	the	G3588			Mat4:11.04
+Mat4:11	Mat4:11.t3	word	the	G3588	Mat4:11.04		
 Mat4:11	Mat4:11.t4	word	devil	G1228	Mat4:11.05		
 Mat4:11	Mat4:11.t5	word	left	G863	Mat4:11.02		
 Mat4:11	Mat4:11.t6	word	Him,	G846	Mat4:11.03		
@@ -269,7 +269,7 @@ Mat4:13	Mat4:13.t8	word	Capernaum,	G2584	Mat4:13.08
 Mat4:13	Mat4:13.t9	word	which	G3588	Mat4:13.09		
 Mat4:13	Mat4:13.t10	word	[is]	G3588	None		
 Mat4:13	Mat4:13.t11	word	by	G3864	Mat4:13.10		
-Mat4:13	Mat4:13.t12	word	the	G3864			Mat4:13.03+Mat4:13.09
+Mat4:13	Mat4:13.t12	word	the	G3864	Mat4:13.09		
 Mat4:13	Mat4:13.t13	word	sea	G3864	Mat4:13.10		
 Mat4:13	Mat4:13.t14	word	in	G1722	Mat4:13.11		
 Mat4:13	Mat4:13.t15	word	[the]	G3725	None		
@@ -284,7 +284,7 @@ Mat4:14	Mat4:14.t3	word	what	G3588	Mat4:14.03
 Mat4:14	Mat4:14.t4	word	was	G2046	Mat4:14.04		
 Mat4:14	Mat4:14.t5	word	spoken	G2046	Mat4:14.04		
 Mat4:14	Mat4:14.t6	word	through	G1223	Mat4:14.05		
-Mat4:14	Mat4:14.t7	word	the	G3588			Mat4:14.03+Mat4:14.07
+Mat4:14	Mat4:14.t7	word	the	G3588	Mat4:14.07		
 Mat4:14	Mat4:14.t8	word	prophet	G4396	Mat4:14.08		
 Mat4:14	Mat4:14.t9	word	Isaiah:	G2268	Mat4:14.06		
 Mat4:15	Mat4:15.t1	Paragraph Start					
@@ -303,15 +303,15 @@ Mat4:15	Mat4:15.t13	word	of	G2281	Mat4:15.07
 Mat4:15	Mat4:15.t14	word	[the]	G2281	None		
 Mat4:15	Mat4:15.t15	word	Sea,	G2281	Mat4:15.07		
 Mat4:15	Mat4:15.t16	word	beyond	G4008	Mat4:15.08		
-Mat4:15	Mat4:15.t17	word	the	G3588			Mat4:15.09+Mat4:15.12
+Mat4:15	Mat4:15.t17	word	the	G3588	Mat4:15.09		
 Mat4:15	Mat4:15.t18	word	Jordan,	G2446	Mat4:15.10		
 Mat4:15	Mat4:15.t19	Paragraph Start					
 Mat4:15	Mat4:15.t20	word	Galilee	G1056	Mat4:15.11		
 Mat4:15	Mat4:15.t21	word	of	G3588	Mat4:15.12		
-Mat4:15	Mat4:15.t22	word	the	G3588			Mat4:15.09+Mat4:15.12
+Mat4:15	Mat4:15.t22	word	the	G3588	Mat4:15.12		
 Mat4:15	Mat4:15.t23	word	Gentiles—	G1484	Mat4:15.13		
 Mat4:16	Mat4:16.t1	Paragraph Start					
-Mat4:16	Mat4:16.t2	word	the	G3588			Mat4:16.01+Mat4:16.03+Mat4:16.11
+Mat4:16	Mat4:16.t2	word	the	G3588	Mat4:16.01		
 Mat4:16	Mat4:16.t3	word	people	G2992	Mat4:16.02		
 Mat4:16	Mat4:16.t4	word	living	G2521	Mat4:16.04		
 Mat4:16	Mat4:16.t5	word	in	G1722	Mat4:16.05		
@@ -352,7 +352,7 @@ Mat4:17	Mat4:17.t9	word	preach,	G2784	Mat4:17.06
 Mat4:17	Mat4:17.t10	Paragraph Start					
 Mat4:17	Mat4:17.t11	word	“Repent,	G3340	Mat4:17.09		
 Mat4:17	Mat4:17.t12	word	for	G1063	Mat4:17.11		
-Mat4:17	Mat4:17.t13	word	the	G3588			Mat4:17.04+Mat4:17.12+Mat4:17.14
+Mat4:17	Mat4:17.t13	word	the	G3588	Mat4:17.12		
 Mat4:17	Mat4:17.t14	word	kingdom	G932	Mat4:17.13		
 Mat4:17	Mat4:17.t15	word	of	G3588	Mat4:17.14		
 Mat4:17	Mat4:17.t16	word	heaven	G3772	Mat4:17.15		
@@ -367,7 +367,7 @@ Mat4:18	Mat4:18.t5	word	[Jesus]	G4043	None
 Mat4:18	Mat4:18.t6	word	was	G4043	Mat4:18.01		
 Mat4:18	Mat4:18.t7	word	walking	G4043	Mat4:18.01		
 Mat4:18	Mat4:18.t8	word	beside	G3844	Mat4:18.05		
-Mat4:18	Mat4:18.t9	word	the	G3588			Mat4:18.03+Mat4:18.06+Mat4:18.08+Mat4:18.14+Mat4:18.19+Mat4:18.25
+Mat4:18	Mat4:18.t9	word	the	G3588	Mat4:18.06		
 Mat4:18	Mat4:18.t10	word	Sea	G2281	Mat4:18.07		
 Mat4:18	Mat4:18.t11	word	of	G1056	Mat4:18.09		
 Mat4:18	Mat4:18.t12	word	Galilee,	G1056	Mat4:18.09		
@@ -388,7 +388,7 @@ Mat4:18	Mat4:18.t26	word	casting	G906	Mat4:18.22
 Mat4:18	Mat4:18.t27	word	a	G293			Mat4:18.03+Mat4:18.06+Mat4:18.08+Mat4:18.14+Mat4:18.19+Mat4:18.25
 Mat4:18	Mat4:18.t28	word	net	G293	Mat4:18.23		
 Mat4:18	Mat4:18.t29	word	into	G1519	Mat4:18.24		
-Mat4:18	Mat4:18.t30	word	the	G3588			Mat4:18.03+Mat4:18.06+Mat4:18.08+Mat4:18.14+Mat4:18.19+Mat4:18.25
+Mat4:18	Mat4:18.t30	word	the	G3588	Mat4:18.25		
 Mat4:18	Mat4:18.t31	word	sea,	G2281	Mat4:18.26		
 Mat4:18	Mat4:18.t32	word	for	G1063	Mat4:18.28		
 Mat4:18	Mat4:18.t33	word	they	G1510	Mat4:18.27		
@@ -458,7 +458,7 @@ Mat4:22	Mat4:22.t1	word	and	G1161	Mat4:22.02
 Mat4:22	Mat4:22.t2	word	immediately	G2112	Mat4:22.03		
 Mat4:22	Mat4:22.t3	word	they	G863	Mat4:22.04		
 Mat4:22	Mat4:22.t4	word	left	G863	Mat4:22.04		
-Mat4:22	Mat4:22.t5	word	the	G3588			Mat4:22.01+Mat4:22.05+Mat4:22.08
+Mat4:22	Mat4:22.t5	word	the	G3588	Mat4:22.05		
 Mat4:22	Mat4:22.t6	word	boat	G4143	Mat4:22.06		
 Mat4:22	Mat4:22.t7	word	and	G2532	Mat4:22.07		
 Mat4:22	Mat4:22.t8	word	their	G846	Mat4:22.10		
@@ -478,10 +478,10 @@ Mat4:23	Mat4:23.t9	word	in	G1722	Mat4:23.10
 Mat4:23	Mat4:23.t10	word	their	G846	Mat4:23.13		
 Mat4:23	Mat4:23.t11	word	synagogues,	G4864	Mat4:23.12		
 Mat4:23	Mat4:23.t12	word	preaching	G2784	Mat4:23.15		
-Mat4:23	Mat4:23.t13	word	the	G3588			Mat4:23.05+Mat4:23.07+Mat4:23.11+Mat4:23.16+Mat4:23.18+Mat4:23.28
+Mat4:23	Mat4:23.t13	word	the	G3588	Mat4:23.16		
 Mat4:23	Mat4:23.t14	word	gospel	G2098	Mat4:23.17		
 Mat4:23	Mat4:23.t15	word	of	G3588	Mat4:23.16		
-Mat4:23	Mat4:23.t16	word	the	G3588			Mat4:23.05+Mat4:23.07+Mat4:23.11+Mat4:23.16+Mat4:23.18+Mat4:23.28
+Mat4:23	Mat4:23.t16	word	the	G3588	Mat4:23.18		
 Mat4:23	Mat4:23.t17	word	kingdom,	G932	Mat4:23.19		
 Mat4:23	Mat4:23.t18	word	and	G2532	Mat4:23.20		
 Mat4:23	Mat4:23.t19	word	healing	G2323	Mat4:23.21		
@@ -490,7 +490,7 @@ Mat4:23	Mat4:23.t21	word	disease	G3554	Mat4:23.23
 Mat4:23	Mat4:23.t22	word	and	G2532	Mat4:23.24		
 Mat4:23	Mat4:23.t23	word	sickness	G3119	Mat4:23.26		
 Mat4:23	Mat4:23.t24	word	among	G1722	Mat4:23.27		
-Mat4:23	Mat4:23.t25	word	the	G3588			Mat4:23.05+Mat4:23.07+Mat4:23.11+Mat4:23.16+Mat4:23.18+Mat4:23.28
+Mat4:23	Mat4:23.t25	word	the	G3588	Mat4:23.28		
 Mat4:23	Mat4:23.t26	word	people.	G2992	Mat4:23.29		
 Mat4:24	Mat4:24.t1	word	News	G189	Mat4:24.04		
 Mat4:24	Mat4:24.t2	word	about	G846	Mat4:24.05		
@@ -543,5 +543,5 @@ Mat4:25	Mat4:25.t13	word	Jerusalem,	G2414	Mat4:25.12
 Mat4:25	Mat4:25.t14	word	Judea,	G2449	Mat4:25.14		
 Mat4:25	Mat4:25.t15	word	and	G2532	Mat4:25.15		
 Mat4:25	Mat4:25.t16	word	beyond	G4008	Mat4:25.16		
-Mat4:25	Mat4:25.t17	word	the	G3588			Mat4:25.07+Mat4:25.17
+Mat4:25	Mat4:25.t17	word	the	G3588	Mat4:25.17		
 Mat4:25	Mat4:25.t18	word	Jordan.	G2446	Mat4:25.18		

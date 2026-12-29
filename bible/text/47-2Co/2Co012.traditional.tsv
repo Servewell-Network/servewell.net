@@ -192,7 +192,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co12:8	2Co12:8.t3	word	I	G3870	2Co12:8.06		
 2Co12:8	2Co12:8.t4	word	pleaded	G3870	2Co12:8.06		
 2Co12:8	2Co12:8.t5	word	with	G3870	2Co12:8.06		
-2Co12:8	2Co12:8.t6	word	the	G3588			2Co12:8.04
+2Co12:8	2Co12:8.t6	word	the	G3588	2Co12:8.04		
 2Co12:8	2Co12:8.t7	word	Lord	G2962	2Co12:8.05		
 2Co12:8	2Co12:8.t8	word	to	G2443	2Co12:8.07		
 2Co12:8	2Co12:8.t9	word	take	G868	2Co12:8.08		
@@ -233,7 +233,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co12:9	2Co12:9.t31	word	weaknesses,	G769	2Co12:9.22		
 2Co12:9	2Co12:9.t32	word	so	G2443	2Co12:9.24		
 2Co12:9	2Co12:9.t33	word	that	G2443	2Co12:9.24		
-2Co12:9	2Co12:9.t34	word	the	G3588			2Co12:9.06+2Co12:9.09+2Co12:9.21+2Co12:9.28+2Co12:9.30
+2Co12:9	2Co12:9.t34	word	the	G3588	2Co12:9.28		
 2Co12:9	2Co12:9.t35	word	power	G1411	2Co12:9.29		
 2Co12:9	2Co12:9.t36	word	of	G5547	2Co12:9.31		
 2Co12:9	2Co12:9.t37	word	Christ	G5547	2Co12:9.31		
@@ -329,7 +329,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co12:13	2Co12:13.t5	word	you	G2274	2Co12:13.05		
 2Co12:13	2Co12:13.t6	word	inferior	G2274	2Co12:13.05		
 2Co12:13	2Co12:13.t7	word	to	G5228	2Co12:13.06		
-2Co12:13	2Co12:13.t8	word	the	G3588			2Co12:13.07+2Co12:13.20
+2Co12:13	2Co12:13.t8	word	the	G3588	2Co12:13.07		
 2Co12:13	2Co12:13.t9	word	other	G3062	2Co12:13.08		
 2Co12:13	2Co12:13.t10	word	churches,	G1577	2Co12:13.09		
 2Co12:13	2Co12:13.t11	word	except	G1487	2Co12:13.11		
@@ -472,13 +472,13 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co12:18	2Co12:18.t23	word	not	G4043	2Co12:18.15		
 2Co12:18	2Co12:18.t24	word	walk	G4043	2Co12:18.15		
 2Co12:18	2Co12:18.t25	word	in	G3588	2Co12:18.12		
-2Co12:18	2Co12:18.t26	word	the	G3588			2Co12:18.05+2Co12:18.12+2Co12:18.17
+2Co12:18	2Co12:18.t26	word	the	G3588	2Co12:18.12		
 2Co12:18	2Co12:18.t27	word	same	G846	2Co12:18.13		
 2Co12:18	2Co12:18.t28	word	Spirit	G4151	2Co12:18.14		
 2Co12:18	2Co12:18.t29	word	[and	G3756	None		
 2Co12:18	2Co12:18.t30	word	follow]	G3756	None		
 2Co12:18	2Co12:18.t31	word	in	G3588	2Co12:18.17		
-2Co12:18	2Co12:18.t32	word	the	G3588			2Co12:18.05+2Co12:18.12+2Co12:18.17
+2Co12:18	2Co12:18.t32	word	the	G3588	2Co12:18.17		
 2Co12:18	2Co12:18.t33	word	same	G846	2Co12:18.18		
 2Co12:18	2Co12:18.t34	word	footsteps?	G2487	2Co12:18.19		
 2Co12:18	2Co12:18.t35	Footnotes	Literally <i>Did we not walk in the same Spirit? Not in the same footsteps?</i>				

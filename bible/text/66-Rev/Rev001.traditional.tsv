@@ -44,12 +44,12 @@ Rev1:2	Rev1:2.t5	word	he	G3708	Rev1:2.14
 Rev1:2	Rev1:2.t6	word	saw.	G3708	Rev1:2.14		
 Rev1:2	Rev1:2.t7	word	[This	G3588	None		
 Rev1:2	Rev1:2.t8	word	is]	G3588	None		
-Rev1:2	Rev1:2.t9	word	the	G3588			Rev1:2.03+Rev1:2.05+Rev1:2.08
+Rev1:2	Rev1:2.t9	word	the	G3588	Rev1:2.03		
 Rev1:2	Rev1:2.t10	word	word	G3056	Rev1:2.04		
 Rev1:2	Rev1:2.t11	word	of	G2316	Rev1:2.06		
 Rev1:2	Rev1:2.t12	word	God	G2316	Rev1:2.06		
 Rev1:2	Rev1:2.t13	word	and	G2532	Rev1:2.07		
-Rev1:2	Rev1:2.t14	word	the	G3588			Rev1:2.03+Rev1:2.05+Rev1:2.08
+Rev1:2	Rev1:2.t14	word	the	G3588	Rev1:2.08		
 Rev1:2	Rev1:2.t15	word	testimony	G3141	Rev1:2.09		
 Rev1:2	Rev1:2.t16	word	of	G2424	Rev1:2.10		
 Rev1:2	Rev1:2.t17	word	Jesus	G2424	Rev1:2.10		
@@ -57,12 +57,12 @@ Rev1:2	Rev1:2.t18	word	Christ.	G5547	Rev1:2.11
 Rev1:3	Rev1:3.t1	Paragraph Start					
 Rev1:3	Rev1:3.t2	word	Blessed	G3107	Rev1:3.01		
 Rev1:3	Rev1:3.t3	word	[is]	G3107	None		
-Rev1:3	Rev1:3.t4	word	the	G3588			Rev1:3.02+Rev1:3.05+Rev1:3.07+Rev1:3.09+Rev1:3.13+Rev1:3.17
+Rev1:3	Rev1:3.t4	word	the	G3588	Rev1:3.02		
 Rev1:3	Rev1:3.t5	word	[one	G3588	None		
 Rev1:3	Rev1:3.t6	word	who]	G3588	None		
 Rev1:3	Rev1:3.t7	word	reads	G314	Rev1:3.03		
 Rev1:3	Rev1:3.t8	word	aloud	G314	Rev1:3.03		
-Rev1:3	Rev1:3.t9	word	the	G3588			Rev1:3.02+Rev1:3.05+Rev1:3.07+Rev1:3.09+Rev1:3.13+Rev1:3.17
+Rev1:3	Rev1:3.t9	word	the	G3588	Rev1:3.07		
 Rev1:3	Rev1:3.t10	word	words	G3056	Rev1:3.08		
 Rev1:3	Rev1:3.t11	word	of	G3588	Rev1:3.09		
 Rev1:3	Rev1:3.t12	word	[this]	G3588	None		
@@ -90,7 +90,7 @@ Rev1:4	Rev1:4.t2	Paragraph Start
 Rev1:4	Rev1:4.t3	word	John,	G2491	Rev1:4.01		
 Rev1:4	Rev1:4.t4	Paragraph Start					
 Rev1:4	Rev1:4.t5	word	To	G3588	Rev1:4.02		
-Rev1:4	Rev1:4.t6	word	the	G3588			Rev1:4.02+Rev1:4.05+Rev1:4.07+Rev1:4.14+Rev1:4.15+Rev1:4.18+Rev1:4.21+Rev1:4.25+Rev1:4.31
+Rev1:4	Rev1:4.t6	word	the	G3588	Rev1:4.02		
 Rev1:4	Rev1:4.t7	word	seven	G2033	Rev1:4.03		
 Rev1:4	Rev1:4.t8	word	churches	G1577	Rev1:4.04		
 Rev1:4	Rev1:4.t9	word	in	G1722	Rev1:4.06		
@@ -117,7 +117,7 @@ Rev1:4	Rev1:4.t29	word	to	G2064	Rev1:4.22
 Rev1:4	Rev1:4.t30	word	come,	G2064	Rev1:4.22		
 Rev1:4	Rev1:4.t31	word	and	G2532	Rev1:4.23		
 Rev1:4	Rev1:4.t32	word	from	G575	Rev1:4.24		
-Rev1:4	Rev1:4.t33	word	the	G3588			Rev1:4.02+Rev1:4.05+Rev1:4.07+Rev1:4.14+Rev1:4.15+Rev1:4.18+Rev1:4.21+Rev1:4.25+Rev1:4.31
+Rev1:4	Rev1:4.t33	word	the	G3588	Rev1:4.25		
 Rev1:4	Rev1:4.t34	word	seven	G2033	Rev1:4.26		
 Rev1:4	Rev1:4.t35	word	spirits	G4151	Rev1:4.27		
 Rev1:4	Rev1:4.t36	Footnotes	Or <i>the sevenfold Spirit</i>				
@@ -128,22 +128,22 @@ Rev1:5	Rev1:5.t1	word	and	G2532	Rev1:5.01
 Rev1:5	Rev1:5.t2	word	from	G575	Rev1:5.02		
 Rev1:5	Rev1:5.t3	word	Jesus	G2424	Rev1:5.03		
 Rev1:5	Rev1:5.t4	word	Christ,	G5547	Rev1:5.04		
-Rev1:5	Rev1:5.t5	word	the	G3588			Rev1:5.05+Rev1:5.07+Rev1:5.09+Rev1:5.12+Rev1:5.15+Rev1:5.17+Rev1:5.19+Rev1:5.21+Rev1:5.28+Rev1:5.32
+Rev1:5	Rev1:5.t5	word	the	G3588	Rev1:5.07		
 Rev1:5	Rev1:5.t6	word	faithful	G4103	Rev1:5.08		
 Rev1:5	Rev1:5.t7	word	witness,	G3144	Rev1:5.06		
-Rev1:5	Rev1:5.t8	word	the	G3588			Rev1:5.05+Rev1:5.07+Rev1:5.09+Rev1:5.12+Rev1:5.15+Rev1:5.17+Rev1:5.19+Rev1:5.21+Rev1:5.28+Rev1:5.32
+Rev1:5	Rev1:5.t8	word	the	G3588	Rev1:5.09		
 Rev1:5	Rev1:5.t9	word	firstborn	G4416	Rev1:5.10		
 Rev1:5	Rev1:5.t10	word	from	G3588	Rev1:5.11		
-Rev1:5	Rev1:5.t11	word	the	G3588			Rev1:5.05+Rev1:5.07+Rev1:5.09+Rev1:5.12+Rev1:5.15+Rev1:5.17+Rev1:5.19+Rev1:5.21+Rev1:5.28+Rev1:5.32
+Rev1:5	Rev1:5.t11	word	the	G3588	Rev1:5.12		
 Rev1:5	Rev1:5.t12	word	dead,	G3498	Rev1:5.13		
 Rev1:5	Rev1:5.t13	word	and	G2532	Rev1:5.14		
-Rev1:5	Rev1:5.t14	word	the	G3588			Rev1:5.05+Rev1:5.07+Rev1:5.09+Rev1:5.12+Rev1:5.15+Rev1:5.17+Rev1:5.19+Rev1:5.21+Rev1:5.28+Rev1:5.32
+Rev1:5	Rev1:5.t14	word	the	G3588	Rev1:5.15		
 Rev1:5	Rev1:5.t15	word	ruler	G758	Rev1:5.16		
 Rev1:5	Rev1:5.t16	word	of	G3588	Rev1:5.17		
-Rev1:5	Rev1:5.t17	word	the	G3588			Rev1:5.05+Rev1:5.07+Rev1:5.09+Rev1:5.12+Rev1:5.15+Rev1:5.17+Rev1:5.19+Rev1:5.21+Rev1:5.28+Rev1:5.32
+Rev1:5	Rev1:5.t17	word	the	G3588	Rev1:5.17		
 Rev1:5	Rev1:5.t18	word	kings	G935	Rev1:5.18		
 Rev1:5	Rev1:5.t19	word	of	G3588	Rev1:5.19		
-Rev1:5	Rev1:5.t20	word	the	G3588			Rev1:5.05+Rev1:5.07+Rev1:5.09+Rev1:5.12+Rev1:5.15+Rev1:5.17+Rev1:5.19+Rev1:5.21+Rev1:5.28+Rev1:5.32
+Rev1:5	Rev1:5.t20	word	the	G3588	Rev1:5.19		
 Rev1:5	Rev1:5.t21	word	earth.	G1093	Rev1:5.20		
 Rev1:5	Rev1:5.t22	Paragraph Start					
 Rev1:5	Rev1:5.t23	word	To	G3588	Rev1:5.21		
@@ -178,7 +178,7 @@ Rev1:6	Rev1:6.t14	word	Father—	G3962	Rev1:6.10
 Rev1:6	Rev1:6.t15	word	to	G846	Rev1:6.11		
 Rev1:6	Rev1:6.t16	word	Him	G846	Rev1:6.11		
 Rev1:6	Rev1:6.t17	word	[be]	G846	None		
-Rev1:6	Rev1:6.t18	word	the	G3588			Rev1:6.07+Rev1:6.13+Rev1:6.16+Rev1:6.19+Rev1:6.21
+Rev1:6	Rev1:6.t18	word	the	G3588	Rev1:6.13		
 Rev1:6	Rev1:6.t19	word	glory	G1391	Rev1:6.14		
 Rev1:6	Rev1:6.t20	word	and	G2532	Rev1:6.15		
 Rev1:6	Rev1:6.t21	word	power	G2904	Rev1:6.17		
@@ -192,7 +192,7 @@ Rev1:7	Rev1:7.t3	word	He	G2064	Rev1:7.02
 Rev1:7	Rev1:7.t4	word	is	G2064	Rev1:7.02		
 Rev1:7	Rev1:7.t5	word	coming	G2064	Rev1:7.02		
 Rev1:7	Rev1:7.t6	word	with	G3326	Rev1:7.03		
-Rev1:7	Rev1:7.t7	word	the	G3588			Rev1:7.04+Rev1:7.20+Rev1:7.22
+Rev1:7	Rev1:7.t7	word	the	G3588	Rev1:7.04		
 Rev1:7	Rev1:7.t8	word	clouds,	G3507	Rev1:7.05		
 Rev1:7	Rev1:7.t9	word	and	G2532	Rev1:7.06		
 Rev1:7	Rev1:7.t10	word	every	G3956	Rev1:7.09		
@@ -207,10 +207,10 @@ Rev1:7	Rev1:7.t18	word	pierced	G1574	Rev1:7.14
 Rev1:7	Rev1:7.t19	word	Him.	G846	Rev1:7.13		
 Rev1:7	Rev1:7.t20	word	And	G2532	Rev1:7.15		
 Rev1:7	Rev1:7.t21	word	all	G3956	Rev1:7.19		
-Rev1:7	Rev1:7.t22	word	the	G3588			Rev1:7.04+Rev1:7.20+Rev1:7.22
+Rev1:7	Rev1:7.t22	word	the	G3588	Rev1:7.20		
 Rev1:7	Rev1:7.t23	word	tribes	G5443	Rev1:7.21		
 Rev1:7	Rev1:7.t24	word	of	G3588	Rev1:7.22		
-Rev1:7	Rev1:7.t25	word	the	G3588			Rev1:7.04+Rev1:7.20+Rev1:7.22
+Rev1:7	Rev1:7.t25	word	the	G3588	Rev1:7.22		
 Rev1:7	Rev1:7.t26	word	earth	G1093	Rev1:7.23		
 Rev1:7	Rev1:7.t27	word	will	G2875	Rev1:7.16		
 Rev1:7	Rev1:7.t28	word	mourn	G2875	Rev1:7.16		
@@ -225,10 +225,10 @@ Rev1:7	Rev1:7.t36	word	Amen.	G281	Rev1:7.25
 Rev1:8	Rev1:8.t1	Paragraph Start					
 Rev1:8	Rev1:8.t2	word	“I	G1473	Rev1:8.01		
 Rev1:8	Rev1:8.t3	word	am	G1510	Rev1:8.02		
-Rev1:8	Rev1:8.t4	word	the	G3588			Rev1:8.03+Rev1:8.06+Rev1:8.12+Rev1:8.14+Rev1:8.16+Rev1:8.19+Rev1:8.22+Rev1:8.24
+Rev1:8	Rev1:8.t4	word	the	G3588	Rev1:8.03		
 Rev1:8	Rev1:8.t5	word	Alpha	G1	Rev1:8.04		
 Rev1:8	Rev1:8.t6	word	and	G2532	Rev1:8.05		
-Rev1:8	Rev1:8.t7	word	the	G3588			Rev1:8.03+Rev1:8.06+Rev1:8.12+Rev1:8.14+Rev1:8.16+Rev1:8.19+Rev1:8.22+Rev1:8.24
+Rev1:8	Rev1:8.t7	word	the	G3588	Rev1:8.06		
 Rev1:8	Rev1:8.t8	word	Omega,”	G5598	Rev1:8.07		
 Rev1:8	Rev1:8.t9	Footnotes	TR <i>the Alpha and the Omega, the Beginning and the End</i>				
 Rev1:8	Rev1:8.t10	word	says	G3004	Rev1:8.11		
@@ -243,7 +243,7 @@ Rev1:8	Rev1:8.t18	word	and	G2532	Rev1:8.21
 Rev1:8	Rev1:8.t19	word	is	G2064	Rev1:8.23		
 Rev1:8	Rev1:8.t20	word	to	G2064	Rev1:8.23		
 Rev1:8	Rev1:8.t21	word	come—	G2064	Rev1:8.23		
-Rev1:8	Rev1:8.t22	word	the	G3588			Rev1:8.03+Rev1:8.06+Rev1:8.12+Rev1:8.14+Rev1:8.16+Rev1:8.19+Rev1:8.22+Rev1:8.24
+Rev1:8	Rev1:8.t22	word	the	G3588	Rev1:8.24		
 Rev1:8	Rev1:8.t23	word	Almighty.	G3841	Rev1:8.25		
 Rev1:9	Rev1:9.t1	Heading	John’s Vision on Patmos				
 Rev1:9	Rev1:9.t2	Paragraph Start					
@@ -254,7 +254,7 @@ Rev1:9	Rev1:9.t6	word	brother	G80	Rev1:9.05
 Rev1:9	Rev1:9.t7	word	and	G2532	Rev1:9.07		
 Rev1:9	Rev1:9.t8	word	partner	G4791	Rev1:9.08		
 Rev1:9	Rev1:9.t9	word	in	G1722	Rev1:9.09		
-Rev1:9	Rev1:9.t10	word	the	G3588			Rev1:9.03+Rev1:9.10+Rev1:9.14+Rev1:9.23+Rev1:9.25+Rev1:9.29+Rev1:9.31+Rev1:9.35
+Rev1:9	Rev1:9.t10	word	the	G3588	Rev1:9.10		
 Rev1:9	Rev1:9.t11	word	tribulation	G2347	Rev1:9.11		
 Rev1:9	Rev1:9.t12	word	and	G2532	Rev1:9.12		
 Rev1:9	Rev1:9.t13	word	kingdom	G932	Rev1:9.15		
@@ -266,13 +266,13 @@ Rev1:9	Rev1:9.t18	word	in	G1722	Rev1:9.18
 Rev1:9	Rev1:9.t19	word	Jesus,	G2424	Rev1:9.19		
 Rev1:9	Rev1:9.t20	word	was	G1096	Rev1:9.21		
 Rev1:9	Rev1:9.t21	word	on	G1722	Rev1:9.18		
-Rev1:9	Rev1:9.t22	word	the	G3588			Rev1:9.03+Rev1:9.10+Rev1:9.14+Rev1:9.23+Rev1:9.25+Rev1:9.29+Rev1:9.31+Rev1:9.35
+Rev1:9	Rev1:9.t22	word	the	G3588	Rev1:9.23		
 Rev1:9	Rev1:9.t23	word	island	G3520	Rev1:9.24		
 Rev1:9	Rev1:9.t24	word	of	G2564	Rev1:9.06		
 Rev1:9	Rev1:9.t25	word	Patmos	G3963	Rev1:9.27		
 Rev1:9	Rev1:9.t26	word	because	G1223	Rev1:9.28		
 Rev1:9	Rev1:9.t27	word	of	G1223	Rev1:9.28		
-Rev1:9	Rev1:9.t28	word	the	G3588			Rev1:9.03+Rev1:9.10+Rev1:9.14+Rev1:9.23+Rev1:9.25+Rev1:9.29+Rev1:9.31+Rev1:9.35
+Rev1:9	Rev1:9.t28	word	the	G3588	Rev1:9.29		
 Rev1:9	Rev1:9.t29	word	word	G3056	Rev1:9.30		
 Rev1:9	Rev1:9.t30	word	of	G2316	Rev1:9.28		
 Rev1:9	Rev1:9.t31	word	God	G2316	Rev1:9.32		
@@ -282,7 +282,7 @@ Rev1:9	Rev1:9.t34	word	testimony	G3141	Rev1:9.36
 Rev1:9	Rev1:9.t35	word	about	G2424	Rev1:9.37		
 Rev1:9	Rev1:9.t36	word	Jesus.	G2424	Rev1:9.37		
 Rev1:10	Rev1:10.t1	word	On	G1722	Rev1:10.04		
-Rev1:10	Rev1:10.t2	word	the	G3588			Rev1:10.05
+Rev1:10	Rev1:10.t2	word	the	G3588	Rev1:10.05		
 Rev1:10	Rev1:10.t3	word	Lord’s	G2960	Rev1:10.06		
 Rev1:10	Rev1:10.t4	word	day	G2250	Rev1:10.07		
 Rev1:10	Rev1:10.t5	word	I	G1096	Rev1:10.01		
@@ -315,7 +315,7 @@ Rev1:11	Rev1:11.t11	word	and	G2532	Rev1:11.14
 Rev1:11	Rev1:11.t12	word	send	G3992	Rev1:11.21		
 Rev1:11	Rev1:11.t13	word	[it]	G3992	None		
 Rev1:11	Rev1:11.t14	word	to	G3588	Rev1:11.09		
-Rev1:11	Rev1:11.t15	word	the	G3588			Rev1:11.04+Rev1:11.07+Rev1:11.09+Rev1:11.12+Rev1:11.22+Rev1:11.25
+Rev1:11	Rev1:11.t15	word	the	G3588	Rev1:11.22		
 Rev1:11	Rev1:11.t16	word	seven	G2033	Rev1:11.23		
 Rev1:11	Rev1:11.t17	word	churches:	G1577	Rev1:11.24		
 Rev1:11	Rev1:11.t18	word	to	G1519	Rev1:11.22		
@@ -334,7 +334,7 @@ Rev1:12	Rev1:12.t3	word	I	G1994	Rev1:12.03
 Rev1:12	Rev1:12.t4	word	turned	G1994	Rev1:12.03		
 Rev1:12	Rev1:12.t5	word	to	G991	Rev1:12.04		
 Rev1:12	Rev1:12.t6	word	see	G991	Rev1:12.04		
-Rev1:12	Rev1:12.t7	word	the	G3588			Rev1:12.05
+Rev1:12	Rev1:12.t7	word	the	G3588	Rev1:12.05		
 Rev1:12	Rev1:12.t8	word	voice	G5456	Rev1:12.06		
 Rev1:12	Rev1:12.t9	word	that	G3748	Rev1:12.07		
 Rev1:12	Rev1:12.t10	word	was	G2980	Rev1:12.08		
@@ -373,7 +373,7 @@ Rev1:13	Rev1:13.t21	word	sash	G2223	Rev1:13.17
 Rev1:13	Rev1:13.t22	word	around	G4024	Rev1:13.13		
 Rev1:13	Rev1:13.t23	word	[His]	G3588	None		
 Rev1:13	Rev1:13.t24	word	chest.	G3149	Rev1:13.16		
-Rev1:14	Rev1:14.t1	word	The	G3588			Rev1:14.01+Rev1:14.06+Rev1:14.15
+Rev1:14	Rev1:14.t1	word	The	G3588	Rev1:14.06		
 Rev1:14	Rev1:14.t2	word	hair	G2359	Rev1:14.07		
 Rev1:14	Rev1:14.t3	word	of	G846	Rev1:14.04		
 Rev1:14	Rev1:14.t4	word	His	G846	Rev1:14.04		
@@ -435,7 +435,7 @@ Rev1:16	Rev1:16.t18	word	His	G846	Rev1:16.22
 Rev1:16	Rev1:16.t19	word	face	G3799	Rev1:16.21		
 Rev1:16	Rev1:16.t20	word	[was]	G5613	None		
 Rev1:16	Rev1:16.t21	word	like	G5613	Rev1:16.23		
-Rev1:16	Rev1:16.t22	word	the	G3588			Rev1:16.04+Rev1:16.12+Rev1:16.20+Rev1:16.24+Rev1:16.28
+Rev1:16	Rev1:16.t22	word	the	G3588	Rev1:16.24		
 Rev1:16	Rev1:16.t23	word	sun	G2246	Rev1:16.25		
 Rev1:16	Rev1:16.t24	word	shining	G5316	Rev1:16.26		
 Rev1:16	Rev1:16.t25	word	at	G1722	Rev1:16.27		
@@ -472,12 +472,12 @@ Rev1:17	Rev1:17.t28	word	be	G5399	Rev1:17.23
 Rev1:17	Rev1:17.t29	word	afraid.	G5399	Rev1:17.23		
 Rev1:17	Rev1:17.t30	word	I	G1473	Rev1:17.24		
 Rev1:17	Rev1:17.t31	word	am	G1510	Rev1:17.25		
-Rev1:17	Rev1:17.t32	word	the	G3588			Rev1:17.07+Rev1:17.14+Rev1:17.26+Rev1:17.29
+Rev1:17	Rev1:17.t32	word	the	G3588	Rev1:17.26		
 Rev1:17	Rev1:17.t33	word	First	G4413	Rev1:17.27		
 Rev1:17	Rev1:17.t34	word	and	G2532	Rev1:17.28		
-Rev1:17	Rev1:17.t35	word	the	G3588			Rev1:17.07+Rev1:17.14+Rev1:17.26+Rev1:17.29
+Rev1:17	Rev1:17.t35	word	the	G3588	Rev1:17.29		
 Rev1:17	Rev1:17.t36	word	Last,	G2078	Rev1:17.30		
-Rev1:18	Rev1:18.t1	word	the	G3588			Rev1:18.02+Rev1:18.12+Rev1:18.14+Rev1:18.19+Rev1:18.21+Rev1:18.24
+Rev1:18	Rev1:18.t1	word	the	G3588	Rev1:18.02		
 Rev1:18	Rev1:18.t2	word	Living	G2198	Rev1:18.03		
 Rev1:18	Rev1:18.t3	word	[One].	G2198	None		
 Rev1:18	Rev1:18.t4	word	I	G1096	Rev1:18.05		
@@ -495,7 +495,7 @@ Rev1:18	Rev1:18.t15	word	ever!	G165	Rev1:18.15
 Rev1:18	Rev1:18.t16	word	And	G2532	Rev1:18.17		
 Rev1:18	Rev1:18.t17	word	I	G2192	Rev1:18.18		
 Rev1:18	Rev1:18.t18	word	hold	G2192	Rev1:18.18		
-Rev1:18	Rev1:18.t19	word	the	G3588			Rev1:18.02+Rev1:18.12+Rev1:18.14+Rev1:18.19+Rev1:18.21+Rev1:18.24
+Rev1:18	Rev1:18.t19	word	the	G3588	Rev1:18.19		
 Rev1:18	Rev1:18.t20	word	keys	G2807	Rev1:18.20		
 Rev1:18	Rev1:18.t21	word	of	G3588	Rev1:18.22		
 Rev1:18	Rev1:18.t22	word	Death	G2288	Rev1:18.22		
@@ -526,10 +526,10 @@ Rev1:19	Rev1:19.t20	word	after	G3326	Rev1:19.12
 Rev1:19	Rev1:19.t21	word	this.	G3778	Rev1:19.13		
 Rev1:20	Rev1:20.t1	word	[This	G3588	None		
 Rev1:20	Rev1:20.t2	word	is]	G3588	None		
-Rev1:20	Rev1:20.t3	word	the	G3588			Rev1:20.01+Rev1:20.03+Rev1:20.09+Rev1:20.13+Rev1:20.16+Rev1:20.18+Rev1:20.22+Rev1:20.27+Rev1:20.29
+Rev1:20	Rev1:20.t3	word	the	G3588	Rev1:20.01		
 Rev1:20	Rev1:20.t4	word	mystery	G3466	Rev1:20.02		
 Rev1:20	Rev1:20.t5	word	of	G3588	Rev1:20.03		
-Rev1:20	Rev1:20.t6	word	the	G3588			Rev1:20.01+Rev1:20.03+Rev1:20.09+Rev1:20.13+Rev1:20.16+Rev1:20.18+Rev1:20.22+Rev1:20.27+Rev1:20.29
+Rev1:20	Rev1:20.t6	word	the	G3588	Rev1:20.03		
 Rev1:20	Rev1:20.t7	word	seven	G2033	Rev1:20.04		
 Rev1:20	Rev1:20.t8	word	stars	G792	Rev1:20.05		
 Rev1:20	Rev1:20.t9	word	you	G3708	Rev1:20.07		
@@ -540,22 +540,22 @@ Rev1:20	Rev1:20.t13	word	right	G1188	Rev1:20.10
 Rev1:20	Rev1:20.t14	word	hand	G1188	Rev1:20.10		
 Rev1:20	Rev1:20.t15	word	and	G2532	Rev1:20.12		
 Rev1:20	Rev1:20.t16	word	of	G3588	Rev1:20.13		
-Rev1:20	Rev1:20.t17	word	the	G3588			Rev1:20.01+Rev1:20.03+Rev1:20.09+Rev1:20.13+Rev1:20.16+Rev1:20.18+Rev1:20.22+Rev1:20.27+Rev1:20.29
+Rev1:20	Rev1:20.t17	word	the	G3588	Rev1:20.13		
 Rev1:20	Rev1:20.t18	word	seven	G2033	Rev1:20.14		
 Rev1:20	Rev1:20.t19	word	golden	G5552	Rev1:20.17		
 Rev1:20	Rev1:20.t20	word	lampstands:	G3087	Rev1:20.15		
-Rev1:20	Rev1:20.t21	word	The	G3588			Rev1:20.01+Rev1:20.03+Rev1:20.09+Rev1:20.13+Rev1:20.16+Rev1:20.18+Rev1:20.22+Rev1:20.27+Rev1:20.29
+Rev1:20	Rev1:20.t21	word	The	G3588	Rev1:20.18		
 Rev1:20	Rev1:20.t22	word	seven	G2033	Rev1:20.19		
 Rev1:20	Rev1:20.t23	word	stars	G792	Rev1:20.20		
 Rev1:20	Rev1:20.t24	word	are	G1510	Rev1:20.25		
 Rev1:20	Rev1:20.t25	word	[the]	G32	None		
 Rev1:20	Rev1:20.t26	word	angels	G32	Rev1:20.21		
 Rev1:20	Rev1:20.t27	word	of	G3588	Rev1:20.22		
-Rev1:20	Rev1:20.t28	word	the	G3588			Rev1:20.01+Rev1:20.03+Rev1:20.09+Rev1:20.13+Rev1:20.16+Rev1:20.18+Rev1:20.22+Rev1:20.27+Rev1:20.29
+Rev1:20	Rev1:20.t28	word	the	G3588	Rev1:20.22		
 Rev1:20	Rev1:20.t29	word	seven	G2033	Rev1:20.23		
 Rev1:20	Rev1:20.t30	word	churches,	G1577	Rev1:20.24		
 Rev1:20	Rev1:20.t31	word	and	G2532	Rev1:20.26		
-Rev1:20	Rev1:20.t32	word	the	G3588			Rev1:20.01+Rev1:20.03+Rev1:20.09+Rev1:20.13+Rev1:20.16+Rev1:20.18+Rev1:20.22+Rev1:20.27+Rev1:20.29
+Rev1:20	Rev1:20.t32	word	the	G3588	Rev1:20.22		
 Rev1:20	Rev1:20.t33	word	seven	G2033	Rev1:20.23		
 Rev1:20	Rev1:20.t34	word	lampstands	G3087	Rev1:20.28		
 Rev1:20	Rev1:20.t35	word	are	G1510	Rev1:20.34		

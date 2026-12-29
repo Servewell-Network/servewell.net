@@ -135,7 +135,7 @@ Gal5:7	Gal5:7.t9	word	obstructed	G1465	Gal5:7.05
 Gal5:7	Gal5:7.t10	word	you	G4771	Gal5:7.04		
 Gal5:7	Gal5:7.t11	word	from	G3982	Gal5:7.09		
 Gal5:7	Gal5:7.t12	word	obeying	G3982	Gal5:7.09		
-Gal5:7	Gal5:7.t13	word	the	G3588			Gal5:7.06
+Gal5:7	Gal5:7.t13	word	the	G3588	Gal5:7.06		
 Gal5:7	Gal5:7.t14	word	truth?	G225	Gal5:7.07		
 Gal5:8	Gal5:8.t1	word	[Such]	G3588	None		
 Gal5:8	Gal5:8.t2	word	persuasion	G3988	Gal5:8.02		
@@ -143,7 +143,7 @@ Gal5:8	Gal5:8.t3	word	[does]	G3756	None
 Gal5:8	Gal5:8.t4	word	not	G3756	Gal5:8.03		
 Gal5:8	Gal5:8.t5	word	[come]	G3756	None		
 Gal5:8	Gal5:8.t6	word	from	G1537	Gal5:8.04		
-Gal5:8	Gal5:8.t7	word	the	G3588			Gal5:8.01+Gal5:8.05
+Gal5:8	Gal5:8.t7	word	the	G3588	Gal5:8.05		
 Gal5:8	Gal5:8.t8	word	[One]	G3588	None		
 Gal5:8	Gal5:8.t9	word	who	G2564	Gal5:8.06		
 Gal5:8	Gal5:8.t10	word	calls	G2564	Gal5:8.06		
@@ -179,7 +179,7 @@ Gal5:10	Gal5:10.t18	word	troubling	G5015	Gal5:10.13
 Gal5:10	Gal5:10.t19	word	you	G4771	Gal5:10.14		
 Gal5:10	Gal5:10.t20	word	will	G941	Gal5:10.15		
 Gal5:10	Gal5:10.t21	word	bear	G941	Gal5:10.15		
-Gal5:10	Gal5:10.t22	word	the	G3588			Gal5:10.11+Gal5:10.16
+Gal5:10	Gal5:10.t22	word	the	G3588	Gal5:10.16		
 Gal5:10	Gal5:10.t23	word	judgment,	G2917	Gal5:10.17		
 Gal5:10	Gal5:10.t24	word	whoever	G3748	Gal5:10.18		
 Gal5:10	Gal5:10.t25	word	he	G1510	Gal5:10.20		
@@ -203,10 +203,10 @@ Gal5:11	Gal5:11.t15	word	persecuted?	G1377	Gal5:11.10
 Gal5:11	Gal5:11.t16	word	In	G686	Gal5:11.11		
 Gal5:11	Gal5:11.t17	word	that	G686	Gal5:11.11		
 Gal5:11	Gal5:11.t18	word	case	G686	Gal5:11.11		
-Gal5:11	Gal5:11.t19	word	the	G3588			Gal5:11.13+Gal5:11.15
+Gal5:11	Gal5:11.t19	word	the	G3588	Gal5:11.13		
 Gal5:11	Gal5:11.t20	word	offense	G4625	Gal5:11.14		
 Gal5:11	Gal5:11.t21	word	of	G3588	Gal5:11.15		
-Gal5:11	Gal5:11.t22	word	the	G3588			Gal5:11.13+Gal5:11.15
+Gal5:11	Gal5:11.t22	word	the	G3588	Gal5:11.15		
 Gal5:11	Gal5:11.t23	word	cross	G4716	Gal5:11.16		
 Gal5:11	Gal5:11.t24	word	has	G2673	Gal5:11.12		
 Gal5:11	Gal5:11.t25	word	been	G2673	Gal5:11.12		
@@ -244,7 +244,7 @@ Gal5:13	Gal5:13.t15	word	as	G1519	Gal5:13.11
 Gal5:13	Gal5:13.t16	word	an	G874			Gal5:13.09+Gal5:13.13+Gal5:13.17
 Gal5:13	Gal5:13.t17	word	opportunity	G874	Gal5:13.12		
 Gal5:13	Gal5:13.t18	word	for	G3588	Gal5:13.11		
-Gal5:13	Gal5:13.t19	word	the	G3588			Gal5:13.09+Gal5:13.13+Gal5:13.17
+Gal5:13	Gal5:13.t19	word	the	G3588	Gal5:13.13		
 Gal5:13	Gal5:13.t20	word	flesh.	G4561	Gal5:13.14		
 Gal5:13	Gal5:13.t21	word	Rather,	G235	Gal5:13.15		
 Gal5:13	Gal5:13.t22	word	serve	G1398	Gal5:13.19		
@@ -315,16 +315,16 @@ Gal5:17	Gal5:17.t5	word	what	G2596	Gal5:17.05
 Gal5:17	Gal5:17.t6	word	is	G2596	Gal5:17.05		
 Gal5:17	Gal5:17.t7	word	contrary	G2596	Gal5:17.05		
 Gal5:17	Gal5:17.t8	word	to	G3588	Gal5:17.16		
-Gal5:17	Gal5:17.t9	word	the	G3588			Gal5:17.01+Gal5:17.06+Gal5:17.08+Gal5:17.12
+Gal5:17	Gal5:17.t9	word	the	G3588	Gal5:17.06		
 Gal5:17	Gal5:17.t10	word	Spirit,	G4151	Gal5:17.07		
 Gal5:17	Gal5:17.t11	word	and	G1161	Gal5:17.09		
-Gal5:17	Gal5:17.t12	word	the	G3588			Gal5:17.01+Gal5:17.06+Gal5:17.08+Gal5:17.12
+Gal5:17	Gal5:17.t12	word	the	G3588	Gal5:17.06		
 Gal5:17	Gal5:17.t13	word	Spirit	G4151	Gal5:17.07		
 Gal5:17	Gal5:17.t14	word	what	G2596	Gal5:17.11		
 Gal5:17	Gal5:17.t15	word	is	G2596	Gal5:17.11		
 Gal5:17	Gal5:17.t16	word	contrary	G2596	Gal5:17.11		
 Gal5:17	Gal5:17.t17	word	to	G3588	Gal5:17.16		
-Gal5:17	Gal5:17.t18	word	the	G3588			Gal5:17.01+Gal5:17.06+Gal5:17.08+Gal5:17.12
+Gal5:17	Gal5:17.t18	word	the	G3588	Gal5:17.12		
 Gal5:17	Gal5:17.t19	word	flesh.	G4561	Gal5:17.13		
 Gal5:17	Gal5:17.t20	word	[They]	G3778	None		
 Gal5:17	Gal5:17.t21	word	are	G480	Gal5:17.17		
@@ -356,10 +356,10 @@ Gal5:18	Gal5:18.t12	word	under	G5259	Gal5:18.07
 Gal5:18	Gal5:18.t13	word	[the]	G3551	None		
 Gal5:18	Gal5:18.t14	word	law.	G3551	Gal5:18.08		
 Gal5:19	Gal5:19.t1	Paragraph Start					
-Gal5:19	Gal5:19.t2	word	The	G3588			Gal5:19.04+Gal5:19.06
+Gal5:19	Gal5:19.t2	word	The	G3588	Gal5:19.04		
 Gal5:19	Gal5:19.t3	word	acts	G2041	Gal5:19.05		
 Gal5:19	Gal5:19.t4	word	of	G3588	Gal5:19.06		
-Gal5:19	Gal5:19.t5	word	the	G3588			Gal5:19.04+Gal5:19.06
+Gal5:19	Gal5:19.t5	word	the	G3588	Gal5:19.06		
 Gal5:19	Gal5:19.t6	word	flesh	G4561	Gal5:19.07		
 Gal5:19	Gal5:19.t7	word	are	G1510	Gal5:19.09		
 Gal5:19	Gal5:19.t8	word	obvious:	G5318	Gal5:19.01		
@@ -384,7 +384,7 @@ Gal5:21	Gal5:21.t2	word	envy;	G5355	Gal5:21.01
 Gal5:21	Gal5:21.t3	word	drunkenness,	G3178	Gal5:21.03		
 Gal5:21	Gal5:21.t4	word	orgies,	G2970	Gal5:21.04		
 Gal5:21	Gal5:21.t5	word	and	G2532	Gal5:21.05		
-Gal5:21	Gal5:21.t6	word	the	G3588			Gal5:21.06+Gal5:21.16+Gal5:21.17
+Gal5:21	Gal5:21.t6	word	the	G3588	Gal5:21.06		
 Gal5:21	Gal5:21.t7	word	like.	G3664	Gal5:21.07		
 Gal5:21	Gal5:21.t8	word	I	G4302	Gal5:21.10		
 Gal5:21	Gal5:21.t9	word	warn	G4302	Gal5:21.10		
@@ -411,7 +411,7 @@ Gal5:22	Gal5:22.t2	word	But	G1161	Gal5:22.02
 Gal5:22	Gal5:22.t3	word	the	G3588			Gal5:22.01+Gal5:22.04
 Gal5:22	Gal5:22.t4	word	fruit	G2590	Gal5:22.03		
 Gal5:22	Gal5:22.t5	word	of	G3588	Gal5:22.04		
-Gal5:22	Gal5:22.t6	word	the	G3588			Gal5:22.01+Gal5:22.04
+Gal5:22	Gal5:22.t6	word	the	G3588	Gal5:22.04		
 Gal5:22	Gal5:22.t7	word	Spirit	G4151	Gal5:22.05		
 Gal5:22	Gal5:22.t8	word	is	G1510	Gal5:22.06		
 Gal5:22	Gal5:22.t9	word	love,	G26	Gal5:22.07		
@@ -440,7 +440,7 @@ Gal5:24	Gal5:24.t6	word	Christ	G5547	Gal5:24.04
 Gal5:24	Gal5:24.t7	word	Jesus	G2424	Gal5:24.05		
 Gal5:24	Gal5:24.t8	word	have	G4717	Gal5:24.08		
 Gal5:24	Gal5:24.t9	word	crucified	G4717	Gal5:24.08		
-Gal5:24	Gal5:24.t10	word	the	G3588			Gal5:24.01+Gal5:24.03+Gal5:24.06+Gal5:24.10+Gal5:24.13
+Gal5:24	Gal5:24.t10	word	the	G3588	Gal5:24.06		
 Gal5:24	Gal5:24.t11	word	flesh	G4561	Gal5:24.07		
 Gal5:24	Gal5:24.t12	word	with	G4862	Gal5:24.09		
 Gal5:24	Gal5:24.t13	word	[its]	G3588	None		

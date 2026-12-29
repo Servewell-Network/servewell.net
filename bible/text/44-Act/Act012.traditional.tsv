@@ -16,12 +16,12 @@ Act12:1	Act12:1.t14	word	some	G5100	Act12:1.13
 Act12:1	Act12:1.t15	word	who	G3588	Act12:1.04		
 Act12:1	Act12:1.t16	word	belonged	G575	Act12:1.15		
 Act12:1	Act12:1.t17	word	to	G575	Act12:1.15		
-Act12:1	Act12:1.t18	word	the	G3588			Act12:1.04+Act12:1.08+Act12:1.10+Act12:1.14+Act12:1.16
+Act12:1	Act12:1.t18	word	the	G3588	Act12:1.16		
 Act12:1	Act12:1.t19	word	church.	G1577	Act12:1.17		
 Act12:2	Act12:2.t1	word	{He	G2385	None		
 Act12:2	Act12:2.t2	word	had}	G2385	None		
 Act12:2	Act12:2.t3	word	James,	G2385	Act12:2.03		
-Act12:2	Act12:2.t4	word	the	G3588			Act12:2.04
+Act12:2	Act12:2.t4	word	the	G3588	Act12:2.04		
 Act12:2	Act12:2.t5	word	brother	G80	Act12:2.05		
 Act12:2	Act12:2.t6	word	of	G2491	Act12:2.06		
 Act12:2	Act12:2.t7	word	John,	G2491	Act12:2.06		
@@ -37,7 +37,7 @@ Act12:3	Act12:3.t3	word	seeing	G3708
 Act12:3	Act12:3.t4	word	that	G3754	Act12:3.04		
 Act12:3	Act12:3.t5	word	[this]	G1510	None		
 Act12:3	Act12:3.t6	word	pleased	G701	Act12:3.05		
-Act12:3	Act12:3.t7	word	the	G3588			Act12:3.07+Act12:3.15+Act12:3.17
+Act12:3	Act12:3.t7	word	the	G3588	Act12:3.07		
 Act12:3	Act12:3.t8	word	Jews,	G2453	Act12:3.08		
 Act12:3	Act12:3.t9	word	[Herod]	G4369	None		
 Act12:3	Act12:3.t10	word	proceeded	G4369	Act12:3.09		
@@ -45,7 +45,7 @@ Act12:3	Act12:3.t11	word	to	G4815	Act12:3.10
 Act12:3	Act12:3.t12	word	seize	G4815	Act12:3.10		
 Act12:3	Act12:3.t13	word	Peter	G4074	Act12:3.12		
 Act12:3	Act12:3.t14	word	during	G1510	Act12:3.06		
-Act12:3	Act12:3.t15	word	the	G3588			Act12:3.07+Act12:3.15+Act12:3.17
+Act12:3	Act12:3.t15	word	the	G3588	Act12:3.17		
 Act12:3	Act12:3.t16	word	Feast	G106	Act12:3.18		
 Act12:3	Act12:3.t17	word	of	G106	Act12:3.18		
 Act12:3	Act12:3.t18	word	Unleavened	G106	Act12:3.18		
@@ -79,10 +79,10 @@ Act12:4	Act12:4.t25	word	bring	G321	Act12:4.17
 Act12:4	Act12:4.t26	word	him	G321	Act12:4.17		
 Act12:4	Act12:4.t27	word	out	G321	Act12:4.17		
 Act12:4	Act12:4.t28	word	to	G3588	Act12:4.17		
-Act12:4	Act12:4.t29	word	the	G3588			Act12:4.15+Act12:4.19
+Act12:4	Act12:4.t29	word	the	G3588	Act12:4.19		
 Act12:4	Act12:4.t30	word	people	G2992	Act12:4.20		
 Act12:4	Act12:4.t31	word	after	G3326	Act12:4.14		
-Act12:4	Act12:4.t32	word	the	G3588			Act12:4.15+Act12:4.19
+Act12:4	Act12:4.t32	word	the	G3588	Act12:4.15		
 Act12:4	Act12:4.t33	word	Passover.	G3957	Act12:4.16		
 Act12:5	Act12:5.t1	Heading	The Rescue of Peter				
 Act12:5	Act12:5.t2	Paragraph Start					
@@ -93,7 +93,7 @@ Act12:5	Act12:5.t6	word	kept	G5083	Act12:5.05
 Act12:5	Act12:5.t7	word	in	G1722	Act12:5.06		
 Act12:5	Act12:5.t8	word	prison,	G5438	Act12:5.08		
 Act12:5	Act12:5.t9	word	but	G1161	Act12:5.10		
-Act12:5	Act12:5.t10	word	the	G3588			Act12:5.01+Act12:5.07+Act12:5.15+Act12:5.18
+Act12:5	Act12:5.t10	word	the	G3588	Act12:5.15		
 Act12:5	Act12:5.t11	word	church	G1577	Act12:5.16		
 Act12:5	Act12:5.t12	word	was	G1510	Act12:5.11		
 Act12:5	Act12:5.t13	word	fervently	G1619	Act12:5.12		
@@ -129,10 +129,10 @@ Act12:6	Act12:6.t24	word	sentries	G5441	Act12:6.21
 Act12:6	Act12:6.t25	word	standing	G5083	Act12:6.26		
 Act12:6	Act12:6.t26	word	guard	G5083	Act12:6.26		
 Act12:6	Act12:6.t27	word	at	G4253	Act12:6.23		
-Act12:6	Act12:6.t28	word	the	G3588			Act12:6.06+Act12:6.08+Act12:6.12+Act12:6.24+Act12:6.27
+Act12:6	Act12:6.t28	word	the	G3588	Act12:6.24		
 Act12:6	Act12:6.t29	word	entrance	G2374	Act12:6.25		
 Act12:6	Act12:6.t30	word	to	G3588	Act12:6.04		
-Act12:6	Act12:6.t31	word	the	G3588			Act12:6.06+Act12:6.08+Act12:6.12+Act12:6.24+Act12:6.27
+Act12:6	Act12:6.t31	word	the	G3588	Act12:6.27		
 Act12:6	Act12:6.t32	word	prison.	G5438	Act12:6.28		
 Act12:7	Act12:7.t1	word	Suddenly	G2532	Act12:7.01		
 Act12:7	Act12:7.t2	word	an	G32			Act12:7.10+Act12:7.14+Act12:7.16+Act12:7.27+Act12:7.30
@@ -146,13 +146,13 @@ Act12:7	Act12:7.t9	word	a	G5457			Act12:7.10+Act12:7.14+Act12:7.16+Act12:7.27+Ac
 Act12:7	Act12:7.t10	word	light	G5457	Act12:7.07		
 Act12:7	Act12:7.t11	word	shone	G2989	Act12:7.08		
 Act12:7	Act12:7.t12	word	in	G1722	Act12:7.09		
-Act12:7	Act12:7.t13	word	the	G3588			Act12:7.10+Act12:7.14+Act12:7.16+Act12:7.27+Act12:7.30
+Act12:7	Act12:7.t13	word	the	G3588	Act12:7.10		
 Act12:7	Act12:7.t14	word	cell.	G3612	Act12:7.11		
 Act12:7	Act12:7.t15	word	He	G3960	Act12:7.12		
 Act12:7	Act12:7.t16	word	tapped	G3960	Act12:7.12		
 Act12:7	Act12:7.t17	word	Peter	G4074	Act12:7.17		
 Act12:7	Act12:7.t18	word	on	G3588	Act12:7.14		
-Act12:7	Act12:7.t19	word	the	G3588			Act12:7.10+Act12:7.14+Act12:7.16+Act12:7.27+Act12:7.30
+Act12:7	Act12:7.t19	word	the	G3588	Act12:7.14		
 Act12:7	Act12:7.t20	word	side	G4125	Act12:7.15		
 Act12:7	Act12:7.t21	word	[and]	G1453	None		
 Act12:7	Act12:7.t22	word	woke	G1453	Act12:7.18		
@@ -163,7 +163,7 @@ Act12:7	Act12:7.t26	word	“Get	G450	Act12:7.21
 Act12:7	Act12:7.t27	word	up	G450	Act12:7.21		
 Act12:7	Act12:7.t28	word	quickly.”	G5034	Act12:7.23		
 Act12:7	Act12:7.t29	word	And	G2532	Act12:7.24		
-Act12:7	Act12:7.t30	word	the	G3588			Act12:7.10+Act12:7.14+Act12:7.16+Act12:7.27+Act12:7.30
+Act12:7	Act12:7.t30	word	the	G3588	Act12:7.27		
 Act12:7	Act12:7.t31	word	chains	G254	Act12:7.28		
 Act12:7	Act12:7.t32	word	fell	G1601	Act12:7.25		
 Act12:7	Act12:7.t33	word	off	G1537	Act12:7.29		
@@ -177,7 +177,7 @@ Act12:8	Act12:8.t5	word	on	G5265	Act12:8.09
 Act12:8	Act12:8.t6	word	your	G4771	Act12:8.19		
 Act12:8	Act12:8.t7	word	sandals,”	G4547	Act12:8.11		
 Act12:8	Act12:8.t8	word	said	G2036	Act12:8.01		
-Act12:8	Act12:8.t9	word	the	G3588			Act12:8.03+Act12:8.10+Act12:8.20
+Act12:8	Act12:8.t9	word	the	G3588	Act12:8.03		
 Act12:8	Act12:8.t10	word	angel.	G32	Act12:8.04		
 Act12:8	Act12:8.t11	word	Peter	G4160	Act12:8.13		
 Act12:8	Act12:8.t12	word	did	G4160	Act12:8.13		
@@ -207,7 +207,7 @@ Act12:9	Act12:9.t9	word	was	G1492	Act12:9.16
 Act12:9	Act12:9.t10	word	unaware	G1492	Act12:9.07		
 Act12:9	Act12:9.t11	word	that	G3754	Act12:9.08		
 Act12:9	Act12:9.t12	word	what	G3588	Act12:9.11		
-Act12:9	Act12:9.t13	word	the	G3588			Act12:9.11+Act12:9.14
+Act12:9	Act12:9.t13	word	the	G3588	Act12:9.14		
 Act12:9	Act12:9.t14	word	angel	G32	Act12:9.15		
 Act12:9	Act12:9.t15	word	was	G1096	Act12:9.16		
 Act12:9	Act12:9.t16	word	doing	G1096	Act12:9.12		
@@ -231,12 +231,12 @@ Act12:10	Act12:10.t7	word	guards	G5438	Act12:10.04
 Act12:10	Act12:10.t8	word	[and]	G2064	None		
 Act12:10	Act12:10.t9	word	came	G2064	Act12:10.07		
 Act12:10	Act12:10.t10	word	to	G1909	Act12:10.08		
-Act12:10	Act12:10.t11	word	the	G3588			Act12:10.09+Act12:10.11+Act12:10.13+Act12:10.16+Act12:10.30
+Act12:10	Act12:10.t11	word	the	G3588	Act12:10.11		
 Act12:10	Act12:10.t12	word	iron	G4603	Act12:10.12		
 Act12:10	Act12:10.t13	word	gate	G4439	Act12:10.10		
 Act12:10	Act12:10.t14	word	leading	G5342	Act12:10.14		
 Act12:10	Act12:10.t15	word	to	G1519	Act12:10.08		
-Act12:10	Act12:10.t16	word	the	G3588			Act12:10.09+Act12:10.11+Act12:10.13+Act12:10.16+Act12:10.30
+Act12:10	Act12:10.t16	word	the	G3588	Act12:10.16		
 Act12:10	Act12:10.t17	word	city,	G4172	Act12:10.17		
 Act12:10	Act12:10.t18	word	which	G3748	Act12:10.18		
 Act12:10	Act12:10.t19	word	opened	G455	Act12:10.20		
@@ -256,7 +256,7 @@ Act12:10	Act12:10.t32	word	length	G4281	Act12:10.24
 Act12:10	Act12:10.t33	word	of	G4281	Act12:10.24		
 Act12:10	Act12:10.t34	word	one	G1520	Act12:10.26		
 Act12:10	Act12:10.t35	word	block,	G4505	Act12:10.25		
-Act12:10	Act12:10.t36	word	the	G3588			Act12:10.09+Act12:10.11+Act12:10.13+Act12:10.16+Act12:10.30
+Act12:10	Act12:10.t36	word	the	G3588	Act12:10.30		
 Act12:10	Act12:10.t37	word	angel	G32	Act12:10.31		
 Act12:10	Act12:10.t38	word	suddenly	G2112	Act12:10.28		
 Act12:10	Act12:10.t39	word	left	G868	Act12:10.29		
@@ -275,7 +275,7 @@ Act12:11	Act12:11.t11	word	know	G1492	Act12:11.09
 Act12:11	Act12:11.t12	word	for	G230	Act12:11.10		
 Act12:11	Act12:11.t13	word	sure	G230	Act12:11.10		
 Act12:11	Act12:11.t14	word	that	G3754	Act12:11.11		
-Act12:11	Act12:11.t15	word	the	G3588			Act12:11.02+Act12:11.13+Act12:11.15+Act12:11.26+Act12:11.28+Act12:11.30
+Act12:11	Act12:11.t15	word	the	G3588	Act12:11.13		
 Act12:11	Act12:11.t16	word	Lord	G2962	Act12:11.14		
 Act12:11	Act12:11.t17	word	has	G1821	Act12:11.12		
 Act12:11	Act12:11.t18	word	sent	G1821	Act12:11.12		
@@ -290,7 +290,7 @@ Act12:11	Act12:11.t26	word	grasp	G5495	Act12:11.22
 Act12:11	Act12:11.t27	word	and	G2532	Act12:11.24		
 Act12:11	Act12:11.t28	word	[from]	G3956	None		
 Act12:11	Act12:11.t29	word	everything	G3956	Act12:11.25		
-Act12:11	Act12:11.t30	word	the	G3588			Act12:11.02+Act12:11.13+Act12:11.15+Act12:11.26+Act12:11.28+Act12:11.30
+Act12:11	Act12:11.t30	word	the	G3588	Act12:11.30		
 Act12:11	Act12:11.t31	word	Jewish	G2453	Act12:11.31		
 Act12:11	Act12:11.t32	word	people	G2992	Act12:11.29		
 Act12:11	Act12:11.t33	word	were	G4329	Act12:11.27		
@@ -305,11 +305,11 @@ Act12:12	Act12:12.t7	word	[this],	G4894	None
 Act12:12	Act12:12.t8	word	he	G2064	Act12:12.03		
 Act12:12	Act12:12.t9	word	went	G2064	Act12:12.03		
 Act12:12	Act12:12.t10	word	to	G1909	Act12:12.04		
-Act12:12	Act12:12.t11	word	the	G3588			Act12:12.05+Act12:12.07+Act12:12.09+Act12:12.12
+Act12:12	Act12:12.t11	word	the	G3588	Act12:12.05		
 Act12:12	Act12:12.t12	word	house	G3614	Act12:12.06		
 Act12:12	Act12:12.t13	word	of	G3588	Act12:12.08		
 Act12:12	Act12:12.t14	word	Mary	G3137	Act12:12.08		
-Act12:12	Act12:12.t15	word	the	G3588			Act12:12.05+Act12:12.07+Act12:12.09+Act12:12.12
+Act12:12	Act12:12.t15	word	the	G3588	Act12:12.09		
 Act12:12	Act12:12.t16	word	mother	G3384	Act12:12.10		
 Act12:12	Act12:12.t17	word	of	G2491	Act12:12.11		
 Act12:12	Act12:12.t18	word	John,	G2491	Act12:12.11		
@@ -328,7 +328,7 @@ Act12:12	Act12:12.t30	word	praying.	G4336	Act12:12.20
 Act12:13	Act12:13.t1	word	He	G846	Act12:13.04		
 Act12:13	Act12:13.t2	word	knocked	G2925	Act12:13.01		
 Act12:13	Act12:13.t3	word	[at]	G3588	None		
-Act12:13	Act12:13.t4	word	the	G3588			Act12:13.03+Act12:13.05+Act12:13.07
+Act12:13	Act12:13.t4	word	the	G3588	Act12:13.07		
 Act12:13	Act12:13.t5	word	outer	G4440	Act12:13.08		
 Act12:13	Act12:13.t6	word	gate,	G4440	Act12:13.08		
 Act12:13	Act12:13.t7	word	[and]	G3814	None		
@@ -355,7 +355,7 @@ Act12:14	Act12:14.t11	word	she	G455	Act12:14.11
 Act12:14	Act12:14.t12	word	forgot	G455	Act12:14.11		
 Act12:14	Act12:14.t13	word	to	G455	Act12:14.11		
 Act12:14	Act12:14.t14	word	open	G455	Act12:14.11		
-Act12:14	Act12:14.t15	word	the	G3588			Act12:14.03+Act12:14.05+Act12:14.08+Act12:14.12+Act12:14.18+Act12:14.21
+Act12:14	Act12:14.t15	word	the	G3588	Act12:14.12		
 Act12:14	Act12:14.t16	word	gate,	G4440	Act12:14.13		
 Act12:14	Act12:14.t17	word	but	G1161	Act12:14.15		
 Act12:14	Act12:14.t18	word	ran	G1532	Act12:14.14		
@@ -366,7 +366,7 @@ Act12:14	Act12:14.t22	word	“Peter	G4074	Act12:14.19
 Act12:14	Act12:14.t23	word	is	G2476	Act12:14.17		
 Act12:14	Act12:14.t24	word	standing	G2476	Act12:14.17		
 Act12:14	Act12:14.t25	word	at	G4253	Act12:14.20		
-Act12:14	Act12:14.t26	word	the	G3588			Act12:14.03+Act12:14.05+Act12:14.08+Act12:14.12+Act12:14.18+Act12:14.21
+Act12:14	Act12:14.t26	word	the	G3588	Act12:14.21		
 Act12:14	Act12:14.t27	word	gate!”	G4440	Act12:14.22		
 Act12:15	Act12:15.t1	Paragraph Start					
 Act12:15	Act12:15.t2	word	“You	G3105	Act12:15.06		
@@ -422,14 +422,14 @@ Act12:17	Act12:17.t8	word	[and]	G1334	None
 Act12:17	Act12:17.t9	word	he	G1334	Act12:17.07		
 Act12:17	Act12:17.t10	word	described	G1334	Act12:17.07		
 Act12:17	Act12:17.t11	word	how	G4459	Act12:17.09		
-Act12:17	Act12:17.t12	word	the	G3588			Act12:17.04+Act12:17.10+Act12:17.15+Act12:17.22
+Act12:17	Act12:17.t12	word	the	G3588	Act12:17.10		
 Act12:17	Act12:17.t13	word	Lord	G2962	Act12:17.11		
 Act12:17	Act12:17.t14	word	had	G1806	Act12:17.13		
 Act12:17	Act12:17.t15	word	brought	G1806	Act12:17.13		
 Act12:17	Act12:17.t16	word	him	G846	Act12:17.12		
 Act12:17	Act12:17.t17	word	out	G1537	Act12:17.14		
 Act12:17	Act12:17.t18	word	of	G1537	Act12:17.14		
-Act12:17	Act12:17.t19	word	the	G3588			Act12:17.04+Act12:17.10+Act12:17.15+Act12:17.22
+Act12:17	Act12:17.t19	word	the	G3588	Act12:17.15		
 Act12:17	Act12:17.t20	word	prison.	G5438	Act12:17.16		
 Act12:17	Act12:17.t21	word	“Send	G518	Act12:17.19		
 Act12:17	Act12:17.t22	word	word	G518	Act12:17.19		
@@ -437,7 +437,7 @@ Act12:17	Act12:17.t23	word	to	G2385	Act12:17.28
 Act12:17	Act12:17.t24	word	James	G2385	Act12:17.20		
 Act12:17	Act12:17.t25	word	and	G2532	Act12:17.21		
 Act12:17	Act12:17.t26	word	to	G3588	Act12:17.28		
-Act12:17	Act12:17.t27	word	the	G3588			Act12:17.04+Act12:17.10+Act12:17.15+Act12:17.22
+Act12:17	Act12:17.t27	word	the	G3588	Act12:17.22		
 Act12:17	Act12:17.t28	word	brothers,”	G80	Act12:17.23		
 Act12:17	Act12:17.t29	word	he	G2036	Act12:17.17		
 Act12:17	Act12:17.t30	word	said,	G2036	Act12:17.17		
@@ -456,7 +456,7 @@ Act12:18	Act12:18.t6	word	no	G3756	Act12:18.06
 Act12:18	Act12:18.t7	word	small	G3641	Act12:18.07		
 Act12:18	Act12:18.t8	word	commotion	G5017	Act12:18.05		
 Act12:18	Act12:18.t9	word	among	G1722	Act12:18.08		
-Act12:18	Act12:18.t10	word	the	G3588			Act12:18.09+Act12:18.13
+Act12:18	Act12:18.t10	word	the	G3588	Act12:18.09		
 Act12:18	Act12:18.t11	word	soldiers	G4757	Act12:18.10		
 Act12:18	Act12:18.t12	word	as	G5101	Act12:18.11		
 Act12:18	Act12:18.t13	word	to	G5101	Act12:18.11		
@@ -474,7 +474,7 @@ Act12:19	Act12:19.t6	word	him	G846	Act12:19.04
 Act12:19	Act12:19.t7	word	[unsuccessfully],	G2147	None		
 Act12:19	Act12:19.t8	word	he	G350	Act12:19.11		
 Act12:19	Act12:19.t9	word	examined	G350	Act12:19.08		
-Act12:19	Act12:19.t10	word	the	G3588			Act12:19.09+Act12:19.16+Act12:19.19
+Act12:19	Act12:19.t10	word	the	G3588	Act12:19.09		
 Act12:19	Act12:19.t11	word	guards	G5441	Act12:19.10		
 Act12:19	Act12:19.t12	word	[and]	G2753	None		
 Act12:19	Act12:19.t13	word	ordered	G2753	Act12:19.11		
@@ -523,7 +523,7 @@ Act12:20	Act12:20.t25	word	the	G3982			Act12:20.03+Act12:20.17+Act12:20.19+Act12
 Act12:20	Act12:20.t26	word	support	G3982	Act12:20.15		
 Act12:20	Act12:20.t27	word	of	G986	Act12:20.25		
 Act12:20	Act12:20.t28	word	Blastus,	G986	Act12:20.16		
-Act12:20	Act12:20.t29	word	the	G3588			Act12:20.03+Act12:20.17+Act12:20.19+Act12:20.21+Act12:20.26+Act12:20.29+Act12:20.32
+Act12:20	Act12:20.t29	word	the	G3588	Act12:20.32		
 Act12:20	Act12:20.t30	word	king’s	G935	Act12:20.33		
 Act12:20	Act12:20.t31	word	chamberlain,	G2846	Act12:20.20		
 Act12:20	Act12:20.t32	word	they	G154	Act12:20.23		
@@ -535,7 +535,7 @@ Act12:20	Act12:20.t37	word	their	G846	Act12:20.28
 Act12:20	Act12:20.t38	word	region	G5561	Act12:20.30		
 Act12:20	Act12:20.t39	word	depended	G575	Act12:20.31		
 Act12:20	Act12:20.t40	word	on	G3588	Act12:20.29		
-Act12:20	Act12:20.t41	word	the	G3588			Act12:20.03+Act12:20.17+Act12:20.19+Act12:20.21+Act12:20.26+Act12:20.29+Act12:20.32
+Act12:20	Act12:20.t41	word	the	G3588	Act12:20.32		
 Act12:20	Act12:20.t42	word	king’s	G937	Act12:20.33		
 Act12:20	Act12:20.t43	word	[country]	G937	None		
 Act12:20	Act12:20.t44	word	for	G5142	Act12:20.27		

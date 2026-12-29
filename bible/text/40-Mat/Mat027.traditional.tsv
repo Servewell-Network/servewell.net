@@ -6,13 +6,13 @@ Mat27:1	Mat27:1.t4	word	When	G1161	Mat27:1.02
 Mat27:1	Mat27:1.t5	word	morning	G4405	Mat27:1.01		
 Mat27:1	Mat27:1.t6	word	came,	G1096	Mat27:1.03		
 Mat27:1	Mat27:1.t7	word	all	G3956	Mat27:1.06		
-Mat27:1	Mat27:1.t8	word	the	G3588			Mat27:1.07+Mat27:1.10+Mat27:1.12+Mat27:1.15
+Mat27:1	Mat27:1.t8	word	the	G3588	Mat27:1.07		
 Mat27:1	Mat27:1.t9	word	chief	G749	Mat27:1.08		
 Mat27:1	Mat27:1.t10	word	priests	G749	Mat27:1.08		
 Mat27:1	Mat27:1.t11	word	and	G2532	Mat27:1.09		
 Mat27:1	Mat27:1.t12	word	elders	G4245	Mat27:1.11		
 Mat27:1	Mat27:1.t13	word	of	G3588	Mat27:1.12		
-Mat27:1	Mat27:1.t14	word	the	G3588			Mat27:1.07+Mat27:1.10+Mat27:1.12+Mat27:1.15
+Mat27:1	Mat27:1.t14	word	the	G3588	Mat27:1.12		
 Mat27:1	Mat27:1.t15	word	people	G2992	Mat27:1.13		
 Mat27:1	Mat27:1.t16	word	conspired	G4824	Mat27:1.04		
 Mat27:1	Mat27:1.t17	word	against	G2596	Mat27:1.14		
@@ -34,7 +34,7 @@ Mat27:2	Mat27:2.t9	word	[Him]	G3860	None
 Mat27:2	Mat27:2.t10	word	over	G3860	Mat27:2.06		
 Mat27:2	Mat27:2.t11	word	to	G3860	Mat27:2.06		
 Mat27:2	Mat27:2.t12	word	Pilate	G4091	Mat27:2.09		
-Mat27:2	Mat27:2.t13	word	the	G3588			Mat27:2.10
+Mat27:2	Mat27:2.t13	word	the	G3588	Mat27:2.10		
 Mat27:2	Mat27:2.t14	word	governor.	G2232	Mat27:2.11		
 Mat27:3	Mat27:3.t1	Heading	Judas Hangs Himself				
 Mat27:3	Mat27:3.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../zechariah/11.htm#10|>Zechariah 11:10–17</a>)</span>				
@@ -57,13 +57,13 @@ Mat27:3	Mat27:3.t18	word	with	G3338	Mat27:3.09
 Mat27:3	Mat27:3.t19	word	remorse	G3338	Mat27:3.09		
 Mat27:3	Mat27:3.t20	word	[and]	G4762	None		
 Mat27:3	Mat27:3.t21	word	returned	G4762	Mat27:3.10		
-Mat27:3	Mat27:3.t22	word	the	G3588			Mat27:3.04+Mat27:3.11+Mat27:3.14+Mat27:3.17
+Mat27:3	Mat27:3.t22	word	the	G3588	Mat27:3.11		
 Mat27:3	Mat27:3.t23	word	thirty	G5144	Mat27:3.12		
 Mat27:3	Mat27:3.t24	word	pieces	G694	Mat27:3.13		
 Mat27:3	Mat27:3.t25	word	of	G694	Mat27:3.13		
 Mat27:3	Mat27:3.t26	word	silver	G694	Mat27:3.13		
 Mat27:3	Mat27:3.t27	word	to	G3588	Mat27:3.14		
-Mat27:3	Mat27:3.t28	word	the	G3588			Mat27:3.04+Mat27:3.11+Mat27:3.14+Mat27:3.17
+Mat27:3	Mat27:3.t28	word	the	G3588	Mat27:3.14		
 Mat27:3	Mat27:3.t29	word	chief	G749	Mat27:3.15		
 Mat27:3	Mat27:3.t30	word	priests	G749	Mat27:3.15		
 Mat27:3	Mat27:3.t31	word	and	G2532	Mat27:3.16		
@@ -93,10 +93,10 @@ Mat27:5	Mat27:5.t1	Paragraph Start
 Mat27:5	Mat27:5.t2	word	So	G2532	Mat27:5.01		
 Mat27:5	Mat27:5.t3	word	[Judas]	G4496	None		
 Mat27:5	Mat27:5.t4	word	threw	G4496	Mat27:5.02		
-Mat27:5	Mat27:5.t5	word	the	G3588			Mat27:5.03+Mat27:5.06
+Mat27:5	Mat27:5.t5	word	the	G3588	Mat27:5.03		
 Mat27:5	Mat27:5.t6	word	silver	G694	Mat27:5.04		
 Mat27:5	Mat27:5.t7	word	into	G1519	Mat27:5.05		
-Mat27:5	Mat27:5.t8	word	the	G3588			Mat27:5.03+Mat27:5.06
+Mat27:5	Mat27:5.t8	word	the	G3588	Mat27:5.06		
 Mat27:5	Mat27:5.t9	word	temple	G3485	Mat27:5.07		
 Mat27:5	Mat27:5.t10	word	and	G402	Mat27:5.08		
 Mat27:5	Mat27:5.t11	word	left.	G402	Mat27:5.08		
@@ -113,7 +113,7 @@ Mat27:6	Mat27:6.t3	word	chief	G749	Mat27:6.03
 Mat27:6	Mat27:6.t4	word	priests	G749	Mat27:6.03		
 Mat27:6	Mat27:6.t5	word	picked	G2983	Mat27:6.04		
 Mat27:6	Mat27:6.t6	word	up	G2983	Mat27:6.04		
-Mat27:6	Mat27:6.t7	word	the	G3588			Mat27:6.01+Mat27:6.05+Mat27:6.13
+Mat27:6	Mat27:6.t7	word	the	G3588	Mat27:6.05		
 Mat27:6	Mat27:6.t8	word	pieces	G694	Mat27:6.06		
 Mat27:6	Mat27:6.t9	word	of	G694	Mat27:6.06		
 Mat27:6	Mat27:6.t10	word	silver	G694	Mat27:6.06		
@@ -126,7 +126,7 @@ Mat27:6	Mat27:6.t16	word	to	G906	Mat27:6.10
 Mat27:6	Mat27:6.t17	word	put	G906	Mat27:6.10		
 Mat27:6	Mat27:6.t18	word	this	G846	Mat27:6.11		
 Mat27:6	Mat27:6.t19	word	into	G1519	Mat27:6.12		
-Mat27:6	Mat27:6.t20	word	the	G3588			Mat27:6.01+Mat27:6.05+Mat27:6.13
+Mat27:6	Mat27:6.t20	word	the	G3588	Mat27:6.13		
 Mat27:6	Mat27:6.t21	word	treasury,	G2878	Mat27:6.14		
 Mat27:6	Mat27:6.t22	word	since	G1893	Mat27:6.15		
 Mat27:6	Mat27:6.t23	word	it	G1510	Mat27:6.18		
@@ -142,7 +142,7 @@ Mat27:7	Mat27:7.t6	word	[the	G846	None
 Mat27:7	Mat27:7.t7	word	money]	G846	None		
 Mat27:7	Mat27:7.t8	word	to	G59	Mat27:7.04		
 Mat27:7	Mat27:7.t9	word	buy	G59	Mat27:7.04		
-Mat27:7	Mat27:7.t10	word	the	G3588			Mat27:7.07+Mat27:7.09+Mat27:7.13
+Mat27:7	Mat27:7.t10	word	the	G3588	Mat27:7.09		
 Mat27:7	Mat27:7.t11	word	potter’s	G2763	Mat27:7.10		
 Mat27:7	Mat27:7.t12	word	field	G68	Mat27:7.08		
 Mat27:7	Mat27:7.t13	word	as	G1519	Mat27:7.11		
@@ -171,20 +171,20 @@ Mat27:9	Mat27:9.t3	word	was	G2046	Mat27:9.04
 Mat27:9	Mat27:9.t4	word	spoken	G2046	Mat27:9.04		
 Mat27:9	Mat27:9.t5	word	through	G1223	Mat27:9.05		
 Mat27:9	Mat27:9.t6	word	Jeremiah	G2408	Mat27:9.06		
-Mat27:9	Mat27:9.t7	word	the	G3588			Mat27:9.03+Mat27:9.07+Mat27:9.12+Mat27:9.15+Mat27:9.17
+Mat27:9	Mat27:9.t7	word	the	G3588	Mat27:9.07		
 Mat27:9	Mat27:9.t8	word	prophet	G4396	Mat27:9.08		
 Mat27:9	Mat27:9.t9	word	was	G4137	Mat27:9.02		
 Mat27:9	Mat27:9.t10	word	fulfilled:	G4137	Mat27:9.02		
 Mat27:9	Mat27:9.t11	Paragraph Start					
 Mat27:9	Mat27:9.t12	word	“They	G2983	Mat27:9.11		
 Mat27:9	Mat27:9.t13	word	took	G2983	Mat27:9.11		
-Mat27:9	Mat27:9.t14	word	the	G3588			Mat27:9.03+Mat27:9.07+Mat27:9.12+Mat27:9.15+Mat27:9.17
+Mat27:9	Mat27:9.t14	word	the	G3588	Mat27:9.12		
 Mat27:9	Mat27:9.t15	word	thirty	G5144	Mat27:9.13		
 Mat27:9	Mat27:9.t16	word	pieces	G694	Mat27:9.14		
 Mat27:9	Mat27:9.t17	word	of	G694	Mat27:9.14		
 Mat27:9	Mat27:9.t18	word	silver,	G694	Mat27:9.14		
 Mat27:9	Mat27:9.t19	Paragraph Start					
-Mat27:9	Mat27:9.t20	word	the	G3588			Mat27:9.03+Mat27:9.07+Mat27:9.12+Mat27:9.15+Mat27:9.17
+Mat27:9	Mat27:9.t20	word	the	G3588	Mat27:9.15		
 Mat27:9	Mat27:9.t21	word	price	G5092	Mat27:9.16		
 Mat27:9	Mat27:9.t22	word	set	G3588	Mat27:9.17		
 Mat27:9	Mat27:9.t23	word	on	G3588	Mat27:9.17		
@@ -200,7 +200,7 @@ Mat27:10	Mat27:10.t3	word	they	G1325	Mat27:10.02
 Mat27:10	Mat27:10.t4	word	gave	G1325	Mat27:10.02		
 Mat27:10	Mat27:10.t5	word	them	G846	Mat27:10.03		
 Mat27:10	Mat27:10.t6	word	for	G1519	Mat27:10.04		
-Mat27:10	Mat27:10.t7	word	the	G3588			Mat27:10.05+Mat27:10.07
+Mat27:10	Mat27:10.t7	word	the	G3588	Mat27:10.07		
 Mat27:10	Mat27:10.t8	word	potter’s	G2763	Mat27:10.08		
 Mat27:10	Mat27:10.t9	word	field,	G68	Mat27:10.06		
 Mat27:10	Mat27:10.t10	Paragraph Start					
@@ -218,17 +218,17 @@ Mat27:11	Mat27:11.t4	word	Meanwhile	G1161	Mat27:11.02
 Mat27:11	Mat27:11.t5	word	Jesus	G2424	Mat27:11.03		
 Mat27:11	Mat27:11.t6	word	stood	G2476	Mat27:11.04		
 Mat27:11	Mat27:11.t7	word	before	G1715	Mat27:11.05		
-Mat27:11	Mat27:11.t8	word	the	G3588			Mat27:11.01+Mat27:11.06+Mat27:11.11+Mat27:11.16+Mat27:11.18+Mat27:11.20
+Mat27:11	Mat27:11.t8	word	the	G3588	Mat27:11.06		
 Mat27:11	Mat27:11.t9	word	governor,	G2232	Mat27:11.07		
 Mat27:11	Mat27:11.t10	word	who	G3588	Mat27:11.01		
 Mat27:11	Mat27:11.t11	word	questioned	G1905	Mat27:11.09		
 Mat27:11	Mat27:11.t12	word	Him:	G846	Mat27:11.10		
 Mat27:11	Mat27:11.t13	word	“Are	G1510	Mat27:11.15		
 Mat27:11	Mat27:11.t14	word	You	G4771	Mat27:11.25		
-Mat27:11	Mat27:11.t15	word	the	G3588			Mat27:11.01+Mat27:11.06+Mat27:11.11+Mat27:11.16+Mat27:11.18+Mat27:11.20
+Mat27:11	Mat27:11.t15	word	the	G3588	Mat27:11.16		
 Mat27:11	Mat27:11.t16	word	King	G935	Mat27:11.17		
 Mat27:11	Mat27:11.t17	word	of	G3588	Mat27:11.18		
-Mat27:11	Mat27:11.t18	word	the	G3588			Mat27:11.01+Mat27:11.06+Mat27:11.11+Mat27:11.16+Mat27:11.18+Mat27:11.20
+Mat27:11	Mat27:11.t18	word	the	G3588	Mat27:11.18		
 Mat27:11	Mat27:11.t19	word	Jews?”	G2453	Mat27:11.19		
 Mat27:11	Mat27:11.t20	Paragraph Start					
 Mat27:11	Mat27:11.t21	word	“You	G4771	Mat27:11.25		
@@ -245,7 +245,7 @@ Mat27:12	Mat27:12.t4	word	He	G2723	Mat27:12.04
 Mat27:12	Mat27:12.t5	word	was	G2723	Mat27:12.04		
 Mat27:12	Mat27:12.t6	word	accused	G2723	Mat27:12.04		
 Mat27:12	Mat27:12.t7	word	by	G5259	Mat27:12.06		
-Mat27:12	Mat27:12.t8	word	the	G3588			Mat27:12.03+Mat27:12.07+Mat27:12.10
+Mat27:12	Mat27:12.t8	word	the	G3588	Mat27:12.07		
 Mat27:12	Mat27:12.t9	word	chief	G749	Mat27:12.08		
 Mat27:12	Mat27:12.t10	word	priests	G749	Mat27:12.08		
 Mat27:12	Mat27:12.t11	word	and	G2532	Mat27:12.09		
@@ -285,7 +285,7 @@ Mat27:14	Mat27:14.t11	word	single	G1520	Mat27:14.07
 Mat27:14	Mat27:14.t12	word	charge,	G4487	Mat27:14.08		
 Mat27:14	Mat27:14.t13	word	much	G3029	Mat27:14.13		
 Mat27:14	Mat27:14.t14	word	to	G5620	Mat27:14.09		
-Mat27:14	Mat27:14.t15	word	the	G3588			Mat27:14.11
+Mat27:14	Mat27:14.t15	word	the	G3588	Mat27:14.11		
 Mat27:14	Mat27:14.t16	word	governor’s	G2232	Mat27:14.12		
 Mat27:14	Mat27:14.t17	word	amazement.	G2296	Mat27:14.10		
 Mat27:15	Mat27:15.t1	Heading	The Crowd Chooses Barabbas				
@@ -294,7 +294,7 @@ Mat27:15	Mat27:15.t3	Paragraph Start
 Mat27:15	Mat27:15.t4	word	Now	G1161	Mat27:15.02		
 Mat27:15	Mat27:15.t5	word	[it	G3588	None		
 Mat27:15	Mat27:15.t6	word	was]	G3588	None		
-Mat27:15	Mat27:15.t7	word	the	G3588			Mat27:15.05+Mat27:15.09
+Mat27:15	Mat27:15.t7	word	the	G3588	Mat27:15.05		
 Mat27:15	Mat27:15.t8	word	governor’s	G2232	Mat27:15.06		
 Mat27:15	Mat27:15.t9	word	custom	G1486	Mat27:15.04		
 Mat27:15	Mat27:15.t10	word	at	G2596	Mat27:15.01		
@@ -303,7 +303,7 @@ Mat27:15	Mat27:15.t12	word	feast	G1859	Mat27:15.03
 Mat27:15	Mat27:15.t13	word	to	G630	Mat27:15.07		
 Mat27:15	Mat27:15.t14	word	release	G630	Mat27:15.07		
 Mat27:15	Mat27:15.t15	word	to	G3588	Mat27:15.09		
-Mat27:15	Mat27:15.t16	word	the	G3588			Mat27:15.05+Mat27:15.09
+Mat27:15	Mat27:15.t16	word	the	G3588	Mat27:15.09		
 Mat27:15	Mat27:15.t17	word	crowd	G3793	Mat27:15.10		
 Mat27:15	Mat27:15.t18	word	a	G1520			Mat27:15.05+Mat27:15.09
 Mat27:15	Mat27:15.t19	word	prisoner	G1198	Mat27:15.11		
@@ -370,7 +370,7 @@ Mat27:19	Mat27:19.t3	word	[Pilate]	G2521	None
 Mat27:19	Mat27:19.t4	word	was	G2521	Mat27:19.01		
 Mat27:19	Mat27:19.t5	word	sitting	G2521	Mat27:19.01		
 Mat27:19	Mat27:19.t6	word	on	G1909	Mat27:19.04		
-Mat27:19	Mat27:19.t7	word	the	G3588			Mat27:19.05+Mat27:19.10+Mat27:19.17
+Mat27:19	Mat27:19.t7	word	the	G3588	Mat27:19.05		
 Mat27:19	Mat27:19.t8	word	judgment	G968	Mat27:19.06		
 Mat27:19	Mat27:19.t9	word	seat,	G968	Mat27:19.06		
 Mat27:19	Mat27:19.t10	word	his	G846	Mat27:19.09		
@@ -407,7 +407,7 @@ Mat27:20	Mat27:20.t5	word	priests	G749	Mat27:20.03
 Mat27:20	Mat27:20.t6	word	and	G2532	Mat27:20.04		
 Mat27:20	Mat27:20.t7	word	elders	G4245	Mat27:20.06		
 Mat27:20	Mat27:20.t8	word	persuaded	G3982	Mat27:20.07		
-Mat27:20	Mat27:20.t9	word	the	G3588			Mat27:20.01+Mat27:20.05+Mat27:20.08+Mat27:20.12+Mat27:20.14
+Mat27:20	Mat27:20.t9	word	the	G3588	Mat27:20.08		
 Mat27:20	Mat27:20.t10	word	crowds	G3793	Mat27:20.09		
 Mat27:20	Mat27:20.t11	word	to	G2443	Mat27:20.10		
 Mat27:20	Mat27:20.t12	word	ask	G154	Mat27:20.11		
@@ -423,7 +423,7 @@ Mat27:20	Mat27:20.t21	word	death.	G622	Mat27:20.17
 Mat27:21	Mat27:21.t1	Paragraph Start					
 Mat27:21	Mat27:21.t2	word	“Which	G5101	Mat27:21.07		
 Mat27:21	Mat27:21.t3	word	of	G575	Mat27:21.09		
-Mat27:21	Mat27:21.t4	word	the	G3588			Mat27:21.03+Mat27:21.10+Mat27:21.14+Mat27:21.17
+Mat27:21	Mat27:21.t4	word	the	G3588	Mat27:21.10		
 Mat27:21	Mat27:21.t5	word	two	G1417	Mat27:21.11		
 Mat27:21	Mat27:21.t6	word	do	G2309	Mat27:21.08		
 Mat27:21	Mat27:21.t7	word	you	G2309	Mat27:21.08		
@@ -434,7 +434,7 @@ Mat27:21	Mat27:21.t11	word	release	G630	Mat27:21.12
 Mat27:21	Mat27:21.t12	word	to	G4771	Mat27:21.13		
 Mat27:21	Mat27:21.t13	word	you?”	G4771	Mat27:21.13		
 Mat27:21	Mat27:21.t14	word	asked	G611	Mat27:21.01		
-Mat27:21	Mat27:21.t15	word	the	G3588			Mat27:21.03+Mat27:21.10+Mat27:21.14+Mat27:21.17
+Mat27:21	Mat27:21.t15	word	the	G3588	Mat27:21.03		
 Mat27:21	Mat27:21.t16	word	governor.	G2232	Mat27:21.04		
 Mat27:21	Mat27:21.t17	Paragraph Start					
 Mat27:21	Mat27:21.t18	word	“Barabbas,”	G912	Mat27:21.18		
@@ -505,7 +505,7 @@ Mat27:24	Mat27:24.t24	word	washed	G633	Mat27:24.14
 Mat27:24	Mat27:24.t25	word	[his]	G3588	None		
 Mat27:24	Mat27:24.t26	word	hands	G5495	Mat27:24.16		
 Mat27:24	Mat27:24.t27	word	before	G561	Mat27:24.17		
-Mat27:24	Mat27:24.t28	word	the	G3588			Mat27:24.03+Mat27:24.15+Mat27:24.18+Mat27:24.24+Mat27:24.26
+Mat27:24	Mat27:24.t28	word	the	G3588	Mat27:24.18		
 Mat27:24	Mat27:24.t29	word	crowd.	G3793	Mat27:24.19		
 Mat27:24	Mat27:24.t30	word	“I	G1510	Mat27:24.22		
 Mat27:24	Mat27:24.t31	word	am	G1510	Mat27:24.22		
@@ -519,11 +519,11 @@ Mat27:24	Mat27:24.t38	word	he	G3004	Mat27:24.14
 Mat27:24	Mat27:24.t39	word	said.	G3004	Mat27:24.20		
 Mat27:24	Mat27:24.t40	word	“You	G4771	Mat27:24.30		
 Mat27:24	Mat27:24.t41	word	bear	G3708	Mat27:24.27		
-Mat27:24	Mat27:24.t42	word	the	G3708			Mat27:24.03+Mat27:24.15+Mat27:24.18+Mat27:24.24+Mat27:24.26
+Mat27:24	Mat27:24.t42	word	the	G3708	Mat27:24.26		
 Mat27:24	Mat27:24.t43	word	responsibility.”	G3708	Mat27:24.27		
 Mat27:25	Mat27:25.t1	Paragraph Start					
 Mat27:25	Mat27:25.t2	word	All	G3956	Mat27:25.03		
-Mat27:25	Mat27:25.t3	word	the	G3588			Mat27:25.04+Mat27:25.07+Mat27:25.14
+Mat27:25	Mat27:25.t3	word	the	G3588	Mat27:25.04		
 Mat27:25	Mat27:25.t4	word	people	G2992	Mat27:25.05		
 Mat27:25	Mat27:25.t5	word	answered,	G611	Mat27:25.02		
 Mat27:25	Mat27:25.t6	word	“His	G846	Mat27:25.09		
@@ -558,13 +558,13 @@ Mat27:27	Mat27:27.t1	Heading	The Soldiers Mock Jesus
 Mat27:27	Mat27:27.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../isaiah/50.htm#4|>Isaiah 50:4–11</a>; <a href =|../mark/15.htm#16|>Mark 15:16–20</a>; <a href =|../luke/22.htm#63|>Luke 22:63–65</a>; <a href =|../john/19.htm|>John 19:1–15</a>)</span>				
 Mat27:27	Mat27:27.t3	Paragraph Start					
 Mat27:27	Mat27:27.t4	word	Then	G5119	Mat27:27.01		
-Mat27:27	Mat27:27.t5	word	the	G3588			Mat27:27.02+Mat27:27.04+Mat27:27.07+Mat27:27.10+Mat27:27.16
+Mat27:27	Mat27:27.t5	word	the	G3588	Mat27:27.04		
 Mat27:27	Mat27:27.t6	word	governor’s	G2232	Mat27:27.05		
 Mat27:27	Mat27:27.t7	word	soldiers	G4757	Mat27:27.03		
 Mat27:27	Mat27:27.t8	word	took	G3880	Mat27:27.06		
 Mat27:27	Mat27:27.t9	word	Jesus	G2424	Mat27:27.08		
 Mat27:27	Mat27:27.t10	word	into	G1519	Mat27:27.09		
-Mat27:27	Mat27:27.t11	word	the	G3588			Mat27:27.02+Mat27:27.04+Mat27:27.07+Mat27:27.10+Mat27:27.16
+Mat27:27	Mat27:27.t11	word	the	G3588	Mat27:27.10		
 Mat27:27	Mat27:27.t12	word	Praetorium	G4232	Mat27:27.11		
 Mat27:27	Mat27:27.t13	word	[and]	G4863	None		
 Mat27:27	Mat27:27.t14	word	gathered	G4863	Mat27:27.12		
@@ -616,7 +616,7 @@ Mat27:29	Mat27:29.t30	word	saying,	G3004	Mat27:29.23
 Mat27:29	Mat27:29.t31	word	“Hail,	G5463	Mat27:29.24		
 Mat27:29	Mat27:29.t32	word	King	G935	Mat27:29.26		
 Mat27:29	Mat27:29.t33	word	of	G3588	Mat27:29.04		
-Mat27:29	Mat27:29.t34	word	the	G3588			Mat27:29.08+Mat27:29.14+Mat27:29.25+Mat27:29.27
+Mat27:29	Mat27:29.t34	word	the	G3588	Mat27:29.27		
 Mat27:29	Mat27:29.t35	word	Jews!”	G2453	Mat27:29.28		
 Mat27:30	Mat27:30.t1	word	Then	G2532	Mat27:30.01		
 Mat27:30	Mat27:30.t2	word	they	G1716	Mat27:30.02		
@@ -625,13 +625,13 @@ Mat27:30	Mat27:30.t4	word	on	G1519	Mat27:30.03
 Mat27:30	Mat27:30.t5	word	Him	G846	Mat27:30.04		
 Mat27:30	Mat27:30.t6	word	[and]	G2983	None		
 Mat27:30	Mat27:30.t7	word	took	G2983	Mat27:30.05		
-Mat27:30	Mat27:30.t8	word	the	G3588			Mat27:30.06+Mat27:30.11
+Mat27:30	Mat27:30.t8	word	the	G3588	Mat27:30.06		
 Mat27:30	Mat27:30.t9	word	staff	G2563	Mat27:30.07		
 Mat27:30	Mat27:30.t10	word	and	G2532	Mat27:30.08		
 Mat27:30	Mat27:30.t11	word	struck	G5180	Mat27:30.09		
 Mat27:30	Mat27:30.t12	word	Him	G846	Mat27:30.13		
 Mat27:30	Mat27:30.t13	word	on	G1519	Mat27:30.10		
-Mat27:30	Mat27:30.t14	word	the	G3588			Mat27:30.06+Mat27:30.11
+Mat27:30	Mat27:30.t14	word	the	G3588	Mat27:30.11		
 Mat27:30	Mat27:30.t15	word	head	G2776	Mat27:30.12		
 Mat27:30	Mat27:30.t16	word	{repeatedly}.	G2776	None		
 Mat27:31	Mat27:31.t1	Paragraph Start					
@@ -642,7 +642,7 @@ Mat27:31	Mat27:31.t5	word	mocked	G1702	Mat27:31.03
 Mat27:31	Mat27:31.t6	word	Him,	G846	Mat27:31.04		
 Mat27:31	Mat27:31.t7	word	they	G1562	Mat27:31.05		
 Mat27:31	Mat27:31.t8	word	removed	G1562	Mat27:31.05		
-Mat27:31	Mat27:31.t9	word	the	G3588			Mat27:31.07+Mat27:31.12+Mat27:31.19
+Mat27:31	Mat27:31.t9	word	the	G3588	Mat27:31.07		
 Mat27:31	Mat27:31.t10	word	robe	G5511	Mat27:31.08		
 Mat27:31	Mat27:31.t11	word	and	G2532	Mat27:31.09		
 Mat27:31	Mat27:31.t12	word	put	G1746	Mat27:31.10		
@@ -680,7 +680,7 @@ Mat27:32	Mat27:32.t17	word	forced	G29	Mat27:32.09
 Mat27:32	Mat27:32.t18	word	him	G3778	Mat27:32.08		
 Mat27:32	Mat27:32.t19	word	to	G2443	Mat27:32.10		
 Mat27:32	Mat27:32.t20	word	carry	G142	Mat27:32.11		
-Mat27:32	Mat27:32.t21	word	the	G3588			Mat27:32.12
+Mat27:32	Mat27:32.t21	word	the	G3588	Mat27:32.12		
 Mat27:32	Mat27:32.t22	word	cross	G4716	Mat27:32.13		
 Mat27:32	Mat27:32.t23	word	of	G846	Mat27:32.14		
 Mat27:32	Mat27:32.t24	word	[Jesus].	G846	None		
@@ -759,10 +759,10 @@ Mat27:37	Mat27:37.t13	word	THIS	G3778	Mat27:37.11
 Mat27:37	Mat27:37.t14	word	IS	G1510	Mat27:37.12		
 Mat27:37	Mat27:37.t15	word	JESUS,	G2424	Mat27:37.13		
 Mat27:37	Mat27:37.t16	Paragraph Start					
-Mat27:37	Mat27:37.t17	word	THE	G3588			Mat27:37.04+Mat27:37.07+Mat27:37.14+Mat27:37.16
+Mat27:37	Mat27:37.t17	word	THE	G3588	Mat27:37.14		
 Mat27:37	Mat27:37.t18	word	KING	G935	Mat27:37.15		
 Mat27:37	Mat27:37.t19	word	OF	G3588	Mat27:37.14		
-Mat27:37	Mat27:37.t20	word	THE	G3588			Mat27:37.04+Mat27:37.07+Mat27:37.14+Mat27:37.16
+Mat27:37	Mat27:37.t20	word	THE	G3588	Mat27:37.16		
 Mat27:37	Mat27:37.t21	word	JEWS.	G2453	Mat27:37.17		
 Mat27:37	Mat27:37.t22	End Text	</div>				
 Mat27:38	Mat27:38.t1	Paragraph Start					
@@ -804,7 +804,7 @@ Mat27:40	Mat27:40.t5	word	are	G2647	Mat27:40.04
 Mat27:40	Mat27:40.t6	word	going	G2647	Mat27:40.04		
 Mat27:40	Mat27:40.t7	word	to	G2647	Mat27:40.04		
 Mat27:40	Mat27:40.t8	word	destroy	G2647	Mat27:40.04		
-Mat27:40	Mat27:40.t9	word	the	G3588			Mat27:40.03+Mat27:40.05+Mat27:40.17+Mat27:40.22
+Mat27:40	Mat27:40.t9	word	the	G3588	Mat27:40.05		
 Mat27:40	Mat27:40.t10	word	temple	G3485	Mat27:40.06		
 Mat27:40	Mat27:40.t11	word	and	G2532	Mat27:40.07		
 Mat27:40	Mat27:40.t12	word	rebuild	G3618	Mat27:40.11		
@@ -824,14 +824,14 @@ Mat27:40	Mat27:40.t25	word	God,	G2316	Mat27:40.18
 Mat27:40	Mat27:40.t26	word	come	G2597	Mat27:40.20		
 Mat27:40	Mat27:40.t27	word	down	G2597	Mat27:40.20		
 Mat27:40	Mat27:40.t28	word	from	G575	Mat27:40.21		
-Mat27:40	Mat27:40.t29	word	the	G3588			Mat27:40.03+Mat27:40.05+Mat27:40.17+Mat27:40.22
+Mat27:40	Mat27:40.t29	word	the	G3588	Mat27:40.22		
 Mat27:40	Mat27:40.t30	word	cross!”	G4716	Mat27:40.23		
 Mat27:41	Mat27:41.t1	Paragraph Start					
 Mat27:41	Mat27:41.t2	word	In	G3668	Mat27:41.01		
 Mat27:41	Mat27:41.t3	word	the	G3668			Mat27:41.04+Mat27:41.08
 Mat27:41	Mat27:41.t4	word	same	G3668	Mat27:41.01		
 Mat27:41	Mat27:41.t5	word	way,	G3668	Mat27:41.01		
-Mat27:41	Mat27:41.t6	word	the	G3588			Mat27:41.04+Mat27:41.08
+Mat27:41	Mat27:41.t6	word	the	G3588	Mat27:41.04		
 Mat27:41	Mat27:41.t7	word	chief	G749	Mat27:41.05		
 Mat27:41	Mat27:41.t8	word	priests,	G749	Mat27:41.05		
 Mat27:41	Mat27:41.t9	word	scribes,	G1122	Mat27:41.09		
@@ -860,7 +860,7 @@ Mat27:42	Mat27:42.t17	word	come	G2597	Mat27:42.11
 Mat27:42	Mat27:42.t18	word	down	G2597	Mat27:42.11		
 Mat27:42	Mat27:42.t19	word	now	G3568	Mat27:42.12		
 Mat27:42	Mat27:42.t20	word	from	G575	Mat27:42.13		
-Mat27:42	Mat27:42.t21	word	the	G3588			Mat27:42.14
+Mat27:42	Mat27:42.t21	word	the	G3588	Mat27:42.14		
 Mat27:42	Mat27:42.t22	word	cross,	G4716	Mat27:42.15		
 Mat27:42	Mat27:42.t23	word	and	G2532	Mat27:42.16		
 Mat27:42	Mat27:42.t24	word	we	G4100	Mat27:42.17		
@@ -899,7 +899,7 @@ Mat27:44	Mat27:44.t3	word	the	G846			Mat27:44.01+Mat27:44.05+Mat27:44.07
 Mat27:44	Mat27:44.t4	word	same	G846	Mat27:44.03		
 Mat27:44	Mat27:44.t5	word	way,	G846	Mat27:44.03		
 Mat27:44	Mat27:44.t6	word	even	G2532	Mat27:44.04		
-Mat27:44	Mat27:44.t7	word	the	G3588			Mat27:44.01+Mat27:44.05+Mat27:44.07
+Mat27:44	Mat27:44.t7	word	the	G3588	Mat27:44.05		
 Mat27:44	Mat27:44.t8	word	robbers	G3027	Mat27:44.06		
 Mat27:44	Mat27:44.t9	word	who	G3588	Mat27:44.05		
 Mat27:44	Mat27:44.t10	word	were	G4957	Mat27:44.11		
@@ -924,10 +924,10 @@ Mat27:45	Mat27:45.t13	word	darkness	G4655	Mat27:45.05
 Mat27:45	Mat27:45.t14	word	came	G1096	Mat27:45.06		
 Mat27:45	Mat27:45.t15	word	over	G1909	Mat27:45.07		
 Mat27:45	Mat27:45.t16	word	all	G3956	Mat27:45.08		
-Mat27:45	Mat27:45.t17	word	the	G3588			Mat27:45.09
+Mat27:45	Mat27:45.t17	word	the	G3588	Mat27:45.09		
 Mat27:45	Mat27:45.t18	word	land.	G1093	Mat27:45.10		
 Mat27:46	Mat27:46.t1	word	About	G4012	Mat27:46.01		
-Mat27:46	Mat27:46.t2	word	the	G3588			Mat27:46.03+Mat27:46.07
+Mat27:46	Mat27:46.t2	word	the	G3588	Mat27:46.03		
 Mat27:46	Mat27:46.t3	word	ninth	G1766	Mat27:46.04		
 Mat27:46	Mat27:46.t4	word	hour	G5610	Mat27:46.05		
 Mat27:46	Mat27:46.t5	word	Jesus	G2424	Mat27:46.08		
@@ -1039,10 +1039,10 @@ Mat27:50	Mat27:50.t16	word	spirit.	G4151	Mat27:50.10
 Mat27:51	Mat27:51.t1	word	At	G2532	Mat27:51.01		
 Mat27:51	Mat27:51.t2	word	that	G2532	Mat27:51.01		
 Mat27:51	Mat27:51.t3	word	moment	G2532	Mat27:51.01		
-Mat27:51	Mat27:51.t4	word	the	G3588			Mat27:51.03+Mat27:51.05+Mat27:51.15+Mat27:51.19
+Mat27:51	Mat27:51.t4	word	the	G3588	Mat27:51.03		
 Mat27:51	Mat27:51.t5	word	veil	G2665	Mat27:51.04		
 Mat27:51	Mat27:51.t6	word	of	G3588	Mat27:51.05		
-Mat27:51	Mat27:51.t7	word	the	G3588			Mat27:51.03+Mat27:51.05+Mat27:51.15+Mat27:51.19
+Mat27:51	Mat27:51.t7	word	the	G3588	Mat27:51.05		
 Mat27:51	Mat27:51.t8	word	temple	G3485	Mat27:51.06		
 Mat27:51	Mat27:51.t9	word	was	G4977	Mat27:51.07		
 Mat27:51	Mat27:51.t10	word	torn	G4977	Mat27:51.07		
@@ -1052,15 +1052,15 @@ Mat27:51	Mat27:51.t13	word	from	G575	Mat27:51.08
 Mat27:51	Mat27:51.t14	word	top	G509	Mat27:51.09		
 Mat27:51	Mat27:51.t15	word	to	G2193	Mat27:51.10		
 Mat27:51	Mat27:51.t16	word	bottom.	G2736	Mat27:51.11		
-Mat27:51	Mat27:51.t17	word	The	G3588			Mat27:51.03+Mat27:51.05+Mat27:51.15+Mat27:51.19
+Mat27:51	Mat27:51.t17	word	The	G3588	Mat27:51.15		
 Mat27:51	Mat27:51.t18	word	earth	G1093	Mat27:51.16		
 Mat27:51	Mat27:51.t19	word	quaked,	G4579	Mat27:51.17		
 Mat27:51	Mat27:51.t20	word	and	G2532	Mat27:51.18		
-Mat27:51	Mat27:51.t21	word	the	G3588			Mat27:51.03+Mat27:51.05+Mat27:51.15+Mat27:51.19
+Mat27:51	Mat27:51.t21	word	the	G3588	Mat27:51.19		
 Mat27:51	Mat27:51.t22	word	rocks	G4073	Mat27:51.20		
 Mat27:51	Mat27:51.t23	word	were	G4977	Mat27:51.21		
 Mat27:51	Mat27:51.t24	word	split.	G4977	Mat27:51.21		
-Mat27:52	Mat27:52.t1	word	The	G3588			Mat27:52.02+Mat27:52.08
+Mat27:52	Mat27:52.t1	word	The	G3588	Mat27:52.02		
 Mat27:52	Mat27:52.t2	word	tombs	G3419	Mat27:52.03		
 Mat27:52	Mat27:52.t3	word	broke	G455	Mat27:52.04		
 Mat27:52	Mat27:52.t4	word	open,	G455	Mat27:52.04		
@@ -1085,11 +1085,11 @@ Mat27:53	Mat27:53.t6	word	had	G1831	Mat27:53.02
 Mat27:53	Mat27:53.t7	word	come	G1831	Mat27:53.02		
 Mat27:53	Mat27:53.t8	word	out	G1537	Mat27:53.03		
 Mat27:53	Mat27:53.t9	word	of	G1537	Mat27:53.03		
-Mat27:53	Mat27:53.t10	word	the	G3588			Mat27:53.04+Mat27:53.07+Mat27:53.12
+Mat27:53	Mat27:53.t10	word	the	G3588	Mat27:53.04		
 Mat27:53	Mat27:53.t11	word	tombs,	G3419	Mat27:53.05		
 Mat27:53	Mat27:53.t12	word	they	G1525	Mat27:53.10		
 Mat27:53	Mat27:53.t13	word	entered	G1525	Mat27:53.10		
-Mat27:53	Mat27:53.t14	word	the	G3588			Mat27:53.04+Mat27:53.07+Mat27:53.12
+Mat27:53	Mat27:53.t14	word	the	G3588	Mat27:53.12		
 Mat27:53	Mat27:53.t15	word	holy	G40	Mat27:53.13		
 Mat27:53	Mat27:53.t16	word	city	G4172	Mat27:53.14		
 Mat27:53	Mat27:53.t17	word	and	G2532	Mat27:53.15		
@@ -1110,7 +1110,7 @@ Mat27:54	Mat27:54.t10	word	were	G5083	Mat27:54.08
 Mat27:54	Mat27:54.t11	word	guarding	G5083	Mat27:54.08		
 Mat27:54	Mat27:54.t12	word	Jesus	G2424	Mat27:54.10		
 Mat27:54	Mat27:54.t13	word	saw	G3708	Mat27:54.10		
-Mat27:54	Mat27:54.t14	word	the	G3588			Mat27:54.01+Mat27:54.05+Mat27:54.09+Mat27:54.12+Mat27:54.15
+Mat27:54	Mat27:54.t14	word	the	G3588	Mat27:54.12		
 Mat27:54	Mat27:54.t15	word	earthquake	G4578	Mat27:54.13		
 Mat27:54	Mat27:54.t16	word	and	G2532	Mat27:54.14		
 Mat27:54	Mat27:54.t17	word	all	G3588	Mat27:54.01		
@@ -1162,7 +1162,7 @@ Mat27:56	Mat27:56.t10	word	James	G2385	Mat27:56.11
 Mat27:56	Mat27:56.t11	word	and	G2532	Mat27:56.12		
 Mat27:56	Mat27:56.t12	word	Joseph,	G2501	Mat27:56.13		
 Mat27:56	Mat27:56.t13	word	and	G2532	Mat27:56.15		
-Mat27:56	Mat27:56.t14	word	the	G3588			Mat27:56.05+Mat27:56.09+Mat27:56.10+Mat27:56.16+Mat27:56.18
+Mat27:56	Mat27:56.t14	word	the	G3588	Mat27:56.16		
 Mat27:56	Mat27:56.t15	word	mother	G3384	Mat27:56.17		
 Mat27:56	Mat27:56.t16	word	of	G3588	Mat27:56.18		
 Mat27:56	Mat27:56.t17	word	Zebedee’s	G2199	Mat27:56.20		
@@ -1197,7 +1197,7 @@ Mat27:58	Mat27:58.t4	word	Pilate	G4091	Mat27:58.04
 Mat27:58	Mat27:58.t5	word	to	G154	Mat27:58.05		
 Mat27:58	Mat27:58.t6	word	ask	G154	Mat27:58.05		
 Mat27:58	Mat27:58.t7	word	for	G154	Mat27:58.05		
-Mat27:58	Mat27:58.t8	word	the	G3588			Mat27:58.03+Mat27:58.06+Mat27:58.08+Mat27:58.11+Mat27:58.15
+Mat27:58	Mat27:58.t8	word	the	G3588	Mat27:58.06		
 Mat27:58	Mat27:58.t9	word	body	G4983	Mat27:58.07		
 Mat27:58	Mat27:58.t10	word	of	G2424	Mat27:58.09		
 Mat27:58	Mat27:58.t11	word	Jesus,	G2424	Mat27:58.09		
@@ -1213,7 +1213,7 @@ Mat27:58	Mat27:58.t20	word	him.	G591	Mat27:58.14
 Mat27:59	Mat27:59.t1	word	So	G2532	Mat27:59.01		
 Mat27:59	Mat27:59.t2	word	Joseph	G2501	Mat27:59.06		
 Mat27:59	Mat27:59.t3	word	took	G2983	Mat27:59.02		
-Mat27:59	Mat27:59.t4	word	the	G3588			Mat27:59.03+Mat27:59.05
+Mat27:59	Mat27:59.t4	word	the	G3588	Mat27:59.03		
 Mat27:59	Mat27:59.t5	word	body,	G4983	Mat27:59.04		
 Mat27:59	Mat27:59.t6	word	wrapped	G1794	Mat27:59.07		
 Mat27:59	Mat27:59.t7	word	it	G846	Mat27:59.08		
@@ -1235,7 +1235,7 @@ Mat27:60	Mat27:60.t10	word	he	G2998	Mat27:60.10
 Mat27:60	Mat27:60.t11	word	had	G2998	Mat27:60.10		
 Mat27:60	Mat27:60.t12	word	cut	G2998	Mat27:60.10		
 Mat27:60	Mat27:60.t13	word	into	G1722	Mat27:60.11		
-Mat27:60	Mat27:60.t14	word	the	G3588			Mat27:60.05+Mat27:60.12+Mat27:60.18+Mat27:60.20
+Mat27:60	Mat27:60.t14	word	the	G3588	Mat27:60.12		
 Mat27:60	Mat27:60.t15	word	rock.	G4073	Mat27:60.13		
 Mat27:60	Mat27:60.t16	word	Then	G2532	Mat27:60.14		
 Mat27:60	Mat27:60.t17	word	he	G4351	Mat27:60.15		
@@ -1244,10 +1244,10 @@ Mat27:60	Mat27:60.t19	word	a	G3173			Mat27:60.05+Mat27:60.12+Mat27:60.18+Mat27:6
 Mat27:60	Mat27:60.t20	word	great	G3173	Mat27:60.17		
 Mat27:60	Mat27:60.t21	word	stone	G3037	Mat27:60.16		
 Mat27:60	Mat27:60.t22	word	across	G3588	Mat27:60.18		
-Mat27:60	Mat27:60.t23	word	the	G3588			Mat27:60.05+Mat27:60.12+Mat27:60.18+Mat27:60.20
+Mat27:60	Mat27:60.t23	word	the	G3588	Mat27:60.18		
 Mat27:60	Mat27:60.t24	word	entrance	G2374	Mat27:60.19		
 Mat27:60	Mat27:60.t25	word	to	G3588	Mat27:60.20		
-Mat27:60	Mat27:60.t26	word	the	G3588			Mat27:60.05+Mat27:60.12+Mat27:60.18+Mat27:60.20
+Mat27:60	Mat27:60.t26	word	the	G3588	Mat27:60.20		
 Mat27:60	Mat27:60.t27	word	tomb	G3419	Mat27:60.21		
 Mat27:60	Mat27:60.t28	word	[and]	G565	None		
 Mat27:60	Mat27:60.t29	word	went	G565	Mat27:60.22		
@@ -1255,14 +1255,14 @@ Mat27:60	Mat27:60.t30	word	away.	G565	Mat27:60.22
 Mat27:61	Mat27:61.t1	word	Mary	G3137	Mat27:61.04		
 Mat27:61	Mat27:61.t2	word	Magdalene	G3094	Mat27:61.06		
 Mat27:61	Mat27:61.t3	word	and	G2532	Mat27:61.07		
-Mat27:61	Mat27:61.t4	word	the	G3588			Mat27:61.05+Mat27:61.08+Mat27:61.13
+Mat27:61	Mat27:61.t4	word	the	G3588	Mat27:61.08		
 Mat27:61	Mat27:61.t5	word	other	G243	Mat27:61.09		
 Mat27:61	Mat27:61.t6	word	Mary	G3137	Mat27:61.10		
 Mat27:61	Mat27:61.t7	word	were	G1510	Mat27:61.01		
 Mat27:61	Mat27:61.t8	word	sitting	G2521	Mat27:61.11		
 Mat27:61	Mat27:61.t9	word	there	G1563	Mat27:61.03		
 Mat27:61	Mat27:61.t10	word	opposite	G561	Mat27:61.12		
-Mat27:61	Mat27:61.t11	word	the	G3588			Mat27:61.05+Mat27:61.08+Mat27:61.13
+Mat27:61	Mat27:61.t11	word	the	G3588	Mat27:61.13		
 Mat27:61	Mat27:61.t12	word	tomb.	G5028	Mat27:61.14		
 Mat27:62	Mat27:62.t1	Heading	The Guards at the Tomb				
 Mat27:62	Mat27:62.t2	Paragraph Start					
@@ -1274,7 +1274,7 @@ Mat27:62	Mat27:62.t7	word	one	G3748	Mat27:62.04
 Mat27:62	Mat27:62.t8	word	after	G3326	Mat27:62.06		
 Mat27:62	Mat27:62.t9	word	Preparation	G3904	Mat27:62.08		
 Mat27:62	Mat27:62.t10	word	Day,	G3904	Mat27:62.08		
-Mat27:62	Mat27:62.t11	word	the	G3588			Mat27:62.01+Mat27:62.07+Mat27:62.10+Mat27:62.13
+Mat27:62	Mat27:62.t11	word	the	G3588	Mat27:62.10		
 Mat27:62	Mat27:62.t12	word	chief	G749	Mat27:62.11		
 Mat27:62	Mat27:62.t13	word	priests	G749	Mat27:62.11		
 Mat27:62	Mat27:62.t14	word	and	G2532	Mat27:62.12		
@@ -1308,12 +1308,12 @@ Mat27:64	Mat27:64.t2	word	give	G2753	Mat27:64.01
 Mat27:64	Mat27:64.t3	word	the	G2753			Mat27:64.04+Mat27:64.07+Mat27:64.12+Mat27:64.20+Mat27:64.24+Mat27:64.28+Mat27:64.32
 Mat27:64	Mat27:64.t4	word	order	G2753	Mat27:64.01		
 Mat27:64	Mat27:64.t5	word	that	G2753	Mat27:64.01		
-Mat27:64	Mat27:64.t6	word	the	G3588			Mat27:64.04+Mat27:64.07+Mat27:64.12+Mat27:64.20+Mat27:64.24+Mat27:64.28+Mat27:64.32
+Mat27:64	Mat27:64.t6	word	the	G3588	Mat27:64.04		
 Mat27:64	Mat27:64.t7	word	tomb	G5028	Mat27:64.05		
 Mat27:64	Mat27:64.t8	word	be	G805	Mat27:64.27		
 Mat27:64	Mat27:64.t9	word	secured	G805	Mat27:64.03		
 Mat27:64	Mat27:64.t10	word	until	G2193	Mat27:64.06		
-Mat27:64	Mat27:64.t11	word	the	G3588			Mat27:64.04+Mat27:64.07+Mat27:64.12+Mat27:64.20+Mat27:64.24+Mat27:64.28+Mat27:64.32
+Mat27:64	Mat27:64.t11	word	the	G3588	Mat27:64.07		
 Mat27:64	Mat27:64.t12	word	third	G5154	Mat27:64.08		
 Mat27:64	Mat27:64.t13	word	day.	G2250	Mat27:64.09		
 Mat27:64	Mat27:64.t14	word	Otherwise,	G3361	Mat27:64.10		
@@ -1327,13 +1327,13 @@ Mat27:64	Mat27:64.t21	word	Him	G2813	Mat27:64.16
 Mat27:64	Mat27:64.t22	word	away	G2813	Mat27:64.16		
 Mat27:64	Mat27:64.t23	word	and	G2532	Mat27:64.18		
 Mat27:64	Mat27:64.t24	word	tell	G2036	Mat27:64.19		
-Mat27:64	Mat27:64.t25	word	the	G3588			Mat27:64.04+Mat27:64.07+Mat27:64.12+Mat27:64.20+Mat27:64.24+Mat27:64.28+Mat27:64.32
+Mat27:64	Mat27:64.t25	word	the	G3588	Mat27:64.20		
 Mat27:64	Mat27:64.t26	word	people	G2992	Mat27:64.21		
 Mat27:64	Mat27:64.t27	word	He	G1453	Mat27:64.22		
 Mat27:64	Mat27:64.t28	word	has	G1453	Mat27:64.22		
 Mat27:64	Mat27:64.t29	word	risen	G1453	Mat27:64.22		
 Mat27:64	Mat27:64.t30	word	from	G575	Mat27:64.23		
-Mat27:64	Mat27:64.t31	word	the	G3588			Mat27:64.04+Mat27:64.07+Mat27:64.12+Mat27:64.20+Mat27:64.24+Mat27:64.28+Mat27:64.32
+Mat27:64	Mat27:64.t31	word	the	G3588	Mat27:64.24		
 Mat27:64	Mat27:64.t32	word	dead.	G3498	Mat27:64.25		
 Mat27:64	Mat27:64.t33	word	And	G2532	Mat27:64.26		
 Mat27:64	Mat27:64.t34	word	[this]	G3588	None		
@@ -1343,7 +1343,7 @@ Mat27:64	Mat27:64.t37	word	would	G1510	Mat27:64.27
 Mat27:64	Mat27:64.t38	word	be	G1510	Mat27:64.27		
 Mat27:64	Mat27:64.t39	word	worse	G5501	Mat27:64.31		
 Mat27:64	Mat27:64.t40	word	than	G3588	Mat27:64.32		
-Mat27:64	Mat27:64.t41	word	the	G3588			Mat27:64.04+Mat27:64.07+Mat27:64.12+Mat27:64.20+Mat27:64.24+Mat27:64.28+Mat27:64.32
+Mat27:64	Mat27:64.t41	word	the	G3588	Mat27:64.32		
 Mat27:64	Mat27:64.t42	word	first.”	G4413	Mat27:64.33		
 Mat27:65	Mat27:65.t1	Paragraph Start					
 Mat27:65	Mat27:65.t2	word	“You	G2192	Mat27:65.06		
@@ -1371,9 +1371,9 @@ Mat27:66	Mat27:66.t6	word	the	G805			Mat27:66.01+Mat27:66.05+Mat27:66.08+Mat27:6
 Mat27:66	Mat27:66.t7	word	tomb	G805	Mat27:66.04		
 Mat27:66	Mat27:66.t8	word	by	G4972	Mat27:66.07		
 Mat27:66	Mat27:66.t9	word	sealing	G4972	Mat27:66.07		
-Mat27:66	Mat27:66.t10	word	the	G3588			Mat27:66.01+Mat27:66.05+Mat27:66.08+Mat27:66.11
+Mat27:66	Mat27:66.t10	word	the	G3588	Mat27:66.08		
 Mat27:66	Mat27:66.t11	word	stone	G3037	Mat27:66.09		
 Mat27:66	Mat27:66.t12	word	[and	G3326	None		
 Mat27:66	Mat27:66.t13	word	posting]	G3326	None		
-Mat27:66	Mat27:66.t14	word	the	G3588			Mat27:66.01+Mat27:66.05+Mat27:66.08+Mat27:66.11
+Mat27:66	Mat27:66.t14	word	the	G3588	Mat27:66.11		
 Mat27:66	Mat27:66.t15	word	guard.	G2892	Mat27:66.12		

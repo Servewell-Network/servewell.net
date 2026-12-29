@@ -78,7 +78,7 @@ Jhn14:3	Jhn14:3.t28	word	I	G1473	Jhn14:3.18
 Jhn14:3	Jhn14:3.t29	word	am.	G1510	Jhn14:3.17		
 Jhn14:4	Jhn14:4.t1	word	You	G1492	Jhn14:4.05		
 Jhn14:4	Jhn14:4.t2	word	know	G1492	Jhn14:4.05		
-Jhn14:4	Jhn14:4.t3	word	the	G3588			Jhn14:4.07
+Jhn14:4	Jhn14:4.t3	word	the	G3588	Jhn14:4.07		
 Jhn14:4	Jhn14:4.t4	word	way	G3598	Jhn14:4.08		
 Jhn14:4	Jhn14:4.t5	word	to	G3699	Jhn14:4.02		
 Jhn14:4	Jhn14:4.t6	word	the	G3699			Jhn14:4.07
@@ -107,7 +107,7 @@ Jhn14:5	Jhn14:5.t15	word	how	G4459	Jhn14:5.10
 Jhn14:5	Jhn14:5.t16	word	can	G1410	Jhn14:5.11		
 Jhn14:5	Jhn14:5.t17	word	we	G1410	Jhn14:5.11		
 Jhn14:5	Jhn14:5.t18	word	know	G1492	Jhn14:5.14		
-Jhn14:5	Jhn14:5.t19	word	the	G3588			Jhn14:5.12
+Jhn14:5	Jhn14:5.t19	word	the	G3588	Jhn14:5.12		
 Jhn14:5	Jhn14:5.t20	word	way?”	G3598	Jhn14:5.13		
 Jhn14:6	Jhn14:6.t1	Paragraph Start					
 Jhn14:6	Jhn14:6.t2	word	Jesus	G2424	Jhn14:6.04		
@@ -115,19 +115,19 @@ Jhn14:6	Jhn14:6.t3	word	answered,	G3004	Jhn14:6.01
 Jhn14:6	Jhn14:6.t4	Paragraph Start					
 Jhn14:6	Jhn14:6.t5	word	“I	G1473	Jhn14:6.05		
 Jhn14:6	Jhn14:6.t6	word	am	G1510	Jhn14:6.06		
-Jhn14:6	Jhn14:6.t7	word	the	G3588			Jhn14:6.03+Jhn14:6.07+Jhn14:6.10+Jhn14:6.13+Jhn14:6.18
+Jhn14:6	Jhn14:6.t7	word	the	G3588	Jhn14:6.07		
 Jhn14:6	Jhn14:6.t8	word	way	G3598	Jhn14:6.08		
 Jhn14:6	Jhn14:6.t9	word	and	G2532	Jhn14:6.09		
-Jhn14:6	Jhn14:6.t10	word	the	G3588			Jhn14:6.03+Jhn14:6.07+Jhn14:6.10+Jhn14:6.13+Jhn14:6.18
+Jhn14:6	Jhn14:6.t10	word	the	G3588	Jhn14:6.10		
 Jhn14:6	Jhn14:6.t11	word	truth	G225	Jhn14:6.11		
 Jhn14:6	Jhn14:6.t12	word	and	G2532	Jhn14:6.12		
-Jhn14:6	Jhn14:6.t13	word	the	G3588			Jhn14:6.03+Jhn14:6.07+Jhn14:6.10+Jhn14:6.13+Jhn14:6.18
+Jhn14:6	Jhn14:6.t13	word	the	G3588	Jhn14:6.13		
 Jhn14:6	Jhn14:6.t14	word	life.	G2222	Jhn14:6.14		
 Jhn14:6	Jhn14:6.t15	word	No	G3762	Jhn14:6.15		
 Jhn14:6	Jhn14:6.t16	word	one	G3762	Jhn14:6.15		
 Jhn14:6	Jhn14:6.t17	word	comes	G2064	Jhn14:6.16		
 Jhn14:6	Jhn14:6.t18	word	to	G4314	Jhn14:6.17		
-Jhn14:6	Jhn14:6.t19	word	the	G3588			Jhn14:6.03+Jhn14:6.07+Jhn14:6.10+Jhn14:6.13+Jhn14:6.18
+Jhn14:6	Jhn14:6.t19	word	the	G3588	Jhn14:6.18		
 Jhn14:6	Jhn14:6.t20	word	Father	G3962	Jhn14:6.19		
 Jhn14:6	Jhn14:6.t21	word	except	G1487	Jhn14:6.21		
 Jhn14:6	Jhn14:6.t22	word	through	G1223	Jhn14:6.22		
@@ -164,7 +164,7 @@ Jhn14:8	Jhn14:8.t5	word	Him,	G846	Jhn14:8.02
 Jhn14:8	Jhn14:8.t6	word	“Lord,	G2962	Jhn14:8.04		
 Jhn14:8	Jhn14:8.t7	word	show	G1166	Jhn14:8.05		
 Jhn14:8	Jhn14:8.t8	word	us	G1473	Jhn14:8.06		
-Jhn14:8	Jhn14:8.t9	word	the	G3588			Jhn14:8.07
+Jhn14:8	Jhn14:8.t9	word	the	G3588	Jhn14:8.07		
 Jhn14:8	Jhn14:8.t10	word	Father,	G3962	Jhn14:8.08		
 Jhn14:8	Jhn14:8.t11	word	and	G2532	Jhn14:8.09		
 Jhn14:8	Jhn14:8.t12	word	that	G714	Jhn14:8.10		
@@ -200,7 +200,7 @@ Jhn14:9	Jhn14:9.t24	word	seen	G3708	Jhn14:9.18
 Jhn14:9	Jhn14:9.t25	word	Me	G1473	Jhn14:9.13		
 Jhn14:9	Jhn14:9.t26	word	has	G3708	Jhn14:9.16		
 Jhn14:9	Jhn14:9.t27	word	seen	G3708	Jhn14:9.16		
-Jhn14:9	Jhn14:9.t28	word	the	G3588			Jhn14:9.03+Jhn14:9.15+Jhn14:9.19+Jhn14:9.27
+Jhn14:9	Jhn14:9.t28	word	the	G3588	Jhn14:9.19		
 Jhn14:9	Jhn14:9.t29	word	Father.	G3962	Jhn14:9.20		
 Jhn14:9	Jhn14:9.t30	word	How	G4459	Jhn14:9.22		
 Jhn14:9	Jhn14:9.t31	word	{can}	G4771	None		
@@ -208,7 +208,7 @@ Jhn14:9	Jhn14:9.t32	word	you	G4771	Jhn14:9.08
 Jhn14:9	Jhn14:9.t33	word	say,	G3004	Jhn14:9.24		
 Jhn14:9	Jhn14:9.t34	word	‘Show	G1166	Jhn14:9.25		
 Jhn14:9	Jhn14:9.t35	word	us	G1473	Jhn14:9.26		
-Jhn14:9	Jhn14:9.t36	word	the	G3588			Jhn14:9.03+Jhn14:9.15+Jhn14:9.19+Jhn14:9.27
+Jhn14:9	Jhn14:9.t36	word	the	G3588	Jhn14:9.27		
 Jhn14:9	Jhn14:9.t37	word	Father’?	G3962	Jhn14:9.28		
 Jhn14:10	Jhn14:10.t1	word	Do	G4100	Jhn14:10.02		
 Jhn14:10	Jhn14:10.t2	word	you	G4100	Jhn14:10.02		
@@ -218,15 +218,15 @@ Jhn14:10	Jhn14:10.t5	word	that	G3754	Jhn14:10.03
 Jhn14:10	Jhn14:10.t6	word	I	G1473	Jhn14:10.04		
 Jhn14:10	Jhn14:10.t7	word	[am]	G1473	None		
 Jhn14:10	Jhn14:10.t8	word	in	G1722	Jhn14:10.05		
-Jhn14:10	Jhn14:10.t9	word	the	G3588			Jhn14:10.06+Jhn14:10.09+Jhn14:10.14+Jhn14:10.24+Jhn14:10.27+Jhn14:10.33
+Jhn14:10	Jhn14:10.t9	word	the	G3588	Jhn14:10.06		
 Jhn14:10	Jhn14:10.t10	word	Father	G3962	Jhn14:10.07		
 Jhn14:10	Jhn14:10.t11	word	and	G2532	Jhn14:10.08		
-Jhn14:10	Jhn14:10.t12	word	the	G3588			Jhn14:10.06+Jhn14:10.09+Jhn14:10.14+Jhn14:10.24+Jhn14:10.27+Jhn14:10.33
+Jhn14:10	Jhn14:10.t12	word	the	G3588	Jhn14:10.09		
 Jhn14:10	Jhn14:10.t13	word	Father	G3962	Jhn14:10.10		
 Jhn14:10	Jhn14:10.t14	word	is	G1510	Jhn14:10.13		
 Jhn14:10	Jhn14:10.t15	word	in	G1722	Jhn14:10.11		
 Jhn14:10	Jhn14:10.t16	word	Me?	G1473	Jhn14:10.12		
-Jhn14:10	Jhn14:10.t17	word	The	G3588			Jhn14:10.06+Jhn14:10.09+Jhn14:10.14+Jhn14:10.24+Jhn14:10.27+Jhn14:10.33
+Jhn14:10	Jhn14:10.t17	word	The	G3588	Jhn14:10.14		
 Jhn14:10	Jhn14:10.t18	word	words	G4487	Jhn14:10.15		
 Jhn14:10	Jhn14:10.t19	word	I	G1473	Jhn14:10.17		
 Jhn14:10	Jhn14:10.t20	word	say	G3004	Jhn14:10.18		
@@ -256,10 +256,10 @@ Jhn14:11	Jhn14:11.t3	word	that	G3754	Jhn14:11.03
 Jhn14:11	Jhn14:11.t4	word	I	G1473	Jhn14:11.04		
 Jhn14:11	Jhn14:11.t5	word	[am]	G1473	None		
 Jhn14:11	Jhn14:11.t6	word	in	G1722	Jhn14:11.05		
-Jhn14:11	Jhn14:11.t7	word	the	G3588			Jhn14:11.06+Jhn14:11.09+Jhn14:11.17
+Jhn14:11	Jhn14:11.t7	word	the	G3588	Jhn14:11.06		
 Jhn14:11	Jhn14:11.t8	word	Father	G3962	Jhn14:11.07		
 Jhn14:11	Jhn14:11.t9	word	and	G2532	Jhn14:11.08		
-Jhn14:11	Jhn14:11.t10	word	the	G3588			Jhn14:11.06+Jhn14:11.09+Jhn14:11.17
+Jhn14:11	Jhn14:11.t10	word	the	G3588	Jhn14:11.09		
 Jhn14:11	Jhn14:11.t11	word	Father	G3962	Jhn14:11.10		
 Jhn14:11	Jhn14:11.t12	word	[is]	G1722	None		
 Jhn14:11	Jhn14:11.t13	word	in	G1722	Jhn14:11.11		
@@ -271,7 +271,7 @@ Jhn14:11	Jhn14:11.t18	word	believe	G4100	Jhn14:11.20
 Jhn14:11	Jhn14:11.t19	word	on	G1223	Jhn14:11.16		
 Jhn14:11	Jhn14:11.t20	word	account	G1223	Jhn14:11.16		
 Jhn14:11	Jhn14:11.t21	word	of	G1223	Jhn14:11.16		
-Jhn14:11	Jhn14:11.t22	word	the	G3588			Jhn14:11.06+Jhn14:11.09+Jhn14:11.17
+Jhn14:11	Jhn14:11.t22	word	the	G3588	Jhn14:11.17		
 Jhn14:11	Jhn14:11.t23	word	works	G2041	Jhn14:11.18		
 Jhn14:11	Jhn14:11.t24	word	themselves.	G846	Jhn14:11.19		
 Jhn14:11	Jhn14:11.t25	End Text	</span>				
@@ -288,7 +288,7 @@ Jhn14:12	Jhn14:12.t10	word	Me	G1473	Jhn14:12.08
 Jhn14:12	Jhn14:12.t11	word	will	G4160	Jhn14:12.15		
 Jhn14:12	Jhn14:12.t12	word	also	G4160	Jhn14:12.15		
 Jhn14:12	Jhn14:12.t13	word	do	G4160	Jhn14:12.15		
-Jhn14:12	Jhn14:12.t14	word	the	G3588			Jhn14:12.05+Jhn14:12.09+Jhn14:12.23
+Jhn14:12	Jhn14:12.t14	word	the	G3588	Jhn14:12.09		
 Jhn14:12	Jhn14:12.t15	word	works	G2041	Jhn14:12.10		
 Jhn14:12	Jhn14:12.t16	word	that	G3739	Jhn14:12.11		
 Jhn14:12	Jhn14:12.t17	word	I	G1473	Jhn14:12.12		
@@ -307,7 +307,7 @@ Jhn14:12	Jhn14:12.t29	word	I	G1473	Jhn14:12.21
 Jhn14:12	Jhn14:12.t30	word	am	G4198	Jhn14:12.26		
 Jhn14:12	Jhn14:12.t31	word	going	G4198	Jhn14:12.26		
 Jhn14:12	Jhn14:12.t32	word	to	G4314	Jhn14:12.22		
-Jhn14:12	Jhn14:12.t33	word	the	G3588			Jhn14:12.05+Jhn14:12.09+Jhn14:12.23
+Jhn14:12	Jhn14:12.t33	word	the	G3588	Jhn14:12.23		
 Jhn14:12	Jhn14:12.t34	word	Father.	G3962	Jhn14:12.24		
 Jhn14:13	Jhn14:13.t1	word	And	G2532	Jhn14:13.01		
 Jhn14:13	Jhn14:13.t2	word	I	G4160	Jhn14:13.11		
@@ -321,13 +321,13 @@ Jhn14:13	Jhn14:13.t9	word	My	G1473	Jhn14:13.08
 Jhn14:13	Jhn14:13.t10	word	name,	G3686	Jhn14:13.08		
 Jhn14:13	Jhn14:13.t11	word	so	G2443	Jhn14:13.12		
 Jhn14:13	Jhn14:13.t12	word	that	G2443	Jhn14:13.12		
-Jhn14:13	Jhn14:13.t13	word	the	G3588			Jhn14:13.07+Jhn14:13.14+Jhn14:13.17
+Jhn14:13	Jhn14:13.t13	word	the	G3588	Jhn14:13.14		
 Jhn14:13	Jhn14:13.t14	word	Father	G3962	Jhn14:13.15		
 Jhn14:13	Jhn14:13.t15	word	may	G1392	Jhn14:13.13		
 Jhn14:13	Jhn14:13.t16	word	be	G1392	Jhn14:13.13		
 Jhn14:13	Jhn14:13.t17	word	glorified	G1392	Jhn14:13.13		
 Jhn14:13	Jhn14:13.t18	word	in	G1722	Jhn14:13.16		
-Jhn14:13	Jhn14:13.t19	word	the	G3588			Jhn14:13.07+Jhn14:13.14+Jhn14:13.17
+Jhn14:13	Jhn14:13.t19	word	the	G3588	Jhn14:13.17		
 Jhn14:13	Jhn14:13.t20	word	Son.	G5207	Jhn14:13.18		
 Jhn14:14	Jhn14:14.t1	word	If	G1437	Jhn14:14.01		
 Jhn14:14	Jhn14:14.t2	word	you	G154	Jhn14:14.03		
@@ -360,7 +360,7 @@ Jhn14:16	Jhn14:16.t1	word	And	G2504	Jhn14:16.01
 Jhn14:16	Jhn14:16.t2	word	I	G2504	Jhn14:16.01		
 Jhn14:16	Jhn14:16.t3	word	will	G2065	Jhn14:16.02		
 Jhn14:16	Jhn14:16.t4	word	ask	G2065	Jhn14:16.02		
-Jhn14:16	Jhn14:16.t5	word	the	G3588			Jhn14:16.03+Jhn14:16.14
+Jhn14:16	Jhn14:16.t5	word	the	G3588	Jhn14:16.03		
 Jhn14:16	Jhn14:16.t6	word	Father,	G3962	Jhn14:16.04		
 Jhn14:16	Jhn14:16.t7	word	and	G2532	Jhn14:16.05		
 Jhn14:16	Jhn14:16.t8	word	He	G1325	Jhn14:16.08		
@@ -375,11 +375,11 @@ Jhn14:16	Jhn14:16.t16	word	be	G1510	Jhn14:16.16
 Jhn14:16	Jhn14:16.t17	word	with	G3326	Jhn14:16.11		
 Jhn14:16	Jhn14:16.t18	word	you	G4771	Jhn14:16.12		
 Jhn14:16	Jhn14:16.t19	word	forever—	G165	Jhn14:16.15		
-Jhn14:17	Jhn14:17.t1	word	the	G3588			Jhn14:17.01+Jhn14:17.03+Jhn14:17.06
+Jhn14:17	Jhn14:17.t1	word	the	G3588	Jhn14:17.01		
 Jhn14:17	Jhn14:17.t2	word	Spirit	G4151	Jhn14:17.02		
 Jhn14:17	Jhn14:17.t3	word	of	G225	Jhn14:17.04		
 Jhn14:17	Jhn14:17.t4	word	truth.	G225	Jhn14:17.04		
-Jhn14:17	Jhn14:17.t5	word	The	G3588			Jhn14:17.01+Jhn14:17.03+Jhn14:17.06
+Jhn14:17	Jhn14:17.t5	word	The	G3588	Jhn14:17.06		
 Jhn14:17	Jhn14:17.t6	word	world	G2889	Jhn14:17.07		
 Jhn14:17	Jhn14:17.t7	word	cannot	G1410	Jhn14:17.09		
 Jhn14:17	Jhn14:17.t8	word	receive	G2983	Jhn14:17.10		
@@ -425,7 +425,7 @@ Jhn14:19	Jhn14:19.t1	word	In	G2089	Jhn14:19.01
 Jhn14:19	Jhn14:19.t2	word	a	G3398			Jhn14:19.04
 Jhn14:19	Jhn14:19.t3	word	little	G3398	Jhn14:19.02		
 Jhn14:19	Jhn14:19.t4	word	while	G3398	Jhn14:19.02		
-Jhn14:19	Jhn14:19.t5	word	the	G3588			Jhn14:19.04
+Jhn14:19	Jhn14:19.t5	word	the	G3588	Jhn14:19.04		
 Jhn14:19	Jhn14:19.t6	word	world	G2889	Jhn14:19.05		
 Jhn14:19	Jhn14:19.t7	word	will	G2334	Jhn14:19.08		
 Jhn14:19	Jhn14:19.t8	word	see	G2334	Jhn14:19.08		
@@ -474,7 +474,7 @@ Jhn14:21	Jhn14:21.t5	word	and	G2532	Jhn14:21.06
 Jhn14:21	Jhn14:21.t6	word	keeps	G5083	Jhn14:21.07		
 Jhn14:21	Jhn14:21.t7	word	them	G846	Jhn14:21.08		
 Jhn14:21	Jhn14:21.t8	word	is	G1510	Jhn14:21.10		
-Jhn14:21	Jhn14:21.t9	word	the	G3588			Jhn14:21.01+Jhn14:21.03+Jhn14:21.11+Jhn14:21.14+Jhn14:21.20
+Jhn14:21	Jhn14:21.t9	word	the	G3588	Jhn14:21.11		
 Jhn14:21	Jhn14:21.t10	word	[one	G3588	None		
 Jhn14:21	Jhn14:21.t11	word	who]	G3588	None		
 Jhn14:21	Jhn14:21.t12	word	loves	G25	Jhn14:21.12		
@@ -519,7 +519,7 @@ Jhn14:22	Jhn14:22.t16	word	us	G1473	Jhn14:22.12
 Jhn14:22	Jhn14:22.t17	word	and	G2532	Jhn14:22.16		
 Jhn14:22	Jhn14:22.t18	word	not	G3780	Jhn14:22.17		
 Jhn14:22	Jhn14:22.t19	word	to	G3588	Jhn14:22.18		
-Jhn14:22	Jhn14:22.t20	word	the	G3588			Jhn14:22.05+Jhn14:22.18
+Jhn14:22	Jhn14:22.t20	word	the	G3588	Jhn14:22.18		
 Jhn14:22	Jhn14:22.t21	word	world?”	G2889	Jhn14:22.19		
 Jhn14:23	Jhn14:23.t1	Paragraph Start					
 Jhn14:23	Jhn14:23.t2	word	Jesus	G2424	Jhn14:23.03		
@@ -561,7 +561,7 @@ Jhn14:24	Jhn14:24.t7	word	not	G5083	Jhn14:24.09
 Jhn14:24	Jhn14:24.t8	word	keep	G5083	Jhn14:24.09		
 Jhn14:24	Jhn14:24.t9	word	My	G1473	Jhn14:24.17		
 Jhn14:24	Jhn14:24.t10	word	words.	G3056	Jhn14:24.06		
-Jhn14:24	Jhn14:24.t11	word	The	G3588			Jhn14:24.01+Jhn14:24.05+Jhn14:24.11+Jhn14:24.19
+Jhn14:24	Jhn14:24.t11	word	The	G3588	Jhn14:24.11		
 Jhn14:24	Jhn14:24.t12	word	word	G3056	Jhn14:24.12		
 Jhn14:24	Jhn14:24.t13	word	that	G3739	Jhn14:24.13		
 Jhn14:24	Jhn14:24.t14	word	you	G191	Jhn14:24.14		
@@ -597,11 +597,11 @@ Jhn14:25	Jhn14:25.t14	word	you.	G4771	Jhn14:25.05
 Jhn14:26	Jhn14:26.t1	word	But	G1161	Jhn14:26.02		
 Jhn14:26	Jhn14:26.t2	word	the	G3588			Jhn14:26.01+Jhn14:26.04+Jhn14:26.06+Jhn14:26.10+Jhn14:26.13
 Jhn14:26	Jhn14:26.t3	word	Advocate,	G3875	Jhn14:26.03		
-Jhn14:26	Jhn14:26.t4	word	the	G3588			Jhn14:26.01+Jhn14:26.04+Jhn14:26.06+Jhn14:26.10+Jhn14:26.13
+Jhn14:26	Jhn14:26.t4	word	the	G3588	Jhn14:26.06		
 Jhn14:26	Jhn14:26.t5	word	Holy	G40	Jhn14:26.07		
 Jhn14:26	Jhn14:26.t6	word	Spirit,	G4151	Jhn14:26.05		
 Jhn14:26	Jhn14:26.t7	word	whom	G3739	Jhn14:26.08		
-Jhn14:26	Jhn14:26.t8	word	the	G3588			Jhn14:26.01+Jhn14:26.04+Jhn14:26.06+Jhn14:26.10+Jhn14:26.13
+Jhn14:26	Jhn14:26.t8	word	the	G3588	Jhn14:26.10		
 Jhn14:26	Jhn14:26.t9	word	Father	G3962	Jhn14:26.11		
 Jhn14:26	Jhn14:26.t10	word	will	G3992	Jhn14:26.09		
 Jhn14:26	Jhn14:26.t11	word	send	G3992	Jhn14:26.09		
@@ -643,7 +643,7 @@ Jhn14:27	Jhn14:27.t17	word	give	G1325	Jhn14:27.15
 Jhn14:27	Jhn14:27.t18	word	to	G4771	Jhn14:27.16		
 Jhn14:27	Jhn14:27.t19	word	you	G4771	Jhn14:27.16		
 Jhn14:27	Jhn14:27.t20	word	as	G2531	Jhn14:27.10		
-Jhn14:27	Jhn14:27.t21	word	the	G3588			Jhn14:27.05+Jhn14:27.11+Jhn14:27.20
+Jhn14:27	Jhn14:27.t21	word	the	G3588	Jhn14:27.11		
 Jhn14:27	Jhn14:27.t22	word	world	G2889	Jhn14:27.12		
 Jhn14:27	Jhn14:27.t23	word	gives.	G1325	Jhn14:27.13		
 Jhn14:27	Jhn14:27.t24	word	{Do}	G3361	None		
@@ -684,10 +684,10 @@ Jhn14:28	Jhn14:28.t24	word	I	G4198	Jhn14:28.17
 Jhn14:28	Jhn14:28.t25	word	am	G4198	Jhn14:28.18		
 Jhn14:28	Jhn14:28.t26	word	going	G4198	Jhn14:28.18		
 Jhn14:28	Jhn14:28.t27	word	to	G4314	Jhn14:28.19		
-Jhn14:28	Jhn14:28.t28	word	the	G3588			Jhn14:28.20+Jhn14:28.23
+Jhn14:28	Jhn14:28.t28	word	the	G3588	Jhn14:28.20		
 Jhn14:28	Jhn14:28.t29	word	Father,	G3962	Jhn14:28.21		
 Jhn14:28	Jhn14:28.t30	word	because	G3754	Jhn14:28.22		
-Jhn14:28	Jhn14:28.t31	word	the	G3588			Jhn14:28.20+Jhn14:28.23
+Jhn14:28	Jhn14:28.t31	word	the	G3588	Jhn14:28.23		
 Jhn14:28	Jhn14:28.t32	word	Father	G3962	Jhn14:28.24		
 Jhn14:28	Jhn14:28.t33	word	is	G1510	Jhn14:28.28		
 Jhn14:28	Jhn14:28.t34	word	greater	G3173	Jhn14:28.26		
@@ -740,21 +740,21 @@ Jhn14:31	Jhn14:31.t2	word	I	G4160	Jhn14:31.17
 Jhn14:31	Jhn14:31.t3	word	do	G4160	Jhn14:31.17		
 Jhn14:31	Jhn14:31.t4	word	exactly	G2531	Jhn14:31.11		
 Jhn14:31	Jhn14:31.t5	word	what	G2531	Jhn14:31.11		
-Jhn14:31	Jhn14:31.t6	word	the	G3588			Jhn14:31.04+Jhn14:31.08+Jhn14:31.14
+Jhn14:31	Jhn14:31.t6	word	the	G3588	Jhn14:31.14		
 Jhn14:31	Jhn14:31.t7	word	Father	G3962	Jhn14:31.15		
 Jhn14:31	Jhn14:31.t8	word	has	G1781	Jhn14:31.12		
 Jhn14:31	Jhn14:31.t9	word	commanded	G1781	Jhn14:31.12		
 Jhn14:31	Jhn14:31.t10	word	Me,	G1473	Jhn14:31.13		
 Jhn14:31	Jhn14:31.t11	word	so	G2443	Jhn14:31.02		
 Jhn14:31	Jhn14:31.t12	word	that	G2443	Jhn14:31.02		
-Jhn14:31	Jhn14:31.t13	word	the	G3588			Jhn14:31.04+Jhn14:31.08+Jhn14:31.14
+Jhn14:31	Jhn14:31.t13	word	the	G3588	Jhn14:31.04		
 Jhn14:31	Jhn14:31.t14	word	world	G2889	Jhn14:31.05		
 Jhn14:31	Jhn14:31.t15	word	may	G1097	Jhn14:31.03		
 Jhn14:31	Jhn14:31.t16	word	know	G1097	Jhn14:31.03		
 Jhn14:31	Jhn14:31.t17	word	that	G3754	Jhn14:31.06		
 Jhn14:31	Jhn14:31.t18	word	I	G25	Jhn14:31.07		
 Jhn14:31	Jhn14:31.t19	word	love	G25	Jhn14:31.07		
-Jhn14:31	Jhn14:31.t20	word	the	G3588			Jhn14:31.04+Jhn14:31.08+Jhn14:31.14
+Jhn14:31	Jhn14:31.t20	word	the	G3588	Jhn14:31.08		
 Jhn14:31	Jhn14:31.t21	word	Father.	G3962	Jhn14:31.09		
 Jhn14:31	Jhn14:31.t22	Paragraph Start					
 Jhn14:31	Jhn14:31.t23	word	Get	G1453	Jhn14:31.18		

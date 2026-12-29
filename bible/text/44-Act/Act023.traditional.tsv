@@ -5,7 +5,7 @@ Act23:1	Act23:1.t3	word	Paul	G3972	Act23:1.04
 Act23:1	Act23:1.t4	word	looked	G816	Act23:1.01		
 Act23:1	Act23:1.t5	word	directly	G816	Act23:1.01		
 Act23:1	Act23:1.t6	word	at	G3588	Act23:1.05		
-Act23:1	Act23:1.t7	word	the	G3588			Act23:1.03+Act23:1.05+Act23:1.15+Act23:1.19
+Act23:1	Act23:1.t7	word	the	G3588	Act23:1.05		
 Act23:1	Act23:1.t8	word	Sanhedrin	G4892	Act23:1.06		
 Act23:1	Act23:1.t9	Footnotes	Or <i>the Council</i>; also in verses 6, 15, 20, and 28				
 Act23:1	Act23:1.t10	word	[and]	G2036	None		
@@ -40,7 +40,7 @@ Act23:2	Act23:2.t13	word	to	G5180	Act23:2.09
 Act23:2	Act23:2.t14	word	strike	G5180	Act23:2.09		
 Act23:2	Act23:2.t15	word	him	G846	Act23:2.08		
 Act23:2	Act23:2.t16	word	on	G3588	Act23:2.01		
-Act23:2	Act23:2.t17	word	the	G3588			Act23:2.01+Act23:2.06+Act23:2.11
+Act23:2	Act23:2.t17	word	the	G3588	Act23:2.11		
 Act23:2	Act23:2.t18	word	mouth.	G4750	Act23:2.12		
 Act23:3	Act23:3.t1	Paragraph Start					
 Act23:3	Act23:3.t2	word	Then	G5119	Act23:3.01		
@@ -63,7 +63,7 @@ Act23:3	Act23:3.t18	word	judge	G2919	Act23:3.17
 Act23:3	Act23:3.t19	word	me	G1473	Act23:3.18		
 Act23:3	Act23:3.t20	word	according	G2596	Act23:3.19		
 Act23:3	Act23:3.t21	word	to	G2596	Act23:3.19		
-Act23:3	Act23:3.t22	word	the	G3588			Act23:3.02+Act23:3.10+Act23:3.20
+Act23:3	Act23:3.t22	word	the	G3588	Act23:3.20		
 Act23:3	Act23:3.t23	word	law,	G3551	Act23:3.21		
 Act23:3	Act23:3.t24	word	yet	G2532	Act23:3.22		
 Act23:3	Act23:3.t25	word	you	G3891	Act23:3.23		
@@ -87,7 +87,7 @@ Act23:4	Act23:4.t7	word	“How	G3058	Act23:4.09
 Act23:4	Act23:4.t8	word	dare	G3058	Act23:4.09		
 Act23:4	Act23:4.t9	word	you	G3058	Act23:4.09		
 Act23:4	Act23:4.t10	word	insult	G3058	Act23:4.09		
-Act23:4	Act23:4.t11	word	the	G3588			Act23:4.01+Act23:4.05+Act23:4.07
+Act23:4	Act23:4.t11	word	the	G3588	Act23:4.05		
 Act23:4	Act23:4.t12	word	high	G749	Act23:4.06		
 Act23:4	Act23:4.t13	word	priest	G749	Act23:4.06		
 Act23:4	Act23:4.t14	word	of	G2316	Act23:4.08		
@@ -138,7 +138,7 @@ Act23:6	Act23:6.t14	word	Pharisees,	G5330	Act23:6.14
 Act23:6	Act23:6.t15	word	called	G2896	Act23:6.15		
 Act23:6	Act23:6.t16	word	out	G2896	Act23:6.15		
 Act23:6	Act23:6.t17	word	in	G1722	Act23:6.16		
-Act23:6	Act23:6.t18	word	the	G3588			Act23:6.03+Act23:6.06+Act23:6.11+Act23:6.17
+Act23:6	Act23:6.t18	word	the	G3588	Act23:6.17		
 Act23:6	Act23:6.t19	word	Sanhedrin,	G4892	Act23:6.18		
 Act23:6	Act23:6.t20	word	“Brothers,	G80	Act23:6.20		
 Act23:6	Act23:6.t21	word	I	G1473	Act23:6.21		
@@ -180,12 +180,12 @@ Act23:7	Act23:7.t10	word	dispute	G4714	Act23:7.06
 Act23:7	Act23:7.t11	word	broke	G1096	Act23:7.05		
 Act23:7	Act23:7.t12	word	out	G1096	Act23:7.05		
 Act23:7	Act23:7.t13	word	between	G3588	Act23:7.07		
-Act23:7	Act23:7.t14	word	the	G3588			Act23:7.07+Act23:7.10+Act23:7.14
+Act23:7	Act23:7.t14	word	the	G3588	Act23:7.07		
 Act23:7	Act23:7.t15	word	Pharisees	G5330	Act23:7.08		
 Act23:7	Act23:7.t16	word	and	G2532	Act23:7.09		
 Act23:7	Act23:7.t17	word	Sadducees,	G4523	Act23:7.11		
 Act23:7	Act23:7.t18	word	and	G2532	Act23:7.12		
-Act23:7	Act23:7.t19	word	the	G3588			Act23:7.07+Act23:7.10+Act23:7.14
+Act23:7	Act23:7.t19	word	the	G3588	Act23:7.14		
 Act23:7	Act23:7.t20	word	assembly	G4128	Act23:7.15		
 Act23:7	Act23:7.t21	word	was	G4977	Act23:7.13		
 Act23:7	Act23:7.t22	word	divided.	G4977	Act23:7.13		
@@ -218,10 +218,10 @@ Act23:9	Act23:9.t6	word	and	G2532	Act23:9.05
 Act23:9	Act23:9.t7	word	some	G5100	Act23:9.07		
 Act23:9	Act23:9.t8	word	scribes	G1122	Act23:9.09		
 Act23:9	Act23:9.t9	word	from	G3588	Act23:9.08		
-Act23:9	Act23:9.t10	word	the	G3588			Act23:9.08+Act23:9.10+Act23:9.12+Act23:9.20
+Act23:9	Act23:9.t10	word	the	G3588	Act23:9.10		
 Act23:9	Act23:9.t11	word	party	G3313	Act23:9.11		
 Act23:9	Act23:9.t12	word	of	G3588	Act23:9.12		
-Act23:9	Act23:9.t13	word	the	G3588			Act23:9.08+Act23:9.10+Act23:9.12+Act23:9.20
+Act23:9	Act23:9.t13	word	the	G3588	Act23:9.12		
 Act23:9	Act23:9.t14	word	Pharisees	G5330	Act23:9.13		
 Act23:9	Act23:9.t15	word	got	G450	Act23:9.06		
 Act23:9	Act23:9.t16	word	up	G450	Act23:9.06		
@@ -252,7 +252,7 @@ Act23:10	Act23:10.t3	word	grew	G1096	Act23:10.03
 Act23:10	Act23:10.t4	word	so	G4183	Act23:10.01		
 Act23:10	Act23:10.t5	word	violent	G4183	Act23:10.01		
 Act23:10	Act23:10.t6	word	[that]	G3588	None		
-Act23:10	Act23:10.t7	word	the	G3588			Act23:10.06+Act23:10.10+Act23:10.15+Act23:10.27
+Act23:10	Act23:10.t7	word	the	G3588	Act23:10.06		
 Act23:10	Act23:10.t8	word	commander	G5506	Act23:10.07		
 Act23:10	Act23:10.t9	word	was	G5399	Act23:10.05		
 Act23:10	Act23:10.t10	word	afraid	G5399	Act23:10.05		
@@ -264,7 +264,7 @@ Act23:10	Act23:10.t15	word	to	G1288	Act23:10.09
 Act23:10	Act23:10.t16	word	pieces.	G1288	Act23:10.09		
 Act23:10	Act23:10.t17	word	He	G2753	Act23:10.14		
 Act23:10	Act23:10.t18	word	ordered	G2753	Act23:10.14		
-Act23:10	Act23:10.t19	word	the	G3588			Act23:10.06+Act23:10.10+Act23:10.15+Act23:10.27
+Act23:10	Act23:10.t19	word	the	G3588	Act23:10.15		
 Act23:10	Act23:10.t20	word	soldiers	G4753	Act23:10.16		
 Act23:10	Act23:10.t21	word	to	G2597	Act23:10.19		
 Act23:10	Act23:10.t22	word	go	G2597	Act23:10.17		
@@ -278,13 +278,13 @@ Act23:10	Act23:10.t29	word	and	G5037	Act23:10.18
 Act23:10	Act23:10.t30	word	bring	G71	Act23:10.24		
 Act23:10	Act23:10.t31	word	[him]	G71	None		
 Act23:10	Act23:10.t32	word	into	G1519	Act23:10.26		
-Act23:10	Act23:10.t33	word	the	G3588			Act23:10.06+Act23:10.10+Act23:10.15+Act23:10.27
+Act23:10	Act23:10.t33	word	the	G3588	Act23:10.27		
 Act23:10	Act23:10.t34	word	barracks.	G3925	Act23:10.28		
 Act23:11	Act23:11.t1	Paragraph Start					
 Act23:11	Act23:11.t2	word	The	G3588			Act23:11.01+Act23:11.07+Act23:11.15
 Act23:11	Act23:11.t3	word	following	G1966	Act23:11.03		
 Act23:11	Act23:11.t4	word	night	G3571	Act23:11.04		
-Act23:11	Act23:11.t5	word	the	G3588			Act23:11.01+Act23:11.07+Act23:11.15
+Act23:11	Act23:11.t5	word	the	G3588	Act23:11.07		
 Act23:11	Act23:11.t6	word	Lord	G2962	Act23:11.08		
 Act23:11	Act23:11.t7	word	stood	G2186	Act23:11.05		
 Act23:11	Act23:11.t8	word	near	G2186	Act23:11.05		
@@ -316,7 +316,7 @@ Act23:12	Act23:12.t3	Paragraph Start
 Act23:12	Act23:12.t4	word	When	G1096	Act23:12.01		
 Act23:12	Act23:12.t5	word	daylight	G1096	Act23:12.01		
 Act23:12	Act23:12.t6	word	came,	G1096	Act23:12.01		
-Act23:12	Act23:12.t7	word	the	G3588			Act23:12.06+Act23:12.18
+Act23:12	Act23:12.t7	word	the	G3588	Act23:12.06		
 Act23:12	Act23:12.t8	word	Jews	G2453	Act23:12.07		
 Act23:12	Act23:12.t9	word	formed	G4160	Act23:12.04		
 Act23:12	Act23:12.t10	word	a	G4963			Act23:12.06+Act23:12.18
@@ -350,7 +350,7 @@ Act23:13	Act23:13.t10	word	plot.	G4945	Act23:13.08
 Act23:14	Act23:14.t1	word	They	G3748	Act23:14.01		
 Act23:14	Act23:14.t2	word	went	G4334	Act23:14.02		
 Act23:14	Act23:14.t3	word	to	G3588	Act23:14.03		
-Act23:14	Act23:14.t4	word	the	G3588			Act23:14.03+Act23:14.06+Act23:14.17
+Act23:14	Act23:14.t4	word	the	G3588	Act23:14.03		
 Act23:14	Act23:14.t5	word	chief	G749	Act23:14.04		
 Act23:14	Act23:14.t6	word	priests	G749	Act23:14.04		
 Act23:14	Act23:14.t7	word	and	G2532	Act23:14.05		
@@ -378,10 +378,10 @@ Act23:15	Act23:15.t1	word	Now	G3568	Act23:15.01
 Act23:15	Act23:15.t2	word	then,	G3767	Act23:15.02		
 Act23:15	Act23:15.t3	word	you	G4771	Act23:15.03		
 Act23:15	Act23:15.t4	word	and	G4862	Act23:15.07		
-Act23:15	Act23:15.t5	word	the	G3588			Act23:15.05+Act23:15.08+Act23:15.20+Act23:15.26+Act23:15.31
+Act23:15	Act23:15.t5	word	the	G3588	Act23:15.08		
 Act23:15	Act23:15.t6	word	Sanhedrin	G4892	Act23:15.09		
 Act23:15	Act23:15.t7	word	petition	G1718	Act23:15.04		
-Act23:15	Act23:15.t8	word	the	G3588			Act23:15.05+Act23:15.08+Act23:15.20+Act23:15.26+Act23:15.31
+Act23:15	Act23:15.t8	word	the	G3588	Act23:15.05		
 Act23:15	Act23:15.t9	word	commander	G5506	Act23:15.06		
 Act23:15	Act23:15.t10	word	to	G3704	Act23:15.10		
 Act23:15	Act23:15.t11	word	bring	G2609	Act23:15.12		
@@ -410,20 +410,20 @@ Act23:15	Act23:15.t33	word	way.”	G4253	Act23:15.25
 Act23:16	Act23:16.t1	Paragraph Start					
 Act23:16	Act23:16.t2	word	But	G1161	Act23:16.02		
 Act23:16	Act23:16.t3	word	[when]	G1161	None		
-Act23:16	Act23:16.t4	word	the	G3588			Act23:16.03+Act23:16.05+Act23:16.08+Act23:16.14+Act23:16.17
+Act23:16	Act23:16.t4	word	the	G3588	Act23:16.03		
 Act23:16	Act23:16.t5	word	son	G5207	Act23:16.04		
 Act23:16	Act23:16.t6	word	of	G3972	Act23:16.05		
 Act23:16	Act23:16.t7	word	Paul’s	G3972	Act23:16.07		
 Act23:16	Act23:16.t8	word	sister	G79	Act23:16.06		
 Act23:16	Act23:16.t9	word	heard	G191	Act23:16.01		
 Act23:16	Act23:16.t10	word	about	G191	Act23:16.01		
-Act23:16	Act23:16.t11	word	the	G3588			Act23:16.03+Act23:16.05+Act23:16.08+Act23:16.14+Act23:16.17
+Act23:16	Act23:16.t11	word	the	G3588	Act23:16.08		
 Act23:16	Act23:16.t12	word	plot,	G1747	Act23:16.09		
 Act23:16	Act23:16.t13	Footnotes	Or <i>the ambush</i>				
 Act23:16	Act23:16.t14	word	he	G3854	Act23:16.16		
 Act23:16	Act23:16.t15	word	went	G3854	Act23:16.10		
 Act23:16	Act23:16.t16	word	into	G1519	Act23:16.13		
-Act23:16	Act23:16.t17	word	the	G3588			Act23:16.03+Act23:16.05+Act23:16.08+Act23:16.14+Act23:16.17
+Act23:16	Act23:16.t17	word	the	G3588	Act23:16.14		
 Act23:16	Act23:16.t18	word	barracks	G3925	Act23:16.15		
 Act23:16	Act23:16.t19	word	[and]	G518	None		
 Act23:16	Act23:16.t20	word	told	G518	Act23:16.16		
@@ -433,7 +433,7 @@ Act23:17	Act23:17.t2	word	Paul	G3972	Act23:17.04
 Act23:17	Act23:17.t3	word	called	G4341	Act23:17.01		
 Act23:17	Act23:17.t4	word	one	G1520	Act23:17.05		
 Act23:17	Act23:17.t5	word	of	G3588	Act23:17.06		
-Act23:17	Act23:17.t6	word	the	G3588			Act23:17.03+Act23:17.06+Act23:17.09+Act23:17.14
+Act23:17	Act23:17.t6	word	the	G3588	Act23:17.06		
 Act23:17	Act23:17.t7	word	centurions	G1543	Act23:17.07		
 Act23:17	Act23:17.t8	word	[and]	G5346	None		
 Act23:17	Act23:17.t9	word	said,	G5346	Act23:17.08		
@@ -442,7 +442,7 @@ Act23:17	Act23:17.t11	word	this	G3778	Act23:17.11
 Act23:17	Act23:17.t12	word	young	G3494	Act23:17.10		
 Act23:17	Act23:17.t13	word	man	G3494	Act23:17.10		
 Act23:17	Act23:17.t14	word	to	G4314	Act23:17.13		
-Act23:17	Act23:17.t15	word	the	G3588			Act23:17.03+Act23:17.06+Act23:17.09+Act23:17.14
+Act23:17	Act23:17.t15	word	the	G3588	Act23:17.14		
 Act23:17	Act23:17.t16	word	commander;	G5506	Act23:17.15		
 Act23:17	Act23:17.t17	word	he	G2192	Act23:17.16		
 Act23:17	Act23:17.t18	word	has	G2192	Act23:17.16		
@@ -457,12 +457,12 @@ Act23:18	Act23:18.t4	word	centurion]	G3588	None
 Act23:18	Act23:18.t5	word	took	G3880	Act23:18.04		
 Act23:18	Act23:18.t6	word	him	G3880	Act23:18.04		
 Act23:18	Act23:18.t7	word	to	G4314	Act23:18.07		
-Act23:18	Act23:18.t8	word	the	G3588			Act23:18.01+Act23:18.08+Act23:18.12+Act23:18.19
+Act23:18	Act23:18.t8	word	the	G3588	Act23:18.08		
 Act23:18	Act23:18.t9	word	commander	G5506	Act23:18.09		
 Act23:18	Act23:18.t10	word	and	G2532	Act23:18.10		
 Act23:18	Act23:18.t11	word	said,	G5346	Act23:18.11		
 Act23:18	Act23:18.t12	word	“Paul	G3972	Act23:18.14		
-Act23:18	Act23:18.t13	word	the	G3588			Act23:18.01+Act23:18.08+Act23:18.12+Act23:18.19
+Act23:18	Act23:18.t13	word	the	G3588	Act23:18.12		
 Act23:18	Act23:18.t14	word	prisoner	G1198	Act23:18.13		
 Act23:18	Act23:18.t15	word	sent	G4341	Act23:18.15		
 Act23:18	Act23:18.t16	word	[and]	G2065	None		
@@ -482,14 +482,14 @@ Act23:18	Act23:18.t29	word	to	G2980	Act23:18.26
 Act23:18	Act23:18.t30	word	tell	G2980	Act23:18.26		
 Act23:18	Act23:18.t31	word	you.”	G4771	Act23:18.23		
 Act23:19	Act23:19.t1	Paragraph Start					
-Act23:19	Act23:19.t2	word	The	G3588			Act23:19.03+Act23:19.06
+Act23:19	Act23:19.t2	word	The	G3588	Act23:19.06		
 Act23:19	Act23:19.t3	word	commander	G5506	Act23:19.07		
 Act23:19	Act23:19.t4	word	took	G1949	Act23:19.01		
 Act23:19	Act23:19.t5	word	[the	G846	None		
 Act23:19	Act23:19.t6	word	young	G846	Act23:19.05		
 Act23:19	Act23:19.t7	word	man]	G846	None		
 Act23:19	Act23:19.t8	word	by	G3588	Act23:19.03		
-Act23:19	Act23:19.t9	word	the	G3588			Act23:19.03+Act23:19.06
+Act23:19	Act23:19.t9	word	the	G3588	Act23:19.03		
 Act23:19	Act23:19.t10	word	hand,	G5495	Act23:19.04		
 Act23:19	Act23:19.t11	word	drew	G402	Act23:19.09		
 Act23:19	Act23:19.t12	word	[him]	G402	None		
@@ -506,7 +506,7 @@ Act23:19	Act23:19.t22	word	me?”	G1473	Act23:19.18
 Act23:20	Act23:20.t1	Paragraph Start					
 Act23:20	Act23:20.t2	word	He	G2036	Act23:20.01		
 Act23:20	Act23:20.t3	word	answered,	G2036	Act23:20.01		
-Act23:20	Act23:20.t4	word	“The	G3588			Act23:20.04+Act23:20.07+Act23:20.12+Act23:20.16
+Act23:20	Act23:20.t4	word	“The	G3588	Act23:20.04		
 Act23:20	Act23:20.t5	word	Jews	G2453	Act23:20.05		
 Act23:20	Act23:20.t6	word	have	G4934	Act23:20.06		
 Act23:20	Act23:20.t7	word	agreed	G4934	Act23:20.06		
@@ -517,7 +517,7 @@ Act23:20	Act23:20.t11	word	to	G3704	Act23:20.22
 Act23:20	Act23:20.t12	word	bring	G2609	Act23:20.14		
 Act23:20	Act23:20.t13	word	Paul	G3972	Act23:20.13		
 Act23:20	Act23:20.t14	word	to	G1519	Act23:20.22		
-Act23:20	Act23:20.t15	word	the	G3588			Act23:20.04+Act23:20.07+Act23:20.12+Act23:20.16
+Act23:20	Act23:20.t15	word	the	G3588	Act23:20.16		
 Act23:20	Act23:20.t16	word	Sanhedrin	G4892	Act23:20.17		
 Act23:20	Act23:20.t17	word	tomorrow	G839	Act23:20.11		
 Act23:20	Act23:20.t18	word	on	G5613	Act23:20.18		
@@ -574,7 +574,7 @@ Act23:22	Act23:22.t2	word	So	G3767	Act23:22.03
 Act23:22	Act23:22.t3	word	the	G3588			Act23:22.01+Act23:22.06
 Act23:22	Act23:22.t4	word	commander	G5506	Act23:22.04		
 Act23:22	Act23:22.t5	word	dismissed	G630	Act23:22.05		
-Act23:22	Act23:22.t6	word	the	G3588			Act23:22.01+Act23:22.06
+Act23:22	Act23:22.t6	word	the	G3588	Act23:22.06		
 Act23:22	Act23:22.t7	word	young	G3495	Act23:22.07		
 Act23:22	Act23:22.t8	word	man	G3495	Act23:22.07		
 Act23:22	Act23:22.t9	word	and	G3853	Act23:22.08		
@@ -621,7 +621,7 @@ Act23:23	Act23:23.t27	word	the	G5154			Act23:23.05+Act23:23.24
 Act23:23	Act23:23.t28	word	third	G5154	Act23:23.22		
 Act23:23	Act23:23.t29	word	hour	G5610	Act23:23.23		
 Act23:23	Act23:23.t30	word	of	G3588	Act23:23.24		
-Act23:23	Act23:23.t31	word	the	G3588			Act23:23.05+Act23:23.24
+Act23:23	Act23:23.t31	word	the	G3588	Act23:23.24		
 Act23:23	Act23:23.t32	word	night.	G3571	Act23:23.25		
 Act23:23	Act23:23.t33	Footnotes	That is, at nine tonight				
 Act23:24	Act23:24.t1	word	Provide	G3936	Act23:24.03		
@@ -658,7 +658,7 @@ Act23:27	Act23:27.t3	word	man	G435	Act23:27.02
 Act23:27	Act23:27.t4	word	was	G4815	Act23:27.04		
 Act23:27	Act23:27.t5	word	seized	G4815	Act23:27.04		
 Act23:27	Act23:27.t6	word	by	G5259	Act23:27.05		
-Act23:27	Act23:27.t7	word	the	G3588			Act23:27.01+Act23:27.06+Act23:27.15
+Act23:27	Act23:27.t7	word	the	G3588	Act23:27.06		
 Act23:27	Act23:27.t8	word	Jews,	G2453	Act23:27.07		
 Act23:27	Act23:27.t9	word	and	G2532	Act23:27.08		
 Act23:27	Act23:27.t10	word	they	G846	Act23:27.12		
@@ -735,7 +735,7 @@ Act23:30	Act23:30.t8	word	was	G1510	Act23:30.09
 Act23:30	Act23:30.t9	word	a	G1917			Act23:30.06+Act23:30.11+Act23:30.19+Act23:30.22
 Act23:30	Act23:30.t10	word	plot	G1917	Act23:30.04		
 Act23:30	Act23:30.t11	word	against	G1519	Act23:30.05		
-Act23:30	Act23:30.t12	word	the	G3588			Act23:30.06+Act23:30.11+Act23:30.19+Act23:30.22
+Act23:30	Act23:30.t12	word	the	G3588	Act23:30.06		
 Act23:30	Act23:30.t13	word	man,	G435	Act23:30.07		
 Act23:30	Act23:30.t14	word	I	G3992	Act23:30.14		
 Act23:30	Act23:30.t15	word	sent	G3992	Act23:30.14		
@@ -777,11 +777,11 @@ Act23:32	Act23:32.t3	word	day	G1887	Act23:32.03
 Act23:32	Act23:32.t4	word	they	G5290	Act23:32.10		
 Act23:32	Act23:32.t5	word	returned	G5290	Act23:32.10		
 Act23:32	Act23:32.t6	word	to	G1519	Act23:32.11		
-Act23:32	Act23:32.t7	word	the	G3588			Act23:32.01+Act23:32.05+Act23:32.12
+Act23:32	Act23:32.t7	word	the	G3588	Act23:32.12		
 Act23:32	Act23:32.t8	word	barracks	G3925	Act23:32.13		
 Act23:32	Act23:32.t9	word	[and]	G1439	None		
 Act23:32	Act23:32.t10	word	let	G1439	Act23:32.04		
-Act23:32	Act23:32.t11	word	the	G3588			Act23:32.01+Act23:32.05+Act23:32.12
+Act23:32	Act23:32.t11	word	the	G3588	Act23:32.05		
 Act23:32	Act23:32.t12	word	horsemen	G2460	Act23:32.06		
 Act23:32	Act23:32.t13	word	go	G565	Act23:32.07		
 Act23:32	Act23:32.t14	word	on	G565	Act23:32.07		
@@ -795,10 +795,10 @@ Act23:33	Act23:33.t5	word	in	G1519	Act23:33.03
 Act23:33	Act23:33.t6	word	Caesarea,	G2542	Act23:33.05		
 Act23:33	Act23:33.t7	word	they	G325	Act23:33.07		
 Act23:33	Act23:33.t8	word	delivered	G325	Act23:33.07		
-Act23:33	Act23:33.t9	word	the	G3588			Act23:33.04+Act23:33.08+Act23:33.10+Act23:33.14
+Act23:33	Act23:33.t9	word	the	G3588	Act23:33.08		
 Act23:33	Act23:33.t10	word	letter	G1992	Act23:33.09		
 Act23:33	Act23:33.t11	word	to	G3588	Act23:33.10		
-Act23:33	Act23:33.t12	word	the	G3588			Act23:33.04+Act23:33.08+Act23:33.10+Act23:33.14
+Act23:33	Act23:33.t12	word	the	G3588	Act23:33.10		
 Act23:33	Act23:33.t13	word	governor	G2232	Act23:33.11		
 Act23:33	Act23:33.t14	word	and	G2532	Act23:33.13		
 Act23:33	Act23:33.t15	word	presented	G3936	Act23:33.12		

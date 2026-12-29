@@ -18,7 +18,7 @@ Rom7:1	Rom7:1.t16	word	know	G1097	Rom7:1.04
 Rom7:1	Rom7:1.t17	word	[the]	G3551	None		
 Rom7:1	Rom7:1.t18	word	law),	G3551	Rom7:1.06		
 Rom7:1	Rom7:1.t19	word	that	G3754	Rom7:1.08		
-Rom7:1	Rom7:1.t20	word	the	G3588			Rom7:1.09+Rom7:1.12
+Rom7:1	Rom7:1.t20	word	the	G3588	Rom7:1.09		
 Rom7:1	Rom7:1.t21	word	law	G3551	Rom7:1.10		
 Rom7:1	Rom7:1.t22	word	has	G2961	Rom7:1.11		
 Rom7:1	Rom7:1.t23	word	authority	G2961	Rom7:1.11		
@@ -57,7 +57,7 @@ Rom7:2	Rom7:2.t23	word	she	G2673	Rom7:2.15
 Rom7:2	Rom7:2.t24	word	is	G2673	Rom7:2.15		
 Rom7:2	Rom7:2.t25	word	released	G2673	Rom7:2.15		
 Rom7:2	Rom7:2.t26	word	from	G575	Rom7:2.16		
-Rom7:2	Rom7:2.t27	word	the	G3588			Rom7:2.01+Rom7:2.05+Rom7:2.13+Rom7:2.17+Rom7:2.19
+Rom7:2	Rom7:2.t27	word	the	G3588	Rom7:2.17		
 Rom7:2	Rom7:2.t28	word	law	G3551	Rom7:2.18		
 Rom7:2	Rom7:2.t29	word	of	G3588	Rom7:2.19		
 Rom7:2	Rom7:2.t30	word	[marriage].	G435	None		
@@ -110,10 +110,10 @@ Rom7:4	Rom7:4.t5	word	you	G4771	Rom7:4.05
 Rom7:4	Rom7:4.t6	word	also	G2532	Rom7:4.04		
 Rom7:4	Rom7:4.t7	word	died	G2289	Rom7:4.06		
 Rom7:4	Rom7:4.t8	word	to	G3588	Rom7:4.07		
-Rom7:4	Rom7:4.t9	word	the	G3588			Rom7:4.07+Rom7:4.10+Rom7:4.12+Rom7:4.15+Rom7:4.19+Rom7:4.25
+Rom7:4	Rom7:4.t9	word	the	G3588	Rom7:4.07		
 Rom7:4	Rom7:4.t10	word	law	G3551	Rom7:4.08		
 Rom7:4	Rom7:4.t11	word	through	G1223	Rom7:4.09		
-Rom7:4	Rom7:4.t12	word	the	G3588			Rom7:4.07+Rom7:4.10+Rom7:4.12+Rom7:4.15+Rom7:4.19+Rom7:4.25
+Rom7:4	Rom7:4.t12	word	the	G3588	Rom7:4.10		
 Rom7:4	Rom7:4.t13	word	body	G4983	Rom7:4.11		
 Rom7:4	Rom7:4.t14	word	of	G5547	Rom7:4.13		
 Rom7:4	Rom7:4.t15	word	Christ,	G5547	Rom7:4.13		
@@ -146,14 +146,14 @@ Rom7:5	Rom7:5.t3	word	we	G1510	Rom7:5.03
 Rom7:5	Rom7:5.t4	word	[lived]	G1510	None		
 Rom7:5	Rom7:5.t5	word	according	G1722	Rom7:5.04		
 Rom7:5	Rom7:5.t6	word	to	G1722	Rom7:5.04		
-Rom7:5	Rom7:5.t7	word	the	G3588			Rom7:5.05+Rom7:5.07+Rom7:5.09+Rom7:5.11+Rom7:5.13+Rom7:5.17+Rom7:5.21+Rom7:5.23
+Rom7:5	Rom7:5.t7	word	the	G3588	Rom7:5.05		
 Rom7:5	Rom7:5.t8	word	flesh,	G4561	Rom7:5.06		
-Rom7:5	Rom7:5.t9	word	the	G3588			Rom7:5.05+Rom7:5.07+Rom7:5.09+Rom7:5.11+Rom7:5.13+Rom7:5.17+Rom7:5.21+Rom7:5.23
+Rom7:5	Rom7:5.t9	word	the	G3588	Rom7:5.09		
 Rom7:5	Rom7:5.t10	word	sinful	G266	Rom7:5.10		
 Rom7:5	Rom7:5.t11	word	passions	G3804	Rom7:5.08		
 Rom7:5	Rom7:5.t12	word	[aroused]	G1223	None		
 Rom7:5	Rom7:5.t13	word	by	G1223	Rom7:5.12		
-Rom7:5	Rom7:5.t14	word	the	G3588			Rom7:5.05+Rom7:5.07+Rom7:5.09+Rom7:5.11+Rom7:5.13+Rom7:5.17+Rom7:5.21+Rom7:5.23
+Rom7:5	Rom7:5.t14	word	the	G3588	Rom7:5.13		
 Rom7:5	Rom7:5.t15	word	law	G3551	Rom7:5.14		
 Rom7:5	Rom7:5.t16	word	were	G1754	Rom7:5.15		
 Rom7:5	Rom7:5.t17	word	at	G1754	Rom7:5.15		
@@ -178,7 +178,7 @@ Rom7:6	Rom7:6.t10	word	have	G2673	Rom7:6.03
 Rom7:6	Rom7:6.t11	word	been	G2673	Rom7:6.03		
 Rom7:6	Rom7:6.t12	word	released	G2673	Rom7:6.03		
 Rom7:6	Rom7:6.t13	word	from	G575	Rom7:6.04		
-Rom7:6	Rom7:6.t14	word	the	G3588			Rom7:6.05
+Rom7:6	Rom7:6.t14	word	the	G3588	Rom7:6.05		
 Rom7:6	Rom7:6.t15	word	law,	G3551	Rom7:6.06		
 Rom7:6	Rom7:6.t16	word	so	G5620	Rom7:6.11		
 Rom7:6	Rom7:6.t17	word	that	G5620	Rom7:6.11		
@@ -209,7 +209,7 @@ Rom7:7	Rom7:7.t5	word	shall	G2046	Rom7:7.03
 Rom7:7	Rom7:7.t6	word	we	G2046	Rom7:7.03		
 Rom7:7	Rom7:7.t7	word	say?	G2046	Rom7:7.03		
 Rom7:7	Rom7:7.t8	word	[Is]	G3588	None		
-Rom7:7	Rom7:7.t9	word	the	G3588			Rom7:7.04+Rom7:7.10+Rom7:7.18+Rom7:7.26
+Rom7:7	Rom7:7.t9	word	the	G3588	Rom7:7.04		
 Rom7:7	Rom7:7.t10	word	law	G3551	Rom7:7.05		
 Rom7:7	Rom7:7.t11	word	sin?	G266	Rom7:7.06		
 Rom7:7	Rom7:7.t12	word	Certainly	G1096	Rom7:7.08		
@@ -238,7 +238,7 @@ Rom7:7	Rom7:7.t34	word	aware	G1492	Rom7:7.23
 Rom7:7	Rom7:7.t35	word	of	G1492	Rom7:7.23		
 Rom7:7	Rom7:7.t36	word	coveting	G1939	Rom7:7.21		
 Rom7:7	Rom7:7.t37	word	if	G1487	Rom7:7.24		
-Rom7:7	Rom7:7.t38	word	the	G3588			Rom7:7.04+Rom7:7.10+Rom7:7.18+Rom7:7.26
+Rom7:7	Rom7:7.t38	word	the	G3588	Rom7:7.26		
 Rom7:7	Rom7:7.t39	word	law	G3551	Rom7:7.27		
 Rom7:7	Rom7:7.t40	word	{had}	G3361	None		
 Rom7:7	Rom7:7.t41	word	not	G3361	Rom7:7.25		
@@ -253,7 +253,7 @@ Rom7:8	Rom7:8.t3	word	seizing	G2983	Rom7:8.03
 Rom7:8	Rom7:8.t4	word	[its]	G874	None		
 Rom7:8	Rom7:8.t5	word	opportunity	G874	Rom7:8.01		
 Rom7:8	Rom7:8.t6	word	through	G1223	Rom7:8.06		
-Rom7:8	Rom7:8.t7	word	the	G3588			Rom7:8.04+Rom7:8.07
+Rom7:8	Rom7:8.t7	word	the	G3588	Rom7:8.07		
 Rom7:8	Rom7:8.t8	word	commandment,	G1785	Rom7:8.08		
 Rom7:8	Rom7:8.t9	word	produced	G2716	Rom7:8.09		
 Rom7:8	Rom7:8.t10	word	in	G1722	Rom7:8.10		
@@ -282,7 +282,7 @@ Rom7:9	Rom7:9.t8	word	[the]	G3551	None
 Rom7:9	Rom7:9.t9	word	law;	G3551	Rom7:9.05		
 Rom7:9	Rom7:9.t10	word	but	G1161	Rom7:9.02		
 Rom7:9	Rom7:9.t11	word	[when]	G1161	None		
-Rom7:9	Rom7:9.t12	word	the	G3588			Rom7:9.09+Rom7:9.11
+Rom7:9	Rom7:9.t12	word	the	G3588	Rom7:9.09		
 Rom7:9	Rom7:9.t13	word	commandment	G1785	Rom7:9.10		
 Rom7:9	Rom7:9.t14	word	came,	G2064	Rom7:9.07		
 Rom7:9	Rom7:9.t15	word	sin	G266	Rom7:9.12		
@@ -314,7 +314,7 @@ Rom7:11	Rom7:11.t3	word	seizing	G2983	Rom7:11.05
 Rom7:11	Rom7:11.t4	word	[its]	G874	None		
 Rom7:11	Rom7:11.t5	word	opportunity	G874	Rom7:11.04		
 Rom7:11	Rom7:11.t6	word	through	G1223	Rom7:11.06		
-Rom7:11	Rom7:11.t7	word	the	G3588			Rom7:11.01+Rom7:11.07
+Rom7:11	Rom7:11.t7	word	the	G3588	Rom7:11.07		
 Rom7:11	Rom7:11.t8	word	commandment,	G1785	Rom7:11.08		
 Rom7:11	Rom7:11.t9	word	deceived	G1818	Rom7:11.09		
 Rom7:11	Rom7:11.t10	word	me	G1473	Rom7:11.10		
@@ -334,7 +334,7 @@ Rom7:12	Rom7:12.t5	word	law	G3551	Rom7:12.04
 Rom7:12	Rom7:12.t6	word	[is]	G3551	None		
 Rom7:12	Rom7:12.t7	word	holy,	G40	Rom7:12.05		
 Rom7:12	Rom7:12.t8	word	and	G2532	Rom7:12.06		
-Rom7:12	Rom7:12.t9	word	the	G3588			Rom7:12.02+Rom7:12.07
+Rom7:12	Rom7:12.t9	word	the	G3588	Rom7:12.07		
 Rom7:12	Rom7:12.t10	word	commandment	G1785	Rom7:12.08		
 Rom7:12	Rom7:12.t11	word	[is]	G1785	None		
 Rom7:12	Rom7:12.t12	word	holy,	G40	Rom7:12.09		
@@ -377,7 +377,7 @@ Rom7:13	Rom7:13.t33	word	good,	G18	Rom7:13.17
 Rom7:13	Rom7:13.t34	word	so	G2443	Rom7:13.21		
 Rom7:13	Rom7:13.t35	word	that	G2443	Rom7:13.21		
 Rom7:13	Rom7:13.t36	word	through	G1223	Rom7:13.28		
-Rom7:13	Rom7:13.t37	word	the	G3588			Rom7:13.01+Rom7:13.10+Rom7:13.16+Rom7:13.26+Rom7:13.29
+Rom7:13	Rom7:13.t37	word	the	G3588	Rom7:13.29		
 Rom7:13	Rom7:13.t38	word	commandment	G1785	Rom7:13.30		
 Rom7:13	Rom7:13.t39	word	sin	G266	Rom7:13.27		
 Rom7:13	Rom7:13.t40	word	might	G1096	Rom7:13.22		
@@ -439,7 +439,7 @@ Rom7:16	Rom7:16.t11	word	do],	G2309	None
 Rom7:16	Rom7:16.t12	word	I	G4852	Rom7:16.07		
 Rom7:16	Rom7:16.t13	word	admit	G4852	Rom7:16.08		
 Rom7:16	Rom7:16.t14	word	that	G3754	Rom7:16.11		
-Rom7:16	Rom7:16.t15	word	the	G3588			Rom7:16.09
+Rom7:16	Rom7:16.t15	word	the	G3588	Rom7:16.09		
 Rom7:16	Rom7:16.t16	word	law	G3551	Rom7:16.10		
 Rom7:16	Rom7:16.t17	word	[is]	G2570	None		
 Rom7:16	Rom7:16.t18	word	good.	G2570	Rom7:16.12		
@@ -549,7 +549,7 @@ Rom7:21	Rom7:21.t1	Paragraph Start
 Rom7:21	Rom7:21.t2	word	So	G686	Rom7:21.02		
 Rom7:21	Rom7:21.t3	word	[this	G3588	None		
 Rom7:21	Rom7:21.t4	word	is]	G3588	None		
-Rom7:21	Rom7:21.t5	word	the	G3588			Rom7:21.03+Rom7:21.05+Rom7:21.09+Rom7:21.13
+Rom7:21	Rom7:21.t5	word	the	G3588	Rom7:21.03		
 Rom7:21	Rom7:21.t6	word	principle	G3551	Rom7:21.04		
 Rom7:21	Rom7:21.t7	word	I	G2147	Rom7:21.01		
 Rom7:21	Rom7:21.t8	word	have	G2147	Rom7:21.01		
@@ -588,7 +588,7 @@ Rom7:23	Rom7:23.t9	word	my	G1473	Rom7:23.07
 Rom7:23	Rom7:23.t10	word	body,	G3196	Rom7:23.27		
 Rom7:23	Rom7:23.t11	word	warring	G497	Rom7:23.09		
 Rom7:23	Rom7:23.t12	word	against	G497	Rom7:23.09		
-Rom7:23	Rom7:23.t13	word	the	G3588			Rom7:23.06+Rom7:23.10+Rom7:23.12+Rom7:23.19+Rom7:23.21+Rom7:23.23+Rom7:23.26
+Rom7:23	Rom7:23.t13	word	the	G3588	Rom7:23.10		
 Rom7:23	Rom7:23.t14	word	law	G3551	Rom7:23.11		
 Rom7:23	Rom7:23.t15	word	of	G1473	Rom7:23.12		
 Rom7:23	Rom7:23.t16	word	my	G1473	Rom7:23.13		
@@ -598,7 +598,7 @@ Rom7:23	Rom7:23.t19	word	holding	G163	Rom7:23.16
 Rom7:23	Rom7:23.t20	word	me	G163	Rom7:23.16		
 Rom7:23	Rom7:23.t21	word	captive	G163	Rom7:23.16		
 Rom7:23	Rom7:23.t22	word	to	G1722	Rom7:23.18		
-Rom7:23	Rom7:23.t23	word	the	G3588			Rom7:23.06+Rom7:23.10+Rom7:23.12+Rom7:23.19+Rom7:23.21+Rom7:23.23+Rom7:23.26
+Rom7:23	Rom7:23.t23	word	the	G3588	Rom7:23.19		
 Rom7:23	Rom7:23.t24	word	law	G3551	Rom7:23.20		
 Rom7:23	Rom7:23.t25	word	of	G266	Rom7:23.22		
 Rom7:23	Rom7:23.t26	word	sin	G266	Rom7:23.22		

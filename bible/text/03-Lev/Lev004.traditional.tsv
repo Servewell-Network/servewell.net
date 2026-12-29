@@ -220,7 +220,7 @@ Lev4:8	Lev4:8.t18	word	covers	H3680	Lev4:8.18
 Lev4:8	Lev4:8.t19	word	the	H7130	Lev4:8.21		
 Lev4:8	Lev4:8.t20	word	entrails,	H7130	Lev4:8.22		
 Lev4:8	Lev4:8.t21	word	all	H3605	Lev4:8.25		
-Lev4:8	Lev4:8.t22	word	the	H2459			Lev4:8.8+Lev4:8.15+Lev4:8.17+Lev4:8.21+Lev4:8.27+Lev4:8.32
+Lev4:8	Lev4:8.t22	word	the	H2459	Lev4:8.27		
 Lev4:8	Lev4:8.t23	word	fat	H2459	Lev4:8.28		
 Lev4:8	Lev4:8.t24	word	that	H834	Lev4:8.29		
 Lev4:8	Lev4:8.t25	word	is	H5921	Lev4:8.30		
@@ -299,7 +299,7 @@ Lev4:12	Lev4:12.t1	word	all	H3605	Lev4:12.5
 Lev4:12	Lev4:12.t2	word	the	H6499	Lev4:12.7		
 Lev4:12	Lev4:12.t3	word	rest	H6499	Lev4:12.8		
 Lev4:12	Lev4:12.t4	word	of	H6499	Lev4:12.8		
-Lev4:12	Lev4:12.t5	word	the	H6499			Lev4:12.7+Lev4:12.22+Lev4:12.36
+Lev4:12	Lev4:12.t5	word	the	H6499	Lev4:12.7		
 Lev4:12	Lev4:12.t6	word	bull—	H6499	Lev4:12.8		
 Lev4:12	Lev4:12.t7	word	he	H3318	Lev4:12.2		
 Lev4:12	Lev4:12.t8	word	must	H3318	Lev4:12.2		
@@ -502,7 +502,7 @@ Lev4:18	Lev4:18.t36	word	at	H413	Lev4:18.28
 Lev4:18	Lev4:18.t37	word	the	H3247			Lev4:18.4+Lev4:18.11+Lev4:18.25+Lev4:18.32
 Lev4:18	Lev4:18.t38	word	base	H3247	Lev4:18.30		
 Lev4:18	Lev4:18.t39	word	of	H4196	Lev4:18.28		
-Lev4:18	Lev4:18.t40	word	the	H4196			Lev4:18.4+Lev4:18.11+Lev4:18.25+Lev4:18.32
+Lev4:18	Lev4:18.t40	word	the	H4196	Lev4:18.11		
 Lev4:18	Lev4:18.t41	word	altar	H4196	Lev4:18.12		
 Lev4:18	Lev4:18.t42	word	of	H5930	Lev4:18.30		
 Lev4:18	Lev4:18.t43	word	burnt	H5930	Lev4:18.33		
@@ -845,7 +845,7 @@ Lev4:30	Lev4:30.t33	word	at	H413	Lev4:30.27
 Lev4:30	Lev4:30.t34	word	the	H3247			Lev4:30.3+Lev4:30.17+Lev4:30.30
 Lev4:30	Lev4:30.t35	word	base	H3247	Lev4:30.29		
 Lev4:30	Lev4:30.t36	word	of	H4196	Lev4:30.29		
-Lev4:30	Lev4:30.t37	word	the	H4196			Lev4:30.3+Lev4:30.17+Lev4:30.30
+Lev4:30	Lev4:30.t37	word	the	H4196	Lev4:30.30		
 Lev4:30	Lev4:30.t38	word	altar.	H4196	Lev4:30.31		
 Lev4:31	Lev4:31.t1	word	Then	H853	Lev4:31.1		
 Lev4:31	Lev4:31.t2	word	he	H5493	Lev4:31.8		
@@ -983,7 +983,7 @@ Lev4:34	Lev4:34.t37	word	at	H413	Lev4:34.28
 Lev4:34	Lev4:34.t38	word	the	H3247			Lev4:34.3+Lev4:34.7+Lev4:34.18+Lev4:34.31
 Lev4:34	Lev4:34.t39	word	base	H3247	Lev4:34.30		
 Lev4:34	Lev4:34.t40	word	of	H4196	Lev4:34.30		
-Lev4:34	Lev4:34.t41	word	the	H4196			Lev4:34.3+Lev4:34.7+Lev4:34.18+Lev4:34.31
+Lev4:34	Lev4:34.t41	word	the	H4196	Lev4:34.31		
 Lev4:34	Lev4:34.t42	word	altar.	H4196	Lev4:34.32		
 Lev4:35	Lev4:35.t1	word	And	H853	Lev4:35.1		
 Lev4:35	Lev4:35.t2	word	he	H5493	Lev4:35.8		

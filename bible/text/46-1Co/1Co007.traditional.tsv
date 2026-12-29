@@ -39,7 +39,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co7:2	1Co7:2.t20	word	own	G2398	1Co7:2.13		
 1Co7:2	1Co7:2.t21	word	husband.	G435	1Co7:2.14		
 1Co7:3	1Co7:3.t1	Paragraph Start					
-1Co7:3	1Co7:3.t2	word	The	G3588			1Co7:3.01+1Co7:3.03+1Co7:3.05+1Co7:3.12+1Co7:3.14
+1Co7:3	1Co7:3.t2	word	The	G3588	1Co7:3.03		
 1Co7:3	1Co7:3.t3	word	husband	G435	1Co7:3.04		
 1Co7:3	1Co7:3.t4	word	should	G591	1Co7:3.08		
 1Co7:3	1Co7:3.t5	word	fulfill	G591	1Co7:3.08		
@@ -51,12 +51,12 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co7:3	1Co7:3.t11	word	wife,	G1135	1Co7:3.02		
 1Co7:3	1Co7:3.t12	word	and	G1161	1Co7:3.10		
 1Co7:3	1Co7:3.t13	word	likewise	G3668	1Co7:3.09		
-1Co7:3	1Co7:3.t14	word	the	G3588			1Co7:3.01+1Co7:3.03+1Co7:3.05+1Co7:3.12+1Co7:3.14
+1Co7:3	1Co7:3.t14	word	the	G3588	1Co7:3.12		
 1Co7:3	1Co7:3.t15	word	wife	G1135	1Co7:3.13		
 1Co7:3	1Co7:3.t16	word	to	G3588	1Co7:3.14		
 1Co7:3	1Co7:3.t17	word	[her]	G3588	None		
 1Co7:3	1Co7:3.t18	word	husband.	G435	1Co7:3.15		
-1Co7:4	1Co7:4.t1	word	The	G3588			1Co7:4.01+1Co7:4.03+1Co7:4.09+1Co7:4.14+1Co7:4.16+1Co7:4.22
+1Co7:4	1Co7:4.t1	word	The	G3588	1Co7:4.01		
 1Co7:4	1Co7:4.t2	word	wife	G1135	1Co7:4.02		
 1Co7:4	1Co7:4.t3	word	[does]	G3756	None		
 1Co7:4	1Co7:4.t4	word	not	G3756	1Co7:4.06		
@@ -67,10 +67,10 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co7:4	1Co7:4.t9	word	own	G2398	1Co7:4.04		
 1Co7:4	1Co7:4.t10	word	body,	G4983	1Co7:4.05		
 1Co7:4	1Co7:4.t11	word	but	G235	1Co7:4.08		
-1Co7:4	1Co7:4.t12	word	the	G3588			1Co7:4.01+1Co7:4.03+1Co7:4.09+1Co7:4.14+1Co7:4.16+1Co7:4.22
+1Co7:4	1Co7:4.t12	word	the	G3588	1Co7:4.09		
 1Co7:4	1Co7:4.t13	word	husband.	G435	1Co7:4.10		
 1Co7:4	1Co7:4.t14	word	Likewise	G3668	1Co7:4.11		
-1Co7:4	1Co7:4.t15	word	the	G3588			1Co7:4.01+1Co7:4.03+1Co7:4.09+1Co7:4.14+1Co7:4.16+1Co7:4.22
+1Co7:4	1Co7:4.t15	word	the	G3588	1Co7:4.14		
 1Co7:4	1Co7:4.t16	word	husband	G435	1Co7:4.15		
 1Co7:4	1Co7:4.t17	word	[does]	G3756	None		
 1Co7:4	1Co7:4.t18	word	not	G3756	1Co7:4.19		
@@ -81,7 +81,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co7:4	1Co7:4.t23	word	own	G2398	1Co7:4.17		
 1Co7:4	1Co7:4.t24	word	body,	G4983	1Co7:4.18		
 1Co7:4	1Co7:4.t25	word	but	G235	1Co7:4.21		
-1Co7:4	1Co7:4.t26	word	the	G3588			1Co7:4.01+1Co7:4.03+1Co7:4.09+1Co7:4.14+1Co7:4.16+1Co7:4.22
+1Co7:4	1Co7:4.t26	word	the	G3588	1Co7:4.22		
 1Co7:4	1Co7:4.t27	word	wife.	G1135	1Co7:4.23		
 1Co7:5	1Co7:5.t1	Paragraph Start					
 1Co7:5	1Co7:5.t2	word	{Do}	G3361	None		
@@ -158,7 +158,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co7:8	1Co7:8.t1	Paragraph Start					
 1Co7:8	1Co7:8.t2	word	Now	G1161	1Co7:8.02		
 1Co7:8	1Co7:8.t3	word	to	G3588	1Co7:8.03		
-1Co7:8	1Co7:8.t4	word	the	G3588			1Co7:8.03+1Co7:8.06
+1Co7:8	1Co7:8.t4	word	the	G3588	1Co7:8.03		
 1Co7:8	1Co7:8.t5	word	unmarried	G22	1Co7:8.04		
 1Co7:8	1Co7:8.t6	word	and	G2532	1Co7:8.05		
 1Co7:8	1Co7:8.t7	word	widows	G5503	1Co7:8.07		
@@ -207,7 +207,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co7:10	1Co7:10.t9	word	(not	G3756	1Co7:10.05		
 1Co7:10	1Co7:10.t10	word	I,	G1473	1Co7:10.06		
 1Co7:10	1Co7:10.t11	word	but	G235	1Co7:10.07		
-1Co7:10	1Co7:10.t12	word	the	G3588			1Co7:10.01+1Co7:10.08
+1Co7:10	1Co7:10.t12	word	the	G3588	1Co7:10.08		
 1Co7:10	1Co7:10.t13	word	Lord):	G2962	1Co7:10.09		
 1Co7:10	1Co7:10.t14	word	A	G1135			1Co7:10.01+1Co7:10.08
 1Co7:10	1Co7:10.t15	word	wife	G1135	1Co7:10.10		
@@ -249,7 +249,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co7:12	1Co7:12.t7	word	this	G3004	1Co7:12.04		
 1Co7:12	1Co7:12.t8	word	([I,]	G3756	None		
 1Co7:12	1Co7:12.t9	word	not	G3756	1Co7:12.06		
-1Co7:12	1Co7:12.t10	word	the	G3588			1Co7:12.01+1Co7:12.07
+1Co7:12	1Co7:12.t10	word	the	G3588	1Co7:12.07		
 1Co7:12	1Co7:12.t11	word	Lord):	G2962	1Co7:12.08		
 1Co7:12	1Co7:12.t12	word	If	G1487	1Co7:12.09		
 1Co7:12	1Co7:12.t13	word	a	G5100			1Co7:12.01+1Co7:12.07
@@ -293,7 +293,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co7:13	1Co7:13.t20	word	divorce	G863	1Co7:13.15		
 1Co7:13	1Co7:13.t21	word	[him].	G435	None		
 1Co7:14	1Co7:14.t1	word	For	G1063	1Co7:14.02		
-1Co7:14	1Co7:14.t2	word	the	G3588			1Co7:14.03+1Co7:14.05+1Co7:14.08+1Co7:14.12+1Co7:14.14+1Co7:14.17+1Co7:14.21
+1Co7:14	1Co7:14.t2	word	the	G3588	1Co7:14.05		
 1Co7:14	1Co7:14.t3	word	unbelieving	G571	1Co7:14.06		
 1Co7:14	1Co7:14.t4	word	husband	G435	1Co7:14.04		
 1Co7:14	1Co7:14.t5	word	is	G37	1Co7:14.01		
@@ -303,7 +303,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co7:14	1Co7:14.t9	word	[believing]	G1135	None		
 1Co7:14	1Co7:14.t10	word	wife,	G1135	1Co7:14.09		
 1Co7:14	1Co7:14.t11	word	and	G2532	1Co7:14.10		
-1Co7:14	1Co7:14.t12	word	the	G3588			1Co7:14.03+1Co7:14.05+1Co7:14.08+1Co7:14.12+1Co7:14.14+1Co7:14.17+1Co7:14.21
+1Co7:14	1Co7:14.t12	word	the	G3588	1Co7:14.14		
 1Co7:14	1Co7:14.t13	word	unbelieving	G571	1Co7:14.15		
 1Co7:14	1Co7:14.t14	word	wife	G1135	1Co7:14.13		
 1Co7:14	1Co7:14.t15	word	is	G37	1Co7:14.11		
@@ -326,7 +326,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co7:15	1Co7:15.t1	Paragraph Start					
 1Co7:15	1Co7:15.t2	word	But	G1161	1Co7:15.02		
 1Co7:15	1Co7:15.t3	word	if	G1487	1Co7:15.01		
-1Co7:15	1Co7:15.t4	word	the	G3588			1Co7:15.03+1Co7:15.09+1Co7:15.12+1Co7:15.15+1Co7:15.22
+1Co7:15	1Co7:15.t4	word	the	G3588	1Co7:15.03		
 1Co7:15	1Co7:15.t5	word	unbeliever	G571	1Co7:15.04		
 1Co7:15	1Co7:15.t6	word	leaves,	G5563	1Co7:15.05		
 1Co7:15	1Co7:15.t7	word	let	G5563	1Co7:15.05		
@@ -385,7 +385,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co7:17	1Co7:17.t8	word	[the	G3779			1Co7:17.06+1Co7:17.11+1Co7:17.18
 1Co7:17	1Co7:17.t9	word	life]	G3779	1Co7:17.13		
 1Co7:17	1Co7:17.t10	word	[that]	G5613	None		
-1Co7:17	1Co7:17.t11	word	the	G3588			1Co7:17.06+1Co7:17.11+1Co7:17.18
+1Co7:17	1Co7:17.t11	word	the	G3588	1Co7:17.06		
 1Co7:17	1Co7:17.t12	word	Lord	G2962	1Co7:17.07		
 1Co7:17	1Co7:17.t13	word	has	G3307	1Co7:17.05		
 1Co7:17	1Co7:17.t14	word	assigned	G3307	1Co7:17.05		
@@ -405,7 +405,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co7:17	1Co7:17.t28	word	prescribe	G1299	1Co7:17.21		
 1Co7:17	1Co7:17.t29	word	in	G1722	1Co7:17.17		
 1Co7:17	1Co7:17.t30	word	all	G3956	1Co7:17.20		
-1Co7:17	1Co7:17.t31	word	the	G3588			1Co7:17.06+1Co7:17.11+1Co7:17.18
+1Co7:17	1Co7:17.t31	word	the	G3588	1Co7:17.18		
 1Co7:17	1Co7:17.t32	word	churches.	G1577	1Co7:17.19		
 1Co7:18	1Co7:18.t1	word	{Was}	G5100	None		
 1Co7:18	1Co7:18.t2	word	a	G5100	None		
@@ -452,7 +452,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co7:20	1Co7:20.t4	word	should	G3306	1Co7:20.09		
 1Co7:20	1Co7:20.t5	word	remain	G3306	1Co7:20.09		
 1Co7:20	1Co7:20.t6	word	in	G1722	1Co7:20.02		
-1Co7:20	1Co7:20.t7	word	the	G3588			1Co7:20.03
+1Co7:20	1Co7:20.t7	word	the	G3588	1Co7:20.03		
 1Co7:20	1Co7:20.t8	word	situation	G2821	1Co7:20.04		
 1Co7:20	1Co7:20.t9	word	[he	G3739	None		
 1Co7:20	1Co7:20.t10	word	was]	G3739	None		
@@ -572,7 +572,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co7:25	1Co7:25.t26	word	trustworthy.	G4103	1Co7:25.16		
 1Co7:26	1Co7:26.t1	word	Because	G1223	1Co7:26.06		
 1Co7:26	1Co7:26.t2	word	of	G1223	1Co7:26.06		
-1Co7:26	1Co7:26.t3	word	the	G3588			1Co7:26.07+1Co7:26.13
+1Co7:26	1Co7:26.t3	word	the	G3588	1Co7:26.07		
 1Co7:26	1Co7:26.t4	word	present	G1764	1Co7:26.08		
 1Co7:26	1Co7:26.t5	Footnotes	Or <i>impending</i>				
 1Co7:26	1Co7:26.t6	word	crisis,	G318	1Co7:26.09		
@@ -655,7 +655,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co7:29	1Co7:29.t6	word	brothers,	G80	1Co7:29.04		
 1Co7:29	1Co7:29.t7	word	[is]	G3778	None		
 1Co7:29	1Co7:29.t8	word	that	G3778	1Co7:29.01		
-1Co7:29	1Co7:29.t9	word	the	G3588			1Co7:29.05+1Co7:29.09+1Co7:29.14
+1Co7:29	1Co7:29.t9	word	the	G3588	1Co7:29.05		
 1Co7:29	1Co7:29.t10	word	time	G2540	1Co7:29.06		
 1Co7:29	1Co7:29.t11	word	is	G1510	1Co7:29.08		
 1Co7:29	1Co7:29.t12	word	short.	G4958	1Co7:29.07		
@@ -734,7 +734,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co7:32	1Co7:32.t7	word	free	G275	1Co7:32.04		
 1Co7:32	1Co7:32.t8	word	from	G275	1Co7:32.04		
 1Co7:32	1Co7:32.t9	word	concern.	G275	1Co7:32.04		
-1Co7:32	1Co7:32.t10	word	The	G3588			1Co7:32.06+1Co7:32.09+1Co7:32.10+1Co7:32.14
+1Co7:32	1Co7:32.t10	word	The	G3588	1Co7:32.06		
 1Co7:32	1Co7:32.t11	word	unmarried	G22	1Co7:32.07		
 1Co7:32	1Co7:32.t12	word	man	G22	1Co7:32.07		
 1Co7:32	1Co7:32.t13	word	is	G3309	1Co7:32.08		
@@ -743,13 +743,13 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co7:32	1Co7:32.t16	word	the	G3588			1Co7:32.06+1Co7:32.09+1Co7:32.10+1Co7:32.14
 1Co7:32	1Co7:32.t17	word	[work]	G3588	None		
 1Co7:32	1Co7:32.t18	word	of	G3588	1Co7:32.09		
-1Co7:32	1Co7:32.t19	word	the	G3588			1Co7:32.06+1Co7:32.09+1Co7:32.10+1Co7:32.14
+1Co7:32	1Co7:32.t19	word	the	G3588	1Co7:32.10		
 1Co7:32	1Co7:32.t20	word	Lord,	G2962	1Co7:32.11		
 1Co7:32	1Co7:32.t21	word	how	G4459	1Co7:32.12		
 1Co7:32	1Co7:32.t22	word	he	G700	1Co7:32.13		
 1Co7:32	1Co7:32.t23	word	can	G700	1Co7:32.13		
 1Co7:32	1Co7:32.t24	word	please	G700	1Co7:32.13		
-1Co7:32	1Co7:32.t25	word	the	G3588			1Co7:32.06+1Co7:32.09+1Co7:32.10+1Co7:32.14
+1Co7:32	1Co7:32.t25	word	the	G3588	1Co7:32.14		
 1Co7:32	1Co7:32.t26	word	Lord.	G2962	1Co7:32.15		
 1Co7:33	1Co7:33.t1	word	But	G1161	1Co7:33.02		
 1Co7:33	1Co7:33.t2	word	the	G3588			1Co7:33.01+1Co7:33.05+1Co7:33.06+1Co7:33.10
@@ -774,7 +774,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co7:34	1Co7:34.t3	word	interests]	G3307	None		
 1Co7:34	1Co7:34.t4	word	are	G3307	1Co7:34.02		
 1Co7:34	1Co7:34.t5	word	divided.	G3307	1Co7:34.02		
-1Co7:34	1Co7:34.t6	word	The	G3588			1Co7:34.04+1Co7:34.06+1Co7:34.09+1Co7:34.12+1Co7:34.13+1Co7:34.19+1Co7:34.22+1Co7:34.24+1Co7:34.28+1Co7:34.29+1Co7:34.33
+1Co7:34	1Co7:34.t6	word	The	G3588	1Co7:34.06		
 1Co7:34	1Co7:34.t7	word	unmarried	G22	1Co7:34.07		
 1Co7:34	1Co7:34.t8	word	woman	G1135	1Co7:34.05		
 1Co7:34	1Co7:34.t9	word	[or]	G2532	None		
@@ -782,10 +782,10 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co7:34	1Co7:34.t11	word	is	G3309	1Co7:34.11		
 1Co7:34	1Co7:34.t12	word	concerned	G3309	1Co7:34.11		
 1Co7:34	1Co7:34.t13	word	about	G3309	1Co7:34.11		
-1Co7:34	1Co7:34.t14	word	the	G3588			1Co7:34.04+1Co7:34.06+1Co7:34.09+1Co7:34.12+1Co7:34.13+1Co7:34.19+1Co7:34.22+1Co7:34.24+1Co7:34.28+1Co7:34.29+1Co7:34.33
+1Co7:34	1Co7:34.t14	word	the	G3588	1Co7:34.12		
 1Co7:34	1Co7:34.t15	word	[work]	G3588	None		
 1Co7:34	1Co7:34.t16	word	of	G3588	1Co7:34.13		
-1Co7:34	1Co7:34.t17	word	the	G3588			1Co7:34.04+1Co7:34.06+1Co7:34.09+1Co7:34.12+1Co7:34.13+1Co7:34.19+1Co7:34.22+1Co7:34.24+1Co7:34.28+1Co7:34.29+1Co7:34.33
+1Co7:34	1Co7:34.t17	word	the	G3588	1Co7:34.13		
 1Co7:34	1Co7:34.t18	word	Lord,	G2962	1Co7:34.14		
 1Co7:34	1Co7:34.t19	word	how	G2443	1Co7:34.15		
 1Co7:34	1Co7:34.t20	word	she	G1510	1Co7:34.16		
@@ -804,7 +804,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co7:34	1Co7:34.t33	word	is	G3309	1Co7:34.27		
 1Co7:34	1Co7:34.t34	word	concerned	G3309	1Co7:34.27		
 1Co7:34	1Co7:34.t35	word	about	G3309	1Co7:34.27		
-1Co7:34	1Co7:34.t36	word	the	G3588			1Co7:34.04+1Co7:34.06+1Co7:34.09+1Co7:34.12+1Co7:34.13+1Co7:34.19+1Co7:34.22+1Co7:34.24+1Co7:34.28+1Co7:34.29+1Co7:34.33
+1Co7:34	1Co7:34.t36	word	the	G3588	1Co7:34.28		
 1Co7:34	1Co7:34.t37	word	[affairs]	G3588	None		
 1Co7:34	1Co7:34.t38	word	of	G3588	1Co7:34.29		
 1Co7:34	1Co7:34.t39	word	this	G3588	1Co7:34.29		
@@ -839,7 +839,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co7:35	1Co7:35.t22	word	undivided	G563	1Co7:35.22		
 1Co7:35	1Co7:35.t23	word	devotion	G2145	1Co7:35.19		
 1Co7:35	1Co7:35.t24	word	to	G3588	1Co7:35.20		
-1Co7:35	1Co7:35.t25	word	the	G3588			1Co7:35.04+1Co7:35.16+1Co7:35.20
+1Co7:35	1Co7:35.t25	word	the	G3588	1Co7:35.20		
 1Co7:35	1Co7:35.t26	word	Lord.	G2962	1Co7:35.21		
 1Co7:36	1Co7:36.t1	Paragraph Start					
 1Co7:36	1Co7:36.t2	word	However,	G1161	1Co7:36.02		

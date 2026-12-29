@@ -805,7 +805,7 @@ Gen41:36	Gen41:36.t20	word	land	H776	Gen41:36.17
 Gen41:36	Gen41:36.t21	word	of	H4714	Gen41:36.17		
 Gen41:36	Gen41:36.t22	word	Egypt.	H4714	Gen41:36.18		
 Gen41:36	Gen41:36.t23	word	Then	H776	Gen41:36.24		
-Gen41:36	Gen41:36.t24	word	the	H776			Gen41:36.3+Gen41:36.12+Gen41:36.23
+Gen41:36	Gen41:36.t24	word	the	H776	Gen41:36.23		
 Gen41:36	Gen41:36.t25	word	country	H776	Gen41:36.24		
 Gen41:36	Gen41:36.t26	word	will	H3808	Gen41:36.22		
 Gen41:36	Gen41:36.t27	word	not	H3808	Gen41:36.20		
@@ -1277,7 +1277,7 @@ Gen41:56	Gen41:56.t5	word	had	H1961	Gen41:56.4
 Gen41:56	Gen41:56.t6	word	spread	H1961	Gen41:56.4		
 Gen41:56	Gen41:56.t7	word	over	H5921	Gen41:56.5		
 Gen41:56	Gen41:56.t8	word	all	H3605	Gen41:56.6		
-Gen41:56	Gen41:56.t9	word	the	H6440			Gen41:56.2+Gen41:56.9+Gen41:56.27
+Gen41:56	Gen41:56.t9	word	the	H6440	Gen41:56.9		
 Gen41:56	Gen41:56.t10	word	land,	H776	Gen41:56.10		
 Gen41:56	Gen41:56.t11	word	Joseph	H3130	Gen41:56.13		
 Gen41:56	Gen41:56.t12	word	opened	H6605	Gen41:56.12		

@@ -4,13 +4,13 @@ Mat5:1	Mat5:1.t2	Paragraph Start
 Mat5:1	Mat5:1.t3	word	When	G1161	Mat5:1.10		
 Mat5:1	Mat5:1.t4	word	Jesus	G3708			
 Mat5:1	Mat5:1.t5	word	saw	G3708			
-Mat5:1	Mat5:1.t6	word	the	G3588			Mat5:1.03+Mat5:1.07+Mat5:1.14
+Mat5:1	Mat5:1.t6	word	the	G3588	Mat5:1.03		
 Mat5:1	Mat5:1.t7	word	crowds,	G3793	Mat5:1.04		
 Mat5:1	Mat5:1.t8	word	He	G305	Mat5:1.11		
 Mat5:1	Mat5:1.t9	word	went	G305	Mat5:1.05		
 Mat5:1	Mat5:1.t10	word	up	G305	Mat5:1.05		
 Mat5:1	Mat5:1.t11	word	on	G1519	Mat5:1.06		
-Mat5:1	Mat5:1.t12	word	the	G3588			Mat5:1.03+Mat5:1.07+Mat5:1.14
+Mat5:1	Mat5:1.t12	word	the	G3588	Mat5:1.07		
 Mat5:1	Mat5:1.t13	word	mountain	G3735	Mat5:1.08		
 Mat5:1	Mat5:1.t14	word	and	G2532	Mat5:1.09		
 Mat5:1	Mat5:1.t15	word	sat	G2523	Mat5:1.10		
@@ -32,7 +32,7 @@ Mat5:3	Mat5:3.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../psalms/1.htm
 Mat5:3	Mat5:3.t3	Paragraph Start					
 Mat5:3	Mat5:3.t4	word	“Blessed	G3107	Mat5:3.01		
 Mat5:3	Mat5:3.t5	word	[are]	G3107	None		
-Mat5:3	Mat5:3.t6	word	the	G3588			Mat5:3.02+Mat5:3.04+Mat5:3.09+Mat5:3.11
+Mat5:3	Mat5:3.t6	word	the	G3588	Mat5:3.02		
 Mat5:3	Mat5:3.t7	word	poor	G4434	Mat5:3.03		
 Mat5:3	Mat5:3.t8	word	in	G3588	Mat5:3.04		
 Mat5:3	Mat5:3.t9	word	spirit,	G4151	Mat5:3.05		
@@ -40,7 +40,7 @@ Mat5:3	Mat5:3.t10	Paragraph Start
 Mat5:3	Mat5:3.t11	word	for	G3754	Mat5:3.06		
 Mat5:3	Mat5:3.t12	word	theirs	G846	Mat5:3.07		
 Mat5:3	Mat5:3.t13	word	is	G1510	Mat5:3.08		
-Mat5:3	Mat5:3.t14	word	the	G3588			Mat5:3.02+Mat5:3.04+Mat5:3.09+Mat5:3.11
+Mat5:3	Mat5:3.t14	word	the	G3588	Mat5:3.09		
 Mat5:3	Mat5:3.t15	word	kingdom	G932	Mat5:3.10		
 Mat5:3	Mat5:3.t16	word	of	G3588	Mat5:3.11		
 Mat5:3	Mat5:3.t17	word	heaven.	G3772	Mat5:3.12		
@@ -59,14 +59,14 @@ Mat5:4	Mat5:4.t12	word	comforted.	G3870	Mat5:4.06
 Mat5:5	Mat5:5.t1	Paragraph Start					
 Mat5:5	Mat5:5.t2	word	Blessed	G3107	Mat5:5.01		
 Mat5:5	Mat5:5.t3	word	[are]	G3107	None		
-Mat5:5	Mat5:5.t4	word	the	G3588			Mat5:5.02+Mat5:5.07
+Mat5:5	Mat5:5.t4	word	the	G3588	Mat5:5.02		
 Mat5:5	Mat5:5.t5	word	meek,	G4239	Mat5:5.03		
 Mat5:5	Mat5:5.t6	Paragraph Start					
 Mat5:5	Mat5:5.t7	word	for	G3754	Mat5:5.04		
 Mat5:5	Mat5:5.t8	word	they	G846	Mat5:5.05		
 Mat5:5	Mat5:5.t9	word	will	G2816	Mat5:5.06		
 Mat5:5	Mat5:5.t10	word	inherit	G2816	Mat5:5.06		
-Mat5:5	Mat5:5.t11	word	the	G3588			Mat5:5.02+Mat5:5.07
+Mat5:5	Mat5:5.t11	word	the	G3588	Mat5:5.07		
 Mat5:5	Mat5:5.t12	word	earth.	G1093	Mat5:5.08		
 Mat5:5	Mat5:5.t13	Footnotes	Or <i>Blessed are those who exercise strength under control, for they will inherit the land</i>; see Psalm 37:11.				
 Mat5:6	Mat5:6.t1	Paragraph Start					
@@ -88,7 +88,7 @@ Mat5:6	Mat5:6.t16	word	filled.	G5526	Mat5:6.10
 Mat5:7	Mat5:7.t1	Paragraph Start					
 Mat5:7	Mat5:7.t2	word	Blessed	G3107	Mat5:7.01		
 Mat5:7	Mat5:7.t3	word	[are]	G3107	None		
-Mat5:7	Mat5:7.t4	word	the	G3588			Mat5:7.02
+Mat5:7	Mat5:7.t4	word	the	G3588	Mat5:7.02		
 Mat5:7	Mat5:7.t5	word	merciful,	G1655	Mat5:7.03		
 Mat5:7	Mat5:7.t6	Paragraph Start					
 Mat5:7	Mat5:7.t7	word	for	G3754	Mat5:7.04		
@@ -100,7 +100,7 @@ Mat5:7	Mat5:7.t12	word	mercy.	G1653	Mat5:7.06
 Mat5:8	Mat5:8.t1	Paragraph Start					
 Mat5:8	Mat5:8.t2	word	Blessed	G3107	Mat5:8.01		
 Mat5:8	Mat5:8.t3	word	[are]	G3107	None		
-Mat5:8	Mat5:8.t4	word	the	G3588			Mat5:8.02+Mat5:8.04+Mat5:8.08
+Mat5:8	Mat5:8.t4	word	the	G3588	Mat5:8.02		
 Mat5:8	Mat5:8.t5	word	pure	G2513	Mat5:8.03		
 Mat5:8	Mat5:8.t6	word	in	G2588	Mat5:8.05		
 Mat5:8	Mat5:8.t7	word	heart,	G2588	Mat5:8.05		
@@ -113,7 +113,7 @@ Mat5:8	Mat5:8.t13	word	God.	G2316	Mat5:8.09
 Mat5:9	Mat5:9.t1	Paragraph Start					
 Mat5:9	Mat5:9.t2	word	Blessed	G3107	Mat5:9.01		
 Mat5:9	Mat5:9.t3	word	[are]	G3107	None		
-Mat5:9	Mat5:9.t4	word	the	G3588			Mat5:9.02
+Mat5:9	Mat5:9.t4	word	the	G3588	Mat5:9.02		
 Mat5:9	Mat5:9.t5	word	peacemakers,	G1518	Mat5:9.03		
 Mat5:9	Mat5:9.t6	Paragraph Start					
 Mat5:9	Mat5:9.t7	word	for	G3754	Mat5:9.04		
@@ -138,7 +138,7 @@ Mat5:10	Mat5:10.t11	Paragraph Start
 Mat5:10	Mat5:10.t12	word	for	G3754	Mat5:10.06		
 Mat5:10	Mat5:10.t13	word	theirs	G846	Mat5:10.07		
 Mat5:10	Mat5:10.t14	word	is	G1510	Mat5:10.08		
-Mat5:10	Mat5:10.t15	word	the	G3588			Mat5:10.02+Mat5:10.09+Mat5:10.11
+Mat5:10	Mat5:10.t15	word	the	G3588	Mat5:10.09		
 Mat5:10	Mat5:10.t16	word	kingdom	G932	Mat5:10.10		
 Mat5:10	Mat5:10.t17	word	of	G3588	Mat5:10.11		
 Mat5:10	Mat5:10.t18	word	heaven.	G3772	Mat5:10.12		
@@ -183,7 +183,7 @@ Mat5:12	Mat5:12.t15	word	same	G3779	Mat5:12.12
 Mat5:12	Mat5:12.t16	word	way	G3779	Mat5:12.12		
 Mat5:12	Mat5:12.t17	word	they	G1377	Mat5:12.14		
 Mat5:12	Mat5:12.t18	word	persecuted	G1377	Mat5:12.14		
-Mat5:12	Mat5:12.t19	word	the	G3588			Mat5:12.05+Mat5:12.10+Mat5:12.15+Mat5:12.17
+Mat5:12	Mat5:12.t19	word	the	G3588	Mat5:12.15		
 Mat5:12	Mat5:12.t20	word	prophets	G4396	Mat5:12.16		
 Mat5:12	Mat5:12.t21	word	before	G4253	Mat5:12.18		
 Mat5:12	Mat5:12.t22	word	you.	G4771	Mat5:12.19		
@@ -192,14 +192,14 @@ Mat5:13	Mat5:13.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../mark/9.htm
 Mat5:13	Mat5:13.t3	Paragraph Start					
 Mat5:13	Mat5:13.t4	word	You	G4771	Mat5:13.01		
 Mat5:13	Mat5:13.t5	word	are	G1510	Mat5:13.02		
-Mat5:13	Mat5:13.t6	word	the	G3588			Mat5:13.03+Mat5:13.05+Mat5:13.09+Mat5:13.26
+Mat5:13	Mat5:13.t6	word	the	G3588	Mat5:13.03		
 Mat5:13	Mat5:13.t7	word	salt	G217	Mat5:13.04		
 Mat5:13	Mat5:13.t8	word	of	G3588	Mat5:13.05		
-Mat5:13	Mat5:13.t9	word	the	G3588			Mat5:13.03+Mat5:13.05+Mat5:13.09+Mat5:13.26
+Mat5:13	Mat5:13.t9	word	the	G3588	Mat5:13.05		
 Mat5:13	Mat5:13.t10	word	earth.	G1093	Mat5:13.06		
 Mat5:13	Mat5:13.t11	word	But	G1161	Mat5:13.08		
 Mat5:13	Mat5:13.t12	word	if	G1437	Mat5:13.07		
-Mat5:13	Mat5:13.t13	word	the	G3588			Mat5:13.03+Mat5:13.05+Mat5:13.09+Mat5:13.26
+Mat5:13	Mat5:13.t13	word	the	G3588	Mat5:13.09		
 Mat5:13	Mat5:13.t14	word	salt	G217	Mat5:13.10		
 Mat5:13	Mat5:13.t15	word	loses	G3471	Mat5:13.11		
 Mat5:13	Mat5:13.t16	word	its	G3471	Mat5:13.11		
@@ -230,10 +230,10 @@ Mat5:13	Mat5:13.t40	word	men.	G444	Mat5:13.27
 Mat5:14	Mat5:14.t1	Paragraph Start					
 Mat5:14	Mat5:14.t2	word	You	G4771	Mat5:14.01		
 Mat5:14	Mat5:14.t3	word	are	G1510	Mat5:14.02		
-Mat5:14	Mat5:14.t4	word	the	G3588			Mat5:14.03+Mat5:14.05
+Mat5:14	Mat5:14.t4	word	the	G3588	Mat5:14.03		
 Mat5:14	Mat5:14.t5	word	light	G5457	Mat5:14.04		
 Mat5:14	Mat5:14.t6	word	of	G3588	Mat5:14.05		
-Mat5:14	Mat5:14.t7	word	the	G3588			Mat5:14.03+Mat5:14.05
+Mat5:14	Mat5:14.t7	word	the	G3588	Mat5:14.05		
 Mat5:14	Mat5:14.t8	word	world.	G2889	Mat5:14.06		
 Mat5:14	Mat5:14.t9	word	A	G4172			Mat5:14.03+Mat5:14.05
 Mat5:14	Mat5:14.t10	word	city	G4172	Mat5:14.09		
@@ -270,7 +270,7 @@ Mat5:15	Mat5:15.t23	word	light	G2989	Mat5:15.15
 Mat5:15	Mat5:15.t24	word	to	G3956	Mat5:15.16		
 Mat5:15	Mat5:15.t25	word	everyone	G3956	Mat5:15.16		
 Mat5:15	Mat5:15.t26	word	in	G1722	Mat5:15.18		
-Mat5:15	Mat5:15.t27	word	the	G3588			Mat5:15.08+Mat5:15.12+Mat5:15.17+Mat5:15.19
+Mat5:15	Mat5:15.t27	word	the	G3588	Mat5:15.19		
 Mat5:15	Mat5:15.t28	word	house.	G3614	Mat5:15.20		
 Mat5:16	Mat5:16.t1	word	In	G3779	Mat5:16.01		
 Mat5:16	Mat5:16.t2	word	the	G3779			Mat5:16.03+Mat5:16.07+Mat5:16.12+Mat5:16.17+Mat5:16.20+Mat5:16.22
@@ -306,10 +306,10 @@ Mat5:17	Mat5:17.t8	word	have	G2064	Mat5:17.04
 Mat5:17	Mat5:17.t9	word	come	G2064	Mat5:17.04		
 Mat5:17	Mat5:17.t10	word	to	G2647	Mat5:17.05		
 Mat5:17	Mat5:17.t11	word	abolish	G2647	Mat5:17.05		
-Mat5:17	Mat5:17.t12	word	the	G3588			Mat5:17.06+Mat5:17.09
+Mat5:17	Mat5:17.t12	word	the	G3588	Mat5:17.06		
 Mat5:17	Mat5:17.t13	word	Law	G3551	Mat5:17.07		
 Mat5:17	Mat5:17.t14	word	or	G2228	Mat5:17.08		
-Mat5:17	Mat5:17.t15	word	the	G3588			Mat5:17.06+Mat5:17.09
+Mat5:17	Mat5:17.t15	word	the	G3588	Mat5:17.09		
 Mat5:17	Mat5:17.t16	word	Prophets.	G4396	Mat5:17.10		
 Mat5:17	Mat5:17.t17	word	I	G2064	Mat5:17.12		
 Mat5:17	Mat5:17.t18	word	have	G2064	Mat5:17.12		
@@ -346,7 +346,7 @@ Mat5:18	Mat5:18.t21	word	pen,	G2762	Mat5:18.17
 Mat5:18	Mat5:18.t22	word	will	G3928	Mat5:18.07		
 Mat5:18	Mat5:18.t23	word	disappear	G3928	Mat5:18.07		
 Mat5:18	Mat5:18.t24	word	from	G575	Mat5:18.21		
-Mat5:18	Mat5:18.t25	word	the	G3588			Mat5:18.08+Mat5:18.11+Mat5:18.22
+Mat5:18	Mat5:18.t25	word	the	G3588	Mat5:18.22		
 Mat5:18	Mat5:18.t26	word	Law	G3551	Mat5:18.23		
 Mat5:18	Mat5:18.t27	word	until	G2193	Mat5:18.24		
 Mat5:18	Mat5:18.t28	word	everything	G3956	Mat5:18.26		
@@ -359,7 +359,7 @@ Mat5:19	Mat5:19.t4	word	whoever	G3739	Mat5:19.01
 Mat5:19	Mat5:19.t5	word	breaks	G3089	Mat5:19.04		
 Mat5:19	Mat5:19.t6	word	one	G1520	Mat5:19.05		
 Mat5:19	Mat5:19.t7	word	of	G3588	Mat5:19.08		
-Mat5:19	Mat5:19.t8	word	the	G3588			Mat5:19.06+Mat5:19.09+Mat5:19.14+Mat5:19.19+Mat5:19.21+Mat5:19.33+Mat5:19.35
+Mat5:19	Mat5:19.t8	word	the	G3588	Mat5:19.09		
 Mat5:19	Mat5:19.t9	word	least	G1646	Mat5:19.10		
 Mat5:19	Mat5:19.t10	word	of	G3778	Mat5:19.08		
 Mat5:19	Mat5:19.t11	word	these	G3778	Mat5:19.08		
@@ -375,7 +375,7 @@ Mat5:19	Mat5:19.t20	word	be	G2564	Mat5:19.31
 Mat5:19	Mat5:19.t21	word	called	G2564	Mat5:19.31		
 Mat5:19	Mat5:19.t22	word	least	G1646	Mat5:19.16		
 Mat5:19	Mat5:19.t23	word	in	G1722	Mat5:19.18		
-Mat5:19	Mat5:19.t24	word	the	G3588			Mat5:19.06+Mat5:19.09+Mat5:19.14+Mat5:19.19+Mat5:19.21+Mat5:19.33+Mat5:19.35
+Mat5:19	Mat5:19.t24	word	the	G3588	Mat5:19.19		
 Mat5:19	Mat5:19.t25	word	kingdom	G932	Mat5:19.20		
 Mat5:19	Mat5:19.t26	word	of	G3588	Mat5:19.21		
 Mat5:19	Mat5:19.t27	word	heaven;	G3772	Mat5:19.22		
@@ -390,7 +390,7 @@ Mat5:19	Mat5:19.t35	word	be	G2564	Mat5:19.31
 Mat5:19	Mat5:19.t36	word	called	G2564	Mat5:19.31		
 Mat5:19	Mat5:19.t37	word	great	G3173	Mat5:19.30		
 Mat5:19	Mat5:19.t38	word	in	G1722	Mat5:19.32		
-Mat5:19	Mat5:19.t39	word	the	G3588			Mat5:19.06+Mat5:19.09+Mat5:19.14+Mat5:19.19+Mat5:19.21+Mat5:19.33+Mat5:19.35
+Mat5:19	Mat5:19.t39	word	the	G3588	Mat5:19.33		
 Mat5:19	Mat5:19.t40	word	kingdom	G932	Mat5:19.34		
 Mat5:19	Mat5:19.t41	word	of	G3588	Mat5:19.35		
 Mat5:19	Mat5:19.t42	word	heaven.	G3772	Mat5:19.36		
@@ -405,7 +405,7 @@ Mat5:20	Mat5:20.t8	word	righteousness	G1343	Mat5:20.10
 Mat5:20	Mat5:20.t9	word	exceeds	G4052	Mat5:20.07		
 Mat5:20	Mat5:20.t10	word	[that]	G3588	None		
 Mat5:20	Mat5:20.t11	word	of	G3588	Mat5:20.12		
-Mat5:20	Mat5:20.t12	word	the	G3588			Mat5:20.09+Mat5:20.12+Mat5:20.20+Mat5:20.22
+Mat5:20	Mat5:20.t12	word	the	G3588	Mat5:20.12		
 Mat5:20	Mat5:20.t13	word	scribes	G1122	Mat5:20.13		
 Mat5:20	Mat5:20.t14	word	and	G2532	Mat5:20.14		
 Mat5:20	Mat5:20.t15	word	Pharisees,	G5330	Mat5:20.15		
@@ -413,7 +413,7 @@ Mat5:20	Mat5:20.t16	word	you	G1525	Mat5:20.18
 Mat5:20	Mat5:20.t17	word	will	G1525	Mat5:20.18		
 Mat5:20	Mat5:20.t18	word	never	G1525	Mat5:20.18		
 Mat5:20	Mat5:20.t19	word	enter	G1525	Mat5:20.18		
-Mat5:20	Mat5:20.t20	word	the	G3588			Mat5:20.09+Mat5:20.12+Mat5:20.20+Mat5:20.22
+Mat5:20	Mat5:20.t20	word	the	G3588	Mat5:20.20		
 Mat5:20	Mat5:20.t21	word	kingdom	G932	Mat5:20.21		
 Mat5:20	Mat5:20.t22	word	of	G3588	Mat5:20.22		
 Mat5:20	Mat5:20.t23	word	heaven.	G3772	Mat5:20.23		
@@ -428,7 +428,7 @@ Mat5:21	Mat5:21.t8	word	it	G2046	Mat5:21.03
 Mat5:21	Mat5:21.t9	word	was	G2046	Mat5:21.03		
 Mat5:21	Mat5:21.t10	word	said	G2046	Mat5:21.03		
 Mat5:21	Mat5:21.t11	word	to	G3588	Mat5:21.04		
-Mat5:21	Mat5:21.t12	word	the	G3588			Mat5:21.04+Mat5:21.14
+Mat5:21	Mat5:21.t12	word	the	G3588	Mat5:21.04		
 Mat5:21	Mat5:21.t13	word	ancients,	G744	Mat5:21.05		
 Mat5:21	Mat5:21.t14	word	‘Do	G5407	Mat5:21.07		
 Mat5:21	Mat5:21.t15	word	not	G5407	Mat5:21.07		
@@ -474,7 +474,7 @@ Mat5:22	Mat5:22.t28	word	will	G1510	Mat5:22.26
 Mat5:22	Mat5:22.t29	word	be	G1510	Mat5:22.26		
 Mat5:22	Mat5:22.t30	word	subject	G1777	Mat5:22.34		
 Mat5:22	Mat5:22.t31	word	to	G3588	Mat5:22.36		
-Mat5:22	Mat5:22.t32	word	the	G3588			Mat5:22.07+Mat5:22.09+Mat5:22.15+Mat5:22.21+Mat5:22.27+Mat5:22.37+Mat5:22.39
+Mat5:22	Mat5:22.t32	word	the	G3588	Mat5:22.27		
 Mat5:22	Mat5:22.t33	word	Sanhedrin.	G4892	Mat5:22.28		
 Mat5:22	Mat5:22.t34	Footnotes	Or <i>the Council</i>				
 Mat5:22	Mat5:22.t35	word	But	G1161	Mat5:22.30		
@@ -487,7 +487,7 @@ Mat5:22	Mat5:22.t41	word	will	G1510	Mat5:22.35
 Mat5:22	Mat5:22.t42	word	be	G1510	Mat5:22.35		
 Mat5:22	Mat5:22.t43	word	subject	G1777	Mat5:22.25		
 Mat5:22	Mat5:22.t44	word	to	G1519	Mat5:22.36		
-Mat5:22	Mat5:22.t45	word	the	G3588			Mat5:22.07+Mat5:22.09+Mat5:22.15+Mat5:22.21+Mat5:22.27+Mat5:22.37+Mat5:22.39
+Mat5:22	Mat5:22.t45	word	the	G3588	Mat5:22.39		
 Mat5:22	Mat5:22.t46	word	fire	G4442	Mat5:22.40		
 Mat5:22	Mat5:22.t47	word	of	G1067	Mat5:22.40		
 Mat5:22	Mat5:22.t48	word	hell.	G1067	Mat5:22.38		
@@ -501,7 +501,7 @@ Mat5:23	Mat5:23.t6	word	offering	G4374	Mat5:23.03
 Mat5:23	Mat5:23.t7	word	your	G4771	Mat5:23.06		
 Mat5:23	Mat5:23.t8	word	gift	G1435	Mat5:23.05		
 Mat5:23	Mat5:23.t9	word	at	G1909	Mat5:23.07		
-Mat5:23	Mat5:23.t10	word	the	G3588			Mat5:23.04+Mat5:23.08+Mat5:23.13
+Mat5:23	Mat5:23.t10	word	the	G3588	Mat5:23.08		
 Mat5:23	Mat5:23.t11	word	altar	G2379	Mat5:23.09		
 Mat5:23	Mat5:23.t12	word	and	G2546	Mat5:23.10		
 Mat5:23	Mat5:23.t13	word	there	G2546	Mat5:23.10		
@@ -518,7 +518,7 @@ Mat5:24	Mat5:24.t2	word	your	G4771	Mat5:24.05
 Mat5:24	Mat5:24.t3	word	gift	G1435	Mat5:24.04		
 Mat5:24	Mat5:24.t4	word	there	G1563	Mat5:24.02		
 Mat5:24	Mat5:24.t5	word	before	G1715	Mat5:24.06		
-Mat5:24	Mat5:24.t6	word	the	G3588			Mat5:24.03+Mat5:24.07+Mat5:24.13+Mat5:24.20
+Mat5:24	Mat5:24.t6	word	the	G3588	Mat5:24.07		
 Mat5:24	Mat5:24.t7	word	altar.	G2379	Mat5:24.08		
 Mat5:24	Mat5:24.t8	word	First	G4412	Mat5:24.11		
 Mat5:24	Mat5:24.t9	word	go	G5217	Mat5:24.10		
@@ -545,7 +545,7 @@ Mat5:25	Mat5:25.t8	word	you	G1510	Mat5:25.09
 Mat5:25	Mat5:25.t9	word	are	G1510	Mat5:25.09		
 Mat5:25	Mat5:25.t10	word	still	G1510	Mat5:25.09		
 Mat5:25	Mat5:25.t11	word	on	G1722	Mat5:25.12		
-Mat5:25	Mat5:25.t12	word	the	G3588			Mat5:25.03+Mat5:25.13+Mat5:25.18+Mat5:25.20+Mat5:25.23+Mat5:25.27
+Mat5:25	Mat5:25.t12	word	the	G3588	Mat5:25.13		
 Mat5:25	Mat5:25.t13	word	way	G3598	Mat5:25.14		
 Mat5:25	Mat5:25.t14	word	[to	G3598	None		
 Mat5:25	Mat5:25.t15	word	court].	G3598	None		
@@ -556,17 +556,17 @@ Mat5:25	Mat5:25.t19	word	hand	G3860	Mat5:25.26
 Mat5:25	Mat5:25.t20	word	you	G3860	Mat5:25.26		
 Mat5:25	Mat5:25.t21	word	over	G3860	Mat5:25.26		
 Mat5:25	Mat5:25.t22	word	to	G3588	Mat5:25.20		
-Mat5:25	Mat5:25.t23	word	the	G3588			Mat5:25.03+Mat5:25.13+Mat5:25.18+Mat5:25.20+Mat5:25.23+Mat5:25.27
+Mat5:25	Mat5:25.t23	word	the	G3588	Mat5:25.20		
 Mat5:25	Mat5:25.t24	word	judge,	G2923	Mat5:25.21		
 Mat5:25	Mat5:25.t25	word	and	G2532	Mat5:25.22		
-Mat5:25	Mat5:25.t26	word	the	G3588			Mat5:25.03+Mat5:25.13+Mat5:25.18+Mat5:25.20+Mat5:25.23+Mat5:25.27
+Mat5:25	Mat5:25.t26	word	the	G3588	Mat5:25.23		
 Mat5:25	Mat5:25.t27	word	judge	G2923	Mat5:25.24		
 Mat5:25	Mat5:25.t28	word	[may	G2923	None		
 Mat5:25	Mat5:25.t29	word	hand	G2923	Mat5:25.24		
 Mat5:25	Mat5:25.t30	word	you	G2923	Mat5:25.25		
 Mat5:25	Mat5:25.t31	word	over]	G2923	None		
 Mat5:25	Mat5:25.t32	word	to	G3588	Mat5:25.27		
-Mat5:25	Mat5:25.t33	word	the	G3588			Mat5:25.03+Mat5:25.13+Mat5:25.18+Mat5:25.20+Mat5:25.23+Mat5:25.27
+Mat5:25	Mat5:25.t33	word	the	G3588	Mat5:25.27		
 Mat5:25	Mat5:25.t34	word	officer,	G5257	Mat5:25.28		
 Mat5:25	Mat5:25.t35	word	and	G2532	Mat5:25.29		
 Mat5:25	Mat5:25.t36	word	you	G906	Mat5:25.25		
@@ -588,7 +588,7 @@ Mat5:26	Mat5:26.t10	word	until	G2193	Mat5:26.08
 Mat5:26	Mat5:26.t11	word	you	G591	Mat5:26.10		
 Mat5:26	Mat5:26.t12	word	have	G591	Mat5:26.10		
 Mat5:26	Mat5:26.t13	word	paid	G591	Mat5:26.10		
-Mat5:26	Mat5:26.t14	word	the	G3588			Mat5:26.11
+Mat5:26	Mat5:26.t14	word	the	G3588	Mat5:26.11		
 Mat5:26	Mat5:26.t15	word	last	G2078	Mat5:26.12		
 Mat5:26	Mat5:26.t16	word	penny.	G2835	Mat5:26.13		
 Mat5:26	Mat5:26.t17	Footnotes	Greek <i>kodrant&#275;n</i>; that is, a Roman copper coin worth about 1/64 of a denarius				
@@ -766,7 +766,7 @@ Mat5:33	Mat5:33.t9	word	it	G2046	Mat5:33.04
 Mat5:33	Mat5:33.t10	word	was	G2046	Mat5:33.04		
 Mat5:33	Mat5:33.t11	word	said	G2046	Mat5:33.04		
 Mat5:33	Mat5:33.t12	word	to	G3588	Mat5:33.05		
-Mat5:33	Mat5:33.t13	word	the	G3588			Mat5:33.05+Mat5:33.11+Mat5:33.13
+Mat5:33	Mat5:33.t13	word	the	G3588	Mat5:33.05		
 Mat5:33	Mat5:33.t14	word	ancients,	G744	Mat5:33.06		
 Mat5:33	Mat5:33.t15	word	‘Do	G1964	Mat5:33.08		
 Mat5:33	Mat5:33.t16	word	not	G1964	Mat5:33.08		
@@ -778,7 +778,7 @@ Mat5:33	Mat5:33.t21	word	fulfill	G591	Mat5:33.09
 Mat5:33	Mat5:33.t22	word	your	G4771	Mat5:33.15		
 Mat5:33	Mat5:33.t23	word	vows	G3727	Mat5:33.14		
 Mat5:33	Mat5:33.t24	word	to	G3588	Mat5:33.11		
-Mat5:33	Mat5:33.t25	word	the	G3588			Mat5:33.05+Mat5:33.11+Mat5:33.13
+Mat5:33	Mat5:33.t25	word	the	G3588	Mat5:33.11		
 Mat5:33	Mat5:33.t26	word	Lord.’	G2962	Mat5:33.12		
 Mat5:33	Mat5:33.t27	Footnotes	Numbers 30:2				
 Mat5:34	Mat5:34.t1	word	But	G1161	Mat5:34.02		
@@ -800,7 +800,7 @@ Mat5:34	Mat5:34.t16	word	God’s	G2316	Mat5:34.16
 Mat5:34	Mat5:34.t17	word	throne;	G2362	Mat5:34.13		
 Mat5:35	Mat5:35.t1	word	[or]	G3383	None		
 Mat5:35	Mat5:35.t2	word	by	G1722	Mat5:35.02		
-Mat5:35	Mat5:35.t3	word	the	G3588			Mat5:35.03+Mat5:35.08+Mat5:35.17
+Mat5:35	Mat5:35.t3	word	the	G3588	Mat5:35.03		
 Mat5:35	Mat5:35.t4	word	earth,	G1093	Mat5:35.04		
 Mat5:35	Mat5:35.t5	word	for	G3754	Mat5:35.05		
 Mat5:35	Mat5:35.t6	word	it	G1510	Mat5:35.07		
@@ -816,7 +816,7 @@ Mat5:35	Mat5:35.t15	word	is	G1510	Mat5:35.16
 Mat5:35	Mat5:35.t16	word	[the]	G4172	None		
 Mat5:35	Mat5:35.t17	word	city	G4172	Mat5:35.15		
 Mat5:35	Mat5:35.t18	word	of	G3588	Mat5:35.17		
-Mat5:35	Mat5:35.t19	word	the	G3588			Mat5:35.03+Mat5:35.08+Mat5:35.17
+Mat5:35	Mat5:35.t19	word	the	G3588	Mat5:35.17		
 Mat5:35	Mat5:35.t20	word	great	G3173	Mat5:35.18		
 Mat5:35	Mat5:35.t21	word	King.	G935	Mat5:35.19		
 Mat5:36	Mat5:36.t1	word	Nor	G3383	Mat5:36.01		
@@ -850,7 +850,7 @@ Mat5:37	Mat5:37.t11	word	Anything	G3588	Mat5:37.10
 Mat5:37	Mat5:37.t12	word	more	G4053	Mat5:37.12		
 Mat5:37	Mat5:37.t13	word	comes	G1510	Mat5:37.17		
 Mat5:37	Mat5:37.t14	word	from	G1537	Mat5:37.14		
-Mat5:37	Mat5:37.t15	word	the	G3588			Mat5:37.03+Mat5:37.10+Mat5:37.15
+Mat5:37	Mat5:37.t15	word	the	G3588	Mat5:37.15		
 Mat5:37	Mat5:37.t16	word	evil	G4190	Mat5:37.16		
 Mat5:37	Mat5:37.t17	word	[one].	G4190	None		
 Mat5:37	Mat5:37.t18	Footnotes	Or <i>from evil</i>				
@@ -893,7 +893,7 @@ Mat5:39	Mat5:39.t18	word	cheek,	G4600	Mat5:39.16
 Mat5:39	Mat5:39.t19	word	turn	G4762	Mat5:39.18		
 Mat5:39	Mat5:39.t20	word	to	G846	Mat5:39.19		
 Mat5:39	Mat5:39.t21	word	him	G846	Mat5:39.19		
-Mat5:39	Mat5:39.t22	word	the	G3588			Mat5:39.07+Mat5:39.14+Mat5:39.21
+Mat5:39	Mat5:39.t22	word	the	G3588	Mat5:39.21		
 Mat5:39	Mat5:39.t23	word	other	G243	Mat5:39.22		
 Mat5:39	Mat5:39.t24	word	also;	G2532	Mat5:39.20		
 Mat5:40	Mat5:40.t1	word	if	G3588	Mat5:40.02		
@@ -931,7 +931,7 @@ Mat5:41	Mat5:41.t15	word	[miles].	G1417	None
 Mat5:41	Mat5:41.t16	Footnotes	Literally <i>go with him two.</i>				
 Mat5:42	Mat5:42.t1	word	Give	G1325	Mat5:42.04		
 Mat5:42	Mat5:42.t2	word	to	G3588	Mat5:42.01		
-Mat5:42	Mat5:42.t3	word	the	G3588			Mat5:42.01+Mat5:42.06
+Mat5:42	Mat5:42.t3	word	the	G3588	Mat5:42.01		
 Mat5:42	Mat5:42.t4	word	[one]	G3588	None		
 Mat5:42	Mat5:42.t5	word	who	G154	Mat5:42.02		
 Mat5:42	Mat5:42.t6	word	asks	G154	Mat5:42.02		
@@ -942,7 +942,7 @@ Mat5:42	Mat5:42.t10	word	not	G654	Mat5:42.11
 Mat5:42	Mat5:42.t11	word	turn	G654	Mat5:42.12		
 Mat5:42	Mat5:42.t12	word	away	G654	Mat5:42.12		
 Mat5:42	Mat5:42.t13	word	from	G654	Mat5:42.12		
-Mat5:42	Mat5:42.t14	word	the	G3588			Mat5:42.01+Mat5:42.06
+Mat5:42	Mat5:42.t14	word	the	G3588	Mat5:42.06		
 Mat5:42	Mat5:42.t15	word	[one]	G3588	None		
 Mat5:42	Mat5:42.t16	word	who	G2309	Mat5:42.07		
 Mat5:42	Mat5:42.t17	word	wants	G2309	Mat5:42.07		
@@ -1030,7 +1030,7 @@ Mat5:46	Mat5:46.t15	word	even	G2532	Mat5:46.11
 Mat5:46	Mat5:46.t16	word	tax	G5057	Mat5:46.13		
 Mat5:46	Mat5:46.t17	word	collectors	G5057	Mat5:46.13		
 Mat5:46	Mat5:46.t18	word	do	G4160	Mat5:46.16		
-Mat5:46	Mat5:46.t19	word	the	G3588			Mat5:46.04+Mat5:46.12+Mat5:46.14
+Mat5:46	Mat5:46.t19	word	the	G3588	Mat5:46.14		
 Mat5:46	Mat5:46.t20	word	same?	G846	Mat5:46.15		
 Mat5:47	Mat5:47.t1	word	And	G2532	Mat5:47.01		
 Mat5:47	Mat5:47.t2	word	if	G1437	Mat5:47.02		
@@ -1051,7 +1051,7 @@ Mat5:47	Mat5:47.t16	word	not	G3780	Mat5:47.11
 Mat5:47	Mat5:47.t17	word	even	G2532	Mat5:47.12		
 Mat5:47	Mat5:47.t18	word	Gentiles	G1482	Mat5:47.14		
 Mat5:47	Mat5:47.t19	word	do	G4160	Mat5:47.17		
-Mat5:47	Mat5:47.t20	word	the	G3588			Mat5:47.04+Mat5:47.13+Mat5:47.15
+Mat5:47	Mat5:47.t20	word	the	G3588	Mat5:47.15		
 Mat5:47	Mat5:47.t21	word	same?	G846	Mat5:47.16		
 Mat5:48	Mat5:48.t1	Paragraph Start					
 Mat5:48	Mat5:48.t2	word	Be	G1510	Mat5:48.01		

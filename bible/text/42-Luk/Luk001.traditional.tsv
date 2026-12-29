@@ -33,7 +33,7 @@ Luk1:2	Luk1:2.t12	word	eyewitnesses	G845	Luk1:2.07
 Luk1:2	Luk1:2.t13	word	and	G2532	Luk1:2.08		
 Luk1:2	Luk1:2.t14	word	servants	G5257	Luk1:2.09		
 Luk1:2	Luk1:2.t15	word	of	G3588	Luk1:2.11		
-Luk1:2	Luk1:2.t16	word	the	G3588			Luk1:2.04+Luk1:2.11
+Luk1:2	Luk1:2.t16	word	the	G3588	Luk1:2.11		
 Luk1:2	Luk1:2.t17	word	word.	G3056	Luk1:2.12		
 Luk1:3	Luk1:3.t1	word	Therefore,	G3877	Luk1:3.03		
 Luk1:3	Luk1:3.t2	word	having	G3877	Luk1:3.03		
@@ -64,7 +64,7 @@ Luk1:4	Luk1:4.t2	word	that	G2443	Luk1:4.01
 Luk1:4	Luk1:4.t3	word	you	G1921	Luk1:4.02		
 Luk1:4	Luk1:4.t4	word	may	G1921	Luk1:4.02		
 Luk1:4	Luk1:4.t5	word	know	G1921	Luk1:4.02		
-Luk1:4	Luk1:4.t6	word	the	G3588			Luk1:4.07
+Luk1:4	Luk1:4.t6	word	the	G3588	Luk1:4.07		
 Luk1:4	Luk1:4.t7	word	certainty	G803	Luk1:4.08		
 Luk1:4	Luk1:4.t8	word	of	G4012	Luk1:4.03		
 Luk1:4	Luk1:4.t9	word	[the]	G3056	None		
@@ -76,7 +76,7 @@ Luk1:4	Luk1:4.t14	word	taught.	G2727	Luk1:4.05
 Luk1:5	Luk1:5.t1	Heading	Gabriel Foretells John’s Birth				
 Luk1:5	Luk1:5.t2	Paragraph Start					
 Luk1:5	Luk1:5.t3	word	In	G1722	Luk1:5.02		
-Luk1:5	Luk1:5.t4	word	the	G3588			Luk1:5.03+Luk1:5.06+Luk1:5.08+Luk1:5.18+Luk1:5.22+Luk1:5.26
+Luk1:5	Luk1:5.t4	word	the	G3588	Luk1:5.03		
 Luk1:5	Luk1:5.t5	word	time	G2250	Luk1:5.04		
 Luk1:5	Luk1:5.t6	word	of	G2264	Luk1:5.21		
 Luk1:5	Luk1:5.t7	word	Herod	G2264	Luk1:5.05		
@@ -120,12 +120,12 @@ Luk1:6	Luk1:6.t11	word	walking	G4198	Luk1:6.08
 Luk1:6	Luk1:6.t12	word	blamelessly	G273	Luk1:6.17		
 Luk1:6	Luk1:6.t13	word	in	G1722	Luk1:6.09		
 Luk1:6	Luk1:6.t14	word	all	G3956	Luk1:6.10		
-Luk1:6	Luk1:6.t15	word	the	G3588			Luk1:6.06+Luk1:6.11+Luk1:6.15
+Luk1:6	Luk1:6.t15	word	the	G3588	Luk1:6.11		
 Luk1:6	Luk1:6.t16	word	commandments	G1785	Luk1:6.12		
 Luk1:6	Luk1:6.t17	word	and	G2532	Luk1:6.13		
 Luk1:6	Luk1:6.t18	word	decrees	G1345	Luk1:6.14		
 Luk1:6	Luk1:6.t19	word	of	G3588	Luk1:6.05		
-Luk1:6	Luk1:6.t20	word	the	G3588			Luk1:6.06+Luk1:6.11+Luk1:6.15
+Luk1:6	Luk1:6.t20	word	the	G3588	Luk1:6.15		
 Luk1:6	Luk1:6.t21	word	Lord.	G2962	Luk1:6.16		
 Luk1:7	Luk1:7.t1	word	But	G2532	Luk1:7.01		
 Luk1:7	Luk1:7.t2	word	they	G846	Luk1:7.04		
@@ -168,27 +168,27 @@ Luk1:9	Luk1:9.t4	word	by	G2975	Luk1:9.06
 Luk1:9	Luk1:9.t5	word	lot,	G2975	Luk1:9.06		
 Luk1:9	Luk1:9.t6	word	according	G2596	Luk1:9.01		
 Luk1:9	Luk1:9.t7	word	to	G2596	Luk1:9.01		
-Luk1:9	Luk1:9.t8	word	the	G3588			Luk1:9.02+Luk1:9.04+Luk1:9.07+Luk1:9.11+Luk1:9.13
+Luk1:9	Luk1:9.t8	word	the	G3588	Luk1:9.02		
 Luk1:9	Luk1:9.t9	word	custom	G1485	Luk1:9.03		
 Luk1:9	Luk1:9.t10	word	of	G3588	Luk1:9.04		
-Luk1:9	Luk1:9.t11	word	the	G3588			Luk1:9.02+Luk1:9.04+Luk1:9.07+Luk1:9.11+Luk1:9.13
+Luk1:9	Luk1:9.t11	word	the	G3588	Luk1:9.04		
 Luk1:9	Luk1:9.t12	word	priesthood,	G2405	Luk1:9.05		
 Luk1:9	Luk1:9.t13	word	to	G1525	Luk1:9.08		
 Luk1:9	Luk1:9.t14	word	enter	G1525	Luk1:9.09		
-Luk1:9	Luk1:9.t15	word	the	G3588			Luk1:9.02+Luk1:9.04+Luk1:9.07+Luk1:9.11+Luk1:9.13
+Luk1:9	Luk1:9.t15	word	the	G3588	Luk1:9.11		
 Luk1:9	Luk1:9.t16	word	temple	G3485	Luk1:9.12		
 Luk1:9	Luk1:9.t17	word	of	G3588	Luk1:9.13		
-Luk1:9	Luk1:9.t18	word	the	G3588			Luk1:9.02+Luk1:9.04+Luk1:9.07+Luk1:9.11+Luk1:9.13
+Luk1:9	Luk1:9.t18	word	the	G3588	Luk1:9.13		
 Luk1:9	Luk1:9.t19	word	Lord	G2962	Luk1:9.14		
 Luk1:9	Luk1:9.t20	word	[and]	G2370	None		
 Luk1:9	Luk1:9.t21	word	burn	G2370	Luk1:9.08		
 Luk1:9	Luk1:9.t22	word	incense.	G2370	Luk1:9.08		
 Luk1:10	Luk1:10.t1	word	And	G2532	Luk1:10.01		
 Luk1:10	Luk1:10.t2	word	at	G3588	Luk1:10.10		
-Luk1:10	Luk1:10.t3	word	the	G3588			Luk1:10.03+Luk1:10.06+Luk1:10.10+Luk1:10.12
+Luk1:10	Luk1:10.t3	word	the	G3588	Luk1:10.10		
 Luk1:10	Luk1:10.t4	word	hour	G5610	Luk1:10.11		
 Luk1:10	Luk1:10.t5	word	of	G3588	Luk1:10.12		
-Luk1:10	Luk1:10.t6	word	the	G3588			Luk1:10.03+Luk1:10.06+Luk1:10.10+Luk1:10.12
+Luk1:10	Luk1:10.t6	word	the	G3588	Luk1:10.12		
 Luk1:10	Luk1:10.t7	word	incense	G2368	Luk1:10.13		
 Luk1:10	Luk1:10.t8	word	offering,	G2368	Luk1:10.13		
 Luk1:10	Luk1:10.t9	word	the	G3588			Luk1:10.03+Luk1:10.06+Luk1:10.10+Luk1:10.12
@@ -214,7 +214,7 @@ Luk1:11	Luk1:11.t14	word	[the]	G1188	None
 Luk1:11	Luk1:11.t15	word	right	G1188	Luk1:11.08		
 Luk1:11	Luk1:11.t16	word	side	G1188	Luk1:11.08		
 Luk1:11	Luk1:11.t17	word	of	G3588	Luk1:11.09		
-Luk1:11	Luk1:11.t18	word	the	G3588			Luk1:11.09+Luk1:11.11
+Luk1:11	Luk1:11.t18	word	the	G3588	Luk1:11.09		
 Luk1:11	Luk1:11.t19	word	altar	G2379	Luk1:11.10		
 Luk1:11	Luk1:11.t20	word	of	G2368	Luk1:11.11		
 Luk1:11	Luk1:11.t21	word	incense.	G2368	Luk1:11.12		
@@ -231,7 +231,7 @@ Luk1:12	Luk1:12.t10	word	with	G5401	Luk1:12.06
 Luk1:12	Luk1:12.t11	word	fear.	G5401	Luk1:12.06		
 Luk1:13	Luk1:13.t1	Paragraph Start					
 Luk1:13	Luk1:13.t2	word	But	G1161	Luk1:13.02		
-Luk1:13	Luk1:13.t3	word	the	G3588			Luk1:13.05+Luk1:13.12+Luk1:13.16+Luk1:13.25
+Luk1:13	Luk1:13.t3	word	the	G3588	Luk1:13.05		
 Luk1:13	Luk1:13.t4	word	angel	G32	Luk1:13.06		
 Luk1:13	Luk1:13.t5	word	said	G2036	Luk1:13.01		
 Luk1:13	Luk1:13.t6	word	to	G4314	Luk1:13.03		
@@ -261,7 +261,7 @@ Luk1:13	Luk1:13.t29	word	are	G2564	Luk1:13.24
 Luk1:13	Luk1:13.t30	word	to	G2564	Luk1:13.24		
 Luk1:13	Luk1:13.t31	word	give	G2564	Luk1:13.24		
 Luk1:13	Luk1:13.t32	word	him	G846	Luk1:13.04		
-Luk1:13	Luk1:13.t33	word	the	G3588			Luk1:13.05+Luk1:13.12+Luk1:13.16+Luk1:13.25
+Luk1:13	Luk1:13.t33	word	the	G3588	Luk1:13.25		
 Luk1:13	Luk1:13.t34	word	name	G3686	Luk1:13.26		
 Luk1:13	Luk1:13.t35	word	John.	G2491	Luk1:13.28		
 Luk1:14	Luk1:14.t1	word	He	G1510	Luk1:14.02		
@@ -289,7 +289,7 @@ Luk1:15	Luk1:15.t6	word	in	G1799	Luk1:15.04
 Luk1:15	Luk1:15.t7	word	the	G1799			Luk1:15.05
 Luk1:15	Luk1:15.t8	word	sight	G1799	Luk1:15.04		
 Luk1:15	Luk1:15.t9	word	of	G3588	Luk1:15.15		
-Luk1:15	Luk1:15.t10	word	the	G3588			Luk1:15.05
+Luk1:15	Luk1:15.t10	word	the	G3588	Luk1:15.05		
 Luk1:15	Luk1:15.t11	word	Lord.	G2962	Luk1:15.06		
 Luk1:15	Luk1:15.t12	word	He	G4095	Luk1:15.13		
 Luk1:15	Luk1:15.t13	word	shall	G4095	Luk1:15.13		
@@ -315,7 +315,7 @@ Luk1:15	Luk1:15.t32	word	mother’s	G3384	Luk1:15.21
 Luk1:15	Luk1:15.t33	word	womb.	G2836	Luk1:15.20		
 Luk1:16	Luk1:16.t1	word	Many	G4183	Luk1:16.02		
 Luk1:16	Luk1:16.t2	word	of	G3588	Luk1:16.03		
-Luk1:16	Luk1:16.t3	word	the	G3588			Luk1:16.03+Luk1:16.09
+Luk1:16	Luk1:16.t3	word	the	G3588	Luk1:16.03		
 Luk1:16	Luk1:16.t4	word	sons	G5207	Luk1:16.04		
 Luk1:16	Luk1:16.t5	word	of	G2474	Luk1:16.05		
 Luk1:16	Luk1:16.t6	word	Israel	G2474	Luk1:16.05		
@@ -382,7 +382,7 @@ Luk1:18	Luk1:18.t7	word	of	G1097	Luk1:18.09
 Luk1:18	Luk1:18.t8	word	this?”	G3778	Luk1:18.10		
 Luk1:18	Luk1:18.t9	word	Zechariah	G2197	Luk1:18.03		
 Luk1:18	Luk1:18.t10	word	asked	G2036	Luk1:18.02		
-Luk1:18	Luk1:18.t11	word	the	G3588			Luk1:18.05+Luk1:18.16+Luk1:18.21
+Luk1:18	Luk1:18.t11	word	the	G3588	Luk1:18.05		
 Luk1:18	Luk1:18.t12	word	angel.	G32	Luk1:18.06		
 Luk1:18	Luk1:18.t13	word	“I	G1473	Luk1:18.09		
 Luk1:18	Luk1:18.t14	word	am	G1510	Luk1:18.13		
@@ -402,7 +402,7 @@ Luk1:19	Luk1:19.t2	word	“I	G1473	Luk1:19.07
 Luk1:19	Luk1:19.t3	word	am	G1510	Luk1:19.08		
 Luk1:19	Luk1:19.t4	word	Gabriel,”	G1043	Luk1:19.09		
 Luk1:19	Luk1:19.t5	word	replied	G611	Luk1:19.02		
-Luk1:19	Luk1:19.t6	word	the	G3588			Luk1:19.03+Luk1:19.10+Luk1:19.13
+Luk1:19	Luk1:19.t6	word	the	G3588	Luk1:19.03		
 Luk1:19	Luk1:19.t7	word	angel.	G32	Luk1:19.04		
 Luk1:19	Luk1:19.t8	word	“I	G3936	Luk1:19.07		
 Luk1:19	Luk1:19.t9	word	stand	G3936	Luk1:19.11		
@@ -461,7 +461,7 @@ Luk1:20	Luk1:20.t31	word	proper	G2540	Luk1:20.25
 Luk1:20	Luk1:20.t32	word	time.”	G2540	Luk1:20.25		
 Luk1:21	Luk1:21.t1	Paragraph Start					
 Luk1:21	Luk1:21.t2	word	Meanwhile,	G2532	Luk1:21.01		
-Luk1:21	Luk1:21.t3	word	the	G3588			Luk1:21.03+Luk1:21.06+Luk1:21.11+Luk1:21.14
+Luk1:21	Luk1:21.t3	word	the	G3588	Luk1:21.03		
 Luk1:21	Luk1:21.t4	word	people	G2992	Luk1:21.04		
 Luk1:21	Luk1:21.t5	word	were	G1510	Luk1:21.02		
 Luk1:21	Luk1:21.t6	word	waiting	G4328	Luk1:21.05		
@@ -475,7 +475,7 @@ Luk1:21	Luk1:21.t13	word	took	G5549	Luk1:21.12
 Luk1:21	Luk1:21.t14	word	so	G5549	Luk1:21.12		
 Luk1:21	Luk1:21.t15	word	long	G5549	Luk1:21.12		
 Luk1:21	Luk1:21.t16	word	in	G1722	Luk1:21.13		
-Luk1:21	Luk1:21.t17	word	the	G3588			Luk1:21.03+Luk1:21.06+Luk1:21.11+Luk1:21.14
+Luk1:21	Luk1:21.t17	word	the	G3588	Luk1:21.14		
 Luk1:21	Luk1:21.t18	word	temple.	G3485	Luk1:21.15		
 Luk1:22	Luk1:22.t1	word	When	G1161	Luk1:22.02		
 Luk1:22	Luk1:22.t2	word	he	G1831	Luk1:22.01		
@@ -496,7 +496,7 @@ Luk1:22	Luk1:22.t16	word	seen	G3708	Luk1:22.11
 Luk1:22	Luk1:22.t17	word	a	G3701			Luk1:22.13
 Luk1:22	Luk1:22.t18	word	vision	G3701	Luk1:22.10		
 Luk1:22	Luk1:22.t19	word	in	G1722	Luk1:22.12		
-Luk1:22	Luk1:22.t20	word	the	G3588			Luk1:22.13
+Luk1:22	Luk1:22.t20	word	the	G3588	Luk1:22.13		
 Luk1:22	Luk1:22.t21	word	temple.	G3485	Luk1:22.14		
 Luk1:22	Luk1:22.t22	word	He	G846	Luk1:22.16		
 Luk1:22	Luk1:22.t23	word	kept	G1510	Luk1:22.17		
@@ -511,7 +511,7 @@ Luk1:22	Luk1:22.t31	word	to	G2974	Luk1:22.22
 Luk1:22	Luk1:22.t32	word	speak.	G2974	Luk1:22.22		
 Luk1:23	Luk1:23.t1	word	And	G2532	Luk1:23.01		
 Luk1:23	Luk1:23.t2	word	when	G5613	Luk1:23.03		
-Luk1:23	Luk1:23.t3	word	the	G3588			Luk1:23.05+Luk1:23.07+Luk1:23.12
+Luk1:23	Luk1:23.t3	word	the	G3588	Luk1:23.05		
 Luk1:23	Luk1:23.t4	word	days	G2250	Luk1:23.06		
 Luk1:23	Luk1:23.t5	word	of	G846	Luk1:23.09		
 Luk1:23	Luk1:23.t6	word	his	G846	Luk1:23.09		
@@ -539,7 +539,7 @@ Luk1:24	Luk1:24.t15	word	in	G4032	Luk1:24.12
 Luk1:24	Luk1:24.t16	word	seclusion.	G4032	Luk1:24.12		
 Luk1:24	Luk1:24.t17	word	She	G3004	Luk1:24.16		
 Luk1:24	Luk1:24.t18	word	declared,	G3004	Luk1:24.16		
-Luk1:25	Luk1:25.t1	word	“The	G2962			Luk1:25.05+Luk1:25.12
+Luk1:25	Luk1:25.t1	word	“The	G2962	Luk1:25.05		
 Luk1:25	Luk1:25.t2	word	Lord	G2962	Luk1:25.06		
 Luk1:25	Luk1:25.t3	word	has	G4160	Luk1:25.04		
 Luk1:25	Luk1:25.t4	word	done	G4160	Luk1:25.04		
@@ -565,12 +565,12 @@ Luk1:25	Luk1:25.t23	word	people.”	G444	Luk1:25.16
 Luk1:26	Luk1:26.t1	Heading	Gabriel Foretells Jesus’ Birth				
 Luk1:26	Luk1:26.t2	Paragraph Start					
 Luk1:26	Luk1:26.t3	word	In	G1722	Luk1:26.01		
-Luk1:26	Luk1:26.t4	word	the	G3588			Luk1:26.03+Luk1:26.05+Luk1:26.08+Luk1:26.12+Luk1:26.16
+Luk1:26	Luk1:26.t4	word	the	G3588	Luk1:26.05		
 Luk1:26	Luk1:26.t5	word	sixth	G1623	Luk1:26.06		
 Luk1:26	Luk1:26.t6	word	month,	G3376	Luk1:26.04		
 Luk1:26	Luk1:26.t7	word	God	G2316	Luk1:26.13		
 Luk1:26	Luk1:26.t8	word	sent	G649	Luk1:26.07		
-Luk1:26	Luk1:26.t9	word	the	G3588			Luk1:26.03+Luk1:26.05+Luk1:26.08+Luk1:26.12+Luk1:26.16
+Luk1:26	Luk1:26.t9	word	the	G3588	Luk1:26.08		
 Luk1:26	Luk1:26.t10	word	angel	G32	Luk1:26.09		
 Luk1:26	Luk1:26.t11	word	Gabriel	G1043	Luk1:26.10		
 Luk1:26	Luk1:26.t12	word	to	G1519	Luk1:26.14		
@@ -599,7 +599,7 @@ Luk1:27	Luk1:27.t16	word	house	G3624	Luk1:27.09
 Luk1:27	Luk1:27.t17	word	of	G1138	Luk1:27.10		
 Luk1:27	Luk1:27.t18	word	David.	G1138	Luk1:27.10		
 Luk1:27	Luk1:27.t19	word	And	G2532	Luk1:27.11		
-Luk1:27	Luk1:27.t20	word	the	G3588			Luk1:27.12+Luk1:27.14
+Luk1:27	Luk1:27.t20	word	the	G3588	Luk1:27.14		
 Luk1:27	Luk1:27.t21	word	virgin’s	G3933	Luk1:27.15		
 Luk1:27	Luk1:27.t22	word	name	G3686	Luk1:27.13		
 Luk1:27	Luk1:27.t23	word	[was]	G3137	None		
@@ -618,7 +618,7 @@ Luk1:28	Luk1:28.t11	word	who	G5487	Luk1:28.09
 Luk1:28	Luk1:28.t12	word	are	G5487	Luk1:28.09		
 Luk1:28	Luk1:28.t13	word	highly	G5487	Luk1:28.09		
 Luk1:28	Luk1:28.t14	word	favored!	G5487	Luk1:28.09		
-Luk1:28	Luk1:28.t15	word	The	G3588			Luk1:28.03+Luk1:28.10
+Luk1:28	Luk1:28.t15	word	The	G3588	Luk1:28.10		
 Luk1:28	Luk1:28.t16	word	Lord	G2962	Luk1:28.11		
 Luk1:28	Luk1:28.t17	word	[is]	G2962	None		
 Luk1:28	Luk1:28.t18	word	with	G3326	Luk1:28.12		
@@ -642,7 +642,7 @@ Luk1:29	Luk1:29.t15	word	this	G3778	Luk1:29.15
 Luk1:29	Luk1:29.t16	word	might	G1510	Luk1:29.12		
 Luk1:29	Luk1:29.t17	word	be.	G1510	Luk1:29.12		
 Luk1:30	Luk1:30.t1	word	So	G2532	Luk1:30.01		
-Luk1:30	Luk1:30.t2	word	the	G3588			Luk1:30.03+Luk1:30.13
+Luk1:30	Luk1:30.t2	word	the	G3588	Luk1:30.03		
 Luk1:30	Luk1:30.t3	word	angel	G32	Luk1:30.04		
 Luk1:30	Luk1:30.t4	word	told	G2036	Luk1:30.02		
 Luk1:30	Luk1:30.t5	word	her,	G846	Luk1:30.05		
@@ -674,7 +674,7 @@ Luk1:31	Luk1:31.t13	word	are	G2564	Luk1:31.10
 Luk1:31	Luk1:31.t14	word	to	G2564	Luk1:31.10		
 Luk1:31	Luk1:31.t15	word	give	G2564	Luk1:31.10		
 Luk1:31	Luk1:31.t16	word	Him	G846	Luk1:31.13		
-Luk1:31	Luk1:31.t17	word	the	G3588			Luk1:31.11
+Luk1:31	Luk1:31.t17	word	the	G3588	Luk1:31.11		
 Luk1:31	Luk1:31.t18	word	name	G3686	Luk1:31.12		
 Luk1:31	Luk1:31.t19	word	Jesus.	G2424	Luk1:31.14		
 Luk1:32	Luk1:32.t1	word	He	G3778	Luk1:32.01		
@@ -697,7 +697,7 @@ Luk1:32	Luk1:32.t17	word	God	G2316	Luk1:32.13
 Luk1:32	Luk1:32.t18	word	will	G1325	Luk1:32.09		
 Luk1:32	Luk1:32.t19	word	give	G1325	Luk1:32.09		
 Luk1:32	Luk1:32.t20	word	Him	G846	Luk1:32.10		
-Luk1:32	Luk1:32.t21	word	the	G3588			Luk1:32.12+Luk1:32.14+Luk1:32.17
+Luk1:32	Luk1:32.t21	word	the	G3588	Luk1:32.14		
 Luk1:32	Luk1:32.t22	word	throne	G2362	Luk1:32.15		
 Luk1:32	Luk1:32.t23	word	of	G846	Luk1:32.19		
 Luk1:32	Luk1:32.t24	word	His	G846	Luk1:32.19		
@@ -708,7 +708,7 @@ Luk1:33	Luk1:33.t2	word	He	G936	Luk1:33.02
 Luk1:33	Luk1:33.t3	word	will	G936	Luk1:33.02		
 Luk1:33	Luk1:33.t4	word	reign	G936	Luk1:33.02		
 Luk1:33	Luk1:33.t5	word	over	G1909	Luk1:33.03		
-Luk1:33	Luk1:33.t6	word	the	G3588			Luk1:33.04+Luk1:33.08+Luk1:33.11
+Luk1:33	Luk1:33.t6	word	the	G3588	Luk1:33.04		
 Luk1:33	Luk1:33.t7	word	house	G3624	Luk1:33.05		
 Luk1:33	Luk1:33.t8	word	of	G2384	Luk1:33.06		
 Luk1:33	Luk1:33.t9	word	Jacob	G2384	Luk1:33.06		
@@ -725,7 +725,7 @@ Luk1:34	Luk1:34.t4	word	this	G1510	Luk1:34.08
 Luk1:34	Luk1:34.t5	word	be,”	G1510	Luk1:34.08		
 Luk1:34	Luk1:34.t6	word	Mary	G3137	Luk1:34.03		
 Luk1:34	Luk1:34.t7	word	asked	G2036	Luk1:34.01		
-Luk1:34	Luk1:34.t8	word	the	G3588			Luk1:34.05
+Luk1:34	Luk1:34.t8	word	the	G3588	Luk1:34.05		
 Luk1:34	Luk1:34.t9	word	angel,	G32	Luk1:34.06		
 Luk1:34	Luk1:34.t10	word	“since	G1893	Luk1:34.10		
 Luk1:34	Luk1:34.t11	word	I	G1097	Luk1:34.13		
@@ -733,7 +733,7 @@ Luk1:34	Luk1:34.t12	word	am	G1097	Luk1:34.13
 Luk1:34	Luk1:34.t13	word	a	G1097			Luk1:34.05
 Luk1:34	Luk1:34.t14	word	virgin?”	G1097	Luk1:34.13		
 Luk1:35	Luk1:35.t1	Paragraph Start					
-Luk1:35	Luk1:35.t2	word	The	G3588			Luk1:35.03+Luk1:35.19
+Luk1:35	Luk1:35.t2	word	The	G3588	Luk1:35.03		
 Luk1:35	Luk1:35.t3	word	angel	G32	Luk1:35.04		
 Luk1:35	Luk1:35.t4	word	replied,	G611	Luk1:35.02		
 Luk1:35	Luk1:35.t5	word	“[The]	G40	None		
@@ -819,7 +819,7 @@ Luk1:38	Luk1:38.t15	word	to	G2596	Luk1:38.10
 Luk1:38	Luk1:38.t16	word	your	G4771	Luk1:38.13		
 Luk1:38	Luk1:38.t17	word	word.”	G4487	Luk1:38.12		
 Luk1:38	Luk1:38.t18	word	Then	G2532	Luk1:38.02		
-Luk1:38	Luk1:38.t19	word	the	G3588			Luk1:38.05+Luk1:38.11+Luk1:38.18
+Luk1:38	Luk1:38.t19	word	the	G3588	Luk1:38.18		
 Luk1:38	Luk1:38.t20	word	angel	G32	Luk1:38.19		
 Luk1:38	Luk1:38.t21	word	left	G565	Luk1:38.15		
 Luk1:38	Luk1:38.t22	word	her.	G846	Luk1:38.17		
@@ -837,7 +837,7 @@ Luk1:39	Luk1:39.t11	word	to	G1519	Luk1:39.14
 Luk1:39	Luk1:39.t12	word	a	G4172			Luk1:39.05+Luk1:39.10
 Luk1:39	Luk1:39.t13	word	town	G4172	Luk1:39.15		
 Luk1:39	Luk1:39.t14	word	in	G1519	Luk1:39.04		
-Luk1:39	Luk1:39.t15	word	the	G3588			Luk1:39.05+Luk1:39.10
+Luk1:39	Luk1:39.t15	word	the	G3588	Luk1:39.10		
 Luk1:39	Luk1:39.t16	word	hill	G3714	Luk1:39.11		
 Luk1:39	Luk1:39.t17	word	country	G3714	Luk1:39.11		
 Luk1:39	Luk1:39.t18	word	of	G2448	Luk1:39.16		
@@ -845,7 +845,7 @@ Luk1:39	Luk1:39.t19	word	Judah,	G2448	Luk1:39.16
 Luk1:40	Luk1:40.t1	word	[where]	G2532	None		
 Luk1:40	Luk1:40.t2	word	she	G1525	Luk1:40.02		
 Luk1:40	Luk1:40.t3	word	entered	G1525	Luk1:40.02		
-Luk1:40	Luk1:40.t4	word	the	G3588			Luk1:40.04+Luk1:40.09
+Luk1:40	Luk1:40.t4	word	the	G3588	Luk1:40.04		
 Luk1:40	Luk1:40.t5	word	home	G3624	Luk1:40.05		
 Luk1:40	Luk1:40.t6	word	of	G2197	Luk1:40.06		
 Luk1:40	Luk1:40.t7	word	Zechariah	G2197	Luk1:40.06		
@@ -858,7 +858,7 @@ Luk1:41	Luk1:41.t3	word	Elizabeth	G1665	Luk1:41.10
 Luk1:41	Luk1:41.t4	word	heard	G191	Luk1:41.04		
 Luk1:41	Luk1:41.t5	word	Mary’s	G3137	Luk1:41.08		
 Luk1:41	Luk1:41.t6	word	greeting,	G783	Luk1:41.06		
-Luk1:41	Luk1:41.t7	word	the	G3588			Luk1:41.05+Luk1:41.07+Luk1:41.09+Luk1:41.12+Luk1:41.15+Luk1:41.22
+Luk1:41	Luk1:41.t7	word	the	G3588	Luk1:41.12		
 Luk1:41	Luk1:41.t8	word	baby	G1025	Luk1:41.13		
 Luk1:41	Luk1:41.t9	word	leaped	G4640	Luk1:41.11		
 Luk1:41	Luk1:41.t10	word	in	G1722	Luk1:41.14		
@@ -886,7 +886,7 @@ Luk1:42	Luk1:42.t11	word	women,	G1135	Luk1:42.10
 Luk1:42	Luk1:42.t12	word	and	G2532	Luk1:42.11		
 Luk1:42	Luk1:42.t13	word	blessed	G2127	Luk1:42.12		
 Luk1:42	Luk1:42.t14	word	is	G2127	Luk1:42.12		
-Luk1:42	Luk1:42.t15	word	the	G3588			Luk1:42.13+Luk1:42.15
+Luk1:42	Luk1:42.t15	word	the	G3588	Luk1:42.13		
 Luk1:42	Luk1:42.t16	word	fruit	G2590	Luk1:42.14		
 Luk1:42	Luk1:42.t17	word	of	G3588	Luk1:42.15		
 Luk1:42	Luk1:42.t18	word	your	G4771	Luk1:42.17		
@@ -898,7 +898,7 @@ Luk1:43	Luk1:43.t4	word	I	G1473	Luk1:43.13
 Luk1:43	Luk1:43.t5	word	so	G3778	Luk1:43.04		
 Luk1:43	Luk1:43.t6	word	[honored],	G3778	None		
 Luk1:43	Luk1:43.t7	word	that	G2443	Luk1:43.05		
-Luk1:43	Luk1:43.t8	word	the	G3588			Luk1:43.07+Luk1:43.09
+Luk1:43	Luk1:43.t8	word	the	G3588	Luk1:43.07		
 Luk1:43	Luk1:43.t9	word	mother	G3384	Luk1:43.08		
 Luk1:43	Luk1:43.t10	word	of	G3588	Luk1:43.09		
 Luk1:43	Luk1:43.t11	word	my	G1473	Luk1:43.13		
@@ -911,7 +911,7 @@ Luk1:44	Luk1:44.t1	word	For	G1063	Luk1:44.02
 Luk1:44	Luk1:44.t2	word	as	G2400	Luk1:44.01		
 Luk1:44	Luk1:44.t3	word	soon	G2400	Luk1:44.01		
 Luk1:44	Luk1:44.t4	word	as	G5613	Luk1:44.03		
-Luk1:44	Luk1:44.t5	word	the	G3588			Luk1:44.05+Luk1:44.07+Luk1:44.11+Luk1:44.17+Luk1:44.20
+Luk1:44	Luk1:44.t5	word	the	G3588	Luk1:44.05		
 Luk1:44	Luk1:44.t6	word	sound	G5456	Luk1:44.06		
 Luk1:44	Luk1:44.t7	word	of	G3588	Luk1:44.07		
 Luk1:44	Luk1:44.t8	word	your	G4771	Luk1:44.09		
@@ -919,7 +919,7 @@ Luk1:44	Luk1:44.t9	word	greeting	G783	Luk1:44.08
 Luk1:44	Luk1:44.t10	word	reached	G1096	Luk1:44.04		
 Luk1:44	Luk1:44.t11	word	my	G1473	Luk1:44.12		
 Luk1:44	Luk1:44.t12	word	ears,	G3775	Luk1:44.12		
-Luk1:44	Luk1:44.t13	word	the	G3588			Luk1:44.05+Luk1:44.07+Luk1:44.11+Luk1:44.17+Luk1:44.20
+Luk1:44	Luk1:44.t13	word	the	G3588	Luk1:44.17		
 Luk1:44	Luk1:44.t14	word	baby	G1025	Luk1:44.18		
 Luk1:44	Luk1:44.t15	word	in	G1722	Luk1:44.19		
 Luk1:44	Luk1:44.t16	word	my	G1473	Luk1:44.21		
@@ -952,7 +952,7 @@ Luk1:46	Luk1:46.t7	Paragraph Start
 Luk1:46	Luk1:46.t8	word	“My	G1473	Luk1:46.07		
 Luk1:46	Luk1:46.t9	word	soul	G5590	Luk1:46.06		
 Luk1:46	Luk1:46.t10	word	magnifies	G3170	Luk1:46.04		
-Luk1:46	Luk1:46.t11	word	the	G3588			Luk1:46.05+Luk1:46.08
+Luk1:46	Luk1:46.t11	word	the	G3588	Luk1:46.08		
 Luk1:46	Luk1:46.t12	word	Lord,	G2962	Luk1:46.09		
 Luk1:47	Luk1:47.t1	Paragraph Start					
 Luk1:47	Luk1:47.t2	word	and	G2532	Luk1:47.01		
@@ -971,7 +971,7 @@ Luk1:48	Luk1:48.t5	word	looked	G1914	Luk1:48.02
 Luk1:48	Luk1:48.t6	word	with	G1914	Luk1:48.02		
 Luk1:48	Luk1:48.t7	word	favor	G1914	Luk1:48.02		
 Luk1:48	Luk1:48.t8	word	on	G1909	Luk1:48.03		
-Luk1:48	Luk1:48.t9	word	the	G3588			Luk1:48.04+Luk1:48.06+Luk1:48.12+Luk1:48.17
+Luk1:48	Luk1:48.t9	word	the	G3588	Luk1:48.04		
 Luk1:48	Luk1:48.t10	word	humble	G5014	Luk1:48.05		
 Luk1:48	Luk1:48.t11	word	state	G5014	Luk1:48.05		
 Luk1:48	Luk1:48.t12	word	of	G3588	Luk1:48.06		
@@ -989,7 +989,7 @@ Luk1:48	Luk1:48.t23	word	me	G3106	Luk1:48.14
 Luk1:48	Luk1:48.t24	word	blessed.	G3106	Luk1:48.14		
 Luk1:49	Luk1:49.t1	Paragraph Start					
 Luk1:49	Luk1:49.t2	word	For	G3754	Luk1:49.01		
-Luk1:49	Luk1:49.t3	word	the	G3588			Luk1:49.05+Luk1:49.09
+Luk1:49	Luk1:49.t3	word	the	G3588	Luk1:49.05		
 Luk1:49	Luk1:49.t4	word	Mighty	G1415	Luk1:49.06		
 Luk1:49	Luk1:49.t5	word	One	G1415	Luk1:49.06		
 Luk1:49	Luk1:49.t6	word	has	G4160	Luk1:49.02		
@@ -1115,7 +1115,7 @@ Luk1:56	Luk1:56.t13	word	home.	G3624	Luk1:56.13
 Luk1:57	Luk1:57.t1	Heading	The Birth of John the Baptist				
 Luk1:57	Luk1:57.t2	Paragraph Start					
 Luk1:57	Luk1:57.t3	word	When	G1161	Luk1:57.02		
-Luk1:57	Luk1:57.t4	word	the	G3588			Luk1:57.01+Luk1:57.05+Luk1:57.07
+Luk1:57	Luk1:57.t4	word	the	G3588	Luk1:57.05		
 Luk1:57	Luk1:57.t5	word	time	G5550	Luk1:57.06		
 Luk1:57	Luk1:57.t6	word	came	G4130	Luk1:57.04		
 Luk1:57	Luk1:57.t7	word	for	G3588	Luk1:57.01		
@@ -1150,7 +1150,7 @@ Luk1:58	Luk1:58.t17	word	with	G4796	Luk1:58.18
 Luk1:58	Luk1:58.t18	word	her.	G846	Luk1:58.19		
 Luk1:59	Luk1:59.t1	Paragraph Start					
 Luk1:59	Luk1:59.t2	word	On	G1722	Luk1:59.03		
-Luk1:59	Luk1:59.t3	word	the	G3588			Luk1:59.04+Luk1:59.06+Luk1:59.10+Luk1:59.16+Luk1:59.18
+Luk1:59	Luk1:59.t3	word	the	G3588	Luk1:59.06		
 Luk1:59	Luk1:59.t4	word	eighth	G3590	Luk1:59.07		
 Luk1:59	Luk1:59.t5	word	day,	G2250	Luk1:59.05		
 Luk1:59	Luk1:59.t6	word	when	G1096	Luk1:59.02		
@@ -1158,7 +1158,7 @@ Luk1:59	Luk1:59.t7	word	they	G2064	Luk1:59.08
 Luk1:59	Luk1:59.t8	word	came	G2064	Luk1:59.08		
 Luk1:59	Luk1:59.t9	word	to	G4059	Luk1:59.09		
 Luk1:59	Luk1:59.t10	word	circumcise	G4059	Luk1:59.09		
-Luk1:59	Luk1:59.t11	word	the	G3588			Luk1:59.04+Luk1:59.06+Luk1:59.10+Luk1:59.16+Luk1:59.18
+Luk1:59	Luk1:59.t11	word	the	G3588	Luk1:59.10		
 Luk1:59	Luk1:59.t12	word	child,	G3813	Luk1:59.11		
 Luk1:59	Luk1:59.t13	word	they	G2564	Luk1:59.08		
 Luk1:59	Luk1:59.t14	word	were	G2564	Luk1:59.13		
@@ -1258,7 +1258,7 @@ Luk1:65	Luk1:65.t8	word	awe,	G5401	Luk1:65.05
 Luk1:65	Luk1:65.t9	word	and	G2532	Luk1:65.09		
 Luk1:65	Luk1:65.t10	word	[people]	G1722	None		
 Luk1:65	Luk1:65.t11	word	throughout	G1722	Luk1:65.10		
-Luk1:65	Luk1:65.t12	word	the	G3588			Luk1:65.06+Luk1:65.12+Luk1:65.14+Luk1:65.18
+Luk1:65	Luk1:65.t12	word	the	G3588	Luk1:65.12		
 Luk1:65	Luk1:65.t13	word	hill	G3714	Luk1:65.13		
 Luk1:65	Luk1:65.t14	word	country	G3714	Luk1:65.13		
 Luk1:65	Luk1:65.t15	word	of	G2449	Luk1:65.15		
@@ -1311,7 +1311,7 @@ Luk1:68	Luk1:68.t2	word	“Blessed	G2128	Luk1:68.01
 Luk1:68	Luk1:68.t3	word	be	G2128	Luk1:68.01		
 Luk1:68	Luk1:68.t4	word	[the]	G2962	None		
 Luk1:68	Luk1:68.t5	word	Lord,	G2962	Luk1:68.02		
-Luk1:68	Luk1:68.t6	word	the	G3588			Luk1:68.03+Luk1:68.05+Luk1:68.12
+Luk1:68	Luk1:68.t6	word	the	G3588	Luk1:68.03		
 Luk1:68	Luk1:68.t7	word	God	G2316	Luk1:68.04		
 Luk1:68	Luk1:68.t8	word	of	G2474	Luk1:68.06		
 Luk1:68	Luk1:68.t9	word	Israel,	G2474	Luk1:68.06		
@@ -1419,7 +1419,7 @@ Luk1:75	Luk1:75.t6	word	before	G1799	Luk1:75.05
 Luk1:75	Luk1:75.t7	word	Him	G846	Luk1:75.06		
 Luk1:75	Luk1:75.t8	Paragraph Start					
 Luk1:75	Luk1:75.t9	word	all	G3956	Luk1:75.07		
-Luk1:75	Luk1:75.t10	word	the	G3588			Luk1:75.08+Luk1:75.10
+Luk1:75	Luk1:75.t10	word	the	G3588	Luk1:75.08		
 Luk1:75	Luk1:75.t11	word	days	G2250	Luk1:75.09		
 Luk1:75	Luk1:75.t12	word	of	G1473	Luk1:75.10		
 Luk1:75	Luk1:75.t13	word	our	G1473	Luk1:75.10		
@@ -1534,7 +1534,7 @@ Luk1:80	Luk1:80.t12	word	and	G2532	Luk1:80.08
 Luk1:80	Luk1:80.t13	word	he	G1510	Luk1:80.09		
 Luk1:80	Luk1:80.t14	word	lived	G1510	Luk1:80.09		
 Luk1:80	Luk1:80.t15	word	in	G1722	Luk1:80.10		
-Luk1:80	Luk1:80.t16	word	the	G3588			Luk1:80.01+Luk1:80.11+Luk1:80.18
+Luk1:80	Luk1:80.t16	word	the	G3588	Luk1:80.11		
 Luk1:80	Luk1:80.t17	word	wilderness	G2048	Luk1:80.12		
 Luk1:80	Luk1:80.t18	word	until	G2193	Luk1:80.13		
 Luk1:80	Luk1:80.t19	word	[the]	G2250	None		

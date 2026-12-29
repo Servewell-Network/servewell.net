@@ -46,14 +46,14 @@ Col4:3	Col4:3.t12	word	us	G1473	Col4:3.05
 Col4:3	Col4:3.t13	word	a	G2374			Col4:3.07+Col4:3.12+Col4:3.15+Col4:3.17
 Col4:3	Col4:3.t14	word	door	G2374	Col4:3.11		
 Col4:3	Col4:3.t15	word	for	G3588	Col4:3.04		
-Col4:3	Col4:3.t16	word	the	G3588			Col4:3.07+Col4:3.12+Col4:3.15+Col4:3.17
+Col4:3	Col4:3.t16	word	the	G3588	Col4:3.12		
 Col4:3	Col4:3.t17	word	word,	G3056	Col4:3.13		
 Col4:3	Col4:3.t18	word	so	G2980	Col4:3.14		
 Col4:3	Col4:3.t19	word	that	G2980	Col4:3.14		
 Col4:3	Col4:3.t20	word	we	G2980	Col4:3.14		
 Col4:3	Col4:3.t21	word	may	G2980	Col4:3.14		
 Col4:3	Col4:3.t22	word	proclaim	G2980	Col4:3.14		
-Col4:3	Col4:3.t23	word	the	G3588			Col4:3.07+Col4:3.12+Col4:3.15+Col4:3.17
+Col4:3	Col4:3.t23	word	the	G3588	Col4:3.15		
 Col4:3	Col4:3.t24	word	mystery	G3466	Col4:3.16		
 Col4:3	Col4:3.t25	word	of	G5547	Col4:3.18		
 Col4:3	Col4:3.t26	word	Christ,	G5547	Col4:3.18		
@@ -79,7 +79,7 @@ Col4:5	Col4:5.t3	word	wisely	G4678	Col4:5.02
 Col4:5	Col4:5.t4	word	toward	G4314	Col4:5.04		
 Col4:5	Col4:5.t5	word	outsiders,	G1854	Col4:5.06		
 Col4:5	Col4:5.t6	word	redeeming	G1805	Col4:5.09		
-Col4:5	Col4:5.t7	word	the	G3588			Col4:5.05+Col4:5.07
+Col4:5	Col4:5.t7	word	the	G3588	Col4:5.07		
 Col4:5	Col4:5.t8	word	time.	G2540	Col4:5.08		
 Col4:6	Col4:6.t1	word	[Let]	G4771	None		
 Col4:6	Col4:6.t2	word	your	G4771	Col4:6.03		
@@ -183,7 +183,7 @@ Col4:10	Col4:10.t8	word	greetings,	G782	Col4:10.01
 Col4:10	Col4:10.t9	word	as	G2532	Col4:10.07		
 Col4:10	Col4:10.t10	word	does	G2532	Col4:10.07		
 Col4:10	Col4:10.t11	word	Mark	G3138	Col4:10.08		
-Col4:10	Col4:10.t12	word	the	G3588			Col4:10.04+Col4:10.09
+Col4:10	Col4:10.t12	word	the	G3588	Col4:10.09		
 Col4:10	Col4:10.t13	word	cousin	G431	Col4:10.10		
 Col4:10	Col4:10.t14	word	of	G921	Col4:10.06		
 Col4:10	Col4:10.t15	word	Barnabas.	G921	Col4:10.11		
@@ -219,7 +219,7 @@ Col4:11	Col4:11.t15	word	[my]	G3588	None
 Col4:11	Col4:11.t16	word	fellow	G4904	Col4:11.12		
 Col4:11	Col4:11.t17	word	workers	G4904	Col4:11.12		
 Col4:11	Col4:11.t18	word	for	G1519	Col4:11.13		
-Col4:11	Col4:11.t19	word	the	G3588			Col4:11.03+Col4:11.06+Col4:11.14+Col4:11.16
+Col4:11	Col4:11.t19	word	the	G3588	Col4:11.14		
 Col4:11	Col4:11.t20	word	kingdom	G932	Col4:11.15		
 Col4:11	Col4:11.t21	word	of	G2316	Col4:11.17		
 Col4:11	Col4:11.t22	word	God,	G2316	Col4:11.17		
@@ -292,7 +292,7 @@ Col4:13	Col4:13.t19	word	and	G2532	Col4:13.14
 Col4:13	Col4:13.t20	word	Hierapolis.	G2413	Col4:13.17		
 Col4:14	Col4:14.t1	Paragraph Start					
 Col4:14	Col4:14.t2	word	Luke,	G3065	Col4:14.03		
-Col4:14	Col4:14.t3	word	the	G3588			Col4:14.04+Col4:14.06
+Col4:14	Col4:14.t3	word	the	G3588	Col4:14.06		
 Col4:14	Col4:14.t4	word	beloved	G27	Col4:14.07		
 Col4:14	Col4:14.t5	word	physician,	G2395	Col4:14.05		
 Col4:14	Col4:14.t6	word	and	G2532	Col4:14.08		
@@ -348,7 +348,7 @@ Col4:16	Col4:16.t25	word	you	G4771	Col4:16.22
 Col4:16	Col4:16.t26	word	in	G2532	Col4:16.21		
 Col4:16	Col4:16.t27	word	turn	G2532	Col4:16.21		
 Col4:16	Col4:16.t28	word	read	G314	Col4:16.23		
-Col4:16	Col4:16.t29	word	the	G3588			Col4:16.06+Col4:16.12+Col4:16.17
+Col4:16	Col4:16.t29	word	the	G3588	Col4:16.17		
 Col4:16	Col4:16.t30	word	[letter]	G3588	None		
 Col4:16	Col4:16.t31	word	from	G1537	Col4:16.18		
 Col4:16	Col4:16.t32	word	Laodicea.	G2993	Col4:16.19		
@@ -361,7 +361,7 @@ Col4:17	Col4:17.t6	word	it	G991	Col4:17.04
 Col4:17	Col4:17.t7	word	that	G2443	Col4:17.11		
 Col4:17	Col4:17.t8	word	you	G4137	Col4:17.13		
 Col4:17	Col4:17.t9	word	complete	G4137	Col4:17.13		
-Col4:17	Col4:17.t10	word	the	G3588			Col4:17.05
+Col4:17	Col4:17.t10	word	the	G3588	Col4:17.05		
 Col4:17	Col4:17.t11	word	ministry	G1248	Col4:17.06		
 Col4:17	Col4:17.t12	word	you	G3880	Col4:17.08		
 Col4:17	Col4:17.t13	word	have	G3880	Col4:17.08		

@@ -47,15 +47,15 @@ Mat6:2	Mat6:2.t13	word	trumpet	G4537	Mat6:2.06
 Mat6:2	Mat6:2.t14	word	before	G1715	Mat6:2.07		
 Mat6:2	Mat6:2.t15	word	you,	G4771	Mat6:2.08		
 Mat6:2	Mat6:2.t16	word	as	G5618	Mat6:2.09		
-Mat6:2	Mat6:2.t17	word	the	G3588			Mat6:2.10+Mat6:2.14+Mat6:2.18+Mat6:2.23+Mat6:2.29
+Mat6:2	Mat6:2.t17	word	the	G3588	Mat6:2.10		
 Mat6:2	Mat6:2.t18	word	hypocrites	G5273	Mat6:2.11		
 Mat6:2	Mat6:2.t19	word	do	G4160	Mat6:2.12		
 Mat6:2	Mat6:2.t20	word	in	G1722	Mat6:2.13		
-Mat6:2	Mat6:2.t21	word	the	G3588			Mat6:2.10+Mat6:2.14+Mat6:2.18+Mat6:2.23+Mat6:2.29
+Mat6:2	Mat6:2.t21	word	the	G3588	Mat6:2.14		
 Mat6:2	Mat6:2.t22	word	synagogues	G4864	Mat6:2.15		
 Mat6:2	Mat6:2.t23	word	and	G2532	Mat6:2.16		
 Mat6:2	Mat6:2.t24	word	on	G1722	Mat6:2.17		
-Mat6:2	Mat6:2.t25	word	the	G3588			Mat6:2.10+Mat6:2.14+Mat6:2.18+Mat6:2.23+Mat6:2.29
+Mat6:2	Mat6:2.t25	word	the	G3588	Mat6:2.18		
 Mat6:2	Mat6:2.t26	word	streets,	G4505	Mat6:2.19		
 Mat6:2	Mat6:2.t27	word	to	G3704	Mat6:2.27		
 Mat6:2	Mat6:2.t28	word	be	G1392	Mat6:2.21		
@@ -124,7 +124,7 @@ Mat6:5	Mat6:5.t8	word	do	G1510	Mat6:5.05
 Mat6:5	Mat6:5.t9	word	not	G1510	Mat6:5.05		
 Mat6:5	Mat6:5.t10	word	be	G1510	Mat6:5.05		
 Mat6:5	Mat6:5.t11	word	like	G5613	Mat6:5.06		
-Mat6:5	Mat6:5.t12	word	the	G3588			Mat6:5.07+Mat6:5.12+Mat6:5.16+Mat6:5.18+Mat6:5.25+Mat6:5.32
+Mat6:5	Mat6:5.t12	word	the	G3588	Mat6:5.07		
 Mat6:5	Mat6:5.t13	word	hypocrites.	G5273	Mat6:5.08		
 Mat6:5	Mat6:5.t14	word	For	G3754	Mat6:5.09		
 Mat6:5	Mat6:5.t15	word	they	G5368	Mat6:5.10		
@@ -133,11 +133,11 @@ Mat6:5	Mat6:5.t17	word	to	G4336	Mat6:5.21
 Mat6:5	Mat6:5.t18	word	pray	G4336	Mat6:5.21		
 Mat6:5	Mat6:5.t19	word	standing	G2476	Mat6:5.20		
 Mat6:5	Mat6:5.t20	word	in	G1722	Mat6:5.11		
-Mat6:5	Mat6:5.t21	word	the	G3588			Mat6:5.07+Mat6:5.12+Mat6:5.16+Mat6:5.18+Mat6:5.25+Mat6:5.32
+Mat6:5	Mat6:5.t21	word	the	G3588	Mat6:5.12		
 Mat6:5	Mat6:5.t22	word	synagogues	G4864	Mat6:5.13		
 Mat6:5	Mat6:5.t23	word	and	G2532	Mat6:5.14		
 Mat6:5	Mat6:5.t24	word	on	G1722	Mat6:5.15		
-Mat6:5	Mat6:5.t25	word	the	G3588			Mat6:5.07+Mat6:5.12+Mat6:5.16+Mat6:5.18+Mat6:5.25+Mat6:5.32
+Mat6:5	Mat6:5.t25	word	the	G3588	Mat6:5.18		
 Mat6:5	Mat6:5.t26	word	street	G4113	Mat6:5.19		
 Mat6:5	Mat6:5.t27	word	corners	G1137	Mat6:5.17		
 Mat6:5	Mat6:5.t28	word	to	G5316	Mat6:5.29		
@@ -297,7 +297,7 @@ Mat6:13	Mat6:13.t9	word	but	G235	Mat6:13.07
 Mat6:13	Mat6:13.t10	word	deliver	G4506	Mat6:13.08		
 Mat6:13	Mat6:13.t11	word	us	G1473	Mat6:13.09		
 Mat6:13	Mat6:13.t12	word	from	G575	Mat6:13.10		
-Mat6:13	Mat6:13.t13	word	the	G3588			Mat6:13.11+Mat6:13.16+Mat6:13.19+Mat6:13.22+Mat6:13.25
+Mat6:13	Mat6:13.t13	word	the	G3588	Mat6:13.11		
 Mat6:13	Mat6:13.t14	word	evil	G4190	Mat6:13.12		
 Mat6:13	Mat6:13.t15	word	[one].’	G4190	None		
 Mat6:13	Mat6:13.t16	Footnotes	Or <i>from evil</i>; BYZ and TR include <i>For Yours is the kingdom and the power and the glory, forever. Amen.</i>				
@@ -341,7 +341,7 @@ Mat6:16	Mat6:16.t7	word	not	G3361	Mat6:16.04
 Mat6:16	Mat6:16.t8	word	be	G1096	Mat6:16.05		
 Mat6:16	Mat6:16.t9	word	somber	G4659	Mat6:16.09		
 Mat6:16	Mat6:16.t10	word	like	G5613	Mat6:16.06		
-Mat6:16	Mat6:16.t11	word	the	G3588			Mat6:16.07+Mat6:16.12+Mat6:16.17+Mat6:16.25
+Mat6:16	Mat6:16.t11	word	the	G3588	Mat6:16.07		
 Mat6:16	Mat6:16.t12	word	hypocrites,	G5273	Mat6:16.08		
 Mat6:16	Mat6:16.t13	word	for	G1063	Mat6:16.11		
 Mat6:16	Mat6:16.t14	word	they	G853	Mat6:16.10		
@@ -469,13 +469,13 @@ Mat6:21	Mat6:21.t11	word	also.	G2532	Mat6:21.09
 Mat6:22	Mat6:22.t1	Heading	The Lamp of the Body				
 Mat6:22	Mat6:22.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../luke/11.htm#33|>Luke 11:33–36</a>)</span>				
 Mat6:22	Mat6:22.t3	Paragraph Start					
-Mat6:22	Mat6:22.t4	word	The	G3588			Mat6:22.01+Mat6:22.03+Mat6:22.06+Mat6:22.11+Mat6:22.16
+Mat6:22	Mat6:22.t4	word	The	G3588	Mat6:22.06		
 Mat6:22	Mat6:22.t5	word	eye	G3788	Mat6:22.07		
 Mat6:22	Mat6:22.t6	word	is	G1510	Mat6:22.05		
-Mat6:22	Mat6:22.t7	word	the	G3588			Mat6:22.01+Mat6:22.03+Mat6:22.06+Mat6:22.11+Mat6:22.16
+Mat6:22	Mat6:22.t7	word	the	G3588	Mat6:22.01		
 Mat6:22	Mat6:22.t8	word	lamp	G3088	Mat6:22.02		
 Mat6:22	Mat6:22.t9	word	of	G3588	Mat6:22.03		
-Mat6:22	Mat6:22.t10	word	the	G3588			Mat6:22.01+Mat6:22.03+Mat6:22.06+Mat6:22.11+Mat6:22.16
+Mat6:22	Mat6:22.t10	word	the	G3588	Mat6:22.03		
 Mat6:22	Mat6:22.t11	word	body.	G4983	Mat6:22.04		
 Mat6:22	Mat6:22.t12	word	If	G1437	Mat6:22.08		
 Mat6:22	Mat6:22.t13	word	your	G4771	Mat6:22.13		
@@ -508,7 +508,7 @@ Mat6:23	Mat6:23.t14	word	of	G4652	Mat6:23.11
 Mat6:23	Mat6:23.t15	word	darkness.	G4652	Mat6:23.12		
 Mat6:23	Mat6:23.t16	word	If	G1487	Mat6:23.14		
 Mat6:23	Mat6:23.t17	word	then	G3767	Mat6:23.15		
-Mat6:23	Mat6:23.t18	word	the	G3588			Mat6:23.03+Mat6:23.09+Mat6:23.16+Mat6:23.18+Mat6:23.23
+Mat6:23	Mat6:23.t18	word	the	G3588	Mat6:23.16		
 Mat6:23	Mat6:23.t19	word	light	G5457	Mat6:23.17		
 Mat6:23	Mat6:23.t20	word	within	G1722	Mat6:23.19		
 Mat6:23	Mat6:23.t21	word	you	G4771	Mat6:23.20		
@@ -530,11 +530,11 @@ Mat6:24	Mat6:24.t8	word	Either	G2228	Mat6:24.06
 Mat6:24	Mat6:24.t9	word	he	G3404	Mat6:24.10		
 Mat6:24	Mat6:24.t10	word	will	G3404	Mat6:24.10		
 Mat6:24	Mat6:24.t11	word	hate	G3404	Mat6:24.10		
-Mat6:24	Mat6:24.t12	word	the	G3588			Mat6:24.08+Mat6:24.12+Mat6:24.19
+Mat6:24	Mat6:24.t12	word	the	G3588	Mat6:24.08		
 Mat6:24	Mat6:24.t13	word	one	G1520	Mat6:24.09		
 Mat6:24	Mat6:24.t14	word	and	G2532	Mat6:24.11		
 Mat6:24	Mat6:24.t15	word	love	G25	Mat6:24.14		
-Mat6:24	Mat6:24.t16	word	the	G3588			Mat6:24.08+Mat6:24.12+Mat6:24.19
+Mat6:24	Mat6:24.t16	word	the	G3588	Mat6:24.12		
 Mat6:24	Mat6:24.t17	word	other,	G2087	Mat6:24.13		
 Mat6:24	Mat6:24.t18	word	or	G2228	Mat6:24.15		
 Mat6:24	Mat6:24.t19	word	he	G472	Mat6:24.17		
@@ -546,7 +546,7 @@ Mat6:24	Mat6:24.t24	word	[the]	G1520	None
 Mat6:24	Mat6:24.t25	word	one	G1520	Mat6:24.16		
 Mat6:24	Mat6:24.t26	word	and	G2532	Mat6:24.18		
 Mat6:24	Mat6:24.t27	word	despise	G2706	Mat6:24.21		
-Mat6:24	Mat6:24.t28	word	the	G3588			Mat6:24.08+Mat6:24.12+Mat6:24.19
+Mat6:24	Mat6:24.t28	word	the	G3588	Mat6:24.19		
 Mat6:24	Mat6:24.t29	word	other.	G2087	Mat6:24.20		
 Mat6:24	Mat6:24.t30	word	You	G1410	Mat6:24.23		
 Mat6:24	Mat6:24.t31	word	cannot	G1410	Mat6:24.23		
@@ -589,17 +589,17 @@ Mat6:25	Mat6:25.t31	word	more	G4119	Mat6:25.24
 Mat6:25	Mat6:25.t32	word	than	G3588	Mat6:25.26		
 Mat6:25	Mat6:25.t33	word	food,	G5160	Mat6:25.27		
 Mat6:25	Mat6:25.t34	word	and	G2532	Mat6:25.28		
-Mat6:25	Mat6:25.t35	word	the	G3588			Mat6:25.07+Mat6:25.16+Mat6:25.22+Mat6:25.26+Mat6:25.29+Mat6:25.31
+Mat6:25	Mat6:25.t35	word	the	G3588	Mat6:25.29		
 Mat6:25	Mat6:25.t36	word	body	G4983	Mat6:25.30		
 Mat6:25	Mat6:25.t37	word	[more]	G3588	None		
 Mat6:25	Mat6:25.t38	word	than	G3588	Mat6:25.31		
 Mat6:25	Mat6:25.t39	word	clothes?	G1742	Mat6:25.32		
 Mat6:26	Mat6:26.t1	word	Look	G1689	Mat6:26.01		
 Mat6:26	Mat6:26.t2	word	at	G1519	Mat6:26.02		
-Mat6:26	Mat6:26.t3	word	the	G3588			Mat6:26.03+Mat6:26.05+Mat6:26.17+Mat6:26.20
+Mat6:26	Mat6:26.t3	word	the	G3588	Mat6:26.03		
 Mat6:26	Mat6:26.t4	word	birds	G4071	Mat6:26.04		
 Mat6:26	Mat6:26.t5	word	of	G3588	Mat6:26.05		
-Mat6:26	Mat6:26.t6	word	the	G3588			Mat6:26.03+Mat6:26.05+Mat6:26.17+Mat6:26.20
+Mat6:26	Mat6:26.t6	word	the	G3588	Mat6:26.05		
 Mat6:26	Mat6:26.t7	word	air:	G3772	Mat6:26.06		
 Mat6:26	Mat6:26.t8	word	They	G4687	Mat6:26.09		
 Mat6:26	Mat6:26.t9	word	do	G4687	Mat6:26.09		
@@ -650,10 +650,10 @@ Mat6:28	Mat6:28.t7	word	about	G4012	Mat6:28.02
 Mat6:28	Mat6:28.t8	word	clothes?	G1742	Mat6:28.03		
 Mat6:28	Mat6:28.t9	word	Consider	G2648	Mat6:28.06		
 Mat6:28	Mat6:28.t10	word	how	G4459	Mat6:28.11		
-Mat6:28	Mat6:28.t11	word	the	G3588			Mat6:28.07+Mat6:28.09
+Mat6:28	Mat6:28.t11	word	the	G3588	Mat6:28.07		
 Mat6:28	Mat6:28.t12	word	lilies	G2918	Mat6:28.08		
 Mat6:28	Mat6:28.t13	word	of	G3588	Mat6:28.09		
-Mat6:28	Mat6:28.t14	word	the	G3588			Mat6:28.07+Mat6:28.09
+Mat6:28	Mat6:28.t14	word	the	G3588	Mat6:28.09		
 Mat6:28	Mat6:28.t15	word	field	G68	Mat6:28.10		
 Mat6:28	Mat6:28.t16	word	grow:	G837	Mat6:28.12		
 Mat6:28	Mat6:28.t17	word	[They	G3756	None		
@@ -686,10 +686,10 @@ Mat6:30	Mat6:30.t3	word	is	G3779	Mat6:30.16
 Mat6:30	Mat6:30.t4	word	how	G3779	Mat6:30.16		
 Mat6:30	Mat6:30.t5	word	God	G2316	Mat6:30.15		
 Mat6:30	Mat6:30.t6	word	clothes	G294	Mat6:30.17		
-Mat6:30	Mat6:30.t7	word	the	G3588			Mat6:30.03+Mat6:30.05+Mat6:30.14
+Mat6:30	Mat6:30.t7	word	the	G3588	Mat6:30.03		
 Mat6:30	Mat6:30.t8	word	grass	G5528	Mat6:30.04		
 Mat6:30	Mat6:30.t9	word	of	G3588	Mat6:30.05		
-Mat6:30	Mat6:30.t10	word	the	G3588			Mat6:30.03+Mat6:30.05+Mat6:30.14
+Mat6:30	Mat6:30.t10	word	the	G3588	Mat6:30.05		
 Mat6:30	Mat6:30.t11	word	field,	G68	Mat6:30.06		
 Mat6:30	Mat6:30.t12	word	which	G1510	Mat6:30.08		
 Mat6:30	Mat6:30.t13	word	is	G1510	Mat6:30.08		
@@ -735,7 +735,7 @@ Mat6:31	Mat6:31.t18	word	shall	G4016	Mat6:31.12
 Mat6:31	Mat6:31.t19	word	we	G4016	Mat6:31.12		
 Mat6:31	Mat6:31.t20	word	wear?’	G4016	Mat6:31.12		
 Mat6:32	Mat6:32.t1	word	For	G1063	Mat6:32.02		
-Mat6:32	Mat6:32.t2	word	the	G3588			Mat6:32.04+Mat6:32.09+Mat6:32.12
+Mat6:32	Mat6:32.t2	word	the	G3588	Mat6:32.04		
 Mat6:32	Mat6:32.t3	word	Gentiles	G1484	Mat6:32.05		
 Mat6:32	Mat6:32.t4	word	strive	G1934	Mat6:32.06		
 Mat6:32	Mat6:32.t5	word	after	G1934	Mat6:32.06		
@@ -754,7 +754,7 @@ Mat6:32	Mat6:32.t17	word	them.	G3778	Mat6:32.16
 Mat6:33	Mat6:33.t1	word	But	G1161	Mat6:33.02		
 Mat6:33	Mat6:33.t2	word	seek	G2212	Mat6:33.01		
 Mat6:33	Mat6:33.t3	word	first	G4412	Mat6:33.03		
-Mat6:33	Mat6:33.t4	word	the	G3588			Mat6:33.04+Mat6:33.06+Mat6:33.09
+Mat6:33	Mat6:33.t4	word	the	G3588	Mat6:33.04		
 Mat6:33	Mat6:33.t5	word	kingdom	G932	Mat6:33.05		
 Mat6:33	Mat6:33.t6	word	of	G3588	Mat6:33.07		
 Mat6:33	Mat6:33.t7	word	God	G2316	Mat6:33.07		

@@ -41,7 +41,7 @@ Gal6:2	Gal6:2.t8	word	way	G3779	Gal6:2.06
 Gal6:2	Gal6:2.t9	word	you	G378	Gal6:2.04		
 Gal6:2	Gal6:2.t10	word	will	G378	Gal6:2.07		
 Gal6:2	Gal6:2.t11	word	fulfill	G378	Gal6:2.07		
-Gal6:2	Gal6:2.t12	word	the	G3588			Gal6:2.02+Gal6:2.08+Gal6:2.10
+Gal6:2	Gal6:2.t12	word	the	G3588	Gal6:2.08		
 Gal6:2	Gal6:2.t13	word	law	G3551	Gal6:2.09		
 Gal6:2	Gal6:2.t14	word	of	G5547	Gal6:2.11		
 Gal6:2	Gal6:2.t15	word	Christ.	G5547	Gal6:2.11		
@@ -97,7 +97,7 @@ Gal6:6	Gal6:6.t4	word	who	G3588	Gal6:6.03
 Gal6:6	Gal6:6.t5	word	receives	G2727	Gal6:6.04		
 Gal6:6	Gal6:6.t6	word	instruction	G2727	Gal6:6.04		
 Gal6:6	Gal6:6.t7	word	in	G3588	Gal6:6.09		
-Gal6:6	Gal6:6.t8	word	the	G3588			Gal6:6.03+Gal6:6.05+Gal6:6.07
+Gal6:6	Gal6:6.t8	word	the	G3588	Gal6:6.05		
 Gal6:6	Gal6:6.t9	word	word	G3056	Gal6:6.06		
 Gal6:6	Gal6:6.t10	word	must	G2841	Gal6:6.01		
 Gal6:6	Gal6:6.t11	word	share	G2841	Gal6:6.01		
@@ -128,7 +128,7 @@ Gal6:7	Gal6:7.t17	word	will	G2325	Gal6:7.13
 Gal6:7	Gal6:7.t18	word	reap	G2325	Gal6:7.13		
 Gal6:7	Gal6:7.t19	word	in	G2325	Gal6:7.13		
 Gal6:7	Gal6:7.t20	word	return.	G2325	Gal6:7.13		
-Gal6:8	Gal6:8.t1	word	The	G3588			Gal6:8.02+Gal6:8.05+Gal6:8.09+Gal6:8.13+Gal6:8.17+Gal6:8.20
+Gal6:8	Gal6:8.t1	word	The	G3588	Gal6:8.02		
 Gal6:8	Gal6:8.t2	word	[one]	G3588	None		
 Gal6:8	Gal6:8.t3	word	who	G4687	Gal6:8.03		
 Gal6:8	Gal6:8.t4	word	sows	G4687	Gal6:8.03		
@@ -137,7 +137,7 @@ Gal6:8	Gal6:8.t6	word	please	G1519	Gal6:8.04
 Gal6:8	Gal6:8.t7	word	his	G1438	Gal6:8.07		
 Gal6:8	Gal6:8.t8	word	flesh,	G4561	Gal6:8.06		
 Gal6:8	Gal6:8.t9	word	from	G1537	Gal6:8.08		
-Gal6:8	Gal6:8.t10	word	the	G3588			Gal6:8.02+Gal6:8.05+Gal6:8.09+Gal6:8.13+Gal6:8.17+Gal6:8.20
+Gal6:8	Gal6:8.t10	word	the	G3588	Gal6:8.09		
 Gal6:8	Gal6:8.t11	word	flesh	G4561	Gal6:8.10		
 Gal6:8	Gal6:8.t12	word	will	G2325	Gal6:8.11		
 Gal6:8	Gal6:8.t13	word	reap	G2325	Gal6:8.11		
@@ -149,10 +149,10 @@ Gal6:8	Gal6:8.t18	word	who	G4687	Gal6:8.15
 Gal6:8	Gal6:8.t19	word	sows	G4687	Gal6:8.15		
 Gal6:8	Gal6:8.t20	word	to	G1519	Gal6:8.16		
 Gal6:8	Gal6:8.t21	word	please	G1519	Gal6:8.16		
-Gal6:8	Gal6:8.t22	word	the	G3588			Gal6:8.02+Gal6:8.05+Gal6:8.09+Gal6:8.13+Gal6:8.17+Gal6:8.20
+Gal6:8	Gal6:8.t22	word	the	G3588	Gal6:8.17		
 Gal6:8	Gal6:8.t23	word	Spirit,	G4151	Gal6:8.18		
 Gal6:8	Gal6:8.t24	word	from	G1537	Gal6:8.19		
-Gal6:8	Gal6:8.t25	word	the	G3588			Gal6:8.02+Gal6:8.05+Gal6:8.09+Gal6:8.13+Gal6:8.17+Gal6:8.20
+Gal6:8	Gal6:8.t25	word	the	G3588	Gal6:8.20		
 Gal6:8	Gal6:8.t26	word	Spirit	G4151	Gal6:8.21		
 Gal6:8	Gal6:8.t27	word	will	G2325	Gal6:8.22		
 Gal6:8	Gal6:8.t28	word	reap	G2325	Gal6:8.22		
@@ -195,7 +195,7 @@ Gal6:10	Gal6:10.t11	word	everyone,	G3956	Gal6:10.10
 Gal6:10	Gal6:10.t12	word	and	G1161	Gal6:10.12		
 Gal6:10	Gal6:10.t13	word	especially	G3122	Gal6:10.11		
 Gal6:10	Gal6:10.t14	word	to	G4314	Gal6:10.13		
-Gal6:10	Gal6:10.t15	word	the	G3588			Gal6:10.07+Gal6:10.14+Gal6:10.16
+Gal6:10	Gal6:10.t15	word	the	G3588	Gal6:10.14		
 Gal6:10	Gal6:10.t16	word	family	G3609	Gal6:10.15		
 Gal6:10	Gal6:10.t17	word	of	G3588	Gal6:10.16		
 Gal6:10	Gal6:10.t18	word	faith.	G4102	Gal6:10.17		
@@ -242,12 +242,12 @@ Gal6:12	Gal6:12.t23	word	to	G2443	Gal6:12.11
 Gal6:12	Gal6:12.t24	word	avoid	G3361	Gal6:12.17		
 Gal6:12	Gal6:12.t25	word	persecution	G1377	Gal6:12.18		
 Gal6:12	Gal6:12.t26	word	for	G3588	Gal6:12.12		
-Gal6:12	Gal6:12.t27	word	the	G3588			Gal6:12.12+Gal6:12.14
+Gal6:12	Gal6:12.t27	word	the	G3588	Gal6:12.12		
 Gal6:12	Gal6:12.t28	word	cross	G4716	Gal6:12.13		
 Gal6:12	Gal6:12.t29	word	of	G5547	Gal6:12.15		
 Gal6:12	Gal6:12.t30	word	Christ.	G5547	Gal6:12.15		
 Gal6:13	Gal6:13.t1	word	For	G1063	Gal6:13.02		
-Gal6:13	Gal6:13.t2	word	the	G3588			Gal6:13.03+Gal6:13.14
+Gal6:13	Gal6:13.t2	word	the	G3588	Gal6:13.03		
 Gal6:13	Gal6:13.t3	word	circumcised	G4059	Gal6:13.04		
 Gal6:13	Gal6:13.t4	word	{do}	G3761	None		
 Gal6:13	Gal6:13.t5	word	not	G3761	Gal6:13.01		
@@ -281,7 +281,7 @@ Gal6:14	Gal6:14.t8	word	never	G3361	Gal6:14.03
 Gal6:14	Gal6:14.t9	word	boast,	G2744	Gal6:14.05		
 Gal6:14	Gal6:14.t10	word	except	G1487	Gal6:14.07		
 Gal6:14	Gal6:14.t11	word	in	G1722	Gal6:14.08		
-Gal6:14	Gal6:14.t12	word	the	G3588			Gal6:14.09+Gal6:14.11+Gal6:14.22
+Gal6:14	Gal6:14.t12	word	the	G3588	Gal6:14.09		
 Gal6:14	Gal6:14.t13	word	cross	G4716	Gal6:14.10		
 Gal6:14	Gal6:14.t14	word	of	G1473	Gal6:14.11		
 Gal6:14	Gal6:14.t15	word	our	G1473	Gal6:14.21		
@@ -329,7 +329,7 @@ Gal6:16	Gal6:16.t10	word	this	G3778	Gal6:16.05
 Gal6:16	Gal6:16.t11	word	rule,	G2583	Gal6:16.04		
 Gal6:16	Gal6:16.t12	word	even	G2532	Gal6:16.12		
 Gal6:16	Gal6:16.t13	word	to	G1909	Gal6:16.13		
-Gal6:16	Gal6:16.t14	word	the	G3588			Gal6:16.03+Gal6:16.14+Gal6:16.16
+Gal6:16	Gal6:16.t14	word	the	G3588	Gal6:16.14		
 Gal6:16	Gal6:16.t15	word	Israel	G2474	Gal6:16.15		
 Gal6:16	Gal6:16.t16	word	of	G2316	Gal6:16.17		
 Gal6:16	Gal6:16.t17	word	God.	G2316	Gal6:16.17		
@@ -349,12 +349,12 @@ Gal6:17	Gal6:17.t13	word	bear	G941	Gal6:17.18
 Gal6:17	Gal6:17.t14	word	on	G1722	Gal6:17.14		
 Gal6:17	Gal6:17.t15	word	my	G1473	Gal6:17.07		
 Gal6:17	Gal6:17.t16	word	body	G4983	Gal6:17.16		
-Gal6:17	Gal6:17.t17	word	the	G3588			Gal6:17.01+Gal6:17.09+Gal6:17.11+Gal6:17.15
+Gal6:17	Gal6:17.t17	word	the	G3588	Gal6:17.09		
 Gal6:17	Gal6:17.t18	word	marks	G4742	Gal6:17.10		
 Gal6:17	Gal6:17.t19	word	of	G2424	Gal6:17.11		
 Gal6:17	Gal6:17.t20	word	Jesus.	G2424	Gal6:17.13		
 Gal6:18	Gal6:18.t1	Paragraph Start					
-Gal6:18	Gal6:18.t2	word	The	G3588			Gal6:18.01+Gal6:18.03+Gal6:18.09
+Gal6:18	Gal6:18.t2	word	The	G3588	Gal6:18.01		
 Gal6:18	Gal6:18.t3	word	grace	G5485	Gal6:18.02		
 Gal6:18	Gal6:18.t4	word	of	G1473	Gal6:18.05		
 Gal6:18	Gal6:18.t5	word	our	G1473	Gal6:18.05		

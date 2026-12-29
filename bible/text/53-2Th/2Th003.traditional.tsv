@@ -7,10 +7,10 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Th3:1	2Th3:1.t6	word	for	G4012	2Th3:1.05		
 2Th3:1	2Th3:1.t7	word	us,	G1473	2Th3:1.06		
 2Th3:1	2Th3:1.t8	word	that	G2443	2Th3:1.07		
-2Th3:1	2Th3:1.t9	word	the	G3588			2Th3:1.01+2Th3:1.08+2Th3:1.10
+2Th3:1	2Th3:1.t9	word	the	G3588	2Th3:1.08		
 2Th3:1	2Th3:1.t10	word	word	G3056	2Th3:1.09		
 2Th3:1	2Th3:1.t11	word	of	G3588	2Th3:1.10		
-2Th3:1	2Th3:1.t12	word	the	G3588			2Th3:1.01+2Th3:1.08+2Th3:1.10
+2Th3:1	2Th3:1.t12	word	the	G3588	2Th3:1.10		
 2Th3:1	2Th3:1.t13	word	Lord	G2962	2Th3:1.11		
 2Th3:1	2Th3:1.t14	word	may	G5143	2Th3:1.12		
 2Th3:1	2Th3:1.t15	word	spread	G5143	2Th3:1.12		
@@ -43,10 +43,10 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Th3:2	2Th3:2.t15	word	everyone	G3956	2Th3:2.12		
 2Th3:2	2Th3:2.t16	word	[holds	G3956	2Th3:2.12		
 2Th3:2	2Th3:2.t17	word	to]	G3956	2Th3:2.12		
-2Th3:2	2Th3:2.t18	word	the	G3588			2Th3:2.05+2Th3:2.13
+2Th3:2	2Th3:2.t18	word	the	G3588	2Th3:2.13		
 2Th3:2	2Th3:2.t19	word	faith.	G4102	2Th3:2.14		
 2Th3:3	2Th3:3.t1	word	But	G1161	2Th3:3.02		
-2Th3:3	2Th3:3.t2	word	the	G3588			2Th3:3.04+2Th3:3.12
+2Th3:3	2Th3:3.t2	word	the	G3588	2Th3:3.04		
 2Th3:3	2Th3:3.t3	word	Lord	G2962	2Th3:3.05		
 2Th3:3	2Th3:3.t4	word	is	G1510	2Th3:3.03		
 2Th3:3	2Th3:3.t5	word	faithful,	G4103	2Th3:3.01		
@@ -59,7 +59,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Th3:3	2Th3:3.t12	word	guard	G5442	2Th3:3.10		
 2Th3:3	2Th3:3.t13	word	you	G4771	2Th3:3.08		
 2Th3:3	2Th3:3.t14	word	from	G575	2Th3:3.11		
-2Th3:3	2Th3:3.t15	word	the	G3588			2Th3:3.04+2Th3:3.12
+2Th3:3	2Th3:3.t15	word	the	G3588	2Th3:3.12		
 2Th3:3	2Th3:3.t16	word	evil	G4190	2Th3:3.13		
 2Th3:3	2Th3:3.t17	word	[one].	G4190	None		
 2Th3:3	2Th3:3.t18	Footnotes	Or <i>from evil</i>				
@@ -126,7 +126,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Th3:6	2Th3:6.t30	word	in	G2596	2Th3:6.05		
 2Th3:6	2Th3:6.t31	word	keeping	G2596	2Th3:6.21		
 2Th3:6	2Th3:6.t32	word	with	G2596	2Th3:6.21		
-2Th3:6	2Th3:6.t33	word	the	G3588			2Th3:6.07+2Th3:6.22
+2Th3:6	2Th3:6.t33	word	the	G3588	2Th3:6.22		
 2Th3:6	2Th3:6.t34	word	tradition	G3862	2Th3:6.23		
 2Th3:6	2Th3:6.t35	word	you	G3880	2Th3:6.13		
 2Th3:6	2Th3:6.t36	word	received	G3880	2Th3:6.25		
@@ -280,7 +280,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Th3:14	2Th3:14.t7	word	{does}	G3756	None		
 2Th3:14	2Th3:14.t8	word	not	G3756	2Th3:14.04		
 2Th3:14	2Th3:14.t9	word	obey	G5219	2Th3:14.05		
-2Th3:14	2Th3:14.t10	word	the	G3588			2Th3:14.06+2Th3:14.10
+2Th3:14	2Th3:14.t10	word	the	G3588	2Th3:14.06		
 2Th3:14	2Th3:14.t11	word	instructions	G3056	2Th3:14.07		
 2Th3:14	2Th3:14.t12	word	we	G3056	2Th3:14.07		
 2Th3:14	2Th3:14.t13	word	have	G3056	2Th3:14.07		
@@ -318,7 +318,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Th3:16	2Th3:16.t3	Paragraph Start					
 2Th3:16	2Th3:16.t4	word	Now	G1161	2Th3:16.02		
 2Th3:16	2Th3:16.t5	word	{may}	G3588	None		
-2Th3:16	2Th3:16.t6	word	the	G3588			2Th3:16.03+2Th3:16.05+2Th3:16.09+2Th3:16.16
+2Th3:16	2Th3:16.t6	word	the	G3588	2Th3:16.03		
 2Th3:16	2Th3:16.t7	word	Lord	G2962	2Th3:16.04		
 2Th3:16	2Th3:16.t8	word	of	G1515	2Th3:16.06		
 2Th3:16	2Th3:16.t9	word	peace	G1515	2Th3:16.06		
@@ -333,7 +333,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Th3:16	2Th3:16.t18	word	in	G1722	2Th3:16.13		
 2Th3:16	2Th3:16.t19	word	every	G3956	2Th3:16.14		
 2Th3:16	2Th3:16.t20	word	way.	G5158	2Th3:16.15		
-2Th3:16	2Th3:16.t21	word	The	G3588			2Th3:16.03+2Th3:16.05+2Th3:16.09+2Th3:16.16
+2Th3:16	2Th3:16.t21	word	The	G3588	2Th3:16.03		
 2Th3:16	2Th3:16.t22	word	Lord	G2962	2Th3:16.04		
 2Th3:16	2Th3:16.t23	word	[be]	G2962	None		
 2Th3:16	2Th3:16.t24	word	with	G3326	2Th3:16.18		
@@ -363,7 +363,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Th3:17	2Th3:17.t21	word	I	G1125	2Th3:17.14		
 2Th3:17	2Th3:17.t22	word	write.	G1125	2Th3:17.14		
 2Th3:18	2Th3:18.t1	Paragraph Start					
-2Th3:18	2Th3:18.t2	word	The	G3588			2Th3:18.01+2Th3:18.03
+2Th3:18	2Th3:18.t2	word	The	G3588	2Th3:18.01		
 2Th3:18	2Th3:18.t3	word	grace	G5485	2Th3:18.02		
 2Th3:18	2Th3:18.t4	word	of	G1473	2Th3:18.05		
 2Th3:18	2Th3:18.t5	word	our	G1473	2Th3:18.05		

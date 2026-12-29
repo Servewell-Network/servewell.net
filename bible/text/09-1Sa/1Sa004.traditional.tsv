@@ -221,7 +221,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa4:6	1Sa4:6.t33	word	LORD	H3068	1Sa4:6.27		
 1Sa4:6	1Sa4:6.t34	word	had	H935	1Sa4:6.28		
 1Sa4:6	1Sa4:6.t35	word	entered	H935	1Sa4:6.28		
-1Sa4:6	1Sa4:6.t36	word	the	H4264			1Sa4:6.7+1Sa4:6.13+1Sa4:6.15+1Sa4:6.17+1Sa4:6.21+1Sa4:6.31
+1Sa4:6	1Sa4:6.t36	word	the	H4264	1Sa4:6.31		
 1Sa4:6	1Sa4:6.t37	word	camp,	H4264	1Sa4:6.32		
 1Sa4:7	1Sa4:7.t1	word	the	H6430	1Sa4:7.3		
 1Sa4:7	1Sa4:7.t2	word	Philistines	H6430	1Sa4:7.4		
@@ -410,7 +410,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Sa4:14	1Sa4:14.t1	Paragraph Start					
 1Sa4:14	1Sa4:14.t2	word	Eli	H5941	1Sa4:14.3		
 1Sa4:14	1Sa4:14.t3	word	heard	H8085	1Sa4:14.2		
-1Sa4:14	1Sa4:14.t4	word	the	H6963			1Sa4:14.7+1Sa4:14.13+1Sa4:14.15+1Sa4:14.18
+1Sa4:14	1Sa4:14.t4	word	the	H6963	1Sa4:14.7		
 1Sa4:14	1Sa4:14.t5	word	outcry	H6963	1Sa4:14.8		
 1Sa4:14	1Sa4:14.t6	word	and	H559	1Sa4:14.9		
 1Sa4:14	1Sa4:14.t7	word	asked,	H559	1Sa4:14.10		

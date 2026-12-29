@@ -100,7 +100,7 @@ Eph5:5	Eph5:5.t18	word	has	G2192	Eph5:5.16
 Eph5:5	Eph5:5.t19	word	[any]	G3756	None		
 Eph5:5	Eph5:5.t20	word	inheritance	G2817	Eph5:5.17		
 Eph5:5	Eph5:5.t21	word	in	G1722	Eph5:5.18		
-Eph5:5	Eph5:5.t22	word	the	G3588			Eph5:5.19+Eph5:5.21
+Eph5:5	Eph5:5.t22	word	the	G3588	Eph5:5.19		
 Eph5:5	Eph5:5.t23	word	kingdom	G932	Eph5:5.20		
 Eph5:5	Eph5:5.t24	word	of	G5547	Eph5:5.22		
 Eph5:5	Eph5:5.t25	word	Christ	G5547	Eph5:5.22		
@@ -121,14 +121,14 @@ Eph5:6	Eph5:6.t11	word	because	G1223	Eph5:6.06
 Eph5:6	Eph5:6.t12	word	of	G1223	Eph5:6.06		
 Eph5:6	Eph5:6.t13	word	such	G3778	Eph5:6.07		
 Eph5:6	Eph5:6.t14	word	things	G3778	Eph5:6.07		
-Eph5:6	Eph5:6.t15	word	the	G3588			Eph5:6.10+Eph5:6.12+Eph5:6.15+Eph5:6.17
+Eph5:6	Eph5:6.t15	word	the	G3588	Eph5:6.10		
 Eph5:6	Eph5:6.t16	word	wrath	G3709	Eph5:6.11		
 Eph5:6	Eph5:6.t17	word	of	G2316	Eph5:6.13		
 Eph5:6	Eph5:6.t18	word	God	G2316	Eph5:6.13		
 Eph5:6	Eph5:6.t19	word	is	G2064	Eph5:6.09		
 Eph5:6	Eph5:6.t20	word	coming	G2064	Eph5:6.09		
 Eph5:6	Eph5:6.t21	word	on	G1909	Eph5:6.14		
-Eph5:6	Eph5:6.t22	word	the	G3588			Eph5:6.10+Eph5:6.12+Eph5:6.15+Eph5:6.17
+Eph5:6	Eph5:6.t22	word	the	G3588	Eph5:6.15		
 Eph5:6	Eph5:6.t23	word	sons	G5207	Eph5:6.16		
 Eph5:6	Eph5:6.t24	word	of	G543	Eph5:6.18		
 Eph5:6	Eph5:6.t25	word	disobedience.	G543	Eph5:6.18		
@@ -163,7 +163,7 @@ Eph5:9	Eph5:9.t1	word	for	G1063	Eph5:9.02
 Eph5:9	Eph5:9.t2	word	the	G3588			Eph5:9.01+Eph5:9.04
 Eph5:9	Eph5:9.t3	word	fruit	G2590	Eph5:9.03		
 Eph5:9	Eph5:9.t4	word	of	G3588	Eph5:9.04		
-Eph5:9	Eph5:9.t5	word	the	G3588			Eph5:9.01+Eph5:9.04
+Eph5:9	Eph5:9.t5	word	the	G3588	Eph5:9.04		
 Eph5:9	Eph5:9.t6	word	light	G5457	Eph5:9.05		
 Eph5:9	Eph5:9.t7	word	[consists]	G5457	None		
 Eph5:9	Eph5:9.t8	word	in	G1722	Eph5:9.06		
@@ -177,14 +177,14 @@ Eph5:10	Eph5:10.t2	word	and	G1381	Eph5:10.01
 Eph5:10	Eph5:10.t3	word	prove	G1381	Eph5:10.01		
 Eph5:10	Eph5:10.t4	word	what	G5101	Eph5:10.02		
 Eph5:10	Eph5:10.t5	word	pleases	G2101	Eph5:10.04		
-Eph5:10	Eph5:10.t6	word	the	G3588			Eph5:10.05
+Eph5:10	Eph5:10.t6	word	the	G3588	Eph5:10.05		
 Eph5:10	Eph5:10.t7	word	Lord.	G2962	Eph5:10.06		
 Eph5:11	Eph5:11.t1	Paragraph Start					
 Eph5:11	Eph5:11.t2	word	Have	G4790	Eph5:11.03		
 Eph5:11	Eph5:11.t3	word	no	G4790	Eph5:11.03		
 Eph5:11	Eph5:11.t4	word	fellowship	G4790	Eph5:11.03		
 Eph5:11	Eph5:11.t5	word	with	G4790	Eph5:11.03		
-Eph5:11	Eph5:11.t6	word	the	G3588			Eph5:11.04+Eph5:11.06+Eph5:11.08
+Eph5:11	Eph5:11.t6	word	the	G3588	Eph5:11.06		
 Eph5:11	Eph5:11.t7	word	fruitless	G175	Eph5:11.07		
 Eph5:11	Eph5:11.t8	word	deeds	G2041	Eph5:11.05		
 Eph5:11	Eph5:11.t9	word	of	G4655	Eph5:11.09		
@@ -210,7 +210,7 @@ Eph5:13	Eph5:13.t1	word	But	G1161	Eph5:13.02
 Eph5:13	Eph5:13.t2	word	everything	G3956	Eph5:13.03		
 Eph5:13	Eph5:13.t3	word	exposed	G1651	Eph5:13.04		
 Eph5:13	Eph5:13.t4	word	by	G5259	Eph5:13.05		
-Eph5:13	Eph5:13.t5	word	the	G3588			Eph5:13.01+Eph5:13.06
+Eph5:13	Eph5:13.t5	word	the	G3588	Eph5:13.06		
 Eph5:13	Eph5:13.t6	word	light	G5457	Eph5:13.07		
 Eph5:13	Eph5:13.t7	word	becomes	G5319	Eph5:13.08		
 Eph5:13	Eph5:13.t8	word	visible,	G5319	Eph5:13.08		
@@ -237,7 +237,7 @@ Eph5:14	Eph5:14.t10	Paragraph Start
 Eph5:14	Eph5:14.t11	word	rise	G450	Eph5:14.13		
 Eph5:14	Eph5:14.t12	word	up	G450	Eph5:14.13		
 Eph5:14	Eph5:14.t13	word	from	G1537	Eph5:14.14		
-Eph5:14	Eph5:14.t14	word	the	G3588			Eph5:14.03+Eph5:14.10+Eph5:14.15+Eph5:14.20
+Eph5:14	Eph5:14.t14	word	the	G3588	Eph5:14.15		
 Eph5:14	Eph5:14.t15	word	dead,	G3498	Eph5:14.16		
 Eph5:14	Eph5:14.t16	Paragraph Start					
 Eph5:14	Eph5:14.t17	word	and	G2532	Eph5:14.17		
@@ -262,10 +262,10 @@ Eph5:15	Eph5:15.t13	word	but	G235	Eph5:15.09
 Eph5:15	Eph5:15.t14	word	as	G5613	Eph5:15.10		
 Eph5:15	Eph5:15.t15	word	wise,	G4680	Eph5:15.11		
 Eph5:16	Eph5:16.t1	word	redeeming	G1805	Eph5:16.01		
-Eph5:16	Eph5:16.t2	word	the	G3588			Eph5:16.02+Eph5:16.05
+Eph5:16	Eph5:16.t2	word	the	G3588	Eph5:16.02		
 Eph5:16	Eph5:16.t3	word	time,	G2540	Eph5:16.03		
 Eph5:16	Eph5:16.t4	word	because	G3754	Eph5:16.04		
-Eph5:16	Eph5:16.t5	word	the	G3588			Eph5:16.02+Eph5:16.05
+Eph5:16	Eph5:16.t5	word	the	G3588	Eph5:16.05		
 Eph5:16	Eph5:16.t6	word	days	G2250	Eph5:16.06		
 Eph5:16	Eph5:16.t7	word	are	G1510	Eph5:16.08		
 Eph5:16	Eph5:16.t8	word	evil.	G4190	Eph5:16.07		
@@ -277,7 +277,7 @@ Eph5:17	Eph5:17.t5	word	foolish,	G878	Eph5:17.05
 Eph5:17	Eph5:17.t6	word	but	G235	Eph5:17.06		
 Eph5:17	Eph5:17.t7	word	understand	G4920	Eph5:17.07		
 Eph5:17	Eph5:17.t8	word	what	G5101	Eph5:17.08		
-Eph5:17	Eph5:17.t9	word	the	G3588			Eph5:17.09+Eph5:17.11
+Eph5:17	Eph5:17.t9	word	the	G3588	Eph5:17.11		
 Eph5:17	Eph5:17.t10	word	Lord’s	G2962	Eph5:17.12		
 Eph5:17	Eph5:17.t11	word	will	G2307	Eph5:17.10		
 Eph5:17	Eph5:17.t12	word	[is].	G2307	None		
@@ -317,7 +317,7 @@ Eph5:19	Eph5:19.t16	word	in	G3588	Eph5:19.13
 Eph5:19	Eph5:19.t17	word	your	G4771	Eph5:19.16		
 Eph5:19	Eph5:19.t18	word	hearts	G2588	Eph5:19.15		
 Eph5:19	Eph5:19.t19	word	to	G3588	Eph5:19.17		
-Eph5:19	Eph5:19.t20	word	the	G3588			Eph5:19.14+Eph5:19.17
+Eph5:19	Eph5:19.t20	word	the	G3588	Eph5:19.17		
 Eph5:19	Eph5:19.t21	word	Lord,	G2962	Eph5:19.18		
 Eph5:20	Eph5:20.t1	word	always	G3842	Eph5:20.02		
 Eph5:20	Eph5:20.t2	word	giving	G2168	Eph5:20.01		
@@ -357,7 +357,7 @@ Eph5:22	Eph5:22.t5	word	your	G2398	Eph5:22.04
 Eph5:22	Eph5:22.t6	word	husbands	G435	Eph5:22.05		
 Eph5:22	Eph5:22.t7	word	as	G5613	Eph5:22.07		
 Eph5:22	Eph5:22.t8	word	to	G3588	Eph5:22.08		
-Eph5:22	Eph5:22.t9	word	the	G3588			Eph5:22.01+Eph5:22.03+Eph5:22.08
+Eph5:22	Eph5:22.t9	word	the	G3588	Eph5:22.08		
 Eph5:22	Eph5:22.t10	word	Lord.	G2962	Eph5:22.09		
 Eph5:23	Eph5:23.t1	word	For	G3754	Eph5:23.01		
 Eph5:23	Eph5:23.t2	word	[the]	G435	None		
@@ -366,7 +366,7 @@ Eph5:23	Eph5:23.t4	word	is	G1510	Eph5:23.04
 Eph5:23	Eph5:23.t5	word	[the]	G2776	None		
 Eph5:23	Eph5:23.t6	word	head	G2776	Eph5:23.05		
 Eph5:23	Eph5:23.t7	word	of	G3588	Eph5:23.06		
-Eph5:23	Eph5:23.t8	word	the	G3588			Eph5:23.02+Eph5:23.06+Eph5:23.10+Eph5:23.13+Eph5:23.19
+Eph5:23	Eph5:23.t8	word	the	G3588	Eph5:23.06		
 Eph5:23	Eph5:23.t9	word	wife	G1135	Eph5:23.07		
 Eph5:23	Eph5:23.t10	word	as	G5613	Eph5:23.08		
 Eph5:23	Eph5:23.t11	word	Christ	G5547	Eph5:23.11		
@@ -374,7 +374,7 @@ Eph5:23	Eph5:23.t12	word	[is	G2776	None
 Eph5:23	Eph5:23.t13	word	the]	G2776	None		
 Eph5:23	Eph5:23.t14	word	head	G2776	Eph5:23.05		
 Eph5:23	Eph5:23.t15	word	of	G3588	Eph5:23.06		
-Eph5:23	Eph5:23.t16	word	the	G3588			Eph5:23.02+Eph5:23.06+Eph5:23.10+Eph5:23.13+Eph5:23.19
+Eph5:23	Eph5:23.t16	word	the	G3588	Eph5:23.13		
 Eph5:23	Eph5:23.t17	word	church,	G1577	Eph5:23.14		
 Eph5:23	Eph5:23.t18	word	[His]	G3588	None		
 Eph5:23	Eph5:23.t19	word	body,	G4983	Eph5:23.20		
@@ -386,7 +386,7 @@ Eph5:23	Eph5:23.t24	word	the]	G4990	None
 Eph5:23	Eph5:23.t25	word	Savior.	G4990	Eph5:23.18		
 Eph5:24	Eph5:24.t1	word	Now	G235	Eph5:24.01		
 Eph5:24	Eph5:24.t2	word	as	G5613	Eph5:24.02		
-Eph5:24	Eph5:24.t3	word	the	G3588			Eph5:24.03+Eph5:24.06+Eph5:24.10+Eph5:24.12
+Eph5:24	Eph5:24.t3	word	the	G3588	Eph5:24.03		
 Eph5:24	Eph5:24.t4	word	church	G1577	Eph5:24.04		
 Eph5:24	Eph5:24.t5	word	submits	G5293	Eph5:24.05		
 Eph5:24	Eph5:24.t6	word	to	G5547	Eph5:24.07		
@@ -410,7 +410,7 @@ Eph5:25	Eph5:25.t6	word	just	G2532	Eph5:25.08
 Eph5:25	Eph5:25.t7	word	as	G2531	Eph5:25.07		
 Eph5:25	Eph5:25.t8	word	Christ	G5547	Eph5:25.10		
 Eph5:25	Eph5:25.t9	word	loved	G25	Eph5:25.11		
-Eph5:25	Eph5:25.t10	word	the	G3588			Eph5:25.01+Eph5:25.04+Eph5:25.09+Eph5:25.12
+Eph5:25	Eph5:25.t10	word	the	G3588	Eph5:25.12		
 Eph5:25	Eph5:25.t11	word	church	G1577	Eph5:25.13		
 Eph5:25	Eph5:25.t12	word	and	G2532	Eph5:25.14		
 Eph5:25	Eph5:25.t13	word	gave	G3860	Eph5:25.16		
@@ -424,7 +424,7 @@ Eph5:26	Eph5:26.t3	word	her,	G846	Eph5:26.02
 Eph5:26	Eph5:26.t4	word	cleansing	G2511	Eph5:26.04		
 Eph5:26	Eph5:26.t5	word	[her]	G2511	None		
 Eph5:26	Eph5:26.t6	word	by	G3588	Eph5:26.05		
-Eph5:26	Eph5:26.t7	word	the	G3588			Eph5:26.05+Eph5:26.07
+Eph5:26	Eph5:26.t7	word	the	G3588	Eph5:26.05		
 Eph5:26	Eph5:26.t8	word	washing	G3067	Eph5:26.06		
 Eph5:26	Eph5:26.t9	word	with	G5204	Eph5:26.08		
 Eph5:26	Eph5:26.t10	word	water	G5204	Eph5:26.08		
@@ -493,7 +493,7 @@ Eph5:29	Eph5:29.t15	word	just	G2531	Eph5:29.13
 Eph5:29	Eph5:29.t16	word	as	G2531	Eph5:29.13		
 Eph5:29	Eph5:29.t17	word	Christ	G5547	Eph5:29.16		
 Eph5:29	Eph5:29.t18	word	[does]	G2532	None		
-Eph5:29	Eph5:29.t19	word	the	G3588			Eph5:29.04+Eph5:29.15+Eph5:29.17
+Eph5:29	Eph5:29.t19	word	the	G3588	Eph5:29.17		
 Eph5:29	Eph5:29.t20	word	church.	G1577	Eph5:29.18		
 Eph5:30	Eph5:30.t1	word	For	G3754	Eph5:30.01		
 Eph5:30	Eph5:30.t2	word	we	G1510	Eph5:30.03		
@@ -522,7 +522,7 @@ Eph5:31	Eph5:31.t16	word	to	G4314	Eph5:31.13
 Eph5:31	Eph5:31.t17	word	his	G846	Eph5:31.07		
 Eph5:31	Eph5:31.t18	word	wife,	G1135	Eph5:31.15		
 Eph5:31	Eph5:31.t19	word	and	G2532	Eph5:31.17		
-Eph5:31	Eph5:31.t20	word	the	G3588			Eph5:31.05+Eph5:31.09+Eph5:31.14+Eph5:31.19
+Eph5:31	Eph5:31.t20	word	the	G3588	Eph5:31.19		
 Eph5:31	Eph5:31.t21	word	two	G1417	Eph5:31.20		
 Eph5:31	Eph5:31.t22	word	will	G1510	Eph5:31.18		
 Eph5:31	Eph5:31.t23	word	become	G1510	Eph5:31.18		
@@ -540,7 +540,7 @@ Eph5:32	Eph5:32.t8	word	speaking	G3004	Eph5:32.08
 Eph5:32	Eph5:32.t9	word	about	G1519	Eph5:32.09		
 Eph5:32	Eph5:32.t10	word	Christ	G5547	Eph5:32.10		
 Eph5:32	Eph5:32.t11	word	and	G2532	Eph5:32.11		
-Eph5:32	Eph5:32.t12	word	the	G3588			Eph5:32.01+Eph5:32.13
+Eph5:32	Eph5:32.t12	word	the	G3588	Eph5:32.13		
 Eph5:32	Eph5:32.t13	word	church.	G1577	Eph5:32.14		
 Eph5:33	Eph5:33.t1	word	Nevertheless,	G4133	Eph5:33.01		
 Eph5:33	Eph5:33.t2	word	each	G1538	Eph5:33.07		

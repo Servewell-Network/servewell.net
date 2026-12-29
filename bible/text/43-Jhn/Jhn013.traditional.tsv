@@ -6,7 +6,7 @@ Jhn13:1	Jhn13:1.t4	word	was]	G1161	None
 Jhn13:1	Jhn13:1.t5	word	now	G1161	Jhn13:1.02		
 Jhn13:1	Jhn13:1.t6	word	just	G4253	Jhn13:1.01		
 Jhn13:1	Jhn13:1.t7	word	before	G4253	Jhn13:1.01		
-Jhn13:1	Jhn13:1.t8	word	the	G3588			Jhn13:1.03+Jhn13:1.05+Jhn13:1.08+Jhn13:1.13+Jhn13:1.18+Jhn13:1.22+Jhn13:1.25+Jhn13:1.27+Jhn13:1.29
+Jhn13:1	Jhn13:1.t8	word	the	G3588	Jhn13:1.05		
 Jhn13:1	Jhn13:1.t9	word	Passover	G3957	Jhn13:1.06		
 Jhn13:1	Jhn13:1.t10	word	Feast,	G1859	Jhn13:1.04		
 Jhn13:1	Jhn13:1.t11	word	[and]	G2424	None		
@@ -24,7 +24,7 @@ Jhn13:1	Jhn13:1.t22	word	world	G2889	Jhn13:1.19
 Jhn13:1	Jhn13:1.t23	word	[and	G4314	None		
 Jhn13:1	Jhn13:1.t24	word	return]	G4314	None		
 Jhn13:1	Jhn13:1.t25	word	to	G4314	Jhn13:1.21		
-Jhn13:1	Jhn13:1.t26	word	the	G3588			Jhn13:1.03+Jhn13:1.05+Jhn13:1.08+Jhn13:1.13+Jhn13:1.18+Jhn13:1.22+Jhn13:1.25+Jhn13:1.27+Jhn13:1.29
+Jhn13:1	Jhn13:1.t26	word	the	G3588	Jhn13:1.22		
 Jhn13:1	Jhn13:1.t27	word	Father.	G3962	Jhn13:1.23		
 Jhn13:1	Jhn13:1.t28	word	Having	G25	Jhn13:1.24		
 Jhn13:1	Jhn13:1.t29	word	loved	G25	Jhn13:1.24		
@@ -33,7 +33,7 @@ Jhn13:1	Jhn13:1.t31	word	own	G2398	Jhn13:1.26
 Jhn13:1	Jhn13:1.t32	word	who	G3588	Jhn13:1.27		
 Jhn13:1	Jhn13:1.t33	word	[were]	G3588	None		
 Jhn13:1	Jhn13:1.t34	word	in	G1722	Jhn13:1.28		
-Jhn13:1	Jhn13:1.t35	word	the	G3588			Jhn13:1.03+Jhn13:1.05+Jhn13:1.08+Jhn13:1.13+Jhn13:1.18+Jhn13:1.22+Jhn13:1.25+Jhn13:1.27+Jhn13:1.29
+Jhn13:1	Jhn13:1.t35	word	the	G3588	Jhn13:1.29		
 Jhn13:1	Jhn13:1.t36	word	world,	G2889	Jhn13:1.30		
 Jhn13:1	Jhn13:1.t37	word	He	G25	Jhn13:1.33		
 Jhn13:1	Jhn13:1.t38	word	loved	G25	Jhn13:1.33		
@@ -49,13 +49,13 @@ Jhn13:2	Jhn13:2.t3	word	meal	G1173	Jhn13:2.02
 Jhn13:2	Jhn13:2.t4	word	was	G1096	Jhn13:2.03		
 Jhn13:2	Jhn13:2.t5	word	underway,	G1096	Jhn13:2.03		
 Jhn13:2	Jhn13:2.t6	word	[and]	G3588	None		
-Jhn13:2	Jhn13:2.t7	word	the	G3588			Jhn13:2.04+Jhn13:2.09
+Jhn13:2	Jhn13:2.t7	word	the	G3588	Jhn13:2.04		
 Jhn13:2	Jhn13:2.t8	word	devil	G1228	Jhn13:2.05		
 Jhn13:2	Jhn13:2.t9	word	{had}	G2235	None		
 Jhn13:2	Jhn13:2.t10	word	already	G2235	Jhn13:2.06		
 Jhn13:2	Jhn13:2.t11	word	put	G906	Jhn13:2.07		
 Jhn13:2	Jhn13:2.t12	word	into	G1519	Jhn13:2.08		
-Jhn13:2	Jhn13:2.t13	word	the	G3588			Jhn13:2.04+Jhn13:2.09
+Jhn13:2	Jhn13:2.t13	word	the	G3588	Jhn13:2.09		
 Jhn13:2	Jhn13:2.t14	word	heart	G2588	Jhn13:2.10		
 Jhn13:2	Jhn13:2.t15	word	of	G2455	Jhn13:2.14		
 Jhn13:2	Jhn13:2.t16	word	Judas,	G2455	Jhn13:2.14		
@@ -71,7 +71,7 @@ Jhn13:3	Jhn13:3.t1	Paragraph Start
 Jhn13:3	Jhn13:3.t2	word	[Jesus]	G1492	None		
 Jhn13:3	Jhn13:3.t3	word	knew	G1492	Jhn13:3.01		
 Jhn13:3	Jhn13:3.t4	word	that	G3754	Jhn13:3.04		
-Jhn13:3	Jhn13:3.t5	word	the	G3588			Jhn13:3.02+Jhn13:3.08+Jhn13:3.11+Jhn13:3.20
+Jhn13:3	Jhn13:3.t5	word	the	G3588	Jhn13:3.08		
 Jhn13:3	Jhn13:3.t6	word	Father	G3962	Jhn13:3.09		
 Jhn13:3	Jhn13:3.t7	word	had	G1325	Jhn13:3.06		
 Jhn13:3	Jhn13:3.t8	word	delivered	G1325	Jhn13:3.06		
@@ -97,7 +97,7 @@ Jhn13:4	Jhn13:4.t2	word	He	G1453	Jhn13:4.01
 Jhn13:4	Jhn13:4.t3	word	got	G1453	Jhn13:4.01		
 Jhn13:4	Jhn13:4.t4	word	up	G1453	Jhn13:4.01		
 Jhn13:4	Jhn13:4.t5	word	from	G1537	Jhn13:4.02		
-Jhn13:4	Jhn13:4.t6	word	the	G3588			Jhn13:4.03+Jhn13:4.07
+Jhn13:4	Jhn13:4.t6	word	the	G3588	Jhn13:4.03		
 Jhn13:4	Jhn13:4.t7	word	supper,	G1173	Jhn13:4.04		
 Jhn13:4	Jhn13:4.t8	word	laid	G5087	Jhn13:4.06		
 Jhn13:4	Jhn13:4.t9	word	aside	G5087	Jhn13:4.06		
@@ -123,14 +123,14 @@ Jhn13:5	Jhn13:5.t9	word	and	G2532	Jhn13:5.07
 Jhn13:5	Jhn13:5.t10	word	began	G756	Jhn13:5.08		
 Jhn13:5	Jhn13:5.t11	word	to	G3538	Jhn13:5.09		
 Jhn13:5	Jhn13:5.t12	word	wash	G3538	Jhn13:5.09		
-Jhn13:5	Jhn13:5.t13	word	the	G3588			Jhn13:5.05+Jhn13:5.10+Jhn13:5.12+Jhn13:5.16
+Jhn13:5	Jhn13:5.t13	word	the	G3588	Jhn13:5.12		
 Jhn13:5	Jhn13:5.t14	word	disciples’	G3101	Jhn13:5.13		
 Jhn13:5	Jhn13:5.t15	word	feet	G4228	Jhn13:5.11		
 Jhn13:5	Jhn13:5.t16	word	and	G2532	Jhn13:5.14		
 Jhn13:5	Jhn13:5.t17	word	dry	G1591	Jhn13:5.15		
 Jhn13:5	Jhn13:5.t18	word	[them]	G1591	None		
 Jhn13:5	Jhn13:5.t19	word	with	G3588	Jhn13:5.16		
-Jhn13:5	Jhn13:5.t20	word	the	G3588			Jhn13:5.05+Jhn13:5.10+Jhn13:5.12+Jhn13:5.16
+Jhn13:5	Jhn13:5.t20	word	the	G3588	Jhn13:5.16		
 Jhn13:5	Jhn13:5.t21	word	towel	G3012	Jhn13:5.17		
 Jhn13:5	Jhn13:5.t22	word	that	G3739	Jhn13:5.18		
 Jhn13:5	Jhn13:5.t23	word	was	G1510	Jhn13:5.19		
@@ -362,7 +362,7 @@ Jhn13:16	Jhn13:16.t16	word	a	G652			Jhn13:16.09+Jhn13:16.15
 Jhn13:16	Jhn13:16.t17	word	messenger	G652	Jhn13:16.13		
 Jhn13:16	Jhn13:16.t18	word	greater	G3173	Jhn13:16.14		
 Jhn13:16	Jhn13:16.t19	word	than	G3173	Jhn13:16.14		
-Jhn13:16	Jhn13:16.t20	word	the	G3588			Jhn13:16.09+Jhn13:16.15
+Jhn13:16	Jhn13:16.t20	word	the	G3588	Jhn13:16.15		
 Jhn13:16	Jhn13:16.t21	word	[one	G3588	None		
 Jhn13:16	Jhn13:16.t22	word	who]	G3588	None		
 Jhn13:16	Jhn13:16.t23	word	sent	G3992	Jhn13:16.16		
@@ -403,7 +403,7 @@ Jhn13:18	Jhn13:18.t19	word	this	G2443	Jhn13:18.11
 Jhn13:18	Jhn13:18.t20	word	is	G2443	Jhn13:18.11		
 Jhn13:18	Jhn13:18.t21	word	to	G2443	Jhn13:18.11		
 Jhn13:18	Jhn13:18.t22	word	fulfill	G4137	Jhn13:18.14		
-Jhn13:18	Jhn13:18.t23	word	the	G3588			Jhn13:18.12+Jhn13:18.15+Jhn13:18.19+Jhn13:18.24
+Jhn13:18	Jhn13:18.t23	word	the	G3588	Jhn13:18.12		
 Jhn13:18	Jhn13:18.t24	word	Scripture:	G1124	Jhn13:18.13		
 Jhn13:18	Jhn13:18.t25	word	‘The	G3588			Jhn13:18.12+Jhn13:18.15+Jhn13:18.19+Jhn13:18.24
 Jhn13:18	Jhn13:18.t26	word	one	G3588	Jhn13:18.15		
@@ -459,7 +459,7 @@ Jhn13:20	Jhn13:20.t15	word	whoever	G3588	Jhn13:20.12
 Jhn13:20	Jhn13:20.t16	word	receives	G2983	Jhn13:20.15		
 Jhn13:20	Jhn13:20.t17	word	Me	G1473	Jhn13:20.14		
 Jhn13:20	Jhn13:20.t18	word	receives	G2983	Jhn13:20.16		
-Jhn13:20	Jhn13:20.t19	word	the	G3588			Jhn13:20.05+Jhn13:20.12+Jhn13:20.17
+Jhn13:20	Jhn13:20.t19	word	the	G3588	Jhn13:20.17		
 Jhn13:20	Jhn13:20.t20	word	[One	G3588	None		
 Jhn13:20	Jhn13:20.t21	word	who]	G3588	None		
 Jhn13:20	Jhn13:20.t22	word	sent	G3992	Jhn13:20.18		
@@ -491,7 +491,7 @@ Jhn13:21	Jhn13:21.t24	word	betray	G3860	Jhn13:21.20
 Jhn13:21	Jhn13:21.t25	word	Me.”	G1473	Jhn13:21.21		
 Jhn13:21	Jhn13:21.t26	End Text	</span>				
 Jhn13:22	Jhn13:22.t1	Paragraph Start					
-Jhn13:22	Jhn13:22.t2	word	The	G3588			Jhn13:22.05
+Jhn13:22	Jhn13:22.t2	word	The	G3588	Jhn13:22.05		
 Jhn13:22	Jhn13:22.t3	word	disciples	G3101	Jhn13:22.06		
 Jhn13:22	Jhn13:22.t4	word	looked	G991	Jhn13:22.01		
 Jhn13:22	Jhn13:22.t5	word	at	G1519	Jhn13:22.03		
@@ -568,7 +568,7 @@ Jhn13:26	Jhn13:26.t20	End Text	</span>
 Jhn13:26	Jhn13:26.t21	word	Then	G3767	Jhn13:26.17		
 Jhn13:26	Jhn13:26.t22	word	He	G846	Jhn13:26.05		
 Jhn13:26	Jhn13:26.t23	word	dipped	G911	Jhn13:26.16		
-Jhn13:26	Jhn13:26.t24	word	the	G3588			Jhn13:26.03+Jhn13:26.10+Jhn13:26.18
+Jhn13:26	Jhn13:26.t24	word	the	G3588	Jhn13:26.18		
 Jhn13:26	Jhn13:26.t25	word	morsel	G5596	Jhn13:26.19		
 Jhn13:26	Jhn13:26.t26	word	and	G2532	Jhn13:26.21		
 Jhn13:26	Jhn13:26.t27	word	gave	G1325	Jhn13:26.22		
@@ -584,7 +584,7 @@ Jhn13:27	Jhn13:27.t2	word	when	G2532	Jhn13:27.01
 Jhn13:27	Jhn13:27.t3	word	Judas	G2532	Jhn13:27.01		
 Jhn13:27	Jhn13:27.t4	word	had	G2532	Jhn13:27.01		
 Jhn13:27	Jhn13:27.t5	word	taken]	G2532	None		
-Jhn13:27	Jhn13:27.t6	word	the	G3588			Jhn13:27.03+Jhn13:27.09+Jhn13:27.14
+Jhn13:27	Jhn13:27.t6	word	the	G3588	Jhn13:27.03		
 Jhn13:27	Jhn13:27.t7	word	morsel,	G5596	Jhn13:27.04		
 Jhn13:27	Jhn13:27.t8	word	Satan	G4567	Jhn13:27.10		
 Jhn13:27	Jhn13:27.t9	word	entered	G1525	Jhn13:27.06		
@@ -623,7 +623,7 @@ Jhn13:28	Jhn13:28.t14	word	him.	G846	Jhn13:28.10
 Jhn13:29	Jhn13:29.t1	word	Since	G1893	Jhn13:29.04		
 Jhn13:29	Jhn13:29.t2	word	Judas	G2455	Jhn13:29.09		
 Jhn13:29	Jhn13:29.t3	word	kept	G2192	Jhn13:29.07		
-Jhn13:29	Jhn13:29.t4	word	the	G3588			Jhn13:29.05+Jhn13:29.08+Jhn13:29.13+Jhn13:29.20+Jhn13:29.23
+Jhn13:29	Jhn13:29.t4	word	the	G3588	Jhn13:29.05		
 Jhn13:29	Jhn13:29.t5	word	money	G1101	Jhn13:29.06		
 Jhn13:29	Jhn13:29.t6	word	bag,	G1101	Jhn13:29.06		
 Jhn13:29	Jhn13:29.t7	word	some	G5100	Jhn13:29.01		
@@ -639,14 +639,14 @@ Jhn13:29	Jhn13:29.t16	word	what	G3739	Jhn13:29.16
 Jhn13:29	Jhn13:29.t17	word	was	G2192	Jhn13:29.18		
 Jhn13:29	Jhn13:29.t18	word	needed	G5532	Jhn13:29.17		
 Jhn13:29	Jhn13:29.t19	word	for	G1519	Jhn13:29.19		
-Jhn13:29	Jhn13:29.t20	word	the	G3588			Jhn13:29.05+Jhn13:29.08+Jhn13:29.13+Jhn13:29.20+Jhn13:29.23
+Jhn13:29	Jhn13:29.t20	word	the	G3588	Jhn13:29.20		
 Jhn13:29	Jhn13:29.t21	word	feast,	G1859	Jhn13:29.21		
 Jhn13:29	Jhn13:29.t22	word	or	G2228	Jhn13:29.22		
 Jhn13:29	Jhn13:29.t23	word	to	G2443	Jhn13:29.23		
 Jhn13:29	Jhn13:29.t24	word	give	G1325	Jhn13:29.27		
 Jhn13:29	Jhn13:29.t25	word	something	G5100	Jhn13:29.26		
 Jhn13:29	Jhn13:29.t26	word	to	G3588	Jhn13:29.12		
-Jhn13:29	Jhn13:29.t27	word	the	G3588			Jhn13:29.05+Jhn13:29.08+Jhn13:29.13+Jhn13:29.20+Jhn13:29.23
+Jhn13:29	Jhn13:29.t27	word	the	G3588	Jhn13:29.23		
 Jhn13:29	Jhn13:29.t28	word	poor.	G4434	Jhn13:29.24		
 Jhn13:30	Jhn13:30.t1	word	As	G2983	Jhn13:30.01		
 Jhn13:30	Jhn13:30.t2	word	soon	G2983	Jhn13:30.01		
@@ -654,7 +654,7 @@ Jhn13:30	Jhn13:30.t3	word	as	G2983	Jhn13:30.01
 Jhn13:30	Jhn13:30.t4	word	he	G2983	Jhn13:30.01		
 Jhn13:30	Jhn13:30.t5	word	had	G2983	Jhn13:30.01		
 Jhn13:30	Jhn13:30.t6	word	received	G2983	Jhn13:30.01		
-Jhn13:30	Jhn13:30.t7	word	the	G3588			Jhn13:30.03
+Jhn13:30	Jhn13:30.t7	word	the	G3588	Jhn13:30.03		
 Jhn13:30	Jhn13:30.t8	word	morsel,	G5596	Jhn13:30.04		
 Jhn13:30	Jhn13:30.t9	word	[Judas]	G1565	None		
 Jhn13:30	Jhn13:30.t10	word	went	G1831	Jhn13:30.06		
@@ -674,7 +674,7 @@ Jhn13:31	Jhn13:31.t9	word	Jesus	G2424	Jhn13:31.06
 Jhn13:31	Jhn13:31.t10	word	said,	G3004	Jhn13:31.04		
 Jhn13:31	Jhn13:31.t11	Paragraph Start					
 Jhn13:31	Jhn13:31.t12	word	“Now	G3568	Jhn13:31.07		
-Jhn13:31	Jhn13:31.t13	word	the	G3588			Jhn13:31.05+Jhn13:31.09+Jhn13:31.11+Jhn13:31.14
+Jhn13:31	Jhn13:31.t13	word	the	G3588	Jhn13:31.09		
 Jhn13:31	Jhn13:31.t14	word	Son	G5207	Jhn13:31.10		
 Jhn13:31	Jhn13:31.t15	word	of	G444	Jhn13:31.12		
 Jhn13:31	Jhn13:31.t16	word	Man	G444	Jhn13:31.12		
@@ -730,7 +730,7 @@ Jhn13:33	Jhn13:33.t19	word	as	G2531	Jhn13:33.10
 Jhn13:33	Jhn13:33.t20	word	I	G2036	Jhn13:33.11		
 Jhn13:33	Jhn13:33.t21	word	said	G2036	Jhn13:33.11		
 Jhn13:33	Jhn13:33.t22	word	to	G3588	Jhn13:33.12		
-Jhn13:33	Jhn13:33.t23	word	the	G3588			Jhn13:33.12
+Jhn13:33	Jhn13:33.t23	word	the	G3588	Jhn13:33.12		
 Jhn13:33	Jhn13:33.t24	word	Jews,	G2453	Jhn13:33.13		
 Jhn13:33	Jhn13:33.t25	word	so	G2532	Jhn13:33.22		
 Jhn13:33	Jhn13:33.t26	word	now	G737	Jhn13:33.25		

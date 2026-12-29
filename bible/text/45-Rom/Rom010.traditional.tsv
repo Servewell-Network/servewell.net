@@ -73,12 +73,12 @@ Rom10:4	Rom10:4.t15	word	believes.	G4100	Rom10:4.09
 Rom10:5	Rom10:5.t1	Paragraph Start					
 Rom10:5	Rom10:5.t2	word	For	G1063	Rom10:5.02		
 Rom10:5	Rom10:5.t3	word	concerning	G3588	Rom10:5.04		
-Rom10:5	Rom10:5.t4	word	the	G3588			Rom10:5.04+Rom10:5.06+Rom10:5.08+Rom10:5.11
+Rom10:5	Rom10:5.t4	word	the	G3588	Rom10:5.04		
 Rom10:5	Rom10:5.t5	word	righteousness	G1343	Rom10:5.05		
 Rom10:5	Rom10:5.t6	word	that	G3588	Rom10:5.06		
 Rom10:5	Rom10:5.t7	word	is	G1537	Rom10:5.07		
 Rom10:5	Rom10:5.t8	word	by	G1537	Rom10:5.07		
-Rom10:5	Rom10:5.t9	word	the	G3588			Rom10:5.04+Rom10:5.06+Rom10:5.08+Rom10:5.11
+Rom10:5	Rom10:5.t9	word	the	G3588	Rom10:5.08		
 Rom10:5	Rom10:5.t10	word	law,	G3551	Rom10:5.09		
 Rom10:5	Rom10:5.t11	word	Moses	G3475	Rom10:5.01		
 Rom10:5	Rom10:5.t12	word	writes:	G1125	Rom10:5.03		
@@ -124,7 +124,7 @@ Rom10:7	Rom10:7.t2	word	‘Who	G5101	Rom10:7.02
 Rom10:7	Rom10:7.t3	word	will	G2597	Rom10:7.03		
 Rom10:7	Rom10:7.t4	word	descend	G2597	Rom10:7.03		
 Rom10:7	Rom10:7.t5	word	into	G1519	Rom10:7.04		
-Rom10:7	Rom10:7.t6	word	the	G3588			Rom10:7.05
+Rom10:7	Rom10:7.t6	word	the	G3588	Rom10:7.05		
 Rom10:7	Rom10:7.t7	word	Abyss?’	G12	Rom10:7.06		
 Rom10:7	Rom10:7.t8	Footnotes	See Deuteronomy 30:13.				
 Rom10:7	Rom10:7.t9	word	(that	G3778	Rom10:7.07		
@@ -142,7 +142,7 @@ Rom10:8	Rom10:8.t3	word	what	G5101	Rom10:8.02
 Rom10:8	Rom10:8.t4	word	does	G3004	Rom10:8.03		
 Rom10:8	Rom10:8.t5	word	it	G3004	Rom10:8.03		
 Rom10:8	Rom10:8.t6	word	say?	G3004	Rom10:8.03		
-Rom10:8	Rom10:8.t7	word	“The	G3588			Rom10:8.06+Rom10:8.10+Rom10:8.15+Rom10:8.20+Rom10:8.22
+Rom10:8	Rom10:8.t7	word	“The	G3588	Rom10:8.06		
 Rom10:8	Rom10:8.t8	word	word	G4487	Rom10:8.07		
 Rom10:8	Rom10:8.t9	word	is	G1510	Rom10:8.08		
 Rom10:8	Rom10:8.t10	word	near	G1451	Rom10:8.04		
@@ -159,7 +159,7 @@ Rom10:8	Rom10:8.t20	word	heart,”	G2588	Rom10:8.16
 Rom10:8	Rom10:8.t21	Footnotes	Deuteronomy 30:14				
 Rom10:8	Rom10:8.t22	word	that	G3778	Rom10:8.18		
 Rom10:8	Rom10:8.t23	word	is,	G1510	Rom10:8.19		
-Rom10:8	Rom10:8.t24	word	the	G3588			Rom10:8.06+Rom10:8.10+Rom10:8.15+Rom10:8.20+Rom10:8.22
+Rom10:8	Rom10:8.t24	word	the	G3588	Rom10:8.20		
 Rom10:8	Rom10:8.t25	word	word	G4487	Rom10:8.21		
 Rom10:8	Rom10:8.t26	word	of	G4102	Rom10:8.23		
 Rom10:8	Rom10:8.t27	word	faith	G4102	Rom10:8.23		
@@ -215,7 +215,7 @@ Rom10:11	Rom10:11.t2	word	[It	G1063	None
 Rom10:11	Rom10:11.t3	word	is]	G1063	None		
 Rom10:11	Rom10:11.t4	word	just	G1063	Rom10:11.02		
 Rom10:11	Rom10:11.t5	word	as	G1063	Rom10:11.02		
-Rom10:11	Rom10:11.t6	word	the	G3588			Rom10:11.03+Rom10:11.06
+Rom10:11	Rom10:11.t6	word	the	G3588	Rom10:11.03		
 Rom10:11	Rom10:11.t7	word	Scripture	G1124	Rom10:11.04		
 Rom10:11	Rom10:11.t8	word	says:	G3004	Rom10:11.01		
 Rom10:11	Rom10:11.t9	word	“Anyone	G3956	Rom10:11.05		
@@ -260,7 +260,7 @@ Rom10:13	Rom10:13.t2	word	“Everyone	G3956	Rom10:13.01
 Rom10:13	Rom10:13.t3	word	who	G3956	Rom10:13.01		
 Rom10:13	Rom10:13.t4	word	calls	G1941	Rom10:13.05		
 Rom10:13	Rom10:13.t5	word	on	G1941	Rom10:13.05		
-Rom10:13	Rom10:13.t6	word	the	G3588			Rom10:13.06
+Rom10:13	Rom10:13.t6	word	the	G3588	Rom10:13.06		
 Rom10:13	Rom10:13.t7	word	name	G3686	Rom10:13.07		
 Rom10:13	Rom10:13.t8	word	of	G2962	Rom10:13.08		
 Rom10:13	Rom10:13.t9	word	[the]	G2962	None		
@@ -323,7 +323,7 @@ Rom10:15	Rom10:15.t13	word	written:	G1125	Rom10:15.08
 Rom10:15	Rom10:15.t14	word	“How	G5613	Rom10:15.09		
 Rom10:15	Rom10:15.t15	word	beautiful	G5611	Rom10:15.10		
 Rom10:15	Rom10:15.t16	word	[are]	G5611	None		
-Rom10:15	Rom10:15.t17	word	the	G3588			Rom10:15.11+Rom10:15.13+Rom10:15.16+Rom10:15.18
+Rom10:15	Rom10:15.t17	word	the	G3588	Rom10:15.11		
 Rom10:15	Rom10:15.t18	word	feet	G4228	Rom10:15.12		
 Rom10:15	Rom10:15.t19	word	of	G3588	Rom10:15.13		
 Rom10:15	Rom10:15.t20	word	those	G3588	Rom10:15.13		
@@ -339,7 +339,7 @@ Rom10:16	Rom10:16.t4	word	all	G3956	Rom10:16.03
 Rom10:16	Rom10:16.t5	word	of	G3956	Rom10:16.03		
 Rom10:16	Rom10:16.t6	word	them	G3956	Rom10:16.03		
 Rom10:16	Rom10:16.t7	word	welcomed	G5219	Rom10:16.04		
-Rom10:16	Rom10:16.t8	word	the	G3588			Rom10:16.05+Rom10:16.13
+Rom10:16	Rom10:16.t8	word	the	G3588	Rom10:16.05		
 Rom10:16	Rom10:16.t9	word	good	G2098	Rom10:16.06		
 Rom10:16	Rom10:16.t10	word	news.	G2098	Rom10:16.06		
 Rom10:16	Rom10:16.t11	word	For	G1063	Rom10:16.08		
@@ -383,16 +383,16 @@ Rom10:18	Rom10:18.t16	word	gone	G1831	Rom10:18.11
 Rom10:18	Rom10:18.t17	word	out	G1831	Rom10:18.11		
 Rom10:18	Rom10:18.t18	word	into	G1519	Rom10:18.07		
 Rom10:18	Rom10:18.t19	word	all	G3956	Rom10:18.08		
-Rom10:18	Rom10:18.t20	word	the	G3588			Rom10:18.09+Rom10:18.12+Rom10:18.17+Rom10:18.19+Rom10:18.21
+Rom10:18	Rom10:18.t20	word	the	G3588	Rom10:18.09		
 Rom10:18	Rom10:18.t21	word	earth,	G1093	Rom10:18.10		
 Rom10:18	Rom10:18.t22	Paragraph Start					
 Rom10:18	Rom10:18.t23	word	their	G846	Rom10:18.23		
 Rom10:18	Rom10:18.t24	word	words	G4487	Rom10:18.22		
 Rom10:18	Rom10:18.t25	word	to	G1519	Rom10:18.16		
-Rom10:18	Rom10:18.t26	word	the	G3588			Rom10:18.09+Rom10:18.12+Rom10:18.17+Rom10:18.19+Rom10:18.21
+Rom10:18	Rom10:18.t26	word	the	G3588	Rom10:18.17		
 Rom10:18	Rom10:18.t27	word	ends	G4009	Rom10:18.18		
 Rom10:18	Rom10:18.t28	word	of	G3588	Rom10:18.19		
-Rom10:18	Rom10:18.t29	word	the	G3588			Rom10:18.09+Rom10:18.12+Rom10:18.17+Rom10:18.19+Rom10:18.21
+Rom10:18	Rom10:18.t29	word	the	G3588	Rom10:18.19		
 Rom10:18	Rom10:18.t30	word	world.”	G3625	Rom10:18.20		
 Rom10:18	Rom10:18.t31	Footnotes	Psalm 19:4 (see also LXX)				
 Rom10:19	Rom10:19.t1	Paragraph Start					

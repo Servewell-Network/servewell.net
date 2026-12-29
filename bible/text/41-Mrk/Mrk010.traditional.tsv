@@ -10,12 +10,12 @@ Mrk10:1	Mrk10:1.t8	word	place	G1564	Mrk10:1.02
 Mrk10:1	Mrk10:1.t9	word	[and]	G2064	None		
 Mrk10:1	Mrk10:1.t10	word	went	G2064	Mrk10:1.04		
 Mrk10:1	Mrk10:1.t11	word	into	G1519	Mrk10:1.05		
-Mrk10:1	Mrk10:1.t12	word	the	G3588			Mrk10:1.06+Mrk10:1.08+Mrk10:1.11+Mrk10:1.13
+Mrk10:1	Mrk10:1.t12	word	the	G3588	Mrk10:1.06		
 Mrk10:1	Mrk10:1.t13	word	region	G3725	Mrk10:1.07		
 Mrk10:1	Mrk10:1.t14	word	of	G2449	Mrk10:1.09		
 Mrk10:1	Mrk10:1.t15	word	Judea,	G2449	Mrk10:1.09		
 Mrk10:1	Mrk10:1.t16	word	beyond	G4008	Mrk10:1.12		
-Mrk10:1	Mrk10:1.t17	word	the	G3588			Mrk10:1.06+Mrk10:1.08+Mrk10:1.11+Mrk10:1.13
+Mrk10:1	Mrk10:1.t17	word	the	G3588	Mrk10:1.13		
 Mrk10:1	Mrk10:1.t18	word	Jordan.	G2446	Mrk10:1.14		
 Mrk10:1	Mrk10:1.t19	word	Again	G3825	Mrk10:1.17		
 Mrk10:1	Mrk10:1.t20	word	[the]	G3793	None		
@@ -129,7 +129,7 @@ Mrk10:7	Mrk10:7.t16	word	his	G846	Mrk10:7.16
 Mrk10:7	Mrk10:7.t17	word	wife,	G1135	Mrk10:7.15		
 Mrk10:7	Mrk10:7.t18	Footnotes	NE and WH do not include <i>and be united to his wife.</i>				
 Mrk10:8	Mrk10:8.t1	word	and	G2532	Mrk10:8.01		
-Mrk10:8	Mrk10:8.t2	word	the	G3588			Mrk10:8.03
+Mrk10:8	Mrk10:8.t2	word	the	G3588	Mrk10:8.03		
 Mrk10:8	Mrk10:8.t3	word	two	G1417	Mrk10:8.04		
 Mrk10:8	Mrk10:8.t4	word	will	G1510	Mrk10:8.02		
 Mrk10:8	Mrk10:8.t5	word	become	G1510	Mrk10:8.02		
@@ -162,9 +162,9 @@ Mrk10:10	Mrk10:10.t3	word	[they	G2532	None
 Mrk10:10	Mrk10:10.t4	word	were]	G2532	None		
 Mrk10:10	Mrk10:10.t5	word	back	G3825	Mrk10:10.05		
 Mrk10:10	Mrk10:10.t6	word	inside	G1519	Mrk10:10.02		
-Mrk10:10	Mrk10:10.t7	word	the	G3588			Mrk10:10.03+Mrk10:10.06+Mrk10:10.10
+Mrk10:10	Mrk10:10.t7	word	the	G3588	Mrk10:10.03		
 Mrk10:10	Mrk10:10.t8	word	house,	G3614	Mrk10:10.04		
-Mrk10:10	Mrk10:10.t9	word	the	G3588			Mrk10:10.03+Mrk10:10.06+Mrk10:10.10
+Mrk10:10	Mrk10:10.t9	word	the	G3588	Mrk10:10.06		
 Mrk10:10	Mrk10:10.t10	word	disciples	G3101	Mrk10:10.07		
 Mrk10:10	Mrk10:10.t11	word	asked	G1905	Mrk10:10.12		
 Mrk10:10	Mrk10:10.t12	word	[Jesus]	G846	None		
@@ -245,7 +245,7 @@ Mrk10:14	Mrk10:14.t11	word	told	G2036	Mrk10:14.07
 Mrk10:14	Mrk10:14.t12	word	them,	G846	Mrk10:14.18		
 Mrk10:14	Mrk10:14.t13	Paragraph Start					
 Mrk10:14	Mrk10:14.t14	word	“Let	G863	Mrk10:14.09		
-Mrk10:14	Mrk10:14.t15	word	the	G3588			Mrk10:14.03+Mrk10:14.10+Mrk10:14.19+Mrk10:14.23+Mrk10:14.25
+Mrk10:14	Mrk10:14.t15	word	the	G3588	Mrk10:14.10		
 Mrk10:14	Mrk10:14.t16	word	little	G3813	Mrk10:14.11		
 Mrk10:14	Mrk10:14.t17	word	children	G3813	Mrk10:14.11		
 Mrk10:14	Mrk10:14.t18	word	come	G2064	Mrk10:14.12		
@@ -257,7 +257,7 @@ Mrk10:14	Mrk10:14.t23	word	not	G3361	Mrk10:14.16
 Mrk10:14	Mrk10:14.t24	word	hinder	G2967	Mrk10:14.17		
 Mrk10:14	Mrk10:14.t25	word	them!	G846	Mrk10:14.18		
 Mrk10:14	Mrk10:14.t26	word	For	G1063	Mrk10:14.20		
-Mrk10:14	Mrk10:14.t27	word	the	G3588			Mrk10:14.03+Mrk10:14.10+Mrk10:14.19+Mrk10:14.23+Mrk10:14.25
+Mrk10:14	Mrk10:14.t27	word	the	G3588	Mrk10:14.23		
 Mrk10:14	Mrk10:14.t28	word	kingdom	G932	Mrk10:14.24		
 Mrk10:14	Mrk10:14.t29	word	of	G2316	Mrk10:14.26		
 Mrk10:14	Mrk10:14.t30	word	God	G2316	Mrk10:14.26		
@@ -275,7 +275,7 @@ Mrk10:15	Mrk10:15.t6	word	who	G3739	Mrk10:15.04
 Mrk10:15	Mrk10:15.t7	word	does	G1209	Mrk10:15.07		
 Mrk10:15	Mrk10:15.t8	word	not	G1209	Mrk10:15.07		
 Mrk10:15	Mrk10:15.t9	word	receive	G1209	Mrk10:15.07		
-Mrk10:15	Mrk10:15.t10	word	the	G3588			Mrk10:15.08+Mrk10:15.10
+Mrk10:15	Mrk10:15.t10	word	the	G3588	Mrk10:15.08		
 Mrk10:15	Mrk10:15.t11	word	kingdom	G932	Mrk10:15.09		
 Mrk10:15	Mrk10:15.t12	word	of	G2316	Mrk10:15.11		
 Mrk10:15	Mrk10:15.t13	word	God	G2316	Mrk10:15.11		
@@ -353,7 +353,7 @@ Mrk10:18	Mrk10:18.t17	word	God	G2316	Mrk10:18.16
 Mrk10:18	Mrk10:18.t18	word	alone.	G1520	Mrk10:18.14		
 Mrk10:19	Mrk10:19.t1	word	You	G1492	Mrk10:19.03		
 Mrk10:19	Mrk10:19.t2	word	know	G1492	Mrk10:19.03		
-Mrk10:19	Mrk10:19.t3	word	the	G3588			Mrk10:19.01+Mrk10:19.15+Mrk10:19.19
+Mrk10:19	Mrk10:19.t3	word	the	G3588	Mrk10:19.01		
 Mrk10:19	Mrk10:19.t4	word	commandments:	G1785	Mrk10:19.02		
 Mrk10:19	Mrk10:19.t5	word	‘{Do}	G3361	None		
 Mrk10:19	Mrk10:19.t6	word	not	G3361	Mrk10:19.04		
@@ -419,7 +419,7 @@ Mrk10:21	Mrk10:21.t23	word	own	G2192	Mrk10:21.16
 Mrk10:21	Mrk10:21.t24	word	and	G2532	Mrk10:21.18		
 Mrk10:21	Mrk10:21.t25	word	give	G1325	Mrk10:21.19		
 Mrk10:21	Mrk10:21.t26	word	to	G3588	Mrk10:21.20		
-Mrk10:21	Mrk10:21.t27	word	the	G3588			Mrk10:21.01+Mrk10:21.20+Mrk10:21.32
+Mrk10:21	Mrk10:21.t27	word	the	G3588	Mrk10:21.20		
 Mrk10:21	Mrk10:21.t28	word	poor,	G4434	Mrk10:21.21		
 Mrk10:21	Mrk10:21.t29	word	and	G2532	Mrk10:21.18		
 Mrk10:21	Mrk10:21.t30	word	you	G2192	Mrk10:21.23		
@@ -469,11 +469,11 @@ Mrk10:23	Mrk10:23.t13	word	hard	G1423	Mrk10:23.10
 Mrk10:23	Mrk10:23.t14	word	{it	G1423	None		
 Mrk10:23	Mrk10:23.t15	word	is}	G1423	None		
 Mrk10:23	Mrk10:23.t16	word	for	G3588	Mrk10:23.11		
-Mrk10:23	Mrk10:23.t17	word	the	G3588			Mrk10:23.03+Mrk10:23.06+Mrk10:23.11+Mrk10:23.12+Mrk10:23.16+Mrk10:23.18
+Mrk10:23	Mrk10:23.t17	word	the	G3588	Mrk10:23.12		
 Mrk10:23	Mrk10:23.t18	word	rich	G5536	Mrk10:23.13		
 Mrk10:23	Mrk10:23.t19	word	to	G1525	Mrk10:23.20		
 Mrk10:23	Mrk10:23.t20	word	enter	G1525	Mrk10:23.20		
-Mrk10:23	Mrk10:23.t21	word	the	G3588			Mrk10:23.03+Mrk10:23.06+Mrk10:23.11+Mrk10:23.12+Mrk10:23.16+Mrk10:23.18
+Mrk10:23	Mrk10:23.t21	word	the	G3588	Mrk10:23.16		
 Mrk10:23	Mrk10:23.t22	word	kingdom	G932	Mrk10:23.17		
 Mrk10:23	Mrk10:23.t23	word	of	G2316	Mrk10:23.19		
 Mrk10:23	Mrk10:23.t24	word	God!”	G2316	Mrk10:23.19		
@@ -503,7 +503,7 @@ Mrk10:24	Mrk10:24.t22	word	is	G1510	Mrk10:24.19
 Mrk10:24	Mrk10:24.t23	word	to	G1525	Mrk10:24.30		
 Mrk10:24	Mrk10:24.t24	word	enter	G1525	Mrk10:24.30		
 Mrk10:24	Mrk10:24.t25	Footnotes	BYZ and TR <i>how hard it is for those who trust in riches to enter</i>				
-Mrk10:24	Mrk10:24.t26	word	the	G3588			Mrk10:24.01+Mrk10:24.06+Mrk10:24.09+Mrk10:24.20+Mrk10:24.23+Mrk10:24.26+Mrk10:24.28
+Mrk10:24	Mrk10:24.t26	word	the	G3588	Mrk10:24.26		
 Mrk10:24	Mrk10:24.t27	word	kingdom	G932	Mrk10:24.27		
 Mrk10:24	Mrk10:24.t28	word	of	G2316	Mrk10:24.29		
 Mrk10:24	Mrk10:24.t29	word	God!	G2316	Mrk10:24.29		
@@ -516,7 +516,7 @@ Mrk10:25	Mrk10:25.t6	word	camel	G2574	Mrk10:25.03
 Mrk10:25	Mrk10:25.t7	word	to	G1330	Mrk10:25.09		
 Mrk10:25	Mrk10:25.t8	word	pass	G1330	Mrk10:25.09		
 Mrk10:25	Mrk10:25.t9	word	through	G1223	Mrk10:25.04		
-Mrk10:25	Mrk10:25.t10	word	the	G3588			Mrk10:25.05+Mrk10:25.07+Mrk10:25.13+Mrk10:25.15
+Mrk10:25	Mrk10:25.t10	word	the	G3588	Mrk10:25.05		
 Mrk10:25	Mrk10:25.t11	word	eye	G5168	Mrk10:25.06		
 Mrk10:25	Mrk10:25.t12	word	of	G3588	Mrk10:25.07		
 Mrk10:25	Mrk10:25.t13	word	a	G3588			Mrk10:25.05+Mrk10:25.07+Mrk10:25.13+Mrk10:25.15
@@ -528,7 +528,7 @@ Mrk10:25	Mrk10:25.t18	word	rich	G4145	Mrk10:25.11
 Mrk10:25	Mrk10:25.t19	word	man	G4145	Mrk10:25.11		
 Mrk10:25	Mrk10:25.t20	word	to	G1525	Mrk10:25.17		
 Mrk10:25	Mrk10:25.t21	word	enter	G1525	Mrk10:25.17		
-Mrk10:25	Mrk10:25.t22	word	the	G3588			Mrk10:25.05+Mrk10:25.07+Mrk10:25.13+Mrk10:25.15
+Mrk10:25	Mrk10:25.t22	word	the	G3588	Mrk10:25.13		
 Mrk10:25	Mrk10:25.t23	word	kingdom	G932	Mrk10:25.14		
 Mrk10:25	Mrk10:25.t24	word	of	G2316	Mrk10:25.16		
 Mrk10:25	Mrk10:25.t25	word	God.”	G2316	Mrk10:25.16		
@@ -621,7 +621,7 @@ Mrk10:29	Mrk10:29.t29	word	My	G1752	Mrk10:29.28
 Mrk10:29	Mrk10:29.t30	word	sake	G1752	Mrk10:29.28		
 Mrk10:29	Mrk10:29.t31	word	and	G2532	Mrk10:29.30		
 Mrk10:29	Mrk10:29.t32	word	for	G1752	Mrk10:29.31		
-Mrk10:29	Mrk10:29.t33	word	the	G3588			Mrk10:29.04+Mrk10:29.32
+Mrk10:29	Mrk10:29.t33	word	the	G3588	Mrk10:29.32		
 Mrk10:29	Mrk10:29.t34	word	gospel	G2098	Mrk10:29.33		
 Mrk10:30	Mrk10:30.t1	word	will	G2983	Mrk10:30.03		
 Mrk10:30	Mrk10:30.t2	word	fail	G2983	Mrk10:30.03		
@@ -649,7 +649,7 @@ Mrk10:30	Mrk10:30.t23	word	with	G3326	Mrk10:30.21
 Mrk10:30	Mrk10:30.t24	word	persecutions—	G1375	Mrk10:30.22		
 Mrk10:30	Mrk10:30.t25	word	and	G2532	Mrk10:30.23		
 Mrk10:30	Mrk10:30.t26	word	in	G1722	Mrk10:30.24		
-Mrk10:30	Mrk10:30.t27	word	the	G3588			Mrk10:30.07+Mrk10:30.25+Mrk10:30.27
+Mrk10:30	Mrk10:30.t27	word	the	G3588	Mrk10:30.25		
 Mrk10:30	Mrk10:30.t28	word	age	G165	Mrk10:30.26		
 Mrk10:30	Mrk10:30.t29	word	to	G3588	Mrk10:30.25		
 Mrk10:30	Mrk10:30.t30	word	come,	G2064	Mrk10:30.28		
@@ -664,7 +664,7 @@ Mrk10:31	Mrk10:31.t6	word	will	G1510	Mrk10:31.03
 Mrk10:31	Mrk10:31.t7	word	be	G1510	Mrk10:31.03		
 Mrk10:31	Mrk10:31.t8	word	last,	G2078	Mrk10:31.05		
 Mrk10:31	Mrk10:31.t9	word	and	G2532	Mrk10:31.06		
-Mrk10:31	Mrk10:31.t10	word	the	G3588			Mrk10:31.07
+Mrk10:31	Mrk10:31.t10	word	the	G3588	Mrk10:31.07		
 Mrk10:31	Mrk10:31.t11	word	last	G2078	Mrk10:31.08		
 Mrk10:31	Mrk10:31.t12	word	[will	G4413	None		
 Mrk10:31	Mrk10:31.t13	word	be]	G4413	None		
@@ -678,7 +678,7 @@ Mrk10:32	Mrk10:32.t5	word	they	G1510	Mrk10:32.01
 Mrk10:32	Mrk10:32.t6	word	were	G1510	Mrk10:32.01		
 Mrk10:32	Mrk10:32.t7	word	going	G305	Mrk10:32.06		
 Mrk10:32	Mrk10:32.t8	word	up	G305	Mrk10:32.06		
-Mrk10:32	Mrk10:32.t9	word	the	G3588			Mrk10:32.04+Mrk10:32.13+Mrk10:32.17+Mrk10:32.24+Mrk10:32.29
+Mrk10:32	Mrk10:32.t9	word	the	G3588	Mrk10:32.04		
 Mrk10:32	Mrk10:32.t10	word	road	G3598	Mrk10:32.05		
 Mrk10:32	Mrk10:32.t11	word	to	G1519	Mrk10:32.07		
 Mrk10:32	Mrk10:32.t12	word	Jerusalem,	G2414	Mrk10:32.08		
@@ -701,7 +701,7 @@ Mrk10:32	Mrk10:32.t28	word	afraid.	G5399	Mrk10:32.20
 Mrk10:32	Mrk10:32.t29	word	Again	G3825	Mrk10:32.23		
 Mrk10:32	Mrk10:32.t30	word	[Jesus]	G3880	None		
 Mrk10:32	Mrk10:32.t31	word	took	G3880	Mrk10:32.22		
-Mrk10:32	Mrk10:32.t32	word	the	G3588			Mrk10:32.04+Mrk10:32.13+Mrk10:32.17+Mrk10:32.24+Mrk10:32.29
+Mrk10:32	Mrk10:32.t32	word	the	G3588	Mrk10:32.24		
 Mrk10:32	Mrk10:32.t33	word	Twelve	G1427	Mrk10:32.25		
 Mrk10:32	Mrk10:32.t34	word	{aside}	G1427	None		
 Mrk10:32	Mrk10:32.t35	word	[and]	G756	None		
@@ -725,7 +725,7 @@ Mrk10:33	Mrk10:33.t6	word	up	G305	Mrk10:33.03
 Mrk10:33	Mrk10:33.t7	word	to	G1519	Mrk10:33.04		
 Mrk10:33	Mrk10:33.t8	word	Jerusalem,	G2414	Mrk10:33.05		
 Mrk10:33	Mrk10:33.t9	word	and	G2532	Mrk10:33.06		
-Mrk10:33	Mrk10:33.t10	word	the	G3588			Mrk10:33.07+Mrk10:33.09+Mrk10:33.12+Mrk10:33.15+Mrk10:33.24
+Mrk10:33	Mrk10:33.t10	word	the	G3588	Mrk10:33.07		
 Mrk10:33	Mrk10:33.t11	word	Son	G5207	Mrk10:33.08		
 Mrk10:33	Mrk10:33.t12	word	of	G444	Mrk10:33.10		
 Mrk10:33	Mrk10:33.t13	word	Man	G444	Mrk10:33.10		
@@ -734,7 +734,7 @@ Mrk10:33	Mrk10:33.t15	word	be	G3860	Mrk10:33.11
 Mrk10:33	Mrk10:33.t16	word	delivered	G3860	Mrk10:33.11		
 Mrk10:33	Mrk10:33.t17	word	over	G3860	Mrk10:33.11		
 Mrk10:33	Mrk10:33.t18	word	to	G3588	Mrk10:33.12		
-Mrk10:33	Mrk10:33.t19	word	the	G3588			Mrk10:33.07+Mrk10:33.09+Mrk10:33.12+Mrk10:33.15+Mrk10:33.24
+Mrk10:33	Mrk10:33.t19	word	the	G3588	Mrk10:33.12		
 Mrk10:33	Mrk10:33.t20	word	chief	G749	Mrk10:33.13		
 Mrk10:33	Mrk10:33.t21	word	priests	G749	Mrk10:33.13		
 Mrk10:33	Mrk10:33.t22	word	and	G2532	Mrk10:33.14		
@@ -751,7 +751,7 @@ Mrk10:33	Mrk10:33.t32	word	deliver	G3860	Mrk10:33.22
 Mrk10:33	Mrk10:33.t33	word	Him	G846	Mrk10:33.23		
 Mrk10:33	Mrk10:33.t34	word	{over}	G846	None		
 Mrk10:33	Mrk10:33.t35	word	to	G3588	Mrk10:33.24		
-Mrk10:33	Mrk10:33.t36	word	the	G3588			Mrk10:33.07+Mrk10:33.09+Mrk10:33.12+Mrk10:33.15+Mrk10:33.24
+Mrk10:33	Mrk10:33.t36	word	the	G3588	Mrk10:33.24		
 Mrk10:33	Mrk10:33.t37	word	Gentiles,	G1484	Mrk10:33.25		
 Mrk10:34	Mrk10:34.t1	word	[who]	G1702	None		
 Mrk10:34	Mrk10:34.t2	word	will	G1702	Mrk10:34.02		
@@ -855,7 +855,7 @@ Mrk10:38	Mrk10:38.t13	Paragraph Start
 Mrk10:38	Mrk10:38.t14	word	“Can	G1410	Mrk10:38.10		
 Mrk10:38	Mrk10:38.t15	word	you	G1410	Mrk10:38.10		
 Mrk10:38	Mrk10:38.t16	word	drink	G4095	Mrk10:38.16		
-Mrk10:38	Mrk10:38.t17	word	the	G3588			Mrk10:38.01+Mrk10:38.12+Mrk10:38.18
+Mrk10:38	Mrk10:38.t17	word	the	G3588	Mrk10:38.12		
 Mrk10:38	Mrk10:38.t18	word	cup	G4221	Mrk10:38.13		
 Mrk10:38	Mrk10:38.t19	word	I	G1473	Mrk10:38.15		
 Mrk10:38	Mrk10:38.t20	word	will	G4095	Mrk10:38.11		
@@ -864,7 +864,7 @@ Mrk10:38	Mrk10:38.t22	word	[or]	G2228	None
 Mrk10:38	Mrk10:38.t23	word	be	G907	Mrk10:38.23		
 Mrk10:38	Mrk10:38.t24	word	baptized	G907	Mrk10:38.23		
 Mrk10:38	Mrk10:38.t25	word	[with]	G907	None		
-Mrk10:38	Mrk10:38.t26	word	the	G3588			Mrk10:38.01+Mrk10:38.12+Mrk10:38.18
+Mrk10:38	Mrk10:38.t26	word	the	G3588	Mrk10:38.18		
 Mrk10:38	Mrk10:38.t27	word	baptism	G908	Mrk10:38.19		
 Mrk10:38	Mrk10:38.t28	word	[I	G907	None		
 Mrk10:38	Mrk10:38.t29	word	will	G907	Mrk10:38.22		
@@ -895,7 +895,7 @@ Mrk10:39	Mrk10:39.t22	word	will	G907	Mrk10:39.24
 Mrk10:39	Mrk10:39.t23	word	be	G907	Mrk10:39.24		
 Mrk10:39	Mrk10:39.t24	word	baptized	G907	Mrk10:39.24		
 Mrk10:39	Mrk10:39.t25	word	[with]	G907	None		
-Mrk10:39	Mrk10:39.t26	word	the	G3588			Mrk10:39.01+Mrk10:39.06+Mrk10:39.11+Mrk10:39.19
+Mrk10:39	Mrk10:39.t26	word	the	G3588	Mrk10:39.19		
 Mrk10:39	Mrk10:39.t27	word	baptism	G908	Mrk10:39.20		
 Mrk10:39	Mrk10:39.t28	word	that	G3739	Mrk10:39.21		
 Mrk10:39	Mrk10:39.t29	word	I	G1473	Mrk10:39.22		
@@ -928,7 +928,7 @@ Mrk10:40	Mrk10:40.t25	word	prepared.”	G2090	Mrk10:40.17
 Mrk10:40	Mrk10:40.t26	End Text	</span>				
 Mrk10:41	Mrk10:41.t1	Paragraph Start					
 Mrk10:41	Mrk10:41.t2	word	When	G2532	Mrk10:41.01		
-Mrk10:41	Mrk10:41.t3	word	the	G3588			Mrk10:41.03
+Mrk10:41	Mrk10:41.t3	word	the	G3588	Mrk10:41.03		
 Mrk10:41	Mrk10:41.t4	word	ten	G1176	Mrk10:41.04		
 Mrk10:41	Mrk10:41.t5	word	heard	G191	Mrk10:41.02		
 Mrk10:41	Mrk10:41.t6	word	about	G191	Mrk10:41.02		
@@ -956,7 +956,7 @@ Mrk10:42	Mrk10:42.t13	word	regarded	G1380	Mrk10:42.13
 Mrk10:42	Mrk10:42.t14	word	as	G1380	Mrk10:42.13		
 Mrk10:42	Mrk10:42.t15	word	rulers	G757	Mrk10:42.14		
 Mrk10:42	Mrk10:42.t16	word	of	G3588	Mrk10:42.22		
-Mrk10:42	Mrk10:42.t17	word	the	G3588			Mrk10:42.01+Mrk10:42.06+Mrk10:42.12+Mrk10:42.15+Mrk10:42.20
+Mrk10:42	Mrk10:42.t17	word	the	G3588	Mrk10:42.15		
 Mrk10:42	Mrk10:42.t18	word	Gentiles	G1484	Mrk10:42.16		
 Mrk10:42	Mrk10:42.t19	word	lord	G2634	Mrk10:42.17		
 Mrk10:42	Mrk10:42.t20	word	it	G2634	Mrk10:42.17		
@@ -1004,7 +1004,7 @@ Mrk10:44	Mrk10:44.t11	word	of	G3956	Mrk10:44.10
 Mrk10:44	Mrk10:44.t12	word	all.	G3956	Mrk10:44.10		
 Mrk10:45	Mrk10:45.t1	word	For	G1063	Mrk10:45.02		
 Mrk10:45	Mrk10:45.t2	word	even	G2532	Mrk10:45.01		
-Mrk10:45	Mrk10:45.t3	word	the	G3588			Mrk10:45.03+Mrk10:45.05+Mrk10:45.14
+Mrk10:45	Mrk10:45.t3	word	the	G3588	Mrk10:45.03		
 Mrk10:45	Mrk10:45.t4	word	Son	G5207	Mrk10:45.04		
 Mrk10:45	Mrk10:45.t5	word	of	G444	Mrk10:45.06		
 Mrk10:45	Mrk10:45.t6	word	Man	G444	Mrk10:45.06		
@@ -1054,14 +1054,14 @@ Mrk10:46	Mrk10:46.t23	word	blind	G5185	Mrk10:46.22
 Mrk10:46	Mrk10:46.t24	word	beggar	G4319	Mrk10:46.23		
 Mrk10:46	Mrk10:46.t25	word	[named]	G924	None		
 Mrk10:46	Mrk10:46.t26	word	Bartimaeus,	G924	Mrk10:46.20		
-Mrk10:46	Mrk10:46.t27	word	the	G3588			Mrk10:46.11+Mrk10:46.17+Mrk10:46.21+Mrk10:46.26
+Mrk10:46	Mrk10:46.t27	word	the	G3588	Mrk10:46.17		
 Mrk10:46	Mrk10:46.t28	word	son	G5207	Mrk10:46.18		
 Mrk10:46	Mrk10:46.t29	word	of	G5090	Mrk10:46.19		
 Mrk10:46	Mrk10:46.t30	word	Timaeus,	G5090	Mrk10:46.19		
 Mrk10:46	Mrk10:46.t31	word	was	G2521	Mrk10:46.24		
 Mrk10:46	Mrk10:46.t32	word	sitting	G2521	Mrk10:46.24		
 Mrk10:46	Mrk10:46.t33	word	beside	G3844	Mrk10:46.25		
-Mrk10:46	Mrk10:46.t34	word	the	G3588			Mrk10:46.11+Mrk10:46.17+Mrk10:46.21+Mrk10:46.26
+Mrk10:46	Mrk10:46.t34	word	the	G3588	Mrk10:46.26		
 Mrk10:46	Mrk10:46.t35	word	road.	G3598	Mrk10:46.27		
 Mrk10:47	Mrk10:47.t1	word	When	G2532	Mrk10:47.01		
 Mrk10:47	Mrk10:47.t2	word	he	G191	Mrk10:47.02		
@@ -1120,7 +1120,7 @@ Mrk10:49	Mrk10:49.t10	Paragraph Start
 Mrk10:49	Mrk10:49.t11	word	So	G2532	Mrk10:49.08		
 Mrk10:49	Mrk10:49.t12	word	they	G5455	Mrk10:49.09		
 Mrk10:49	Mrk10:49.t13	word	called	G5455	Mrk10:49.09		
-Mrk10:49	Mrk10:49.t14	word	the	G3588			Mrk10:49.03+Mrk10:49.10
+Mrk10:49	Mrk10:49.t14	word	the	G3588	Mrk10:49.10		
 Mrk10:49	Mrk10:49.t15	word	blind	G5185	Mrk10:49.11		
 Mrk10:49	Mrk10:49.t16	word	[man].	G5185	None		
 Mrk10:49	Mrk10:49.t17	word	“Take	G2293	Mrk10:49.14		
@@ -1191,5 +1191,5 @@ Mrk10:52	Mrk10:52.t19	word	and	G2532	Mrk10:52.16
 Mrk10:52	Mrk10:52.t20	word	followed	G190	Mrk10:52.17		
 Mrk10:52	Mrk10:52.t21	word	[Jesus]	G846	None		
 Mrk10:52	Mrk10:52.t22	word	along	G1722	Mrk10:52.20		
-Mrk10:52	Mrk10:52.t23	word	the	G3588			Mrk10:52.02+Mrk10:52.08+Mrk10:52.21
+Mrk10:52	Mrk10:52.t23	word	the	G3588	Mrk10:52.21		
 Mrk10:52	Mrk10:52.t24	word	road.	G3598	Mrk10:52.22		

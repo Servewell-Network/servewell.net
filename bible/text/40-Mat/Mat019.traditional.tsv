@@ -15,12 +15,12 @@ Mat19:1	Mat19:1.t13	word	Galilee	G1056	Mat19:1.13
 Mat19:1	Mat19:1.t14	word	and	G2532	Mat19:1.14		
 Mat19:1	Mat19:1.t15	word	went	G2064	Mat19:1.15		
 Mat19:1	Mat19:1.t16	word	into	G1519	Mat19:1.16		
-Mat19:1	Mat19:1.t17	word	the	G3588			Mat19:1.05+Mat19:1.07+Mat19:1.12+Mat19:1.17+Mat19:1.19+Mat19:1.22
+Mat19:1	Mat19:1.t17	word	the	G3588	Mat19:1.17		
 Mat19:1	Mat19:1.t18	word	region	G3725	Mat19:1.18		
 Mat19:1	Mat19:1.t19	word	of	G2449	Mat19:1.20		
 Mat19:1	Mat19:1.t20	word	Judea	G2449	Mat19:1.20		
 Mat19:1	Mat19:1.t21	word	beyond	G4008	Mat19:1.21		
-Mat19:1	Mat19:1.t22	word	the	G3588			Mat19:1.05+Mat19:1.07+Mat19:1.12+Mat19:1.17+Mat19:1.19+Mat19:1.22
+Mat19:1	Mat19:1.t22	word	the	G3588	Mat19:1.22		
 Mat19:1	Mat19:1.t23	word	Jordan.	G2446	Mat19:1.23		
 Mat19:2	Mat19:2.t1	word	Large	G4183	Mat19:2.05		
 Mat19:2	Mat19:2.t2	word	crowds	G3793	Mat19:2.04		
@@ -66,7 +66,7 @@ Mat19:4	Mat19:4.t9	word	that	G3754	Mat19:4.08
 Mat19:4	Mat19:4.t10	word	from	G575	Mat19:4.11		
 Mat19:4	Mat19:4.t11	word	[the]	G746	None		
 Mat19:4	Mat19:4.t12	word	beginning	G746	Mat19:4.12		
-Mat19:4	Mat19:4.t13	word	the	G3588			Mat19:4.01+Mat19:4.09
+Mat19:4	Mat19:4.t13	word	the	G3588	Mat19:4.09		
 Mat19:4	Mat19:4.t14	word	Creator	G2936	Mat19:4.10		
 Mat19:4	Mat19:4.t15	word	‘made	G4160	Mat19:4.16		
 Mat19:4	Mat19:4.t16	word	them	G846	Mat19:4.17		
@@ -94,7 +94,7 @@ Mat19:5	Mat19:5.t17	word	to	G2853	Mat19:5.13
 Mat19:5	Mat19:5.t18	word	his	G846	Mat19:5.16		
 Mat19:5	Mat19:5.t19	word	wife,	G1135	Mat19:5.15		
 Mat19:5	Mat19:5.t20	word	and	G2532	Mat19:5.17		
-Mat19:5	Mat19:5.t21	word	the	G3588			Mat19:5.07+Mat19:5.10+Mat19:5.14+Mat19:5.19
+Mat19:5	Mat19:5.t21	word	the	G3588	Mat19:5.19		
 Mat19:5	Mat19:5.t22	word	two	G1417	Mat19:5.20		
 Mat19:5	Mat19:5.t23	word	will	G1510	Mat19:5.18		
 Mat19:5	Mat19:5.t24	word	become	G1510	Mat19:5.18		
@@ -201,7 +201,7 @@ Mat19:10	Mat19:10.t6	word	Him,	G846	Mat19:10.05
 Mat19:10	Mat19:10.t7	word	“If	G1487	Mat19:10.06		
 Mat19:10	Mat19:10.t8	word	this	G3779	Mat19:10.07		
 Mat19:10	Mat19:10.t9	word	is	G1510	Mat19:10.08		
-Mat19:10	Mat19:10.t10	word	the	G3588			Mat19:10.03+Mat19:10.09+Mat19:10.11+Mat19:10.14
+Mat19:10	Mat19:10.t10	word	the	G3588	Mat19:10.09		
 Mat19:10	Mat19:10.t11	word	case	G156	Mat19:10.10		
 Mat19:10	Mat19:10.t12	word	between	G3588	Mat19:10.03		
 Mat19:10	Mat19:10.t13	word	a	G444			Mat19:10.03+Mat19:10.09+Mat19:10.11+Mat19:10.14
@@ -261,7 +261,7 @@ Mat19:12	Mat19:12.t23	word	for	G1223	Mat19:12.02
 Mat19:12	Mat19:12.t24	word	the	G1223			Mat19:12.16+Mat19:12.25+Mat19:12.27+Mat19:12.29
 Mat19:12	Mat19:12.t25	word	sake	G1223	Mat19:12.24		
 Mat19:12	Mat19:12.t26	word	of	G1223	Mat19:12.24		
-Mat19:12	Mat19:12.t27	word	the	G3588			Mat19:12.16+Mat19:12.25+Mat19:12.27+Mat19:12.29
+Mat19:12	Mat19:12.t27	word	the	G3588	Mat19:12.25		
 Mat19:12	Mat19:12.t28	word	kingdom	G932	Mat19:12.26		
 Mat19:12	Mat19:12.t29	word	of	G3588	Mat19:12.27		
 Mat19:12	Mat19:12.t30	word	heaven.	G3772	Mat19:12.28		
@@ -310,7 +310,7 @@ Mat19:14	Mat19:14.t2	word	Jesus	G2424	Mat19:14.03
 Mat19:14	Mat19:14.t3	word	said,	G2036	Mat19:14.04		
 Mat19:14	Mat19:14.t4	Paragraph Start					
 Mat19:14	Mat19:14.t5	word	“Let	G863	Mat19:14.05		
-Mat19:14	Mat19:14.t6	word	the	G3588			Mat19:14.01+Mat19:14.06+Mat19:14.15+Mat19:14.19+Mat19:14.21
+Mat19:14	Mat19:14.t6	word	the	G3588	Mat19:14.06		
 Mat19:14	Mat19:14.t7	word	little	G3813	Mat19:14.07		
 Mat19:14	Mat19:14.t8	word	children	G3813	Mat19:14.07		
 Mat19:14	Mat19:14.t9	word	come	G2064	Mat19:14.12		
@@ -322,7 +322,7 @@ Mat19:14	Mat19:14.t14	word	not	G2967	Mat19:14.09
 Mat19:14	Mat19:14.t15	word	hinder	G2967	Mat19:14.10		
 Mat19:14	Mat19:14.t16	word	them!	G846	Mat19:14.11		
 Mat19:14	Mat19:14.t17	word	For	G1063	Mat19:14.16		
-Mat19:14	Mat19:14.t18	word	the	G3588			Mat19:14.01+Mat19:14.06+Mat19:14.15+Mat19:14.19+Mat19:14.21
+Mat19:14	Mat19:14.t18	word	the	G3588	Mat19:14.19		
 Mat19:14	Mat19:14.t19	word	kingdom	G932	Mat19:14.20		
 Mat19:14	Mat19:14.t20	word	of	G3588	Mat19:14.21		
 Mat19:14	Mat19:14.t21	word	heaven	G3772	Mat19:14.22		
@@ -399,7 +399,7 @@ Mat19:17	Mat19:17.t26	word	to	G1525	Mat19:17.26
 Mat19:17	Mat19:17.t27	word	enter	G1525	Mat19:17.26		
 Mat19:17	Mat19:17.t28	word	life,	G2222	Mat19:17.25		
 Mat19:17	Mat19:17.t29	word	keep	G5083	Mat19:17.27		
-Mat19:17	Mat19:17.t30	word	the	G3588			Mat19:17.01+Mat19:17.09+Mat19:17.13+Mat19:17.18+Mat19:17.24+Mat19:17.28
+Mat19:17	Mat19:17.t30	word	the	G3588	Mat19:17.28		
 Mat19:17	Mat19:17.t31	word	commandments.”	G1785	Mat19:17.29		
 Mat19:17	Mat19:17.t32	End Text	</span>				
 Mat19:18	Mat19:18.t1	Paragraph Start					
@@ -447,7 +447,7 @@ Mat19:20	Mat19:20.t4	word	I	G5442	Mat19:20.07
 Mat19:20	Mat19:20.t5	word	have	G5442	Mat19:20.07		
 Mat19:20	Mat19:20.t6	word	kept,”	G5442	Mat19:20.07		
 Mat19:20	Mat19:20.t7	word	said	G3004	Mat19:20.01		
-Mat19:20	Mat19:20.t8	word	the	G3588			Mat19:20.03
+Mat19:20	Mat19:20.t8	word	the	G3588	Mat19:20.03		
 Mat19:20	Mat19:20.t9	word	young	G3495	Mat19:20.04		
 Mat19:20	Mat19:20.t10	word	man.	G3495	Mat19:20.04		
 Mat19:20	Mat19:20.t11	word	“What	G5101	Mat19:20.11		
@@ -473,7 +473,7 @@ Mat19:21	Mat19:21.t15	word	possessions	G5225	Mat19:21.13
 Mat19:21	Mat19:21.t16	word	and	G2532	Mat19:21.14		
 Mat19:21	Mat19:21.t17	word	give	G1325	Mat19:21.15		
 Mat19:21	Mat19:21.t18	word	to	G3588	Mat19:21.02		
-Mat19:21	Mat19:21.t19	word	the	G3588			Mat19:21.03+Mat19:21.12+Mat19:21.16
+Mat19:21	Mat19:21.t19	word	the	G3588	Mat19:21.16		
 Mat19:21	Mat19:21.t20	word	poor,	G4434	Mat19:21.17		
 Mat19:21	Mat19:21.t21	word	and	G2532	Mat19:21.14		
 Mat19:21	Mat19:21.t22	word	you	G2192	Mat19:21.19		
@@ -489,7 +489,7 @@ Mat19:21	Mat19:21.t31	word	Me.”	G1473	Mat19:21.26
 Mat19:21	Mat19:21.t32	End Text	</span>				
 Mat19:22	Mat19:22.t1	Paragraph Start					
 Mat19:22	Mat19:22.t2	word	[When]	G1161	None		
-Mat19:22	Mat19:22.t3	word	the	G3588			Mat19:22.03+Mat19:22.05
+Mat19:22	Mat19:22.t3	word	the	G3588	Mat19:22.03		
 Mat19:22	Mat19:22.t4	word	young	G3495	Mat19:22.04		
 Mat19:22	Mat19:22.t5	word	man	G3495	Mat19:22.04		
 Mat19:22	Mat19:22.t6	word	heard	G191	Mat19:22.01		
@@ -525,7 +525,7 @@ Mat19:23	Mat19:23.t18	word	rich	G4145	Mat19:23.12
 Mat19:23	Mat19:23.t19	word	man	G4145	Mat19:23.12		
 Mat19:23	Mat19:23.t20	word	to	G1525	Mat19:23.10		
 Mat19:23	Mat19:23.t21	word	enter	G1525	Mat19:23.14		
-Mat19:23	Mat19:23.t22	word	the	G3588			Mat19:23.01+Mat19:23.05+Mat19:23.16+Mat19:23.18
+Mat19:23	Mat19:23.t22	word	the	G3588	Mat19:23.16		
 Mat19:23	Mat19:23.t23	word	kingdom	G932	Mat19:23.17		
 Mat19:23	Mat19:23.t24	word	of	G3588	Mat19:23.18		
 Mat19:23	Mat19:23.t25	word	heaven.	G3772	Mat19:23.19		
@@ -554,14 +554,14 @@ Mat19:24	Mat19:24.t22	word	rich	G4145	Mat19:24.13
 Mat19:24	Mat19:24.t23	word	man	G4145	Mat19:24.13		
 Mat19:24	Mat19:24.t24	word	to	G1525	Mat19:24.14		
 Mat19:24	Mat19:24.t25	word	enter	G1525	Mat19:24.14		
-Mat19:24	Mat19:24.t26	word	the	G3588			Mat19:24.16+Mat19:24.18
+Mat19:24	Mat19:24.t26	word	the	G3588	Mat19:24.16		
 Mat19:24	Mat19:24.t27	word	kingdom	G932	Mat19:24.17		
 Mat19:24	Mat19:24.t28	word	of	G3588	Mat19:24.19		
 Mat19:24	Mat19:24.t29	word	God.”	G2316	Mat19:24.19		
 Mat19:24	Mat19:24.t30	End Text	</span>				
 Mat19:25	Mat19:25.t1	Paragraph Start					
 Mat19:25	Mat19:25.t2	word	When	G1161	Mat19:25.02		
-Mat19:25	Mat19:25.t3	word	the	G3588			Mat19:25.03
+Mat19:25	Mat19:25.t3	word	the	G3588	Mat19:25.03		
 Mat19:25	Mat19:25.t4	word	disciples	G3101	Mat19:25.04		
 Mat19:25	Mat19:25.t5	word	heard	G191	Mat19:25.01		
 Mat19:25	Mat19:25.t6	word	this,	G191	Mat19:25.01		
@@ -626,14 +626,14 @@ Mat19:28	Mat19:28.t8	word	I	G3004	Mat19:28.07
 Mat19:28	Mat19:28.t9	word	tell	G3004	Mat19:28.07		
 Mat19:28	Mat19:28.t10	word	you,	G4771	Mat19:28.08		
 Mat19:28	Mat19:28.t11	word	in	G1722	Mat19:28.14		
-Mat19:28	Mat19:28.t12	word	the	G3588			Mat19:28.01+Mat19:28.11+Mat19:28.15+Mat19:28.19+Mat19:28.21+Mat19:28.34+Mat19:28.37
+Mat19:28	Mat19:28.t12	word	the	G3588	Mat19:28.15		
 Mat19:28	Mat19:28.t13	word	renewal	G3824	Mat19:28.16		
 Mat19:28	Mat19:28.t14	word	of	G3824	Mat19:28.16		
 Mat19:28	Mat19:28.t15	word	all	G3824	Mat19:28.16		
 Mat19:28	Mat19:28.t16	word	things,	G3824	Mat19:28.16		
 Mat19:28	Mat19:28.t17	Footnotes	Or <i>in the regeneration</i>				
 Mat19:28	Mat19:28.t18	word	when	G3752	Mat19:28.17		
-Mat19:28	Mat19:28.t19	word	the	G3588			Mat19:28.01+Mat19:28.11+Mat19:28.15+Mat19:28.19+Mat19:28.21+Mat19:28.34+Mat19:28.37
+Mat19:28	Mat19:28.t19	word	the	G3588	Mat19:28.19		
 Mat19:28	Mat19:28.t20	word	Son	G5207	Mat19:28.20		
 Mat19:28	Mat19:28.t21	word	of	G444	Mat19:28.22		
 Mat19:28	Mat19:28.t22	word	Man	G444	Mat19:28.22		
@@ -654,7 +654,7 @@ Mat19:28	Mat19:28.t36	word	on	G1909	Mat19:28.30
 Mat19:28	Mat19:28.t37	word	twelve	G1427	Mat19:28.31		
 Mat19:28	Mat19:28.t38	word	thrones,	G2362	Mat19:28.32		
 Mat19:28	Mat19:28.t39	word	judging	G2919	Mat19:28.33		
-Mat19:28	Mat19:28.t40	word	the	G3588			Mat19:28.01+Mat19:28.11+Mat19:28.15+Mat19:28.19+Mat19:28.21+Mat19:28.34+Mat19:28.37
+Mat19:28	Mat19:28.t40	word	the	G3588	Mat19:28.34		
 Mat19:28	Mat19:28.t41	word	twelve	G1427	Mat19:28.35		
 Mat19:28	Mat19:28.t42	word	tribes	G5443	Mat19:28.36		
 Mat19:28	Mat19:28.t43	word	of	G2474	Mat19:28.38		

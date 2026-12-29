@@ -28,7 +28,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Pe3:2	2Pe3:2.t4	word	was	G4302	2Pe3:2.03		
 2Pe3:2	2Pe3:2.t5	word	foretold	G4302	2Pe3:2.03		
 2Pe3:2	2Pe3:2.t6	word	by	G5259	2Pe3:2.05		
-2Pe3:2	2Pe3:2.t7	word	the	G3588			2Pe3:2.02+2Pe3:2.06+2Pe3:2.10+2Pe3:2.11+2Pe3:2.15
+2Pe3:2	2Pe3:2.t7	word	the	G3588	2Pe3:2.06		
 2Pe3:2	2Pe3:2.t8	word	holy	G40	2Pe3:2.07		
 2Pe3:2	2Pe3:2.t9	word	prophets	G4396	2Pe3:2.08		
 2Pe3:2	2Pe3:2.t10	word	and	G2532	2Pe3:2.09		
@@ -65,7 +65,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Pe3:3	2Pe3:3.t22	Footnotes	See Jude 1:18.				
 2Pe3:4	2Pe3:4.t1	word	“Where	G4226	2Pe3:4.03		
 2Pe3:4	2Pe3:4.t2	word	is	G1510	2Pe3:4.04		
-2Pe3:4	2Pe3:4.t3	word	the	G3588			2Pe3:4.05+2Pe3:4.07+2Pe3:4.13
+2Pe3:4	2Pe3:4.t3	word	the	G3588	2Pe3:4.05		
 2Pe3:4	2Pe3:4.t4	word	promise	G1860	2Pe3:4.06		
 2Pe3:4	2Pe3:4.t5	word	of	G3588	2Pe3:4.05		
 2Pe3:4	2Pe3:4.t6	word	His	G846	2Pe3:4.09		
@@ -186,7 +186,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Pe3:8	2Pe3:8.t30	word	a	G1520	None		
 2Pe3:8	2Pe3:8.t31	word	day.	G2250	2Pe3:8.20		
 2Pe3:8	2Pe3:8.t32	Footnotes	See Psalm 90:4.				
-2Pe3:9	2Pe3:9.t1	word	The	G2962			2Pe3:9.03+2Pe3:9.05
+2Pe3:9	2Pe3:9.t1	word	The	G2962	2Pe3:9.03		
 2Pe3:9	2Pe3:9.t2	word	Lord	G2962	2Pe3:9.04		
 2Pe3:9	2Pe3:9.t3	word	is	G1019	2Pe3:9.02		
 2Pe3:9	2Pe3:9.t4	word	not	G1019	2Pe3:9.02		
@@ -227,7 +227,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Pe3:10	2Pe3:10.t10	word	like	G5613	2Pe3:10.06		
 2Pe3:10	2Pe3:10.t11	word	a	G2812			2Pe3:10.03+2Pe3:10.12+2Pe3:10.23
 2Pe3:10	2Pe3:10.t12	word	thief.	G2812	2Pe3:10.07		
-2Pe3:10	2Pe3:10.t13	word	The	G3588			2Pe3:10.03+2Pe3:10.12+2Pe3:10.23
+2Pe3:10	2Pe3:10.t13	word	The	G3588	2Pe3:10.12		
 2Pe3:10	2Pe3:10.t14	word	heavens	G3772	2Pe3:10.13		
 2Pe3:10	2Pe3:10.t15	word	will	G3928	2Pe3:10.15		
 2Pe3:10	2Pe3:10.t16	word	disappear	G3928	2Pe3:10.15		
@@ -284,7 +284,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Pe3:12	2Pe3:12.t3	word	anticipate	G4328	2Pe3:12.01		
 2Pe3:12	2Pe3:12.t4	word	and	G2532	2Pe3:12.02		
 2Pe3:12	2Pe3:12.t5	word	hasten	G4692	2Pe3:12.03		
-2Pe3:12	2Pe3:12.t6	word	the	G3588			2Pe3:12.04+2Pe3:12.06+2Pe3:12.07
+2Pe3:12	2Pe3:12.t6	word	the	G3588	2Pe3:12.04		
 2Pe3:12	2Pe3:12.t7	word	coming	G3952	2Pe3:12.05		
 2Pe3:12	2Pe3:12.t8	word	of	G3588	2Pe3:12.06		
 2Pe3:12	2Pe3:12.t9	word	the	G3588			2Pe3:12.04+2Pe3:12.06+2Pe3:12.07
@@ -410,7 +410,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Pe3:16	2Pe3:16.t32	word	as	G5613	2Pe3:16.23		
 2Pe3:16	2Pe3:16.t33	word	[they	G2532	None		
 2Pe3:16	2Pe3:16.t34	word	do]	G2532	None		
-2Pe3:16	2Pe3:16.t35	word	the	G3588			2Pe3:16.05+2Pe3:16.18+2Pe3:16.25+2Pe3:16.29
+2Pe3:16	2Pe3:16.t35	word	the	G3588	2Pe3:16.25		
 2Pe3:16	2Pe3:16.t36	word	rest	G3062	2Pe3:16.26		
 2Pe3:16	2Pe3:16.t37	word	of	G3062	2Pe3:16.26		
 2Pe3:16	2Pe3:16.t38	word	[the]	G1124	None		
@@ -444,7 +444,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Pe3:17	2Pe3:17.t23	word	the	G3588			2Pe3:17.08+2Pe3:17.09+2Pe3:17.14
 2Pe3:17	2Pe3:17.t24	word	error	G4106	2Pe3:17.11		
 2Pe3:17	2Pe3:17.t25	word	of	G3588	2Pe3:17.08		
-2Pe3:17	2Pe3:17.t26	word	the	G3588			2Pe3:17.08+2Pe3:17.09+2Pe3:17.14
+2Pe3:17	2Pe3:17.t26	word	the	G3588	2Pe3:17.09		
 2Pe3:17	2Pe3:17.t27	word	lawless	G113	2Pe3:17.10		
 2Pe3:17	2Pe3:17.t28	word	[and]	G1601	None		
 2Pe3:17	2Pe3:17.t29	word	fall	G1601	2Pe3:17.13		
@@ -469,7 +469,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Pe3:18	2Pe3:18.t15	word	To	G846	2Pe3:18.20		
 2Pe3:18	2Pe3:18.t16	word	Him	G846	2Pe3:18.14		
 2Pe3:18	2Pe3:18.t17	word	[be]	G846	None		
-2Pe3:18	2Pe3:18.t18	word	the	G3588			2Pe3:18.07+2Pe3:18.15
+2Pe3:18	2Pe3:18.t18	word	the	G3588	2Pe3:18.15		
 2Pe3:18	2Pe3:18.t19	word	glory	G1391	2Pe3:18.16		
 2Pe3:18	2Pe3:18.t20	word	both	G2532	2Pe3:18.17		
 2Pe3:18	2Pe3:18.t21	word	now	G3568	2Pe3:18.18		

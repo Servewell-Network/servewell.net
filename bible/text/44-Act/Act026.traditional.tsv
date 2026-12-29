@@ -69,7 +69,7 @@ Act26:3	Act26:3.t21	word	patiently.	G3116	Act26:3.16
 Act26:4	Act26:4.t1	Paragraph Start					
 Act26:4	Act26:4.t2	word	Surely	G3767	Act26:4.03		
 Act26:4	Act26:4.t3	word	all	G3956	Act26:4.21		
-Act26:4	Act26:4.t4	word	the	G3588			Act26:4.01+Act26:4.06+Act26:4.09+Act26:4.14+Act26:4.22
+Act26:4	Act26:4.t4	word	the	G3588	Act26:4.22		
 Act26:4	Act26:4.t5	word	Jews	G2453	Act26:4.23		
 Act26:4	Act26:4.t6	word	know	G1492	Act26:4.20		
 Act26:4	Act26:4.t7	word	how	G981	Act26:4.04		
@@ -111,7 +111,7 @@ Act26:5	Act26:5.t20	word	a	G5330			Act26:5.09+Act26:5.12
 Act26:5	Act26:5.t21	word	Pharisee,	G5330	Act26:5.16		
 Act26:5	Act26:5.t22	word	adhering	G2596	Act26:5.08		
 Act26:5	Act26:5.t23	word	to	G2596	Act26:5.08		
-Act26:5	Act26:5.t24	word	the	G3588			Act26:5.09+Act26:5.12
+Act26:5	Act26:5.t24	word	the	G3588	Act26:5.09		
 Act26:5	Act26:5.t25	word	strictest	G196	Act26:5.10		
 Act26:5	Act26:5.t26	word	sect	G139	Act26:5.11		
 Act26:5	Act26:5.t27	word	of	G2251	Act26:5.13		
@@ -168,7 +168,7 @@ Act26:7	Act26:7.t28	word	I	G1458	Act26:7.17
 Act26:7	Act26:7.t29	word	am	G1458	Act26:7.17		
 Act26:7	Act26:7.t30	word	accused	G1458	Act26:7.17		
 Act26:7	Act26:7.t31	word	by	G5259	Act26:7.19		
-Act26:7	Act26:7.t32	word	the	G2453			Act26:7.03+Act26:7.20
+Act26:7	Act26:7.t32	word	the	G2453	Act26:7.20		
 Act26:7	Act26:7.t33	word	Jews.	G2453	Act26:7.21		
 Act26:8	Act26:8.t1	word	Why	G5101	Act26:8.01		
 Act26:8	Act26:8.t2	word	{would}	G5101	None		
@@ -200,7 +200,7 @@ Act26:9	Act26:9.t14	word	[I	G4183	None
 Act26:9	Act26:9.t15	word	could]	G4183	None		
 Act26:9	Act26:9.t16	word	to	G1727	Act26:9.06		
 Act26:9	Act26:9.t17	word	oppose	G1727	Act26:9.14		
-Act26:9	Act26:9.t18	word	the	G3588			Act26:9.07+Act26:9.10
+Act26:9	Act26:9.t18	word	the	G3588	Act26:9.07		
 Act26:9	Act26:9.t19	word	name	G3686	Act26:9.08		
 Act26:9	Act26:9.t20	word	of	G2424	Act26:9.09		
 Act26:9	Act26:9.t21	word	Jesus	G2424	Act26:9.09		
@@ -217,14 +217,14 @@ Act26:10	Act26:10.t8	word	Jerusalem.	G2414	Act26:10.05
 Act26:10	Act26:10.t9	word	With	G2983	Act26:10.20		
 Act26:10	Act26:10.t10	word	authority	G1849	Act26:10.19		
 Act26:10	Act26:10.t11	word	from	G3844	Act26:10.16		
-Act26:10	Act26:10.t12	word	the	G3588			Act26:10.09+Act26:10.15+Act26:10.17
+Act26:10	Act26:10.t12	word	the	G3588	Act26:10.17		
 Act26:10	Act26:10.t13	word	chief	G749	Act26:10.18		
 Act26:10	Act26:10.t14	word	priests	G749	Act26:10.18		
 Act26:10	Act26:10.t15	word	I	G1473	Act26:10.11		
 Act26:10	Act26:10.t16	word	put	G2623	Act26:10.14		
 Act26:10	Act26:10.t17	word	many	G4183	Act26:10.07		
 Act26:10	Act26:10.t18	word	of	G3588	Act26:10.09		
-Act26:10	Act26:10.t19	word	the	G3588			Act26:10.09+Act26:10.15+Act26:10.17
+Act26:10	Act26:10.t19	word	the	G3588	Act26:10.09		
 Act26:10	Act26:10.t20	word	saints	G40	Act26:10.10		
 Act26:10	Act26:10.t21	word	in	G1722	Act26:10.12		
 Act26:10	Act26:10.t22	word	prison,	G5438	Act26:10.13		
@@ -247,7 +247,7 @@ Act26:11	Act26:11.t3	word	had	G5097	Act26:11.07
 Act26:11	Act26:11.t4	word	them	G5097	Act26:11.07		
 Act26:11	Act26:11.t5	word	punished	G5097	Act26:11.07		
 Act26:11	Act26:11.t6	word	in	G2596	Act26:11.02		
-Act26:11	Act26:11.t7	word	the	G3588			Act26:11.04+Act26:11.19
+Act26:11	Act26:11.t7	word	the	G3588	Act26:11.04		
 Act26:11	Act26:11.t8	word	synagogues,	G4864	Act26:11.05		
 Act26:11	Act26:11.t9	word	[and]	G315	None		
 Act26:11	Act26:11.t10	word	I	G315	Act26:11.15		
@@ -288,7 +288,7 @@ Act26:12	Act26:12.t14	word	authority	G1849	Act26:12.09
 Act26:12	Act26:12.t15	word	and	G2532	Act26:12.10		
 Act26:12	Act26:12.t16	word	commission	G2011	Act26:12.11		
 Act26:12	Act26:12.t17	word	of	G3588	Act26:12.06		
-Act26:12	Act26:12.t18	word	the	G3588			Act26:12.06+Act26:12.12+Act26:12.14
+Act26:12	Act26:12.t18	word	the	G3588	Act26:12.14		
 Act26:12	Act26:12.t19	word	chief	G749	Act26:12.15		
 Act26:12	Act26:12.t20	word	priests.	G749	Act26:12.15		
 Act26:13	Act26:13.t1	word	About	G3319	Act26:13.02		
@@ -299,7 +299,7 @@ Act26:13	Act26:13.t5	word	[as	G2596	None
 Act26:13	Act26:13.t6	word	I	G2596	Act26:13.06		
 Act26:13	Act26:13.t7	word	was]	G2596	None		
 Act26:13	Act26:13.t8	word	on	G2596	Act26:13.03		
-Act26:13	Act26:13.t9	word	the	G3588			Act26:13.04+Act26:13.10+Act26:13.12+Act26:13.18
+Act26:13	Act26:13.t9	word	the	G3588	Act26:13.04		
 Act26:13	Act26:13.t10	word	road,	G3598	Act26:13.05		
 Act26:13	Act26:13.t11	word	I	G3708	Act26:13.06		
 Act26:13	Act26:13.t12	word	saw	G3708	Act26:13.06		
@@ -309,7 +309,7 @@ Act26:13	Act26:13.t15	word	from	G3771	Act26:13.08
 Act26:13	Act26:13.t16	word	heaven,	G3771	Act26:13.08		
 Act26:13	Act26:13.t17	word	brighter	G2987	Act26:13.11		
 Act26:13	Act26:13.t18	word	than	G2987	Act26:13.11		
-Act26:13	Act26:13.t19	word	the	G3588			Act26:13.04+Act26:13.10+Act26:13.12+Act26:13.18
+Act26:13	Act26:13.t19	word	the	G3588	Act26:13.12		
 Act26:13	Act26:13.t20	word	sun,	G2246	Act26:13.13		
 Act26:13	Act26:13.t21	word	shining	G4034	Act26:13.14		
 Act26:13	Act26:13.t22	word	around	G4034	Act26:13.14		
@@ -321,7 +321,7 @@ Act26:14	Act26:14.t1	word	We	G1473	Act26:14.04
 Act26:14	Act26:14.t2	word	all	G3956	Act26:14.01		
 Act26:14	Act26:14.t3	word	fell	G2667	Act26:14.03		
 Act26:14	Act26:14.t4	word	to	G1519	Act26:14.05		
-Act26:14	Act26:14.t5	word	the	G3588			Act26:14.06+Act26:14.15
+Act26:14	Act26:14.t5	word	the	G3588	Act26:14.06		
 Act26:14	Act26:14.t6	word	ground,	G1093	Act26:14.07		
 Act26:14	Act26:14.t7	word	[and]	G191	None		
 Act26:14	Act26:14.t8	word	I	G191	Act26:14.08		
@@ -420,7 +420,7 @@ Act26:17	Act26:17.t7	word	own]	G3588	None
 Act26:17	Act26:17.t8	word	people	G2992	Act26:17.05		
 Act26:17	Act26:17.t9	word	and	G2532	Act26:17.06		
 Act26:17	Act26:17.t10	word	from	G1537	Act26:17.07		
-Act26:17	Act26:17.t11	word	the	G3588			Act26:17.04+Act26:17.08
+Act26:17	Act26:17.t11	word	the	G3588	Act26:17.08		
 Act26:17	Act26:17.t12	word	Gentiles.	G1484	Act26:17.09		
 Act26:17	Act26:17.t13	word	I	G1473	Act26:17.12		
 Act26:17	Act26:17.t14	word	am	G649	Act26:17.13		
@@ -443,7 +443,7 @@ Act26:18	Act26:18.t12	word	to	G1519	Act26:18.08
 Act26:18	Act26:18.t13	word	light	G5457	Act26:18.09		
 Act26:18	Act26:18.t14	word	and	G2532	Act26:18.10		
 Act26:18	Act26:18.t15	word	from	G3588	Act26:18.11		
-Act26:18	Act26:18.t16	word	the	G3588			Act26:18.04+Act26:18.11+Act26:18.13+Act26:18.16+Act26:18.18+Act26:18.26+Act26:18.29
+Act26:18	Act26:18.t16	word	the	G3588	Act26:18.11		
 Act26:18	Act26:18.t17	word	power	G1849	Act26:18.12		
 Act26:18	Act26:18.t18	word	of	G4567	Act26:18.14		
 Act26:18	Act26:18.t19	word	Satan	G4567	Act26:18.14		
@@ -477,7 +477,7 @@ Act26:19	Act26:19.t7	word	was	G1096	Act26:19.05
 Act26:19	Act26:19.t8	word	not	G3756	Act26:19.04		
 Act26:19	Act26:19.t9	word	disobedient	G545	Act26:19.06		
 Act26:19	Act26:19.t10	word	to	G3588	Act26:19.07		
-Act26:19	Act26:19.t11	word	the	G3588			Act26:19.07
+Act26:19	Act26:19.t11	word	the	G3588	Act26:19.07		
 Act26:19	Act26:19.t12	word	heavenly	G3770	Act26:19.08		
 Act26:19	Act26:19.t13	word	vision.	G3701	Act26:19.09		
 Act26:20	Act26:20.t1	word	First	G4412	Act26:20.05		
@@ -491,14 +491,14 @@ Act26:20	Act26:20.t8	word	then	G5037	Act26:20.11
 Act26:20	Act26:20.t9	word	to	G3956	Act26:20.23		
 Act26:20	Act26:20.t10	word	everyone	G3956	Act26:20.10		
 Act26:20	Act26:20.t11	word	in	G3588	Act26:20.03		
-Act26:20	Act26:20.t12	word	the	G3588			Act26:20.02+Act26:20.12+Act26:20.14+Act26:20.17+Act26:20.24+Act26:20.27
+Act26:20	Act26:20.t12	word	the	G3588	Act26:20.12		
 Act26:20	Act26:20.t13	word	region	G5561	Act26:20.13		
 Act26:20	Act26:20.t14	word	of	G2449	Act26:20.15		
 Act26:20	Act26:20.t15	word	Judea,	G2449	Act26:20.15		
 Act26:20	Act26:20.t16	word	and	G2532	Act26:20.16		
 Act26:20	Act26:20.t17	word	then	G2532	Act26:20.16		
 Act26:20	Act26:20.t18	word	to	G3588	Act26:20.23		
-Act26:20	Act26:20.t19	word	the	G3588			Act26:20.02+Act26:20.12+Act26:20.14+Act26:20.17+Act26:20.24+Act26:20.27
+Act26:20	Act26:20.t19	word	the	G3588	Act26:20.17		
 Act26:20	Act26:20.t20	word	Gentiles,	G1484	Act26:20.18		
 Act26:20	Act26:20.t21	word	I	G518	Act26:20.19		
 Act26:20	Act26:20.t22	word	declared	G518	Act26:20.19		
@@ -519,12 +519,12 @@ Act26:20	Act26:20.t36	word	repentance.	G3341	Act26:20.28
 Act26:21	Act26:21.t1	word	For	G1752	Act26:21.01		
 Act26:21	Act26:21.t2	word	this	G1752	Act26:21.01		
 Act26:21	Act26:21.t3	word	reason	G1752	Act26:21.01		
-Act26:21	Act26:21.t4	word	the	G2453			Act26:21.04+Act26:21.09
+Act26:21	Act26:21.t4	word	the	G2453	Act26:21.04		
 Act26:21	Act26:21.t5	word	Jews	G2453	Act26:21.05		
 Act26:21	Act26:21.t6	word	seized	G4815	Act26:21.06		
 Act26:21	Act26:21.t7	word	me	G1473	Act26:21.03		
 Act26:21	Act26:21.t8	word	in	G1722	Act26:21.08		
-Act26:21	Act26:21.t9	word	the	G3588			Act26:21.04+Act26:21.09
+Act26:21	Act26:21.t9	word	the	G3588	Act26:21.09		
 Act26:21	Act26:21.t10	word	temple	G2411	Act26:21.10		
 Act26:21	Act26:21.t11	word	[courts]	G2411	None		
 Act26:21	Act26:21.t12	Footnotes	Literally <i>the temple</i>				
@@ -560,7 +560,7 @@ Act26:22	Act26:22.t24	word	saying	G3004	Act26:22.20
 Act26:22	Act26:22.t25	word	nothing	G3762	Act26:22.18		
 Act26:22	Act26:22.t26	word	beyond	G1622	Act26:22.19		
 Act26:22	Act26:22.t27	word	what	G3739	Act26:22.21		
-Act26:22	Act26:22.t28	word	the	G3588			Act26:22.04+Act26:22.06+Act26:22.09+Act26:22.23
+Act26:22	Act26:22.t28	word	the	G3588	Act26:22.23		
 Act26:22	Act26:22.t29	word	prophets	G4396	Act26:22.24		
 Act26:22	Act26:22.t30	word	and	G2532	Act26:22.28		
 Act26:22	Act26:22.t31	word	Moses	G3475	Act26:22.29		
@@ -568,7 +568,7 @@ Act26:22	Act26:22.t32	word	said	G2980	Act26:22.25
 Act26:22	Act26:22.t33	word	would	G3195	Act26:22.26		
 Act26:22	Act26:22.t34	word	happen:	G1096	Act26:22.27		
 Act26:23	Act26:23.t1	word	that	G1487	Act26:23.01		
-Act26:23	Act26:23.t2	word	the	G3588			Act26:23.03+Act26:23.13+Act26:23.17
+Act26:23	Act26:23.t2	word	the	G3588	Act26:23.03		
 Act26:23	Act26:23.t3	word	Christ	G5547	Act26:23.04		
 Act26:23	Act26:23.t4	word	would	G3805	Act26:23.02		
 Act26:23	Act26:23.t5	word	suffer,	G3805	Act26:23.02		
@@ -589,7 +589,7 @@ Act26:23	Act26:23.t19	word	our	G2992	Act26:23.15
 Act26:23	Act26:23.t20	word	people	G2992	Act26:23.15		
 Act26:23	Act26:23.t21	word	and	G2532	Act26:23.16		
 Act26:23	Act26:23.t22	word	to	G3588	Act26:23.17		
-Act26:23	Act26:23.t23	word	the	G3588			Act26:23.03+Act26:23.13+Act26:23.17
+Act26:23	Act26:23.t23	word	the	G3588	Act26:23.17		
 Act26:23	Act26:23.t24	word	Gentiles.”	G1484	Act26:23.18		
 Act26:24	Act26:24.t1	Heading	Festus Interrupts Paul’s Defense				
 Act26:24	Act26:24.t2	Paragraph Start					
@@ -637,7 +637,7 @@ Act26:25	Act26:25.t17	word	truth	G225	Act26:25.10
 Act26:25	Act26:25.t18	word	and	G2532	Act26:25.11		
 Act26:25	Act26:25.t19	word	sobriety.	G4997	Act26:25.12		
 Act26:26	Act26:26.t1	word	For	G1063	Act26:26.02		
-Act26:26	Act26:26.t2	word	the	G3588			Act26:26.05
+Act26:26	Act26:26.t2	word	the	G3588	Act26:26.05		
 Act26:26	Act26:26.t3	word	king	G935	Act26:26.06		
 Act26:26	Act26:26.t4	word	knows	G1987	Act26:26.01		
 Act26:26	Act26:26.t5	word	about	G4012	Act26:26.03		
@@ -674,7 +674,7 @@ Act26:27	Act26:27.t2	word	Agrippa,	G67	Act26:27.03
 Act26:27	Act26:27.t3	word	do	G4100	Act26:27.01		
 Act26:27	Act26:27.t4	word	you	G4100	Act26:27.08		
 Act26:27	Act26:27.t5	word	believe	G4100	Act26:27.01		
-Act26:27	Act26:27.t6	word	the	G3588			Act26:27.04
+Act26:27	Act26:27.t6	word	the	G3588	Act26:27.04		
 Act26:27	Act26:27.t7	word	prophets?	G4396	Act26:27.05		
 Act26:27	Act26:27.t8	word	I	G1492	Act26:27.06		
 Act26:27	Act26:27.t9	word	know	G1492	Act26:27.06		
@@ -732,10 +732,10 @@ Act26:29	Act26:29.t30	word	these	G3778	Act26:29.34
 Act26:29	Act26:29.t31	word	chains.”	G1199	Act26:29.33		
 Act26:30	Act26:30.t1	Paragraph Start					
 Act26:30	Act26:30.t2	word	Then	G5037	Act26:30.06		
-Act26:30	Act26:30.t3	word	the	G3588			Act26:30.07+Act26:30.10+Act26:30.12+Act26:30.16
+Act26:30	Act26:30.t3	word	the	G3588	Act26:30.07		
 Act26:30	Act26:30.t4	word	king	G935	Act26:30.08		
 Act26:30	Act26:30.t5	word	and	G2532	Act26:30.09		
-Act26:30	Act26:30.t6	word	the	G3588			Act26:30.07+Act26:30.10+Act26:30.12+Act26:30.16
+Act26:30	Act26:30.t6	word	the	G3588	Act26:30.10		
 Act26:30	Act26:30.t7	word	governor	G2232	Act26:30.11		
 Act26:30	Act26:30.t8	word	rose,	G450	Act26:30.05		
 Act26:30	Act26:30.t9	word	along	G5037	Act26:30.13		

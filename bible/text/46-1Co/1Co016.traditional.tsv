@@ -4,10 +4,10 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co16:1	1Co16:1.t3	Paragraph Start					
 1Co16:1	1Co16:1.t4	word	Now	G1161	1Co16:1.02		
 1Co16:1	1Co16:1.t5	word	about	G4012	1Co16:1.01		
-1Co16:1	1Co16:1.t6	word	the	G3588			1Co16:1.03+1Co16:1.05+1Co16:1.07+1Co16:1.11+1Co16:1.13
+1Co16:1	1Co16:1.t6	word	the	G3588	1Co16:1.03		
 1Co16:1	1Co16:1.t7	word	collection	G3048	1Co16:1.04		
 1Co16:1	1Co16:1.t8	word	for	G1519	1Co16:1.06		
-1Co16:1	1Co16:1.t9	word	the	G3588			1Co16:1.03+1Co16:1.05+1Co16:1.07+1Co16:1.11+1Co16:1.13
+1Co16:1	1Co16:1.t9	word	the	G3588	1Co16:1.07		
 1Co16:1	1Co16:1.t10	word	saints,	G40	1Co16:1.08		
 1Co16:1	1Co16:1.t11	word	you	G4771	1Co16:1.17		
 1Co16:1	1Co16:1.t12	word	are	G4160	1Co16:1.18		
@@ -16,7 +16,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co16:1	1Co16:1.t15	word	as	G5618	1Co16:1.09		
 1Co16:1	1Co16:1.t16	word	I	G1299	1Co16:1.10		
 1Co16:1	1Co16:1.t17	word	directed	G1299	1Co16:1.10		
-1Co16:1	1Co16:1.t18	word	the	G3588			1Co16:1.03+1Co16:1.05+1Co16:1.07+1Co16:1.11+1Co16:1.13
+1Co16:1	1Co16:1.t18	word	the	G3588	1Co16:1.11		
 1Co16:1	1Co16:1.t19	word	churches	G1577	1Co16:1.12		
 1Co16:1	1Co16:1.t20	word	of	G1053	1Co16:1.14		
 1Co16:1	1Co16:1.t21	word	Galatia:	G1053	1Co16:1.14		
@@ -150,7 +150,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co16:7	1Co16:7.t19	word	with	G4314	1Co16:7.14		
 1Co16:7	1Co16:7.t20	word	you,	G4771	1Co16:7.15		
 1Co16:7	1Co16:7.t21	word	if	G1437	1Co16:7.16		
-1Co16:7	1Co16:7.t22	word	the	G3588			1Co16:7.17
+1Co16:7	1Co16:7.t22	word	the	G3588	1Co16:7.17		
 1Co16:7	1Co16:7.t23	word	Lord	G2962	1Co16:7.18		
 1Co16:7	1Co16:7.t24	word	permits.	G2010	1Co16:7.19		
 1Co16:8	1Co16:8.t1	word	But	G1161	1Co16:8.02		
@@ -240,7 +240,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co16:11	1Co16:11.t27	word	him	G846	1Co16:11.17		
 1Co16:11	1Co16:11.t28	word	along	G3326	1Co16:11.18		
 1Co16:11	1Co16:11.t29	word	with	G3326	1Co16:11.18		
-1Co16:11	1Co16:11.t30	word	the	G3588			1Co16:11.19
+1Co16:11	1Co16:11.t30	word	the	G3588	1Co16:11.19		
 1Co16:11	1Co16:11.t31	word	brothers.	G80	1Co16:11.20		
 1Co16:12	1Co16:12.t1	Paragraph Start					
 1Co16:12	1Co16:12.t2	word	Now	G1161	1Co16:12.02		
@@ -257,7 +257,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co16:12	1Co16:12.t13	word	to	G4314	1Co16:12.11		
 1Co16:12	1Co16:12.t14	word	you	G4771	1Co16:12.12		
 1Co16:12	1Co16:12.t15	word	with	G3326	1Co16:12.13		
-1Co16:12	1Co16:12.t16	word	the	G3588			1Co16:12.04+1Co16:12.14
+1Co16:12	1Co16:12.t16	word	the	G3588	1Co16:12.14		
 1Co16:12	1Co16:12.t17	word	brothers.	G80	1Co16:12.15		
 1Co16:12	1Co16:12.t18	word	He	G1510	1Co16:12.10		
 1Co16:12	1Co16:12.t19	word	was	G1510	1Co16:12.19		
@@ -286,7 +286,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co16:13	1Co16:13.t7	word	Stand	G4739	1Co16:13.02		
 1Co16:13	1Co16:13.t8	word	firm	G4739	1Co16:13.02		
 1Co16:13	1Co16:13.t9	word	in	G1722	1Co16:13.03		
-1Co16:13	1Co16:13.t10	word	the	G3588			1Co16:13.04
+1Co16:13	1Co16:13.t10	word	the	G3588	1Co16:13.04		
 1Co16:13	1Co16:13.t11	word	faith.	G4102	1Co16:13.05		
 1Co16:13	1Co16:13.t12	word	Be	G407	1Co16:13.06		
 1Co16:13	1Co16:13.t13	word	men	G407	1Co16:13.06		
@@ -321,7 +321,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co16:15	1Co16:15.t21	word	the	G1519			1Co16:15.06+1Co16:15.12+1Co16:15.17
 1Co16:15	1Co16:15.t22	word	service	G1248	1Co16:15.16		
 1Co16:15	1Co16:15.t23	word	of	G3588	1Co16:15.13		
-1Co16:15	1Co16:15.t24	word	the	G3588			1Co16:15.06+1Co16:15.12+1Co16:15.17
+1Co16:15	1Co16:15.t24	word	the	G3588	1Co16:15.17		
 1Co16:15	1Co16:15.t25	word	saints.	G40	1Co16:15.18		
 1Co16:15	1Co16:15.t26	word	Now	G1161	1Co16:15.02		
 1Co16:15	1Co16:15.t27	word	I	G3870	1Co16:15.01		
@@ -380,7 +380,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co16:19	1Co16:19.t1	Heading	Signature and Final Greetings				
 1Co16:19	1Co16:19.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../colossians/4.htm#15|>Colossians 4:15–18</a>; <a href =|../2_thessalonians/3.htm#16|>2 Thessalonians 3:16–18</a>)</span>				
 1Co16:19	1Co16:19.t3	Paragraph Start					
-1Co16:19	1Co16:19.t4	word	The	G3588			1Co16:19.03+1Co16:19.05+1Co16:19.16
+1Co16:19	1Co16:19.t4	word	The	G3588	1Co16:19.03		
 1Co16:19	1Co16:19.t5	word	churches	G1577	1Co16:19.04		
 1Co16:19	1Co16:19.t6	word	in	G773	1Co16:19.09		
 1Co16:19	1Co16:19.t7	word	[the	G773	None		
@@ -414,7 +414,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co16:19	1Co16:19.t35	word	house.	G3624	1Co16:19.18		
 1Co16:20	1Co16:20.t1	Paragraph Start					
 1Co16:20	1Co16:20.t2	word	All	G3956	1Co16:20.05		
-1Co16:20	1Co16:20.t3	word	the	G3588			1Co16:20.03
+1Co16:20	1Co16:20.t3	word	the	G3588	1Co16:20.03		
 1Co16:20	1Co16:20.t4	word	brothers	G80	1Co16:20.04		
 1Co16:20	1Co16:20.t5	word	[here]	G80	None		
 1Co16:20	1Co16:20.t6	word	send	G782	1Co16:20.01		
@@ -442,7 +442,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co16:22	1Co16:22.t4	word	{does}	G3756	None		
 1Co16:22	1Co16:22.t5	word	not	G3756	1Co16:22.03		
 1Co16:22	1Co16:22.t6	word	love	G5368	1Co16:22.04		
-1Co16:22	1Co16:22.t7	word	the	G3588			1Co16:22.05
+1Co16:22	1Co16:22.t7	word	the	G3588	1Co16:22.05		
 1Co16:22	1Co16:22.t8	word	Lord,	G2962	1Co16:22.06		
 1Co16:22	1Co16:22.t9	word	let	G1510	1Co16:22.09		
 1Co16:22	1Co16:22.t10	word	him	G1510	1Co16:22.09		
@@ -455,10 +455,10 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co16:22	1Co16:22.t17	word	Lord!	G3134	1Co16:22.11		
 1Co16:22	1Co16:22.t18	Footnotes	Greek <i>Marana Tha!</i> from a transliteration of the Aramaic, an exclamation of approaching divine judgment				
 1Co16:23	1Co16:23.t1	Paragraph Start					
-1Co16:23	1Co16:23.t2	word	The	G3588			1Co16:23.01+1Co16:23.03
+1Co16:23	1Co16:23.t2	word	The	G3588	1Co16:23.01		
 1Co16:23	1Co16:23.t3	word	grace	G5485	1Co16:23.02		
 1Co16:23	1Co16:23.t4	word	of	G3588	1Co16:23.03		
-1Co16:23	1Co16:23.t5	word	the	G3588			1Co16:23.01+1Co16:23.03
+1Co16:23	1Co16:23.t5	word	the	G3588	1Co16:23.03		
 1Co16:23	1Co16:23.t6	word	Lord	G2962	1Co16:23.04		
 1Co16:23	1Co16:23.t7	word	Jesus	G2424	1Co16:23.05		
 1Co16:23	1Co16:23.t8	word	[be]	G3326	None		

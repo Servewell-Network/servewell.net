@@ -2,7 +2,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 Jhn2:1	Jhn2:1.t1	Heading	The Wedding at Cana				
 Jhn2:1	Jhn2:1.t2	Paragraph Start					
 Jhn2:1	Jhn2:1.t3	word	On	G3588	Jhn2:1.02		
-Jhn2:1	Jhn2:1.t4	word	the	G3588			Jhn2:1.02+Jhn2:1.04+Jhn2:1.10+Jhn2:1.14+Jhn2:1.16
+Jhn2:1	Jhn2:1.t4	word	the	G3588	Jhn2:1.04		
 Jhn2:1	Jhn2:1.t5	word	third	G5154	Jhn2:1.05		
 Jhn2:1	Jhn2:1.t6	word	day	G2250	Jhn2:1.03		
 Jhn2:1	Jhn2:1.t7	word	a	G1062			Jhn2:1.02+Jhn2:1.04+Jhn2:1.10+Jhn2:1.14+Jhn2:1.16
@@ -27,7 +27,7 @@ Jhn2:2	Jhn2:2.t7	word	also	G2564	Jhn2:2.01
 Jhn2:2	Jhn2:2.t8	word	been	G2564	Jhn2:2.01		
 Jhn2:2	Jhn2:2.t9	word	invited	G2564	Jhn2:2.01		
 Jhn2:2	Jhn2:2.t10	word	to	G1519	Jhn2:2.10		
-Jhn2:2	Jhn2:2.t11	word	the	G3588			Jhn2:2.04+Jhn2:2.07+Jhn2:2.11
+Jhn2:2	Jhn2:2.t11	word	the	G3588	Jhn2:2.11		
 Jhn2:2	Jhn2:2.t12	word	wedding.	G1062	Jhn2:2.12		
 Jhn2:3	Jhn2:3.t1	word	When	G2532	Jhn2:3.01		
 Jhn2:3	Jhn2:3.t2	word	[the]	G3631	None		
@@ -70,7 +70,7 @@ Jhn2:5	Jhn2:5.t2	word	His	G846	Jhn2:5.04
 Jhn2:5	Jhn2:5.t3	word	mother	G3384	Jhn2:5.03		
 Jhn2:5	Jhn2:5.t4	word	said	G3004	Jhn2:5.01		
 Jhn2:5	Jhn2:5.t5	word	to	G3004	Jhn2:5.01		
-Jhn2:5	Jhn2:5.t6	word	the	G3588			Jhn2:5.02+Jhn2:5.05
+Jhn2:5	Jhn2:5.t6	word	the	G3588	Jhn2:5.05		
 Jhn2:5	Jhn2:5.t7	word	servants,	G1249	Jhn2:5.06		
 Jhn2:5	Jhn2:5.t8	word	“Do	G4160	Jhn2:5.12		
 Jhn2:5	Jhn2:5.t9	word	whatever	G3739	Jhn2:5.07		
@@ -88,7 +88,7 @@ Jhn2:6	Jhn2:6.t8	word	been	G1510	Jhn2:6.01
 Jhn2:6	Jhn2:6.t9	word	set	G2749	Jhn2:6.12		
 Jhn2:6	Jhn2:6.t10	word	there	G1563	Jhn2:6.03		
 Jhn2:6	Jhn2:6.t11	word	for	G2596	Jhn2:6.14		
-Jhn2:6	Jhn2:6.t12	word	the	G3588			Jhn2:6.08+Jhn2:6.10
+Jhn2:6	Jhn2:6.t12	word	the	G3588	Jhn2:6.10		
 Jhn2:6	Jhn2:6.t13	word	Jewish	G2453	Jhn2:6.11		
 Jhn2:6	Jhn2:6.t14	word	[rites	G2512	None		
 Jhn2:6	Jhn2:6.t15	word	of]	G2512	None		
@@ -108,7 +108,7 @@ Jhn2:7	Jhn2:7.t3	word	[the	G846	None
 Jhn2:7	Jhn2:7.t4	word	servants],	G846	None		
 Jhn2:7	Jhn2:7.t5	Paragraph Start					
 Jhn2:7	Jhn2:7.t6	word	“Fill	G1072	Jhn2:7.05		
-Jhn2:7	Jhn2:7.t7	word	the	G3588			Jhn2:7.03+Jhn2:7.06
+Jhn2:7	Jhn2:7.t7	word	the	G3588	Jhn2:7.06		
 Jhn2:7	Jhn2:7.t8	word	jars	G5201	Jhn2:7.07		
 Jhn2:7	Jhn2:7.t9	word	with	G5204	Jhn2:7.08		
 Jhn2:7	Jhn2:7.t10	word	water.”	G5204	Jhn2:7.08		
@@ -134,10 +134,10 @@ Jhn2:8	Jhn2:8.t10	word	“and	G2532	Jhn2:8.06
 Jhn2:8	Jhn2:8.t11	word	take	G5342	Jhn2:8.07		
 Jhn2:8	Jhn2:8.t12	word	[it]	G5342	None		
 Jhn2:8	Jhn2:8.t13	word	to	G3588	Jhn2:8.08		
-Jhn2:8	Jhn2:8.t14	word	the	G3588			Jhn2:8.08+Jhn2:8.10
+Jhn2:8	Jhn2:8.t14	word	the	G3588	Jhn2:8.08		
 Jhn2:8	Jhn2:8.t15	word	master	G755	Jhn2:8.09		
 Jhn2:8	Jhn2:8.t16	word	of	G755	Jhn2:8.09		
-Jhn2:8	Jhn2:8.t17	word	the	G755			Jhn2:8.08+Jhn2:8.10
+Jhn2:8	Jhn2:8.t17	word	the	G755	Jhn2:8.08		
 Jhn2:8	Jhn2:8.t18	word	banquet.”	G755	Jhn2:8.09		
 Jhn2:8	Jhn2:8.t19	End Text	</span>				
 Jhn2:8	Jhn2:8.t20	Paragraph Start					
@@ -145,13 +145,13 @@ Jhn2:8	Jhn2:8.t21	word	They	G5342	Jhn2:8.07
 Jhn2:8	Jhn2:8.t22	word	[did	G5342	None		
 Jhn2:8	Jhn2:8.t23	word	so],	G5342	None		
 Jhn2:9	Jhn2:9.t1	word	and	G1161	Jhn2:9.10		
-Jhn2:9	Jhn2:9.t2	word	the	G3588			Jhn2:9.04+Jhn2:9.06+Jhn2:9.15+Jhn2:9.19+Jhn2:9.21+Jhn2:9.24+Jhn2:9.26
+Jhn2:9	Jhn2:9.t2	word	the	G3588	Jhn2:9.04		
 Jhn2:9	Jhn2:9.t3	word	master	G755	Jhn2:9.05		
 Jhn2:9	Jhn2:9.t4	word	of	G755	Jhn2:9.05		
-Jhn2:9	Jhn2:9.t5	word	the	G755			Jhn2:9.04+Jhn2:9.06+Jhn2:9.15+Jhn2:9.19+Jhn2:9.21+Jhn2:9.24+Jhn2:9.26
+Jhn2:9	Jhn2:9.t5	word	the	G755	Jhn2:9.04		
 Jhn2:9	Jhn2:9.t6	word	banquet	G755	Jhn2:9.05		
 Jhn2:9	Jhn2:9.t7	word	tasted	G1089	Jhn2:9.03		
-Jhn2:9	Jhn2:9.t8	word	the	G3588			Jhn2:9.04+Jhn2:9.06+Jhn2:9.15+Jhn2:9.19+Jhn2:9.21+Jhn2:9.24+Jhn2:9.26
+Jhn2:9	Jhn2:9.t8	word	the	G3588	Jhn2:9.06		
 Jhn2:9	Jhn2:9.t9	word	water	G5204	Jhn2:9.07		
 Jhn2:9	Jhn2:9.t10	word	that	G1096	Jhn2:9.09		
 Jhn2:9	Jhn2:9.t11	word	had	G1096	Jhn2:9.09		
@@ -173,26 +173,26 @@ Jhn2:9	Jhn2:9.t26	word	servants	G1249	Jhn2:9.17
 Jhn2:9	Jhn2:9.t27	word	who	G3588	Jhn2:9.04		
 Jhn2:9	Jhn2:9.t28	word	had	G501	Jhn2:9.20		
 Jhn2:9	Jhn2:9.t29	word	drawn	G501	Jhn2:9.20		
-Jhn2:9	Jhn2:9.t30	word	the	G3588			Jhn2:9.04+Jhn2:9.06+Jhn2:9.15+Jhn2:9.19+Jhn2:9.21+Jhn2:9.24+Jhn2:9.26
+Jhn2:9	Jhn2:9.t30	word	the	G3588	Jhn2:9.21		
 Jhn2:9	Jhn2:9.t31	word	water	G5204	Jhn2:9.22		
 Jhn2:9	Jhn2:9.t32	word	knew.	G1492	Jhn2:9.18		
 Jhn2:9	Jhn2:9.t33	word	Then	G3588	Jhn2:9.02		
 Jhn2:9	Jhn2:9.t34	word	[he]	G755	None		
 Jhn2:9	Jhn2:9.t35	word	called	G5455	Jhn2:9.23		
-Jhn2:9	Jhn2:9.t36	word	the	G3588			Jhn2:9.04+Jhn2:9.06+Jhn2:9.15+Jhn2:9.19+Jhn2:9.21+Jhn2:9.24+Jhn2:9.26
+Jhn2:9	Jhn2:9.t36	word	the	G3588	Jhn2:9.24		
 Jhn2:9	Jhn2:9.t37	word	bridegroom	G3566	Jhn2:9.25		
 Jhn2:9	Jhn2:9.t38	word	[aside]	G3566	None		
 Jhn2:10	Jhn2:10.t1	word	and	G2532	Jhn2:10.01		
 Jhn2:10	Jhn2:10.t2	word	said,	G3004	Jhn2:10.02		
 Jhn2:10	Jhn2:10.t3	word	“Everyone	G3956	Jhn2:10.04		
 Jhn2:10	Jhn2:10.t4	word	serves	G5087	Jhn2:10.10		
-Jhn2:10	Jhn2:10.t5	word	the	G3588			Jhn2:10.07+Jhn2:10.15+Jhn2:10.19
+Jhn2:10	Jhn2:10.t5	word	the	G3588	Jhn2:10.07		
 Jhn2:10	Jhn2:10.t6	word	fine	G2570	Jhn2:10.08		
 Jhn2:10	Jhn2:10.t7	word	wine	G3631	Jhn2:10.09		
 Jhn2:10	Jhn2:10.t8	word	first,	G4412	Jhn2:10.06		
 Jhn2:10	Jhn2:10.t9	word	and	G2532	Jhn2:10.11		
 Jhn2:10	Jhn2:10.t10	word	then	G2532	Jhn2:10.11		
-Jhn2:10	Jhn2:10.t11	word	the	G3588			Jhn2:10.07+Jhn2:10.15+Jhn2:10.19
+Jhn2:10	Jhn2:10.t11	word	the	G3588	Jhn2:10.15		
 Jhn2:10	Jhn2:10.t12	word	cheap	G1640	Jhn2:10.16		
 Jhn2:10	Jhn2:10.t13	word	[wine]	G1640	None		
 Jhn2:10	Jhn2:10.t14	word	after	G3752	Jhn2:10.12		
@@ -204,7 +204,7 @@ Jhn2:10	Jhn2:10.t19	word	[But]	G4771	None
 Jhn2:10	Jhn2:10.t20	word	you	G4771	Jhn2:10.17		
 Jhn2:10	Jhn2:10.t21	word	have	G5083	Jhn2:10.18		
 Jhn2:10	Jhn2:10.t22	word	saved	G5083	Jhn2:10.18		
-Jhn2:10	Jhn2:10.t23	word	the	G3588			Jhn2:10.07+Jhn2:10.15+Jhn2:10.19
+Jhn2:10	Jhn2:10.t23	word	the	G3588	Jhn2:10.19		
 Jhn2:10	Jhn2:10.t24	word	fine	G2570	Jhn2:10.20		
 Jhn2:10	Jhn2:10.t25	word	wine	G3631	Jhn2:10.21		
 Jhn2:10	Jhn2:10.t26	word	until	G2193	Jhn2:10.22		
@@ -213,7 +213,7 @@ Jhn2:11	Jhn2:11.t1	Paragraph Start
 Jhn2:11	Jhn2:11.t2	word	Jesus	G2424	Jhn2:11.08		
 Jhn2:11	Jhn2:11.t3	word	performed	G4160	Jhn2:11.02		
 Jhn2:11	Jhn2:11.t4	word	this,	G3778	Jhn2:11.01		
-Jhn2:11	Jhn2:11.t5	word	the	G746			Jhn2:11.03+Jhn2:11.05+Jhn2:11.07+Jhn2:11.11+Jhn2:11.15+Jhn2:11.22
+Jhn2:11	Jhn2:11.t5	word	the	G746	Jhn2:11.03		
 Jhn2:11	Jhn2:11.t6	word	first	G746	Jhn2:11.04		
 Jhn2:11	Jhn2:11.t7	word	of	G3588	Jhn2:11.05		
 Jhn2:11	Jhn2:11.t8	word	His	G3588	Jhn2:11.03		
@@ -260,7 +260,7 @@ Jhn2:12	Jhn2:12.t24	word	few	G4183	Jhn2:12.23
 Jhn2:12	Jhn2:12.t25	word	days.	G2250	Jhn2:12.24		
 Jhn2:13	Jhn2:13.t1	Paragraph Start					
 Jhn2:13	Jhn2:13.t2	word	When	G2532	Jhn2:13.01		
-Jhn2:13	Jhn2:13.t3	word	the	G3588			Jhn2:13.04+Jhn2:13.06+Jhn2:13.12
+Jhn2:13	Jhn2:13.t3	word	the	G3588	Jhn2:13.06		
 Jhn2:13	Jhn2:13.t4	word	Jewish	G2453	Jhn2:13.07		
 Jhn2:13	Jhn2:13.t5	word	Passover	G3957	Jhn2:13.05		
 Jhn2:13	Jhn2:13.t6	word	was	G1510	Jhn2:13.03		
@@ -271,7 +271,7 @@ Jhn2:13	Jhn2:13.t10	word	up	G305	Jhn2:13.09
 Jhn2:13	Jhn2:13.t11	word	to	G1519	Jhn2:13.10		
 Jhn2:13	Jhn2:13.t12	word	Jerusalem.	G2414	Jhn2:13.11		
 Jhn2:14	Jhn2:14.t1	word	In	G1722	Jhn2:14.03		
-Jhn2:14	Jhn2:14.t2	word	the	G3588			Jhn2:14.04+Jhn2:14.06+Jhn2:14.14
+Jhn2:14	Jhn2:14.t2	word	the	G3588	Jhn2:14.04		
 Jhn2:14	Jhn2:14.t3	word	temple	G2411	Jhn2:14.05		
 Jhn2:14	Jhn2:14.t4	word	[courts]	G2411	None		
 Jhn2:14	Jhn2:14.t5	Footnotes	Literally <i>the temple</i>; also in verse 15				
@@ -302,7 +302,7 @@ Jhn2:15	Jhn2:15.t9	word	[and]	G1544	None
 Jhn2:15	Jhn2:15.t10	word	drove	G1544	Jhn2:15.07		
 Jhn2:15	Jhn2:15.t11	word	all	G3956	Jhn2:15.06		
 Jhn2:15	Jhn2:15.t12	word	from	G1537	Jhn2:15.08		
-Jhn2:15	Jhn2:15.t13	word	the	G3588			Jhn2:15.09+Jhn2:15.11+Jhn2:15.15+Jhn2:15.18+Jhn2:15.21+Jhn2:15.24
+Jhn2:15	Jhn2:15.t13	word	the	G3588	Jhn2:15.09		
 Jhn2:15	Jhn2:15.t14	word	temple	G2411	Jhn2:15.10		
 Jhn2:15	Jhn2:15.t15	word	[courts],	G2411	None		
 Jhn2:15	Jhn2:15.t16	word	both	G5037	Jhn2:15.12		
@@ -312,10 +312,10 @@ Jhn2:15	Jhn2:15.t19	word	cattle.	G1016	Jhn2:15.16
 Jhn2:15	Jhn2:15.t20	word	He	G1632	Jhn2:15.20		
 Jhn2:15	Jhn2:15.t21	word	poured	G1632	Jhn2:15.20		
 Jhn2:15	Jhn2:15.t22	word	out	G1632	Jhn2:15.20		
-Jhn2:15	Jhn2:15.t23	word	the	G3588			Jhn2:15.09+Jhn2:15.11+Jhn2:15.15+Jhn2:15.18+Jhn2:15.21+Jhn2:15.24
+Jhn2:15	Jhn2:15.t23	word	the	G3588	Jhn2:15.21		
 Jhn2:15	Jhn2:15.t24	word	coins	G2772	Jhn2:15.22		
 Jhn2:15	Jhn2:15.t25	word	of	G3588	Jhn2:15.18		
-Jhn2:15	Jhn2:15.t26	word	the	G3588			Jhn2:15.09+Jhn2:15.11+Jhn2:15.15+Jhn2:15.18+Jhn2:15.21+Jhn2:15.24
+Jhn2:15	Jhn2:15.t26	word	the	G3588	Jhn2:15.18		
 Jhn2:15	Jhn2:15.t27	word	money	G2855	Jhn2:15.19		
 Jhn2:15	Jhn2:15.t28	word	changers	G2855	Jhn2:15.19		
 Jhn2:15	Jhn2:15.t29	word	and	G2532	Jhn2:15.23		
@@ -366,7 +366,7 @@ Jhn2:18	Jhn2:18.t2	word	On	G3767	Jhn2:18.02
 Jhn2:18	Jhn2:18.t3	word	account	G3767	Jhn2:18.02		
 Jhn2:18	Jhn2:18.t4	word	of	G3767	Jhn2:18.02		
 Jhn2:18	Jhn2:18.t5	word	this,	G3767	Jhn2:18.02		
-Jhn2:18	Jhn2:18.t6	word	the	G3588			Jhn2:18.03
+Jhn2:18	Jhn2:18.t6	word	the	G3588	Jhn2:18.03		
 Jhn2:18	Jhn2:18.t7	word	Jews	G2453	Jhn2:18.04		
 Jhn2:18	Jhn2:18.t8	word	demanded,	G611	Jhn2:18.01		
 Jhn2:18	Jhn2:18.t9	word	“What	G5101	Jhn2:18.08		
@@ -409,7 +409,7 @@ Jhn2:20	Jhn2:20.t5	word	forty-six	G5062	Jhn2:20.05
 Jhn2:20	Jhn2:20.t6	word	years	G2094	Jhn2:20.08		
 Jhn2:20	Jhn2:20.t7	word	to	G3618	Jhn2:20.09		
 Jhn2:20	Jhn2:20.t8	word	build,”	G3618	Jhn2:20.09		
-Jhn2:20	Jhn2:20.t9	word	the	G3588			Jhn2:20.03+Jhn2:20.10
+Jhn2:20	Jhn2:20.t9	word	the	G3588	Jhn2:20.03		
 Jhn2:20	Jhn2:20.t10	word	Jews	G2453	Jhn2:20.04		
 Jhn2:20	Jhn2:20.t11	word	replied,	G2036	Jhn2:20.01		
 Jhn2:20	Jhn2:20.t12	word	“and	G2532	Jhn2:20.06		
@@ -429,7 +429,7 @@ Jhn2:21	Jhn2:21.t3	word	[Jesus]	G1565	None
 Jhn2:21	Jhn2:21.t4	word	was	G2036	Jhn2:21.03		
 Jhn2:21	Jhn2:21.t5	word	speaking	G2036	Jhn2:21.03		
 Jhn2:21	Jhn2:21.t6	word	about	G4012	Jhn2:21.04		
-Jhn2:21	Jhn2:21.t7	word	the	G3588			Jhn2:21.05+Jhn2:21.07
+Jhn2:21	Jhn2:21.t7	word	the	G3588	Jhn2:21.05		
 Jhn2:21	Jhn2:21.t8	word	temple	G3485	Jhn2:21.06		
 Jhn2:21	Jhn2:21.t9	word	[of]	G846	None		
 Jhn2:21	Jhn2:21.t10	word	His	G846	Jhn2:21.09		
@@ -452,10 +452,10 @@ Jhn2:22	Jhn2:22.t15	word	this.	G3778	Jhn2:22.11
 Jhn2:22	Jhn2:22.t16	word	Then	G2532	Jhn2:22.14		
 Jhn2:22	Jhn2:22.t17	word	they	G4100	Jhn2:22.15		
 Jhn2:22	Jhn2:22.t18	word	believed	G4100	Jhn2:22.15		
-Jhn2:22	Jhn2:22.t19	word	the	G3588			Jhn2:22.07+Jhn2:22.16+Jhn2:22.19+Jhn2:22.23
+Jhn2:22	Jhn2:22.t19	word	the	G3588	Jhn2:22.16		
 Jhn2:22	Jhn2:22.t20	word	Scripture	G1124	Jhn2:22.17		
 Jhn2:22	Jhn2:22.t21	word	and	G2532	Jhn2:22.18		
-Jhn2:22	Jhn2:22.t22	word	the	G3588			Jhn2:22.07+Jhn2:22.16+Jhn2:22.19+Jhn2:22.23
+Jhn2:22	Jhn2:22.t22	word	the	G3588	Jhn2:22.19		
 Jhn2:22	Jhn2:22.t23	word	word	G3056	Jhn2:22.20		
 Jhn2:22	Jhn2:22.t24	word	that	G3739	Jhn2:22.21		
 Jhn2:22	Jhn2:22.t25	word	Jesus	G2424	Jhn2:22.24		
@@ -468,7 +468,7 @@ Jhn2:23	Jhn2:23.t4	word	was	G1510	Jhn2:23.03
 Jhn2:23	Jhn2:23.t5	word	in	G1722	Jhn2:23.04		
 Jhn2:23	Jhn2:23.t6	word	Jerusalem	G2414	Jhn2:23.06		
 Jhn2:23	Jhn2:23.t7	word	at	G1722	Jhn2:23.07		
-Jhn2:23	Jhn2:23.t8	word	the	G3588			Jhn2:23.05+Jhn2:23.08+Jhn2:23.11+Jhn2:23.16+Jhn2:23.21
+Jhn2:23	Jhn2:23.t8	word	the	G3588	Jhn2:23.08		
 Jhn2:23	Jhn2:23.t9	word	Passover	G3957	Jhn2:23.09		
 Jhn2:23	Jhn2:23.t10	word	Feast,	G1859	Jhn2:23.12		
 Jhn2:23	Jhn2:23.t11	word	many	G4183	Jhn2:23.13		

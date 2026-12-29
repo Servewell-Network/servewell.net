@@ -312,7 +312,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki6:12	2Ki6:12.t18	word	in	H3478	2Ki6:12.30		
 2Ki6:12	2Ki6:12.t19	word	Israel,	H3478	2Ki6:12.19		
 2Ki6:12	2Ki6:12.t20	word	tells	H5046	2Ki6:12.20		
-2Ki6:12	2Ki6:12.t21	word	the	H4428			2Ki6:12.10+2Ki6:12.15+2Ki6:12.26
+2Ki6:12	2Ki6:12.t21	word	the	H4428	2Ki6:12.10		
 2Ki6:12	2Ki6:12.t22	word	king	H4428	2Ki6:12.11		
 2Ki6:12	2Ki6:12.t23	word	of	H3478	2Ki6:12.22		
 2Ki6:12	2Ki6:12.t24	word	Israel	H3478	2Ki6:12.19		
@@ -515,13 +515,13 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki6:19	2Ki6:19.t6	word	“This	H2088	2Ki6:19.7		
 2Ki6:19	2Ki6:19.t7	word	is	H3808	2Ki6:19.8		
 2Ki6:19	2Ki6:19.t8	word	not	H3808	2Ki6:19.11		
-2Ki6:19	2Ki6:19.t9	word	the	H1870			2Ki6:19.8+2Ki6:19.13+2Ki6:19.24
+2Ki6:19	2Ki6:19.t9	word	the	H1870	2Ki6:19.8		
 2Ki6:19	2Ki6:19.t10	word	way,	H1870	2Ki6:19.9		
 2Ki6:19	2Ki6:19.t11	word	and	H2090	2Ki6:19.10		
 2Ki6:19	2Ki6:19.t12	word	this	H2090	2Ki6:19.12		
 2Ki6:19	2Ki6:19.t13	word	is	H3808	2Ki6:19.13		
 2Ki6:19	2Ki6:19.t14	word	not	H3808	2Ki6:19.11		
-2Ki6:19	2Ki6:19.t15	word	the	H5892			2Ki6:19.8+2Ki6:19.13+2Ki6:19.24
+2Ki6:19	2Ki6:19.t15	word	the	H5892	2Ki6:19.13		
 2Ki6:19	2Ki6:19.t16	word	city.	H5892	2Ki6:19.14		
 2Ki6:19	2Ki6:19.t17	word	Follow	H1980	2Ki6:19.15		
 2Ki6:19	2Ki6:19.t18	word	me,	H310	2Ki6:19.17		

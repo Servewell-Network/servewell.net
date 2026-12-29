@@ -21,7 +21,7 @@ Rev15:1	Rev15:1.t19	word	final	G2078	Rev15:1.17
 Rev15:1	Rev15:1.t20	word	plagues,	G4127	Rev15:1.14		
 Rev15:1	Rev15:1.t21	word	with	G1722	Rev15:1.19		
 Rev15:1	Rev15:1.t22	word	[which]	G846	None		
-Rev15:1	Rev15:1.t23	word	the	G3588			Rev15:1.06+Rev15:1.16+Rev15:1.22+Rev15:1.24
+Rev15:1	Rev15:1.t23	word	the	G3588	Rev15:1.22		
 Rev15:1	Rev15:1.t24	word	wrath	G2372	Rev15:1.23		
 Rev15:1	Rev15:1.t25	word	of	G2316	Rev15:1.25		
 Rev15:1	Rev15:1.t26	word	God	G2316	Rev15:1.25		
@@ -47,13 +47,13 @@ Rev15:2	Rev15:2.t17	word	those	G3588	Rev15:2.09
 Rev15:2	Rev15:2.t18	word	who	G3588	Rev15:2.09		
 Rev15:2	Rev15:2.t19	word	had	G3528	Rev15:2.10		
 Rev15:2	Rev15:2.t20	word	conquered	G3528	Rev15:2.10		
-Rev15:2	Rev15:2.t21	word	the	G3588			Rev15:2.09+Rev15:2.12+Rev15:2.16+Rev15:2.21+Rev15:2.25+Rev15:2.27+Rev15:2.32+Rev15:2.34+Rev15:2.38
+Rev15:2	Rev15:2.t21	word	the	G3588	Rev15:2.12		
 Rev15:2	Rev15:2.t22	word	beast	G2342	Rev15:2.13		
 Rev15:2	Rev15:2.t23	word	and	G2532	Rev15:2.14		
 Rev15:2	Rev15:2.t24	word	its	G846	Rev15:2.18		
 Rev15:2	Rev15:2.t25	word	image	G1504	Rev15:2.17		
 Rev15:2	Rev15:2.t26	word	and	G2532	Rev15:2.19		
-Rev15:2	Rev15:2.t27	word	the	G3588			Rev15:2.09+Rev15:2.12+Rev15:2.16+Rev15:2.21+Rev15:2.25+Rev15:2.27+Rev15:2.32+Rev15:2.34+Rev15:2.38
+Rev15:2	Rev15:2.t27	word	the	G3588	Rev15:2.25		
 Rev15:2	Rev15:2.t28	word	number	G706	Rev15:2.26		
 Rev15:2	Rev15:2.t29	word	of	G846	Rev15:2.15		
 Rev15:2	Rev15:2.t30	word	its	G846	Rev15:2.29		
@@ -67,7 +67,7 @@ Rev15:2	Rev15:2.t37	word	God,	G2316	Rev15:2.39
 Rev15:3	Rev15:3.t1	word	and	G2532	Rev15:3.01		
 Rev15:3	Rev15:3.t2	word	they	G103	Rev15:3.02		
 Rev15:3	Rev15:3.t3	word	sang	G103	Rev15:3.02		
-Rev15:3	Rev15:3.t4	word	the	G3588			Rev15:3.03+Rev15:3.06+Rev15:3.08+Rev15:3.11+Rev15:3.13+Rev15:3.19+Rev15:3.23+Rev15:3.25+Rev15:3.30+Rev15:3.33+Rev15:3.35
+Rev15:3	Rev15:3.t4	word	the	G3588	Rev15:3.03		
 Rev15:3	Rev15:3.t5	word	song	G5603	Rev15:3.04		
 Rev15:3	Rev15:3.t6	word	of	G3588	Rev15:3.08		
 Rev15:3	Rev15:3.t7	word	God’s	G2316	Rev15:3.09		
@@ -75,7 +75,7 @@ Rev15:3	Rev15:3.t8	word	servant	G1401	Rev15:3.07
 Rev15:3	Rev15:3.t9	word	Moses	G3475	Rev15:3.05		
 Rev15:3	Rev15:3.t10	word	and	G2532	Rev15:3.10		
 Rev15:3	Rev15:3.t11	word	of	G3588	Rev15:3.13		
-Rev15:3	Rev15:3.t12	word	the	G3588			Rev15:3.03+Rev15:3.06+Rev15:3.08+Rev15:3.11+Rev15:3.13+Rev15:3.19+Rev15:3.23+Rev15:3.25+Rev15:3.30+Rev15:3.33+Rev15:3.35
+Rev15:3	Rev15:3.t12	word	the	G3588	Rev15:3.13		
 Rev15:3	Rev15:3.t13	word	Lamb:	G721	Rev15:3.14		
 Rev15:3	Rev15:3.t14	Paragraph Start					
 Rev15:3	Rev15:3.t15	word	“Great	G3173	Rev15:3.16		
@@ -100,7 +100,7 @@ Rev15:3	Rev15:3.t33	Paragraph Start
 Rev15:3	Rev15:3.t34	word	O	G3588	Rev15:3.33		
 Rev15:3	Rev15:3.t35	word	King	G935	Rev15:3.34		
 Rev15:3	Rev15:3.t36	word	of	G3588	Rev15:3.35		
-Rev15:3	Rev15:3.t37	word	the	G3588			Rev15:3.03+Rev15:3.06+Rev15:3.08+Rev15:3.11+Rev15:3.13+Rev15:3.19+Rev15:3.23+Rev15:3.25+Rev15:3.30+Rev15:3.33+Rev15:3.35
+Rev15:3	Rev15:3.t37	word	the	G3588	Rev15:3.35		
 Rev15:3	Rev15:3.t38	word	nations!	G1484	Rev15:3.36		
 Rev15:3	Rev15:3.t39	Footnotes	SBL and WH <i>King of the ages</i>; TR <i>King of the saints</i>				
 Rev15:4	Rev15:4.t1	Paragraph Start					
@@ -146,12 +146,12 @@ Rev15:5	Rev15:5.t4	word	this	G3778	Rev15:5.03
 Rev15:5	Rev15:5.t5	word	I	G3708	Rev15:5.04		
 Rev15:5	Rev15:5.t6	word	looked,	G3708	Rev15:5.04		
 Rev15:5	Rev15:5.t7	word	and	G2532	Rev15:5.05		
-Rev15:5	Rev15:5.t8	word	the	G3588			Rev15:5.08+Rev15:5.10+Rev15:5.12+Rev15:5.15
+Rev15:5	Rev15:5.t8	word	the	G3588	Rev15:5.08		
 Rev15:5	Rev15:5.t9	word	temple—	G3485	Rev15:5.09		
-Rev15:5	Rev15:5.t10	word	the	G3588			Rev15:5.08+Rev15:5.10+Rev15:5.12+Rev15:5.15
+Rev15:5	Rev15:5.t10	word	the	G3588	Rev15:5.10		
 Rev15:5	Rev15:5.t11	word	tabernacle	G4633	Rev15:5.11		
 Rev15:5	Rev15:5.t12	word	of	G3588	Rev15:5.12		
-Rev15:5	Rev15:5.t13	word	the	G3588			Rev15:5.08+Rev15:5.10+Rev15:5.12+Rev15:5.15
+Rev15:5	Rev15:5.t13	word	the	G3588	Rev15:5.12		
 Rev15:5	Rev15:5.t14	word	Testimony—	G3142	Rev15:5.13		
 Rev15:5	Rev15:5.t15	word	was	G455	Rev15:5.07		
 Rev15:5	Rev15:5.t16	word	opened	G455	Rev15:5.07		
@@ -160,14 +160,14 @@ Rev15:5	Rev15:5.t18	word	heaven.	G3772	Rev15:5.16
 Rev15:6	Rev15:6.t1	word	And	G2532	Rev15:6.01		
 Rev15:6	Rev15:6.t2	word	out	G1537	Rev15:6.11		
 Rev15:6	Rev15:6.t3	word	of	G3588	Rev15:6.12		
-Rev15:6	Rev15:6.t4	word	the	G3588			Rev15:6.03+Rev15:6.06+Rev15:6.08+Rev15:6.12+Rev15:6.24
+Rev15:6	Rev15:6.t4	word	the	G3588	Rev15:6.12		
 Rev15:6	Rev15:6.t5	word	temple	G3485	Rev15:6.13		
 Rev15:6	Rev15:6.t6	word	came	G1831	Rev15:6.02		
-Rev15:6	Rev15:6.t7	word	the	G3588			Rev15:6.03+Rev15:6.06+Rev15:6.08+Rev15:6.12+Rev15:6.24
+Rev15:6	Rev15:6.t7	word	the	G3588	Rev15:6.03		
 Rev15:6	Rev15:6.t8	word	seven	G2033	Rev15:6.04		
 Rev15:6	Rev15:6.t9	word	angels	G32	Rev15:6.05		
 Rev15:6	Rev15:6.t10	word	with	G2192	Rev15:6.07		
-Rev15:6	Rev15:6.t11	word	the	G3588			Rev15:6.03+Rev15:6.06+Rev15:6.08+Rev15:6.12+Rev15:6.24
+Rev15:6	Rev15:6.t11	word	the	G3588	Rev15:6.08		
 Rev15:6	Rev15:6.t12	word	seven	G2033	Rev15:6.09		
 Rev15:6	Rev15:6.t13	word	plagues,	G4127	Rev15:6.10		
 Rev15:6	Rev15:6.t14	word	dressed	G1746	Rev15:6.16		
@@ -188,12 +188,12 @@ Rev15:7	Rev15:7.t1	Paragraph Start
 Rev15:7	Rev15:7.t2	word	Then	G2532	Rev15:7.01		
 Rev15:7	Rev15:7.t3	word	one	G1520	Rev15:7.02		
 Rev15:7	Rev15:7.t4	word	of	G1537	Rev15:7.03		
-Rev15:7	Rev15:7.t5	word	the	G3588			Rev15:7.04+Rev15:7.08+Rev15:7.15+Rev15:7.17+Rev15:7.19+Rev15:7.22+Rev15:7.24
+Rev15:7	Rev15:7.t5	word	the	G3588	Rev15:7.04		
 Rev15:7	Rev15:7.t6	word	four	G5064	Rev15:7.05		
 Rev15:7	Rev15:7.t7	word	living	G2226	Rev15:7.06		
 Rev15:7	Rev15:7.t8	word	creatures	G2226	Rev15:7.06		
 Rev15:7	Rev15:7.t9	word	gave	G1325	Rev15:7.07		
-Rev15:7	Rev15:7.t10	word	the	G3588			Rev15:7.04+Rev15:7.08+Rev15:7.15+Rev15:7.17+Rev15:7.19+Rev15:7.22+Rev15:7.24
+Rev15:7	Rev15:7.t10	word	the	G3588	Rev15:7.08		
 Rev15:7	Rev15:7.t11	word	seven	G2033	Rev15:7.09		
 Rev15:7	Rev15:7.t12	word	angels	G32	Rev15:7.10		
 Rev15:7	Rev15:7.t13	word	seven	G2033	Rev15:7.11		
@@ -201,7 +201,7 @@ Rev15:7	Rev15:7.t14	word	golden	G5552	Rev15:7.13
 Rev15:7	Rev15:7.t15	word	bowls	G5357	Rev15:7.12		
 Rev15:7	Rev15:7.t16	word	full	G1073	Rev15:7.14		
 Rev15:7	Rev15:7.t17	word	of	G3588	Rev15:7.15		
-Rev15:7	Rev15:7.t18	word	the	G3588			Rev15:7.04+Rev15:7.08+Rev15:7.15+Rev15:7.17+Rev15:7.19+Rev15:7.22+Rev15:7.24
+Rev15:7	Rev15:7.t18	word	the	G3588	Rev15:7.15		
 Rev15:7	Rev15:7.t19	word	wrath	G2372	Rev15:7.16		
 Rev15:7	Rev15:7.t20	word	of	G2316	Rev15:7.18		
 Rev15:7	Rev15:7.t21	word	God,	G2316	Rev15:7.18		
@@ -211,14 +211,14 @@ Rev15:7	Rev15:7.t24	word	forever	G165	Rev15:7.23
 Rev15:7	Rev15:7.t25	word	[and]	G3588	None		
 Rev15:7	Rev15:7.t26	word	ever.	G165	Rev15:7.25		
 Rev15:8	Rev15:8.t1	word	And	G2532	Rev15:8.01		
-Rev15:8	Rev15:8.t2	word	the	G3588			Rev15:8.03+Rev15:8.07+Rev15:8.09+Rev15:8.13+Rev15:8.21+Rev15:8.25+Rev15:8.28
+Rev15:8	Rev15:8.t2	word	the	G3588	Rev15:8.03		
 Rev15:8	Rev15:8.t3	word	temple	G3485	Rev15:8.04		
 Rev15:8	Rev15:8.t4	word	was	G1072	Rev15:8.02		
 Rev15:8	Rev15:8.t5	word	filled	G1072	Rev15:8.02		
 Rev15:8	Rev15:8.t6	word	with	G2586	Rev15:8.05		
 Rev15:8	Rev15:8.t7	word	smoke	G2586	Rev15:8.05		
 Rev15:8	Rev15:8.t8	word	from	G1537	Rev15:8.06		
-Rev15:8	Rev15:8.t9	word	the	G3588			Rev15:8.03+Rev15:8.07+Rev15:8.09+Rev15:8.13+Rev15:8.21+Rev15:8.25+Rev15:8.28
+Rev15:8	Rev15:8.t9	word	the	G3588	Rev15:8.07		
 Rev15:8	Rev15:8.t10	word	glory	G1391	Rev15:8.08		
 Rev15:8	Rev15:8.t11	word	of	G2316	Rev15:8.10		
 Rev15:8	Rev15:8.t12	word	God	G2316	Rev15:8.10		
@@ -231,14 +231,14 @@ Rev15:8	Rev15:8.t18	word	no	G3762	Rev15:8.17
 Rev15:8	Rev15:8.t19	word	one	G3762	Rev15:8.17		
 Rev15:8	Rev15:8.t20	word	could	G1410	Rev15:8.18		
 Rev15:8	Rev15:8.t21	word	enter	G1525	Rev15:8.19		
-Rev15:8	Rev15:8.t22	word	the	G3588			Rev15:8.03+Rev15:8.07+Rev15:8.09+Rev15:8.13+Rev15:8.21+Rev15:8.25+Rev15:8.28
+Rev15:8	Rev15:8.t22	word	the	G3588	Rev15:8.21		
 Rev15:8	Rev15:8.t23	word	temple	G3485	Rev15:8.22		
 Rev15:8	Rev15:8.t24	word	until	G891	Rev15:8.23		
-Rev15:8	Rev15:8.t25	word	the	G3588			Rev15:8.03+Rev15:8.07+Rev15:8.09+Rev15:8.13+Rev15:8.21+Rev15:8.25+Rev15:8.28
+Rev15:8	Rev15:8.t25	word	the	G3588	Rev15:8.25		
 Rev15:8	Rev15:8.t26	word	seven	G2033	Rev15:8.26		
 Rev15:8	Rev15:8.t27	word	plagues	G4127	Rev15:8.27		
 Rev15:8	Rev15:8.t28	word	of	G3588	Rev15:8.28		
-Rev15:8	Rev15:8.t29	word	the	G3588			Rev15:8.03+Rev15:8.07+Rev15:8.09+Rev15:8.13+Rev15:8.21+Rev15:8.25+Rev15:8.28
+Rev15:8	Rev15:8.t29	word	the	G3588	Rev15:8.28		
 Rev15:8	Rev15:8.t30	word	seven	G2033	Rev15:8.29		
 Rev15:8	Rev15:8.t31	word	angels	G32	Rev15:8.30		
 Rev15:8	Rev15:8.t32	word	were	G5055	Rev15:8.24		

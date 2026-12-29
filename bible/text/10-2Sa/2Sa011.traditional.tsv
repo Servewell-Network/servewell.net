@@ -59,7 +59,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa11:2	2Sa11:2.t18	word	palace.	H1004	2Sa11:2.20		
 2Sa11:2	2Sa11:2.t19	word	And	H5921	2Sa11:2.29		
 2Sa11:2	2Sa11:2.t20	word	from	H5921	2Sa11:2.28		
-2Sa11:2	2Sa11:2.t21	word	the	H1406			2Sa11:2.6+2Sa11:2.22+2Sa11:2.30+2Sa11:2.33
+2Sa11:2	2Sa11:2.t21	word	the	H1406	2Sa11:2.30		
 2Sa11:2	2Sa11:2.t22	word	roof	H1406	2Sa11:2.31		
 2Sa11:2	2Sa11:2.t23	word	he	H7200	2Sa11:2.25		
 2Sa11:2	2Sa11:2.t24	word	saw	H7200	2Sa11:2.25		
@@ -281,7 +281,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa11:11	2Sa11:11.t22	word	are	H2583	2Sa11:11.29		
 2Sa11:11	2Sa11:11.t23	word	camped	H2583	2Sa11:11.29		
 2Sa11:11	2Sa11:11.t24	word	in	H5921	2Sa11:11.14		
-2Sa11:11	2Sa11:11.t25	word	the	H6440			2Sa11:11.7+2Sa11:11.27+2Sa11:11.60+2Sa11:11.62
+2Sa11:11	2Sa11:11.t25	word	the	H6440	2Sa11:11.27		
 2Sa11:11	2Sa11:11.t26	word	open	H6440	2Sa11:11.28		
 2Sa11:11	2Sa11:11.t27	word	field.	H6440	2Sa11:11.26		
 2Sa11:11	2Sa11:11.t28	word	How	H589	2Sa11:11.31		

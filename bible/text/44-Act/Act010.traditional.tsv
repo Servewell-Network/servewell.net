@@ -31,7 +31,7 @@ Act10:2	Act10:2.t10	word	He	G4160	Act10:2.11
 Act10:2	Act10:2.t11	word	gave	G4160	Act10:2.11		
 Act10:2	Act10:2.t12	word	generously	G4160	Act10:2.11		
 Act10:2	Act10:2.t13	word	to	G3588	Act10:2.15		
-Act10:2	Act10:2.t14	word	the	G3588			Act10:2.04+Act10:2.08+Act10:2.15+Act10:2.19
+Act10:2	Act10:2.t14	word	the	G3588	Act10:2.15		
 Act10:2	Act10:2.t15	word	people	G2992	Act10:2.16		
 Act10:2	Act10:2.t16	word	and	G2532	Act10:2.17		
 Act10:2	Act10:2.t17	word	prayed	G1189	Act10:2.18		
@@ -85,7 +85,7 @@ Act10:4	Act10:4.t19	word	prayers	G4335	Act10:4.16
 Act10:4	Act10:4.t20	word	and	G2532	Act10:4.18		
 Act10:4	Act10:4.t21	word	gifts	G1654	Act10:4.20		
 Act10:4	Act10:4.t22	word	to	G1654	Act10:4.20		
-Act10:4	Act10:4.t23	word	the	G1654			Act10:4.01+Act10:4.15+Act10:4.19+Act10:4.26
+Act10:4	Act10:4.t23	word	the	G1654	Act10:4.19		
 Act10:4	Act10:4.t24	word	poor	G1654	Act10:4.20		
 Act10:4	Act10:4.t25	word	have	G305	Act10:4.22		
 Act10:4	Act10:4.t26	word	ascended	G305	Act10:4.22		
@@ -127,7 +127,7 @@ Act10:6	Act10:6.t13	word	sea.”	G2281	Act10:6.11
 Act10:6	Act10:6.t14	Footnotes	TR includes <i>He will tell you what you need to do.</i>				
 Act10:7	Act10:7.t1	Paragraph Start					
 Act10:7	Act10:7.t2	word	When	G5613	Act10:7.01		
-Act10:7	Act10:7.t3	word	the	G3588			Act10:7.04+Act10:7.06+Act10:7.08+Act10:7.12+Act10:7.18
+Act10:7	Act10:7.t3	word	the	G3588	Act10:7.04		
 Act10:7	Act10:7.t4	word	angel	G32	Act10:7.05		
 Act10:7	Act10:7.t5	word	who	G3588	Act10:7.06		
 Act10:7	Act10:7.t6	word	spoke	G2980	Act10:7.07		
@@ -176,7 +176,7 @@ Act10:9	Act10:9.t14	word	[the	G1565	None
 Act10:9	Act10:9.t15	word	men]	G1565	None		
 Act10:9	Act10:9.t16	word	were	G1448	Act10:9.09		
 Act10:9	Act10:9.t17	word	approaching	G1448	Act10:9.09		
-Act10:9	Act10:9.t18	word	the	G3588			Act10:9.01+Act10:9.07+Act10:9.13
+Act10:9	Act10:9.t18	word	the	G3588	Act10:9.07		
 Act10:9	Act10:9.t19	word	city	G4172	Act10:9.08		
 Act10:9	Act10:9.t20	word	on	G3596	Act10:9.12		
 Act10:9	Act10:9.t21	word	their	G3596	Act10:9.04		
@@ -185,7 +185,7 @@ Act10:9	Act10:9.t23	word	Peter	G4074	Act10:9.11
 Act10:9	Act10:9.t24	word	went	G305	Act10:9.10		
 Act10:9	Act10:9.t25	word	up	G305	Act10:9.10		
 Act10:9	Act10:9.t26	word	on	G1909	Act10:9.12		
-Act10:9	Act10:9.t27	word	the	G3588			Act10:9.01+Act10:9.07+Act10:9.13
+Act10:9	Act10:9.t27	word	the	G3588	Act10:9.13		
 Act10:9	Act10:9.t28	word	roof	G1430	Act10:9.14		
 Act10:9	Act10:9.t29	word	to	G4336	Act10:9.15		
 Act10:9	Act10:9.t30	word	pray.	G4336	Act10:9.15		
@@ -239,14 +239,14 @@ Act10:12	Act10:12.t7	word	animals	G5074	Act10:12.06
 Act10:12	Act10:12.t8	word	and	G2532	Act10:12.07		
 Act10:12	Act10:12.t9	word	reptiles	G2062	Act10:12.12		
 Act10:12	Act10:12.t10	word	of	G3588	Act10:12.13		
-Act10:12	Act10:12.t11	word	the	G3588			Act10:12.05+Act10:12.08+Act10:12.11+Act10:12.13+Act10:12.16+Act10:12.18
+Act10:12	Act10:12.t11	word	the	G3588	Act10:12.13		
 Act10:12	Act10:12.t12	word	earth,	G1093	Act10:12.14		
 Act10:12	Act10:12.t13	word	as	G2532	Act10:12.10		
 Act10:12	Act10:12.t14	word	well	G2532	Act10:12.10		
 Act10:12	Act10:12.t15	word	as	G2532	Act10:12.10		
 Act10:12	Act10:12.t16	word	birds	G4071	Act10:12.17		
 Act10:12	Act10:12.t17	word	of	G3588	Act10:12.13		
-Act10:12	Act10:12.t18	word	the	G3772			Act10:12.05+Act10:12.08+Act10:12.11+Act10:12.13+Act10:12.16+Act10:12.18
+Act10:12	Act10:12.t18	word	the	G3772	Act10:12.18		
 Act10:12	Act10:12.t19	word	air.	G3772	Act10:12.19		
 Act10:13	Act10:13.t1	word	Then	G2532	Act10:13.01		
 Act10:13	Act10:13.t2	word	a	G5456	None		
@@ -324,9 +324,9 @@ Act10:17	Act10:17.t7	word	over	G1280	Act10:17.05
 Act10:17	Act10:17.t8	word	the	G1510			Act10:17.06+Act10:17.11+Act10:17.17+Act10:17.19+Act10:17.22+Act10:17.25+Act10:17.27+Act10:17.31
 Act10:17	Act10:17.t9	word	meaning	G1510	Act10:17.10		
 Act10:17	Act10:17.t10	word	of	G3588	Act10:17.28		
-Act10:17	Act10:17.t11	word	the	G3588			Act10:17.06+Act10:17.11+Act10:17.17+Act10:17.19+Act10:17.22+Act10:17.25+Act10:17.27+Act10:17.31
+Act10:17	Act10:17.t11	word	the	G3588	Act10:17.11		
 Act10:17	Act10:17.t12	word	vision,	G3705	Act10:17.12		
-Act10:17	Act10:17.t13	word	the	G3588			Act10:17.06+Act10:17.11+Act10:17.17+Act10:17.19+Act10:17.22+Act10:17.25+Act10:17.27+Act10:17.31
+Act10:17	Act10:17.t13	word	the	G3588	Act10:17.17		
 Act10:17	Act10:17.t14	word	men	G435	Act10:17.18		
 Act10:17	Act10:17.t15	word	sent	G649	Act10:17.20		
 Act10:17	Act10:17.t16	word	by	G5259	Act10:17.21		
@@ -336,7 +336,7 @@ Act10:17	Act10:17.t19	word	Simon’s	G4613	Act10:17.28
 Act10:17	Act10:17.t20	word	house	G3614	Act10:17.26		
 Act10:17	Act10:17.t21	word	[and]	G2186	None		
 Act10:17	Act10:17.t22	word	approached	G2186	Act10:17.29		
-Act10:17	Act10:17.t23	word	the	G3588			Act10:17.06+Act10:17.11+Act10:17.17+Act10:17.19+Act10:17.22+Act10:17.25+Act10:17.27+Act10:17.31
+Act10:17	Act10:17.t23	word	the	G3588	Act10:17.31		
 Act10:17	Act10:17.t24	word	gate.	G4440	Act10:17.32		
 Act10:18	Act10:18.t1	word	They	G5455	Act10:18.02		
 Act10:18	Act10:18.t2	word	called	G5455	Act10:18.02		
@@ -357,9 +357,9 @@ Act10:19	Act10:19.t4	word	continued	G1760	Act10:19.03
 Act10:19	Act10:19.t5	word	to	G1760	Act10:19.09		
 Act10:19	Act10:19.t6	word	reflect	G1760	Act10:19.03		
 Act10:19	Act10:19.t7	word	on	G4012	Act10:19.05		
-Act10:19	Act10:19.t8	word	the	G3588			Act10:19.01+Act10:19.06+Act10:19.10
+Act10:19	Act10:19.t8	word	the	G3588	Act10:19.06		
 Act10:19	Act10:19.t9	word	vision,	G3705	Act10:19.07		
-Act10:19	Act10:19.t10	word	the	G3588			Act10:19.01+Act10:19.06+Act10:19.10
+Act10:19	Act10:19.t10	word	the	G3588	Act10:19.10		
 Act10:19	Act10:19.t11	word	Spirit	G4151	Act10:19.11		
 Act10:19	Act10:19.t12	word	said	G2036	Act10:19.08		
 Act10:19	Act10:19.t13	word	to	G846	Act10:19.09		
@@ -393,7 +393,7 @@ Act10:21	Act10:21.t3	word	Peter	G4074	Act10:21.03
 Act10:21	Act10:21.t4	word	went	G2597	Act10:21.01		
 Act10:21	Act10:21.t5	word	down	G2597	Act10:21.01		
 Act10:21	Act10:21.t6	word	to	G4314	Act10:21.04		
-Act10:21	Act10:21.t7	word	the	G3588			Act10:21.05+Act10:21.07+Act10:21.10+Act10:21.21
+Act10:21	Act10:21.t7	word	the	G3588	Act10:21.05		
 Act10:21	Act10:21.t8	word	men	G435	Act10:21.06		
 Act10:21	Act10:21.t9	Footnotes	TR <i>the men sent to him by Cornelius</i>				
 Act10:21	Act10:21.t10	word	[and]	G2036	None		
@@ -480,7 +480,7 @@ Act10:23	Act10:23.t21	word	accompanied	G4905	Act10:23.22
 Act10:23	Act10:23.t22	word	by	G4905	Act10:23.22		
 Act10:23	Act10:23.t23	word	some	G5100	Act10:23.15		
 Act10:23	Act10:23.t24	word	of	G3588	Act10:23.16		
-Act10:23	Act10:23.t25	word	the	G3588			Act10:23.05+Act10:23.09+Act10:23.16+Act10:23.18+Act10:23.20
+Act10:23	Act10:23.t25	word	the	G3588	Act10:23.16		
 Act10:23	Act10:23.t26	word	brothers	G80	Act10:23.17		
 Act10:23	Act10:23.t27	word	from	G575	Act10:23.19		
 Act10:23	Act10:23.t28	word	Joppa.	G2445	Act10:23.21		
@@ -622,7 +622,7 @@ Act10:30	Act10:30.t11	word	house	G3624	Act10:30.21
 Act10:30	Act10:30.t12	word	praying	G4336	Act10:30.18		
 Act10:30	Act10:30.t13	word	at	G3360	Act10:30.08		
 Act10:30	Act10:30.t14	word	this,	G3778	Act10:30.09		
-Act10:30	Act10:30.t15	word	the	G3588			Act10:30.02+Act10:30.10+Act10:30.15+Act10:30.20
+Act10:30	Act10:30.t15	word	the	G3588	Act10:30.15		
 Act10:30	Act10:30.t16	word	ninth	G1766	Act10:30.16		
 Act10:30	Act10:30.t17	word	hour.	G5610	Act10:30.11		
 Act10:30	Act10:30.t18	Footnotes	BYZ and TR <i>Four days ago I was fasting until this hour, and at the ninth hour I was praying in my house.</i>				
@@ -647,7 +647,7 @@ Act10:31	Act10:31.t9	word	and	G2532	Act10:31.08
 Act10:31	Act10:31.t10	word	your	G4771	Act10:31.11		
 Act10:31	Act10:31.t11	word	gifts	G1654	Act10:31.10		
 Act10:31	Act10:31.t12	word	to	G1654	Act10:31.10		
-Act10:31	Act10:31.t13	word	the	G1654			Act10:31.06+Act10:31.09+Act10:31.14
+Act10:31	Act10:31.t13	word	the	G1654	Act10:31.09		
 Act10:31	Act10:31.t14	word	poor	G1654	Act10:31.10		
 Act10:31	Act10:31.t15	word	have	G3403	Act10:31.12		
 Act10:31	Act10:31.t16	word	been	G3403	Act10:31.12		
@@ -707,7 +707,7 @@ Act10:33	Act10:33.t26	word	to	G191	Act10:33.04
 Act10:33	Act10:33.t27	word	listen	G191	Act10:33.19		
 Act10:33	Act10:33.t28	word	to	G191	Act10:33.19		
 Act10:33	Act10:33.t29	word	everything	G3956	Act10:33.13		
-Act10:33	Act10:33.t30	word	the	G3588			Act10:33.16+Act10:33.21+Act10:33.25
+Act10:33	Act10:33.t30	word	the	G3588	Act10:33.25		
 Act10:33	Act10:33.t31	word	Lord	G2962	Act10:33.26		
 Act10:33	Act10:33.t32	word	has	G4367	Act10:33.22		
 Act10:33	Act10:33.t33	word	instructed	G4367	Act10:33.22		
@@ -752,7 +752,7 @@ Act10:36	Act10:36.t3	word	sent	G649	Act10:36.04
 Act10:36	Act10:36.t4	word	[this]	G3588	None		
 Act10:36	Act10:36.t5	word	message	G3056	Act10:36.02		
 Act10:36	Act10:36.t6	word	to	G3588	Act10:36.05		
-Act10:36	Act10:36.t7	word	the	G3588			Act10:36.01+Act10:36.05
+Act10:36	Act10:36.t7	word	the	G3588	Act10:36.05		
 Act10:36	Act10:36.t8	word	people	G5207	Act10:36.06		
 Act10:36	Act10:36.t9	word	of	G2474	Act10:36.07		
 Act10:36	Act10:36.t10	word	Israel,	G2474	Act10:36.07		
@@ -782,7 +782,7 @@ Act10:37	Act10:37.t10	word	beginning	G756	Act10:37.10
 Act10:37	Act10:37.t11	word	in	G575	Act10:37.11		
 Act10:37	Act10:37.t12	word	Galilee	G1056	Act10:37.13		
 Act10:37	Act10:37.t13	word	with	G3326	Act10:37.14		
-Act10:37	Act10:37.t14	word	the	G3588			Act10:37.03+Act10:37.08+Act10:37.12+Act10:37.15
+Act10:37	Act10:37.t14	word	the	G3588	Act10:37.15		
 Act10:37	Act10:37.t15	word	baptism	G908	Act10:37.16		
 Act10:37	Act10:37.t16	word	that	G3739	Act10:37.17		
 Act10:37	Act10:37.t17	word	John	G2491	Act10:37.19		
@@ -814,7 +814,7 @@ Act10:38	Act10:38.t24	word	who	G3588	Act10:38.14
 Act10:38	Act10:38.t25	word	were	G2616	Act10:38.21		
 Act10:38	Act10:38.t26	word	oppressed	G2616	Act10:38.21		
 Act10:38	Act10:38.t27	word	by	G5259	Act10:38.22		
-Act10:38	Act10:38.t28	word	the	G3588			Act10:38.02+Act10:38.08+Act10:38.20+Act10:38.23+Act10:38.26
+Act10:38	Act10:38.t28	word	the	G3588	Act10:38.23		
 Act10:38	Act10:38.t29	word	devil,	G1228	Act10:38.24		
 Act10:38	Act10:38.t30	word	because	G3754	Act10:38.25		
 Act10:38	Act10:38.t31	word	God	G2316	Act10:38.27		
@@ -832,10 +832,10 @@ Act10:39	Act10:39.t8	word	He	G4160	Act10:39.07
 Act10:39	Act10:39.t9	word	did,	G4160	Act10:39.07		
 Act10:39	Act10:39.t10	word	both	G5037	Act10:39.09		
 Act10:39	Act10:39.t11	word	in	G1722	Act10:39.15		
-Act10:39	Act10:39.t12	word	the	G3588			Act10:39.10+Act10:39.12
+Act10:39	Act10:39.t12	word	the	G3588	Act10:39.10		
 Act10:39	Act10:39.t13	word	land	G5561	Act10:39.11		
 Act10:39	Act10:39.t14	word	of	G3588	Act10:39.12		
-Act10:39	Act10:39.t15	word	the	G3588			Act10:39.10+Act10:39.12
+Act10:39	Act10:39.t15	word	the	G3588	Act10:39.12		
 Act10:39	Act10:39.t16	word	Jews	G2453	Act10:39.13		
 Act10:39	Act10:39.t17	word	and	G2532	Act10:39.14		
 Act10:39	Act10:39.t18	word	in	G1722	Act10:39.15		
@@ -858,7 +858,7 @@ Act10:40	Act10:40.t2	word	raised	G1453	Act10:40.04
 Act10:40	Act10:40.t3	word	[Him]	G1453	None		
 Act10:40	Act10:40.t4	word	up	G1453	Act10:40.04		
 Act10:40	Act10:40.t5	word	on	G1722	Act10:40.05		
-Act10:40	Act10:40.t6	word	the	G3588			Act10:40.02+Act10:40.06
+Act10:40	Act10:40.t6	word	the	G3588	Act10:40.06		
 Act10:40	Act10:40.t7	word	third	G5154	Act10:40.07		
 Act10:40	Act10:40.t8	word	day	G2250	Act10:40.08		
 Act10:40	Act10:40.t9	word	and	G2532	Act10:40.09		
@@ -870,7 +870,7 @@ Act10:40	Act10:40.t14	word	seen—	G1717	Act10:40.12
 Act10:41	Act10:41.t1	word	not	G3756	Act10:41.01		
 Act10:41	Act10:41.t2	word	by	G3956	Act10:41.02		
 Act10:41	Act10:41.t3	word	all	G3956	Act10:41.02		
-Act10:41	Act10:41.t4	word	the	G3588			Act10:41.03+Act10:41.07+Act10:41.10+Act10:41.19
+Act10:41	Act10:41.t4	word	the	G3588	Act10:41.03		
 Act10:41	Act10:41.t5	word	people,	G2992	Act10:41.04		
 Act10:41	Act10:41.t6	word	but	G235	Act10:41.05		
 Act10:41	Act10:41.t7	word	by	G3144	Act10:41.06		
@@ -901,7 +901,7 @@ Act10:42	Act10:42.t4	word	us	G1473	Act10:42.03
 Act10:42	Act10:42.t5	word	to	G2784	Act10:42.04		
 Act10:42	Act10:42.t6	word	preach	G2784	Act10:42.04		
 Act10:42	Act10:42.t7	word	to	G3588	Act10:42.05		
-Act10:42	Act10:42.t8	word	the	G3588			Act10:42.05+Act10:42.12+Act10:42.15
+Act10:42	Act10:42.t8	word	the	G3588	Act10:42.05		
 Act10:42	Act10:42.t9	word	people	G2992	Act10:42.06		
 Act10:42	Act10:42.t10	word	and	G2532	Act10:42.07		
 Act10:42	Act10:42.t11	word	to	G1263	Act10:42.08		
@@ -909,7 +909,7 @@ Act10:42	Act10:42.t12	word	testify	G1263	Act10:42.08
 Act10:42	Act10:42.t13	word	that	G3754	Act10:42.09		
 Act10:42	Act10:42.t14	word	He	G3778	Act10:42.10		
 Act10:42	Act10:42.t15	word	is	G1510	Act10:42.11		
-Act10:42	Act10:42.t16	word	the	G3588			Act10:42.05+Act10:42.12+Act10:42.15
+Act10:42	Act10:42.t16	word	the	G3588	Act10:42.12		
 Act10:42	Act10:42.t17	word	[One]	G3588	None		
 Act10:42	Act10:42.t18	word	appointed	G3724	Act10:42.13		
 Act10:42	Act10:42.t19	word	by	G5259	Act10:42.14		
@@ -922,7 +922,7 @@ Act10:42	Act10:42.t25	word	and	G2532	Act10:42.19
 Act10:42	Act10:42.t26	word	[the]	G3498	None		
 Act10:42	Act10:42.t27	word	dead.	G3498	Act10:42.20		
 Act10:43	Act10:43.t1	word	All	G3956	Act10:43.02		
-Act10:43	Act10:43.t2	word	the	G3588			Act10:43.03+Act10:43.10+Act10:43.14
+Act10:43	Act10:43.t2	word	the	G3588	Act10:43.03		
 Act10:43	Act10:43.t3	word	prophets	G4396	Act10:43.04		
 Act10:43	Act10:43.t4	word	testify	G3140	Act10:43.05		
 Act10:43	Act10:43.t5	word	about	G3778	Act10:43.01		
@@ -950,7 +950,7 @@ Act10:44	Act10:44.t7	word	still	G2980	Act10:44.02
 Act10:44	Act10:44.t8	word	speaking	G2980	Act10:44.02		
 Act10:44	Act10:44.t9	word	these	G3778	Act10:44.07		
 Act10:44	Act10:44.t10	word	words,	G4487	Act10:44.18		
-Act10:44	Act10:44.t11	word	the	G3588			Act10:44.03+Act10:44.05+Act10:44.09+Act10:44.11+Act10:44.15+Act10:44.17
+Act10:44	Act10:44.t11	word	the	G3588	Act10:44.11		
 Act10:44	Act10:44.t12	word	Holy	G40	Act10:44.12		
 Act10:44	Act10:44.t13	word	Spirit	G4151	Act10:44.10		
 Act10:44	Act10:44.t14	word	fell	G1968	Act10:44.08		
@@ -971,10 +971,10 @@ Act10:45	Act10:45.t8	word	Peter	G4074	Act10:45.10
 Act10:45	Act10:45.t9	word	were	G1839	Act10:45.02		
 Act10:45	Act10:45.t10	word	astounded	G1839	Act10:45.02		
 Act10:45	Act10:45.t11	word	that	G3754	Act10:45.11		
-Act10:45	Act10:45.t12	word	the	G3588			Act10:45.03+Act10:45.09+Act10:45.14+Act10:45.16+Act10:45.18+Act10:45.20
+Act10:45	Act10:45.t12	word	the	G3588	Act10:45.16		
 Act10:45	Act10:45.t13	word	gift	G1431	Act10:45.17		
 Act10:45	Act10:45.t14	word	of	G3588	Act10:45.18		
-Act10:45	Act10:45.t15	word	the	G3588			Act10:45.03+Act10:45.09+Act10:45.14+Act10:45.16+Act10:45.18+Act10:45.20
+Act10:45	Act10:45.t15	word	the	G3588	Act10:45.18		
 Act10:45	Act10:45.t16	word	Holy	G40	Act10:45.19		
 Act10:45	Act10:45.t17	word	Spirit	G4151	Act10:45.21		
 Act10:45	Act10:45.t18	word	had	G1632	Act10:45.08		
@@ -983,7 +983,7 @@ Act10:45	Act10:45.t20	word	poured	G1632	Act10:45.22
 Act10:45	Act10:45.t21	word	out	G1632	Act10:45.22		
 Act10:45	Act10:45.t22	word	even	G2532	Act10:45.12		
 Act10:45	Act10:45.t23	word	on	G1909	Act10:45.13		
-Act10:45	Act10:45.t24	word	the	G3588			Act10:45.03+Act10:45.09+Act10:45.14+Act10:45.16+Act10:45.18+Act10:45.20
+Act10:45	Act10:45.t24	word	the	G3588	Act10:45.14		
 Act10:45	Act10:45.t25	word	Gentiles.	G1484	Act10:45.15		
 Act10:46	Act10:46.t1	word	For	G1063	Act10:46.02		
 Act10:46	Act10:46.t2	word	they	G191	Act10:46.01		
@@ -1002,7 +1002,7 @@ Act10:46	Act10:46.t14	word	said,	G611	Act10:46.11
 Act10:47	Act10:47.t1	word	“Can	G1410	Act10:47.04		
 Act10:47	Act10:47.t2	word	anyone	G5100	Act10:47.06		
 Act10:47	Act10:47.t3	word	withhold	G2967	Act10:47.05		
-Act10:47	Act10:47.t4	word	the	G3588			Act10:47.02+Act10:47.07+Act10:47.12+Act10:47.14
+Act10:47	Act10:47.t4	word	the	G3588	Act10:47.02		
 Act10:47	Act10:47.t5	word	water	G5204	Act10:47.03		
 Act10:47	Act10:47.t6	word	to	G907	Act10:47.09		
 Act10:47	Act10:47.t7	word	baptize	G907	Act10:47.09		
@@ -1011,7 +1011,7 @@ Act10:47	Act10:47.t9	word	[people]?	G3778	None
 Act10:47	Act10:47.t10	word	[They]	G3748	None		
 Act10:47	Act10:47.t11	word	have	G2983	Act10:47.16		
 Act10:47	Act10:47.t12	word	received	G2983	Act10:47.16		
-Act10:47	Act10:47.t13	word	the	G3588			Act10:47.02+Act10:47.07+Act10:47.12+Act10:47.14
+Act10:47	Act10:47.t13	word	the	G3588	Act10:47.14		
 Act10:47	Act10:47.t14	word	Holy	G40	Act10:47.15		
 Act10:47	Act10:47.t15	word	Spirit	G4151	Act10:47.13		
 Act10:47	Act10:47.t16	word	just	G5613	Act10:47.17		
@@ -1026,7 +1026,7 @@ Act10:48	Act10:48.t5	word	they	G907	Act10:48.13
 Act10:48	Act10:48.t6	word	be	G907	Act10:48.09		
 Act10:48	Act10:48.t7	word	baptized	G907	Act10:48.09		
 Act10:48	Act10:48.t8	word	in	G1722	Act10:48.04		
-Act10:48	Act10:48.t9	word	the	G3588			Act10:48.05+Act10:48.10
+Act10:48	Act10:48.t9	word	the	G3588	Act10:48.05		
 Act10:48	Act10:48.t10	word	name	G3686	Act10:48.06		
 Act10:48	Act10:48.t11	word	of	G2424	Act10:48.07		
 Act10:48	Act10:48.t12	word	Jesus	G2424	Act10:48.07		

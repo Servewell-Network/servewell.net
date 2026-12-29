@@ -91,7 +91,7 @@ Rom1:5	Rom1:5.t16	word	call	G1519	Rom1:5.07
 Rom1:5	Rom1:5.t17	word	all	G3956	Rom1:5.11		
 Rom1:5	Rom1:5.t18	word	[those]	G3956	None		
 Rom1:5	Rom1:5.t19	word	among	G1722	Rom1:5.10		
-Rom1:5	Rom1:5.t20	word	the	G3588			Rom1:5.12+Rom1:5.15
+Rom1:5	Rom1:5.t20	word	the	G3588	Rom1:5.12		
 Rom1:5	Rom1:5.t21	word	Gentiles	G1484	Rom1:5.13		
 Rom1:5	Rom1:5.t22	word	[to	G5218	None		
 Rom1:5	Rom1:5.t23	word	the]	G5218	None		
@@ -166,7 +166,7 @@ Rom1:8	Rom1:8.t19	word	being	G2605	Rom1:8.17
 Rom1:8	Rom1:8.t20	word	proclaimed	G2605	Rom1:8.17		
 Rom1:8	Rom1:8.t21	word	all	G3650	Rom1:8.19		
 Rom1:8	Rom1:8.t22	word	over	G1722	Rom1:8.18		
-Rom1:8	Rom1:8.t23	word	the	G3588			Rom1:8.04+Rom1:8.14+Rom1:8.20
+Rom1:8	Rom1:8.t23	word	the	G3588	Rom1:8.20		
 Rom1:8	Rom1:8.t24	word	world.	G2889	Rom1:8.21		
 Rom1:9	Rom1:9.t1	word	God,	G2316	Rom1:9.06		
 Rom1:9	Rom1:9.t2	word	whom	G3739	Rom1:9.07		
@@ -178,7 +178,7 @@ Rom1:9	Rom1:9.t7	word	spirit	G4151	Rom1:9.11
 Rom1:9	Rom1:9.t8	Footnotes	Or <i>in my spirit</i>				
 Rom1:9	Rom1:9.t9	word	in	G1722	Rom1:9.13		
 Rom1:9	Rom1:9.t10	word	{preaching}	G1722	None		
-Rom1:9	Rom1:9.t11	word	the	G3588			Rom1:9.05+Rom1:9.10+Rom1:9.14+Rom1:9.16
+Rom1:9	Rom1:9.t11	word	the	G3588	Rom1:9.14		
 Rom1:9	Rom1:9.t12	word	gospel	G2098	Rom1:9.15		
 Rom1:9	Rom1:9.t13	word	of	G3588	Rom1:9.12		
 Rom1:9	Rom1:9.t14	word	His	G846	Rom1:9.18		
@@ -288,7 +288,7 @@ Rom1:13	Rom1:13.t40	word	[I	G1722	None
 Rom1:13	Rom1:13.t41	word	have	G1722	Rom1:13.21		
 Rom1:13	Rom1:13.t42	word	had]	G1722	None		
 Rom1:13	Rom1:13.t43	word	among	G1722	Rom1:13.23		
-Rom1:13	Rom1:13.t44	word	the	G3588			Rom1:13.16+Rom1:13.28
+Rom1:13	Rom1:13.t44	word	the	G3588	Rom1:13.28		
 Rom1:13	Rom1:13.t45	word	other	G3062	Rom1:13.29		
 Rom1:13	Rom1:13.t46	word	Gentiles.	G1484	Rom1:13.30		
 Rom1:14	Rom1:14.t1	word	I	G1510	Rom1:14.10		
@@ -331,7 +331,7 @@ Rom1:16	Rom1:16.t3	word	am	G1870	Rom1:16.03
 Rom1:16	Rom1:16.t4	word	not	G1870	Rom1:16.03		
 Rom1:16	Rom1:16.t5	word	ashamed	G1870	Rom1:16.03		
 Rom1:16	Rom1:16.t6	word	of	G1870	Rom1:16.03		
-Rom1:16	Rom1:16.t7	word	the	G3588			Rom1:16.04+Rom1:16.06+Rom1:16.15
+Rom1:16	Rom1:16.t7	word	the	G3588	Rom1:16.04		
 Rom1:16	Rom1:16.t8	word	gospel,	G2098	Rom1:16.05		
 Rom1:16	Rom1:16.t9	word	because	G1063	Rom1:16.02		
 Rom1:16	Rom1:16.t10	word	it	G1510	Rom1:16.11		
@@ -404,7 +404,7 @@ Rom1:18	Rom1:18.t18	word	of	G444	Rom1:18.12
 Rom1:18	Rom1:18.t19	word	men	G444	Rom1:18.12		
 Rom1:18	Rom1:18.t20	word	who	G3588	Rom1:18.13		
 Rom1:18	Rom1:18.t21	word	suppress	G2722	Rom1:18.18		
-Rom1:18	Rom1:18.t22	word	the	G3588			Rom1:18.13+Rom1:18.14
+Rom1:18	Rom1:18.t22	word	the	G3588	Rom1:18.14		
 Rom1:18	Rom1:18.t23	word	truth	G225	Rom1:18.15		
 Rom1:18	Rom1:18.t24	word	by	G1722	Rom1:18.16		
 Rom1:18	Rom1:18.t25	word	[their]	G93	None		
@@ -500,10 +500,10 @@ Rom1:22	Rom1:22.t8	word	became	G3471	Rom1:22.04
 Rom1:22	Rom1:22.t9	word	fools,	G3471	Rom1:22.04		
 Rom1:23	Rom1:23.t1	word	and	G2532	Rom1:23.01		
 Rom1:23	Rom1:23.t2	word	exchanged	G236	Rom1:23.02		
-Rom1:23	Rom1:23.t3	word	the	G3588			Rom1:23.03+Rom1:23.05
+Rom1:23	Rom1:23.t3	word	the	G3588	Rom1:23.03		
 Rom1:23	Rom1:23.t4	word	glory	G1391	Rom1:23.04		
 Rom1:23	Rom1:23.t5	word	of	G3588	Rom1:23.05		
-Rom1:23	Rom1:23.t6	word	the	G3588			Rom1:23.03+Rom1:23.05
+Rom1:23	Rom1:23.t6	word	the	G3588	Rom1:23.05		
 Rom1:23	Rom1:23.t7	word	immortal	G862	Rom1:23.06		
 Rom1:23	Rom1:23.t8	word	God	G2316	Rom1:23.07		
 Rom1:23	Rom1:23.t9	word	for	G1722	Rom1:23.08		
@@ -524,7 +524,7 @@ Rom1:24	Rom1:24.t4	word	gave	G3860	Rom1:24.03
 Rom1:24	Rom1:24.t5	word	them	G3860	Rom1:24.03		
 Rom1:24	Rom1:24.t6	word	over	G3860	Rom1:24.03		
 Rom1:24	Rom1:24.t7	word	in	G1722	Rom1:24.07		
-Rom1:24	Rom1:24.t8	word	the	G3588			Rom1:24.05+Rom1:24.08+Rom1:24.10+Rom1:24.15+Rom1:24.17
+Rom1:24	Rom1:24.t8	word	the	G3588	Rom1:24.08		
 Rom1:24	Rom1:24.t9	word	desires	G1939	Rom1:24.09		
 Rom1:24	Rom1:24.t10	word	of	G3588	Rom1:24.10		
 Rom1:24	Rom1:24.t11	word	their	G846	Rom1:24.12		
@@ -532,7 +532,7 @@ Rom1:24	Rom1:24.t12	word	hearts	G2588	Rom1:24.11
 Rom1:24	Rom1:24.t13	word	to	G1519	Rom1:24.13		
 Rom1:24	Rom1:24.t14	word	impurity	G167	Rom1:24.14		
 Rom1:24	Rom1:24.t15	word	for	G3588	Rom1:24.05		
-Rom1:24	Rom1:24.t16	word	the	G3588			Rom1:24.05+Rom1:24.08+Rom1:24.10+Rom1:24.15+Rom1:24.17
+Rom1:24	Rom1:24.t16	word	the	G3588	Rom1:24.15		
 Rom1:24	Rom1:24.t17	word	dishonoring	G818	Rom1:24.16		
 Rom1:24	Rom1:24.t18	word	of	G846	Rom1:24.19		
 Rom1:24	Rom1:24.t19	word	their	G846	Rom1:24.19		
@@ -542,7 +542,7 @@ Rom1:24	Rom1:24.t22	word	[one	G846	None
 Rom1:24	Rom1:24.t23	word	another].	G846	None		
 Rom1:25	Rom1:25.t1	word	[They]	G3748	None		
 Rom1:25	Rom1:25.t2	word	exchanged	G3337	Rom1:25.02		
-Rom1:25	Rom1:25.t3	word	the	G3588			Rom1:25.03+Rom1:25.05+Rom1:25.08+Rom1:25.14+Rom1:25.17+Rom1:25.23
+Rom1:25	Rom1:25.t3	word	the	G3588	Rom1:25.03		
 Rom1:25	Rom1:25.t4	word	truth	G225	Rom1:25.04		
 Rom1:25	Rom1:25.t5	word	of	G2316	Rom1:25.06		
 Rom1:25	Rom1:25.t6	word	God	G2316	Rom1:25.06		
@@ -553,11 +553,11 @@ Rom1:25	Rom1:25.t10	word	and	G2532	Rom1:25.10
 Rom1:25	Rom1:25.t11	word	worshiped	G4573	Rom1:25.11		
 Rom1:25	Rom1:25.t12	word	and	G2532	Rom1:25.12		
 Rom1:25	Rom1:25.t13	word	served	G3000	Rom1:25.13		
-Rom1:25	Rom1:25.t14	word	the	G3588			Rom1:25.03+Rom1:25.05+Rom1:25.08+Rom1:25.14+Rom1:25.17+Rom1:25.23
+Rom1:25	Rom1:25.t14	word	the	G3588	Rom1:25.14		
 Rom1:25	Rom1:25.t15	word	creature	G2937	Rom1:25.15		
 Rom1:25	Rom1:25.t16	word	rather	G3844	Rom1:25.16		
 Rom1:25	Rom1:25.t17	word	than	G3844	Rom1:25.16		
-Rom1:25	Rom1:25.t18	word	the	G3588			Rom1:25.03+Rom1:25.05+Rom1:25.08+Rom1:25.14+Rom1:25.17+Rom1:25.23
+Rom1:25	Rom1:25.t18	word	the	G3588	Rom1:25.17		
 Rom1:25	Rom1:25.t19	word	Creator,	G2936	Rom1:25.18		
 Rom1:25	Rom1:25.t20	word	who	G3739	Rom1:25.19		
 Rom1:25	Rom1:25.t21	word	is	G1510	Rom1:25.20		
@@ -588,7 +588,7 @@ Rom1:26	Rom1:26.t18	word	for	G1519	Rom1:26.19
 Rom1:26	Rom1:26.t19	word	unnatural	G5449	Rom1:26.22		
 Rom1:26	Rom1:26.t20	word	[ones].	G3588	None		
 Rom1:27	Rom1:27.t1	word	Likewise,	G3668	Rom1:27.01		
-Rom1:27	Rom1:27.t2	word	the	G3588			Rom1:27.04+Rom1:27.07+Rom1:27.10+Rom1:27.14+Rom1:27.22+Rom1:27.26+Rom1:27.30
+Rom1:27	Rom1:27.t2	word	the	G3588	Rom1:27.04		
 Rom1:27	Rom1:27.t3	word	men	G730	Rom1:27.05		
 Rom1:27	Rom1:27.t4	word	abandoned	G863	Rom1:27.06		
 Rom1:27	Rom1:27.t5	word	natural	G5446	Rom1:27.08		

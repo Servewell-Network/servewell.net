@@ -5,7 +5,7 @@ Luk9:1	Luk9:1.t3	Paragraph Start
 Luk9:1	Luk9:1.t4	word	Then	G1161	Luk9:1.02		
 Luk9:1	Luk9:1.t5	word	[Jesus]	G4779	None		
 Luk9:1	Luk9:1.t6	word	called	G4779	Luk9:1.01		
-Luk9:1	Luk9:1.t7	word	the	G3588			Luk9:1.03+Luk9:1.14
+Luk9:1	Luk9:1.t7	word	the	G3588	Luk9:1.03		
 Luk9:1	Luk9:1.t8	word	Twelve	G1427	Luk9:1.04		
 Luk9:1	Luk9:1.t9	Footnotes	TR <i>His twelve disciples</i>				
 Luk9:1	Luk9:1.t10	word	{together}	G1325	None		
@@ -30,20 +30,20 @@ Luk9:2	Luk9:2.t4	word	them	G649	Luk9:2.02
 Luk9:2	Luk9:2.t5	word	out	G649	Luk9:2.02		
 Luk9:2	Luk9:2.t6	word	to	G2784	Luk9:2.04		
 Luk9:2	Luk9:2.t7	word	proclaim	G2784	Luk9:2.04		
-Luk9:2	Luk9:2.t8	word	the	G3588			Luk9:2.05+Luk9:2.07+Luk9:2.11
+Luk9:2	Luk9:2.t8	word	the	G3588	Luk9:2.05		
 Luk9:2	Luk9:2.t9	word	kingdom	G932	Luk9:2.06		
 Luk9:2	Luk9:2.t10	word	of	G2316	Luk9:2.08		
 Luk9:2	Luk9:2.t11	word	God	G2316	Luk9:2.08		
 Luk9:2	Luk9:2.t12	word	and	G2532	Luk9:2.09		
 Luk9:2	Luk9:2.t13	word	to	G2390	Luk9:2.10		
 Luk9:2	Luk9:2.t14	word	heal	G2390	Luk9:2.10		
-Luk9:2	Luk9:2.t15	word	the	G3588			Luk9:2.05+Luk9:2.07+Luk9:2.11
+Luk9:2	Luk9:2.t15	word	the	G3588	Luk9:2.11		
 Luk9:2	Luk9:2.t16	word	sick.	G772	Luk9:2.12		
 Luk9:3	Luk9:3.t1	Paragraph Start					
 Luk9:3	Luk9:3.t2	word	“Take	G142	Luk9:3.06		
 Luk9:3	Luk9:3.t3	word	nothing	G3367	Luk9:3.05		
 Luk9:3	Luk9:3.t4	word	for	G1519	Luk9:3.07		
-Luk9:3	Luk9:3.t5	word	the	G3588			Luk9:3.08
+Luk9:3	Luk9:3.t5	word	the	G3588	Luk9:3.08		
 Luk9:3	Luk9:3.t6	word	journey,”	G3598	Luk9:3.09		
 Luk9:3	Luk9:3.t7	End Text	</span>				
 Luk9:3	Luk9:3.t8	word	He	G2036	Luk9:3.02		
@@ -80,7 +80,7 @@ Luk9:5	Luk9:5.t4	word	not	G1209	Luk9:5.05
 Luk9:5	Luk9:5.t5	word	welcome	G1209	Luk9:5.05		
 Luk9:5	Luk9:5.t6	word	you,	G4771	Luk9:5.06		
 Luk9:5	Luk9:5.t7	word	shake	G660	Luk9:5.19		
-Luk9:5	Luk9:5.t8	word	the	G3588			Luk9:5.09+Luk9:5.13+Luk9:5.16
+Luk9:5	Luk9:5.t8	word	the	G3588	Luk9:5.13		
 Luk9:5	Luk9:5.t9	word	dust	G2868	Luk9:5.14		
 Luk9:5	Luk9:5.t10	word	off	G575	Luk9:5.19		
 Luk9:5	Luk9:5.t11	word	your	G4771	Luk9:5.18		
@@ -119,7 +119,7 @@ Luk9:7	Luk9:7.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../matthew/14.h
 Luk9:7	Luk9:7.t3	Paragraph Start					
 Luk9:7	Luk9:7.t4	word	When	G1161	Luk9:7.02		
 Luk9:7	Luk9:7.t5	word	Herod	G2264	Luk9:7.03		
-Luk9:7	Luk9:7.t6	word	the	G3588			Luk9:7.04+Luk9:7.06+Luk9:7.14
+Luk9:7	Luk9:7.t6	word	the	G3588	Luk9:7.04		
 Luk9:7	Luk9:7.t7	word	tetrarch	G5076	Luk9:7.05		
 Luk9:7	Luk9:7.t8	word	heard	G191	Luk9:7.01		
 Luk9:7	Luk9:7.t9	word	about	G191	Luk9:7.01		
@@ -183,7 +183,7 @@ Luk9:10	Luk9:10.t1	Heading	The Feeding of the Five Thousand
 Luk9:10	Luk9:10.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../matthew/14.htm#13|>Matthew 14:13–21</a>; <a href =|../mark/6.htm#30|>Mark 6:30–44</a>; <a href =|../john/6.htm|>John 6:1–15</a>)</span>				
 Luk9:10	Luk9:10.t3	Paragraph Start					
 Luk9:10	Luk9:10.t4	word	Then	G2532	Luk9:10.01		
-Luk9:10	Luk9:10.t5	word	the	G3588			Luk9:10.03
+Luk9:10	Luk9:10.t5	word	the	G3588	Luk9:10.03		
 Luk9:10	Luk9:10.t6	word	apostles	G652	Luk9:10.04		
 Luk9:10	Luk9:10.t7	word	returned	G5290	Luk9:10.02		
 Luk9:10	Luk9:10.t8	word	[and]	G1334	None		
@@ -222,7 +222,7 @@ Luk9:11	Luk9:11.t13	word	spoke	G2980	Luk9:11.10
 Luk9:11	Luk9:11.t14	word	to	G846	Luk9:11.11		
 Luk9:11	Luk9:11.t15	word	them	G846	Luk9:11.11		
 Luk9:11	Luk9:11.t16	word	about	G4012	Luk9:11.12		
-Luk9:11	Luk9:11.t17	word	the	G3588			Luk9:11.01+Luk9:11.13+Luk9:11.15+Luk9:11.18
+Luk9:11	Luk9:11.t17	word	the	G3588	Luk9:11.13		
 Luk9:11	Luk9:11.t18	word	kingdom	G932	Luk9:11.14		
 Luk9:11	Luk9:11.t19	word	of	G2316	Luk9:11.16		
 Luk9:11	Luk9:11.t20	word	God,	G2316	Luk9:11.16		
@@ -240,7 +240,7 @@ Luk9:12	Luk9:12.t4	word	day	G2250	Luk9:12.03
 Luk9:12	Luk9:12.t5	word	neared	G2827	Luk9:12.05		
 Luk9:12	Luk9:12.t6	word	its	G2827	Luk9:12.05		
 Luk9:12	Luk9:12.t7	word	end,	G2827	Luk9:12.05		
-Luk9:12	Luk9:12.t8	word	the	G3588			Luk9:12.01+Luk9:12.08+Luk9:12.13+Luk9:12.18+Luk9:12.22
+Luk9:12	Luk9:12.t8	word	the	G3588	Luk9:12.08		
 Luk9:12	Luk9:12.t9	word	Twelve	G1427	Luk9:12.09		
 Luk9:12	Luk9:12.t10	word	came	G4334	Luk9:12.06		
 Luk9:12	Luk9:12.t11	word	to	G846	Luk9:12.11		
@@ -248,14 +248,14 @@ Luk9:12	Luk9:12.t12	word	[Jesus]	G846	None
 Luk9:12	Luk9:12.t13	word	[and]	G2036	None		
 Luk9:12	Luk9:12.t14	word	said,	G2036	Luk9:12.10		
 Luk9:12	Luk9:12.t15	word	“Dismiss	G630	Luk9:12.12		
-Luk9:12	Luk9:12.t16	word	the	G3588			Luk9:12.01+Luk9:12.08+Luk9:12.13+Luk9:12.18+Luk9:12.22
+Luk9:12	Luk9:12.t16	word	the	G3588	Luk9:12.13		
 Luk9:12	Luk9:12.t17	word	crowd	G3793	Luk9:12.14		
 Luk9:12	Luk9:12.t18	word	so	G2443	Luk9:12.15		
 Luk9:12	Luk9:12.t19	word	they	G4198	Luk9:12.24		
 Luk9:12	Luk9:12.t20	word	can	G4198	Luk9:12.16		
 Luk9:12	Luk9:12.t21	word	go	G4198	Luk9:12.16		
 Luk9:12	Luk9:12.t22	word	to	G1519	Luk9:12.11		
-Luk9:12	Luk9:12.t23	word	the	G3588			Luk9:12.01+Luk9:12.08+Luk9:12.13+Luk9:12.18+Luk9:12.22
+Luk9:12	Luk9:12.t23	word	the	G3588	Luk9:12.18		
 Luk9:12	Luk9:12.t24	word	surrounding	G2945	Luk9:12.19		
 Luk9:12	Luk9:12.t25	word	villages	G2968	Luk9:12.20		
 Luk9:12	Luk9:12.t26	word	and	G2532	Luk9:12.21		
@@ -340,11 +340,11 @@ Luk9:15	Luk9:15.t6	word	was	G2625	Luk9:15.05
 Luk9:15	Luk9:15.t7	word	seated.	G2625	Luk9:15.05		
 Luk9:16	Luk9:16.t1	Paragraph Start					
 Luk9:16	Luk9:16.t2	word	Taking	G2983	Luk9:16.01		
-Luk9:16	Luk9:16.t3	word	the	G3588			Luk9:16.03+Luk9:16.07+Luk9:16.12+Luk9:16.20+Luk9:16.23
+Luk9:16	Luk9:16.t3	word	the	G3588	Luk9:16.03		
 Luk9:16	Luk9:16.t4	word	five	G4002	Luk9:16.04		
 Luk9:16	Luk9:16.t5	word	loaves	G740	Luk9:16.05		
 Luk9:16	Luk9:16.t6	word	and	G2532	Luk9:16.06		
-Luk9:16	Luk9:16.t7	word	the	G3588			Luk9:16.03+Luk9:16.07+Luk9:16.12+Luk9:16.20+Luk9:16.23
+Luk9:16	Luk9:16.t7	word	the	G3588	Luk9:16.07		
 Luk9:16	Luk9:16.t8	word	two	G1417	Luk9:16.08		
 Luk9:16	Luk9:16.t9	word	fish	G2486	Luk9:16.09		
 Luk9:16	Luk9:16.t10	word	[and]	G308	None		
@@ -364,12 +364,12 @@ Luk9:16	Luk9:16.t23	word	He	G1325	Luk9:16.14
 Luk9:16	Luk9:16.t24	word	gave	G1325	Luk9:16.19		
 Luk9:16	Luk9:16.t25	word	[them]	G1325	None		
 Luk9:16	Luk9:16.t26	word	to	G3588	Luk9:16.11		
-Luk9:16	Luk9:16.t27	word	the	G3588			Luk9:16.03+Luk9:16.07+Luk9:16.12+Luk9:16.20+Luk9:16.23
+Luk9:16	Luk9:16.t27	word	the	G3588	Luk9:16.20		
 Luk9:16	Luk9:16.t28	word	disciples	G3101	Luk9:16.21		
 Luk9:16	Luk9:16.t29	word	to	G3908	Luk9:16.11		
 Luk9:16	Luk9:16.t30	word	set	G3908	Luk9:16.22		
 Luk9:16	Luk9:16.t31	word	before	G3908	Luk9:16.22		
-Luk9:16	Luk9:16.t32	word	the	G3588			Luk9:16.03+Luk9:16.07+Luk9:16.12+Luk9:16.20+Luk9:16.23
+Luk9:16	Luk9:16.t32	word	the	G3588	Luk9:16.23		
 Luk9:16	Luk9:16.t33	word	people.	G3793	Luk9:16.24		
 Luk9:17	Luk9:17.t1	Paragraph Start					
 Luk9:17	Luk9:17.t2	word	They	G5315	Luk9:17.02		
@@ -404,7 +404,7 @@ Luk9:18	Luk9:18.t9	word	praying	G4336	Luk9:18.07
 Luk9:18	Luk9:18.t10	word	in	G2596	Luk9:18.08		
 Luk9:18	Luk9:18.t11	word	private	G3441	Luk9:18.09		
 Luk9:18	Luk9:18.t12	word	[and]	G3588	None		
-Luk9:18	Luk9:18.t13	word	the	G3588			Luk9:18.04+Luk9:18.12+Luk9:18.21
+Luk9:18	Luk9:18.t13	word	the	G3588	Luk9:18.12		
 Luk9:18	Luk9:18.t14	word	disciples	G3101	Luk9:18.13		
 Luk9:18	Luk9:18.t15	word	were	G4895	Luk9:18.10		
 Luk9:18	Luk9:18.t16	word	with	G4895	Luk9:18.10		
@@ -415,7 +415,7 @@ Luk9:18	Luk9:18.t20	word	them:	G846	Luk9:18.16
 Luk9:18	Luk9:18.t21	Paragraph Start					
 Luk9:18	Luk9:18.t22	word	“Who	G5101	Luk9:18.18		
 Luk9:18	Luk9:18.t23	word	{do}	G3588	None		
-Luk9:18	Luk9:18.t24	word	the	G3588			Luk9:18.04+Luk9:18.12+Luk9:18.21
+Luk9:18	Luk9:18.t24	word	the	G3588	Luk9:18.21		
 Luk9:18	Luk9:18.t25	word	crowds	G3793	Luk9:18.22		
 Luk9:18	Luk9:18.t26	word	say	G3004	Luk9:18.20		
 Luk9:18	Luk9:18.t27	word	I	G1473	Luk9:18.19		
@@ -427,7 +427,7 @@ Luk9:19	Luk9:19.t3	word	replied,	G611	Luk9:19.03
 Luk9:19	Luk9:19.t4	word	“[Some	G2491	None		
 Luk9:19	Luk9:19.t5	word	say]	G2491	None		
 Luk9:19	Luk9:19.t6	word	John	G2491	Luk9:19.05		
-Luk9:19	Luk9:19.t7	word	the	G3588			Luk9:19.01+Luk9:19.06+Luk9:19.16
+Luk9:19	Luk9:19.t7	word	the	G3588	Luk9:19.06		
 Luk9:19	Luk9:19.t8	word	Baptist;	G910	Luk9:19.07		
 Luk9:19	Luk9:19.t9	word	others	G243	Luk9:19.08		
 Luk9:19	Luk9:19.t10	word	[say]	G243	None		
@@ -461,7 +461,7 @@ Luk9:20	Luk9:20.t16	End Text	</span>
 Luk9:20	Luk9:20.t17	Paragraph Start					
 Luk9:20	Luk9:20.t18	word	Peter	G4074	Luk9:20.11		
 Luk9:20	Luk9:20.t19	word	answered,	G611	Luk9:20.13		
-Luk9:20	Luk9:20.t20	word	“The	G3588			Luk9:20.10+Luk9:20.15+Luk9:20.17
+Luk9:20	Luk9:20.t20	word	“The	G3588	Luk9:20.15		
 Luk9:20	Luk9:20.t21	word	Christ	G5547	Luk9:20.16		
 Luk9:20	Luk9:20.t22	word	of	G2316	Luk9:20.18		
 Luk9:20	Luk9:20.t23	word	God.”	G2316	Luk9:20.18		
@@ -479,7 +479,7 @@ Luk9:21	Luk9:21.t11	word	this	G3778	Luk9:21.08
 Luk9:21	Luk9:21.t12	word	to	G3367	Luk9:21.07		
 Luk9:21	Luk9:21.t13	word	[anyone].	G3367	None		
 Luk9:22	Luk9:22.t1	Paragraph Start					
-Luk9:22	Luk9:22.t2	word	“The	G3588			Luk9:22.04+Luk9:22.06+Luk9:22.13+Luk9:22.22
+Luk9:22	Luk9:22.t2	word	“The	G3588	Luk9:22.04		
 Luk9:22	Luk9:22.t3	word	Son	G5207	Luk9:22.05		
 Luk9:22	Luk9:22.t4	word	of	G444	Luk9:22.07		
 Luk9:22	Luk9:22.t5	word	Man	G444	Luk9:22.07		
@@ -496,7 +496,7 @@ Luk9:22	Luk9:22.t15	word	must	G593	Luk9:22.11
 Luk9:22	Luk9:22.t16	word	be	G593	Luk9:22.11		
 Luk9:22	Luk9:22.t17	word	rejected	G593	Luk9:22.11		
 Luk9:22	Luk9:22.t18	word	by	G575	Luk9:22.12		
-Luk9:22	Luk9:22.t19	word	the	G3588			Luk9:22.04+Luk9:22.06+Luk9:22.13+Luk9:22.22
+Luk9:22	Luk9:22.t19	word	the	G3588	Luk9:22.13		
 Luk9:22	Luk9:22.t20	word	elders,	G4245	Luk9:22.14		
 Luk9:22	Luk9:22.t21	word	chief	G749	Luk9:22.16		
 Luk9:22	Luk9:22.t22	word	priests,	G749	Luk9:22.16		
@@ -509,7 +509,7 @@ Luk9:22	Luk9:22.t28	word	be	G615	Luk9:22.20
 Luk9:22	Luk9:22.t29	word	killed	G615	Luk9:22.20		
 Luk9:22	Luk9:22.t30	word	and	G2532	Luk9:22.21		
 Luk9:22	Luk9:22.t31	word	on	G3588	Luk9:22.22		
-Luk9:22	Luk9:22.t32	word	the	G3588			Luk9:22.04+Luk9:22.06+Luk9:22.13+Luk9:22.22
+Luk9:22	Luk9:22.t32	word	the	G3588	Luk9:22.22		
 Luk9:22	Luk9:22.t33	word	third	G5154	Luk9:22.23		
 Luk9:22	Luk9:22.t34	word	day	G2250	Luk9:22.24		
 Luk9:22	Luk9:22.t35	word	be	G1453	Luk9:22.25		
@@ -598,7 +598,7 @@ Luk9:26	Luk9:26.t6	word	Me	G1473	Luk9:26.05
 Luk9:26	Luk9:26.t7	word	and	G2532	Luk9:26.06		
 Luk9:26	Luk9:26.t8	word	My	G1699	Luk9:26.08		
 Luk9:26	Luk9:26.t9	word	words,	G3056	Luk9:26.09		
-Luk9:26	Luk9:26.t10	word	the	G3588			Luk9:26.07+Luk9:26.11+Luk9:26.13+Luk9:26.19+Luk9:26.23+Luk9:26.26
+Luk9:26	Luk9:26.t10	word	the	G3588	Luk9:26.11		
 Luk9:26	Luk9:26.t11	word	Son	G5207	Luk9:26.12		
 Luk9:26	Luk9:26.t12	word	of	G444	Luk9:26.14		
 Luk9:26	Luk9:26.t13	word	Man	G444	Luk9:26.14		
@@ -618,11 +618,11 @@ Luk9:26	Luk9:26.t26	word	[in	G3588	None
 Luk9:26	Luk9:26.t27	word	the	G3588			Luk9:26.07+Luk9:26.11+Luk9:26.13+Luk9:26.19+Luk9:26.23+Luk9:26.26
 Luk9:26	Luk9:26.t28	word	glory]	G3588	None		
 Luk9:26	Luk9:26.t29	word	of	G3588	Luk9:26.21		
-Luk9:26	Luk9:26.t30	word	the	G3588			Luk9:26.07+Luk9:26.11+Luk9:26.13+Luk9:26.19+Luk9:26.23+Luk9:26.26
+Luk9:26	Luk9:26.t30	word	the	G3588	Luk9:26.23		
 Luk9:26	Luk9:26.t31	word	Father	G3962	Luk9:26.24		
 Luk9:26	Luk9:26.t32	word	and	G2532	Luk9:26.25		
 Luk9:26	Luk9:26.t33	word	of	G3588	Luk9:26.26		
-Luk9:26	Luk9:26.t34	word	the	G3588			Luk9:26.07+Luk9:26.11+Luk9:26.13+Luk9:26.19+Luk9:26.23+Luk9:26.26
+Luk9:26	Luk9:26.t34	word	the	G3588	Luk9:26.26		
 Luk9:26	Luk9:26.t35	word	holy	G40	Luk9:26.27		
 Luk9:26	Luk9:26.t36	word	angels.	G32	Luk9:26.28		
 Luk9:27	Luk9:27.t1	word	But	G1161	Luk9:27.02		
@@ -642,7 +642,7 @@ Luk9:27	Luk9:27.t14	word	death	G2288	Luk9:27.14
 Luk9:27	Luk9:27.t15	word	before	G2193	Luk9:27.15		
 Luk9:27	Luk9:27.t16	word	they	G3708	Luk9:27.17		
 Luk9:27	Luk9:27.t17	word	see	G3708	Luk9:27.16		
-Luk9:27	Luk9:27.t18	word	the	G3588			Luk9:27.07+Luk9:27.18+Luk9:27.20
+Luk9:27	Luk9:27.t18	word	the	G3588	Luk9:27.18		
 Luk9:27	Luk9:27.t19	word	kingdom	G932	Luk9:27.19		
 Luk9:27	Luk9:27.t20	word	of	G2316	Luk9:27.21		
 Luk9:27	Luk9:27.t21	word	God.”	G2316	Luk9:27.21		
@@ -679,7 +679,7 @@ Luk9:29	Luk9:29.t2	word	as	G1096	Luk9:29.02
 Luk9:29	Luk9:29.t3	word	He	G846	Luk9:29.06		
 Luk9:29	Luk9:29.t4	word	was	G4336	Luk9:29.05		
 Luk9:29	Luk9:29.t5	word	praying,	G4336	Luk9:29.05		
-Luk9:29	Luk9:29.t6	word	the	G3588			Luk9:29.04+Luk9:29.07+Luk9:29.09+Luk9:29.14
+Luk9:29	Luk9:29.t6	word	the	G3588	Luk9:29.07		
 Luk9:29	Luk9:29.t7	word	appearance	G1491	Luk9:29.08		
 Luk9:29	Luk9:29.t8	word	of	G3588	Luk9:29.09		
 Luk9:29	Luk9:29.t9	word	His	G846	Luk9:29.11		
@@ -737,7 +737,7 @@ Luk9:32	Luk9:32.t16	word	saw	G3708	Luk9:32.13
 Luk9:32	Luk9:32.t17	word	[Jesus’]	G846	None		
 Luk9:32	Luk9:32.t18	word	glory	G1391	Luk9:32.15		
 Luk9:32	Luk9:32.t19	word	and	G2532	Luk9:32.17		
-Luk9:32	Luk9:32.t20	word	the	G3588			Luk9:32.01+Luk9:32.05+Luk9:32.14+Luk9:32.18+Luk9:32.21
+Luk9:32	Luk9:32.t20	word	the	G3588	Luk9:32.18		
 Luk9:32	Luk9:32.t21	word	two	G1417	Luk9:32.19		
 Luk9:32	Luk9:32.t22	word	men	G435	Luk9:32.20		
 Luk9:32	Luk9:32.t23	word	standing	G4921	Luk9:32.22		
@@ -806,14 +806,14 @@ Luk9:34	Luk9:34.t15	word	afraid	G5399	Luk9:34.10
 Luk9:34	Luk9:34.t16	word	as	G1722	Luk9:34.12		
 Luk9:34	Luk9:34.t17	word	they	G846	Luk9:34.10		
 Luk9:34	Luk9:34.t18	word	entered	G1525	Luk9:34.14		
-Luk9:34	Luk9:34.t19	word	the	G3588			Luk9:34.13+Luk9:34.17
+Luk9:34	Luk9:34.t19	word	the	G3588	Luk9:34.17		
 Luk9:34	Luk9:34.t20	word	cloud.	G3507	Luk9:34.18		
 Luk9:35	Luk9:35.t1	word	And	G2532	Luk9:35.01		
 Luk9:35	Luk9:35.t2	word	a	G5456			Luk9:35.05+Luk9:35.10+Luk9:35.13
 Luk9:35	Luk9:35.t3	word	voice	G5456	Luk9:35.02		
 Luk9:35	Luk9:35.t4	word	came	G1096	Luk9:35.03		
 Luk9:35	Luk9:35.t5	word	from	G1537	Luk9:35.04		
-Luk9:35	Luk9:35.t6	word	the	G3588			Luk9:35.05+Luk9:35.10+Luk9:35.13
+Luk9:35	Luk9:35.t6	word	the	G3588	Luk9:35.05		
 Luk9:35	Luk9:35.t7	word	cloud,	G3507	Luk9:35.06		
 Luk9:35	Luk9:35.t8	word	saying,	G3004	Luk9:35.07		
 Luk9:35	Luk9:35.t9	word	“This	G3778	Luk9:35.08		
@@ -830,7 +830,7 @@ Luk9:35	Luk9:35.t19	word	to	G846	Luk9:35.15
 Luk9:35	Luk9:35.t20	word	Him!”	G846	Luk9:35.15		
 Luk9:36	Luk9:36.t1	Paragraph Start					
 Luk9:36	Luk9:36.t2	word	After	G2532	Luk9:36.01		
-Luk9:36	Luk9:36.t3	word	the	G3588			Luk9:36.03+Luk9:36.05+Luk9:36.08+Luk9:36.19
+Luk9:36	Luk9:36.t3	word	the	G3588	Luk9:36.05		
 Luk9:36	Luk9:36.t4	word	voice	G5456	Luk9:36.06		
 Luk9:36	Luk9:36.t5	word	had	G1096	Luk9:36.04		
 Luk9:36	Luk9:36.t6	word	spoken,	G1096	Luk9:36.04		
@@ -862,7 +862,7 @@ Luk9:36	Luk9:36.t31	word	seen.	G3708	Luk9:36.23
 Luk9:37	Luk9:37.t1	Heading	The Boy with an Evil Spirit				
 Luk9:37	Luk9:37.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../matthew/17.htm#14|>Matthew 17:14–18</a>; <a href =|../mark/9.htm#14|>Mark 9:14–29</a>)</span>				
 Luk9:37	Luk9:37.t3	Paragraph Start					
-Luk9:37	Luk9:37.t4	word	The	G3588			Luk9:37.04+Luk9:37.10
+Luk9:37	Luk9:37.t4	word	The	G3588	Luk9:37.04		
 Luk9:37	Luk9:37.t5	word	next	G1836	Luk9:37.05		
 Luk9:37	Luk9:37.t6	word	day,	G2250	Luk9:37.06		
 Luk9:37	Luk9:37.t7	word	when	G846	Luk9:37.07		
@@ -870,7 +870,7 @@ Luk9:37	Luk9:37.t8	word	they	G2718	Luk9:37.07
 Luk9:37	Luk9:37.t9	word	came	G2718	Luk9:37.07		
 Luk9:37	Luk9:37.t10	word	down	G2718	Luk9:37.07		
 Luk9:37	Luk9:37.t11	word	from	G575	Luk9:37.09		
-Luk9:37	Luk9:37.t12	word	the	G3588			Luk9:37.04+Luk9:37.10
+Luk9:37	Luk9:37.t12	word	the	G3588	Luk9:37.10		
 Luk9:37	Luk9:37.t13	word	mountain,	G3735	Luk9:37.11		
 Luk9:37	Luk9:37.t14	word	[Jesus]	G846	None		
 Luk9:37	Luk9:37.t15	word	was	G4876	Luk9:37.12		
@@ -883,7 +883,7 @@ Luk9:38	Luk9:38.t1	word	Suddenly	G2532	Luk9:38.01
 Luk9:38	Luk9:38.t2	word	a	G435			Luk9:38.05+Luk9:38.14
 Luk9:38	Luk9:38.t3	word	man	G435	Luk9:38.03		
 Luk9:38	Luk9:38.t4	word	in	G575	Luk9:38.04		
-Luk9:38	Luk9:38.t5	word	the	G3588			Luk9:38.05+Luk9:38.14
+Luk9:38	Luk9:38.t5	word	the	G3588	Luk9:38.05		
 Luk9:38	Luk9:38.t6	word	crowd	G3793	Luk9:38.06		
 Luk9:38	Luk9:38.t7	word	cried	G994	Luk9:38.07		
 Luk9:38	Luk9:38.t8	word	out,	G994	Luk9:38.07		
@@ -978,7 +978,7 @@ Luk9:42	Luk9:42.t4	word	[the	G846	None
 Luk9:42	Luk9:42.t5	word	boy]	G846	None		
 Luk9:42	Luk9:42.t6	word	was	G4334	Luk9:42.03		
 Luk9:42	Luk9:42.t7	word	approaching,	G4334	Luk9:42.03		
-Luk9:42	Luk9:42.t8	word	the	G3588			Luk9:42.07+Luk9:42.13+Luk9:42.15+Luk9:42.17+Luk9:42.21+Luk9:42.26
+Luk9:42	Luk9:42.t8	word	the	G3588	Luk9:42.07		
 Luk9:42	Luk9:42.t9	word	demon	G1140	Luk9:42.08		
 Luk9:42	Luk9:42.t10	word	slammed	G4486	Luk9:42.05		
 Luk9:42	Luk9:42.t11	word	him	G4486	Luk9:42.05		
@@ -991,11 +991,11 @@ Luk9:42	Luk9:42.t17	word	convulsion.	G4952	Luk9:42.10
 Luk9:42	Luk9:42.t18	word	But	G1161	Luk9:42.12		
 Luk9:42	Luk9:42.t19	word	Jesus	G2424	Luk9:42.14		
 Luk9:42	Luk9:42.t20	word	rebuked	G2008	Luk9:42.11		
-Luk9:42	Luk9:42.t21	word	the	G3588			Luk9:42.07+Luk9:42.13+Luk9:42.15+Luk9:42.17+Luk9:42.21+Luk9:42.26
+Luk9:42	Luk9:42.t21	word	the	G3588	Luk9:42.17		
 Luk9:42	Luk9:42.t22	word	unclean	G169	Luk9:42.18		
 Luk9:42	Luk9:42.t23	word	spirit,	G4151	Luk9:42.16		
 Luk9:42	Luk9:42.t24	word	healed	G2390	Luk9:42.20		
-Luk9:42	Luk9:42.t25	word	the	G3588			Luk9:42.07+Luk9:42.13+Luk9:42.15+Luk9:42.17+Luk9:42.21+Luk9:42.26
+Luk9:42	Luk9:42.t25	word	the	G3588	Luk9:42.21		
 Luk9:42	Luk9:42.t26	word	boy,	G3816	Luk9:42.22		
 Luk9:42	Luk9:42.t27	word	and	G2532	Luk9:42.23		
 Luk9:42	Luk9:42.t28	word	gave	G591	Luk9:42.24		
@@ -1013,7 +1013,7 @@ Luk9:43	Luk9:43.t6	word	were	G1605	Luk9:43.01
 Luk9:43	Luk9:43.t7	word	all	G1605	Luk9:43.01		
 Luk9:43	Luk9:43.t8	word	astonished	G1605	Luk9:43.01		
 Luk9:43	Luk9:43.t9	word	at	G1909	Luk9:43.04		
-Luk9:43	Luk9:43.t10	word	the	G3588			Luk9:43.05+Luk9:43.07+Luk9:43.16+Luk9:43.20
+Luk9:43	Luk9:43.t10	word	the	G3588	Luk9:43.05		
 Luk9:43	Luk9:43.t11	word	greatness	G3168	Luk9:43.06		
 Luk9:43	Luk9:43.t12	word	of	G2316	Luk9:43.08		
 Luk9:43	Luk9:43.t13	word	God.	G2316	Luk9:43.08		
@@ -1106,7 +1106,7 @@ Luk9:46	Luk9:46.t19	word	greatest.	G3173	Luk9:46.10
 Luk9:47	Luk9:47.t1	word	But	G1161	Luk9:47.02		
 Luk9:47	Luk9:47.t2	word	Jesus,	G2424	Luk9:47.03		
 Luk9:47	Luk9:47.t3	word	knowing	G1492	Luk9:47.04		
-Luk9:47	Luk9:47.t4	word	the	G3588			Luk9:47.01+Luk9:47.05+Luk9:47.07
+Luk9:47	Luk9:47.t4	word	the	G3588	Luk9:47.05		
 Luk9:47	Luk9:47.t5	word	thoughts	G1261	Luk9:47.06		
 Luk9:47	Luk9:47.t6	word	of	G3588	Luk9:47.07		
 Luk9:47	Luk9:47.t7	word	their	G846	Luk9:47.09		
@@ -1139,7 +1139,7 @@ Luk9:48	Luk9:48.t18	word	whoever	G3739	Luk9:48.17
 Luk9:48	Luk9:48.t19	word	welcomes	G1209	Luk9:48.20		
 Luk9:48	Luk9:48.t20	word	Me	G1473	Luk9:48.19		
 Luk9:48	Luk9:48.t21	word	welcomes	G1209	Luk9:48.21		
-Luk9:48	Luk9:48.t22	word	the	G3588			Luk9:48.08+Luk9:48.11+Luk9:48.22+Luk9:48.25
+Luk9:48	Luk9:48.t22	word	the	G3588	Luk9:48.22		
 Luk9:48	Luk9:48.t23	word	[One	G3588	None		
 Luk9:48	Luk9:48.t24	word	who]	G3588	None		
 Luk9:48	Luk9:48.t25	word	sent	G649	Luk9:48.23		
@@ -1205,7 +1205,7 @@ Luk9:50	Luk9:50.t19	End Text	</span>
 Luk9:51	Luk9:51.t1	Heading	The Samaritans Reject Jesus				
 Luk9:51	Luk9:51.t2	Paragraph Start					
 Luk9:51	Luk9:51.t3	word	As	G1722	Luk9:51.03		
-Luk9:51	Luk9:51.t4	word	the	G3588			Luk9:51.04+Luk9:51.06+Luk9:51.08+Luk9:51.13+Luk9:51.17
+Luk9:51	Luk9:51.t4	word	the	G3588	Luk9:51.06		
 Luk9:51	Luk9:51.t5	word	day	G2250	Luk9:51.07		
 Luk9:51	Luk9:51.t6	word	of	G3588	Luk9:51.08		
 Luk9:51	Luk9:51.t7	word	His	G846	Luk9:51.10		
@@ -1251,7 +1251,7 @@ Luk9:53	Luk9:53.t13	word	for	G1519	Luk9:53.11
 Luk9:53	Luk9:53.t14	word	Jerusalem.	G2419	Luk9:53.12		
 Luk9:54	Luk9:54.t1	Paragraph Start					
 Luk9:54	Luk9:54.t2	word	When	G1161	Luk9:54.02		
-Luk9:54	Luk9:54.t3	word	the	G3588			Luk9:54.03+Luk9:54.16
+Luk9:54	Luk9:54.t3	word	the	G3588	Luk9:54.03		
 Luk9:54	Luk9:54.t4	word	disciples	G3101	Luk9:54.04		
 Luk9:54	Luk9:54.t5	word	James	G2385	Luk9:54.06		
 Luk9:54	Luk9:54.t6	word	and	G2532	Luk9:54.07		
@@ -1301,7 +1301,7 @@ Luk9:57	Luk9:57.t5	word	they	G846	Luk9:57.05
 Luk9:57	Luk9:57.t6	word	were	G4198	Luk9:57.04		
 Luk9:57	Luk9:57.t7	word	walking	G4198	Luk9:57.04		
 Luk9:57	Luk9:57.t8	word	along	G1722	Luk9:57.06		
-Luk9:57	Luk9:57.t9	word	the	G3588			Luk9:57.07
+Luk9:57	Luk9:57.t9	word	the	G3588	Luk9:57.07		
 Luk9:57	Luk9:57.t10	word	road,	G3598	Luk9:57.08		
 Luk9:57	Luk9:57.t11	word	someone	G5100	Luk9:57.10		
 Luk9:57	Luk9:57.t12	word	said	G2036	Luk9:57.09		
@@ -1324,7 +1324,7 @@ Luk9:58	Luk9:58.t7	word	dens	G5454	Luk9:58.08
 Luk9:58	Luk9:58.t8	word	and	G2532	Luk9:58.10		
 Luk9:58	Luk9:58.t9	word	birds	G4071	Luk9:58.12		
 Luk9:58	Luk9:58.t10	word	of	G3588	Luk9:58.13		
-Luk9:58	Luk9:58.t11	word	the	G3588			Luk9:58.04+Luk9:58.06+Luk9:58.11+Luk9:58.13+Luk9:58.16+Luk9:58.19+Luk9:58.24
+Luk9:58	Luk9:58.t11	word	the	G3588	Luk9:58.13		
 Luk9:58	Luk9:58.t12	word	air	G3772	Luk9:58.14		
 Luk9:58	Luk9:58.t13	word	[have]	G2682	None		
 Luk9:58	Luk9:58.t14	word	nests,	G2682	Luk9:58.15		
@@ -1372,7 +1372,7 @@ Luk9:60	Luk9:60.t4	word	told	G2036	Luk9:60.01
 Luk9:60	Luk9:60.t5	word	him,	G846	Luk9:60.03		
 Luk9:60	Luk9:60.t6	Paragraph Start					
 Luk9:60	Luk9:60.t7	word	“Let	G863	Luk9:60.06		
-Luk9:60	Luk9:60.t8	word	the	G3588			Luk9:60.04+Luk9:60.07+Luk9:60.10+Luk9:60.17+Luk9:60.19
+Luk9:60	Luk9:60.t8	word	the	G3588	Luk9:60.07		
 Luk9:60	Luk9:60.t9	word	dead	G3498	Luk9:60.08		
 Luk9:60	Luk9:60.t10	word	bury	G2290	Luk9:60.09		
 Luk9:60	Luk9:60.t11	word	their	G1438	Luk9:60.11		
@@ -1383,7 +1383,7 @@ Luk9:60	Luk9:60.t15	word	however,	G1161	Luk9:60.14
 Luk9:60	Luk9:60.t16	word	go	G565	Luk9:60.15		
 Luk9:60	Luk9:60.t17	word	[and]	G1229	None		
 Luk9:60	Luk9:60.t18	word	proclaim	G1229	Luk9:60.16		
-Luk9:60	Luk9:60.t19	word	the	G3588			Luk9:60.04+Luk9:60.07+Luk9:60.10+Luk9:60.17+Luk9:60.19
+Luk9:60	Luk9:60.t19	word	the	G3588	Luk9:60.17		
 Luk9:60	Luk9:60.t20	word	kingdom	G932	Luk9:60.18		
 Luk9:60	Luk9:60.t21	word	of	G2316	Luk9:60.20		
 Luk9:60	Luk9:60.t22	word	God.”	G2316	Luk9:60.20		
@@ -1427,7 +1427,7 @@ Luk9:62	Luk9:62.t18	word	back	G3694	Luk9:62.18
 Luk9:62	Luk9:62.t19	word	is	G1510	Luk9:62.20		
 Luk9:62	Luk9:62.t20	word	fit	G2111	Luk9:62.19		
 Luk9:62	Luk9:62.t21	word	for	G3588	Luk9:62.21		
-Luk9:62	Luk9:62.t22	word	the	G3588			Luk9:62.05+Luk9:62.09+Luk9:62.17+Luk9:62.22+Luk9:62.24
+Luk9:62	Luk9:62.t22	word	the	G3588	Luk9:62.22		
 Luk9:62	Luk9:62.t23	word	kingdom	G932	Luk9:62.23		
 Luk9:62	Luk9:62.t24	word	of	G2316	Luk9:62.25		
 Luk9:62	Luk9:62.t25	word	God.”	G2316	Luk9:62.25		

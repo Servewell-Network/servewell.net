@@ -9,7 +9,7 @@ Jhn5:1	Jhn5:1.t7	word	was	G1510	Jhn5:1.03
 Jhn5:1	Jhn5:1.t8	word	a	G1859			Jhn5:1.04+Jhn5:1.06+Jhn5:1.10
 Jhn5:1	Jhn5:1.t9	word	feast	G1859	Jhn5:1.05		
 Jhn5:1	Jhn5:1.t10	word	of	G3588	Jhn5:1.06		
-Jhn5:1	Jhn5:1.t11	word	the	G3588			Jhn5:1.04+Jhn5:1.06+Jhn5:1.10
+Jhn5:1	Jhn5:1.t11	word	the	G3588	Jhn5:1.06		
 Jhn5:1	Jhn5:1.t12	word	Jews,	G2453	Jhn5:1.07		
 Jhn5:1	Jhn5:1.t13	word	and	G2532	Jhn5:1.08		
 Jhn5:1	Jhn5:1.t14	word	Jesus	G2424	Jhn5:1.11		
@@ -24,7 +24,7 @@ Jhn5:2	Jhn5:2.t4	word	is	G1510	Jhn5:2.01
 Jhn5:2	Jhn5:2.t5	word	in	G1722	Jhn5:2.03		
 Jhn5:2	Jhn5:2.t6	word	Jerusalem	G2414	Jhn5:2.05		
 Jhn5:2	Jhn5:2.t7	word	near	G1909	Jhn5:2.06		
-Jhn5:2	Jhn5:2.t8	word	the	G3588			Jhn5:2.04+Jhn5:2.07+Jhn5:2.10
+Jhn5:2	Jhn5:2.t8	word	the	G3588	Jhn5:2.07		
 Jhn5:2	Jhn5:2.t9	word	Sheep	G4262	Jhn5:2.08		
 Jhn5:2	Jhn5:2.t10	word	Gate	G4262	Jhn5:2.08		
 Jhn5:2	Jhn5:2.t11	word	a	G2861			Jhn5:2.04+Jhn5:2.07+Jhn5:2.10
@@ -50,7 +50,7 @@ Jhn5:3	Jhn5:3.t6	word	a	G4128			Jhn5:3.06+Jhn5:3.12+Jhn5:3.13
 Jhn5:3	Jhn5:3.t7	word	great	G4128	Jhn5:3.04		
 Jhn5:3	Jhn5:3.t8	word	number	G4128	Jhn5:3.04		
 Jhn5:3	Jhn5:3.t9	word	of	G3588	Jhn5:3.13		
-Jhn5:3	Jhn5:3.t10	word	the	G3588			Jhn5:3.06+Jhn5:3.12+Jhn5:3.13
+Jhn5:3	Jhn5:3.t10	word	the	G3588	Jhn5:3.06		
 Jhn5:3	Jhn5:3.t11	word	sick,	G770	Jhn5:3.07		
 Jhn5:3	Jhn5:3.t12	word	[the]	G5185	None		
 Jhn5:3	Jhn5:3.t13	word	blind,	G5185	Jhn5:3.08		
@@ -102,7 +102,7 @@ Jhn5:6	Jhn5:6.t28	word	well?”	G5199	Jhn5:6.16
 Jhn5:6	Jhn5:6.t29	End Text	</span>				
 Jhn5:7	Jhn5:7.t1	Paragraph Start					
 Jhn5:7	Jhn5:7.t2	word	“Sir,”	G2962	Jhn5:7.05		
-Jhn5:7	Jhn5:7.t3	word	the	G3588			Jhn5:7.03+Jhn5:7.12+Jhn5:7.17
+Jhn5:7	Jhn5:7.t3	word	the	G3588	Jhn5:7.03		
 Jhn5:7	Jhn5:7.t4	word	invalid	G770	Jhn5:7.04		
 Jhn5:7	Jhn5:7.t5	word	replied,	G611	Jhn5:7.01		
 Jhn5:7	Jhn5:7.t6	word	“I	G2192	Jhn5:7.08		
@@ -113,10 +113,10 @@ Jhn5:7	Jhn5:7.t10	word	to	G906	Jhn5:7.14
 Jhn5:7	Jhn5:7.t11	word	help	G906	Jhn5:7.14		
 Jhn5:7	Jhn5:7.t12	word	me	G1473	Jhn5:7.26		
 Jhn5:7	Jhn5:7.t13	word	into	G1519	Jhn5:7.16		
-Jhn5:7	Jhn5:7.t14	word	the	G3588			Jhn5:7.03+Jhn5:7.12+Jhn5:7.17
+Jhn5:7	Jhn5:7.t14	word	the	G3588	Jhn5:7.17		
 Jhn5:7	Jhn5:7.t15	word	pool	G2861	Jhn5:7.18		
 Jhn5:7	Jhn5:7.t16	word	when	G3752	Jhn5:7.10		
-Jhn5:7	Jhn5:7.t17	word	the	G3588			Jhn5:7.03+Jhn5:7.12+Jhn5:7.17
+Jhn5:7	Jhn5:7.t17	word	the	G3588	Jhn5:7.12		
 Jhn5:7	Jhn5:7.t18	word	water	G5204	Jhn5:7.13		
 Jhn5:7	Jhn5:7.t19	word	is	G5015	Jhn5:7.11		
 Jhn5:7	Jhn5:7.t20	word	stirred.	G5015	Jhn5:7.11		
@@ -149,7 +149,7 @@ Jhn5:8	Jhn5:8.t14	word	walk.”	G4043	Jhn5:8.11
 Jhn5:8	Jhn5:8.t15	End Text	</span>				
 Jhn5:9	Jhn5:9.t1	Paragraph Start					
 Jhn5:9	Jhn5:9.t2	word	Immediately	G2112	Jhn5:9.02		
-Jhn5:9	Jhn5:9.t3	word	the	G3588			Jhn5:9.05+Jhn5:9.09+Jhn5:9.19
+Jhn5:9	Jhn5:9.t3	word	the	G3588	Jhn5:9.05		
 Jhn5:9	Jhn5:9.t4	word	man	G444	Jhn5:9.06		
 Jhn5:9	Jhn5:9.t5	word	was	G1096	Jhn5:9.03		
 Jhn5:9	Jhn5:9.t6	word	made	G1096	Jhn5:9.03		
@@ -173,11 +173,11 @@ Jhn5:9	Jhn5:9.t23	word	the	G3588			Jhn5:9.05+Jhn5:9.09+Jhn5:9.19
 Jhn5:9	Jhn5:9.t24	word	Sabbath	G4521	Jhn5:9.16		
 Jhn5:9	Jhn5:9.t25	word	day,	G2250	Jhn5:9.20		
 Jhn5:10	Jhn5:10.t1	word	so	G3767	Jhn5:10.02		
-Jhn5:10	Jhn5:10.t2	word	the	G3588			Jhn5:10.03+Jhn5:10.05+Jhn5:10.14
+Jhn5:10	Jhn5:10.t2	word	the	G3588	Jhn5:10.03		
 Jhn5:10	Jhn5:10.t3	word	Jews	G2453	Jhn5:10.04		
 Jhn5:10	Jhn5:10.t4	word	said	G2036			
 Jhn5:10	Jhn5:10.t5	word	to	G3588	Jhn5:10.13		
-Jhn5:10	Jhn5:10.t6	word	the	G3588			Jhn5:10.03+Jhn5:10.05+Jhn5:10.14
+Jhn5:10	Jhn5:10.t6	word	the	G3588	Jhn5:10.05		
 Jhn5:10	Jhn5:10.t7	word	[man]	G3588	None		
 Jhn5:10	Jhn5:10.t8	word	who	G2323	Jhn5:10.06		
 Jhn5:10	Jhn5:10.t9	word	had	G2323	Jhn5:10.06		
@@ -200,7 +200,7 @@ Jhn5:11	Jhn5:11.t1	Paragraph Start
 Jhn5:11	Jhn5:11.t2	word	But	G1161	Jhn5:11.02		
 Jhn5:11	Jhn5:11.t3	word	he	G611	Jhn5:11.03		
 Jhn5:11	Jhn5:11.t4	word	answered,	G611	Jhn5:11.03		
-Jhn5:11	Jhn5:11.t5	word	“The	G3588			Jhn5:11.01+Jhn5:11.05+Jhn5:11.13
+Jhn5:11	Jhn5:11.t5	word	“The	G3588	Jhn5:11.05		
 Jhn5:11	Jhn5:11.t6	word	[man	G3588	None		
 Jhn5:11	Jhn5:11.t7	word	who]	G3588	None		
 Jhn5:11	Jhn5:11.t8	word	made	G4160	Jhn5:11.06		
@@ -262,7 +262,7 @@ Jhn5:14	Jhn5:14.t4	word	found	G2147	Jhn5:14.03
 Jhn5:14	Jhn5:14.t5	word	[the	G846	None		
 Jhn5:14	Jhn5:14.t6	word	man]	G846	None		
 Jhn5:14	Jhn5:14.t7	word	at	G1722	Jhn5:14.07		
-Jhn5:14	Jhn5:14.t8	word	the	G3588			Jhn5:14.05+Jhn5:14.08
+Jhn5:14	Jhn5:14.t8	word	the	G3588	Jhn5:14.08		
 Jhn5:14	Jhn5:14.t9	word	temple	G2411	Jhn5:14.09		
 Jhn5:14	Jhn5:14.t10	word	and	G2532	Jhn5:14.10		
 Jhn5:14	Jhn5:14.t11	word	said	G2036	Jhn5:14.11		
@@ -287,13 +287,13 @@ Jhn5:14	Jhn5:14.t29	word	you.”	G4771	Jhn5:14.21
 Jhn5:14	Jhn5:14.t30	End Text	</span>				
 Jhn5:15	Jhn5:15.t1	Paragraph Start					
 Jhn5:15	Jhn5:15.t2	word	[And]	G3588	None		
-Jhn5:15	Jhn5:15.t3	word	the	G3588			Jhn5:15.02+Jhn5:15.06+Jhn5:15.11
+Jhn5:15	Jhn5:15.t3	word	the	G3588	Jhn5:15.02		
 Jhn5:15	Jhn5:15.t4	word	man	G444	Jhn5:15.03		
 Jhn5:15	Jhn5:15.t5	word	went	G565	Jhn5:15.01		
 Jhn5:15	Jhn5:15.t6	word	away	G565	Jhn5:15.01		
 Jhn5:15	Jhn5:15.t7	word	and	G2532	Jhn5:15.04		
 Jhn5:15	Jhn5:15.t8	word	told	G312	Jhn5:15.05		
-Jhn5:15	Jhn5:15.t9	word	the	G3588			Jhn5:15.02+Jhn5:15.06+Jhn5:15.11
+Jhn5:15	Jhn5:15.t9	word	the	G3588	Jhn5:15.06		
 Jhn5:15	Jhn5:15.t10	word	Jews	G2453	Jhn5:15.07		
 Jhn5:15	Jhn5:15.t11	word	that	G3754	Jhn5:15.08		
 Jhn5:15	Jhn5:15.t12	word	it	G1510	Jhn5:15.10		
@@ -316,7 +316,7 @@ Jhn5:16	Jhn5:16.t9	word	things	G3778	Jhn5:16.14
 Jhn5:16	Jhn5:16.t10	word	on	G1722	Jhn5:16.16		
 Jhn5:16	Jhn5:16.t11	word	[the]	G4521	None		
 Jhn5:16	Jhn5:16.t12	word	Sabbath,	G4521	Jhn5:16.17		
-Jhn5:16	Jhn5:16.t13	word	the	G3588			Jhn5:16.05+Jhn5:16.07
+Jhn5:16	Jhn5:16.t13	word	the	G3588	Jhn5:16.05		
 Jhn5:16	Jhn5:16.t14	word	Jews	G2453	Jhn5:16.06		
 Jhn5:16	Jhn5:16.t15	word	began	G1377	Jhn5:16.04		
 Jhn5:16	Jhn5:16.t16	word	to	G1377	Jhn5:16.04		
@@ -347,7 +347,7 @@ Jhn5:18	Jhn5:18.t1	Paragraph Start
 Jhn5:18	Jhn5:18.t2	word	Because	G1223	Jhn5:18.01		
 Jhn5:18	Jhn5:18.t3	word	of	G1223	Jhn5:18.01		
 Jhn5:18	Jhn5:18.t4	word	this,	G3778	Jhn5:18.02		
-Jhn5:18	Jhn5:18.t5	word	the	G3588			Jhn5:18.07+Jhn5:18.14+Jhn5:18.21+Jhn5:18.26
+Jhn5:18	Jhn5:18.t5	word	the	G3588	Jhn5:18.07		
 Jhn5:18	Jhn5:18.t6	word	Jews	G2453	Jhn5:18.08		
 Jhn5:18	Jhn5:18.t7	word	tried	G2212	Jhn5:18.05		
 Jhn5:18	Jhn5:18.t8	word	all	G3123	Jhn5:18.04		
@@ -361,7 +361,7 @@ Jhn5:18	Jhn5:18.t15	word	only	G3440	Jhn5:18.12
 Jhn5:18	Jhn5:18.t16	word	was	G3089	Jhn5:18.13		
 Jhn5:18	Jhn5:18.t17	word	He	G3089	Jhn5:18.13		
 Jhn5:18	Jhn5:18.t18	word	breaking	G3089	Jhn5:18.13		
-Jhn5:18	Jhn5:18.t19	word	the	G3588			Jhn5:18.07+Jhn5:18.14+Jhn5:18.21+Jhn5:18.26
+Jhn5:18	Jhn5:18.t19	word	the	G3588	Jhn5:18.14		
 Jhn5:18	Jhn5:18.t20	word	Sabbath,	G4521	Jhn5:18.15		
 Jhn5:18	Jhn5:18.t21	word	but	G235	Jhn5:18.16		
 Jhn5:18	Jhn5:18.t22	word	He	G2036	Jhn5:18.20		
@@ -387,7 +387,7 @@ Jhn5:19	Jhn5:19.t7	word	truly,	G281	Jhn5:19.08
 Jhn5:19	Jhn5:19.t8	word	I	G3004	Jhn5:19.10		
 Jhn5:19	Jhn5:19.t9	word	tell	G3004	Jhn5:19.10		
 Jhn5:19	Jhn5:19.t10	word	you,	G4771	Jhn5:19.11		
-Jhn5:19	Jhn5:19.t11	word	the	G3588			Jhn5:19.03+Jhn5:19.14+Jhn5:19.24+Jhn5:19.34
+Jhn5:19	Jhn5:19.t11	word	the	G3588	Jhn5:19.14		
 Jhn5:19	Jhn5:19.t12	word	Son	G5207	Jhn5:19.15		
 Jhn5:19	Jhn5:19.t13	word	can	G1410	Jhn5:19.13		
 Jhn5:19	Jhn5:19.t14	word	do	G4160	Jhn5:19.16		
@@ -397,7 +397,7 @@ Jhn5:19	Jhn5:19.t17	word	Himself,	G1438	Jhn5:19.18
 Jhn5:19	Jhn5:19.t18	word	unless	G1437	Jhn5:19.21		
 Jhn5:19	Jhn5:19.t19	word	He	G991	Jhn5:19.30		
 Jhn5:19	Jhn5:19.t20	word	sees	G991	Jhn5:19.23		
-Jhn5:19	Jhn5:19.t21	word	the	G3588			Jhn5:19.03+Jhn5:19.14+Jhn5:19.24+Jhn5:19.34
+Jhn5:19	Jhn5:19.t21	word	the	G3588	Jhn5:19.24		
 Jhn5:19	Jhn5:19.t22	word	Father	G3962	Jhn5:19.25		
 Jhn5:19	Jhn5:19.t23	word	doing	G4160	Jhn5:19.26		
 Jhn5:19	Jhn5:19.t24	word	[it].	G5100	None		
@@ -406,14 +406,14 @@ Jhn5:19	Jhn5:19.t26	word	whatever	G3739	Jhn5:19.27
 Jhn5:19	Jhn5:19.t27	word	[the	G1565	None		
 Jhn5:19	Jhn5:19.t28	word	Father]	G1565	None		
 Jhn5:19	Jhn5:19.t29	word	does,	G4160	Jhn5:19.37		
-Jhn5:19	Jhn5:19.t30	word	the	G3588			Jhn5:19.03+Jhn5:19.14+Jhn5:19.24+Jhn5:19.34
+Jhn5:19	Jhn5:19.t30	word	the	G3588	Jhn5:19.34		
 Jhn5:19	Jhn5:19.t31	word	Son	G5207	Jhn5:19.35		
 Jhn5:19	Jhn5:19.t32	word	also	G2532	Jhn5:19.33		
 Jhn5:19	Jhn5:19.t33	word	does.	G4160	Jhn5:19.37		
 Jhn5:20	Jhn5:20.t1	word	The	G3588			Jhn5:20.01+Jhn5:20.05
 Jhn5:20	Jhn5:20.t2	word	Father	G3962	Jhn5:20.03		
 Jhn5:20	Jhn5:20.t3	word	loves	G5368	Jhn5:20.04		
-Jhn5:20	Jhn5:20.t4	word	the	G3588			Jhn5:20.01+Jhn5:20.05
+Jhn5:20	Jhn5:20.t4	word	the	G3588	Jhn5:20.05		
 Jhn5:20	Jhn5:20.t5	word	Son	G5207	Jhn5:20.06		
 Jhn5:20	Jhn5:20.t6	word	and	G2532	Jhn5:20.07		
 Jhn5:20	Jhn5:20.t7	word	shows	G1166	Jhn5:20.09		
@@ -437,10 +437,10 @@ Jhn5:20	Jhn5:20.t24	word	these.	G3778	Jhn5:20.16
 Jhn5:21	Jhn5:21.t1	word	For	G1063	Jhn5:21.02		
 Jhn5:21	Jhn5:21.t2	word	just	G5618	Jhn5:21.01		
 Jhn5:21	Jhn5:21.t3	word	as	G5618	Jhn5:21.01		
-Jhn5:21	Jhn5:21.t4	word	the	G3588			Jhn5:21.03+Jhn5:21.06+Jhn5:21.12
+Jhn5:21	Jhn5:21.t4	word	the	G3588	Jhn5:21.03		
 Jhn5:21	Jhn5:21.t5	word	Father	G3962	Jhn5:21.04		
 Jhn5:21	Jhn5:21.t6	word	raises	G1453	Jhn5:21.05		
-Jhn5:21	Jhn5:21.t7	word	the	G3588			Jhn5:21.03+Jhn5:21.06+Jhn5:21.12
+Jhn5:21	Jhn5:21.t7	word	the	G3588	Jhn5:21.06		
 Jhn5:21	Jhn5:21.t8	word	dead	G3498	Jhn5:21.07		
 Jhn5:21	Jhn5:21.t9	word	and	G2532	Jhn5:21.08		
 Jhn5:21	Jhn5:21.t10	word	gives	G2227	Jhn5:21.09		
@@ -448,7 +448,7 @@ Jhn5:21	Jhn5:21.t11	word	[them]	G2227	None
 Jhn5:21	Jhn5:21.t12	word	life,	G2227	Jhn5:21.09		
 Jhn5:21	Jhn5:21.t13	word	so	G3779	Jhn5:21.10		
 Jhn5:21	Jhn5:21.t14	word	also	G2532	Jhn5:21.11		
-Jhn5:21	Jhn5:21.t15	word	the	G3588			Jhn5:21.03+Jhn5:21.06+Jhn5:21.12
+Jhn5:21	Jhn5:21.t15	word	the	G3588	Jhn5:21.12		
 Jhn5:21	Jhn5:21.t16	word	Son	G5207	Jhn5:21.13		
 Jhn5:21	Jhn5:21.t17	word	gives	G2227	Jhn5:21.16		
 Jhn5:21	Jhn5:21.t18	word	life	G2227	Jhn5:21.16		
@@ -459,7 +459,7 @@ Jhn5:21	Jhn5:21.t22	word	wishes.	G2309	Jhn5:21.15
 Jhn5:21	Jhn5:21.t23	End Text	</span>				
 Jhn5:22	Jhn5:22.t1	Paragraph Start					
 Jhn5:22	Jhn5:22.t2	word	Furthermore,	G1063	Jhn5:22.02		
-Jhn5:22	Jhn5:22.t3	word	the	G3588			Jhn5:22.03+Jhn5:22.08+Jhn5:22.12
+Jhn5:22	Jhn5:22.t3	word	the	G3588	Jhn5:22.03		
 Jhn5:22	Jhn5:22.t4	word	Father	G3962	Jhn5:22.04		
 Jhn5:22	Jhn5:22.t5	word	judges	G2919	Jhn5:22.05		
 Jhn5:22	Jhn5:22.t6	word	no	G3762	Jhn5:22.06		
@@ -470,31 +470,31 @@ Jhn5:22	Jhn5:22.t10	word	assigned	G1325	Jhn5:22.11
 Jhn5:22	Jhn5:22.t11	word	all	G3956	Jhn5:22.10		
 Jhn5:22	Jhn5:22.t12	word	judgment	G2920	Jhn5:22.09		
 Jhn5:22	Jhn5:22.t13	word	to	G3588	Jhn5:22.12		
-Jhn5:22	Jhn5:22.t14	word	the	G3588			Jhn5:22.03+Jhn5:22.08+Jhn5:22.12
+Jhn5:22	Jhn5:22.t14	word	the	G3588	Jhn5:22.12		
 Jhn5:22	Jhn5:22.t15	word	Son,	G5207	Jhn5:22.13		
 Jhn5:23	Jhn5:23.t1	word	so	G2443	Jhn5:23.01		
 Jhn5:23	Jhn5:23.t2	word	that	G2443	Jhn5:23.01		
 Jhn5:23	Jhn5:23.t3	word	all	G3956	Jhn5:23.02		
 Jhn5:23	Jhn5:23.t4	word	may	G5091	Jhn5:23.03		
 Jhn5:23	Jhn5:23.t5	word	honor	G5091	Jhn5:23.03		
-Jhn5:23	Jhn5:23.t6	word	the	G3588			Jhn5:23.04+Jhn5:23.08+Jhn5:23.10+Jhn5:23.13+Jhn5:23.17+Jhn5:23.19
+Jhn5:23	Jhn5:23.t6	word	the	G3588	Jhn5:23.04		
 Jhn5:23	Jhn5:23.t7	word	Son	G5207	Jhn5:23.05		
 Jhn5:23	Jhn5:23.t8	word	just	G2531	Jhn5:23.06		
 Jhn5:23	Jhn5:23.t9	word	as	G2531	Jhn5:23.06		
 Jhn5:23	Jhn5:23.t10	word	they	G5091	Jhn5:23.07		
 Jhn5:23	Jhn5:23.t11	word	honor	G5091	Jhn5:23.07		
-Jhn5:23	Jhn5:23.t12	word	the	G3588			Jhn5:23.04+Jhn5:23.08+Jhn5:23.10+Jhn5:23.13+Jhn5:23.17+Jhn5:23.19
+Jhn5:23	Jhn5:23.t12	word	the	G3588	Jhn5:23.08		
 Jhn5:23	Jhn5:23.t13	word	Father.	G3962	Jhn5:23.09		
 Jhn5:23	Jhn5:23.t14	word	Whoever	G3588	Jhn5:23.10		
 Jhn5:23	Jhn5:23.t15	word	does	G5091	Jhn5:23.12		
 Jhn5:23	Jhn5:23.t16	word	not	G5091	Jhn5:23.12		
 Jhn5:23	Jhn5:23.t17	word	honor	G5091	Jhn5:23.12		
-Jhn5:23	Jhn5:23.t18	word	the	G3588			Jhn5:23.04+Jhn5:23.08+Jhn5:23.10+Jhn5:23.13+Jhn5:23.17+Jhn5:23.19
+Jhn5:23	Jhn5:23.t18	word	the	G3588	Jhn5:23.13		
 Jhn5:23	Jhn5:23.t19	word	Son	G5207	Jhn5:23.14		
 Jhn5:23	Jhn5:23.t20	word	does	G5091	Jhn5:23.16		
 Jhn5:23	Jhn5:23.t21	word	not	G5091	Jhn5:23.16		
 Jhn5:23	Jhn5:23.t22	word	honor	G5091	Jhn5:23.16		
-Jhn5:23	Jhn5:23.t23	word	the	G3588			Jhn5:23.04+Jhn5:23.08+Jhn5:23.10+Jhn5:23.13+Jhn5:23.17+Jhn5:23.19
+Jhn5:23	Jhn5:23.t23	word	the	G3588	Jhn5:23.17		
 Jhn5:23	Jhn5:23.t24	word	Father	G3962	Jhn5:23.18		
 Jhn5:23	Jhn5:23.t25	word	who	G3588	Jhn5:23.19		
 Jhn5:23	Jhn5:23.t26	word	sent	G3992	Jhn5:23.20		
@@ -548,14 +548,14 @@ Jhn5:25	Jhn5:25.t12	word	has	G1510	Jhn5:25.10
 Jhn5:25	Jhn5:25.t13	word	now	G3568	Jhn5:25.09		
 Jhn5:25	Jhn5:25.t14	word	[come]	G3568	None		
 Jhn5:25	Jhn5:25.t15	word	when	G3753	Jhn5:25.11		
-Jhn5:25	Jhn5:25.t16	word	the	G3588			Jhn5:25.12+Jhn5:25.15+Jhn5:25.17+Jhn5:25.19+Jhn5:25.22
+Jhn5:25	Jhn5:25.t16	word	the	G3588	Jhn5:25.12		
 Jhn5:25	Jhn5:25.t17	word	dead	G3498	Jhn5:25.13		
 Jhn5:25	Jhn5:25.t18	word	will	G191	Jhn5:25.14		
 Jhn5:25	Jhn5:25.t19	word	hear	G191	Jhn5:25.14		
-Jhn5:25	Jhn5:25.t20	word	the	G3588			Jhn5:25.12+Jhn5:25.15+Jhn5:25.17+Jhn5:25.19+Jhn5:25.22
+Jhn5:25	Jhn5:25.t20	word	the	G3588	Jhn5:25.15		
 Jhn5:25	Jhn5:25.t21	word	voice	G5456	Jhn5:25.16		
 Jhn5:25	Jhn5:25.t22	word	of	G3588	Jhn5:25.17		
-Jhn5:25	Jhn5:25.t23	word	the	G3588			Jhn5:25.12+Jhn5:25.15+Jhn5:25.17+Jhn5:25.19+Jhn5:25.22
+Jhn5:25	Jhn5:25.t23	word	the	G3588	Jhn5:25.17		
 Jhn5:25	Jhn5:25.t24	word	Son	G5207	Jhn5:25.18		
 Jhn5:25	Jhn5:25.t25	word	of	G2316	Jhn5:25.20		
 Jhn5:25	Jhn5:25.t26	word	God,	G2316	Jhn5:25.20		
@@ -567,7 +567,7 @@ Jhn5:25	Jhn5:25.t31	word	will	G2198	Jhn5:25.24
 Jhn5:25	Jhn5:25.t32	word	live.	G2198	Jhn5:25.24		
 Jhn5:26	Jhn5:26.t1	word	For	G1063	Jhn5:26.02		
 Jhn5:26	Jhn5:26.t2	word	as	G5618	Jhn5:26.01		
-Jhn5:26	Jhn5:26.t3	word	the	G3588			Jhn5:26.03+Jhn5:26.11
+Jhn5:26	Jhn5:26.t3	word	the	G3588	Jhn5:26.03		
 Jhn5:26	Jhn5:26.t4	word	Father	G3962	Jhn5:26.04		
 Jhn5:26	Jhn5:26.t5	word	has	G2192	Jhn5:26.05		
 Jhn5:26	Jhn5:26.t6	word	life	G2222	Jhn5:26.06		
@@ -578,7 +578,7 @@ Jhn5:26	Jhn5:26.t10	word	also	G2532	Jhn5:26.10
 Jhn5:26	Jhn5:26.t11	word	He	G1325	Jhn5:26.13		
 Jhn5:26	Jhn5:26.t12	word	has	G1325	Jhn5:26.13		
 Jhn5:26	Jhn5:26.t13	word	granted	G1325	Jhn5:26.13		
-Jhn5:26	Jhn5:26.t14	word	the	G3588			Jhn5:26.03+Jhn5:26.11
+Jhn5:26	Jhn5:26.t14	word	the	G3588	Jhn5:26.11		
 Jhn5:26	Jhn5:26.t15	word	Son	G5207	Jhn5:26.12		
 Jhn5:26	Jhn5:26.t16	word	to	G2192	Jhn5:26.15		
 Jhn5:26	Jhn5:26.t17	word	have	G2192	Jhn5:26.15		
@@ -676,7 +676,7 @@ Jhn5:30	Jhn5:30.t24	word	My	G1699	Jhn5:30.22
 Jhn5:30	Jhn5:30.t25	word	[own]	G3588	None		
 Jhn5:30	Jhn5:30.t26	word	will,	G2307	Jhn5:30.22		
 Jhn5:30	Jhn5:30.t27	word	but	G235	Jhn5:30.25		
-Jhn5:30	Jhn5:30.t28	word	the	G3588			Jhn5:30.12+Jhn5:30.14+Jhn5:30.21+Jhn5:30.23+Jhn5:30.26+Jhn5:30.28
+Jhn5:30	Jhn5:30.t28	word	the	G3588	Jhn5:30.26		
 Jhn5:30	Jhn5:30.t29	word	will	G2307	Jhn5:30.27		
 Jhn5:30	Jhn5:30.t30	word	of	G3588	Jhn5:30.26		
 Jhn5:30	Jhn5:30.t31	word	[Him	G3588	None		
@@ -723,7 +723,7 @@ Jhn5:33	Jhn5:33.t8	word	he	G3140	Jhn5:33.06
 Jhn5:33	Jhn5:33.t9	word	has	G3140	Jhn5:33.06		
 Jhn5:33	Jhn5:33.t10	word	testified	G3140	Jhn5:33.06		
 Jhn5:33	Jhn5:33.t11	word	to	G3588	Jhn5:33.07		
-Jhn5:33	Jhn5:33.t12	word	the	G3588			Jhn5:33.07
+Jhn5:33	Jhn5:33.t12	word	the	G3588	Jhn5:33.07		
 Jhn5:33	Jhn5:33.t13	word	truth.	G225	Jhn5:33.08		
 Jhn5:34	Jhn5:34.t1	word	[Even	G1161	None		
 Jhn5:34	Jhn5:34.t2	word	though]	G1161	None		
@@ -776,10 +776,10 @@ Jhn5:36	Jhn5:36.t8	word	that	G3588	Jhn5:36.07
 Jhn5:36	Jhn5:36.t9	word	of	G2491	Jhn5:36.08		
 Jhn5:36	Jhn5:36.t10	word	John.	G2491	Jhn5:36.08		
 Jhn5:36	Jhn5:36.t11	word	For	G1063	Jhn5:36.10		
-Jhn5:36	Jhn5:36.t12	word	the	G3588			Jhn5:36.04+Jhn5:36.07+Jhn5:36.09+Jhn5:36.15+Jhn5:36.21+Jhn5:36.30
+Jhn5:36	Jhn5:36.t12	word	the	G3588	Jhn5:36.21		
 Jhn5:36	Jhn5:36.t13	word	works	G2041	Jhn5:36.22		
 Jhn5:36	Jhn5:36.t14	word	that	G3739	Jhn5:36.12		
-Jhn5:36	Jhn5:36.t15	word	the	G3588			Jhn5:36.04+Jhn5:36.07+Jhn5:36.09+Jhn5:36.15+Jhn5:36.21+Jhn5:36.30
+Jhn5:36	Jhn5:36.t15	word	the	G3588	Jhn5:36.15		
 Jhn5:36	Jhn5:36.t16	word	Father	G3962	Jhn5:36.16		
 Jhn5:36	Jhn5:36.t17	word	has	G1325	Jhn5:36.33		
 Jhn5:36	Jhn5:36.t18	word	given	G1325	Jhn5:36.13		
@@ -796,7 +796,7 @@ Jhn5:36	Jhn5:36.t28	word	testify	G3140	Jhn5:36.26
 Jhn5:36	Jhn5:36.t29	word	about	G4012	Jhn5:36.27		
 Jhn5:36	Jhn5:36.t30	word	Me	G1473	Jhn5:36.28		
 Jhn5:36	Jhn5:36.t31	word	that	G3754	Jhn5:36.29		
-Jhn5:36	Jhn5:36.t32	word	the	G3588			Jhn5:36.04+Jhn5:36.07+Jhn5:36.09+Jhn5:36.15+Jhn5:36.21+Jhn5:36.30
+Jhn5:36	Jhn5:36.t32	word	the	G3588	Jhn5:36.30		
 Jhn5:36	Jhn5:36.t33	word	Father	G3962	Jhn5:36.31		
 Jhn5:36	Jhn5:36.t34	word	has	G649	Jhn5:36.33		
 Jhn5:36	Jhn5:36.t35	word	sent	G649	Jhn5:36.33		
@@ -844,7 +844,7 @@ Jhn5:39	Jhn5:39.t3	Paragraph Start
 Jhn5:39	Jhn5:39.t4	word	You	G2045	Jhn5:39.01		
 Jhn5:39	Jhn5:39.t5	word	pore	G2045	Jhn5:39.01		
 Jhn5:39	Jhn5:39.t6	word	over	G2045	Jhn5:39.01		
-Jhn5:39	Jhn5:39.t7	word	the	G3588			Jhn5:39.02+Jhn5:39.15
+Jhn5:39	Jhn5:39.t7	word	the	G3588	Jhn5:39.02		
 Jhn5:39	Jhn5:39.t8	word	Scriptures	G1124	Jhn5:39.03		
 Jhn5:39	Jhn5:39.t9	word	because	G3754	Jhn5:39.04		
 Jhn5:39	Jhn5:39.t10	word	you	G4771	Jhn5:39.05		
@@ -892,7 +892,7 @@ Jhn5:42	Jhn5:42.t6	word	you	G2192	Jhn5:42.10
 Jhn5:42	Jhn5:42.t7	word	do	G2192	Jhn5:42.10		
 Jhn5:42	Jhn5:42.t8	word	not	G2192	Jhn5:42.10		
 Jhn5:42	Jhn5:42.t9	word	have	G2192	Jhn5:42.10		
-Jhn5:42	Jhn5:42.t10	word	the	G3588			Jhn5:42.05+Jhn5:42.07
+Jhn5:42	Jhn5:42.t10	word	the	G3588	Jhn5:42.05		
 Jhn5:42	Jhn5:42.t11	word	love	G26	Jhn5:42.06		
 Jhn5:42	Jhn5:42.t12	word	of	G2316	Jhn5:42.08		
 Jhn5:42	Jhn5:42.t13	word	God	G2316	Jhn5:42.08		
@@ -939,12 +939,12 @@ Jhn5:44	Jhn5:44.t12	word	yet	G2532	Jhn5:44.09
 Jhn5:44	Jhn5:44.t13	word	do	G2212	Jhn5:44.18		
 Jhn5:44	Jhn5:44.t14	word	not	G2212	Jhn5:44.18		
 Jhn5:44	Jhn5:44.t15	word	seek	G2212	Jhn5:44.18		
-Jhn5:44	Jhn5:44.t16	word	the	G3588			Jhn5:44.10+Jhn5:44.12+Jhn5:44.14
+Jhn5:44	Jhn5:44.t16	word	the	G3588	Jhn5:44.10		
 Jhn5:44	Jhn5:44.t17	word	glory	G1391	Jhn5:44.11		
 Jhn5:44	Jhn5:44.t18	word	that	G3588	Jhn5:44.12		
 Jhn5:44	Jhn5:44.t19	word	[comes]	G3588	None		
 Jhn5:44	Jhn5:44.t20	word	from	G3844	Jhn5:44.13		
-Jhn5:44	Jhn5:44.t21	word	the	G3588			Jhn5:44.10+Jhn5:44.12+Jhn5:44.14
+Jhn5:44	Jhn5:44.t21	word	the	G3588	Jhn5:44.14		
 Jhn5:44	Jhn5:44.t22	word	only	G3441	Jhn5:44.15		
 Jhn5:44	Jhn5:44.t23	word	God?	G2316	Jhn5:44.16		
 Jhn5:45	Jhn5:45.t1	Paragraph Start					
@@ -957,7 +957,7 @@ Jhn5:45	Jhn5:45.t7	word	will	G2723	Jhn5:45.05
 Jhn5:45	Jhn5:45.t8	word	accuse	G2723	Jhn5:45.05		
 Jhn5:45	Jhn5:45.t9	word	you	G4771	Jhn5:45.06		
 Jhn5:45	Jhn5:45.t10	word	before	G4314	Jhn5:45.07		
-Jhn5:45	Jhn5:45.t11	word	the	G3588			Jhn5:45.08+Jhn5:45.11
+Jhn5:45	Jhn5:45.t11	word	the	G3588	Jhn5:45.08		
 Jhn5:45	Jhn5:45.t12	word	Father.	G3962	Jhn5:45.09		
 Jhn5:45	Jhn5:45.t13	word	Your	G4771	Jhn5:45.13		
 Jhn5:45	Jhn5:45.t14	word	accuser	G2723	Jhn5:45.12		

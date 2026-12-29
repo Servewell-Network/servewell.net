@@ -363,7 +363,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki12:12	2Ki12:12.t25	word	other	H3605	2Ki12:12.26		
 2Ki12:12	2Ki12:12.t26	word	expenses	H3605	2Ki12:12.26		
 2Ki12:12	2Ki12:12.t27	word	of	H1004	2Ki12:12.33		
-2Ki12:12	2Ki12:12.t28	word	the	H1004			2Ki12:12.7+2Ki12:12.32
+2Ki12:12	2Ki12:12.t28	word	the	H1004	2Ki12:12.32		
 2Ki12:12	2Ki12:12.t29	word	temple	H1004	2Ki12:12.33		
 2Ki12:12	2Ki12:12.t30	word	repairs.	H2388	2Ki12:12.35		
 2Ki12:13	2Ki12:13.t1	Paragraph Start					
@@ -427,7 +427,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ki12:15	2Ki12:15.t4	word	was	H2803	2Ki12:15.3		
 2Ki12:15	2Ki12:15.t5	word	required	H2803	2Ki12:15.3		
 2Ki12:15	2Ki12:15.t6	word	from	H376			2Ki12:15.6+2Ki12:15.7
-2Ki12:15	2Ki12:15.t7	word	the	H376			2Ki12:15.6+2Ki12:15.12+2Ki12:15.22
+2Ki12:15	2Ki12:15.t7	word	the	H376	2Ki12:15.6		
 2Ki12:15	2Ki12:15.t8	word	men	H376	2Ki12:15.7		
 2Ki12:15	2Ki12:15.t9	word	who	H834	2Ki12:15.8		
 2Ki12:15	2Ki12:15.t10	word	received	H3701	2Ki12:15.13		

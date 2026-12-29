@@ -505,7 +505,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa24:16	2Sa24:16.t19	word	and	H559	2Sa24:16.19		
 2Sa24:16	2Sa24:16.t20	word	said	H559	2Sa24:16.20		
 2Sa24:16	2Sa24:16.t21	word	to	H4397	2Sa24:16.9		
-2Sa24:16	2Sa24:16.t22	word	the	H4397			2Sa24:16.5+2Sa24:16.17+2Sa24:16.23+2Sa24:16.39+2Sa24:16.41
+2Sa24:16	2Sa24:16.t22	word	the	H4397	2Sa24:16.5		
 2Sa24:16	2Sa24:16.t23	word	angel	H4397	2Sa24:16.6		
 2Sa24:16	2Sa24:16.t24	word	who	H7843	2Sa24:16.24		
 2Sa24:16	2Sa24:16.t25	word	was	H7843	2Sa24:16.24		
@@ -738,7 +738,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Sa24:23	2Sa24:23.t11	word	also	H728	2Sa24:23.12		
 2Sa24:23	2Sa24:23.t12	word	said	H559	2Sa24:23.11		
 2Sa24:23	2Sa24:23.t13	word	to	H413	2Sa24:23.13		
-2Sa24:23	2Sa24:23.t14	word	the	H4428			2Sa24:23.1+2Sa24:23.5+2Sa24:23.15
+2Sa24:23	2Sa24:23.t14	word	the	H4428	2Sa24:23.5		
 2Sa24:23	2Sa24:23.t15	word	king,	H4428	2Sa24:23.6		
 2Sa24:23	2Sa24:23.t16	word	“May	H3068	2Sa24:23.20		
 2Sa24:23	2Sa24:23.t17	word	the	H3068			2Sa24:23.1+2Sa24:23.5+2Sa24:23.15

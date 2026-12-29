@@ -91,7 +91,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co5:4	1Co5:4.t3	word	are	G4863	1Co5:4.09		
 1Co5:4	1Co5:4.t4	word	assembled	G4863	1Co5:4.09		
 1Co5:4	1Co5:4.t5	word	in	G1722	1Co5:4.01		
-1Co5:4	1Co5:4.t6	word	the	G3588			1Co5:4.02+1Co5:4.04+1Co5:4.12+1Co5:4.16+1Co5:4.18
+1Co5:4	1Co5:4.t6	word	the	G3588	1Co5:4.02		
 1Co5:4	1Co5:4.t7	word	name	G3686	1Co5:4.03		
 1Co5:4	1Co5:4.t8	word	of	G3588	1Co5:4.04		
 1Co5:4	1Co5:4.t9	word	our	G1473	1Co5:4.13		
@@ -107,10 +107,10 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co5:4	1Co5:4.t19	word	spirit,	G4151	1Co5:4.14		
 1Co5:4	1Co5:4.t20	word	along	G4862	1Co5:4.15		
 1Co5:4	1Co5:4.t21	word	with	G4862	1Co5:4.15		
-1Co5:4	1Co5:4.t22	word	the	G3588			1Co5:4.02+1Co5:4.04+1Co5:4.12+1Co5:4.16+1Co5:4.18
+1Co5:4	1Co5:4.t22	word	the	G3588	1Co5:4.16		
 1Co5:4	1Co5:4.t23	word	power	G1411	1Co5:4.17		
 1Co5:4	1Co5:4.t24	word	of	G3588	1Co5:4.18		
-1Co5:4	1Co5:4.t25	word	the	G3588			1Co5:4.02+1Co5:4.04+1Co5:4.12+1Co5:4.16+1Co5:4.18
+1Co5:4	1Co5:4.t25	word	the	G3588	1Co5:4.18		
 1Co5:4	1Co5:4.t26	word	Lord	G2962	1Co5:4.19		
 1Co5:4	1Co5:4.t27	word	Jesus,	G2424	1Co5:4.21		
 1Co5:5	1Co5:5.t1	word	hand	G3860	1Co5:5.01		
@@ -123,7 +123,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co5:5	1Co5:5.t8	word	[the]	G3639	None		
 1Co5:5	1Co5:5.t9	word	destruction	G3639	1Co5:5.07		
 1Co5:5	1Co5:5.t10	word	of	G3588	1Co5:5.08		
-1Co5:5	1Co5:5.t11	word	the	G3588			1Co5:5.02+1Co5:5.04+1Co5:5.08+1Co5:5.11+1Co5:5.15+1Co5:5.17
+1Co5:5	1Co5:5.t11	word	the	G3588	1Co5:5.08		
 1Co5:5	1Co5:5.t12	word	flesh,	G4561	1Co5:5.09		
 1Co5:5	1Co5:5.t13	word	so	G2443	1Co5:5.10		
 1Co5:5	1Co5:5.t14	word	that	G2443	1Co5:5.10		
@@ -133,10 +133,10 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co5:5	1Co5:5.t18	word	be	G4982	1Co5:5.13		
 1Co5:5	1Co5:5.t19	word	saved	G4982	1Co5:5.13		
 1Co5:5	1Co5:5.t20	word	on	G1722	1Co5:5.14		
-1Co5:5	1Co5:5.t21	word	the	G3588			1Co5:5.02+1Co5:5.04+1Co5:5.08+1Co5:5.11+1Co5:5.15+1Co5:5.17
+1Co5:5	1Co5:5.t21	word	the	G3588	1Co5:5.15		
 1Co5:5	1Co5:5.t22	word	Day	G2250	1Co5:5.16		
 1Co5:5	1Co5:5.t23	word	of	G3588	1Co5:5.17		
-1Co5:5	1Co5:5.t24	word	the	G3588			1Co5:5.02+1Co5:5.04+1Co5:5.08+1Co5:5.11+1Co5:5.15+1Co5:5.17
+1Co5:5	1Co5:5.t24	word	the	G3588	1Co5:5.17		
 1Co5:5	1Co5:5.t25	word	Lord.	G2962	1Co5:5.18		
 1Co5:5	1Co5:5.t26	Footnotes	BYZ and TR <i>the Lord Jesus</i>				
 1Co5:6	1Co5:6.t1	Paragraph Start					
@@ -163,7 +163,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co5:7	1Co5:7.t1	word	Get	G1571	1Co5:7.01		
 1Co5:7	1Co5:7.t2	word	rid	G1571	1Co5:7.01		
 1Co5:7	1Co5:7.t3	word	of	G1571	1Co5:7.01		
-1Co5:7	1Co5:7.t4	word	the	G3588			1Co5:7.03+1Co5:7.15
+1Co5:7	1Co5:7.t4	word	the	G3588	1Co5:7.03		
 1Co5:7	1Co5:7.t5	word	old	G3820	1Co5:7.04		
 1Co5:7	1Co5:7.t6	word	leaven,	G2219	1Co5:7.05		
 1Co5:7	1Co5:7.t7	word	that	G2443	1Co5:7.06		
@@ -231,14 +231,14 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co5:10	1Co5:10.t2	word	was	G3756	1Co5:10.02		
 1Co5:10	1Co5:10.t3	word	not	G3756	1Co5:10.02		
 1Co5:10	1Co5:10.t4	word	[including]	G3843	None		
-1Co5:10	1Co5:10.t5	word	the	G3588			1Co5:10.04+1Co5:10.06+1Co5:10.10+1Co5:10.20
+1Co5:10	1Co5:10.t5	word	the	G3588	1Co5:10.04		
 1Co5:10	1Co5:10.t6	word	sexually	G4205	1Co5:10.05		
 1Co5:10	1Co5:10.t7	word	immoral	G4205	1Co5:10.05		
 1Co5:10	1Co5:10.t8	word	of	G3778	1Co5:10.08		
 1Co5:10	1Co5:10.t9	word	this	G3778	1Co5:10.08		
 1Co5:10	1Co5:10.t10	word	world,	G2889	1Co5:10.07		
 1Co5:10	1Co5:10.t11	word	or	G2228	1Co5:10.09		
-1Co5:10	1Co5:10.t12	word	the	G3588			1Co5:10.04+1Co5:10.06+1Co5:10.10+1Co5:10.20
+1Co5:10	1Co5:10.t12	word	the	G3588	1Co5:10.10		
 1Co5:10	1Co5:10.t13	word	greedy	G4123	1Co5:10.11		
 1Co5:10	1Co5:10.t14	word	and	G2532	1Co5:10.12		
 1Co5:10	1Co5:10.t15	word	swindlers,	G727	1Co5:10.13		
@@ -322,7 +322,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co5:13	1Co5:13.t4	word	those	G3588	1Co5:13.01		
 1Co5:13	1Co5:13.t5	word	outside.	G1854	1Co5:13.03		
 1Co5:13	1Co5:13.t6	word	“Expel	G1808	1Co5:13.08		
-1Co5:13	1Co5:13.t7	word	the	G3588			1Co5:13.01+1Co5:13.04+1Co5:13.09
+1Co5:13	1Co5:13.t7	word	the	G3588	1Co5:13.09		
 1Co5:13	1Co5:13.t8	word	wicked	G4190	1Co5:13.10		
 1Co5:13	1Co5:13.t9	word	[man]	G4190	None		
 1Co5:13	1Co5:13.t10	word	from	G1537	1Co5:13.11		

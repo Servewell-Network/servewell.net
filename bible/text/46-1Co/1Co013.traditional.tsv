@@ -5,7 +5,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co13:1	1Co13:1.t4	word	I	G2980	1Co13:1.06		
 1Co13:1	1Co13:1.t5	word	speak	G2980	1Co13:1.06		
 1Co13:1	1Co13:1.t6	word	in	G3588	1Co13:1.02		
-1Co13:1	1Co13:1.t7	word	the	G3588			1Co13:1.02+1Co13:1.04+1Co13:1.08
+1Co13:1	1Co13:1.t7	word	the	G3588	1Co13:1.02		
 1Co13:1	1Co13:1.t8	word	tongues	G1100	1Co13:1.03		
 1Co13:1	1Co13:1.t9	word	of	G444	1Co13:1.05		
 1Co13:1	1Co13:1.t10	word	men	G444	1Co13:1.05		
@@ -131,7 +131,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co13:6	1Co13:6.t7	word	but	G1161	1Co13:6.07		
 1Co13:6	1Co13:6.t8	word	rejoices	G4796	1Co13:6.06		
 1Co13:6	1Co13:6.t9	word	in	G3588	1Co13:6.08		
-1Co13:6	1Co13:6.t10	word	the	G3588			1Co13:6.04+1Co13:6.08
+1Co13:6	1Co13:6.t10	word	the	G3588	1Co13:6.08		
 1Co13:6	1Co13:6.t11	word	truth.	G225	1Co13:6.09		
 1Co13:7	1Co13:7.t1	word	It	G4722	1Co13:7.02		
 1Co13:7	1Co13:7.t2	word	bears	G4722	1Co13:7.02		
@@ -186,7 +186,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co13:9	1Co13:9.t10	word	part,	G3313	1Co13:9.07		
 1Co13:10	1Co13:10.t1	word	but	G1161	1Co13:10.02		
 1Co13:10	1Co13:10.t2	word	when	G3752	1Co13:10.01		
-1Co13:10	1Co13:10.t3	word	the	G3588			1Co13:10.04+1Co13:10.07
+1Co13:10	1Co13:10.t3	word	the	G3588	1Co13:10.04		
 1Co13:10	1Co13:10.t4	word	perfect	G5046	1Co13:10.05		
 1Co13:10	1Co13:10.t5	word	comes,	G2064	1Co13:10.03		
 1Co13:10	1Co13:10.t6	word	the	G3588			1Co13:10.04+1Co13:10.07

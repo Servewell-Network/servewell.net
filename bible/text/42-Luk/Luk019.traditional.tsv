@@ -38,7 +38,7 @@ Luk19:3	Luk19:3.t10	word	could	G1410	Luk19:3.10
 Luk19:3	Luk19:3.t11	word	not	G1410	Luk19:3.10		
 Luk19:3	Luk19:3.t12	word	[see]	G1410	None		
 Luk19:3	Luk19:3.t13	word	over	G575	Luk19:3.11		
-Luk19:3	Luk19:3.t14	word	the	G3588			Luk19:3.04+Luk19:3.12+Luk19:3.15
+Luk19:3	Luk19:3.t14	word	the	G3588	Luk19:3.12		
 Luk19:3	Luk19:3.t15	word	crowd	G3793	Luk19:3.13		
 Luk19:3	Luk19:3.t16	word	because	G3754	Luk19:3.14		
 Luk19:3	Luk19:3.t17	word	he	G1510	Luk19:3.18		
@@ -129,7 +129,7 @@ Luk19:8	Luk19:8.t5	word	up	G2476	Luk19:8.01
 Luk19:8	Luk19:8.t6	word	[and]	G2036	None		
 Luk19:8	Luk19:8.t7	word	said	G2036	Luk19:8.04		
 Luk19:8	Luk19:8.t8	word	to	G4314	Luk19:8.05		
-Luk19:8	Luk19:8.t9	word	the	G3588			Luk19:8.06+Luk19:8.09+Luk19:8.12+Luk19:8.15
+Luk19:8	Luk19:8.t9	word	the	G3588	Luk19:8.06		
 Luk19:8	Luk19:8.t10	word	Lord,	G2962	Luk19:8.07		
 Luk19:8	Luk19:8.t11	word	“Look,	G2400	Luk19:8.08		
 Luk19:8	Luk19:8.t12	word	Lord,	G2962	Luk19:8.14		
@@ -140,7 +140,7 @@ Luk19:8	Luk19:8.t16	word	possessions	G5225	Luk19:8.13
 Luk19:8	Luk19:8.t17	word	I	G1325	Luk19:8.17		
 Luk19:8	Luk19:8.t18	word	give	G1325	Luk19:8.17		
 Luk19:8	Luk19:8.t19	word	to	G3588	Luk19:8.05		
-Luk19:8	Luk19:8.t20	word	the	G3588			Luk19:8.06+Luk19:8.09+Luk19:8.12+Luk19:8.15
+Luk19:8	Luk19:8.t20	word	the	G3588	Luk19:8.15		
 Luk19:8	Luk19:8.t21	word	poor,	G4434	Luk19:8.16		
 Luk19:8	Luk19:8.t22	word	and	G2532	Luk19:8.18		
 Luk19:8	Luk19:8.t23	word	if	G1487	Luk19:8.19		
@@ -176,7 +176,7 @@ Luk19:9	Luk19:9.t20	word	son	G5207	Luk19:9.17
 Luk19:9	Luk19:9.t21	word	of	G11	Luk19:9.18		
 Luk19:9	Luk19:9.t22	word	Abraham.	G11	Luk19:9.18		
 Luk19:10	Luk19:10.t1	word	For	G1063	Luk19:10.02		
-Luk19:10	Luk19:10.t2	word	the	G3588			Luk19:10.03+Luk19:10.05+Luk19:10.10
+Luk19:10	Luk19:10.t2	word	the	G3588	Luk19:10.03		
 Luk19:10	Luk19:10.t3	word	Son	G5207	Luk19:10.04		
 Luk19:10	Luk19:10.t4	word	of	G444	Luk19:10.06		
 Luk19:10	Luk19:10.t5	word	Man	G444	Luk19:10.06		
@@ -186,7 +186,7 @@ Luk19:10	Luk19:10.t8	word	seek	G2212	Luk19:10.07
 Luk19:10	Luk19:10.t9	word	and	G2532	Luk19:10.08		
 Luk19:10	Luk19:10.t10	word	to	G4982	Luk19:10.09		
 Luk19:10	Luk19:10.t11	word	save	G4982	Luk19:10.09		
-Luk19:10	Luk19:10.t12	word	the	G3588			Luk19:10.03+Luk19:10.05+Luk19:10.10
+Luk19:10	Luk19:10.t12	word	the	G3588	Luk19:10.10		
 Luk19:10	Luk19:10.t13	word	lost.”	G622	Luk19:10.11		
 Luk19:10	Luk19:10.t14	End Text	</span>				
 Luk19:11	Luk19:11.t1	Heading	The Parable of the Ten Minas				
@@ -214,7 +214,7 @@ Luk19:11	Luk19:11.t22	word	Jerusalem	G2419	Luk19:11.12
 Luk19:11	Luk19:11.t23	word	and	G2532	Luk19:11.14		
 Luk19:11	Luk19:11.t24	word	they	G846	Luk19:11.16		
 Luk19:11	Luk19:11.t25	word	thought	G1380	Luk19:11.15		
-Luk19:11	Luk19:11.t26	word	the	G3588			Luk19:11.09+Luk19:11.20+Luk19:11.22
+Luk19:11	Luk19:11.t26	word	the	G3588	Luk19:11.20		
 Luk19:11	Luk19:11.t27	word	kingdom	G932	Luk19:11.21		
 Luk19:11	Luk19:11.t28	word	of	G2316	Luk19:11.23		
 Luk19:11	Luk19:11.t29	word	God	G2316	Luk19:11.23		
@@ -308,7 +308,7 @@ Luk19:15	Luk19:15.t14	word	whom	G3739	Luk19:15.17
 Luk19:15	Luk19:15.t15	word	he	G1325	Luk19:15.18		
 Luk19:15	Luk19:15.t16	word	had	G1325	Luk19:15.18		
 Luk19:15	Luk19:15.t17	word	given	G1325	Luk19:15.18		
-Luk19:15	Luk19:15.t18	word	the	G3588			Luk19:15.04+Luk19:15.08+Luk19:15.14+Luk19:15.19
+Luk19:15	Luk19:15.t18	word	the	G3588	Luk19:15.19		
 Luk19:15	Luk19:15.t19	word	money,	G694	Luk19:15.20		
 Luk19:15	Luk19:15.t20	word	to	G2443	Luk19:15.21		
 Luk19:15	Luk19:15.t21	word	find	G1097	Luk19:15.22		
@@ -319,7 +319,7 @@ Luk19:15	Luk19:15.t25	word	one	G5101	Luk19:15.23
 Luk19:15	Luk19:15.t26	word	had	G1281	Luk19:15.25		
 Luk19:15	Luk19:15.t27	word	earned.	G1281	Luk19:15.25		
 Luk19:16	Luk19:16.t1	Paragraph Start					
-Luk19:16	Luk19:16.t2	word	The	G3588			Luk19:16.03+Luk19:16.07
+Luk19:16	Luk19:16.t2	word	The	G3588	Luk19:16.03		
 Luk19:16	Luk19:16.t3	word	first	G4413	Luk19:16.04		
 Luk19:16	Luk19:16.t4	word	[servant]	G4413	None		
 Luk19:16	Luk19:16.t5	word	came	G3854	Luk19:16.01		
@@ -360,7 +360,7 @@ Luk19:17	Luk19:17.t23	word	over	G1883	Luk19:17.15
 Luk19:17	Luk19:17.t24	word	ten	G1176	Luk19:17.16		
 Luk19:17	Luk19:17.t25	word	cities.’	G4172	Luk19:17.17		
 Luk19:18	Luk19:18.t1	Paragraph Start					
-Luk19:18	Luk19:18.t2	word	The	G3588			Luk19:18.03+Luk19:18.06
+Luk19:18	Luk19:18.t2	word	The	G3588	Luk19:18.03		
 Luk19:18	Luk19:18.t3	word	second	G1208	Luk19:18.04		
 Luk19:18	Luk19:18.t4	word	[servant]	G1208	None		
 Luk19:18	Luk19:18.t5	word	came	G2064	Luk19:18.02		
@@ -503,7 +503,7 @@ Luk19:24	Luk19:24.t5	word	those	G3588	Luk19:24.02
 Luk19:24	Luk19:24.t6	word	standing	G3936	Luk19:24.03		
 Luk19:24	Luk19:24.t7	word	by,	G3936	Luk19:24.03		
 Luk19:24	Luk19:24.t8	word	‘Take	G142	Luk19:24.05		
-Luk19:24	Luk19:24.t9	word	the	G3588			Luk19:24.02+Luk19:24.08+Luk19:24.12+Luk19:24.13
+Luk19:24	Luk19:24.t9	word	the	G3588	Luk19:24.08		
 Luk19:24	Luk19:24.t10	word	mina	G3414	Luk19:24.09		
 Luk19:24	Luk19:24.t11	word	from	G575	Luk19:24.06		
 Luk19:24	Luk19:24.t12	word	him	G846	Luk19:24.07		
@@ -540,7 +540,7 @@ Luk19:26	Luk19:26.t12	word	be	G1325	Luk19:26.17
 Luk19:26	Luk19:26.t13	word	given	G1325	Luk19:26.08		
 Luk19:26	Luk19:26.t14	word	[more];	G1325	None		
 Luk19:26	Luk19:26.t15	word	but	G1161	Luk19:26.10		
-Luk19:26	Luk19:26.t16	word	the	G3588			Luk19:26.06+Luk19:26.11
+Luk19:26	Luk19:26.t16	word	the	G3588	Luk19:26.11		
 Luk19:26	Luk19:26.t17	word	[one	G3588	None		
 Luk19:26	Luk19:26.t18	word	who]	G3588	None		
 Luk19:26	Luk19:26.t19	word	{does}	G3361	None		
@@ -604,7 +604,7 @@ Luk19:29	Luk19:29.t5	word	Bethphage	G967	Luk19:29.06
 Luk19:29	Luk19:29.t6	word	and	G2532	Luk19:29.07		
 Luk19:29	Luk19:29.t7	word	Bethany	G963	Luk19:29.08		
 Luk19:29	Luk19:29.t8	word	at	G4314	Luk19:29.09		
-Luk19:29	Luk19:29.t9	word	the	G3588			Luk19:29.10+Luk19:29.12+Luk19:29.17
+Luk19:29	Luk19:29.t9	word	the	G3588	Luk19:29.10		
 Luk19:29	Luk19:29.t10	word	Mount	G3735	Luk19:29.11		
 Luk19:29	Luk19:29.t11	word	of	G2564	Luk19:29.13		
 Luk19:29	Luk19:29.t12	word	Olives,	G1636	Luk19:29.14		
@@ -659,7 +659,7 @@ Luk19:31	Luk19:31.t7	word	untying	G3089	Luk19:31.08
 Luk19:31	Luk19:31.t8	word	[it]?’	G3089	None		
 Luk19:31	Luk19:31.t9	word	tell	G2046	Luk19:31.10		
 Luk19:31	Luk19:31.t10	word	[him],	G2046	None		
-Luk19:31	Luk19:31.t11	word	‘The	G3588			Luk19:31.13
+Luk19:31	Luk19:31.t11	word	‘The	G3588	Luk19:31.13		
 Luk19:31	Luk19:31.t12	word	Lord	G2962	Luk19:31.14		
 Luk19:31	Luk19:31.t13	word	needs	G5532	Luk19:31.16		
 Luk19:31	Luk19:31.t14	word	it.’”	G846	Luk19:31.15		
@@ -685,7 +685,7 @@ Luk19:33	Luk19:33.t1	word	As	G1161	Luk19:33.02
 Luk19:33	Luk19:33.t2	word	they	G846	Luk19:33.03		
 Luk19:33	Luk19:33.t3	word	were	G3089	Luk19:33.01		
 Luk19:33	Luk19:33.t4	word	untying	G3089	Luk19:33.01		
-Luk19:33	Luk19:33.t5	word	the	G3588			Luk19:33.04+Luk19:33.07+Luk19:33.14
+Luk19:33	Luk19:33.t5	word	the	G3588	Luk19:33.04		
 Luk19:33	Luk19:33.t6	word	colt,	G4454	Luk19:33.05		
 Luk19:33	Luk19:33.t7	word	its	G846	Luk19:33.09		
 Luk19:33	Luk19:33.t8	word	owners	G2962	Luk19:33.08		
@@ -694,10 +694,10 @@ Luk19:33	Luk19:33.t10	word	“Why	G5101	Luk19:33.12
 Luk19:33	Luk19:33.t11	word	are	G3089	Luk19:33.01		
 Luk19:33	Luk19:33.t12	word	you	G3089	Luk19:33.01		
 Luk19:33	Luk19:33.t13	word	untying	G3089	Luk19:33.01		
-Luk19:33	Luk19:33.t14	word	the	G3588			Luk19:33.04+Luk19:33.07+Luk19:33.14
+Luk19:33	Luk19:33.t14	word	the	G3588	Luk19:33.14		
 Luk19:33	Luk19:33.t15	word	colt?”	G4454	Luk19:33.15		
 Luk19:34	Luk19:34.t1	Paragraph Start					
-Luk19:34	Luk19:34.t2	word	“The	G3588			Luk19:34.01+Luk19:34.05
+Luk19:34	Luk19:34.t2	word	“The	G3588	Luk19:34.05		
 Luk19:34	Luk19:34.t3	word	Lord	G2962	Luk19:34.06		
 Luk19:34	Luk19:34.t4	word	needs	G5532	Luk19:34.08		
 Luk19:34	Luk19:34.t5	word	it,”	G846	Luk19:34.07		
@@ -731,16 +731,16 @@ Luk19:36	Luk19:36.t8	word	spread	G5291	Luk19:36.04
 Luk19:36	Luk19:36.t9	word	their	G1438	Luk19:36.06		
 Luk19:36	Luk19:36.t10	word	cloaks	G2440	Luk19:36.06		
 Luk19:36	Luk19:36.t11	word	on	G1722	Luk19:36.08		
-Luk19:36	Luk19:36.t12	word	the	G3588			Luk19:36.05+Luk19:36.09
+Luk19:36	Luk19:36.t12	word	the	G3588	Luk19:36.09		
 Luk19:36	Luk19:36.t13	word	road.	G3598	Luk19:36.10		
 Luk19:37	Luk19:37.t1	word	And	G1161	Luk19:37.02		
 Luk19:37	Luk19:37.t2	word	as	G846	Luk19:37.03		
 Luk19:37	Luk19:37.t3	word	He	G846	Luk19:37.03		
 Luk19:37	Luk19:37.t4	word	approached	G1448	Luk19:37.01		
-Luk19:37	Luk19:37.t5	word	the	G3588			Luk19:37.06+Luk19:37.08+Luk19:37.10+Luk19:37.14+Luk19:37.16+Luk19:37.20
+Luk19:37	Luk19:37.t5	word	the	G3588	Luk19:37.06		
 Luk19:37	Luk19:37.t6	word	descent	G2600	Luk19:37.07		
 Luk19:37	Luk19:37.t7	word	from	G3588	Luk19:37.06		
-Luk19:37	Luk19:37.t8	word	the	G3588			Luk19:37.06+Luk19:37.08+Luk19:37.10+Luk19:37.14+Luk19:37.16+Luk19:37.20
+Luk19:37	Luk19:37.t8	word	the	G3588	Luk19:37.08		
 Luk19:37	Luk19:37.t9	word	Mount	G3735	Luk19:37.09		
 Luk19:37	Luk19:37.t10	word	of	G1636	Luk19:37.11		
 Luk19:37	Luk19:37.t11	word	Olives,	G1636	Luk19:37.11		
@@ -768,7 +768,7 @@ Luk19:37	Luk19:37.t32	word	seen:	G3708	Luk19:37.27
 Luk19:38	Luk19:38.t1	Paragraph Start					
 Luk19:38	Luk19:38.t2	word	“Blessed	G2127	Luk19:38.02		
 Luk19:38	Luk19:38.t3	word	is	G2127	Luk19:38.02		
-Luk19:38	Luk19:38.t4	word	the	G3588			Luk19:38.03+Luk19:38.05
+Luk19:38	Luk19:38.t4	word	the	G3588	Luk19:38.05		
 Luk19:38	Luk19:38.t5	word	King	G935	Luk19:38.06		
 Luk19:38	Luk19:38.t6	word	who	G2064	Luk19:38.04		
 Luk19:38	Luk19:38.t7	word	comes	G2064	Luk19:38.04		
@@ -793,10 +793,10 @@ Luk19:39	Luk19:39.t1	Paragraph Start
 Luk19:39	Luk19:39.t2	word	But	G2532	Luk19:39.01		
 Luk19:39	Luk19:39.t3	word	some	G5100	Luk19:39.02		
 Luk19:39	Luk19:39.t4	word	of	G3588	Luk19:39.03		
-Luk19:39	Luk19:39.t5	word	the	G3588			Luk19:39.03+Luk19:39.06+Luk19:39.13
+Luk19:39	Luk19:39.t5	word	the	G3588	Luk19:39.03		
 Luk19:39	Luk19:39.t6	word	Pharisees	G5330	Luk19:39.04		
 Luk19:39	Luk19:39.t7	word	in	G575	Luk19:39.05		
-Luk19:39	Luk19:39.t8	word	the	G3588			Luk19:39.03+Luk19:39.06+Luk19:39.13
+Luk19:39	Luk19:39.t8	word	the	G3588	Luk19:39.06		
 Luk19:39	Luk19:39.t9	word	crowd	G3793	Luk19:39.07		
 Luk19:39	Luk19:39.t10	word	said	G2036	Luk19:39.08		
 Luk19:39	Luk19:39.t11	word	to	G4314	Luk19:39.09		
@@ -833,7 +833,7 @@ Luk19:41	Luk19:41.t6	word	approached	G1448	Luk19:41.03
 Luk19:41	Luk19:41.t7	word	[Jerusalem]	G1448	None		
 Luk19:41	Luk19:41.t8	word	[and]	G3708	None		
 Luk19:41	Luk19:41.t9	word	saw	G3708	Luk19:41.04		
-Luk19:41	Luk19:41.t10	word	the	G3588			Luk19:41.05
+Luk19:41	Luk19:41.t10	word	the	G3588	Luk19:41.05		
 Luk19:41	Luk19:41.t11	word	city,	G4172	Luk19:41.06		
 Luk19:41	Luk19:41.t12	word	He	G2799	Luk19:41.07		
 Luk19:41	Luk19:41.t13	word	wept	G2799	Luk19:41.07		
@@ -913,7 +913,7 @@ Luk19:44	Luk19:44.t24	word	you	G1097	Luk19:44.21
 Luk19:44	Luk19:44.t25	word	did	G1097	Luk19:44.21		
 Luk19:44	Luk19:44.t26	word	not	G1097	Luk19:44.21		
 Luk19:44	Luk19:44.t27	word	recognize	G1097	Luk19:44.21		
-Luk19:44	Luk19:44.t28	word	the	G3588			Luk19:44.05+Luk19:44.22+Luk19:44.24
+Luk19:44	Luk19:44.t28	word	the	G3588	Luk19:44.22		
 Luk19:44	Luk19:44.t29	word	time	G2540	Luk19:44.23		
 Luk19:44	Luk19:44.t30	word	of	G4771	Luk19:44.26		
 Luk19:44	Luk19:44.t31	word	your	G4771	Luk19:44.26		
@@ -928,7 +928,7 @@ Luk19:45	Luk19:45.t3	Paragraph Start
 Luk19:45	Luk19:45.t4	word	Then	G2532	Luk19:45.01		
 Luk19:45	Luk19:45.t5	word	[Jesus]	G1525	None		
 Luk19:45	Luk19:45.t6	word	entered	G1525	Luk19:45.02		
-Luk19:45	Luk19:45.t7	word	the	G3588			Luk19:45.04+Luk19:45.08
+Luk19:45	Luk19:45.t7	word	the	G3588	Luk19:45.04		
 Luk19:45	Luk19:45.t8	word	temple	G2411	Luk19:45.05		
 Luk19:45	Luk19:45.t9	word	[courts]	G2411	None		
 Luk19:45	Luk19:45.t10	Footnotes	Literally <i>the temple</i>				
@@ -975,7 +975,7 @@ Luk19:47	Luk19:47.t2	word	[Jesus]	G1510	None
 Luk19:47	Luk19:47.t3	word	was	G1510	Luk19:47.02		
 Luk19:47	Luk19:47.t4	word	teaching	G1321	Luk19:47.03		
 Luk19:47	Luk19:47.t5	word	at	G1722	Luk19:47.07		
-Luk19:47	Luk19:47.t6	word	the	G3588			Luk19:47.04+Luk19:47.08+Luk19:47.10+Luk19:47.14+Luk19:47.20+Luk19:47.22
+Luk19:47	Luk19:47.t6	word	the	G3588	Luk19:47.08		
 Luk19:47	Luk19:47.t7	word	temple	G2411	Luk19:47.09		
 Luk19:47	Luk19:47.t8	word	every	G2596	Luk19:47.05		
 Luk19:47	Luk19:47.t9	word	day,	G2250	Luk19:47.06		
@@ -987,7 +987,7 @@ Luk19:47	Luk19:47.t14	word	scribes,	G1122	Luk19:47.15
 Luk19:47	Luk19:47.t15	word	and	G2532	Luk19:47.19		
 Luk19:47	Luk19:47.t16	word	leaders	G4413	Luk19:47.21		
 Luk19:47	Luk19:47.t17	word	of	G3588	Luk19:47.22		
-Luk19:47	Luk19:47.t18	word	the	G3588			Luk19:47.04+Luk19:47.08+Luk19:47.10+Luk19:47.14+Luk19:47.20+Luk19:47.22
+Luk19:47	Luk19:47.t18	word	the	G3588	Luk19:47.22		
 Luk19:47	Luk19:47.t19	word	people	G2992	Luk19:47.23		
 Luk19:47	Luk19:47.t20	word	were	G2212	Luk19:47.16		
 Luk19:47	Luk19:47.t21	word	intent	G2212	Luk19:47.16		
@@ -1006,7 +1006,7 @@ Luk19:48	Luk19:48.t9	word	do	G4160	Luk19:48.06
 Luk19:48	Luk19:48.t10	word	[so],	G4160	None		
 Luk19:48	Luk19:48.t11	word	because	G1063	Luk19:48.09		
 Luk19:48	Luk19:48.t12	word	all	G537	Luk19:48.10		
-Luk19:48	Luk19:48.t13	word	the	G3588			Luk19:48.04+Luk19:48.07
+Luk19:48	Luk19:48.t13	word	the	G3588	Luk19:48.07		
 Luk19:48	Luk19:48.t14	word	people	G2992	Luk19:48.08		
 Luk19:48	Luk19:48.t15	word	hung	G1582	Luk19:48.11		
 Luk19:48	Luk19:48.t16	word	on	G191	Luk19:48.13		

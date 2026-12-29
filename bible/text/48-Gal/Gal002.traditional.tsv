@@ -30,13 +30,13 @@ Gal2:2	Gal2:2.t8	word	and	G2532	Gal2:2.05
 Gal2:2	Gal2:2.t9	word	set	G394	Gal2:2.06		
 Gal2:2	Gal2:2.t10	word	before	G394	Gal2:2.06		
 Gal2:2	Gal2:2.t11	word	them	G846	Gal2:2.07		
-Gal2:2	Gal2:2.t12	word	the	G3588			Gal2:2.08+Gal2:2.13+Gal2:2.18
+Gal2:2	Gal2:2.t12	word	the	G3588	Gal2:2.08		
 Gal2:2	Gal2:2.t13	word	gospel	G2098	Gal2:2.09		
 Gal2:2	Gal2:2.t14	word	that	G3739	Gal2:2.10		
 Gal2:2	Gal2:2.t15	word	I	G2784	Gal2:2.11		
 Gal2:2	Gal2:2.t16	word	preach	G2784	Gal2:2.11		
 Gal2:2	Gal2:2.t17	word	among	G1722	Gal2:2.12		
-Gal2:2	Gal2:2.t18	word	the	G3588			Gal2:2.08+Gal2:2.13+Gal2:2.18
+Gal2:2	Gal2:2.t18	word	the	G3588	Gal2:2.13		
 Gal2:2	Gal2:2.t19	word	Gentiles.	G1484	Gal2:2.14		
 Gal2:2	Gal2:2.t20	word	But	G1161	Gal2:2.02		
 Gal2:2	Gal2:2.t21	word	[I	G2398	None		
@@ -117,10 +117,10 @@ Gal2:5	Gal2:5.t9	word	a	G5610			Gal2:5.06+Gal2:5.09+Gal2:5.11
 Gal2:5	Gal2:5.t10	word	moment,	G5610	Gal2:5.04		
 Gal2:5	Gal2:5.t11	word	so	G2443	Gal2:5.08		
 Gal2:5	Gal2:5.t12	word	that	G2443	Gal2:5.08		
-Gal2:5	Gal2:5.t13	word	the	G3588			Gal2:5.06+Gal2:5.09+Gal2:5.11
+Gal2:5	Gal2:5.t13	word	the	G3588	Gal2:5.09		
 Gal2:5	Gal2:5.t14	word	truth	G225	Gal2:5.10		
 Gal2:5	Gal2:5.t15	word	of	G3588	Gal2:5.11		
-Gal2:5	Gal2:5.t16	word	the	G3588			Gal2:5.06+Gal2:5.09+Gal2:5.11
+Gal2:5	Gal2:5.t16	word	the	G3588	Gal2:5.11		
 Gal2:5	Gal2:5.t17	word	gospel	G2098	Gal2:5.12		
 Gal2:5	Gal2:5.t18	word	would	G1265	Gal2:5.13		
 Gal2:5	Gal2:5.t19	word	remain	G1265	Gal2:5.13		
@@ -130,7 +130,7 @@ Gal2:6	Gal2:6.t1	Paragraph Start
 Gal2:6	Gal2:6.t2	word	But	G1161	Gal2:6.02		
 Gal2:6	Gal2:6.t3	word	as	G575	Gal2:6.01		
 Gal2:6	Gal2:6.t4	word	for	G575	Gal2:6.01		
-Gal2:6	Gal2:6.t5	word	the	G3588			Gal2:6.03+Gal2:6.14+Gal2:6.21
+Gal2:6	Gal2:6.t5	word	the	G3588	Gal2:6.03		
 Gal2:6	Gal2:6.t6	word	highly	G1380	Gal2:6.04		
 Gal2:6	Gal2:6.t7	word	esteemed—	G1380	Gal2:6.04		
 Gal2:6	Gal2:6.t8	word	whatever	G3697	Gal2:6.07		
@@ -166,10 +166,10 @@ Gal2:7	Gal2:7.t9	word	been	G4100	Gal2:7.05
 Gal2:7	Gal2:7.t10	word	entrusted	G4100	Gal2:7.05		
 Gal2:7	Gal2:7.t11	word	[to	G4100	None		
 Gal2:7	Gal2:7.t12	word	preach]	G4100	None		
-Gal2:7	Gal2:7.t13	word	the	G3588			Gal2:7.06+Gal2:7.08+Gal2:7.12
+Gal2:7	Gal2:7.t13	word	the	G3588	Gal2:7.06		
 Gal2:7	Gal2:7.t14	word	gospel	G2098	Gal2:7.07		
 Gal2:7	Gal2:7.t15	word	to	G3588	Gal2:7.08		
-Gal2:7	Gal2:7.t16	word	the	G3588			Gal2:7.06+Gal2:7.08+Gal2:7.12
+Gal2:7	Gal2:7.t16	word	the	G3588	Gal2:7.08		
 Gal2:7	Gal2:7.t17	word	uncircumcised,	G203	Gal2:7.09		
 Gal2:7	Gal2:7.t18	word	just	G2531	Gal2:7.10		
 Gal2:7	Gal2:7.t19	word	as	G2531	Gal2:7.10		
@@ -177,7 +177,7 @@ Gal2:7	Gal2:7.t20	word	Peter	G4074	Gal2:7.11
 Gal2:7	Gal2:7.t21	word	[had	G4074	Gal2:7.11		
 Gal2:7	Gal2:7.t22	word	been]	G4074	Gal2:7.11		
 Gal2:7	Gal2:7.t23	word	to	G3588	Gal2:7.12		
-Gal2:7	Gal2:7.t24	word	the	G3588			Gal2:7.06+Gal2:7.08+Gal2:7.12
+Gal2:7	Gal2:7.t24	word	the	G3588	Gal2:7.12		
 Gal2:7	Gal2:7.t25	word	circumcised.	G4061	Gal2:7.13		
 Gal2:8	Gal2:8.t1	word	For	G1063	Gal2:8.02		
 Gal2:8	Gal2:8.t2	word	the	G3588			Gal2:8.01+Gal2:8.07+Gal2:8.13
@@ -190,7 +190,7 @@ Gal2:8	Gal2:8.t8	word	in	G4074	Gal2:8.04
 Gal2:8	Gal2:8.t9	word	Peter’s	G4074	Gal2:8.04		
 Gal2:8	Gal2:8.t10	word	apostleship	G651	Gal2:8.06		
 Gal2:8	Gal2:8.t11	word	to	G3588	Gal2:8.01		
-Gal2:8	Gal2:8.t12	word	the	G3588			Gal2:8.01+Gal2:8.07+Gal2:8.13
+Gal2:8	Gal2:8.t12	word	the	G3588	Gal2:8.07		
 Gal2:8	Gal2:8.t13	word	circumcised	G4061	Gal2:8.08		
 Gal2:8	Gal2:8.t14	word	was	G1754	Gal2:8.09		
 Gal2:8	Gal2:8.t15	word	also	G1754	Gal2:8.09		
@@ -200,12 +200,12 @@ Gal2:8	Gal2:8.t18	word	in	G1473	Gal2:8.11
 Gal2:8	Gal2:8.t19	word	my	G1473	Gal2:8.11		
 Gal2:8	Gal2:8.t20	word	[apostleship]	G1473	None		
 Gal2:8	Gal2:8.t21	word	to	G1519	Gal2:8.05		
-Gal2:8	Gal2:8.t22	word	the	G3588			Gal2:8.01+Gal2:8.07+Gal2:8.13
+Gal2:8	Gal2:8.t22	word	the	G3588	Gal2:8.13		
 Gal2:8	Gal2:8.t23	word	Gentiles.	G1484	Gal2:8.14		
 Gal2:9	Gal2:9.t1	Paragraph Start					
 Gal2:9	Gal2:9.t2	word	And	G2532	Gal2:9.01		
 Gal2:9	Gal2:9.t3	word	recognizing	G1097	Gal2:9.02		
-Gal2:9	Gal2:9.t4	word	the	G3588			Gal2:9.03+Gal2:9.05+Gal2:9.13+Gal2:9.27+Gal2:9.32
+Gal2:9	Gal2:9.t4	word	the	G3588	Gal2:9.03		
 Gal2:9	Gal2:9.t5	word	grace	G5485	Gal2:9.04		
 Gal2:9	Gal2:9.t6	word	[that]	G3588	None		
 Gal2:9	Gal2:9.t7	word	I	G1473	Gal2:9.19		
@@ -237,12 +237,12 @@ Gal2:9	Gal2:9.t32	word	we	G1473	Gal2:9.24
 Gal2:9	Gal2:9.t33	word	[should	G1473	Gal2:9.24		
 Gal2:9	Gal2:9.t34	word	go]	G1473	Gal2:9.24		
 Gal2:9	Gal2:9.t35	word	to	G1519	Gal2:9.21		
-Gal2:9	Gal2:9.t36	word	the	G3588			Gal2:9.03+Gal2:9.05+Gal2:9.13+Gal2:9.27+Gal2:9.32
+Gal2:9	Gal2:9.t36	word	the	G3588	Gal2:9.27		
 Gal2:9	Gal2:9.t37	word	Gentiles,	G1484	Gal2:9.28		
 Gal2:9	Gal2:9.t38	word	and	G1161	Gal2:9.20		
 Gal2:9	Gal2:9.t39	word	they	G846	Gal2:9.29		
 Gal2:9	Gal2:9.t40	word	to	G1519	Gal2:9.31		
-Gal2:9	Gal2:9.t41	word	the	G3588			Gal2:9.03+Gal2:9.05+Gal2:9.13+Gal2:9.27+Gal2:9.32
+Gal2:9	Gal2:9.t41	word	the	G3588	Gal2:9.32		
 Gal2:9	Gal2:9.t42	word	circumcised.	G4061	Gal2:9.33		
 Gal2:10	Gal2:10.t1	word	[They]	G3440	None		
 Gal2:10	Gal2:10.t2	word	only	G3440	Gal2:10.01		
@@ -250,7 +250,7 @@ Gal2:10	Gal2:10.t3	word	[asked	G3440	None
 Gal2:10	Gal2:10.t4	word	us]	G3440	None		
 Gal2:10	Gal2:10.t5	word	to	G2443	Gal2:10.04		
 Gal2:10	Gal2:10.t6	word	remember	G3421	Gal2:10.05		
-Gal2:10	Gal2:10.t7	word	the	G3588			Gal2:10.02
+Gal2:10	Gal2:10.t7	word	the	G3588	Gal2:10.02		
 Gal2:10	Gal2:10.t8	word	poor,	G4434	Gal2:10.03		
 Gal2:10	Gal2:10.t9	word	the	G846			Gal2:10.02
 Gal2:10	Gal2:10.t10	word	very	G846	Gal2:10.09		
@@ -290,7 +290,7 @@ Gal2:12	Gal2:12.t9	word	used	G4906	Gal2:12.11
 Gal2:12	Gal2:12.t10	word	to	G4906	Gal2:12.11		
 Gal2:12	Gal2:12.t11	word	eat	G4906	Gal2:12.11		
 Gal2:12	Gal2:12.t12	word	with	G3326	Gal2:12.08		
-Gal2:12	Gal2:12.t13	word	the	G3588			Gal2:12.02+Gal2:12.09+Gal2:12.20
+Gal2:12	Gal2:12.t13	word	the	G3588	Gal2:12.09		
 Gal2:12	Gal2:12.t14	word	Gentiles.	G1484	Gal2:12.10		
 Gal2:12	Gal2:12.t15	word	But	G1161	Gal2:12.13		
 Gal2:12	Gal2:12.t16	word	when	G3753	Gal2:12.12		
@@ -312,7 +312,7 @@ Gal2:12	Gal2:12.t31	word	in	G1537	Gal2:12.21
 Gal2:12	Gal2:12.t32	word	[the]	G4061	None		
 Gal2:12	Gal2:12.t33	word	circumcision	G4061	Gal2:12.22		
 Gal2:12	Gal2:12.t34	word	[group].	G4061	Gal2:12.22		
-Gal2:13	Gal2:13.t1	word	The	G3588			Gal2:13.05+Gal2:13.13
+Gal2:13	Gal2:13.t1	word	The	G3588	Gal2:13.05		
 Gal2:13	Gal2:13.t2	word	other	G3062	Gal2:13.06		
 Gal2:13	Gal2:13.t3	word	Jews	G2453	Gal2:13.07		
 Gal2:13	Gal2:13.t4	word	joined	G4942	Gal2:13.02		
@@ -342,10 +342,10 @@ Gal2:14	Gal2:14.t9	word	walking	G3716	Gal2:14.06
 Gal2:14	Gal2:14.t10	word	in	G3716	Gal2:14.06		
 Gal2:14	Gal2:14.t11	word	line	G3716	Gal2:14.06		
 Gal2:14	Gal2:14.t12	word	with	G4314	Gal2:14.07		
-Gal2:14	Gal2:14.t13	word	the	G3588			Gal2:14.08+Gal2:14.10+Gal2:14.13+Gal2:14.27
+Gal2:14	Gal2:14.t13	word	the	G3588	Gal2:14.08		
 Gal2:14	Gal2:14.t14	word	truth	G225	Gal2:14.09		
 Gal2:14	Gal2:14.t15	word	of	G3588	Gal2:14.10		
-Gal2:14	Gal2:14.t16	word	the	G3588			Gal2:14.08+Gal2:14.10+Gal2:14.13+Gal2:14.27
+Gal2:14	Gal2:14.t16	word	the	G3588	Gal2:14.10		
 Gal2:14	Gal2:14.t17	word	gospel,	G2098	Gal2:14.11		
 Gal2:14	Gal2:14.t18	word	I	G2036	Gal2:14.12		
 Gal2:14	Gal2:14.t19	word	said	G2036	Gal2:14.12		
@@ -375,7 +375,7 @@ Gal2:14	Gal2:14.t42	word	how	G4459	Gal2:14.26
 Gal2:14	Gal2:14.t43	word	can	G315	Gal2:14.29		
 Gal2:14	Gal2:14.t44	word	you	G315	Gal2:14.29		
 Gal2:14	Gal2:14.t45	word	compel	G315	Gal2:14.29		
-Gal2:14	Gal2:14.t46	word	the	G3588			Gal2:14.08+Gal2:14.10+Gal2:14.13+Gal2:14.27
+Gal2:14	Gal2:14.t46	word	the	G3588	Gal2:14.27		
 Gal2:14	Gal2:14.t47	word	Gentiles	G1484	Gal2:14.28		
 Gal2:14	Gal2:14.t48	word	to	G2450	Gal2:14.30		
 Gal2:14	Gal2:14.t49	word	live	G2450	Gal2:14.30		
@@ -535,7 +535,7 @@ Gal2:20	Gal2:20.t25	word	live	G2198	Gal2:20.05
 Gal2:20	Gal2:20.t26	word	by	G1722	Gal2:20.14		
 Gal2:20	Gal2:20.t27	word	faith	G4102	Gal2:20.17		
 Gal2:20	Gal2:20.t28	word	in	G3588	Gal2:20.20		
-Gal2:20	Gal2:20.t29	word	the	G3588			Gal2:20.19+Gal2:20.20+Gal2:20.22+Gal2:20.26
+Gal2:20	Gal2:20.t29	word	the	G3588	Gal2:20.20		
 Gal2:20	Gal2:20.t30	word	Son	G5207	Gal2:20.21		
 Gal2:20	Gal2:20.t31	word	of	G2316	Gal2:20.23		
 Gal2:20	Gal2:20.t32	word	God,	G2316	Gal2:20.23		
@@ -553,7 +553,7 @@ Gal2:21	Gal2:21.t2	word	do	G114	Gal2:21.02
 Gal2:21	Gal2:21.t3	word	not	G114	Gal2:21.02		
 Gal2:21	Gal2:21.t4	word	set	G114	Gal2:21.02		
 Gal2:21	Gal2:21.t5	word	aside	G114	Gal2:21.02		
-Gal2:21	Gal2:21.t6	word	the	G3588			Gal2:21.03+Gal2:21.05
+Gal2:21	Gal2:21.t6	word	the	G3588	Gal2:21.03		
 Gal2:21	Gal2:21.t7	word	grace	G5485	Gal2:21.04		
 Gal2:21	Gal2:21.t8	word	of	G2316	Gal2:21.06		
 Gal2:21	Gal2:21.t9	word	God.	G2316	Gal2:21.06		

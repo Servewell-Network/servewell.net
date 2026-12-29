@@ -115,7 +115,7 @@ Lev23:6	Lev23:6.t2	word	the	H2568			Lev23:6.8+Lev23:6.11
 Lev23:6	Lev23:6.t3	word	fifteenth	H2568	Lev23:6.3		
 Lev23:6	Lev23:6.t4	word	day	H3117	Lev23:6.5		
 Lev23:6	Lev23:6.t5	word	of	H2088	Lev23:6.9		
-Lev23:6	Lev23:6.t6	word	the	H2088			Lev23:6.8+Lev23:6.11
+Lev23:6	Lev23:6.t6	word	the	H2088	Lev23:6.8		
 Lev23:6	Lev23:6.t7	word	same	H2088	Lev23:6.9		
 Lev23:6	Lev23:6.t8	word	month	H2320	Lev23:6.7		
 Lev23:6	Lev23:6.t9	word	[begins]	H2320	None		
@@ -861,7 +861,7 @@ Lev23:34	Lev23:34.t8	word	the	H2568			Lev23:34.14+Lev23:34.16+Lev23:34.19
 Lev23:34	Lev23:34.t9	word	fifteenth	H2568	Lev23:34.9		
 Lev23:34	Lev23:34.t10	word	day	H3117	Lev23:34.11		
 Lev23:34	Lev23:34.t11	word	of	H2088	Lev23:34.17		
-Lev23:34	Lev23:34.t12	word	the	H2088			Lev23:34.14+Lev23:34.16+Lev23:34.19
+Lev23:34	Lev23:34.t12	word	the	H2088	Lev23:34.14		
 Lev23:34	Lev23:34.t13	word	seventh	H7637	Lev23:34.15		
 Lev23:34	Lev23:34.t14	word	month	H2320	Lev23:34.13		
 Lev23:34	Lev23:34.t15	word	the	H2282			Lev23:34.14+Lev23:34.16+Lev23:34.19

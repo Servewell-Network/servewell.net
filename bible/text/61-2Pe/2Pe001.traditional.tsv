@@ -67,7 +67,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Pe1:3	2Pe1:3.t14	word	and	G2532	2Pe1:3.11		
 2Pe1:3	2Pe1:3.t15	word	godliness	G2150	2Pe1:3.12		
 2Pe1:3	2Pe1:3.t16	word	through	G1223	2Pe1:3.14		
-2Pe1:3	2Pe1:3.t17	word	the	G3588			2Pe1:3.04+2Pe1:3.08+2Pe1:3.15+2Pe1:3.17
+2Pe1:3	2Pe1:3.t17	word	the	G3588	2Pe1:3.15		
 2Pe1:3	2Pe1:3.t18	word	knowledge	G1922	2Pe1:3.16		
 2Pe1:3	2Pe1:3.t19	word	of	G3588	2Pe1:3.17		
 2Pe1:3	2Pe1:3.t20	word	Him	G3588	2Pe1:3.17		
@@ -112,7 +112,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Pe1:4	2Pe1:4.t29	word	the	G3588			2Pe1:4.03+2Pe1:4.18+2Pe1:4.20
 2Pe1:4	2Pe1:4.t30	word	corruption	G5356	2Pe1:4.24		
 2Pe1:4	2Pe1:4.t31	word	in	G1722	2Pe1:4.19		
-2Pe1:4	2Pe1:4.t32	word	the	G3588			2Pe1:4.03+2Pe1:4.18+2Pe1:4.20
+2Pe1:4	2Pe1:4.t32	word	the	G3588	2Pe1:4.20		
 2Pe1:4	2Pe1:4.t33	word	world	G2889	2Pe1:4.21		
 2Pe1:4	2Pe1:4.t34	word	caused	G1722	2Pe1:4.22		
 2Pe1:4	2Pe1:4.t35	word	by	G1722	2Pe1:4.22		
@@ -239,7 +239,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Pe1:11	2Pe1:11.t6	word	lavish	G4146	2Pe1:11.03		
 2Pe1:11	2Pe1:11.t7	word	reception	G1529	2Pe1:11.07		
 2Pe1:11	2Pe1:11.t8	word	into	G1519	2Pe1:11.08		
-2Pe1:11	2Pe1:11.t9	word	the	G3588			2Pe1:11.06+2Pe1:11.09+2Pe1:11.12
+2Pe1:11	2Pe1:11.t9	word	the	G3588	2Pe1:11.09		
 2Pe1:11	2Pe1:11.t10	word	eternal	G166	2Pe1:11.10		
 2Pe1:11	2Pe1:11.t11	word	kingdom	G932	2Pe1:11.11		
 2Pe1:11	2Pe1:11.t12	word	of	G1473	2Pe1:11.12		
@@ -288,7 +288,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Pe1:13	2Pe1:13.t13	word	I	G1510	2Pe1:13.06		
 2Pe1:13	2Pe1:13.t14	word	[live]	G1510	None		
 2Pe1:13	2Pe1:13.t15	word	in	G1722	2Pe1:13.07		
-2Pe1:13	2Pe1:13.t16	word	the	G3588			2Pe1:13.09
+2Pe1:13	2Pe1:13.t16	word	the	G3588	2Pe1:13.09		
 2Pe1:13	2Pe1:13.t17	word	tent	G4638	2Pe1:13.10		
 2Pe1:13	2Pe1:13.t18	word	[of	G4638	2Pe1:13.10		
 2Pe1:13	2Pe1:13.t19	word	my	G4638	2Pe1:13.10		
@@ -388,7 +388,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Pe1:17	2Pe1:17.t15	word	to	G846	2Pe1:17.11		
 2Pe1:17	2Pe1:17.t16	word	Him	G846	2Pe1:17.11		
 2Pe1:17	2Pe1:17.t17	word	from	G5259	2Pe1:17.03		
-2Pe1:17	2Pe1:17.t18	word	the	G3588			2Pe1:17.14+2Pe1:17.17+2Pe1:17.20
+2Pe1:17	2Pe1:17.t18	word	the	G3588	2Pe1:17.14		
 2Pe1:17	2Pe1:17.t19	word	Majestic	G3169	2Pe1:17.15		
 2Pe1:17	2Pe1:17.t20	word	Glory,	G1391	2Pe1:17.16		
 2Pe1:17	2Pe1:17.t21	word	saying,	G5107	2Pe1:17.12		
@@ -418,7 +418,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Pe1:18	2Pe1:18.t12	word	with	G4862	2Pe1:18.10		
 2Pe1:18	2Pe1:18.t13	word	Him	G846	2Pe1:18.11		
 2Pe1:18	2Pe1:18.t14	word	on	G1722	2Pe1:18.13		
-2Pe1:18	2Pe1:18.t15	word	the	G3588			2Pe1:18.03+2Pe1:18.14+2Pe1:18.16
+2Pe1:18	2Pe1:18.t15	word	the	G3588	2Pe1:18.14		
 2Pe1:18	2Pe1:18.t16	word	holy	G40	2Pe1:18.15		
 2Pe1:18	2Pe1:18.t17	word	mountain.	G3735	2Pe1:18.17		
 2Pe1:19	2Pe1:19.t1	Paragraph Start					
@@ -428,7 +428,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Pe1:19	2Pe1:19.t5	word	the	G3588			2Pe1:19.04+2Pe1:19.25
 2Pe1:19	2Pe1:19.t6	word	word	G3056	2Pe1:19.06		
 2Pe1:19	2Pe1:19.t7	word	of	G4397	2Pe1:19.05		
-2Pe1:19	2Pe1:19.t8	word	the	G4397			2Pe1:19.04+2Pe1:19.25
+2Pe1:19	2Pe1:19.t8	word	the	G4397	2Pe1:19.04		
 2Pe1:19	2Pe1:19.t9	word	prophets	G4397	2Pe1:19.05		
 2Pe1:19	2Pe1:19.t10	word	as	G949	2Pe1:19.03		
 2Pe1:19	2Pe1:19.t11	word	confirmed	G949	2Pe1:19.03		

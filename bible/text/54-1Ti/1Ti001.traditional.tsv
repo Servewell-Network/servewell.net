@@ -157,7 +157,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ti1:8	1Ti1:8.t3	word	we	G1492	1Ti1:8.01		
 1Ti1:8	1Ti1:8.t4	word	know	G1492	1Ti1:8.01		
 1Ti1:8	1Ti1:8.t5	word	that	G3754	1Ti1:8.03		
-1Ti1:8	1Ti1:8.t6	word	the	G3588			1Ti1:8.05
+1Ti1:8	1Ti1:8.t6	word	the	G3588	1Ti1:8.05		
 1Ti1:8	1Ti1:8.t7	word	law	G3551	1Ti1:8.06		
 1Ti1:8	1Ti1:8.t8	word	[is]	G2570	None		
 1Ti1:8	1Ti1:8.t9	word	good,	G2570	1Ti1:8.04		
@@ -227,11 +227,11 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ti1:11	1Ti1:11.t1	word	that	G2596	1Ti1:11.01		
 1Ti1:11	1Ti1:11.t2	word	agrees	G2596	1Ti1:11.01		
 1Ti1:11	1Ti1:11.t3	word	with	G2596	1Ti1:11.01		
-1Ti1:11	1Ti1:11.t4	word	the	G3588			1Ti1:11.02+1Ti1:11.04+1Ti1:11.06
+1Ti1:11	1Ti1:11.t4	word	the	G3588	1Ti1:11.04		
 1Ti1:11	1Ti1:11.t5	word	glorious	G1391	1Ti1:11.05		
 1Ti1:11	1Ti1:11.t6	word	gospel	G2098	1Ti1:11.03		
 1Ti1:11	1Ti1:11.t7	word	of	G3588	1Ti1:11.06		
-1Ti1:11	1Ti1:11.t8	word	the	G3588			1Ti1:11.02+1Ti1:11.04+1Ti1:11.06
+1Ti1:11	1Ti1:11.t8	word	the	G3588	1Ti1:11.06		
 1Ti1:11	1Ti1:11.t9	word	blessed	G3107	1Ti1:11.07		
 1Ti1:11	1Ti1:11.t10	word	God,	G2316	1Ti1:11.08		
 1Ti1:11	1Ti1:11.t11	word	with	G3739	1Ti1:11.09		
@@ -287,7 +287,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ti1:13	1Ti1:13.t23	word	shown	G1653	1Ti1:13.10		
 1Ti1:13	1Ti1:13.t24	word	mercy.	G1653	1Ti1:13.10		
 1Ti1:14	1Ti1:14.t1	word	And	G1161	1Ti1:14.10		
-1Ti1:14	1Ti1:14.t2	word	the	G3588			1Ti1:14.03+1Ti1:14.05+1Ti1:14.12
+1Ti1:14	1Ti1:14.t2	word	the	G3588	1Ti1:14.03		
 1Ti1:14	1Ti1:14.t3	word	grace	G5485	1Ti1:14.04		
 1Ti1:14	1Ti1:14.t4	word	of	G1473	1Ti1:14.05		
 1Ti1:14	1Ti1:14.t5	word	our	G1473	1Ti1:14.06		
@@ -320,7 +320,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ti1:15	1Ti1:15.t12	word	Jesus	G2424	1Ti1:15.10		
 1Ti1:15	1Ti1:15.t13	word	came	G2064	1Ti1:15.11		
 1Ti1:15	1Ti1:15.t14	word	into	G1519	1Ti1:15.12		
-1Ti1:15	1Ti1:15.t15	word	the	G3588			1Ti1:15.02+1Ti1:15.13
+1Ti1:15	1Ti1:15.t15	word	the	G3588	1Ti1:15.13		
 1Ti1:15	1Ti1:15.t16	word	world	G2889	1Ti1:15.14		
 1Ti1:15	1Ti1:15.t17	word	to	G4982	1Ti1:15.16		
 1Ti1:15	1Ti1:15.t18	word	save	G4982	1Ti1:15.16		
@@ -400,7 +400,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ti1:18	1Ti1:18.t11	word	in	G2596	1Ti1:18.08		
 1Ti1:18	1Ti1:18.t12	word	keeping	G2596	1Ti1:18.08		
 1Ti1:18	1Ti1:18.t13	word	with	G2596	1Ti1:18.08		
-1Ti1:18	1Ti1:18.t14	word	the	G3588			1Ti1:18.02+1Ti1:18.09+1Ti1:18.18
+1Ti1:18	1Ti1:18.t14	word	the	G3588	1Ti1:18.09		
 1Ti1:18	1Ti1:18.t15	word	previous	G4254	1Ti1:18.10		
 1Ti1:18	1Ti1:18.t16	word	prophecies	G4394	1Ti1:18.13		
 1Ti1:18	1Ti1:18.t17	word	about	G1909	1Ti1:18.11		
@@ -412,7 +412,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ti1:18	1Ti1:18.t23	word	you	G4754	1Ti1:18.12		
 1Ti1:18	1Ti1:18.t24	word	may	G4754	1Ti1:18.15		
 1Ti1:18	1Ti1:18.t25	word	fight	G4754	1Ti1:18.15		
-1Ti1:18	1Ti1:18.t26	word	the	G3588			1Ti1:18.02+1Ti1:18.09+1Ti1:18.18
+1Ti1:18	1Ti1:18.t26	word	the	G3588	1Ti1:18.18		
 1Ti1:18	1Ti1:18.t27	word	good	G2570	1Ti1:18.19		
 1Ti1:18	1Ti1:18.t28	word	fight,	G4752	1Ti1:18.20		
 1Ti1:19	1Ti1:19.t1	word	holding	G2192	1Ti1:19.01		

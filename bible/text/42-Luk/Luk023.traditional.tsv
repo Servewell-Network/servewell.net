@@ -48,10 +48,10 @@ Luk23:3	Luk23:3.t4	word	asked	G2065	Luk23:3.04
 Luk23:3	Luk23:3.t5	word	Him,	G846	Luk23:3.05		
 Luk23:3	Luk23:3.t6	word	“Are	G1510	Luk23:3.08		
 Luk23:3	Luk23:3.t7	word	You	G4771	Luk23:3.18		
-Luk23:3	Luk23:3.t8	word	the	G3588			Luk23:3.01+Luk23:3.09+Luk23:3.11+Luk23:3.13
+Luk23:3	Luk23:3.t8	word	the	G3588	Luk23:3.09		
 Luk23:3	Luk23:3.t9	word	King	G935	Luk23:3.10		
 Luk23:3	Luk23:3.t10	word	of	G3588	Luk23:3.11		
-Luk23:3	Luk23:3.t11	word	the	G3588			Luk23:3.01+Luk23:3.09+Luk23:3.11+Luk23:3.13
+Luk23:3	Luk23:3.t11	word	the	G3588	Luk23:3.11		
 Luk23:3	Luk23:3.t12	word	Jews?”	G2453	Luk23:3.12		
 Luk23:3	Luk23:3.t13	Paragraph Start					
 Luk23:3	Luk23:3.t14	word	“You	G4771	Luk23:3.18		
@@ -66,11 +66,11 @@ Luk23:4	Luk23:4.t2	word	Then	G1161	Luk23:4.02
 Luk23:4	Luk23:4.t3	word	Pilate	G4091	Luk23:4.03		
 Luk23:4	Luk23:4.t4	word	said	G2036	Luk23:4.04		
 Luk23:4	Luk23:4.t5	word	to	G4314	Luk23:4.05		
-Luk23:4	Luk23:4.t6	word	the	G3588			Luk23:4.01+Luk23:4.06+Luk23:4.09+Luk23:4.15
+Luk23:4	Luk23:4.t6	word	the	G3588	Luk23:4.06		
 Luk23:4	Luk23:4.t7	word	chief	G749	Luk23:4.07		
 Luk23:4	Luk23:4.t8	word	priests	G749	Luk23:4.07		
 Luk23:4	Luk23:4.t9	word	and	G2532	Luk23:4.08		
-Luk23:4	Luk23:4.t10	word	the	G3588			Luk23:4.01+Luk23:4.06+Luk23:4.09+Luk23:4.15
+Luk23:4	Luk23:4.t10	word	the	G3588	Luk23:4.09		
 Luk23:4	Luk23:4.t11	word	crowds,	G3793	Luk23:4.10		
 Luk23:4	Luk23:4.t12	word	“I	G2147	Luk23:4.12		
 Luk23:4	Luk23:4.t13	word	find	G2147	Luk23:4.12		
@@ -90,7 +90,7 @@ Luk23:5	Luk23:5.t5	word	insisting,	G2001	Luk23:5.03
 Luk23:5	Luk23:5.t6	word	“He	G383	Luk23:5.06		
 Luk23:5	Luk23:5.t7	word	stirs	G383	Luk23:5.06		
 Luk23:5	Luk23:5.t8	word	up	G383	Luk23:5.06		
-Luk23:5	Luk23:5.t9	word	the	G3588			Luk23:5.01+Luk23:5.07+Luk23:5.12+Luk23:5.17
+Luk23:5	Luk23:5.t9	word	the	G3588	Luk23:5.07		
 Luk23:5	Luk23:5.t10	word	people	G2992	Luk23:5.08		
 Luk23:5	Luk23:5.t11	word	all	G3650	Luk23:5.11		
 Luk23:5	Luk23:5.t12	word	over	G2596	Luk23:5.10		
@@ -118,7 +118,7 @@ Luk23:6	Luk23:6.t6	word	[this],	G191	None
 Luk23:6	Luk23:6.t7	word	he	G1905	Luk23:6.05		
 Luk23:6	Luk23:6.t8	word	asked	G1905	Luk23:6.05		
 Luk23:6	Luk23:6.t9	word	if	G1487	Luk23:6.06		
-Luk23:6	Luk23:6.t10	word	the	G3588			Luk23:6.07
+Luk23:6	Luk23:6.t10	word	the	G3588	Luk23:6.07		
 Luk23:6	Luk23:6.t11	word	man	G444	Luk23:6.08		
 Luk23:6	Luk23:6.t12	word	was	G1510	Luk23:6.10		
 Luk23:6	Luk23:6.t13	word	a	G1057			Luk23:6.07
@@ -191,7 +191,7 @@ Luk23:9	Luk23:9.t10	word	no	G611	Luk23:9.09
 Luk23:9	Luk23:9.t11	word	answer.	G611	Luk23:9.10		
 Luk23:10	Luk23:10.t1	Paragraph Start					
 Luk23:10	Luk23:10.t2	word	Meanwhile,	G1161	Luk23:10.02		
-Luk23:10	Luk23:10.t3	word	the	G3588			Luk23:10.03+Luk23:10.06
+Luk23:10	Luk23:10.t3	word	the	G3588	Luk23:10.03		
 Luk23:10	Luk23:10.t4	word	chief	G749	Luk23:10.04		
 Luk23:10	Luk23:10.t5	word	priests	G749	Luk23:10.04		
 Luk23:10	Luk23:10.t6	word	and	G2532	Luk23:10.05		
@@ -245,13 +245,13 @@ Luk23:13	Luk23:13.t4	word	Then	G1161	Luk23:13.02
 Luk23:13	Luk23:13.t5	word	Pilate	G4091	Luk23:13.01		
 Luk23:13	Luk23:13.t6	word	called	G4779	Luk23:13.03		
 Luk23:13	Luk23:13.t7	word	together	G4779	Luk23:13.03		
-Luk23:13	Luk23:13.t8	word	the	G3588			Luk23:13.04+Luk23:13.07+Luk23:13.10
+Luk23:13	Luk23:13.t8	word	the	G3588	Luk23:13.04		
 Luk23:13	Luk23:13.t9	word	chief	G749	Luk23:13.05		
 Luk23:13	Luk23:13.t10	word	priests,	G749	Luk23:13.05		
-Luk23:13	Luk23:13.t11	word	the	G3588			Luk23:13.04+Luk23:13.07+Luk23:13.10
+Luk23:13	Luk23:13.t11	word	the	G3588	Luk23:13.07		
 Luk23:13	Luk23:13.t12	word	rulers,	G758	Luk23:13.08		
 Luk23:13	Luk23:13.t13	word	and	G2532	Luk23:13.09		
-Luk23:13	Luk23:13.t14	word	the	G3588			Luk23:13.04+Luk23:13.07+Luk23:13.10
+Luk23:13	Luk23:13.t14	word	the	G3588	Luk23:13.10		
 Luk23:13	Luk23:13.t15	word	people,	G2992	Luk23:13.11		
 Luk23:14	Luk23:14.t1	word	[and]	G2036	None		
 Luk23:14	Luk23:14.t2	word	said	G2036	Luk23:14.01		
@@ -267,7 +267,7 @@ Luk23:14	Luk23:14.t11	word	[one	G5613	None
 Luk23:14	Luk23:14.t12	word	who]	G5613	None		
 Luk23:14	Luk23:14.t13	word	was	G654	Luk23:14.10		
 Luk23:14	Luk23:14.t14	word	inciting	G654	Luk23:14.10		
-Luk23:14	Luk23:14.t15	word	the	G3588			Luk23:14.06+Luk23:14.11+Luk23:14.22
+Luk23:14	Luk23:14.t15	word	the	G3588	Luk23:14.11		
 Luk23:14	Luk23:14.t16	word	people	G2992	Luk23:14.12		
 Luk23:14	Luk23:14.t17	word	{to	G2992	None		
 Luk23:14	Luk23:14.t18	word	rebellion}.	G2992	None		
@@ -343,7 +343,7 @@ Luk23:19	Luk23:19.t5	word	for	G1223	Luk23:19.03
 Luk23:19	Luk23:19.t6	word	an	G5100			Luk23:19.08+Luk23:19.14
 Luk23:19	Luk23:19.t7	word	insurrection	G4714	Luk23:19.04		
 Luk23:19	Luk23:19.t8	word	in	G1722	Luk23:19.07		
-Luk23:19	Luk23:19.t9	word	the	G3588			Luk23:19.08+Luk23:19.14
+Luk23:19	Luk23:19.t9	word	the	G3588	Luk23:19.08		
 Luk23:19	Luk23:19.t10	word	city,	G4172	Luk23:19.09		
 Luk23:19	Luk23:19.t11	word	and	G2532	Luk23:19.10		
 Luk23:19	Luk23:19.t12	word	for	G5408	Luk23:19.11		
@@ -470,7 +470,7 @@ Luk23:26	Luk23:26.t21	word	country,	G68	Luk23:26.12
 Luk23:26	Luk23:26.t22	word	[and]	G2007	None		
 Luk23:26	Luk23:26.t23	word	they	G2007	Luk23:26.13		
 Luk23:26	Luk23:26.t24	word	put	G2007	Luk23:26.13		
-Luk23:26	Luk23:26.t25	word	the	G3588			Luk23:26.09+Luk23:26.15+Luk23:26.19
+Luk23:26	Luk23:26.t25	word	the	G3588	Luk23:26.15		
 Luk23:26	Luk23:26.t26	word	cross	G4716	Luk23:26.16		
 Luk23:26	Luk23:26.t27	word	on	G846	Luk23:26.05		
 Luk23:26	Luk23:26.t28	word	him	G846	Luk23:26.14		
@@ -530,10 +530,10 @@ Luk23:29	Luk23:29.t8	word	will	G2046	Luk23:29.07
 Luk23:29	Luk23:29.t9	word	say,	G2046	Luk23:29.07		
 Luk23:29	Luk23:29.t10	word	‘Blessed	G3107	Luk23:29.08		
 Luk23:29	Luk23:29.t11	word	[are]	G3107	None		
-Luk23:29	Luk23:29.t12	word	the	G3588			Luk23:29.09+Luk23:29.12
+Luk23:29	Luk23:29.t12	word	the	G3588	Luk23:29.09		
 Luk23:29	Luk23:29.t13	word	barren	G4723	Luk23:29.10		
 Luk23:29	Luk23:29.t14	word	[women],	G4723	None		
-Luk23:29	Luk23:29.t15	word	the	G3588			Luk23:29.09+Luk23:29.12
+Luk23:29	Luk23:29.t15	word	the	G3588	Luk23:29.12		
 Luk23:29	Luk23:29.t16	word	wombs	G2836	Luk23:29.13		
 Luk23:29	Luk23:29.t17	word	that	G3739	Luk23:29.14		
 Luk23:29	Luk23:29.t18	word	never	G3756	Luk23:29.15		
@@ -552,7 +552,7 @@ Luk23:30	Luk23:30.t6	word	‘they	G3004	Luk23:30.03
 Luk23:30	Luk23:30.t7	word	will	G3004	Luk23:30.03		
 Luk23:30	Luk23:30.t8	word	say	G3004	Luk23:30.03		
 Luk23:30	Luk23:30.t9	word	to	G3588	Luk23:30.04		
-Luk23:30	Luk23:30.t10	word	the	G3588			Luk23:30.04+Luk23:30.10
+Luk23:30	Luk23:30.t10	word	the	G3588	Luk23:30.04		
 Luk23:30	Luk23:30.t11	word	mountains,	G3735	Luk23:30.05		
 Luk23:30	Luk23:30.t12	word	“Fall	G4098	Luk23:30.06		
 Luk23:30	Luk23:30.t13	word	on	G1909	Luk23:30.07		
@@ -560,7 +560,7 @@ Luk23:30	Luk23:30.t14	word	us!”	G1473	Luk23:30.08
 Luk23:30	Luk23:30.t15	Paragraph Start					
 Luk23:30	Luk23:30.t16	word	and	G2532	Luk23:30.09		
 Luk23:30	Luk23:30.t17	word	to	G3588	Luk23:30.10		
-Luk23:30	Luk23:30.t18	word	the	G3588			Luk23:30.04+Luk23:30.10
+Luk23:30	Luk23:30.t18	word	the	G3588	Luk23:30.10		
 Luk23:30	Luk23:30.t19	word	hills,	G1015	Luk23:30.11		
 Luk23:30	Luk23:30.t20	word	“Cover	G2572	Luk23:30.12		
 Luk23:30	Luk23:30.t21	word	us!”’	G1473	Luk23:30.13		
@@ -604,7 +604,7 @@ Luk23:33	Luk23:33.t2	word	When	G3753	Luk23:33.02
 Luk23:33	Luk23:33.t3	word	they	G2064	Luk23:33.03		
 Luk23:33	Luk23:33.t4	word	came	G2064	Luk23:33.03		
 Luk23:33	Luk23:33.t5	word	to	G1909	Luk23:33.04		
-Luk23:33	Luk23:33.t6	word	the	G3588			Luk23:33.05+Luk23:33.07+Luk23:33.14
+Luk23:33	Luk23:33.t6	word	the	G3588	Luk23:33.05		
 Luk23:33	Luk23:33.t7	word	place	G5117	Luk23:33.06		
 Luk23:33	Luk23:33.t8	word	called	G2564	Luk23:33.08		
 Luk23:33	Luk23:33.t9	word	The	G2898			Luk23:33.05+Luk23:33.07+Luk23:33.14
@@ -616,7 +616,7 @@ Luk23:33	Luk23:33.t14	word	Him	G846	Luk23:33.12
 Luk23:33	Luk23:33.t15	word	there,	G1563	Luk23:33.10		
 Luk23:33	Luk23:33.t16	word	along	G2532	Luk23:33.13		
 Luk23:33	Luk23:33.t17	word	with	G2532	Luk23:33.13		
-Luk23:33	Luk23:33.t18	word	the	G3588			Luk23:33.05+Luk23:33.07+Luk23:33.14
+Luk23:33	Luk23:33.t18	word	the	G3588	Luk23:33.14		
 Luk23:33	Luk23:33.t19	word	criminals,	G2557	Luk23:33.15		
 Luk23:33	Luk23:33.t20	word	one	G3739	Luk23:33.16		
 Luk23:33	Luk23:33.t21	word	on	G1537	Luk23:33.18		
@@ -657,12 +657,12 @@ Luk23:34	Luk23:34.t26	word	casting	G906	Luk23:34.18
 Luk23:34	Luk23:34.t27	word	lots.	G2819	Luk23:34.19		
 Luk23:34	Luk23:34.t28	Footnotes	See Psalm 22:18.				
 Luk23:35	Luk23:35.t1	Paragraph Start					
-Luk23:35	Luk23:35.t2	word	The	G3588			Luk23:35.03+Luk23:35.09+Luk23:35.21+Luk23:35.23+Luk23:35.24+Luk23:35.26
+Luk23:35	Luk23:35.t2	word	The	G3588	Luk23:35.03		
 Luk23:35	Luk23:35.t3	word	people	G2992	Luk23:35.04		
 Luk23:35	Luk23:35.t4	word	stood	G2476	Luk23:35.02		
 Luk23:35	Luk23:35.t5	word	watching,	G2334	Luk23:35.05		
 Luk23:35	Luk23:35.t6	word	and	G1161	Luk23:35.07		
-Luk23:35	Luk23:35.t7	word	the	G3588			Luk23:35.03+Luk23:35.09+Luk23:35.21+Luk23:35.23+Luk23:35.24+Luk23:35.26
+Luk23:35	Luk23:35.t7	word	the	G3588	Luk23:35.09		
 Luk23:35	Luk23:35.t8	word	rulers	G758	Luk23:35.10		
 Luk23:35	Luk23:35.t9	word	sneered	G1592	Luk23:35.06		
 Luk23:35	Luk23:35.t10	word	at	G1592	Luk23:35.06		
@@ -679,15 +679,15 @@ Luk23:35	Luk23:35.t20	word	Himself	G1438	Luk23:35.17
 Luk23:35	Luk23:35.t21	word	if	G1487	Luk23:35.18		
 Luk23:35	Luk23:35.t22	word	[He]	G3778	None		
 Luk23:35	Luk23:35.t23	word	is	G1510	Luk23:35.20		
-Luk23:35	Luk23:35.t24	word	the	G3588			Luk23:35.03+Luk23:35.09+Luk23:35.21+Luk23:35.23+Luk23:35.24+Luk23:35.26
+Luk23:35	Luk23:35.t24	word	the	G3588	Luk23:35.21		
 Luk23:35	Luk23:35.t25	word	Christ	G5547	Luk23:35.22		
 Luk23:35	Luk23:35.t26	word	of	G2316	Luk23:35.25		
 Luk23:35	Luk23:35.t27	word	God,	G2316	Luk23:35.25		
-Luk23:35	Luk23:35.t28	word	the	G3588			Luk23:35.03+Luk23:35.09+Luk23:35.21+Luk23:35.23+Luk23:35.24+Luk23:35.26
+Luk23:35	Luk23:35.t28	word	the	G3588	Luk23:35.26		
 Luk23:35	Luk23:35.t29	word	Chosen	G1588	Luk23:35.27		
 Luk23:35	Luk23:35.t30	word	[One].”	G1588	None		
 Luk23:36	Luk23:36.t1	Paragraph Start					
-Luk23:36	Luk23:36.t2	word	The	G3588			Luk23:36.05
+Luk23:36	Luk23:36.t2	word	The	G3588	Luk23:36.05		
 Luk23:36	Luk23:36.t3	word	soldiers	G4757	Luk23:36.06		
 Luk23:36	Luk23:36.t4	word	also	G2532	Luk23:36.04		
 Luk23:36	Luk23:36.t5	word	mocked	G1702	Luk23:36.01		
@@ -704,10 +704,10 @@ Luk23:36	Luk23:36.t15	Footnotes	Or <i>to offer Him wine vinegar</i>
 Luk23:37	Luk23:37.t1	word	“If	G1487	Luk23:37.03		
 Luk23:37	Luk23:37.t2	word	You	G4771	Luk23:37.04		
 Luk23:37	Luk23:37.t3	word	are	G1510	Luk23:37.05		
-Luk23:37	Luk23:37.t4	word	the	G3588			Luk23:37.06+Luk23:37.08
+Luk23:37	Luk23:37.t4	word	the	G3588	Luk23:37.06		
 Luk23:37	Luk23:37.t5	word	King	G935	Luk23:37.07		
 Luk23:37	Luk23:37.t6	word	of	G3588	Luk23:37.06		
-Luk23:37	Luk23:37.t7	word	the	G3588			Luk23:37.06+Luk23:37.08
+Luk23:37	Luk23:37.t7	word	the	G3588	Luk23:37.08		
 Luk23:37	Luk23:37.t8	word	Jews,”	G2453	Luk23:37.09		
 Luk23:37	Luk23:37.t9	word	they	G3004	Luk23:37.02		
 Luk23:37	Luk23:37.t10	word	said,	G3004	Luk23:37.02		
@@ -724,10 +724,10 @@ Luk23:38	Luk23:38.t8	Footnotes	BYZ and TR include <i>written in Greek, Latin, an
 Luk23:38	Luk23:38.t9	Paragraph Start					
 Luk23:38	Luk23:38.t10	word	THIS	G3778	Luk23:38.19		
 Luk23:38	Luk23:38.t11	word	[IS]	G3778	None		
-Luk23:38	Luk23:38.t12	word	THE	G3588			Luk23:38.15+Luk23:38.17
+Luk23:38	Luk23:38.t12	word	THE	G3588	Luk23:38.15		
 Luk23:38	Luk23:38.t13	word	KING	G935	Luk23:38.16		
 Luk23:38	Luk23:38.t14	word	OF	G3588	Luk23:38.17		
-Luk23:38	Luk23:38.t15	word	THE	G3588			Luk23:38.15+Luk23:38.17
+Luk23:38	Luk23:38.t15	word	THE	G3588	Luk23:38.17		
 Luk23:38	Luk23:38.t16	word	JEWS.	G2453	Luk23:38.18		
 Luk23:38	Luk23:38.t17	End Text	</div>				
 Luk23:39	Luk23:39.t1	Paragraph Start					
@@ -745,7 +745,7 @@ Luk23:39	Luk23:39.t12	word	Him.	G846	Luk23:39.07
 Luk23:39	Luk23:39.t13	word	“Are	G4771	Luk23:39.11		
 Luk23:39	Luk23:39.t14	word	You	G4771	Luk23:39.10		
 Luk23:39	Luk23:39.t15	word	not	G3780	Luk23:39.09		
-Luk23:39	Luk23:39.t16	word	the	G3588			Luk23:39.03+Luk23:39.12
+Luk23:39	Luk23:39.t16	word	the	G3588	Luk23:39.12		
 Luk23:39	Luk23:39.t17	word	Christ?”	G5547	Luk23:39.13		
 Luk23:39	Luk23:39.t18	word	he	G3004	Luk23:39.06		
 Luk23:39	Luk23:39.t19	word	said.	G3004	Luk23:39.08		
@@ -755,7 +755,7 @@ Luk23:39	Luk23:39.t22	word	and	G2532	Luk23:39.16
 Luk23:39	Luk23:39.t23	word	us!”	G1473	Luk23:39.17		
 Luk23:40	Luk23:40.t1	Paragraph Start					
 Luk23:40	Luk23:40.t2	word	But	G1161	Luk23:40.02		
-Luk23:40	Luk23:40.t3	word	the	G3588			Luk23:40.03+Luk23:40.11+Luk23:40.15
+Luk23:40	Luk23:40.t3	word	the	G3588	Luk23:40.03		
 Luk23:40	Luk23:40.t4	word	other	G2087	Luk23:40.04		
 Luk23:40	Luk23:40.t5	word	[one]	G2087	None		
 Luk23:40	Luk23:40.t6	word	rebuked	G2008	Luk23:40.05		
@@ -771,7 +771,7 @@ Luk23:40	Luk23:40.t15	word	since	G3754	Luk23:40.13
 Luk23:40	Luk23:40.t16	word	you	G1510	Luk23:40.18		
 Luk23:40	Luk23:40.t17	word	are	G1510	Luk23:40.18		
 Luk23:40	Luk23:40.t18	word	under	G1722	Luk23:40.14		
-Luk23:40	Luk23:40.t19	word	the	G3588			Luk23:40.03+Luk23:40.11+Luk23:40.15
+Luk23:40	Luk23:40.t19	word	the	G3588	Luk23:40.15		
 Luk23:40	Luk23:40.t20	word	same	G846	Luk23:40.16		
 Luk23:40	Luk23:40.t21	word	judgment?	G2917	Luk23:40.17		
 Luk23:41	Luk23:41.t1	word	We	G1473	Luk23:41.02		
@@ -841,23 +841,23 @@ Luk23:44	Luk23:44.t12	word	darkness	G4655	Luk23:44.09
 Luk23:44	Luk23:44.t13	word	came	G1096	Luk23:44.10		
 Luk23:44	Luk23:44.t14	word	over	G1909	Luk23:44.11		
 Luk23:44	Luk23:44.t15	word	all	G3650	Luk23:44.12		
-Luk23:44	Luk23:44.t16	word	the	G3588			Luk23:44.13
+Luk23:44	Luk23:44.t16	word	the	G3588	Luk23:44.13		
 Luk23:44	Luk23:44.t17	word	land	G1093	Luk23:44.14		
 Luk23:44	Luk23:44.t18	word	until	G2193	Luk23:44.15		
 Luk23:44	Luk23:44.t19	word	[the]	G1766	None		
 Luk23:44	Luk23:44.t20	word	ninth	G1766	Luk23:44.17		
 Luk23:44	Luk23:44.t21	word	hour.	G5610	Luk23:44.16		
 Luk23:44	Luk23:44.t22	Footnotes	That is, from noon until three in the afternoon				
-Luk23:45	Luk23:45.t1	word	The	G3588			Luk23:45.02+Luk23:45.08+Luk23:45.10
+Luk23:45	Luk23:45.t1	word	The	G3588	Luk23:45.02		
 Luk23:45	Luk23:45.t2	word	sun	G2246	Luk23:45.03		
 Luk23:45	Luk23:45.t3	word	was	G1587	Luk23:45.06		
 Luk23:45	Luk23:45.t4	word	darkened,	G1587	Luk23:45.04		
 Luk23:45	Luk23:45.t5	Footnotes	Or <i>failed</i> or <i>was obscured</i>; BYZ and TR <i>became dark</i>				
 Luk23:45	Luk23:45.t6	word	and	G1161	Luk23:45.05		
-Luk23:45	Luk23:45.t7	word	the	G3588			Luk23:45.02+Luk23:45.08+Luk23:45.10
+Luk23:45	Luk23:45.t7	word	the	G3588	Luk23:45.08		
 Luk23:45	Luk23:45.t8	word	veil	G2665	Luk23:45.09		
 Luk23:45	Luk23:45.t9	word	of	G3588	Luk23:45.08		
-Luk23:45	Luk23:45.t10	word	the	G3588			Luk23:45.02+Luk23:45.08+Luk23:45.10
+Luk23:45	Luk23:45.t10	word	the	G3588	Luk23:45.10		
 Luk23:45	Luk23:45.t11	word	temple	G3485	Luk23:45.11		
 Luk23:45	Luk23:45.t12	word	was	G4977	Luk23:45.06		
 Luk23:45	Luk23:45.t13	word	torn	G4977	Luk23:45.06		
@@ -895,7 +895,7 @@ Luk23:46	Luk23:46.t28	word	His	G1606	Luk23:46.19
 Luk23:46	Luk23:46.t29	word	last.	G1606	Luk23:46.19		
 Luk23:47	Luk23:47.t1	Paragraph Start					
 Luk23:47	Luk23:47.t2	word	When	G1161	Luk23:47.02		
-Luk23:47	Luk23:47.t3	word	the	G3588			Luk23:47.03+Luk23:47.05+Luk23:47.08+Luk23:47.12
+Luk23:47	Luk23:47.t3	word	the	G3588	Luk23:47.03		
 Luk23:47	Luk23:47.t4	word	centurion	G1543	Luk23:47.04		
 Luk23:47	Luk23:47.t5	word	saw	G3708			
 Luk23:47	Luk23:47.t6	word	what	G3588	Luk23:47.03		
@@ -994,7 +994,7 @@ Luk23:51	Luk23:51.t18	word	[and]	G3739	None
 Luk23:51	Luk23:51.t19	word	was	G4327	Luk23:51.03		
 Luk23:51	Luk23:51.t20	word	waiting	G4327	Luk23:51.18		
 Luk23:51	Luk23:51.t21	word	for	G4327	Luk23:51.18		
-Luk23:51	Luk23:51.t22	word	the	G3588			Luk23:51.05+Luk23:51.08+Luk23:51.14+Luk23:51.21+Luk23:51.23
+Luk23:51	Luk23:51.t22	word	the	G3588	Luk23:51.21		
 Luk23:51	Luk23:51.t23	word	kingdom	G932	Luk23:51.22		
 Luk23:51	Luk23:51.t24	word	of	G2316	Luk23:51.24		
 Luk23:51	Luk23:51.t25	word	God.	G2316	Luk23:51.24		
@@ -1005,7 +1005,7 @@ Luk23:52	Luk23:52.t4	word	Pilate	G4091	Luk23:52.04
 Luk23:52	Luk23:52.t5	word	to	G154	Luk23:52.05		
 Luk23:52	Luk23:52.t6	word	ask	G154	Luk23:52.05		
 Luk23:52	Luk23:52.t7	word	[for]	G154	None		
-Luk23:52	Luk23:52.t8	word	the	G3588			Luk23:52.03+Luk23:52.06+Luk23:52.08
+Luk23:52	Luk23:52.t8	word	the	G3588	Luk23:52.06		
 Luk23:52	Luk23:52.t9	word	body	G4983	Luk23:52.07		
 Luk23:52	Luk23:52.t10	word	of	G2424	Luk23:52.09		
 Luk23:52	Luk23:52.t11	word	Jesus.	G2424	Luk23:52.09		
@@ -1048,7 +1048,7 @@ Luk23:54	Luk23:54.t8	word	was	G2020	Luk23:54.07
 Luk23:54	Luk23:54.t9	word	beginning.	G2020	Luk23:54.07		
 Luk23:54	Luk23:54.t10	Footnotes	Or <i>was about to begin</i>				
 Luk23:55	Luk23:55.t1	Paragraph Start					
-Luk23:55	Luk23:55.t2	word	The	G3588			Luk23:55.04+Luk23:55.10+Luk23:55.14+Luk23:55.19
+Luk23:55	Luk23:55.t2	word	The	G3588	Luk23:55.04		
 Luk23:55	Luk23:55.t3	word	women	G1135	Luk23:55.05		
 Luk23:55	Luk23:55.t4	word	who	G3748	Luk23:55.06		
 Luk23:55	Luk23:55.t5	word	had	G4905	Luk23:55.08		
@@ -1061,7 +1061,7 @@ Luk23:55	Luk23:55.t11	word	followed,	G2628	Luk23:55.01
 Luk23:55	Luk23:55.t12	word	[and]	G2300	None		
 Luk23:55	Luk23:55.t13	word	they	G2300	Luk23:55.13		
 Luk23:55	Luk23:55.t14	word	saw	G2300	Luk23:55.13		
-Luk23:55	Luk23:55.t15	word	the	G3588			Luk23:55.04+Luk23:55.10+Luk23:55.14+Luk23:55.19
+Luk23:55	Luk23:55.t15	word	the	G3588	Luk23:55.14		
 Luk23:55	Luk23:55.t16	word	tomb	G3419	Luk23:55.15		
 Luk23:55	Luk23:55.t17	word	and	G2532	Luk23:55.16		
 Luk23:55	Luk23:55.t18	word	how	G5613	Luk23:55.17		
@@ -1085,5 +1085,5 @@ Luk23:56	Luk23:56.t13	word	the	G3588			Luk23:56.08+Luk23:56.13
 Luk23:56	Luk23:56.t14	word	Sabbath,	G4521	Luk23:56.10		
 Luk23:56	Luk23:56.t15	word	according	G2596	Luk23:56.12		
 Luk23:56	Luk23:56.t16	word	to	G2596	Luk23:56.12		
-Luk23:56	Luk23:56.t17	word	the	G3588			Luk23:56.08+Luk23:56.13
+Luk23:56	Luk23:56.t17	word	the	G3588	Luk23:56.13		
 Luk23:56	Luk23:56.t18	word	commandment.	G1785	Luk23:56.14		

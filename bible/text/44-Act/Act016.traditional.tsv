@@ -53,7 +53,7 @@ Act16:3	Act16:3.t13	word	him	G846	Act16:3.11
 Act16:3	Act16:3.t14	word	on	G1223	Act16:3.12		
 Act16:3	Act16:3.t15	word	account	G1223	Act16:3.12		
 Act16:3	Act16:3.t16	word	of	G1223	Act16:3.12		
-Act16:3	Act16:3.t17	word	the	G3588			Act16:3.03+Act16:3.13+Act16:3.15+Act16:3.18+Act16:3.26
+Act16:3	Act16:3.t17	word	the	G3588	Act16:3.13		
 Act16:3	Act16:3.t18	word	Jews	G2453	Act16:3.14		
 Act16:3	Act16:3.t19	word	in	G1722	Act16:3.17		
 Act16:3	Act16:3.t20	word	that	G1565	Act16:3.24		
@@ -78,12 +78,12 @@ Act16:4	Act16:4.t7	word	to	G4172	Act16:4.05
 Act16:4	Act16:4.t8	word	town,	G4172	Act16:4.05		
 Act16:4	Act16:4.t9	word	they	G3860	Act16:4.06		
 Act16:4	Act16:4.t10	word	delivered	G3860	Act16:4.06		
-Act16:4	Act16:4.t11	word	the	G3588			Act16:4.04+Act16:4.09+Act16:4.11+Act16:4.14+Act16:4.17+Act16:4.19
+Act16:4	Act16:4.t11	word	the	G3588	Act16:4.09		
 Act16:4	Act16:4.t12	word	decisions	G1378	Act16:4.10		
 Act16:4	Act16:4.t13	word	handed	G2919	Act16:4.12		
 Act16:4	Act16:4.t14	word	down	G2919	Act16:4.12		
 Act16:4	Act16:4.t15	word	by	G5259	Act16:4.13		
-Act16:4	Act16:4.t16	word	the	G3588			Act16:4.04+Act16:4.09+Act16:4.11+Act16:4.14+Act16:4.17+Act16:4.19
+Act16:4	Act16:4.t16	word	the	G3588	Act16:4.14		
 Act16:4	Act16:4.t17	word	apostles	G652	Act16:4.15		
 Act16:4	Act16:4.t18	word	and	G2532	Act16:4.16		
 Act16:4	Act16:4.t19	word	elders	G4245	Act16:4.18		
@@ -100,7 +100,7 @@ Act16:5	Act16:5.t3	word	churches	G1577	Act16:5.04
 Act16:5	Act16:5.t4	word	were	G4732	Act16:5.05		
 Act16:5	Act16:5.t5	word	strengthened	G4732	Act16:5.05		
 Act16:5	Act16:5.t6	word	in	G3588	Act16:5.06		
-Act16:5	Act16:5.t7	word	the	G3588			Act16:5.01+Act16:5.06+Act16:5.10
+Act16:5	Act16:5.t7	word	the	G3588	Act16:5.06		
 Act16:5	Act16:5.t8	word	faith	G4102	Act16:5.07		
 Act16:5	Act16:5.t9	word	and	G2532	Act16:5.08		
 Act16:5	Act16:5.t10	word	grew	G4052	Act16:5.09		
@@ -110,7 +110,7 @@ Act16:5	Act16:5.t13	word	numbers.	G706	Act16:5.11
 Act16:6	Act16:6.t1	Heading	Paul’s Vision of the Macedonian				
 Act16:6	Act16:6.t2	Paragraph Start					
 Act16:6	Act16:6.t3	word	{After}	G3588	None		
-Act16:6	Act16:6.t4	word	the	G3588			Act16:6.03+Act16:6.06+Act16:6.11+Act16:6.15+Act16:6.18
+Act16:6	Act16:6.t4	word	the	G3588	Act16:6.11		
 Act16:6	Act16:6.t5	word	Holy	G40	Act16:6.12		
 Act16:6	Act16:6.t6	word	Spirit	G4151	Act16:6.13		
 Act16:6	Act16:6.t7	word	had	G2967	Act16:6.09		
@@ -118,7 +118,7 @@ Act16:6	Act16:6.t8	word	prevented	G2967	Act16:6.09
 Act16:6	Act16:6.t9	word	them	G2967	Act16:6.09		
 Act16:6	Act16:6.t10	word	from	G2980	Act16:6.14		
 Act16:6	Act16:6.t11	word	speaking	G2980	Act16:6.14		
-Act16:6	Act16:6.t12	word	the	G3588			Act16:6.03+Act16:6.06+Act16:6.11+Act16:6.15+Act16:6.18
+Act16:6	Act16:6.t12	word	the	G3588	Act16:6.15		
 Act16:6	Act16:6.t13	word	word	G3056	Act16:6.16		
 Act16:6	Act16:6.t14	word	in	G1722	Act16:6.17		
 Act16:6	Act16:6.t15	word	[the	G773	None		
@@ -150,7 +150,7 @@ Act16:7	Act16:7.t12	word	to	G4198	Act16:7.10
 Act16:7	Act16:7.t13	word	enter	G4198	Act16:7.10		
 Act16:7	Act16:7.t14	word	Bithynia,	G978	Act16:7.09		
 Act16:7	Act16:7.t15	word	[but]	G2532	None		
-Act16:7	Act16:7.t16	word	the	G3588			Act16:7.04+Act16:7.08+Act16:7.15
+Act16:7	Act16:7.t16	word	the	G3588	Act16:7.15		
 Act16:7	Act16:7.t17	word	Spirit	G4151	Act16:7.16		
 Act16:7	Act16:7.t18	word	of	G2424	Act16:7.17		
 Act16:7	Act16:7.t19	word	Jesus	G2424	Act16:7.17		
@@ -170,7 +170,7 @@ Act16:8	Act16:8.t9	word	to	G1519	Act16:8.06
 Act16:8	Act16:8.t10	word	Troas.	G5174	Act16:8.07		
 Act16:9	Act16:9.t1	Paragraph Start					
 Act16:9	Act16:9.t2	word	During	G1223	Act16:9.03		
-Act16:9	Act16:9.t3	word	the	G3588			Act16:9.04+Act16:9.06
+Act16:9	Act16:9.t3	word	the	G3588	Act16:9.04		
 Act16:9	Act16:9.t4	word	night,	G3571	Act16:9.05		
 Act16:9	Act16:9.t5	word	Paul	G3972	Act16:9.07		
 Act16:9	Act16:9.t6	word	had	G3708	Act16:9.08		
@@ -199,7 +199,7 @@ Act16:10	Act16:10.t3	word	as	G5613	Act16:10.01
 Act16:10	Act16:10.t4	word	[Paul]	G3708	None		
 Act16:10	Act16:10.t5	word	had	G3708	Act16:10.05		
 Act16:10	Act16:10.t6	word	seen	G3708	Act16:10.05		
-Act16:10	Act16:10.t7	word	the	G3588			Act16:10.03+Act16:10.10+Act16:10.16
+Act16:10	Act16:10.t7	word	the	G3588	Act16:10.03		
 Act16:10	Act16:10.t8	word	vision,	G3705	Act16:10.04		
 Act16:10	Act16:10.t9	word	we	G2212	Act16:10.07		
 Act16:10	Act16:10.t10	word	got	G2212	Act16:10.07		
@@ -264,12 +264,12 @@ Act16:12	Act16:12.t24	word	[several]	G5100	None
 Act16:12	Act16:12.t25	word	days.	G2250	Act16:12.20		
 Act16:13	Act16:13.t1	Paragraph Start					
 Act16:13	Act16:13.t2	word	On	G3588	Act16:13.01		
-Act16:13	Act16:13.t3	word	the	G3588			Act16:13.01+Act16:13.04+Act16:13.08+Act16:13.19
+Act16:13	Act16:13.t3	word	the	G3588	Act16:13.04		
 Act16:13	Act16:13.t4	word	Sabbath	G4521	Act16:13.05		
 Act16:13	Act16:13.t5	word	we	G1831	Act16:13.06		
 Act16:13	Act16:13.t6	word	went	G1831	Act16:13.06		
 Act16:13	Act16:13.t7	word	outside	G1854	Act16:13.07		
-Act16:13	Act16:13.t8	word	the	G3588			Act16:13.01+Act16:13.04+Act16:13.08+Act16:13.19
+Act16:13	Act16:13.t8	word	the	G3588	Act16:13.08		
 Act16:13	Act16:13.t9	word	city	G4439	Act16:13.09		
 Act16:13	Act16:13.t10	word	gate	G4439	Act16:13.09		
 Act16:13	Act16:13.t11	word	along	G3844	Act16:13.10		
@@ -322,7 +322,7 @@ Act16:14	Act16:14.t22	word	a	G4576			Act16:14.10+Act16:14.14+Act16:14.17+Act16:1
 Act16:14	Act16:14.t23	word	worshiper	G4576	Act16:14.09		
 Act16:14	Act16:14.t24	word	of	G3588	Act16:14.10		
 Act16:14	Act16:14.t25	word	God.	G2316	Act16:14.11		
-Act16:14	Act16:14.t26	word	The	G3588			Act16:14.10+Act16:14.14+Act16:14.17+Act16:14.20+Act16:14.23
+Act16:14	Act16:14.t26	word	The	G3588	Act16:14.14		
 Act16:14	Act16:14.t27	word	Lord	G2962	Act16:14.15		
 Act16:14	Act16:14.t28	word	opened	G1272	Act16:14.16		
 Act16:14	Act16:14.t29	word	her	G3739	Act16:14.13		
@@ -351,7 +351,7 @@ Act16:15	Act16:15.t16	word	me	G1473	Act16:15.12
 Act16:15	Act16:15.t17	word	a	G4103			Act16:15.05+Act16:15.14+Act16:15.19
 Act16:15	Act16:15.t18	word	believer	G4103	Act16:15.13		
 Act16:15	Act16:15.t19	word	in	G3588	Act16:15.05		
-Act16:15	Act16:15.t20	word	the	G3588			Act16:15.05+Act16:15.14+Act16:15.19
+Act16:15	Act16:15.t20	word	the	G3588	Act16:15.14		
 Act16:15	Act16:15.t21	word	Lord,	G2962	Act16:15.15		
 Act16:15	Act16:15.t22	word	come	G1525	Act16:15.17		
 Act16:15	Act16:15.t23	word	[and]	G3306	None		
@@ -372,7 +372,7 @@ Act16:16	Act16:16.t6	word	we	G1473	Act16:16.03
 Act16:16	Act16:16.t7	word	were	G4198	Act16:16.03		
 Act16:16	Act16:16.t8	word	going	G4198	Act16:16.03		
 Act16:16	Act16:16.t9	word	to	G1519	Act16:16.05		
-Act16:16	Act16:16.t10	word	the	G3588			Act16:16.06+Act16:16.19
+Act16:16	Act16:16.t10	word	the	G3588	Act16:16.06		
 Act16:16	Act16:16.t11	word	[place	G4335	None		
 Act16:16	Act16:16.t12	word	of]	G4335	None		
 Act16:16	Act16:16.t13	word	prayer,	G4335	Act16:16.07		
@@ -414,7 +414,7 @@ Act16:17	Act16:17.t12	word	men	G444	Act16:17.11
 Act16:17	Act16:17.t13	word	are	G1510	Act16:17.17		
 Act16:17	Act16:17.t14	word	servants	G1401	Act16:17.12		
 Act16:17	Act16:17.t15	word	of	G3588	Act16:17.13		
-Act16:17	Act16:17.t16	word	the	G3588			Act16:17.03+Act16:17.10+Act16:17.13+Act16:17.15
+Act16:17	Act16:17.t16	word	the	G3588	Act16:17.15		
 Act16:17	Act16:17.t17	word	Most	G5310	Act16:17.16		
 Act16:17	Act16:17.t18	word	High	G5310	Act16:17.16		
 Act16:17	Act16:17.t19	word	God,	G2316	Act16:17.14		
@@ -445,7 +445,7 @@ Act16:18	Act16:18.t15	word	turned	G1994	Act16:18.12
 Act16:18	Act16:18.t16	word	[and]	G2036	None		
 Act16:18	Act16:18.t17	word	said	G2036	Act16:18.15		
 Act16:18	Act16:18.t18	word	to	G3588	Act16:18.23		
-Act16:18	Act16:18.t19	word	the	G3588			Act16:18.09+Act16:18.13+Act16:18.19+Act16:18.29
+Act16:18	Act16:18.t19	word	the	G3588	Act16:18.13		
 Act16:18	Act16:18.t20	word	spirit,	G4151	Act16:18.14		
 Act16:18	Act16:18.t21	word	“In	G1722	Act16:18.18		
 Act16:18	Act16:18.t22	word	[the]	G3686	None		
@@ -493,16 +493,16 @@ Act16:19	Act16:19.t20	word	[and]	G1670	None
 Act16:19	Act16:19.t21	word	dragged	G1670	Act16:19.19		
 Act16:19	Act16:19.t22	word	[them]	G1670	None		
 Act16:19	Act16:19.t23	word	before	G1909	Act16:19.23		
-Act16:19	Act16:19.t24	word	the	G3588			Act16:19.03+Act16:19.08+Act16:19.10+Act16:19.14+Act16:19.17+Act16:19.21+Act16:19.24
+Act16:19	Act16:19.t24	word	the	G3588	Act16:19.24		
 Act16:19	Act16:19.t25	word	authorities	G758	Act16:19.25		
 Act16:19	Act16:19.t26	word	in	G1519	Act16:19.20		
-Act16:19	Act16:19.t27	word	the	G3588			Act16:19.03+Act16:19.08+Act16:19.10+Act16:19.14+Act16:19.17+Act16:19.21+Act16:19.24
+Act16:19	Act16:19.t27	word	the	G3588	Act16:19.21		
 Act16:19	Act16:19.t28	word	marketplace.	G58	Act16:19.22		
 Act16:20	Act16:20.t1	word	They	G4317	Act16:20.02		
 Act16:20	Act16:20.t2	word	brought	G4317	Act16:20.02		
 Act16:20	Act16:20.t3	word	them	G4317	Act16:20.02		
 Act16:20	Act16:20.t4	word	to	G3588	Act16:20.04		
-Act16:20	Act16:20.t5	word	the	G3588			Act16:20.04+Act16:20.08+Act16:20.12
+Act16:20	Act16:20.t5	word	the	G3588	Act16:20.04		
 Act16:20	Act16:20.t6	word	magistrates	G4755	Act16:20.05		
 Act16:20	Act16:20.t7	word	[and]	G2036	None		
 Act16:20	Act16:20.t8	word	said,	G2036	Act16:20.06		
@@ -531,7 +531,7 @@ Act16:21	Act16:21.t11	word	adopt	G3858	Act16:21.08
 Act16:21	Act16:21.t12	word	[or]	G3761	None		
 Act16:21	Act16:21.t13	word	practice.”	G4160	Act16:21.10		
 Act16:22	Act16:22.t1	Paragraph Start					
-Act16:22	Act16:22.t2	word	The	G3588			Act16:22.03+Act16:22.08+Act16:22.12
+Act16:22	Act16:22.t2	word	The	G3588	Act16:22.03		
 Act16:22	Act16:22.t3	word	crowd	G3793	Act16:22.04		
 Act16:22	Act16:22.t4	word	joined	G4911	Act16:22.02		
 Act16:22	Act16:22.t5	word	in	G4911	Act16:22.02		
@@ -542,7 +542,7 @@ Act16:22	Act16:22.t9	word	[Paul	G846	None
 Act16:22	Act16:22.t10	word	and	G846	Act16:22.06		
 Act16:22	Act16:22.t11	word	Silas],	G846	None		
 Act16:22	Act16:22.t12	word	and	G2532	Act16:22.07		
-Act16:22	Act16:22.t13	word	the	G3588			Act16:22.03+Act16:22.08+Act16:22.12
+Act16:22	Act16:22.t13	word	the	G3588	Act16:22.08		
 Act16:22	Act16:22.t14	word	magistrates	G4755	Act16:22.09		
 Act16:22	Act16:22.t15	word	ordered	G2753	Act16:22.14		
 Act16:22	Act16:22.t16	word	that	G2753	Act16:22.14		
@@ -567,7 +567,7 @@ Act16:23	Act16:23.t11	word	into	G1519	Act16:23.07
 Act16:23	Act16:23.t12	word	prison	G5438	Act16:23.08		
 Act16:23	Act16:23.t13	word	[and]	G3853	None		
 Act16:23	Act16:23.t14	word	ordered	G3853	Act16:23.09		
-Act16:23	Act16:23.t15	word	the	G3588			Act16:23.10
+Act16:23	Act16:23.t15	word	the	G3588	Act16:23.10		
 Act16:23	Act16:23.t16	word	jailer	G1200	Act16:23.11		
 Act16:23	Act16:23.t17	word	to	G5083	Act16:23.13		
 Act16:23	Act16:23.t18	word	guard	G5083	Act16:23.13		
@@ -581,7 +581,7 @@ Act16:24	Act16:24.t5	word	he	G906	Act16:24.05
 Act16:24	Act16:24.t6	word	placed	G906	Act16:24.05		
 Act16:24	Act16:24.t7	word	them	G846	Act16:24.06		
 Act16:24	Act16:24.t8	word	in	G1519	Act16:24.07		
-Act16:24	Act16:24.t9	word	the	G3588			Act16:24.08+Act16:24.12+Act16:24.17
+Act16:24	Act16:24.t9	word	the	G3588	Act16:24.08		
 Act16:24	Act16:24.t10	word	inner	G2082	Act16:24.09		
 Act16:24	Act16:24.t11	word	cell	G5438	Act16:24.10		
 Act16:24	Act16:24.t12	word	and	G2532	Act16:24.11		
@@ -589,7 +589,7 @@ Act16:24	Act16:24.t13	word	fastened	G805	Act16:24.14
 Act16:24	Act16:24.t14	word	their	G846	Act16:24.15		
 Act16:24	Act16:24.t15	word	feet	G4228	Act16:24.13		
 Act16:24	Act16:24.t16	word	in	G1519	Act16:24.16		
-Act16:24	Act16:24.t17	word	the	G3588			Act16:24.08+Act16:24.12+Act16:24.17
+Act16:24	Act16:24.t17	word	the	G3588	Act16:24.17		
 Act16:24	Act16:24.t18	word	stocks.	G3586	Act16:24.18		
 Act16:25	Act16:25.t1	Heading	The Conversion of the Jailer				
 Act16:25	Act16:25.t2	Paragraph Start					
@@ -606,7 +606,7 @@ Act16:25	Act16:25.t12	word	hymns	G5214	Act16:25.09
 Act16:25	Act16:25.t13	word	to	G3588	Act16:25.09		
 Act16:25	Act16:25.t14	word	God,	G2316	Act16:25.11		
 Act16:25	Act16:25.t15	word	and	G1161	Act16:25.06		
-Act16:25	Act16:25.t16	word	the	G3588			Act16:25.03+Act16:25.10+Act16:25.15
+Act16:25	Act16:25.t16	word	the	G3588	Act16:25.15		
 Act16:25	Act16:25.t17	word	[other]	G1198	None		
 Act16:25	Act16:25.t18	word	prisoners	G1198	Act16:25.16		
 Act16:25	Act16:25.t19	word	were	G1874	Act16:25.12		
@@ -618,15 +618,15 @@ Act16:26	Act16:26.t2	word	a	G3173			Act16:26.08+Act16:26.10+Act16:26.15+Act16:26
 Act16:26	Act16:26.t3	word	strong	G3173	Act16:26.05		
 Act16:26	Act16:26.t4	word	earthquake	G4578	Act16:26.03		
 Act16:26	Act16:26.t5	word	shook	G4531	Act16:26.07		
-Act16:26	Act16:26.t6	word	the	G3588			Act16:26.08+Act16:26.10+Act16:26.15+Act16:26.20
+Act16:26	Act16:26.t6	word	the	G3588	Act16:26.08		
 Act16:26	Act16:26.t7	word	foundations	G2310	Act16:26.09		
 Act16:26	Act16:26.t8	word	of	G3588	Act16:26.19		
-Act16:26	Act16:26.t9	word	the	G3588			Act16:26.08+Act16:26.10+Act16:26.15+Act16:26.20
+Act16:26	Act16:26.t9	word	the	G3588	Act16:26.10		
 Act16:26	Act16:26.t10	word	prison.	G1201	Act16:26.11		
 Act16:26	Act16:26.t11	word	At	G3916	Act16:26.14		
 Act16:26	Act16:26.t12	word	once	G3916	Act16:26.14		
 Act16:26	Act16:26.t13	word	all	G3956	Act16:26.17		
-Act16:26	Act16:26.t14	word	the	G3588			Act16:26.08+Act16:26.10+Act16:26.15+Act16:26.20
+Act16:26	Act16:26.t14	word	the	G3588	Act16:26.15		
 Act16:26	Act16:26.t15	word	doors	G2374	Act16:26.16		
 Act16:26	Act16:26.t16	word	flew	G455	Act16:26.12		
 Act16:26	Act16:26.t17	word	open	G455	Act16:26.12		
@@ -637,13 +637,13 @@ Act16:26	Act16:26.t21	word	came	G447	Act16:26.22
 Act16:26	Act16:26.t22	word	loose.	G447	Act16:26.22		
 Act16:27	Act16:27.t1	Paragraph Start					
 Act16:27	Act16:27.t2	word	[When]	G1161	None		
-Act16:27	Act16:27.t3	word	the	G3588			Act16:27.04+Act16:27.09+Act16:27.11+Act16:27.14+Act16:27.21
+Act16:27	Act16:27.t3	word	the	G3588	Act16:27.04		
 Act16:27	Act16:27.t4	word	jailer	G1200	Act16:27.05		
 Act16:27	Act16:27.t5	word	woke	G1853	Act16:27.01		
 Act16:27	Act16:27.t6	word	up	G1853	Act16:27.01		
 Act16:27	Act16:27.t7	word	and	G2532	Act16:27.06		
 Act16:27	Act16:27.t8	word	saw	G3708	Act16:27.06		
-Act16:27	Act16:27.t9	word	the	G3588			Act16:27.04+Act16:27.09+Act16:27.11+Act16:27.14+Act16:27.21
+Act16:27	Act16:27.t9	word	the	G3588	Act16:27.11		
 Act16:27	Act16:27.t10	word	prison	G5438	Act16:27.12		
 Act16:27	Act16:27.t11	word	doors	G2374	Act16:27.10		
 Act16:27	Act16:27.t12	word	open,	G455	Act16:27.08		
@@ -659,7 +659,7 @@ Act16:27	Act16:27.t21	word	kill	G337	Act16:27.18
 Act16:27	Act16:27.t22	word	himself,	G1438	Act16:27.17		
 Act16:27	Act16:27.t23	word	presuming	G3543	Act16:27.19		
 Act16:27	Act16:27.t24	word	that	G3543	Act16:27.19		
-Act16:27	Act16:27.t25	word	the	G3588			Act16:27.04+Act16:27.09+Act16:27.11+Act16:27.14+Act16:27.21
+Act16:27	Act16:27.t25	word	the	G3588	Act16:27.21		
 Act16:27	Act16:27.t26	word	prisoners	G1198	Act16:27.22		
 Act16:27	Act16:27.t27	word	had	G1628	Act16:27.20		
 Act16:27	Act16:27.t28	word	escaped.	G1628	Act16:27.20		
@@ -714,7 +714,7 @@ Act16:31	Act16:31.t2	word	They	G2036	Act16:31.03
 Act16:31	Act16:31.t3	word	replied,	G2036	Act16:31.03		
 Act16:31	Act16:31.t4	word	“Believe	G4100	Act16:31.04		
 Act16:31	Act16:31.t5	word	in	G1909	Act16:31.05		
-Act16:31	Act16:31.t6	word	the	G3588			Act16:31.01+Act16:31.06+Act16:31.14
+Act16:31	Act16:31.t6	word	the	G3588	Act16:31.06		
 Act16:31	Act16:31.t7	word	Lord	G2962	Act16:31.07		
 Act16:31	Act16:31.t8	word	Jesus	G2424	Act16:31.08		
 Act16:31	Act16:31.t9	word	and	G2532	Act16:31.10		
@@ -731,10 +731,10 @@ Act16:32	Act16:32.t2	word	[Paul	G2980	None
 Act16:32	Act16:32.t3	word	and	G2980	Act16:32.02		
 Act16:32	Act16:32.t4	word	Silas]	G2980	None		
 Act16:32	Act16:32.t5	word	spoke	G2980	Act16:32.02		
-Act16:32	Act16:32.t6	word	the	G3588			Act16:32.04+Act16:32.06+Act16:32.10+Act16:32.12
+Act16:32	Act16:32.t6	word	the	G3588	Act16:32.04		
 Act16:32	Act16:32.t7	word	word	G3056	Act16:32.05		
 Act16:32	Act16:32.t8	word	of	G3588	Act16:32.06		
-Act16:32	Act16:32.t9	word	the	G3588			Act16:32.04+Act16:32.06+Act16:32.10+Act16:32.12
+Act16:32	Act16:32.t9	word	the	G3588	Act16:32.06		
 Act16:32	Act16:32.t10	word	Lord	G2962	Act16:32.07		
 Act16:32	Act16:32.t11	word	to	G846	Act16:32.03		
 Act16:32	Act16:32.t12	word	him	G846	Act16:32.03		
@@ -748,7 +748,7 @@ Act16:33	Act16:33.t1	word	At	G1722	Act16:33.04
 Act16:33	Act16:33.t2	word	that	G1565	Act16:33.05		
 Act16:33	Act16:33.t3	word	hour	G5610	Act16:33.07		
 Act16:33	Act16:33.t4	word	of	G3588	Act16:33.08		
-Act16:33	Act16:33.t5	word	the	G3588			Act16:33.06+Act16:33.08+Act16:33.12+Act16:33.18
+Act16:33	Act16:33.t5	word	the	G3588	Act16:33.08		
 Act16:33	Act16:33.t6	word	night,	G3571	Act16:33.09		
 Act16:33	Act16:33.t7	word	[the	G3880	None		
 Act16:33	Act16:33.t8	word	jailer]	G3880	None		
@@ -801,7 +801,7 @@ Act16:35	Act16:35.t2	Paragraph Start
 Act16:35	Act16:35.t3	word	[When]	G1161	None		
 Act16:35	Act16:35.t4	word	daylight	G2250	Act16:35.01		
 Act16:35	Act16:35.t5	word	came,	G1096	Act16:35.03		
-Act16:35	Act16:35.t6	word	the	G3588			Act16:35.05+Act16:35.07+Act16:35.11
+Act16:35	Act16:35.t6	word	the	G3588	Act16:35.05		
 Act16:35	Act16:35.t7	word	magistrates	G4755	Act16:35.06		
 Act16:35	Act16:35.t8	word	sent	G649	Act16:35.04		
 Act16:35	Act16:35.t9	word	[their]	G3588	None		
@@ -813,11 +813,11 @@ Act16:35	Act16:35.t14	word	“Release	G630	Act16:35.10
 Act16:35	Act16:35.t15	word	those	G1565	Act16:35.13		
 Act16:35	Act16:35.t16	word	men.”	G444	Act16:35.12		
 Act16:36	Act16:36.t1	Paragraph Start					
-Act16:36	Act16:36.t2	word	The	G3588			Act16:36.03+Act16:36.05+Act16:36.09+Act16:36.13
+Act16:36	Act16:36.t2	word	The	G3588	Act16:36.03		
 Act16:36	Act16:36.t3	word	jailer	G1200	Act16:36.04		
 Act16:36	Act16:36.t4	word	informed	G518	Act16:36.01		
 Act16:36	Act16:36.t5	word	Paul:	G3972	Act16:36.10		
-Act16:36	Act16:36.t6	word	“The	G3588			Act16:36.03+Act16:36.05+Act16:36.09+Act16:36.13
+Act16:36	Act16:36.t6	word	“The	G3588	Act16:36.13		
 Act16:36	Act16:36.t7	word	magistrates	G4755	Act16:36.14		
 Act16:36	Act16:36.t8	word	have	G649	Act16:36.12		
 Act16:36	Act16:36.t9	word	sent	G649	Act16:36.12		
@@ -881,13 +881,13 @@ Act16:37	Act16:37.t44	word	us	G1806	Act16:37.27
 Act16:37	Act16:37.t45	word	out!”	G1806	Act16:37.28		
 Act16:38	Act16:38.t1	Paragraph Start					
 Act16:38	Act16:38.t2	word	[So]	G1161	None		
-Act16:38	Act16:38.t3	word	the	G3588			Act16:38.03+Act16:38.05+Act16:38.07
+Act16:38	Act16:38.t3	word	the	G3588	Act16:38.05		
 Act16:38	Act16:38.t4	word	officers	G4465	Act16:38.06		
 Act16:38	Act16:38.t5	word	relayed	G518	Act16:38.01		
 Act16:38	Act16:38.t6	word	this	G3778	Act16:38.09		
 Act16:38	Act16:38.t7	word	message	G4487	Act16:38.08		
 Act16:38	Act16:38.t8	word	to	G3588	Act16:38.03		
-Act16:38	Act16:38.t9	word	the	G3588			Act16:38.03+Act16:38.05+Act16:38.07
+Act16:38	Act16:38.t9	word	the	G3588	Act16:38.03		
 Act16:38	Act16:38.t10	word	magistrates,	G4755	Act16:38.04		
 Act16:38	Act16:38.t11	word	[who]	G1161	None		
 Act16:38	Act16:38.t12	word	were	G5399	Act16:38.11		
@@ -914,7 +914,7 @@ Act16:39	Act16:39.t10	word	requesting	G2065	Act16:39.07
 Act16:39	Act16:39.t11	word	that	G565	Act16:39.08		
 Act16:39	Act16:39.t12	word	they	G565	Act16:39.08		
 Act16:39	Act16:39.t13	word	leave	G565	Act16:39.08		
-Act16:39	Act16:39.t14	word	the	G3588			Act16:39.10
+Act16:39	Act16:39.t14	word	the	G3588	Act16:39.10		
 Act16:39	Act16:39.t15	word	city.	G4172	Act16:39.11		
 Act16:40	Act16:40.t1	word	After	G1831	Act16:40.01		
 Act16:40	Act16:40.t2	word	[Paul	G1831	None		
@@ -923,7 +923,7 @@ Act16:40	Act16:40.t4	word	Silas]	G1831	None
 Act16:40	Act16:40.t5	word	came	G1831	Act16:40.01		
 Act16:40	Act16:40.t6	word	out	G575	Act16:40.03		
 Act16:40	Act16:40.t7	word	of	G575	Act16:40.03		
-Act16:40	Act16:40.t8	word	the	G3588			Act16:40.04+Act16:40.08+Act16:40.13
+Act16:40	Act16:40.t8	word	the	G3588	Act16:40.04		
 Act16:40	Act16:40.t9	word	prison,	G5438	Act16:40.05		
 Act16:40	Act16:40.t10	word	they	G1525	Act16:40.06		
 Act16:40	Act16:40.t11	word	went	G1525	Act16:40.06		
@@ -932,7 +932,7 @@ Act16:40	Act16:40.t13	word	Lydia’s	G3070	Act16:40.09
 Act16:40	Act16:40.t14	word	house	G3070	Act16:40.09		
 Act16:40	Act16:40.t15	word	to	G3708	Act16:40.07		
 Act16:40	Act16:40.t16	word	see	G3708	Act16:40.10		
-Act16:40	Act16:40.t17	word	the	G3588			Act16:40.04+Act16:40.08+Act16:40.13
+Act16:40	Act16:40.t17	word	the	G3588	Act16:40.13		
 Act16:40	Act16:40.t18	word	brothers	G80	Act16:40.14		
 Act16:40	Act16:40.t19	word	and	G3870	Act16:40.16		
 Act16:40	Act16:40.t20	word	encourage	G3870	Act16:40.12		

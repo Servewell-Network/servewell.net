@@ -13,7 +13,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ch35:1	2Ch35:1.t12	word	in	H3389	2Ch35:1.4		
 2Ch35:1	2Ch35:1.t13	word	Jerusalem,	H3389	2Ch35:1.5		
 2Ch35:1	2Ch35:1.t14	word	and	H6453	2Ch35:1.9		
-2Ch35:1	2Ch35:1.t15	word	the	H6453			2Ch35:1.11+2Ch35:1.18
+2Ch35:1	2Ch35:1.t15	word	the	H6453	2Ch35:1.11		
 2Ch35:1	2Ch35:1.t16	word	Passover	H6453	2Ch35:1.12		
 2Ch35:1	2Ch35:1.t17	word	lamb	H6453	2Ch35:1.12		
 2Ch35:1	2Ch35:1.t18	word	was	H7819	2Ch35:1.10		
@@ -390,7 +390,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ch35:14	2Ch35:14.t9	word	the	H3548	2Ch35:14.10		
 2Ch35:14	2Ch35:14.t10	word	priests,	H3548	2Ch35:14.8		
 2Ch35:14	2Ch35:14.t11	word	since	H3588	2Ch35:14.9		
-2Ch35:14	2Ch35:14.t12	word	the	H3548			2Ch35:14.10+2Ch35:14.16+2Ch35:14.19+2Ch35:14.25
+2Ch35:14	2Ch35:14.t12	word	the	H3548	2Ch35:14.10		
 2Ch35:14	2Ch35:14.t13	word	priests,	H3548	2Ch35:14.11		
 2Ch35:14	2Ch35:14.t14	word	the	H1121			2Ch35:14.10+2Ch35:14.16+2Ch35:14.19+2Ch35:14.25
 2Ch35:14	2Ch35:14.t15	word	descendants	H1121	2Ch35:14.12		

@@ -76,7 +76,7 @@ Jud1:3	Jud1:3.t35	word	once	G530	Jud1:3.19
 Jud1:3	Jud1:3.t36	word	for	G530	Jud1:3.19		
 Jud1:3	Jud1:3.t37	word	all	G530	Jud1:3.19		
 Jud1:3	Jud1:3.t38	word	to	G3588	Jud1:3.21		
-Jud1:3	Jud1:3.t39	word	the	G3588			Jud1:3.08+Jud1:3.18+Jud1:3.21
+Jud1:3	Jud1:3.t39	word	the	G3588	Jud1:3.21		
 Jud1:3	Jud1:3.t40	word	saints.	G40	Jud1:3.22		
 Jud1:4	Jud1:4.t1	word	For	G1063	Jud1:4.02		
 Jud1:4	Jud1:4.t2	word	certain	G5100	Jud1:4.03		
@@ -238,14 +238,14 @@ Jud1:8	Jud1:8.t16	word	glorious	G1391	Jud1:8.12
 Jud1:8	Jud1:8.t17	word	[beings].	G1391	None		
 Jud1:9	Jud1:9.t1	word	But	G1161	Jud1:9.02		
 Jud1:9	Jud1:9.t2	word	[even]	G1161	None		
-Jud1:9	Jud1:9.t3	word	the	G3588			Jud1:9.01+Jud1:9.04+Jud1:9.07+Jud1:9.12
+Jud1:9	Jud1:9.t3	word	the	G3588	Jud1:9.04		
 Jud1:9	Jud1:9.t4	word	archangel	G743	Jud1:9.05		
 Jud1:9	Jud1:9.t5	word	Michael,	G3413	Jud1:9.03		
 Jud1:9	Jud1:9.t6	word	when	G3753	Jud1:9.06		
 Jud1:9	Jud1:9.t7	word	he	G1252	Jud1:9.22		
 Jud1:9	Jud1:9.t8	word	disputed	G1252	Jud1:9.09		
 Jud1:9	Jud1:9.t9	word	with	G3588	Jud1:9.07		
-Jud1:9	Jud1:9.t10	word	the	G3588			Jud1:9.01+Jud1:9.04+Jud1:9.07+Jud1:9.12
+Jud1:9	Jud1:9.t10	word	the	G3588	Jud1:9.07		
 Jud1:9	Jud1:9.t11	word	devil	G1228	Jud1:9.08		
 Jud1:9	Jud1:9.t12	word	over	G4012	Jud1:9.11		
 Jud1:9	Jud1:9.t13	word	the	G3588			Jud1:9.01+Jud1:9.04+Jud1:9.07+Jud1:9.12
@@ -298,7 +298,7 @@ Jud1:11	Jud1:11.t3	word	them!	G846	Jud1:11.02
 Jud1:11	Jud1:11.t4	word	They	G4198	Jud1:11.08		
 Jud1:11	Jud1:11.t5	word	have	G4198	Jud1:11.08		
 Jud1:11	Jud1:11.t6	word	traveled	G4198	Jud1:11.08		
-Jud1:11	Jud1:11.t7	word	the	G3588			Jud1:11.04+Jud1:11.06+Jud1:11.10+Jud1:11.12+Jud1:11.17+Jud1:11.19
+Jud1:11	Jud1:11.t7	word	the	G3588	Jud1:11.04		
 Jud1:11	Jud1:11.t8	word	path	G3598	Jud1:11.05		
 Jud1:11	Jud1:11.t9	word	of	G2535	Jud1:11.07		
 Jud1:11	Jud1:11.t10	word	Cain;	G2535	Jud1:11.07		
@@ -308,7 +308,7 @@ Jud1:11	Jud1:11.t13	word	rushed	G1632	Jud1:11.15
 Jud1:11	Jud1:11.t14	word	for	G3408	Jud1:11.14		
 Jud1:11	Jud1:11.t15	word	profit	G3408	Jud1:11.14		
 Jud1:11	Jud1:11.t16	word	into	G3588	Jud1:11.10		
-Jud1:11	Jud1:11.t17	word	the	G3588			Jud1:11.04+Jud1:11.06+Jud1:11.10+Jud1:11.12+Jud1:11.17+Jud1:11.19
+Jud1:11	Jud1:11.t17	word	the	G3588	Jud1:11.10		
 Jud1:11	Jud1:11.t18	word	error	G4106	Jud1:11.11		
 Jud1:11	Jud1:11.t19	word	of	G903	Jud1:11.13		
 Jud1:11	Jud1:11.t20	word	Balaam;	G903	Jud1:11.13		
@@ -466,7 +466,7 @@ Jud1:17	Jud1:17.t8	word	what	G3588	Jud1:17.05
 Jud1:17	Jud1:17.t9	word	was	G4302	Jud1:17.07		
 Jud1:17	Jud1:17.t10	word	foretold	G4302	Jud1:17.07		
 Jud1:17	Jud1:17.t11	word	by	G5259	Jud1:17.09		
-Jud1:17	Jud1:17.t12	word	the	G3588			Jud1:17.05+Jud1:17.07+Jud1:17.10+Jud1:17.12
+Jud1:17	Jud1:17.t12	word	the	G3588	Jud1:17.10		
 Jud1:17	Jud1:17.t13	word	apostles	G652	Jud1:17.11		
 Jud1:17	Jud1:17.t14	word	of	G1473	Jud1:17.12		
 Jud1:17	Jud1:17.t15	word	our	G1473	Jud1:17.13		
@@ -497,7 +497,7 @@ Jud1:18	Jud1:18.t21	word	desires.”	G1939	Jud1:18.14
 Jud1:18	Jud1:18.t22	Footnotes	See 2 Peter 3:3.				
 Jud1:19	Jud1:19.t1	word	These	G3778	Jud1:19.01		
 Jud1:19	Jud1:19.t2	word	are	G1510	Jud1:19.02		
-Jud1:19	Jud1:19.t3	word	the	G3588			Jud1:19.03
+Jud1:19	Jud1:19.t3	word	the	G3588	Jud1:19.03		
 Jud1:19	Jud1:19.t4	word	[ones	G3588	None		
 Jud1:19	Jud1:19.t5	word	who]	G3588	None		
 Jud1:19	Jud1:19.t6	word	cause	G592	Jud1:19.04		
@@ -539,7 +539,7 @@ Jud1:21	Jud1:21.t7	word	God	G2316	Jud1:21.04
 Jud1:21	Jud1:21.t8	word	as	G4327	Jud1:21.06		
 Jud1:21	Jud1:21.t9	word	you	G4327	Jud1:21.06		
 Jud1:21	Jud1:21.t10	word	await	G4327	Jud1:21.06		
-Jud1:21	Jud1:21.t11	word	the	G3588			Jud1:21.07+Jud1:21.09
+Jud1:21	Jud1:21.t11	word	the	G3588	Jud1:21.07		
 Jud1:21	Jud1:21.t12	word	mercy	G1656	Jud1:21.08		
 Jud1:21	Jud1:21.t13	word	of	G1473	Jud1:21.09		
 Jud1:21	Jud1:21.t14	word	our	G1473	Jud1:21.07		
@@ -583,7 +583,7 @@ Jud1:23	Jud1:23.t20	word	the	G3588			Jud1:23.05+Jud1:23.15+Jud1:23.17
 Jud1:23	Jud1:23.t21	word	clothing	G5509	Jud1:23.20		
 Jud1:23	Jud1:23.t22	word	stained	G4695	Jud1:23.19		
 Jud1:23	Jud1:23.t23	word	by	G575	Jud1:23.16		
-Jud1:23	Jud1:23.t24	word	the	G3588			Jud1:23.05+Jud1:23.15+Jud1:23.17
+Jud1:23	Jud1:23.t24	word	the	G3588	Jud1:23.17		
 Jud1:23	Jud1:23.t25	word	flesh.	G4561	Jud1:23.18		
 Jud1:24	Jud1:24.t1	Heading	Doxology				
 Jud1:24	Jud1:24.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../romans/16.htm#25|>Romans 16:25–27</a>)</span>				

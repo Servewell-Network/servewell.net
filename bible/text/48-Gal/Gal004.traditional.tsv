@@ -10,7 +10,7 @@ Gal4:1	Gal4:1.t8	word	that]	G3004	None
 Gal4:1	Gal4:1.t9	word	as	G1909	Gal4:1.04		
 Gal4:1	Gal4:1.t10	word	long	G1909	Gal4:1.04		
 Gal4:1	Gal4:1.t11	word	as	G1909	Gal4:1.04		
-Gal4:1	Gal4:1.t12	word	the	G3588			Gal4:1.06
+Gal4:1	Gal4:1.t12	word	the	G3588	Gal4:1.06		
 Gal4:1	Gal4:1.t13	word	heir	G2818	Gal4:1.07		
 Gal4:1	Gal4:1.t14	word	is	G1510	Gal4:1.09		
 Gal4:1	Gal4:1.t15	word	a	G3516			Gal4:1.06
@@ -37,7 +37,7 @@ Gal4:2	Gal4:2.t5	word	guardians	G2012	Gal4:2.03
 Gal4:2	Gal4:2.t6	word	and	G2532	Gal4:2.05		
 Gal4:2	Gal4:2.t7	word	trustees	G3623	Gal4:2.06		
 Gal4:2	Gal4:2.t8	word	until	G891	Gal4:2.07		
-Gal4:2	Gal4:2.t9	word	the	G3588			Gal4:2.08+Gal4:2.10
+Gal4:2	Gal4:2.t9	word	the	G3588	Gal4:2.08		
 Gal4:2	Gal4:2.t10	word	date	G4287	Gal4:2.09		
 Gal4:2	Gal4:2.t11	word	set	G4287	Gal4:2.09		
 Gal4:2	Gal4:2.t12	word	by	G3588	Gal4:2.10		
@@ -54,16 +54,16 @@ Gal4:3	Gal4:3.t8	word	we	G1473	Gal4:3.03
 Gal4:3	Gal4:3.t9	word	were	G1510	Gal4:3.12		
 Gal4:3	Gal4:3.t10	word	enslaved	G1402	Gal4:3.13		
 Gal4:3	Gal4:3.t11	word	under	G5259	Gal4:3.07		
-Gal4:3	Gal4:3.t12	word	the	G3588			Gal4:3.08+Gal4:3.10
+Gal4:3	Gal4:3.t12	word	the	G3588	Gal4:3.08		
 Gal4:3	Gal4:3.t13	word	basic	G4747	Gal4:3.09		
 Gal4:3	Gal4:3.t14	word	principles	G4747	Gal4:3.09		
 Gal4:3	Gal4:3.t15	Footnotes	Or <i>elemental forces</i>; similarly in verse 9				
 Gal4:3	Gal4:3.t16	word	of	G3588	Gal4:3.10		
-Gal4:3	Gal4:3.t17	word	the	G3588			Gal4:3.08+Gal4:3.10
+Gal4:3	Gal4:3.t17	word	the	G3588	Gal4:3.10		
 Gal4:3	Gal4:3.t18	word	world.	G2889	Gal4:3.11		
 Gal4:4	Gal4:4.t1	word	But	G1161	Gal4:4.02		
 Gal4:4	Gal4:4.t2	word	when	G3753	Gal4:4.01		
-Gal4:4	Gal4:4.t3	word	the	G3588			Gal4:4.04+Gal4:4.06+Gal4:4.09+Gal4:4.11
+Gal4:4	Gal4:4.t3	word	the	G3588	Gal4:4.06		
 Gal4:4	Gal4:4.t4	word	time	G5550	Gal4:4.07		
 Gal4:4	Gal4:4.t5	word	{had}	G4138	None		
 Gal4:4	Gal4:4.t6	word	fully	G4138	Gal4:4.05		
@@ -101,7 +101,7 @@ Gal4:6	Gal4:6.t4	word	are	G1510	Gal4:6.03
 Gal4:6	Gal4:6.t5	word	sons,	G5207	Gal4:6.04		
 Gal4:6	Gal4:6.t6	word	God	G2316	Gal4:6.07		
 Gal4:6	Gal4:6.t7	word	sent	G1821	Gal4:6.05		
-Gal4:6	Gal4:6.t8	word	the	G3588			Gal4:6.06+Gal4:6.08+Gal4:6.10+Gal4:6.14+Gal4:6.19
+Gal4:6	Gal4:6.t8	word	the	G3588	Gal4:6.08		
 Gal4:6	Gal4:6.t9	word	Spirit	G4151	Gal4:6.09		
 Gal4:6	Gal4:6.t10	word	of	G3588	Gal4:6.10		
 Gal4:6	Gal4:6.t11	word	His	G846	Gal4:6.12		
@@ -437,7 +437,7 @@ Gal4:21	Gal4:21.t15	word	you	G191	Gal4:21.11
 Gal4:21	Gal4:21.t16	word	not	G191	Gal4:21.11		
 Gal4:21	Gal4:21.t17	word	understand	G191	Gal4:21.11		
 Gal4:21	Gal4:21.t18	word	[what]	G191	None		
-Gal4:21	Gal4:21.t19	word	the	G3588			Gal4:21.03+Gal4:21.08
+Gal4:21	Gal4:21.t19	word	the	G3588	Gal4:21.08		
 Gal4:21	Gal4:21.t20	word	law	G3551	Gal4:21.09		
 Gal4:21	Gal4:21.t21	word	[says]?	G3551	None		
 Gal4:22	Gal4:22.t1	word	For	G1063	Gal4:22.02		
@@ -451,21 +451,21 @@ Gal4:22	Gal4:22.t8	word	two	G1417	Gal4:22.05
 Gal4:22	Gal4:22.t9	word	sons,	G5207	Gal4:22.06		
 Gal4:22	Gal4:22.t10	word	one	G1520	Gal4:22.08		
 Gal4:22	Gal4:22.t11	word	by	G1537	Gal4:22.09		
-Gal4:22	Gal4:22.t12	word	the	G3588			Gal4:22.10+Gal4:22.15
+Gal4:22	Gal4:22.t12	word	the	G3588	Gal4:22.10		
 Gal4:22	Gal4:22.t13	word	slave	G3814	Gal4:22.11		
 Gal4:22	Gal4:22.t14	word	woman	G3814	Gal4:22.11		
 Gal4:22	Gal4:22.t15	word	and	G2532	Gal4:22.12		
 Gal4:22	Gal4:22.t16	word	[the	G1520	None		
 Gal4:22	Gal4:22.t17	word	other]	G1520	None		
 Gal4:22	Gal4:22.t18	word	by	G1537	Gal4:22.14		
-Gal4:22	Gal4:22.t19	word	the	G3588			Gal4:22.10+Gal4:22.15
+Gal4:22	Gal4:22.t19	word	the	G3588	Gal4:22.15		
 Gal4:22	Gal4:22.t20	word	free	G1658	Gal4:22.16		
 Gal4:22	Gal4:22.t21	word	[woman].	G1658	None		
 Gal4:22	Gal4:22.t22	Footnotes	See Genesis 16:15 and Genesis 21:2–3.				
 Gal4:23	Gal4:23.t1	word	His	G3588	Gal4:23.02		
 Gal4:23	Gal4:23.t2	word	[son]	G3588	None		
 Gal4:23	Gal4:23.t3	word	by	G1537	Gal4:23.04		
-Gal4:23	Gal4:23.t4	word	the	G3588			Gal4:23.02+Gal4:23.05+Gal4:23.10+Gal4:23.13+Gal4:23.16
+Gal4:23	Gal4:23.t4	word	the	G3588	Gal4:23.05		
 Gal4:23	Gal4:23.t5	word	slave	G3814	Gal4:23.06		
 Gal4:23	Gal4:23.t6	word	woman	G3814	Gal4:23.06		
 Gal4:23	Gal4:23.t7	word	was	G1080	Gal4:23.09		
@@ -478,13 +478,13 @@ Gal4:23	Gal4:23.t13	word	[but]	G1161	None
 Gal4:23	Gal4:23.t14	word	[his	G3588	None		
 Gal4:23	Gal4:23.t15	word	son]	G3588	None		
 Gal4:23	Gal4:23.t16	word	by	G1537	Gal4:23.12		
-Gal4:23	Gal4:23.t17	word	the	G3588			Gal4:23.02+Gal4:23.05+Gal4:23.10+Gal4:23.13+Gal4:23.16
+Gal4:23	Gal4:23.t17	word	the	G3588	Gal4:23.13		
 Gal4:23	Gal4:23.t18	word	free	G1658	Gal4:23.14		
 Gal4:23	Gal4:23.t19	word	[woman]	G1658	None		
 Gal4:23	Gal4:23.t20	word	[was	G1223	None		
 Gal4:23	Gal4:23.t21	word	born]	G1223	None		
 Gal4:23	Gal4:23.t22	word	through	G1223	Gal4:23.15		
-Gal4:23	Gal4:23.t23	word	the	G3588			Gal4:23.02+Gal4:23.05+Gal4:23.10+Gal4:23.13+Gal4:23.16
+Gal4:23	Gal4:23.t23	word	the	G3588	Gal4:23.16		
 Gal4:23	Gal4:23.t24	word	promise.	G1860	Gal4:23.17		
 Gal4:24	Gal4:24.t1	Paragraph Start					
 Gal4:24	Gal4:24.t2	word	These	G3748	Gal4:24.01		
@@ -523,7 +523,7 @@ Gal4:25	Gal4:25.t8	word	Arabia	G688	Gal4:25.09
 Gal4:25	Gal4:25.t9	word	and	G1161	Gal4:25.11		
 Gal4:25	Gal4:25.t10	word	corresponds	G4960	Gal4:25.10		
 Gal4:25	Gal4:25.t11	word	to	G3588	Gal4:25.12		
-Gal4:25	Gal4:25.t12	word	the	G3588			Gal4:25.01+Gal4:25.08+Gal4:25.12+Gal4:25.18
+Gal4:25	Gal4:25.t12	word	the	G3588	Gal4:25.12		
 Gal4:25	Gal4:25.t13	word	present-day	G3568	Gal4:25.13		
 Gal4:25	Gal4:25.t14	word	Jerusalem,	G2419	Gal4:25.14		
 Gal4:25	Gal4:25.t15	word	because	G1063	Gal4:25.16		
@@ -575,10 +575,10 @@ Gal4:27	Gal4:27.t27	Paragraph Start
 Gal4:27	Gal4:27.t28	word	because	G3754	Gal4:27.14		
 Gal4:27	Gal4:27.t29	word	more	G3123	Gal4:27.20		
 Gal4:27	Gal4:27.t30	word	[are]	G3588	None		
-Gal4:27	Gal4:27.t31	word	the	G3588			Gal4:27.05+Gal4:27.11+Gal4:27.16+Gal4:27.18+Gal4:27.22+Gal4:27.24
+Gal4:27	Gal4:27.t31	word	the	G3588	Gal4:27.16		
 Gal4:27	Gal4:27.t32	word	children	G5043	Gal4:27.17		
 Gal4:27	Gal4:27.t33	word	of	G3588	Gal4:27.18		
-Gal4:27	Gal4:27.t34	word	the	G3588			Gal4:27.05+Gal4:27.11+Gal4:27.16+Gal4:27.18+Gal4:27.22+Gal4:27.24
+Gal4:27	Gal4:27.t34	word	the	G3588	Gal4:27.18		
 Gal4:27	Gal4:27.t35	word	desolate	G2048	Gal4:27.19		
 Gal4:27	Gal4:27.t36	word	woman	G2048	Gal4:27.19		
 Gal4:27	Gal4:27.t37	Paragraph Start					
@@ -612,7 +612,7 @@ Gal4:29	Gal4:29.t8	word	by	G2596	Gal4:29.05
 Gal4:29	Gal4:29.t9	word	[the]	G4561	None		
 Gal4:29	Gal4:29.t10	word	flesh	G4561	Gal4:29.06		
 Gal4:29	Gal4:29.t11	word	persecuted	G1377	Gal4:29.08		
-Gal4:29	Gal4:29.t12	word	the	G3588			Gal4:29.04+Gal4:29.09
+Gal4:29	Gal4:29.t12	word	the	G3588	Gal4:29.09		
 Gal4:29	Gal4:29.t13	word	[son	G3588	None		
 Gal4:29	Gal4:29.t14	word	born]	G3588	None		
 Gal4:29	Gal4:29.t15	word	by	G2596	Gal4:29.10		
@@ -627,18 +627,18 @@ Gal4:30	Gal4:30.t1	Paragraph Start
 Gal4:30	Gal4:30.t2	word	But	G235	Gal4:30.01		
 Gal4:30	Gal4:30.t3	word	what	G5101	Gal4:30.02		
 Gal4:30	Gal4:30.t4	word	{does}	G3588	None		
-Gal4:30	Gal4:30.t5	word	the	G3588			Gal4:30.04+Gal4:30.07+Gal4:30.10+Gal4:30.17+Gal4:30.19+Gal4:30.22+Gal4:30.24
+Gal4:30	Gal4:30.t5	word	the	G3588	Gal4:30.04		
 Gal4:30	Gal4:30.t6	word	Scripture	G1124	Gal4:30.05		
 Gal4:30	Gal4:30.t7	word	say?	G3004	Gal4:30.03		
 Gal4:30	Gal4:30.t8	word	“Expel	G1544	Gal4:30.06		
-Gal4:30	Gal4:30.t9	word	the	G3588			Gal4:30.04+Gal4:30.07+Gal4:30.10+Gal4:30.17+Gal4:30.19+Gal4:30.22+Gal4:30.24
+Gal4:30	Gal4:30.t9	word	the	G3588	Gal4:30.07		
 Gal4:30	Gal4:30.t10	word	slave	G3814	Gal4:30.08		
 Gal4:30	Gal4:30.t11	word	woman	G3814	Gal4:30.08		
 Gal4:30	Gal4:30.t12	word	and	G2532	Gal4:30.09		
 Gal4:30	Gal4:30.t13	word	her	G846	Gal4:30.12		
 Gal4:30	Gal4:30.t14	word	son,	G5207	Gal4:30.11		
 Gal4:30	Gal4:30.t15	word	for	G1063	Gal4:30.14		
-Gal4:30	Gal4:30.t16	word	the	G3588			Gal4:30.04+Gal4:30.07+Gal4:30.10+Gal4:30.17+Gal4:30.19+Gal4:30.22+Gal4:30.24
+Gal4:30	Gal4:30.t16	word	the	G3588	Gal4:30.19		
 Gal4:30	Gal4:30.t17	word	slave	G3814	Gal4:30.20		
 Gal4:30	Gal4:30.t18	word	woman’s	G3814	Gal4:30.20		
 Gal4:30	Gal4:30.t19	word	son	G5207	Gal4:30.18		
@@ -649,7 +649,7 @@ Gal4:30	Gal4:30.t23	word	in	G2816	Gal4:30.16
 Gal4:30	Gal4:30.t24	word	the	G2816			Gal4:30.04+Gal4:30.07+Gal4:30.10+Gal4:30.17+Gal4:30.19+Gal4:30.22+Gal4:30.24
 Gal4:30	Gal4:30.t25	word	inheritance	G2816	Gal4:30.16		
 Gal4:30	Gal4:30.t26	word	with	G3326	Gal4:30.21		
-Gal4:30	Gal4:30.t27	word	the	G3588			Gal4:30.04+Gal4:30.07+Gal4:30.10+Gal4:30.17+Gal4:30.19+Gal4:30.22+Gal4:30.24
+Gal4:30	Gal4:30.t27	word	the	G3588	Gal4:30.24		
 Gal4:30	Gal4:30.t28	word	free	G1658	Gal4:30.25		
 Gal4:30	Gal4:30.t29	word	[woman’s]	G1658	None		
 Gal4:30	Gal4:30.t30	word	son.”	G5207	Gal4:30.23		
@@ -666,6 +666,6 @@ Gal4:31	Gal4:31.t9	word	slave	G3814	Gal4:31.05
 Gal4:31	Gal4:31.t10	word	woman,	G3814	Gal4:31.05		
 Gal4:31	Gal4:31.t11	word	but	G235	Gal4:31.07		
 Gal4:31	Gal4:31.t12	word	of	G3588	Gal4:31.08		
-Gal4:31	Gal4:31.t13	word	the	G3588			Gal4:31.08
+Gal4:31	Gal4:31.t13	word	the	G3588	Gal4:31.08		
 Gal4:31	Gal4:31.t14	word	free	G1658	Gal4:31.09		
 Gal4:31	Gal4:31.t15	word	[woman].	G1658	None		

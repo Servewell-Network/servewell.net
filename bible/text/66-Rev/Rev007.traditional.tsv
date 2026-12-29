@@ -13,7 +13,7 @@ Rev7:1	Rev7:1.t11	word	the	G3588			Rev7:1.09+Rev7:1.12+Rev7:1.15+Rev7:1.18+Rev7:
 Rev7:1	Rev7:1.t12	word	four	G5064	Rev7:1.05		
 Rev7:1	Rev7:1.t13	word	corners	G1137	Rev7:1.11		
 Rev7:1	Rev7:1.t14	word	of	G3588	Rev7:1.12		
-Rev7:1	Rev7:1.t15	word	the	G3588			Rev7:1.09+Rev7:1.12+Rev7:1.15+Rev7:1.18+Rev7:1.25+Rev7:1.29
+Rev7:1	Rev7:1.t15	word	the	G3588	Rev7:1.12		
 Rev7:1	Rev7:1.t16	word	earth,	G1093	Rev7:1.13		
 Rev7:1	Rev7:1.t17	word	holding	G2902	Rev7:1.14		
 Rev7:1	Rev7:1.t18	word	back	G2902	Rev7:1.14		
@@ -59,7 +59,7 @@ Rev7:2	Rev7:2.t22	word	a	G3173			Rev7:2.17+Rev7:2.24+Rev7:2.27
 Rev7:2	Rev7:2.t23	word	loud	G3173	Rev7:2.16		
 Rev7:2	Rev7:2.t24	word	voice	G5456	Rev7:2.15		
 Rev7:2	Rev7:2.t25	word	to	G3588	Rev7:2.17		
-Rev7:2	Rev7:2.t26	word	the	G3588			Rev7:2.17+Rev7:2.24+Rev7:2.27
+Rev7:2	Rev7:2.t26	word	the	G3588	Rev7:2.17		
 Rev7:2	Rev7:2.t27	word	four	G5064	Rev7:2.18		
 Rev7:2	Rev7:2.t28	word	angels	G32	Rev7:2.19		
 Rev7:2	Rev7:2.t29	word	who	G3739	Rev7:2.20		
@@ -69,15 +69,15 @@ Rev7:2	Rev7:2.t32	word	given	G1325	Rev7:2.21
 Rev7:2	Rev7:2.t33	word	[power]	G1325	None		
 Rev7:2	Rev7:2.t34	word	to	G91	Rev7:2.23		
 Rev7:2	Rev7:2.t35	word	harm	G91	Rev7:2.23		
-Rev7:2	Rev7:2.t36	word	the	G3588			Rev7:2.17+Rev7:2.24+Rev7:2.27
+Rev7:2	Rev7:2.t36	word	the	G3588	Rev7:2.24		
 Rev7:2	Rev7:2.t37	word	land	G1093	Rev7:2.25		
 Rev7:2	Rev7:2.t38	word	and	G2532	Rev7:2.26		
-Rev7:2	Rev7:2.t39	word	the	G3588			Rev7:2.17+Rev7:2.24+Rev7:2.27
+Rev7:2	Rev7:2.t39	word	the	G3588	Rev7:2.27		
 Rev7:2	Rev7:2.t40	word	sea:	G2281	Rev7:2.28		
 Rev7:3	Rev7:3.t1	word	“[Do]	G3361	None		
 Rev7:3	Rev7:3.t2	word	not	G3361	Rev7:3.02		
 Rev7:3	Rev7:3.t3	word	harm	G91	Rev7:3.03		
-Rev7:3	Rev7:3.t4	word	the	G3588			Rev7:3.04+Rev7:3.07+Rev7:3.10+Rev7:3.15+Rev7:3.17+Rev7:3.21
+Rev7:3	Rev7:3.t4	word	the	G3588	Rev7:3.04		
 Rev7:3	Rev7:3.t5	word	land	G1093	Rev7:3.05		
 Rev7:3	Rev7:3.t6	word	[or]	G3383	None		
 Rev7:3	Rev7:3.t7	word	sea	G2281	Rev7:3.08		
@@ -90,10 +90,10 @@ Rev7:3	Rev7:3.t13	word	placed	G4972	Rev7:3.14
 Rev7:3	Rev7:3.t14	word	a	G4972			Rev7:3.04+Rev7:3.07+Rev7:3.10+Rev7:3.15+Rev7:3.17+Rev7:3.21
 Rev7:3	Rev7:3.t15	word	seal	G4972	Rev7:3.14		
 Rev7:3	Rev7:3.t16	word	on	G1909	Rev7:3.20		
-Rev7:3	Rev7:3.t17	word	the	G3588			Rev7:3.04+Rev7:3.07+Rev7:3.10+Rev7:3.15+Rev7:3.17+Rev7:3.21
+Rev7:3	Rev7:3.t17	word	the	G3588	Rev7:3.21		
 Rev7:3	Rev7:3.t18	word	foreheads	G3359	Rev7:3.22		
 Rev7:3	Rev7:3.t19	word	of	G3588	Rev7:3.23		
-Rev7:3	Rev7:3.t20	word	the	G3588			Rev7:3.04+Rev7:3.07+Rev7:3.10+Rev7:3.15+Rev7:3.17+Rev7:3.21
+Rev7:3	Rev7:3.t20	word	the	G3588	Rev7:3.15		
 Rev7:3	Rev7:3.t21	word	servants	G1401	Rev7:3.16		
 Rev7:3	Rev7:3.t22	word	of	G1473	Rev7:3.17		
 Rev7:3	Rev7:3.t23	word	our	G1473	Rev7:3.18		
@@ -102,7 +102,7 @@ Rev7:4	Rev7:4.t1	Paragraph Start
 Rev7:4	Rev7:4.t2	word	And	G2532	Rev7:4.01		
 Rev7:4	Rev7:4.t3	word	I	G191	Rev7:4.02		
 Rev7:4	Rev7:4.t4	word	heard	G191	Rev7:4.02		
-Rev7:4	Rev7:4.t5	word	the	G3588			Rev7:4.03+Rev7:4.05
+Rev7:4	Rev7:4.t5	word	the	G3588	Rev7:4.03		
 Rev7:4	Rev7:4.t6	word	number	G706	Rev7:4.04		
 Rev7:4	Rev7:4.t7	word	of	G3588	Rev7:4.05		
 Rev7:4	Rev7:4.t8	word	those	G3588	Rev7:4.05		
@@ -228,11 +228,11 @@ Rev7:9	Rev7:9.t22	word	and	G2532	Rev7:9.20
 Rev7:9	Rev7:9.t23	word	tongue,	G1100	Rev7:9.21		
 Rev7:9	Rev7:9.t24	word	standing	G2476	Rev7:9.22		
 Rev7:9	Rev7:9.t25	word	before	G1799	Rev7:9.23		
-Rev7:9	Rev7:9.t26	word	the	G3588			Rev7:9.24+Rev7:9.28+Rev7:9.36
+Rev7:9	Rev7:9.t26	word	the	G3588	Rev7:9.24		
 Rev7:9	Rev7:9.t27	word	throne	G2362	Rev7:9.25		
 Rev7:9	Rev7:9.t28	word	and	G2532	Rev7:9.26		
 Rev7:9	Rev7:9.t29	word	before	G1799	Rev7:9.27		
-Rev7:9	Rev7:9.t30	word	the	G3588			Rev7:9.24+Rev7:9.28+Rev7:9.36
+Rev7:9	Rev7:9.t30	word	the	G3588	Rev7:9.28		
 Rev7:9	Rev7:9.t31	word	Lamb.	G721	Rev7:9.29		
 Rev7:9	Rev7:9.t32	word	[They	G4016	None		
 Rev7:9	Rev7:9.t33	word	were]	G4016	None		
@@ -263,28 +263,28 @@ Rev7:10	Rev7:10.t14	Paragraph Start
 Rev7:10	Rev7:10.t15	word	who	G3588	Rev7:10.11		
 Rev7:10	Rev7:10.t16	word	sits	G2521	Rev7:10.12		
 Rev7:10	Rev7:10.t17	word	on	G1909	Rev7:10.13		
-Rev7:10	Rev7:10.t18	word	the	G3588			Rev7:10.06+Rev7:10.08+Rev7:10.11+Rev7:10.14+Rev7:10.17
+Rev7:10	Rev7:10.t18	word	the	G3588	Rev7:10.14		
 Rev7:10	Rev7:10.t19	word	throne,	G2362	Rev7:10.15		
 Rev7:10	Rev7:10.t20	Paragraph Start					
 Rev7:10	Rev7:10.t21	word	and	G2532	Rev7:10.16		
 Rev7:10	Rev7:10.t22	word	to	G3588	Rev7:10.17		
-Rev7:10	Rev7:10.t23	word	the	G3588			Rev7:10.06+Rev7:10.08+Rev7:10.11+Rev7:10.14+Rev7:10.17
+Rev7:10	Rev7:10.t23	word	the	G3588	Rev7:10.17		
 Rev7:10	Rev7:10.t24	word	Lamb!”	G721	Rev7:10.18		
 Rev7:11	Rev7:11.t1	Paragraph Start					
 Rev7:11	Rev7:11.t2	word	And	G2532	Rev7:11.01		
 Rev7:11	Rev7:11.t3	word	all	G3956	Rev7:11.02		
-Rev7:11	Rev7:11.t4	word	the	G3588			Rev7:11.03+Rev7:11.07+Rev7:11.10+Rev7:11.13+Rev7:11.19+Rev7:11.22+Rev7:11.27
+Rev7:11	Rev7:11.t4	word	the	G3588	Rev7:11.03		
 Rev7:11	Rev7:11.t5	word	angels	G32	Rev7:11.04		
 Rev7:11	Rev7:11.t6	word	stood	G2476	Rev7:11.05		
 Rev7:11	Rev7:11.t7	word	around	G2945	Rev7:11.06		
-Rev7:11	Rev7:11.t8	word	the	G3588			Rev7:11.03+Rev7:11.07+Rev7:11.10+Rev7:11.13+Rev7:11.19+Rev7:11.22+Rev7:11.27
+Rev7:11	Rev7:11.t8	word	the	G3588	Rev7:11.07		
 Rev7:11	Rev7:11.t9	word	throne	G2362	Rev7:11.08		
 Rev7:11	Rev7:11.t10	word	and	G2532	Rev7:11.09		
 Rev7:11	Rev7:11.t11	word	[around]	G2532	None		
-Rev7:11	Rev7:11.t12	word	the	G3588			Rev7:11.03+Rev7:11.07+Rev7:11.10+Rev7:11.13+Rev7:11.19+Rev7:11.22+Rev7:11.27
+Rev7:11	Rev7:11.t12	word	the	G3588	Rev7:11.10		
 Rev7:11	Rev7:11.t13	word	elders	G4245	Rev7:11.11		
 Rev7:11	Rev7:11.t14	word	and	G2532	Rev7:11.12		
-Rev7:11	Rev7:11.t15	word	the	G3588			Rev7:11.03+Rev7:11.07+Rev7:11.10+Rev7:11.13+Rev7:11.19+Rev7:11.22+Rev7:11.27
+Rev7:11	Rev7:11.t15	word	the	G3588	Rev7:11.13		
 Rev7:11	Rev7:11.t16	word	four	G5064	Rev7:11.14		
 Rev7:11	Rev7:11.t17	word	living	G2226	Rev7:11.15		
 Rev7:11	Rev7:11.t18	word	creatures.	G2226	Rev7:11.15		
@@ -293,7 +293,7 @@ Rev7:11	Rev7:11.t20	word	they	G4098	Rev7:11.17
 Rev7:11	Rev7:11.t21	word	fell	G4098	Rev7:11.17		
 Rev7:11	Rev7:11.t22	word	facedown	G4098	Rev7:11.17		
 Rev7:11	Rev7:11.t23	word	before	G1799	Rev7:11.18		
-Rev7:11	Rev7:11.t24	word	the	G3588			Rev7:11.03+Rev7:11.07+Rev7:11.10+Rev7:11.13+Rev7:11.19+Rev7:11.22+Rev7:11.27
+Rev7:11	Rev7:11.t24	word	the	G3588	Rev7:11.19		
 Rev7:11	Rev7:11.t25	word	throne	G2362	Rev7:11.20		
 Rev7:11	Rev7:11.t26	word	and	G2532	Rev7:11.25		
 Rev7:11	Rev7:11.t27	word	worshiped	G4352	Rev7:11.26		
@@ -325,7 +325,7 @@ Rev7:13	Rev7:13.t1	Paragraph Start
 Rev7:13	Rev7:13.t2	word	Then	G2532	Rev7:13.01		
 Rev7:13	Rev7:13.t3	word	one	G1520	Rev7:13.03		
 Rev7:13	Rev7:13.t4	word	of	G1537	Rev7:13.04		
-Rev7:13	Rev7:13.t5	word	the	G3588			Rev7:13.05+Rev7:13.10+Rev7:13.12+Rev7:13.14
+Rev7:13	Rev7:13.t5	word	the	G3588	Rev7:13.05		
 Rev7:13	Rev7:13.t6	word	elders	G4245	Rev7:13.06		
 Rev7:13	Rev7:13.t7	word	addressed	G611	Rev7:13.02		
 Rev7:13	Rev7:13.t8	word	me:	G1473	Rev7:13.08		
@@ -363,7 +363,7 @@ Rev7:14	Rev7:14.t16	word	have	G2064	Rev7:14.14
 Rev7:14	Rev7:14.t17	word	come	G2064	Rev7:14.14		
 Rev7:14	Rev7:14.t18	word	out	G1537	Rev7:14.15		
 Rev7:14	Rev7:14.t19	word	of	G1537	Rev7:14.15		
-Rev7:14	Rev7:14.t20	word	the	G3588			Rev7:14.13+Rev7:14.16+Rev7:14.18+Rev7:14.22+Rev7:14.30+Rev7:14.32
+Rev7:14	Rev7:14.t20	word	the	G3588	Rev7:14.18		
 Rev7:14	Rev7:14.t21	word	great	G3173	Rev7:14.19		
 Rev7:14	Rev7:14.t22	word	tribulation;	G2347	Rev7:14.17		
 Rev7:14	Rev7:14.t23	word	they	G4150	Rev7:14.21		
@@ -376,10 +376,10 @@ Rev7:14	Rev7:14.t29	word	made	G3021	Rev7:14.26
 Rev7:14	Rev7:14.t30	word	them	G3021	Rev7:14.26		
 Rev7:14	Rev7:14.t31	word	white	G3021	Rev7:14.26		
 Rev7:14	Rev7:14.t32	word	in	G1722	Rev7:14.29		
-Rev7:14	Rev7:14.t33	word	the	G3588			Rev7:14.13+Rev7:14.16+Rev7:14.18+Rev7:14.22+Rev7:14.30+Rev7:14.32
+Rev7:14	Rev7:14.t33	word	the	G3588	Rev7:14.30		
 Rev7:14	Rev7:14.t34	word	blood	G129	Rev7:14.31		
 Rev7:14	Rev7:14.t35	word	of	G3588	Rev7:14.15		
-Rev7:14	Rev7:14.t36	word	the	G3588			Rev7:14.13+Rev7:14.16+Rev7:14.18+Rev7:14.22+Rev7:14.30+Rev7:14.32
+Rev7:14	Rev7:14.t36	word	the	G3588	Rev7:14.32		
 Rev7:14	Rev7:14.t37	word	Lamb.	G721	Rev7:14.33		
 Rev7:15	Rev7:15.t1	word	For	G1223	Rev7:15.01		
 Rev7:15	Rev7:15.t2	word	this	G1223	Rev7:15.01		
@@ -388,7 +388,7 @@ Rev7:15	Rev7:15.t4	Paragraph Start
 Rev7:15	Rev7:15.t5	word	they	G1510	Rev7:15.03		
 Rev7:15	Rev7:15.t6	word	are	G1510	Rev7:15.03		
 Rev7:15	Rev7:15.t7	word	before	G1799	Rev7:15.04		
-Rev7:15	Rev7:15.t8	word	the	G3588			Rev7:15.05+Rev7:15.07+Rev7:15.16+Rev7:15.20+Rev7:15.23
+Rev7:15	Rev7:15.t8	word	the	G3588	Rev7:15.05		
 Rev7:15	Rev7:15.t9	word	throne	G2362	Rev7:15.06		
 Rev7:15	Rev7:15.t10	word	of	G2316	Rev7:15.08		
 Rev7:15	Rev7:15.t11	word	God	G2316	Rev7:15.08		
@@ -404,11 +404,11 @@ Rev7:15	Rev7:15.t20	word	His	G846	Rev7:15.18
 Rev7:15	Rev7:15.t21	word	temple;	G3485	Rev7:15.17		
 Rev7:15	Rev7:15.t22	Paragraph Start					
 Rev7:15	Rev7:15.t23	word	and	G2532	Rev7:15.19		
-Rev7:15	Rev7:15.t24	word	the	G3588			Rev7:15.05+Rev7:15.07+Rev7:15.16+Rev7:15.20+Rev7:15.23
+Rev7:15	Rev7:15.t24	word	the	G3588	Rev7:15.20		
 Rev7:15	Rev7:15.t25	word	[One]	G3588	None		
 Rev7:15	Rev7:15.t26	word	seated	G2521	Rev7:15.21		
 Rev7:15	Rev7:15.t27	word	on	G1909	Rev7:15.22		
-Rev7:15	Rev7:15.t28	word	the	G3588			Rev7:15.05+Rev7:15.07+Rev7:15.16+Rev7:15.20+Rev7:15.23
+Rev7:15	Rev7:15.t28	word	the	G3588	Rev7:15.23		
 Rev7:15	Rev7:15.t29	word	throne	G2362	Rev7:15.24		
 Rev7:15	Rev7:15.t30	Paragraph Start					
 Rev7:15	Rev7:15.t31	word	will	G4637	Rev7:15.25		
@@ -432,7 +432,7 @@ Rev7:16	Rev7:16.t12	word	thirst;	G1372	Rev7:16.05
 Rev7:16	Rev7:16.t13	Paragraph Start					
 Rev7:16	Rev7:16.t14	word	nor	G3761	Rev7:16.07		
 Rev7:16	Rev7:16.t15	word	{will}	G3588	None		
-Rev7:16	Rev7:16.t16	word	the	G3588			Rev7:16.13
+Rev7:16	Rev7:16.t16	word	the	G3588	Rev7:16.13		
 Rev7:16	Rev7:16.t17	word	sun	G2246	Rev7:16.14		
 Rev7:16	Rev7:16.t18	word	beat	G4098	Rev7:16.10		
 Rev7:16	Rev7:16.t19	word	down	G4098	Rev7:16.10		
@@ -446,13 +446,13 @@ Rev7:16	Rev7:16.t26	word	heat.’	G2738	Rev7:16.17
 Rev7:16	Rev7:16.t27	Footnotes	Isaiah 49:10				
 Rev7:17	Rev7:17.t1	Paragraph Start					
 Rev7:17	Rev7:17.t2	word	For	G3754	Rev7:17.01		
-Rev7:17	Rev7:17.t3	word	the	G3588			Rev7:17.02+Rev7:17.04+Rev7:17.07+Rev7:17.20+Rev7:17.25
+Rev7:17	Rev7:17.t3	word	the	G3588	Rev7:17.02		
 Rev7:17	Rev7:17.t4	word	Lamb	G721	Rev7:17.03		
 Rev7:17	Rev7:17.t5	word	in	G303	Rev7:17.05		
 Rev7:17	Rev7:17.t6	word	[the]	G3319	None		
 Rev7:17	Rev7:17.t7	word	center	G3319	Rev7:17.06		
 Rev7:17	Rev7:17.t8	word	of	G3588	Rev7:17.07		
-Rev7:17	Rev7:17.t9	word	the	G3588			Rev7:17.02+Rev7:17.04+Rev7:17.07+Rev7:17.20+Rev7:17.25
+Rev7:17	Rev7:17.t9	word	the	G3588	Rev7:17.07		
 Rev7:17	Rev7:17.t10	word	throne	G2362	Rev7:17.08		
 Rev7:17	Rev7:17.t11	Paragraph Start					
 Rev7:17	Rev7:17.t12	word	will	G4165	Rev7:17.09		

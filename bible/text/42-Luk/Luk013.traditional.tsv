@@ -12,7 +12,7 @@ Luk13:1	Luk13:1.t10	word	present	G3918	Luk13:1.01
 Luk13:1	Luk13:1.t11	word	told	G518	Luk13:1.08		
 Luk13:1	Luk13:1.t12	word	[Jesus]	G846	None		
 Luk13:1	Luk13:1.t13	word	about	G4012	Luk13:1.10		
-Luk13:1	Luk13:1.t14	word	the	G3588			Luk13:1.06+Luk13:1.11+Luk13:1.14+Luk13:1.19
+Luk13:1	Luk13:1.t14	word	the	G3588	Luk13:1.11		
 Luk13:1	Luk13:1.t15	word	Galileans	G1057	Luk13:1.12		
 Luk13:1	Luk13:1.t16	word	whose	G3739	Luk13:1.13		
 Luk13:1	Luk13:1.t17	word	blood	G129	Luk13:1.15		
@@ -38,7 +38,7 @@ Luk13:2	Luk13:2.t13	word	[worse]	G3844	None
 Luk13:2	Luk13:2.t14	word	sinners	G268	Luk13:2.12		
 Luk13:2	Luk13:2.t15	word	than	G3956	Luk13:2.14		
 Luk13:2	Luk13:2.t16	word	all	G3956	Luk13:2.14		
-Luk13:2	Luk13:2.t17	word	the	G3588			Luk13:2.03+Luk13:2.09+Luk13:2.15
+Luk13:2	Luk13:2.t17	word	the	G3588	Luk13:2.15		
 Luk13:2	Luk13:2.t18	word	[other]	G1057	None		
 Luk13:2	Luk13:2.t19	word	Galileans,	G1057	Luk13:2.16		
 Luk13:2	Luk13:2.t20	word	because	G3754	Luk13:2.18		
@@ -66,7 +66,7 @@ Luk13:4	Luk13:4.t4	word	who	G3739	Luk13:4.25
 Luk13:4	Luk13:4.t5	word	were	G615	Luk13:4.14		
 Luk13:4	Luk13:4.t6	word	killed	G615	Luk13:4.14		
 Luk13:4	Luk13:4.t7	word	[when]	G3588	None		
-Luk13:4	Luk13:4.t8	word	the	G3588			Luk13:4.03+Luk13:4.08+Luk13:4.11+Luk13:4.23+Luk13:4.25
+Luk13:4	Luk13:4.t8	word	the	G3588	Luk13:4.08		
 Luk13:4	Luk13:4.t9	word	tower	G4444	Luk13:4.09		
 Luk13:4	Luk13:4.t10	word	of	G1722	Luk13:4.10		
 Luk13:4	Luk13:4.t11	word	Siloam	G4611	Luk13:4.12		
@@ -83,7 +83,7 @@ Luk13:4	Luk13:4.t21	word	more	G3844	Luk13:4.21
 Luk13:4	Luk13:4.t22	word	sinful	G3781	Luk13:4.19		
 Luk13:4	Luk13:4.t23	word	[than]	G3956	None		
 Luk13:4	Luk13:4.t24	word	all	G3956	Luk13:4.22		
-Luk13:4	Luk13:4.t25	word	the	G3588			Luk13:4.03+Luk13:4.08+Luk13:4.11+Luk13:4.23+Luk13:4.25
+Luk13:4	Luk13:4.t25	word	the	G3588	Luk13:4.25		
 Luk13:4	Luk13:4.t26	word	[others]	G444	None		
 Luk13:4	Luk13:4.t27	word	living	G2730	Luk13:4.26		
 Luk13:4	Luk13:4.t28	word	in	G2419	Luk13:4.28		
@@ -140,10 +140,10 @@ Luk13:7	Luk13:7.t1	word	So	G1161	Luk13:7.24
 Luk13:7	Luk13:7.t2	word	he	G2036	Luk13:7.01		
 Luk13:7	Luk13:7.t3	word	said	G2036	Luk13:7.01		
 Luk13:7	Luk13:7.t4	word	to	G4314	Luk13:7.03		
-Luk13:7	Luk13:7.t5	word	the	G3588			Luk13:7.04+Luk13:7.15+Luk13:7.26
+Luk13:7	Luk13:7.t5	word	the	G3588	Luk13:7.04		
 Luk13:7	Luk13:7.t6	word	keeper	G289	Luk13:7.05		
 Luk13:7	Luk13:7.t7	word	of	G289	Luk13:7.05		
-Luk13:7	Luk13:7.t8	word	the	G289			Luk13:7.04+Luk13:7.15+Luk13:7.26
+Luk13:7	Luk13:7.t8	word	the	G289	Luk13:7.04		
 Luk13:7	Luk13:7.t9	word	vineyard,	G289	Luk13:7.05		
 Luk13:7	Luk13:7.t10	word	‘Look,	G2400	Luk13:7.06		
 Luk13:7	Luk13:7.t11	word	for	G575	Luk13:7.09		
@@ -176,7 +176,7 @@ Luk13:7	Luk13:7.t37	word	should	G2673	Luk13:7.28
 Luk13:7	Luk13:7.t38	word	it	G2673	Luk13:7.28		
 Luk13:7	Luk13:7.t39	word	use	G2673	Luk13:7.28		
 Luk13:7	Luk13:7.t40	word	up	G2673	Luk13:7.28		
-Luk13:7	Luk13:7.t41	word	the	G3588			Luk13:7.04+Luk13:7.15+Luk13:7.26
+Luk13:7	Luk13:7.t41	word	the	G3588	Luk13:7.26		
 Luk13:7	Luk13:7.t42	word	soil?’	G1093	Luk13:7.27		
 Luk13:7	Luk13:7.t43	End Text	</span>				
 Luk13:8	Luk13:8.t1	Paragraph Start					
@@ -223,7 +223,7 @@ Luk13:10	Luk13:10.t7	word	teaching	G1321	Luk13:10.03
 Luk13:10	Luk13:10.t8	word	in	G1722	Luk13:10.04		
 Luk13:10	Luk13:10.t9	word	one	G1520	Luk13:10.05		
 Luk13:10	Luk13:10.t10	word	of	G3588	Luk13:10.06		
-Luk13:10	Luk13:10.t11	word	the	G3588			Luk13:10.06+Luk13:10.09
+Luk13:10	Luk13:10.t11	word	the	G3588	Luk13:10.06		
 Luk13:10	Luk13:10.t12	word	synagogues,	G4864	Luk13:10.07		
 Luk13:11	Luk13:11.t1	word	and	G2532	Luk13:11.01		
 Luk13:11	Luk13:11.t2	word	a	G1135			Luk13:11.18
@@ -287,7 +287,7 @@ Luk13:13	Luk13:13.t16	word	glorify	G1392	Luk13:13.10
 Luk13:13	Luk13:13.t17	word	God.	G2316	Luk13:13.12		
 Luk13:14	Luk13:14.t1	Paragraph Start					
 Luk13:14	Luk13:14.t2	word	But	G1161	Luk13:14.02		
-Luk13:14	Luk13:14.t3	word	the	G3588			Luk13:14.03+Luk13:14.07+Luk13:14.10+Luk13:14.13+Luk13:14.30+Luk13:14.32
+Luk13:14	Luk13:14.t3	word	the	G3588	Luk13:14.03		
 Luk13:14	Luk13:14.t4	word	synagogue	G752	Luk13:14.04		
 Luk13:14	Luk13:14.t5	word	leader	G752	Luk13:14.04		
 Luk13:14	Luk13:14.t6	word	was	G23	Luk13:14.12		
@@ -297,7 +297,7 @@ Luk13:14	Luk13:14.t9	word	Jesus	G2424	Luk13:14.11
 Luk13:14	Luk13:14.t10	word	had	G2323	Luk13:14.27		
 Luk13:14	Luk13:14.t11	word	healed	G2323	Luk13:14.27		
 Luk13:14	Luk13:14.t12	word	on	G3588	Luk13:14.30		
-Luk13:14	Luk13:14.t13	word	the	G3588			Luk13:14.03+Luk13:14.07+Luk13:14.10+Luk13:14.13+Luk13:14.30+Luk13:14.32
+Luk13:14	Luk13:14.t13	word	the	G3588	Luk13:14.32		
 Luk13:14	Luk13:14.t14	word	Sabbath.	G4521	Luk13:14.33		
 Luk13:14	Luk13:14.t15	word	“There	G1510	Luk13:14.18		
 Luk13:14	Luk13:14.t16	word	are	G1510	Luk13:14.18		
@@ -307,7 +307,7 @@ Luk13:14	Luk13:14.t19	word	for	G1722	Luk13:14.19
 Luk13:14	Luk13:14.t20	word	work,”	G2038	Luk13:14.22		
 Luk13:14	Luk13:14.t21	word	he	G2036	Luk13:14.12		
 Luk13:14	Luk13:14.t22	word	told	G2036	Luk13:14.11		
-Luk13:14	Luk13:14.t23	word	the	G3588			Luk13:14.03+Luk13:14.07+Luk13:14.10+Luk13:14.13+Luk13:14.30+Luk13:14.32
+Luk13:14	Luk13:14.t23	word	the	G3588	Luk13:14.13		
 Luk13:14	Luk13:14.t24	word	crowd.	G3793	Luk13:14.14		
 Luk13:14	Luk13:14.t25	word	“So	G3767	Luk13:14.25		
 Luk13:14	Luk13:14.t26	word	come	G2064	Luk13:14.26		
@@ -320,13 +320,13 @@ Luk13:14	Luk13:14.t32	word	[days]	G846	None
 Luk13:14	Luk13:14.t33	word	and	G2532	Luk13:14.28		
 Luk13:14	Luk13:14.t34	word	not	G3361	Luk13:14.29		
 Luk13:14	Luk13:14.t35	word	on	G3588	Luk13:14.30		
-Luk13:14	Luk13:14.t36	word	the	G3588			Luk13:14.03+Luk13:14.07+Luk13:14.10+Luk13:14.13+Luk13:14.30+Luk13:14.32
+Luk13:14	Luk13:14.t36	word	the	G3588	Luk13:14.32		
 Luk13:14	Luk13:14.t37	word	Sabbath.”	G4521	Luk13:14.33		
 Luk13:15	Luk13:15.t1	Paragraph Start					
 Luk13:15	Luk13:15.t2	word	“You	G5273	Luk13:15.10		
 Luk13:15	Luk13:15.t3	word	hypocrites!”	G5273	Luk13:15.08		
 Luk13:15	Luk13:15.t4	End Text	</span>				
-Luk13:15	Luk13:15.t5	word	the	G3588			Luk13:15.04+Luk13:15.11+Luk13:15.15+Luk13:15.19+Luk13:15.22
+Luk13:15	Luk13:15.t5	word	the	G3588	Luk13:15.04		
 Luk13:15	Luk13:15.t6	word	Lord	G2962	Luk13:15.05		
 Luk13:15	Luk13:15.t7	word	replied.	G611	Luk13:15.01		
 Luk13:15	Luk13:15.t8	Paragraph Start					
@@ -336,7 +336,7 @@ Luk13:15	Luk13:15.t11	word	each	G1538	Luk13:15.09
 Luk13:15	Luk13:15.t12	word	of	G4771	Luk13:15.10		
 Luk13:15	Luk13:15.t13	word	you	G4771	Luk13:15.10		
 Luk13:15	Luk13:15.t14	word	on	G3588	Luk13:15.04		
-Luk13:15	Luk13:15.t15	word	the	G3588			Luk13:15.04+Luk13:15.11+Luk13:15.15+Luk13:15.19+Luk13:15.22
+Luk13:15	Luk13:15.t15	word	the	G3588	Luk13:15.11		
 Luk13:15	Luk13:15.t16	word	Sabbath	G4521	Luk13:15.12		
 Luk13:15	Luk13:15.t17	word	untie	G3089	Luk13:15.14		
 Luk13:15	Luk13:15.t18	word	his	G846	Luk13:15.03		
@@ -344,7 +344,7 @@ Luk13:15	Luk13:15.t19	word	ox	G1016	Luk13:15.16
 Luk13:15	Luk13:15.t20	word	or	G2228	Luk13:15.18		
 Luk13:15	Luk13:15.t21	word	donkey	G3688	Luk13:15.20		
 Luk13:15	Luk13:15.t22	word	from	G575	Luk13:15.21		
-Luk13:15	Luk13:15.t23	word	the	G3588			Luk13:15.04+Luk13:15.11+Luk13:15.15+Luk13:15.19+Luk13:15.22
+Luk13:15	Luk13:15.t23	word	the	G3588	Luk13:15.22		
 Luk13:15	Luk13:15.t24	word	stall	G5336	Luk13:15.23		
 Luk13:15	Luk13:15.t25	word	and	G2532	Luk13:15.24		
 Luk13:15	Luk13:15.t26	word	lead	G520	Luk13:15.25		
@@ -373,7 +373,7 @@ Luk13:16	Luk13:16.t19	word	from	G575	Luk13:16.18
 Luk13:16	Luk13:16.t20	word	[her]	G3778	None		
 Luk13:16	Luk13:16.t21	word	bondage	G1199	Luk13:16.20		
 Luk13:16	Luk13:16.t22	word	on	G3588	Luk13:16.22		
-Luk13:16	Luk13:16.t23	word	the	G3588			Luk13:16.08+Luk13:16.19+Luk13:16.22+Luk13:16.24
+Luk13:16	Luk13:16.t23	word	the	G3588	Luk13:16.24		
 Luk13:16	Luk13:16.t24	word	Sabbath	G4521	Luk13:16.25		
 Luk13:16	Luk13:16.t25	word	day?”	G2250	Luk13:16.23		
 Luk13:16	Luk13:16.t26	End Text	</span>				
@@ -394,7 +394,7 @@ Luk13:17	Luk13:17.t14	word	crowd	G3793	Luk13:17.13
 Luk13:17	Luk13:17.t15	word	rejoiced	G5463	Luk13:17.14		
 Luk13:17	Luk13:17.t16	word	at	G1909	Luk13:17.15		
 Luk13:17	Luk13:17.t17	word	all	G3956	Luk13:17.16		
-Luk13:17	Luk13:17.t18	word	the	G3588			Luk13:17.07+Luk13:17.12+Luk13:17.17+Luk13:17.19
+Luk13:17	Luk13:17.t18	word	the	G3588	Luk13:17.17		
 Luk13:17	Luk13:17.t19	word	glorious	G1741	Luk13:17.18		
 Luk13:17	Luk13:17.t20	word	things	G1741	Luk13:17.18		
 Luk13:17	Luk13:17.t21	word	He	G1096	Luk13:17.20		
@@ -409,7 +409,7 @@ Luk13:18	Luk13:18.t6	word	asked,	G2036
 Luk13:18	Luk13:18.t7	Paragraph Start					
 Luk13:18	Luk13:18.t8	word	“What	G5101	Luk13:18.03		
 Luk13:18	Luk13:18.t9	word	is	G1510	Luk13:18.05		
-Luk13:18	Luk13:18.t10	word	the	G3588			Luk13:18.06+Luk13:18.08
+Luk13:18	Luk13:18.t10	word	the	G3588	Luk13:18.06		
 Luk13:18	Luk13:18.t11	word	kingdom	G932	Luk13:18.07		
 Luk13:18	Luk13:18.t12	word	of	G2316	Luk13:18.09		
 Luk13:18	Luk13:18.t13	word	God	G2316	Luk13:18.09		
@@ -440,10 +440,10 @@ Luk13:19	Luk13:19.t17	word	became	G1096	Luk13:19.15
 Luk13:19	Luk13:19.t18	word	a	G1186			Luk13:19.20+Luk13:19.22+Luk13:19.26
 Luk13:19	Luk13:19.t19	word	tree,	G1186	Luk13:19.17		
 Luk13:19	Luk13:19.t20	word	and	G2532	Luk13:19.19		
-Luk13:19	Luk13:19.t21	word	the	G3588			Luk13:19.20+Luk13:19.22+Luk13:19.26
+Luk13:19	Luk13:19.t21	word	the	G3588	Luk13:19.20		
 Luk13:19	Luk13:19.t22	word	birds	G4071	Luk13:19.21		
 Luk13:19	Luk13:19.t23	word	of	G3588	Luk13:19.20		
-Luk13:19	Luk13:19.t24	word	the	G3588			Luk13:19.20+Luk13:19.22+Luk13:19.26
+Luk13:19	Luk13:19.t24	word	the	G3588	Luk13:19.22		
 Luk13:19	Luk13:19.t25	word	air	G3772	Luk13:19.23		
 Luk13:19	Luk13:19.t26	word	nested	G2681	Luk13:19.24		
 Luk13:19	Luk13:19.t27	word	in	G1722	Luk13:19.25		
@@ -462,7 +462,7 @@ Luk13:20	Luk13:20.t9	word	what	G5101	Luk13:20.04
 Luk13:20	Luk13:20.t10	word	can	G3666	Luk13:20.05		
 Luk13:20	Luk13:20.t11	word	I	G3666	Luk13:20.05		
 Luk13:20	Luk13:20.t12	word	compare	G3666	Luk13:20.05		
-Luk13:20	Luk13:20.t13	word	the	G3588			Luk13:20.06+Luk13:20.08
+Luk13:20	Luk13:20.t13	word	the	G3588	Luk13:20.06		
 Luk13:20	Luk13:20.t14	word	kingdom	G932	Luk13:20.07		
 Luk13:20	Luk13:20.t15	word	of	G2316	Luk13:20.09		
 Luk13:20	Luk13:20.t16	word	God?	G2316	Luk13:20.09		
@@ -528,7 +528,7 @@ Luk13:24	Luk13:24.t4	word	effort	G75	Luk13:24.01
 Luk13:24	Luk13:24.t5	word	to	G1525	Luk13:24.02		
 Luk13:24	Luk13:24.t6	word	enter	G1525	Luk13:24.02		
 Luk13:24	Luk13:24.t7	word	through	G1223	Luk13:24.03		
-Luk13:24	Luk13:24.t8	word	the	G3588			Luk13:24.04
+Luk13:24	Luk13:24.t8	word	the	G3588	Luk13:24.04		
 Luk13:24	Luk13:24.t9	word	narrow	G4728	Luk13:24.05		
 Luk13:24	Luk13:24.t10	word	door.	G2374	Luk13:24.06		
 Luk13:24	Luk13:24.t11	word	For	G3754	Luk13:24.07		
@@ -546,16 +546,16 @@ Luk13:24	Luk13:24.t22	word	not	G2480	Luk13:24.15
 Luk13:24	Luk13:24.t23	word	be	G2480	Luk13:24.15		
 Luk13:24	Luk13:24.t24	word	able.	G2480	Luk13:24.15		
 Luk13:25	Luk13:25.t1	word	After	G575	Luk13:25.01		
-Luk13:25	Luk13:25.t2	word	the	G3588			Luk13:25.05+Luk13:25.09+Luk13:25.17
+Luk13:25	Luk13:25.t2	word	the	G3588	Luk13:25.05		
 Luk13:25	Luk13:25.t3	word	master	G3617	Luk13:25.06		
 Luk13:25	Luk13:25.t4	word	of	G3617	Luk13:25.06		
-Luk13:25	Luk13:25.t5	word	the	G3617			Luk13:25.05+Luk13:25.09+Luk13:25.17
+Luk13:25	Luk13:25.t5	word	the	G3617	Luk13:25.05		
 Luk13:25	Luk13:25.t6	word	house	G3617	Luk13:25.06		
 Luk13:25	Luk13:25.t7	word	gets	G1453	Luk13:25.04		
 Luk13:25	Luk13:25.t8	word	up	G1453	Luk13:25.04		
 Luk13:25	Luk13:25.t9	word	and	G2532	Luk13:25.07		
 Luk13:25	Luk13:25.t10	word	shuts	G608	Luk13:25.08		
-Luk13:25	Luk13:25.t11	word	the	G3588			Luk13:25.05+Luk13:25.09+Luk13:25.17
+Luk13:25	Luk13:25.t11	word	the	G3588	Luk13:25.09		
 Luk13:25	Luk13:25.t12	word	door,	G2374	Luk13:25.10		
 Luk13:25	Luk13:25.t13	word	you	G756	Luk13:25.12		
 Luk13:25	Luk13:25.t14	word	will	G756	Luk13:25.26		
@@ -640,10 +640,10 @@ Luk13:28	Luk13:28.t14	word	Isaac,	G2464	Luk13:28.14
 Luk13:28	Luk13:28.t15	word	Jacob,	G2384	Luk13:28.16		
 Luk13:28	Luk13:28.t16	word	and	G2532	Luk13:28.17		
 Luk13:28	Luk13:28.t17	word	all	G3956	Luk13:28.18		
-Luk13:28	Luk13:28.t18	word	the	G3588			Luk13:28.03+Luk13:28.06+Luk13:28.08+Luk13:28.19+Luk13:28.22+Luk13:28.24
+Luk13:28	Luk13:28.t18	word	the	G3588	Luk13:28.19		
 Luk13:28	Luk13:28.t19	word	prophets	G4396	Luk13:28.20		
 Luk13:28	Luk13:28.t20	word	in	G1722	Luk13:28.21		
-Luk13:28	Luk13:28.t21	word	the	G3588			Luk13:28.03+Luk13:28.06+Luk13:28.08+Luk13:28.19+Luk13:28.22+Luk13:28.24
+Luk13:28	Luk13:28.t21	word	the	G3588	Luk13:28.22		
 Luk13:28	Luk13:28.t22	word	kingdom	G932	Luk13:28.23		
 Luk13:28	Luk13:28.t23	word	of	G2316	Luk13:28.25		
 Luk13:28	Luk13:28.t24	word	God,	G2316	Luk13:28.25		
@@ -671,7 +671,7 @@ Luk13:29	Luk13:29.t15	word	at	G347	Luk13:29.13
 Luk13:29	Luk13:29.t16	word	the	G347			Luk13:29.15+Luk13:29.17
 Luk13:29	Luk13:29.t17	word	table	G347	Luk13:29.13		
 Luk13:29	Luk13:29.t18	word	in	G1722	Luk13:29.14		
-Luk13:29	Luk13:29.t19	word	the	G3588			Luk13:29.15+Luk13:29.17
+Luk13:29	Luk13:29.t19	word	the	G3588	Luk13:29.15		
 Luk13:29	Luk13:29.t20	word	kingdom	G932	Luk13:29.16		
 Luk13:29	Luk13:29.t21	word	of	G2316	Luk13:29.18		
 Luk13:29	Luk13:29.t22	word	God.	G2316	Luk13:29.18		
@@ -743,7 +743,7 @@ Luk13:32	Luk13:32.t21	word	and	G2532	Luk13:32.16
 Luk13:32	Luk13:32.t22	word	tomorrow,	G839	Luk13:32.17		
 Luk13:32	Luk13:32.t23	word	and	G2532	Luk13:32.18		
 Luk13:32	Luk13:32.t24	word	on	G3588	Luk13:32.19		
-Luk13:32	Luk13:32.t25	word	the	G3588			Luk13:32.06+Luk13:32.19
+Luk13:32	Luk13:32.t25	word	the	G3588	Luk13:32.19		
 Luk13:32	Luk13:32.t26	word	third	G5154	Luk13:32.20		
 Luk13:32	Luk13:32.t27	word	[day]	G5154	None		
 Luk13:32	Luk13:32.t28	word	I	G5048	Luk13:32.21		
@@ -760,7 +760,7 @@ Luk13:33	Luk13:33.t6	word	today	G4594	Luk13:33.04
 Luk13:33	Luk13:33.t7	word	and	G2532	Luk13:33.05		
 Luk13:33	Luk13:33.t8	word	tomorrow	G839	Luk13:33.06		
 Luk13:33	Luk13:33.t9	word	and	G2532	Luk13:33.07		
-Luk13:33	Luk13:33.t10	word	the	G3588			Luk13:33.08
+Luk13:33	Luk13:33.t10	word	the	G3588	Luk13:33.08		
 Luk13:33	Luk13:33.t11	word	next	G2192	Luk13:33.09		
 Luk13:33	Luk13:33.t12	word	[day],	G2192	None		
 Luk13:33	Luk13:33.t13	word	for	G3754	Luk13:33.11		
@@ -783,7 +783,7 @@ Luk13:34	Luk13:34.t3	word	Jerusalem,	G2419	Luk13:34.01
 Luk13:34	Luk13:34.t4	word	Jerusalem,	G2419	Luk13:34.02		
 Luk13:34	Luk13:34.t5	word	who	G3588	Luk13:34.03		
 Luk13:34	Luk13:34.t6	word	kills	G615	Luk13:34.04		
-Luk13:34	Luk13:34.t7	word	the	G3588			Luk13:34.03+Luk13:34.05+Luk13:34.09+Luk13:34.16+Luk13:34.22+Luk13:34.26
+Luk13:34	Luk13:34.t7	word	the	G3588	Luk13:34.05		
 Luk13:34	Luk13:34.t8	word	prophets	G4396	Luk13:34.06		
 Luk13:34	Luk13:34.t9	word	and	G2532	Luk13:34.07		
 Luk13:34	Luk13:34.t10	word	stones	G3036	Luk13:34.08		

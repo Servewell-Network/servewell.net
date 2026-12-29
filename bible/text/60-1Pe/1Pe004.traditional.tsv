@@ -13,7 +13,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Pe4:1	1Pe4:1.t12	word	arm	G3695	1Pe4:1.12		
 1Pe4:1	1Pe4:1.t13	word	yourselves	G3695	1Pe4:1.12		
 1Pe4:1	1Pe4:1.t14	word	with	G3695	1Pe4:1.12		
-1Pe4:1	1Pe4:1.t15	word	the	G3588			1Pe4:1.09+1Pe4:1.14
+1Pe4:1	1Pe4:1.t15	word	the	G3588	1Pe4:1.09		
 1Pe4:1	1Pe4:1.t16	word	same	G846	1Pe4:1.10		
 1Pe4:1	1Pe4:1.t17	word	resolve,	G1771	1Pe4:1.11		
 1Pe4:1	1Pe4:1.t18	word	because	G3754	1Pe4:1.13		
@@ -55,7 +55,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Pe4:3	1Pe4:3.t5	word	enough	G713	1Pe4:3.01		
 1Pe4:3	1Pe4:3.t6	word	time	G5550	1Pe4:3.06		
 1Pe4:3	1Pe4:3.t7	word	in	G3928	1Pe4:3.15		
-1Pe4:3	1Pe4:3.t8	word	the	G3928			1Pe4:3.04+1Pe4:3.07+1Pe4:3.09+1Pe4:3.11
+1Pe4:3	1Pe4:3.t8	word	the	G3928	1Pe4:3.04		
 1Pe4:3	1Pe4:3.t9	word	past	G3928	1Pe4:3.05		
 1Pe4:3	1Pe4:3.t10	word	carrying	G2716	1Pe4:3.13		
 1Pe4:3	1Pe4:3.t11	word	out	G2716	1Pe4:3.13		
@@ -63,7 +63,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Pe4:3	1Pe4:3.t13	word	same	G3588	1Pe4:3.04		
 1Pe4:3	1Pe4:3.t14	word	desires	G1013	1Pe4:3.10		
 1Pe4:3	1Pe4:3.t15	word	as	G3588	1Pe4:3.07		
-1Pe4:3	1Pe4:3.t16	word	the	G3588			1Pe4:3.04+1Pe4:3.07+1Pe4:3.09+1Pe4:3.11
+1Pe4:3	1Pe4:3.t16	word	the	G3588	1Pe4:3.11		
 1Pe4:3	1Pe4:3.t17	word	Gentiles:	G1484	1Pe4:3.12		
 1Pe4:3	1Pe4:3.t18	word	living	G4198	1Pe4:3.14		
 1Pe4:3	1Pe4:3.t19	word	in	G1722	1Pe4:3.15		
@@ -91,7 +91,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Pe4:4	1Pe4:4.t14	word	with	G4936	1Pe4:4.05		
 1Pe4:4	1Pe4:4.t15	word	[them]	G4936	None		
 1Pe4:4	1Pe4:4.t16	word	into	G1519	1Pe4:4.07		
-1Pe4:4	1Pe4:4.t17	word	the	G3588			1Pe4:4.08+1Pe4:4.10
+1Pe4:4	1Pe4:4.t17	word	the	G3588	1Pe4:4.08		
 1Pe4:4	1Pe4:4.t18	word	same	G846	1Pe4:4.09		
 1Pe4:4	1Pe4:4.t19	word	flood	G401	1Pe4:4.12		
 1Pe4:4	1Pe4:4.t20	word	of	G810	1Pe4:4.11		
@@ -158,7 +158,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Pe4:6	1Pe4:6.t33	word	[the]	G4151	None		
 1Pe4:6	1Pe4:6.t34	word	spirit.	G4151	1Pe4:6.17		
 1Pe4:7	1Pe4:7.t1	Paragraph Start					
-1Pe4:7	1Pe4:7.t2	word	The	G3588			1Pe4:7.03+1Pe4:7.11
+1Pe4:7	1Pe4:7.t2	word	The	G3588	1Pe4:7.03		
 1Pe4:7	1Pe4:7.t3	word	end	G5056	1Pe4:7.04		
 1Pe4:7	1Pe4:7.t4	word	of	G3956	1Pe4:7.01		
 1Pe4:7	1Pe4:7.t5	word	all	G3956	1Pe4:7.01		
@@ -260,10 +260,10 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Pe4:11	1Pe4:11.t37	word	to	G3739	1Pe4:11.26		
 1Pe4:11	1Pe4:11.t38	word	whom	G3739	1Pe4:11.26		
 1Pe4:11	1Pe4:11.t39	word	be	G1510	1Pe4:11.27		
-1Pe4:11	1Pe4:11.t40	word	the	G3588			1Pe4:11.15+1Pe4:11.21+1Pe4:11.28+1Pe4:11.31+1Pe4:11.34+1Pe4:11.36
+1Pe4:11	1Pe4:11.t40	word	the	G3588	1Pe4:11.28		
 1Pe4:11	1Pe4:11.t41	word	glory	G1391	1Pe4:11.29		
 1Pe4:11	1Pe4:11.t42	word	and	G2532	1Pe4:11.30		
-1Pe4:11	1Pe4:11.t43	word	the	G3588			1Pe4:11.15+1Pe4:11.21+1Pe4:11.28+1Pe4:11.31+1Pe4:11.34+1Pe4:11.36
+1Pe4:11	1Pe4:11.t43	word	the	G3588	1Pe4:11.31		
 1Pe4:11	1Pe4:11.t44	word	power	G2904	1Pe4:11.32		
 1Pe4:11	1Pe4:11.t45	word	forever	G165	1Pe4:11.35		
 1Pe4:11	1Pe4:11.t46	word	[and]	G3588	None		
@@ -310,7 +310,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Pe4:13	1Pe4:13.t15	word	be	G5463	1Pe4:13.17		
 1Pe4:13	1Pe4:13.t16	word	overjoyed	G5463	1Pe4:13.17		
 1Pe4:13	1Pe4:13.t17	word	at	G1722	1Pe4:13.11		
-1Pe4:13	1Pe4:13.t18	word	the	G3588			1Pe4:13.04+1Pe4:13.05+1Pe4:13.12+1Pe4:13.14
+1Pe4:13	1Pe4:13.t18	word	the	G3588	1Pe4:13.12		
 1Pe4:13	1Pe4:13.t19	word	revelation	G602	1Pe4:13.13		
 1Pe4:13	1Pe4:13.t20	word	of	G3588	1Pe4:13.14		
 1Pe4:13	1Pe4:13.t21	word	His	G846	1Pe4:13.16		
@@ -387,7 +387,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Pe4:17	1Pe4:17.t7	word	to	G756	1Pe4:17.05		
 1Pe4:17	1Pe4:17.t8	word	begin	G756	1Pe4:17.05		
 1Pe4:17	1Pe4:17.t9	word	with	G575	1Pe4:17.08		
-1Pe4:17	1Pe4:17.t10	word	the	G3588			1Pe4:17.02+1Pe4:17.04+1Pe4:17.06+1Pe4:17.09+1Pe4:17.11+1Pe4:17.19+1Pe4:17.21+1Pe4:17.23+1Pe4:17.24
+1Pe4:17	1Pe4:17.t10	word	the	G3588	1Pe4:17.09		
 1Pe4:17	1Pe4:17.t11	word	family	G3624	1Pe4:17.10		
 1Pe4:17	1Pe4:17.t12	word	of	G2316	1Pe4:17.12		
 1Pe4:17	1Pe4:17.t13	word	God;	G2316	1Pe4:17.12		
@@ -399,7 +399,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Pe4:17	1Pe4:17.t19	word	us,	G1473	1Pe4:17.17		
 1Pe4:17	1Pe4:17.t20	word	what	G5101	1Pe4:17.18		
 1Pe4:17	1Pe4:17.t21	word	[will]	G5101	None		
-1Pe4:17	1Pe4:17.t22	word	the	G3588			1Pe4:17.02+1Pe4:17.04+1Pe4:17.06+1Pe4:17.09+1Pe4:17.11+1Pe4:17.19+1Pe4:17.21+1Pe4:17.23+1Pe4:17.24
+1Pe4:17	1Pe4:17.t22	word	the	G3588	1Pe4:17.19		
 1Pe4:17	1Pe4:17.t23	word	outcome	G5056	1Pe4:17.20		
 1Pe4:17	1Pe4:17.t24	word	[be]	G5056	None		
 1Pe4:17	1Pe4:17.t25	word	for	G3588	1Pe4:17.21		
@@ -417,7 +417,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Pe4:18	1Pe4:18.t5	word	is	G3433	1Pe4:18.05		
 1Pe4:18	1Pe4:18.t6	word	hard	G3433	1Pe4:18.05		
 1Pe4:18	1Pe4:18.t7	word	for	G3433	1Pe4:18.05		
-1Pe4:18	1Pe4:18.t8	word	the	G3588			1Pe4:18.03+1Pe4:18.07
+1Pe4:18	1Pe4:18.t8	word	the	G3588	1Pe4:18.03		
 1Pe4:18	1Pe4:18.t9	word	righteous	G1342	1Pe4:18.04		
 1Pe4:18	1Pe4:18.t10	word	to	G4982	1Pe4:18.06		
 1Pe4:18	1Pe4:18.t11	word	be	G4982	1Pe4:18.06		

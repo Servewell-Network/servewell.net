@@ -15,11 +15,11 @@ Jas1:1	Jas1:1.t13	word	Jesus	G2424	Jas1:1.05
 Jas1:1	Jas1:1.t14	word	Christ,	G5547	Jas1:1.06		
 Jas1:1	Jas1:1.t15	Paragraph Start					
 Jas1:1	Jas1:1.t16	word	To	G3588	Jas1:1.08		
-Jas1:1	Jas1:1.t17	word	the	G3588			Jas1:1.08+Jas1:1.11+Jas1:1.13
+Jas1:1	Jas1:1.t17	word	the	G3588	Jas1:1.08		
 Jas1:1	Jas1:1.t18	word	twelve	G1427	Jas1:1.09		
 Jas1:1	Jas1:1.t19	word	tribes	G5443	Jas1:1.10		
 Jas1:1	Jas1:1.t20	word	of	G1722	Jas1:1.12		
-Jas1:1	Jas1:1.t21	word	the	G3588			Jas1:1.08+Jas1:1.11+Jas1:1.13
+Jas1:1	Jas1:1.t21	word	the	G3588	Jas1:1.13		
 Jas1:1	Jas1:1.t22	word	Dispersion:	G1290	Jas1:1.14		
 Jas1:1	Jas1:1.t23	Footnotes	Literally <i>To the twelve tribes in the Diaspora</i>. Originally referring to the Jewish people living outside the land of Israel, <i>the Diaspora</i> is applied here to the Jewish believers scattered abroad.				
 Jas1:1	Jas1:1.t24	Paragraph Start					
@@ -44,7 +44,7 @@ Jas1:3	Jas1:3.t1	word	because	G1097	Jas1:3.01
 Jas1:3	Jas1:3.t2	word	you	G1097	Jas1:3.01		
 Jas1:3	Jas1:3.t3	word	know	G1097	Jas1:3.01		
 Jas1:3	Jas1:3.t4	word	that	G3754	Jas1:3.02		
-Jas1:3	Jas1:3.t5	word	the	G3588			Jas1:3.03+Jas1:3.06
+Jas1:3	Jas1:3.t5	word	the	G3588	Jas1:3.03		
 Jas1:3	Jas1:3.t6	word	testing	G1383	Jas1:3.04		
 Jas1:3	Jas1:3.t7	word	of	G4771	Jas1:3.05		
 Jas1:3	Jas1:3.t8	word	your	G4771	Jas1:3.05		
@@ -129,7 +129,7 @@ Jas1:7	Jas1:7.t6	word	to	G2983	Jas1:7.08
 Jas1:7	Jas1:7.t7	word	receive	G2983	Jas1:7.08		
 Jas1:7	Jas1:7.t8	word	anything	G5100	Jas1:7.09		
 Jas1:7	Jas1:7.t9	word	from	G3844	Jas1:7.10		
-Jas1:7	Jas1:7.t10	word	the	G3588			Jas1:7.04+Jas1:7.11
+Jas1:7	Jas1:7.t10	word	the	G3588	Jas1:7.11		
 Jas1:7	Jas1:7.t11	word	Lord.	G2962	Jas1:7.12		
 Jas1:8	Jas1:8.t1	word	[He	G1374	None		
 Jas1:8	Jas1:8.t2	word	is]	G1374	None		
@@ -142,7 +142,7 @@ Jas1:8	Jas1:8.t8	word	all	G3956	Jas1:8.05
 Jas1:8	Jas1:8.t9	word	his	G846	Jas1:8.08		
 Jas1:8	Jas1:8.t10	word	ways.	G3598	Jas1:8.07		
 Jas1:9	Jas1:9.t1	Paragraph Start					
-Jas1:9	Jas1:9.t2	word	The	G3588			Jas1:9.03+Jas1:9.05+Jas1:9.08
+Jas1:9	Jas1:9.t2	word	The	G3588	Jas1:9.03		
 Jas1:9	Jas1:9.t3	word	brother	G80	Jas1:9.04		
 Jas1:9	Jas1:9.t4	word	in	G5011	Jas1:9.07		
 Jas1:9	Jas1:9.t5	word	humble	G5011	Jas1:9.06		
@@ -177,7 +177,7 @@ Jas1:10	Jas1:10.t21	word	of	G5528	Jas1:10.11
 Jas1:10	Jas1:10.t22	word	the	G5528			Jas1:10.01+Jas1:10.05
 Jas1:10	Jas1:10.t23	word	field.	G5528	Jas1:10.11		
 Jas1:11	Jas1:11.t1	word	For	G1063	Jas1:11.02		
-Jas1:11	Jas1:11.t2	word	the	G3588			Jas1:11.03+Jas1:11.06+Jas1:11.10+Jas1:11.13+Jas1:11.18+Jas1:11.20+Jas1:11.26+Jas1:11.29
+Jas1:11	Jas1:11.t2	word	the	G3588	Jas1:11.03		
 Jas1:11	Jas1:11.t3	word	sun	G2246	Jas1:11.04		
 Jas1:11	Jas1:11.t4	word	rises	G393	Jas1:11.01		
 Jas1:11	Jas1:11.t5	word	with	G4862	Jas1:11.05		
@@ -185,7 +185,7 @@ Jas1:11	Jas1:11.t6	word	scorching	G2742	Jas1:11.07
 Jas1:11	Jas1:11.t7	word	heat	G2742	Jas1:11.07		
 Jas1:11	Jas1:11.t8	word	and	G2532	Jas1:11.08		
 Jas1:11	Jas1:11.t9	word	withers	G3583	Jas1:11.05		
-Jas1:11	Jas1:11.t10	word	the	G3588			Jas1:11.03+Jas1:11.06+Jas1:11.10+Jas1:11.13+Jas1:11.18+Jas1:11.20+Jas1:11.26+Jas1:11.29
+Jas1:11	Jas1:11.t10	word	the	G3588	Jas1:11.10		
 Jas1:11	Jas1:11.t11	word	plant;	G5528	Jas1:11.11		
 Jas1:11	Jas1:11.t12	word	its	G846	Jas1:11.06		
 Jas1:11	Jas1:11.t13	word	flower	G438	Jas1:11.14		
@@ -197,7 +197,7 @@ Jas1:11	Jas1:11.t18	word	is	G622	Jas1:11.23
 Jas1:11	Jas1:11.t19	word	lost.	G622	Jas1:11.23		
 Jas1:11	Jas1:11.t20	word	So	G3779	Jas1:11.24		
 Jas1:11	Jas1:11.t21	word	too,	G2532	Jas1:11.25		
-Jas1:11	Jas1:11.t22	word	the	G3588			Jas1:11.03+Jas1:11.06+Jas1:11.10+Jas1:11.13+Jas1:11.18+Jas1:11.20+Jas1:11.26+Jas1:11.29
+Jas1:11	Jas1:11.t22	word	the	G3588	Jas1:11.26		
 Jas1:11	Jas1:11.t23	word	rich	G4145	Jas1:11.27		
 Jas1:11	Jas1:11.t24	word	[man]	G4145	None		
 Jas1:11	Jas1:11.t25	word	will	G3133	Jas1:11.32		
@@ -228,7 +228,7 @@ Jas1:12	Jas1:12.t16	word	test,	G1384	Jas1:12.07
 Jas1:12	Jas1:12.t17	word	he	G2983	Jas1:12.09		
 Jas1:12	Jas1:12.t18	word	will	G2983	Jas1:12.09		
 Jas1:12	Jas1:12.t19	word	receive	G2983	Jas1:12.09		
-Jas1:12	Jas1:12.t20	word	the	G3588			Jas1:12.10+Jas1:12.12+Jas1:12.16+Jas1:12.18
+Jas1:12	Jas1:12.t20	word	the	G3588	Jas1:12.10		
 Jas1:12	Jas1:12.t21	word	crown	G4735	Jas1:12.11		
 Jas1:12	Jas1:12.t22	word	of	G2222	Jas1:12.13		
 Jas1:12	Jas1:12.t23	word	life	G2222	Jas1:12.13		
@@ -321,10 +321,10 @@ Jas1:17	Jas1:17.t8	word	above,	G509	Jas1:17.08
 Jas1:17	Jas1:17.t9	word	coming	G2597	Jas1:17.10		
 Jas1:17	Jas1:17.t10	word	down	G2597	Jas1:17.10		
 Jas1:17	Jas1:17.t11	word	from	G575	Jas1:17.11		
-Jas1:17	Jas1:17.t12	word	the	G3588			Jas1:17.12+Jas1:17.14
+Jas1:17	Jas1:17.t12	word	the	G3588	Jas1:17.12		
 Jas1:17	Jas1:17.t13	word	Father	G3962	Jas1:17.13		
 Jas1:17	Jas1:17.t14	word	of	G5457	Jas1:17.15		
-Jas1:17	Jas1:17.t15	word	the	G5457			Jas1:17.12+Jas1:17.14
+Jas1:17	Jas1:17.t15	word	the	G5457	Jas1:17.14		
 Jas1:17	Jas1:17.t16	word	heavenly	G5457	Jas1:17.15		
 Jas1:17	Jas1:17.t17	word	lights,	G5457	Jas1:17.15		
 Jas1:17	Jas1:17.t18	word	with	G3844	Jas1:17.16		
@@ -553,5 +553,5 @@ Jas1:27	Jas1:27.t25	word	from	G784	Jas1:27.23
 Jas1:27	Jas1:27.t26	word	being	G784	Jas1:27.20		
 Jas1:27	Jas1:27.t27	word	polluted	G784	Jas1:27.20		
 Jas1:27	Jas1:27.t28	word	by	G575	Jas1:27.23		
-Jas1:27	Jas1:27.t29	word	the	G3588			Jas1:27.06+Jas1:27.17+Jas1:27.24
+Jas1:27	Jas1:27.t29	word	the	G3588	Jas1:27.24		
 Jas1:27	Jas1:27.t30	word	world.	G2889	Jas1:27.25		

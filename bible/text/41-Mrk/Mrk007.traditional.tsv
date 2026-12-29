@@ -3,12 +3,12 @@ Mrk7:1	Mrk7:1.t1	Heading	The Tradition of the Elders
 Mrk7:1	Mrk7:1.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../matthew/15.htm|>Matthew 15:1–9</a>)</span>				
 Mrk7:1	Mrk7:1.t3	Paragraph Start					
 Mrk7:1	Mrk7:1.t4	word	Then	G2532	Mrk7:1.01		
-Mrk7:1	Mrk7:1.t5	word	the	G3588			Mrk7:1.05+Mrk7:1.09
+Mrk7:1	Mrk7:1.t5	word	the	G3588	Mrk7:1.05		
 Mrk7:1	Mrk7:1.t6	word	Pharisees	G5330	Mrk7:1.06		
 Mrk7:1	Mrk7:1.t7	word	and	G2532	Mrk7:1.07		
 Mrk7:1	Mrk7:1.t8	word	some	G5100	Mrk7:1.08		
 Mrk7:1	Mrk7:1.t9	word	of	G3588	Mrk7:1.09		
-Mrk7:1	Mrk7:1.t10	word	the	G3588			Mrk7:1.05+Mrk7:1.09
+Mrk7:1	Mrk7:1.t10	word	the	G3588	Mrk7:1.09		
 Mrk7:1	Mrk7:1.t11	word	scribes	G1122	Mrk7:1.10		
 Mrk7:1	Mrk7:1.t12	word	who	G2064	Mrk7:1.11		
 Mrk7:1	Mrk7:1.t13	word	had	G2064	Mrk7:1.11		
@@ -39,16 +39,16 @@ Mrk7:3	Mrk7:3.t2	word	Now	G1063	Mrk7:3.02
 Mrk7:3	Mrk7:3.t3	word	in	G2902	Mrk7:3.16		
 Mrk7:3	Mrk7:3.t4	word	holding	G2902	Mrk7:3.16		
 Mrk7:3	Mrk7:3.t5	word	to	G3588	Mrk7:3.01		
-Mrk7:3	Mrk7:3.t6	word	the	G3588			Mrk7:3.01+Mrk7:3.06+Mrk7:3.12+Mrk7:3.17+Mrk7:3.19
+Mrk7:3	Mrk7:3.t6	word	the	G3588	Mrk7:3.17		
 Mrk7:3	Mrk7:3.t7	word	tradition	G3862	Mrk7:3.18		
 Mrk7:3	Mrk7:3.t8	word	of	G3588	Mrk7:3.19		
-Mrk7:3	Mrk7:3.t9	word	the	G3588			Mrk7:3.01+Mrk7:3.06+Mrk7:3.12+Mrk7:3.17+Mrk7:3.19
+Mrk7:3	Mrk7:3.t9	word	the	G3588	Mrk7:3.19		
 Mrk7:3	Mrk7:3.t10	word	elders,	G4245	Mrk7:3.20		
 Mrk7:3	Mrk7:3.t11	word	the	G3588			Mrk7:3.01+Mrk7:3.06+Mrk7:3.12+Mrk7:3.17+Mrk7:3.19
 Mrk7:3	Mrk7:3.t12	word	Pharisees	G5330	Mrk7:3.03		
 Mrk7:3	Mrk7:3.t13	word	and	G2532	Mrk7:3.04		
 Mrk7:3	Mrk7:3.t14	word	all	G3956	Mrk7:3.05		
-Mrk7:3	Mrk7:3.t15	word	the	G3588			Mrk7:3.01+Mrk7:3.06+Mrk7:3.12+Mrk7:3.17+Mrk7:3.19
+Mrk7:3	Mrk7:3.t15	word	the	G3588	Mrk7:3.06		
 Mrk7:3	Mrk7:3.t16	word	Jews	G2453	Mrk7:3.07		
 Mrk7:3	Mrk7:3.t17	word	{do}	G3756	None		
 Mrk7:3	Mrk7:3.t18	word	not	G3756	Mrk7:3.14		
@@ -97,7 +97,7 @@ Mrk7:4	Mrk7:4.t34	word	dining.	G2825	Mrk7:4.26
 Mrk7:4	Mrk7:4.t35	Footnotes	NE and WH <i>cups, pitchers, and kettles.</i>				
 Mrk7:5	Mrk7:5.t1	Paragraph Start					
 Mrk7:5	Mrk7:5.t2	word	So	G2532	Mrk7:5.01		
-Mrk7:5	Mrk7:5.t3	word	the	G3588			Mrk7:5.04+Mrk7:5.07+Mrk7:5.13+Mrk7:5.17+Mrk7:5.19+Mrk7:5.25
+Mrk7:5	Mrk7:5.t3	word	the	G3588	Mrk7:5.04		
 Mrk7:5	Mrk7:5.t4	word	Pharisees	G5330	Mrk7:5.05		
 Mrk7:5	Mrk7:5.t5	word	and	G2532	Mrk7:5.06		
 Mrk7:5	Mrk7:5.t6	word	scribes	G1122	Mrk7:5.08		
@@ -111,10 +111,10 @@ Mrk7:5	Mrk7:5.t13	word	not	G3756	Mrk7:5.11
 Mrk7:5	Mrk7:5.t14	word	walk	G4043	Mrk7:5.12		
 Mrk7:5	Mrk7:5.t15	word	according	G2596	Mrk7:5.16		
 Mrk7:5	Mrk7:5.t16	word	to	G2596	Mrk7:5.16		
-Mrk7:5	Mrk7:5.t17	word	the	G3588			Mrk7:5.04+Mrk7:5.07+Mrk7:5.13+Mrk7:5.17+Mrk7:5.19+Mrk7:5.25
+Mrk7:5	Mrk7:5.t17	word	the	G3588	Mrk7:5.17		
 Mrk7:5	Mrk7:5.t18	word	tradition	G3862	Mrk7:5.18		
 Mrk7:5	Mrk7:5.t19	word	of	G3588	Mrk7:5.19		
-Mrk7:5	Mrk7:5.t20	word	the	G3588			Mrk7:5.04+Mrk7:5.07+Mrk7:5.13+Mrk7:5.17+Mrk7:5.19+Mrk7:5.25
+Mrk7:5	Mrk7:5.t20	word	the	G3588	Mrk7:5.19		
 Mrk7:5	Mrk7:5.t21	word	elders?	G4245	Mrk7:5.20		
 Mrk7:5	Mrk7:5.t22	word	Instead,	G235	Mrk7:5.21		
 Mrk7:5	Mrk7:5.t23	word	they	G2068	Mrk7:5.24		
@@ -174,13 +174,13 @@ Mrk7:8	Mrk7:8.t1	Paragraph Start
 Mrk7:8	Mrk7:8.t2	word	You	G863	Mrk7:8.01		
 Mrk7:8	Mrk7:8.t3	word	have	G863	Mrk7:8.01		
 Mrk7:8	Mrk7:8.t4	word	disregarded	G863	Mrk7:8.01		
-Mrk7:8	Mrk7:8.t5	word	the	G3588			Mrk7:8.03+Mrk7:8.05+Mrk7:8.08+Mrk7:8.10
+Mrk7:8	Mrk7:8.t5	word	the	G3588	Mrk7:8.03		
 Mrk7:8	Mrk7:8.t6	word	commandment	G1785	Mrk7:8.04		
 Mrk7:8	Mrk7:8.t7	word	of	G2316	Mrk7:8.06		
 Mrk7:8	Mrk7:8.t8	word	God	G2316	Mrk7:8.06		
 Mrk7:8	Mrk7:8.t9	word	to	G2902	Mrk7:8.08		
 Mrk7:8	Mrk7:8.t10	word	keep	G2902	Mrk7:8.07		
-Mrk7:8	Mrk7:8.t11	word	the	G3588			Mrk7:8.03+Mrk7:8.05+Mrk7:8.08+Mrk7:8.10
+Mrk7:8	Mrk7:8.t11	word	the	G3588	Mrk7:8.08		
 Mrk7:8	Mrk7:8.t12	word	tradition	G3862	Mrk7:8.09		
 Mrk7:8	Mrk7:8.t13	word	of	G444	Mrk7:8.11		
 Mrk7:8	Mrk7:8.t14	word	men.”	G444	Mrk7:8.11		
@@ -196,7 +196,7 @@ Mrk7:9	Mrk7:9.t8	word	“You	G114	Mrk7:9.05
 Mrk7:9	Mrk7:9.t9	word	neatly	G114	Mrk7:9.05		
 Mrk7:9	Mrk7:9.t10	word	set	G114	Mrk7:9.05		
 Mrk7:9	Mrk7:9.t11	word	aside	G114	Mrk7:9.05		
-Mrk7:9	Mrk7:9.t12	word	the	G3588			Mrk7:9.06+Mrk7:9.08+Mrk7:9.11
+Mrk7:9	Mrk7:9.t12	word	the	G3588	Mrk7:9.06		
 Mrk7:9	Mrk7:9.t13	word	command	G1785	Mrk7:9.07		
 Mrk7:9	Mrk7:9.t14	word	of	G2316	Mrk7:9.09		
 Mrk7:9	Mrk7:9.t15	word	God	G2316	Mrk7:9.09		
@@ -275,7 +275,7 @@ Mrk7:12	Mrk7:12.t13	word	mother.	G3384	Mrk7:12.12
 Mrk7:13	Mrk7:13.t1	word	[Thus]	G208	None		
 Mrk7:13	Mrk7:13.t2	word	you	G208	Mrk7:13.01		
 Mrk7:13	Mrk7:13.t3	word	nullify	G208	Mrk7:13.01		
-Mrk7:13	Mrk7:13.t4	word	the	G3588			Mrk7:13.02+Mrk7:13.04+Mrk7:13.06
+Mrk7:13	Mrk7:13.t4	word	the	G3588	Mrk7:13.02		
 Mrk7:13	Mrk7:13.t5	word	word	G3056	Mrk7:13.03		
 Mrk7:13	Mrk7:13.t6	word	of	G2316	Mrk7:13.05		
 Mrk7:13	Mrk7:13.t7	word	God	G2316	Mrk7:13.05		
@@ -302,7 +302,7 @@ Mrk7:14	Mrk7:14.t4	word	Once	G3825	Mrk7:14.03
 Mrk7:14	Mrk7:14.t5	word	again	G3825	Mrk7:14.03		
 Mrk7:14	Mrk7:14.t6	word	[Jesus]	G4341	None		
 Mrk7:14	Mrk7:14.t7	word	called	G4341	Mrk7:14.02		
-Mrk7:14	Mrk7:14.t8	word	the	G3588			Mrk7:14.04
+Mrk7:14	Mrk7:14.t8	word	the	G3588	Mrk7:14.04		
 Mrk7:14	Mrk7:14.t9	word	crowd	G3793	Mrk7:14.05		
 Mrk7:14	Mrk7:14.t10	word	[to	G3793	None		
 Mrk7:14	Mrk7:14.t11	word	Him]	G3793	None		
@@ -348,7 +348,7 @@ Mrk7:17	Mrk7:17.t2	word	After	G3753	Mrk7:17.02
 Mrk7:17	Mrk7:17.t3	word	[Jesus]	G1525	None		
 Mrk7:17	Mrk7:17.t4	word	had	G1525	Mrk7:17.03		
 Mrk7:17	Mrk7:17.t5	word	left	G1525	Mrk7:17.03		
-Mrk7:17	Mrk7:17.t6	word	the	G3588			Mrk7:17.07+Mrk7:17.11+Mrk7:17.15
+Mrk7:17	Mrk7:17.t6	word	the	G3588	Mrk7:17.07		
 Mrk7:17	Mrk7:17.t7	word	crowd	G3793	Mrk7:17.08		
 Mrk7:17	Mrk7:17.t8	word	[and	G1519	None		
 Mrk7:17	Mrk7:17.t9	word	gone]	G1519	None		
@@ -359,7 +359,7 @@ Mrk7:17	Mrk7:17.t13	word	His	G846	Mrk7:17.13
 Mrk7:17	Mrk7:17.t14	word	disciples	G3101	Mrk7:17.12		
 Mrk7:17	Mrk7:17.t15	word	inquired	G1905	Mrk7:17.09		
 Mrk7:17	Mrk7:17.t16	word	about	G1905	Mrk7:17.09		
-Mrk7:17	Mrk7:17.t17	word	the	G3588			Mrk7:17.07+Mrk7:17.11+Mrk7:17.15
+Mrk7:17	Mrk7:17.t17	word	the	G3588	Mrk7:17.15		
 Mrk7:17	Mrk7:17.t18	word	parable.	G3850	Mrk7:17.16		
 Mrk7:18	Mrk7:18.t1	Paragraph Start					
 Mrk7:18	Mrk7:18.t2	word	“Are	G1510	Mrk7:18.08		
@@ -381,7 +381,7 @@ Mrk7:18	Mrk7:18.t17	word	enters	G1531	Mrk7:18.15
 Mrk7:18	Mrk7:18.t18	word	a	G3588			Mrk7:18.13+Mrk7:18.17
 Mrk7:18	Mrk7:18.t19	word	man	G444	Mrk7:18.18		
 Mrk7:18	Mrk7:18.t20	word	from	G1855	Mrk7:18.14		
-Mrk7:18	Mrk7:18.t21	word	the	G1855			Mrk7:18.13+Mrk7:18.17
+Mrk7:18	Mrk7:18.t21	word	the	G1855	Mrk7:18.13		
 Mrk7:18	Mrk7:18.t22	word	outside	G1855	Mrk7:18.14		
 Mrk7:18	Mrk7:18.t23	word	can	G1410	Mrk7:18.20		
 Mrk7:18	Mrk7:18.t24	word	defile	G2840	Mrk7:18.22		
@@ -397,7 +397,7 @@ Mrk7:19	Mrk7:19.t8	word	but	G235	Mrk7:19.08
 Mrk7:19	Mrk7:19.t9	word	[it	G1519	None		
 Mrk7:19	Mrk7:19.t10	word	goes]	G1519	None		
 Mrk7:19	Mrk7:19.t11	word	into	G1519	Mrk7:19.09		
-Mrk7:19	Mrk7:19.t12	word	the	G3588			Mrk7:19.06+Mrk7:19.10+Mrk7:19.14+Mrk7:19.19
+Mrk7:19	Mrk7:19.t12	word	the	G3588	Mrk7:19.10		
 Mrk7:19	Mrk7:19.t13	word	stomach	G2836	Mrk7:19.11		
 Mrk7:19	Mrk7:19.t14	word	and	G2532	Mrk7:19.12		
 Mrk7:19	Mrk7:19.t15	word	then	G2532	Mrk7:19.12		
@@ -428,7 +428,7 @@ Mrk7:20	Mrk7:20.t15	word	[him].	G444	None
 Mrk7:21	Mrk7:21.t1	word	For	G1063	Mrk7:21.02		
 Mrk7:21	Mrk7:21.t2	word	from	G1537	Mrk7:21.03		
 Mrk7:21	Mrk7:21.t3	word	within	G2081	Mrk7:21.01		
-Mrk7:21	Mrk7:21.t4	word	the	G3588			Mrk7:21.04+Mrk7:21.06+Mrk7:21.08+Mrk7:21.10
+Mrk7:21	Mrk7:21.t4	word	the	G3588	Mrk7:21.04		
 Mrk7:21	Mrk7:21.t5	word	hearts	G2588	Mrk7:21.05		
 Mrk7:21	Mrk7:21.t6	word	of	G444	Mrk7:21.07		
 Mrk7:21	Mrk7:21.t7	word	men	G444	Mrk7:21.07		
@@ -474,7 +474,7 @@ Mrk7:24	Mrk7:24.t7	word	place	G1564	Mrk7:24.02
 Mrk7:24	Mrk7:24.t8	word	[and]	G565	None		
 Mrk7:24	Mrk7:24.t9	word	went	G565	Mrk7:24.05		
 Mrk7:24	Mrk7:24.t10	word	to	G1519	Mrk7:24.19		
-Mrk7:24	Mrk7:24.t11	word	the	G3588			Mrk7:24.07+Mrk7:24.15
+Mrk7:24	Mrk7:24.t11	word	the	G3588	Mrk7:24.07		
 Mrk7:24	Mrk7:24.t12	word	region	G3725	Mrk7:24.08		
 Mrk7:24	Mrk7:24.t13	word	of	G5184	Mrk7:24.09		
 Mrk7:24	Mrk7:24.t14	word	Tyre.	G5184	Mrk7:24.09		
@@ -536,7 +536,7 @@ Mrk7:26	Mrk7:26.t13	word	asking	G2065	Mrk7:26.10
 Mrk7:26	Mrk7:26.t14	word	[Jesus]	G846	None		
 Mrk7:26	Mrk7:26.t15	word	to	G1544	Mrk7:26.15		
 Mrk7:26	Mrk7:26.t16	word	drive	G1544	Mrk7:26.15		
-Mrk7:26	Mrk7:26.t17	word	the	G3588			Mrk7:26.01+Mrk7:26.07+Mrk7:26.13+Mrk7:26.17
+Mrk7:26	Mrk7:26.t17	word	the	G3588	Mrk7:26.13		
 Mrk7:26	Mrk7:26.t18	word	demon	G1140	Mrk7:26.14		
 Mrk7:26	Mrk7:26.t19	word	out	G1537	Mrk7:26.16		
 Mrk7:26	Mrk7:26.t20	word	of	G1537	Mrk7:26.16		
@@ -545,7 +545,7 @@ Mrk7:26	Mrk7:26.t22	word	daughter.	G2364	Mrk7:26.18
 Mrk7:27	Mrk7:27.t1	Paragraph Start					
 Mrk7:27	Mrk7:27.t2	word	“First	G4412	Mrk7:27.07		
 Mrk7:27	Mrk7:27.t3	word	let	G863	Mrk7:27.06		
-Mrk7:27	Mrk7:27.t4	word	the	G3588			Mrk7:27.01+Mrk7:27.09+Mrk7:27.16+Mrk7:27.18+Mrk7:27.21
+Mrk7:27	Mrk7:27.t4	word	the	G3588	Mrk7:27.09		
 Mrk7:27	Mrk7:27.t5	word	children	G5043	Mrk7:27.10		
 Mrk7:27	Mrk7:27.t6	word	have	G5526	Mrk7:27.08		
 Mrk7:27	Mrk7:27.t7	word	their	G5526	Mrk7:27.08		
@@ -561,14 +561,14 @@ Mrk7:27	Mrk7:27.t16	word	not	G3756	Mrk7:27.11
 Mrk7:27	Mrk7:27.t17	word	right	G2570	Mrk7:27.14		
 Mrk7:27	Mrk7:27.t18	word	to	G2983	Mrk7:27.15		
 Mrk7:27	Mrk7:27.t19	word	take	G2983	Mrk7:27.15		
-Mrk7:27	Mrk7:27.t20	word	the	G3588			Mrk7:27.01+Mrk7:27.09+Mrk7:27.16+Mrk7:27.18+Mrk7:27.21
+Mrk7:27	Mrk7:27.t20	word	the	G3588	Mrk7:27.18		
 Mrk7:27	Mrk7:27.t21	word	children’s	G5043	Mrk7:27.19		
 Mrk7:27	Mrk7:27.t22	word	bread	G740	Mrk7:27.17		
 Mrk7:27	Mrk7:27.t23	word	and	G2532	Mrk7:27.20		
 Mrk7:27	Mrk7:27.t24	word	toss	G906	Mrk7:27.23		
 Mrk7:27	Mrk7:27.t25	word	[it]	G906	None		
 Mrk7:27	Mrk7:27.t26	word	to	G3588	Mrk7:27.15		
-Mrk7:27	Mrk7:27.t27	word	the	G3588			Mrk7:27.01+Mrk7:27.09+Mrk7:27.16+Mrk7:27.18+Mrk7:27.21
+Mrk7:27	Mrk7:27.t27	word	the	G3588	Mrk7:27.21		
 Mrk7:27	Mrk7:27.t28	word	dogs.”	G2952	Mrk7:27.22		
 Mrk7:27	Mrk7:27.t29	End Text	</span>				
 Mrk7:28	Mrk7:28.t1	Paragraph Start					
@@ -577,14 +577,14 @@ Mrk7:28	Mrk7:28.t3	word	Lord,”	G2962	Mrk7:28.08
 Mrk7:28	Mrk7:28.t4	word	she	G611	Mrk7:28.03		
 Mrk7:28	Mrk7:28.t5	word	replied,	G611	Mrk7:28.03		
 Mrk7:28	Mrk7:28.t6	word	“even	G2532	Mrk7:28.09		
-Mrk7:28	Mrk7:28.t7	word	the	G3588			Mrk7:28.01+Mrk7:28.11+Mrk7:28.14+Mrk7:28.18+Mrk7:28.20
+Mrk7:28	Mrk7:28.t7	word	the	G3588	Mrk7:28.11		
 Mrk7:28	Mrk7:28.t8	word	dogs	G2952	Mrk7:28.12		
 Mrk7:28	Mrk7:28.t9	Footnotes	Or <i>puppies</i>				
 Mrk7:28	Mrk7:28.t10	word	under	G5270	Mrk7:28.13		
-Mrk7:28	Mrk7:28.t11	word	the	G3588			Mrk7:28.01+Mrk7:28.11+Mrk7:28.14+Mrk7:28.18+Mrk7:28.20
+Mrk7:28	Mrk7:28.t11	word	the	G3588	Mrk7:28.14		
 Mrk7:28	Mrk7:28.t12	word	table	G5132	Mrk7:28.15		
 Mrk7:28	Mrk7:28.t13	word	eat	G2068	Mrk7:28.16		
-Mrk7:28	Mrk7:28.t14	word	the	G3588			Mrk7:28.01+Mrk7:28.11+Mrk7:28.14+Mrk7:28.18+Mrk7:28.20
+Mrk7:28	Mrk7:28.t14	word	the	G3588	Mrk7:28.20		
 Mrk7:28	Mrk7:28.t15	word	children’s	G3813	Mrk7:28.21		
 Mrk7:28	Mrk7:28.t16	word	crumbs.”	G5589	Mrk7:28.19		
 Mrk7:29	Mrk7:29.t1	Paragraph Start					
@@ -600,7 +600,7 @@ Mrk7:29	Mrk7:29.t10	word	answer,	G3056	Mrk7:29.07
 Mrk7:29	Mrk7:29.t11	word	you	G5217	Mrk7:29.08		
 Mrk7:29	Mrk7:29.t12	word	may	G5217	Mrk7:29.08		
 Mrk7:29	Mrk7:29.t13	word	go.	G5217	Mrk7:29.08		
-Mrk7:29	Mrk7:29.t14	word	The	G3588			Mrk7:29.06+Mrk7:29.11+Mrk7:29.14
+Mrk7:29	Mrk7:29.t14	word	The	G3588	Mrk7:29.14		
 Mrk7:29	Mrk7:29.t15	word	demon	G1140	Mrk7:29.15		
 Mrk7:29	Mrk7:29.t16	word	has	G1831	Mrk7:29.09		
 Mrk7:29	Mrk7:29.t17	word	left	G1831	Mrk7:29.09		
@@ -617,10 +617,10 @@ Mrk7:30	Mrk7:30.t7	word	[her]	G3588	None
 Mrk7:30	Mrk7:30.t8	word	child	G3813	Mrk7:30.09		
 Mrk7:30	Mrk7:30.t9	word	lying	G906	Mrk7:30.10		
 Mrk7:30	Mrk7:30.t10	word	on	G1909	Mrk7:30.11		
-Mrk7:30	Mrk7:30.t11	word	the	G3588			Mrk7:30.04+Mrk7:30.08+Mrk7:30.12+Mrk7:30.15
+Mrk7:30	Mrk7:30.t11	word	the	G3588	Mrk7:30.12		
 Mrk7:30	Mrk7:30.t12	word	bed,	G2825	Mrk7:30.13		
 Mrk7:30	Mrk7:30.t13	word	and	G2532	Mrk7:30.14		
-Mrk7:30	Mrk7:30.t14	word	the	G3588			Mrk7:30.04+Mrk7:30.08+Mrk7:30.12+Mrk7:30.15
+Mrk7:30	Mrk7:30.t14	word	the	G3588	Mrk7:30.15		
 Mrk7:30	Mrk7:30.t15	word	demon	G1140	Mrk7:30.16		
 Mrk7:30	Mrk7:30.t16	word	was	G1831	Mrk7:30.17		
 Mrk7:30	Mrk7:30.t17	word	gone.	G1831	Mrk7:30.17		
@@ -630,7 +630,7 @@ Mrk7:31	Mrk7:31.t3	Paragraph Start
 Mrk7:31	Mrk7:31.t4	word	Then	G2532	Mrk7:31.01		
 Mrk7:31	Mrk7:31.t5	word	[Jesus]	G1831	None		
 Mrk7:31	Mrk7:31.t6	word	left	G1831	Mrk7:31.03		
-Mrk7:31	Mrk7:31.t7	word	the	G3588			Mrk7:31.05+Mrk7:31.12+Mrk7:31.14+Mrk7:31.18
+Mrk7:31	Mrk7:31.t7	word	the	G3588	Mrk7:31.05		
 Mrk7:31	Mrk7:31.t8	word	region	G3725	Mrk7:31.06		
 Mrk7:31	Mrk7:31.t9	word	of	G5184	Mrk7:31.07		
 Mrk7:31	Mrk7:31.t10	word	Tyre	G5184	Mrk7:31.07		
@@ -639,13 +639,13 @@ Mrk7:31	Mrk7:31.t12	word	went	G2064	Mrk7:31.08
 Mrk7:31	Mrk7:31.t13	word	through	G1223	Mrk7:31.09		
 Mrk7:31	Mrk7:31.t14	word	Sidon	G4605	Mrk7:31.10		
 Mrk7:31	Mrk7:31.t15	word	to	G1519	Mrk7:31.11		
-Mrk7:31	Mrk7:31.t16	word	the	G3588			Mrk7:31.05+Mrk7:31.12+Mrk7:31.14+Mrk7:31.18
+Mrk7:31	Mrk7:31.t16	word	the	G3588	Mrk7:31.12		
 Mrk7:31	Mrk7:31.t17	word	Sea	G2281	Mrk7:31.13		
 Mrk7:31	Mrk7:31.t18	word	of	G1056	Mrk7:31.15		
 Mrk7:31	Mrk7:31.t19	word	Galilee	G1056	Mrk7:31.15		
 Mrk7:31	Mrk7:31.t20	word	[and]	G303	None		
 Mrk7:31	Mrk7:31.t21	word	into	G303	Mrk7:31.16		
-Mrk7:31	Mrk7:31.t22	word	the	G3588			Mrk7:31.05+Mrk7:31.12+Mrk7:31.14+Mrk7:31.18
+Mrk7:31	Mrk7:31.t22	word	the	G3588	Mrk7:31.18		
 Mrk7:31	Mrk7:31.t23	word	region	G3725	Mrk7:31.19		
 Mrk7:31	Mrk7:31.t24	word	of	G1179	Mrk7:31.20		
 Mrk7:31	Mrk7:31.t25	word	[the]	G1179	None		
@@ -685,7 +685,7 @@ Mrk7:33	Mrk7:33.t6	word	aside	G2596	Mrk7:33.07
 Mrk7:33	Mrk7:33.t7	word	privately,	G2398	Mrk7:33.08		
 Mrk7:33	Mrk7:33.t8	word	away	G575	Mrk7:33.04		
 Mrk7:33	Mrk7:33.t9	word	from	G575	Mrk7:33.04		
-Mrk7:33	Mrk7:33.t10	word	the	G3588			Mrk7:33.05+Mrk7:33.10+Mrk7:33.14+Mrk7:33.20
+Mrk7:33	Mrk7:33.t10	word	the	G3588	Mrk7:33.05		
 Mrk7:33	Mrk7:33.t11	word	crowd,	G3793	Mrk7:33.06		
 Mrk7:33	Mrk7:33.t12	word	[and]	G906	None		
 Mrk7:33	Mrk7:33.t13	word	put	G906	Mrk7:33.09		
@@ -777,10 +777,10 @@ Mrk7:37	Mrk7:37.t13	word	well!	G2573	Mrk7:37.05
 Mrk7:37	Mrk7:37.t14	word	He	G4160	Mrk7:37.11		
 Mrk7:37	Mrk7:37.t15	word	makes	G4160	Mrk7:37.11		
 Mrk7:37	Mrk7:37.t16	word	even	G2532	Mrk7:37.08		
-Mrk7:37	Mrk7:37.t17	word	the	G3588			Mrk7:37.09+Mrk7:37.14
+Mrk7:37	Mrk7:37.t17	word	the	G3588	Mrk7:37.09		
 Mrk7:37	Mrk7:37.t18	word	deaf	G2974	Mrk7:37.10		
 Mrk7:37	Mrk7:37.t19	word	hear	G191	Mrk7:37.12		
 Mrk7:37	Mrk7:37.t20	word	and	G2532	Mrk7:37.13		
-Mrk7:37	Mrk7:37.t21	word	the	G3588			Mrk7:37.09+Mrk7:37.14
+Mrk7:37	Mrk7:37.t21	word	the	G3588	Mrk7:37.14		
 Mrk7:37	Mrk7:37.t22	word	mute	G216	Mrk7:37.15		
 Mrk7:37	Mrk7:37.t23	word	speak!”	G2980	Mrk7:37.16		

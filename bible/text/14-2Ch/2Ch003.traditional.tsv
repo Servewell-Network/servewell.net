@@ -440,7 +440,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ch3:17	2Ch3:17.t21	word	[The	H3227	None		
 2Ch3:17	2Ch3:17.t22	word	pillar]	H3227	None		
 2Ch3:17	2Ch3:17.t23	word	on	H3227	2Ch3:17.7		
-2Ch3:17	2Ch3:17.t24	word	the	H3227			2Ch3:17.5+2Ch3:17.10+2Ch3:17.18+2Ch3:17.24+2Ch3:17.29
+2Ch3:17	2Ch3:17.t24	word	the	H3227	2Ch3:17.24		
 2Ch3:17	2Ch3:17.t25	word	south	H3227	2Ch3:17.25		
 2Ch3:17	2Ch3:17.t26	word	he	H7121	2Ch3:17.21		
 2Ch3:17	2Ch3:17.t27	word	named	H7121	2Ch3:17.21		
@@ -450,7 +450,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Ch3:17	2Ch3:17.t31	word	the	H8042	2Ch3:17.29		
 2Ch3:17	2Ch3:17.t32	word	pillar]	H8042	None		
 2Ch3:17	2Ch3:17.t33	word	on	H8042	2Ch3:17.30		
-2Ch3:17	2Ch3:17.t34	word	the	H8042			2Ch3:17.5+2Ch3:17.10+2Ch3:17.18+2Ch3:17.24+2Ch3:17.29
+2Ch3:17	2Ch3:17.t34	word	the	H8042	2Ch3:17.29		
 2Ch3:17	2Ch3:17.t35	word	north	H8042	2Ch3:17.30		
 2Ch3:17	2Ch3:17.t36	word	he	H8034	2Ch3:17.22		
 2Ch3:17	2Ch3:17.t37	word	named	H8034	2Ch3:17.22		

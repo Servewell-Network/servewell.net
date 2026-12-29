@@ -17,7 +17,7 @@ Luk6:1	Luk6:1.t15	word	disciples	G3101	Luk6:1.14
 Luk6:1	Luk6:1.t16	word	began	G5089	Luk6:1.12		
 Luk6:1	Luk6:1.t17	word	to	G5089	Luk6:1.12		
 Luk6:1	Luk6:1.t18	word	pick	G5089	Luk6:1.12		
-Luk6:1	Luk6:1.t19	word	the	G3588			Luk6:1.09+Luk6:1.13+Luk6:1.18+Luk6:1.21
+Luk6:1	Luk6:1.t19	word	the	G3588	Luk6:1.18		
 Luk6:1	Luk6:1.t20	word	heads	G4719	Luk6:1.19		
 Luk6:1	Luk6:1.t21	word	of	G4719	Luk6:1.15		
 Luk6:1	Luk6:1.t22	word	grain,	G4719	Luk6:1.19		
@@ -32,7 +32,7 @@ Luk6:1	Luk6:1.t30	word	[them].	G2068	None
 Luk6:2	Luk6:2.t1	word	But	G1161	Luk6:2.02		
 Luk6:2	Luk6:2.t2	word	some	G5100	Luk6:2.01		
 Luk6:2	Luk6:2.t3	word	of	G3588	Luk6:2.03		
-Luk6:2	Luk6:2.t4	word	the	G3588			Luk6:2.03+Luk6:2.14
+Luk6:2	Luk6:2.t4	word	the	G3588	Luk6:2.03		
 Luk6:2	Luk6:2.t5	word	Pharisees	G5330	Luk6:2.04		
 Luk6:2	Luk6:2.t6	word	asked,	G2036	Luk6:2.05		
 Luk6:2	Luk6:2.t7	word	“Why	G5101	Luk6:2.07		
@@ -43,7 +43,7 @@ Luk6:2	Luk6:2.t11	word	what	G3739	Luk6:2.09
 Luk6:2	Luk6:2.t12	word	is	G1832	Luk6:2.11		
 Luk6:2	Luk6:2.t13	word	unlawful	G1832	Luk6:2.11		
 Luk6:2	Luk6:2.t14	word	[on]	G3588	None		
-Luk6:2	Luk6:2.t15	word	the	G3588			Luk6:2.03+Luk6:2.14
+Luk6:2	Luk6:2.t15	word	the	G3588	Luk6:2.14		
 Luk6:2	Luk6:2.t16	word	Sabbath?”	G4521	Luk6:2.15		
 Luk6:3	Luk6:3.t1	Paragraph Start					
 Luk6:3	Luk6:3.t2	word	Jesus	G2424	Luk6:3.07		
@@ -65,12 +65,12 @@ Luk6:3	Luk6:3.t17	word	were	G3983	Luk6:3.15
 Luk6:3	Luk6:3.t18	word	hungry?	G3983	Luk6:3.15		
 Luk6:4	Luk6:4.t1	word	He	G1525	Luk6:4.02		
 Luk6:4	Luk6:4.t2	word	entered	G1525	Luk6:4.02		
-Luk6:4	Luk6:4.t3	word	the	G3588			Luk6:4.04+Luk6:4.06+Luk6:4.09+Luk6:4.11+Luk6:4.19+Luk6:4.29
+Luk6:4	Luk6:4.t3	word	the	G3588	Luk6:4.04		
 Luk6:4	Luk6:4.t4	word	house	G3624	Luk6:4.05		
 Luk6:4	Luk6:4.t5	word	of	G2316	Luk6:4.07		
 Luk6:4	Luk6:4.t6	word	God,	G2316	Luk6:4.07		
 Luk6:4	Luk6:4.t7	word	took	G2983	Luk6:4.13		
-Luk6:4	Luk6:4.t8	word	the	G3588			Luk6:4.04+Luk6:4.06+Luk6:4.09+Luk6:4.11+Luk6:4.19+Luk6:4.29
+Luk6:4	Luk6:4.t8	word	the	G3588	Luk6:4.09		
 Luk6:4	Luk6:4.t9	word	consecrated	G740	Luk6:4.10		
 Luk6:4	Luk6:4.t10	word	bread	G740	Luk6:4.10		
 Luk6:4	Luk6:4.t11	Footnotes	Or <i>the Bread of the Presence</i>				
@@ -87,7 +87,7 @@ Luk6:4	Luk6:4.t21	word	is	G1832	Luk6:4.24
 Luk6:4	Luk6:4.t22	word	lawful	G1832	Luk6:4.24		
 Luk6:4	Luk6:4.t23	word	only	G1487	Luk6:4.26		
 Luk6:4	Luk6:4.t24	word	for	G1487	Luk6:4.26		
-Luk6:4	Luk6:4.t25	word	the	G3588			Luk6:4.04+Luk6:4.06+Luk6:4.09+Luk6:4.11+Luk6:4.19+Luk6:4.29
+Luk6:4	Luk6:4.t25	word	the	G3588	Luk6:4.29		
 Luk6:4	Luk6:4.t26	word	priests	G2409	Luk6:4.30		
 Luk6:4	Luk6:4.t27	word	to	G5315	Luk6:4.25		
 Luk6:4	Luk6:4.t28	word	eat.”	G5315	Luk6:4.25		
@@ -97,14 +97,14 @@ Luk6:5	Luk6:5.t2	word	Then	G2532	Luk6:5.01
 Luk6:5	Luk6:5.t3	word	[Jesus]	G2036	None		
 Luk6:5	Luk6:5.t4	word	declared,	G2036	Luk6:5.02		
 Luk6:5	Luk6:5.t5	Paragraph Start					
-Luk6:5	Luk6:5.t6	word	“The	G3588			Luk6:5.08+Luk6:5.10+Luk6:5.12
+Luk6:5	Luk6:5.t6	word	“The	G3588	Luk6:5.10		
 Luk6:5	Luk6:5.t7	word	Son	G5207	Luk6:5.11		
 Luk6:5	Luk6:5.t8	word	of	G444	Luk6:5.13		
 Luk6:5	Luk6:5.t9	word	Man	G444	Luk6:5.13		
 Luk6:5	Luk6:5.t10	word	is	G1510	Luk6:5.06		
 Luk6:5	Luk6:5.t11	word	Lord	G2962	Luk6:5.05		
 Luk6:5	Luk6:5.t12	word	of	G3588	Luk6:5.08		
-Luk6:5	Luk6:5.t13	word	the	G3588			Luk6:5.08+Luk6:5.10+Luk6:5.12
+Luk6:5	Luk6:5.t13	word	the	G3588	Luk6:5.08		
 Luk6:5	Luk6:5.t14	word	Sabbath.”	G4521	Luk6:5.09		
 Luk6:5	Luk6:5.t15	End Text	</span>				
 Luk6:6	Luk6:6.t1	Heading	Jesus Heals on the Sabbath				
@@ -115,7 +115,7 @@ Luk6:6	Luk6:6.t5	word	another	G2087	Luk6:6.05
 Luk6:6	Luk6:6.t6	word	Sabbath	G4521	Luk6:6.06		
 Luk6:6	Luk6:6.t7	word	[Jesus]	G846	None		
 Luk6:6	Luk6:6.t8	word	entered	G1525	Luk6:6.07		
-Luk6:6	Luk6:6.t9	word	the	G3588			Luk6:6.10+Luk6:6.19+Luk6:6.22
+Luk6:6	Luk6:6.t9	word	the	G3588	Luk6:6.10		
 Luk6:6	Luk6:6.t10	word	synagogue	G4864	Luk6:6.11		
 Luk6:6	Luk6:6.t11	word	and	G2532	Luk6:6.12		
 Luk6:6	Luk6:6.t12	word	was	G1321	Luk6:6.24		
@@ -137,7 +137,7 @@ Luk6:7	Luk6:7.t4	word	reason	G2147	Luk6:7.15
 Luk6:7	Luk6:7.t5	word	to	G2723	Luk6:7.16		
 Luk6:7	Luk6:7.t6	word	accuse	G2723	Luk6:7.16		
 Luk6:7	Luk6:7.t7	word	[Jesus],	G846	None		
-Luk6:7	Luk6:7.t8	word	the	G3588			Luk6:7.04+Luk6:7.07+Luk6:7.11
+Luk6:7	Luk6:7.t8	word	the	G3588	Luk6:7.04		
 Luk6:7	Luk6:7.t9	word	scribes	G1122	Luk6:7.05		
 Luk6:7	Luk6:7.t10	word	and	G2532	Luk6:7.06		
 Luk6:7	Luk6:7.t11	word	Pharisees	G5330	Luk6:7.08		
@@ -152,7 +152,7 @@ Luk6:7	Luk6:7.t19	word	He	G2323	Luk6:7.13
 Luk6:7	Luk6:7.t20	word	would	G2323	Luk6:7.13		
 Luk6:7	Luk6:7.t21	word	heal	G2323	Luk6:7.13		
 Luk6:7	Luk6:7.t22	word	on	G1722	Luk6:7.10		
-Luk6:7	Luk6:7.t23	word	the	G3588			Luk6:7.04+Luk6:7.07+Luk6:7.11
+Luk6:7	Luk6:7.t23	word	the	G3588	Luk6:7.11		
 Luk6:7	Luk6:7.t24	word	Sabbath.	G4521	Luk6:7.12		
 Luk6:8	Luk6:8.t1	Paragraph Start					
 Luk6:8	Luk6:8.t2	word	But	G1161	Luk6:8.02		
@@ -163,10 +163,10 @@ Luk6:8	Luk6:8.t6	word	thoughts	G1261	Luk6:8.05
 Luk6:8	Luk6:8.t7	word	and	G1161	Luk6:8.07		
 Luk6:8	Luk6:8.t8	word	said	G2036	Luk6:8.08		
 Luk6:8	Luk6:8.t9	word	to	G3588	Luk6:8.10		
-Luk6:8	Luk6:8.t10	word	the	G3588			Luk6:8.04+Luk6:8.10+Luk6:8.12+Luk6:8.15+Luk6:8.21+Luk6:8.23
+Luk6:8	Luk6:8.t10	word	the	G3588	Luk6:8.10		
 Luk6:8	Luk6:8.t11	word	man	G435	Luk6:8.11		
 Luk6:8	Luk6:8.t12	word	with	G2192	Luk6:8.13		
-Luk6:8	Luk6:8.t13	word	the	G3588			Luk6:8.04+Luk6:8.10+Luk6:8.12+Luk6:8.15+Luk6:8.21+Luk6:8.23
+Luk6:8	Luk6:8.t13	word	the	G3588	Luk6:8.12		
 Luk6:8	Luk6:8.t14	word	withered	G3584	Luk6:8.13		
 Luk6:8	Luk6:8.t15	word	hand,	G5495	Luk6:8.16		
 Luk6:8	Luk6:8.t16	Paragraph Start					
@@ -198,7 +198,7 @@ Luk6:9	Luk6:9.t11	word	which	G1487	Luk6:9.09
 Luk6:9	Luk6:9.t12	word	is	G1832	Luk6:9.10		
 Luk6:9	Luk6:9.t13	word	lawful	G1832	Luk6:9.10		
 Luk6:9	Luk6:9.t14	word	on	G3588	Luk6:9.11		
-Luk6:9	Luk6:9.t15	word	the	G3588			Luk6:9.03+Luk6:9.11
+Luk6:9	Luk6:9.t15	word	the	G3588	Luk6:9.11		
 Luk6:9	Luk6:9.t16	word	Sabbath:	G4521	Luk6:9.12		
 Luk6:9	Luk6:9.t17	word	to	G15	Luk6:9.05		
 Luk6:9	Luk6:9.t18	word	do	G15	Luk6:9.13		
@@ -274,7 +274,7 @@ Luk6:12	Luk6:12.t7	word	[Jesus]	G1831	None
 Luk6:12	Luk6:12.t8	word	went	G1831	Luk6:12.07		
 Luk6:12	Luk6:12.t9	word	out	G1831	Luk6:12.07		
 Luk6:12	Luk6:12.t10	word	to	G1519	Luk6:12.09		
-Luk6:12	Luk6:12.t11	word	the	G3588			Luk6:12.04+Luk6:12.10+Luk6:12.17+Luk6:12.19
+Luk6:12	Luk6:12.t11	word	the	G3588	Luk6:12.10		
 Luk6:12	Luk6:12.t12	word	mountain	G3735	Luk6:12.11		
 Luk6:12	Luk6:12.t13	word	to	G4336	Luk6:12.09		
 Luk6:12	Luk6:12.t14	word	pray,	G4336	Luk6:12.12		
@@ -381,7 +381,7 @@ Luk6:17	Luk6:17.t33	word	over	G3956	Luk6:17.20
 Luk6:17	Luk6:17.t34	word	Judea,	G2449	Luk6:17.22		
 Luk6:17	Luk6:17.t35	word	Jerusalem,	G2419	Luk6:17.24		
 Luk6:17	Luk6:17.t36	word	and	G2532	Luk6:17.25		
-Luk6:17	Luk6:17.t37	word	the	G3588			Luk6:17.17+Luk6:17.21+Luk6:17.26
+Luk6:17	Luk6:17.t37	word	the	G3588	Luk6:17.26		
 Luk6:17	Luk6:17.t38	word	seacoast	G3882	Luk6:17.27		
 Luk6:17	Luk6:17.t39	word	of	G5184	Luk6:17.28		
 Luk6:17	Luk6:17.t40	word	Tyre	G5184	Luk6:17.28		
@@ -447,7 +447,7 @@ Luk6:20	Luk6:20.t18	Paragraph Start
 Luk6:20	Luk6:20.t19	word	for	G3754	Luk6:20.15		
 Luk6:20	Luk6:20.t20	word	yours	G5212	Luk6:20.16		
 Luk6:20	Luk6:20.t21	word	is	G1510	Luk6:20.17		
-Luk6:20	Luk6:20.t22	word	the	G3588			Luk6:20.04+Luk6:20.08+Luk6:20.13+Luk6:20.18+Luk6:20.20
+Luk6:20	Luk6:20.t22	word	the	G3588	Luk6:20.18		
 Luk6:20	Luk6:20.t23	word	kingdom	G932	Luk6:20.19		
 Luk6:20	Luk6:20.t24	word	of	G2316	Luk6:20.21		
 Luk6:20	Luk6:20.t25	word	God.	G2316	Luk6:20.21		
@@ -501,7 +501,7 @@ Luk6:22	Luk6:22.t21	word	as	G5613	Luk6:22.19
 Luk6:22	Luk6:22.t22	word	evil	G4190	Luk6:22.20		
 Luk6:22	Luk6:22.t23	word	because	G1752	Luk6:22.21		
 Luk6:22	Luk6:22.t24	word	of	G1752	Luk6:22.21		
-Luk6:22	Luk6:22.t25	word	the	G3588			Luk6:22.06+Luk6:22.16+Luk6:22.22+Luk6:22.24
+Luk6:22	Luk6:22.t25	word	the	G3588	Luk6:22.22		
 Luk6:22	Luk6:22.t26	word	Son	G5207	Luk6:22.23		
 Luk6:22	Luk6:22.t27	word	of	G444	Luk6:22.25		
 Luk6:22	Luk6:22.t28	word	Man.	G444	Luk6:22.25		
@@ -524,7 +524,7 @@ Luk6:23	Luk6:23.t16	word	For	G1063	Luk6:23.20
 Luk6:23	Luk6:23.t17	word	their	G846	Luk6:23.19		
 Luk6:23	Luk6:23.t18	word	fathers	G3962	Luk6:23.25		
 Luk6:23	Luk6:23.t19	word	treated	G4160	Luk6:23.21		
-Luk6:23	Luk6:23.t20	word	the	G3588			Luk6:23.04+Luk6:23.10+Luk6:23.15+Luk6:23.18+Luk6:23.22+Luk6:23.24
+Luk6:23	Luk6:23.t20	word	the	G3588	Luk6:23.22		
 Luk6:23	Luk6:23.t21	word	prophets	G4396	Luk6:23.23		
 Luk6:23	Luk6:23.t22	word	in	G846	Luk6:23.26		
 Luk6:23	Luk6:23.t23	word	the	G846			Luk6:23.04+Luk6:23.10+Luk6:23.15+Luk6:23.18+Luk6:23.22+Luk6:23.24
@@ -592,7 +592,7 @@ Luk6:26	Luk6:26.t13	word	for	G1063	Luk6:26.13
 Luk6:26	Luk6:26.t14	word	their	G846	Luk6:26.12		
 Luk6:26	Luk6:26.t15	word	fathers	G3962	Luk6:26.18		
 Luk6:26	Luk6:26.t16	word	treated	G4160	Luk6:26.14		
-Luk6:26	Luk6:26.t17	word	the	G3588			Luk6:26.08+Luk6:26.11+Luk6:26.15+Luk6:26.17
+Luk6:26	Luk6:26.t17	word	the	G3588	Luk6:26.15		
 Luk6:26	Luk6:26.t18	word	false	G5578	Luk6:26.16		
 Luk6:26	Luk6:26.t19	word	prophets	G5578	Luk6:26.16		
 Luk6:26	Luk6:26.t20	word	in	G846	Luk6:26.19		
@@ -643,7 +643,7 @@ Luk6:29	Luk6:29.t7	word	cheek,	G4600	Luk6:29.06
 Luk6:29	Luk6:29.t8	word	turn	G3930	Luk6:29.07		
 Luk6:29	Luk6:29.t9	word	to	G3588	Luk6:29.01		
 Luk6:29	Luk6:29.t10	word	him	G3588	Luk6:29.01		
-Luk6:29	Luk6:29.t11	word	the	G3588			Luk6:29.01+Luk6:29.05+Luk6:29.09+Luk6:29.13+Luk6:29.16+Luk6:29.19
+Luk6:29	Luk6:29.t11	word	the	G3588	Luk6:29.09		
 Luk6:29	Luk6:29.t12	word	other	G243	Luk6:29.10		
 Luk6:29	Luk6:29.t13	word	also.	G2532	Luk6:29.18		
 Luk6:29	Luk6:29.t14	word	And	G2532	Luk6:29.18		
@@ -729,7 +729,7 @@ Luk6:33	Luk6:33.t17	word	you?	G4771	Luk6:33.09
 Luk6:33	Luk6:33.t18	word	Even	G2532	Luk6:33.12		
 Luk6:33	Luk6:33.t19	word	sinners	G268	Luk6:33.15		
 Luk6:33	Luk6:33.t20	word	do	G4160	Luk6:33.04		
-Luk6:33	Luk6:33.t21	word	the	G3588			Luk6:33.05+Luk6:33.14+Luk6:33.16
+Luk6:33	Luk6:33.t21	word	the	G3588	Luk6:33.16		
 Luk6:33	Luk6:33.t22	word	same.	G846	Luk6:33.17		
 Luk6:34	Luk6:34.t1	word	And	G2532	Luk6:34.01		
 Luk6:34	Luk6:34.t2	word	if	G1437	Luk6:34.02		
@@ -788,7 +788,7 @@ Luk6:35	Luk6:35.t26	word	will	G1510	Luk6:35.19
 Luk6:35	Luk6:35.t27	word	be	G1510	Luk6:35.19		
 Luk6:35	Luk6:35.t28	word	sons	G5207	Luk6:35.20		
 Luk6:35	Luk6:35.t29	word	of	G5207	Luk6:35.20		
-Luk6:35	Luk6:35.t30	word	the	G5310			Luk6:35.03+Luk6:35.14+Luk6:35.21+Luk6:35.28
+Luk6:35	Luk6:35.t30	word	the	G5310	Luk6:35.21		
 Luk6:35	Luk6:35.t31	word	Most	G5310	Luk6:35.22		
 Luk6:35	Luk6:35.t32	word	High;	G5310	Luk6:35.22		
 Luk6:35	Luk6:35.t33	word	for	G3754	Luk6:35.23		
@@ -796,7 +796,7 @@ Luk6:35	Luk6:35.t34	word	He	G846	Luk6:35.24
 Luk6:35	Luk6:35.t35	word	is	G1510	Luk6:35.26		
 Luk6:35	Luk6:35.t36	word	kind	G5543	Luk6:35.25		
 Luk6:35	Luk6:35.t37	word	to	G1909	Luk6:35.27		
-Luk6:35	Luk6:35.t38	word	the	G3588			Luk6:35.03+Luk6:35.14+Luk6:35.21+Luk6:35.28
+Luk6:35	Luk6:35.t38	word	the	G3588	Luk6:35.28		
 Luk6:35	Luk6:35.t39	word	ungrateful	G884	Luk6:35.29		
 Luk6:35	Luk6:35.t40	word	and	G2532	Luk6:35.30		
 Luk6:35	Luk6:35.t41	word	wicked.	G4190	Luk6:35.31		
@@ -921,7 +921,7 @@ Luk6:41	Luk6:41.t3	word	do	G991	Luk6:41.03
 Luk6:41	Luk6:41.t4	word	you	G991	Luk6:41.03		
 Luk6:41	Luk6:41.t5	word	look	G991	Luk6:41.03		
 Luk6:41	Luk6:41.t6	word	at	G991	Luk6:41.03		
-Luk6:41	Luk6:41.t7	word	the	G3588			Luk6:41.04+Luk6:41.06+Luk6:41.08+Luk6:41.10+Luk6:41.13+Luk6:41.16+Luk6:41.18
+Luk6:41	Luk6:41.t7	word	the	G3588	Luk6:41.04		
 Luk6:41	Luk6:41.t8	word	speck	G2595	Luk6:41.05		
 Luk6:41	Luk6:41.t9	word	in	G1722	Luk6:41.07		
 Luk6:41	Luk6:41.t10	word	your	G4771	Luk6:41.12		
@@ -946,7 +946,7 @@ Luk6:42	Luk6:42.t6	Footnotes	Literally <i>How can you say to your brother, ‘Br
 Luk6:42	Luk6:42.t7	word	let	G863	Luk6:42.09		
 Luk6:42	Luk6:42.t8	word	me	G1544	Luk6:42.09		
 Luk6:42	Luk6:42.t9	word	take	G1544	Luk6:42.10		
-Luk6:42	Luk6:42.t10	word	the	G3588			Luk6:42.05+Luk6:42.11+Luk6:42.13+Luk6:42.15+Luk6:42.19+Luk6:42.21+Luk6:42.30+Luk6:42.33+Luk6:42.39+Luk6:42.41+Luk6:42.43+Luk6:42.45
+Luk6:42	Luk6:42.t10	word	the	G3588	Luk6:42.11		
 Luk6:42	Luk6:42.t11	word	speck	G2595	Luk6:42.12		
 Luk6:42	Luk6:42.t12	word	{out}	G3588	None		
 Luk6:42	Luk6:42.t13	word	of	G1722	Luk6:42.07		
@@ -968,7 +968,7 @@ Luk6:42	Luk6:42.t28	word	[You]	G5273	None
 Luk6:42	Luk6:42.t29	word	hypocrite!	G5273	Luk6:42.27		
 Luk6:42	Luk6:42.t30	word	First	G4412	Luk6:42.29		
 Luk6:42	Luk6:42.t31	word	take	G1544	Luk6:42.48		
-Luk6:42	Luk6:42.t32	word	the	G3588			Luk6:42.05+Luk6:42.11+Luk6:42.13+Luk6:42.15+Luk6:42.19+Luk6:42.21+Luk6:42.30+Luk6:42.33+Luk6:42.39+Luk6:42.41+Luk6:42.43+Luk6:42.45
+Luk6:42	Luk6:42.t32	word	the	G3588	Luk6:42.30		
 Luk6:42	Luk6:42.t33	word	beam	G1385	Luk6:42.31		
 Luk6:42	Luk6:42.t34	word	out	G1537	Luk6:42.48		
 Luk6:42	Luk6:42.t35	word	of	G1537	Luk6:42.47		
@@ -983,7 +983,7 @@ Luk6:42	Luk6:42.t43	word	see	G1227	Luk6:42.38
 Luk6:42	Luk6:42.t44	word	clearly	G1227	Luk6:42.38		
 Luk6:42	Luk6:42.t45	word	to	G1544	Luk6:42.48		
 Luk6:42	Luk6:42.t46	word	remove	G1544	Luk6:42.48		
-Luk6:42	Luk6:42.t47	word	the	G3588			Luk6:42.05+Luk6:42.11+Luk6:42.13+Luk6:42.15+Luk6:42.19+Luk6:42.21+Luk6:42.30+Luk6:42.33+Luk6:42.39+Luk6:42.41+Luk6:42.43+Luk6:42.45
+Luk6:42	Luk6:42.t47	word	the	G3588	Luk6:42.39		
 Luk6:42	Luk6:42.t48	word	speck	G2595	Luk6:42.40		
 Luk6:42	Luk6:42.t49	word	from	G1722	Luk6:42.32		
 Luk6:42	Luk6:42.t50	word	your	G4771	Luk6:42.18		
@@ -1026,7 +1026,7 @@ Luk6:44	Luk6:44.t17	word	nor	G3761	Luk6:44.15
 Luk6:44	Luk6:44.t18	word	grapes	G4718	Luk6:44.18		
 Luk6:44	Luk6:44.t19	word	from	G1537	Luk6:44.16		
 Luk6:44	Luk6:44.t20	word	brambles.	G942	Luk6:44.17		
-Luk6:45	Luk6:45.t1	word	The	G3588			Luk6:45.01+Luk6:45.05+Luk6:45.08+Luk6:45.12+Luk6:45.15+Luk6:45.19+Luk6:45.22+Luk6:45.26+Luk6:45.30+Luk6:45.32+Luk6:45.35
+Luk6:45	Luk6:45.t1	word	The	G3588	Luk6:45.01		
 Luk6:45	Luk6:45.t2	word	good	G18	Luk6:45.02		
 Luk6:45	Luk6:45.t3	word	man	G444	Luk6:45.03		
 Luk6:45	Luk6:45.t4	word	brings	G4393	Luk6:45.11		
@@ -1034,14 +1034,14 @@ Luk6:45	Luk6:45.t5	word	good	G18	Luk6:45.13
 Luk6:45	Luk6:45.t6	word	things	G3588	Luk6:45.12		
 Luk6:45	Luk6:45.t7	word	out	G1537	Luk6:45.04		
 Luk6:45	Luk6:45.t8	word	of	G1537	Luk6:45.04		
-Luk6:45	Luk6:45.t9	word	the	G3588			Luk6:45.01+Luk6:45.05+Luk6:45.08+Luk6:45.12+Luk6:45.15+Luk6:45.19+Luk6:45.22+Luk6:45.26+Luk6:45.30+Luk6:45.32+Luk6:45.35
+Luk6:45	Luk6:45.t9	word	the	G3588	Luk6:45.05		
 Luk6:45	Luk6:45.t10	word	good	G18	Luk6:45.06		
 Luk6:45	Luk6:45.t11	word	treasure	G2344	Luk6:45.07		
 Luk6:45	Luk6:45.t12	word	of	G3588	Luk6:45.08		
 Luk6:45	Luk6:45.t13	word	his	G846	Luk6:45.10		
 Luk6:45	Luk6:45.t14	word	heart,	G2588	Luk6:45.09		
 Luk6:45	Luk6:45.t15	word	and	G2532	Luk6:45.14		
-Luk6:45	Luk6:45.t16	word	the	G3588			Luk6:45.01+Luk6:45.05+Luk6:45.08+Luk6:45.12+Luk6:45.15+Luk6:45.19+Luk6:45.22+Luk6:45.26+Luk6:45.30+Luk6:45.32+Luk6:45.35
+Luk6:45	Luk6:45.t16	word	the	G3588	Luk6:45.15		
 Luk6:45	Luk6:45.t17	word	evil	G4190	Luk6:45.16		
 Luk6:45	Luk6:45.t18	word	[man]	G4190	None		
 Luk6:45	Luk6:45.t19	word	brings	G4393	Luk6:45.25		
@@ -1049,7 +1049,7 @@ Luk6:45	Luk6:45.t20	word	evil	G4190	Luk6:45.27
 Luk6:45	Luk6:45.t21	word	[things]	G4190	None		
 Luk6:45	Luk6:45.t22	word	out	G1537	Luk6:45.28		
 Luk6:45	Luk6:45.t23	word	of	G1537	Luk6:45.28		
-Luk6:45	Luk6:45.t24	word	the	G3588			Luk6:45.01+Luk6:45.05+Luk6:45.08+Luk6:45.12+Luk6:45.15+Luk6:45.19+Luk6:45.22+Luk6:45.26+Luk6:45.30+Luk6:45.32+Luk6:45.35
+Luk6:45	Luk6:45.t24	word	the	G3588	Luk6:45.19		
 Luk6:45	Luk6:45.t25	word	evil	G4190	Luk6:45.20		
 Luk6:45	Luk6:45.t26	word	[treasure	G4190	None		
 Luk6:45	Luk6:45.t27	word	of	G4190	Luk6:45.20		
@@ -1058,12 +1058,12 @@ Luk6:45	Luk6:45.t29	word	heart].	G4190	None
 Luk6:45	Luk6:45.t30	word	For	G1063	Luk6:45.29		
 Luk6:45	Luk6:45.t31	word	out	G1537	Luk6:45.28		
 Luk6:45	Luk6:45.t32	word	of	G1537	Luk6:45.28		
-Luk6:45	Luk6:45.t33	word	the	G4051			Luk6:45.01+Luk6:45.05+Luk6:45.08+Luk6:45.12+Luk6:45.15+Luk6:45.19+Luk6:45.22+Luk6:45.26+Luk6:45.30+Luk6:45.32+Luk6:45.35
+Luk6:45	Luk6:45.t33	word	the	G4051	Luk6:45.30		
 Luk6:45	Luk6:45.t34	word	overflow	G4051	Luk6:45.31		
 Luk6:45	Luk6:45.t35	word	of	G2588	Luk6:45.30		
-Luk6:45	Luk6:45.t36	word	the	G2588			Luk6:45.01+Luk6:45.05+Luk6:45.08+Luk6:45.12+Luk6:45.15+Luk6:45.19+Luk6:45.22+Luk6:45.26+Luk6:45.30+Luk6:45.32+Luk6:45.35
+Luk6:45	Luk6:45.t36	word	the	G2588	Luk6:45.22		
 Luk6:45	Luk6:45.t37	word	heart	G2588	Luk6:45.23		
-Luk6:45	Luk6:45.t38	word	the	G3588			Luk6:45.01+Luk6:45.05+Luk6:45.08+Luk6:45.12+Luk6:45.15+Luk6:45.19+Luk6:45.22+Luk6:45.26+Luk6:45.30+Luk6:45.32+Luk6:45.35
+Luk6:45	Luk6:45.t38	word	the	G3588	Luk6:45.35		
 Luk6:45	Luk6:45.t39	word	mouth	G4750	Luk6:45.36		
 Luk6:45	Luk6:45.t40	word	speaks.	G2980	Luk6:45.34		
 Luk6:46	Luk6:46.t1	Heading	The House on the Rock				
@@ -1120,13 +1120,13 @@ Luk6:48	Luk6:48.t14	word	laid	G5087	Luk6:48.11
 Luk6:48	Luk6:48.t15	word	[his]	G2310	None		
 Luk6:48	Luk6:48.t16	word	foundation	G2310	Luk6:48.12		
 Luk6:48	Luk6:48.t17	word	on	G1909	Luk6:48.13		
-Luk6:48	Luk6:48.t18	word	the	G3588			Luk6:48.14+Luk6:48.20+Luk6:48.22+Luk6:48.31+Luk6:48.36
+Luk6:48	Luk6:48.t18	word	the	G3588	Luk6:48.14		
 Luk6:48	Luk6:48.t19	word	rock.	G4073	Luk6:48.15		
 Luk6:48	Luk6:48.t20	word	When	G1161	Luk6:48.16		
 Luk6:48	Luk6:48.t21	word	[the]	G4132	None		
 Luk6:48	Luk6:48.t22	word	flood	G4132	Luk6:48.16		
 Luk6:48	Luk6:48.t23	word	came,	G1096	Luk6:48.18		
-Luk6:48	Luk6:48.t24	word	the	G3588			Luk6:48.14+Luk6:48.20+Luk6:48.22+Luk6:48.31+Luk6:48.36
+Luk6:48	Luk6:48.t24	word	the	G3588	Luk6:48.20		
 Luk6:48	Luk6:48.t25	word	torrent	G4215	Luk6:48.21		
 Luk6:48	Luk6:48.t26	word	crashed	G4366	Luk6:48.19		
 Luk6:48	Luk6:48.t27	word	against	G4366	Luk6:48.19		
@@ -1170,7 +1170,7 @@ Luk6:49	Luk6:49.t24	word	ground	G1093	Luk6:49.14
 Luk6:49	Luk6:49.t25	word	without	G5565	Luk6:49.15		
 Luk6:49	Luk6:49.t26	word	[a]	G2310	None		
 Luk6:49	Luk6:49.t27	word	foundation.	G2310	Luk6:49.16		
-Luk6:49	Luk6:49.t28	word	The	G3588			Luk6:49.01+Luk6:49.13+Luk6:49.19+Luk6:49.26+Luk6:49.28
+Luk6:49	Luk6:49.t28	word	The	G3588	Luk6:49.19		
 Luk6:49	Luk6:49.t29	word	torrent	G4215	Luk6:49.20		
 Luk6:49	Luk6:49.t30	word	crashed	G4366	Luk6:49.18		
 Luk6:49	Luk6:49.t31	word	against	G4366	Luk6:49.18		

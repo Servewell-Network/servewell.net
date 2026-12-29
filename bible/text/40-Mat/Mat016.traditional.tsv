@@ -3,7 +3,7 @@ Mat16:1	Mat16:1.t1	Heading	The Demand for a Sign
 Mat16:1	Mat16:1.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../mark/8.htm#11|>Mark 8:11–13</a>; <a href =|../luke/12.htm#54|>Luke 12:54–56</a>)</span>				
 Mat16:1	Mat16:1.t3	Paragraph Start					
 Mat16:1	Mat16:1.t4	word	Then	G2532	Mat16:1.01		
-Mat16:1	Mat16:1.t5	word	the	G3588			Mat16:1.03+Mat16:1.12
+Mat16:1	Mat16:1.t5	word	the	G3588	Mat16:1.03		
 Mat16:1	Mat16:1.t6	word	Pharisees	G5330	Mat16:1.04		
 Mat16:1	Mat16:1.t7	word	and	G2532	Mat16:1.05		
 Mat16:1	Mat16:1.t8	word	Sadducees	G4523	Mat16:1.06		
@@ -37,7 +37,7 @@ Mat16:2	Mat16:2.t13	word	[will	G2105	None
 Mat16:2	Mat16:2.t14	word	be]	G2105	None		
 Mat16:2	Mat16:2.t15	word	fair,	G2105	Mat16:2.09		
 Mat16:2	Mat16:2.t16	word	for	G1063	Mat16:2.11		
-Mat16:2	Mat16:2.t17	word	the	G3588			Mat16:2.01+Mat16:2.12
+Mat16:2	Mat16:2.t17	word	the	G3588	Mat16:2.12		
 Mat16:2	Mat16:2.t18	word	sky	G3772	Mat16:2.13		
 Mat16:2	Mat16:2.t19	word	is	G4449	Mat16:2.10		
 Mat16:2	Mat16:2.t20	word	red,’	G4449	Mat16:2.10		
@@ -51,7 +51,7 @@ Mat16:3	Mat16:3.t7	word	will	G5494	Mat16:3.04
 Mat16:3	Mat16:3.t8	word	be]	G5494	None		
 Mat16:3	Mat16:3.t9	word	stormy,	G5494	Mat16:3.04		
 Mat16:3	Mat16:3.t10	word	for	G1063	Mat16:3.06		
-Mat16:3	Mat16:3.t11	word	the	G3588			Mat16:3.08+Mat16:3.11+Mat16:3.14+Mat16:3.18+Mat16:3.21
+Mat16:3	Mat16:3.t11	word	the	G3588	Mat16:3.08		
 Mat16:3	Mat16:3.t12	word	sky	G3772	Mat16:3.09		
 Mat16:3	Mat16:3.t13	word	is	G4449	Mat16:3.05		
 Mat16:3	Mat16:3.t14	word	red	G4449	Mat16:3.05		
@@ -65,14 +65,14 @@ Mat16:3	Mat16:3.t21	word	interpret	G1252	Mat16:3.17
 Mat16:3	Mat16:3.t22	word	the	G3588			Mat16:3.08+Mat16:3.11+Mat16:3.14+Mat16:3.18+Mat16:3.21
 Mat16:3	Mat16:3.t23	word	appearance	G4383	Mat16:3.13		
 Mat16:3	Mat16:3.t24	word	of	G3588	Mat16:3.14		
-Mat16:3	Mat16:3.t25	word	the	G3588			Mat16:3.08+Mat16:3.11+Mat16:3.14+Mat16:3.18+Mat16:3.21
+Mat16:3	Mat16:3.t25	word	the	G3588	Mat16:3.14		
 Mat16:3	Mat16:3.t26	word	sky,	G3772	Mat16:3.15		
 Mat16:3	Mat16:3.t27	word	but	G1161	Mat16:3.19		
 Mat16:3	Mat16:3.t28	word	not	G3756	Mat16:3.23		
 Mat16:3	Mat16:3.t29	word	the	G3588			Mat16:3.08+Mat16:3.11+Mat16:3.14+Mat16:3.18+Mat16:3.21
 Mat16:3	Mat16:3.t30	word	signs	G4592	Mat16:3.20		
 Mat16:3	Mat16:3.t31	word	of	G3588	Mat16:3.21		
-Mat16:3	Mat16:3.t32	word	the	G3588			Mat16:3.08+Mat16:3.11+Mat16:3.14+Mat16:3.18+Mat16:3.21
+Mat16:3	Mat16:3.t32	word	the	G3588	Mat16:3.21		
 Mat16:3	Mat16:3.t33	word	times.	G2540	Mat16:3.22		
 Mat16:3	Mat16:3.t34	Footnotes	Several manuscripts do not include <i>When evening comes... of the times.</i> from verses 2 and 3.				
 Mat16:4	Mat16:4.t1	word	[A]	G4190	None		
@@ -90,7 +90,7 @@ Mat16:4	Mat16:4.t12	word	be	G1325	Mat16:4.10
 Mat16:4	Mat16:4.t13	word	given	G1325	Mat16:4.10		
 Mat16:4	Mat16:4.t14	word	it	G846	Mat16:4.11		
 Mat16:4	Mat16:4.t15	word	except	G1487	Mat16:4.13		
-Mat16:4	Mat16:4.t16	word	the	G3588			Mat16:4.14+Mat16:4.17
+Mat16:4	Mat16:4.t16	word	the	G3588	Mat16:4.14		
 Mat16:4	Mat16:4.t17	word	sign	G4592	Mat16:4.15		
 Mat16:4	Mat16:4.t18	word	of	G2495	Mat16:4.16		
 Mat16:4	Mat16:4.t19	word	Jonah.”	G2495	Mat16:4.16		
@@ -109,10 +109,10 @@ Mat16:5	Mat16:5.t4	word	When	G2532	Mat16:5.01
 Mat16:5	Mat16:5.t5	word	they	G2064	Mat16:5.02		
 Mat16:5	Mat16:5.t6	word	crossed	G2064	Mat16:5.02		
 Mat16:5	Mat16:5.t7	word	to	G1519	Mat16:5.06		
-Mat16:5	Mat16:5.t8	word	the	G3588			Mat16:5.03+Mat16:5.07
+Mat16:5	Mat16:5.t8	word	the	G3588	Mat16:5.07		
 Mat16:5	Mat16:5.t9	word	other	G4008	Mat16:5.08		
 Mat16:5	Mat16:5.t10	word	side,	G4008	Mat16:5.08		
-Mat16:5	Mat16:5.t11	word	the	G3588			Mat16:5.03+Mat16:5.07
+Mat16:5	Mat16:5.t11	word	the	G3588	Mat16:5.03		
 Mat16:5	Mat16:5.t12	word	disciples	G3101	Mat16:5.04		
 Mat16:5	Mat16:5.t13	word	forgot	G1950	Mat16:5.09		
 Mat16:5	Mat16:5.t14	word	to	G2983	Mat16:5.06		
@@ -128,10 +128,10 @@ Mat16:6	Mat16:6.t7	word	them.	G846	Mat16:6.05
 Mat16:6	Mat16:6.t8	Paragraph Start					
 Mat16:6	Mat16:6.t9	word	“Beware	G4337	Mat16:6.08		
 Mat16:6	Mat16:6.t10	word	of	G575	Mat16:6.09		
-Mat16:6	Mat16:6.t11	word	the	G3588			Mat16:6.01+Mat16:6.10+Mat16:6.12
+Mat16:6	Mat16:6.t11	word	the	G3588	Mat16:6.10		
 Mat16:6	Mat16:6.t12	word	leaven	G2219	Mat16:6.11		
 Mat16:6	Mat16:6.t13	word	of	G3588	Mat16:6.09		
-Mat16:6	Mat16:6.t14	word	the	G3588			Mat16:6.01+Mat16:6.10+Mat16:6.12
+Mat16:6	Mat16:6.t14	word	the	G3588	Mat16:6.12		
 Mat16:6	Mat16:6.t15	word	Pharisees	G5330	Mat16:6.13		
 Mat16:6	Mat16:6.t16	word	and	G2532	Mat16:6.14		
 Mat16:6	Mat16:6.t17	word	Sadducees.”	G4523	Mat16:6.15		
@@ -184,11 +184,11 @@ Mat16:9	Mat16:9.t6	word	Do	G3421	Mat16:9.04
 Mat16:9	Mat16:9.t7	word	you	G3421	Mat16:9.04		
 Mat16:9	Mat16:9.t8	word	not	G3421	Mat16:9.04		
 Mat16:9	Mat16:9.t9	word	remember	G3421	Mat16:9.04		
-Mat16:9	Mat16:9.t10	word	the	G3588			Mat16:9.05+Mat16:9.08
+Mat16:9	Mat16:9.t10	word	the	G3588	Mat16:9.05		
 Mat16:9	Mat16:9.t11	word	five	G4002	Mat16:9.06		
 Mat16:9	Mat16:9.t12	word	loaves	G740	Mat16:9.07		
 Mat16:9	Mat16:9.t13	word	for	G3588	Mat16:9.08		
-Mat16:9	Mat16:9.t14	word	the	G3588			Mat16:9.05+Mat16:9.08
+Mat16:9	Mat16:9.t14	word	the	G3588	Mat16:9.08		
 Mat16:9	Mat16:9.t15	word	five	G4000	Mat16:9.09		
 Mat16:9	Mat16:9.t16	word	thousand,	G4000	Mat16:9.09		
 Mat16:9	Mat16:9.t17	word	and	G2532	Mat16:9.10		
@@ -198,11 +198,11 @@ Mat16:9	Mat16:9.t20	word	basketfuls	G2894	Mat16:9.12
 Mat16:9	Mat16:9.t21	word	you	G2983	Mat16:9.13		
 Mat16:9	Mat16:9.t22	word	gathered?	G2983	Mat16:9.13		
 Mat16:10	Mat16:10.t1	word	[Or]	G3761	None		
-Mat16:10	Mat16:10.t2	word	the	G3588			Mat16:10.02+Mat16:10.05
+Mat16:10	Mat16:10.t2	word	the	G3588	Mat16:10.02		
 Mat16:10	Mat16:10.t3	word	seven	G2033	Mat16:10.03		
 Mat16:10	Mat16:10.t4	word	loaves	G740	Mat16:10.04		
 Mat16:10	Mat16:10.t5	word	for	G3588	Mat16:10.05		
-Mat16:10	Mat16:10.t6	word	the	G3588			Mat16:10.02+Mat16:10.05
+Mat16:10	Mat16:10.t6	word	the	G3588	Mat16:10.05		
 Mat16:10	Mat16:10.t7	word	four	G5070	Mat16:10.06		
 Mat16:10	Mat16:10.t8	word	thousand,	G5070	Mat16:10.06		
 Mat16:10	Mat16:10.t9	word	and	G2532	Mat16:10.07		
@@ -227,10 +227,10 @@ Mat16:11	Mat16:11.t13	word	bread?	G740	Mat16:11.07
 Mat16:11	Mat16:11.t14	word	But	G1161	Mat16:11.11		
 Mat16:11	Mat16:11.t15	word	beware	G4337	Mat16:11.10		
 Mat16:11	Mat16:11.t16	word	of	G575	Mat16:11.12		
-Mat16:11	Mat16:11.t17	word	the	G3588			Mat16:11.13+Mat16:11.15
+Mat16:11	Mat16:11.t17	word	the	G3588	Mat16:11.13		
 Mat16:11	Mat16:11.t18	word	leaven	G2219	Mat16:11.14		
 Mat16:11	Mat16:11.t19	word	of	G3588	Mat16:11.15		
-Mat16:11	Mat16:11.t20	word	the	G3588			Mat16:11.13+Mat16:11.15
+Mat16:11	Mat16:11.t20	word	the	G3588	Mat16:11.15		
 Mat16:11	Mat16:11.t21	word	Pharisees	G5330	Mat16:11.16		
 Mat16:11	Mat16:11.t22	word	and	G2532	Mat16:11.17		
 Mat16:11	Mat16:11.t23	word	Sadducees.”	G4523	Mat16:11.18		
@@ -248,17 +248,17 @@ Mat16:12	Mat16:12.t10	word	[them]	G2036	None
 Mat16:12	Mat16:12.t11	word	to	G4337	Mat16:12.06		
 Mat16:12	Mat16:12.t12	word	beware	G4337	Mat16:12.06		
 Mat16:12	Mat16:12.t13	word	of	G575	Mat16:12.07		
-Mat16:12	Mat16:12.t14	word	the	G3588			Mat16:12.08+Mat16:12.10+Mat16:12.14+Mat16:12.16
+Mat16:12	Mat16:12.t14	word	the	G3588	Mat16:12.08		
 Mat16:12	Mat16:12.t15	word	leaven	G2219	Mat16:12.09		
 Mat16:12	Mat16:12.t16	word	used	G3588	Mat16:12.10		
 Mat16:12	Mat16:12.t17	word	in	G3588	Mat16:12.10		
 Mat16:12	Mat16:12.t18	word	bread,	G740	Mat16:12.11		
 Mat16:12	Mat16:12.t19	word	but	G235	Mat16:12.12		
 Mat16:12	Mat16:12.t20	word	of	G575	Mat16:12.13		
-Mat16:12	Mat16:12.t21	word	the	G3588			Mat16:12.08+Mat16:12.10+Mat16:12.14+Mat16:12.16
+Mat16:12	Mat16:12.t21	word	the	G3588	Mat16:12.14		
 Mat16:12	Mat16:12.t22	word	teaching	G1322	Mat16:12.15		
 Mat16:12	Mat16:12.t23	word	of	G3588	Mat16:12.16		
-Mat16:12	Mat16:12.t24	word	the	G3588			Mat16:12.08+Mat16:12.10+Mat16:12.14+Mat16:12.16
+Mat16:12	Mat16:12.t24	word	the	G3588	Mat16:12.16		
 Mat16:12	Mat16:12.t25	word	Pharisees	G5330	Mat16:12.17		
 Mat16:12	Mat16:12.t26	word	and	G2532	Mat16:12.18		
 Mat16:12	Mat16:12.t27	word	Sadducees.	G4523	Mat16:12.19		
@@ -269,7 +269,7 @@ Mat16:13	Mat16:13.t4	word	When	G1161	Mat16:13.02
 Mat16:13	Mat16:13.t5	word	Jesus	G2424	Mat16:13.04		
 Mat16:13	Mat16:13.t6	word	came	G2064	Mat16:13.01		
 Mat16:13	Mat16:13.t7	word	to	G1519	Mat16:13.21		
-Mat16:13	Mat16:13.t8	word	the	G3588			Mat16:13.03+Mat16:13.06+Mat16:13.09+Mat16:13.12+Mat16:13.19+Mat16:13.22+Mat16:13.24
+Mat16:13	Mat16:13.t8	word	the	G3588	Mat16:13.06		
 Mat16:13	Mat16:13.t9	word	region	G3313	Mat16:13.07		
 Mat16:13	Mat16:13.t10	word	of	G2542	Mat16:13.08		
 Mat16:13	Mat16:13.t11	word	Caesarea	G2542	Mat16:13.08		
@@ -283,7 +283,7 @@ Mat16:13	Mat16:13.t18	word	“Who	G5101	Mat16:13.16
 Mat16:13	Mat16:13.t19	word	{do}	G444	None		
 Mat16:13	Mat16:13.t20	word	people	G444	Mat16:13.20		
 Mat16:13	Mat16:13.t21	word	say	G3004	Mat16:13.15		
-Mat16:13	Mat16:13.t22	word	the	G3588			Mat16:13.03+Mat16:13.06+Mat16:13.09+Mat16:13.12+Mat16:13.19+Mat16:13.22+Mat16:13.24
+Mat16:13	Mat16:13.t22	word	the	G3588	Mat16:13.22		
 Mat16:13	Mat16:13.t23	word	Son	G5207	Mat16:13.23		
 Mat16:13	Mat16:13.t24	word	of	G3588	Mat16:13.22		
 Mat16:13	Mat16:13.t25	word	Man	G444	Mat16:13.25		
@@ -295,7 +295,7 @@ Mat16:14	Mat16:14.t3	word	replied,	G2036	Mat16:14.03
 Mat16:14	Mat16:14.t4	word	“Some	G3588	Mat16:14.04		
 Mat16:14	Mat16:14.t5	word	[say]	G3303	None		
 Mat16:14	Mat16:14.t6	word	John	G2491	Mat16:14.06		
-Mat16:14	Mat16:14.t7	word	the	G3588			Mat16:14.01+Mat16:14.04+Mat16:14.07+Mat16:14.17
+Mat16:14	Mat16:14.t7	word	the	G3588	Mat16:14.07		
 Mat16:14	Mat16:14.t8	word	Baptist;	G910	Mat16:14.08		
 Mat16:14	Mat16:14.t9	word	others	G243	Mat16:14.09		
 Mat16:14	Mat16:14.t10	word	[say]	G243	None		
@@ -307,7 +307,7 @@ Mat16:14	Mat16:14.t15	word	Jeremiah	G2408	Mat16:14.14
 Mat16:14	Mat16:14.t16	word	or	G2228	Mat16:14.15		
 Mat16:14	Mat16:14.t17	word	one	G1520	Mat16:14.16		
 Mat16:14	Mat16:14.t18	word	of	G3588	Mat16:14.17		
-Mat16:14	Mat16:14.t19	word	the	G3588			Mat16:14.01+Mat16:14.04+Mat16:14.07+Mat16:14.17
+Mat16:14	Mat16:14.t19	word	the	G3588	Mat16:14.17		
 Mat16:14	Mat16:14.t20	word	prophets.”	G4396	Mat16:14.18		
 Mat16:15	Mat16:15.t1	Paragraph Start					
 Mat16:15	Mat16:15.t2	word	“But	G1161	Mat16:15.04		
@@ -331,12 +331,12 @@ Mat16:16	Mat16:16.t3	word	Peter	G4074	Mat16:16.04
 Mat16:16	Mat16:16.t4	word	answered,	G611	Mat16:16.01		
 Mat16:16	Mat16:16.t5	word	“You	G4771	Mat16:16.06		
 Mat16:16	Mat16:16.t6	word	are	G1510	Mat16:16.07		
-Mat16:16	Mat16:16.t7	word	the	G3588			Mat16:16.08+Mat16:16.10+Mat16:16.12+Mat16:16.14
+Mat16:16	Mat16:16.t7	word	the	G3588	Mat16:16.08		
 Mat16:16	Mat16:16.t8	word	Christ,	G5547	Mat16:16.09		
-Mat16:16	Mat16:16.t9	word	the	G3588			Mat16:16.08+Mat16:16.10+Mat16:16.12+Mat16:16.14
+Mat16:16	Mat16:16.t9	word	the	G3588	Mat16:16.10		
 Mat16:16	Mat16:16.t10	word	Son	G5207	Mat16:16.11		
 Mat16:16	Mat16:16.t11	word	of	G3588	Mat16:16.13		
-Mat16:16	Mat16:16.t12	word	the	G3588			Mat16:16.08+Mat16:16.10+Mat16:16.12+Mat16:16.14
+Mat16:16	Mat16:16.t12	word	the	G3588	Mat16:16.14		
 Mat16:16	Mat16:16.t13	word	living	G2198	Mat16:16.15		
 Mat16:16	Mat16:16.t14	word	God.”	G2316	Mat16:16.13		
 Mat16:17	Mat16:17.t1	Paragraph Start					
@@ -399,10 +399,10 @@ Mat16:19	Mat16:19.t1	word	I	G1325	Mat16:19.02
 Mat16:19	Mat16:19.t2	word	will	G1325	Mat16:19.02		
 Mat16:19	Mat16:19.t3	word	give	G1325	Mat16:19.02		
 Mat16:19	Mat16:19.t4	word	you	G4771	Mat16:19.03		
-Mat16:19	Mat16:19.t5	word	the	G3588			Mat16:19.04+Mat16:19.06+Mat16:19.08+Mat16:19.15+Mat16:19.20+Mat16:19.27+Mat16:19.32
+Mat16:19	Mat16:19.t5	word	the	G3588	Mat16:19.04		
 Mat16:19	Mat16:19.t6	word	keys	G2807	Mat16:19.05		
 Mat16:19	Mat16:19.t7	word	of	G3588	Mat16:19.06		
-Mat16:19	Mat16:19.t8	word	the	G3588			Mat16:19.04+Mat16:19.06+Mat16:19.08+Mat16:19.15+Mat16:19.20+Mat16:19.27+Mat16:19.32
+Mat16:19	Mat16:19.t8	word	the	G3588	Mat16:19.06		
 Mat16:19	Mat16:19.t9	word	kingdom	G932	Mat16:19.07		
 Mat16:19	Mat16:19.t10	word	of	G3588	Mat16:19.08		
 Mat16:19	Mat16:19.t11	word	heaven.	G3772	Mat16:19.09		
@@ -432,7 +432,7 @@ Mat16:20	Mat16:20.t1	Paragraph Start
 Mat16:20	Mat16:20.t2	word	Then	G5119	Mat16:20.01		
 Mat16:20	Mat16:20.t3	word	He	G1291	Mat16:20.02		
 Mat16:20	Mat16:20.t4	word	admonished	G1291	Mat16:20.02		
-Mat16:20	Mat16:20.t5	word	the	G3588			Mat16:20.03+Mat16:20.13
+Mat16:20	Mat16:20.t5	word	the	G3588	Mat16:20.03		
 Mat16:20	Mat16:20.t6	word	disciples	G3101	Mat16:20.04		
 Mat16:20	Mat16:20.t7	word	not	G2036	Mat16:20.08		
 Mat16:20	Mat16:20.t8	word	to	G2036	Mat16:20.07		
@@ -441,7 +441,7 @@ Mat16:20	Mat16:20.t10	word	anyone	G2036	Mat16:20.08
 Mat16:20	Mat16:20.t11	word	that	G3754	Mat16:20.09		
 Mat16:20	Mat16:20.t12	word	He	G846	Mat16:20.10		
 Mat16:20	Mat16:20.t13	word	was	G1510	Mat16:20.11		
-Mat16:20	Mat16:20.t14	word	the	G3588			Mat16:20.03+Mat16:20.13
+Mat16:20	Mat16:20.t14	word	the	G3588	Mat16:20.13		
 Mat16:20	Mat16:20.t15	word	Christ.	G5547	Mat16:20.14		
 Mat16:21	Mat16:21.t1	Heading	Christ’s Passion Foretold				
 Mat16:21	Mat16:21.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../mark/8.htm#31|>Mark 8:31–33</a>; <a href =|../luke/9.htm#21|>Luke 9:21–22</a>)</span>				
@@ -471,7 +471,7 @@ Mat16:21	Mat16:21.t25	word	at	G575	Mat16:21.20
 Mat16:21	Mat16:21.t26	word	the	G575			Mat16:21.04+Mat16:21.08+Mat16:21.21+Mat16:21.30
 Mat16:21	Mat16:21.t27	word	hands	G575	Mat16:21.20		
 Mat16:21	Mat16:21.t28	word	of	G575	Mat16:21.20		
-Mat16:21	Mat16:21.t29	word	the	G3588			Mat16:21.04+Mat16:21.08+Mat16:21.21+Mat16:21.30
+Mat16:21	Mat16:21.t29	word	the	G3588	Mat16:21.21		
 Mat16:21	Mat16:21.t30	word	elders,	G4245	Mat16:21.22		
 Mat16:21	Mat16:21.t31	word	chief	G749	Mat16:21.24		
 Mat16:21	Mat16:21.t32	word	priests,	G749	Mat16:21.24		
@@ -485,7 +485,7 @@ Mat16:21	Mat16:21.t39	word	be	G615	Mat16:21.28
 Mat16:21	Mat16:21.t40	word	killed	G615	Mat16:21.28		
 Mat16:21	Mat16:21.t41	word	and	G2532	Mat16:21.29		
 Mat16:21	Mat16:21.t42	word	on	G3588	Mat16:21.30		
-Mat16:21	Mat16:21.t43	word	the	G3588			Mat16:21.04+Mat16:21.08+Mat16:21.21+Mat16:21.30
+Mat16:21	Mat16:21.t43	word	the	G3588	Mat16:21.30		
 Mat16:21	Mat16:21.t44	word	third	G5154	Mat16:21.31		
 Mat16:21	Mat16:21.t45	word	day	G2250	Mat16:21.32		
 Mat16:21	Mat16:21.t46	word	be	G1453	Mat16:21.33		
@@ -630,7 +630,7 @@ Mat16:26	Mat16:26.t25	word	for	G465	Mat16:26.19
 Mat16:26	Mat16:26.t26	word	his	G846	Mat16:26.22		
 Mat16:26	Mat16:26.t27	word	soul?	G5590	Mat16:26.21		
 Mat16:27	Mat16:27.t1	word	For	G1063	Mat16:27.02		
-Mat16:27	Mat16:27.t2	word	the	G3588			Mat16:27.03+Mat16:27.05+Mat16:27.09+Mat16:27.11+Mat16:27.15+Mat16:27.23
+Mat16:27	Mat16:27.t2	word	the	G3588	Mat16:27.03		
 Mat16:27	Mat16:27.t3	word	Son	G5207	Mat16:27.04		
 Mat16:27	Mat16:27.t4	word	of	G3588	Mat16:27.05		
 Mat16:27	Mat16:27.t5	word	Man	G444	Mat16:27.06		
@@ -674,7 +674,7 @@ Mat16:28	Mat16:28.t14	word	death	G2288	Mat16:28.14
 Mat16:28	Mat16:28.t15	word	before	G2193	Mat16:28.15		
 Mat16:28	Mat16:28.t16	word	they	G3708	Mat16:28.17		
 Mat16:28	Mat16:28.t17	word	see	G3708	Mat16:28.17		
-Mat16:28	Mat16:28.t18	word	the	G3588			Mat16:28.07+Mat16:28.18+Mat16:28.20+Mat16:28.24
+Mat16:28	Mat16:28.t18	word	the	G3588	Mat16:28.18		
 Mat16:28	Mat16:28.t19	word	Son	G5207	Mat16:28.19		
 Mat16:28	Mat16:28.t20	word	of	G444	Mat16:28.21		
 Mat16:28	Mat16:28.t21	word	Man	G444	Mat16:28.21		

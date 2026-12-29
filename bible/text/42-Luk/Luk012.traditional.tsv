@@ -30,10 +30,10 @@ Luk12:1	Luk12:1.t28	word	disciples:	G3101	Luk12:1.15
 Luk12:1	Luk12:1.t29	Paragraph Start					
 Luk12:1	Luk12:1.t30	word	“Beware	G4337	Luk12:1.18		
 Luk12:1	Luk12:1.t31	word	of	G575	Luk12:1.20		
-Luk12:1	Luk12:1.t32	word	the	G3588			Luk12:1.04+Luk12:1.06+Luk12:1.14+Luk12:1.21+Luk12:1.26
+Luk12:1	Luk12:1.t32	word	the	G3588	Luk12:1.21		
 Luk12:1	Luk12:1.t33	word	leaven	G2219	Luk12:1.22		
 Luk12:1	Luk12:1.t34	word	of	G3588	Luk12:1.26		
-Luk12:1	Luk12:1.t35	word	the	G3588			Luk12:1.04+Luk12:1.06+Luk12:1.14+Luk12:1.21+Luk12:1.26
+Luk12:1	Luk12:1.t35	word	the	G3588	Luk12:1.26		
 Luk12:1	Luk12:1.t36	word	Pharisees,	G5330	Luk12:1.27		
 Luk12:1	Luk12:1.t37	word	which	G3748	Luk12:1.23		
 Luk12:1	Luk12:1.t38	word	is	G1510	Luk12:1.24		
@@ -61,13 +61,13 @@ Luk12:3	Luk12:3.t2	word	you	G2036	Luk12:3.07
 Luk12:3	Luk12:3.t3	word	have	G2036	Luk12:3.07		
 Luk12:3	Luk12:3.t4	word	spoken	G2036	Luk12:3.07		
 Luk12:3	Luk12:3.t5	word	in	G1722	Luk12:3.04		
-Luk12:3	Luk12:3.t6	word	the	G3588			Luk12:3.05+Luk12:3.09+Luk12:3.15+Luk12:3.19+Luk12:3.23
+Luk12:3	Luk12:3.t6	word	the	G3588	Luk12:3.05		
 Luk12:3	Luk12:3.t7	word	dark	G4653	Luk12:3.06		
 Luk12:3	Luk12:3.t8	word	will	G191	Luk12:3.11		
 Luk12:3	Luk12:3.t9	word	be	G191	Luk12:3.11		
 Luk12:3	Luk12:3.t10	word	heard	G191	Luk12:3.11		
 Luk12:3	Luk12:3.t11	word	in	G1722	Luk12:3.08		
-Luk12:3	Luk12:3.t12	word	the	G3588			Luk12:3.05+Luk12:3.09+Luk12:3.15+Luk12:3.19+Luk12:3.23
+Luk12:3	Luk12:3.t12	word	the	G3588	Luk12:3.09		
 Luk12:3	Luk12:3.t13	word	daylight,	G5457	Luk12:3.10		
 Luk12:3	Luk12:3.t14	word	and	G2532	Luk12:3.12		
 Luk12:3	Luk12:3.t15	word	what	G3739	Luk12:3.13		
@@ -75,14 +75,14 @@ Luk12:3	Luk12:3.t16	word	you	G2980	Luk12:3.17
 Luk12:3	Luk12:3.t17	word	have	G2980	Luk12:3.17		
 Luk12:3	Luk12:3.t18	word	whispered	G2980	Luk12:3.17		
 Luk12:3	Luk12:3.t19	word	in	G1722	Luk12:3.18		
-Luk12:3	Luk12:3.t20	word	the	G3588			Luk12:3.05+Luk12:3.09+Luk12:3.15+Luk12:3.19+Luk12:3.23
+Luk12:3	Luk12:3.t20	word	the	G3588	Luk12:3.19		
 Luk12:3	Luk12:3.t21	word	inner	G5009	Luk12:3.20		
 Luk12:3	Luk12:3.t22	word	rooms	G5009	Luk12:3.20		
 Luk12:3	Luk12:3.t23	word	will	G2784	Luk12:3.21		
 Luk12:3	Luk12:3.t24	word	be	G2784	Luk12:3.21		
 Luk12:3	Luk12:3.t25	word	proclaimed	G2784	Luk12:3.21		
 Luk12:3	Luk12:3.t26	word	from	G1909	Luk12:3.22		
-Luk12:3	Luk12:3.t27	word	the	G3588			Luk12:3.05+Luk12:3.09+Luk12:3.15+Luk12:3.19+Luk12:3.23
+Luk12:3	Luk12:3.t27	word	the	G3588	Luk12:3.23		
 Luk12:3	Luk12:3.t28	word	housetops.	G1430	Luk12:3.24		
 Luk12:3	Luk12:3.t29	End Text	</span>				
 Luk12:4	Luk12:4.t1	Heading	Fear God Alone				
@@ -101,7 +101,7 @@ Luk12:4	Luk12:4.t13	word	of	G575	Luk12:4.10
 Luk12:4	Luk12:4.t14	word	those	G3588	Luk12:4.10		
 Luk12:4	Luk12:4.t15	word	who	G3588	Luk12:4.10		
 Luk12:4	Luk12:4.t16	word	kill	G615	Luk12:4.11		
-Luk12:4	Luk12:4.t17	word	the	G3588			Luk12:4.04+Luk12:4.10+Luk12:4.12
+Luk12:4	Luk12:4.t17	word	the	G3588	Luk12:4.12		
 Luk12:4	Luk12:4.t18	word	body	G4983	Luk12:4.13		
 Luk12:4	Luk12:4.t19	word	and	G2532	Luk12:4.14		
 Luk12:4	Luk12:4.t20	word	after	G3326	Luk12:4.15		
@@ -120,7 +120,7 @@ Luk12:5	Luk12:5.t7	word	you	G5399	Luk12:5.03
 Luk12:5	Luk12:5.t8	word	should	G5399	Luk12:5.05		
 Luk12:5	Luk12:5.t9	word	fear:	G5399	Luk12:5.05		
 Luk12:5	Luk12:5.t10	word	Fear	G5399	Luk12:5.05		
-Luk12:5	Luk12:5.t11	word	the	G3588			Luk12:5.07+Luk12:5.09+Luk12:5.15
+Luk12:5	Luk12:5.t11	word	the	G3588	Luk12:5.07		
 Luk12:5	Luk12:5.t12	word	[One	G3588	None		
 Luk12:5	Luk12:5.t13	word	who],	G3588	None		
 Luk12:5	Luk12:5.t14	word	after	G3326	Luk12:5.08		
@@ -196,7 +196,7 @@ Luk12:8	Luk12:8.t9	word	confesses	G3670	Luk12:8.07
 Luk12:8	Luk12:8.t10	word	Me	G1473	Luk12:8.09		
 Luk12:8	Luk12:8.t11	word	before	G1715	Luk12:8.10		
 Luk12:8	Luk12:8.t12	word	men,	G444	Luk12:8.12		
-Luk12:8	Luk12:8.t13	word	the	G3588			Luk12:8.11+Luk12:8.14+Luk12:8.16+Luk12:8.22+Luk12:8.24
+Luk12:8	Luk12:8.t13	word	the	G3588	Luk12:8.14		
 Luk12:8	Luk12:8.t14	word	Son	G5207	Luk12:8.15		
 Luk12:8	Luk12:8.t15	word	of	G444	Luk12:8.17		
 Luk12:8	Luk12:8.t16	word	Man	G444	Luk12:8.17		
@@ -205,7 +205,7 @@ Luk12:8	Luk12:8.t18	word	also	G3670	Luk12:8.18
 Luk12:8	Luk12:8.t19	word	confess	G3670	Luk12:8.18		
 Luk12:8	Luk12:8.t20	word	him	G846	Luk12:8.20		
 Luk12:8	Luk12:8.t21	word	before	G1715	Luk12:8.21		
-Luk12:8	Luk12:8.t22	word	the	G3588			Luk12:8.11+Luk12:8.14+Luk12:8.16+Luk12:8.22+Luk12:8.24
+Luk12:8	Luk12:8.t22	word	the	G3588	Luk12:8.22		
 Luk12:8	Luk12:8.t23	word	angels	G32	Luk12:8.23		
 Luk12:8	Luk12:8.t24	word	of	G2316	Luk12:8.25		
 Luk12:8	Luk12:8.t25	word	God.	G2316	Luk12:8.25		
@@ -219,7 +219,7 @@ Luk12:9	Luk12:9.t7	word	will	G533	Luk12:9.08
 Luk12:9	Luk12:9.t8	word	be	G533	Luk12:9.08		
 Luk12:9	Luk12:9.t9	word	denied	G533	Luk12:9.08		
 Luk12:9	Luk12:9.t10	word	before	G1799	Luk12:9.09		
-Luk12:9	Luk12:9.t11	word	the	G3588			Luk12:9.01+Luk12:9.06+Luk12:9.10+Luk12:9.12
+Luk12:9	Luk12:9.t11	word	the	G3588	Luk12:9.10		
 Luk12:9	Luk12:9.t12	word	angels	G32	Luk12:9.11		
 Luk12:9	Luk12:9.t13	word	of	G2316	Luk12:9.13		
 Luk12:9	Luk12:9.t14	word	God.	G2316	Luk12:9.13		
@@ -230,7 +230,7 @@ Luk12:10	Luk12:10.t4	word	speaks	G2046	Luk12:10.04
 Luk12:10	Luk12:10.t5	word	a	G3056			Luk12:10.07+Luk12:10.09+Luk12:10.13+Luk12:10.16
 Luk12:10	Luk12:10.t6	word	word	G3056	Luk12:10.05		
 Luk12:10	Luk12:10.t7	word	against	G1519	Luk12:10.06		
-Luk12:10	Luk12:10.t8	word	the	G3588			Luk12:10.07+Luk12:10.09+Luk12:10.13+Luk12:10.16
+Luk12:10	Luk12:10.t8	word	the	G3588	Luk12:10.07		
 Luk12:10	Luk12:10.t9	word	Son	G5207	Luk12:10.08		
 Luk12:10	Luk12:10.t10	word	of	G444	Luk12:10.10		
 Luk12:10	Luk12:10.t11	word	Man	G444	Luk12:10.10		
@@ -241,7 +241,7 @@ Luk12:10	Luk12:10.t15	word	but	G1161	Luk12:10.14
 Luk12:10	Luk12:10.t16	word	whoever	G3588	Luk12:10.13		
 Luk12:10	Luk12:10.t17	word	blasphemes	G987	Luk12:10.19		
 Luk12:10	Luk12:10.t18	word	against	G1519	Luk12:10.15		
-Luk12:10	Luk12:10.t19	word	the	G3588			Luk12:10.07+Luk12:10.09+Luk12:10.13+Luk12:10.16
+Luk12:10	Luk12:10.t19	word	the	G3588	Luk12:10.16		
 Luk12:10	Luk12:10.t20	word	Holy	G40	Luk12:10.17		
 Luk12:10	Luk12:10.t21	word	Spirit	G4151	Luk12:10.18		
 Luk12:10	Luk12:10.t22	word	will	G863	Luk12:10.21		
@@ -288,7 +288,7 @@ Luk12:13	Luk12:13.t1	Heading	The Parable of the Rich Fool
 Luk12:13	Luk12:13.t2	Paragraph Start					
 Luk12:13	Luk12:13.t3	word	Someone	G5100	Luk12:13.03		
 Luk12:13	Luk12:13.t4	word	in	G1537	Luk12:13.04		
-Luk12:13	Luk12:13.t5	word	the	G3588			Luk12:13.05+Luk12:13.10+Luk12:13.16
+Luk12:13	Luk12:13.t5	word	the	G3588	Luk12:13.05		
 Luk12:13	Luk12:13.t6	word	crowd	G3793	Luk12:13.06		
 Luk12:13	Luk12:13.t7	word	said	G2036	Luk12:13.01		
 Luk12:13	Luk12:13.t8	word	to	G846	Luk12:13.07		
@@ -299,7 +299,7 @@ Luk12:13	Luk12:13.t12	word	my	G1473	Luk12:13.15
 Luk12:13	Luk12:13.t13	word	brother	G80	Luk12:13.11		
 Luk12:13	Luk12:13.t14	word	to	G3307	Luk12:13.13		
 Luk12:13	Luk12:13.t15	word	divide	G3307	Luk12:13.13		
-Luk12:13	Luk12:13.t16	word	the	G3588			Luk12:13.05+Luk12:13.10+Luk12:13.16
+Luk12:13	Luk12:13.t16	word	the	G3588	Luk12:13.16		
 Luk12:13	Luk12:13.t17	word	inheritance	G2817	Luk12:13.17		
 Luk12:13	Luk12:13.t18	word	with	G3326	Luk12:13.14		
 Luk12:13	Luk12:13.t19	word	me.”	G1473	Luk12:13.15		
@@ -340,7 +340,7 @@ Luk12:15	Luk12:15.t19	word	does	G1510	Luk12:15.20
 Luk12:15	Luk12:15.t20	word	not	G1510	Luk12:15.20		
 Luk12:15	Luk12:15.t21	word	consist	G1510	Luk12:15.20		
 Luk12:15	Luk12:15.t22	word	in	G1722	Luk12:15.13		
-Luk12:15	Luk12:15.t23	word	the	G3588			Luk12:15.14+Luk12:15.17+Luk12:15.22
+Luk12:15	Luk12:15.t23	word	the	G3588	Luk12:15.14		
 Luk12:15	Luk12:15.t24	word	abundance	G4052	Luk12:15.15		
 Luk12:15	Luk12:15.t25	word	of	G1537	Luk12:15.21		
 Luk12:15	Luk12:15.t26	word	his	G846	Luk12:15.19		
@@ -354,7 +354,7 @@ Luk12:16	Luk12:16.t5	word	them	G846	Luk12:16.05
 Luk12:16	Luk12:16.t6	word	a	G3850			Luk12:16.11
 Luk12:16	Luk12:16.t7	word	parable:	G3850	Luk12:16.03		
 Luk12:16	Luk12:16.t8	Paragraph Start					
-Luk12:16	Luk12:16.t9	word	“The	G3588			Luk12:16.11
+Luk12:16	Luk12:16.t9	word	“The	G3588	Luk12:16.11		
 Luk12:16	Luk12:16.t10	word	ground	G5561	Luk12:16.12		
 Luk12:16	Luk12:16.t11	word	of	G5100	Luk12:16.07		
 Luk12:16	Luk12:16.t12	word	a	G5100			Luk12:16.11
@@ -525,13 +525,13 @@ Luk12:23	Luk12:23.t4	word	more	G4119	Luk12:23.04
 Luk12:23	Luk12:23.t5	word	than	G4119	Luk12:23.04		
 Luk12:23	Luk12:23.t6	word	food,	G5160	Luk12:23.07		
 Luk12:23	Luk12:23.t7	word	and	G2532	Luk12:23.08		
-Luk12:23	Luk12:23.t8	word	the	G3588			Luk12:23.01+Luk12:23.06+Luk12:23.09+Luk12:23.11
+Luk12:23	Luk12:23.t8	word	the	G3588	Luk12:23.09		
 Luk12:23	Luk12:23.t9	word	body	G4983	Luk12:23.10		
 Luk12:23	Luk12:23.t10	word	[more]	G3588	None		
 Luk12:23	Luk12:23.t11	word	than	G3588	Luk12:23.11		
 Luk12:23	Luk12:23.t12	word	clothes.	G1742	Luk12:23.12		
 Luk12:24	Luk12:24.t1	word	Consider	G2657	Luk12:24.01		
-Luk12:24	Luk12:24.t2	word	the	G3588			Luk12:24.02+Luk12:24.16+Luk12:24.24
+Luk12:24	Luk12:24.t2	word	the	G3588	Luk12:24.02		
 Luk12:24	Luk12:24.t3	word	ravens:	G2876	Luk12:24.03		
 Luk12:24	Luk12:24.t4	word	They	G4687	Luk12:24.06		
 Luk12:24	Luk12:24.t5	word	do	G4687	Luk12:24.06		
@@ -556,7 +556,7 @@ Luk12:24	Luk12:24.t23	word	valuable	G1308	Luk12:24.23
 Luk12:24	Luk12:24.t24	word	you	G1308	Luk12:24.23		
 Luk12:24	Luk12:24.t25	word	are	G1308	Luk12:24.23		
 Luk12:24	Luk12:24.t26	word	than	G3588	Luk12:24.24		
-Luk12:24	Luk12:24.t27	word	the	G3588			Luk12:24.02+Luk12:24.16+Luk12:24.24
+Luk12:24	Luk12:24.t27	word	the	G3588	Luk12:24.24		
 Luk12:24	Luk12:24.t28	word	birds!	G4071	Luk12:24.25		
 Luk12:24	Luk12:24.t29	End Text	</span>				
 Luk12:25	Luk12:25.t1	Paragraph Start					
@@ -588,13 +588,13 @@ Luk12:26	Luk12:26.t11	word	do	G3309	Luk12:26.05
 Luk12:26	Luk12:26.t12	word	you	G3309	Luk12:26.10		
 Luk12:26	Luk12:26.t13	word	worry	G3309	Luk12:26.10		
 Luk12:26	Luk12:26.t14	word	about	G4012	Luk12:26.07		
-Luk12:26	Luk12:26.t15	word	the	G3588			Luk12:26.08
+Luk12:26	Luk12:26.t15	word	the	G3588	Luk12:26.08		
 Luk12:26	Luk12:26.t16	word	rest?	G3062	Luk12:26.09		
 Luk12:26	Luk12:26.t17	End Text	</span>				
 Luk12:27	Luk12:27.t1	Paragraph Start					
 Luk12:27	Luk12:27.t2	word	Consider	G2657	Luk12:27.01		
 Luk12:27	Luk12:27.t3	word	how	G4459	Luk12:27.04		
-Luk12:27	Luk12:27.t4	word	the	G3588			Luk12:27.02+Luk12:27.17
+Luk12:27	Luk12:27.t4	word	the	G3588	Luk12:27.02		
 Luk12:27	Luk12:27.t5	word	lilies	G2918	Luk12:27.03		
 Luk12:27	Luk12:27.t6	word	grow:	G837	Luk12:27.05		
 Luk12:27	Luk12:27.t7	word	They	G2872	Luk12:27.07		
@@ -627,7 +627,7 @@ Luk12:28	Luk12:28.t3	word	is	G3779	Luk12:28.17
 Luk12:28	Luk12:28.t4	word	how	G3779	Luk12:28.17		
 Luk12:28	Luk12:28.t5	word	God	G2316	Luk12:28.16		
 Luk12:28	Luk12:28.t6	word	clothes	G294	Luk12:28.16		
-Luk12:28	Luk12:28.t7	word	the	G3588			Luk12:28.04+Luk12:28.06+Luk12:28.15
+Luk12:28	Luk12:28.t7	word	the	G3588	Luk12:28.06		
 Luk12:28	Luk12:28.t8	word	grass	G5528	Luk12:28.07		
 Luk12:28	Luk12:28.t9	word	of	G1722	Luk12:28.22		
 Luk12:28	Luk12:28.t10	word	[the]	G68	None		
@@ -674,10 +674,10 @@ Luk12:29	Luk12:29.t16	word	worry	G3349	Luk12:29.12
 Luk12:29	Luk12:29.t17	word	about	G3349	Luk12:29.12		
 Luk12:29	Luk12:29.t18	word	[it].	G3349	None		
 Luk12:30	Luk12:30.t1	word	For	G1063	Luk12:30.02		
-Luk12:30	Luk12:30.t2	word	the	G3588			Luk12:30.04+Luk12:30.06+Luk12:30.11
+Luk12:30	Luk12:30.t2	word	the	G3588	Luk12:30.04		
 Luk12:30	Luk12:30.t3	word	Gentiles	G1484	Luk12:30.05		
 Luk12:30	Luk12:30.t4	word	of	G3588	Luk12:30.06		
-Luk12:30	Luk12:30.t5	word	the	G3588			Luk12:30.04+Luk12:30.06+Luk12:30.11
+Luk12:30	Luk12:30.t5	word	the	G3588	Luk12:30.06		
 Luk12:30	Luk12:30.t6	word	world	G2889	Luk12:30.07		
 Luk12:30	Luk12:30.t7	word	strive	G1934	Luk12:30.08		
 Luk12:30	Luk12:30.t8	word	after	G1934	Luk12:30.08		
@@ -722,7 +722,7 @@ Luk12:32	Luk12:32.t14	word	pleased	G2106	Luk12:32.07
 Luk12:32	Luk12:32.t15	word	to	G1325	Luk12:32.11		
 Luk12:32	Luk12:32.t16	word	give	G1325	Luk12:32.11		
 Luk12:32	Luk12:32.t17	word	you	G4771	Luk12:32.12		
-Luk12:32	Luk12:32.t18	word	the	G3588			Luk12:32.03+Luk12:32.08+Luk12:32.13
+Luk12:32	Luk12:32.t18	word	the	G3588	Luk12:32.13		
 Luk12:32	Luk12:32.t19	word	kingdom.	G932	Luk12:32.14		
 Luk12:33	Luk12:33.t1	word	Sell	G4453	Luk12:33.01		
 Luk12:33	Luk12:33.t2	word	your	G4771	Luk12:33.04		
@@ -790,7 +790,7 @@ Luk12:36	Luk12:36.t10	word	master	G2962	Luk12:36.07
 Luk12:36	Luk12:36.t11	word	to	G360	Luk12:36.10		
 Luk12:36	Luk12:36.t12	word	return	G360	Luk12:36.10		
 Luk12:36	Luk12:36.t13	word	from	G1537	Luk12:36.11		
-Luk12:36	Luk12:36.t14	word	the	G3588			Luk12:36.06+Luk12:36.12
+Luk12:36	Luk12:36.t14	word	the	G3588	Luk12:36.12		
 Luk12:36	Luk12:36.t15	word	wedding	G1062	Luk12:36.13		
 Luk12:36	Luk12:36.t16	word	banquet,	G1062	Luk12:36.13		
 Luk12:36	Luk12:36.t17	word	so	G2443	Luk12:36.14		
@@ -814,7 +814,7 @@ Luk12:37	Luk12:37.t2	word	[are]	G3107	None
 Luk12:37	Luk12:37.t3	word	those	G1565	Luk12:37.04		
 Luk12:37	Luk12:37.t4	word	servants	G1401	Luk12:37.03		
 Luk12:37	Luk12:37.t5	word	whom	G3739	Luk12:37.05		
-Luk12:37	Luk12:37.t6	word	the	G3588			Luk12:37.02+Luk12:37.07
+Luk12:37	Luk12:37.t6	word	the	G3588	Luk12:37.07		
 Luk12:37	Luk12:37.t7	word	master	G2962	Luk12:37.08		
 Luk12:37	Luk12:37.t8	word	finds	G2147	Luk12:37.09		
 Luk12:37	Luk12:37.t9	word	on	G1127	Luk12:37.10		
@@ -854,7 +854,7 @@ Luk12:38	Luk12:38.t2	word	if	G2579	Luk12:38.01
 Luk12:38	Luk12:38.t3	word	he	G2064	Luk12:38.02		
 Luk12:38	Luk12:38.t4	word	comes	G2064	Luk12:38.02		
 Luk12:38	Luk12:38.t5	word	in	G1722	Luk12:38.03		
-Luk12:38	Luk12:38.t6	word	the	G3588			Luk12:38.04+Luk12:38.09+Luk12:38.18
+Luk12:38	Luk12:38.t6	word	the	G3588	Luk12:38.04		
 Luk12:38	Luk12:38.t7	word	second	G1208	Luk12:38.05		
 Luk12:38	Luk12:38.t8	word	or	G2579	Luk12:38.05		
 Luk12:38	Luk12:38.t9	word	third	G5154	Luk12:38.10		
@@ -877,14 +877,14 @@ Luk12:39	Luk12:39.t2	word	But	G1161	Luk12:39.02
 Luk12:39	Luk12:39.t3	word	understand	G1097	Luk12:39.03		
 Luk12:39	Luk12:39.t4	word	this:	G3778	Luk12:39.01		
 Luk12:39	Luk12:39.t5	word	If	G1487	Luk12:39.05		
-Luk12:39	Luk12:39.t6	word	the	G3588			Luk12:39.07+Luk12:39.11+Luk12:39.21
+Luk12:39	Luk12:39.t6	word	the	G3588	Luk12:39.07		
 Luk12:39	Luk12:39.t7	word	homeowner	G3617	Luk12:39.08		
 Luk12:39	Luk12:39.t8	word	had	G1492	Luk12:39.06		
 Luk12:39	Luk12:39.t9	word	known	G1492	Luk12:39.06		
 Luk12:39	Luk12:39.t10	word	at	G4169	Luk12:39.09		
 Luk12:39	Luk12:39.t11	word	what	G4169	Luk12:39.09		
 Luk12:39	Luk12:39.t12	word	hour	G5610	Luk12:39.10		
-Luk12:39	Luk12:39.t13	word	the	G3588			Luk12:39.07+Luk12:39.11+Luk12:39.21
+Luk12:39	Luk12:39.t13	word	the	G3588	Luk12:39.11		
 Luk12:39	Luk12:39.t14	word	thief	G2812	Luk12:39.12		
 Luk12:39	Luk12:39.t15	word	was	G2064	Luk12:39.13		
 Luk12:39	Luk12:39.t16	word	coming,	G2064	Luk12:39.13		
@@ -905,7 +905,7 @@ Luk12:40	Luk12:40.t3	word	must	G1096	Luk12:40.04
 Luk12:40	Luk12:40.t4	word	be	G1096	Luk12:40.04		
 Luk12:40	Luk12:40.t5	word	ready,	G2092	Luk12:40.05		
 Luk12:40	Luk12:40.t6	word	because	G3754	Luk12:40.06		
-Luk12:40	Luk12:40.t7	word	the	G3588			Luk12:40.11+Luk12:40.13
+Luk12:40	Luk12:40.t7	word	the	G3588	Luk12:40.11		
 Luk12:40	Luk12:40.t8	word	Son	G5207	Luk12:40.12		
 Luk12:40	Luk12:40.t9	word	of	G444	Luk12:40.14		
 Luk12:40	Luk12:40.t10	word	Man	G444	Luk12:40.14		
@@ -937,20 +937,20 @@ Luk12:41	Luk12:41.t16	word	as	G2532	Luk12:41.14
 Luk12:41	Luk12:41.t17	word	well?”	G2532	Luk12:41.14		
 Luk12:42	Luk12:42.t1	Paragraph Start					
 Luk12:42	Luk12:42.t2	word	And	G2532	Luk12:42.01		
-Luk12:42	Luk12:42.t3	word	the	G3588			Luk12:42.04+Luk12:42.09+Luk12:42.12+Luk12:42.16+Luk12:42.19+Luk12:42.22+Luk12:42.26
+Luk12:42	Luk12:42.t3	word	the	G3588	Luk12:42.04		
 Luk12:42	Luk12:42.t4	word	Lord	G2962	Luk12:42.05		
 Luk12:42	Luk12:42.t5	word	answered,	G2036	Luk12:42.02		
 Luk12:42	Luk12:42.t6	Paragraph Start					
 Luk12:42	Luk12:42.t7	word	“Who	G5101	Luk12:42.06		
 Luk12:42	Luk12:42.t8	word	then	G686	Luk12:42.07		
 Luk12:42	Luk12:42.t9	word	is	G1510	Luk12:42.08		
-Luk12:42	Luk12:42.t10	word	the	G3588			Luk12:42.04+Luk12:42.09+Luk12:42.12+Luk12:42.16+Luk12:42.19+Luk12:42.22+Luk12:42.26
+Luk12:42	Luk12:42.t10	word	the	G3588	Luk12:42.09		
 Luk12:42	Luk12:42.t11	word	faithful	G4103	Luk12:42.10		
 Luk12:42	Luk12:42.t12	word	[and]	G3588	None		
 Luk12:42	Luk12:42.t13	word	wise	G5429	Luk12:42.13		
 Luk12:42	Luk12:42.t14	word	manager,	G3623	Luk12:42.11		
 Luk12:42	Luk12:42.t15	word	whom	G3739	Luk12:42.14		
-Luk12:42	Luk12:42.t16	word	the	G3588			Luk12:42.04+Luk12:42.09+Luk12:42.12+Luk12:42.16+Luk12:42.19+Luk12:42.22+Luk12:42.26
+Luk12:42	Luk12:42.t16	word	the	G3588	Luk12:42.16		
 Luk12:42	Luk12:42.t17	word	master	G2962	Luk12:42.17		
 Luk12:42	Luk12:42.t18	word	puts	G2525	Luk12:42.15		
 Luk12:42	Luk12:42.t19	word	in	G2322	Luk12:42.24		
@@ -1018,7 +1018,7 @@ Luk12:45	Luk12:45.t20	word	he	G756	Luk12:45.16
 Luk12:45	Luk12:45.t21	word	begins	G756	Luk12:45.17		
 Luk12:45	Luk12:45.t22	word	to	G5180	Luk12:45.18		
 Luk12:45	Luk12:45.t23	word	beat	G5180	Luk12:45.18		
-Luk12:45	Luk12:45.t24	word	the	G3588			Luk12:45.04+Luk12:45.08+Luk12:45.12+Luk12:45.19+Luk12:45.22
+Luk12:45	Luk12:45.t24	word	the	G3588	Luk12:45.19		
 Luk12:45	Luk12:45.t25	word	menservants	G3816	Luk12:45.20		
 Luk12:45	Luk12:45.t26	word	and	G2532	Luk12:45.21		
 Luk12:45	Luk12:45.t27	word	maidservants,	G3814	Luk12:45.23		
@@ -1030,7 +1030,7 @@ Luk12:45	Luk12:45.t32	word	drink	G4095	Luk12:45.27
 Luk12:45	Luk12:45.t33	word	and	G2532	Luk12:45.28		
 Luk12:45	Luk12:45.t34	word	get	G3182	Luk12:45.29		
 Luk12:45	Luk12:45.t35	word	drunk.	G3182	Luk12:45.29		
-Luk12:46	Luk12:46.t1	word	The	G3588			Luk12:46.02+Luk12:46.04+Luk12:46.22+Luk12:46.26
+Luk12:46	Luk12:46.t1	word	The	G3588	Luk12:46.02		
 Luk12:46	Luk12:46.t2	word	master	G2962	Luk12:46.03		
 Luk12:46	Luk12:46.t3	word	of	G1565	Luk12:46.04		
 Luk12:46	Luk12:46.t4	word	that	G1565	Luk12:46.15		
@@ -1065,7 +1065,7 @@ Luk12:46	Luk12:46.t32	word	him	G846	Luk12:46.20
 Luk12:46	Luk12:46.t33	word	a	G3588			Luk12:46.02+Luk12:46.04+Luk12:46.22+Luk12:46.26
 Luk12:46	Luk12:46.t34	word	place	G3313	Luk12:46.23		
 Luk12:46	Luk12:46.t35	word	with	G3326	Luk12:46.25		
-Luk12:46	Luk12:46.t36	word	the	G3588			Luk12:46.02+Luk12:46.04+Luk12:46.22+Luk12:46.26
+Luk12:46	Luk12:46.t36	word	the	G3588	Luk12:46.26		
 Luk12:46	Luk12:46.t37	word	unbelievers.	G571	Luk12:46.27		
 Luk12:47	Luk12:47.t1	Paragraph Start					
 Luk12:47	Luk12:47.t2	word	That	G1565	Luk12:47.01		
@@ -1142,7 +1142,7 @@ Luk12:49	Luk12:49.t8	word	ignite	G906	Luk12:49.03
 Luk12:49	Luk12:49.t9	word	a	G4442			Luk12:49.05
 Luk12:49	Luk12:49.t10	word	fire	G4442	Luk12:49.01		
 Luk12:49	Luk12:49.t11	word	on	G1909	Luk12:49.04		
-Luk12:49	Luk12:49.t12	word	the	G3588			Luk12:49.05
+Luk12:49	Luk12:49.t12	word	the	G3588	Luk12:49.05		
 Luk12:49	Luk12:49.t13	word	earth,	G1093	Luk12:49.06		
 Luk12:49	Luk12:49.t14	word	and	G2532	Luk12:49.07		
 Luk12:49	Luk12:49.t15	word	how	G5101	Luk12:49.08		
@@ -1180,7 +1180,7 @@ Luk12:51	Luk12:51.t9	word	to	G1325	Luk12:51.05
 Luk12:51	Luk12:51.t10	word	bring	G1325	Luk12:51.05		
 Luk12:51	Luk12:51.t11	word	peace	G1515	Luk12:51.03		
 Luk12:51	Luk12:51.t12	word	to	G1722	Luk12:51.06		
-Luk12:51	Luk12:51.t13	word	the	G3588			Luk12:51.07
+Luk12:51	Luk12:51.t13	word	the	G3588	Luk12:51.07		
 Luk12:51	Luk12:51.t14	word	earth?	G1093	Luk12:51.08		
 Luk12:51	Luk12:51.t15	word	No,	G3780	Luk12:51.09		
 Luk12:51	Luk12:51.t16	word	I	G3004	Luk12:51.10		
@@ -1238,7 +1238,7 @@ Luk12:54	Luk12:54.t4	word	Then	G1161	Luk12:54.02
 Luk12:54	Luk12:54.t5	word	[Jesus]	G2036	None		
 Luk12:54	Luk12:54.t6	word	said	G2036			
 Luk12:54	Luk12:54.t7	word	to	G3588	Luk12:54.04		
-Luk12:54	Luk12:54.t8	word	the	G3588			Luk12:54.04+Luk12:54.08
+Luk12:54	Luk12:54.t8	word	the	G3588	Luk12:54.04		
 Luk12:54	Luk12:54.t9	word	crowds,	G3793	Luk12:54.05		
 Luk12:54	Luk12:54.t10	Paragraph Start					
 Luk12:54	Luk12:54.t11	word	“As	G3752	Luk12:54.06		
@@ -1285,10 +1285,10 @@ Luk12:56	Luk12:56.t4	word	know	G1492	Luk12:56.09
 Luk12:56	Luk12:56.t5	word	how	G1492	Luk12:56.09		
 Luk12:56	Luk12:56.t6	word	to	G1381	Luk12:56.10		
 Luk12:56	Luk12:56.t7	word	interpret	G1381	Luk12:56.10		
-Luk12:56	Luk12:56.t8	word	the	G3588			Luk12:56.02+Luk12:56.04+Luk12:56.07+Luk12:56.11
+Luk12:56	Luk12:56.t8	word	the	G3588	Luk12:56.02		
 Luk12:56	Luk12:56.t9	word	appearance	G4383	Luk12:56.03		
 Luk12:56	Luk12:56.t10	word	of	G3588	Luk12:56.04		
-Luk12:56	Luk12:56.t11	word	the	G3588			Luk12:56.02+Luk12:56.04+Luk12:56.07+Luk12:56.11
+Luk12:56	Luk12:56.t11	word	the	G3588	Luk12:56.04		
 Luk12:56	Luk12:56.t12	word	earth	G1093	Luk12:56.05		
 Luk12:56	Luk12:56.t13	word	and	G2532	Luk12:56.06		
 Luk12:56	Luk12:56.t14	word	sky.	G3772	Luk12:56.08		
@@ -1340,20 +1340,20 @@ Luk12:58	Luk12:58.t21	word	drag	G2694	Luk12:58.19
 Luk12:58	Luk12:58.t22	word	you	G2694	Luk12:58.19		
 Luk12:58	Luk12:58.t23	word	off	G2694	Luk12:58.19		
 Luk12:58	Luk12:58.t24	word	to	G4314	Luk12:58.21		
-Luk12:58	Luk12:58.t25	word	the	G3588			Luk12:58.05+Luk12:58.11+Luk12:58.22+Luk12:58.25+Luk12:58.29+Luk12:58.32
+Luk12:58	Luk12:58.t25	word	the	G3588	Luk12:58.22		
 Luk12:58	Luk12:58.t26	word	judge,	G2923	Luk12:58.23		
 Luk12:58	Luk12:58.t27	word	and	G2532	Luk12:58.24		
-Luk12:58	Luk12:58.t28	word	the	G3588			Luk12:58.05+Luk12:58.11+Luk12:58.22+Luk12:58.25+Luk12:58.29+Luk12:58.32
+Luk12:58	Luk12:58.t28	word	the	G3588	Luk12:58.25		
 Luk12:58	Luk12:58.t29	word	judge	G2923	Luk12:58.26		
 Luk12:58	Luk12:58.t30	word	may	G3860	Luk12:58.19		
 Luk12:58	Luk12:58.t31	word	hand	G3860	Luk12:58.28		
 Luk12:58	Luk12:58.t32	word	you	G4771	Luk12:58.34		
 Luk12:58	Luk12:58.t33	word	over	G3588	Luk12:58.11		
 Luk12:58	Luk12:58.t34	word	to	G3588	Luk12:58.11		
-Luk12:58	Luk12:58.t35	word	the	G3588			Luk12:58.05+Luk12:58.11+Luk12:58.22+Luk12:58.25+Luk12:58.29+Luk12:58.32
+Luk12:58	Luk12:58.t35	word	the	G3588	Luk12:58.29		
 Luk12:58	Luk12:58.t36	word	officer,	G4233	Luk12:58.30		
 Luk12:58	Luk12:58.t37	word	and	G2532	Luk12:58.31		
-Luk12:58	Luk12:58.t38	word	the	G3588			Luk12:58.05+Luk12:58.11+Luk12:58.22+Luk12:58.25+Luk12:58.29+Luk12:58.32
+Luk12:58	Luk12:58.t38	word	the	G3588	Luk12:58.32		
 Luk12:58	Luk12:58.t39	word	officer	G4233	Luk12:58.33		
 Luk12:58	Luk12:58.t40	word	may	G906	Luk12:58.19		
 Luk12:58	Luk12:58.t41	word	throw	G906	Luk12:58.35		

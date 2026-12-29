@@ -2,14 +2,14 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 Act20:1	Act20:1.t1	Heading	Paul in Macedonia and Greece				
 Act20:1	Act20:1.t2	Paragraph Start					
 Act20:1	Act20:1.t3	word	When	G3326	Act20:1.01		
-Act20:1	Act20:1.t4	word	the	G3588			Act20:1.03+Act20:1.05+Act20:1.08+Act20:1.10+Act20:1.18
+Act20:1	Act20:1.t4	word	the	G3588	Act20:1.05		
 Act20:1	Act20:1.t5	word	uproar	G2351	Act20:1.06		
 Act20:1	Act20:1.t6	word	had	G3973	Act20:1.04		
 Act20:1	Act20:1.t7	word	ended,	G3973	Act20:1.04		
 Act20:1	Act20:1.t8	word	Paul	G3972	Act20:1.09		
 Act20:1	Act20:1.t9	word	sent	G3343	Act20:1.07		
 Act20:1	Act20:1.t10	word	for	G3343	Act20:1.07		
-Act20:1	Act20:1.t11	word	the	G3588			Act20:1.03+Act20:1.05+Act20:1.08+Act20:1.10+Act20:1.18
+Act20:1	Act20:1.t11	word	the	G3588	Act20:1.10		
 Act20:1	Act20:1.t12	word	disciples.	G3101	Act20:1.11		
 Act20:1	Act20:1.t13	word	And	G2532	Act20:1.12		
 Act20:1	Act20:1.t14	word	after	G3870	Act20:1.01		
@@ -46,7 +46,7 @@ Act20:3	Act20:3.t4	word	three	G5140	Act20:3.04
 Act20:3	Act20:3.t5	word	months.	G3376	Act20:3.03		
 Act20:3	Act20:3.t6	word	[And	G5259	None		
 Act20:3	Act20:3.t7	word	when]	G5259	None		
-Act20:3	Act20:3.t8	word	the	G3588			Act20:3.09+Act20:3.14+Act20:3.18
+Act20:3	Act20:3.t8	word	the	G3588	Act20:3.09		
 Act20:3	Act20:3.t9	word	Jews	G2453	Act20:3.10		
 Act20:3	Act20:3.t10	word	formed	G1096	Act20:3.05		
 Act20:3	Act20:3.t11	word	a	G1917			Act20:3.09+Act20:3.14+Act20:3.18
@@ -139,11 +139,11 @@ Act20:7	Act20:7.t1	Heading	Eutychus Revived at Troas
 Act20:7	Act20:7.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../2_kings/4.htm#18|>2 Kings 4:18–37</a>)</span>				
 Act20:7	Act20:7.t3	Paragraph Start					
 Act20:7	Act20:7.t4	word	On	G1722	Act20:7.01		
-Act20:7	Act20:7.t5	word	the	G3588			Act20:7.03+Act20:7.05+Act20:7.10+Act20:7.13+Act20:7.19+Act20:7.23
+Act20:7	Act20:7.t5	word	the	G3588	Act20:7.03		
 Act20:7	Act20:7.t6	word	first	G1520	Act20:7.04		
 Act20:7	Act20:7.t7	word	[day]	G1520	None		
 Act20:7	Act20:7.t8	word	of	G3588	Act20:7.12		
-Act20:7	Act20:7.t9	word	the	G3588			Act20:7.03+Act20:7.05+Act20:7.10+Act20:7.13+Act20:7.19+Act20:7.23
+Act20:7	Act20:7.t9	word	the	G3588	Act20:7.05		
 Act20:7	Act20:7.t10	word	week	G4521	Act20:7.06		
 Act20:7	Act20:7.t11	word	we	G1473	Act20:7.08		
 Act20:7	Act20:7.t12	word	came	G4863	Act20:7.07		
@@ -157,7 +157,7 @@ Act20:7	Act20:7.t19	word	was	G3195	Act20:7.15
 Act20:7	Act20:7.t20	word	ready	G3195	Act20:7.17		
 Act20:7	Act20:7.t21	word	to	G1826	Act20:7.18		
 Act20:7	Act20:7.t22	word	leave	G1826	Act20:7.18		
-Act20:7	Act20:7.t23	word	the	G3588			Act20:7.03+Act20:7.05+Act20:7.10+Act20:7.13+Act20:7.19+Act20:7.23
+Act20:7	Act20:7.t23	word	the	G3588	Act20:7.19		
 Act20:7	Act20:7.t24	word	next	G1887	Act20:7.20		
 Act20:7	Act20:7.t25	word	day,	G1887	Act20:7.20		
 Act20:7	Act20:7.t26	word	he	G1256	Act20:7.21		
@@ -177,7 +177,7 @@ Act20:8	Act20:8.t4	word	were	G1510	Act20:8.09
 Act20:8	Act20:8.t5	word	many	G2425	Act20:8.04		
 Act20:8	Act20:8.t6	word	lamps	G2985	Act20:8.03		
 Act20:8	Act20:8.t7	word	in	G1722	Act20:8.05		
-Act20:8	Act20:8.t8	word	the	G3588			Act20:8.06
+Act20:8	Act20:8.t8	word	the	G3588	Act20:8.06		
 Act20:8	Act20:8.t9	word	upper	G5253	Act20:8.07		
 Act20:8	Act20:8.t10	word	room	G5253	Act20:8.07		
 Act20:8	Act20:8.t11	word	where	G3757	Act20:8.08		
@@ -193,7 +193,7 @@ Act20:9	Act20:9.t6	word	named	G3686	Act20:9.05
 Act20:9	Act20:9.t7	word	Eutychus,	G2161	Act20:9.06		
 Act20:9	Act20:9.t8	word	seated	G2516	Act20:9.01		
 Act20:9	Act20:9.t9	word	in	G1909	Act20:9.07		
-Act20:9	Act20:9.t10	word	the	G3588			Act20:9.08+Act20:9.14+Act20:9.20+Act20:9.24
+Act20:9	Act20:9.t10	word	the	G3588	Act20:9.08		
 Act20:9	Act20:9.t11	word	window,	G2376	Act20:9.09		
 Act20:9	Act20:9.t12	word	was	G2702	Act20:9.28		
 Act20:9	Act20:9.t13	word	sinking	G2702	Act20:9.10		
@@ -215,7 +215,7 @@ Act20:9	Act20:9.t28	word	asleep,	G5258	Act20:9.11
 Act20:9	Act20:9.t29	word	he	G4098	Act20:9.22		
 Act20:9	Act20:9.t30	word	fell	G4098	Act20:9.22		
 Act20:9	Act20:9.t31	word	from	G575	Act20:9.23		
-Act20:9	Act20:9.t32	word	the	G3588			Act20:9.08+Act20:9.14+Act20:9.20+Act20:9.24
+Act20:9	Act20:9.t32	word	the	G3588	Act20:9.24		
 Act20:9	Act20:9.t33	word	third	G5152	Act20:9.25		
 Act20:9	Act20:9.t34	word	story	G5152	Act20:9.25		
 Act20:9	Act20:9.t35	word	and	G2532	Act20:9.27		
@@ -271,7 +271,7 @@ Act20:12	Act20:12.t5	word	greatly	G3357	Act20:12.09
 Act20:12	Act20:12.t6	word	relieved	G3870	Act20:12.07		
 Act20:12	Act20:12.t7	word	to	G71	Act20:12.01		
 Act20:12	Act20:12.t8	word	take	G71	Act20:12.01		
-Act20:12	Act20:12.t9	word	the	G3588			Act20:12.03
+Act20:12	Act20:12.t9	word	the	G3588	Act20:12.03		
 Act20:12	Act20:12.t10	word	boy	G3816	Act20:12.04		
 Act20:12	Act20:12.t11	word	[home]	G2198	None		
 Act20:12	Act20:12.t12	word	alive.	G2198	Act20:12.05		
@@ -282,7 +282,7 @@ Act20:13	Act20:13.t4	word	went	G4281	Act20:13.03
 Act20:13	Act20:13.t5	word	on	G4281	Act20:13.03		
 Act20:13	Act20:13.t6	word	ahead	G4281	Act20:13.03		
 Act20:13	Act20:13.t7	word	to	G1909	Act20:13.04		
-Act20:13	Act20:13.t8	word	the	G3588			Act20:13.05+Act20:13.09+Act20:13.14
+Act20:13	Act20:13.t8	word	the	G3588	Act20:13.05		
 Act20:13	Act20:13.t9	word	ship	G4143	Act20:13.06		
 Act20:13	Act20:13.t10	word	[and]	G321	None		
 Act20:13	Act20:13.t11	word	sailed	G321	Act20:13.07		
@@ -380,7 +380,7 @@ Act20:16	Act20:16.t26	word	Jerusalem,	G2414	Act20:16.28
 Act20:16	Act20:16.t27	word	if	G1487	Act20:16.18		
 Act20:16	Act20:16.t28	word	possible,	G1415	Act20:16.19		
 Act20:16	Act20:16.t29	word	by	G3588	Act20:16.05		
-Act20:16	Act20:16.t30	word	the	G3588			Act20:16.03+Act20:16.06+Act20:16.14+Act20:16.22+Act20:16.24
+Act20:16	Act20:16.t30	word	the	G3588	Act20:16.22		
 Act20:16	Act20:16.t31	word	day	G2250	Act20:16.23		
 Act20:16	Act20:16.t32	word	of	G4005	Act20:16.25		
 Act20:16	Act20:16.t33	word	Pentecost.	G4005	Act20:16.25		
@@ -394,10 +394,10 @@ Act20:17	Act20:17.t6	word	sent	G3992	Act20:17.05
 Act20:17	Act20:17.t7	word	to	G1519	Act20:17.06		
 Act20:17	Act20:17.t8	word	Ephesus	G2181	Act20:17.07		
 Act20:17	Act20:17.t9	word	[for]	G3333	None		
-Act20:17	Act20:17.t10	word	the	G3588			Act20:17.03+Act20:17.09+Act20:17.11
+Act20:17	Act20:17.t10	word	the	G3588	Act20:17.09		
 Act20:17	Act20:17.t11	word	elders	G4245	Act20:17.10		
 Act20:17	Act20:17.t12	word	of	G3588	Act20:17.11		
-Act20:17	Act20:17.t13	word	the	G3588			Act20:17.03+Act20:17.09+Act20:17.11
+Act20:17	Act20:17.t13	word	the	G3588	Act20:17.11		
 Act20:17	Act20:17.t14	word	church.	G1577	Act20:17.12		
 Act20:18	Act20:18.t1	Paragraph Start					
 Act20:18	Act20:18.t2	word	When	G5613	Act20:18.01		
@@ -412,7 +412,7 @@ Act20:18	Act20:18.t10	word	know	G1987	Act20:18.09
 Act20:18	Act20:18.t11	word	how	G4459	Act20:18.19		
 Act20:18	Act20:18.t12	word	I	G1096	Act20:18.25		
 Act20:18	Act20:18.t13	word	lived	G1096	Act20:18.25		
-Act20:18	Act20:18.t14	word	the	G3588			Act20:18.17+Act20:18.22
+Act20:18	Act20:18.t14	word	the	G3588	Act20:18.22		
 Act20:18	Act20:18.t15	word	whole	G3956	Act20:18.23		
 Act20:18	Act20:18.t16	word	time	G5550	Act20:18.24		
 Act20:18	Act20:18.t17	word	[I	G3326	None		
@@ -432,7 +432,7 @@ Act20:18	Act20:18.t30	word	of]	G773	None
 Act20:18	Act20:18.t31	word	Asia.	G773	Act20:18.18		
 Act20:19	Act20:19.t1	word	I	G1398	Act20:19.01		
 Act20:19	Act20:19.t2	word	served	G1398	Act20:19.01		
-Act20:19	Act20:19.t3	word	the	G3588			Act20:19.02+Act20:19.12+Act20:19.16+Act20:19.18
+Act20:19	Act20:19.t3	word	the	G3588	Act20:19.02		
 Act20:19	Act20:19.t4	word	Lord	G2962	Act20:19.03		
 Act20:19	Act20:19.t5	word	with	G3326	Act20:19.04		
 Act20:19	Act20:19.t6	word	great	G3956	Act20:19.05		
@@ -449,10 +449,10 @@ Act20:19	Act20:19.t16	word	came	G4819	Act20:19.13
 Act20:19	Act20:19.t17	word	upon	G4819	Act20:19.13		
 Act20:19	Act20:19.t18	word	me	G1473	Act20:19.14		
 Act20:19	Act20:19.t19	word	through	G1722	Act20:19.15		
-Act20:19	Act20:19.t20	word	the	G3588			Act20:19.02+Act20:19.12+Act20:19.16+Act20:19.18
+Act20:19	Act20:19.t20	word	the	G3588	Act20:19.16		
 Act20:19	Act20:19.t21	word	plots	G1917	Act20:19.17		
 Act20:19	Act20:19.t22	word	of	G3588	Act20:19.18		
-Act20:19	Act20:19.t23	word	the	G3588			Act20:19.02+Act20:19.12+Act20:19.16+Act20:19.18
+Act20:19	Act20:19.t23	word	the	G3588	Act20:19.18		
 Act20:19	Act20:19.t24	word	Jews.	G2453	Act20:19.19		
 Act20:20	Act20:20.t1	word	I	G5288	Act20:20.03		
 Act20:20	Act20:20.t2	word	did	G5288	Act20:20.03		
@@ -500,7 +500,7 @@ Act20:22	Act20:22.t2	word	And	G2532	Act20:22.01
 Act20:22	Act20:22.t3	word	now,	G3568	Act20:22.02		
 Act20:22	Act20:22.t4	word	compelled	G1210	Act20:22.04		
 Act20:22	Act20:22.t5	word	by	G3588	Act20:22.06		
-Act20:22	Act20:22.t6	word	the	G3588			Act20:22.06+Act20:22.11
+Act20:22	Act20:22.t6	word	the	G3588	Act20:22.06		
 Act20:22	Act20:22.t7	word	Spirit,	G4151	Act20:22.07		
 Act20:22	Act20:22.t8	word	I	G1473	Act20:22.05		
 Act20:22	Act20:22.t9	word	am	G4198	Act20:22.08		
@@ -523,7 +523,7 @@ Act20:23	Act20:23.t5	word	in	G2596	Act20:23.07
 Act20:23	Act20:23.t6	word	town	G2596	Act20:23.07		
 Act20:23	Act20:23.t7	word	after	G2596	Act20:23.07		
 Act20:23	Act20:23.t8	word	town	G2596	Act20:23.07		
-Act20:23	Act20:23.t9	word	the	G3588			Act20:23.03+Act20:23.05
+Act20:23	Act20:23.t9	word	the	G3588	Act20:23.05		
 Act20:23	Act20:23.t10	word	Holy	G40	Act20:23.06		
 Act20:23	Act20:23.t11	word	Spirit	G4151	Act20:23.04		
 Act20:23	Act20:23.t12	word	warns	G1263	Act20:23.09		
@@ -553,21 +553,21 @@ Act20:24	Act20:24.t16	word	my	G1473	Act20:24.11
 Act20:24	Act20:24.t17	word	course	G1408	Act20:24.15		
 Act20:24	Act20:24.t18	word	and	G2532	Act20:24.19		
 Act20:24	Act20:24.t19	word	[complete]	G2532	Act20:24.19		
-Act20:24	Act20:24.t20	word	the	G3588			Act20:24.07+Act20:24.14+Act20:24.20+Act20:24.25+Act20:24.29+Act20:24.31+Act20:24.33
+Act20:24	Act20:24.t20	word	the	G3588	Act20:24.20		
 Act20:24	Act20:24.t21	word	ministry	G1248	Act20:24.21		
 Act20:24	Act20:24.t22	word	I	G2983	Act20:24.23		
 Act20:24	Act20:24.t23	word	have	G2983	Act20:24.23		
 Act20:24	Act20:24.t24	word	received	G2983	Act20:24.23		
 Act20:24	Act20:24.t25	word	from	G3844	Act20:24.24		
-Act20:24	Act20:24.t26	word	the	G3588			Act20:24.07+Act20:24.14+Act20:24.20+Act20:24.25+Act20:24.29+Act20:24.31+Act20:24.33
+Act20:24	Act20:24.t26	word	the	G3588	Act20:24.25		
 Act20:24	Act20:24.t27	word	Lord	G2962	Act20:24.26		
 Act20:24	Act20:24.t28	word	Jesus—	G2424	Act20:24.27		
-Act20:24	Act20:24.t29	word	[the	G1263			Act20:24.07+Act20:24.14+Act20:24.20+Act20:24.25+Act20:24.29+Act20:24.31+Act20:24.33
+Act20:24	Act20:24.t29	word	[the	G1263	Act20:24.20		
 Act20:24	Act20:24.t30	word	ministry]	G1263	Act20:24.21		
 Act20:24	Act20:24.t31	word	of	G1263	Act20:24.09		
 Act20:24	Act20:24.t32	word	testifying	G1263	Act20:24.28		
 Act20:24	Act20:24.t33	word	to	G3588	Act20:24.28		
-Act20:24	Act20:24.t34	word	the	G3588			Act20:24.07+Act20:24.14+Act20:24.20+Act20:24.25+Act20:24.29+Act20:24.31+Act20:24.33
+Act20:24	Act20:24.t34	word	the	G3588	Act20:24.29		
 Act20:24	Act20:24.t35	word	good	G2098	Act20:24.30		
 Act20:24	Act20:24.t36	word	news	G2098	Act20:24.30		
 Act20:24	Act20:24.t37	word	of	G3588	Act20:24.31		
@@ -586,7 +586,7 @@ Act20:25	Act20:25.t10	word	whom	G3739	Act20:25.15
 Act20:25	Act20:25.t11	word	I	G2784	Act20:25.17		
 Act20:25	Act20:25.t12	word	have	G2784	Act20:25.17		
 Act20:25	Act20:25.t13	word	preached	G2784	Act20:25.17		
-Act20:25	Act20:25.t14	word	the	G3588			Act20:25.09+Act20:25.18+Act20:25.20
+Act20:25	Act20:25.t14	word	the	G3588	Act20:25.18		
 Act20:25	Act20:25.t15	word	kingdom	G932	Act20:25.19		
 Act20:25	Act20:25.t16	word	will	G3708	Act20:25.08		
 Act20:25	Act20:25.t17	word	see	G3708	Act20:25.08		
@@ -605,7 +605,7 @@ Act20:26	Act20:26.t9	word	I	G1510	Act20:26.10
 Act20:26	Act20:26.t10	word	[am]	G1510	None		
 Act20:26	Act20:26.t11	word	innocent	G2513	Act20:26.09		
 Act20:26	Act20:26.t12	word	of	G575	Act20:26.11		
-Act20:26	Act20:26.t13	word	the	G3588			Act20:26.05+Act20:26.12
+Act20:26	Act20:26.t13	word	the	G3588	Act20:26.12		
 Act20:26	Act20:26.t14	word	blood	G129	Act20:26.13		
 Act20:26	Act20:26.t15	word	of	G3956	Act20:26.14		
 Act20:26	Act20:26.t16	word	all	G3956	Act20:26.14		
@@ -637,7 +637,7 @@ Act20:28	Act20:28.t8	word	entire	G3956	Act20:28.05
 Act20:28	Act20:28.t9	word	flock	G4168	Act20:28.07		
 Act20:28	Act20:28.t10	word	of	G1722	Act20:28.20		
 Act20:28	Act20:28.t11	word	which	G3739	Act20:28.24		
-Act20:28	Act20:28.t12	word	the	G3588			Act20:28.06+Act20:28.11+Act20:28.13+Act20:28.18+Act20:28.20+Act20:28.27+Act20:28.29
+Act20:28	Act20:28.t12	word	the	G3588	Act20:28.13		
 Act20:28	Act20:28.t13	word	Holy	G40	Act20:28.14		
 Act20:28	Act20:28.t14	word	Spirit	G4151	Act20:28.12		
 Act20:28	Act20:28.t15	word	has	G5087	Act20:28.15		
@@ -647,7 +647,7 @@ Act20:28	Act20:28.t18	word	overseers.	G1985	Act20:28.16
 Act20:28	Act20:28.t19	word	Be	G4165	Act20:28.17		
 Act20:28	Act20:28.t20	word	shepherds	G4165	Act20:28.17		
 Act20:28	Act20:28.t21	word	of	G3588	Act20:28.20		
-Act20:28	Act20:28.t22	word	the	G3588			Act20:28.06+Act20:28.11+Act20:28.13+Act20:28.18+Act20:28.20+Act20:28.27+Act20:28.29
+Act20:28	Act20:28.t22	word	the	G3588	Act20:28.18		
 Act20:28	Act20:28.t23	word	church	G1577	Act20:28.19		
 Act20:28	Act20:28.t24	word	of	G2316	Act20:28.20		
 Act20:28	Act20:28.t25	word	God,	G2316	Act20:28.23		
@@ -677,7 +677,7 @@ Act20:29	Act20:29.t14	word	and	G5339	Act20:29.16
 Act20:29	Act20:29.t15	word	will	G5339	Act20:29.16		
 Act20:29	Act20:29.t16	word	not	G5339	Act20:29.16		
 Act20:29	Act20:29.t17	word	spare	G5339	Act20:29.16		
-Act20:29	Act20:29.t18	word	the	G3588			Act20:29.08+Act20:29.17
+Act20:29	Act20:29.t18	word	the	G3588	Act20:29.17		
 Act20:29	Act20:29.t19	word	flock.	G4168	Act20:29.18		
 Act20:30	Act20:30.t1	word	Even	G2532	Act20:30.01		
 Act20:30	Act20:30.t2	word	from	G1537	Act20:30.02		
@@ -729,7 +729,7 @@ Act20:32	Act20:32.t7	word	to	G3588	Act20:32.08
 Act20:32	Act20:32.t8	word	God	G2316	Act20:32.08		
 Act20:32	Act20:32.t9	word	and	G2532	Act20:32.09		
 Act20:32	Act20:32.t10	word	to	G3588	Act20:32.20		
-Act20:32	Act20:32.t11	word	the	G3588			Act20:32.02+Act20:32.07+Act20:32.10+Act20:32.12+Act20:32.15+Act20:32.21+Act20:32.24
+Act20:32	Act20:32.t11	word	the	G3588	Act20:32.10		
 Act20:32	Act20:32.t12	word	word	G3056	Act20:32.11		
 Act20:32	Act20:32.t13	word	of	G3588	Act20:32.12		
 Act20:32	Act20:32.t14	word	His	G846	Act20:32.14		
@@ -794,13 +794,13 @@ Act20:35	Act20:35.t12	word	work	G2872	Act20:35.06
 Act20:35	Act20:35.t13	word	we	G1163	Act20:35.07		
 Act20:35	Act20:35.t14	word	must	G1163	Act20:35.07		
 Act20:35	Act20:35.t15	word	help	G482	Act20:35.08		
-Act20:35	Act20:35.t16	word	the	G3588			Act20:35.09+Act20:35.13+Act20:35.15
+Act20:35	Act20:35.t16	word	the	G3588	Act20:35.09		
 Act20:35	Act20:35.t17	word	weak,	G770	Act20:35.10		
 Act20:35	Act20:35.t18	word	remembering	G3421	Act20:35.11		
-Act20:35	Act20:35.t19	word	the	G3588			Act20:35.09+Act20:35.13+Act20:35.15
+Act20:35	Act20:35.t19	word	the	G3588	Act20:35.13		
 Act20:35	Act20:35.t20	word	words	G3056	Act20:35.14		
 Act20:35	Act20:35.t21	word	of	G3588	Act20:35.15		
-Act20:35	Act20:35.t22	word	the	G3588			Act20:35.09+Act20:35.13+Act20:35.15
+Act20:35	Act20:35.t22	word	the	G3588	Act20:35.15		
 Act20:35	Act20:35.t23	word	Lord	G2962	Act20:35.16		
 Act20:35	Act20:35.t24	word	Jesus	G2424	Act20:35.17		
 Act20:35	Act20:35.t25	word	Himself:	G846	Act20:35.19		
@@ -861,5 +861,5 @@ Act20:38	Act20:38.t17	word	they	G4311	Act20:38.15
 Act20:38	Act20:38.t18	word	accompanied	G4311	Act20:38.15		
 Act20:38	Act20:38.t19	word	him	G846	Act20:38.17		
 Act20:38	Act20:38.t20	word	to	G1519	Act20:38.18		
-Act20:38	Act20:38.t21	word	the	G3588			Act20:38.04+Act20:38.11+Act20:38.19
+Act20:38	Act20:38.t21	word	the	G3588	Act20:38.19		
 Act20:38	Act20:38.t22	word	ship.	G4143	Act20:38.20		

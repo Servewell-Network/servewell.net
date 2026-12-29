@@ -8,7 +8,7 @@ Jhn20:1	Jhn20:1.t6	word	the	G3588			Jhn20:1.01+Jhn20:1.04+Jhn20:1.07+Jhn20:1.15+
 Jhn20:1	Jhn20:1.t7	word	first	G1520	Jhn20:1.03		
 Jhn20:1	Jhn20:1.t8	word	[day]	G1520	None		
 Jhn20:1	Jhn20:1.t9	word	of	G3588	Jhn20:1.04		
-Jhn20:1	Jhn20:1.t10	word	the	G3588			Jhn20:1.01+Jhn20:1.04+Jhn20:1.07+Jhn20:1.15+Jhn20:1.19+Jhn20:1.23
+Jhn20:1	Jhn20:1.t10	word	the	G3588	Jhn20:1.04		
 Jhn20:1	Jhn20:1.t11	word	week,	G4521	Jhn20:1.05		
 Jhn20:1	Jhn20:1.t12	Footnotes	Literally <i>Now on the first of the Sabbaths, early,</i>				
 Jhn20:1	Jhn20:1.t13	word	while	G1510	Jhn20:1.13		
@@ -20,12 +20,12 @@ Jhn20:1	Jhn20:1.t18	word	Mary	G3137	Jhn20:1.06
 Jhn20:1	Jhn20:1.t19	word	Magdalene	G3094	Jhn20:1.08		
 Jhn20:1	Jhn20:1.t20	word	went	G2064	Jhn20:1.09		
 Jhn20:1	Jhn20:1.t21	word	to	G1519	Jhn20:1.14		
-Jhn20:1	Jhn20:1.t22	word	the	G3588			Jhn20:1.01+Jhn20:1.04+Jhn20:1.07+Jhn20:1.15+Jhn20:1.19+Jhn20:1.23
+Jhn20:1	Jhn20:1.t22	word	the	G3588	Jhn20:1.15		
 Jhn20:1	Jhn20:1.t23	word	tomb	G3419	Jhn20:1.16		
 Jhn20:1	Jhn20:1.t24	word	and	G2532	Jhn20:1.17		
 Jhn20:1	Jhn20:1.t25	word	saw	G991	Jhn20:1.18		
 Jhn20:1	Jhn20:1.t26	word	that	G991	Jhn20:1.18		
-Jhn20:1	Jhn20:1.t27	word	the	G3588			Jhn20:1.01+Jhn20:1.04+Jhn20:1.07+Jhn20:1.15+Jhn20:1.19+Jhn20:1.23
+Jhn20:1	Jhn20:1.t27	word	the	G3588	Jhn20:1.19		
 Jhn20:1	Jhn20:1.t28	word	stone	G3037	Jhn20:1.20		
 Jhn20:1	Jhn20:1.t29	word	had	G142	Jhn20:1.21		
 Jhn20:1	Jhn20:1.t30	word	been	G142	Jhn20:1.21		
@@ -41,7 +41,7 @@ Jhn20:2	Jhn20:2.t5	word	to	G4314	Jhn20:2.05
 Jhn20:2	Jhn20:2.t6	word	Simon	G4613	Jhn20:2.06		
 Jhn20:2	Jhn20:2.t7	word	Peter	G4074	Jhn20:2.07		
 Jhn20:2	Jhn20:2.t8	word	and	G2532	Jhn20:2.08		
-Jhn20:2	Jhn20:2.t9	word	the	G3588			Jhn20:2.10+Jhn20:2.15+Jhn20:2.21+Jhn20:2.24
+Jhn20:2	Jhn20:2.t9	word	the	G3588	Jhn20:2.10		
 Jhn20:2	Jhn20:2.t10	word	other	G243	Jhn20:2.11		
 Jhn20:2	Jhn20:2.t11	word	disciple,	G3101	Jhn20:2.12		
 Jhn20:2	Jhn20:2.t12	word	the	G3739			Jhn20:2.10+Jhn20:2.15+Jhn20:2.21+Jhn20:2.24
@@ -52,11 +52,11 @@ Jhn20:2	Jhn20:2.t16	word	loved.	G5368	Jhn20:2.14
 Jhn20:2	Jhn20:2.t17	word	“They	G142	Jhn20:2.20		
 Jhn20:2	Jhn20:2.t18	word	have	G142	Jhn20:2.20		
 Jhn20:2	Jhn20:2.t19	word	taken	G142	Jhn20:2.20		
-Jhn20:2	Jhn20:2.t20	word	the	G3588			Jhn20:2.10+Jhn20:2.15+Jhn20:2.21+Jhn20:2.24
+Jhn20:2	Jhn20:2.t20	word	the	G3588	Jhn20:2.21		
 Jhn20:2	Jhn20:2.t21	word	Lord	G2962	Jhn20:2.22		
 Jhn20:2	Jhn20:2.t22	word	out	G1537	Jhn20:2.23		
 Jhn20:2	Jhn20:2.t23	word	of	G1537	Jhn20:2.23		
-Jhn20:2	Jhn20:2.t24	word	the	G3588			Jhn20:2.10+Jhn20:2.15+Jhn20:2.21+Jhn20:2.24
+Jhn20:2	Jhn20:2.t24	word	the	G3588	Jhn20:2.24		
 Jhn20:2	Jhn20:2.t25	word	tomb,”	G3419	Jhn20:2.25		
 Jhn20:2	Jhn20:2.t26	word	she	G3004	Jhn20:2.18		
 Jhn20:2	Jhn20:2.t27	word	said,	G3004	Jhn20:2.18		
@@ -74,28 +74,28 @@ Jhn20:3	Jhn20:3.t1	Paragraph Start
 Jhn20:3	Jhn20:3.t2	word	Then	G3767	Jhn20:3.02		
 Jhn20:3	Jhn20:3.t3	word	Peter	G4074	Jhn20:3.04		
 Jhn20:3	Jhn20:3.t4	word	and	G2532	Jhn20:3.05		
-Jhn20:3	Jhn20:3.t5	word	the	G3588			Jhn20:3.03+Jhn20:3.06+Jhn20:3.12
+Jhn20:3	Jhn20:3.t5	word	the	G3588	Jhn20:3.06		
 Jhn20:3	Jhn20:3.t6	word	other	G243	Jhn20:3.07		
 Jhn20:3	Jhn20:3.t7	word	disciple	G3101	Jhn20:3.08		
 Jhn20:3	Jhn20:3.t8	word	set	G1831	Jhn20:3.01		
 Jhn20:3	Jhn20:3.t9	word	out	G1831	Jhn20:3.01		
 Jhn20:3	Jhn20:3.t10	word	for	G1519	Jhn20:3.11		
-Jhn20:3	Jhn20:3.t11	word	the	G3588			Jhn20:3.03+Jhn20:3.06+Jhn20:3.12
+Jhn20:3	Jhn20:3.t11	word	the	G3588	Jhn20:3.12		
 Jhn20:3	Jhn20:3.t12	word	tomb.	G3419	Jhn20:3.13		
-Jhn20:4	Jhn20:4.t1	word	The	G3588			Jhn20:4.03+Jhn20:4.07+Jhn20:4.12+Jhn20:4.18
+Jhn20:4	Jhn20:4.t1	word	The	G3588	Jhn20:4.03		
 Jhn20:4	Jhn20:4.t2	word	two	G1417	Jhn20:4.04		
 Jhn20:4	Jhn20:4.t3	word	were	G5143	Jhn20:4.01		
 Jhn20:4	Jhn20:4.t4	word	running	G5143	Jhn20:4.01		
 Jhn20:4	Jhn20:4.t5	word	together,	G3674	Jhn20:4.05		
 Jhn20:4	Jhn20:4.t6	word	[but]	G2532	None		
-Jhn20:4	Jhn20:4.t7	word	the	G3588			Jhn20:4.03+Jhn20:4.07+Jhn20:4.12+Jhn20:4.18
+Jhn20:4	Jhn20:4.t7	word	the	G3588	Jhn20:4.07		
 Jhn20:4	Jhn20:4.t8	word	other	G243	Jhn20:4.08		
 Jhn20:4	Jhn20:4.t9	word	disciple	G3101	Jhn20:4.09		
 Jhn20:4	Jhn20:4.t10	word	outran	G4390	Jhn20:4.10		
 Jhn20:4	Jhn20:4.t11	word	Peter	G4074	Jhn20:4.13		
 Jhn20:4	Jhn20:4.t12	word	and	G2532	Jhn20:4.14		
 Jhn20:4	Jhn20:4.t13	word	reached	G2064	Jhn20:4.15		
-Jhn20:4	Jhn20:4.t14	word	the	G3588			Jhn20:4.03+Jhn20:4.07+Jhn20:4.12+Jhn20:4.18
+Jhn20:4	Jhn20:4.t14	word	the	G3588	Jhn20:4.18		
 Jhn20:4	Jhn20:4.t15	word	tomb	G3419	Jhn20:4.19		
 Jhn20:4	Jhn20:4.t16	word	first.	G4413	Jhn20:4.16		
 Jhn20:5	Jhn20:5.t1	word	He	G3879	Jhn20:5.02		
@@ -105,7 +105,7 @@ Jhn20:5	Jhn20:5.t4	word	[and]	G991	None
 Jhn20:5	Jhn20:5.t5	word	looked	G991	Jhn20:5.03		
 Jhn20:5	Jhn20:5.t6	word	in	G991	Jhn20:5.03		
 Jhn20:5	Jhn20:5.t7	word	at	G991	Jhn20:5.03		
-Jhn20:5	Jhn20:5.t8	word	the	G3588			Jhn20:5.05
+Jhn20:5	Jhn20:5.t8	word	the	G3588	Jhn20:5.05		
 Jhn20:5	Jhn20:5.t9	word	linen	G3608	Jhn20:5.06		
 Jhn20:5	Jhn20:5.t10	word	cloths	G3608	Jhn20:5.06		
 Jhn20:5	Jhn20:5.t11	word	lying	G2749	Jhn20:5.04		
@@ -125,16 +125,16 @@ Jhn20:6	Jhn20:6.t6	word	after	G190	Jhn20:6.07
 Jhn20:6	Jhn20:6.t7	word	him.	G846	Jhn20:6.07		
 Jhn20:6	Jhn20:6.t8	word	He	G1525	Jhn20:6.09		
 Jhn20:6	Jhn20:6.t9	word	entered	G1525	Jhn20:6.09		
-Jhn20:6	Jhn20:6.t10	word	the	G3588			Jhn20:6.11+Jhn20:6.15
+Jhn20:6	Jhn20:6.t10	word	the	G3588	Jhn20:6.11		
 Jhn20:6	Jhn20:6.t11	word	tomb	G3419	Jhn20:6.12		
 Jhn20:6	Jhn20:6.t12	word	and	G2532	Jhn20:6.13		
 Jhn20:6	Jhn20:6.t13	word	saw	G2334	Jhn20:6.14		
-Jhn20:6	Jhn20:6.t14	word	the	G3588			Jhn20:6.11+Jhn20:6.15
+Jhn20:6	Jhn20:6.t14	word	the	G3588	Jhn20:6.15		
 Jhn20:6	Jhn20:6.t15	word	linen	G3608	Jhn20:6.16		
 Jhn20:6	Jhn20:6.t16	word	cloths	G3608	Jhn20:6.16		
 Jhn20:6	Jhn20:6.t17	word	lying	G2749	Jhn20:6.17		
 Jhn20:6	Jhn20:6.t18	word	[there].	G2749	None		
-Jhn20:7	Jhn20:7.t1	word	The	G3588			Jhn20:7.02+Jhn20:7.07+Jhn20:7.12
+Jhn20:7	Jhn20:7.t1	word	The	G3588	Jhn20:7.02		
 Jhn20:7	Jhn20:7.t2	word	cloth	G4676	Jhn20:7.03		
 Jhn20:7	Jhn20:7.t3	Footnotes	Greek <i>soudarion</i>				
 Jhn20:7	Jhn20:7.t4	word	that	G3739	Jhn20:7.04		
@@ -149,17 +149,17 @@ Jhn20:7	Jhn20:7.t12	word	up,	G1794	Jhn20:7.17
 Jhn20:7	Jhn20:7.t13	word	lying	G2749	Jhn20:7.14		
 Jhn20:7	Jhn20:7.t14	word	separate	G5117	Jhn20:7.20		
 Jhn20:7	Jhn20:7.t15	word	from	G3326	Jhn20:7.11		
-Jhn20:7	Jhn20:7.t16	word	the	G3588			Jhn20:7.02+Jhn20:7.07+Jhn20:7.12
+Jhn20:7	Jhn20:7.t16	word	the	G3588	Jhn20:7.12		
 Jhn20:7	Jhn20:7.t17	word	linen	G3608	Jhn20:7.13		
 Jhn20:7	Jhn20:7.t18	word	cloths.	G3608	Jhn20:7.13		
 Jhn20:8	Jhn20:8.t1	word	Then	G3767	Jhn20:8.01		
-Jhn20:8	Jhn20:8.t2	word	the	G3588			Jhn20:8.05+Jhn20:8.08+Jhn20:8.12
+Jhn20:8	Jhn20:8.t2	word	the	G3588	Jhn20:8.05		
 Jhn20:8	Jhn20:8.t3	word	other	G243	Jhn20:8.06		
 Jhn20:8	Jhn20:8.t4	word	disciple,	G3101	Jhn20:8.07		
 Jhn20:8	Jhn20:8.t5	word	who	G3588	Jhn20:8.05		
 Jhn20:8	Jhn20:8.t6	word	had	G2064	Jhn20:8.09		
 Jhn20:8	Jhn20:8.t7	word	reached	G2064	Jhn20:8.09		
-Jhn20:8	Jhn20:8.t8	word	the	G3588			Jhn20:8.05+Jhn20:8.08+Jhn20:8.12
+Jhn20:8	Jhn20:8.t8	word	the	G3588	Jhn20:8.12		
 Jhn20:8	Jhn20:8.t9	word	tomb	G3419	Jhn20:8.13		
 Jhn20:8	Jhn20:8.t10	word	first,	G4413	Jhn20:8.10		
 Jhn20:8	Jhn20:8.t11	word	also	G2532	Jhn20:8.04		
@@ -177,7 +177,7 @@ Jhn20:9	Jhn20:9.t4	word	did	G1492	Jhn20:9.03
 Jhn20:9	Jhn20:9.t5	word	not	G1492	Jhn20:9.03		
 Jhn20:9	Jhn20:9.t6	word	understand	G1492	Jhn20:9.03		
 Jhn20:9	Jhn20:9.t7	word	from	G3588	Jhn20:9.09		
-Jhn20:9	Jhn20:9.t8	word	the	G3588			Jhn20:9.04
+Jhn20:9	Jhn20:9.t8	word	the	G3588	Jhn20:9.04		
 Jhn20:9	Jhn20:9.t9	word	Scripture	G1124	Jhn20:9.05		
 Jhn20:9	Jhn20:9.t10	word	that	G3754	Jhn20:9.06		
 Jhn20:9	Jhn20:9.t11	word	[Jesus]	G846	None		
@@ -191,7 +191,7 @@ Jhn20:10	Jhn20:10.t1	Heading	Jesus Appears to Mary Magdalene
 Jhn20:10	Jhn20:10.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../mark/16.htm#9|>Mark 16:9–11</a>)</span>				
 Jhn20:10	Jhn20:10.t3	Paragraph Start					
 Jhn20:10	Jhn20:10.t4	word	Then	G3767	Jhn20:10.02		
-Jhn20:10	Jhn20:10.t5	word	the	G3588			Jhn20:10.06
+Jhn20:10	Jhn20:10.t5	word	the	G3588	Jhn20:10.06		
 Jhn20:10	Jhn20:10.t6	word	disciples	G3101	Jhn20:10.07		
 Jhn20:10	Jhn20:10.t7	word	returned	G565	Jhn20:10.01		
 Jhn20:10	Jhn20:10.t8	word	to	G4314	Jhn20:10.04		
@@ -201,7 +201,7 @@ Jhn20:11	Jhn20:11.t1	word	But	G1161	Jhn20:11.02
 Jhn20:11	Jhn20:11.t2	word	Mary	G3137	Jhn20:11.01		
 Jhn20:11	Jhn20:11.t3	word	stood	G2476	Jhn20:11.03		
 Jhn20:11	Jhn20:11.t4	word	outside	G1854	Jhn20:11.07		
-Jhn20:11	Jhn20:11.t5	word	the	G3588			Jhn20:11.05+Jhn20:11.14
+Jhn20:11	Jhn20:11.t5	word	the	G3588	Jhn20:11.05		
 Jhn20:11	Jhn20:11.t6	word	tomb	G3419	Jhn20:11.06		
 Jhn20:11	Jhn20:11.t7	word	weeping.	G2799	Jhn20:11.08		
 Jhn20:11	Jhn20:11.t8	word	[And]	G3767	None		
@@ -214,7 +214,7 @@ Jhn20:11	Jhn20:11.t14	word	down	G3879	Jhn20:11.12
 Jhn20:11	Jhn20:11.t15	word	[to	G1519	None		
 Jhn20:11	Jhn20:11.t16	word	look]	G1519	None		
 Jhn20:11	Jhn20:11.t17	word	into	G1519	Jhn20:11.13		
-Jhn20:11	Jhn20:11.t18	word	the	G3588			Jhn20:11.05+Jhn20:11.14
+Jhn20:11	Jhn20:11.t18	word	the	G3588	Jhn20:11.14		
 Jhn20:11	Jhn20:11.t19	word	tomb,	G3419	Jhn20:11.15		
 Jhn20:12	Jhn20:12.t1	word	and	G2532	Jhn20:12.01		
 Jhn20:12	Jhn20:12.t2	word	she	G2334	Jhn20:12.02		
@@ -225,7 +225,7 @@ Jhn20:12	Jhn20:12.t6	word	in	G1722	Jhn20:12.05
 Jhn20:12	Jhn20:12.t7	word	white	G3022	Jhn20:12.06		
 Jhn20:12	Jhn20:12.t8	word	sitting	G2516	Jhn20:12.07		
 Jhn20:12	Jhn20:12.t9	word	where	G3699	Jhn20:12.17		
-Jhn20:12	Jhn20:12.t10	word	the	G3588			Jhn20:12.10+Jhn20:12.15+Jhn20:12.19+Jhn20:12.21
+Jhn20:12	Jhn20:12.t10	word	the	G3588	Jhn20:12.19		
 Jhn20:12	Jhn20:12.t11	word	body	G4983	Jhn20:12.20		
 Jhn20:12	Jhn20:12.t12	word	of	G2424	Jhn20:12.22		
 Jhn20:12	Jhn20:12.t13	word	Jesus	G2424	Jhn20:12.22		
@@ -233,13 +233,13 @@ Jhn20:12	Jhn20:12.t14	word	had	G2749	Jhn20:12.18
 Jhn20:12	Jhn20:12.t15	word	lain,	G2749	Jhn20:12.18		
 Jhn20:12	Jhn20:12.t16	word	one	G1520	Jhn20:12.08		
 Jhn20:12	Jhn20:12.t17	word	at	G4314	Jhn20:12.09		
-Jhn20:12	Jhn20:12.t18	word	the	G3588			Jhn20:12.10+Jhn20:12.15+Jhn20:12.19+Jhn20:12.21
+Jhn20:12	Jhn20:12.t18	word	the	G3588	Jhn20:12.10		
 Jhn20:12	Jhn20:12.t19	word	head	G2776	Jhn20:12.11		
 Jhn20:12	Jhn20:12.t20	word	and	G2532	Jhn20:12.12		
 Jhn20:12	Jhn20:12.t21	word	[the	G1520	None		
 Jhn20:12	Jhn20:12.t22	word	other]	G1520	None		
 Jhn20:12	Jhn20:12.t23	word	at	G4314	Jhn20:12.14		
-Jhn20:12	Jhn20:12.t24	word	the	G3588			Jhn20:12.10+Jhn20:12.15+Jhn20:12.19+Jhn20:12.21
+Jhn20:12	Jhn20:12.t24	word	the	G3588	Jhn20:12.15		
 Jhn20:12	Jhn20:12.t25	word	feet.	G4228	Jhn20:12.16		
 Jhn20:13	Jhn20:13.t1	Paragraph Start					
 Jhn20:13	Jhn20:13.t2	word	“Woman,	G1135	Jhn20:13.05		
@@ -311,7 +311,7 @@ Jhn20:15	Jhn20:15.t16	Paragraph Start
 Jhn20:15	Jhn20:15.t17	word	Thinking	G1380	Jhn20:15.11		
 Jhn20:15	Jhn20:15.t18	word	He	G1510	Jhn20:15.15		
 Jhn20:15	Jhn20:15.t19	word	was	G1510	Jhn20:15.15		
-Jhn20:15	Jhn20:15.t20	word	the	G3588			Jhn20:15.03+Jhn20:15.13
+Jhn20:15	Jhn20:15.t20	word	the	G3588	Jhn20:15.13		
 Jhn20:15	Jhn20:15.t21	word	gardener,	G2780	Jhn20:15.14		
 Jhn20:15	Jhn20:15.t22	word	she	G1565	Jhn20:15.10		
 Jhn20:15	Jhn20:15.t23	word	said,	G3004	Jhn20:15.16		
@@ -373,7 +373,7 @@ Jhn20:17	Jhn20:17.t14	word	not	G305	Jhn20:17.10
 Jhn20:17	Jhn20:17.t15	word	yet	G305	Jhn20:17.10		
 Jhn20:17	Jhn20:17.t16	word	ascended	G305	Jhn20:17.10		
 Jhn20:17	Jhn20:17.t17	word	to	G4314	Jhn20:17.11		
-Jhn20:17	Jhn20:17.t18	word	the	G3588			Jhn20:17.03+Jhn20:17.12+Jhn20:17.18+Jhn20:17.26
+Jhn20:17	Jhn20:17.t18	word	the	G3588	Jhn20:17.12		
 Jhn20:17	Jhn20:17.t19	word	Father.	G3962	Jhn20:17.13		
 Jhn20:17	Jhn20:17.t20	word	But	G1161	Jhn20:17.16		
 Jhn20:17	Jhn20:17.t21	word	go	G4198	Jhn20:17.15		
@@ -404,12 +404,12 @@ Jhn20:18	Jhn20:18.t4	word	went	G2064	Jhn20:18.01
 Jhn20:18	Jhn20:18.t5	word	and	G518	Jhn20:18.12		
 Jhn20:18	Jhn20:18.t6	word	announced	G518	Jhn20:18.04		
 Jhn20:18	Jhn20:18.t7	word	to	G3588	Jhn20:18.06		
-Jhn20:18	Jhn20:18.t8	word	the	G3588			Jhn20:18.03+Jhn20:18.06+Jhn20:18.10
+Jhn20:18	Jhn20:18.t8	word	the	G3588	Jhn20:18.06		
 Jhn20:18	Jhn20:18.t9	word	disciples,	G3101	Jhn20:18.07		
 Jhn20:18	Jhn20:18.t10	word	“I	G3708	Jhn20:18.09		
 Jhn20:18	Jhn20:18.t11	word	have	G3708	Jhn20:18.09		
 Jhn20:18	Jhn20:18.t12	word	seen	G3708	Jhn20:18.09		
-Jhn20:18	Jhn20:18.t13	word	the	G3588			Jhn20:18.03+Jhn20:18.06+Jhn20:18.10
+Jhn20:18	Jhn20:18.t13	word	the	G3588	Jhn20:18.10		
 Jhn20:18	Jhn20:18.t14	word	Lord!”	G2962	Jhn20:18.11		
 Jhn20:18	Jhn20:18.t15	word	And	G2532	Jhn20:18.12		
 Jhn20:18	Jhn20:18.t16	word	[she	G2532	None		
@@ -426,7 +426,7 @@ Jhn20:19	Jhn20:19.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../luke/24.
 Jhn20:19	Jhn20:19.t3	Paragraph Start					
 Jhn20:19	Jhn20:19.t4	word	It	G1510	Jhn20:19.01		
 Jhn20:19	Jhn20:19.t5	word	was	G1510	Jhn20:19.01		
-Jhn20:19	Jhn20:19.t6	word	the	G3588			Jhn20:19.04+Jhn20:19.07+Jhn20:19.09+Jhn20:19.12+Jhn20:19.17+Jhn20:19.21+Jhn20:19.23+Jhn20:19.26+Jhn20:19.31
+Jhn20:19	Jhn20:19.t6	word	the	G3588	Jhn20:19.07		
 Jhn20:19	Jhn20:19.t7	word	first	G1520	Jhn20:19.08		
 Jhn20:19	Jhn20:19.t8	word	day	G2250	Jhn20:19.05		
 Jhn20:19	Jhn20:19.t9	word	of	G4521	Jhn20:19.10		
@@ -437,18 +437,18 @@ Jhn20:19	Jhn20:19.t13	word	that]	G3588	None
 Jhn20:19	Jhn20:19.t14	word	very	G1565	Jhn20:19.06		
 Jhn20:19	Jhn20:19.t15	word	evening,	G3798	Jhn20:19.03		
 Jhn20:19	Jhn20:19.t16	word	while	G3699	Jhn20:19.15		
-Jhn20:19	Jhn20:19.t17	word	the	G3588			Jhn20:19.04+Jhn20:19.07+Jhn20:19.09+Jhn20:19.12+Jhn20:19.17+Jhn20:19.21+Jhn20:19.23+Jhn20:19.26+Jhn20:19.31
+Jhn20:19	Jhn20:19.t17	word	the	G3588	Jhn20:19.17		
 Jhn20:19	Jhn20:19.t18	word	disciples	G3101	Jhn20:19.18		
 Jhn20:19	Jhn20:19.t19	word	were	G1510	Jhn20:19.16		
 Jhn20:19	Jhn20:19.t20	word	[together]	G1510	None		
 Jhn20:19	Jhn20:19.t21	word	with	G2532	Jhn20:19.11		
-Jhn20:19	Jhn20:19.t22	word	the	G3588			Jhn20:19.04+Jhn20:19.07+Jhn20:19.09+Jhn20:19.12+Jhn20:19.17+Jhn20:19.21+Jhn20:19.23+Jhn20:19.26+Jhn20:19.31
+Jhn20:19	Jhn20:19.t22	word	the	G3588	Jhn20:19.12		
 Jhn20:19	Jhn20:19.t23	word	doors	G2374	Jhn20:19.13		
 Jhn20:19	Jhn20:19.t24	word	locked	G2808	Jhn20:19.14		
 Jhn20:19	Jhn20:19.t25	word	for	G1223	Jhn20:19.20		
 Jhn20:19	Jhn20:19.t26	word	fear	G5401	Jhn20:19.22		
 Jhn20:19	Jhn20:19.t27	word	of	G3588	Jhn20:19.23		
-Jhn20:19	Jhn20:19.t28	word	the	G3588			Jhn20:19.04+Jhn20:19.07+Jhn20:19.09+Jhn20:19.12+Jhn20:19.17+Jhn20:19.21+Jhn20:19.23+Jhn20:19.26+Jhn20:19.31
+Jhn20:19	Jhn20:19.t28	word	the	G3588	Jhn20:19.23		
 Jhn20:19	Jhn20:19.t29	word	Jews,	G2453	Jhn20:19.24		
 Jhn20:19	Jhn20:19.t30	word	Jesus	G2424	Jhn20:19.27		
 Jhn20:19	Jhn20:19.t31	word	came	G2064	Jhn20:19.25		
@@ -480,13 +480,13 @@ Jhn20:20	Jhn20:20.t11	word	and	G2532	Jhn20:20.08
 Jhn20:20	Jhn20:20.t12	word	His	G3588	Jhn20:20.09		
 Jhn20:20	Jhn20:20.t13	word	side.	G4125	Jhn20:20.10		
 Jhn20:20	Jhn20:20.t14	Paragraph Start					
-Jhn20:20	Jhn20:20.t15	word	The	G3588			Jhn20:20.06+Jhn20:20.09+Jhn20:20.15+Jhn20:20.18
+Jhn20:20	Jhn20:20.t15	word	The	G3588	Jhn20:20.15		
 Jhn20:20	Jhn20:20.t16	word	disciples	G3101	Jhn20:20.16		
 Jhn20:20	Jhn20:20.t17	word	rejoiced	G5463	Jhn20:20.13		
 Jhn20:20	Jhn20:20.t18	word	when	G3708	Jhn20:20.16		
 Jhn20:20	Jhn20:20.t19	word	they	G3708	Jhn20:20.16		
 Jhn20:20	Jhn20:20.t20	word	saw	G3708	Jhn20:20.16		
-Jhn20:20	Jhn20:20.t21	word	the	G3588			Jhn20:20.06+Jhn20:20.09+Jhn20:20.15+Jhn20:20.18
+Jhn20:20	Jhn20:20.t21	word	the	G3588	Jhn20:20.18		
 Jhn20:20	Jhn20:20.t22	word	Lord.	G2962	Jhn20:20.19		
 Jhn20:21	Jhn20:21.t1	Paragraph Start					
 Jhn20:21	Jhn20:21.t2	word	Again	G3825	Jhn20:21.06		
@@ -500,7 +500,7 @@ Jhn20:21	Jhn20:21.t9	word	[be]	G1515	None
 Jhn20:21	Jhn20:21.t10	word	with	G4771	Jhn20:21.08		
 Jhn20:21	Jhn20:21.t11	word	you.	G4771	Jhn20:21.08		
 Jhn20:21	Jhn20:21.t12	word	As	G2531	Jhn20:21.09		
-Jhn20:21	Jhn20:21.t13	word	the	G3588			Jhn20:21.04+Jhn20:21.12
+Jhn20:21	Jhn20:21.t13	word	the	G3588	Jhn20:21.12		
 Jhn20:21	Jhn20:21.t14	word	Father	G3962	Jhn20:21.13		
 Jhn20:21	Jhn20:21.t15	word	has	G649	Jhn20:21.10		
 Jhn20:21	Jhn20:21.t16	word	sent	G649	Jhn20:21.10		
@@ -556,7 +556,7 @@ Jhn20:24	Jhn20:24.t6	word	Didymus,	G1324	Jhn20:24.09
 Jhn20:24	Jhn20:24.t7	Footnotes	<i>Didymus</i> means <i>the twin</i>.				
 Jhn20:24	Jhn20:24.t8	word	one	G1520	Jhn20:24.03		
 Jhn20:24	Jhn20:24.t9	word	of	G1537	Jhn20:24.04		
-Jhn20:24	Jhn20:24.t10	word	the	G3588			Jhn20:24.05+Jhn20:24.07+Jhn20:24.16
+Jhn20:24	Jhn20:24.t10	word	the	G3588	Jhn20:24.05		
 Jhn20:24	Jhn20:24.t11	word	Twelve,	G1427	Jhn20:24.06		
 Jhn20:24	Jhn20:24.t12	word	was	G1510	Jhn20:24.11		
 Jhn20:24	Jhn20:24.t13	word	not	G3756	Jhn20:24.10		
@@ -567,7 +567,7 @@ Jhn20:24	Jhn20:24.t17	word	when	G3753	Jhn20:24.14
 Jhn20:24	Jhn20:24.t18	word	Jesus	G2424	Jhn20:24.17		
 Jhn20:24	Jhn20:24.t19	word	came.	G2064	Jhn20:24.15		
 Jhn20:25	Jhn20:25.t1	word	So	G3767	Jhn20:25.02		
-Jhn20:25	Jhn20:25.t2	word	the	G3588			Jhn20:25.04+Jhn20:25.08+Jhn20:25.10+Jhn20:25.18+Jhn20:25.21+Jhn20:25.23+Jhn20:25.27+Jhn20:25.31+Jhn20:25.33+Jhn20:25.38+Jhn20:25.41
+Jhn20:25	Jhn20:25.t2	word	the	G3588	Jhn20:25.04		
 Jhn20:25	Jhn20:25.t3	word	other	G243	Jhn20:25.05		
 Jhn20:25	Jhn20:25.t4	word	disciples	G3101	Jhn20:25.06		
 Jhn20:25	Jhn20:25.t5	word	told	G2036	Jhn20:25.12		
@@ -575,7 +575,7 @@ Jhn20:25	Jhn20:25.t6	word	him,	G846	Jhn20:25.03
 Jhn20:25	Jhn20:25.t7	word	“We	G3708	Jhn20:25.07		
 Jhn20:25	Jhn20:25.t8	word	have	G3708	Jhn20:25.07		
 Jhn20:25	Jhn20:25.t9	word	seen	G3708	Jhn20:25.07		
-Jhn20:25	Jhn20:25.t10	word	the	G3588			Jhn20:25.04+Jhn20:25.08+Jhn20:25.10+Jhn20:25.18+Jhn20:25.21+Jhn20:25.23+Jhn20:25.27+Jhn20:25.31+Jhn20:25.33+Jhn20:25.38+Jhn20:25.41
+Jhn20:25	Jhn20:25.t10	word	the	G3588	Jhn20:25.08		
 Jhn20:25	Jhn20:25.t11	word	Lord!”	G2962	Jhn20:25.09		
 Jhn20:25	Jhn20:25.t12	Paragraph Start					
 Jhn20:25	Jhn20:25.t13	word	But	G1161	Jhn20:25.11		
@@ -584,7 +584,7 @@ Jhn20:25	Jhn20:25.t15	word	replied,	G2036	Jhn20:25.12
 Jhn20:25	Jhn20:25.t16	word	“Unless	G1437	Jhn20:25.15		
 Jhn20:25	Jhn20:25.t17	word	I	G3708	Jhn20:25.16		
 Jhn20:25	Jhn20:25.t18	word	see	G3708	Jhn20:25.16		
-Jhn20:25	Jhn20:25.t19	word	the	G3588			Jhn20:25.04+Jhn20:25.08+Jhn20:25.10+Jhn20:25.18+Jhn20:25.21+Jhn20:25.23+Jhn20:25.27+Jhn20:25.31+Jhn20:25.33+Jhn20:25.38+Jhn20:25.41
+Jhn20:25	Jhn20:25.t19	word	the	G3588	Jhn20:25.23		
 Jhn20:25	Jhn20:25.t20	word	nail	G2247	Jhn20:25.24		
 Jhn20:25	Jhn20:25.t21	word	marks	G5179	Jhn20:25.32		
 Jhn20:25	Jhn20:25.t22	word	in	G1722	Jhn20:25.17		
@@ -595,7 +595,7 @@ Jhn20:25	Jhn20:25.t26	word	put	G906	Jhn20:25.26
 Jhn20:25	Jhn20:25.t27	word	my	G1473	Jhn20:25.37		
 Jhn20:25	Jhn20:25.t28	word	finger	G1147	Jhn20:25.28		
 Jhn20:25	Jhn20:25.t29	word	[where]	G1519	None		
-Jhn20:25	Jhn20:25.t30	word	the	G3588			Jhn20:25.04+Jhn20:25.08+Jhn20:25.10+Jhn20:25.18+Jhn20:25.21+Jhn20:25.23+Jhn20:25.27+Jhn20:25.31+Jhn20:25.33+Jhn20:25.38+Jhn20:25.41
+Jhn20:25	Jhn20:25.t30	word	the	G3588	Jhn20:25.33		
 Jhn20:25	Jhn20:25.t31	word	nails	G2247	Jhn20:25.34		
 Jhn20:25	Jhn20:25.t32	word	[have	G2247	None		
 Jhn20:25	Jhn20:25.t33	word	been],	G2247	None		
@@ -621,7 +621,7 @@ Jhn20:26	Jhn20:26.t8	word	once	G3825	Jhn20:26.05
 Jhn20:26	Jhn20:26.t9	word	again	G3825	Jhn20:26.05		
 Jhn20:26	Jhn20:26.t10	word	inside	G2080	Jhn20:26.07		
 Jhn20:26	Jhn20:26.t11	word	[with]	G3588	None		
-Jhn20:26	Jhn20:26.t12	word	the	G3588			Jhn20:26.08+Jhn20:26.16+Jhn20:26.18+Jhn20:26.24
+Jhn20:26	Jhn20:26.t12	word	the	G3588	Jhn20:26.18		
 Jhn20:26	Jhn20:26.t13	word	doors	G2374	Jhn20:26.19		
 Jhn20:26	Jhn20:26.t14	word	locked,	G2808	Jhn20:26.20		
 Jhn20:26	Jhn20:26.t15	word	and	G2532	Jhn20:26.11		
@@ -741,9 +741,9 @@ Jhn20:31	Jhn20:31.t10	Footnotes	Or <i>may continue to believe</i>
 Jhn20:31	Jhn20:31.t11	word	that	G3754	Jhn20:31.06		
 Jhn20:31	Jhn20:31.t12	word	Jesus	G2424	Jhn20:31.08		
 Jhn20:31	Jhn20:31.t13	word	is	G1510	Jhn20:31.09		
-Jhn20:31	Jhn20:31.t14	word	the	G3588			Jhn20:31.07+Jhn20:31.10+Jhn20:31.12+Jhn20:31.14+Jhn20:31.22
+Jhn20:31	Jhn20:31.t14	word	the	G3588	Jhn20:31.10		
 Jhn20:31	Jhn20:31.t15	word	Christ,	G5547	Jhn20:31.11		
-Jhn20:31	Jhn20:31.t16	word	the	G3588			Jhn20:31.07+Jhn20:31.10+Jhn20:31.12+Jhn20:31.14+Jhn20:31.22
+Jhn20:31	Jhn20:31.t16	word	the	G3588	Jhn20:31.12		
 Jhn20:31	Jhn20:31.t17	word	Son	G5207	Jhn20:31.13		
 Jhn20:31	Jhn20:31.t18	word	of	G2316	Jhn20:31.15		
 Jhn20:31	Jhn20:31.t19	word	God,	G2316	Jhn20:31.15		

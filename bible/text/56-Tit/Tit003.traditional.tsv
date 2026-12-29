@@ -68,7 +68,7 @@ Tit3:3	Tit3:3.t31	word	another.	G240	Tit3:3.21
 Tit3:4	Tit3:4.t1	Paragraph Start					
 Tit3:4	Tit3:4.t2	word	But	G1161	Tit3:4.02		
 Tit3:4	Tit3:4.t3	word	when	G3753	Tit3:4.01		
-Tit3:4	Tit3:4.t4	word	the	G3588			Tit3:4.03+Tit3:4.06+Tit3:4.09
+Tit3:4	Tit3:4.t4	word	the	G3588	Tit3:4.03		
 Tit3:4	Tit3:4.t5	word	kindness	G5544	Tit3:4.04		
 Tit3:4	Tit3:4.t6	word	of	G3588	Tit3:4.07		
 Tit3:4	Tit3:4.t7	word	God	G2316	Tit3:4.12		
@@ -177,7 +177,7 @@ Tit3:8	Tit3:8.t32	word	excellent	G2570	Tit3:8.22
 Tit3:8	Tit3:8.t33	word	and	G2532	Tit3:8.23		
 Tit3:8	Tit3:8.t34	word	profitable	G5624	Tit3:8.24		
 Tit3:8	Tit3:8.t35	word	for	G3588	Tit3:8.02		
-Tit3:8	Tit3:8.t36	word	the	G3588			Tit3:8.02+Tit3:8.15+Tit3:8.17+Tit3:8.21+Tit3:8.25
+Tit3:8	Tit3:8.t36	word	the	G3588	Tit3:8.25		
 Tit3:8	Tit3:8.t37	word	people.	G444	Tit3:8.26		
 Tit3:9	Tit3:9.t1	Heading	Avoid Divisions				
 Tit3:9	Tit3:9.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../romans/16.htm#17|>Romans 16:17–20</a>)</span>				
@@ -257,7 +257,7 @@ Tit3:13	Tit3:13.t3	word	best	G4709	Tit3:13.06
 Tit3:13	Tit3:13.t4	word	to	G4311	Tit3:13.10		
 Tit3:13	Tit3:13.t5	word	equip	G4311	Tit3:13.07		
 Tit3:13	Tit3:13.t6	word	Zenas	G2211	Tit3:13.01		
-Tit3:13	Tit3:13.t7	word	the	G3588			Tit3:13.02
+Tit3:13	Tit3:13.t7	word	the	G3588	Tit3:13.02		
 Tit3:13	Tit3:13.t8	word	lawyer	G3544	Tit3:13.03		
 Tit3:13	Tit3:13.t9	word	and	G2532	Tit3:13.04		
 Tit3:13	Tit3:13.t10	word	Apollos,	G625	Tit3:13.05		

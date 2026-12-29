@@ -24,7 +24,7 @@ Heb11:1	Heb11:1.t22	word	see.	G991	Heb11:1.09
 Heb11:2	Heb11:2.t1	word	This	G3778	Heb11:2.02		
 Heb11:2	Heb11:2.t2	word	is	G3778	Heb11:2.02		
 Heb11:2	Heb11:2.t3	word	why	G3778	Heb11:2.02		
-Heb11:2	Heb11:2.t4	word	the	G3588			Heb11:2.05
+Heb11:2	Heb11:2.t4	word	the	G3588	Heb11:2.05		
 Heb11:2	Heb11:2.t5	word	ancients	G4245	Heb11:2.06		
 Heb11:2	Heb11:2.t6	word	were	G3140	Heb11:2.04		
 Heb11:2	Heb11:2.t7	word	commended.	G3140	Heb11:2.04		
@@ -34,7 +34,7 @@ Heb11:3	Heb11:3.t3	word	faith	G4102	Heb11:3.01
 Heb11:3	Heb11:3.t4	word	we	G3539	Heb11:3.02		
 Heb11:3	Heb11:3.t5	word	understand	G3539	Heb11:3.02		
 Heb11:3	Heb11:3.t6	word	that	G3539	Heb11:3.02		
-Heb11:3	Heb11:3.t7	word	the	G3588			Heb11:3.04+Heb11:3.09+Heb11:3.13
+Heb11:3	Heb11:3.t7	word	the	G3588	Heb11:3.04		
 Heb11:3	Heb11:3.t8	word	universe	G165	Heb11:3.05		
 Heb11:3	Heb11:3.t9	word	was	G2675	Heb11:3.03		
 Heb11:3	Heb11:3.t10	word	formed	G2675	Heb11:3.03		
@@ -187,7 +187,7 @@ Heb11:7	Heb11:7.t22	word	By	G1223	Heb11:7.16
 Heb11:7	Heb11:7.t23	word	[faith]	G3739	None		
 Heb11:7	Heb11:7.t24	word	he	G2632	Heb11:7.18		
 Heb11:7	Heb11:7.t25	word	condemned	G2632	Heb11:7.18		
-Heb11:7	Heb11:7.t26	word	the	G3588			Heb11:7.05+Heb11:7.13+Heb11:7.19+Heb11:7.22
+Heb11:7	Heb11:7.t26	word	the	G3588	Heb11:7.19		
 Heb11:7	Heb11:7.t27	word	world	G2889	Heb11:7.20		
 Heb11:7	Heb11:7.t28	word	and	G2532	Heb11:7.21		
 Heb11:7	Heb11:7.t29	word	became	G1096	Heb11:7.26		
@@ -233,7 +233,7 @@ Heb11:9	Heb11:9.t2	word	faith	G4102	Heb11:9.01
 Heb11:9	Heb11:9.t3	word	he	G3939	Heb11:9.02		
 Heb11:9	Heb11:9.t4	word	dwelt	G3939	Heb11:9.02		
 Heb11:9	Heb11:9.t5	word	in	G1519	Heb11:9.03		
-Heb11:9	Heb11:9.t6	word	the	G3588			Heb11:9.04+Heb11:9.06+Heb11:9.17+Heb11:9.19+Heb11:9.21
+Heb11:9	Heb11:9.t6	word	the	G3588	Heb11:9.06		
 Heb11:9	Heb11:9.t7	word	promised	G1860	Heb11:9.07		
 Heb11:9	Heb11:9.t8	word	land	G1093	Heb11:9.05		
 Heb11:9	Heb11:9.t9	word	as	G5613	Heb11:9.08		
@@ -258,7 +258,7 @@ Heb11:9	Heb11:9.t27	word	heirs	G4789	Heb11:9.18
 Heb11:9	Heb11:9.t28	word	with	G4789	Heb11:9.18		
 Heb11:9	Heb11:9.t29	word	him	G4789	Heb11:9.18		
 Heb11:9	Heb11:9.t30	word	of	G3588	Heb11:9.19		
-Heb11:9	Heb11:9.t31	word	the	G3588			Heb11:9.04+Heb11:9.06+Heb11:9.17+Heb11:9.19+Heb11:9.21
+Heb11:9	Heb11:9.t31	word	the	G3588	Heb11:9.21		
 Heb11:9	Heb11:9.t32	word	same	G846	Heb11:9.22		
 Heb11:9	Heb11:9.t33	word	promise.	G1860	Heb11:9.20		
 Heb11:10	Heb11:10.t1	word	For	G1063	Heb11:10.02		
@@ -321,19 +321,19 @@ Heb11:12	Heb11:12.t13	word	descendants	G1080	Heb11:12.05
 Heb11:12	Heb11:12.t14	word	as	G2531	Heb11:12.08		
 Heb11:12	Heb11:12.t15	word	numerous	G4128	Heb11:12.15		
 Heb11:12	Heb11:12.t16	word	as	G3588	Heb11:12.09		
-Heb11:12	Heb11:12.t17	word	the	G3588			Heb11:12.10+Heb11:12.12+Heb11:12.14+Heb11:12.18+Heb11:12.20+Heb11:12.22+Heb11:12.24+Heb11:12.26
+Heb11:12	Heb11:12.t17	word	the	G3588	Heb11:12.10		
 Heb11:12	Heb11:12.t18	word	stars	G798	Heb11:12.11		
 Heb11:12	Heb11:12.t19	word	in	G3588	Heb11:12.15		
-Heb11:12	Heb11:12.t20	word	the	G3588			Heb11:12.10+Heb11:12.12+Heb11:12.14+Heb11:12.18+Heb11:12.20+Heb11:12.22+Heb11:12.24+Heb11:12.26
+Heb11:12	Heb11:12.t20	word	the	G3588	Heb11:12.12		
 Heb11:12	Heb11:12.t21	word	sky	G3772	Heb11:12.13		
 Heb11:12	Heb11:12.t22	word	and	G2532	Heb11:12.16		
 Heb11:12	Heb11:12.t23	word	as	G382	Heb11:12.17		
 Heb11:12	Heb11:12.t24	word	countless	G382	Heb11:12.27		
 Heb11:12	Heb11:12.t25	word	as	G5613	Heb11:12.17		
-Heb11:12	Heb11:12.t26	word	the	G3588			Heb11:12.10+Heb11:12.12+Heb11:12.14+Heb11:12.18+Heb11:12.20+Heb11:12.22+Heb11:12.24+Heb11:12.26
+Heb11:12	Heb11:12.t26	word	the	G3588	Heb11:12.18		
 Heb11:12	Heb11:12.t27	word	sand	G285	Heb11:12.19		
 Heb11:12	Heb11:12.t28	word	on	G3844	Heb11:12.21		
-Heb11:12	Heb11:12.t29	word	the	G3588			Heb11:12.10+Heb11:12.12+Heb11:12.14+Heb11:12.18+Heb11:12.20+Heb11:12.22+Heb11:12.24+Heb11:12.26
+Heb11:12	Heb11:12.t29	word	the	G3588	Heb11:12.22		
 Heb11:12	Heb11:12.t30	word	seashore.	G5491	Heb11:12.23		
 Heb11:13	Heb11:13.t1	Paragraph Start					
 Heb11:13	Heb11:13.t2	word	All	G3956	Heb11:13.05		
@@ -369,7 +369,7 @@ Heb11:13	Heb11:13.t31	word	strangers	G3581	Heb11:13.21
 Heb11:13	Heb11:13.t32	word	and	G2532	Heb11:13.16		
 Heb11:13	Heb11:13.t33	word	exiles	G3927	Heb11:13.23		
 Heb11:13	Heb11:13.t34	word	on	G1909	Heb11:13.25		
-Heb11:13	Heb11:13.t35	word	the	G3588			Heb11:13.08+Heb11:13.26
+Heb11:13	Heb11:13.t35	word	the	G3588	Heb11:13.26		
 Heb11:13	Heb11:13.t36	word	earth.	G1093	Heb11:13.27		
 Heb11:14	Heb11:14.t1	Paragraph Start					
 Heb11:14	Heb11:14.t2	word	Now	G1063	Heb11:14.02		
@@ -447,13 +447,13 @@ Heb11:17	Heb11:17.t9	word	offered	G4374	Heb11:17.02
 Heb11:17	Heb11:17.t10	word	up	G4374	Heb11:17.02		
 Heb11:17	Heb11:17.t11	word	Isaac	G2464	Heb11:17.05		
 Heb11:17	Heb11:17.t12	word	[on	G2464	Heb11:17.05		
-Heb11:17	Heb11:17.t13	word	the	G2464			Heb11:17.04+Heb11:17.08+Heb11:17.11+Heb11:17.12
+Heb11:17	Heb11:17.t13	word	the	G2464	Heb11:17.04		
 Heb11:17	Heb11:17.t14	word	altar].	G2464	Heb11:17.05		
 Heb11:17	Heb11:17.t15	word	He	G3588	Heb11:17.11		
 Heb11:17	Heb11:17.t16	word	who	G3588	Heb11:17.11		
 Heb11:17	Heb11:17.t17	word	had	G324	Heb11:17.14		
 Heb11:17	Heb11:17.t18	word	received	G324	Heb11:17.14		
-Heb11:17	Heb11:17.t19	word	the	G3588			Heb11:17.04+Heb11:17.08+Heb11:17.11+Heb11:17.12
+Heb11:17	Heb11:17.t19	word	the	G3588	Heb11:17.12		
 Heb11:17	Heb11:17.t20	word	promises	G1860	Heb11:17.13		
 Heb11:17	Heb11:17.t21	word	was	G4374	Heb11:17.10		
 Heb11:17	Heb11:17.t22	word	ready	G4374	Heb11:17.10		
@@ -531,7 +531,7 @@ Heb11:21	Heb11:21.t16	word	[as	G1909	None
 Heb11:21	Heb11:21.t17	word	he	G1909	Heb11:21.11		
 Heb11:21	Heb11:21.t18	word	leaned]	G1909	None		
 Heb11:21	Heb11:21.t19	word	on	G1909	Heb11:21.11		
-Heb11:21	Heb11:21.t20	word	the	G3588			Heb11:21.05+Heb11:21.12+Heb11:21.14
+Heb11:21	Heb11:21.t20	word	the	G3588	Heb11:21.12		
 Heb11:21	Heb11:21.t21	word	top	G206	Heb11:21.13		
 Heb11:21	Heb11:21.t22	word	of	G3588	Heb11:21.14		
 Heb11:21	Heb11:21.t23	word	his	G846	Heb11:21.16		
@@ -547,7 +547,7 @@ Heb11:22	Heb11:22.t8	word	was	G5053	Heb11:22.03
 Heb11:22	Heb11:22.t9	word	near,	G5053	Heb11:22.03		
 Heb11:22	Heb11:22.t10	word	spoke	G3421	Heb11:22.10		
 Heb11:22	Heb11:22.t11	word	about	G3421	Heb11:22.10		
-Heb11:22	Heb11:22.t12	word	the	G3588			Heb11:22.05+Heb11:22.07+Heb11:22.13
+Heb11:22	Heb11:22.t12	word	the	G3588	Heb11:22.05		
 Heb11:22	Heb11:22.t13	word	exodus	G1841	Heb11:22.06		
 Heb11:22	Heb11:22.t14	word	of	G3588	Heb11:22.07		
 Heb11:22	Heb11:22.t15	word	the	G3588			Heb11:22.05+Heb11:22.07+Heb11:22.13
@@ -587,7 +587,7 @@ Heb11:23	Heb11:23.t26	word	they	G5399	Heb11:23.17
 Heb11:23	Heb11:23.t27	word	were	G5399	Heb11:23.17		
 Heb11:23	Heb11:23.t28	word	unafraid	G5399	Heb11:23.17		
 Heb11:23	Heb11:23.t29	word	of	G3588	Heb11:23.18		
-Heb11:23	Heb11:23.t30	word	the	G3588			Heb11:23.07+Heb11:23.13+Heb11:23.18+Heb11:23.20
+Heb11:23	Heb11:23.t30	word	the	G3588	Heb11:23.20		
 Heb11:23	Heb11:23.t31	word	king’s	G935	Heb11:23.21		
 Heb11:23	Heb11:23.t32	word	edict.	G1297	Heb11:23.19		
 Heb11:24	Heb11:24.t1	Paragraph Start					
@@ -650,7 +650,7 @@ Heb11:27	Heb11:27.t5	word	left	G2641	Heb11:27.02
 Heb11:27	Heb11:27.t6	word	Egypt,	G125	Heb11:27.03		
 Heb11:27	Heb11:27.t7	word	not	G3361	Heb11:27.04		
 Heb11:27	Heb11:27.t8	word	fearing	G5399	Heb11:27.05		
-Heb11:27	Heb11:27.t9	word	the	G3588			Heb11:27.06+Heb11:27.08+Heb11:27.10
+Heb11:27	Heb11:27.t9	word	the	G3588	Heb11:27.08		
 Heb11:27	Heb11:27.t10	word	king’s	G935	Heb11:27.09		
 Heb11:27	Heb11:27.t11	word	anger;	G2372	Heb11:27.07		
 Heb11:27	Heb11:27.t12	word	he	G2594	Heb11:27.15		
@@ -666,19 +666,19 @@ Heb11:28	Heb11:28.t1	word	By	G4102	Heb11:28.01
 Heb11:28	Heb11:28.t2	word	faith	G4102	Heb11:28.01		
 Heb11:28	Heb11:28.t3	word	he	G4160	Heb11:28.02		
 Heb11:28	Heb11:28.t4	word	kept	G4160	Heb11:28.02		
-Heb11:28	Heb11:28.t5	word	the	G3588			Heb11:28.03+Heb11:28.06+Heb11:28.08+Heb11:28.12+Heb11:28.14
+Heb11:28	Heb11:28.t5	word	the	G3588	Heb11:28.03		
 Heb11:28	Heb11:28.t6	word	Passover	G3957	Heb11:28.04		
 Heb11:28	Heb11:28.t7	word	and	G2532	Heb11:28.05		
-Heb11:28	Heb11:28.t8	word	the	G3588			Heb11:28.03+Heb11:28.06+Heb11:28.08+Heb11:28.12+Heb11:28.14
+Heb11:28	Heb11:28.t8	word	the	G3588	Heb11:28.06		
 Heb11:28	Heb11:28.t9	word	sprinkling	G4378	Heb11:28.07		
 Heb11:28	Heb11:28.t10	word	of	G129	Heb11:28.09		
 Heb11:28	Heb11:28.t11	word	blood,	G129	Heb11:28.09		
 Heb11:28	Heb11:28.t12	word	so	G2443	Heb11:28.10		
 Heb11:28	Heb11:28.t13	word	that	G2443	Heb11:28.10		
-Heb11:28	Heb11:28.t14	word	the	G3588			Heb11:28.03+Heb11:28.06+Heb11:28.08+Heb11:28.12+Heb11:28.14
+Heb11:28	Heb11:28.t14	word	the	G3588	Heb11:28.12		
 Heb11:28	Heb11:28.t15	word	destroyer	G3645	Heb11:28.13		
 Heb11:28	Heb11:28.t16	word	[of]	G3588	None		
-Heb11:28	Heb11:28.t17	word	the	G3588			Heb11:28.03+Heb11:28.06+Heb11:28.08+Heb11:28.12+Heb11:28.14
+Heb11:28	Heb11:28.t17	word	the	G3588	Heb11:28.14		
 Heb11:28	Heb11:28.t18	word	firstborn	G4416	Heb11:28.15		
 Heb11:28	Heb11:28.t19	word	would	G2345	Heb11:28.16		
 Heb11:28	Heb11:28.t20	word	not	G2345	Heb11:28.16		
@@ -693,7 +693,7 @@ Heb11:29	Heb11:29.t4	word	[the	G1224	None
 Heb11:29	Heb11:29.t5	word	people]	G1224	None		
 Heb11:29	Heb11:29.t6	word	passed	G1224	Heb11:29.02		
 Heb11:29	Heb11:29.t7	word	through	G1224	Heb11:29.02		
-Heb11:29	Heb11:29.t8	word	the	G3588			Heb11:29.03+Heb11:29.13
+Heb11:29	Heb11:29.t8	word	the	G3588	Heb11:29.03		
 Heb11:29	Heb11:29.t9	word	Red	G2063	Heb11:29.04		
 Heb11:29	Heb11:29.t10	word	Sea	G2281	Heb11:29.05		
 Heb11:29	Heb11:29.t11	word	as	G5613	Heb11:29.06		
@@ -702,7 +702,7 @@ Heb11:29	Heb11:29.t13	word	dry	G3584	Heb11:29.08
 Heb11:29	Heb11:29.t14	word	land;	G1093	Heb11:29.09		
 Heb11:29	Heb11:29.t15	word	[but	G3588	None		
 Heb11:29	Heb11:29.t16	word	when]	G3588	None		
-Heb11:29	Heb11:29.t17	word	the	G3588			Heb11:29.03+Heb11:29.13
+Heb11:29	Heb11:29.t17	word	the	G3588	Heb11:29.13		
 Heb11:29	Heb11:29.t18	word	Egyptians	G124	Heb11:29.14		
 Heb11:29	Heb11:29.t19	word	tried	G3984	Heb11:29.11		
 Heb11:29	Heb11:29.t20	word	to	G2983	Heb11:29.12		
@@ -716,7 +716,7 @@ Heb11:30	Heb11:30.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../joshua/2
 Heb11:30	Heb11:30.t3	Paragraph Start					
 Heb11:30	Heb11:30.t4	word	By	G4102	Heb11:30.01		
 Heb11:30	Heb11:30.t5	word	faith	G4102	Heb11:30.01		
-Heb11:30	Heb11:30.t6	word	the	G3588			Heb11:30.02
+Heb11:30	Heb11:30.t6	word	the	G3588	Heb11:30.02		
 Heb11:30	Heb11:30.t7	word	walls	G5038	Heb11:30.03		
 Heb11:30	Heb11:30.t8	word	of	G2410	Heb11:30.04		
 Heb11:30	Heb11:30.t9	word	Jericho	G2410	Heb11:30.04		
@@ -734,13 +734,13 @@ Heb11:30	Heb11:30.t20	word	days.	G2250	Heb11:30.09
 Heb11:31	Heb11:31.t1	Paragraph Start					
 Heb11:31	Heb11:31.t2	word	By	G4102	Heb11:31.01		
 Heb11:31	Heb11:31.t3	word	faith	G4102	Heb11:31.01		
-Heb11:31	Heb11:31.t4	word	the	G3588			Heb11:31.03+Heb11:31.07+Heb11:31.10
+Heb11:31	Heb11:31.t4	word	the	G3588	Heb11:31.03		
 Heb11:31	Heb11:31.t5	word	prostitute	G4204	Heb11:31.04		
 Heb11:31	Heb11:31.t6	word	Rahab,	G4460	Heb11:31.02		
 Heb11:31	Heb11:31.t7	word	because	G1209	Heb11:31.09		
 Heb11:31	Heb11:31.t8	word	she	G1209	Heb11:31.09		
 Heb11:31	Heb11:31.t9	word	welcomed	G1209	Heb11:31.09		
-Heb11:31	Heb11:31.t10	word	the	G3588			Heb11:31.03+Heb11:31.07+Heb11:31.10
+Heb11:31	Heb11:31.t10	word	the	G3588	Heb11:31.10		
 Heb11:31	Heb11:31.t11	word	spies	G2685	Heb11:31.11		
 Heb11:31	Heb11:31.t12	word	in	G3326	Heb11:31.12		
 Heb11:31	Heb11:31.t13	word	peace,	G1515	Heb11:31.13		
@@ -774,7 +774,7 @@ Heb11:32	Heb11:32.t19	word	Jephthah,	G2422	Heb11:32.18
 Heb11:32	Heb11:32.t20	word	David,	G1138	Heb11:32.19		
 Heb11:32	Heb11:32.t21	word	Samuel,	G4545	Heb11:32.22		
 Heb11:32	Heb11:32.t22	word	and	G2532	Heb11:32.23		
-Heb11:32	Heb11:32.t23	word	the	G3588			Heb11:32.09+Heb11:32.24
+Heb11:32	Heb11:32.t23	word	the	G3588	Heb11:32.24		
 Heb11:32	Heb11:32.t24	word	prophets,	G4396	Heb11:32.25		
 Heb11:33	Heb11:33.t1	word	who	G3739	Heb11:33.01		
 Heb11:33	Heb11:33.t2	word	through	G1223	Heb11:33.02		
@@ -885,7 +885,7 @@ Heb11:37	Heb11:37.t26	word	destitute,	G5302	Heb11:37.14
 Heb11:37	Heb11:37.t27	word	oppressed,	G2346	Heb11:37.15		
 Heb11:37	Heb11:37.t28	word	[and]	G2558	None		
 Heb11:37	Heb11:37.t29	word	mistreated.	G2558	Heb11:37.16		
-Heb11:38	Heb11:38.t1	word	The	G3588			Heb11:38.05+Heb11:38.15+Heb11:38.17
+Heb11:38	Heb11:38.t1	word	The	G3588	Heb11:38.05		
 Heb11:38	Heb11:38.t2	word	world	G2889	Heb11:38.06		
 Heb11:38	Heb11:38.t3	word	was	G1510	Heb11:38.03		
 Heb11:38	Heb11:38.t4	word	not	G3756	Heb11:38.02		
@@ -905,7 +905,7 @@ Heb11:38	Heb11:38.t17	word	caves	G4693	Heb11:38.13
 Heb11:38	Heb11:38.t18	word	and	G2532	Heb11:38.10		
 Heb11:38	Heb11:38.t19	word	holes	G3692	Heb11:38.16		
 Heb11:38	Heb11:38.t20	word	in	G3588	Heb11:38.13		
-Heb11:38	Heb11:38.t21	word	the	G3588			Heb11:38.05+Heb11:38.15+Heb11:38.17
+Heb11:38	Heb11:38.t21	word	the	G3588	Heb11:38.17		
 Heb11:38	Heb11:38.t22	word	ground.	G1093	Heb11:38.18		
 Heb11:39	Heb11:39.t1	Paragraph Start					
 Heb11:39	Heb11:39.t2	word	These	G3778	Heb11:39.02		

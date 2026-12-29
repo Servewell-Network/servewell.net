@@ -5,7 +5,7 @@ Mat18:1	Mat18:1.t3	Paragraph Start
 Mat18:1	Mat18:1.t4	word	At	G1722	Mat18:1.01		
 Mat18:1	Mat18:1.t5	word	that	G1565	Mat18:1.02		
 Mat18:1	Mat18:1.t6	word	time	G5610	Mat18:1.04		
-Mat18:1	Mat18:1.t7	word	the	G3588			Mat18:1.03+Mat18:1.06+Mat18:1.08+Mat18:1.16+Mat18:1.18
+Mat18:1	Mat18:1.t7	word	the	G3588	Mat18:1.06		
 Mat18:1	Mat18:1.t8	word	disciples	G3101	Mat18:1.07		
 Mat18:1	Mat18:1.t9	word	came	G4334	Mat18:1.05		
 Mat18:1	Mat18:1.t10	word	to	G2424	Mat18:1.09		
@@ -18,7 +18,7 @@ Mat18:1	Mat18:1.t16	word	is	G1510	Mat18:1.14
 Mat18:1	Mat18:1.t17	word	[the]	G3173	None		
 Mat18:1	Mat18:1.t18	word	greatest	G3173	Mat18:1.13		
 Mat18:1	Mat18:1.t19	word	in	G1722	Mat18:1.15		
-Mat18:1	Mat18:1.t20	word	the	G3588			Mat18:1.03+Mat18:1.06+Mat18:1.08+Mat18:1.16+Mat18:1.18
+Mat18:1	Mat18:1.t20	word	the	G3588	Mat18:1.16		
 Mat18:1	Mat18:1.t21	word	kingdom	G932	Mat18:1.17		
 Mat18:1	Mat18:1.t22	word	of	G3588	Mat18:1.18		
 Mat18:1	Mat18:1.t23	word	heaven?”	G3772	Mat18:1.19		
@@ -53,7 +53,7 @@ Mat18:3	Mat18:3.t18	word	you	G1525	Mat18:3.16
 Mat18:3	Mat18:3.t19	word	will	G1525	Mat18:3.16		
 Mat18:3	Mat18:3.t20	word	never	G1525	Mat18:3.16		
 Mat18:3	Mat18:3.t21	word	enter	G1525	Mat18:3.16		
-Mat18:3	Mat18:3.t22	word	the	G3588			Mat18:3.12+Mat18:3.18+Mat18:3.20
+Mat18:3	Mat18:3.t22	word	the	G3588	Mat18:3.18		
 Mat18:3	Mat18:3.t23	word	kingdom	G932	Mat18:3.19		
 Mat18:3	Mat18:3.t24	word	of	G3588	Mat18:3.18		
 Mat18:3	Mat18:3.t25	word	heaven.	G3772	Mat18:3.21		
@@ -66,10 +66,10 @@ Mat18:4	Mat18:4.t6	word	this	G3778	Mat18:4.08
 Mat18:4	Mat18:4.t7	word	little	G3813	Mat18:4.07		
 Mat18:4	Mat18:4.t8	word	child	G3813	Mat18:4.07		
 Mat18:4	Mat18:4.t9	word	is	G1510	Mat18:4.10		
-Mat18:4	Mat18:4.t10	word	the	G3588			Mat18:4.06+Mat18:4.11+Mat18:4.14+Mat18:4.16
+Mat18:4	Mat18:4.t10	word	the	G3588	Mat18:4.11		
 Mat18:4	Mat18:4.t11	word	greatest	G3173	Mat18:4.12		
 Mat18:4	Mat18:4.t12	word	in	G1722	Mat18:4.13		
-Mat18:4	Mat18:4.t13	word	the	G3588			Mat18:4.06+Mat18:4.11+Mat18:4.14+Mat18:4.16
+Mat18:4	Mat18:4.t13	word	the	G3588	Mat18:4.14		
 Mat18:4	Mat18:4.t14	word	kingdom	G932	Mat18:4.15		
 Mat18:4	Mat18:4.t15	word	of	G3588	Mat18:4.16		
 Mat18:4	Mat18:4.t16	word	heaven.	G3772	Mat18:4.17		
@@ -125,18 +125,18 @@ Mat18:6	Mat18:6.t35	word	to	G2670	Mat18:6.04
 Mat18:6	Mat18:6.t36	word	be	G2670	Mat18:6.24		
 Mat18:6	Mat18:6.t37	word	drowned	G2670	Mat18:6.24		
 Mat18:6	Mat18:6.t38	word	in	G1722	Mat18:6.25		
-Mat18:6	Mat18:6.t39	word	the	G3588			Mat18:6.06+Mat18:6.09+Mat18:6.20+Mat18:6.26+Mat18:6.28
+Mat18:6	Mat18:6.t39	word	the	G3588	Mat18:6.26		
 Mat18:6	Mat18:6.t40	word	depths	G3989	Mat18:6.27		
 Mat18:6	Mat18:6.t41	word	of	G3588	Mat18:6.28		
-Mat18:6	Mat18:6.t42	word	the	G3588			Mat18:6.06+Mat18:6.09+Mat18:6.20+Mat18:6.26+Mat18:6.28
+Mat18:6	Mat18:6.t42	word	the	G3588	Mat18:6.28		
 Mat18:6	Mat18:6.t43	word	sea.	G2281	Mat18:6.29		
 Mat18:7	Mat18:7.t1	Paragraph Start					
 Mat18:7	Mat18:7.t2	word	Woe	G3759	Mat18:7.01		
 Mat18:7	Mat18:7.t3	word	to	G3588	Mat18:7.02		
-Mat18:7	Mat18:7.t4	word	the	G3588			Mat18:7.02+Mat18:7.05+Mat18:7.11+Mat18:7.15+Mat18:7.20
+Mat18:7	Mat18:7.t4	word	the	G3588	Mat18:7.02		
 Mat18:7	Mat18:7.t5	word	world	G2889	Mat18:7.03		
 Mat18:7	Mat18:7.t6	word	for	G575	Mat18:7.04		
-Mat18:7	Mat18:7.t7	word	the	G3588			Mat18:7.02+Mat18:7.05+Mat18:7.11+Mat18:7.15+Mat18:7.20
+Mat18:7	Mat18:7.t7	word	the	G3588	Mat18:7.05		
 Mat18:7	Mat18:7.t8	word	causes	G4625	Mat18:7.06		
 Mat18:7	Mat18:7.t9	word	of	G4625	Mat18:7.06		
 Mat18:7	Mat18:7.t10	word	sin.	G4625	Mat18:7.06		
@@ -148,7 +148,7 @@ Mat18:7	Mat18:7.t15	word	come,	G2064	Mat18:7.10
 Mat18:7	Mat18:7.t16	word	but	G4133	Mat18:7.13		
 Mat18:7	Mat18:7.t17	word	woe	G3759	Mat18:7.14		
 Mat18:7	Mat18:7.t18	word	to	G3588	Mat18:7.10		
-Mat18:7	Mat18:7.t19	word	the	G3588			Mat18:7.02+Mat18:7.05+Mat18:7.11+Mat18:7.15+Mat18:7.20
+Mat18:7	Mat18:7.t19	word	the	G3588	Mat18:7.15		
 Mat18:7	Mat18:7.t20	word	man	G444	Mat18:7.16		
 Mat18:7	Mat18:7.t21	word	through	G1223	Mat18:7.18		
 Mat18:7	Mat18:7.t22	word	whom	G3739	Mat18:7.19		
@@ -195,7 +195,7 @@ Mat18:8	Mat18:8.t38	word	[and]	G906	None
 Mat18:8	Mat18:8.t39	word	be	G906	Mat18:8.35		
 Mat18:8	Mat18:8.t40	word	thrown	G906	Mat18:8.35		
 Mat18:8	Mat18:8.t41	word	into	G1519	Mat18:8.36		
-Mat18:8	Mat18:8.t42	word	the	G3588			Mat18:8.03+Mat18:8.07+Mat18:8.23+Mat18:8.37+Mat18:8.39
+Mat18:8	Mat18:8.t42	word	the	G3588	Mat18:8.39		
 Mat18:8	Mat18:8.t43	word	eternal	G166	Mat18:8.40		
 Mat18:8	Mat18:8.t44	word	fire.	G4442	Mat18:8.38		
 Mat18:9	Mat18:9.t1	word	And	G2532	Mat18:9.01		
@@ -233,7 +233,7 @@ Mat18:9	Mat18:9.t32	word	[and]	G906	None
 Mat18:9	Mat18:9.t33	word	be	G906	Mat18:9.26		
 Mat18:9	Mat18:9.t34	word	thrown	G906	Mat18:9.26		
 Mat18:9	Mat18:9.t35	word	into	G1519	Mat18:9.27		
-Mat18:9	Mat18:9.t36	word	the	G3588			Mat18:9.03+Mat18:9.19+Mat18:9.28+Mat18:9.30
+Mat18:9	Mat18:9.t36	word	the	G3588	Mat18:9.30		
 Mat18:9	Mat18:9.t37	word	fire	G4442	Mat18:9.31		
 Mat18:9	Mat18:9.t38	word	of	G3588	Mat18:9.30		
 Mat18:9	Mat18:9.t39	word	hell.	G1067	Mat18:9.29		
@@ -265,7 +265,7 @@ Mat18:10	Mat18:10.t24	word	in	G1722	Mat18:10.15
 Mat18:10	Mat18:10.t25	word	heaven	G3772	Mat18:10.16		
 Mat18:10	Mat18:10.t26	word	always	G1223	Mat18:10.17		
 Mat18:10	Mat18:10.t27	word	see	G991	Mat18:10.19		
-Mat18:10	Mat18:10.t28	word	the	G3588			Mat18:10.05+Mat18:10.12+Mat18:10.20+Mat18:10.22+Mat18:10.25
+Mat18:10	Mat18:10.t28	word	the	G3588	Mat18:10.20		
 Mat18:10	Mat18:10.t29	word	face	G4383	Mat18:10.21		
 Mat18:10	Mat18:10.t30	word	of	G3588	Mat18:10.22		
 Mat18:10	Mat18:10.t31	word	My	G1473	Mat18:10.24		
@@ -295,10 +295,10 @@ Mat18:12	Mat18:12.t19	word	will	G863	Mat18:12.16
 Mat18:12	Mat18:12.t20	word	he	G863	Mat18:12.16		
 Mat18:12	Mat18:12.t21	word	not	G863	Mat18:12.16		
 Mat18:12	Mat18:12.t22	word	leave	G863	Mat18:12.16		
-Mat18:12	Mat18:12.t23	word	the	G3588			Mat18:12.17+Mat18:12.21+Mat18:12.26
+Mat18:12	Mat18:12.t23	word	the	G3588	Mat18:12.17		
 Mat18:12	Mat18:12.t24	word	ninety-nine	G1768	Mat18:12.18		
 Mat18:12	Mat18:12.t25	word	on	G1909	Mat18:12.20		
-Mat18:12	Mat18:12.t26	word	the	G3588			Mat18:12.17+Mat18:12.21+Mat18:12.26
+Mat18:12	Mat18:12.t26	word	the	G3588	Mat18:12.21		
 Mat18:12	Mat18:12.t27	word	hills	G3735	Mat18:12.22		
 Mat18:12	Mat18:12.t28	word	and	G2532	Mat18:12.23		
 Mat18:12	Mat18:12.t29	word	go	G4198	Mat18:12.24		
@@ -306,7 +306,7 @@ Mat18:12	Mat18:12.t30	word	out	G4198	Mat18:12.24
 Mat18:12	Mat18:12.t31	word	to	G2212	Mat18:12.25		
 Mat18:12	Mat18:12.t32	word	search	G2212	Mat18:12.25		
 Mat18:12	Mat18:12.t33	word	for	G2212	Mat18:12.25		
-Mat18:12	Mat18:12.t34	word	the	G3588			Mat18:12.17+Mat18:12.21+Mat18:12.26
+Mat18:12	Mat18:12.t34	word	the	G3588	Mat18:12.26		
 Mat18:12	Mat18:12.t35	word	[one]	G3588	None		
 Mat18:12	Mat18:12.t36	word	that	G4105	Mat18:12.27		
 Mat18:12	Mat18:12.t37	word	is	G4105	Mat18:12.27		
@@ -329,7 +329,7 @@ Mat18:13	Mat18:13.t15	word	one	G846	Mat18:13.12
 Mat18:13	Mat18:13.t16	word	sheep]	G846	None		
 Mat18:13	Mat18:13.t17	word	than	G2228	Mat18:13.14		
 Mat18:13	Mat18:13.t18	word	over	G1909	Mat18:13.15		
-Mat18:13	Mat18:13.t19	word	the	G3588			Mat18:13.16+Mat18:13.19
+Mat18:13	Mat18:13.t19	word	the	G3588	Mat18:13.16		
 Mat18:13	Mat18:13.t20	word	ninety-nine	G1768	Mat18:13.17		
 Mat18:13	Mat18:13.t21	word	that	G4105	Mat18:13.21		
 Mat18:13	Mat18:13.t22	word	did	G4105	Mat18:13.21		
@@ -419,7 +419,7 @@ Mat18:17	Mat18:17.t7	word	them,	G846	Mat18:17.04
 Mat18:17	Mat18:17.t8	word	tell	G2036	Mat18:17.05		
 Mat18:17	Mat18:17.t9	word	[it]	G2036	None		
 Mat18:17	Mat18:17.t10	word	to	G3588	Mat18:17.06		
-Mat18:17	Mat18:17.t11	word	the	G3588			Mat18:17.06+Mat18:17.11+Mat18:17.17+Mat18:17.20
+Mat18:17	Mat18:17.t11	word	the	G3588	Mat18:17.06		
 Mat18:17	Mat18:17.t12	word	church.	G1577	Mat18:17.07		
 Mat18:17	Mat18:17.t13	word	And	G1161	Mat18:17.19		
 Mat18:17	Mat18:17.t14	word	if	G1437	Mat18:17.08		
@@ -429,7 +429,7 @@ Mat18:17	Mat18:17.t17	word	to	G3878	Mat18:17.13
 Mat18:17	Mat18:17.t18	word	listen	G3878	Mat18:17.13		
 Mat18:17	Mat18:17.t19	word	even	G2532	Mat18:17.10		
 Mat18:17	Mat18:17.t20	word	to	G3588	Mat18:17.11		
-Mat18:17	Mat18:17.t21	word	the	G3588			Mat18:17.06+Mat18:17.11+Mat18:17.17+Mat18:17.20
+Mat18:17	Mat18:17.t21	word	the	G3588	Mat18:17.11		
 Mat18:17	Mat18:17.t22	word	church,	G1577	Mat18:17.12		
 Mat18:17	Mat18:17.t23	word	regard	G1510	Mat18:17.14		
 Mat18:17	Mat18:17.t24	word	[him]	G1510	None		
@@ -482,7 +482,7 @@ Mat18:19	Mat18:19.t11	word	two	G1417	Mat18:19.07
 Mat18:19	Mat18:19.t12	word	of	G1537	Mat18:19.09		
 Mat18:19	Mat18:19.t13	word	you	G4771	Mat18:19.10		
 Mat18:19	Mat18:19.t14	word	on	G1909	Mat18:19.11		
-Mat18:19	Mat18:19.t15	word	the	G3588			Mat18:19.12+Mat18:19.23+Mat18:19.26
+Mat18:19	Mat18:19.t15	word	the	G3588	Mat18:19.12		
 Mat18:19	Mat18:19.t16	word	earth	G1093	Mat18:19.13		
 Mat18:19	Mat18:19.t17	word	agree	G4856	Mat18:19.08		
 Mat18:19	Mat18:19.t18	word	about	G4012	Mat18:19.14		
@@ -562,7 +562,7 @@ Mat18:23	Mat18:23.t1	Paragraph Start
 Mat18:23	Mat18:23.t2	word	Because	G1223	Mat18:23.01		
 Mat18:23	Mat18:23.t3	word	of	G1223	Mat18:23.01		
 Mat18:23	Mat18:23.t4	word	this,	G3778	Mat18:23.02		
-Mat18:23	Mat18:23.t5	word	the	G3588			Mat18:23.04+Mat18:23.06+Mat18:23.15
+Mat18:23	Mat18:23.t5	word	the	G3588	Mat18:23.04		
 Mat18:23	Mat18:23.t6	word	kingdom	G932	Mat18:23.05		
 Mat18:23	Mat18:23.t7	word	of	G3588	Mat18:23.06		
 Mat18:23	Mat18:23.t8	word	heaven	G3772	Mat18:23.07		
@@ -601,7 +601,7 @@ Mat18:25	Mat18:25.t4	word	was	G2192	Mat18:25.02
 Mat18:25	Mat18:25.t5	word	unable	G2192	Mat18:25.02		
 Mat18:25	Mat18:25.t6	word	to	G591	Mat18:25.05		
 Mat18:25	Mat18:25.t7	word	pay,	G591	Mat18:25.05		
-Mat18:25	Mat18:25.t8	word	the	G3588			Mat18:25.08+Mat18:25.13+Mat18:25.17
+Mat18:25	Mat18:25.t8	word	the	G3588	Mat18:25.08		
 Mat18:25	Mat18:25.t9	word	master	G2962	Mat18:25.09		
 Mat18:25	Mat18:25.t10	word	ordered	G2753	Mat18:25.06		
 Mat18:25	Mat18:25.t11	word	that	G2753	Mat18:25.06		
@@ -624,7 +624,7 @@ Mat18:25	Mat18:25.t27	word	he	G2192	Mat18:25.04
 Mat18:25	Mat18:25.t28	word	owned.	G2192	Mat18:25.22		
 Mat18:26	Mat18:26.t1	Paragraph Start					
 Mat18:26	Mat18:26.t2	word	Then	G3767	Mat18:26.02		
-Mat18:26	Mat18:26.t3	word	the	G3588			Mat18:26.03
+Mat18:26	Mat18:26.t3	word	the	G3588	Mat18:26.03		
 Mat18:26	Mat18:26.t4	word	servant	G1401	Mat18:26.04		
 Mat18:26	Mat18:26.t5	word	fell	G4098	Mat18:26.01		
 Mat18:26	Mat18:26.t6	word	on	G4352	Mat18:26.05		
@@ -759,7 +759,7 @@ Mat18:31	Mat18:31.t23	word	their	G1438	Mat18:31.15
 Mat18:31	Mat18:31.t24	word	master.	G2962	Mat18:31.14		
 Mat18:32	Mat18:32.t1	Paragraph Start					
 Mat18:32	Mat18:32.t2	word	Then	G5119	Mat18:32.01		
-Mat18:32	Mat18:32.t3	word	the	G3588			Mat18:32.04+Mat18:32.12
+Mat18:32	Mat18:32.t3	word	the	G3588	Mat18:32.04		
 Mat18:32	Mat18:32.t4	word	master	G2962	Mat18:32.05		
 Mat18:32	Mat18:32.t5	word	summoned	G4341	Mat18:32.02		
 Mat18:32	Mat18:32.t6	word	him	G846	Mat18:32.03		
@@ -800,7 +800,7 @@ Mat18:34	Mat18:34.t5	word	turned	G3860	Mat18:34.06
 Mat18:34	Mat18:34.t6	word	him	G3860	Mat18:34.06		
 Mat18:34	Mat18:34.t7	word	over	G3860	Mat18:34.06		
 Mat18:34	Mat18:34.t8	word	to	G3588	Mat18:34.08		
-Mat18:34	Mat18:34.t9	word	the	G3588			Mat18:34.03+Mat18:34.08+Mat18:34.14
+Mat18:34	Mat18:34.t9	word	the	G3588	Mat18:34.08		
 Mat18:34	Mat18:34.t10	word	jailers	G930	Mat18:34.09		
 Mat18:34	Mat18:34.t11	word	to	G930	Mat18:34.09		
 Mat18:34	Mat18:34.t12	word	be	G930	Mat18:34.09		

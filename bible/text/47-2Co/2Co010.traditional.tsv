@@ -103,7 +103,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co10:5	2Co10:5.t7	word	set	G1869	2Co10:5.04		
 2Co10:5	2Co10:5.t8	word	up	G1869	2Co10:5.04		
 2Co10:5	2Co10:5.t9	word	against	G2596	2Co10:5.05		
-2Co10:5	2Co10:5.t10	word	the	G3588			2Co10:5.06+2Co10:5.08+2Co10:5.15+2Co10:5.17
+2Co10:5	2Co10:5.t10	word	the	G3588	2Co10:5.06		
 2Co10:5	2Co10:5.t11	word	knowledge	G1108	2Co10:5.07		
 2Co10:5	2Co10:5.t12	word	of	G2316	2Co10:5.09		
 2Co10:5	2Co10:5.t13	word	God;	G2316	2Co10:5.09		
@@ -176,9 +176,9 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co10:8	2Co10:8.t6	word	somewhat	G5100	2Co10:8.06		
 2Co10:8	2Co10:8.t7	word	excessively	G4053	2Co10:8.05		
 2Co10:8	2Co10:8.t8	word	about	G4012	2Co10:8.08		
-2Co10:8	2Co10:8.t9	word	the	G3588			2Co10:8.09+2Co10:8.14
+2Co10:8	2Co10:8.t9	word	the	G3588	2Co10:8.09		
 2Co10:8	2Co10:8.t10	word	authority	G1849	2Co10:8.10		
-2Co10:8	2Co10:8.t11	word	the	G3588			2Co10:8.09+2Co10:8.14
+2Co10:8	2Co10:8.t11	word	the	G3588	2Co10:8.14		
 2Co10:8	2Co10:8.t12	word	Lord	G2962	2Co10:8.15		
 2Co10:8	2Co10:8.t13	word	gave	G1325	2Co10:8.13		
 2Co10:8	2Co10:8.t14	word	us	G1473	2Co10:8.16		
@@ -296,7 +296,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co10:13	2Co10:13.t9	word	but	G235	2Co10:13.08		
 2Co10:13	2Co10:13.t10	word	only	G235	2Co10:13.08		
 2Co10:13	2Co10:13.t11	word	within	G2596	2Co10:13.09		
-2Co10:13	2Co10:13.t12	word	the	G3588			2Co10:13.05+2Co10:13.10+2Co10:13.12+2Co10:13.17
+2Co10:13	2Co10:13.t12	word	the	G3588	2Co10:13.10		
 2Co10:13	2Co10:13.t13	word	field	G3358	2Co10:13.11		
 2Co10:13	2Co10:13.t14	word	of	G3358	2Co10:13.11		
 2Co10:13	2Co10:13.t15	word	influence	G3358	2Co10:13.11		
@@ -336,7 +336,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co10:14	2Co10:14.t21	word	reach	G5348	2Co10:14.14		
 2Co10:14	2Co10:14.t22	word	you	G4771	2Co10:14.13		
 2Co10:14	2Co10:14.t23	word	with	G1722	2Co10:14.15		
-2Co10:14	2Co10:14.t24	word	the	G3588			2Co10:14.16+2Co10:14.18
+2Co10:14	2Co10:14.t24	word	the	G3588	2Co10:14.16		
 2Co10:14	2Co10:14.t25	word	gospel	G2098	2Co10:14.17		
 2Co10:14	2Co10:14.t26	word	of	G5547	2Co10:14.19		
 2Co10:14	2Co10:14.t27	word	Christ.	G5547	2Co10:14.19		
@@ -380,7 +380,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co10:16	2Co10:16.t6	word	the	G2097			2Co10:16.02+2Co10:16.11
 2Co10:16	2Co10:16.t7	word	gospel	G2097	2Co10:16.05		
 2Co10:16	2Co10:16.t8	word	[in	G3588	None		
-2Co10:16	2Co10:16.t9	word	the	G3588			2Co10:16.02+2Co10:16.11
+2Co10:16	2Co10:16.t9	word	the	G3588	2Co10:16.02		
 2Co10:16	2Co10:16.t10	word	regions]	G3588	None		
 2Co10:16	2Co10:16.t11	word	beyond	G5238	2Co10:16.03		
 2Co10:16	2Co10:16.t12	word	you.	G4771	2Co10:16.04		
@@ -391,7 +391,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co10:16	2Co10:16.t17	word	be	G2744	2Co10:16.13		
 2Co10:16	2Co10:16.t18	word	boasting	G2744	2Co10:16.13		
 2Co10:16	2Co10:16.t19	word	in	G1722	2Co10:16.07		
-2Co10:16	2Co10:16.t20	word	the	G3588			2Co10:16.02+2Co10:16.11
+2Co10:16	2Co10:16.t20	word	the	G3588	2Co10:16.11		
 2Co10:16	2Co10:16.t21	word	[work]	G3588	None		
 2Co10:16	2Co10:16.t22	word	already	G2092	2Co10:16.12		
 2Co10:16	2Co10:16.t23	word	done	G2092	2Co10:16.12		
@@ -426,6 +426,6 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co10:18	2Co10:18.t14	word	the	G3739			2Co10:18.03+2Co10:18.11
 2Co10:18	2Co10:18.t15	word	one	G3739	2Co10:18.10		
 2Co10:18	2Co10:18.t16	word	whom	G3739	2Co10:18.10		
-2Co10:18	2Co10:18.t17	word	the	G3588			2Co10:18.03+2Co10:18.11
+2Co10:18	2Co10:18.t17	word	the	G3588	2Co10:18.11		
 2Co10:18	2Co10:18.t18	word	Lord	G2962	2Co10:18.12		
 2Co10:18	2Co10:18.t19	word	commends.	G4921	2Co10:18.13		

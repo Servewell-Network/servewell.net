@@ -6,7 +6,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn3:1	1Jn3:1.t5	word	manner	G4217	1Jn3:1.02		
 1Jn3:1	1Jn3:1.t6	word	of	G4217	1Jn3:1.02		
 1Jn3:1	1Jn3:1.t7	word	love	G26	1Jn3:1.03		
-1Jn3:1	1Jn3:1.t8	word	the	G3588			1Jn3:1.06+1Jn3:1.16
+1Jn3:1	1Jn3:1.t8	word	the	G3588	1Jn3:1.06		
 1Jn3:1	1Jn3:1.t9	word	Father	G3962	1Jn3:1.07		
 1Jn3:1	1Jn3:1.t10	word	has	G1325	1Jn3:1.04		
 1Jn3:1	1Jn3:1.t11	word	given	G1325	1Jn3:1.04		
@@ -28,7 +28,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn3:1	1Jn3:1.t27	word	are!	G1510	1Jn3:1.13		
 1Jn3:1	1Jn3:1.t28	word	The	G1223			1Jn3:1.06+1Jn3:1.16
 1Jn3:1	1Jn3:1.t29	word	reason	G1223	1Jn3:1.14		
-1Jn3:1	1Jn3:1.t30	word	the	G3588			1Jn3:1.06+1Jn3:1.16
+1Jn3:1	1Jn3:1.t30	word	the	G3588	1Jn3:1.16		
 1Jn3:1	1Jn3:1.t31	word	world	G2889	1Jn3:1.17		
 1Jn3:1	1Jn3:1.t32	word	does	G1097	1Jn3:1.19		
 1Jn3:1	1Jn3:1.t33	word	not	G1097	1Jn3:1.19		
@@ -155,7 +155,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn3:7	1Jn3:7.t7	word	one	G3367	1Jn3:7.02		
 1Jn3:7	1Jn3:7.t8	word	deceive	G4105	1Jn3:7.03		
 1Jn3:7	1Jn3:7.t9	word	you:	G4771	1Jn3:7.04		
-1Jn3:7	1Jn3:7.t10	word	The	G3588			1Jn3:7.05+1Jn3:7.07
+1Jn3:7	1Jn3:7.t10	word	The	G3588	1Jn3:7.05		
 1Jn3:7	1Jn3:7.t11	word	[one	G3588	None		
 1Jn3:7	1Jn3:7.t12	word	who]	G3588	None		
 1Jn3:7	1Jn3:7.t13	word	practices	G4160	1Jn3:7.06		
@@ -168,17 +168,17 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn3:7	1Jn3:7.t20	word	is	G1510	1Jn3:7.14		
 1Jn3:7	1Jn3:7.t21	word	righteous.	G1342	1Jn3:7.13		
 1Jn3:7	1Jn3:7.t22	Footnotes	Literally <i>He is righteous</i>				
-1Jn3:8	1Jn3:8.t1	word	The	G3588			1Jn3:8.01+1Jn3:8.03+1Jn3:8.06+1Jn3:8.12+1Jn3:8.18+1Jn3:8.20+1Jn3:8.24+1Jn3:8.26
+1Jn3:8	1Jn3:8.t1	word	The	G3588	1Jn3:8.01		
 1Jn3:8	1Jn3:8.t2	word	[one	G3588	None		
 1Jn3:8	1Jn3:8.t3	word	who]	G3588	None		
 1Jn3:8	1Jn3:8.t4	word	practices	G4160	1Jn3:8.02		
 1Jn3:8	1Jn3:8.t5	word	sin	G266	1Jn3:8.04		
 1Jn3:8	1Jn3:8.t6	word	is	G1510	1Jn3:8.08		
 1Jn3:8	1Jn3:8.t7	word	of	G1537	1Jn3:8.05		
-1Jn3:8	1Jn3:8.t8	word	the	G3588			1Jn3:8.01+1Jn3:8.03+1Jn3:8.06+1Jn3:8.12+1Jn3:8.18+1Jn3:8.20+1Jn3:8.24+1Jn3:8.26
+1Jn3:8	1Jn3:8.t8	word	the	G3588	1Jn3:8.06		
 1Jn3:8	1Jn3:8.t9	word	devil,	G1228	1Jn3:8.07		
 1Jn3:8	1Jn3:8.t10	word	because	G3754	1Jn3:8.09		
-1Jn3:8	1Jn3:8.t11	word	the	G3588			1Jn3:8.01+1Jn3:8.03+1Jn3:8.06+1Jn3:8.12+1Jn3:8.18+1Jn3:8.20+1Jn3:8.24+1Jn3:8.26
+1Jn3:8	1Jn3:8.t11	word	the	G3588	1Jn3:8.12		
 1Jn3:8	1Jn3:8.t12	word	devil	G1228	1Jn3:8.13		
 1Jn3:8	1Jn3:8.t13	word	has	G264	1Jn3:8.14		
 1Jn3:8	1Jn3:8.t14	word	been	G264	1Jn3:8.14		
@@ -190,7 +190,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn3:8	1Jn3:8.t20	word	This	G1519	1Jn3:8.15		
 1Jn3:8	1Jn3:8.t21	word	is	G1519	1Jn3:8.15		
 1Jn3:8	1Jn3:8.t22	word	why	G1519	1Jn3:8.15		
-1Jn3:8	1Jn3:8.t23	word	the	G3588			1Jn3:8.01+1Jn3:8.03+1Jn3:8.06+1Jn3:8.12+1Jn3:8.18+1Jn3:8.20+1Jn3:8.24+1Jn3:8.26
+1Jn3:8	1Jn3:8.t23	word	the	G3588	1Jn3:8.18		
 1Jn3:8	1Jn3:8.t24	word	Son	G5207	1Jn3:8.19		
 1Jn3:8	1Jn3:8.t25	word	of	G2316	1Jn3:8.21		
 1Jn3:8	1Jn3:8.t26	word	God	G2316	1Jn3:8.21		
@@ -198,10 +198,10 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn3:8	1Jn3:8.t28	word	revealed,	G5319	1Jn3:8.17		
 1Jn3:8	1Jn3:8.t29	word	to	G2443	1Jn3:8.22		
 1Jn3:8	1Jn3:8.t30	word	destroy	G3089	1Jn3:8.23		
-1Jn3:8	1Jn3:8.t31	word	the	G3588			1Jn3:8.01+1Jn3:8.03+1Jn3:8.06+1Jn3:8.12+1Jn3:8.18+1Jn3:8.20+1Jn3:8.24+1Jn3:8.26
+1Jn3:8	1Jn3:8.t31	word	the	G3588	1Jn3:8.24		
 1Jn3:8	1Jn3:8.t32	word	works	G2041	1Jn3:8.25		
 1Jn3:8	1Jn3:8.t33	word	of	G3588	1Jn3:8.26		
-1Jn3:8	1Jn3:8.t34	word	the	G3588			1Jn3:8.01+1Jn3:8.03+1Jn3:8.06+1Jn3:8.12+1Jn3:8.18+1Jn3:8.20+1Jn3:8.24+1Jn3:8.26
+1Jn3:8	1Jn3:8.t34	word	the	G3588	1Jn3:8.26		
 1Jn3:8	1Jn3:8.t35	word	devil.	G1228	1Jn3:8.27		
 1Jn3:9	1Jn3:9.t1	Paragraph Start					
 1Jn3:9	1Jn3:9.t2	word	Anyone	G3956	1Jn3:9.01		
@@ -232,17 +232,17 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn3:9	1Jn3:9.t27	word	God.	G2316	1Jn3:9.23		
 1Jn3:10	1Jn3:10.t1	word	By	G1722	1Jn3:10.01		
 1Jn3:10	1Jn3:10.t2	word	this	G3778	1Jn3:10.02		
-1Jn3:10	1Jn3:10.t3	word	the	G3588			1Jn3:10.05+1Jn3:10.07+1Jn3:10.10+1Jn3:10.12+1Jn3:10.15+1Jn3:10.22+1Jn3:10.25+1Jn3:10.28
+1Jn3:10	1Jn3:10.t3	word	the	G3588	1Jn3:10.05		
 1Jn3:10	1Jn3:10.t4	word	children	G5043	1Jn3:10.06		
 1Jn3:10	1Jn3:10.t5	word	of	G2316	1Jn3:10.08		
 1Jn3:10	1Jn3:10.t6	word	God	G2316	1Jn3:10.08		
 1Jn3:10	1Jn3:10.t7	word	are	G1510	1Jn3:10.04		
 1Jn3:10	1Jn3:10.t8	word	distinguished	G5318	1Jn3:10.03		
 1Jn3:10	1Jn3:10.t9	word	[from]	G3588	None		
-1Jn3:10	1Jn3:10.t10	word	the	G3588			1Jn3:10.05+1Jn3:10.07+1Jn3:10.10+1Jn3:10.12+1Jn3:10.15+1Jn3:10.22+1Jn3:10.25+1Jn3:10.28
+1Jn3:10	1Jn3:10.t10	word	the	G3588	1Jn3:10.10		
 1Jn3:10	1Jn3:10.t11	word	children	G5043	1Jn3:10.11		
 1Jn3:10	1Jn3:10.t12	word	of	G3588	1Jn3:10.12		
-1Jn3:10	1Jn3:10.t13	word	the	G3588			1Jn3:10.05+1Jn3:10.07+1Jn3:10.10+1Jn3:10.12+1Jn3:10.15+1Jn3:10.22+1Jn3:10.25+1Jn3:10.28
+1Jn3:10	1Jn3:10.t13	word	the	G3588	1Jn3:10.12		
 1Jn3:10	1Jn3:10.t14	word	devil:	G1228	1Jn3:10.13		
 1Jn3:10	1Jn3:10.t15	word	Anyone	G3956	1Jn3:10.14		
 1Jn3:10	1Jn3:10.t16	word	who	G3588	1Jn3:10.15		
@@ -268,7 +268,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn3:11	1Jn3:11.t3	Paragraph Start					
 1Jn3:11	1Jn3:11.t4	word	This	G3778	1Jn3:11.02		
 1Jn3:11	1Jn3:11.t5	word	is	G1510	1Jn3:11.03		
-1Jn3:11	1Jn3:11.t6	word	the	G3588			1Jn3:11.04
+1Jn3:11	1Jn3:11.t6	word	the	G3588	1Jn3:11.04		
 1Jn3:11	1Jn3:11.t7	word	message	G31	1Jn3:11.05		
 1Jn3:11	1Jn3:11.t8	word	you	G191	1Jn3:11.07		
 1Jn3:11	1Jn3:11.t9	word	have	G191	1Jn3:11.07		
@@ -289,7 +289,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn3:12	1Jn3:12.t6	word	[who]	G1510	None		
 1Jn3:12	1Jn3:12.t7	word	belonged	G1510	1Jn3:12.07		
 1Jn3:12	1Jn3:12.t8	word	to	G1510	1Jn3:12.07		
-1Jn3:12	1Jn3:12.t9	word	the	G3588			1Jn3:12.05+1Jn3:12.10+1Jn3:12.19+1Jn3:12.24+1Jn3:12.26
+1Jn3:12	1Jn3:12.t9	word	the	G3588	1Jn3:12.05		
 1Jn3:12	1Jn3:12.t10	word	evil	G4190	1Jn3:12.06		
 1Jn3:12	1Jn3:12.t11	word	[one]	G4190	None		
 1Jn3:12	1Jn3:12.t12	word	and	G2532	1Jn3:12.08		
@@ -322,7 +322,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn3:13	1Jn3:13.t5	word	surprised,	G2296	1Jn3:13.03		
 1Jn3:13	1Jn3:13.t6	word	brothers,	G80	1Jn3:13.04		
 1Jn3:13	1Jn3:13.t7	word	if	G1487	1Jn3:13.06		
-1Jn3:13	1Jn3:13.t8	word	the	G3588			1Jn3:13.09
+1Jn3:13	1Jn3:13.t8	word	the	G3588	1Jn3:13.09		
 1Jn3:13	1Jn3:13.t9	word	world	G2889	1Jn3:13.10		
 1Jn3:13	1Jn3:13.t10	word	hates	G3404	1Jn3:13.07		
 1Jn3:13	1Jn3:13.t11	word	you.	G4771	1Jn3:13.08		
@@ -415,7 +415,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn3:17	1Jn3:17.t16	word	him,	G846	1Jn3:17.20		
 1Jn3:17	1Jn3:17.t17	word	how	G4459	1Jn3:17.23		
 1Jn3:17	1Jn3:17.t18	word	{can}	G3588	None		
-1Jn3:17	1Jn3:17.t19	word	the	G3588			1Jn3:17.05+1Jn3:17.07+1Jn3:17.11+1Jn3:17.18+1Jn3:17.24+1Jn3:17.26
+1Jn3:17	1Jn3:17.t19	word	the	G3588	1Jn3:17.24		
 1Jn3:17	1Jn3:17.t20	word	love	G26	1Jn3:17.25		
 1Jn3:17	1Jn3:17.t21	word	of	G2316	1Jn3:17.27		
 1Jn3:17	1Jn3:17.t22	word	God	G2316	1Jn3:17.27		
@@ -448,7 +448,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn3:19	1Jn3:19.t8	word	we	G1510	1Jn3:19.09		
 1Jn3:19	1Jn3:19.t9	word	belong	G1510	1Jn3:19.09		
 1Jn3:19	1Jn3:19.t10	word	to	G1510	1Jn3:19.09		
-1Jn3:19	1Jn3:19.t11	word	the	G3588			1Jn3:19.07+1Jn3:19.14
+1Jn3:19	1Jn3:19.t11	word	the	G3588	1Jn3:19.07		
 1Jn3:19	1Jn3:19.t12	word	truth,	G225	1Jn3:19.08		
 1Jn3:19	1Jn3:19.t13	word	and	G2532	1Jn3:19.10		
 1Jn3:19	1Jn3:19.t14	word	will	G3982	1Jn3:19.13		
@@ -521,7 +521,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn3:23	1Jn3:23.t8	word	should	G4100	1Jn3:23.08		
 1Jn3:23	1Jn3:23.t9	word	believe	G4100	1Jn3:23.08		
 1Jn3:23	1Jn3:23.t10	word	in	G3588	1Jn3:23.09		
-1Jn3:23	1Jn3:23.t11	word	the	G3588			1Jn3:23.04+1Jn3:23.09+1Jn3:23.11
+1Jn3:23	1Jn3:23.t11	word	the	G3588	1Jn3:23.09		
 1Jn3:23	1Jn3:23.t12	word	name	G3686	1Jn3:23.10		
 1Jn3:23	1Jn3:23.t13	word	of	G846	1Jn3:23.13		
 1Jn3:23	1Jn3:23.t14	word	His	G846	1Jn3:23.13		
@@ -561,7 +561,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn3:24	1Jn3:24.t20	word	in	G1722	1Jn3:24.20		
 1Jn3:24	1Jn3:24.t21	word	us:	G1473	1Jn3:24.21		
 1Jn3:24	1Jn3:24.t22	word	by	G1537	1Jn3:24.22		
-1Jn3:24	1Jn3:24.t23	word	the	G3588			1Jn3:24.02+1Jn3:24.04+1Jn3:24.23
+1Jn3:24	1Jn3:24.t23	word	the	G3588	1Jn3:24.23		
 1Jn3:24	1Jn3:24.t24	word	Spirit	G4151	1Jn3:24.24		
 1Jn3:24	1Jn3:24.t25	word	He	G1325	1Jn3:24.27		
 1Jn3:24	1Jn3:24.t26	word	has	G1325	1Jn3:24.27		

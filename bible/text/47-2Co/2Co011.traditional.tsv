@@ -56,7 +56,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co11:3	2Co11:3.t10	word	was	G1818	2Co11:3.08		
 2Co11:3	2Co11:3.t11	word	deceived	G1818	2Co11:3.08		
 2Co11:3	2Co11:3.t12	word	by	G1722	2Co11:3.10		
-2Co11:3	2Co11:3.t13	word	the	G3588			2Co11:3.06+2Co11:3.11+2Co11:3.16+2Co11:3.20+2Co11:3.23+2Co11:3.25+2Co11:3.27
+2Co11:3	2Co11:3.t13	word	the	G3588	2Co11:3.06		
 2Co11:3	2Co11:3.t14	word	serpent’s	G3789	2Co11:3.07		
 2Co11:3	2Co11:3.t15	word	cunning,	G3834	2Co11:3.12		
 2Co11:3	2Co11:3.t16	word	your	G4771	2Co11:3.18		
@@ -208,7 +208,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co11:9	2Co11:9.t15	word	[to	G3762	None		
 2Co11:9	2Co11:9.t16	word	anyone];	G3762	None		
 2Co11:9	2Co11:9.t17	word	for	G1063	2Co11:9.11		
-2Co11:9	2Co11:9.t18	word	the	G3588			2Co11:9.10+2Co11:9.15
+2Co11:9	2Co11:9.t18	word	the	G3588	2Co11:9.15		
 2Co11:9	2Co11:9.t19	word	brothers	G80	2Co11:9.16		
 2Co11:9	2Co11:9.t20	word	who	G2064	2Co11:9.17		
 2Co11:9	2Co11:9.t21	word	came	G2064	2Co11:9.17		
@@ -255,7 +255,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co11:10	2Co11:10.t17	word	be	G5420	2Co11:10.11		
 2Co11:10	2Co11:10.t18	word	silenced	G5420	2Co11:10.11		
 2Co11:10	2Co11:10.t19	word	in	G1722	2Co11:10.14		
-2Co11:10	2Co11:10.t20	word	the	G3588			2Co11:10.07+2Co11:10.15+2Co11:10.17
+2Co11:10	2Co11:10.t20	word	the	G3588	2Co11:10.15		
 2Co11:10	2Co11:10.t21	word	regions	G2824	2Co11:10.16		
 2Co11:10	2Co11:10.t22	word	of	G882	2Co11:10.12		
 2Co11:10	2Co11:10.t23	word	Achaia.	G882	2Co11:10.18		
@@ -403,7 +403,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co11:18	2Co11:18.t4	word	boasting	G2744	2Co11:18.03		
 2Co11:18	2Co11:18.t5	word	according	G2596	2Co11:18.04		
 2Co11:18	2Co11:18.t6	word	to	G2596	2Co11:18.04		
-2Co11:18	2Co11:18.t7	word	the	G3588			2Co11:18.05
+2Co11:18	2Co11:18.t7	word	the	G3588	2Co11:18.05		
 2Co11:18	2Co11:18.t8	word	flesh,	G4561	2Co11:18.06		
 2Co11:18	2Co11:18.t9	word	I	G2504	2Co11:18.07		
 2Co11:18	2Co11:18.t10	word	too	G2504	2Co11:18.07		
@@ -568,7 +568,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co11:25	2Co11:25.t22	word	a	G3574			2Co11:25.09
 2Co11:25	2Co11:25.t23	word	day	G3574	2Co11:25.07		
 2Co11:25	2Co11:25.t24	word	in	G1722	2Co11:25.08		
-2Co11:25	2Co11:25.t25	word	the	G3588			2Co11:25.09
+2Co11:25	2Co11:25.t25	word	the	G3588	2Co11:25.09		
 2Co11:25	2Co11:25.t26	word	open	G1037	2Co11:25.10		
 2Co11:25	2Co11:25.t27	word	[sea].	G1037	None		
 2Co11:26	2Co11:26.t1	Paragraph Start					
@@ -642,14 +642,14 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co11:28	2Co11:28.t7	word	I	G1473	2Co11:28.06		
 2Co11:28	2Co11:28.t8	word	[face]	G1473	None		
 2Co11:28	2Co11:28.t9	word	daily	G2250	2Co11:28.09		
-2Co11:28	2Co11:28.t10	word	the	G3588			2Co11:28.02+2Co11:28.04+2Co11:28.07+2Co11:28.10+2Co11:28.13
+2Co11:28	2Co11:28.t10	word	the	G3588	2Co11:28.04		
 2Co11:28	2Co11:28.t11	word	pressure	G1999	2Co11:28.05		
 2Co11:28	2Co11:28.t12	word	[of	G3588	None		
 2Co11:28	2Co11:28.t13	word	my]	G3588	None		
 2Co11:28	2Co11:28.t14	word	concern	G3308	2Co11:28.11		
 2Co11:28	2Co11:28.t15	word	for	G3956	2Co11:28.12		
 2Co11:28	2Co11:28.t16	word	all	G3956	2Co11:28.12		
-2Co11:28	2Co11:28.t17	word	the	G3588			2Co11:28.02+2Co11:28.04+2Co11:28.07+2Co11:28.10+2Co11:28.13
+2Co11:28	2Co11:28.t17	word	the	G3588	2Co11:28.13		
 2Co11:28	2Co11:28.t18	word	churches.	G1577	2Co11:28.14		
 2Co11:29	2Co11:29.t1	word	Who	G5101	2Co11:29.01		
 2Co11:29	2Co11:29.t2	word	is	G770	2Co11:29.02		
@@ -686,12 +686,12 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co11:30	2Co11:30.t13	word	show]	G3588	None		
 2Co11:30	2Co11:30.t14	word	my	G1473	2Co11:30.07		
 2Co11:30	2Co11:30.t15	word	weakness.	G769	2Co11:30.06		
-2Co11:31	2Co11:31.t1	word	The	G3588			2Co11:31.01+2Co11:31.05+2Co11:31.11+2Co11:31.15
+2Co11:31	2Co11:31.t1	word	The	G3588	2Co11:31.01		
 2Co11:31	2Co11:31.t2	word	God	G2316	2Co11:31.02		
 2Co11:31	2Co11:31.t3	word	and	G2532	2Co11:31.03		
 2Co11:31	2Co11:31.t4	word	Father	G3962	2Co11:31.04		
 2Co11:31	2Co11:31.t5	word	of	G3588	2Co11:31.05		
-2Co11:31	2Co11:31.t6	word	the	G3588			2Co11:31.01+2Co11:31.05+2Co11:31.11+2Co11:31.15
+2Co11:31	2Co11:31.t6	word	the	G3588	2Co11:31.05		
 2Co11:31	2Co11:31.t7	word	Lord	G2962	2Co11:31.06		
 2Co11:31	2Co11:31.t8	word	Jesus,	G2424	2Co11:31.08		
 2Co11:31	2Co11:31.t9	word	who	G3588	2Co11:31.11		
@@ -709,13 +709,13 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co11:31	2Co11:31.t21	word	lying.	G5574	2Co11:31.19		
 2Co11:32	2Co11:32.t1	word	In	G1722	2Co11:32.01		
 2Co11:32	2Co11:32.t2	word	Damascus,	G1154	2Co11:32.02		
-2Co11:32	2Co11:32.t3	word	the	G3588			2Co11:32.03+2Co11:32.06+2Co11:32.09
+2Co11:32	2Co11:32.t3	word	the	G3588	2Co11:32.03		
 2Co11:32	2Co11:32.t4	word	governor	G1481	2Co11:32.04		
 2Co11:32	2Co11:32.t5	word	under	G3588	2Co11:32.06		
 2Co11:32	2Co11:32.t6	word	King	G935	2Co11:32.07		
 2Co11:32	2Co11:32.t7	word	Aretas	G702	2Co11:32.05		
 2Co11:32	2Co11:32.t8	word	secured	G5432	2Co11:32.08		
-2Co11:32	2Co11:32.t9	word	the	G3588			2Co11:32.03+2Co11:32.06+2Co11:32.09
+2Co11:32	2Co11:32.t9	word	the	G3588	2Co11:32.09		
 2Co11:32	2Co11:32.t10	word	city	G4172	2Co11:32.10		
 2Co11:32	2Co11:32.t11	word	of	G1153	2Co11:32.11		
 2Co11:32	2Co11:32.t12	word	the	G1153			2Co11:32.03+2Co11:32.06+2Co11:32.09
@@ -736,7 +736,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co11:33	2Co11:33.t9	word	a	G2376			2Co11:33.08+2Co11:33.12
 2Co11:33	2Co11:33.t10	word	window	G2376	2Co11:33.03		
 2Co11:33	2Co11:33.t11	word	in	G1223	2Co11:33.07		
-2Co11:33	2Co11:33.t12	word	the	G3588			2Co11:33.08+2Co11:33.12
+2Co11:33	2Co11:33.t12	word	the	G3588	2Co11:33.08		
 2Co11:33	2Co11:33.t13	word	wall	G5038	2Co11:33.09		
 2Co11:33	2Co11:33.t14	word	and	G2532	2Co11:33.10		
 2Co11:33	2Co11:33.t15	word	escaped	G1628	2Co11:33.11		

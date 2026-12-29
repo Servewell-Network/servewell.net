@@ -172,7 +172,7 @@ Ezk40:5	Ezk40:5.t12	word	Now	H4060	Ezk40:5.18
 Ezk40:5	Ezk40:5.t13	word	the	H4060	Ezk40:5.17		
 Ezk40:5	Ezk40:5.t14	word	length	H4060	Ezk40:5.18		
 Ezk40:5	Ezk40:5.t15	word	of	H4060	Ezk40:5.18		
-Ezk40:5	Ezk40:5.t16	word	the	H4060			Ezk40:5.14+Ezk40:5.17+Ezk40:5.31
+Ezk40:5	Ezk40:5.t16	word	the	H4060	Ezk40:5.17		
 Ezk40:5	Ezk40:5.t17	word	measuring	H4060	Ezk40:5.18		
 Ezk40:5	Ezk40:5.t18	word	rod	H7070	Ezk40:5.16		
 Ezk40:5	Ezk40:5.t19	word	in	H376	Ezk40:5.15		
@@ -223,7 +223,7 @@ Ezk40:6	Ezk40:6.t15	word	measured	H4058	Ezk40:6.19
 Ezk40:6	Ezk40:6.t16	word	the	H5592			Ezk40:6.10+Ezk40:6.24
 Ezk40:6	Ezk40:6.t17	word	threshold	H5592	Ezk40:6.31		
 Ezk40:6	Ezk40:6.t18	word	of	H8179	Ezk40:6.23		
-Ezk40:6	Ezk40:6.t19	word	the	H8179			Ezk40:6.10+Ezk40:6.24
+Ezk40:6	Ezk40:6.t19	word	the	H8179	Ezk40:6.24		
 Ezk40:6	Ezk40:6.t20	word	gate	H8179	Ezk40:6.25		
 Ezk40:6	Ezk40:6.t21	word	[to	H8179	None		
 Ezk40:6	Ezk40:6.t22	word	be]	H8179	None		
@@ -319,7 +319,7 @@ Ezk40:10	Ezk40:10.t16	word	the	H259			Ezk40:10.3+Ezk40:10.6
 Ezk40:10	Ezk40:10.t17	word	same	H259	Ezk40:10.22		
 Ezk40:10	Ezk40:10.t18	word	measurements,	H4060	Ezk40:10.15		
 Ezk40:10	Ezk40:10.t19	word	and	H352	Ezk40:10.1		
-Ezk40:10	Ezk40:10.t20	word	the	H352			Ezk40:10.3+Ezk40:10.6
+Ezk40:10	Ezk40:10.t20	word	the	H352	Ezk40:10.3		
 Ezk40:10	Ezk40:10.t21	word	gateposts	H352	Ezk40:10.4		
 Ezk40:10	Ezk40:10.t22	word	on	H6311	Ezk40:10.17		
 Ezk40:10	Ezk40:10.t23	word	either	H6311	Ezk40:10.14		
@@ -700,7 +700,7 @@ Ezk40:24	Ezk40:24.t28	word	the	H4060			Ezk40:24.5+Ezk40:24.12+Ezk40:24.23
 Ezk40:24	Ezk40:24.t29	word	same	H4060	Ezk40:24.22		
 Ezk40:24	Ezk40:24.t30	word	measurements	H4060	Ezk40:24.22		
 Ezk40:24	Ezk40:24.t31	word	as	H428	Ezk40:24.24		
-Ezk40:24	Ezk40:24.t32	word	the	H428			Ezk40:24.5+Ezk40:24.12+Ezk40:24.23
+Ezk40:24	Ezk40:24.t32	word	the	H428	Ezk40:24.23		
 Ezk40:24	Ezk40:24.t33	word	others.	H428	Ezk40:24.24		
 Ezk40:25	Ezk40:25.t1	word	Both	H361	Ezk40:25.7		
 Ezk40:25	Ezk40:25.t2	word	the	H361			Ezk40:25.13+Ezk40:25.15
@@ -713,7 +713,7 @@ Ezk40:25	Ezk40:25.t8	word	windows	H2474	Ezk40:25.14
 Ezk40:25	Ezk40:25.t9	word	all	H5439	Ezk40:25.11		
 Ezk40:25	Ezk40:25.t10	word	around,	H5439	Ezk40:25.6		
 Ezk40:25	Ezk40:25.t11	word	like	H428	Ezk40:25.12		
-Ezk40:25	Ezk40:25.t12	word	the	H428			Ezk40:25.13+Ezk40:25.15
+Ezk40:25	Ezk40:25.t12	word	the	H428	Ezk40:25.15		
 Ezk40:25	Ezk40:25.t13	word	other	H428	Ezk40:25.16		
 Ezk40:25	Ezk40:25.t14	word	windows.	H2474	Ezk40:25.2		
 Ezk40:25	Ezk40:25.t15	word	[It	H2572	None		
@@ -802,7 +802,7 @@ Ezk40:28	Ezk40:28.t23	word	the	H4060			Ezk40:28.7+Ezk40:28.11+Ezk40:28.17+Ezk40:
 Ezk40:28	Ezk40:28.t24	word	same	H4060	Ezk40:28.22		
 Ezk40:28	Ezk40:28.t25	word	measurements	H4060	Ezk40:28.22		
 Ezk40:28	Ezk40:28.t26	word	as	H428	Ezk40:28.24		
-Ezk40:28	Ezk40:28.t27	word	the	H428			Ezk40:28.7+Ezk40:28.11+Ezk40:28.17+Ezk40:28.19+Ezk40:28.23
+Ezk40:28	Ezk40:28.t27	word	the	H428	Ezk40:28.23		
 Ezk40:28	Ezk40:28.t28	word	others.	H428	Ezk40:28.24		
 Ezk40:29	Ezk40:29.t1	word	Its	H8372	Ezk40:29.3		
 Ezk40:29	Ezk40:29.t2	word	gate	H8372	Ezk40:29.2		
@@ -816,7 +816,7 @@ Ezk40:29	Ezk40:29.t9	word	the	H4060			Ezk40:29.12
 Ezk40:29	Ezk40:29.t10	word	same	H4060	Ezk40:29.11		
 Ezk40:29	Ezk40:29.t11	word	measurements	H4060	Ezk40:29.11		
 Ezk40:29	Ezk40:29.t12	word	as	H428	Ezk40:29.13		
-Ezk40:29	Ezk40:29.t13	word	the	H428			Ezk40:29.12
+Ezk40:29	Ezk40:29.t13	word	the	H428	Ezk40:29.12		
 Ezk40:29	Ezk40:29.t14	word	others.	H428	Ezk40:29.13		
 Ezk40:29	Ezk40:29.t15	word	Both	H361	Ezk40:29.20		
 Ezk40:29	Ezk40:29.t16	word	the	H361			Ezk40:29.12
@@ -898,7 +898,7 @@ Ezk40:32	Ezk40:32.t21	word	the	H4060			Ezk40:32.6+Ezk40:32.8+Ezk40:32.11+Ezk40:3
 Ezk40:32	Ezk40:32.t22	word	same	H4060	Ezk40:32.20		
 Ezk40:32	Ezk40:32.t23	word	measurements	H4060	Ezk40:32.20		
 Ezk40:32	Ezk40:32.t24	word	as	H428	Ezk40:32.22		
-Ezk40:32	Ezk40:32.t25	word	the	H428			Ezk40:32.6+Ezk40:32.8+Ezk40:32.11+Ezk40:32.17+Ezk40:32.21
+Ezk40:32	Ezk40:32.t25	word	the	H428	Ezk40:32.21		
 Ezk40:32	Ezk40:32.t26	word	others.	H428	Ezk40:32.22		
 Ezk40:33	Ezk40:33.t1	word	Its	H8372	Ezk40:33.3		
 Ezk40:33	Ezk40:33.t2	word	gate	H8372	Ezk40:33.2		
@@ -912,7 +912,7 @@ Ezk40:33	Ezk40:33.t9	word	the	H4060			Ezk40:33.12
 Ezk40:33	Ezk40:33.t10	word	same	H4060	Ezk40:33.11		
 Ezk40:33	Ezk40:33.t11	word	measurements	H4060	Ezk40:33.11		
 Ezk40:33	Ezk40:33.t12	word	as	H428	Ezk40:33.13		
-Ezk40:33	Ezk40:33.t13	word	the	H428			Ezk40:33.12
+Ezk40:33	Ezk40:33.t13	word	the	H428	Ezk40:33.12		
 Ezk40:33	Ezk40:33.t14	word	others.	H428	Ezk40:33.13		
 Ezk40:33	Ezk40:33.t15	word	Both	H361	Ezk40:33.20		
 Ezk40:33	Ezk40:33.t16	word	[the	H361	None		
@@ -975,7 +975,7 @@ Ezk40:35	Ezk40:35.t15	word	the	H4060			Ezk40:35.7+Ezk40:35.13
 Ezk40:35	Ezk40:35.t16	word	same	H4060	Ezk40:35.12		
 Ezk40:35	Ezk40:35.t17	word	measurements	H4060	Ezk40:35.12		
 Ezk40:35	Ezk40:35.t18	word	as	H428	Ezk40:35.14		
-Ezk40:35	Ezk40:35.t19	word	the	H428			Ezk40:35.7+Ezk40:35.13
+Ezk40:35	Ezk40:35.t19	word	the	H428	Ezk40:35.13		
 Ezk40:35	Ezk40:35.t20	word	others,	H428	Ezk40:35.14		
 Ezk40:36	Ezk40:36.t1	word	as	H8372	Ezk40:36.1		
 Ezk40:36	Ezk40:36.t2	word	did	H8372	Ezk40:36.1		
@@ -1174,7 +1174,7 @@ Ezk40:42	Ezk40:42.t37	word	utensils	H3627	Ezk40:42.30
 Ezk40:42	Ezk40:42.t38	word	used	H7819	Ezk40:42.32		
 Ezk40:42	Ezk40:42.t39	word	to	H7819	Ezk40:42.32		
 Ezk40:42	Ezk40:42.t40	word	slaughter	H7819	Ezk40:42.32		
-Ezk40:42	Ezk40:42.t41	word	the	H5930			Ezk40:42.29+Ezk40:42.35+Ezk40:42.40
+Ezk40:42	Ezk40:42.t41	word	the	H5930	Ezk40:42.35		
 Ezk40:42	Ezk40:42.t42	word	burnt	H5930	Ezk40:42.36		
 Ezk40:42	Ezk40:42.t43	word	offerings	H5930	Ezk40:42.36		
 Ezk40:42	Ezk40:42.t44	word	and	H2077	Ezk40:42.39		
@@ -1252,7 +1252,7 @@ Ezk40:45	Ezk40:45.t4	word	man	H1696	Ezk40:45.2
 Ezk40:45	Ezk40:45.t5	word	said	H1696	Ezk40:45.2		
 Ezk40:45	Ezk40:45.t6	word	to	H413	Ezk40:45.3		
 Ezk40:45	Ezk40:45.t7	word	me:	H413	Ezk40:45.4		
-Ezk40:45	Ezk40:45.t8	word	“The	H2090			Ezk40:45.6+Ezk40:45.12+Ezk40:45.18
+Ezk40:45	Ezk40:45.t8	word	“The	H2090	Ezk40:45.6		
 Ezk40:45	Ezk40:45.t9	word	chamber	H3957	Ezk40:45.7		
 Ezk40:45	Ezk40:45.t10	word	that	H834	Ezk40:45.8		
 Ezk40:45	Ezk40:45.t11	word	faces	H6440	Ezk40:45.9		

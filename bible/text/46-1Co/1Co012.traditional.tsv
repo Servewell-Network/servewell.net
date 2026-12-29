@@ -76,7 +76,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co12:5	1Co12:5.t3	word	different	G1243	1Co12:5.02		
 1Co12:5	1Co12:5.t4	word	ministries,	G1248	1Co12:5.03		
 1Co12:5	1Co12:5.t5	word	but	G2532	1Co12:5.05		
-1Co12:5	1Co12:5.t6	word	the	G3588			1Co12:5.06
+1Co12:5	1Co12:5.t6	word	the	G3588	1Co12:5.06		
 1Co12:5	1Co12:5.t7	word	same	G846	1Co12:5.07		
 1Co12:5	1Co12:5.t8	word	Lord.	G2962	1Co12:5.08		
 1Co12:6	1Co12:6.t1	word	There	G1510	1Co12:6.04		
@@ -100,15 +100,15 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co12:7	1Co12:7.t3	word	to	G1538	1Co12:7.01		
 1Co12:7	1Co12:7.t4	word	each	G1538	1Co12:7.01		
 1Co12:7	1Co12:7.t5	word	one	G1538	1Co12:7.01		
-1Co12:7	1Co12:7.t6	word	the	G3588			1Co12:7.04+1Co12:7.06+1Co12:7.09
+1Co12:7	1Co12:7.t6	word	the	G3588	1Co12:7.04		
 1Co12:7	1Co12:7.t7	word	manifestation	G5321	1Co12:7.05		
 1Co12:7	1Co12:7.t8	word	of	G3588	1Co12:7.06		
-1Co12:7	1Co12:7.t9	word	the	G3588			1Co12:7.04+1Co12:7.06+1Co12:7.09
+1Co12:7	1Co12:7.t9	word	the	G3588	1Co12:7.06		
 1Co12:7	1Co12:7.t10	word	Spirit	G4151	1Co12:7.07		
 1Co12:7	1Co12:7.t11	word	is	G1325	1Co12:7.03		
 1Co12:7	1Co12:7.t12	word	given	G1325	1Co12:7.03		
 1Co12:7	1Co12:7.t13	word	for	G4314	1Co12:7.08		
-1Co12:7	1Co12:7.t14	word	the	G3588			1Co12:7.04+1Co12:7.06+1Co12:7.09
+1Co12:7	1Co12:7.t14	word	the	G3588	1Co12:7.09		
 1Co12:7	1Co12:7.t15	word	common	G4851	1Co12:7.10		
 1Co12:7	1Co12:7.t16	word	good.	G4851	1Co12:7.10		
 1Co12:8	1Co12:8.t1	word	To	G3739	1Co12:8.01		
@@ -117,7 +117,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co12:8	1Co12:8.t4	word	is	G1325	1Co12:8.07		
 1Co12:8	1Co12:8.t5	word	given	G1325	1Co12:8.07		
 1Co12:8	1Co12:8.t6	word	through	G1223	1Co12:8.04		
-1Co12:8	1Co12:8.t7	word	the	G3588			1Co12:8.05+1Co12:8.15
+1Co12:8	1Co12:8.t7	word	the	G3588	1Co12:8.05		
 1Co12:8	1Co12:8.t8	word	Spirit	G4151	1Co12:8.06		
 1Co12:8	1Co12:8.t9	word	[the]	G3056	None		
 1Co12:8	1Co12:8.t10	word	message	G3056	1Co12:8.08		
@@ -130,14 +130,14 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co12:8	1Co12:8.t17	word	of	G1108	1Co12:8.13		
 1Co12:8	1Co12:8.t18	word	knowledge	G1108	1Co12:8.13		
 1Co12:8	1Co12:8.t19	word	by	G2596	1Co12:8.14		
-1Co12:8	1Co12:8.t20	word	the	G3588			1Co12:8.05+1Co12:8.15
+1Co12:8	1Co12:8.t20	word	the	G3588	1Co12:8.15		
 1Co12:8	1Co12:8.t21	word	same	G846	1Co12:8.16		
 1Co12:8	1Co12:8.t22	word	Spirit,	G4151	1Co12:8.17		
 1Co12:9	1Co12:9.t1	word	to	G2087	1Co12:9.01		
 1Co12:9	1Co12:9.t2	word	another	G2087	1Co12:9.01		
 1Co12:9	1Co12:9.t3	word	faith	G4102	1Co12:9.03		
 1Co12:9	1Co12:9.t4	word	by	G1722	1Co12:9.04		
-1Co12:9	1Co12:9.t5	word	the	G3588			1Co12:9.05+1Co12:9.13
+1Co12:9	1Co12:9.t5	word	the	G3588	1Co12:9.05		
 1Co12:9	1Co12:9.t6	word	same	G846	1Co12:9.06		
 1Co12:9	1Co12:9.t7	word	Spirit,	G4151	1Co12:9.07		
 1Co12:9	1Co12:9.t8	word	to	G243	1Co12:9.08		
@@ -185,7 +185,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co12:11	1Co12:11.t6	word	of	G1520	1Co12:11.06		
 1Co12:11	1Co12:11.t7	word	one	G1520	1Co12:11.06		
 1Co12:11	1Co12:11.t8	word	and	G2532	1Co12:11.07		
-1Co12:11	1Co12:11.t9	word	the	G3588			1Co12:11.05+1Co12:11.08
+1Co12:11	1Co12:11.t9	word	the	G3588	1Co12:11.08		
 1Co12:11	1Co12:11.t10	word	same	G846	1Co12:11.09		
 1Co12:11	1Co12:11.t11	word	Spirit,	G4151	1Co12:11.10		
 1Co12:11	1Co12:11.t12	word	who	G1244	1Co12:11.11		
@@ -199,7 +199,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co12:11	1Co12:11.t20	word	determines.	G1014	1Co12:11.15		
 1Co12:12	1Co12:12.t1	Heading	The Body of Christ				
 1Co12:12	1Co12:12.t2	Paragraph Start					
-1Co12:12	1Co12:12.t3	word	The	G3588			1Co12:12.03+1Co12:12.13+1Co12:12.15+1Co12:12.17+1Co12:12.26
+1Co12:12	1Co12:12.t3	word	The	G3588	1Co12:12.03		
 1Co12:12	1Co12:12.t4	word	body	G4983	1Co12:12.04		
 1Co12:12	1Co12:12.t5	word	is	G1510	1Co12:12.06		
 1Co12:12	1Co12:12.t6	word	a	G1520			1Co12:12.03+1Co12:12.13+1Co12:12.15+1Co12:12.17+1Co12:12.26
@@ -256,7 +256,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co12:13	1Co12:13.t27	word	drink}.	G4151	None		
 1Co12:14	1Co12:14.t1	Paragraph Start					
 1Co12:14	1Co12:14.t2	word	For	G1063	1Co12:14.02		
-1Co12:14	1Co12:14.t3	word	the	G3588			1Co12:14.03
+1Co12:14	1Co12:14.t3	word	the	G3588	1Co12:14.03		
 1Co12:14	1Co12:14.t4	word	body	G4983	1Co12:14.04		
 1Co12:14	1Co12:14.t5	word	does	G1510	1Co12:14.06		
 1Co12:14	1Co12:14.t6	word	not	G1510	1Co12:14.05		
@@ -268,7 +268,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co12:14	1Co12:14.t12	word	of	G4183	1Co12:14.10		
 1Co12:14	1Co12:14.t13	word	many.	G4183	1Co12:14.10		
 1Co12:15	1Co12:15.t1	word	If	G1437	1Co12:15.01		
-1Co12:15	1Co12:15.t2	word	the	G3588			1Co12:15.03+1Co12:15.12+1Co12:15.20
+1Co12:15	1Co12:15.t2	word	the	G3588	1Co12:15.03		
 1Co12:15	1Co12:15.t3	word	foot	G4228	1Co12:15.04		
 1Co12:15	1Co12:15.t4	word	should	G2036	1Co12:15.02		
 1Co12:15	1Co12:15.t5	word	say,	G2036	1Co12:15.02		
@@ -283,7 +283,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co12:15	1Co12:15.t14	word	not	G3756	1Co12:15.09		
 1Co12:15	1Co12:15.t15	word	belong	G1537	1Co12:15.11		
 1Co12:15	1Co12:15.t16	word	to	G3588	1Co12:15.12		
-1Co12:15	1Co12:15.t17	word	the	G3588			1Co12:15.03+1Co12:15.12+1Co12:15.20
+1Co12:15	1Co12:15.t17	word	the	G3588	1Co12:15.12		
 1Co12:15	1Co12:15.t18	word	body,”	G4983	1Co12:15.13		
 1Co12:15	1Co12:15.t19	word	that	G3844	1Co12:15.15		
 1Co12:15	1Co12:15.t20	word	would	G1510	1Co12:15.18		
@@ -295,11 +295,11 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co12:15	1Co12:15.t26	word	a	G1537			1Co12:15.03+1Co12:15.12+1Co12:15.20
 1Co12:15	1Co12:15.t27	word	part	G1537	1Co12:15.19		
 1Co12:15	1Co12:15.t28	word	of	G1537	1Co12:15.19		
-1Co12:15	1Co12:15.t29	word	the	G3588			1Co12:15.03+1Co12:15.12+1Co12:15.20
+1Co12:15	1Co12:15.t29	word	the	G3588	1Co12:15.20		
 1Co12:15	1Co12:15.t30	word	body.	G4983	1Co12:15.21		
 1Co12:16	1Co12:16.t1	word	And	G2532	1Co12:16.01		
 1Co12:16	1Co12:16.t2	word	if	G1437	1Co12:16.02		
-1Co12:16	1Co12:16.t3	word	the	G3588			1Co12:16.04+1Co12:16.13+1Co12:16.21
+1Co12:16	1Co12:16.t3	word	the	G3588	1Co12:16.04		
 1Co12:16	1Co12:16.t4	word	ear	G3775	1Co12:16.05		
 1Co12:16	1Co12:16.t5	word	should	G2036	1Co12:16.03		
 1Co12:16	1Co12:16.t6	word	say,	G2036	1Co12:16.03		
@@ -314,7 +314,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co12:16	1Co12:16.t15	word	not	G3756	1Co12:16.10		
 1Co12:16	1Co12:16.t16	word	belong	G1537	1Co12:16.12		
 1Co12:16	1Co12:16.t17	word	to	G3588	1Co12:16.13		
-1Co12:16	1Co12:16.t18	word	the	G3588			1Co12:16.04+1Co12:16.13+1Co12:16.21
+1Co12:16	1Co12:16.t18	word	the	G3588	1Co12:16.13		
 1Co12:16	1Co12:16.t19	word	body,”	G4983	1Co12:16.14		
 1Co12:16	1Co12:16.t20	word	that	G3844	1Co12:16.16		
 1Co12:16	1Co12:16.t21	word	would	G1510	1Co12:16.19		
@@ -326,7 +326,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co12:16	1Co12:16.t27	word	a	G1537			1Co12:16.04+1Co12:16.13+1Co12:16.21
 1Co12:16	1Co12:16.t28	word	part	G1537	1Co12:16.20		
 1Co12:16	1Co12:16.t29	word	of	G1537	1Co12:16.20		
-1Co12:16	1Co12:16.t30	word	the	G3588			1Co12:16.04+1Co12:16.13+1Co12:16.21
+1Co12:16	1Co12:16.t30	word	the	G3588	1Co12:16.21		
 1Co12:16	1Co12:16.t31	word	body.	G4983	1Co12:16.22		
 1Co12:17	1Co12:17.t1	word	If	G1487	1Co12:17.01		
 1Co12:17	1Co12:17.t2	word	the	G3588			1Co12:17.03+1Co12:17.07+1Co12:17.13
@@ -337,7 +337,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co12:17	1Co12:17.t7	word	eye,	G3788	1Co12:17.05		
 1Co12:17	1Co12:17.t8	word	where	G4226	1Co12:17.06		
 1Co12:17	1Co12:17.t9	word	[would]	G3588	None		
-1Co12:17	1Co12:17.t10	word	the	G3588			1Co12:17.03+1Co12:17.07+1Co12:17.13
+1Co12:17	1Co12:17.t10	word	the	G3588	1Co12:17.07		
 1Co12:17	1Co12:17.t11	word	sense	G189	1Co12:17.08		
 1Co12:17	1Co12:17.t12	word	of	G189	1Co12:17.08		
 1Co12:17	1Co12:17.t13	word	hearing	G189	1Co12:17.08		
@@ -351,7 +351,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co12:17	1Co12:17.t21	word	ear,	G189	1Co12:17.11		
 1Co12:17	1Co12:17.t22	word	where	G4226	1Co12:17.12		
 1Co12:17	1Co12:17.t23	word	[would]	G3588	None		
-1Co12:17	1Co12:17.t24	word	the	G3588			1Co12:17.03+1Co12:17.07+1Co12:17.13
+1Co12:17	1Co12:17.t24	word	the	G3588	1Co12:17.13		
 1Co12:17	1Co12:17.t25	word	sense	G3750	1Co12:17.14		
 1Co12:17	1Co12:17.t26	word	of	G3750	1Co12:17.14		
 1Co12:17	1Co12:17.t27	word	smell	G3750	1Co12:17.14		
@@ -363,10 +363,10 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co12:18	1Co12:18.t5	word	God	G2316	1Co12:18.04		
 1Co12:18	1Co12:18.t6	word	has	G5087	1Co12:18.05		
 1Co12:18	1Co12:18.t7	word	arranged	G5087	1Co12:18.05		
-1Co12:18	1Co12:18.t8	word	the	G3588			1Co12:18.03+1Co12:18.06+1Co12:18.12
+1Co12:18	1Co12:18.t8	word	the	G3588	1Co12:18.06		
 1Co12:18	1Co12:18.t9	word	members	G3196	1Co12:18.07		
 1Co12:18	1Co12:18.t10	word	of	G1722	1Co12:18.10		
-1Co12:18	1Co12:18.t11	word	the	G3588			1Co12:18.03+1Co12:18.06+1Co12:18.12
+1Co12:18	1Co12:18.t11	word	the	G3588	1Co12:18.12		
 1Co12:18	1Co12:18.t12	word	body,	G4983	1Co12:18.13		
 1Co12:18	1Co12:18.t13	word	every	G1538	1Co12:18.09		
 1Co12:18	1Co12:18.t14	word	one	G1520	1Co12:18.08		
@@ -384,7 +384,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co12:19	1Co12:19.t6	word	part,	G3196	1Co12:19.07		
 1Co12:19	1Co12:19.t7	word	where	G4226	1Co12:19.08		
 1Co12:19	1Co12:19.t8	word	[would]	G3588	None		
-1Co12:19	1Co12:19.t9	word	the	G3588			1Co12:19.04+1Co12:19.09
+1Co12:19	1Co12:19.t9	word	the	G3588	1Co12:19.09		
 1Co12:19	1Co12:19.t10	word	body	G4983	1Co12:19.10		
 1Co12:19	1Co12:19.t11	word	[be]?	G4983	None		
 1Co12:20	1Co12:20.t1	word	As	G3568	1Co12:20.01		
@@ -398,12 +398,12 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co12:20	1Co12:20.t9	word	one	G1520	1Co12:20.06		
 1Co12:20	1Co12:20.t10	word	body.	G4983	1Co12:20.08		
 1Co12:21	1Co12:21.t1	Paragraph Start					
-1Co12:21	1Co12:21.t2	word	The	G3588			1Co12:21.04+1Co12:21.07+1Co12:21.15+1Co12:21.17
+1Co12:21	1Co12:21.t2	word	The	G3588	1Co12:21.04		
 1Co12:21	1Co12:21.t3	word	eye	G3788	1Co12:21.05		
 1Co12:21	1Co12:21.t4	word	cannot	G1410	1Co12:21.02		
 1Co12:21	1Co12:21.t5	word	say	G2036	1Co12:21.06		
 1Co12:21	1Co12:21.t6	word	to	G3588	1Co12:21.06		
-1Co12:21	1Co12:21.t7	word	the	G3588			1Co12:21.04+1Co12:21.07+1Co12:21.15+1Co12:21.17
+1Co12:21	1Co12:21.t7	word	the	G3588	1Co12:21.07		
 1Co12:21	1Co12:21.t8	word	hand,	G5495	1Co12:21.08		
 1Co12:21	1Co12:21.t9	word	“I	G2192	1Co12:21.12		
 1Co12:21	1Co12:21.t10	word	do	G2192	1Co12:21.12		
@@ -412,11 +412,11 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co12:21	1Co12:21.t13	word	you.”	G4771	1Co12:21.20		
 1Co12:21	1Co12:21.t14	word	[Nor	G2228	None		
 1Co12:21	1Co12:21.t15	word	can]	G2228	None		
-1Co12:21	1Co12:21.t16	word	the	G3588			1Co12:21.04+1Co12:21.07+1Co12:21.15+1Co12:21.17
+1Co12:21	1Co12:21.t16	word	the	G3588	1Co12:21.15		
 1Co12:21	1Co12:21.t17	word	head	G2776	1Co12:21.16		
 1Co12:21	1Co12:21.t18	word	[say]	G2776	None		
 1Co12:21	1Co12:21.t19	word	to	G3588	1Co12:21.15		
-1Co12:21	1Co12:21.t20	word	the	G3588			1Co12:21.04+1Co12:21.07+1Co12:21.15+1Co12:21.17
+1Co12:21	1Co12:21.t20	word	the	G3588	1Co12:21.17		
 1Co12:21	1Co12:21.t21	word	feet,	G4228	1Co12:21.18		
 1Co12:21	1Co12:21.t22	word	“I	G2192	1Co12:21.22		
 1Co12:21	1Co12:21.t23	word	do	G2192	1Co12:21.22		
@@ -429,7 +429,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co12:22	1Co12:22.t4	word	the	G3588			1Co12:22.04+1Co12:22.07
 1Co12:22	1Co12:22.t5	word	parts	G3196	1Co12:22.06		
 1Co12:22	1Co12:22.t6	word	of	G3588	1Co12:22.07		
-1Co12:22	1Co12:22.t7	word	the	G3588			1Co12:22.04+1Co12:22.07
+1Co12:22	1Co12:22.t7	word	the	G3588	1Co12:22.07		
 1Co12:22	1Co12:22.t8	word	body	G4983	1Co12:22.08		
 1Co12:22	1Co12:22.t9	word	that	G1380	1Co12:22.05		
 1Co12:22	1Co12:22.t10	word	seem	G1380	1Co12:22.05		
@@ -472,7 +472,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co12:24	1Co12:24.t11	word	God	G2316	1Co12:24.10		
 1Co12:24	1Co12:24.t12	word	has	G4786	1Co12:24.11		
 1Co12:24	1Co12:24.t13	word	composed	G4786	1Co12:24.11		
-1Co12:24	1Co12:24.t14	word	the	G3588			1Co12:24.01+1Co12:24.09+1Co12:24.12+1Co12:24.14
+1Co12:24	1Co12:24.t14	word	the	G3588	1Co12:24.12		
 1Co12:24	1Co12:24.t15	word	body	G4983	1Co12:24.13		
 1Co12:24	1Co12:24.t16	word	[and]	G1325	None		
 1Co12:24	1Co12:24.t17	word	has	G1325	1Co12:24.11		
@@ -493,7 +493,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co12:25	1Co12:25.t6	word	no	G3361	1Co12:25.02		
 1Co12:25	1Co12:25.t7	word	division	G4978	1Co12:25.04		
 1Co12:25	1Co12:25.t8	word	in	G1722	1Co12:25.05		
-1Co12:25	1Co12:25.t9	word	the	G3588			1Co12:25.06+1Co12:25.09+1Co12:25.14
+1Co12:25	1Co12:25.t9	word	the	G3588	1Co12:25.06		
 1Co12:25	1Co12:25.t10	word	body,	G4983	1Co12:25.07		
 1Co12:25	1Co12:25.t11	word	but	G235	1Co12:25.08		
 1Co12:25	1Co12:25.t12	word	that	G235	1Co12:25.08		
@@ -545,7 +545,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co12:27	1Co12:27.t18	word	it].	G3196	None		
 1Co12:28	1Co12:28.t1	word	And	G2532	1Co12:28.01		
 1Co12:28	1Co12:28.t2	word	in	G1722	1Co12:28.07		
-1Co12:28	1Co12:28.t3	word	the	G3588			1Co12:28.05+1Co12:28.08
+1Co12:28	1Co12:28.t3	word	the	G3588	1Co12:28.08		
 1Co12:28	1Co12:28.t4	word	church	G1577	1Co12:28.09		
 1Co12:28	1Co12:28.t5	word	God	G2316	1Co12:28.06		
 1Co12:28	1Co12:28.t6	word	has	G5087	1Co12:28.04		
@@ -603,7 +603,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co12:31	1Co12:31.t1	word	But	G1161	1Co12:31.02		
 1Co12:31	1Co12:31.t2	word	eagerly	G2206	1Co12:31.01		
 1Co12:31	1Co12:31.t3	word	desire	G2206	1Co12:31.01		
-1Co12:31	1Co12:31.t4	word	the	G3588			1Co12:31.03+1Co12:31.05
+1Co12:31	1Co12:31.t4	word	the	G3588	1Co12:31.05		
 1Co12:31	1Co12:31.t5	word	greater	G3173	1Co12:31.06		
 1Co12:31	1Co12:31.t6	word	gifts.	G5486	1Co12:31.04		
 1Co12:31	1Co12:31.t7	Paragraph Start					

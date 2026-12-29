@@ -57,7 +57,7 @@ Act21:3	Act21:3.t15	word	landed	G2718	Act21:3.13
 Act21:3	Act21:3.t16	word	at	G1519	Act21:3.14		
 Act21:3	Act21:3.t17	word	Tyre,	G5184	Act21:3.15		
 Act21:3	Act21:3.t18	word	[where]	G1566	None		
-Act21:3	Act21:3.t19	word	the	G3588			Act21:3.03+Act21:3.18+Act21:3.22
+Act21:3	Act21:3.t19	word	the	G3588	Act21:3.18		
 Act21:3	Act21:3.t20	word	ship	G4143	Act21:3.19		
 Act21:3	Act21:3.t21	word	was	G1510	Act21:3.20		
 Act21:3	Act21:3.t22	word	to	G670	Act21:3.10		
@@ -68,7 +68,7 @@ Act21:4	Act21:4.t1	Paragraph Start
 Act21:4	Act21:4.t2	word	We	G429	Act21:4.02		
 Act21:4	Act21:4.t3	word	sought	G429	Act21:4.02		
 Act21:4	Act21:4.t4	word	out	G429	Act21:4.02		
-Act21:4	Act21:4.t5	word	the	G3588			Act21:4.04+Act21:4.11+Act21:4.15
+Act21:4	Act21:4.t5	word	the	G3588	Act21:4.04		
 Act21:4	Act21:4.t6	word	disciples	G3101	Act21:4.05		
 Act21:4	Act21:4.t7	word	[in	G847	None		
 Act21:4	Act21:4.t8	word	Tyre]	G847	None		
@@ -79,7 +79,7 @@ Act21:4	Act21:4.t12	word	them]	G1961	None
 Act21:4	Act21:4.t13	word	seven	G2033	Act21:4.09		
 Act21:4	Act21:4.t14	word	days.	G2250	Act21:4.08		
 Act21:4	Act21:4.t15	word	Through	G1223	Act21:4.14		
-Act21:4	Act21:4.t16	word	the	G3588			Act21:4.04+Act21:4.11+Act21:4.15
+Act21:4	Act21:4.t16	word	the	G3588	Act21:4.15		
 Act21:4	Act21:4.t17	word	Spirit	G4151	Act21:4.16		
 Act21:4	Act21:4.t18	word	[they]	G3748	None		
 Act21:4	Act21:4.t19	word	kept	G2036	Act21:4.11		
@@ -116,13 +116,13 @@ Act21:5	Act21:5.t22	word	accompanied	G4311	Act21:5.10
 Act21:5	Act21:5.t23	word	us	G1473	Act21:5.11		
 Act21:5	Act21:5.t24	word	out	G1854	Act21:5.08		
 Act21:5	Act21:5.t25	word	of	G1854	Act21:5.18		
-Act21:5	Act21:5.t26	word	the	G3588			Act21:5.06+Act21:5.19+Act21:5.23+Act21:5.26
+Act21:5	Act21:5.t26	word	the	G3588	Act21:5.19		
 Act21:5	Act21:5.t27	word	city	G4172	Act21:5.20		
 Act21:5	Act21:5.t28	word	and	G2532	Act21:5.21		
 Act21:5	Act21:5.t29	word	knelt	G5087	Act21:5.22		
 Act21:5	Act21:5.t30	word	down	G5087	Act21:5.22		
 Act21:5	Act21:5.t31	word	on	G1909	Act21:5.25		
-Act21:5	Act21:5.t32	word	the	G3588			Act21:5.06+Act21:5.19+Act21:5.23+Act21:5.26
+Act21:5	Act21:5.t32	word	the	G3588	Act21:5.26		
 Act21:5	Act21:5.t33	word	beach	G123	Act21:5.27		
 Act21:5	Act21:5.t34	word	to	G4336	Act21:5.28		
 Act21:5	Act21:5.t35	word	pray	G4336	Act21:5.28		
@@ -138,7 +138,7 @@ Act21:6	Act21:6.t7	word	farewells,	G782	Act21:6.01
 Act21:6	Act21:6.t8	word	we	G305	Act21:6.04		
 Act21:6	Act21:6.t9	word	went	G305	Act21:6.04		
 Act21:6	Act21:6.t10	word	aboard	G305	Act21:6.04		
-Act21:6	Act21:6.t11	word	the	G3588			Act21:6.06+Act21:6.12
+Act21:6	Act21:6.t11	word	the	G3588	Act21:6.06		
 Act21:6	Act21:6.t12	word	ship,	G4143	Act21:6.07		
 Act21:6	Act21:6.t13	word	and	G1161	Act21:6.09		
 Act21:6	Act21:6.t14	word	they	G1565	Act21:6.08		
@@ -160,7 +160,7 @@ Act21:7	Act21:7.t13	word	Ptolemais,	G4424	Act21:7.10
 Act21:7	Act21:7.t14	word	[where]	G2532	None		
 Act21:7	Act21:7.t15	word	we	G782	Act21:7.15		
 Act21:7	Act21:7.t16	word	greeted	G782	Act21:7.12		
-Act21:7	Act21:7.t17	word	the	G3588			Act21:7.03+Act21:7.13
+Act21:7	Act21:7.t17	word	the	G3588	Act21:7.13		
 Act21:7	Act21:7.t18	word	brothers	G80	Act21:7.14		
 Act21:7	Act21:7.t19	word	[and]	G3306	None		
 Act21:7	Act21:7.t20	word	stayed	G3306	Act21:7.15		
@@ -183,17 +183,17 @@ Act21:8	Act21:8.t11	word	Caesarea	G2542	Act21:8.11
 Act21:8	Act21:8.t12	word	and	G2532	Act21:8.12		
 Act21:8	Act21:8.t13	word	stayed	G3306	Act21:8.25		
 Act21:8	Act21:8.t14	word	at	G1519	Act21:8.14		
-Act21:8	Act21:8.t15	word	the	G3588			Act21:8.01+Act21:8.05+Act21:8.07+Act21:8.15+Act21:8.18+Act21:8.20+Act21:8.23
+Act21:8	Act21:8.t15	word	the	G3588	Act21:8.15		
 Act21:8	Act21:8.t16	word	home	G3624	Act21:8.16		
 Act21:8	Act21:8.t17	word	of	G5376	Act21:8.22		
 Act21:8	Act21:8.t18	word	Philip	G5376	Act21:8.17		
-Act21:8	Act21:8.t19	word	the	G3588			Act21:8.01+Act21:8.05+Act21:8.07+Act21:8.15+Act21:8.18+Act21:8.20+Act21:8.23
+Act21:8	Act21:8.t19	word	the	G3588	Act21:8.18		
 Act21:8	Act21:8.t20	word	evangelist,	G2099	Act21:8.19		
 Act21:8	Act21:8.t21	word	who	G1510	Act21:8.20		
 Act21:8	Act21:8.t22	word	was	G1510	Act21:8.21		
 Act21:8	Act21:8.t23	word	[one]	G1537	None		
 Act21:8	Act21:8.t24	word	of	G1537	Act21:8.22		
-Act21:8	Act21:8.t25	word	the	G3588			Act21:8.01+Act21:8.05+Act21:8.07+Act21:8.15+Act21:8.18+Act21:8.20+Act21:8.23
+Act21:8	Act21:8.t25	word	the	G3588	Act21:8.23		
 Act21:8	Act21:8.t26	word	Seven.	G2033	Act21:8.24		
 Act21:8	Act21:8.t27	Footnotes	See Acts 6:5.				
 Act21:9	Act21:9.t1	word	[He]	G3778	None		
@@ -235,20 +235,20 @@ Act21:11	Act21:11.t13	word	and	G2532	Act21:11.16
 Act21:11	Act21:11.t14	word	hands,	G5495	Act21:11.18		
 Act21:11	Act21:11.t15	word	[and]	G2036	None		
 Act21:11	Act21:11.t16	word	said,	G2036	Act21:11.19		
-Act21:11	Act21:11.t17	word	“The	G3588			Act21:11.07+Act21:11.09+Act21:11.14+Act21:11.17+Act21:11.22+Act21:11.24+Act21:11.26+Act21:11.30+Act21:11.37
+Act21:11	Act21:11.t17	word	“The	G3588	Act21:11.24		
 Act21:11	Act21:11.t18	word	Holy	G40	Act21:11.25		
 Act21:11	Act21:11.t19	word	Spirit	G4151	Act21:11.23		
 Act21:11	Act21:11.t20	word	says:	G3004	Act21:11.21		
 Act21:11	Act21:11.t21	word	‘In	G3779	Act21:11.35		
 Act21:11	Act21:11.t22	word	this	G3779	Act21:11.32		
 Act21:11	Act21:11.t23	word	way	G3779	Act21:11.33		
-Act21:11	Act21:11.t24	word	the	G3588			Act21:11.07+Act21:11.09+Act21:11.14+Act21:11.17+Act21:11.22+Act21:11.24+Act21:11.26+Act21:11.30+Act21:11.37
+Act21:11	Act21:11.t24	word	the	G3588	Act21:11.37		
 Act21:11	Act21:11.t25	word	Jews	G2453	Act21:11.38		
 Act21:11	Act21:11.t26	word	of	G1722	Act21:11.43		
 Act21:11	Act21:11.t27	word	Jerusalem	G2419	Act21:11.36		
 Act21:11	Act21:11.t28	word	will	G1210	Act21:11.40		
 Act21:11	Act21:11.t29	word	bind	G1210	Act21:11.34		
-Act21:11	Act21:11.t30	word	the	G3588			Act21:11.07+Act21:11.09+Act21:11.14+Act21:11.17+Act21:11.22+Act21:11.24+Act21:11.26+Act21:11.30+Act21:11.37
+Act21:11	Act21:11.t30	word	the	G3588	Act21:11.26		
 Act21:11	Act21:11.t31	word	owner	G435	Act21:11.27		
 Act21:11	Act21:11.t32	word	of	G435	Act21:11.27		
 Act21:11	Act21:11.t33	word	this	G3778	Act21:11.32		
@@ -266,7 +266,7 @@ Act21:12	Act21:12.t3	word	heard	G191	Act21:12.03
 Act21:12	Act21:12.t4	word	this,	G3778	Act21:12.04		
 Act21:12	Act21:12.t5	word	we	G1473	Act21:12.06		
 Act21:12	Act21:12.t6	word	and	G2532	Act21:12.08		
-Act21:12	Act21:12.t7	word	the	G3588			Act21:12.09+Act21:12.11
+Act21:12	Act21:12.t7	word	the	G3588	Act21:12.09		
 Act21:12	Act21:12.t8	word	[people]	G3588	None		
 Act21:12	Act21:12.t9	word	there	G1786	Act21:12.10		
 Act21:12	Act21:12.t10	word	pleaded	G3870	Act21:12.05		
@@ -305,10 +305,10 @@ Act21:13	Act21:13.t24	word	die	G599	Act21:13.20
 Act21:13	Act21:13.t25	word	in	G1519	Act21:13.21		
 Act21:13	Act21:13.t26	word	Jerusalem	G2419	Act21:13.22		
 Act21:13	Act21:13.t27	word	for	G5228	Act21:13.25		
-Act21:13	Act21:13.t28	word	the	G3588			Act21:13.03+Act21:13.11+Act21:13.26+Act21:13.28
+Act21:13	Act21:13.t28	word	the	G3588	Act21:13.26		
 Act21:13	Act21:13.t29	word	name	G3686	Act21:13.27		
 Act21:13	Act21:13.t30	word	of	G3588	Act21:13.28		
-Act21:13	Act21:13.t31	word	the	G3588			Act21:13.03+Act21:13.11+Act21:13.26+Act21:13.28
+Act21:13	Act21:13.t31	word	the	G3588	Act21:13.28		
 Act21:13	Act21:13.t32	word	Lord	G2962	Act21:13.29		
 Act21:13	Act21:13.t33	word	Jesus.”	G2424	Act21:13.30		
 Act21:14	Act21:14.t1	word	[When]	G1161	None		
@@ -322,7 +322,7 @@ Act21:14	Act21:14.t8	word	quieted	G2270	Act21:14.05
 Act21:14	Act21:14.t9	word	down	G2270	Act21:14.05		
 Act21:14	Act21:14.t10	word	[and]	G2036	None		
 Act21:14	Act21:14.t11	word	said,	G2036	Act21:14.06		
-Act21:14	Act21:14.t12	word	“The	G3588			Act21:14.07+Act21:14.09
+Act21:14	Act21:14.t12	word	“The	G3588	Act21:14.07		
 Act21:14	Act21:14.t13	word	Lord’s	G2962	Act21:14.08		
 Act21:14	Act21:14.t14	word	will	G2307	Act21:14.10		
 Act21:14	Act21:14.t15	word	be	G1096	Act21:14.11		
@@ -341,7 +341,7 @@ Act21:15	Act21:15.t11	word	to	G1519	Act21:15.08
 Act21:15	Act21:15.t12	word	Jerusalem.	G2414	Act21:15.09		
 Act21:16	Act21:16.t1	word	[Some]	G3588	None		
 Act21:16	Act21:16.t2	word	of	G3588	Act21:16.04		
-Act21:16	Act21:16.t3	word	the	G3588			Act21:16.04
+Act21:16	Act21:16.t3	word	the	G3588	Act21:16.04		
 Act21:16	Act21:16.t4	word	disciples	G3101	Act21:16.05		
 Act21:16	Act21:16.t5	word	from	G575	Act21:16.06		
 Act21:16	Act21:16.t6	word	Caesarea	G2542	Act21:16.07		
@@ -370,7 +370,7 @@ Act21:17	Act21:17.t4	word	we	G1473	Act21:17.03
 Act21:17	Act21:17.t5	word	arrived	G1096	Act21:17.01		
 Act21:17	Act21:17.t6	word	in	G1519	Act21:17.04		
 Act21:17	Act21:17.t7	word	Jerusalem,	G2414	Act21:17.05		
-Act21:17	Act21:17.t8	word	the	G3588			Act21:17.09
+Act21:17	Act21:17.t8	word	the	G3588	Act21:17.09		
 Act21:17	Act21:17.t9	word	brothers	G80	Act21:17.10		
 Act21:17	Act21:17.t10	word	welcomed	G588	Act21:17.07		
 Act21:17	Act21:17.t11	word	us	G1473	Act21:17.08		
@@ -388,7 +388,7 @@ Act21:18	Act21:18.t10	word	[see]	G4314	None
 Act21:18	Act21:18.t11	word	James,	G2385	Act21:18.10		
 Act21:18	Act21:18.t12	word	and	G5037	Act21:18.12		
 Act21:18	Act21:18.t13	word	all	G3956	Act21:18.11		
-Act21:18	Act21:18.t14	word	the	G3588			Act21:18.01+Act21:18.05+Act21:18.14
+Act21:18	Act21:18.t14	word	the	G3588	Act21:18.14		
 Act21:18	Act21:18.t15	word	elders	G4245	Act21:18.15		
 Act21:18	Act21:18.t16	word	were	G3854	Act21:18.13		
 Act21:18	Act21:18.t17	word	present.	G3854	Act21:18.13		
@@ -407,7 +407,7 @@ Act21:19	Act21:19.t12	word	God	G2316	Act21:19.11
 Act21:19	Act21:19.t13	word	had	G4160	Act21:19.09		
 Act21:19	Act21:19.t14	word	done	G4160	Act21:19.09		
 Act21:19	Act21:19.t15	word	among	G1722	Act21:19.12		
-Act21:19	Act21:19.t16	word	the	G3588			Act21:19.10+Act21:19.13+Act21:19.16
+Act21:19	Act21:19.t16	word	the	G3588	Act21:19.13		
 Act21:19	Act21:19.t17	word	Gentiles	G1484	Act21:19.14		
 Act21:19	Act21:19.t18	word	through	G1223	Act21:19.15		
 Act21:19	Act21:19.t19	word	his	G846	Act21:19.18		
@@ -442,7 +442,7 @@ Act21:20	Act21:20.t27	word	them	G5225	Act21:20.25
 Act21:20	Act21:20.t28	word	are	G5225	Act21:20.25		
 Act21:20	Act21:20.t29	word	zealous	G2207	Act21:20.22		
 Act21:20	Act21:20.t30	word	for	G3588	Act21:20.23		
-Act21:20	Act21:20.t31	word	the	G3588			Act21:20.01+Act21:20.05+Act21:20.16+Act21:20.18+Act21:20.23
+Act21:20	Act21:20.t31	word	the	G3588	Act21:20.23		
 Act21:20	Act21:20.t32	word	law.	G3551	Act21:20.24		
 Act21:21	Act21:21.t1	word	But	G1161	Act21:21.02		
 Act21:21	Act21:21.t2	word	they	G2727	Act21:21.01		
@@ -459,7 +459,7 @@ Act21:21	Act21:21.t12	word	Jews	G2453	Act21:21.15
 Act21:21	Act21:21.t13	word	who	G3588	Act21:21.10		
 Act21:21	Act21:21.t14	word	[live]	G3588	None		
 Act21:21	Act21:21.t15	word	among	G2596	Act21:21.11		
-Act21:21	Act21:21.t16	word	the	G3588			Act21:21.10+Act21:21.12+Act21:21.20+Act21:21.23
+Act21:21	Act21:21.t16	word	the	G3588	Act21:21.12		
 Act21:21	Act21:21.t17	word	Gentiles	G1484	Act21:21.13		
 Act21:21	Act21:21.t18	word	to	G646	Act21:21.18		
 Act21:21	Act21:21.t19	word	forsake	G646	Act21:21.06		
@@ -547,7 +547,7 @@ Act21:24	Act21:24.t38	word	live	G4748	Act21:24.25
 Act21:24	Act21:24.t39	word	in	G5442	Act21:24.28		
 Act21:24	Act21:24.t40	word	obedience	G5442	Act21:24.28		
 Act21:24	Act21:24.t41	word	to	G3588	Act21:24.29		
-Act21:24	Act21:24.t42	word	the	G3588			Act21:24.12+Act21:24.29
+Act21:24	Act21:24.t42	word	the	G3588	Act21:24.29		
 Act21:24	Act21:24.t43	word	law.	G3551	Act21:24.30		
 Act21:25	Act21:25.t1	Paragraph Start					
 Act21:25	Act21:25.t2	word	As	G4012	Act21:25.01		
@@ -585,12 +585,12 @@ Act21:25	Act21:25.t33	word	sexual	G4202	Act21:25.26
 Act21:25	Act21:25.t34	word	immorality.”	G4202	Act21:25.26		
 Act21:26	Act21:26.t1	Paragraph Start					
 Act21:26	Act21:26.t2	word	[So]	G5119	None		
-Act21:26	Act21:26.t3	word	the	G3588			Act21:26.02+Act21:26.05+Act21:26.07+Act21:26.15+Act21:26.18+Act21:26.20+Act21:26.22+Act21:26.31
+Act21:26	Act21:26.t3	word	the	G3588	Act21:26.07		
 Act21:26	Act21:26.t4	word	next	G2192	Act21:26.08		
 Act21:26	Act21:26.t5	word	day	G2250	Act21:26.09		
 Act21:26	Act21:26.t6	word	Paul	G3972	Act21:26.03		
 Act21:26	Act21:26.t7	word	took	G3880	Act21:26.04		
-Act21:26	Act21:26.t8	word	the	G3588			Act21:26.02+Act21:26.05+Act21:26.07+Act21:26.15+Act21:26.18+Act21:26.20+Act21:26.22+Act21:26.31
+Act21:26	Act21:26.t8	word	the	G3588	Act21:26.05		
 Act21:26	Act21:26.t9	word	men	G435	Act21:26.06		
 Act21:26	Act21:26.t10	word	[and]	G48	None		
 Act21:26	Act21:26.t11	word	purified	G48	Act21:26.12		
@@ -601,13 +601,13 @@ Act21:26	Act21:26.t15	word	them.	G846	Act21:26.11
 Act21:26	Act21:26.t16	word	[Then]	G1524	None		
 Act21:26	Act21:26.t17	word	he	G1524	Act21:26.13		
 Act21:26	Act21:26.t18	word	entered	G1524	Act21:26.13		
-Act21:26	Act21:26.t19	word	the	G3588			Act21:26.02+Act21:26.05+Act21:26.07+Act21:26.15+Act21:26.18+Act21:26.20+Act21:26.22+Act21:26.31
+Act21:26	Act21:26.t19	word	the	G3588	Act21:26.15		
 Act21:26	Act21:26.t20	word	temple	G2411	Act21:26.16		
 Act21:26	Act21:26.t21	word	to	G1229	Act21:26.17		
 Act21:26	Act21:26.t22	word	give	G1229	Act21:26.17		
 Act21:26	Act21:26.t23	word	notice	G1229	Act21:26.17		
 Act21:26	Act21:26.t24	word	of	G3588	Act21:26.20		
-Act21:26	Act21:26.t25	word	the	G3588			Act21:26.02+Act21:26.05+Act21:26.07+Act21:26.15+Act21:26.18+Act21:26.20+Act21:26.22+Act21:26.31
+Act21:26	Act21:26.t25	word	the	G3588	Act21:26.20		
 Act21:26	Act21:26.t26	word	date	G2250	Act21:26.21		
 Act21:26	Act21:26.t27	word	[when	G3588	None		
 Act21:26	Act21:26.t28	word	their]	G3588	None		
@@ -616,7 +616,7 @@ Act21:26	Act21:26.t30	word	would	G1604	Act21:26.19
 Act21:26	Act21:26.t31	word	be	G1604	Act21:26.19		
 Act21:26	Act21:26.t32	word	complete	G1604	Act21:26.19		
 Act21:26	Act21:26.t33	word	[and]	G2193	None		
-Act21:26	Act21:26.t34	word	the	G3588			Act21:26.02+Act21:26.05+Act21:26.07+Act21:26.15+Act21:26.18+Act21:26.20+Act21:26.22+Act21:26.31
+Act21:26	Act21:26.t34	word	the	G3588	Act21:26.31		
 Act21:26	Act21:26.t35	word	offering	G4376	Act21:26.32		
 Act21:26	Act21:26.t36	word	would	G4374	Act21:26.26		
 Act21:26	Act21:26.t37	word	be	G4374	Act21:26.26		
@@ -628,7 +628,7 @@ Act21:26	Act21:26.t42	word	them.	G846	Act21:26.30
 Act21:27	Act21:27.t1	Heading	Paul Seized at the Temple				
 Act21:27	Act21:27.t2	Paragraph Start					
 Act21:27	Act21:27.t3	word	When	G5613	Act21:27.01		
-Act21:27	Act21:27.t4	word	the	G3588			Act21:27.04+Act21:27.08+Act21:27.10+Act21:27.16+Act21:27.20+Act21:27.26
+Act21:27	Act21:27.t4	word	the	G3588	Act21:27.04		
 Act21:27	Act21:27.t5	word	seven	G2033	Act21:27.05		
 Act21:27	Act21:27.t6	word	days	G2250	Act21:27.06		
 Act21:27	Act21:27.t7	word	were	G3195	Act21:27.03		
@@ -645,7 +645,7 @@ Act21:27	Act21:27.t17	Footnotes	Literally <i>from Asia</i>; Asia was a Roman pro
 Act21:27	Act21:27.t18	word	saw	G2300	Act21:27.13		
 Act21:27	Act21:27.t19	word	[Paul]	G846	None		
 Act21:27	Act21:27.t20	word	at	G1722	Act21:27.15		
-Act21:27	Act21:27.t21	word	the	G3588			Act21:27.04+Act21:27.08+Act21:27.10+Act21:27.16+Act21:27.20+Act21:27.26
+Act21:27	Act21:27.t21	word	the	G3588	Act21:27.16		
 Act21:27	Act21:27.t22	word	temple.	G2411	Act21:27.17		
 Act21:27	Act21:27.t23	word	They	G4797	Act21:27.18		
 Act21:27	Act21:27.t24	word	stirred	G4797	Act21:27.18		
@@ -665,7 +665,7 @@ Act21:28	Act21:28.t6	word	help	G997	Act21:28.04
 Act21:28	Act21:28.t7	word	us!	G997	Act21:28.04		
 Act21:28	Act21:28.t8	word	This	G3778	Act21:28.05		
 Act21:28	Act21:28.t9	word	is	G1510	Act21:28.06		
-Act21:28	Act21:28.t10	word	the	G3588			Act21:28.07+Act21:28.09+Act21:28.11+Act21:28.14+Act21:28.17+Act21:28.29+Act21:28.33
+Act21:28	Act21:28.t10	word	the	G3588	Act21:28.07		
 Act21:28	Act21:28.t11	word	man	G444	Act21:28.08		
 Act21:28	Act21:28.t12	word	who	G3588	Act21:28.09		
 Act21:28	Act21:28.t13	word	teaches	G1321	Act21:28.22		
@@ -688,7 +688,7 @@ Act21:28	Act21:28.t29	word	has	G1521	Act21:28.27
 Act21:28	Act21:28.t30	word	brought	G1521	Act21:28.27		
 Act21:28	Act21:28.t31	word	Greeks	G1672	Act21:28.26		
 Act21:28	Act21:28.t32	word	into	G1519	Act21:28.28		
-Act21:28	Act21:28.t33	word	the	G3588			Act21:28.07+Act21:28.09+Act21:28.11+Act21:28.14+Act21:28.17+Act21:28.29+Act21:28.33
+Act21:28	Act21:28.t33	word	the	G3588	Act21:28.29		
 Act21:28	Act21:28.t34	word	temple	G2411	Act21:28.30		
 Act21:28	Act21:28.t35	word	and	G2532	Act21:28.31		
 Act21:28	Act21:28.t36	word	defiled	G2840	Act21:28.32		
@@ -701,12 +701,12 @@ Act21:29	Act21:29.t3	word	had	G1510	Act21:29.01
 Act21:29	Act21:29.t4	word	previously	G4308	Act21:29.03		
 Act21:29	Act21:29.t5	word	seen	G4308	Act21:29.03		
 Act21:29	Act21:29.t6	word	Trophimus	G5161	Act21:29.04		
-Act21:29	Act21:29.t7	word	the	G3588			Act21:29.05+Act21:29.08+Act21:29.16+Act21:29.19
+Act21:29	Act21:29.t7	word	the	G3588	Act21:29.05		
 Act21:29	Act21:29.t8	word	Ephesian	G2180	Act21:29.06		
 Act21:29	Act21:29.t9	word	with	G4862	Act21:29.10		
 Act21:29	Act21:29.t10	word	him	G846	Act21:29.11		
 Act21:29	Act21:29.t11	word	in	G1722	Act21:29.07		
-Act21:29	Act21:29.t12	word	the	G3588			Act21:29.05+Act21:29.08+Act21:29.16+Act21:29.19
+Act21:29	Act21:29.t12	word	the	G3588	Act21:29.08		
 Act21:29	Act21:29.t13	word	city,	G4172	Act21:29.09		
 Act21:29	Act21:29.t14	word	[and]	G3543	None		
 Act21:29	Act21:29.t15	word	they	G3543	Act21:29.13		
@@ -717,7 +717,7 @@ Act21:29	Act21:29.t19	word	had	G1521	Act21:29.18
 Act21:29	Act21:29.t20	word	brought	G1521	Act21:29.18		
 Act21:29	Act21:29.t21	word	[him]	G3739	None		
 Act21:29	Act21:29.t22	word	into	G1519	Act21:29.15		
-Act21:29	Act21:29.t23	word	the	G3588			Act21:29.05+Act21:29.08+Act21:29.16+Act21:29.19
+Act21:29	Act21:29.t23	word	the	G3588	Act21:29.16		
 Act21:29	Act21:29.t24	word	temple.	G2411	Act21:29.17		
 Act21:30	Act21:30.t1	Paragraph Start					
 Act21:30	Act21:30.t2	word	The	G3588			Act21:30.03+Act21:30.09+Act21:30.13+Act21:30.18+Act21:30.23
@@ -727,7 +727,7 @@ Act21:30	Act21:30.t5	word	was	G2795	Act21:30.01
 Act21:30	Act21:30.t6	word	stirred	G2795	Act21:30.01		
 Act21:30	Act21:30.t7	word	up,	G2795	Act21:30.01		
 Act21:30	Act21:30.t8	word	and	G2532	Act21:30.06		
-Act21:30	Act21:30.t9	word	the	G3588			Act21:30.03+Act21:30.09+Act21:30.13+Act21:30.18+Act21:30.23
+Act21:30	Act21:30.t9	word	the	G3588	Act21:30.09		
 Act21:30	Act21:30.t10	word	people	G2992	Act21:30.10		
 Act21:30	Act21:30.t11	word	rushed	G4890	Act21:30.08		
 Act21:30	Act21:30.t12	word	together.	G4890	Act21:30.08		
@@ -739,12 +739,12 @@ Act21:30	Act21:30.t17	word	dragged	G1670	Act21:30.15
 Act21:30	Act21:30.t18	word	him	G846	Act21:30.16		
 Act21:30	Act21:30.t19	word	out	G1854	Act21:30.17		
 Act21:30	Act21:30.t20	word	of	G1854	Act21:30.17		
-Act21:30	Act21:30.t21	word	the	G3588			Act21:30.03+Act21:30.09+Act21:30.13+Act21:30.18+Act21:30.23
+Act21:30	Act21:30.t21	word	the	G3588	Act21:30.18		
 Act21:30	Act21:30.t22	word	temple,	G2411	Act21:30.19		
 Act21:30	Act21:30.t23	word	and	G2532	Act21:30.20		
 Act21:30	Act21:30.t24	word	at	G2112	Act21:30.21		
 Act21:30	Act21:30.t25	word	once	G2112	Act21:30.21		
-Act21:30	Act21:30.t26	word	the	G3588			Act21:30.03+Act21:30.09+Act21:30.13+Act21:30.18+Act21:30.23
+Act21:30	Act21:30.t26	word	the	G3588	Act21:30.23		
 Act21:30	Act21:30.t27	word	gates	G2374	Act21:30.24		
 Act21:30	Act21:30.t28	word	were	G2808	Act21:30.22		
 Act21:30	Act21:30.t29	word	shut.	G2808	Act21:30.22		
@@ -755,10 +755,10 @@ Act21:31	Act21:31.t4	word	trying	G2212	Act21:31.01
 Act21:31	Act21:31.t5	word	to	G615	Act21:31.04		
 Act21:31	Act21:31.t6	word	kill	G615	Act21:31.04		
 Act21:31	Act21:31.t7	word	him,	G846	Act21:31.03		
-Act21:31	Act21:31.t8	word	the	G3588			Act21:31.07+Act21:31.09
+Act21:31	Act21:31.t8	word	the	G3588	Act21:31.07		
 Act21:31	Act21:31.t9	word	commander	G5506	Act21:31.08		
 Act21:31	Act21:31.t10	word	of	G3588	Act21:31.09		
-Act21:31	Act21:31.t11	word	the	G3588			Act21:31.07+Act21:31.09
+Act21:31	Act21:31.t11	word	the	G3588	Act21:31.09		
 Act21:31	Act21:31.t12	word	[Roman]	G4686	None		
 Act21:31	Act21:31.t13	word	regiment	G4686	Act21:31.10		
 Act21:31	Act21:31.t14	Footnotes	Literally <i>the commander of the cohort</i>				
@@ -788,17 +788,17 @@ Act21:32	Act21:32.t14	word	[When	G3708	None
 Act21:32	Act21:32.t15	word	the	G3708			Act21:32.10+Act21:32.13+Act21:32.16+Act21:32.20
 Act21:32	Act21:32.t16	word	people]	G3708	None		
 Act21:32	Act21:32.t17	word	saw	G3708	Act21:32.12		
-Act21:32	Act21:32.t18	word	the	G3588			Act21:32.10+Act21:32.13+Act21:32.16+Act21:32.20
+Act21:32	Act21:32.t18	word	the	G3588	Act21:32.13		
 Act21:32	Act21:32.t19	word	commander	G5506	Act21:32.14		
 Act21:32	Act21:32.t20	word	and	G2532	Act21:32.15		
-Act21:32	Act21:32.t21	word	the	G3588			Act21:32.10+Act21:32.13+Act21:32.16+Act21:32.20
+Act21:32	Act21:32.t21	word	the	G3588	Act21:32.16		
 Act21:32	Act21:32.t22	word	soldiers,	G4757	Act21:32.17		
 Act21:32	Act21:32.t23	word	they	G3973	Act21:32.18		
 Act21:32	Act21:32.t24	word	stopped	G3973	Act21:32.18		
 Act21:32	Act21:32.t25	word	beating	G5180	Act21:32.19		
 Act21:32	Act21:32.t26	word	Paul.	G3972	Act21:32.21		
 Act21:33	Act21:33.t1	Paragraph Start					
-Act21:33	Act21:33.t2	word	The	G3588			Act21:33.03
+Act21:33	Act21:33.t2	word	The	G3588	Act21:33.03		
 Act21:33	Act21:33.t3	word	commander	G5506	Act21:33.04		
 Act21:33	Act21:33.t4	word	came	G1448	Act21:33.02		
 Act21:33	Act21:33.t5	word	up	G1448	Act21:33.02		
@@ -827,7 +827,7 @@ Act21:33	Act21:33.t27	word	done.	G4160	Act21:33.20
 Act21:34	Act21:34.t1	Paragraph Start					
 Act21:34	Act21:34.t2	word	[Some]	G1722	None		
 Act21:34	Act21:34.t3	word	in	G1722	Act21:34.06		
-Act21:34	Act21:34.t4	word	the	G3588			Act21:34.07+Act21:34.14+Act21:34.17+Act21:34.23
+Act21:34	Act21:34.t4	word	the	G3588	Act21:34.07		
 Act21:34	Act21:34.t5	word	crowd	G3793	Act21:34.08		
 Act21:34	Act21:34.t6	word	were	G2019	Act21:34.05		
 Act21:34	Act21:34.t7	word	shouting	G2019	Act21:34.05		
@@ -844,11 +844,11 @@ Act21:34	Act21:34.t17	word	could	G1410	Act21:34.10
 Act21:34	Act21:34.t18	word	not	G1410	Act21:34.10		
 Act21:34	Act21:34.t19	word	get	G1097	Act21:34.13		
 Act21:34	Act21:34.t20	word	at	G1097	Act21:34.13		
-Act21:34	Act21:34.t21	word	the	G3588			Act21:34.07+Act21:34.14+Act21:34.17+Act21:34.23
+Act21:34	Act21:34.t21	word	the	G3588	Act21:34.14		
 Act21:34	Act21:34.t22	word	truth	G804	Act21:34.15		
 Act21:34	Act21:34.t23	word	because	G1223	Act21:34.16		
 Act21:34	Act21:34.t24	word	of	G1223	Act21:34.16		
-Act21:34	Act21:34.t25	word	the	G3588			Act21:34.07+Act21:34.14+Act21:34.17+Act21:34.23
+Act21:34	Act21:34.t25	word	the	G3588	Act21:34.17		
 Act21:34	Act21:34.t26	word	uproar,	G2351	Act21:34.18		
 Act21:34	Act21:34.t27	word	he	G2753	Act21:34.12		
 Act21:34	Act21:34.t28	word	ordered	G2753	Act21:34.19		
@@ -857,12 +857,12 @@ Act21:34	Act21:34.t30	word	[Paul]	G846	None
 Act21:34	Act21:34.t31	word	be	G71	Act21:34.20		
 Act21:34	Act21:34.t32	word	brought	G71	Act21:34.20		
 Act21:34	Act21:34.t33	word	into	G1519	Act21:34.22		
-Act21:34	Act21:34.t34	word	the	G3588			Act21:34.07+Act21:34.14+Act21:34.17+Act21:34.23
+Act21:34	Act21:34.t34	word	the	G3588	Act21:34.23		
 Act21:34	Act21:34.t35	word	barracks.	G3925	Act21:34.24		
 Act21:35	Act21:35.t1	word	When	G3753	Act21:35.01		
 Act21:35	Act21:35.t2	word	[Paul]	G1096	None		
 Act21:35	Act21:35.t3	word	reached	G1096	Act21:35.03		
-Act21:35	Act21:35.t4	word	the	G3588			Act21:35.05+Act21:35.11+Act21:35.14+Act21:35.16
+Act21:35	Act21:35.t4	word	the	G3588	Act21:35.05		
 Act21:35	Act21:35.t5	word	steps,	G304	Act21:35.06		
 Act21:35	Act21:35.t6	word	he	G846	Act21:35.09		
 Act21:35	Act21:35.t7	word	had	G941	Act21:35.08		
@@ -870,17 +870,17 @@ Act21:35	Act21:35.t8	word	to	G941	Act21:35.08
 Act21:35	Act21:35.t9	word	be	G941	Act21:35.08		
 Act21:35	Act21:35.t10	word	carried	G941	Act21:35.08		
 Act21:35	Act21:35.t11	word	by	G5259	Act21:35.10		
-Act21:35	Act21:35.t12	word	the	G3588			Act21:35.05+Act21:35.11+Act21:35.14+Act21:35.16
+Act21:35	Act21:35.t12	word	the	G3588	Act21:35.11		
 Act21:35	Act21:35.t13	word	soldiers	G4757	Act21:35.12		
 Act21:35	Act21:35.t14	word	because	G1223	Act21:35.13		
 Act21:35	Act21:35.t15	word	of	G1223	Act21:35.13		
-Act21:35	Act21:35.t16	word	the	G3588			Act21:35.05+Act21:35.11+Act21:35.14+Act21:35.16
+Act21:35	Act21:35.t16	word	the	G3588	Act21:35.14		
 Act21:35	Act21:35.t17	word	violence	G970	Act21:35.15		
 Act21:35	Act21:35.t18	word	of	G3588	Act21:35.13		
-Act21:35	Act21:35.t19	word	the	G3588			Act21:35.05+Act21:35.11+Act21:35.14+Act21:35.16
+Act21:35	Act21:35.t19	word	the	G3588	Act21:35.16		
 Act21:35	Act21:35.t20	word	mob.	G3793	Act21:35.17		
 Act21:36	Act21:36.t1	word	For	G1063	Act21:36.02		
-Act21:36	Act21:36.t2	word	the	G3588			Act21:36.03+Act21:36.05
+Act21:36	Act21:36.t2	word	the	G3588	Act21:36.03		
 Act21:36	Act21:36.t3	word	crowd	G4128	Act21:36.04		
 Act21:36	Act21:36.t4	word	that	G190	Act21:36.01		
 Act21:36	Act21:36.t5	word	followed	G190	Act21:36.01		
@@ -900,11 +900,11 @@ Act21:37	Act21:37.t7	word	to	G1521	Act21:37.17
 Act21:37	Act21:37.t8	word	take	G1521	Act21:37.03		
 Act21:37	Act21:37.t9	word	Paul	G3972	Act21:37.08		
 Act21:37	Act21:37.t10	word	into	G1519	Act21:37.04		
-Act21:37	Act21:37.t11	word	the	G3588			Act21:37.05+Act21:37.07+Act21:37.10+Act21:37.19
+Act21:37	Act21:37.t11	word	the	G3588	Act21:37.05		
 Act21:37	Act21:37.t12	word	barracks,	G3925	Act21:37.06		
 Act21:37	Act21:37.t13	word	he	G3004	Act21:37.21		
 Act21:37	Act21:37.t14	word	asked	G3004	Act21:37.09		
-Act21:37	Act21:37.t15	word	the	G3588			Act21:37.05+Act21:37.07+Act21:37.10+Act21:37.19
+Act21:37	Act21:37.t15	word	the	G3588	Act21:37.10		
 Act21:37	Act21:37.t16	word	commander,	G5506	Act21:37.11		
 Act21:37	Act21:37.t17	word	“May	G1832	Act21:37.13		
 Act21:37	Act21:37.t18	word	I	G1473	Act21:37.13		
@@ -921,7 +921,7 @@ Act21:37	Act21:37.t28	word	[he]	G3588	None
 Act21:37	Act21:37.t29	word	replied.	G5346	Act21:37.21		
 Act21:38	Act21:38.t1	word	“Aren’t	G1510	Act21:38.04		
 Act21:38	Act21:38.t2	word	you	G4771	Act21:38.03		
-Act21:38	Act21:38.t3	word	the	G3588			Act21:38.05+Act21:38.07+Act21:38.10+Act21:38.16+Act21:38.18+Act21:38.21
+Act21:38	Act21:38.t3	word	the	G3588	Act21:38.05		
 Act21:38	Act21:38.t4	word	Egyptian	G124	Act21:38.06		
 Act21:38	Act21:38.t5	word	who	G3588	Act21:38.05		
 Act21:38	Act21:38.t6	word	incited	G387	Act21:38.12		
@@ -936,10 +936,10 @@ Act21:38	Act21:38.t14	word	four	G5070	Act21:38.19
 Act21:38	Act21:38.t15	word	thousand	G5070	Act21:38.19		
 Act21:38	Act21:38.t16	word	members	G435	Act21:38.20		
 Act21:38	Act21:38.t17	word	of	G3588	Act21:38.21		
-Act21:38	Act21:38.t18	word	the	G3588			Act21:38.05+Act21:38.07+Act21:38.10+Act21:38.16+Act21:38.18+Act21:38.21
+Act21:38	Act21:38.t18	word	the	G3588	Act21:38.21		
 Act21:38	Act21:38.t19	word	Assassins	G4607	Act21:38.22		
 Act21:38	Act21:38.t20	word	into	G1519	Act21:38.15		
-Act21:38	Act21:38.t21	word	the	G3588			Act21:38.05+Act21:38.07+Act21:38.10+Act21:38.16+Act21:38.18+Act21:38.21
+Act21:38	Act21:38.t21	word	the	G3588	Act21:38.16		
 Act21:38	Act21:38.t22	word	wilderness?”	G2048	Act21:38.17		
 Act21:39	Act21:39.t1	Paragraph Start					
 Act21:39	Act21:39.t2	word	But	G1161	Act21:39.02		
@@ -969,7 +969,7 @@ Act21:39	Act21:39.t25	word	me	G1473	Act21:39.21
 Act21:39	Act21:39.t26	word	to	G2980	Act21:39.23		
 Act21:39	Act21:39.t27	word	speak	G2980	Act21:39.22		
 Act21:39	Act21:39.t28	word	to	G4314	Act21:39.22		
-Act21:39	Act21:39.t29	word	the	G3588			Act21:39.03+Act21:39.11+Act21:39.24
+Act21:39	Act21:39.t29	word	the	G3588	Act21:39.24		
 Act21:39	Act21:39.t30	word	people.”	G2992	Act21:39.25		
 Act21:40	Act21:40.t1	Paragraph Start					
 Act21:40	Act21:40.t2	word	Having	G2010	Act21:40.01		
@@ -978,12 +978,12 @@ Act21:40	Act21:40.t4	word	permission,	G2010	Act21:40.01
 Act21:40	Act21:40.t5	word	Paul	G3972	Act21:40.05		
 Act21:40	Act21:40.t6	word	stood	G2476	Act21:40.06		
 Act21:40	Act21:40.t7	word	on	G1909	Act21:40.07		
-Act21:40	Act21:40.t8	word	the	G3588			Act21:40.04+Act21:40.08+Act21:40.11+Act21:40.13+Act21:40.20
+Act21:40	Act21:40.t8	word	the	G3588	Act21:40.08		
 Act21:40	Act21:40.t9	word	steps	G304	Act21:40.09		
 Act21:40	Act21:40.t10	word	[and]	G2678	None		
 Act21:40	Act21:40.t11	word	motioned	G2678	Act21:40.10		
 Act21:40	Act21:40.t12	word	to	G3588	Act21:40.13		
-Act21:40	Act21:40.t13	word	the	G3588			Act21:40.04+Act21:40.08+Act21:40.11+Act21:40.13+Act21:40.20
+Act21:40	Act21:40.t13	word	the	G3588	Act21:40.13		
 Act21:40	Act21:40.t14	word	crowd.	G2992	Act21:40.14		
 Act21:40	Act21:40.t15	word	A	G4183			Act21:40.04+Act21:40.08+Act21:40.11+Act21:40.13+Act21:40.20
 Act21:40	Act21:40.t16	word	great	G4183	Act21:40.15		

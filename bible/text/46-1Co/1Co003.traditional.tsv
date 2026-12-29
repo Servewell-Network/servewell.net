@@ -103,7 +103,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co3:5	1Co3:5.t15	word	you	G4100	1Co3:5.14		
 1Co3:5	1Co3:5.t16	word	believed,	G4100	1Co3:5.14		
 1Co3:5	1Co3:5.t17	word	as	G5613	1Co3:5.17		
-1Co3:5	1Co3:5.t18	word	the	G3588			1Co3:5.18
+1Co3:5	1Co3:5.t18	word	the	G3588	1Co3:5.18		
 1Co3:5	1Co3:5.t19	word	Lord	G2962	1Co3:5.19		
 1Co3:5	1Co3:5.t20	word	has	G1325	1Co3:5.20		
 1Co3:5	1Co3:5.t21	word	assigned	G1325	1Co3:5.20		
@@ -180,7 +180,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co3:10	1Co3:10.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../isaiah/28.htm#14|>Isaiah 28:14–22</a>; <a href =|../ephesians/2.htm#19|>Ephesians 2:19–22</a>; <a href =|../1_peter/2.htm|>1 Peter 2:1–8</a>)</span>				
 1Co3:10	1Co3:10.t3	Paragraph Start					
 1Co3:10	1Co3:10.t4	word	By	G2596	1Co3:10.01		
-1Co3:10	1Co3:10.t5	word	the	G3588			1Co3:10.02+1Co3:10.04+1Co3:10.06
+1Co3:10	1Co3:10.t5	word	the	G3588	1Co3:10.02		
 1Co3:10	1Co3:10.t6	word	grace	G5485	1Co3:10.03		
 1Co3:10	1Co3:10.t7	word	God	G2316	1Co3:10.05		
 1Co3:10	1Co3:10.t8	word	has	G1325	1Co3:10.07		
@@ -219,7 +219,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co3:11	1Co3:11.t7	word	foundation	G2310	1Co3:11.01		
 1Co3:11	1Co3:11.t8	word	other	G3844	1Co3:11.07		
 1Co3:11	1Co3:11.t9	word	than	G3844	1Co3:11.07		
-1Co3:11	1Co3:11.t10	word	the	G3588			1Co3:11.08+1Co3:11.13
+1Co3:11	1Co3:11.t10	word	the	G3588	1Co3:11.08		
 1Co3:11	1Co3:11.t11	word	[one]	G3588	None		
 1Co3:11	1Co3:11.t12	word	already	G2749	1Co3:11.09		
 1Co3:11	1Co3:11.t13	word	laid,	G2749	1Co3:11.09		
@@ -263,7 +263,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co3:13	1Co3:13.t18	word	with	G1722	1Co3:13.11		
 1Co3:13	1Co3:13.t19	word	fire,	G4442	1Co3:13.12		
 1Co3:13	1Co3:13.t20	word	and	G2532	1Co3:13.14		
-1Co3:13	1Co3:13.t21	word	the	G3588			1Co3:13.02+1Co3:13.06+1Co3:13.16+1Co3:13.20
+1Co3:13	1Co3:13.t21	word	the	G3588	1Co3:13.20		
 1Co3:13	1Co3:13.t22	word	fire	G4442	1Co3:13.21		
 1Co3:13	1Co3:13.t23	word	will	G1381	1Co3:13.23		
 1Co3:13	1Co3:13.t24	word	prove	G1381	1Co3:13.23		
@@ -390,7 +390,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co3:19	1Co3:19.t15	word	written:	G1125	1Co3:19.12		
 1Co3:19	1Co3:19.t16	word	“He	G3588	1Co3:19.14		
 1Co3:19	1Co3:19.t17	word	catches	G1405	1Co3:19.15		
-1Co3:19	1Co3:19.t18	word	the	G3588			1Co3:19.01+1Co3:19.04+1Co3:19.09+1Co3:19.14+1Co3:19.16+1Co3:19.19
+1Co3:19	1Co3:19.t18	word	the	G3588	1Co3:19.16		
 1Co3:19	1Co3:19.t19	word	wise	G4680	1Co3:19.17		
 1Co3:19	1Co3:19.t20	word	in	G1722	1Co3:19.18		
 1Co3:19	1Co3:19.t21	word	their	G846	1Co3:19.21		
@@ -402,10 +402,10 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co3:20	1Co3:20.t4	word	Lord	G2962	1Co3:20.03		
 1Co3:20	1Co3:20.t5	word	knows	G1097	1Co3:20.04		
 1Co3:20	1Co3:20.t6	word	that	G3754	1Co3:20.09		
-1Co3:20	1Co3:20.t7	word	the	G3588			1Co3:20.05+1Co3:20.07
+1Co3:20	1Co3:20.t7	word	the	G3588	1Co3:20.05		
 1Co3:20	1Co3:20.t8	word	thoughts	G1261	1Co3:20.06		
 1Co3:20	1Co3:20.t9	word	of	G3588	1Co3:20.07		
-1Co3:20	1Co3:20.t10	word	the	G3588			1Co3:20.05+1Co3:20.07
+1Co3:20	1Co3:20.t10	word	the	G3588	1Co3:20.07		
 1Co3:20	1Co3:20.t11	word	wise	G4680	1Co3:20.08		
 1Co3:20	1Co3:20.t12	word	are	G1510	1Co3:20.10		
 1Co3:20	1Co3:20.t13	word	futile.”	G3152	1Co3:20.11		

@@ -467,7 +467,7 @@ Lev25:19	Lev25:19.t16	word	dwell	H3427	Lev25:19.12
 Lev25:19	Lev25:19.t17	word	in	H983	Lev25:19.14		
 Lev25:19	Lev25:19.t18	word	safety	H983	Lev25:19.14		
 Lev25:19	Lev25:19.t19	word	in	H5921	Lev25:19.13		
-Lev25:19	Lev25:19.t20	word	the	H5921			Lev25:19.3
+Lev25:19	Lev25:19.t20	word	the	H5921	Lev25:19.3		
 Lev25:19	Lev25:19.t21	word	land.	H5921	Lev25:19.4		
 Lev25:20	Lev25:20.t1	Paragraph Start					
 Lev25:20	Lev25:20.t2	word	Now	H3588	Lev25:20.2		
@@ -1094,7 +1094,7 @@ Lev25:45	Lev25:45.t3	word	also	H1571	Lev25:45.2
 Lev25:45	Lev25:45.t4	word	purchase	H7069	Lev25:45.13		
 Lev25:45	Lev25:45.t5	word	them	H7069	Lev25:45.13		
 Lev25:45	Lev25:45.t6	word	from	H1121	Lev25:45.3		
-Lev25:45	Lev25:45.t7	word	the	H1121			Lev25:45.5+Lev25:45.7
+Lev25:45	Lev25:45.t7	word	the	H1121	Lev25:45.5		
 Lev25:45	Lev25:45.t8	word	foreigners	H8453	Lev25:45.6		
 Lev25:45	Lev25:45.t9	word	residing	H1481	Lev25:45.8		
 Lev25:45	Lev25:45.t10	word	among	H5973	Lev25:45.9		

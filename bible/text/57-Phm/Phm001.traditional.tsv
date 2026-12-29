@@ -72,7 +72,7 @@ Phm1:5	Phm1:5.t4	word	about	G191	Phm1:5.01
 Phm1:5	Phm1:5.t5	word	your	G2192	Phm1:5.09		
 Phm1:5	Phm1:5.t6	word	faith	G4102	Phm1:5.07		
 Phm1:5	Phm1:5.t7	word	in	G4314	Phm1:5.10		
-Phm1:5	Phm1:5.t8	word	the	G3588			Phm1:5.03+Phm1:5.06+Phm1:5.11+Phm1:5.17
+Phm1:5	Phm1:5.t8	word	the	G3588	Phm1:5.11		
 Phm1:5	Phm1:5.t9	word	Lord	G2962	Phm1:5.12		
 Phm1:5	Phm1:5.t10	word	Jesus	G2424	Phm1:5.13		
 Phm1:5	Phm1:5.t11	word	and	G2532	Phm1:5.14		
@@ -80,7 +80,7 @@ Phm1:5	Phm1:5.t12	word	your	G4771	Phm1:5.02
 Phm1:5	Phm1:5.t13	word	love	G26	Phm1:5.04		
 Phm1:5	Phm1:5.t14	word	for	G1519	Phm1:5.15		
 Phm1:5	Phm1:5.t15	word	all	G3956	Phm1:5.16		
-Phm1:5	Phm1:5.t16	word	the	G3588			Phm1:5.03+Phm1:5.06+Phm1:5.11+Phm1:5.17
+Phm1:5	Phm1:5.t16	word	the	G3588	Phm1:5.17		
 Phm1:5	Phm1:5.t17	word	saints.	G40	Phm1:5.18		
 Phm1:6	Phm1:6.t1	word	[I	G3704	None		
 Phm1:6	Phm1:6.t2	word	pray]	G3704	None		
@@ -88,7 +88,7 @@ Phm1:6	Phm1:6.t3	word	that	G3704	Phm1:6.01
 Phm1:6	Phm1:6.t4	word	your	G4771	Phm1:6.06		
 Phm1:6	Phm1:6.t5	word	partnership	G2842	Phm1:6.03		
 Phm1:6	Phm1:6.t6	word	in	G3588	Phm1:6.04		
-Phm1:6	Phm1:6.t7	word	the	G3588			Phm1:6.02+Phm1:6.04+Phm1:6.13
+Phm1:6	Phm1:6.t7	word	the	G3588	Phm1:6.04		
 Phm1:6	Phm1:6.t8	word	faith	G4102	Phm1:6.05		
 Phm1:6	Phm1:6.t9	word	may	G1096	Phm1:6.08		
 Phm1:6	Phm1:6.t10	word	become	G1096	Phm1:6.08		
@@ -119,10 +119,10 @@ Phm1:7	Phm1:7.t11	word	you,	G4771	Phm1:7.18
 Phm1:7	Phm1:7.t12	word	brother,	G80	Phm1:7.19		
 Phm1:7	Phm1:7.t13	word	have	G373	Phm1:7.16		
 Phm1:7	Phm1:7.t14	word	refreshed	G373	Phm1:7.16		
-Phm1:7	Phm1:7.t15	word	the	G3588			Phm1:7.08+Phm1:7.12+Phm1:7.14
+Phm1:7	Phm1:7.t15	word	the	G3588	Phm1:7.12		
 Phm1:7	Phm1:7.t16	word	hearts	G4698	Phm1:7.13		
 Phm1:7	Phm1:7.t17	word	of	G3588	Phm1:7.07		
-Phm1:7	Phm1:7.t18	word	the	G3588			Phm1:7.08+Phm1:7.12+Phm1:7.14
+Phm1:7	Phm1:7.t18	word	the	G3588	Phm1:7.14		
 Phm1:7	Phm1:7.t19	word	saints.	G40	Phm1:7.15		
 Phm1:8	Phm1:8.t1	Heading	Paul’s Appeal for Onesimus				
 Phm1:8	Phm1:8.t2	Paragraph Start					
@@ -238,7 +238,7 @@ Phm1:13	Phm1:13.t21	word	in	G1722	Phm1:13.12
 Phm1:13	Phm1:13.t22	word	[my]	G3588	None		
 Phm1:13	Phm1:13.t23	word	chains	G1199	Phm1:13.14		
 Phm1:13	Phm1:13.t24	word	for	G3588	Phm1:13.13		
-Phm1:13	Phm1:13.t25	word	the	G3588			Phm1:13.13+Phm1:13.15
+Phm1:13	Phm1:13.t25	word	the	G3588	Phm1:13.15		
 Phm1:13	Phm1:13.t26	word	gospel.	G2098	Phm1:13.16		
 Phm1:14	Phm1:14.t1	word	But	G1161	Phm1:14.18		
 Phm1:14	Phm1:14.t2	word	I	G2309	Phm1:14.07		
@@ -461,10 +461,10 @@ Phm1:24	Phm1:24.t8	word	my	G1473	Phm1:24.07
 Phm1:24	Phm1:24.t9	word	fellow	G4904	Phm1:24.06		
 Phm1:24	Phm1:24.t10	word	workers.	G4904	Phm1:24.06		
 Phm1:25	Phm1:25.t1	Paragraph Start					
-Phm1:25	Phm1:25.t2	word	The	G3588			Phm1:25.01+Phm1:25.03+Phm1:25.09
+Phm1:25	Phm1:25.t2	word	The	G3588	Phm1:25.01		
 Phm1:25	Phm1:25.t3	word	grace	G5485	Phm1:25.02		
 Phm1:25	Phm1:25.t4	word	of	G3588	Phm1:25.03		
-Phm1:25	Phm1:25.t5	word	the	G3588			Phm1:25.01+Phm1:25.03+Phm1:25.09
+Phm1:25	Phm1:25.t5	word	the	G3588	Phm1:25.03		
 Phm1:25	Phm1:25.t6	word	Lord	G2962	Phm1:25.04		
 Phm1:25	Phm1:25.t7	word	Jesus	G2424	Phm1:25.06		
 Phm1:25	Phm1:25.t8	word	Christ	G5547	Phm1:25.07		

@@ -5,7 +5,7 @@ Jhn8:1	Jhn8:1.t3	word	But	G1161	Jhn8:1.02
 Jhn8:1	Jhn8:1.t4	word	Jesus	G2424	Jhn8:1.01		
 Jhn8:1	Jhn8:1.t5	word	went	G4198	Jhn8:1.03		
 Jhn8:1	Jhn8:1.t6	word	to	G1519	Jhn8:1.04		
-Jhn8:1	Jhn8:1.t7	word	the	G3588			Jhn8:1.05+Jhn8:1.07
+Jhn8:1	Jhn8:1.t7	word	the	G3588	Jhn8:1.05		
 Jhn8:1	Jhn8:1.t8	word	Mount	G3735	Jhn8:1.06		
 Jhn8:1	Jhn8:1.t9	word	of	G1636	Jhn8:1.08		
 Jhn8:1	Jhn8:1.t10	word	Olives.	G1636	Jhn8:1.08		
@@ -18,12 +18,12 @@ Jhn8:2	Jhn8:2.t6	word	He	G3854	Jhn8:2.04
 Jhn8:2	Jhn8:2.t7	word	went	G3854	Jhn8:2.04		
 Jhn8:2	Jhn8:2.t8	word	[back]	G3854	None		
 Jhn8:2	Jhn8:2.t9	word	into	G1519	Jhn8:2.05		
-Jhn8:2	Jhn8:2.t10	word	the	G3588			Jhn8:2.06+Jhn8:2.10
+Jhn8:2	Jhn8:2.t10	word	the	G3588	Jhn8:2.06		
 Jhn8:2	Jhn8:2.t11	word	temple	G2411	Jhn8:2.07		
 Jhn8:2	Jhn8:2.t12	word	[courts].	G2411	None		
 Jhn8:2	Jhn8:2.t13	Footnotes	Literally <i>the temple</i>; also in verse 20				
 Jhn8:2	Jhn8:2.t14	word	All	G3956	Jhn8:2.09		
-Jhn8:2	Jhn8:2.t15	word	the	G3588			Jhn8:2.06+Jhn8:2.10
+Jhn8:2	Jhn8:2.t15	word	the	G3588	Jhn8:2.10		
 Jhn8:2	Jhn8:2.t16	word	people	G2992	Jhn8:2.11		
 Jhn8:2	Jhn8:2.t17	word	came	G2064	Jhn8:2.12		
 Jhn8:2	Jhn8:2.t18	word	to	G4314	Jhn8:2.13		
@@ -35,7 +35,7 @@ Jhn8:2	Jhn8:2.t23	word	down	G2523	Jhn8:2.16
 Jhn8:2	Jhn8:2.t24	word	to	G1321	Jhn8:2.17		
 Jhn8:2	Jhn8:2.t25	word	teach	G1321	Jhn8:2.17		
 Jhn8:2	Jhn8:2.t26	word	them.	G846	Jhn8:2.18		
-Jhn8:3	Jhn8:3.t1	word	The	G3588			Jhn8:3.03+Jhn8:3.06
+Jhn8:3	Jhn8:3.t1	word	The	G3588	Jhn8:3.03		
 Jhn8:3	Jhn8:3.t2	word	scribes	G1122	Jhn8:3.04		
 Jhn8:3	Jhn8:3.t3	word	and	G2532	Jhn8:3.05		
 Jhn8:3	Jhn8:3.t4	word	Pharisees,	G5330	Jhn8:3.07		
@@ -67,7 +67,7 @@ Jhn8:4	Jhn8:4.t10	word	act	G1888	Jhn8:4.10
 Jhn8:4	Jhn8:4.t11	word	of	G3431	Jhn8:4.11		
 Jhn8:4	Jhn8:4.t12	word	adultery.	G3431	Jhn8:4.11		
 Jhn8:5	Jhn8:5.t1	word	In	G1722	Jhn8:5.01		
-Jhn8:5	Jhn8:5.t2	word	the	G3588			Jhn8:5.03+Jhn8:5.08
+Jhn8:5	Jhn8:5.t2	word	the	G3588	Jhn8:5.03		
 Jhn8:5	Jhn8:5.t3	word	Law	G3551	Jhn8:5.04		
 Jhn8:5	Jhn8:5.t4	word	Moses	G3475	Jhn8:5.06		
 Jhn8:5	Jhn8:5.t5	word	commanded	G1781	Jhn8:5.07		
@@ -107,7 +107,7 @@ Jhn8:6	Jhn8:6.t22	word	began	G1125	Jhn8:6.17
 Jhn8:6	Jhn8:6.t23	word	to	G1125	Jhn8:6.17		
 Jhn8:6	Jhn8:6.t24	word	write	G1125	Jhn8:6.17		
 Jhn8:6	Jhn8:6.t25	word	on	G1519	Jhn8:6.18		
-Jhn8:6	Jhn8:6.t26	word	the	G3588			Jhn8:6.10+Jhn8:6.15+Jhn8:6.19
+Jhn8:6	Jhn8:6.t26	word	the	G3588	Jhn8:6.19		
 Jhn8:6	Jhn8:6.t27	word	ground	G1093	Jhn8:6.20		
 Jhn8:6	Jhn8:6.t28	word	with	G3588	Jhn8:6.16		
 Jhn8:6	Jhn8:6.t29	word	[His]	G1147	None		
@@ -153,7 +153,7 @@ Jhn8:8	Jhn8:8.t5	word	down	G2955	Jhn8:8.03
 Jhn8:8	Jhn8:8.t6	word	[and]	G1125	None		
 Jhn8:8	Jhn8:8.t7	word	wrote	G1125	Jhn8:8.04		
 Jhn8:8	Jhn8:8.t8	word	on	G1519	Jhn8:8.05		
-Jhn8:8	Jhn8:8.t9	word	the	G3588			Jhn8:8.06
+Jhn8:8	Jhn8:8.t9	word	the	G3588	Jhn8:8.06		
 Jhn8:8	Jhn8:8.t10	word	ground.	G1093	Jhn8:8.07		
 Jhn8:9	Jhn8:9.t1	Paragraph Start					
 Jhn8:9	Jhn8:9.t2	word	When	G191	Jhn8:9.03		
@@ -171,7 +171,7 @@ Jhn8:9	Jhn8:9.t13	word	by	G2596	Jhn8:9.05
 Jhn8:9	Jhn8:9.t14	word	one,	G1520	Jhn8:9.12		
 Jhn8:9	Jhn8:9.t15	word	beginning	G756	Jhn8:9.07		
 Jhn8:9	Jhn8:9.t16	word	with	G575	Jhn8:9.14		
-Jhn8:9	Jhn8:9.t17	word	the	G3588			Jhn8:9.01+Jhn8:9.06+Jhn8:9.15+Jhn8:9.18+Jhn8:9.23+Jhn8:9.26
+Jhn8:9	Jhn8:9.t17	word	the	G3588	Jhn8:9.15		
 Jhn8:9	Jhn8:9.t18	word	older	G4245	Jhn8:9.16		
 Jhn8:9	Jhn8:9.t19	word	ones,	G4245	Jhn8:9.16		
 Jhn8:9	Jhn8:9.t20	word	until	G2193	Jhn8:9.17		
@@ -180,7 +180,7 @@ Jhn8:9	Jhn8:9.t22	word	Jesus	G2424	Jhn8:9.24
 Jhn8:9	Jhn8:9.t23	word	was	G2641	Jhn8:9.21		
 Jhn8:9	Jhn8:9.t24	word	left,	G2641	Jhn8:9.21		
 Jhn8:9	Jhn8:9.t25	word	with	G2532	Jhn8:9.04		
-Jhn8:9	Jhn8:9.t26	word	the	G3588			Jhn8:9.01+Jhn8:9.06+Jhn8:9.15+Jhn8:9.18+Jhn8:9.23+Jhn8:9.26
+Jhn8:9	Jhn8:9.t26	word	the	G3588	Jhn8:9.26		
 Jhn8:9	Jhn8:9.t27	word	woman	G1135	Jhn8:9.27		
 Jhn8:9	Jhn8:9.t28	word	standing	G1510	Jhn8:9.30		
 Jhn8:9	Jhn8:9.t29	word	[there].	G3319	None		
@@ -244,10 +244,10 @@ Jhn8:12	Jhn8:12.t12	word	said,	G3004	Jhn8:12.07
 Jhn8:12	Jhn8:12.t13	Paragraph Start					
 Jhn8:12	Jhn8:12.t14	word	“I	G1473	Jhn8:12.08		
 Jhn8:12	Jhn8:12.t15	word	am	G1510	Jhn8:12.09		
-Jhn8:12	Jhn8:12.t16	word	the	G3588			Jhn8:12.05+Jhn8:12.10+Jhn8:12.12+Jhn8:12.14+Jhn8:12.21+Jhn8:12.25+Jhn8:12.27
+Jhn8:12	Jhn8:12.t16	word	the	G3588	Jhn8:12.10		
 Jhn8:12	Jhn8:12.t17	word	light	G5457	Jhn8:12.11		
 Jhn8:12	Jhn8:12.t18	word	of	G3588	Jhn8:12.12		
-Jhn8:12	Jhn8:12.t19	word	the	G3588			Jhn8:12.05+Jhn8:12.10+Jhn8:12.12+Jhn8:12.14+Jhn8:12.21+Jhn8:12.25+Jhn8:12.27
+Jhn8:12	Jhn8:12.t19	word	the	G3588	Jhn8:12.12		
 Jhn8:12	Jhn8:12.t20	word	world.	G2889	Jhn8:12.13		
 Jhn8:12	Jhn8:12.t21	word	Whoever	G3588	Jhn8:12.14		
 Jhn8:12	Jhn8:12.t22	word	follows	G190	Jhn8:12.15		
@@ -256,19 +256,19 @@ Jhn8:12	Jhn8:12.t24	word	will	G4043	Jhn8:12.19
 Jhn8:12	Jhn8:12.t25	word	never	G4043	Jhn8:12.19		
 Jhn8:12	Jhn8:12.t26	word	walk	G4043	Jhn8:12.19		
 Jhn8:12	Jhn8:12.t27	word	in	G1722	Jhn8:12.20		
-Jhn8:12	Jhn8:12.t28	word	the	G3588			Jhn8:12.05+Jhn8:12.10+Jhn8:12.12+Jhn8:12.14+Jhn8:12.21+Jhn8:12.25+Jhn8:12.27
+Jhn8:12	Jhn8:12.t28	word	the	G3588	Jhn8:12.21		
 Jhn8:12	Jhn8:12.t29	word	darkness,	G4653	Jhn8:12.22		
 Jhn8:12	Jhn8:12.t30	word	but	G235	Jhn8:12.23		
 Jhn8:12	Jhn8:12.t31	word	will	G2192	Jhn8:12.24		
 Jhn8:12	Jhn8:12.t32	word	have	G2192	Jhn8:12.24		
-Jhn8:12	Jhn8:12.t33	word	the	G3588			Jhn8:12.05+Jhn8:12.10+Jhn8:12.12+Jhn8:12.14+Jhn8:12.21+Jhn8:12.25+Jhn8:12.27
+Jhn8:12	Jhn8:12.t33	word	the	G3588	Jhn8:12.25		
 Jhn8:12	Jhn8:12.t34	word	light	G5457	Jhn8:12.26		
 Jhn8:12	Jhn8:12.t35	word	of	G2222	Jhn8:12.28		
 Jhn8:12	Jhn8:12.t36	word	life.”	G2222	Jhn8:12.28		
 Jhn8:12	Jhn8:12.t37	End Text	</span>				
 Jhn8:13	Jhn8:13.t1	Paragraph Start					
 Jhn8:13	Jhn8:13.t2	word	So	G3767	Jhn8:13.02		
-Jhn8:13	Jhn8:13.t3	word	the	G3588			Jhn8:13.04+Jhn8:13.10
+Jhn8:13	Jhn8:13.t3	word	the	G3588	Jhn8:13.04		
 Jhn8:13	Jhn8:13.t4	word	Pharisees	G5330	Jhn8:13.05		
 Jhn8:13	Jhn8:13.t5	word	said	G2036	Jhn8:13.01		
 Jhn8:13	Jhn8:13.t6	word	to	G846	Jhn8:13.03		
@@ -327,7 +327,7 @@ Jhn8:15	Jhn8:15.t1	word	You	G4771	Jhn8:15.01
 Jhn8:15	Jhn8:15.t2	word	judge	G2919	Jhn8:15.05		
 Jhn8:15	Jhn8:15.t3	word	according	G2596	Jhn8:15.02		
 Jhn8:15	Jhn8:15.t4	word	to	G2596	Jhn8:15.02		
-Jhn8:15	Jhn8:15.t5	word	the	G3588			Jhn8:15.03
+Jhn8:15	Jhn8:15.t5	word	the	G3588	Jhn8:15.03		
 Jhn8:15	Jhn8:15.t6	word	flesh;	G4561	Jhn8:15.04		
 Jhn8:15	Jhn8:15.t7	word	I	G1473	Jhn8:15.06		
 Jhn8:15	Jhn8:15.t8	word	judge	G2919	Jhn8:15.08		
@@ -366,7 +366,7 @@ Jhn8:17	Jhn8:17.t6	word	it	G1125	Jhn8:17.08
 Jhn8:17	Jhn8:17.t7	word	is	G1125	Jhn8:17.08		
 Jhn8:17	Jhn8:17.t8	word	written	G1125	Jhn8:17.08		
 Jhn8:17	Jhn8:17.t9	word	that	G3754	Jhn8:17.09		
-Jhn8:17	Jhn8:17.t10	word	the	G3588			Jhn8:17.03+Jhn8:17.06+Jhn8:17.12
+Jhn8:17	Jhn8:17.t10	word	the	G3588	Jhn8:17.12		
 Jhn8:17	Jhn8:17.t11	word	testimony	G3141	Jhn8:17.13		
 Jhn8:17	Jhn8:17.t12	word	of	G1417	Jhn8:17.10		
 Jhn8:17	Jhn8:17.t13	word	two	G1417	Jhn8:17.10		
@@ -433,11 +433,11 @@ Jhn8:20	Jhn8:20.t5	word	words	G4487	Jhn8:20.03
 Jhn8:20	Jhn8:20.t6	word	while	G1321	Jhn8:20.10		
 Jhn8:20	Jhn8:20.t7	word	teaching	G1321	Jhn8:20.10		
 Jhn8:20	Jhn8:20.t8	word	in	G1722	Jhn8:20.11		
-Jhn8:20	Jhn8:20.t9	word	the	G3588			Jhn8:20.02+Jhn8:20.05+Jhn8:20.08+Jhn8:20.12+Jhn8:20.21
+Jhn8:20	Jhn8:20.t9	word	the	G3588	Jhn8:20.12		
 Jhn8:20	Jhn8:20.t10	word	temple	G2411	Jhn8:20.13		
 Jhn8:20	Jhn8:20.t11	word	[courts],	G2411	None		
 Jhn8:20	Jhn8:20.t12	word	near	G1722	Jhn8:20.07		
-Jhn8:20	Jhn8:20.t13	word	the	G3588			Jhn8:20.02+Jhn8:20.05+Jhn8:20.08+Jhn8:20.12+Jhn8:20.21
+Jhn8:20	Jhn8:20.t13	word	the	G3588	Jhn8:20.08		
 Jhn8:20	Jhn8:20.t14	word	treasury.	G1049	Jhn8:20.09		
 Jhn8:20	Jhn8:20.t15	word	Yet	G2532	Jhn8:20.19		
 Jhn8:20	Jhn8:20.t16	word	no	G3762	Jhn8:20.15		
@@ -485,7 +485,7 @@ Jhn8:21	Jhn8:21.t31	word	come.”	G2064	Jhn8:21.24
 Jhn8:21	Jhn8:21.t32	End Text	</span>				
 Jhn8:22	Jhn8:22.t1	Paragraph Start					
 Jhn8:22	Jhn8:22.t2	word	So	G3767	Jhn8:22.02		
-Jhn8:22	Jhn8:22.t3	word	the	G3588			Jhn8:22.03
+Jhn8:22	Jhn8:22.t3	word	the	G3588	Jhn8:22.03		
 Jhn8:22	Jhn8:22.t4	word	Jews	G2453	Jhn8:22.04		
 Jhn8:22	Jhn8:22.t5	word	began	G2036			
 Jhn8:22	Jhn8:22.t6	word	to	G2036	Jhn8:22.16		
@@ -573,7 +573,7 @@ Jhn8:25	Jhn8:25.t12	word	been	G2980	Jhn8:25.17
 Jhn8:25	Jhn8:25.t13	word	telling	G2980	Jhn8:25.17		
 Jhn8:25	Jhn8:25.t14	word	you	G4771	Jhn8:25.18		
 Jhn8:25	Jhn8:25.t15	word	from	G3588	Jhn8:25.12		
-Jhn8:25	Jhn8:25.t16	word	the	G3588			Jhn8:25.10+Jhn8:25.12
+Jhn8:25	Jhn8:25.t16	word	the	G3588	Jhn8:25.12		
 Jhn8:25	Jhn8:25.t17	word	beginning,”	G746	Jhn8:25.13		
 Jhn8:25	Jhn8:25.t18	End Text	</span>				
 Jhn8:25	Jhn8:25.t19	word	Jesus	G2424	Jhn8:25.11		
@@ -591,7 +591,7 @@ Jhn8:26	Jhn8:26.t10	word	[much]	G2532	None
 Jhn8:26	Jhn8:26.t11	word	to	G2919	Jhn8:26.21		
 Jhn8:26	Jhn8:26.t12	word	judge.	G2919	Jhn8:26.07		
 Jhn8:26	Jhn8:26.t13	word	But	G235	Jhn8:26.08		
-Jhn8:26	Jhn8:26.t14	word	the	G3588			Jhn8:26.09+Jhn8:26.22
+Jhn8:26	Jhn8:26.t14	word	the	G3588	Jhn8:26.09		
 Jhn8:26	Jhn8:26.t15	word	[One	G3588	None		
 Jhn8:26	Jhn8:26.t16	word	who]	G3588	None		
 Jhn8:26	Jhn8:26.t17	word	sent	G3992	Jhn8:26.10		
@@ -607,7 +607,7 @@ Jhn8:26	Jhn8:26.t26	word	from	G3844	Jhn8:26.17
 Jhn8:26	Jhn8:26.t27	word	Him,	G846	Jhn8:26.18		
 Jhn8:26	Jhn8:26.t28	word	I	G2980	Jhn8:26.20		
 Jhn8:26	Jhn8:26.t29	word	tell	G2980	Jhn8:26.20		
-Jhn8:26	Jhn8:26.t30	word	the	G3588			Jhn8:26.09+Jhn8:26.22
+Jhn8:26	Jhn8:26.t30	word	the	G3588	Jhn8:26.22		
 Jhn8:26	Jhn8:26.t31	word	world.”	G2889	Jhn8:26.23		
 Jhn8:26	Jhn8:26.t32	End Text	</span>				
 Jhn8:27	Jhn8:27.t1	Paragraph Start					
@@ -621,7 +621,7 @@ Jhn8:27	Jhn8:27.t8	word	was	G2036	Jhn8:27.07
 Jhn8:27	Jhn8:27.t9	word	telling	G2036	Jhn8:27.07		
 Jhn8:27	Jhn8:27.t10	word	them	G846	Jhn8:27.06		
 Jhn8:27	Jhn8:27.t11	word	[about]	G3588	None		
-Jhn8:27	Jhn8:27.t12	word	the	G3588			Jhn8:27.04
+Jhn8:27	Jhn8:27.t12	word	the	G3588	Jhn8:27.04		
 Jhn8:27	Jhn8:27.t13	word	Father.	G3962	Jhn8:27.05		
 Jhn8:28	Jhn8:28.t1	word	So	G3767	Jhn8:28.02		
 Jhn8:28	Jhn8:28.t2	word	Jesus	G2424	Jhn8:28.05		
@@ -632,7 +632,7 @@ Jhn8:28	Jhn8:28.t6	word	you	G5312	Jhn8:28.07
 Jhn8:28	Jhn8:28.t7	word	have	G5312	Jhn8:28.07		
 Jhn8:28	Jhn8:28.t8	word	lifted	G5312	Jhn8:28.07		
 Jhn8:28	Jhn8:28.t9	word	up	G5312	Jhn8:28.07		
-Jhn8:28	Jhn8:28.t10	word	the	G3588			Jhn8:28.04+Jhn8:28.08+Jhn8:28.10+Jhn8:28.26
+Jhn8:28	Jhn8:28.t10	word	the	G3588	Jhn8:28.08		
 Jhn8:28	Jhn8:28.t11	word	Son	G5207	Jhn8:28.09		
 Jhn8:28	Jhn8:28.t12	word	of	G444	Jhn8:28.11		
 Jhn8:28	Jhn8:28.t13	word	Man,	G444	Jhn8:28.11		
@@ -656,7 +656,7 @@ Jhn8:28	Jhn8:28.t30	word	but	G235	Jhn8:28.22
 Jhn8:28	Jhn8:28.t31	word	speak	G2980	Jhn8:28.30		
 Jhn8:28	Jhn8:28.t32	word	exactly	G2531	Jhn8:28.23		
 Jhn8:28	Jhn8:28.t33	word	what	G3778	Jhn8:28.29		
-Jhn8:28	Jhn8:28.t34	word	the	G3588			Jhn8:28.04+Jhn8:28.08+Jhn8:28.10+Jhn8:28.26
+Jhn8:28	Jhn8:28.t34	word	the	G3588	Jhn8:28.26		
 Jhn8:28	Jhn8:28.t35	word	Father	G3962	Jhn8:28.27		
 Jhn8:28	Jhn8:28.t36	word	has	G1321	Jhn8:28.24		
 Jhn8:28	Jhn8:28.t37	word	taught	G1321	Jhn8:28.24		
@@ -720,10 +720,10 @@ Jhn8:32	Jhn8:32.t1	word	Then	G2532	Jhn8:32.01
 Jhn8:32	Jhn8:32.t2	word	you	G1097	Jhn8:32.02		
 Jhn8:32	Jhn8:32.t3	word	will	G1097	Jhn8:32.02		
 Jhn8:32	Jhn8:32.t4	word	know	G1097	Jhn8:32.02		
-Jhn8:32	Jhn8:32.t5	word	the	G3588			Jhn8:32.03+Jhn8:32.06
+Jhn8:32	Jhn8:32.t5	word	the	G3588	Jhn8:32.03		
 Jhn8:32	Jhn8:32.t6	word	truth,	G225	Jhn8:32.04		
 Jhn8:32	Jhn8:32.t7	word	and	G2532	Jhn8:32.05		
-Jhn8:32	Jhn8:32.t8	word	the	G3588			Jhn8:32.03+Jhn8:32.06
+Jhn8:32	Jhn8:32.t8	word	the	G3588	Jhn8:32.06		
 Jhn8:32	Jhn8:32.t9	word	truth	G225	Jhn8:32.07		
 Jhn8:32	Jhn8:32.t10	word	will	G1659	Jhn8:32.08		
 Jhn8:32	Jhn8:32.t11	word	set	G1659	Jhn8:32.08		
@@ -776,7 +776,7 @@ Jhn8:35	Jhn8:35.t3	word	{does}	G3756	None
 Jhn8:35	Jhn8:35.t4	word	not	G3756	Jhn8:35.04		
 Jhn8:35	Jhn8:35.t5	word	remain	G3306	Jhn8:35.05		
 Jhn8:35	Jhn8:35.t6	word	in	G1722	Jhn8:35.06		
-Jhn8:35	Jhn8:35.t7	word	the	G3588			Jhn8:35.01+Jhn8:35.07+Jhn8:35.10+Jhn8:35.12+Jhn8:35.17
+Jhn8:35	Jhn8:35.t7	word	the	G3588	Jhn8:35.07		
 Jhn8:35	Jhn8:35.t8	word	house	G3614	Jhn8:35.08		
 Jhn8:35	Jhn8:35.t9	word	forever,	G165	Jhn8:35.11		
 Jhn8:35	Jhn8:35.t10	word	[but]	G3588	None		
@@ -786,7 +786,7 @@ Jhn8:35	Jhn8:35.t13	word	remains	G3306	Jhn8:35.15
 Jhn8:35	Jhn8:35.t14	word	forever.	G165	Jhn8:35.18		
 Jhn8:36	Jhn8:36.t1	word	So	G3767	Jhn8:36.02		
 Jhn8:36	Jhn8:36.t2	word	if	G1437	Jhn8:36.01		
-Jhn8:36	Jhn8:36.t3	word	the	G3588			Jhn8:36.03
+Jhn8:36	Jhn8:36.t3	word	the	G3588	Jhn8:36.03		
 Jhn8:36	Jhn8:36.t4	word	Son	G5207	Jhn8:36.04		
 Jhn8:36	Jhn8:36.t5	word	sets	G1659	Jhn8:36.06		
 Jhn8:36	Jhn8:36.t6	word	you	G1659	Jhn8:36.05		
@@ -830,7 +830,7 @@ Jhn8:38	Jhn8:38.t8	word	in	G3844	Jhn8:38.04
 Jhn8:38	Jhn8:38.t9	word	the	G3844			Jhn8:38.05+Jhn8:38.15
 Jhn8:38	Jhn8:38.t10	word	presence	G3844	Jhn8:38.04		
 Jhn8:38	Jhn8:38.t11	word	of	G3844	Jhn8:38.04		
-Jhn8:38	Jhn8:38.t12	word	the	G3588			Jhn8:38.05+Jhn8:38.15
+Jhn8:38	Jhn8:38.t12	word	the	G3588	Jhn8:38.05		
 Jhn8:38	Jhn8:38.t13	word	Father,	G3962	Jhn8:38.06		
 Jhn8:38	Jhn8:38.t14	word	and	G2532	Jhn8:38.09		
 Jhn8:38	Jhn8:38.t15	word	you	G4771	Jhn8:38.10		
@@ -863,7 +863,7 @@ Jhn8:39	Jhn8:39.t18	Paragraph Start
 Jhn8:39	Jhn8:39.t19	word	“you	G4160	Jhn8:39.23		
 Jhn8:39	Jhn8:39.t20	word	would	G4160	Jhn8:39.23		
 Jhn8:39	Jhn8:39.t21	word	do	G4160	Jhn8:39.23		
-Jhn8:39	Jhn8:39.t22	word	the	G3588			Jhn8:39.05+Jhn8:39.12+Jhn8:39.16+Jhn8:39.19+Jhn8:39.21
+Jhn8:39	Jhn8:39.t22	word	the	G3588	Jhn8:39.19		
 Jhn8:39	Jhn8:39.t23	word	works	G2041	Jhn8:39.20		
 Jhn8:39	Jhn8:39.t24	word	of	G11	Jhn8:39.07		
 Jhn8:39	Jhn8:39.t25	word	Abraham.	G11	Jhn8:39.08		
@@ -881,7 +881,7 @@ Jhn8:40	Jhn8:40.t11	word	who	G3739	Jhn8:40.07
 Jhn8:40	Jhn8:40.t12	word	has	G2980	Jhn8:40.11		
 Jhn8:40	Jhn8:40.t13	word	told	G2980	Jhn8:40.11		
 Jhn8:40	Jhn8:40.t14	word	you	G4771	Jhn8:40.10		
-Jhn8:40	Jhn8:40.t15	word	the	G3588			Jhn8:40.08+Jhn8:40.15
+Jhn8:40	Jhn8:40.t15	word	the	G3588	Jhn8:40.08		
 Jhn8:40	Jhn8:40.t16	word	truth	G225	Jhn8:40.09		
 Jhn8:40	Jhn8:40.t17	word	that	G3739	Jhn8:40.12		
 Jhn8:40	Jhn8:40.t18	word	I	G191	Jhn8:40.13		
@@ -897,7 +897,7 @@ Jhn8:40	Jhn8:40.t27	word	thing.	G3778	Jhn8:40.17
 Jhn8:41	Jhn8:41.t1	word	You	G4771	Jhn8:41.01		
 Jhn8:41	Jhn8:41.t2	word	are	G4160	Jhn8:41.02		
 Jhn8:41	Jhn8:41.t3	word	doing	G4160	Jhn8:41.02		
-Jhn8:41	Jhn8:41.t4	word	the	G3588			Jhn8:41.03+Jhn8:41.05+Jhn8:41.19
+Jhn8:41	Jhn8:41.t4	word	the	G3588	Jhn8:41.03		
 Jhn8:41	Jhn8:41.t5	word	works	G2041	Jhn8:41.04		
 Jhn8:41	Jhn8:41.t6	word	of	G3588	Jhn8:41.05		
 Jhn8:41	Jhn8:41.t7	word	your	G4771	Jhn8:41.07		
@@ -976,7 +976,7 @@ Jhn8:44	Jhn8:44.t2	word	belong	G1510	Jhn8:44.07
 Jhn8:44	Jhn8:44.t3	word	to	G1510	Jhn8:44.07		
 Jhn8:44	Jhn8:44.t4	word	[your]	G3588	None		
 Jhn8:44	Jhn8:44.t5	word	father,	G3962	Jhn8:44.04		
-Jhn8:44	Jhn8:44.t6	word	the	G3588			Jhn8:44.03+Jhn8:44.05+Jhn8:44.09+Jhn8:44.11+Jhn8:44.23+Jhn8:44.35+Jhn8:44.38+Jhn8:44.45
+Jhn8:44	Jhn8:44.t6	word	the	G3588	Jhn8:44.05		
 Jhn8:44	Jhn8:44.t7	word	devil,	G1228	Jhn8:44.06		
 Jhn8:44	Jhn8:44.t8	word	and	G2532	Jhn8:44.08		
 Jhn8:44	Jhn8:44.t9	word	you	G2309	Jhn8:44.14		
@@ -996,7 +996,7 @@ Jhn8:44	Jhn8:44.t22	word	beginning,	G746	Jhn8:44.20
 Jhn8:44	Jhn8:44.t23	word	refusing	G3756	Jhn8:44.25		
 Jhn8:44	Jhn8:44.t24	word	to	G4739	Jhn8:44.15		
 Jhn8:44	Jhn8:44.t25	word	uphold	G4739	Jhn8:44.26		
-Jhn8:44	Jhn8:44.t26	word	the	G3588			Jhn8:44.03+Jhn8:44.05+Jhn8:44.09+Jhn8:44.11+Jhn8:44.23+Jhn8:44.35+Jhn8:44.38+Jhn8:44.45
+Jhn8:44	Jhn8:44.t26	word	the	G3588	Jhn8:44.23		
 Jhn8:44	Jhn8:44.t27	word	truth,	G225	Jhn8:44.24		
 Jhn8:44	Jhn8:44.t28	word	because	G3754	Jhn8:44.27		
 Jhn8:44	Jhn8:44.t29	word	there	G1510	Jhn8:44.29		
@@ -1019,7 +1019,7 @@ Jhn8:44	Jhn8:44.t45	word	is	G1510	Jhn8:44.43
 Jhn8:44	Jhn8:44.t46	word	a	G5583			Jhn8:44.03+Jhn8:44.05+Jhn8:44.09+Jhn8:44.11+Jhn8:44.23+Jhn8:44.35+Jhn8:44.38+Jhn8:44.45
 Jhn8:44	Jhn8:44.t47	word	liar	G5583	Jhn8:44.42		
 Jhn8:44	Jhn8:44.t48	word	and	G2532	Jhn8:44.44		
-Jhn8:44	Jhn8:44.t49	word	the	G3588			Jhn8:44.03+Jhn8:44.05+Jhn8:44.09+Jhn8:44.11+Jhn8:44.23+Jhn8:44.35+Jhn8:44.38+Jhn8:44.45
+Jhn8:44	Jhn8:44.t49	word	the	G3588	Jhn8:44.45		
 Jhn8:44	Jhn8:44.t50	word	father	G3962	Jhn8:44.46		
 Jhn8:44	Jhn8:44.t51	word	of	G846	Jhn8:44.47		
 Jhn8:44	Jhn8:44.t52	word	[lies].	G846	None		
@@ -1027,7 +1027,7 @@ Jhn8:45	Jhn8:45.t1	word	But	G1161	Jhn8:45.02
 Jhn8:45	Jhn8:45.t2	word	because	G3754	Jhn8:45.03		
 Jhn8:45	Jhn8:45.t3	word	I	G1473	Jhn8:45.01		
 Jhn8:45	Jhn8:45.t4	word	speak	G3004	Jhn8:45.06		
-Jhn8:45	Jhn8:45.t5	word	the	G3588			Jhn8:45.04
+Jhn8:45	Jhn8:45.t5	word	the	G3588	Jhn8:45.04		
 Jhn8:45	Jhn8:45.t6	word	truth,	G225	Jhn8:45.05		
 Jhn8:45	Jhn8:45.t7	word	you	G4100	Jhn8:45.08		
 Jhn8:45	Jhn8:45.t8	word	do	G4100	Jhn8:45.08		
@@ -1060,7 +1060,7 @@ Jhn8:47	Jhn8:47.t2	word	belongs	G1510	Jhn8:47.02
 Jhn8:47	Jhn8:47.t3	word	to	G1510	Jhn8:47.02		
 Jhn8:47	Jhn8:47.t4	word	God	G2316	Jhn8:47.05		
 Jhn8:47	Jhn8:47.t5	word	hears	G191	Jhn8:47.10		
-Jhn8:47	Jhn8:47.t6	word	the	G3588			Jhn8:47.01+Jhn8:47.04+Jhn8:47.06+Jhn8:47.08+Jhn8:47.18
+Jhn8:47	Jhn8:47.t6	word	the	G3588	Jhn8:47.06		
 Jhn8:47	Jhn8:47.t7	word	words	G4487	Jhn8:47.07		
 Jhn8:47	Jhn8:47.t8	word	of	G2316	Jhn8:47.09		
 Jhn8:47	Jhn8:47.t9	word	God.	G2316	Jhn8:47.09		
@@ -1080,7 +1080,7 @@ Jhn8:47	Jhn8:47.t22	word	to	G2316	Jhn8:47.19
 Jhn8:47	Jhn8:47.t23	word	God.”	G2316	Jhn8:47.19		
 Jhn8:48	Jhn8:48.t1	Heading	Before Abraham Was Born, I Am				
 Jhn8:48	Jhn8:48.t2	Paragraph Start					
-Jhn8:48	Jhn8:48.t3	word	The	G3588			Jhn8:48.03
+Jhn8:48	Jhn8:48.t3	word	The	G3588	Jhn8:48.03		
 Jhn8:48	Jhn8:48.t4	word	Jews	G2453	Jhn8:48.04		
 Jhn8:48	Jhn8:48.t5	word	answered	G611	Jhn8:48.01		
 Jhn8:48	Jhn8:48.t6	word	Him,	G846	Jhn8:48.07		
@@ -1164,14 +1164,14 @@ Jhn8:52	Jhn8:52.t7	word	have	G2192	Jhn8:52.10
 Jhn8:52	Jhn8:52.t8	word	a	G1140			Jhn8:52.04+Jhn8:52.14+Jhn8:52.21+Jhn8:52.30
 Jhn8:52	Jhn8:52.t9	word	demon!”	G1140	Jhn8:52.09		
 Jhn8:52	Jhn8:52.t10	word	declared	G2036	Jhn8:52.01		
-Jhn8:52	Jhn8:52.t11	word	the	G3588			Jhn8:52.04+Jhn8:52.14+Jhn8:52.21+Jhn8:52.30
+Jhn8:52	Jhn8:52.t11	word	the	G3588	Jhn8:52.04		
 Jhn8:52	Jhn8:52.t12	word	Jews.	G2453	Jhn8:52.05		
 Jhn8:52	Jhn8:52.t13	word	“Abraham	G11	Jhn8:52.11		
 Jhn8:52	Jhn8:52.t14	word	died,	G599	Jhn8:52.12		
 Jhn8:52	Jhn8:52.t15	word	and	G2532	Jhn8:52.13		
 Jhn8:52	Jhn8:52.t16	word	so	G2532	Jhn8:52.13		
 Jhn8:52	Jhn8:52.t17	word	did	G2532	Jhn8:52.13		
-Jhn8:52	Jhn8:52.t18	word	the	G3588			Jhn8:52.04+Jhn8:52.14+Jhn8:52.21+Jhn8:52.30
+Jhn8:52	Jhn8:52.t18	word	the	G3588	Jhn8:52.14		
 Jhn8:52	Jhn8:52.t19	word	prophets,	G4396	Jhn8:52.15		
 Jhn8:52	Jhn8:52.t20	word	yet	G2532	Jhn8:52.16		
 Jhn8:52	Jhn8:52.t21	word	You	G4771	Jhn8:52.17		
@@ -1197,7 +1197,7 @@ Jhn8:53	Jhn8:53.t8	word	[He]	G3748	None
 Jhn8:53	Jhn8:53.t9	word	died,	G599	Jhn8:53.10		
 Jhn8:53	Jhn8:53.t10	word	[as	G2532	None		
 Jhn8:53	Jhn8:53.t11	word	did]	G2532	None		
-Jhn8:53	Jhn8:53.t12	word	the	G3588			Jhn8:53.05+Jhn8:53.12
+Jhn8:53	Jhn8:53.t12	word	the	G3588	Jhn8:53.12		
 Jhn8:53	Jhn8:53.t13	word	prophets.	G4396	Jhn8:53.13		
 Jhn8:53	Jhn8:53.t14	word	Who	G5101	Jhn8:53.09		
 Jhn8:53	Jhn8:53.t15	word	do	G4160	Jhn8:53.18		
@@ -1217,7 +1217,7 @@ Jhn8:54	Jhn8:54.t9	word	My	G1473	Jhn8:54.06
 Jhn8:54	Jhn8:54.t10	word	glory	G1391	Jhn8:54.08		
 Jhn8:54	Jhn8:54.t11	word	means	G1510	Jhn8:54.11		
 Jhn8:54	Jhn8:54.t12	word	nothing.	G3762	Jhn8:54.10		
-Jhn8:54	Jhn8:54.t13	word	The	G3588			Jhn8:54.07+Jhn8:54.13+Jhn8:54.16
+Jhn8:54	Jhn8:54.t13	word	The	G3588	Jhn8:54.16		
 Jhn8:54	Jhn8:54.t14	word	[One	G3588	None		
 Jhn8:54	Jhn8:54.t15	word	who]	G3588	None		
 Jhn8:54	Jhn8:54.t16	word	glorifies	G1392	Jhn8:54.17		
@@ -1287,7 +1287,7 @@ Jhn8:56	Jhn8:56.t16	word	glad.”	G5463	Jhn8:56.15
 Jhn8:56	Jhn8:56.t17	End Text	</span>				
 Jhn8:57	Jhn8:57.t1	Paragraph Start					
 Jhn8:57	Jhn8:57.t2	word	Then	G3767	Jhn8:57.02		
-Jhn8:57	Jhn8:57.t3	word	the	G3588			Jhn8:57.03
+Jhn8:57	Jhn8:57.t3	word	the	G3588	Jhn8:57.03		
 Jhn8:57	Jhn8:57.t4	word	Jews	G2453	Jhn8:57.04		
 Jhn8:57	Jhn8:57.t5	word	said	G2036	Jhn8:57.01		
 Jhn8:57	Jhn8:57.t6	word	to	G4314	Jhn8:57.05		
@@ -1341,7 +1341,7 @@ Jhn8:59	Jhn8:59.t16	word	and	G2532	Jhn8:59.11
 Jhn8:59	Jhn8:59.t17	word	went	G1831	Jhn8:59.12		
 Jhn8:59	Jhn8:59.t18	word	out	G1537	Jhn8:59.13		
 Jhn8:59	Jhn8:59.t19	word	of	G1537	Jhn8:59.13		
-Jhn8:59	Jhn8:59.t20	word	the	G3588			Jhn8:59.14
+Jhn8:59	Jhn8:59.t20	word	the	G3588	Jhn8:59.14		
 Jhn8:59	Jhn8:59.t21	word	temple	G2411	Jhn8:59.15		
 Jhn8:59	Jhn8:59.t22	word	area.	G2411	Jhn8:59.15		
 Jhn8:59	Jhn8:59.t23	Footnotes	BYZ and TR include <i>going through the midst of them, and so He passed by</i>.				

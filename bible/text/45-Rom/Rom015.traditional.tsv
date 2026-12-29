@@ -9,10 +9,10 @@ Rom15:1	Rom15:1.t7	word	ought	G3784	Rom15:1.01
 Rom15:1	Rom15:1.t8	word	to	G941	Rom15:1.10		
 Rom15:1	Rom15:1.t9	word	bear	G941	Rom15:1.10		
 Rom15:1	Rom15:1.t10	word	with	G941	Rom15:1.10		
-Rom15:1	Rom15:1.t11	word	the	G3588			Rom15:1.04+Rom15:1.06+Rom15:1.08
+Rom15:1	Rom15:1.t11	word	the	G3588	Rom15:1.06		
 Rom15:1	Rom15:1.t12	word	shortcomings	G771	Rom15:1.07		
 Rom15:1	Rom15:1.t13	word	of	G3588	Rom15:1.08		
-Rom15:1	Rom15:1.t14	word	the	G3588			Rom15:1.04+Rom15:1.06+Rom15:1.08
+Rom15:1	Rom15:1.t14	word	the	G3588	Rom15:1.08		
 Rom15:1	Rom15:1.t15	word	weak	G102	Rom15:1.09		
 Rom15:1	Rom15:1.t16	word	and	G2532	Rom15:1.11		
 Rom15:1	Rom15:1.t17	word	not	G3361	Rom15:1.12		
@@ -45,7 +45,7 @@ Rom15:3	Rom15:3.t9	word	as	G2531	Rom15:3.09
 Rom15:3	Rom15:3.t10	word	it	G1125	Rom15:3.10		
 Rom15:3	Rom15:3.t11	word	is	G1125	Rom15:3.10		
 Rom15:3	Rom15:3.t12	word	written:	G1125	Rom15:3.10		
-Rom15:3	Rom15:3.t13	word	“The	G3588			Rom15:3.03+Rom15:3.11+Rom15:3.13
+Rom15:3	Rom15:3.t13	word	“The	G3588	Rom15:3.11		
 Rom15:3	Rom15:3.t14	word	insults	G3680	Rom15:3.12		
 Rom15:3	Rom15:3.t15	word	of	G3588	Rom15:3.13		
 Rom15:3	Rom15:3.t16	word	those	G3588	Rom15:3.13		
@@ -75,10 +75,10 @@ Rom15:4	Rom15:4.t15	word	that	G2443	Rom15:4.10
 Rom15:4	Rom15:4.t16	word	through	G1223	Rom15:4.11		
 Rom15:4	Rom15:4.t17	word	endurance	G5281	Rom15:4.13		
 Rom15:4	Rom15:4.t18	word	and	G2532	Rom15:4.14		
-Rom15:4	Rom15:4.t19	word	the	G3588			Rom15:4.06+Rom15:4.12+Rom15:4.16+Rom15:4.18+Rom15:4.20
+Rom15:4	Rom15:4.t19	word	the	G3588	Rom15:4.16		
 Rom15:4	Rom15:4.t20	word	encouragement	G3874	Rom15:4.17		
 Rom15:4	Rom15:4.t21	word	of	G3588	Rom15:4.18		
-Rom15:4	Rom15:4.t22	word	the	G3588			Rom15:4.06+Rom15:4.12+Rom15:4.16+Rom15:4.18+Rom15:4.20
+Rom15:4	Rom15:4.t22	word	the	G3588	Rom15:4.18		
 Rom15:4	Rom15:4.t23	word	Scriptures,	G1124	Rom15:4.19		
 Rom15:4	Rom15:4.t24	word	we	G2192	Rom15:4.22		
 Rom15:4	Rom15:4.t25	word	might	G2192	Rom15:4.22		
@@ -114,7 +114,7 @@ Rom15:6	Rom15:6.t8	word	voice	G4750	Rom15:6.05
 Rom15:6	Rom15:6.t9	word	you	G1392	Rom15:6.06		
 Rom15:6	Rom15:6.t10	word	may	G1392	Rom15:6.06		
 Rom15:6	Rom15:6.t11	word	glorify	G1392	Rom15:6.06		
-Rom15:6	Rom15:6.t12	word	the	G3588			Rom15:6.07+Rom15:6.11
+Rom15:6	Rom15:6.t12	word	the	G3588	Rom15:6.07		
 Rom15:6	Rom15:6.t13	word	God	G2316	Rom15:6.08		
 Rom15:6	Rom15:6.t14	word	and	G2532	Rom15:6.09		
 Rom15:6	Rom15:6.t15	word	Father	G3962	Rom15:6.10		
@@ -161,11 +161,11 @@ Rom15:8	Rom15:8.t17	word	God’s	G2316	Rom15:8.10
 Rom15:8	Rom15:8.t18	word	truth,	G225	Rom15:8.09		
 Rom15:8	Rom15:8.t19	word	to	G1519	Rom15:8.06		
 Rom15:8	Rom15:8.t20	word	confirm	G950	Rom15:8.13		
-Rom15:8	Rom15:8.t21	word	the	G3588			Rom15:8.12+Rom15:8.14+Rom15:8.16
+Rom15:8	Rom15:8.t21	word	the	G3588	Rom15:8.14		
 Rom15:8	Rom15:8.t22	word	promises	G1860	Rom15:8.15		
 Rom15:8	Rom15:8.t23	word	made	G1860	Rom15:8.15		
 Rom15:8	Rom15:8.t24	word	to	G3588	Rom15:8.14		
-Rom15:8	Rom15:8.t25	word	the	G3588			Rom15:8.12+Rom15:8.14+Rom15:8.16
+Rom15:8	Rom15:8.t25	word	the	G3588	Rom15:8.16		
 Rom15:8	Rom15:8.t26	word	patriarchs,	G3962	Rom15:8.17		
 Rom15:9	Rom15:9.t1	word	[so	G1161	None		
 Rom15:9	Rom15:9.t2	word	that]	G1161	None		
@@ -216,7 +216,7 @@ Rom15:11	Rom15:11.t2	word	And	G2532	Rom15:11.01
 Rom15:11	Rom15:11.t3	word	again:	G3825	Rom15:11.02		
 Rom15:11	Rom15:11.t4	Paragraph Start					
 Rom15:11	Rom15:11.t5	word	“Praise	G134	Rom15:11.03		
-Rom15:11	Rom15:11.t6	word	the	G3588			Rom15:11.05+Rom15:11.07+Rom15:11.13
+Rom15:11	Rom15:11.t6	word	the	G3588	Rom15:11.07		
 Rom15:11	Rom15:11.t7	word	Lord,	G2962	Rom15:11.08		
 Rom15:11	Rom15:11.t8	word	all	G3956	Rom15:11.04		
 Rom15:11	Rom15:11.t9	word	[you]	G3588	None		
@@ -236,7 +236,7 @@ Rom15:12	Rom15:12.t4	word	more,	G3825	Rom15:12.02
 Rom15:12	Rom15:12.t5	word	Isaiah	G2268	Rom15:12.03		
 Rom15:12	Rom15:12.t6	word	says:	G3004	Rom15:12.04		
 Rom15:12	Rom15:12.t7	Paragraph Start					
-Rom15:12	Rom15:12.t8	word	“The	G3588			Rom15:12.06+Rom15:12.08+Rom15:12.11
+Rom15:12	Rom15:12.t8	word	“The	G3588	Rom15:12.06		
 Rom15:12	Rom15:12.t9	word	Root	G4491	Rom15:12.07		
 Rom15:12	Rom15:12.t10	word	of	G2421	Rom15:12.09		
 Rom15:12	Rom15:12.t11	word	Jesse	G2421	Rom15:12.09		
@@ -332,7 +332,7 @@ Rom15:15	Rom15:15.t10	word	some	G3313	Rom15:15.07
 Rom15:15	Rom15:15.t11	word	points,	G3313	Rom15:15.07		
 Rom15:15	Rom15:15.t12	word	because	G1223	Rom15:15.11		
 Rom15:15	Rom15:15.t13	word	of	G1223	Rom15:15.11		
-Rom15:15	Rom15:15.t14	word	the	G3588			Rom15:15.12+Rom15:15.14+Rom15:15.18
+Rom15:15	Rom15:15.t14	word	the	G3588	Rom15:15.12		
 Rom15:15	Rom15:15.t15	word	grace	G5485	Rom15:15.13		
 Rom15:15	Rom15:15.t16	word	God	G2316	Rom15:15.19		
 Rom15:15	Rom15:15.t17	word	has	G1325	Rom15:15.15		
@@ -346,20 +346,20 @@ Rom15:16	Rom15:16.t5	word	of	G5547	Rom15:16.06
 Rom15:16	Rom15:16.t6	word	Christ	G5547	Rom15:16.06		
 Rom15:16	Rom15:16.t7	word	Jesus	G2424	Rom15:16.07		
 Rom15:16	Rom15:16.t8	word	to	G1519	Rom15:16.08		
-Rom15:16	Rom15:16.t9	word	the	G3588			Rom15:16.02+Rom15:16.09+Rom15:16.12+Rom15:16.14+Rom15:16.18+Rom15:16.20
+Rom15:16	Rom15:16.t9	word	the	G3588	Rom15:16.09		
 Rom15:16	Rom15:16.t10	word	Gentiles	G1484	Rom15:16.10		
 Rom15:16	Rom15:16.t11	word	in	G2418	Rom15:16.11		
 Rom15:16	Rom15:16.t12	word	the	G2418			Rom15:16.02+Rom15:16.09+Rom15:16.12+Rom15:16.14+Rom15:16.18+Rom15:16.20
 Rom15:16	Rom15:16.t13	word	priestly	G2418	Rom15:16.11		
 Rom15:16	Rom15:16.t14	word	service	G2418	Rom15:16.11		
 Rom15:16	Rom15:16.t15	word	of	G3588	Rom15:16.12		
-Rom15:16	Rom15:16.t16	word	the	G3588			Rom15:16.02+Rom15:16.09+Rom15:16.12+Rom15:16.14+Rom15:16.18+Rom15:16.20
+Rom15:16	Rom15:16.t16	word	the	G3588	Rom15:16.12		
 Rom15:16	Rom15:16.t17	word	gospel	G2098	Rom15:16.13		
 Rom15:16	Rom15:16.t18	word	of	G2316	Rom15:16.15		
 Rom15:16	Rom15:16.t19	word	God,	G2316	Rom15:16.15		
 Rom15:16	Rom15:16.t20	word	so	G2443	Rom15:16.16		
 Rom15:16	Rom15:16.t21	word	that	G2443	Rom15:16.16		
-Rom15:16	Rom15:16.t22	word	the	G3588			Rom15:16.02+Rom15:16.09+Rom15:16.12+Rom15:16.14+Rom15:16.18+Rom15:16.20
+Rom15:16	Rom15:16.t22	word	the	G3588	Rom15:16.20		
 Rom15:16	Rom15:16.t23	word	Gentiles	G1484	Rom15:16.21		
 Rom15:16	Rom15:16.t24	word	might	G1096	Rom15:16.17		
 Rom15:16	Rom15:16.t25	word	become	G1096	Rom15:16.17		
@@ -440,7 +440,7 @@ Rom15:19	Rom15:19.t27	word	I	G1473	Rom15:19.11
 Rom15:19	Rom15:19.t28	word	have	G4137	Rom15:19.19		
 Rom15:19	Rom15:19.t29	word	fully	G4137	Rom15:19.19		
 Rom15:19	Rom15:19.t30	word	proclaimed	G4137	Rom15:19.19		
-Rom15:19	Rom15:19.t31	word	the	G3588			Rom15:19.17+Rom15:19.20+Rom15:19.22
+Rom15:19	Rom15:19.t31	word	the	G3588	Rom15:19.20		
 Rom15:19	Rom15:19.t32	word	gospel	G2098	Rom15:19.21		
 Rom15:19	Rom15:19.t33	word	of	G5547	Rom15:19.23		
 Rom15:19	Rom15:19.t34	word	Christ.	G5547	Rom15:19.23		
@@ -575,7 +575,7 @@ Rom15:25	Rom15:25.t9	word	to	G1519	Rom15:25.04
 Rom15:25	Rom15:25.t10	word	Jerusalem	G2419	Rom15:25.05		
 Rom15:25	Rom15:25.t11	word	to	G1247	Rom15:25.06		
 Rom15:25	Rom15:25.t12	word	serve	G1247	Rom15:25.06		
-Rom15:25	Rom15:25.t13	word	the	G3588			Rom15:25.07
+Rom15:25	Rom15:25.t13	word	the	G3588	Rom15:25.07		
 Rom15:25	Rom15:25.t14	word	saints	G40	Rom15:25.08		
 Rom15:25	Rom15:25.t15	word	[there].	G40	None		
 Rom15:26	Rom15:26.t1	word	For	G1063	Rom15:26.02		
@@ -589,10 +589,10 @@ Rom15:26	Rom15:26.t8	word	make	G4160	Rom15:26.08
 Rom15:26	Rom15:26.t9	word	a	G5100			Rom15:26.10+Rom15:26.12+Rom15:26.14
 Rom15:26	Rom15:26.t10	word	contribution	G2842	Rom15:26.06		
 Rom15:26	Rom15:26.t11	word	for	G1519	Rom15:26.09		
-Rom15:26	Rom15:26.t12	word	the	G3588			Rom15:26.10+Rom15:26.12+Rom15:26.14
+Rom15:26	Rom15:26.t12	word	the	G3588	Rom15:26.10		
 Rom15:26	Rom15:26.t13	word	poor	G4434	Rom15:26.11		
 Rom15:26	Rom15:26.t14	word	among	G3588	Rom15:26.12		
-Rom15:26	Rom15:26.t15	word	the	G3588			Rom15:26.10+Rom15:26.12+Rom15:26.14
+Rom15:26	Rom15:26.t15	word	the	G3588	Rom15:26.12		
 Rom15:26	Rom15:26.t16	word	saints	G40	Rom15:26.13		
 Rom15:26	Rom15:26.t17	word	in	G1722	Rom15:26.15		
 Rom15:26	Rom15:26.t18	word	Jerusalem.	G2419	Rom15:26.16		
@@ -611,7 +611,7 @@ Rom15:27	Rom15:27.t12	word	to	G846	Rom15:27.06
 Rom15:27	Rom15:27.t13	word	them.	G846	Rom15:27.06		
 Rom15:27	Rom15:27.t14	word	For	G1063	Rom15:27.08		
 Rom15:27	Rom15:27.t15	word	if	G1487	Rom15:27.07		
-Rom15:27	Rom15:27.t16	word	the	G3588			Rom15:27.09+Rom15:27.13+Rom15:27.18
+Rom15:27	Rom15:27.t16	word	the	G3588	Rom15:27.13		
 Rom15:27	Rom15:27.t17	word	Gentiles	G1484	Rom15:27.14		
 Rom15:27	Rom15:27.t18	word	have	G2841	Rom15:27.12		
 Rom15:27	Rom15:27.t19	word	shared	G2841	Rom15:27.12		
@@ -688,10 +688,10 @@ Rom15:30	Rom15:30.t10	word	Jesus	G2424	Rom15:30.09
 Rom15:30	Rom15:30.t11	word	Christ	G5547	Rom15:30.10		
 Rom15:30	Rom15:30.t12	word	and	G2532	Rom15:30.11		
 Rom15:30	Rom15:30.t13	word	by	G1223	Rom15:30.12		
-Rom15:30	Rom15:30.t14	word	the	G3588			Rom15:30.06+Rom15:30.13+Rom15:30.15+Rom15:30.20+Rom15:30.25
+Rom15:30	Rom15:30.t14	word	the	G3588	Rom15:30.13		
 Rom15:30	Rom15:30.t15	word	love	G26	Rom15:30.14		
 Rom15:30	Rom15:30.t16	word	of	G3588	Rom15:30.15		
-Rom15:30	Rom15:30.t17	word	the	G3588			Rom15:30.06+Rom15:30.13+Rom15:30.15+Rom15:30.20+Rom15:30.25
+Rom15:30	Rom15:30.t17	word	the	G3588	Rom15:30.15		
 Rom15:30	Rom15:30.t18	word	Spirit,	G4151	Rom15:30.16		
 Rom15:30	Rom15:30.t19	word	to	G4865	Rom15:30.24		
 Rom15:30	Rom15:30.t20	word	join	G4865	Rom15:30.17		
@@ -712,7 +712,7 @@ Rom15:31	Rom15:31.t4	word	may	G4506	Rom15:31.02
 Rom15:31	Rom15:31.t5	word	be	G4506	Rom15:31.02		
 Rom15:31	Rom15:31.t6	word	delivered	G4506	Rom15:31.02		
 Rom15:31	Rom15:31.t7	word	from	G575	Rom15:31.03		
-Rom15:31	Rom15:31.t8	word	the	G3588			Rom15:31.04+Rom15:31.07+Rom15:31.11+Rom15:31.14+Rom15:31.18
+Rom15:31	Rom15:31.t8	word	the	G3588	Rom15:31.04		
 Rom15:31	Rom15:31.t9	word	unbelievers	G544	Rom15:31.05		
 Rom15:31	Rom15:31.t10	word	in	G1722	Rom15:31.06		
 Rom15:31	Rom15:31.t11	word	Judea,	G2449	Rom15:31.08		
@@ -726,7 +726,7 @@ Rom15:31	Rom15:31.t18	word	may	G1096	Rom15:31.20
 Rom15:31	Rom15:31.t19	word	be	G1096	Rom15:31.20		
 Rom15:31	Rom15:31.t20	word	acceptable	G2144	Rom15:31.17		
 Rom15:31	Rom15:31.t21	word	to	G3588	Rom15:31.18		
-Rom15:31	Rom15:31.t22	word	the	G3588			Rom15:31.04+Rom15:31.07+Rom15:31.11+Rom15:31.14+Rom15:31.18
+Rom15:31	Rom15:31.t22	word	the	G3588	Rom15:31.18		
 Rom15:31	Rom15:31.t23	word	saints	G40	Rom15:31.19		
 Rom15:31	Rom15:31.t24	word	[there],	G40	None		
 Rom15:32	Rom15:32.t1	word	so	G2443	Rom15:32.01		

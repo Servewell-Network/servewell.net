@@ -20,7 +20,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Pe3:1	1Pe3:1.t19	word	refuse	G544	1Pe3:1.12		
 1Pe3:1	1Pe3:1.t20	word	to	G544	1Pe3:1.12		
 1Pe3:1	1Pe3:1.t21	word	believe	G544	1Pe3:1.12		
-1Pe3:1	1Pe3:1.t22	word	the	G3588			1Pe3:1.05+1Pe3:1.13+1Pe3:1.16+1Pe3:1.17
+1Pe3:1	1Pe3:1.t22	word	the	G3588	1Pe3:1.13		
 1Pe3:1	1Pe3:1.t23	word	word,	G3056	1Pe3:1.14		
 1Pe3:1	1Pe3:1.t24	word	they	G2770	1Pe3:1.22		
 1Pe3:1	1Pe3:1.t25	word	will	G2770	1Pe3:1.22		
@@ -64,13 +64,13 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Pe3:3	1Pe3:3.t19	word	clothes,	G2440	1Pe3:3.13		
 1Pe3:4	1Pe3:4.t1	word	but	G235	1Pe3:4.01		
 1Pe3:4	1Pe3:4.t2	word	from	G3588	1Pe3:4.02		
-1Pe3:4	1Pe3:4.t3	word	the	G3588			1Pe3:4.02+1Pe3:4.04+1Pe3:4.08+1Pe3:4.10+1Pe3:4.18
+1Pe3:4	1Pe3:4.t3	word	the	G3588	1Pe3:4.02		
 1Pe3:4	1Pe3:4.t4	word	inner	G2927	1Pe3:4.03		
 1Pe3:4	1Pe3:4.t5	word	disposition	G444	1Pe3:4.06		
 1Pe3:4	1Pe3:4.t6	word	of	G3588	1Pe3:4.04		
 1Pe3:4	1Pe3:4.t7	word	[your]	G3588	None		
 1Pe3:4	1Pe3:4.t8	word	heart,	G2588	1Pe3:4.05		
-1Pe3:4	1Pe3:4.t9	word	the	G3588			1Pe3:4.02+1Pe3:4.04+1Pe3:4.08+1Pe3:4.10+1Pe3:4.18
+1Pe3:4	1Pe3:4.t9	word	the	G3588	1Pe3:4.08		
 1Pe3:4	1Pe3:4.t10	word	unfading	G862	1Pe3:4.09		
 1Pe3:4	1Pe3:4.t11	word	[beauty]	G862	1Pe3:4.09		
 1Pe3:4	1Pe3:4.t12	word	of	G3588	1Pe3:4.10		
@@ -89,7 +89,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Pe3:5	1Pe3:5.t2	word	this	G3779	1Pe3:5.01		
 1Pe3:5	1Pe3:5.t3	word	is	G3779	1Pe3:5.01		
 1Pe3:5	1Pe3:5.t4	word	how	G3779	1Pe3:5.01		
-1Pe3:5	1Pe3:5.t5	word	the	G3588			1Pe3:5.05+1Pe3:5.08+1Pe3:5.11+1Pe3:5.16
+1Pe3:5	1Pe3:5.t5	word	the	G3588	1Pe3:5.05		
 1Pe3:5	1Pe3:5.t6	word	holy	G40	1Pe3:5.06		
 1Pe3:5	1Pe3:5.t7	word	women	G1135	1Pe3:5.07		
 1Pe3:5	1Pe3:5.t8	word	of	G4218	1Pe3:5.03		

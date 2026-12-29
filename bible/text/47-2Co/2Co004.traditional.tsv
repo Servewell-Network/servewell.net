@@ -35,7 +35,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co4:2	2Co4:2.t15	word	do	G1389	2Co4:2.12		
 2Co4:2	2Co4:2.t16	word	we	G1389	2Co4:2.12		
 2Co4:2	2Co4:2.t17	word	distort	G1389	2Co4:2.12		
-2Co4:2	2Co4:2.t18	word	the	G3588			2Co4:2.03+2Co4:2.05+2Co4:2.13+2Co4:2.15+2Co4:2.18+2Co4:2.20+2Co4:2.29
+2Co4:2	2Co4:2.t18	word	the	G3588	2Co4:2.13		
 2Co4:2	2Co4:2.t19	word	word	G3056	2Co4:2.14		
 2Co4:2	2Co4:2.t20	word	of	G2316	2Co4:2.16		
 2Co4:2	2Co4:2.t21	word	God.	G2316	2Co4:2.16		
@@ -46,7 +46,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co4:2	2Co4:2.t26	word	open	G5321	2Co4:2.19		
 2Co4:2	2Co4:2.t27	word	proclamation	G5321	2Co4:2.19		
 2Co4:2	2Co4:2.t28	word	of	G3588	2Co4:2.20		
-2Co4:2	2Co4:2.t29	word	the	G3588			2Co4:2.03+2Co4:2.05+2Co4:2.13+2Co4:2.15+2Co4:2.18+2Co4:2.20+2Co4:2.29
+2Co4:2	2Co4:2.t29	word	the	G3588	2Co4:2.20		
 2Co4:2	2Co4:2.t30	word	truth,	G225	2Co4:2.21		
 2Co4:2	2Co4:2.t31	word	we	G4921	2Co4:2.22		
 2Co4:2	2Co4:2.t32	word	commend	G4921	2Co4:2.22		
@@ -76,14 +76,14 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co4:3	2Co4:3.t14	word	are	G622	2Co4:3.11		
 2Co4:3	2Co4:3.t15	word	perishing.	G622	2Co4:3.11		
 2Co4:4	2Co4:4.t1	Paragraph Start					
-2Co4:4	2Co4:4.t2	word	The	G3588			2Co4:4.03+2Co4:4.05+2Co4:4.09+2Co4:4.11+2Co4:4.14+2Co4:4.18+2Co4:4.20+2Co4:4.22+2Co4:4.24+2Co4:4.29
+2Co4:4	2Co4:4.t2	word	The	G3588	2Co4:4.03		
 2Co4:4	2Co4:4.t3	word	god	G2316	2Co4:4.04		
 2Co4:4	2Co4:4.t4	word	of	G3778	2Co4:4.05		
 2Co4:4	2Co4:4.t5	word	this	G3778	2Co4:4.07		
 2Co4:4	2Co4:4.t6	word	age	G165	2Co4:4.06		
 2Co4:4	2Co4:4.t7	word	has	G5186	2Co4:4.08		
 2Co4:4	2Co4:4.t8	word	blinded	G5186	2Co4:4.08		
-2Co4:4	2Co4:4.t9	word	the	G3588			2Co4:4.03+2Co4:4.05+2Co4:4.09+2Co4:4.11+2Co4:4.14+2Co4:4.18+2Co4:4.20+2Co4:4.22+2Co4:4.24+2Co4:4.29
+2Co4:4	2Co4:4.t9	word	the	G3588	2Co4:4.09		
 2Co4:4	2Co4:4.t10	word	minds	G3540	2Co4:4.10		
 2Co4:4	2Co4:4.t11	word	of	G3588	2Co4:4.09		
 2Co4:4	2Co4:4.t12	word	unbelievers,	G571	2Co4:4.12		
@@ -91,13 +91,13 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co4:4	2Co4:4.t14	word	they	G826	2Co4:4.16		
 2Co4:4	2Co4:4.t15	word	cannot	G826	2Co4:4.16		
 2Co4:4	2Co4:4.t16	word	see	G826	2Co4:4.16		
-2Co4:4	2Co4:4.t17	word	the	G3588			2Co4:4.03+2Co4:4.05+2Co4:4.09+2Co4:4.11+2Co4:4.14+2Co4:4.18+2Co4:4.20+2Co4:4.22+2Co4:4.24+2Co4:4.29
+2Co4:4	2Co4:4.t17	word	the	G3588	2Co4:4.18		
 2Co4:4	2Co4:4.t18	word	light	G5462	2Co4:4.19		
 2Co4:4	2Co4:4.t19	word	of	G3588	2Co4:4.20		
-2Co4:4	2Co4:4.t20	word	the	G3588			2Co4:4.03+2Co4:4.05+2Co4:4.09+2Co4:4.11+2Co4:4.14+2Co4:4.18+2Co4:4.20+2Co4:4.22+2Co4:4.24+2Co4:4.29
+2Co4:4	2Co4:4.t20	word	the	G3588	2Co4:4.20		
 2Co4:4	2Co4:4.t21	word	gospel	G2098	2Co4:4.21		
 2Co4:4	2Co4:4.t22	word	of	G3588	2Co4:4.22		
-2Co4:4	2Co4:4.t23	word	the	G3588			2Co4:4.03+2Co4:4.05+2Co4:4.09+2Co4:4.11+2Co4:4.14+2Co4:4.18+2Co4:4.20+2Co4:4.22+2Co4:4.24+2Co4:4.29
+2Co4:4	2Co4:4.t23	word	the	G3588	2Co4:4.22		
 2Co4:4	2Co4:4.t24	word	glory	G1391	2Co4:4.23		
 2Co4:4	2Co4:4.t25	word	of	G5547	2Co4:4.22		
 2Co4:4	2Co4:4.t26	word	Christ,	G5547	2Co4:4.25		
@@ -150,10 +150,10 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co4:6	2Co4:6.t22	word	[the]	G5462	None		
 2Co4:6	2Co4:6.t23	word	light	G5462	2Co4:6.17		
 2Co4:6	2Co4:6.t24	word	of	G3588	2Co4:6.18		
-2Co4:6	2Co4:6.t25	word	the	G3588			2Co4:6.02+2Co4:6.04+2Co4:6.13+2Co4:6.18+2Co4:6.20+2Co4:6.22
+2Co4:6	2Co4:6.t25	word	the	G3588	2Co4:6.18		
 2Co4:6	2Co4:6.t26	word	knowledge	G1108	2Co4:6.19		
 2Co4:6	2Co4:6.t27	word	of	G3588	2Co4:6.20		
-2Co4:6	2Co4:6.t28	word	the	G3588			2Co4:6.02+2Co4:6.04+2Co4:6.13+2Co4:6.18+2Co4:6.20+2Co4:6.22
+2Co4:6	2Co4:6.t28	word	the	G3588	2Co4:6.20		
 2Co4:6	2Co4:6.t29	word	glory	G1391	2Co4:6.21		
 2Co4:6	2Co4:6.t30	word	of	G2316	2Co4:6.23		
 2Co4:6	2Co4:6.t31	word	God	G2316	2Co4:6.23		
@@ -222,13 +222,13 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co4:10	2Co4:10.t6	word	in	G1722	2Co4:10.17		
 2Co4:10	2Co4:10.t7	word	[our]	G3588	None		
 2Co4:10	2Co4:10.t8	word	body	G4983	2Co4:10.19		
-2Co4:10	2Co4:10.t9	word	the	G3588			2Co4:10.02+2Co4:10.04+2Co4:10.08+2Co4:10.13+2Co4:10.15+2Co4:10.18
+2Co4:10	2Co4:10.t9	word	the	G3588	2Co4:10.02		
 2Co4:10	2Co4:10.t10	word	death	G3500	2Co4:10.03		
 2Co4:10	2Co4:10.t11	word	[of]	G2424	None		
 2Co4:10	2Co4:10.t12	word	Jesus,	G2424	2Co4:10.06		
 2Co4:10	2Co4:10.t13	word	so	G2443	2Co4:10.11		
 2Co4:10	2Co4:10.t14	word	that	G2443	2Co4:10.11		
-2Co4:10	2Co4:10.t15	word	the	G3588			2Co4:10.02+2Co4:10.04+2Co4:10.08+2Co4:10.13+2Co4:10.15+2Co4:10.18
+2Co4:10	2Co4:10.t15	word	the	G3588	2Co4:10.13		
 2Co4:10	2Co4:10.t16	word	life	G2222	2Co4:10.14		
 2Co4:10	2Co4:10.t17	word	of	G2424	2Co4:10.16		
 2Co4:10	2Co4:10.t18	word	Jesus	G2424	2Co4:10.16		
@@ -254,7 +254,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co4:11	2Co4:11.t13	word	sake,	G1223	2Co4:11.09		
 2Co4:11	2Co4:11.t14	word	so	G2443	2Co4:11.11		
 2Co4:11	2Co4:11.t15	word	that	G2443	2Co4:11.11		
-2Co4:11	2Co4:11.t16	word	the	G3588			2Co4:11.04+2Co4:11.13+2Co4:11.15+2Co4:11.19
+2Co4:11	2Co4:11.t16	word	the	G3588	2Co4:11.13		
 2Co4:11	2Co4:11.t17	word	life	G2222	2Co4:11.14		
 2Co4:11	2Co4:11.t18	word	of	G2424	2Co4:11.09		
 2Co4:11	2Co4:11.t19	word	Jesus	G2424	2Co4:11.10		
@@ -299,7 +299,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co4:13	2Co4:13.t16	word	we	G1473	2Co4:13.15		
 2Co4:13	2Co4:13.t17	word	who	G2192	2Co4:13.01		
 2Co4:13	2Co4:13.t18	word	have	G2192	2Co4:13.01		
-2Co4:13	2Co4:13.t19	word	the	G3588			2Co4:13.03+2Co4:13.06+2Co4:13.09
+2Co4:13	2Co4:13.t19	word	the	G3588	2Co4:13.03		
 2Co4:13	2Co4:13.t20	word	same	G846	2Co4:13.04		
 2Co4:13	2Co4:13.t21	word	spirit	G4151	2Co4:13.05		
 2Co4:13	2Co4:13.t22	word	of	G4102	2Co4:13.07		
@@ -311,11 +311,11 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co4:13	2Co4:13.t28	word	speak,	G2980	2Co4:13.19		
 2Co4:14	2Co4:14.t1	word	knowing	G1492	2Co4:14.01		
 2Co4:14	2Co4:14.t2	word	that	G3754	2Co4:14.02		
-2Co4:14	2Co4:14.t3	word	the	G3588			2Co4:14.03+2Co4:14.05
+2Co4:14	2Co4:14.t3	word	the	G3588	2Co4:14.03		
 2Co4:14	2Co4:14.t4	word	[One	G3588	None		
 2Co4:14	2Co4:14.t5	word	who]	G3588	None		
 2Co4:14	2Co4:14.t6	word	raised	G1453	2Co4:14.04		
-2Co4:14	2Co4:14.t7	word	the	G3588			2Co4:14.03+2Co4:14.05
+2Co4:14	2Co4:14.t7	word	the	G3588	2Co4:14.05		
 2Co4:14	2Co4:14.t8	word	Lord	G2962	2Co4:14.06		
 2Co4:14	2Co4:14.t9	word	Jesus	G2424	2Co4:14.07		
 2Co4:14	2Co4:14.t10	Footnotes	SBL <i>who raised Jesus</i>				
@@ -341,7 +341,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co4:15	2Co4:15.t6	word	benefit,	G1223	2Co4:15.04		
 2Co4:15	2Co4:15.t7	word	so	G2443	2Co4:15.06		
 2Co4:15	2Co4:15.t8	word	that	G2443	2Co4:15.06		
-2Co4:15	2Co4:15.t9	word	the	G3588			2Co4:15.01+2Co4:15.07+2Co4:15.11+2Co4:15.13+2Co4:15.17+2Co4:15.19
+2Co4:15	2Co4:15.t9	word	the	G3588	2Co4:15.07		
 2Co4:15	2Co4:15.t10	word	grace	G5485	2Co4:15.08		
 2Co4:15	2Co4:15.t11	word	that	G4121	2Co4:15.06		
 2Co4:15	2Co4:15.t12	word	is	G4121	2Co4:15.09		
@@ -357,7 +357,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co4:15	2Co4:15.t22	word	to	G4052	2Co4:15.16		
 2Co4:15	2Co4:15.t23	word	overflow,	G4052	2Co4:15.15		
 2Co4:15	2Co4:15.t24	word	to	G1519	2Co4:15.16		
-2Co4:15	2Co4:15.t25	word	the	G3588			2Co4:15.01+2Co4:15.07+2Co4:15.11+2Co4:15.13+2Co4:15.17+2Co4:15.19
+2Co4:15	2Co4:15.t25	word	the	G3588	2Co4:15.17		
 2Co4:15	2Co4:15.t26	word	glory	G1391	2Co4:15.18		
 2Co4:15	2Co4:15.t27	word	of	G2316	2Co4:15.20		
 2Co4:15	2Co4:15.t28	word	God.	G2316	2Co4:15.20		

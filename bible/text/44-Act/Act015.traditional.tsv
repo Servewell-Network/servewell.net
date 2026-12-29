@@ -11,7 +11,7 @@ Act15:1	Act15:1.t9	word	Judea	G2449	Act15:1.06
 Act15:1	Act15:1.t10	word	[and]	G1321	None		
 Act15:1	Act15:1.t11	word	were	G1321	Act15:1.07		
 Act15:1	Act15:1.t12	word	teaching	G1321	Act15:1.07		
-Act15:1	Act15:1.t13	word	the	G3588			Act15:1.05+Act15:1.08+Act15:1.14+Act15:1.16
+Act15:1	Act15:1.t13	word	the	G3588	Act15:1.08		
 Act15:1	Act15:1.t14	word	brothers,	G80	Act15:1.09		
 Act15:1	Act15:1.t15	word	“Unless	G1437	Act15:1.11		
 Act15:1	Act15:1.t16	word	you	G4059	Act15:1.13		
@@ -19,7 +19,7 @@ Act15:1	Act15:1.t17	word	are	G4059	Act15:1.13
 Act15:1	Act15:1.t18	word	circumcised	G4059	Act15:1.13		
 Act15:1	Act15:1.t19	word	according	G3588	Act15:1.14		
 Act15:1	Act15:1.t20	word	to	G3588	Act15:1.14		
-Act15:1	Act15:1.t21	word	the	G3588			Act15:1.05+Act15:1.08+Act15:1.14+Act15:1.16
+Act15:1	Act15:1.t21	word	the	G3588	Act15:1.14		
 Act15:1	Act15:1.t22	word	custom	G1485	Act15:1.15		
 Act15:1	Act15:1.t23	word	of	G3475	Act15:1.17		
 Act15:1	Act15:1.t24	word	Moses,	G3475	Act15:1.17		
@@ -52,7 +52,7 @@ Act15:2	Act15:2.t22	word	to	G1519	Act15:2.30
 Act15:2	Act15:2.t23	word	Jerusalem	G2419	Act15:2.31		
 Act15:2	Act15:2.t24	word	to	G4314	Act15:2.25		
 Act15:2	Act15:2.t25	word	[see]	G4314	None		
-Act15:2	Act15:2.t26	word	the	G3588			Act15:2.08+Act15:2.11+Act15:2.26+Act15:2.33
+Act15:2	Act15:2.t26	word	the	G3588	Act15:2.26		
 Act15:2	Act15:2.t27	word	apostles	G652	Act15:2.27		
 Act15:2	Act15:2.t28	word	and	G2532	Act15:2.28		
 Act15:2	Act15:2.t29	word	elders	G4245	Act15:2.29		
@@ -65,7 +65,7 @@ Act15:3	Act15:3.t3	word	on	G4311	Act15:3.04
 Act15:3	Act15:3.t4	word	their	G4311	Act15:3.04		
 Act15:3	Act15:3.t5	word	way	G4311	Act15:3.04		
 Act15:3	Act15:3.t6	word	by	G5259	Act15:3.05		
-Act15:3	Act15:3.t7	word	the	G3588			Act15:3.01+Act15:3.06+Act15:3.09+Act15:3.15+Act15:3.17+Act15:3.24
+Act15:3	Act15:3.t7	word	the	G3588	Act15:3.06		
 Act15:3	Act15:3.t8	word	church,	G1577	Act15:3.07		
 Act15:3	Act15:3.t9	word	they	G3588	Act15:3.01		
 Act15:3	Act15:3.t10	word	passed	G1330	Act15:3.08		
@@ -74,10 +74,10 @@ Act15:3	Act15:3.t12	word	Phoenicia	G5403	Act15:3.11
 Act15:3	Act15:3.t13	word	and	G2532	Act15:3.12		
 Act15:3	Act15:3.t14	word	Samaria,	G4540	Act15:3.13		
 Act15:3	Act15:3.t15	word	recounting	G1555	Act15:3.14		
-Act15:3	Act15:3.t16	word	the	G3588			Act15:3.01+Act15:3.06+Act15:3.09+Act15:3.15+Act15:3.17+Act15:3.24
+Act15:3	Act15:3.t16	word	the	G3588	Act15:3.15		
 Act15:3	Act15:3.t17	word	conversion	G1995	Act15:3.16		
 Act15:3	Act15:3.t18	word	of	G3588	Act15:3.17		
-Act15:3	Act15:3.t19	word	the	G3588			Act15:3.01+Act15:3.06+Act15:3.09+Act15:3.15+Act15:3.17+Act15:3.24
+Act15:3	Act15:3.t19	word	the	G3588	Act15:3.17		
 Act15:3	Act15:3.t20	word	Gentiles	G1484	Act15:3.18		
 Act15:3	Act15:3.t21	word	and	G2532	Act15:3.19		
 Act15:3	Act15:3.t22	word	bringing	G4160	Act15:3.20		
@@ -85,7 +85,7 @@ Act15:3	Act15:3.t23	word	great	G3173	Act15:3.22
 Act15:3	Act15:3.t24	word	joy	G5479	Act15:3.21		
 Act15:3	Act15:3.t25	word	to	G3956	Act15:3.23		
 Act15:3	Act15:3.t26	word	all	G3956	Act15:3.23		
-Act15:3	Act15:3.t27	word	the	G3588			Act15:3.01+Act15:3.06+Act15:3.09+Act15:3.15+Act15:3.17+Act15:3.24
+Act15:3	Act15:3.t27	word	the	G3588	Act15:3.24		
 Act15:3	Act15:3.t28	word	brothers.	G80	Act15:3.25		
 Act15:4	Act15:4.t1	word	[On]	G1161	None		
 Act15:4	Act15:4.t2	word	their	G3854	Act15:4.01		
@@ -96,7 +96,7 @@ Act15:4	Act15:4.t6	word	they	G3858	Act15:4.05
 Act15:4	Act15:4.t7	word	were	G3858	Act15:4.05		
 Act15:4	Act15:4.t8	word	welcomed	G3858	Act15:4.05		
 Act15:4	Act15:4.t9	word	by	G575	Act15:4.06		
-Act15:4	Act15:4.t10	word	the	G3588			Act15:4.07+Act15:4.10+Act15:4.13+Act15:4.18
+Act15:4	Act15:4.t10	word	the	G3588	Act15:4.07		
 Act15:4	Act15:4.t11	word	church	G1577	Act15:4.08		
 Act15:4	Act15:4.t12	word	and	G2532	Act15:4.09		
 Act15:4	Act15:4.t13	word	apostles	G652	Act15:4.11		
@@ -120,10 +120,10 @@ Act15:5	Act15:5.t4	word	But	G1161	Act15:5.02
 Act15:5	Act15:5.t5	word	some	G5100	Act15:5.03		
 Act15:5	Act15:5.t6	word	believers	G4100	Act15:5.10		
 Act15:5	Act15:5.t7	word	from	G575	Act15:5.05		
-Act15:5	Act15:5.t8	word	the	G3588			Act15:5.04+Act15:5.06+Act15:5.08+Act15:5.19
+Act15:5	Act15:5.t8	word	the	G3588	Act15:5.06		
 Act15:5	Act15:5.t9	word	party	G139	Act15:5.07		
 Act15:5	Act15:5.t10	word	of	G3588	Act15:5.05		
-Act15:5	Act15:5.t11	word	the	G3588			Act15:5.04+Act15:5.06+Act15:5.08+Act15:5.19
+Act15:5	Act15:5.t11	word	the	G3588	Act15:5.08		
 Act15:5	Act15:5.t12	word	Pharisees	G5330	Act15:5.09		
 Act15:5	Act15:5.t13	word	stood	G1817	Act15:5.01		
 Act15:5	Act15:5.t14	word	up	G1817	Act15:5.01		
@@ -138,12 +138,12 @@ Act15:5	Act15:5.t22	word	and	G5037	Act15:5.17
 Act15:5	Act15:5.t23	word	required	G3853	Act15:5.16		
 Act15:5	Act15:5.t24	word	to	G5083	Act15:5.18		
 Act15:5	Act15:5.t25	word	obey	G5083	Act15:5.18		
-Act15:5	Act15:5.t26	word	the	G3588			Act15:5.04+Act15:5.06+Act15:5.08+Act15:5.19
+Act15:5	Act15:5.t26	word	the	G3588	Act15:5.19		
 Act15:5	Act15:5.t27	word	law	G3551	Act15:5.20		
 Act15:5	Act15:5.t28	word	of	G3475	Act15:5.05		
 Act15:5	Act15:5.t29	word	Moses.”	G3475	Act15:5.21		
 Act15:6	Act15:6.t1	word	[So]	G5037	None		
-Act15:6	Act15:6.t2	word	the	G3588			Act15:6.03+Act15:6.06+Act15:6.10
+Act15:6	Act15:6.t2	word	the	G3588	Act15:6.03		
 Act15:6	Act15:6.t3	word	apostles	G652	Act15:6.04		
 Act15:6	Act15:6.t4	word	and	G2532	Act15:6.05		
 Act15:6	Act15:6.t5	word	elders	G4245	Act15:6.07		
@@ -179,17 +179,17 @@ Act15:7	Act15:7.t23	word	choice	G1586	Act15:7.20
 Act15:7	Act15:7.t24	word	among	G1722	Act15:7.18		
 Act15:7	Act15:7.t25	word	you	G4771	Act15:7.19		
 Act15:7	Act15:7.t26	word	[that]	G3588	None		
-Act15:7	Act15:7.t27	word	the	G3588			Act15:7.21+Act15:7.24+Act15:7.28+Act15:7.30+Act15:7.32
+Act15:7	Act15:7.t27	word	the	G3588	Act15:7.28		
 Act15:7	Act15:7.t28	word	Gentiles	G1484	Act15:7.29		
 Act15:7	Act15:7.t29	word	would	G191	Act15:7.27		
 Act15:7	Act15:7.t30	word	hear	G191	Act15:7.27		
 Act15:7	Act15:7.t31	word	from	G1223	Act15:7.15		
 Act15:7	Act15:7.t32	word	my	G1473	Act15:7.25		
 Act15:7	Act15:7.t33	word	lips	G4750	Act15:7.25		
-Act15:7	Act15:7.t34	word	the	G3588			Act15:7.21+Act15:7.24+Act15:7.28+Act15:7.30+Act15:7.32
+Act15:7	Act15:7.t34	word	the	G3588	Act15:7.30		
 Act15:7	Act15:7.t35	word	message	G3056	Act15:7.31		
 Act15:7	Act15:7.t36	word	of	G3588	Act15:7.32		
-Act15:7	Act15:7.t37	word	the	G3588			Act15:7.21+Act15:7.24+Act15:7.28+Act15:7.30+Act15:7.32
+Act15:7	Act15:7.t37	word	the	G3588	Act15:7.32		
 Act15:7	Act15:7.t38	word	gospel	G2098	Act15:7.33		
 Act15:7	Act15:7.t39	word	and	G2532	Act15:7.34		
 Act15:7	Act15:7.t40	word	believe.	G4100	Act15:7.35		
@@ -197,14 +197,14 @@ Act15:8	Act15:8.t1	word	And	G2532	Act15:8.01
 Act15:8	Act15:8.t2	word	God,	G2316	Act15:8.04		
 Act15:8	Act15:8.t3	word	who	G3588	Act15:8.02		
 Act15:8	Act15:8.t4	word	knows	G2589	Act15:8.03		
-Act15:8	Act15:8.t5	word	the	G2589			Act15:8.02+Act15:8.09+Act15:8.11
+Act15:8	Act15:8.t5	word	the	G2589	Act15:8.02		
 Act15:8	Act15:8.t6	word	heart,	G2589	Act15:8.03		
 Act15:8	Act15:8.t7	word	showed	G3140	Act15:8.05		
 Act15:8	Act15:8.t8	word	His	G3140	Act15:8.05		
 Act15:8	Act15:8.t9	word	approval	G3140	Act15:8.05		
 Act15:8	Act15:8.t10	word	by	G1325	Act15:8.07		
 Act15:8	Act15:8.t11	word	giving	G1325	Act15:8.07		
-Act15:8	Act15:8.t12	word	the	G3588			Act15:8.02+Act15:8.09+Act15:8.11
+Act15:8	Act15:8.t12	word	the	G3588	Act15:8.11		
 Act15:8	Act15:8.t13	word	Holy	G40	Act15:8.12		
 Act15:8	Act15:8.t14	word	Spirit	G4151	Act15:8.10		
 Act15:8	Act15:8.t15	word	to	G846	Act15:8.06		
@@ -241,10 +241,10 @@ Act15:10	Act15:10.t8	word	God	G2316	Act15:10.06
 Act15:10	Act15:10.t9	word	by	G2007	Act15:10.07		
 Act15:10	Act15:10.t10	word	placing	G2007	Act15:10.07		
 Act15:10	Act15:10.t11	word	on	G1909	Act15:10.09		
-Act15:10	Act15:10.t12	word	the	G3588			Act15:10.05+Act15:10.10+Act15:10.12+Act15:10.16
+Act15:10	Act15:10.t12	word	the	G3588	Act15:10.10		
 Act15:10	Act15:10.t13	word	necks	G5137	Act15:10.11		
 Act15:10	Act15:10.t14	word	of	G3588	Act15:10.12		
-Act15:10	Act15:10.t15	word	the	G3588			Act15:10.05+Act15:10.10+Act15:10.12+Act15:10.16
+Act15:10	Act15:10.t15	word	the	G3588	Act15:10.12		
 Act15:10	Act15:10.t16	word	disciples	G3101	Act15:10.13		
 Act15:10	Act15:10.t17	word	a	G2218			Act15:10.05+Act15:10.10+Act15:10.12+Act15:10.16
 Act15:10	Act15:10.t18	word	yoke	G2218	Act15:10.08		
@@ -267,7 +267,7 @@ Act15:11	Act15:11.t5	word	believe	G4100	Act15:11.09
 Act15:11	Act15:11.t6	word	[it	G1223	None		
 Act15:11	Act15:11.t7	word	is]	G1223	None		
 Act15:11	Act15:11.t8	word	through	G1223	Act15:11.02		
-Act15:11	Act15:11.t9	word	the	G3588			Act15:11.03+Act15:11.05
+Act15:11	Act15:11.t9	word	the	G3588	Act15:11.03		
 Act15:11	Act15:11.t10	word	grace	G5485	Act15:11.04		
 Act15:11	Act15:11.t11	word	of	G3588	Act15:11.05		
 Act15:11	Act15:11.t12	word	[the]	G2962	None		
@@ -303,7 +303,7 @@ Act15:12	Act15:12.t19	word	God	G2316	Act15:12.15
 Act15:12	Act15:12.t20	word	had	G4160	Act15:12.13		
 Act15:12	Act15:12.t21	word	done	G4160	Act15:12.13		
 Act15:12	Act15:12.t22	word	among	G1722	Act15:12.19		
-Act15:12	Act15:12.t23	word	the	G3588			Act15:12.04+Act15:12.14+Act15:12.20
+Act15:12	Act15:12.t23	word	the	G3588	Act15:12.20		
 Act15:12	Act15:12.t24	word	Gentiles	G1484	Act15:12.21		
 Act15:12	Act15:12.t25	word	through	G1223	Act15:12.22		
 Act15:12	Act15:12.t26	word	them.	G846	Act15:12.23		
@@ -339,10 +339,10 @@ Act15:14	Act15:14.t18	word	[to	G3588	None
 Act15:14	Act15:14.t19	word	be]	G3588	None		
 Act15:14	Act15:14.t20	word	His	G846	Act15:14.15		
 Act15:14	Act15:14.t21	word	[own].	G3686	None		
-Act15:15	Act15:15.t1	word	The	G3588			Act15:15.04+Act15:15.06
+Act15:15	Act15:15.t1	word	The	G3588	Act15:15.04		
 Act15:15	Act15:15.t2	word	words	G3056	Act15:15.05		
 Act15:15	Act15:15.t3	word	of	G3588	Act15:15.06		
-Act15:15	Act15:15.t4	word	the	G3588			Act15:15.04+Act15:15.06
+Act15:15	Act15:15.t4	word	the	G3588	Act15:15.06		
 Act15:15	Act15:15.t5	word	prophets	G4396	Act15:15.07		
 Act15:15	Act15:15.t6	word	agree	G4856	Act15:15.03		
 Act15:15	Act15:15.t7	word	with	G3778	Act15:15.02		
@@ -360,7 +360,7 @@ Act15:16	Act15:16.t6	word	return	G390	Act15:16.03
 Act15:16	Act15:16.t7	word	and	G2532	Act15:16.04		
 Act15:16	Act15:16.t8	word	rebuild	G456	Act15:16.05		
 Act15:16	Act15:16.t9	Paragraph Start					
-Act15:16	Act15:16.t10	word	the	G4098			Act15:16.06+Act15:16.09+Act15:16.12
+Act15:16	Act15:16.t10	word	the	G4098	Act15:16.09		
 Act15:16	Act15:16.t11	word	fallen	G4098	Act15:16.10		
 Act15:16	Act15:16.t12	word	tent	G4633	Act15:16.07		
 Act15:16	Act15:16.t13	word	of	G1138	Act15:16.08		
@@ -380,18 +380,18 @@ Act15:16	Act15:16.t26	word	it,	G461	Act15:16.17
 Act15:17	Act15:17.t1	Paragraph Start					
 Act15:17	Act15:17.t2	word	so	G3704	Act15:17.01		
 Act15:17	Act15:17.t3	word	that	G3704	Act15:17.01		
-Act15:17	Act15:17.t4	word	the	G3588			Act15:17.04+Act15:17.06+Act15:17.08+Act15:17.12+Act15:17.17+Act15:17.24
+Act15:17	Act15:17.t4	word	the	G3588	Act15:17.04		
 Act15:17	Act15:17.t5	word	remnant	G2645	Act15:17.05		
 Act15:17	Act15:17.t6	word	of	G444	Act15:17.07		
 Act15:17	Act15:17.t7	word	men	G444	Act15:17.07		
 Act15:17	Act15:17.t8	word	may	G1567	Act15:17.03		
 Act15:17	Act15:17.t9	word	seek	G1567	Act15:17.03		
-Act15:17	Act15:17.t10	word	the	G3588			Act15:17.04+Act15:17.06+Act15:17.08+Act15:17.12+Act15:17.17+Act15:17.24
+Act15:17	Act15:17.t10	word	the	G3588	Act15:17.08		
 Act15:17	Act15:17.t11	word	Lord,	G2962	Act15:17.09		
 Act15:17	Act15:17.t12	Paragraph Start					
 Act15:17	Act15:17.t13	word	and	G2532	Act15:17.10		
 Act15:17	Act15:17.t14	word	all	G3956	Act15:17.11		
-Act15:17	Act15:17.t15	word	the	G3588			Act15:17.04+Act15:17.06+Act15:17.08+Act15:17.12+Act15:17.17+Act15:17.24
+Act15:17	Act15:17.t15	word	the	G3588	Act15:17.12		
 Act15:17	Act15:17.t16	word	Gentiles	G1484	Act15:17.13		
 Act15:17	Act15:17.t17	word	who	G3739	Act15:17.15		
 Act15:17	Act15:17.t18	word	are	G1941	Act15:17.16		
@@ -428,7 +428,7 @@ Act15:19	Act15:19.t10	word	not	G3926	Act15:19.04
 Act15:19	Act15:19.t11	word	cause	G3926	Act15:19.05		
 Act15:19	Act15:19.t12	word	trouble	G3926	Act15:19.05		
 Act15:19	Act15:19.t13	word	for	G3926	Act15:19.05		
-Act15:19	Act15:19.t14	word	the	G3588			Act15:19.06+Act15:19.08+Act15:19.12
+Act15:19	Act15:19.t14	word	the	G3588	Act15:19.08		
 Act15:19	Act15:19.t15	word	Gentiles	G1484	Act15:19.09		
 Act15:19	Act15:19.t16	word	[who]	G1994	None		
 Act15:19	Act15:19.t17	word	are	G1994	Act15:19.10		
@@ -453,7 +453,7 @@ Act15:20	Act15:20.t15	word	[from]	G2532	None
 Act15:20	Act15:20.t16	word	sexual	G4202	Act15:20.13		
 Act15:20	Act15:20.t17	word	immorality,	G4202	Act15:20.13		
 Act15:20	Act15:20.t18	word	[from]	G2532	None		
-Act15:20	Act15:20.t19	word	the	G3588			Act15:20.04+Act15:20.07+Act15:20.09+Act15:20.12+Act15:20.15+Act15:20.18
+Act15:20	Act15:20.t19	word	the	G3588	Act15:20.15		
 Act15:20	Act15:20.t20	word	meat	G4156	Act15:20.16		
 Act15:20	Act15:20.t21	word	of	G4156	Act15:20.16		
 Act15:20	Act15:20.t22	word	strangled	G4156	Act15:20.16		
@@ -476,7 +476,7 @@ Act15:21	Act15:21.t12	word	[and]	G314	None
 Act15:21	Act15:21.t13	word	is	G314	Act15:21.11		
 Act15:21	Act15:21.t14	word	read	G314	Act15:21.18		
 Act15:21	Act15:21.t15	word	in	G1722	Act15:21.12		
-Act15:21	Act15:21.t16	word	the	G3588			Act15:21.08+Act15:21.13
+Act15:21	Act15:21.t16	word	the	G3588	Act15:21.13		
 Act15:21	Act15:21.t17	word	synagogues	G4864	Act15:21.14		
 Act15:21	Act15:21.t18	word	on	G2596	Act15:21.15		
 Act15:21	Act15:21.t19	word	every	G3956	Act15:21.16		
@@ -484,7 +484,7 @@ Act15:21	Act15:21.t20	word	Sabbath.”	G4521	Act15:21.17
 Act15:22	Act15:22.t1	Heading	The Letter to the Gentile Believers				
 Act15:22	Act15:22.t2	Paragraph Start					
 Act15:22	Act15:22.t3	word	Then	G5119	Act15:22.01		
-Act15:22	Act15:22.t4	word	the	G3588			Act15:22.03+Act15:22.06+Act15:22.10+Act15:22.20+Act15:22.25+Act15:22.33
+Act15:22	Act15:22.t4	word	the	G3588	Act15:22.03		
 Act15:22	Act15:22.t5	word	apostles	G652	Act15:22.04		
 Act15:22	Act15:22.t6	word	and	G2532	Act15:22.05		
 Act15:22	Act15:22.t7	word	elders,	G4245	Act15:22.07		
@@ -517,7 +517,7 @@ Act15:22	Act15:22.t33	word	Silas,	G4609	Act15:22.29
 Act15:22	Act15:22.t34	word	[two]	G2233	None		
 Act15:22	Act15:22.t35	word	leaders	G2233	Act15:22.31		
 Act15:22	Act15:22.t36	word	among	G1722	Act15:22.32		
-Act15:22	Act15:22.t37	word	the	G3588			Act15:22.03+Act15:22.06+Act15:22.10+Act15:22.20+Act15:22.25+Act15:22.33
+Act15:22	Act15:22.t37	word	the	G3588	Act15:22.33		
 Act15:22	Act15:22.t38	word	brothers,	G80	Act15:22.34		
 Act15:23	Act15:23.t1	word	[and	G1125	None		
 Act15:23	Act15:23.t2	word	sent	G1125	Act15:23.01		
@@ -526,10 +526,10 @@ Act15:23	Act15:23.t4	word	with]	G1125	None
 Act15:23	Act15:23.t5	word	this	G5495	Act15:23.03		
 Act15:23	Act15:23.t6	word	letter:	G5495	Act15:23.03		
 Act15:23	Act15:23.t7	Paragraph Start					
-Act15:23	Act15:23.t8	word	The	G3588			Act15:23.06+Act15:23.09+Act15:23.12+Act15:23.14+Act15:23.16+Act15:23.23
+Act15:23	Act15:23.t8	word	The	G3588	Act15:23.06		
 Act15:23	Act15:23.t9	word	apostles	G652	Act15:23.07		
 Act15:23	Act15:23.t10	word	and	G2532	Act15:23.08		
-Act15:23	Act15:23.t11	word	the	G3588			Act15:23.06+Act15:23.09+Act15:23.12+Act15:23.14+Act15:23.16+Act15:23.23
+Act15:23	Act15:23.t11	word	the	G3588	Act15:23.09		
 Act15:23	Act15:23.t12	word	elders,	G4245	Act15:23.10		
 Act15:23	Act15:23.t13	word	[your]	G80	None		
 Act15:23	Act15:23.t14	word	brothers,	G80	Act15:23.13		
@@ -599,7 +599,7 @@ Act15:26	Act15:26.t4	word	risked	G3860	Act15:26.02
 Act15:26	Act15:26.t5	word	their	G846	Act15:26.05		
 Act15:26	Act15:26.t6	word	lives	G5590	Act15:26.04		
 Act15:26	Act15:26.t7	word	for	G5228	Act15:26.06		
-Act15:26	Act15:26.t8	word	the	G3588			Act15:26.03+Act15:26.07+Act15:26.09
+Act15:26	Act15:26.t8	word	the	G3588	Act15:26.07		
 Act15:26	Act15:26.t9	word	name	G3686	Act15:26.08		
 Act15:26	Act15:26.t10	word	of	G1473	Act15:26.11		
 Act15:26	Act15:26.t11	word	our	G1473	Act15:26.11		
@@ -618,7 +618,7 @@ Act15:27	Act15:27.t9	word	tell	G518	Act15:27.10
 Act15:27	Act15:27.t10	word	you	G518	Act15:27.10		
 Act15:27	Act15:27.t11	word	[in	G3056	None		
 Act15:27	Act15:27.t12	word	person]	G3056	None		
-Act15:27	Act15:27.t13	word	the	G3588			Act15:27.11
+Act15:27	Act15:27.t13	word	the	G3588	Act15:27.11		
 Act15:27	Act15:27.t14	word	same	G846	Act15:27.12		
 Act15:27	Act15:27.t15	word	things	G846	Act15:27.12		
 Act15:27	Act15:27.t16	word	[we	G846	None		
@@ -629,7 +629,7 @@ Act15:28	Act15:28.t2	word	It	G1380	Act15:28.01
 Act15:28	Act15:28.t3	word	seemed	G1380	Act15:28.01		
 Act15:28	Act15:28.t4	word	good	G1380	Act15:28.01		
 Act15:28	Act15:28.t5	word	to	G3588	Act15:28.03		
-Act15:28	Act15:28.t6	word	the	G3588			Act15:28.03+Act15:28.05+Act15:28.16
+Act15:28	Act15:28.t6	word	the	G3588	Act15:28.05		
 Act15:28	Act15:28.t7	word	Holy	G40	Act15:28.06		
 Act15:28	Act15:28.t8	word	Spirit	G4151	Act15:28.04		
 Act15:28	Act15:28.t9	word	and	G2532	Act15:28.07		
@@ -691,11 +691,11 @@ Act15:30	Act15:30.t13	word	Antioch,	G490	Act15:30.07
 Act15:30	Act15:30.t14	word	[where]	G2532	None		
 Act15:30	Act15:30.t15	word	they	G4863	Act15:30.01		
 Act15:30	Act15:30.t16	word	assembled	G4863	Act15:30.09		
-Act15:30	Act15:30.t17	word	the	G3588			Act15:30.01+Act15:30.10+Act15:30.13
+Act15:30	Act15:30.t17	word	the	G3588	Act15:30.10		
 Act15:30	Act15:30.t18	word	congregation	G4128	Act15:30.11		
 Act15:30	Act15:30.t19	word	[and]	G1929	None		
 Act15:30	Act15:30.t20	word	delivered	G1929	Act15:30.12		
-Act15:30	Act15:30.t21	word	the	G3588			Act15:30.01+Act15:30.10+Act15:30.13
+Act15:30	Act15:30.t21	word	the	G3588	Act15:30.13		
 Act15:30	Act15:30.t22	word	letter.	G1992	Act15:30.14		
 Act15:31	Act15:31.t1	word	[When]	G1161	None		
 Act15:31	Act15:31.t2	word	[the	G314	None		
@@ -722,7 +722,7 @@ Act15:32	Act15:32.t11	word	to	G3870	Act15:32.12
 Act15:32	Act15:32.t12	word	encourage	G3870	Act15:32.12		
 Act15:32	Act15:32.t13	word	and	G2532	Act15:32.15		
 Act15:32	Act15:32.t14	word	strengthen	G1991	Act15:32.16		
-Act15:32	Act15:32.t15	word	the	G3588			Act15:32.13
+Act15:32	Act15:32.t15	word	the	G3588	Act15:32.13		
 Act15:32	Act15:32.t16	word	brothers.	G80	Act15:32.14		
 Act15:33	Act15:33.t1	word	After	G4160	Act15:33.01		
 Act15:33	Act15:33.t2	word	spending	G4160	Act15:33.01		
@@ -734,7 +734,7 @@ Act15:33	Act15:33.t7	word	were	G630	Act15:33.04
 Act15:33	Act15:33.t8	word	sent	G630	Act15:33.04		
 Act15:33	Act15:33.t9	word	off	G630	Act15:33.04		
 Act15:33	Act15:33.t10	word	by	G575	Act15:33.07		
-Act15:33	Act15:33.t11	word	the	G3588			Act15:33.08+Act15:33.11
+Act15:33	Act15:33.t11	word	the	G3588	Act15:33.08		
 Act15:33	Act15:33.t12	word	brothers	G80	Act15:33.09		
 Act15:33	Act15:33.t13	word	in	G3326	Act15:33.05		
 Act15:33	Act15:33.t14	word	peace	G1515	Act15:33.06		
@@ -761,10 +761,10 @@ Act15:35	Act15:35.t11	word	others,	G2087	Act15:35.13
 Act15:35	Act15:35.t12	word	teaching	G1321	Act15:35.08		
 Act15:35	Act15:35.t13	word	and	G2532	Act15:35.09		
 Act15:35	Act15:35.t14	word	preaching	G2097	Act15:35.10		
-Act15:35	Act15:35.t15	word	the	G3588			Act15:35.15+Act15:35.17
+Act15:35	Act15:35.t15	word	the	G3588	Act15:35.15		
 Act15:35	Act15:35.t16	word	word	G3056	Act15:35.16		
 Act15:35	Act15:35.t17	word	of	G3588	Act15:35.17		
-Act15:35	Act15:35.t18	word	the	G3588			Act15:35.15+Act15:35.17
+Act15:35	Act15:35.t18	word	the	G3588	Act15:35.17		
 Act15:35	Act15:35.t19	word	Lord.	G2962	Act15:35.18		
 Act15:36	Act15:36.t1	Heading	Paul’s Second Missionary Journey Begins				
 Act15:36	Act15:36.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../acts/13.htm|>Acts 13:1–3</a>; <a href =|../acts/18.htm#23|>Acts 18:23–28</a>)</span>				
@@ -782,7 +782,7 @@ Act15:36	Act15:36.t13	word	go	G1994	Act15:36.09
 Act15:36	Act15:36.t14	word	back	G1994	Act15:36.09		
 Act15:36	Act15:36.t15	word	[and]	G1980	None		
 Act15:36	Act15:36.t16	word	visit	G1980	Act15:36.11		
-Act15:36	Act15:36.t17	word	the	G3588			Act15:36.12+Act15:36.21+Act15:36.23
+Act15:36	Act15:36.t17	word	the	G3588	Act15:36.12		
 Act15:36	Act15:36.t18	word	brothers	G80	Act15:36.13		
 Act15:36	Act15:36.t19	word	in	G2596	Act15:36.15		
 Act15:36	Act15:36.t20	word	every	G3956	Act15:36.17		
@@ -790,10 +790,10 @@ Act15:36	Act15:36.t21	word	town	G4172	Act15:36.16
 Act15:36	Act15:36.t22	word	where	G3739	Act15:36.19		
 Act15:36	Act15:36.t23	word	we	G2605	Act15:36.20		
 Act15:36	Act15:36.t24	word	proclaimed	G2605	Act15:36.20		
-Act15:36	Act15:36.t25	word	the	G3588			Act15:36.12+Act15:36.21+Act15:36.23
+Act15:36	Act15:36.t25	word	the	G3588	Act15:36.21		
 Act15:36	Act15:36.t26	word	word	G3056	Act15:36.22		
 Act15:36	Act15:36.t27	word	of	G3588	Act15:36.21		
-Act15:36	Act15:36.t28	word	the	G3588			Act15:36.12+Act15:36.21+Act15:36.23
+Act15:36	Act15:36.t28	word	the	G3588	Act15:36.23		
 Act15:36	Act15:36.t29	word	Lord,	G2962	Act15:36.24		
 Act15:36	Act15:36.t30	word	[to	G4459	Act15:36.06		
 Act15:36	Act15:36.t31	word	see]	G4459	Act15:36.25		
@@ -831,7 +831,7 @@ Act15:38	Act15:38.t19	word	not	G4905	Act15:38.11
 Act15:38	Act15:38.t20	word	accompanied	G4905	Act15:38.12		
 Act15:38	Act15:38.t21	word	them	G846	Act15:38.13		
 Act15:38	Act15:38.t22	word	in	G1519	Act15:38.14		
-Act15:38	Act15:38.t23	word	the	G3588			Act15:38.04+Act15:38.15
+Act15:38	Act15:38.t23	word	the	G3588	Act15:38.15		
 Act15:38	Act15:38.t24	word	work.	G2041	Act15:38.16		
 Act15:39	Act15:39.t1	Paragraph Start					
 Act15:39	Act15:39.t2	word	Their	G3948	Act15:39.03		
@@ -858,13 +858,13 @@ Act15:40	Act15:40.t5	word	[and]	G1831	None
 Act15:40	Act15:40.t6	word	left,	G1831	Act15:40.05		
 Act15:40	Act15:40.t7	word	commended	G3860	Act15:40.06		
 Act15:40	Act15:40.t8	word	by	G5259	Act15:40.11		
-Act15:40	Act15:40.t9	word	the	G3588			Act15:40.07+Act15:40.09+Act15:40.12
+Act15:40	Act15:40.t9	word	the	G3588	Act15:40.12		
 Act15:40	Act15:40.t10	word	brothers	G80	Act15:40.13		
 Act15:40	Act15:40.t11	word	to	G3588	Act15:40.07		
-Act15:40	Act15:40.t12	word	the	G3588			Act15:40.07+Act15:40.09+Act15:40.12
+Act15:40	Act15:40.t12	word	the	G3588	Act15:40.07		
 Act15:40	Act15:40.t13	word	grace	G5485	Act15:40.08		
 Act15:40	Act15:40.t14	word	of	G3588	Act15:40.09		
-Act15:40	Act15:40.t15	word	the	G3588			Act15:40.07+Act15:40.09+Act15:40.12
+Act15:40	Act15:40.t15	word	the	G3588	Act15:40.09		
 Act15:40	Act15:40.t16	word	Lord.	G2962	Act15:40.10		
 Act15:41	Act15:41.t1	word	And	G1161	Act15:41.05		
 Act15:41	Act15:41.t2	word	he	G1330	Act15:41.01		
@@ -874,5 +874,5 @@ Act15:41	Act15:41.t5	word	Syria	G4947	Act15:41.04
 Act15:41	Act15:41.t6	word	and	G2532	Act15:41.05		
 Act15:41	Act15:41.t7	word	Cilicia,	G2791	Act15:41.07		
 Act15:41	Act15:41.t8	word	strengthening	G1991	Act15:41.08		
-Act15:41	Act15:41.t9	word	the	G3588			Act15:41.03+Act15:41.06+Act15:41.09
+Act15:41	Act15:41.t9	word	the	G3588	Act15:41.09		
 Act15:41	Act15:41.t10	word	churches.	G1577	Act15:41.10		

@@ -32,7 +32,7 @@ Rom14:2	Rom14:2.t14	word	weak,	G770	Rom14:2.08
 Rom14:2	Rom14:2.t15	word	eats	G2068	Rom14:2.10		
 Rom14:2	Rom14:2.t16	word	[only]	G3001	None		
 Rom14:2	Rom14:2.t17	word	vegetables.	G3001	Rom14:2.09		
-Rom14:3	Rom14:3.t1	word	The	G3588			Rom14:3.01+Rom14:3.03+Rom14:3.09+Rom14:3.13+Rom14:3.17
+Rom14:3	Rom14:3.t1	word	The	G3588	Rom14:3.01		
 Rom14:3	Rom14:3.t2	word	[one	G3588	None		
 Rom14:3	Rom14:3.t3	word	who]	G3588	None		
 Rom14:3	Rom14:3.t4	word	eats	G2068	Rom14:3.02		
@@ -86,7 +86,7 @@ Rom14:4	Rom14:4.t18	word	he	G2476	Rom14:4.14
 Rom14:4	Rom14:4.t19	word	will	G2476	Rom14:4.14		
 Rom14:4	Rom14:4.t20	word	stand,	G2476	Rom14:4.14		
 Rom14:4	Rom14:4.t21	word	for	G1063	Rom14:4.17		
-Rom14:4	Rom14:4.t22	word	the	G3588			Rom14:4.04+Rom14:4.08+Rom14:4.19
+Rom14:4	Rom14:4.t22	word	the	G3588	Rom14:4.19		
 Rom14:4	Rom14:4.t23	word	Lord	G2962	Rom14:4.20		
 Rom14:4	Rom14:4.t24	word	is	G1414	Rom14:4.18		
 Rom14:4	Rom14:4.t25	word	able	G1414	Rom14:4.16		
@@ -184,7 +184,7 @@ Rom14:8	Rom14:8.t3	word	live,	G2198	Rom14:8.07
 Rom14:8	Rom14:8.t4	word	we	G2198	Rom14:8.07		
 Rom14:8	Rom14:8.t5	word	live	G2198	Rom14:8.07		
 Rom14:8	Rom14:8.t6	word	to	G3588	Rom14:8.11		
-Rom14:8	Rom14:8.t7	word	the	G3588			Rom14:8.05+Rom14:8.11+Rom14:8.21
+Rom14:8	Rom14:8.t7	word	the	G3588	Rom14:8.11		
 Rom14:8	Rom14:8.t8	word	Lord,	G2962	Rom14:8.12		
 Rom14:8	Rom14:8.t9	word	and	G5037	Rom14:8.02		
 Rom14:8	Rom14:8.t10	word	if	G1437	Rom14:8.01		
@@ -193,7 +193,7 @@ Rom14:8	Rom14:8.t12	word	die,	G599	Rom14:8.13
 Rom14:8	Rom14:8.t13	word	we	G599	Rom14:8.13		
 Rom14:8	Rom14:8.t14	word	die	G599	Rom14:8.13		
 Rom14:8	Rom14:8.t15	word	to	G3588	Rom14:8.11		
-Rom14:8	Rom14:8.t16	word	the	G3588			Rom14:8.05+Rom14:8.11+Rom14:8.21
+Rom14:8	Rom14:8.t16	word	the	G3588	Rom14:8.11		
 Rom14:8	Rom14:8.t17	word	Lord.	G2962	Rom14:8.12		
 Rom14:8	Rom14:8.t18	word	So	G3767	Rom14:8.16		
 Rom14:8	Rom14:8.t19	word	whether	G1437	Rom14:8.14		
@@ -204,7 +204,7 @@ Rom14:8	Rom14:8.t23	word	die,	G599	Rom14:8.20
 Rom14:8	Rom14:8.t24	word	we	G1510	Rom14:8.23		
 Rom14:8	Rom14:8.t25	word	belong	G1510	Rom14:8.23		
 Rom14:8	Rom14:8.t26	word	to	G1510	Rom14:8.23		
-Rom14:8	Rom14:8.t27	word	the	G3588			Rom14:8.05+Rom14:8.11+Rom14:8.21
+Rom14:8	Rom14:8.t27	word	the	G3588	Rom14:8.21		
 Rom14:8	Rom14:8.t28	word	Lord.	G2962	Rom14:8.22		
 Rom14:9	Rom14:9.t1	word	For	G1519	Rom14:9.01		
 Rom14:9	Rom14:9.t2	word	this	G3778	Rom14:9.02		
@@ -395,7 +395,7 @@ Rom14:16	Rom14:16.t13	word	of	G987	Rom14:16.02
 Rom14:16	Rom14:16.t14	word	as	G987	Rom14:16.02		
 Rom14:16	Rom14:16.t15	word	evil.	G987	Rom14:16.02		
 Rom14:17	Rom14:17.t1	word	For	G1063	Rom14:17.02		
-Rom14:17	Rom14:17.t2	word	the	G3588			Rom14:17.04+Rom14:17.06
+Rom14:17	Rom14:17.t2	word	the	G3588	Rom14:17.04		
 Rom14:17	Rom14:17.t3	word	kingdom	G932	Rom14:17.05		
 Rom14:17	Rom14:17.t4	word	of	G2316	Rom14:17.07		
 Rom14:17	Rom14:17.t5	word	God	G2316	Rom14:17.07		
@@ -449,7 +449,7 @@ Rom14:19	Rom14:19.t14	word	edification.	G3619	Rom14:19.10
 Rom14:20	Rom14:20.t1	word	{Do}	G3361	None		
 Rom14:20	Rom14:20.t2	word	not	G3361	Rom14:20.01		
 Rom14:20	Rom14:20.t3	word	destroy	G2647	Rom14:20.04		
-Rom14:20	Rom14:20.t4	word	the	G3588			Rom14:20.05+Rom14:20.07+Rom14:20.14+Rom14:20.16
+Rom14:20	Rom14:20.t4	word	the	G3588	Rom14:20.05		
 Rom14:20	Rom14:20.t5	word	work	G2041	Rom14:20.06		
 Rom14:20	Rom14:20.t6	word	of	G2316	Rom14:20.08		
 Rom14:20	Rom14:20.t7	word	God	G2316	Rom14:20.08		

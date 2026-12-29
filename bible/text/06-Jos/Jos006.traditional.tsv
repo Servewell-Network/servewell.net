@@ -245,7 +245,7 @@ Jos6:9	Jos6:9.t13	word	the	H3548	Jos6:9.7
 Jos6:9	Jos6:9.t14	word	priests	H3548	Jos6:9.8		
 Jos6:9	Jos6:9.t15	word	who	H8628	Jos6:9.9		
 Jos6:9	Jos6:9.t16	word	blew	H8628	Jos6:9.9		
-Jos6:9	Jos6:9.t17	word	the	H7782			Jos6:9.2+Jos6:9.7+Jos6:9.10+Jos6:9.13+Jos6:9.17
+Jos6:9	Jos6:9.t17	word	the	H7782	Jos6:9.10		
 Jos6:9	Jos6:9.t18	word	horns,	H7782	Jos6:9.11		
 Jos6:9	Jos6:9.t19	word	and	H622	Jos6:9.12		
 Jos6:9	Jos6:9.t20	word	the	H622	Jos6:9.13		
@@ -425,7 +425,7 @@ Jos6:15	Jos6:15.t16	word	city	H5892	Jos6:15.19
 Jos6:15	Jos6:15.t17	word	seven	H7651	Jos6:15.24		
 Jos6:15	Jos6:15.t18	word	times	H6471	Jos6:15.25		
 Jos6:15	Jos6:15.t19	word	in	H2088	Jos6:15.23		
-Jos6:15	Jos6:15.t20	word	the	H2088			Jos6:15.6+Jos6:15.12+Jos6:15.18+Jos6:15.22+Jos6:15.29+Jos6:15.34
+Jos6:15	Jos6:15.t20	word	the	H2088	Jos6:15.22		
 Jos6:15	Jos6:15.t21	word	same	H2088	Jos6:15.23		
 Jos6:15	Jos6:15.t22	word	manner.	H4941	Jos6:15.21		
 Jos6:15	Jos6:15.t23	word	That	H1931	Jos6:15.30		
@@ -579,7 +579,7 @@ Jos6:20	Jos6:20.t13	word	heard	H8085	Jos6:20.12
 Jos6:20	Jos6:20.t14	word	the	H6963			Jos6:20.3+Jos6:20.13+Jos6:20.18+Jos6:20.22+Jos6:20.28+Jos6:20.34+Jos6:20.36+Jos6:20.46
 Jos6:20	Jos6:20.t15	word	blast	H6963	Jos6:20.6		
 Jos6:20	Jos6:20.t16	word	of	H7782	Jos6:20.17		
-Jos6:20	Jos6:20.t17	word	the	H7782			Jos6:20.3+Jos6:20.13+Jos6:20.18+Jos6:20.22+Jos6:20.28+Jos6:20.34+Jos6:20.36+Jos6:20.46
+Jos6:20	Jos6:20.t17	word	the	H7782	Jos6:20.18		
 Jos6:20	Jos6:20.t18	word	horn,	H7782	Jos6:20.19		
 Jos6:20	Jos6:20.t19	word	the	H5971	Jos6:20.13		
 Jos6:20	Jos6:20.t20	word	people	H5971	Jos6:20.4		

@@ -32,7 +32,7 @@ Mat10:1	Mat10:1.t30	word	sickness.	G3119	Mat10:1.21
 Mat10:2	Mat10:2.t1	Paragraph Start					
 Mat10:2	Mat10:2.t2	word	These	G3778	Mat10:2.08		
 Mat10:2	Mat10:2.t3	word	are	G1510	Mat10:2.07		
-Mat10:2	Mat10:2.t4	word	the	G3588			Mat10:2.01+Mat10:2.05+Mat10:2.11+Mat10:2.16+Mat10:2.21+Mat10:2.22+Mat10:2.26
+Mat10:2	Mat10:2.t4	word	the	G3588	Mat10:2.05		
 Mat10:2	Mat10:2.t5	word	names	G3686	Mat10:2.06		
 Mat10:2	Mat10:2.t6	word	of	G3588	Mat10:2.01		
 Mat10:2	Mat10:2.t7	word	the	G3588			Mat10:2.01+Mat10:2.05+Mat10:2.11+Mat10:2.16+Mat10:2.21+Mat10:2.22+Mat10:2.26
@@ -60,7 +60,7 @@ Mat10:3	Mat10:3.t3	word	Bartholomew;	G918	Mat10:3.03
 Mat10:3	Mat10:3.t4	word	Thomas	G2381	Mat10:3.04		
 Mat10:3	Mat10:3.t5	word	and	G2532	Mat10:3.05		
 Mat10:3	Mat10:3.t6	word	Matthew	G3156	Mat10:3.06		
-Mat10:3	Mat10:3.t7	word	the	G3588			Mat10:3.07+Mat10:3.10+Mat10:3.11+Mat10:3.15
+Mat10:3	Mat10:3.t7	word	the	G3588	Mat10:3.07		
 Mat10:3	Mat10:3.t8	word	tax	G5057	Mat10:3.08		
 Mat10:3	Mat10:3.t9	word	collector;	G5057	Mat10:3.08		
 Mat10:3	Mat10:3.t10	word	James	G2385	Mat10:3.09		
@@ -70,7 +70,7 @@ Mat10:3	Mat10:3.t13	word	Alphaeus,	G256	Mat10:3.12
 Mat10:3	Mat10:3.t14	word	and	G2532	Mat10:3.13		
 Mat10:3	Mat10:3.t15	word	Thaddaeus;	G2280	Mat10:3.17		
 Mat10:4	Mat10:4.t1	word	Simon	G4613	Mat10:4.01		
-Mat10:4	Mat10:4.t2	word	the	G3588			Mat10:4.02+Mat10:4.06+Mat10:4.08
+Mat10:4	Mat10:4.t2	word	the	G3588	Mat10:4.02		
 Mat10:4	Mat10:4.t3	word	Zealot,	G2581	Mat10:4.03		
 Mat10:4	Mat10:4.t4	Footnotes	Greek <i>Simon the Cananean</i>				
 Mat10:4	Mat10:4.t5	word	and	G2532	Mat10:4.04		
@@ -112,7 +112,7 @@ Mat10:5	Mat10:5.t29	word	Samaritans.	G4541	Mat10:5.18
 Mat10:6	Mat10:6.t1	word	Go	G4198	Mat10:6.01		
 Mat10:6	Mat10:6.t2	word	rather	G3123	Mat10:6.03		
 Mat10:6	Mat10:6.t3	word	to	G4314	Mat10:6.04		
-Mat10:6	Mat10:6.t4	word	the	G3588			Mat10:6.05+Mat10:6.07
+Mat10:6	Mat10:6.t4	word	the	G3588	Mat10:6.07		
 Mat10:6	Mat10:6.t5	word	lost	G622	Mat10:6.08		
 Mat10:6	Mat10:6.t6	word	sheep	G4263	Mat10:6.06		
 Mat10:6	Mat10:6.t7	word	of	G2474	Mat10:6.10		
@@ -123,7 +123,7 @@ Mat10:7	Mat10:7.t3	word	go,	G4198	Mat10:7.01
 Mat10:7	Mat10:7.t4	word	preach	G2784	Mat10:7.03		
 Mat10:7	Mat10:7.t5	word	this	G3004	Mat10:7.04		
 Mat10:7	Mat10:7.t6	word	message:	G3004	Mat10:7.04		
-Mat10:7	Mat10:7.t7	word	‘The	G3588			Mat10:7.07+Mat10:7.09
+Mat10:7	Mat10:7.t7	word	‘The	G3588	Mat10:7.07		
 Mat10:7	Mat10:7.t8	word	kingdom	G932	Mat10:7.08		
 Mat10:7	Mat10:7.t9	word	of	G3588	Mat10:7.09		
 Mat10:7	Mat10:7.t10	word	heaven	G3772	Mat10:7.10		
@@ -177,7 +177,7 @@ Mat10:10	Mat10:10.t11	word	sandals,	G5266	Mat10:10.09
 Mat10:10	Mat10:10.t12	word	or	G3366	Mat10:10.10		
 Mat10:10	Mat10:10.t13	word	staff;	G4464	Mat10:10.11		
 Mat10:10	Mat10:10.t14	word	for	G1063	Mat10:10.13		
-Mat10:10	Mat10:10.t15	word	the	G3588			Mat10:10.14+Mat10:10.16
+Mat10:10	Mat10:10.t15	word	the	G3588	Mat10:10.14		
 Mat10:10	Mat10:10.t16	word	worker	G2040	Mat10:10.15		
 Mat10:10	Mat10:10.t17	word	[is]	G514	None		
 Mat10:10	Mat10:10.t18	word	worthy	G514	Mat10:10.12		
@@ -210,14 +210,14 @@ Mat10:11	Mat10:11.t23	word	on.	G1831	Mat10:11.19
 Mat10:12	Mat10:12.t1	word	As	G1161	Mat10:12.02		
 Mat10:12	Mat10:12.t2	word	you	G1525	Mat10:12.01		
 Mat10:12	Mat10:12.t3	word	enter	G1525	Mat10:12.01		
-Mat10:12	Mat10:12.t4	word	the	G3588			Mat10:12.04
+Mat10:12	Mat10:12.t4	word	the	G3588	Mat10:12.04		
 Mat10:12	Mat10:12.t5	word	home,	G3614	Mat10:12.05		
 Mat10:12	Mat10:12.t6	word	greet	G782	Mat10:12.06		
 Mat10:12	Mat10:12.t7	word	its	G846	Mat10:12.07		
 Mat10:12	Mat10:12.t8	word	[occupants].	G846	None		
 Mat10:12	Mat10:12.t9	Footnotes	Literally <i>greet it</i>				
 Mat10:13	Mat10:13.t1	word	If	G1437	Mat10:13.02		
-Mat10:13	Mat10:13.t2	word	the	G3588			Mat10:13.05+Mat10:13.09+Mat10:13.19
+Mat10:13	Mat10:13.t2	word	the	G3588	Mat10:13.05		
 Mat10:13	Mat10:13.t3	word	home	G3614	Mat10:13.06		
 Mat10:13	Mat10:13.t4	word	is	G1510	Mat10:13.04		
 Mat10:13	Mat10:13.t5	word	worthy,	G514	Mat10:13.07		
@@ -250,7 +250,7 @@ Mat10:14	Mat10:14.t9	word	heed	G191	Mat10:14.08
 Mat10:14	Mat10:14.t10	word	your	G4771	Mat10:14.11		
 Mat10:14	Mat10:14.t11	word	words,	G3056	Mat10:14.10		
 Mat10:14	Mat10:14.t12	word	shake	G1621	Mat10:14.20		
-Mat10:14	Mat10:14.t13	word	the	G3588			Mat10:14.09+Mat10:14.14+Mat10:14.17+Mat10:14.21+Mat10:14.23
+Mat10:14	Mat10:14.t13	word	the	G3588	Mat10:14.21		
 Mat10:14	Mat10:14.t14	word	dust	G2868	Mat10:14.22		
 Mat10:14	Mat10:14.t15	word	off	G3588	Mat10:14.23		
 Mat10:14	Mat10:14.t16	word	your	G4771	Mat10:14.25		
@@ -344,7 +344,7 @@ Mat10:18	Mat10:18.t14	word	to	G846	Mat10:18.12
 Mat10:18	Mat10:18.t15	word	them	G846	Mat10:18.12		
 Mat10:18	Mat10:18.t16	word	and	G2532	Mat10:18.13		
 Mat10:18	Mat10:18.t17	word	to	G3588	Mat10:18.14		
-Mat10:18	Mat10:18.t18	word	the	G3588			Mat10:18.14
+Mat10:18	Mat10:18.t18	word	the	G3588	Mat10:18.14		
 Mat10:18	Mat10:18.t19	word	Gentiles.	G1484	Mat10:18.15		
 Mat10:19	Mat10:19.t1	word	But	G1161	Mat10:19.02		
 Mat10:19	Mat10:19.t2	word	when	G3752	Mat10:19.01		
@@ -381,7 +381,7 @@ Mat10:20	Mat10:20.t5	word	be	G1510	Mat10:20.04
 Mat10:20	Mat10:20.t6	word	you	G4771	Mat10:20.16		
 Mat10:20	Mat10:20.t7	word	speaking,	G2980	Mat10:20.06		
 Mat10:20	Mat10:20.t8	word	but	G235	Mat10:20.07		
-Mat10:20	Mat10:20.t9	word	the	G3588			Mat10:20.05+Mat10:20.08+Mat10:20.10+Mat10:20.13
+Mat10:20	Mat10:20.t9	word	the	G3588	Mat10:20.08		
 Mat10:20	Mat10:20.t10	word	Spirit	G4151	Mat10:20.09		
 Mat10:20	Mat10:20.t11	word	of	G3588	Mat10:20.10		
 Mat10:20	Mat10:20.t12	word	your	G4771	Mat10:20.03		
@@ -444,7 +444,7 @@ Mat10:23	Mat10:23.t7	word	one	G3778	Mat10:23.08
 Mat10:23	Mat10:23.t8	word	town,	G4172	Mat10:23.07		
 Mat10:23	Mat10:23.t9	word	flee	G5343	Mat10:23.09		
 Mat10:23	Mat10:23.t10	word	to	G1519	Mat10:23.10		
-Mat10:23	Mat10:23.t11	word	the	G3588			Mat10:23.06+Mat10:23.11+Mat10:23.20+Mat10:23.22+Mat10:23.27+Mat10:23.29
+Mat10:23	Mat10:23.t11	word	the	G3588	Mat10:23.11		
 Mat10:23	Mat10:23.t12	word	next.	G2087	Mat10:23.12		
 Mat10:23	Mat10:23.t13	word	Truly	G281	Mat10:23.13		
 Mat10:23	Mat10:23.t14	word	I	G3004	Mat10:23.15		
@@ -455,12 +455,12 @@ Mat10:23	Mat10:23.t18	word	will	G5055	Mat10:23.19
 Mat10:23	Mat10:23.t19	word	not	G5055	Mat10:23.18		
 Mat10:23	Mat10:23.t20	word	reach	G5055	Mat10:23.19		
 Mat10:23	Mat10:23.t21	word	[all]	G3588	None		
-Mat10:23	Mat10:23.t22	word	the	G3588			Mat10:23.06+Mat10:23.11+Mat10:23.20+Mat10:23.22+Mat10:23.27+Mat10:23.29
+Mat10:23	Mat10:23.t22	word	the	G3588	Mat10:23.20		
 Mat10:23	Mat10:23.t23	word	towns	G4172	Mat10:23.21		
 Mat10:23	Mat10:23.t24	word	of	G3588	Mat10:23.23		
 Mat10:23	Mat10:23.t25	word	Israel	G2474	Mat10:23.23		
 Mat10:23	Mat10:23.t26	word	before	G2193	Mat10:23.24		
-Mat10:23	Mat10:23.t27	word	the	G3588			Mat10:23.06+Mat10:23.11+Mat10:23.20+Mat10:23.22+Mat10:23.27+Mat10:23.29
+Mat10:23	Mat10:23.t27	word	the	G3588	Mat10:23.27		
 Mat10:23	Mat10:23.t28	word	Son	G5207	Mat10:23.28		
 Mat10:23	Mat10:23.t29	word	of	G3588	Mat10:23.30		
 Mat10:23	Mat10:23.t30	word	Man	G444	Mat10:23.30		
@@ -497,10 +497,10 @@ Mat10:25	Mat10:25.t15	word	like	G5613	Mat10:25.13
 Mat10:25	Mat10:25.t16	word	his	G846	Mat10:25.16		
 Mat10:25	Mat10:25.t17	word	master.	G2962	Mat10:25.15		
 Mat10:25	Mat10:25.t18	word	If	G1487	Mat10:25.17		
-Mat10:25	Mat10:25.t19	word	the	G3588			Mat10:25.02+Mat10:25.07+Mat10:25.11+Mat10:25.14+Mat10:25.18+Mat10:25.24
+Mat10:25	Mat10:25.t19	word	the	G3588	Mat10:25.18		
 Mat10:25	Mat10:25.t20	word	head	G3617	Mat10:25.19		
 Mat10:25	Mat10:25.t21	word	of	G3617	Mat10:25.19		
-Mat10:25	Mat10:25.t22	word	the	G3617			Mat10:25.02+Mat10:25.07+Mat10:25.11+Mat10:25.14+Mat10:25.18+Mat10:25.24
+Mat10:25	Mat10:25.t22	word	the	G3617	Mat10:25.18		
 Mat10:25	Mat10:25.t23	word	house	G3617	Mat10:25.19		
 Mat10:25	Mat10:25.t24	word	has	G1941	Mat10:25.21		
 Mat10:25	Mat10:25.t25	word	been	G1941	Mat10:25.21		
@@ -549,11 +549,11 @@ Mat10:27	Mat10:27.t2	word	I	G3004	Mat10:27.02
 Mat10:27	Mat10:27.t3	word	tell	G3004	Mat10:27.02		
 Mat10:27	Mat10:27.t4	word	you	G4771	Mat10:27.03		
 Mat10:27	Mat10:27.t5	word	in	G1722	Mat10:27.04		
-Mat10:27	Mat10:27.t6	word	the	G3588			Mat10:27.05+Mat10:27.09+Mat10:27.14+Mat10:27.19
+Mat10:27	Mat10:27.t6	word	the	G3588	Mat10:27.05		
 Mat10:27	Mat10:27.t7	word	dark,	G4653	Mat10:27.06		
 Mat10:27	Mat10:27.t8	word	speak	G2036	Mat10:27.07		
 Mat10:27	Mat10:27.t9	word	in	G1722	Mat10:27.08		
-Mat10:27	Mat10:27.t10	word	the	G3588			Mat10:27.05+Mat10:27.09+Mat10:27.14+Mat10:27.19
+Mat10:27	Mat10:27.t10	word	the	G3588	Mat10:27.09		
 Mat10:27	Mat10:27.t11	word	daylight;	G5457	Mat10:27.10		
 Mat10:27	Mat10:27.t12	word	what	G3739	Mat10:27.12		
 Mat10:27	Mat10:27.t13	word	is	G191	Mat10:27.16		
@@ -563,7 +563,7 @@ Mat10:27	Mat10:27.t16	word	[your]	G3588	None
 Mat10:27	Mat10:27.t17	word	ear,	G3775	Mat10:27.15		
 Mat10:27	Mat10:27.t18	word	proclaim	G2784	Mat10:27.17		
 Mat10:27	Mat10:27.t19	word	from	G1909	Mat10:27.18		
-Mat10:27	Mat10:27.t20	word	the	G3588			Mat10:27.05+Mat10:27.09+Mat10:27.14+Mat10:27.19
+Mat10:27	Mat10:27.t20	word	the	G3588	Mat10:27.19		
 Mat10:27	Mat10:27.t21	word	housetops.	G1430	Mat10:27.20		
 Mat10:28	Mat10:28.t1	Paragraph Start					
 Mat10:28	Mat10:28.t2	word	Do	G5399	Mat10:28.03		
@@ -574,7 +574,7 @@ Mat10:28	Mat10:28.t6	word	of	G575	Mat10:28.04
 Mat10:28	Mat10:28.t7	word	those	G3588	Mat10:28.05		
 Mat10:28	Mat10:28.t8	word	who	G3588	Mat10:28.05		
 Mat10:28	Mat10:28.t9	word	kill	G615	Mat10:28.06		
-Mat10:28	Mat10:28.t10	word	the	G3588			Mat10:28.05+Mat10:28.07+Mat10:28.09+Mat10:28.18+Mat10:28.21+Mat10:28.24
+Mat10:28	Mat10:28.t10	word	the	G3588	Mat10:28.07		
 Mat10:28	Mat10:28.t11	word	body	G4983	Mat10:28.08		
 Mat10:28	Mat10:28.t12	word	but	G1161	Mat10:28.10		
 Mat10:28	Mat10:28.t13	word	cannot	G1410	Mat10:28.13		
@@ -583,7 +583,7 @@ Mat10:28	Mat10:28.t15	word	the	G3588			Mat10:28.05+Mat10:28.07+Mat10:28.09+Mat10
 Mat10:28	Mat10:28.t16	word	soul.	G5590	Mat10:28.11		
 Mat10:28	Mat10:28.t17	word	Instead,	G3123	Mat10:28.17		
 Mat10:28	Mat10:28.t18	word	fear	G5399	Mat10:28.15		
-Mat10:28	Mat10:28.t19	word	the	G3588			Mat10:28.05+Mat10:28.07+Mat10:28.09+Mat10:28.18+Mat10:28.21+Mat10:28.24
+Mat10:28	Mat10:28.t19	word	the	G3588	Mat10:28.18		
 Mat10:28	Mat10:28.t20	word	[One	G3588	None		
 Mat10:28	Mat10:28.t21	word	who]	G3588	None		
 Mat10:28	Mat10:28.t22	word	can	G1410	Mat10:28.19		
@@ -613,7 +613,7 @@ Mat10:29	Mat10:29.t15	word	them	G846	Mat10:29.09
 Mat10:29	Mat10:29.t16	word	will	G4098	Mat10:29.11		
 Mat10:29	Mat10:29.t17	word	fall	G4098	Mat10:29.11		
 Mat10:29	Mat10:29.t18	word	to	G1909	Mat10:29.12		
-Mat10:29	Mat10:29.t19	word	the	G3588			Mat10:29.13+Mat10:29.16
+Mat10:29	Mat10:29.t19	word	the	G3588	Mat10:29.13		
 Mat10:29	Mat10:29.t20	word	ground	G1093	Mat10:29.14		
 Mat10:29	Mat10:29.t21	word	apart	G427	Mat10:29.15		
 Mat10:29	Mat10:29.t22	word	from	G427	Mat10:29.15		
@@ -695,7 +695,7 @@ Mat10:34	Mat10:34.t11	word	to	G906	Mat10:34.05
 Mat10:34	Mat10:34.t12	word	bring	G906	Mat10:34.05		
 Mat10:34	Mat10:34.t13	word	peace	G1515	Mat10:34.06		
 Mat10:34	Mat10:34.t14	word	to	G1909	Mat10:34.07		
-Mat10:34	Mat10:34.t15	word	the	G3588			Mat10:34.08
+Mat10:34	Mat10:34.t15	word	the	G3588	Mat10:34.08		
 Mat10:34	Mat10:34.t16	word	earth;	G1093	Mat10:34.09		
 Mat10:34	Mat10:34.t17	word	I	G2064	Mat10:34.11		
 Mat10:34	Mat10:34.t18	word	have	G2064	Mat10:34.11		
@@ -826,7 +826,7 @@ Mat10:40	Mat10:40.t12	word	who	G3588	Mat10:40.07
 Mat10:40	Mat10:40.t13	word	receives	G1209	Mat10:40.09		
 Mat10:40	Mat10:40.t14	word	Me	G1473	Mat10:40.08		
 Mat10:40	Mat10:40.t15	word	receives	G1209	Mat10:40.10		
-Mat10:40	Mat10:40.t16	word	the	G3588			Mat10:40.01+Mat10:40.07+Mat10:40.11
+Mat10:40	Mat10:40.t16	word	the	G3588	Mat10:40.11		
 Mat10:40	Mat10:40.t17	word	[One	G3588	None		
 Mat10:40	Mat10:40.t18	word	who]	G3588	None		
 Mat10:40	Mat10:40.t19	word	sent	G649	Mat10:40.12		

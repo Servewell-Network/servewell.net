@@ -24,7 +24,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co11:2	1Co11:2.t11	word	and	G2532	1Co11:2.09		
 1Co11:2	1Co11:2.t12	word	[for]	G2722	None		
 1Co11:2	1Co11:2.t13	word	maintaining	G2722	1Co11:2.15		
-1Co11:2	1Co11:2.t14	word	the	G3588			1Co11:2.13
+1Co11:2	1Co11:2.t14	word	the	G3588	1Co11:2.13		
 1Co11:2	1Co11:2.t15	word	traditions,	G3862	1Co11:2.14		
 1Co11:2	1Co11:2.t16	word	just	G2531	1Co11:2.10		
 1Co11:2	1Co11:2.t17	word	as	G2531	1Co11:2.10		
@@ -41,7 +41,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co11:3	1Co11:3.t5	word	to	G1492	1Co11:3.04		
 1Co11:3	1Co11:3.t6	word	understand	G1492	1Co11:3.03		
 1Co11:3	1Co11:3.t7	word	that	G3754	1Co11:3.05		
-1Co11:3	1Co11:3.t8	word	the	G3588			1Co11:3.08+1Co11:3.10+1Co11:3.16+1Co11:3.20+1Co11:3.22
+1Co11:3	1Co11:3.t8	word	the	G3588	1Co11:3.08		
 1Co11:3	1Co11:3.t9	word	head	G2776	1Co11:3.09		
 1Co11:3	1Co11:3.t10	word	of	G3956	1Co11:3.06		
 1Co11:3	1Co11:3.t11	word	every	G3956	1Co11:3.06		
@@ -156,7 +156,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co11:7	1Co11:7.t17	word	of	G2316	1Co11:7.12		
 1Co11:7	1Co11:7.t18	word	God;	G2316	1Co11:7.12		
 1Co11:7	1Co11:7.t19	word	but	G1161	1Co11:7.16		
-1Co11:7	1Co11:7.t20	word	the	G3588			1Co11:7.07+1Co11:7.14
+1Co11:7	1Co11:7.t20	word	the	G3588	1Co11:7.14		
 1Co11:7	1Co11:7.t21	word	woman	G1135	1Co11:7.15		
 1Co11:7	1Co11:7.t22	word	is	G1510	1Co11:7.19		
 1Co11:7	1Co11:7.t23	word	[the]	G1391	None		
@@ -202,7 +202,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co11:10	1Co11:10.t16	word	head,	G2776	1Co11:10.10		
 1Co11:10	1Co11:10.t17	word	because	G1223	1Co11:10.11		
 1Co11:10	1Co11:10.t18	word	of	G1223	1Co11:10.11		
-1Co11:10	1Co11:10.t19	word	the	G3588			1Co11:10.04+1Co11:10.09+1Co11:10.12
+1Co11:10	1Co11:10.t19	word	the	G3588	1Co11:10.12		
 1Co11:10	1Co11:10.t20	word	angels.	G32	1Co11:10.13		
 1Co11:11	1Co11:11.t1	Paragraph Start					
 1Co11:11	1Co11:11.t2	word	In	G1722	1Co11:11.10		
@@ -312,7 +312,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co11:16	1Co11:16.t12	word	practice,	G4914	1Co11:16.09		
 1Co11:16	1Co11:16.t13	word	nor	G3761	1Co11:16.12		
 1Co11:16	1Co11:16.t14	word	[do]	G3588	None		
-1Co11:16	1Co11:16.t15	word	the	G3588			1Co11:16.13+1Co11:16.15
+1Co11:16	1Co11:16.t15	word	the	G3588	1Co11:16.13		
 1Co11:16	1Co11:16.t16	word	churches	G1577	1Co11:16.14		
 1Co11:16	1Co11:16.t17	word	of	G2316	1Co11:16.16		
 1Co11:16	1Co11:16.t18	word	God.	G2316	1Co11:16.16		
@@ -428,7 +428,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co11:22	1Co11:22.t14	word	do	G2706	1Co11:22.16		
 1Co11:22	1Co11:22.t15	word	you	G2706	1Co11:22.16		
 1Co11:22	1Co11:22.t16	word	despise	G2706	1Co11:22.16		
-1Co11:22	1Co11:22.t17	word	the	G3588			1Co11:22.07+1Co11:22.12+1Co11:22.14+1Co11:22.19
+1Co11:22	1Co11:22.t17	word	the	G3588	1Co11:22.12		
 1Co11:22	1Co11:22.t18	word	church	G1577	1Co11:22.13		
 1Co11:22	1Co11:22.t19	word	of	G2316	1Co11:22.15		
 1Co11:22	1Co11:22.t20	word	God	G2316	1Co11:22.15		
@@ -459,7 +459,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co11:23	1Co11:23.t3	word	I	G1473	1Co11:23.01		
 1Co11:23	1Co11:23.t4	word	received	G3880	1Co11:23.03		
 1Co11:23	1Co11:23.t5	word	from	G575	1Co11:23.04		
-1Co11:23	1Co11:23.t6	word	the	G3588			1Co11:23.05+1Co11:23.12+1Co11:23.16
+1Co11:23	1Co11:23.t6	word	the	G3588	1Co11:23.05		
 1Co11:23	1Co11:23.t7	word	Lord	G2962	1Co11:23.06		
 1Co11:23	1Co11:23.t8	word	what	G3739	1Co11:23.07		
 1Co11:23	1Co11:23.t9	word	I	G3860	1Co11:23.09		
@@ -468,11 +468,11 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co11:23	1Co11:23.t12	word	on	G3860	1Co11:23.19		
 1Co11:23	1Co11:23.t13	word	to	G4771	1Co11:23.10		
 1Co11:23	1Co11:23.t14	word	you:	G4771	1Co11:23.10		
-1Co11:23	1Co11:23.t15	word	The	G3588			1Co11:23.05+1Co11:23.12+1Co11:23.16
+1Co11:23	1Co11:23.t15	word	The	G3588	1Co11:23.12		
 1Co11:23	1Co11:23.t16	word	Lord	G2962	1Co11:23.13		
 1Co11:23	1Co11:23.t17	word	Jesus,	G2424	1Co11:23.14		
 1Co11:23	1Co11:23.t18	word	on	G1722	1Co11:23.15		
-1Co11:23	1Co11:23.t19	word	the	G3588			1Co11:23.05+1Co11:23.12+1Co11:23.16
+1Co11:23	1Co11:23.t19	word	the	G3588	1Co11:23.16		
 1Co11:23	1Co11:23.t20	word	night	G3571	1Co11:23.17		
 1Co11:23	1Co11:23.t21	word	He	G3860	1Co11:23.19		
 1Co11:23	1Co11:23.t22	word	was	G3860	1Co11:23.19		
@@ -514,14 +514,14 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co11:25	1Co11:25.t6	word	supper	G1172	1Co11:25.07		
 1Co11:25	1Co11:25.t7	word	[He	G3588	None		
 1Co11:25	1Co11:25.t8	word	took]	G3588	None		
-1Co11:25	1Co11:25.t9	word	the	G3588			1Co11:25.03+1Co11:25.06+1Co11:25.10+1Co11:25.12+1Co11:25.17+1Co11:25.26
+1Co11:25	1Co11:25.t9	word	the	G3588	1Co11:25.03		
 1Co11:25	1Co11:25.t10	word	cup,	G4221	1Co11:25.04		
 1Co11:25	1Co11:25.t11	word	saying,	G3004	1Co11:25.08		
 1Co11:25	1Co11:25.t12	Paragraph Start					
 1Co11:25	1Co11:25.t13	word	“This	G3778	1Co11:25.09		
 1Co11:25	1Co11:25.t14	word	cup	G4221	1Co11:25.11		
 1Co11:25	1Co11:25.t15	word	is	G1510	1Co11:25.15		
-1Co11:25	1Co11:25.t16	word	the	G3588			1Co11:25.03+1Co11:25.06+1Co11:25.10+1Co11:25.12+1Co11:25.17+1Co11:25.26
+1Co11:25	1Co11:25.t16	word	the	G3588	1Co11:25.12		
 1Co11:25	1Co11:25.t17	word	new	G2537	1Co11:25.13		
 1Co11:25	1Co11:25.t18	word	covenant	G1242	1Co11:25.14		
 1Co11:25	1Co11:25.t19	word	in	G1722	1Co11:25.16		
@@ -554,7 +554,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co11:26	1Co11:26.t12	word	cup,	G4221	1Co11:26.10		
 1Co11:26	1Co11:26.t13	word	you	G2605	1Co11:26.17		
 1Co11:26	1Co11:26.t14	word	proclaim	G2605	1Co11:26.17		
-1Co11:26	1Co11:26.t15	word	the	G3588			1Co11:26.05+1Co11:26.09+1Co11:26.13+1Co11:26.15
+1Co11:26	1Co11:26.t15	word	the	G3588	1Co11:26.15		
 1Co11:26	1Co11:26.t16	word	Lord’s	G2962	1Co11:26.16		
 1Co11:26	1Co11:26.t17	word	death	G2288	1Co11:26.14		
 1Co11:26	1Co11:26.t18	word	until	G891	1Co11:26.18		
@@ -564,14 +564,14 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co11:27	1Co11:27.t2	word	Therefore,	G5620	1Co11:27.01		
 1Co11:27	1Co11:27.t3	word	whoever	G3739	1Co11:27.02		
 1Co11:27	1Co11:27.t4	word	eats	G2068	1Co11:27.04		
-1Co11:27	1Co11:27.t5	word	the	G3588			1Co11:27.05+1Co11:27.10+1Co11:27.12+1Co11:27.15+1Co11:27.19+1Co11:27.22+1Co11:27.24
+1Co11:27	1Co11:27.t5	word	the	G3588	1Co11:27.05		
 1Co11:27	1Co11:27.t6	word	bread	G740	1Co11:27.06		
 1Co11:27	1Co11:27.t7	word	or	G2228	1Co11:27.08		
 1Co11:27	1Co11:27.t8	word	drinks	G4095	1Co11:27.09		
-1Co11:27	1Co11:27.t9	word	the	G3588			1Co11:27.05+1Co11:27.10+1Co11:27.12+1Co11:27.15+1Co11:27.19+1Co11:27.22+1Co11:27.24
+1Co11:27	1Co11:27.t9	word	the	G3588	1Co11:27.10		
 1Co11:27	1Co11:27.t10	word	cup	G4221	1Co11:27.11		
 1Co11:27	1Co11:27.t11	word	of	G3588	1Co11:27.12		
-1Co11:27	1Co11:27.t12	word	the	G3588			1Co11:27.05+1Co11:27.10+1Co11:27.12+1Co11:27.15+1Co11:27.19+1Co11:27.22+1Co11:27.24
+1Co11:27	1Co11:27.t12	word	the	G3588	1Co11:27.12		
 1Co11:27	1Co11:27.t13	word	Lord	G2962	1Co11:27.13		
 1Co11:27	1Co11:27.t14	word	in	G371	1Co11:27.14		
 1Co11:27	1Co11:27.t15	word	an	G371			1Co11:27.05+1Co11:27.10+1Co11:27.12+1Co11:27.15+1Co11:27.19+1Co11:27.22+1Co11:27.24
@@ -583,13 +583,13 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co11:27	1Co11:27.t21	word	of	G1777	1Co11:27.17		
 1Co11:27	1Co11:27.t22	word	sinning	G1777	1Co11:27.17		
 1Co11:27	1Co11:27.t23	word	against	G3588	1Co11:27.05		
-1Co11:27	1Co11:27.t24	word	the	G3588			1Co11:27.05+1Co11:27.10+1Co11:27.12+1Co11:27.15+1Co11:27.19+1Co11:27.22+1Co11:27.24
+1Co11:27	1Co11:27.t24	word	the	G3588	1Co11:27.19		
 1Co11:27	1Co11:27.t25	Footnotes	Or <i>will be responsible for the</i>				
 1Co11:27	1Co11:27.t26	word	body	G4983	1Co11:27.20		
 1Co11:27	1Co11:27.t27	word	and	G2532	1Co11:27.21		
 1Co11:27	1Co11:27.t28	word	blood	G129	1Co11:27.23		
 1Co11:27	1Co11:27.t29	word	of	G3588	1Co11:27.24		
-1Co11:27	1Co11:27.t30	word	the	G3588			1Co11:27.05+1Co11:27.10+1Co11:27.12+1Co11:27.15+1Co11:27.19+1Co11:27.22+1Co11:27.24
+1Co11:27	1Co11:27.t30	word	the	G3588	1Co11:27.24		
 1Co11:27	1Co11:27.t31	word	Lord.	G2962	1Co11:27.25		
 1Co11:28	1Co11:28.t1	word	Each	G444	1Co11:28.03		
 1Co11:28	1Co11:28.t2	word	one	G444	1Co11:28.03		
@@ -600,12 +600,12 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co11:28	1Co11:28.t7	word	he	G2068	1Co11:28.10		
 1Co11:28	1Co11:28.t8	word	eats	G2068	1Co11:28.10		
 1Co11:28	1Co11:28.t9	word	of	G1537	1Co11:28.12		
-1Co11:28	1Co11:28.t10	word	the	G3588			1Co11:28.08+1Co11:28.13
+1Co11:28	1Co11:28.t10	word	the	G3588	1Co11:28.08		
 1Co11:28	1Co11:28.t11	word	bread	G740	1Co11:28.09		
 1Co11:28	1Co11:28.t12	word	and	G2532	1Co11:28.11		
 1Co11:28	1Co11:28.t13	word	drinks	G4095	1Co11:28.15		
 1Co11:28	1Co11:28.t14	word	of	G1537	1Co11:28.12		
-1Co11:28	1Co11:28.t15	word	the	G3588			1Co11:28.08+1Co11:28.13
+1Co11:28	1Co11:28.t15	word	the	G3588	1Co11:28.13		
 1Co11:28	1Co11:28.t16	word	cup.	G4221	1Co11:28.14		
 1Co11:29	1Co11:29.t1	word	For	G1063	1Co11:29.02		
 1Co11:29	1Co11:29.t2	word	anyone	G3588	1Co11:29.01		
@@ -615,7 +615,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co11:29	1Co11:29.t6	word	drinks	G4095	1Co11:29.11		
 1Co11:29	1Co11:29.t7	word	without	G3361	1Co11:29.12		
 1Co11:29	1Co11:29.t8	word	recognizing	G1252	1Co11:29.13		
-1Co11:29	1Co11:29.t9	word	the	G3588			1Co11:29.01+1Co11:29.14+1Co11:29.16
+1Co11:29	1Co11:29.t9	word	the	G3588	1Co11:29.14		
 1Co11:29	1Co11:29.t10	word	body	G4983	1Co11:29.15		
 1Co11:29	1Co11:29.t11	Footnotes	BYZ and TR <i>the body of the Lord</i>				
 1Co11:29	1Co11:29.t12	word	eats	G2068	1Co11:29.09		
@@ -661,7 +661,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co11:32	1Co11:32.t4	word	are	G2919	1Co11:32.01		
 1Co11:32	1Co11:32.t5	word	judged	G2919	1Co11:32.01		
 1Co11:32	1Co11:32.t6	word	by	G5259	1Co11:32.03		
-1Co11:32	1Co11:32.t7	word	the	G3588			1Co11:32.04+1Co11:32.10
+1Co11:32	1Co11:32.t7	word	the	G3588	1Co11:32.04		
 1Co11:32	1Co11:32.t8	word	Lord,	G2962	1Co11:32.05		
 1Co11:32	1Co11:32.t9	word	we	G3811	1Co11:32.06		
 1Co11:32	1Co11:32.t10	word	are	G3811	1Co11:32.06		
@@ -675,7 +675,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co11:32	1Co11:32.t18	word	be	G2632	1Co11:32.12		
 1Co11:32	1Co11:32.t19	word	condemned	G2632	1Co11:32.12		
 1Co11:32	1Co11:32.t20	word	with	G4862	1Co11:32.09		
-1Co11:32	1Co11:32.t21	word	the	G3588			1Co11:32.04+1Co11:32.10
+1Co11:32	1Co11:32.t21	word	the	G3588	1Co11:32.10		
 1Co11:32	1Co11:32.t22	word	world.	G2889	1Co11:32.11		
 1Co11:33	1Co11:33.t1	Paragraph Start					
 1Co11:33	1Co11:33.t2	word	So,	G5620	1Co11:33.01		

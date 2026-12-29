@@ -55,17 +55,17 @@ Mrk12:2	Mrk12:2.t6	word	sent	G649	Mrk12:2.02
 Mrk12:2	Mrk12:2.t7	word	a	G1401			Mrk12:2.04+Mrk12:2.06+Mrk12:2.11+Mrk12:2.15+Mrk12:2.17
 Mrk12:2	Mrk12:2.t8	word	servant	G1401	Mrk12:2.08		
 Mrk12:2	Mrk12:2.t9	word	to	G4314	Mrk12:2.03		
-Mrk12:2	Mrk12:2.t10	word	the	G3588			Mrk12:2.04+Mrk12:2.06+Mrk12:2.11+Mrk12:2.15+Mrk12:2.17
+Mrk12:2	Mrk12:2.t10	word	the	G3588	Mrk12:2.04		
 Mrk12:2	Mrk12:2.t11	word	tenants	G1092	Mrk12:2.05		
 Mrk12:2	Mrk12:2.t12	word	to	G2443	Mrk12:2.09		
 Mrk12:2	Mrk12:2.t13	word	collect	G2983	Mrk12:2.13		
 Mrk12:2	Mrk12:2.t14	word	[his	G575	None		
 Mrk12:2	Mrk12:2.t15	word	share]	G575	None		
 Mrk12:2	Mrk12:2.t16	word	of	G575	Mrk12:2.14		
-Mrk12:2	Mrk12:2.t17	word	the	G3588			Mrk12:2.04+Mrk12:2.06+Mrk12:2.11+Mrk12:2.15+Mrk12:2.17
+Mrk12:2	Mrk12:2.t17	word	the	G3588	Mrk12:2.15		
 Mrk12:2	Mrk12:2.t18	word	fruit	G2590	Mrk12:2.16		
 Mrk12:2	Mrk12:2.t19	word	of	G3588	Mrk12:2.17		
-Mrk12:2	Mrk12:2.t20	word	the	G3588			Mrk12:2.04+Mrk12:2.06+Mrk12:2.11+Mrk12:2.15+Mrk12:2.17
+Mrk12:2	Mrk12:2.t20	word	the	G3588	Mrk12:2.17		
 Mrk12:2	Mrk12:2.t21	word	vineyard.	G290	Mrk12:2.18		
 Mrk12:3	Mrk12:3.t1	word	But	G2532	Mrk12:3.02		
 Mrk12:3	Mrk12:3.t2	word	they	G2983	Mrk12:3.05		
@@ -147,7 +147,7 @@ Mrk12:7	Mrk12:7.t7	word	one	G1438	Mrk12:7.06
 Mrk12:7	Mrk12:7.t8	word	another,	G1438	Mrk12:7.06		
 Mrk12:7	Mrk12:7.t9	word	‘This	G3778	Mrk12:7.09		
 Mrk12:7	Mrk12:7.t10	word	is	G1510	Mrk12:7.10		
-Mrk12:7	Mrk12:7.t11	word	the	G3588			Mrk12:7.03+Mrk12:7.11+Mrk12:7.19
+Mrk12:7	Mrk12:7.t11	word	the	G3588	Mrk12:7.11		
 Mrk12:7	Mrk12:7.t12	word	heir.	G2818	Mrk12:7.12		
 Mrk12:7	Mrk12:7.t13	word	Come,	G1205	Mrk12:7.13		
 Mrk12:7	Mrk12:7.t14	word	let	G615	Mrk12:7.14		
@@ -155,7 +155,7 @@ Mrk12:7	Mrk12:7.t15	word	us	G615	Mrk12:7.14
 Mrk12:7	Mrk12:7.t16	word	kill	G615	Mrk12:7.14		
 Mrk12:7	Mrk12:7.t17	word	him,	G846	Mrk12:7.15		
 Mrk12:7	Mrk12:7.t18	word	and	G2532	Mrk12:7.16		
-Mrk12:7	Mrk12:7.t19	word	the	G3588			Mrk12:7.03+Mrk12:7.11+Mrk12:7.19
+Mrk12:7	Mrk12:7.t19	word	the	G3588	Mrk12:7.19		
 Mrk12:7	Mrk12:7.t20	word	inheritance	G2817	Mrk12:7.20		
 Mrk12:7	Mrk12:7.t21	word	will	G1510	Mrk12:7.18		
 Mrk12:7	Mrk12:7.t22	word	be	G1510	Mrk12:7.18		
@@ -172,16 +172,16 @@ Mrk12:8	Mrk12:8.t9	word	threw	G1544	Mrk12:8.06
 Mrk12:8	Mrk12:8.t10	word	him	G846	Mrk12:8.07		
 Mrk12:8	Mrk12:8.t11	word	out	G1854	Mrk12:8.08		
 Mrk12:8	Mrk12:8.t12	word	of	G3588	Mrk12:8.09		
-Mrk12:8	Mrk12:8.t13	word	the	G3588			Mrk12:8.09
+Mrk12:8	Mrk12:8.t13	word	the	G3588	Mrk12:8.09		
 Mrk12:8	Mrk12:8.t14	word	vineyard.	G290	Mrk12:8.10		
 Mrk12:9	Mrk12:9.t1	Paragraph Start					
 Mrk12:9	Mrk12:9.t2	word	What	G5101	Mrk12:9.01		
 Mrk12:9	Mrk12:9.t3	word	then	G3767	Mrk12:9.02		
 Mrk12:9	Mrk12:9.t4	word	{will}	G3588	None		
-Mrk12:9	Mrk12:9.t5	word	the	G3588			Mrk12:9.04+Mrk12:9.06+Mrk12:9.11+Mrk12:9.15
+Mrk12:9	Mrk12:9.t5	word	the	G3588	Mrk12:9.04		
 Mrk12:9	Mrk12:9.t6	word	owner	G2962	Mrk12:9.05		
 Mrk12:9	Mrk12:9.t7	word	of	G3588	Mrk12:9.06		
-Mrk12:9	Mrk12:9.t8	word	the	G3588			Mrk12:9.04+Mrk12:9.06+Mrk12:9.11+Mrk12:9.15
+Mrk12:9	Mrk12:9.t8	word	the	G3588	Mrk12:9.06		
 Mrk12:9	Mrk12:9.t9	word	vineyard	G290	Mrk12:9.07		
 Mrk12:9	Mrk12:9.t10	word	do?	G4160	Mrk12:9.03		
 Mrk12:9	Mrk12:9.t11	word	He	G2064	Mrk12:9.08		
@@ -193,7 +193,7 @@ Mrk12:9	Mrk12:9.t16	word	[those]	G3588	None
 Mrk12:9	Mrk12:9.t17	word	tenants	G1092	Mrk12:9.12		
 Mrk12:9	Mrk12:9.t18	word	and	G2532	Mrk12:9.13		
 Mrk12:9	Mrk12:9.t19	word	give	G1325	Mrk12:9.14		
-Mrk12:9	Mrk12:9.t20	word	the	G3588			Mrk12:9.04+Mrk12:9.06+Mrk12:9.11+Mrk12:9.15
+Mrk12:9	Mrk12:9.t20	word	the	G3588	Mrk12:9.15		
 Mrk12:9	Mrk12:9.t21	word	vineyard	G290	Mrk12:9.16		
 Mrk12:9	Mrk12:9.t22	word	to	G243	Mrk12:9.17		
 Mrk12:9	Mrk12:9.t23	word	others.	G243	Mrk12:9.17		
@@ -206,7 +206,7 @@ Mrk12:10	Mrk12:10.t6	word	Scripture:	G1124	Mrk12:10.03
 Mrk12:10	Mrk12:10.t7	Paragraph Start					
 Mrk12:10	Mrk12:10.t8	word	‘[The]	G3037	None		
 Mrk12:10	Mrk12:10.t9	word	stone	G3037	Mrk12:10.06		
-Mrk12:10	Mrk12:10.t10	word	the	G3588			Mrk12:10.02+Mrk12:10.09
+Mrk12:10	Mrk12:10.t10	word	the	G3588	Mrk12:10.09		
 Mrk12:10	Mrk12:10.t11	word	builders	G3618	Mrk12:10.10		
 Mrk12:10	Mrk12:10.t12	word	rejected	G593	Mrk12:10.08		
 Mrk12:10	Mrk12:10.t13	Paragraph Start					
@@ -253,7 +253,7 @@ Mrk12:12	Mrk12:12.t20	word	against	G4314	Mrk12:12.12
 Mrk12:12	Mrk12:12.t21	word	them.	G846	Mrk12:12.13		
 Mrk12:12	Mrk12:12.t22	word	But	G2532	Mrk12:12.05		
 Mrk12:12	Mrk12:12.t23	word	fearing	G5399	Mrk12:12.06		
-Mrk12:12	Mrk12:12.t24	word	the	G3588			Mrk12:12.07+Mrk12:12.14
+Mrk12:12	Mrk12:12.t24	word	the	G3588	Mrk12:12.07		
 Mrk12:12	Mrk12:12.t25	word	crowd,	G3793	Mrk12:12.08		
 Mrk12:12	Mrk12:12.t26	word	they	G863	Mrk12:12.18		
 Mrk12:12	Mrk12:12.t27	word	left	G863	Mrk12:12.18		
@@ -269,7 +269,7 @@ Mrk12:13	Mrk12:13.t5	word	they	G649	Mrk12:13.02
 Mrk12:13	Mrk12:13.t6	word	sent	G649	Mrk12:13.02		
 Mrk12:13	Mrk12:13.t7	word	some	G5100	Mrk12:13.05		
 Mrk12:13	Mrk12:13.t8	word	of	G3588	Mrk12:13.06		
-Mrk12:13	Mrk12:13.t9	word	the	G3588			Mrk12:13.06+Mrk12:13.09
+Mrk12:13	Mrk12:13.t9	word	the	G3588	Mrk12:13.06		
 Mrk12:13	Mrk12:13.t10	word	Pharisees	G5330	Mrk12:13.07		
 Mrk12:13	Mrk12:13.t11	word	and	G2532	Mrk12:13.08		
 Mrk12:13	Mrk12:13.t12	word	Herodians	G2265	Mrk12:13.10		
@@ -300,7 +300,7 @@ Mrk12:14	Mrk12:14.t18	word	are	G991	Mrk12:14.10
 Mrk12:14	Mrk12:14.t19	word	impartial	G991	Mrk12:14.19		
 Mrk12:14	Mrk12:14.t20	word	[and]	G235	None		
 Mrk12:14	Mrk12:14.t21	word	teach	G1321	Mrk12:14.30		
-Mrk12:14	Mrk12:14.t22	word	the	G3588			Mrk12:14.01+Mrk12:14.26+Mrk12:14.28
+Mrk12:14	Mrk12:14.t22	word	the	G3588	Mrk12:14.26		
 Mrk12:14	Mrk12:14.t23	word	way	G3598	Mrk12:14.27		
 Mrk12:14	Mrk12:14.t24	word	of	G2316	Mrk12:14.24		
 Mrk12:14	Mrk12:14.t25	word	God	G2316	Mrk12:14.29		
@@ -450,7 +450,7 @@ Mrk12:20	Mrk12:20.t2	word	there	G1510	Mrk12:20.03
 Mrk12:20	Mrk12:20.t3	word	were	G1510	Mrk12:20.03		
 Mrk12:20	Mrk12:20.t4	word	seven	G2033	Mrk12:20.01		
 Mrk12:20	Mrk12:20.t5	word	brothers.	G80	Mrk12:20.02		
-Mrk12:20	Mrk12:20.t6	word	The	G3588			Mrk12:20.05
+Mrk12:20	Mrk12:20.t6	word	The	G3588	Mrk12:20.05		
 Mrk12:20	Mrk12:20.t7	word	first	G4413	Mrk12:20.06		
 Mrk12:20	Mrk12:20.t8	word	[one]	G4413	None		
 Mrk12:20	Mrk12:20.t9	word	married	G2983	Mrk12:20.07		
@@ -460,7 +460,7 @@ Mrk12:20	Mrk12:20.t12	word	leaving	G863	Mrk12:20.12
 Mrk12:20	Mrk12:20.t13	word	no	G3756	Mrk12:20.11		
 Mrk12:20	Mrk12:20.t14	word	children.	G4690	Mrk12:20.13		
 Mrk12:21	Mrk12:21.t1	word	Then	G2532	Mrk12:21.01		
-Mrk12:21	Mrk12:21.t2	word	the	G3588			Mrk12:21.02+Mrk12:21.14
+Mrk12:21	Mrk12:21.t2	word	the	G3588	Mrk12:21.02		
 Mrk12:21	Mrk12:21.t3	word	second	G1208	Mrk12:21.03		
 Mrk12:21	Mrk12:21.t4	word	[one]	G1208	None		
 Mrk12:21	Mrk12:21.t5	word	married	G2983	Mrk12:21.04		
@@ -475,7 +475,7 @@ Mrk12:21	Mrk12:21.t13	word	left	G2641	Mrk12:21.11
 Mrk12:21	Mrk12:21.t14	word	no	G3361	Mrk12:21.09		
 Mrk12:21	Mrk12:21.t15	word	children.	G4690	Mrk12:21.12		
 Mrk12:21	Mrk12:21.t16	word	And	G2532	Mrk12:21.13		
-Mrk12:21	Mrk12:21.t17	word	the	G3588			Mrk12:21.02+Mrk12:21.14
+Mrk12:21	Mrk12:21.t17	word	the	G3588	Mrk12:21.14		
 Mrk12:21	Mrk12:21.t18	word	third	G5154	Mrk12:21.15		
 Mrk12:21	Mrk12:21.t19	word	[did]	G5154	None		
 Mrk12:21	Mrk12:21.t20	word	likewise.	G5615	Mrk12:21.16		
@@ -484,7 +484,7 @@ Mrk12:22	Mrk12:22.t2	word	this	G2532	Mrk12:22.01
 Mrk12:22	Mrk12:22.t3	word	way,	G2532	Mrk12:22.01		
 Mrk12:22	Mrk12:22.t4	word	none	G3756	Mrk12:22.07		
 Mrk12:22	Mrk12:22.t5	word	of	G3588	Mrk12:22.11		
-Mrk12:22	Mrk12:22.t6	word	the	G3588			Mrk12:22.04+Mrk12:22.13
+Mrk12:22	Mrk12:22.t6	word	the	G3588	Mrk12:22.04		
 Mrk12:22	Mrk12:22.t7	word	seven	G2033	Mrk12:22.05		
 Mrk12:22	Mrk12:22.t8	word	left	G863	Mrk12:22.08		
 Mrk12:22	Mrk12:22.t9	word	[any]	G4690	None		
@@ -493,7 +493,7 @@ Mrk12:22	Mrk12:22.t11	word	And	G2532	Mrk12:22.06
 Mrk12:22	Mrk12:22.t12	word	last	G2078	Mrk12:22.10		
 Mrk12:22	Mrk12:22.t13	word	of	G3956	Mrk12:22.11		
 Mrk12:22	Mrk12:22.t14	word	all,	G3956	Mrk12:22.11		
-Mrk12:22	Mrk12:22.t15	word	the	G3588			Mrk12:22.04+Mrk12:22.13
+Mrk12:22	Mrk12:22.t15	word	the	G3588	Mrk12:22.13		
 Mrk12:22	Mrk12:22.t16	word	woman	G1135	Mrk12:22.14		
 Mrk12:22	Mrk12:22.t17	word	died.	G599	Mrk12:22.15		
 Mrk12:23	Mrk12:23.t1	word	In	G1722	Mrk12:23.01		
@@ -527,10 +527,10 @@ Mrk12:24	Mrk12:24.t11	word	you	G1492	Mrk12:24.10
 Mrk12:24	Mrk12:24.t12	word	do	G1492	Mrk12:24.10		
 Mrk12:24	Mrk12:24.t13	word	not	G1492	Mrk12:24.11		
 Mrk12:24	Mrk12:24.t14	word	know	G1492	Mrk12:24.12		
-Mrk12:24	Mrk12:24.t15	word	the	G3588			Mrk12:24.04+Mrk12:24.13+Mrk12:24.16+Mrk12:24.18
+Mrk12:24	Mrk12:24.t15	word	the	G3588	Mrk12:24.13		
 Mrk12:24	Mrk12:24.t16	word	Scriptures	G1124	Mrk12:24.14		
 Mrk12:24	Mrk12:24.t17	word	[or]	G3366	None		
-Mrk12:24	Mrk12:24.t18	word	the	G3588			Mrk12:24.04+Mrk12:24.13+Mrk12:24.16+Mrk12:24.18
+Mrk12:24	Mrk12:24.t18	word	the	G3588	Mrk12:24.16		
 Mrk12:24	Mrk12:24.t19	word	power	G1411	Mrk12:24.17		
 Mrk12:24	Mrk12:24.t20	word	of	G2316	Mrk12:24.19		
 Mrk12:24	Mrk12:24.t21	word	God?	G2316	Mrk12:24.19		
@@ -560,7 +560,7 @@ Mrk12:25	Mrk12:25.t23	End Text	</span>
 Mrk12:26	Mrk12:26.t1	Paragraph Start					
 Mrk12:26	Mrk12:26.t2	word	But	G1161	Mrk12:26.02		
 Mrk12:26	Mrk12:26.t3	word	concerning	G4012	Mrk12:26.01		
-Mrk12:26	Mrk12:26.t4	word	the	G3588			Mrk12:26.03+Mrk12:26.10+Mrk12:26.14+Mrk12:26.19+Mrk12:26.23+Mrk12:26.27+Mrk12:26.31
+Mrk12:26	Mrk12:26.t4	word	the	G3588	Mrk12:26.03		
 Mrk12:26	Mrk12:26.t5	word	dead	G3498	Mrk12:26.04		
 Mrk12:26	Mrk12:26.t6	word	rising,	G1453	Mrk12:26.06		
 Mrk12:26	Mrk12:26.t7	word	have	G314	Mrk12:26.08		
@@ -568,11 +568,11 @@ Mrk12:26	Mrk12:26.t8	word	you	G314	Mrk12:26.08
 Mrk12:26	Mrk12:26.t9	word	not	G314	Mrk12:26.08		
 Mrk12:26	Mrk12:26.t10	word	read	G314	Mrk12:26.08		
 Mrk12:26	Mrk12:26.t11	word	about	G1909	Mrk12:26.13		
-Mrk12:26	Mrk12:26.t12	word	the	G3588			Mrk12:26.03+Mrk12:26.10+Mrk12:26.14+Mrk12:26.19+Mrk12:26.23+Mrk12:26.27+Mrk12:26.31
+Mrk12:26	Mrk12:26.t12	word	the	G3588	Mrk12:26.14		
 Mrk12:26	Mrk12:26.t13	word	[burning]	G942	None		
 Mrk12:26	Mrk12:26.t14	word	bush	G942	Mrk12:26.15		
 Mrk12:26	Mrk12:26.t15	word	in	G1722	Mrk12:26.09		
-Mrk12:26	Mrk12:26.t16	word	the	G3588			Mrk12:26.03+Mrk12:26.10+Mrk12:26.14+Mrk12:26.19+Mrk12:26.23+Mrk12:26.27+Mrk12:26.31
+Mrk12:26	Mrk12:26.t16	word	the	G3588	Mrk12:26.10		
 Mrk12:26	Mrk12:26.t17	word	Book	G976	Mrk12:26.11		
 Mrk12:26	Mrk12:26.t18	word	of	G3475	Mrk12:26.12		
 Mrk12:26	Mrk12:26.t19	word	Moses,	G3475	Mrk12:26.12		
@@ -582,16 +582,16 @@ Mrk12:26	Mrk12:26.t22	word	told	G2036	Mrk12:26.17
 Mrk12:26	Mrk12:26.t23	word	him,	G846	Mrk12:26.18		
 Mrk12:26	Mrk12:26.t24	word	‘I	G1473	Mrk12:26.22		
 Mrk12:26	Mrk12:26.t25	word	[am]	G1473	None		
-Mrk12:26	Mrk12:26.t26	word	the	G3588			Mrk12:26.03+Mrk12:26.10+Mrk12:26.14+Mrk12:26.19+Mrk12:26.23+Mrk12:26.27+Mrk12:26.31
+Mrk12:26	Mrk12:26.t26	word	the	G3588	Mrk12:26.19		
 Mrk12:26	Mrk12:26.t27	word	God	G2316	Mrk12:26.20		
 Mrk12:26	Mrk12:26.t28	word	of	G11	Mrk12:26.25		
 Mrk12:26	Mrk12:26.t29	word	Abraham,	G11	Mrk12:26.25		
-Mrk12:26	Mrk12:26.t30	word	the	G3588			Mrk12:26.03+Mrk12:26.10+Mrk12:26.14+Mrk12:26.19+Mrk12:26.23+Mrk12:26.27+Mrk12:26.31
+Mrk12:26	Mrk12:26.t30	word	the	G3588	Mrk12:26.23		
 Mrk12:26	Mrk12:26.t31	word	God	G2316	Mrk12:26.24		
 Mrk12:26	Mrk12:26.t32	word	of	G2464	Mrk12:26.25		
 Mrk12:26	Mrk12:26.t33	word	Isaac,	G2464	Mrk12:26.29		
 Mrk12:26	Mrk12:26.t34	word	and	G2532	Mrk12:26.30		
-Mrk12:26	Mrk12:26.t35	word	the	G3588			Mrk12:26.03+Mrk12:26.10+Mrk12:26.14+Mrk12:26.19+Mrk12:26.23+Mrk12:26.27+Mrk12:26.31
+Mrk12:26	Mrk12:26.t35	word	the	G3588	Mrk12:26.31		
 Mrk12:26	Mrk12:26.t36	word	God	G2316	Mrk12:26.32		
 Mrk12:26	Mrk12:26.t37	word	of	G2384	Mrk12:26.33		
 Mrk12:26	Mrk12:26.t38	word	Jacob’	G2384	Mrk12:26.33		
@@ -619,7 +619,7 @@ Mrk12:28	Mrk12:28.t3	Paragraph Start
 Mrk12:28	Mrk12:28.t4	word	Now	G2532	Mrk12:28.01		
 Mrk12:28	Mrk12:28.t5	word	one	G1520	Mrk12:28.03		
 Mrk12:28	Mrk12:28.t6	word	of	G3588	Mrk12:28.04		
-Mrk12:28	Mrk12:28.t7	word	the	G3588			Mrk12:28.04
+Mrk12:28	Mrk12:28.t7	word	the	G3588	Mrk12:28.04		
 Mrk12:28	Mrk12:28.t8	word	scribes	G1122	Mrk12:28.05		
 Mrk12:28	Mrk12:28.t9	word	had	G4334	Mrk12:28.02		
 Mrk12:28	Mrk12:28.t10	word	come	G4334	Mrk12:28.02		
@@ -712,7 +712,7 @@ Mrk12:31	Mrk12:31.t18	End Text	</span>
 Mrk12:32	Mrk12:32.t1	Paragraph Start					
 Mrk12:32	Mrk12:32.t2	word	“Right,	G2573	Mrk12:32.06		
 Mrk12:32	Mrk12:32.t3	word	Teacher,”	G1320	Mrk12:32.07		
-Mrk12:32	Mrk12:32.t4	word	the	G3588			Mrk12:32.04
+Mrk12:32	Mrk12:32.t4	word	the	G3588	Mrk12:32.04		
 Mrk12:32	Mrk12:32.t5	word	scribe	G1122	Mrk12:32.05		
 Mrk12:32	Mrk12:32.t6	word	replied.	G2036	Mrk12:32.02		
 Mrk12:32	Mrk12:32.t7	word	“You	G2036	Mrk12:32.02		
@@ -783,7 +783,7 @@ Mrk12:34	Mrk12:34.t15	word	are	G1510	Mrk12:34.13
 Mrk12:34	Mrk12:34.t16	word	not	G3756	Mrk12:34.11		
 Mrk12:34	Mrk12:34.t17	word	far	G3112	Mrk12:34.12		
 Mrk12:34	Mrk12:34.t18	word	from	G575	Mrk12:34.14		
-Mrk12:34	Mrk12:34.t19	word	the	G3588			Mrk12:34.02+Mrk12:34.15+Mrk12:34.17
+Mrk12:34	Mrk12:34.t19	word	the	G3588	Mrk12:34.15		
 Mrk12:34	Mrk12:34.t20	word	kingdom	G932	Mrk12:34.16		
 Mrk12:34	Mrk12:34.t21	word	of	G2316	Mrk12:34.18		
 Mrk12:34	Mrk12:34.t22	word	God.”	G2316	Mrk12:34.18		
@@ -806,7 +806,7 @@ Mrk12:35	Mrk12:35.t5	word	[Jesus]	G1321	None
 Mrk12:35	Mrk12:35.t6	word	was	G1321	Mrk12:35.06		
 Mrk12:35	Mrk12:35.t7	word	teaching	G1321	Mrk12:35.06		
 Mrk12:35	Mrk12:35.t8	word	in	G1722	Mrk12:35.07		
-Mrk12:35	Mrk12:35.t9	word	the	G3588			Mrk12:35.03+Mrk12:35.08+Mrk12:35.12+Mrk12:35.15
+Mrk12:35	Mrk12:35.t9	word	the	G3588	Mrk12:35.08		
 Mrk12:35	Mrk12:35.t10	word	temple	G2411	Mrk12:35.09		
 Mrk12:35	Mrk12:35.t11	word	[courts],	G2411	None		
 Mrk12:35	Mrk12:35.t12	Footnotes	Literally <i>the temple</i>				
@@ -815,11 +815,11 @@ Mrk12:35	Mrk12:35.t14	word	asked,	G2036	Mrk12:35.05
 Mrk12:35	Mrk12:35.t15	Paragraph Start					
 Mrk12:35	Mrk12:35.t16	word	“How	G4459	Mrk12:35.10		
 Mrk12:35	Mrk12:35.t17	word	{can}	G3588	None		
-Mrk12:35	Mrk12:35.t18	word	the	G3588			Mrk12:35.03+Mrk12:35.08+Mrk12:35.12+Mrk12:35.15
+Mrk12:35	Mrk12:35.t18	word	the	G3588	Mrk12:35.12		
 Mrk12:35	Mrk12:35.t19	word	scribes	G1122	Mrk12:35.13		
 Mrk12:35	Mrk12:35.t20	word	say	G3004	Mrk12:35.11		
 Mrk12:35	Mrk12:35.t21	word	that	G3754	Mrk12:35.14		
-Mrk12:35	Mrk12:35.t22	word	the	G3588			Mrk12:35.03+Mrk12:35.08+Mrk12:35.12+Mrk12:35.15
+Mrk12:35	Mrk12:35.t22	word	the	G3588	Mrk12:35.15		
 Mrk12:35	Mrk12:35.t23	word	Christ	G5547	Mrk12:35.16		
 Mrk12:35	Mrk12:35.t24	word	is	G1510	Mrk12:35.19		
 Mrk12:35	Mrk12:35.t25	word	[the]	G5207	None		
@@ -828,7 +828,7 @@ Mrk12:35	Mrk12:35.t27	word	of	G1138	Mrk12:35.18
 Mrk12:35	Mrk12:35.t28	word	David?	G1138	Mrk12:35.18		
 Mrk12:36	Mrk12:36.t1	word	Speaking	G1722	Mrk12:36.05		
 Mrk12:36	Mrk12:36.t2	word	by	G1722	Mrk12:36.05		
-Mrk12:36	Mrk12:36.t3	word	the	G3588			Mrk12:36.06+Mrk12:36.08+Mrk12:36.11+Mrk12:36.13+Mrk12:36.23+Mrk12:36.27
+Mrk12:36	Mrk12:36.t3	word	the	G3588	Mrk12:36.08		
 Mrk12:36	Mrk12:36.t4	word	Holy	G40	Mrk12:36.09		
 Mrk12:36	Mrk12:36.t5	word	Spirit,	G4151	Mrk12:36.07		
 Mrk12:36	Mrk12:36.t6	word	David	G1138	Mrk12:36.03		
@@ -874,7 +874,7 @@ Mrk12:37	Mrk12:37.t12	word	[David’s]	G846	None
 Mrk12:37	Mrk12:37.t13	word	son?”	G5207	Mrk12:37.11		
 Mrk12:37	Mrk12:37.t14	Paragraph Start					
 Mrk12:37	Mrk12:37.t15	word	And	G2532	Mrk12:37.12		
-Mrk12:37	Mrk12:37.t16	word	the	G3588			Mrk12:37.13
+Mrk12:37	Mrk12:37.t16	word	the	G3588	Mrk12:37.13		
 Mrk12:37	Mrk12:37.t17	word	large	G4183	Mrk12:37.14		
 Mrk12:37	Mrk12:37.t18	word	crowd	G3793	Mrk12:37.15		
 Mrk12:37	Mrk12:37.t19	word	listened	G191	Mrk12:37.16		
@@ -895,7 +895,7 @@ Mrk12:38	Mrk12:38.t10	Paragraph Start
 Mrk12:38	Mrk12:38.t11	word	“Watch	G991	Mrk12:38.08		
 Mrk12:38	Mrk12:38.t12	word	out	G991	Mrk12:38.08		
 Mrk12:38	Mrk12:38.t13	word	for	G575	Mrk12:38.09		
-Mrk12:38	Mrk12:38.t14	word	the	G3588			Mrk12:38.04+Mrk12:38.10+Mrk12:38.12+Mrk12:38.20
+Mrk12:38	Mrk12:38.t14	word	the	G3588	Mrk12:38.10		
 Mrk12:38	Mrk12:38.t15	word	scribes.	G1122	Mrk12:38.11		
 Mrk12:38	Mrk12:38.t16	word	They	G2309	Mrk12:38.13		
 Mrk12:38	Mrk12:38.t17	word	like	G2309	Mrk12:38.13		
@@ -909,7 +909,7 @@ Mrk12:38	Mrk12:38.t24	word	[to	G783	None
 Mrk12:38	Mrk12:38.t25	word	receive]	G783	None		
 Mrk12:38	Mrk12:38.t26	word	greetings	G783	Mrk12:38.18		
 Mrk12:38	Mrk12:38.t27	word	in	G1722	Mrk12:38.19		
-Mrk12:38	Mrk12:38.t28	word	the	G3588			Mrk12:38.04+Mrk12:38.10+Mrk12:38.12+Mrk12:38.20
+Mrk12:38	Mrk12:38.t28	word	the	G3588	Mrk12:38.20		
 Mrk12:38	Mrk12:38.t29	word	marketplaces,	G58	Mrk12:38.21		
 Mrk12:39	Mrk12:39.t1	word	and	G2532	Mrk12:39.01		
 Mrk12:39	Mrk12:39.t2	word	[to	G2532	None		
@@ -918,7 +918,7 @@ Mrk12:39	Mrk12:39.t4	word	the	G4410			Mrk12:39.04+Mrk12:39.09
 Mrk12:39	Mrk12:39.t5	word	chief	G4410	Mrk12:39.02		
 Mrk12:39	Mrk12:39.t6	word	seats	G4410	Mrk12:39.02		
 Mrk12:39	Mrk12:39.t7	word	in	G1722	Mrk12:39.03		
-Mrk12:39	Mrk12:39.t8	word	the	G3588			Mrk12:39.04+Mrk12:39.09
+Mrk12:39	Mrk12:39.t8	word	the	G3588	Mrk12:39.04		
 Mrk12:39	Mrk12:39.t9	word	synagogues	G4864	Mrk12:39.05		
 Mrk12:39	Mrk12:39.t10	word	and	G2532	Mrk12:39.06		
 Mrk12:39	Mrk12:39.t11	word	[the]	G4411	None		
@@ -956,11 +956,11 @@ Mrk12:41	Mrk12:41.t5	word	[Jesus]	G2523	None
 Mrk12:41	Mrk12:41.t6	word	was	G2523	Mrk12:41.02		
 Mrk12:41	Mrk12:41.t7	word	sitting	G2523	Mrk12:41.02		
 Mrk12:41	Mrk12:41.t8	word	opposite	G2713	Mrk12:41.05		
-Mrk12:41	Mrk12:41.t9	word	the	G3588			Mrk12:41.03+Mrk12:41.06+Mrk12:41.10+Mrk12:41.15
+Mrk12:41	Mrk12:41.t9	word	the	G3588	Mrk12:41.06		
 Mrk12:41	Mrk12:41.t10	word	treasury,	G1049	Mrk12:41.07		
 Mrk12:41	Mrk12:41.t11	word	He	G2334	Mrk12:41.08		
 Mrk12:41	Mrk12:41.t12	word	watched	G2334	Mrk12:41.08		
-Mrk12:41	Mrk12:41.t13	word	the	G3588			Mrk12:41.03+Mrk12:41.06+Mrk12:41.10+Mrk12:41.15
+Mrk12:41	Mrk12:41.t13	word	the	G3588	Mrk12:41.10		
 Mrk12:41	Mrk12:41.t14	word	crowd	G3793	Mrk12:41.11		
 Mrk12:41	Mrk12:41.t15	word	putting	G906	Mrk12:41.12		
 Mrk12:41	Mrk12:41.t16	word	money	G5475	Mrk12:41.13		
@@ -1021,7 +1021,7 @@ Mrk12:43	Mrk12:43.t22	word	all	G3956	Mrk12:43.18
 Mrk12:43	Mrk12:43.t23	word	the	G3588			Mrk12:43.03+Mrk12:43.12+Mrk12:43.15+Mrk12:43.20+Mrk12:43.23
 Mrk12:43	Mrk12:43.t24	word	[others]	G906	None		
 Mrk12:43	Mrk12:43.t25	word	into	G1519	Mrk12:43.22		
-Mrk12:43	Mrk12:43.t26	word	the	G3588			Mrk12:43.03+Mrk12:43.12+Mrk12:43.15+Mrk12:43.20+Mrk12:43.23
+Mrk12:43	Mrk12:43.t26	word	the	G3588	Mrk12:43.23		
 Mrk12:43	Mrk12:43.t27	word	treasury.	G1049	Mrk12:43.24		
 Mrk12:44	Mrk12:44.t1	word	For	G1063	Mrk12:44.02		
 Mrk12:44	Mrk12:44.t2	word	they	G3956	Mrk12:44.01		
