@@ -2,6 +2,23 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.1.39](https://github.com/Servewell-Network/servewell.net/compare/v0.1.38...v0.1.39) (2026-12-29)
+
+
+### Features
+
+* a note can be on words of the Literal text, as well as the Traditional text ([80b4b8a](https://github.com/Servewell-Network/servewell.net/commit/80b4b8ac89a1bf30586998ac2a0afe1e8e2e0de7))
+* root transliterations of Hebrew words show the stressed syllable ([e2de646](https://github.com/Servewell-Network/servewell.net/commit/e2de6464b658898e79f812b972eb61518e2761d0))
+
+
+### Bug Fixes
+
+* 491 negations such as "not" in the Traditional text show the Greek word they translate ([a1a262e](https://github.com/Servewell-Network/servewell.net/commit/a1a262e91d180f518408b05540a5fad49febb963))
+* 7,454 uses of "the" in the Traditional text show the article they translate ([f25cc85](https://github.com/Servewell-Network/servewell.net/commit/f25cc8578ec4a9033faab3c25f16eef38553c107))
+* in John 16:23, "no longer", "anything" and "My" show the Greek words they translate ([2984020](https://github.com/Servewell-Network/servewell.net/commit/298402095219f8b8474cc29f5c232189e779e144))
+* in John 16:24, "not" and "anything" show the Greek words they translate ([fc0c45c](https://github.com/Servewell-Network/servewell.net/commit/fc0c45c01c856158162ba6bd832d22dd76f055ba))
+* the Alternate words interlinear shows Jehovah for LORD, and its root is spelled Yah.weh ([4b8dfb0](https://github.com/Servewell-Network/servewell.net/commit/4b8dfb0c92f9e36740f7be4126860acef871ef40))
+
 ## [0.1.38](https://github.com/Servewell-Network/servewell.net/compare/v0.1.37...v0.1.38) (2026-12-28)
 
 
