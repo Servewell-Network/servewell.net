@@ -113,7 +113,7 @@ Rev21:4	Rev21:4.t13	word	and	G2532	Rev21:4.11
 Rev21:4	Rev21:4.t14	word	there	G1510	Rev21:4.15		
 Rev21:4	Rev21:4.t15	word	will	G1510	Rev21:4.15		
 Rev21:4	Rev21:4.t16	word	be	G1510	Rev21:4.15		
-Rev21:4	Rev21:4.t17	word	no	G3756	Rev21:4.14		
+Rev21:4	Rev21:4.t17	word	no	G3756	Rev21:4.14	Rev21:4.14+Rev21:4.23	
 Rev21:4	Rev21:4.t18	word	more	G2089	Rev21:4.16		
 Rev21:4	Rev21:4.t19	word	death	G2288	Rev21:4.13		
 Rev21:4	Rev21:4.t20	Paragraph Start					
@@ -660,7 +660,7 @@ Rev21:24	Rev21:24.t20	Footnotes	BYZ and TR include <i>and honor</i>.
 Rev21:25	Rev21:25.t1	word	Its	G846	Rev21:25.04		
 Rev21:25	Rev21:25.t2	word	gates	G4440	Rev21:25.03		
 Rev21:25	Rev21:25.t3	word	will	G2808	Rev21:25.07		
-Rev21:25	Rev21:25.t4	word	never	G2808	Rev21:25.07		
+Rev21:25	Rev21:25.t4	word	never	G3361	Rev21:25.06	Rev21:25.06+Rev21:25.05	
 Rev21:25	Rev21:25.t5	word	be	G2808	Rev21:25.07		
 Rev21:25	Rev21:25.t6	word	shut	G2808	Rev21:25.07		
 Rev21:25	Rev21:25.t7	word	at	G2250	Rev21:25.08		
@@ -692,7 +692,7 @@ Rev21:26	Rev21:26.t13	word	of	G3588	Rev21:26.08
 Rev21:26	Rev21:26.t14	word	the	G3588	Rev21:26.08		
 Rev21:26	Rev21:26.t15	word	nations.	G1484	Rev21:26.09		
 Rev21:27	Rev21:27.t1	word	[But]	G2532	None		
-Rev21:27	Rev21:27.t2	word	nothing	G3956	Rev21:27.07		
+Rev21:27	Rev21:27.t2	word	nothing	G3361	Rev21:27.03	Rev21:27.03+Rev21:27.02+Rev21:27.07	
 Rev21:27	Rev21:27.t3	word	unclean	G2839	Rev21:27.08		
 Rev21:27	Rev21:27.t4	word	will	G1525	Rev21:27.04		
 Rev21:27	Rev21:27.t5	word	ever	G1525	Rev21:27.04		
@@ -707,7 +707,7 @@ Rev21:27	Rev21:27.t13	word	abomination	G946	Rev21:27.12
 Rev21:27	Rev21:27.t14	word	[or]	G2532	None		
 Rev21:27	Rev21:27.t15	word	a	G5579			Rev21:27.10+Rev21:27.17+Rev21:27.20+Rev21:27.22+Rev21:27.24
 Rev21:27	Rev21:27.t16	word	lie,	G5579	Rev21:27.14		
-Rev21:27	Rev21:27.t17	word	but	G1487	Rev21:27.15		
+Rev21:27	Rev21:27.t17	word	but	G1487	Rev21:27.15	Rev21:27.15+Rev21:27.16	
 Rev21:27	Rev21:27.t18	word	only	G1487	Rev21:27.15		
 Rev21:27	Rev21:27.t19	word	those	G3588	Rev21:27.17		
 Rev21:27	Rev21:27.t20	word	whose	G3588	Rev21:27.17		

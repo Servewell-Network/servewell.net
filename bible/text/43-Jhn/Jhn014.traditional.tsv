@@ -212,7 +212,7 @@ Jhn14:9	Jhn14:9.t36	word	the	G3588	Jhn14:9.27
 Jhn14:9	Jhn14:9.t37	word	Father’?	G3962	Jhn14:9.28		
 Jhn14:10	Jhn14:10.t1	word	Do	G4100	Jhn14:10.02		
 Jhn14:10	Jhn14:10.t2	word	you	G4100	Jhn14:10.02		
-Jhn14:10	Jhn14:10.t3	word	not	G4100	Jhn14:10.02		
+Jhn14:10	Jhn14:10.t3	word	not	G3756	Jhn14:10.01		
 Jhn14:10	Jhn14:10.t4	word	believe	G4100	Jhn14:10.02		
 Jhn14:10	Jhn14:10.t5	word	that	G3754	Jhn14:10.03		
 Jhn14:10	Jhn14:10.t6	word	I	G1473	Jhn14:10.04		
@@ -234,7 +234,7 @@ Jhn14:10	Jhn14:10.t21	word	to	G4771	Jhn14:10.19
 Jhn14:10	Jhn14:10.t22	word	you,	G4771	Jhn14:10.19		
 Jhn14:10	Jhn14:10.t23	word	I	G2980	Jhn14:10.23		
 Jhn14:10	Jhn14:10.t24	word	do	G2980	Jhn14:10.23		
-Jhn14:10	Jhn14:10.t25	word	not	G2980	Jhn14:10.23		
+Jhn14:10	Jhn14:10.t25	word	not	G3756	Jhn14:10.22		
 Jhn14:10	Jhn14:10.t26	word	speak	G2980	Jhn14:10.23		
 Jhn14:10	Jhn14:10.t27	word	on	G575	Jhn14:10.20		
 Jhn14:10	Jhn14:10.t28	word	My	G1683	Jhn14:10.21		
@@ -264,7 +264,7 @@ Jhn14:11	Jhn14:11.t11	word	Father	G3962	Jhn14:11.10
 Jhn14:11	Jhn14:11.t12	word	[is]	G1722	None		
 Jhn14:11	Jhn14:11.t13	word	in	G1722	Jhn14:11.11		
 Jhn14:11	Jhn14:11.t14	word	Me—	G1473	Jhn14:11.12		
-Jhn14:11	Jhn14:11.t15	word	or	G1161	Jhn14:11.14		
+Jhn14:11	Jhn14:11.t15	word	or	G1161	Jhn14:11.14	Jhn14:11.14+Jhn14:11.15	
 Jhn14:11	Jhn14:11.t16	word	at	G1161	Jhn14:11.14		
 Jhn14:11	Jhn14:11.t17	word	least	G1161	Jhn14:11.14		
 Jhn14:11	Jhn14:11.t18	word	believe	G4100	Jhn14:11.20		
@@ -381,12 +381,12 @@ Jhn14:17	Jhn14:17.t3	word	of	G225	Jhn14:17.04
 Jhn14:17	Jhn14:17.t4	word	truth.	G225	Jhn14:17.04		
 Jhn14:17	Jhn14:17.t5	word	The	G3588	Jhn14:17.06		
 Jhn14:17	Jhn14:17.t6	word	world	G2889	Jhn14:17.07		
-Jhn14:17	Jhn14:17.t7	word	cannot	G1410	Jhn14:17.09		
+Jhn14:17	Jhn14:17.t7	word	cannot	G1410	Jhn14:17.09	Jhn14:17.09+Jhn14:17.08	
 Jhn14:17	Jhn14:17.t8	word	receive	G2983	Jhn14:17.10		
 Jhn14:17	Jhn14:17.t9	word	[Him],	G3739	None		
 Jhn14:17	Jhn14:17.t10	word	because	G3754	Jhn14:17.11		
 Jhn14:17	Jhn14:17.t11	word	it	G2334	Jhn14:17.13		
-Jhn14:17	Jhn14:17.t12	word	neither	G2334	Jhn14:17.13		
+Jhn14:17	Jhn14:17.t12	word	neither	G3756	Jhn14:17.12		
 Jhn14:17	Jhn14:17.t13	word	sees	G2334	Jhn14:17.13		
 Jhn14:17	Jhn14:17.t14	word	Him	G846	Jhn14:17.14		
 Jhn14:17	Jhn14:17.t15	word	nor	G3761	Jhn14:17.15		
@@ -553,11 +553,11 @@ Jhn14:23	Jhn14:23.t29	word	with	G3844	Jhn14:23.27
 Jhn14:23	Jhn14:23.t30	word	him.	G846	Jhn14:23.28		
 Jhn14:24	Jhn14:24.t1	word	Whoever	G3588	Jhn14:24.01		
 Jhn14:24	Jhn14:24.t2	word	does	G25	Jhn14:24.03		
-Jhn14:24	Jhn14:24.t3	word	not	G25	Jhn14:24.03		
+Jhn14:24	Jhn14:24.t3	word	not	G3361	Jhn14:24.02		
 Jhn14:24	Jhn14:24.t4	word	love	G25	Jhn14:24.03		
 Jhn14:24	Jhn14:24.t5	word	Me	G1473	Jhn14:24.04		
 Jhn14:24	Jhn14:24.t6	word	does	G5083	Jhn14:24.09		
-Jhn14:24	Jhn14:24.t7	word	not	G5083	Jhn14:24.09		
+Jhn14:24	Jhn14:24.t7	word	not	G3756	Jhn14:24.08		
 Jhn14:24	Jhn14:24.t8	word	keep	G5083	Jhn14:24.09		
 Jhn14:24	Jhn14:24.t9	word	My	G1473	Jhn14:24.17		
 Jhn14:24	Jhn14:24.t10	word	words.	G3056	Jhn14:24.06		

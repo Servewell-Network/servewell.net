@@ -90,7 +90,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn5:5	1Jn5:5.t4	word	overcomes	G3528	1Jn5:5.05		
 1Jn5:5	1Jn5:5.t5	word	the	G3588	1Jn5:5.06		
 1Jn5:5	1Jn5:5.t6	word	world?	G2889	1Jn5:5.07		
-1Jn5:5	1Jn5:5.t7	word	Only	G1487	1Jn5:5.08		
+1Jn5:5	1Jn5:5.t7	word	Only	G1487	1Jn5:5.08	1Jn5:5.08+1Jn5:5.09	
 1Jn5:5	1Jn5:5.t8	word	he	G3588	1Jn5:5.10		
 1Jn5:5	1Jn5:5.t9	word	who	G3588	1Jn5:5.10		
 1Jn5:5	1Jn5:5.t10	word	believes	G4100	1Jn5:5.11		
@@ -197,7 +197,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn5:10	1Jn5:10.t12	word	him;	G848	1Jn5:10.20		
 1Jn5:10	1Jn5:10.t13	word	whoever	G3588	1Jn5:10.13		
 1Jn5:10	1Jn5:10.t14	word	does	G4100	1Jn5:10.15		
-1Jn5:10	1Jn5:10.t15	word	not	G4100	1Jn5:10.15		
+1Jn5:10	1Jn5:10.t15	word	not	G3361	1Jn5:10.14		
 1Jn5:10	1Jn5:10.t16	word	believe	G4100	1Jn5:10.15		
 1Jn5:10	1Jn5:10.t17	word	God	G2316	1Jn5:10.17		
 1Jn5:10	1Jn5:10.t18	word	has	G4160	1Jn5:10.19		
@@ -211,7 +211,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn5:10	1Jn5:10.t26	word	because	G3754	1Jn5:10.21		
 1Jn5:10	1Jn5:10.t27	word	he	G4100	1Jn5:10.23		
 1Jn5:10	1Jn5:10.t28	word	has	G4100	1Jn5:10.23		
-1Jn5:10	1Jn5:10.t29	word	not	G4100	1Jn5:10.23		
+1Jn5:10	1Jn5:10.t29	word	not	G3756	1Jn5:10.22		
 1Jn5:10	1Jn5:10.t30	word	believed	G4100	1Jn5:10.23		
 1Jn5:10	1Jn5:10.t31	word	in	G1519	1Jn5:10.24		
 1Jn5:10	1Jn5:10.t32	word	the	G3588	1Jn5:10.25		
@@ -250,14 +250,14 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn5:12	1Jn5:12.t6	word	life;	G2222	1Jn5:12.07		
 1Jn5:12	1Jn5:12.t7	word	whoever	G3588	1Jn5:12.08		
 1Jn5:12	1Jn5:12.t8	word	does	G2192	1Jn5:12.10		
-1Jn5:12	1Jn5:12.t9	word	not	G2192	1Jn5:12.10		
+1Jn5:12	1Jn5:12.t9	word	not	G3361	1Jn5:12.09		
 1Jn5:12	1Jn5:12.t10	word	have	G2192	1Jn5:12.10		
 1Jn5:12	1Jn5:12.t11	word	the	G3588	1Jn5:12.11		
 1Jn5:12	1Jn5:12.t12	word	Son	G5207	1Jn5:12.12		
 1Jn5:12	1Jn5:12.t13	word	of	G2316	1Jn5:12.14		
 1Jn5:12	1Jn5:12.t14	word	God	G2316	1Jn5:12.14		
 1Jn5:12	1Jn5:12.t15	word	does	G2192	1Jn5:12.18		
-1Jn5:12	1Jn5:12.t16	word	not	G2192	1Jn5:12.18		
+1Jn5:12	1Jn5:12.t16	word	not	G3756	1Jn5:12.17		
 1Jn5:12	1Jn5:12.t17	word	have	G2192	1Jn5:12.18		
 1Jn5:12	1Jn5:12.t18	word	life.	G2222	1Jn5:12.16		
 1Jn5:13	1Jn5:13.t1	Heading	Effective Prayer				
@@ -374,7 +374,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn5:16	1Jn5:16.t37	word	death;	G2288	1Jn5:16.25		
 1Jn5:16	1Jn5:16.t38	word	I	G3004	1Jn5:16.29		
 1Jn5:16	1Jn5:16.t39	word	am	G3004	1Jn5:16.29		
-1Jn5:16	1Jn5:16.t40	word	not	G3004	1Jn5:16.29		
+1Jn5:16	1Jn5:16.t40	word	not	G3756	1Jn5:16.26		
 1Jn5:16	1Jn5:16.t41	word	saying	G3004	1Jn5:16.29		
 1Jn5:16	1Jn5:16.t42	word	he	G2065	1Jn5:16.31		
 1Jn5:16	1Jn5:16.t43	word	should	G2065	1Jn5:16.31		
@@ -406,7 +406,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn5:18	1Jn5:18.t8	word	of	G1537	1Jn5:18.06		
 1Jn5:18	1Jn5:18.t9	word	God	G2316	1Jn5:18.08		
 1Jn5:18	1Jn5:18.t10	word	does	G264	1Jn5:18.10		
-1Jn5:18	1Jn5:18.t11	word	not	G264	1Jn5:18.10		
+1Jn5:18	1Jn5:18.t11	word	not	G3756	1Jn5:18.09		
 1Jn5:18	1Jn5:18.t12	word	keep	G264	1Jn5:18.10		
 1Jn5:18	1Jn5:18.t13	word	on	G264	1Jn5:18.10		
 1Jn5:18	1Jn5:18.t14	word	sinning;	G264	1Jn5:18.10		
@@ -425,7 +425,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn5:18	1Jn5:18.t27	word	evil	G4190	1Jn5:18.21		
 1Jn5:18	1Jn5:18.t28	word	[one]	G4190	None		
 1Jn5:18	1Jn5:18.t29	Footnotes	Or <i>evil</i>; similarly in verse 19				
-1Jn5:18	1Jn5:18.t30	word	cannot	G680	1Jn5:18.23		
+1Jn5:18	1Jn5:18.t30	word	cannot	G680	1Jn5:18.23	1Jn5:18.23+1Jn5:18.22	
 1Jn5:18	1Jn5:18.t31	word	touch	G680	1Jn5:18.23		
 1Jn5:18	1Jn5:18.t32	word	him.	G846	1Jn5:18.24		
 1Jn5:19	1Jn5:19.t1	word	We	G1492	1Jn5:19.01		

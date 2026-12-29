@@ -129,7 +129,7 @@ Rev18:4	Rev18:4.t19	word	so	G2443	Rev18:4.15
 Rev18:4	Rev18:4.t20	word	that	G2443	Rev18:4.15		
 Rev18:4	Rev18:4.t21	word	you	G4790	Rev18:4.17		
 Rev18:4	Rev18:4.t22	word	will	G4790	Rev18:4.17		
-Rev18:4	Rev18:4.t23	word	not	G4790	Rev18:4.17		
+Rev18:4	Rev18:4.t23	word	not	G3361	Rev18:4.16		
 Rev18:4	Rev18:4.t24	word	share	G4790	Rev18:4.17		
 Rev18:4	Rev18:4.t25	word	in	G3588	Rev18:4.18		
 Rev18:4	Rev18:4.t26	word	her	G846	Rev18:4.20		
@@ -228,7 +228,7 @@ Rev18:7	Rev18:7.t37	word	a	G5503			Rev18:7.14
 Rev18:7	Rev18:7.t38	word	widow	G5503	Rev18:7.22		
 Rev18:7	Rev18:7.t39	word	and	G2532	Rev18:7.25		
 Rev18:7	Rev18:7.t40	word	{will}	G3756	None		
-Rev18:7	Rev18:7.t41	word	never	G3361	Rev18:7.28		
+Rev18:7	Rev18:7.t41	word	never	G3361	Rev18:7.28	Rev18:7.28+Rev18:7.27	
 Rev18:7	Rev18:7.t42	word	see	G3708	Rev18:7.29		
 Rev18:7	Rev18:7.t43	word	grief.’	G3997	Rev18:7.26		
 Rev18:8	Rev18:8.t1	Paragraph Start					
@@ -446,7 +446,7 @@ Rev18:14	Rev18:14.t23	word	splendor	G2986	Rev18:14.18
 Rev18:14	Rev18:14.t24	word	have	G622	Rev18:14.19		
 Rev18:14	Rev18:14.t25	word	vanished,	G622	Rev18:14.19		
 Rev18:14	Rev18:14.t26	Paragraph Start					
-Rev18:14	Rev18:14.t27	word	never	G2147	Rev18:14.27		
+Rev18:14	Rev18:14.t27	word	never	G3361	Rev18:14.25	Rev18:14.25+Rev18:14.24+Rev18:14.23	
 Rev18:14	Rev18:14.t28	word	to	G2147	Rev18:14.27		
 Rev18:14	Rev18:14.t29	word	be	G2147	Rev18:14.27		
 Rev18:14	Rev18:14.t30	word	[seen]	G2147	None		
@@ -679,7 +679,7 @@ Rev18:21	Rev18:21.t35	word	be	G906	Rev18:21.18
 Rev18:21	Rev18:21.t36	word	cast	G906	Rev18:21.18		
 Rev18:21	Rev18:21.t37	word	down,	G906	Rev18:21.18		
 Rev18:21	Rev18:21.t38	Paragraph Start					
-Rev18:21	Rev18:21.t39	word	never	G2147	Rev18:21.26		
+Rev18:21	Rev18:21.t39	word	never	G3361	Rev18:21.25	Rev18:21.25+Rev18:21.24	
 Rev18:21	Rev18:21.t40	word	to	G2147	Rev18:21.26		
 Rev18:21	Rev18:21.t41	word	be	G2147	Rev18:21.26		
 Rev18:21	Rev18:21.t42	word	[seen]	G2147	None		
@@ -700,7 +700,7 @@ Rev18:22	Rev18:22.t13	word	and	G2532	Rev18:22.08
 Rev18:22	Rev18:22.t14	word	trumpeters,	G4538	Rev18:22.09		
 Rev18:22	Rev18:22.t15	Paragraph Start					
 Rev18:22	Rev18:22.t16	word	will	G191	Rev18:22.12		
-Rev18:22	Rev18:22.t17	word	never	G191	Rev18:22.12		
+Rev18:22	Rev18:22.t17	word	never	G3361	Rev18:22.11	Rev18:22.11+Rev18:22.10	
 Rev18:22	Rev18:22.t18	word	ring	G191	Rev18:22.12		
 Rev18:22	Rev18:22.t19	word	out	G191	Rev18:22.12		
 Rev18:22	Rev18:22.t20	word	in	G1722	Rev18:22.13		
@@ -741,7 +741,7 @@ Rev18:23	Rev18:23.t5	word	a	G3088			Rev18:23.22+Rev18:23.26+Rev18:23.28+Rev18:23
 Rev18:23	Rev18:23.t6	word	lamp	G3088	Rev18:23.03		
 Rev18:23	Rev18:23.t7	Paragraph Start					
 Rev18:23	Rev18:23.t8	word	will	G5316	Rev18:23.06		
-Rev18:23	Rev18:23.t9	word	never	G5316	Rev18:23.06		
+Rev18:23	Rev18:23.t9	word	never	G3361	Rev18:23.05	Rev18:23.05+Rev18:23.04	
 Rev18:23	Rev18:23.t10	word	shine	G5316	Rev18:23.06		
 Rev18:23	Rev18:23.t11	word	in	G1722	Rev18:23.07		
 Rev18:23	Rev18:23.t12	word	you	G4771	Rev18:23.08		
@@ -757,7 +757,7 @@ Rev18:23	Rev18:23.t21	word	and	G2532	Rev18:23.13
 Rev18:23	Rev18:23.t22	word	bridegroom	G3566	Rev18:23.12		
 Rev18:23	Rev18:23.t23	Paragraph Start					
 Rev18:23	Rev18:23.t24	word	will	G191	Rev18:23.17		
-Rev18:23	Rev18:23.t25	word	never	G191	Rev18:23.17		
+Rev18:23	Rev18:23.t25	word	never	G3361	Rev18:23.16	Rev18:23.16+Rev18:23.15	
 Rev18:23	Rev18:23.t26	word	call	G191	Rev18:23.17		
 Rev18:23	Rev18:23.t27	word	out	G191	Rev18:23.17		
 Rev18:23	Rev18:23.t28	word	in	G1722	Rev18:23.18		

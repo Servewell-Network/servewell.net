@@ -284,7 +284,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ti5:14	1Ti5:14.t13	word	manage	G3616	1Ti5:14.06		
 1Ti5:14	1Ti5:14.t14	word	their	G3616	1Ti5:14.06		
 1Ti5:14	1Ti5:14.t15	word	households,	G3616	1Ti5:14.06		
-1Ti5:14	1Ti5:14.t16	word	denying	G1325	1Ti5:14.09		
+1Ti5:14	1Ti5:14.t16	word	denying	G1325	1Ti5:14.09	1Ti5:14.09+1Ti5:14.07	
 1Ti5:14	1Ti5:14.t17	word	the	G3588	1Ti5:14.10		
 1Ti5:14	1Ti5:14.t18	word	adversary	G480	1Ti5:14.11		
 1Ti5:14	1Ti5:14.t19	word	occasion	G874	1Ti5:14.08		
@@ -527,6 +527,6 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ti5:25	1Ti5:25.t13	word	that]	G3588	None		
 1Ti5:25	1Ti5:25.t14	word	are	G2192	1Ti5:25.15		
 1Ti5:25	1Ti5:25.t15	word	[inconspicuous]	G247	None		
-1Ti5:25	1Ti5:25.t16	word	cannot	G1410	1Ti5:25.15		
+1Ti5:25	1Ti5:25.t16	word	cannot	G1410	1Ti5:25.15	1Ti5:25.15+1Ti5:25.14	
 1Ti5:25	1Ti5:25.t17	word	remain	G2928	1Ti5:25.13		
 1Ti5:25	1Ti5:25.t18	word	hidden.	G2928	1Ti5:25.13		

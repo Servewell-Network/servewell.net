@@ -74,7 +74,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co8:4	1Co8:4.t24	word	is]	G3762	None		
 1Co8:4	1Co8:4.t25	word	no	G3762	1Co8:4.15		
 1Co8:4	1Co8:4.t26	word	God	G2316	1Co8:4.16		
-1Co8:4	1Co8:4.t27	word	but	G1487	1Co8:4.18		
+1Co8:4	1Co8:4.t27	word	but	G1487	1Co8:4.18	1Co8:4.18+1Co8:4.19	
 1Co8:4	1Co8:4.t28	word	one.	G1520	1Co8:4.20		
 1Co8:5	1Co8:5.t1	word	For	G1063	1Co8:5.02		
 1Co8:5	1Co8:5.t2	word	even	G2532	1Co8:5.01		
@@ -284,7 +284,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co8:13	1Co8:13.t11	word	stumble},	G80	None		
 1Co8:13	1Co8:13.t12	word	I	G5315	1Co8:13.10		
 1Co8:13	1Co8:13.t13	word	will	G5315	1Co8:13.10		
-1Co8:13	1Co8:13.t14	word	never	G5315	1Co8:13.10		
+1Co8:13	1Co8:13.t14	word	never	G3361	1Co8:13.09	1Co8:13.09+1Co8:13.08	
 1Co8:13	1Co8:13.t15	word	eat	G5315	1Co8:13.10		
 1Co8:13	1Co8:13.t16	word	meat	G2907	1Co8:13.11		
 1Co8:13	1Co8:13.t17	word	[again],	G165	None		
@@ -292,7 +292,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co8:13	1Co8:13.t19	word	that	G2443	1Co8:13.15		
 1Co8:13	1Co8:13.t20	word	I	G4624	1Co8:13.20		
 1Co8:13	1Co8:13.t21	word	will	G4624	1Co8:13.20		
-1Co8:13	1Co8:13.t22	word	not	G4624	1Co8:13.20		
+1Co8:13	1Co8:13.t22	word	not	G3361	1Co8:13.16		
 1Co8:13	1Co8:13.t23	word	cause	G4624	1Co8:13.20		
 1Co8:13	1Co8:13.t24	word	[him]	G80	None		
 1Co8:13	1Co8:13.t25	word	{to	G80	None		

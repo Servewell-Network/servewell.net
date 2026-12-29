@@ -189,7 +189,7 @@ Jhn5:10	Jhn5:10.t14	word	[the]	G4521	None
 Jhn5:10	Jhn5:10.t15	word	Sabbath!	G4521	Jhn5:10.07		
 Jhn5:10	Jhn5:10.t16	word	It	G1832	Jhn5:10.11		
 Jhn5:10	Jhn5:10.t17	word	is	G1832	Jhn5:10.11		
-Jhn5:10	Jhn5:10.t18	word	unlawful	G1832	Jhn5:10.11		
+Jhn5:10	Jhn5:10.t18	word	unlawful	G1832	Jhn5:10.11	Jhn5:10.11+Jhn5:10.10	
 Jhn5:10	Jhn5:10.t19	word	for	G4771	Jhn5:10.12		
 Jhn5:10	Jhn5:10.t20	word	you	G4771	Jhn5:10.12		
 Jhn5:10	Jhn5:10.t21	word	to	G142	Jhn5:10.13		
@@ -277,7 +277,7 @@ Jhn5:14	Jhn5:14.t19	word	made	G5199	Jhn5:14.14
 Jhn5:14	Jhn5:14.t20	word	well.	G5199	Jhn5:14.14		
 Jhn5:14	Jhn5:14.t21	word	Stop	G3371	Jhn5:14.16		
 Jhn5:14	Jhn5:14.t22	word	sinning,	G264	Jhn5:14.17		
-Jhn5:14	Jhn5:14.t23	word	or	G2443	Jhn5:14.18		
+Jhn5:14	Jhn5:14.t23	word	or	G2443	Jhn5:14.18	Jhn5:14.18+Jhn5:14.19	
 Jhn5:14	Jhn5:14.t24	word	something	G5100	Jhn5:14.22		
 Jhn5:14	Jhn5:14.t25	word	worse	G5501	Jhn5:14.20		
 Jhn5:14	Jhn5:14.t26	word	may	G1096	Jhn5:14.23		
@@ -391,7 +391,7 @@ Jhn5:19	Jhn5:19.t11	word	the	G3588	Jhn5:19.14
 Jhn5:19	Jhn5:19.t12	word	Son	G5207	Jhn5:19.15		
 Jhn5:19	Jhn5:19.t13	word	can	G1410	Jhn5:19.13		
 Jhn5:19	Jhn5:19.t14	word	do	G4160	Jhn5:19.16		
-Jhn5:19	Jhn5:19.t15	word	nothing	G3762	Jhn5:19.19		
+Jhn5:19	Jhn5:19.t15	word	nothing	G3762	Jhn5:19.19	Jhn5:19.19+Jhn5:19.12	
 Jhn5:19	Jhn5:19.t16	word	by	G575	Jhn5:19.17		
 Jhn5:19	Jhn5:19.t17	word	Himself,	G1438	Jhn5:19.18		
 Jhn5:19	Jhn5:19.t18	word	unless	G1437	Jhn5:19.21		
@@ -487,12 +487,12 @@ Jhn5:23	Jhn5:23.t12	word	the	G3588	Jhn5:23.08
 Jhn5:23	Jhn5:23.t13	word	Father.	G3962	Jhn5:23.09		
 Jhn5:23	Jhn5:23.t14	word	Whoever	G3588	Jhn5:23.10		
 Jhn5:23	Jhn5:23.t15	word	does	G5091	Jhn5:23.12		
-Jhn5:23	Jhn5:23.t16	word	not	G5091	Jhn5:23.12		
+Jhn5:23	Jhn5:23.t16	word	not	G3361	Jhn5:23.11		
 Jhn5:23	Jhn5:23.t17	word	honor	G5091	Jhn5:23.12		
 Jhn5:23	Jhn5:23.t18	word	the	G3588	Jhn5:23.13		
 Jhn5:23	Jhn5:23.t19	word	Son	G5207	Jhn5:23.14		
 Jhn5:23	Jhn5:23.t20	word	does	G5091	Jhn5:23.16		
-Jhn5:23	Jhn5:23.t21	word	not	G5091	Jhn5:23.16		
+Jhn5:23	Jhn5:23.t21	word	not	G3756	Jhn5:23.15		
 Jhn5:23	Jhn5:23.t22	word	honor	G5091	Jhn5:23.16		
 Jhn5:23	Jhn5:23.t23	word	the	G3588	Jhn5:23.17		
 Jhn5:23	Jhn5:23.t24	word	Father	G3962	Jhn5:23.18		
@@ -653,7 +653,7 @@ Jhn5:30	Jhn5:30.t1	Paragraph Start
 Jhn5:30	Jhn5:30.t2	word	I	G1473	Jhn5:30.03		
 Jhn5:30	Jhn5:30.t3	word	can	G1410	Jhn5:30.02		
 Jhn5:30	Jhn5:30.t4	word	do	G4160	Jhn5:30.04		
-Jhn5:30	Jhn5:30.t5	word	nothing	G3762	Jhn5:30.07		
+Jhn5:30	Jhn5:30.t5	word	nothing	G3762	Jhn5:30.07	Jhn5:30.07+Jhn5:30.01	
 Jhn5:30	Jhn5:30.t6	word	by	G575	Jhn5:30.05		
 Jhn5:30	Jhn5:30.t7	word	Myself;	G1683	Jhn5:30.06		
 Jhn5:30	Jhn5:30.t8	word	I	G2919	Jhn5:30.09		
@@ -867,7 +867,7 @@ Jhn5:39	Jhn5:39.t26	word	about	G4012	Jhn5:39.17
 Jhn5:39	Jhn5:39.t27	word	Me,	G1473	Jhn5:39.18		
 Jhn5:40	Jhn5:40.t1	word	yet	G2532	Jhn5:40.01		
 Jhn5:40	Jhn5:40.t2	word	you	G2309	Jhn5:40.03		
-Jhn5:40	Jhn5:40.t3	word	refuse	G2309	Jhn5:40.03		
+Jhn5:40	Jhn5:40.t3	word	refuse	G2309	Jhn5:40.03	Jhn5:40.03+Jhn5:40.02	
 Jhn5:40	Jhn5:40.t4	word	to	G2064	Jhn5:40.04		
 Jhn5:40	Jhn5:40.t5	word	come	G2064	Jhn5:40.04		
 Jhn5:40	Jhn5:40.t6	word	to	G4314	Jhn5:40.05		

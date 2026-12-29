@@ -107,7 +107,7 @@ Luk14:6	Luk14:6.t1	Paragraph Start
 Luk14:6	Luk14:6.t2	word	And	G2532	Luk14:6.01		
 Luk14:6	Luk14:6.t3	word	they	G2480	Luk14:6.03		
 Luk14:6	Luk14:6.t4	word	were	G2480	Luk14:6.03		
-Luk14:6	Luk14:6.t5	word	unable	G2480	Luk14:6.03		
+Luk14:6	Luk14:6.t5	word	unable	G2480	Luk14:6.03	Luk14:6.03+Luk14:6.02	
 Luk14:6	Luk14:6.t6	word	to	G470	Luk14:6.04		
 Luk14:6	Luk14:6.t7	word	answer	G470	Luk14:6.04		
 Luk14:6	Luk14:6.t8	word	these	G3778	Luk14:6.07		
@@ -315,7 +315,7 @@ Luk14:14	Luk14:14.t4	word	be	G1510	Luk14:14.03
 Luk14:14	Luk14:14.t5	word	blessed.	G3107	Luk14:14.02		
 Luk14:14	Luk14:14.t6	word	Since	G3754	Luk14:14.04		
 Luk14:14	Luk14:14.t7	word	they	G2192	Luk14:14.06		
-Luk14:14	Luk14:14.t8	word	cannot	G2192	Luk14:14.06		
+Luk14:14	Luk14:14.t8	word	cannot	G2192	Luk14:14.06	Luk14:14.06+Luk14:14.05	
 Luk14:14	Luk14:14.t9	word	repay	G467	Luk14:14.07		
 Luk14:14	Luk14:14.t10	word	you,	G4771	Luk14:14.08		
 Luk14:14	Luk14:14.t11	word	you	G4771	Luk14:14.11		
@@ -463,7 +463,7 @@ Luk14:20	Luk14:20.t8	word	a	G1135	None
 Luk14:20	Luk14:20.t9	word	wife,	G1135	Luk14:20.04		
 Luk14:20	Luk14:20.t10	word	so	G1223	Luk14:20.07		
 Luk14:20	Luk14:20.t11	word	I	G1410	Luk14:20.10		
-Luk14:20	Luk14:20.t12	word	cannot	G1410	Luk14:20.10		
+Luk14:20	Luk14:20.t12	word	cannot	G1410	Luk14:20.10	Luk14:20.10+Luk14:20.09	
 Luk14:20	Luk14:20.t13	word	come.’	G2064	Luk14:20.11		
 Luk14:21	Luk14:21.t1	Paragraph Start					
 Luk14:21	Luk14:21.t2	word	The	G3588	Luk14:21.03		
@@ -616,7 +616,7 @@ Luk14:26	Luk14:26.t25	word	his	G1438	Luk14:26.32
 Luk14:26	Luk14:26.t26	word	[own]	G3588	None		
 Luk14:26	Luk14:26.t27	word	life—	G5590	Luk14:26.31		
 Luk14:26	Luk14:26.t28	word	he	G1410	Luk14:26.34		
-Luk14:26	Luk14:26.t29	word	cannot	G1410	Luk14:26.34		
+Luk14:26	Luk14:26.t29	word	cannot	G1410	Luk14:26.34	Luk14:26.34+Luk14:26.33	
 Luk14:26	Luk14:26.t30	word	be	G1510	Luk14:26.35		
 Luk14:26	Luk14:26.t31	word	My	G1473	Luk14:26.36		
 Luk14:26	Luk14:26.t32	word	disciple.	G3101	Luk14:26.37		
@@ -630,7 +630,7 @@ Luk14:27	Luk14:27.t7	word	cross	G4716	Luk14:27.06
 Luk14:27	Luk14:27.t8	word	and	G2532	Luk14:27.08		
 Luk14:27	Luk14:27.t9	word	follow	G2064	Luk14:27.09		
 Luk14:27	Luk14:27.t10	word	Me	G1473	Luk14:27.11		
-Luk14:27	Luk14:27.t11	word	cannot	G1410	Luk14:27.13		
+Luk14:27	Luk14:27.t11	word	cannot	G1410	Luk14:27.13	Luk14:27.13+Luk14:27.12	
 Luk14:27	Luk14:27.t12	word	be	G1510	Luk14:27.14		
 Luk14:27	Luk14:27.t13	word	My	G1473	Luk14:27.15		
 Luk14:27	Luk14:27.t14	word	disciple.	G3101	Luk14:27.16		
@@ -663,7 +663,7 @@ Luk14:28	Luk14:28.t25	word	resources]	G2192	Luk14:28.16
 Luk14:28	Luk14:28.t26	word	to	G1519	Luk14:28.08		
 Luk14:28	Luk14:28.t27	word	complete	G535	Luk14:28.19		
 Luk14:28	Luk14:28.t28	word	[it]?	G535	None		
-Luk14:29	Luk14:29.t1	word	Otherwise,	G2443	Luk14:29.01		
+Luk14:29	Luk14:29.t1	word	Otherwise,	G2443	Luk14:29.01	Luk14:29.01+Luk14:29.02	
 Luk14:29	Luk14:29.t2	word	if	G5087	Luk14:29.03		
 Luk14:29	Luk14:29.t3	word	he	G5087	Luk14:29.03		
 Luk14:29	Luk14:29.t4	word	lays	G5087	Luk14:29.03		
@@ -671,7 +671,7 @@ Luk14:29	Luk14:29.t5	word	[the]	G846	None
 Luk14:29	Luk14:29.t6	word	foundation	G2310	Luk14:29.05		
 Luk14:29	Luk14:29.t7	word	and	G2532	Luk14:29.06		
 Luk14:29	Luk14:29.t8	word	is	G2480	Luk14:29.08		
-Luk14:29	Luk14:29.t9	word	unable	G2480	Luk14:29.08		
+Luk14:29	Luk14:29.t9	word	unable	G2480	Luk14:29.08	Luk14:29.08+Luk14:29.07	
 Luk14:29	Luk14:29.t10	word	to	G1615	Luk14:29.09		
 Luk14:29	Luk14:29.t11	word	finish	G1615	Luk14:29.09		
 Luk14:29	Luk14:29.t12	word	[the	G1615	None		
@@ -730,7 +730,7 @@ Luk14:31	Luk14:31.t33	word	with	G3326	Luk14:31.22
 Luk14:31	Luk14:31.t34	word	twenty	G1501	Luk14:31.23		
 Luk14:31	Luk14:31.t35	word	thousand?	G5505	Luk14:31.24		
 Luk14:32	Luk14:32.t1	word	And	G1161	Luk14:32.02		
-Luk14:32	Luk14:32.t2	word	if	G1487	Luk14:32.01		
+Luk14:32	Luk14:32.t2	word	if	G1487	Luk14:32.01	Luk14:32.01+Luk14:32.03	
 Luk14:32	Luk14:32.t3	word	[he	G1490	None		
 Luk14:32	Luk14:32.t4	word	is	G1490	Luk14:32.02		
 Luk14:32	Luk14:32.t5	word	unable],	G1490	None		
@@ -764,13 +764,13 @@ Luk14:33	Luk14:33.t8	word	of	G1537	Luk14:33.04
 Luk14:33	Luk14:33.t9	word	you	G4771	Luk14:33.05		
 Luk14:33	Luk14:33.t10	word	who	G3739	Luk14:33.06		
 Luk14:33	Luk14:33.t11	word	does	G657	Luk14:33.08		
-Luk14:33	Luk14:33.t12	word	not	G657	Luk14:33.08		
+Luk14:33	Luk14:33.t12	word	not	G3756	Luk14:33.07		
 Luk14:33	Luk14:33.t13	word	give	G657	Luk14:33.08		
 Luk14:33	Luk14:33.t14	word	up	G657	Luk14:33.08		
 Luk14:33	Luk14:33.t15	word	everything	G3956	Luk14:33.09		
 Luk14:33	Luk14:33.t16	word	he	G1438	Luk14:33.11		
 Luk14:33	Luk14:33.t17	word	has	G5225	Luk14:33.12		
-Luk14:33	Luk14:33.t18	word	cannot	G1410	Luk14:33.14		
+Luk14:33	Luk14:33.t18	word	cannot	G1410	Luk14:33.14	Luk14:33.14+Luk14:33.13	
 Luk14:33	Luk14:33.t19	word	be	G1510	Luk14:33.15		
 Luk14:33	Luk14:33.t20	word	My	G1473	Luk14:33.16		
 Luk14:33	Luk14:33.t21	word	disciple.	G3101	Luk14:33.17		

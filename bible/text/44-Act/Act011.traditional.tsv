@@ -159,7 +159,7 @@ Act11:9	Act11:9.t9	word	second	G1208	Act11:9.06
 Act11:9	Act11:9.t10	word	[time],	G1208	None		
 Act11:9	Act11:9.t11	Paragraph Start					
 Act11:9	Act11:9.t12	word	‘Do	G2840	Act11:9.16		
-Act11:9	Act11:9.t13	word	not	G2840	Act11:9.16		
+Act11:9	Act11:9.t13	word	not	G3361	Act11:9.15		
 Act11:9	Act11:9.t14	word	call	G2840	Act11:9.16		
 Act11:9	Act11:9.t15	word	anything	G2840	Act11:9.16		
 Act11:9	Act11:9.t16	word	impure	G2840	Act11:9.16		
@@ -207,7 +207,7 @@ Act11:12	Act11:12.t4	word	me	G1473	Act11:12.05
 Act11:12	Act11:12.t5	word	to	G4905	Act11:12.05		
 Act11:12	Act11:12.t6	word	accompany	G4905	Act11:12.06		
 Act11:12	Act11:12.t7	word	them	G846	Act11:12.07		
-Act11:12	Act11:12.t8	word	without	G3367	Act11:12.12		
+Act11:12	Act11:12.t8	word	without	G3367	Act11:12.08		
 Act11:12	Act11:12.t9	word	hesitation.	G1252	Act11:12.09		
 Act11:12	Act11:12.t10	word	These	G3778	Act11:12.18		
 Act11:12	Act11:12.t11	word	six	G1803	Act11:12.16		
@@ -388,7 +388,7 @@ Act11:19	Act11:19.t20	word	Antioch,	G490	Act11:19.18
 Act11:19	Act11:19.t21	word	speaking	G2980	Act11:19.20		
 Act11:19	Act11:19.t22	word	the	G3588	Act11:19.21		
 Act11:19	Act11:19.t23	word	message	G3056	Act11:19.22		
-Act11:19	Act11:19.t24	word	only	G3367	Act11:19.23		
+Act11:19	Act11:19.t24	word	only	G3367	Act11:19.23	Act11:19.23+Act11:19.24+Act11:19.19	
 Act11:19	Act11:19.t25	word	to	G2453	Act11:19.26		
 Act11:19	Act11:19.t26	word	Jews.	G2453	Act11:19.26		
 Act11:20	Act11:20.t1	word	But	G1161	Act11:20.02		

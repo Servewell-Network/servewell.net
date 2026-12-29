@@ -31,14 +31,14 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn3:1	1Jn3:1.t30	word	the	G3588	1Jn3:1.16		
 1Jn3:1	1Jn3:1.t31	word	world	G2889	1Jn3:1.17		
 1Jn3:1	1Jn3:1.t32	word	does	G1097	1Jn3:1.19		
-1Jn3:1	1Jn3:1.t33	word	not	G1097	1Jn3:1.19		
+1Jn3:1	1Jn3:1.t33	word	not	G3756	1Jn3:1.18		
 1Jn3:1	1Jn3:1.t34	word	know	G1097	1Jn3:1.19		
 1Jn3:1	1Jn3:1.t35	word	us	G1473	1Jn3:1.20		
 1Jn3:1	1Jn3:1.t36	word	[is]	G3754	None		
 1Jn3:1	1Jn3:1.t37	word	that	G3754	1Jn3:1.21		
 1Jn3:1	1Jn3:1.t38	word	it	G1097	1Jn3:1.23		
 1Jn3:1	1Jn3:1.t39	word	did	G1097	1Jn3:1.23		
-1Jn3:1	1Jn3:1.t40	word	not	G1097	1Jn3:1.23		
+1Jn3:1	1Jn3:1.t40	word	not	G3756	1Jn3:1.22		
 1Jn3:1	1Jn3:1.t41	word	know	G1097	1Jn3:1.23		
 1Jn3:1	1Jn3:1.t42	word	Him.	G846	1Jn3:1.24		
 1Jn3:2	1Jn3:2.t1	word	Beloved,	G27	1Jn3:2.01		
@@ -125,7 +125,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn3:5	1Jn3:5.t15	word	is	G1510	1Jn3:5.16		
 1Jn3:5	1Jn3:5.t16	word	no	G3756	1Jn3:5.15		
 1Jn3:5	1Jn3:5.t17	word	sin.	G266	1Jn3:5.12		
-1Jn3:6	1Jn3:6.t1	word	No	G3956	1Jn3:6.01		
+1Jn3:6	1Jn3:6.t1	word	No	G3756	1Jn3:6.06		
 1Jn3:6	1Jn3:6.t2	word	one	G3956	1Jn3:6.01		
 1Jn3:6	1Jn3:6.t3	word	who	G3588	1Jn3:6.02		
 1Jn3:6	1Jn3:6.t4	word	remains	G3306	1Jn3:6.05		
@@ -134,7 +134,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn3:6	1Jn3:6.t7	word	keeps	G264	1Jn3:6.07		
 1Jn3:6	1Jn3:6.t8	word	on	G264	1Jn3:6.07		
 1Jn3:6	1Jn3:6.t9	word	sinning.	G264	1Jn3:6.07		
-1Jn3:6	1Jn3:6.t10	word	No	G3956	1Jn3:6.08		
+1Jn3:6	1Jn3:6.t10	word	No	G3756	1Jn3:6.11		
 1Jn3:6	1Jn3:6.t11	word	one	G3956	1Jn3:6.08		
 1Jn3:6	1Jn3:6.t12	word	who	G3588	1Jn3:6.09		
 1Jn3:6	1Jn3:6.t13	word	continues	G264	1Jn3:6.10		
@@ -208,7 +208,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn3:9	1Jn3:9.t3	word	born	G1080	1Jn3:9.03		
 1Jn3:9	1Jn3:9.t4	word	of	G1537	1Jn3:9.04		
 1Jn3:9	1Jn3:9.t5	word	God	G2316	1Jn3:9.06		
-1Jn3:9	1Jn3:9.t6	word	refuses	G4160	1Jn3:9.09		
+1Jn3:9	1Jn3:9.t6	word	refuses	G4160	1Jn3:9.09	1Jn3:9.09+1Jn3:9.08	
 1Jn3:9	1Jn3:9.t7	word	to	G4160	1Jn3:9.09		
 1Jn3:9	1Jn3:9.t8	word	practice	G4160	1Jn3:9.09		
 1Jn3:9	1Jn3:9.t9	word	sin,	G266	1Jn3:9.07		
@@ -219,7 +219,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn3:9	1Jn3:9.t14	word	in	G1722	1Jn3:9.13		
 1Jn3:9	1Jn3:9.t15	word	him;	G846	1Jn3:9.14		
 1Jn3:9	1Jn3:9.t16	word	he	G1410	1Jn3:9.18		
-1Jn3:9	1Jn3:9.t17	word	cannot	G1410	1Jn3:9.18		
+1Jn3:9	1Jn3:9.t17	word	cannot	G1410	1Jn3:9.18	1Jn3:9.18+1Jn3:9.17	
 1Jn3:9	1Jn3:9.t18	word	go	G264	1Jn3:9.19		
 1Jn3:9	1Jn3:9.t19	word	on	G264	1Jn3:9.19		
 1Jn3:9	1Jn3:9.t20	word	sinning,	G264	1Jn3:9.19		
@@ -247,7 +247,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn3:10	1Jn3:10.t15	word	Anyone	G3956	1Jn3:10.14		
 1Jn3:10	1Jn3:10.t16	word	who	G3588	1Jn3:10.15		
 1Jn3:10	1Jn3:10.t17	word	does	G4160	1Jn3:10.17		
-1Jn3:10	1Jn3:10.t18	word	not	G4160	1Jn3:10.17		
+1Jn3:10	1Jn3:10.t18	word	not	G3361	1Jn3:10.16		
 1Jn3:10	1Jn3:10.t19	word	practice	G4160	1Jn3:10.17		
 1Jn3:10	1Jn3:10.t20	word	righteousness	G1343	1Jn3:10.18		
 1Jn3:10	1Jn3:10.t21	word	is	G1510	1Jn3:10.20		
@@ -259,7 +259,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn3:10	1Jn3:10.t27	word	anyone	G3588	1Jn3:10.25		
 1Jn3:10	1Jn3:10.t28	word	who	G3588	1Jn3:10.25		
 1Jn3:10	1Jn3:10.t29	word	does	G25	1Jn3:10.27		
-1Jn3:10	1Jn3:10.t30	word	not	G25	1Jn3:10.27		
+1Jn3:10	1Jn3:10.t30	word	not	G3361	1Jn3:10.26		
 1Jn3:10	1Jn3:10.t31	word	love	G25	1Jn3:10.27		
 1Jn3:10	1Jn3:10.t32	word	his	G846	1Jn3:10.30		
 1Jn3:10	1Jn3:10.t33	word	brother.	G80	1Jn3:10.29		

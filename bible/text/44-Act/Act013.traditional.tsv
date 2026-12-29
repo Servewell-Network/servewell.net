@@ -261,7 +261,7 @@ Act13:11	Act13:11.t16	word	will	G1510	Act13:11.10
 Act13:11	Act13:11.t17	word	be	G1510	Act13:11.10		
 Act13:11	Act13:11.t18	word	blind	G5185	Act13:11.11		
 Act13:11	Act13:11.t19	word	[and]	G5185	None		
-Act13:11	Act13:11.t20	word	unable	G991	Act13:11.13		
+Act13:11	Act13:11.t20	word	unable	G991	Act13:11.13	Act13:11.13+Act13:11.12	
 Act13:11	Act13:11.t21	word	to	G991	Act13:11.13		
 Act13:11	Act13:11.t22	word	see	G991	Act13:11.13		
 Act13:11	Act13:11.t23	word	the	G3588	Act13:11.14		
@@ -599,7 +599,7 @@ Act13:25	Act13:25.t13	word	I	G1473	Act13:25.15
 Act13:25	Act13:25.t14	word	am?	G1510	Act13:25.23		
 Act13:25	Act13:25.t15	word	I	G1473	Act13:25.23		
 Act13:25	Act13:25.t16	word	am	G1510	Act13:25.23		
-Act13:25	Act13:25.t17	word	not	G3756	Act13:25.22		
+Act13:25	Act13:25.t17	word	not	G3756	Act13:25.13		
 Act13:25	Act13:25.t18	word	[that	G3756	None		
 Act13:25	Act13:25.t19	word	One].	G3756	None		
 Act13:25	Act13:25.t20	word	But	G235	Act13:25.16		
@@ -955,7 +955,7 @@ Act13:41	Act13:41.t19	Paragraph Start
 Act13:41	Act13:41.t20	word	[that]	G2041	None		
 Act13:41	Act13:41.t21	word	you	G4100	Act13:41.20		
 Act13:41	Act13:41.t22	word	would	G4100	Act13:41.20		
-Act13:41	Act13:41.t23	word	never	G4100	Act13:41.20		
+Act13:41	Act13:41.t23	word	never	G3361	Act13:41.19	Act13:41.19+Act13:41.18	
 Act13:41	Act13:41.t24	word	believe,	G4100	Act13:41.20		
 Act13:41	Act13:41.t25	Paragraph Start					
 Act13:41	Act13:41.t26	word	even	G1437	Act13:41.21		

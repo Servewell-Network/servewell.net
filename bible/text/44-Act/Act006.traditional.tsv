@@ -49,7 +49,7 @@ Act6:2	Act6:2.t9	word	[and]	G2036	None
 Act6:2	Act6:2.t10	word	said,	G2036	Act6:2.09		
 Act6:2	Act6:2.t11	word	“It	G1510	Act6:2.12		
 Act6:2	Act6:2.t12	word	is	G1510	Act6:2.12		
-Act6:2	Act6:2.t13	word	unacceptable	G701	Act6:2.11		
+Act6:2	Act6:2.t13	word	unacceptable	G701	Act6:2.11	Act6:2.11+Act6:2.10	
 Act6:2	Act6:2.t14	word	[for]	G1473	None		
 Act6:2	Act6:2.t15	word	us	G1473	Act6:2.13		
 Act6:2	Act6:2.t16	word	to	G2641	Act6:2.19		

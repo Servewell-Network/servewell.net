@@ -271,7 +271,7 @@ Jhn3:13	Jhn3:13.t3	word	has	G305	Jhn3:13.03
 Jhn3:13	Jhn3:13.t4	word	ascended	G305	Jhn3:13.03		
 Jhn3:13	Jhn3:13.t5	word	into	G1519	Jhn3:13.04		
 Jhn3:13	Jhn3:13.t6	word	heaven	G3772	Jhn3:13.06		
-Jhn3:13	Jhn3:13.t7	word	except	G1487	Jhn3:13.07		
+Jhn3:13	Jhn3:13.t7	word	except	G1487	Jhn3:13.07	Jhn3:13.07+Jhn3:13.08	
 Jhn3:13	Jhn3:13.t8	word	the	G3588			Jhn3:13.05+Jhn3:13.09+Jhn3:13.11+Jhn3:13.14+Jhn3:13.16+Jhn3:13.18+Jhn3:13.21
 Jhn3:13	Jhn3:13.t9	word	[One	G3588	None		
 Jhn3:13	Jhn3:13.t10	word	who]	G3588	None		
@@ -368,12 +368,12 @@ Jhn3:18	Jhn3:18.t2	word	believes	G4100	Jhn3:18.02
 Jhn3:18	Jhn3:18.t3	word	in	G1519	Jhn3:18.03		
 Jhn3:18	Jhn3:18.t4	word	Him	G846	Jhn3:18.04		
 Jhn3:18	Jhn3:18.t5	word	is	G2919	Jhn3:18.06		
-Jhn3:18	Jhn3:18.t6	word	not	G2919	Jhn3:18.06		
+Jhn3:18	Jhn3:18.t6	word	not	G3756	Jhn3:18.05		
 Jhn3:18	Jhn3:18.t7	word	condemned,	G2919	Jhn3:18.06		
 Jhn3:18	Jhn3:18.t8	word	but	G1161	Jhn3:18.08		
 Jhn3:18	Jhn3:18.t9	word	whoever	G3588	Jhn3:18.07		
 Jhn3:18	Jhn3:18.t10	word	does	G4100	Jhn3:18.10		
-Jhn3:18	Jhn3:18.t11	word	not	G4100	Jhn3:18.10		
+Jhn3:18	Jhn3:18.t11	word	not	G3361	Jhn3:18.09		
 Jhn3:18	Jhn3:18.t12	word	believe	G4100	Jhn3:18.10		
 Jhn3:18	Jhn3:18.t13	word	has	G2919	Jhn3:18.12		
 Jhn3:18	Jhn3:18.t14	word	already	G2919	Jhn3:18.12		
@@ -382,7 +382,7 @@ Jhn3:18	Jhn3:18.t16	word	condemned,	G2919	Jhn3:18.12
 Jhn3:18	Jhn3:18.t17	word	because	G3754	Jhn3:18.13		
 Jhn3:18	Jhn3:18.t18	word	he	G4100	Jhn3:18.15		
 Jhn3:18	Jhn3:18.t19	word	has	G4100	Jhn3:18.15		
-Jhn3:18	Jhn3:18.t20	word	not	G4100	Jhn3:18.15		
+Jhn3:18	Jhn3:18.t20	word	not	G3361	Jhn3:18.14		
 Jhn3:18	Jhn3:18.t21	word	believed	G4100	Jhn3:18.15		
 Jhn3:18	Jhn3:18.t22	word	in	G1519	Jhn3:18.16		
 Jhn3:18	Jhn3:18.t23	word	the	G3588	Jhn3:18.17		
@@ -435,7 +435,7 @@ Jhn3:20	Jhn3:20.t12	word	into	G4314	Jhn3:20.12
 Jhn3:20	Jhn3:20.t13	word	the	G3588	Jhn3:20.13		
 Jhn3:20	Jhn3:20.t14	word	Light	G5457	Jhn3:20.14		
 Jhn3:20	Jhn3:20.t15	word	for	G2443	Jhn3:20.02		
-Jhn3:20	Jhn3:20.t16	word	fear	G2443	Jhn3:20.15		
+Jhn3:20	Jhn3:20.t16	word	fear	G2443	Jhn3:20.15	Jhn3:20.15+Jhn3:20.16	
 Jhn3:20	Jhn3:20.t17	word	that	G2443	Jhn3:20.15		
 Jhn3:20	Jhn3:20.t18	word	his	G846	Jhn3:20.20		
 Jhn3:20	Jhn3:20.t19	word	deeds	G2041	Jhn3:20.19		
@@ -582,7 +582,7 @@ Jhn3:27	Jhn3:27.t4	word	“A	G444			Jhn3:27.17
 Jhn3:27	Jhn3:27.t5	word	man	G444	Jhn3:27.07		
 Jhn3:27	Jhn3:27.t6	word	can	G1410	Jhn3:27.06		
 Jhn3:27	Jhn3:27.t7	word	receive	G2983	Jhn3:27.08		
-Jhn3:27	Jhn3:27.t8	word	only	G3761	Jhn3:27.11		
+Jhn3:27	Jhn3:27.t8	word	only	G3761	Jhn3:27.11	Jhn3:27.11+Jhn3:27.12+Jhn3:27.05	
 Jhn3:27	Jhn3:27.t9	word	what	G3761	Jhn3:27.09		
 Jhn3:27	Jhn3:27.t10	word	is	G1510	Jhn3:27.06		
 Jhn3:27	Jhn3:27.t11	word	given	G1325	Jhn3:27.14		

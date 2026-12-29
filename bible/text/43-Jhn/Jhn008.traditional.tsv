@@ -253,7 +253,7 @@ Jhn8:12	Jhn8:12.t21	word	Whoever	G3588	Jhn8:12.14
 Jhn8:12	Jhn8:12.t22	word	follows	G190	Jhn8:12.15		
 Jhn8:12	Jhn8:12.t23	word	Me	G1473	Jhn8:12.16		
 Jhn8:12	Jhn8:12.t24	word	will	G4043	Jhn8:12.19		
-Jhn8:12	Jhn8:12.t25	word	never	G4043	Jhn8:12.19		
+Jhn8:12	Jhn8:12.t25	word	never	G3361	Jhn8:12.18	Jhn8:12.18+Jhn8:12.17	
 Jhn8:12	Jhn8:12.t26	word	walk	G4043	Jhn8:12.19		
 Jhn8:12	Jhn8:12.t27	word	in	G1722	Jhn8:12.20		
 Jhn8:12	Jhn8:12.t28	word	the	G3588	Jhn8:12.21		
@@ -331,7 +331,7 @@ Jhn8:15	Jhn8:15.t5	word	the	G3588	Jhn8:15.03
 Jhn8:15	Jhn8:15.t6	word	flesh;	G4561	Jhn8:15.04		
 Jhn8:15	Jhn8:15.t7	word	I	G1473	Jhn8:15.06		
 Jhn8:15	Jhn8:15.t8	word	judge	G2919	Jhn8:15.08		
-Jhn8:15	Jhn8:15.t9	word	no	G3762	Jhn8:15.09		
+Jhn8:15	Jhn8:15.t9	word	no	G3762	Jhn8:15.09	Jhn8:15.09+Jhn8:15.07	
 Jhn8:15	Jhn8:15.t10	word	one.	G3762	Jhn8:15.09		
 Jhn8:16	Jhn8:16.t1	word	But	G1161	Jhn8:16.16		
 Jhn8:16	Jhn8:16.t2	word	even	G2532	Jhn8:16.01		
@@ -480,7 +480,7 @@ Jhn8:21	Jhn8:21.t26	word	I	G1473	Jhn8:21.19
 Jhn8:21	Jhn8:21.t27	word	am	G5217	Jhn8:21.08		
 Jhn8:21	Jhn8:21.t28	word	going,	G5217	Jhn8:21.08		
 Jhn8:21	Jhn8:21.t29	word	you	G4771	Jhn8:21.10		
-Jhn8:21	Jhn8:21.t30	word	cannot	G1410	Jhn8:21.23		
+Jhn8:21	Jhn8:21.t30	word	cannot	G1410	Jhn8:21.23	Jhn8:21.23+Jhn8:21.22	
 Jhn8:21	Jhn8:21.t31	word	come.”	G2064	Jhn8:21.24		
 Jhn8:21	Jhn8:21.t32	End Text	</span>				
 Jhn8:22	Jhn8:22.t1	Paragraph Start					
@@ -503,7 +503,7 @@ Jhn8:22	Jhn8:22.t17	word	I	G1473	Jhn8:22.11
 Jhn8:22	Jhn8:22.t18	word	am	G5217	Jhn8:22.12		
 Jhn8:22	Jhn8:22.t19	word	going,	G5217	Jhn8:22.12		
 Jhn8:22	Jhn8:22.t20	word	you	G4771	Jhn8:22.13		
-Jhn8:22	Jhn8:22.t21	word	cannot	G1410	Jhn8:22.15		
+Jhn8:22	Jhn8:22.t21	word	cannot	G1410	Jhn8:22.15	Jhn8:22.15+Jhn8:22.14	
 Jhn8:22	Jhn8:22.t22	word	come’?”	G2064	Jhn8:22.16		
 Jhn8:23	Jhn8:23.t1	Paragraph Start					
 Jhn8:23	Jhn8:23.t2	word	Then	G2532	Jhn8:23.01		
@@ -955,7 +955,7 @@ Jhn8:43	Jhn8:43.t1	Paragraph Start
 Jhn8:43	Jhn8:43.t2	word	Why	G1223	Jhn8:43.01		
 Jhn8:43	Jhn8:43.t3	word	do	G1097	Jhn8:43.08		
 Jhn8:43	Jhn8:43.t4	word	you	G1097	Jhn8:43.08		
-Jhn8:43	Jhn8:43.t5	word	not	G1097	Jhn8:43.08		
+Jhn8:43	Jhn8:43.t5	word	not	G3756	Jhn8:43.07		
 Jhn8:43	Jhn8:43.t6	word	understand	G1097	Jhn8:43.08		
 Jhn8:43	Jhn8:43.t7	word	what	G3588	Jhn8:43.05		
 Jhn8:43	Jhn8:43.t8	word	I	G1699	Jhn8:43.06		
@@ -966,7 +966,7 @@ Jhn8:43	Jhn8:43.t12	word	is]	G3754	None
 Jhn8:43	Jhn8:43.t13	word	because	G3754	Jhn8:43.09		
 Jhn8:43	Jhn8:43.t14	word	you	G1410	Jhn8:43.11		
 Jhn8:43	Jhn8:43.t15	word	are	G1410	Jhn8:43.11		
-Jhn8:43	Jhn8:43.t16	word	unable	G1410	Jhn8:43.11		
+Jhn8:43	Jhn8:43.t16	word	unable	G1410	Jhn8:43.11	Jhn8:43.11+Jhn8:43.10	
 Jhn8:43	Jhn8:43.t17	word	to	G191	Jhn8:43.12		
 Jhn8:43	Jhn8:43.t18	word	accept	G191	Jhn8:43.12		
 Jhn8:43	Jhn8:43.t19	word	My	G1699	Jhn8:43.16		
@@ -1150,7 +1150,7 @@ Jhn8:51	Jhn8:51.t9	word	My	G1699	Jhn8:51.08
 Jhn8:51	Jhn8:51.t10	word	word,	G3056	Jhn8:51.09		
 Jhn8:51	Jhn8:51.t11	word	he	G2334	Jhn8:51.15		
 Jhn8:51	Jhn8:51.t12	word	will	G2334	Jhn8:51.15		
-Jhn8:51	Jhn8:51.t13	word	never	G2334	Jhn8:51.15		
+Jhn8:51	Jhn8:51.t13	word	never	G3361	Jhn8:51.14	Jhn8:51.14+Jhn8:51.13	
 Jhn8:51	Jhn8:51.t14	word	see	G2334	Jhn8:51.15		
 Jhn8:51	Jhn8:51.t15	word	death.”	G2288	Jhn8:51.12		
 Jhn8:51	Jhn8:51.t16	End Text	</span>				
@@ -1183,7 +1183,7 @@ Jhn8:52	Jhn8:52.t26	word	keeps	G5083	Jhn8:52.24
 Jhn8:52	Jhn8:52.t27	word	[Your]	G1473	None		
 Jhn8:52	Jhn8:52.t28	word	word	G3056	Jhn8:52.22		
 Jhn8:52	Jhn8:52.t29	word	will	G1089	Jhn8:52.27		
-Jhn8:52	Jhn8:52.t30	word	never	G1089	Jhn8:52.27		
+Jhn8:52	Jhn8:52.t30	word	never	G3361	Jhn8:52.26	Jhn8:52.26+Jhn8:52.25	
 Jhn8:52	Jhn8:52.t31	word	taste	G1089	Jhn8:52.27		
 Jhn8:52	Jhn8:52.t32	word	death.	G2288	Jhn8:52.28		
 Jhn8:53	Jhn8:53.t1	word	Are	G1510	Jhn8:53.04		

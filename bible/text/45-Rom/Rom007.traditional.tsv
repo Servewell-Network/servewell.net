@@ -213,11 +213,11 @@ Rom7:7	Rom7:7.t9	word	the	G3588	Rom7:7.04
 Rom7:7	Rom7:7.t10	word	law	G3551	Rom7:7.05		
 Rom7:7	Rom7:7.t11	word	sin?	G266	Rom7:7.06		
 Rom7:7	Rom7:7.t12	word	Certainly	G1096	Rom7:7.08		
-Rom7:7	Rom7:7.t13	word	not!	G1096	Rom7:7.08		
+Rom7:7	Rom7:7.t13	word	not!	G3361	Rom7:7.07		
 Rom7:7	Rom7:7.t14	word	Indeed,	G235	Rom7:7.09		
 Rom7:7	Rom7:7.t15	word	I	G1097	Rom7:7.13		
 Rom7:7	Rom7:7.t16	word	would	G1097	Rom7:7.13		
-Rom7:7	Rom7:7.t17	word	not	G1097	Rom7:7.13		
+Rom7:7	Rom7:7.t17	word	not	G3756	Rom7:7.12		
 Rom7:7	Rom7:7.t18	word	have	G1097	Rom7:7.13		
 Rom7:7	Rom7:7.t19	word	been	G1097	Rom7:7.13		
 Rom7:7	Rom7:7.t20	word	mindful	G1097	Rom7:7.13		
@@ -231,7 +231,7 @@ Rom7:7	Rom7:7.t27	word	law.	G3551	Rom7:7.17
 Rom7:7	Rom7:7.t28	word	For	G1063	Rom7:7.20		
 Rom7:7	Rom7:7.t29	word	I	G1492	Rom7:7.23		
 Rom7:7	Rom7:7.t30	word	would	G1492	Rom7:7.23		
-Rom7:7	Rom7:7.t31	word	not	G1492	Rom7:7.23		
+Rom7:7	Rom7:7.t31	word	not	G3756	Rom7:7.22		
 Rom7:7	Rom7:7.t32	word	have	G1492	Rom7:7.23		
 Rom7:7	Rom7:7.t33	word	been	G1492	Rom7:7.23		
 Rom7:7	Rom7:7.t34	word	aware	G1492	Rom7:7.23		
@@ -244,7 +244,7 @@ Rom7:7	Rom7:7.t40	word	{had}	G3361	None
 Rom7:7	Rom7:7.t41	word	not	G3361	Rom7:7.25		
 Rom7:7	Rom7:7.t42	word	said,	G2036	Rom7:7.28		
 Rom7:7	Rom7:7.t43	word	“Do	G1937	Rom7:7.30		
-Rom7:7	Rom7:7.t44	word	not	G1937	Rom7:7.30		
+Rom7:7	Rom7:7.t44	word	not	G3756	Rom7:7.29		
 Rom7:7	Rom7:7.t45	word	covet.”	G1937	Rom7:7.30		
 Rom7:7	Rom7:7.t46	Footnotes	Exodus 20:17; Deuteronomy 5:21				
 Rom7:8	Rom7:8.t1	word	But	G1161	Rom7:8.02		
@@ -417,7 +417,7 @@ Rom7:15	Rom7:15.t12	word	[to	G2309	None
 Rom7:15	Rom7:15.t13	word	do],	G2309	None		
 Rom7:15	Rom7:15.t14	word	I	G4238	Rom7:15.05		
 Rom7:15	Rom7:15.t15	word	do	G4238	Rom7:15.03		
-Rom7:15	Rom7:15.t16	word	not	G4238	Rom7:15.04		
+Rom7:15	Rom7:15.t16	word	not	G3756	Rom7:15.06		
 Rom7:15	Rom7:15.t17	word	do.	G4238	Rom7:15.03		
 Rom7:15	Rom7:15.t18	word	But	G235	Rom7:15.12		
 Rom7:15	Rom7:15.t19	word	what	G3739	Rom7:15.13		

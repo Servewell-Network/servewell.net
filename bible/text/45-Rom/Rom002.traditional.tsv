@@ -276,7 +276,7 @@ Rom2:14	Rom2:14.t3	word	when	G3752	Rom2:14.01
 Rom2:14	Rom2:14.t4	word	Gentiles,	G1484	Rom2:14.03		
 Rom2:14	Rom2:14.t5	word	who	G3588	Rom2:14.04		
 Rom2:14	Rom2:14.t6	word	do	G2192	Rom2:14.12		
-Rom2:14	Rom2:14.t7	word	not	G2192	Rom2:14.15		
+Rom2:14	Rom2:14.t7	word	not	G3361	Rom2:14.05		
 Rom2:14	Rom2:14.t8	word	have	G2192	Rom2:14.07		
 Rom2:14	Rom2:14.t9	word	[the]	G3551	None		
 Rom2:14	Rom2:14.t10	word	law,	G3551	Rom2:14.11		
@@ -443,7 +443,7 @@ Rom2:21	Rom2:21.t17	word	you	G2813	Rom2:21.11
 Rom2:21	Rom2:21.t18	word	steal?	G2813	Rom2:21.11		
 Rom2:22	Rom2:22.t1	word	You	G3588	Rom2:22.01		
 Rom2:22	Rom2:22.t2	word	who	G3588	Rom2:22.01		
-Rom2:22	Rom2:22.t3	word	forbid	G3004	Rom2:22.02		
+Rom2:22	Rom2:22.t3	word	forbid	G3004	Rom2:22.02	Rom2:22.02+Rom2:22.03	
 Rom2:22	Rom2:22.t4	word	adultery,	G3431	Rom2:22.04		
 Rom2:22	Rom2:22.t5	word	do	G3431	Rom2:22.05		
 Rom2:22	Rom2:22.t6	word	you	G3431	Rom2:22.05		

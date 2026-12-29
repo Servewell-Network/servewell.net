@@ -516,7 +516,7 @@ Jhn12:24	Jhn12:24.t2	word	truly,	G281	Jhn12:24.02
 Jhn12:24	Jhn12:24.t3	word	I	G3004	Jhn12:24.03		
 Jhn12:24	Jhn12:24.t4	word	tell	G3004	Jhn12:24.03		
 Jhn12:24	Jhn12:24.t5	word	you,	G4771	Jhn12:24.04		
-Jhn12:24	Jhn12:24.t6	word	unless	G1437	Jhn12:24.05		
+Jhn12:24	Jhn12:24.t6	word	unless	G1437	Jhn12:24.05	Jhn12:24.05+Jhn12:24.06	
 Jhn12:24	Jhn12:24.t7	word	a	G2848			Jhn12:24.07+Jhn12:24.09+Jhn12:24.13
 Jhn12:24	Jhn12:24.t8	word	kernel	G2848	Jhn12:24.08		
 Jhn12:24	Jhn12:24.t9	word	of	G4621	Jhn12:24.10		
@@ -891,7 +891,7 @@ Jhn12:39	Jhn12:39.t3	word	this	G1223	Jhn12:39.01
 Jhn12:39	Jhn12:39.t4	word	reason	G1223	Jhn12:39.01		
 Jhn12:39	Jhn12:39.t5	word	they	G1410	Jhn12:39.04		
 Jhn12:39	Jhn12:39.t6	word	were	G1410	Jhn12:39.04		
-Jhn12:39	Jhn12:39.t7	word	unable	G1410	Jhn12:39.04		
+Jhn12:39	Jhn12:39.t7	word	unable	G1410	Jhn12:39.04	Jhn12:39.04+Jhn12:39.03	
 Jhn12:39	Jhn12:39.t8	word	to	G4100	Jhn12:39.05		
 Jhn12:39	Jhn12:39.t9	word	believe.	G4100	Jhn12:39.05		
 Jhn12:39	Jhn12:39.t10	word	For	G3754	Jhn12:39.06		
@@ -913,7 +913,7 @@ Jhn12:40	Jhn12:40.t12	Paragraph Start
 Jhn12:40	Jhn12:40.t13	word	so	G2443	Jhn12:40.10		
 Jhn12:40	Jhn12:40.t14	word	that	G2443	Jhn12:40.10		
 Jhn12:40	Jhn12:40.t15	word	they	G3708	Jhn12:40.12		
-Jhn12:40	Jhn12:40.t16	word	cannot	G3708	Jhn12:40.12		
+Jhn12:40	Jhn12:40.t16	word	cannot	G3708	Jhn12:40.12	Jhn12:40.12+Jhn12:40.11	
 Jhn12:40	Jhn12:40.t17	word	see	G3708	Jhn12:40.12		
 Jhn12:40	Jhn12:40.t18	word	with	G3588	Jhn12:40.13		
 Jhn12:40	Jhn12:40.t19	word	[their]	G3588	None		
@@ -963,11 +963,11 @@ Jhn12:42	Jhn12:42.t12	word	the	G3588	Jhn12:42.13
 Jhn12:42	Jhn12:42.t13	word	Pharisees	G5330	Jhn12:42.14		
 Jhn12:42	Jhn12:42.t14	word	they	G3670	Jhn12:42.16		
 Jhn12:42	Jhn12:42.t15	word	did	G3670	Jhn12:42.16		
-Jhn12:42	Jhn12:42.t16	word	not	G3670	Jhn12:42.16		
+Jhn12:42	Jhn12:42.t16	word	not	G3756	Jhn12:42.15		
 Jhn12:42	Jhn12:42.t17	word	confess	G3670	Jhn12:42.16		
 Jhn12:42	Jhn12:42.t18	word	[Him],	G3670	None		
 Jhn12:42	Jhn12:42.t19	word	for	G2443	Jhn12:42.17		
-Jhn12:42	Jhn12:42.t20	word	fear	G2443	Jhn12:42.17		
+Jhn12:42	Jhn12:42.t20	word	fear	G2443	Jhn12:42.17	Jhn12:42.17+Jhn12:42.18	
 Jhn12:42	Jhn12:42.t21	word	that	G2443	Jhn12:42.17		
 Jhn12:42	Jhn12:42.t22	word	they	G1096	Jhn12:42.20		
 Jhn12:42	Jhn12:42.t23	word	would	G1096	Jhn12:42.20		

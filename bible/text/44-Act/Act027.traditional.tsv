@@ -154,7 +154,7 @@ Act27:7	Act27:7.t11	word	Cnidus.	G2834	Act27:7.11
 Act27:7	Act27:7.t12	word	[When]	G3588	None		
 Act27:7	Act27:7.t13	word	the	G3588	Act27:7.15		
 Act27:7	Act27:7.t14	word	wind	G417	Act27:7.16		
-Act27:7	Act27:7.t15	word	impeded	G4330	Act27:7.13		
+Act27:7	Act27:7.t15	word	impeded	G4330	Act27:7.13	Act27:7.13+Act27:7.12	
 Act27:7	Act27:7.t16	word	us,	G1473	Act27:7.14		
 Act27:7	Act27:7.t17	word	we	G5284	Act27:7.17		
 Act27:7	Act27:7.t18	word	sailed	G5284	Act27:7.17		
@@ -340,7 +340,7 @@ Act27:14	Act27:14.t13	word	down	G2596	Act27:14.06
 Act27:14	Act27:14.t14	word	across	G2596	Act27:14.06		
 Act27:14	Act27:14.t15	word	[the	G846	None		
 Act27:14	Act27:14.t16	word	island].	G846	None		
-Act27:15	Act27:15.t1	word	Unable	G1410	Act27:15.07		
+Act27:15	Act27:15.t1	word	Unable	G1410	Act27:15.07	Act27:15.07+Act27:15.06	
 Act27:15	Act27:15.t2	word	to	G503	Act27:15.08		
 Act27:15	Act27:15.t3	word	head	G503	Act27:15.08		
 Act27:15	Act27:15.t4	word	into	G503	Act27:15.08		
@@ -657,7 +657,7 @@ Act27:28	Act27:28.t25	word	read	G2147	Act27:28.12
 Act27:28	Act27:28.t26	word	fifteen	G1178	Act27:28.14		
 Act27:28	Act27:28.t27	word	fathoms.	G3712	Act27:28.13		
 Act27:28	Act27:28.t28	Footnotes	<i>15 fathoms</i> is approximately 90 feet or 27.4 meters.				
-Act27:29	Act27:29.t1	word	Fearing	G5399	Act27:29.01		
+Act27:29	Act27:29.t1	word	Fearing	G5399	Act27:29.01	Act27:29.01+Act27:29.03	
 Act27:29	Act27:29.t2	word	that	G5399	Act27:29.01		
 Act27:29	Act27:29.t3	word	we	G1601	Act27:29.08		
 Act27:29	Act27:29.t4	word	would	G1601	Act27:29.08		
@@ -719,7 +719,7 @@ Act27:31	Act27:31.t14	word	with	G1722	Act27:31.13
 Act27:31	Act27:31.t15	word	the	G3588	Act27:31.14		
 Act27:31	Act27:31.t16	word	ship,	G4143	Act27:31.15		
 Act27:31	Act27:31.t17	word	you	G4771	Act27:31.16		
-Act27:31	Act27:31.t18	word	cannot	G1410	Act27:31.19		
+Act27:31	Act27:31.t18	word	cannot	G1410	Act27:31.19	Act27:31.19+Act27:31.18	
 Act27:31	Act27:31.t19	word	be	G4982	Act27:31.17		
 Act27:31	Act27:31.t20	word	saved.”	G4982	Act27:31.17		
 Act27:32	Act27:32.t1	word	[So]	G5119	None		
@@ -757,7 +757,7 @@ Act27:33	Act27:33.t19	word	constant	G4328	Act27:33.17
 Act27:33	Act27:33.t20	word	suspense,	G4328	Act27:33.17		
 Act27:33	Act27:33.t21	word	without	G4355	Act27:33.18		
 Act27:33	Act27:33.t22	word	taking	G4355	Act27:33.21		
-Act27:33	Act27:33.t23	word	any	G4355	Act27:33.21		
+Act27:33	Act27:33.t23	word	any	G3367	Act27:33.20		
 Act27:33	Act27:33.t24	word	food.	G4355	Act27:33.21		
 Act27:34	Act27:34.t1	word	So	G1352	Act27:34.01		
 Act27:34	Act27:34.t2	word	for	G4314	Act27:34.08		

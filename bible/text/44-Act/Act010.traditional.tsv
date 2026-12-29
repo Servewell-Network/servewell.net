@@ -287,7 +287,7 @@ Act10:15	Act10:15.t8	word	second	G1208	Act10:15.05
 Act10:15	Act10:15.t9	word	time:	G1208	Act10:15.05		
 Act10:15	Act10:15.t10	Paragraph Start					
 Act10:15	Act10:15.t11	word	“Do	G2840	Act10:15.14		
-Act10:15	Act10:15.t12	word	not	G2840	Act10:15.14		
+Act10:15	Act10:15.t12	word	not	G3361	Act10:15.13		
 Act10:15	Act10:15.t13	word	call	G2840	Act10:15.14		
 Act10:15	Act10:15.t14	word	anything	G2840	Act10:15.14		
 Act10:15	Act10:15.t15	word	impure	G2840	Act10:15.14		
@@ -1001,7 +1001,7 @@ Act10:46	Act10:46.t13	word	Peter	G4074	Act10:46.13
 Act10:46	Act10:46.t14	word	said,	G611	Act10:46.11		
 Act10:47	Act10:47.t1	word	“Can	G1410	Act10:47.04		
 Act10:47	Act10:47.t2	word	anyone	G5100	Act10:47.06		
-Act10:47	Act10:47.t3	word	withhold	G2967	Act10:47.05		
+Act10:47	Act10:47.t3	word	withhold	G2967	Act10:47.05	Act10:47.05+Act10:47.08	
 Act10:47	Act10:47.t4	word	the	G3588	Act10:47.02		
 Act10:47	Act10:47.t5	word	water	G5204	Act10:47.03		
 Act10:47	Act10:47.t6	word	to	G907	Act10:47.09		

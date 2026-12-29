@@ -173,7 +173,7 @@ Jhn13:7	Jhn13:7.t17	word	will	G1097	Jhn13:7.13
 Jhn13:7	Jhn13:7.t18	word	understand.”	G1097	Jhn13:7.13		
 Jhn13:7	Jhn13:7.t19	End Text	</span>				
 Jhn13:8	Jhn13:8.t1	Paragraph Start					
-Jhn13:8	Jhn13:8.t2	word	“Never	G3361	Jhn13:8.05		
+Jhn13:8	Jhn13:8.t2	word	“Never	G3361	Jhn13:8.05	Jhn13:8.05+Jhn13:8.04	
 Jhn13:8	Jhn13:8.t3	word	shall	G3538	Jhn13:8.19		
 Jhn13:8	Jhn13:8.t4	word	You	G3538	Jhn13:8.19		
 Jhn13:8	Jhn13:8.t5	word	wash	G3538	Jhn13:8.19		
@@ -225,7 +225,7 @@ Jhn13:10	Jhn13:10.t7	word	has	G3068	Jhn13:10.08
 Jhn13:10	Jhn13:10.t8	word	already	G3068	Jhn13:10.06		
 Jhn13:10	Jhn13:10.t9	word	bathed	G3068	Jhn13:10.06		
 Jhn13:10	Jhn13:10.t10	word	needs	G5532	Jhn13:10.09		
-Jhn13:10	Jhn13:10.t11	word	only	G1487	Jhn13:10.10		
+Jhn13:10	Jhn13:10.t11	word	only	G1487	Jhn13:10.10	Jhn13:10.10+Jhn13:10.07+Jhn13:10.11	
 Jhn13:10	Jhn13:10.t12	word	to	G3538	Jhn13:10.14		
 Jhn13:10	Jhn13:10.t13	word	wash	G3538	Jhn13:10.14		
 Jhn13:10	Jhn13:10.t14	word	[his]	G3588	None		
@@ -743,7 +743,7 @@ Jhn13:33	Jhn13:33.t32	word	I	G1473	Jhn13:33.16
 Jhn13:33	Jhn13:33.t33	word	am	G5217	Jhn13:33.17		
 Jhn13:33	Jhn13:33.t34	word	going,	G5217	Jhn13:33.17		
 Jhn13:33	Jhn13:33.t35	word	you	G4771	Jhn13:33.18		
-Jhn13:33	Jhn13:33.t36	word	cannot	G1410	Jhn13:33.20		
+Jhn13:33	Jhn13:33.t36	word	cannot	G1410	Jhn13:33.20	Jhn13:33.20+Jhn13:33.19	
 Jhn13:33	Jhn13:33.t37	word	come.’	G2064	Jhn13:33.21		
 Jhn13:34	Jhn13:34.t1	Paragraph Start					
 Jhn13:34	Jhn13:34.t2	word	A	G2537	None		
@@ -802,7 +802,7 @@ Jhn13:36	Jhn13:36.t17	word	I	G5217	Jhn13:36.13
 Jhn13:36	Jhn13:36.t18	word	am	G5217	Jhn13:36.13		
 Jhn13:36	Jhn13:36.t19	word	going,	G5217	Jhn13:36.13		
 Jhn13:36	Jhn13:36.t20	word	you	G1410	Jhn13:36.15		
-Jhn13:36	Jhn13:36.t21	word	cannot	G1410	Jhn13:36.15		
+Jhn13:36	Jhn13:36.t21	word	cannot	G1410	Jhn13:36.15	Jhn13:36.15+Jhn13:36.14	
 Jhn13:36	Jhn13:36.t22	word	follow	G190	Jhn13:36.18		
 Jhn13:36	Jhn13:36.t23	word	Me	G1473	Jhn13:36.16		
 Jhn13:36	Jhn13:36.t24	word	now,	G3568	Jhn13:36.17		
@@ -817,7 +817,7 @@ Jhn13:37	Jhn13:37.t2	word	“Lord,”	G2962	Jhn13:37.05
 Jhn13:37	Jhn13:37.t3	word	said	G3004	Jhn13:37.01		
 Jhn13:37	Jhn13:37.t4	word	Peter,	G4074	Jhn13:37.04		
 Jhn13:37	Jhn13:37.t5	word	“why	G1223	Jhn13:37.07		
-Jhn13:37	Jhn13:37.t6	word	can’t	G1410	Jhn13:37.09		
+Jhn13:37	Jhn13:37.t6	word	can’t	G1410	Jhn13:37.09	Jhn13:37.09+Jhn13:37.08	
 Jhn13:37	Jhn13:37.t7	word	I	G1410	Jhn13:37.09		
 Jhn13:37	Jhn13:37.t8	word	follow	G190	Jhn13:37.11		
 Jhn13:37	Jhn13:37.t9	word	You	G4771	Jhn13:37.17		

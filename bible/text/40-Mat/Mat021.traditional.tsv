@@ -436,12 +436,12 @@ Mat21:19	Mat21:19.t14	word	found	G2147	Mat21:19.13
 Mat21:19	Mat21:19.t15	word	nothing	G3762	Mat21:19.12		
 Mat21:19	Mat21:19.t16	word	on	G1722	Mat21:19.14		
 Mat21:19	Mat21:19.t17	word	it	G846	Mat21:19.15		
-Mat21:19	Mat21:19.t18	word	except	G1487	Mat21:19.16		
+Mat21:19	Mat21:19.t18	word	except	G1487	Mat21:19.16	Mat21:19.16+Mat21:19.17	
 Mat21:19	Mat21:19.t19	word	leaves.	G5444	Mat21:19.18		
 Mat21:19	Mat21:19.t20	Paragraph Start					
 Mat21:19	Mat21:19.t21	word	“May	G1096	Mat21:19.28		
 Mat21:19	Mat21:19.t22	word	you	G1096	Mat21:19.28		
-Mat21:19	Mat21:19.t23	word	never	G1096	Mat21:19.28		
+Mat21:19	Mat21:19.t23	word	never	G3756	Mat21:19.23		
 Mat21:19	Mat21:19.t24	word	bear	G1096	Mat21:19.28		
 Mat21:19	Mat21:19.t25	word	fruit	G2590	Mat21:19.27		
 Mat21:19	Mat21:19.t26	word	again!”	G3371	Mat21:19.24		

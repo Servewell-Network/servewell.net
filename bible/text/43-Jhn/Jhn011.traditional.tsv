@@ -466,7 +466,7 @@ Jhn11:26	Jhn11:26.t6	word	believes	G4100	Jhn11:26.06
 Jhn11:26	Jhn11:26.t7	word	in	G1519	Jhn11:26.07		
 Jhn11:26	Jhn11:26.t8	word	Me	G1473	Jhn11:26.08		
 Jhn11:26	Jhn11:26.t9	word	will	G599	Jhn11:26.11		
-Jhn11:26	Jhn11:26.t10	word	never	G599	Jhn11:26.11		
+Jhn11:26	Jhn11:26.t10	word	never	G3361	Jhn11:26.10	Jhn11:26.10+Jhn11:26.09	
 Jhn11:26	Jhn11:26.t11	word	die.	G599	Jhn11:26.11		
 Jhn11:26	Jhn11:26.t12	word	Do	G4100	Jhn11:26.15		
 Jhn11:26	Jhn11:26.t13	word	you	G4100	Jhn11:26.15		
@@ -675,7 +675,7 @@ Jhn11:37	Jhn11:37.t3	word	some	G5100	Jhn11:37.01
 Jhn11:37	Jhn11:37.t4	word	of	G1537	Jhn11:37.03		
 Jhn11:37	Jhn11:37.t5	word	them	G846	Jhn11:37.04		
 Jhn11:37	Jhn11:37.t6	word	asked,	G2036	Jhn11:37.05		
-Jhn11:37	Jhn11:37.t7	word	“Could	G1410	Jhn11:37.07		
+Jhn11:37	Jhn11:37.t7	word	“Could	G1410	Jhn11:37.07	Jhn11:37.07+Jhn11:37.06	
 Jhn11:37	Jhn11:37.t8	word	not	G3756	Jhn11:37.19		
 Jhn11:37	Jhn11:37.t9	word	this	G3778	Jhn11:37.08		
 Jhn11:37	Jhn11:37.t10	word	[man]	G3778	None		
@@ -980,7 +980,7 @@ Jhn11:49	Jhn11:49.t15	word	to	G846	Jhn11:49.13
 Jhn11:49	Jhn11:49.t16	word	them,	G846	Jhn11:49.13		
 Jhn11:49	Jhn11:49.t17	word	“You	G4771	Jhn11:49.14		
 Jhn11:49	Jhn11:49.t18	word	know	G1492	Jhn11:49.16		
-Jhn11:49	Jhn11:49.t19	word	nothing	G3762	Jhn11:49.17		
+Jhn11:49	Jhn11:49.t19	word	nothing	G3762	Jhn11:49.17	Jhn11:49.17+Jhn11:49.15	
 Jhn11:49	Jhn11:49.t20	word	at	G3762	Jhn11:49.17		
 Jhn11:49	Jhn11:49.t21	word	all!	G3762	Jhn11:49.17		
 Jhn11:50	Jhn11:50.t1	word	You	G3049	Jhn11:50.02		
@@ -1145,7 +1145,7 @@ Jhn11:56	Jhn11:56.t24	word	come	G2064	Jhn11:56.19
 Jhn11:56	Jhn11:56.t25	word	to	G1519	Jhn11:56.20		
 Jhn11:56	Jhn11:56.t26	word	the	G3588	Jhn11:56.21		
 Jhn11:56	Jhn11:56.t27	word	feast	G1859	Jhn11:56.22		
-Jhn11:56	Jhn11:56.t28	word	at	G3756	Jhn11:56.17		
+Jhn11:56	Jhn11:56.t28	word	at	G3756	Jhn11:56.17	Jhn11:56.17+Jhn11:56.18	
 Jhn11:56	Jhn11:56.t29	word	all?”	G3756	Jhn11:56.17		
 Jhn11:57	Jhn11:57.t1	word	But	G1161	Jhn11:57.02		
 Jhn11:57	Jhn11:57.t2	word	the	G3588	Jhn11:57.04		

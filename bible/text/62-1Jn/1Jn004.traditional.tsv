@@ -195,10 +195,10 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn4:7	1Jn4:7.t24	word	God.	G2316	1Jn4:7.22		
 1Jn4:8	1Jn4:8.t1	word	Whoever	G3588	1Jn4:8.01		
 1Jn4:8	1Jn4:8.t2	word	does	G25	1Jn4:8.03		
-1Jn4:8	1Jn4:8.t3	word	not	G25	1Jn4:8.03		
+1Jn4:8	1Jn4:8.t3	word	not	G3361	1Jn4:8.02		
 1Jn4:8	1Jn4:8.t4	word	love	G25	1Jn4:8.03		
 1Jn4:8	1Jn4:8.t5	word	does	G1097	1Jn4:8.05		
-1Jn4:8	1Jn4:8.t6	word	not	G1097	1Jn4:8.05		
+1Jn4:8	1Jn4:8.t6	word	not	G3756	1Jn4:8.04		
 1Jn4:8	1Jn4:8.t7	word	know	G1097	1Jn4:8.05		
 1Jn4:8	1Jn4:8.t8	word	God,	G2316	1Jn4:8.07		
 1Jn4:8	1Jn4:8.t9	word	because	G3754	1Jn4:8.08		
@@ -468,7 +468,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn4:20	1Jn4:20.t17	word	anyone	G3588	1Jn4:20.15		
 1Jn4:20	1Jn4:20.t18	word	who	G3588	1Jn4:20.15		
 1Jn4:20	1Jn4:20.t19	word	does	G25	1Jn4:20.18		
-1Jn4:20	1Jn4:20.t20	word	not	G25	1Jn4:20.18		
+1Jn4:20	1Jn4:20.t20	word	not	G3361	1Jn4:20.17		
 1Jn4:20	1Jn4:20.t21	word	love	G25	1Jn4:20.18		
 1Jn4:20	1Jn4:20.t22	word	his	G846	1Jn4:20.21		
 1Jn4:20	1Jn4:20.t23	word	brother,	G80	1Jn4:20.20		
@@ -476,13 +476,13 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn4:20	1Jn4:20.t25	word	he	G3708	1Jn4:20.23		
 1Jn4:20	1Jn4:20.t26	word	has	G3708	1Jn4:20.23		
 1Jn4:20	1Jn4:20.t27	word	seen,	G3708	1Jn4:20.23		
-1Jn4:20	1Jn4:20.t28	word	cannot	G1410	1Jn4:20.30		
+1Jn4:20	1Jn4:20.t28	word	cannot	G1410	1Jn4:20.30	1Jn4:20.30+1Jn4:20.29	
 1Jn4:20	1Jn4:20.t29	word	love	G25	1Jn4:20.31		
 1Jn4:20	1Jn4:20.t30	word	God,	G2316	1Jn4:20.25		
 1Jn4:20	1Jn4:20.t31	word	whom	G3739	1Jn4:20.26		
 1Jn4:20	1Jn4:20.t32	word	he	G3708	1Jn4:20.28		
 1Jn4:20	1Jn4:20.t33	word	has	G3708	1Jn4:20.28		
-1Jn4:20	1Jn4:20.t34	word	not	G3708	1Jn4:20.28		
+1Jn4:20	1Jn4:20.t34	word	not	G3756	1Jn4:20.27		
 1Jn4:20	1Jn4:20.t35	word	seen.	G3708	1Jn4:20.28		
 1Jn4:21	1Jn4:21.t1	word	And	G2532	1Jn4:21.01		
 1Jn4:21	1Jn4:21.t2	word	we	G2192	1Jn4:21.05		

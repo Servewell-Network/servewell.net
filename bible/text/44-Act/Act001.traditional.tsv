@@ -113,7 +113,7 @@ Act1:5	Act1:5.t5	word	water,	G5204	Act1:5.05
 Act1:5	Act1:5.t6	word	but	G1161	Act1:5.07		
 Act1:5	Act1:5.t7	word	in	G4183	Act1:5.14		
 Act1:5	Act1:5.t8	word	a	G4183	None		
-Act1:5	Act1:5.t9	word	few	G4183	Act1:5.14		
+Act1:5	Act1:5.t9	word	few	G4183	Act1:5.14	Act1:5.14+Act1:5.12	
 Act1:5	Act1:5.t10	word	days	G2250	Act1:5.16		
 Act1:5	Act1:5.t11	word	you	G4771	Act1:5.06		
 Act1:5	Act1:5.t12	word	will	G907	Act1:5.10		

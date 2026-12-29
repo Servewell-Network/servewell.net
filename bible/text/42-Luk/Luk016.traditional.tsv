@@ -44,7 +44,7 @@ Luk16:2	Luk16:2.t20	word	your	G4771	Luk16:2.16
 Luk16:2	Luk16:2.t21	word	management,	G3622	Luk16:2.15		
 Luk16:2	Luk16:2.t22	word	for	G1063	Luk16:2.18		
 Luk16:2	Luk16:2.t23	word	you	G1410	Luk16:2.19		
-Luk16:2	Luk16:2.t24	word	cannot	G1410	Luk16:2.19		
+Luk16:2	Luk16:2.t24	word	cannot	G1410	Luk16:2.19	Luk16:2.19+Luk16:2.17	
 Luk16:2	Luk16:2.t25	word	be	G3621	Luk16:2.21		
 Luk16:2	Luk16:2.t26	word	manager	G3621	Luk16:2.21		
 Luk16:2	Luk16:2.t27	word	any	G2089	Luk16:2.20		
@@ -72,7 +72,7 @@ Luk16:3	Luk16:3.t19	word	[position]?	G3622	None
 Luk16:3	Luk16:3.t20	word	I	G2480	Luk16:3.20		
 Luk16:3	Luk16:3.t21	word	am	G2480	Luk16:3.20		
 Luk16:3	Luk16:3.t22	word	too	G2480	Luk16:3.20		
-Luk16:3	Luk16:3.t23	word	weak	G2480	Luk16:3.20		
+Luk16:3	Luk16:3.t23	word	weak	G2480	Luk16:3.20	Luk16:3.20+Luk16:3.19	
 Luk16:3	Luk16:3.t24	word	to	G4626	Luk16:3.21		
 Luk16:3	Luk16:3.t25	word	dig	G4626	Luk16:3.18		
 Luk16:3	Luk16:3.t26	word	[and]	G153	None		
@@ -325,7 +325,7 @@ Luk16:13	Luk16:13.t27	word	despise	G2706	Luk16:13.22
 Luk16:13	Luk16:13.t28	word	the	G3588	Luk16:13.20		
 Luk16:13	Luk16:13.t29	word	other.	G2087	Luk16:13.21		
 Luk16:13	Luk16:13.t30	word	You	G1410	Luk16:13.24		
-Luk16:13	Luk16:13.t31	word	cannot	G1410	Luk16:13.24		
+Luk16:13	Luk16:13.t31	word	cannot	G1410	Luk16:13.24	Luk16:13.24+Luk16:13.23	
 Luk16:13	Luk16:13.t32	word	serve	G1398	Luk16:13.26		
 Luk16:13	Luk16:13.t33	word	[both]	G2316	None		
 Luk16:13	Luk16:13.t34	word	God	G2316	Luk16:13.25		
@@ -646,7 +646,7 @@ Luk16:26	Luk16:26.t17	word	[even]	G3704	None
 Luk16:26	Luk16:26.t18	word	those	G3588	Luk16:26.13		
 Luk16:26	Luk16:26.t19	word	who	G3588	Luk16:26.13		
 Luk16:26	Luk16:26.t20	word	wish	G2309	Luk16:26.14		
-Luk16:26	Luk16:26.t21	word	cannot	G1410	Luk16:26.20		
+Luk16:26	Luk16:26.t21	word	cannot	G1410	Luk16:26.20	Luk16:26.20+Luk16:26.19	
 Luk16:26	Luk16:26.t22	word	cross	G1224	Luk16:26.15		
 Luk16:26	Luk16:26.t23	word	from	G1759	Luk16:26.16		
 Luk16:26	Luk16:26.t24	word	here	G1759	Luk16:26.16		

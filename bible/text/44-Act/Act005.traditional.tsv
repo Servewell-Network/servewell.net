@@ -104,7 +104,7 @@ Act5:4	Act5:4.t30	word	your	G4771	Act5:4.18
 Act5:4	Act5:4.t31	word	heart?	G2588	Act5:4.17		
 Act5:4	Act5:4.t32	word	You	G5574	Act5:4.23		
 Act5:4	Act5:4.t33	word	have	G5574	Act5:4.23		
-Act5:4	Act5:4.t34	word	not	G5574	Act5:4.23		
+Act5:4	Act5:4.t34	word	not	G3756	Act5:4.22		
 Act5:4	Act5:4.t35	word	lied	G5574	Act5:4.23		
 Act5:4	Act5:4.t36	word	to	G444	Act5:4.24		
 Act5:4	Act5:4.t37	word	men,	G444	Act5:4.24		
@@ -612,7 +612,7 @@ Act5:26	Act5:26.t16	word	not	G3756	Act5:26.10
 Act5:26	Act5:26.t17	word	by	G3326	Act5:26.11		
 Act5:26	Act5:26.t18	word	force,	G970	Act5:26.12		
 Act5:26	Act5:26.t19	word	for	G1063	Act5:26.14		
-Act5:26	Act5:26.t20	word	fear	G5399	Act5:26.13		
+Act5:26	Act5:26.t20	word	fear	G5399	Act5:26.13	Act5:26.13+Act5:26.18	
 Act5:26	Act5:26.t21	word	the	G3588	Act5:26.15		
 Act5:26	Act5:26.t22	word	people	G2992	Act5:26.16		
 Act5:26	Act5:26.t23	word	would	G3034	Act5:26.19		
@@ -917,7 +917,7 @@ Act5:39	Act5:39.t12	word	to	G2647	Act5:39.08
 Act5:39	Act5:39.t13	word	stop	G2647	Act5:39.08		
 Act5:39	Act5:39.t14	word	them.	G846	Act5:39.09		
 Act5:39	Act5:39.t15	word	You	G2147	Act5:39.13		
-Act5:39	Act5:39.t16	word	may	G2147	Act5:39.13		
+Act5:39	Act5:39.t16	word	may	G2147	Act5:39.13	Act5:39.13+Act5:39.10	
 Act5:39	Act5:39.t17	word	even	G2147	Act5:39.13		
 Act5:39	Act5:39.t18	word	find	G2147	Act5:39.13		
 Act5:39	Act5:39.t19	word	yourselves	G2147	Act5:39.13		

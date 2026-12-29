@@ -332,7 +332,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co8:15	2Co8:15.t8	word	[gathered]	G3588	None		
 2Co8:15	2Co8:15.t9	word	much	G4183	2Co8:15.05		
 2Co8:15	2Co8:15.t10	word	had	G4121	2Co8:15.07		
-2Co8:15	2Co8:15.t11	word	no	G4121	2Co8:15.07		
+2Co8:15	2Co8:15.t11	word	no	G3756	2Co8:15.06		
 2Co8:15	2Co8:15.t12	word	excess,	G4121	2Co8:15.07		
 2Co8:15	2Co8:15.t13	Paragraph Start					
 2Co8:15	2Co8:15.t14	word	and	G2532	2Co8:15.08		
@@ -341,7 +341,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co8:15	2Co8:15.t17	word	[gathered]	G3588	None		
 2Co8:15	2Co8:15.t18	word	little	G3641	2Co8:15.11		
 2Co8:15	2Co8:15.t19	word	had	G1641	2Co8:15.13		
-2Co8:15	2Co8:15.t20	word	no	G1641	2Co8:15.13		
+2Co8:15	2Co8:15.t20	word	no	G3756	2Co8:15.12		
 2Co8:15	2Co8:15.t21	word	shortfall.”	G1641	2Co8:15.13		
 2Co8:15	2Co8:15.t22	Footnotes	Exodus 16:18				
 2Co8:16	2Co8:16.t1	Heading	Titus Commended				
@@ -407,7 +407,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co8:18	2Co8:18.t20	word	in	G1722	2Co8:18.10		
 2Co8:18	2Co8:18.t21	word	the	G3588	2Co8:18.11		
 2Co8:18	2Co8:18.t22	word	gospel.	G2098	2Co8:18.12		
-2Co8:19	2Co8:19.t1	word	More	G2532	2Co8:19.05		
+2Co8:19	2Co8:19.t1	word	More	G2532	2Co8:19.05	2Co8:19.05+2Co8:19.01	
 2Co8:19	2Co8:19.t2	word	than	G2532	2Co8:19.05		
 2Co8:19	2Co8:19.t3	word	that,	G2532	2Co8:19.05		
 2Co8:19	2Co8:19.t4	word	[this	G5500	None		
@@ -443,7 +443,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co8:20	2Co8:20.t2	word	We	G4724	2Co8:20.01		
 2Co8:20	2Co8:20.t3	word	[want	G4724	None		
 2Co8:20	2Co8:20.t4	word	to]	G4724	None		
-2Co8:20	2Co8:20.t5	word	avoid	G4724	2Co8:20.01		
+2Co8:20	2Co8:20.t5	word	avoid	G4724	2Co8:20.01	2Co8:20.01+2Co8:20.03	
 2Co8:20	2Co8:20.t6	word	any	G5100	2Co8:20.04		
 2Co8:20	2Co8:20.t7	word	criticism	G3469	2Co8:20.06		
 2Co8:20	2Co8:20.t8	word	of	G1722	2Co8:20.07		

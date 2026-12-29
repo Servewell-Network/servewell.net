@@ -44,7 +44,7 @@ Mat12:2	Mat12:2.t13	word	are	G4160	Mat12:2.11
 Mat12:2	Mat12:2.t14	word	doing	G4160	Mat12:2.11		
 Mat12:2	Mat12:2.t15	word	what	G3739	Mat12:2.12		
 Mat12:2	Mat12:2.t16	word	is	G1832	Mat12:2.14		
-Mat12:2	Mat12:2.t17	word	unlawful	G1832	Mat12:2.14		
+Mat12:2	Mat12:2.t17	word	unlawful	G1832	Mat12:2.14	Mat12:2.14+Mat12:2.13	
 Mat12:2	Mat12:2.t18	word	on	G1722	Mat12:2.16		
 Mat12:2	Mat12:2.t19	word	[the]	G4521	None		
 Mat12:2	Mat12:2.t20	word	Sabbath.”	G4521	Mat12:2.17		
@@ -90,7 +90,7 @@ Mat12:4	Mat12:4.t21	word	for	G846	Mat12:4.18
 Mat12:4	Mat12:4.t22	word	[them]	G846	None		
 Mat12:4	Mat12:4.t23	word	to	G5315	Mat12:4.19		
 Mat12:4	Mat12:4.t24	word	eat,	G5315	Mat12:4.19		
-Mat12:4	Mat12:4.t25	word	but	G1487	Mat12:4.24		
+Mat12:4	Mat12:4.t25	word	but	G1487	Mat12:4.24	Mat12:4.24+Mat12:4.25	
 Mat12:4	Mat12:4.t26	word	only	G3441	Mat12:4.28		
 Mat12:4	Mat12:4.t27	word	for	G3588	Mat12:4.26		
 Mat12:4	Mat12:4.t28	word	the	G3588	Mat12:4.26		
@@ -98,7 +98,7 @@ Mat12:4	Mat12:4.t29	word	priests.	G2409	Mat12:4.27
 Mat12:4	Mat12:4.t30	End Text	</span>				
 Mat12:5	Mat12:5.t1	Paragraph Start					
 Mat12:5	Mat12:5.t2	word	Or	G2228	Mat12:5.01		
-Mat12:5	Mat12:5.t3	word	haven’t	G314	Mat12:5.03		
+Mat12:5	Mat12:5.t3	word	haven’t	G314	Mat12:5.03	Mat12:5.03+Mat12:5.02	
 Mat12:5	Mat12:5.t4	word	you	G314	Mat12:5.03		
 Mat12:5	Mat12:5.t5	word	read	G314	Mat12:5.03		
 Mat12:5	Mat12:5.t6	word	in	G1722	Mat12:5.04		
@@ -470,7 +470,7 @@ Mat12:24	Mat12:24.t6	word	heard	G191	Mat12:24.04
 Mat12:24	Mat12:24.t7	word	this,	G191	Mat12:24.04		
 Mat12:24	Mat12:24.t8	word	they	G2036	Mat12:24.05		
 Mat12:24	Mat12:24.t9	word	said,	G2036	Mat12:24.05		
-Mat12:24	Mat12:24.t10	word	“Only	G1487	Mat12:24.11		
+Mat12:24	Mat12:24.t10	word	“Only	G1487	Mat12:24.11	Mat12:24.11+Mat12:24.12+Mat12:24.07	
 Mat12:24	Mat12:24.t11	word	by	G1722	Mat12:24.13		
 Mat12:24	Mat12:24.t12	word	Beelzebul,	G954	Mat12:24.15		
 Mat12:24	Mat12:24.t13	Footnotes	WH <i>Beezeboul</i>; Vulgate <i>Beelzebub</i>; also in verse 27				
@@ -588,7 +588,7 @@ Mat12:29	Mat12:29.t12	word	and	G2532	Mat12:29.11
 Mat12:29	Mat12:29.t13	word	steal	G726	Mat12:29.15		
 Mat12:29	Mat12:29.t14	word	his	G846	Mat12:29.14		
 Mat12:29	Mat12:29.t15	word	possessions,	G4632	Mat12:29.13		
-Mat12:29	Mat12:29.t16	word	unless	G1437	Mat12:29.16		
+Mat12:29	Mat12:29.t16	word	unless	G1437	Mat12:29.16	Mat12:29.16+Mat12:29.17	
 Mat12:29	Mat12:29.t17	word	{he}	G4412	None		
 Mat12:29	Mat12:29.t18	word	first	G4412	Mat12:29.18		
 Mat12:29	Mat12:29.t19	word	ties	G1210	Mat12:29.19		

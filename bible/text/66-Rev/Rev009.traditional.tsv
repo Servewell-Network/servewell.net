@@ -107,7 +107,7 @@ Rev9:4	Rev9:4.t13	word	any	G3956	Rev9:4.12
 Rev9:4	Rev9:4.t14	word	plant	G5515	Rev9:4.13		
 Rev9:4	Rev9:4.t15	word	[or]	G3761	None		
 Rev9:4	Rev9:4.t16	word	tree,	G1186	Rev9:4.16		
-Rev9:4	Rev9:4.t17	word	but	G1487	Rev9:4.17		
+Rev9:4	Rev9:4.t17	word	but	G1487	Rev9:4.17	Rev9:4.17+Rev9:4.18	
 Rev9:4	Rev9:4.t18	word	only	G1487	Rev9:4.17		
 Rev9:4	Rev9:4.t19	word	those	G3588	Rev9:4.19		
 Rev9:4	Rev9:4.t20	word	who	G3748	Rev9:4.22		
@@ -157,7 +157,7 @@ Rev9:6	Rev9:6.t6	word	seek	G2212	Rev9:6.06
 Rev9:6	Rev9:6.t7	word	death	G2288	Rev9:6.10		
 Rev9:6	Rev9:6.t8	word	and	G2532	Rev9:6.11		
 Rev9:6	Rev9:6.t9	word	will	G2147	Rev9:6.14		
-Rev9:6	Rev9:6.t10	word	not	G2147	Rev9:6.14		
+Rev9:6	Rev9:6.t10	word	not	G3361	Rev9:6.13	Rev9:6.13+Rev9:6.12	
 Rev9:6	Rev9:6.t11	word	find	G2147	Rev9:6.14		
 Rev9:6	Rev9:6.t12	word	it;	G846	Rev9:6.15		
 Rev9:6	Rev9:6.t13	word	they	G1937	Rev9:6.17		
@@ -475,7 +475,7 @@ Rev9:20	Rev9:20.t5	word	of	G3588	Rev9:20.04
 Rev9:20	Rev9:20.t6	word	mankind	G444	Rev9:20.05		
 Rev9:20	Rev9:20.t7	word	who	G3739	Rev9:20.06		
 Rev9:20	Rev9:20.t8	word	were	G615	Rev9:20.08		
-Rev9:20	Rev9:20.t9	word	not	G615	Rev9:20.08		
+Rev9:20	Rev9:20.t9	word	not	G3756	Rev9:20.07		
 Rev9:20	Rev9:20.t10	word	killed	G615	Rev9:20.08		
 Rev9:20	Rev9:20.t11	word	by	G1722	Rev9:20.09		
 Rev9:20	Rev9:20.t12	word	these	G3778	Rev9:20.12		
@@ -492,7 +492,7 @@ Rev9:20	Rev9:20.t22	word	their	G846	Rev9:20.20
 Rev9:20	Rev9:20.t23	word	hands.	G5495	Rev9:20.19		
 Rev9:20	Rev9:20.t24	word	They	G4352	Rev9:20.23		
 Rev9:20	Rev9:20.t25	word	did	G4352	Rev9:20.23		
-Rev9:20	Rev9:20.t26	word	not	G4352	Rev9:20.23		
+Rev9:20	Rev9:20.t26	word	not	G3361	Rev9:20.22		
 Rev9:20	Rev9:20.t27	word	stop	G4352	Rev9:20.23		
 Rev9:20	Rev9:20.t28	word	worshiping	G4352	Rev9:20.23		
 Rev9:20	Rev9:20.t29	word	demons	G1140	Rev9:20.25		

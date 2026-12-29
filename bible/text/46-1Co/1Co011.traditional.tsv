@@ -325,7 +325,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co11:17	1Co11:17.t7	word	instructions	G3853	1Co11:17.03		
 1Co11:17	1Co11:17.t8	word	I	G1867	1Co11:17.05		
 1Co11:17	1Co11:17.t9	word	have	G1867	1Co11:17.05		
-1Co11:17	1Co11:17.t10	word	no	G1867	1Co11:17.05		
+1Co11:17	1Co11:17.t10	word	no	G3756	1Co11:17.04		
 1Co11:17	1Co11:17.t11	word	praise	G1867	1Co11:17.05		
 1Co11:17	1Co11:17.t12	word	to	G1867	1Co11:17.05		
 1Co11:17	1Co11:17.t13	word	offer,	G1867	1Co11:17.05		
@@ -412,7 +412,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co11:21	1Co11:21.t19	word	[another]	G3739	None		
 1Co11:21	1Co11:21.t20	word	gets	G3184	1Co11:21.16		
 1Co11:21	1Co11:21.t21	word	drunk.	G3184	1Co11:21.16		
-1Co11:22	1Co11:22.t1	word	Don’t	G1063	1Co11:22.02		
+1Co11:22	1Co11:22.t1	word	Don’t	G1063	1Co11:22.02	1Co11:22.02+1Co11:22.04	
 1Co11:22	1Co11:22.t2	word	you	G2192	1Co11:22.26		
 1Co11:22	1Co11:22.t3	word	have	G2192	1Co11:22.05		
 1Co11:22	1Co11:22.t4	word	[your	G3361	None		

@@ -157,7 +157,7 @@ Jhn9:8	Jhn9:8.t13	word	begging	G4319	Jhn9:8.20
 Jhn9:8	Jhn9:8.t14	word	began	G2036	Jhn9:8.12		
 Jhn9:8	Jhn9:8.t15	word	to	G2036	Jhn9:8.12		
 Jhn9:8	Jhn9:8.t16	word	ask,	G2036	Jhn9:8.12		
-Jhn9:8	Jhn9:8.t17	word	“Isn’t	G1510	Jhn9:8.12		
+Jhn9:8	Jhn9:8.t17	word	“Isn’t	G1510	Jhn9:8.12	Jhn9:8.12+Jhn9:8.14	
 Jhn9:8	Jhn9:8.t18	word	this	G3778	Jhn9:8.15		
 Jhn9:8	Jhn9:8.t19	word	the	G3588	Jhn9:8.17		
 Jhn9:8	Jhn9:8.t20	word	[man	G3588	None		
@@ -456,7 +456,7 @@ Jhn9:21	Jhn9:21.t10	word	his	G846	Jhn9:21.10
 Jhn9:21	Jhn9:21.t11	word	eyes,	G3788	Jhn9:21.12		
 Jhn9:21	Jhn9:21.t12	word	we	G1473	Jhn9:21.13		
 Jhn9:21	Jhn9:21.t13	word	{do}	G3756	None		
-Jhn9:21	Jhn9:21.t14	word	not	G3756	Jhn9:21.14		
+Jhn9:21	Jhn9:21.t14	word	not	G3756	Jhn9:21.14	Jhn9:21.14+Jhn9:21.05	
 Jhn9:21	Jhn9:21.t15	word	know.	G1492	Jhn9:21.15		
 Jhn9:21	Jhn9:21.t16	word	Ask	G2065	Jhn9:21.17		
 Jhn9:21	Jhn9:21.t17	word	him.	G846	Jhn9:21.16		
@@ -592,7 +592,7 @@ Jhn9:27	Jhn9:27.t7	word	you,	G4771	Jhn9:27.04
 Jhn9:27	Jhn9:27.t8	word	and	G2532	Jhn9:27.06		
 Jhn9:27	Jhn9:27.t9	word	you	G191	Jhn9:27.08		
 Jhn9:27	Jhn9:27.t10	word	did	G191	Jhn9:27.08		
-Jhn9:27	Jhn9:27.t11	word	not	G191	Jhn9:27.08		
+Jhn9:27	Jhn9:27.t11	word	not	G3756	Jhn9:27.07		
 Jhn9:27	Jhn9:27.t12	word	listen.	G191	Jhn9:27.08		
 Jhn9:27	Jhn9:27.t13	word	Why	G5101	Jhn9:27.09		
 Jhn9:27	Jhn9:27.t14	word	do	G2309	Jhn9:27.11		
@@ -704,7 +704,7 @@ Jhn9:32	Jhn9:32.t11	word	a	G1080			Jhn9:32.02
 Jhn9:32	Jhn9:32.t12	word	man	G1080	Jhn9:32.11		
 Jhn9:32	Jhn9:32.t13	word	born	G1080	Jhn9:32.11		
 Jhn9:32	Jhn9:32.t14	word	blind.	G5185	Jhn9:32.10		
-Jhn9:33	Jhn9:33.t1	word	If	G1487	Jhn9:33.01		
+Jhn9:33	Jhn9:33.t1	word	If	G1487	Jhn9:33.01	Jhn9:33.01+Jhn9:33.02	
 Jhn9:33	Jhn9:33.t2	word	this	G3778	Jhn9:33.04		
 Jhn9:33	Jhn9:33.t3	word	[man]	G3778	None		
 Jhn9:33	Jhn9:33.t4	word	were	G1510	Jhn9:33.03		
@@ -825,7 +825,7 @@ Jhn9:39	Jhn9:39.t13	word	world,	G2889	Jhn9:39.10
 Jhn9:39	Jhn9:39.t14	word	so	G2443	Jhn9:39.13		
 Jhn9:39	Jhn9:39.t15	word	that	G2443	Jhn9:39.13		
 Jhn9:39	Jhn9:39.t16	word	the	G991			Jhn9:39.03+Jhn9:39.09+Jhn9:39.14+Jhn9:39.19
-Jhn9:39	Jhn9:39.t17	word	blind	G991	Jhn9:39.16		
+Jhn9:39	Jhn9:39.t17	word	blind	G991	Jhn9:39.16	Jhn9:39.16+Jhn9:39.15	
 Jhn9:39	Jhn9:39.t18	word	may	G991	Jhn9:39.17		
 Jhn9:39	Jhn9:39.t19	word	see	G991	Jhn9:39.17		
 Jhn9:39	Jhn9:39.t20	word	and	G2532	Jhn9:39.18		

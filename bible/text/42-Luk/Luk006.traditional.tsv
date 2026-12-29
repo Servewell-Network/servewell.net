@@ -41,7 +41,7 @@ Luk6:2	Luk6:2.t9	word	you	G4160	Luk6:2.08
 Luk6:2	Luk6:2.t10	word	doing	G4160	Luk6:2.08		
 Luk6:2	Luk6:2.t11	word	what	G3739	Luk6:2.09		
 Luk6:2	Luk6:2.t12	word	is	G1832	Luk6:2.11		
-Luk6:2	Luk6:2.t13	word	unlawful	G1832	Luk6:2.11		
+Luk6:2	Luk6:2.t13	word	unlawful	G1832	Luk6:2.11	Luk6:2.11+Luk6:2.10	
 Luk6:2	Luk6:2.t14	word	[on]	G3588	None		
 Luk6:2	Luk6:2.t15	word	the	G3588	Luk6:2.14		
 Luk6:2	Luk6:2.t16	word	Sabbath?”	G4521	Luk6:2.15		
@@ -85,7 +85,7 @@ Luk6:4	Luk6:4.t19	word	ate	G5315	Luk6:4.15
 Luk6:4	Luk6:4.t20	word	what	G3739	Luk6:4.22		
 Luk6:4	Luk6:4.t21	word	is	G1832	Luk6:4.24		
 Luk6:4	Luk6:4.t22	word	lawful	G1832	Luk6:4.24		
-Luk6:4	Luk6:4.t23	word	only	G1487	Luk6:4.26		
+Luk6:4	Luk6:4.t23	word	only	G1487	Luk6:4.26	Luk6:4.26+Luk6:4.23+Luk6:4.27	
 Luk6:4	Luk6:4.t24	word	for	G1487	Luk6:4.26		
 Luk6:4	Luk6:4.t25	word	the	G3588	Luk6:4.29		
 Luk6:4	Luk6:4.t26	word	priests	G2409	Luk6:4.30		
@@ -817,7 +817,7 @@ Luk6:37	Luk6:37.t6	word	judge,	G2919	Luk6:37.03
 Luk6:37	Luk6:37.t7	word	and	G2532	Luk6:37.04		
 Luk6:37	Luk6:37.t8	word	you	G2919	Luk6:37.07		
 Luk6:37	Luk6:37.t9	word	will	G2919	Luk6:37.07		
-Luk6:37	Luk6:37.t10	word	not	G2919	Luk6:37.07		
+Luk6:37	Luk6:37.t10	word	not	G3361	Luk6:37.06	Luk6:37.06+Luk6:37.05	
 Luk6:37	Luk6:37.t11	word	be	G2919	Luk6:37.07		
 Luk6:37	Luk6:37.t12	word	judged.	G2919	Luk6:37.07		
 Luk6:37	Luk6:37.t13	word	{Do}	G3361	None		
@@ -826,7 +826,7 @@ Luk6:37	Luk6:37.t15	word	condemn,	G2613	Luk6:37.10
 Luk6:37	Luk6:37.t16	word	and	G2532	Luk6:37.11		
 Luk6:37	Luk6:37.t17	word	you	G2613	Luk6:37.14		
 Luk6:37	Luk6:37.t18	word	will	G2613	Luk6:37.14		
-Luk6:37	Luk6:37.t19	word	not	G2613	Luk6:37.14		
+Luk6:37	Luk6:37.t19	word	not	G3361	Luk6:37.13	Luk6:37.13+Luk6:37.12	
 Luk6:37	Luk6:37.t20	word	be	G2613	Luk6:37.14		
 Luk6:37	Luk6:37.t21	word	condemned.	G2613	Luk6:37.14		
 Luk6:37	Luk6:37.t22	word	Forgive,	G630	Luk6:37.15		
@@ -955,7 +955,7 @@ Luk6:42	Luk6:42.t15	word	eye,’	G3788	Luk6:42.16
 Luk6:42	Luk6:42.t16	word	[while]	G846	None		
 Luk6:42	Luk6:42.t17	word	you	G846	Luk6:42.17		
 Luk6:42	Luk6:42.t18	word	yourself	G846	Luk6:42.18		
-Luk6:42	Luk6:42.t19	word	fail	G991	Luk6:42.26		
+Luk6:42	Luk6:42.t19	word	fail	G991	Luk6:42.26	Luk6:42.26+Luk6:42.25	
 Luk6:42	Luk6:42.t20	word	to	G991	Luk6:42.26		
 Luk6:42	Luk6:42.t21	word	see	G991	Luk6:42.26		
 Luk6:42	Luk6:42.t22	word	[the]	G1385	None		

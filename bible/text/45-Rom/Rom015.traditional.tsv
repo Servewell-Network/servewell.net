@@ -387,7 +387,7 @@ Rom15:17	Rom15:17.t11	word	to	G4314	Rom15:17.09
 Rom15:17	Rom15:17.t12	word	God.	G2316	Rom15:17.11		
 Rom15:18	Rom15:18.t1	word	I	G5111	Rom15:18.03		
 Rom15:18	Rom15:18.t2	word	will	G5111	Rom15:18.03		
-Rom15:18	Rom15:18.t3	word	not	G5111	Rom15:18.03		
+Rom15:18	Rom15:18.t3	word	not	G3756	Rom15:18.01		
 Rom15:18	Rom15:18.t4	word	presume	G5111	Rom15:18.03		
 Rom15:18	Rom15:18.t5	word	to	G2980	Rom15:18.05		
 Rom15:18	Rom15:18.t6	word	speak	G2980	Rom15:18.05		
@@ -458,13 +458,13 @@ Rom15:20	Rom15:20.t11	word	gospel	G2097	Rom15:20.04
 Rom15:20	Rom15:20.t12	word	where	G3699	Rom15:20.06		
 Rom15:20	Rom15:20.t13	word	Christ	G5547	Rom15:20.08		
 Rom15:20	Rom15:20.t14	word	was	G3687	Rom15:20.07		
-Rom15:20	Rom15:20.t15	word	not	G3687	Rom15:20.07		
+Rom15:20	Rom15:20.t15	word	not	G3756	Rom15:20.05		
 Rom15:20	Rom15:20.t16	word	known,	G3687	Rom15:20.07		
 Rom15:20	Rom15:20.t17	word	so	G2443	Rom15:20.09		
 Rom15:20	Rom15:20.t18	word	that	G2443	Rom15:20.09		
 Rom15:20	Rom15:20.t19	word	I	G3618	Rom15:20.14		
 Rom15:20	Rom15:20.t20	word	would	G3618	Rom15:20.14		
-Rom15:20	Rom15:20.t21	word	not	G3618	Rom15:20.14		
+Rom15:20	Rom15:20.t21	word	not	G3361	Rom15:20.10		
 Rom15:20	Rom15:20.t22	word	be	G3618	Rom15:20.14		
 Rom15:20	Rom15:20.t23	word	building	G3618	Rom15:20.14		
 Rom15:20	Rom15:20.t24	word	on	G1909	Rom15:20.11		
@@ -480,7 +480,7 @@ Rom15:21	Rom15:21.t6	Paragraph Start
 Rom15:21	Rom15:21.t7	word	“Those	G3739	Rom15:21.11		
 Rom15:21	Rom15:21.t8	word	who	G3739	Rom15:21.11		
 Rom15:21	Rom15:21.t9	word	were	G312	Rom15:21.06		
-Rom15:21	Rom15:21.t10	word	not	G312	Rom15:21.06		
+Rom15:21	Rom15:21.t10	word	not	G3756	Rom15:21.05		
 Rom15:21	Rom15:21.t11	word	told	G312	Rom15:21.06		
 Rom15:21	Rom15:21.t12	word	about	G4012	Rom15:21.07		
 Rom15:21	Rom15:21.t13	word	Him	G846	Rom15:21.08		
@@ -491,7 +491,7 @@ Rom15:21	Rom15:21.t17	word	and	G2532	Rom15:21.10
 Rom15:21	Rom15:21.t18	word	those	G3739	Rom15:21.11		
 Rom15:21	Rom15:21.t19	word	who	G3739	Rom15:21.11		
 Rom15:21	Rom15:21.t20	word	have	G191	Rom15:21.13		
-Rom15:21	Rom15:21.t21	word	not	G191	Rom15:21.13		
+Rom15:21	Rom15:21.t21	word	not	G3756	Rom15:21.12		
 Rom15:21	Rom15:21.t22	word	heard	G191	Rom15:21.13		
 Rom15:21	Rom15:21.t23	word	will	G4920	Rom15:21.14		
 Rom15:21	Rom15:21.t24	word	understand.”	G4920	Rom15:21.14		

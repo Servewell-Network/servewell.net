@@ -95,7 +95,7 @@ Jhn10:4	Jhn10:4.t25	word	voice.	G5456	Jhn10:4.18
 Jhn10:5	Jhn10:5.t1	word	But	G1161	Jhn10:5.06		
 Jhn10:5	Jhn10:5.t2	word	they	G190	Jhn10:5.05		
 Jhn10:5	Jhn10:5.t3	word	will	G190	Jhn10:5.05		
-Jhn10:5	Jhn10:5.t4	word	never	G190	Jhn10:5.05		
+Jhn10:5	Jhn10:5.t4	word	never	G3361	Jhn10:5.04	Jhn10:5.04+Jhn10:5.03	
 Jhn10:5	Jhn10:5.t5	word	follow	G190	Jhn10:5.05		
 Jhn10:5	Jhn10:5.t6	word	a	G245			Jhn10:5.13+Jhn10:5.15
 Jhn10:5	Jhn10:5.t7	word	stranger;	G245	Jhn10:5.01		
@@ -194,7 +194,7 @@ Jhn10:9	Jhn10:9.t23	word	pasture.	G3542	Jhn10:9.16
 Jhn10:10	Jhn10:10.t1	word	The	G3588	Jhn10:10.01		
 Jhn10:10	Jhn10:10.t2	word	thief	G2812	Jhn10:10.02		
 Jhn10:10	Jhn10:10.t3	word	comes	G2064	Jhn10:10.04		
-Jhn10:10	Jhn10:10.t4	word	only	G1487	Jhn10:10.05		
+Jhn10:10	Jhn10:10.t4	word	only	G1487	Jhn10:10.05	Jhn10:10.05+Jhn10:10.03+Jhn10:10.06	
 Jhn10:10	Jhn10:10.t5	word	to	G2443	Jhn10:10.07		
 Jhn10:10	Jhn10:10.t6	word	steal	G2813	Jhn10:10.08		
 Jhn10:10	Jhn10:10.t7	word	and	G2532	Jhn10:10.09		
@@ -237,7 +237,7 @@ Jhn10:12	Jhn10:12.t1	word	The	G3588	Jhn10:12.01
 Jhn10:12	Jhn10:12.t2	word	hired	G3411	Jhn10:12.02		
 Jhn10:12	Jhn10:12.t3	word	hand	G3411	Jhn10:12.02		
 Jhn10:12	Jhn10:12.t4	word	is	G1510	Jhn10:12.06		
-Jhn10:12	Jhn10:12.t5	word	not	G3756	Jhn10:12.09		
+Jhn10:12	Jhn10:12.t5	word	not	G3756	Jhn10:12.05		
 Jhn10:12	Jhn10:12.t6	word	[the]	G4166	None		
 Jhn10:12	Jhn10:12.t7	word	shepherd,	G4166	Jhn10:12.07		
 Jhn10:12	Jhn10:12.t8	word	[and]	G3588	None		
@@ -282,7 +282,7 @@ Jhn10:13	Jhn10:13.t9	word	hired	G3411	Jhn10:13.06
 Jhn10:13	Jhn10:13.t10	word	servant	G3411	Jhn10:13.06		
 Jhn10:13	Jhn10:13.t11	word	and	G2532	Jhn10:13.08		
 Jhn10:13	Jhn10:13.t12	word	is	G3199	Jhn10:13.10		
-Jhn10:13	Jhn10:13.t13	word	unconcerned	G3199	Jhn10:13.10		
+Jhn10:13	Jhn10:13.t13	word	unconcerned	G3199	Jhn10:13.10	Jhn10:13.10+Jhn10:13.09	
 Jhn10:13	Jhn10:13.t14	word	for	G4012	Jhn10:13.12		
 Jhn10:13	Jhn10:13.t15	word	the	G3588	Jhn10:13.13		
 Jhn10:13	Jhn10:13.t16	word	sheep.	G4263	Jhn10:13.14		
@@ -575,7 +575,7 @@ Jhn10:28	Jhn10:28.t5	word	life,	G2222	Jhn10:28.04
 Jhn10:28	Jhn10:28.t6	word	and	G2532	Jhn10:28.06		
 Jhn10:28	Jhn10:28.t7	word	they	G622	Jhn10:28.09		
 Jhn10:28	Jhn10:28.t8	word	will	G622	Jhn10:28.09		
-Jhn10:28	Jhn10:28.t9	word	never	G622	Jhn10:28.09		
+Jhn10:28	Jhn10:28.t9	word	never	G3361	Jhn10:28.08	Jhn10:28.08+Jhn10:28.07	
 Jhn10:28	Jhn10:28.t10	word	perish.	G622	Jhn10:28.09		
 Jhn10:28	Jhn10:28.t11	word	No	G3756	Jhn10:28.14		
 Jhn10:28	Jhn10:28.t12	word	one	G5100	Jhn10:28.16		
@@ -712,7 +712,7 @@ Jhn10:35	Jhn10:35.t12	word	came—	G1096	Jhn10:35.11
 Jhn10:35	Jhn10:35.t13	word	and	G2532	Jhn10:35.12		
 Jhn10:35	Jhn10:35.t14	word	the	G3588	Jhn10:35.16		
 Jhn10:35	Jhn10:35.t15	word	Scripture	G1124	Jhn10:35.17		
-Jhn10:35	Jhn10:35.t16	word	cannot	G1410	Jhn10:35.14		
+Jhn10:35	Jhn10:35.t16	word	cannot	G1410	Jhn10:35.14	Jhn10:35.14+Jhn10:35.13	
 Jhn10:35	Jhn10:35.t17	word	be	G3089	Jhn10:35.15		
 Jhn10:35	Jhn10:35.t18	word	broken—	G3089	Jhn10:35.15		
 Jhn10:36	Jhn10:36.t1	word	[then	G3739	Jhn10:36.01		

@@ -387,7 +387,7 @@ Mat19:17	Mat19:17.t14	word	replied.	G2036	Mat19:17.03
 Mat19:17	Mat19:17.t15	Paragraph Start					
 Mat19:17	Mat19:17.t16	word	“There	G1510	Mat19:17.12		
 Mat19:17	Mat19:17.t17	word	is	G1510	Mat19:17.12		
-Mat19:17	Mat19:17.t18	word	only	G1520	Mat19:17.15		
+Mat19:17	Mat19:17.t18	word	only	G1520	Mat19:17.15	Mat19:17.15+Mat19:17.16	
 Mat19:17	Mat19:17.t19	word	One	G1520	Mat19:17.17		
 Mat19:17	Mat19:17.t20	word	who	G3588	Mat19:17.09		
 Mat19:17	Mat19:17.t21	word	is	G3588	Mat19:17.09		
@@ -413,17 +413,17 @@ Mat19:18	Mat19:18.t8	word	Jesus	G2424	Mat19:18.06
 Mat19:18	Mat19:18.t9	word	answered,	G2036	Mat19:18.07		
 Mat19:18	Mat19:18.t10	Paragraph Start					
 Mat19:18	Mat19:18.t11	word	“‘Do	G5407	Mat19:18.10		
-Mat19:18	Mat19:18.t12	word	not	G5407	Mat19:18.10		
+Mat19:18	Mat19:18.t12	word	not	G3756	Mat19:18.09		
 Mat19:18	Mat19:18.t13	word	murder,	G5407	Mat19:18.10		
 Mat19:18	Mat19:18.t14	word	do	G3431	Mat19:18.12		
-Mat19:18	Mat19:18.t15	word	not	G3431	Mat19:18.12		
+Mat19:18	Mat19:18.t15	word	not	G3756	Mat19:18.11		
 Mat19:18	Mat19:18.t16	word	commit	G3431	Mat19:18.12		
 Mat19:18	Mat19:18.t17	word	adultery,	G3431	Mat19:18.12		
 Mat19:18	Mat19:18.t18	word	do	G2813	Mat19:18.14		
-Mat19:18	Mat19:18.t19	word	not	G2813	Mat19:18.14		
+Mat19:18	Mat19:18.t19	word	not	G3756	Mat19:18.13		
 Mat19:18	Mat19:18.t20	word	steal,	G2813	Mat19:18.14		
 Mat19:18	Mat19:18.t21	word	do	G5576	Mat19:18.16		
-Mat19:18	Mat19:18.t22	word	not	G5576	Mat19:18.16		
+Mat19:18	Mat19:18.t22	word	not	G3756	Mat19:18.15		
 Mat19:18	Mat19:18.t23	word	bear	G5576	Mat19:18.16		
 Mat19:18	Mat19:18.t24	word	false	G5576	Mat19:18.16		
 Mat19:18	Mat19:18.t25	word	witness,	G5576	Mat19:18.16		

@@ -130,7 +130,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Pe3:6	1Pe3:6.t19	word	is	G15	1Pe3:6.12		
 1Pe3:6	1Pe3:6.t20	word	right	G15	1Pe3:6.12		
 1Pe3:6	1Pe3:6.t21	word	and	G2532	1Pe3:6.13		
-1Pe3:6	1Pe3:6.t22	word	refuse	G3361	1Pe3:6.14		
+1Pe3:6	1Pe3:6.t22	word	refuse	G3361	1Pe3:6.14	1Pe3:6.14+1Pe3:6.16	
 1Pe3:6	1Pe3:6.t23	word	to	G5399	1Pe3:6.15		
 1Pe3:6	1Pe3:6.t24	word	give	G5399	1Pe3:6.15		
 1Pe3:6	1Pe3:6.t25	word	way	G5399	1Pe3:6.15		
@@ -320,7 +320,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Pe3:14	1Pe3:14.t14	word	are]	G3107	None		
 1Pe3:14	1Pe3:14.t15	word	blessed.	G3107	1Pe3:14.07		
 1Pe3:14	1Pe3:14.t16	word	“Do	G5399	1Pe3:14.13		
-1Pe3:14	1Pe3:14.t17	word	not	G5399	1Pe3:14.13		
+1Pe3:14	1Pe3:14.t17	word	not	G3361	1Pe3:14.12		
 1Pe3:14	1Pe3:14.t18	word	fear	G5399	1Pe3:14.13		
 1Pe3:14	1Pe3:14.t19	word	what	G846	1Pe3:14.11		
 1Pe3:14	1Pe3:14.t20	word	they	G5401	1Pe3:14.10		

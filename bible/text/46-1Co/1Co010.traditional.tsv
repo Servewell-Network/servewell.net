@@ -95,7 +95,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co10:6	1Co10:6.t8	word	to	G1519	1Co10:6.04		
 1Co10:6	1Co10:6.t9	word	keep	G1519	1Co10:6.06		
 1Co10:6	1Co10:6.t10	word	us	G1473	1Co10:6.10		
-1Co10:6	1Co10:6.t11	word	from	G1938	1Co10:6.11		
+1Co10:6	1Co10:6.t11	word	from	G1938	1Co10:6.11	1Co10:6.11+1Co10:6.08	
 1Co10:6	1Co10:6.t12	word	craving	G1938	1Co10:6.11		
 1Co10:6	1Co10:6.t13	word	evil	G2556	1Co10:6.12		
 1Co10:6	1Co10:6.t14	word	things	G2556	1Co10:6.12		
@@ -394,7 +394,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co10:20	1Co10:20.t14	word	And	G1161	1Co10:20.14		
 1Co10:20	1Co10:20.t15	word	I	G2309	1Co10:20.13		
 1Co10:20	1Co10:20.t16	word	do	G2309	1Co10:20.13		
-1Co10:20	1Co10:20.t17	word	not	G2309	1Co10:20.13		
+1Co10:20	1Co10:20.t17	word	not	G3756	1Co10:20.12		
 1Co10:20	1Co10:20.t18	word	want	G2309	1Co10:20.13		
 1Co10:20	1Co10:20.t19	word	you	G4771	1Co10:20.15		
 1Co10:20	1Co10:20.t20	word	to	G1096	1Co10:20.19		
@@ -403,7 +403,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co10:20	1Co10:20.t23	word	with	G1140	1Co10:20.18		
 1Co10:20	1Co10:20.t24	word	demons.	G1140	1Co10:20.18		
 1Co10:21	1Co10:21.t1	word	You	G1410	1Co10:21.02		
-1Co10:21	1Co10:21.t2	word	cannot	G1410	1Co10:21.02		
+1Co10:21	1Co10:21.t2	word	cannot	G1410	1Co10:21.02	1Co10:21.02+1Co10:21.01	
 1Co10:21	1Co10:21.t3	word	drink	G4095	1Co10:21.05		
 1Co10:21	1Co10:21.t4	word	[the]	G4221	None		
 1Co10:21	1Co10:21.t5	word	cup	G4221	1Co10:21.03		
@@ -417,7 +417,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co10:21	1Co10:21.t13	word	demons	G1140	1Co10:21.08		
 1Co10:21	1Co10:21.t14	word	[too];	G1140	None		
 1Co10:21	1Co10:21.t15	word	you	G1410	1Co10:21.10		
-1Co10:21	1Co10:21.t16	word	cannot	G1410	1Co10:21.10		
+1Co10:21	1Co10:21.t16	word	cannot	G1410	1Co10:21.10	1Co10:21.10+1Co10:21.09	
 1Co10:21	1Co10:21.t17	word	partake	G3348	1Co10:21.13		
 1Co10:21	1Co10:21.t18	word	in	G5132	1Co10:21.11		
 1Co10:21	1Co10:21.t19	word	[the]	G5132	None		

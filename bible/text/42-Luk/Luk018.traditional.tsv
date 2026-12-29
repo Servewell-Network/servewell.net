@@ -60,7 +60,7 @@ Luk18:4	Luk18:4.t2	word	For	G1909	Luk18:4.04
 Luk18:4	Luk18:4.t3	word	a	G5550			Luk18:4.14
 Luk18:4	Luk18:4.t4	word	while	G5550	Luk18:4.05		
 Luk18:4	Luk18:4.t5	word	he	G2309	Luk18:4.03		
-Luk18:4	Luk18:4.t6	word	refused,	G2309	Luk18:4.03		
+Luk18:4	Luk18:4.t6	word	refused,	G2309	Luk18:4.03	Luk18:4.03+Luk18:4.02	
 Luk18:4	Luk18:4.t7	word	but	G1161	Luk18:4.07		
 Luk18:4	Luk18:4.t8	word	later	G3326	Luk18:4.06		
 Luk18:4	Luk18:4.t9	word	he	G3778	Luk18:4.08		
@@ -87,7 +87,7 @@ Luk18:5	Luk18:5.t9	word	will	G1556	Luk18:5.10
 Luk18:5	Luk18:5.t10	word	give	G1556	Luk18:5.10		
 Luk18:5	Luk18:5.t11	word	her	G1556	Luk18:5.10		
 Luk18:5	Luk18:5.t12	word	justice.	G1556	Luk18:5.10		
-Luk18:5	Luk18:5.t13	word	Otherwise,	G2443	Luk18:5.12		
+Luk18:5	Luk18:5.t13	word	Otherwise,	G2443	Luk18:5.12	Luk18:5.12+Luk18:5.13	
 Luk18:5	Luk18:5.t14	word	she	G5299	Luk18:5.17		
 Luk18:5	Luk18:5.t15	word	will	G5299	Luk18:5.17		
 Luk18:5	Luk18:5.t16	word	wear	G5299	Luk18:5.17		
@@ -112,7 +112,7 @@ Luk18:6	Luk18:6.t12	word	the	G3588	Luk18:6.09
 Luk18:6	Luk18:6.t13	word	unjust	G93	Luk18:6.10		
 Luk18:6	Luk18:6.t14	word	judge.	G2923	Luk18:6.08		
 Luk18:7	Luk18:7.t1	word	{Will}	G3756	None		
-Luk18:7	Luk18:7.t2	word	not	G3756	Luk18:7.05		
+Luk18:7	Luk18:7.t2	word	not	G3756	Luk18:7.05	Luk18:7.05+Luk18:7.04	
 Luk18:7	Luk18:7.t3	word	God	G2316	Luk18:7.03		
 Luk18:7	Luk18:7.t4	word	bring	G4160	Luk18:7.06		
 Luk18:7	Luk18:7.t5	word	about	G4160	Luk18:7.06		
@@ -251,7 +251,7 @@ Luk18:13	Luk18:13.t6	word	stood	G2476	Luk18:13.06
 Luk18:13	Luk18:13.t7	word	at	G3113	Luk18:13.05		
 Luk18:13	Luk18:13.t8	word	a	G3113			Luk18:13.02+Luk18:13.10+Luk18:13.14+Luk18:13.19+Luk18:13.23+Luk18:13.27
 Luk18:13	Luk18:13.t9	word	distance,	G3113	Luk18:13.05		
-Luk18:13	Luk18:13.t10	word	unwilling	G2309	Luk18:13.08		
+Luk18:13	Luk18:13.t10	word	unwilling	G2309	Luk18:13.08	Luk18:13.08+Luk18:13.07	
 Luk18:13	Luk18:13.t11	word	even	G2309	Luk18:13.08		
 Luk18:13	Luk18:13.t12	word	to	G1869	Luk18:13.13		
 Luk18:13	Luk18:13.t13	word	lift	G1869	Luk18:13.12		
@@ -375,7 +375,7 @@ Luk18:17	Luk18:17.t4	word	you,	G4771	Luk18:17.03
 Luk18:17	Luk18:17.t5	word	anyone	G3739	Luk18:17.04		
 Luk18:17	Luk18:17.t6	word	who	G3739	Luk18:17.04		
 Luk18:17	Luk18:17.t7	word	does	G1209	Luk18:17.07		
-Luk18:17	Luk18:17.t8	word	not	G1209	Luk18:17.07		
+Luk18:17	Luk18:17.t8	word	not	G3361	Luk18:17.06		
 Luk18:17	Luk18:17.t9	word	receive	G1209	Luk18:17.07		
 Luk18:17	Luk18:17.t10	word	the	G3588	Luk18:17.08		
 Luk18:17	Luk18:17.t11	word	kingdom	G932	Luk18:17.09		
@@ -386,7 +386,7 @@ Luk18:17	Luk18:17.t15	word	a	G3813			Luk18:17.08+Luk18:17.10
 Luk18:17	Luk18:17.t16	word	little	G3813	Luk18:17.13		
 Luk18:17	Luk18:17.t17	word	child	G3813	Luk18:17.13		
 Luk18:17	Luk18:17.t18	word	will	G1525	Luk18:17.16		
-Luk18:17	Luk18:17.t19	word	never	G1525	Luk18:17.16		
+Luk18:17	Luk18:17.t19	word	never	G3361	Luk18:17.15	Luk18:17.15+Luk18:17.14	
 Luk18:17	Luk18:17.t20	word	enter	G1525	Luk18:17.16		
 Luk18:17	Luk18:17.t21	word	it.”	G846	Luk18:17.18		
 Luk18:17	Luk18:17.t22	End Text	</span>				
@@ -635,7 +635,7 @@ Luk18:29	Luk18:29.t29	word	kingdom	G932	Luk18:29.24
 Luk18:29	Luk18:29.t30	word	of	G2316	Luk18:29.22		
 Luk18:29	Luk18:29.t31	word	God	G2316	Luk18:29.26		
 Luk18:30	Luk18:30.t1	word	will	G618	Luk18:30.04		
-Luk18:30	Luk18:30.t2	word	fail	G618	Luk18:30.04		
+Luk18:30	Luk18:30.t2	word	fail	G618	Luk18:30.04	Luk18:30.04+Luk18:30.03	
 Luk18:30	Luk18:30.t3	word	to	G618	Luk18:30.04		
 Luk18:30	Luk18:30.t4	word	receive	G618	Luk18:30.04		
 Luk18:30	Luk18:30.t5	word	many	G4179	Luk18:30.05		
@@ -727,9 +727,9 @@ Luk18:34	Luk18:34.t2	word	But	G2532	Luk18:34.01
 Luk18:34	Luk18:34.t3	word	[the	G846	None		
 Luk18:34	Luk18:34.t4	word	disciples]	G846	None		
 Luk18:34	Luk18:34.t5	word	did	G4920	Luk18:34.05		
-Luk18:34	Luk18:34.t6	word	not	G4920	Luk18:34.05		
+Luk18:34	Luk18:34.t6	word	not	G3762	Luk18:34.03		
 Luk18:34	Luk18:34.t7	word	understand	G4920	Luk18:34.05		
-Luk18:34	Luk18:34.t8	word	any	G4920	Luk18:34.05		
+Luk18:34	Luk18:34.t8	word	any	G3762	Luk18:34.03		
 Luk18:34	Luk18:34.t9	word	of	G3778	Luk18:34.04		
 Luk18:34	Luk18:34.t10	word	these	G3778	Luk18:34.04		
 Luk18:34	Luk18:34.t11	word	things.	G3778	Luk18:34.04		
@@ -742,7 +742,7 @@ Luk18:34	Luk18:34.t17	word	them,	G846	Luk18:34.13
 Luk18:34	Luk18:34.t18	word	and	G2532	Luk18:34.14		
 Luk18:34	Luk18:34.t19	word	they	G1097	Luk18:34.16		
 Luk18:34	Luk18:34.t20	word	did	G1097	Luk18:34.16		
-Luk18:34	Luk18:34.t21	word	not	G1097	Luk18:34.16		
+Luk18:34	Luk18:34.t21	word	not	G3756	Luk18:34.15		
 Luk18:34	Luk18:34.t22	word	comprehend	G1097	Luk18:34.16		
 Luk18:34	Luk18:34.t23	word	what	G3588	Luk18:34.17		
 Luk18:34	Luk18:34.t24	word	He	G3004	Luk18:34.18		

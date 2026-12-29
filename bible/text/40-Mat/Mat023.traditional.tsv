@@ -443,7 +443,7 @@ Mat23:23	Mat23:23.t34	word	have	G1163	Mat23:23.33
 Mat23:23	Mat23:23.t35	word	practiced	G4160	Mat23:23.34		
 Mat23:23	Mat23:23.t36	word	the	G3778			Mat23:23.09+Mat23:23.12+Mat23:23.15+Mat23:23.19+Mat23:23.21+Mat23:23.23+Mat23:23.26+Mat23:23.29
 Mat23:23	Mat23:23.t37	word	latter,	G3778	Mat23:23.31		
-Mat23:23	Mat23:23.t38	word	without	G1161	Mat23:23.32		
+Mat23:23	Mat23:23.t38	word	without	G3361	Mat23:23.36		
 Mat23:23	Mat23:23.t39	word	neglecting	G863	Mat23:23.37		
 Mat23:23	Mat23:23.t40	word	the	G2548			Mat23:23.09+Mat23:23.12+Mat23:23.15+Mat23:23.19+Mat23:23.21+Mat23:23.23+Mat23:23.26+Mat23:23.29
 Mat23:23	Mat23:23.t41	word	former.	G2548	Mat23:23.35		
@@ -780,7 +780,7 @@ Mat23:37	Mat23:37.t35	word	wings,	G4420	Mat23:37.28
 Mat23:37	Mat23:37.t36	word	but	G2532	Mat23:37.29		
 Mat23:37	Mat23:37.t37	word	you	G2309	Mat23:37.31		
 Mat23:37	Mat23:37.t38	word	were	G2309	Mat23:37.31		
-Mat23:37	Mat23:37.t39	word	unwilling!	G2309	Mat23:37.31		
+Mat23:37	Mat23:37.t39	word	unwilling!	G2309	Mat23:37.31	Mat23:37.31+Mat23:37.30	
 Mat23:38	Mat23:38.t1	word	Look,	G2400	Mat23:38.01		
 Mat23:38	Mat23:38.t2	word	your	G4771	Mat23:38.06		
 Mat23:38	Mat23:38.t3	word	house	G3624	Mat23:38.05		
@@ -797,7 +797,7 @@ Mat23:39	Mat23:39.t4	word	you	G4771	Mat23:39.03
 Mat23:39	Mat23:39.t5	word	[that]	G4771	None		
 Mat23:39	Mat23:39.t6	word	you	G3708	Mat23:39.03		
 Mat23:39	Mat23:39.t7	word	will	G3708	Mat23:39.06		
-Mat23:39	Mat23:39.t8	word	not	G3708	Mat23:39.05		
+Mat23:39	Mat23:39.t8	word	not	G3708	Mat23:39.05	Mat23:39.05+Mat23:39.04	
 Mat23:39	Mat23:39.t9	word	see	G3708	Mat23:39.07		
 Mat23:39	Mat23:39.t10	word	Me	G1473	Mat23:39.06		
 Mat23:39	Mat23:39.t11	word	again	G575	Mat23:39.08		

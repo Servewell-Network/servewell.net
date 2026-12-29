@@ -73,7 +73,7 @@ Jhn15:4	Jhn15:4.t15	word	bear	G5342	Jhn15:4.13
 Jhn15:4	Jhn15:4.t16	word	fruit	G2590	Jhn15:4.12		
 Jhn15:4	Jhn15:4.t17	word	by	G1438	Jhn15:4.15		
 Jhn15:4	Jhn15:4.t18	word	itself	G1438	Jhn15:4.15		
-Jhn15:4	Jhn15:4.t19	word	unless	G1437	Jhn15:4.16		
+Jhn15:4	Jhn15:4.t19	word	unless	G1437	Jhn15:4.16	Jhn15:4.16+Jhn15:4.17	
 Jhn15:4	Jhn15:4.t20	word	it	G3306	Jhn15:4.18		
 Jhn15:4	Jhn15:4.t21	word	remains	G3306	Jhn15:4.18		
 Jhn15:4	Jhn15:4.t22	word	in	G1722	Jhn15:4.19		
@@ -84,7 +84,7 @@ Jhn15:4	Jhn15:4.t26	word	[can]	G3761	None
 Jhn15:4	Jhn15:4.t27	word	you	G4771	Jhn15:4.24		
 Jhn15:4	Jhn15:4.t28	word	[bear	G4771	None		
 Jhn15:4	Jhn15:4.t29	word	fruit]	G4771	None		
-Jhn15:4	Jhn15:4.t30	word	unless	G1437	Jhn15:4.25		
+Jhn15:4	Jhn15:4.t30	word	unless	G1437	Jhn15:4.25	Jhn15:4.25+Jhn15:4.26	
 Jhn15:4	Jhn15:4.t31	word	you	G3306	Jhn15:4.29		
 Jhn15:4	Jhn15:4.t32	word	remain	G3306	Jhn15:4.29		
 Jhn15:4	Jhn15:4.t33	word	in	G1722	Jhn15:4.27		
@@ -120,7 +120,7 @@ Jhn15:5	Jhn15:5.t28	word	Me	G1473	Jhn15:5.21
 Jhn15:5	Jhn15:5.t29	word	you	G1410	Jhn15:5.23		
 Jhn15:5	Jhn15:5.t30	word	can	G1410	Jhn15:5.23		
 Jhn15:5	Jhn15:5.t31	word	do	G4160	Jhn15:5.24		
-Jhn15:5	Jhn15:5.t32	word	nothing.	G3762	Jhn15:5.25		
+Jhn15:5	Jhn15:5.t32	word	nothing.	G3762	Jhn15:5.25	Jhn15:5.25+Jhn15:5.22	
 Jhn15:6	Jhn15:6.t1	word	If	G1437	Jhn15:6.01		
 Jhn15:6	Jhn15:6.t2	word	anyone	G5100	Jhn15:6.03		
 Jhn15:6	Jhn15:6.t3	word	{does}	G3361	None		
@@ -485,7 +485,7 @@ Jhn15:21	Jhn15:21.t21	word	Me.	G1473	Jhn15:21.16
 Jhn15:22	Jhn15:22.t1	word	If	G1487	Jhn15:22.01		
 Jhn15:22	Jhn15:22.t2	word	I	G2064	Jhn15:22.03		
 Jhn15:22	Jhn15:22.t3	word	had	G2064	Jhn15:22.03		
-Jhn15:22	Jhn15:22.t4	word	not	G2064	Jhn15:22.03		
+Jhn15:22	Jhn15:22.t4	word	not	G3361	Jhn15:22.02		
 Jhn15:22	Jhn15:22.t5	word	come	G2064	Jhn15:22.03		
 Jhn15:22	Jhn15:22.t6	word	and	G2532	Jhn15:22.04		
 Jhn15:22	Jhn15:22.t7	word	spoken	G2980	Jhn15:22.05		
@@ -493,7 +493,7 @@ Jhn15:22	Jhn15:22.t8	word	to	G846	Jhn15:22.06
 Jhn15:22	Jhn15:22.t9	word	them,	G846	Jhn15:22.06		
 Jhn15:22	Jhn15:22.t10	word	they	G2192	Jhn15:22.09		
 Jhn15:22	Jhn15:22.t11	word	would	G2192	Jhn15:22.09		
-Jhn15:22	Jhn15:22.t12	word	not	G2192	Jhn15:22.09		
+Jhn15:22	Jhn15:22.t12	word	not	G3756	Jhn15:22.08		
 Jhn15:22	Jhn15:22.t13	word	be	G2192	Jhn15:22.09		
 Jhn15:22	Jhn15:22.t14	word	guilty	G2192	Jhn15:22.09		
 Jhn15:22	Jhn15:22.t15	word	of	G2192	Jhn15:22.09		
@@ -519,7 +519,7 @@ Jhn15:23	Jhn15:23.t9	word	well.	G2532	Jhn15:23.04
 Jhn15:24	Jhn15:24.t1	word	If	G1487	Jhn15:24.01		
 Jhn15:24	Jhn15:24.t2	word	I	G4160	Jhn15:24.05		
 Jhn15:24	Jhn15:24.t3	word	had	G4160	Jhn15:24.05		
-Jhn15:24	Jhn15:24.t4	word	not	G4160	Jhn15:24.05		
+Jhn15:24	Jhn15:24.t4	word	not	G3361	Jhn15:24.04		
 Jhn15:24	Jhn15:24.t5	word	done	G4160	Jhn15:24.05		
 Jhn15:24	Jhn15:24.t6	word	among	G1722	Jhn15:24.06		
 Jhn15:24	Jhn15:24.t7	word	them	G846	Jhn15:24.07		
@@ -532,7 +532,7 @@ Jhn15:24	Jhn15:24.t13	word	else	G243	Jhn15:24.10
 Jhn15:24	Jhn15:24.t14	word	did,	G4160	Jhn15:24.11		
 Jhn15:24	Jhn15:24.t15	word	they	G2192	Jhn15:24.14		
 Jhn15:24	Jhn15:24.t16	word	would	G2192	Jhn15:24.14		
-Jhn15:24	Jhn15:24.t17	word	not	G2192	Jhn15:24.14		
+Jhn15:24	Jhn15:24.t17	word	not	G3756	Jhn15:24.13		
 Jhn15:24	Jhn15:24.t18	word	be	G2192	Jhn15:24.14		
 Jhn15:24	Jhn15:24.t19	word	guilty	G2192	Jhn15:24.14		
 Jhn15:24	Jhn15:24.t20	word	of	G2192	Jhn15:24.14		

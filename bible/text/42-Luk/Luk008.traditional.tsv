@@ -448,7 +448,7 @@ Luk8:17	Luk8:17.t4	word	nothing	G3756	Luk8:17.01
 Luk8:17	Luk8:17.t5	word	hidden	G2927	Luk8:17.04		
 Luk8:17	Luk8:17.t6	word	that	G3739	Luk8:17.05		
 Luk8:17	Luk8:17.t7	word	will	G1096	Luk8:17.08		
-Luk8:17	Luk8:17.t8	word	not	G1096	Luk8:17.08		
+Luk8:17	Luk8:17.t8	word	not	G3756	Luk8:17.06		
 Luk8:17	Luk8:17.t9	word	be	G1096	Luk8:17.08		
 Luk8:17	Luk8:17.t10	word	disclosed,	G5318	Luk8:17.07		
 Luk8:17	Luk8:17.t11	word	[and]	G3761	None		
@@ -456,7 +456,7 @@ Luk8:17	Luk8:17.t12	word	nothing	G3761	Luk8:17.01
 Luk8:17	Luk8:17.t13	word	concealed	G614	Luk8:17.10		
 Luk8:17	Luk8:17.t14	word	that	G3739	Luk8:17.11		
 Luk8:17	Luk8:17.t15	word	will	G1097	Luk8:17.08		
-Luk8:17	Luk8:17.t16	word	not	G1097	Luk8:17.13		
+Luk8:17	Luk8:17.t16	word	not	G1097	Luk8:17.13	Luk8:17.13+Luk8:17.12	
 Luk8:17	Luk8:17.t17	word	be	G1097	Luk8:17.14		
 Luk8:17	Luk8:17.t18	word	made	G1097	Luk8:17.14		
 Luk8:17	Luk8:17.t19	word	known	G1097	Luk8:17.14		
@@ -510,7 +510,7 @@ Luk8:19	Luk8:19.t12	word	Him,	G846	Luk8:19.04
 Luk8:19	Luk8:19.t13	word	but	G2532	Luk8:19.11		
 Luk8:19	Luk8:19.t14	word	they	G1410	Luk8:19.13		
 Luk8:19	Luk8:19.t15	word	were	G1410	Luk8:19.13		
-Luk8:19	Luk8:19.t16	word	unable	G1410	Luk8:19.13		
+Luk8:19	Luk8:19.t16	word	unable	G1410	Luk8:19.13	Luk8:19.13+Luk8:19.12	
 Luk8:19	Luk8:19.t17	word	to	G4940	Luk8:19.03		
 Luk8:19	Luk8:19.t18	word	reach	G4940	Luk8:19.14		
 Luk8:19	Luk8:19.t19	word	Him	G846	Luk8:19.04		
@@ -717,7 +717,7 @@ Luk8:27	Luk8:27.t18	word	time	G5550	Luk8:27.19
 Luk8:27	Luk8:27.t19	word	[this	G1746	None		
 Luk8:27	Luk8:27.t20	word	man]	G1746	None		
 Luk8:27	Luk8:27.t21	word	had	G1746	Luk8:27.22		
-Luk8:27	Luk8:27.t22	word	not	G1746	Luk8:27.22		
+Luk8:27	Luk8:27.t22	word	not	G3756	Luk8:27.21	Luk8:27.21+Luk8:27.27	
 Luk8:27	Luk8:27.t23	word	worn	G1746	Luk8:27.22		
 Luk8:27	Luk8:27.t24	word	clothing	G2440	Luk8:27.23		
 Luk8:27	Luk8:27.t25	word	[or]	G2532	None		
@@ -1139,7 +1139,7 @@ Luk8:43	Luk8:43.t18	word	on	G2395	Luk8:43.12
 Luk8:43	Luk8:43.t19	word	physicians,	G2395	Luk8:43.12		
 Luk8:43	Luk8:43.t20	Footnotes	NE and WH do not include <i>She had spent all her money on physicians</i>.				
 Luk8:43	Luk8:43.t21	word	[but]	G575	None		
-Luk8:43	Luk8:43.t22	word	no	G3762	Luk8:43.21		
+Luk8:43	Luk8:43.t22	word	no	G3762	Luk8:43.21	Luk8:43.21+Luk8:43.18	
 Luk8:43	Luk8:43.t23	word	one	G3762	Luk8:43.21		
 Luk8:43	Luk8:43.t24	word	was	G2480	Luk8:43.19		
 Luk8:43	Luk8:43.t25	word	able	G2480	Luk8:43.19		
@@ -1349,11 +1349,11 @@ Luk8:52	Luk8:52.t9	word	But	G1161	Luk8:52.08
 Luk8:52	Luk8:52.t10	word	[Jesus]	G2036	None		
 Luk8:52	Luk8:52.t11	word	said,	G2036	Luk8:52.09		
 Luk8:52	Luk8:52.t12	Paragraph Start					
-Luk8:52	Luk8:52.t13	word	“Stop	G2799	Luk8:52.11		
+Luk8:52	Luk8:52.t13	word	“Stop	G2799	Luk8:52.11	Luk8:52.11+Luk8:52.10	
 Luk8:52	Luk8:52.t14	word	weeping;	G2799	Luk8:52.11		
 Luk8:52	Luk8:52.t15	word	she	G599	Luk8:52.14		
 Luk8:52	Luk8:52.t16	word	is	G599	Luk8:52.14		
-Luk8:52	Luk8:52.t17	word	not	G599	Luk8:52.14		
+Luk8:52	Luk8:52.t17	word	not	G3756	Luk8:52.12		
 Luk8:52	Luk8:52.t18	word	dead	G599	Luk8:52.14		
 Luk8:52	Luk8:52.t19	word	but	G235	Luk8:52.15		
 Luk8:52	Luk8:52.t20	word	asleep.”	G2518	Luk8:52.16		

@@ -89,7 +89,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co4:4	2Co4:4.t12	word	unbelievers,	G571	2Co4:4.12		
 2Co4:4	2Co4:4.t13	word	so	G1519	2Co4:4.13		
 2Co4:4	2Co4:4.t14	word	they	G826	2Co4:4.16		
-2Co4:4	2Co4:4.t15	word	cannot	G826	2Co4:4.16		
+2Co4:4	2Co4:4.t15	word	cannot	G826	2Co4:4.16	2Co4:4.16+2Co4:4.15	
 2Co4:4	2Co4:4.t16	word	see	G826	2Co4:4.16		
 2Co4:4	2Co4:4.t17	word	the	G3588	2Co4:4.18		
 2Co4:4	2Co4:4.t18	word	light	G5462	2Co4:4.19		
@@ -419,7 +419,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co4:18	2Co4:18.t12	word	on	G3588	2Co4:18.10		
 2Co4:18	2Co4:18.t13	word	what	G3588	2Co4:18.10		
 2Co4:18	2Co4:18.t14	word	is	G991	2Co4:18.12		
-2Co4:18	2Co4:18.t15	word	unseen.	G991	2Co4:18.12		
+2Co4:18	2Co4:18.t15	word	unseen.	G991	2Co4:18.09	2Co4:18.09+2Co4:18.08	
 2Co4:18	2Co4:18.t16	word	For	G1063	2Co4:18.11		
 2Co4:18	2Co4:18.t17	word	what	G3588	2Co4:18.14		
 2Co4:18	2Co4:18.t18	word	is	G991	2Co4:18.17		
@@ -429,6 +429,6 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co4:18	2Co4:18.t22	word	but	G1161	2Co4:18.06		
 2Co4:18	2Co4:18.t23	word	what	G3588	2Co4:18.07		
 2Co4:18	2Co4:18.t24	word	is	G991	2Co4:18.09		
-2Co4:18	2Co4:18.t25	word	unseen	G991	2Co4:18.09		
+2Co4:18	2Co4:18.t25	word	unseen	G991	2Co4:18.17	2Co4:18.17+2Co4:18.16	
 2Co4:18	2Co4:18.t26	word	[is]	G166	None		
 2Co4:18	2Co4:18.t27	word	eternal.	G166	2Co4:18.18		

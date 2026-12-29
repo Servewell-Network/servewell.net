@@ -586,7 +586,7 @@ Mrk14:25	Mrk14:25.t3	word	tell	G3004	Mrk14:25.02
 Mrk14:25	Mrk14:25.t4	word	you,	G4771	Mrk14:25.03		
 Mrk14:25	Mrk14:25.t5	word	I	G4095	Mrk14:25.08		
 Mrk14:25	Mrk14:25.t6	word	will	G4095	Mrk14:25.08		
-Mrk14:25	Mrk14:25.t7	word	no	G4095	Mrk14:25.08		
+Mrk14:25	Mrk14:25.t7	word	no	G3361	Mrk14:25.07	Mrk14:25.07+Mrk14:25.06+Mrk14:25.05	
 Mrk14:25	Mrk14:25.t8	word	longer	G4095	Mrk14:25.08		
 Mrk14:25	Mrk14:25.t9	word	drink	G4095	Mrk14:25.08		
 Mrk14:25	Mrk14:25.t10	word	of	G1537	Mrk14:25.09		
@@ -723,7 +723,7 @@ Mrk14:31	Mrk14:31.t12	word	with	G4880	Mrk14:31.09
 Mrk14:31	Mrk14:31.t13	word	You,	G4771	Mrk14:31.10		
 Mrk14:31	Mrk14:31.t14	word	I	G533	Mrk14:31.14		
 Mrk14:31	Mrk14:31.t15	word	will	G533	Mrk14:31.14		
-Mrk14:31	Mrk14:31.t16	word	never	G533	Mrk14:31.14		
+Mrk14:31	Mrk14:31.t16	word	never	G3361	Mrk14:31.12	Mrk14:31.12+Mrk14:31.11	
 Mrk14:31	Mrk14:31.t17	word	deny	G533	Mrk14:31.14		
 Mrk14:31	Mrk14:31.t18	word	You.”	G4771	Mrk14:31.13		
 Mrk14:31	Mrk14:31.t19	word	And	G1161	Mrk14:31.02		
@@ -1243,7 +1243,7 @@ Mrk14:56	Mrk14:56.t8	word	but	G2532	Mrk14:56.06
 Mrk14:56	Mrk14:56.t9	word	their	G3588	Mrk14:56.08		
 Mrk14:56	Mrk14:56.t10	word	testimony	G3141	Mrk14:56.03		
 Mrk14:56	Mrk14:56.t11	word	was	G1510	Mrk14:56.11		
-Mrk14:56	Mrk14:56.t12	word	inconsistent.	G2470	Mrk14:56.07		
+Mrk14:56	Mrk14:56.t12	word	inconsistent.	G2470	Mrk14:56.07	Mrk14:56.07+Mrk14:56.10	
 Mrk14:57	Mrk14:57.t1	Paragraph Start					
 Mrk14:57	Mrk14:57.t2	word	Then	G2532	Mrk14:57.01		
 Mrk14:57	Mrk14:57.t3	word	some	G5100	Mrk14:57.02		
@@ -1298,7 +1298,7 @@ Mrk14:60	Mrk14:60.t11	word	questioned	G1905	Mrk14:60.08
 Mrk14:60	Mrk14:60.t12	word	Jesus,	G2424	Mrk14:60.10		
 Mrk14:60	Mrk14:60.t13	word	“Have	G611	Mrk14:60.13		
 Mrk14:60	Mrk14:60.t14	word	You	G611	Mrk14:60.13		
-Mrk14:60	Mrk14:60.t15	word	no	G611	Mrk14:60.13		
+Mrk14:60	Mrk14:60.t15	word	no	G3756	Mrk14:60.12	Mrk14:60.12+Mrk14:60.14	
 Mrk14:60	Mrk14:60.t16	word	answer?	G611	Mrk14:60.13		
 Mrk14:60	Mrk14:60.t17	word	What	G5101	Mrk14:60.15		
 Mrk14:60	Mrk14:60.t18	word	{are}	G3778	None		
@@ -1314,7 +1314,7 @@ Mrk14:61	Mrk14:61.t4	word	remained	G4623	Mrk14:61.03
 Mrk14:61	Mrk14:61.t5	word	silent	G4623	Mrk14:61.03		
 Mrk14:61	Mrk14:61.t6	word	and	G2532	Mrk14:61.04		
 Mrk14:61	Mrk14:61.t7	word	made	G611	Mrk14:61.06		
-Mrk14:61	Mrk14:61.t8	word	no	G611	Mrk14:61.06		
+Mrk14:61	Mrk14:61.t8	word	no	G3756	Mrk14:61.05	Mrk14:61.05+Mrk14:61.07	
 Mrk14:61	Mrk14:61.t9	word	reply.	G611	Mrk14:61.06		
 Mrk14:61	Mrk14:61.t10	Paragraph Start					
 Mrk14:61	Mrk14:61.t11	word	Again	G3825	Mrk14:61.08		

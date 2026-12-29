@@ -102,7 +102,7 @@ Mat15:5	Mat15:5.t24	word	[to	G1435	None
 Mat15:5	Mat15:5.t25	word	God],’	G1435	None		
 Mat15:6	Mat15:6.t1	word	he	G5091	Mat15:6.04		
 Mat15:6	Mat15:6.t2	word	need	G5091	Mat15:6.04		
-Mat15:6	Mat15:6.t3	word	not	G5091	Mat15:6.03		
+Mat15:6	Mat15:6.t3	word	not	G5091	Mat15:6.03	Mat15:6.03+Mat15:6.02	
 Mat15:6	Mat15:6.t4	word	honor	G5091	Mat15:6.04		
 Mat15:6	Mat15:6.t5	word	his	G846	Mat15:6.07		
 Mat15:6	Mat15:6.t6	word	father	G3962	Mat15:6.06		
@@ -426,7 +426,7 @@ Mat15:24	Mat15:24.t4	Paragraph Start
 Mat15:24	Mat15:24.t5	word	“I	G649	Mat15:24.06		
 Mat15:24	Mat15:24.t6	word	was	G649	Mat15:24.06		
 Mat15:24	Mat15:24.t7	word	sent	G649	Mat15:24.06		
-Mat15:24	Mat15:24.t8	word	only	G1487	Mat15:24.07		
+Mat15:24	Mat15:24.t8	word	only	G1487	Mat15:24.07	Mat15:24.07+Mat15:24.05+Mat15:24.08	
 Mat15:24	Mat15:24.t9	word	to	G1519	Mat15:24.09		
 Mat15:24	Mat15:24.t10	word	the	G3588	Mat15:24.12		
 Mat15:24	Mat15:24.t11	word	lost	G622	Mat15:24.13		

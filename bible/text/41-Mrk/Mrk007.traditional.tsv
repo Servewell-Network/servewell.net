@@ -53,7 +53,7 @@ Mrk7:3	Mrk7:3.t16	word	Jews	G2453	Mrk7:3.07
 Mrk7:3	Mrk7:3.t17	word	{do}	G3756	None		
 Mrk7:3	Mrk7:3.t18	word	not	G3756	Mrk7:3.14		
 Mrk7:3	Mrk7:3.t19	word	eat	G2068	Mrk7:3.15		
-Mrk7:3	Mrk7:3.t20	word	until	G1437	Mrk7:3.08		
+Mrk7:3	Mrk7:3.t20	word	until	G1437	Mrk7:3.08	Mrk7:3.08+Mrk7:3.09	
 Mrk7:3	Mrk7:3.t21	word	they	G3538	Mrk7:3.11		
 Mrk7:3	Mrk7:3.t22	word	wash	G3538	Mrk7:3.11		
 Mrk7:3	Mrk7:3.t23	word	[their]	G3588	None		
@@ -373,9 +373,9 @@ Mrk7:18	Mrk7:18.t9	word	asked.	G3004	Mrk7:18.02
 Mrk7:18	Mrk7:18.t10	Paragraph Start					
 Mrk7:18	Mrk7:18.t11	word	“Do	G3539	Mrk7:18.10		
 Mrk7:18	Mrk7:18.t12	word	you	G3539	Mrk7:18.10		
-Mrk7:18	Mrk7:18.t13	word	not	G3539	Mrk7:18.10		
+Mrk7:18	Mrk7:18.t13	word	not	G3756	Mrk7:18.09		
 Mrk7:18	Mrk7:18.t14	word	understand?	G3539	Mrk7:18.10		
-Mrk7:18	Mrk7:18.t15	word	Nothing	G3956	Mrk7:18.12		
+Mrk7:18	Mrk7:18.t15	word	Nothing	G3956	Mrk7:18.12	Mrk7:18.12+Mrk7:18.19	
 Mrk7:18	Mrk7:18.t16	word	that	G3588	Mrk7:18.11		
 Mrk7:18	Mrk7:18.t17	word	enters	G1531	Mrk7:18.15		
 Mrk7:18	Mrk7:18.t18	word	a	G3588			Mrk7:18.13+Mrk7:18.17
@@ -479,9 +479,9 @@ Mrk7:24	Mrk7:24.t12	word	region	G3725	Mrk7:24.08
 Mrk7:24	Mrk7:24.t13	word	of	G5184	Mrk7:24.09		
 Mrk7:24	Mrk7:24.t14	word	Tyre.	G5184	Mrk7:24.09		
 Mrk7:24	Mrk7:24.t15	Footnotes	WH, BYZ, and TR include <i>and Sidon</i>; see Matthew 15:21.				
-Mrk7:24	Mrk7:24.t16	word	Not	G2309	Mrk7:24.21		
+Mrk7:24	Mrk7:24.t16	word	Not	G3762	Mrk7:24.17		
 Mrk7:24	Mrk7:24.t17	word	wanting	G2309	Mrk7:24.18		
-Mrk7:24	Mrk7:24.t18	word	anyone	G2309	Mrk7:24.18		
+Mrk7:24	Mrk7:24.t18	word	anyone	G3762	Mrk7:24.17		
 Mrk7:24	Mrk7:24.t19	word	to	G1097	Mrk7:24.23		
 Mrk7:24	Mrk7:24.t20	word	know	G1097	Mrk7:24.19		
 Mrk7:24	Mrk7:24.t21	word	[He	G1097	None		
@@ -493,7 +493,7 @@ Mrk7:24	Mrk7:24.t26	word	[a]	G3614	None
 Mrk7:24	Mrk7:24.t27	word	house,	G3614	Mrk7:24.16		
 Mrk7:24	Mrk7:24.t28	word	but	G2532	Mrk7:24.20		
 Mrk7:24	Mrk7:24.t29	word	was	G1410	Mrk7:24.22		
-Mrk7:24	Mrk7:24.t30	word	unable	G1410	Mrk7:24.22		
+Mrk7:24	Mrk7:24.t30	word	unable	G1410	Mrk7:24.22	Mrk7:24.22+Mrk7:24.21	
 Mrk7:24	Mrk7:24.t31	word	to	G2990	Mrk7:24.23		
 Mrk7:24	Mrk7:24.t32	word	escape	G2990	Mrk7:24.23		
 Mrk7:24	Mrk7:24.t33	word	their	G2990	Mrk7:24.23		

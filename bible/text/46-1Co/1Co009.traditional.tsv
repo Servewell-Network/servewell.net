@@ -64,7 +64,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co9:3	1Co9:3.t10	word	me:	G1473	1Co9:3.05		
 1Co9:4	1Co9:4.t1	word	Have	G2192	1Co9:4.03		
 1Co9:4	1Co9:4.t2	word	we	G2192	1Co9:4.03		
-1Co9:4	1Co9:4.t3	word	no	G3756	1Co9:4.02		
+1Co9:4	1Co9:4.t3	word	no	G3756	1Co9:4.02	1Co9:4.02+1Co9:4.01	
 1Co9:4	1Co9:4.t4	word	right	G1849	1Co9:4.04		
 1Co9:4	1Co9:4.t5	word	to	G5315	1Co9:4.05		
 1Co9:4	1Co9:4.t6	word	food	G5315	1Co9:4.05		
@@ -73,7 +73,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co9:4	1Co9:4.t9	word	drink?	G4095	1Co9:4.07		
 1Co9:5	1Co9:5.t1	word	Have	G2192	1Co9:5.03		
 1Co9:5	1Co9:5.t2	word	we	G2192	1Co9:5.03		
-1Co9:5	1Co9:5.t3	word	no	G3756	1Co9:5.02		
+1Co9:5	1Co9:5.t3	word	no	G3756	1Co9:5.02	1Co9:5.02+1Co9:5.01	
 1Co9:5	1Co9:5.t4	word	right	G1849	1Co9:5.04		
 1Co9:5	1Co9:5.t5	word	to	G4013	1Co9:5.07		
 1Co9:5	1Co9:5.t6	word	take	G4013	1Co9:5.07		
@@ -258,7 +258,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co9:12	1Co9:12.t16	word	But	G235	1Co9:12.10		
 1Co9:12	1Co9:12.t17	word	we	G5530	1Co9:12.12		
 1Co9:12	1Co9:12.t18	word	did	G5530	1Co9:12.12		
-1Co9:12	1Co9:12.t19	word	not	G5530	1Co9:12.12		
+1Co9:12	1Co9:12.t19	word	not	G3756	1Co9:12.11		
 1Co9:12	1Co9:12.t20	word	exercise	G5530	1Co9:12.12		
 1Co9:12	1Co9:12.t21	word	this	G3778	1Co9:12.15		
 1Co9:12	1Co9:12.t22	word	right.	G1849	1Co9:12.14		
@@ -269,7 +269,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co9:12	1Co9:12.t27	word	with	G4722	1Co9:12.18		
 1Co9:12	1Co9:12.t28	word	anything	G3956	1Co9:12.17		
 1Co9:12	1Co9:12.t29	word	rather	G2443	1Co9:12.19		
-1Co9:12	1Co9:12.t30	word	than	G2443	1Co9:12.19		
+1Co9:12	1Co9:12.t30	word	than	G2443	1Co9:12.19	1Co9:12.19+1Co9:12.20	
 1Co9:12	1Co9:12.t31	word	hinder	G1325	1Co9:12.23		
 1Co9:12	1Co9:12.t32	word	the	G3588	1Co9:12.24		
 1Co9:12	1Co9:12.t33	word	gospel	G2098	1Co9:12.25		
@@ -326,7 +326,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co9:15	1Co9:15.t1	word	But	G1161	1Co9:15.02		
 1Co9:15	1Co9:15.t2	word	I	G1473	1Co9:15.01		
 1Co9:15	1Co9:15.t3	word	have	G5530	1Co9:15.04		
-1Co9:15	1Co9:15.t4	word	not	G5530	1Co9:15.03		
+1Co9:15	1Co9:15.t4	word	not	G5530	1Co9:15.03	1Co9:15.03+1Co9:15.05	
 1Co9:15	1Co9:15.t5	word	used	G5530	1Co9:15.04		
 1Co9:15	1Co9:15.t6	word	[any]	G3762	None		
 1Co9:15	1Co9:15.t7	word	of	G3778	1Co9:15.06		
@@ -335,7 +335,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co9:15	1Co9:15.t10	word	And	G1161	1Co9:15.09		
 1Co9:15	1Co9:15.t11	word	I	G1125	1Co9:15.08		
 1Co9:15	1Co9:15.t12	word	am	G1125	1Co9:15.08		
-1Co9:15	1Co9:15.t13	word	not	G1125	1Co9:15.08		
+1Co9:15	1Co9:15.t13	word	not	G3756	1Co9:15.07		
 1Co9:15	1Co9:15.t14	word	writing	G1125	1Co9:15.08		
 1Co9:15	1Co9:15.t15	word	this	G3778	1Co9:15.10		
 1Co9:15	1Co9:15.t16	word	to	G2443	1Co9:15.20		
@@ -353,7 +353,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co9:15	1Co9:15.t28	word	die	G599	1Co9:15.20		
 1Co9:15	1Co9:15.t29	word	than	G2228	1Co9:15.21		
 1Co9:15	1Co9:15.t30	word	{let}	G3762	None		
-1Co9:15	1Co9:15.t31	word	anyone	G3762	1Co9:15.05		
+1Co9:15	1Co9:15.t31	word	anyone	G3762	1Co9:15.26		
 1Co9:15	1Co9:15.t32	word	nullify	G2758	1Co9:15.27		
 1Co9:15	1Co9:15.t33	word	my	G1473	1Co9:15.01		
 1Co9:15	1Co9:15.t34	word	boast.	G2745	1Co9:15.23		
@@ -639,12 +639,12 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co9:26	1Co9:26.t1	word	Therefore	G5106	1Co9:26.02		
 1Co9:26	1Co9:26.t2	word	I	G1473	1Co9:26.01		
 1Co9:26	1Co9:26.t3	word	do	G5143	1Co9:26.04		
-1Co9:26	1Co9:26.t4	word	not	G5143	1Co9:26.04		
+1Co9:26	1Co9:26.t4	word	not	G3756	1Co9:26.06		
 1Co9:26	1Co9:26.t5	word	run	G5143	1Co9:26.04		
 1Co9:26	1Co9:26.t6	word	aimlessly;	G84	1Co9:26.07		
 1Co9:26	1Co9:26.t7	word	I	G4438	1Co9:26.09		
 1Co9:26	1Co9:26.t8	word	do	G4438	1Co9:26.09		
-1Co9:26	1Co9:26.t9	word	not	G4438	1Co9:26.09		
+1Co9:26	1Co9:26.t9	word	not	G3756	1Co9:26.11		
 1Co9:26	1Co9:26.t10	word	fight	G4438	1Co9:26.09		
 1Co9:26	1Co9:26.t11	word	like	G3779	1Co9:26.08		
 1Co9:26	1Co9:26.t12	word	I	G1194	1Co9:26.09		
@@ -673,6 +673,6 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co9:27	1Co9:27.t19	word	I	G846	1Co9:27.12		
 1Co9:27	1Co9:27.t20	word	myself	G846	1Co9:27.12		
 1Co9:27	1Co9:27.t21	word	will	G1096	1Co9:27.14		
-1Co9:27	1Co9:27.t22	word	not	G1096	1Co9:27.14		
+1Co9:27	1Co9:27.t22	word	not	G3361	1Co9:27.08		
 1Co9:27	1Co9:27.t23	word	be	G1096	1Co9:27.14		
 1Co9:27	1Co9:27.t24	word	disqualified.	G96	1Co9:27.13		

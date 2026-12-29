@@ -90,7 +90,7 @@ Mrk15:5	Mrk15:5.t5	word	amazement,	G2296	Mrk15:5.08
 Mrk15:5	Mrk15:5.t6	word	Jesus	G2424	Mrk15:5.03		
 Mrk15:5	Mrk15:5.t7	word	made	G611	Mrk15:5.06		
 Mrk15:5	Mrk15:5.t8	word	no	G611	Mrk15:5.05		
-Mrk15:5	Mrk15:5.t9	word	further	G611	Mrk15:5.06		
+Mrk15:5	Mrk15:5.t9	word	further	G611	Mrk15:5.06	Mrk15:5.06+Mrk15:5.04	
 Mrk15:5	Mrk15:5.t10	word	reply.	G611	Mrk15:5.06		
 Mrk15:6	Mrk15:6.t1	Heading	The Crowd Chooses Barabbas				
 Mrk15:6	Mrk15:6.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../matthew/27.htm#15|>Matthew 27:15–23</a>; <a href =|../luke/23.htm#13|>Luke 23:13–25</a>)</span>				
@@ -556,7 +556,7 @@ Mrk15:31	Mrk15:31.t17	word	saved	G4982	Mrk15:31.18
 Mrk15:31	Mrk15:31.t18	word	others,	G243	Mrk15:31.13		
 Mrk15:31	Mrk15:31.t19	word	[but]	G1410	None		
 Mrk15:31	Mrk15:31.t20	word	He	G1410	Mrk15:31.17		
-Mrk15:31	Mrk15:31.t21	word	cannot	G1410	Mrk15:31.17		
+Mrk15:31	Mrk15:31.t21	word	cannot	G1410	Mrk15:31.17	Mrk15:31.17+Mrk15:31.16	
 Mrk15:31	Mrk15:31.t22	word	save	G4982	Mrk15:31.18		
 Mrk15:31	Mrk15:31.t23	word	Himself!	G1438	Mrk15:31.15		
 Mrk15:32	Mrk15:32.t1	word	{Let}	G3588	None		

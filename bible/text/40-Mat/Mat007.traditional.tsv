@@ -5,7 +5,7 @@ Mat7:1	Mat7:1.t3	Paragraph Start
 Mat7:1	Mat7:1.t4	word	[“][Do]	G3361	None		
 Mat7:1	Mat7:1.t5	word	not	G3361	Mat7:1.01		
 Mat7:1	Mat7:1.t6	word	judge,	G2919	Mat7:1.02		
-Mat7:1	Mat7:1.t7	word	or	G2443	Mat7:1.03		
+Mat7:1	Mat7:1.t7	word	or	G2443	Mat7:1.03	Mat7:1.03+Mat7:1.04	
 Mat7:1	Mat7:1.t8	word	you	G2919	Mat7:1.05		
 Mat7:1	Mat7:1.t9	word	will	G2919	Mat7:1.05		
 Mat7:1	Mat7:1.t10	word	be	G2919	Mat7:1.05		
@@ -366,7 +366,7 @@ Mat7:17	Mat7:17.t14	word	fruit.	G2590	Mat7:17.12
 Mat7:18	Mat7:18.t1	word	[A]	G18	None		
 Mat7:18	Mat7:18.t2	word	good	G18	Mat7:18.04		
 Mat7:18	Mat7:18.t3	word	tree	G1186	Mat7:18.03		
-Mat7:18	Mat7:18.t4	word	cannot	G1410	Mat7:18.02		
+Mat7:18	Mat7:18.t4	word	cannot	G1410	Mat7:18.02	Mat7:18.02+Mat7:18.01	
 Mat7:18	Mat7:18.t5	word	bear	G4160	Mat7:18.07		
 Mat7:18	Mat7:18.t6	word	bad	G4190	Mat7:18.06		
 Mat7:18	Mat7:18.t7	word	fruit,	G2590	Mat7:18.11		

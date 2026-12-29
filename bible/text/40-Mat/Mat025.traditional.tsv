@@ -122,10 +122,10 @@ Mat25:9	Mat25:9.t3	word	said	G611	Mat25:9.01
 Mat25:9	Mat25:9.t4	word	the	G3588	Mat25:9.03		
 Mat25:9	Mat25:9.t5	word	wise	G5429	Mat25:9.04		
 Mat25:9	Mat25:9.t6	word	[ones],	G5429	None		
-Mat25:9	Mat25:9.t7	word	‘or	G3379			
+Mat25:9	Mat25:9.t7	word	‘or	G3361	Mat25:9.06		
 Mat25:9	Mat25:9.t8	word	there	G714	Mat25:9.09		
 Mat25:9	Mat25:9.t9	word	may	G714	Mat25:9.09		
-Mat25:9	Mat25:9.t10	word	not	G714	Mat25:9.09		
+Mat25:9	Mat25:9.t10	word	not	G3361	Mat25:9.08		
 Mat25:9	Mat25:9.t11	word	be	G714	Mat25:9.09		
 Mat25:9	Mat25:9.t12	word	enough	G714	Mat25:9.09		
 Mat25:9	Mat25:9.t13	word	for	G1473	Mat25:9.10		
@@ -536,14 +536,14 @@ Mat25:26	Mat25:26.t13	word	reap	G2325	Mat25:26.14
 Mat25:26	Mat25:26.t14	word	where	G3699	Mat25:26.15		
 Mat25:26	Mat25:26.t15	word	I	G4687	Mat25:26.17		
 Mat25:26	Mat25:26.t16	word	have	G4687	Mat25:26.17		
-Mat25:26	Mat25:26.t17	word	not	G4687	Mat25:26.17		
+Mat25:26	Mat25:26.t17	word	not	G3756	Mat25:26.16		
 Mat25:26	Mat25:26.t18	word	sown	G4687	Mat25:26.17		
 Mat25:26	Mat25:26.t19	word	and	G2532	Mat25:26.18		
 Mat25:26	Mat25:26.t20	word	gather	G4863	Mat25:26.19		
 Mat25:26	Mat25:26.t21	word	where	G3606	Mat25:26.15		
 Mat25:26	Mat25:26.t22	word	I	G1287	Mat25:26.14		
 Mat25:26	Mat25:26.t23	word	have	G1287	Mat25:26.22		
-Mat25:26	Mat25:26.t24	word	not	G1287	Mat25:26.22		
+Mat25:26	Mat25:26.t24	word	not	G3756	Mat25:26.21		
 Mat25:26	Mat25:26.t25	word	scattered	G1287	Mat25:26.22		
 Mat25:26	Mat25:26.t26	word	seed.	G1287	Mat25:26.22		
 Mat25:27	Mat25:27.t1	word	Then	G3767	Mat25:27.14		
@@ -898,7 +898,7 @@ Mat25:42	Mat25:42.t5	word	and	G2532	Mat25:42.03
 Mat25:42	Mat25:42.t6	word	you	G1325	Mat25:42.05		
 Mat25:42	Mat25:42.t7	word	gave	G1325	Mat25:42.05		
 Mat25:42	Mat25:42.t8	word	Me	G1473	Mat25:42.13		
-Mat25:42	Mat25:42.t9	word	nothing	G3756	Mat25:42.11		
+Mat25:42	Mat25:42.t9	word	nothing	G3756	Mat25:42.04		
 Mat25:42	Mat25:42.t10	word	to	G5315	Mat25:42.06		
 Mat25:42	Mat25:42.t11	word	eat,	G5315	Mat25:42.07		
 Mat25:42	Mat25:42.t12	word	I	G1372	Mat25:42.09		
@@ -988,7 +988,7 @@ Mat25:45	Mat25:45.t10	word	you,	G4771	Mat25:45.07
 Mat25:45	Mat25:45.t11	word	whatever	G1909	Mat25:45.08		
 Mat25:45	Mat25:45.t12	word	you	G4160	Mat25:45.11		
 Mat25:45	Mat25:45.t13	word	did	G4160	Mat25:45.11		
-Mat25:45	Mat25:45.t14	word	not	G4160	Mat25:45.11		
+Mat25:45	Mat25:45.t14	word	not	G3756	Mat25:45.10		
 Mat25:45	Mat25:45.t15	word	do	G4160	Mat25:45.11		
 Mat25:45	Mat25:45.t16	word	for	G1520	Mat25:45.12		
 Mat25:45	Mat25:45.t17	word	one	G1520	Mat25:45.12		

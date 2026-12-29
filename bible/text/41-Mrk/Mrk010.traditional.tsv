@@ -273,7 +273,7 @@ Mrk10:15	Mrk10:15.t4	word	you,	G4771	Mrk10:15.03
 Mrk10:15	Mrk10:15.t5	word	anyone	G3739	Mrk10:15.04		
 Mrk10:15	Mrk10:15.t6	word	who	G3739	Mrk10:15.04		
 Mrk10:15	Mrk10:15.t7	word	does	G1209	Mrk10:15.07		
-Mrk10:15	Mrk10:15.t8	word	not	G1209	Mrk10:15.07		
+Mrk10:15	Mrk10:15.t8	word	not	G3361	Mrk10:15.06		
 Mrk10:15	Mrk10:15.t9	word	receive	G1209	Mrk10:15.07		
 Mrk10:15	Mrk10:15.t10	word	the	G3588	Mrk10:15.08		
 Mrk10:15	Mrk10:15.t11	word	kingdom	G932	Mrk10:15.09		
@@ -284,7 +284,7 @@ Mrk10:15	Mrk10:15.t15	word	a	G3813			Mrk10:15.08+Mrk10:15.10
 Mrk10:15	Mrk10:15.t16	word	little	G3813	Mrk10:15.13		
 Mrk10:15	Mrk10:15.t17	word	child	G3813	Mrk10:15.13		
 Mrk10:15	Mrk10:15.t18	word	will	G1525	Mrk10:15.16		
-Mrk10:15	Mrk10:15.t19	word	never	G1525	Mrk10:15.16		
+Mrk10:15	Mrk10:15.t19	word	never	G3361	Mrk10:15.15	Mrk10:15.15+Mrk10:15.14	
 Mrk10:15	Mrk10:15.t20	word	enter	G1525	Mrk10:15.16		
 Mrk10:15	Mrk10:15.t21	word	it.”	G846	Mrk10:15.18		
 Mrk10:15	Mrk10:15.t22	End Text	</span>				
@@ -359,19 +359,19 @@ Mrk10:19	Mrk10:19.t5	word	‘{Do}	G3361	None
 Mrk10:19	Mrk10:19.t6	word	not	G3361	Mrk10:19.04		
 Mrk10:19	Mrk10:19.t7	word	murder,	G5407	Mrk10:19.05		
 Mrk10:19	Mrk10:19.t8	word	{do}	G3361	None		
-Mrk10:19	Mrk10:19.t9	word	not	G3361	Mrk10:19.04		
+Mrk10:19	Mrk10:19.t9	word	not	G3361	Mrk10:19.06		
 Mrk10:19	Mrk10:19.t10	word	commit	G3431	Mrk10:19.07		
 Mrk10:19	Mrk10:19.t11	word	adultery,	G3431	Mrk10:19.07		
 Mrk10:19	Mrk10:19.t12	word	{do}	G3361	None		
-Mrk10:19	Mrk10:19.t13	word	not	G3361	Mrk10:19.06		
+Mrk10:19	Mrk10:19.t13	word	not	G3361	Mrk10:19.08		
 Mrk10:19	Mrk10:19.t14	word	steal,	G2813	Mrk10:19.09		
 Mrk10:19	Mrk10:19.t15	word	{do}	G3361	None		
-Mrk10:19	Mrk10:19.t16	word	not	G3361	Mrk10:19.08		
+Mrk10:19	Mrk10:19.t16	word	not	G3361	Mrk10:19.10		
 Mrk10:19	Mrk10:19.t17	word	bear	G5576	Mrk10:19.11		
 Mrk10:19	Mrk10:19.t18	word	false	G5576	Mrk10:19.11		
 Mrk10:19	Mrk10:19.t19	word	witness,	G5576	Mrk10:19.11		
 Mrk10:19	Mrk10:19.t20	word	{do}	G3361	None		
-Mrk10:19	Mrk10:19.t21	word	not	G3361	Mrk10:19.10		
+Mrk10:19	Mrk10:19.t21	word	not	G3361	Mrk10:19.12		
 Mrk10:19	Mrk10:19.t22	word	cheat	G650	Mrk10:19.13		
 Mrk10:19	Mrk10:19.t23	word	[others],	G650	None		
 Mrk10:19	Mrk10:19.t24	word	honor	G5091	Mrk10:19.14		
@@ -624,7 +624,7 @@ Mrk10:29	Mrk10:29.t32	word	for	G1752	Mrk10:29.31
 Mrk10:29	Mrk10:29.t33	word	the	G3588	Mrk10:29.32		
 Mrk10:29	Mrk10:29.t34	word	gospel	G2098	Mrk10:29.33		
 Mrk10:30	Mrk10:30.t1	word	will	G2983	Mrk10:30.03		
-Mrk10:30	Mrk10:30.t2	word	fail	G2983	Mrk10:30.03		
+Mrk10:30	Mrk10:30.t2	word	fail	G2983	Mrk10:30.03	Mrk10:30.03+Mrk10:30.02	
 Mrk10:30	Mrk10:30.t3	word	to	G2983	Mrk10:30.03		
 Mrk10:30	Mrk10:30.t4	word	receive	G2983	Mrk10:30.03		
 Mrk10:30	Mrk10:30.t5	word	a	G1542			Mrk10:30.07+Mrk10:30.25+Mrk10:30.27

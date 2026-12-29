@@ -405,7 +405,7 @@ Gal2:16	Gal2:16.t9	word	works	G2041	Gal2:16.08
 Gal2:16	Gal2:16.t10	word	of	G3551	Gal2:16.09		
 Gal2:16	Gal2:16.t11	word	[the]	G3551	None		
 Gal2:16	Gal2:16.t12	word	law,	G3551	Gal2:16.09		
-Gal2:16	Gal2:16.t13	word	but	G1437	Gal2:16.10		
+Gal2:16	Gal2:16.t13	word	but	G1437	Gal2:16.10	Gal2:16.10+Gal2:16.11	
 Gal2:16	Gal2:16.t14	word	by	G1223	Gal2:16.07		
 Gal2:16	Gal2:16.t15	word	faith	G4102	Gal2:16.13		
 Gal2:16	Gal2:16.t16	word	in	G2424	Gal2:16.14		
@@ -550,7 +550,7 @@ Gal2:20	Gal2:20.t40	word	for	G5228	Gal2:20.32
 Gal2:20	Gal2:20.t41	word	me.	G1473	Gal2:20.33		
 Gal2:21	Gal2:21.t1	word	I	G114	Gal2:21.02		
 Gal2:21	Gal2:21.t2	word	do	G114	Gal2:21.02		
-Gal2:21	Gal2:21.t3	word	not	G114	Gal2:21.02		
+Gal2:21	Gal2:21.t3	word	not	G3756	Gal2:21.01		
 Gal2:21	Gal2:21.t4	word	set	G114	Gal2:21.02		
 Gal2:21	Gal2:21.t5	word	aside	G114	Gal2:21.02		
 Gal2:21	Gal2:21.t6	word	the	G3588	Gal2:21.03		

@@ -41,7 +41,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co15:2	1Co15:2.t15	word	preached	G2097	1Co15:2.07		
 1Co15:2	1Co15:2.t16	word	to	G4771	1Co15:2.08		
 1Co15:2	1Co15:2.t17	word	you.	G4771	1Co15:2.08		
-1Co15:2	1Co15:2.t18	word	Otherwise,	G1622	1Co15:2.11		
+1Co15:2	1Co15:2.t18	word	Otherwise,	G1622	1Co15:2.11	1Co15:2.11+1Co15:2.12+1Co15:2.13	
 1Co15:2	1Co15:2.t19	word	you	G4100	1Co15:2.15		
 1Co15:2	1Co15:2.t20	word	have	G4100	1Co15:2.15		
 1Co15:2	1Co15:2.t21	word	believed	G4100	1Co15:2.15		
@@ -158,7 +158,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co15:9	1Co15:9.t9	word	apostles	G652	1Co15:9.07		
 1Co15:9	1Co15:9.t10	word	[and]	G3739	None		
 1Co15:9	1Co15:9.t11	word	am	G1510	1Co15:9.10		
-1Co15:9	1Co15:9.t12	word	unworthy	G2425	1Co15:9.11		
+1Co15:9	1Co15:9.t12	word	unworthy	G2425	1Co15:9.11	1Co15:9.11+1Co15:9.09	
 1Co15:9	1Co15:9.t13	word	to	G2564	1Co15:9.12		
 1Co15:9	1Co15:9.t14	word	be	G2564	1Co15:9.12		
 1Co15:9	1Co15:9.t15	word	called	G2564	1Co15:9.12		
@@ -591,7 +591,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co15:29	1Co15:29.t19	word	[the]	G3498	None		
 1Co15:29	1Co15:29.t20	word	dead	G3498	1Co15:29.11		
 1Co15:29	1Co15:29.t21	word	are	G1453	1Co15:29.13		
-1Co15:29	1Co15:29.t22	word	not	G1453	1Co15:29.13		
+1Co15:29	1Co15:29.t22	word	not	G3756	1Co15:29.12		
 1Co15:29	1Co15:29.t23	word	raised	G1453	1Co15:29.13		
 1Co15:29	1Co15:29.t24	word	at	G3654	1Co15:29.10		
 1Co15:29	1Co15:29.t25	word	all,	G3654	1Co15:29.10		
@@ -676,7 +676,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co15:34	1Co15:34.t4	word	you	G1346	1Co15:34.02		
 1Co15:34	1Co15:34.t5	word	ought,	G1346	1Co15:34.02		
 1Co15:34	1Co15:34.t6	word	and	G2532	1Co15:34.03		
-1Co15:34	1Co15:34.t7	word	stop	G264	1Co15:34.05		
+1Co15:34	1Co15:34.t7	word	stop	G264	1Co15:34.05	1Co15:34.05+1Co15:34.04	
 1Co15:34	1Co15:34.t8	word	sinning;	G264	1Co15:34.05		
 1Co15:34	1Co15:34.t9	word	for	G1063	1Co15:34.07		
 1Co15:34	1Co15:34.t10	word	some	G5100	1Co15:34.09		
@@ -1013,7 +1013,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co15:50	1Co15:50.t11	word	flesh	G4561	1Co15:50.06		
 1Co15:50	1Co15:50.t12	word	and	G2532	1Co15:50.07		
 1Co15:50	1Co15:50.t13	word	blood	G129	1Co15:50.08		
-1Co15:50	1Co15:50.t14	word	cannot	G1410	1Co15:50.13		
+1Co15:50	1Co15:50.t14	word	cannot	G1410	1Co15:50.13	1Co15:50.13+1Co15:50.12	
 1Co15:50	1Co15:50.t15	word	inherit	G2816	1Co15:50.19		
 1Co15:50	1Co15:50.t16	word	[the]	G932	None		
 1Co15:50	1Co15:50.t17	word	kingdom	G932	1Co15:50.09		

@@ -12,7 +12,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co7:1	1Co7:1.t11	word	is]	G2570	None		
 1Co7:1	1Co7:1.t12	word	good	G2570	1Co7:1.06		
 1Co7:1	1Co7:1.t13	word	to	G680	1Co7:1.10		
-1Co7:1	1Co7:1.t14	word	abstain	G680	1Co7:1.08		
+1Co7:1	1Co7:1.t14	word	abstain	G680	1Co7:1.08	1Co7:1.08+1Co7:1.09	
 1Co7:1	1Co7:1.t15	word	from	G680	1Co7:1.08		
 1Co7:1	1Co7:1.t16	word	sexual	G680	1Co7:1.08		
 1Co7:1	1Co7:1.t17	word	relations.	G680	1Co7:1.08		
@@ -179,7 +179,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co7:9	1Co7:9.t1	word	But	G1161	1Co7:9.02		
 1Co7:9	1Co7:9.t2	word	if	G1487	1Co7:9.01		
 1Co7:9	1Co7:9.t3	word	they	G1467	1Co7:9.04		
-1Co7:9	1Co7:9.t4	word	cannot	G1467	1Co7:9.04		
+1Co7:9	1Co7:9.t4	word	cannot	G1467	1Co7:9.04	1Co7:9.04+1Co7:9.03	
 1Co7:9	1Co7:9.t5	word	control	G1467	1Co7:9.04		
 1Co7:9	1Co7:9.t6	word	themselves,	G1467	1Co7:9.04		
 1Co7:9	1Co7:9.t7	word	let	G1060	1Co7:9.05		
@@ -377,7 +377,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co7:16	1Co7:16.t23	word	wife?	G1135	1Co7:16.15		
 1Co7:17	1Co7:17.t1	Heading	Live Your Calling				
 1Co7:17	1Co7:17.t2	Paragraph Start					
-1Co7:17	1Co7:17.t3	word	Regardless,	G1487	1Co7:17.01		
+1Co7:17	1Co7:17.t3	word	Regardless,	G1487	1Co7:17.01	1Co7:17.01+1Co7:17.02	
 1Co7:17	1Co7:17.t4	word	each	G1538	1Co7:17.03		
 1Co7:17	1Co7:17.t5	word	one	G1538	1Co7:17.03		
 1Co7:17	1Co7:17.t6	word	should	G4043	1Co7:17.14		
@@ -680,7 +680,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co7:30	1Co7:30.t5	word	if	G5613	1Co7:30.04		
 1Co7:30	1Co7:30.t6	word	they	G2799	1Co7:30.06		
 1Co7:30	1Co7:30.t7	word	[did	G2799	None		
-1Co7:30	1Co7:30.t8	word	not];	G2799	None		
+1Co7:30	1Co7:30.t8	word	not];	G3361	1Co7:30.05		
 1Co7:30	1Co7:30.t9	word	those	G3588	1Co7:30.08		
 1Co7:30	1Co7:30.t10	word	who	G3588	1Co7:30.08		
 1Co7:30	1Co7:30.t11	word	are	G5463	1Co7:30.09		
@@ -689,7 +689,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co7:30	1Co7:30.t14	word	if	G5613	1Co7:30.10		
 1Co7:30	1Co7:30.t15	word	they	G5463	1Co7:30.12		
 1Co7:30	1Co7:30.t16	word	were	G5463	1Co7:30.12		
-1Co7:30	1Co7:30.t17	word	not;	G5463	1Co7:30.12		
+1Co7:30	1Co7:30.t17	word	not;	G3361	1Co7:30.11		
 1Co7:30	1Co7:30.t18	word	those	G3588	1Co7:30.14		
 1Co7:30	1Co7:30.t19	word	who	G3588	1Co7:30.14		
 1Co7:30	1Co7:30.t20	word	make	G59	1Co7:30.15		
@@ -699,7 +699,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co7:30	1Co7:30.t24	word	if	G5613	1Co7:30.16		
 1Co7:30	1Co7:30.t25	word	they	G2722	1Co7:30.18		
 1Co7:30	1Co7:30.t26	word	had	G2722	1Co7:30.18		
-1Co7:30	1Co7:30.t27	word	nothing;	G2722	1Co7:30.18		
+1Co7:30	1Co7:30.t27	word	nothing;	G3361	1Co7:30.17		
 1Co7:31	1Co7:31.t1	word	and	G2532	1Co7:31.01		
 1Co7:31	1Co7:31.t2	word	those	G3588	1Co7:31.02		
 1Co7:31	1Co7:31.t3	word	who	G3588	1Co7:31.02		

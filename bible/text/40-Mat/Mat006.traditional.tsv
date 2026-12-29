@@ -549,7 +549,7 @@ Mat6:24	Mat6:24.t27	word	despise	G2706	Mat6:24.21
 Mat6:24	Mat6:24.t28	word	the	G3588	Mat6:24.19		
 Mat6:24	Mat6:24.t29	word	other.	G2087	Mat6:24.20		
 Mat6:24	Mat6:24.t30	word	You	G1410	Mat6:24.23		
-Mat6:24	Mat6:24.t31	word	cannot	G1410	Mat6:24.23		
+Mat6:24	Mat6:24.t31	word	cannot	G1410	Mat6:24.23	Mat6:24.23+Mat6:24.22	
 Mat6:24	Mat6:24.t32	word	serve	G1398	Mat6:24.25		
 Mat6:24	Mat6:24.t33	word	[both]	G1398	None		
 Mat6:24	Mat6:24.t34	word	God	G2316	Mat6:24.24		
@@ -603,7 +603,7 @@ Mat6:26	Mat6:26.t6	word	the	G3588	Mat6:26.05
 Mat6:26	Mat6:26.t7	word	air:	G3772	Mat6:26.06		
 Mat6:26	Mat6:26.t8	word	They	G4687	Mat6:26.09		
 Mat6:26	Mat6:26.t9	word	do	G4687	Mat6:26.09		
-Mat6:26	Mat6:26.t10	word	not	G4687	Mat6:26.09		
+Mat6:26	Mat6:26.t10	word	not	G3756	Mat6:26.08		
 Mat6:26	Mat6:26.t11	word	sow	G4687	Mat6:26.09		
 Mat6:26	Mat6:26.t12	word	[or]	G3761	None		
 Mat6:26	Mat6:26.t13	word	reap	G2325	Mat6:26.11		

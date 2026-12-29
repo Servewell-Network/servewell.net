@@ -98,7 +98,7 @@ Mat13:5	Mat13:5.t18	word	because	G1223	Mat13:5.15
 Mat13:5	Mat13:5.t19	word	the	G1093			Mat13:5.05+Mat13:5.16
 Mat13:5	Mat13:5.t20	word	soil	G1093	Mat13:5.10		
 Mat13:5	Mat13:5.t21	word	was	G2192	Mat13:5.09		
-Mat13:5	Mat13:5.t22	word	shallow.	G899	Mat13:5.19		
+Mat13:5	Mat13:5.t22	word	shallow.	G899	Mat13:5.19	Mat13:5.19+Mat13:5.17	
 Mat13:6	Mat13:6.t1	word	But	G1161	Mat13:6.02		
 Mat13:6	Mat13:6.t2	word	[when	G2246	None		
 Mat13:6	Mat13:6.t3	word	the]	G2246	None		
@@ -267,7 +267,7 @@ Mat13:14	Mat13:14.t13	word	be	G191	Mat13:14.11
 Mat13:14	Mat13:14.t14	word	ever	G191	Mat13:14.11		
 Mat13:14	Mat13:14.t15	word	hearing	G191	Mat13:14.10		
 Mat13:14	Mat13:14.t16	word	but	G2532	Mat13:14.12		
-Mat13:14	Mat13:14.t17	word	never	G3756	Mat13:14.13		
+Mat13:14	Mat13:14.t17	word	never	G3756	Mat13:14.13	Mat13:14.13+Mat13:14.14	
 Mat13:14	Mat13:14.t18	word	understanding;	G4920	Mat13:14.15		
 Mat13:14	Mat13:14.t19	Paragraph Start					
 Mat13:14	Mat13:14.t20	word	you	G991	Mat13:14.17		
@@ -795,10 +795,10 @@ Mat13:34	Mat13:34.t12	word	in	G1722	Mat13:34.06
 Mat13:34	Mat13:34.t13	word	parables.	G3850	Mat13:34.07		
 Mat13:34	Mat13:34.t14	word	He	G2980	Mat13:34.14		
 Mat13:34	Mat13:34.t15	word	did	G2980	Mat13:34.14		
-Mat13:34	Mat13:34.t16	word	not	G2980	Mat13:34.14		
+Mat13:34	Mat13:34.t16	word	not	G3762	Mat13:34.13		
 Mat13:34	Mat13:34.t17	word	tell	G2980	Mat13:34.14		
 Mat13:34	Mat13:34.t18	word	them	G2980	Mat13:34.14		
-Mat13:34	Mat13:34.t19	word	anything	G2980	Mat13:34.14		
+Mat13:34	Mat13:34.t19	word	anything	G3762	Mat13:34.13		
 Mat13:34	Mat13:34.t20	word	without	G5565	Mat13:34.11		
 Mat13:34	Mat13:34.t21	word	using	G5565	Mat13:34.11		
 Mat13:34	Mat13:34.t22	word	a	G3850			Mat13:34.04+Mat13:34.08
@@ -1261,12 +1261,12 @@ Mat13:54	Mat13:54.t24	word	miraculous	G1411	Mat13:54.25
 Mat13:54	Mat13:54.t25	word	powers?”	G1411	Mat13:54.25		
 Mat13:54	Mat13:54.t26	word	they	G3004	Mat13:54.17		
 Mat13:54	Mat13:54.t27	word	asked.	G3004	Mat13:54.17		
-Mat13:55	Mat13:55.t1	word	“Isn’t	G1510	Mat13:55.03		
+Mat13:55	Mat13:55.t1	word	“Isn’t	G1510	Mat13:55.03	Mat13:55.03+Mat13:55.01	
 Mat13:55	Mat13:55.t2	word	this	G3778	Mat13:55.02		
 Mat13:55	Mat13:55.t3	word	the	G3588	Mat13:55.05		
 Mat13:55	Mat13:55.t4	word	carpenter’s	G5045	Mat13:55.06		
 Mat13:55	Mat13:55.t5	word	son?	G5207	Mat13:55.07		
-Mat13:55	Mat13:55.t6	word	Isn’t	G3756	Mat13:55.01		
+Mat13:55	Mat13:55.t6	word	Isn’t	G3756	Mat13:55.08		
 Mat13:55	Mat13:55.t7	word	His	G846	Mat13:55.11		
 Mat13:55	Mat13:55.t8	word	mother’s	G3384	Mat13:55.10		
 Mat13:55	Mat13:55.t9	word	name	G3004	Mat13:55.12		
@@ -1311,7 +1311,7 @@ Mat13:57	Mat13:57.t10	word	said	G2036	Mat13:57.08
 Mat13:57	Mat13:57.t11	word	to	G846	Mat13:57.09		
 Mat13:57	Mat13:57.t12	word	them,	G846	Mat13:57.09		
 Mat13:57	Mat13:57.t13	Paragraph Start					
-Mat13:57	Mat13:57.t14	word	“Only	G1487	Mat13:57.14		
+Mat13:57	Mat13:57.t14	word	“Only	G1487	Mat13:57.14	Mat13:57.14+Mat13:57.15+Mat13:57.10	
 Mat13:57	Mat13:57.t15	word	in	G1722	Mat13:57.16		
 Mat13:57	Mat13:57.t16	word	[his]	G3588	None		
 Mat13:57	Mat13:57.t17	word	hometown	G3968	Mat13:57.18		

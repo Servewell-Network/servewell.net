@@ -48,7 +48,7 @@ Rev2:2	Rev2:2.t11	word	[I	G2532	None
 Rev2:2	Rev2:2.t12	word	know]	G2532	None		
 Rev2:2	Rev2:2.t13	word	that	G3754	Rev2:2.14		
 Rev2:2	Rev2:2.t14	word	you	G1410	Rev2:2.16		
-Rev2:2	Rev2:2.t15	word	cannot	G1410	Rev2:2.16		
+Rev2:2	Rev2:2.t15	word	cannot	G1410	Rev2:2.16	Rev2:2.16+Rev2:2.15	
 Rev2:2	Rev2:2.t16	word	tolerate	G941	Rev2:2.17		
 Rev2:2	Rev2:2.t17	word	[those	G2556	None		
 Rev2:2	Rev2:2.t18	word	who	G2556	Rev2:2.18		
@@ -64,12 +64,12 @@ Rev2:2	Rev2:2.t27	word	as	G5571	Rev2:2.32
 Rev2:2	Rev2:2.t28	word	liars	G5571	Rev2:2.32		
 Rev2:2	Rev2:2.t29	word	those	G3588	Rev2:2.21		
 Rev2:2	Rev2:2.t30	word	who	G3588	Rev2:2.21		
-Rev2:2	Rev2:2.t31	word	falsely	G3756	Rev2:2.32		
+Rev2:2	Rev2:2.t31	word	falsely	G3756	Rev2:2.32	Rev2:2.32+Rev2:2.27	
 Rev2:2	Rev2:2.t32	word	claim	G3004	Rev2:2.22		
 Rev2:2	Rev2:2.t33	word	to	G1438	Rev2:2.24		
 Rev2:2	Rev2:2.t34	word	be	G1438	Rev2:2.24		
 Rev2:2	Rev2:2.t35	word	apostles.	G652	Rev2:2.25		
-Rev2:3	Rev2:3.t1	word	Without	G2532	Rev2:3.01		
+Rev2:3	Rev2:3.t1	word	Without	G3756	Rev2:3.13		
 Rev2:3	Rev2:3.t2	word	growing	G2872	Rev2:3.11		
 Rev2:3	Rev2:3.t3	word	weary,	G2872	Rev2:3.11		
 Rev2:3	Rev2:3.t4	word	you	G2192	Rev2:3.03		
@@ -117,10 +117,10 @@ Rev2:5	Rev2:5.t16	word	did]	G2041	None
 Rev2:5	Rev2:5.t17	word	at	G4413	Rev2:5.09		
 Rev2:5	Rev2:5.t18	word	first.	G4413	Rev2:5.09		
 Rev2:5	Rev2:5.t19	word	But	G1161	Rev2:5.13		
-Rev2:5	Rev2:5.t20	word	if	G1487	Rev2:5.12		
+Rev2:5	Rev2:5.t20	word	if	G1487	Rev2:5.12	Rev2:5.12+Rev2:5.14	
 Rev2:5	Rev2:5.t21	word	you	G3340	Rev2:5.29		
 Rev2:5	Rev2:5.t22	word	do	G3340	Rev2:5.29		
-Rev2:5	Rev2:5.t23	word	not	G3340	Rev2:5.29		
+Rev2:5	Rev2:5.t23	word	not	G3361	Rev2:5.28		
 Rev2:5	Rev2:5.t24	word	repent,	G3340	Rev2:5.29		
 Rev2:5	Rev2:5.t25	word	I	G2064	Rev2:5.15		
 Rev2:5	Rev2:5.t26	word	will	G2064	Rev2:5.15		
@@ -322,7 +322,7 @@ Rev2:11	Rev2:11.t18	word	[one	G3588	None
 Rev2:11	Rev2:11.t19	word	who]	G3588	None		
 Rev2:11	Rev2:11.t20	word	overcomes	G3528	Rev2:11.12		
 Rev2:11	Rev2:11.t21	word	will	G91	Rev2:11.15		
-Rev2:11	Rev2:11.t22	word	not	G91	Rev2:11.15		
+Rev2:11	Rev2:11.t22	word	not	G3361	Rev2:11.14	Rev2:11.14+Rev2:11.13	
 Rev2:11	Rev2:11.t23	word	be	G91	Rev2:11.15		
 Rev2:11	Rev2:11.t24	word	harmed	G91	Rev2:11.15		
 Rev2:11	Rev2:11.t25	word	by	G1537	Rev2:11.16		
@@ -457,7 +457,7 @@ Rev2:15	Rev2:15.t14	word	the	G3588	Rev2:15.08
 Rev2:15	Rev2:15.t15	word	Nicolaitans.	G3531	Rev2:15.09		
 Rev2:16	Rev2:16.t1	word	Therefore	G3767	Rev2:16.02		
 Rev2:16	Rev2:16.t2	word	repent!	G3340	Rev2:16.01		
-Rev2:16	Rev2:16.t3	word	Otherwise	G1161	Rev2:16.04		
+Rev2:16	Rev2:16.t3	word	Otherwise	G1161	Rev2:16.04	Rev2:16.04+Rev2:16.05	
 Rev2:16	Rev2:16.t4	word	I	G2064	Rev2:16.06		
 Rev2:16	Rev2:16.t5	word	will	G2064	Rev2:16.06		
 Rev2:16	Rev2:16.t6	word	come	G2064	Rev2:16.06		
@@ -516,7 +516,7 @@ Rev2:17	Rev2:17.t38	word	a	G2537			Rev2:17.01+Rev2:17.06+Rev2:17.09+Rev2:17.11+R
 Rev2:17	Rev2:17.t39	word	new	G2537	Rev2:17.31		
 Rev2:17	Rev2:17.t40	word	name,	G3686	Rev2:17.30		
 Rev2:17	Rev2:17.t41	word	known	G1492	Rev2:17.33		
-Rev2:17	Rev2:17.t42	word	only	G1487	Rev2:17.36		
+Rev2:17	Rev2:17.t42	word	only	G1487	Rev2:17.36	Rev2:17.36+Rev2:17.34+Rev2:17.37	
 Rev2:17	Rev2:17.t43	word	to	G3588	Rev2:17.14		
 Rev2:17	Rev2:17.t44	word	the	G3588	Rev2:17.38		
 Rev2:17	Rev2:17.t45	word	[one	G3588	None		
@@ -630,7 +630,7 @@ Rev2:21	Rev2:21.t11	word	her	G846	Rev2:21.14
 Rev2:21	Rev2:21.t12	word	immorality,	G4202	Rev2:21.13		
 Rev2:21	Rev2:21.t13	word	she	G2309	Rev2:21.09		
 Rev2:21	Rev2:21.t14	word	is	G2309	Rev2:21.09		
-Rev2:21	Rev2:21.t15	word	unwilling.	G2309	Rev2:21.09		
+Rev2:21	Rev2:21.t15	word	unwilling.	G2309	Rev2:21.09	Rev2:21.09+Rev2:21.08	
 Rev2:22	Rev2:22.t1	Paragraph Start					
 Rev2:22	Rev2:22.t2	word	Behold,	G2400	Rev2:22.01		
 Rev2:22	Rev2:22.t3	word	I	G906	Rev2:22.02		

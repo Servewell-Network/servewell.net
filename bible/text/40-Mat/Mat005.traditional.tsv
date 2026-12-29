@@ -213,12 +213,12 @@ Mat5:13	Mat5:13.t23	word	salty	G233	Mat5:13.14
 Mat5:13	Mat5:13.t24	word	again?	G233	Mat5:13.14		
 Mat5:13	Mat5:13.t25	word	It	G2480	Mat5:13.17		
 Mat5:13	Mat5:13.t26	word	is	G2480	Mat5:13.17		
-Mat5:13	Mat5:13.t27	word	no	G2480	Mat5:13.17		
+Mat5:13	Mat5:13.t27	word	no	G3762	Mat5:13.16		
 Mat5:13	Mat5:13.t28	word	longer	G2480	Mat5:13.17		
 Mat5:13	Mat5:13.t29	word	good	G2480	Mat5:13.17		
 Mat5:13	Mat5:13.t30	word	for	G1519	Mat5:13.15		
 Mat5:13	Mat5:13.t31	word	[anything],	G3762	None		
-Mat5:13	Mat5:13.t32	word	except	G1487	Mat5:13.19		
+Mat5:13	Mat5:13.t32	word	except	G1487	Mat5:13.19	Mat5:13.19+Mat5:13.20	
 Mat5:13	Mat5:13.t33	word	to	G906	Mat5:13.21		
 Mat5:13	Mat5:13.t34	word	be	G906	Mat5:13.21		
 Mat5:13	Mat5:13.t35	word	thrown	G906	Mat5:13.21		
@@ -241,7 +241,7 @@ Mat5:14	Mat5:14.t11	word	on	G1883	Mat5:14.11
 Mat5:14	Mat5:14.t12	word	a	G3735			Mat5:14.03+Mat5:14.05
 Mat5:14	Mat5:14.t13	word	hill	G3735	Mat5:14.12		
 Mat5:14	Mat5:14.t14	Footnotes	Literally <i>A city lying on a hill</i>				
-Mat5:14	Mat5:14.t15	word	cannot	G1410	Mat5:14.08		
+Mat5:14	Mat5:14.t15	word	cannot	G1410	Mat5:14.08	Mat5:14.08+Mat5:14.07	
 Mat5:14	Mat5:14.t16	word	be	G2928	Mat5:14.10		
 Mat5:14	Mat5:14.t17	word	hidden.	G2928	Mat5:14.10		
 Mat5:15	Mat5:15.t1	word	Neither	G3761	Mat5:15.01		
@@ -333,7 +333,7 @@ Mat5:18	Mat5:18.t8	word	and	G2532	Mat5:18.10
 Mat5:18	Mat5:18.t9	word	earth	G1093	Mat5:18.12		
 Mat5:18	Mat5:18.t10	word	pass	G3928	Mat5:18.20		
 Mat5:18	Mat5:18.t11	word	away,	G3928	Mat5:18.20		
-Mat5:18	Mat5:18.t12	word	not	G3756	Mat5:18.19		
+Mat5:18	Mat5:18.t12	word	not	G3756	Mat5:18.19	Mat5:18.19+Mat5:18.18	
 Mat5:18	Mat5:18.t13	word	a	G1520			Mat5:18.08+Mat5:18.11+Mat5:18.22
 Mat5:18	Mat5:18.t14	word	single	G1520	Mat5:18.14		
 Mat5:18	Mat5:18.t15	word	jot,	G2503	Mat5:18.13		
@@ -411,7 +411,7 @@ Mat5:20	Mat5:20.t14	word	and	G2532	Mat5:20.14
 Mat5:20	Mat5:20.t15	word	Pharisees,	G5330	Mat5:20.15		
 Mat5:20	Mat5:20.t16	word	you	G1525	Mat5:20.18		
 Mat5:20	Mat5:20.t17	word	will	G1525	Mat5:20.18		
-Mat5:20	Mat5:20.t18	word	never	G1525	Mat5:20.18		
+Mat5:20	Mat5:20.t18	word	never	G3361	Mat5:20.17	Mat5:20.17+Mat5:20.16	
 Mat5:20	Mat5:20.t19	word	enter	G1525	Mat5:20.18		
 Mat5:20	Mat5:20.t20	word	the	G3588	Mat5:20.20		
 Mat5:20	Mat5:20.t21	word	kingdom	G932	Mat5:20.21		
@@ -581,7 +581,7 @@ Mat5:26	Mat5:26.t3	word	tell	G3004	Mat5:26.02
 Mat5:26	Mat5:26.t4	word	you,	G4771	Mat5:26.03		
 Mat5:26	Mat5:26.t5	word	you	G1831	Mat5:26.06		
 Mat5:26	Mat5:26.t6	word	will	G1831	Mat5:26.06		
-Mat5:26	Mat5:26.t7	word	not	G1831	Mat5:26.06		
+Mat5:26	Mat5:26.t7	word	not	G3361	Mat5:26.05	Mat5:26.05+Mat5:26.04	
 Mat5:26	Mat5:26.t8	word	get	G1831	Mat5:26.06		
 Mat5:26	Mat5:26.t9	word	out	G1831	Mat5:26.06		
 Mat5:26	Mat5:26.t10	word	until	G2193	Mat5:26.08		
@@ -828,7 +828,7 @@ Mat5:36	Mat5:36.t6	word	your	G4771	Mat5:36.05
 Mat5:36	Mat5:36.t7	word	head,	G2776	Mat5:36.04		
 Mat5:36	Mat5:36.t8	word	for	G3754	Mat5:36.07		
 Mat5:36	Mat5:36.t9	word	you	G1410	Mat5:36.09		
-Mat5:36	Mat5:36.t10	word	cannot	G1410	Mat5:36.09		
+Mat5:36	Mat5:36.t10	word	cannot	G1410	Mat5:36.09	Mat5:36.09+Mat5:36.08	
 Mat5:36	Mat5:36.t11	word	make	G4160	Mat5:36.13		
 Mat5:36	Mat5:36.t12	word	a	G1520			Mat5:36.03
 Mat5:36	Mat5:36.t13	word	single	G1520	Mat5:36.10		

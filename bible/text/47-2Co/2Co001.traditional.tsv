@@ -337,7 +337,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co1:13	2Co1:13.t1	word	For	G1063	2Co1:13.02		
 2Co1:13	2Co1:13.t2	word	we	G1125	2Co1:13.04		
 2Co1:13	2Co1:13.t3	word	do	G1125	2Co1:13.04		
-2Co1:13	2Co1:13.t4	word	not	G1125	2Co1:13.04		
+2Co1:13	2Co1:13.t4	word	not	G3756	2Co1:13.01		
 2Co1:13	2Co1:13.t5	word	write	G1125	2Co1:13.04		
 2Co1:13	2Co1:13.t6	word	you	G1125	2Co1:13.04		
 2Co1:13	2Co1:13.t7	word	anything	G1125	2Co1:13.04		
@@ -463,7 +463,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co1:17	2Co1:17.t26	word	and	G2532	2Co1:17.22		
 2Co1:17	2Co1:17.t27	word	also	G2532	2Co1:17.22		
 2Co1:17	2Co1:17.t28	word	“No,	G3756	2Co1:17.24		
-2Co1:17	2Co1:17.t29	word	no”	G3756	2Co1:17.24		
+2Co1:17	2Co1:17.t29	word	no”	G3756	2Co1:17.25		
 2Co1:17	2Co1:17.t30	End Text	?				
 2Co1:18	2Co1:18.t1	word	But	G1161	2Co1:18.02		
 2Co1:18	2Co1:18.t2	word	[as	G1161	None		

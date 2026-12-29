@@ -456,7 +456,7 @@ Mrk3:24	Mrk3:24.t5	word	divided	G3307	Mrk3:24.06
 Mrk3:24	Mrk3:24.t6	word	against	G1909	Mrk3:24.04		
 Mrk3:24	Mrk3:24.t7	word	itself,	G1438	Mrk3:24.05		
 Mrk3:24	Mrk3:24.t8	word	[it]	G932	None		
-Mrk3:24	Mrk3:24.t9	word	cannot	G1410	Mrk3:24.08		
+Mrk3:24	Mrk3:24.t9	word	cannot	G1410	Mrk3:24.08	Mrk3:24.08+Mrk3:24.07	
 Mrk3:24	Mrk3:24.t10	word	stand.	G2476	Mrk3:24.09		
 Mrk3:25	Mrk3:25.t1	word	If	G1437	Mrk3:25.02		
 Mrk3:25	Mrk3:25.t2	word	a	G3614			Mrk3:25.09
@@ -466,7 +466,7 @@ Mrk3:25	Mrk3:25.t5	word	divided	G3307	Mrk3:25.06
 Mrk3:25	Mrk3:25.t6	word	against	G1909	Mrk3:25.04		
 Mrk3:25	Mrk3:25.t7	word	itself,	G1438	Mrk3:25.05		
 Mrk3:25	Mrk3:25.t8	word	[it]	G3614	None		
-Mrk3:25	Mrk3:25.t9	word	cannot	G1410	Mrk3:25.08		
+Mrk3:25	Mrk3:25.t9	word	cannot	G1410	Mrk3:25.08	Mrk3:25.08+Mrk3:25.07	
 Mrk3:25	Mrk3:25.t10	word	stand.	G2476	Mrk3:25.12		
 Mrk3:26	Mrk3:26.t1	word	And	G2532	Mrk3:26.01		
 Mrk3:26	Mrk3:26.t2	word	if	G1487	Mrk3:26.02		
@@ -478,14 +478,14 @@ Mrk3:26	Mrk3:26.t7	word	rises	G450	Mrk3:26.05
 Mrk3:26	Mrk3:26.t8	word	against	G1909	Mrk3:26.06		
 Mrk3:26	Mrk3:26.t9	word	himself,	G1438	Mrk3:26.07		
 Mrk3:26	Mrk3:26.t10	word	he	G1410	Mrk3:26.11		
-Mrk3:26	Mrk3:26.t11	word	cannot	G1410	Mrk3:26.11		
+Mrk3:26	Mrk3:26.t11	word	cannot	G1410	Mrk3:26.11	Mrk3:26.11+Mrk3:26.10	
 Mrk3:26	Mrk3:26.t12	word	stand;	G2476	Mrk3:26.12		
 Mrk3:26	Mrk3:26.t13	word	[his]	G5056	None		
 Mrk3:26	Mrk3:26.t14	word	end	G5056	Mrk3:26.14		
 Mrk3:26	Mrk3:26.t15	word	has	G2192	Mrk3:26.15		
 Mrk3:26	Mrk3:26.t16	word	come.	G2192	Mrk3:26.15		
 Mrk3:27	Mrk3:27.t1	word	Indeed,	G235	Mrk3:27.01		
-Mrk3:27	Mrk3:27.t2	word	no	G3762	Mrk3:27.04		
+Mrk3:27	Mrk3:27.t2	word	no	G3762	Mrk3:27.04	Mrk3:27.04+Mrk3:27.02	
 Mrk3:27	Mrk3:27.t3	word	one	G3762	Mrk3:27.04		
 Mrk3:27	Mrk3:27.t4	word	can	G1410	Mrk3:27.03		
 Mrk3:27	Mrk3:27.t5	word	enter	G1525	Mrk3:27.10		
@@ -497,7 +497,7 @@ Mrk3:27	Mrk3:27.t10	word	to	G1283	Mrk3:27.14
 Mrk3:27	Mrk3:27.t11	word	steal	G1283	Mrk3:27.14		
 Mrk3:27	Mrk3:27.t12	word	his	G846	Mrk3:27.13		
 Mrk3:27	Mrk3:27.t13	word	possessions	G4632	Mrk3:27.12		
-Mrk3:27	Mrk3:27.t14	word	unless	G1437	Mrk3:27.15		
+Mrk3:27	Mrk3:27.t14	word	unless	G1437	Mrk3:27.15	Mrk3:27.15+Mrk3:27.16	
 Mrk3:27	Mrk3:27.t15	word	he	G1210	Mrk3:27.20		
 Mrk3:27	Mrk3:27.t16	word	first	G1210	Mrk3:27.20		
 Mrk3:27	Mrk3:27.t17	word	ties	G1210	Mrk3:27.20		

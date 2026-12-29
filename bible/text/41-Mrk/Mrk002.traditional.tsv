@@ -59,7 +59,7 @@ Mrk2:3	Mrk2:3.t12	word	[men].	G5064	None
 Mrk2:4	Mrk2:4.t1	word	Since	G2532	Mrk2:4.01		
 Mrk2:4	Mrk2:4.t2	word	they	G1410	Mrk2:4.03		
 Mrk2:4	Mrk2:4.t3	word	were	G1410	Mrk2:4.03		
-Mrk2:4	Mrk2:4.t4	word	unable	G1410	Mrk2:4.03		
+Mrk2:4	Mrk2:4.t4	word	unable	G1410	Mrk2:4.03	Mrk2:4.03+Mrk2:4.02	
 Mrk2:4	Mrk2:4.t5	word	to	G4374	Mrk2:4.04		
 Mrk2:4	Mrk2:4.t6	word	get	G4374	Mrk2:4.04		
 Mrk2:4	Mrk2:4.t7	word	to	G4374	Mrk2:4.04		
@@ -129,7 +129,7 @@ Mrk2:7	Mrk2:7.t11	word	Who	G5101	Mrk2:7.06
 Mrk2:7	Mrk2:7.t12	word	can	G1410	Mrk2:7.07		
 Mrk2:7	Mrk2:7.t13	word	forgive	G863	Mrk2:7.08		
 Mrk2:7	Mrk2:7.t14	word	sins	G266	Mrk2:7.09		
-Mrk2:7	Mrk2:7.t15	word	but	G1487	Mrk2:7.10		
+Mrk2:7	Mrk2:7.t15	word	but	G1487	Mrk2:7.10	Mrk2:7.10+Mrk2:7.11	
 Mrk2:7	Mrk2:7.t16	word	God	G2316	Mrk2:7.14		
 Mrk2:7	Mrk2:7.t17	word	alone?”	G1520	Mrk2:7.12		
 Mrk2:8	Mrk2:8.t1	Paragraph Start					
@@ -455,7 +455,7 @@ Mrk2:19	Mrk2:19.t22	word	is]	G3566	None
 Mrk2:19	Mrk2:19.t23	word	with	G3326	Mrk2:19.25		
 Mrk2:19	Mrk2:19.t24	word	them,	G846	Mrk2:19.26		
 Mrk2:19	Mrk2:19.t25	word	they	G1410	Mrk2:19.28		
-Mrk2:19	Mrk2:19.t26	word	cannot	G1410	Mrk2:19.28		
+Mrk2:19	Mrk2:19.t26	word	cannot	G1410	Mrk2:19.28	Mrk2:19.28+Mrk2:19.27	
 Mrk2:19	Mrk2:19.t27	word	fast.	G3522	Mrk2:19.29		
 Mrk2:20	Mrk2:20.t1	word	But	G1161	Mrk2:20.02		
 Mrk2:20	Mrk2:20.t2	word	the	G2250			Mrk2:20.08+Mrk2:20.15
@@ -584,7 +584,7 @@ Mrk2:24	Mrk2:24.t10	word	they	G4160	Mrk2:24.08
 Mrk2:24	Mrk2:24.t11	word	doing	G4160	Mrk2:24.08		
 Mrk2:24	Mrk2:24.t12	word	what	G3739	Mrk2:24.12		
 Mrk2:24	Mrk2:24.t13	word	is	G1832	Mrk2:24.14		
-Mrk2:24	Mrk2:24.t14	word	unlawful	G1832	Mrk2:24.14		
+Mrk2:24	Mrk2:24.t14	word	unlawful	G1832	Mrk2:24.14	Mrk2:24.14+Mrk2:24.13	
 Mrk2:24	Mrk2:24.t15	word	on	G3588	Mrk2:24.10		
 Mrk2:24	Mrk2:24.t16	word	the	G3588	Mrk2:24.10		
 Mrk2:24	Mrk2:24.t17	word	Sabbath?”	G4521	Mrk2:24.11		
@@ -630,7 +630,7 @@ Mrk2:26	Mrk2:26.t18	Footnotes	Or <i>the Bread of the Presence</i>
 Mrk2:26	Mrk2:26.t19	word	which	G3739	Mrk2:26.18		
 Mrk2:26	Mrk2:26.t20	word	was	G1832	Mrk2:26.20		
 Mrk2:26	Mrk2:26.t21	word	lawful	G1832	Mrk2:26.20		
-Mrk2:26	Mrk2:26.t22	word	only	G1487	Mrk2:26.22		
+Mrk2:26	Mrk2:26.t22	word	only	G1487	Mrk2:26.22	Mrk2:26.22+Mrk2:26.19+Mrk2:26.23	
 Mrk2:26	Mrk2:26.t23	word	for	G3588	Mrk2:26.15		
 Mrk2:26	Mrk2:26.t24	word	the	G3588	Mrk2:26.24		
 Mrk2:26	Mrk2:26.t25	word	priests.	G2409	Mrk2:26.25		

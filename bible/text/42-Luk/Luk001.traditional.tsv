@@ -293,7 +293,7 @@ Luk1:15	Luk1:15.t10	word	the	G3588	Luk1:15.05
 Luk1:15	Luk1:15.t11	word	Lord.	G2962	Luk1:15.06		
 Luk1:15	Luk1:15.t12	word	He	G4095	Luk1:15.13		
 Luk1:15	Luk1:15.t13	word	shall	G4095	Luk1:15.13		
-Luk1:15	Luk1:15.t14	word	never	G4095	Luk1:15.13		
+Luk1:15	Luk1:15.t14	word	never	G3361	Luk1:15.12	Luk1:15.12+Luk1:15.11	
 Luk1:15	Luk1:15.t15	word	take	G4095	Luk1:15.13		
 Luk1:15	Luk1:15.t16	word	wine	G3631	Luk1:15.08		
 Luk1:15	Luk1:15.t17	word	[or]	G2532	None		
@@ -434,7 +434,7 @@ Luk1:20	Luk1:20.t4	word	will	G1510	Luk1:20.03
 Luk1:20	Luk1:20.t5	word	be	G1510	Luk1:20.03		
 Luk1:20	Luk1:20.t6	word	silent	G4623	Luk1:20.04		
 Luk1:20	Luk1:20.t7	word	and	G2532	Luk1:20.05		
-Luk1:20	Luk1:20.t8	word	unable	G1410	Luk1:20.07		
+Luk1:20	Luk1:20.t8	word	unable	G1410	Luk1:20.07	Luk1:20.07+Luk1:20.06	
 Luk1:20	Luk1:20.t9	word	to	G2980	Luk1:20.08		
 Luk1:20	Luk1:20.t10	word	speak	G2980	Luk1:20.08		
 Luk1:20	Luk1:20.t11	word	until	G891	Luk1:20.09		
@@ -447,7 +447,7 @@ Luk1:20	Luk1:20.t17	word	pass,	G1096	Luk1:20.12
 Luk1:20	Luk1:20.t18	word	because	G473	Luk1:20.14		
 Luk1:20	Luk1:20.t19	word	you	G4100	Luk1:20.17		
 Luk1:20	Luk1:20.t20	word	did	G4100	Luk1:20.17		
-Luk1:20	Luk1:20.t21	word	not	G4100	Luk1:20.17		
+Luk1:20	Luk1:20.t21	word	not	G3756	Luk1:20.16		
 Luk1:20	Luk1:20.t22	word	believe	G4100	Luk1:20.17		
 Luk1:20	Luk1:20.t23	word	my	G1473	Luk1:20.20		
 Luk1:20	Luk1:20.t24	word	words,	G3056	Luk1:20.19		
@@ -483,7 +483,7 @@ Luk1:22	Luk1:22.t3	word	came	G1831	Luk1:22.01
 Luk1:22	Luk1:22.t4	word	out	G1831	Luk1:22.01		
 Luk1:22	Luk1:22.t5	word	[and]	G1410	None		
 Luk1:22	Luk1:22.t6	word	was	G1410	Luk1:22.17		
-Luk1:22	Luk1:22.t7	word	unable	G1410	Luk1:22.04		
+Luk1:22	Luk1:22.t7	word	unable	G1410	Luk1:22.04	Luk1:22.04+Luk1:22.03	
 Luk1:22	Luk1:22.t8	word	to	G2980	Luk1:22.05		
 Luk1:22	Luk1:22.t9	word	speak	G2980	Luk1:22.05		
 Luk1:22	Luk1:22.t10	word	to	G846	Luk1:22.05		
@@ -731,7 +731,7 @@ Luk1:34	Luk1:34.t10	word	“since	G1893	Luk1:34.10
 Luk1:34	Luk1:34.t11	word	I	G1097	Luk1:34.13		
 Luk1:34	Luk1:34.t12	word	am	G1097	Luk1:34.13		
 Luk1:34	Luk1:34.t13	word	a	G1097			Luk1:34.05
-Luk1:34	Luk1:34.t14	word	virgin?”	G1097	Luk1:34.13		
+Luk1:34	Luk1:34.t14	word	virgin?”	G1097	Luk1:34.13	Luk1:34.13+Luk1:34.12	
 Luk1:35	Luk1:35.t1	Paragraph Start					
 Luk1:35	Luk1:35.t2	word	The	G3588	Luk1:35.03		
 Luk1:35	Luk1:35.t3	word	angel	G32	Luk1:35.04		

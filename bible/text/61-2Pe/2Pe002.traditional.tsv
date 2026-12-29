@@ -72,7 +72,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Pe2:3	2Pe2:3.t15	word	verdict	G2917	2Pe2:3.10		
 2Pe2:3	2Pe2:3.t16	word	against	G3739	2Pe2:3.08		
 2Pe2:3	2Pe2:3.t17	word	them	G3739	2Pe2:3.08		
-2Pe2:3	2Pe2:3.t18	word	remains	G691	2Pe2:3.13		
+2Pe2:3	2Pe2:3.t18	word	remains	G691	2Pe2:3.13	2Pe2:3.13+2Pe2:3.12	
 2Pe2:3	2Pe2:3.t19	word	in	G691	2Pe2:3.13		
 2Pe2:3	2Pe2:3.t20	word	force,	G691	2Pe2:3.13		
 2Pe2:3	2Pe2:3.t21	word	and	G2532	2Pe2:3.14		
@@ -257,7 +257,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Pe2:10	2Pe2:10.t22	word	self-willed,	G829	2Pe2:10.14		
 2Pe2:10	2Pe2:10.t23	word	they	G5141	2Pe2:10.17		
 2Pe2:10	2Pe2:10.t24	word	are	G5141	2Pe2:10.17		
-2Pe2:10	2Pe2:10.t25	word	unafraid	G5141	2Pe2:10.17		
+2Pe2:10	2Pe2:10.t25	word	unafraid	G5141	2Pe2:10.17	2Pe2:10.17+2Pe2:10.16	
 2Pe2:10	2Pe2:10.t26	word	to	G987	2Pe2:10.18		
 2Pe2:10	2Pe2:10.t27	word	slander	G987	2Pe2:10.18		
 2Pe2:10	2Pe2:10.t28	word	glorious	G1391	2Pe2:10.15		

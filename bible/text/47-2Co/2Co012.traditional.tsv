@@ -52,7 +52,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co12:2	2Co12:2.t27	word	[it]	G4983	None		
 2Co12:2	2Co12:2.t28	word	I	G1492	2Co12:2.18		
 2Co12:2	2Co12:2.t29	word	do	G1492	2Co12:2.18		
-2Co12:2	2Co12:2.t30	word	not	G1492	2Co12:2.17		
+2Co12:2	2Co12:2.t30	word	not	G1492	2Co12:2.17	2Co12:2.17+2Co12:2.11	
 2Co12:2	2Co12:2.t31	word	know,	G1492	2Co12:2.18		
 2Co12:2	2Co12:2.t32	word	[but]	G2316	None		
 2Co12:2	2Co12:2.t33	word	God	G2316	2Co12:2.20		
@@ -166,7 +166,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co12:7	2Co12:7.t8	Paragraph Start					
 2Co12:7	2Co12:7.t9	word	So	G1352	2Co12:7.06		
 2Co12:7	2Co12:7.t10	word	to	G2443	2Co12:7.07		
-2Co12:7	2Co12:7.t11	word	keep	G5229	2Co12:7.09		
+2Co12:7	2Co12:7.t11	word	keep	G5229	2Co12:7.09	2Co12:7.09+2Co12:7.08	
 2Co12:7	2Co12:7.t12	word	me	G5229	2Co12:7.09		
 2Co12:7	2Co12:7.t13	word	from	G5229	2Co12:7.09		
 2Co12:7	2Co12:7.t14	word	becoming	G5229	2Co12:7.09		
@@ -360,14 +360,14 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co12:14	2Co12:14.t13	word	and	G2532	2Co12:14.09		
 2Co12:14	2Co12:14.t14	word	I	G2655	2Co12:14.11		
 2Co12:14	2Co12:14.t15	word	will	G2655	2Co12:14.11		
-2Co12:14	2Co12:14.t16	word	not	G2655	2Co12:14.11		
+2Co12:14	2Co12:14.t16	word	not	G3756	2Co12:14.10		
 2Co12:14	2Co12:14.t17	word	be	G2655	2Co12:14.11		
 2Co12:14	2Co12:14.t18	word	a	G2655			2Co12:14.16+2Co12:14.23+2Co12:14.25+2Co12:14.29+2Co12:14.31
 2Co12:14	2Co12:14.t19	word	burden,	G2655	2Co12:14.11		
 2Co12:14	2Co12:14.t20	word	because	G1063	2Co12:14.14		
 2Co12:14	2Co12:14.t21	word	I	G2212	2Co12:14.15		
 2Co12:14	2Co12:14.t22	word	am	G2212	2Co12:14.15		
-2Co12:14	2Co12:14.t23	word	not	G2212	2Co12:14.15		
+2Co12:14	2Co12:14.t23	word	not	G3756	2Co12:14.13		
 2Co12:14	2Co12:14.t24	word	seeking	G2212	2Co12:14.15		
 2Co12:14	2Co12:14.t25	word	your	G4771	2Co12:14.17		
 2Co12:14	2Co12:14.t26	word	[possessions],	G3588	None		
@@ -376,7 +376,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co12:14	2Co12:14.t29	word	For	G1063	2Co12:14.21		
 2Co12:14	2Co12:14.t30	word	children	G5043	2Co12:14.24		
 2Co12:14	2Co12:14.t31	word	should	G3784	2Co12:14.22		
-2Co12:14	2Co12:14.t32	word	not	G3784	2Co12:14.22		
+2Co12:14	2Co12:14.t32	word	not	G3756	2Co12:14.20		
 2Co12:14	2Co12:14.t33	word	have	G3784	2Co12:14.22		
 2Co12:14	2Co12:14.t34	word	to	G2343	2Co12:14.07		
 2Co12:14	2Co12:14.t35	word	save	G2343	2Co12:14.27		
@@ -443,7 +443,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co12:17	2Co12:17.t3	word	exploit	G4122	2Co12:17.09		
 2Co12:17	2Co12:17.t4	word	you	G4771	2Co12:17.10		
 2Co12:17	2Co12:17.t5	word	by	G1223	2Co12:17.07		
-2Co12:17	2Co12:17.t6	word	anyone	G5100	2Co12:17.02		
+2Co12:17	2Co12:17.t6	word	anyone	G5100	2Co12:17.02	2Co12:17.02+2Co12:17.01	
 2Co12:17	2Co12:17.t7	word	I	G649	2Co12:17.04		
 2Co12:17	2Co12:17.t8	word	sent	G649	2Co12:17.04		
 2Co12:17	2Co12:17.t9	word	you?	G4771	2Co12:17.06		
@@ -469,7 +469,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co12:18	2Co12:18.t20	word	way]?	G3385	None		
 2Co12:18	2Co12:18.t21	word	Did	G4043	2Co12:18.15		
 2Co12:18	2Co12:18.t22	word	we	G4043	2Co12:18.15		
-2Co12:18	2Co12:18.t23	word	not	G4043	2Co12:18.15		
+2Co12:18	2Co12:18.t23	word	not	G3756	2Co12:18.16		
 2Co12:18	2Co12:18.t24	word	walk	G4043	2Co12:18.15		
 2Co12:18	2Co12:18.t25	word	in	G3588	2Co12:18.12		
 2Co12:18	2Co12:18.t26	word	the	G3588	2Co12:18.12		
@@ -516,14 +516,14 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co12:20	2Co12:20.t1	word	For	G1063	2Co12:20.02		
 2Co12:20	2Co12:20.t2	word	I	G5399	2Co12:20.01		
 2Co12:20	2Co12:20.t3	word	am	G5399	2Co12:20.01		
-2Co12:20	2Co12:20.t4	word	afraid	G5399	2Co12:20.01		
+2Co12:20	2Co12:20.t4	word	afraid	G5399	2Co12:20.01	2Co12:20.01+2Co12:20.03	
 2Co12:20	2Co12:20.t5	word	[that]	G3361	None		
 2Co12:20	2Co12:20.t6	word	when	G2064	2Co12:20.05		
 2Co12:20	2Co12:20.t7	word	I	G2064	2Co12:20.05		
 2Co12:20	2Co12:20.t8	word	come,	G2064	2Co12:20.05		
 2Co12:20	2Co12:20.t9	word	I	G2147	2Co12:20.08		
 2Co12:20	2Co12:20.t10	word	may	G2147	2Co12:20.09		
-2Co12:20	2Co12:20.t11	word	not	G2147	2Co12:20.09		
+2Co12:20	2Co12:20.t11	word	not	G3756	2Co12:20.06		
 2Co12:20	2Co12:20.t12	word	find	G2147	2Co12:20.09		
 2Co12:20	2Co12:20.t13	word	you	G4771	2Co12:20.10		
 2Co12:20	2Co12:20.t14	word	as	G3634	2Co12:20.14		
@@ -532,7 +532,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co12:20	2Co12:20.t17	word	and	G2504	2Co12:20.11		
 2Co12:20	2Co12:20.t18	word	you	G4771	2Co12:20.10		
 2Co12:20	2Co12:20.t19	word	may	G2147	2Co12:20.12		
-2Co12:20	2Co12:20.t20	word	not	G2147	2Co12:20.12		
+2Co12:20	2Co12:20.t20	word	not	G3756	2Co12:20.15		
 2Co12:20	2Co12:20.t21	word	find	G2147	2Co12:20.12		
 2Co12:20	2Co12:20.t22	word	{me}	G2147	None		
 2Co12:20	2Co12:20.t23	word	as	G3634	2Co12:20.14		

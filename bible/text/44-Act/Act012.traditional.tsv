@@ -204,7 +204,7 @@ Act12:9	Act12:9.t6	word	out,	G1831	Act12:9.02
 Act12:9	Act12:9.t7	word	[but]	G2532	None		
 Act12:9	Act12:9.t8	word	he	G1492	Act12:9.16		
 Act12:9	Act12:9.t9	word	was	G1492	Act12:9.16		
-Act12:9	Act12:9.t10	word	unaware	G1492	Act12:9.07		
+Act12:9	Act12:9.t10	word	unaware	G1492	Act12:9.07	Act12:9.07+Act12:9.06	
 Act12:9	Act12:9.t11	word	that	G3754	Act12:9.08		
 Act12:9	Act12:9.t12	word	what	G3588	Act12:9.11		
 Act12:9	Act12:9.t13	word	the	G3588	Act12:9.14		
@@ -352,7 +352,7 @@ Act12:14	Act12:14.t8	word	so	G5479	Act12:14.09
 Act12:14	Act12:14.t9	word	overjoyed	G5479	Act12:14.09		
 Act12:14	Act12:14.t10	word	[that]	G5479	None		
 Act12:14	Act12:14.t11	word	she	G455	Act12:14.11		
-Act12:14	Act12:14.t12	word	forgot	G455	Act12:14.11		
+Act12:14	Act12:14.t12	word	forgot	G455	Act12:14.11	Act12:14.11+Act12:14.10	
 Act12:14	Act12:14.t13	word	to	G455	Act12:14.11		
 Act12:14	Act12:14.t14	word	open	G455	Act12:14.11		
 Act12:14	Act12:14.t15	word	the	G3588	Act12:14.12		

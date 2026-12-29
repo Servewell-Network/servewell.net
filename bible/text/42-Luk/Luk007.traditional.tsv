@@ -770,7 +770,7 @@ Luk7:32	Luk7:32.t22	Paragraph Start
 Luk7:32	Luk7:32.t23	word	and	G2532	Luk7:32.12		
 Luk7:32	Luk7:32.t24	word	you	G3738	Luk7:32.18		
 Luk7:32	Luk7:32.t25	word	did	G3738	Luk7:32.18		
-Luk7:32	Luk7:32.t26	word	not	G3738	Luk7:32.18		
+Luk7:32	Luk7:32.t26	word	not	G3756	Luk7:32.17		
 Luk7:32	Luk7:32.t27	word	dance;	G3738	Luk7:32.18		
 Luk7:32	Luk7:32.t28	Paragraph Start					
 Luk7:32	Luk7:32.t29	word	we	G2354	Luk7:32.19		
@@ -781,7 +781,7 @@ Luk7:32	Luk7:32.t33	Paragraph Start
 Luk7:32	Luk7:32.t34	word	and	G2532	Luk7:32.21		
 Luk7:32	Luk7:32.t35	word	you	G2799	Luk7:32.20		
 Luk7:32	Luk7:32.t36	word	did	G2799	Luk7:32.23		
-Luk7:32	Luk7:32.t37	word	not	G2799	Luk7:32.23		
+Luk7:32	Luk7:32.t37	word	not	G3756	Luk7:32.22		
 Luk7:32	Luk7:32.t38	word	weep.’	G2799	Luk7:32.23		
 Luk7:33	Luk7:33.t1	Paragraph Start					
 Luk7:33	Luk7:33.t2	word	For	G1063	Luk7:33.02		
@@ -996,7 +996,7 @@ Luk7:41	Luk7:41.t20	word	fifty.	G4004	Luk7:41.14
 Luk7:42	Luk7:42.t1	word	[When]	G846	None		
 Luk7:42	Luk7:42.t2	word	they	G846	Luk7:42.04		
 Luk7:42	Luk7:42.t3	word	were	G2192	Luk7:42.02		
-Luk7:42	Luk7:42.t4	word	unable	G2192	Luk7:42.02		
+Luk7:42	Luk7:42.t4	word	unable	G2192	Luk7:42.02	Luk7:42.02+Luk7:42.01	
 Luk7:42	Luk7:42.t5	word	to	G591	Luk7:42.05		
 Luk7:42	Luk7:42.t6	word	repay	G591	Luk7:42.05		
 Luk7:42	Luk7:42.t7	word	[him],	G591	None		
@@ -1078,7 +1078,7 @@ Luk7:44	Luk7:44.t43	word	her	G846	Luk7:44.39
 Luk7:44	Luk7:44.t44	word	hair.	G2359	Luk7:44.36		
 Luk7:45	Luk7:45.t1	word	You	G1325	Luk7:45.04		
 Luk7:45	Luk7:45.t2	word	did	G1325	Luk7:45.04		
-Luk7:45	Luk7:45.t3	word	not	G1325	Luk7:45.04		
+Luk7:45	Luk7:45.t3	word	not	G3756	Luk7:45.03		
 Luk7:45	Luk7:45.t4	word	greet	G1325	Luk7:45.04		
 Luk7:45	Luk7:45.t5	word	Me	G1473	Luk7:45.02		
 Luk7:45	Luk7:45.t6	word	with	G5370	Luk7:45.01		
@@ -1087,7 +1087,7 @@ Luk7:45	Luk7:45.t8	word	kiss,	G5370	Luk7:45.01
 Luk7:45	Luk7:45.t9	word	but	G1161	Luk7:45.06		
 Luk7:45	Luk7:45.t10	word	she	G3778	Luk7:45.11		
 Luk7:45	Luk7:45.t11	word	has	G1257	Luk7:45.11		
-Luk7:45	Luk7:45.t12	word	not	G1257	Luk7:45.11		
+Luk7:45	Luk7:45.t12	word	not	G3756	Luk7:45.10		
 Luk7:45	Luk7:45.t13	word	stopped	G1257	Luk7:45.11		
 Luk7:45	Luk7:45.t14	word	kissing	G2705	Luk7:45.12		
 Luk7:45	Luk7:45.t15	word	My	G1473	Luk7:45.13		

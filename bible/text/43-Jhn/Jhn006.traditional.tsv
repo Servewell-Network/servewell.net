@@ -437,7 +437,7 @@ Jhn6:22	Jhn6:22.t16	word	the	G3588	Jhn6:22.08
 Jhn6:22	Jhn6:22.t17	word	sea	G2281	Jhn6:22.09		
 Jhn6:22	Jhn6:22.t18	word	realized	G3708	Jhn6:22.10		
 Jhn6:22	Jhn6:22.t19	word	that	G3754	Jhn6:22.11		
-Jhn6:22	Jhn6:22.t20	word	only	G1487	Jhn6:22.17		
+Jhn6:22	Jhn6:22.t20	word	only	G1487	Jhn6:22.17	Jhn6:22.17+Jhn6:22.14+Jhn6:22.18	
 Jhn6:22	Jhn6:22.t21	word	one	G1520	Jhn6:22.19		
 Jhn6:22	Jhn6:22.t22	word	boat	G4142	Jhn6:22.12		
 Jhn6:22	Jhn6:22.t23	word	had	G1510	Jhn6:22.15		
@@ -447,7 +447,7 @@ Jhn6:22	Jhn6:22.t26	word	and	G2532	Jhn6:22.27
 Jhn6:22	Jhn6:22.t27	word	that	G3754	Jhn6:22.11		
 Jhn6:22	Jhn6:22.t28	word	Jesus	G2424	Jhn6:22.35		
 Jhn6:22	Jhn6:22.t29	word	had	G4897	Jhn6:22.30		
-Jhn6:22	Jhn6:22.t30	word	not	G4897	Jhn6:22.30		
+Jhn6:22	Jhn6:22.t30	word	not	G3756	Jhn6:22.29		
 Jhn6:22	Jhn6:22.t31	word	boarded	G4897	Jhn6:22.30		
 Jhn6:22	Jhn6:22.t32	word	[it]	G4143	None		
 Jhn6:22	Jhn6:22.t33	word	{with}	G846	None		
@@ -754,7 +754,7 @@ Jhn6:35	Jhn6:35.t12	word	comes	G2064	Jhn6:35.13
 Jhn6:35	Jhn6:35.t13	word	to	G4314	Jhn6:35.14		
 Jhn6:35	Jhn6:35.t14	word	Me	G1473	Jhn6:35.15		
 Jhn6:35	Jhn6:35.t15	word	will	G3983	Jhn6:35.26		
-Jhn6:35	Jhn6:35.t16	word	never	G3983	Jhn6:35.18		
+Jhn6:35	Jhn6:35.t16	word	never	G3361	Jhn6:35.17	Jhn6:35.17+Jhn6:35.16	
 Jhn6:35	Jhn6:35.t17	word	hunger,	G3983	Jhn6:35.18		
 Jhn6:35	Jhn6:35.t18	word	and	G2532	Jhn6:35.19		
 Jhn6:35	Jhn6:35.t19	word	whoever	G3588	Jhn6:35.10		
@@ -762,7 +762,7 @@ Jhn6:35	Jhn6:35.t20	word	believes	G4100	Jhn6:35.21
 Jhn6:35	Jhn6:35.t21	word	in	G1519	Jhn6:35.22		
 Jhn6:35	Jhn6:35.t22	word	Me	G1473	Jhn6:35.23		
 Jhn6:35	Jhn6:35.t23	word	will	G1372	Jhn6:35.26		
-Jhn6:35	Jhn6:35.t24	word	never	G1372	Jhn6:35.26		
+Jhn6:35	Jhn6:35.t24	word	never	G3361	Jhn6:35.25	Jhn6:35.25+Jhn6:35.24	
 Jhn6:35	Jhn6:35.t25	word	thirst.	G1372	Jhn6:35.26		
 Jhn6:36	Jhn6:36.t1	word	But	G235	Jhn6:36.01		
 Jhn6:36	Jhn6:36.t2	word	[as]	G2036	None		
@@ -798,7 +798,7 @@ Jhn6:37	Jhn6:37.t16	word	to	G4314	Jhn6:37.13
 Jhn6:37	Jhn6:37.t17	word	Me	G1473	Jhn6:37.14		
 Jhn6:37	Jhn6:37.t18	word	I	G1544	Jhn6:37.17		
 Jhn6:37	Jhn6:37.t19	word	will	G1544	Jhn6:37.17		
-Jhn6:37	Jhn6:37.t20	word	never	G1544	Jhn6:37.17		
+Jhn6:37	Jhn6:37.t20	word	never	G3361	Jhn6:37.16	Jhn6:37.16+Jhn6:37.15	
 Jhn6:37	Jhn6:37.t21	word	drive	G1544	Jhn6:37.17		
 Jhn6:37	Jhn6:37.t22	word	away.	G1854	Jhn6:37.18		
 Jhn6:38	Jhn6:38.t1	word	For	G3754	Jhn6:38.01		
@@ -955,7 +955,7 @@ Jhn6:44	Jhn6:44.t4	word	can	G1410	Jhn6:44.02
 Jhn6:44	Jhn6:44.t5	word	come	G2064	Jhn6:44.03		
 Jhn6:44	Jhn6:44.t6	word	to	G4314	Jhn6:44.04		
 Jhn6:44	Jhn6:44.t7	word	Me	G1473	Jhn6:44.05		
-Jhn6:44	Jhn6:44.t8	word	unless	G1437	Jhn6:44.06		
+Jhn6:44	Jhn6:44.t8	word	unless	G1437	Jhn6:44.06	Jhn6:44.06+Jhn6:44.07	
 Jhn6:44	Jhn6:44.t9	word	the	G3588	Jhn6:44.08		
 Jhn6:44	Jhn6:44.t10	word	Father	G3962	Jhn6:44.09		
 Jhn6:44	Jhn6:44.t11	word	who	G3588	Jhn6:44.10		
@@ -1008,7 +1008,7 @@ Jhn6:46	Jhn6:46.t4	word	has	G3708	Jhn6:46.05
 Jhn6:46	Jhn6:46.t5	word	seen	G3708	Jhn6:46.05		
 Jhn6:46	Jhn6:46.t6	word	the	G3588	Jhn6:46.03		
 Jhn6:46	Jhn6:46.t7	word	Father	G3962	Jhn6:46.04		
-Jhn6:46	Jhn6:46.t8	word	except	G1487	Jhn6:46.07		
+Jhn6:46	Jhn6:46.t8	word	except	G1487	Jhn6:46.07	Jhn6:46.07+Jhn6:46.08	
 Jhn6:46	Jhn6:46.t9	word	the	G3588	Jhn6:46.09		
 Jhn6:46	Jhn6:46.t10	word	[One	G3588	None		
 Jhn6:46	Jhn6:46.t11	word	who]	G3588	None		
@@ -1336,7 +1336,7 @@ Jhn6:63	Jhn6:63.t5	word	life;	G2227	Jhn6:63.05
 Jhn6:63	Jhn6:63.t6	word	the	G3588	Jhn6:63.06		
 Jhn6:63	Jhn6:63.t7	word	flesh	G4561	Jhn6:63.07		
 Jhn6:63	Jhn6:63.t8	word	profits	G5623	Jhn6:63.09		
-Jhn6:63	Jhn6:63.t9	word	nothing.	G3762	Jhn6:63.10		
+Jhn6:63	Jhn6:63.t9	word	nothing.	G3762	Jhn6:63.10	Jhn6:63.10+Jhn6:63.08	
 Jhn6:63	Jhn6:63.t10	word	The	G3588	Jhn6:63.11		
 Jhn6:63	Jhn6:63.t11	word	words	G4487	Jhn6:63.12		
 Jhn6:63	Jhn6:63.t12	word	I	G1473	Jhn6:63.14		
@@ -1358,7 +1358,7 @@ Jhn6:64	Jhn6:64.t5	word	of	G1537	Jhn6:64.03
 Jhn6:64	Jhn6:64.t6	word	you	G4771	Jhn6:64.04		
 Jhn6:64	Jhn6:64.t7	word	who	G3739	Jhn6:64.06		
 Jhn6:64	Jhn6:64.t8	word	do	G4100	Jhn6:64.08		
-Jhn6:64	Jhn6:64.t9	word	not	G4100	Jhn6:64.08		
+Jhn6:64	Jhn6:64.t9	word	not	G3756	Jhn6:64.07		
 Jhn6:64	Jhn6:64.t10	word	believe.”	G4100	Jhn6:64.08		
 Jhn6:64	Jhn6:64.t11	End Text	</span>				
 Jhn6:64	Jhn6:64.t12	word	(For	G1063	Jhn6:64.10		
@@ -1372,7 +1372,7 @@ Jhn6:64	Jhn6:64.t19	word	which	G5101	Jhn6:64.15
 Jhn6:64	Jhn6:64.t20	word	of	G3588	Jhn6:64.17		
 Jhn6:64	Jhn6:64.t21	word	them	G3588	Jhn6:64.17		
 Jhn6:64	Jhn6:64.t22	word	did	G4100	Jhn6:64.19		
-Jhn6:64	Jhn6:64.t23	word	not	G4100	Jhn6:64.19		
+Jhn6:64	Jhn6:64.t23	word	not	G3361	Jhn6:64.18		
 Jhn6:64	Jhn6:64.t24	word	believe	G4100	Jhn6:64.19		
 Jhn6:64	Jhn6:64.t25	word	and	G2532	Jhn6:64.20		
 Jhn6:64	Jhn6:64.t26	word	who	G5101	Jhn6:64.21		
@@ -1397,7 +1397,7 @@ Jhn6:65	Jhn6:65.t15	word	can	G1410	Jhn6:65.09
 Jhn6:65	Jhn6:65.t16	word	come	G2064	Jhn6:65.10		
 Jhn6:65	Jhn6:65.t17	word	to	G4314	Jhn6:65.11		
 Jhn6:65	Jhn6:65.t18	word	Me	G1473	Jhn6:65.12		
-Jhn6:65	Jhn6:65.t19	word	unless	G1437	Jhn6:65.13		
+Jhn6:65	Jhn6:65.t19	word	unless	G1437	Jhn6:65.13	Jhn6:65.13+Jhn6:65.14	
 Jhn6:65	Jhn6:65.t20	word	the	G3588	Jhn6:65.19		
 Jhn6:65	Jhn6:65.t21	word	Father	G3962	Jhn6:65.20		
 Jhn6:65	Jhn6:65.t22	word	has	G1325	Jhn6:65.16		

@@ -271,10 +271,10 @@ Luk22:16	Luk22:16.t4	word	you	G4771	Luk22:16.03
 Luk22:16	Luk22:16.t5	word	that	G3754	Luk22:16.04		
 Luk22:16	Luk22:16.t6	word	I	G5315	Luk22:16.08		
 Luk22:16	Luk22:16.t7	word	will	G5315	Luk22:16.08		
-Luk22:16	Luk22:16.t8	word	not	G5315	Luk22:16.07		
+Luk22:16	Luk22:16.t8	word	not	G5315	Luk22:16.07	Luk22:16.07+Luk22:16.06	
 Luk22:16	Luk22:16.t9	word	eat	G5315	Luk22:16.08		
 Luk22:16	Luk22:16.t10	word	it	G846	Luk22:16.10		
-Luk22:16	Luk22:16.t11	word	again	G2193	Luk22:16.11		
+Luk22:16	Luk22:16.t11	word	again	G3756	Luk22:16.05		
 Luk22:16	Luk22:16.t12	word	until	G2193	Luk22:16.11		
 Luk22:16	Luk22:16.t13	word	it	G4137	Luk22:16.10		
 Luk22:16	Luk22:16.t14	word	is	G4137	Luk22:16.13		
@@ -310,7 +310,7 @@ Luk22:18	Luk22:18.t4	word	you	G4771	Luk22:18.03
 Luk22:18	Luk22:18.t5	word	that	G3754	Luk22:18.04		
 Luk22:18	Luk22:18.t6	word	I	G4095	Luk22:18.07		
 Luk22:18	Luk22:18.t7	word	will	G4095	Luk22:18.07		
-Luk22:18	Luk22:18.t8	word	not	G4095	Luk22:18.06		
+Luk22:18	Luk22:18.t8	word	not	G4095	Luk22:18.06	Luk22:18.06+Luk22:18.05	
 Luk22:18	Luk22:18.t9	word	drink	G4095	Luk22:18.07		
 Luk22:18	Luk22:18.t10	word	of	G575	Luk22:18.11		
 Luk22:18	Luk22:18.t11	word	the	G3588	Luk22:18.12		
@@ -658,7 +658,7 @@ Luk22:34	Luk22:34.t9	word	Peter,	G4074	Luk22:34.06
 Luk22:34	Luk22:34.t10	word	[the]	G220	None		
 Luk22:34	Luk22:34.t11	word	rooster	G220	Luk22:34.11		
 Luk22:34	Luk22:34.t12	word	{will}	G3756	None		
-Luk22:34	Luk22:34.t13	word	not	G3756	Luk22:34.16		
+Luk22:34	Luk22:34.t13	word	not	G3361	Luk22:34.08	Luk22:34.08+Luk22:34.07	
 Luk22:34	Luk22:34.t14	word	crow	G5455	Luk22:34.09		
 Luk22:34	Luk22:34.t15	word	today	G4594	Luk22:34.10		
 Luk22:34	Luk22:34.t16	word	until	G2193	Luk22:34.12		
@@ -721,7 +721,7 @@ Luk22:36	Luk22:36.t20	word	bag;	G4082	Luk22:36.12
 Luk22:36	Luk22:36.t21	word	and	G2532	Luk22:36.13		
 Luk22:36	Luk22:36.t22	word	the	G3588			Luk22:36.06+Luk22:36.14+Luk22:36.18
 Luk22:36	Luk22:36.t23	word	[one]	G3588	None		
-Luk22:36	Luk22:36.t24	word	without	G2192	Luk22:36.16		
+Luk22:36	Luk22:36.t24	word	without	G2192	Luk22:36.16	Luk22:36.16+Luk22:36.15	
 Luk22:36	Luk22:36.t25	word	a	G3162			Luk22:36.06+Luk22:36.14+Luk22:36.18
 Luk22:36	Luk22:36.t26	word	sword	G3162	Luk22:36.23		
 Luk22:36	Luk22:36.t27	word	should	G4453	Luk22:36.22		
@@ -1365,7 +1365,7 @@ Luk22:67	Luk22:67.t14	word	tell	G2036	Luk22:67.14
 Luk22:67	Luk22:67.t15	word	you,	G4771	Luk22:67.13		
 Luk22:67	Luk22:67.t16	word	you	G4100	Luk22:67.13		
 Luk22:67	Luk22:67.t17	word	will	G4100	Luk22:67.17		
-Luk22:67	Luk22:67.t18	word	not	G4100	Luk22:67.16		
+Luk22:67	Luk22:67.t18	word	not	G4100	Luk22:67.16	Luk22:67.16+Luk22:67.15	
 Luk22:67	Luk22:67.t19	word	believe.	G4100	Luk22:67.17		
 Luk22:68	Luk22:68.t1	word	And	G1161	Luk22:68.03		
 Luk22:68	Luk22:68.t2	word	if	G1437	Luk22:68.01		
@@ -1376,7 +1376,7 @@ Luk22:68	Luk22:68.t6	word	a	G2065	None
 Luk22:68	Luk22:68.t7	word	question,	G2065	Luk22:68.04		
 Luk22:68	Luk22:68.t8	word	you	G611	Luk22:68.07		
 Luk22:68	Luk22:68.t9	word	will	G611	Luk22:68.07		
-Luk22:68	Luk22:68.t10	word	not	G611	Luk22:68.07		
+Luk22:68	Luk22:68.t10	word	not	G3361	Luk22:68.06	Luk22:68.06+Luk22:68.05	
 Luk22:68	Luk22:68.t11	word	answer.	G611	Luk22:68.07		
 Luk22:69	Luk22:69.t1	word	But	G1161	Luk22:69.04		
 Luk22:69	Luk22:69.t2	word	from	G575	Luk22:69.01		

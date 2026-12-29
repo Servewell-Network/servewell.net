@@ -58,11 +58,11 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co4:4	1Co4:4.t1	word	My	G4894	1Co4:4.03		
 1Co4:4	1Co4:4.t2	word	conscience	G4894	1Co4:4.03		
 1Co4:4	1Co4:4.t3	word	is	G4894	1Co4:4.15		
-1Co4:4	1Co4:4.t4	word	clear,	G4894	1Co4:4.03		
+1Co4:4	1Co4:4.t4	word	clear,	G4894	1Co4:4.03	1Co4:4.03+1Co4:4.01	
 1Co4:4	1Co4:4.t5	word	but	G235	1Co4:4.05		
 1Co4:4	1Co4:4.t6	word	that	G3778	1Co4:4.08		
 1Co4:4	1Co4:4.t7	word	does	G1344	1Co4:4.09		
-1Co4:4	1Co4:4.t8	word	not	G1344	1Co4:4.09		
+1Co4:4	1Co4:4.t8	word	not	G3756	1Co4:4.06		
 1Co4:4	1Co4:4.t9	word	vindicate	G1344	1Co4:4.09		
 1Co4:4	1Co4:4.t10	word	me.	G1344	1Co4:4.09		
 1Co4:4	1Co4:4.t11	word	It	G1510	1Co4:4.15		

@@ -288,7 +288,7 @@ Luk9:13	Luk9:13.t13	End Text	</span>
 Luk9:13	Luk9:13.t14	Paragraph Start					
 Luk9:13	Luk9:13.t15	word	“We	G1473	Luk9:13.25		
 Luk9:13	Luk9:13.t16	word	have	G1473	Luk9:13.13		
-Luk9:13	Luk9:13.t17	word	only	G1473	Luk9:13.13		
+Luk9:13	Luk9:13.t17	word	only	G1473	Luk9:13.13	Luk9:13.13+Luk9:13.12	
 Luk9:13	Luk9:13.t18	word	five	G4002	Luk9:13.18		
 Luk9:13	Luk9:13.t19	word	loaves	G740	Luk9:13.17		
 Luk9:13	Luk9:13.t20	word	of	G740	Luk9:13.17		
@@ -636,7 +636,7 @@ Luk9:27	Luk9:27.t8	word	are	G1510	Luk9:27.05
 Luk9:27	Luk9:27.t9	word	standing	G2476	Luk9:27.09		
 Luk9:27	Luk9:27.t10	word	here	G847	Luk9:27.08		
 Luk9:27	Luk9:27.t11	word	will	G1089	Luk9:27.13		
-Luk9:27	Luk9:27.t12	word	not	G1089	Luk9:27.12		
+Luk9:27	Luk9:27.t12	word	not	G1089	Luk9:27.12	Luk9:27.12+Luk9:27.11	
 Luk9:27	Luk9:27.t13	word	taste	G1089	Luk9:27.13		
 Luk9:27	Luk9:27.t14	word	death	G2288	Luk9:27.14		
 Luk9:27	Luk9:27.t15	word	before	G2193	Luk9:27.15		
@@ -852,9 +852,9 @@ Luk9:36	Luk9:36.t21	word	those	G1565	Luk9:36.18
 Luk9:36	Luk9:36.t22	word	days	G2250	Luk9:36.20		
 Luk9:36	Luk9:36.t23	word	they	G518	Luk9:36.23		
 Luk9:36	Luk9:36.t24	word	did	G518	Luk9:36.16		
-Luk9:36	Luk9:36.t25	word	not	G518	Luk9:36.16		
+Luk9:36	Luk9:36.t25	word	not	G3762	Luk9:36.15		
 Luk9:36	Luk9:36.t26	word	tell	G518	Luk9:36.16		
-Luk9:36	Luk9:36.t27	word	anyone	G518	Luk9:36.16		
+Luk9:36	Luk9:36.t27	word	anyone	G3762	Luk9:36.21		
 Luk9:36	Luk9:36.t28	word	what	G3739	Luk9:36.22		
 Luk9:36	Luk9:36.t29	word	they	G3708	Luk9:36.23		
 Luk9:36	Luk9:36.t30	word	had	G3708	Luk9:36.23		
@@ -943,7 +943,7 @@ Luk9:40	Luk9:40.t8	word	out,	G1544	Luk9:40.07
 Luk9:40	Luk9:40.t9	word	but	G2532	Luk9:40.09		
 Luk9:40	Luk9:40.t10	word	they	G1410	Luk9:40.11		
 Luk9:40	Luk9:40.t11	word	were	G1410	Luk9:40.11		
-Luk9:40	Luk9:40.t12	word	unable.”	G1410	Luk9:40.11		
+Luk9:40	Luk9:40.t12	word	unable.”	G1410	Luk9:40.11	Luk9:40.11+Luk9:40.10	
 Luk9:41	Luk9:41.t1	Paragraph Start					
 Luk9:41	Luk9:41.t2	word	“O	G5599	Luk9:41.06		
 Luk9:41	Luk9:41.t3	word	unbelieving	G571	Luk9:41.08		
@@ -1239,7 +1239,7 @@ Luk9:53	Luk9:53.t1	word	But	G2532	Luk9:53.01
 Luk9:53	Luk9:53.t2	word	[the	G1209	None		
 Luk9:53	Luk9:53.t3	word	people	G1209	Luk9:53.03		
 Luk9:53	Luk9:53.t4	word	there]	G1209	None		
-Luk9:53	Luk9:53.t5	word	refused	G1209	Luk9:53.03		
+Luk9:53	Luk9:53.t5	word	refused	G1209	Luk9:53.03	Luk9:53.03+Luk9:53.02	
 Luk9:53	Luk9:53.t6	word	to	G1209	Luk9:53.03		
 Luk9:53	Luk9:53.t7	word	welcome	G1209	Luk9:53.03		
 Luk9:53	Luk9:53.t8	word	Him,	G846	Luk9:53.04		

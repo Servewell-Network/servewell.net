@@ -77,7 +77,7 @@ Luk10:4	Luk10:4.t5	word	bag	G4082	Luk10:4.05
 Luk10:4	Luk10:4.t6	word	[or]	G3361	None		
 Luk10:4	Luk10:4.t7	word	sandals.	G5266	Luk10:4.07		
 Luk10:4	Luk10:4.t8	word	Do	G782	Luk10:4.02		
-Luk10:4	Luk10:4.t9	word	not	G782	Luk10:4.13		
+Luk10:4	Luk10:4.t9	word	not	G3367	Luk10:4.09		
 Luk10:4	Luk10:4.t10	word	greet	G782	Luk10:4.13		
 Luk10:4	Luk10:4.t11	word	[anyone]	G3367	None		
 Luk10:4	Luk10:4.t12	word	along	G2596	Luk10:4.10		
@@ -391,7 +391,7 @@ Luk10:19	Luk10:19.t17	word	power	G1411	Luk10:19.16
 Luk10:19	Luk10:19.t18	word	of	G3588	Luk10:19.17		
 Luk10:19	Luk10:19.t19	word	the	G3588	Luk10:19.17		
 Luk10:19	Luk10:19.t20	word	enemy.	G2190	Luk10:19.18		
-Luk10:19	Luk10:19.t21	word	Nothing	G3762	Luk10:19.20		
+Luk10:19	Luk10:19.t21	word	Nothing	G3762	Luk10:19.20	Luk10:19.20+Luk10:19.23+Luk10:19.22	
 Luk10:19	Luk10:19.t22	word	will	G91	Luk10:19.24		
 Luk10:19	Luk10:19.t23	word	harm	G91	Luk10:19.24		
 Luk10:19	Luk10:19.t24	word	you.	G4771	Luk10:19.21		
@@ -484,7 +484,7 @@ Luk10:22	Luk10:22.t15	word	who	G5101	Luk10:22.17
 Luk10:22	Luk10:22.t16	word	the	G3588	Luk10:22.19		
 Luk10:22	Luk10:22.t17	word	Son	G5207	Luk10:22.20		
 Luk10:22	Luk10:22.t18	word	is	G1510	Luk10:22.27		
-Luk10:22	Luk10:22.t19	word	except	G1487	Luk10:22.31		
+Luk10:22	Luk10:22.t19	word	except	G3361	Luk10:22.22		
 Luk10:22	Luk10:22.t20	word	the	G3588	Luk10:22.23		
 Luk10:22	Luk10:22.t21	word	Father,	G3962	Luk10:22.24		
 Luk10:22	Luk10:22.t22	word	and	G2532	Luk10:22.14		

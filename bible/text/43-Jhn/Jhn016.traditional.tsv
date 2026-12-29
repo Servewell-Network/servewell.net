@@ -147,7 +147,7 @@ Jhn16:7	Jhn16:7.t13	word	I	G1473	Jhn16:7.10
 Jhn16:7	Jhn16:7.t14	word	am	G565	Jhn16:7.11		
 Jhn16:7	Jhn16:7.t15	word	going	G565	Jhn16:7.11		
 Jhn16:7	Jhn16:7.t16	word	away.	G565	Jhn16:7.11		
-Jhn16:7	Jhn16:7.t17	word	Unless	G1437	Jhn16:7.12		
+Jhn16:7	Jhn16:7.t17	word	Unless	G1437	Jhn16:7.12	Jhn16:7.12+Jhn16:7.15	
 Jhn16:7	Jhn16:7.t18	word	I	G565	Jhn16:7.10		
 Jhn16:7	Jhn16:7.t19	word	go	G565	Jhn16:7.11		
 Jhn16:7	Jhn16:7.t20	word	away,	G565	Jhn16:7.11		
@@ -155,7 +155,7 @@ Jhn16:7	Jhn16:7.t21	word	the	G3588	Jhn16:7.17
 Jhn16:7	Jhn16:7.t22	word	Advocate	G3875	Jhn16:7.18		
 Jhn16:7	Jhn16:7.t23	Footnotes	Or <i>Comforter</i> or <i>Helper</i> or <i>Counselor</i>; Greek <i>Paraclete</i>				
 Jhn16:7	Jhn16:7.t24	word	will	G2064	Jhn16:7.20		
-Jhn16:7	Jhn16:7.t25	word	not	G2064	Jhn16:7.20		
+Jhn16:7	Jhn16:7.t25	word	not	G3756	Jhn16:7.19		
 Jhn16:7	Jhn16:7.t26	word	come	G2064	Jhn16:7.20		
 Jhn16:7	Jhn16:7.t27	word	to	G4314	Jhn16:7.21		
 Jhn16:7	Jhn16:7.t28	word	you;	G4771	Jhn16:7.22		
@@ -240,7 +240,7 @@ Jhn16:12	Jhn16:12.t7	word	tell	G3004	Jhn16:12.05
 Jhn16:12	Jhn16:12.t8	word	you,	G4771	Jhn16:12.04		
 Jhn16:12	Jhn16:12.t9	word	but	G235	Jhn16:12.06		
 Jhn16:12	Jhn16:12.t10	word	you	G1410	Jhn16:12.08		
-Jhn16:12	Jhn16:12.t11	word	cannot	G1410	Jhn16:12.08		
+Jhn16:12	Jhn16:12.t11	word	cannot	G1410	Jhn16:12.08	Jhn16:12.08+Jhn16:12.07	
 Jhn16:12	Jhn16:12.t12	word	yet	G737	Jhn16:12.10		
 Jhn16:12	Jhn16:12.t13	word	bear	G941	Jhn16:12.09		
 Jhn16:12	Jhn16:12.t14	word	[to	G941	None		
@@ -496,7 +496,7 @@ Jhn16:21	Jhn16:21.t16	word	forth	G1080	Jhn16:21.14
 Jhn16:21	Jhn16:21.t17	word	[her]	G3588	None		
 Jhn16:21	Jhn16:21.t18	word	child,	G3813	Jhn16:21.16		
 Jhn16:21	Jhn16:21.t19	word	she	G3421	Jhn16:21.18		
-Jhn16:21	Jhn16:21.t20	word	forgets	G3421	Jhn16:21.18		
+Jhn16:21	Jhn16:21.t20	word	forgets	G3421	Jhn16:21.18	Jhn16:21.18+Jhn16:21.17	
 Jhn16:21	Jhn16:21.t21	word	[her]	G3588	None		
 Jhn16:21	Jhn16:21.t22	word	anguish	G2347	Jhn16:21.20		
 Jhn16:21	Jhn16:21.t23	word	because	G1223	Jhn16:21.21		

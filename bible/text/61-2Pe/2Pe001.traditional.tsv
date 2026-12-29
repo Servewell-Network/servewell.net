@@ -172,7 +172,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Pe1:8	2Pe1:8.t12	word	them],	G4121	None		
 2Pe1:8	2Pe1:8.t13	word	they	G2525	2Pe1:8.11		
 2Pe1:8	2Pe1:8.t14	word	will	G2525	2Pe1:8.11		
-2Pe1:8	2Pe1:8.t15	word	keep	G2525	2Pe1:8.11		
+2Pe1:8	2Pe1:8.t15	word	keep	G2525	2Pe1:8.11	2Pe1:8.11+2Pe1:8.07	
 2Pe1:8	2Pe1:8.t16	word	you	G2525	2Pe1:8.11		
 2Pe1:8	2Pe1:8.t17	word	from	G2525	2Pe1:8.11		
 2Pe1:8	2Pe1:8.t18	word	being	G2525	2Pe1:8.11		
@@ -189,7 +189,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Pe1:8	2Pe1:8.t29	word	Christ.	G5547	2Pe1:8.18		
 2Pe1:9	2Pe1:9.t1	word	[But]	G1063	None		
 2Pe1:9	2Pe1:9.t2	word	whoever	G3739	2Pe1:9.01		
-2Pe1:9	2Pe1:9.t3	word	lacks	G3918	2Pe1:9.04		
+2Pe1:9	2Pe1:9.t3	word	lacks	G3918	2Pe1:9.04	2Pe1:9.04+2Pe1:9.03	
 2Pe1:9	2Pe1:9.t4	word	these	G3778	2Pe1:9.05		
 2Pe1:9	2Pe1:9.t5	word	[traits]	G3778	2Pe1:9.05		
 2Pe1:9	2Pe1:9.t6	word	is	G1510	2Pe1:9.07		
@@ -229,7 +229,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Pe1:10	2Pe1:10.t17	word	things	G3778	2Pe1:10.12		
 2Pe1:10	2Pe1:10.t18	word	{you	G3756	None		
 2Pe1:10	2Pe1:10.t19	word	will}	G3756	None		
-2Pe1:10	2Pe1:10.t20	word	never	G3361	2Pe1:10.16		
+2Pe1:10	2Pe1:10.t20	word	never	G3361	2Pe1:10.16	2Pe1:10.16+2Pe1:10.15	
 2Pe1:10	2Pe1:10.t21	word	stumble,	G4417	2Pe1:10.17		
 2Pe1:11	2Pe1:11.t1	word	and	G1063	2Pe1:11.15		
 2Pe1:11	2Pe1:11.t2	word	you	G4771	2Pe1:11.05		

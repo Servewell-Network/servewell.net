@@ -51,7 +51,7 @@ Luk13:3	Luk13:3.t2	word	I	G3004	Luk13:3.02
 Luk13:3	Luk13:3.t3	word	tell	G3004	Luk13:3.02		
 Luk13:3	Luk13:3.t4	word	you.	G4771	Luk13:3.03		
 Luk13:3	Luk13:3.t5	word	But	G235	Luk13:3.04		
-Luk13:3	Luk13:3.t6	word	unless	G1437	Luk13:3.05		
+Luk13:3	Luk13:3.t6	word	unless	G1437	Luk13:3.05	Luk13:3.05+Luk13:3.06	
 Luk13:3	Luk13:3.t7	word	you	G3340	Luk13:3.07		
 Luk13:3	Luk13:3.t8	word	repent,	G3340	Luk13:3.07		
 Luk13:3	Luk13:3.t9	word	you	G622	Luk13:3.10		
@@ -93,7 +93,7 @@ Luk13:5	Luk13:5.t2	word	I	G3004	Luk13:5.02
 Luk13:5	Luk13:5.t3	word	tell	G3004	Luk13:5.02		
 Luk13:5	Luk13:5.t4	word	you.	G4771	Luk13:5.03		
 Luk13:5	Luk13:5.t5	word	But	G235	Luk13:5.04		
-Luk13:5	Luk13:5.t6	word	unless	G1437	Luk13:5.05		
+Luk13:5	Luk13:5.t6	word	unless	G1437	Luk13:5.05	Luk13:5.05+Luk13:5.06	
 Luk13:5	Luk13:5.t7	word	you	G3340	Luk13:5.07		
 Luk13:5	Luk13:5.t8	word	repent,	G3340	Luk13:5.07		
 Luk13:5	Luk13:5.t9	word	you	G622	Luk13:5.10		
@@ -163,7 +163,7 @@ Luk13:7	Luk13:7.t24	word	this	G3778	Luk13:7.17
 Luk13:7	Luk13:7.t25	word	fig	G4808	Luk13:7.16		
 Luk13:7	Luk13:7.t26	word	tree	G4808	Luk13:7.16		
 Luk13:7	Luk13:7.t27	word	and	G2532	Luk13:7.18		
-Luk13:7	Luk13:7.t28	word	haven’t	G2147	Luk13:7.20		
+Luk13:7	Luk13:7.t28	word	haven’t	G2147	Luk13:7.20	Luk13:7.20+Luk13:7.19	
 Luk13:7	Luk13:7.t29	word	found	G2147	Luk13:7.20		
 Luk13:7	Luk13:7.t30	word	[any].	G2147	None		
 Luk13:7	Luk13:7.t31	word	Therefore	G3767	Luk13:7.22		
@@ -813,7 +813,7 @@ Luk13:34	Luk13:34.t33	word	wings,	G4420	Luk13:34.27
 Luk13:34	Luk13:34.t34	word	but	G2532	Luk13:34.28		
 Luk13:34	Luk13:34.t35	word	you	G2309	Luk13:34.30		
 Luk13:34	Luk13:34.t36	word	were	G2309	Luk13:34.30		
-Luk13:34	Luk13:34.t37	word	unwilling!	G2309	Luk13:34.30		
+Luk13:34	Luk13:34.t37	word	unwilling!	G2309	Luk13:34.30	Luk13:34.30+Luk13:34.29	
 Luk13:35	Luk13:35.t1	word	Look,	G2400	Luk13:35.01		
 Luk13:35	Luk13:35.t2	word	your	G4771	Luk13:35.06		
 Luk13:35	Luk13:35.t3	word	house	G3624	Luk13:35.05		
@@ -829,7 +829,7 @@ Luk13:35	Luk13:35.t12	word	you	G4771	Luk13:35.11
 Luk13:35	Luk13:35.t13	word	[that]	G4771	None		
 Luk13:35	Luk13:35.t14	word	you	G3708	Luk13:35.15		
 Luk13:35	Luk13:35.t15	word	will	G3708	Luk13:35.19		
-Luk13:35	Luk13:35.t16	word	not	G3708	Luk13:35.14		
+Luk13:35	Luk13:35.t16	word	not	G3708	Luk13:35.14	Luk13:35.14+Luk13:35.13	
 Luk13:35	Luk13:35.t17	word	see	G3708	Luk13:35.15		
 Luk13:35	Luk13:35.t18	word	Me	G1473	Luk13:35.16		
 Luk13:35	Luk13:35.t19	word	{again}	G1473	None		

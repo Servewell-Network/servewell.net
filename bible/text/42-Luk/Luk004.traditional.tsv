@@ -35,7 +35,7 @@ Luk4:2	Luk4:2.t9	word	the	G3588	Luk4:2.05
 Luk4:2	Luk4:2.t10	word	devil.	G1228	Luk4:2.06		
 Luk4:2	Luk4:2.t11	word	He	G5315	Luk4:2.09		
 Luk4:2	Luk4:2.t12	word	ate	G5315	Luk4:2.09		
-Luk4:2	Luk4:2.t13	word	nothing	G3762	Luk4:2.10		
+Luk4:2	Luk4:2.t13	word	nothing	G3762	Luk4:2.10	Luk4:2.10+Luk4:2.08	
 Luk4:2	Luk4:2.t14	word	during	G1722	Luk4:2.11		
 Luk4:2	Luk4:2.t15	word	those	G1565	Luk4:2.14		
 Luk4:2	Luk4:2.t16	word	days,	G2250	Luk4:2.13		
@@ -574,7 +574,7 @@ Luk4:26	Luk4:26.t6	word	to	G4314	Luk4:26.02
 Luk4:26	Luk4:26.t7	word	[any]	G3762	None		
 Luk4:26	Luk4:26.t8	word	of	G846	Luk4:26.04		
 Luk4:26	Luk4:26.t9	word	them,	G846	Luk4:26.04		
-Luk4:26	Luk4:26.t10	word	but	G1487	Luk4:26.07		
+Luk4:26	Luk4:26.t10	word	but	G1487	Luk4:26.07	Luk4:26.07+Luk4:26.08	
 Luk4:26	Luk4:26.t11	word	to	G4314	Luk4:26.13		
 Luk4:26	Luk4:26.t12	word	[the]	G5503	None		
 Luk4:26	Luk4:26.t13	word	widow	G5503	Luk4:26.15		
@@ -604,7 +604,7 @@ Luk4:27	Luk4:27.t19	word	of	G846	Luk4:27.14
 Luk4:27	Luk4:27.t20	word	them	G846	Luk4:27.14		
 Luk4:27	Luk4:27.t21	word	was	G2511	Luk4:27.15		
 Luk4:27	Luk4:27.t22	word	cleansed—	G2511	Luk4:27.15		
-Luk4:27	Luk4:27.t23	word	only	G1487	Luk4:27.16		
+Luk4:27	Luk4:27.t23	word	only	G1487	Luk4:27.16	Luk4:27.16+Luk4:27.17	
 Luk4:27	Luk4:27.t24	word	Naaman	G3497	Luk4:27.18		
 Luk4:27	Luk4:27.t25	word	the	G3588	Luk4:27.19		
 Luk4:27	Luk4:27.t26	word	Syrian.”	G4948	Luk4:27.20		

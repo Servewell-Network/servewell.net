@@ -1094,7 +1094,7 @@ Luk12:48	Luk12:48.t1	word	But	G1161	Luk12:48.02
 Luk12:48	Luk12:48.t2	word	the	G3588			Luk12:48.01
 Luk12:48	Luk12:48.t3	word	[one	G3588	None		
 Luk12:48	Luk12:48.t4	word	who]	G3588	None		
-Luk12:48	Luk12:48.t5	word	unknowingly	G1097	Luk12:48.04		
+Luk12:48	Luk12:48.t5	word	unknowingly	G1097	Luk12:48.04	Luk12:48.04+Luk12:48.03	
 Luk12:48	Luk12:48.t6	word	does	G4160	Luk12:48.05		
 Luk12:48	Luk12:48.t7	word	[things]	G514	None		
 Luk12:48	Luk12:48.t8	word	worthy	G514	Luk12:48.07		
@@ -1293,7 +1293,7 @@ Luk12:56	Luk12:56.t12	word	earth	G1093	Luk12:56.05
 Luk12:56	Luk12:56.t13	word	and	G2532	Luk12:56.06		
 Luk12:56	Luk12:56.t14	word	sky.	G3772	Luk12:56.08		
 Luk12:56	Luk12:56.t15	word	Why	G4459	Luk12:56.15		
-Luk12:56	Luk12:56.t16	word	don’t	G1492	Luk12:56.17		
+Luk12:56	Luk12:56.t16	word	don’t	G1492	Luk12:56.17	Luk12:56.17+Luk12:56.16	
 Luk12:56	Luk12:56.t17	word	you	G1492	Luk12:56.17		
 Luk12:56	Luk12:56.t18	word	know	G1492	Luk12:56.17		
 Luk12:56	Luk12:56.t19	word	how	G1492	Luk12:56.15		
@@ -1365,7 +1365,7 @@ Luk12:59	Luk12:59.t2	word	tell	G3004	Luk12:59.01
 Luk12:59	Luk12:59.t3	word	you,	G4771	Luk12:59.02		
 Luk12:59	Luk12:59.t4	word	you	G1831	Luk12:59.05		
 Luk12:59	Luk12:59.t5	word	will	G1831	Luk12:59.05		
-Luk12:59	Luk12:59.t6	word	not	G1831	Luk12:59.05		
+Luk12:59	Luk12:59.t6	word	not	G3361	Luk12:59.04	Luk12:59.04+Luk12:59.03	
 Luk12:59	Luk12:59.t7	word	get	G1831	Luk12:59.05		
 Luk12:59	Luk12:59.t8	word	out	G1831	Luk12:59.05		
 Luk12:59	Luk12:59.t9	word	until	G2193	Luk12:59.07		

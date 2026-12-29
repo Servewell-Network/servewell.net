@@ -63,7 +63,7 @@ Rev3:2	Rev3:2.t14	word	have	G2147	Rev3:2.12
 Rev3:2	Rev3:2.t15	word	found	G2147	Rev3:2.12		
 Rev3:2	Rev3:2.t16	word	your	G4771	Rev3:2.13		
 Rev3:2	Rev3:2.t17	word	deeds	G2041	Rev3:2.15		
-Rev3:2	Rev3:2.t18	word	incomplete	G4137	Rev3:2.16		
+Rev3:2	Rev3:2.t18	word	incomplete	G4137	Rev3:2.16	Rev3:2.16+Rev3:2.10	
 Rev3:2	Rev3:2.t19	word	in	G1799	Rev3:2.17		
 Rev3:2	Rev3:2.t20	word	the	G1799			Rev3:2.05+Rev3:2.14+Rev3:2.18
 Rev3:2	Rev3:2.t21	word	sight	G1799	Rev3:2.17		
@@ -85,7 +85,7 @@ Rev3:3	Rev3:3.t12	word	repent.	G3340	Rev3:3.10
 Rev3:3	Rev3:3.t13	word	If	G1437	Rev3:3.11		
 Rev3:3	Rev3:3.t14	word	you	G1127	Rev3:3.14		
 Rev3:3	Rev3:3.t15	word	do	G1127	Rev3:3.14		
-Rev3:3	Rev3:3.t16	word	not	G1127	Rev3:3.14		
+Rev3:3	Rev3:3.t16	word	not	G3361	Rev3:3.13		
 Rev3:3	Rev3:3.t17	word	wake	G1127	Rev3:3.14		
 Rev3:3	Rev3:3.t18	word	up,	G1127	Rev3:3.14		
 Rev3:3	Rev3:3.t19	word	I	G2240	Rev3:3.15		
@@ -97,7 +97,7 @@ Rev3:3	Rev3:3.t24	word	thief,	G2812	Rev3:3.19
 Rev3:3	Rev3:3.t25	word	and	G2532	Rev3:3.20		
 Rev3:3	Rev3:3.t26	word	you	G1097	Rev3:3.14		
 Rev3:3	Rev3:3.t27	word	will	G1097	Rev3:3.15		
-Rev3:3	Rev3:3.t28	word	not	G1097	Rev3:3.22		
+Rev3:3	Rev3:3.t28	word	not	G1097	Rev3:3.22	Rev3:3.22+Rev3:3.21	
 Rev3:3	Rev3:3.t29	word	know	G1097	Rev3:3.23		
 Rev3:3	Rev3:3.t30	word	the	G5610	None		
 Rev3:3	Rev3:3.t31	word	hour	G5610	Rev3:3.25		
@@ -148,7 +148,7 @@ Rev3:5	Rev3:5.t10	word	white.	G3022	Rev3:5.07
 Rev3:5	Rev3:5.t11	word	And	G2532	Rev3:5.08		
 Rev3:5	Rev3:5.t12	word	I	G1813	Rev3:5.11		
 Rev3:5	Rev3:5.t13	word	will	G1813	Rev3:5.11		
-Rev3:5	Rev3:5.t14	word	never	G1813	Rev3:5.11		
+Rev3:5	Rev3:5.t14	word	never	G3361	Rev3:5.10	Rev3:5.10+Rev3:5.09	
 Rev3:5	Rev3:5.t15	word	blot	G1813	Rev3:5.11		
 Rev3:5	Rev3:5.t16	word	out	G1813	Rev3:5.11		
 Rev3:5	Rev3:5.t17	Footnotes	Or <i>scrape off</i>				
@@ -384,7 +384,7 @@ Rev3:12	Rev3:12.t15	word	God,	G2316	Rev3:12.10
 Rev3:12	Rev3:12.t16	word	and	G2532	Rev3:12.12		
 Rev3:12	Rev3:12.t17	word	he	G1831	Rev3:12.16		
 Rev3:12	Rev3:12.t18	word	will	G1831	Rev3:12.16		
-Rev3:12	Rev3:12.t19	word	never	G1831	Rev3:12.16		
+Rev3:12	Rev3:12.t19	word	never	G3361	Rev3:12.15	Rev3:12.15+Rev3:12.14	
 Rev3:12	Rev3:12.t20	word	again	G1831	Rev3:12.16		
 Rev3:12	Rev3:12.t21	word	leave	G1831	Rev3:12.16		
 Rev3:12	Rev3:12.t22	word	[it].	G1831	None		

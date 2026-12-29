@@ -26,7 +26,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co6:1	1Co6:1.t25	word	saints!	G40	1Co6:1.17		
 1Co6:2	1Co6:2.t1	word	Do	G1492	1Co6:2.03		
 1Co6:2	1Co6:2.t2	word	you	G1492	1Co6:2.03		
-1Co6:2	1Co6:2.t3	word	not	G1492	1Co6:2.03		
+1Co6:2	1Co6:2.t3	word	not	G3756	1Co6:2.02		
 1Co6:2	1Co6:2.t4	word	know	G1492	1Co6:2.03		
 1Co6:2	1Co6:2.t5	word	that	G3754	1Co6:2.04		
 1Co6:2	1Co6:2.t6	word	the	G3588	1Co6:2.05		
@@ -53,7 +53,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co6:2	1Co6:2.t27	word	cases?	G2922	1Co6:2.19		
 1Co6:3	1Co6:3.t1	word	Do	G1492	1Co6:3.02		
 1Co6:3	1Co6:3.t2	word	you	G1492	1Co6:3.02		
-1Co6:3	1Co6:3.t3	word	not	G1492	1Co6:3.06		
+1Co6:3	1Co6:3.t3	word	not	G3756	1Co6:3.01		
 1Co6:3	1Co6:3.t4	word	know	G1492	1Co6:3.02		
 1Co6:3	1Co6:3.t5	word	that	G3754	1Co6:3.03		
 1Co6:3	1Co6:3.t6	word	we	G2919	1Co6:3.05		
@@ -98,7 +98,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co6:5	1Co6:5.t7	word	Is	G1762	1Co6:5.07		
 1Co6:5	1Co6:5.t8	word	there	G1762	1Co6:5.07		
 1Co6:5	1Co6:5.t9	word	really	G3779	1Co6:5.05		
-1Co6:5	1Co6:5.t10	word	no	G3756	1Co6:5.10		
+1Co6:5	1Co6:5.t10	word	no	G3756	1Co6:5.10	1Co6:5.10+1Co6:5.06	
 1Co6:5	1Co6:5.t11	word	one	G3762	1Co6:5.10		
 1Co6:5	1Co6:5.t12	word	among	G1722	1Co6:5.08		
 1Co6:5	1Co6:5.t13	word	you	G4771	1Co6:5.09		
@@ -270,7 +270,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co6:12	1Co6:12.t17	word	but	G235	1Co6:12.11		
 1Co6:12	1Co6:12.t18	word	I	G1473	1Co6:12.13		
 1Co6:12	1Co6:12.t19	word	will	G1850	1Co6:12.14		
-1Co6:12	1Co6:12.t20	word	not	G1850	1Co6:12.14		
+1Co6:12	1Co6:12.t20	word	not	G3756	1Co6:12.12		
 1Co6:12	1Co6:12.t21	word	be	G1850	1Co6:12.14		
 1Co6:12	1Co6:12.t22	word	mastered	G1850	1Co6:12.14		
 1Co6:12	1Co6:12.t23	word	by	G5259	1Co6:12.15		
@@ -327,7 +327,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co6:15	1Co6:15.t1	Paragraph Start					
 1Co6:15	1Co6:15.t2	word	Do	G1492	1Co6:15.02		
 1Co6:15	1Co6:15.t3	word	you	G1492	1Co6:15.02		
-1Co6:15	1Co6:15.t4	word	not	G1492	1Co6:15.02		
+1Co6:15	1Co6:15.t4	word	not	G3756	1Co6:15.01		
 1Co6:15	1Co6:15.t5	word	know	G1492	1Co6:15.02		
 1Co6:15	1Co6:15.t6	word	that	G3754	1Co6:15.03		
 1Co6:15	1Co6:15.t7	word	your	G4771	1Co6:15.06		
@@ -350,9 +350,9 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co6:15	1Co6:15.t24	word	with	G4204	1Co6:15.17		
 1Co6:15	1Co6:15.t25	word	a	G4204			1Co6:15.04+1Co6:15.12+1Co6:15.14
 1Co6:15	1Co6:15.t26	word	prostitute?	G4204	1Co6:15.17		
-1Co6:15	1Co6:15.t27	word	Never!	G1096	1Co6:15.20		
+1Co6:15	1Co6:15.t27	word	Never!	G3361	1Co6:15.19	1Co6:15.19+1Co6:15.20	
 1Co6:16	1Co6:16.t1	word	Or	G2228	1Co6:16.01		
-1Co6:16	1Co6:16.t2	word	don’t	G1492	1Co6:16.03		
+1Co6:16	1Co6:16.t2	word	don’t	G1492	1Co6:16.03	1Co6:16.03+1Co6:16.02	
 1Co6:16	1Co6:16.t3	word	you	G1492	1Co6:16.03		
 1Co6:16	1Co6:16.t4	word	know	G1492	1Co6:16.03		
 1Co6:16	1Co6:16.t5	word	that	G3754	1Co6:16.04		
@@ -424,7 +424,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co6:18	1Co6:18.t28	word	body.	G4983	1Co6:18.20		
 1Co6:19	1Co6:19.t1	word	Do	G1492	1Co6:19.03		
 1Co6:19	1Co6:19.t2	word	you	G1492	1Co6:19.03		
-1Co6:19	1Co6:19.t3	word	not	G1492	1Co6:19.20		
+1Co6:19	1Co6:19.t3	word	not	G3756	1Co6:19.02		
 1Co6:19	1Co6:19.t4	word	know	G1492	1Co6:19.03		
 1Co6:19	1Co6:19.t5	word	that	G3754	1Co6:19.04		
 1Co6:19	1Co6:19.t6	word	your	G4771	1Co6:19.07		

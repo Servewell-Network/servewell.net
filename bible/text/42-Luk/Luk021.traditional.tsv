@@ -350,7 +350,7 @@ Luk21:17	Luk21:17.t9	word	of	G1223	Luk21:17.06
 Luk21:17	Luk21:17.t10	word	My	G1473	Luk21:17.09		
 Luk21:17	Luk21:17.t11	word	name.	G3686	Luk21:17.08		
 Luk21:18	Luk21:18.t1	word	Yet	G2532	Luk21:18.01		
-Luk21:18	Luk21:18.t2	word	not	G3361	Luk21:18.08		
+Luk21:18	Luk21:18.t2	word	not	G3361	Luk21:18.08	Luk21:18.08+Luk21:18.07	
 Luk21:18	Luk21:18.t3	word	even	G3361	Luk21:18.08		
 Luk21:18	Luk21:18.t4	word	a	G2359			Luk21:18.04
 Luk21:18	Luk21:18.t5	word	hair	G2359	Luk21:18.02		
@@ -411,7 +411,7 @@ Luk21:21	Luk21:21.t21	word	those	G3588	Luk21:21.17
 Luk21:21	Luk21:21.t22	word	in	G1722	Luk21:21.18		
 Luk21:21	Luk21:21.t23	word	the	G3588	Luk21:21.19		
 Luk21:21	Luk21:21.t24	word	country	G5561	Luk21:21.20		
-Luk21:21	Luk21:21.t25	word	stay	G1525	Luk21:21.22		
+Luk21:21	Luk21:21.t25	word	stay	G1525	Luk21:21.22	Luk21:21.22+Luk21:21.21	
 Luk21:21	Luk21:21.t26	word	out	G1525	Luk21:21.22		
 Luk21:21	Luk21:21.t27	word	of	G1525	Luk21:21.22		
 Luk21:21	Luk21:21.t28	word	[the	G846	None		
@@ -643,7 +643,7 @@ Luk21:32	Luk21:32.t4	word	you,	G4771	Luk21:32.03
 Luk21:32	Luk21:32.t5	word	this	G3778	Luk21:32.10		
 Luk21:32	Luk21:32.t6	word	generation	G1074	Luk21:32.09		
 Luk21:32	Luk21:32.t7	word	will	G3928	Luk21:32.07		
-Luk21:32	Luk21:32.t8	word	not	G3928	Luk21:32.07		
+Luk21:32	Luk21:32.t8	word	not	G3361	Luk21:32.06	Luk21:32.06+Luk21:32.05	
 Luk21:32	Luk21:32.t9	word	pass	G3928	Luk21:32.07		
 Luk21:32	Luk21:32.t10	word	away	G3928	Luk21:32.07		
 Luk21:32	Luk21:32.t11	word	until	G2193	Luk21:32.11		
@@ -662,7 +662,7 @@ Luk21:33	Luk21:33.t7	word	but	G1161	Luk21:33.08
 Luk21:33	Luk21:33.t8	word	My	G1473	Luk21:33.10		
 Luk21:33	Luk21:33.t9	word	words	G3056	Luk21:33.09		
 Luk21:33	Luk21:33.t10	word	will	G3928	Luk21:33.13		
-Luk21:33	Luk21:33.t11	word	never	G3928	Luk21:33.13		
+Luk21:33	Luk21:33.t11	word	never	G3361	Luk21:33.12	Luk21:33.12+Luk21:33.11	
 Luk21:33	Luk21:33.t12	word	pass	G3928	Luk21:33.13		
 Luk21:33	Luk21:33.t13	word	away.	G3928	Luk21:33.13		
 Luk21:33	Luk21:33.t14	End Text	</span>				

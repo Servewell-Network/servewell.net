@@ -196,12 +196,12 @@ Act23:8	Act23:8.t4	word	say	G3004	Act23:8.04
 Act23:8	Act23:8.t5	word	[that]	G3004	None		
 Act23:8	Act23:8.t6	word	there	G1510	Act23:8.06		
 Act23:8	Act23:8.t7	word	is	G1510	Act23:8.04		
-Act23:8	Act23:8.t8	word	neither	G3361	Act23:8.08		
+Act23:8	Act23:8.t8	word	neither	G3361	Act23:8.05		
 Act23:8	Act23:8.t9	word	a	G386			Act23:8.15
 Act23:8	Act23:8.t10	word	resurrection	G386	Act23:8.07		
-Act23:8	Act23:8.t11	word	nor	G3383	Act23:8.10		
+Act23:8	Act23:8.t11	word	nor	G3383	Act23:8.08		
 Act23:8	Act23:8.t12	word	angels	G32	Act23:8.09		
-Act23:8	Act23:8.t13	word	nor	G3383	Act23:8.08		
+Act23:8	Act23:8.t13	word	nor	G3383	Act23:8.10		
 Act23:8	Act23:8.t14	word	spirits,	G4151	Act23:8.11		
 Act23:8	Act23:8.t15	word	but	G1161	Act23:8.13		
 Act23:8	Act23:8.t16	word	[the]	G5330	None		
@@ -255,7 +255,7 @@ Act23:10	Act23:10.t6	word	[that]	G3588	None
 Act23:10	Act23:10.t7	word	the	G3588	Act23:10.06		
 Act23:10	Act23:10.t8	word	commander	G5506	Act23:10.07		
 Act23:10	Act23:10.t9	word	was	G5399	Act23:10.05		
-Act23:10	Act23:10.t10	word	afraid	G5399	Act23:10.05		
+Act23:10	Act23:10.t10	word	afraid	G5399	Act23:10.05	Act23:10.05+Act23:10.08	
 Act23:10	Act23:10.t11	word	they	G846	Act23:10.13		
 Act23:10	Act23:10.t12	word	would	G1288	Act23:10.09		
 Act23:10	Act23:10.t13	word	tear	G1288	Act23:10.09		

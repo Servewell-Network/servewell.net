@@ -19,7 +19,7 @@ Mrk9:1	Mrk9:1.t17	word	standing	G2476	Mrk9:1.12
 Mrk9:1	Mrk9:1.t18	word	here	G5602	Mrk9:1.10		
 Mrk9:1	Mrk9:1.t19	word	who	G3748	Mrk9:1.13		
 Mrk9:1	Mrk9:1.t20	word	will	G1089	Mrk9:1.16		
-Mrk9:1	Mrk9:1.t21	word	not	G1089	Mrk9:1.16		
+Mrk9:1	Mrk9:1.t21	word	not	G3361	Mrk9:1.15	Mrk9:1.15+Mrk9:1.14	
 Mrk9:1	Mrk9:1.t22	word	taste	G1089	Mrk9:1.16		
 Mrk9:1	Mrk9:1.t23	word	death	G2288	Mrk9:1.17		
 Mrk9:1	Mrk9:1.t24	word	before	G2193	Mrk9:1.18		
@@ -178,15 +178,15 @@ Mrk9:9	Mrk9:9.t8	word	mountain,	G3735	Mrk9:9.07
 Mrk9:9	Mrk9:9.t9	word	[Jesus]	G1291	None		
 Mrk9:9	Mrk9:9.t10	word	admonished	G1291	Mrk9:9.08		
 Mrk9:9	Mrk9:9.t11	word	them	G846	Mrk9:9.09		
-Mrk9:9	Mrk9:9.t12	word	not	G1334	Mrk9:9.14		
+Mrk9:9	Mrk9:9.t12	word	not	G3367	Mrk9:9.11		
 Mrk9:9	Mrk9:9.t13	word	to	G1334	Mrk9:9.14		
 Mrk9:9	Mrk9:9.t14	word	tell	G1334	Mrk9:9.14		
-Mrk9:9	Mrk9:9.t15	word	anyone	G1334	Mrk9:9.14		
+Mrk9:9	Mrk9:9.t15	word	anyone	G3367	Mrk9:9.11		
 Mrk9:9	Mrk9:9.t16	word	what	G3739	Mrk9:9.12		
 Mrk9:9	Mrk9:9.t17	word	they	G3708	Mrk9:9.04		
 Mrk9:9	Mrk9:9.t18	word	had	G3708	Mrk9:9.13		
 Mrk9:9	Mrk9:9.t19	word	seen	G3708	Mrk9:9.13		
-Mrk9:9	Mrk9:9.t20	word	until	G3752	Mrk9:9.17		
+Mrk9:9	Mrk9:9.t20	word	until	G3752	Mrk9:9.17	Mrk9:9.17+Mrk9:9.16	
 Mrk9:9	Mrk9:9.t21	word	the	G3588	Mrk9:9.18		
 Mrk9:9	Mrk9:9.t22	word	Son	G5207	Mrk9:9.19		
 Mrk9:9	Mrk9:9.t23	word	of	G444	Mrk9:9.21		
@@ -386,7 +386,7 @@ Mrk9:18	Mrk9:18.t30	word	out,	G1544	Mrk9:18.24
 Mrk9:18	Mrk9:18.t31	word	but	G2532	Mrk9:18.15		
 Mrk9:18	Mrk9:18.t32	word	they	G2480	Mrk9:18.27		
 Mrk9:18	Mrk9:18.t33	word	were	G2480	Mrk9:18.27		
-Mrk9:18	Mrk9:18.t34	word	unable.”	G2480	Mrk9:18.27		
+Mrk9:18	Mrk9:18.t34	word	unable.”	G2480	Mrk9:18.27	Mrk9:18.27+Mrk9:18.26	
 Mrk9:19	Mrk9:19.t1	Paragraph Start					
 Mrk9:19	Mrk9:19.t2	word	“O	G5599	Mrk9:19.06		
 Mrk9:19	Mrk9:19.t3	word	unbelieving	G571	Mrk9:19.08		
@@ -616,7 +616,7 @@ Mrk9:28	Mrk9:28.t11	word	asked	G1905	Mrk9:28.11
 Mrk9:28	Mrk9:28.t12	word	Him	G846	Mrk9:28.12		
 Mrk9:28	Mrk9:28.t13	word	privately,	G2398	Mrk9:28.10		
 Mrk9:28	Mrk9:28.t14	word	“Why	G3754	Mrk9:28.13		
-Mrk9:28	Mrk9:28.t15	word	couldn’t	G1410	Mrk9:28.16		
+Mrk9:28	Mrk9:28.t15	word	couldn’t	G1410	Mrk9:28.16	Mrk9:28.16+Mrk9:28.15	
 Mrk9:28	Mrk9:28.t16	word	we	G1473	Mrk9:28.14		
 Mrk9:28	Mrk9:28.t17	word	drive	G1544	Mrk9:28.17		
 Mrk9:28	Mrk9:28.t18	word	it	G1544	Mrk9:28.17		
@@ -627,10 +627,10 @@ Mrk9:29	Mrk9:29.t3	word	answered,	G2036	Mrk9:29.02
 Mrk9:29	Mrk9:29.t4	Paragraph Start					
 Mrk9:29	Mrk9:29.t5	word	“This	G3778	Mrk9:29.04		
 Mrk9:29	Mrk9:29.t6	word	kind	G1085	Mrk9:29.06		
-Mrk9:29	Mrk9:29.t7	word	cannot	G1410	Mrk9:29.09		
+Mrk9:29	Mrk9:29.t7	word	cannot	G1410	Mrk9:29.09	Mrk9:29.09+Mrk9:29.08	
 Mrk9:29	Mrk9:29.t8	word	come	G1831	Mrk9:29.10		
 Mrk9:29	Mrk9:29.t9	word	out,	G1831	Mrk9:29.10		
-Mrk9:29	Mrk9:29.t10	word	except	G1487	Mrk9:29.11		
+Mrk9:29	Mrk9:29.t10	word	except	G1487	Mrk9:29.11	Mrk9:29.11+Mrk9:29.12	
 Mrk9:29	Mrk9:29.t11	word	by	G1722	Mrk9:29.13		
 Mrk9:29	Mrk9:29.t12	word	prayer.”	G4335	Mrk9:29.14		
 Mrk9:29	Mrk9:29.t13	Footnotes	BYZ and TR <i>prayer and fasting</i>				
@@ -850,7 +850,7 @@ Mrk9:38	Mrk9:38.t22	word	him,	G846	Mrk9:38.22
 Mrk9:38	Mrk9:38.t23	word	because	G3754	Mrk9:38.23		
 Mrk9:38	Mrk9:38.t24	word	he	G190	Mrk9:38.25		
 Mrk9:38	Mrk9:38.t25	word	does	G190	Mrk9:38.25		
-Mrk9:38	Mrk9:38.t26	word	not	G190	Mrk9:38.25		
+Mrk9:38	Mrk9:38.t26	word	not	G3756	Mrk9:38.24		
 Mrk9:38	Mrk9:38.t27	word	accompany	G190	Mrk9:38.25		
 Mrk9:38	Mrk9:38.t28	word	us.”	G1473	Mrk9:38.26		
 Mrk9:39	Mrk9:39.t1	Paragraph Start					
@@ -912,7 +912,7 @@ Mrk9:41	Mrk9:41.t20	word	tell	G3004	Mrk9:41.16
 Mrk9:41	Mrk9:41.t21	word	you,	G4771	Mrk9:41.14		
 Mrk9:41	Mrk9:41.t22	word	he	G622	Mrk9:41.21		
 Mrk9:41	Mrk9:41.t23	word	will	G622	Mrk9:41.21		
-Mrk9:41	Mrk9:41.t24	word	never	G622	Mrk9:41.21		
+Mrk9:41	Mrk9:41.t24	word	never	G3361	Mrk9:41.20	Mrk9:41.20+Mrk9:41.19	
 Mrk9:41	Mrk9:41.t25	word	lose	G622	Mrk9:41.21		
 Mrk9:41	Mrk9:41.t26	word	his	G846	Mrk9:41.24		
 Mrk9:41	Mrk9:41.t27	word	reward.	G3408	Mrk9:41.23		

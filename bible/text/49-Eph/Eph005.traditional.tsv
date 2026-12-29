@@ -73,7 +73,7 @@ Eph5:4	Eph5:4.t9	word	crude	G2160	Eph5:4.06
 Eph5:4	Eph5:4.t10	word	joking,	G2160	Eph5:4.06		
 Eph5:4	Eph5:4.t11	word	which	G3739	Eph5:4.07		
 Eph5:4	Eph5:4.t12	word	are	G433	Eph5:4.09		
-Eph5:4	Eph5:4.t13	word	out	G433	Eph5:4.09		
+Eph5:4	Eph5:4.t13	word	out	G433	Eph5:4.09	Eph5:4.09+Eph5:4.08	
 Eph5:4	Eph5:4.t14	word	of	G433	Eph5:4.09		
 Eph5:4	Eph5:4.t15	word	character,	G433	Eph5:4.09		
 Eph5:4	Eph5:4.t16	word	but	G235	Eph5:4.10		
@@ -441,7 +441,7 @@ Eph5:27	Eph5:27.t7	word	as	G1741	Eph5:27.05
 Eph5:27	Eph5:27.t8	word	a	G1741			Eph5:27.06+Eph5:27.15
 Eph5:27	Eph5:27.t9	word	glorious	G1741	Eph5:27.05		
 Eph5:27	Eph5:27.t10	word	church,	G1577	Eph5:27.07		
-Eph5:27	Eph5:27.t11	word	without	G2192	Eph5:27.09		
+Eph5:27	Eph5:27.t11	word	without	G2192	Eph5:27.09	Eph5:27.09+Eph5:27.08	
 Eph5:27	Eph5:27.t12	word	stain	G4696	Eph5:27.10		
 Eph5:27	Eph5:27.t13	word	or	G2228	Eph5:27.11		
 Eph5:27	Eph5:27.t14	word	wrinkle	G4512	Eph5:27.12		

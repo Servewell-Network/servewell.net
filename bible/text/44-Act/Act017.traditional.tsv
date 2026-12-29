@@ -87,7 +87,7 @@ Act17:4	Act17:4.t19	word	Greeks	G1672	Act17:4.16
 Act17:4	Act17:4.t20	word	and	G5037	Act17:4.20		
 Act17:4	Act17:4.t21	word	[quite]	G3756	None		
 Act17:4	Act17:4.t22	word	a	G3641			Act17:4.08+Act17:4.11+Act17:4.13+Act17:4.21
-Act17:4	Act17:4.t23	word	few	G3641	Act17:4.24		
+Act17:4	Act17:4.t23	word	few	G3641	Act17:4.24	Act17:4.24+Act17:4.23	
 Act17:4	Act17:4.t24	word	leading	G4413	Act17:4.22		
 Act17:4	Act17:4.t25	word	women.	G1135	Act17:4.19		
 Act17:5	Act17:5.t1	Paragraph Start					
@@ -280,7 +280,7 @@ Act17:12	Act17:12.t8	word	along	G2532	Act17:12.07
 Act17:12	Act17:12.t9	word	with	G2532	Act17:12.07		
 Act17:12	Act17:12.t10	word	[quite]	G3756	None		
 Act17:12	Act17:12.t11	word	a	G3641			Act17:12.08+Act17:12.11
-Act17:12	Act17:12.t12	word	few	G3641	Act17:12.16		
+Act17:12	Act17:12.t12	word	few	G3641	Act17:12.16	Act17:12.16+Act17:12.15	
 Act17:12	Act17:12.t13	word	prominent	G2158	Act17:12.12		
 Act17:12	Act17:12.t14	word	Greek	G1674	Act17:12.09		
 Act17:12	Act17:12.t15	word	women	G1135	Act17:12.10		

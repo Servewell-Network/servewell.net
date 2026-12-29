@@ -57,7 +57,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co12:3	1Co12:3.t25	word	“Jesus	G2424	1Co12:3.18		
 1Co12:3	1Co12:3.t26	word	[is]	G2962	None		
 1Co12:3	1Co12:3.t27	word	Lord,”	G2962	1Co12:3.17		
-1Co12:3	1Co12:3.t28	word	except	G1487	1Co12:3.19		
+1Co12:3	1Co12:3.t28	word	except	G1487	1Co12:3.19	1Co12:3.19+1Co12:3.20	
 1Co12:3	1Co12:3.t29	word	by	G1722	1Co12:3.21		
 1Co12:3	1Co12:3.t30	word	[the]	G40	None		
 1Co12:3	1Co12:3.t31	word	Holy	G40	1Co12:3.23		
@@ -400,14 +400,14 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co12:21	1Co12:21.t1	Paragraph Start					
 1Co12:21	1Co12:21.t2	word	The	G3588	1Co12:21.04		
 1Co12:21	1Co12:21.t3	word	eye	G3788	1Co12:21.05		
-1Co12:21	1Co12:21.t4	word	cannot	G1410	1Co12:21.02		
+1Co12:21	1Co12:21.t4	word	cannot	G1410	1Co12:21.02	1Co12:21.02+1Co12:21.01	
 1Co12:21	1Co12:21.t5	word	say	G2036	1Co12:21.06		
 1Co12:21	1Co12:21.t6	word	to	G3588	1Co12:21.06		
 1Co12:21	1Co12:21.t7	word	the	G3588	1Co12:21.07		
 1Co12:21	1Co12:21.t8	word	hand,	G5495	1Co12:21.08		
 1Co12:21	1Co12:21.t9	word	“I	G2192	1Co12:21.12		
 1Co12:21	1Co12:21.t10	word	do	G2192	1Co12:21.12		
-1Co12:21	1Co12:21.t11	word	not	G3756	1Co12:21.21		
+1Co12:21	1Co12:21.t11	word	not	G3756	1Co12:21.11		
 1Co12:21	1Co12:21.t12	word	need	G5532	1Co12:21.19		
 1Co12:21	1Co12:21.t13	word	you.”	G4771	1Co12:21.20		
 1Co12:21	1Co12:21.t14	word	[Nor	G2228	None		

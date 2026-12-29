@@ -218,7 +218,7 @@ Act19:10	Act19:10.t26	word	Lord.	G2962	Act19:10.17
 Act19:11	Act19:11.t1	Paragraph Start					
 Act19:11	Act19:11.t2	word	God	G2316	Act19:11.07		
 Act19:11	Act19:11.t3	word	did	G4160	Act19:11.08		
-Act19:11	Act19:11.t4	word	extraordinary	G5177	Act19:11.05		
+Act19:11	Act19:11.t4	word	extraordinary	G5177	Act19:11.05	Act19:11.05+Act19:11.03	
 Act19:11	Act19:11.t5	word	miracles	G1411	Act19:11.01		
 Act19:11	Act19:11.t6	word	through	G1223	Act19:11.09		
 Act19:11	Act19:11.t7	word	the	G3588	Act19:11.10		
@@ -500,7 +500,7 @@ Act19:23	Act19:23.t4	word	time	G2540	Act19:23.05
 Act19:23	Act19:23.t5	word	there	G1096	Act19:23.01		
 Act19:23	Act19:23.t6	word	arose	G1096	Act19:23.01		
 Act19:23	Act19:23.t7	word	a	G3641			Act19:23.04+Act19:23.11
-Act19:23	Act19:23.t8	word	great	G3641	Act19:23.09		
+Act19:23	Act19:23.t8	word	great	G3641	Act19:23.09	Act19:23.09+Act19:23.08	
 Act19:23	Act19:23.t9	word	disturbance	G5017	Act19:23.07		
 Act19:23	Act19:23.t10	Footnotes	Literally <i>there arose no little disturbance</i>				
 Act19:23	Act19:23.t11	word	about	G4012	Act19:23.10		
@@ -520,7 +520,7 @@ Act19:24	Act19:24.t11	word	shrines	G3485	Act19:24.07
 Act19:24	Act19:24.t12	word	of	G735	Act19:24.09		
 Act19:24	Act19:24.t13	word	Artemis,	G735	Act19:24.09		
 Act19:24	Act19:24.t14	word	bringing	G3930	Act19:24.10		
-Act19:24	Act19:24.t15	word	much	G3641	Act19:24.14		
+Act19:24	Act19:24.t15	word	much	G3641	Act19:24.14	Act19:24.14+Act19:24.13	
 Act19:24	Act19:24.t16	word	business	G2039	Act19:24.15		
 Act19:24	Act19:24.t17	Footnotes	Literally <i>bringing no little business</i>				
 Act19:24	Act19:24.t18	word	to	G3588	Act19:24.11		
@@ -616,7 +616,7 @@ Act19:27	Act19:27.t21	word	goddess	G2299	Act19:27.17
 Act19:27	Act19:27.t22	word	Artemis	G735	Act19:27.18		
 Act19:27	Act19:27.t23	word	will	G3049	Act19:27.22		
 Act19:27	Act19:27.t24	word	be	G3049	Act19:27.22		
-Act19:27	Act19:27.t25	word	discredited	G3049	Act19:27.22		
+Act19:27	Act19:27.t25	word	discredited	G3049	Act19:27.22	Act19:27.22+Act19:27.21	
 Act19:27	Act19:27.t26	word	and	G5037	Act19:27.24		
 Act19:27	Act19:27.t27	word	her	G846	Act19:27.29		
 Act19:27	Act19:27.t28	word	majesty	G3168	Act19:27.28		
@@ -843,9 +843,9 @@ Act19:36	Act19:36.t8	word	to	G5225	Act19:36.09
 Act19:36	Act19:36.t9	word	be	G5225	Act19:36.09		
 Act19:36	Act19:36.t10	word	calm	G2687	Act19:36.08		
 Act19:36	Act19:36.t11	word	and	G2532	Act19:36.10		
-Act19:36	Act19:36.t12	word	not	G4238	Act19:36.13		
+Act19:36	Act19:36.t12	word	not	G3367	Act19:36.11		
 Act19:36	Act19:36.t13	word	do	G4238	Act19:36.13		
-Act19:36	Act19:36.t14	word	anything	G4238	Act19:36.13		
+Act19:36	Act19:36.t14	word	anything	G3367	Act19:36.11		
 Act19:36	Act19:36.t15	word	rash.	G4312	Act19:36.12		
 Act19:37	Act19:37.t1	word	For	G1063	Act19:37.02		
 Act19:37	Act19:37.t2	word	you	G71	Act19:37.01		
@@ -926,7 +926,7 @@ Act19:40	Act19:40.t13	word	[events],	G4594	None
 Act19:40	Act19:40.t14	word	[and]	G1410	None		
 Act19:40	Act19:40.t15	word	we	G1410	Act19:40.15		
 Act19:40	Act19:40.t16	word	have	G1410	Act19:40.15		
-Act19:40	Act19:40.t17	word	no	G3367	Act19:40.09		
+Act19:40	Act19:40.t17	word	no	G3367	Act19:40.09	Act19:40.09+Act19:40.14	
 Act19:40	Act19:40.t18	word	justification	G159	Act19:40.10		
 Act19:40	Act19:40.t19	word	to	G3056	Act19:40.17		
 Act19:40	Act19:40.t20	word	account	G3056	Act19:40.17		

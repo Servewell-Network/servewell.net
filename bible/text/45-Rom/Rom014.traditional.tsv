@@ -38,13 +38,13 @@ Rom14:3	Rom14:3.t3	word	who]	G3588	None
 Rom14:3	Rom14:3.t4	word	eats	G2068	Rom14:3.02		
 Rom14:3	Rom14:3.t5	word	[everything]	G2068	None		
 Rom14:3	Rom14:3.t6	word	must	G1848	Rom14:3.07		
-Rom14:3	Rom14:3.t7	word	not	G1848	Rom14:3.07		
+Rom14:3	Rom14:3.t7	word	not	G3361	Rom14:3.06		
 Rom14:3	Rom14:3.t8	word	belittle	G1848	Rom14:3.07		
 Rom14:3	Rom14:3.t9	word	the	G3588			Rom14:3.01+Rom14:3.03+Rom14:3.09+Rom14:3.13+Rom14:3.17
 Rom14:3	Rom14:3.t10	word	[one	G3588	None		
 Rom14:3	Rom14:3.t11	word	who]	G3588	None		
 Rom14:3	Rom14:3.t12	word	[does	G2068	None		
-Rom14:3	Rom14:3.t13	word	not],	G2068	None		
+Rom14:3	Rom14:3.t13	word	not],	G3361	Rom14:3.04		
 Rom14:3	Rom14:3.t14	word	and	G1161	Rom14:3.08		
 Rom14:3	Rom14:3.t15	word	the	G3588			Rom14:3.01+Rom14:3.03+Rom14:3.09+Rom14:3.13+Rom14:3.17
 Rom14:3	Rom14:3.t16	word	[one	G3588	None		
@@ -135,7 +135,7 @@ Rom14:6	Rom14:6.t11	word	Lord;	G2962	Rom14:6.05
 Rom14:6	Rom14:6.t12	Footnotes	BYZ and TR include <i>he who does not regard the day, to the Lord he does not regard it;</i>				
 Rom14:6	Rom14:6.t13	word	he	G3588	Rom14:6.31		
 Rom14:6	Rom14:6.t14	word	who	G3588	Rom14:6.11		
-Rom14:6	Rom14:6.t15	word	eats	G2068	Rom14:6.20		
+Rom14:6	Rom14:6.t15	word	eats	G2068	Rom14:6.20	Rom14:6.20+Rom14:6.18	
 Rom14:6	Rom14:6.t16	word	[does	G2068	None		
 Rom14:6	Rom14:6.t17	word	so]	G2068	None		
 Rom14:6	Rom14:6.t18	word	to	G2962	Rom14:6.19		
@@ -150,7 +150,7 @@ Rom14:6	Rom14:6.t26	word	God;	G2316	Rom14:6.24
 Rom14:6	Rom14:6.t27	word	and	G2532	Rom14:6.25		
 Rom14:6	Rom14:6.t28	word	he	G3588	Rom14:6.33		
 Rom14:6	Rom14:6.t29	word	who	G3588	Rom14:6.23		
-Rom14:6	Rom14:6.t30	word	abstains	G2068	Rom14:6.18		
+Rom14:6	Rom14:6.t30	word	abstains	G2068	Rom14:6.28	Rom14:6.28+Rom14:6.27	
 Rom14:6	Rom14:6.t31	word	[does	G2068	None		
 Rom14:6	Rom14:6.t32	word	so]	G2068	None		
 Rom14:6	Rom14:6.t33	word	to	G2962	Rom14:6.19		
@@ -338,7 +338,7 @@ Rom14:14	Rom14:14.t14	word	[is]	G3762	None
 Rom14:14	Rom14:14.t15	word	unclean	G2839	Rom14:14.09		
 Rom14:14	Rom14:14.t16	word	in	G1223	Rom14:14.10		
 Rom14:14	Rom14:14.t17	word	itself.	G1438	Rom14:14.11		
-Rom14:14	Rom14:14.t18	word	But	G1487	Rom14:14.12		
+Rom14:14	Rom14:14.t18	word	But	G1487	Rom14:14.12	Rom14:14.12+Rom14:14.13	
 Rom14:14	Rom14:14.t19	word	if	G1487	Rom14:14.12		
 Rom14:14	Rom14:14.t20	word	[anyone]	G3588	None		
 Rom14:14	Rom14:14.t21	word	regards	G3049	Rom14:14.15		

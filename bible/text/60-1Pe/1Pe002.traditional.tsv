@@ -115,7 +115,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Pe2:6	1Pe2:6.t27	word	Him	G846	1Pe2:6.18		
 1Pe2:6	1Pe2:6.t28	Paragraph Start					
 1Pe2:6	1Pe2:6.t29	word	will	G2617	1Pe2:6.21		
-1Pe2:6	1Pe2:6.t30	word	never	G2617	1Pe2:6.21		
+1Pe2:6	1Pe2:6.t30	word	never	G3361	1Pe2:6.20	1Pe2:6.20+1Pe2:6.19	
 1Pe2:6	1Pe2:6.t31	word	be	G2617	1Pe2:6.21		
 1Pe2:6	1Pe2:6.t32	word	put	G2617	1Pe2:6.21		
 1Pe2:6	1Pe2:6.t33	word	to	G2617	1Pe2:6.21		
@@ -518,7 +518,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Pe2:23	1Pe2:23.t8	Paragraph Start					
 1Pe2:23	1Pe2:23.t9	word	He	G486	1Pe2:23.04		
 1Pe2:23	1Pe2:23.t10	word	did	G486	1Pe2:23.04		
-1Pe2:23	1Pe2:23.t11	word	not	G486	1Pe2:23.04		
+1Pe2:23	1Pe2:23.t11	word	not	G486	1Pe2:23.04	1Pe2:23.04+1Pe2:23.03	
 1Pe2:23	1Pe2:23.t12	word	retaliate;	G486	1Pe2:23.04		
 1Pe2:23	1Pe2:23.t13	Paragraph Start					
 1Pe2:23	1Pe2:23.t14	word	when	G3958	1Pe2:23.05		
@@ -526,7 +526,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Pe2:23	1Pe2:23.t16	word	suffered,	G3958	1Pe2:23.05		
 1Pe2:23	1Pe2:23.t17	word	He	G546	1Pe2:23.07		
 1Pe2:23	1Pe2:23.t18	word	made	G546	1Pe2:23.07		
-1Pe2:23	1Pe2:23.t19	word	no	G546	1Pe2:23.07		
+1Pe2:23	1Pe2:23.t19	word	no	G3756	1Pe2:23.06		
 1Pe2:23	1Pe2:23.t20	word	threats,	G546	1Pe2:23.07		
 1Pe2:23	1Pe2:23.t21	Paragraph Start					
 1Pe2:23	1Pe2:23.t22	word	but	G1161	1Pe2:23.09		

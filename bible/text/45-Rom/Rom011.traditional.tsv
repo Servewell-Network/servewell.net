@@ -10,7 +10,7 @@ Rom11:1	Rom11:1.t8	word	reject	G683	Rom11:1.04
 Rom11:1	Rom11:1.t9	word	His	G846	Rom11:1.09		
 Rom11:1	Rom11:1.t10	word	people?	G2992	Rom11:1.08		
 Rom11:1	Rom11:1.t11	word	Certainly	G1096	Rom11:1.11		
-Rom11:1	Rom11:1.t12	word	not!	G1096	Rom11:1.11		
+Rom11:1	Rom11:1.t12	word	not!	G3361	Rom11:1.10		
 Rom11:1	Rom11:1.t13	word	I	G1473	Rom11:1.14		
 Rom11:1	Rom11:1.t14	word	am	G1510	Rom11:1.16		
 Rom11:1	Rom11:1.t15	word	an	G2475			Rom11:1.05+Rom11:1.07
@@ -149,7 +149,7 @@ Rom11:7	Rom11:7.t5	word	Israel	G2474	Rom11:7.05
 Rom11:7	Rom11:7.t6	word	was	G1934	Rom11:7.04		
 Rom11:7	Rom11:7.t7	word	seeking,	G1934	Rom11:7.04		
 Rom11:7	Rom11:7.t8	word	it	G2013	Rom11:7.08		
-Rom11:7	Rom11:7.t9	word	failed	G2013	Rom11:7.08		
+Rom11:7	Rom11:7.t9	word	failed	G2013	Rom11:7.08	Rom11:7.08+Rom11:7.07	
 Rom11:7	Rom11:7.t10	word	to	G2013	Rom11:7.08		
 Rom11:7	Rom11:7.t11	word	obtain,	G2013	Rom11:7.08		
 Rom11:7	Rom11:7.t12	word	but	G1161	Rom11:7.10		
@@ -176,14 +176,14 @@ Rom11:8	Rom11:8.t13	Paragraph Start
 Rom11:8	Rom11:8.t14	word	eyes	G3788	Rom11:8.09		
 Rom11:8	Rom11:8.t15	word	that	G3588	Rom11:8.10		
 Rom11:8	Rom11:8.t16	word	could	G991	Rom11:8.12		
-Rom11:8	Rom11:8.t17	word	not	G991	Rom11:8.12		
+Rom11:8	Rom11:8.t17	word	not	G3361	Rom11:8.11		
 Rom11:8	Rom11:8.t18	word	see,	G991	Rom11:8.12		
 Rom11:8	Rom11:8.t19	Paragraph Start					
 Rom11:8	Rom11:8.t20	word	and	G2532	Rom11:8.13		
 Rom11:8	Rom11:8.t21	word	ears	G3775	Rom11:8.14		
 Rom11:8	Rom11:8.t22	word	that	G3588	Rom11:8.15		
 Rom11:8	Rom11:8.t23	word	could	G191	Rom11:8.17		
-Rom11:8	Rom11:8.t24	word	not	G191	Rom11:8.17		
+Rom11:8	Rom11:8.t24	word	not	G3361	Rom11:8.16		
 Rom11:8	Rom11:8.t25	word	hear,	G191	Rom11:8.17		
 Rom11:8	Rom11:8.t26	Paragraph Start					
 Rom11:8	Rom11:8.t27	word	to	G2193	Rom11:8.18		
@@ -222,7 +222,7 @@ Rom11:10	Rom11:10.t5	word	be	G4654	Rom11:10.01
 Rom11:10	Rom11:10.t6	word	darkened	G4654	Rom11:10.01		
 Rom11:10	Rom11:10.t7	word	[so]	G991	None		
 Rom11:10	Rom11:10.t8	word	they	G991	Rom11:10.07		
-Rom11:10	Rom11:10.t9	word	cannot	G991	Rom11:10.07		
+Rom11:10	Rom11:10.t9	word	cannot	G991	Rom11:10.07	Rom11:10.07+Rom11:10.06	
 Rom11:10	Rom11:10.t10	word	see,	G991	Rom11:10.07		
 Rom11:10	Rom11:10.t11	Paragraph Start					
 Rom11:10	Rom11:10.t12	word	and	G2532	Rom11:10.08		
@@ -248,7 +248,7 @@ Rom11:11	Rom11:11.t13	word	beyond	G4098	Rom11:11.06
 Rom11:11	Rom11:11.t14	word	recovery?	G4098	Rom11:11.06		
 Rom11:11	Rom11:11.t15	Footnotes	Or <i>did they stumble so as to lose their share?</i> Literally <i>did they stumble that they might fall?</i>				
 Rom11:11	Rom11:11.t16	word	Certainly	G1096	Rom11:11.08		
-Rom11:11	Rom11:11.t17	word	not!	G1096	Rom11:11.08		
+Rom11:11	Rom11:11.t17	word	not!	G3361	Rom11:11.07		
 Rom11:11	Rom11:11.t18	word	However,	G235	Rom11:11.09		
 Rom11:11	Rom11:11.t19	word	because	G3588	Rom11:11.10		
 Rom11:11	Rom11:11.t20	word	of	G3588	Rom11:11.10		
@@ -341,7 +341,7 @@ Rom11:15	Rom11:15.t12	word	[will	G3588	None
 Rom11:15	Rom11:15.t13	word	their]	G3588	None		
 Rom11:15	Rom11:15.t14	word	acceptance	G4356	Rom11:15.10		
 Rom11:15	Rom11:15.t15	word	[be]	G4356	None		
-Rom11:15	Rom11:15.t16	word	but	G1487	Rom11:15.11		
+Rom11:15	Rom11:15.t16	word	but	G1487	Rom11:15.11	Rom11:15.11+Rom11:15.12	
 Rom11:15	Rom11:15.t17	word	life	G2222	Rom11:15.13		
 Rom11:15	Rom11:15.t18	word	from	G1537	Rom11:15.14		
 Rom11:15	Rom11:15.t19	word	[the]	G3498	None		

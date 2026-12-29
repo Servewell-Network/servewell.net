@@ -37,7 +37,7 @@ Mat24:2	Mat24:2.t12	word	“Truly	G281	Mat24:2.11
 Mat24:2	Mat24:2.t13	word	I	G3004	Mat24:2.12		
 Mat24:2	Mat24:2.t14	word	tell	G3004	Mat24:2.12		
 Mat24:2	Mat24:2.t15	word	you,	G4771	Mat24:2.13		
-Mat24:2	Mat24:2.t16	word	not	G3361	Mat24:2.22		
+Mat24:2	Mat24:2.t16	word	not	G3361	Mat24:2.15	Mat24:2.15+Mat24:2.14	
 Mat24:2	Mat24:2.t17	word	one	G3037	Mat24:2.18		
 Mat24:2	Mat24:2.t18	word	stone	G3037	Mat24:2.18		
 Mat24:2	Mat24:2.t19	word	here	G5602	Mat24:2.17		
@@ -317,7 +317,7 @@ Mat24:16	Mat24:16.t9	word	to	G1519	Mat24:16.07
 Mat24:16	Mat24:16.t10	word	the	G3588	Mat24:16.08		
 Mat24:16	Mat24:16.t11	word	mountains.	G3735	Mat24:16.09		
 Mat24:17	Mat24:17.t1	word	[Let	G3588	None		
-Mat24:17	Mat24:17.t2	word	no	G3588	Mat24:17.01		
+Mat24:17	Mat24:17.t2	word	no	G3361	Mat24:17.05	Mat24:17.05+Mat24:17.01	
 Mat24:17	Mat24:17.t3	word	one]	G3588	None		
 Mat24:17	Mat24:17.t4	word	on	G1909	Mat24:17.02		
 Mat24:17	Mat24:17.t5	word	the	G3588	Mat24:17.03		
@@ -376,7 +376,7 @@ Mat24:21	Mat24:21.t6	word	will	G1510	Mat24:21.01
 Mat24:21	Mat24:21.t7	word	be	G1510	Mat24:21.01		
 Mat24:21	Mat24:21.t8	word	great	G3173	Mat24:21.05		
 Mat24:21	Mat24:21.t9	word	tribulation,	G2347	Mat24:21.04		
-Mat24:21	Mat24:21.t10	word	unseen	G3634	Mat24:21.06		
+Mat24:21	Mat24:21.t10	word	unseen	G3634	Mat24:21.06	Mat24:21.06+Mat24:21.07	
 Mat24:21	Mat24:21.t11	word	from	G575	Mat24:21.09		
 Mat24:21	Mat24:21.t12	word	[the]	G746	None		
 Mat24:21	Mat24:21.t13	word	beginning	G746	Mat24:21.10		
@@ -386,7 +386,7 @@ Mat24:21	Mat24:21.t16	word	world	G2889	Mat24:21.11
 Mat24:21	Mat24:21.t17	word	until	G2193	Mat24:21.12		
 Mat24:21	Mat24:21.t18	word	now,	G3568	Mat24:21.14		
 Mat24:21	Mat24:21.t19	word	[and]	G3761	None		
-Mat24:21	Mat24:21.t20	word	never	G3756	Mat24:21.16		
+Mat24:21	Mat24:21.t20	word	never	G3756	Mat24:21.16	Mat24:21.16+Mat24:21.17	
 Mat24:21	Mat24:21.t21	word	to	G1096	Mat24:21.08		
 Mat24:21	Mat24:21.t22	word	be	G1096	Mat24:21.08		
 Mat24:21	Mat24:21.t23	word	[seen	G1096	None		
@@ -395,11 +395,11 @@ Mat24:22	Mat24:22.t1	word	If	G1487	Mat24:22.02
 Mat24:22	Mat24:22.t2	word	those	G1565	Mat24:22.07		
 Mat24:22	Mat24:22.t3	word	days	G2250	Mat24:22.06		
 Mat24:22	Mat24:22.t4	word	had	G2856	Mat24:22.04		
-Mat24:22	Mat24:22.t5	word	not	G2856	Mat24:22.04		
+Mat24:22	Mat24:22.t5	word	not	G3361	Mat24:22.03		
 Mat24:22	Mat24:22.t6	word	been	G2856	Mat24:22.04		
 Mat24:22	Mat24:22.t7	word	cut	G2856	Mat24:22.04		
 Mat24:22	Mat24:22.t8	word	short,	G2856	Mat24:22.04		
-Mat24:22	Mat24:22.t9	word	nobody	G3956	Mat24:22.11		
+Mat24:22	Mat24:22.t9	word	nobody	G3756	Mat24:22.08	Mat24:22.08+Mat24:22.11	
 Mat24:22	Mat24:22.t10	word	would	G4982	Mat24:22.10		
 Mat24:22	Mat24:22.t11	word	be	G4982	Mat24:22.10		
 Mat24:22	Mat24:22.t12	word	saved.	G4982	Mat24:22.10		
@@ -706,7 +706,7 @@ Mat24:34	Mat24:34.t4	word	you,	G4771	Mat24:34.03
 Mat24:34	Mat24:34.t5	word	this	G3778	Mat24:34.10		
 Mat24:34	Mat24:34.t6	word	generation	G1074	Mat24:34.09		
 Mat24:34	Mat24:34.t7	word	{will}	G3756	None		
-Mat24:34	Mat24:34.t8	word	not	G3361	Mat24:34.06		
+Mat24:34	Mat24:34.t8	word	not	G3361	Mat24:34.06	Mat24:34.06+Mat24:34.05	
 Mat24:34	Mat24:34.t9	word	pass	G3928	Mat24:34.07		
 Mat24:34	Mat24:34.t10	word	away	G3928	Mat24:34.07		
 Mat24:34	Mat24:34.t11	word	until	G2193	Mat24:34.11		
@@ -725,7 +725,7 @@ Mat24:35	Mat24:35.t7	word	but	G1161	Mat24:35.08
 Mat24:35	Mat24:35.t8	word	My	G1473	Mat24:35.10		
 Mat24:35	Mat24:35.t9	word	words	G3056	Mat24:35.09		
 Mat24:35	Mat24:35.t10	word	{will}	G3756	None		
-Mat24:35	Mat24:35.t11	word	never	G3361	Mat24:35.12		
+Mat24:35	Mat24:35.t11	word	never	G3361	Mat24:35.12	Mat24:35.12+Mat24:35.11	
 Mat24:35	Mat24:35.t12	word	pass	G3928	Mat24:35.13		
 Mat24:35	Mat24:35.t13	word	away.	G3928	Mat24:35.13		
 Mat24:36	Mat24:36.t1	Heading	Readiness at Any Hour				
@@ -749,7 +749,7 @@ Mat24:36	Mat24:36.t18	word	nor	G3761	Mat24:36.16
 Mat24:36	Mat24:36.t19	word	the	G3588	Mat24:36.17		
 Mat24:36	Mat24:36.t20	word	Son,	G5207	Mat24:36.18		
 Mat24:36	Mat24:36.t21	Footnotes	BYZ and TR do not include <i>nor the Son</i>.				
-Mat24:36	Mat24:36.t22	word	but	G1487	Mat24:36.19		
+Mat24:36	Mat24:36.t22	word	but	G1487	Mat24:36.19	Mat24:36.19+Mat24:36.20	
 Mat24:36	Mat24:36.t23	word	only	G3441	Mat24:36.19		
 Mat24:36	Mat24:36.t24	word	the	G3588	Mat24:36.21		
 Mat24:36	Mat24:36.t25	word	Father.	G3962	Mat24:36.22		
@@ -801,7 +801,7 @@ Mat24:38	Mat24:38.t25	word	ark.	G2787	Mat24:38.25
 Mat24:39	Mat24:39.t1	word	And	G2532	Mat24:39.01		
 Mat24:39	Mat24:39.t2	word	they	G1097	Mat24:39.03		
 Mat24:39	Mat24:39.t3	word	were	G1097	Mat24:39.03		
-Mat24:39	Mat24:39.t4	word	oblivious	G1097	Mat24:39.03		
+Mat24:39	Mat24:39.t4	word	oblivious	G1097	Mat24:39.03	Mat24:39.03+Mat24:39.02	
 Mat24:39	Mat24:39.t5	word	until	G2193	Mat24:39.04		
 Mat24:39	Mat24:39.t6	word	the	G3588	Mat24:39.06		
 Mat24:39	Mat24:39.t7	word	flood	G2627	Mat24:39.07		

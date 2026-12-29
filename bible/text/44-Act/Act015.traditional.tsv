@@ -13,7 +13,7 @@ Act15:1	Act15:1.t11	word	were	G1321	Act15:1.07
 Act15:1	Act15:1.t12	word	teaching	G1321	Act15:1.07		
 Act15:1	Act15:1.t13	word	the	G3588	Act15:1.08		
 Act15:1	Act15:1.t14	word	brothers,	G80	Act15:1.09		
-Act15:1	Act15:1.t15	word	“Unless	G1437	Act15:1.11		
+Act15:1	Act15:1.t15	word	“Unless	G1437	Act15:1.11	Act15:1.11+Act15:1.12	
 Act15:1	Act15:1.t16	word	you	G4059	Act15:1.13		
 Act15:1	Act15:1.t17	word	are	G4059	Act15:1.13		
 Act15:1	Act15:1.t18	word	circumcised	G4059	Act15:1.13		
@@ -24,7 +24,7 @@ Act15:1	Act15:1.t22	word	custom	G1485	Act15:1.15
 Act15:1	Act15:1.t23	word	of	G3475	Act15:1.17		
 Act15:1	Act15:1.t24	word	Moses,	G3475	Act15:1.17		
 Act15:1	Act15:1.t25	word	you	G1410	Act15:1.19		
-Act15:1	Act15:1.t26	word	cannot	G1410	Act15:1.19		
+Act15:1	Act15:1.t26	word	cannot	G1410	Act15:1.19	Act15:1.19+Act15:1.18	
 Act15:1	Act15:1.t27	word	be	G4982	Act15:1.20		
 Act15:1	Act15:1.t28	word	saved.”	G4982	Act15:1.20		
 Act15:2	Act15:2.t1	word	And	G1096	Act15:2.01		
@@ -33,7 +33,7 @@ Act15:2	Act15:2.t3	word	engaging	G4714	Act15:2.03
 Act15:2	Act15:2.t4	word	[these	G846	None		
 Act15:2	Act15:2.t5	word	men]	G846	None		
 Act15:2	Act15:2.t6	word	in	G3641	Act15:2.07		
-Act15:2	Act15:2.t7	word	sharp	G3641	Act15:2.07		
+Act15:2	Act15:2.t7	word	sharp	G3641	Act15:2.07	Act15:2.07+Act15:2.06	
 Act15:2	Act15:2.t8	word	debate,	G2214	Act15:2.05		
 Act15:2	Act15:2.t9	word	Paul	G3972	Act15:2.17		
 Act15:2	Act15:2.t10	word	and	G2532	Act15:2.18		
@@ -560,7 +560,7 @@ Act15:24	Act15:24.t10	word	went	G1831	Act15:24.07
 Act15:24	Act15:24.t11	word	out	G1831	Act15:24.07		
 Act15:24	Act15:24.t12	word	from	G1537	Act15:24.05		
 Act15:24	Act15:24.t13	word	us	G1473	Act15:24.06		
-Act15:24	Act15:24.t14	word	without	G1291	Act15:24.23		
+Act15:24	Act15:24.t14	word	without	G1291	Act15:24.23	Act15:24.23+Act15:24.22	
 Act15:24	Act15:24.t15	word	our	G1291	Act15:24.23		
 Act15:24	Act15:24.t16	word	authorization	G1291	Act15:24.23		
 Act15:24	Act15:24.t17	word	[and]	G5015	None		
@@ -814,7 +814,7 @@ Act15:38	Act15:38.t2	word	Paul	G3972	Act15:38.01
 Act15:38	Act15:38.t3	word	thought	G515	Act15:38.03		
 Act15:38	Act15:38.t4	word	it	G515	Act15:38.03		
 Act15:38	Act15:38.t5	word	best	G515	Act15:38.03		
-Act15:38	Act15:38.t6	word	not	G3361	Act15:38.11		
+Act15:38	Act15:38.t6	word	not	G3361	Act15:38.17		
 Act15:38	Act15:38.t7	word	to	G4838	Act15:38.14		
 Act15:38	Act15:38.t8	word	take	G4838	Act15:38.18		
 Act15:38	Act15:38.t9	word	him,	G3778	Act15:38.19		

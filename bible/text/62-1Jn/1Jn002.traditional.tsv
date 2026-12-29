@@ -536,13 +536,13 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn2:20	1Jn2:20.t18	Footnotes	BYZ and TR <i>and you know all things</i>				
 1Jn2:21	1Jn2:21.t1	word	I	G1125	1Jn2:21.02		
 1Jn2:21	1Jn2:21.t2	word	have	G1125	1Jn2:21.02		
-1Jn2:21	1Jn2:21.t3	word	not	G1125	1Jn2:21.02		
+1Jn2:21	1Jn2:21.t3	word	not	G3756	1Jn2:21.01		
 1Jn2:21	1Jn2:21.t4	word	written	G1125	1Jn2:21.02		
 1Jn2:21	1Jn2:21.t5	word	to	G4771	1Jn2:21.03		
 1Jn2:21	1Jn2:21.t6	word	you	G4771	1Jn2:21.03		
 1Jn2:21	1Jn2:21.t7	word	because	G3754	1Jn2:21.04		
 1Jn2:21	1Jn2:21.t8	word	you	G1492	1Jn2:21.06		
-1Jn2:21	1Jn2:21.t9	word	lack	G1492	1Jn2:21.06		
+1Jn2:21	1Jn2:21.t9	word	lack	G1492	1Jn2:21.06	1Jn2:21.06+1Jn2:21.05	
 1Jn2:21	1Jn2:21.t10	word	knowledge	G1492	1Jn2:21.06		
 1Jn2:21	1Jn2:21.t11	word	of	G3588	1Jn2:21.07		
 1Jn2:21	1Jn2:21.t12	word	the	G3588	1Jn2:21.07		
@@ -564,7 +564,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn2:22	1Jn2:22.t2	word	is	G1510	1Jn2:22.02		
 1Jn2:22	1Jn2:22.t3	word	the	G3588	1Jn2:22.03		
 1Jn2:22	1Jn2:22.t4	word	liar,	G5583	1Jn2:22.04		
-1Jn2:22	1Jn2:22.t5	word	if	G1487	1Jn2:22.05		
+1Jn2:22	1Jn2:22.t5	word	if	G1487	1Jn2:22.05	1Jn2:22.05+1Jn2:22.06	
 1Jn2:22	1Jn2:22.t6	word	[it	G3361	None		
 1Jn2:22	1Jn2:22.t7	word	is]	G3361	None		
 1Jn2:22	1Jn2:22.t8	word	not	G3756	1Jn2:22.11		
@@ -694,7 +694,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn2:27	1Jn2:27.t26	word	[His]	G846	None		
 1Jn2:27	1Jn2:27.t27	word	true	G227	1Jn2:27.30		
 1Jn2:27	1Jn2:27.t28	word	and	G2532	1Jn2:27.32		
-1Jn2:27	1Jn2:27.t29	word	genuine	G5579	1Jn2:27.35		
+1Jn2:27	1Jn2:27.t29	word	genuine	G5579	1Jn2:27.35	1Jn2:27.35+1Jn2:27.33	
 1Jn2:27	1Jn2:27.t30	word	anointing	G5545	1Jn2:27.24		
 1Jn2:27	1Jn2:27.t31	word	teaches	G1321	1Jn2:27.25		
 1Jn2:27	1Jn2:27.t32	word	you	G4771	1Jn2:27.26		
@@ -729,7 +729,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn2:28	1Jn2:28.t17	word	be	G2192	1Jn2:28.10		
 1Jn2:28	1Jn2:28.t18	word	confident	G3954	1Jn2:28.11		
 1Jn2:28	1Jn2:28.t19	word	and	G2532	1Jn2:28.12		
-1Jn2:28	1Jn2:28.t20	word	unashamed	G153	1Jn2:28.14		
+1Jn2:28	1Jn2:28.t20	word	unashamed	G153	1Jn2:28.14	1Jn2:28.14+1Jn2:28.13	
 1Jn2:28	1Jn2:28.t21	word	before	G575	1Jn2:28.15		
 1Jn2:28	1Jn2:28.t22	word	Him	G846	1Jn2:28.16		
 1Jn2:28	1Jn2:28.t23	word	at	G1722	1Jn2:28.17		

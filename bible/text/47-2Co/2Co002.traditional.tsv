@@ -26,7 +26,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co2:2	2Co2:2.t9	word	to	G2165	2Co2:2.10		
 2Co2:2	2Co2:2.t10	word	cheer	G2165	2Co2:2.10		
 2Co2:2	2Co2:2.t11	word	me	G1473	2Co2:2.17		
-2Co2:2	2Co2:2.t12	word	but	G1487	2Co2:2.12		
+2Co2:2	2Co2:2.t12	word	but	G1487	2Co2:2.12	2Co2:2.12+2Co2:2.13	
 2Co2:2	2Co2:2.t13	word	those	G3588	2Co2:2.09		
 2Co2:2	2Co2:2.t14	word	[whom]	G3588	None		
 2Co2:2	2Co2:2.t15	word	I	G1473	2Co2:2.03		
@@ -212,13 +212,13 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co2:11	2Co2:11.t3	word	that	G2443	2Co2:11.01		
 2Co2:11	2Co2:11.t4	word	Satan	G4567	2Co2:11.06		
 2Co2:11	2Co2:11.t5	word	should	G4122	2Co2:11.03		
-2Co2:11	2Co2:11.t6	word	not	G4122	2Co2:11.03		
+2Co2:11	2Co2:11.t6	word	not	G3361	2Co2:11.02		
 2Co2:11	2Co2:11.t7	word	outwit	G4122	2Co2:11.03		
 2Co2:11	2Co2:11.t8	word	us.	G4122	2Co2:11.03		
 2Co2:11	2Co2:11.t9	word	For	G1063	2Co2:11.08		
 2Co2:11	2Co2:11.t10	word	we	G50	2Co2:11.12		
 2Co2:11	2Co2:11.t11	word	are	G50	2Co2:11.12		
-2Co2:11	2Co2:11.t12	word	not	G50	2Co2:11.12		
+2Co2:11	2Co2:11.t12	word	not	G3756	2Co2:11.07		
 2Co2:11	2Co2:11.t13	word	unaware	G50	2Co2:11.12		
 2Co2:11	2Co2:11.t14	word	of	G846	2Co2:11.09		
 2Co2:11	2Co2:11.t15	word	his	G846	2Co2:11.09		

@@ -292,12 +292,12 @@ Mrk12:14	Mrk12:14.t10	word	and	G2532	Mrk12:14.11
 Mrk12:14	Mrk12:14.t11	word	seek	G3199	Mrk12:14.13		
 Mrk12:14	Mrk12:14.t12	word	favor	G3199	Mrk12:14.13		
 Mrk12:14	Mrk12:14.t13	word	from	G4012	Mrk12:14.15		
-Mrk12:14	Mrk12:14.t14	word	no	G3762	Mrk12:14.16		
+Mrk12:14	Mrk12:14.t14	word	no	G3762	Mrk12:14.16	Mrk12:14.16+Mrk12:14.12	
 Mrk12:14	Mrk12:14.t15	word	one.	G3762	Mrk12:14.16		
 Mrk12:14	Mrk12:14.t16	word	Indeed,	G1063	Mrk12:14.18		
 Mrk12:14	Mrk12:14.t17	word	You	G991	Mrk12:14.14		
 Mrk12:14	Mrk12:14.t18	word	are	G991	Mrk12:14.10		
-Mrk12:14	Mrk12:14.t19	word	impartial	G991	Mrk12:14.19		
+Mrk12:14	Mrk12:14.t19	word	impartial	G991	Mrk12:14.19	Mrk12:14.19+Mrk12:14.17	
 Mrk12:14	Mrk12:14.t20	word	[and]	G235	None		
 Mrk12:14	Mrk12:14.t21	word	teach	G1321	Mrk12:14.30		
 Mrk12:14	Mrk12:14.t22	word	the	G3588	Mrk12:14.26		
@@ -519,7 +519,7 @@ Mrk12:24	Mrk12:24.t3	word	said	G5346	Mrk12:24.02
 Mrk12:24	Mrk12:24.t4	word	to	G846	Mrk12:24.03		
 Mrk12:24	Mrk12:24.t5	word	them,	G846	Mrk12:24.03		
 Mrk12:24	Mrk12:24.t6	Paragraph Start					
-Mrk12:24	Mrk12:24.t7	word	“Aren’t	G4105	Mrk12:24.10		
+Mrk12:24	Mrk12:24.t7	word	“Aren’t	G4105	Mrk12:24.10	Mrk12:24.10+Mrk12:24.07	
 Mrk12:24	Mrk12:24.t8	word	you	G4105	Mrk12:24.10		
 Mrk12:24	Mrk12:24.t9	word	mistaken,	G4105	Mrk12:24.10		
 Mrk12:24	Mrk12:24.t10	word	because	G1223	Mrk12:24.08		

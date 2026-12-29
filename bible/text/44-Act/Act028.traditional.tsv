@@ -18,7 +18,7 @@ Act28:2	Act28:2.t1	word	The	G3588			Act28:2.01+Act28:2.06+Act28:2.17+Act28:2.19+
 Act28:2	Act28:2.t2	word	islanders	G915	Act28:2.03		
 Act28:2	Act28:2.t3	word	showed	G3930	Act28:2.04		
 Act28:2	Act28:2.t4	word	us	G1473	Act28:2.09		
-Act28:2	Act28:2.t5	word	extraordinary	G5177	Act28:2.07		
+Act28:2	Act28:2.t5	word	extraordinary	G5177	Act28:2.07	Act28:2.07+Act28:2.05	
 Act28:2	Act28:2.t6	word	kindness.	G5363	Act28:2.08		
 Act28:2	Act28:2.t7	word	They	G681	Act28:2.10		
 Act28:2	Act28:2.t8	word	kindled	G681	Act28:2.10		
@@ -653,7 +653,7 @@ Act28:26	Act28:26.t11	word	be	G189	Act28:26.09
 Act28:26	Act28:26.t12	word	ever	G189	Act28:26.09		
 Act28:26	Act28:26.t13	word	hearing	G189	Act28:26.09		
 Act28:26	Act28:26.t14	word	[but]	G2532	None		
-Act28:26	Act28:26.t15	word	never	G3756	Act28:26.12		
+Act28:26	Act28:26.t15	word	never	G3756	Act28:26.12	Act28:26.12+Act28:26.13	
 Act28:26	Act28:26.t16	word	understanding;	G4920	Act28:26.14		
 Act28:26	Act28:26.t17	Paragraph Start					
 Act28:26	Act28:26.t18	word	you	G991	Act28:26.16		
@@ -662,7 +662,7 @@ Act28:26	Act28:26.t20	word	be	G991	Act28:26.16
 Act28:26	Act28:26.t21	word	ever	G991	Act28:26.16		
 Act28:26	Act28:26.t22	word	seeing	G991	Act28:26.16		
 Act28:26	Act28:26.t23	word	[but]	G2532	None		
-Act28:26	Act28:26.t24	word	never	G3756	Act28:26.19		
+Act28:26	Act28:26.t24	word	never	G3756	Act28:26.19	Act28:26.19+Act28:26.20	
 Act28:26	Act28:26.t25	word	perceiving.”	G3708	Act28:26.21		
 Act28:27	Act28:27.t1	Paragraph Start					
 Act28:27	Act28:27.t2	word	For	G1063	Act28:27.02		

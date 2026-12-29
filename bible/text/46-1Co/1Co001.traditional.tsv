@@ -123,7 +123,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co1:7	1Co1:7.t2	word	Therefore	G5620	1Co1:7.01		
 1Co1:7	1Co1:7.t3	word	you	G4771	1Co1:7.02		
 1Co1:7	1Co1:7.t4	word	do	G5302	1Co1:7.04		
-1Co1:7	1Co1:7.t5	word	not	G5302	1Co1:7.04		
+1Co1:7	1Co1:7.t5	word	not	G3361	1Co1:7.03	1Co1:7.03+1Co1:7.06	
 1Co1:7	1Co1:7.t6	word	lack	G5302	1Co1:7.04		
 1Co1:7	1Co1:7.t7	word	[any]	G3367	None		
 1Co1:7	1Co1:7.t8	word	spiritual	G5486	1Co1:7.07		
@@ -279,12 +279,12 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co1:14	1Co1:14.t4	word	that	G3754	1Co1:14.04		
 1Co1:14	1Co1:14.t5	word	I	G907	1Co1:14.07		
 1Co1:14	1Co1:14.t6	word	did	G907	1Co1:14.07		
-1Co1:14	1Co1:14.t7	word	not	G907	1Co1:14.07		
+1Co1:14	1Co1:14.t7	word	not	G3762	1Co1:14.05		
 1Co1:14	1Co1:14.t8	word	baptize	G907	1Co1:14.07		
-1Co1:14	1Co1:14.t9	word	any	G907	1Co1:14.07		
+1Co1:14	1Co1:14.t9	word	any	G3762	1Co1:14.05		
 1Co1:14	1Co1:14.t10	word	of	G4771	1Co1:14.06		
 1Co1:14	1Co1:14.t11	word	you	G4771	1Co1:14.06		
-1Co1:14	1Co1:14.t12	word	except	G1487	1Co1:14.08		
+1Co1:14	1Co1:14.t12	word	except	G1487	1Co1:14.08	1Co1:14.08+1Co1:14.09	
 1Co1:14	1Co1:14.t13	word	Crispus	G2921	1Co1:14.10		
 1Co1:14	1Co1:14.t14	word	and	G2532	1Co1:14.11		
 1Co1:14	1Co1:14.t15	word	Gaius,	G1050	1Co1:14.12		
@@ -337,7 +337,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co1:17	1Co1:17.t16	word	words	G3056	1Co1:17.12		
 1Co1:17	1Co1:17.t17	word	of	G4678	1Co1:17.12		
 1Co1:17	1Co1:17.t18	word	wisdom,	G4678	1Co1:17.11		
-1Co1:17	1Co1:17.t19	word	lest	G2443	1Co1:17.13		
+1Co1:17	1Co1:17.t19	word	lest	G2443	1Co1:17.13	1Co1:17.13+1Co1:17.14	
 1Co1:17	1Co1:17.t20	word	the	G3588	1Co1:17.16		
 1Co1:17	1Co1:17.t21	word	cross	G4716	1Co1:17.17		
 1Co1:17	1Co1:17.t22	word	of	G3588	1Co1:17.18		
@@ -540,7 +540,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co1:26	1Co1:26.t16	word	by	G2596	1Co1:26.11		
 1Co1:26	1Co1:26.t17	word	human	G2596	1Co1:26.11		
 1Co1:26	1Co1:26.t18	word	standards;	G2596	1Co1:26.11		
-1Co1:26	1Co1:26.t19	word	not	G3756	1Co1:26.08		
+1Co1:26	1Co1:26.t19	word	not	G3756	1Co1:26.13		
 1Co1:26	1Co1:26.t20	word	many	G4183	1Co1:26.09		
 1Co1:26	1Co1:26.t21	word	[were]	G4183	None		
 1Co1:26	1Co1:26.t22	word	powerful;	G1415	1Co1:26.15		

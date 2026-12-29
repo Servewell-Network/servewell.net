@@ -72,13 +72,13 @@ Mat26:4	Mat26:4.t8	word	and	G2532	Mat26:4.08
 Mat26:4	Mat26:4.t9	word	kill	G615	Mat26:4.09		
 Mat26:4	Mat26:4.t10	word	[Him].	G615	None		
 Mat26:5	Mat26:5.t1	word	“But	G1161	Mat26:5.02		
-Mat26:5	Mat26:5.t2	word	not	G3361	Mat26:5.08		
+Mat26:5	Mat26:5.t2	word	not	G3361	Mat26:5.03		
 Mat26:5	Mat26:5.t3	word	during	G1722	Mat26:5.04		
 Mat26:5	Mat26:5.t4	word	the	G3588	Mat26:5.05		
 Mat26:5	Mat26:5.t5	word	feast,”	G1859	Mat26:5.06		
 Mat26:5	Mat26:5.t6	word	they	G2036	Mat26:5.01		
 Mat26:5	Mat26:5.t7	word	said,	G2036			
-Mat26:5	Mat26:5.t8	word	“or	G2443	Mat26:5.07		
+Mat26:5	Mat26:5.t8	word	“or	G2443	Mat26:5.07	Mat26:5.07+Mat26:5.08	
 Mat26:5	Mat26:5.t9	word	there	G1096	Mat26:5.10		
 Mat26:5	Mat26:5.t10	word	may	G1096	Mat26:5.10		
 Mat26:5	Mat26:5.t11	word	be	G1096	Mat26:5.10		
@@ -576,7 +576,7 @@ Mat26:29	Mat26:29.t2	word	tell	G3004	Mat26:29.01
 Mat26:29	Mat26:29.t3	word	you,	G4771	Mat26:29.24		
 Mat26:29	Mat26:29.t4	word	I	G4095	Mat26:29.07		
 Mat26:29	Mat26:29.t5	word	will	G4095	Mat26:29.07		
-Mat26:29	Mat26:29.t6	word	not	G4095	Mat26:29.07		
+Mat26:29	Mat26:29.t6	word	not	G3361	Mat26:29.06	Mat26:29.06+Mat26:29.05	
 Mat26:29	Mat26:29.t7	word	drink	G4095	Mat26:29.07		
 Mat26:29	Mat26:29.t8	word	of	G1537	Mat26:29.10		
 Mat26:29	Mat26:29.t9	word	this	G3778	Mat26:29.11		
@@ -728,7 +728,7 @@ Mat26:35	Mat26:35.t10	word	with	G4862	Mat26:35.08
 Mat26:35	Mat26:35.t11	word	You,	G4771	Mat26:35.09		
 Mat26:35	Mat26:35.t12	word	I	G533	Mat26:35.14		
 Mat26:35	Mat26:35.t13	word	will	G533	Mat26:35.14		
-Mat26:35	Mat26:35.t14	word	never	G533	Mat26:35.14		
+Mat26:35	Mat26:35.t14	word	never	G3361	Mat26:35.12	Mat26:35.12+Mat26:35.11	
 Mat26:35	Mat26:35.t15	word	deny	G533	Mat26:35.14		
 Mat26:35	Mat26:35.t16	word	You.”	G4771	Mat26:35.13		
 Mat26:35	Mat26:35.t17	word	And	G2532	Mat26:35.17		
@@ -913,7 +913,7 @@ Mat26:42	Mat26:42.t12	word	Father,	G3962	Mat26:42.07
 Mat26:42	Mat26:42.t13	word	if	G1487	Mat26:42.09		
 Mat26:42	Mat26:42.t14	word	this	G3778	Mat26:42.12		
 Mat26:42	Mat26:42.t15	word	[cup]	G3778	None		
-Mat26:42	Mat26:42.t16	word	cannot	G1410	Mat26:42.11		
+Mat26:42	Mat26:42.t16	word	cannot	G1410	Mat26:42.11	Mat26:42.11+Mat26:42.10	
 Mat26:42	Mat26:42.t17	word	pass	G3928	Mat26:42.15		
 Mat26:42	Mat26:42.t18	word	unless	G1437	Mat26:42.19		
 Mat26:42	Mat26:42.t19	word	I	G4095	Mat26:42.21		
@@ -1323,7 +1323,7 @@ Mat26:59	Mat26:59.t23	word	death.	G2289	Mat26:59.18
 Mat26:60	Mat26:60.t1	word	But	G2532	Mat26:60.01		
 Mat26:60	Mat26:60.t2	word	they	G2147	Mat26:60.03		
 Mat26:60	Mat26:60.t3	word	did	G2147	Mat26:60.03		
-Mat26:60	Mat26:60.t4	word	not	G2147	Mat26:60.03		
+Mat26:60	Mat26:60.t4	word	not	G3756	Mat26:60.02		
 Mat26:60	Mat26:60.t5	word	find	G2147	Mat26:60.03		
 Mat26:60	Mat26:60.t6	word	any,	G2147	Mat26:60.03		
 Mat26:60	Mat26:60.t7	word	[though]	G4183	None		

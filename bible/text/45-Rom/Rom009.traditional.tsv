@@ -113,7 +113,7 @@ Rom9:6	Rom9:6.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../genesis/25.h
 Rom9:6	Rom9:6.t3	Paragraph Start					
 Rom9:6	Rom9:6.t4	word	[It	G3756	None		
 Rom9:6	Rom9:6.t5	word	is]	G3756	None		
-Rom9:6	Rom9:6.t6	word	not	G3756	Rom9:6.10		
+Rom9:6	Rom9:6.t6	word	not	G3756	Rom9:6.01		
 Rom9:6	Rom9:6.t7	word	as	G3634	Rom9:6.02		
 Rom9:6	Rom9:6.t8	word	though	G3634	Rom9:6.02		
 Rom9:6	Rom9:6.t9	word	God’s	G2316	Rom9:6.09		
@@ -276,7 +276,7 @@ Rom9:14	Rom9:14.t7	word	[Is]	G3361	None
 Rom9:14	Rom9:14.t8	word	God	G2316	Rom9:14.08		
 Rom9:14	Rom9:14.t9	word	unjust?	G93	Rom9:14.05		
 Rom9:14	Rom9:14.t10	word	Certainly	G1096	Rom9:14.10		
-Rom9:14	Rom9:14.t11	word	not!	G1096	Rom9:14.10		
+Rom9:14	Rom9:14.t11	word	not!	G3361	Rom9:14.09		
 Rom9:15	Rom9:15.t1	word	For	G1063	Rom9:15.03		
 Rom9:15	Rom9:15.t2	word	He	G3004	Rom9:15.04		
 Rom9:15	Rom9:15.t3	word	says	G3004	Rom9:15.04		
@@ -634,7 +634,7 @@ Rom9:29	Rom9:29.t5	word	as	G2531	Rom9:29.02
 Rom9:29	Rom9:29.t6	word	Isaiah	G2268	Rom9:29.04		
 Rom9:29	Rom9:29.t7	word	foretold:	G4302	Rom9:29.03		
 Rom9:29	Rom9:29.t8	Paragraph Start					
-Rom9:29	Rom9:29.t9	word	“Unless	G1487	Rom9:29.05		
+Rom9:29	Rom9:29.t9	word	“Unless	G1487	Rom9:29.05	Rom9:29.05+Rom9:29.06	
 Rom9:29	Rom9:29.t10	word	[the]	G2962	None		
 Rom9:29	Rom9:29.t11	word	Lord	G2962	Rom9:29.07		
 Rom9:29	Rom9:29.t12	word	of	G4519	Rom9:29.08		

@@ -232,13 +232,13 @@ Act4:12	Act4:12.t1	Paragraph Start
 Act4:12	Act4:12.t2	word	Salvation	G4991	Act4:12.08		
 Act4:12	Act4:12.t3	word	exists	G1510	Act4:12.03		
 Act4:12	Act4:12.t4	word	in	G1722	Act4:12.04		
-Act4:12	Act4:12.t5	word	no	G3762	Act4:12.06		
+Act4:12	Act4:12.t5	word	no	G3762	Act4:12.06	Act4:12.06+Act4:12.02	
 Act4:12	Act4:12.t6	word	one	G3762	Act4:12.06		
 Act4:12	Act4:12.t7	word	else,	G243	Act4:12.05		
 Act4:12	Act4:12.t8	word	for	G1063	Act4:12.10		
 Act4:12	Act4:12.t9	word	there	G1510	Act4:12.12		
 Act4:12	Act4:12.t10	word	is	G1510	Act4:12.12		
-Act4:12	Act4:12.t11	word	no	G3761	Act4:12.06		
+Act4:12	Act4:12.t11	word	no	G3761	Act4:12.09		
 Act4:12	Act4:12.t12	word	other	G2087	Act4:12.05		
 Act4:12	Act4:12.t13	word	name	G3686	Act4:12.11		
 Act4:12	Act4:12.t14	word	under	G5259	Act4:12.14		
@@ -343,7 +343,7 @@ Act4:16	Act4:16.t25	word	through	G1223	Act4:16.13
 Act4:16	Act4:16.t26	word	them,	G846	Act4:16.14		
 Act4:16	Act4:16.t27	word	and	G2532	Act4:16.20		
 Act4:16	Act4:16.t28	word	we	G1410	Act4:16.22		
-Act4:16	Act4:16.t29	word	cannot	G1410	Act4:16.22		
+Act4:16	Act4:16.t29	word	cannot	G1410	Act4:16.22	Act4:16.22+Act4:16.21	
 Act4:16	Act4:16.t30	word	deny	G720	Act4:16.23		
 Act4:16	Act4:16.t31	word	[it].	G720	None		
 Act4:17	Act4:17.t1	word	But	G235	Act4:17.01		
@@ -416,7 +416,7 @@ Act4:19	Act4:19.t21	word	than	G2228	Act4:19.19
 Act4:19	Act4:19.t22	word	God.	G2316	Act4:19.21		
 Act4:20	Act4:20.t1	word	For	G1063	Act4:20.03		
 Act4:20	Act4:20.t2	word	we	G1473	Act4:20.02		
-Act4:20	Act4:20.t3	word	cannot	G1410	Act4:20.02		
+Act4:20	Act4:20.t3	word	cannot	G1410	Act4:20.02	Act4:20.02+Act4:20.01	
 Act4:20	Act4:20.t4	word	stop	G3361	Act4:20.09		
 Act4:20	Act4:20.t5	word	speaking	G2980	Act4:20.10		
 Act4:20	Act4:20.t6	word	about	G2980	Act4:20.10		

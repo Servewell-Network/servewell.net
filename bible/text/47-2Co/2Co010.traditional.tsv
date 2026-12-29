@@ -186,14 +186,14 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co10:8	2Co10:8.t16	word	building	G3619	2Co10:8.18		
 2Co10:8	2Co10:8.t17	word	[you]	G3619	None		
 2Co10:8	2Co10:8.t18	word	up	G3619	2Co10:8.18		
-2Co10:8	2Co10:8.t19	word	rather	G2532	2Co10:8.04		
+2Co10:8	2Co10:8.t19	word	rather	G2532	2Co10:8.04	2Co10:8.04+2Co10:8.20	
 2Co10:8	2Co10:8.t20	word	than	G2532	2Co10:8.04		
 2Co10:8	2Co10:8.t21	word	tearing	G2506	2Co10:8.22		
 2Co10:8	2Co10:8.t22	word	you	G2506	2Co10:8.18		
 2Co10:8	2Co10:8.t23	word	down,	G2506	2Co10:8.22		
 2Co10:8	2Co10:8.t24	word	I	G153	2Co10:8.25		
 2Co10:8	2Co10:8.t25	word	will	G153	2Co10:8.25		
-2Co10:8	2Co10:8.t26	word	not	G153	2Co10:8.25		
+2Co10:8	2Co10:8.t26	word	not	G3756	2Co10:8.24		
 2Co10:8	2Co10:8.t27	word	be	G153	2Co10:8.25		
 2Co10:8	2Co10:8.t28	word	ashamed.	G153	2Co10:8.25		
 2Co10:9	2Co10:9.t1	Paragraph Start					
@@ -258,7 +258,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co10:12	2Co10:12.t1	Paragraph Start					
 2Co10:12	2Co10:12.t2	word	We	G5111	2Co10:12.03		
 2Co10:12	2Co10:12.t3	word	do	G5111	2Co10:12.03		
-2Co10:12	2Co10:12.t4	word	not	G5111	2Co10:12.03		
+2Co10:12	2Co10:12.t4	word	not	G3756	2Co10:12.01		
 2Co10:12	2Co10:12.t5	word	dare	G5111	2Co10:12.03		
 2Co10:12	2Co10:12.t6	word	to	G1469	2Co10:12.04		
 2Co10:12	2Co10:12.t7	word	classify	G1469	2Co10:12.04		
@@ -284,7 +284,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co10:12	2Co10:12.t27	word	they	G4920	2Co10:12.23		
 2Co10:12	2Co10:12.t28	word	show	G4920	2Co10:12.23		
 2Co10:12	2Co10:12.t29	word	their	G4920	2Co10:12.23		
-2Co10:12	2Co10:12.t30	word	ignorance.	G4920	2Co10:12.23		
+2Co10:12	2Co10:12.t30	word	ignorance.	G4920	2Co10:12.23	2Co10:12.23+2Co10:12.22	
 2Co10:13	2Co10:13.t1	word	We,	G1473	2Co10:13.01		
 2Co10:13	2Co10:13.t2	word	however,	G1161	2Co10:13.02		
 2Co10:13	2Co10:13.t3	word	will	G2744	2Co10:13.07		

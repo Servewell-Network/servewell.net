@@ -35,7 +35,7 @@ Mrk13:2	Mrk13:2.t9	End Text	</span>
 Mrk13:2	Mrk13:2.t10	word	Jesus	G2424	Mrk13:2.03		
 Mrk13:2	Mrk13:2.t11	word	replied.	G2036	Mrk13:2.05		
 Mrk13:2	Mrk13:2.t12	Paragraph Start					
-Mrk13:2	Mrk13:2.t13	word	“Not	G3756	Mrk13:2.13		
+Mrk13:2	Mrk13:2.t13	word	“Not	G3756	Mrk13:2.13	Mrk13:2.13+Mrk13:2.12	
 Mrk13:2	Mrk13:2.t14	word	[one]	G3756	None		
 Mrk13:2	Mrk13:2.t15	word	stone	G3037	Mrk13:2.16		
 Mrk13:2	Mrk13:2.t16	word	here	G5602	Mrk13:2.15		
@@ -388,7 +388,7 @@ Mrk13:19	Mrk13:19.t4	word	be	G1510	Mrk13:19.01
 Mrk13:19	Mrk13:19.t5	word	days	G2250	Mrk13:19.04		
 Mrk13:19	Mrk13:19.t6	word	of	G2347	Mrk13:19.13		
 Mrk13:19	Mrk13:19.t7	word	tribulation	G2347	Mrk13:19.06		
-Mrk13:19	Mrk13:19.t8	word	unseen	G5108	Mrk13:19.10		
+Mrk13:19	Mrk13:19.t8	word	unseen	G5108	Mrk13:19.10	Mrk13:19.10+Mrk13:19.08	
 Mrk13:19	Mrk13:19.t9	word	from	G575	Mrk13:19.11		
 Mrk13:19	Mrk13:19.t10	word	[the]	G746	None		
 Mrk13:19	Mrk13:19.t11	word	beginning	G746	Mrk13:19.12		
@@ -398,7 +398,7 @@ Mrk13:19	Mrk13:19.t14	word	creation	G2937	Mrk13:19.13
 Mrk13:19	Mrk13:19.t15	word	until	G2193	Mrk13:19.18		
 Mrk13:19	Mrk13:19.t16	word	now,	G3568	Mrk13:19.20		
 Mrk13:19	Mrk13:19.t17	word	and	G2532	Mrk13:19.21		
-Mrk13:19	Mrk13:19.t18	word	never	G3756	Mrk13:19.08		
+Mrk13:19	Mrk13:19.t18	word	never	G3361	Mrk13:19.23	Mrk13:19.23+Mrk13:19.22	
 Mrk13:19	Mrk13:19.t19	word	to	G1096	Mrk13:19.09		
 Mrk13:19	Mrk13:19.t20	word	be	G1096	Mrk13:19.09		
 Mrk13:19	Mrk13:19.t21	word	[seen	G1096	None		
@@ -632,7 +632,7 @@ Mrk13:30	Mrk13:30.t4	word	you,	G4771	Mrk13:30.03
 Mrk13:30	Mrk13:30.t5	word	this	G3778	Mrk13:30.10		
 Mrk13:30	Mrk13:30.t6	word	generation	G1074	Mrk13:30.09		
 Mrk13:30	Mrk13:30.t7	word	will	G3928	Mrk13:30.07		
-Mrk13:30	Mrk13:30.t8	word	not	G3928	Mrk13:30.07		
+Mrk13:30	Mrk13:30.t8	word	not	G3361	Mrk13:30.06	Mrk13:30.06+Mrk13:30.05	
 Mrk13:30	Mrk13:30.t9	word	pass	G3928	Mrk13:30.07		
 Mrk13:30	Mrk13:30.t10	word	away	G3928	Mrk13:30.07		
 Mrk13:30	Mrk13:30.t11	word	until	G3360	Mrk13:30.11		
@@ -651,7 +651,7 @@ Mrk13:31	Mrk13:31.t7	word	but	G1161	Mrk13:31.08
 Mrk13:31	Mrk13:31.t8	word	My	G1473	Mrk13:31.10		
 Mrk13:31	Mrk13:31.t9	word	words	G3056	Mrk13:31.09		
 Mrk13:31	Mrk13:31.t10	word	will	G3928	Mrk13:31.13		
-Mrk13:31	Mrk13:31.t11	word	never	G3928	Mrk13:31.13		
+Mrk13:31	Mrk13:31.t11	word	never	G3361	Mrk13:31.12	Mrk13:31.12+Mrk13:31.11	
 Mrk13:31	Mrk13:31.t12	word	pass	G3928	Mrk13:31.13		
 Mrk13:31	Mrk13:31.t13	word	away.	G3928	Mrk13:31.13		
 Mrk13:32	Mrk13:32.t1	Heading	Readiness at Any Hour				
@@ -674,7 +674,7 @@ Mrk13:32	Mrk13:32.t17	word	heaven,	G3772	Mrk13:32.16
 Mrk13:32	Mrk13:32.t18	word	nor	G3761	Mrk13:32.17		
 Mrk13:32	Mrk13:32.t19	word	the	G3588	Mrk13:32.18		
 Mrk13:32	Mrk13:32.t20	word	Son,	G5207	Mrk13:32.19		
-Mrk13:32	Mrk13:32.t21	word	but	G1487	Mrk13:32.20		
+Mrk13:32	Mrk13:32.t21	word	but	G1487	Mrk13:32.20	Mrk13:32.20+Mrk13:32.21	
 Mrk13:32	Mrk13:32.t22	word	only	G1487	Mrk13:32.20		
 Mrk13:32	Mrk13:32.t23	word	the	G3588	Mrk13:32.22		
 Mrk13:32	Mrk13:32.t24	word	Father.	G3962	Mrk13:32.23		

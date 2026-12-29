@@ -205,7 +205,7 @@ Gal4:10	Gal4:10.t9	word	seasons	G2540	Gal4:10.06
 Gal4:10	Gal4:10.t10	word	and	G2532	Gal4:10.07		
 Gal4:10	Gal4:10.t11	word	years!	G1763	Gal4:10.08		
 Gal4:11	Gal4:11.t1	word	I	G5399	Gal4:11.01		
-Gal4:11	Gal4:11.t2	word	fear	G5399	Gal4:11.01		
+Gal4:11	Gal4:11.t2	word	fear	G5399	Gal4:11.01	Gal4:11.01+Gal4:11.03	
 Gal4:11	Gal4:11.t3	word	for	G4771	Gal4:11.02		
 Gal4:11	Gal4:11.t4	word	you,	G4771	Gal4:11.02		
 Gal4:11	Gal4:11.t5	word	[that]	G3361	None		
@@ -643,7 +643,7 @@ Gal4:30	Gal4:30.t17	word	slave	G3814	Gal4:30.20
 Gal4:30	Gal4:30.t18	word	woman’s	G3814	Gal4:30.20		
 Gal4:30	Gal4:30.t19	word	son	G5207	Gal4:30.18		
 Gal4:30	Gal4:30.t20	word	will	G2816	Gal4:30.16		
-Gal4:30	Gal4:30.t21	word	never	G2816	Gal4:30.16		
+Gal4:30	Gal4:30.t21	word	never	G3361	Gal4:30.15	Gal4:30.15+Gal4:30.13	
 Gal4:30	Gal4:30.t22	word	share	G2816	Gal4:30.16		
 Gal4:30	Gal4:30.t23	word	in	G2816	Gal4:30.16		
 Gal4:30	Gal4:30.t24	word	the	G2816			Gal4:30.04+Gal4:30.07+Gal4:30.10+Gal4:30.17+Gal4:30.19+Gal4:30.22+Gal4:30.24

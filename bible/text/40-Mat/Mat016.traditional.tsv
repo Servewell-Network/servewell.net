@@ -214,12 +214,12 @@ Mat16:10	Mat16:10.t14	word	gathered?	G2983	Mat16:10.10
 Mat16:11	Mat16:11.t1	word	How	G4459	Mat16:11.01		
 Mat16:11	Mat16:11.t2	word	do	G3539	Mat16:11.03		
 Mat16:11	Mat16:11.t3	word	you	G3539	Mat16:11.03		
-Mat16:11	Mat16:11.t4	word	not	G3539	Mat16:11.03		
+Mat16:11	Mat16:11.t4	word	not	G3756	Mat16:11.02		
 Mat16:11	Mat16:11.t5	word	understand	G3539	Mat16:11.03		
 Mat16:11	Mat16:11.t6	word	that	G3754	Mat16:11.04		
 Mat16:11	Mat16:11.t7	word	I	G2036	Mat16:11.08		
 Mat16:11	Mat16:11.t8	word	was	G2036	Mat16:11.08		
-Mat16:11	Mat16:11.t9	word	not	G2036	Mat16:11.08		
+Mat16:11	Mat16:11.t9	word	not	G3756	Mat16:11.05		
 Mat16:11	Mat16:11.t10	word	telling	G2036	Mat16:11.08		
 Mat16:11	Mat16:11.t11	word	you	G2036	Mat16:11.08		
 Mat16:11	Mat16:11.t12	word	about	G4012	Mat16:11.06		
@@ -512,7 +512,7 @@ Mat16:22	Mat16:22.t17	word	he	G3004	Mat16:22.09
 Mat16:22	Mat16:22.t18	word	said.	G3004	Mat16:22.09		
 Mat16:22	Mat16:22.t19	word	“This	G3778	Mat16:22.17		
 Mat16:22	Mat16:22.t20	word	{shall}	G3756	None		
-Mat16:22	Mat16:22.t21	word	never	G3361	Mat16:22.14		
+Mat16:22	Mat16:22.t21	word	never	G3361	Mat16:22.14	Mat16:22.14+Mat16:22.13	
 Mat16:22	Mat16:22.t22	word	happen	G1510	Mat16:22.15		
 Mat16:22	Mat16:22.t23	word	to	G4771	Mat16:22.16		
 Mat16:22	Mat16:22.t24	word	You!”	G4771	Mat16:22.16		
@@ -668,7 +668,7 @@ Mat16:28	Mat16:28.t8	word	are	G1510	Mat16:28.05
 Mat16:28	Mat16:28.t9	word	standing	G2476	Mat16:28.09		
 Mat16:28	Mat16:28.t10	word	here	G5602	Mat16:28.08		
 Mat16:28	Mat16:28.t11	word	will	G1089	Mat16:28.13		
-Mat16:28	Mat16:28.t12	word	not	G1089	Mat16:28.13		
+Mat16:28	Mat16:28.t12	word	not	G3361	Mat16:28.12	Mat16:28.12+Mat16:28.11	
 Mat16:28	Mat16:28.t13	word	taste	G1089	Mat16:28.13		
 Mat16:28	Mat16:28.t14	word	death	G2288	Mat16:28.14		
 Mat16:28	Mat16:28.t15	word	before	G2193	Mat16:28.15		

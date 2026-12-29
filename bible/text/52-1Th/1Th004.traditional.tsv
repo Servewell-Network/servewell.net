@@ -250,13 +250,13 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Th4:12	1Th4:12.t9	word	being	G2192	1Th4:12.10		
 1Th4:12	1Th4:12.t10	word	dependent	G5532	1Th4:12.09		
 1Th4:12	1Th4:12.t11	word	[on	G3367	None		
-1Th4:12	1Th4:12.t12	word	anyone].	G3367	None		
+1Th4:12	1Th4:12.t12	word	anyone].	G3367	1Th4:12.08		
 1Th4:13	1Th4:13.t1	Heading	The Return of the Lord				
 1Th4:13	1Th4:13.t2	Paragraph Start					
 1Th4:13	1Th4:13.t3	word	Brothers,	G80	1Th4:13.06		
 1Th4:13	1Th4:13.t4	word	we	G2309	1Th4:13.02		
 1Th4:13	1Th4:13.t5	word	do	G2309	1Th4:13.02		
-1Th4:13	1Th4:13.t6	word	not	G2309	1Th4:13.02		
+1Th4:13	1Th4:13.t6	word	not	G3756	1Th4:13.01		
 1Th4:13	1Th4:13.t7	word	want	G2309	1Th4:13.02		
 1Th4:13	1Th4:13.t8	word	you	G4771	1Th4:13.04		
 1Th4:13	1Th4:13.t9	word	to	G50	1Th4:13.05		
@@ -273,7 +273,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Th4:13	1Th4:13.t20	word	that	G2443	1Th4:13.10		
 1Th4:13	1Th4:13.t21	word	you	G3076	1Th4:13.04		
 1Th4:13	1Th4:13.t22	word	will	G3076	1Th4:13.12		
-1Th4:13	1Th4:13.t23	word	not	G3076	1Th4:13.12		
+1Th4:13	1Th4:13.t23	word	not	G3361	1Th4:13.11		
 1Th4:13	1Th4:13.t24	word	grieve	G3076	1Th4:13.12		
 1Th4:13	1Th4:13.t25	word	like	G2531	1Th4:13.13		
 1Th4:13	1Th4:13.t26	word	the	G3588	1Th4:13.15		
@@ -334,7 +334,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Th4:15	1Th4:15.t24	word	Lord	G2962	1Th4:15.18		
 1Th4:15	1Th4:15.t25	word	will	G5348	1Th4:15.21		
 1Th4:15	1Th4:15.t26	word	by	G5348	1Th4:15.21		
-1Th4:15	1Th4:15.t27	word	no	G5348	1Th4:15.21		
+1Th4:15	1Th4:15.t27	word	no	G3361	1Th4:15.20	1Th4:15.20+1Th4:15.19	
 1Th4:15	1Th4:15.t28	word	means	G5348	1Th4:15.21		
 1Th4:15	1Th4:15.t29	word	precede	G5348	1Th4:15.21		
 1Th4:15	1Th4:15.t30	word	those	G3588	1Th4:15.22		

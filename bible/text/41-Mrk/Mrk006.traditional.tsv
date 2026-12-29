@@ -58,7 +58,7 @@ Mrk6:2	Mrk6:2.t39	word	He	G1096	Mrk6:2.04
 Mrk6:2	Mrk6:2.t40	word	perform	G1096	Mrk6:2.34		
 Mrk6:2	Mrk6:2.t41	word	such	G5108	Mrk6:2.29		
 Mrk6:2	Mrk6:2.t42	word	miracles?	G1411	Mrk6:2.28		
-Mrk6:3	Mrk6:3.t1	word	Isn’t	G1510	Mrk6:3.03		
+Mrk6:3	Mrk6:3.t1	word	Isn’t	G1510	Mrk6:3.03	Mrk6:3.03+Mrk6:3.01	
 Mrk6:3	Mrk6:3.t2	word	this	G3778	Mrk6:3.02		
 Mrk6:3	Mrk6:3.t3	word	the	G3588	Mrk6:3.04		
 Mrk6:3	Mrk6:3.t4	word	carpenter,	G5045	Mrk6:3.05		
@@ -76,7 +76,7 @@ Mrk6:3	Mrk6:3.t15	Footnotes	<i>Joses</i> is a variant of <i>Joseph</i>; see Matt
 Mrk6:3	Mrk6:3.t16	word	Judas,	G2455	Mrk6:3.17		
 Mrk6:3	Mrk6:3.t17	word	and	G2532	Mrk6:3.16		
 Mrk6:3	Mrk6:3.t18	word	Simon?	G4613	Mrk6:3.19		
-Mrk6:3	Mrk6:3.t19	word	Aren’t	G1510	Mrk6:3.22		
+Mrk6:3	Mrk6:3.t19	word	Aren’t	G1510	Mrk6:3.22	Mrk6:3.22+Mrk6:3.21	
 Mrk6:3	Mrk6:3.t20	word	His	G846	Mrk6:3.25		
 Mrk6:3	Mrk6:3.t21	word	sisters	G79	Mrk6:3.24		
 Mrk6:3	Mrk6:3.t22	word	here	G5602	Mrk6:3.26		
@@ -97,7 +97,7 @@ Mrk6:4	Mrk6:4.t4	word	said	G2036	Mrk6:4.02
 Mrk6:4	Mrk6:4.t5	word	to	G846	Mrk6:4.04		
 Mrk6:4	Mrk6:4.t6	word	them,	G846	Mrk6:4.04		
 Mrk6:4	Mrk6:4.t7	Paragraph Start					
-Mrk6:4	Mrk6:4.t8	word	“Only	G1487	Mrk6:4.12		
+Mrk6:4	Mrk6:4.t8	word	“Only	G1487	Mrk6:4.12	Mrk6:4.12+Mrk6:4.13+Mrk6:4.08	
 Mrk6:4	Mrk6:4.t9	word	in	G1722	Mrk6:4.14		
 Mrk6:4	Mrk6:4.t10	word	his	G846	Mrk6:4.17		
 Mrk6:4	Mrk6:4.t11	word	hometown,	G3968	Mrk6:4.16		
@@ -118,12 +118,12 @@ Mrk6:4	Mrk6:4.t25	End Text	</span>
 Mrk6:5	Mrk6:5.t1	word	[So]	G2532	None		
 Mrk6:5	Mrk6:5.t2	word	He	G1410	Mrk6:5.03		
 Mrk6:5	Mrk6:5.t3	word	could	G1410	Mrk6:5.03		
-Mrk6:5	Mrk6:5.t4	word	not	G1410	Mrk6:5.03		
+Mrk6:5	Mrk6:5.t4	word	not	G3756	Mrk6:5.02	Mrk6:5.02+Mrk6:5.06	
 Mrk6:5	Mrk6:5.t5	word	perform	G4160	Mrk6:5.05		
 Mrk6:5	Mrk6:5.t6	word	[any]	G3762	None		
 Mrk6:5	Mrk6:5.t7	word	miracles	G1411	Mrk6:5.07		
 Mrk6:5	Mrk6:5.t8	word	there,	G1563	Mrk6:5.04		
-Mrk6:5	Mrk6:5.t9	word	except	G1487	Mrk6:5.08		
+Mrk6:5	Mrk6:5.t9	word	except	G1487	Mrk6:5.08	Mrk6:5.08+Mrk6:5.09	
 Mrk6:5	Mrk6:5.t10	word	to	G2007	Mrk6:5.12		
 Mrk6:5	Mrk6:5.t11	word	lay	G2007	Mrk6:5.12		
 Mrk6:5	Mrk6:5.t12	word	[His]	G3588	None		
@@ -187,7 +187,7 @@ Mrk6:8	Mrk6:8.t3	word	them	G846	Mrk6:8.03
 Mrk6:8	Mrk6:8.t4	word	to	G2443	Mrk6:8.04		
 Mrk6:8	Mrk6:8.t5	word	take	G142	Mrk6:8.06		
 Mrk6:8	Mrk6:8.t6	word	nothing	G3367	Mrk6:8.05		
-Mrk6:8	Mrk6:8.t7	word	but	G1487	Mrk6:8.09		
+Mrk6:8	Mrk6:8.t7	word	but	G1487	Mrk6:8.09	Mrk6:8.09+Mrk6:8.10	
 Mrk6:8	Mrk6:8.t8	word	a	G4464			Mrk6:8.19
 Mrk6:8	Mrk6:8.t9	word	staff	G4464	Mrk6:8.11		
 Mrk6:8	Mrk6:8.t10	word	for	G1519	Mrk6:8.07		
@@ -420,7 +420,7 @@ Mrk6:19	Mrk6:19.t14	word	But	G2532	Mrk6:19.06
 Mrk6:19	Mrk6:19.t15	word	she	G1410	Mrk6:19.12		
 Mrk6:19	Mrk6:19.t16	word	had	G1410	Mrk6:19.12		
 Mrk6:19	Mrk6:19.t17	word	been	G1410	Mrk6:19.12		
-Mrk6:19	Mrk6:19.t18	word	unable,	G1410	Mrk6:19.12		
+Mrk6:19	Mrk6:19.t18	word	unable,	G1410	Mrk6:19.12	Mrk6:19.12+Mrk6:19.11	
 Mrk6:20	Mrk6:20.t1	word	because	G1063	Mrk6:20.02		
 Mrk6:20	Mrk6:20.t2	word	Herod	G2264	Mrk6:20.03		
 Mrk6:20	Mrk6:20.t3	word	feared	G5399	Mrk6:20.04		
@@ -780,7 +780,7 @@ Mrk6:34	Mrk6:34.t16	word	they	G1510	Mrk6:34.13
 Mrk6:34	Mrk6:34.t17	word	were	G1510	Mrk6:34.13		
 Mrk6:34	Mrk6:34.t18	word	like	G5613	Mrk6:34.14		
 Mrk6:34	Mrk6:34.t19	word	sheep	G4263	Mrk6:34.15		
-Mrk6:34	Mrk6:34.t20	word	without	G2192	Mrk6:34.09		
+Mrk6:34	Mrk6:34.t20	word	without	G3361	Mrk6:34.16	Mrk6:34.16+Mrk6:34.17	
 Mrk6:34	Mrk6:34.t21	word	a	G4166			Mrk6:34.04
 Mrk6:34	Mrk6:34.t22	word	shepherd.	G4166	Mrk6:34.18		
 Mrk6:34	Mrk6:34.t23	word	And	G2532	Mrk6:34.19		

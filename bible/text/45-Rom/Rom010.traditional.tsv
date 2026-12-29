@@ -282,7 +282,7 @@ Rom10:14	Rom10:14.t10	word	in	G4100	Rom10:14.07
 Rom10:14	Rom10:14.t11	word	whom	G4100	Rom10:14.07		
 Rom10:14	Rom10:14.t12	word	they	G4100	Rom10:14.07		
 Rom10:14	Rom10:14.t13	word	have	G4100	Rom10:14.07		
-Rom10:14	Rom10:14.t14	word	not	G4100	Rom10:14.07		
+Rom10:14	Rom10:14.t14	word	not	G3756	Rom10:14.06		
 Rom10:14	Rom10:14.t15	word	believed?	G4100	Rom10:14.07		
 Rom10:14	Rom10:14.t16	word	And	G1161	Rom10:14.09		
 Rom10:14	Rom10:14.t17	word	how	G4459	Rom10:14.08		
@@ -296,7 +296,7 @@ Rom10:14	Rom10:14.t24	word	of	G3739	Rom10:14.11
 Rom10:14	Rom10:14.t25	word	whom	G3739	Rom10:14.11		
 Rom10:14	Rom10:14.t26	word	they	G191	Rom10:14.13		
 Rom10:14	Rom10:14.t27	word	have	G191	Rom10:14.13		
-Rom10:14	Rom10:14.t28	word	not	G191	Rom10:14.13		
+Rom10:14	Rom10:14.t28	word	not	G3756	Rom10:14.12		
 Rom10:14	Rom10:14.t29	word	heard?	G191	Rom10:14.13		
 Rom10:14	Rom10:14.t30	word	And	G1161	Rom10:14.15		
 Rom10:14	Rom10:14.t31	word	how	G4459	Rom10:14.14		
@@ -370,7 +370,7 @@ Rom10:18	Rom10:18.t3	word	I	G3004	Rom10:18.02
 Rom10:18	Rom10:18.t4	word	ask,	G3004	Rom10:18.02		
 Rom10:18	Rom10:18.t5	word	did	G191	Rom10:18.05		
 Rom10:18	Rom10:18.t6	word	they	G191	Rom10:18.05		
-Rom10:18	Rom10:18.t7	word	not	G191	Rom10:18.05		
+Rom10:18	Rom10:18.t7	word	not	G3756	Rom10:18.04	Rom10:18.04+Rom10:18.03	
 Rom10:18	Rom10:18.t8	word	hear?	G191	Rom10:18.05		
 Rom10:18	Rom10:18.t9	word	Indeed	G3304	Rom10:18.06		
 Rom10:18	Rom10:18.t10	word	[they	G3304	None		
@@ -401,7 +401,7 @@ Rom10:19	Rom10:19.t3	word	ask	G3004	Rom10:19.02
 Rom10:19	Rom10:19.t4	word	instead,	G235	Rom10:19.01		
 Rom10:19	Rom10:19.t5	word	{did}	G2474	None		
 Rom10:19	Rom10:19.t6	word	Israel	G2474	Rom10:19.04		
-Rom10:19	Rom10:19.t7	word	not	G3756	Rom10:19.03		
+Rom10:19	Rom10:19.t7	word	not	G3756	Rom10:19.03	Rom10:19.03+Rom10:19.05	
 Rom10:19	Rom10:19.t8	word	understand?	G1097	Rom10:19.18		
 Rom10:19	Rom10:19.t9	word	First,	G4413	Rom10:19.07		
 Rom10:19	Rom10:19.t10	word	Moses	G3475	Rom10:19.08		

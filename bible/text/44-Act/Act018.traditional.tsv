@@ -340,7 +340,7 @@ Act18:15	Act18:15.t15	word	settle	G3708	Act18:15.13
 Act18:15	Act18:15.t16	word	[it]	G3708	None		
 Act18:15	Act18:15.t17	word	yourselves.	G846	Act18:15.15		
 Act18:15	Act18:15.t18	word	I	G1473	Act18:15.18		
-Act18:15	Act18:15.t19	word	refuse	G1014	Act18:15.21		
+Act18:15	Act18:15.t19	word	refuse	G1014	Act18:15.21	Act18:15.21+Act18:15.20	
 Act18:15	Act18:15.t20	word	to	G1510	Act18:15.22		
 Act18:15	Act18:15.t21	word	be	G1510	Act18:15.22		
 Act18:15	Act18:15.t22	word	a	G2923			Act18:15.11
@@ -460,7 +460,7 @@ Act18:20	Act18:20.t8	word	a	G4119	None
 Act18:20	Act18:20.t9	word	while	G4119	Act18:20.05		
 Act18:20	Act18:20.t10	word	longer,	G4119	Act18:20.05		
 Act18:20	Act18:20.t11	word	he	G1962	Act18:20.11		
-Act18:20	Act18:20.t12	word	declined.	G1962	Act18:20.11		
+Act18:20	Act18:20.t12	word	declined.	G1962	Act18:20.11	Act18:20.11+Act18:20.10	
 Act18:21	Act18:21.t1	word	But	G235	Act18:21.01		
 Act18:21	Act18:21.t2	word	as	G657	Act18:21.02		
 Act18:21	Act18:21.t3	word	he	G657	Act18:21.02		

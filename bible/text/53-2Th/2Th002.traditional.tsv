@@ -57,13 +57,13 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Th2:3	2Th2:3.t5	word	you	G4771	2Th2:3.03		
 2Th2:3	2Th2:3.t6	word	in	G2596	2Th2:3.05		
 2Th2:3	2Th2:3.t7	word	[any]	G3367	None		
-2Th2:3	2Th2:3.t8	word	way,	G5158	2Th2:3.07		
+2Th2:3	2Th2:3.t8	word	way,	G5158	2Th2:3.07	2Th2:3.07+2Th2:3.06	
 2Th2:3	2Th2:3.t9	word	for	G3754	2Th2:3.08		
 2Th2:3	2Th2:3.t10	word	[it	G3754	2Th2:3.08		
 2Th2:3	2Th2:3.t11	word	will	G3754	2Th2:3.08		
 2Th2:3	2Th2:3.t12	word	not	G3754	2Th2:3.08		
 2Th2:3	2Th2:3.t13	word	come]	G3754	2Th2:3.08		
-2Th2:3	2Th2:3.t14	word	until	G1437	2Th2:3.09		
+2Th2:3	2Th2:3.t14	word	until	G1437	2Th2:3.09	2Th2:3.09+2Th2:3.10	
 2Th2:3	2Th2:3.t15	word	the	G3588	2Th2:3.12		
 2Th2:3	2Th2:3.t16	word	rebellion	G646	2Th2:3.13		
 2Th2:3	2Th2:3.t17	word	occurs	G2064	2Th2:3.11		
@@ -233,7 +233,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Th2:10	2Th2:10.t11	word	perishing,	G622	2Th2:10.09		
 2Th2:10	2Th2:10.t12	word	because	G473	2Th2:10.10		
 2Th2:10	2Th2:10.t13	word	they	G1209	2Th2:10.17		
-2Th2:10	2Th2:10.t14	word	refused	G1209	2Th2:10.17		
+2Th2:10	2Th2:10.t14	word	refused	G1209	2Th2:10.17	2Th2:10.17+2Th2:10.16	
 2Th2:10	2Th2:10.t15	word	the	G3588	2Th2:10.12		
 2Th2:10	2Th2:10.t16	word	love	G26	2Th2:10.13		
 2Th2:10	2Th2:10.t17	word	of	G3588	2Th2:10.12		
@@ -270,7 +270,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Th2:12	2Th2:12.t8	word	all	G3956	2Th2:12.03		
 2Th2:12	2Th2:12.t9	word	who	G3588	2Th2:12.04		
 2Th2:12	2Th2:12.t10	word	have	G4100	2Th2:12.06		
-2Th2:12	2Th2:12.t11	word	disbelieved	G4100	2Th2:12.06		
+2Th2:12	2Th2:12.t11	word	disbelieved	G4100	2Th2:12.06	2Th2:12.06+2Th2:12.05	
 2Th2:12	2Th2:12.t12	word	the	G3588	2Th2:12.07		
 2Th2:12	2Th2:12.t13	word	truth	G225	2Th2:12.08		
 2Th2:12	2Th2:12.t14	word	[and]	G235	None		

@@ -51,7 +51,7 @@ Mat18:3	Mat18:3.t16	word	little	G3813	Mat18:3.13
 Mat18:3	Mat18:3.t17	word	children,	G3813	Mat18:3.13		
 Mat18:3	Mat18:3.t18	word	you	G1525	Mat18:3.16		
 Mat18:3	Mat18:3.t19	word	will	G1525	Mat18:3.16		
-Mat18:3	Mat18:3.t20	word	never	G1525	Mat18:3.16		
+Mat18:3	Mat18:3.t20	word	never	G3361	Mat18:3.15	Mat18:3.15+Mat18:3.14	
 Mat18:3	Mat18:3.t21	word	enter	G1525	Mat18:3.16		
 Mat18:3	Mat18:3.t22	word	the	G3588	Mat18:3.18		
 Mat18:3	Mat18:3.t23	word	kingdom	G932	Mat18:3.19		
@@ -598,7 +598,7 @@ Mat18:25	Mat18:25.t1	word	Since	G1161	Mat18:25.03
 Mat18:25	Mat18:25.t2	word	[the	G846	None		
 Mat18:25	Mat18:25.t3	word	man]	G846	None		
 Mat18:25	Mat18:25.t4	word	was	G2192	Mat18:25.02		
-Mat18:25	Mat18:25.t5	word	unable	G2192	Mat18:25.02		
+Mat18:25	Mat18:25.t5	word	unable	G2192	Mat18:25.02	Mat18:25.02+Mat18:25.01	
 Mat18:25	Mat18:25.t6	word	to	G591	Mat18:25.05		
 Mat18:25	Mat18:25.t7	word	pay,	G591	Mat18:25.05		
 Mat18:25	Mat18:25.t8	word	the	G3588	Mat18:25.08		
@@ -716,7 +716,7 @@ Mat18:29	Mat18:29.t20	word	{back}.’	G4771	None
 Mat18:30	Mat18:30.t1	Paragraph Start					
 Mat18:30	Mat18:30.t2	word	But	G1161	Mat18:30.02		
 Mat18:30	Mat18:30.t3	word	he	G2309	Mat18:30.04		
-Mat18:30	Mat18:30.t4	word	refused.	G2309	Mat18:30.04		
+Mat18:30	Mat18:30.t4	word	refused.	G2309	Mat18:30.04	Mat18:30.04+Mat18:30.03	
 Mat18:30	Mat18:30.t5	word	Instead,	G235	Mat18:30.05		
 Mat18:30	Mat18:30.t6	word	he	G565	Mat18:30.04		
 Mat18:30	Mat18:30.t7	word	went	G565	Mat18:30.06		
@@ -777,7 +777,7 @@ Mat18:32	Mat18:32.t17	word	because	G1893	Mat18:32.17
 Mat18:32	Mat18:32.t18	word	you	G3870	Mat18:32.18		
 Mat18:32	Mat18:32.t19	word	begged	G3870	Mat18:32.18		
 Mat18:32	Mat18:32.t20	word	me.	G1473	Mat18:32.19		
-Mat18:33	Mat18:33.t1	word	Shouldn’t	G1163	Mat18:33.02		
+Mat18:33	Mat18:33.t1	word	Shouldn’t	G1163	Mat18:33.02	Mat18:33.02+Mat18:33.01	
 Mat18:33	Mat18:33.t2	word	you	G4771	Mat18:33.04		
 Mat18:33	Mat18:33.t3	word	have	G1653	Mat18:33.05		
 Mat18:33	Mat18:33.t4	word	had	G1653	Mat18:33.05		
@@ -825,7 +825,7 @@ Mat18:35	Mat18:35.t9	word	treat	G4160	Mat18:35.08
 Mat18:35	Mat18:35.t10	word	each	G1538	Mat18:35.13		
 Mat18:35	Mat18:35.t11	word	of	G1538	Mat18:35.13		
 Mat18:35	Mat18:35.t12	word	you	G4771	Mat18:35.09		
-Mat18:35	Mat18:35.t13	word	unless	G1437	Mat18:35.10		
+Mat18:35	Mat18:35.t13	word	unless	G1437	Mat18:35.10	Mat18:35.10+Mat18:35.11	
 Mat18:35	Mat18:35.t14	word	you	G863	Mat18:35.12		
 Mat18:35	Mat18:35.t15	word	forgive	G863	Mat18:35.12		
 Mat18:35	Mat18:35.t16	word	[your]	G846	None		

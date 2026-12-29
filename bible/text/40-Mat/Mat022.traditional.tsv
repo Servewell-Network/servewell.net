@@ -42,7 +42,7 @@ Mat22:3	Mat22:3.t12	word	the	G3588	Mat22:3.10
 Mat22:3	Mat22:3.t13	word	banquet,	G1062	Mat22:3.11		
 Mat22:3	Mat22:3.t14	word	but	G2532	Mat22:3.12		
 Mat22:3	Mat22:3.t15	word	they	G2309	Mat22:3.14		
-Mat22:3	Mat22:3.t16	word	refused	G2309	Mat22:3.14		
+Mat22:3	Mat22:3.t16	word	refused	G2309	Mat22:3.14	Mat22:3.14+Mat22:3.13	
 Mat22:3	Mat22:3.t17	word	to	G2064	Mat22:3.15		
 Mat22:3	Mat22:3.t18	word	come.	G2064	Mat22:3.15		
 Mat22:3	Mat22:3.t19	End Text	</span>				
@@ -220,7 +220,7 @@ Mat22:12	Mat22:12.t6	word	you	G1525	Mat22:12.06
 Mat22:12	Mat22:12.t7	word	get	G1525	Mat22:12.06		
 Mat22:12	Mat22:12.t8	word	in	G1525	Mat22:12.06		
 Mat22:12	Mat22:12.t9	word	here	G5602	Mat22:12.07		
-Mat22:12	Mat22:12.t10	word	without	G2192	Mat22:12.09		
+Mat22:12	Mat22:12.t10	word	without	G2192	Mat22:12.09	Mat22:12.09+Mat22:12.08	
 Mat22:12	Mat22:12.t11	word	wedding	G1062	Mat22:12.11		
 Mat22:12	Mat22:12.t12	word	clothes?’	G1742	Mat22:12.10		
 Mat22:12	Mat22:12.t13	Paragraph Start					
@@ -318,12 +318,12 @@ Mat22:16	Mat22:16.t33	word	You	G4771	Mat22:16.27
 Mat22:16	Mat22:16.t34	word	seek	G3199	Mat22:16.26		
 Mat22:16	Mat22:16.t35	word	favor	G3199	Mat22:16.26		
 Mat22:16	Mat22:16.t36	word	from	G4012	Mat22:16.28		
-Mat22:16	Mat22:16.t37	word	no	G3762	Mat22:16.29		
+Mat22:16	Mat22:16.t37	word	no	G3762	Mat22:16.29	Mat22:16.29+Mat22:16.25	
 Mat22:16	Mat22:16.t38	word	one,	G3762	Mat22:16.29		
 Mat22:16	Mat22:16.t39	word	because	G1063	Mat22:16.31		
 Mat22:16	Mat22:16.t40	word	You	G991	Mat22:16.32		
 Mat22:16	Mat22:16.t41	word	pay	G991	Mat22:16.32		
-Mat22:16	Mat22:16.t42	word	no	G991	Mat22:16.32		
+Mat22:16	Mat22:16.t42	word	no	G3756	Mat22:16.30		
 Mat22:16	Mat22:16.t43	word	attention	G991	Mat22:16.32		
 Mat22:16	Mat22:16.t44	word	to	G1519	Mat22:16.33		
 Mat22:16	Mat22:16.t45	word	external	G4383	Mat22:16.34		
