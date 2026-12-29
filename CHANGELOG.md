@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.1.44](https://github.com/Servewell-Network/servewell.net/compare/v0.1.43...v0.1.44) (2026-12-29)
+
+
+### Features
+
+* word study pages list each translation once, with forms like "of" and "to" in small print ([768c396](https://github.com/Servewell-Network/servewell.net/commit/768c3967e59f7a8b87fb1720c13cf65f211d987a))
+
+
+### Bug Fixes
+
+* searching "son of man" finds the New Testament verses again ([6e6b8c0](https://github.com/Servewell-Network/servewell.net/commit/6e6b8c07cb07da2dcab895a1b53f449fcb43d430))
+
 ## [0.1.43](https://github.com/Servewell-Network/servewell.net/compare/v0.1.42...v0.1.43) (2026-12-29)
 
 
