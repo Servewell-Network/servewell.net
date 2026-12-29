@@ -38,7 +38,9 @@ const METADATA_LABEL_TO_KEY: Record<string, string> = {
   Occurrences: 'occ',
   'Majority Text': 'mt',
   'Eclectic Text': 'et',
-  Alternates: 'alt'
+  Alternates: 'alt',
+  'Also Translates': 'at',
+  'Also Instance IDs': 'amid'
 };
 
 const METADATA_KEY_TO_LABEL = Object.fromEntries(
@@ -551,6 +553,7 @@ function renderTraditionalPane(snippet: Snippet, idPrefix = ''): string {
   const verseNumBtn = `<button type="button" class="verse-num" aria-label="Verse ${escapeHtml(snippetLabel)}">${escapeHtml(snippetLabel)}</button>`;
 
   const literalMetaByMorphemeId = new Map<string, MetadataEntry[]>();
+  const literalTextByMorphemeId = new Map<string, string>();
   for (const morpheme of snippet.OriginalMorphemes) {
     if (!morpheme.MorphemeId) continue;
     literalMetaByMorphemeId.set(morpheme.MorphemeId, [
@@ -566,6 +569,7 @@ function renderTraditionalPane(snippet: Snippet, idPrefix = ''): string {
       { label: 'Language', value: morpheme.OriginalLanguage },
       { label: 'Instance ID', value: morpheme.MorphemeId }
     ]);
+    literalTextByMorphemeId.set(morpheme.MorphemeId, normalizeTokenText(morpheme.EnglishMorphemeWithPunctuationInOriginalOrder || '').replace(/[^\p{L}\p{N}'’ -]/gu, '').trim());
   }
 
   const flushParagraph = () => {
@@ -575,6 +579,7 @@ function renderTraditionalPane(snippet: Snippet, idPrefix = ''): string {
       snippetLabel,
       snippetKey,
       literalMetaByMorphemeId,
+      literalTextByMorphemeId,
       didRenderVerseNum ? undefined : verseNumBtn,
       () => `fn-${toSafeDomId(snippetKey)}-${footnoteIndex++}`
     );
@@ -725,6 +730,7 @@ function renderTraditionalParagraphTokens(
   snippetLabel: string,
   snippetKey: string,
   literalMetaByMorphemeId: Map<string, MetadataEntry[]>,
+  literalTextByMorphemeId: Map<string, string>,
   leadingHtmlBeforeFirstWord: string | undefined,
   nextFootnoteId: () => string
 ): string {
@@ -799,6 +805,7 @@ function renderTraditionalParagraphTokens(
         : token.originalMorphemeId;
     const literalEntries = matchMorphemeId ? literalMetaByMorphemeId.get(matchMorphemeId) : undefined;
     const metadataEntries: MetadataEntry[] = [...alternateEntries(token.alternates), ...(literalEntries ?? [])];
+    if (literalEntries) metadataEntries.push(...alsoTranslatesEntries(token.resolvedOriginalMorphemeIds?.slice(1) ?? [], literalMetaByMorphemeId, literalTextByMorphemeId));
     if (token.textNote) {
       const source = metadataEntries.findIndex(entry => entry.label === 'Source');
       metadataEntries.splice(source < 0 ? metadataEntries.length : source + 1, 0, token.textNote);
@@ -908,6 +915,25 @@ function renderWordToken(displayText: string, popoverId: string, metadataEntries
     `</span>`,
     `</span>`
   ].join('');
+}
+
+/**
+ * Rows for the other original words that a Traditional word translates, after its first: "cannot" in Matthew 5:14 is
+ * "BE ABLE" (dunatai) and "NOT" (ou). The popover shows them as "NOT (ou)", and the notes pair the word with each of
+ * them by its id (the interlinear color is that of the first).
+ */
+function alsoTranslatesEntries(ids: string[], metaById: Map<string, MetadataEntry[]>, textById: Map<string, string>): MetadataEntry[] {
+  const known = [...new Set(ids)].filter(id => metaById.has(id));
+  if (!known.length) return [];
+  const describe = (id: string) => {
+    const text = textById.get(id) || '…';
+    const translit = metaById.get(id)?.find(entry => entry.label === 'Transliteration')?.value;
+    return translit ? `${text} (${translit})` : text;
+  };
+  return [
+    { label: 'Also Translates', value: known.map(describe).join(', ') },
+    { label: 'Also Instance IDs', value: known.join(' ') }
+  ];
 }
 
 /** Popover row, main alternate first: "Yahweh (WEB), Jehovah (ASV)", with the phrase where one stands for more than this word. */

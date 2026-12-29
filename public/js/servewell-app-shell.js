@@ -6033,13 +6033,17 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     }
     const wordElements = () => [...document.querySelectorAll(WORD)];
     const literalElements = () => [...document.querySelectorAll(LITERAL)];
+    function linkedMids(word) {
+      const meta = parseDataM(word.dataset.m ?? "");
+      return [meta.mid, ...(meta.amid ?? "").split(" ")].filter(Boolean);
+    }
     function idsOf(word) {
       const own2 = wordId(word);
       if (!own2) return [];
       if (!word.matches(".snippet-row .word-token")) return [own2];
       const mid = parseDataM(word.dataset.m ?? "").mid;
       if (!mid) return [own2];
-      const partners = word.matches(LITERAL) ? [...word.closest(".snippet-row")?.querySelectorAll(".traditional-pane .word-token[data-w]") ?? []].filter((each) => parseDataM(each.dataset.m ?? "").mid === mid).map((each) => wordId(each)).filter(Boolean) : [mid];
+      const partners = word.matches(LITERAL) ? [...word.closest(".snippet-row")?.querySelectorAll(".traditional-pane .word-token[data-w]") ?? []].filter((each) => linkedMids(each).includes(mid)).map((each) => wordId(each)).filter(Boolean) : linkedMids(word);
       return [.../* @__PURE__ */ new Set([own2, ...partners])];
     }
     function shownText(word) {

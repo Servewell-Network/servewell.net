@@ -47,6 +47,12 @@ export function createNotesModule(): AppModule {
   const wordElements = () => [...document.querySelectorAll<HTMLElement>(WORD)];
   const literalElements = () => [...document.querySelectorAll<HTMLElement>(LITERAL)];
 
+  /** The original words a Traditional word translates: its first, then any others, as "cannot" is "BE ABLE" and "NOT". */
+  function linkedMids(word: HTMLElement): string[] {
+    const meta = parseDataM(word.dataset.m ?? '');
+    return [meta.mid, ...(meta.amid ?? '').split(' ')].filter(Boolean);
+  }
+
   /** The ids whose notes a word shows: its own, and those of its partners in the other text. */
   function idsOf(word: HTMLElement): string[] {
     const own = wordId(word);
@@ -56,8 +62,8 @@ export function createNotesModule(): AppModule {
     if (!mid) return [own];
     const partners = word.matches(LITERAL)
       ? [...(word.closest('.snippet-row')?.querySelectorAll<HTMLElement>('.traditional-pane .word-token[data-w]') ?? [])]
-        .filter(each => parseDataM(each.dataset.m ?? '').mid === mid).map(each => wordId(each)!).filter(Boolean)
-      : [mid];
+        .filter(each => linkedMids(each).includes(mid)).map(each => wordId(each)!).filter(Boolean)
+      : linkedMids(word);
     return [...new Set([own, ...partners])];
   }
 

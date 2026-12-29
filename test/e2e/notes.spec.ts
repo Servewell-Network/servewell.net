@@ -57,6 +57,20 @@ test('a Literal word shows the notes of the Traditional word it is translated by
   await expect(popover.getByText('Notes (1)')).toHaveCount(0);
 });
 
+test('a Traditional word that translates two original words shows the notes of both, and names the second', async ({ page }) => {
+  // "except" in John 3:13 translates ei (ONLY) and mē (EXCEPT); the note is on EXCEPT, its second.
+  await page.route('**/notes-preview/_index/**', route => route.request().url().endsWith('/Jhn3.json')
+    ? route.fulfill({ json: { page: 'Jhn3', notes: [{ ...NOTE, words: ['Jhn3:13.08'] }] } }) : route.fulfill({ status: 404, body: '' }));
+  await page.route('**/api/auth/me', route => route.fulfill({ json: { authenticated: false } }));
+  await page.goto('/-/John/3');
+  const except = page.locator('article[data-verse="Jhn3:13"] .traditional-pane .word-token').filter({ hasText: /^except$/ });
+  await expect(except).toHaveClass(/has-notes/);
+  await except.click();
+  const popover = page.locator('#word-popover-shared');
+  await expect(popover.getByText('Notes (1)')).toBeVisible();
+  await expect(popover.locator('.word-meta-row').filter({ hasText: 'Also Translates' })).toContainText('EXCEPT (mē)');
+});
+
 test('a note can be on Literal words too, and the panel shows words as the reader sees them', async ({ page }) => {
   const { loved, sent } = await openChapter(page, true);
   await page.evaluate(() => {
