@@ -275,7 +275,7 @@ export function createNotesModule(): AppModule {
     };
 
     if (signedIn) {
-      const created = createNoteForm({ allowExisting: !editing, moderator, initial: restored ?? (editing && { ...editing }), onSubmit: save });
+      const created = createNoteForm({ allowExisting: !editing, moderator, stance: notePage() !== null, initial: restored ?? (editing && { ...editing }), onSubmit: save });
       read = created.read;
       created.form.addEventListener('input', remember);
       created.form.addEventListener('change', remember);

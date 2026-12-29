@@ -119,17 +119,15 @@ test('a note is written beside the chapter, on as many words as are tapped', asy
   await panel.getByRole('textbox', { name: 'Note', exact: true }).fill('He gave.');
   await panel.getByRole('textbox', { name: 'Link Text' }).fill('My Note');
   await panel.getByRole('checkbox', { name: 'Law of Love' }).check();
-  await expect(panel.getByRole('radio', { name: 'Neither' })).toBeChecked();
-  await panel.getByRole('radio', { name: 'This corrects the words it is on' }).check();
-  await panel.getByRole('radio', { name: 'This agrees with the words it is on' }).check();
-  await expect(panel.getByRole('radio', { name: 'This corrects the words it is on' })).not.toBeChecked();
+  // Correcting or agreeing is for comments on a note page, not for notes on the Bible's words.
+  await expect(panel.getByRole('radio', { name: 'Neither' })).toBeHidden();
   await expect(panel.getByRole('checkbox', { name: /public domain/ })).not.toBeChecked();
   await panel.getByRole('checkbox', { name: /public domain/ }).check();
   await expect(panel.getByRole('button', { name: 'Save draft' })).toBeHidden();
   await panel.getByRole('button', { name: 'Submit' }).click();
   await expect(panel.getByRole('link', { name: 'My Note' })).toHaveAttribute('href', '/my/drafts/my-note');
   const gave = `Jhn3:16.${await word(page, 'gave').getAttribute('data-w')}`;
-  expect(sent[0].body).toMatchObject({ linkText: 'My Note', body: 'He gave.', tags: ['Law of Love'], correction: false, agreement: true, submit: true, consent: true, words: [loved, gave, expect.stringMatching(/^Jhn3:16\.t/)] });
+  expect(sent[0].body).toMatchObject({ linkText: 'My Note', body: 'He gave.', tags: ['Law of Love'], correction: false, agreement: false, submit: true, consent: true, words: [loved, gave, expect.stringMatching(/^Jhn3:16\.t/)] });
   // Saved: the panel no longer asks for words, and a tap on a word opens its popover again.
   await expect(panel.getByText('Tap more words to include them')).toBeHidden();
   await expect(panel.locator('.note-chosen')).toBeHidden();
@@ -254,6 +252,13 @@ test('on a note’s page, anyone signed in suggests an improvement to its text, 
   expect(sent[0].body).toMatchObject({ body: 'He gave his Son.', linkText: 'How God Loved', agreement: true, consent: true, comment: 'A typo.' });
 });
 
+test('on a note’s page, a comment on its words can correct or agree with them', async ({ page }) => {
+  await openNotePage(page, false);
+  await page.locator('.note-body .note-word').filter({ hasText: 'He' }).click();
+  await page.getByRole('button', { name: 'Add Note' }).click();
+  await expect(page.locator('#note-panel').getByRole('radio', { name: 'This corrects the words it is on' })).toBeVisible();
+});
+
 test('on a note’s page, a moderator changes the published note directly', async ({ page }) => {
   const sent = await openNotePage(page, true);
   await expect(page.getByRole('button', { name: 'Change this note' })).toHaveCount(0);
@@ -303,4 +308,18 @@ test('on a word page, the Bible picker shows the chapter read last', async ({ pa
   await expect(picker.locator('.nav-book-btn--current')).toHaveText('Psa');
   await picker.locator('.nav-book-btn--current').click();
   await expect(picker.locator('[aria-current="page"]')).toHaveText('23');
+});
+
+test('bookmarks show on word pages too, shared by a cookie rather than one site\'s storage', async ({ page }) => {
+  await page.goto('/-/Psalms/23');
+  await page.locator('#bible-nav-btns .nav-ref-btn').first().click();
+  await page.locator('#nav-bookmark-chk').check();
+  await page.goto('/-/John/3');
+  // Another subdomain has none of this site's localStorage.
+  await page.evaluate(() => localStorage.clear());
+  await page.goto('/test-r2/aaron');
+  const nav = page.locator('#bible-nav-btns');
+  await expect(nav.locator('.nav-ref-btn').first()).toHaveText('Bible');
+  // The page has no list of books, and none is fetched: the bookmark's page name comes with it.
+  await expect(nav.getByRole('link', { name: /Psa.23/ })).toHaveAttribute('href', 'https://servewell.net/-/Psalms/23');
 });

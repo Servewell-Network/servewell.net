@@ -29,6 +29,9 @@ type Options = {
   hours?: string;
   /** A box for a comment that only moderators see (with a suggested change). */
   commentForModerators?: boolean;
+  /** Whether to ask if the note corrects or agrees with the words it is on: for comments on a note page, not for notes
+   * on the Bible's words. Hidden, the choice keeps its first value. */
+  stance?: boolean;
   onSubmit: (values: NoteFormValues) => Promise<void>;
 };
 
@@ -69,7 +72,10 @@ function checkbox(label: string, name: string, checked = false): { row: HTMLLabe
   return { row: el('label', { className: 'note-check' }, input, el('span', {}, label)), input };
 }
 
-export function createNoteForm({ initial = {}, allowExisting = false, moderator = false, review = false, submitLabel, hours: firstHours = '24', commentForModerators = false, onSubmit }: Options): { form: HTMLFormElement; read: () => NoteFormValues } {
+/** Whether a note is on the words of a note page ("n-abc.w12"), rather than on the Bible's words ("Jhn3:16.t4"). */
+export const onNotePageWords = (words: string[] = []) => words.some(word => word.startsWith('n-'));
+
+export function createNoteForm({ initial = {}, allowExisting = false, moderator = false, review = false, submitLabel, hours: firstHours = '24', commentForModerators = false, stance: askStance = true, onSubmit }: Options): { form: HTMLFormElement; read: () => NoteFormValues } {
   const existing = checkbox('Use existing note page', 'useExisting');
   const existingLink = el('input', { type: 'text', name: 'existing', placeholder: 'https://notes.servewell.net/…', autocomplete: 'off' });
   const existingField = field('Link to the note page', existingLink);
@@ -86,6 +92,7 @@ export function createNoteForm({ initial = {}, allowExisting = false, moderator 
   const neither = stance('Neither', 'neither', !correction.input.checked && !agreement.input.checked);
   const stances = el('fieldset', { className: 'note-stance-choices' }, neither.row, correction.row, agreement.row);
   stances.setAttribute('aria-label', 'Correction or agreement');
+  stances.hidden = !askStance;
   const submit = checkbox('', 'submit', initial.submit ?? SUBMIT_CHECKED_AT_FIRST);
   // "public domain" links to the definition we use: Creative Commons CC0.
   submit.row.querySelector('span')!.replaceChildren('I contribute this content to the ',

@@ -1,5 +1,5 @@
 import type { AppModule } from './createModuleRegistry';
-import { createNoteForm, unsavedCopy, type NoteFormValues } from './noteForm';
+import { createNoteForm, onNotePageWords, unsavedCopy, type NoteFormValues } from './noteForm';
 import { draftHref, el, noteHref, notesRequest, tagText, type NoteDetail, type OwnLink, type OwnNote, type OwnNotes } from './notesClient';
 import { ensureNotesStyle } from './notesStyle';
 
@@ -95,7 +95,7 @@ async function showDraft(content: HTMLElement, slug: string) {
   const unsaved = unsavedCopy<NoteFormValues>(`draft-${note.id}`);
   const kept = unsaved.load();
   const { form, read } = createNoteForm({
-    moderator: list.moderator, initial: kept ?? { ...note }, onSubmit: async values => {
+    moderator: list.moderator, stance: onNotePageWords(note.words), initial: kept ?? { ...note }, onSubmit: async values => {
       const saved = (await notesRequest<{ note: OwnNote }>(path, 'PUT', { ...values, revision: note.revision, consent: values.submit })).note;
       unsaved.forget();
       await show(saved);
@@ -203,7 +203,7 @@ async function showModeration(content: HTMLElement) {
   const status = statusLine();
   if (id) {
     const { note } = await notesRequest<{ note: NoteDetail }>(`/api/moderation/notes/${encodeURIComponent(id)}`);
-    const { form, read } = createNoteForm({ review: true, initial: { ...note }, onSubmit: async () => {} });
+    const { form, read } = createNoteForm({ review: true, stance: onNotePageWords(note.words), initial: { ...note }, onSubmit: async () => {} });
     const hours = el('input', { type: 'number', min: '0', max: '720', value: '24' });
     const reason = el('input', { type: 'text', placeholder: 'Reason, shown to the author' });
     reason.style.width = '16rem';

@@ -1356,7 +1356,10 @@ body.app-panel-open #app-shell-root .app-overlay {
     "servewell-module-reverent-capitals": "sw-reverent-capitals",
     "servewell-nt-text": "sw-nt-text",
     // The chapter read last ("Jhn 3"), for the Bible picker on word and note pages. Not needed before drawing.
-    "servewell-nav-last": "sw-nav-last"
+    "servewell-nav-last": "sw-nav-last",
+    // The Bible picker's bookmarks ("Jhn 3|Gen 1") and order of books, so word and note pages show them too.
+    "servewell-nav-bookmarks": "sw-nav-bookmarks",
+    "servewell-nav-alphabetical": "sw-nav-alphabetical"
   };
   var ONE_YEAR_SECONDS = 365 * 24 * 60 * 60;
   var SHARED_DOMAIN = "servewell.net";
@@ -1975,29 +1978,25 @@ body.app-panel-open #app-shell-root .app-overlay {
       return last ? { book: last[1], chapter: Number(last[2]) } : null;
     }
     function loadStorage() {
+      const raw = readPref(STORAGE_KEY_BOOKMARKS);
       try {
-        const raw = localStorage.getItem(STORAGE_KEY_BOOKMARKS);
-        bookmarks = raw ? JSON.parse(raw) : [];
+        bookmarks = !raw ? [] : raw.startsWith("[") ? JSON.parse(raw) : raw.split("|").map((each) => /^(\S+) (\d+)(?: (\S+))?(?: (\S+))?$/.exec(each)).filter((each) => each !== null).map(([, book, chapter, url, display]) => ({ book, chapter: Number(chapter), url, display }));
       } catch {
         bookmarks = [];
       }
-      try {
-        alphabetical = localStorage.getItem(STORAGE_KEY_ALPHABETICAL) === "true";
-      } catch {
-        alphabetical = false;
-      }
+      alphabetical = readPref(STORAGE_KEY_ALPHABETICAL) === "true";
+      if (raw.startsWith("[") || bookmarks.some((ref) => !ref.url && getBook(ref.book))) saveBookmarks();
     }
     function saveBookmarks() {
-      try {
-        localStorage.setItem(STORAGE_KEY_BOOKMARKS, JSON.stringify(bookmarks));
-      } catch {
-      }
+      writePref(STORAGE_KEY_BOOKMARKS, bookmarks.map((ref) => {
+        const book = getBook(ref.book);
+        const url = book?.url ?? ref.url;
+        const display = book?.displayAbbr ?? ref.display;
+        return [ref.book, ref.chapter, ...url ? [url] : [], ...url && display && display !== ref.book ? [display] : []].join(" ");
+      }).join("|"));
     }
     function saveAlphabetical() {
-      try {
-        localStorage.setItem(STORAGE_KEY_ALPHABETICAL, String(alphabetical));
-      } catch {
-      }
+      writePref(STORAGE_KEY_ALPHABETICAL, String(alphabetical));
     }
     function refsEqual(a2, b) {
       return a2.book === b.book && a2.chapter === b.chapter;
@@ -2029,11 +2028,11 @@ body.app-panel-open #app-shell-root .app-overlay {
     }
     function refLabel(ref) {
       const book = getBook(ref.book);
-      return `${book?.displayAbbr ?? ref.book}\xA0${ref.chapter}`;
+      return `${book?.displayAbbr ?? ref.display ?? ref.book}\xA0${ref.chapter}`;
     }
     function refHref(ref) {
-      const book = getBook(ref.book);
-      return book ? `/-/${book.url}/${ref.chapter}` : "#";
+      const url = getBook(ref.book)?.url ?? ref.url;
+      return url ? chapterUrl(url, ref.chapter) : "#";
     }
     function injectOnce2() {
       if (qs3("#bible-nav-btns")) return;
@@ -2068,8 +2067,9 @@ body.app-panel-open #app-shell-root .app-overlay {
       const container = qs3("#bible-nav-btns");
       if (!container) return;
       const cur = getCurrentRef();
+      const chip = (ref, bmIdx, labelHtml) => `<span class="nav-ref-chip"><a class="nav-ref-btn nav-ref-btn--with-remove" href="${escHtml(refHref(ref))}">${labelHtml}</a><button type="button" class="nav-ref-chip-remove" aria-label="Remove bookmark ${escHtml(refLabel(ref))}" data-nav-remove-top-bookmark="${bmIdx}">&times;</button></span>`;
       if (!cur) {
-        container.innerHTML = `<button type="button" class="nav-ref-btn" popovertarget="bible-nav-popover" data-nav-slot="current">Bible</button>`;
+        container.innerHTML = `<button type="button" class="nav-ref-btn" popovertarget="bible-nav-popover" data-nav-slot="current">Bible</button>` + bookmarks.map((ref, i) => chip(ref, i, `<span class="nav-radio nav-radio--enabled" aria-hidden="true">\u25CB</span>${escHtml(refLabel(ref))}`)).join("");
         return;
       }
       const slots = [
@@ -2091,9 +2091,7 @@ body.app-panel-open #app-shell-root .app-overlay {
           radioSymbol = "\u25CB";
         }
         const labelHtml = `<span class="${radioClass}" aria-hidden="true">${radioSymbol}</span>${escHtml(refLabel(ref))}`;
-        if (!isCurrent) {
-          return `<span class="nav-ref-chip"><a class="nav-ref-btn nav-ref-btn--with-remove" href="${escHtml(refHref(ref))}">${labelHtml}</a><button type="button" class="nav-ref-chip-remove" aria-label="Remove bookmark ${escHtml(refLabel(ref))}" data-nav-remove-top-bookmark="${bmIdx}">&times;</button></span>`;
-        }
+        if (!isCurrent) return chip(ref, bmIdx, labelHtml);
         const slotData = isCurrent ? "current" : String(bmIdx);
         return `<button type="button" class="nav-ref-btn" popovertarget="bible-nav-popover" data-nav-book="${escHtml(ref.book)}" data-nav-chapter="${ref.chapter}" data-nav-slot="${slotData}">${labelHtml}</button>`;
       }).join("");
@@ -5856,7 +5854,8 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     const input = el("input", { type: "checkbox", name, checked });
     return { row: el("label", { className: "note-check" }, input, el("span", {}, label)), input };
   }
-  function createNoteForm({ initial = {}, allowExisting = false, moderator = false, review = false, submitLabel, hours: firstHours = "24", commentForModerators = false, onSubmit }) {
+  var onNotePageWords = (words = []) => words.some((word) => word.startsWith("n-"));
+  function createNoteForm({ initial = {}, allowExisting = false, moderator = false, review = false, submitLabel, hours: firstHours = "24", commentForModerators = false, stance: askStance = true, onSubmit }) {
     const existing = checkbox("Use existing note page", "useExisting");
     const existingLink = el("input", { type: "text", name: "existing", placeholder: "https://notes.servewell.net/\u2026", autocomplete: "off" });
     const existingField = field("Link to the note page", existingLink);
@@ -5872,6 +5871,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     const neither = stance("Neither", "neither", !correction.input.checked && !agreement.input.checked);
     const stances = el("fieldset", { className: "note-stance-choices" }, neither.row, correction.row, agreement.row);
     stances.setAttribute("aria-label", "Correction or agreement");
+    stances.hidden = !askStance;
     const submit = checkbox("", "submit", initial.submit ?? SUBMIT_CHECKED_AT_FIRST);
     submit.row.querySelector("span").replaceChildren(
       "I contribute this content to the ",
@@ -6232,7 +6232,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
         await Promise.all([loadOwn(), loadPublic()]);
       };
       if (signedIn) {
-        const created = createNoteForm({ allowExisting: !editing, moderator, initial: restored ?? (editing && { ...editing }), onSubmit: save });
+        const created = createNoteForm({ allowExisting: !editing, moderator, stance: notePage() !== null, initial: restored ?? (editing && { ...editing }), onSubmit: save });
         read = created.read;
         created.form.addEventListener("input", remember);
         created.form.addEventListener("change", remember);
@@ -6497,6 +6497,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     const kept = unsaved2.load();
     const { form, read } = createNoteForm({
       moderator: list.moderator,
+      stance: onNotePageWords(note.words),
       initial: kept ?? { ...note },
       onSubmit: async (values) => {
         const saved = (await notesRequest(path, "PUT", { ...values, revision: note.revision, consent: values.submit })).note;
@@ -6622,7 +6623,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     const status = statusLine();
     if (id) {
       const { note } = await notesRequest(`/api/moderation/notes/${encodeURIComponent(id)}`);
-      const { form, read } = createNoteForm({ review: true, initial: { ...note }, onSubmit: async () => {
+      const { form, read } = createNoteForm({ review: true, stance: onNotePageWords(note.words), initial: { ...note }, onSubmit: async () => {
       } });
       const hours = el("input", { type: "number", min: "0", max: "720", value: "24" });
       const reason = el("input", { type: "text", placeholder: "Reason, shown to the author" });
