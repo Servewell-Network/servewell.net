@@ -888,8 +888,8 @@ for (const filePath of allFiles) {
       if (stripped.length < 3) continue;
       if (TRAD_STOPWORDS.has(stripped)) continue;
 
-      // Find which word file this Strongs maps to
-      const targetFile = strongsToFile.get(sid);
+      // Find which word file this Strongs maps to. The Traditional text writes G444 for G0444.
+      const targetFile = strongsToFile.get(sid) ?? strongsToFile.get(sid.replace(/^([GH])(\d{1,3})(?!\d)/, (_, l: string, d: string) => l + d.padStart(4, '0')));
       if (!targetFile) continue;
 
       // Lemmatize: try all three strategies, prefer whichever form already
@@ -946,6 +946,10 @@ type TradRedirectEntry = { target: string; count: number; type: 'redirect' | 'cr
 const traditionalRedirects: Record<string, TradRedirectEntry> = {};
 /** New redirect stubs to write into OUT_DIR: lemma → targetFile */
 const newTradRedirectStubs = new Map<string, string>();
+/** How often a word that is not the main one must have a Traditional translation to be listed as related to it. */
+const OTHER_TRAD_TARGET_MIN = 50;
+/** And the share of that word's instances that must have that Traditional translation. */
+const OTHER_TRAD_TARGET_SHARE = 0.2;
 
 for (const [lemma, targetCounts] of tradWordCounts) {
   // Find dominant target (most occurrences)
@@ -987,6 +991,34 @@ for (const [lemma, targetCounts] of tradWordCounts) {
     newTradRedirectStubs.set(lemma, dominantTarget);
     traditionalRedirects[lemma] = { target: dominantTarget, count: maxCount, type: 'redirect' };
   }
+}
+
+// Other words that the Traditional text often translates as a word with its own page are related to that page too:
+// "man" is anthropos (human_2) in "son of man", though its own Literal translation is "humanity".
+for (const [lemma, targetCounts] of tradWordCounts) {
+  const sids = lemmaToStrongsIds.get(lemma);
+  if (!sids) continue;
+  const firstFile = assignedFileNames.get(makeFileKey(lemma, sids[0]));
+  if (!firstFile) continue;
+  const existing = crossRefsMap.get(firstFile) ?? [];
+  const before = existing.length;
+  for (const [target, count] of targetCounts) {
+    if (count < OTHER_TRAD_TARGET_MIN || target.split('_')[0] === lemma) continue;
+    // Only when it is a usual translation of that word, not a few phrases ("son" in "years old").
+    const targetTotal = [...(wordFileData.get(target)?.dStrongIds.values() ?? [])].reduce((sum, n) => sum + n, 0);
+    if (count < targetTotal * OTHER_TRAD_TARGET_SHARE) continue;
+    if (existing.some(e => e.fileName === target)) continue;
+    const targetData = wordFileData.get(target);
+    if (!targetData) continue;
+    existing.push({
+      fileName: target, wordKey: targetData.wordKey,
+      strongsId: targetData.strongsId, lang: targetData.lang,
+      lemma: targetData.lemmaScript,
+      ...(targetData.rootTranslation ? { rootTranslation: targetData.rootTranslation } : {}),
+      ...(targetData.transliteration ? { translit: targetData.transliteration } : {}),
+    });
+  }
+  if (existing.length > before) crossRefsMap.set(firstFile, existing);
 }
 
 const tradRedirectCount  = [...Object.values(traditionalRedirects)].filter(e => e.type === 'redirect').length;
