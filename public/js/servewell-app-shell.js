@@ -6027,19 +6027,26 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     const chapterPage = () => document.querySelector("main.chapter-page");
     function wordId(word) {
       if (word.dataset.id) return word.dataset.id;
+      if (word.matches(LITERAL)) return parseDataM(word.dataset.m ?? "").mid || null;
       const owner = word.closest("[data-verse]")?.dataset.verse ?? word.closest("[data-note-page]")?.dataset.notePage;
       return owner && word.dataset.w ? `${owner}.${word.dataset.w}` : null;
     }
     const wordElements = () => [...document.querySelectorAll(WORD)];
+    const literalElements = () => [...document.querySelectorAll(LITERAL)];
     function idsOf(word) {
       const own2 = wordId(word);
-      if (own2) return [own2];
-      if (!word.matches(LITERAL)) return [];
+      if (!own2) return [];
+      if (!word.matches(".snippet-row .word-token")) return [own2];
       const mid = parseDataM(word.dataset.m ?? "").mid;
-      if (!mid) return [];
-      return [...word.closest(".snippet-row")?.querySelectorAll(".traditional-pane .word-token[data-w]") ?? []].filter((each) => parseDataM(each.dataset.m ?? "").mid === mid).map((each) => wordId(each)).filter(Boolean);
+      if (!mid) return [own2];
+      const partners = word.matches(LITERAL) ? [...word.closest(".snippet-row")?.querySelectorAll(".traditional-pane .word-token[data-w]") ?? []].filter((each) => parseDataM(each.dataset.m ?? "").mid === mid).map((each) => wordId(each)).filter(Boolean) : [mid];
+      return [.../* @__PURE__ */ new Set([own2, ...partners])];
     }
-    const literalElements = () => [...document.querySelectorAll(LITERAL)];
+    function shownText(word) {
+      const text = word.textContent ?? "";
+      const lower = word.classList.contains("reverent-capital") && !document.documentElement.classList.contains("reverent-capitals");
+      return lower ? text.charAt(0).toLowerCase() + text.slice(1) : text;
+    }
     function notesOn(ids) {
       const entries = /* @__PURE__ */ new Map();
       const mine = /* @__PURE__ */ new Map();
@@ -6087,7 +6094,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
       }
       decorate();
     }
-    function notesSection(ids) {
+    function notesSection(ids, first) {
       const { entries, mine } = notesOn(ids);
       const item = (href, text, tags) => el("li", {}, el("a", { href }, text), ...tags ? [el("span", { className: "note-link-tags" }, ` ${tags}`)] : []);
       const section = el("div", { className: "note-popover-section" });
@@ -6100,7 +6107,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
       const button = el("button", { type: "button", className: "note-add" }, "Add Note");
       button.addEventListener("click", () => {
         section.closest("[popover]")?.hidePopover();
-        openPanel(ids);
+        openPanel(first);
       });
       addTo(section, button);
       return section;
@@ -6120,6 +6127,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
       const word = target?.closest(selector) ?? target?.closest(".word-wrap")?.querySelector(selector) ?? null;
       if (!word) return;
       const ids = idsOf(word);
+      const own2 = wordId(word);
       if (word.matches(".word-token")) {
         document.getElementById("word-popover-shared")?.querySelector(".note-popover-section")?.remove();
       }
@@ -6127,17 +6135,17 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
       if (panel?.selecting) {
         event.preventDefault();
         event.stopImmediatePropagation();
-        panel.toggle(ids);
+        if (own2) panel.toggle([own2]);
         return;
       }
       if (word.matches(".word-token")) {
         const popover2 = document.getElementById("word-popover-shared");
-        if (popover2) addTo(popover2, notesSection(ids));
+        if (popover2) addTo(popover2, notesSection(ids, own2 ? [own2] : []));
         return;
       }
       if (target?.closest("a")) return;
       const popover = ownPopover();
-      popover.replaceChildren(el("strong", {}, word.textContent ?? ""), notesSection(ids));
+      popover.replaceChildren(el("strong", {}, shownText(word)), notesSection(ids, own2 ? [own2] : []));
       popover.showPopover();
     }
     function openPanel(firstWords, editing, restored) {
@@ -6165,13 +6173,18 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
       const mark = () => {
         let shown2 = "";
         let last = -2;
-        const visible = wordElements().filter((word) => wordId(word) !== null && word.offsetParent !== null);
-        for (const word of [...wordElements(), ...literalElements()]) word.classList.toggle("note-chosen-word", idsOf(word).some((id) => chosen.has(id)));
-        visible.forEach((word, index) => {
-          if (!chosen.has(wordId(word))) return;
-          shown2 += (shown2 ? index === last + 1 ? " " : " \u2026 " : "") + (word.textContent ?? "");
-          last = index;
-        });
+        for (const word of [...wordElements(), ...literalElements()]) word.classList.toggle("note-chosen-word", chosen.has(wordId(word) ?? ""));
+        for (const side of [wordElements(), literalElements()]) {
+          const visible = side.filter((word) => wordId(word) !== null && word.offsetParent !== null);
+          let piece = "";
+          visible.forEach((word, index) => {
+            if (!chosen.has(wordId(word))) return;
+            piece += (piece ? index === last + 1 ? " " : " \u2026 " : "") + shownText(word);
+            last = index;
+          });
+          if (piece) shown2 += (shown2 ? " \xB7 " : "") + piece;
+          last = -2;
+        }
         words.textContent = shown2 ? `On: ${shown2}` : "Tap the words that the note is about.";
       };
       const close = () => {
@@ -6184,7 +6197,6 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
       panel = {
         close,
         selecting: true,
-        // A Literal word stands for one or more Traditional words: tapping it chooses them all, or leaves them all out.
         toggle(ids) {
           if (ids.every((id) => chosen.has(id))) ids.forEach((id) => chosen.delete(id));
           else ids.forEach((id) => chosen.add(id));
@@ -6227,7 +6239,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
       addTo(document.body, aside);
       document.documentElement.classList.add("note-panel-open");
       mark();
-      wordElements().find((word) => chosen.has(wordId(word) ?? ""))?.scrollIntoView({ block: "center" });
+      [...wordElements(), ...literalElements()].find((word) => chosen.has(wordId(word) ?? ""))?.scrollIntoView({ block: "center" });
     }
     let changeButton = null;
     const readPublished = () => notesRequest(`/api/my/notes/${encodeURIComponent(notePage().dataset.notePage)}/published`);

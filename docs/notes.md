@@ -31,6 +31,7 @@ The notes of a word are listed by agreements minus corrections: published notes 
 
 - **Word ids.** Notes are attached to permanent ids: `Jhn3:16.t5` (our text), `Mat5:44.m1` (words only the Majority Text has), `n-….w12` (a word of a note). When a note is changed, the words that stay keep their ids (`assignWordIds`), and an id is never used again.
 - **Quotations are built, not stored.** A note keeps the ids of the words it quotes, and its page is built from the chapter's own words (`public/-/_words/Jhn3.json`, written with the chapter pages). So a note can't misquote the Bible.
+- **Both texts.** A note can be on Traditional words (`Jhn16:23.t9`), Literal words (an original word by its morpheme id, `Jhn16:23.07`), or both. Each text is quoted separately, with "(Literal)" in the address of the Literal one. A word also shows the notes of the words of the other text that translate the same original word.
 - **The text of a note** is a small part of Markdown: paragraphs, lists, quotations, bold, italic and links. Everything else is shown as typed (`src/notes/noteText.ts`).
 - **Reading needs neither the Worker nor the database.** Publishing writes the note's page and the list of notes of each page it is linked from (`_index/Jhn3.json`) to the bucket behind `notes.servewell.net`. Files that could not be written stay in `note_publish_queue`, and the scheduled run tries again.
 - **Pages of notes.servewell.net use the API of servewell.net** with the reader's session. Only that one other origin is allowed.

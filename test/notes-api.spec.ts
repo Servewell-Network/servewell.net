@@ -11,6 +11,7 @@ const JOHN_3 = {
 		'Jhn3:16': words('Jhn3:16', 'For God so loved the world that He gave His one and only Son, that everyone who believes in Him shall not perish but have eternal life.'),
 		'Jhn3:17': words('Jhn3:17', 'For God did not send His Son into the world to condemn the world, but to save the world through Him.'),
 	},
+	literal: { 'Jhn3:16': ['SO', 'FOR', 'LOVED', 'GOD', 'THE', 'WORLD,'].map((text, index) => [`Jhn3:16.0${index + 1}`, text]) },
 };
 const testEnv = { ...env, ASSETS: { fetch: async (input: string) => input.endsWith('/-/_words/Jhn3.json') ? Response.json(JOHN_3) : new Response('', { status: 404 }) } as unknown as Fetcher };
 
@@ -49,6 +50,14 @@ describe('notes', () => {
 		expect((await call('POST', '/api/my/notes', reader, { ...FIELDS, submit: true })).json.error.code).toBe('CONSENT_REQUIRED');
 		expect((await call('GET', '/api/my/notes', reader)).json.notes).toEqual([]);
 		expect((await call('GET', '/api/moderation/notes', reader)).status).toBe(403);
+	});
+
+	it('quotes the Traditional and the Literal words of a note separately', async () => {
+		const { json: { note } } = await call('POST', '/api/my/notes', reader, { ...FIELDS, words: ['Jhn3:16.t4', 'Jhn3:16.06'] });
+		expect(note.words).toEqual(['Jhn3:16.t4', 'Jhn3:16.06']);
+		const { json: { note: detail } } = await call('GET', `/api/my/notes/${note.id}`, reader);
+		expect(detail.html).toContain('John 3:16 (Literal)');
+		expect(detail.html).toContain('data-id="Jhn3:16.06">WORLD,</span>');
 	});
 
 	it('goes from draft to moderator to published page', async () => {

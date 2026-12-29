@@ -57,6 +57,31 @@ test('a Literal word shows the notes of the Traditional word it is translated by
   await expect(popover.getByText('Notes (1)')).toHaveCount(0);
 });
 
+test('a note can be on Literal words too, and the panel shows words as the reader sees them', async ({ page }) => {
+  const { loved, sent } = await openChapter(page, true);
+  await page.evaluate(() => {
+    const toggle = document.querySelector<HTMLInputElement>('#column-toggle-literal')!;
+    toggle.checked = true;
+    toggle.dispatchEvent(new Event('change', { bubbles: true }));
+  });
+  const literal = (text: RegExp) => page.locator('article[data-verse="Jhn3:16"] .literal-pane .word-token').filter({ hasText: text }).first();
+  await word(page, 'loved').click();
+  await page.getByRole('button', { name: 'Add Note' }).click();
+  await literal(/^WORLD,$/).click();
+  // "He" is capitalized only out of reverence, which this reader has turned off.
+  await word(page, 'He').click();
+  const panel = page.locator('#note-panel');
+  await expect(panel).toContainText('On: loved … he · WORLD,');
+  await panel.getByRole('textbox', { name: 'Note', exact: true }).fill('The world.');
+  await panel.getByRole('textbox', { name: 'Link Text' }).fill('My Note');
+  await panel.getByRole('button', { name: 'Save draft' }).click();
+  await expect(panel.getByRole('link', { name: 'My Note' })).toBeVisible();
+  const world = await literal(/^WORLD,$/).getAttribute('data-m');
+  const mid = new URLSearchParams(world!).get('mid');
+  expect(mid).toMatch(/^Jhn3:16\.\d+$/);
+  expect(sent[0].body.words).toEqual([loved, mid, expect.stringMatching(/^Jhn3:16\.t/)]);
+});
+
 test('a note is written beside the chapter, on as many words as are tapped', async ({ page }) => {
   const { loved, sent } = await openChapter(page, true);
   await word(page, 'loved').click();

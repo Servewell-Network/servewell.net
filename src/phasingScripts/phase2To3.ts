@@ -259,10 +259,12 @@ console.info(`Rendered ${renderedChapters} chapter pages from ${chapterFilePaths
 /**
  * The words of a chapter by permanent id, for quoting them in notes: /-/_words/Jhn3.json
  * The third value marks words with "r" for a capital of reverence, and "m" for words that only the Majority Text has.
+ * "literal" has the words of the Literal text: each original word by its morpheme id, with its English.
  */
 async function writeChapterWords(chapter: Chapter, url: string) {
   type Word = [id: string, text: string, marks?: string];
   const verses: Record<string, Word[]> = {};
+  const literal: Record<string, Word[]> = {};
   const toWord = (id: string, text: string, marks: string): Word => marks ? [id, normalizeTraditionalText(text), marks] : [id, normalizeTraditionalText(text)];
   for (const snippet of chapter.SnippetsAndExplanations) {
     if (!snippet.SnippetId) continue;
@@ -277,11 +279,16 @@ async function writeChapterWords(chapter: Chapter, url: string) {
       addMajority(item.Majority?.After);
     }
     verses[snippet.SnippetId] = words;
+    const originals = snippet.OriginalMorphemes.flatMap((morpheme): Word[] => {
+      const text = normalizeTokenText(morpheme.EnglishMorphemeWithPunctuationInOriginalOrder || '');
+      return morpheme.MorphemeId && text ? [[morpheme.MorphemeId, text]] : [];
+    });
+    if (originals.length) literal[snippet.SnippetId] = originals;
   }
   const dir = path.join(baseDistDir, '_words');
   await fs.promises.mkdir(dir, { recursive: true });
   const key = `${chapter.DocOrBookAbbreviation}${chapter.ChapterNumber}`;
-  await fs.promises.writeFile(path.join(dir, `${key}.json`), JSON.stringify({ book: chapter.DocumentOrBook, chapter: chapter.ChapterNumber, url, verses }));
+  await fs.promises.writeFile(path.join(dir, `${key}.json`), JSON.stringify({ book: chapter.DocumentOrBook, chapter: chapter.ChapterNumber, url, verses, literal }));
 }
 
 async function writeLegacyHeyPage() {

@@ -53,6 +53,20 @@ describe('the quotation of a note', () => {
 		expect(texts('Mat5:44.m1')).toBe('a b c');
 	});
 
+	it('quotes Literal words from the Literal text, with "(Literal)" in the address', () => {
+		const page: PageWords = {
+			page: 'Jhn16', label: 'John 16', url: '/-/John/16',
+			words: [{ id: 'Jhn16:23.t9', text: 'no', verse: 23 }],
+			literal: ['NOT', 'YOU WILL ASK', 'NO [THING].'].map((text, index) => ({ id: `Jhn16:23.0${index + 7}`, text, verse: 23 })),
+		};
+		const passage = passageAround(page, ['Jhn16:23.07'], true)!;
+		expect(passage.literal).toBe(true);
+		expect(quotedPieces(page, passage).map(piece => piece === '…' ? piece : piece.text).join(' ')).toBe('NOT YOU WILL ASK NO [THING].');
+		expect(passageAddress(page, passage)).toEqual({ label: 'John 16:23 (Literal)', url: '/-/John/16#23' });
+		expect(passageProblem(page, passage)).toBeNull();
+		expect(passageAround(page, ['Jhn16:23.07'])).toBeNull();
+	});
+
 	it('refuses a passage that does not fit the page', () => {
 		const passage = passageAround(source, ['Act2:38.t1'])!;
 		expect(passageProblem(source, { ...passage, spans: [['Act2:38.t1', 'Act2:39.t2']] })).toContain('outside of the address');

@@ -10,8 +10,9 @@ import { siteHref } from './siteLinks';
 // links to them when the word is tapped, and a panel for adding one. See docs/notes.md.
 
 const WORD = '.word-token[data-w], .note-word[data-w], .note-word[data-id]';
-/** Words of the Literal text: notes are on Traditional words, so a Literal word shows the notes of the Traditional
- * words that translate the same original word (the same "mid", as the interlinear colors pair them). */
+/** Words of the Literal text. Each is an original word, by its morpheme id (its "mid"); a note can be on these words,
+ * on Traditional words, or both. A word also shows the notes of its partners: the words of the other text that translate
+ * the same original word, as the interlinear colors pair them. */
 const LITERAL = '.literal-pane .word-token';
 const PANEL_ID = 'note-panel';
 const OWN_POPOVER_ID = 'note-word-popover';
@@ -36,26 +37,36 @@ export function createNotesModule(): AppModule {
   const notePage = () => document.querySelector<HTMLElement>('main[data-note-page]');
   const chapterPage = () => document.querySelector<HTMLElement>('main.chapter-page');
 
-  /** The permanent id of a word on the page, such as "Jhn3:16.t4" or "n-abc.w12". */
+  /** The permanent id of a word on the page, such as "Jhn3:16.t4", "Jhn3:16.05" (Literal) or "n-abc.w12". */
   function wordId(word: HTMLElement): string | null {
     if (word.dataset.id) return word.dataset.id;
+    if (word.matches(LITERAL)) return parseDataM(word.dataset.m ?? '').mid || null;
     const owner = word.closest<HTMLElement>('[data-verse]')?.dataset.verse ?? word.closest<HTMLElement>('[data-note-page]')?.dataset.notePage;
     return owner && word.dataset.w ? `${owner}.${word.dataset.w}` : null;
   }
   const wordElements = () => [...document.querySelectorAll<HTMLElement>(WORD)];
+  const literalElements = () => [...document.querySelectorAll<HTMLElement>(LITERAL)];
 
-  /** The ids that a word stands for: its own, or for a Literal word, those of its Traditional words. */
+  /** The ids whose notes a word shows: its own, and those of its partners in the other text. */
   function idsOf(word: HTMLElement): string[] {
     const own = wordId(word);
-    if (own) return [own];
-    if (!word.matches(LITERAL)) return [];
+    if (!own) return [];
+    if (!word.matches('.snippet-row .word-token')) return [own];
     const mid = parseDataM(word.dataset.m ?? '').mid;
-    if (!mid) return [];
-    return [...(word.closest('.snippet-row')?.querySelectorAll<HTMLElement>('.traditional-pane .word-token[data-w]') ?? [])]
-      .filter(each => parseDataM(each.dataset.m ?? '').mid === mid)
-      .map(each => wordId(each)!).filter(Boolean);
+    if (!mid) return [own];
+    const partners = word.matches(LITERAL)
+      ? [...(word.closest('.snippet-row')?.querySelectorAll<HTMLElement>('.traditional-pane .word-token[data-w]') ?? [])]
+        .filter(each => parseDataM(each.dataset.m ?? '').mid === mid).map(each => wordId(each)!).filter(Boolean)
+      : [mid];
+    return [...new Set([own, ...partners])];
   }
-  const literalElements = () => [...document.querySelectorAll<HTMLElement>(LITERAL)];
+
+  /** A word as the reader sees it: a capital of reverence is lowercase unless they turned those capitals on. */
+  function shownText(word: HTMLElement): string {
+    const text = word.textContent ?? '';
+    const lower = word.classList.contains('reverent-capital') && !document.documentElement.classList.contains('reverent-capitals');
+    return lower ? text.charAt(0).toLowerCase() + text.slice(1) : text;
+  }
 
   /** The notes on any of these words, each once. */
   function notesOn(ids: string[]): { entries: PublishedEntry[]; mine: Own[] } {
@@ -116,7 +127,8 @@ export function createNotesModule(): AppModule {
 
   // ---- the popover of a word ----
 
-  function notesSection(ids: string[]): HTMLElement {
+  /** The notes on these words, and a button that starts a note on the word itself (first). */
+  function notesSection(ids: string[], first: string[]): HTMLElement {
     const { entries, mine } = notesOn(ids);
     const item = (href: string, text: string, tags: string) => el('li', {}, el('a', { href }, text), ...(tags ? [el('span', { className: 'note-link-tags' }, ` ${tags}`)] : []));
     const section = el('div', { className: 'note-popover-section' });
@@ -129,7 +141,7 @@ export function createNotesModule(): AppModule {
     const button = el('button', { type: 'button', className: 'note-add' }, 'Add Note');
     button.addEventListener('click', () => {
       section.closest<HTMLElement>('[popover]')?.hidePopover();
-      openPanel(ids);
+      openPanel(first);
     });
     addTo(section, button);
     return section;
@@ -153,6 +165,7 @@ export function createNotesModule(): AppModule {
     const word = target?.closest<HTMLElement>(selector) ?? target?.closest('.word-wrap')?.querySelector<HTMLElement>(selector) ?? null;
     if (!word) return;
     const ids = idsOf(word);
+    const own = wordId(word);
     if (word.matches('.word-token')) {
       // The shared popover keeps what the last word put in it, so take that out first.
       document.getElementById('word-popover-shared')?.querySelector('.note-popover-section')?.remove();
@@ -161,17 +174,17 @@ export function createNotesModule(): AppModule {
     if (panel?.selecting) {
       event.preventDefault();
       event.stopImmediatePropagation();
-      panel.toggle(ids);
+      if (own) panel.toggle([own]);
       return;
     }
     if (word.matches('.word-token')) {
       const popover = document.getElementById('word-popover-shared');
-      if (popover) addTo(popover, notesSection(ids));
+      if (popover) addTo(popover, notesSection(ids, own ? [own] : []));
       return;
     }
     if (target?.closest('a')) return;
     const popover = ownPopover();
-    popover.replaceChildren(el('strong', {}, word.textContent ?? ''), notesSection(ids));
+    popover.replaceChildren(el('strong', {}, shownText(word)), notesSection(ids, own ? [own] : []));
     popover.showPopover();
   }
 
@@ -195,15 +208,21 @@ export function createNotesModule(): AppModule {
     const mark = () => {
       let shown = '';
       let last = -2;
-      // A word can be on the page more than once, such as with the punctuation of another text: only the visible ones.
-      const visible = wordElements().filter(word => wordId(word) !== null && word.offsetParent !== null);
-      for (const word of [...wordElements(), ...literalElements()]) word.classList.toggle('note-chosen-word', idsOf(word).some(id => chosen.has(id)));
-      visible.forEach((word, index) => {
-        if (!chosen.has(wordId(word)!)) return;
-        // Words next to each other are joined by a space; a gap between them is shown with "…".
-        shown += (shown ? (index === last + 1 ? ' ' : ' … ') : '') + (word.textContent ?? '');
-        last = index;
-      });
+      for (const word of [...wordElements(), ...literalElements()]) word.classList.toggle('note-chosen-word', chosen.has(wordId(word) ?? ''));
+      // The Traditional words, then the Literal ones. A word can be on the page more than once, such as with the
+      // punctuation of another text: only the visible ones.
+      for (const side of [wordElements(), literalElements()]) {
+        const visible = side.filter(word => wordId(word) !== null && word.offsetParent !== null);
+        let piece = '';
+        visible.forEach((word, index) => {
+          if (!chosen.has(wordId(word)!)) return;
+          // Words next to each other are joined by a space; a gap between them is shown with "…".
+          piece += (piece ? (index === last + 1 ? ' ' : ' … ') : '') + shownText(word);
+          last = index;
+        });
+        if (piece) shown += (shown ? ' · ' : '') + piece;
+        last = -2;
+      }
       words.textContent = shown ? `On: ${shown}` : 'Tap the words that the note is about.';
     };
     const close = () => {
@@ -215,7 +234,6 @@ export function createNotesModule(): AppModule {
     };
     panel = {
       close, selecting: true,
-      // A Literal word stands for one or more Traditional words: tapping it chooses them all, or leaves them all out.
       toggle(ids) {
         if (ids.every(id => chosen.has(id))) ids.forEach(id => chosen.delete(id));
         else ids.forEach(id => chosen.add(id));
@@ -263,7 +281,7 @@ export function createNotesModule(): AppModule {
     document.documentElement.classList.add('note-panel-open');
     mark();
     // The panel covers the bottom of a phone's screen, where the word may be.
-    wordElements().find(word => chosen.has(wordId(word) ?? ''))?.scrollIntoView({ block: 'center' });
+    [...wordElements(), ...literalElements()].find(word => chosen.has(wordId(word) ?? ''))?.scrollIntoView({ block: 'center' });
   }
 
   // ---- changing a published note, from its page ----

@@ -1,5 +1,5 @@
 // Notes in the database. See docs/notes.md and migrations/0002_notes.sql.
-import { chapterPageWords, isNotePage, MAX_PASSAGES, MAX_SIGNIFICANT, pageOfWord, passageAround, type NoteContext, type PageWords } from './noteContext';
+import { chapterPageWords, isLiteralWord, isNotePage, MAX_PASSAGES, MAX_SIGNIFICANT, pageOfWord, passageAround, type NoteContext, type PageWords } from './noteContext';
 import { assignWordIds, bodyWords, cleanTags, MAX_BODY, MAX_LINK_TEXT, slugify, type NoteTag, type Word } from './noteText';
 
 export type NoteStatus = 'draft' | 'proposed' | 'scheduled' | 'published' | 'rejected';
@@ -96,7 +96,7 @@ export function pageLoader(db: D1Database, assets: Fetcher, notesOrigin: string)
 
 /** Word ids from a request, by page, in the order the pages were first chosen. */
 export function wordsByPage(value: unknown): Map<string, string[]> {
-	const ids = Array.isArray(value) ? [...new Set(value.filter((id): id is string => typeof id === 'string' && id.length < 60 && /^[\w:-]+\.[a-z]\d+$/.test(id)))] : [];
+	const ids = Array.isArray(value) ? [...new Set(value.filter((id): id is string => typeof id === 'string' && id.length < 60 && /^[\w:-]+\.(?:[a-z]?\d+)$/.test(id)))] : [];
 	if (!ids.length) throw new NoteError('WORDS_REQUIRED', 'Choose at least one word for the note.');
 	if (ids.length > MAX_SIGNIFICANT) throw new NoteError('TOO_MANY_WORDS', `A note can be linked from at most ${MAX_SIGNIFICANT} words at once.`);
 	const pages = new Map<string, string[]>();
@@ -106,13 +106,18 @@ export function wordsByPage(value: unknown): Map<string, string[]> {
 }
 
 export async function contextFor(chosen: unknown, loadPage: LoadPage): Promise<NoteContext> {
+	// The Traditional and the Literal words of a chapter are quoted separately, each from its own text.
 	const passages = await Promise.all([...wordsByPage(chosen)].map(async ([page, ids]) => {
 		const source = await loadPage(page);
-		const passage = source && passageAround(source, ids);
-		if (!passage || passage.significant.length !== ids.length) throw new NoteError('UNKNOWN_WORD', 'Some of the chosen words are no longer on the page. Reload it and choose them again.', 409);
-		return passage;
+		return [false, true].flatMap(literal => {
+			const side = ids.filter(id => isLiteralWord(id) === literal);
+			if (!side.length) return [];
+			const passage = source && passageAround(source, side, literal);
+			if (!passage || passage.significant.length !== side.length) throw new NoteError('UNKNOWN_WORD', 'Some of the chosen words are no longer on the page. Reload it and choose them again.', 409);
+			return [passage];
+		});
 	}));
-	return { passages };
+	return { passages: passages.flat() };
 }
 
 export async function readNote(db: D1Database, id: string): Promise<Note | null> {
