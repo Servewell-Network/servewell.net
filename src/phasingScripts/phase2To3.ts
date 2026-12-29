@@ -39,8 +39,8 @@ const METADATA_LABEL_TO_KEY: Record<string, string> = {
   'Majority Text': 'mt',
   'Eclectic Text': 'et',
   Alternates: 'alt',
-  'Also Translates': 'at',
-  'Also Instance IDs': 'amid'
+  'Other Root': 'or',
+  'Other Instance IDs': 'amid'
 };
 
 const METADATA_KEY_TO_LABEL = Object.fromEntries(
@@ -553,7 +553,6 @@ function renderTraditionalPane(snippet: Snippet, idPrefix = ''): string {
   const verseNumBtn = `<button type="button" class="verse-num" aria-label="Verse ${escapeHtml(snippetLabel)}">${escapeHtml(snippetLabel)}</button>`;
 
   const literalMetaByMorphemeId = new Map<string, MetadataEntry[]>();
-  const literalTextByMorphemeId = new Map<string, string>();
   for (const morpheme of snippet.OriginalMorphemes) {
     if (!morpheme.MorphemeId) continue;
     literalMetaByMorphemeId.set(morpheme.MorphemeId, [
@@ -569,7 +568,6 @@ function renderTraditionalPane(snippet: Snippet, idPrefix = ''): string {
       { label: 'Language', value: morpheme.OriginalLanguage },
       { label: 'Instance ID', value: morpheme.MorphemeId }
     ]);
-    literalTextByMorphemeId.set(morpheme.MorphemeId, normalizeTokenText(morpheme.EnglishMorphemeWithPunctuationInOriginalOrder || '').replace(/[^\p{L}\p{N}'’ -]/gu, '').trim());
   }
 
   const flushParagraph = () => {
@@ -579,7 +577,6 @@ function renderTraditionalPane(snippet: Snippet, idPrefix = ''): string {
       snippetLabel,
       snippetKey,
       literalMetaByMorphemeId,
-      literalTextByMorphemeId,
       didRenderVerseNum ? undefined : verseNumBtn,
       () => `fn-${toSafeDomId(snippetKey)}-${footnoteIndex++}`
     );
@@ -730,7 +727,6 @@ function renderTraditionalParagraphTokens(
   snippetLabel: string,
   snippetKey: string,
   literalMetaByMorphemeId: Map<string, MetadataEntry[]>,
-  literalTextByMorphemeId: Map<string, string>,
   leadingHtmlBeforeFirstWord: string | undefined,
   nextFootnoteId: () => string
 ): string {
@@ -805,7 +801,7 @@ function renderTraditionalParagraphTokens(
         : token.originalMorphemeId;
     const literalEntries = matchMorphemeId ? literalMetaByMorphemeId.get(matchMorphemeId) : undefined;
     const metadataEntries: MetadataEntry[] = [...alternateEntries(token.alternates), ...(literalEntries ?? [])];
-    if (literalEntries) metadataEntries.push(...alsoTranslatesEntries(token.resolvedOriginalMorphemeIds?.slice(1) ?? [], literalMetaByMorphemeId, literalTextByMorphemeId));
+    if (literalEntries) addOtherRoots(metadataEntries, token.resolvedOriginalMorphemeIds?.slice(1) ?? [], literalMetaByMorphemeId);
     if (token.textNote) {
       const source = metadataEntries.findIndex(entry => entry.label === 'Source');
       metadataEntries.splice(source < 0 ? metadataEntries.length : source + 1, 0, token.textNote);
@@ -919,21 +915,21 @@ function renderWordToken(displayText: string, popoverId: string, metadataEntries
 
 /**
  * Rows for the other original words that a Traditional word translates, after its first: "cannot" in Matthew 5:14 is
- * "BE ABLE" (dunatai) and "NOT" (ou). The popover shows them as "NOT (ou)", and the notes pair the word with each of
- * them by its id (the interlinear color is that of the first).
+ * "BE ABLE" (dunatai) and "NOT" (ou). "Other Root" goes above Language, one entry a word, as "ou — no" with its study
+ * page and grammar code ("ou — no\tno_2\tPRT-N"), which the popover makes a link like that of Root. "Other Instance
+ * IDs" goes after Instance ID: the notes pair the word with each of them (the interlinear color is that of the first).
  */
-function alsoTranslatesEntries(ids: string[], metaById: Map<string, MetadataEntry[]>, textById: Map<string, string>): MetadataEntry[] {
+function addOtherRoots(entries: MetadataEntry[], ids: string[], metaById: Map<string, MetadataEntry[]>): void {
   const known = [...new Set(ids)].filter(id => metaById.has(id));
-  if (!known.length) return [];
-  const describe = (id: string) => {
-    const text = textById.get(id) || '…';
-    const translit = metaById.get(id)?.find(entry => entry.label === 'Transliteration')?.value;
-    return translit ? `${text} (${translit})` : text;
-  };
-  return [
-    { label: 'Also Translates', value: known.map(describe).join(', ') },
-    { label: 'Also Instance IDs', value: known.join(' ') }
-  ];
+  if (!known.length) return;
+  const valueOf = (id: string, label: string) => String(metaById.get(id)?.find(entry => entry.label === label)?.value ?? '').trim();
+  const roots = known
+    .filter(id => valueOf(id, 'Root'))
+    .map(id => ({ label: 'Other Root', value: [valueOf(id, 'Root'), valueOf(id, 'Occurrences'), valueOf(id, 'Grammar Code')].join('\t') }));
+  const language = entries.findIndex(entry => entry.label === 'Language');
+  entries.splice(language < 0 ? entries.length : language, 0, ...roots);
+  const instance = entries.findIndex(entry => entry.label === 'Instance ID');
+  entries.splice(instance < 0 ? entries.length : instance + 1, 0, { label: 'Other Instance IDs', value: known.join(' ') });
 }
 
 /** Popover row, main alternate first: "Yahweh (WEB), Jehovah (ASV)", with the phrase where one stands for more than this word. */
@@ -960,7 +956,13 @@ function renderWordMetadata(metadataEntries: MetadataEntry[]): string {
     .map(
       ({ label, value }) => {
         let valueHtml: string;
-        if (label === 'Root' && studyPage) {
+        if (label === 'Other Root') {
+          const [root, page, code] = value.split('\t');
+          const fragment = code ? `#grammar=${encodeURIComponent(code)}` : '';
+          valueHtml = page
+            ? `<a href="https://words.servewell.net/${escapeHtmlAttribute(page)}${escapeHtmlAttribute(fragment)}" class="word-meta-link">${escapeHtml(root)}</a>`
+            : escapeHtml(root);
+        } else if (label === 'Root' && studyPage) {
           const fragment = grammarCode ? `#grammar=${encodeURIComponent(grammarCode)}` : '';
           valueHtml = `<a href="https://words.servewell.net/${escapeHtmlAttribute(studyPage)}${escapeHtmlAttribute(fragment)}" class="word-meta-link">${escapeHtml(value)}</a>`;
         } else {
@@ -1069,8 +1071,27 @@ function renderSharedWordPopoverScript(): string {
     '    var gcEntry = entries.find(function(e) { return e.label === "Grammar Code"; });',
     '    var grammarCode = gcEntry ? gcEntry.value : null;',
     '    var studyEntry = entries.find(function(e) { return e.label === "Occurrences"; });',
+    '    var pathParts = window.location.pathname.split("/");',
+    '    var bookName = pathParts.length >= 3 ? decodeURIComponent(pathParts[2]).replace(/-/g, " ") : "";',
+    '    function studyLink(text, page, code) {',
+    '      const link = document.createElement("a");',
+    '      var fragment = "#";',
+    '      if (code) fragment += "grammar=" + encodeURIComponent(code) + "&";',
+    '      if (bookName) fragment += "document=" + encodeURIComponent(bookName);',
+    '      fragment = fragment.replace(/[&#]+$/, "");',
+    '      link.href = "https://words.servewell.net/" + encodeURIComponent(page) + fragment;',
+    '      link.textContent = text;',
+    '      link.className = "word-meta-link";',
+    '      return link;',
+    '    }',
+    '    var otherRoots = null;',
     '    for (const entry of entries) {',
     '      if (entry === studyEntry) continue;',
+    '      if (entry.label === "Other Root") {',
+    '        var parts = entry.value.split("\\t");',
+    '        var root = parts[1] ? studyLink(parts[0], parts[1], parts[2]) : document.createTextNode(parts[0]);',
+    '        if (otherRoots) { otherRoots.append(", ", root); continue; }',
+    '      }',
     '      const row = document.createElement("span");',
     '      row.className = "word-meta-row";',
     '      const label = document.createElement("span");',
@@ -1078,18 +1099,11 @@ function renderSharedWordPopoverScript(): string {
     '      label.textContent = entry.label;',
     '      const value = document.createElement("span");',
     '      value.className = "word-meta-value";',
-    '      if (entry.label === "Root" && studyEntry) {',
-    '        const link = document.createElement("a");',
-    '        var pathParts = window.location.pathname.split("/");',
-    '        var bookName = pathParts.length >= 3 ? decodeURIComponent(pathParts[2]).replace(/-/g, " ") : "";',
-    '        var fragment = "#";',
-    '        if (grammarCode) fragment += "grammar=" + encodeURIComponent(grammarCode) + "&";',
-    '        if (bookName) fragment += "document=" + encodeURIComponent(bookName);',
-    '        fragment = fragment.replace(/[&#]+$/, "");',
-    '        link.href = "https://words.servewell.net/" + encodeURIComponent(studyEntry.value) + fragment;',
-    '        link.textContent = entry.value;',
-    '        link.className = "word-meta-link";',
-    '        value.appendChild(link);',
+    '      if (entry.label === "Other Root") {',
+    '        value.appendChild(root);',
+    '        otherRoots = value;',
+    '      } else if (entry.label === "Root" && studyEntry) {',
+    '        value.appendChild(studyLink(entry.value, studyEntry.value, grammarCode));',
     '      } else if (entry.label === "Source") {',
     '        var srcIdx = parseInt(entry.value, 10);',
     '        var srcLabel = isNaN(srcIdx) ? entry.value : (srcLabels[srcIdx] || entry.value);',
