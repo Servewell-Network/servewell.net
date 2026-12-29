@@ -46,7 +46,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Co3:3	3	1Co3:3.16		ἐστε	este	ARE YOU	G1510	16	V-PAI-2P		Greek	Virtually all manuscripts						
 1Co3:3	3	1Co3:3.17		καὶ	kai	AND	G2532	17	CONJ		Greek	Virtually all manuscripts						
 1Co3:3	3	1Co3:3.18		κατὰ	kata	ACCORDING TO	G2596	18	PREP		Greek	Virtually all manuscripts						
-1Co3:3	3	1Co3:3.19		ἄνθρωπον	anthrōpon	MAN	G0444	19	N-ASM		Greek	Virtually all manuscripts						
+1Co3:3	3	1Co3:3.19		ἄνθρωπον	anthrōpon	HUMANITY	G0444	19	N-ASM		Greek	Virtually all manuscripts						
 1Co3:3	3	1Co3:3.20		περιπατεῖτε;	peripateite	ARE WALKING?	G4043	20	V-PAI-2P		Greek	Virtually all manuscripts						
 1Co3:4	4	1Co3:4.01		ὅταν	hotan	WHEN	G3752	1	CONJ		Greek	Virtually all manuscripts						
 1Co3:4	4	1Co3:4.02		γὰρ	gar	FOR	G1063	2	CONJ		Greek	Virtually all manuscripts						
@@ -61,7 +61,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Co3:4	4	1Co3:4.11		ἐγὼ	egō	I MYSELF	G1473	11	P-1NS		Greek	Virtually all manuscripts						
 1Co3:4	4	1Co3:4.12		Ἀπολλῶ,	Apollō	OF APOLLOS,	G0625	12	N-GSM-P		Greek	Virtually all manuscripts						
 1Co3:4	4	1Co3:4.13		οὐκ	ouk	SURELY	G3756	13	PRT-N		Greek	Early manuscripts, not common or outlier						
-1Co3:4	4	1Co3:4.14		ἄνθρωποί	anthrōpoi	HUMAN	G0444	14	N-NPM		Greek	Early manuscripts, not common or outlier						
+1Co3:4	4	1Co3:4.14		ἄνθρωποί	anthrōpoi	PEOPLE	G0444	14	N-NPM		Greek	Early manuscripts, not common or outlier						
 1Co3:4	4	1Co3:4.15		ἐστε;¶	este	ARE YOU?	G1510	15	V-PAI-2P		Greek	Virtually all manuscripts						
 1Co3:5	5	1Co3:5.01		Τί	Ti	WHO	G5101	1	I-NSN		Greek	Early manuscripts, not common or outlier						
 1Co3:5	5	1Co3:5.02		οὖν	oun	THEN	G3767	2	CONJ		Greek	Virtually all manuscripts						
@@ -317,7 +317,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Co3:21	21	1Co3:21.02		μηδεὶς	mēdeis	NO ONE	G3367	2	A-NSM		Greek	Virtually all manuscripts						
 1Co3:21	21	1Co3:21.03		καυχάσθω	kauchasthō	SHOULD BOAST	G2744	3	V-PNM-3S		Greek	Virtually all manuscripts						
 1Co3:21	21	1Co3:21.04		ἐν	en	IN	G1722	4	PREP		Greek	Virtually all manuscripts						
-1Co3:21	21	1Co3:21.05		ἀνθρώποις·	anthrōpois	MEN;	G0444	5	N-DPM		Greek	Virtually all manuscripts						
+1Co3:21	21	1Co3:21.05		ἀνθρώποις·	anthrōpois	PEOPLE;	G0444	5	N-DPM		Greek	Virtually all manuscripts						
 1Co3:21	21	1Co3:21.06		πάντα	panta	ALL THINGS	G3956	6	A-NPN		Greek	Virtually all manuscripts						
 1Co3:21	21	1Co3:21.07		γὰρ	gar	FOR	G1063	7	CONJ		Greek	Virtually all manuscripts						
 1Co3:21	21	1Co3:21.08		ὑμῶν	humōn	OF YOU	G4771	8	P-2GP		Greek	Virtually all manuscripts						

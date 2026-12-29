@@ -39,7 +39,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Pe2:4	4	1Pe2:4.04		λίθον	lithon	A STONE	G3037	4	N-ASM		Greek	Virtually all manuscripts						
 1Pe2:4	4	1Pe2:4.05		ζῶντα,	zōnta	LIVING,	G2198	5	V-PAP-ASM		Greek	Virtually all manuscripts						
 1Pe2:4	4	1Pe2:4.06		ὑπὸ	hupo	BY	G5259G	6	PREP		Greek	Virtually all manuscripts						
-1Pe2:4	4	1Pe2:4.07		ἀνθρώπων	anthrōpōn	MEN	G0444	7	N-GPM		Greek	Virtually all manuscripts						
+1Pe2:4	4	1Pe2:4.07		ἀνθρώπων	anthrōpōn	PEOPLE	G0444	7	N-GPM		Greek	Virtually all manuscripts						
 1Pe2:4	4	1Pe2:4.08		μὲν	men	INDEED	G3303	8	PRT		Greek	Virtually all manuscripts						
 1Pe2:4	4	1Pe2:4.09		ἀποδεδοκιμασμένον	apodedokimasmenon	REJECTED	G0593	9	V-RPP-ASM		Greek	Virtually all manuscripts						
 1Pe2:4	4	1Pe2:4.10		παρὰ	para	IN THE SIGHT OF	G3844	10	PREP		Greek	Virtually all manuscripts						
@@ -238,7 +238,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Pe2:15	15	1Pe2:15.10		τὴν	tēn	THE	G3588	10	T-ASF		Greek	Virtually all manuscripts						
 1Pe2:15	15	1Pe2:15.11		τῶν	tōn	<THE>	G3588	11	T-GPM		Greek	Virtually all manuscripts						
 1Pe2:15	15	1Pe2:15.12		ἀφρόνων	aphronōn	OF FOOLISH	G0878	12	A-GPM		Greek	Virtually all manuscripts						
-1Pe2:15	15	1Pe2:15.13		ἀνθρώπων	anthrōpōn	MEN	G0444	13	N-GPM		Greek	Virtually all manuscripts						
+1Pe2:15	15	1Pe2:15.13		ἀνθρώπων	anthrōpōn	PEOPLE	G0444	13	N-GPM		Greek	Virtually all manuscripts						
 1Pe2:15	15	1Pe2:15.14		ἀγνωσίαν·	agnōsian	IGNORANCE;	G0056	14	N-ASF		Greek	Virtually all manuscripts						
 1Pe2:16	16	1Pe2:16.01		ὡς	hōs	AS	G5613	1	PRT		Greek	Virtually all manuscripts						
 1Pe2:16	16	1Pe2:16.02		ἐλεύθεροι	eleutheroi	FREE	G1658	2	A-NPM		Greek	Virtually all manuscripts						

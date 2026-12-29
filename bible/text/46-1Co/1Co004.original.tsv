@@ -2,7 +2,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Co4:1	1	1Co4:1.01		Οὕτως	Houtōs	SO	G3779	1	ADV		Greek	Virtually all manuscripts						
 1Co4:1	1	1Co4:1.02		ἡμᾶς	hēmas	US	G3165	2	P-1AP		Greek	Virtually all manuscripts						
 1Co4:1	1	1Co4:1.03		λογιζέσθω	logizesthō	SHOULD REGARD	G3049	3	V-PNM-3S		Greek	Virtually all manuscripts						
-1Co4:1	1	1Co4:1.04		ἄνθρωπος	anthrōpos	A MAN	G0444	4	N-NSM		Greek	Virtually all manuscripts						
+1Co4:1	1	1Co4:1.04		ἄνθρωπος	anthrōpos	A PERSON	G0444	4	N-NSM		Greek	Virtually all manuscripts						
 1Co4:1	1	1Co4:1.05		ὡς	hōs	AS	G5613	5	PRT		Greek	Virtually all manuscripts						
 1Co4:1	1	1Co4:1.06		ὑπηρέτας	hupēretas	SERVANTS	G5257	6	N-APM		Greek	Virtually all manuscripts						
 1Co4:1	1	1Co4:1.07		Χριστοῦ	Christou	OF CHRIST	G5547	7	N-GSM-T		Greek	Virtually all manuscripts						
@@ -171,7 +171,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Co4:9	9	1Co4:9.18		καὶ	kai	BOTH	G2532	18	CONJ		Greek	Virtually all manuscripts						
 1Co4:9	9	1Co4:9.19		ἀγγέλοις	angelois	TO ANGELS	G0032G	19	N-DPM		Greek	Virtually all manuscripts						
 1Co4:9	9	1Co4:9.20		καὶ	kai	AND	G2532	20	CONJ		Greek	Virtually all manuscripts						
-1Co4:9	9	1Co4:9.21		ἀνθρώποις.	anthrōpois	TO MEN.	G0444	21	N-DPM		Greek	Virtually all manuscripts						
+1Co4:9	9	1Co4:9.21		ἀνθρώποις.	anthrōpois	TO PEOPLE.	G0444	21	N-DPM		Greek	Virtually all manuscripts						
 1Co4:10	10	1Co4:10.01		ἡμεῖς	hēmeis	WE OURSELVES	G3165	1	P-1NP		Greek	Virtually all manuscripts						
 1Co4:10	10	1Co4:10.02		μωροὶ	mōroi	[ARE] FOOLS	G3474	2	A-NPM		Greek	Virtually all manuscripts						
 1Co4:10	10	1Co4:10.03		διὰ	dia	ON ACCOUNT OF	G1223	3	PREP		Greek	Virtually all manuscripts						

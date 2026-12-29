@@ -3,10 +3,10 @@ Gal1:1	1	Gal1:1.01		Παῦλος	Paulos	PAUL	G3972G	1	N-NSM-P		Greek	Virtually 
 Gal1:1	1	Gal1:1.02		ἀπόστολος	apostolos	AN APOSTLE	G0652	2	N-NSM		Greek	Virtually all manuscripts						
 Gal1:1	1	Gal1:1.03		οὐκ	ouk	NOT	G3756	3	PRT-N		Greek	Virtually all manuscripts						
 Gal1:1	1	Gal1:1.04		ἀπ᾽	ap᾽	FROM	G0575	4	PREP		Greek	Virtually all manuscripts						
-Gal1:1	1	Gal1:1.05		ἀνθρώπων	anthrōpōn	MEN	G0444	5	N-GPM		Greek	Virtually all manuscripts						
+Gal1:1	1	Gal1:1.05		ἀνθρώπων	anthrōpōn	PEOPLE	G0444	5	N-GPM		Greek	Virtually all manuscripts						
 Gal1:1	1	Gal1:1.06		οὐδὲ	oude	NOR	G3761	6	CONJ-N		Greek	Virtually all manuscripts						
 Gal1:1	1	Gal1:1.07		δι᾽	di᾽	THROUGH	G1223	7	PREP		Greek	Virtually all manuscripts						
-Gal1:1	1	Gal1:1.08		ἀνθρώπου	anthrōpou	MAN	G0444	8	N-GSM		Greek	Virtually all manuscripts						
+Gal1:1	1	Gal1:1.08		ἀνθρώπου	anthrōpou	A PERSON	G0444	8	N-GSM		Greek	Virtually all manuscripts						
 Gal1:1	1	Gal1:1.09		ἀλλὰ	alla	BUT	G0235	9	CONJ		Greek	Virtually all manuscripts						
 Gal1:1	1	Gal1:1.10		διὰ	dia	THROUGH	G1223	10	PREP		Greek	Virtually all manuscripts						
 Gal1:1	1	Gal1:1.11		Ἰησοῦ	Iēsou	JESUS	G2424G	11	N-GSM-P		Greek	Virtually all manuscripts						
@@ -140,19 +140,19 @@ Gal1:9	9	Gal1:9.14		ἀνάθεμα	anathema	ACCURSED	G0331	14	N-NSN		Greek	Vir
 Gal1:9	9	Gal1:9.15		ἔστω.	estō	HE SHOULD BE.	G1510	15	V-PAM-3S		Greek	Virtually all manuscripts						
 Gal1:10	10	Gal1:10.01		ἄρτι	arti	PRESENTLY	G0737	1	ADV		Greek	Virtually all manuscripts						
 Gal1:10	10	Gal1:10.02		γὰρ	gar	FOR	G1063	2	CONJ		Greek	Virtually all manuscripts						
-Gal1:10	10	Gal1:10.03		ἀνθρώπους	anthrōpous	OF MEN	G0444	3	N-APM		Greek	Virtually all manuscripts						
+Gal1:10	10	Gal1:10.03		ἀνθρώπους	anthrōpous	OF PEOPLE	G0444	3	N-APM		Greek	Virtually all manuscripts						
 Gal1:10	10	Gal1:10.04		πείθω	peithō	DO I SEEK APPROVAL	G3982	4	V-PAI-1S		Greek	Virtually all manuscripts						
 Gal1:10	10	Gal1:10.05		ἢ	ē	OR	G2228	5	CONJ		Greek	Virtually all manuscripts						
 Gal1:10	10	Gal1:10.06		τὸν	ton	<THE>	G3588	6	T-ASM		Greek	Virtually all manuscripts						
 Gal1:10	10	Gal1:10.07		θεόν;	theon	GOD?	G2316	7	N-ASM-T		Greek	Virtually all manuscripts						
 Gal1:10	10	Gal1:10.08		ἢ	ē	OR	G2228	8	CONJ		Greek	Virtually all manuscripts						
 Gal1:10	10	Gal1:10.09		ζητῶ	zētō	DO I SEEK	G2212	9	V-PAI-1S		Greek	Virtually all manuscripts						
-Gal1:10	10	Gal1:10.10		ἀνθρώποις	anthrōpois	MEN	G0444	10	N-DPM		Greek	Virtually all manuscripts						
+Gal1:10	10	Gal1:10.10		ἀνθρώποις	anthrōpois	PEOPLE	G0444	10	N-DPM		Greek	Virtually all manuscripts						
 Gal1:10	10	Gal1:10.11		ἀρέσκειν;	areskein	TO PLEASE?	G0700	11	V-PAN		Greek	Virtually all manuscripts						
 Gal1:10	10	Gal1:10.12		εἰ	ei	IF	G1487G	12	COND		Greek	Virtually all manuscripts						
 Gal1:10	10	Gal1:10.13		γὰρ	gar	FOR	G1063	13	CONJ		Greek	Common manuscripts, not early or outlier						
 Gal1:10	10	Gal1:10.14		ἔτι	eti	YET	G2089	14	ADV		Greek	Virtually all manuscripts						
-Gal1:10	10	Gal1:10.15		ἀνθρώποις	anthrōpois	MEN	G0444	15	N-DPM		Greek	Virtually all manuscripts						
+Gal1:10	10	Gal1:10.15		ἀνθρώποις	anthrōpois	PEOPLE	G0444	15	N-DPM		Greek	Virtually all manuscripts						
 Gal1:10	10	Gal1:10.16		ἤρεσκον,	ēreskon	I WERE PLEASING,	G0700	16	V-IAI-1S		Greek	Virtually all manuscripts						
 Gal1:10	10	Gal1:10.17		Χριστοῦ	Christou	OF CHRIST	G5547	17	N-GSM-T		Greek	Virtually all manuscripts						
 Gal1:10	10	Gal1:10.18		δοῦλος	doulos	A SERVANT	G1401	18	N-NSM		Greek	Virtually all manuscripts						
@@ -173,12 +173,12 @@ Gal1:11	11	Gal1:11.11		ὅτι	hoti	THAT	G3754G	11	CONJ		Greek	Virtually all man
 Gal1:11	11	Gal1:11.12		οὐκ	ouk	NOT	G3756	12	PRT-N		Greek	Virtually all manuscripts						
 Gal1:11	11	Gal1:11.13		ἔστιν	estin	IT IS	G1510	13	V-PAI-3S		Greek	Virtually all manuscripts						
 Gal1:11	11	Gal1:11.14		κατὰ	kata	ACCORDING TO	G2596	14	PREP		Greek	Virtually all manuscripts						
-Gal1:11	11	Gal1:11.15		ἄνθρωπον·	anthrōpon	MAN;	G0444	15	N-ASM		Greek	Virtually all manuscripts						
+Gal1:11	11	Gal1:11.15		ἄνθρωπον·	anthrōpon	HUMANITY;	G0444	15	N-ASM		Greek	Virtually all manuscripts						
 Gal1:12	12	Gal1:12.01		οὐδὲ	oude	NEITHER	G3761	1	CONJ-N		Greek	Virtually all manuscripts						
 Gal1:12	12	Gal1:12.02		γὰρ	gar	FOR	G1063	2	CONJ		Greek	Virtually all manuscripts						
 Gal1:12	12	Gal1:12.03		ἐγὼ	egō	I MYSELF	G1473	3	P-1NS		Greek	Virtually all manuscripts						
 Gal1:12	12	Gal1:12.04		παρὰ	para	FROM	G3844	4	PREP		Greek	Virtually all manuscripts						
-Gal1:12	12	Gal1:12.05		ἀνθρώπου	anthrōpou	MAN	G0444	5	N-GSM		Greek	Virtually all manuscripts						
+Gal1:12	12	Gal1:12.05		ἀνθρώπου	anthrōpou	A PERSON	G0444	5	N-GSM		Greek	Virtually all manuscripts						
 Gal1:12	12	Gal1:12.06		παρέλαβον	parelabon	RECEIVED	G3880	6	V-2AAI-1S		Greek	Virtually all manuscripts						
 Gal1:12	12	Gal1:12.07		αὐτὸ	auto	IT	G0846	7	P-ASN		Greek	Virtually all manuscripts						
 Gal1:12	12	Gal1:12.08		οὔτε	oute	NOR	G3777	8	CONJ-N		Greek	Early and common manuscripts, not outlier						

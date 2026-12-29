@@ -63,7 +63,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Th2:4	4	1Th2:4.11		λαλοῦμεν,	laloumen	WE SPEAK,	G2980	11	V-PAI-1P		Greek	Virtually all manuscripts						
 1Th2:4	4	1Th2:4.12		οὐχ	ouch	NOT	G3756	12	PRT-N		Greek	Virtually all manuscripts						
 1Th2:4	4	1Th2:4.13		ὡς	hōs	AS	G5613	13	PRT		Greek	Virtually all manuscripts						
-1Th2:4	4	1Th2:4.14		ἀνθρώποις	anthrōpois	MEN	G0444	14	N-DPM		Greek	Virtually all manuscripts						
+1Th2:4	4	1Th2:4.14		ἀνθρώποις	anthrōpois	PEOPLE	G0444	14	N-DPM		Greek	Virtually all manuscripts						
 1Th2:4	4	1Th2:4.15		ἀρέσκοντες	areskontes	PLEASING	G0700	15	V-PAP-NPM		Greek	Virtually all manuscripts						
 1Th2:4	4	1Th2:4.16		ἀλλὰ	alla	BUT	G0235	16	CONJ		Greek	Virtually all manuscripts						
 1Th2:4	4	1Th2:4.17		τῷ	tō	<THE>	G3588	17	T-DSM		Greek	Common manuscripts, not early or outlier						
@@ -91,7 +91,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Th2:6	6	1Th2:6.01		οὔτε	oute	NOR	G3777	1	CONJ-N		Greek	Virtually all manuscripts						
 1Th2:6	6	1Th2:6.02		ζητοῦντες	zētountes	SEEKING	G2212	2	V-PAP-NPM		Greek	Virtually all manuscripts						
 1Th2:6	6	1Th2:6.03		ἐξ	ex	FROM	G1537	3	PREP		Greek	Virtually all manuscripts						
-1Th2:6	6	1Th2:6.04		ἀνθρώπων	anthrōpōn	MEN	G0444	4	N-GPM		Greek	Virtually all manuscripts						
+1Th2:6	6	1Th2:6.04		ἀνθρώπων	anthrōpōn	PEOPLE	G0444	4	N-GPM		Greek	Virtually all manuscripts						
 1Th2:6	6	1Th2:6.05		δόξαν	doxan	GLORY	G1391	5	N-ASF		Greek	Virtually all manuscripts						
 1Th2:6	6	1Th2:6.06		οὔτε	oute	NOR	G3777	6	CONJ-N		Greek	Virtually all manuscripts						
 1Th2:6	6	1Th2:6.07		ἀφ᾽	aph᾽	FROM	G0575	7	PREP		Greek	Virtually all manuscripts						
@@ -234,7 +234,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Th2:13	13	1Th2:13.18		ἐδέξασθε	edexasthe	YOU ACCEPTED	G1209	18	V-ADI-2P		Greek	Virtually all manuscripts						
 1Th2:13	13	1Th2:13.19		οὐ	ou	NOT	G3756	19	PRT-N		Greek	Virtually all manuscripts						
 1Th2:13	13	1Th2:13.20		λόγον	logon	[THE] WORD	G3056	20	N-ASM		Greek	Virtually all manuscripts						
-1Th2:13	13	1Th2:13.21		ἀνθρώπων	anthrōpōn	OF MEN	G0444	21	N-GPM		Greek	Virtually all manuscripts						
+1Th2:13	13	1Th2:13.21		ἀνθρώπων	anthrōpōn	OF PEOPLE	G0444	21	N-GPM		Greek	Virtually all manuscripts						
 1Th2:13	13	1Th2:13.22		ἀλλὰ	alla	BUT	G0235	22	CONJ		Greek	Virtually all manuscripts						
 1Th2:13	13	1Th2:13.23		καθώς	kathōs	EVEN AS	G2531	23	CONJ		Greek	Virtually all manuscripts						
 1Th2:13	13	1Th2:13.24		ἐστιν	estin	IT IS	G1510	24	V-PAI-3S		Greek	Virtually all manuscripts						
@@ -300,7 +300,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Th2:15	15	1Th2:15.17		ἀρεσκόντων	areskontōn	PLEASING	G0700	17	V-PAP-GPM		Greek	Virtually all manuscripts						
 1Th2:15	15	1Th2:15.18		καὶ	kai	AND	G2532	18	CONJ		Greek	Virtually all manuscripts						
 1Th2:15	15	1Th2:15.19		πᾶσιν	pasin	TO ALL	G3956	19	A-DPM		Greek	Virtually all manuscripts						
-1Th2:15	15	1Th2:15.20		ἀνθρώποις	anthrōpois	MEN	G0444	20	N-DPM		Greek	Virtually all manuscripts						
+1Th2:15	15	1Th2:15.20		ἀνθρώποις	anthrōpois	PEOPLE	G0444	20	N-DPM		Greek	Virtually all manuscripts						
 1Th2:15	15	1Th2:15.21		ἐναντίων,	enantiōn	OPPOSED,	G1727	21	A-GPM		Greek	Virtually all manuscripts						
 1Th2:16	16	1Th2:16.01		κωλυόντων	kōluontōn	THEY ARE HINDERING	G2967	1	V-PAP-GPM		Greek	Virtually all manuscripts						
 1Th2:16	16	1Th2:16.02		ἡμᾶς	hēmas	US	G3165	2	P-1AP		Greek	Virtually all manuscripts						

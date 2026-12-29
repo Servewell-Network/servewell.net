@@ -271,7 +271,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Co15:19	19	1Co15:19.10		μόνον,	monon	ONLY,	G3441	10	A-ASN		Greek	Virtually all manuscripts						
 1Co15:19	19	1Co15:19.11		ἐλεεινότεροι	eleeinoteroi	MORE TO BE PITIED	G1652	11	A-NPM-C		Greek	Virtually all manuscripts						
 1Co15:19	19	1Co15:19.12		πάντων	pantōn	THAN ALL	G3956	12	A-GPM		Greek	Virtually all manuscripts						
-1Co15:19	19	1Co15:19.13		ἀνθρώπων	anthrōpōn	MEN	G0444	13	N-GPM		Greek	Virtually all manuscripts						
+1Co15:19	19	1Co15:19.13		ἀνθρώπων	anthrōpōn	PEOPLE	G0444	13	N-GPM		Greek	Virtually all manuscripts						
 1Co15:19	19	1Co15:19.14		ἐσμέν.¶	esmen	WE ARE.	G1510	14	V-PAI-1P		Greek	Virtually all manuscripts						
 1Co15:20	20	1Co15:20.01		Νυνὶ	Nuni	NOW	G3570	1	ADV		Greek	Virtually all manuscripts						
 1Co15:20	20	1Co15:20.02		δὲ	de	HOWEVER	G1161	2	CONJ		Greek	Virtually all manuscripts						
@@ -286,12 +286,12 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Co15:21	21	1Co15:21.01		Ἐπειδὴ	Epeidē	SINCE	G1894	1	CONJ		Greek	Virtually all manuscripts						
 1Co15:21	21	1Co15:21.02		γὰρ	gar	FOR	G1063	2	CONJ		Greek	Virtually all manuscripts						
 1Co15:21	21	1Co15:21.03		δι᾽	di᾽	THROUGH	G1223	3	PREP		Greek	Virtually all manuscripts						
-1Co15:21	21	1Co15:21.04		ἀνθρώπου	anthrōpou	A MAN [CAME]	G0444	4	N-GSM		Greek	Virtually all manuscripts						
+1Co15:21	21	1Co15:21.04		ἀνθρώπου	anthrōpou	A PERSON [CAME]	G0444	4	N-GSM		Greek	Virtually all manuscripts						
 1Co15:21	21	1Co15:21.05		ὁ	ho	<THE>	G3588	5	T-NSM		Greek	Common manuscripts, not early or outlier						
 1Co15:21	21	1Co15:21.06		θάνατος	thanatos	DEATH	G2288	6	N-NSM		Greek	Virtually all manuscripts						
 1Co15:21	21	1Co15:21.07		καὶ	kai	ALSO	G2532	7	CONJ		Greek	Virtually all manuscripts						
 1Co15:21	21	1Co15:21.08		δι᾽	di᾽	THROUGH	G1223	8	PREP		Greek	Virtually all manuscripts						
-1Co15:21	21	1Co15:21.09		ἀνθρώπου	anthrōpou	A MAN	G0444	9	N-GSM		Greek	Virtually all manuscripts						
+1Co15:21	21	1Co15:21.09		ἀνθρώπου	anthrōpou	A PERSON	G0444	9	N-GSM		Greek	Virtually all manuscripts						
 1Co15:21	21	1Co15:21.10		ἀνάστασις	anastasis	RESURRECTION	G0386	10	N-NSF		Greek	Virtually all manuscripts						
 1Co15:21	21	1Co15:21.11		νεκρῶν.	nekrōn	OF [THE] DEAD.	G3498	11	A-GPM		Greek	Virtually all manuscripts						
 1Co15:22	22	1Co15:22.01		ὥσπερ	hōsper	FOR AS	G5618	1	CONJ		Greek	Virtually all manuscripts						
@@ -453,7 +453,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Co15:31	31	1Co15:31.16		ἡμῶν.	hēmōn	OF US.	G3165	16	P-1GP		Greek	Virtually all manuscripts						
 1Co15:32	32	1Co15:32.01		εἰ	ei	IF	G1487G	1	COND		Greek	Virtually all manuscripts						
 1Co15:32	32	1Co15:32.02		κατὰ	kata	ACCORDING TO	G2596	2	PREP		Greek	Virtually all manuscripts						
-1Co15:32	32	1Co15:32.03		ἄνθρωπον	anthrōpon	MAN	G0444	3	N-ASM		Greek	Virtually all manuscripts						
+1Co15:32	32	1Co15:32.03		ἄνθρωπον	anthrōpon	HUMANITY	G0444	3	N-ASM		Greek	Virtually all manuscripts						
 1Co15:32	32	1Co15:32.04		ἐθηριομάχησα	ethēriomachēsa	I FOUGHT WILD BEASTS	G2341	4	V-AAI-1S		Greek	Virtually all manuscripts						
 1Co15:32	32	1Co15:32.05		ἐν	en	IN	G1722	5	PREP		Greek	Virtually all manuscripts						
 1Co15:32	32	1Co15:32.06		Ἐφέσῳ,	Ephesō	EPHESUS,	G2181	6	N-DSF-L		Greek	Virtually all manuscripts						
@@ -556,7 +556,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Co15:39	39	1Co15:39.08		ἄλλη	allē	ONE	G0243	8	A-NSF		Greek	Virtually all manuscripts						
 1Co15:39	39	1Co15:39.09		μὲν	men	INDEED	G3303	9	PRT		Greek	Virtually all manuscripts						
 1Co15:39	39	1Co15:39.10		σὰρξ	sarx	FLESH	G4561	10	N-NSF		Greek	Common manuscripts, not early or outlier						
-1Co15:39	39	1Co15:39.11		ἀνθρώπων,	anthrōpōn	OF MEN,	G0444	11	N-GPM		Greek	Virtually all manuscripts						
+1Co15:39	39	1Co15:39.11		ἀνθρώπων,	anthrōpōn	OF PEOPLE,	G0444	11	N-GPM		Greek	Virtually all manuscripts						
 1Co15:39	39	1Co15:39.12		ἄλλη	allē	ANOTHER	G0243	12	A-NSF		Greek	Virtually all manuscripts						
 1Co15:39	39	1Co15:39.13		δὲ	de	HOWEVER	G1161	13	CONJ		Greek	Virtually all manuscripts						
 1Co15:39	39	1Co15:39.14		σὰρξ	sarx	FLESH	G4561	14	N-NSF		Greek	Virtually all manuscripts						
@@ -647,7 +647,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Co15:45	45	1Co15:45.04		ἐγένετο	egeneto	BECAME	G1096	4	V-2ADI-3S		Greek	Virtually all manuscripts						
 1Co15:45	45	1Co15:45.05		ὁ	ho	THE	G3588	5	T-NSM		Greek	Virtually all manuscripts						
 1Co15:45	45	1Co15:45.06		πρῶτος	prōtos	FIRST	G4413G	6	A-NSM		Greek	Virtually all manuscripts						
-1Co15:45	45	1Co15:45.07		ἄνθρωπος	anthrōpos	MAN	G0444	7	N-NSM		Greek	Virtually all manuscripts						
+1Co15:45	45	1Co15:45.07		ἄνθρωπος	anthrōpos	PERSON	G0444	7	N-NSM		Greek	Virtually all manuscripts						
 1Co15:45	45	1Co15:45.08		Ἀδὰμ	Adam	ADAM	G0076	8	N-NSM-P		Greek	Virtually all manuscripts						
 1Co15:45	45	1Co15:45.09		εἰς	eis	INTO	G1519	9	PREP		Greek	Virtually all manuscripts						
 1Co15:45	45	1Co15:45.10		ψυχὴν	psuchēn	A SOUL	G5590G	10	N-ASF		Greek	Virtually all manuscripts						
@@ -671,13 +671,13 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Co15:46	46	1Co15:46.11		πνευματικόν.¶	pneumatikon	SPIRITUAL.	G4152	11	A-NSN		Greek	Virtually all manuscripts						
 1Co15:47	47	1Co15:47.01		Ὁ	Ho	THE	G3588	1	T-NSM		Greek	Virtually all manuscripts						
 1Co15:47	47	1Co15:47.02		πρῶτος	prōtos	FIRST	G4413G	2	A-NSM		Greek	Virtually all manuscripts						
-1Co15:47	47	1Co15:47.03		ἄνθρωπος	anthrōpos	MAN	G0444	3	N-NSM		Greek	Virtually all manuscripts						
+1Co15:47	47	1Co15:47.03		ἄνθρωπος	anthrōpos	PERSON	G0444	3	N-NSM		Greek	Virtually all manuscripts						
 1Co15:47	47	1Co15:47.04		ἐκ	ek	[WAS] FROM	G1537	4	PREP		Greek	Virtually all manuscripts						
 1Co15:47	47	1Co15:47.05		γῆς	gēs	[THE] EARTH	G1093G	5	N-GSF		Greek	Virtually all manuscripts						
 1Co15:47	47	1Co15:47.06		χοϊκός,	choikos	MADE OF DUST,	G5517	6	A-NSM		Greek	Virtually all manuscripts						
 1Co15:47	47	1Co15:47.07		ὁ	ho	THE	G3588	7	T-NSM		Greek	Virtually all manuscripts						
 1Co15:47	47	1Co15:47.08		δεύτερος	deuteros	SECOND	G1208	8	A-NSM		Greek	Virtually all manuscripts						
-1Co15:47	47	1Co15:47.09		ἄνθρωπος	anthrōpos	MAN	G0444	9	N-NSM		Greek	Virtually all manuscripts						
+1Co15:47	47	1Co15:47.09		ἄνθρωπος	anthrōpos	PERSON	G0444	9	N-NSM		Greek	Virtually all manuscripts						
 1Co15:47	47	1Co15:47.10		ὁ	ho	[IS] THE	G3588	10	T-NSM		Greek	Common manuscripts, not early or outlier						
 1Co15:47	47	1Co15:47.11		κύριος	kurios	LORD	G2962G	11	N-NSM-T		Greek	Common manuscripts, not early or outlier						
 1Co15:47	47	1Co15:47.12		ἐξ	ex	FROM	G1537	12	PREP		Greek	Virtually all manuscripts						

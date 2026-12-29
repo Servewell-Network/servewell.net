@@ -5,7 +5,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Co7:1	1	1Co7:1.04		ἐγράψατε	egrapsate	YOU WROTE	G1125	4	V-2AAI-2P		Greek	Virtually all manuscripts						
 1Co7:1	1	1Co7:1.05		μοι,	moi	TO ME	G3165	5	P-1DS		Greek	Common and outlier manuscripts, not early						
 1Co7:1	1	1Co7:1.06		καλὸν	kalon	[IT IS] GOOD	G2570G	6	A-NSN		Greek	Virtually all manuscripts						
-1Co7:1	1	1Co7:1.07		ἀνθρώπῳ	anthrōpō	FOR A MAN	G0444	7	N-DSM		Greek	Virtually all manuscripts						
+1Co7:1	1	1Co7:1.07		ἀνθρώπῳ	anthrōpō	FOR A PERSON	G0444	7	N-DSM		Greek	Virtually all manuscripts						
 1Co7:1	1	1Co7:1.08		γυναικὸς	gunaikos	A WOMAN	G1135G	8	N-GSF		Greek	Virtually all manuscripts						
 1Co7:1	1	1Co7:1.09		μὴ	mē	NOT	G3361	9	PRT-N		Greek	Virtually all manuscripts						
 1Co7:1	1	1Co7:1.10		ἅπτεσθαι·	haptesthai	TO TOUCH;	G0681	10	V-PMN		Greek	Virtually all manuscripts						
@@ -106,7 +106,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Co7:7	7	1Co7:7.01		θέλω	thelō	I WISH	G2309	1	V-PAI-1S		Greek	Virtually all manuscripts						
 1Co7:7	7	1Co7:7.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Early manuscripts, not common or outlier						
 1Co7:7	7	1Co7:7.03		πάντας	pantas	ALL	G3956	3	A-APM		Greek	Virtually all manuscripts						
-1Co7:7	7	1Co7:7.04		ἀνθρώπους	anthrōpous	MEN	G0444	4	N-APM		Greek	Virtually all manuscripts						
+1Co7:7	7	1Co7:7.04		ἀνθρώπους	anthrōpous	PEOPLE	G0444	4	N-APM		Greek	Virtually all manuscripts						
 1Co7:7	7	1Co7:7.05		εἶναι	einai	TO BE	G1511	5	V-PAN		Greek	Virtually all manuscripts						
 1Co7:7	7	1Co7:7.06		ὡς	hōs	LIKE	G5613	6	PRT		Greek	Virtually all manuscripts						
 1Co7:7	7	1Co7:7.07		καὶ	kai	EVEN	G2532	7	CONJ		Greek	Virtually all manuscripts						
@@ -375,7 +375,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Co7:23	23	1Co7:23.03		μὴ	mē	NOT	G3361	3	PRT-N		Greek	Virtually all manuscripts						
 1Co7:23	23	1Co7:23.04		γίνεσθε	ginesthe	DO BECOME	G1096	4	V-PNM-2P		Greek	Virtually all manuscripts						
 1Co7:23	23	1Co7:23.05		δοῦλοι	douloi	SLAVES	G1401	5	N-NPM		Greek	Virtually all manuscripts						
-1Co7:23	23	1Co7:23.06		ἀνθρώπων.	anthrōpōn	OF MEN.	G0444	6	N-GPM		Greek	Virtually all manuscripts						
+1Co7:23	23	1Co7:23.06		ἀνθρώπων.	anthrōpōn	OF PEOPLE.	G0444	6	N-GPM		Greek	Virtually all manuscripts						
 1Co7:24	24	1Co7:24.01		ἕκαστος	hekastos	EACH	G1538	1	A-NSM		Greek	Virtually all manuscripts						
 1Co7:24	24	1Co7:24.02		ἐν	en	WHEREIN	G1722	2	PREP		Greek	Virtually all manuscripts						
 1Co7:24	24	1Co7:24.03		ᾧ	hō	THAT	G3739	3	R-DSN		Greek	Virtually all manuscripts						
@@ -415,7 +415,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Co7:26	26	1Co7:26.09		ἀνάγκην,	anagkēn	NECESSITY,	G0318	9	N-ASF		Greek	Virtually all manuscripts						
 1Co7:26	26	1Co7:26.10		ὅτι	hoti	THAT	G3754G	10	CONJ		Greek	Virtually all manuscripts						
 1Co7:26	26	1Co7:26.11		καλὸν	kalon	[IT IS] GOOD	G2570G	11	A-NSN		Greek	Virtually all manuscripts						
-1Co7:26	26	1Co7:26.12		ἀνθρώπῳ	anthrōpō	FOR A MAN	G0444	12	N-DSM		Greek	Virtually all manuscripts						
+1Co7:26	26	1Co7:26.12		ἀνθρώπῳ	anthrōpō	FOR A PERSON	G0444	12	N-DSM		Greek	Virtually all manuscripts						
 1Co7:26	26	1Co7:26.13		τὸ	to	<THE>	G3588	13	T-NSN		Greek	Virtually all manuscripts						
 1Co7:26	26	1Co7:26.14		οὕτως	houtōs	IN THE SAME MANNER	G3779	14	ADV		Greek	Virtually all manuscripts						
 1Co7:26	26	1Co7:26.15		εἶναι.	einai	TO REMAIN.	G1511	15	V-PAN		Greek	Virtually all manuscripts						

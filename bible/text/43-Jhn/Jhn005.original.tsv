@@ -73,7 +73,7 @@ Jhn5:4	4	Jhn5:4.27		νοσήματι.¶	nosēmati	DISEASE.	G3553	27	N-DSN			Com
 Jhn5:5	5	Jhn5:5.01		Ἦν	Ēn	THERE WAS	G1510	1	V-IAI-3S		Greek	Virtually all manuscripts						
 Jhn5:5	5	Jhn5:5.02		δέ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
 Jhn5:5	5	Jhn5:5.03		τις	tis	A CERTAIN	G5100	3	X-NSM		Greek	Virtually all manuscripts						
-Jhn5:5	5	Jhn5:5.04		ἄνθρωπος	anthrōpos	MAN	G0444	4	N-NSM		Greek	Virtually all manuscripts						
+Jhn5:5	5	Jhn5:5.04		ἄνθρωπος	anthrōpos	PERSON	G0444	4	N-NSM		Greek	Virtually all manuscripts						
 Jhn5:5	5	Jhn5:5.05		ἐκεῖ	ekei	THERE	G1563	5	ADV		Greek	Virtually all manuscripts						
 Jhn5:5	5	Jhn5:5.06		τριάκοντα	triakonta	THIRTY	G5144	6	A-NUI		Greek	Virtually all manuscripts						
 Jhn5:5	5	Jhn5:5.07		καὶ	kai	AND	G2532	7	CONJ		Greek	Early and outlier manuscripts, not common						
@@ -106,7 +106,7 @@ Jhn5:7	7	Jhn5:7.02		αὐτῷ	autō	HIM	G0846	2	P-DSM		Greek	Virtually all manu
 Jhn5:7	7	Jhn5:7.03		ὁ	ho	THE [ONE]	G3588	3	T-NSM		Greek	Virtually all manuscripts						
 Jhn5:7	7	Jhn5:7.04		ἀσθενῶν·	asthenōn	AILING;	G0770H	4	V-PAP-NSM		Greek	Virtually all manuscripts						
 Jhn5:7	7	Jhn5:7.05		κύριε,	kurie	SIR,	G2962H	5	N-VSM		Greek	Virtually all manuscripts				1_God		
-Jhn5:7	7	Jhn5:7.06		ἄνθρωπον	anthrōpon	A MAN	G0444	6	N-ASM		Greek	Virtually all manuscripts						
+Jhn5:7	7	Jhn5:7.06		ἄνθρωπον	anthrōpon	A PERSON	G0444	6	N-ASM		Greek	Virtually all manuscripts						
 Jhn5:7	7	Jhn5:7.07		οὐκ	ouk	NOT	G3756	7	PRT-N		Greek	Virtually all manuscripts						
 Jhn5:7	7	Jhn5:7.08		ἔχω	echō	I HAVE	G2192	8	V-PAI-1S		Greek	Virtually all manuscripts						
 Jhn5:7	7	Jhn5:7.09		ἵνα	ina	THAT	G2443	9	CONJ		Greek	Virtually all manuscripts						
@@ -144,7 +144,7 @@ Jhn5:9	9	Jhn5:9.02		εὐθέως	eutheōs	IMMEDIATELY	G2112	2	ADV		Greek	Virtu
 Jhn5:9	9	Jhn5:9.03		ἐγένετο	egeneto	BECAME	G1096	3	V-2ADI-3S		Greek	Virtually all manuscripts						
 Jhn5:9	9	Jhn5:9.04		ὑγιὴς	hugiēs	WELL	G5199	4	A-NSM		Greek	Virtually all manuscripts						
 Jhn5:9	9	Jhn5:9.05		ὁ	ho	THE	G3588	5	T-NSM		Greek	Virtually all manuscripts						
-Jhn5:9	9	Jhn5:9.06		ἄνθρωπος	anthrōpos	MAN	G0444	6	N-NSM		Greek	Virtually all manuscripts						
+Jhn5:9	9	Jhn5:9.06		ἄνθρωπος	anthrōpos	PERSON	G0444	6	N-NSM		Greek	Virtually all manuscripts						
 Jhn5:9	9	Jhn5:9.07		καὶ	kai	AND	G2532	7	CONJ		Greek	Virtually all manuscripts						
 Jhn5:9	9	Jhn5:9.08		ἦρεν	ēren	HE TOOK UP	G0142	8	V-AAI-3S		Greek	Virtually all manuscripts						
 Jhn5:9	9	Jhn5:9.09		τὸν	ton	THE	G3588	9	T-ASM		Greek	Virtually all manuscripts						
@@ -198,7 +198,7 @@ Jhn5:12	12	Jhn5:12.03		αὐτόν·	auton	HIM;	G0846	3	P-ASM		Greek	Virtually 
 Jhn5:12	12	Jhn5:12.04		τίς	tis	WHO	G5101	4	I-NSM		Greek	Virtually all manuscripts						
 Jhn5:12	12	Jhn5:12.05		ἐστιν	estin	IS	G1510	5	V-PAI-3S		Greek	Virtually all manuscripts						
 Jhn5:12	12	Jhn5:12.06		ὁ	ho	THE	G3588	6	T-NSM		Greek	Virtually all manuscripts						
-Jhn5:12	12	Jhn5:12.07		ἄνθρωπος	anthrōpos	MAN	G0444	7	N-NSM		Greek	Virtually all manuscripts						
+Jhn5:12	12	Jhn5:12.07		ἄνθρωπος	anthrōpos	PERSON	G0444	7	N-NSM		Greek	Virtually all manuscripts						
 Jhn5:12	12	Jhn5:12.08		ὁ	ho	<THE>	G3588	8	T-NSM		Greek	Virtually all manuscripts						
 Jhn5:12	12	Jhn5:12.09		εἰπών	eipōn	HAVING SAID	G2036	9	V-2AAP-NSM		Greek	Virtually all manuscripts						
 Jhn5:12	12	Jhn5:12.10		σοι·	soi	TO YOU;	G4771	10	P-2DS		Greek	Virtually all manuscripts						
@@ -249,7 +249,7 @@ Jhn5:14	14	Jhn5:14.22		τι	ti	SOMETHING	G5100	22	X-NSN		Greek	Virtually all man
 Jhn5:14	14	Jhn5:14.23		γένηται.	genētai	MAY HAPPEN.	G1096	23	V-2ADS-3S		Greek	Virtually all manuscripts						
 Jhn5:15	15	Jhn5:15.01		ἀπῆλθεν	apēlthen	WENT AWAY	G0565	1	V-2AAI-3S		Greek	Virtually all manuscripts						
 Jhn5:15	15	Jhn5:15.02		ὁ	ho	THE	G3588	2	T-NSM		Greek	Virtually all manuscripts						
-Jhn5:15	15	Jhn5:15.03		ἄνθρωπος	anthrōpos	MAN	G0444	3	N-NSM		Greek	Virtually all manuscripts						
+Jhn5:15	15	Jhn5:15.03		ἄνθρωπος	anthrōpos	PERSON	G0444	3	N-NSM		Greek	Virtually all manuscripts						
 Jhn5:15	15	Jhn5:15.04		καὶ	kai	AND	G2532	4	CONJ		Greek	Virtually all manuscripts						
 Jhn5:15	15	Jhn5:15.05		ἀνήγγειλεν	anēngeilen	TOLD	G0312	5	V-AAI-3S		Greek	Early and common manuscripts, not outlier						
 Jhn5:15	15	Jhn5:15.06		τοῖς	tois	TO THE	G3588	6	T-DPM		Greek	Virtually all manuscripts						
@@ -508,7 +508,7 @@ Jhn5:27	27	Jhn5:27.06		κρίσιν	krisin	JUDGMENT	G2920	6	N-ASF		Greek	Virtua
 Jhn5:27	27	Jhn5:27.07		ποιεῖν,	poiein	TO CARRY OUT,	G4160G	7	V-PAN		Greek	Virtually all manuscripts						
 Jhn5:27	27	Jhn5:27.08		ὅτι	hoti	BECAUSE	G3754H	8	CONJ		Greek	Virtually all manuscripts						
 Jhn5:27	27	Jhn5:27.09		υἱὸς	huios	SON	G5207	9	N-NSM-T		Greek	Virtually all manuscripts						
-Jhn5:27	27	Jhn5:27.10		ἀνθρώπου	anthrōpou	OF MAN	G0444	10	N-GSM-T		Greek	Virtually all manuscripts						
+Jhn5:27	27	Jhn5:27.10		ἀνθρώπου	anthrōpou	OF HUMANITY	G0444	10	N-GSM-T		Greek	Virtually all manuscripts						
 Jhn5:27	27	Jhn5:27.11		ἐστίν.¶	estin	HE IS.	G1510	11	V-PAI-3S		Greek	Virtually all manuscripts						
 Jhn5:28	28	Jhn5:28.01		Μὴ	Mē	NOT	G3361	1	PRT-N		Greek	Virtually all manuscripts						
 Jhn5:28	28	Jhn5:28.02		θαυμάζετε	thaumazete	DO MARVEL	G2296	2	V-PAM-2P		Greek	Virtually all manuscripts						
@@ -615,7 +615,7 @@ Jhn5:34	34	Jhn5:34.01		ἐγὼ	egō	I MYSELF	G1473	1	P-1NS		Greek	Virtually all
 Jhn5:34	34	Jhn5:34.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
 Jhn5:34	34	Jhn5:34.03		οὐ	ou	NOT	G3756	3	PRT-N		Greek	Virtually all manuscripts						
 Jhn5:34	34	Jhn5:34.04		παρὰ	para	FROM	G3844	4	PREP		Greek	Virtually all manuscripts						
-Jhn5:34	34	Jhn5:34.05		ἀνθρώπου	anthrōpou	MAN	G0444	5	N-GSM		Greek	Virtually all manuscripts						
+Jhn5:34	34	Jhn5:34.05		ἀνθρώπου	anthrōpou	HUMANITY	G0444	5	N-GSM		Greek	Virtually all manuscripts						
 Jhn5:34	34	Jhn5:34.06		τὴν	tēn	THE	G3588	6	T-ASF		Greek	Virtually all manuscripts						
 Jhn5:34	34	Jhn5:34.07		μαρτυρίαν	marturian	TESTIMONY	G3141	7	N-ASF		Greek	Virtually all manuscripts						
 Jhn5:34	34	Jhn5:34.08		λαμβάνω	lambanō	RECEIVE	G2983	8	V-PAI-1S		Greek	Virtually all manuscripts						
@@ -740,7 +740,7 @@ Jhn5:40	40	Jhn5:40.08		ζωὴν	zōēn	LIFE	G2222	8	N-ASF		Greek	Virtually all 
 Jhn5:40	40	Jhn5:40.09		ἔχητε.	echēte	YOU MAY HAVE.	G2192	9	V-PAS-2P		Greek	Virtually all manuscripts						
 Jhn5:41	41	Jhn5:41.01		δόξαν	doxan	GLORY	G1391	1	N-ASF		Greek	Virtually all manuscripts						
 Jhn5:41	41	Jhn5:41.02		παρὰ	para	FROM	G3844	2	PREP		Greek	Virtually all manuscripts						
-Jhn5:41	41	Jhn5:41.03		ἀνθρώπων	anthrōpōn	MEN	G0444	3	N-GPM		Greek	Virtually all manuscripts						
+Jhn5:41	41	Jhn5:41.03		ἀνθρώπων	anthrōpōn	PEOPLE	G0444	3	N-GPM		Greek	Virtually all manuscripts						
 Jhn5:41	41	Jhn5:41.04		οὐ	ou	NOT	G3756	4	PRT-N		Greek	Virtually all manuscripts						
 Jhn5:41	41	Jhn5:41.05		λαμβάνω·	lambanō	I TAKE;	G2983	5	V-PAI-1S		Greek	Virtually all manuscripts						
 Jhn5:42	42	Jhn5:42.01		ἀλλ᾽	all᾽	BUT	G0235	1	CONJ		Greek	Virtually all manuscripts						

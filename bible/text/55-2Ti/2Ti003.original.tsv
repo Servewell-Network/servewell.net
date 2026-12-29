@@ -12,7 +12,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 2Ti3:2	2	2Ti3:2.01		ἔσονται	esontai	WILL BE	G1510	1	V-FDI-3P		Greek	Virtually all manuscripts						
 2Ti3:2	2	2Ti3:2.02		γὰρ	gar	FOR	G1063	2	CONJ		Greek	Virtually all manuscripts						
 2Ti3:2	2	2Ti3:2.03		οἱ	hoi	<THE>	G3588	3	T-NPM		Greek	Virtually all manuscripts						
-2Ti3:2	2	2Ti3:2.04		ἄνθρωποι	anthrōpoi	MEN	G0444	4	N-NPM		Greek	Virtually all manuscripts						
+2Ti3:2	2	2Ti3:2.04		ἄνθρωποι	anthrōpoi	PEOPLE	G0444	4	N-NPM		Greek	Virtually all manuscripts						
 2Ti3:2	2	2Ti3:2.05		φίλαυτοι,	philautoi	LOVERS OF SELF,	G5367	5	A-NPM		Greek	Virtually all manuscripts						
 2Ti3:2	2	2Ti3:2.06		φιλάργυροι,	philarguroi	LOVERS OF MONEY,	G5366	6	A-NPM		Greek	Virtually all manuscripts						
 2Ti3:2	2	2Ti3:2.07		ἀλαζόνες,	alazones	BOASTFUL,	G0213	7	N-NPM		Greek	Virtually all manuscripts						
@@ -87,7 +87,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 2Ti3:8	8	2Ti3:8.12		ἀνθίστανται	anthistantai	OPPOSE	G0436	12	V-PMI-3P		Greek	Virtually all manuscripts						
 2Ti3:8	8	2Ti3:8.13		τῇ	tē	TO THE	G3588	13	T-DSF		Greek	Virtually all manuscripts						
 2Ti3:8	8	2Ti3:8.14		ἀληθείᾳ,	alētheia	TRUTH,	G0225	14	N-DSF		Greek	Virtually all manuscripts						
-2Ti3:8	8	2Ti3:8.15		ἄνθρωποι	anthrōpoi	MEN	G0444	15	N-NPM		Greek	Virtually all manuscripts						
+2Ti3:8	8	2Ti3:8.15		ἄνθρωποι	anthrōpoi	PEOPLE	G0444	15	N-NPM		Greek	Virtually all manuscripts						
 2Ti3:8	8	2Ti3:8.16		κατεφθαρμένοι	katephtharmenoi	DEPRAVED	G2704	16	V-RPP-NPM		Greek	Virtually all manuscripts						
 2Ti3:8	8	2Ti3:8.17		τὸν	ton	<THE>	G3588	17	T-ASM		Greek	Virtually all manuscripts						
 2Ti3:8	8	2Ti3:8.18		νοῦν,	noun	IN MIND,	G3563	18	N-ASM		Greek	Virtually all manuscripts						
@@ -166,7 +166,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 2Ti3:12	12	2Ti3:12.11		διωχθήσονται.	diōchthēsontai	WILL BE PERSECUTED.	G1377	11	V-FPI-3P		Greek	Virtually all manuscripts						
 2Ti3:13	13	2Ti3:13.01		πονηροὶ	ponēroi	EVIL	G4190	1	A-NPM		Greek	Virtually all manuscripts						
 2Ti3:13	13	2Ti3:13.02		δὲ	de	HOWEVER	G1161	2	CONJ		Greek	Virtually all manuscripts						
-2Ti3:13	13	2Ti3:13.03		ἄνθρωποι	anthrōpoi	MEN	G0444	3	N-NPM		Greek	Virtually all manuscripts						
+2Ti3:13	13	2Ti3:13.03		ἄνθρωποι	anthrōpoi	PEOPLE	G0444	3	N-NPM		Greek	Virtually all manuscripts						
 2Ti3:13	13	2Ti3:13.04		καὶ	kai	AND	G2532	4	CONJ		Greek	Virtually all manuscripts						
 2Ti3:13	13	2Ti3:13.05		γόητες	goētes	IMPOSTERS	G1114	5	N-NPM		Greek	Virtually all manuscripts						
 2Ti3:13	13	2Ti3:13.06		προκόψουσιν	prokopsousin	WILL ADVANCE	G4298	6	V-FAI-3P		Greek	Virtually all manuscripts						
@@ -230,7 +230,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 2Ti3:17	17	2Ti3:17.04		ὁ	ho	THE	G3588	4	T-NSM			Virtually all manuscripts						
 2Ti3:17	17	2Ti3:17.05		τοῦ	tou	<THE>	G3588	5	T-GSM			Virtually all manuscripts						
 2Ti3:17	17	2Ti3:17.06		θεοῦ	theou	OF GOD	G2316	6	N-GSM-T			Virtually all manuscripts						
-2Ti3:17	17	2Ti3:17.07		ἄνθρωπος,	anthrōpos	MAN,	G0444	7	N-NSM			Virtually all manuscripts						
+2Ti3:17	17	2Ti3:17.07		ἄνθρωπος,	anthrōpos	PERSON,	G0444	7	N-NSM			Virtually all manuscripts						
 2Ti3:17	17	2Ti3:17.08		πρὸς	pros	TOWARD	G4314	8	PREP			Virtually all manuscripts						
 2Ti3:17	17	2Ti3:17.09		πᾶν	pan	EVERY	G3956	9	A-ASN			Virtually all manuscripts						
 2Ti3:17	17	2Ti3:17.10		ἔργον	ergon	WORK	G2041	10	N-ASN			Virtually all manuscripts						

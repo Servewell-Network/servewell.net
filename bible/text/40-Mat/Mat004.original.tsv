@@ -51,7 +51,7 @@ Mat4:4	4	Mat4:4.08		ἄρτῳ	artō	BREAD	G0740	8	N-DSM		Greek	Virtually all ma
 Mat4:4	4	Mat4:4.09		μόνῳ	monō	ALONE	G3441	9	A-DSM		Greek	Virtually all manuscripts						
 Mat4:4	4	Mat4:4.10		ζήσεται	zēsetai	WILL LIVE	G2198	10	V-FDI-3S		Greek	Virtually all manuscripts						
 Mat4:4	4	Mat4:4.11		ὁ	ho	THE	G3588	11	T-NSM		Greek	Early and outlier manuscripts, not common						
-Mat4:4	4	Mat4:4.12		ἄνθρωπος,	anthrōpos	MAN,	G0444	12	N-NSM		Greek	Virtually all manuscripts						
+Mat4:4	4	Mat4:4.12		ἄνθρωπος,	anthrōpos	PERSON,	G0444	12	N-NSM		Greek	Virtually all manuscripts						
 Mat4:4	4	Mat4:4.13		ἀλλ᾽	all᾽	BUT	G0235	13	CONJ		Greek	Virtually all manuscripts						
 Mat4:4	4	Mat4:4.14		ἐπὶ	epi	BY	G1909	14	PREP		Greek	Early and common manuscripts, not outlier						
 Mat4:4	4	Mat4:4.15		παντὶ	panti	EVERY	G3956	15	A-DSN		Greek	Virtually all manuscripts						
@@ -307,7 +307,7 @@ Mat4:19	19	Mat4:19.07		καὶ	kai	AND	G2532	7	CONJ		Greek	Virtually all manuscr
 Mat4:19	19	Mat4:19.08		ποιήσω	poiēsō	I WILL MAKE	G4160G	8	V-FAI-1S		Greek	Virtually all manuscripts				\-		
 Mat4:19	19	Mat4:19.09		ὑμᾶς	humas	YOU	G4771	9	P-2AP		Greek	Virtually all manuscripts						
 Mat4:19	19	Mat4:19.10		ἁλιεῖς	halieis	FISHERS	G0231	10	N-APM		Greek	Virtually all manuscripts						
-Mat4:19	19	Mat4:19.11		ἀνθρώπων.	anthrōpōn	OF MEN.	G0444	11	N-GPM		Greek	Virtually all manuscripts						
+Mat4:19	19	Mat4:19.11		ἀνθρώπων.	anthrōpōn	OF PEOPLE.	G0444	11	N-GPM		Greek	Virtually all manuscripts						
 Mat4:20	20	Mat4:20.01		οἱ	hoi	<THE>	G3588	1	T-NPM		Greek	Virtually all manuscripts						
 Mat4:20	20	Mat4:20.02		δὲ	de	AND	G1161	2	CONJ		Greek	Virtually all manuscripts						
 Mat4:20	20	Mat4:20.03		εὐθέως	eutheōs	IMMEDIATELY	G2112	3	ADV		Greek	Virtually all manuscripts						

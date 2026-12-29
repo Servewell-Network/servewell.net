@@ -2,7 +2,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 Jhn9:1	1	Jhn9:1.01		Καὶ	Kai	AND	G2532	1	CONJ		Greek	Virtually all manuscripts						
 Jhn9:1	1	Jhn9:1.02		παράγων	paragōn	PASSING BY	G3855	2	V-PAP-NSM		Greek	Virtually all manuscripts						
 Jhn9:1	1	Jhn9:1.03		εἶδεν	eiden	HE SAW	G1492H	3	V-2AAI-3S		Greek	Virtually all manuscripts						
-Jhn9:1	1	Jhn9:1.04		ἄνθρωπον	anthrōpon	A MAN	G0444	4	N-ASM		Greek	Virtually all manuscripts						
+Jhn9:1	1	Jhn9:1.04		ἄνθρωπον	anthrōpon	A PERSON	G0444	4	N-ASM		Greek	Virtually all manuscripts						
 Jhn9:1	1	Jhn9:1.05		τυφλὸν	tuphlon	BLIND	G5185	5	A-ASM		Greek	Virtually all manuscripts						
 Jhn9:1	1	Jhn9:1.06		ἐκ	ek	FROM	G1537	6	PREP		Greek	Virtually all manuscripts						
 Jhn9:1	1	Jhn9:1.07		γενετῆς.	genetēs	BIRTH.	G1079	7	N-GSF		Greek	Virtually all manuscripts						
@@ -161,7 +161,7 @@ Jhn9:11	11	Jhn9:11.02		ἐκεῖνος	ekeinos	HE	G1565	2	D-NSM		Greek	Virtuall
 Jhn9:11	11	Jhn9:11.03		καὶ	kai	AND	G2532	3	CONJ		Greek	Common manuscripts, not early or outlier						
 Jhn9:11	11	Jhn9:11.04		εἶπεν·	eipen	SAID:	G2036	4	V-2AAI-3S		Greek	Common manuscripts, not early or outlier						
 Jhn9:11	11	Jhn9:11.05		ὁ	ho	THE	G3588	5	T-NSM		Greek	Early and outlier manuscripts, not common						
-Jhn9:11	11	Jhn9:11.06		ἄνθρωπος	anthrōpos	MAN	G0444	6	N-NSM		Greek	Virtually all manuscripts						
+Jhn9:11	11	Jhn9:11.06		ἄνθρωπος	anthrōpos	PERSON	G0444	6	N-NSM		Greek	Virtually all manuscripts						
 Jhn9:11	11	Jhn9:11.07		ὁ	ho	WHO	G3588	7	T-NSM		Greek	Early and outlier manuscripts, not common						
 Jhn9:11	11	Jhn9:11.08		λεγόμενος	legomenos	IS BEING NAMED	G3004H	8	V-PPP-NSM		Greek	Virtually all manuscripts						
 Jhn9:11	11	Jhn9:11.09		Ἰησοῦς	Iēsous	JESUS	G2424G	9	N-NSM-P		Greek	Virtually all manuscripts						
@@ -259,7 +259,7 @@ Jhn9:16	16	Jhn9:16.10		παρὰ	para	FROM	G3844	10	PREP		Greek	Virtually all ma
 Jhn9:16	16	Jhn9:16.11		τοῦ	tou	<THE>	G3588	11	T-GSM		Greek	Common manuscripts, not early or outlier						
 Jhn9:16	16	Jhn9:16.12		θεοῦ	theou	GOD	G2316	12	N-GSM-T		Greek	Virtually all manuscripts						
 Jhn9:16	16	Jhn9:16.13		ὁ	ho	THE	G3588	13	T-NSM		Greek	Virtually all manuscripts						
-Jhn9:16	16	Jhn9:16.14		ἄνθρωπος,	anthrōpos	MAN	G0444	14	N-NSM		Greek	Virtually all manuscripts						
+Jhn9:16	16	Jhn9:16.14		ἄνθρωπος,	anthrōpos	PERSON	G0444	14	N-NSM		Greek	Virtually all manuscripts						
 Jhn9:16	16	Jhn9:16.15		ὅτι	hoti	FOR	G3754H	15	CONJ		Greek	Virtually all manuscripts						
 Jhn9:16	16	Jhn9:16.16		τὸ	to	THE	G3588	16	T-ASN		Greek	Virtually all manuscripts						
 Jhn9:16	16	Jhn9:16.17		σάββατον	sabbaton	SABBATH	G4521	17	N-ASN		Greek	Virtually all manuscripts						
@@ -270,7 +270,7 @@ Jhn9:16	16	Jhn9:16.21		δὲ	de	HOWEVER	G1161	21	CONJ		Greek	Early and outlier m
 Jhn9:16	16	Jhn9:16.22		ἔλεγον·	elegon	WERE SAYING;	G3004G	22	V-IAI-3P		Greek	Virtually all manuscripts						
 Jhn9:16	16	Jhn9:16.23		πῶς	pōs	HOW	G4459	23	PRT-I		Greek	Virtually all manuscripts						
 Jhn9:16	16	Jhn9:16.24		δύναται	dunatai	IS ABLE	G1410	24	V-PNI-3S		Greek	Virtually all manuscripts						
-Jhn9:16	16	Jhn9:16.25		ἄνθρωπος	anthrōpos	A MAN	G0444	25	N-NSM		Greek	Virtually all manuscripts						
+Jhn9:16	16	Jhn9:16.25		ἄνθρωπος	anthrōpos	A PERSON	G0444	25	N-NSM		Greek	Virtually all manuscripts						
 Jhn9:16	16	Jhn9:16.26		ἁμαρτωλὸς	hamartōlos	SINFUL	G0268	26	A-NSM		Greek	Virtually all manuscripts						
 Jhn9:16	16	Jhn9:16.27		τοιαῦτα	toiauta	SUCH	G5108	27	D-APN		Greek	Virtually all manuscripts						
 Jhn9:16	16	Jhn9:16.28		σημεῖα	sēmeia	SIGNS	G4592	28	N-APN		Greek	Virtually all manuscripts						
@@ -419,7 +419,7 @@ Jhn9:23	23	Jhn9:23.11		ἐπερωτήσατε.¶	eperōtēsate	DO QUESTION.	G1
 Jhn9:24	24	Jhn9:24.01		Ἐφώνησαν	Ephōnēsan	THEY CALLED	G5455	1	V-AAI-3P		Greek	Virtually all manuscripts						
 Jhn9:24	24	Jhn9:24.02		οὖν	oun	THEREFORE	G3767	2	CONJ		Greek	Virtually all manuscripts						
 Jhn9:24	24	Jhn9:24.03		τὸν	ton	THE	G3588	3	T-ASM		Greek	Virtually all manuscripts						
-Jhn9:24	24	Jhn9:24.04		ἄνθρωπον	anthrōpon	MAN	G0444	4	N-ASM		Greek	Virtually all manuscripts						
+Jhn9:24	24	Jhn9:24.04		ἄνθρωπον	anthrōpon	PERSON	G0444	4	N-ASM		Greek	Virtually all manuscripts						
 Jhn9:24	24	Jhn9:24.05		ἐκ	ek	OUT	G1537	5	PREP		Greek	Virtually all manuscripts						
 Jhn9:24	24	Jhn9:24.06		δευτέρου,	deuterou	A SECOND TIME	G1208	6	A-GSN		Greek	Virtually all manuscripts						
 Jhn9:24	24	Jhn9:24.07		ὃς	hos	WHO	G3739	7	R-NSM		Greek	Virtually all manuscripts						
@@ -437,7 +437,7 @@ Jhn9:24	24	Jhn9:24.18		οἴδαμεν	oidamen	KNOW	G6063	18	V-RAI-1P		Greek	Vir
 Jhn9:24	24	Jhn9:24.19		ὅτι	hoti	THAT	G3754G	19	CONJ		Greek	Virtually all manuscripts						
 Jhn9:24	24	Jhn9:24.20		οὗτος	houtos	THIS	G3778	20	D-NSM		Greek	Virtually all manuscripts						
 Jhn9:24	24	Jhn9:24.21		ὁ	ho	<THE>	G3588	21	T-NSM		Greek	Virtually all manuscripts						
-Jhn9:24	24	Jhn9:24.22		ἄνθρωπος	anthrōpos	MAN	G0444	22	N-NSM		Greek	Virtually all manuscripts						
+Jhn9:24	24	Jhn9:24.22		ἄνθρωπος	anthrōpos	PERSON	G0444	22	N-NSM		Greek	Virtually all manuscripts						
 Jhn9:24	24	Jhn9:24.23		ἁμαρτωλός	hamartōlos	A SINNER	G0268	23	A-NSM		Greek	Virtually all manuscripts						
 Jhn9:24	24	Jhn9:24.24		ἐστιν.¶	estin	IS.	G1510	24	V-PAI-3S		Greek	Virtually all manuscripts						
 Jhn9:25	25	Jhn9:25.01		Ἀπεκρίθη	Apekrithē	ANSWERED	G0611	1	V-ADI-3S		Greek	Virtually all manuscripts						
@@ -521,7 +521,7 @@ Jhn9:29	29	Jhn9:29.12		πόθεν	pothen	FROM WHERE	G4159	12	ADV		Greek	Virtual
 Jhn9:29	29	Jhn9:29.13		ἐστίν.	estin	IS.	G1510	13	V-PAI-3S		Greek	Virtually all manuscripts						
 Jhn9:30	30	Jhn9:30.01		ἀπεκρίθη	apekrithē	ANSWERED	G0611	1	V-ADI-3S		Greek	Virtually all manuscripts						
 Jhn9:30	30	Jhn9:30.02		ὁ	ho	THE	G3588	2	T-NSM		Greek	Virtually all manuscripts						
-Jhn9:30	30	Jhn9:30.03		ἄνθρωπος	anthrōpos	MAN	G0444	3	N-NSM		Greek	Virtually all manuscripts						
+Jhn9:30	30	Jhn9:30.03		ἄνθρωπος	anthrōpos	PERSON	G0444	3	N-NSM		Greek	Virtually all manuscripts						
 Jhn9:30	30	Jhn9:30.04		καὶ	kai	AND	G2532	4	CONJ		Greek	Virtually all manuscripts						
 Jhn9:30	30	Jhn9:30.05		εἶπεν	eipen	SAID	G2036	5	V-2AAI-3S		Greek	Virtually all manuscripts						
 Jhn9:30	30	Jhn9:30.06		αὐτοῖς·	autois	TO THEM;	G0846	6	P-DPM		Greek	Virtually all manuscripts						
@@ -618,7 +618,7 @@ Jhn9:35	35	Jhn9:35.15		εἰς	eis	IN	G1519	15	PREP		Greek	Virtually all manuscr
 Jhn9:35	35	Jhn9:35.16		τὸν	ton	THE	G3588	16	T-ASM		Greek	Virtually all manuscripts						
 Jhn9:35	35	Jhn9:35.17		υἱὸν	huion	SON	G5207	17	N-ASM-T		Greek	Virtually all manuscripts						
 Jhn9:35	35	Jhn9:35.18		τοῦ	tou	<THE>	G3588	18	T-GSM		Greek	Virtually all manuscripts						
-Jhn9:35	35	Jhn9:35.19		ἀνθρώπου;	anthrōpou	OF MAN?	G0444	19	N-GSM-T		Greek	Early manuscripts, not common or outlier						
+Jhn9:35	35	Jhn9:35.19		ἀνθρώπου;	anthrōpou	OF HUMANITY?	G0444	19	N-GSM-T		Greek	Early manuscripts, not common or outlier						
 Jhn9:36	36	Jhn9:36.01		ἀπεκρίθη	apekrithē	ANSWERED	G0611	1	V-ADI-3S		Greek	Virtually all manuscripts						
 Jhn9:36	36	Jhn9:36.02		ἐκεῖνος	ekeinos	HE	G1565	2	D-NSM		Greek	Virtually all manuscripts						
 Jhn9:36	36	Jhn9:36.03		καὶ	kai	AND	G2532	3	CONJ		Greek	Virtually all manuscripts						

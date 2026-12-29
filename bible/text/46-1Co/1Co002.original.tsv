@@ -73,7 +73,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Co2:5	5	1Co2:5.06		ᾖ	ē	MAY BE	G1510	6	V-PAS-3S		Greek	Virtually all manuscripts						
 1Co2:5	5	1Co2:5.07		ἐν	en	IN	G1722	7	PREP		Greek	Virtually all manuscripts						
 1Co2:5	5	1Co2:5.08		σοφίᾳ	sophia	WISDOM	G4678	8	N-DSF		Greek	Virtually all manuscripts						
-1Co2:5	5	1Co2:5.09		ἀνθρώπων	anthrōpōn	OF MEN	G0444	9	N-GPM		Greek	Virtually all manuscripts						
+1Co2:5	5	1Co2:5.09		ἀνθρώπων	anthrōpōn	OF PEOPLE	G0444	9	N-GPM		Greek	Virtually all manuscripts						
 1Co2:5	5	1Co2:5.10		ἀλλ᾽	all᾽	BUT	G0235	10	CONJ		Greek	Virtually all manuscripts						
 1Co2:5	5	1Co2:5.11		ἐν	en	IN	G1722	11	PREP		Greek	Virtually all manuscripts						
 1Co2:5	5	1Co2:5.12		δυνάμει	dunamei	POWER	G1411	12	N-DSF		Greek	Virtually all manuscripts						
@@ -148,7 +148,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Co2:9	9	1Co2:9.12		καὶ	kai	AND	G2532	12	CONJ		Greek	Virtually all manuscripts						
 1Co2:9	9	1Co2:9.13		ἐπὶ	epi	INTO	G1909	13	PREP		Greek	Virtually all manuscripts						
 1Co2:9	9	1Co2:9.14		καρδίαν	kardian	HEART	G2588	14	N-ASF		Greek	Virtually all manuscripts						
-1Co2:9	9	1Co2:9.15		ἀνθρώπου	anthrōpou	OF MAN	G0444	15	N-GSM		Greek	Virtually all manuscripts						
+1Co2:9	9	1Co2:9.15		ἀνθρώπου	anthrōpou	OF A PERSON	G0444	15	N-GSM		Greek	Virtually all manuscripts						
 1Co2:9	9	1Co2:9.16		οὐκ	ouk	NOT	G3756	16	PRT-N		Greek	Virtually all manuscripts						
 1Co2:9	9	1Co2:9.17		ἀνέβη,	anebē	HAS ENTERED,	G0305	17	V-2AAI-3S		Greek	Virtually all manuscripts						
 1Co2:9	9	1Co2:9.18		ἃ	ha	WHAT	G3739	18	R-APN		Greek	Early and common manuscripts, not outlier						
@@ -180,16 +180,16 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Co2:11	11	1Co2:11.01		τίς	tis	WHO	G5101	1	I-NSM		Greek	Virtually all manuscripts						
 1Co2:11	11	1Co2:11.02		γὰρ	gar	FOR	G1063	2	CONJ		Greek	Virtually all manuscripts						
 1Co2:11	11	1Co2:11.03		οἶδεν	oiden	KNOWS	G6063	3	V-RAI-3S		Greek	Virtually all manuscripts						
-1Co2:11	11	1Co2:11.04		ἀνθρώπων	anthrōpōn	AMONG MEN	G0444	4	N-GPM		Greek	Virtually all manuscripts						
+1Co2:11	11	1Co2:11.04		ἀνθρώπων	anthrōpōn	AMONG PEOPLE	G0444	4	N-GPM		Greek	Virtually all manuscripts						
 1Co2:11	11	1Co2:11.05		τὰ	ta	THE [THINGS]	G3588	5	T-APN		Greek	Virtually all manuscripts						
 1Co2:11	11	1Co2:11.06		τοῦ	tou	OF THE	G3588	6	T-GSM		Greek	Virtually all manuscripts						
-1Co2:11	11	1Co2:11.07		ἀνθρώπου	anthrōpou	MAN	G0444	7	N-GSM		Greek	Virtually all manuscripts						
+1Co2:11	11	1Co2:11.07		ἀνθρώπου	anthrōpou	PERSON	G0444	7	N-GSM		Greek	Virtually all manuscripts						
 1Co2:11	11	1Co2:11.08		εἰ	ei	ONLY	G1487H	8	COND		Greek	Virtually all manuscripts						
 1Co2:11	11	1Co2:11.09		μὴ	mē	EXCEPT	G3361	9	PRT-N		Greek	Virtually all manuscripts						
 1Co2:11	11	1Co2:11.10		τὸ	to	THE	G3588	10	T-NSN		Greek	Virtually all manuscripts						
 1Co2:11	11	1Co2:11.11		πνεῦμα	pneuma	SPIRIT	G4151G	11	N-NSN		Greek	Virtually all manuscripts						
 1Co2:11	11	1Co2:11.12		τοῦ	tou	OF THE	G3588	12	T-GSM		Greek	Virtually all manuscripts						
-1Co2:11	11	1Co2:11.13		ἀνθρώπου	anthrōpou	MAN	G0444	13	N-GSM		Greek	Virtually all manuscripts						
+1Co2:11	11	1Co2:11.13		ἀνθρώπου	anthrōpou	PERSON	G0444	13	N-GSM		Greek	Virtually all manuscripts						
 1Co2:11	11	1Co2:11.14		τὸ	to	THAT [IS]	G3588	14	T-NSN		Greek	Virtually all manuscripts						
 1Co2:11	11	1Co2:11.15		ἐν	en	WITHIN	G1722	15	PREP		Greek	Virtually all manuscripts						
 1Co2:11	11	1Co2:11.16		αὐτῷ;	autō	HIM?	G0846	16	P-DSM		Greek	Virtually all manuscripts						
@@ -248,7 +248,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Co2:13	13	1Co2:13.17		συγκρίνοντες.	sugkrinontes	COMMUNICATING.	G4793	17	V-PAP-NPM		Greek	Virtually all manuscripts						
 1Co2:14	14	1Co2:14.01		ψυχικὸς	psuchikos	[THE] NATURAL	G5591	1	A-NSM		Greek	Virtually all manuscripts						
 1Co2:14	14	1Co2:14.02		δὲ	de	HOWEVER	G1161	2	CONJ		Greek	Virtually all manuscripts						
-1Co2:14	14	1Co2:14.03		ἄνθρωπος	anthrōpos	MAN	G0444	3	N-NSM		Greek	Virtually all manuscripts						
+1Co2:14	14	1Co2:14.03		ἄνθρωπος	anthrōpos	PERSON	G0444	3	N-NSM		Greek	Virtually all manuscripts						
 1Co2:14	14	1Co2:14.04		οὐ	ou	NOT	G3756	4	PRT-N		Greek	Virtually all manuscripts						
 1Co2:14	14	1Co2:14.05		δέχεται	dechetai	ACCEPTS	G1209	5	V-PNI-3S		Greek	Virtually all manuscripts						
 1Co2:14	14	1Co2:14.06		τὰ	ta	THE [THINGS]	G3588	6	T-APN		Greek	Virtually all manuscripts						

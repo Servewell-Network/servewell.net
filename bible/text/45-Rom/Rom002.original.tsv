@@ -3,7 +3,7 @@ Rom2:1	1	Rom2:1.01		Διὸ	Dio	THEREFORE	G1352	1	CONJ		Greek	Virtually all manu
 Rom2:1	1	Rom2:1.02		ἀναπολόγητος	anapologētos	INEXCUSABLE	G0379	2	A-NSM		Greek	Virtually all manuscripts						
 Rom2:1	1	Rom2:1.03		εἶ,	ei	YOU ARE,	G1510	3	V-PAI-2S		Greek	Virtually all manuscripts						
 Rom2:1	1	Rom2:1.04		ὦ	ō	O	G5599	4	INJ		Greek	Virtually all manuscripts						
-Rom2:1	1	Rom2:1.05		ἄνθρωπε	anthrōpe	MAN	G0444	5	N-VSM		Greek	Virtually all manuscripts						
+Rom2:1	1	Rom2:1.05		ἄνθρωπε	anthrōpe	PERSON	G0444	5	N-VSM		Greek	Virtually all manuscripts						
 Rom2:1	1	Rom2:1.06		πᾶς	pas	EVERYONE	G3956	6	A-VSM		Greek	Virtually all manuscripts						
 Rom2:1	1	Rom2:1.07		ὁ	ho	YOU WHO [ARE]	G3588	7	T-VSM		Greek	Virtually all manuscripts						
 Rom2:1	1	Rom2:1.08		κρίνων·	krinōn	JUDGING;	G2919	8	V-PAP-VSM		Greek	Virtually all manuscripts						
@@ -40,7 +40,7 @@ Rom2:3	3	Rom2:3.01		λογίζῃ	logizē	SUPPOSE YOU	G3049	1	V-PNI-2S		Greek	V
 Rom2:3	3	Rom2:3.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
 Rom2:3	3	Rom2:3.03		τοῦτο,	touto	THIS,	G3778	3	D-ASN		Greek	Virtually all manuscripts						
 Rom2:3	3	Rom2:3.04		ὦ	ō	O	G5599	4	INJ		Greek	Virtually all manuscripts						
-Rom2:3	3	Rom2:3.05		ἄνθρωπε	anthrōpe	MAN	G0444	5	N-VSM		Greek	Virtually all manuscripts						
+Rom2:3	3	Rom2:3.05		ἄνθρωπε	anthrōpe	PERSON	G0444	5	N-VSM		Greek	Virtually all manuscripts						
 Rom2:3	3	Rom2:3.06		ὁ	ho	YOU WHO [ARE]	G3588	6	T-VSM		Greek	Virtually all manuscripts						
 Rom2:3	3	Rom2:3.07		κρίνων	krinōn	JUDGING	G2919	7	V-PAP-VSM		Greek	Virtually all manuscripts						
 Rom2:3	3	Rom2:3.08		τοὺς	tous	THOSE	G3588	8	T-APM		Greek	Virtually all manuscripts						
@@ -143,7 +143,7 @@ Rom2:9	9	Rom2:9.03		στενοχωρία	stenochōria	DISTRESS	G4730	3	N-NSF		G
 Rom2:9	9	Rom2:9.04		ἐπὶ	epi	UPON	G1909	4	PREP		Greek	Virtually all manuscripts						
 Rom2:9	9	Rom2:9.05		πᾶσαν	pasan	EVERY	G3956	5	A-ASF		Greek	Virtually all manuscripts						
 Rom2:9	9	Rom2:9.06		ψυχὴν	psuchēn	SOUL	G5590J	6	N-ASF		Greek	Virtually all manuscripts						
-Rom2:9	9	Rom2:9.07		ἀνθρώπου	anthrōpou	OF MAN	G0444	7	N-GSM		Greek	Virtually all manuscripts						
+Rom2:9	9	Rom2:9.07		ἀνθρώπου	anthrōpou	OF A PERSON	G0444	7	N-GSM		Greek	Virtually all manuscripts						
 Rom2:9	9	Rom2:9.08		τοῦ	tou	WHICH	G3588	8	T-GSM		Greek	Virtually all manuscripts						
 Rom2:9	9	Rom2:9.09		κατεργαζομένου	katergazomenou	IS WORKING	G2716	9	V-PNP-GSM		Greek	Virtually all manuscripts						
 Rom2:9	9	Rom2:9.10		τὸ	to	THE	G3588	10	T-ASN		Greek	Virtually all manuscripts						
@@ -259,7 +259,7 @@ Rom2:16	16	Rom2:16.06		θεὸς	theos	GOD	G2316	6	N-NSM-T		Greek	Virtually all 
 Rom2:16	16	Rom2:16.07		τὰ	ta	THE	G3588	7	T-APN		Greek	Virtually all manuscripts						
 Rom2:16	16	Rom2:16.08		κρυπτὰ	krupta	SECRETS	G2927	8	A-APN		Greek	Virtually all manuscripts						
 Rom2:16	16	Rom2:16.09		τῶν	tōn	<THE>	G3588	9	T-GPM		Greek	Virtually all manuscripts						
-Rom2:16	16	Rom2:16.10		ἀνθρώπων	anthrōpōn	OF MEN	G0444	10	N-GPM		Greek	Virtually all manuscripts						
+Rom2:16	16	Rom2:16.10		ἀνθρώπων	anthrōpōn	OF PEOPLE	G0444	10	N-GPM		Greek	Virtually all manuscripts						
 Rom2:16	16	Rom2:16.11		κατὰ	kata	ACCORDING TO	G2596	11	PREP		Greek	Virtually all manuscripts						
 Rom2:16	16	Rom2:16.12		τὸ	to	THE	G3588	12	T-ASN		Greek	Virtually all manuscripts						
 Rom2:16	16	Rom2:16.13		εὐαγγέλιόν	euangelion	GOSPEL	G2098	13	N-ASN		Greek	Virtually all manuscripts						
@@ -448,7 +448,7 @@ Rom2:29	29	Rom2:29.15		ὁ	ho	THE	G3588	15	T-NSM			Virtually all manuscripts
 Rom2:29	29	Rom2:29.16		ἔπαινος	epainos	PRAISE	G1868	16	N-NSM			Virtually all manuscripts						
 Rom2:29	29	Rom2:29.17		οὐκ	ouk	[IS] NOT	G3756	17	PRT-N			Virtually all manuscripts						
 Rom2:29	29	Rom2:29.18		ἐξ	ex	OF	G1537	18	PREP			Virtually all manuscripts						
-Rom2:29	29	Rom2:29.19		ἀνθρώπων	anthrōpōn	MEN	G0444	19	N-GPM			Virtually all manuscripts						
+Rom2:29	29	Rom2:29.19		ἀνθρώπων	anthrōpōn	PEOPLE	G0444	19	N-GPM			Virtually all manuscripts						
 Rom2:29	29	Rom2:29.20		ἀλλ᾽	all᾽	BUT	G0235	20	CONJ			Virtually all manuscripts						
 Rom2:29	29	Rom2:29.21		ἐκ	ek	OF	G1537	21	PREP			Virtually all manuscripts						
 Rom2:29	29	Rom2:29.22		τοῦ	tou	<THE>	G3588	22	T-GSM			Virtually all manuscripts						

@@ -12,7 +12,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 2Co12:1	1	2Co12:1.11		ἀποκαλύψεις	apokalupseis	REVELATIONS	G0602	11	N-APF		Greek	Virtually all manuscripts						
 2Co12:1	1	2Co12:1.12		κυρίου.¶	kuriou	OF [THE] LORD.	G2962G	12	N-GSM-T		Greek	Virtually all manuscripts						
 2Co12:2	2	2Co12:2.01		Οἶδα	Oida	I KNOW	G6063	1	V-PAI-1S		Greek	Virtually all manuscripts						
-2Co12:2	2	2Co12:2.02		ἄνθρωπον	anthrōpon	A MAN	G0444	2	N-ASM		Greek	Virtually all manuscripts						
+2Co12:2	2	2Co12:2.02		ἄνθρωπον	anthrōpon	A PERSON	G0444	2	N-ASM		Greek	Virtually all manuscripts						
 2Co12:2	2	2Co12:2.03		ἐν	en	IN	G1722	3	PREP		Greek	Virtually all manuscripts						
 2Co12:2	2	2Co12:2.04		Χριστῷ	Christō	CHRIST	G5547	4	N-DSM-T		Greek	Virtually all manuscripts						
 2Co12:2	2	2Co12:2.05		πρὸ	pro	AGO	G4253	5	PREP		Greek	Virtually all manuscripts						
@@ -42,7 +42,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 2Co12:3	3	2Co12:3.02		οἶδα	oida	I KNOW	G6063	2	V-PAI-1S		Greek	Virtually all manuscripts						
 2Co12:3	3	2Co12:3.03		τὸν	ton	<THE>	G3588	3	T-ASM		Greek	Virtually all manuscripts						
 2Co12:3	3	2Co12:3.04		τοιοῦτον	toiouton	SUCH	G5108	4	D-ASM		Greek	Virtually all manuscripts						
-2Co12:3	3	2Co12:3.05		ἄνθρωπον,	anthrōpon	A MAN —	G0444	5	N-ASM		Greek	Virtually all manuscripts						
+2Co12:3	3	2Co12:3.05		ἄνθρωπον,	anthrōpon	A PERSON —	G0444	5	N-ASM		Greek	Virtually all manuscripts						
 2Co12:3	3	2Co12:3.06		εἴτε	eite	WHETHER	G1535	6	COND		Greek	Virtually all manuscripts						
 2Co12:3	3	2Co12:3.07		ἐν	en	IN	G1722	7	PREP		Greek	Virtually all manuscripts						
 2Co12:3	3	2Co12:3.08		σώματι	sōmati	[THE] BODY	G4983	8	N-DSN		Greek	Virtually all manuscripts						
@@ -67,7 +67,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 2Co12:4	4	2Co12:4.10		ἃ	ha	WHICH	G3739	10	R-APN		Greek	Virtually all manuscripts						
 2Co12:4	4	2Co12:4.11		οὐκ	ouk	NOT	G3756	11	PRT-N		Greek	Virtually all manuscripts						
 2Co12:4	4	2Co12:4.12		ἐξὸν	exon	BEING PERMITTED	G1832	12	V-PAP-NSN		Greek	Virtually all manuscripts						
-2Co12:4	4	2Co12:4.13		ἀνθρώπῳ	anthrōpō	TO MAN	G0444	13	N-DSM		Greek	Virtually all manuscripts						
+2Co12:4	4	2Co12:4.13		ἀνθρώπῳ	anthrōpō	TO A PERSON	G0444	13	N-DSM		Greek	Virtually all manuscripts						
 2Co12:4	4	2Co12:4.14		λαλῆσαι.	lalēsai	TO SPEAK.	G2980	14	V-AAN		Greek	Virtually all manuscripts						
 2Co12:5	5	2Co12:5.01		ὑπὲρ	huper	CONCERNING	G5228	1	PREP		Greek	Virtually all manuscripts						
 2Co12:5	5	2Co12:5.02		τοῦ	tou	<THE>	G3588	2	T-GSM		Greek	Virtually all manuscripts						

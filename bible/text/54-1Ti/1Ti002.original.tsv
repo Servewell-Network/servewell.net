@@ -10,7 +10,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Ti2:1	1	1Ti2:1.09		εὐχαριστίας	eucharistias	[AND] THANKSGIVINGS	G2169	9	N-APF		Greek	Virtually all manuscripts						
 1Ti2:1	1	1Ti2:1.10		ὑπὲρ	huper	ON BEHALF OF	G5228	10	PREP		Greek	Virtually all manuscripts						
 1Ti2:1	1	1Ti2:1.11		πάντων	pantōn	ALL	G3956	11	A-GPM		Greek	Virtually all manuscripts						
-1Ti2:1	1	1Ti2:1.12		ἀνθρώπων,	anthrōpōn	MEN,	G0444	12	N-GPM		Greek	Virtually all manuscripts						
+1Ti2:1	1	1Ti2:1.12		ἀνθρώπων,	anthrōpōn	PEOPLE,	G0444	12	N-GPM		Greek	Virtually all manuscripts						
 1Ti2:2	2	1Ti2:2.01		ὑπὲρ	huper	FOR	G5228	1	PREP		Greek	Virtually all manuscripts						
 1Ti2:2	2	1Ti2:2.02		βασιλέων	basileōn	KINGS	G0935	2	N-GPM		Greek	Virtually all manuscripts						
 1Ti2:2	2	1Ti2:2.03		καὶ	kai	AND	G2532	3	CONJ		Greek	Virtually all manuscripts						
@@ -42,7 +42,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Ti2:3	3	1Ti2:3.10		θεοῦ,	theou	GOD,	G2316	10	N-GSM-T		Greek	Virtually all manuscripts						
 1Ti2:4	4	1Ti2:4.01		ὃς	hos	WHO	G3739	1	R-NSM		Greek	Virtually all manuscripts						
 1Ti2:4	4	1Ti2:4.02		πάντας	pantas	ALL	G3956	2	A-APM		Greek	Virtually all manuscripts						
-1Ti2:4	4	1Ti2:4.03		ἀνθρώπους	anthrōpous	MEN	G0444	3	N-APM		Greek	Virtually all manuscripts						
+1Ti2:4	4	1Ti2:4.03		ἀνθρώπους	anthrōpous	PEOPLE	G0444	3	N-APM		Greek	Virtually all manuscripts						
 1Ti2:4	4	1Ti2:4.04		θέλει	thelei	DESIRES	G2309	4	V-PAI-3S		Greek	Virtually all manuscripts						
 1Ti2:4	4	1Ti2:4.05		σωθῆναι	sōthēnai	TO BE SAVED	G4982	5	V-APN		Greek	Virtually all manuscripts						
 1Ti2:4	4	1Ti2:4.06		καὶ	kai	AND	G2532	6	CONJ		Greek	Virtually all manuscripts						
@@ -58,8 +58,8 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Ti2:5	5	1Ti2:5.06		μεσίτης	mesitēs	MEDIATOR	G3316	6	N-NSM		Greek	Virtually all manuscripts						
 1Ti2:5	5	1Ti2:5.07		θεοῦ	theou	BETWEEN GOD	G2316	7	N-GSM-T		Greek	Virtually all manuscripts						
 1Ti2:5	5	1Ti2:5.08		καὶ	kai	AND	G2532	8	CONJ		Greek	Virtually all manuscripts						
-1Ti2:5	5	1Ti2:5.09		ἀνθρώπων,	anthrōpōn	MEN,	G0444	9	N-GPM		Greek	Virtually all manuscripts						
-1Ti2:5	5	1Ti2:5.10		ἄνθρωπος	anthrōpos	[THE] MAN	G0444	10	N-NSM		Greek	Virtually all manuscripts						
+1Ti2:5	5	1Ti2:5.09		ἀνθρώπων,	anthrōpōn	PEOPLE,	G0444	9	N-GPM		Greek	Virtually all manuscripts						
+1Ti2:5	5	1Ti2:5.10		ἄνθρωπος	anthrōpos	[THE] PERSON	G0444	10	N-NSM		Greek	Virtually all manuscripts						
 1Ti2:5	5	1Ti2:5.11		Χριστὸς	Christos	CHRIST	G5547	11	N-NSM-T		Greek	Virtually all manuscripts						
 1Ti2:5	5	1Ti2:5.12		Ἰησοῦς	Iēsous	JESUS	G2424G	12	N-NSM-P		Greek	Virtually all manuscripts						
 1Ti2:6	6	1Ti2:6.01		ὁ	ho	THE [ONE]	G3588	1	T-NSM		Greek	Virtually all manuscripts						

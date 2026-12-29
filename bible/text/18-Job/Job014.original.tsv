@@ -1,5 +1,5 @@
 verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	punctuation	language	source	root_gloss	root_translit	root_script	substitution	sense	meaning_variants
-Job14:1	1	Job14:1.1	1	אָ֭דָם	'A.dom	A HUMAN BEING	H0120G	1	HNcmsa		Hebrew	Common Masoretic (e.g., Leningrad)						
+Job14:1	1	Job14:1.1	1	אָ֭דָם	'A.dom	A PERSON	H0120G	1	HNcmsa		Hebrew	Common Masoretic (e.g., Leningrad)						
 Job14:1	1	Job14:1.2	2	יְל֣וּד	ye.Lud	BORN OF	H3205	2	HVqsmsc		Hebrew	Common Masoretic (e.g., Leningrad)						
 Job14:1	1	Job14:1.3	3	אִשָּׁ֑ה	'i.Shah	A WOMAN	H0802G	3	HNcfsa		Hebrew	Common Masoretic (e.g., Leningrad)						
 Job14:1	1	Job14:1.4	4	קְצַ֥ר	ke.Tzar	[IS] SHORT OF	H7116	4	HAamsc		Hebrew	Common Masoretic (e.g., Leningrad)						
@@ -270,7 +270,7 @@ Job14:19	19	Job14:19.10	6	־			H9014	10		true	Hebrew	Common Masoretic (e.g., Len
 Job14:19	19	Job14:19.11	7	אָ֑רֶץ	'A.retz	[THE] EARTH	H0776H	11	HNcfsa		Hebrew	Common Masoretic (e.g., Leningrad)						
 Job14:19	19	Job14:19.12	8	וְ	ve.	AND	H9002	12	HC		Hebrew	Common Masoretic (e.g., Leningrad)						
 Job14:19	19	Job14:19.13	8	תִקְוַ֖ת	tik.Vat	[THE] HOPE OF	H8615B	13	Ncfsc		Hebrew	Common Masoretic (e.g., Leningrad)						
-Job14:19	19	Job14:19.14	9	אֱנ֣וֹשׁ	'e.No.osh	HUMANKIND	H0582	14	HNcmsa		Hebrew	Common Masoretic (e.g., Leningrad)						
+Job14:19	19	Job14:19.14	9	אֱנ֣וֹשׁ	'e.No.osh	HUMANITY	H0582	14	HNcmsa		Hebrew	Common Masoretic (e.g., Leningrad)						
 Job14:19	19	Job14:19.15	10	הֶאֱבַֽדְתָּ	he.'e.Vad.ta	YOU DESTROY	H0006	15	HVhp2ms		Hebrew	Common Masoretic (e.g., Leningrad)						
 Job14:19	19	Job14:19.16	10	׃			H9016	16		true	Hebrew	Common Masoretic (e.g., Leningrad)						
 Job14:20	20	Job14:20.1	1	תִּתְקְפֵ֣	tit.ke.Fe.	YOU OVERPOWER	H8630	1	HVqi2ms		Hebrew	Common Masoretic (e.g., Leningrad)						

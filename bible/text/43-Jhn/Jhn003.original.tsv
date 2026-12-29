@@ -1,7 +1,7 @@
 verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	punctuation	language	source	root_gloss	root_translit	root_script	substitution	sense	meaning_variants
 Jhn3:1	1	Jhn3:1.01		Ἦν	Ēn	THERE WAS	G1510	1	V-IAI-3S		Greek	Virtually all manuscripts						
 Jhn3:1	1	Jhn3:1.02		δὲ	de	NOW	G1161	2	CONJ		Greek	Virtually all manuscripts						
-Jhn3:1	1	Jhn3:1.03		ἄνθρωπος	anthrōpos	A MAN	G0444	3	N-NSM		Greek	Virtually all manuscripts						
+Jhn3:1	1	Jhn3:1.03		ἄνθρωπος	anthrōpos	A PERSON	G0444	3	N-NSM		Greek	Virtually all manuscripts						
 Jhn3:1	1	Jhn3:1.04		ἐκ	ek	OF	G1537	4	PREP		Greek	Virtually all manuscripts						
 Jhn3:1	1	Jhn3:1.05		τῶν	tōn	THE	G3588	5	T-GPM		Greek	Virtually all manuscripts						
 Jhn3:1	1	Jhn3:1.06		Φαρισαίων,	Pharisaiōn	PHARISEES,	G5330	6	N-GPM-T		Greek	Virtually all manuscripts						
@@ -73,7 +73,7 @@ Jhn3:4	4	Jhn3:4.04		ὁ	ho	<THE>	G3588	4	T-NSM		Greek	Virtually all manuscripts
 Jhn3:4	4	Jhn3:4.05		Νικόδημος·	Nikodēmos	NICODEMUS;	G3530	5	N-NSM-P		Greek	Virtually all manuscripts						
 Jhn3:4	4	Jhn3:4.06		πῶς	pōs	HOW	G4459	6	PRT-I		Greek	Virtually all manuscripts						
 Jhn3:4	4	Jhn3:4.07		δύναται	dunatai	IS ABLE	G1410	7	V-PNI-3S		Greek	Virtually all manuscripts						
-Jhn3:4	4	Jhn3:4.08		ἄνθρωπος	anthrōpos	A MAN	G0444	8	N-NSM		Greek	Virtually all manuscripts						
+Jhn3:4	4	Jhn3:4.08		ἄνθρωπος	anthrōpos	A PERSON	G0444	8	N-NSM		Greek	Virtually all manuscripts						
 Jhn3:4	4	Jhn3:4.09		γεννηθῆναι	gennēthēnai	TO BE BORN	G1080	9	V-APN		Greek	Virtually all manuscripts						
 Jhn3:4	4	Jhn3:4.10		γέρων	gerōn	OLD	G1088	10	N-NSM		Greek	Virtually all manuscripts						
 Jhn3:4	4	Jhn3:4.11		ὤν;	ōn	BEING?	G1510	11	V-PAP-NSM		Greek	Virtually all manuscripts						
@@ -236,7 +236,7 @@ Jhn3:13	13	Jhn3:13.13		καταβάς,	katabas	HAVING COME DOWN,	G2597	13	V-2AA
 Jhn3:13	13	Jhn3:13.14		ὁ	ho	THE	G3588	14	T-NSM		Greek	Virtually all manuscripts						
 Jhn3:13	13	Jhn3:13.15		υἱὸς	huios	SON	G5207	15	N-NSM-T		Greek	Virtually all manuscripts						
 Jhn3:13	13	Jhn3:13.16		τοῦ	tou	<THE>	G3588	16	T-GSM		Greek	Virtually all manuscripts						
-Jhn3:13	13	Jhn3:13.17		ἀνθρώπου	anthrōpou	OF MAN	G0444	17	N-GSM-T		Greek	Virtually all manuscripts						
+Jhn3:13	13	Jhn3:13.17		ἀνθρώπου	anthrōpou	OF HUMANITY	G0444	17	N-GSM-T		Greek	Virtually all manuscripts						
 Jhn3:13	13	Jhn3:13.18		ὁ	ho	WHO	G3588	18	T-NSM		Greek	Common and outlier manuscripts, not early						
 Jhn3:13	13	Jhn3:13.19		ὢν	ōn	IS BEING	G1510	19	V-PAP-NSM		Greek	Common and outlier manuscripts, not early						
 Jhn3:13	13	Jhn3:13.20		ἐν	en	IN	G1722	20	PREP		Greek	Common and outlier manuscripts, not early						
@@ -257,7 +257,7 @@ Jhn3:14	14	Jhn3:14.12		δεῖ	dei	IT BEHOOVES	G1163	12	V-PAI-3S		Greek	Virtuall
 Jhn3:14	14	Jhn3:14.13		τὸν	ton	THE	G3588	13	T-ASM		Greek	Virtually all manuscripts						
 Jhn3:14	14	Jhn3:14.14		υἱὸν	huion	SON	G5207	14	N-ASM-T		Greek	Virtually all manuscripts						
 Jhn3:14	14	Jhn3:14.15		τοῦ	tou	<THE>	G3588	15	T-GSM		Greek	Virtually all manuscripts						
-Jhn3:14	14	Jhn3:14.16		ἀνθρώπου,	anthrōpou	OF MAN,	G0444	16	N-GSM-T		Greek	Virtually all manuscripts						
+Jhn3:14	14	Jhn3:14.16		ἀνθρώπου,	anthrōpou	OF HUMANITY,	G0444	16	N-GSM-T		Greek	Virtually all manuscripts						
 Jhn3:15	15	Jhn3:15.01		ἵνα	ina	SO THAT	G2443	1	CONJ		Greek	Virtually all manuscripts						
 Jhn3:15	15	Jhn3:15.02		πᾶς	pas	EVERYONE	G3956	2	A-NSM		Greek	Virtually all manuscripts						
 Jhn3:15	15	Jhn3:15.03		ὁ	ho	WHO	G3588	3	T-NSM		Greek	Virtually all manuscripts						
@@ -356,7 +356,7 @@ Jhn3:19	19	Jhn3:19.12		κόσμον,	kosmon	WORLD,	G2889	12	N-ASM		Greek	Virtua
 Jhn3:19	19	Jhn3:19.13		καὶ	kai	AND	G2532	13	CONJ		Greek	Virtually all manuscripts						
 Jhn3:19	19	Jhn3:19.14		ἠγάπησαν	ēgapēsan	LOVED	G0025	14	V-AAI-3P		Greek	Virtually all manuscripts						
 Jhn3:19	19	Jhn3:19.15		οἱ	hoi	<THE>	G3588	15	T-NPM		Greek	Virtually all manuscripts						
-Jhn3:19	19	Jhn3:19.16		ἄνθρωποι	anthrōpoi	MEN	G0444	16	N-NPM		Greek	Virtually all manuscripts						
+Jhn3:19	19	Jhn3:19.16		ἄνθρωποι	anthrōpoi	PEOPLE	G0444	16	N-NPM		Greek	Virtually all manuscripts						
 Jhn3:19	19	Jhn3:19.17		μᾶλλον	mallon	RATHER	G3123H	17	ADV		Greek	Virtually all manuscripts						
 Jhn3:19	19	Jhn3:19.18		τὸ	to	THE	G3588	18	T-ASN		Greek	Virtually all manuscripts						
 Jhn3:19	19	Jhn3:19.19		σκότος	skotos	DARKNESS	G4655	19	N-ASN		Greek	Virtually all manuscripts						
@@ -501,7 +501,7 @@ Jhn3:27	27	Jhn3:27.03		καὶ	kai	AND	G2532	3	CONJ		Greek	Virtually all manuscr
 Jhn3:27	27	Jhn3:27.04		εἶπεν·	eipen	SAID;	G2036	4	V-2AAI-3S		Greek	Virtually all manuscripts						
 Jhn3:27	27	Jhn3:27.05		οὐ	ou	NOTHING	G3756	5	PRT-N		Greek	Virtually all manuscripts						
 Jhn3:27	27	Jhn3:27.06		δύναται	dunatai	IS ABLE	G1410	6	V-PNI-3S		Greek	Virtually all manuscripts						
-Jhn3:27	27	Jhn3:27.07		ἄνθρωπος	anthrōpos	A MAN	G0444	7	N-NSM		Greek	Virtually all manuscripts						
+Jhn3:27	27	Jhn3:27.07		ἄνθρωπος	anthrōpos	A PERSON	G0444	7	N-NSM		Greek	Virtually all manuscripts						
 Jhn3:27	27	Jhn3:27.08		λαμβάνειν	lambanein	TO RECEIVE	G2983	8	V-PAN		Greek	Virtually all manuscripts						
 Jhn3:27	27	Jhn3:27.09		οὐδὲ	oude	AND NOT	G3761	9	CONJ-N		Greek	Early manuscripts, not common or outlier						
 Jhn3:27	27	Jhn3:27.10		ἓν	hen	ONE	G1520	10	A-ASN		Greek	Early and outlier manuscripts, not common						
