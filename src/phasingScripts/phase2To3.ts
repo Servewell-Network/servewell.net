@@ -40,7 +40,7 @@ const METADATA_LABEL_TO_KEY: Record<string, string> = {
   'Eclectic Text': 'et',
   Alternates: 'alt',
   'Other Root': 'or',
-  'Other Instance IDs': 'amid'
+  'Other ID': 'amid'
 };
 
 const METADATA_KEY_TO_LABEL = Object.fromEntries(
@@ -916,8 +916,8 @@ function renderWordToken(displayText: string, popoverId: string, metadataEntries
 /**
  * Rows for the other original words that a Traditional word translates, after its first: "cannot" in Matthew 5:14 is
  * "BE ABLE" (dunatai) and "NOT" (ou). "Other Root" goes above Language, one entry a word, as "ou — no" with its study
- * page and grammar code ("ou — no\tno_2\tPRT-N"), which the popover makes a link like that of Root. "Other Instance
- * IDs" goes after Instance ID: the notes pair the word with each of them (the interlinear color is that of the first).
+ * page and grammar code ("ou — no\tno_2\tPRT-N"), which the popover makes a link like that of Root. "Other ID" follows
+ * with their ids: the notes pair the word with each of them (the interlinear color is that of the first).
  */
 function addOtherRoots(entries: MetadataEntry[], ids: string[], metaById: Map<string, MetadataEntry[]>): void {
   const known = [...new Set(ids)].filter(id => metaById.has(id));
@@ -927,9 +927,7 @@ function addOtherRoots(entries: MetadataEntry[], ids: string[], metaById: Map<st
     .filter(id => valueOf(id, 'Root'))
     .map(id => ({ label: 'Other Root', value: [valueOf(id, 'Root'), valueOf(id, 'Occurrences'), valueOf(id, 'Grammar Code')].join('\t') }));
   const language = entries.findIndex(entry => entry.label === 'Language');
-  entries.splice(language < 0 ? entries.length : language, 0, ...roots);
-  const instance = entries.findIndex(entry => entry.label === 'Instance ID');
-  entries.splice(instance < 0 ? entries.length : instance + 1, 0, { label: 'Other Instance IDs', value: known.join(' ') });
+  entries.splice(language < 0 ? entries.length : language, 0, ...roots, { label: 'Other ID', value: known.join(' ') });
 }
 
 /** Popover row, main alternate first: "Yahweh (WEB), Jehovah (ASV)", with the phrase where one stands for more than this word. */

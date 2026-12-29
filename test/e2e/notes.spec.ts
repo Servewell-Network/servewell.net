@@ -68,12 +68,14 @@ test('a Traditional word that translates two original words shows the notes of b
   await except.click();
   const popover = page.locator('#word-popover-shared');
   await expect(popover.getByText('Notes (1)')).toBeVisible();
-  // The second original word is named by its root, linked to its study page like Root, above Language.
+  // The second original word is named by its root, linked to its study page like Root, then its id, above Language.
   const rows = popover.locator('.word-meta-row');
   const otherRoot = rows.filter({ hasText: 'Other Root' }).getByRole('link', { name: 'mē — not' });
   await expect(otherRoot).toHaveAttribute('href', /^https:\/\/words\.servewell\.net\/[^#]+#grammar=PRT-N&document=John$/);
   const labels = await rows.locator('.word-meta-label').allTextContents();
-  expect(labels.indexOf('Other Root')).toBe(labels.indexOf('Language') - 1);
+  expect(labels.indexOf('Other Root')).toBe(labels.indexOf('Language') - 2);
+  expect(labels.indexOf('Other ID')).toBe(labels.indexOf('Language') - 1);
+  await expect(rows.filter({ hasText: 'Other ID' }).locator('.word-meta-value')).toHaveText('Jhn3:13.08');
 });
 
 test('a note can be on Literal words too, and the panel shows words as the reader sees them', async ({ page }) => {
