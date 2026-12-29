@@ -147,9 +147,16 @@ export function resolveToken(token: string, idx: WordIndex): TokenResolution {
   return { kind: 'unresolved' };
 }
 
+/**
+ * Names that the word index doesn't have, because its words are the Traditional text's: the Literal text says YAHWEH
+ * where the Traditional says LORD. Each is the word study page it is on.
+ */
+const NAME_PAGES: Record<string, string> = { yahweh: 'lord', jehovah: 'lord', yah: 'lord_5' };
+
 /** Look up a typed word in the traditional word index, as typed or in its base form ("principalities"). */
 export function findTraditionalWord(token: string, tradIndex: Record<string, string>): string | undefined {
   const lower = token.toLowerCase();
+  if (Object.hasOwn(NAME_PAGES, lower)) return NAME_PAGES[lower];
   const base = simplelemmatize(lower);
   return [lower, base, base.replace(/e$/, '')].map(key => (Object.hasOwn(tradIndex, key) ? tradIndex[key] : undefined)).find(Boolean);
 }

@@ -424,6 +424,11 @@ test.describe('word search — known phrase results', () => {
     ).toContainText('Psalms 23:1', { timeout: 20_000 });
   });
 
+  test('"Yahweh", the Literal text\'s word for the LORD, finds the LORD word study page', async ({ page }) => {
+    await openAndSearch(page, 'Yahweh');
+    await expect(page.locator('#ws-search-results a[href="https://words.servewell.net/lord"]')).toBeVisible({ timeout: 20_000 });
+  });
+
   test('"god so loved the world" — John 3:16 appears in the results', async ({ page }) => {
     await openAndSearch(page, 'god so loved the world');
     // Stop words "so" and "the" are filtered; 'loved' lemmatises to 'love'.

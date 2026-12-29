@@ -366,6 +366,9 @@ describe('Eclectic and Majority text', () => {
     const index = { principality: 'beginning_4', courteous: 'humble' };
     expect(findTraditionalWord('Principalities', index)).toBe('beginning_4');
     expect(findTraditionalWord('courteous', index)).toBe('humble');
+    // Names of the Literal text that the Traditional text puts another way
+    expect(findTraditionalWord('Yahweh', index)).toBe('lord');
+    expect(findTraditionalWord('yah', index)).toBe('lord_5');
     expect(findTraditionalWord('constructor', index)).toBeUndefined();
     expect(resolveToken('constructor', { love: 1 })).toEqual({ kind: 'unresolved' });
   });

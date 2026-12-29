@@ -4020,8 +4020,10 @@ ${bodyText}` : prefix : bodyText;
     if (candidates.length > 1) return { kind: "ambiguous", candidates };
     return { kind: "unresolved" };
   }
+  var NAME_PAGES = { yahweh: "lord", jehovah: "lord", yah: "lord_5" };
   function findTraditionalWord(token, tradIndex) {
     const lower = token.toLowerCase();
+    if (Object.hasOwn(NAME_PAGES, lower)) return NAME_PAGES[lower];
     const base = simplelemmatize(lower);
     return [lower, base, base.replace(/e$/, "")].map((key) => Object.hasOwn(tradIndex, key) ? tradIndex[key] : void 0).find(Boolean);
   }
