@@ -42,7 +42,7 @@ test('alternate words and transliteration are on by default and share a line who
 test('the Traditional popover lists every alternate in one row', async ({ page }) => {
   await page.goto('/-/Psalms/23');
   await page.locator('article.snippet-row[id="1"] .traditional-pane').getByRole('button', { name: 'Show metadata for LORD' }).click();
-  await expect(page.locator('.word-meta-row', { has: page.getByText('Alternates', { exact: true }) })).toContainText('Yahweh (WEB), Jehovah (ASV)');
+  await expect(page.locator('.word-meta-row', { has: page.getByText('Alternates', { exact: true }) })).toContainText('Jehovah (ASV), Yahweh (WEB)');
 });
 
 test('the Traditional popover names the translation, and links to what an alternate is', async ({ page }) => {
