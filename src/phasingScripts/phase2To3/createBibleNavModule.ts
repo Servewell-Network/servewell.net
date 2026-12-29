@@ -67,7 +67,9 @@ const STORAGE_KEY_LAST = 'servewell-nav-last';
 
 // ---- helpers ----------------------------------------------------------------
 
-type NavRef = { book: string; chapter: number };
+/** url and display (the book's page name and its abbreviation as shown) are kept with a bookmark, so that pages
+ * without the list of books, such as word and note pages, can show and link it without fetching that list. */
+type NavRef = { book: string; chapter: number; url?: string; display?: string };
 
 function isChapterRoute(pathname: string): boolean {
   return /^\/-\/[^/]+\/(\d+)(?:\.html)?\/?$/.test(pathname);
@@ -370,22 +372,34 @@ export function createBibleNavModule(delegator: Delegator): AppModule {
     return last ? { book: last[1], chapter: Number(last[2]) } : null;
   }
 
+  /** Bookmarks and the order of books are shared with the subdomains (word and note pages) by a cookie; see sharedPrefs.
+   * The bookmarks are kept short there, as "Jhn 3 John|Jde 1 Jude Jde" (book, chapter, page name, and the abbreviation
+   * shown where it differs); older ones in localStorage are JSON. */
   function loadStorage() {
+    const raw = readPref(STORAGE_KEY_BOOKMARKS);
     try {
-      const raw = localStorage.getItem(STORAGE_KEY_BOOKMARKS);
-      bookmarks = raw ? (JSON.parse(raw) as NavRef[]) : [];
+      bookmarks = !raw ? [] : raw.startsWith('[')
+        ? (JSON.parse(raw) as NavRef[])
+        : raw.split('|').map(each => /^(\S+) (\d+)(?: (\S+))?(?: (\S+))?$/.exec(each)).filter(each => each !== null)
+          .map(([, book, chapter, url, display]) => ({ book, chapter: Number(chapter), url, display }));
     } catch { bookmarks = []; }
-    try {
-      alphabetical = localStorage.getItem(STORAGE_KEY_ALPHABETICAL) === 'true';
-    } catch { alphabetical = false; }
+    alphabetical = readPref(STORAGE_KEY_ALPHABETICAL) === 'true';
+    // Bookmarks made before they were shared are only in this site's localStorage, and without their page names:
+    // share them now, with their page names where this page has the list of books.
+    if (raw.startsWith('[') || bookmarks.some(ref => !ref.url && getBook(ref.book))) saveBookmarks();
   }
 
   function saveBookmarks() {
-    try { localStorage.setItem(STORAGE_KEY_BOOKMARKS, JSON.stringify(bookmarks)); } catch {}
+    writePref(STORAGE_KEY_BOOKMARKS, bookmarks.map(ref => {
+      const book = getBook(ref.book);
+      const url = book?.url ?? ref.url;
+      const display = book?.displayAbbr ?? ref.display;
+      return [ref.book, ref.chapter, ...(url ? [url] : []), ...(url && display && display !== ref.book ? [display] : [])].join(' ');
+    }).join('|'));
   }
 
   function saveAlphabetical() {
-    try { localStorage.setItem(STORAGE_KEY_ALPHABETICAL, String(alphabetical)); } catch {}
+    writePref(STORAGE_KEY_ALPHABETICAL, String(alphabetical));
   }
 
   function refsEqual(a: NavRef, b: NavRef): boolean {
@@ -418,12 +432,12 @@ export function createBibleNavModule(delegator: Delegator): AppModule {
 
   function refLabel(ref: NavRef): string {
     const book = getBook(ref.book);
-    return `${book?.displayAbbr ?? ref.book}\u00a0${ref.chapter}`;
+    return `${book?.displayAbbr ?? ref.display ?? ref.book}\u00a0${ref.chapter}`;
   }
 
   function refHref(ref: NavRef): string {
-    const book = getBook(ref.book);
-    return book ? `/-/${book.url}/${ref.chapter}` : '#';
+    const url = getBook(ref.book)?.url ?? ref.url;
+    return url ? chapterUrl(url, ref.chapter) : '#';
   }
 
   // ---- DOM setup ------------------------------------------------------------
@@ -470,8 +484,12 @@ export function createBibleNavModule(delegator: Delegator): AppModule {
     if (!container) return;
 
     const cur = getCurrentRef();
+    const chip = (ref: NavRef, bmIdx: number, labelHtml: string) =>
+      `<span class="nav-ref-chip"><a class="nav-ref-btn nav-ref-btn--with-remove" href="${escHtml(refHref(ref))}">${labelHtml}</a><button type="button" class="nav-ref-chip-remove" aria-label="Remove bookmark ${escHtml(refLabel(ref))}" data-nav-remove-top-bookmark="${bmIdx}">&times;</button></span>`;
+    // Off the chapter pages (word and note pages, the home page): the picker, then the bookmarks.
     if (!cur) {
-      container.innerHTML = `<button type="button" class="nav-ref-btn" popovertarget="bible-nav-popover" data-nav-slot="current">Bible</button>`;
+      container.innerHTML = `<button type="button" class="nav-ref-btn" popovertarget="bible-nav-popover" data-nav-slot="current">Bible</button>`
+        + bookmarks.map((ref, i) => chip(ref, i, `<span class="nav-radio nav-radio--enabled" aria-hidden="true">○</span>${escHtml(refLabel(ref))}`)).join('');
       return;
     }
 
@@ -502,9 +520,7 @@ export function createBibleNavModule(delegator: Delegator): AppModule {
 
       const labelHtml = `<span class="${radioClass}" aria-hidden="true">${radioSymbol}</span>${escHtml(refLabel(ref))}`;
 
-      if (!isCurrent) {
-        return `<span class="nav-ref-chip"><a class="nav-ref-btn nav-ref-btn--with-remove" href="${escHtml(refHref(ref))}">${labelHtml}</a><button type="button" class="nav-ref-chip-remove" aria-label="Remove bookmark ${escHtml(refLabel(ref))}" data-nav-remove-top-bookmark="${bmIdx}">&times;</button></span>`;
-      }
+      if (!isCurrent) return chip(ref, bmIdx, labelHtml);
 
       const slotData = isCurrent ? 'current' : String(bmIdx);
       return `<button type="button" class="nav-ref-btn" popovertarget="bible-nav-popover" data-nav-book="${escHtml(ref.book)}" data-nav-chapter="${ref.chapter}" data-nav-slot="${slotData}">${labelHtml}</button>`;

@@ -14,7 +14,10 @@ export const SHARED_PREF_COOKIES: Record<string, string> = {
   'servewell-module-reverent-capitals': 'sw-reverent-capitals',
   'servewell-nt-text': 'sw-nt-text',
   // The chapter read last ("Jhn 3"), for the Bible picker on word and note pages. Not needed before drawing.
-  'servewell-nav-last': 'sw-nav-last'
+  'servewell-nav-last': 'sw-nav-last',
+  // The Bible picker's bookmarks ("Jhn 3|Gen 1") and order of books, so word and note pages show them too.
+  'servewell-nav-bookmarks': 'sw-nav-bookmarks',
+  'servewell-nav-alphabetical': 'sw-nav-alphabetical'
 };
 
 const ONE_YEAR_SECONDS = 365 * 24 * 60 * 60;
