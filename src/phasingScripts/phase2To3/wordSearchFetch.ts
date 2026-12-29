@@ -9,6 +9,7 @@ import {
   type WordIndex,
   extractVerseRef,
   getFileNamesForLemma,
+  mentionsAny,
 } from './wordSearchLogic';
 import type { VerseText } from './majorityVerseText';
 
@@ -239,7 +240,8 @@ export function fetchWordFile(fileName: string): Promise<LoadedWordData | null> 
 }
 
 /** Fetch all non-overflow files for a lemma; return combined verse set + total instances. */
-export async function fetchLemmaFiles(lemma: string, idx: WordIndex): Promise<{
+/** typed: the words as typed for this lemma ("men" for "man"), for the related pages' verses; see mentionsAny. */
+export async function fetchLemmaFiles(lemma: string, idx: WordIndex, typed: readonly string[] = []): Promise<{
   verseSet: Set<string>;
   primaryVerseSet: Set<string>;
   totalInstances: number;
@@ -293,11 +295,14 @@ export async function fetchLemmaFiles(lemma: string, idx: WordIndex): Promise<{
   // crossRef breadth causing false positives).
   const primaryVerseSet = new Set(verseSet);
 
-  // Add crossRef verses to the full verseSet (used for single-word display).
+  // Add crossRef verses to the full verseSet (used for single-word display), and to primaryVerseSet where the verse's
+  // Traditional text has the word itself.
   for (const r of crossRefResults) {
     if (!r) continue;
     for (const [vr, rendering] of r.byVerse) {
       verseSet.add(vr);
+      const tradText = r.tradByVerse.get(vr);
+      if (tradText && mentionsAny(tradText, [lemma, ...typed])) primaryVerseSet.add(vr);
       if (!sampleByVerse.has(vr)) sampleByVerse.set(vr, rendering);
       const lit = r.litByVerse.get(vr);
       if (lit && !litByVerse.has(vr)) litByVerse.set(vr, lit);

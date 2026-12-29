@@ -17,6 +17,7 @@ import {
   sortByRarity,
   bestMatchCount,
   findTraditionalWord,
+  mentionsAny,
   textsToShow,
   suggestSimilarWords,
   type WordIndex,
@@ -360,6 +361,14 @@ describe('Eclectic and Majority text', () => {
     expect(textsToShow(early, common, 'both', words('enemies'))).toHaveLength(2);
     expect(textsToShow(early, undefined, 'both', words('enemies'))).toEqual([{ text: early }]);
     expect(textsToShow('', undefined, 'early', [])).toEqual([]);
+  });
+
+  it('tells whether a verse has a typed word, with -s or -es', () => {
+    expect(mentionsAny('the Son of Man has nowhere to lay His head', ['man'])).toBe(true);
+    expect(mentionsAny('He made them male and female', ['man'])).toBe(false);
+    expect(mentionsAny('like other men', ['man', 'men'])).toBe(true);
+    expect(mentionsAny('stones of Jerusalem', ['stone'])).toBe(true);
+    expect(mentionsAny('anything', [])).toBe(false);
   });
 
   it('finds traditional words in any form', () => {

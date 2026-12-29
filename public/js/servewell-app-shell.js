@@ -4021,6 +4021,10 @@ ${bodyText}` : prefix : bodyText;
     return { kind: "unresolved" };
   }
   var NAME_PAGES = { yahweh: "lord", jehovah: "lord", yah: "lord_5" };
+  function mentionsAny(trad, words) {
+    const escaped = [...new Set(words.filter(Boolean))].map((word) => word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+    return escaped.length > 0 && new RegExp(`\\b(?:${escaped.join("|")})(?:e?s)?\\b`, "i").test(trad);
+  }
   function findTraditionalWord(token, tradIndex) {
     const lower = token.toLowerCase();
     if (Object.hasOwn(NAME_PAGES, lower)) return NAME_PAGES[lower];
@@ -4292,7 +4296,7 @@ ${bodyText}` : prefix : bodyText;
     fileCache.set(fileName, p);
     return p;
   }
-  async function fetchLemmaFiles(lemma, idx) {
+  async function fetchLemmaFiles(lemma, idx, typed = []) {
     const names = getFileNamesForLemma(lemma, idx);
     const primaryResults = await Promise.all(names.map(fetchWordFile));
     const primaryNameSet = new Set(names);
@@ -4324,6 +4328,8 @@ ${bodyText}` : prefix : bodyText;
       if (!r2) continue;
       for (const [vr, rendering] of r2.byVerse) {
         verseSet.add(vr);
+        const tradText = r2.tradByVerse.get(vr);
+        if (tradText && mentionsAny(tradText, [lemma, ...typed])) primaryVerseSet.add(vr);
         if (!sampleByVerse.has(vr)) sampleByVerse.set(vr, rendering);
         const lit = r2.litByVerse.get(vr);
         if (lit && !litByVerse.has(vr)) litByVerse.set(vr, lit);
@@ -5548,7 +5554,8 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     const primary = sorted[0];
     setStatus(`Searching "${sorted.join(" + ")}"\u2026`);
     void showSimilarWords(suggestFor, searchId);
-    const fetchPromises = new Map(sorted.map((lemma) => [lemma, fetchLemmaFiles(lemma, idx)]));
+    const typedFor = (lemma) => resolutions.filter((r2) => r2.res.kind === "resolved" && r2.res.lemma === lemma).map((r2) => r2.token.toLowerCase());
+    const fetchPromises = new Map(sorted.map((lemma) => [lemma, fetchLemmaFiles(lemma, idx, typedFor(lemma))]));
     const [primaryResult] = await Promise.all([fetchPromises.get(primary), majorityReady]);
     if (searchId !== activeSearchId) return;
     if (!primaryResult || primaryResult.verseSet.size === 0) {

@@ -1196,7 +1196,8 @@ async function handleInput(rawQuery: string): Promise<void> {
   void showSimilarWords(suggestFor, searchId);
 
   // Launch all fetches in parallel immediately; use primary result first
-  const fetchPromises = new Map(sorted.map((lemma) => [lemma, fetchLemmaFiles(lemma, idx!)]));
+  const typedFor = (lemma: string) => resolutions.filter(r => r.res.kind === 'resolved' && r.res.lemma === lemma).map(r => r.token.toLowerCase());
+  const fetchPromises = new Map(sorted.map((lemma) => [lemma, fetchLemmaFiles(lemma, idx!, typedFor(lemma))]));
 
   // Wait for the primary (rarest) word
   const [primaryResult] = await Promise.all([fetchPromises.get(primary)!, majorityReady]);
