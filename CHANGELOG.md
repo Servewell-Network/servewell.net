@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.1.43](https://github.com/Servewell-Network/servewell.net/compare/v0.1.42...v0.1.43) (2026-12-29)
+
+
+### Bug Fixes
+
+* words for human beings are translated more consistently in the Literal text ([74cf7d7](https://github.com/Servewell-Network/servewell.net/commit/74cf7d799ec348427bef09ebc0d630a7bbbaa1da))
+
 ## [0.1.42](https://github.com/Servewell-Network/servewell.net/compare/v0.1.41...v0.1.42) (2026-12-29)
 
 ## [0.1.41](https://github.com/Servewell-Network/servewell.net/compare/v0.1.40...v0.1.41) (2026-12-29)
