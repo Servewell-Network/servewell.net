@@ -517,13 +517,13 @@ function renderLiteralPane(snippet: Snippet, idPrefix = ''): string {
         { label: 'Occurrences', value: morpheme.OccurrencesFile },
         { label: "Strong's Root", value: morpheme.OriginalRootStrongsID },
         { label: 'Root Script', value: morpheme.OriginalRootScript },
+        { label: 'Instance ID', value: morpheme.MorphemeId },
         { label: 'Grammar', value: morpheme.OriginalMorphemeGrammar },
         { label: 'Transliteration', value: morpheme.OriginalMorphemeTransliteration },
         { label: 'Original Script', value: morpheme.OriginalMorphemeScript },
         { label: 'Grammar Code', value: morpheme.OriginalMorphemeGrammarCode },
         { label: 'Source', value: morpheme.Source },
         { label: 'Language', value: morpheme.OriginalLanguage },
-        { label: 'Instance ID', value: morpheme.MorphemeId },
         { label: 'Version Type', value: 'Literal' }
       ];
 
@@ -560,13 +560,13 @@ function renderTraditionalPane(snippet: Snippet, idPrefix = ''): string {
       { label: 'Occurrences', value: morpheme.OccurrencesFile },
       { label: "Strong's Root", value: morpheme.OriginalRootStrongsID },
       { label: 'Root Script', value: morpheme.OriginalRootScript },
+      { label: 'Instance ID', value: morpheme.MorphemeId },
       { label: 'Grammar', value: morpheme.OriginalMorphemeGrammar },
       { label: 'Transliteration', value: morpheme.OriginalMorphemeTransliteration },
       { label: 'Original Script', value: morpheme.OriginalMorphemeScript },
       { label: 'Grammar Code', value: morpheme.OriginalMorphemeGrammarCode },
       { label: 'Source', value: morpheme.Source },
-      { label: 'Language', value: morpheme.OriginalLanguage },
-      { label: 'Instance ID', value: morpheme.MorphemeId }
+      { label: 'Language', value: morpheme.OriginalLanguage }
     ]);
   }
 
