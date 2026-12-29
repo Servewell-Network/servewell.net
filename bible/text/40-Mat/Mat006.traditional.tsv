@@ -121,7 +121,7 @@ Mat6:5	Mat6:5.t5	word	when	G3752	Mat6:5.02
 Mat6:5	Mat6:5.t6	word	you	G4336	Mat6:5.03		
 Mat6:5	Mat6:5.t7	word	pray,	G4336	Mat6:5.03		
 Mat6:5	Mat6:5.t8	word	do	G1510	Mat6:5.05		
-Mat6:5	Mat6:5.t9	word	not	G1510	Mat6:5.05		
+Mat6:5	Mat6:5.t9	word	not	G3756	Mat6:5.04		
 Mat6:5	Mat6:5.t10	word	be	G1510	Mat6:5.05		
 Mat6:5	Mat6:5.t11	word	like	G5613	Mat6:5.06		
 Mat6:5	Mat6:5.t12	word	the	G3588	Mat6:5.07		
@@ -320,7 +320,7 @@ Mat6:15	Mat6:15.t1	word	But	G1161	Mat6:15.02
 Mat6:15	Mat6:15.t2	word	if	G1437	Mat6:15.01		
 Mat6:15	Mat6:15.t3	word	you	G863	Mat6:15.04		
 Mat6:15	Mat6:15.t4	word	do	G863	Mat6:15.04		
-Mat6:15	Mat6:15.t5	word	not	G863	Mat6:15.04		
+Mat6:15	Mat6:15.t5	word	not	G3361	Mat6:15.03		
 Mat6:15	Mat6:15.t6	word	forgive	G863	Mat6:15.04		
 Mat6:15	Mat6:15.t7	word	men	G444	Mat6:15.06		
 Mat6:15	Mat6:15.t8	word	their	G846	Mat6:15.09		
@@ -380,7 +380,7 @@ Mat6:18	Mat6:18.t2	word	that	G3704	Mat6:18.01
 Mat6:18	Mat6:18.t3	word	[your]	G3522	None		
 Mat6:18	Mat6:18.t4	word	fasting	G3522	Mat6:18.06		
 Mat6:18	Mat6:18.t5	word	will	G5316	Mat6:18.03		
-Mat6:18	Mat6:18.t6	word	not	G5316	Mat6:18.03		
+Mat6:18	Mat6:18.t6	word	not	G3361	Mat6:18.02		
 Mat6:18	Mat6:18.t7	word	be	G5316	Mat6:18.03		
 Mat6:18	Mat6:18.t8	word	obvious	G5316	Mat6:18.03		
 Mat6:18	Mat6:18.t9	word	to	G444	Mat6:18.05		

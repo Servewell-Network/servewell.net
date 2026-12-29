@@ -22,7 +22,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co14:2	1Co14:2.t6	word	a	G1100			1Co14:2.01+1Co14:2.09
 1Co14:2	1Co14:2.t7	word	tongue	G1100	1Co14:2.04		
 1Co14:2	1Co14:2.t8	word	does	G2980	1Co14:2.03		
-1Co14:2	1Co14:2.t9	word	not	G2980	1Co14:2.03		
+1Co14:2	1Co14:2.t9	word	not	G3756	1Co14:2.05		
 1Co14:2	1Co14:2.t10	word	speak	G2980	1Co14:2.03		
 1Co14:2	1Co14:2.t11	word	to	G444	1Co14:2.06		
 1Co14:2	1Co14:2.t12	word	men,	G444	1Co14:2.06		
@@ -378,7 +378,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co14:17	1Co14:17.t10	word	other	G2087	1Co14:17.08		
 1Co14:17	1Co14:17.t11	word	one	G2087	1Co14:17.08		
 1Co14:17	1Co14:17.t12	word	is	G3618	1Co14:17.10		
-1Co14:17	1Co14:17.t13	word	not	G3618	1Co14:17.10		
+1Co14:17	1Co14:17.t13	word	not	G3756	1Co14:17.09		
 1Co14:17	1Co14:17.t14	word	edified.	G3618	1Co14:17.10		
 1Co14:18	1Co14:18.t1	Paragraph Start					
 1Co14:18	1Co14:18.t2	word	I	G2168	1Co14:18.01		
@@ -731,7 +731,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co14:34	1Co14:34.t9	word	churches.	G1577	1Co14:34.06		
 1Co14:34	1Co14:34.t10	word	They	G846	1Co14:34.14		
 1Co14:34	1Co14:34.t11	word	are	G2010	1Co14:34.10		
-1Co14:34	1Co14:34.t12	word	not	G2010	1Co14:34.10		
+1Co14:34	1Co14:34.t12	word	not	G3756	1Co14:34.08		
 1Co14:34	1Co14:34.t13	word	permitted	G2010	1Co14:34.10		
 1Co14:34	1Co14:34.t14	word	to	G2980	1Co14:34.11		
 1Co14:34	1Co14:34.t15	word	speak,	G2980	1Co14:34.12		

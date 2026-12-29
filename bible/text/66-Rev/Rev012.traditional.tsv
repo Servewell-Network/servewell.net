@@ -190,7 +190,7 @@ Rev12:8	Rev12:8.t1	word	[But]	G2532	None
 Rev12:8	Rev12:8.t2	word	[the	G2480	None		
 Rev12:8	Rev12:8.t3	word	dragon]	G2480	None		
 Rev12:8	Rev12:8.t4	word	was	G2480	Rev12:8.03		
-Rev12:8	Rev12:8.t5	word	not	G2480	Rev12:8.03		
+Rev12:8	Rev12:8.t5	word	not	G3756	Rev12:8.02		
 Rev12:8	Rev12:8.t6	word	strong	G2480	Rev12:8.03		
 Rev12:8	Rev12:8.t7	word	enough,	G2480	Rev12:8.03		
 Rev12:8	Rev12:8.t8	word	[and]	G3761	None		
@@ -317,7 +317,7 @@ Rev12:11	Rev12:11.t20	Paragraph Start
 Rev12:11	Rev12:11.t21	word	And	G2532	Rev12:11.17		
 Rev12:11	Rev12:11.t22	word	they	G25	Rev12:11.19		
 Rev12:11	Rev12:11.t23	word	did	G25	Rev12:11.19		
-Rev12:11	Rev12:11.t24	word	not	G25	Rev12:11.19		
+Rev12:11	Rev12:11.t24	word	not	G3756	Rev12:11.18		
 Rev12:11	Rev12:11.t25	word	love	G25	Rev12:11.19		
 Rev12:11	Rev12:11.t26	word	their	G846	Rev12:11.22		
 Rev12:11	Rev12:11.t27	word	lives	G5590	Rev12:11.21		

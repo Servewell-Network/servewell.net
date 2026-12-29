@@ -346,7 +346,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn3:14	1Jn3:14.t18	word	[one	G3588	None		
 1Jn3:14	1Jn3:14.t19	word	who]	G3588	None		
 1Jn3:14	1Jn3:14.t20	word	does	G25	1Jn3:14.17		
-1Jn3:14	1Jn3:14.t21	word	not	G25	1Jn3:14.17		
+1Jn3:14	1Jn3:14.t21	word	not	G3361	1Jn3:14.16		
 1Jn3:14	1Jn3:14.t22	word	love	G25	1Jn3:14.17		
 1Jn3:14	1Jn3:14.t23	word	remains	G3306	1Jn3:14.20		
 1Jn3:14	1Jn3:14.t24	word	in	G1722	1Jn3:14.21		
@@ -481,7 +481,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn3:21	1Jn3:21.t4	word	our	G1473	1Jn3:21.05		
 1Jn3:21	1Jn3:21.t5	word	hearts	G2588	1Jn3:21.04		
 1Jn3:21	1Jn3:21.t6	word	do	G2607	1Jn3:21.07		
-1Jn3:21	1Jn3:21.t7	word	not	G2607	1Jn3:21.07		
+1Jn3:21	1Jn3:21.t7	word	not	G3361	1Jn3:21.06		
 1Jn3:21	1Jn3:21.t8	word	condemn	G2607	1Jn3:21.07		
 1Jn3:21	1Jn3:21.t9	word	[us],	G2607	None		
 1Jn3:21	1Jn3:21.t10	word	we	G2192	1Jn3:21.10		

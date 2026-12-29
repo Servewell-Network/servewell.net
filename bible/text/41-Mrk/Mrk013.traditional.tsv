@@ -247,7 +247,7 @@ Mrk13:11	Mrk13:11.t25	word	time,	G5610	Mrk13:11.21
 Mrk13:11	Mrk13:11.t26	word	for	G1063	Mrk13:11.25		
 Mrk13:11	Mrk13:11.t27	word	it	G1510	Mrk13:11.26		
 Mrk13:11	Mrk13:11.t28	word	will	G1510	Mrk13:11.26		
-Mrk13:11	Mrk13:11.t29	word	not	G1510	Mrk13:11.26		
+Mrk13:11	Mrk13:11.t29	word	not	G3756	Mrk13:11.24		
 Mrk13:11	Mrk13:11.t30	word	be	G1510	Mrk13:11.26		
 Mrk13:11	Mrk13:11.t31	word	you	G4771	Mrk13:11.05		
 Mrk13:11	Mrk13:11.t32	word	speaking,	G2980	Mrk13:11.29		
@@ -316,7 +316,7 @@ Mrk13:14	Mrk13:14.t13	word	standing	G2476	Mrk13:14.14
 Mrk13:14	Mrk13:14.t14	word	where	G3699	Mrk13:14.15		
 Mrk13:14	Mrk13:14.t15	word	it	G1163	Mrk13:14.17		
 Mrk13:14	Mrk13:14.t16	word	should	G1163	Mrk13:14.17		
-Mrk13:14	Mrk13:14.t17	word	not	G1163	Mrk13:14.17		
+Mrk13:14	Mrk13:14.t17	word	not	G3756	Mrk13:14.16		
 Mrk13:14	Mrk13:14.t18	word	be	G1163	Mrk13:14.17		
 Mrk13:14	Mrk13:14.t19	Footnotes	Or <i>where he should not be</i>				
 Mrk13:14	Mrk13:14.t20	word	({let}	G3588	None		
@@ -345,7 +345,7 @@ Mrk13:15	Mrk13:15.t8	word	back	G2597	Mrk13:15.07
 Mrk13:15	Mrk13:15.t9	word	inside	G2597	Mrk13:15.07		
 Mrk13:15	Mrk13:15.t10	word	to	G142	Mrk13:15.13		
 Mrk13:15	Mrk13:15.t11	word	retrieve	G142	Mrk13:15.13		
-Mrk13:15	Mrk13:15.t12	word	anything	G5100	Mrk13:15.14		
+Mrk13:15	Mrk13:15.t12	word	anything	G3361	Mrk13:15.06		
 Mrk13:15	Mrk13:15.t13	word	from	G1537	Mrk13:15.15		
 Mrk13:15	Mrk13:15.t14	word	his	G846	Mrk13:15.18		
 Mrk13:15	Mrk13:15.t15	word	house.	G3614	Mrk13:15.17		
@@ -407,7 +407,7 @@ Mrk13:20	Mrk13:20.t1	word	If	G1487	Mrk13:20.02
 Mrk13:20	Mrk13:20.t2	word	[the]	G2962	None		
 Mrk13:20	Mrk13:20.t3	word	Lord	G2962	Mrk13:20.05		
 Mrk13:20	Mrk13:20.t4	word	had	G2856	Mrk13:20.04		
-Mrk13:20	Mrk13:20.t5	word	not	G2856	Mrk13:20.04		
+Mrk13:20	Mrk13:20.t5	word	not	G3361	Mrk13:20.03		
 Mrk13:20	Mrk13:20.t6	word	cut	G2856	Mrk13:20.04		
 Mrk13:20	Mrk13:20.t7	word	short	G2856	Mrk13:20.04		
 Mrk13:20	Mrk13:20.t8	word	those	G3588	Mrk13:20.06		
@@ -509,7 +509,7 @@ Mrk13:24	Mrk13:24.t18	word	and	G2532	Mrk13:24.13
 Mrk13:24	Mrk13:24.t19	word	the	G3588	Mrk13:24.14		
 Mrk13:24	Mrk13:24.t20	word	moon	G4582	Mrk13:24.15		
 Mrk13:24	Mrk13:24.t21	word	will	G1325	Mrk13:24.17		
-Mrk13:24	Mrk13:24.t22	word	not	G1325	Mrk13:24.17		
+Mrk13:24	Mrk13:24.t22	word	not	G3756	Mrk13:24.16		
 Mrk13:24	Mrk13:24.t23	word	give	G1325	Mrk13:24.17		
 Mrk13:24	Mrk13:24.t24	word	its	G846	Mrk13:24.20		
 Mrk13:24	Mrk13:24.t25	word	light;	G5338	Mrk13:24.19		

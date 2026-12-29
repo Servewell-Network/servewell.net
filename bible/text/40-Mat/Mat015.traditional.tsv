@@ -26,7 +26,7 @@ Mat15:2	Mat15:2.t9	word	the	G3588	Mat15:2.09
 Mat15:2	Mat15:2.t10	word	elders?	G4245	Mat15:2.10		
 Mat15:2	Mat15:2.t11	word	They	G3538	Mat15:2.13		
 Mat15:2	Mat15:2.t12	word	do	G3538	Mat15:2.13		
-Mat15:2	Mat15:2.t13	word	not	G3538	Mat15:2.13		
+Mat15:2	Mat15:2.t13	word	not	G3756	Mat15:2.11		
 Mat15:2	Mat15:2.t14	word	wash	G3538	Mat15:2.13		
 Mat15:2	Mat15:2.t15	word	their	G846	Mat15:2.16		
 Mat15:2	Mat15:2.t16	word	hands	G5495	Mat15:2.15		
@@ -182,7 +182,7 @@ Mat15:10	Mat15:10.t15	word	understand.	G4920	Mat15:10.09
 Mat15:11	Mat15:11.t1	word	A	G3588			Mat15:11.02+Mat15:11.05+Mat15:11.08+Mat15:11.11+Mat15:11.14+Mat15:11.18
 Mat15:11	Mat15:11.t2	word	man	G444	Mat15:11.09		
 Mat15:11	Mat15:11.t3	word	is	G2840	Mat15:11.07		
-Mat15:11	Mat15:11.t4	word	not	G2840	Mat15:11.07		
+Mat15:11	Mat15:11.t4	word	not	G3756	Mat15:11.01		
 Mat15:11	Mat15:11.t5	word	defiled	G2840	Mat15:11.07		
 Mat15:11	Mat15:11.t6	word	by	G3588	Mat15:11.02		
 Mat15:11	Mat15:11.t7	word	what	G3588	Mat15:11.02		
@@ -283,7 +283,7 @@ Mat15:16	Mat15:16.t9	word	asked.	G2036	Mat15:16.04
 Mat15:17	Mat15:17.t1	Paragraph Start					
 Mat15:17	Mat15:17.t2	word	“Do	G3539	Mat15:17.02		
 Mat15:17	Mat15:17.t3	word	you	G3539	Mat15:17.02		
-Mat15:17	Mat15:17.t4	word	not	G3539	Mat15:17.02		
+Mat15:17	Mat15:17.t4	word	not	G3756	Mat15:17.01		
 Mat15:17	Mat15:17.t5	word	yet	G3539	Mat15:17.02		
 Mat15:17	Mat15:17.t6	word	realize	G3539	Mat15:17.02		
 Mat15:17	Mat15:17.t7	word	that	G3754	Mat15:17.03		
@@ -347,7 +347,7 @@ Mat15:20	Mat15:20.t9	word	with	G449	Mat15:20.09
 Mat15:20	Mat15:20.t10	word	unwashed	G449	Mat15:20.09		
 Mat15:20	Mat15:20.t11	word	hands	G5495	Mat15:20.10		
 Mat15:20	Mat15:20.t12	word	does	G2840	Mat15:20.13		
-Mat15:20	Mat15:20.t13	word	not	G2840	Mat15:20.13		
+Mat15:20	Mat15:20.t13	word	not	G3756	Mat15:20.12		
 Mat15:20	Mat15:20.t14	word	defile	G2840	Mat15:20.13		
 Mat15:20	Mat15:20.t15	word	[him].”	G444	None		
 Mat15:20	Mat15:20.t16	End Text	</span>				

@@ -51,7 +51,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co7:2	2Co7:2.t23	word	one.	G3762	2Co7:2.07		
 2Co7:3	2Co7:3.t1	word	I	G3004	2Co7:3.04		
 2Co7:3	2Co7:3.t2	word	do	G3004	2Co7:3.04		
-2Co7:3	2Co7:3.t3	word	not	G3004	2Co7:3.04		
+2Co7:3	2Co7:3.t3	word	not	G3756	2Co7:3.03		
 2Co7:3	2Co7:3.t4	word	say	G3004	2Co7:3.04		
 2Co7:3	2Co7:3.t5	word	this	G3004	2Co7:3.04		
 2Co7:3	2Co7:3.t6	word	to	G4314	2Co7:3.01		
@@ -185,7 +185,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co7:8	2Co7:8.t10	word	letter,	G1992	2Co7:8.08		
 2Co7:8	2Co7:8.t11	word	I	G3338	2Co7:8.10		
 2Co7:8	2Co7:8.t12	word	do	G3338	2Co7:8.10		
-2Co7:8	2Co7:8.t13	word	not	G3338	2Co7:8.10		
+2Co7:8	2Co7:8.t13	word	not	G3756	2Co7:8.09		
 2Co7:8	2Co7:8.t14	word	regret	G3338	2Co7:8.10		
 2Co7:8	2Co7:8.t15	word	[it].	G3338	None		
 2Co7:8	2Co7:8.t16	word	Although	G2532	2Co7:8.12		
@@ -238,7 +238,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co7:9	2Co7:9.t28	word	and	G2443	2Co7:9.15		
 2Co7:9	2Co7:9.t29	word	so	G2443	2Co7:9.15		
 2Co7:9	2Co7:9.t30	word	were	G2210	2Co7:9.18		
-2Co7:9	2Co7:9.t31	word	not	G2210	2Co7:9.18		
+2Co7:9	2Co7:9.t31	word	not	G3367	2Co7:9.17		
 2Co7:9	2Co7:9.t32	word	harmed	G2210	2Co7:9.18		
 2Co7:9	2Co7:9.t33	word	in	G1722	2Co7:9.16		
 2Co7:9	2Co7:9.t34	word	[any	G3367	None		

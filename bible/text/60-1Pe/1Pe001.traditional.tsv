@@ -286,7 +286,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Pe1:12	1Pe1:12.t7	word	that	G3754	1Pe1:12.03		
 1Pe1:12	1Pe1:12.t8	word	they	G1247	1Pe1:12.08		
 1Pe1:12	1Pe1:12.t9	word	were	G1247	1Pe1:12.08		
-1Pe1:12	1Pe1:12.t10	word	not	G1247	1Pe1:12.08		
+1Pe1:12	1Pe1:12.t10	word	not	G3756	1Pe1:12.04		
 1Pe1:12	1Pe1:12.t11	word	serving	G1247	1Pe1:12.08		
 1Pe1:12	1Pe1:12.t12	word	themselves,	G1438	1Pe1:12.05		
 1Pe1:12	1Pe1:12.t13	word	but	G1161	1Pe1:12.07		
@@ -354,7 +354,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Pe1:14	1Pe1:14.t2	word	obedient	G5218	1Pe1:14.03		
 1Pe1:14	1Pe1:14.t3	word	children,	G5043	1Pe1:14.02		
 1Pe1:14	1Pe1:14.t4	word	do	G4964	1Pe1:14.05		
-1Pe1:14	1Pe1:14.t5	word	not	G4964	1Pe1:14.05		
+1Pe1:14	1Pe1:14.t5	word	not	G3361	1Pe1:14.04		
 1Pe1:14	1Pe1:14.t6	word	conform	G4964	1Pe1:14.05		
 1Pe1:14	1Pe1:14.t7	word	to	G3588	1Pe1:14.06		
 1Pe1:14	1Pe1:14.t8	word	the	G3588			1Pe1:14.06+1Pe1:14.09
@@ -419,7 +419,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Pe1:18	1Pe1:18.t4	word	that	G3754	1Pe1:18.02		
 1Pe1:18	1Pe1:18.t5	word	it	G5349	1Pe1:18.04		
 1Pe1:18	1Pe1:18.t6	word	was	G5349	1Pe1:18.04		
-1Pe1:18	1Pe1:18.t7	word	not	G5349	1Pe1:18.04		
+1Pe1:18	1Pe1:18.t7	word	not	G3756	1Pe1:18.03		
 1Pe1:18	1Pe1:18.t8	word	with	G5349	1Pe1:18.04		
 1Pe1:18	1Pe1:18.t9	word	perishable	G5349	1Pe1:18.04		
 1Pe1:18	1Pe1:18.t10	word	things	G5349	1Pe1:18.04		

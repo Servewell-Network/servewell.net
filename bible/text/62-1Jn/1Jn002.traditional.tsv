@@ -85,7 +85,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn2:4	1Jn2:4.t6	word	Him,”	G846	1Jn2:4.05		
 1Jn2:4	1Jn2:4.t7	word	[but]	G2532	None		
 1Jn2:4	1Jn2:4.t8	word	does	G5083	1Jn2:4.11		
-1Jn2:4	1Jn2:4.t9	word	not	G5083	1Jn2:4.11		
+1Jn2:4	1Jn2:4.t9	word	not	G3361	1Jn2:4.10		
 1Jn2:4	1Jn2:4.t10	word	keep	G5083	1Jn2:4.11		
 1Jn2:4	1Jn2:4.t11	word	His	G846	1Jn2:4.09		
 1Jn2:4	1Jn2:4.t12	word	commandments,	G1785	1Jn2:4.08		
@@ -141,7 +141,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn2:7	1Jn2:7.t3	word	Beloved,	G27	1Jn2:7.01		
 1Jn2:7	1Jn2:7.t4	word	I	G1125	1Jn2:7.05		
 1Jn2:7	1Jn2:7.t5	word	am	G1125	1Jn2:7.05		
-1Jn2:7	1Jn2:7.t6	word	not	G1125	1Jn2:7.05		
+1Jn2:7	1Jn2:7.t6	word	not	G3756	1Jn2:7.02		
 1Jn2:7	1Jn2:7.t7	word	writing	G1125	1Jn2:7.05		
 1Jn2:7	1Jn2:7.t8	word	to	G4771	1Jn2:7.06		
 1Jn2:7	1Jn2:7.t9	word	you	G4771	1Jn2:7.06		
@@ -486,7 +486,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn2:19	1Jn2:19.t6	word	but	G235	1Jn2:19.04		
 1Jn2:19	1Jn2:19.t7	word	they	G1510	1Jn2:19.03		
 1Jn2:19	1Jn2:19.t8	word	did	G1510	1Jn2:19.06		
-1Jn2:19	1Jn2:19.t9	word	not	G1510	1Jn2:19.06		
+1Jn2:19	1Jn2:19.t9	word	not	G3756	1Jn2:19.05		
 1Jn2:19	1Jn2:19.t10	word	belong	G1510	1Jn2:19.06		
 1Jn2:19	1Jn2:19.t11	word	to	G1473	1Jn2:19.06		
 1Jn2:19	1Jn2:19.t12	word	us.	G1473	1Jn2:19.08		
@@ -567,7 +567,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Jn2:22	1Jn2:22.t5	word	if	G1487	1Jn2:22.05		
 1Jn2:22	1Jn2:22.t6	word	[it	G3361	None		
 1Jn2:22	1Jn2:22.t7	word	is]	G3361	None		
-1Jn2:22	1Jn2:22.t8	word	not	G3361	1Jn2:22.06		
+1Jn2:22	1Jn2:22.t8	word	not	G3756	1Jn2:22.11		
 1Jn2:22	1Jn2:22.t9	word	the	G3588	1Jn2:22.07		
 1Jn2:22	1Jn2:22.t10	word	[one	G3588	None		
 1Jn2:22	1Jn2:22.t11	word	who]	G3588	None		

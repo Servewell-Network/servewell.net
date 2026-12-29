@@ -362,7 +362,7 @@ Rom14:15	Rom14:15.t8	word	you	G1033	Rom14:15.07
 Rom14:15	Rom14:15.t9	word	eat],	G1033	None		
 Rom14:15	Rom14:15.t10	word	you	G4043	Rom14:15.07		
 Rom14:15	Rom14:15.t11	word	are	G4043	Rom14:15.12		
-Rom14:15	Rom14:15.t12	word	no	G4043	Rom14:15.12		
+Rom14:15	Rom14:15.t12	word	no	G3756	Rom14:15.09		
 Rom14:15	Rom14:15.t13	word	longer	G4043	Rom14:15.12		
 Rom14:15	Rom14:15.t14	word	acting	G4043	Rom14:15.12		
 Rom14:15	Rom14:15.t15	word	in	G2596	Rom14:15.10		
@@ -516,7 +516,7 @@ Rom14:22	Rom14:22.t15	word	the	G3588			Rom14:22.09+Rom14:22.12
 Rom14:22	Rom14:22.t16	word	[one	G3588	None		
 Rom14:22	Rom14:22.t17	word	who]	G3588	None		
 Rom14:22	Rom14:22.t18	word	does	G2919	Rom14:22.14		
-Rom14:22	Rom14:22.t19	word	not	G2919	Rom14:22.14		
+Rom14:22	Rom14:22.t19	word	not	G3361	Rom14:22.13		
 Rom14:22	Rom14:22.t20	word	condemn	G2919	Rom14:22.14		
 Rom14:22	Rom14:22.t21	word	himself	G1438	Rom14:22.15		
 Rom14:22	Rom14:22.t22	word	by	G1722	Rom14:22.16		

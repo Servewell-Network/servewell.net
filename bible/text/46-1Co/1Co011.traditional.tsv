@@ -166,7 +166,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co11:8	1Co11:8.t1	word	For	G1063	1Co11:8.02		
 1Co11:8	1Co11:8.t2	word	man	G435	1Co11:8.04		
 1Co11:8	1Co11:8.t3	word	did	G1510	1Co11:8.03		
-1Co11:8	1Co11:8.t4	word	not	G1510	1Co11:8.03		
+1Co11:8	1Co11:8.t4	word	not	G3756	1Co11:8.01		
 1Co11:8	1Co11:8.t5	word	come	G1510	1Co11:8.03		
 1Co11:8	1Co11:8.t6	word	from	G1537	1Co11:8.05		
 1Co11:8	1Co11:8.t7	word	woman,	G1135	1Co11:8.06		
@@ -174,7 +174,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co11:8	1Co11:8.t9	word	woman	G1135	1Co11:8.08		
 1Co11:8	1Co11:8.t10	word	from	G1537	1Co11:8.09		
 1Co11:8	1Co11:8.t11	word	man.	G435	1Co11:8.10		
-1Co11:9	1Co11:9.t1	word	Neither	G2532	1Co11:9.01		
+1Co11:9	1Co11:9.t1	word	Neither	G3756	1Co11:9.03		
 1Co11:9	1Co11:9.t2	word	{was}	G435	None		
 1Co11:9	1Co11:9.t3	word	man	G435	1Co11:9.05		
 1Co11:9	1Co11:9.t4	word	created	G2936	1Co11:9.04		
@@ -450,7 +450,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co11:22	1Co11:22.t36	word	you	G4771	1Co11:22.26		
 1Co11:22	1Co11:22.t37	word	for	G1722	1Co11:22.27		
 1Co11:22	1Co11:22.t38	word	this?	G3778	1Co11:22.28		
-1Co11:22	1Co11:22.t39	word	No,	G3756	1Co11:22.04		
+1Co11:22	1Co11:22.t39	word	No,	G3361	1Co11:22.01		
 1Co11:22	1Co11:22.t40	word	I	G1867	1Co11:22.30		
 1Co11:22	1Co11:22.t41	word	will	G1867	1Co11:22.30		
 1Co11:22	1Co11:22.t42	word	not!	G1867	1Co11:22.29		
@@ -671,7 +671,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co11:32	1Co11:32.t14	word	that	G2443	1Co11:32.07		
 1Co11:32	1Co11:32.t15	word	we	G2632	1Co11:32.12		
 1Co11:32	1Co11:32.t16	word	will	G2632	1Co11:32.12		
-1Co11:32	1Co11:32.t17	word	not	G2632	1Co11:32.12		
+1Co11:32	1Co11:32.t17	word	not	G3361	1Co11:32.08		
 1Co11:32	1Co11:32.t18	word	be	G2632	1Co11:32.12		
 1Co11:32	1Co11:32.t19	word	condemned	G2632	1Co11:32.12		
 1Co11:32	1Co11:32.t20	word	with	G4862	1Co11:32.09		

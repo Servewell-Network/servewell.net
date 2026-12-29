@@ -90,7 +90,7 @@ Mrk4:5	Mrk4:5.t6	word	ground,	G4075	Mrk4:5.07
 Mrk4:5	Mrk4:5.t7	word	where	G3699	Mrk4:5.09		
 Mrk4:5	Mrk4:5.t8	word	it	G2192	Mrk4:5.11		
 Mrk4:5	Mrk4:5.t9	word	did	G2192	Mrk4:5.11		
-Mrk4:5	Mrk4:5.t10	word	not	G2192	Mrk4:5.11		
+Mrk4:5	Mrk4:5.t10	word	not	G3756	Mrk4:5.10		
 Mrk4:5	Mrk4:5.t11	word	have	G2192	Mrk4:5.11		
 Mrk4:5	Mrk4:5.t12	word	much	G4183	Mrk4:5.13		
 Mrk4:5	Mrk4:5.t13	word	soil.	G1093	Mrk4:5.12		
@@ -538,7 +538,7 @@ Mrk4:25	Mrk4:25.t7	word	[more].	G846	None
 Mrk4:25	Mrk4:25.t8	word	[But]	G2532	None		
 Mrk4:25	Mrk4:25.t9	word	whoever	G3739	Mrk4:25.01		
 Mrk4:25	Mrk4:25.t10	word	does	G2192	Mrk4:25.10		
-Mrk4:25	Mrk4:25.t11	word	not	G2192	Mrk4:25.10		
+Mrk4:25	Mrk4:25.t11	word	not	G3756	Mrk4:25.09		
 Mrk4:25	Mrk4:25.t12	word	have,	G2192	Mrk4:25.10		
 Mrk4:25	Mrk4:25.t13	word	even	G2532	Mrk4:25.11		
 Mrk4:25	Mrk4:25.t14	word	what	G3739	Mrk4:25.12		
@@ -872,7 +872,7 @@ Mrk4:40	Mrk4:40.t11	word	“Do	G2192	Mrk4:40.10
 Mrk4:40	Mrk4:40.t12	word	you	G2192	Mrk4:40.10		
 Mrk4:40	Mrk4:40.t13	word	still	G2192	Mrk4:40.10		
 Mrk4:40	Mrk4:40.t14	word	have	G2192	Mrk4:40.10		
-Mrk4:40	Mrk4:40.t15	word	no	G2192	Mrk4:40.10		
+Mrk4:40	Mrk4:40.t15	word	no	G3756	Mrk4:40.09		
 Mrk4:40	Mrk4:40.t16	word	faith?”	G4102	Mrk4:40.11		
 Mrk4:40	Mrk4:40.t17	End Text	</span>				
 Mrk4:41	Mrk4:41.t1	Paragraph Start					

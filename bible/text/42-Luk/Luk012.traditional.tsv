@@ -108,7 +108,7 @@ Luk12:4	Luk12:4.t20	word	after	G3326	Luk12:4.15
 Luk12:4	Luk12:4.t21	word	that	G3778	Luk12:4.16		
 Luk12:4	Luk12:4.t22	word	can	G2192	Luk12:4.18		
 Luk12:4	Luk12:4.t23	word	do	G4160	Luk12:4.21		
-Luk12:4	Luk12:4.t24	word	no	G5100	Luk12:4.20		
+Luk12:4	Luk12:4.t24	word	no	G3361	Luk12:4.17		
 Luk12:4	Luk12:4.t25	word	more.	G4053	Luk12:4.19		
 Luk12:5	Luk12:5.t1	word	But	G1161	Luk12:5.02		
 Luk12:5	Luk12:5.t2	word	I	G5263	Luk12:5.01		
@@ -174,7 +174,7 @@ Luk12:7	Luk12:7.t10	word	all	G705	Luk12:7.09
 Luk12:7	Luk12:7.t11	word	numbered.	G705	Luk12:7.09		
 Luk12:7	Luk12:7.t12	word	[So]	G5399	None		
 Luk12:7	Luk12:7.t13	word	do	G5399	Luk12:7.12		
-Luk12:7	Luk12:7.t14	word	not	G5399	Luk12:7.12		
+Luk12:7	Luk12:7.t14	word	not	G3361	Luk12:7.10		
 Luk12:7	Luk12:7.t15	word	be	G5399	Luk12:7.12		
 Luk12:7	Luk12:7.t16	word	afraid;	G5399	Luk12:7.12		
 Luk12:7	Luk12:7.t17	word	you	G1308	Luk12:7.15		
@@ -245,7 +245,7 @@ Luk12:10	Luk12:10.t19	word	the	G3588	Luk12:10.16
 Luk12:10	Luk12:10.t20	word	Holy	G40	Luk12:10.17		
 Luk12:10	Luk12:10.t21	word	Spirit	G4151	Luk12:10.18		
 Luk12:10	Luk12:10.t22	word	will	G863	Luk12:10.21		
-Luk12:10	Luk12:10.t23	word	not	G863	Luk12:10.21		
+Luk12:10	Luk12:10.t23	word	not	G3756	Luk12:10.20		
 Luk12:10	Luk12:10.t24	word	be	G863	Luk12:10.21		
 Luk12:10	Luk12:10.t25	word	forgiven.	G863	Luk12:10.21		
 Luk12:11	Luk12:11.t1	Paragraph Start					
@@ -337,7 +337,7 @@ Luk12:15	Luk12:15.t16	word	for	G3754	Luk12:15.11
 Luk12:15	Luk12:15.t17	word	one’s	G5100	Luk12:15.16		
 Luk12:15	Luk12:15.t18	word	life	G2222	Luk12:15.18		
 Luk12:15	Luk12:15.t19	word	does	G1510	Luk12:15.20		
-Luk12:15	Luk12:15.t20	word	not	G1510	Luk12:15.20		
+Luk12:15	Luk12:15.t20	word	not	G3756	Luk12:15.12		
 Luk12:15	Luk12:15.t21	word	consist	G1510	Luk12:15.20		
 Luk12:15	Luk12:15.t22	word	in	G1722	Luk12:15.13		
 Luk12:15	Luk12:15.t23	word	the	G3588	Luk12:15.14		
@@ -482,7 +482,7 @@ Luk12:21	Luk12:21.t14	word	for	G1438	Luk12:21.04
 Luk12:21	Luk12:21.t15	word	himself	G1438	Luk12:21.04		
 Luk12:21	Luk12:21.t16	word	but	G2532	Luk12:21.05		
 Luk12:21	Luk12:21.t17	word	is	G4147	Luk12:21.09		
-Luk12:21	Luk12:21.t18	word	not	G4147	Luk12:21.09		
+Luk12:21	Luk12:21.t18	word	not	G3361	Luk12:21.06		
 Luk12:21	Luk12:21.t19	word	rich	G4147	Luk12:21.09		
 Luk12:21	Luk12:21.t20	word	toward	G1519	Luk12:21.07		
 Luk12:21	Luk12:21.t21	word	God.”	G2316	Luk12:21.08		
@@ -535,7 +535,7 @@ Luk12:24	Luk12:24.t2	word	the	G3588	Luk12:24.02
 Luk12:24	Luk12:24.t3	word	ravens:	G2876	Luk12:24.03		
 Luk12:24	Luk12:24.t4	word	They	G4687	Luk12:24.06		
 Luk12:24	Luk12:24.t5	word	do	G4687	Luk12:24.06		
-Luk12:24	Luk12:24.t6	word	not	G4687	Luk12:24.06		
+Luk12:24	Luk12:24.t6	word	not	G3756	Luk12:24.05		
 Luk12:24	Luk12:24.t7	word	sow	G4687	Luk12:24.06		
 Luk12:24	Luk12:24.t8	word	[or]	G3761	None		
 Luk12:24	Luk12:24.t9	word	reap,	G2325	Luk12:24.08		
@@ -599,7 +599,7 @@ Luk12:27	Luk12:27.t5	word	lilies	G2918	Luk12:27.03
 Luk12:27	Luk12:27.t6	word	grow:	G837	Luk12:27.05		
 Luk12:27	Luk12:27.t7	word	They	G2872	Luk12:27.07		
 Luk12:27	Luk12:27.t8	word	do	G2872	Luk12:27.07		
-Luk12:27	Luk12:27.t9	word	not	G2872	Luk12:27.07		
+Luk12:27	Luk12:27.t9	word	not	G3756	Luk12:27.06		
 Luk12:27	Luk12:27.t10	word	labor	G2872	Luk12:27.07		
 Luk12:27	Luk12:27.t11	word	[or]	G3761	None		
 Luk12:27	Luk12:27.t12	word	spin.	G3514	Luk12:27.09		
@@ -891,7 +891,7 @@ Luk12:39	Luk12:39.t16	word	coming,	G2064	Luk12:39.13
 Luk12:39	Luk12:39.t17	Footnotes	BYZ and TR include <i>he would have stayed awake, and</i>				
 Luk12:39	Luk12:39.t18	word	he	G863	Luk12:39.15		
 Luk12:39	Luk12:39.t19	word	would	G863	Luk12:39.19		
-Luk12:39	Luk12:39.t20	word	not	G863	Luk12:39.19		
+Luk12:39	Luk12:39.t20	word	not	G3756	Luk12:39.14		
 Luk12:39	Luk12:39.t21	word	have	G863	Luk12:39.19		
 Luk12:39	Luk12:39.t22	word	let	G863	Luk12:39.19		
 Luk12:39	Luk12:39.t23	word	his	G846	Luk12:39.23		
@@ -916,7 +916,7 @@ Luk12:40	Luk12:40.t14	word	an	G3739			Luk12:40.11+Luk12:40.13
 Luk12:40	Luk12:40.t15	word	hour	G5610	Luk12:40.08		
 Luk12:40	Luk12:40.t16	word	you	G1380	Luk12:40.10		
 Luk12:40	Luk12:40.t17	word	do	G1380	Luk12:40.10		
-Luk12:40	Luk12:40.t18	word	not	G1380	Luk12:40.10		
+Luk12:40	Luk12:40.t18	word	not	G3756	Luk12:40.09		
 Luk12:40	Luk12:40.t19	word	expect.”	G1380	Luk12:40.10		
 Luk12:41	Luk12:41.t1	Paragraph Start					
 Luk12:41	Luk12:41.t2	word	“Lord,”	G2962	Luk12:41.06		

@@ -108,7 +108,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Th5:6	1Th5:6.t2	word	then,	G3767	1Th5:6.02		
 1Th5:6	1Th5:6.t3	word	let	G2518	1Th5:6.04		
 1Th5:6	1Th5:6.t4	word	us	G2518	1Th5:6.04		
-1Th5:6	1Th5:6.t5	word	not	G2518	1Th5:6.04		
+1Th5:6	1Th5:6.t5	word	not	G3361	1Th5:6.03		
 1Th5:6	1Th5:6.t6	word	sleep	G2518	1Th5:6.04		
 1Th5:6	1Th5:6.t7	word	as	G5613	1Th5:6.05		
 1Th5:6	1Th5:6.t8	word	the	G3588	1Th5:6.07		
@@ -168,7 +168,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Th5:9	1Th5:9.t2	word	For	G3754	1Th5:9.01		
 1Th5:9	1Th5:9.t3	word	God	G2316	1Th5:9.06		
 1Th5:9	1Th5:9.t4	word	has	G5087	1Th5:9.03		
-1Th5:9	1Th5:9.t5	word	not	G5087	1Th5:9.03		
+1Th5:9	1Th5:9.t5	word	not	G3756	1Th5:9.02		
 1Th5:9	1Th5:9.t6	word	appointed	G5087	1Th5:9.03		
 1Th5:9	1Th5:9.t7	word	us	G1473	1Th5:9.04		
 1Th5:9	1Th5:9.t8	word	to	G1519	1Th5:9.07		
@@ -325,7 +325,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Th5:18	1Th5:18.t15	word	Jesus.	G2424	1Th5:18.10		
 1Th5:19	1Th5:19.t1	Paragraph Start					
 1Th5:19	1Th5:19.t2	word	Do	G4570	1Th5:19.04		
-1Th5:19	1Th5:19.t3	word	not	G4570	1Th5:19.04		
+1Th5:19	1Th5:19.t3	word	not	G3361	1Th5:19.03		
 1Th5:19	1Th5:19.t4	word	extinguish	G4570	1Th5:19.04		
 1Th5:19	1Th5:19.t5	word	the	G3588	1Th5:19.01		
 1Th5:19	1Th5:19.t6	word	Spirit.	G4151	1Th5:19.02		

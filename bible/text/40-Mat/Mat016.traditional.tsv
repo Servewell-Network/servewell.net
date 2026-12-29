@@ -242,7 +242,7 @@ Mat16:12	Mat16:12.t4	word	understood	G4920	Mat16:12.02
 Mat16:12	Mat16:12.t5	word	that	G3754	Mat16:12.03		
 Mat16:12	Mat16:12.t6	word	He	G2036	Mat16:12.05		
 Mat16:12	Mat16:12.t7	word	was	G2036	Mat16:12.05		
-Mat16:12	Mat16:12.t8	word	not	G2036	Mat16:12.05		
+Mat16:12	Mat16:12.t8	word	not	G3756	Mat16:12.04		
 Mat16:12	Mat16:12.t9	word	telling	G2036	Mat16:12.05		
 Mat16:12	Mat16:12.t10	word	[them]	G2036	None		
 Mat16:12	Mat16:12.t11	word	to	G4337	Mat16:12.06		
@@ -354,7 +354,7 @@ Mat16:17	Mat16:17.t12	Footnotes	Greek <i>Simon Bar-Jonah</i>
 Mat16:17	Mat16:17.t13	word	For	G3754	Mat16:17.12		
 Mat16:17	Mat16:17.t14	word	[this]	G3754	None		
 Mat16:17	Mat16:17.t15	word	was	G601	Mat16:17.17		
-Mat16:17	Mat16:17.t16	word	not	G601	Mat16:17.17		
+Mat16:17	Mat16:17.t16	word	not	G3756	Mat16:17.16		
 Mat16:17	Mat16:17.t17	word	revealed	G601	Mat16:17.17		
 Mat16:17	Mat16:17.t18	word	to	G4771	Mat16:17.18		
 Mat16:17	Mat16:17.t19	word	you	G4771	Mat16:17.18		
@@ -512,7 +512,7 @@ Mat16:22	Mat16:22.t17	word	he	G3004	Mat16:22.09
 Mat16:22	Mat16:22.t18	word	said.	G3004	Mat16:22.09		
 Mat16:22	Mat16:22.t19	word	“This	G3778	Mat16:22.17		
 Mat16:22	Mat16:22.t20	word	{shall}	G3756	None		
-Mat16:22	Mat16:22.t21	word	never	G3756	Mat16:22.13		
+Mat16:22	Mat16:22.t21	word	never	G3361	Mat16:22.14		
 Mat16:22	Mat16:22.t22	word	happen	G1510	Mat16:22.15		
 Mat16:22	Mat16:22.t23	word	to	G4771	Mat16:22.16		
 Mat16:22	Mat16:22.t24	word	You!”	G4771	Mat16:22.16		

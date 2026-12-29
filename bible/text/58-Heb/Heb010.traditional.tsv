@@ -42,7 +42,7 @@ Heb10:2	Heb10:2.t1	word	[If	G1893	None
 Heb10:2	Heb10:2.t2	word	it	G1893	Heb10:2.01		
 Heb10:2	Heb10:2.t3	word	could],	G1893	None		
 Heb10:2	Heb10:2.t4	word	would	G3973	Heb10:2.04		
-Heb10:2	Heb10:2.t5	word	not	G3973	Heb10:2.04		
+Heb10:2	Heb10:2.t5	word	not	G3756	Heb10:2.02		
 Heb10:2	Heb10:2.t6	word	the	G3973			Heb10:2.07+Heb10:2.13
 Heb10:2	Heb10:2.t7	word	offerings	G3973	Heb10:2.04		
 Heb10:2	Heb10:2.t8	word	have	G3973	Heb10:2.04		
@@ -108,7 +108,7 @@ Heb10:5	Heb10:5.t12	word	and	G2532	Heb10:5.08
 Heb10:5	Heb10:5.t13	word	offering	G4376	Heb10:5.09		
 Heb10:5	Heb10:5.t14	word	You	G2309	Heb10:5.11		
 Heb10:5	Heb10:5.t15	word	did	G2309	Heb10:5.11		
-Heb10:5	Heb10:5.t16	word	not	G2309	Heb10:5.11		
+Heb10:5	Heb10:5.t16	word	not	G3756	Heb10:5.10		
 Heb10:5	Heb10:5.t17	word	desire,	G2309	Heb10:5.11		
 Heb10:5	Heb10:5.t18	Paragraph Start					
 Heb10:5	Heb10:5.t19	word	but	G1161	Heb10:5.13		
@@ -128,7 +128,7 @@ Heb10:6	Heb10:6.t7	word	[offerings]	G266	None
 Heb10:6	Heb10:6.t8	Paragraph Start					
 Heb10:6	Heb10:6.t9	word	You	G2106	Heb10:6.06		
 Heb10:6	Heb10:6.t10	word	took	G2106	Heb10:6.06		
-Heb10:6	Heb10:6.t11	word	no	G2106	Heb10:6.06		
+Heb10:6	Heb10:6.t11	word	no	G3756	Heb10:6.05		
 Heb10:6	Heb10:6.t12	word	delight.	G2106	Heb10:6.06		
 Heb10:7	Heb10:7.t1	Paragraph Start					
 Heb10:7	Heb10:7.t2	word	Then	G5119	Heb10:7.01		
@@ -174,7 +174,7 @@ Heb10:8	Heb10:8.t15	word	sin	G266	Heb10:8.11
 Heb10:8	Heb10:8.t16	word	[offerings]	G266	None		
 Heb10:8	Heb10:8.t17	word	You	G2309	Heb10:8.13		
 Heb10:8	Heb10:8.t18	word	did	G2309	Heb10:8.13		
-Heb10:8	Heb10:8.t19	word	not	G2309	Heb10:8.13		
+Heb10:8	Heb10:8.t19	word	not	G3756	Heb10:8.12		
 Heb10:8	Heb10:8.t20	word	desire,	G2309	Heb10:8.13		
 Heb10:8	Heb10:8.t21	word	nor	G3761	Heb10:8.14		
 Heb10:8	Heb10:8.t22	word	did	G2106	Heb10:8.15		
@@ -375,7 +375,7 @@ Heb10:17	Heb10:17.t11	Paragraph Start
 Heb10:17	Heb10:17.t12	word	I	G3403	Heb10:17.11		
 Heb10:17	Heb10:17.t13	word	will	G3403	Heb10:17.11		
 Heb10:17	Heb10:17.t14	word	remember	G3403	Heb10:17.11		
-Heb10:17	Heb10:17.t15	word	no	G3756	Heb10:17.09		
+Heb10:17	Heb10:17.t15	word	no	G3361	Heb10:17.10		
 Heb10:17	Heb10:17.t16	word	more.”	G2089	Heb10:17.12		
 Heb10:17	Heb10:17.t17	Footnotes	Jeremiah 31:34				
 Heb10:18	Heb10:18.t1	Paragraph Start					
@@ -506,7 +506,7 @@ Heb10:24	Heb10:24.t14	word	good	G2570	Heb10:24.08
 Heb10:24	Heb10:24.t15	word	deeds.	G2041	Heb10:24.09		
 Heb10:25	Heb10:25.t1	word	Let	G1459	Heb10:25.02		
 Heb10:25	Heb10:25.t2	word	us	G1459	Heb10:25.02		
-Heb10:25	Heb10:25.t3	word	not	G1459	Heb10:25.02		
+Heb10:25	Heb10:25.t3	word	not	G3361	Heb10:25.01		
 Heb10:25	Heb10:25.t4	word	neglect	G1459	Heb10:25.02		
 Heb10:25	Heb10:25.t5	word	meeting	G1997	Heb10:25.04		
 Heb10:25	Heb10:25.t6	word	together,	G1997	Heb10:25.04		

@@ -354,7 +354,7 @@ Rom7:13	Rom7:13.t10	word	death	G2288	Rom7:13.06
 Rom7:13	Rom7:13.t11	word	to	G1473	Rom7:13.04		
 Rom7:13	Rom7:13.t12	word	me?	G1473	Rom7:13.04		
 Rom7:13	Rom7:13.t13	word	Certainly	G1096	Rom7:13.08		
-Rom7:13	Rom7:13.t14	word	not!	G1096	Rom7:13.08		
+Rom7:13	Rom7:13.t14	word	not!	G3361	Rom7:13.07		
 Rom7:13	Rom7:13.t15	word	But	G235	Rom7:13.09		
 Rom7:13	Rom7:13.t16	word	in	G2443	Rom7:13.12		
 Rom7:13	Rom7:13.t17	word	order	G2443	Rom7:13.12		
@@ -497,7 +497,7 @@ Rom7:18	Rom7:18.t30	word	out].	G3756	None
 Rom7:19	Rom7:19.t1	word	For	G1063	Rom7:19.02		
 Rom7:19	Rom7:19.t2	word	I	G4160	Rom7:19.04		
 Rom7:19	Rom7:19.t3	word	do	G4160	Rom7:19.05		
-Rom7:19	Rom7:19.t4	word	not	G4160	Rom7:19.05		
+Rom7:19	Rom7:19.t4	word	not	G3756	Rom7:19.01		
 Rom7:19	Rom7:19.t5	word	do	G4160	Rom7:19.05		
 Rom7:19	Rom7:19.t6	word	[the]	G18	None		
 Rom7:19	Rom7:19.t7	word	good	G18	Rom7:19.06		

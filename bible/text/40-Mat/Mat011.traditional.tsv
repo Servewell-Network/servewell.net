@@ -107,7 +107,7 @@ Mat11:6	Mat11:6.t3	word	the	G3739	None
 Mat11:6	Mat11:6.t4	word	[one	G3739	None		
 Mat11:6	Mat11:6.t5	word	who]	G3739	None		
 Mat11:6	Mat11:6.t6	word	does	G4624	Mat11:6.07		
-Mat11:6	Mat11:6.t7	word	not	G4624	Mat11:6.07		
+Mat11:6	Mat11:6.t7	word	not	G3361	Mat11:6.06		
 Mat11:6	Mat11:6.t8	word	fall	G4624	Mat11:6.07		
 Mat11:6	Mat11:6.t9	word	away	G4624	Mat11:6.07		
 Mat11:6	Mat11:6.t10	word	on	G1722	Mat11:6.08		
@@ -361,7 +361,7 @@ Mat11:17	Mat11:17.t19	Paragraph Start
 Mat11:17	Mat11:17.t20	word	and	G2532	Mat11:17.10		
 Mat11:17	Mat11:17.t21	word	you	G2875	Mat11:17.12		
 Mat11:17	Mat11:17.t22	word	did	G2875	Mat11:17.12		
-Mat11:17	Mat11:17.t23	word	not	G2875	Mat11:17.12		
+Mat11:17	Mat11:17.t23	word	not	G3756	Mat11:17.11		
 Mat11:17	Mat11:17.t24	word	mourn.’	G2875	Mat11:17.12		
 Mat11:18	Mat11:18.t1	Paragraph Start					
 Mat11:18	Mat11:18.t2	word	For	G1063	Mat11:18.02		
@@ -431,7 +431,7 @@ Mat11:20	Mat11:20.t19	word	performed,	G1096	Mat11:20.08
 Mat11:20	Mat11:20.t20	word	because	G3754	Mat11:20.13		
 Mat11:20	Mat11:20.t21	word	they	G3340	Mat11:20.15		
 Mat11:20	Mat11:20.t22	word	did	G3340	Mat11:20.15		
-Mat11:20	Mat11:20.t23	word	not	G3340	Mat11:20.15		
+Mat11:20	Mat11:20.t23	word	not	G3756	Mat11:20.14		
 Mat11:20	Mat11:20.t24	word	repent.	G3340	Mat11:20.15		
 Mat11:21	Mat11:21.t1	Paragraph Start					
 Mat11:21	Mat11:21.t2	word	“Woe	G3759	Mat11:21.01		

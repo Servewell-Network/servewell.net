@@ -248,7 +248,7 @@ Rom1:12	Rom1:12.t14	word	faith.	G4102	Rom1:12.11
 Rom1:13	Rom1:13.t1	Paragraph Start					
 Rom1:13	Rom1:13.t2	word	I	G2309	Rom1:13.02		
 Rom1:13	Rom1:13.t3	word	do	G2309	Rom1:13.02		
-Rom1:13	Rom1:13.t4	word	not	G2309	Rom1:13.02		
+Rom1:13	Rom1:13.t4	word	not	G3756	Rom1:13.01		
 Rom1:13	Rom1:13.t5	word	want	G2309	Rom1:13.02		
 Rom1:13	Rom1:13.t6	word	you	G4771	Rom1:13.04		
 Rom1:13	Rom1:13.t7	word	to	G50	Rom1:13.11		
@@ -328,7 +328,7 @@ Rom1:15	Rom1:15.t18	word	Rome.	G4516	Rom1:15.10
 Rom1:16	Rom1:16.t1	Paragraph Start					
 Rom1:16	Rom1:16.t2	word	I	G1870	Rom1:16.03		
 Rom1:16	Rom1:16.t3	word	am	G1870	Rom1:16.03		
-Rom1:16	Rom1:16.t4	word	not	G1870	Rom1:16.03		
+Rom1:16	Rom1:16.t4	word	not	G3756	Rom1:16.01		
 Rom1:16	Rom1:16.t5	word	ashamed	G1870	Rom1:16.03		
 Rom1:16	Rom1:16.t6	word	of	G1870	Rom1:16.03		
 Rom1:16	Rom1:16.t7	word	the	G3588	Rom1:16.04		
@@ -466,7 +466,7 @@ Rom1:21	Rom1:21.t4	word	they	G1097	Rom1:21.02
 Rom1:21	Rom1:21.t5	word	knew	G1097	Rom1:21.02		
 Rom1:21	Rom1:21.t6	word	God,	G2316	Rom1:21.04		
 Rom1:21	Rom1:21.t7	word	they	G1392	Rom1:21.08		
-Rom1:21	Rom1:21.t8	word	neither	G1392	Rom1:21.08		
+Rom1:21	Rom1:21.t8	word	neither	G3756	Rom1:21.05		
 Rom1:21	Rom1:21.t9	word	glorified	G1392	Rom1:21.08		
 Rom1:21	Rom1:21.t10	word	[Him]	G1392	None		
 Rom1:21	Rom1:21.t11	word	as	G5613	Rom1:21.06		

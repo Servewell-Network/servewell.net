@@ -124,7 +124,7 @@ Act7:5	Act7:5.t28	word	[even	G1510	None
 Act7:5	Act7:5.t29	word	though]	G1510	None		
 Act7:5	Act7:5.t30	word	he	G1510	Act7:5.25		
 Act7:5	Act7:5.t31	word	did	G1510	Act7:5.25		
-Act7:5	Act7:5.t32	word	not	G1510	Act7:5.25		
+Act7:5	Act7:5.t32	word	not	G3756	Act7:5.24		
 Act7:5	Act7:5.t33	word	yet	G1510	Act7:5.25		
 Act7:5	Act7:5.t34	word	have	G1510	Act7:5.25		
 Act7:5	Act7:5.t35	word	a	G5043			Act7:5.19
@@ -282,7 +282,7 @@ Act7:11	Act7:11.t12	word	and	G2532	Act7:11.09
 Act7:11	Act7:11.t13	word	our	G1473	Act7:11.18		
 Act7:11	Act7:11.t14	word	fathers	G3962	Act7:11.19		
 Act7:11	Act7:11.t15	word	could	G2147	Act7:11.16		
-Act7:11	Act7:11.t16	word	not	G2147	Act7:11.16		
+Act7:11	Act7:11.t16	word	not	G3756	Act7:11.15		
 Act7:11	Act7:11.t17	word	find	G2147	Act7:11.16		
 Act7:11	Act7:11.t18	word	food.	G5527	Act7:11.17		
 Act7:12	Act7:12.t1	word	[When]	G1161	None		
@@ -558,7 +558,7 @@ Act7:25	Act7:25.t14	word	them,	G4991	Act7:25.14
 Act7:25	Act7:25.t15	word	but	G1161	Act7:25.17		
 Act7:25	Act7:25.t16	word	[they	G4920	None		
 Act7:25	Act7:25.t17	word	did	G4920	Act7:25.03		
-Act7:25	Act7:25.t18	word	not].	G4920	None		
+Act7:25	Act7:25.t18	word	not].	G3756	Act7:25.18		
 Act7:26	Act7:26.t1	Paragraph Start					
 Act7:26	Act7:26.t2	word	The	G3588			Act7:26.01
 Act7:26	Act7:26.t3	word	next	G1966	Act7:26.03		
@@ -714,7 +714,7 @@ Act7:32	Act7:32.t18	word	with	G1790	Act7:32.18
 Act7:32	Act7:32.t19	word	fear	G1790	Act7:32.18		
 Act7:32	Act7:32.t20	word	[and]	G5111	None		
 Act7:32	Act7:32.t21	word	did	G5111	Act7:32.23		
-Act7:32	Act7:32.t22	word	not	G5111	Act7:32.23		
+Act7:32	Act7:32.t22	word	not	G3756	Act7:32.22		
 Act7:32	Act7:32.t23	word	dare	G5111	Act7:32.23		
 Act7:32	Act7:32.t24	word	to	G2657	Act7:32.24		
 Act7:32	Act7:32.t25	word	look.	G2657	Act7:32.24		
@@ -1269,7 +1269,7 @@ Act7:53	Act7:53.t7	word	by	G1519	Act7:53.05
 Act7:53	Act7:53.t8	word	angels,	G32	Act7:53.07		
 Act7:53	Act7:53.t9	word	yet	G2532	Act7:53.08		
 Act7:53	Act7:53.t10	word	have	G5442	Act7:53.10		
-Act7:53	Act7:53.t11	word	not	G5442	Act7:53.10		
+Act7:53	Act7:53.t11	word	not	G3756	Act7:53.09		
 Act7:53	Act7:53.t12	word	kept	G5442	Act7:53.10		
 Act7:53	Act7:53.t13	word	[it].”	G5442	None		
 Act7:54	Act7:54.t1	Heading	The Stoning of Stephen				

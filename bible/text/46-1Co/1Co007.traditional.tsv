@@ -112,7 +112,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co7:5	1Co7:5.t27	word	that	G2443	1Co7:5.24		
 1Co7:5	1Co7:5.t28	word	Satan	G4567	1Co7:5.29		
 1Co7:5	1Co7:5.t29	word	will	G3985	1Co7:5.26		
-1Co7:5	1Co7:5.t30	word	not	G3985	1Co7:5.26		
+1Co7:5	1Co7:5.t30	word	not	G3361	1Co7:5.25		
 1Co7:5	1Co7:5.t31	word	tempt	G3985	1Co7:5.26		
 1Co7:5	1Co7:5.t32	word	you	G4771	1Co7:5.27		
 1Co7:5	1Co7:5.t33	word	through	G1223	1Co7:5.30		
@@ -289,7 +289,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co7:13	1Co7:13.t16	word	her,	G846	1Co7:13.13		
 1Co7:13	1Co7:13.t17	word	she	G863	1Co7:13.15		
 1Co7:13	1Co7:13.t18	word	must	G863	1Co7:13.15		
-1Co7:13	1Co7:13.t19	word	not	G863	1Co7:13.15		
+1Co7:13	1Co7:13.t19	word	not	G3361	1Co7:13.14		
 1Co7:13	1Co7:13.t20	word	divorce	G863	1Co7:13.15		
 1Co7:13	1Co7:13.t21	word	[him].	G435	None		
 1Co7:14	1Co7:14.t1	word	For	G1063	1Co7:14.02		
@@ -470,7 +470,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co7:21	1Co7:21.t7	word	were	G2564	1Co7:21.02		
 1Co7:21	1Co7:21.t8	word	called?	G2564	1Co7:21.02		
 1Co7:21	1Co7:21.t9	word	Do	G3199	1Co7:21.05		
-1Co7:21	1Co7:21.t10	word	not	G3199	1Co7:21.05		
+1Co7:21	1Co7:21.t10	word	not	G3361	1Co7:21.03		
 1Co7:21	1Co7:21.t11	word	let	G3199	1Co7:21.05		
 1Co7:21	1Co7:21.t12	word	it	G3199	1Co7:21.05		
 1Co7:21	1Co7:21.t13	word	concern	G3199	1Co7:21.05		

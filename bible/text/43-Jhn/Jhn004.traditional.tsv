@@ -288,7 +288,7 @@ Jhn4:15	Jhn4:15.t12	word	so	G2443	Jhn4:15.12
 Jhn4:15	Jhn4:15.t13	word	that	G2443	Jhn4:15.12		
 Jhn4:15	Jhn4:15.t14	word	I	G1372	Jhn4:15.14		
 Jhn4:15	Jhn4:15.t15	word	will	G1372	Jhn4:15.14		
-Jhn4:15	Jhn4:15.t16	word	not	G1372	Jhn4:15.14		
+Jhn4:15	Jhn4:15.t16	word	not	G3361	Jhn4:15.13		
 Jhn4:15	Jhn4:15.t17	word	get	G1372	Jhn4:15.14		
 Jhn4:15	Jhn4:15.t18	word	thirsty	G1372	Jhn4:15.14		
 Jhn4:15	Jhn4:15.t19	word	[and]	G3366	None		
@@ -733,7 +733,7 @@ Jhn4:38	Jhn4:38.t5	word	reap	G2325	Jhn4:38.04
 Jhn4:38	Jhn4:38.t6	word	what	G3739	Jhn4:38.05		
 Jhn4:38	Jhn4:38.t7	word	you	G4771	Jhn4:38.07		
 Jhn4:38	Jhn4:38.t8	word	have	G2872	Jhn4:38.08		
-Jhn4:38	Jhn4:38.t9	word	not	G2872	Jhn4:38.08		
+Jhn4:38	Jhn4:38.t9	word	not	G3756	Jhn4:38.06		
 Jhn4:38	Jhn4:38.t10	word	worked	G2872	Jhn4:38.08		
 Jhn4:38	Jhn4:38.t11	word	for;	G2872	Jhn4:38.08		
 Jhn4:38	Jhn4:38.t12	word	others	G243	Jhn4:38.09		
@@ -810,7 +810,7 @@ Jhn4:42	Jhn4:42.t5	word	woman,	G1135	Jhn4:42.03
 Jhn4:42	Jhn4:42.t6	word	“We	G4100	Jhn4:42.11		
 Jhn4:42	Jhn4:42.t7	word	now	G4100	Jhn4:42.11		
 Jhn4:42	Jhn4:42.t8	word	believe	G4100	Jhn4:42.11		
-Jhn4:42	Jhn4:42.t9	word	not	G3765	Jhn4:42.05		
+Jhn4:42	Jhn4:42.t9	word	not	G3756	Jhn4:42.06		
 Jhn4:42	Jhn4:42.t10	word	only	G3765	Jhn4:42.05		
 Jhn4:42	Jhn4:42.t11	word	because	G1223	Jhn4:42.07		
 Jhn4:42	Jhn4:42.t12	word	of	G1223	Jhn4:42.07		

@@ -54,7 +54,7 @@ Mat12:3	Mat12:3.t3	word	replied,	G2036	Mat12:3.03
 Mat12:3	Mat12:3.t4	Paragraph Start					
 Mat12:3	Mat12:3.t5	word	“Have	G314	Mat12:3.06		
 Mat12:3	Mat12:3.t6	word	you	G314	Mat12:3.06		
-Mat12:3	Mat12:3.t7	word	not	G314	Mat12:3.06		
+Mat12:3	Mat12:3.t7	word	not	G3756	Mat12:3.05		
 Mat12:3	Mat12:3.t8	word	read	G314	Mat12:3.06		
 Mat12:3	Mat12:3.t9	word	what	G5101	Mat12:3.07		
 Mat12:3	Mat12:3.t10	word	David	G1138	Mat12:3.09		
@@ -149,7 +149,7 @@ Mat12:7	Mat12:7.t14	word	sacrifice,’	G2378	Mat12:7.10
 Mat12:7	Mat12:7.t15	Footnotes	Hosea 6:6				
 Mat12:7	Mat12:7.t16	word	you	G2613	Mat12:7.13		
 Mat12:7	Mat12:7.t17	word	would	G2613	Mat12:7.13		
-Mat12:7	Mat12:7.t18	word	not	G2613	Mat12:7.13		
+Mat12:7	Mat12:7.t18	word	not	G3756	Mat12:7.11		
 Mat12:7	Mat12:7.t19	word	have	G2613	Mat12:7.13		
 Mat12:7	Mat12:7.t20	word	condemned	G2613	Mat12:7.13		
 Mat12:7	Mat12:7.t21	word	the	G3588	Mat12:7.14		
@@ -370,7 +370,7 @@ Mat12:18	Mat12:18.t36	word	nations.	G1484	Mat12:18.25
 Mat12:19	Mat12:19.t1	Paragraph Start					
 Mat12:19	Mat12:19.t2	word	He	G2051	Mat12:19.02		
 Mat12:19	Mat12:19.t3	word	will	G2051	Mat12:19.02		
-Mat12:19	Mat12:19.t4	word	not	G2051	Mat12:19.02		
+Mat12:19	Mat12:19.t4	word	not	G3756	Mat12:19.01		
 Mat12:19	Mat12:19.t5	word	quarrel	G2051	Mat12:19.02		
 Mat12:19	Mat12:19.t6	word	or	G3761	Mat12:19.03		
 Mat12:19	Mat12:19.t7	word	cry	G2905	Mat12:19.04		
@@ -511,7 +511,7 @@ Mat12:25	Mat12:25.t24	word	divided	G3307	Mat12:25.21
 Mat12:25	Mat12:25.t25	word	against	G2596	Mat12:25.22		
 Mat12:25	Mat12:25.t26	word	itself	G1438	Mat12:25.23		
 Mat12:25	Mat12:25.t27	word	will	G2476	Mat12:25.25		
-Mat12:25	Mat12:25.t28	word	not	G2476	Mat12:25.25		
+Mat12:25	Mat12:25.t28	word	not	G3756	Mat12:25.24		
 Mat12:25	Mat12:25.t29	word	stand.	G2476	Mat12:25.25		
 Mat12:26	Mat12:26.t1	word	If	G1487	Mat12:26.02		
 Mat12:26	Mat12:26.t2	word	Satan	G4567	Mat12:26.04		
@@ -666,7 +666,7 @@ Mat12:32	Mat12:32.t17	word	the	G3588	Mat12:32.20
 Mat12:32	Mat12:32.t18	word	Holy	G40	Mat12:32.21		
 Mat12:32	Mat12:32.t19	word	Spirit	G4151	Mat12:32.19		
 Mat12:32	Mat12:32.t20	word	will	G863	Mat12:32.23		
-Mat12:32	Mat12:32.t21	word	not	G863	Mat12:32.23		
+Mat12:32	Mat12:32.t21	word	not	G3756	Mat12:32.22		
 Mat12:32	Mat12:32.t22	word	be	G863	Mat12:32.23		
 Mat12:32	Mat12:32.t23	word	forgiven,	G863	Mat12:32.23		
 Mat12:32	Mat12:32.t24	word	[either]	G3777	None		
@@ -974,7 +974,7 @@ Mat12:43	Mat12:43.t18	word	seeking	G2212	Mat12:43.14
 Mat12:43	Mat12:43.t19	word	rest	G372	Mat12:43.15		
 Mat12:43	Mat12:43.t20	word	and	G2532	Mat12:43.16		
 Mat12:43	Mat12:43.t21	word	does	G2147	Mat12:43.18		
-Mat12:43	Mat12:43.t22	word	not	G2147	Mat12:43.18		
+Mat12:43	Mat12:43.t22	word	not	G3756	Mat12:43.17		
 Mat12:43	Mat12:43.t23	word	find	G2147	Mat12:43.18		
 Mat12:43	Mat12:43.t24	word	[it].	G2147	None		
 Mat12:44	Mat12:44.t1	word	Then	G5119	Mat12:44.01		

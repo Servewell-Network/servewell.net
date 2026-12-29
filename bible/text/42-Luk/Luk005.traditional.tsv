@@ -327,7 +327,7 @@ Luk5:13	Luk5:13.t26	word	left	G565	Luk5:13.14
 Luk5:13	Luk5:13.t27	word	him.	G846	Luk5:13.16		
 Luk5:14	Luk5:14.t1	Paragraph Start					
 Luk5:14	Luk5:14.t2	word	“{Do	G2036	None		
-Luk5:14	Luk5:14.t3	word	not}	G2036	None		
+Luk5:14	Luk5:14.t3	word	not}	G3367	Luk5:14.05		
 Luk5:14	Luk5:14.t4	word	tell	G2036	Luk5:14.06		
 Luk5:14	Luk5:14.t5	word	[anyone],”	G3367	None		
 Luk5:14	Luk5:14.t6	End Text	</span>				
@@ -464,7 +464,7 @@ Luk5:18	Luk5:18.t24	word	[Jesus],	G846	None
 Luk5:19	Luk5:19.t1	word	but	G2532	Luk5:19.01		
 Luk5:19	Luk5:19.t2	word	they	G2147	Luk5:19.03		
 Luk5:19	Luk5:19.t3	word	could	G2147	Luk5:19.03		
-Luk5:19	Luk5:19.t4	word	not	G2147	Luk5:19.03		
+Luk5:19	Luk5:19.t4	word	not	G3361	Luk5:19.02		
 Luk5:19	Luk5:19.t5	word	find	G2147	Luk5:19.03		
 Luk5:19	Luk5:19.t6	word	a	G4169			Luk5:19.09+Luk5:19.13+Luk5:19.16+Luk5:19.21+Luk5:19.24+Luk5:19.27
 Luk5:19	Luk5:19.t7	word	way	G4169	Luk5:19.05		
@@ -755,7 +755,7 @@ Luk5:31	Luk5:31.t15	word	the	G3588	Luk5:31.15
 Luk5:31	Luk5:31.t16	word	sick.	G2560	Luk5:31.16		
 Luk5:32	Luk5:32.t1	word	I	G2064	Luk5:32.02		
 Luk5:32	Luk5:32.t2	word	have	G2064	Luk5:32.02		
-Luk5:32	Luk5:32.t3	word	not	G2064	Luk5:32.02		
+Luk5:32	Luk5:32.t3	word	not	G3756	Luk5:32.01		
 Luk5:32	Luk5:32.t4	word	come	G2064	Luk5:32.02		
 Luk5:32	Luk5:32.t5	word	to	G2564	Luk5:32.03		
 Luk5:32	Luk5:32.t6	word	call	G2564	Luk5:32.03		

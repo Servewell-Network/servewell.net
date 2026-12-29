@@ -47,7 +47,7 @@ Heb11:3	Heb11:3.t16	word	what	G3588	Heb11:3.13
 Heb11:3	Heb11:3.t17	word	is	G991	Heb11:3.14		
 Heb11:3	Heb11:3.t18	word	seen	G991	Heb11:3.14		
 Heb11:3	Heb11:3.t19	word	was	G1096	Heb11:3.15		
-Heb11:3	Heb11:3.t20	word	not	G1096	Heb11:3.15		
+Heb11:3	Heb11:3.t20	word	not	G3361	Heb11:3.10		
 Heb11:3	Heb11:3.t21	word	made	G1096	Heb11:3.15		
 Heb11:3	Heb11:3.t22	word	out	G1537	Heb11:3.11		
 Heb11:3	Heb11:3.t23	word	of	G1537	Heb11:3.11		
@@ -110,7 +110,7 @@ Heb11:5	Heb11:5.t14	word	see	G3708	Heb11:5.06
 Heb11:5	Heb11:5.t15	word	death:	G2288	Heb11:5.07		
 Heb11:5	Heb11:5.t16	word	“He	G2147	Heb11:5.10		
 Heb11:5	Heb11:5.t17	word	could	G2147	Heb11:5.10		
-Heb11:5	Heb11:5.t18	word	not	G2147	Heb11:5.10		
+Heb11:5	Heb11:5.t18	word	not	G3756	Heb11:5.09		
 Heb11:5	Heb11:5.t19	word	be	G2147	Heb11:5.10		
 Heb11:5	Heb11:5.t20	word	found,	G2147	Heb11:5.10		
 Heb11:5	Heb11:5.t21	word	because	G1360	Heb11:5.11		
@@ -681,7 +681,7 @@ Heb11:28	Heb11:28.t16	word	[of]	G3588	None
 Heb11:28	Heb11:28.t17	word	the	G3588	Heb11:28.14		
 Heb11:28	Heb11:28.t18	word	firstborn	G4416	Heb11:28.15		
 Heb11:28	Heb11:28.t19	word	would	G2345	Heb11:28.16		
-Heb11:28	Heb11:28.t20	word	not	G2345	Heb11:28.16		
+Heb11:28	Heb11:28.t20	word	not	G3361	Heb11:28.11		
 Heb11:28	Heb11:28.t21	word	touch	G2345	Heb11:28.16		
 Heb11:28	Heb11:28.t22	word	[Israel’s	G846	None		
 Heb11:28	Heb11:28.t23	word	own]	G846	None		
@@ -745,7 +745,7 @@ Heb11:31	Heb11:31.t11	word	spies	G2685	Heb11:31.11
 Heb11:31	Heb11:31.t12	word	in	G3326	Heb11:31.12		
 Heb11:31	Heb11:31.t13	word	peace,	G1515	Heb11:31.13		
 Heb11:31	Heb11:31.t14	word	did	G4881	Heb11:31.06		
-Heb11:31	Heb11:31.t15	word	not	G4881	Heb11:31.06		
+Heb11:31	Heb11:31.t15	word	not	G3756	Heb11:31.05		
 Heb11:31	Heb11:31.t16	word	perish	G4881	Heb11:31.06		
 Heb11:31	Heb11:31.t17	word	with	G4881	Heb11:31.06		
 Heb11:31	Heb11:31.t18	word	those	G3588	Heb11:31.07		
@@ -918,7 +918,7 @@ Heb11:39	Heb11:39.t8	word	faith,	G4102	Heb11:39.07
 Heb11:39	Heb11:39.t9	word	[yet]	G2865	None		
 Heb11:39	Heb11:39.t10	word	they	G2865	Heb11:39.09		
 Heb11:39	Heb11:39.t11	word	did	G2865	Heb11:39.09		
-Heb11:39	Heb11:39.t12	word	not	G2865	Heb11:39.09		
+Heb11:39	Heb11:39.t12	word	not	G3756	Heb11:39.08		
 Heb11:39	Heb11:39.t13	word	receive	G2865	Heb11:39.09		
 Heb11:39	Heb11:39.t14	word	what	G3588	Heb11:39.10		
 Heb11:39	Heb11:39.t15	word	[was]	G3588	None		

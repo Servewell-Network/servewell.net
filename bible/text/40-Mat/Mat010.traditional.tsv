@@ -242,7 +242,7 @@ Mat10:14	Mat10:14.t1	word	And	G2532	Mat10:14.01
 Mat10:14	Mat10:14.t2	word	if	G3739	Mat10:14.02		
 Mat10:14	Mat10:14.t3	word	anyone	G3739	Mat10:14.02		
 Mat10:14	Mat10:14.t4	word	will	G1209	Mat10:14.05		
-Mat10:14	Mat10:14.t5	word	not	G1209	Mat10:14.05		
+Mat10:14	Mat10:14.t5	word	not	G3361	Mat10:14.04		
 Mat10:14	Mat10:14.t6	word	welcome	G1209	Mat10:14.05		
 Mat10:14	Mat10:14.t7	word	you	G4771	Mat10:14.06		
 Mat10:14	Mat10:14.t8	word	or	G3366	Mat10:14.07		
@@ -376,7 +376,7 @@ Mat10:19	Mat10:19.t27	word	say.	G2980	Mat10:19.19
 Mat10:20	Mat10:20.t1	word	For	G1063	Mat10:20.02		
 Mat10:20	Mat10:20.t2	word	it	G1510	Mat10:20.04		
 Mat10:20	Mat10:20.t3	word	will	G1510	Mat10:20.04		
-Mat10:20	Mat10:20.t4	word	not	G1510	Mat10:20.04		
+Mat10:20	Mat10:20.t4	word	not	G3756	Mat10:20.01		
 Mat10:20	Mat10:20.t5	word	be	G1510	Mat10:20.04		
 Mat10:20	Mat10:20.t6	word	you	G4771	Mat10:20.16		
 Mat10:20	Mat10:20.t7	word	speaking,	G2980	Mat10:20.06		
@@ -520,7 +520,7 @@ Mat10:26	Mat10:26.t2	Cross Ref.	<br /><span class=|cross|>(<a href =|../luke/12.
 Mat10:26	Mat10:26.t3	Paragraph Start					
 Mat10:26	Mat10:26.t4	word	So	G3767	Mat10:26.02		
 Mat10:26	Mat10:26.t5	word	do	G5399	Mat10:26.03		
-Mat10:26	Mat10:26.t6	word	not	G5399	Mat10:26.03		
+Mat10:26	Mat10:26.t6	word	not	G3361	Mat10:26.01		
 Mat10:26	Mat10:26.t7	word	be	G5399	Mat10:26.03		
 Mat10:26	Mat10:26.t8	word	afraid	G5399	Mat10:26.03		
 Mat10:26	Mat10:26.t9	word	of	G846	Mat10:26.04		
@@ -635,7 +635,7 @@ Mat10:30	Mat10:30.t10	word	all	G3956	Mat10:30.08
 Mat10:30	Mat10:30.t11	word	numbered.	G705	Mat10:30.09		
 Mat10:31	Mat10:31.t1	word	So	G3767	Mat10:31.02		
 Mat10:31	Mat10:31.t2	word	do	G5399	Mat10:31.03		
-Mat10:31	Mat10:31.t3	word	not	G5399	Mat10:31.03		
+Mat10:31	Mat10:31.t3	word	not	G3361	Mat10:31.01		
 Mat10:31	Mat10:31.t4	word	be	G5399	Mat10:31.03		
 Mat10:31	Mat10:31.t5	word	afraid;	G5399	Mat10:31.03		
 Mat10:31	Mat10:31.t6	word	you	G4771	Mat10:31.07		
@@ -699,7 +699,7 @@ Mat10:34	Mat10:34.t15	word	the	G3588	Mat10:34.08
 Mat10:34	Mat10:34.t16	word	earth;	G1093	Mat10:34.09		
 Mat10:34	Mat10:34.t17	word	I	G2064	Mat10:34.11		
 Mat10:34	Mat10:34.t18	word	have	G2064	Mat10:34.11		
-Mat10:34	Mat10:34.t19	word	not	G2064	Mat10:34.11		
+Mat10:34	Mat10:34.t19	word	not	G3756	Mat10:34.10		
 Mat10:34	Mat10:34.t20	word	come	G2064	Mat10:34.11		
 Mat10:34	Mat10:34.t21	word	to	G906	Mat10:34.12		
 Mat10:34	Mat10:34.t22	word	bring	G906	Mat10:34.12		
@@ -780,7 +780,7 @@ Mat10:38	Mat10:38.t1	word	and	G2532	Mat10:38.01
 Mat10:38	Mat10:38.t2	word	anyone	G3739	Mat10:38.02		
 Mat10:38	Mat10:38.t3	word	who	G3739	Mat10:38.02		
 Mat10:38	Mat10:38.t4	word	does	G2983	Mat10:38.04		
-Mat10:38	Mat10:38.t5	word	not	G2983	Mat10:38.04		
+Mat10:38	Mat10:38.t5	word	not	G3756	Mat10:38.03		
 Mat10:38	Mat10:38.t6	word	take	G2983	Mat10:38.04		
 Mat10:38	Mat10:38.t7	word	up	G2983	Mat10:38.04		
 Mat10:38	Mat10:38.t8	word	his	G846	Mat10:38.07		

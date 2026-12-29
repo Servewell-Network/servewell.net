@@ -861,7 +861,7 @@ Mat26:40	Mat26:40.t11	word	sleeping.	G2518	Mat26:40.09
 Mat26:40	Mat26:40.t12	Paragraph Start					
 Mat26:40	Mat26:40.t13	word	“Were	G2480	Mat26:40.16		
 Mat26:40	Mat26:40.t14	word	you	G2480	Mat26:40.16		
-Mat26:40	Mat26:40.t15	word	not	G2480	Mat26:40.16		
+Mat26:40	Mat26:40.t15	word	not	G3756	Mat26:40.15		
 Mat26:40	Mat26:40.t16	word	able	G2480	Mat26:40.16		
 Mat26:40	Mat26:40.t17	word	to	G1127	Mat26:40.19		
 Mat26:40	Mat26:40.t18	word	keep	G1127	Mat26:40.19		
@@ -883,7 +883,7 @@ Mat26:41	Mat26:41.t5	word	so	G2443	Mat26:41.04
 Mat26:41	Mat26:41.t6	word	that	G2443	Mat26:41.04		
 Mat26:41	Mat26:41.t7	word	you	G1525	Mat26:41.06		
 Mat26:41	Mat26:41.t8	word	will	G1525	Mat26:41.06		
-Mat26:41	Mat26:41.t9	word	not	G1525	Mat26:41.06		
+Mat26:41	Mat26:41.t9	word	not	G3361	Mat26:41.05		
 Mat26:41	Mat26:41.t10	word	enter	G1525	Mat26:41.06		
 Mat26:41	Mat26:41.t11	word	into	G1519	Mat26:41.07		
 Mat26:41	Mat26:41.t12	word	temptation.	G3986	Mat26:41.08		
@@ -1134,7 +1134,7 @@ Mat26:52	Mat26:52.t24	word	[the]	G3162	None
 Mat26:52	Mat26:52.t25	word	sword.	G3162	Mat26:52.08		
 Mat26:53	Mat26:53.t1	word	Are	G1380	Mat26:53.02		
 Mat26:53	Mat26:53.t2	word	you	G1380	Mat26:53.02		
-Mat26:53	Mat26:53.t3	word	not	G1380	Mat26:53.02		
+Mat26:53	Mat26:53.t3	word	not	G3756	Mat26:53.04		
 Mat26:53	Mat26:53.t4	word	aware	G1380	Mat26:53.02		
 Mat26:53	Mat26:53.t5	word	that	G3754	Mat26:53.03		
 Mat26:53	Mat26:53.t6	word	I	G1410	Mat26:53.05		
@@ -1213,7 +1213,7 @@ Mat26:55	Mat26:55.t36	Footnotes	Literally <i>the temple</i>
 Mat26:55	Mat26:55.t37	word	and	G2532	Mat26:55.29		
 Mat26:55	Mat26:55.t38	word	you	G2902	Mat26:55.23		
 Mat26:55	Mat26:55.t39	word	did	G2902	Mat26:55.31		
-Mat26:55	Mat26:55.t40	word	not	G2902	Mat26:55.31		
+Mat26:55	Mat26:55.t40	word	not	G3756	Mat26:55.30		
 Mat26:55	Mat26:55.t41	word	arrest	G2902	Mat26:55.31		
 Mat26:55	Mat26:55.t42	word	Me.	G1473	Mat26:55.32		
 Mat26:56	Mat26:56.t1	word	But	G1161	Mat26:56.02		
@@ -1369,7 +1369,7 @@ Mat26:62	Mat26:62.t9	word	asked	G2036	Mat26:62.05
 Mat26:62	Mat26:62.t10	word	Him,	G846	Mat26:62.06		
 Mat26:62	Mat26:62.t11	word	“Have	G611	Mat26:62.08		
 Mat26:62	Mat26:62.t12	word	You	G611	Mat26:62.08		
-Mat26:62	Mat26:62.t13	word	no	G611	Mat26:62.08		
+Mat26:62	Mat26:62.t13	word	no	G3762	Mat26:62.07		
 Mat26:62	Mat26:62.t14	word	answer?	G611	Mat26:62.08		
 Mat26:62	Mat26:62.t15	word	What	G5101	Mat26:62.09		
 Mat26:62	Mat26:62.t16	word	{are}	G3778	None		

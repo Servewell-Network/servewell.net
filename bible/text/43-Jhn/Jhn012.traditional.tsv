@@ -113,7 +113,7 @@ Jhn12:5	Jhn12:5.t16	word	[the]	G4434	None
 Jhn12:5	Jhn12:5.t17	word	poor?”	G4434	Jhn12:5.12		
 Jhn12:6	Jhn12:6.t1	word	[Judas]	G2036	None		
 Jhn12:6	Jhn12:6.t2	word	did	G2036	Jhn12:6.01		
-Jhn12:6	Jhn12:6.t3	word	not	G2036	Jhn12:6.01		
+Jhn12:6	Jhn12:6.t3	word	not	G3756	Jhn12:6.04		
 Jhn12:6	Jhn12:6.t4	word	say	G2036	Jhn12:6.01		
 Jhn12:6	Jhn12:6.t5	word	this	G3778	Jhn12:6.03		
 Jhn12:6	Jhn12:6.t6	word	because	G3754	Jhn12:6.05		
@@ -432,7 +432,7 @@ Jhn12:19	Jhn12:19.t13	word	this	G5623	Jhn12:19.10
 Jhn12:19	Jhn12:19.t14	word	is	G5623	Jhn12:19.10		
 Jhn12:19	Jhn12:19.t15	word	doing	G5623	Jhn12:19.10		
 Jhn12:19	Jhn12:19.t16	word	you	G5623	Jhn12:19.10		
-Jhn12:19	Jhn12:19.t17	word	no	G5623	Jhn12:19.10		
+Jhn12:19	Jhn12:19.t17	word	no	G3756	Jhn12:19.09		
 Jhn12:19	Jhn12:19.t18	word	good.	G5623	Jhn12:19.10		
 Jhn12:19	Jhn12:19.t19	word	Look	G2400	Jhn12:19.11		
 Jhn12:19	Jhn12:19.t20	word	[how]	G2400	None		
@@ -786,7 +786,7 @@ Jhn12:35	Jhn12:35.t24	word	so	G2443	Jhn12:35.19
 Jhn12:35	Jhn12:35.t25	word	that	G2443	Jhn12:35.19		
 Jhn12:35	Jhn12:35.t26	word	darkness	G4653	Jhn12:35.21		
 Jhn12:35	Jhn12:35.t27	word	will	G2638	Jhn12:35.23		
-Jhn12:35	Jhn12:35.t28	word	not	G2638	Jhn12:35.23		
+Jhn12:35	Jhn12:35.t28	word	not	G3361	Jhn12:35.20		
 Jhn12:35	Jhn12:35.t29	word	overtake	G2638	Jhn12:35.23		
 Jhn12:35	Jhn12:35.t30	word	you.	G4771	Jhn12:35.22		
 Jhn12:35	Jhn12:35.t31	word	The	G3588			Jhn12:35.04+Jhn12:35.09+Jhn12:35.16+Jhn12:35.25+Jhn12:35.28
@@ -1064,7 +1064,7 @@ Jhn12:47	Jhn12:47.t18	word	him.	G846	Jhn12:47.14
 Jhn12:47	Jhn12:47.t19	word	For	G1063	Jhn12:47.16		
 Jhn12:47	Jhn12:47.t20	word	I	G2064	Jhn12:47.17		
 Jhn12:47	Jhn12:47.t21	word	have	G2064	Jhn12:47.17		
-Jhn12:47	Jhn12:47.t22	word	not	G2064	Jhn12:47.17		
+Jhn12:47	Jhn12:47.t22	word	not	G3756	Jhn12:47.15		
 Jhn12:47	Jhn12:47.t23	word	come	G2064	Jhn12:47.17		
 Jhn12:47	Jhn12:47.t24	word	to	G2443	Jhn12:47.18		
 Jhn12:47	Jhn12:47.t25	word	judge	G2919	Jhn12:47.19		
@@ -1087,7 +1087,7 @@ Jhn12:48	Jhn12:48.t9	word	rejects	G114	Jhn12:48.02
 Jhn12:48	Jhn12:48.t10	word	Me	G1473	Jhn12:48.03		
 Jhn12:48	Jhn12:48.t11	word	and	G2532	Jhn12:48.04		
 Jhn12:48	Jhn12:48.t12	word	does	G2983	Jhn12:48.06		
-Jhn12:48	Jhn12:48.t13	word	not	G2983	Jhn12:48.06		
+Jhn12:48	Jhn12:48.t13	word	not	G3361	Jhn12:48.05		
 Jhn12:48	Jhn12:48.t14	word	receive	G2983	Jhn12:48.06		
 Jhn12:48	Jhn12:48.t15	word	My	G1473	Jhn12:48.03		
 Jhn12:48	Jhn12:48.t16	word	words:	G4487	Jhn12:48.08		

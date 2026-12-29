@@ -382,7 +382,7 @@ Mat7:19	Mat7:19.t1	word	Every	G3956	Mat7:19.01
 Mat7:19	Mat7:19.t2	word	tree	G1186	Mat7:19.02		
 Mat7:19	Mat7:19.t3	word	that	G4160	Mat7:19.04		
 Mat7:19	Mat7:19.t4	word	does	G4160	Mat7:19.04		
-Mat7:19	Mat7:19.t5	word	not	G4160	Mat7:19.04		
+Mat7:19	Mat7:19.t5	word	not	G3361	Mat7:19.03		
 Mat7:19	Mat7:19.t6	word	bear	G4160	Mat7:19.04		
 Mat7:19	Mat7:19.t7	word	good	G2570	Mat7:19.06		
 Mat7:19	Mat7:19.t8	word	fruit	G2590	Mat7:19.05		
@@ -442,7 +442,7 @@ Mat7:22	Mat7:22.t9	word	‘Lord,	G2962	Mat7:22.08
 Mat7:22	Mat7:22.t10	word	Lord,	G2962	Mat7:22.09		
 Mat7:22	Mat7:22.t11	word	did	G4395	Mat7:22.14		
 Mat7:22	Mat7:22.t12	word	we	G4395	Mat7:22.14		
-Mat7:22	Mat7:22.t13	word	not	G4395	Mat7:22.14		
+Mat7:22	Mat7:22.t13	word	not	G3756	Mat7:22.10		
 Mat7:22	Mat7:22.t14	word	prophesy	G4395	Mat7:22.14		
 Mat7:22	Mat7:22.t15	word	in	G3588	Mat7:22.11		
 Mat7:22	Mat7:22.t16	word	Your	G4674	Mat7:22.12		
@@ -521,7 +521,7 @@ Mat7:25	Mat7:25.t15	word	house;	G3614	Mat7:25.16
 Mat7:25	Mat7:25.t16	word	yet	G2532	Mat7:25.18		
 Mat7:25	Mat7:25.t17	word	it	G4098	Mat7:25.20		
 Mat7:25	Mat7:25.t18	word	did	G4098	Mat7:25.20		
-Mat7:25	Mat7:25.t19	word	not	G4098	Mat7:25.20		
+Mat7:25	Mat7:25.t19	word	not	G3756	Mat7:25.19		
 Mat7:25	Mat7:25.t20	word	fall,	G4098	Mat7:25.20		
 Mat7:25	Mat7:25.t21	word	because	G1063	Mat7:25.22		
 Mat7:25	Mat7:25.t22	word	its	G2311	Mat7:25.21		
@@ -541,7 +541,7 @@ Mat7:26	Mat7:26.t8	word	of	G1473	Mat7:26.18
 Mat7:26	Mat7:26.t9	word	Mine	G1473	Mat7:26.05		
 Mat7:26	Mat7:26.t10	word	and	G2532	Mat7:26.09		
 Mat7:26	Mat7:26.t11	word	does	G4160	Mat7:26.11		
-Mat7:26	Mat7:26.t12	word	not	G4160	Mat7:26.11		
+Mat7:26	Mat7:26.t12	word	not	G3361	Mat7:26.10		
 Mat7:26	Mat7:26.t13	word	act	G4160	Mat7:26.11		
 Mat7:26	Mat7:26.t14	word	on	G4160	Mat7:26.11		
 Mat7:26	Mat7:26.t15	word	them	G846	Mat7:26.12		

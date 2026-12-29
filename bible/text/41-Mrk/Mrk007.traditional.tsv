@@ -68,7 +68,7 @@ Mrk7:4	Mrk7:4.t5	word	the	G58	None
 Mrk7:4	Mrk7:4.t6	word	market,	G58	Mrk7:4.03		
 Mrk7:4	Mrk7:4.t7	word	they	G2068	Mrk7:4.11		
 Mrk7:4	Mrk7:4.t8	word	do	G2068	Mrk7:4.11		
-Mrk7:4	Mrk7:4.t9	word	not	G2068	Mrk7:4.11		
+Mrk7:4	Mrk7:4.t9	word	not	G3756	Mrk7:4.10		
 Mrk7:4	Mrk7:4.t10	word	eat	G2068	Mrk7:4.11		
 Mrk7:4	Mrk7:4.t11	word	unless	G1437	Mrk7:4.08		
 Mrk7:4	Mrk7:4.t12	word	they	G907	Mrk7:4.11		
@@ -389,7 +389,7 @@ Mrk7:18	Mrk7:18.t25	word	him,	G846	Mrk7:18.21
 Mrk7:19	Mrk7:19.t1	word	because	G3754	Mrk7:19.01		
 Mrk7:19	Mrk7:19.t2	word	it	G1531	Mrk7:19.03		
 Mrk7:19	Mrk7:19.t3	word	does	G1531	Mrk7:19.03		
-Mrk7:19	Mrk7:19.t4	word	not	G1531	Mrk7:19.03		
+Mrk7:19	Mrk7:19.t4	word	not	G3756	Mrk7:19.02		
 Mrk7:19	Mrk7:19.t5	word	enter	G1531	Mrk7:19.03		
 Mrk7:19	Mrk7:19.t6	word	his	G846	Mrk7:19.04		
 Mrk7:19	Mrk7:19.t7	word	heart,	G2588	Mrk7:19.07		
@@ -745,7 +745,7 @@ Mrk7:36	Mrk7:36.t1	Paragraph Start
 Mrk7:36	Mrk7:36.t2	word	[Jesus]	G1291	None		
 Mrk7:36	Mrk7:36.t3	word	ordered	G1291	Mrk7:36.02		
 Mrk7:36	Mrk7:36.t4	word	them	G846	Mrk7:36.03		
-Mrk7:36	Mrk7:36.t5	word	not	G3004	Mrk7:36.06		
+Mrk7:36	Mrk7:36.t5	word	not	G3367	Mrk7:36.05		
 Mrk7:36	Mrk7:36.t6	word	to	G3004	Mrk7:36.06		
 Mrk7:36	Mrk7:36.t7	word	tell	G3004	Mrk7:36.06		
 Mrk7:36	Mrk7:36.t8	word	anyone.	G3004	Mrk7:36.06		

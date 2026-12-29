@@ -637,7 +637,7 @@ Mat21:25	Mat21:25.t31	word	‘Why	G1223	Mat21:25.25
 Mat21:25	Mat21:25.t32	word	then	G3767	Mat21:25.26		
 Mat21:25	Mat21:25.t33	word	did	G4100	Mat21:25.28		
 Mat21:25	Mat21:25.t34	word	you	G4100	Mat21:25.28		
-Mat21:25	Mat21:25.t35	word	not	G4100	Mat21:25.28		
+Mat21:25	Mat21:25.t35	word	not	G3756	Mat21:25.27		
 Mat21:25	Mat21:25.t36	word	believe	G4100	Mat21:25.28		
 Mat21:25	Mat21:25.t37	word	him?’	G846	Mat21:25.29		
 Mat21:26	Mat21:26.t1	word	But	G1161	Mat21:26.02		
@@ -720,7 +720,7 @@ Mat21:28	Mat21:28.t31	word	vineyard.’	G290	Mat21:28.20
 Mat21:29	Mat21:29.t1	Paragraph Start					
 Mat21:29	Mat21:29.t2	word	‘I	G2309	Mat21:29.06		
 Mat21:29	Mat21:29.t3	word	will	G2309	Mat21:29.06		
-Mat21:29	Mat21:29.t4	word	not,’	G2309	Mat21:29.06		
+Mat21:29	Mat21:29.t4	word	not,’	G3756	Mat21:29.05		
 Mat21:29	Mat21:29.t5	word	he	G611	Mat21:29.03		
 Mat21:29	Mat21:29.t6	word	replied.	G611	Mat21:29.03		
 Mat21:29	Mat21:29.t7	word	But	G1161	Mat21:29.02		
@@ -756,7 +756,7 @@ Mat21:30	Mat21:30.t21	word	said.	G611	Mat21:30.11
 Mat21:30	Mat21:30.t22	word	But	G2532	Mat21:30.01		
 Mat21:30	Mat21:30.t23	word	he	G565	Mat21:30.16		
 Mat21:30	Mat21:30.t24	word	did	G565	Mat21:30.16		
-Mat21:30	Mat21:30.t25	word	not	G565	Mat21:30.16		
+Mat21:30	Mat21:30.t25	word	not	G3756	Mat21:30.15		
 Mat21:30	Mat21:30.t26	word	go.	G565	Mat21:30.16		
 Mat21:30	Mat21:30.t27	End Text	</span>				
 Mat21:31	Mat21:31.t1	Paragraph Start					

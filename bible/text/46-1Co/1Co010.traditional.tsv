@@ -4,7 +4,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co10:1	1Co10:1.t3	Paragraph Start					
 1Co10:1	1Co10:1.t4	word	I	G2309	1Co10:1.02		
 1Co10:1	1Co10:1.t5	word	do	G2309	1Co10:1.02		
-1Co10:1	1Co10:1.t6	word	not	G2309	1Co10:1.02		
+1Co10:1	1Co10:1.t6	word	not	G3756	1Co10:1.01		
 1Co10:1	1Co10:1.t7	word	want	G2309	1Co10:1.02		
 1Co10:1	1Co10:1.t8	word	you	G4771	1Co10:1.04		
 1Co10:1	1Co10:1.t9	word	to	G50	1Co10:1.05		
@@ -71,7 +71,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co10:5	1Co10:5.t1	word	Nevertheless,	G235	1Co10:5.01		
 1Co10:5	1Co10:5.t2	word	God	G2316	1Co10:5.09		
 1Co10:5	1Co10:5.t3	word	was	G2106	1Co10:5.07		
-1Co10:5	1Co10:5.t4	word	not	G2106	1Co10:5.07		
+1Co10:5	1Co10:5.t4	word	not	G3756	1Co10:5.02		
 1Co10:5	1Co10:5.t5	word	pleased	G2106	1Co10:5.07		
 1Co10:5	1Co10:5.t6	word	with	G1722	1Co10:5.03		
 1Co10:5	1Co10:5.t7	word	most	G4119	1Co10:5.05		
@@ -242,7 +242,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co10:13	1Co10:13.t15	word	faithful;	G4103	1Co10:13.08		
 1Co10:13	1Co10:13.t16	word	[He]	G3739	None		
 1Co10:13	1Co10:13.t17	word	will	G1439	1Co10:13.14		
-1Co10:13	1Co10:13.t18	word	not	G1439	1Co10:13.14		
+1Co10:13	1Co10:13.t18	word	not	G3756	1Co10:13.13		
 1Co10:13	1Co10:13.t19	word	let	G1439	1Co10:13.14		
 1Co10:13	1Co10:13.t20	word	you	G4771	1Co10:13.15		
 1Co10:13	1Co10:13.t21	word	be	G3985	1Co10:13.16		
@@ -646,7 +646,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co10:33	1Co10:33.t12	word	[For]	G2212	None		
 1Co10:33	1Co10:33.t13	word	I	G2212	1Co10:33.07		
 1Co10:33	1Co10:33.t14	word	am	G2212	1Co10:33.07		
-1Co10:33	1Co10:33.t15	word	not	G2212	1Co10:33.07		
+1Co10:33	1Co10:33.t15	word	not	G3361	1Co10:33.06		
 1Co10:33	1Co10:33.t16	word	seeking	G2212	1Co10:33.07		
 1Co10:33	1Co10:33.t17	word	my	G1683	1Co10:33.09		
 1Co10:33	1Co10:33.t18	word	[own]	G1683	None		

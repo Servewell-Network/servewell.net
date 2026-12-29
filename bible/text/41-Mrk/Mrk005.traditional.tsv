@@ -194,7 +194,7 @@ Mrk5:10	Mrk5:10.t2	word	he	G3870	Mrk5:10.02
 Mrk5:10	Mrk5:10.t3	word	begged	G3870	Mrk5:10.02		
 Mrk5:10	Mrk5:10.t4	word	[Jesus]	G846	None		
 Mrk5:10	Mrk5:10.t5	word	repeatedly	G4183	Mrk5:10.04		
-Mrk5:10	Mrk5:10.t6	word	not	G649	Mrk5:10.08		
+Mrk5:10	Mrk5:10.t6	word	not	G3361	Mrk5:10.06		
 Mrk5:10	Mrk5:10.t7	word	to	G649	Mrk5:10.08		
 Mrk5:10	Mrk5:10.t8	word	send	G649	Mrk5:10.08		
 Mrk5:10	Mrk5:10.t9	word	them	G846	Mrk5:10.07		
@@ -378,7 +378,7 @@ Mrk5:18	Mrk5:18.t22	word	Him.	G846	Mrk5:18.13
 Mrk5:19	Mrk5:19.t1	word	But	G2532	Mrk5:19.01		
 Mrk5:19	Mrk5:19.t2	word	[Jesus]	G863	None		
 Mrk5:19	Mrk5:19.t3	word	would	G863	Mrk5:19.06		
-Mrk5:19	Mrk5:19.t4	word	not	G863	Mrk5:19.06		
+Mrk5:19	Mrk5:19.t4	word	not	G3756	Mrk5:19.05		
 Mrk5:19	Mrk5:19.t5	word	allow	G863	Mrk5:19.06		
 Mrk5:19	Mrk5:19.t6	word	him.	G846	Mrk5:19.07		
 Mrk5:19	Mrk5:19.t7	Paragraph Start					
@@ -809,7 +809,7 @@ Mrk5:39	Mrk5:39.t12	word	weeping?	G2799	Mrk5:39.08
 Mrk5:39	Mrk5:39.t13	word	The	G3588	Mrk5:39.09		
 Mrk5:39	Mrk5:39.t14	word	child	G3813	Mrk5:39.10		
 Mrk5:39	Mrk5:39.t15	word	is	G599	Mrk5:39.12		
-Mrk5:39	Mrk5:39.t16	word	not	G599	Mrk5:39.12		
+Mrk5:39	Mrk5:39.t16	word	not	G3756	Mrk5:39.11		
 Mrk5:39	Mrk5:39.t17	word	dead,	G599	Mrk5:39.12		
 Mrk5:39	Mrk5:39.t18	word	but	G235	Mrk5:39.13		
 Mrk5:39	Mrk5:39.t19	word	asleep.”	G2518	Mrk5:39.14		

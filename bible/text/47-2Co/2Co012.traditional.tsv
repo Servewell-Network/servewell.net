@@ -9,7 +9,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co12:1	2Co12:1.t8	word	Although	G4851	2Co12:1.04		
 2Co12:1	2Co12:1.t9	word	there	G4851	2Co12:1.04		
 2Co12:1	2Co12:1.t10	word	is	G4851	2Co12:1.04		
-2Co12:1	2Co12:1.t11	word	nothing	G4851	2Co12:1.04		
+2Co12:1	2Co12:1.t11	word	nothing	G3756	2Co12:1.03		
 2Co12:1	2Co12:1.t12	word	to	G4851	2Co12:1.04		
 2Co12:1	2Co12:1.t13	word	gain,	G4851	2Co12:1.04		
 2Co12:1	2Co12:1.t14	word	I	G2064	2Co12:1.06		
@@ -93,7 +93,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co12:4	2Co12:4.t13	word	that	G3739	2Co12:4.10		
 2Co12:4	2Co12:4.t14	word	man	G444	2Co12:4.13		
 2Co12:4	2Co12:4.t15	word	is	G1832	2Co12:4.12		
-2Co12:4	2Co12:4.t16	word	not	G1832	2Co12:4.12		
+2Co12:4	2Co12:4.t16	word	not	G3756	2Co12:4.11		
 2Co12:4	2Co12:4.t17	word	permitted	G1832	2Co12:4.12		
 2Co12:4	2Co12:4.t18	word	to	G2980	2Co12:4.14		
 2Co12:4	2Co12:4.t19	word	tell.	G2980	2Co12:4.14		
@@ -109,7 +109,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co12:5	2Co12:5.t10	word	but	G1161	2Co12:5.06		
 2Co12:5	2Co12:5.t11	word	I	G2744	2Co12:5.09		
 2Co12:5	2Co12:5.t12	word	will	G2744	2Co12:5.09		
-2Co12:5	2Co12:5.t13	word	not	G2744	2Co12:5.09		
+2Co12:5	2Co12:5.t13	word	not	G3756	2Co12:5.08		
 2Co12:5	2Co12:5.t14	word	boast	G2744	2Co12:5.09		
 2Co12:5	2Co12:5.t15	word	about	G5228	2Co12:5.05		
 2Co12:5	2Co12:5.t16	word	myself,	G1683	2Co12:5.07		
@@ -581,7 +581,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co12:21	2Co12:21.t26	word	earlier	G4258	2Co12:21.16		
 2Co12:21	2Co12:21.t27	word	and	G2532	2Co12:21.17		
 2Co12:21	2Co12:21.t28	word	have	G3340	2Co12:21.19		
-2Co12:21	2Co12:21.t29	word	not	G3340	2Co12:21.19		
+2Co12:21	2Co12:21.t29	word	not	G3361	2Co12:21.18		
 2Co12:21	2Co12:21.t30	word	repented	G3340	2Co12:21.19		
 2Co12:21	2Co12:21.t31	word	of	G1909	2Co12:21.20		
 2Co12:21	2Co12:21.t32	word	their	G4238	2Co12:21.28		

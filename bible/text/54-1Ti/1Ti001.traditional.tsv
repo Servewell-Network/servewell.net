@@ -139,7 +139,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ti1:7	1Ti1:7.t9	word	[but]	G3539	None		
 1Ti1:7	1Ti1:7.t10	word	they	G3539	1Ti1:7.05		
 1Ti1:7	1Ti1:7.t11	word	do	G3539	1Ti1:7.05		
-1Ti1:7	1Ti1:7.t12	word	not	G3539	1Ti1:7.05		
+1Ti1:7	1Ti1:7.t12	word	not	G3361	1Ti1:7.04		
 1Ti1:7	1Ti1:7.t13	word	understand	G3539	1Ti1:7.05		
 1Ti1:7	1Ti1:7.t14	word	what	G3739	1Ti1:7.07		
 1Ti1:7	1Ti1:7.t15	word	they	G3004	1Ti1:7.08		
@@ -171,7 +171,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Ti1:9	1Ti1:9.t3	word	that	G3754	1Ti1:9.03		
 1Ti1:9	1Ti1:9.t4	word	law	G3551	1Ti1:9.05		
 1Ti1:9	1Ti1:9.t5	word	is	G2749	1Ti1:9.07		
-1Ti1:9	1Ti1:9.t6	word	not	G2749	1Ti1:9.07		
+1Ti1:9	1Ti1:9.t6	word	not	G3756	1Ti1:9.06		
 1Ti1:9	1Ti1:9.t7	word	enacted	G2749	1Ti1:9.07		
 1Ti1:9	1Ti1:9.t8	word	for	G1342	1Ti1:9.04		
 1Ti1:9	1Ti1:9.t9	word	[the]	G1342	None		

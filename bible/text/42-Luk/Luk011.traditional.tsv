@@ -173,7 +173,7 @@ Luk11:8	Luk11:8.t5	word	even	G2532	Luk11:8.04
 Luk11:8	Luk11:8.t6	word	though	G1487	Luk11:8.03		
 Luk11:8	Luk11:8.t7	word	he	G450	Luk11:8.08		
 Luk11:8	Luk11:8.t8	word	will	G450	Luk11:8.08		
-Luk11:8	Luk11:8.t9	word	not	G450	Luk11:8.08		
+Luk11:8	Luk11:8.t9	word	not	G3756	Luk11:8.05		
 Luk11:8	Luk11:8.t10	word	get	G450	Luk11:8.08		
 Luk11:8	Luk11:8.t11	word	up	G450	Luk11:8.08		
 Luk11:8	Luk11:8.t12	word	to	G1325	Luk11:8.06		
@@ -518,7 +518,7 @@ Luk11:23	Luk11:23.t11	word	and	G2532	Luk11:23.09
 Luk11:23	Luk11:23.t12	word	he	G3588	Luk11:23.10		
 Luk11:23	Luk11:23.t13	word	who	G3588	Luk11:23.10		
 Luk11:23	Luk11:23.t14	word	does	G4863	Luk11:23.12		
-Luk11:23	Luk11:23.t15	word	not	G4863	Luk11:23.12		
+Luk11:23	Luk11:23.t15	word	not	G3361	Luk11:23.11		
 Luk11:23	Luk11:23.t16	word	gather	G4863	Luk11:23.12		
 Luk11:23	Luk11:23.t17	word	with	G3326	Luk11:23.13		
 Luk11:23	Luk11:23.t18	word	Me	G1473	Luk11:23.14		
@@ -544,7 +544,7 @@ Luk11:24	Luk11:24.t18	word	seeking	G2212	Luk11:24.13
 Luk11:24	Luk11:24.t19	word	rest	G372	Luk11:24.14		
 Luk11:24	Luk11:24.t20	word	and	G2532	Luk11:24.15		
 Luk11:24	Luk11:24.t21	word	does	G2147	Luk11:24.17		
-Luk11:24	Luk11:24.t22	word	not	G2147	Luk11:24.17		
+Luk11:24	Luk11:24.t22	word	not	G3361	Luk11:24.16		
 Luk11:24	Luk11:24.t23	word	find	G2147	Luk11:24.17		
 Luk11:24	Luk11:24.t24	word	[it].	G2147	None		
 Luk11:24	Luk11:24.t25	word	Then	G5119	Luk11:24.18		
@@ -922,7 +922,7 @@ Luk11:38	Luk11:38.t7	word	see	G3708	Luk11:38.03
 Luk11:38	Luk11:38.t8	word	that	G3754	Luk11:38.06		
 Luk11:38	Luk11:38.t9	word	[Jesus]	G907	None		
 Luk11:38	Luk11:38.t10	word	did	G907	Luk11:38.09		
-Luk11:38	Luk11:38.t11	word	not	G907	Luk11:38.09		
+Luk11:38	Luk11:38.t11	word	not	G3756	Luk11:38.07		
 Luk11:38	Luk11:38.t12	word	first	G907	Luk11:38.08		
 Luk11:38	Luk11:38.t13	word	wash	G907	Luk11:38.09		
 Luk11:38	Luk11:38.t14	word	before	G4253	Luk11:38.10		
@@ -1105,7 +1105,7 @@ Luk11:46	Luk11:46.t23	word	but	G2532	Luk11:46.15
 Luk11:46	Luk11:46.t24	word	you	G846	Luk11:46.20		
 Luk11:46	Luk11:46.t25	word	yourselves	G846	Luk11:46.16		
 Luk11:46	Luk11:46.t26	word	will	G4379	Luk11:46.22		
-Luk11:46	Luk11:46.t27	word	not	G4379	Luk11:46.22		
+Luk11:46	Luk11:46.t27	word	not	G3756	Luk11:46.21		
 Luk11:46	Luk11:46.t28	word	lift	G4379	Luk11:46.22		
 Luk11:46	Luk11:46.t29	word	a	G1520			Luk11:46.01+Luk11:46.06+Luk11:46.11+Luk11:46.18+Luk11:46.23
 Luk11:46	Luk11:46.t30	word	finger	G1147	Luk11:46.19		
@@ -1258,7 +1258,7 @@ Luk11:52	Luk11:52.t17	word	knowledge.	G1108	Luk11:52.10
 Luk11:52	Luk11:52.t18	word	You	G846	Luk11:52.11		
 Luk11:52	Luk11:52.t19	word	yourselves	G846	Luk11:52.11		
 Luk11:52	Luk11:52.t20	word	have	G1525	Luk11:52.13		
-Luk11:52	Luk11:52.t21	word	not	G1525	Luk11:52.13		
+Luk11:52	Luk11:52.t21	word	not	G3756	Luk11:52.12		
 Luk11:52	Luk11:52.t22	word	entered,	G1525	Luk11:52.13		
 Luk11:52	Luk11:52.t23	word	and	G2532	Luk11:52.14		
 Luk11:52	Luk11:52.t24	word	you	G2967	Luk11:52.17		

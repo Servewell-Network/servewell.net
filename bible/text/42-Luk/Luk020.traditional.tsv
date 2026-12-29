@@ -93,7 +93,7 @@ Luk20:5	Luk20:5.t15	word	ask,	G2046	Luk20:5.11
 Luk20:5	Luk20:5.t16	word	‘Why	G1223	Luk20:5.14		
 Luk20:5	Luk20:5.t17	word	did	G4100	Luk20:5.17		
 Luk20:5	Luk20:5.t18	word	you	G4100	Luk20:5.17		
-Luk20:5	Luk20:5.t19	word	not	G4100	Luk20:5.17		
+Luk20:5	Luk20:5.t19	word	not	G3756	Luk20:5.16		
 Luk20:5	Luk20:5.t20	word	believe	G4100	Luk20:5.17		
 Luk20:5	Luk20:5.t21	word	him?’	G846	Luk20:5.18		
 Luk20:6	Luk20:6.t1	word	But	G1161	Luk20:6.02		
@@ -344,7 +344,7 @@ Luk20:16	Luk20:16.t23	word	“May	G1096	Luk20:16.16
 Luk20:16	Luk20:16.t24	word	such	G1096	Luk20:16.16		
 Luk20:16	Luk20:16.t25	word	a	G1096			Luk20:16.04+Luk20:16.09
 Luk20:16	Luk20:16.t26	word	thing	G1096	Luk20:16.16		
-Luk20:16	Luk20:16.t27	word	never	G1096	Luk20:16.16		
+Luk20:16	Luk20:16.t27	word	never	G3361	Luk20:16.15		
 Luk20:16	Luk20:16.t28	word	happen!”	G1096	Luk20:16.16		
 Luk20:17	Luk20:17.t1	Paragraph Start					
 Luk20:17	Luk20:17.t2	word	But	G1161	Luk20:17.02		
@@ -591,7 +591,7 @@ Luk20:27	Luk20:27.t9	word	who	G3588	Luk20:27.06
 Luk20:27	Luk20:27.t10	word	say	G483	Luk20:27.07		
 Luk20:27	Luk20:27.t11	word	there	G483	Luk20:27.07		
 Luk20:27	Luk20:27.t12	word	is	G483	Luk20:27.07		
-Luk20:27	Luk20:27.t13	word	no	G483	Luk20:27.07		
+Luk20:27	Luk20:27.t13	word	no	G3361	Luk20:27.09		
 Luk20:27	Luk20:27.t14	word	resurrection,	G386	Luk20:27.08		
 Luk20:27	Luk20:27.t15	word	came	G4334	Luk20:27.01		
 Luk20:27	Luk20:27.t16	word	to	G1905	Luk20:27.11		
@@ -828,7 +828,7 @@ Luk20:39	Luk20:39.t11	word	well!”	G2573	Luk20:39.08
 Luk20:40	Luk20:40.t1	word	And	G1063	Luk20:40.02		
 Luk20:40	Luk20:40.t2	word	they	G5111	Luk20:40.03		
 Luk20:40	Luk20:40.t3	word	did	G5111	Luk20:40.03		
-Luk20:40	Luk20:40.t4	word	not	G5111	Luk20:40.03		
+Luk20:40	Luk20:40.t4	word	not	G3756	Luk20:40.01		
 Luk20:40	Luk20:40.t5	word	dare	G5111	Luk20:40.03		
 Luk20:40	Luk20:40.t6	word	to	G1905	Luk20:40.04		
 Luk20:40	Luk20:40.t7	word	question	G1905	Luk20:40.04		

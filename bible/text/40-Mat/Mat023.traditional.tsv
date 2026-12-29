@@ -39,7 +39,7 @@ Mat23:3	Mat23:3.t15	word	do,	G2041	Mat23:3.17
 Mat23:3	Mat23:3.t16	word	for	G1063	Mat23:3.19		
 Mat23:3	Mat23:3.t17	word	they	G4160	Mat23:3.18		
 Mat23:3	Mat23:3.t18	word	do	G4160	Mat23:3.17		
-Mat23:3	Mat23:3.t19	word	not	G4160	Mat23:3.17		
+Mat23:3	Mat23:3.t19	word	not	G3756	Mat23:3.21		
 Mat23:3	Mat23:3.t20	word	practice	G4160	Mat23:3.17		
 Mat23:3	Mat23:3.t21	word	what	G2532	Mat23:3.20		
 Mat23:3	Mat23:3.t22	word	they	G3004	Mat23:3.18		
@@ -140,7 +140,7 @@ Mat23:8	Mat23:8.t18	word	all	G3956	Mat23:8.14
 Mat23:8	Mat23:8.t19	word	brothers.	G80	Mat23:8.17		
 Mat23:9	Mat23:9.t1	word	And	G2532	Mat23:9.01		
 Mat23:9	Mat23:9.t2	word	do	G2564	Mat23:9.04		
-Mat23:9	Mat23:9.t3	word	not	G2564	Mat23:9.04		
+Mat23:9	Mat23:9.t3	word	not	G3361	Mat23:9.03		
 Mat23:9	Mat23:9.t4	word	call	G2564	Mat23:9.04		
 Mat23:9	Mat23:9.t5	word	anyone	G2564	Mat23:9.04		
 Mat23:9	Mat23:9.t6	word	on	G1909	Mat23:9.06		
@@ -213,7 +213,7 @@ Mat23:13	Mat23:13.t18	word	faces.	G1715	Mat23:13.14
 Mat23:13	Mat23:13.t19	word	You	G4771	Mat23:13.17		
 Mat23:13	Mat23:13.t20	word	yourselves	G4771	Mat23:13.17		
 Mat23:13	Mat23:13.t21	word	do	G1525	Mat23:13.24		
-Mat23:13	Mat23:13.t22	word	not	G1525	Mat23:13.20		
+Mat23:13	Mat23:13.t22	word	not	G3756	Mat23:13.19		
 Mat23:13	Mat23:13.t23	word	enter,	G1525	Mat23:13.20		
 Mat23:13	Mat23:13.t24	word	nor	G3761	Mat23:13.21		
 Mat23:13	Mat23:13.t25	word	will	G863	Mat23:13.24		
@@ -603,7 +603,7 @@ Mat23:30	Mat23:30.t12	word	our	G1473	Mat23:30.10
 Mat23:30	Mat23:30.t13	word	fathers,	G3962	Mat23:30.09		
 Mat23:30	Mat23:30.t14	word	we	G1510	Mat23:30.13		
 Mat23:30	Mat23:30.t15	word	would	G1510	Mat23:30.13		
-Mat23:30	Mat23:30.t16	word	not	G1510	Mat23:30.13		
+Mat23:30	Mat23:30.t16	word	not	G3756	Mat23:30.11		
 Mat23:30	Mat23:30.t17	word	have	G1510	Mat23:30.13		
 Mat23:30	Mat23:30.t18	word	been	G1510	Mat23:30.13		
 Mat23:30	Mat23:30.t19	word	partners	G2844	Mat23:30.15		

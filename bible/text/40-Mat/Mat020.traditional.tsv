@@ -302,7 +302,7 @@ Mat20:14	Mat20:14.t17	word	gave]	G2532	None
 Mat20:14	Mat20:14.t18	word	you.	G4771	Mat20:14.14		
 Mat20:15	Mat20:15.t1	word	Do	G1832	Mat20:15.03		
 Mat20:15	Mat20:15.t2	word	I	G1832	Mat20:15.03		
-Mat20:15	Mat20:15.t3	word	not	G1832	Mat20:15.03		
+Mat20:15	Mat20:15.t3	word	not	G3756	Mat20:15.02		
 Mat20:15	Mat20:15.t4	word	have	G1832	Mat20:15.03		
 Mat20:15	Mat20:15.t5	word	the	G1832			Mat20:15.09+Mat20:15.12
 Mat20:15	Mat20:15.t6	word	right	G1832	Mat20:15.03		
@@ -580,7 +580,7 @@ Mat20:25	Mat20:25.t26	word	over	G2715	Mat20:25.18
 Mat20:25	Mat20:25.t27	word	them.	G846	Mat20:25.19		
 Mat20:26	Mat20:26.t1	word	It	G1510	Mat20:26.04		
 Mat20:26	Mat20:26.t2	word	shall	G1510	Mat20:26.04		
-Mat20:26	Mat20:26.t3	word	not	G1510	Mat20:26.04		
+Mat20:26	Mat20:26.t3	word	not	G3756	Mat20:26.01		
 Mat20:26	Mat20:26.t4	word	be	G1510	Mat20:26.04		
 Mat20:26	Mat20:26.t5	word	this	G3779	Mat20:26.02		
 Mat20:26	Mat20:26.t6	word	way	G3779	Mat20:26.02		
@@ -617,7 +617,7 @@ Mat20:28	Mat20:28.t4	word	Son	G5207	Mat20:28.03
 Mat20:28	Mat20:28.t5	word	of	G444	Mat20:28.05		
 Mat20:28	Mat20:28.t6	word	Man	G444	Mat20:28.05		
 Mat20:28	Mat20:28.t7	word	did	G2064	Mat20:28.07		
-Mat20:28	Mat20:28.t8	word	not	G2064	Mat20:28.07		
+Mat20:28	Mat20:28.t8	word	not	G3756	Mat20:28.06		
 Mat20:28	Mat20:28.t9	word	come	G2064	Mat20:28.07		
 Mat20:28	Mat20:28.t10	word	to	G1247	Mat20:28.08		
 Mat20:28	Mat20:28.t11	word	be	G1247	Mat20:28.08		

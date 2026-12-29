@@ -64,7 +64,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co9:3	1Co9:3.t10	word	me:	G1473	1Co9:3.05		
 1Co9:4	1Co9:4.t1	word	Have	G2192	1Co9:4.03		
 1Co9:4	1Co9:4.t2	word	we	G2192	1Co9:4.03		
-1Co9:4	1Co9:4.t3	word	no	G3361	1Co9:4.01		
+1Co9:4	1Co9:4.t3	word	no	G3756	1Co9:4.02		
 1Co9:4	1Co9:4.t4	word	right	G1849	1Co9:4.04		
 1Co9:4	1Co9:4.t5	word	to	G5315	1Co9:4.05		
 1Co9:4	1Co9:4.t6	word	food	G5315	1Co9:4.05		
@@ -73,7 +73,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co9:4	1Co9:4.t9	word	drink?	G4095	1Co9:4.07		
 1Co9:5	1Co9:5.t1	word	Have	G2192	1Co9:5.03		
 1Co9:5	1Co9:5.t2	word	we	G2192	1Co9:5.03		
-1Co9:5	1Co9:5.t3	word	no	G3361	1Co9:5.01		
+1Co9:5	1Co9:5.t3	word	no	G3756	1Co9:5.02		
 1Co9:5	1Co9:5.t4	word	right	G1849	1Co9:5.04		
 1Co9:5	1Co9:5.t5	word	to	G4013	1Co9:5.07		
 1Co9:5	1Co9:5.t6	word	take	G4013	1Co9:5.07		
@@ -278,7 +278,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co9:13	1Co9:13.t1	Paragraph Start					
 1Co9:13	1Co9:13.t2	word	Do	G1492	1Co9:13.02		
 1Co9:13	1Co9:13.t3	word	you	G1492	1Co9:13.02		
-1Co9:13	1Co9:13.t4	word	not	G1492	1Co9:13.02		
+1Co9:13	1Co9:13.t4	word	not	G3756	1Co9:13.01		
 1Co9:13	1Co9:13.t5	word	know	G1492	1Co9:13.02		
 1Co9:13	1Co9:13.t6	word	that	G3754	1Co9:13.03		
 1Co9:13	1Co9:13.t7	word	those	G3588	1Co9:13.04		
@@ -581,7 +581,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 1Co9:24	1Co9:24.t2	Paragraph Start					
 1Co9:24	1Co9:24.t3	word	Do	G1492	1Co9:24.17		
 1Co9:24	1Co9:24.t4	word	you	G1492	1Co9:24.02		
-1Co9:24	1Co9:24.t5	word	not	G1492	1Co9:24.02		
+1Co9:24	1Co9:24.t5	word	not	G3756	1Co9:24.01		
 1Co9:24	1Co9:24.t6	word	know	G1492	1Co9:24.02		
 1Co9:24	1Co9:24.t7	word	that	G3754	1Co9:24.03		
 1Co9:24	1Co9:24.t8	word	in	G1722	1Co9:24.05		

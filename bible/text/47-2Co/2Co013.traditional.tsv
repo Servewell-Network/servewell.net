@@ -72,7 +72,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co13:3	2Co13:3.t11	word	me.	G1473	2Co13:3.06		
 2Co13:3	2Co13:3.t12	word	[He]	G3739	None		
 2Co13:3	2Co13:3.t13	word	is	G770	2Co13:3.13		
-2Co13:3	2Co13:3.t14	word	not	G770	2Co13:3.13		
+2Co13:3	2Co13:3.t14	word	not	G3756	2Co13:3.12		
 2Co13:3	2Co13:3.t15	word	weak	G770	2Co13:3.13		
 2Co13:3	2Co13:3.t16	word	in	G1519	2Co13:3.10		
 2Co13:3	2Co13:3.t17	word	dealing	G1519	2Co13:3.10		
@@ -197,7 +197,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co13:8	2Co13:8.t2	word	we	G1410	2Co13:8.03		
 2Co13:8	2Co13:8.t3	word	cannot	G1410	2Co13:8.03		
 2Co13:8	2Co13:8.t4	word	do	G1410	2Co13:8.03		
-2Co13:8	2Co13:8.t5	word	anything	G5100	2Co13:8.04		
+2Co13:8	2Co13:8.t5	word	anything	G3756	2Co13:8.01		
 2Co13:8	2Co13:8.t6	word	against	G2596	2Co13:8.05		
 2Co13:8	2Co13:8.t7	word	the	G3588	2Co13:8.06		
 2Co13:8	2Co13:8.t8	word	truth,	G225	2Co13:8.07		
@@ -243,7 +243,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co13:10	2Co13:10.t16	word	present	G3918	2Co13:10.07		
 2Co13:10	2Co13:10.t17	word	I	G5530	2Co13:10.10		
 2Co13:10	2Co13:10.t18	word	will	G5530	2Co13:10.10		
-2Co13:10	2Co13:10.t19	word	not	G5530	2Co13:10.10		
+2Co13:10	2Co13:10.t19	word	not	G3361	2Co13:10.08		
 2Co13:10	2Co13:10.t20	word	need	G5530	2Co13:10.10		
 2Co13:10	2Co13:10.t21	word	to	G5530	2Co13:10.10		
 2Co13:10	2Co13:10.t22	word	be	G5530	2Co13:10.10		

@@ -481,7 +481,7 @@ Luk8:18	Luk8:18.t14	word	[more],	G1325	None
 Luk8:18	Luk8:18.t15	word	[but]	G2532	None		
 Luk8:18	Luk8:18.t16	word	whoever	G3739	Luk8:18.12		
 Luk8:18	Luk8:18.t17	word	does	G2192	Luk8:18.15		
-Luk8:18	Luk8:18.t18	word	not	G2192	Luk8:18.15		
+Luk8:18	Luk8:18.t18	word	not	G3361	Luk8:18.14		
 Luk8:18	Luk8:18.t19	word	have,	G2192	Luk8:18.15		
 Luk8:18	Luk8:18.t20	word	even	G2532	Luk8:18.16		
 Luk8:18	Luk8:18.t21	word	what	G3739	Luk8:18.17		
@@ -1411,7 +1411,7 @@ Luk8:56	Luk8:56.t5	word	but	G1161	Luk8:56.07
 Luk8:56	Luk8:56.t6	word	[Jesus]	G3853	None		
 Luk8:56	Luk8:56.t7	word	ordered	G3853	Luk8:56.08		
 Luk8:56	Luk8:56.t8	word	them	G846	Luk8:56.09		
-Luk8:56	Luk8:56.t9	word	{not}	G2036	None		
+Luk8:56	Luk8:56.t9	word	{not}	G3367	Luk8:56.10		
 Luk8:56	Luk8:56.t10	word	to	G2036	Luk8:56.11		
 Luk8:56	Luk8:56.t11	word	tell	G2036	Luk8:56.11		
 Luk8:56	Luk8:56.t12	word	[anyone]	G3367	None		

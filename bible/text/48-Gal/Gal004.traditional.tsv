@@ -17,7 +17,7 @@ Gal4:1	Gal4:1.t15	word	a	G3516			Gal4:1.06
 Gal4:1	Gal4:1.t16	word	child,	G3516	Gal4:1.08		
 Gal4:1	Gal4:1.t17	word	he	G1308	Gal4:1.11		
 Gal4:1	Gal4:1.t18	word	is	G1308	Gal4:1.11		
-Gal4:1	Gal4:1.t19	word	no	G1308	Gal4:1.11		
+Gal4:1	Gal4:1.t19	word	no	G3762	Gal4:1.10		
 Gal4:1	Gal4:1.t20	word	different	G1308	Gal4:1.11		
 Gal4:1	Gal4:1.t21	word	from	G1401	Gal4:1.12		
 Gal4:1	Gal4:1.t22	word	a	G1401			Gal4:1.06
@@ -234,7 +234,7 @@ Gal4:12	Gal4:12.t13	word	You	G91	Gal4:12.10
 Gal4:12	Gal4:12.t14	word	have	G91	Gal4:12.05		
 Gal4:12	Gal4:12.t15	word	done	G91	Gal4:12.13		
 Gal4:12	Gal4:12.t16	word	me	G91	Gal4:12.13		
-Gal4:12	Gal4:12.t17	word	no	G91	Gal4:12.13		
+Gal4:12	Gal4:12.t17	word	no	G3762	Gal4:12.11		
 Gal4:12	Gal4:12.t18	word	wrong.	G91	Gal4:12.13		
 Gal4:13	Gal4:13.t1	Paragraph Start					
 Gal4:13	Gal4:13.t2	word	You	G1492	Gal4:13.09		
@@ -434,7 +434,7 @@ Gal4:21	Gal4:21.t12	word	[the]	G3551	None
 Gal4:21	Gal4:21.t13	word	law,	G3551	Gal4:21.05		
 Gal4:21	Gal4:21.t14	word	do	G191	Gal4:21.11		
 Gal4:21	Gal4:21.t15	word	you	G191	Gal4:21.11		
-Gal4:21	Gal4:21.t16	word	not	G191	Gal4:21.11		
+Gal4:21	Gal4:21.t16	word	not	G3756	Gal4:21.10		
 Gal4:21	Gal4:21.t17	word	understand	G191	Gal4:21.11		
 Gal4:21	Gal4:21.t18	word	[what]	G191	None		
 Gal4:21	Gal4:21.t19	word	the	G3588	Gal4:21.08		
@@ -557,7 +557,7 @@ Gal4:27	Gal4:27.t9	word	woman,	G4723	Gal4:27.04
 Gal4:27	Gal4:27.t10	Paragraph Start					
 Gal4:27	Gal4:27.t11	word	who	G3588	Gal4:27.05		
 Gal4:27	Gal4:27.t12	word	bears	G5088	Gal4:27.07		
-Gal4:27	Gal4:27.t13	word	no	G5088	Gal4:27.07		
+Gal4:27	Gal4:27.t13	word	no	G3756	Gal4:27.06		
 Gal4:27	Gal4:27.t14	word	children;	G5088	Gal4:27.07		
 Gal4:27	Gal4:27.t15	Paragraph Start					
 Gal4:27	Gal4:27.t16	word	break	G4486	Gal4:27.08		

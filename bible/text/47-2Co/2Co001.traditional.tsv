@@ -174,7 +174,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co1:8	2Co1:8.t1	Paragraph Start					
 2Co1:8	2Co1:8.t2	word	We	G2309	2Co1:8.03		
 2Co1:8	2Co1:8.t3	word	do	G2309	2Co1:8.03		
-2Co1:8	2Co1:8.t4	word	not	G2309	2Co1:8.03		
+2Co1:8	2Co1:8.t4	word	not	G3756	2Co1:8.01		
 2Co1:8	2Co1:8.t5	word	want	G2309	2Co1:8.03		
 2Co1:8	2Co1:8.t6	word	you	G4771	2Co1:8.04		
 2Co1:8	2Co1:8.t7	word	to	G50	2Co1:8.05		
@@ -225,7 +225,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co1:9	2Co1:9.t13	word	that	G2443	2Co1:9.10		
 2Co1:9	2Co1:9.t14	word	we	G1510	2Co1:9.13		
 2Co1:9	2Co1:9.t15	word	would	G1510	2Co1:9.13		
-2Co1:9	2Co1:9.t16	word	not	G1510	2Co1:9.13		
+2Co1:9	2Co1:9.t16	word	not	G3361	2Co1:9.11		
 2Co1:9	2Co1:9.t17	word	trust	G3982	2Co1:9.12		
 2Co1:9	2Co1:9.t18	word	in	G1909	2Co1:9.14		
 2Co1:9	2Co1:9.t19	word	ourselves,	G1438	2Co1:9.15		
@@ -589,7 +589,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co1:23	2Co1:23.t15	word	[that]	G2064	None		
 2Co1:23	2Co1:23.t16	word	I	G2064	2Co1:23.15		
 2Co1:23	2Co1:23.t17	word	did	G2064	2Co1:23.15		
-2Co1:23	2Co1:23.t18	word	not	G2064	2Co1:23.15		
+2Co1:23	2Co1:23.t18	word	not	G3756	2Co1:23.14		
 2Co1:23	2Co1:23.t19	word	return	G2064	2Co1:23.15		
 2Co1:23	2Co1:23.t20	word	to	G1519	2Co1:23.16		
 2Co1:23	2Co1:23.t21	word	Corinth.	G2882	2Co1:23.17		

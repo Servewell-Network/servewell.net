@@ -263,7 +263,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co11:11	2Co11:11.t2	word	Because	G3754	2Co11:11.03		
 2Co11:11	2Co11:11.t3	word	I	G25	2Co11:11.05		
 2Co11:11	2Co11:11.t4	word	do	G25	2Co11:11.05		
-2Co11:11	2Co11:11.t5	word	not	G25	2Co11:11.05		
+2Co11:11	2Co11:11.t5	word	not	G3756	2Co11:11.04		
 2Co11:11	2Co11:11.t6	word	love	G25	2Co11:11.05		
 2Co11:11	2Co11:11.t7	word	you?	G4771	2Co11:11.06		
 2Co11:11	2Co11:11.t8	word	God	G2316	2Co11:11.08		
@@ -387,7 +387,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co11:17	2Co11:17.t6	word	mine],	G2746	None		
 2Co11:17	2Co11:17.t7	word	I	G2980	2Co11:17.06		
 2Co11:17	2Co11:17.t8	word	am	G2980	2Co11:17.06		
-2Co11:17	2Co11:17.t9	word	not	G2980	2Co11:17.06		
+2Co11:17	2Co11:17.t9	word	not	G3756	2Co11:17.03		
 2Co11:17	2Co11:17.t10	word	speaking	G2980	2Co11:17.06		
 2Co11:17	2Co11:17.t11	word	as	G2596	2Co11:17.04		
 2Co11:17	2Co11:17.t12	word	[the]	G2962	None		
@@ -705,7 +705,7 @@ verse	id	kind	text	strongs	morpheme	resolved	candidates
 2Co11:31	2Co11:31.t17	word	that	G3754	2Co11:31.17		
 2Co11:31	2Co11:31.t18	word	I	G5574	2Co11:31.19		
 2Co11:31	2Co11:31.t19	word	am	G5574	2Co11:31.19		
-2Co11:31	2Co11:31.t20	word	not	G5574	2Co11:31.19		
+2Co11:31	2Co11:31.t20	word	not	G3756	2Co11:31.18		
 2Co11:31	2Co11:31.t21	word	lying.	G5574	2Co11:31.19		
 2Co11:32	2Co11:32.t1	word	In	G1722	2Co11:32.01		
 2Co11:32	2Co11:32.t2	word	Damascus,	G1154	2Co11:32.02		

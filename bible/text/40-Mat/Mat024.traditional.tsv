@@ -332,7 +332,7 @@ Mat24:17	Mat24:17.t13	word	his	G846	Mat24:17.12
 Mat24:17	Mat24:17.t14	word	house.	G3614	Mat24:17.11		
 Mat24:18	Mat24:18.t1	word	And	G2532	Mat24:18.01		
 Mat24:18	Mat24:18.t2	word	[let	G3588	None		
-Mat24:18	Mat24:18.t3	word	no	G3588	Mat24:18.02		
+Mat24:18	Mat24:18.t3	word	no	G3361	Mat24:18.06		
 Mat24:18	Mat24:18.t4	word	one]	G3588	None		
 Mat24:18	Mat24:18.t5	word	in	G1722	Mat24:18.03		
 Mat24:18	Mat24:18.t6	word	the	G3588	Mat24:18.04		
@@ -706,7 +706,7 @@ Mat24:34	Mat24:34.t4	word	you,	G4771	Mat24:34.03
 Mat24:34	Mat24:34.t5	word	this	G3778	Mat24:34.10		
 Mat24:34	Mat24:34.t6	word	generation	G1074	Mat24:34.09		
 Mat24:34	Mat24:34.t7	word	{will}	G3756	None		
-Mat24:34	Mat24:34.t8	word	not	G3756	Mat24:34.05		
+Mat24:34	Mat24:34.t8	word	not	G3361	Mat24:34.06		
 Mat24:34	Mat24:34.t9	word	pass	G3928	Mat24:34.07		
 Mat24:34	Mat24:34.t10	word	away	G3928	Mat24:34.07		
 Mat24:34	Mat24:34.t11	word	until	G2193	Mat24:34.11		
@@ -725,7 +725,7 @@ Mat24:35	Mat24:35.t7	word	but	G1161	Mat24:35.08
 Mat24:35	Mat24:35.t8	word	My	G1473	Mat24:35.10		
 Mat24:35	Mat24:35.t9	word	words	G3056	Mat24:35.09		
 Mat24:35	Mat24:35.t10	word	{will}	G3756	None		
-Mat24:35	Mat24:35.t11	word	never	G3756	Mat24:35.11		
+Mat24:35	Mat24:35.t11	word	never	G3361	Mat24:35.12		
 Mat24:35	Mat24:35.t12	word	pass	G3928	Mat24:35.13		
 Mat24:35	Mat24:35.t13	word	away.	G3928	Mat24:35.13		
 Mat24:36	Mat24:36.t1	Heading	Readiness at Any Hour				
@@ -924,7 +924,7 @@ Mat24:44	Mat24:44.t17	word	an	G3739			Mat24:44.12+Mat24:44.14
 Mat24:44	Mat24:44.t18	word	hour	G5610	Mat24:44.11		
 Mat24:44	Mat24:44.t19	word	you	G1380	Mat24:44.10		
 Mat24:44	Mat24:44.t20	word	do	G1380	Mat24:44.10		
-Mat24:44	Mat24:44.t21	word	not	G1380	Mat24:44.10		
+Mat24:44	Mat24:44.t21	word	not	G3756	Mat24:44.09		
 Mat24:44	Mat24:44.t22	word	expect.	G1380	Mat24:44.10		
 Mat24:45	Mat24:45.t1	Paragraph Start					
 Mat24:45	Mat24:45.t2	word	Who	G5101	Mat24:45.01		

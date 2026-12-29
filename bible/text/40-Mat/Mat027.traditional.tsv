@@ -261,7 +261,7 @@ Mat27:13	Mat27:13.t4	word	asked	G3004	Mat27:13.02
 Mat27:13	Mat27:13.t5	word	Him,	G846	Mat27:13.03		
 Mat27:13	Mat27:13.t6	word	“Do	G191	Mat27:13.07		
 Mat27:13	Mat27:13.t7	word	You	G191	Mat27:13.07		
-Mat27:13	Mat27:13.t8	word	not	G191	Mat27:13.07		
+Mat27:13	Mat27:13.t8	word	not	G3756	Mat27:13.06		
 Mat27:13	Mat27:13.t9	word	hear	G191	Mat27:13.07		
 Mat27:13	Mat27:13.t10	word	how	G4214	Mat27:13.08		
 Mat27:13	Mat27:13.t11	word	many	G4214	Mat27:13.08		
@@ -275,7 +275,7 @@ Mat27:14	Mat27:14.t1	Paragraph Start
 Mat27:14	Mat27:14.t2	word	But	G2532	Mat27:14.01		
 Mat27:14	Mat27:14.t3	word	[Jesus]	G611	None		
 Mat27:14	Mat27:14.t4	word	gave	G611	Mat27:14.03		
-Mat27:14	Mat27:14.t5	word	no	G611	Mat27:14.03		
+Mat27:14	Mat27:14.t5	word	no	G3756	Mat27:14.02		
 Mat27:14	Mat27:14.t6	word	answer,	G611	Mat27:14.03		
 Mat27:14	Mat27:14.t7	word	not	G3761	Mat27:14.06		
 Mat27:14	Mat27:14.t8	word	even	G3761	Mat27:14.06		

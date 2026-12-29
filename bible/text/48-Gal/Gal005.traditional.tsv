@@ -44,7 +44,7 @@ Gal5:2	Gal5:2.t15	word	Christ	G5547	Gal5:2.09
 Gal5:2	Gal5:2.t16	word	will	G5623	Gal5:2.12		
 Gal5:2	Gal5:2.t17	word	be	G5623	Gal5:2.12		
 Gal5:2	Gal5:2.t18	word	of	G5623	Gal5:2.12		
-Gal5:2	Gal5:2.t19	word	no	G5623	Gal5:2.12		
+Gal5:2	Gal5:2.t19	word	no	G3762	Gal5:2.11		
 Gal5:2	Gal5:2.t20	word	value	G5623	Gal5:2.12		
 Gal5:2	Gal5:2.t21	word	to	G4771	Gal5:2.10		
 Gal5:2	Gal5:2.t22	word	you	G4771	Gal5:2.10		
@@ -168,7 +168,7 @@ Gal5:10	Gal5:10.t7	word	that	G3754	Gal5:10.07
 Gal5:10	Gal5:10.t8	word	you	G4771	Gal5:10.04		
 Gal5:10	Gal5:10.t9	word	will	G5426	Gal5:10.10		
 Gal5:10	Gal5:10.t10	word	take	G5426	Gal5:10.10		
-Gal5:10	Gal5:10.t11	word	no	G5426	Gal5:10.10		
+Gal5:10	Gal5:10.t11	word	no	G3762	Gal5:10.08		
 Gal5:10	Gal5:10.t12	word	other	G5426	Gal5:10.10		
 Gal5:10	Gal5:10.t13	word	view.	G5426	Gal5:10.10		
 Gal5:10	Gal5:10.t14	word	The	G3588			Gal5:10.11+Gal5:10.16
@@ -336,7 +336,7 @@ Gal5:17	Gal5:17.t26	word	so	G2443	Gal5:17.18
 Gal5:17	Gal5:17.t27	word	that	G2443	Gal5:17.18		
 Gal5:17	Gal5:17.t28	word	you	G4160	Gal5:17.22		
 Gal5:17	Gal5:17.t29	word	do	G4160	Gal5:17.24		
-Gal5:17	Gal5:17.t30	word	not	G4160	Gal5:17.24		
+Gal5:17	Gal5:17.t30	word	not	G3361	Gal5:17.19		
 Gal5:17	Gal5:17.t31	word	do	G4160	Gal5:17.24		
 Gal5:17	Gal5:17.t32	word	what	G3778	Gal5:17.23		
 Gal5:17	Gal5:17.t33	word	you	G2309	Gal5:17.22		
@@ -400,7 +400,7 @@ Gal5:21	Gal5:21.t18	word	practice	G4238	Gal5:21.19
 Gal5:21	Gal5:21.t19	word	such	G3588	Gal5:21.17		
 Gal5:21	Gal5:21.t20	word	things	G5108	Gal5:21.18		
 Gal5:21	Gal5:21.t21	word	will	G2816	Gal5:21.23		
-Gal5:21	Gal5:21.t22	word	not	G2816	Gal5:21.23		
+Gal5:21	Gal5:21.t22	word	not	G3756	Gal5:21.22		
 Gal5:21	Gal5:21.t23	word	inherit	G2816	Gal5:21.23		
 Gal5:21	Gal5:21.t24	word	[the]	G932	None		
 Gal5:21	Gal5:21.t25	word	kingdom	G932	Gal5:21.20		
@@ -463,7 +463,7 @@ Gal5:25	Gal5:25.t13	word	[the]	G4151	None
 Gal5:25	Gal5:25.t14	word	Spirit.	G4151	Gal5:25.04		
 Gal5:26	Gal5:26.t1	word	Let	G1096	Gal5:26.02		
 Gal5:26	Gal5:26.t2	word	us	G1096	Gal5:26.02		
-Gal5:26	Gal5:26.t3	word	not	G1096	Gal5:26.02		
+Gal5:26	Gal5:26.t3	word	not	G3361	Gal5:26.01		
 Gal5:26	Gal5:26.t4	word	become	G1096	Gal5:26.02		
 Gal5:26	Gal5:26.t5	word	conceited,	G2755	Gal5:26.03		
 Gal5:26	Gal5:26.t6	word	provoking	G4292	Gal5:26.05		
