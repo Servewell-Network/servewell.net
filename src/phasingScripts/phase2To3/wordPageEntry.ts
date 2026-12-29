@@ -169,6 +169,51 @@ function normalizeTrans(rendering: string): string {
   return filtered.length > 0 ? filtered.join(' ') : rendering;
 }
 
+/** Small words in front of a translation that show grammar rather than meaning. */
+const TRANS_LEADING_WORDS = new Set([
+  'A', 'AN', 'THE', 'O', 'AND', 'BUT', 'OR',
+  'OF', 'TO', 'BY', 'FOR', 'THAN', 'AMONG', 'AS', 'FROM', 'IN', 'INTO', 'WITH', 'ON', 'AT',
+  'UPON', 'UNTO', 'THROUGH', 'TOWARD', 'ABOUT', 'OVER', 'UNDER', 'BEFORE', 'AFTER',
+  'AGAINST', 'WITHOUT', 'WITHIN', 'BETWEEN',
+]);
+
+/**
+ * Groups a translation by its main word: "OF PEOPLE.’", "TO PEOPLE" and "PEOPLE" are all "PEOPLE".
+ * Returns the main word and the small words that were in front of it ("of", "to", "a …’s"),
+ * or an empty form for the bare main word. Words of the page's own translation stay,
+ * so on the page for "and", "AND YET" is not grouped under "YET".
+ */
+export function translationCore(rendering: string, pageWords: Set<string> = new Set()): { core: string; form: string } {
+  const words = normalizeTrans(rendering)
+    .replace(/[^\p{L}\p{N}\s’'<>[\]-]/gu, ' ')
+    .split(/\s+/).filter(Boolean);
+  const bareWord = (w: string) => w.replace(/[^\p{L}\p{N}]/gu, '').toUpperCase();
+  // On the page for a small word ("before", "for nothing"), "IN FRONT OF" is a phrase, not a form.
+  if ([...pageWords].some(w => TRANS_LEADING_WORDS.has(w))) {
+    return { core: words.join(' ') || rendering.trim(), form: '' };
+  }
+  let start = 0;
+  while (start < words.length - 1 && TRANS_LEADING_WORDS.has(bareWord(words[start]))) start++;
+  let main = words.slice(start).map(w => w.replace(/^[’']+|[’']+$/g, '')).filter(Boolean);
+  let tail = '';
+  if (main.length > 1 && bareWord(main[main.length - 1]) === 'OF') {
+    tail = 'of';
+    main = main.slice(0, -1);
+  }
+  const last = main[main.length - 1];
+  if (!tail && last && /[’']S$/i.test(last)) {
+    tail = '’s';
+    main[main.length - 1] = last.slice(0, -2);
+  }
+  main = main.filter(w => bareWord(w));
+  if (!main.length || TRANS_LEADING_WORDS.has(bareWord(main.join(' ')))) {
+    return { core: rendering.trim(), form: '' };
+  }
+  const lead = words.slice(0, start).map(w => bareWord(w).toLowerCase()).join(' ');
+  const form = tail ? `${lead ? `${lead} ` : ''}…${tail === 'of' ? ' of' : tail}` : lead;
+  return { core: main.join(' '), form };
+}
+
 /** Compare two verse refs for canonical Bible order (book → chapter → verse). */
 function compareRefs(a: string, b: string): number {
   const ma = a.match(/^([0-9]?[A-Za-z]+)(\d+):(\d+)/);
@@ -182,24 +227,34 @@ function compareRefs(a: string, b: string): number {
   return parseInt(ma[3]) - parseInt(mb[3]);
 }
 
-/** Render slots grouped by normalised translation (stripping pronouns). */
-function renderByTranslation(slots: Record<string, SlotOut>, fileTotal: number): string {
-  const groups = new Map<string, { totalInstances: number; instances: InstanceEntry[] }>();
+/** Render slots grouped by main word, with the small-word forms ("of 37, to 17") beside each count. */
+function renderByTranslation(slots: Record<string, SlotOut>, fileTotal: number, rootTranslation = ''): string {
+  // "TO ABASE" is a verb page, and "TO BRING LOW" still groups as "BRING LOW".
+  const pageWords = new Set(rootTranslation.toUpperCase().split(/[^A-Z]+/).filter(w => w && w !== 'TO'));
+  const groups = new Map<string, { totalInstances: number; instances: InstanceEntry[]; forms: Map<string, number> }>();
+  const renderingOf = new Map<InstanceEntry, string>();
   for (const slot of Object.values(slots)) {
     for (const [rendering, trans] of Object.entries(slot.translations)) {
-      const norm = normalizeTrans(rendering);
-      let g = groups.get(norm);
-      if (!g) { g = { totalInstances: 0, instances: [] }; groups.set(norm, g); }
+      const { core, form } = translationCore(rendering, pageWords);
+      let g = groups.get(core);
+      if (!g) { g = { totalInstances: 0, instances: [], forms: new Map() }; groups.set(core, g); }
       g.totalInstances += trans.totalInstances;
       g.instances.push(...trans.instances);
+      if (form) g.forms.set(form, (g.forms.get(form) ?? 0) + trans.totalInstances);
+      for (const inst of trans.instances) renderingOf.set(inst, rendering);
     }
   }
   const shouldCollapse = fileTotal > 30;
   return [...groups.entries()]
     .sort((a, b) => b[1].totalInstances - a[1].totalInstances)
-    .map(([norm, g]) => {
-      const trans: TranslationOut = { totalInstances: g.totalInstances, instances: g.instances };
-      return `<section class="ws-slot">${renderTranslation(norm, trans, shouldCollapse && g.totalInstances > 5)}</section>`;
+    .map(([core, g]) => {
+      const instances = g.forms.size ? [...g.instances].sort((a, b) => compareRefs(a.ref, b.ref)) : g.instances;
+      const trans: TranslationOut = { totalInstances: g.totalInstances, instances };
+      const forms = [...g.forms.entries()]
+        .sort((a, b) => b[1] - a[1])
+        .map(([form, n]) => `${form} ${n.toLocaleString()}`)
+        .join(', ');
+      return `<section class="ws-slot">${renderTranslation(core, trans, shouldCollapse && g.totalInstances > 5, forms, inst => renderingOf.get(inst) ?? core)}</section>`;
     }).join('');
 }
 
@@ -378,7 +433,7 @@ function wireGroupBy(data: MainWordFile | OverflowFile): void {
       const { html } = renderSlotsSection(slots, fileTotal);
       container.innerHTML = html;
     } else if (mode === 'translation') {
-      container.innerHTML = renderByTranslation(slots, fileTotal);
+      container.innerHTML = renderByTranslation(slots, fileTotal, data.ancientWord._meta.rootTranslation);
     } else {
       container.innerHTML = renderByDocument(slots, data.ancientWord.bookPreviews, data.ancientWord.overflow);
     }
@@ -445,11 +500,14 @@ function renderInstance(inst: InstanceEntry, rendering: string): string {
   ].join('');
 }
 
-function renderTranslation(rendering: string, trans: TranslationOut, collapse: boolean): string {
-  const countLabel = `${trans.totalInstances.toLocaleString()} instance${trans.totalInstances === 1 ? '' : 's'}`;
+function renderTranslation(
+  rendering: string, trans: TranslationOut, collapse: boolean,
+  forms = '', renderingOf: (inst: InstanceEntry) => string = () => rendering,
+): string {
+  const countLabel = `${trans.totalInstances.toLocaleString()} instance${trans.totalInstances === 1 ? '' : 's'}${forms ? `: ${esc(forms)}` : ''}`;
   const heading = `<h3 class="ws-rendering">${esc(rendering)} <span class="ws-count">(${countLabel})</span></h3>`;
   if (!collapse || trans.instances.length <= 1) {
-    return `<div class="ws-translation">${heading}${trans.instances.map(i => renderInstance(i, rendering)).join('')}</div>`;
+    return `<div class="ws-translation">${heading}${trans.instances.map(i => renderInstance(i, renderingOf(i))).join('')}</div>`;
   }
   const [first, ...rest] = trans.instances;
   const hiddenCount = trans.totalInstances - 1;
@@ -460,10 +518,10 @@ function renderTranslation(rendering: string, trans: TranslationOut, collapse: b
   return [
     `<div class="ws-translation">`,
     heading,
-    renderInstance(first, rendering),
+    renderInstance(first, renderingOf(first)),
     `<details class="ws-more">`,
     `<summary>${hiddenCount.toLocaleString()} more instance${hiddenCount === 1 ? '' : 's'}</summary>`,
-    rest.map(i => renderInstance(i, rendering)).join(''),
+    rest.map(i => renderInstance(i, renderingOf(i))).join(''),
     overflowNote,
     `</details>`,
     `</div>`,
@@ -846,7 +904,7 @@ function handleFragmentScroll(): void {
 // Testable rendering helpers
 // ---------------------------------------------------------------------------
 
-export { renderByDocument, renderDictionary, renderMeaningVerses, renderSlotsSection };
+export { renderByDocument, renderByTranslation, renderDictionary, renderMeaningVerses, renderSlotsSection };
 
 // ---------------------------------------------------------------------------
 // Entry point

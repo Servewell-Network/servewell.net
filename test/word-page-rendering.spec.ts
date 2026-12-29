@@ -1,7 +1,7 @@
 // @vitest-environment node
 
 import { describe, expect, it } from 'vitest';
-import { renderByDocument, renderFooter, renderSameNumberLine, renderSlotsSection } from '../src/phasingScripts/phase2To3/wordPageEntry';
+import { renderByDocument, renderByTranslation, renderFooter, renderSameNumberLine, renderSlotsSection, translationCore } from '../src/phasingScripts/phase2To3/wordPageEntry';
 
 type Instance = { ref: string; lit: string; trad: string; litTargetOccurrence?: number };
 
@@ -97,5 +97,49 @@ describe("pages for the same Strong's number", () => {
     expect(html.match(/\/most"/g)).toHaveLength(1);
     expect(html).toContain('/great_11"');
     expect(renderFooter(undefined, [page('most', 'Most High', 1030), page('upper_2', 'Upper', 3)], undefined, meta, sameNumber)).not.toContain('Same Strong’s Number');
+  });
+});
+
+describe('translation view', () => {
+  it('groups translations by their main word', () => {
+    expect(translationCore('OF PEOPLE.’')).toEqual({ core: 'PEOPLE', form: 'of' });
+    expect(translationCore('PEOPLE —')).toEqual({ core: 'PEOPLE', form: '' });
+    expect(translationCore('OF A PERSON')).toEqual({ core: 'PERSON', form: 'of a' });
+    expect(translationCore('A PERSON’S')).toEqual({ core: 'PERSON', form: 'a …’s' });
+    expect(translationCore('<THE> HUMANKIND')).toEqual({ core: 'HUMANKIND', form: 'the' });
+    expect(translationCore('HE LOVED')).toEqual({ core: 'LOVED', form: '' });
+  });
+
+  it('keeps a translation that is only small words', () => {
+    expect(translationCore('OF')).toEqual({ core: 'OF', form: '' });
+    expect(translationCore('TO THE')).toEqual({ core: 'TO THE', form: '' });
+  });
+
+  it('shows one heading per main word with the forms in small print', () => {
+    const html = renderByTranslation({
+      noun: {
+        grammarFull: 'Noun', grammarFn: 'Noun', totalInstances: 6, totalTranslations: 3,
+        translations: {
+          PEOPLE: { totalInstances: 3, instances: [instance('Mat5:16.4')] },
+          'OF PEOPLE': { totalInstances: 2, instances: [instance('Mat4:19.9')] },
+          'TO PEOPLE.’': { totalInstances: 1, instances: [instance('Mat6:5.20')] },
+        },
+      },
+    }, 6);
+    expect(html.match(/class="ws-rendering"/g)).toHaveLength(1);
+    expect(html).toContain('PEOPLE <span class="ws-count">(6 instances: of 2, to 1)</span>');
+    expect(html.indexOf('Matthew 4:19')).toBeLessThan(html.indexOf('Matthew 5:16'));
+  });
+});
+
+describe('translation view on small-word pages', () => {
+  it('keeps phrases whole on the page for a small word', () => {
+    expect(translationCore('AND YET', new Set(['AND']))).toEqual({ core: 'AND YET', form: '' });
+    expect(translationCore('IN FRONT OF', new Set(['BEFORE']))).toEqual({ core: 'IN FRONT OF', form: '' });
+    expect(translationCore('IN FRONT OF', new Set(['FOR', 'NOTHING']))).toEqual({ core: 'IN FRONT OF', form: '' });
+  });
+
+  it('folds a trailing "of" into the forms', () => {
+    expect(translationCore('AN ASSEMBLY OF')).toEqual({ core: 'ASSEMBLY', form: 'an … of' });
   });
 });
