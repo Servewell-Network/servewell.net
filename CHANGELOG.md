@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.1.46](https://github.com/Servewell-Network/servewell.net/compare/v0.1.45...v0.1.46) (2026-12-30)
+
+
+### Bug Fixes
+
+* possessives in the Literal text read "of him", "of you" when it reads more naturally ([ca8f0ca](https://github.com/Servewell-Network/servewell.net/commit/ca8f0cab0fee1d1a1186d6d8e0acade03cedbd9a))
+
 ## [0.1.45](https://github.com/Servewell-Network/servewell.net/compare/v0.1.44...v0.1.45) (2026-12-30)
 
 
