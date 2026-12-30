@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.1.47](https://github.com/Servewell-Network/servewell.net/compare/v0.1.46...v0.1.47) (2026-12-30)
+
+
+### Bug Fixes
+
+* adam reads human and humankind in the Literal text, apart from enosh and anthropos (person) ([c5e78e9](https://github.com/Servewell-Network/servewell.net/commit/c5e78e994f0a4382497c1695df5a529228dd138f))
+
 ## [0.1.46](https://github.com/Servewell-Network/servewell.net/compare/v0.1.45...v0.1.46) (2026-12-30)
 
 
