@@ -429,13 +429,20 @@ test.describe('word search — known phrase results', () => {
     await expect(page.locator('#ws-search-results a[href="https://words.servewell.net/lord"]')).toBeVisible({ timeout: 20_000 });
   });
 
-  // anthropos is on the page human_2, which the page man lists as related: its verses count where the Traditional
+  // anthropos is on the page person_3, which the page man lists as related: its verses count where the Traditional
   // text has the typed word.
   test('"son of man" and "man shall not live" find the verses where anthropos is "man"', async ({ page }) => {
     await openAndSearch(page, 'son of man');
     await expect(page.locator(VERSE_REFS).filter({ hasText: 'Matthew 8:20' })).toBeVisible({ timeout: 20_000 });
     await page.locator(SEARCH_INPUT).fill('man shall not live');
     await expect(page.locator(VERSE_REFS).filter({ hasText: 'Matthew 4:4' })).toBeVisible({ timeout: 20_000 });
+  });
+
+  // Adam (H0120) is on the page human, which the page adam lists as related for the verses where the Traditional text
+  // says "Adam".
+  test('"adam" finds Genesis 3:20, where the Literal text says HUMAN', async ({ page }) => {
+    await openAndSearch(page, 'adam');
+    await expect(page.locator(VERSE_REFS).filter({ hasText: 'Genesis 3:20' })).toBeVisible({ timeout: 20_000 });
   });
 
   test('"god so loved the world" — John 3:16 appears in the results', async ({ page }) => {

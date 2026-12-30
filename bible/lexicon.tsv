@@ -449,7 +449,7 @@ G0440	charcoal	anthrax	ἄνθραξ
 G0441	people-pleaser	anthrōpareskos	ἀνθρωπάρεσκος		
 G0442	human	anthrōpinos	ἀνθρώπινος		
 G0443	murderer	anthrōpoktonos	ἀνθρωποκτόνος		
-G0444	a human	anthrōpos	ἄνθρωπος		
+G0444	a person	anthrōpos	ἄνθρωπος		
 G0446	proconsul	anthupatos	ἀνθύπατος		
 G0447	to loosen/leave	aniēmi	ἀνίημι		
 G0448	merciless	anileōs	ἀνίλεως		
@@ -5734,8 +5734,8 @@ H0116	then	e.Da.yin
 H0117	great	ad.dir			
 H0118	Adalia	a.dal.Ya		Adalia@Est.9.8	
 H0119	to redden	a.dam			
-H0120G	man	a.Dam			
-H0120H	Adam	a.Dam		Adam@Gen.2.19-Jud	
+H0120G	human	a.Dam			
+H0120H	human	a.Dam		Adam@Gen.2.19-Jud	
 H0121G	Adam	a.Dam		Adam@Gen.2.19-Jud	
 H0121H	Adam	a.dam		Adam@Jos.3.16	
 H0122A	red	a.Dom			
@@ -6419,7 +6419,7 @@ H0578	to lament	a.nah
 H0579	to meet	a.nah			
 H0581A	they	in.nun			
 H0581B	they(fem.)	in.nin			
-H0582	human	e.nosh			
+H0582	person	e.nosh			
 H0583	Enosh	e.nosh		Enosh@Gen.4.26-Luk	
 H0584	to sigh	a.nach			
 H0585	sighing	a.na.Chah			
@@ -6443,7 +6443,7 @@ H0602	to groan	a.naq
 H0603	groaning	a.na.qah			
 H0604	gecko	a.na.qah			
 H0605	be incurable	a.nash			
-H0606	man	e.Nash			
+H0606	person	e.Nash			
 H0607	you	an.tah			
 H0608	you	an.Tun			
 H0609G	Asa	a.Sa		Asa@1Ki.15.8-Mat	

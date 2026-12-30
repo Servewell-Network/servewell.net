@@ -1,5 +1,5 @@
 verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	punctuation	language	source	root_gloss	root_translit	root_script	substitution	sense	meaning_variants
-Job14:1	1	Job14:1.1	1	אָ֭דָם	'A.dom	A PERSON	H0120G	1	HNcmsa		Hebrew	Common Masoretic (e.g., Leningrad)						
+Job14:1	1	Job14:1.1	1	אָ֭דָם	'A.dom	A HUMAN	H0120G	1	HNcmsa		Hebrew	Common Masoretic (e.g., Leningrad)						
 Job14:1	1	Job14:1.2	2	יְל֣וּד	ye.Lud	BORN OF	H3205	2	HVqsmsc		Hebrew	Common Masoretic (e.g., Leningrad)						
 Job14:1	1	Job14:1.3	3	אִשָּׁ֑ה	'i.Shah	A WOMAN	H0802G	3	HNcfsa		Hebrew	Common Masoretic (e.g., Leningrad)						
 Job14:1	1	Job14:1.4	4	קְצַ֥ר	ke.Tzar	[IS] SHORT OF	H7116	4	HAamsc		Hebrew	Common Masoretic (e.g., Leningrad)						
@@ -129,7 +129,7 @@ Job14:10	10	Job14:10.4	3	וַֽ	va	AND	H9001	4	Hc		Hebrew	Common Masoretic (e.g.
 Job14:10	10	Job14:10.5	3	יֶּחֱלָ֑שׁ	i.ye.che.Lash	HE WAS WEAK	H2522	5	Vqw3ms		Hebrew	Common Masoretic (e.g., Leningrad)						
 Job14:10	10	Job14:10.6	4	וַ	va	AND	H9001	6	Hc		Hebrew	Common Masoretic (e.g., Leningrad)						
 Job14:10	10	Job14:10.7	4	יִּגְוַ֖ע	i.yig.Va'	HE EXPIRED	H1478	7	Vqw3ms		Hebrew	Common Masoretic (e.g., Leningrad)						
-Job14:10	10	Job14:10.8	5	אָדָ֣ם	'a.Dam	A PERSON	H0120G	8	HNcmsa		Hebrew	Common Masoretic (e.g., Leningrad)						
+Job14:10	10	Job14:10.8	5	אָדָ֣ם	'a.Dam	A HUMAN	H0120G	8	HNcmsa		Hebrew	Common Masoretic (e.g., Leningrad)						
 Job14:10	10	Job14:10.9	6	וְ	ve.	AND	H9002	9	HC		Hebrew	Common Masoretic (e.g., Leningrad)						
 Job14:10	10	Job14:10.10	6	אַיּֽ	'ai.Y	WHERE [IS]?	H0335	10	Ti		Hebrew	Common Masoretic (e.g., Leningrad)						
 Job14:10	10	Job14:10.11	6	וֹ	o	HE	H9043	11	Sp3ms		Hebrew	Common Masoretic (e.g., Leningrad)						

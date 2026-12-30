@@ -732,6 +732,8 @@ for (const [lemma, strongsIds] of lemmaToStrongsIds) {
 type CrossRefEntry = {
   fileName: string; wordKey: string;
   strongsId: string; lang: string; lemma: string; rootTranslation?: string; translit?: string;
+  /** Search counts this page's verses only where the Traditional text has the searched word. */
+  tradOnly?: boolean;
 };
 const crossRefsMap = new Map<string, CrossRefEntry[]>();
 for (const [lemma, targets] of Object.entries(WORD_CROSS_REFS)) {
@@ -994,7 +996,7 @@ for (const [lemma, targetCounts] of tradWordCounts) {
 }
 
 // Other words that the Traditional text often translates as a word with its own page are related to that page too:
-// "man" is anthropos (human_2) in "son of man", though its own Literal translation is "humanity".
+// "man" is anthropos (person_3) in "son of man", though its own Literal translation is "humanity".
 for (const [lemma, targetCounts] of tradWordCounts) {
   const sids = lemmaToStrongsIds.get(lemma);
   if (!sids) continue;
@@ -1019,6 +1021,27 @@ for (const [lemma, targetCounts] of tradWordCounts) {
     });
   }
   if (existing.length > before) crossRefsMap.set(firstFile, existing);
+}
+
+// Names that the Literal text translates as a common word are related to that word's page, and a search for the name
+// finds its verses there where the Traditional text has the name: "Adam" in Genesis 3:20 is adam (HUMAN).
+const NAME_TRAD_CROSS_REFS: Record<string, string> = { adam: 'H0120G' };
+for (const [name, targetId] of Object.entries(NAME_TRAD_CROSS_REFS)) {
+  const sids = lemmaToStrongsIds.get(name);
+  const firstFile = sids && assignedFileNames.get(makeFileKey(name, sids[0]));
+  const target = strongsToFile.get(targetId);
+  const targetData = target && wordFileData.get(target);
+  if (!firstFile || !target || !targetData) throw new Error(`NAME_TRAD_CROSS_REFS: no page for ${name} or ${targetId}`);
+  const existing = crossRefsMap.get(firstFile) ?? [];
+  const entry: CrossRefEntry = {
+    fileName: target, wordKey: targetData.wordKey,
+    strongsId: targetData.strongsId, lang: targetData.lang,
+    lemma: targetData.lemmaScript,
+    ...(targetData.rootTranslation ? { rootTranslation: targetData.rootTranslation } : {}),
+    ...(targetData.transliteration ? { translit: targetData.transliteration } : {}),
+    tradOnly: true,
+  };
+  crossRefsMap.set(firstFile, [...existing.filter(e => e.fileName !== target), entry]);
 }
 
 const tradRedirectCount  = [...Object.values(traditionalRedirects)].filter(e => e.type === 'redirect').length;

@@ -4288,6 +4288,7 @@ ${bodyText}` : prefix : bodyText;
         totalInstances: _meta.totalInstances,
         hasOverflow: !!(overflow && Object.keys(overflow).length > 0),
         crossRefFileNames: json.crossRefs?.map((c2) => c2.fileName) ?? [],
+        tradOnlyCrossRefs: json.crossRefs?.filter((c2) => c2.tradOnly).map((c2) => c2.fileName) ?? [],
         byVerse,
         litByVerse,
         tradByVerse
@@ -4324,11 +4325,13 @@ ${bodyText}` : prefix : bodyText;
       }
     }
     const primaryVerseSet = new Set(verseSet);
+    const tradOnly = new Set(primaryResults[0]?.tradOnlyCrossRefs ?? []);
     for (const r2 of crossRefResults) {
       if (!r2) continue;
       for (const [vr, rendering] of r2.byVerse) {
-        verseSet.add(vr);
         const tradText = r2.tradByVerse.get(vr);
+        if (tradOnly.has(r2.fileName) && !(tradText && mentionsAny(tradText, [lemma, ...typed]))) continue;
+        verseSet.add(vr);
         if (tradText && mentionsAny(tradText, [lemma, ...typed])) primaryVerseSet.add(vr);
         if (!sampleByVerse.has(vr)) sampleByVerse.set(vr, rendering);
         const lit = r2.litByVerse.get(vr);

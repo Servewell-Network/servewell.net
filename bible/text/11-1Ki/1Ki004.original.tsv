@@ -604,7 +604,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Ki4:31	31	1Ki4:31.4	2	כָּל	kol	ANY	H3605	4	Ncmsc		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Ki4:31	31	1Ki4:31.5	2	־			H9014	5		true	Hebrew	Common Masoretic (e.g., Leningrad)						
 1Ki4:31	31	1Ki4:31.6	3	הָֽ	ha.	<THE>	H9009	6	HTd		Hebrew	Common Masoretic (e.g., Leningrad)						
-1Ki4:31	31	1Ki4:31.7	3	אָדָם֒	'a.Dam	PERSON	H0120G	7	Ncmsa		Hebrew	Common Masoretic (e.g., Leningrad)						
+1Ki4:31	31	1Ki4:31.7	3	אָדָם֒	'a.Dam	HUMAN	H0120G	7	Ncmsa		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Ki4:31	31	1Ki4:31.8	4	מֵ	me.	MORE THAN	H9006	8	HR		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Ki4:31	31	1Ki4:31.9	4	אֵיתָ֣ן	'ei.Tan	ETHAN	H0387G	9	Npm		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Ki4:31	31	1Ki4:31.10	5	הָ	ha.	THE	H9009	10	HTd		Hebrew	Common Masoretic (e.g., Leningrad)						

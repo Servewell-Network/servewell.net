@@ -1,7 +1,7 @@
 verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	punctuation	language	source	root_gloss	root_translit	root_script	substitution	sense	meaning_variants
 Gen4:1	1	Gen4:1.1	1	וְ	ve.	AND	H9002	1	HC		Hebrew	Common Masoretic (e.g., Leningrad)						
 Gen4:1	1	Gen4:1.2	1	הָ֣	Ha.	THE	H9009	2	Td		Hebrew	Common Masoretic (e.g., Leningrad)						
-Gen4:1	1	Gen4:1.3	1	אָדָ֔ם	'a.Dam	PERSON	H0120H	3	Ncmsa		Hebrew	Common Masoretic (e.g., Leningrad)						
+Gen4:1	1	Gen4:1.3	1	אָדָ֔ם	'a.Dam	HUMAN	H0120H	3	Ncmsa		Hebrew	Common Masoretic (e.g., Leningrad)						
 Gen4:1	1	Gen4:1.4	2	יָדַ֖ע	ya.Da'	HE KNEW	H3045	4	HVqp3ms		Hebrew	Common Masoretic (e.g., Leningrad)						
 Gen4:1	1	Gen4:1.5	3	אֶת	'et-	<OBJ.>	H0853	5	HTo		Hebrew	Common Masoretic (e.g., Leningrad)						
 Gen4:1	1	Gen4:1.6	3	־			H9014	6		true	Hebrew	Common Masoretic (e.g., Leningrad)						

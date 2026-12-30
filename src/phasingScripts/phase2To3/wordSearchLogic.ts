@@ -156,7 +156,7 @@ const NAME_PAGES: Record<string, string> = { yahweh: 'lord', jehovah: 'lord', ya
 /**
  * Whether a verse's Traditional text has one of these words, alone or with -s or -es ("man", "men" as typed).
  * A related word study page counts for a search of more words only in such verses: "son of man" finds the verses where
- * anthropos (the page human_2, which the page man lists) is translated "Man".
+ * anthropos (the page person_3, which the page man lists) is translated "Man".
  */
 export function mentionsAny(trad: string, words: readonly string[]): boolean {
   const escaped = [...new Set(words.filter(Boolean))].map(word => word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));

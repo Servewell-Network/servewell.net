@@ -46,7 +46,7 @@ export interface WordInstance { ref: string; trad: string; lit: string; tc?: num
 export interface WordTranslation { totalInstances: number; instances: WordInstance[]; }
 export interface WordSlot { grammarFull: string; totalInstances: number; translations: Record<string, WordTranslation>; }
 export interface WordMeta { wordKey: string; totalInstances: number; }
-export interface CrossRefEntry { fileName: string; wordKey: string; }
+export interface CrossRefEntry { fileName: string; wordKey: string; tradOnly?: boolean; }
 export interface WordFileJson {
   crossRefs?: CrossRefEntry[];
   ancientWord: {
@@ -62,6 +62,8 @@ export interface LoadedWordData {
   totalInstances: number;
   hasOverflow: boolean;
   crossRefFileNames: string[];
+  /** Related pages whose verses count only where the Traditional text has the searched word ("Adam" on the page human). */
+  tradOnlyCrossRefs: string[];
   /** verse-level ref (e.g. "Gen22:2") → first matching rendering in this file */
   byVerse: Map<string, string>;
   /** verse-level ref → literal verse text (plain string) */
@@ -228,6 +230,7 @@ export function fetchWordFile(fileName: string): Promise<LoadedWordData | null> 
         totalInstances: _meta.totalInstances,
         hasOverflow: !!(overflow && Object.keys(overflow).length > 0),
         crossRefFileNames: json.crossRefs?.map(c => c.fileName) ?? [],
+        tradOnlyCrossRefs: json.crossRefs?.filter(c => c.tradOnly).map(c => c.fileName) ?? [],
         byVerse,
         litByVerse,
         tradByVerse,
@@ -297,11 +300,13 @@ export async function fetchLemmaFiles(lemma: string, idx: WordIndex, typed: read
 
   // Add crossRef verses to the full verseSet (used for single-word display), and to primaryVerseSet where the verse's
   // Traditional text has the word itself.
+  const tradOnly = new Set(primaryResults[0]?.tradOnlyCrossRefs ?? []);
   for (const r of crossRefResults) {
     if (!r) continue;
     for (const [vr, rendering] of r.byVerse) {
-      verseSet.add(vr);
       const tradText = r.tradByVerse.get(vr);
+      if (tradOnly.has(r.fileName) && !(tradText && mentionsAny(tradText, [lemma, ...typed]))) continue;
+      verseSet.add(vr);
       if (tradText && mentionsAny(tradText, [lemma, ...typed])) primaryVerseSet.add(vr);
       if (!sampleByVerse.has(vr)) sampleByVerse.set(vr, rendering);
       const lit = r.litByVerse.get(vr);
