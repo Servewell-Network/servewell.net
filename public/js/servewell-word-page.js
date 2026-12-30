@@ -231,6 +231,9 @@
     "WITHIN",
     "BETWEEN"
   ]);
+  function translationPageWords(rootTranslation = "") {
+    return new Set(rootTranslation.toUpperCase().split(/[^A-Z]+/).filter((w) => w && !["TO", "A", "AN", "THE"].includes(w)));
+  }
   function translationCore(rendering, pageWords = /* @__PURE__ */ new Set()) {
     const words = normalizeTrans(rendering).replace(/[^\p{L}\p{N}\s’'<>[\]-]/gu, " ").split(/\s+/).filter(Boolean);
     const bareWord = (w) => w.replace(/[^\p{L}\p{N}]/gu, "").toUpperCase();
@@ -269,31 +272,31 @@
     if (ca !== cb) return ca - cb;
     return parseInt(ma[3]) - parseInt(mb[3]);
   }
-  function renderByTranslation(slots, fileTotal, rootTranslation = "") {
-    const pageWords = new Set(rootTranslation.toUpperCase().split(/[^A-Z]+/).filter((w) => w && w !== "TO"));
+  function renderGroupedTranslations(translations, pageWords, collapseOver) {
     const groups = /* @__PURE__ */ new Map();
     const renderingOf = /* @__PURE__ */ new Map();
-    for (const slot of Object.values(slots)) {
-      for (const [rendering, trans] of Object.entries(slot.translations)) {
-        const { core, form } = translationCore(rendering, pageWords);
-        let g = groups.get(core);
-        if (!g) {
-          g = { totalInstances: 0, instances: [], forms: /* @__PURE__ */ new Map() };
-          groups.set(core, g);
-        }
-        g.totalInstances += trans.totalInstances;
-        g.instances.push(...trans.instances);
-        if (form) g.forms.set(form, (g.forms.get(form) ?? 0) + trans.totalInstances);
-        for (const inst of trans.instances) renderingOf.set(inst, rendering);
+    for (const [rendering, trans] of translations) {
+      const { core, form } = translationCore(rendering, pageWords);
+      let g = groups.get(core);
+      if (!g) {
+        g = { totalInstances: 0, instances: [], forms: /* @__PURE__ */ new Map() };
+        groups.set(core, g);
       }
+      g.totalInstances += trans.totalInstances;
+      g.instances.push(...trans.instances);
+      if (form) g.forms.set(form, (g.forms.get(form) ?? 0) + trans.totalInstances);
+      for (const inst of trans.instances) renderingOf.set(inst, rendering);
     }
-    const shouldCollapse = fileTotal > 30;
     return [...groups.entries()].sort((a, b) => b[1].totalInstances - a[1].totalInstances).map(([core, g]) => {
       const instances = g.forms.size ? [...g.instances].sort((a, b) => compareRefs(a.ref, b.ref)) : g.instances;
-      const trans = { totalInstances: g.totalInstances, instances };
       const forms = [...g.forms.entries()].sort((a, b) => b[1] - a[1]).map(([form, n]) => `${form} ${n.toLocaleString()}`).join(", ");
-      return `<section class="ws-slot">${renderTranslation(core, trans, shouldCollapse && g.totalInstances > 5, forms, (inst) => renderingOf.get(inst) ?? core)}</section>`;
-    }).join("");
+      const collapse = collapseOver !== null && g.totalInstances > collapseOver;
+      return renderTranslation(core, { totalInstances: g.totalInstances, instances }, collapse, forms, (inst) => renderingOf.get(inst) ?? core);
+    });
+  }
+  function renderByTranslation(slots, fileTotal, rootTranslation = "") {
+    const all = Object.values(slots).flatMap((slot) => Object.entries(slot.translations));
+    return renderGroupedTranslations(all, translationPageWords(rootTranslation), fileTotal > 30 ? 5 : null).map((html) => `<section class="ws-slot">${html}</section>`).join("");
   }
   function docInstHtml(inst, rendering) {
     const url = refToUrl(inst.ref);
@@ -429,7 +432,7 @@
       const container = document.getElementById("ws-slots");
       if (!container) return;
       if (mode === "grammar") {
-        const { html } = renderSlotsSection(slots, fileTotal);
+        const { html } = renderSlotsSection(slots, fileTotal, data.ancientWord._meta.rootTranslation);
         container.innerHTML = html;
       } else if (mode === "translation") {
         container.innerHTML = renderByTranslation(slots, fileTotal, data.ancientWord._meta.rootTranslation);
@@ -508,12 +511,11 @@
       `</div>`
     ].join("");
   }
-  function renderSlot(code, slot, fileTotal) {
-    const shouldCollapse = fileTotal > 30;
-    const sortedTranslations = Object.entries(slot.translations).sort((a, b) => b[1].totalInstances - a[1].totalInstances);
-    const translationsHtml = sortedTranslations.map(([r, t]) => renderTranslation(r, t, shouldCollapse && t.totalInstances > 5)).join("");
+  function renderSlot(code, slot, fileTotal, pageWords) {
+    const groups = renderGroupedTranslations(Object.entries(slot.translations), pageWords, fileTotal > 30 ? 5 : null);
+    const translationsHtml = groups.join("");
     const grammarLabel = slot.grammarFull?.trim() || code;
-    const statsLabel = `${slot.totalInstances.toLocaleString()} instance${slot.totalInstances === 1 ? "" : "s"} \xB7 ${slot.totalTranslations} translation${slot.totalTranslations === 1 ? "" : "s"}`;
+    const statsLabel = `${slot.totalInstances.toLocaleString()} instance${slot.totalInstances === 1 ? "" : "s"} \xB7 ${groups.length} translation${groups.length === 1 ? "" : "s"}`;
     return [
       `<section class="ws-slot" data-grammar-code="${esc(code)}">`,
       `<h2 class="ws-grammar-full">${esc(grammarLabel)}</h2>`,
@@ -522,7 +524,8 @@
       `</section>`
     ].join("");
   }
-  function renderSlotsSection(slots, fileTotal) {
+  function renderSlotsSection(slots, fileTotal, rootTranslation = "") {
+    const pageWords = translationPageWords(rootTranslation);
     const seen = /* @__PURE__ */ new Map();
     for (const [code, slot] of Object.entries(slots)) {
       const key = slot.grammarFull?.trim() || code;
@@ -559,7 +562,7 @@
     }
     const sorted = [...seen.values()].sort((a, b) => b.merged.totalInstances - a.merged.totalInstances);
     return {
-      html: sorted.map(({ representativeCode, merged }) => renderSlot(representativeCode, merged, fileTotal)).join(""),
+      html: sorted.map(({ representativeCode, merged }) => renderSlot(representativeCode, merged, fileTotal, pageWords)).join(""),
       mergedSlotCount: sorted.length
     };
   }
@@ -704,7 +707,7 @@
     const suffix = isMultiPage ? ` (${meta.fileNumber})` : "";
     const displayWord = (meta.rootTranslation ?? meta.wordKey).toUpperCase();
     const hasAnyCollapse = meta.totalInstances > 30 && Object.values(data.ancientWord.slots).some((s) => Object.values(s.translations).some((t) => t.totalInstances > 5));
-    const { html: slotsHtml, mergedSlotCount } = renderSlotsSection(data.ancientWord.slots, meta.totalInstances);
+    const { html: slotsHtml, mergedSlotCount } = renderSlotsSection(data.ancientWord.slots, meta.totalInstances, meta.rootTranslation);
     const footer = renderFooter(data.ancientWord.overflow, data.relatedFiles, data.crossRefs, meta, data.sameNumber);
     let seeAlsoHref = "";
     if (isMultiPage || data.sameNumber) {
@@ -748,7 +751,7 @@
     ];
     const backLink = `<a class="ws-back-link" href="https://words.servewell.net/${encodeURIComponent(data.overflowFrom)}">&#8592; Main page for ${esc(displayWord)}${esc(suffix)}</a>`;
     const expandBtn = hasAnyCollapse ? ` <button id="ws-expand-all" class="ws-expand-btn">Expand all</button>` : "";
-    const { html: slotsHtml } = renderSlotsSection(data.ancientWord.slots, meta.totalInstances);
+    const { html: slotsHtml } = renderSlotsSection(data.ancientWord.slots, meta.totalInstances, meta.rootTranslation);
     container.innerHTML = [
       `<div class="ws-meta">`,
       backLink,

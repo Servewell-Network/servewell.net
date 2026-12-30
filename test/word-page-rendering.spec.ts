@@ -1,7 +1,7 @@
 // @vitest-environment node
 
 import { describe, expect, it } from 'vitest';
-import { renderByDocument, renderByTranslation, renderFooter, renderSameNumberLine, renderSlotsSection, translationCore } from '../src/phasingScripts/phase2To3/wordPageEntry';
+import { renderByDocument, renderByTranslation, renderFooter, renderSameNumberLine, renderSlotsSection, translationCore, translationPageWords } from '../src/phasingScripts/phase2To3/wordPageEntry';
 
 type Instance = { ref: string; lit: string; trad: string; litTargetOccurrence?: number };
 
@@ -141,5 +141,15 @@ describe('translation view on small-word pages', () => {
 
   it('folds a trailing "of" into the forms', () => {
     expect(translationCore('AN ASSEMBLY OF')).toEqual({ core: 'ASSEMBLY', form: 'an … of' });
+  });
+});
+
+describe('translation view page words', () => {
+  it('groups on a page whose own translation starts with "a"', () => {
+    const words = translationPageWords('a human');
+    expect([...words]).toEqual(['HUMAN']);
+    expect(translationCore('OF A PERSON', words)).toEqual({ core: 'PERSON', form: 'of a' });
+    expect(translationCore('AND YET', translationPageWords('and'))).toEqual({ core: 'AND YET', form: '' });
+    expect(translationCore('TO BRING LOW', translationPageWords('to abase'))).toEqual({ core: 'BRING LOW', form: 'to' });
   });
 });

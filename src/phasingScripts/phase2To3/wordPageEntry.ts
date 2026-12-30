@@ -178,6 +178,14 @@ const TRANS_LEADING_WORDS = new Set([
 ]);
 
 /**
+ * The words of a page's own translation that are kept whole in its translations ("and" on the page for "and").
+ * "TO ABASE" is a verb page and "A HUMAN" a noun page, so "TO BRING LOW" and "A PERSON" still group.
+ */
+export function translationPageWords(rootTranslation = ''): Set<string> {
+  return new Set(rootTranslation.toUpperCase().split(/[^A-Z]+/).filter(w => w && !['TO', 'A', 'AN', 'THE'].includes(w)));
+}
+
+/**
  * Groups a translation by its main word: "OF PEOPLE.’", "TO PEOPLE" and "PEOPLE" are all "PEOPLE".
  * Returns the main word and the small words that were in front of it ("of", "to", "a …’s"),
  * or an empty form for the bare main word. Words of the page's own translation stay,
@@ -227,35 +235,42 @@ function compareRefs(a: string, b: string): number {
   return parseInt(ma[3]) - parseInt(mb[3]);
 }
 
-/** Render slots grouped by main word, with the small-word forms ("of 37, to 17") beside each count. */
-function renderByTranslation(slots: Record<string, SlotOut>, fileTotal: number, rootTranslation = ''): string {
-  // "TO ABASE" is a verb page, and "TO BRING LOW" still groups as "BRING LOW".
-  const pageWords = new Set(rootTranslation.toUpperCase().split(/[^A-Z]+/).filter(w => w && w !== 'TO'));
+/**
+ * Groups translations by main word, with the small-word forms ("of 37, to 17") for beside each count,
+ * and returns each group as rendered.
+ */
+function renderGroupedTranslations(
+  translations: Array<[string, TranslationOut]>, pageWords: Set<string>, collapseOver: number | null,
+): string[] {
   const groups = new Map<string, { totalInstances: number; instances: InstanceEntry[]; forms: Map<string, number> }>();
   const renderingOf = new Map<InstanceEntry, string>();
-  for (const slot of Object.values(slots)) {
-    for (const [rendering, trans] of Object.entries(slot.translations)) {
-      const { core, form } = translationCore(rendering, pageWords);
-      let g = groups.get(core);
-      if (!g) { g = { totalInstances: 0, instances: [], forms: new Map() }; groups.set(core, g); }
-      g.totalInstances += trans.totalInstances;
-      g.instances.push(...trans.instances);
-      if (form) g.forms.set(form, (g.forms.get(form) ?? 0) + trans.totalInstances);
-      for (const inst of trans.instances) renderingOf.set(inst, rendering);
-    }
+  for (const [rendering, trans] of translations) {
+    const { core, form } = translationCore(rendering, pageWords);
+    let g = groups.get(core);
+    if (!g) { g = { totalInstances: 0, instances: [], forms: new Map() }; groups.set(core, g); }
+    g.totalInstances += trans.totalInstances;
+    g.instances.push(...trans.instances);
+    if (form) g.forms.set(form, (g.forms.get(form) ?? 0) + trans.totalInstances);
+    for (const inst of trans.instances) renderingOf.set(inst, rendering);
   }
-  const shouldCollapse = fileTotal > 30;
   return [...groups.entries()]
     .sort((a, b) => b[1].totalInstances - a[1].totalInstances)
     .map(([core, g]) => {
       const instances = g.forms.size ? [...g.instances].sort((a, b) => compareRefs(a.ref, b.ref)) : g.instances;
-      const trans: TranslationOut = { totalInstances: g.totalInstances, instances };
       const forms = [...g.forms.entries()]
         .sort((a, b) => b[1] - a[1])
         .map(([form, n]) => `${form} ${n.toLocaleString()}`)
         .join(', ');
-      return `<section class="ws-slot">${renderTranslation(core, trans, shouldCollapse && g.totalInstances > 5, forms, inst => renderingOf.get(inst) ?? core)}</section>`;
-    }).join('');
+      const collapse = collapseOver !== null && g.totalInstances > collapseOver;
+      return renderTranslation(core, { totalInstances: g.totalInstances, instances }, collapse, forms, inst => renderingOf.get(inst) ?? core);
+    });
+}
+
+/** Render all translations grouped by main word. */
+function renderByTranslation(slots: Record<string, SlotOut>, fileTotal: number, rootTranslation = ''): string {
+  const all = Object.values(slots).flatMap(slot => Object.entries(slot.translations));
+  return renderGroupedTranslations(all, translationPageWords(rootTranslation), fileTotal > 30 ? 5 : null)
+    .map(html => `<section class="ws-slot">${html}</section>`).join('');
 }
 
 function docInstHtml(inst: InstanceEntry, rendering?: string): string {
@@ -430,7 +445,7 @@ function wireGroupBy(data: MainWordFile | OverflowFile): void {
     const container = document.getElementById('ws-slots');
     if (!container) return;
     if (mode === 'grammar') {
-      const { html } = renderSlotsSection(slots, fileTotal);
+      const { html } = renderSlotsSection(slots, fileTotal, data.ancientWord._meta.rootTranslation);
       container.innerHTML = html;
     } else if (mode === 'translation') {
       container.innerHTML = renderByTranslation(slots, fileTotal, data.ancientWord._meta.rootTranslation);
@@ -528,15 +543,11 @@ function renderTranslation(
   ].join('');
 }
 
-function renderSlot(code: string, slot: SlotOut, fileTotal: number): string {
-  const shouldCollapse = fileTotal > 30;
-  const sortedTranslations = Object.entries(slot.translations)
-    .sort((a, b) => b[1].totalInstances - a[1].totalInstances);
-  const translationsHtml = sortedTranslations
-    .map(([r, t]) => renderTranslation(r, t, shouldCollapse && t.totalInstances > 5))
-    .join('');
+function renderSlot(code: string, slot: SlotOut, fileTotal: number, pageWords: Set<string>): string {
+  const groups = renderGroupedTranslations(Object.entries(slot.translations), pageWords, fileTotal > 30 ? 5 : null);
+  const translationsHtml = groups.join('');
   const grammarLabel = slot.grammarFull?.trim() || code;
-  const statsLabel = `${slot.totalInstances.toLocaleString()} instance${slot.totalInstances === 1 ? '' : 's'} · ${slot.totalTranslations} translation${slot.totalTranslations === 1 ? '' : 's'}`;
+  const statsLabel = `${slot.totalInstances.toLocaleString()} instance${slot.totalInstances === 1 ? '' : 's'} · ${groups.length} translation${groups.length === 1 ? '' : 's'}`;
   return [
     `<section class="ws-slot" data-grammar-code="${esc(code)}">`,
     `<h2 class="ws-grammar-full">${esc(grammarLabel)}</h2>`,
@@ -546,7 +557,8 @@ function renderSlot(code: string, slot: SlotOut, fileTotal: number): string {
   ].join('');
 }
 
-function renderSlotsSection(slots: Record<string, SlotOut>, fileTotal: number): { html: string; mergedSlotCount: number } {
+function renderSlotsSection(slots: Record<string, SlotOut>, fileTotal: number, rootTranslation = ''): { html: string; mergedSlotCount: number } {
+  const pageWords = translationPageWords(rootTranslation);
   const seen = new Map<string, { representativeCode: string; merged: SlotOut }>();
   for (const [code, slot] of Object.entries(slots)) {
     const key = slot.grammarFull?.trim() || code;
@@ -581,7 +593,7 @@ function renderSlotsSection(slots: Record<string, SlotOut>, fileTotal: number): 
   }
   const sorted = [...seen.values()].sort((a, b) => b.merged.totalInstances - a.merged.totalInstances);
   return {
-    html: sorted.map(({ representativeCode, merged }) => renderSlot(representativeCode, merged, fileTotal)).join(''),
+    html: sorted.map(({ representativeCode, merged }) => renderSlot(representativeCode, merged, fileTotal, pageWords)).join(''),
     mergedSlotCount: sorted.length,
   };
 }
@@ -786,7 +798,7 @@ function renderMain(data: MainWordFile, container: HTMLElement): void {
     Object.values(data.ancientWord.slots).some(s =>
       Object.values(s.translations).some(t => t.totalInstances > 5));
 
-  const { html: slotsHtml, mergedSlotCount } = renderSlotsSection(data.ancientWord.slots, meta.totalInstances);
+  const { html: slotsHtml, mergedSlotCount } = renderSlotsSection(data.ancientWord.slots, meta.totalInstances, meta.rootTranslation);
   const footer = renderFooter(data.ancientWord.overflow, data.relatedFiles, data.crossRefs, meta, data.sameNumber);
 
   // "See also related pages" link — points to #ws-related-anchor on this page,
@@ -848,7 +860,7 @@ function renderOverflow(data: OverflowFile, container: HTMLElement): void {
   const expandBtn = hasAnyCollapse
     ? ` <button id="ws-expand-all" class="ws-expand-btn">Expand all</button>` : '';
 
-  const { html: slotsHtml } = renderSlotsSection(data.ancientWord.slots, meta.totalInstances);
+  const { html: slotsHtml } = renderSlotsSection(data.ancientWord.slots, meta.totalInstances, meta.rootTranslation);
 
   container.innerHTML = [
     `<div class="ws-meta">`,
