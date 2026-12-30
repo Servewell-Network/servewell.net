@@ -12,7 +12,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Sa10:1	1	1Sa10:1.11	7	עַל	'al-	ON	H5921A	11	HR		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:1	1	1Sa10:1.12	7	־			H9014	12		true	Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:1	1	1Sa10:1.13	8	רֹאשׁ֖	ro.Sh	HEAD	H7218A	13	HNcmsc		Hebrew	Common Masoretic (e.g., Leningrad)						
-1Sa10:1	1	1Sa10:1.14	8	וֹ	o	HIS	H9023	14	Sp3ms		Hebrew	Common Masoretic (e.g., Leningrad)						
+1Sa10:1	1	1Sa10:1.14	8	וֹ	o	OF HIM	H9023	14	Sp3ms		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:1	1	1Sa10:1.15	9	וַ	va	AND	H9001	15	Hc		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:1	1	1Sa10:1.16	9	יִּשָּׁקֵ֑	i.yi.sha.Ke.	HE KISSED	H5401A	16	Vqw3ms		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:1	1	1Sa10:1.17	9	הוּ	hu	HIM	H9033	17	Sp3ms		Hebrew	Common Masoretic (e.g., Leningrad)						
@@ -30,7 +30,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Sa10:1	1	1Sa10:1.29	1402	עַל	'al-	OVER	H5921A	29	HR		Hebrew	Early Greek, not common Masoretic						
 1Sa10:1	1	1Sa10:1.30	1402	־			H9014	30		true	Hebrew	Early Greek, not common Masoretic						
 1Sa10:1	1	1Sa10:1.31	1403	עַמּ	a.M	PEOPLE	H5971A	31	HNcbsc		Hebrew	Early Greek, not common Masoretic						
-1Sa10:1	1	1Sa10:1.32	1403	וֹ	o	HIS	H9023	32	Sp3ms		Hebrew	Early Greek, not common Masoretic						
+1Sa10:1	1	1Sa10:1.32	1403	וֹ	o	OF HIM	H9023	32	Sp3ms		Hebrew	Early Greek, not common Masoretic						
 1Sa10:1	1	1Sa10:1.33	1404	עַל	'al-	OVER	H5921A	33	HR		Hebrew	Early Greek, not common Masoretic						
 1Sa10:1	1	1Sa10:1.34	1404	־			H9014	34		true	Hebrew	Early Greek, not common Masoretic						
 1Sa10:1	1	1Sa10:1.35	1405	יִשְׂרָאֵל	Yis.ra.'El	OF ISRAEL	H3478	35	HNpl		Hebrew	Early Greek, not common Masoretic						
@@ -47,7 +47,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Sa10:1	1	1Sa10:1.46	1412	מִ	mi.	FROM	H9006	46	HR		Hebrew	Early Greek, not common Masoretic						
 1Sa10:1	1	1Sa10:1.47	1412	יַּד	Yad	[THE] HAND OF	H3027H	47	Ncbsc		Hebrew	Early Greek, not common Masoretic						
 1Sa10:1	1	1Sa10:1.48	1413	אֹיְבָי	'o.ye.Va	ENEMIES	H0341	48	HVqrmpc		Hebrew	Early Greek, not common Masoretic						
-1Sa10:1	1	1Sa10:1.49	1413	ו	v	ITS	H9023	49	Sp3ms		Hebrew	Early Greek, not common Masoretic						
+1Sa10:1	1	1Sa10:1.49	1413	ו	v	OF IT	H9023	49	Sp3ms		Hebrew	Early Greek, not common Masoretic						
 1Sa10:1	1	1Sa10:1.50	1414	מִ	mi.	FROM	H9006	50	HR		Hebrew	Early Greek, not common Masoretic						
 1Sa10:1	1	1Sa10:1.51	1414	סָּבִיב	sa.Viv	ROUND ABOUT	H5439H	51	Ncbsa		Hebrew	Early Greek, not common Masoretic						
 1Sa10:1	1	1Sa10:1.52	1415	וְ	ve.	AND	H9002	52	HC		Hebrew	Early Greek, not common Masoretic						
@@ -62,7 +62,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Sa10:1	1	1Sa10:1.61	15	עַל	'al-	OVER	H5921A	61	HR		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:1	1	1Sa10:1.62	15	־			H9014	62		true	Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:1	1	1Sa10:1.63	16	נַחֲלָת֖	na.cha.la.T	INHERITANCE	H5159	63	HNcfsc		Hebrew	Common Masoretic (e.g., Leningrad)						
-1Sa10:1	1	1Sa10:1.64	16	וֹ	o	HIS	H9023	64	Sp3ms		Hebrew	Common Masoretic (e.g., Leningrad)						
+1Sa10:1	1	1Sa10:1.64	16	וֹ	o	OF HIM	H9023	64	Sp3ms		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:1	1	1Sa10:1.65	17	לְ	le.	TO	H9005	65	HR		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:1	1	1Sa10:1.66	17	נָגִֽיד	na.Gid	RULER	H5057	66	Ncmsa		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:1	1	1Sa10:1.67	17	׃			H9016	67		true	Hebrew	Common Masoretic (e.g., Leningrad)						
@@ -102,7 +102,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Sa10:2	2	1Sa10:2.34	20	הִנֵּ֨ה	hi.Neh	THERE!	H2009	34	Tj		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:2	2	1Sa10:2.35	21	נָטַ֤שׁ	na.Tash	HE HAS ABANDONED	H5203	35	HVqp3ms		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:2	2	1Sa10:2.36	22	אָבִ֙י	'a.Vi.	FATHER	H0001G	36	HNcmsc		Hebrew	Common Masoretic (e.g., Leningrad)						
-1Sa10:2	2	1Sa10:2.37	22	ךָ֙	kha	YOUR	H9021	37	Sp2ms		Hebrew	Common Masoretic (e.g., Leningrad)						
+1Sa10:2	2	1Sa10:2.37	22	ךָ֙	kha	OF YOU	H9021	37	Sp2ms		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:2	2	1Sa10:2.38	23	אֶת	'et-	<OBJ.>	H0853	38	HTo		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:2	2	1Sa10:2.39	23	־			H9014	39		true	Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:2	2	1Sa10:2.40	24	דִּבְרֵ֣י	div.Rei	[THE] MATTER<S> OF	H1697I	40	HNcmpc		Hebrew	Common Masoretic (e.g., Leningrad)						
@@ -118,7 +118,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Sa10:2	2	1Sa10:2.50	30	אֶעֱשֶׂ֖ה	'e.'e.Seh	WILL I DO	H6213A	50	HVqi1cs		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:2	2	1Sa10:2.51	31	לִ	li	FOR	H9005	51	HR		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:2	2	1Sa10:2.52	31	בְנִֽ	v.N	SON	H1121A	52	Ncmsc		Hebrew	Common Masoretic (e.g., Leningrad)						
-1Sa10:2	2	1Sa10:2.53	31	י	i	MY	H9020	53	Sp1bs		Hebrew	Common Masoretic (e.g., Leningrad)						
+1Sa10:2	2	1Sa10:2.53	31	י	i	OF ME	H9020	53	Sp1bs		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:2	2	1Sa10:2.54	31	׃			H9016	54		true	Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:3	3	1Sa10:3.1	1	וְ	ve.	AND	H9001	1	Hc		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:3	3	1Sa10:3.2	1	חָלַפְתָּ֨	cha.laf.Ta	YOU WILL PASS ON	H2498	2	Vqq2ms		Hebrew	Common Masoretic (e.g., Leningrad)						
@@ -181,7 +181,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Sa10:4	4	1Sa10:4.15	8	לָקַחְתָּ֖	la.kach.Ta	YOU WILL TAKE [THEM]	H3947H	15	Vqq2ms		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:4	4	1Sa10:4.16	9	מִ	mi.	FROM	H9006	16	HR		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:4	4	1Sa10:4.17	9	יָּדָֽ	ya.Da	HAND	H3027G	17	Ncbsc		Hebrew	Common Masoretic (e.g., Leningrad)						
-1Sa10:4	4	1Sa10:4.18	9	ם	m	THEIR	H9028	18	Sp3mp		Hebrew	Common Masoretic (e.g., Leningrad)						
+1Sa10:4	4	1Sa10:4.18	9	ם	m	OF THEM	H9028	18	Sp3mp		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:4	4	1Sa10:4.19	9	׃			H9016	19		true	Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:5	5	1Sa10:5.1	1	אַ֣חַר	'A.char	AFTER	H0310A	1	HAcmsc		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:5	5	1Sa10:5.2	2	כֵּ֗ן	Ken	THUS	H3651C	2	HD		Hebrew	Common Masoretic (e.g., Leningrad)						
@@ -257,7 +257,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Sa10:7	7	1Sa10:7.14	9	אֲשֶׁ֣ר	'a.Sher	[THAT] WHICH	H0834A	14	HTr		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:7	7	1Sa10:7.15	10	תִּמְצָ֣א	tim.Tza'	IT WILL FIND	H4672	15	HVqi3fs		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:7	7	1Sa10:7.16	11	יָדֶ֔	ya.De.	HAND	H3027G	16	HNcbsc		Hebrew	Common Masoretic (e.g., Leningrad)						
-1Sa10:7	7	1Sa10:7.17	11	ךָ	kha	YOUR	H9021	17	Sp2ms		Hebrew	Common Masoretic (e.g., Leningrad)						
+1Sa10:7	7	1Sa10:7.17	11	ךָ	kha	OF YOU	H9021	17	Sp2ms		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:7	7	1Sa10:7.18	12	כִּ֥י	ki	FOR	H3588A	18	HTc		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:7	7	1Sa10:7.19	13	הָ	ha.	<THE>	H9009	19	HTd		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:7	7	1Sa10:7.20	13	אֱלֹהִ֖ים	'E.lo.Him	GOD	H0430G	20	Ncmpa		Hebrew	Common Masoretic (e.g., Leningrad)						
@@ -307,7 +307,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Sa10:9	9	1Sa10:9.4	2	הַפְנֹת֤	haf.no.T	TURNED	H6437G	4	Vhcc		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:9	9	1Sa10:9.5	2	וֹ	o	HE	H9043	5	Sp3ms		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:9	9	1Sa10:9.6	3	שִׁכְמ	shikh.M	SHOULDER	H7926	6	HNcmsc		Hebrew	Common Masoretic (e.g., Leningrad)						
-1Sa10:9	9	1Sa10:9.7	3	וֹ֙	o	HIS	H9023	7	Sp3ms		Hebrew	Common Masoretic (e.g., Leningrad)						
+1Sa10:9	9	1Sa10:9.7	3	וֹ֙	o	OF HIM	H9023	7	Sp3ms		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:9	9	1Sa10:9.8	4	לָ	la.	TO	H9005	8	HR		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:9	9	1Sa10:9.9	4	לֶ֙כֶת֙	Le.khet	GO	H1980G	9	Vqcc		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:9	9	1Sa10:9.10	5	מֵ	me.	FROM	H9006	10	HR		Hebrew	Common Masoretic (e.g., Leningrad)						
@@ -386,7 +386,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Sa10:11	11	1Sa10:11.23	14	אֶל	'el-	TO	H0413	23	HR		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:11	11	1Sa10:11.24	14	־			H9014	24		true	Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:11	11	1Sa10:11.25	15	רֵעֵ֗	re.'E.	NEIGHBOR	H7453	25	HNcmsc		Hebrew	Common Masoretic (e.g., Leningrad)						
-1Sa10:11	11	1Sa10:11.26	15	הוּ	hu	HIS	H9023	26	Sp3ms		Hebrew	Common Masoretic (e.g., Leningrad)						
+1Sa10:11	11	1Sa10:11.26	15	הוּ	hu	OF HIM	H9023	26	Sp3ms		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:11	11	1Sa10:11.27	16	מַה	mah-	WHAT?	H4100	27	HPi		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:11	11	1Sa10:11.28	16	־			H9014	28		true	Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:11	11	1Sa10:11.29	17	זֶּה֙	zeh	THIS	H2088	29	HTm		Hebrew	Common Masoretic (e.g., Leningrad)						
@@ -411,7 +411,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Sa10:12	12	1Sa10:12.8	5	וּ	u.	AND	H9002	8	HC		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:12	12	1Sa10:12.9	5	מִ֣י	Mi	WHO?	H4310	9	Pi		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:12	12	1Sa10:12.10	6	אֲבִי	'a.vi.	[IS] FATHER	H0001G	10	HNcmsc		Hebrew	Common Masoretic (e.g., Leningrad)						
-1Sa10:12	12	1Sa10:12.11	6	הֶ֑ם	Hem	THEIR	H9028	11	Sp3mp		Hebrew	Common Masoretic (e.g., Leningrad)						
+1Sa10:12	12	1Sa10:12.11	6	הֶ֑ם	Hem	OF THEM	H9028	11	Sp3mp		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:12	12	1Sa10:12.12	7	עַל	'al-	THERE-	H5921A	12	HR		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:12	12	1Sa10:12.13	7	־			H9014	13		true	Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:12	12	1Sa10:12.14	8	כֵּן֙	ken	-FORE	H3651C	14	HD		Hebrew	Common Masoretic (e.g., Leningrad)						
@@ -443,7 +443,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Sa10:14	14	1Sa10:14.8	5	אֶֽל	'el-	TO	H0413	8	R		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:14	14	1Sa10:14.9	5	־			H9014	9		true	Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:14	14	1Sa10:14.10	6	נַעֲר֖	na.'a.R	SERVANT	H5288	10	HNcmsc		Hebrew	Common Masoretic (e.g., Leningrad)						
-1Sa10:14	14	1Sa10:14.11	6	וֹ	o	HIS	H9023	11	Sp3ms		Hebrew	Common Masoretic (e.g., Leningrad)						
+1Sa10:14	14	1Sa10:14.11	6	וֹ	o	OF HIM	H9023	11	Sp3ms		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:14	14	1Sa10:14.12	7	אָ֣ן	'an	WHERE?	H0575	12	HTi		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:14	14	1Sa10:14.13	8	הֲלַכְתֶּ֑ם	ha.lakh.Tem	DID YOU GO	H1980G	13	HVqp2mp		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:14	14	1Sa10:14.14	9	וַ	va	AND	H9001	14	Hc		Hebrew	Common Masoretic (e.g., Leningrad)						
@@ -488,7 +488,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Sa10:16	16	1Sa10:16.4	3	אֶל	'el-	TO	H0413	4	HR		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:16	16	1Sa10:16.5	3	־			H9014	5		true	Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:16	16	1Sa10:16.6	4	דּוֹד֔	do.D	UNCLE	H1730I	6	HNcmsc		Hebrew	Common Masoretic (e.g., Leningrad)						
-1Sa10:16	16	1Sa10:16.7	4	וֹ	o	HIS	H9023	7	Sp3ms		Hebrew	Common Masoretic (e.g., Leningrad)						
+1Sa10:16	16	1Sa10:16.7	4	וֹ	o	OF HIM	H9023	7	Sp3ms		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:16	16	1Sa10:16.8	5	הַגֵּ֤ד	ha.Ged	CERTAINLY <TO TELL>	H5046	8	HVhaa		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:16	16	1Sa10:16.9	6	הִגִּיד֙	hi.Gid	HE TOLD	H5046	9	HVhp3ms		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:16	16	1Sa10:16.10	7	לָ֔	La.	TO <THE>	H9005	10	HRd		Hebrew	Common Masoretic (e.g., Leningrad)						
@@ -574,7 +574,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Sa10:19	19	1Sa10:19.6	4	אֶת	'et-	<OBJ.>	H0853	6	HTo		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:19	19	1Sa10:19.7	4	־			H9014	7		true	Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:19	19	1Sa10:19.8	5	אֱלֹהֵי	'e.lo.hei.	GOD	H0430G	8	HNcmpc		Hebrew	Common Masoretic (e.g., Leningrad)						
-1Sa10:19	19	1Sa10:19.9	5	כֶ֗ם	Khem	YOUR	H9026	9	Sp2mp		Hebrew	Common Masoretic (e.g., Leningrad)						
+1Sa10:19	19	1Sa10:19.9	5	כֶ֗ם	Khem	OF YOU	H9026	9	Sp2mp		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:19	19	1Sa10:19.10	6	אֲשֶׁר	'a.Sher-	WHO	H0834A	10	HTr		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:19	19	1Sa10:19.11	6	־			H9014	11		true	Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:19	19	1Sa10:19.12	7	ה֣וּא	hu'	HE	H1931	12	HPp3ms		Hebrew	Common Masoretic (e.g., Leningrad)						
@@ -585,10 +585,10 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Sa10:19	19	1Sa10:19.17	10	כָּל	kol	ALL	H3605	17	Ncmsc		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:19	19	1Sa10:19.18	10	־			H9014	18		true	Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:19	19	1Sa10:19.19	11	רָעוֹתֵי	ra.'o.tei.	CALAMITIES	H7451C	19	HNcfpc		Hebrew	Common Masoretic (e.g., Leningrad)						
-1Sa10:19	19	1Sa10:19.20	11	כֶ֣ם	Khem	YOUR	H9026	20	Sp2mp		Hebrew	Common Masoretic (e.g., Leningrad)						
+1Sa10:19	19	1Sa10:19.20	11	כֶ֣ם	Khem	OF YOU	H9026	20	Sp2mp		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:19	19	1Sa10:19.21	12	וְ	ve.	AND	H9002	21	HC		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:19	19	1Sa10:19.22	12	צָרֹֽתֵי	tza.ro.tei.	TROUBLES	H6869B	22	Ncfpc		Hebrew	Common Masoretic (e.g., Leningrad)						
-1Sa10:19	19	1Sa10:19.23	12	כֶם֒	Khem	YOUR	H9026	23	Sp2mp		Hebrew	Common Masoretic (e.g., Leningrad)						
+1Sa10:19	19	1Sa10:19.23	12	כֶם֒	Khem	OF YOU	H9026	23	Sp2mp		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:19	19	1Sa10:19.24	13	וַ	va.	AND	H9001	24	Hc		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:19	19	1Sa10:19.25	13	תֹּ֣אמְרוּ	To.me.ru	YOU HAVE SAID	H0559	25	Vqw2mp		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:19	19	1Sa10:19.26	14	ל֔	l	TO <THE>	H9005	26	HRd		Hebrew	Common Masoretic (e.g., Leningrad)						
@@ -607,11 +607,11 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Sa10:19	19	1Sa10:19.39	22	יְהוָ֔ה	Yah.weh	YAHWEH	H3068G	39	HNpt		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:19	19	1Sa10:19.40	23	לְ	le.	TO	H9005	40	HR		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:19	19	1Sa10:19.41	23	שִׁבְטֵי	shiv.tei.	TRIBES	H7626H	41	Ncmpc		Hebrew	Common Masoretic (e.g., Leningrad)						
-1Sa10:19	19	1Sa10:19.42	23	כֶ֖ם	Khem	YOUR	H9026	42	Sp2mp		Hebrew	Common Masoretic (e.g., Leningrad)						
+1Sa10:19	19	1Sa10:19.42	23	כֶ֖ם	Khem	OF YOU	H9026	42	Sp2mp		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:19	19	1Sa10:19.43	24	וּ	u.	AND	H9002	43	HC		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:19	19	1Sa10:19.44	24	לְ	le.	TO	H9005	44	R		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:19	19	1Sa10:19.45	24	אַלְפֵי	'al.fei.	FAMILIES	H0505H	45	Ncmpc		Hebrew	Common Masoretic (e.g., Leningrad)						
-1Sa10:19	19	1Sa10:19.46	24	כֶֽם	Khem	YOUR	H9026	46	Sp2mp		Hebrew	Common Masoretic (e.g., Leningrad)						
+1Sa10:19	19	1Sa10:19.46	24	כֶֽם	Khem	OF YOU	H9026	46	Sp2mp		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:19	19	1Sa10:19.47	24	׃			H9016	47		true	Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:20	20	1Sa10:20.1	1	וַ	va	AND	H9001	1	Hc		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:20	20	1Sa10:20.2	1	יַּקְרֵ֣ב	i.yak.Rev	HE BROUGHT NEAR	H7126H	2	Vhw3ms		Hebrew	Common Masoretic (e.g., Leningrad)						
@@ -634,7 +634,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Sa10:21	21	1Sa10:21.6	4	בִּנְיָמִן֙	bin.ya.Min	BENJAMIN	H1144G	6	HNpm		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:21	21	1Sa10:21.7	5	לְ	le.	TO	H9005	7	HR		Hebrew	Common Masoretic (Scribal qere corrections)						["Common Masoretic (Uncorrected/ketiv text as opposed to scribal qere corrections): le./mish.pe.cho.to/v (לְ/מִשְׁפַּחְתּ/וֹ) \\"to/ family/ its\\" (H9005/H4940/H9023=HR/Ncfsc/Sp3ms)"]
 1Sa10:21	21	1Sa10:21.8	5	מִשְׁפְּחֹתָ֔י	mish.pe.cho.to	FAMILIES	H4940	8	Ncfpc		Hebrew	Common Masoretic (Scribal qere corrections)						["Common Masoretic (Uncorrected/ketiv text as opposed to scribal qere corrections): le./mish.pe.cho.to/v (לְ/מִשְׁפַּחְתּ/וֹ) \\"to/ family/ its\\" (H9005/H4940/H9023=HR/Ncfsc/Sp3ms)"]
-1Sa10:21	21	1Sa10:21.9	5	ו	v	ITS	H9023	9	Sp3ms		Hebrew	Common Masoretic (Scribal qere corrections)						["Common Masoretic (Uncorrected/ketiv text as opposed to scribal qere corrections): le./mish.pe.cho.to/v (לְ/מִשְׁפַּחְתּ/וֹ) \\"to/ family/ its\\" (H9005/H4940/H9023=HR/Ncfsc/Sp3ms)"]
+1Sa10:21	21	1Sa10:21.9	5	ו	v	OF IT	H9023	9	Sp3ms		Hebrew	Common Masoretic (Scribal qere corrections)						["Common Masoretic (Uncorrected/ketiv text as opposed to scribal qere corrections): le./mish.pe.cho.to/v (לְ/מִשְׁפַּחְתּ/וֹ) \\"to/ family/ its\\" (H9005/H4940/H9023=HR/Ncfsc/Sp3ms)"]
 1Sa10:21	21	1Sa10:21.10	6	וַ	va.	AND	H9001	10	Hc		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:21	21	1Sa10:21.11	6	תִּלָּכֵ֖ד	ti.la.Khed	IT WAS TAKEN BY LOT	H3920	11	VNw3fs		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:21	21	1Sa10:21.12	7	מִשְׁפַּ֣חַת	mish.Pa.chat	[THE] CLAN OF	H4940	12	HNcfsc		Hebrew	Common Masoretic (e.g., Leningrad)						
@@ -699,7 +699,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Sa10:23	23	1Sa10:23.20	9	עָ֔ם	'Am	PEOPLE	H5971A	20	Ncmsa		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:23	23	1Sa10:23.21	10	מִ	mi.	FROM	H9006	21	HR		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:23	23	1Sa10:23.22	10	שִּׁכְמ֖	shikh.M	SHOULDER	H7926	22	Ncmsc		Hebrew	Common Masoretic (e.g., Leningrad)						
-1Sa10:23	23	1Sa10:23.23	10	וֹ	o	HIS	H9023	23	Sp3ms		Hebrew	Common Masoretic (e.g., Leningrad)						
+1Sa10:23	23	1Sa10:23.23	10	וֹ	o	OF HIM	H9023	23	Sp3ms		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:23	23	1Sa10:23.24	11	וָ	va.	AND	H9002	24	HC		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:23	23	1Sa10:23.25	11	מָֽעְלָ	Ma.'e.la	UP	H4605	25	Acbsa		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:23	23	1Sa10:23.26	11	ה	h	-WARDS	H9011	26	Sd		Hebrew	Common Masoretic (e.g., Leningrad)						
@@ -775,7 +775,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Sa10:25	25	1Sa10:25.30	18	אִ֥ישׁ	'ish	EACH MAN	H0376I	30	HNcmsa		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:25	25	1Sa10:25.31	19	לְ	le.	TO	H9005	31	HR		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:25	25	1Sa10:25.32	19	בֵיתֽ	vei.T	OWN HOUSE	H1004B	32	Ncmsc		Hebrew	Common Masoretic (e.g., Leningrad)						
-1Sa10:25	25	1Sa10:25.33	19	וֹ	o	HIS	H9023	33	Sp3ms		Hebrew	Common Masoretic (e.g., Leningrad)						
+1Sa10:25	25	1Sa10:25.33	19	וֹ	o	OF HIM	H9023	33	Sp3ms		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:25	25	1Sa10:25.34	19	׃			H9016	34		true	Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:26	26	1Sa10:26.1	1	וְ	ve.	AND	H9002	1	HC		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:26	26	1Sa10:26.2	1	גַ֨ם	Gam-	ALSO	H1571	2	D		Hebrew	Common Masoretic (e.g., Leningrad)						
@@ -784,7 +784,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Sa10:26	26	1Sa10:26.5	3	הָלַ֥ךְ	ha.Lakh	HE WENT	H1980G	5	HVqp3ms		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:26	26	1Sa10:26.6	4	לְ	le.	TO	H9005	6	HR		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:26	26	1Sa10:26.7	4	בֵית֖	vei.T	OWN HOUSE	H1004B	7	Ncmsc		Hebrew	Common Masoretic (e.g., Leningrad)						
-1Sa10:26	26	1Sa10:26.8	4	וֹ	o	HIS	H9023	8	Sp3ms		Hebrew	Common Masoretic (e.g., Leningrad)						
+1Sa10:26	26	1Sa10:26.8	4	וֹ	o	OF HIM	H9023	8	Sp3ms		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:26	26	1Sa10:26.9	5	גִּבְעָ֑תָ	giv.'A.ta	GIBEAH	H1390H	9	HNpl		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:26	26	1Sa10:26.10	5	ה	h	TOWARDS	H9011	10	Sd		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:26	26	1Sa10:26.11	6	וַ	va	AND	H9001	11	Hc		Hebrew	Common Masoretic (e.g., Leningrad)						
@@ -799,7 +799,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 1Sa10:26	26	1Sa10:26.20	11	אֱלֹהִ֖ים	'E.lo.Him	GOD	H0430G	20	HNcmpa		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:26	26	1Sa10:26.21	12	בְּ	be.	<IN>	H9003	21	HR		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:26	26	1Sa10:26.22	12	לִבָּֽ	li.Ba	HEART	H3820A	22	Ncmsc		Hebrew	Common Masoretic (e.g., Leningrad)						
-1Sa10:26	26	1Sa10:26.23	12	ם	m	THEIR	H9028	23	Sp3mp		Hebrew	Common Masoretic (e.g., Leningrad)						
+1Sa10:26	26	1Sa10:26.23	12	ם	m	OF THEM	H9028	23	Sp3mp		Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:26	26	1Sa10:26.24	12	׃			H9016	24		true	Hebrew	Common Masoretic (e.g., Leningrad)						
 1Sa10:27	27	1Sa10:27.1	1	וּ	u.	AND	H9002	1	HC			Common Masoretic (e.g., Leningrad)						
 1Sa10:27	27	1Sa10:27.2	1	בְנֵ֧י	ve.Nei	SONS OF	H1121H	2	Ncmpc			Common Masoretic (e.g., Leningrad)						

@@ -80,7 +80,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 2Sa8:3	3	2Sa8:3.15	10	לְ	le.	TO	H9005	15	HR		Hebrew	Common Masoretic (e.g., Leningrad)						
 2Sa8:3	3	2Sa8:3.16	10	הָשִׁ֥יב	ha.Shiv	RESTORE	H7725H	16	Vhcc		Hebrew	Common Masoretic (e.g., Leningrad)						
 2Sa8:3	3	2Sa8:3.17	11	יָד֖	ya.D	HAND	H3027H	17	HNcbsc		Hebrew	Common Masoretic (e.g., Leningrad)						
-2Sa8:3	3	2Sa8:3.18	11	וֹ	o	HIS	H9023	18	Sp3ms		Hebrew	Common Masoretic (e.g., Leningrad)						
+2Sa8:3	3	2Sa8:3.18	11	וֹ	o	OF HIM	H9023	18	Sp3ms		Hebrew	Common Masoretic (e.g., Leningrad)						
 2Sa8:3	3	2Sa8:3.19	12	בִּֽ	bi	AT	H9003	19	HR		Hebrew	Common Masoretic (Scribal qere corrections)						["Common Masoretic (Uncorrected/ketiv text as opposed to scribal qere corrections): bi/n.har- (בִּֽ/נְהַר\\\\׃) \\"at/ [the] river\\" (H9003/H5104G\\\\H9016=HR/Npl)"]
 2Sa8:3	3	2Sa8:3.20	12	נְהַר	n.har	[THE] RIVER	H5104G	20	Ncmsc		Hebrew	Common Masoretic (Scribal qere corrections)						["Common Masoretic (Uncorrected/ketiv text as opposed to scribal qere corrections): bi/n.har- (בִּֽ/נְהַר\\\\׃) \\"at/ [the] river\\" (H9003/H5104G\\\\H9016=HR/Npl)"]
 2Sa8:3	3	2Sa8:3.21	12	־	-	-	H9014	21			Hebrew	Common Masoretic (Scribal qere corrections)						["Common Masoretic (Uncorrected/ketiv text as opposed to scribal qere corrections): bi/n.har- (בִּֽ/נְהַר\\\\׃) \\"at/ [the] river\\" (H9003/H5104G\\\\H9016=HR/Npl)"]
@@ -223,7 +223,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 2Sa8:10	10	2Sa8:10.6	4	יֽוֹרָם	yo.rom-	JORAM	H3141G	6	HNpm		Hebrew	Common Masoretic (e.g., Leningrad)						
 2Sa8:10	10	2Sa8:10.7	4	־			H9014	7		true	Hebrew	Common Masoretic (e.g., Leningrad)						
 2Sa8:10	10	2Sa8:10.8	5	בְּנ֣	be.N	SON	H1121A	8	HNcmsc		Hebrew	Common Masoretic (e.g., Leningrad)						
-2Sa8:10	10	2Sa8:10.9	5	וֹ	o	HIS	H9023	9	Sp3ms		Hebrew	Common Masoretic (e.g., Leningrad)						
+2Sa8:10	10	2Sa8:10.9	5	וֹ	o	OF HIM	H9023	9	Sp3ms		Hebrew	Common Masoretic (e.g., Leningrad)						
 2Sa8:10	10	2Sa8:10.10	6	אֶל	'el-	TO	H0413	10	HR		Hebrew	Common Masoretic (e.g., Leningrad)						
 2Sa8:10	10	2Sa8:10.11	6	־			H9014	11		true	Hebrew	Common Masoretic (e.g., Leningrad)						
 2Sa8:10	10	2Sa8:10.12	7	הַ	ha.	THE	H9009	12	HTd		Hebrew	Common Masoretic (e.g., Leningrad)						
@@ -259,7 +259,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 2Sa8:10	10	2Sa8:10.42	24	וּ	u.	AND	H9002	42	HC		Hebrew	Common Masoretic (e.g., Leningrad)						
 2Sa8:10	10	2Sa8:10.43	24	בְ	ve.	IN	H9003	43	R		Hebrew	Common Masoretic (e.g., Leningrad)						
 2Sa8:10	10	2Sa8:10.44	24	יָד֗	ya.D	HAND	H3027K	44	Ncbsc		Hebrew	Common Masoretic (e.g., Leningrad)						
-2Sa8:10	10	2Sa8:10.45	24	וֹ	o	HIS	H9023	45	Sp3ms		Hebrew	Common Masoretic (e.g., Leningrad)						
+2Sa8:10	10	2Sa8:10.45	24	וֹ	o	OF HIM	H9023	45	Sp3ms		Hebrew	Common Masoretic (e.g., Leningrad)						
 2Sa8:10	10	2Sa8:10.46	25	הָי֛וּ	ha.Yu	THEY WERE	H1961	46	HVqp3cp		Hebrew	Common Masoretic (e.g., Leningrad)						
 2Sa8:10	10	2Sa8:10.47	26	כְּלֵֽי	ke.lei-	ARTICLES OF	H3627	47	HNcmpc		Hebrew	Common Masoretic (e.g., Leningrad)						
 2Sa8:10	10	2Sa8:10.48	26	־			H9014	48		true	Hebrew	Common Masoretic (e.g., Leningrad)						
@@ -394,7 +394,7 @@ verse	verse_number	id	word	script	translit	english	strongs	ordinal	grammar_code	
 2Sa8:15	15	2Sa8:15.17	11	כָל	khol	ALL	H3605	17	Ncmsc		Hebrew	Common Masoretic (e.g., Leningrad)						
 2Sa8:15	15	2Sa8:15.18	11	־			H9014	18		true	Hebrew	Common Masoretic (e.g., Leningrad)						
 2Sa8:15	15	2Sa8:15.19	12	עַמּֽ	a.M	PEOPLE	H5971A	19	HNcmsc		Hebrew	Common Masoretic (e.g., Leningrad)						
-2Sa8:15	15	2Sa8:15.20	12	וֹ	o	HIS	H9023	20	Sp3ms		Hebrew	Common Masoretic (e.g., Leningrad)						
+2Sa8:15	15	2Sa8:15.20	12	וֹ	o	OF HIM	H9023	20	Sp3ms		Hebrew	Common Masoretic (e.g., Leningrad)						
 2Sa8:15	15	2Sa8:15.21	12	׃			H9016	21		true	Hebrew	Common Masoretic (e.g., Leningrad)						
 2Sa8:16	16	2Sa8:16.1	1	וְ	ve.	AND	H9002	1	HC		Hebrew	Common Masoretic (e.g., Leningrad)						
 2Sa8:16	16	2Sa8:16.2	1	יוֹאָ֥ב	yo.'Av	JOAB	H3097G	2	Npm		Hebrew	Common Masoretic (e.g., Leningrad)						
