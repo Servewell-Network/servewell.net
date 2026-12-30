@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.1.45](https://github.com/Servewell-Network/servewell.net/compare/v0.1.44...v0.1.45) (2026-12-30)
+
+
+### Bug Fixes
+
+* word study pages like "a human" list each translation once, also when grouped by grammar ([e98f0c4](https://github.com/Servewell-Network/servewell.net/commit/e98f0c4ecfc5c31a43d23e46841139491ac687f8))
+
 ## [0.1.44](https://github.com/Servewell-Network/servewell.net/compare/v0.1.43...v0.1.44) (2026-12-29)
 
 
