@@ -1,5 +1,5 @@
 {
   "scripts": {
-    "postchangelog": "sed -i '' 's/^### \\[/## [/g' CHANGELOG.md"
+    "postchangelog": "perl -pi -e 's/^### \\[/## [/' CHANGELOG.md"
   }
 }
