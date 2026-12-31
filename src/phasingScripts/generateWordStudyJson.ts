@@ -32,7 +32,7 @@ import type { EnglishInsertion, EnglishWordInfo, MajorityWord } from './phase1To
 import { majorityVerseText, type VerseText } from './phase2To3/majorityVerseText';
 import { loadMeanings } from './wordDefinitions';
 import { execFileSync } from 'node:child_process';
-import { compareLinkMaps, describeLinkChanges, formatLinkMap, pageKeys, parseLinkMap, type PageLinks } from './wordPageLinks';
+import { compareLinkMaps, describeLinkChanges, findOneWayLinks, formatLinkMap, pageKeys, parseLinkMap, type PageLinks } from './wordPageLinks';
 const _require = createRequire(import.meta.url);
 const winkLemmatizer = _require('wink-lemmatizer') as {
   noun: (w: string) => string;
@@ -713,7 +713,7 @@ for (const [fileName, data] of wordFileData) {
 // ---------------------------------------------------------------------------
 // Post-process: build relatedFiles for each file
 // ---------------------------------------------------------------------------
-// relatedFiles is only written into the first sibling file (the bare lemma file).
+// Every page of a group lists the others, so each one links back to the rest ("man_2" lists "man", "man_3", ...).
 const relatedFilesMap = new Map<
   string,
   Array<{ fileName: string; strongsId: string; lang: string; lemma: string; rootTranslation?: string; translit?: string }>
@@ -721,9 +721,7 @@ const relatedFilesMap = new Map<
 
 for (const [lemma, strongsIds] of lemmaToStrongsIds) {
   if (strongsIds.length <= 1) continue;
-  // Only the first file (bare lemma name) carries the relatedFiles list.
-  const firstFile = assignedFileNames.get(makeFileKey(lemma, strongsIds[0]))!;
-  const related = strongsIds.slice(1).map(sid => {
+  const group = strongsIds.map(sid => {
     const fn = assignedFileNames.get(makeFileKey(lemma, sid))!;
     const acc = wordFileData.get(fn);
     const translit = acc?.transliteration;
@@ -736,7 +734,7 @@ for (const [lemma, strongsIds] of lemmaToStrongsIds) {
       ...(translit ? { translit } : {}),
     };
   });
-  relatedFilesMap.set(firstFile, related);
+  for (const self of group) relatedFilesMap.set(self.fileName, group.filter(other => other !== self));
 }
 
 // Cross-refs: semantic cross-references between files outside the sibling cluster.
@@ -746,6 +744,8 @@ type CrossRefEntry = {
   strongsId: string; lang: string; lemma: string; rootTranslation?: string; translit?: string;
   /** Search counts this page's verses only where the Traditional text has the searched word. */
   tradOnly?: boolean;
+  /** Added only so the page links back to a page that links to it; search leaves it out. */
+  backLink?: boolean;
 };
 const crossRefsMap = new Map<string, CrossRefEntry[]>();
 for (const [lemma, targets] of Object.entries(WORD_CROSS_REFS)) {
@@ -1197,6 +1197,38 @@ for (const [fileName, data] of wordFileData) {
 }
 for (const pages of pagesByNumber.values()) pages.sort((a, b) => b.totalInstances - a.totalInstances || a.fileName.localeCompare(b.fileName));
 
+// Links go both ways: a page that another page lists as loosely related lists that page too, unless it already
+// links to it as closely related or under the same number.
+{
+  const numberFiles = (fileName: string) => new Set(pagesByNumber.get(plainNumber(wordFileData.get(fileName)!.strongsId))?.map(page => page.fileName));
+  const backLinks: [string, string][] = [];
+  for (const [from, refs] of crossRefsMap) {
+    if (!wordFileData.has(from)) continue;
+    for (const ref of refs) {
+      const to = ref.fileName;
+      if (to === from || !wordFileData.has(to)) continue;
+      const linksBack = (crossRefsMap.get(to) ?? []).some(back => back.fileName === from)
+        || (relatedFilesMap.get(to) ?? []).some(related => related.fileName === from)
+        || numberFiles(to).has(from);
+      if (!linksBack) backLinks.push([to, from]);
+    }
+  }
+  for (const [to, from] of backLinks) {
+    const existing = crossRefsMap.get(to) ?? [];
+    if (existing.some(ref => ref.fileName === from)) continue;
+    const fromData = wordFileData.get(from)!;
+    existing.push({
+      fileName: from, wordKey: fromData.wordKey,
+      strongsId: fromData.strongsId, lang: fromData.lang, lemma: fromData.lemmaScript,
+      ...(fromData.rootTranslation ? { rootTranslation: fromData.rootTranslation } : {}),
+      ...(fromData.transliteration ? { translit: fromData.transliteration } : {}),
+      backLink: true,
+    });
+    crossRefsMap.set(to, existing);
+  }
+  console.log(`Word page back-links added: ${backLinks.length}`);
+}
+
 const linkKeys = pageKeys([...wordFileData].map(([fileName, data]) => ({ fileName, strongsId: data.strongsId, dStrongIds: [...data.dStrongIds.keys()], wordKey: data.wordKey })));
 const pageLinks: PageLinks[] = [];
 for (const [fileName, data] of wordFileData) {
@@ -1427,6 +1459,8 @@ console.log(`_traditional-redirects.json: ${Object.keys(sortedTradRedirects).len
   const report = before ? describeLinkChanges(compareLinkMaps(parseLinkMap(before), parseLinkMap(after))) : '';
   console.log(`word-pages/links.tsv: ${pageLinks.length} pages`);
   if (report) console.log(`\nCheck these word page link changes since the last commit (git diff word-pages/links.tsv):\n${report}\n`);
+  const oneWay = findOneWayLinks(parseLinkMap(after));
+  if (oneWay.length) throw new Error(`Word page links must go both ways; ${oneWay.length} do not:\n${oneWay.slice(0, 30).join('\n')}`);
 }
 
 // _strongs_index.json

@@ -46,7 +46,7 @@ export interface WordInstance { ref: string; trad: string; lit: string; tc?: num
 export interface WordTranslation { totalInstances: number; instances: WordInstance[]; }
 export interface WordSlot { grammarFull: string; totalInstances: number; translations: Record<string, WordTranslation>; }
 export interface WordMeta { wordKey: string; totalInstances: number; }
-export interface CrossRefEntry { fileName: string; wordKey: string; tradOnly?: boolean; }
+export interface CrossRefEntry { fileName: string; wordKey: string; tradOnly?: boolean; backLink?: boolean; }
 export interface WordFileJson {
   crossRefs?: CrossRefEntry[];
   ancientWord: {
@@ -229,7 +229,7 @@ export function fetchWordFile(fileName: string): Promise<LoadedWordData | null> 
         fileName,
         totalInstances: _meta.totalInstances,
         hasOverflow: !!(overflow && Object.keys(overflow).length > 0),
-        crossRefFileNames: json.crossRefs?.map(c => c.fileName) ?? [],
+        crossRefFileNames: json.crossRefs?.filter(c => !c.backLink).map(c => c.fileName) ?? [],
         tradOnlyCrossRefs: json.crossRefs?.filter(c => c.tradOnly).map(c => c.fileName) ?? [],
         byVerse,
         litByVerse,

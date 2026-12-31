@@ -645,8 +645,7 @@ export function renderFooter(
     );
   }
   if (relatedFiles?.length) {
-    // Build ordered list: self at position meta.fileNumber, others at their fileNumber.
-    // relatedFiles only exists on the primary file (fileNumber=1) so self is always #1.
+    // Build ordered list: self at position meta.fileNumber, others at their fileNumber (the bare name is #1).
     const selfLabel = meta.rootTranslation
       ? `${meta.rootTranslation}${meta.transliteration ? ` — ${meta.transliteration}` : ''} (${meta.lang}, ${meta.strongsId})`
       : `${meta.wordKey}${meta.transliteration ? ` — ${meta.transliteration}` : ''} (${meta.lang}, ${meta.strongsId})`;
@@ -655,7 +654,7 @@ export function renderFooter(
     ];
     for (const r of relatedFiles) {
       const m = r.fileName.match(/_(\d+)$/);
-      const n = m ? parseInt(m[1]) : 2;
+      const n = m ? parseInt(m[1]) : 1;
       const label = r.rootTranslation
         ? `${r.rootTranslation}${r.translit ? ` — ${r.translit}` : ''} (${r.lang}, ${r.strongsId})`
         : `${r.fileName}${r.translit ? ` — ${r.translit}` : ''} (${r.lang}, ${r.strongsId})`;

@@ -5,3 +5,5 @@
 Each line is one page: its key, its address on words.servewell.net, and the keys of the pages it links to (closely related, loosely related, and other pages of the same Strong's number). The key is the page's Strong's number. Where one number has several pages, the key adds the lettered numbers the page covers, e.g. `H5945/H5945A`, and its English word too where that still matches another page, e.g. `G2532/G2532/and`. A renamed page keeps its key, so its links still match.
 
 The build log lists lost links, renamed pages, and pages that are gone, compared with the last commit.
+
+Links always go both ways. Every page of a group lists the rest of the group, and a page listed as loosely related lists the page that lists it (these back-links are marked `backLink` and search leaves them out). The build stops if any link goes only one way.

@@ -11907,10 +11907,10 @@ H2430	bulwarks	1
 H2433	comely	1
 H2433	goodly	1
 H2435	inside	1
+H2435	outer	1
 H2435	outside	2
 H2435	outward	7
 H2435	utter	8
-H2435 	outer	1
 H2436G	bosom	8
 H2436G	embrace	1
 H2436G	loves	1
@@ -23728,8 +23728,7 @@ H7992	chamber	1
 H7992	levels	1
 H7992	stories	2
 H7992	story	1
-H7992	third	3
-H7992 	third	1
+H7992	third	4
 H7993	cast	67
 H7993	hurled	3
 H7993	hurls	1

@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import fs from 'node:fs';
 import { compareLinkMaps, describeLinkChanges, findOneWayLinks, formatLinkMap, pageKeys, parseLinkMap } from '../src/phasingScripts/wordPageLinks';
 
 describe('word page link map', () => {
@@ -65,5 +66,11 @@ describe('word page link map', () => {
     expect(findOneWayLinks(map)).toEqual(['human (H0120) links to G0444, which has no page']);
     map.set('G0444', { page: 'person_3', links: new Set() });
     expect(findOneWayLinks(map)).toEqual(['human (H0120) links to person_3 (G0444), which does not link back']);
+  });
+
+  it('has only links that go both ways in the checked-in map', () => {
+    const map = parseLinkMap(fs.readFileSync('word-pages/links.tsv', 'utf8'));
+    expect(map.size).toBeGreaterThan(10_000);
+    expect(findOneWayLinks(map)).toEqual([]);
   });
 });

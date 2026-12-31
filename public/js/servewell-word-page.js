@@ -598,7 +598,7 @@
       ];
       for (const r of relatedFiles) {
         const m = r.fileName.match(/_(\d+)$/);
-        const n = m ? parseInt(m[1]) : 2;
+        const n = m ? parseInt(m[1]) : 1;
         const label = r.rootTranslation ? `${r.rootTranslation}${r.translit ? ` \u2014 ${r.translit}` : ""} (${r.lang}, ${r.strongsId})` : `${r.fileName}${r.translit ? ` \u2014 ${r.translit}` : ""} (${r.lang}, ${r.strongsId})`;
         allItems.push({ n, html: wordLink(r.fileName, label) });
       }

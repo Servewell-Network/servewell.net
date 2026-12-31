@@ -4287,7 +4287,7 @@ ${bodyText}` : prefix : bodyText;
         fileName,
         totalInstances: _meta.totalInstances,
         hasOverflow: !!(overflow && Object.keys(overflow).length > 0),
-        crossRefFileNames: json.crossRefs?.map((c2) => c2.fileName) ?? [],
+        crossRefFileNames: json.crossRefs?.filter((c2) => !c2.backLink).map((c2) => c2.fileName) ?? [],
         tradOnlyCrossRefs: json.crossRefs?.filter((c2) => c2.tradOnly).map((c2) => c2.fileName) ?? [],
         byVerse,
         litByVerse,

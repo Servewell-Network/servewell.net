@@ -167,7 +167,7 @@ for (const lemma of sorted) {
 
     // Capture crossRefs from the first (primary) file
     if (fileName === firstFileName && data.crossRefs?.length) {
-      crossRefFileNames = data.crossRefs.map(c => c.fileName);
+      crossRefFileNames = data.crossRefs.filter(c => !c.backLink).map(c => c.fileName);
       console.log(`    crossRefs: ${crossRefFileNames.join(', ')}`);
     }
 
