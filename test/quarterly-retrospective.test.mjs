@@ -54,6 +54,14 @@ test('says what could not be read instead of stopping', () => {
   assert.ok(early.includes('No traffic numbers have been saved'));
 });
 
+test('lists a Cloudflare charge that has no amount instead of stopping', () => {
+  const charges = [...site.charges, { date: '2026-12-01', type: 'charge' }, { date: '2026-12-02', amount: null, description: 'Workers Paid' }];
+  const text = composeRetrospective({ periods, site: { ...site, charges }, pages, software });
+  assert.ok(text.includes('| Cloudflare charges | $7.50 | $5.00 | +50% |'));
+  assert.ok(text.includes('- 2026-12-01: amount not given charge'));
+  assert.ok(text.includes('- 2026-12-02: amount not given Workers Paid'));
+});
+
 test('lists each security notice once', () => {
   const via = { name: 'vite', title: 'x', severity: 'high', url: 'https://github.com/advisories/GHSA-1' };
   assert.deepEqual(notices({ vulnerabilities: { vite: { via: [via] }, vitest: { via: ['vite', via] } } }).map(item => item.id), ['GHSA-1']);

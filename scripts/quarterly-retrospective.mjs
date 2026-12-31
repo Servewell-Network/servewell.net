@@ -112,13 +112,15 @@ export function composeRetrospective({ periods, site, pages, software }) {
   } else parts.push(['People', ['Not known.']]);
 
   if (!site.problem && site.charges) {
-    const paid = (start, end) => site.charges.filter(item => item.date >= start && item.date < end).reduce((total, item) => total + item.amount, 0);
-    const dollars = value => `$${value.toFixed(2)}`;
+    // Cloudflare's billing history doesn't always give an amount; those count as nothing and say so.
+    const amountOf = item => (Number.isFinite(Number(item.amount)) && item.amount !== null && item.amount !== '' ? Number(item.amount) : null);
+    const paid = (start, end) => site.charges.filter(item => item.date >= start && item.date < end).reduce((total, item) => total + (amountOf(item) ?? 0), 0);
+    const dollars = value => (value === null ? 'amount not given' : `$${value.toFixed(2)}`);
     const now = paid(periods.start, periods.end);
     const before = paid(periods.previousStart, periods.previousEnd);
     parts.push(['Cost', [
       table(head, [compared('Cloudflare charges', now, before, dollars)]),
-      ...site.charges.filter(item => item.date >= periods.start && item.date < periods.end).map(item => `- ${item.date}: ${dollars(item.amount)} ${item.description || item.type}`),
+      ...site.charges.filter(item => item.date >= periods.start && item.date < periods.end).map(item => `- ${item.date}: ${dollars(amountOf(item))} ${item.description || item.type || ''}`.trimEnd()),
       'Only Cloudflare is counted. Email (Resend) and anything billed elsewhere are not.']]);
     if (now > before) attention.push(`Cloudflare charges went up from ${dollars(before)} to ${dollars(now)}.`);
   } else parts.push(['Cost', [`Not known${site.chargesProblem ? `: ${site.chargesProblem}` : '.'}`]]);
@@ -313,7 +315,15 @@ async function main() {
   const attempt = work => work.catch(error => ({ problem: error.message }));
   const [site, pages, software] = await Promise.all([attempt(readSite(periods)), attempt(measurePages()), attempt(readSoftware(periods))]);
   const file = process.env.RETROSPECTIVE_FILE || path.join(os.tmpdir(), 'retrospective.md');
-  fs.writeFileSync(file, composeRetrospective({ periods, site, pages, software }));
+  let text;
+  try {
+    text = composeRetrospective({ periods, site, pages, software });
+  } catch (error) {
+    // The email still goes out, saying what went wrong, rather than leaving the retrospective out without a word.
+    text = `# Retrospective for ${periods.name}\n\nThe retrospective could not be written: ${error.message}\n`;
+    process.exitCode = 1;
+  }
+  fs.writeFileSync(file, text);
   console.log(`Wrote the retrospective for ${periods.name} to ${file}`);
 }
 
