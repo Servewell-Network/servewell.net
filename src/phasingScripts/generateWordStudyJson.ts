@@ -270,6 +270,16 @@ const WORD_CROSS_REFS: Record<string, string[]> = {
   'bring':  ['near'],
 };
 
+/**
+ * Pages listed as related to each other that search does not broaden with: a search counts the related page's verses
+ * only where the Traditional text has the searched word. adam (human) and enosh, enash and anthropos (person) were
+ * one group before their Literal translations were told apart.
+ */
+const RELATED_PAGES: Record<string, string[]> = {
+  'human':  ['person'],
+  'person': ['human'],
+};
+
 // ---------------------------------------------------------------------------
 // Inline types (mirrors phase2Types.ts)
 // ---------------------------------------------------------------------------
@@ -760,6 +770,27 @@ for (const [lemma, targets] of Object.entries(WORD_CROSS_REFS)) {
     }
   }
   if (refs.length > 0) crossRefsMap.set(firstFile, refs);
+}
+for (const [lemma, targets] of Object.entries(RELATED_PAGES)) {
+  const sids = lemmaToStrongsIds.get(lemma);
+  const firstFile = sids && assignedFileNames.get(makeFileKey(lemma, sids[0]));
+  if (!firstFile) throw new Error(`RELATED_PAGES: no page for ${lemma}`);
+  const refs = crossRefsMap.get(firstFile) ?? [];
+  for (const target of targets) {
+    const tids = lemmaToStrongsIds.get(target);
+    const tFile = tids && assignedFileNames.get(makeFileKey(target, tids[0]));
+    const tData = tFile && wordFileData.get(tFile);
+    if (!tFile || !tData) throw new Error(`RELATED_PAGES: no page for ${target}`);
+    if (refs.some(ref => ref.fileName === tFile)) continue;
+    refs.push({
+      fileName: tFile, wordKey: target,
+      strongsId: tData.strongsId, lang: tData.lang, lemma: tData.lemmaScript,
+      ...(tData.rootTranslation ? { rootTranslation: tData.rootTranslation } : {}),
+      ...(tData.transliteration ? { translit: tData.transliteration } : {}),
+      tradOnly: true,
+    });
+  }
+  crossRefsMap.set(firstFile, refs);
 }
 
 // Automatic rendering-based cross-refs: if a file uses a single-word rendering

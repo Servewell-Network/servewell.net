@@ -82,6 +82,18 @@ describe('original words on word study pages', () => {
     expect(word('grace').sameNumber).toBeUndefined();
   });
 
+  it('links the human pages (adam, anthropinos) and the person pages (enosh, enash, anthropos) to each other', () => {
+    const word = (name: string) => JSON.parse(fs.readFileSync(path.join(root, `src/json-Phase2/words/${name}.json`), 'utf8'));
+    const links = (name: string) => [...(word(name).relatedFiles ?? []), ...(word(name).crossRefs ?? [])].map((link: { fileName: string }) => link.fileName);
+    expect(word('human').ancientWord._meta.strongsId).toBe('H0120');
+    expect(word('person').ancientWord._meta.strongsId).toBe('H0582');
+    expect(links('human')).toEqual(expect.arrayContaining(['human_2', 'person', 'man']));
+    expect(links('person')).toEqual(expect.arrayContaining(['person_2', 'person_3', 'human', 'man']));
+    expect(links('adam')).toContain('human');
+    // Search does not add every verse of the other group, only those whose Traditional text has the word searched.
+    expect(word('human').crossRefs.find((link: { fileName: string }) => link.fileName === 'person')).toMatchObject({ tradOnly: true });
+  });
+
   it('gives every related page a transliteration and lists it once', () => {
     const folder = path.join(root, 'src/json-Phase2/words');
     const missing: string[] = [];
