@@ -63,6 +63,7 @@ This file is the canonical project guidance for architecture, modularity, and sa
 - Rendering/output changes: run `npm run p2-3`.
 - App shell/browser module changes: run `npm run build:servewell-app-shell`.
 - Worker behavior changes: run `npm test`.
+- Gloss or page-name changes (`root_gloss` in `bible/lexicon.tsv`, the remaps in `generateWordStudyJson.ts`): word pages are grouped and named by their English gloss, so a change can rename pages and drop their related links. After `npm run phasing`, read "Check these word page link changes" in its log and `git diff word-pages/links.tsv`, and put back any lost link that matters (`RELATED_PAGES` or `WORD_CROSS_REFS`). After deploying the word pages, run `npm run clean:words-r2` and, if the list is right, `npm run clean:words-r2 -- --delete`, so old addresses stop serving old pages.
 
 ## Change Placement Guide
 
@@ -73,6 +74,7 @@ This file is the canonical project guidance for architecture, modularity, and sa
 - Word definitions: `bible/definitions/` (its own license, CC BY-SA 4.0), imported and merged by `src/phasingScripts/canonical/importDefinitions.ts`, read by `src/phasingScripts/wordDefinitions.ts`, shown by `wordPageEntry.ts`
 - Alternate words: `bible/alternate-words.tsv`, rendered via `Alternates` in Phase 2 (word popover) and `data-alt`, which `createInterlinearModules.ts` shows together with the transliteration
 - Notes on words: `src/notes/*` (Worker and shared logic), `createNotesModule.ts`, `createNotesPagesModule.ts` and `noteForm.ts` (browser), `scripts/import-notes.ts`, explained in `docs/notes.md`
+- Word page links: `word-pages/links.tsv` (checked in, generated), written by `generateWordStudyJson.ts` with `src/phasingScripts/wordPageLinks.ts`; stale pages in storage: `scripts/clean-stale-words-r2.mjs`
 - Search data: `src/phasingScripts/generateWordStudyJson.ts` writes `public/_word_index.json`, `_trad_index.json`, and `_majority_text.json` (verses whose Majority text differs); `src/phasingScripts/generateSimilarWords.ts` writes `_similar_words.json` ("Try also") from `bible/word-choices.tsv`, the STEPBible lexicons, and `bible/compared-words.tsv` if present
 - Upstream refresh workflow: `src/phasingScripts/canonical/upstreamUpdate.ts`, `upstreamMerge.ts`, `applyUpstreamReview.ts`, `.github/workflows/bible-upstream-update.yml`, `bible/upstream/REVIEWING.md`
 - Quarterly retrospective: `src/siteReview.ts` (saves daily totals, answers `/api/site-review`), `scripts/quarterly-retrospective.mjs` (writes it), `scripts/send-upstream-report-email.mjs` (sends it), explained in `docs/quarterly-review.md`

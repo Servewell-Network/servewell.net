@@ -31,6 +31,8 @@ import { createRequire } from 'node:module';
 import type { EnglishInsertion, EnglishWordInfo, MajorityWord } from './phase1To2/phase2Types';
 import { majorityVerseText, type VerseText } from './phase2To3/majorityVerseText';
 import { loadMeanings } from './wordDefinitions';
+import { execFileSync } from 'node:child_process';
+import { compareLinkMaps, describeLinkChanges, formatLinkMap, pageKeys, parseLinkMap, type PageLinks } from './wordPageLinks';
 const _require = createRequire(import.meta.url);
 const winkLemmatizer = _require('wink-lemmatizer') as {
   noun: (w: string) => string;
@@ -1195,6 +1197,8 @@ for (const [fileName, data] of wordFileData) {
 }
 for (const pages of pagesByNumber.values()) pages.sort((a, b) => b.totalInstances - a.totalInstances || a.fileName.localeCompare(b.fileName));
 
+const linkKeys = pageKeys([...wordFileData].map(([fileName, data]) => ({ fileName, strongsId: data.strongsId, dStrongIds: [...data.dStrongIds.keys()], wordKey: data.wordKey })));
+const pageLinks: PageLinks[] = [];
 for (const [fileName, data] of wordFileData) {
   const related = relatedFilesMap.get(fileName) ?? [];
   const number = plainNumber(data.strongsId);
@@ -1205,6 +1209,11 @@ for (const [fileName, data] of wordFileData) {
   // "Loosely Related Pages" leaves out what "Closely Related Pages" already lists, and the page itself.
   const listed = new Set([fileName, ...(relatedFilesMap.get(fileName) ?? []).map(related => related.fileName)]);
   const crossRefs = (crossRefsMap.get(fileName) ?? []).filter(ref => !listed.has(ref.fileName));
+  pageLinks.push({
+    key: linkKeys.get(fileName)!, page: fileName,
+    links: [...related, ...(crossRefsMap.get(fileName) ?? []), ...(sameNumber?.pages ?? [])]
+      .map(link => linkKeys.get(link.fileName)).filter((key): key is string => !!key && key !== linkKeys.get(fileName)),
+  });
 
   // True total instances from running counts
   const fileTotalInstances = instancesIn(fileName, data);
@@ -1400,6 +1409,24 @@ console.log(`_traditional-redirects.json: ${Object.keys(sortedTradRedirects).len
   const verses = Object.entries(majorityVerses).map(([ref, verse]) => `${JSON.stringify(ref)}:${JSON.stringify(verse)}`);
   fs.writeFileSync(path.join(publicDir, '_majority_text.json'), `{\n${verses.join(',\n')}\n}\n`, 'utf8');
   console.log(`_majority_text.json: ${verses.length} verses → public/`);
+}
+
+// word-pages/links.tsv — which page links to which, checked in so that `git diff` shows lost links. The build log
+// lists what changed since the last commit (or the last build, outside git): see wordPageLinks.ts.
+{
+  const mapPath = path.join(ROOT, 'word-pages/links.tsv');
+  let before = '';
+  try {
+    before = execFileSync('git', ['show', 'HEAD:word-pages/links.tsv'], { cwd: ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'], maxBuffer: 64 * 1024 * 1024 });
+  } catch {
+    before = fs.existsSync(mapPath) ? fs.readFileSync(mapPath, 'utf8') : '';
+  }
+  const after = formatLinkMap(pageLinks);
+  fs.mkdirSync(path.dirname(mapPath), { recursive: true });
+  fs.writeFileSync(mapPath, after, 'utf8');
+  const report = before ? describeLinkChanges(compareLinkMaps(parseLinkMap(before), parseLinkMap(after))) : '';
+  console.log(`word-pages/links.tsv: ${pageLinks.length} pages`);
+  if (report) console.log(`\nCheck these word page link changes since the last commit (git diff word-pages/links.tsv):\n${report}\n`);
 }
 
 // _strongs_index.json

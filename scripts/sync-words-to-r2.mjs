@@ -144,4 +144,5 @@ if (failed > 0) {
   const syncedFile = join(ROOT, 'dist', '.words-r2-synced');
   const fingerprint = existsSync(fingerprintFile) ? readFileSync(fingerprintFile, 'utf8') : '';
   writeFileSync(syncedFile, fingerprint, 'utf8');
+  console.log('Pages the build no longer makes are not removed by this upload: run `npm run clean:words-r2` to list them.');
 }
