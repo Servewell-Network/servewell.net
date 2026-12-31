@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.1.48](https://github.com/Servewell-Network/servewell.net/compare/v0.1.47...v0.1.48) (2026-12-31)
+
+
+### Bug Fixes
+
+* the human and person word pages link to each other again ([effe75b](https://github.com/Servewell-Network/servewell.net/commit/effe75b56b6bf135d604be04b1de78ea068c474a))
+
 ## [0.1.47](https://github.com/Servewell-Network/servewell.net/compare/v0.1.46...v0.1.47) (2026-12-30)
 
 
