@@ -122,11 +122,21 @@ async function worker() {
   while (queue.length > 0) {
     const file = queue.shift();
     if (!file) break;
-    try {
-      await uploadFile(file);
-    } catch (err) {
-      console.error(`  FAILED: ${relative(WORDS_DIR, file)} — ${err.message}`);
-      failed++;
+    // Storage now and then refuses one upload out of thousands; try each file up to three times before giving up.
+    for (let attempt = 1; ; attempt++) {
+      try {
+        await uploadFile(file);
+        break;
+      } catch (err) {
+        if (attempt < 3) {
+          console.warn(`  Retrying ${relative(WORDS_DIR, file)} (${err.message})`);
+          await new Promise(resolve => setTimeout(resolve, 2000 * attempt));
+          continue;
+        }
+        console.error(`  FAILED: ${relative(WORDS_DIR, file)} — ${err.message}`);
+        failed++;
+        break;
+      }
     }
   }
 }
