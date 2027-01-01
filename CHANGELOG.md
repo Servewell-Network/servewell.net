@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.1.51](https://github.com/Servewell-Network/servewell.net/compare/v0.1.50...v0.1.51) (2027-01-01)
+
+
+### Features
+
+* keep track of the Bible chapters you have completed ([33cc1c4](https://github.com/Servewell-Network/servewell.net/commit/33cc1c47957524b908a3aee075fb016567faa067))
+
 ## [0.1.50](https://github.com/Servewell-Network/servewell.net/compare/v0.1.49...v0.1.50) (2026-12-31)
 
 ## [0.1.49](https://github.com/Servewell-Network/servewell.net/compare/v0.1.48...v0.1.49) (2026-12-31)
