@@ -5,6 +5,7 @@ import { createModuleRegistry } from './createModuleRegistry';
 import { registerShellListeners } from './registerShellListeners';
 import { createDemoModule } from './createDemoModule';
 import { createBibleNavModule } from './createBibleNavModule';
+import { createBibleProgressModule } from './createBibleProgressModule';
 import { createVerseNumberPopoverModule } from './createVerseNumberPopoverModule';
 import { createDeveloperRoleModule } from './createDeveloperRoleModule';
 import { createModeratorRoleModule } from './createModeratorRoleModule';
@@ -80,6 +81,7 @@ export function jsDomFramework() {
   modules.register(createWordSearchModule());
   modules.register(createNotesModule());
   modules.register(createNotesPagesModule());
+  modules.register(createBibleProgressModule(delegator));
 
   registerShellListeners(delegator, shell, theme, modules);
 
@@ -139,6 +141,7 @@ export function jsDomFramework() {
   // Each of these does something only on its own pages.
   modules.activate('notes');
   modules.activate('notes-pages');
+  modules.activate('bible-progress');
   if (document.querySelector('main.chapter-page')) {
     modules.activate('verse-number-popover');
     modules.activate('selection-control');

@@ -1,4 +1,4 @@
-const privateHead = `<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+export const privateHead = `<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="/js/early-theme.js"></script>
 <style>
 body { margin: 0; font-family: sans-serif; font-size: 1.125rem; line-height: 1.5; color: var(--fg, #24292f); background: var(--bg, #fff); }
@@ -19,7 +19,7 @@ form button { justify-self: start; }
 </style>`;
 
 export function privateIndexPage(showContacts: boolean, showTrash = false, isAmbassador = showContacts, displayName = 'My', ownerId = ''): string {
-  const links = ['<li><a href="/my/drafts/">My Notes</a></li>', showContacts ? '<li><a href="/my/contacts/">Contacts</a></li>' : '', showTrash ? '<li><a href="/my/contacts/trash/">Contacts Trash</a></li>' : '', showTrash ? '<li><a id="contacts-export" href="/api/my/contacts/export.csv" download>Export Contacts CSV</a></li>' : ''].join('');
+  const links = ['<li><a href="/my/drafts/">My Notes</a></li>', '<li><a href="/my/Bible-progress">Bible Progress Tracker</a></li>', showContacts ? '<li><a href="/my/contacts/">Contacts</a></li>' : '', showTrash ? '<li><a href="/my/contacts/trash/">Contacts Trash</a></li>' : '', showTrash ? '<li><a id="contacts-export" href="/api/my/contacts/export.csv" download>Export Contacts CSV</a></li>' : ''].join('');
   const safeDisplayName = escapeText(displayName.split('|')[0].trim() || 'My');
   return `<!doctype html><html lang="en"><head>${privateHead}<title>${safeDisplayName} | ServeWell.Net</title>
 <style>

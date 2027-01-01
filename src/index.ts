@@ -3,6 +3,7 @@
  * Handles static assets and dynamic endpoints for votes and authentication.
  */
 
+import { BIBLE_PROGRESS_PAGE, bibleProgressPage, handleBibleProgressApi, isBibleProgressApi, readBibleProgress } from './bibleProgress';
 import featureInventory from './shared/feature-inventory.json';
 import { privateContactGroupsPage, privateContactTrashPage, privateContactsPage, privateFieldsPage, privateIndexPage, privateSignInPage, publicContactTemplatePage } from './privateArea';
 import { initializeContactsList } from './contacts/initialize';
@@ -188,7 +189,14 @@ const TABLES_SQL = [
 		FOREIGN KEY (recipient_user_id) REFERENCES auth_users(id),
 		FOREIGN KEY (suggestion_id) REFERENCES general_suggestions(id)
 	)`,
-	`CREATE INDEX IF NOT EXISTS idx_pending_notifications_unsent ON pending_notifications(sent_at, created_at)`
+	`CREATE INDEX IF NOT EXISTS idx_pending_notifications_unsent ON pending_notifications(sent_at, created_at)`,
+	`CREATE TABLE IF NOT EXISTS bible_progress (
+		user_id TEXT NOT NULL,
+		chapter TEXT NOT NULL,
+		completed_at INTEGER NOT NULL,
+		PRIMARY KEY (user_id, chapter),
+		FOREIGN KEY (user_id) REFERENCES auth_users(id)
+	)`
 ];
 
 // The app shell's account menu also runs on the notes and words sites, and asks these of servewell.net
@@ -279,6 +287,7 @@ async function route(request: Request, env: Env, ctx: ExecutionContext, url: URL
 				if (!list || list.id !== expectedList) return jsonResponse({ error: { code: 'IDENTITY_CHANGED', message: 'Contacts list changed' } }, list ? 409 : 404, headers);
 			}
 		}
+		if (user && env.AUTH_DB && isBibleProgressApi(url.pathname)) return handleBibleProgressApi(request, url, env.AUTH_DB, user.id);
 		if (user && url.pathname === '/api/my/notifications' && method === 'GET') {
 			return handleGetMyNotifications(request, env as AuthDbEnv, user);
 		}
@@ -1399,6 +1408,12 @@ async function handlePrivateArea(request: Request, env: AuthDbEnv, url: URL): Pr
 		}
 		if (url.pathname === '/my/drafts/' || /^\/my\/drafts\/[A-Za-z0-9-]+$/.test(url.pathname)) {
 			return new Response(notesPage('drafts'), { headers: { ...headers, 'Content-Type': 'text/html; charset=utf-8' } });
+		}
+		if (url.pathname === BIBLE_PROGRESS_PAGE && env.AUTH_DB) {
+			return new Response(bibleProgressPage(user.id, await readBibleProgress(env.AUTH_DB, user.id)), { headers: { ...headers, 'Content-Type': 'text/html; charset=utf-8' } });
+		}
+		if (url.pathname.replace(/\/$/, '').toLowerCase() === BIBLE_PROGRESS_PAGE.toLowerCase()) {
+			return new Response(null, { status: 302, headers: { ...headers, Location: BIBLE_PROGRESS_PAGE } });
 		}
 		if (url.pathname === '/my/note-moderation/' && env.AUTH_DB && (await getUserRoles(env.AUTH_DB, user.id)).includes('moderator')) {
 			return new Response(notesPage('moderation'), { headers: { ...headers, 'Content-Type': 'text/html; charset=utf-8' } });

@@ -435,7 +435,7 @@ function renderChapterPage(
     snippetRows,
     `</section>`,
     USE_SHARED_WORD_POPOVER ? renderSharedWordPopover() : '',
-    nextInfo ? renderChapterNavFooter(nextInfo) : '',
+    renderChapterNavFooter(title, `${chapter.DocOrBookAbbreviation}${chapter.ChapterNumber}`, nextInfo),
     `</main>`,
     renderColumnVisibilityScript(),
     USE_SHARED_WORD_POPOVER ? renderSharedWordPopoverScript() : '',
@@ -463,17 +463,20 @@ function renderChapterNavHeader(prevInfo: AdjacentChapterInfo, nextInfo?: Adjace
   ].join('\n');
 }
 
-function renderChapterNavFooter(nextInfo: AdjacentChapterInfo): string {
-  const nextHref = escapeHtmlAttribute(nextInfo.url);
-  const nextLabel = escapeHtml(nextInfo.label);
+/** chapterKey ("Jhn3") is what createBibleProgressModule saves when "I completed John 3" is checked. */
+function renderChapterNavFooter(title: string, chapterKey: string, nextInfo?: AdjacentChapterInfo): string {
   return [
     `<div class="chapter-nav-footer">`,
     `<div class="chapter-nav-footer-row">`,
-    `<a href="${nextHref}" class="chapter-nav-next-link">${nextLabel} &#8594;</a>`,
+    `<label class="chapter-nav-completed"><input type="checkbox" data-progress-chapter="${escapeHtmlAttribute(chapterKey)}" autocomplete="off" /> I completed ${escapeHtml(title)}</label>`,
+    ...(nextInfo ? [`<a href="${escapeHtmlAttribute(nextInfo.url)}" class="chapter-nav-next-link">${escapeHtml(nextInfo.label)} &#8594;</a>`] : []),
     `</div>`,
-    `<div class="chapter-nav-next-preview snippet-grid">`,
-    renderSnippetRow(nextInfo.snippet, 'next-'),
-    `</div>`,
+    `<p class="chapter-nav-completed-status" data-progress-status role="status"></p>`,
+    ...(nextInfo ? [
+      `<div class="chapter-nav-next-preview snippet-grid">`,
+      renderSnippetRow(nextInfo.snippet, 'next-'),
+      `</div>`
+    ] : []),
     `</div>`
   ].join('\n');
 }
@@ -1845,8 +1848,30 @@ function getChapterPageCss(): string[] {
     '}',
     '.chapter-nav-footer-row {',
     '  display: flex;',
+    '  flex-wrap: wrap;',
+    '  align-items: center;',
     '  justify-content: center;',
+    '  gap: 0.5rem 1rem;',
     '  margin-bottom: 1rem;',
+    '}',
+    '.chapter-nav-completed {',
+    '  display: inline-flex;',
+    '  align-items: center;',
+    '  gap: 0.5rem;',
+    '  padding: 0.55rem 0;',
+    '  cursor: pointer;',
+    '}',
+    '.chapter-nav-completed input {',
+    '  width: 1.15rem;',
+    '  height: 1.15rem;',
+    '  margin: 0;',
+    '}',
+    '.chapter-nav-completed-status {',
+    '  margin: 0 0 1rem;',
+    '  text-align: center;',
+    '}',
+    '.chapter-nav-completed-status:empty {',
+    '  display: none;',
     '}',
     '.chapter-nav-next-link {',
     '  display: inline-flex;',

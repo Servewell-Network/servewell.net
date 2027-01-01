@@ -2267,6 +2267,232 @@ body.app-panel-open #app-shell-root .app-overlay {
     return module;
   }
 
+  // src/phasingScripts/phase2To3/notesClient.ts
+  var isLocal = () => ["localhost", "127.0.0.1"].includes(location.hostname);
+  var noteHref = (path) => `${isLocal() ? "/notes-preview" : "https://notes.servewell.net"}/${path}`;
+  var draftHref = (slug) => siteHref(`/my/drafts/${slug}`);
+  var NotesRequestError = class extends Error {
+    constructor(message, status) {
+      super(message);
+      __publicField(this, "status", status);
+    }
+  };
+  async function notesRequest(path, method = "GET", body) {
+    let response;
+    try {
+      response = await fetch(siteHref(path), {
+        method,
+        credentials: "include",
+        cache: "no-store",
+        headers: { Accept: "application/json", ...method === "GET" ? {} : { "Content-Type": "application/json" } },
+        ...method === "GET" ? {} : { body: JSON.stringify(body ?? {}) }
+      });
+    } catch {
+      throw new NotesRequestError("No connection. Your note has not been saved yet.", 0);
+    }
+    const data = await response.json().catch(() => ({}));
+    if (!response.ok) throw new NotesRequestError(response.status === 401 ? "Sign in to add notes." : data.error?.message ?? "Something went wrong. Please try again.", response.status);
+    return data;
+  }
+  async function loadPublished(page) {
+    try {
+      const response = await fetch(noteHref(`_index/${page}.json`));
+      if (!response.ok) return [];
+      const data = await response.json();
+      return Array.isArray(data.notes) ? data.notes : [];
+    } catch {
+      return [];
+    }
+  }
+  function addTo(parent, ...children) {
+    for (const child of children) parent.appendChild(typeof child === "string" ? document.createTextNode(child) : child);
+  }
+  function el(tag, props = {}, ...children) {
+    const element = Object.assign(document.createElement(tag), props);
+    addTo(element, ...children);
+    return element;
+  }
+  var tagText = (note) => [...note.tags, ...note.correction ? ["Correction"] : [], ...note.agreement ? ["Agreement"] : []].join(" \xB7 ");
+
+  // src/phasingScripts/phase2To3/createBibleProgressModule.ts
+  var API = "/api/my/bible-progress";
+  var TRACKER = "/my/Bible-progress";
+  var BOX = "input[data-progress-chapter]";
+  var SignedOutError = class extends Error {
+  };
+  async function request(path, method, body) {
+    const response = await fetch(path, {
+      method,
+      cache: "no-store",
+      // A box may be checked just before going on to the next chapter.
+      keepalive: method !== "GET",
+      headers: { Accept: "application/json", ...body === void 0 ? {} : { "Content-Type": "application/json" } },
+      ...body === void 0 ? {} : { body: JSON.stringify(body) }
+    });
+    if (response.status === 401) throw new SignedOutError();
+    if (!response.ok) throw new Error(`Error code ${response.status}`);
+    return await response.json();
+  }
+  function createBibleProgressModule(delegator) {
+    const disposers = [];
+    const boxes = /* @__PURE__ */ new Map();
+    let saved = /* @__PURE__ */ new Set();
+    let tracker = null;
+    let userId = null;
+    let changes = 0;
+    const saving = /* @__PURE__ */ new Map();
+    let clearing = Promise.resolve();
+    function say(...message) {
+      const status = document.querySelector("[data-progress-status]");
+      status?.replaceChildren(...message);
+    }
+    function showCount() {
+      if (!tracker) return;
+      const count = Array.from(boxes.values()).filter((box) => box.checked).length;
+      const text = tracker.querySelector("[data-progress-count]");
+      if (text) text.textContent = String(count);
+      const button = tracker.querySelector('[data-action="progress-clear"]');
+      if (button) button.disabled = count === 0;
+    }
+    function showSaved() {
+      boxes.forEach((box, chapter) => {
+        if (!saving.has(chapter)) box.checked = saved.has(chapter);
+      });
+      showCount();
+    }
+    function explain(error) {
+      if (!(error instanceof SignedOutError)) say("Your change could not be saved. Please try again.");
+      else if (tracker) location.reload();
+      else say(el("a", { href: TRACKER }, "Sign in"), " to keep track of the chapters you complete.");
+    }
+    function save(box) {
+      const chapter = box.dataset.progressChapter;
+      const completed = box.checked;
+      changes += 1;
+      say();
+      showCount();
+      const current = (saving.get(chapter) ?? clearing).then(async () => {
+        try {
+          await request(`${API}/${chapter}`, "PUT", { completed });
+          if (completed) saved.add(chapter);
+          else saved.delete(chapter);
+        } catch (error) {
+          explain(error);
+        }
+        if (saving.get(chapter) !== current) return;
+        saving.delete(chapter);
+        showSaved();
+      });
+      saving.set(chapter, current);
+    }
+    async function load() {
+      const before = changes;
+      try {
+        const { chapters } = await request(API, "GET");
+        if (before !== changes || saving.size) return;
+        saved = new Set(chapters);
+        showSaved();
+      } catch (error) {
+        if (error instanceof SignedOutError && tracker) location.reload();
+      }
+    }
+    function confirmClear() {
+      return new Promise((resolve) => {
+        const cancel = el("button", { type: "button" }, "Cancel");
+        const confirm2 = el("button", { type: "button" }, "Clear all");
+        const dialog = el("dialog", {}, el("p", {}, "Clear all of your completed chapters? This can\u2019t be undone."), cancel, confirm2);
+        dialog.setAttribute("aria-label", "Clear all completed chapters");
+        let confirmed = false;
+        cancel.addEventListener("click", () => dialog.close());
+        confirm2.addEventListener("click", () => {
+          confirmed = true;
+          dialog.close();
+        });
+        dialog.addEventListener("close", () => {
+          dialog.remove();
+          resolve(confirmed);
+        }, { once: true });
+        tracker.appendChild(dialog);
+        dialog.showModal();
+        cancel.focus();
+      });
+    }
+    async function clearAll() {
+      if (!await confirmClear()) return;
+      changes += 1;
+      say("Clearing\u2026");
+      const earlier = Array.from(saving.values());
+      saving.clear();
+      boxes.forEach((box) => {
+        box.checked = false;
+      });
+      showCount();
+      clearing = Promise.all([clearing, ...earlier]).then(async () => {
+        try {
+          await request(API, "DELETE");
+          saved.clear();
+          say("All chapters cleared.");
+        } catch (error) {
+          explain(error);
+        }
+        showSaved();
+      });
+    }
+    function onAuth(event) {
+      const detail = event.detail;
+      if (detail?.status !== "confirmed") return;
+      const next = detail.authenticated && detail.userId ? detail.userId : null;
+      if (tracker) {
+        if (next !== userId) location.reload();
+        return;
+      }
+      if (next === userId) return;
+      userId = next;
+      changes += 1;
+      saved.clear();
+      showSaved();
+      if (userId) void load();
+    }
+    const onReturn = () => {
+      if (userId && document.visibilityState === "visible") void load();
+    };
+    const module = {
+      id: "bible-progress",
+      label: "Bible progress",
+      includeInMenu: false,
+      active: false,
+      activate() {
+        if (module.active) return;
+        module.active = true;
+        document.querySelectorAll(BOX).forEach((box) => boxes.set(box.dataset.progressChapter, box));
+        if (!boxes.size) return;
+        tracker = document.querySelector("main[data-bible-progress]");
+        userId = tracker?.dataset.owner ?? null;
+        boxes.forEach((box, chapter) => {
+          if (box.defaultChecked) saved.add(chapter);
+        });
+        disposers.push(
+          delegator.registerSublistener({ eventName: "change", tagName: "INPUT", selector: BOX, handle: (box) => save(box) }),
+          delegator.registerSublistener({ eventName: "click", tagName: "BUTTON", selector: 'button[data-action="progress-clear"]', handle: () => void clearAll() })
+        );
+        window.addEventListener("servewell-auth-changed", onAuth);
+        window.addEventListener("pageshow", onReturn);
+        document.addEventListener("visibilitychange", onReturn);
+        disposers.push(() => {
+          window.removeEventListener("servewell-auth-changed", onAuth);
+          window.removeEventListener("pageshow", onReturn);
+          document.removeEventListener("visibilitychange", onReturn);
+        });
+      },
+      deactivate() {
+        disposers.splice(0).forEach((dispose) => dispose());
+        boxes.clear();
+        module.active = false;
+      }
+    };
+    return module;
+  }
+
   // src/phasingScripts/phase2To3/createVerseNumberPopoverModule.ts
   var STYLE_ID = "verse-number-popover-style";
   var POPOVER_ID = "verse-number-popover";
@@ -5777,53 +6003,6 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     return isNotePage(name) ? name : name.split(":")[0];
   };
 
-  // src/phasingScripts/phase2To3/notesClient.ts
-  var isLocal = () => ["localhost", "127.0.0.1"].includes(location.hostname);
-  var noteHref = (path) => `${isLocal() ? "/notes-preview" : "https://notes.servewell.net"}/${path}`;
-  var draftHref = (slug) => siteHref(`/my/drafts/${slug}`);
-  var NotesRequestError = class extends Error {
-    constructor(message, status) {
-      super(message);
-      __publicField(this, "status", status);
-    }
-  };
-  async function notesRequest(path, method = "GET", body) {
-    let response;
-    try {
-      response = await fetch(siteHref(path), {
-        method,
-        credentials: "include",
-        cache: "no-store",
-        headers: { Accept: "application/json", ...method === "GET" ? {} : { "Content-Type": "application/json" } },
-        ...method === "GET" ? {} : { body: JSON.stringify(body ?? {}) }
-      });
-    } catch {
-      throw new NotesRequestError("No connection. Your note has not been saved yet.", 0);
-    }
-    const data = await response.json().catch(() => ({}));
-    if (!response.ok) throw new NotesRequestError(response.status === 401 ? "Sign in to add notes." : data.error?.message ?? "Something went wrong. Please try again.", response.status);
-    return data;
-  }
-  async function loadPublished(page) {
-    try {
-      const response = await fetch(noteHref(`_index/${page}.json`));
-      if (!response.ok) return [];
-      const data = await response.json();
-      return Array.isArray(data.notes) ? data.notes : [];
-    } catch {
-      return [];
-    }
-  }
-  function addTo(parent, ...children) {
-    for (const child of children) parent.appendChild(typeof child === "string" ? document.createTextNode(child) : child);
-  }
-  function el(tag, props = {}, ...children) {
-    const element = Object.assign(document.createElement(tag), props);
-    addTo(element, ...children);
-    return element;
-  }
-  var tagText = (note) => [...note.tags, ...note.correction ? ["Correction"] : [], ...note.agreement ? ["Agreement"] : []].join(" \xB7 ");
-
   // src/phasingScripts/phase2To3/noteForm.ts
   var SUBMIT_CHECKED_AT_FIRST = false;
   function unsavedCopy(key) {
@@ -6770,6 +6949,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     modules.register(createWordSearchModule());
     modules.register(createNotesModule());
     modules.register(createNotesPagesModule());
+    modules.register(createBibleProgressModule(delegator));
     registerShellListeners(delegator, shell, theme, modules);
     theme.restore();
     restoreNtText();
@@ -6816,6 +6996,7 @@ button.ws-sr-word-link { background: none; border: none; cursor: pointer; text-a
     modules.activate("bible-nav");
     modules.activate("notes");
     modules.activate("notes-pages");
+    modules.activate("bible-progress");
     if (document.querySelector("main.chapter-page")) {
       modules.activate("verse-number-popover");
       modules.activate("selection-control");
